@@ -747,3 +747,44 @@ describe("Sam's content notes of 17 Nov 2026 (teacher-mode brief, Part 1)", () =
     expect(lines.length - 1).toBe(n);
   });
 });
+
+describe("Sam's native review, first batch (final polish)", () => {
+  const x01 = content.stretch.find((x) => x.chapter === 1)!;
+  const line = (id: string) => x01.scenario.lines.find((l) => l.id === id)!;
+  it('ms-x01-d09: the right reply no longer says «Jaga diri» (row 14); its wrong replies still differ from it', () => {
+    const l = line('ms-x01-d09');
+    expect(l.ms).toBe('Baik. Terima kasih, Cik Mei Ling.');
+    expect(l.en).toBe('All right. Thank you, Ms Mei Ling.');
+    expect(l.choices).toHaveLength(2);
+    for (const wrong of l.choices!) {
+      expect(wrong).not.toBe(l.ms);
+      expect(wrong).not.toMatch(/jaga diri/i);
+    }
+    // The wrong replies still contrast: each is a different greeting (welcome, good morning), not a variant of the right one.
+    expect(l.choices).toEqual(['Baik. Selamat datang, Cik Mei Ling.', 'Selamat pagi, Cik Mei Ling. Apa khabar?']);
+  });
+  it('«Jaga diri» is left in ⚡ 1 only where it was not marked (the f05 frame); no other ⚡ line says it', () => {
+    const lines: string[] = [];
+    for (const x of content.stretch) {
+      for (const l of x.scenario.lines) lines.push(l.ms, ...(l.choices ?? []));
+      for (const f of x.frames) lines.push(f.example);
+    }
+    expect(lines.filter((s) => /jaga diri/i.test(s))).toEqual(['Selamat malam, Pak cik. Jaga diri, ya!']);
+  });
+  it('«Selamat jalan» is glossed as said to the person leaving, in the frame, the line and the wrong reply (rows 18, 19, 28)', () => {
+    const f03 = x01.frames.find((f) => f.id === 'ms-x01-f03')!;
+    expect(f03.meaning_en).toBe('Goodbye, Ms Mei Ling (said to her as she leaves). Take care on the way!');
+    const d11 = line('ms-x01-d11');
+    expect(d11.ms).toBe('Selamat jalan, Cik Mei Ling. Hati-hati!');
+    expect(d11.en).toBe(f03.meaning_en);
+    // The wrong reply is «Selamat tinggal» (said by the one who leaves): its English says so, which agrees with the line above.
+    expect(d11.choices![0]).toMatch(/^Selamat tinggal/);
+    expect(d11.choices_en![0]).toContain('said by the one who leaves');
+  });
+  it('the review CSV still matches the packs row for row after the fixes (same order, the new strings)', () => {
+    const raw = readFileSync(join(__dirname, '../../docs/review/stretch-lines.csv'), 'utf8');
+    expect(raw).toContain('ms-x01-d09,Encik Rahman,"Baik. Terima kasih, Cik Mei Ling.","All right. Thank you, Ms Mei Ling."');
+    expect(raw).not.toContain('Take care.,');
+    expect(raw).toContain('ms-x01-f03,,"Selamat jalan, Cik Mei Ling. Hati-hati!","Goodbye, Ms Mei Ling (said to her as she leaves). Take care on the way!"');
+  });
+});
