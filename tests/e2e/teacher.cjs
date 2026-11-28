@@ -1,8 +1,9 @@
 // End-to-end: teacher mode (Sam, 17 Nov 2026). A learner with some progress turns teacher mode on in Settings, runs the
-// chapter 4 dialogue and a ⚡ 4 frame round from the class launcher with the keyboard only, turns teacher mode off from the
+// chapter 4 dialogue (with reply steps, 18 Nov 2026), "All chapter words" and a ⚡ 4 frame round from the class launcher with the keyboard only, turns teacher mode off from the
 // badge, and the learner's saved state and 🔥 are exactly as before. At 844×390 (a phone held sideways) the launcher, a frame
 // and a reply step fit without scrolling. Screenshots at 1280×720, 1920×1080, 844×390 and 1180×820 in kancil light and
-// rebel dark go to docs/teacher-mode/ (or TEACHER_SHOT_DIR).
+// rebel dark go to docs/teacher-mode/ (or TEACHER_SHOT_DIR); the launcher with "All chapter words" and a chapter dialogue reply step
+// go to docs/final-polish/ (or FINAL_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/teacher.cjs
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -10,7 +11,9 @@ const path = require('path');
 
 const BASE = process.env.BASE_URL || 'http://localhost:4173/';
 const OUT = process.env.TEACHER_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'teacher-mode');
+const FINAL = process.env.FINAL_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'final-polish');
 fs.mkdirSync(OUT, { recursive: true });
+fs.mkdirSync(FINAL, { recursive: true });
 const assert = (ok, msg) => {
   if (!ok) throw new Error('FAILED: ' + msg);
   console.log('ok:', msg);
@@ -122,17 +125,43 @@ const fits = (page) => page.evaluate(() => {
     await page.click('.launch-start');
     await page.waitForSelector('.class-run');
     const lines = c04.scenario.lines.length;
+    // Slide 0 is the first line. Every line after it is a reply step (Sam, 18 Nov 2026): the class calls out one of three
+    // replies (other lines of the same dialogue), Next reveals the right one and adds the line to the scene, Next moves on.
+    assert((await page.$$('.cl-bubble')).length === 1, 'dialogue: the first line is on screen, as a plain line');
     for (let i = 1; i < lines; i++) {
       await page.keyboard.press(i % 3 === 0 ? 'PageDown' : i % 3 === 1 ? 'ArrowRight' : ' ');
-      assert((await page.$$('.cl-bubble')).length === i + 1, `dialogue: line ${i + 1} of ${lines} builds on screen`);
+      assert(!!(await page.$('.class-run[data-kind=reply][data-revealed="0"]')), `dialogue: line ${i + 1} of ${lines} is a reply step`);
+      assert((await page.$$('.cl-bubble')).length === i, `dialogue: line ${i + 1}: the ${i} lines so far are on screen, the new line is not`);
+      const options = await page.$$eval('.cl-replies .cl-opt .cl-opt-body [lang=ms]', (els) => els.map((e) => e.textContent.trim()));
+      assert(options.length === 3 && options.every((o) => c04.scenario.lines.some((l) => l.ms.includes(o))) && new Set(options).size === 3, `dialogue: line ${i + 1} has three replies, all lines of this dialogue`);
+      await page.keyboard.press(String((i % 3) + 1));
+      assert(!!(await page.$('.cl-opt.cl-chosen')), `dialogue: line ${i + 1}: a number key marks the reply the class called out`);
+      await page.keyboard.press('ArrowRight');
+      assert((await page.$$('.cl-bubble')).length === i + 1 && !!(await page.$('.cl-replies .opt-correct, .cl-replies .opt-answer')), `dialogue: line ${i + 1}: Next reveals the right reply and adds the line to the scene`);
+      const rightText = await page.$eval('.cl-replies .opt-correct, .cl-replies .opt-answer', (el) => el.querySelector('[lang=ms]').textContent.trim());
+      assert(c04.scenario.lines[i].ms.includes(rightText), `dialogue: line ${i + 1}: the revealed reply is the dialogue's own line`);
     }
     await page.keyboard.press('h');
     assert((await page.$$('.cl-en')).length === lines, 'H shows the translations of every line');
     await page.keyboard.press('ArrowLeft');
-    assert((await page.$$('.cl-bubble')).length === lines - 1, '← goes back a line');
-    await page.keyboard.press('ArrowRight');
-    await page.keyboard.press('ArrowRight');
+    assert(!!(await page.$('.class-run[data-kind=reply][data-revealed="0"]')) && (await page.$$('.cl-bubble')).length === lines - 2, '← goes back a step, unrevealed');
+    for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowRight');
     assert(!!(await page.$('.cl-done')), 'the end of the run says nothing was saved');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    // "All chapter words" (Sam, 18 Nov 2026): next to the Sedia Kelas words in the launcher; one slide per word of the chapter's own pack.
+    await page.waitForSelector('.launcher');
+    const acts = await page.$$eval('.launch-act', (els) => els.map((e) => e.getAttribute('data-act')));
+    assert(acts.includes('allwords') && acts.indexOf('allwords') === acts.indexOf('words') + 1, `the launcher offers "All chapter words" right after Words (${acts.join(' ')})`);
+    assert((await page.textContent('[data-act=allwords]')).includes('この課の全単語'), 'the launcher label is translated (ja)');
+    await page.click('[data-act=allwords]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=word]');
+    assert(Number((await page.textContent('.cl-pos')).split('/')[1]) === c04.cards.length, `All chapter words: ${c04.cards.length} word slides (every word of chapter 4)`);
+    for (let i = 0; i < c04.cards.length; i++) {
+      await page.keyboard.press('ArrowRight');
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(!!(await page.$('.cl-done')), 'All chapter words: Next reveals, then moves on, to the end');
     await page.click('.cl-done .btn:not(.btn-primary)');
     // A ⚡ 4 frame round, keyboard only.
     await page.waitForSelector('.launcher');
@@ -260,6 +289,26 @@ const fits = (page) => page.evaluate(() => {
       await shot('12-settings');
       await page.close();
     }
+  // ---- 4. Screenshots for the final-polish report (English interface) ----
+  {
+    const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+    page.on('pageerror', (e) => errors.push(e.message));
+    await seed(page, learner({ lang: 'en' }), { on: true, translations: false, lajuTimer: false, autoplay: false });
+    await page.waitForSelector('.launcher');
+    await page.click('.launch-item >> nth=3');
+    assert((await page.textContent('[data-act=allwords]')).trim().startsWith('All chapter words'), 'the English launcher says "All chapter words"');
+    await page.screenshot({ path: path.join(FINAL, '1280x720-launcher-all-chapter-words.png') });
+    await page.click('[data-act=dialogue]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run');
+    for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowRight'); // reply step of line 4 (Next reveals, then moves): unrevealed
+    assert(!!(await page.$('.class-run[data-kind=reply][data-revealed="0"]')), 'a chapter dialogue reply step is on screen');
+    await page.keyboard.press('2');
+    await page.screenshot({ path: path.join(FINAL, '1280x720-chapter-dialogue-reply-step.png') });
+    await page.keyboard.press('r');
+    await page.screenshot({ path: path.join(FINAL, '1280x720-chapter-dialogue-reply-revealed.png') });
+    await page.close();
+  }
   // the upright-phone hint, once per theme
   for (const [tname, th] of themes) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 } });

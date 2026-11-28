@@ -5,7 +5,8 @@
 import { content, srsKey } from './content';
 import { round, type NumberLevel, type PartId, type Question } from './nombor';
 import { stretchPack } from './progress';
-import { cariCards, CARI_BOARD, distractors, type ReplyOption } from './session';
+import { cariCards, CARI_BOARD, distractors, otherLineReplies, type ReplyOption } from './session';
+import type { ScenarioLine } from './types';
 import { shuffle } from './ui';
 
 export type ClassSource =
@@ -16,7 +17,8 @@ export type ClassSource =
   | { kind: 'board'; sceneId: string }
   | { kind: 'nombor'; part: PartId };
 
-export type ClassActivity = 'words' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'explore';
+/** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
+export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'explore';
 
 export type Slide =
   | { kind: 'word'; cardId: string }
@@ -76,6 +78,7 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
     const x = stretchPack(src.chapter);
     if (ch) {
       push('words', ch.sedia_kelas.cards.length);
+      push('allwords', ch.cards.length);
       push('frames', ch.frames.length);
       push('dialogue', ch.scenario.lines.length);
     }
@@ -104,12 +107,19 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
   return out;
 }
 
-function dialogueSlides(lines: Array<{ id: string; choices?: string[]; choices_en?: string[]; ms: string; en: string }>, stretch: boolean): Slide[] {
+/**
+ * A dialogue as slides: one per line. A reply step (the class calls out one of three replies) is a line with wrong replies of its own
+ * (a ⚡ dialogue) or, in a chapter dialogue, every line after the first, whose wrong replies are other lines of the same dialogue,
+ * the same way the app builds it (Sam, 18 Nov 2026). The first line, and a ⚡ line with no wrong replies, are plain line slides.
+ */
+function dialogueSlides(lines: ScenarioLine[], stretch: boolean): Slide[] {
   const ids = lines.map((l) => l.id);
   return lines.map((l, index) => {
-    if (stretch && l.choices?.length && index > 0) {
+    if (index > 0 && (stretch ? l.choices?.length : true)) {
       const right: ReplyOption = { ms: l.ms, en: l.en, correct: true, lineId: l.id };
-      const wrong = l.choices.slice(0, 2).map((ms, i) => ({ ms, en: l.choices_en?.[i] ?? '', correct: false }));
+      const wrong: ReplyOption[] = stretch
+        ? l.choices!.slice(0, 2).map((ms, i) => ({ ms, en: l.choices_en?.[i] ?? '', correct: false }))
+        : otherLineReplies(lines, index);
       return { kind: 'reply' as const, lineId: l.id, index, lines: ids, options: shuffle([right, ...wrong]) };
     }
     return { kind: 'line' as const, lineId: l.id, index, lines: ids };
@@ -151,6 +161,8 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
   switch (activity) {
     case 'words':
       return ch ? ch.sedia_kelas.cards.map((cardId) => ({ kind: 'word' as const, cardId })) : [];
+    case 'allwords':
+      return ch ? ch.cards.map((c) => ({ kind: 'word' as const, cardId: c.id })) : [];
     case 'frames': {
       if (!ch) return [];
       const prep = new Set(ch.sedia_kelas.frames);

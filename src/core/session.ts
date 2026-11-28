@@ -255,16 +255,24 @@ export function replyOptions(lineId: string): { prompt: ScenarioLine | null; ans
   const prompt = index > 0 ? lines[index - 1] : null;
   const before = lines.slice(0, Math.max(0, index - 1));
   const right: ReplyOption = { ms: line.ms, en: line.en, correct: true, lineId: line.id };
-  let wrong: ReplyOption[];
-  if (line.choices?.length) {
-    wrong = line.choices.slice(0, 2).map((ms, i) => ({ ms, en: line.choices_en?.[i] ?? '', correct: false }));
-  } else {
-    const others = lines.filter((l, i) => i !== index && i !== index - 1 && l.ms !== line.ms && l.ms !== prompt?.ms);
-    const same = shuffle(others.filter((l) => l.speaker === line.speaker));
-    const rest = shuffle(others.filter((l) => l.speaker !== line.speaker));
-    wrong = [...same, ...rest].slice(0, 2).map((l) => ({ ms: l.ms, en: l.en, correct: false, lineId: l.id }));
-  }
+  const wrong: ReplyOption[] = line.choices?.length
+    ? line.choices.slice(0, 2).map((ms, i) => ({ ms, en: line.choices_en?.[i] ?? '', correct: false }))
+    : otherLineReplies(lines, index);
   return { prompt, answer: line, options: shuffle([right, ...wrong]), before };
+}
+
+/**
+ * The two wrong replies of a chapter dialogue line: other lines of the same dialogue, by the same speaker where possible, never the
+ * prompt (the line before it) or a line with the same text. Shared by the learner's reply step and the class view's reply slides, so
+ * a chapter dialogue is played the same way in both (Sam, 18 Nov 2026).
+ */
+export function otherLineReplies(lines: ScenarioLine[], index: number): ReplyOption[] {
+  const line = lines[index];
+  const prompt = index > 0 ? lines[index - 1] : null;
+  const others = lines.filter((l, i) => i !== index && i !== index - 1 && l.ms !== line.ms && l.ms !== prompt?.ms);
+  const same = shuffle(others.filter((l) => l.speaker === line.speaker));
+  const rest = shuffle(others.filter((l) => l.speaker !== line.speaker));
+  return [...same, ...rest].slice(0, 2).map((l) => ({ ms: l.ms, en: l.en, correct: false, lineId: l.id }));
 }
 
 /**

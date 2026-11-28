@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import * as db from '../../src/core/db';
 import { activities, buildSlides, ClassRun, optionCount, rightOption, type Slide } from '../../src/core/classroom';
 import { content } from '../../src/core/content';
+import { replyOptions } from '../../src/core/session';
 import { keyAction } from '../../src/core/keys';
 import { addStudySeconds, awardStamps, checkpoints, recordDialogue, stretchOpen, stretchUnlocked } from '../../src/core/progress';
 import { foldRecords, Scorer } from '../../src/core/score';
@@ -96,7 +97,7 @@ describe('a class run never changes the learner', () => {
     addStudySeconds(600);
     awardStamps(true);
     // A whole class run through the ⚡ 4 dialogue and frames, answering every step.
-    for (const act of ['xdialogue', 'xframes', 'words', 'laju'] as const) {
+    for (const act of ['xdialogue', 'xframes', 'words', 'allwords', 'dialogue', 'frames', 'laju'] as const) {
       const run = new ClassRun(buildSlides({ kind: 'chapter', chapter: 4 }, act));
       while (!run.done) {
         run.choose(1);
@@ -132,7 +133,8 @@ describe('class slides', () => {
     for (const ch of content.chapters) {
       const slides = buildSlides({ kind: 'chapter', chapter: ch.chapter }, 'dialogue');
       expect(slides.map((s) => (s as { lineId: string }).lineId)).toEqual(ch.scenario.lines.map((l) => l.id));
-      expect(slides.every((s) => s.kind === 'line')).toBe(true);
+      // Since 18 Nov 2026 a chapter dialogue has reply steps too (every line after the first); see the next describe block.
+      expect(slides[0].kind).toBe('line');
     }
     const replies = all('xdialogue').filter((s): s is Extract<Slide, { kind: 'reply' }> => s.kind === 'reply');
     expect(replies.length).toBeGreaterThan(50);
@@ -187,5 +189,122 @@ describe('class slides', () => {
       expect(buildSlides({ kind: 'nombor', part }, 'nombor')).toHaveLength(8);
       expect(buildSlides({ kind: 'nombor', part }, 'explore')).toEqual([{ kind: 'explore', part }]);
     }
+  });
+});
+
+describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () => {
+  const dialogue = (n: number) => buildSlides({ kind: 'chapter', chapter: n }, 'dialogue');
+  it('every line after the first is a reply step; the first stays a plain line; the slide count is the line count', () => {
+    for (const ch of content.chapters) {
+      const slides = dialogue(ch.chapter);
+      const lines = ch.scenario.lines;
+      expect(slides, `chapter ${ch.chapter}`).toHaveLength(lines.length);
+      expect(activities({ kind: 'chapter', chapter: ch.chapter }).find((a) => a.id === 'dialogue')?.count).toBe(lines.length);
+      slides.forEach((sl, i) => {
+        expect(sl.kind, `chapter ${ch.chapter} slide ${i}`).toBe(i === 0 ? 'line' : 'reply');
+        expect((sl as { lineId: string }).lineId).toBe(lines[i].id);
+      });
+    }
+  });
+  it('a reply step offers the right line and two other lines of the same dialogue, as the learner\'s reply step does', () => {
+    for (const ch of content.chapters) {
+      const lines = ch.scenario.lines;
+      for (const sl of dialogue(ch.chapter)) {
+        if (sl.kind !== 'reply') continue;
+        const line = lines[sl.index];
+        const prompt = lines[sl.index - 1];
+        expect(sl.options.filter((o) => o.correct)).toHaveLength(1);
+        expect(sl.options.find((o) => o.correct)!.ms).toBe(line.ms);
+        const wrong = sl.options.filter((o) => !o.correct);
+        expect(wrong.length).toBeGreaterThanOrEqual(1);
+        expect(wrong.length).toBeLessThanOrEqual(2);
+        for (const w of wrong) {
+          expect(lines.some((l) => l.id === w.lineId && l.ms === w.ms), `${line.id}: «${w.ms}» is a line of its own dialogue`).toBe(true);
+          expect(w.lineId).not.toBe(line.id);
+          expect(w.lineId).not.toBe(prompt.id);
+          expect(w.ms).not.toBe(line.ms);
+          expect(w.ms).not.toBe(prompt.ms);
+        }
+        expect(new Set(sl.options.map((o) => o.ms)).size).toBe(sl.options.length);
+        // The same number of wrong replies as the app gives this line.
+        expect(wrong.length).toBe(replyOptions(line.id).options.filter((o) => !o.correct).length);
+      }
+    }
+  });
+  it('Next reveals the right reply first, then adds the line to the scene and moves on; nothing is recorded', () => {
+    const run = new ClassRun(dialogue(4));
+    expect(run.slide!.kind).toBe('line');
+    expect(run.next()).toBe('moved');
+    expect(run.slide!.kind).toBe('reply');
+    expect(run.hasAnswer()).toBe(true);
+    expect(run.choose(1)).toBe(true);
+    expect(run.revealed).toBe(false);
+    expect(run.next()).toBe('revealed');
+    expect(run.revealed).toBe(true);
+    expect(rightOption(run.slide!)).toBe((run.slide as Extract<Slide, { kind: 'reply' }>).options.findIndex((o) => o.correct));
+    expect(run.next()).toBe('moved');
+    expect(run.index).toBe(2);
+    expect(run.back()).toBe(true);
+    expect(run.revealed).toBe(false);
+  });
+  it('option order is fixed when the slides are built, so Back shows the same options', () => {
+    const slides = dialogue(2);
+    const first = JSON.stringify(slides);
+    const run = new ClassRun(slides);
+    run.next();
+    run.next();
+    run.next();
+    run.back();
+    expect(JSON.stringify(run.slides)).toBe(first);
+  });
+  it('⚡ dialogues are unchanged: reply steps only where a line carries wrong replies of its own', () => {
+    for (const x of content.stretch) {
+      const slides = buildSlides({ kind: 'chapter', chapter: x.chapter }, 'xdialogue');
+      slides.forEach((sl, i) => {
+        const l = x.scenario.lines[i];
+        expect(sl.kind).toBe(i > 0 && l.choices?.length ? 'reply' : 'line');
+        if (sl.kind === 'reply') expect(sl.options.filter((o) => !o.correct).map((o) => o.ms).sort()).toEqual([...l.choices!.slice(0, 2)].sort());
+      });
+    }
+  });
+});
+
+describe('"All chapter words" is a class activity next to the Sedia Kelas words (Sam, 18 Nov 2026)', () => {
+  it('is offered right after Words for every chapter that has words of its own, with one slide per word', () => {
+    for (const ch of content.chapters) {
+      const acts = activities({ kind: 'chapter', chapter: ch.chapter });
+      const ids = acts.map((a) => a.id);
+      if (!ch.cards.length) {
+        expect(ids, `chapter ${ch.chapter} has no words of its own`).not.toContain('allwords');
+        continue;
+      }
+      expect(ids.indexOf('allwords'), `chapter ${ch.chapter}`).toBe(ids.indexOf('words') + 1);
+      expect(acts.find((a) => a.id === 'allwords')!.count).toBe(ch.cards.length);
+      const slides = buildSlides({ kind: 'chapter', chapter: ch.chapter }, 'allwords');
+      expect(slides.map((s) => (s as { cardId: string }).cardId)).toEqual(ch.cards.map((c) => c.id));
+      expect(slides.every((s) => s.kind === 'word')).toBe(true);
+    }
+  });
+  it('the Sedia Kelas words activity is unchanged, and all chapter words is the larger set in chapter 1', () => {
+    const ch = content.chapters.find((c) => c.chapter === 1)!;
+    expect(buildSlides({ kind: 'chapter', chapter: 1 }, 'words').map((s) => (s as { cardId: string }).cardId)).toEqual(ch.sedia_kelas.cards);
+    expect(ch.cards.length).toBeGreaterThan(ch.sedia_kelas.cards.length);
+    // Every Sedia Kelas word of chapter 1 is also one of its own words.
+    const own = new Set(ch.cards.map((c) => c.id));
+    expect(ch.sedia_kelas.cards.every((id) => own.has(id))).toBe(true);
+  });
+  it('is walked like any word slide: Next reveals, then moves on; nothing is written', () => {
+    const run = new ClassRun(buildSlides({ kind: 'chapter', chapter: 3 }, 'allwords'));
+    expect(run.slide!.kind).toBe('word');
+    expect(run.next()).toBe('revealed');
+    expect(run.next()).toBe('moved');
+  });
+  it('has a label in every language', async () => {
+    for (const lang of ['en', 'ja', 'ms']) {
+      const t = (await import(`../../i18n/${lang}.json`)).default as Record<string, string>;
+      expect(t['teach.act.allwords'], lang).toBeTruthy();
+    }
+    const en = (await import('../../i18n/en.json')).default as Record<string, string>;
+    expect(en['teach.act.allwords']).toBe('All chapter words');
   });
 });
