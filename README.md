@@ -88,6 +88,7 @@ affix_tag, note, links[], scene, chapter, image`.
 npm install
 npm run dev        # local dev server
 npm run check      # typecheck + unit tests + content check + build
+npm run review:fixes -- <csv>   # Sam's Review sheet export: each Fix note beside its source file and key (--pending: rows not yet reviewed)
 ```
 
 End-to-end smoke test (onboarding → session → ask teacher → send → Teacher Desk → offline):

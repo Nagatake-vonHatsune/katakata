@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Final polish: Sam's native review (first batch) and two teacher-mode answers (28 Nov 2026).** Report: [docs/FINAL-POLISH-report.md](docs/FINAL-POLISH-report.md).
+  - Review: ⚡ 1 «Baik. Terima kasih, Cik Mei Ling.» (no «Jaga diri»); «Selamat jalan» is glossed as said to the person leaving (ms-x01-f03, d11). `npm run review:fixes -- <csv>` lists a Review sheet export's Fix notes beside the source file and key of each string (`--pending` lists the unreviewed rows). `docs/review/stretch-lines.csv` re-exported.
+  - Teacher mode: chapter dialogues have reply steps in class (every line after the first; wrong replies are other lines of the same dialogue, as in the app); «All chapter words» is a class activity next to the Sedia Kelas words.
+  - Tests: unit 240 to 261; e2e `teacher.cjs` 61 to 113 checks; `cards.cjs` seeds `Math.random` (its mistake-count check was luck).
+
 - **Teacher mode, memory cards, progress reports and student slots (17 Nov 2026).** Report: [docs/TEACHER-MODE-report.md](docs/TEACHER-MODE-report.md); guide: [docs/teacher-guide.md](docs/teacher-guide.md).
   - Part 1: «kasihan» / «kesian» register note (⚡ 17 cards and line), «Spoken: tapi» on c05 «tetapi / tapi», active Japanese on «tetapkan» / «letupkan», `docs/review/stretch-lines.csv` (635 rows) for the native read.
   - Part 2: 🎓 Teacher mode (Settings, off by default): projector layout from 844×390 to 1920×1080, class launcher on Home, teacher-paced slides (Next, Back, Reveal, numbered choices, translations toggle; → Space PageDown / ← PageUp / 1-4 / R / H / P and clickers), dialogues as a class scene, everything open, class runs that never change learner data, wake lock, full screen, iPhone Home Screen hint. Manifest orientation `any`.

@@ -66,13 +66,15 @@ for their own page (next steps, mistakes to review, weakest words, open question
 
 ## 3. What to try first in class
 
-1. **A chapter dialogue as a scene** (Chapters → 4 → Dialogue): press Next line by line; have pairs read each line aloud
-   before you play it; press H at the end to show all the English.
-2. **⚡ Dialogue reply steps** (Chapters → 4 → ⚡ Dialogue): at each «What does Tanaka say?», the class calls out 1, 2 or 3,
-   you press that number, then R. The usage notes («balut» in ⚡ 8, «kasihan» in ⚡ 17) appear in full under their line.
+1. **A chapter dialogue as a scene** (Chapters → 4 → Dialogue): the first line opens the scene; after that, each line is a
+   reply step, as in the app: at each «What does Tanaka say?» the class calls out 1, 2 or 3 (the wrong replies are other lines
+   of the same dialogue), you press that number, then R (or Next) shows the right reply and adds the line to the scene.
+   Have pairs read each line aloud before you play it; press H at the end to show all the English.
+2. **⚡ Dialogue reply steps** (Chapters → 4 → ⚡ Dialogue): the same, with the ⚡ dialogue's own wrong replies.
+   The usage notes («balut» in ⚡ 8, «kasihan» in ⚡ 17) appear in full under their line.
 3. **⚡ Frames with decoys**: the class tells you the tile order (press the tile numbers), then R. One tile is a decoy.
-4. **Words with translations hidden** (Chapters → n → Words): show the Malay, the class says the meaning, R reveals it
-   with the card note.
+4. **Words with translations hidden** (Chapters → n → Words, or **All chapter words** for every word of the chapter, not
+   only the Sedia Kelas list): show the Malay, the class says the meaning, R reveals it with the card note.
 5. **Cari Benda on the TV**: the class points at the object; you press its number, then R.
 6. **Nombor & Masa → Masa → Explore**: drag the clock hands on screen and have the class say the time; then a Round.
 7. **Laju!** with the 60-second clock on (switch on the launcher) for a team race at the end of the lesson.
