@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "content:check": "node tools/check-content.mjs",
+    "review:fixes": "node tools/review-fixes.mjs",
     "check": "npm run typecheck && npm run test && npm run build",
     "deploy": "npm run build && wrangler deploy",
     "bridge:import": "python3 -I tools/import_hanashishou_bridge.py ../hanashishou"
