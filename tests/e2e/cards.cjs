@@ -135,6 +135,17 @@ async function playRound(page) {
   const browser = await chromium.launch();
   const errors = [];
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, acceptDownloads: true });
+  // Seeded Math.random, as in fun, nombor and stretch: playRound clicks the first option, so with a shuffled list the number of
+  // wrong answers (the "more than 2 mistakes" check) was luck and the suite failed now and then.
+  await ctx.addInitScript(() => {
+    let a = 0x2f6b4f;
+    Math.random = () => {
+      a = (a + 0x6d2b79f5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  });
   const page = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(e.message));
   await seed(page, sam, true);
