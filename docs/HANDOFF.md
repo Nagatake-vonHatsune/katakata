@@ -1,6 +1,6 @@
 # Kata-Kata hand-off
 
-Last updated 30 Nov 2026 (Guru: Cikgu Sensai's class material moves into Kata-Kata, chapter 1 ported, [notes](guru-c01-port.md), [template](guru-template.md); 28 Nov: final polish: Sam's native review, first batch, `npm run review:fixes`, chapter dialogue reply steps and «All chapter words» in class, [report](FINAL-POLISH-report.md); 17 Nov: teacher mode, memory cards, progress reports and student slots, [report](TEACHER-MODE-report.md); Build B3: Sam's answers to the B2 questions, his ⚡ 11/13/15/17/18 fixes, the Jambatan words of placement batch 2, [report](BUILD-B3-report.md); Build B2: rules 7e436f3 and the checker patch, Sam's fixes to the B1 packs, ⚡ 10 to 18, [report](BUILD-B2-report.md); Build B1: Sam's answers to the Build A questions and ⚡ 1 to 3, 5 to 9, [report](BUILD-B1-report.md); Nombor & Masa: Sam's answers applied, [report](NOMBOR-MASA-answers-report.md); rules d8612e5; Build A: 🔥 checkpoints and the ⚡ stage, pilot ⚡ 4, [report](BUILD-A-report.md); Nombor & Masa, a standalone mode for numbers, days, dates, money and time, [report](NOMBOR-MASA-report.md); Stage 2 build step 6c-2 done: rules 909596e, bridge exemption removed, Social Jambatan split, In both, [report](STAGE-2-step6c2-report.md); step 6b: bridge batch in the ledger, Jambatan rebuilt, [report](STAGE-2-step6b-report.md); step 3f: rules sync and one card removed, [report](STAGE-2-step3f-report.md); step 3e: new ledger rows, «tandatangan», the chapter 10 picture game, [report](STAGE-2-step3e-report.md); step 3d [report](STAGE-2-step3d-report.md); step 3c [report](STAGE-2-step3c-report.md); step 3b [report](STAGE-2-c11-c18-report.md); step 3a [report](STAGE-2-c10-report.md)).
+Last updated 30 Nov 2026 (Guru: Cikgu Sensai's class material moves into Kata-Kata, chapter 1 ported, [notes](guru-c01-port.md), [template](guru-template.md); Kata-Kata owns the shared stage rules; Cikgu Sensai frozen, its Python checker retired; four casual register pairs, `ruleProblems`, 195 fixtures, `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied here; 28 Nov: final polish: Sam's native review, first batch, `npm run review:fixes`, chapter dialogue reply steps and «All chapter words» in class, [report](FINAL-POLISH-report.md); 17 Nov: teacher mode, memory cards, progress reports and student slots, [report](TEACHER-MODE-report.md); Build B3: Sam's answers to the B2 questions, his ⚡ 11/13/15/17/18 fixes, the Jambatan words of placement batch 2, [report](BUILD-B3-report.md); Build B2: rules 7e436f3 and the checker patch, Sam's fixes to the B1 packs, ⚡ 10 to 18, [report](BUILD-B2-report.md); Build B1: Sam's answers to the Build A questions and ⚡ 1 to 3, 5 to 9, [report](BUILD-B1-report.md); Nombor & Masa: Sam's answers applied, [report](NOMBOR-MASA-answers-report.md); rules d8612e5; Build A: 🔥 checkpoints and the ⚡ stage, pilot ⚡ 4, [report](BUILD-A-report.md); Nombor & Masa, a standalone mode for numbers, days, dates, money and time, [report](NOMBOR-MASA-report.md); Stage 2 build step 6c-2 done: rules 909596e, bridge exemption removed, Social Jambatan split, In both, [report](STAGE-2-step6c2-report.md); step 6b: bridge batch in the ledger, Jambatan rebuilt, [report](STAGE-2-step6b-report.md); step 3f: rules sync and one card removed, [report](STAGE-2-step3f-report.md); step 3e: new ledger rows, «tandatangan», the chapter 10 picture game, [report](STAGE-2-step3e-report.md); step 3d [report](STAGE-2-step3d-report.md); step 3c [report](STAGE-2-step3c-report.md); step 3b [report](STAGE-2-c11-c18-report.md); step 3a [report](STAGE-2-c10-report.md)).
 Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-1.0.md).
 
 ## State
@@ -17,14 +17,13 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
   (insert_dimension, update_values, read back, `verify`). Promoted Jambatan rows: add their old IDs to `RETIRED_IDS` and `MOVED_CARDS` (`src/core/state.ts`). Build B2 options of `stretch_batch.py plan`: `--only`, `--start` (card numbers after a pack's existing cards), `--promote`, `--origin17`, `--manual`; `merge` joins per-chapter plans for the sheet write and `verify`. Before planning, check every new word against the whole ledger (B2 found «kesan» already at L-0674). A ⚡ dialogue line may carry `note` {en, ja} in the source, shown directly under its own line (Build B3: `lineContext` in `session.ts`; lines that are not reply steps follow the previous answer, or lead the first step). Build B3's ledger batch: `tools/ledger/b3_batch.py plan`, `stretch_batch.py apply`, metfirst + importer `--map`, `b3_batch.py fill` (Jambatan J/K from the importer), then the sheet write and `verify`. A ⚡ source note may set `tag` when the ledger's Affix tag is blank. A retired ⚡ row's card goes in `RETIRED_IDS` and `MOVED_CARDS` (B3: ms-x03-023 → ms-x03-022).
 - Workbook: `content/source/2026-11-13_KataKata_VocabBank_v6.xlsx`, built by `tools/make_vocab_bank_v6.py` (v5 + chapters 10 to 18).
 - Ledger snapshot: `content/ledger/malay-ledger.csv` = the sheet after the Build B3 write-back (L-0001 to L-2034; L-1638 Retired; chapter 18 has no ledger cells). It includes the Nombor & Masa ledger edits of 15 Nov (L-0141 «satu pertiga», L-1410 «hari bulan»); their cards (ms-c03-043, ms-c04-061 note, ms-j-daily-life-52) follow them (`nombor_followups()` in `tools/make_vocab_bank_v6.py`; the Jambatan importer rewrites «haribulan» in that card's quoted example).
-- Affix guard: stage-aware, rules from Cikgu Sensai `7e436f3` with its `.mjs` patch of 17 Nov (lower-case «pasar», X-X reduplication, chapter 17 pairs, ter- superlatives, look-alike roots) (`content/rules/`, 174 fixtures incl. `expect_gaps` / `expect_no_gaps`, `ledger_rows` and `extension`, all agree; no known divergences; 0 flags; Stage 1 findings that do not block: 7 register, 5 ledger gap). ⚡ packs use Kata-Kata's own-chapter extension view (`Checker` option `extension: N`). The checker follows Cikgu Sensai's `language_checks.py` at `a235a35`: a placed row is checked whole from its own chapter, a row with no chapter is never a root and counts as no row in a chaptered unit; the step 6b bridge-batch exemption is gone. It matches two-word disallowed forms («tanda tangan») as Cikgu Sensai's does.
+- Affix guard: stage-aware, rules maintained here since 30 Nov 2026 (origin Cikgu Sensai `7e436f3` and its `.mjs` patch of 17 Nov (lower-case «pasar», X-X reduplication, chapter 17 pairs, ter- superlatives, look-alike roots) (`content/rules/`, 195 fixtures incl. `expect_gaps` / `expect_no_gaps`, `ledger_rows` and `extension`, all agree; there is no other checker to diverge from now; 0 flags; Stage 1 findings that do not block: 7 register, 5 ledger gap). ⚡ packs use Kata-Kata's own-chapter extension view (`Checker` option `extension: N`). The checker began as a port of Cikgu Sensai's `language_checks.py` at `a235a35` (frozen, retired): a placed row is checked whole from its own chapter, a row with no chapter is never a root and counts as no row in a chaptered unit; the step 6b bridge-batch exemption is gone. It matches two-word disallowed forms («tanda tangan») as Cikgu Sensai's does.
 - Jambatan (step 6b): `python3 -I tools/import_hanashishou_bridge.py ../hanashishou` (Hanashishou at `4be57ac`) builds the eight packs from the ledger
   and `content/bridge/hanashishou-metfirst.json` (Hanashishou's audit, remade with `tools/bridge-metfirst.sh ../hanashishou` when the ledger or its scenes
   change). The ledger's card column is the ID registry; a second run is identical, before or after a write-back. `RETIRED_IDS` in the importer lists dropped IDs never to reuse.
   Run it after `import_vocab_bank.py`. Social is split by `SOCIAL_SPLIT` in the importer (every social word must be listed; IDs stay `ms-j-social-NN`; `SPLIT_AGAIN` re-splits a retired scene such as `social-events`; a card no scene meets any more keeps its old note); `--map` now lists every Jambatan row, so `writeback.py plan` also shows place changes, and `"both": "Yes"` in a map entry plans column M (`tools/ledger/wbcalls_cols.py` writes K or M runs). Jambatan rows with no chapter are no roots for the checker (the shared rule).
-- Kata-Kata's half of Stage 2 (build step 3) is finished. Next: Cikgu Sensai step 4 (suites c10 to c17, step 5 chapter 18) and
-  Hanashishou step 6; Cikgu Sensai should refresh `curriculum/reference/katakata/` with `c10.json` to `c18.json` and the ledger
-  copy (this repo does not edit it). Open questions for Sam: [STAGE-2-step3e-report.md](STAGE-2-step3e-report.md) section 11.
+- Kata-Kata's half of Stage 2 (build step 3) is finished. Cikgu Sensai is frozen (30 Nov 2026) and will not do its steps 4 and 5; Hanashishou step 6 is
+  outside this repo. Nobody refreshes `curriculum/reference/katakata/` in Cikgu Sensai any more. Open questions for Sam: [STAGE-2-step3e-report.md](STAGE-2-step3e-report.md) section 11.
 - Practice words (ledger place «Kata-Kata practice pool (not core)») live in a Dunia scene that primes Ch18 (`kata-biasa`, world Latihan,
   override key `practice_scenes`): the guard reads placement from the place column, so such rows need a ChN in their place to be used in a pack.
 
@@ -40,8 +39,9 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
   (format `content/schema/guru.schema.json`, checks `tools/guru-check.mjs` inside `content:check`, ‹mention› sources in
   `content/guru/mentions.json`), shown in teacher mode at `#/guru` (`src/views/guru.ts`, data `src/core/guru.ts`, lazy chunk
   `virtual:katakata-guru`; the teacher menu's 📘 button). Chapter 1 is ported ([guru-c01-port.md](guru-c01-port.md)). Next: chapters 2
-  to 18, one PR each, by [guru-template.md](guru-template.md) (`tools/guru/dump_cikgu.py` dumps a Cikgu unit). Ask Sam where the
-  Stage 1 and Stage 2 reviews and tests go. A print export comes later: keep the data plain and ordered. The shared stage rules
+  to 18, one PR each, by [guru-template.md](guru-template.md) (`tools/guru/dump_cikgu.py` dumps a Cikgu unit). The Stage 1 and Stage 2
+  reviews and tests get their own Guru entries (`content/guru/ms/stage1.json` after c09, `stage2.json` after c18; the 48/80 pass mark is teacher
+  guidance, not a gate; Sam, 30 Nov 2026). A print export comes later: keep the data plain and ordered. The shared stage rules
   in `content/rules/` are now Kata-Kata's (AGENTS.md rule 5); Cikgu Sensai's `curriculum/reference/katakata/` is not refreshed any more.
 - Checks: `npm run check && node tests/e2e/smoke.cjs && node tests/e2e/fun.cjs && node tests/e2e/nombor.cjs && node tests/e2e/stretch.cjs && node tests/e2e/teacher.cjs && node tests/e2e/cards.cjs && node tests/e2e/guru.cjs` (against `vite preview --port 4173`).
 
@@ -49,9 +49,9 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 
 - Nombor & Masa: all section 4 questions answered and applied. Journal rows 226 and 227 are for Sam to close; Hanashishou's scenes still write «haribulan» (its next sync). Kamus Dewan and the UKM kit still not read from a session.
 
-- **⚡ stage: every chapter has one** (Build B2, [report](BUILD-B2-report.md)); Sam's B2 answers applied in Build B3 ([report](BUILD-B3-report.md)). Open: the native read (B1 section 8, B2 section 10, B3 section 11; every ⚡ string is in [review/stretch-lines.csv](review/stretch-lines.csv), remade by `python3 -I tools/export_stretch_review.py`), the four casual register pairs for Cikgu Sensai's rules (B3 section 8). Closed 17 Nov 2026 ([TEACHER-MODE-report.md](TEACHER-MODE-report.md) Part 1): «hai» / «helo» (not needed, Sam); c05 «tetapi / tapi» now has a «Spoken: tapi» note, so later content may use «tapi»; the Japanese on «tetapkan» / «letupkan» is active (定める、決める; 爆破する; the ledger sheet's D1865 and D1898 still need the same edit); the «kasihan» / «kesian» register note on both ⚡ 17 cards and the «Kesian dia! …» line. What is still needed before class use: B3 section 12. «⚡ soon» no longer shows anywhere (every chapter has a pack); the code stays for a future chapter.
+- **⚡ stage: every chapter has one** (Build B2, [report](BUILD-B2-report.md)); Sam's B2 answers applied in Build B3 ([report](BUILD-B3-report.md)). Open: the native read (B1 section 8, B2 section 10, B3 section 11; every ⚡ string is in [review/stretch-lines.csv](review/stretch-lines.csv), remade by `python3 -I tools/export_stretch_review.py`), the four casual register pairs are in the rules since 30 Nov 2026 (B3 section 8; see Rules below). Closed 17 Nov 2026 ([TEACHER-MODE-report.md](TEACHER-MODE-report.md) Part 1): «hai» / «helo» (not needed, Sam); c05 «tetapi / tapi» now has a «Spoken: tapi» note, so later content may use «tapi»; the Japanese on «tetapkan» / «letupkan» is active (定める、決める; 爆破する; the ledger sheet's D1865 and D1898 still need the same edit); the «kasihan» / «kesian» register note on both ⚡ 17 cards and the «Kesian dia! …» line. What is still needed before class use: B3 section 12. «⚡ soon» no longer shows anywhere (every chapter has a pack); the code stays for a future chapter.
 - Look at the four Social Jambatan scenes on a phone; Sam may move words between them (`SOCIAL_SPLIT`; the Parties / Music split is Claude's draft). Open questions: [STAGE-2-step6c2-report.md](STAGE-2-step6c2-report.md) (L-1308 and L-1309 In both; the rule 1 deviation).
-- ~~Cikgu Sensai should refresh its ledger copy~~ (Cikgu Sensai frozen 30 Nov 2026: no refresh). Hanashishou's audit should read «ChN (extension)» rows like practice-pool rows, and its prep list loses the promoted words.
+- Hanashishou's audit should read «ChN (extension)» rows like practice-pool rows, and its prep list loses the promoted words.
 - The end-of-project Kamus Dewan and native Japanese checks (the step 3e notes, the picture-scene and practice-pool drafts included).
 - Look at the chapter 10 picture scene on a phone (20 objects; the emoji are Claude's choices; never seen on screen, see the step 3e report section 10).
 - Chapters 11 to 18 get a picture scene only if the plan names one (it names none).
@@ -64,10 +64,9 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 
 ### 0. Read first
 
-1. Cikgu Sensai (read only; never edit it): `docs/stage-2-plan.md` for the chapter's unit tables (section 2), its row in the
+1. This repo's `docs/stage-2-plan.md` (copied from Cikgu Sensai, now frozen) for the chapter's unit tables (section 2), its row in the
    section 3 affix table, its section 5 scene, and its revision anchors ("Revision, recognition and deferred candidates");
-   `docs/stage-2-decisions.md`; the newest `docs/STAGE-2-*` report and `HANDOFF.md`. Check whether `curriculum/stage-rules.json`
-   changed since `909596e` (see "Rules" below; last copied from `7e436f3`, 174 fixtures).
+   `docs/stage-2-decisions.md`. Cikgu Sensai's own `docs/STAGE-2-*` reports and `HANDOFF.md` stay in its archived repository.
 2. This repo: this file, the newest chapter function in `tools/make_vocab_bank_v6.py` (`ch17`; `ch18` for a review chapter),
    `content/ms/kelas/c17.json`.
 
@@ -141,7 +140,7 @@ node tests/e2e/smoke.cjs && node tests/e2e/fun.cjs
 - `tests/e2e/fun.cjs` seeds `Math.random`, so the practice run is the same every time (it used to need one lucky first-option
   click in 25 steps). A failure now means the content or the app changed.
 - The checker also reads written «-lah» joined to a word («takpelah») from chapter 17: a Kata-Kata addition (`tools/stage-rules.mjs`,
-  tests in `tests/unit/stage-rules.test.ts`), not in Cikgu Sensai's Python checker.
+  tests in `tests/unit/stage-rules.test.ts`); Cikgu Sensai's Python checker never had it.
 - Update `tests/unit/core.test.ts` ("ships the … chapters") with the new chapter number or scene count.
 - Cards added after a chapter was finished (a later ledger batch) go in `STEP3E` (or a new dict like it) in `tools/make_vocab_bank_v6.py`, called at the end
   of the chapter's card loop, so no existing card ID moves. Dunia scenes are built in `dunia_3e(b)` (after the chapters, before `mark_seen_twins`);
@@ -175,13 +174,22 @@ node tests/e2e/smoke.cjs && node tests/e2e/fun.cjs
 
 ## Rules (`content/rules/`)
 
-- The three JSON files were copied from Cikgu Sensai at the commit in `SOURCE.json` (`7e436f3`). Cikgu Sensai is frozen (30 Nov 2026),
-  so they are Kata-Kata's now. Never edit them to make content pass. A rule change needs Sam's approval and a fixture case
-  (AGENTS.md rule 5); then update the SHA-256 values in `SOURCE.json` and run `npm run check` (the fixtures test runs every case).
-- To compare with the Python checker after a change: run Cikgu Sensai's `language_checks.Checker` with a temporary root whose
-  `curriculum/reference/katakata/` holds this repo's ledger snapshot and `content/ms/kelas/c*.json`, on the fixture cases
-  (`tests/test_stage_rules.py`'s `run_case`) and on the segments `tools/affix-guard.mjs` `packSegments` builds. The results must
-  have identical violation keys.
+Kata-Kata maintains the shared stage rules since 30 Nov 2026 (Sam: Cikgu Sensai is frozen and archived; its Python checker is retired). `SOURCE.json` says
+"maintained here" and records the origin (Cikgu Sensai `7e436f3`; its files at `d612d1d` were byte-identical when this repo took over).
+
+- Four files: `stage-rules.json` (rules), `stage-rules-fixtures.json` (cases), `malay-roots.json` (Sam's look-alike roots, equal to `lookalike_roots.sam_local`),
+  `malay-proper-nouns.json`. Edit them here. A rule change needs Sam's approval, a fixture for it (standard passes, the failing case fails) and a line in `sources`
+  of `stage-rules.json`; never edit a rule to make content pass. There is no hash lock: the check is the fixtures plus the ledger check below.
+- `tests/unit/stage-rules.test.ts` runs every fixture (195 on 30 Nov 2026; the test asserts the count, so change it when you add cases) and checks the rule data
+  against the ledger with `ruleProblems()` in `tools/stage-rules.mjs`, which `npm run content:check` also runs: each whole word is the first ledger row of its form at
+  the chapter the rule says (`whole_words`); each `ter_superlatives` form is a chapter 6 whole word, has no live ledger row, or has only «Ch6 (extension)» rows
+  («terbaru» L-1779, «tertinggi» L-1780); `malay-roots.json` equals `lookalike_roots.sam_local`.
+- Register pairs may carry `except`: phrases removed before the spoken form is looked for («mak cik», the title in L-0035, for «mak»). The spoken label counts only
+  for the whole word (a note saying "spoken" about «makan» does not label «mak»).
+- Casual pairs from chapter 17 (30 Nov 2026): kasihan / kesian, semakin / makin, emak / mak, mengantuk / ngantuk (standard first, spoken marked). Their ledger rows are
+  Ch17 (extension) (L-2028 to L-2034, L-0768); the ⚡ 17 pack teaches each standard card before its spoken card.
+- Held for the end-of-project review (not decided): «takkan» (its pair exists; the -kan shape test still needs a ledger row to pass it in core content) and «kira-kira».
+- Rules history before 30 Nov 2026 lives in Cikgu Sensai's frozen repository (`HANDOFF.md`, `docs/STAGE-2-*`) and this repo's CHANGELOG.
 
 ## Open items
 

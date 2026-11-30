@@ -12,8 +12,8 @@
 5. **The shared stage rules in `content/rules/` change only with Sam's approval and a fixture.** The rules are the Malay
    affix gates, register pairs, disallowed forms and the rest that every pack and Guru file is checked against. Cikgu Sensai is
    frozen (30 Nov 2026), so Kata-Kata now holds them: a change needs Sam's approval (written down in HANDOFF.md), a new or
-   changed case in `content/rules/stage-rules-fixtures.json` that shows it, updated SHA-256 values in
-   `content/rules/SOURCE.json`, and `npm run check` passing. Never edit a rule to make content pass: change the content.
+   changed case in `content/rules/stage-rules-fixtures.json` that shows it, a line in `sources` of `stage-rules.json`, and
+   `npm run check` passing (there is no hash lock). Never edit a rule to make content pass: change the content.
 6. **No new ledger rows without Sam.** If a word you need has no ledger row, or its row is placed in a later chapter, rewrite the
    line or list the word for Sam (and Claude) in your report. The ledger sheet is Sam's.
 7. **Malay is Malaysian standard as in Kamus Dewan, never Indonesian.** Standard forms first, spoken forms marked. Japanese is a

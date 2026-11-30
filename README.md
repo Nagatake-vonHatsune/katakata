@@ -69,10 +69,10 @@ affix_tag, note, links[], scene, chapter, image`.
   The Dunia tab may carry a `Note` column (one line per card, e.g. the festival notes).
 - Content checks (also run by `npm run build` and CI): `npm run content:check`
   - schema check on every pack
-  - stage-aware affix guard: the rules (affix gates, whole words, look-alike roots, register pairs, Indonesian forms) are an
-    unedited copy of Cikgu Sensai's `curriculum/stage-rules.json` in `content/rules/` (source commit in `SOURCE.json`), read by
-    `tools/stage-rules.mjs`. Every text is checked at its own chapter; chunk exemptions count only from their own chapter.
-    Stage 2 packs (chapter 10 on) and ⚡ packs must also use only ledger words placed by their chapter. The 174 shared fixtures run
+  - stage-aware affix guard: the rules (affix gates, whole words, look-alike roots, register pairs, Indonesian forms) are
+    maintained here in `content/rules/` (since 30 Nov 2026; origin Cikgu Sensai `7e436f3`, see `SOURCE.json`), read by
+    `tools/stage-rules.mjs`, which also checks the rule data against the ledger (whole words, ter- superlatives, `malay-roots.json`). Every text is checked at its own chapter; chunk exemptions count only from their own chapter.
+    Stage 2 packs (chapter 10 on) and ⚡ packs must also use only ledger words placed by their chapter. The 195 fixtures run
     in the unit tests. Check a line before writing it: `node tools/stage-check.mjs 10 "Pukul berapa kita bertolak?"`
   - link check (targets exist; pair links only to same or earlier chapter)
 - ⚡ stages: `content/ms/stretch/xNN.json` (kind `stretch`), built by `python3 -I tools/build_stretch.py N` from the ledger

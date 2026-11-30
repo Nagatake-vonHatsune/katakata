@@ -2589,6 +2589,658 @@
     }
    ],
    "check": "affix"
+  },
+  {
+   "id": "register-ch17-kasihan-standard-alone-passes",
+   "why": "the standard «kasihan» passes alone in chapter 17 (its spoken «kesian» is not read inside it)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-kasihan-1",
+     "Malay": "kasihan",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "kasihan"
+   ],
+   "segments": [
+    {
+     "text": "Kasihan dia.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-kesian-without-standard-fails",
+   "why": "spoken «kesian» (standard «kasihan») in chapter 17 with no earlier teaching of «kasihan»",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-kasihan-1",
+     "Malay": "kasihan",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-kasihan-2",
+     "Malay": "kesian",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Kesian dia.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-kesian-standard-first-and-labelled-passes",
+   "why": "«kasihan» taught first, then «kesian» with the explicit spoken label, then used",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-kasihan-1",
+     "Malay": "kasihan",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-kasihan-2",
+     "Malay": "kesian",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "kasihan",
+    "kesian"
+   ],
+   "segments": [
+    {
+     "text": "kasihan",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "kesian",
+     "chapter": 17,
+     "kind": "vocabulary",
+     "source_text": "«kasihan» (spoken: «kesian»)"
+    },
+    {
+     "text": "Kesian dia.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-kesian-unlabelled-fails",
+   "why": "«kasihan» taught first, but «kesian» is taught with no spoken label",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-kasihan-1",
+     "Malay": "kasihan",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-kasihan-2",
+     "Malay": "kesian",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "kasihan",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "kesian",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "Kesian dia.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-semakin-standard-alone-passes",
+   "why": "the standard «semakin» passes alone in chapter 17 (its spoken «makin» is not read inside it)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-semakin-1",
+     "Malay": "semakin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "lex"
+    }
+   ],
+   "expect_no_gaps": [
+    "semakin"
+   ],
+   "segments": [
+    {
+     "text": "Bahasa Melayu saya semakin baik.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-makin-without-standard-fails",
+   "why": "spoken «makin» (standard «semakin») in chapter 17 with no earlier teaching of «semakin»",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-semakin-1",
+     "Malay": "semakin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "lex"
+    },
+    {
+     "ID": "X-RG-semakin-2",
+     "Malay": "makin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Bahasa Melayu saya makin baik.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-makin-standard-first-and-labelled-passes",
+   "why": "«semakin» taught first, then «makin» with the explicit spoken label, then used",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-semakin-1",
+     "Malay": "semakin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "lex"
+    },
+    {
+     "ID": "X-RG-semakin-2",
+     "Malay": "makin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "semakin",
+    "makin"
+   ],
+   "segments": [
+    {
+     "text": "semakin",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "makin",
+     "chapter": 17,
+     "kind": "vocabulary",
+     "source_text": "«semakin» (spoken: «makin»)"
+    },
+    {
+     "text": "Bahasa Melayu saya makin baik.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-makin-unlabelled-fails",
+   "why": "«semakin» taught first, but «makin» is taught with no spoken label",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-semakin-1",
+     "Malay": "semakin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "lex"
+    },
+    {
+     "ID": "X-RG-semakin-2",
+     "Malay": "makin",
+     "Kata-Kata place": "Ch17",
+     "POS": "adv",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "semakin",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "makin",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "Bahasa Melayu saya makin baik.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-emak-standard-alone-passes",
+   "why": "the standard «emak» passes alone in chapter 17 (its spoken «mak» is not read inside it)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "emak"
+   ],
+   "segments": [
+    {
+     "text": "Emak saya ada di rumah.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-mak-without-standard-fails",
+   "why": "spoken «mak» (standard «emak») in chapter 17 with no earlier teaching of «emak»",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Mak saya ada di rumah.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-mak-standard-first-and-labelled-passes",
+   "why": "«emak» taught first, then «mak» with the explicit spoken label, then used",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "emak",
+    "mak"
+   ],
+   "segments": [
+    {
+     "text": "emak",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "mak",
+     "chapter": 17,
+     "kind": "vocabulary",
+     "source_text": "«emak» (spoken: «mak»)"
+    },
+    {
+     "text": "Mak saya ada di rumah.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-mak-unlabelled-fails",
+   "why": "«emak» taught first, but «mak» is taught with no spoken label",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "emak",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "mak",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "Mak saya ada di rumah.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-mengantuk-standard-alone-passes",
+   "why": "the standard «mengantuk» passes alone in chapter 17 (its spoken «ngantuk» is not read inside it)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-mengantuk-1",
+     "Malay": "mengantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "meN-"
+    }
+   ],
+   "expect_no_gaps": [
+    "mengantuk"
+   ],
+   "segments": [
+    {
+     "text": "Saya mengantuk.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-ngantuk-without-standard-fails",
+   "why": "spoken «ngantuk» (standard «mengantuk») in chapter 17 with no earlier teaching of «mengantuk»",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-mengantuk-1",
+     "Malay": "mengantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "meN-"
+    },
+    {
+     "ID": "X-RG-mengantuk-2",
+     "Malay": "ngantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Saya ngantuk.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-ngantuk-standard-first-and-labelled-passes",
+   "why": "«mengantuk» taught first, then «ngantuk» with the explicit spoken label, then used",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-mengantuk-1",
+     "Malay": "mengantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "meN-"
+    },
+    {
+     "ID": "X-RG-mengantuk-2",
+     "Malay": "ngantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "mengantuk",
+    "ngantuk"
+   ],
+   "segments": [
+    {
+     "text": "mengantuk",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "ngantuk",
+     "chapter": 17,
+     "kind": "vocabulary",
+     "source_text": "«mengantuk» (spoken: «ngantuk»)"
+    },
+    {
+     "text": "Saya ngantuk.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-ngantuk-unlabelled-fails",
+   "why": "«mengantuk» taught first, but «ngantuk» is taught with no spoken label",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-mengantuk-1",
+     "Malay": "mengantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "meN-"
+    },
+    {
+     "ID": "X-RG-mengantuk-2",
+     "Malay": "ngantuk",
+     "Kata-Kata place": "Ch17",
+     "POS": "adj",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "mengantuk",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "ngantuk",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "Saya ngantuk.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-mak-cik-title-passes",
+   "why": "«mak cik» is a title (L-0035, placed Ch1), not the spoken «mak»: no register violation in chapter 17, with «emak» never taught",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "expect_no_gaps": [
+    "mak cik"
+   ],
+   "segments": [
+    {
+     "text": "Mak cik saya ada di rumah.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-mak-cik-does-not-excuse-a-bare-mak-fails",
+   "why": "the except only covers «mak cik»: a bare «mak» in the same line still needs «emak» first",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Mak cik, mak saya ada di rumah.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-mak-is-not-read-inside-other-words-passes",
+   "why": "«mak» is a whole word: «makan», «makanan» and «emak» do not contain the spoken form",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Saya makan makanan di rumah emak.",
+     "chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "register-ch17-spoken-label-needs-the-whole-word-fails",
+   "why": "a teaching line that says «spoken» about «makan» does not label «mak»: the label is for the whole word",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-RG-emak-1",
+     "Malay": "emak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    },
+    {
+     "ID": "X-RG-emak-2",
+     "Malay": "mak",
+     "Kata-Kata place": "Ch17",
+     "POS": "noun",
+     "Affix tag": "root"
+    }
+   ],
+   "segments": [
+    {
+     "text": "emak",
+     "chapter": 17,
+     "kind": "vocabulary"
+    },
+    {
+     "text": "makan",
+     "chapter": 17,
+     "kind": "vocabulary",
+     "source_text": "«makan» (spoken: «makan»)"
+    },
+    {
+     "text": "Mak saya ada di rumah.",
+     "chapter": 17
+    }
+   ],
+   "check": "register"
+  },
+  {
+   "id": "register-ch17-casual-pairs-do-not-apply-before-17",
+   "why": "the four casual pairs (kesian, makin, mak, ngantuk) are read from chapter 17: in chapter 16 they raise no register violation",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "Kesian dia. Dia makin baik. Mak saya ngantuk.",
+     "chapter": 16
+    }
+   ]
   }
  ]
 }

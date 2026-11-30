@@ -3,8 +3,8 @@
 Usage (from the repo root):
     python3 -I tools/make_vocab_bank_v6.py <v5.xlsx> <out-v6.xlsx> [--through N] [--map out.json]
 
-Source of each chapter: Cikgu Sensai's docs/stage-2-plan.md (unit word tables, section 3 affix rules,
-section 5 scenes) and docs/stage-2-decisions.md (Sam's answers, 13 Nov 2026). The Malay ledger is the
+Source of each chapter: docs/stage-2-plan.md (unit word tables, section 3 affix rules,
+section 5 scenes) and docs/stage-2-decisions.md (Sam's answers, 13 Nov 2026), both copied here from Cikgu Sensai on 30 Nov 2026. The Malay ledger is the
 source of truth: every class card takes its ledger row's Malay, meanings (English and the draft Japanese),
 part of speech and affix tag. The script always starts from the ledger snapshot in git LEDGER_BASELINE
 (the sync of the sheet after Cikgu Sensai's Stage 2 ledger writes), so a re-run gives the same result.

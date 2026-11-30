@@ -76,10 +76,12 @@ function lines(ls: GLine[], cls = 'guru-lines'): HTMLElement {
   );
 }
 
-function sheet(s: GSheet): HTMLElement {
+function sheet(s: GSheet, titleKey?: string): HTMLElement {
+  const label = titleKey ? t(titleKey) : '';
+  const own = label && label !== titleKey ? { en: label, ja: label } : s.title;
   return item(
     s.id,
-    s.title,
+    own,
     s,
     [s.goal ? h('p', { class: 'guru-goal' }, '🎯 ', txt(s.goal, 'span')) : null, ...s.sections.map((sec) => h('section', { class: 'guru-sub' }, h('h4', null, pick(sec.heading, readLang())), sec.lines.map((l) => txt(l, 'p'))))],
     keyLines(s.key),
@@ -301,7 +303,7 @@ function testSection(g: GuruChapter): HTMLElement[] {
     ['speaking', ['speaking']],
   ];
   return [
-    ...g.review.map(sheet),
+    ...g.review.map((x) => sheet(x)),
     ...g.tests.map((tst) => item(
       tst.id,
       tst.title,
@@ -443,7 +445,7 @@ const RENDER: Record<GuruSection, (g: GuruChapter, go: (s: GuruSection, id?: str
   tasks: tasksSection,
   culture: cultureSection,
   test: testSection,
-  skills: (g) => g.skills.map(sheet),
+  skills: (g) => g.skills.map((s) => sheet(s, `guru.skills.${s.id}`)),
   fast: fastSection,
 };
 

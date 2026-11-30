@@ -64,8 +64,8 @@ their sources in `content/guru/mentions.json`. Nothing was added to the ledger.
 
 ## Unsure, for Sam
 
-- **Test time.** The test component says 20 minutes, its explainer says "a ten-minute check", and Block D gives it 10 minutes
-  (15 to 25). Kept as in Cikgu Sensai.
+- **Test time.** Cikgu Sensai's test component says 20 minutes, its explainer says "a ten-minute check", and Block D gives it 10
+  minutes (15 to 25). Set to 10 everywhere (Sam, 30 Nov 2026).
 - **Pronunciation notes** stay marked unverified ("Sam to confirm before teaching"), as in Cikgu.
 - **Culture sources** are Kata-Kata card notes and ledger meanings only; not checked against Kamus Dewan. Sam's own etymology
   notes were never supplied.

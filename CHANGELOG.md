@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Kata-Kata owns the shared stage rules (30 Nov 2026).** Cikgu Sensai is frozen and archived; its Python checker is retired. Report: [docs/RULES-OWNER-report.md](docs/RULES-OWNER-report.md).
+  - `content/rules/SOURCE.json` says "maintained here" (origin Cikgu Sensai `7e436f3`); the hash-lock test is a normal fixtures test; headers of `tools/stage-rules.mjs` and `tools/affix-guard.mjs` and HANDOFF's Rules section say so.
+  - Two Cikgu Sensai checks ported (`ruleProblems()` in `tools/stage-rules.mjs`, run by `npm run content:check` and the unit tests): whole words match the ledger; `content/rules/malay-roots.json` equals `lookalike_roots.sam_local`. Both pass on L-2034. The ter- superlative part of the whole-words check accepts «terbaru» (L-1779) and «tertinggi» (L-1780), which have «Ch6 (extension)» rows of their own; no rule or ledger change.
+  - Four casual register pairs from chapter 17: kasihan / kesian, semakin / makin, emak / mak, mengantuk / ngantuk (standard first). «mak cik» is a title (`except`); the spoken label now counts for the whole word only.
+  - Fixtures 174 to 195 (21 new); unit tests 261 to 272.
+  - `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied from Cikgu Sensai `d612d1d`.
+
 - **Guru: Cikgu Sensai's class material moves into Kata-Kata (30 Nov 2026).** Notes: [docs/guru-c01-port.md](docs/guru-c01-port.md); template: [docs/guru-template.md](docs/guru-template.md).
   - `AGENTS.md`: read HANDOFF first; structural changes on a branch with a PR; content-only changes may go to main; new chapter material by PR for Claude's review; `content/rules/` only with Sam's approval and a fixture.
   - Format `katakata.guru/1` (`content/schema/guru.schema.json`): can-do goals, 45-minute A to E blocks (and units), grammar notes and Q&A on frame IDs, example sentences on card IDs, drills with keys, model conversation (gapped and changed facts), teacher-read listening scripts, reading, writing, review and skills blocks, task cards, culture notes with named sources, unit tests with keys, the fast-course pack. `tools/guru-check.mjs` in `content:check` (all stage-rule checks blocking).

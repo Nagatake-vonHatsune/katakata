@@ -1,17 +1,19 @@
-// Stage-aware Malay checks: a JavaScript port of Cikgu Sensai's `language_checks.py` Checker
-// (affix gates, whole words, look-alike roots, register pairs, particles, disallowed forms).
+// Stage-aware Malay checks: affix gates, whole words, look-alike roots, register pairs, particles, disallowed forms.
 //
-// The rules are data, shared with Cikgu Sensai: content/rules/stage-rules.json is an unedited copy of
-// Cikgu Sensai's curriculum/stage-rules.json (the commit is recorded in content/rules/SOURCE.json).
-// Never edit the rules to make content pass. Cikgu Sensai is frozen (30 Nov 2026): a rule change is made here, with Sam's approval
-// and a fixture case (AGENTS.md, rule 5).
+// Kata-Kata owns this checker and its rules (Sam, 30 Nov 2026). It began as a JavaScript port of Cikgu Sensai's
+// `language_checks.py` Checker (rules commit 7e436f3); Cikgu Sensai is frozen and its Python checker is retired,
+// so this file is the only checker.
 //
-// Differences from the Python reader, by design (Kata-Kata has its own data):
-// - the ledger is Kata-Kata's snapshot (content/ledger/malay-ledger.csv), not Cikgu Sensai's copy;
+// The rules are data, edited here: content/rules/stage-rules.json (rules), stage-rules-fixtures.json (the cases
+// tests/unit/stage-rules.test.ts runs), malay-roots.json (Sam's look-alike roots, equal to
+// lookalike_roots.sam_local) and malay-proper-nouns.json. content/rules/SOURCE.json records the origin. A rule
+// change needs Sam's approval and a fixture; never edit a rule to make content pass.
+// `ruleProblems()` below keeps the rule data consistent with the ledger (npm run content:check, unit tests).
+//
+// Data it reads:
+// - the ledger is Kata-Kata's snapshot (content/ledger/malay-ledger.csv);
 // - the "pinned chapter files" are Kata-Kata's own Kelas packs (content/ms/kelas/cNN.json);
 // - there is no mentions file (Kata-Kata has no ‹…› mention spans); callers may pass one.
-// Everything else follows the Python line by line, so both give the same verdicts on the shared fixtures
-// (content/rules/stage-rules-fixtures.json, run by tests/unit/stage-rules.test.ts).
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -173,7 +175,7 @@ export class Checker {
     }
     this.gates = Object.fromEntries(rules.affix_gates.map((g) => [g.family, g.chapter]));
     this.disallowed = { ...rules.disallowed_forms };
-    this.pairs = rules.register_pairs.map((p) => [p.spoken, p.standard, p.from_chapter]);
+    this.pairs = rules.register_pairs.map((p) => [p.spoken, p.standard, p.from_chapter, p.except ?? []]);
     this.particles = rules.particles.map((p) => p.form);
     this.notParticle = new Set(rules.particles.flatMap((p) => p.not_particle ?? []));
     this.wholeWords = rules.whole_words.map((w) => [w.form, w.chapter]);
@@ -335,9 +337,11 @@ export class Checker {
         if ((parts.has(bad) || (bad.includes(' ') && new RegExp(`(?<![\\w-])${esc(bad)}(?![\\w-])`).test(text))) && !note)
           add(violations, s, 'malaysian-form', bad, `Disallowed (Indonesian) form; use ${good}`);
       if (kind === 'mention') continue;
-      for (const [spoken, standard, first] of ck.pairs) {
+      for (const [spoken, standard, first, except] of ck.pairs) {
         if (ch !== null && ch < first) continue;
-        if (wordRe(spoken).test(text)) {
+        // A phrase listed in the pair's except (the title «mak cik» for «mak») is not the spoken form.
+        const own = except.reduce((t, phrase) => t.replace(new RegExp(wordRe(phrase).source, 'g'), ' '), text);
+        if (wordRe(spoken).test(own)) {
           if (!seenStandard.has(`${seq}|${standard}`)) add(violations, s, 'register', spoken, `Standard ${standard} has no earlier target-language teaching occurrence.`);
           if (!labelled.has(`${seq}|${spoken}`) && !/\bspoken\b/i.test(sourceText)) add(violations, s, 'register', spoken, 'Spoken form lacks an explicit spoken label in prior teaching.');
         }
@@ -413,7 +417,7 @@ export class Checker {
       if (kind === 'vocabulary' || kind === 'model') {
         for (const [spoken, standard] of ck.pairs) {
           if (wordRe(standard).test(text)) seenStandard.add(`${seq}|${standard}`);
-          if (text.includes(spoken) && /\bspoken\b/i.test(sourceText)) labelled.add(`${seq}|${spoken}`);
+          if (wordRe(spoken).test(text) && /\bspoken\b/i.test(sourceText)) labelled.add(`${seq}|${spoken}`);
         }
       }
     }
@@ -459,4 +463,43 @@ export function fixtureAgrees(c, result) {
   const gaps = new Set(Object.values(result.ledger_gaps).map((e) => e.term));
   const ok = c.expect === 'pass' ? v.length === 0 : v.some((e) => e.check === c.check);
   return ok && (c.expect_gaps ?? []).every((t) => gaps.has(t)) && !(c.expect_no_gaps ?? []).some((t) => gaps.has(t));
+}
+
+/**
+ * Consistency of the rule data with the ledger (ported from Cikgu Sensai's test_whole_words_match_the_ledger and
+ * test_local_roots_are_shared; run by `npm run content:check` and tests/unit/stage-rules.test.ts). Returns problem strings; empty = consistent.
+ * - Every whole word is the first ledger row of its form, and that row's chapter (from the place column) is the whole word's chapter.
+ * - Every ter_superlatives form is either a chapter 6 whole word, or has no live ledger row, or only live rows placed at chapter 6 as
+ *   «Ch6 (extension)» (terbaru L-1779 and tertinggi L-1780: Sam's ⚡ 6 words, read as ter- + baru / tinggi in core content).
+ *   Rows placed anywhere else, or at core chapter 6 without a whole_words entry, are a rule/ledger mismatch.
+ * - malay-roots.json equals lookalike_roots.sam_local.
+ * @param {{rules?: any, roots?: string[], ledger?: any[], checker?: Checker}} [opts]
+ */
+export function ruleProblems(opts = {}) {
+  const rules = opts.rules ?? loadRules().rules;
+  const ledger = opts.ledger ?? loadLedger();
+  const checker = opts.checker ?? new Checker({ rules, ledger });
+  const roots = opts.roots ?? readJson(join(ROOT, 'content', 'rules', 'malay-roots.json')).roots;
+  const byId = new Map(ledger.map((r) => [r.ID, r]));
+  const problems = [];
+  for (const w of rules.whole_words) {
+    const row = byId.get(w.ledger_id);
+    if (!row) { problems.push(`whole word «${w.form}»: ledger ${w.ledger_id} does not exist`); continue; }
+    const first = checker.rowsOf(w.form)[0];
+    if (first?.ID !== w.ledger_id) problems.push(`whole word «${w.form}»: its first ledger row is ${first?.ID ?? 'none'}, not ${w.ledger_id}`);
+    const chapter = placedChapter(row['Kata-Kata place']);
+    if (chapter !== w.chapter) problems.push(`whole word «${w.form}»: ${w.ledger_id} is placed at chapter ${chapter ?? 'none'} («${row['Kata-Kata place']}»), the rule says ${w.chapter}`);
+  }
+  const six = new Set(rules.whole_words.filter((w) => w.chapter === 6).map((w) => w.form));
+  for (const form of rules.ter_superlatives) {
+    if (six.has(form)) continue;
+    for (const r of checker.rowsOf(form).filter((x) => x['Review status'] !== 'Retired'))
+      if (placedChapter(r['Kata-Kata place']) !== 6 || !isExtensionPlace(r['Kata-Kata place']))
+        problems.push(`ter- superlative «${form}»: ledger ${r.ID} is placed «${r['Kata-Kata place']}»; a superlative with its own row must be a chapter 6 whole word or a «Ch6 (extension)» row`);
+  }
+  const sam = [...rules.lookalike_roots.sam_local].sort();
+  const file = [...roots].sort();
+  if (JSON.stringify(sam) !== JSON.stringify(file))
+    problems.push(`malay-roots.json (${file.join(' ')}) is not equal to lookalike_roots.sam_local (${sam.join(' ')})`);
+  return problems;
 }

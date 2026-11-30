@@ -21,8 +21,10 @@ session and per pull request (AGENTS.md rule 4).
 | 13 to 17 | `ms_c13` … `ms_c17` | 1 each | |
 | 18 | `ms_c18` (two UNITs) and `stage2.py`, `stage2_test_a.py`, `stage2_test_b.py` | review chapter | |
 
-The fast-course packs are in `suite/fast.py` (`PACKS`, one per chapter). Ask Sam where the Stage 1 and Stage 2 reviews and tests
-should go (chapter 9 and 18 Guru files, or a file of their own) before porting them.
+The fast-course packs are in `suite/fast.py` (`PACKS`, one per chapter). The Stage 1 and Stage 2 reviews and tests go in their own Guru
+entries (Sam, 30 Nov 2026): `content/guru/ms/stage1.json` after chapter 9 (c09) and `content/guru/ms/stage2.json` after chapter 18 (c18), not inside
+the chapter files. The pass mark (48 of 80) is teacher guidance shown with the test, not a gate: nothing in the app blocks on it. The
+loader, schema and routes do not support a stage entry yet; add that (a structural change, pull request) when porting the first one.
 
 ## 1. Dump the raw material
 
