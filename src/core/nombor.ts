@@ -782,7 +782,7 @@ export function questionStrings(q: Question): string[] {
 
 /**
  * Indonesian forms this mode must never produce. Kata-Kata's own list for numbers and time, checked in addition to the
- * shared stage rules' disallowed forms (content/rules/stage-rules.json, which this repo does not edit): «nol», the
+ * shared stage rules' disallowed forms (content/rules/stage-rules.json, which Kata-Kata maintains): «nol», the
  * Indonesian month spellings, «Minggu» as a day name, «persen», and «jam» before an hour as the clock time.
  */
 export const INDONESIAN_NUMBER_FORMS: Array<[RegExp, string]> = [

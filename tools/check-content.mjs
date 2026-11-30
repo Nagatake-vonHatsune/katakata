@@ -6,7 +6,7 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import { runAffixGuard } from './affix-guard.mjs';
-import { isExtensionPlace, loadLedger, placedChapter } from './stage-rules.mjs';
+import { isExtensionPlace, loadLedger, placedChapter, ruleProblems } from './stage-rules.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -108,6 +108,9 @@ for (const x of packs.filter((p) => p.kind === 'stretch')) {
     if (l.choices && (i === 0 || l.choices.length !== 2 || (l.choices_en ?? []).length !== 2)) errors.push(`${x._file}: ${l.id} needs a line before it, two choices and two choices_en`);
   });
 }
+
+// Rule data against the ledger (whole words match their ledger rows, ter- superlatives, malay-roots.json = lookalike_roots.sam_local)
+for (const p of ruleProblems({ ledger })) errors.push(`rules: ${p}`);
 
 // Affix guard (stage-aware: content/rules/stage-rules.json, each text checked at its own chapter)
 const { flags, passes, findings } = runAffixGuard(packs);

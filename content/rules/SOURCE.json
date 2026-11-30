@@ -1,20 +1,17 @@
 {
-  "note": "Unedited copies of Cikgu Sensai files. Do not edit them here: a rule change needs Sam's approval and is made in Cikgu Sensai first, then copied again with this record updated. tests/unit/stage-rules.test.ts checks the hashes.",
-  "repository": "https://github.com/Nagatake-vonHatsune/Cikgu-Sensai",
-  "commit": "7e436f382c39654211f9535fa366e30c06ddfb61",
-  "copied": "2026-11-17",
+  "note": "Maintained here, in Kata-Kata, since 30 Nov 2026 (Sam: Cikgu Sensai is frozen and archived, its Python checker is retired). Edit these files in this repository. A rule change needs Sam's approval and a fixture in stage-rules-fixtures.json; never edit a rule to make content pass. tests/unit/stage-rules.test.ts runs every fixture and checks the rule data against the ledger (tools/stage-rules.mjs ruleProblems); npm run content:check runs the same ledger check.",
+  "maintained_here": true,
+  "maintained_since": "2026-11-30",
+  "origin": {
+    "repository": "https://github.com/Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "7e436f382c39654211f9535fa366e30c06ddfb61",
+    "copied": "2026-11-17",
+    "frozen_at": "d612d1d (Cikgu Sensai main, 30 Nov 2026); its stage-rules.json, fixtures and proper-noun file were byte-identical to the copies here when Kata-Kata took over"
+  },
   "files": {
-    "stage-rules.json": {
-      "from": "curriculum/stage-rules.json",
-      "sha256": "7e249cfbf1192fc3cf636267462e465b6460e1287a50e87e61ed3fce57593056"
-    },
-    "stage-rules-fixtures.json": {
-      "from": "curriculum/stage-rules-fixtures.json",
-      "sha256": "e7dabb2fa1053647c76f1b0a5ad16fac785f12876733ba34fd1a7e1a056c271b"
-    },
-    "malay-proper-nouns.json": {
-      "from": "curriculum/malay-proper-nouns.json",
-      "sha256": "b58e4c4a0caafe0997f956cb27460fd3b0be6b535ffd210653951b5c129f3d6e"
-    }
+    "stage-rules.json": { "from": "curriculum/stage-rules.json", "role": "the rules: gates, whole words, ter- superlatives, look-alike roots, register pairs, particles, disallowed forms" },
+    "stage-rules-fixtures.json": { "from": "curriculum/stage-rules-fixtures.json", "role": "the cases tests/unit/stage-rules.test.ts runs" },
+    "malay-proper-nouns.json": { "from": "curriculum/malay-proper-nouns.json", "role": "names the checks skip" },
+    "malay-roots.json": { "from": "curriculum/malay-roots.json", "role": "Sam's look-alike roots; must equal stage-rules.json lookalike_roots.sam_local" }
   }
 }

@@ -1,9 +1,9 @@
 // Affix guard (spec 11.4), stage-aware since Stage 2 (13 Nov 2026).
 //
-// The gates, whole words, look-alike roots, register pairs and disallowed forms are not written here any
-// more: they come from content/rules/stage-rules.json, an unedited copy of Cikgu Sensai's
-// curriculum/stage-rules.json (source commit in content/rules/SOURCE.json), read by tools/stage-rules.mjs,
-// which ports Cikgu Sensai's checker. Every text is checked at its own pack's chapter, and a chunk,
+// The gates, whole words, look-alike roots, register pairs and disallowed forms are not written here:
+// they are data in content/rules/stage-rules.json, which Kata-Kata maintains (since 30 Nov 2026; it began as a copy
+// of Cikgu Sensai's curriculum/stage-rules.json, origin in content/rules/SOURCE.json), read by tools/stage-rules.mjs.
+// Every text is checked at its own pack's chapter, and a chunk,
 // lex or recognise-only exemption only applies from its own chapter, inside the text that contains the
 // whole phrase. So a chapter 12 chunk can never make a word legal in chapters 1 to 9.
 //
