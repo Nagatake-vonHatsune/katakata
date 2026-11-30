@@ -242,6 +242,7 @@ export function teacherMenu(nav: TeacherNav): HTMLElement {
     h(
       'div',
       { class: 'row' },
+      button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru'),
       ...(teacherHooks.menu?.(nav) ?? []),
       h('a', { class: 'btn link-btn teacher-desk-link', href: './teacher/' }, '🗂️ ', t('teach.desk')),
       fullscreenSupported() ? button('⛶ ' + t('teach.fullscreen'), () => void toggleFullscreen(), 'btn') : null,

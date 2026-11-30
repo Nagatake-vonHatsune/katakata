@@ -1,0 +1,198 @@
+// Teacher material (Guru): one chapter's classroom material, ported from Cikgu Sensai (frozen 30 Nov 2026). The data is
+// content/guru/<lang>/cNN.json (format content/schema/guru.schema.json, checked by tools/guru-check.mjs), bundled as the lazy
+// virtual module virtual:katakata-guru so it loads only when a teacher opens the Guru area.
+// Nothing here reads or writes learner data (no state, no IndexedDB): the Guru area works the same on any device.
+
+export interface GText {
+  en: string;
+  ja?: string;
+}
+export type GLine = { speaker: string; ms: string } | { cue: GText };
+export interface GStep {
+  from: number;
+  to: number;
+  do: GText;
+  ref?: string;
+}
+export interface GBlock {
+  id: string;
+  unit?: string;
+  title: GText;
+  goal: GText;
+  minutes: number;
+  steps: GStep[];
+}
+export interface GSection {
+  heading: GText;
+  lines: GText[];
+}
+interface GComponent {
+  id: string;
+  /** The Cikgu Sensai unit (2A, 2B …) when the chapter has several. */
+  unit?: string;
+  title: GText;
+  block?: string;
+  minutes?: number;
+  points?: string[];
+  explain?: GText;
+  key?: GText[];
+}
+export interface GSheet extends GComponent {
+  goal?: GText;
+  sections: GSection[];
+}
+export interface GItem {
+  cue?: string;
+  prompt: string;
+  answer?: string;
+}
+export interface GDrill extends GComponent {
+  type: string;
+  frames?: string[];
+  parts: Array<{ heading: GText; setup?: string[]; items: GItem[] }>;
+  then?: GText;
+}
+export interface GQa {
+  q: string;
+  a: string;
+}
+export interface GPassageLine {
+  label?: string;
+  ms: string;
+}
+export interface GWriteTask {
+  task: GText;
+  lines?: number;
+  model: string;
+}
+export interface GTestItem {
+  id: string;
+  sub_type: string;
+  prompt: string;
+  read?: string;
+  answer: string;
+  cards?: string[];
+  points?: string[];
+}
+export interface GConversation extends GComponent {
+  frames?: string[];
+  setting?: GText;
+  model: GLine[];
+  gapped: GLine[];
+  gap_key: string[];
+  changed: { setting: GText; lines: GLine[]; then?: GText };
+}
+export interface GTest extends GComponent {
+  reading_text?: GPassageLine[];
+  items: GTestItem[];
+  self_check?: GText[];
+}
+export interface GuruChapter {
+  schema: 'katakata.guru/1';
+  lang: 'ms';
+  id: string;
+  chapter: number;
+  status: 'live' | 'draft';
+  ja_review: 'pending' | 'reviewed';
+  source: { repo: string; commit: string; files: string[]; note?: string };
+  title: GText;
+  genre?: GText;
+  goal: GText;
+  scene?: GText;
+  plan: { units?: Array<{ id: string; title: GText; goal: GText }>; before_after?: GText[]; blocks: GBlock[]; listen_for?: GText[]; key?: GText[] };
+  opener?: GSheet;
+  grammar: Omit<GComponent, 'points'> & {
+    points: Array<{ id: string; label: GText }>;
+    notes: Array<{ id: string; frame: string; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
+  };
+  examples: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };
+  drills: GDrill[];
+  conversations: GConversation[];
+  listening: Array<GComponent & { read?: GText; script: GLine[]; before?: GText[]; questions: GQa[]; after?: GText[] }>;
+  reading: Array<GComponent & { type?: string; text: GPassageLine[]; questions: GQa[]; write?: GWriteTask[]; check?: GText }>;
+  writing: Array<GComponent & { goal?: GText; sections?: GSection[]; tasks: GWriteTask[]; check?: GText }>;
+  review: GSheet[];
+  tasks: Array<GComponent & { type?: string; cards: Array<{ role: GText; brief: GText }>; change?: GText; criteria: GText[]; sample?: string[] }>;
+  culture: Array<GComponent & { en: string[]; ja?: string[]; sources: Array<{ name: GText; cards?: string[]; ledger?: string[]; where?: string }>; source_note?: GText; prompt?: GText }>;
+  tests: GTest[];
+  skills: GSheet[];
+  fast?: GComponent & {
+    goals: GText[];
+    core: string[];
+    core_note?: GText;
+    patterns: Array<{ frame: string; examples: string[] }>;
+    remember?: GText;
+    model?: GLine[];
+    task?: GText[];
+    self_check?: GItem[];
+    guide?: GText[];
+    steps: GStep[];
+  };
+}
+
+/** The Guru sections in screen order; each is shown only when the chapter has material for it. */
+export const GURU_SECTIONS = ['plan', 'grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'culture', 'test', 'skills', 'fast'] as const;
+export type GuruSection = (typeof GURU_SECTIONS)[number];
+
+export function sectionsOf(g: GuruChapter): GuruSection[] {
+  const has: Record<GuruSection, boolean> = {
+    plan: g.plan.blocks.length > 0,
+    grammar: g.grammar.notes.length > 0,
+    words: g.examples.groups.length > 0,
+    drills: g.drills.length > 0,
+    conversation: g.conversations.length > 0,
+    listening: g.listening.length > 0,
+    reading: g.reading.length + g.writing.length > 0,
+    tasks: g.tasks.length > 0,
+    culture: g.culture.length > 0,
+    test: g.tests.length > 0 || g.review.length > 0,
+    skills: g.skills.length > 0,
+    fast: !!g.fast,
+  };
+  return GURU_SECTIONS.filter((s) => has[s]);
+}
+
+/** The section a component ID belongs to (plan steps link to components). */
+export function sectionOfComponent(g: GuruChapter, id: string): GuruSection | null {
+  if (g.opener?.id === id) return 'plan';
+  if (g.grammar.id === id || g.grammar.notes.some((n) => n.id === id)) return 'grammar';
+  if (g.examples.id === id) return 'words';
+  if (g.drills.some((d) => d.id === id)) return 'drills';
+  if (g.conversations.some((x) => x.id === id || id.startsWith(x.id + '-'))) return 'conversation';
+  if (g.listening.some((x) => x.id === id)) return 'listening';
+  if (g.reading.some((x) => x.id === id) || g.writing.some((x) => x.id === id)) return 'reading';
+  if (g.tasks.some((x) => x.id === id)) return 'tasks';
+  if (g.culture.some((x) => x.id === id)) return 'culture';
+  if (g.tests.some((x) => x.id === id) || g.review.some((x) => x.id === id)) return 'test';
+  if (g.skills.some((x) => x.id === id)) return 'skills';
+  if (g.fast?.id === id) return 'fast';
+  return null;
+}
+
+/** Prose with Malay marked: «…» is Malay, ‹…› a root or standard form. Split into runs for display. */
+export type Run = { text: string; ms?: 'target' | 'mention' };
+export function runs(s: string): Run[] {
+  const out: Run[] = [];
+  const re = /«([^«»‹›]+)»|‹([^«»‹›]+)›/g;
+  let at = 0;
+  for (let m = re.exec(s); m; m = re.exec(s)) {
+    if (m.index > at) out.push({ text: s.slice(at, m.index) });
+    out.push(m[1] !== undefined ? { text: m[1], ms: 'target' } : { text: m[2], ms: 'mention' });
+    at = m.index + m[0].length;
+  }
+  if (at < s.length) out.push({ text: s.slice(at) });
+  return out;
+}
+
+/** The text in the reading language: Japanese when asked and present, else English. */
+export function pick(x: GText | undefined, lang: 'en' | 'ja'): string {
+  if (!x) return '';
+  return lang === 'ja' && x.ja ? x.ja : x.en;
+}
+
+let cache: Promise<GuruChapter[]> | null = null;
+/** Every live Guru chapter (lazy: the data is its own bundle chunk, precached for offline use like the rest). */
+export function loadGuru(): Promise<GuruChapter[]> {
+  cache ??= import('virtual:katakata-guru').then((m) => (m.guru as GuruChapter[]).slice().sort((a, b) => a.chapter - b.chapter));
+  return cache;
+}

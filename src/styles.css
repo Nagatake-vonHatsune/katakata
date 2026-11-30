@@ -2884,3 +2884,288 @@ body[data-class-run] .teacher-strip {
 .memory-card .row > .btn {
   flex: 1 1 10rem;
 }
+
+/* ======================================================================================================================
+   Guru (teacher mode, 30 Nov 2026): each chapter's class material. Phone upright: one column, tabs that wrap. Teacher mode
+   (projector, TV, phone sideways): the type scale above, a wider column. Palette tokens only. Print: the answers and the
+   script show, the controls do not (a print export comes later).
+   ==================================================================================================================== */
+.guru-page .guru-intro,
+.guru-list-screen .guru-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.guru-goal {
+  font-weight: 600;
+}
+.guru-links {
+  margin: 0;
+  padding-left: 18px;
+}
+.guru-ja-draft {
+  color: var(--accent);
+}
+:root[data-teacher] .screen.guru {
+  padding-top: calc(var(--guru-strip, var(--strip-h)) + 0.6rem);
+}
+/* One row that scrolls sideways inside itself (the page never does), so the sticky bar stays one line high on a phone. */
+.guru-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  background: var(--bg);
+}
+:root[data-teacher] .guru-tabs {
+  top: var(--guru-strip, calc(var(--strip-h) + env(safe-area-inset-top)));
+}
+.guru-seg {
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.guru-seg .seg-btn,
+.guru-answers {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.guru-answers.on {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+.guru-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.guru-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-margin-top: 4.5rem;
+}
+:root[data-teacher] .guru-item {
+  scroll-margin-top: calc(var(--guru-strip, var(--strip-h)) + 4.5rem);
+}
+.guru-item:focus {
+  outline: none;
+}
+.guru-item.guru-focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.guru-item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+.guru-item-head h3 {
+  margin: 0;
+}
+.guru-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.guru-explain {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.guru-sub h4 {
+  margin: 6px 0 4px;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+.gm {
+  font-weight: 600;
+}
+.gm-mention {
+  font-style: italic;
+}
+.guru-frame-ms {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-weight: 700;
+}
+.guru-items,
+.guru-lines,
+.guru-gapkey {
+  margin: 0;
+  padding-left: 1.6em;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.guru-lines {
+  list-style: none;
+  padding-left: 0;
+}
+.guru-cue {
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 4px;
+}
+.guru-sp {
+  font-weight: 600;
+  color: var(--muted);
+}
+.guru-item-cue {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.guru-ans {
+  color: var(--ok);
+}
+.guru-key {
+  border-top: 1.5px dashed var(--line);
+  padding-top: 8px;
+  font-size: 0.92rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.guru-key[hidden],
+.guru-ans[hidden] {
+  display: none;
+}
+.guru-key-head {
+  font-weight: 700;
+}
+.guru-steps,
+.guru-qa {
+  border-collapse: collapse;
+  width: 100%;
+}
+.guru-steps th,
+.guru-steps td,
+.guru-qa th,
+.guru-qa td {
+  text-align: left;
+  vertical-align: top;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.guru-steps th {
+  white-space: nowrap;
+  color: var(--muted);
+  font-weight: 600;
+  width: 4.5em;
+}
+.guru-qa th {
+  color: var(--muted);
+  width: 1.5em;
+}
+.guru-ref {
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+  padding: 0 0 0 4px;
+  text-decoration: underline;
+}
+.guru-words {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.guru-eg {
+  padding-left: 1em;
+}
+.guru-passage {
+  border-left: 4px solid var(--line);
+  padding: 4px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.guru-label {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.guru-roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 10px;
+}
+.guru-role {
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+.guru-role h4 {
+  margin: 0 0 4px;
+}
+.guru-check {
+  list-style: '☐ ';
+  margin: 0;
+  padding-left: 1.4em;
+}
+.guru-script summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.guru-then,
+.guru-setting {
+  font-style: italic;
+}
+.guru-contrast {
+  font-size: 0.92rem;
+}
+.guru-chapters {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.guru-chapter {
+  width: 100%;
+  text-align: left;
+  min-height: var(--tap);
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.guru-chapter:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.guru-foot {
+  align-items: center;
+}
+:root[data-teacher] .guru-chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr));
+}
+@media print {
+  .teacher-strip,
+  .guru-top .icon-btn,
+  .guru-top .guru-lang,
+  .guru-tabs,
+  .guru-foot,
+  .guru-keys {
+    display: none !important;
+  }
+  .guru-key[hidden],
+  .guru-ans[hidden] {
+    display: revert !important;
+  }
+}

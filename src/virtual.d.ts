@@ -3,3 +3,7 @@ declare module 'virtual:katakata-content' {
   export const packs: Pack[];
   export const audioClips: string[];
 }
+
+declare module 'virtual:katakata-guru' {
+  export const guru: unknown[];
+}

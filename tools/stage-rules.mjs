@@ -3,7 +3,8 @@
 //
 // The rules are data, shared with Cikgu Sensai: content/rules/stage-rules.json is an unedited copy of
 // Cikgu Sensai's curriculum/stage-rules.json (the commit is recorded in content/rules/SOURCE.json).
-// Never edit the copy to make content pass; a rule change needs Sam's approval in Cikgu Sensai first.
+// Never edit the rules to make content pass. Cikgu Sensai is frozen (30 Nov 2026): a rule change is made here, with Sam's approval
+// and a fixture case (AGENTS.md, rule 5).
 //
 // Differences from the Python reader, by design (Kata-Kata has its own data):
 // - the ledger is Kata-Kata's snapshot (content/ledger/malay-ledger.csv), not Cikgu Sensai's copy;

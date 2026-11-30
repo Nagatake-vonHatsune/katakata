@@ -22,6 +22,7 @@ import { runClass } from './views/classroom';
 import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
 import { renderStudents } from './views/students';
+import { renderGuru } from './views/guru';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
 
@@ -67,7 +68,7 @@ const nav = { go, run, startToday: () => run(buildToday()), runClass: runClassRu
 function render(): void {
   if (inSession) return;
   if (!state.profile.onboarded) return renderOnboarding(root, () => go(''));
-  const [route, arg, sub] = location.hash.replace(/^#\/?/, '').split('/');
+  const [route, arg, sub, extra] = location.hash.replace(/^#\/?/, '').split('/');
   switch (route) {
     case 'sedia':
       if (arg && sub === 'x') return renderStretch(root, Number(arg), nav);
@@ -93,6 +94,8 @@ function render(): void {
       return renderNombor(root, go, arg);
     case 'students':
       return void renderStudents(root, go);
+    case 'guru':
+      return renderGuru(root, nav, arg, sub, extra);
     default:
       return renderHome(root, nav);
   }
