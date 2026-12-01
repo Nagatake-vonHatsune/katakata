@@ -104,8 +104,15 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await seed(page, learner(), TEACHER);
     await page.waitForSelector('.teacher-menu .teacher-guru');
     const before = await idbAll(page);
+    // each chapter and stage file is its own chunk (assets/<chapter>-<hash>.js, assets/stage1-<hash>.js): the list loads none, a chapter screen loads its own
+    const chunkRequests = [];
+    page.on('request', (r) => {
+      const m = /\/assets\/(\d+|stage\d+)-[\w-]+\.js$/.exec(r.url());
+      if (m) chunkRequests.push(m[1]);
+    });
     await page.click('.teacher-menu .teacher-guru');
     await page.waitForSelector('.guru-chapters');
+    assert(chunkRequests.length === 0, `the Guru list loads no chapter chunk (${chunkRequests.join(',') || 'none'})`);
     assert(page.url().endsWith('#/guru'), 'the teacher menu opens #/guru');
     const chapters = await page.$$eval('.guru-chapter', (els) => els.map((e) => [e.dataset.chapter, e.disabled]));
     assert(chapters.length === 18, 'the list shows all 18 chapters');
@@ -121,6 +128,7 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
 
     await page.click('.guru-chapter[data-chapter="1"]');
     await page.waitForSelector('.guru-page[data-section="plan"]');
+    assert(chunkRequests.join(',') === '1', `opening chapter 1 loads only its own chunk (${chunkRequests.join(',')})`);
     const tabs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
     assert(tabs.join(',') === 'plan,grammar,words,drills,conversation,listening,reading,tasks,culture,test,skills,fast', `chapter 1 has every section (${tabs.join(', ')})`);
     assert((await page.$$('.guru-page [data-id^="block-"]')).length === guru.plan.blocks.length, `the plan shows ${guru.plan.blocks.length} blocks`);

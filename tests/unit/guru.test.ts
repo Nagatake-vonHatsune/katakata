@@ -29,7 +29,7 @@ describe('Guru material (content/guru)', () => {
     });
   });
 
-  it('chapters 2 to 9 hold every Cikgu Sensai unit, tagged by unit', () => {
+  it('chapters 2 to 13 hold every Cikgu Sensai unit, tagged by unit', () => {
     const want: Record<number, object> = {
       2: { plan_blocks: 11, plan_steps: 49, grammar_points: 13, grammar_notes: 9, grammar_qa: 47, examples: 113, drills: 14, drill_items: 116, conversations: 2, conversation_gaps: 23, listening_lines: 25, reading_questions: 13, writing_tasks: 5, review_blocks: 0, task_cards: 4, test_items: 36, fast_core_words: 20 },
       3: { plan_blocks: 15, plan_steps: 66, grammar_points: 7, grammar_notes: 12, grammar_qa: 48, examples: 120, drills: 21, drill_items: 152, conversations: 3, conversation_gaps: 15, listening_lines: 53, reading_questions: 18, writing_tasks: 5, review_blocks: 1, task_cards: 6, test_items: 54, fast_core_words: 20 },
@@ -61,8 +61,14 @@ describe('Guru material (content/guru)', () => {
     expect((files.find((f: any) => f.chapter === 2) as any).grammar.notes.find((x: any) => x.id === '2b-pattern-1').frames).toEqual(['ms-c02-f04', 'ms-c02-f05']);
     // Chapters 6 to 9: every note links its frames; chapter 9's pattern 3 also covers the doer-before-the-verb frame f06; chapter 6's fast pack
     // followed Cikgu Sensai's frame numbers (sama dengan is f03, not f02) and now follows the Kata-Kata frames.
-    for (const n of [6, 7, 8, 9]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
+    for (const n of [6, 7, 8, 9, 10, 11, 12, 13]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
     expect((files.find((f: any) => f.chapter === 9) as any).grammar.notes.find((x: any) => x.id === 'pattern-3').frames).toEqual(['ms-c09-f03', 'ms-c09-f06']);
+    // Chapters 10 to 13: Cikgu Sensai's frame numbers equal Kata-Kata's (checked by content); a fast pattern whose second example is another frame's sentence links both
+    const fastFrames = (n: number) => (files.find((f: any) => f.chapter === n) as any).fast.patterns.map((p: any) => p.frames.map((f: string) => f.slice(-3)));
+    expect(fastFrames(10)).toEqual([['f01'], ['f02'], ['f03'], ['f05'], ['f06']]);
+    expect(fastFrames(11)).toEqual([['f01'], ['f02'], ['f03'], ['f04'], ['f06']]);
+    expect(fastFrames(12)).toEqual([['f01'], ['f02'], ['f03', 'f02'], ['f05', 'f04'], ['f06', 'f01']]);
+    expect(fastFrames(13)).toEqual([['f01'], ['f02'], ['f03'], ['f04'], ['f05', 'f06']]);
     expect((files.find((f: any) => f.chapter === 6) as any).fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c06-f01', 'ms-c06-f02'], ['ms-c06-f03'], ['ms-c06-f04'], ['ms-c06-f06'], ['ms-c06-f05', 'ms-c06-f07']]);
     // Every frame a note or a fast-course pattern names has the sentence its examples use: the fast pack's phone numbers are f07, not f04.
     const c3: any = files.find((f: any) => f.chapter === 3);
@@ -235,7 +241,7 @@ describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
     const seq = guruSequence(chapters, [stage]);
     const at = seq.findIndex((x) => x.kind === 'stage');
     expect(seq[at - 1]).toMatchObject({ kind: 'chapter', chapter: { chapter: 9 } });
-    expect(seq.filter((x) => x.kind === 'chapter').length).toBe(9);
+    expect(seq.filter((x) => x.kind === 'chapter').length).toBe(chapters.length);
     expect(stageSectionsOf(stage)).toEqual(['review', 'test', 'scripts', 'sheet', 'record']);
   });
 });

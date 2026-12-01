@@ -5,6 +5,6 @@ declare module 'virtual:katakata-content' {
 }
 
 declare module 'virtual:katakata-guru' {
-  export const guru: unknown[];
-  export const stages: unknown[];
+  export const index: { chapters: Array<{ chapter: number; id: string }>; stages: Array<{ id: string; stage: number; after_chapter: number; title: { en: string; ja?: string } }> };
+  export const loaders: Record<string, () => Promise<{ default: unknown }>>;
 }

@@ -1,0 +1,3022 @@
+{
+ "schema": "katakata.guru/1",
+ "lang": "ms",
+ "id": "g13",
+ "chapter": 13,
+ "status": "live",
+ "ja_review": "pending",
+ "source": {
+  "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+  "commit": "53c89c9",
+  "files": [
+   "suite/ms_c13.py",
+   "suite/fast.py (chapter 13)"
+  ],
+  "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c10-c13-port.md)."
+ },
+ "title": {
+  "en": "Health: may, need, should",
+  "ja": "健康：許可・必要・助言"
+ },
+ "genre": {
+  "en": "Health"
+ },
+ "goal": {
+  "en": "Ask permission, say what you need and what you have not yet done, understand advice and rules on signs and forms, and ask for clarification at a panel clinic and a pharmacy."
+ },
+ "scene": {
+  "en": "A weekday morning at a fictional panel clinic in Kuala Lumpur: «Encik» Tanaka has a fever and a sore throat, registers at the counter, sees the doctor and then asks the pharmacist to repeat an instruction. All names, clinics, times and rules are fictional; the unit gives no medical advice.",
+  "ja": "平日の朝、クアラルンプールの架空のパネルクリニック。田中さんは熱とのどの痛みがあり、受付をして医者に会い、そのあと薬剤師に指示をもう一度言ってもらいます。名前・クリニック・時刻・決まりはすべて架空で、このユニットは医学的な助言をしません。"
+ },
+ "plan": {
+  "before_after": [
+   {
+    "en": "Before Block A: Kata-Kata Sedia Kelas c13 (frames ms-c13-f01 and ms-c13-f02)."
+   },
+   {
+    "en": "After Block D: the Kata-Kata chapter 13 deck with spaced review, frames ms-c13-f01, ms-c13-f02, ms-c13-f03, ms-c13-f04, ms-c13-f05, ms-c13-f06 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "Hanashishou (Stage 2): the plan links chapter 13 to the clinic scenes (clinic_visit, pharmacy_advice, clinic_registration). Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+   },
+   {
+    "en": "Next: unit 14 (reasons, conditions and sequence; Kata-Kata c14), with its writing block."
+   }
+  ],
+  "blocks": [
+   {
+    "id": "A",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can say what I have not done yet with «belum», ask permission with «Bolehkah saya …?» and say what I need with «perlu».",
+     "ja": "«belum» でまだしていないことを言い、«Bolehkah saya …?» で許可を求め、«perlu» で必要なことを言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: chapters 2, 4 and 12 («Boleh …?», «sudah», «Tolong» + a ‹-kan› verb) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first («belum», «Bolehkah saya …?»), question and answer before the rule; then the vocabulary in three groups with each whole word and its root (need, advice and rules 10, the panel clinic 11, the pharmacy 4). Draw the ladder «perlu» (a step), «patut» (advice), «mesti» / «wajib» (must) and the pair «tidak perlu» against «tidak boleh»."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can register at a panel clinic, answer the receptionist and ask the doctor for sick leave.",
+     "ja": "パネルクリニックで受付をして受付係に答え、医者に病気休暇をお願いできる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say one thing you have not done yet with «belum» and one permission question."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation («sudah» to «belum» first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a call to a panel clinic, read a clinic notice and a message about sick leave, and ask a pharmacist to repeat an instruction.",
+     "ja": "パネルクリニックへの電話が分かり、クリニックの掲示と病気休暇のメッセージを読め、薬剤師に指示をもう一度言ってもらえる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one thing they must do before a visit to a clinic."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can choose between «belum» and «tidak», and between «perlu», «patut» and «mesti», and correct a short sentence.",
+     "ja": "«belum» と «tidak»、«perlu»・«patut»・«mesti» を使い分け、短い文を直せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 13), then the markers drill with new cues and a check of «belum» against «tidak» and «perlu» against «patut»."
+      },
+      "ref": "drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: unit 14: reasons, conditions and sequence (Kata-Kata c14 cards ms-c14-001 onward and its frames)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can handle a short role-play at a panel clinic and a pharmacy, including a change of time.",
+     "ja": "パネルクリニックと薬局での短いロールプレイができ、時間の変更にも対応できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three permission questions you could ask in a clinic."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c13-s01 to ms-c13-s18 (Tanaka at the panel clinic, with the doctor and at the pharmacy) twice; learners tick «belum», «perlu», «patut», «mesti», «dibenarkan» and «dilarang» when they hear them."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own fictional symptom, form and name, without the script; A never names a medicine or a dose."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a changed time: the doctor is not in yet; B chooses to wait or to come at four, says the time suits and asks permission to leave a bag."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "culture-1"
+     }
+    ]
+   }
+  ],
+  "listen_for": [
+   {
+    "en": "Load: 29 core words in three groups (need, advice and rules 11; the panel clinic 13; the pharmacy 5), no recognition word, and revision of not and not yet, health and the clinic, forms and the counter, signs and rules, and asking and thanking. Suggested order: Block A the first group with patterns 1 to 3; Block B the second group with patterns 4 and 5; the third group in Block B or C. If the pilot shows 29 is too many, the natural cut is: «perlu», «patut», «mesti», «wajib», «dibenarkan», «daftar», «mendaftar», «temu janji», «klinik panel», «cuti sakit» first; the rest second."
+   },
+   {
+    "en": "Safety (read first): the unit writes no diagnosis, no treatment advice, no medicine name with a dose and no dosing instruction. The doctor only says «patut berehat» and gives sick leave; the pharmacist only points to the label and says «tanya saya lagi». «dos» is taught for reading a label. Tell learners to follow their own doctor and pharmacist, and do not answer medical questions in class. Use fictional names and symptoms; assess the language, not medical knowledge."
+   },
+   {
+    "en": "«belum» against «tidak»: «belum» is not yet (it will happen); «tidak» is not, a plain no; «bukan» is for nouns. «Saya belum makan» means I have not eaten yet; «Saya tidak makan» means I do not eat. The answer to «Sudah …?» is «Sudah.» or «Belum.», not «Tidak.» The verb does not change after «belum»."
+   },
+   {
+    "en": "«perlu» (need: a step) against «patut» (should: advice, you choose) against «mesti» or «wajib» (must: no choice; «wajib» is secular here, on forms and notices, with no reference to religion). «tidak perlu» is not having to; «tidak boleh» is not allowed; «jangan» is a command; «dilarang» and «tidak dibenarkan» are for signs. «mesti» is a root, not ‹me-› + ‹sti› (card ms-c13-021). «kebenaran» is permission only (card ms-c13-005); the other meaning is not taught."
+   },
+   {
+    "en": "Where Japanese learners usually slip: (1) asking permission with the て-form idea (入ってもいいですか): there is no て-form, say «Boleh saya masuk?»; (2) «tidak boleh» for 〜なくてもいい (it is «tidak perlu»); (3) «patut» or «mesti» for every 〜ほうがいい or 〜なければならない: «patut» is advice, «mesti» an order; (4) «tidak» for まだ〜ていない (it is «belum»); (5) a particle or a word for \"to\" between «saya» and the verb; (6) putting the sentence-final particles of speech into an answer: they are recognition only, never in a key."
+   },
+   {
+    "en": "Panel clinics and «cuti sakit» / «MC» (general knowledge, not a rule and not source-checked; no figure): many Malaysian employers have an agreement with a panel clinic, and a doctor may give sick leave, called «cuti sakit» or, in speech, «MC». Employers differ, so tell learners to ask their own company."
+   },
+   {
+    "en": "The ‹-kan› rule from chapter 12 (Sam): «Tolong elakkan …» is a request, so the bare ‹-kan› verb is right. No ‹meN-› + ‹-kan› form is taught. Standard first: «mendaftar» in careful speech and writing, «daftar» and «isi borang» in everyday speech; the course teaches «mendaftar» first and never marks the everyday form wrong. «MC» is spoken, recognition only, never in a key."
+   },
+   {
+    "en": "Natural speech: «Boleh saya …?» and «tidak boleh» in conversation; «tidak dibenarkan», «dilarang» and «wajib diisi» on signs and forms. Keep «ialah», «di-» … «oleh» and rulings out of casual turns. The scene follows Kata-Kata c13 (scenario lines ms-c13-s01 to s18, frames f01 to f06). All names, clinics and times are fictional; learners may use an invented clinic."
+   },
+   {
+    "en": "Cumulative question words: chapters 1 to 13. Chapter 13 adds no new question word."
+   }
+  ],
+  "key": [
+   {
+    "en": "Answer keys are on each component. Japanese text awaits native review."
+   },
+   {
+    "en": "Standard forms first; spoken forms are labelled. ber- verbs are taught as whole ledger forms, each with its root; no meN- verb (chapter 11) and no suffixed verb form (chapter 12)."
+   }
+  ]
+ },
+ "opener": {
+  "id": "opener",
+  "title": {
+   "en": "Chapter opener",
+   "ja": "導入"
+  },
+  "block": "A",
+  "minutes": 5,
+  "explain": {
+   "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+   "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+  },
+  "sections": [
+   {
+    "heading": {
+     "en": "Setting and recall",
+     "ja": "場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from chapters 2, 4 and 12: say «Boleh» + a question you could ask at a counter, one thing you have already done with «sudah» and one request with «Tolong» + a ‹-kan› verb.",
+      "ja": "第2章・第4章・第12章の復習：カウンターでできる «Boleh» の質問を一つ、«sudah» で済んだことを一つ、«Tolong» ＋ ‹-kan› の動詞の依頼を一つ言いましょう。"
+     },
+     {
+      "en": "Recall prompt: «Boleh …?» «Saya sudah …» «Tolong simpankan …»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "Classroom and home learning",
+     "ja": "授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c13 (frames ms-c13-f01 and ms-c13-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c13（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 13 cards for this unit (the 29 cards ms-c13-001 to ms-c13-029) and the frames ms-c13-f01 to f06.",
+      "ja": "授業後：このユニットの第13章のカード（29枚：ms-c13-001〜ms-c13-029）と文型 f01〜f06。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "Recall answers: e.g. «Boleh tunjukkan mesej itu?» «Saya sudah hantar fail itu.» «Tolong simpankan bungkusan ini.» Then show the new step: «belum» for not yet, «Bolehkah saya …?» for permission, and «perlu» for need."
+   }
+  ]
+ },
+ "grammar": {
+  "id": "grammar",
+  "title": {
+   "en": "Pattern and grammar focus",
+   "ja": "文型と文法"
+  },
+  "block": "A",
+  "minutes": 20,
+  "explain": {
+   "en": "Practise the questions and answers aloud first, then read the explanation.",
+   "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+  },
+  "key": [
+   {
+    "en": "Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "Pattern IDs are the Kata-Kata chapter 13 frames f01 to f06 (pattern 5 shows f05 and f06 together, the two kinds of notice). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "Pattern 1: «belum» + a verb. If a learner says «Saya tidak makan» for not yet, give the situation (I will eat later) and ask which word fits; «belum» is not yet, «tidak» is not. Accept «Saya belum isi borang» (the Kata-Kata line) as the everyday form of «mengisi»."
+   },
+   {
+    "en": "Pattern 2: «Bolehkah saya» or «Boleh saya» + the plain verb. Check that nothing comes between «saya» and the verb and that the answer is «Boleh.» or «Maaf, tidak boleh.» Accept «Boleh saya …?» in speech."
+   },
+   {
+    "en": "Pattern 3: «perlu» + a verb. Check «tidak perlu» for not having to, and do not let «tidak boleh» stand in for it."
+   },
+   {
+    "en": "Pattern 4: «patut» for advice, «mesti» and «wajib» for must. Ask which strength fits: a step («perlu»), advice («patut») or a must («mesti»)."
+   },
+   {
+    "en": "Pattern 5: «tidak dibenarkan» and «dilarang» on a sign, «tidak boleh» in speech, and «wajib diisi» on a form. Check the thing comes first with «diisi»."
+   }
+  ],
+  "points": [
+   {
+    "id": "ms-c13-g02",
+    "label": {
+     "en": "«belum» + verb: not yet; «belum» against «tidak» and «bukan»; «Saya belum makan»"
+    }
+   },
+   {
+    "id": "ms-c13-g03",
+    "label": {
+     "en": "Asking permission: «Bolehkah saya» / «Boleh saya» + verb?; «Boleh». / «Maaf», «tidak boleh»; «minta kebenaran»"
+    }
+   },
+   {
+    "id": "ms-c13-g04",
+    "label": {
+     "en": "«perlu»: need; «tidak perlu»; «Saya perlu berjumpa doktor»; «Encik perlu daftar dulu»; «bila perlu»"
+    }
+   },
+   {
+    "id": "ms-c13-g05",
+    "label": {
+     "en": "«patut» for advice, «mesti» for must; «perlu», «patut» and «mesti» differ in force; «nasihat»; «elakkan»"
+    }
+   },
+   {
+    "id": "ms-c13-g06",
+    "label": {
+     "en": "Signs and rules: «tidak dibenarkan», «dibenarkan», «dilarang»; «tidak boleh» in speech"
+    }
+   },
+   {
+    "id": "ms-c13-g07",
+    "label": {
+     "en": "«wajib»: compulsory on forms and notices; «Borang ini wajib» diisi (secular use only)"
+    }
+   },
+   {
+    "id": "ms-c13-g08",
+    "label": {
+     "en": "The panel clinic and the pharmacy: «daftar» / «mendaftar», «temu janji», «cuti sakit» («MC»), «arahan» and «dos» on a label; no diagnosis and no dosage advice"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "pattern-1",
+    "frames": [
+     "ms-c13-f01"
+    ],
+    "qa": [
+     {
+      "a": "Awak sudah makan?",
+      "b": "Belum. Saya belum makan."
+     },
+     {
+      "a": "Encik sudah mendaftar?",
+      "b": "Belum. Saya belum mendaftar."
+     },
+     {
+      "a": "Awak sudah isi borang ini?",
+      "b": "Belum. Saya belum isi borang."
+     },
+     {
+      "a": "Awak sudah berjumpa doktor?",
+      "b": "Belum. Saya belum berjumpa doktor."
+     },
+     {
+      "a": "Apa simptom awak?",
+      "b": "Saya tidak sihat. Saya demam, tetapi saya tidak batuk."
+     },
+     {
+      "a": "Ada temu janji?",
+      "b": "Tidak ada. Saya belum tempah."
+     }
+    ],
+    "note": {
+     "en": "«belum» goes in front of the verb and means not yet, so it also says that you expect to do it later: «Saya belum makan.» (the Kata-Kata frame) is \"I haven't eaten yet\". The verb does not change. «Belum.» alone is a full answer to «Sudah …?» (chapter 4). «tidak» is a plain no or not, with no \"yet\": «Saya tidak demam.» says that you do not have a fever. For a noun use «bukan» (chapter 3). After «belum» the standard verb is «mendaftar» (‹meN-› + «daftar», chapter 11), and everyday speech also drops the prefix: «Saya belum isi borang.» Both are correct; this course teaches the ‹meN-› form first.",
+     "ja": "«belum» は動詞の前に置いて「まだ〜ていない」を表し、あとでする予定があることも示します：«Saya belum makan.»（Kata-Kata の文型）は「まだ食べていません」。動詞の形は変わりません。«Belum.» だけで «Sudah …?»（第4章）への答えになります。«tidak» は「いいえ・〜ない」で、「まだ」の意味がありません：«Saya tidak demam.» は「熱がない」という意味です。名詞には «bukan»（第3章）を使います。«belum» のあとの標準形は «mendaftar»（‹meN-› ＋ «daftar»、第11章）で、日常会話では接頭辞を落として «Saya belum isi borang.» とも言います。どちらも正しく、このコースでは ‹meN-› の形を先に教えます。"
+    },
+    "contrast": {
+     "en": "Japanese まだ〜ていません is one pattern and 〜ません is another. Malay matches them: «belum» is まだ〜ていません, «tidak» is 〜ません. The verb ending does not change in Malay.",
+     "ja": "日本語の「まだ〜ていません」と「〜ません」は別の型で、マレー語では «belum» と «tidak» が対応します。マレー語の動詞は形が変わりません。"
+    }
+   },
+   {
+    "id": "pattern-2",
+    "frames": [
+     "ms-c13-f02"
+    ],
+    "qa": [
+     {
+      "a": "Bolehkah saya masuk?",
+      "b": "Boleh. Sila masuk."
+     },
+     {
+      "a": "Boleh saya duduk di sini?",
+      "b": "Boleh. Sila duduk."
+     },
+     {
+      "a": "Boleh saya tinggalkan beg di sini?",
+      "b": "Boleh. Letak beg di sebelah kaunter."
+     },
+     {
+      "a": "Boleh saya cuti esok?",
+      "b": "Awak mesti minta kebenaran bos dulu."
+     },
+     {
+      "a": "Bolehkah saya minum air di sini?",
+      "b": "Maaf, tidak boleh."
+     },
+     {
+      "a": "Boleh saya ambil gambar di sini?",
+      "b": "Maaf, tidak boleh. Tidak dibenarkan ambil gambar di sini."
+     }
+    ],
+    "note": {
+     "en": "To ask permission put «Bolehkah saya» or «Boleh saya» in front of the verb: «Bolehkah saya masuk?» (the Kata-Kata frame). «Bolehkah» is the careful, polite form (chapter 2); «Boleh saya …?» is just as correct in everyday speech, and the course teaches the first and recognises the second. The answer is «Boleh.» or «Maaf, tidak boleh.», and a short extra word makes it friendly: «Boleh. Sila masuk.» «kebenaran» means permission and nothing else here: «minta kebenaran bos» is to ask the boss for permission. No little word for \"to\" or \"if\" goes between «saya» and the verb.",
+     "ja": "許可を求めるときは、動詞の前に «Bolehkah saya» か «Boleh saya» を置きます：«Bolehkah saya masuk?»（Kata-Kata の文型）。«Bolehkah» はていねいな言い方（第2章）で、«Boleh saya …?» も日常会話で正しい言い方です。このコースでは前者を教え、後者は聞いて分かるようにします。答えは «Boleh.» か «Maaf, tidak boleh.» で、ひとこと足すと親しみやすくなります：«Boleh. Sila masuk.» «kebenaran» はここでは「許可」の意味だけです：«minta kebenaran bos» は「上司に許可をもらう」。«saya» と動詞の間に「〜ても」にあたる語は入りません。"
+    },
+    "contrast": {
+     "en": "Japanese asks permission with the て-form: 入ってもいいですか, 座ってもいいですか. Malay has no て-form and no もいい: put «Boleh saya» before the plain verb, «Boleh saya masuk?». Answer 〜てもいいです with «Boleh.»",
+     "ja": "日本語は「入ってもいいですか」のように て形で許可を求めます。マレー語には て形も「〜てもいい」にあたる語もなく、«Boleh saya» を素の動詞の前に置いて «Boleh saya masuk?» と言います。「〜てもいいです」への答えは «Boleh.» です。"
+    }
+   },
+   {
+    "id": "pattern-3",
+    "frames": [
+     "ms-c13-f03"
+    ],
+    "qa": [
+     {
+      "a": "Apa saya perlu buat?",
+      "b": "Awak perlu mendaftar dulu."
+     },
+     {
+      "a": "Saya perlu berjumpa doktor.",
+      "b": "Ada temu janji?"
+     },
+     {
+      "a": "Saya perlu bawa apa?",
+      "b": "Awak perlu bawa kad syarikat dan pasport."
+     },
+     {
+      "a": "Saya perlu tunggu lama?",
+      "b": "Tidak perlu. Nombor giliran awak sudah dekat."
+     },
+     {
+      "a": "Encik perlu daftar dulu.",
+      "b": "Baik. Di mana kaunter?"
+     },
+     {
+      "a": "Saya tidak faham arahan itu.",
+      "b": "Awak perlu tanya ahli farmasi."
+     }
+    ],
+    "note": {
+     "en": "«perlu» + a verb says what you need to do or what is needed: «Saya perlu berjumpa doktor.» (the Kata-Kata frame). It is a plain fact about a step, not a threat and not advice. «Tidak perlu» means you do not have to: «Tidak perlu tunggu lama.» It does not mean it is forbidden. The standard verb after «perlu» can be «mendaftar» or the everyday «daftar»: «Encik perlu daftar dulu.» (the Kata-Kata line). The fixed phrase «bila perlu» (when needed) is learned whole: «Tanya penyambut tetamu bila perlu.» A short answer is «Perlu.» or «Tidak perlu.»",
+     "ja": "«perlu» ＋ 動詞は、しなければならないこと・必要なことを表します：«Saya perlu berjumpa doktor.»（Kata-Kata の文型）。これは手順についての事実で、おどしでも助言でもありません。«Tidak perlu» は「しなくてよい」で、禁止ではありません：«Tidak perlu tunggu lama.» «perlu» のあとの標準形は «mendaftar» ですが、日常の «daftar» も使います：«Encik perlu daftar dulu.»（Kata-Kata の文）。決まり文句 «bila perlu»（必要なときに）は一まとまりで覚えます：«Tanya penyambut tetamu bila perlu.» 短い答えは «Perlu.» か «Tidak perlu.» です。"
+    },
+    "contrast": {
+     "en": "Japanese 〜なければならない (must) and 必要がある (need) are close, and 〜なくてもいい is the opposite. Malay uses «perlu» for the need and «tidak perlu» for 〜なくてもいい. Do not say «tidak boleh» for 〜なくてもいい: that means 〜てはいけません.",
+     "ja": "日本語の「〜なければならない」と「必要がある」は近く、「〜なくてもいい」はその反対です。マレー語は必要に «perlu»、「〜なくてもいい」に «tidak perlu» を使います。「〜なくてもいい」に «tidak boleh» を使わないでください。それは「〜てはいけません」です。"
+    }
+   },
+   {
+    "id": "pattern-4",
+    "frames": [
+     "ms-c13-f04"
+    ],
+    "qa": [
+     {
+      "a": "Encik patut berehat.",
+      "b": "Baik, doktor. Terima kasih."
+     },
+     {
+      "a": "Saya mahu cuti esok. Apa saya patut buat?",
+      "b": "Awak patut beritahu bos dulu."
+     },
+     {
+      "a": "Kita patut sampai pukul berapa?",
+      "b": "Kita patut sampai pukul sembilan."
+     },
+     {
+      "a": "Itu nasihat siapa?",
+      "b": "Itu nasihat doktor."
+     },
+     {
+      "a": "Saya mesti isi borang ini?",
+      "b": "Mesti. Borang ini wajib diisi."
+     },
+     {
+      "a": "Saya mesti daftar dulu?",
+      "b": "Ya, awak mesti daftar dulu."
+     }
+    ],
+    "note": {
+     "en": "«patut» + a verb is advice: it says what is a good idea, and you may choose: «Encik patut berehat.» (the Kata-Kata frame, said by the doctor). «nasihat» is the advice itself. «mesti» is must, with no choice: «Encik mesti baca arahan di label.» «mesti» is a root, not ‹me-› + ‹sti›. «wajib» is must on a form or a notice: «Borang ini wajib diisi.» So the three steps are: «perlu» (a step you take), «patut» (advice) and «mesti» or «wajib» (must). This course teaches the language of advice only; for your health follow your own doctor and pharmacist. «Elakkan» (avoid) belongs to notices and requests: «Tolong elakkan lif itu.» To tell someone not to make a noise, say «Tolong jangan bising.»",
+     "ja": "«patut» ＋ 動詞は助言で、よいことを言うだけで、選ぶのは本人です：«Encik patut berehat.»（Kata-Kata の文型、医者の言葉）。«nasihat» は助言そのものです。«mesti» は「しなければならない」で選べません：«Encik mesti baca arahan di label.» «mesti» は語根で、‹me-› ＋ ‹sti› ではありません。«wajib» は用紙や掲示での「必須」です：«Borang ini wajib diisi.» つまり三つの段階は «perlu»（する手順）、«patut»（助言）、«mesti»・«wajib»（義務）です。このコースが教えるのは助言のことばだけで、健康については自分の医者と薬剤師の指示に従ってください。«Elakkan»（避ける）は掲示や依頼に使います：«Tolong elakkan lif itu.» 音を立てないでと言うときは «Tolong jangan bising.» です。"
+    },
+    "contrast": {
+     "en": "Japanese 〜たほうがいい is advice and 〜なければならない is must. Malay keeps them apart: «patut» is 〜たほうがいい, «mesti» and «wajib» are 〜なければならない, «perlu» is 必要がある. Do not use «mesti» for advice: it sounds like an order.",
+     "ja": "日本語の「〜たほうがいい」は助言、「〜なければならない」は義務です。マレー語も分けます：«patut» が「〜たほうがいい」、«mesti»・«wajib» が「〜なければならない」、«perlu» が「必要がある」です。助言に «mesti» を使わないでください。命令のように聞こえます。"
+    }
+   },
+   {
+    "id": "pattern-5",
+    "frames": [
+     "ms-c13-f05",
+     "ms-c13-f06"
+    ],
+    "qa": [
+     {
+      "a": "Boleh saya minum air di sini?",
+      "b": "Maaf, tidak dibenarkan minum di sini."
+     },
+     {
+      "a": "Boleh saya makan di sini?",
+      "b": "Maaf, tidak boleh. Dilarang makan dan minum di bilik menunggu."
+     },
+     {
+      "a": "Boleh saya masuk bilik doktor?",
+      "b": "Maaf, dilarang masuk. Sila tunggu di bilik menunggu."
+     },
+     {
+      "a": "Apa yang tidak dibenarkan di sini?",
+      "b": "Tidak dibenarkan ambil gambar dan minum di sini."
+     },
+     {
+      "a": "Borang ini wajib diisi?",
+      "b": "Ya, borang ini wajib diisi."
+     },
+     {
+      "a": "Borang yang mana wajib diisi?",
+      "b": "Borang kesihatan wajib diisi."
+     }
+    ],
+    "note": {
+     "en": "On a sign or a rule, «tidak dibenarkan» + a verb says that something is not allowed: «Tidak dibenarkan minum di sini.» (the Kata-Kata frame). «dibenarkan» is ‹di-› + ‹benar› + ‹-kan›, the opposite of «dilarang» (chapter 9): «Dilarang makan dan minum di bilik menunggu.» Both are written, rather formal words; in speech people say «tidak boleh». A notice about a form says «Borang ini wajib diisi.» (the Kata-Kata frame): «wajib» + the passive «diisi» says that it must be filled in, and the thing comes first. «wajib» is used here for forms and notices only, a plain rule of the place and nothing about religion. The notices in this course are fictional.",
+     "ja": "掲示や決まりでは、«tidak dibenarkan» ＋ 動詞で「〜は許可されていない」を表します：«Tidak dibenarkan minum di sini.»（Kata-Kata の文型）。«dibenarkan» は ‹di-› ＋ ‹benar› ＋ ‹-kan› で、«dilarang»（第9章）の反対です：«Dilarang makan dan minum di bilik menunggu.» どちらも書き言葉でやや改まった語で、話すときは «tidak boleh» と言います。用紙についての掲示は «Borang ini wajib diisi.»（Kata-Kata の文型）：«wajib» ＋ 受け身の «diisi» で「記入が必須」を表し、物が先に来ます。ここでの «wajib» は用紙や掲示の決まりだけで、宗教とは関係ありません。このコースの掲示は架空です。"
+    },
+    "contrast": {
+     "en": "Japanese 〜てはいけません and 禁止 cover both the sign «dilarang» and the spoken «tidak boleh». Malay chooses by place: «dilarang» and «tidak dibenarkan» on signs, «tidak boleh» in speech, «jangan» for a command to a person. 記入必須 on a form is «wajib diisi».",
+     "ja": "日本語の「〜てはいけません」「禁止」は、掲示の «dilarang» と話し言葉の «tidak boleh» の両方にあたります。マレー語は場所で選びます：掲示では «dilarang»・«tidak dibenarkan»、話すときは «tidak boleh»、人への命令は «jangan» です。用紙の「記入必須」は «wajib diisi» です。"
+    }
+   }
+  ]
+ },
+ "examples": {
+  "id": "examples",
+  "title": {
+   "en": "Vocabulary focus",
+   "ja": "単語"
+  },
+  "block": "A",
+  "minutes": 10,
+  "explain": {
+   "en": "Learn and use the core words; recognise the listening-only words; the revision words come from earlier chapters.",
+   "ja": "基本語は覚えて使います。「聞いて分かる」の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+  },
+  "key": [
+   {
+    "en": "29 new core entries, 0 recognition entries and 52 revision entries."
+   },
+   {
+    "en": "Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   }
+  ],
+  "groups": [
+   {
+    "title": {
+     "en": "Core words · Need, advice and rules",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c13-001",
+      "ms": "Saya perlu berjumpa doktor."
+     },
+     {
+      "card": "ms-c13-002",
+      "ms": "Encik patut berehat."
+     },
+     {
+      "card": "ms-c13-021",
+      "ms": "Encik mesti baca arahan di label.",
+      "label": {
+       "en": "«mesti» is a root, not ‹me-› + ‹sti›"
+      }
+     },
+     {
+      "card": "ms-c13-003",
+      "ms": "Borang ini wajib diisi."
+     },
+     {
+      "card": "ms-c13-004",
+      "ms": "Tidak dibenarkan minum di sini."
+     },
+     {
+      "card": "ms-c13-005",
+      "ms": "Awak mesti minta kebenaran bos dulu.",
+      "label": {
+       "en": "permission only"
+      }
+     },
+     {
+      "card": "ms-c13-006",
+      "ms": "Itu nasihat doktor."
+     },
+     {
+      "card": "ms-c13-016",
+      "ms": "Tolong elakkan lif itu. Lif itu rosak."
+     },
+     {
+      "card": "ms-c13-017",
+      "ms": "Pukul empat petang sesuai?"
+     },
+     {
+      "card": "ms-c13-020",
+      "ms": "Tanya penyambut tetamu bila perlu."
+     },
+     {
+      "card": "ms-c13-027",
+      "ms": "Saya akan beritahu doktor.",
+      "label": {
+       "en": "written joined: «beritahu»"
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Core words · The panel clinic",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c13-019",
+      "ms": "Penyambut tetamu ada di kaunter."
+     },
+     {
+      "card": "ms-c13-022",
+      "ms": "Ini klinik panel syarikat encik?"
+     },
+     {
+      "card": "ms-c13-010",
+      "ms": "Ada temu janji?"
+     },
+     {
+      "card": "ms-c13-023",
+      "ms": "Encik perlu daftar dulu."
+     },
+     {
+      "card": "ms-c13-025",
+      "ms": "Saya belum mendaftar.",
+      "label": {
+       "en": "standard form of «daftar»"
+      }
+     },
+     {
+      "card": "ms-c13-024",
+      "ms": "Saya berikan cuti sakit satu hari.",
+      "label": {
+       "en": "spoken: «MC»"
+      }
+     },
+     {
+      "card": "ms-c13-008",
+      "ms": "Apa simptom encik?"
+     },
+     {
+      "card": "ms-c13-009",
+      "ms": "Saya demam dan sakit tekak."
+     },
+     {
+      "card": "ms-c13-007",
+      "ms": "Encik ada alahan?"
+     },
+     {
+      "card": "ms-c13-014",
+      "ms": "Borang kesihatan ini wajib diisi."
+     },
+     {
+      "card": "ms-c13-015",
+      "ms": "Kad ini untuk rawatan di klinik panel."
+     },
+     {
+      "card": "ms-c13-026",
+      "ms": "Saya tidak sihat.",
+      "label": {
+       "en": "and «Saya sihat.»"
+      }
+     },
+     {
+      "card": "ms-c13-029",
+      "ms": "Boleh saya tinggalkan beg di sini?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Core words · The pharmacy",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c13-011",
+      "ms": "Farmasi ada di sebelah klinik."
+     },
+     {
+      "card": "ms-c13-013",
+      "ms": "Saya tidak faham arahan itu."
+     },
+     {
+      "card": "ms-c13-012",
+      "ms": "Dos ada di label itu."
+     },
+     {
+      "card": "ms-c13-018",
+      "ms": "Pintu kecemasan ada di sebelah kiri."
+     },
+     {
+      "card": "ms-c13-028",
+      "ms": "Tanya ahli farmasi."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Not, not yet and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c01-033",
+      "ms": "Tidak ada. Saya tidak ada alahan."
+     },
+     {
+      "card": "ms-c03-032",
+      "ms": "Ini bukan klinik panel."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Saya belum makan."
+     },
+     {
+      "card": "ms-c07-065",
+      "ms": "Jangan masuk. Doktor belum ada."
+     },
+     {
+      "card": "ms-c02-041",
+      "ms": "Boleh. Sila masuk."
+     },
+     {
+      "card": "ms-c02-065",
+      "ms": "Bolehkah saya masuk?"
+     },
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah mendaftar."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Saya akan menelefon klinik."
+     },
+     {
+      "card": "ms-c04-035",
+      "ms": "Saya sedang berjumpa doktor."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Saya masih menunggu."
+     },
+     {
+      "card": "ms-c04-041",
+      "ms": "Penyambut tetamu baru memanggil nombor saya."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Health and the clinic"
+    },
+    "items": [
+     {
+      "card": "ms-d-badan-klinik-02",
+      "ms": "Doktor, boleh saya minta cuti sakit?"
+     },
+     {
+      "card": "ms-d-badan-klinik-01",
+      "ms": "Klinik ada di tingkat satu."
+     },
+     {
+      "card": "ms-d-badan-klinik-04",
+      "ms": "Saya demam dan sakit tekak."
+     },
+     {
+      "card": "ms-d-badan-klinik-05",
+      "ms": "Saya batuk juga."
+     },
+     {
+      "card": "ms-c05-049",
+      "ms": "Saya demam dan sakit tekak."
+     },
+     {
+      "card": "ms-c10-005",
+      "ms": "Encik patut berehat di rumah."
+     },
+     {
+      "card": "ms-c10-010",
+      "ms": "Saya perlu berjumpa doktor."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-12",
+      "ms": "Saya minta cuti esok."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Forms and the counter"
+    },
+    "items": [
+     {
+      "card": "ms-d-bank-pos-02",
+      "ms": "Sila isi borang ini."
+     },
+     {
+      "card": "ms-d-bank-pos-03",
+      "ms": "Saya belum isi borang."
+     },
+     {
+      "card": "ms-c11-028",
+      "ms": "Saya sedang mengisi borang kesihatan."
+     },
+     {
+      "card": "ms-d-bank-pos-06",
+      "ms": "Daftar di kaunter."
+     },
+     {
+      "card": "ms-c03-026",
+      "ms": "Cik perlu bawa kad syarikat."
+     },
+     {
+      "card": "ms-d-bank-pos-04",
+      "ms": "Saya perlu bawa pasport."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-10",
+      "ms": "Saya perlu minta kebenaran bos."
+     },
+     {
+      "card": "ms-c02-031",
+      "ms": "Ini klinik panel syarikat encik?"
+     },
+     {
+      "card": "ms-c11-019",
+      "ms": "Tolong tunggu di bilik menunggu."
+     },
+     {
+      "card": "ms-c11-013",
+      "ms": "Doktor akan panggil cik.",
+      "label": {
+       "en": "formal: «memanggil»"
+      }
+     },
+     {
+      "card": "ms-c11-040",
+      "ms": "Saya akan menelefon bos dulu."
+     },
+     {
+      "card": "ms-d-cuti-pantai-09",
+      "ms": "Saya belum tempah."
+     },
+     {
+      "card": "ms-c03-029",
+      "ms": "Saya belum bayar."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Signs and rules"
+    },
+    "items": [
+     {
+      "card": "ms-c09-021",
+      "ms": "Dilarang makan dan minum di bilik menunggu."
+     },
+     {
+      "card": "ms-c09-025",
+      "ms": "Sila isi borang ini."
+     },
+     {
+      "card": "ms-c04-043",
+      "ms": "Boleh saya makan di sini?"
+     },
+     {
+      "card": "ms-c04-044",
+      "ms": "Boleh saya minum air di sini?"
+     },
+     {
+      "card": "ms-c07-031",
+      "ms": "Bolehkah saya masuk?"
+     },
+     {
+      "card": "ms-d-hari-tanaka-01",
+      "ms": "Boleh saya duduk di sini?"
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-11",
+      "ms": "Boleh saya letak beg di sini?"
+     },
+     {
+      "card": "ms-c08-033",
+      "ms": "Tidak dibenarkan ambil gambar di sini."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Asking and thanking"
+    },
+    "items": [
+     {
+      "card": "ms-c01-018",
+      "ms": "Maaf, tidak dibenarkan minum di sini."
+     },
+     {
+      "card": "ms-c08-042",
+      "ms": "Tolong jangan bising di bilik menunggu."
+     },
+     {
+      "card": "ms-c01-020",
+      "ms": "Doktor, boleh saya minta cuti sakit untuk esok?"
+     },
+     {
+      "card": "ms-d-pejabat-pagi-13",
+      "ms": "Tanya penyambut tetamu bila perlu."
+     },
+     {
+      "card": "ms-d-hari-tanaka-06",
+      "ms": "Baik, saya faham."
+     },
+     {
+      "card": "ms-c02-064",
+      "ms": "Maaf, boleh cakap lagi sekali?"
+     },
+     {
+      "card": "ms-c01-025",
+      "ms": "Kalau ada soalan, tanya saya lagi."
+     },
+     {
+      "card": "ms-c12-027",
+      "ms": "Hubungi saya bila perlu."
+     },
+     {
+      "card": "ms-c12-018",
+      "ms": "Dos ada di label itu."
+     },
+     {
+      "card": "ms-c04-034",
+      "ms": "Maaf, boleh cakap lagi sekali?"
+     },
+     {
+      "card": "ms-c05-064",
+      "ms": "kerana"
+     },
+     {
+      "card": "ms-c05-059",
+      "ms": "Sebab ini bilik menunggu."
+     }
+    ]
+   }
+  ]
+ },
+ "drills": [
+  {
+   "id": "drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Saya belum makan.»"
+      },
+      {
+       "prompt": "«Bolehkah saya masuk?»"
+      },
+      {
+       "prompt": "«Saya perlu berjumpa doktor.»"
+      },
+      {
+       "prompt": "«Encik patut berehat.»"
+      },
+      {
+       "prompt": "«Tidak dibenarkan minum di sini.»"
+      },
+      {
+       "prompt": "«Borang ini wajib diisi.»"
+      },
+      {
+       "prompt": "«Encik perlu daftar dulu. Sila isi borang ini.»"
+      },
+      {
+       "prompt": "«Dilarang makan dan minum di bilik menunggu.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "then": {
+    "en": "Frame: «Saya» [«belum» / «perlu»] [«mendaftar» / «berjumpa doktor» / «isi borang»]."
+   },
+   "key": [
+    {
+     "en": "Read each line twice. «belum», «perlu» and «patut» go in front of the verb; «Bolehkah saya» goes in front of the plain verb; a sign says «tidak dibenarkan» or «dilarang»."
+    },
+    {
+     "en": "Cover the line and say it from the English: I have not eaten yet; may I come in?; I need to see a doctor; you should rest; drinking is not allowed here; this form must be filled in; you need to register first, please fill in this form; no eating or drinking in the waiting room."
+    }
+   ]
+  },
+  {
+   "id": "drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Saya belum makan.» (cue: «mendaftar»)",
+       "answer": "«Saya belum mendaftar.»"
+      },
+      {
+       "prompt": "«Bolehkah saya masuk?» (cue: «duduk», «di sini»)",
+       "answer": "«Bolehkah saya duduk di sini?»"
+      },
+      {
+       "prompt": "«Saya perlu berjumpa doktor.» (cue: «bos»)",
+       "answer": "«Saya perlu berjumpa bos.»"
+      },
+      {
+       "prompt": "«Encik patut berehat.» (cue: «tanya bos»)",
+       "answer": "«Encik patut tanya bos.»"
+      },
+      {
+       "prompt": "«Tidak dibenarkan minum di sini.» (cue: «ambil gambar»)",
+       "answer": "«Tidak dibenarkan ambil gambar di sini.»"
+      },
+      {
+       "prompt": "«Borang ini wajib diisi.» (cue: «borang kesihatan»)",
+       "answer": "«Borang kesihatan wajib diisi.»"
+      },
+      {
+       "prompt": "«Awak mesti minta kebenaran bos.» (cue: «Encik Tanaka»)",
+       "answer": "«Encik Tanaka mesti minta kebenaran bos.»"
+      },
+      {
+       "prompt": "«Saya belum isi borang.» (cue: «bayar»)",
+       "answer": "«Saya belum bayar.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Not yet («belum»): «Saya sudah mendaftar.»",
+       "answer": "«Saya belum mendaftar.»"
+      },
+      {
+       "prompt": "Make a permission question with «Boleh saya»: «Saya masuk.»",
+       "answer": "«Boleh saya masuk?»"
+      },
+      {
+       "prompt": "Say you do not need to («tidak perlu»): «Saya perlu tunggu.»",
+       "answer": "«Saya tidak perlu tunggu.»"
+      },
+      {
+       "prompt": "Advice with «patut»: «Awak berehat.»",
+       "answer": "«Awak patut berehat.»"
+      },
+      {
+       "prompt": "Standard to everyday: «Saya belum mengisi borang.»",
+       "answer": "«Saya belum isi borang.»"
+      },
+      {
+       "prompt": "Sign to speech («tidak boleh»): «Tidak dibenarkan minum di sini.»",
+       "answer": "«Tidak boleh minum di sini.»"
+      },
+      {
+       "prompt": "Must on a form («wajib») and passive: «Isi borang ini.»",
+       "answer": "«Borang ini wajib diisi.»"
+      },
+      {
+       "prompt": "Change the answer to not yet («belum»): «Sudah. Saya sudah mendaftar.»",
+       "answer": "«Belum. Saya belum mendaftar.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Ada temu janji?» (cue: «tidak ada»)",
+       "answer": "«Tidak ada. Saya belum tempah.»"
+      },
+      {
+       "prompt": "«Encik sudah mendaftar?» (cue: «belum»)",
+       "answer": "«Belum. Saya belum mendaftar.»"
+      },
+      {
+       "prompt": "«Boleh saya minum air di sini?» (cue: «maaf, tidak dibenarkan»)",
+       "answer": "«Maaf, tidak dibenarkan minum di sini.»"
+      },
+      {
+       "prompt": "«Encik ada alahan?» (cue: «tidak ada»)",
+       "answer": "«Tidak ada. Saya tidak ada alahan.»"
+      },
+      {
+       "prompt": "You hear: «Saya perlu daftar dulu.» Ask the question («di mana»).",
+       "answer": "«Daftar di mana?»"
+      },
+      {
+       "prompt": "You hear: «Cuti sakit satu hari daripada doktor.» Ask the question («berapa hari»).",
+       "answer": "«Berapa hari cuti sakit daripada doktor?»"
+      },
+      {
+       "prompt": "You hear: «Borang ini wajib diisi.» Ask the question («yang mana»).",
+       "answer": "«Borang yang mana wajib diisi?»"
+      },
+      {
+       "prompt": "You hear: «Dos ada di label itu.» Ask the question («di mana»).",
+       "answer": "«Dos ada di mana?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«___ sudah mendaftar?» → «Encik Tanaka.»",
+       "answer": "«Siapa»"
+      },
+      {
+       "prompt": "«Saya perlu bawa ___?» → «Kad syarikat.»",
+       "answer": "«apa»"
+      },
+      {
+       "prompt": "«Kaunter ___?» → «Di sebelah kiri.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«___ temu janji saya?» → «Pukul empat.»",
+       "answer": "«Pukul berapa»"
+      },
+      {
+       "prompt": "«___ tidak dibenarkan minum di sini?» → «Sebab ini bilik menunggu.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Borang ___ wajib diisi?» → «Borang kesihatan.»",
+       "answer": "«yang mana»"
+      },
+      {
+       "prompt": "«___ lama saya tunggu?» → «Setengah jam.»",
+       "answer": "«Berapa»"
+      },
+      {
+       "prompt": "«Ini ___?» → «Ini klinik panel.»",
+       "answer": "«apa»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 13)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "at the doctor's door",
+       "prompt": "A: «Bolehkah saya masuk?»  B: «Boleh. Sila masuk.»  A: ____",
+       "answer": "«Terima kasih, doktor.»"
+      },
+      {
+       "cue": "at the counter",
+       "prompt": "A: «Encik sudah mendaftar?»  B: «Belum. Saya belum mendaftar.»  A: ____",
+       "answer": "«Baik. Di mana kaunter?»"
+      },
+      {
+       "cue": "in the waiting room",
+       "prompt": "A: «Maaf, tidak dibenarkan minum di sini.»  B: «Oh, saya tidak tahu.»  A: ____",
+       "answer": "«Baik, saya faham. Terima kasih.»"
+      },
+      {
+       "cue": "at the pharmacy",
+       "prompt": "A: «Maaf, saya tidak faham arahan itu.»  B: «Boleh. Baca arahan di label.»  A: ____",
+       "answer": "«Baik. Terima kasih. Nanti saya tanya lagi.»"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with the clinic verbs and «belum»"
+   },
+   "block": "B",
+   "explain": {
+    "en": "Combine the chapter 4 markers with the chapter 13 verbs: «belum» is not yet, and the verb does not change.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を、第13章の動詞と組み合わせて言います。«belum» が「まだ〜ていない」です。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Saya mendaftar di klinik.» (marker: «sudah»)",
+       "answer": "«Saya sudah mendaftar di klinik.»"
+      },
+      {
+       "prompt": "«Saya mengisi borang kesihatan.» (marker: «belum»)",
+       "answer": "«Saya belum mengisi borang kesihatan.»"
+      },
+      {
+       "prompt": "«Saya berjumpa doktor.» (marker: «sedang»)",
+       "answer": "«Saya sedang berjumpa doktor.»"
+      },
+      {
+       "prompt": "«Saya menelefon klinik.» (marker: «akan»)",
+       "answer": "«Saya akan menelefon klinik.»"
+      },
+      {
+       "prompt": "«Saya menunggu di bilik menunggu.» (marker: «masih»)",
+       "answer": "«Saya masih menunggu di bilik menunggu.»"
+      },
+      {
+       "prompt": "«Penyambut tetamu memanggil nombor saya.» (marker: «baru»)",
+       "answer": "«Penyambut tetamu baru memanggil nombor saya.»"
+      },
+      {
+       "prompt": "Answer «Encik sudah mendaftar?» (marker: «belum»)",
+       "answer": "«Belum. Saya belum mendaftar.»"
+      },
+      {
+       "prompt": "«Saya berehat di rumah.» (marker: «akan»)",
+       "answer": "«Saya akan berehat di rumah.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker in brackets. Keep the verb as the course teaches it (the meN- or ber- verb: «mendaftar», «mengisi», «berjumpa»); only the marker is added in front."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "then": {
+    "en": "«sudah mendaftar» ≈ もう受付した · «belum mengisi» ≈ まだ記入していない · «sedang berjumpa» ≈ 診察を受けているところ · «akan menelefon» ≈ 電話する予定 · «masih menunggu» ≈ まだ待っている · «baru memanggil» ≈ 呼んだばかり Japanese changes the verb ending (登録した / 登録していない); Malay puts the marker in front and keeps the verb («mendaftar»). «belum» is まだ〜ていない, «sudah» is もう〜た. / 日本語は動詞の語尾が変わります。マレー語はマーカーを前に置き、動詞（«mendaftar»）はそのままです。«belum» は「まだ〜ていない」、«sudah» は「もう〜た」です。"
+   },
+   "key": []
+  },
+  {
+   "id": "drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 13).",
+    "ja": "第1章から第13章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask what you need to bring. («apa»)",
+       "answer": "«Saya perlu bawa apa?»"
+      },
+      {
+       "prompt": "Ask who must register. («siapa»)",
+       "answer": "«Siapa yang perlu mendaftar?»"
+      },
+      {
+       "prompt": "Ask where the counter is. («di mana»)",
+       "answer": "«Kaunter di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether the patient has an appointment. («Adakah»)",
+       "answer": "«Adakah encik ada temu janji?»"
+      },
+      {
+       "prompt": "Ask politely whether you may sit here. («Bolehkah»)",
+       "answer": "«Bolehkah saya duduk di sini?»"
+      },
+      {
+       "prompt": "Ask how many forms there are. («berapa»)",
+       "answer": "«Ada berapa borang?»"
+      },
+      {
+       "prompt": "Ask when the clinic closes. («bila»)",
+       "answer": "«Bila klinik tutup?»"
+      },
+      {
+       "prompt": "Ask what time the appointment is. («pukul berapa»)",
+       "answer": "«Pukul berapa temu janji saya?»"
+      },
+      {
+       "prompt": "Ask on what day the clinic is closed. («hari apa»)",
+       "answer": "«Pada hari apa klinik tutup?»"
+      },
+      {
+       "prompt": "Ask how you register. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana saya mendaftar?» (spoken: «Macam mana saya mendaftar?»)"
+      },
+      {
+       "prompt": "Ask why drinking is not allowed. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa tidak dibenarkan minum di sini?» / «Mengapa …?» / «Apa sebab …?» «Sebab ini bilik menunggu.» / «Kerana ini bilik menunggu.»"
+      },
+      {
+       "prompt": "Ask which form is compulsory. («yang mana»)",
+       "answer": "«Borang yang mana wajib diisi?»"
+      },
+      {
+       "prompt": "Ask where you go after registering. («ke mana»)",
+       "answer": "«Saya pergi ke mana selepas mendaftar?»"
+      },
+      {
+       "prompt": "Ask where this card is from. («dari mana»)",
+       "answer": "«Kad ini dari mana?»"
+      },
+      {
+       "prompt": "Ask how far the pharmacy is. («berapa jauh»)",
+       "answer": "«Berapa jauh farmasi?»"
+      },
+      {
+       "prompt": "Ask how long you wait. («berapa lama»)",
+       "answer": "«Berapa lama saya tunggu?»"
+      },
+      {
+       "prompt": "Ask how many chairs are in the waiting room. («berapa» with a counter)",
+       "answer": "«Ada berapa buah kerusi di bilik menunggu?»"
+      },
+      {
+       "prompt": "Ask who filled in the form. («siapa» with «oleh»)",
+       "answer": "«Borang ini diisi oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 13: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 13 adds no new question word. The clinic sentences fit every question you know: «Siapa yang sudah mendaftar?», «Saya perlu bawa apa?», «Kaunter di mana?», «Pukul berapa temu janji saya?», «Berapa lama saya tunggu?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "key": []
+  }
+ ],
+ "conversations": [
+  {
+   "id": "conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f05",
+    "ms-c13-f06"
+   ],
+   "model": [
+    {
+     "speaker": "Receptionist",
+     "ms": "Selamat pagi, encik. Ada temu janji?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak ada. Saya demam dan sakit tekak. Saya batuk juga."
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Encik perlu daftar dulu. Sila isi borang ini."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Saya belum isi borang. Bolehkah saya isi borang di sini?"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Boleh. Ini klinik panel syarikat encik?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Ya. Boleh saya minum air di sini?"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Maaf, tidak dibenarkan minum di sini. Dilarang makan dan minum di bilik menunggu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, saya faham. Terima kasih."
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Encik ada alahan?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak. Saya tidak ada alahan."
+    },
+    {
+     "speaker": "Doctor",
+     "ms": "Encik patut berehat di rumah. Encik tidak perlu datang ke pejabat esok."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Doktor, boleh saya minta cuti sakit untuk esok?"
+    },
+    {
+     "speaker": "Doctor",
+     "ms": "Boleh. Saya berikan cuti sakit satu hari."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, doktor."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Receptionist",
+     "ms": "Selamat pagi, encik. Ada temu janji?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Encik perlu daftar dulu. Sila isi borang ini."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Boleh. Ini klinik panel syarikat encik?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Maaf, tidak dibenarkan minum di sini. Dilarang makan dan minum di bilik menunggu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Encik ada alahan?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak. Saya tidak ada alahan."
+    },
+    {
+     "speaker": "Doctor",
+     "ms": "Encik patut berehat di rumah. Encik tidak perlu datang ke pejabat esok."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Doctor",
+     "ms": "Boleh. Saya berikan cuti sakit satu hari."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    }
+   ],
+   "gap_key": [
+    "Tidak ada. Saya demam dan sakit tekak. Saya batuk juga.",
+    "Baik. Saya belum isi borang. Bolehkah saya isi borang di sini?",
+    "Ya. Boleh saya minum air di sini?",
+    "Baik, saya faham. Terima kasih.",
+    "Doktor, boleh saya minta cuti sakit untuk esok?",
+    "Terima kasih, doktor."
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Receptionist",
+      "ms": "Selamat petang, cik. Ada temu janji?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Ada. Pukul tiga petang. Saya belum mendaftar."
+     },
+     {
+      "speaker": "Receptionist",
+      "ms": "Cik perlu mendaftar dulu. Borang kesihatan ini wajib diisi."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Baik. Boleh saya isi borang di sini?"
+     },
+     {
+      "speaker": "Receptionist",
+      "ms": "Boleh. Sila duduk. Cik ada alahan?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Ada. Saya akan beritahu doktor."
+     },
+     {
+      "speaker": "Receptionist",
+      "ms": "Baik. Tolong tunggu di bilik menunggu. Tidak dibenarkan makan di sini."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Boleh saya tinggalkan beg di sini?"
+     },
+     {
+      "speaker": "Receptionist",
+      "ms": "Boleh. Letak beg di sebelah kaunter. Doktor akan panggil cik."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Terima kasih."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 14 turns. Gaps: turns 2, 4, 6, 8, 12, 14."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Mei Ling",
+     "ms": "Selamat pagi. Saya Mei Ling. Bolehkah saya berjumpa doktor hari ini? Saya demam dan batuk."
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Selamat pagi, cik. Cik perlu mendaftar dulu. Ada slot pukul empat petang. Sesuai?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Pukul empat sesuai. Saya perlu bawa apa?"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Cik perlu bawa kad syarikat. Borang kesihatan wajib diisi, tetapi cik boleh isi borang di klinik."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik. Saya belum minta kebenaran bos. Saya mesti menelefon bos dulu."
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Boleh. Kalau cik ada alahan, tulis di borang itu. Satu lagi, cik tidak perlu bawa duit sekarang."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik. Bolehkah saya makan di bilik menunggu?"
+    },
+    {
+     "speaker": "Receptionist",
+     "ms": "Maaf, dilarang makan di bilik menunggu. Cik boleh tunggu di luar."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Terima kasih. Nanti saya sampai pukul empat. Sekarang saya pergi ke farmasi."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Maaf, boleh cakap lagi sekali? Saya tidak faham arahan itu."
+    },
+    {
+     "speaker": "Pharmacist",
+     "ms": "Boleh. Cik mesti baca arahan di label. Tanya saya bila perlu."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik, saya baca label itu. Terima kasih."
+    }
+   ],
+   "before": [
+    {
+     "en": "In the morning «Cik» Mei Ling telephones a panel clinic, then speaks to a pharmacist.",
+     "ja": "朝、メイリンさんがパネルクリニックに電話し、そのあと薬剤師と話します。"
+    },
+    {
+     "en": "Predict: which of «belum», «perlu», «patut», «mesti», «boleh» and «dilarang» will you hear? Write three guesses.",
+     "ja": "«belum»・«perlu»・«patut»・«mesti»・«boleh»・«dilarang» のうち聞こえそうなものを三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Mei Ling ask at the start?",
+     "a": "whether she can see the doctor today"
+    },
+    {
+     "q": "What must she do first, according to the receptionist?",
+     "a": "register"
+    },
+    {
+     "q": "What time is the slot?",
+     "a": "four in the afternoon"
+    },
+    {
+     "q": "What must she bring?",
+     "a": "a company card"
+    },
+    {
+     "q": "Whose permission has she not asked for yet?",
+     "a": "her boss's"
+    },
+    {
+     "q": "Why can she not eat in the waiting room?",
+     "a": "eating is forbidden there"
+    },
+    {
+     "q": "Where can she wait instead?",
+     "a": "outside"
+    },
+    {
+     "q": "What does she ask at the pharmacy?",
+     "a": "to say it once more, because she does not understand the instruction"
+    },
+    {
+     "q": "What does the pharmacist tell her to read?",
+     "a": "the instructions on the label"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 2, 5 and 8 after the teacher.",
+     "ja": "答えを比べ、2・5・8行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner in four sentences what you must do before a visit to a clinic, with «perlu», «mesti» and «belum».",
+     "ja": "クリニックに行く前にしなければならないことを、«perlu»・«mesti»・«belum» を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A clinic notice and a message about sick leave"
+   },
+   "block": "C",
+   "minutes": 10,
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "text": [
+    {
+     "label": "Fictional notice at a panel clinic and message from a boss (all names are invented)",
+     "ms": "KLINIK PANEL. Sila daftar di kaunter. Untuk rawatan, tunjukkan kad syarikat. Borang kesihatan wajib diisi. Dilarang makan dan minum di bilik menunggu. Tidak dibenarkan ambil gambar. Bila perlu, tanya penyambut tetamu."
+    },
+    {
+     "ms": "Encik Tanaka, terima kasih atas mesej itu. Cuti sakit satu hari daripada doktor. Awak tidak perlu datang ke pejabat esok. Awak patut berehat di rumah. Hubungi saya bila perlu."
+    },
+    {
+     "label": "Sign in the clinic corridor",
+     "ms": "Pintu kecemasan ada di sebelah kiri. Sila jangan bising."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where do you register?",
+     "a": "at the counter"
+    },
+    {
+     "q": "Which form is compulsory?",
+     "a": "the health form"
+    },
+    {
+     "q": "What is forbidden in the waiting room?",
+     "a": "eating and drinking"
+    },
+    {
+     "q": "What is not allowed?",
+     "a": "taking photographs"
+    },
+    {
+     "q": "How many days of sick leave did the doctor give?",
+     "a": "one day"
+    },
+    {
+     "q": "Does Tanaka have to come to the office tomorrow?",
+     "a": "no"
+    },
+    {
+     "q": "Where is the emergency door?",
+     "a": "on the left"
+    },
+    {
+     "q": "Say in Malay: \"May I come in?\"",
+     "a": "«Bolehkah saya masuk?»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write four or five sentences to your boss: say that you saw the doctor, that you have sick leave, that you do not need to come to the office and what you will do.",
+      "ja": "上司にあてて4〜5文を書きましょう：医者に会ったこと、病気休暇があること、出社しなくてよいこと、これからすることを書きます。"
+     },
+     "lines": 3,
+     "model": "Selamat pagi, bos. Saya berjumpa doktor pagi ini. Cuti sakit satu hari daripada doktor. Saya tidak perlu datang ke pejabat esok. Saya akan menghubungi bos hari Isnin. Terima kasih."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  }
+ ],
+ "writing": [],
+ "review": [],
+ "tasks": [
+  {
+   "id": "task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Register at the clinic and ask the pharmacist to repeat"
+   },
+   "block": "C",
+   "minutes": 15,
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your information (fictional): you are the receptionist, and later the pharmacist. The patient has no appointment and has not registered. The form is compulsory. Drinking is not allowed in the waiting room. As the receptionist: ask about an appointment, say the patient must register and fill in the form, and answer the permission questions. As the pharmacist: if B does not understand the instruction, point to the label and say to ask you again. Do not name any medicine, any dose or any time to take it.",
+      "ja": "Aの情報（架空）：あなたは受付係で、あとで薬剤師にもなります。患者は予約がなく、まだ受付をしていません。用紙は必須で、待合室では飲んではいけません。受付係として予約をたずね、受付をして用紙に記入するよう言い、許可の質問に答えます。薬剤師としては、Bが指示を分からないときにラベルを指して、もう一度聞くように言います。薬の名前・用量・飲む時間は言いません。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You are the patient (fictional). You have a fever and a sore throat and no appointment. Register, ask whether you may fill in the form here and whether you may drink water. At the pharmacy you do not understand the instruction: ask the pharmacist to say it once more, then say you will read the label.",
+      "ja": "Bは患者です（架空）。熱とのどの痛みがあり、予約はありません。受付をし、ここで用紙に記入してよいか、水を飲んでよいかをたずねます。薬局では指示が分からないので、薬剤師にもう一度言ってもらい、ラベルを読むと言います。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, A says: «Maaf, doktor belum ada. Encik boleh tunggu, atau datang pukul empat. Sesuai?» B decides, says what is suitable and asks whether B may leave a bag here: «Pukul empat sesuai. Boleh saya tinggalkan beg di sini?»",
+    "ja": "途中でAが «Maaf, doktor belum ada. Encik boleh tunggu, atau datang pukul empat. Sesuai?» と言います。Bは決めて、都合のよい時間を言い、ここにかばんを置いてよいかをたずねます：«Pukul empat sesuai. Boleh saya tinggalkan beg di sini?»"
+   },
+   "criteria": [
+    {
+     "en": "B says what has not been done yet with «belum» and what B needs with «perlu»."
+    },
+    {
+     "en": "B asks permission twice with «Bolehkah saya …?» or «Boleh saya …?»."
+    },
+    {
+     "en": "At the pharmacy B asks for the instruction again and A only points to the label; after the change B says the time suits."
+    }
+   ],
+   "sample": [
+    "«Selamat pagi, encik. Ada temu janji?» — «Tidak ada. Saya demam dan sakit tekak. Saya batuk juga.» — «Encik perlu daftar dulu. Sila isi borang ini.» — «Baik. Saya belum isi borang. Bolehkah saya isi borang di sini?» — «Boleh. Ini klinik panel syarikat encik?» — «Ya. Boleh saya minum air di sini?» — «Maaf, tidak dibenarkan minum di sini. Dilarang makan dan minum di bilik menunggu.» — The pharmacy: «Maaf, boleh cakap lagi sekali? Saya tidak faham arahan itu.» — «Boleh. Encik mesti baca arahan di label. Dos ada di label itu.» — «Baik, saya baca label itu. Terima kasih.» — «Sama-sama. Kalau ada soalan, tanya saya lagi.» — Change: «Maaf, doktor belum ada. Encik boleh tunggu, atau datang pukul empat. Sesuai?» — «Pukul empat sesuai. Boleh saya tinggalkan beg di sini?»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "id": "culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "explain": {
+    "en": "Read about the difference between need, advice and must, signs against speech, how to ask permission, and the general custom of panel clinics and sick leave.",
+    "ja": "必要・助言・義務の強さの違い、掲示と話し言葉、許可の求め方、パネルクリニックと病気休暇の一般的な知識を読みます。日本語は未監修です。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "en": [
+    "Need, advice and must are three different strengths. «perlu» is a step you have to take («Encik perlu daftar dulu»), «patut» is advice that leaves the choice to you («Encik patut berehat»), and «mesti» or «wajib» is a must with no choice («Encik mesti baca arahan di label», «Borang ini wajib diisi»). A doctor in this course only says «patut berehat» and gives sick leave; a pharmacist only points to the label and says «tanya saya lagi». The course teaches language, not medical knowledge: for your health follow your own doctor and pharmacist.",
+    "Signs and speech differ. «Tidak dibenarkan» and «dilarang» are written words for signs and rules; in speech people say «tidak boleh», and «jangan» is a command to a person. To ask permission, say «Bolehkah saya masuk?» or «Boleh saya masuk?» with the plain verb after «saya». In this course «kebenaran» means permission and nothing else («minta kebenaran bos»), and «wajib» is a plain rule about a form or a notice.",
+    "General knowledge, not a rule and not a checked fact: many Malaysian employers have an agreement with a panel clinic, and staff may be asked for a company card or letter. A doctor may give sick leave, called «cuti sakit» (everyday: «MC»), but who accepts it and how differs by employer, so ask your own company.",
+    "Japanese learners ask permission with the て-form (入ってもいいですか). Malay has none: put «Boleh saya» before the plain verb. They also say «tidak boleh» when they mean 〜なくてもいい; that is «tidak perlu»."
+   ],
+   "ja": [
+    "必要・助言・義務は強さが違います。«perlu» はしなければならない手順（«Encik perlu daftar dulu»）、«patut» は選ぶのは本人に任せる助言（«Encik patut berehat»）、«mesti» と «wajib» は選べない義務（«Encik mesti baca arahan di label»、«Borang ini wajib diisi»）です。このコースの医者は «patut berehat» と言って病気休暇を出すだけで、薬剤師はラベルを指して «tanya saya lagi» と言うだけです。このコースが教えるのは医学の知識ではなくことばです。健康については自分の医者と薬剤師の指示に従ってください。",
+    "掲示と話し言葉は違います。«Tidak dibenarkan» と «dilarang» は掲示や決まりの書き言葉で、話すときは «tidak boleh»、«jangan» は人への命令です。許可を求めるときは、«saya» のあとに素の動詞を置いて «Bolehkah saya masuk?» か «Boleh saya masuk?» と言います。このコースの «kebenaran» は「許可」の意味だけ（«minta kebenaran bos»）で、«wajib» は用紙や掲示についての単なる決まりです。",
+    "一般的な知識であり、規則でも確認済みの事実でもありません：マレーシアの多くの雇用主はパネルクリニックと契約しており、会社のカードや書類を求められることがあります。医者は病気休暇（«cuti sakit»、日常は «MC»）を出すことがありますが、受け付けるかどうかは雇用主によって違うので、自分の会社に聞いてください。",
+    "日本人の学習者は て形で許可を求めがちです（入ってもいいですか）。マレー語には て形がなく、素の動詞の前に «Boleh saya» を置きます。また「〜なくてもいい」の意味で «tidak boleh» と言いがちですが、それは «tidak perlu» です。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata chapter 13 card notes ms-c13-001 to -003 («perlu», «patut», «wajib»; «mesti» is a root, card -021), -004 («dibenarkan» is ‹di-› + ‹benar› + ‹-kan›, the opposite of «dilarang»), -005 («kebenaran» taught only as permission), -012 («dos» for reading a label only), -023 to -025 («daftar», «cuti sakit / MC» with spoken «MC», «mendaftar»)"
+     },
+     "cards": [
+      "ms-c13-001",
+      "ms-c13-003",
+      "ms-c13-021",
+      "ms-c13-004",
+      "ms-c13-005",
+      "ms-c13-012",
+      "ms-c13-023",
+      "ms-c13-025"
+     ]
+    },
+    {
+     "name": {
+      "en": "stage 2 plan sections 2 and 3 and the chapter 13 row (no diagnosis and no dosage advice; «wajib» is secular). The sentence on panel clinics and sick leave is general knowledge of working in Malaysia, labelled as such and not source-checked"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule."
+   },
+   "prompt": {
+    "en": "In Japanese, how do you ask permission (〜てもいいですか) and say that something is advice or a must (〜たほうがいい, 〜なければならない)? Which Malay word fits each?"
+   },
+   "key": []
+  }
+ ],
+ "tests": [
+  {
+   "id": "test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c13-g02",
+    "ms-c13-g03",
+    "ms-c13-g04",
+    "ms-c13-g05",
+    "ms-c13-g06",
+    "ms-c13-g07"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice at another panel clinic",
+     "ms": "KLINIK PANEL. Sila daftar dulu. Borang kesihatan wajib diisi. Tidak dibenarkan minum di bilik menunggu. Bila perlu, tanya penyambut tetamu."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "What does Mei Ling ask at the start?",
+     "read": "Selamat pagi. Saya Mei Ling. Bolehkah saya berjumpa doktor hari ini? Saya demam dan batuk.",
+     "answer": "whether she can see the doctor today",
+     "cards": [
+      "ms-c02-065",
+      "ms-c10-010",
+      "ms-d-badan-klinik-02"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "What must she do first?",
+     "read": "Selamat pagi, cik. Cik perlu mendaftar dulu. Ada slot pukul empat petang. Sesuai?",
+     "answer": "register",
+     "cards": [
+      "ms-c13-001",
+      "ms-c13-025"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "What must she bring?",
+     "read": "Cik perlu bawa kad syarikat. Borang kesihatan wajib diisi, tetapi cik boleh isi borang di klinik.",
+     "answer": "a company card",
+     "cards": [
+      "ms-c13-001",
+      "ms-d-hari-tanaka-13",
+      "ms-c03-026"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "What has she not yet asked for?",
+     "read": "Baik. Saya belum minta kebenaran bos. Saya mesti menelefon bos dulu.",
+     "answer": "her boss's permission",
+     "cards": [
+      "ms-c04-040",
+      "ms-c13-005",
+      "ms-d-pejabat-pagi-10"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "Why can she not eat in the waiting room?",
+     "read": "Maaf, dilarang makan di bilik menunggu. Cik boleh tunggu di luar.",
+     "answer": "eating is forbidden in the waiting room",
+     "cards": [
+      "ms-c09-021",
+      "ms-c04-043",
+      "ms-c11-019"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "What does the pharmacist tell her to do?",
+     "read": "Boleh. Cik mesti baca arahan di label. Tanya saya bila perlu.",
+     "answer": "read the instructions on the label",
+     "cards": [
+      "ms-c13-021",
+      "ms-d-hari-tanaka-04",
+      "ms-c13-013"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: need, necessary",
+     "answer": "«perlu»",
+     "cards": [
+      "ms-c13-001"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: should, advisable",
+     "answer": "«patut»",
+     "cards": [
+      "ms-c13-002"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: compulsory",
+     "answer": "«wajib»",
+     "cards": [
+      "ms-c13-003"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: must",
+     "answer": "«mesti»",
+     "cards": [
+      "ms-c13-021"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: allowed",
+     "answer": "«dibenarkan»",
+     "cards": [
+      "ms-c13-004"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: pharmacy",
+     "answer": "«farmasi»",
+     "cards": [
+      "ms-c13-011"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"I haven't registered yet.\"",
+     "answer": "«Saya belum mendaftar.»",
+     "cards": [
+      "ms-c04-040",
+      "ms-c13-025"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"May I come in?\"",
+     "answer": "«Bolehkah saya masuk?»",
+     "cards": [
+      "ms-c02-065",
+      "ms-c07-031"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Write the sign: \"No eating or drinking in the waiting room.\"",
+     "answer": "«Dilarang makan dan minum di bilik menunggu.»",
+     "cards": [
+      "ms-c09-021",
+      "ms-c11-019"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay to a man: \"You should rest.\"",
+     "answer": "«Encik patut berehat.»",
+     "cards": [
+      "ms-c13-002",
+      "ms-c10-005"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "What must you do first?",
+     "answer": "register",
+     "cards": [
+      "ms-c13-023"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "Which form must be filled in?",
+     "answer": "the health form",
+     "cards": [
+      "ms-d-bank-pos-02",
+      "ms-c13-014",
+      "ms-c13-003"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "What is not allowed in the waiting room?",
+     "answer": "drinking",
+     "cards": [
+      "ms-c13-004",
+      "ms-c04-044"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "Whom do you ask when you need to?",
+     "answer": "the receptionist",
+     "cards": [
+      "ms-c13-020",
+      "ms-c13-019"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "At the clinic counter: say you have not registered yet («belum»), say what you need to do («perlu»), ask permission twice («Bolehkah saya …?») and ask the pharmacist to say an instruction once more.",
+     "answer": "Check: «belum» + a verb for not yet (not «tidak»); «perlu» + a verb; «Bolehkah saya» or «Boleh saya» + the plain verb with nothing in between; and «Maaf, boleh cakap lagi sekali?» for the pharmacist. The unit scores the language only: no medicine, dose or advice is needed or marked. Accept «daftar» and «isi borang» in speech.",
+     "cards": [
+      "ms-c04-040",
+      "ms-c13-001",
+      "ms-c02-065",
+      "ms-c13-025",
+      "ms-c13-013"
+     ],
+     "points": [
+      "ms-c13-g02",
+      "ms-c13-g03",
+      "ms-c13-g04",
+      "ms-c13-g05",
+      "ms-c13-g06",
+      "ms-c13-g07"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can say what I have not done yet with «belum», ask permission with «Bolehkah saya …?» and say what I need with «perlu».",
+     "ja": "«belum» でまだしていないことを言い、«Bolehkah saya …?» で許可を求め、«perlu» で必要なことを言える。"
+    },
+    {
+     "en": "I can register at a panel clinic, answer the receptionist and ask the doctor for sick leave.",
+     "ja": "パネルクリニックで受付をして受付係に答え、医者に病気休暇をお願いできる。"
+    },
+    {
+     "en": "I can follow a call to a panel clinic, read a clinic notice and a message about sick leave, and ask a pharmacist to repeat an instruction.",
+     "ja": "パネルクリニックへの電話が分かり、クリニックの掲示と病気休暇のメッセージを読め、薬剤師に指示をもう一度言ってもらえる。"
+    },
+    {
+     "en": "I can handle a short role-play at a panel clinic and a pharmacy, including a change of time.",
+     "ja": "パネルクリニックと薬局での短いロールプレイができ、時間の変更にも対応できる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  }
+ ],
+ "skills": [],
+ "fast": {
+  "id": "fast",
+  "title": {
+   "en": "Fast-course summary pack",
+   "ja": "速習コース"
+  },
+  "block": "Fast",
+  "minutes": 45,
+  "explain": {
+   "en": "Chapter 13 in one 45-minute session: 29 core words, «belum», «Bolehkah saya …?», «perlu», «patut», «mesti» and «wajib», the signs «tidak dibenarkan» and «dilarang», and the panel clinic and pharmacy scene; then self-study in Kata-Kata. All names and details are fictional and the pack gives no medical advice.",
+   "ja": "第13章速習：45分で基本の29語、«belum»・«Bolehkah saya …?»・«perlu»・«patut»・«mesti»・«wajib»、掲示の «tidak dibenarkan»・«dilarang»、パネルクリニックと薬局の場面を練習し、残りは Kata-Kata で自習します。日本語は未監修です。このパックは医学的な助言をしません。"
+  },
+  "goals": [
+   {
+    "en": "I can say what I have not done yet with «belum».",
+    "ja": "«belum» でまだしていないことを言える。"
+   },
+   {
+    "en": "I can ask permission with «Bolehkah saya …?».",
+    "ja": "«Bolehkah saya …?» で許可を求められる。"
+   },
+   {
+    "en": "I can say what I need («perlu»), and tell advice («patut») from a must («mesti», «wajib»).",
+    "ja": "«perlu» で必要なことを言い、助言（«patut»）と義務（«mesti»・«wajib»）を区別できる。"
+   },
+   {
+    "en": "I can read «tidak dibenarkan» and «dilarang» on a sign and ask a pharmacist to say an instruction once more.",
+    "ja": "掲示の «tidak dibenarkan»・«dilarang» が読め、薬剤師に指示をもう一度言ってもらえる。"
+   }
+  ],
+  "core": [
+   "ms-c13-001",
+   "ms-c13-002",
+   "ms-c13-021",
+   "ms-c13-003",
+   "ms-c13-004",
+   "ms-c13-005",
+   "ms-c13-006",
+   "ms-c13-016",
+   "ms-c13-019",
+   "ms-c13-022",
+   "ms-c13-010",
+   "ms-c13-023",
+   "ms-c13-025",
+   "ms-c13-024",
+   "ms-c13-009",
+   "ms-c13-007",
+   "ms-c13-011",
+   "ms-c13-013",
+   "ms-c13-012",
+   "ms-c13-020",
+   "ms-c13-026",
+   "ms-c13-027",
+   "ms-c13-028",
+   "ms-c13-029",
+   "ms-c13-017",
+   "ms-c13-008",
+   "ms-c13-014",
+   "ms-c13-015",
+   "ms-c13-018"
+  ],
+  "core_note": {
+   "en": "The full course adds the revision words of the whole unit."
+  },
+  "patterns": [
+   {
+    "frames": [
+     "ms-c13-f01"
+    ],
+    "examples": [
+     "Saya belum makan.",
+     "Saya belum mendaftar."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c13-f02"
+    ],
+    "examples": [
+     "Bolehkah saya masuk?",
+     "Boleh saya duduk di sini?"
+    ]
+   },
+   {
+    "frames": [
+     "ms-c13-f03"
+    ],
+    "examples": [
+     "Saya perlu berjumpa doktor.",
+     "Encik perlu daftar dulu."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c13-f04"
+    ],
+    "examples": [
+     "Encik patut berehat.",
+     "Encik mesti baca arahan di label."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c13-f05",
+     "ms-c13-f06"
+    ],
+    "examples": [
+     "Tidak dibenarkan minum di sini.",
+     "Borang ini wajib diisi."
+    ]
+   }
+  ],
+  "remember": {
+   "en": "Remember: «belum» is not yet, «tidak» is not; «perlu» is a step you take, «patut» is advice and «mesti» or «wajib» is a must; «tidak perlu» is not having to and «tidak boleh» is not allowed. On a sign you read «tidak dibenarkan» or «dilarang»; in speech you say «tidak boleh». For your health follow your own doctor and pharmacist.",
+   "ja": "«belum» は「まだ〜ていない」、«tidak» は「〜ない」。«perlu» は手順、«patut» は助言、«mesti»・«wajib» は義務。«tidak perlu» は「しなくてよい」、«tidak boleh» は「してはいけない」。掲示では «tidak dibenarkan»・«dilarang»、話し言葉では «tidak boleh» です。健康については自分の医者と薬剤師の指示に従ってください。"
+  },
+  "model": [
+   {
+    "speaker": "Receptionist",
+    "ms": "Selamat pagi, encik. Ada temu janji?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Tidak ada. Saya demam dan sakit tekak. Saya batuk juga."
+   },
+   {
+    "speaker": "Receptionist",
+    "ms": "Encik perlu daftar dulu. Sila isi borang ini."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Baik. Saya belum isi borang. Bolehkah saya isi borang di sini?"
+   },
+   {
+    "speaker": "Receptionist",
+    "ms": "Boleh. Ini klinik panel syarikat encik?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Ya. Boleh saya minum air di sini?"
+   },
+   {
+    "speaker": "Receptionist",
+    "ms": "Maaf, tidak dibenarkan minum di sini. Dilarang makan dan minum di bilik menunggu."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Baik, saya faham. Terima kasih."
+   },
+   {
+    "speaker": "Doctor",
+    "ms": "Encik patut berehat di rumah. Encik tidak perlu datang ke pejabat esok."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Doktor, boleh saya minta cuti sakit untuk esok?"
+   },
+   {
+    "speaker": "Doctor",
+    "ms": "Boleh. Saya berikan cuti sakit satu hari."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Maaf, boleh cakap lagi sekali? Saya tidak faham arahan itu."
+   },
+   {
+    "speaker": "Pharmacist",
+    "ms": "Boleh. Encik mesti baca arahan di label. Dos ada di label itu."
+   },
+   {
+    "speaker": "Pharmacist",
+    "ms": "Kalau ada soalan, tanya saya lagi."
+   }
+  ],
+  "task": [
+   {
+    "en": "A: You are the receptionist, and later the pharmacist (fictional). The patient has no appointment and has not registered. Never name a medicine, a dose or a time to take it: point to the label.",
+    "ja": "A：受付係で、あとで薬剤師にもなります（架空）。患者は予約がなく、まだ受付をしていません。薬の名前・用量・飲む時間は言わず、ラベルを指します。"
+   },
+   {
+    "en": "B: You are the patient. Register, ask permission twice, say what you need, and ask the pharmacist to say an instruction once more.",
+    "ja": "B：患者です。受付をし、許可を二回たずね、必要なことを言い、薬剤師に指示をもう一度言ってもらいます。"
+   },
+   {
+    "en": "Change of plan: A says «Maaf, doktor belum ada. Encik boleh tunggu, atau datang pukul empat. Sesuai?» B decides and says the time suits.",
+    "ja": "変更：Aが «Maaf, doktor belum ada. Encik boleh tunggu, atau datang pukul empat. Sesuai?» と言い、Bは決めて、その時間でよいと言います。"
+   }
+  ],
+  "guide": [
+   {
+    "en": "Before the session: Kata-Kata Sedia Kelas c13 (frames ms-c13-f01 and ms-c13-f02)."
+   },
+   {
+    "en": "After the session: all 29 Kata-Kata chapter 13 cards (ms-c13-001 to ms-c13-029) and frames ms-c13-f01 to ms-c13-f06 in the frame drill and Susun Ayat; the Kata-Kata scenario \"At the clinic and the pharmacy\" matches this pack.",
+    "ja": "授業後：第13章のカードと文型を復習しましょう。"
+   },
+   {
+    "en": "No Dunia scene primes chapter 13. The Hanashishou clinic scenes for chapter 13 are not yet tagged by chapter, so they are not assigned yet."
+   },
+   {
+    "en": "Optional full-course Cikgu Sensai unit: unit 13 (the panel clinic and the pharmacy)."
+   },
+   {
+    "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure).",
+    "ja": "自習の目安は約9〜10時間です。"
+   }
+  ],
+  "steps": [
+   {
+    "from": 0,
+    "to": 5,
+    "do": {
+     "en": "recall chapters 2 and 12 («Boleh …?», «Tolong» + a request)"
+    }
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "do": {
+     "en": "core words"
+    }
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "do": {
+     "en": "patterns 1 to 5"
+    }
+   },
+   {
+    "from": 25,
+    "to": 35,
+    "do": {
+     "en": "model conversation in pairs"
+    }
+   },
+   {
+    "from": 35,
+    "to": 45,
+    "do": {
+     "en": "task with the change of plan, then the self-check."
+    }
+   }
+  ],
+  "self_check": [
+   {
+    "prompt": "Say \"I haven't registered yet.\": ____________________",
+    "answer": "«Saya belum mendaftar.»"
+   },
+   {
+    "prompt": "Say \"May I come in?\": ____________________",
+    "answer": "«Bolehkah saya masuk?»"
+   },
+   {
+    "prompt": "Say \"I need to see a doctor.\": ____________________",
+    "answer": "«Saya perlu berjumpa doktor.»"
+   },
+   {
+    "prompt": "Say \"You should rest.\" to a man: ____________________",
+    "answer": "«Encik patut berehat.»"
+   },
+   {
+    "prompt": "Write the sign \"Drinking is not allowed here.\": ____________________",
+    "answer": "«Tidak dibenarkan minum di sini.» (or «Dilarang minum di sini.»)"
+   }
+  ],
+  "points": [
+   "ms-c13-g02",
+   "ms-c13-g03",
+   "ms-c13-g04",
+   "ms-c13-g05",
+   "ms-c13-g06",
+   "ms-c13-g07",
+   "ms-c13-g08"
+  ]
+ }
+}

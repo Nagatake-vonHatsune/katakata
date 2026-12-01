@@ -10,8 +10,12 @@ import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
 import {
   guruSequence,
-  loadGuru,
-  loadStages,
+  loadGuruIndex,
+  loadChapter,
+  loadStage,
+  type GuruChapterRef,
+  type GuruStageRef,
+  type GuruRefStop,
   pick,
   runs,
   sectionOfComponent,
@@ -25,7 +29,6 @@ import {
   type GuruChapter,
   type GuruSection,
   type GuruStage,
-  type GuruStop,
   type StageSection,
 } from '../core/guru';
 import { teacher } from '../core/teacher';
@@ -424,7 +427,7 @@ function measureStrip(): void {
   if (strip) document.documentElement.style.setProperty('--guru-strip', `${strip.offsetHeight}px`);
 }
 
-function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[], stages: GuruStage[]): void {
+function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapterRef[], stages: GuruStageRef[]): void {
   const have = new Map(guru.map((g) => [g.chapter, g]));
   const lang = getLang();
   mount(
@@ -493,10 +496,10 @@ const RENDER: Record<GuruSection, (g: GuruChapter, go: (s: GuruSection, id?: str
   fast: fastSection,
 };
 
-const stopRoute = (x: GuruStop) => (x.kind === 'chapter' ? `guru/${x.chapter.chapter}` : `guru/${x.stage.id}`);
-const stopLabel = (x: GuruStop) => (x.kind === 'chapter' ? t('common.chapter', { n: x.chapter.chapter }) : t('guru.stage_label', { n: x.stage.stage }));
+const stopRoute = (x: GuruRefStop) => (x.kind === 'chapter' ? `guru/${x.chapter.chapter}` : `guru/${x.stage.id}`);
+const stopLabel = (x: GuruRefStop) => (x.kind === 'chapter' ? t('common.chapter', { n: x.chapter.chapter }) : t('guru.stage_label', { n: x.stage.stage }));
 
-function footer(nav: GuruNav, seq: GuruStop[], at: (x: GuruStop) => boolean): HTMLElement {
+function footer(nav: GuruNav, seq: GuruRefStop[], at: (x: GuruRefStop) => boolean): HTMLElement {
   const idx = seq.findIndex(at);
   const prev = seq[idx - 1];
   const next = seq[idx + 1];
@@ -509,7 +512,7 @@ function footer(nav: GuruNav, seq: GuruStop[], at: (x: GuruStop) => boolean): HT
   );
 }
 
-function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], g: GuruChapter, section: GuruSection, focusId?: string): void {
+function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], g: GuruChapter, section: GuruSection, focusId?: string): void {
   const secs = sectionsOf(g);
   const ch = content.chapters.find((c) => c.chapter === g.chapter);
   const go = (s: GuruSection, id?: string) => {
@@ -558,7 +561,7 @@ function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], g: Guru
         answersBtn,
       ),
       h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.sec.${section}`) }, body),
-      footer(nav, seq, (x) => x.kind === 'chapter' && x.chapter === g),
+      footer(nav, seq, (x) => x.kind === 'chapter' && x.chapter.chapter === g.chapter),
       h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
     ),
   );
@@ -716,7 +719,7 @@ const STAGE_RENDER: Record<StageSection, (c: GuruStage) => HTMLElement[]> = {
   record: stageRecordSection,
 };
 
-function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], c: GuruStage, section: StageSection, focusId?: string): void {
+function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], c: GuruStage, section: StageSection, focusId?: string): void {
   const secs = stageSectionsOf(c);
   const go = (sec: StageSection, id?: string) => {
     if (view.focus !== -2) view.focus = -1;
@@ -758,7 +761,7 @@ function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], c: GuruSt
         answersBtn,
       ),
       h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.stage_sec.${section}`) }, STAGE_RENDER[section](c)),
-      footer(nav, seq, (x) => x.kind === 'stage' && x.stage === c),
+      footer(nav, seq, (x) => x.kind === 'stage' && x.stage.id === c.id),
       h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
     ),
   );
@@ -814,20 +817,24 @@ export function renderGuru(root: HTMLElement, nav: GuruNav, arg?: string, sectio
   }
   mount(root, h('div', { class: 'screen guru' }, h('p', { class: 'muted' }, t('guru.loading'))));
   const hash = location.hash;
-  void Promise.all([loadGuru(), loadStages()]).then(([guru, stages]) => {
+  void loadGuruIndex().then(async ({ chapters, stages }) => {
     if (location.hash !== hash) return;
-    const seq = guruSequence(guru, stages);
+    const seq = guruSequence(chapters, stages);
+    // only the file the screen shows is fetched (its own chunk); the list needs the index alone
+    const stage = arg && /^stage\d+$/.test(arg) ? await loadStage(arg) : undefined;
+    const chap = arg && !/^stage\d+$/.test(arg) && chapters.some((c) => c.chapter === Number(arg)) ? await loadChapter(Number(arg)) : undefined;
+    if (location.hash !== hash) return;
     const draw = () => {
-      if (!arg) return listScreen(root, nav, guru, stages);
+      if (!arg) return listScreen(root, nav, chapters, stages);
       if (/^stage\d+$/.test(arg)) {
-        const st = stages.find((x) => x.id === arg);
+        const st = stage;
         if (!st) return nav.go('guru');
         const secs = stageSectionsOf(st);
         const sec = secs.includes(section as StageSection) ? (section as StageSection) : secs[0];
         if (view.focus !== -2) view.focus = -1;
         return stageScreen(root, nav, seq, st, sec, focusId);
       }
-      const g = guru.find((x) => x.chapter === Number(arg));
+      const g = chap;
       if (!g) return nav.go('guru');
       const secs = sectionsOf(g);
       const s = secs.includes(section as GuruSection) ? (section as GuruSection) : secs[0];
