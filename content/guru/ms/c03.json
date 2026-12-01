@@ -1,0 +1,6268 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g03",
+  "chapter": 3,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c03a.py",
+      "suite/ms_c03b.py",
+      "suite/ms_c03c.py",
+      "suite/fast.py (chapter 3)"
+    ],
+    "note": "Ported 30 Nov 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c02-c05-port.md)."
+  },
+  "title": {
+    "en": "Numbers, money and measurements",
+    "ja": "数・お金・単位"
+  },
+  "genre": {
+    "en": "Shopping and money"
+  },
+  "goal": {
+    "en": "Use numbers for ages, phone digits, fictional prices, ordinal positions and basic fractions or measures."
+  },
+  "scene": {
+    "en": "3A: «Encik» Tanaka enrols in a language class; the class form uses fictional ages and phone digits. 3B: At a fictional fruit stall, Tanaka checks a price, pays and verifies the change. 3C: Saturday morning errands: the morning market, then the post office. All prices, weights and sizes are fictional."
+  },
+  "plan": {
+    "units": [
+      {
+        "id": "3A",
+        "title": {
+          "en": "Unit 3A · Numbers and money"
+        },
+        "goal": {
+          "en": "Read quantities to one million, state an age and give or check fictional telephone digits."
+        }
+      },
+      {
+        "id": "3B",
+        "title": {
+          "en": "Unit 3B · Numbers and money"
+        },
+        "goal": {
+          "en": "Ask for a fictional price, pay with cash or card and check the correct change."
+        }
+      },
+      {
+        "id": "3C",
+        "title": {
+          "en": "Unit 3C · Numbers and money"
+        },
+        "goal": {
+          "en": "Use ordinals, fractions and percentages; ask and give the weight and size of a parcel."
+        }
+      }
+    ],
+    "before_after": [
+      {
+        "en": "3A: Before Block A: Kata-Kata Sedia Kelas c03; read the numerical cards relevant to this unit."
+      },
+      {
+        "en": "3A: Before Block E: Kata-Kata Dunia \"To the bank and post office\"; recognise its scene vocabulary."
+      },
+      {
+        "en": "3A: After Block D: Kata-Kata chapter 3 cards, frame drill and Susun Ayat; about 3 hours per full-course unit."
+      },
+      {
+        "en": "3A: No Hanashishou A1 scene. Listening uses the printed teacher script, not an audio file."
+      },
+      {
+        "en": "3B: Before Block A: Kata-Kata Sedia Kelas c03; read the numerical cards relevant to this unit."
+      },
+      {
+        "en": "3B: Before Block E: Kata-Kata Dunia «Pasar pagi»; recognise its scene vocabulary."
+      },
+      {
+        "en": "3B: After Block D: Kata-Kata chapter 3 cards, frame drill and Susun Ayat; about 3 hours per full-course unit."
+      },
+      {
+        "en": "3B: No Hanashishou A1 scene. Listening uses the printed teacher script, not an audio file."
+      },
+      {
+        "en": "3C: Before Block A: Kata-Kata Sedia Kelas c03; read the numerical cards relevant to this unit."
+      },
+      {
+        "en": "3C: Before Block E: Kata-Kata Dunia \"To the bank and post office\"; recognise its scene vocabulary."
+      },
+      {
+        "en": "3C: After Block D: Kata-Kata chapter 3 cards, frame drill and Susun Ayat; about 3 hours per full-course unit."
+      },
+      {
+        "en": "3C: No Hanashishou A1 scene. Listening uses the printed teacher script, not an audio file."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can read numbers to one million and state an age.",
+          "ja": "100万までの数と年齢が言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapters 1 and 2 (greeting, name, origin)."
+            }
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "core vocabulary, with recognition and revision categories kept separate."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "the four or five pattern boxes, Q&A first, rule second."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "first substitutions."
+            },
+            "ref": "3a-drill-2"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask and answer about ages and fictional phone digits.",
+          "ja": "年齢と架空の電話番号をたずねられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall first pattern without notes."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "six drills in section 14 order."
+            },
+            "ref": "3a-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "model conversation then gaps then changed-facts variant."
+            },
+            "ref": "3a-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "pair rehearsal."
+            },
+            "ref": "3a-conversation"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can hear, confirm and write digits on a class form.",
+          "ja": "数字を聞いて確認し、用紙に書ける。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall two number sentences."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "teacher-read listening, two readings."
+            },
+            "ref": "3a-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "six reading questions and writing."
+            },
+            "ref": "3a-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "role-play; change the plan mid-way."
+            },
+            "ref": "3a-task-1"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can retrieve the number patterns and check my accuracy.",
+          "ja": "数字の表現を復習し確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "mixed recall with cumulative question words including «berapa», «adakah» and «bolehkah»."
+            },
+            "ref": "3a-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "low-stakes unit test;"
+            },
+            "ref": "3a-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "self-check and correction;"
+            },
+            "ref": "3a-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Kata-Kata preview."
+            }
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise numbers and queue-ticket words at a bank.",
+          "ja": "銀行の番号札に関する語を聞いて分かる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "recall."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "teacher-read Dunia scene."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "pairs enact the scene."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "change the situation and speak freely;"
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "usage/culture discussion."
+            },
+            "ref": "3a-culture-1"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can ask a price and say an amount in «ringgit» and «sen».",
+          "ja": "リンギットとセンの値段を聞いて答えられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapters 1 and 2 (greeting, name, origin)."
+            }
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "core vocabulary, with recognition and revision categories kept separate."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "the four or five pattern boxes, Q&A first, rule second."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "first substitutions."
+            },
+            "ref": "3b-drill-2"
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can pay with cash or card and confirm the change.",
+          "ja": "現金やカードで支払い、お釣りを確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall first pattern without notes."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "six drills in section 14 order."
+            },
+            "ref": "3b-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "model conversation then gaps then changed-facts variant."
+            },
+            "ref": "3b-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "pair rehearsal."
+            },
+            "ref": "3b-conversation"
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can understand a short market transaction and read a price list.",
+          "ja": "市場の会話と値段表を理解できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall two number sentences."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "teacher-read listening, two readings."
+            },
+            "ref": "3b-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "six reading questions and writing."
+            },
+            "ref": "3b-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "role-play; change the plan mid-way."
+            },
+            "ref": "3b-task-1"
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check transaction language and arithmetic in a low-stakes test.",
+          "ja": "売買の会話を確認テストで復習できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "mixed recall with cumulative question words including «berapa», «adakah» and «bolehkah»."
+            },
+            "ref": "3b-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "low-stakes unit test;"
+            },
+            "ref": "3b-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "self-check and correction;"
+            },
+            "ref": "3b-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Kata-Kata preview."
+            }
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise words in a morning-market scene.",
+          "ja": "朝市の場面語を聞いて分かる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "recall."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "teacher-read Dunia scene."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "pairs enact the scene."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "change the situation and speak freely;"
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "usage/culture discussion."
+            },
+            "ref": "3b-culture-1"
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say ordinal positions, common fractions and percentages.",
+          "ja": "序数・分数・割合が言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapters 1 and 2 (greeting, name, origin)."
+            }
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "core vocabulary, with recognition and revision categories kept separate."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "the four or five pattern boxes, Q&A first, rule second."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "first substitutions."
+            },
+            "ref": "3c-drill-2"
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask and answer about quantities and the size of a parcel.",
+          "ja": "量と小包の大きさをたずねて答えられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall first pattern without notes."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "six drills in section 14 order."
+            },
+            "ref": "3c-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "model conversation then gaps then changed-facts variant."
+            },
+            "ref": "3c-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "pair rehearsal."
+            },
+            "ref": "3c-conversation"
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can read a receipt and a parcel label, and write a label.",
+          "ja": "レシートと小包のラベルを読み、ラベルを書ける。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall two number sentences."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "teacher-read listening, two readings."
+            },
+            "ref": "3c-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "six reading questions and writing."
+            },
+            "ref": "3c-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "role-play; change the plan mid-way."
+            },
+            "ref": "3c-task-1"
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can distinguish ordinal, fraction, percent and size forms.",
+          "ja": "序数・分数・割合・大きさの表現を区別できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "mixed recall with cumulative question words including «berapa», «adakah» and «bolehkah»."
+            },
+            "ref": "3c-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "low-stakes unit test;"
+            },
+            "ref": "3c-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "self-check and correction;"
+            },
+            "ref": "3c-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Kata-Kata preview."
+            }
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise remaining bank and post-office words.",
+          "ja": "銀行・郵便局の場面語を聞いて分かる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "recall."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "teacher-read Dunia scene."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "pairs enact the scene."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "change the situation and speak freely;"
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "usage/culture discussion."
+            },
+            "ref": "3c-culture-1"
+          }
+        ],
+        "unit": "3C"
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "3A: Contrast a complete number with digit-by-digit reading."
+      },
+      {
+        "en": "3A: Keep all identifying information fictional and check pronunciation of zero."
+      },
+      {
+        "en": "3A: Recognition-only bank terms are for Block E, not new-vocabulary testing."
+      },
+      {
+        "en": "3A: Standard first. Spoken forms labelled. No productive ber- or me- verbs."
+      },
+      {
+        "en": "3B: Use explicit fictional price labels and never substitute current local prices."
+      },
+      {
+        "en": "3B: Standard «wang» precedes everyday «duit»; «sahaja» precedes spoken «saja»."
+      },
+      {
+        "en": "3B: Do not make the Dunia bargaining phrase core vocabulary."
+      },
+      {
+        "en": "3B: Standard first. Spoken forms labelled. No productive ber- or me- verbs."
+      },
+      {
+        "en": "3C: Do not introduce chapter 8 classifiers."
+      },
+      {
+        "en": "3C: In speech use «panjang», «lebar», «tinggi» and «berat» directly. Teach the four measurement nouns as written labels only; do not ask learners to build new ones."
+      },
+      {
+        "en": "3C: All prices, weights and sizes are fictional."
+      },
+      {
+        "en": "3C: Standard first. Spoken forms labelled. No productive ber- or me- verbs."
+      }
+    ],
+    "key": [
+      {
+        "en": "Use the answer key on each corresponding component. Japanese explanations await native review."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "3A: Read the unit goals, recall earlier greetings and names, then work with the new numbers. 3B: Read the unit goals, recall earlier greetings and names, then work with the new numbers. 3C: Read the unit goals, recall earlier greetings and names, then work with the new numbers.",
+      "ja": "3A：章の目標と場面を確認し、第1・2章を復習します。 3B：章の目標と場面を確認し、第1・2章を復習します。 3C：章の目標と場面を確認し、第1・2章を復習します。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "3A · Setting and recall",
+          "ja": "3A・場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes: greet your partner and introduce yourself from chapters 1 and 2."
+          },
+          {
+            "en": "Recall: «Selamat pagi.» «Nama saya Tanaka.» «Siapa nama encik?»"
+          },
+          {
+            "en": "Write a question for Tanya Cikgu before the new words."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "3A · Classroom and home learning"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c03; bring one question about numbers."
+          },
+          {
+            "en": "After class: practise the chapter 3 cards and Dunia scene \"To the bank and post office\"."
+          },
+          {
+            "en": "Self-study planning figure: three hours for this full-course unit."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "3B · Setting and recall",
+          "ja": "3B・場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes: greet your partner and introduce yourself from chapters 1 and 2."
+          },
+          {
+            "en": "Recall: «Selamat pagi.» «Nama saya Tanaka.» «Siapa nama encik?»"
+          },
+          {
+            "en": "Write a question for Tanya Cikgu before the new words."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "3B · Classroom and home learning"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c03; bring one question about numbers."
+          },
+          {
+            "en": "After class: practise the chapter 3 cards and Dunia scene «Pasar pagi»."
+          },
+          {
+            "en": "Self-study planning figure: three hours for this full-course unit."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "3C · Setting and recall",
+          "ja": "3C・場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes: greet your partner and introduce yourself from chapters 1 and 2."
+          },
+          {
+            "en": "Recall: «Selamat pagi.» «Nama saya Tanaka.» «Siapa nama encik?»"
+          },
+          {
+            "en": "Write a question for Tanya Cikgu before the new words."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "3C · Classroom and home learning"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c03; bring one question about numbers."
+          },
+          {
+            "en": "After class: practise the chapter 3 cards and Dunia scene \"To the bank and post office\"."
+          },
+          {
+            "en": "Self-study planning figure: three hours for this full-course unit."
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "3A: Check recall first, not as a scored item. The learner can do the block goal after practice."
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "3A: Read the question-and-answer examples before discussing the grammar. 3B: Read the question-and-answer examples before discussing the grammar. 3C: Read the question-and-answer examples before discussing the grammar.",
+      "ja": "3A：文型の質問と答えを声に出し、そのあと説明を確認します。比較説明は未監修です。 3B：文型の質問と答えを声に出し、そのあと説明を確認します。比較説明は未監修です。 3C：文型の質問と答えを声に出し、そのあと説明を確認します。比較説明は未監修です。"
+    },
+    "points": [
+      {
+        "id": "ms-c03-g02",
+        "label": {
+          "en": "Numbers through one million: cardinal building blocks"
+        }
+      },
+      {
+        "id": "ms-c03-g03",
+        "label": {
+          "en": "Age with «umur» and «tahun»; telephone digit sequences"
+        }
+      },
+      {
+        "id": "ms-c03-g04",
+        "label": {
+          "en": "Asking and giving fictional prices in «ringgit» and «sen»"
+        }
+      },
+      {
+        "id": "ms-c03-g05",
+        "label": {
+          "en": "‹ke-› ordinals and «kali»; irregular first"
+        }
+      },
+      {
+        "id": "ms-c03-g06",
+        "label": {
+          "en": "Fractions, decimals, percentages"
+        }
+      },
+      {
+        "id": "ms-c03-g07",
+        "label": {
+          "en": "ke-an measurement nouns and units"
+        }
+      },
+      {
+        "id": "ms-c03-g08",
+        "label": {
+          "en": "Payments, totals, cash, card and change"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "3a-pattern-1",
+        "qa": [
+          {
+            "a": "Berapa umur encik?",
+            "b": "Umur saya tiga puluh tahun."
+          },
+          {
+            "a": "Berapa umur puan?",
+            "b": "Umur saya empat puluh dua tahun."
+          },
+          {
+            "a": "Berapa umur awak?",
+            "b": "Umur saya dua puluh lima tahun."
+          },
+          {
+            "a": "Berapa umur Encik Tanaka?",
+            "b": "Umur dia tiga puluh lapan tahun."
+          }
+        ],
+        "note": {
+          "en": "Use «berapa» to ask for a number. State an age with «umur» + person + number + «tahun».",
+          "ja": "「何歳」は «berapa umur»、答えは «Umur saya»＋数字＋«tahun» です。"
+        },
+        "frame": "ms-c03-f03",
+        "contrast": {
+          "en": "Japanese puts the age counter after the number too, but Malay does not need a copula.",
+          "ja": "日本語の「〜歳」と似ていますが、マレー語には「です」にあたる語は不要です。"
+        },
+        "unit": "3A"
+      },
+      {
+        "id": "3a-pattern-2",
+        "qa": [
+          {
+            "a": "Berapa nombor telefon encik?",
+            "b": "Nombor telefon saya kosong satu dua."
+          },
+          {
+            "a": "Nombor telefon puan?",
+            "b": "Kosong satu tiga, empat lima enam."
+          },
+          {
+            "a": "Nombor telefon awak?",
+            "b": "Kosong satu empat, lima enam tujuh."
+          },
+          {
+            "a": "Nombor telefon Encik Tanaka?",
+            "b": "Kosong satu dua, tujuh lapan sembilan."
+          }
+        ],
+        "note": {
+          "en": "Read telephone digits one by one. All digit strings on this sheet are fictional.",
+          "ja": "電話番号は数字を一つずつ読みます。ここにある番号はすべて架空です。"
+        },
+        "frame": "ms-c03-f07",
+        "contrast": {
+          "en": "Unlike a large quantity, a telephone number is a sequence of digits, as in Japanese.",
+          "ja": "電話番号では大きな数にせず、一桁ずつ読む点は日本語と同じです。"
+        },
+        "unit": "3A"
+      },
+      {
+        "id": "3a-pattern-3",
+        "qa": [
+          {
+            "a": "Berapa umur awak?",
+            "b": "Umur saya tiga belas tahun."
+          },
+          {
+            "a": "Berapa umur dia?",
+            "b": "Umur dia dua puluh satu tahun."
+          },
+          {
+            "a": "Berapa umur encik?",
+            "b": "Umur saya lima puluh enam tahun."
+          },
+          {
+            "a": "Berapa umur puan?",
+            "b": "Umur saya empat puluh sembilan tahun."
+          }
+        ],
+        "note": {
+          "en": "«belas» builds the teens after eleven; «puluh» builds tens. Use the number parts in order.",
+          "ja": "«belas» は十代、«puluh» は十の位を作ります。順番を変えないでください。"
+        },
+        "frame": "ms-c03-f03",
+        "contrast": {
+          "en": "Both languages use place value, but the Malay number pieces differ from Japanese counters.",
+          "ja": "位取りは共通ですが、数の部品と助数詞の位置を確認します。"
+        },
+        "unit": "3A"
+      },
+      {
+        "id": "3a-pattern-4",
+        "qa": [
+          {
+            "a": "Dua puluh?",
+            "b": "Ya, dua puluh."
+          },
+          {
+            "a": "Dua, kosong?",
+            "b": "Ya, dua, kosong."
+          },
+          {
+            "a": "Seratus?",
+            "b": "Ya, seratus."
+          },
+          {
+            "a": "Satu, kosong, kosong?",
+            "b": "Ya, satu, kosong, kosong."
+          }
+        ],
+        "note": {
+          "en": "«dua puluh» is the quantity twenty. «dua, kosong» is a two-digit code, not twenty.",
+          "ja": "数量と番号を区別します。«dua puluh» は20、«dua, kosong» は数字の並びです。"
+        },
+        "frame": "ms-c03-f07",
+        "contrast": {
+          "en": "As in Japanese, digit strings and quantities follow different reading rules.",
+          "ja": "日本語でも番号を一桁ずつ読む場合と数量として読む場合を区別します。"
+        },
+        "unit": "3A"
+      },
+      {
+        "id": "3b-pattern-1",
+        "qa": [
+          {
+            "a": "Berapa harga epal ini?",
+            "b": "Lima ringgit."
+          },
+          {
+            "a": "Berapa harga pisang itu?",
+            "b": "Empat ringgit."
+          },
+          {
+            "a": "Berapa harga mangga ini?",
+            "b": "Lapan ringgit."
+          },
+          {
+            "a": "Berapa harga epal untuk kawan saya?",
+            "b": "Dua ringgit."
+          }
+        ],
+        "note": {
+          "en": "Ask the price with «berapa harga». The seller can answer with the amount and currency.",
+          "ja": "値段は «Berapa harga …?» とたずね、リンギットとセンで答えます。"
+        },
+        "frame": "ms-c03-f01",
+        "contrast": {
+          "en": "«berapa» asks for a numerical value, not a name or a place.",
+          "ja": "«berapa» は数をたずねるので、人名や場所には使いません。"
+        },
+        "unit": "3B"
+      },
+      {
+        "id": "3b-pattern-2",
+        "qa": [
+          {
+            "a": "Berapa harga ini?",
+            "b": "Harganya lapan ringgit lima puluh sen."
+          },
+          {
+            "a": "Berapa harga itu?",
+            "b": "Harganya tiga ringgit."
+          },
+          {
+            "a": "Berapa harga epal?",
+            "b": "Harganya dua ringgit dua puluh sen."
+          },
+          {
+            "a": "Berapa harga pisang?",
+            "b": "Harganya empat ringgit."
+          }
+        ],
+        "note": {
+          "en": "«-nya» marks the price of the item already under discussion. Fifty «sen» is RM0.50.",
+          "ja": "«Harganya» はその商品の値段を表します。50センは0.50リンギットです。"
+        },
+        "frame": "ms-c03-f02",
+        "contrast": {
+          "en": "Read the «ringgit» value first and the «sen» value second.",
+          "ja": "リンギットを先に、センを後に読みます。"
+        },
+        "unit": "3B"
+      },
+      {
+        "id": "3b-pattern-3",
+        "qa": [
+          {
+            "a": "Jumlah berapa?",
+            "b": "Sepuluh ringgit."
+          },
+          {
+            "a": "Boleh bayar dengan kad?",
+            "b": "Boleh."
+          },
+          {
+            "a": "Saya bayar tunai.",
+            "b": "Terima kasih."
+          },
+          {
+            "a": "Baki berapa?",
+            "b": "Satu ringgit lima puluh sen."
+          }
+        ],
+        "note": {
+          "en": "«tunai» means cash, «kad» a card, and «baki» change or balance. Check the arithmetic.",
+          "ja": "«tunai» は現金、«kad» はカード、«baki» はお釣り・残高。計算を確認します。"
+        },
+        "frame": "ms-c03-f02",
+        "contrast": {
+          "en": "Japanese learners can map the function of asking for change, but use the Malay words here.",
+          "ja": "お釣りの確認という機能は共通ですが、ここではマレー語の語順を練習します。"
+        },
+        "unit": "3B"
+      },
+      {
+        "id": "3b-pattern-4",
+        "qa": [
+          {
+            "a": "Ini epal?",
+            "b": "Bukan. Ini mangga."
+          },
+          {
+            "a": "Harga ini lima ringgit?",
+            "b": "Ya, betul."
+          },
+          {
+            "a": "Harga itu lapan ringgit?",
+            "b": "Bukan, empat ringgit."
+          },
+          {
+            "a": "Wang saya cukup?",
+            "b": "Ya, cukup."
+          }
+        ],
+        "note": {
+          "en": "Use «bukan» to reject a noun or identification, and «betul» to confirm a stated fact.",
+          "ja": "名詞の否定は «bukan»、確認には «betul» を使います。"
+        },
+        "frame": "ms-c03-f01",
+        "contrast": {
+          "en": "Japanese はい and いいえ do not tell you whether Malay needs «bukan» or «tidak».",
+          "ja": "日本語の「はい・いいえ」と別に、名詞の否定 «bukan» を練習します。"
+        },
+        "unit": "3B"
+      },
+      {
+        "id": "3c-pattern-1",
+        "qa": [
+          {
+            "a": "Ini kali pertama encik di Malaysia?",
+            "b": "Ya, kali pertama."
+          },
+          {
+            "a": "Ini kali kedua encik di pasar ini?",
+            "b": "Ya, kali kedua."
+          },
+          {
+            "a": "Ini kali ketiga encik di pejabat pos ini?",
+            "b": "Bukan, kali kedua."
+          },
+          {
+            "a": "Ini kali kesepuluh encik di Malaysia?",
+            "b": "Ya, kali kesepuluh!"
+          }
+        ],
+        "note": {
+          "en": "«kali» counts occasions. First is «pertama» (irregular); from two onwards the ordinal is built on the number: «dua» → «kedua», «tiga» → «ketiga», «sepuluh» → «kesepuluh».",
+          "ja": "«kali» は回数です。「1回目」は不規則な «pertama»。2以降は数字から作ります：«dua»→«kedua»、«tiga»→«ketiga»、«sepuluh»→«kesepuluh»。"
+        },
+        "frame": "ms-c03-f04",
+        "contrast": {
+          "en": "Japanese 〜回目 attaches to every number, including 1回目. Malay first is a separate word, «pertama».",
+          "ja": "日本語の「〜回目」は1にも付きますが、マレー語の「1回目」は別の語 «pertama» です。"
+        },
+        "unit": "3C"
+      },
+      {
+        "id": "3c-pattern-2",
+        "qa": [
+          {
+            "a": "Diskaun berapa peratus?",
+            "b": "Sepuluh peratus."
+          },
+          {
+            "a": "Diskaun dua puluh peratus?",
+            "b": "Ya, dua puluh peratus."
+          },
+          {
+            "a": "Diskaun lima puluh peratus?",
+            "b": "Bukan, sepuluh peratus."
+          },
+          {
+            "a": "Harga sebelum diskaun sepuluh ringgit. Selepas diskaun?",
+            "b": "Lapan ringgit."
+          }
+        ],
+        "note": {
+          "en": "«peratus» follows the number: «dua puluh peratus» (20%). Use «sebelum» and «selepas» for the price before and after the discount.",
+          "ja": "«peratus» は数字の後ろです：«dua puluh peratus»（20%）。割引前・割引後の値段は «sebelum»・«selepas» で言います。"
+        },
+        "frame": "ms-c03-f05",
+        "contrast": {
+          "en": "Japanese signs often say 2割引 as well as 20%OFF. Malay signs use the percentage.",
+          "ja": "日本では「2割引」とも書きますが、マレー語の表示はパーセントです。"
+        },
+        "unit": "3C"
+      },
+      {
+        "id": "3c-pattern-3",
+        "qa": [
+          {
+            "a": "Berapa panjang bungkusan ini?",
+            "b": "Tiga puluh sentimeter."
+          },
+          {
+            "a": "Berapa lebar bungkusan ini?",
+            "b": "Dua puluh sentimeter."
+          },
+          {
+            "a": "Berapa tinggi bungkusan ini?",
+            "b": "Sepuluh sentimeter."
+          },
+          {
+            "a": "Berapa berat bungkusan ini?",
+            "b": "Dua kilo."
+          }
+        ],
+        "note": {
+          "en": "In speech, ask with «berapa» plus the adjective, and answer with the number and unit («Panjang tiga puluh sentimeter»). The nouns «ketinggian», «kepanjangan», «kelebaran» and «kedalaman» are the written forms you see on forms and labels.",
+          "ja": "会話では «berapa» ＋形容詞でたずね、数字と単位で答えます（«Panjang tiga puluh sentimeter»）。«ketinggian»・«kepanjangan»・«kelebaran»・«kedalaman» は書類やラベルで見る書き言葉の名詞です。"
+        },
+        "frame": "ms-c03-f06",
+        "contrast": {
+          "en": "Japanese 長さ・幅・高さ are everyday words, but «kepanjangan» and «kelebaran» are formal. For 長さは？ in conversation say «Berapa panjang?»",
+          "ja": "日本語の「長さ・幅・高さ」は会話でも使いますが、«kepanjangan»・«kelebaran» は改まった語です。会話の「長さは？」は «Berapa panjang?» です。"
+        },
+        "unit": "3C"
+      },
+      {
+        "id": "3c-pattern-4",
+        "qa": [
+          {
+            "a": "Berapa kilo?",
+            "b": "Setengah kilo."
+          },
+          {
+            "a": "Berapa kilo?",
+            "b": "Suku kilo."
+          },
+          {
+            "a": "Berapa kilo?",
+            "b": "Tiga suku kilo."
+          },
+          {
+            "a": "Berat satu perpuluhan lima kilo?",
+            "b": "Ya, satu perpuluhan lima kilo."
+          }
+        ],
+        "note": {
+          "en": "«setengah» (or «separuh») is a half, «suku» a quarter, «tiga suku» three quarters. «perpuluhan» reads the decimal point: 1.5 = «satu perpuluhan lima».",
+          "ja": "«setengah»（または «separuh»）＝半分、«suku»＝4分の1、«tiga suku»＝4分の3。«perpuluhan» は小数点の読み方です：1.5＝«satu perpuluhan lima»。"
+        },
+        "frame": "ms-c03-f06",
+        "contrast": {
+          "en": "Japanese reads 1.5 as いってんご. Malay reads the point as a word, «perpuluhan».",
+          "ja": "日本語の「いってんご」の「てん」に当たるのが «perpuluhan» です。"
+        },
+        "unit": "3C"
+      }
+    ],
+    "key": [
+      {
+        "en": "3A: Model each A question and have students answer B. Correct the numerical meaning, not the accent."
+      },
+      {
+        "en": "3A: The listed Kata-Kata frames retain their upstream IDs; additional explanations are draft."
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "3A: Learn the new core words; recognise, but do not test, the Dunia words; recycle the revision words. 3B: Learn the new core words; recognise, but do not test, the Dunia words; recycle the revision words. 3C: Learn the new core words; recognise, but do not test, the Dunia words; recycle the revision words.",
+      "ja": "3A：基本語・場面の聞き取り専用語・前の章の復習語を区別します。日本語訳は未監修です。 3B：基本語・場面の聞き取り専用語・前の章の復習語を区別します。日本語訳は未監修です。 3C：基本語・場面の聞き取り専用語・前の章の復習語を区別します。日本語訳は未監修です。"
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "Core words · Numbers, age and telephone digits",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c03-001",
+            "ms": "Kosong satu dua.",
+            "label": {
+              "en": "phone digits; «sifar» is the standard word, used in maths and formal reading"
+            }
+          },
+          {
+            "card": "ms-c03-002",
+            "ms": "Saya ada satu ringgit."
+          },
+          {
+            "card": "ms-c03-003",
+            "ms": "Saya ada dua ringgit."
+          },
+          {
+            "card": "ms-c03-004",
+            "ms": "Saya ada tiga ringgit."
+          },
+          {
+            "card": "ms-c03-005",
+            "ms": "Saya ada empat ringgit."
+          },
+          {
+            "card": "ms-c03-006",
+            "ms": "Saya ada lima ringgit."
+          },
+          {
+            "card": "ms-c03-007",
+            "ms": "Saya ada enam ringgit."
+          },
+          {
+            "card": "ms-c03-008",
+            "ms": "Saya ada tujuh ringgit."
+          },
+          {
+            "card": "ms-c03-009",
+            "ms": "Saya ada lapan ringgit."
+          },
+          {
+            "card": "ms-c03-010",
+            "ms": "Saya ada sembilan ringgit."
+          },
+          {
+            "card": "ms-c03-011",
+            "ms": "Saya ada sepuluh ringgit."
+          },
+          {
+            "card": "ms-c03-012",
+            "ms": "Saya ada sebelas ringgit."
+          },
+          {
+            "card": "ms-c03-014",
+            "ms": "Saya ada dua puluh ringgit."
+          },
+          {
+            "card": "ms-c03-015",
+            "ms": "Saya ada seratus ringgit."
+          },
+          {
+            "card": "ms-c03-016",
+            "ms": "Saya ada seribu ringgit."
+          },
+          {
+            "card": "ms-c03-017",
+            "ms": "Saya ada sejuta ringgit."
+          },
+          {
+            "card": "ms-c03-018",
+            "ms": "Berapa umur encik?"
+          },
+          {
+            "card": "ms-c03-033",
+            "ms": "Umur saya tiga puluh tahun."
+          },
+          {
+            "card": "ms-c03-034",
+            "ms": "Umur saya tiga puluh tahun."
+          },
+          {
+            "card": "ms-c03-056",
+            "ms": "Nombor telefon saya kosong satu dua, tiga empat lima."
+          },
+          {
+            "card": "ms-c03-057",
+            "ms": "Umur saya tiga belas tahun."
+          },
+          {
+            "card": "ms-c03-058",
+            "ms": "Umur saya tiga puluh tahun."
+          },
+          {
+            "card": "ms-c03-059",
+            "ms": "Saya ada dua ratus ringgit."
+          },
+          {
+            "card": "ms-c03-060",
+            "ms": "Saya ada dua ribu ringgit."
+          },
+          {
+            "card": "ms-c03-061",
+            "ms": "Saya ada satu juta ringgit."
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · \"To the bank and post office\""
+        },
+        "items": [
+          {
+            "card": "ms-d-bank-pos-01",
+            "ms": "akaun"
+          },
+          {
+            "card": "ms-d-bank-pos-02",
+            "ms": "borang"
+          },
+          {
+            "card": "ms-d-bank-pos-03",
+            "ms": "isi"
+          },
+          {
+            "card": "ms-d-bank-pos-04",
+            "ms": "pasport"
+          },
+          {
+            "card": "ms-d-bank-pos-05",
+            "ms": "nombor giliran"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Previously taught"
+        },
+        "items": [
+          {
+            "card": "ms-c02-013",
+            "ms": "Nama saya Tanaka."
+          },
+          {
+            "card": "ms-c02-024",
+            "ms": "Saya orang Jepun."
+          },
+          {
+            "card": "ms-c02-022",
+            "ms": "Saya ada kawan."
+          },
+          {
+            "card": "ms-c02-038",
+            "ms": "Saya suka muzik."
+          },
+          {
+            "card": "ms-c02-043",
+            "ms": "Ini kawan saya."
+          },
+          {
+            "card": "ms-c02-003",
+            "ms": "Awak orang Jepun?"
+          }
+        ],
+        "unit": "3A"
+      },
+      {
+        "title": {
+          "en": "Core words · Prices, money and payment",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c03-013",
+            "ms": "Saya ada dua belas ringgit."
+          },
+          {
+            "card": "ms-c03-019",
+            "ms": "Berapa harga epal ini?"
+          },
+          {
+            "card": "ms-c03-020",
+            "ms": "Harganya lapan ringgit."
+          },
+          {
+            "card": "ms-c03-021",
+            "ms": "Harganya lima puluh sen."
+          },
+          {
+            "card": "ms-c03-022",
+            "ms": "Saya ada wang.",
+            "label": {
+              "en": "everyday; «duit» is everyday"
+            }
+          },
+          {
+            "card": "ms-c03-023",
+            "ms": "Harga ini mahal."
+          },
+          {
+            "card": "ms-c03-024",
+            "ms": "Harga itu murah."
+          },
+          {
+            "card": "ms-c03-025",
+            "ms": "Saya bayar tunai."
+          },
+          {
+            "card": "ms-c03-026",
+            "ms": "Boleh bayar dengan kad?"
+          },
+          {
+            "card": "ms-c03-027",
+            "ms": "Baki satu ringgit lima puluh sen."
+          },
+          {
+            "card": "ms-c03-028",
+            "ms": "Diskaun dua puluh peratus."
+          },
+          {
+            "card": "ms-c03-029",
+            "ms": "Saya bayar sepuluh ringgit."
+          },
+          {
+            "card": "ms-c03-030",
+            "ms": "Saya beli epal ini.",
+            "label": {
+              "en": "root form"
+            }
+          },
+          {
+            "card": "ms-c03-031",
+            "ms": "Saya jual mangga.",
+            "label": {
+              "en": "root form"
+            }
+          },
+          {
+            "card": "ms-c03-032",
+            "ms": "Ini bukan epal."
+          },
+          {
+            "card": "ms-c03-062",
+            "ms": "Nombor ini betul."
+          },
+          {
+            "card": "ms-c03-063",
+            "ms": "Jumlah sepuluh ringgit."
+          },
+          {
+            "card": "ms-c03-064",
+            "ms": "Wang ini cukup."
+          },
+          {
+            "card": "ms-c03-065",
+            "ms": "Ya, betul."
+          },
+          {
+            "card": "ms-c03-066",
+            "ms": "Ini untuk kawan saya."
+          },
+          {
+            "card": "ms-c03-068",
+            "ms": "Dua ringgit sahaja.",
+            "label": {
+              "en": "spoken; «saja» spoken"
+            }
+          },
+          {
+            "card": "ms-c03-071",
+            "ms": "Berapa harga epal ini?"
+          },
+          {
+            "card": "ms-c03-072",
+            "ms": "Saya beli pisang."
+          },
+          {
+            "card": "ms-c03-073",
+            "ms": "Saya beli mangga."
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Pasar pagi»"
+        },
+        "items": [
+          {
+            "card": "ms-d-pasar-pagi-01",
+            "ms": "pasar"
+          },
+          {
+            "card": "ms-d-pasar-pagi-02",
+            "ms": "sayur"
+          },
+          {
+            "card": "ms-d-pasar-pagi-03",
+            "ms": "buah"
+          },
+          {
+            "card": "ms-d-pasar-pagi-04",
+            "ms": "ikan"
+          },
+          {
+            "card": "ms-d-pasar-pagi-05",
+            "ms": "daging"
+          },
+          {
+            "card": "ms-d-pasar-pagi-06",
+            "ms": "cili"
+          },
+          {
+            "card": "ms-d-pasar-pagi-07",
+            "ms": "segar"
+          },
+          {
+            "card": "ms-d-pasar-pagi-08",
+            "ms": "timbang"
+          },
+          {
+            "card": "ms-d-pasar-pagi-09",
+            "ms": "tawar"
+          },
+          {
+            "card": "ms-d-pasar-pagi-10",
+            "ms": "plastik"
+          },
+          {
+            "card": "ms-d-pasar-pagi-11",
+            "ms": "kurang sikit",
+            "label": {
+              "en": "spoken scene phrase"
+            }
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Previously taught"
+        },
+        "items": [
+          {
+            "card": "ms-c03-002",
+            "ms": "Satu ringgit."
+          },
+          {
+            "card": "ms-c03-003",
+            "ms": "Dua ringgit."
+          },
+          {
+            "card": "ms-c03-006",
+            "ms": "Lima ringgit."
+          },
+          {
+            "card": "ms-c03-009",
+            "ms": "Lapan ringgit."
+          },
+          {
+            "card": "ms-c03-018",
+            "ms": "Berapa harga ini?"
+          },
+          {
+            "card": "ms-c03-058",
+            "ms": "Dua puluh ringgit."
+          },
+          {
+            "card": "ms-c02-013",
+            "ms": "Nama saya Tanaka."
+          },
+          {
+            "card": "ms-c02-038",
+            "ms": "Saya suka epal."
+          }
+        ],
+        "unit": "3B"
+      },
+      {
+        "title": {
+          "en": "Core words · Ordinals, fractions, percent and measures",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c03-035",
+            "ms": "Ini kali kedua saya di Malaysia."
+          },
+          {
+            "card": "ms-c03-036",
+            "ms": "Ini kali pertama saya di Malaysia."
+          },
+          {
+            "card": "ms-c03-037",
+            "ms": "Ini kali kedua saya di pasar ini."
+          },
+          {
+            "card": "ms-c03-038",
+            "ms": "Ini kali ketiga saya di pejabat pos ini."
+          },
+          {
+            "card": "ms-c03-039",
+            "ms": "Ini kali kesepuluh saya di Malaysia!"
+          },
+          {
+            "card": "ms-c03-040",
+            "ms": "Saya beli setengah kilo.",
+            "label": {
+              "en": "«separuh» also means half"
+            }
+          },
+          {
+            "card": "ms-c03-041",
+            "ms": "Saya beli suku kilo pisang."
+          },
+          {
+            "card": "ms-c03-042",
+            "ms": "Saya beli tiga suku kilo mangga."
+          },
+          {
+            "card": "ms-c03-043",
+            "ms": "Satu pertiga untuk saya.",
+            "label": {
+              "en": "«sepertiga» is the same fraction"
+            }
+          },
+          {
+            "card": "ms-c03-044",
+            "ms": "Berat bungkusan ini satu perpuluhan lima kilo."
+          },
+          {
+            "card": "ms-c03-045",
+            "ms": "Diskaun dua puluh peratus."
+          },
+          {
+            "card": "ms-c03-046",
+            "ms": "Kawan saya tinggi."
+          },
+          {
+            "card": "ms-c03-047",
+            "ms": "Berat bungkusan ini dua kilo."
+          },
+          {
+            "card": "ms-c03-048",
+            "ms": "Panjang bungkusan ini tiga puluh sentimeter."
+          },
+          {
+            "card": "ms-c03-049",
+            "ms": "Lebar bungkusan ini dua puluh sentimeter."
+          },
+          {
+            "card": "ms-c03-050",
+            "ms": "Ketinggian: seratus tujuh puluh lima sentimeter.",
+            "label": {
+              "en": "in speech: «tinggi»"
+            }
+          },
+          {
+            "card": "ms-c03-051",
+            "ms": "Kepanjangan: tiga puluh sentimeter.",
+            "label": {
+              "en": "in speech: «panjang»"
+            }
+          },
+          {
+            "card": "ms-c03-052",
+            "ms": "Kelebaran: dua puluh sentimeter.",
+            "label": {
+              "en": "in speech: «lebar»"
+            }
+          },
+          {
+            "card": "ms-c03-053",
+            "ms": "Kedalaman: lima belas sentimeter."
+          },
+          {
+            "card": "ms-c03-054",
+            "ms": "Seratus sentimeter ialah satu meter."
+          },
+          {
+            "card": "ms-c03-055",
+            "ms": "Saya beli satu kilo mangga."
+          },
+          {
+            "card": "ms-c03-067",
+            "ms": "Jumlah ialah sepuluh ringgit."
+          },
+          {
+            "card": "ms-c03-069",
+            "ms": "Harga selepas diskaun lapan ringgit."
+          },
+          {
+            "card": "ms-c03-070",
+            "ms": "Harga sebelum diskaun sepuluh ringgit."
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · \"To the bank and post office\""
+        },
+        "items": [
+          {
+            "card": "ms-d-bank-pos-06",
+            "ms": "Kaunter tiga."
+          },
+          {
+            "card": "ms-d-bank-pos-07",
+            "ms": "Saya tarik duit dulu.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-bank-pos-08",
+            "ms": "Pejabat pos di mana?"
+          },
+          {
+            "card": "ms-d-bank-pos-09",
+            "ms": "Ini surat untuk encik."
+          },
+          {
+            "card": "ms-d-bank-pos-10",
+            "ms": "Berapa harga setem ini?"
+          },
+          {
+            "card": "ms-d-bank-pos-11",
+            "ms": "Ini alamat kawan saya."
+          },
+          {
+            "card": "ms-d-bank-pos-12",
+            "ms": "Berapa poskod pejabat encik?"
+          },
+          {
+            "card": "ms-d-bank-pos-13",
+            "ms": "Bungkusan ini untuk kawan saya di Osaka."
+          }
+        ],
+        "unit": "3C"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Previously taught"
+        },
+        "items": [
+          {
+            "card": "ms-c03-002",
+            "ms": "Satu kilo."
+          },
+          {
+            "card": "ms-c03-003",
+            "ms": "Dua kilo."
+          },
+          {
+            "card": "ms-c03-007",
+            "ms": "Enam ringgit."
+          },
+          {
+            "card": "ms-c03-015",
+            "ms": "Seratus sentimeter."
+          },
+          {
+            "card": "ms-c03-018",
+            "ms": "Berapa harga ini?"
+          },
+          {
+            "card": "ms-c03-019",
+            "ms": "Berapa harga mangga ini?"
+          },
+          {
+            "card": "ms-c03-020",
+            "ms": "Harganya lapan ringgit."
+          },
+          {
+            "card": "ms-c03-028",
+            "ms": "Diskaun sepuluh peratus."
+          },
+          {
+            "card": "ms-c03-058",
+            "ms": "Dua puluh peratus."
+          }
+        ],
+        "unit": "3C"
+      }
+    ],
+    "key": [
+      {
+        "en": "3A: Exactly 25 new core entries, 5 Dunia recognition entries and 6 previous-chapter revision entries."
+      },
+      {
+        "en": "3A: Dunia words are recognition-only. The test does not treat them as new core."
+      },
+      {
+        "en": "3A: Slash variants under one ledger ID count as one entry."
+      },
+      {
+        "en": "3B: Exactly 24 new core entries, 11 Dunia recognition entries and 8 previous-chapter revision entries."
+      },
+      {
+        "en": "3C: Exactly 24 new core entries, 8 Dunia recognition entries and 9 previous-chapter revision entries."
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "3a-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the numbered combinations aloud.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Satu ringgit.»"
+            },
+            {
+              "prompt": "«Dua puluh ringgit.»"
+            },
+            {
+              "prompt": "«Seratus ringgit.»"
+            },
+            {
+              "prompt": "«Seribu ringgit.»"
+            },
+            {
+              "prompt": "«Sejuta ringgit.»"
+            },
+            {
+              "prompt": "«Umur saya dua puluh tahun.»"
+            },
+            {
+              "prompt": "«Umur dia tiga puluh tahun.»"
+            },
+            {
+              "prompt": "«Nombor telefon saya kosong satu dua.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [
+        {
+          "en": "Read each line twice. Amounts and ages are whole numbers («dua puluh»); phone digits are read one by one («kosong satu dua»)."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Replace the indicated part; say the complete answer.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Umur saya dua puluh tahun.» (cue: «tiga puluh»)",
+              "answer": "«Umur saya tiga puluh tahun.»"
+            },
+            {
+              "prompt": "«Umur dia tiga puluh tahun.» (cue: «empat puluh»)",
+              "answer": "«Umur dia empat puluh tahun.»"
+            },
+            {
+              "prompt": "«Saya ada dua ringgit.» (cue: «lima»)",
+              "answer": "«Saya ada lima ringgit.»"
+            },
+            {
+              "prompt": "«Saya ada seratus ringgit.» (cue: «dua ratus»)",
+              "answer": "«Saya ada dua ratus ringgit.»"
+            },
+            {
+              "prompt": "«Saya ada seribu ringgit.» (cue: «dua ribu»)",
+              "answer": "«Saya ada dua ribu ringgit.»"
+            },
+            {
+              "prompt": "«Umur saya tiga puluh tahun.» (cue: «empat puluh satu»)",
+              "answer": "«Umur saya empat puluh satu tahun.»"
+            },
+            {
+              "prompt": "«Nombor telefon saya kosong satu dua.» (cue: «kosong satu empat»)",
+              "answer": "«Nombor telefon saya kosong satu empat.»"
+            },
+            {
+              "prompt": "«Nombor telefon saya kosong satu tiga.» (cue: «kosong satu lima»)",
+              "answer": "«Nombor telefon saya kosong satu lima.»"
+            }
+          ],
+          "setup": [
+            "Replace the indicated part; say the complete answer."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Transform the statement according to the instruction.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Ask for the age: «Umur saya tiga puluh tahun.»",
+              "answer": "«Berapa umur encik?»"
+            },
+            {
+              "prompt": "Ask for a telephone number: «Nombor telefon saya kosong satu dua.»",
+              "answer": "«Berapa nombor telefon encik?»"
+            },
+            {
+              "prompt": "Make negative: «Umur dia dua puluh tahun.»",
+              "answer": "«Umur dia bukan dua puluh tahun.»"
+            },
+            {
+              "prompt": "Say 12 as a quantity: «satu dua»",
+              "answer": "«dua belas»"
+            },
+            {
+              "prompt": "Say 20 as separate digits: «dua puluh»",
+              "answer": "«dua, kosong»"
+            },
+            {
+              "prompt": "Say 200 from the parts «dua» and «ratus».",
+              "answer": "«dua ratus»"
+            },
+            {
+              "prompt": "Say 1,000 from the parts «satu» and «ribu».",
+              "answer": "«seribu»"
+            },
+            {
+              "prompt": "Check the digit sequence: «kosong satu tiga».",
+              "answer": "«Kosong satu tiga, betul?»"
+            }
+          ],
+          "setup": [
+            "Transform the statement according to the instruction."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Answer, then reverse the question and answer roles.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Berapa umur encik?» (30)",
+              "answer": "«Umur saya tiga puluh tahun.»"
+            },
+            {
+              "prompt": "«Berapa umur puan?» (42)",
+              "answer": "«Umur saya empat puluh dua tahun.»"
+            },
+            {
+              "prompt": "«Nombor telefon encik?» (fictional 012)",
+              "answer": "«Kosong satu dua, …»"
+            },
+            {
+              "prompt": "«Nombor telefon puan?» (fictional 013)",
+              "answer": "«Kosong satu tiga, …»"
+            },
+            {
+              "prompt": "Answer: «Umur saya dua puluh tahun.» Ask the question.",
+              "answer": "«Berapa umur encik?»"
+            },
+            {
+              "prompt": "Answer: «Nombor telefon saya kosong satu empat.» Ask the question.",
+              "answer": "«Berapa nombor telefon encik?»"
+            },
+            {
+              "prompt": "Answer: «Saya ada seratus ringgit.» Ask how much.",
+              "answer": "«Encik ada berapa ringgit?»"
+            },
+            {
+              "prompt": "Answer: «Umur dia tiga puluh lima tahun.» Ask the question.",
+              "answer": "«Berapa umur dia?»"
+            }
+          ],
+          "setup": [
+            "Answer, then reverse the question and answer roles."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Select from the cumulative question words taught through chapter 3.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ khabar?» → «Khabar baik.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«___ nama encik?» → «Nama saya Tanaka.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«Encik di ___?» → «Di kelas.»",
+              "answer": "«di mana» («Encik di mana?»)"
+            },
+            {
+              "prompt": "«___ encik orang Jepun?» → «Ya.»",
+              "answer": "«Adakah»"
+            },
+            {
+              "prompt": "«___ saya tanya?» → «Boleh.»",
+              "answer": "«Bolehkah»"
+            },
+            {
+              "prompt": "«___ umur encik?» → «Tiga puluh tahun.»",
+              "answer": "«Berapa»"
+            },
+            {
+              "prompt": "«___ nama puan?» (formal -kah) → «Nama saya Aini.»",
+              "answer": "«Siapakah»"
+            },
+            {
+              "prompt": "«___ nombor telefon encik?» → «Kosong satu dua.»",
+              "answer": "«Berapa»"
+            }
+          ],
+          "setup": [
+            "Select from the cumulative question words taught through chapter 3."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read two turns and add one meaningful turn without looking at the key.",
+        "ja": "二行の会話を読み、自分で一行を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "a new classmate",
+              "prompt": "A: «Berapa umur encik?»  B: «Umur saya tiga puluh tahun.»  A: ____",
+              "answer": "«Umur saya dua puluh sembilan tahun.»"
+            },
+            {
+              "cue": "a fictional registration form",
+              "prompt": "A: «Nombor telefon puan?»  B: «Kosong satu dua, tiga empat lima.»  A: ____",
+              "answer": "«Terima kasih, puan.»"
+            },
+            {
+              "cue": "correcting a digit",
+              "prompt": "A: «Nombor telefon encik kosong satu tiga?»  B: «Bukan. Kosong satu dua.»  A: ____",
+              "answer": "«Oh, kosong satu dua.»"
+            },
+            {
+              "cue": "asking about a friend",
+              "prompt": "A: «Umur kawan awak berapa?»  B: «Umur dia dua puluh lima tahun.»  A: ____",
+              "answer": "«Terima kasih.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [
+        {
+          "en": "Third line must respond meaningfully; no memorised third line required."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3a-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Use all cumulative question words, including -kah and «berapa».",
+        "ja": "第1章から第3章までの疑問語を一緒に復習します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask how someone is."
+            },
+            {
+              "prompt": "Ask who your classmate is."
+            },
+            {
+              "prompt": "Ask where the classmate is."
+            },
+            {
+              "prompt": "Ask formally if your partner is Japanese with «Adakah»."
+            },
+            {
+              "prompt": "Ask for permission to ask a question with «Bolehkah»."
+            },
+            {
+              "prompt": "Ask an age with «berapa»."
+            },
+            {
+              "prompt": "Ask the name with «Siapakah»."
+            }
+          ],
+          "setup": [
+            "Full chapter 1 to 3 set: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa»",
+            "Practise formal -kah forms only after the corresponding plain form."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "key": [
+        {
+          "en": "Examples: «Apa khabar?» «Siapa nama encik?» «Di manakah pejabat encik?»"
+        },
+        {
+          "en": "«Adakah encik orang Jepun?» «Bolehkah saya tanya?» «Berapa harga ini?»"
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the numbered combinations aloud.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Berapa harga epal ini?»"
+            },
+            {
+              "prompt": "«Harganya dua ringgit.»"
+            },
+            {
+              "prompt": "«Berapa harga pisang itu?»"
+            },
+            {
+              "prompt": "«Harganya empat ringgit.»"
+            },
+            {
+              "prompt": "«Saya bayar tunai.»"
+            },
+            {
+              "prompt": "«Saya bayar dengan kad.»"
+            },
+            {
+              "prompt": "«Baki satu ringgit lima puluh sen.»"
+            },
+            {
+              "prompt": "«Wang saya cukup.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [
+        {
+          "en": "Read each line twice. Say «ringgit», then «sen», and the full amount."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Replace the indicated part; say the complete answer.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Harganya dua ringgit.» (cue: «lima»)",
+              "answer": "«Harganya lima ringgit.»"
+            },
+            {
+              "prompt": "«Harganya lima ringgit.» (cue: «lapan»)",
+              "answer": "«Harganya lapan ringgit.»"
+            },
+            {
+              "prompt": "«Harga ini mahal.» (cue: «murah»)",
+              "answer": "«Harga ini murah.»"
+            },
+            {
+              "prompt": "«Saya bayar tunai.» (cue: «dengan kad»)",
+              "answer": "«Saya bayar dengan kad.»"
+            },
+            {
+              "prompt": "«Saya beli epal.» (cue: «mangga»)",
+              "answer": "«Saya beli mangga.»"
+            },
+            {
+              "prompt": "«Saya beli mangga.» (cue: «pisang»)",
+              "answer": "«Saya beli pisang.»"
+            },
+            {
+              "prompt": "«Baki satu ringgit.» (cue: «dua ringgit»)",
+              "answer": "«Baki dua ringgit.»"
+            },
+            {
+              "prompt": "«Dua ringgit sahaja.» (cue: «empat ringgit»)",
+              "answer": "«Empat ringgit sahaja.»"
+            }
+          ],
+          "setup": [
+            "Replace the indicated part; say the complete answer."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Transform the statement according to the instruction.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Ask the price: «Harganya lima ringgit.»",
+              "answer": "«Berapa harganya?»"
+            },
+            {
+              "prompt": "Confirm the cash amount: «Saya bayar sepuluh ringgit.»",
+              "answer": "«Saya bayar sepuluh ringgit, betul?»"
+            },
+            {
+              "prompt": "Make a noun negation: «Ini epal.» («mangga»)",
+              "answer": "«Ini bukan epal. Ini mangga.»"
+            },
+            {
+              "prompt": "State the price in «sen»: RM0.50.",
+              "answer": "«Lima puluh sen.»"
+            },
+            {
+              "prompt": "Ask about card payment: «Saya bayar dengan kad.»",
+              "answer": "«Boleh bayar dengan kad?»"
+            },
+            {
+              "prompt": "Say the change: RM10 minus RM8.50.",
+              "answer": "«Baki satu ringgit lima puluh sen.»"
+            },
+            {
+              "prompt": "State the total for two RM2 apples.",
+              "answer": "«Jumlah empat ringgit.»"
+            },
+            {
+              "prompt": "Correct this amount: «Lapan ringgit lima sen.» (RM8.50)",
+              "answer": "«Lapan ringgit lima puluh sen.»"
+            }
+          ],
+          "setup": [
+            "Transform the statement according to the instruction."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Answer, then reverse the question and answer roles.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Berapa harga epal ini?» (RM2)",
+              "answer": "«Harganya dua ringgit.»"
+            },
+            {
+              "prompt": "«Berapa harga pisang?» (RM4)",
+              "answer": "«Harganya empat ringgit.»"
+            },
+            {
+              "prompt": "«Boleh bayar dengan kad?» (yes)",
+              "answer": "«Boleh.»"
+            },
+            {
+              "prompt": "«Baki berapa?» (RM1.50)",
+              "answer": "«Baki satu ringgit lima puluh sen.»"
+            },
+            {
+              "prompt": "Answer: «Harganya lapan ringgit.» Ask the question.",
+              "answer": "«Berapa harga mangga ini?»"
+            },
+            {
+              "prompt": "Answer: «Saya bayar tunai.» Ask how the customer pays.",
+              "answer": "«Encik bayar tunai?»"
+            },
+            {
+              "prompt": "Answer: «Jumlah sepuluh ringgit.» Ask the total.",
+              "answer": "«Jumlah berapa?»"
+            },
+            {
+              "prompt": "Answer: «Tidak, ini mangga.» Ask if this is an apple.",
+              "answer": "«Ini epal?»"
+            }
+          ],
+          "setup": [
+            "Answer, then reverse the question and answer roles."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Select from the cumulative question words taught through chapter 3.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ harga epal?» → «Dua ringgit.»",
+              "answer": "«Berapa»"
+            },
+            {
+              "prompt": "«___ khabar?» → «Baik.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«Kawan saya ___?» → «Di pasar.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ bayar dengan kad?» (permission) → «Boleh.»",
+              "answer": "«Bolehkah»"
+            },
+            {
+              "prompt": "«___ ini epal?» (yes/no) → «Ya.»",
+              "answer": "«Adakah»"
+            },
+            {
+              "prompt": "«___ nama puan?» (-kah) → «Aini.»",
+              "answer": "«Siapakah»"
+            },
+            {
+              "prompt": "«___ harga pisang ini?» → «Empat ringgit.»",
+              "answer": "«Berapa»"
+            }
+          ],
+          "setup": [
+            "Select from the cumulative question words taught through chapter 3."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read two turns and add one meaningful turn without looking at the key.",
+        "ja": "二行の会話を読み、自分で一行を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "fruit-stall price",
+              "prompt": "A: «Berapa harga epal?»  B: «Dua ringgit.»  A: ____",
+              "answer": "«Saya beli epal.»"
+            },
+            {
+              "cue": "payment method",
+              "prompt": "A: «Boleh bayar dengan kad?»  B: «Boleh.»  A: ____",
+              "answer": "«Terima kasih.»"
+            },
+            {
+              "cue": "change after cash",
+              "prompt": "A: «Baki berapa?»  B: «Satu ringgit lima puluh sen.»  A: ____",
+              "answer": "«Ya, betul.»"
+            },
+            {
+              "cue": "correcting an item",
+              "prompt": "A: «Ini pisang?»  B: «Bukan, ini mangga.»  A: ____",
+              "answer": "«Oh, terima kasih.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [
+        {
+          "en": "Third line must respond meaningfully; no memorised third line required."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3b-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Use all cumulative question words, including -kah and «berapa».",
+        "ja": "第1章から第3章までの疑問語を一緒に復習します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask how a seller is."
+            },
+            {
+              "prompt": "Ask the seller’s name."
+            },
+            {
+              "prompt": "Ask where the seller is."
+            },
+            {
+              "prompt": "Ask whether the fruit is an apple using «Adakah»."
+            },
+            {
+              "prompt": "Ask whether card payment is possible using «Bolehkah»."
+            },
+            {
+              "prompt": "Ask a price using «berapa»."
+            },
+            {
+              "prompt": "Ask formally who the cashier is with «Siapakah»."
+            }
+          ],
+          "setup": [
+            "Full chapter 1 to 3 set: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa»",
+            "Practise formal -kah forms only after the corresponding plain form."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "key": [
+        {
+          "en": "Examples: «Apa khabar?» «Siapa nama encik?» «Di manakah pejabat encik?»"
+        },
+        {
+          "en": "«Adakah encik orang Jepun?» «Bolehkah saya tanya?» «Berapa harga ini?»"
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the numbered combinations aloud.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Kali pertama.»"
+            },
+            {
+              "prompt": "«Kali kedua.»"
+            },
+            {
+              "prompt": "«Kali ketiga.»"
+            },
+            {
+              "prompt": "«Setengah kilo.»"
+            },
+            {
+              "prompt": "«Suku kilo.»"
+            },
+            {
+              "prompt": "«Tiga suku kilo.»"
+            },
+            {
+              "prompt": "«Dua puluh peratus.»"
+            },
+            {
+              "prompt": "«Panjang tiga puluh sentimeter.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [
+        {
+          "en": "Read each line twice. Check «pertama» (never ‹kesatu›) and that every number has its unit."
+        }
+      ],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Replace the indicated part; say the complete answer.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Ini kali pertama.» (cue: «kedua»)",
+              "answer": "«Ini kali kedua.»"
+            },
+            {
+              "prompt": "«Ini kali kedua.» (cue: «ketiga»)",
+              "answer": "«Ini kali ketiga.»"
+            },
+            {
+              "prompt": "«Setengah kilo.» (cue: «suku»)",
+              "answer": "«Suku kilo.»"
+            },
+            {
+              "prompt": "«Suku kilo.» (cue: «tiga suku»)",
+              "answer": "«Tiga suku kilo.»"
+            },
+            {
+              "prompt": "«Diskaun sepuluh peratus.» (cue: «dua puluh»)",
+              "answer": "«Diskaun dua puluh peratus.»"
+            },
+            {
+              "prompt": "«Panjang bungkusan ini tiga puluh sentimeter.» (cue: «lebar»)",
+              "answer": "«Lebar bungkusan ini tiga puluh sentimeter.»"
+            },
+            {
+              "prompt": "«Lebar bungkusan ini tiga puluh sentimeter.» (cue: «tinggi», «sepuluh»)",
+              "answer": "«Tinggi bungkusan ini sepuluh sentimeter.»"
+            },
+            {
+              "prompt": "«Berat bungkusan ini dua kilo.» (cue: «setengah kilo»)",
+              "answer": "«Berat bungkusan ini setengah kilo.»"
+            }
+          ],
+          "setup": [
+            "Replace the indicated part; say the complete answer."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Transform the statement according to the instruction.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Make ordinal: «dua» → ___.",
+              "answer": "«kedua»"
+            },
+            {
+              "prompt": "Make ordinal: «tiga» → ___.",
+              "answer": "«ketiga»"
+            },
+            {
+              "prompt": "Say one half in Malay.",
+              "answer": "«setengah» (or «separuh»)"
+            },
+            {
+              "prompt": "Say one quarter in Malay.",
+              "answer": "«suku»"
+            },
+            {
+              "prompt": "Say three quarters in Malay.",
+              "answer": "«tiga suku»"
+            },
+            {
+              "prompt": "Read 2.5 with «perpuluhan».",
+              "answer": "«dua perpuluhan lima»"
+            },
+            {
+              "prompt": "Say 50% with «peratus».",
+              "answer": "«lima puluh peratus»"
+            },
+            {
+              "prompt": "Say this label the spoken way: «Kelebaran: dua puluh sentimeter.»",
+              "answer": "«Lebar dua puluh sentimeter.»"
+            }
+          ],
+          "setup": [
+            "Transform the statement according to the instruction."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Answer, then reverse the question and answer roles.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Ini kali kedua?» (yes)",
+              "answer": "«Ya, kali kedua.»"
+            },
+            {
+              "prompt": "«Ini kali ketiga?» (no, second)",
+              "answer": "«Bukan, kali kedua.»"
+            },
+            {
+              "prompt": "«Berapa kilo?» (half)",
+              "answer": "«Setengah kilo.»"
+            },
+            {
+              "prompt": "«Berapa kilo?» (quarter)",
+              "answer": "«Suku kilo.»"
+            },
+            {
+              "prompt": "«Diskaun berapa peratus?» (20)",
+              "answer": "«Dua puluh peratus.»"
+            },
+            {
+              "prompt": "«Berapa tinggi bungkusan ini?» (10 cm)",
+              "answer": "«Sepuluh sentimeter.»"
+            },
+            {
+              "prompt": "Answer: «Empat puluh sentimeter.» Ask the length.",
+              "answer": "«Berapa panjang bungkusan ini?»"
+            },
+            {
+              "prompt": "Answer: «Tiga puluh sentimeter.» Ask the width.",
+              "answer": "«Berapa lebar bungkusan ini?»"
+            }
+          ],
+          "setup": [
+            "Answer, then reverse the question and answer roles."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Select from the cumulative question words taught through chapter 3.",
+        "ja": "番号順に口頭で練習し、ペアで交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ harga selepas diskaun?» → «Lapan ringgit.»",
+              "answer": "«Berapa»"
+            },
+            {
+              "prompt": "«___ nama encik?» → «Tanaka.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«___ khabar?» → «Baik.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«Pejabat pos ___?» → «Di Bangsar.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ saya tanya?» → «Boleh.»",
+              "answer": "«Bolehkah»"
+            },
+            {
+              "prompt": "«___ encik orang Jepun?» → «Ya.»",
+              "answer": "«Adakah»"
+            },
+            {
+              "prompt": "«___ nama puan?» (formal -kah) → «Aini.»",
+              "answer": "«Siapakah»"
+            },
+            {
+              "prompt": "«___ kilo mangga?» → «Setengah kilo.»",
+              "answer": "«Berapa»"
+            }
+          ],
+          "setup": [
+            "Select from the cumulative question words taught through chapter 3."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read two turns and add one meaningful turn without looking at the key.",
+        "ja": "二行の会話を読み、自分で一行を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "meeting someone new",
+              "prompt": "A: «Ini kali pertama encik di Malaysia?»  B: «Bukan, kali kedua.»  A: ____",
+              "answer": "«Oh, kali kedua! Selamat datang lagi.»"
+            },
+            {
+              "cue": "at the morning market",
+              "prompt": "A: «Berapa kilo mangga?»  B: «Setengah kilo.»  A: ____",
+              "answer": "«Baik. Berapa harganya?»"
+            },
+            {
+              "cue": "a discount sign",
+              "prompt": "A: «Diskaun berapa peratus?»  B: «Dua puluh peratus.»  A: ____",
+              "answer": "«Harga selepas diskaun berapa?»"
+            },
+            {
+              "cue": "a parcel at the post office",
+              "prompt": "A: «Berapa berat bungkusan ini?»  B: «Dua kilo.»  A: ____",
+              "answer": "«Berapa panjang bungkusan ini?»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [
+        {
+          "en": "Third line must respond meaningfully; no memorised third line required."
+        }
+      ],
+      "unit": "3C"
+    },
+    {
+      "id": "3c-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Use all cumulative question words, including -kah and «berapa».",
+        "ja": "第1章から第3章までの疑問語を一緒に復習します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask how someone is."
+            },
+            {
+              "prompt": "Ask who the parcel is for."
+            },
+            {
+              "prompt": "Ask where the post office is."
+            },
+            {
+              "prompt": "Ask the clerk’s name with the formal -kah form."
+            },
+            {
+              "prompt": "Ask whether this is the customer’s first visit with «Adakah»."
+            },
+            {
+              "prompt": "Ask whether you can pay by card with «Bolehkah»."
+            },
+            {
+              "prompt": "Ask the width of a parcel with «berapa»."
+            }
+          ],
+          "setup": [
+            "Full chapter 1 to 3 set: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa»",
+            "Practise formal -kah forms only after the corresponding plain form."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "key": [
+        {
+          "en": "Examples: «Apa khabar?» «Siapa nama encik?» «Di manakah pejabat encik?»"
+        },
+        {
+          "en": "«Adakah encik orang Jepun?» «Bolehkah saya tanya?» «Berapa harga ini?»"
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "3a-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, complete gaps, then perform a full conversation with changed facts.",
+        "ja": "会話を読んでから、空所版、数字や条件を変えた版の順に進みます。"
+      },
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "frames": [
+        "ms-c03-f03",
+        "ms-c03-f07"
+      ],
+      "model": [
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, Encik Tanaka. Apa khabar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Khabar baik, terima kasih. Puan pula?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Siapa nama kawan encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Nama dia Yuki. Dia orang Jepun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa umur Yuki?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Umur dia dua puluh sembilan tahun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa umur encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Umur saya tiga puluh lima tahun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Nombor telefon encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Nombor telefon saya kosong satu dua, tiga empat lima enam."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Betul? Kosong satu dua, tiga empat lima enam?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, betul. Terima kasih, puan."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, Encik Tanaka. Apa khabar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Siapa nama kawan encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa umur Yuki?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa umur encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Nombor telefon encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Betul? Kosong satu dua, tiga empat lima enam?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, betul. Terima kasih, puan."
+        }
+      ],
+      "gap_key": [
+        "Khabar baik, terima kasih. Puan pula?",
+        "Nama dia Yuki. Dia orang Jepun.",
+        "Umur dia dua puluh sembilan tahun.",
+        "Umur saya tiga puluh lima tahun.",
+        "Nombor telefon saya kosong satu dua, tiga empat lima enam."
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Aini",
+            "ms": "Selamat petang, Encik Tanaka. Apa khabar?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Khabar baik, terima kasih. Puan pula?"
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Baik. Siapa nama kawan encik?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Nama dia Kenji. Dia orang Jepun."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Berapa umur Kenji?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Umur dia tiga puluh dua tahun."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Berapa umur encik?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Umur saya empat puluh satu tahun."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Nombor telefon encik?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Nombor telefon saya kosong satu empat, lima enam tujuh lapan."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Betul? Kosong satu empat, lima enam tujuh lapan?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Ya, betul. Terima kasih, puan."
+          }
+        ],
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        }
+      },
+      "key": [
+        {
+          "en": "Model has 12 turns; perform the full changed-facts variant before removing the script."
+        },
+        {
+          "en": "Gaps correspond to turns 2, 4, 6, 8 and 10. Check the meaning, number and register."
+        },
+        {
+          "en": "Ask learners to repeat with their own factual values; do not collect real telephone numbers."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, complete gaps, then perform a full conversation with changed facts.",
+        "ja": "会話を読んでから、空所版、数字や条件を変えた版の順に進みます。"
+      },
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "frames": [
+        "ms-c03-f01",
+        "ms-c03-f02"
+      ],
+      "model": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi. Berapa harga mangga ini?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Harganya lapan ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Berapa harga pisang itu?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Empat ringgit sahaja."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya beli mangga ini sahaja."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Baik. Jumlah lapan ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya bayar tunai. Ini sepuluh ringgit."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Terima kasih. Baki satu ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Betul, satu ringgit lima puluh sen?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Ya, betul."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih. Jumpa lagi."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Sama-sama. Selamat jalan."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi. Berapa harga mangga ini?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Berapa harga pisang itu?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya beli mangga ini sahaja."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya bayar tunai. Ini sepuluh ringgit."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Betul, satu ringgit lima puluh sen?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih. Jumpa lagi."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Sama-sama. Selamat jalan."
+        }
+      ],
+      "gap_key": [
+        "Harganya lapan ringgit lima puluh sen.",
+        "Empat ringgit sahaja.",
+        "Baik. Jumlah lapan ringgit lima puluh sen.",
+        "Terima kasih. Baki satu ringgit lima puluh sen.",
+        "Ya, betul."
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Tanaka",
+            "ms": "Selamat petang. Berapa harga epal ini?"
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Harganya enam ringgit dua puluh sen."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Berapa harga pisang itu?"
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Tiga ringgit sahaja."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Saya beli epal ini sahaja."
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Baik. Jumlah enam ringgit dua puluh sen."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Saya bayar tunai. Ini sepuluh ringgit."
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Terima kasih. Baki tiga ringgit lapan puluh sen."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Betul, tiga ringgit lapan puluh sen?"
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Ya, betul."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Terima kasih. Jumpa lagi."
+          },
+          {
+            "speaker": "Penjual",
+            "ms": "Sama-sama. Selamat jalan."
+          }
+        ],
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        }
+      },
+      "key": [
+        {
+          "en": "Model has 12 turns; perform the full changed-facts variant before removing the script."
+        },
+        {
+          "en": "Gaps correspond to turns 2, 4, 6, 8 and 10. Check the meaning, number and register."
+        },
+        {
+          "en": "Ask learners to repeat with their own factual values; do not collect real telephone numbers."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, complete gaps, then perform a full conversation with changed facts.",
+        "ja": "会話を読んでから、空所版、数字や条件を変えた版の順に進みます。"
+      },
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "frames": [
+        "ms-c03-f04",
+        "ms-c03-f05",
+        "ms-c03-f06"
+      ],
+      "model": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, puan. Ini kali pertama saya di pejabat pos ini."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, encik. Bungkusan ini untuk siapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Untuk kawan saya di Osaka."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Saya timbang dulu. Berat dua kilo."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dua kilo. Berapa harganya?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sebelum itu, berapa panjang dan lebar bungkusan ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Panjang tiga puluh sentimeter, lebar dua puluh sentimeter."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Tinggi pula?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Tinggi sepuluh sentimeter."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Jumlah empat puluh lima ringgit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh bayar dengan kad?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Boleh. Sebelum bayar, encik isi borang ini, ya."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, puan. Ini kali pertama saya di pejabat pos ini."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Untuk kawan saya di Osaka."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dua kilo. Berapa harganya?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Panjang tiga puluh sentimeter, lebar dua puluh sentimeter."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Tinggi sepuluh sentimeter."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh bayar dengan kad?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Boleh. Sebelum bayar, encik isi borang ini, ya."
+        }
+      ],
+      "gap_key": [
+        "Selamat pagi, encik. Bungkusan ini untuk siapa?",
+        "Baik. Saya timbang dulu. Berat dua kilo.",
+        "Sebelum itu, berapa panjang dan lebar bungkusan ini?",
+        "Tinggi pula?",
+        "Baik. Jumlah empat puluh lima ringgit."
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "ms": "Selamat petang, encik. Ini kali kedua saya di pejabat pos ini."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Selamat petang, cik. Bungkusan ini untuk siapa?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Untuk keluarga saya di Kyoto."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Baik. Saya timbang dulu. Berat satu perpuluhan lima kilo."
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Satu perpuluhan lima kilo. Berapa harganya?"
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Sebelum itu, berapa panjang dan lebar bungkusan ini?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Panjang empat puluh sentimeter, lebar tiga puluh sentimeter."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Tinggi pula?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Tinggi dua puluh sentimeter."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Baik. Jumlah tiga puluh lima ringgit."
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Saya bayar tunai. Ini lima puluh ringgit."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Terima kasih, cik. Baki lima belas ringgit."
+          }
+        ],
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        }
+      },
+      "key": [
+        {
+          "en": "Model has 12 turns; perform the full changed-facts variant before removing the script."
+        },
+        {
+          "en": "Gaps correspond to turns 2, 4, 6, 8 and 10. Check the meaning, number and register."
+        },
+        {
+          "en": "Ask learners to repeat with their own factual values; do not collect real telephone numbers."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "listening": [
+    {
+      "id": "3a-listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "explain": {
+        "en": "Teacher-read script only; preview, listen for specific facts and then shadow.",
+        "ja": "先生が台本を二度読み、数字を聞き取ります。音声ファイルはありません。"
+      },
+      "read": {
+        "en": "Teacher reads each line twice, in natural Malaysian standard pronunciation."
+      },
+      "script": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, puan. Nombor giliran saya seratus dua belas."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, encik. Baik, nombor seratus dua belas. Encik isi borang ini, ya."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Ini pasport saya."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Terima kasih. Siapa nama encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Nama saya Tanaka Kenji. Saya orang Jepun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa umur encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Umur saya tiga puluh lima tahun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik tinggal di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tinggal di Mont Kiara."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa nombor telefon encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan. Betul?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Betul. Puan, anak saya pun boleh ada akaun?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Boleh. Berapa umur anak encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Umur dia dua belas tahun. Dia pelajar sekolah Jepun."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Untuk anak encik, isi borang ini juga. Nombor telefon untuk anak encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Nombor telefon saya juga. Terima kasih, puan."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sama-sama, Encik Tanaka."
+        }
+      ],
+      "before": [
+        {
+          "en": "Predict the topic: opening a bank account: queue number, form, age and a fictional phone number"
+        },
+        {
+          "en": "Read the six possible answer categories without the script."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Tanaka’s queue number?",
+          "a": "112"
+        },
+        {
+          "q": "What does he give the clerk with the form?",
+          "a": "his passport («pasport»)"
+        },
+        {
+          "q": "How old is Tanaka?",
+          "a": "35"
+        },
+        {
+          "q": "Where does he live?",
+          "a": "Mont Kiara"
+        },
+        {
+          "q": "Write his fictional phone number.",
+          "a": "012-345 6789"
+        },
+        {
+          "q": "Who else can open an account?",
+          "a": "his child («anak»)"
+        },
+        {
+          "q": "How old is his child?",
+          "a": "12"
+        },
+        {
+          "q": "Which phone number is given for the child?",
+          "a": "Tanaka’s own number"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers with a partner, then shadow the key numerical sentences."
+        },
+        {
+          "en": "Change one fact and say why the number or total changes."
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not distribute the script before the first listening."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "explain": {
+        "en": "Teacher-read script only; preview, listen for specific facts and then shadow.",
+        "ja": "先生が台本を二度読み、数字を聞き取ります。音声ファイルはありません。"
+      },
+      "read": {
+        "en": "Teacher reads each line twice, in natural Malaysian standard pronunciation."
+      },
+      "script": [
+        {
+          "speaker": "Penjual",
+          "ms": "Selamat pagi, encik. Mangga ini segar. Satu mangga lapan ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Lapan ringgit lima puluh sen? Mahal. Berapa harga epal itu?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Epal murah. Satu epal dua ringgit sahaja."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pisang ini pula, berapa harganya?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Pisang ini empat ringgit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Kurang sikit, boleh?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Boleh. Pisang tiga ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Saya beli dua epal dan pisang ini."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Dua epal empat ringgit, pisang tiga ringgit lima puluh sen. Jumlah tujuh ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh bayar dengan kad?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Maaf, tunai sahaja."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Ini sepuluh ringgit."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Terima kasih. Baki dua ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya ada dua belas ringgit lagi. Satu mangga untuk kawan saya, boleh?"
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Boleh. Lapan ringgit lima puluh sen. Wang encik cukup."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ini sepuluh ringgit."
+        },
+        {
+          "speaker": "Penjual",
+          "ms": "Baki satu ringgit lima puluh sen. Terima kasih, encik!"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih. Jumpa lagi!"
+        }
+      ],
+      "before": [
+        {
+          "en": "Predict the topic: buying fruit at a morning-market stall: prices, a small discount, cash only, change"
+        },
+        {
+          "en": "Read the six possible answer categories without the script."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much is one mango?",
+          "a": "RM8.50"
+        },
+        {
+          "q": "How much is one apple?",
+          "a": "RM2"
+        },
+        {
+          "q": "What does Tanaka say to ask for a lower price?",
+          "a": "«Kurang sikit, boleh?»"
+        },
+        {
+          "q": "What is the banana price after that?",
+          "a": "RM3.50"
+        },
+        {
+          "q": "What is the first total?",
+          "a": "RM7.50"
+        },
+        {
+          "q": "Can he pay by card?",
+          "a": "no, cash only"
+        },
+        {
+          "q": "How much change does he get from RM10 the first time?",
+          "a": "RM2.50"
+        },
+        {
+          "q": "Who is the mango for?",
+          "a": "his friend"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers with a partner, then shadow the key numerical sentences."
+        },
+        {
+          "en": "Change one fact and say why the number or total changes."
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not distribute the script before the first listening."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "explain": {
+        "en": "Teacher-read script only; preview, listen for specific facts and then shadow.",
+        "ja": "先生が台本を二度読み、数字を聞き取ります。音声ファイルはありません。"
+      },
+      "read": {
+        "en": "Teacher reads each line twice, in natural Malaysian standard pronunciation."
+      },
+      "script": [
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, encik. Mangga ini segar. Harganya sepuluh ringgit satu kilo."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, mak cik. Ini kali kedua saya di pasar ini. Saya beli setengah kilo, ya."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Setengah kilo, lima ringgit. Pagi ini ada diskaun dua puluh peratus."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dua puluh peratus? Harga selepas diskaun empat ringgit, betul?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Ya, betul. Sebelum diskaun lima ringgit, selepas diskaun empat ringgit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya beli pisang juga. Suku kilo sahaja."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Suku kilo pisang, dua ringgit. Jumlah enam ringgit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ini sepuluh ringgit."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Terima kasih. Baki empat ringgit. Jumpa lagi!"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Selamat pagi, encik. Bungkusan ini untuk siapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Untuk kawan saya di Osaka. Ini alamat dan poskod dia."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Baik. Saya timbang dulu. Berat satu perpuluhan lima kilo."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Satu perpuluhan lima kilo. Berapa harganya?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Sebelum itu, berapa panjang, lebar dan tinggi bungkusan ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Panjang empat puluh sentimeter, lebar tiga puluh sentimeter dan tinggi dua puluh sentimeter."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Baik. Jumlah tiga puluh lima ringgit. Encik bayar dengan kad?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, dengan kad. Terima kasih, puan."
+        }
+      ],
+      "before": [
+        {
+          "en": "Predict the topic: Saturday morning: fruit at the morning market, then a parcel at the post office (fictional prices)"
+        },
+        {
+          "en": "Read the six possible answer categories without the script."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which visit to this market is it for Tanaka?",
+          "a": "the second («kali kedua»)"
+        },
+        {
+          "q": "How much mango does he buy?",
+          "a": "half a «kilo»"
+        },
+        {
+          "q": "What discount is there this morning?",
+          "a": "20%"
+        },
+        {
+          "q": "What does his mango cost after the discount?",
+          "a": "RM4"
+        },
+        {
+          "q": "How many bananas does he buy?",
+          "a": "a quarter «kilo»"
+        },
+        {
+          "q": "How much change does he get at the market?",
+          "a": "RM4"
+        },
+        {
+          "q": "How heavy is the parcel?",
+          "a": "1.5 kg"
+        },
+        {
+          "q": "What are the length, width and height of the parcel?",
+          "a": "40 cm, 30 cm, 20 cm"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers with a partner, then shadow the key numerical sentences."
+        },
+        {
+          "en": "Change one fact and say why the number or total changes."
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not distribute the script before the first listening."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "reading": [
+    {
+      "id": "3a-reading-1",
+      "type": "form",
+      "title": {
+        "en": "Reading and writing · A class registration form"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "explain": {
+        "en": "Read a practical text, answer questions, then write a short form or note.",
+        "ja": "短い実用文を読み、質問に答えてから、自分でも書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional student form",
+          "ms": "Nama: Tanaka · Umur: tiga puluh lima tahun · Nombor telefon: 012-3456."
+        },
+        {
+          "label": "Second fictional form",
+          "ms": "Nama: Yuki · Umur: dua puluh sembilan tahun · Nombor telefon: 016-234 5678."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How old is Tanaka?",
+          "a": "35"
+        },
+        {
+          "q": "Who is 29?",
+          "a": "Yuki"
+        },
+        {
+          "q": "Which fictional number belongs to Tanaka?",
+          "a": "012-3456"
+        },
+        {
+          "q": "Which first three digits belong to Yuki?",
+          "a": "016"
+        },
+        {
+          "q": "Write Tanaka’s age in Malay.",
+          "a": "«Umur saya tiga puluh lima tahun.»"
+        },
+        {
+          "q": "Ask Yuki for their age in Malay.",
+          "a": "«Berapa umur awak?»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write your own fictional name, age and phone digits into the blank form."
+          },
+          "lines": 3,
+          "model": "Nama: Aini · Umur: empat puluh dua tahun · Nombor telefon: 013-4567."
+        }
+      ],
+      "key": [
+        {
+          "en": "The quantities and prices in the text are fictional teaching examples."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-reading-1",
+      "type": "note",
+      "title": {
+        "en": "Reading and writing · A fictional fruit price list"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "explain": {
+        "en": "Read a practical text, answer questions, then write a short form or note.",
+        "ja": "短い実用文を読み、質問に答えてから、自分でも書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional price list",
+          "ms": "Epal RM2.00 · Pisang RM4.00 · Mangga RM8.50."
+        },
+        {
+          "label": "Fictional receipt",
+          "ms": "Jumlah RM8.50 · Bayar tunai RM10.00 · Baki RM1.50."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which fruit is RM4?",
+          "a": "«pisang»"
+        },
+        {
+          "q": "What is the mango price?",
+          "a": "RM8.50"
+        },
+        {
+          "q": "How much cash was paid?",
+          "a": "RM10"
+        },
+        {
+          "q": "What is the change?",
+          "a": "RM1.50"
+        },
+        {
+          "q": "Write the price of the apple in Malay.",
+          "a": "«Dua ringgit.»"
+        },
+        {
+          "q": "Write the amount of change in Malay.",
+          "a": "«Satu ringgit lima puluh sen.»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write a fictional two-item receipt with prices, total, cash paid and change."
+          },
+          "lines": 3,
+          "model": "Epal RM2 + Pisang RM4 = Jumlah RM6; Bayar tunai RM10; Baki RM4."
+        }
+      ],
+      "key": [
+        {
+          "en": "The quantities and prices in the text are fictional teaching examples."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-reading-1",
+      "type": "composition",
+      "title": {
+        "en": "Reading and writing · A market receipt and a parcel label"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "explain": {
+        "en": "Read a practical text, answer questions, then write a short form or note.",
+        "ja": "短い実用文を読み、質問に答えてから、自分でも書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional market receipt",
+          "ms": "Mangga setengah kilo RM5.00 · Diskaun dua puluh peratus -RM1.00 · Pisang suku kilo RM2.00 · Jumlah RM6.00 · Tunai RM10.00 · Baki RM4.00."
+        },
+        {
+          "label": "Fictional parcel label",
+          "ms": "Berat 1.5 kilo · Kepanjangan 40 sentimeter · Kelebaran 30 sentimeter · Ketinggian 20 sentimeter."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much mango was bought?",
+          "a": "«setengah kilo»"
+        },
+        {
+          "q": "What discount is shown?",
+          "a": "20%"
+        },
+        {
+          "q": "What is the total?",
+          "a": "RM6"
+        },
+        {
+          "q": "How much change was given?",
+          "a": "RM4"
+        },
+        {
+          "q": "How long is the parcel?",
+          "a": "40 cm"
+        },
+        {
+          "q": "Say the width of the parcel the spoken way.",
+          "a": "«Lebar tiga puluh sentimeter.»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write a fictional label for a parcel to a friend: weight, length, width and height, each with a unit. Then say it aloud the spoken way."
+          },
+          "lines": 3,
+          "model": "Berat 2 kilo · Kepanjangan 30 sentimeter · Kelebaran 20 sentimeter · Ketinggian 10 sentimeter."
+        }
+      ],
+      "key": [
+        {
+          "en": "Spoken: «Berat dua kilo. Panjang tiga puluh sentimeter, lebar dua puluh sentimeter, tinggi sepuluh sentimeter.»"
+        },
+        {
+          "en": "The quantities and prices in the text are fictional teaching examples."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "writing": [
+    {
+      "id": "3c-writing-1",
+      "title": {
+        "en": "Writing block · Receipt and parcel label"
+      },
+      "block": "W",
+      "minutes": 45,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "goal": {
+        "en": "I can write a simple receipt and a parcel label with quantities and units."
+      },
+      "explain": {
+        "en": "Additional 45-minute review or writing block using the taught chapter vocabulary.",
+        "ja": "追加45分ブロックでモデルを見てから自分で書くか復習します。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Model",
+            "ja": "例"
+          },
+          "lines": [
+            {
+              "en": "Receipt: «Mangga» «setengah kilo» RM5.00 · «Diskaun» «dua puluh peratus» -RM1.00 · «Jumlah» RM4.00."
+            },
+            {
+              "en": "Label: «Berat» 2 «kilo» · «Kepanjangan» 30 «sentimeter» · «Kelebaran» 20 «sentimeter» · «Ketinggian» 10 «sentimeter»."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Peer check",
+            "ja": "互いに確認"
+          },
+          "lines": [
+            {
+              "en": "☐ Every number has its unit."
+            },
+            {
+              "en": "☐ The percentage is labelled."
+            },
+            {
+              "en": "☐ Your partner can say the label the spoken way («panjang», «lebar», «tinggi»)."
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "task": {
+            "en": "Write a fictional market receipt with a fraction of a «kilo», a percentage discount, the total and the change."
+          },
+          "lines": 3,
+          "model": "Mangga setengah kilo RM5.00 · Diskaun dua puluh peratus -RM1.00 · Jumlah RM4.00."
+        },
+        {
+          "task": {
+            "en": "Write a label for a fictional parcel: weight, length, width and height, with units. Read it aloud the spoken way."
+          },
+          "lines": 3,
+          "model": "Berat 2 kilo · Kepanjangan 30 sentimeter · Kelebaran 20 sentimeter · Ketinggian 10 sentimeter."
+        }
+      ],
+      "key": [
+        {
+          "en": "This is an extra 45-minute skills or review block."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "review": [
+    {
+      "id": "3a-review-1",
+      "title": {
+        "en": "Review block · Chapters 1 to 3A"
+      },
+      "block": "R",
+      "minutes": 45,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "goal": {
+        "en": "I can retrieve greetings, introductions, numbers, ages and phone digits without notes."
+      },
+      "explain": {
+        "en": "Additional 45-minute review or writing block using the taught chapter vocabulary.",
+        "ja": "追加45分ブロックでモデルを見てから自分で書くか復習します。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Model",
+            "ja": "例"
+          },
+          "lines": [
+            {
+              "en": "Model: «Selamat pagi. Nama saya Tanaka. Umur saya tiga puluh tahun.»"
+            },
+            {
+              "en": "Model question: «Siapa nama encik? Berapa umur encik?»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Your turn",
+            "ja": "自分で"
+          },
+          "lines": [
+            {
+              "en": "Revisit the chapter 1 and 2 test prompts, then write three fictional ages and digit strings."
+            },
+            {
+              "en": "Partner A gives one value, B repeats it, then they swap."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Peer check",
+            "ja": "互いに確認"
+          },
+          "lines": [
+            {
+              "en": "☐ The greeting fits the time."
+            },
+            {
+              "en": "☐ «Nama saya» is in order."
+            },
+            {
+              "en": "☐ «Berapa» selects a number, not a name."
+            }
+          ]
+        }
+      ],
+      "key": [
+        {
+          "en": "Model: «Nama saya Tanaka. Umur saya tiga puluh tahun.»"
+        },
+        {
+          "en": "This is an extra 45-minute skills or review block."
+        }
+      ],
+      "unit": "3A"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "3a-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Verify a fictional class form"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "explain": {
+        "en": "Use the two role cards independently and respond to a mid-task change.",
+        "ja": "役割カードを使い、台本を見ずに話し、途中で条件を変えます。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "You are a class receptionist. Ask B their name, age and fictional telephone digits. Write their answers and read them back to B without notes."
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "You are a student. Choose a fictional age and digit string. Answer A and ask A to repeat your digits. Do not use an actual telephone number."
+          }
+        }
+      ],
+      "change": {
+        "en": "A reads one wrong digit. B must correct it politely, and A must repeat the corrected sequence."
+      },
+      "criteria": [
+        {
+          "en": "Ask «Berapa umur» and give a number with «tahun»."
+        },
+        {
+          "en": "Read fictional digits one at a time, check them and correct an error."
+        }
+      ],
+      "sample": [
+        "«Berapa umur encik?» — «Umur saya tiga puluh tahun.» / «Nombor telefon encik?» — «Kosong satu dua.»"
+      ],
+      "key": [
+        {
+          "en": "Do not use a real phone number. All practice prices, measurements and quantities are fictional."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Fruit-stall payment and correction"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "explain": {
+        "en": "Use the two role cards independently and respond to a mid-task change.",
+        "ja": "役割カードを使い、台本を見ずに話し、途中で条件を変えます。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "Customer: choose two fictional fruits and ask their individual prices. Choose cash or card. If cash, verify the numerical change."
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "Seller: use the fictional prices above, total the chosen items, and state how to pay. Give the customer a written total; explain the change if payment is in cash."
+          }
+        }
+      ],
+      "change": {
+        "en": "The customer switches from card to cash or changes one fruit. Recalculate and confirm."
+      },
+      "criteria": [
+        {
+          "en": "A asks «Berapa harga» for both fruits."
+        },
+        {
+          "en": "B states «ringgit» and «sen» clearly."
+        },
+        {
+          "en": "Both distinguish total, cash paid and change."
+        }
+      ],
+      "sample": [
+        "«Berapa harga mangga?» — «Lapan ringgit lima puluh sen.»"
+      ],
+      "key": [
+        {
+          "en": "Do not use a real phone number. All practice prices, measurements and quantities are fictional."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Send a parcel at the post office"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "explain": {
+        "en": "Use the two role cards independently and respond to a mid-task change.",
+        "ja": "役割カードを使い、台本を見ずに話し、途中で条件を変えます。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "Customer: you have a fictional parcel for a friend in Osaka: 2 kg, 30 cm long, 20 cm wide, 10 cm high. Say whether this is your first or second visit, answer the clerk, then ask the price and pay."
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "Post-office clerk: ask who the parcel is for, then its weight, length, width and height. Give a fictional total between RM40 and RM60 and ask how the customer will pay."
+          }
+        }
+      ],
+      "change": {
+        "en": "The customer adds a second parcel: half a «kilo», 20 cm × 15 cm × 5 cm. B asks the sizes again and gives a new total."
+      },
+      "criteria": [
+        {
+          "en": "B asks «Berapa berat», «Berapa panjang», «Berapa lebar» and «Berapa tinggi»."
+        },
+        {
+          "en": "A answers every size with a unit."
+        },
+        {
+          "en": "«kali pertama» or «kali kedua», the fraction and the total are said correctly."
+        }
+      ],
+      "sample": [
+        "«Berapa berat bungkusan ini?» — «Dua kilo.» «Berapa panjang?» — «Tiga puluh sentimeter.» «Jumlah empat puluh lima ringgit.»"
+      ],
+      "key": [
+        {
+          "en": "Do not use a real phone number. All practice prices, measurements and quantities are fictional."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "culture": [
+    {
+      "id": "3a-culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "explain": {
+        "en": "Read a usage note. Word-origin claims are limited to the Kata-Kata card notes.",
+        "ja": "マレーシアでの使い方について読みます。語源はKata-Kataカード注記のみを使います。"
+      },
+      "en": [
+        "Malaysian mobile numbers start with 01, for example 012, 016, 017 or 019, followed by seven or eight more digits. People read them digit by digit in small groups, usually following the dash: 012-345 6789 is «kosong satu dua, tiga empat lima, enam tujuh lapan sembilan». In phone numbers most people say «kosong» for zero; «sifar» is the standard word, which you also hear in maths and formal reading. Kata-Kata card ms-c03-001 notes that «kosong» also means \"empty\" or \"plain\" (chapter 5). When someone reads you a number, repeat it back in the same groups to check it.",
+        "Tens and teens follow a pattern that the Kata-Kata cards point out: «sepuluh» is ‹se-› (one) plus «puluh», «sebelas» is ‹se-› plus «belas», and «dua belas» is two plus «belas» (cards ms-c03-011 to ms-c03-013). In the same way 100, 1,000 and 1,000,000 are «seratus», «seribu» and «sejuta».",
+        "Age matters in Malaysian conversation because it helps decide how you address people. Someone a little older is «Abang» or «Kakak»; an older man or woman is «Pak cik» or «Mak cik» (chapter 1). Asking «Berapa umur …?» is normal about children and on forms, for example at a bank counter. With adults you have just met, especially at work, many people do not ask directly and simply choose a polite title."
+      ],
+      "ja": [
+        "マレーシアの携帯電話番号は 01 で始まり（012、016、017、019 など）、そのあとに7桁か8桁が続きます。読むときは数字を一つずつ、たいていハイフンの区切りに合わせて小さなまとまりで読みます：012-345 6789 は «kosong satu dua, tiga empat lima, enam tujuh lapan sembilan»。電話番号のゼロはたいてい «kosong» と言います。«sifar» は標準語で、算数や改まった読み上げでも聞きます。Kata-Kata カード ms-c03-001 によると、«kosong» には「空の」「何も入っていない」という意味もあります（第5章）。番号を読み上げてもらったら、同じ区切りで繰り返して確認しましょう。",
+        "10や11〜19の数には、Kata-Kata カードが示すきまりがあります：«sepuluh» は ‹se-›（1）＋«puluh»、«sebelas» は ‹se-›＋«belas»、«dua belas» は2＋«belas» です（カード ms-c03-011〜013）。同じように100・1000・100万は «seratus»・«seribu»・«sejuta» です。",
+        "マレーシアの会話では、相手をどう呼ぶかを決めるのに年齢が関わります。少し年上の人は «Abang»・«Kakak»、年配の男性・女性は «Pak cik»・«Mak cik» です（第1章）。子どもについてや書類では «Berapa umur …?» と聞くのは普通で、銀行の窓口でもそうです。ただし、初対面の大人、特に仕事の場では、直接年齢を聞かずに丁寧な呼び方を選ぶ人も多くいます。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "only Kata-Kata chapter 3 card notes where a word-origin or word-building claim is made"
+          }
+        }
+      ],
+      "source_note": {
+        "en": "Usage guidance and Japanese comparisons are drafts for Sam and native-speaker review."
+      },
+      "unit": "3A"
+    },
+    {
+      "id": "3b-culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "explain": {
+        "en": "Read a usage note. Word-origin claims are limited to the Kata-Kata card notes.",
+        "ja": "マレーシアでの使い方について読みます。語源はKata-Kataカード注記のみを使います。"
+      },
+      "en": [
+        "Malaysian prices are in «ringgit» (RM) and «sen», and RM1 is 100 «sen». Say the «ringgit» first, then the «sen»: RM8.50 is «lapan ringgit lima puluh sen». Kata-Kata card ms-c03-021 gives RM12.50 as «dua belas ringgit lima puluh sen». In quick speech people often drop the word «sen», but in class say the full amount.",
+        "Cash totals are rounded. Since 2008, Bank «Negara» Malaysia’s rounding mechanism has rounded the total of a bill paid over the counter to the nearest 5 «sen»: totals ending in 1, 2, 6 or 7 «sen» go down, and totals ending in 3, 4, 8 or 9 «sen» go up. It applies to the total bill, not to each item, and card or QR payments are charged the exact amount. So a total of RM8.52 paid in cash becomes RM8.50.",
+        "Small stalls and «pasar» sellers often prefer cash, but many also display a DuitNow QR code, Malaysia’s national QR payment standard, which you can scan with a banking or e-wallet app. At markets and small stalls, polite bargaining is common: «Kurang sikit, boleh?» (spoken). It is not done in supermarkets or shops with fixed prices. Both «wang» (standard) and «duit» (everyday) mean money (card ms-c03-022)."
+      ],
+      "ja": [
+        "マレーシアの値段はリンギット（RM）とセンで、RM1は100センです。リンギット、センの順に言います：RM8.50 は «lapan ringgit lima puluh sen»。Kata-Kata カード ms-c03-021 では RM12.50 を «dua belas ringgit lima puluh sen» としています。早口では «sen» を省くこともよくありますが、授業では全部言いましょう。",
+        "現金の合計は端数が丸められます。2008年からマレーシア中央銀行（Bank «Negara» Malaysia）の端数処理の仕組みにより、窓口で支払う請求額の合計は5セン単位に丸められます：末尾が1・2・6・7センなら切り下げ、3・4・8・9センなら切り上げです。対象は品物ごとではなく合計額で、カードやQRでの支払いは端数まで正確に請求されます。たとえば合計 RM8.52 を現金で払うと RM8.50 になります。",
+        "屋台や «pasar» の売り手は現金を好むことが多いですが、マレーシアの全国共通QR決済規格 DuitNow QR のコードを置いている店も多く、銀行アプリや電子ウォレットで読み取って払えます。市場や小さな屋台では、丁寧に値切るのは普通です：«Kurang sikit, boleh?»（話し言葉）。スーパーや定価の店では値切りません。«wang»（標準語）と «duit»（日常語）はどちらも「お金」です（カード ms-c03-022）。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "only Kata-Kata chapter 3 card notes where a word-origin or word-building claim is made"
+          }
+        }
+      ],
+      "source_note": {
+        "en": "Usage guidance and Japanese comparisons are drafts for Sam and native-speaker review."
+      },
+      "unit": "3B"
+    },
+    {
+      "id": "3c-culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "explain": {
+        "en": "Read a usage note. Word-origin claims are limited to the Kata-Kata card notes.",
+        "ja": "マレーシアでの使い方について読みます。語源はKata-Kataカード注記のみを使います。"
+      },
+      "en": [
+        "Malaysia uses the metric system. At a «pasar» (a wet market or morning market), fruit, vegetables and fish are sold by weight, and the seller weighs your order on a scale. Asking for «setengah kilo» or «suku kilo» is normal; you do not have to buy a whole «kilo». Shop signs show discounts as percentages, such as «Diskaun 20%», read aloud as «diskaun dua puluh peratus». Decimals are read with «perpuluhan»: 1.5 «kilo» is «satu perpuluhan lima kilo» (Kata-Kata card ms-c03-044).",
+        "For sizes, everyday speech uses the adjective itself: «Berapa panjang bungkusan ini?» «Panjang tiga puluh sentimeter.» The nouns «ketinggian», «kepanjangan», «kelebaran» and «kedalaman» are built from «tinggi», «panjang», «lebar» and ‹dalam› (Kata-Kata cards ms-c03-050 to ms-c03-053). You meet them mostly in writing: on forms, labels and product descriptions. «kepanjangan» can also mean the full form of an abbreviation, so in conversation «panjang» is the safer choice.",
+        "For ordinals, «pertama» is irregular: everyday Malay does not say ‹kesatu› (Kata-Kata card ms-c03-036). From two onwards the ordinal is built on the number: «dua» → «kedua», «tiga» → «ketiga». «Ini kali pertama saya di Malaysia» is a natural thing to say when you meet someone new, and a Malaysian may well ask «Ini kali pertama encik di Malaysia?» when you arrive."
+      ],
+      "ja": [
+        "マレーシアはメートル法を使います。«pasar»（ウェットマーケットや朝市）では果物・野菜・魚を重さで売り、店の人がはかりで量ってくれます。«setengah kilo»（500グラム）や «suku kilo»（250グラム）を頼むのは普通で、1キロ単位で買う必要はありません。店の割引表示は «Diskaun 20%» のようにパーセントで書かれ、«diskaun dua puluh peratus» と読みます。小数は «perpuluhan» で読みます：1.5キロは «satu perpuluhan lima kilo»（Kata-Kata カード ms-c03-044）。",
+        "大きさを言うとき、日常の会話では形容詞をそのまま使います：«Berapa panjang bungkusan ini?»（この小包の長さは？）«Panjang tiga puluh sentimeter.»（長さ30センチです）。«ketinggian»・«kepanjangan»・«kelebaran»・«kedalaman» は «tinggi»・«panjang»・«lebar»・‹dalam› から作られた名詞です（Kata-Kata カード ms-c03-050〜053）。主に書類・ラベル・商品説明などの書き言葉で見かけます。«kepanjangan» は略語の「正式名称」の意味でも使われるので、会話では «panjang» を使うほうが無難です。",
+        "序数では «pertama»（1番目）が不規則で、日常では ‹kesatu› とは言いません（Kata-Kata カード ms-c03-036）。2以降は数字から作ります：«dua»→«kedua»、«tiga»→«ketiga»。«Ini kali pertama saya di Malaysia»（マレーシアは初めてです）は初対面でよく使う自然な一言で、到着したときに «Ini kali pertama encik di Malaysia?»（マレーシアは初めてですか）と聞かれることもよくあります。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "only Kata-Kata chapter 3 card notes where a word-origin or word-building claim is made"
+          }
+        }
+      ],
+      "source_note": {
+        "en": "Usage guidance and Japanese comparisons are drafts for Sam and native-speaker review."
+      },
+      "unit": "3C"
+    }
+  ],
+  "tests": [
+    {
+      "id": "3a-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g02",
+        "ms-c03-g03"
+      ],
+      "explain": {
+        "en": "Seventeen low-stakes written/listening items plus one speaking task and self-check.",
+        "ja": "聞く・語彙・文法・読むの17問と話す課題です。低負担の確認テストです。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional student form",
+          "ms": "Nama: Tanaka · Umur: tiga puluh lima tahun · Nombor telefon: 012-3456."
+        },
+        {
+          "label": "Second fictional form",
+          "ms": "Nama: Yuki · Umur: dua puluh sembilan tahun · Nombor telefon: 016-234 5678."
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Selamat pagi, puan. Nombor giliran saya seratus dua belas.",
+          "answer": "112",
+          "cards": [
+            "ms-c03-002"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Umur saya tiga puluh lima tahun.",
+          "answer": "35",
+          "cards": [
+            "ms-c03-003"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Saya tinggal di Mont Kiara.",
+          "answer": "Mont Kiara",
+          "cards": [
+            "ms-c03-004"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan.",
+          "answer": "012-345 6789",
+          "cards": [
+            "ms-c03-005"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Umur dia dua belas tahun. Dia pelajar sekolah Jepun.",
+          "answer": "12",
+          "cards": [
+            "ms-c03-006"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: how many, how much.",
+          "answer": "«berapa»",
+          "cards": [
+            "ms-c03-018"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: age.",
+          "answer": "«umur»",
+          "cards": [
+            "ms-c03-033"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: year; years old.",
+          "answer": "«tahun»",
+          "cards": [
+            "ms-c03-034"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: phone number.",
+          "answer": "«nombor telefon»",
+          "cards": [
+            "ms-c03-056"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: tens («dua puluh» = 20).",
+          "answer": "«puluh»",
+          "cards": [
+            "ms-c03-058"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: million («dua juta» = 2,000,000).",
+          "answer": "«juta»",
+          "cards": [
+            "ms-c03-061"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Complete: «Umur saya tiga puluh ___».",
+          "answer": "«tahun»",
+          "cards": [
+            "ms-c03-001"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Ask how old someone is using «berapa».",
+          "answer": "«Berapa umur encik?»",
+          "cards": [
+            "ms-c03-001"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "How old is Tanaka?",
+          "answer": "35",
+          "cards": [
+            "ms-c03-002"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "Who is 29?",
+          "answer": "Yuki",
+          "cards": [
+            "ms-c03-002"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "Which fictional number belongs to Tanaka?",
+          "answer": "012-3456",
+          "cards": [
+            "ms-c03-002"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "Which first three digits belong to Yuki?",
+          "answer": "016",
+          "cards": [
+            "ms-c03-002"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Ask about a fictional age and phone number, then repeat to check both.",
+          "answer": "Check age with «tahun» and telephone digits in order.",
+          "cards": [
+            "ms-c03-003"
+          ],
+          "points": [
+            "ms-c03-g02",
+            "ms-c03-g03"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can read numbers to one million and state an age."
+        },
+        {
+          "en": "I can ask and answer about ages and fictional phone digits."
+        },
+        {
+          "en": "I can hear, confirm and write digits on a class form."
+        },
+        {
+          "en": "I can recognise numbers and queue-ticket words at a bank."
+        }
+      ],
+      "key": [
+        {
+          "en": "G1: «tahun»"
+        },
+        {
+          "en": "G2: «Berapa umur encik?»"
+        },
+        {
+          "en": "17 scored items and one speaking task, low-stakes. Review mistakes next class."
+        }
+      ],
+      "unit": "3A"
+    },
+    {
+      "id": "3b-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g04",
+        "ms-c03-g08"
+      ],
+      "explain": {
+        "en": "Seventeen low-stakes written/listening items plus one speaking task and self-check.",
+        "ja": "聞く・語彙・文法・読むの17問と話す課題です。低負担の確認テストです。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional price list",
+          "ms": "Epal RM2.00 · Pisang RM4.00 · Mangga RM8.50."
+        },
+        {
+          "label": "Fictional receipt",
+          "ms": "Jumlah RM8.50 · Bayar tunai RM10.00 · Baki RM1.50."
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Selamat pagi, encik. Mangga ini segar. Satu mangga lapan ringgit lima puluh sen.",
+          "answer": "RM8.50",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Epal murah. Satu epal dua ringgit sahaja.",
+          "answer": "RM2",
+          "cards": [
+            "ms-c03-020"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Boleh. Pisang tiga ringgit lima puluh sen.",
+          "answer": "RM3.50",
+          "cards": [
+            "ms-c03-021"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Dua epal empat ringgit, pisang tiga ringgit lima puluh sen. Jumlah tujuh ringgit lima puluh sen.",
+          "answer": "RM7.50",
+          "cards": [
+            "ms-c03-022"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Terima kasih. Baki dua ringgit lima puluh sen.",
+          "answer": "RM2.50",
+          "cards": [
+            "ms-c03-023"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: price.",
+          "answer": "«harga»",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: money.",
+          "answer": "«duit»",
+          "cards": [
+            "ms-c03-022"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: cash.",
+          "answer": "«tunai»",
+          "cards": [
+            "ms-c03-025"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: change; balance.",
+          "answer": "«baki»",
+          "cards": [
+            "ms-c03-027"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: total.",
+          "answer": "«jumlah»",
+          "cards": [
+            "ms-c03-063"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: enough.",
+          "answer": "«cukup»",
+          "cards": [
+            "ms-c03-064"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Complete the price: «Harganya lapan ___ lima puluh sen.»",
+          "answer": "«ringgit»",
+          "cards": [
+            "ms-c03-013"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Say the change for RM10 paid on RM8.50.",
+          "answer": "«Satu ringgit lima puluh sen.»",
+          "cards": [
+            "ms-c03-013"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "Which fruit is RM4?",
+          "answer": "«pisang»",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "What is the mango price?",
+          "answer": "RM8.50",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "How much cash was paid?",
+          "answer": "RM10",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "What is the change?",
+          "answer": "RM1.50",
+          "cards": [
+            "ms-c03-019"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Ask two fictional fruit prices, choose cash or card, and confirm the total or change.",
+          "answer": "Check «berapa harga», «bayar», «jumlah» and «baki» with accurate arithmetic.",
+          "cards": [
+            "ms-c03-020"
+          ],
+          "points": [
+            "ms-c03-g04",
+            "ms-c03-g08"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can ask a price and say an amount in «ringgit» and «sen»."
+        },
+        {
+          "en": "I can pay with cash or card and confirm the change."
+        },
+        {
+          "en": "I can understand a short market transaction and read a price list."
+        },
+        {
+          "en": "I can recognise words in a morning-market scene."
+        }
+      ],
+      "key": [
+        {
+          "en": "G1: «ringgit»"
+        },
+        {
+          "en": "G2: «Satu ringgit lima puluh sen.»"
+        },
+        {
+          "en": "17 scored items and one speaking task, low-stakes. Review mistakes next class."
+        }
+      ],
+      "unit": "3B"
+    },
+    {
+      "id": "3c-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c03-g05",
+        "ms-c03-g06",
+        "ms-c03-g07"
+      ],
+      "explain": {
+        "en": "Seventeen low-stakes written/listening items plus one speaking task and self-check.",
+        "ja": "聞く・語彙・文法・読むの17問と話す課題です。低負担の確認テストです。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional market receipt",
+          "ms": "Mangga setengah kilo RM5.00 · Diskaun dua puluh peratus -RM1.00 · Pisang suku kilo RM2.00 · Jumlah RM6.00 · Tunai RM10.00 · Baki RM4.00."
+        },
+        {
+          "label": "Fictional parcel label",
+          "ms": "Berat 1.5 kilo · Kepanjangan 40 sentimeter · Kelebaran 30 sentimeter · Ketinggian 20 sentimeter."
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Selamat pagi, mak cik. Ini kali kedua saya di pasar ini. Saya beli setengah kilo, ya.",
+          "answer": "second visit; half a «kilo»",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Baik. Setengah kilo, lima ringgit. Pagi ini ada diskaun dua puluh peratus.",
+          "answer": "RM5; 20% discount",
+          "cards": [
+            "ms-c03-037"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Dua puluh peratus? Harga selepas diskaun empat ringgit, betul?",
+          "answer": "RM4 after the discount",
+          "cards": [
+            "ms-c03-038"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Baik. Saya timbang dulu. Berat satu perpuluhan lima kilo.",
+          "answer": "1.5 kg",
+          "cards": [
+            "ms-c03-039"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "Listen to the teacher and write the main number or value.",
+          "read": "Baik. Jumlah tiga puluh lima ringgit. Encik bayar dengan kad?",
+          "answer": "RM35",
+          "cards": [
+            "ms-c03-040"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: first.",
+          "answer": "«pertama»",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: second.",
+          "answer": "«kedua»",
+          "cards": [
+            "ms-c03-037"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: half.",
+          "answer": "«setengah»",
+          "cards": [
+            "ms-c03-040"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: decimal point.",
+          "answer": "«perpuluhan»",
+          "cards": [
+            "ms-c03-044"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: percent.",
+          "answer": "«peratus»",
+          "cards": [
+            "ms-c03-045"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay term for: height.",
+          "answer": "«ketinggian»",
+          "cards": [
+            "ms-c03-050"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Write the second occurrence as an ordinal.",
+          "answer": "«kedua»",
+          "cards": [
+            "ms-c03-035"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Write 2.5 using «perpuluhan».",
+          "answer": "«dua perpuluhan lima»",
+          "cards": [
+            "ms-c03-035"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "How much mango was bought?",
+          "answer": "«setengah kilo»",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "What discount is shown?",
+          "answer": "20%",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "What is the total?",
+          "answer": "RM6",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "How much change was given?",
+          "answer": "RM4",
+          "cards": [
+            "ms-c03-036"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "At the post office: say which visit it is, then ask and answer the weight, length and width of a parcel, with units.",
+          "answer": "Check «kali pertama» or «kedua», «Berapa berat / panjang / lebar …?», and a unit after every number.",
+          "cards": [
+            "ms-c03-037"
+          ],
+          "points": [
+            "ms-c03-g05",
+            "ms-c03-g06",
+            "ms-c03-g07"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say ordinal positions, common fractions and percentages."
+        },
+        {
+          "en": "I can ask and answer about quantities and the size of a parcel."
+        },
+        {
+          "en": "I can read a receipt and a parcel label, and write a label."
+        },
+        {
+          "en": "I can recognise remaining bank and post-office words."
+        }
+      ],
+      "key": [
+        {
+          "en": "G1: «kedua»"
+        },
+        {
+          "en": "G2: «dua perpuluhan lima»"
+        },
+        {
+          "en": "17 scored items and one speaking task, low-stakes. Review mistakes next class."
+        }
+      ],
+      "unit": "3C"
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "points": [
+      "ms-c03-g02",
+      "ms-c03-g03",
+      "ms-c03-g04",
+      "ms-c03-g05",
+      "ms-c03-g06",
+      "ms-c03-g07"
+    ],
+    "explain": {
+      "en": "Chapter 3 in one 45-minute lesson: 20 priority words, key patterns, a conversation, a practical task and self-study. All numerical practice prices and phone numbers are fictional.",
+      "ja": "第3章速習：45分で主要20語と文型を練習します。価格と電話番号は架空のものです。日本語は未監修です。"
+    },
+    "goals": [
+      {
+        "en": "I can ask and give an age and a fictional telephone number."
+      },
+      {
+        "en": "I can ask and pay a fictional price in «ringgit» and «sen», and verify change."
+      },
+      {
+        "en": "I can distinguish first, second, and third, and recognise fractions and percentages."
+      },
+      {
+        "en": "I can recognise basic measurements in metres or kilograms."
+      }
+    ],
+    "core": [
+      "ms-c03-001",
+      "ms-c03-002",
+      "ms-c03-003",
+      "ms-c03-011",
+      "ms-c03-018",
+      "ms-c03-019",
+      "ms-c03-020",
+      "ms-c03-021",
+      "ms-c03-022",
+      "ms-c03-025",
+      "ms-c03-027",
+      "ms-c03-029",
+      "ms-c03-033",
+      "ms-c03-034",
+      "ms-c03-036",
+      "ms-c03-037",
+      "ms-c03-040",
+      "ms-c03-045",
+      "ms-c03-050",
+      "ms-c03-056"
+    ],
+    "patterns": [
+      {
+        "frame": "ms-c03-f01",
+        "examples": [
+          "Berapa harga epal?",
+          "Berapa harga pisang?"
+        ]
+      },
+      {
+        "frame": "ms-c03-f02",
+        "examples": [
+          "Harganya dua ringgit lima puluh sen.",
+          "Harganya lapan ringgit."
+        ]
+      },
+      {
+        "frame": "ms-c03-f03",
+        "examples": [
+          "Berapa umur encik?",
+          "Berapa umur puan?"
+        ]
+      },
+      {
+        "frame": "ms-c03-f04",
+        "examples": [
+          "Nombor telefon saya kosong satu dua.",
+          "Nombor telefon saya kosong satu tiga."
+        ]
+      },
+      {
+        "frame": "ms-c03-f05",
+        "examples": [
+          "Ini kali pertama saya di Malaysia.",
+          "Ini kali kedua saya di Malaysia."
+        ]
+      },
+      {
+        "frame": "ms-c03-f06",
+        "examples": [
+          "Diskaun sepuluh peratus.",
+          "Diskaun dua puluh peratus."
+        ]
+      },
+      {
+        "frame": "ms-c03-f07",
+        "examples": [
+          "Berapa panjang bungkusan ini? — Tiga puluh sentimeter.",
+          "Berapa berat bungkusan ini? — Dua kilo."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "Review"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "Words"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "Patterns"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "Conversation"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "Task and self-check"
+        }
+      }
+    ],
+    "remember": {
+      "en": "Fraction reminder: «setengah» (half), «suku» (quarter), «tiga suku» (three quarters). Price amounts, ordinal forms, fractions and measurement nouns are part of the full chapter."
+    },
+    "model": [
+      {
+        "speaker": "Aini",
+        "ms": "Selamat pagi, encik. Ini kali pertama encik di pasar ini?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Bukan, kali kedua. Berapa harga mangga ini?"
+      },
+      {
+        "speaker": "Aini",
+        "ms": "Satu mangga lapan ringgit lima puluh sen."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Pisang pula?"
+      },
+      {
+        "speaker": "Aini",
+        "ms": "Pisang empat ringgit. Pagi ini ada diskaun dua puluh peratus."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya beli satu mangga sahaja. Ini sepuluh ringgit."
+      },
+      {
+        "speaker": "Aini",
+        "ms": "Terima kasih. Baki satu ringgit lima puluh sen."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Satu ringgit lima puluh sen. Betul."
+      },
+      {
+        "speaker": "Aini",
+        "ms": "Jumpa lagi, encik!"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Terima kasih. Jumpa lagi!"
+      }
+    ],
+    "task": [
+      {
+        "en": "A: A customer. Ask the fictional mango price (RM8.50), pay RM10 cash and confirm the change.",
+        "ja": "目標：値段をたずね、支払い、お釣りを確認。途中で品物と支払方法を変えます。"
+      },
+      {
+        "en": "B: A seller. Answer, calculate change and ask A to repeat the amount."
+      },
+      {
+        "en": "Change of plan: A asks about a different fruit priced at RM4.00 and pays with a card."
+      },
+      {
+        "en": "Extra pair prompt: ask a fictional age and fictitious telephone digits; read them back."
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Say 35 years old: ____",
+        "answer": "«Umur saya tiga puluh lima tahun.»"
+      },
+      {
+        "prompt": "Ask the price of «mangga»: ____",
+        "answer": "«Berapa harga mangga?»"
+      },
+      {
+        "prompt": "Pay RM10 for RM8.50. State the change: ____",
+        "answer": "«Satu ringgit lima puluh sen.»"
+      },
+      {
+        "prompt": "Say a 20 percent discount: ____",
+        "answer": "«Diskaun dua puluh peratus.»"
+      },
+      {
+        "prompt": "Say the second visit: ____",
+        "answer": "«Ini kali kedua saya di Malaysia.»"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before class: Kata-Kata Sedia Kelas c03; prioritise cards ms-c03-001 to ms-c03-018."
+      },
+      {
+        "en": "After class: complete all 73 Kata-Kata chapter 3 cards (ms-c03-001 to ms-c03-073), including the 17 new cards for the approved Ch3 ledger entries."
+      },
+      {
+        "en": "Practise Kata-Kata frames ms-c03-f01 to f07 in the frame drill and Susun Ayat."
+      },
+      {
+        "en": "Dunia scenes: «Pasar pagi» (11 recognise-only words) and \"To the bank and post office\" (13 recognise-only words)."
+      },
+      {
+        "en": "Optional full-course Cikgu Sensai units 3A (numbers, age, digits), 3B (money), and 3C (ordinals and measures)."
+      },
+      {
+        "en": "Expected independent study: about 9 to 10 hours, a provisional planning figure. Hanashishou starts at A2.",
+        "ja": "授業後：第3章のカードと二つのDunia場面を復習してください。自習約9〜10時間（目安）。"
+      }
+    ],
+    "key": [
+      {
+        "en": "All practice amounts and phone numbers are invented. Japanese awaits native speaker review."
+      }
+    ]
+  }
+}

@@ -1,0 +1,5248 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g02",
+  "chapter": 2,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c02a.py",
+      "suite/ms_c02b.py",
+      "suite/fast.py (chapter 2)"
+    ],
+    "note": "Ported 30 Nov 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c02-c05-port.md)."
+  },
+  "title": {
+    "en": "Pronouns and introducing yourself",
+    "ja": "代名詞と自己紹介"
+  },
+  "genre": {
+    "en": "Social life",
+    "ja": "社会生活"
+  },
+  "goal": {
+    "en": "Introduce yourself (name, origin, work, home, likes) and ask the same of others."
+  },
+  "scene": {
+    "en": "2A: In his second week, «Encik» Tanaka meets new colleagues in the office pantry: Farah and Kumar from Ipoh, and «Cik» Mei Ling. They ask each other's names and where they are from, and introduce their friends. 2B: «Encik» Tanaka joins a Malay class after work. «Cikgu» Siti asks the class about their work, home, family and likes. At the office, a new colleague, «Puan» Sato, introduces herself in the team chat.",
+    "ja": "2A：2週目、田中さんは給湯室で新しい同僚に会います。イポー出身のファラさんとクマールさん、そしてメイリンさんです。名前や出身をたずね合い、友達を紹介します。 Genre: Social life · ジャンル：社会生活 2B：田中さんは仕事のあとマレー語クラスに参加します。シティ先生がクラスのみんなに仕事・家・家族・好きなことをたずねます。オフィスでは新しい同僚の佐藤さんがチームのチャットで自己紹介をします。 Genre: Work and study · ジャンル：仕事と勉強"
+  },
+  "plan": {
+    "units": [
+      {
+        "id": "2A",
+        "title": {
+          "en": "Unit 2A · Pronouns and self-introduction"
+        },
+        "goal": {
+          "en": "Introduce yourself (name, nationality, hometown), ask the same of others and introduce a friend."
+        }
+      },
+      {
+        "id": "2B",
+        "title": {
+          "en": "Unit 2B · Pronouns and self-introduction"
+        },
+        "goal": {
+          "en": "Talk about work, study, home, family and likes; build pe- and -an words; ask formal questions with -kah, «adakah» and «bolehkah»."
+        }
+      }
+    ],
+    "before_after": [
+      {
+        "en": "2A: Before Block A: Kata-Kata Sedia Kelas c02 (frames ms-c02-f01, f02). Collect Tanya Cikgu questions."
+      },
+      {
+        "en": "2A: After Block B: the unit 2A cards with spaced review. Before Block E: the Dunia scene \"Chatting in the pantry\"."
+      },
+      {
+        "en": "2A: After Block D: Kata-Kata cards for unit 2B (work, home, family, pe- and -an). Planning figure: about 3 hours of Kata-Kata for this unit."
+      },
+      {
+        "en": "2A: Hanashishou starts at A2: no link yet. Audio: teacher-read scripts only."
+      },
+      {
+        "en": "2B: Before Block A: the Kata-Kata chapter 2 cards for work, home and family (ms-c02-029 to 063); collect Tanya Cikgu questions."
+      },
+      {
+        "en": "2B: Before Block E: the Dunia scene «Pagi di pejabat» (cards ms-d-pejabat-pagi-01 to 14)."
+      },
+      {
+        "en": "2B: After Block D: spaced review of all chapter 2 cards; preview Sedia Kelas c03 (numbers). Planning figure: about 3 hours of Kata-Kata for this unit."
+      },
+      {
+        "en": "2B: Hanashishou starts at A2: no link yet. Audio: teacher-read scripts only."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say my name and nationality and ask other people theirs.",
+          "ja": "自分の名前と国籍を言い、相手にもたずねられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall (Opener): greetings at four times. Expected: «Selamat pagi …», «Apa khabar?», «… pula?»"
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary: point at people for pronouns; ask which \"you\" for a manager (expected: the title)."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Patterns 1 to 4: model the A lines; the class answers with their own facts. Prompt: \"Is it «Saya nama» or «Nama saya»?\" Expected: «Nama saya»."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions: Drill 2, items 1 to 3."
+            },
+            "ref": "2a-drill-2"
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask who someone is and where they are from, and introduce a friend.",
+          "ja": "だれか・どこの出身かをたずね、友達を紹介できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Ask my name.\" Expected: «Siapa nama puan?» / «Siapa nama encik?»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order, types 1 to 6. In drill 3, stress «kami» against «kita»."
+            },
+            "ref": "2a-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped version, variant."
+            },
+            "ref": "2a-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal with real facts."
+            },
+            "ref": "2a-conversation"
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow a short round of introductions and read name tags.",
+          "ja": "短い自己紹介の流れを聞いて分かり、名札が読める。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Introduce your partner.\" Expected: «Ini … Namanya … Dia orang …»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: the table first, the script twice (on the listening key), then the questions."
+            },
+            "ref": "2a-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Name tags: six questions, then the learner's own tag and sentences."
+            },
+            "ref": "2a-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task: role cards; announce the manager's arrival at minute 38."
+            },
+            "ref": "2a-task-1"
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check my introductions in a short test and say what I can do.",
+          "ja": "小テストで自己紹介の表現を確かめ、できることが言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill, then chapter 1 greetings with the new questions."
+            },
+            "ref": "2a-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test."
+            },
+            "ref": "2a-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "2a-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview the Kata-Kata unit 2B cards (work, home, family)."
+            }
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Scene"
+        },
+        "goal": {
+          "en": "I can join a chat in the office pantry and choose the right word for \"you\".",
+          "ja": "オフィスの給湯室での雑談に加わり、「あなた」にあたる正しい語を選べる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Which \"you\" on a form?\" Expected: «anda»."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Scene listening: play or read the Kata-Kata Dunia scene \"Chatting in the pantry\" (cards ms-d-pejabat-sembang-01 to 12)."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play the pantry chat in threes."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: an old friend arrives («Lama tak jumpa!»)."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture note on choosing \"you\". No Hanashishou link at A1."
+            },
+            "ref": "2a-culture-1"
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say where I work or study, where I live and who I live with.",
+          "ja": "仕事・勉強している所、住んでいる所、だれと住んでいるかが言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall (Opener): name, nationality, hometown, then introduce a partner."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary: say a root, learners give the pe- or -an word. Expected: ‹tulis› → «tulisan»."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Patterns 1 to 5. Prompt: \"Where do you work?\" Expected: «Saya kerja di …». Ask for a hobby word each learner needs and write it on the board as a personal word."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions: Drill 2, items 1 to 4."
+            },
+            "ref": "2b-drill-2"
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask about someone's work, home, family and likes, formally and informally.",
+          "ja": "相手の仕事・家・家族・好きなことを、丁寧にもくだけた形でもたずねられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Ask me formally where my office is.\" Expected: «Di manakah pejabat puan?»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder, types 1 to 6."
+            },
+            "ref": "2b-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped version, business-event variant."
+            },
+            "ref": "2b-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal."
+            },
+            "ref": "2b-conversation"
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow a self-introduction about work and family and read a self-introduction message.",
+          "ja": "仕事と家族についての自己紹介を聞いて分かり、自己紹介のメッセージが読める。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Who do you live with?\" Expected: «Saya tinggal dengan …»."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: table, script twice (on the listening key), questions."
+            },
+            "ref": "2b-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading: Sato's message and the reply."
+            },
+            "ref": "2b-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task: role cards; switch to the formal interview at minute 37."
+            },
+            "ref": "2b-task-1"
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check my self-introduction in a short test and say what I can do.",
+          "ja": "小テストで自己紹介の表現を確かめ、できることが言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill, formal then informal; recycle chapter 1 greetings at the start of each interview."
+            },
+            "ref": "2b-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test."
+            },
+            "ref": "2b-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "2b-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview Sedia Kelas c03."
+            }
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Scene"
+        },
+        "goal": {
+          "en": "I can talk about work in an office scene and ask polite questions with «bolehkah» and «adakah».",
+          "ja": "オフィスの場面で仕事の話をし、«bolehkah»・«adakah» で丁寧にたずねられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: \"Ask permission to print.\" Expected: «Bolehkah saya cetak?»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Scene listening: play or read the Kata-Kata Dunia scene «Pagi di pejabat»."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play it in pairs."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: the boss is on leave («cuti») and a colleague is busy («sibuk»)."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture note. No Hanashishou link at A1."
+            },
+            "ref": "2b-culture-1"
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "id": "W",
+        "title": {
+          "en": "Writing block"
+        },
+        "goal": {
+          "en": "I can fill in a self-introduction form and write a short self-introduction."
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall the four questions (work, home, family, likes)."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Read the model form and paragraph."
+            },
+            "ref": "2b-writing-1"
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Learners fill in the form, then write five or six sentences."
+            },
+            "ref": "2b-writing-1"
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Pairs swap and check with the checklist."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Read aloud."
+            }
+          }
+        ],
+        "unit": "2B"
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "2A: «Nama saya» (not «Saya nama»); «orang Jepun» (not «Jepun orang»); «di» before the place."
+      },
+      {
+        "en": "2A: A title, not «awak», with seniors. «kami» against «kita». Spoken scene words are recognised first, then used only in chat."
+      },
+      {
+        "en": "2A: Not taught: ‹dari mana› (chapter 7 in the ledger) and ‹bukan› (chapter 3); use «Kampung … di mana?» and «Tidak, …» instead."
+      },
+      {
+        "en": "2B: «di» before places; the owner after the thing; «suka» before what is liked; -kah on the question word, not at the end."
+      },
+      {
+        "en": "2B: Hobby words are the learner's own: write them on the board as personal words, not as chapter vocabulary. Raised with Sam for the ledger."
+      },
+      {
+        "en": "2B: «pemandu» and «pengurus» are recognise-only. The office words from «Pagi di pejabat» are for recognition first."
+      }
+    ],
+    "key": [
+      {
+        "en": "Answer keys are on each component's teacher page. This plan follows the block timings in charter section 6."
+      },
+      {
+        "en": "All Japanese in this unit is a draft awaiting native review."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "2A: Read the goals and the scene, then recall the chapter 1 greetings. 2B: Read the goals and the scene, then recall the unit 2A introductions.",
+      "ja": "2A：この課の目標と場面を確認し、第1章のあいさつを思い出します。 2B：このユニットの目標と場面を確認し、ユニット2Aの自己紹介を思い出します。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "2A · Recall from chapter 1 (5 min)",
+          "ja": "2A・第1章の復習（5分）"
+        },
+        "lines": [
+          {
+            "en": "Without notes, greet your partner for each time and ask how they are. Your partner answers and returns the question.",
+            "ja": "ノートを見ずに、時間に合ったあいさつをして様子をたずねましょう。相手は答えて質問を返します。"
+          },
+          {
+            "en": "1. 8 am · «Puan» Aini   2. 1 pm · «Encik» Rahman   3. 5 pm · a young woman   4. 9 pm · an older man"
+          },
+          {
+            "en": "Then: write one Tanya Cikgu question about chapter 2: ____________________"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "2A · Self-study",
+          "ja": "2A・自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas set c02 (frames ms-c02-f01 and f02).",
+            "ja": "授業前：Sedia Kelas c02。授業後：このユニットのカードと Dunia「給湯室でおしゃべり」。目安は1ユニット約3時間。"
+          },
+          {
+            "en": "After class: the chapter 2 cards for this unit and the Dunia scene \"Chatting in the pantry\". Planning figure: about 3 hours per unit."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "2B · Recall from unit 2A (5 min)",
+          "ja": "2B・2Aの復習（5分）"
+        },
+        "lines": [
+          {
+            "en": "Without notes, ask your partner three questions: name, nationality, hometown. Then introduce your partner to the class.",
+            "ja": "ノートを見ずに、名前・国籍・出身地の三つをたずね、相手をクラスに紹介しましょう。"
+          },
+          {
+            "en": "Expected: «Siapa nama awak?» «Awak orang Jepun?» «Kampung awak di mana?» «Ini … Namanya … Dia …»"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "2B · Self-study",
+          "ja": "2B・自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: the Kata-Kata chapter 2 cards for work, home and family (ms-c02-029 to ms-c02-063) and the Dunia scene «Pagi di pejabat»."
+          },
+          {
+            "en": "After class: spaced review of all chapter 2 cards. Planning figure: about 3 hours per unit.",
+            "ja": "授業前：第2章の仕事・家・家族のカードと Dunia«Pagi di pejabat»。授業後：第2章のカード全部を復習。目安は1ユニット約3時間。"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "2A: Expected recall: 1 «Selamat pagi, Puan Aini. Apa khabar?» 2 «Selamat tengah hari, Encik Rahman. Apa khabar?» 3 «Selamat petang, Cik. Apa khabar?» 4 «Selamat malam, Pak cik. Apa khabar?» Answers: «Khabar baik, terima kasih. … pula?»"
+      },
+      {
+        "en": "2A: Recycle any chapter 1 test items learners missed."
+      },
+      {
+        "en": "2B: Expected recall as printed. Recycle any unit 2A test items learners missed."
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "2A: Four Kata-Kata patterns with question-and-answer examples. Read the examples in pairs first, then the explanation. 2B: Four Kata-Kata patterns and one word-building box (pe- and -an), each with question-and-answer examples.",
+      "ja": "2A：四つの文型を例の質問と答えで練習します。先にペアで例を読み、そのあと説明を読みましょう。 2B：四つの文型と、pe-・-an の語の作り方を、例の質問と答えで練習します。"
+    },
+    "points": [
+      {
+        "id": "ms-c02-g02",
+        "label": {
+          "en": "Pronouns and choosing a word for \"you\""
+        }
+      },
+      {
+        "id": "ms-c02-g03",
+        "label": {
+          "en": "Noun + noun sentences with no verb \"to be\""
+        }
+      },
+      {
+        "id": "ms-c02-g04",
+        "label": {
+          "en": "Question words «siapa», «apa», «di mana» in statement order"
+        }
+      },
+      {
+        "id": "ms-c02-g05",
+        "label": {
+          "en": "Origin: «orang» + country, «asal», «dari», «kampung»"
+        }
+      },
+      {
+        "id": "ms-c02-g06",
+        "label": {
+          "en": "«ini» and «itu»"
+        }
+      },
+      {
+        "id": "ms-c02-g07",
+        "label": {
+          "en": "«-nya»: his, her, its; the"
+        }
+      },
+      {
+        "id": "ms-c02-g08",
+        "label": {
+          "en": "Place with «di»: «tinggal di», «kerja di», «belajar di»"
+        }
+      },
+      {
+        "id": "ms-c02-g09",
+        "label": {
+          "en": "«suka» and «hobi»"
+        }
+      },
+      {
+        "id": "ms-c02-g10",
+        "label": {
+          "en": "pe- person nouns"
+        }
+      },
+      {
+        "id": "ms-c02-g11",
+        "label": {
+          "en": "-an thing nouns"
+        }
+      },
+      {
+        "id": "ms-c02-g12",
+        "label": {
+          "en": "-kah questions, «adakah» and «bolehkah»"
+        }
+      },
+      {
+        "id": "ms-c02-g13",
+        "label": {
+          "en": "«juga» and pun; «kami» and «kita»"
+        }
+      },
+      {
+        "id": "ms-c02-g14",
+        "label": {
+          "en": "Family and having: «ada», «dengan»"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "2a-pattern-1",
+        "qa": [
+          {
+            "a": "Nama saya Rahman. Encik pula?",
+            "b": "Nama saya Tanaka."
+          },
+          {
+            "a": "Ini kawan saya. Namanya Ali.",
+            "b": "Selamat berkenalan, Ali."
+          },
+          {
+            "a": "Itu Cik Mei Ling?",
+            "b": "Ya, itu Cik Mei Ling."
+          },
+          {
+            "a": "Nama awak Yuki?",
+            "b": "Ya, nama saya Yuki."
+          },
+          {
+            "a": "Ini Encik Kumar. Namanya Kumar.",
+            "b": "Selamat berkenalan, Encik Kumar."
+          }
+        ],
+        "note": {
+          "en": "Two nouns side by side make a sentence: «Nama saya Tanaka» (my name, Tanaka). There is no word for \"is\". «saya» after «nama» means \"my\". «ini» (this) is near you, «itu» (that) is further away. «-nya» on a noun means his, her or its: «namanya» = his or her name.",
+          "ja": "名詞を二つ並べると文になります：«Nama saya Tanaka»。「〜です」にあたる語はありません。«nama» のあとの «saya» は「私の」。«ini»（これ・この）は近く、«itu»（それ・あれ）は遠く。名詞に «-nya» をつけると「彼の・彼女の・その」：«namanya»＝その人の名前。"
+        },
+        "frame": "ms-c02-f01",
+        "contrast": {
+          "en": "Japanese also puts the owner first in 私の名前, but Malay puts it last: «nama saya» = name + me. No は, の or です are needed.",
+          "ja": "日本語の「私の名前」とは逆に、マレー語は持ち主が後ろに来ます：«nama saya»＝名前＋私。「は」「の」「です」はいりません。"
+        },
+        "unit": "2A"
+      },
+      {
+        "id": "2a-pattern-2",
+        "qa": [
+          {
+            "a": "Siapa nama encik?",
+            "b": "Nama saya Kimura."
+          },
+          {
+            "a": "Siapa nama puan?",
+            "b": "Nama saya Aini."
+          },
+          {
+            "a": "Itu siapa?",
+            "b": "Itu Encik Rahman."
+          },
+          {
+            "a": "Siapa nama kawan awak?",
+            "b": "Namanya Mei Ling."
+          },
+          {
+            "a": "Dia siapa?",
+            "b": "Dia kawan saya."
+          }
+        ],
+        "note": {
+          "en": "«siapa» means \"who\". Malay asks for a name with \"who\": «Siapa nama encik?» The question word can also stay where the answer goes: «Itu siapa?» (that is who?). Use the title as \"you\" with people you do not know well.",
+          "ja": "«siapa» は「だれ」。名前をたずねる時も「だれ」を使います：«Siapa nama encik?»。疑問詞を答えの位置に置いたままでもかまいません：«Itu siapa?»（あれはだれ？）。よく知らない相手には「あなた」の代わりに敬称を使います。"
+        },
+        "frame": "ms-c02-f02",
+        "contrast": {
+          "en": "お名前は何ですか uses 何 (what), but Malay uses «siapa» (who). Like Japanese, the question word can stay in place: «Itu siapa?» ≈ あれはだれ？",
+          "ja": "「お名前は何ですか」は「何」ですが、マレー語は «siapa»（だれ）です。日本語と同じく、疑問詞をそのままの位置に置けます：«Itu siapa?»≈あれはだれ？"
+        },
+        "unit": "2A"
+      },
+      {
+        "id": "2a-pattern-3",
+        "qa": [
+          {
+            "a": "Encik orang Jepun?",
+            "b": "Ya, saya orang Jepun. Asal saya dari Osaka."
+          },
+          {
+            "a": "Puan orang Malaysia?",
+            "b": "Ya. Asal saya dari Ipoh."
+          },
+          {
+            "a": "Kampung encik di mana?",
+            "b": "Kampung saya di Sapporo."
+          },
+          {
+            "a": "Mereka orang Jepun?",
+            "b": "Tidak, mereka orang Malaysia."
+          },
+          {
+            "a": "Apa negara asal awak?",
+            "b": "Negara asal saya Jepun."
+          }
+        ],
+        "note": {
+          "en": "«orang» (person) + a country = nationality: «orang Jepun», «orang Malaysia». «asal» is origin and «dari» is \"from\". A yes/no question can be a statement said with a rising voice: «Encik orang Jepun?»",
+          "ja": "«orang»（人）＋国名で国籍になります：«orang Jepun»、«orang Malaysia»。«asal» は出身、«dari» は「〜から」。はい・いいえの質問は、文の終わりを上げて言うだけでもできます：«Encik orang Jepun?»"
+        },
+        "frame": "ms-c02-f03",
+        "contrast": {
+          "en": "«orang Jepun» is built like 日本人 (Japan + person), but in the opposite order: person + Japan. A rising voice works like か.",
+          "ja": "«orang Jepun» は「日本人」と同じ作りですが、順番が逆です（人＋日本）。文末を上げるのは「か」と同じ働きです。"
+        },
+        "unit": "2A"
+      },
+      {
+        "id": "2a-pattern-4",
+        "qa": [
+          {
+            "a": "Kampung encik di mana?",
+            "b": "Di Osaka."
+          },
+          {
+            "a": "Encik Rahman di mana?",
+            "b": "Dia di Kuala Lumpur."
+          },
+          {
+            "a": "Di mana Cik Mei Ling?",
+            "b": "Dia di Bangsar."
+          },
+          {
+            "a": "Kampung dia di mana?",
+            "b": "Kampung dia di Johor Bahru."
+          },
+          {
+            "a": "Osaka di mana?",
+            "b": "Osaka di Jepun."
+          }
+        ],
+        "note": {
+          "en": "«di mana» is \"where\": «di» (at) + ‹mana› (which place). Put it at the end, where the answer goes, or at the front. «di» is written as a separate word before a place: «di Osaka».",
+          "ja": "«di mana» は「どこ」：«di»（〜に）＋ ‹mana›。答えが入る文末に置いても、文頭に置いてもかまいません。«di» は場所の前に離して書きます：«di Osaka»。"
+        },
+        "frame": "ms-c02-f08",
+        "contrast": {
+          "en": "Like どこ, «di mana» can sit where the answer goes. But «di» comes before the place (in Osaka), the reverse of 大阪に.",
+          "ja": "「どこ」と同じく、答えの位置に置けます。ただし «di» は場所の前に来ます（«di Osaka»）。「大阪に」とは逆です。"
+        },
+        "unit": "2A"
+      },
+      {
+        "id": "2b-pattern-1",
+        "qa": [
+          {
+            "a": "Encik kerja di mana?",
+            "b": "Saya kerja di syarikat Jepun. Saya jurutera."
+          },
+          {
+            "a": "Puan kerja di mana?",
+            "b": "Saya kerja di sekolah. Saya guru."
+          },
+          {
+            "a": "Cik pelajar?",
+            "b": "Ya, saya belajar di Universiti Malaya."
+          },
+          {
+            "a": "Apa kerja dia?",
+            "b": "Dia pemandu."
+          },
+          {
+            "a": "Encik Rahman pengurus?",
+            "b": "Ya, dia pengurus pejabat kami."
+          }
+        ],
+        "note": {
+          "en": "«kerja di» + a place says where you work; «belajar di» + a place, where you study. A job is just a noun after the person: «Saya jurutera». «Apa kerja …?» asks someone's job. «kerja» is everyday speech; the formal written form is ‹bekerja› (a later chapter).",
+          "ja": "«kerja di»＋場所で働いている所、«belajar di»＋場所で勉強している所を言います。職業は人のあとに名詞を置くだけです：«Saya jurutera»。«Apa kerja …?» で職業をたずねます。«kerja» は話し言葉で、書き言葉では ‹bekerja›（後の章）です。"
+        },
+        "frame": "ms-c02-f04",
+        "contrast": {
+          "en": "«di» works like で in 会社で働いています. But Malay verbs never change: «kerja» covers 働く, 働いている and 働きます.",
+          "ja": "«di» は「会社で働いています」の「で」に近いです。ただしマレー語の動詞は形が変わりません：«kerja» で「働く・働いている・働きます」を表します。"
+        },
+        "unit": "2B"
+      },
+      {
+        "id": "2b-pattern-2",
+        "qa": [
+          {
+            "a": "Encik tinggal di mana?",
+            "b": "Saya tinggal di Mont Kiara."
+          },
+          {
+            "a": "Puan tinggal dengan siapa?",
+            "b": "Saya tinggal dengan suami dan anak saya."
+          },
+          {
+            "a": "Rumah cik di mana?",
+            "b": "Rumah saya di Petaling Jaya."
+          },
+          {
+            "a": "Encik ada anak?",
+            "b": "Ada. Anak saya belajar di sekolah Jepun."
+          },
+          {
+            "a": "Keluarga awak di mana?",
+            "b": "Keluarga saya di Jepun."
+          }
+        ],
+        "note": {
+          "en": "«tinggal di» = live in. «dengan» = with. «ada» = have or there is; answer a yes/no question with «Ada» (yes) or «Tidak ada» (no). The owner comes after the thing: «anak saya» = my child, «rumah cik» = your house.",
+          "ja": "«tinggal di»＝〜に住んでいる。«dengan»＝〜と一緒に。«ada»＝ある・いる・持っている。答えは «Ada»（はい）か «Tidak ada»（いいえ）。持ち主はもののあとに来ます：«anak saya»＝私の子ども、«rumah cik»＝あなたの家。"
+        },
+        "frame": "ms-c02-f06",
+        "contrast": {
+          "en": "«dengan» is close to と in 夫と住んでいます. «ada» covers ある, いる and 持っている.",
+          "ja": "«dengan» は「夫と住んでいます」の「と」に近いです。«ada» は「ある」「いる」「持っている」をまとめて表します。"
+        },
+        "unit": "2B"
+      },
+      {
+        "id": "2b-pattern-3",
+        "qa": [
+          {
+            "a": "Apa hobi encik?",
+            "b": "Saya suka masakan Malaysia."
+          },
+          {
+            "a": "Puan suka makanan Jepun?",
+            "b": "Ya, saya suka makanan Jepun."
+          },
+          {
+            "a": "Anak encik suka main?",
+            "b": "Ya, dia suka main dengan kawan."
+          },
+          {
+            "a": "Awak suka kelas ini?",
+            "b": "Ya, saya suka kelas ini!"
+          },
+          {
+            "a": "Isteri encik suka minuman Malaysia?",
+            "b": "Tidak, dia tidak suka."
+          },
+          {
+            "a": "Apa hobi cik?",
+            "b": "Hobi saya karaoke dan jalan-jalan."
+          }
+        ],
+        "note": {
+          "en": "«suka» (like) comes before a noun or a verb: «suka masakan Malaysia», «suka main». «tidak suka» = do not like. For «Hobi saya ___», pick a word from the hobby word bank («karaoke», «golf», «hiking», «oshikatsu» …) or ask your teacher.",
+          "ja": "«suka»（好き）は名詞や動詞の前に来ます：«suka masakan Malaysia»、«suka main»。«tidak suka»＝好きではない。«Hobi saya ___» には趣味のことば（«karaoke»、«golf»、«hiking»、«oshikatsu» など）から選ぶか、先生に聞きましょう。"
+        },
+        "frame": "ms-c02-f07",
+        "contrast": {
+          "en": "In Japanese the thing you like comes first (料理が好き); in Malay it comes after «suka»: «suka masakan». No が is needed.",
+          "ja": "日本語は「料理が好き」と好きなものが先ですが、マレー語は «suka» のあとです：«suka masakan»。「が」はいりません。"
+        },
+        "unit": "2B"
+      },
+      {
+        "id": "2b-pattern-4",
+        "qa": [
+          {
+            "a": "Di manakah pejabat encik?",
+            "b": "Pejabat saya di Kuala Lumpur."
+          },
+          {
+            "a": "Siapakah nama encik?",
+            "b": "Nama saya Tanaka."
+          },
+          {
+            "a": "Apakah nama syarikat puan?",
+            "b": "Nama syarikat saya Sakura."
+          },
+          {
+            "a": "Adakah encik orang Jepun?",
+            "b": "Ya, saya orang Jepun."
+          },
+          {
+            "a": "Bolehkah saya tanya?",
+            "b": "Boleh."
+          },
+          {
+            "a": "Adakah Cik Mei Ling pelajar?",
+            "b": "Tidak, dia jurutera."
+          }
+        ],
+        "note": {
+          "en": "-kah on a question word makes a formal question, used in writing, forms and announcements: «Siapakah», «Apakah», «di manakah». «Adakah» opens a formal yes/no question; answer «Ya» or «Tidak». «Bolehkah» asks politely if something is possible; answer «Boleh» or «Tidak boleh». In everyday speech a rising voice is enough: «Encik orang Jepun?»",
+          "ja": "疑問詞に -kah をつけると、書き言葉・書類・アナウンスで使う改まった質問になります：«Siapakah»、«Apakah»、«di manakah»。«Adakah» は改まった「はい・いいえ」の質問を始め、答えは «Ya» か «Tidak»。«Bolehkah» は「〜してもいいですか・できますか」と丁寧にたずね、答えは «Boleh» か «Tidak boleh»。ふだんの会話では文末を上げるだけで十分です：«Encik orang Jepun?»"
+        },
+        "frame": "ms-c02-f08",
+        "contrast": {
+          "en": "-kah works like か, but it sits on the word being asked about, not at the end. «Bolehkah saya …?» ≈ 〜してもいいですか.",
+          "ja": "-kah は「か」に似ていますが、文末ではなく、たずねたい語につきます。«Bolehkah saya …?»≈「〜してもいいですか」。"
+        },
+        "unit": "2B"
+      },
+      {
+        "id": "2b-pattern-5",
+        "qa": [
+          {
+            "a": "Dia pelajar?",
+            "b": "Ya, dia belajar di universiti."
+          },
+          {
+            "a": "Encik pekerja syarikat ini?",
+            "b": "Ya, saya pekerja syarikat ini."
+          },
+          {
+            "a": "Ada soalan?",
+            "b": "Ada. Bolehkah saya tanya?"
+          },
+          {
+            "a": "Ini jawapan awak?",
+            "b": "Ya, ini jawapan saya."
+          },
+          {
+            "a": "Encik suka makanan Malaysia?",
+            "b": "Ya, dan minuman Malaysia juga."
+          }
+        ],
+        "note": {
+          "en": "pe- turns a root into the person who does it: ‹kerja› → «pekerja», ‹ajar› → «pelajar», ‹lawat› → «pelawat». With some roots the sound changes (‹pandu› → «pemandu», ‹urus› → «pengurus»): recognise these for now. -an turns a root into a thing: ‹makan› → «makanan» (food), ‹soal› → «soalan» (question), ‹jawab› → «jawapan» (b becomes p).",
+          "ja": "pe- は語根を「それをする人」にします：‹kerja›→«pekerja»、‹ajar›→«pelajar»、‹lawat›→«pelawat»。音が変わる語（‹pandu›→«pemandu»、‹urus›→«pengurus»）は今は見て分かれば十分です。-an は語根を「もの」にします：‹makan›→«makanan»（食べ物）、‹soal›→«soalan»（質問）、‹jawab›→«jawapan»（b が p に）。"
+        },
+        "points": [
+          "ms-c02-g10",
+          "ms-c02-g11"
+        ],
+        "contrast": {
+          "en": "This is like 〜者 or 〜手 (運転手) for people and 〜物 for things: «makanan» ≈ 食べ物, «minuman» ≈ 飲み物.",
+          "ja": "人を表す「〜者・〜手」（運転手）、ものを表す「〜物」に似ています：«makanan»≈食べ物、«minuman»≈飲み物。"
+        },
+        "unit": "2B"
+      }
+    ],
+    "key": [
+      {
+        "en": "2A: Patterns are Kata-Kata frames ms-c02-f01, f02, f03 and f08 (taught here in its plain form «di mana»)."
+      },
+      {
+        "en": "2A: Teacher prompts: read each A line; the class gives the B line with their own facts."
+      },
+      {
+        "en": "2A: Check: «Nama saya …», not «Saya nama …»; «orang Jepun», not «Jepun orang»; «di Osaka» with «di» before the place."
+      },
+      {
+        "en": "2A: Negating a noun (‹bukan›) is a chapter 3 word: for now learners answer «Tidak, saya orang Malaysia.»"
+      },
+      {
+        "en": "2B: Patterns 1 to 4 are Kata-Kata frames ms-c02-f04 to f08. Box 5 is a grammar point (pe- and -an), not a frame."
+      },
+      {
+        "en": "2B: Teacher prompts: model the A lines; the class answers with their own facts; then pairs swap."
+      },
+      {
+        "en": "2B: Check: «kerja di» / «tinggal di» with «di»; owner after the thing («anak saya»); «suka» before what is liked; -kah on the question word."
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "2A: Unit 2A words: 35 core words to learn (pronouns, names and questions, origin, languages, linking words, friends) and 12 chat words from the Kata-Kata scene \"Chatting in the pantry\" to recognise. Read every example aloud. Spoken forms are marked \"spoken\". 2B: The ledger words for unit 2B: -kah questions, work and study, home and family, likes, pe- words (people), -an words (things), the office words from the Kata-Kata scene «Pagi di pejabat» (recognise), and a hobby word bank to choose from. Core: 37 words. Read every example aloud.",
+      "ja": "2A：ユニット2Aの単語：覚える語35語（代名詞、名前と質問、出身、ことば、つなぐ言葉、友達）と、Kata-Kata の場面「給湯室でおしゃべり」の雑談のことば12語（聞いて分かればよい）。例文を声に出して読みましょう。話し言葉には spoken と書いてあります。 2B：ユニット2Bの台帳の単語です：-kah の質問、仕事と勉強、家と家族、好きなこと、pe- の語（人）、-an の語（もの）、そして Kata-Kata の場面«Pagi di pejabat»のオフィスのことば（聞いて分かればよい）と、自分で選ぶ趣味のことば。例文を声に出して読みましょう。"
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "People: pronouns",
+          "ja": "人を表す言葉"
+        },
+        "items": [
+          {
+            "card": "ms-c02-002",
+            "ms": "Aku pun orang Jepun.",
+            "label": {
+              "en": "spoken, close friends only"
+            }
+          },
+          {
+            "card": "ms-c02-003",
+            "ms": "Awak orang Jepun?"
+          },
+          {
+            "card": "ms-c02-004",
+            "ms": "Siapa nama kamu?",
+            "label": {
+              "en": "to a child"
+            }
+          },
+          {
+            "card": "ms-c02-005",
+            "ms": "Selamat datang. Siapa nama anda?",
+            "label": {
+              "en": "forms, signs, adverts"
+            }
+          },
+          {
+            "card": "ms-c02-006",
+            "ms": "Engkau orang Jepun?",
+            "label": {
+              "en": "very casual; avoid with strangers"
+            }
+          },
+          {
+            "card": "ms-c02-007",
+            "ms": "Dia kawan saya."
+          },
+          {
+            "card": "ms-c02-008",
+            "ms": "Ini Puan Aini. Beliau dari Ipoh."
+          },
+          {
+            "card": "ms-c02-009",
+            "ms": "Kami orang Jepun.",
+            "label": {
+              "en": "we, not you"
+            }
+          },
+          {
+            "card": "ms-c02-010",
+            "ms": "Kita kawan!",
+            "label": {
+              "en": "we, including you"
+            }
+          },
+          {
+            "card": "ms-c02-011",
+            "ms": "Mereka orang Malaysia."
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Names and questions",
+          "ja": "名前と質問"
+        },
+        "items": [
+          {
+            "card": "ms-c02-013",
+            "ms": "Nama saya Tanaka."
+          },
+          {
+            "card": "ms-c02-012",
+            "ms": "Ini kawan saya. Namanya Ali."
+          },
+          {
+            "card": "ms-c02-014",
+            "ms": "Siapa nama encik?"
+          },
+          {
+            "card": "ms-c02-017",
+            "ms": "Kampung encik di mana?",
+            "label": {
+              "en": "the -kah form comes in unit 2B"
+            }
+          },
+          {
+            "card": "ms-c02-018",
+            "ms": "Kampung saya di Osaka."
+          },
+          {
+            "card": "ms-c02-067",
+            "ms": "Ini Cik Mei Ling."
+          },
+          {
+            "card": "ms-c02-068",
+            "ms": "Itu Encik Rahman."
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Where you are from",
+          "ja": "出身"
+        },
+        "items": [
+          {
+            "card": "ms-c02-023",
+            "ms": "Dia orang Malaysia."
+          },
+          {
+            "card": "ms-c02-024",
+            "ms": "Saya orang Jepun."
+          },
+          {
+            "card": "ms-c02-025",
+            "ms": "Kampung saya di Jepun."
+          },
+          {
+            "card": "ms-c02-026",
+            "ms": "Apa negara asal awak?"
+          },
+          {
+            "card": "ms-c02-027",
+            "ms": "Asal saya dari Osaka."
+          },
+          {
+            "card": "ms-c02-028",
+            "ms": "Kampung saya di Kyoto."
+          },
+          {
+            "card": "ms-c02-019",
+            "ms": "Saya dari Tokyo."
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Languages",
+          "ja": "ことば"
+        },
+        "items": [
+          {
+            "card": "ms-c02-071",
+            "ms": "Saya cakap bahasa Jepun."
+          },
+          {
+            "card": "ms-c02-072",
+            "ms": "Saya boleh cakap bahasa Melayu."
+          },
+          {
+            "card": "ms-c02-073",
+            "ms": "Dia cakap bahasa Inggeris."
+          },
+          {
+            "card": "ms-c02-064",
+            "ms": "Encik boleh cakap bahasa Melayu?",
+            "label": {
+              "en": "formal written form: ‹bercakap›"
+            }
+          },
+          {
+            "card": "ms-c05-008",
+            "ms": "Saya boleh cakap bahasa Melayu sedikit.",
+            "label": {
+              "en": "«sikit» in speech"
+            }
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Linking words",
+          "ja": "つなぐ言葉"
+        },
+        "items": [
+          {
+            "card": "ms-c02-020",
+            "ms": "Encik Rahman dan Puan Aini orang Malaysia."
+          },
+          {
+            "card": "ms-c02-021",
+            "ms": "Saya juga orang Jepun."
+          },
+          {
+            "card": "ms-c02-042",
+            "ms": "Saya cakap bahasa Melayu dengan kawan saya."
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Friends",
+          "ja": "友達"
+        },
+        "items": [
+          {
+            "card": "ms-c02-043",
+            "ms": "Ini kawan saya, Ali."
+          },
+          {
+            "card": "ms-c02-040",
+            "ms": "Jom, kita jumpa nanti!",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-c02-041",
+            "ms": "Jom! — Boleh!"
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Chat words from \"Chatting in the pantry\" (recognise)",
+          "ja": "雑談のことば"
+        },
+        "items": [
+          {
+            "card": "ms-d-pejabat-sembang-01",
+            "ms": "Alamak! Maaf, Encik."
+          },
+          {
+            "card": "ms-d-pejabat-sembang-02",
+            "ms": "Wah, encik orang Jepun?"
+          },
+          {
+            "card": "ms-d-pejabat-sembang-03",
+            "ms": "Kampung awak di Osaka? Betul ke?",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-04",
+            "ms": "Encik orang Jepun?",
+            "label": {
+              "en": "also «Mana ada! Saya orang Malaysia.» (spoken); spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-05",
+            "ms": "Jangan risau, Encik."
+          },
+          {
+            "card": "ms-d-pejabat-sembang-06",
+            "ms": "Lama tak jumpa! Apa khabar?",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-08",
+            "ms": "Dia orang Jepun, kot.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-09",
+            "ms": "Wah, best!",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-10",
+            "ms": "Wah, syok!",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-11",
+            "ms": "Ini geng saya.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-sembang-12",
+            "ms": "Maaf, tumpang lalu."
+          },
+          {
+            "card": "ms-d-pejabat-sembang-07",
+            "ms": "Boleh cakap bahasa Melayu?",
+            "label": {
+              "en": "also «Sikit je.» (spoken); spoken"
+            }
+          }
+        ],
+        "unit": "2A"
+      },
+      {
+        "title": {
+          "en": "Formal and polite questions",
+          "ja": "丁寧な質問"
+        },
+        "items": [
+          {
+            "card": "ms-c02-015",
+            "ms": "Siapakah nama encik?"
+          },
+          {
+            "card": "ms-c02-016",
+            "ms": "Apakah nama syarikat puan?"
+          },
+          {
+            "card": "ms-c02-017",
+            "ms": "Di manakah pejabat encik?",
+            "label": {
+              "en": "review: the -kah form of «di mana»; formal"
+            }
+          },
+          {
+            "card": "ms-c02-070",
+            "ms": "Adakah encik orang Jepun?"
+          },
+          {
+            "card": "ms-c02-065",
+            "ms": "Bolehkah saya tanya?"
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "Work and study",
+          "ja": "仕事と勉強"
+        },
+        "items": [
+          {
+            "card": "ms-c02-030",
+            "ms": "Saya kerja di syarikat Jepun.",
+            "label": {
+              "en": "formal written form: ‹bekerja›"
+            }
+          },
+          {
+            "card": "ms-c02-029",
+            "ms": "Pejabat saya di Kuala Lumpur."
+          },
+          {
+            "card": "ms-c02-031",
+            "ms": "Saya kerja di syarikat Sakura."
+          },
+          {
+            "card": "ms-c02-048",
+            "ms": "Saya jurutera."
+          },
+          {
+            "card": "ms-c02-047",
+            "ms": "Isteri saya cikgu.",
+            "label": {
+              "en": "«cikgu» is the everyday form"
+            }
+          },
+          {
+            "card": "ms-c02-032",
+            "ms": "Anak saya belajar di sekolah Jepun."
+          },
+          {
+            "card": "ms-c02-033",
+            "ms": "Dia belajar di Universiti Malaya."
+          },
+          {
+            "card": "ms-c02-034",
+            "ms": "Saya belajar di kelas ini."
+          },
+          {
+            "card": "ms-c02-069",
+            "ms": "Saya suka kelas ini."
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "Home and family",
+          "ja": "家と家族"
+        },
+        "items": [
+          {
+            "card": "ms-c02-035",
+            "ms": "Rumah saya di Bangsar."
+          },
+          {
+            "card": "ms-c02-036",
+            "ms": "Saya tinggal di Mont Kiara dengan keluarga saya.",
+            "label": {
+              "en": "«dengan»: unit 2A"
+            }
+          },
+          {
+            "card": "ms-c02-044",
+            "ms": "Keluarga saya di Jepun."
+          },
+          {
+            "card": "ms-c02-045",
+            "ms": "Isteri saya orang Malaysia.",
+            "label": {
+              "en": "also «Suami saya jurutera.»"
+            }
+          },
+          {
+            "card": "ms-c02-046",
+            "ms": "Encik ada anak?",
+            "label": {
+              "en": "also «Ada.»"
+            }
+          },
+          {
+            "card": "ms-c02-022",
+            "ms": "Saya ada anak."
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "Likes",
+          "ja": "好きなこと"
+        },
+        "items": [
+          {
+            "card": "ms-c02-037",
+            "ms": "Apa hobi encik?"
+          },
+          {
+            "card": "ms-c02-038",
+            "ms": "Saya suka masakan Malaysia."
+          },
+          {
+            "card": "ms-c02-039",
+            "ms": "Anak saya suka main dengan kawan."
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "Hobby word bank: pick your own",
+          "ja": "趣味のことば（自分で選ぶ）"
+        },
+        "items": [
+          {
+            "card": "ms-c02-074",
+            "ms": "Saya suka muzik Jepun."
+          },
+          {
+            "card": "ms-c02-077",
+            "ms": "Saya suka lagu ini."
+          },
+          {
+            "card": "ms-c02-079",
+            "ms": "Hobi saya karaoke."
+          },
+          {
+            "card": "ms-c02-075",
+            "ms": "Saya suka filem Jepun."
+          },
+          {
+            "card": "ms-c02-076",
+            "ms": "Apa sukan encik?"
+          },
+          {
+            "card": "ms-c02-080",
+            "ms": "Bos saya suka main golf."
+          },
+          {
+            "card": "ms-c02-066",
+            "ms": "Saya suka main badminton dengan kawan."
+          },
+          {
+            "card": "ms-c02-078",
+            "ms": "Isteri saya suka masak."
+          },
+          {
+            "card": "ms-c02-081",
+            "ms": "Kafe ini best!",
+            "label": {
+              "en": "also spelt ‹cafe›; spoken"
+            }
+          },
+          {
+            "card": "ms-c02-082",
+            "ms": "Hobi saya cafe hopping.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-c02-083",
+            "ms": "Saya suka jalan-jalan."
+          },
+          {
+            "card": "ms-c02-084",
+            "ms": "Saya suka travel.",
+            "label": {
+              "en": "spoken; standard ‹melancong› comes in chapter 11"
+            }
+          },
+          {
+            "card": "ms-c02-085",
+            "ms": "Hobi saya hiking.",
+            "label": {
+              "en": "spoken; standard ‹mendaki› comes in chapter 11"
+            }
+          },
+          {
+            "card": "ms-c02-086",
+            "ms": "Hobi saya oshikatsu.",
+            "label": {
+              "en": "Japanese loan: supporting a favourite idol or character"
+            }
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "pe- words: people",
+          "ja": "pe- の語（人）"
+        },
+        "items": [
+          {
+            "card": "ms-c02-049",
+            "ms": "Dia pekerja syarikat Sakura.",
+            "label": {
+              "en": "‹kerja› → «pekerja»"
+            }
+          },
+          {
+            "card": "ms-c02-050",
+            "ms": "Saya pelajar.",
+            "label": {
+              "en": "‹ajar› → «pelajar»"
+            }
+          },
+          {
+            "card": "ms-c02-051",
+            "ms": "Dia pelawat dari Jepun.",
+            "label": {
+              "en": "‹lawat› → «pelawat»"
+            }
+          },
+          {
+            "card": "ms-c02-052",
+            "ms": "Mereka pelancong Jepun.",
+            "label": {
+              "en": "‹lancong› → «pelancong»"
+            }
+          },
+          {
+            "card": "ms-c02-053",
+            "ms": "Keluarga dia petani.",
+            "label": {
+              "en": "‹tani› → «petani»"
+            }
+          },
+          {
+            "card": "ms-c02-054",
+            "ms": "Dia pemandu syarikat.",
+            "label": {
+              "en": "recognise only; ‹pandu› → «pemandu»"
+            }
+          },
+          {
+            "card": "ms-c02-055",
+            "ms": "Encik Rahman pengurus.",
+            "label": {
+              "en": "recognise only; ‹urus› → «pengurus»"
+            }
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "-an words: things",
+          "ja": "-an の語（もの）"
+        },
+        "items": [
+          {
+            "card": "ms-c02-056",
+            "ms": "Saya suka makanan Malaysia.",
+            "label": {
+              "en": "‹makan› → «makanan»"
+            }
+          },
+          {
+            "card": "ms-c02-057",
+            "ms": "Apa minuman encik?",
+            "label": {
+              "en": "‹minum› → «minuman»"
+            }
+          },
+          {
+            "card": "ms-c02-058",
+            "ms": "Isteri saya suka masakan Jepun.",
+            "label": {
+              "en": "‹masak› → «masakan»"
+            }
+          },
+          {
+            "card": "ms-c02-059",
+            "ms": "Ini bacaan kelas kita.",
+            "label": {
+              "en": "‹baca› → «bacaan»"
+            }
+          },
+          {
+            "card": "ms-c02-060",
+            "ms": "Ini tulisan anak saya.",
+            "label": {
+              "en": "‹tulis› → «tulisan»"
+            }
+          },
+          {
+            "card": "ms-c02-061",
+            "ms": "Ada soalan?",
+            "label": {
+              "en": "‹soal› → «soalan»"
+            }
+          },
+          {
+            "card": "ms-c02-062",
+            "ms": "Ini jawapan saya.",
+            "label": {
+              "en": "‹jawab› → «jawapan»: b becomes p"
+            }
+          },
+          {
+            "card": "ms-c02-063",
+            "ms": "Ini latihan kita.",
+            "label": {
+              "en": "‹latih› → «latihan»"
+            }
+          }
+        ],
+        "unit": "2B"
+      },
+      {
+        "title": {
+          "en": "Office words from «Pagi di pejabat» (recognise)",
+          "ja": "オフィスのことば"
+        },
+        "items": [
+          {
+            "card": "ms-d-pejabat-pagi-01",
+            "ms": "Ini komputer saya."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-02",
+            "ms": "Ini kertas encik?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-03",
+            "ms": "Fail itu di mana?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-04",
+            "ms": "Encik ada emel?",
+            "label": {
+              "en": "both spellings are used"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-pagi-05",
+            "ms": "Bolehkah saya cetak?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-06",
+            "ms": "Boleh hantar emel?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-07",
+            "ms": "Jangan risau, saya simpan fail itu."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-08",
+            "ms": "Ini tandatangan saya."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-09",
+            "ms": "Dia rakan sekerja saya."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-10",
+            "ms": "Bos saya orang Jepun.",
+            "label": {
+              "en": "informal"
+            }
+          },
+          {
+            "card": "ms-d-pejabat-pagi-11",
+            "ms": "Maaf, saya sibuk."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-12",
+            "ms": "Encik Rahman cuti."
+          },
+          {
+            "card": "ms-d-pejabat-pagi-13",
+            "ms": "Bolehkah saya tanya?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-14",
+            "ms": "Jawab soalan ini."
+          }
+        ],
+        "unit": "2B"
+      }
+    ],
+    "key": [
+      {
+        "en": "2A: Kata-Kata cards ms-c02-002 to ms-c02-028 (pronouns, names, origin), ms-c02-040 to 043, and Dunia cards ms-d-pejabat-sembang-01 to 12."
+      },
+      {
+        "en": "2A: «ini» (L-0985) and «itu» (L-0986) now have Kata-Kata chapter 2 cards (ms-c02-067 and ms-c02-068). «saya» was taught in unit 1."
+      },
+      {
+        "en": "2A: «bahasa», «Melayu», «Inggeris» (L-1016 to L-1018) and the Ch2 cards for «cakap» (ms-c02-064) and «sedikit» (card ms-c05-008, placed in chapter 2 since the clean-up) now exist in Kata-Kata. Sam moved «sedikit» to chapter 2 on 11 Nov 2026, so the spoken «sikit je» (L-0948) is now taught after its standard form."
+      },
+      {
+        "en": "2A: Check in class: point at people (I, you, he or she, we, they); learners answer with the pronoun. Ask \"Which \"you\" for your manager?\" Expected: the title («Encik», «Puan»), not «awak»."
+      },
+      {
+        "en": "2B: Kata-Kata cards ms-c02-015 to 017, 022, 029 to 039, 041 to 063; Dunia cards ms-d-pejabat-pagi-01 to 14."
+      },
+      {
+        "en": "2B: «adakah» (L-0988), «bolehkah» (L-0783) and «kelas» (L-0987) now have Kata-Kata chapter 2 cards (ms-c02-070, -065, -069). Roots shown as quoted roots come from Kata-Kata card notes; some (‹makan›, ‹baca›) are chapter 4 words and are not taught here."
+      },
+      {
+        "en": "2B: Load: 37 core words (plus the -kah review of «di manakah»), 14 office words to recognise, and 14 hobby words of which each learner keeps the few that are true for them. «dengan» is now taught in unit 2A. Hobby words L-1019 to L-1031 now have Kata-Kata chapter 2 cards (ms-c02-074 to ms-c02-086); test only the hobby words a learner chose."
+      },
+      {
+        "en": "2B: Malaysian forms: «muzik», «filem», «sukan», «kafe»."
+      },
+      {
+        "en": "2B: Check in class: say a root; learners give the pe- person or the -an thing. Expected: ‹makan› → «makanan»; ‹ajar› → «pelajar»."
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "2a-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Combine the words in the table and read every sentence aloud.",
+        "ja": "表の言葉を組み合わせて、全部の文を声に出して読みます。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Table 1",
+            "ja": "表1"
+          },
+          "setup": [
+            "[ «Saya» / «Dia» / «Kami» / «Mereka» ] «orang» [ «Jepun» / «Malaysia» ] ."
+          ],
+          "items": [
+            {
+              "prompt": "«Saya orang Jepun.»"
+            },
+            {
+              "prompt": "«Dia orang Malaysia.»"
+            },
+            {
+              "prompt": "«Kami orang Jepun.»"
+            },
+            {
+              "prompt": "«Mereka orang Malaysia.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Table 2",
+            "ja": "表2"
+          },
+          "setup": [
+            "[ «Nama saya» / «Namanya» ] [ Tanaka / Aini / Mei Ling ] ."
+          ],
+          "items": [
+            {
+              "prompt": "«Nama saya Tanaka.»"
+            },
+            {
+              "prompt": "«Namanya Aini.»"
+            },
+            {
+              "prompt": "«Nama saya Mei Ling.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Table 3",
+            "ja": "表3"
+          },
+          "setup": [
+            "«Asal» [ «saya» / «dia» / «mereka» ] «dari» [ Osaka / Ipoh / Penang ] ."
+          ],
+          "items": [
+            {
+              "prompt": "«Asal saya dari Osaka.»"
+            },
+            {
+              "prompt": "«Asal dia dari Ipoh.»"
+            },
+            {
+              "prompt": "«Asal mereka dari Penang.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g05",
+        "ms-c02-g07"
+      ],
+      "frames": [
+        "ms-c02-f01",
+        "ms-c02-f03"
+      ],
+      "then": {
+        "en": "Now read the combinations that are not printed."
+      },
+      "key": [
+        {
+          "en": "All combinations are correct. Listen for «orang» before the country and «Nama saya», not «Saya nama»."
+        }
+      ],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Replace one part with the cue. Each answer becomes the next starting sentence.",
+        "ja": "（　）の言葉を入れて言いかえます。前の答えが次の文のもとになります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( Kyoto )",
+              "answer": "«Saya orang Jepun. Asal saya dari Kyoto.»"
+            },
+            {
+              "prompt": "( «dia» )",
+              "answer": "«Dia orang Jepun. Asal dia dari Kyoto.»"
+            },
+            {
+              "prompt": "( Malaysia, Ipoh )",
+              "answer": "«Dia orang Malaysia. Asal dia dari Ipoh.»"
+            },
+            {
+              "prompt": "( «mereka» )",
+              "answer": "«Mereka orang Malaysia. Asal mereka dari Ipoh.»"
+            },
+            {
+              "prompt": "( «kami», «Jepun», Sapporo )",
+              "answer": "«Kami orang Jepun. Asal kami dari Sapporo.»"
+            },
+            {
+              "prompt": "( «Encik» Kimura )",
+              "answer": "«Encik Kimura orang Jepun. Asal dia dari Sapporo.»"
+            }
+          ],
+          "setup": [
+            "Start: «Saya orang Jepun. Asal saya dari Osaka.»"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( «puan» )",
+              "answer": "«Siapa nama puan?»"
+            },
+            {
+              "prompt": "( «kawan awak» )",
+              "answer": "«Siapa nama kawan awak?»"
+            }
+          ],
+          "setup": [
+            "Start: «Siapa nama encik?»"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( «bahasa Inggeris» )",
+              "answer": "«Saya boleh cakap bahasa Inggeris sedikit.»"
+            },
+            {
+              "prompt": "( «dia», «bahasa Jepun» )",
+              "answer": "«Dia boleh cakap bahasa Jepun sedikit.»"
+            }
+          ],
+          "setup": [
+            "Start: «Saya boleh cakap bahasa Melayu sedikit.»"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g05"
+      ],
+      "frames": [
+        "ms-c02-f03"
+      ],
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "minutes": 4,
+      "explain": {
+        "en": "Change the form as the cue says: statement to question, «-nya», a different \"you\", «kami» or «kita», «ini» or «itu».",
+        "ja": "指示どおりに形を変えます（文から質問へ、«-nya»、「あなた」の言いかえ、«kami» と «kita»、«ini» と «itu»）。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Change the form",
+            "ja": "形を変える"
+          },
+          "items": [
+            {
+              "prompt": "Make it a yes/no question: «Encik orang Jepun.»",
+              "answer": "«Encik orang Jepun?» (rising voice)"
+            },
+            {
+              "prompt": "Ask for the name: «Nama dia Ali.»",
+              "answer": "«Siapa nama dia?»"
+            },
+            {
+              "prompt": "Ask where: «Kampung dia di Ipoh.»",
+              "answer": "«Kampung dia di mana?»"
+            },
+            {
+              "prompt": "Use «-nya»: «Nama dia Ali.»",
+              "answer": "«Namanya Ali.»"
+            },
+            {
+              "prompt": "Ask a friend your age, not a manager: «Siapa nama encik?»",
+              "answer": "«Siapa nama awak?»"
+            },
+            {
+              "prompt": "The listener is Japanese too: «Kami orang Jepun.»",
+              "answer": "«Kita orang Jepun.»"
+            },
+            {
+              "prompt": "Add \"also\": «Saya orang Jepun.»",
+              "answer": "«Saya juga orang Jepun.» (or «Saya pun orang Jepun.»)"
+            },
+            {
+              "prompt": "He is far away now: «Ini Encik Rahman.»",
+              "answer": "«Itu Encik Rahman.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g04",
+        "ms-c02-g06",
+        "ms-c02-g07",
+        "ms-c02-g13"
+      ],
+      "frames": [
+        "ms-c02-f01",
+        "ms-c02-f02",
+        "ms-c02-f08"
+      ],
+      "key": [
+        {
+          "en": "Positive to negative with nouns needs ‹bukan› (chapter 3), so it is not drilled yet."
+        }
+      ],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "minutes": 4,
+      "explain": {
+        "en": "Part 1: answer about yourself. Part 2: hear the answer and ask the question that fits.",
+        "ja": "前半は自分のことで答えます。後半は答えを聞いて、それに合う質問を言います。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Part 1 · Answer",
+            "ja": "答える"
+          },
+          "items": [
+            {
+              "prompt": "«Siapa nama encik?»",
+              "answer": "«Nama saya …»"
+            },
+            {
+              "prompt": "«Encik orang Jepun?»",
+              "answer": "«Ya, saya orang Jepun.»"
+            },
+            {
+              "prompt": "«Kampung encik di mana?»",
+              "answer": "«Kampung saya di …»"
+            },
+            {
+              "prompt": "«Itu siapa?» (Mei Ling)",
+              "answer": "«Itu Cik Mei Ling.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Part 2 · Reverse",
+            "ja": "質問を言う"
+          },
+          "items": [
+            {
+              "prompt": "«____» → «Nama saya Rahman.»",
+              "answer": "«Siapa nama encik?»"
+            },
+            {
+              "prompt": "«____» → «Kampung saya di Kyoto.»",
+              "answer": "«Kampung encik di mana?»"
+            },
+            {
+              "prompt": "«____» → «Dia kawan saya.»",
+              "answer": "«Dia siapa?»"
+            },
+            {
+              "prompt": "«____» → «Tidak, saya orang Malaysia.»",
+              "answer": "«Encik orang Jepun?» (any title or «awak»)"
+            },
+            {
+              "prompt": "«____» → «Boleh, sedikit.»",
+              "answer": "«Encik boleh cakap bahasa Melayu?»"
+            },
+            {
+              "prompt": "«____» → «Bahasa Inggeris dan bahasa Jepun.»",
+              "answer": "«Encik cakap bahasa apa?»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05"
+      ],
+      "frames": [
+        "ms-c02-f01",
+        "ms-c02-f02",
+        "ms-c02-f03",
+        "ms-c02-f08"
+      ],
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Choose from every question word so far («apa», «siapa», «di mana») to fit the answer.",
+        "ja": "これまでの疑問詞（«apa»・«siapa»・«di mana»）から、答えに合うものを選びます。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Choose",
+            "ja": "選ぶ"
+          },
+          "items": [
+            {
+              "prompt": "«___ khabar, Puan?» — «Khabar baik.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«___ nama encik?» — «Nama saya Kimura.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«Kampung awak ___?» — «Di Fukuoka.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«Itu ___?» — «Itu kawan saya, Ali.»",
+              "answer": "«siapa»"
+            },
+            {
+              "prompt": "«Encik Rahman ___?» — «Dia di Bangsar.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ negara asal awak?» — «Jepun.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«Dia ___?» — «Dia Puan Aini.»",
+              "answer": "«siapa»"
+            },
+            {
+              "prompt": "«Osaka ___?» — «Osaka di Jepun.»",
+              "answer": "«di mana»"
+            }
+          ],
+          "setup": [
+            "Box: «apa» / «siapa» / «di mana»"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g04"
+      ],
+      "frames": [
+        "ms-c02-f02",
+        "ms-c02-f08"
+      ],
+      "then": {
+        "en": "Question-word set to date: chapter 1 «apa»; unit 2A «siapa», «di mana». Unit 2B adds the -kah forms, «adakah» and «bolehkah»."
+      },
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Read the two lines in the cued situation, then add one more line of your own. Swap roles.",
+        "ja": "場面のヒントで二行の会話を読み、もう一行を自分で足します。役を交代しましょう。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two turns, then add one",
+            "ja": "二行＋一行"
+          },
+          "items": [
+            {
+              "cue": "the pantry, a new colleague about your age",
+              "prompt": "A: «Selamat pagi. Siapa nama awak?»  B: «Nama saya Farah. Awak pula?»  A: ____",
+              "answer": "«Nama saya Yuki. Selamat berkenalan.»"
+            },
+            {
+              "cue": "you introduce your friend Kenji to «Puan» Aini",
+              "prompt": "A: «Puan Aini, ini kawan saya.»  B: «Oh! Siapa namanya?»  A: ____",
+              "answer": "«Namanya Kenji. Dia orang Jepun.»"
+            },
+            {
+              "cue": "someone thinks you are from Tokyo",
+              "prompt": "A: «Encik dari Tokyo?»  B: «Tidak, saya dari Osaka.»  A: ____",
+              "answer": "«Oh, kampung saya pun di Osaka!»"
+            },
+            {
+              "cue": "an old friend you have not seen for a long time",
+              "prompt": "A: «Lama tak jumpa! Apa khabar?» (spoken)  B: «Khabar baik! Awak pula?»  A: ____",
+              "answer": "«Saya pun baik. Jom, kita jumpa nanti!»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05",
+        "ms-c02-g07"
+      ],
+      "frames": [
+        "ms-c02-f01",
+        "ms-c02-f02",
+        "ms-c02-f03"
+      ],
+      "key": [
+        {
+          "en": "Accept any third line that fits the person and the turn before it."
+        }
+      ],
+      "unit": "2A"
+    },
+    {
+      "id": "2a-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Use every question word so far to interview a new colleague. Your partner answers from the profile card.",
+        "ja": "これまでの疑問詞をすべて使って、新しい同僚にたずねます。相手はプロフィールカードを見て答えます。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Interview",
+            "ja": "インタビュー"
+          },
+          "items": [
+            {
+              "prompt": "how they are",
+              "answer": "«Apa khabar?»"
+            },
+            {
+              "prompt": "their name",
+              "answer": "«Siapa nama awak?» (or a title)"
+            },
+            {
+              "prompt": "their country",
+              "answer": "«Apa negara asal awak?» / «Awak orang Jepun?»"
+            },
+            {
+              "prompt": "their hometown",
+              "answer": "«Kampung awak di mana?»"
+            },
+            {
+              "prompt": "where they are now",
+              "answer": "«Awak di mana?» — «Saya di Bangsar.»"
+            },
+            {
+              "prompt": "who the person at the door is (Mei Ling)",
+              "answer": "«Itu siapa?» — «Itu Cik Mei Ling.»"
+            }
+          ],
+          "setup": [
+            "Set to date: «apa» (chapter 1), «siapa», «di mana» (unit 2A).",
+            "Profile card (partner B): Kenji · Japan · hometown Fukuoka · now at the Bangsar office · fine today"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g04"
+      ],
+      "frames": [
+        "ms-c01-f02",
+        "ms-c02-f02",
+        "ms-c02-f08"
+      ],
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Combine the words in the table and read every sentence aloud.",
+        "ja": "表の言葉を組み合わせて、全部の文を声に出して読みます。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Table 1",
+            "ja": "表1"
+          },
+          "setup": [
+            "[ «Saya» / «Dia» / «Kami» ] «kerja di» [ «pejabat» / «sekolah» / «syarikat Jepun» ] ."
+          ],
+          "items": [
+            {
+              "prompt": "«Saya kerja di pejabat.»"
+            },
+            {
+              "prompt": "«Dia kerja di sekolah.»"
+            },
+            {
+              "prompt": "«Kami kerja di syarikat Jepun.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Table 2",
+            "ja": "表2"
+          },
+          "setup": [
+            "[ «Saya» / «Anak saya» / «Mereka» ] «belajar di» [ «sekolah» / «universiti» / «kelas ini» ] ."
+          ],
+          "items": [
+            {
+              "prompt": "«Saya belajar di kelas ini.»"
+            },
+            {
+              "prompt": "«Anak saya belajar di sekolah.»"
+            },
+            {
+              "prompt": "«Mereka belajar di universiti.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Table 3",
+            "ja": "表3"
+          },
+          "setup": [
+            "[ «Saya» / «Kami» ] «tinggal di» [ Mont Kiara / Bangsar ] «dengan» [ «isteri» / «suami» / «keluarga» ] «saya» ."
+          ],
+          "items": [
+            {
+              "prompt": "«Saya tinggal di Mont Kiara dengan isteri saya.»"
+            },
+            {
+              "prompt": "«Saya tinggal di Bangsar dengan suami saya.»"
+            },
+            {
+              "prompt": "«Kami tinggal di Bangsar dengan keluarga kami.»"
+            },
+            {
+              "prompt": "«Saya tinggal di Mont Kiara dengan keluarga saya.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14"
+      ],
+      "frames": [
+        "ms-c02-f04",
+        "ms-c02-f05",
+        "ms-c02-f06"
+      ],
+      "then": {
+        "en": "Now read the combinations that are not printed. In table 3, use «kami» with «keluarga kami»."
+      },
+      "key": [
+        {
+          "en": "All combinations are correct. In table 3 the owner word follows the subject: «Kami … keluarga kami»."
+        }
+      ],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Replace one part with the cue. Each answer becomes the next starting sentence.",
+        "ja": "（　）の言葉を入れて言いかえます。前の答えが次の文のもとになります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( Bangsar )",
+              "answer": "«Saya tinggal di Bangsar dengan isteri saya.»"
+            },
+            {
+              "prompt": "( «suami» )",
+              "answer": "«… dengan suami saya.»"
+            },
+            {
+              "prompt": "( «keluarga» )",
+              "answer": "«… dengan keluarga saya.»"
+            },
+            {
+              "prompt": "( «anak» )",
+              "answer": "«… dengan anak saya.»"
+            },
+            {
+              "prompt": "( «dia» )",
+              "answer": "«Dia tinggal di Bangsar dengan anaknya.» (or «anak dia»)"
+            },
+            {
+              "prompt": "( «mereka» )",
+              "answer": "«Mereka tinggal di Bangsar dengan anak mereka.»"
+            }
+          ],
+          "setup": [
+            "Start: «Saya tinggal di Mont Kiara dengan isteri saya.»"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( «makanan» )",
+              "answer": "«Saya suka makanan Malaysia.»"
+            },
+            {
+              "prompt": "( «Jepun» )",
+              "answer": "«Saya suka makanan Jepun.»"
+            },
+            {
+              "prompt": "( «minuman» )",
+              "answer": "«Saya suka minuman Jepun.»"
+            },
+            {
+              "prompt": "( «dia» )",
+              "answer": "«Dia suka minuman Jepun.»"
+            }
+          ],
+          "setup": [
+            "Start: «Saya suka masakan Malaysia.»"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Change one part",
+            "ja": "一つだけ変える"
+          },
+          "items": [
+            {
+              "prompt": "( «golf» )",
+              "answer": "«Hobi saya golf.»"
+            },
+            {
+              "prompt": "( your own hobby word )",
+              "answer": "«Hobi saya …» with any word from the hobby word bank."
+            }
+          ],
+          "setup": [
+            "Start: «Hobi saya karaoke.»"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g11"
+      ],
+      "frames": [
+        "ms-c02-f06",
+        "ms-c02-f07"
+      ],
+      "key": [],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "minutes": 4,
+      "explain": {
+        "en": "Change the form as the cue says: statement to an «Adakah» question, -kah, «Bolehkah», «-nya», a pe- word, positive to negative.",
+        "ja": "指示どおりに形を変えます（文から «Adakah» の質問へ、-kah、«Bolehkah»、«-nya»、pe- の語、肯定から否定へ）。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Change the form",
+            "ja": "形を変える"
+          },
+          "items": [
+            {
+              "prompt": "Formal yes/no question: «Encik orang Jepun.»",
+              "answer": "«Adakah encik orang Jepun?»"
+            },
+            {
+              "prompt": "Formal yes/no question: «Dia pelajar.»",
+              "answer": "«Adakah dia pelajar?»"
+            },
+            {
+              "prompt": "Formal: «Siapa nama encik?»",
+              "answer": "«Siapakah nama encik?»"
+            },
+            {
+              "prompt": "Formal: «Apa nama syarikat puan?»",
+              "answer": "«Apakah nama syarikat puan?»"
+            },
+            {
+              "prompt": "Formal: «Pejabat encik di mana?»",
+              "answer": "«Di manakah pejabat encik?»"
+            },
+            {
+              "prompt": "Ask permission: «Saya tanya.»",
+              "answer": "«Bolehkah saya tanya?»"
+            },
+            {
+              "prompt": "Use «-nya»: «Isteri dia orang Malaysia.»",
+              "answer": "«Isterinya orang Malaysia.»"
+            },
+            {
+              "prompt": "Say what he is (a pe- word): «Dia belajar di universiti.»",
+              "answer": "«Dia pelajar.»"
+            },
+            {
+              "prompt": "Make it negative: «Saya suka makanan ini.»",
+              "answer": "«Saya tidak suka makanan ini.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g12",
+        "ms-c02-g10",
+        "ms-c02-g07",
+        "ms-c02-g09"
+      ],
+      "frames": [
+        "ms-c02-f04",
+        "ms-c02-f07",
+        "ms-c02-f08"
+      ],
+      "key": [
+        {
+          "en": "«tidak» negates verbs and adjectives; nouns take ‹bukan› (chapter 3)."
+        }
+      ],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "minutes": 4,
+      "explain": {
+        "en": "Part 1: answer about yourself. Part 2: hear the answer and ask the question that fits.",
+        "ja": "前半は自分のことで答えます。後半は答えを聞いて、それに合う質問を言います。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Part 1 · Answer",
+            "ja": "答える"
+          },
+          "items": [
+            {
+              "prompt": "«Encik kerja di mana?»",
+              "answer": "«Saya kerja di …»"
+            },
+            {
+              "prompt": "«Encik tinggal di mana?»",
+              "answer": "«Saya tinggal di …»"
+            },
+            {
+              "prompt": "«Encik ada anak?»",
+              "answer": "«Ada.» / «Tidak ada.»"
+            },
+            {
+              "prompt": "«Apa hobi encik?»",
+              "answer": "«Saya suka …» / «Hobi saya …»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Part 2 · Reverse",
+            "ja": "質問を言う"
+          },
+          "items": [
+            {
+              "prompt": "«____» → «Saya jurutera.»",
+              "answer": "«Apa kerja encik?»"
+            },
+            {
+              "prompt": "«____» → «Saya tinggal dengan keluarga saya.»",
+              "answer": "«Encik tinggal dengan siapa?»"
+            },
+            {
+              "prompt": "«____» → «Boleh.»",
+              "answer": "«Bolehkah saya tanya?» (any «Bolehkah» question)"
+            },
+            {
+              "prompt": "«____» → «Ya, saya pelajar.»",
+              "answer": "«Adakah cik pelajar?» (or «Cik pelajar?»)"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g12"
+      ],
+      "frames": [
+        "ms-c02-f04",
+        "ms-c02-f06",
+        "ms-c02-f07",
+        "ms-c02-f08"
+      ],
+      "key": [],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Choose from every question word so far to fit the answer.",
+        "ja": "第2章までのすべての疑問詞から、答えに合うものを選びます。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Choose",
+            "ja": "選ぶ"
+          },
+          "items": [
+            {
+              "prompt": "«___ nama syarikat encik?» — «Sakura.» (formal)",
+              "answer": "«Apakah»"
+            },
+            {
+              "prompt": "«___ encik orang Jepun?» — «Ya.»",
+              "answer": "«Adakah»"
+            },
+            {
+              "prompt": "«___ saya tanya?» — «Boleh.»",
+              "answer": "«Bolehkah»"
+            },
+            {
+              "prompt": "«Encik tinggal ___?» — «Di Bangsar.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«Puan tinggal dengan ___?» — «Dengan suami saya.»",
+              "answer": "«siapa»"
+            },
+            {
+              "prompt": "«___ pejabat cik?» — «Di Kuala Lumpur.» (formal)",
+              "answer": "«Di manakah»"
+            },
+            {
+              "prompt": "«___ nama guru awak?» — «Puan Siti.» (formal)",
+              "answer": "«Siapakah»"
+            },
+            {
+              "prompt": "«___ hobi dia?» — «Dia suka masakan Jepun.»",
+              "answer": "«Apa» (or «Apakah»)"
+            },
+            {
+              "prompt": "«___ khabar?» — «Baik.»",
+              "answer": "«Apa»"
+            }
+          ],
+          "setup": [
+            "Box: «apa» / «siapa» / «di mana» / «Apakah» / «Siapakah» / «di manakah» / «Adakah» / «Bolehkah»"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g12",
+        "ms-c02-g04"
+      ],
+      "frames": [
+        "ms-c02-f08"
+      ],
+      "then": {
+        "en": "Question-word set for chapter 2 (charter section 14): «siapa», «apa», «di mana», the -kah forms, «adakah», «bolehkah»; with «apa» from chapter 1."
+      },
+      "key": [],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "minutes": 3,
+      "explain": {
+        "en": "Read the two lines in the cued situation, then add one more line of your own. Swap roles.",
+        "ja": "場面のヒントで二行の会話を読み、もう一行を自分で足します。役を交代しましょう。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two turns, then add one",
+            "ja": "二行＋一行"
+          },
+          "items": [
+            {
+              "cue": "a networking event, a man you have just met",
+              "prompt": "A: «Encik kerja di mana?»  B: «Saya kerja di syarikat Sakura. Encik pula?»  A: ____",
+              "answer": "«Saya kerja di syarikat Jepun. Saya jurutera.»"
+            },
+            {
+              "cue": "a new neighbour at the lift",
+              "prompt": "A: «Puan tinggal dengan siapa?»  B: «Dengan suami dan anak saya.»  A: ____",
+              "answer": "«Oh, saya pun tinggal dengan keluarga saya.»"
+            },
+            {
+              "cue": "in class, you have a question",
+              "prompt": "A: «Bolehkah saya tanya, Cikgu?»  B: «Boleh. Apa soalan awak?»  A: ____",
+              "answer": "«Apakah jawapan soalan ini?»"
+            },
+            {
+              "cue": "lunch with a colleague your age",
+              "prompt": "A: «Awak suka masakan Malaysia?»  B: «Suka! Awak pula?»  A: ____",
+              "answer": "«Saya pun suka masakan Malaysia!»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g12"
+      ],
+      "frames": [
+        "ms-c02-f04",
+        "ms-c02-f06",
+        "ms-c02-f07",
+        "ms-c02-f08"
+      ],
+      "key": [
+        {
+          "en": "Accept any third line that fits the person and the turn before it."
+        }
+      ],
+      "unit": "2B"
+    },
+    {
+      "id": "2b-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Interview your partner with every question word from chapters 1 and 2: first formally, then informally.",
+        "ja": "第1章と第2章のすべての疑問詞を使って、まず丁寧に、次にくだけた形でインタビューします。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Formal, then informal",
+            "ja": "丁寧に、次にくだけて"
+          },
+          "items": [
+            {
+              "prompt": "permission to ask",
+              "answer": "«Bolehkah saya tanya?»"
+            },
+            {
+              "prompt": "their name (formal)",
+              "answer": "«Siapakah nama encik?»"
+            },
+            {
+              "prompt": "their company (formal)",
+              "answer": "«Apakah nama syarikat encik?»"
+            },
+            {
+              "prompt": "where their office is (formal)",
+              "answer": "«Di manakah pejabat encik?»"
+            },
+            {
+              "prompt": "whether they are Japanese (formal)",
+              "answer": "«Adakah encik orang Jepun?»"
+            },
+            {
+              "prompt": "who they live with",
+              "answer": "«Encik tinggal dengan siapa?»"
+            },
+            {
+              "prompt": "where they live",
+              "answer": "«Encik tinggal di mana?»"
+            },
+            {
+              "prompt": "how they are",
+              "answer": "«Apa khabar?»"
+            }
+          ],
+          "setup": [
+            "Set to date: «apa»; «siapa», «di mana»; «Siapakah», «Apakah», «di manakah»; «adakah», «bolehkah»."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c02-g12",
+        "ms-c02-g04"
+      ],
+      "frames": [
+        "ms-c01-f02",
+        "ms-c02-f02",
+        "ms-c02-f08"
+      ],
+      "then": {
+        "en": "Now ask the same questions informally, to a classmate your age, with «awak» and no -kah."
+      },
+      "key": [
+        {
+          "en": "Informal: «Siapa nama awak?» «Pejabat awak di mana?» «Awak orang Jepun?»"
+        }
+      ],
+      "unit": "2B"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "2a-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Introductions in the pantry, in 16 turns. Read it in pairs, then the gapped version, then the variant with changed facts.",
+        "ja": "給湯室での自己紹介（16ターン）です。ペアで読み、次に空欄版、最後に事実を変えた版を演じます。"
+      },
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05",
+        "ms-c02-g06",
+        "ms-c02-g13"
+      ],
+      "frames": [
+        "ms-c02-f01",
+        "ms-c02-f02",
+        "ms-c02-f03",
+        "ms-c02-f08"
+      ],
+      "setting": {
+        "en": "the office pantry",
+        "ja": "給湯室で"
+      },
+      "model": [
+        {
+          "speaker": "Farah",
+          "ms": "Selamat pagi, Encik. Siapa nama encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi. Nama saya Tanaka. Cik pula?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Nama saya Farah. Selamat berkenalan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat berkenalan, Cik Farah."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Encik orang Jepun?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, saya orang Jepun. Asal saya dari Osaka."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah, Osaka! Itu Kumar. Dia kawan saya."
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Selamat pagi. Apa khabar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Khabar baik, terima kasih. Selamat berkenalan, Encik Kumar."
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Selamat berkenalan. Kampung encik di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Di Osaka. Encik pula?"
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Kampung saya di Ipoh. Farah juga dari Ipoh."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Oh, Cik Farah pun dari Ipoh?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Ya! Encik boleh cakap bahasa Melayu?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh, sedikit."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah! Jom, kita jumpa lagi nanti."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Farah",
+          "ms": "Selamat pagi, Encik. ___ nama encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi. ___ saya Tanaka. Cik pula?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Nama saya Farah. Selamat berkenalan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat berkenalan, Cik Farah."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Encik ___ Jepun?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, saya orang Jepun. ___ saya dari Osaka."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah, Osaka! ___ Kumar. ___ kawan saya."
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Selamat pagi. Apa khabar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Khabar baik, terima kasih. Selamat berkenalan, Encik Kumar."
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Selamat berkenalan. Kampung encik ___?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Di Osaka. Encik pula?"
+        },
+        {
+          "speaker": "Kumar",
+          "ms": "Kampung saya di Ipoh. Farah ___ dari Ipoh."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Oh, Cik Farah ___ dari Ipoh?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Ya! Encik boleh cakap ___ Melayu?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh, ___."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah! ___, kita jumpa lagi nanti."
+        }
+      ],
+      "gap_key": [
+        "Siapa",
+        "Nama",
+        "orang",
+        "Asal",
+        "Itu",
+        "Dia",
+        "di mana",
+        "juga",
+        "pun",
+        "bahasa",
+        "sedikit",
+        "Jom"
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Hafiz",
+            "ms": "Selamat petang, Cik. Siapa nama cik?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Selamat petang. Nama saya Yuki. Encik pula?"
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Nama saya Hafiz. Selamat berkenalan."
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Selamat berkenalan, Encik Hafiz."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Cik orang Jepun?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Ya, saya orang Jepun. Asal saya dari Sapporo."
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Wah, Sapporo! Itu Mei Ling. Dia kawan saya."
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Selamat petang. Apa khabar?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Baik, terima kasih. Selamat berkenalan, Cik Mei Ling."
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Selamat berkenalan. Kampung cik di mana?"
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Di Sapporo. Cik pula?"
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Kampung saya di Penang. Hafiz juga dari Penang."
+          },
+          {
+            "speaker": "Yuki",
+            "ms": "Oh, Encik Hafiz pun dari Penang?"
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Ya! Cik boleh cakap bahasa Melayu?"
+          },
+          {
+            "speaker": "Hafiz",
+            "ms": "Wah, best! Jom, kita jumpa lagi esok."
+          }
+        ],
+        "setting": {
+          "en": "Now it is 4 pm. Yuki from Sapporo meets Hafiz and Mei Ling from Penang."
+        },
+        "then": {
+          "en": "Yuki: «Sikit je.» (spoken) Change two more facts yourselves (a name, a hometown) and play it again."
+        }
+      },
+      "key": [
+        {
+          "en": "Variant check: «Selamat petang» at 4 pm; «Cik» for Yuki; «Encik» for Hafiz; «Sikit je» is the spoken answer, «Boleh, sedikit» the standard one."
+        },
+        {
+          "en": "Point out «juga» and «pun» (both \"also\") and «kita» (including the listener) in «Jom, kita jumpa lagi»."
+        }
+      ],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "A Malay class, in 14 turns. Read it in pairs, then the gapped version, then the variant with changed facts (a business event).",
+        "ja": "マレー語クラスでの会話（14ターン）です。ペアで読み、次に空欄版、最後に事実を変えた版（ビジネスの交流会）を演じます。"
+      },
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g09",
+        "ms-c02-g10",
+        "ms-c02-g11",
+        "ms-c02-g12",
+        "ms-c02-g14"
+      ],
+      "frames": [
+        "ms-c02-f04",
+        "ms-c02-f05",
+        "ms-c02-f06",
+        "ms-c02-f07",
+        "ms-c02-f08"
+      ],
+      "setting": {
+        "en": "the Malay class",
+        "ja": "マレー語クラスで"
+      },
+      "model": [
+        {
+          "speaker": "Siti",
+          "ms": "Selamat petang, kelas! Encik Tanaka, encik kerja di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya kerja di syarikat Sakura. Saya jurutera."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Di manakah pejabat encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pejabat saya di Kuala Lumpur."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Encik tinggal di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tinggal di Mont Kiara dengan isteri dan anak saya."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Wah! Adakah anak encik pelajar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya. Dia belajar di sekolah Jepun."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Apa hobi encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya suka masakan Malaysia. Saya juga suka main dengan anak saya."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Terima kasih, Encik Tanaka. Cik Yuki pula?"
+        },
+        {
+          "speaker": "Yuki",
+          "ms": "Saya pelajar. Saya belajar di Universiti Malaya."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bolehkah saya tanya, Cik Yuki? Cik tinggal dengan siapa?"
+        },
+        {
+          "speaker": "Yuki",
+          "ms": "Saya tinggal dengan kawan saya di Bangsar."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Siti",
+          "ms": "Selamat petang, kelas! Encik Tanaka, encik ___ di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya kerja di ___ Sakura. Saya jurutera."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "___ pejabat encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pejabat saya di Kuala Lumpur."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Encik ___ di mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tinggal di Mont Kiara ___ isteri dan anak saya."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Wah! ___ anak encik pelajar?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya. Dia ___ di sekolah Jepun."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Apa ___ encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya ___ masakan Malaysia. Saya juga suka main dengan anak saya."
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Terima kasih, Encik Tanaka. Cik Yuki pula?"
+        },
+        {
+          "speaker": "Yuki",
+          "ms": "Saya ___. Saya belajar di Universiti Malaya."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___ saya tanya, Cik Yuki? Cik tinggal dengan siapa?"
+        },
+        {
+          "speaker": "Yuki",
+          "ms": "Saya tinggal dengan kawan saya di Bangsar."
+        }
+      ],
+      "gap_key": [
+        "kerja",
+        "syarikat",
+        "Di manakah",
+        "tinggal",
+        "dengan",
+        "Adakah",
+        "belajar",
+        "hobi",
+        "suka",
+        "pelajar",
+        "Bolehkah"
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Rahman",
+            "ms": "Selamat pagi, Puan Sato. Puan kerja di mana?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Saya kerja di syarikat Jepun di Petaling Jaya. Saya jurutera."
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Di manakah rumah puan?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Rumah saya di Subang Jaya."
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Puan tinggal dengan siapa?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Saya tinggal dengan suami saya."
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Adakah suami puan orang Jepun?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Ya. Dia guru di sekolah Jepun."
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Apa hobi puan?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Saya suka makanan Malaysia. Suami saya suka bacaan Jepun."
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Terima kasih, Puan Sato. Ada soalan?"
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Ada. Bolehkah saya tanya? Di manakah pejabat encik?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Pejabat saya di Cyberjaya."
+          },
+          {
+            "speaker": "Sato",
+            "ms": "Terima kasih, Encik Rahman."
+          }
+        ],
+        "setting": {
+          "en": "Now «Encik» Rahman meets «Puan» Sato, an engineer from another company, at a business event. He asks formal questions."
+        },
+        "then": {
+          "en": "Change two more facts yourselves (a job, a home) and play it again."
+        }
+      },
+      "key": [
+        {
+          "en": "Variant check: formal questions with -kah and «Adakah» suit a first business meeting; «Puan» as \"you\" throughout."
+        }
+      ],
+      "unit": "2B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "2a-listening-1",
+      "title": {
+        "en": "Listening focus · Introductions at the morning meeting"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05",
+        "ms-c02-g06",
+        "ms-c02-g13"
+      ],
+      "explain": {
+        "en": "At the morning meeting, «Encik» Tanaka and his colleagues introduce themselves. Listen for names and hometowns. The script is on the teacher page.",
+        "ja": "朝のミーティングで、田中さんと同僚が自己紹介をします。名前と出身を聞き取りましょう。台本は先生用のページにあります。"
+      },
+      "read": {
+        "en": "Teacher script (read twice)."
+      },
+      "script": [
+        {
+          "speaker": "Rahman",
+          "ms": "Selamat pagi. Ini Encik Tanaka."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi. Nama saya Tanaka. Saya orang Jepun. Asal saya dari Jepun. Kampung saya di Osaka. Selamat berkenalan."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Terima kasih, Encik Tanaka. Nama saya Rahman. Saya orang Malaysia. Kampung saya di Johor Bahru."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Nama saya Aini. Kampung saya di Ipoh. Itu Cik Mei Ling. Dia kawan saya."
+        },
+        {
+          "speaker": "Mei Ling",
+          "ms": "Selamat berkenalan, Encik Tanaka. Saya juga orang Malaysia. Kampung saya di Penang."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat berkenalan, Cik Mei Ling. Maaf, tumpang tanya. Encik Kimura di mana?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik Kimura? Dia di Bangsar."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Oh. Encik Kimura orang Jepun?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Ya, dia orang Jepun. Kampung dia di Kyoto."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Wah, betul ke? Kampung isteri saya pun di Kyoto!"
+        },
+        {
+          "speaker": "Mei Ling",
+          "ms": "Wah! Jom, kita jumpa Encik Kimura nanti."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh! Terima kasih, Cik Mei Ling. Jumpa nanti!"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Terima kasih. Selamat datang, Encik Tanaka!"
+        }
+      ],
+      "before": [
+        {
+          "en": "You will hear four people: Tanaka, Rahman, Aini and Mei Ling. Copy this table. Guess: who is from Japan?"
+        },
+        {
+          "en": "Name | country | hometown"
+        },
+        {
+          "en": "Tanaka | ________ | ________"
+        },
+        {
+          "en": "Rahman | ________ | ________"
+        },
+        {
+          "en": "Aini | ________ | ________"
+        },
+        {
+          "en": "Mei Ling | ________ | ________"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Fill in the table as you listen.",
+          "a": "Tanaka Japan, Osaka; Rahman Malaysia, Johor Bahru; Aini (Malaysia), Ipoh; Mei Ling Malaysia, Penang."
+        },
+        {
+          "q": "Where is Tanaka's hometown?",
+          "a": "Osaka"
+        },
+        {
+          "q": "Where is Rahman's hometown?",
+          "a": "Johor Bahru"
+        },
+        {
+          "q": "Who is Mei Ling to Aini?",
+          "a": "her friend («kawan»)"
+        },
+        {
+          "q": "Is Mei Ling Japanese or Malaysian? How do you know?",
+          "a": "Malaysian: «Saya juga orang Malaysia»"
+        },
+        {
+          "q": "Where is «Encik» Kimura today?",
+          "a": "in Bangsar"
+        },
+        {
+          "q": "Where is Kimura's hometown, and why is Tanaka surprised?",
+          "a": "Kyoto; his wife's hometown is also Kyoto"
+        },
+        {
+          "q": "What does Mei Ling suggest at the end?",
+          "a": "to meet Kimura later"
+        }
+      ],
+      "after": [
+        {
+          "en": "Close the table. Introduce one person from the meeting to your partner: «Ini …» Then use «Dia …» twice.",
+          "ja": "表を閉じて、ミーティングの人を一人紹介しましょう。そのあと自分も同じように自己紹介します。"
+        },
+        {
+          "en": "Then introduce yourself in the same way to the class."
+        }
+      ],
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-listening-1",
+      "title": {
+        "en": "Listening focus · The Tanaka family"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g12",
+        "ms-c02-g10"
+      ],
+      "explain": {
+        "en": "At a residents' get-together at his condo, «Encik» Tanaka introduces himself and his family. Listen for work, home, family and likes. The script is on the teacher page.",
+        "ja": "コンドミニアムの住民の集まりで、田中さんが自分と家族を紹介します。仕事・家・家族・好きなことを聞き取りましょう。台本は先生用のページにあります。"
+      },
+      "read": {
+        "en": "Teacher script (read twice)."
+      },
+      "script": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat petang. Nama saya Tanaka Kenji. Saya orang Jepun. Kampung saya di Osaka."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya kerja di syarikat Sakura di Kuala Lumpur. Saya jurutera."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tinggal di Mont Kiara dengan keluarga saya. Ini isteri saya. Namanya Emi. Dia guru. Dia kerja di sekolah Jepun."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ini anak kami, Hiro. Dia pelajar. Dia belajar di sekolah Jepun juga."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya suka makanan Malaysia. Isteri saya suka masakan Malaysia. Hiro suka main dengan kawan. Terima kasih."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Terima kasih, Encik Tanaka. Bolehkah saya tanya? Adakah Puan Emi orang Jepun juga?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, dia orang Jepun. Kampung dia di Kyoto."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Hiro suka sekolah dia?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, dia suka. Dia ada kawan di sekolah."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik suka kerja di Kuala Lumpur?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, saya suka. Rakan sekerja saya baik."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Wah! Selamat datang, keluarga Tanaka. Selamat berkenalan."
+        }
+      ],
+      "before": [
+        {
+          "en": "Copy the table. Guess one thing about each person before you listen."
+        },
+        {
+          "en": "Person | job | where | likes"
+        },
+        {
+          "en": "Tanaka | ________ | ________ | ________"
+        },
+        {
+          "en": "Emi | ________ | ________ | ________"
+        },
+        {
+          "en": "Hiro | ________ | ________ | ________"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Fill in the table.",
+          "a": "Tanaka: engineer, Sakura company in Kuala Lumpur, Malaysian food; Emi: teacher, Japanese school, Malaysian cooking; Hiro: student, Japanese school, playing with friends."
+        },
+        {
+          "q": "Where is Tanaka's company?",
+          "a": "Kuala Lumpur"
+        },
+        {
+          "q": "Where does the family live?",
+          "a": "Mont Kiara"
+        },
+        {
+          "q": "What is Emi's job, and where does she work?",
+          "a": "teacher («guru»), at a Japanese school"
+        },
+        {
+          "q": "What is Hiro, and where does he study?",
+          "a": "a student («pelajar»), at a Japanese school"
+        },
+        {
+          "q": "Who likes Malaysian cooking?",
+          "a": "Emi"
+        },
+        {
+          "q": "What does Aini ask permission for, and what does she ask?",
+          "a": "to ask a question («Bolehkah saya tanya?»); whether Emi is Japanese too"
+        },
+        {
+          "q": "Where is Emi's hometown?",
+          "a": "Kyoto"
+        },
+        {
+          "q": "Does Tanaka like working in Kuala Lumpur? Why?",
+          "a": "yes; his colleagues are nice («Rakan sekerja saya baik»)"
+        }
+      ],
+      "after": [
+        {
+          "en": "Close the table. Tell your partner about the Tanaka family in four sentences: «Encik Tanaka …», «Isterinya …», «Anak mereka …»",
+          "ja": "表を閉じて、田中さん一家について四文で話しましょう。次に自分の家族（または知っている家族）を同じように紹介します。"
+        },
+        {
+          "en": "Then introduce your own family, or a family you know, in the same way."
+        }
+      ],
+      "key": [],
+      "unit": "2B"
+    }
+  ],
+  "reading": [
+    {
+      "id": "2a-reading-1",
+      "type": "form",
+      "title": {
+        "en": "Reading and writing · Name tags at a welcome event"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c02-g03",
+        "ms-c02-g05",
+        "ms-c02-g02"
+      ],
+      "explain": {
+        "en": "Read the name tags from a welcome event and answer the questions. Then fill in your own tag and write about yourself and a classmate.",
+        "ja": "歓迎会の名札を読み、質問に答えます。次に自分の名札を書き、自分とクラスメートについて文を書きます。"
+      },
+      "text": [
+        {
+          "label": "Sign",
+          "ms": "SELAMAT DATANG, KAWAN!"
+        },
+        {
+          "label": "Tag 1",
+          "ms": "Nama: Tanaka Kenji · Negara: Jepun · Kampung: Osaka"
+        },
+        {
+          "label": "Tag 2",
+          "ms": "Nama: Siti · Negara: Malaysia · Kampung: Kuala Lumpur"
+        },
+        {
+          "label": "Tag 3",
+          "ms": "Nama: Kumar · Negara: Malaysia · Kampung: Ipoh"
+        },
+        {
+          "label": "Tag 4",
+          "ms": "Nama: Yamada Yuki · Negara: Jepun · Kampung: Sapporo"
+        },
+        {
+          "label": "Tag 5",
+          "ms": "Nama: Lim Mei Ling · Negara: Malaysia · Kampung: Penang"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is from Japan?",
+          "a": "Tanaka and Yamada Yuki."
+        },
+        {
+          "q": "Whose hometown is Ipoh?",
+          "a": "Kumar."
+        },
+        {
+          "q": "Is Siti Japanese or Malaysian?",
+          "a": "Malaysian."
+        },
+        {
+          "q": "Where is Yuki's hometown?",
+          "a": "Sapporo."
+        },
+        {
+          "q": "Write a sentence about Mei Ling with «Dia …»: ____",
+          "a": "«Dia orang Malaysia. Kampung dia di Penang.»"
+        },
+        {
+          "q": "Write a sentence about Tanaka and Yuki together with «Mereka …»: ____",
+          "a": "«Mereka orang Jepun.»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write three sentences about yourself, filling in your own tag first."
+          },
+          "lines": 3,
+          "model": "Nama saya Yamada Yuki. Saya orang Jepun. Kampung saya di Sapporo."
+        },
+        {
+          "task": {
+            "en": "Write two sentences about a classmate."
+          },
+          "lines": 2,
+          "model": "Namanya Kumar. Dia orang Malaysia. Kampung dia di Ipoh."
+        }
+      ],
+      "check": {
+        "en": "«Nama saya …»; «orang» before the country; «di» before the place."
+      },
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-reading-1",
+      "type": "message",
+      "title": {
+        "en": "Reading and writing · A new colleague's message"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g12"
+      ],
+      "explain": {
+        "en": "Read a new colleague's self-introduction in the team chat and two replies. Answer the questions, then write your own reply.",
+        "ja": "新しい同僚がチームのチャットに書いた自己紹介と返信を読み、質問に答えます。次に、自分の自己紹介の返信を書きます。"
+      },
+      "text": [
+        {
+          "label": "Sato",
+          "ms": "Selamat pagi! Nama saya Sato Yuki. Saya orang Jepun. Asal saya dari Nagoya. Saya jurutera di pejabat Kuala Lumpur. Saya tinggal di Subang Jaya dengan suami saya. Suami saya guru. Dia kerja di sekolah Jepun. Kami suka masakan Malaysia! Bolehkah kita jumpa di pejabat nanti? Terima kasih."
+        },
+        {
+          "label": "Rahman",
+          "ms": "Selamat datang, Puan Sato! Saya Rahman. Saya pengurus pejabat ini."
+        },
+        {
+          "label": "Mei Ling",
+          "ms": "Selamat berkenalan! Saya pun suka masakan Malaysia. Jom!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Sato from?",
+          "a": "Nagoya, Japan."
+        },
+        {
+          "q": "What is her job?",
+          "a": "an engineer («jurutera»)."
+        },
+        {
+          "q": "Where does she live, and with whom?",
+          "a": "in Subang Jaya, with her husband."
+        },
+        {
+          "q": "What is her husband's job?",
+          "a": "a teacher («guru») at a Japanese school."
+        },
+        {
+          "q": "What do Sato and her husband like?",
+          "a": "Malaysian cooking."
+        },
+        {
+          "q": "What does Sato ask at the end?",
+          "a": "whether they can meet at the office later («Bolehkah kita jumpa …»)."
+        },
+        {
+          "q": "Who is Rahman?",
+          "a": "the office manager («pengurus»)."
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Reply to Sato. Greet her, then say your name, where you work or study, where you live and with whom, and what you like."
+          },
+          "lines": 3,
+          "model": "Selamat pagi, Puan Sato! Nama saya Kimura. Saya kerja di syarikat Sakura. Saya tinggal di Bangsar dengan isteri saya. Saya suka makanan Jepun dan masakan Malaysia. Selamat berkenalan!"
+        }
+      ],
+      "check": {
+        "en": "«kerja di» or «belajar di»; «tinggal di … dengan …»; «suka» before what you like."
+      },
+      "key": [],
+      "unit": "2B"
+    }
+  ],
+  "writing": [
+    {
+      "id": "2b-writing-1",
+      "title": {
+        "en": "Writing block · Self-introduction form"
+      },
+      "block": "W",
+      "minutes": 45,
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g14",
+        "ms-c02-g09",
+        "ms-c02-g03",
+        "ms-c02-g05"
+      ],
+      "goal": {
+        "en": "I can fill in a self-introduction form and write a short self-introduction."
+      },
+      "explain": {
+        "en": "Read a model self-introduction form, fill in your own, then turn it into a short self-introduction. Check it with a partner.",
+        "ja": "自己紹介の用紙を読んで記入し、それをもとに短い自己紹介文を書きます。最後にペアで確認します。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "1 · Model form",
+            "ja": "記入例"
+          },
+          "lines": [
+            {
+              "en": "«Nama:» Sato Yuki"
+            },
+            {
+              "en": "«Negara:» «Jepun»"
+            },
+            {
+              "en": "«Kampung:» Nagoya"
+            },
+            {
+              "en": "«Tinggal di:» Subang Jaya"
+            },
+            {
+              "en": "«Kerja / belajar di:» «syarikat» Sakura («jurutera»)"
+            },
+            {
+              "en": "«Keluarga:» «suami»"
+            },
+            {
+              "en": "«Suka:» «masakan Malaysia»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "2 · Model paragraph",
+            "ja": "例文"
+          },
+          "lines": [
+            {
+              "en": "«Nama saya Sato Yuki. Saya orang Jepun. Kampung saya di Nagoya. Saya tinggal di Subang Jaya dengan suami saya. Saya kerja di syarikat Sakura. Saya jurutera. Saya suka masakan Malaysia.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "5 · Partner check",
+            "ja": "ペアで確認"
+          },
+          "lines": [
+            {
+              "en": "☐ «Nama saya …» (not «Saya nama …»)."
+            },
+            {
+              "en": "☐ «orang» before the country."
+            },
+            {
+              "en": "☐ «di» before every place."
+            },
+            {
+              "en": "☐ «dengan» before the people you live with."
+            },
+            {
+              "en": "☐ The owner after the thing: «suami saya»."
+            },
+            {
+              "en": "☐ «suka» before what you like."
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "task": {
+            "en": "Your form: «Nama»: ____ «Negara»: ____ «Kampung»: ____ «Tinggal di»: ____ «Kerja» / «belajar di»: ____ «Keluarga»: ____ «Suka»: ____"
+          },
+          "lines": 7,
+          "model": "Nama: Sato Yuki Negara: Jepun Kampung: Nagoya Tinggal di: Subang Jaya Kerja / belajar di: syarikat Sakura (jurutera) Keluarga: suami Suka: masakan Malaysia"
+        },
+        {
+          "task": {
+            "en": "Write five or six sentences from your form."
+          },
+          "lines": 4,
+          "model": "Nama saya Sato Yuki. Saya orang Jepun. Kampung saya di Nagoya. Saya tinggal di Subang Jaya dengan suami saya. Saya kerja di syarikat Sakura. Saya jurutera. Saya suka masakan Malaysia."
+        }
+      ],
+      "key": [
+        {
+          "en": "Model answers are on the sheet. Personal hobby words are allowed in the paragraph; mark them as the learner's own."
+        },
+        {
+          "en": "Common slips: «Saya nama …»; «Jepun orang»; a missing «di»; «saya suami» for \"my husband\"."
+        }
+      ],
+      "unit": "2B"
+    }
+  ],
+  "review": [],
+  "tasks": [
+    {
+      "id": "2a-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Meet people at a welcome event"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05",
+        "ms-c02-g06",
+        "ms-c02-g07"
+      ],
+      "explain": {
+        "en": "Use the role cards to introduce yourselves at a welcome event with no script. A change of plan follows.",
+        "ja": "役割カードを使って、歓迎会で台本なしで自己紹介をします。途中で予定の変更があります。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "新しく来た人"
+          },
+          "brief": {
+            "en": "You are new at the company. Find out B's name, country and hometown. Tell B yours. Then introduce your friend: Ken, Japanese, hometown Nagoya.",
+            "ja": "あなたは新入社員です。Bの名前・国・出身地をたずね、自分のことも話します。そのあと友達のケン（日本人、名古屋出身）を紹介します。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "社員"
+          },
+          "brief": {
+            "en": "You work here. Your name: choose one. Country: Malaysia. Hometown: Ipoh or Penang. Answer A's questions and ask the same back. Ask who A's friend is.",
+            "ja": "あなたは社員です。名前を一つ選びます。国はマレーシア、出身はイポーかペナン。Aの質問に答え、同じ質問を返し、Aの友達がだれかたずねます。"
+          }
+        }
+      ],
+      "change": {
+        "en": "Your manager arrives. A introduces B to the manager using «ini» and «-nya», with the right title. Then B thinks A is from Tokyo. A corrects it politely.",
+        "ja": "マネージャーが来ました。Aは «ini» と «-nya» を使って、正しい敬称でBを紹介します。次に、BはAを東京出身だと思っています。Aは丁寧に訂正します。"
+      },
+      "criteria": [
+        {
+          "en": "«Nama saya …» and «Siapa nama …?» are used correctly."
+        },
+        {
+          "en": "Nationality with «orang» + country; hometown with «di»."
+        },
+        {
+          "en": "«di mana» and «siapa» questions are understood and answered."
+        },
+        {
+          "en": "The friend is introduced with «ini» and «-nya» or «Dia»."
+        },
+        {
+          "en": "The right \"you\": a title for the manager, «awak» only for a peer."
+        },
+        {
+          "en": "The correction uses «Tidak, …» and the right place."
+        }
+      ],
+      "sample": [
+        "A «Selamat pagi. Nama saya Tanaka. Siapa nama awak?» B «Nama saya Siti. Awak orang Jepun?» A «Ya. Kampung saya di Osaka. Kampung awak di mana?» B «Di Ipoh.»",
+        "Friend: A «Ini kawan saya. Namanya Ken. Dia orang Jepun. Kampung dia di Nagoya.»",
+        "Change: A «Encik Rahman, ini Siti. Dia dari Ipoh.» / A «Tidak, saya dari Osaka.»"
+      ],
+      "key": [],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Find two things in common"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g09",
+        "ms-c02-g10",
+        "ms-c02-g11",
+        "ms-c02-g12",
+        "ms-c02-g14"
+      ],
+      "explain": {
+        "en": "Use the role cards to find two things you have in common. A change of plan moves you to formal questions.",
+        "ja": "役割カードを使って、共通点を二つ見つけます。途中で予定の変更があり、丁寧な質問に切りかえます。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "日本人の会社員"
+          },
+          "brief": {
+            "en": "You: an engineer at a Japanese company in Kuala Lumpur. You live in Mont Kiara with your family. You like Malaysian cooking. Ask B about work, home, family and likes. Find two things you have in common.",
+            "ja": "あなた：クアラルンプールの日本の会社のエンジニア。家族とモントキアラに住んでいて、マレーシア料理が好き。Bに仕事・家・家族・好きなことをたずね、共通点を二つ見つけます。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "マレーシア人の同僚"
+          },
+          "brief": {
+            "en": "You: a teacher at a school in Mont Kiara. You live with your husband or wife and your child. You like Japanese food and Malaysian cooking. Answer A's questions and ask the same back. Say which things you have in common.",
+            "ja": "あなた：モントキアラの学校の先生。配偶者と子どもと住んでいて、日本料理とマレーシア料理が好き。Aの質問に答え、同じ質問を返し、共通点を言います。"
+          }
+        }
+      ],
+      "change": {
+        "en": "Now B is the manager of a language school and A is applying for the Malay class. B asks the same questions formally, with -kah, «Adakah» and «Bolehkah».",
+        "ja": "Bは語学学校の責任者、Aはマレー語クラスの申込者になりました。Bは -kah・«Adakah»・«Bolehkah» を使って丁寧に同じ質問をします。"
+      },
+      "criteria": [
+        {
+          "en": "Work, home, family and likes are asked and answered."
+        },
+        {
+          "en": "«kerja di», «tinggal di … dengan …», «suka …» are correct."
+        },
+        {
+          "en": "Two things in common are found and said with «pun» or «juga»."
+        },
+        {
+          "en": "After the change, B uses at least three formal questions (-kah, «Adakah», «Bolehkah»)."
+        },
+        {
+          "en": "The right \"you\" throughout."
+        }
+      ],
+      "sample": [
+        "A «Awak kerja di mana?» B «Saya kerja di sekolah. Saya guru.» A «Awak tinggal di mana?» B «Di Mont Kiara.» A «Saya pun tinggal di Mont Kiara!»",
+        "Formal: B «Siapakah nama encik?» «Di manakah pejabat encik?» «Adakah encik tinggal dengan keluarga encik?» «Bolehkah saya tanya, apakah hobi encik?»"
+      ],
+      "key": [],
+      "unit": "2B"
+    }
+  ],
+  "culture": [
+    {
+      "id": "2a-culture-1",
+      "title": {
+        "en": "Culture and usage note · Choosing \"you\""
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g13"
+      ],
+      "explain": {
+        "en": "Read how to choose \"you\", the difference between «kami» and «kita», and name customs (English and Japanese).",
+        "ja": "「あなた」の選び方、«kami» と «kita»、名前の習慣について読みます（英語と日本語）。"
+      },
+      "en": [
+        "Malay has several words for \"you\", and choosing one is a social decision. With someone senior or someone you have just met, avoid a pronoun and use the title: «Encik pula?», «Puan orang Malaysia?» «Awak» is the everyday \"you\" between colleagues of a similar age. «Anda» is formal and impersonal: you see it on signs, forms and adverts. «Kamu» is for children and juniors, and «engkau» or «kau» only for very close friends; it can sound rude to a stranger. «Aku», the casual \"I\", goes with «kau».",
+        "Two words mean \"we\". «Kami» leaves the listener out; «kita» takes the listener in. «Kami orang Jepun» tells a Malaysian that you and your friends are Japanese; «Jom, kita jumpa nanti» includes the person you are talking to. Japanese 私たち covers both.",
+        "«Dia» means both \"he\" and \"she\". For a respected person, such as a manager or a minister, Malaysians often say «beliau».",
+        "Names follow their own customs. In most Malay names the second part is the father's name, not a family name, so the title goes with the person's own name: «Encik» Rahman. Chinese Malaysian names put the family name first, as Japanese names do."
+      ],
+      "ja": [
+        "マレー語には「あなた」にあたる語がいくつもあり、どれを選ぶかは人間関係の問題です。目上の人や初対面の人には代名詞を避け、敬称を使います：«Encik pula?»、«Puan orang Malaysia?»。«Awak» は同年代の同僚どうしのふだんの「あなた」。«Anda» は改まった、相手を特定しない言い方で、看板・書類・広告で見かけます。«Kamu» は子どもや目下の人に、«engkau»・«kau» はごく親しい友達だけに使い、知らない人には失礼に聞こえます。くだけた「私」の «Aku» は «kau» とセットです。",
+        "「私たち」も二つあります。«Kami» は聞き手を含まず、«kita» は聞き手を含みます。«Kami orang Jepun» はマレーシア人に「私たちは日本人です」と伝え、«Jom, kita jumpa nanti» は話している相手も含みます。日本語の「私たち」は両方を表します。",
+        "«Dia» は「彼」と「彼女」の両方です。マネージャーや大臣など敬意を払う人には «beliau» がよく使われます。",
+        "名前の習慣もさまざまです。マレー系の名前の多くは、後半が父親の名前で家族の姓ではありません。そのため敬称は本人の名前につけます：«Encik» Rahman。中華系マレーシア人の名前は、日本人と同じく姓が先です。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata card notes ms-c02-006 (avoid «engkau» with strangers) and ms-c02-007 («dia» has no gender)"
+          },
+          "cards": [
+            "ms-c02-006",
+            "ms-c02-007"
+          ]
+        },
+        {
+          "name": {
+            "en": "Ledger meanings"
+          },
+          "ledger": [
+            "L-0037",
+            "L-0038",
+            "L-0039",
+            "L-0040",
+            "L-0041",
+            "L-0042",
+            "L-0043",
+            "L-0044",
+            "L-0045",
+            "L-0046"
+          ]
+        }
+      ],
+      "source_note": {
+        "en": "Unverified: the name-custom paragraph is general knowledge, not from Sam's notes or a cited source. Sam to confirm."
+      },
+      "prompt": {
+        "en": "which \"you\" would you use with «Encik» Rahman, with a friend, on a form?"
+      },
+      "unit": "2A"
+    },
+    {
+      "id": "2b-culture-1",
+      "title": {
+        "en": "Culture and word-origin note · Building words"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c02-g10",
+        "ms-c02-g11",
+        "ms-c02-g12"
+      ],
+      "explain": {
+        "en": "Read how pe- and -an build words, which words are everyday and which formal, and where -kah questions are used (English and Japanese).",
+        "ja": "pe- と -an による語の作り方、日常語と改まった語、-kah の使われ方を読みます（英語と日本語）。"
+      },
+      "en": [
+        "Malay builds new words from roots, and two of the first patterns are pe- and -an. pe- names the person who does something: ‹kerja› (work) gives «pekerja» (worker), ‹ajar› (teach) gives «pelajar» (student), ‹lawat› (visit) gives «pelawat» (visitor), ‹lancong› (tour) gives «pelancong» (tourist) and ‹tani› (farming) gives «petani» (farmer). With some roots the sound changes: ‹pandu› gives «pemandu» (driver) and ‹urus› gives «pengurus» (manager).",
+        "-an names the thing: ‹makan› gives «makanan» (food), ‹minum› «minuman» (drink), ‹masak› «masakan» (cooking), ‹baca› «bacaan» (reading material) and ‹tulis› «tulisan» (writing). ‹jawab› becomes «jawapan», with b turning into p.",
+        "Learn these as words first; the rule helps you guess new ones on signs. «Pelawat», for example, appears on visitor badges.",
+        "Two words have an everyday and a formal partner. «Cikgu» is the everyday word for teacher and «guru» the more formal one. «Kerja» is natural in speech; in formal writing it becomes ‹bekerja›, which you will meet with the ber- verbs in chapter 10.",
+        "The -kah questions sound formal. You will see «Siapakah», «Apakah» and «Adakah» on forms and hear them in announcements and interviews. In conversation, a rising voice is enough."
+      ],
+      "ja": [
+        "マレー語は語根から新しい語を作ります。最初に学ぶ形が pe- と -an です。pe- は「それをする人」を表します：‹kerja›（仕事）→«pekerja»（従業員）、‹ajar›（教える）→«pelajar»（学生）、‹lawat›（訪ねる）→«pelawat»（訪問者）、‹lancong›（旅行）→«pelancong»（観光客）、‹tani›（農業）→«petani»（農家）。音が変わる語もあります：‹pandu›→«pemandu»（運転手）、‹urus›→«pengurus»（マネージャー）。",
+        "-an は「もの」を表します：‹makan›→«makanan»（食べ物）、‹minum›→«minuman»（飲み物）、‹masak›→«masakan»（料理）、‹baca›→«bacaan»（読み物）、‹tulis›→«tulisan»（書いたもの）。‹jawab› は b が p に変わって «jawapan» になります。",
+        "まずは単語として覚えましょう。ルールを知っていると、看板の新しい語も推測できます。たとえば «Pelawat» は来客用の名札に書かれています。",
+        "日常語と改まった語の組もあります。先生は日常では «Cikgu»、改まると «guru»。«Kerja» は会話では自然ですが、改まった書き言葉では ‹bekerja› になり、第10章の ber- 動詞で学びます。",
+        "-kah の質問は改まって聞こえます。«Siapakah»・«Apakah»・«Adakah» は書類で見たり、アナウンスや面接で聞いたりします。会話では文末を上げるだけで十分です。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata card notes"
+          },
+          "cards": [
+            "ms-c02-030",
+            "ms-c02-047",
+            "ms-c02-048",
+            "ms-c02-049",
+            "ms-c02-050",
+            "ms-c02-051",
+            "ms-c02-052",
+            "ms-c02-053",
+            "ms-c02-054",
+            "ms-c02-055",
+            "ms-c02-056",
+            "ms-c02-057",
+            "ms-c02-058",
+            "ms-c02-059",
+            "ms-c02-060",
+            "ms-c02-061",
+            "ms-c02-062",
+            "ms-c02-063"
+          ]
+        }
+      ],
+      "source_note": {
+        "en": "Sam's own etymology notes were not available to the builder; add them here when supplied."
+      },
+      "prompt": {
+        "en": "guess the meaning of a new -an word from its root, e.g. «latihan» from ‹latih›."
+      },
+      "unit": "2B"
+    }
+  ],
+  "tests": [
+    {
+      "id": "2a-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c02-g02",
+        "ms-c02-g03",
+        "ms-c02-g04",
+        "ms-c02-g05",
+        "ms-c02-g06",
+        "ms-c02-g07",
+        "ms-c02-g13"
+      ],
+      "explain": {
+        "en": "A ten-minute, low-stakes check: listening, words and grammar, reading, and one speaking task. Then tick the \"I can\" list.",
+        "ja": "10分の小テストです（点数より確認のため）。聞く・単語と文法・読む、そして話す課題が一つあります。最後に「できる」チェックをします。"
+      },
+      "reading_text": [
+        {
+          "label": "Name tag",
+          "ms": "Nama: Hiro · Negara: Jepun · Kampung: Fukuoka"
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Listen. What is the person's name?",
+          "read": "Nama saya Kumar.",
+          "answer": "Kumar",
+          "cards": [
+            "ms-c02-013",
+            "ms-c02-001"
+          ],
+          "points": [
+            "ms-c02-g03"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "Listen. Is the person Japanese or Malaysian?",
+          "read": "Saya orang Malaysia.",
+          "answer": "Malaysian",
+          "cards": [
+            "ms-c02-023"
+          ],
+          "points": [
+            "ms-c02-g05"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "Listen. Where is the hometown?",
+          "read": "Kampung saya di Sapporo.",
+          "answer": "Sapporo",
+          "cards": [
+            "ms-c02-028",
+            "ms-c02-018"
+          ],
+          "points": [
+            "ms-c02-g05"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Listen. Who is Ali to the speaker?",
+          "read": "Ini Ali. Dia kawan saya.",
+          "answer": "a friend",
+          "cards": [
+            "ms-c02-067",
+            "ms-c02-007",
+            "ms-c02-043"
+          ],
+          "points": [
+            "ms-c02-g06",
+            "ms-c02-g02"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "Listen and choose the answer: a «Nama saya Yuki.» b «Kampung saya di Kyoto.» c «Khabar baik.»",
+          "read": "Kampung awak di mana?",
+          "answer": "b",
+          "cards": [
+            "ms-c02-017",
+            "ms-c02-028"
+          ],
+          "points": [
+            "ms-c02-g04"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "grammar",
+          "prompt": "Ask a new colleague's name politely (a man): «___ nama encik?»",
+          "answer": "«Siapa»",
+          "cards": [
+            "ms-c02-014"
+          ],
+          "points": [
+            "ms-c02-g04"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "grammar",
+          "prompt": "Put in order: «Jepun / saya / orang»",
+          "answer": "«Saya orang Jepun.»",
+          "cards": [
+            "ms-c02-024"
+          ],
+          "points": [
+            "ms-c02-g03",
+            "ms-c02-g05"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "\"We\" including the listener: ____",
+          "answer": "«kita»",
+          "cards": [
+            "ms-c02-010"
+          ],
+          "points": [
+            "ms-c02-g13"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "\"We\" not including the listener: ____",
+          "answer": "«kami»",
+          "cards": [
+            "ms-c02-009"
+          ],
+          "points": [
+            "ms-c02-g13"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "grammar",
+          "prompt": "His name: «nama dia» = «nama___»",
+          "answer": "«namanya»",
+          "cards": [
+            "ms-c02-012",
+            "ms-c02-013"
+          ],
+          "points": [
+            "ms-c02-g07"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "grammar",
+          "prompt": "That person is far away: «___ Encik Rahman.»",
+          "answer": "«Itu»",
+          "cards": [
+            "ms-c02-068"
+          ],
+          "points": [
+            "ms-c02-g06"
+          ]
+        },
+        {
+          "id": "V7",
+          "sub_type": "words",
+          "prompt": "Which \"you\" do you see on forms and adverts? ( «awak» / «anda» / «kau» )",
+          "answer": "«anda»",
+          "cards": [
+            "ms-c02-005"
+          ],
+          "points": [
+            "ms-c02-g02"
+          ]
+        },
+        {
+          "id": "V8",
+          "sub_type": "grammar",
+          "prompt": "«Kampung puan ___?» — «Di Ipoh.»",
+          "answer": "«di mana»",
+          "cards": [
+            "ms-c02-017"
+          ],
+          "points": [
+            "ms-c02-g04"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "Read the tag above. What is this person's name?",
+          "answer": "Hiro",
+          "cards": [
+            "ms-c02-013"
+          ],
+          "points": [
+            "ms-c02-g03"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "Which country is he from?",
+          "answer": "Japan («Jepun»)",
+          "cards": [
+            "ms-c02-026",
+            "ms-c02-025"
+          ],
+          "points": [
+            "ms-c02-g05"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "Where is his hometown?",
+          "answer": "Fukuoka",
+          "cards": [
+            "ms-c02-028"
+          ],
+          "points": [
+            "ms-c02-g05"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "Write one sentence about him with «Dia»: ____",
+          "answer": "«Dia orang Jepun.» or «Kampung dia di Fukuoka.»",
+          "cards": [
+            "ms-c02-007",
+            "ms-c02-024"
+          ],
+          "points": [
+            "ms-c02-g02",
+            "ms-c02-g03"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Speaking: your teacher is a new colleague. Ask their name, country and hometown, answer the same questions, and introduce a classmate.",
+          "answer": "Check: «Siapa nama …?»; «… orang …?»; «Kampung … di mana?»; «Ini … Namanya …»",
+          "cards": [
+            "ms-c02-014",
+            "ms-c02-023",
+            "ms-c02-017",
+            "ms-c02-067"
+          ],
+          "points": [
+            "ms-c02-g04",
+            "ms-c02-g05",
+            "ms-c02-g06"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say my name and nationality and ask other people theirs.",
+          "ja": "自分の名前と国籍を言い、相手にもたずねられる。"
+        },
+        {
+          "en": "I can ask who someone is and where they are from, and introduce a friend.",
+          "ja": "だれか・どこの出身かをたずね、友達を紹介できる。"
+        },
+        {
+          "en": "I can follow a short round of introductions and read name tags.",
+          "ja": "短い自己紹介の流れを聞いて分かり、名札が読める。"
+        },
+        {
+          "en": "I can join a chat in the office pantry and choose the right word for \"you\".",
+          "ja": "オフィスの給湯室での雑談に加わり、「あなた」にあたる正しい語を選べる。"
+        },
+        {
+          "en": "One thing I will practise in Kata-Kata this week: ____________________"
+        }
+      ],
+      "key": [
+        {
+          "en": "Low-stakes: note missed items for the unit 2B recall."
+        }
+      ],
+      "unit": "2A"
+    },
+    {
+      "id": "2b-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c02-g08",
+        "ms-c02-g09",
+        "ms-c02-g10",
+        "ms-c02-g11",
+        "ms-c02-g12",
+        "ms-c02-g14"
+      ],
+      "explain": {
+        "en": "A ten-minute, low-stakes check: listening, words and grammar, reading, and one speaking task. Then tick the \"I can\" list.",
+        "ja": "10分の小テストです（点数より確認のため）。聞く・単語と文法・読む、そして話す課題が一つあります。最後に「できる」チェックをします。"
+      },
+      "reading_text": [
+        {
+          "label": "Message",
+          "ms": "Selamat petang. Nama saya Ali. Saya pemandu. Saya tinggal di Ipoh dengan isteri dan anak saya. Isteri saya guru. Bolehkah saya tanya? — Ali"
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Listen. What is the person's job?",
+          "read": "Saya jurutera.",
+          "answer": "engineer",
+          "cards": [
+            "ms-c02-048"
+          ],
+          "points": [
+            "ms-c02-g08"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "Listen. Where does the person live?",
+          "read": "Saya tinggal di Bangsar.",
+          "answer": "Bangsar",
+          "cards": [
+            "ms-c02-036",
+            "ms-c02-018"
+          ],
+          "points": [
+            "ms-c02-g08"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "Listen. Who does the person live with?",
+          "read": "Saya tinggal dengan suami saya.",
+          "answer": "her husband",
+          "cards": [
+            "ms-c02-042",
+            "ms-c02-045"
+          ],
+          "points": [
+            "ms-c02-g14"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Listen. What does the person like?",
+          "read": "Saya suka makanan Jepun.",
+          "answer": "Japanese food",
+          "cards": [
+            "ms-c02-038",
+            "ms-c02-056"
+          ],
+          "points": [
+            "ms-c02-g09",
+            "ms-c02-g11"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "Listen and choose the answer: a «Boleh.» b «Di Kuala Lumpur.» c «Nama saya Siti.»",
+          "read": "Bolehkah saya tanya?",
+          "answer": "a",
+          "cards": [
+            "ms-c02-065",
+            "ms-c02-041"
+          ],
+          "points": [
+            "ms-c02-g12"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "grammar",
+          "prompt": "Formal: «___ encik orang Jepun?» — «Ya.»",
+          "answer": "«Adakah»",
+          "cards": [
+            "ms-c02-070"
+          ],
+          "points": [
+            "ms-c02-g12"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "grammar",
+          "prompt": "Formal: «___ pejabat puan?» — «Di Kuala Lumpur.»",
+          "answer": "«Di manakah»",
+          "cards": [
+            "ms-c02-017"
+          ],
+          "points": [
+            "ms-c02-g12"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "A person who studies: ‹ajar› → ____",
+          "answer": "«pelajar»",
+          "cards": [
+            "ms-c02-050"
+          ],
+          "points": [
+            "ms-c02-g10"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Something you drink: ‹minum› → ____",
+          "answer": "«minuman»",
+          "cards": [
+            "ms-c02-057"
+          ],
+          "points": [
+            "ms-c02-g11"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "grammar",
+          "prompt": "Put in order: «di / kerja / saya / syarikat Jepun»",
+          "answer": "«Saya kerja di syarikat Jepun.»",
+          "cards": [
+            "ms-c02-030",
+            "ms-c02-031"
+          ],
+          "points": [
+            "ms-c02-g08"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "grammar",
+          "prompt": "\"My child\": ____",
+          "answer": "«anak saya»",
+          "cards": [
+            "ms-c02-046"
+          ],
+          "points": [
+            "ms-c02-g14"
+          ]
+        },
+        {
+          "id": "V7",
+          "sub_type": "grammar",
+          "prompt": "Make it negative: «Saya suka minuman ini.»",
+          "answer": "«Saya tidak suka minuman ini.»",
+          "cards": [
+            "ms-c02-038",
+            "ms-c01-033"
+          ],
+          "points": [
+            "ms-c02-g09"
+          ]
+        },
+        {
+          "id": "V8",
+          "sub_type": "words",
+          "prompt": "Everyday word for teacher: ____",
+          "answer": "«cikgu»",
+          "cards": [
+            "ms-c02-047"
+          ],
+          "points": [
+            "ms-c02-g10"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "Read the message above. What is Ali's job?",
+          "answer": "a driver («pemandu»)",
+          "cards": [
+            "ms-c02-054"
+          ],
+          "points": [
+            "ms-c02-g10"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "Where does he live, and with whom?",
+          "answer": "in Ipoh, with his wife and child",
+          "cards": [
+            "ms-c02-036",
+            "ms-c02-042",
+            "ms-c02-045",
+            "ms-c02-046"
+          ],
+          "points": [
+            "ms-c02-g08",
+            "ms-c02-g14"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "What is his wife's job?",
+          "answer": "a teacher («guru»)",
+          "cards": [
+            "ms-c02-047"
+          ],
+          "points": [
+            "ms-c02-g08"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "What does he ask at the end?",
+          "answer": "whether he can ask a question («Bolehkah saya tanya?»)",
+          "cards": [
+            "ms-c02-065"
+          ],
+          "points": [
+            "ms-c02-g12"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Speaking: your teacher interviews you for a Malay class. Answer about your work, home, family and likes, then ask two formal questions back.",
+          "answer": "Check: «Saya kerja di …»; «Saya tinggal di … dengan …»; «Saya suka …»; two of «Siapakah», «Apakah», «di manakah», «Adakah», «Bolehkah».",
+          "cards": [
+            "ms-c02-030",
+            "ms-c02-036",
+            "ms-c02-038",
+            "ms-c02-070"
+          ],
+          "points": [
+            "ms-c02-g08",
+            "ms-c02-g14",
+            "ms-c02-g09",
+            "ms-c02-g12"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say where I work or study, where I live and who I live with.",
+          "ja": "仕事・勉強している所、住んでいる所、だれと住んでいるかが言える。"
+        },
+        {
+          "en": "I can ask about someone's work, home, family and likes, formally and informally.",
+          "ja": "相手の仕事・家・家族・好きなことを、丁寧にもくだけた形でもたずねられる。"
+        },
+        {
+          "en": "I can follow a self-introduction about work and family and read a self-introduction message.",
+          "ja": "仕事と家族についての自己紹介を聞いて分かり、自己紹介のメッセージが読める。"
+        },
+        {
+          "en": "I can talk about work in an office scene and ask polite questions with «bolehkah» and «adakah».",
+          "ja": "オフィスの場面で仕事の話をし、«bolehkah»・«adakah» で丁寧にたずねられる。"
+        },
+        {
+          "en": "I can fill in a self-introduction form and write a short self-introduction."
+        },
+        {
+          "en": "One thing I will practise in Kata-Kata this week: ____________________"
+        }
+      ],
+      "key": [
+        {
+          "en": "Low-stakes: note missed items for the chapter 3 recall."
+        }
+      ],
+      "unit": "2B"
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "points": [
+      "ms-c02-g02",
+      "ms-c02-g03",
+      "ms-c02-g04",
+      "ms-c02-g05",
+      "ms-c02-g06",
+      "ms-c02-g08",
+      "ms-c02-g09",
+      "ms-c02-g10",
+      "ms-c02-g12"
+    ],
+    "explain": {
+      "en": "Fast course: chapter 2 (units 2A and 2B) in one 45-minute session, then self-study in Kata-Kata.",
+      "ja": "速習コース用：第2章（ユニット2Aと2B）を45分1回で学び、残りは Kata-Kata で自習します。"
+    },
+    "goals": [
+      {
+        "en": "I can say my name, nationality and hometown and ask other people theirs.",
+        "ja": "名前・国籍・出身地を言い、たずねられる。"
+      },
+      {
+        "en": "I can say where I work or study, where I live and who with.",
+        "ja": "仕事・勉強の場所、住んでいる所、だれと住んでいるかが言える。"
+      },
+      {
+        "en": "I can say what I like and ask formal questions with -kah, «adakah» and «bolehkah».",
+        "ja": "好きなことを言い、-kah・«adakah»・«bolehkah» で丁寧にたずねられる。"
+      },
+      {
+        "en": "I can choose the right word for \"you\".",
+        "ja": "「あなた」にあたる正しい語を選べる。"
+      }
+    ],
+    "core": [
+      "ms-c02-013",
+      "ms-c02-014",
+      "ms-c02-017",
+      "ms-c02-023",
+      "ms-c02-024",
+      "ms-c02-027",
+      "ms-c02-028",
+      "ms-c02-003",
+      "ms-c02-007",
+      "ms-c02-009",
+      "ms-c02-010",
+      "ms-c02-067",
+      "ms-c02-068",
+      "ms-c02-030",
+      "ms-c02-036",
+      "ms-c02-038",
+      "ms-c02-044",
+      "ms-c02-049",
+      "ms-c02-070",
+      "ms-c02-065"
+    ],
+    "patterns": [
+      {
+        "frame": "ms-c02-f01",
+        "examples": [
+          "Nama saya Tanaka.",
+          "Ini kawan saya. Namanya Ali."
+        ]
+      },
+      {
+        "frame": "ms-c02-f02",
+        "examples": [
+          "Siapa nama encik?",
+          "Itu siapa?"
+        ]
+      },
+      {
+        "frame": "ms-c02-f03",
+        "examples": [
+          "Saya orang Jepun. Asal saya dari Osaka.",
+          "Saya boleh cakap bahasa Melayu sedikit."
+        ]
+      },
+      {
+        "frame": "ms-c02-f04",
+        "examples": [
+          "Saya kerja di syarikat Jepun. Saya jurutera.",
+          "Saya belajar di Universiti Malaya."
+        ]
+      },
+      {
+        "frame": "ms-c02-f06",
+        "examples": [
+          "Saya tinggal di Mont Kiara.",
+          "Saya tinggal dengan keluarga saya."
+        ]
+      },
+      {
+        "frame": "ms-c02-f07",
+        "examples": [
+          "Saya suka masakan Malaysia.",
+          "Apa hobi encik? — Hobi saya karaoke."
+        ]
+      },
+      {
+        "frame": "ms-c02-f08",
+        "examples": [
+          "Di manakah pejabat encik?",
+          "Bolehkah saya tanya?"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "Recall chapter 1 greetings"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "Core words"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "Patterns 1 to 7"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "Model conversation"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "Task with the change of plan, then the self-check"
+        }
+      }
+    ],
+    "remember": {
+      "en": "Remember: two nouns make a sentence (no \"is\"); the owner comes after the thing («nama saya»); use a title, not «awak», with seniors.",
+      "ja": "名詞を並べるだけで文になります。持ち主はもののあと（«nama saya»）。目上の人には «awak» ではなく敬称を使います。"
+    },
+    "model": [
+      {
+        "speaker": "Farah",
+        "ms": "Selamat pagi. Siapa nama encik?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Nama saya Tanaka. Cik pula?"
+      },
+      {
+        "speaker": "Farah",
+        "ms": "Nama saya Farah. Encik orang Jepun?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Ya, saya orang Jepun. Kampung saya di Osaka."
+      },
+      {
+        "speaker": "Farah",
+        "ms": "Encik kerja di mana?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya kerja di syarikat Sakura. Saya jurutera."
+      },
+      {
+        "speaker": "Farah",
+        "ms": "Encik tinggal di mana?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Di Mont Kiara, dengan keluarga saya. Cik pula?"
+      },
+      {
+        "speaker": "Farah",
+        "ms": "Saya tinggal di Bangsar. Kampung saya di Ipoh. Itu Kumar, kawan saya."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Selamat berkenalan, Encik Kumar. Encik suka masakan Malaysia?"
+      },
+      {
+        "speaker": "Kumar",
+        "ms": "Suka! Encik pula?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya pun suka. Jom, kita jumpa lagi nanti!"
+      }
+    ],
+    "task": [
+      {
+        "en": "A and B meet at a welcome event. Ask and answer: name, country, hometown, work, home, likes. Find two things in common.",
+        "ja": "歓迎会でAとBが会います。名前・国・出身地・仕事・家・好きなことをたずね合い、共通点を二つ見つけます。変更：Bは語学学校の責任者になり、丁寧な質問で同じことをたずねます。"
+      },
+      {
+        "en": "Change of plan: B is now the manager of a language school. B asks the same questions formally, with -kah, «Adakah» and «Bolehkah»."
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Ask a manager his name politely: ____",
+        "answer": "«Siapa nama encik?»"
+      },
+      {
+        "prompt": "Say you are Japanese and your hometown is Kyoto: ____",
+        "answer": "«Saya orang Jepun. Kampung saya di Kyoto.»"
+      },
+      {
+        "prompt": "Formal: «___ encik tinggal di Bangsar?» — «Ya.»",
+        "answer": "«Adakah»"
+      },
+      {
+        "prompt": "\"We\", including the listener: ____",
+        "answer": "«kita»"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before the session: Kata-Kata Sedia Kelas c02 (frames ms-c02-f01 and f02)."
+      },
+      {
+        "en": "After the session: the whole Kata-Kata chapter 2 deck with daily spaced review; frames ms-c02-f01 to f08 in the frame drill and Susun Ayat; the Dunia scenes \"Chatting in the pantry\" and «Pagi di pejabat»."
+      },
+      {
+        "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
+        "ja": "授業前：Sedia Kelas c02。授業後：第2章のカード全部を毎日復習し、Dunia の二つの場面を練習。自習の目安は約9〜10時間。"
+      },
+      {
+        "en": "Optional take-home sheets from units 2A and 2B: vocabulary focus, drills 1 to 6, the writing block (self-introduction form)."
+      }
+    ],
+    "key": [
+      {
+        "en": "Same content and ledger limits as units 2A and 2B. All Japanese is a draft awaiting native review."
+      }
+    ]
+  }
+}

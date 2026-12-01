@@ -29,6 +29,32 @@ describe('Guru material (content/guru)', () => {
     });
   });
 
+  it('chapters 2 to 5 hold every Cikgu Sensai unit, tagged by unit', () => {
+    const want: Record<number, object> = {
+      2: { plan_blocks: 11, plan_steps: 49, grammar_points: 13, grammar_notes: 9, grammar_qa: 47, examples: 113, drills: 14, drill_items: 116, conversations: 2, conversation_gaps: 23, listening_lines: 25, reading_questions: 13, writing_tasks: 5, review_blocks: 0, task_cards: 4, test_items: 36, fast_core_words: 20 },
+      3: { plan_blocks: 15, plan_steps: 66, grammar_points: 7, grammar_notes: 12, grammar_qa: 48, examples: 120, drills: 21, drill_items: 152, conversations: 3, conversation_gaps: 15, listening_lines: 53, reading_questions: 18, writing_tasks: 5, review_blocks: 1, task_cards: 6, test_items: 54, fast_core_words: 20 },
+      4: { plan_blocks: 10, plan_steps: 44, grammar_points: 7, grammar_notes: 9, grammar_qa: 41, examples: 149, drills: 15, drill_items: 116, conversations: 2, conversation_gaps: 10, listening_lines: 37, reading_questions: 13, writing_tasks: 2, review_blocks: 1, task_cards: 4, test_items: 36, fast_core_words: 20 },
+      5: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 27, examples: 136, drills: 8, drill_items: 63, conversations: 1, conversation_gaps: 5, listening_lines: 14, reading_questions: 7, writing_tasks: 2, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+    };
+    for (const [n, counts] of Object.entries(want)) {
+      const g: any = files.find((f: any) => f.chapter === Number(n));
+      expect(guruCounts(g), `chapter ${n}`).toMatchObject(counts);
+      const units = (g.plan.units ?? []).map((u: any) => u.id);
+      for (const u of units) expect(g.plan.blocks.filter((b: any) => b.unit === u && 'ABCDE'.includes(b.id)).length, `${n} ${u}`).toBe(5);
+    }
+    expect((files.find((f: any) => f.chapter === 2) as any).plan.units.map((u: any) => u.id)).toEqual(['2A', '2B']);
+    expect((files.find((f: any) => f.chapter === 3) as any).plan.units.map((u: any) => u.id)).toEqual(['3A', '3B', '3C']);
+  });
+
+  it('a pattern that teaches a grammar point only (2B box 5) has no frame; the plan time wins for the culture note and the test', () => {
+    const c2: any = files.find((f: any) => f.chapter === 2);
+    expect(c2.grammar.notes.filter((n: any) => !n.frame).map((n: any) => n.id)).toEqual(['2b-pattern-5']);
+    for (const f of files.filter((x: any) => x.chapter >= 2) as any[]) {
+      for (const c of f.culture) expect(c.minutes).toBe(5);
+      for (const t of f.tests) expect(t.minutes).toBe(10);
+    }
+  });
+
   it('blocks a Malay word placed after the chapter, an Indonesian form, an untaught spoken form and a ledger gap', () => {
     const g = c01();
     g.examples.groups[0].items[0].ms = 'Saya bekerja di pejabat.';

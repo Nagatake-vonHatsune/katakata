@@ -207,7 +207,6 @@
             "additionalProperties": false,
             "required": [
               "id",
-              "frame",
               "qa",
               "note"
             ],
@@ -216,7 +215,8 @@
                 "$ref": "#/$defs/cid"
               },
               "frame": {
-                "$ref": "#/$defs/frameId"
+                "$ref": "#/$defs/frameId",
+                "description": "The Kata-Kata frame this pattern teaches; absent for a pattern that teaches a grammar point only (Cikgu Sensai 2B box 5, pe- and -an)."
               },
               "points": {
                 "$ref": "#/$defs/points"
@@ -1020,7 +1020,7 @@
     },
     "cid": {
       "type": "string",
-      "pattern": "^[a-z][a-z0-9-]*$"
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
     },
     "blockId": {
       "enum": [
@@ -1268,7 +1268,8 @@
             "question-word set",
             "free",
             "markers",
-            "composition"
+            "composition",
+            "timeline"
           ]
         },
         "title": {

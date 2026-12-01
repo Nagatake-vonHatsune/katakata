@@ -46,6 +46,8 @@ function blockLabel(b: string | undefined): string {
   if (!b) return '';
   if (b === 'Fast') return t('guru.sec.fast');
   if (b === 'P') return t('guru.block_skills');
+  if (b === 'W') return t('guru.block_writing');
+  if (b === 'R') return t('guru.block_review');
   return t('guru.block', { b });
 }
 
@@ -132,15 +134,19 @@ function grammarSection(g: GuruChapter): HTMLElement[] {
   const out = [
     item(g.grammar.id, g.grammar.title, g.grammar, [h('ul', { class: 'guru-points' }, g.grammar.points.map((p) => h('li', null, h('code', null, p.id.slice(-3)), ' ', txt(p.label, 'span'))))], keyLines(g.grammar.key)),
   ];
-  g.grammar.notes.forEach((n, i) => {
-    const f = content.frames.get(n.frame);
+  const seenInUnit = new Map<string, number>();
+  g.grammar.notes.forEach((n) => {
+    const f = n.frame ? content.frames.get(n.frame) : undefined;
+    const no = (seenInUnit.get(n.unit ?? '') ?? 0) + 1;
+    seenInUnit.set(n.unit ?? '', no);
+    const pts = n.points?.map((p) => pick(label.get(p), readLang())).join(' · ');
     out.push(
-      item(n.id, { en: `${t('guru.pattern', { n: i + 1 })} · ${n.frame}` }, {}, [
+      item(n.id, { en: `${t('guru.pattern', { n: no })} · ${n.frame ?? n.points?.map((p) => p.slice(-3)).join(', ') ?? ''}` }, { unit: n.unit }, [
         f ? h('p', { class: 'guru-frame' }, ms(f.frame, 'gm guru-frame-ms'), h('br'), ms(f.example), h('span', { class: 'muted' }, ' · ', readLang() === 'ja' ? f.meaning_ja ?? f.meaning_en : f.meaning_en)) : null,
         h('table', { class: 'guru-qa' }, h('tbody', null, n.qa.map((x) => h('tr', null, h('th', null, 'A'), h('td', null, ms(x.a)), h('th', null, 'B'), h('td', null, ms(x.b)))))),
         txt(n.note, 'p'),
         n.contrast ? h('p', { class: 'guru-contrast' }, '🇯🇵 ', txt(n.contrast, 'span')) : null,
-        n.points?.length ? h('p', { class: 'muted small' }, n.points.map((p) => pick(label.get(p), readLang())).join(' · ')) : null,
+        pts ? h('p', { class: 'muted small' }, pts) : null,
       ]),
     );
   });

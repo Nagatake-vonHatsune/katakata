@@ -83,8 +83,8 @@ affix_tag, note, links[], scene, chapter, image`.
   `content/schema/guru.schema.json` and checked by `tools/guru-check.mjs` inside `npm run content:check`: links to cards, frames
   and grammar points at or before the chapter, 45-minute blocks, the gapped conversation against its model, and every Malay
   string at its chapter with every stage-rule check blocking (Malay is an `ms` field or a «…» span; ‹…› mentions need a source in
-  `content/guru/mentions.json`). Ported from Cikgu Sensai (frozen 30 Nov 2026); chapter 1 is done
-  ([port notes](docs/guru-c01-port.md)), chapters 2 to 18 follow [docs/guru-template.md](docs/guru-template.md). Bundled as a lazy
+  `content/guru/mentions.json`). Ported from Cikgu Sensai (frozen 30 Nov 2026); chapters 1 to 5 are done
+  ([chapter 1](docs/guru-c01-port.md), [chapters 2 to 5](docs/guru-c02-c05-port.md)), chapters 6 to 18 follow [docs/guru-template.md](docs/guru-template.md). Bundled as a lazy
   chunk (`virtual:katakata-guru`). The shared stage rules now live here (see [AGENTS.md](AGENTS.md)).
 - Recorded audio (plan B for phones without a Malay voice): `public/audio/ms/<card-id>.mp3`
 

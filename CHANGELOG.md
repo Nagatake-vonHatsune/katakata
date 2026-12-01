@@ -9,6 +9,7 @@
   - Fixtures 174 to 195 (21 new); unit tests 261 to 272.
   - `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied from Cikgu Sensai `d612d1d`.
 
+- **Guru chapters 2 to 5 (1 Dec 2026).** `content/guru/ms/c02.json` to `c05.json` (units 2A/2B, 3A/3B/3C, 4A/4B, 5), notes: [docs/guru-c02-c05-port.md](docs/guru-c02-c05-port.md). Schema: IDs may start with a digit, a pattern note's `frame` is optional, drill type `timeline`; plan labels for writing and review blocks; `formal`, `digit`, `idea` on the Guru homograph list.
 - **Guru: Cikgu Sensai's class material moves into Kata-Kata (30 Nov 2026).** Notes: [docs/guru-c01-port.md](docs/guru-c01-port.md); template: [docs/guru-template.md](docs/guru-template.md).
   - `AGENTS.md`: read HANDOFF first; structural changes on a branch with a PR; content-only changes may go to main; new chapter material by PR for Claude's review; `content/rules/` only with Sam's approval and a fixture.
   - Format `katakata.guru/1` (`content/schema/guru.schema.json`): can-do goals, 45-minute A to E blocks (and units), grammar notes and Q&A on frame IDs, example sentences on card IDs, drills with keys, model conversation (gapped and changed facts), teacher-read listening scripts, reading, writing, review and skills blocks, task cards, culture notes with named sources, unit tests with keys, the fast-course pack. `tools/guru-check.mjs` in `content:check` (all stage-rule checks blocking).
