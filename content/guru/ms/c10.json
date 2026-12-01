@@ -1,0 +1,5521 @@
+{
+ "schema": "katakata.guru/1",
+ "lang": "ms",
+ "id": "g10",
+ "chapter": 10,
+ "status": "live",
+ "ja_review": "pending",
+ "source": {
+  "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+  "commit": "53c89c9",
+  "files": [
+   "suite/ms_c10a.py",
+   "suite/ms_c10b.py",
+   "suite/fast.py (chapter 10)"
+  ],
+  "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c10-c13-port.md)."
+ },
+ "title": {
+  "en": "ber- verbs",
+  "ja": "ber- の動詞"
+ },
+ "genre": {
+  "en": "Daily routines"
+ },
+ "goal": {
+  "en": "Describe a working day and the weekend with ber- verbs: when you set off, when things start, what you do and with whom."
+ },
+ "scene": {
+  "en": "10A: A Monday morning at a fictional Japanese company in Kuala Lumpur: «Encik» Tanaka and his colleague «Puan» Aini talk about their usual working day and the weekend before a meeting. All names, times and routines are fictional. 10B: A Friday evening at a fictional condominium in Kuala Lumpur: «Encik» Tanaka has just moved in and meets his neighbour «Puan» Siti at the lift; on Sunday she invites the neighbours to her home. All names, floors, jobs and family details are fictional.",
+  "ja": "10A：月曜の朝、クアラルンプールの架空の日本企業。田中さんと同僚のアイニさんが、会議の前にいつもの仕事の日と週末について話します。名前・時刻・日課はすべて架空です。 10B：金曜の夕方、クアラルンプールの架空のコンドミニアム。引っ越してきたばかりの田中さんが、エレベーターで隣人のシティさんに会います。日曜日には、シティさんが近所の人を家に招きます。名前・階・仕事・家族のことはすべて架空です。"
+ },
+ "plan": {
+  "units": [
+   {
+    "id": "10A",
+    "title": {
+     "en": "Unit 10A · Daily routines"
+    },
+    "goal": {
+     "en": "Describe a working day and the weekend with ber- verbs: when you set off, when things start, what you do and with whom."
+    }
+   },
+   {
+    "id": "10B",
+    "title": {
+     "en": "Unit 10B · Daily routines"
+    },
+    "goal": {
+     "en": "Give and ask for background details with ber- verbs, meet a new neighbour, and accept an invitation to a gathering."
+    }
+   }
+  ],
+  "before_after": [
+   {
+    "en": "10A: Before Block A: Kata-Kata Sedia Kelas c10 (frames ms-c10-f01 and ms-c10-f02)."
+   },
+   {
+    "en": "10A: After Block D: the Kata-Kata chapter 10 deck with spaced review, frames ms-c10-f01, ms-c10-f02, ms-c10-f03, ms-c10-f04 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "10A: Hanashishou (Stage 2): the plan links chapter 10 to the daily-life scene grab_ride_chat and the home-condo scene new_neighbour, both for unit 10B. Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+   },
+   {
+    "en": "10A: Next: unit 10B (background and neighbours), then the writing block after 10B."
+   },
+   {
+    "en": "10B: Before Block A: Kata-Kata Sedia Kelas c10 (frames ms-c10-f01 and ms-c10-f02)."
+   },
+   {
+    "en": "10B: After Block D: the Kata-Kata chapter 10 deck with spaced review, frames ms-c10-f05, ms-c10-f06, ms-c10-f04, ms-c10-f03 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "10B: Hanashishou (Stage 2): the plan links unit 10B to the daily-life scene grab_ride_chat («Awak dari mana?» small talk) and the home-condo scene new_neighbour. Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet; the classroom role-play stands in for them."
+   },
+   {
+    "en": "10B: Next: the writing block after unit 10B (45 minutes, below), then chapter 11."
+   }
+  ],
+  "blocks": [
+   {
+    "id": "A",
+    "unit": "10A",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can say when I do things on a working day with a taught ber- verb and «pukul».",
+     "ja": "習った ber- の動詞と «pukul» で、仕事の日にいつ何をするかを言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: chapters 4 and 9 (a morning routine with root verbs; the door signs) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first, question and answer before the rule; then the vocabulary in three groups with each root (a working day 11, talking and meeting 4, exercise and free time 9). Write ‹ber-›, ‹be-› and ‹bel-› on the board."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "10a-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "10A",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can ask and answer about routines: «Pukul berapa …?», «… bermula», «… bertolak», «suka» + a ber- verb.",
+     "ja": "«Pukul berapa …?»・«… bermula»・«… bertolak»・«suka» ＋ ber- の動詞で、日課についてたずね、答えられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say the time you do three things with «Setiap pagi saya … pukul …»."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (everyday to standard first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "10a-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "10a-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "10a-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "10A",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a colleague's day and a team message, and plan a time that fits two routines.",
+     "ja": "同僚の一日とチームへのメッセージが分かり、二人の日課に合う時間を決められる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says when they set off today and one weekend activity."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "10a-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "10a-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "10a-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "10A",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check the ber- verbs, their roots and their spelling, and correct a routine description.",
+     "ja": "ber- の動詞・語根・つづりを確認し、日課の説明を直せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 10), then the markers drill with new cues and a spelling check of «berehat», «berenang», «bekerja», «belajar»."
+      },
+      "ref": "10a-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "10a-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "10a-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: unit 10B: background and neighbours (Kata-Kata c10 cards ms-c10-021 to ms-c10-041 and frames f05, f06)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "10A",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can explain a changed workday in a short role-play.",
+     "ja": "短いロールプレイで、いつもと違う仕事の日について説明できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three things from your Monday and one thing from your weekend."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c10-s01 to ms-c10-s09 (Tanaka and «Puan» Aini, the working day) twice; learners tick the ber- verbs they hear."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own routine, without the script."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a changed workday: today A works from home («Hari ini saya bekerja dari rumah»), the meeting starts at two and the bus does not stop at the office; A explains the new day, B asks «Pukul berapa …?»"
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "10a-culture-1"
+     }
+    ]
+   },
+   {
+    "id": "A",
+    "unit": "10B",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can give two background details with ber- verbs («berasal dari», «bekerja di», «sudah / belum berkahwin»).",
+     "ja": "ber- の動詞（«berasal dari»・«bekerja di»・«sudah / belum berkahwin»）で、自分の背景を二つ言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: chapter 2 and unit 10A (a three-line introduction and the morning routine) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2, question and answer first, rule second; then the vocabulary in three groups with each root (who I am 8, neighbours and friends 6, life and interests 6) and «pindah» as the spoken form to recognise."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "10b-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "10B",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can exchange background questions with a new neighbour and say who I live with.",
+     "ja": "新しい隣人と背景についてたずね合い、誰と住んでいるかを言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: introduce the person next to you in two sentences: «Dia berasal dari …» «Dia bekerja di …»"
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (everyday and spoken to standard first), question and answer, question-word choice, short dialogues, then the markers drill with life events."
+      },
+      "ref": "10b-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "10b-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "10b-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "10B",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can identify neighbours from a short introduction and a residents' message, and introduce myself in a role-play.",
+     "ja": "短い紹介と住民へのメッセージから隣人が誰か分かり、ロールプレイで自己紹介できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one thing they have just done or not yet done with «baru» or «belum» + a ber- verb."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "10b-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "10b-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "10b-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "10B",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check my own introduction: ber- forms, «dari» / «di» / «dengan», and the standard and everyday forms.",
+     "ja": "自分の自己紹介を確認できる：ber- の形、«dari»・«di»・«dengan»、標準の形と日常の形。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 10), then the markers drill and a check of «dari», «di» and «dengan»."
+      },
+      "ref": "10b-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "10b-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "10b-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: the writing block (background and week), then chapter 11 (meN- verbs: Kata-Kata c11)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "10B",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can introduce myself to a different neighbour and accept an invitation to a gathering.",
+     "ja": "別の隣人に自己紹介し、集まりへの招待を受けられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say where you are from, where you work and who you live with."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c10-s10 to ms-c10-s19 (Tanaka meets «Puan» Siti) twice; learners note three facts about Siti."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the meeting at the lift without the script, with their own details or a persona card."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a different neighbour: B is a student who has just moved in with a cousin and is interested in learning Japanese; A introduces A and invites B to the Sunday gathering."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "10b-culture-1"
+     }
+    ]
+   }
+  ],
+  "listen_for": [
+   {
+    "en": "10A: Load: 24 core words in three groups (a working day 11; talking and meeting 4; exercise and free time 9), no recognition word (no Dunia scene primes chapter 10), and revision of the roots, the time words and the office words. Suggested order: Block A the working-day group with patterns 1 and 2; Block B talking and meeting with pattern 4; exercise and free time with pattern 3 in Block B or C. If the pilot shows 24 is too many, the natural cut is A/B: «bekerja», «bersarapan», «bertolak», «bermula», «berehat», «berhenti», «bercakap», «berjumpa», «bermain», «bersenam» first; the rest second."
+   },
+   {
+    "en": "10A: ber- rule (charter section 5, Sam 13 Nov 2026): no nasal sound changes; ‹be-› before r («berehat», «berenang») and in «bekerja»; ‹bel-› only in «belajar» (revision, chapter 2). Every ber- word here is its own ledger row; do not let learners build new ones (‹bersukan› is a practice-pool word, not taught here; *bermesyuarat is not taught). No meN- verb (chapter 11)."
+   },
+   {
+    "en": "10A: Common traps from the Kata-Kata cards: «berhenti kerja» means to quit a job (card ms-c10-015); for finishing work for the day say «habis kerja». «bertolak» means to set off, not to push (card ms-c10-020): «tolak» alone is the door sign PUSH from chapter 9. «bersarapan» is standard; «sarapan» alone is everyday (card ms-c10-013)."
+   },
+   {
+    "en": "10A: Where Japanese learners usually slip: (1) treating ‹ber-› like ます and adding it to any verb (*bermakan does not exist); (2) *«berjumpa di» + a person, from 〜に会う: the person takes «dengan»; (3) *«bercakap dengan bahasa Melayu», from 〜語で話す: the language follows the verb directly; (4) spelling *berrehat, *berkerja; (5) 休む covers both «berehat» (rest) and taking a day off («bercuti», unit 10B): ask which they mean; (6) やめる covers stop and quit."
+   },
+   {
+    "en": "10A: Standard first: teach the ‹ber-› form, accept the everyday root in speech («kerja», «sarapan», «cakap», «jumpa», «main»), and never mark it wrong in a speaking task. No spoken contraction is needed in this unit."
+   },
+   {
+    "en": "10A: The scene follows Kata-Kata c10 (scenario lines ms-c10-s01 to s09, frames f01 to f04). All names, times and routines are fictional; learners may use their real week or an invented one."
+   },
+   {
+    "en": "10A: Cumulative question words: chapters 1 to 10. Chapter 10 adds no new question word."
+   },
+   {
+    "en": "10B: Load: 20 core words in three groups (who I am 8; neighbours and friends 6; life and interests 6), one word to recognise («pindah», the spoken partner of «berpindah»), and revision of the roots and the chapter 2 introduction. Suggested order: Block A who I am with patterns 1 and 2; Block B neighbours and friends with pattern 3; life and interests with pattern 4 in Block B or C. If the pilot shows 20 is too many, the natural cut is A/B: «berasal», «berkahwin», «berpindah», «bersekolah», «berdua», «jiran», «berjiran», «berkenalan», «berkumpul», «bercuti» first; the rest second."
+   },
+   {
+    "en": "10B: ber- rule as in unit 10A: no nasal sound changes; every ber- word here is its own ledger row. «pengalaman» is a whole word (the pe- … -an family is Stage 3); do not build other words from it. No meN- verb (chapter 11)."
+   },
+   {
+    "en": "10B: Common traps from the Kata-Kata cards: «berbelanja» (shop, spend) is not ‹belanja› (treat someone, chapter 17; card ms-c10-032); «bernama» and «berumur» are formal (cards ms-c10-021 and -025): for yourself, «Nama saya …» is natural; «pindah» is spoken (card ms-c10-041, recognise only). Unit 10A traps still apply: «berhenti kerja» = quit a job, «bertolak» = set off, not push."
+   },
+   {
+    "en": "10B: Where Japanese learners usually slip: (1) *«berasal di Osaka» from 出身 + で: the origin takes «dari»; (2) «Tidak berkahwin» for まだ結婚していない: the natural answer is «Belum.»; (3) *«dua orang» for 二人で: say «berdua»; (4) *«berkenalan di» + person: the person takes «dengan»; (5) 休む for taking a day off: «bercuti», not «berehat»; (6) leaving out both people with «berkawan» or «berjiran»: say «Kami berkawan» or «Saya berkawan dengan …»."
+   },
+   {
+    "en": "10B: Personal questions: a learner never has to give real marital or family details. Persona cards are on the task page; «Belum.» and «Sudah.» are complete answers. «berminat» is taught with «untuk» + a verb only (the noun pattern is a question for the native reader)."
+   },
+   {
+    "en": "10B: The scene follows Kata-Kata c10 (scenario lines ms-c10-s10 to s19, frames f05 and f06, with f03 and f04 returning). All names, floors, jobs and families are fictional."
+   },
+   {
+    "en": "10B: Cumulative question words: chapters 1 to 10. Chapter 10 adds no new question word."
+   }
+  ],
+  "key": [
+   {
+    "en": "Answer keys are on each component. Japanese text awaits native review."
+   },
+   {
+    "en": "Standard forms first; spoken forms are labelled. ber- verbs are taught as whole ledger forms, each with its root; no meN- verb (chapter 11) and no suffixed verb form (chapter 12)."
+   }
+  ]
+ },
+ "opener": {
+  "id": "opener",
+  "title": {
+   "en": "Chapter opener",
+   "ja": "導入"
+  },
+  "block": "A",
+  "minutes": 5,
+  "explain": {
+   "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+   "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+  },
+  "sections": [
+   {
+    "heading": {
+     "en": "10A · Setting and recall",
+     "ja": "10A・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from chapters 4 and 9: say three things you do every morning with root verbs and the time, and read the door signs «TOLAK» and «TARIK».",
+      "ja": "第4章と第9章の復習：毎朝することを三つ、語根の動詞と時刻で言い、ドアの表示 «TOLAK»・«TARIK» を読みましょう。"
+     },
+     {
+      "en": "Recall prompt: «Pukul berapa awak bangun?» «Sudah sarapan?» «Pukul berapa mesyuarat mula?»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "10A · Classroom and home learning",
+     "ja": "10A・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c10 (frames ms-c10-f01 and ms-c10-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c10（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 10 cards for this unit (the 24 cards ms-c10-001 to ms-c10-020 and ms-c10-042 to ms-c10-045) and the frames ms-c10-f01 to ms-c10-f04.",
+      "ja": "授業後：このユニットの第10章のカード（24枚：ms-c10-001〜ms-c10-020 と ms-c10-042〜ms-c10-045）と文型 f01〜f04。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "10B · Setting and recall",
+     "ja": "10B・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from chapter 2 and unit 10A: introduce yourself in three lines (name, where you are from, where you work) and say when you set off in the morning.",
+      "ja": "第2章とユニット10Aの復習：名前・出身・勤め先の3行で自己紹介し、朝何時に出発するかを言いましょう。"
+     },
+     {
+      "en": "Recall prompt: «Nama saya …» «Asal saya dari …» «Saya bekerja di …» «Setiap pagi saya bertolak pukul …»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "10B · Classroom and home learning",
+     "ja": "10B・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c10 (frames ms-c10-f01 and ms-c10-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c10（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 10 cards for this unit (the 21 cards ms-c10-021 to ms-c10-041; ms-c10-041 «pindah» is recognise only) and the frames ms-c10-f03 to ms-c10-f06.",
+      "ja": "授業後：このユニットの第10章のカード（21枚：ms-c10-021〜ms-c10-041。ms-c10-041 «pindah» は聞いて分かればよい）と文型 f03〜f06。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "10A: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "10A: Recall answers: e.g. «Saya bangun pukul enam.» «Saya sarapan pukul tujuh.» «Saya pergi kerja pukul tujuh setengah.» «Mesyuarat mula pukul sembilan.» «TOLAK» = push, «TARIK» = pull. Then show the new standard forms: «bersarapan», «bekerja», «bermula»."
+   },
+   {
+    "en": "10B: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "10B: Recall answers: e.g. «Nama saya Tanaka.» «Asal saya dari Osaka.» «Saya bekerja di sebuah syarikat Jepun.» «Setiap pagi saya bertolak pukul tujuh.» Then show the standard forms: «Saya berasal dari Osaka.» «Anak saya bernama …»"
+   }
+  ]
+ },
+ "grammar": {
+  "id": "grammar",
+  "title": {
+   "en": "Pattern and grammar focus",
+   "ja": "文型と文法"
+  },
+  "block": "A",
+  "minutes": 20,
+  "explain": {
+   "en": "Practise the questions and answers aloud first, then read the explanation.",
+   "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+  },
+  "key": [
+   {
+    "en": "10A: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "10A: Pattern IDs are the Kata-Kata chapter 10 frames f01 to f04 (f04 returns in unit 10B with neighbours; f05 and f06 are unit 10B). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "10A: Pattern 1: one ber- verb, then the time. If a learner adds an object («Saya bersarapan roti»), accept the meaning and model «Saya makan roti untuk sarapan» or «Saya bersarapan di rumah»; ber- verbs here take no object. Accept the everyday roots («kerja», «sarapan») in speech, but write the ‹ber-› form on the board."
+   },
+   {
+    "en": "10A: Pattern 2: «bermula» for events, «bertolak» for people setting off. Ask the class what «tolak» means on a door before you show «bertolak». Contrast «berhenti» (stop) and «berhenti kerja» (quit a job) with «habis kerja» (finish for the day)."
+   },
+   {
+    "en": "10A: Pattern 3: «suka» + verb, nothing in between. ‹bersukan› (to do sport) is a practice-pool word (ledger L-1307, not taught in class): say «bersenam» or «bermain» + the sport. Practise the frequency words from chapter 4 with each answer."
+   },
+   {
+    "en": "10A: Pattern 4: «dengan» for the person, nothing before the language. Listen for *«berjumpa di» + person and *«bercakap dengan bahasa Melayu»."
+   },
+   {
+    "en": "10B: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "10B: Pattern IDs are the Kata-Kata chapter 10 frames f05 and f06, with f04 and f03 from unit 10A returning with the 10B verbs. Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "10B: Pattern 1: «berasal dari» and «bekerja di». Accept the chapter 2 forms in speech («Asal saya dari …», «Nama saya …»); use «bernama» and «berumur» when introducing someone else or in writing."
+   },
+   {
+    "en": "10B: Pattern 2: «sudah» / «belum» + a ber- verb. «Belum.» is the natural \"not yet\" for marriage; a learner never has to give personal details. Offer the persona cards on the task page."
+   },
+   {
+    "en": "10B: Pattern 3: two-person verbs. Check that both people come before the verb, or one before and one after «dengan»."
+   },
+   {
+    "en": "10B: Pattern 4: «suka» + ber- verb, «berminat untuk» + verb. Do not teach «berminat» + a noun at this stage (see the report)."
+   }
+  ],
+  "points": [
+   {
+    "id": "ms-c10-g02",
+    "label": {
+     "en": "ber- verbs of routine and movement as whole words, each with its root; no nasal sound changes"
+    }
+   },
+   {
+    "id": "ms-c10-g03",
+    "label": {
+     "en": "When things start and when we set off: «bermula» / «bertolak» + «pukul»; «Setiap pagi saya» ___"
+    }
+   },
+   {
+    "id": "ms-c10-g04",
+    "label": {
+     "en": "Free time with ber- verbs: «suka» + ber- verb, «pada hujung minggu»"
+    }
+   },
+   {
+    "id": "ms-c10-g05",
+    "label": {
+     "en": "Speaking and meeting with «dengan»: «bercakap», «berbual», «berjumpa», «berkenalan dengan» ___"
+    }
+   },
+   {
+    "id": "ms-c10-g06",
+    "label": {
+     "en": "Background with ber- verbs: «berasal dari», «bekerja di», «bernama», «berumur»"
+    }
+   },
+   {
+    "id": "ms-c10-g07",
+    "label": {
+     "en": "Life events with «sudah» / «belum» / «masih» / «baru» + ber- verb: «berkahwin», «berpindah», «bersekolah»"
+    }
+   },
+   {
+    "id": "ms-c10-g08",
+    "label": {
+     "en": "Spelling and register of ber-: be- («berehat», «bekerja»), bel- («belajar»); standard ber- form beside the everyday root"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "10a-pattern-1",
+    "unit": "10A",
+    "frames": [
+     "ms-c10-f01"
+    ],
+    "qa": [
+     {
+      "a": "Pukul berapa encik bersarapan?",
+      "b": "Setiap pagi saya bersarapan pukul tujuh."
+     },
+     {
+      "a": "Pukul berapa encik bertolak ke pejabat?",
+      "b": "Setiap pagi saya bertolak pukul tujuh setengah."
+     },
+     {
+      "a": "Encik bersenam setiap pagi?",
+      "b": "Ya. Setiap pagi saya bersenam pukul enam."
+     },
+     {
+      "a": "Encik bekerja dari pukul berapa?",
+      "b": "Saya bekerja dari pukul sembilan sampai pukul enam."
+     },
+     {
+      "a": "Pukul berapa encik berehat?",
+      "b": "Saya berehat sekejap pukul satu, selepas makan tengah hari."
+     },
+     {
+      "a": "Pukul berapa encik habis kerja?",
+      "b": "Biasanya pukul enam. Kemudian saya berjalan kaki ke stesen."
+     }
+    ],
+    "note": {
+     "en": "A ber- verb is a root with ‹ber-› in front: «sarapan» → «bersarapan», «kerja» → «bekerja», «tolak» → «bertolak». These verbs have no object: say what you do, then when («pukul tujuh») or where («di rumah»). Like every Malay verb, a ber- verb never changes for who or when; the time words of chapter 4 do that job. ‹ber-› has no nasal sound changes: only ‹be-› before a root that starts with r («berehat», «berenang») and in «bekerja», and ‹bel-› in «belajar» (chapter 2). In everyday talk people often use the bare root («Saya kerja di KL», «Sudah sarapan?»); the ‹ber-› form is the standard one, so learn it first. Finishing work for the day is «habis kerja».",
+     "ja": "ber- の動詞は、語根の前に ‹ber-› を付けた形です：«sarapan» → «bersarapan»、«kerja» → «bekerja»、«tolak» → «bertolak»。目的語をとらないので、何をするかを言い、そのあとにいつ（«pukul tujuh»）やどこで（«di rumah»）を続けます。マレー語の動詞と同じく、ber- の動詞も人や時で形が変わりません。時は第4章の時の言葉で表します。‹ber-› には鼻音の変化がありません。r で始まる語根の前（«berehat»・«berenang»）と «bekerja» で ‹be-› になり、«belajar»（第2章）だけが ‹bel-› です。日常会話では語根だけを使うことも多い（«Saya kerja di KL»・«Sudah sarapan?»）ですが、‹ber-› の形が標準なので、まずこちらを覚えます。その日の仕事が終わることは «habis kerja» です。"
+    },
+    "contrast": {
+     "en": "Many ber- verbs match Japanese する verbs («bersenam» 運動する, «berlatih» 練習する), which helps. But ‹ber-› is not ます: it does not make a verb polite or past, and you cannot add it to any word you like. Learn each ber- verb as a whole word.",
+     "ja": "多くの ber- の動詞は日本語の「〜する」動詞にあたります（«bersenam» 運動する、«berlatih» 練習する）。ただし ‹ber-› は「ます」ではなく、ていねいさや過去を表しません。また、どの語にでも付けられるわけではありません。ber- の動詞は一語ずつ覚えましょう。"
+    }
+   },
+   {
+    "id": "10a-pattern-2",
+    "unit": "10A",
+    "frames": [
+     "ms-c10-f02"
+    ],
+    "qa": [
+     {
+      "a": "Pukul berapa mesyuarat bermula?",
+      "b": "Mesyuarat bermula pukul sembilan."
+     },
+     {
+      "a": "Pukul berapa kita bertolak?",
+      "b": "Kita bertolak pukul dua."
+     },
+     {
+      "a": "Kelas bahasa Melayu bermula pukul berapa?",
+      "b": "Pukul tujuh malam."
+     },
+     {
+      "a": "Bas ini berhenti di stesen?",
+      "b": "Ya. Bas ini berhenti di depan stesen."
+     },
+     {
+      "a": "Encik sudah bersedia?",
+      "b": "Sudah. Kita boleh bertolak sekarang."
+     },
+     {
+      "a": "Mesyuarat sudah bermula?",
+      "b": "Belum. Mesyuarat bermula pukul sepuluh."
+     }
+    ],
+    "note": {
+     "en": "«bermula» is what an event does: «Mesyuarat bermula pukul sembilan.» «bertolak» is setting off on a trip or for work: «Pukul berapa kita bertolak?» Its root «tolak» is the door sign PUSH from chapter 9, but with ‹ber-› the meaning changes, so never use «bertolak» for pushing. «berhenti» is to stop («Bas berhenti di depan pejabat.»); careful: «berhenti kerja» means to quit a job, not to stop work for the day («habis kerja»). «bersiap» is getting ready (the action); «bersedia» is being ready (the state): «Saya sedang bersiap.» → «Saya sudah bersedia.»",
+     "ja": "«bermula» は行事が始まることです：«Mesyuarat bermula pukul sembilan.» «bertolak» は旅行や仕事に出発することです：«Pukul berapa kita bertolak?» 語根の «tolak» は第9章のドアの表示「押す」ですが、‹ber-› が付くと意味が変わるので、押す意味では使いません。«berhenti» は止まることです（«Bas berhenti di depan pejabat.»）。注意：«berhenti kerja» は仕事を辞めることで、その日の仕事が終わること（«habis kerja»）ではありません。«bersiap» は準備をすること（動作）、«bersedia» は準備ができていること（状態）です：«Saya sedang bersiap.» → «Saya sudah bersedia.»"
+    },
+    "contrast": {
+     "en": "Japanese 始まる and 出発する are the same kind of verb as «bermula» and «bertolak», so the word order is easy. Two Japanese words mislead: やめる covers both stopping and quitting, but «berhenti kerja» is only quitting; 準備する / 準備ができた is the same pair as «bersiap» / «sudah bersedia».",
+     "ja": "日本語の「始まる」「出発する」は «bermula»・«bertolak» と同じ種類の動詞なので、語順はやさしいです。ただし二つの日本語に注意：「やめる」は止めることにも辞めることにも使いますが、«berhenti kerja» は「辞める」だけです。「準備する／準備ができた」は «bersiap» と «sudah bersedia» の組み合わせにあたります。"
+    }
+   },
+   {
+    "id": "10a-pattern-3",
+    "unit": "10A",
+    "frames": [
+     "ms-c10-f03"
+    ],
+    "qa": [
+     {
+      "a": "Pada hujung minggu encik buat apa?",
+      "b": "Pada hujung minggu saya suka berenang."
+     },
+     {
+      "a": "Encik suka bermain badminton?",
+      "b": "Suka. Saya bermain badminton pada hari Sabtu."
+     },
+     {
+      "a": "Puan suka berlari?",
+      "b": "Tidak juga. Saya lebih suka berbasikal."
+     },
+     {
+      "a": "Encik selalu bersenam?",
+      "b": "Ya. Saya bersenam tiga kali seminggu."
+     },
+     {
+      "a": "Apa hobi encik?",
+      "b": "Pada hujung minggu saya suka berenang dan berbasikal."
+     },
+     {
+      "a": "Encik berlatih apa pada hari Ahad?",
+      "b": "Saya berlatih badminton dengan kawan."
+     }
+    ],
+    "note": {
+     "en": "«suka» goes straight in front of the verb, with nothing in between: «Saya suka berenang.» (I like swimming.) «bermain» takes the game: «bermain badminton», «bermain golf»; in everyday talk «main badminton» is just as common. «Tidak juga» is the natural, gentle \"not really\"; «lebih suka» means prefer (\"I like cycling more\"). Say how often with the chapter 4 words: «selalu», «biasanya», «kadang-kadang», «jarang», «setiap hari Sabtu». «berlatih» is practising a skill or a sport, and it can take a verb: «berlatih bercakap bahasa Melayu».",
+     "ja": "«suka» は動詞の直前に置き、間に何も入れません：«Saya suka berenang.»（泳ぐのが好きです）。«bermain» のあとに競技名を置きます：«bermain badminton»・«bermain golf»。日常会話では «main badminton» もよく使います。«Tidak juga» は「そうでもない」にあたる自然なやわらかい言い方で、«lebih suka» は「〜のほうが好き」です。頻度は第4章の言葉で言います：«selalu»・«biasanya»・«kadang-kadang»・«jarang»・«setiap hari Sabtu»。«berlatih» は技術やスポーツを練習することで、動詞を続けることもできます：«berlatih bercakap bahasa Melayu»。"
+    },
+    "contrast": {
+     "en": "Japanese needs 〜するのが好き or 〜することが好き; Malay needs no の or こと: «suka» + verb. Japanese 遊ぶ is for children and fun, but «bermain» is also the normal verb for sports and games (ゴルフをする = «bermain golf»).",
+     "ja": "日本語は「〜するのが好き」「〜することが好き」と言いますが、マレー語は「の」や「こと」にあたる語がいらず、«suka» ＋動詞です。日本語の「遊ぶ」は子どもや楽しみに使いますが、«bermain» はスポーツやゲームを「する」ときのふつうの動詞でもあります。"
+    }
+   },
+   {
+    "id": "10a-pattern-4",
+    "unit": "10A",
+    "frames": [
+     "ms-c10-f04"
+    ],
+    "qa": [
+     {
+      "a": "Encik bercakap bahasa Melayu di pejabat?",
+      "b": "Ya. Saya bercakap bahasa Melayu dengan Puan Aini."
+     },
+     {
+      "a": "Encik berbual dengan siapa pada waktu rehat?",
+      "b": "Saya berbual dengan rakan sekerja."
+     },
+     {
+      "a": "Pukul berapa encik berjumpa dengan pengurus?",
+      "b": "Saya berjumpa dengan pengurus pukul sepuluh."
+     },
+     {
+      "a": "Encik bercakap bahasa apa dengan isteri?",
+      "b": "Saya bercakap bahasa Jepun dengan isteri saya."
+     },
+     {
+      "a": "Boleh kita berjumpa esok?",
+      "b": "Boleh. Kita berjumpa di kedai mamak pukul lapan."
+     },
+     {
+      "a": "Encik selalu berbual dengan Puan Aini?",
+      "b": "Ya. Kami berbual setiap pagi."
+     }
+    ],
+    "note": {
+     "en": "«bercakap» is to speak: the language follows straight after it («bercakap bahasa Melayu»), and the person comes after «dengan» («bercakap dengan Puan Aini»). «berbual» is a relaxed chat. «berjumpa dengan» is to meet someone. In everyday talk you will hear the roots: «cakap», «jumpa» («Jumpa lagi!» is the fixed goodbye from chapter 1). Use «kita» when the listener is included («Kita berjumpa esok.») and «kami» when not («Kami berbual setiap pagi.»).",
+     "ja": "«bercakap» は話すことで、言語はすぐあとに置き（«bercakap bahasa Melayu»）、話す相手は «dengan» のあとに置きます（«bercakap dengan Puan Aini»）。«berbual» は気軽なおしゃべりです。«berjumpa dengan» は人に会うことです。日常会話では語根の «cakap»・«jumpa» も聞きます（«Jumpa lagi!» は第1章の決まった別れの言葉）。聞き手を含むときは «kita»（«Kita berjumpa esok.»）、含まないときは «kami»（«Kami berbual setiap pagi.»）です。"
+    },
+    "contrast": {
+     "en": "Japanese 〜と話す matches «bercakap dengan». But 〜に会う uses に, and learners often say *«berjumpa di pengurus»: the person always takes «dengan», never «di» (which is only for places). 〜語を話す: no word for を, the language follows the verb.",
+     "ja": "日本語の「〜と話す」は «bercakap dengan» にあたります。ところが「〜に会う」は「に」を使うので、*«berjumpa di pengurus» と言いがちです。人には必ず «dengan» を使い、«di» は場所だけです。「〜語を話す」の「を」にあたる語はなく、言語は動詞のすぐあとに来ます。"
+    }
+   },
+   {
+    "id": "10b-pattern-1",
+    "unit": "10B",
+    "frames": [
+     "ms-c10-f05"
+    ],
+    "qa": [
+     {
+      "a": "Encik berasal dari mana?",
+      "b": "Saya berasal dari Osaka. Saya bekerja di Kuala Lumpur."
+     },
+     {
+      "a": "Encik bekerja di mana?",
+      "b": "Saya bekerja di sebuah syarikat Jepun di Kuala Lumpur."
+     },
+     {
+      "a": "Puan berasal dari Kuala Lumpur?",
+      "b": "Tidak. Saya berasal dari Ipoh."
+     },
+     {
+      "a": "Siapa nama anak encik?",
+      "b": "Anak saya bernama Yuki. Dia berumur lapan tahun."
+     },
+     {
+      "a": "Puan bekerja di mana?",
+      "b": "Saya berniaga. Saya ada kedai kek dekat stesen."
+     },
+     {
+      "a": "Sepupu encik pun bekerja di Malaysia?",
+      "b": "Tidak. Sepupu saya bekerja di Tokyo."
+     }
+    ],
+    "note": {
+     "en": "Background in standard Malay uses ber- verbs: «Saya berasal dari Osaka.» (I am from Osaka.) «Saya bekerja di …» (I work at …). Chapter 2 gave you the everyday forms, and they are still right in speech: «Asal saya dari Osaka», «Nama saya …», «Umur saya …». «bernama» and «berumur» are formal: you will meet them in writing, on forms and when someone introduces a third person: «Anak saya bernama Yuki. Dia berumur lapan tahun.» For yourself, «Nama saya Tanaka» is the natural spoken line. «berniaga» is to run a business; the answer to «Bekerja di mana?» can be «Saya berniaga».",
+     "ja": "標準のマレー語では、背景を ber- の動詞で言います：«Saya berasal dari Osaka.»（大阪の出身です）、«Saya bekerja di …»（〜で働いています）。第2章で学んだ日常の形（«Asal saya dari Osaka»・«Nama saya …»・«Umur saya …»）も、話すときはそのまま正しい言い方です。«bernama» と «berumur» は改まった言い方で、書き言葉や書類、ほかの人を紹介するときに出てきます：«Anak saya bernama Yuki. Dia berumur lapan tahun.» 自分のことは «Nama saya Tanaka» と言うのが自然です。«berniaga» は商売をすることで、«Bekerja di mana?» に «Saya berniaga» と答えることもできます。"
+    },
+    "contrast": {
+     "en": "Japanese 〜出身です and 〜で働いています give the same order: «berasal dari» + place, «bekerja di» + place. Watch the little word: 出身 takes «dari» (from), work takes «di» (at). Japanese 〜という名前です sounds formal too, so «bernama» is a good match for it.",
+     "ja": "日本語の「〜出身です」「〜で働いています」と語順は同じです：«berasal dari» ＋場所、«bekerja di» ＋場所。小さな語に注意：出身は «dari»（〜から）、働く場所は «di»（〜で）です。日本語の「〜という名前です」も改まった響きなので、«bernama» によく合います。"
+    }
+   },
+   {
+    "id": "10b-pattern-2",
+    "unit": "10B",
+    "frames": [
+     "ms-c10-f06"
+    ],
+    "qa": [
+     {
+      "a": "Encik sudah berkahwin?",
+      "b": "Sudah. Saya tinggal berdua dengan isteri saya."
+     },
+     {
+      "a": "Puan sudah berkeluarga?",
+      "b": "Sudah. Saya ada dua orang anak."
+     },
+     {
+      "a": "Anak puan masih bersekolah?",
+      "b": "Ya. Dua orang anak saya masih bersekolah."
+     },
+     {
+      "a": "Encik baru berpindah ke sini?",
+      "b": "Ya. Saya baru berpindah minggu lepas."
+     },
+     {
+      "a": "Encik sudah bercuti tahun ini?",
+      "b": "Belum. Saya bercuti bulan Disember."
+     },
+     {
+      "a": "Encik sudah berkenalan dengan jiran?",
+      "b": "Belum. Saya mahu berkenalan dengan mereka."
+     }
+    ],
+    "note": {
+     "en": "Life events and states take the chapter 4 markers: «sudah berkahwin» (married), «belum berkahwin» (not married yet), «masih bersekolah» (still at school), «baru berpindah» (have just moved). To the question «Sudah berkahwin?» the usual short answers are «Sudah.» and «Belum.»; you do not have to say more. «berdua» means the two of you together: «Saya tinggal berdua dengan isteri saya.» (My wife and I live here, just the two of us.) In speech you will hear «pindah» for «berpindah»: recognise it, but say «berpindah».",
+     "ja": "人生のできごとや状態には第4章のマーカーを使います：«sudah berkahwin»（結婚している）、«belum berkahwin»（まだ結婚していない）、«masih bersekolah»（まだ学校に通っている）、«baru berpindah»（引っ越してきたばかり）。«Sudah berkahwin?» への短い答えは «Sudah.»・«Belum.» がふつうで、それ以上言う必要はありません。«berdua» は二人一緒にという意味です：«Saya tinggal berdua dengan isteri saya.»（妻と二人で住んでいます）。話し言葉では «berpindah» の代わりに «pindah» も聞きます。聞いて分かればよく、言うときは «berpindah» を使います。"
+    },
+    "contrast": {
+     "en": "Japanese 結婚しています is a state, and «sudah berkahwin» is the same idea: «sudah» marks that the event has happened. まだ… ていない is «belum»; do not answer «Tidak berkahwin», which sounds like a firm \"I don't marry\". 二人で is «berdua», not «dua orang».",
+     "ja": "日本語の「結婚しています」は状態を表し、«sudah berkahwin» も同じ考え方です。«sudah» はできごとがすでに起きたことを表します。「まだ〜ていない」は «belum» です。«Tidak berkahwin» と答えると「結婚しない」ときっぱり言う響きになります。「二人で」は «berdua» で、«dua orang» ではありません。"
+    }
+   },
+   {
+    "id": "10b-pattern-3",
+    "unit": "10B",
+    "frames": [
+     "ms-c10-f04"
+    ],
+    "qa": [
+     {
+      "a": "Encik selalu berbual dengan jiran?",
+      "b": "Ya. Saya berbual dengan Puan Siti setiap petang."
+     },
+     {
+      "a": "Encik berkawan dengan Encik Lim?",
+      "b": "Ya. Kami sudah lama berkawan."
+     },
+     {
+      "a": "Puan Siti jiran encik?",
+      "b": "Ya, kami berjiran. Rumah dia di sebelah rumah saya."
+     },
+     {
+      "a": "Pada hari Ahad kita berkumpul di mana?",
+      "b": "Kita berkumpul di rumah saya pukul empat."
+     },
+     {
+      "a": "Encik bercakap bahasa Melayu dengan jiran?",
+      "b": "Ya. Saya bercakap bahasa Melayu dengan jiran saya."
+     },
+     {
+      "a": "Encik sudah berkenalan dengan Encik Lim?",
+      "b": "Sudah. Kami berkenalan di rumah Puan Siti."
+     }
+    ],
+    "note": {
+     "en": "Some ber- verbs need two people: «berkawan» (be friends), «berjiran» (be neighbours), «berkenalan» (get to know each other), «berkumpul» (gather). Put both people before the verb («Kami berkawan.», «Saya dan Puan Siti berjiran.») or one person and «dengan» the other («Saya berkenalan dengan Encik Lim.»). You know «Selamat berkenalan!» from chapter 1: it is the same verb. ‹hidup berjiran› (living as neighbours) is the ledger's phrase for good neighbourly life. «bercakap» and «berbual» come back from unit 10A.",
+     "ja": "二人以上を必要とする ber- の動詞があります：«berkawan»（友達である）、«berjiran»（隣同士である）、«berkenalan»（知り合いになる）、«berkumpul»（集まる）。二人とも動詞の前に置く（«Kami berkawan.»・«Saya dan Puan Siti berjiran.»）か、一人を前に、もう一人を «dengan» のあとに置きます（«Saya berkenalan dengan Encik Lim.»）。第1章の «Selamat berkenalan!» も同じ動詞です。‹hidup berjiran›（隣同士として暮らすこと）は、台帳にある近所付き合いの言い方です。«bercakap»・«berbual» はユニット10Aから戻ってきます。"
+    },
+    "contrast": {
+     "en": "Japanese says 友達です or 隣同士です with a noun; Malay uses a verb: «Kami berkawan.», «Kami berjiran.» Japanese と in 田中さんと知り合う is «dengan» in Malay, the same as 〜と話す.",
+     "ja": "日本語は「友達です」「隣同士です」と名詞で言いますが、マレー語は動詞を使います：«Kami berkawan.»、«Kami berjiran.» 「田中さんと知り合う」の「と」は、「〜と話す」と同じく «dengan» です。"
+    }
+   },
+   {
+    "id": "10b-pattern-4",
+    "unit": "10B",
+    "frames": [
+     "ms-c10-f03"
+    ],
+    "qa": [
+     {
+      "a": "Pada hujung minggu puan buat apa?",
+      "b": "Saya suka berbelanja di pasar."
+     },
+     {
+      "a": "Isteri encik berminat untuk belajar apa?",
+      "b": "Dia berminat untuk belajar masak."
+     },
+     {
+      "a": "Encik bercuti bila?",
+      "b": "Saya bercuti minggu depan. Saya balik ke Jepun."
+     },
+     {
+      "a": "Puan suka berbelanja di mana?",
+      "b": "Saya suka berbelanja di pasar pagi."
+     },
+     {
+      "a": "Di pejabat encik berpakaian bagaimana?",
+      "b": "Kami berpakaian kemas."
+     },
+     {
+      "a": "Ini pengalaman pertama encik di Malaysia?",
+      "b": "Ya. Ini pengalaman pertama saya."
+     }
+    ],
+    "note": {
+     "en": "Frame f03 from unit 10A comes back with the 10B verbs: «Saya suka berbelanja.» «berminat untuk» + a verb says what you are interested in doing: «Saya berminat untuk belajar bahasa Melayu.» «berbelanja» is to shop or spend money; ‹belanja› alone means to treat someone (chapter 17), so do not shorten it. «bercuti» is to be on leave or on holiday; «cuti» (chapter 2) is the noun. «berpakaian» is mostly heard in «berpakaian kemas» (neatly dressed). «pengalaman» (experience) is one whole word.",
+     "ja": "ユニット10Aの文型 f03 が10Bの動詞で戻ってきます：«Saya suka berbelanja.» «berminat untuk» ＋動詞で、したいと興味を持っていることを言います：«Saya berminat untuk belajar bahasa Melayu.» «berbelanja» は買い物をする・お金を使うことです。‹belanja› だけだと「おごる」（第17章）なので、短くしないでください。«bercuti» は休暇をとる・休暇中であることで、«cuti»（第2章）は名詞です。«berpakaian» はたいてい «berpakaian kemas»（きちんとした服装）で聞きます。«pengalaman»（経験）は一語まるごと覚えます。"
+    },
+    "contrast": {
+     "en": "Japanese 休む is «berehat» (rest, unit 10A) and also 休みを取る, which is «bercuti». Ask yourself which one you mean. 〜に興味があります with a noun is harder in Malay; at this stage use «berminat untuk» + a verb, or «suka» + a verb.",
+     "ja": "日本語の「休む」は «berehat»（休憩、ユニット10A）にも「休みを取る」にもなり、後者は «bercuti» です。どちらの意味か考えましょう。「〜に興味があります」を名詞で言うのはマレー語では難しいので、この段階では «berminat untuk» ＋動詞か、«suka» ＋動詞を使います。"
+    }
+   }
+  ]
+ },
+ "examples": {
+  "id": "examples",
+  "title": {
+   "en": "Vocabulary focus",
+   "ja": "単語"
+  },
+  "block": "A",
+  "minutes": 10,
+  "explain": {
+   "en": "Learn and use the core words; recognise the listening-only words; the revision words come from earlier chapters.",
+   "ja": "基本語は覚えて使います。「聞いて分かる」の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+  },
+  "key": [
+   {
+    "en": "10A: 24 new core entries, 0 recognition entries and 35 revision entries."
+   },
+   {
+    "en": "10A: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "10A: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "10A: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   },
+   {
+    "en": "10B: 20 new core entries, 1 recognition entries and 35 revision entries."
+   },
+   {
+    "en": "10B: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "10B: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "10B: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   }
+  ],
+  "groups": [
+   {
+    "title": {
+     "en": "Core words · A working day",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-016",
+      "ms": "Saya bersiap untuk ke pejabat."
+     },
+     {
+      "card": "ms-c10-013",
+      "ms": "Saya bersarapan di rumah pukul tujuh.",
+      "label": {
+       "en": "everyday: «Saya sarapan di rumah.»"
+      }
+     },
+     {
+      "card": "ms-c10-020",
+      "ms": "Pukul berapa kita bertolak?"
+     },
+     {
+      "card": "ms-c10-002",
+      "ms": "Saya berjalan kaki ke stesen."
+     },
+     {
+      "card": "ms-c10-012",
+      "ms": "Waktu pagi, ramai orang beratur di stesen."
+     },
+     {
+      "card": "ms-c10-014",
+      "ms": "Mesyuarat bermula pukul sembilan."
+     },
+     {
+      "card": "ms-c10-001",
+      "ms": "Saya bekerja di Kuala Lumpur.",
+      "label": {
+       "en": "everyday: «Saya kerja di KL.»"
+      }
+     },
+     {
+      "card": "ms-c10-005",
+      "ms": "Selepas makan tengah hari, kami berehat sekejap."
+     },
+     {
+      "card": "ms-c10-015",
+      "ms": "Bas itu berhenti di depan pejabat."
+     },
+     {
+      "card": "ms-c10-019",
+      "ms": "Itu rutin saya setiap hari."
+     },
+     {
+      "card": "ms-c10-045",
+      "ms": "Kereta api selalu penuh pada waktu pagi."
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Core words · Talking and meeting",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-003",
+      "ms": "Saya bercakap bahasa Melayu dengan Puan Aini."
+     },
+     {
+      "card": "ms-c10-011",
+      "ms": "Kami berbual di kedai mamak."
+     },
+     {
+      "card": "ms-c10-010",
+      "ms": "Saya berjumpa dengan pengurus pukul sepuluh."
+     },
+     {
+      "card": "ms-c10-017",
+      "ms": "Encik sudah bersedia untuk mesyuarat?"
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Core words · Exercise and free time",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-004",
+      "ms": "Pada hari Sabtu saya bermain badminton."
+     },
+     {
+      "card": "ms-c10-006",
+      "ms": "Saya bersenam setiap pagi."
+     },
+     {
+      "card": "ms-c10-007",
+      "ms": "Pada hari Ahad saya berenang."
+     },
+     {
+      "card": "ms-c10-008",
+      "ms": "Saya berlari selepas kerja."
+     },
+     {
+      "card": "ms-c10-009",
+      "ms": "Kami berbasikal pada hari Ahad."
+     },
+     {
+      "card": "ms-c10-018",
+      "ms": "Saya berlatih bercakap bahasa Melayu setiap malam."
+     },
+     {
+      "card": "ms-c10-042",
+      "ms": "Saya berenang di kolam renang pada hari Sabtu."
+     },
+     {
+      "card": "ms-c10-043",
+      "ms": "Saya berlari di taman selepas kerja."
+     },
+     {
+      "card": "ms-c10-044",
+      "ms": "Saya bersenam tiga kali seminggu."
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Roots of the ber- verbs, and «belajar»"
+    },
+    "items": [
+     {
+      "card": "ms-c02-030",
+      "ms": "Saya bekerja di pejabat.",
+      "label": {
+       "en": "«kerja» → «bekerja»"
+      }
+     },
+     {
+      "card": "ms-c02-064",
+      "ms": "Saya bercakap bahasa Melayu.",
+      "label": {
+       "en": "«cakap» → «bercakap»"
+      }
+     },
+     {
+      "card": "ms-c02-039",
+      "ms": "Saya bermain badminton.",
+      "label": {
+       "en": "«main» → «bermain»"
+      }
+     },
+     {
+      "card": "ms-c04-057",
+      "ms": "Sudah sarapan?",
+      "label": {
+       "en": "«sarapan» → «bersarapan»"
+      }
+     },
+     {
+      "card": "ms-c04-052",
+      "ms": "Mesyuarat bermula pukul sembilan.",
+      "label": {
+       "en": "«mula» → «bermula»"
+      }
+     },
+     {
+      "card": "ms-c09-042",
+      "ms": "tolak"
+     },
+     {
+      "card": "ms-c01-024",
+      "ms": "Jumpa lagi!",
+      "label": {
+       "en": "«jumpa» → «berjumpa»"
+      }
+     },
+     {
+      "card": "ms-d-badan-klinik-12",
+      "ms": "Waktu rehat pukul satu.",
+      "label": {
+       "en": "«rehat» → «berehat»"
+      }
+     },
+     {
+      "card": "ms-c02-034",
+      "ms": "belajar"
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time, frequency and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-003",
+      "ms": "Mesyuarat bermula pukul sembilan."
+     },
+     {
+      "card": "ms-c04-028",
+      "ms": "Setiap pagi saya bersenam."
+     },
+     {
+      "card": "ms-c04-030",
+      "ms": "Biasanya saya bertolak pukul tujuh."
+     },
+     {
+      "card": "ms-c04-029",
+      "ms": "Kami selalu berbual pada waktu rehat."
+     },
+     {
+      "card": "ms-c04-031",
+      "ms": "Kadang-kadang saya berjalan kaki ke pejabat."
+     },
+     {
+      "card": "ms-c04-032",
+      "ms": "Saya jarang berenang."
+     },
+     {
+      "card": "ms-c04-058",
+      "ms": "Pada hujung minggu saya suka berenang."
+     },
+     {
+      "card": "ms-c04-039",
+      "ms": "Mesyuarat sudah bermula."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Saya belum bersarapan."
+     },
+     {
+      "card": "ms-c04-035",
+      "ms": "Encik Tanaka sedang bersiap."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Saya masih bekerja."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Esok kami akan bertolak pukul tujuh."
+     },
+     {
+      "card": "ms-c04-041",
+      "ms": "Bas baru berhenti di depan pejabat."
+     },
+     {
+      "card": "ms-c04-074",
+      "ms": "Kami berehat sekejap."
+     },
+     {
+      "card": "ms-c03-069",
+      "ms": "Saya berlari selepas kerja."
+     },
+     {
+      "card": "ms-c03-070",
+      "ms": "Saya bersenam sebelum bersarapan."
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The office and free time"
+    },
+    "items": [
+     {
+      "card": "ms-c02-029",
+      "ms": "Saya bertolak ke pejabat pukul tujuh."
+     },
+     {
+      "card": "ms-c04-056",
+      "ms": "Mesyuarat bermula pukul sembilan."
+     },
+     {
+      "card": "ms-c02-055",
+      "ms": "Saya berjumpa dengan pengurus."
+     },
+     {
+      "card": "ms-c02-031",
+      "ms": "Saya bekerja di sebuah syarikat Jepun."
+     },
+     {
+      "card": "ms-c06-034",
+      "ms": "Bas berhenti di depan stesen."
+     },
+     {
+      "card": "ms-c07-045",
+      "ms": "Saya naik bas ke pejabat."
+     },
+     {
+      "card": "ms-c07-046",
+      "ms": "Puan Aini naik kereta api."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-09",
+      "ms": "Saya berbual dengan rakan sekerja."
+     },
+     {
+      "card": "ms-c02-066",
+      "ms": "Saya bermain badminton dengan kawan."
+     },
+     {
+      "card": "ms-c02-080",
+      "ms": "Rahman bermain golf pada hari Sabtu."
+     }
+    ],
+    "unit": "10A"
+   },
+   {
+    "title": {
+     "en": "Core words · Who I am",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-024",
+      "ms": "Saya berasal dari Osaka.",
+      "label": {
+       "en": "everyday: «Asal saya dari Osaka.»"
+      }
+     },
+     {
+      "card": "ms-c10-025",
+      "ms": "Anak saya bernama Yuki.",
+      "label": {
+       "en": "formal or written; everyday: «Nama dia Yuki.»"
+      }
+     },
+     {
+      "card": "ms-c10-021",
+      "ms": "Anak saya berumur lapan tahun.",
+      "label": {
+       "en": "formal; everyday: «Umur dia lapan tahun.»"
+      }
+     },
+     {
+      "card": "ms-c10-022",
+      "ms": "Saya sudah berkahwin."
+     },
+     {
+      "card": "ms-c10-023",
+      "ms": "Puan Siti sudah berkeluarga."
+     },
+     {
+      "card": "ms-c10-026",
+      "ms": "Dua orang anak saya masih bersekolah."
+     },
+     {
+      "card": "ms-c10-040",
+      "ms": "Saya tinggal berdua dengan isteri saya."
+     },
+     {
+      "card": "ms-c10-038",
+      "ms": "Sepupu saya tinggal di Osaka."
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Core words · Neighbours and friends",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-037",
+      "ms": "Jiran saya baik."
+     },
+     {
+      "card": "ms-c10-028",
+      "ms": "Kami berjiran. Rumah dia di sebelah rumah saya."
+     },
+     {
+      "card": "ms-c10-034",
+      "ms": "Saya mahu berkenalan dengan jiran baru."
+     },
+     {
+      "card": "ms-c10-027",
+      "ms": "Kami sudah lama berkawan."
+     },
+     {
+      "card": "ms-c10-033",
+      "ms": "Pada hari Ahad, kami berkumpul di rumah saya."
+     },
+     {
+      "card": "ms-c10-029",
+      "ms": "Saya baru berpindah ke sini.",
+      "label": {
+       "en": "spoken: «Saya baru pindah.»"
+      }
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Core words · Life and interests",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c10-030",
+      "ms": "Saya bercuti minggu depan."
+     },
+     {
+      "card": "ms-c10-031",
+      "ms": "Puan Siti berniaga. Dia ada kedai kek."
+     },
+     {
+      "card": "ms-c10-032",
+      "ms": "Saya suka berbelanja di pasar."
+     },
+     {
+      "card": "ms-c10-035",
+      "ms": "Isteri saya berminat untuk belajar masak."
+     },
+     {
+      "card": "ms-c10-036",
+      "ms": "Di pejabat kami berpakaian kemas."
+     },
+     {
+      "card": "ms-c10-039",
+      "ms": "Ini pengalaman pertama saya di Malaysia."
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "To recognise · Spoken partner of «berpindah»",
+     "ja": "聞いて分かればよい"
+    },
+    "items": [
+     {
+      "card": "ms-c10-041",
+      "ms": "Saya baru pindah.",
+      "label": {
+       "en": "spoken; standard: «Saya baru berpindah.»"
+      }
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Roots of the ber- verbs, and «Selamat berkenalan»"
+    },
+    "items": [
+     {
+      "card": "ms-c02-027",
+      "ms": "Asal saya dari Osaka.",
+      "label": {
+       "en": "«asal» → «berasal»"
+      }
+     },
+     {
+      "card": "ms-c02-013",
+      "ms": "Nama saya Tanaka.",
+      "label": {
+       "en": "«nama» → «bernama»"
+      }
+     },
+     {
+      "card": "ms-c03-033",
+      "ms": "Umur saya tiga puluh tahun.",
+      "label": {
+       "en": "«umur» → «berumur»"
+      }
+     },
+     {
+      "card": "ms-c02-032",
+      "ms": "Anak saya pergi ke sekolah.",
+      "label": {
+       "en": "«sekolah» → «bersekolah»"
+      }
+     },
+     {
+      "card": "ms-c02-044",
+      "ms": "Keluarga saya di Osaka.",
+      "label": {
+       "en": "«keluarga» → «berkeluarga»"
+      }
+     },
+     {
+      "card": "ms-d-pejabat-pagi-12",
+      "ms": "Minggu depan saya cuti.",
+      "label": {
+       "en": "«cuti» → «bercuti»"
+      }
+     },
+     {
+      "card": "ms-c03-003",
+      "ms": "Saya ada dua orang anak.",
+      "label": {
+       "en": "«dua» → «berdua»"
+      }
+     },
+     {
+      "card": "ms-c01-031",
+      "ms": "Selamat berkenalan!",
+      "label": {
+       "en": "chapter 1"
+      }
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · People and places"
+    },
+    "items": [
+     {
+      "card": "ms-c02-045",
+      "ms": "Saya tinggal berdua dengan isteri saya."
+     },
+     {
+      "card": "ms-c02-046",
+      "ms": "Anak saya masih bersekolah."
+     },
+     {
+      "card": "ms-c02-047",
+      "ms": "Saya guru."
+     },
+     {
+      "card": "ms-d-badan-klinik-02",
+      "ms": "Encik Rashid doktor."
+     },
+     {
+      "card": "ms-c02-036",
+      "ms": "Puan sudah lama tinggal di sini?"
+     },
+     {
+      "card": "ms-c07-037",
+      "ms": "Encik Lim tinggal di tingkat lima."
+     },
+     {
+      "card": "ms-c07-015",
+      "ms": "Rumah dia di sebelah rumah saya."
+     },
+     {
+      "card": "ms-c01-006",
+      "ms": "Selamat datang, jiran baru!"
+     },
+     {
+      "card": "ms-c02-011",
+      "ms": "Saya mahu berkenalan dengan mereka."
+     },
+     {
+      "card": "ms-c06-018",
+      "ms": "Kita boleh berkenalan dengan jiran lain."
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah berkahwin."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Saya belum berkahwin."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Anak saya masih bersekolah."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Bulan depan kami akan bercuti."
+     },
+     {
+      "card": "ms-c04-041",
+      "ms": "Saya baru berpindah."
+     },
+     {
+      "card": "ms-c04-014",
+      "ms": "Kita berkumpul lagi bulan depan."
+     },
+     {
+      "card": "ms-c03-034",
+      "ms": "Dia berumur sembilan tahun."
+     },
+     {
+      "card": "ms-c04-020",
+      "ms": "Saya berpindah minggu lepas."
+     },
+     {
+      "card": "ms-c04-019",
+      "ms": "Saya bercuti minggu depan."
+     },
+     {
+      "card": "ms-c08-041",
+      "ms": "Selamat petang semua."
+     }
+    ],
+    "unit": "10B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Work, shops and interests"
+    },
+    "items": [
+     {
+      "card": "ms-c02-031",
+      "ms": "Saya bekerja di sebuah syarikat Jepun."
+     },
+     {
+      "card": "ms-c07-041",
+      "ms": "Rina bekerja di sebuah bank."
+     },
+     {
+      "card": "ms-d-pasar-pagi-01",
+      "ms": "Farah berniaga di pasar pagi."
+     },
+     {
+      "card": "ms-c09-027",
+      "ms": "Puan Siti ada kedai kek."
+     },
+     {
+      "card": "ms-c02-034",
+      "ms": "Isteri saya belajar bahasa Melayu."
+     },
+     {
+      "card": "ms-c02-078",
+      "ms": "Dia berminat untuk belajar masak."
+     },
+     {
+      "card": "ms-d-hari-tanaka-16",
+      "ms": "Kami berpakaian kemas di pejabat."
+     }
+    ],
+    "unit": "10B"
+   }
+  ]
+ },
+ "drills": [
+  {
+   "id": "10a-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Setiap pagi saya bersenam pukul enam.»"
+      },
+      {
+       "prompt": "«Setiap pagi saya bersarapan pukul tujuh.»"
+      },
+      {
+       "prompt": "«Setiap pagi saya bertolak pukul tujuh setengah.»"
+      },
+      {
+       "prompt": "«Mesyuarat bermula pukul sembilan.»"
+      },
+      {
+       "prompt": "«Saya berehat pukul satu.»"
+      },
+      {
+       "prompt": "«Pada hujung minggu saya suka berenang.»"
+      },
+      {
+       "prompt": "«Saya bercakap bahasa Melayu dengan Puan Aini.»"
+      },
+      {
+       "prompt": "«Pukul berapa kita bertolak?»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "then": {
+    "en": "Frame: «Setiap pagi saya» [«bersenam» / «bersarapan» / «bertolak»] «pukul» [«enam» / «tujuh» / «tujuh setengah»]"
+   },
+   "key": [
+    {
+     "en": "Read each line twice. The ber- verb comes straight after the person; the time follows with «pukul»."
+    },
+    {
+     "en": "Cover the line and say it from the English: every morning I exercise at six; I have breakfast at seven; I set off at half past seven; the meeting starts at nine; I take a break at one; at the weekend I like swimming; I speak Malay with «Puan» Aini; what time do we set off?"
+    }
+   ]
+  },
+  {
+   "id": "10a-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Setiap pagi saya bersenam pukul enam.» (cue: «bersarapan», «tujuh»)",
+       "answer": "«Setiap pagi saya bersarapan pukul tujuh.»"
+      },
+      {
+       "prompt": "«Mesyuarat bermula pukul sembilan.» (cue: «kelas», «tujuh malam»)",
+       "answer": "«Kelas bermula pukul tujuh malam.»"
+      },
+      {
+       "prompt": "«Saya berehat pukul satu.» (cue: «Puan Aini»)",
+       "answer": "«Puan Aini berehat pukul satu.»"
+      },
+      {
+       "prompt": "«Pada hujung minggu saya suka berenang.» (cue: «berbasikal»)",
+       "answer": "«Pada hujung minggu saya suka berbasikal.»"
+      },
+      {
+       "prompt": "«Saya bermain badminton pada hari Sabtu.» (cue: «golf»)",
+       "answer": "«Saya bermain golf pada hari Sabtu.»"
+      },
+      {
+       "prompt": "«Saya bercakap bahasa Melayu dengan Puan Aini.» (cue: «bahasa Inggeris», «pengurus»)",
+       "answer": "«Saya bercakap bahasa Inggeris dengan pengurus.»"
+      },
+      {
+       "prompt": "«Bas itu berhenti di depan pejabat.» (cue: «stesen»)",
+       "answer": "«Bas itu berhenti di depan stesen.»"
+      },
+      {
+       "prompt": "«Saya berjumpa dengan pengurus pukul sepuluh.» (cue: «Rahman», «dua petang»)",
+       "answer": "«Saya berjumpa dengan Rahman pukul dua petang.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": []
+  },
+  {
+   "id": "10a-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Everyday to standard: «Saya kerja di Kuala Lumpur.»",
+       "answer": "«Saya bekerja di Kuala Lumpur.»"
+      },
+      {
+       "prompt": "Everyday to standard: «Saya sarapan di rumah.»",
+       "answer": "«Saya bersarapan di rumah.»"
+      },
+      {
+       "prompt": "Everyday to standard: «Saya cakap bahasa Melayu.»",
+       "answer": "«Saya bercakap bahasa Melayu.»"
+      },
+      {
+       "prompt": "Everyday to standard: «Kita jumpa di stesen.»",
+       "answer": "«Kita berjumpa di stesen.»"
+      },
+      {
+       "prompt": "Everyday to standard: «Saya main badminton.»",
+       "answer": "«Saya bermain badminton.»"
+      },
+      {
+       "prompt": "Make it a question with «Adakah»: «Encik bersenam setiap pagi.»",
+       "answer": "«Adakah encik bersenam setiap pagi?»"
+      },
+      {
+       "prompt": "Make it negative: «Saya berehat pukul satu.»",
+       "answer": "«Saya tidak berehat pukul satu.»"
+      },
+      {
+       "prompt": "Time cue «esok» (marker «akan»): «Kami bertolak pukul tujuh.»",
+       "answer": "«Esok kami akan bertolak pukul tujuh.»"
+      },
+      {
+       "prompt": "Time cue «sekarang» (marker «sedang»): «Encik Tanaka bersiap.»",
+       "answer": "«Encik Tanaka sedang bersiap sekarang.»"
+      },
+      {
+       "prompt": "Marker «sudah»: «Mesyuarat bermula.»",
+       "answer": "«Mesyuarat sudah bermula.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": []
+  },
+  {
+   "id": "10a-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Pukul berapa encik bertolak ke pejabat?» (cue: half past seven)",
+       "answer": "«Saya bertolak pukul tujuh setengah.»"
+      },
+      {
+       "prompt": "«Mesyuarat bermula pukul berapa?» (cue: ten)",
+       "answer": "«Pukul sepuluh.» (or «Mesyuarat bermula pukul sepuluh.»)"
+      },
+      {
+       "prompt": "«Encik suka berenang?» (cue: no, cycling)",
+       "answer": "«Tidak. Saya suka berbasikal.»"
+      },
+      {
+       "prompt": "«Encik bercakap bahasa apa dengan isteri?» (cue: Japanese)",
+       "answer": "«Saya bercakap bahasa Jepun dengan isteri saya.»"
+      },
+      {
+       "prompt": "You hear: «Saya bersarapan di kedai mamak.» Ask the question («di mana»).",
+       "answer": "«Encik bersarapan di mana?»"
+      },
+      {
+       "prompt": "You hear: «Kita bertolak pukul dua.» Ask the question.",
+       "answer": "«Pukul berapa kita bertolak?»"
+      },
+      {
+       "prompt": "You hear: «Saya berbual dengan Mei Ling.» Ask the question («siapa»).",
+       "answer": "«Encik berbual dengan siapa?»"
+      },
+      {
+       "prompt": "You hear: «Pada hujung minggu saya bermain golf.» Ask the question («apa»).",
+       "answer": "«Pada hujung minggu encik buat apa?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": []
+  },
+  {
+   "id": "10a-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«___ kita bertolak?» → «Pukul dua.»",
+       "answer": "«Pukul berapa»"
+      },
+      {
+       "prompt": "«Encik bersarapan ___?» → «Di kedai mamak.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«Encik berbual dengan ___?» → «Dengan Mei Ling.»",
+       "answer": "«siapa»"
+      },
+      {
+       "prompt": "«Pada hujung minggu encik buat ___?» → «Saya berenang.»",
+       "answer": "«apa»"
+      },
+      {
+       "prompt": "«Mesyuarat bermula pada hari ___?» → «Hari Isnin.»",
+       "answer": "«apa» (with «hari»)"
+      },
+      {
+       "prompt": "«___ encik tidak bersenam hari ini?» → «Sebab hujan.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Encik bertolak ___ ?» → «Dari rumah.»",
+       "answer": "«dari mana»"
+      },
+      {
+       "prompt": "«___ encik berjalan kaki ke stesen?» → «Sepuluh minit.»",
+       "answer": "«Berapa lama»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 10)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": []
+  },
+  {
+   "id": "10a-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "before a site visit",
+       "prompt": "A: «Pukul berapa kita bertolak?»  B: «Pukul dua. Bas berhenti di depan pejabat.»  A: ____",
+       "answer": "«Baik. Saya tunggu di depan pejabat.»"
+      },
+      {
+       "cue": "early in the morning",
+       "prompt": "A: «Encik sudah bersarapan?»  B: «Belum. Saya bersiap sekarang.»  A: ____",
+       "answer": "«Mari kita bersarapan di kedai mamak.» (or «Saya tunggu, ya.»)"
+      },
+      {
+       "cue": "on a Monday",
+       "prompt": "A: «Pada hujung minggu encik buat apa?»  B: «Saya suka berenang.»  A: ____",
+       "answer": "«Seronok! Saya pula suka berbasikal.»"
+      },
+      {
+       "cue": "in the corridor",
+       "prompt": "A: «Mesyuarat sudah bermula?»  B: «Belum. Mesyuarat bermula pukul sepuluh.»  A: ____",
+       "answer": "«Baik. Saya bersedia sekarang.» (or «Terima kasih.»)"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "10a-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with ber- verbs"
+   },
+   "block": "B",
+   "unit": "10A",
+   "explain": {
+    "en": "Combine the chapter 4 markers with the ber- verbs: the verb never changes, only the marker does.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を、第10章の ber- の動詞と組み合わせて言います。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Mesyuarat bermula.» (marker: «sudah»)",
+       "answer": "«Mesyuarat sudah bermula.»"
+      },
+      {
+       "prompt": "«Saya bersarapan.» (marker: «belum»)",
+       "answer": "«Saya belum bersarapan.»"
+      },
+      {
+       "prompt": "«Encik Tanaka bersiap.» (marker: «sedang»)",
+       "answer": "«Encik Tanaka sedang bersiap.»"
+      },
+      {
+       "prompt": "«Kami bertolak pukul tujuh.» (time cue: «esok», marker: «akan»)",
+       "answer": "«Esok kami akan bertolak pukul tujuh.»"
+      },
+      {
+       "prompt": "«Bas berhenti di depan pejabat.» (marker: «baru»)",
+       "answer": "«Bas baru berhenti di depan pejabat.»"
+      },
+      {
+       "prompt": "«Saya berlatih bercakap bahasa Melayu.» (marker: «masih»)",
+       "answer": "«Saya masih berlatih bercakap bahasa Melayu.»"
+      },
+      {
+       "prompt": "Answer «Sudah bersedia?» (marker: «belum»)",
+       "answer": "«Belum. Saya belum bersedia.»"
+      },
+      {
+       "prompt": "«Puan Aini bekerja.» (time cue: «sekarang», marker: «masih»)",
+       "answer": "«Sekarang Puan Aini masih bekerja.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker or time cue in brackets. The ber- verb never changes; only the marker does."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "then": {
+    "en": "«sudah bermula» ≈ もう始まった · «belum bersarapan» ≈ まだ朝ごはんを食べていない · «sedang bersiap» ≈ 準備している · «akan bertolak» ≈ 出発する予定 Japanese changes the verb ending (始まった / 始まっていない); Malay keeps «bermula» and changes only the marker. / 日本語は動詞の語尾が変わりますが、マレー語は «bermula» のままで、前の語だけが変わります。"
+   },
+   "key": []
+  },
+  {
+   "id": "10a-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "10A",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 10).",
+    "ja": "第1章から第10章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask a colleague how they are. («apa»)",
+       "answer": "«Apa khabar?»"
+      },
+      {
+       "prompt": "Ask who your colleague chats with at break time. («siapa»)",
+       "answer": "«Encik berbual dengan siapa pada waktu rehat?»"
+      },
+      {
+       "prompt": "Ask where your colleague has breakfast. («di mana»)",
+       "answer": "«Encik bersarapan di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether the meeting has started. («Adakah»)",
+       "answer": "«Adakah mesyuarat sudah bermula?»"
+      },
+      {
+       "prompt": "Ask politely whether you may set off now. («Bolehkah»)",
+       "answer": "«Bolehkah saya bertolak sekarang?»"
+      },
+      {
+       "prompt": "Ask how many people are queuing. («berapa»)",
+       "answer": "«Berapa orang beratur?»"
+      },
+      {
+       "prompt": "Ask when the class starts. («bila»)",
+       "answer": "«Bila kelas bermula?»"
+      },
+      {
+       "prompt": "Ask what time we set off. («pukul berapa»)",
+       "answer": "«Pukul berapa kita bertolak?»"
+      },
+      {
+       "prompt": "Ask on what day your colleague swims. («hari apa»)",
+       "answer": "«Pada hari apa encik berenang?»"
+      },
+      {
+       "prompt": "Ask how your colleague goes to the office. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana encik pergi ke pejabat?» (spoken: «Macam mana encik pergi ke pejabat?»)"
+      },
+      {
+       "prompt": "Ask why your colleague did not exercise today. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa encik tidak bersenam hari ini?» / «Mengapa …?» / «Apa sebab …?» «Sebab hujan.» / «Kerana hujan.»"
+      },
+      {
+       "prompt": "Ask which bus stops in front of the office. («yang mana»)",
+       "answer": "«Bas yang mana berhenti di depan pejabat?»"
+      },
+      {
+       "prompt": "Ask where your colleague cycles to on Sunday. («ke mana»)",
+       "answer": "«Pada hari Ahad encik berbasikal ke mana?»"
+      },
+      {
+       "prompt": "Ask where the bus sets off from. («dari mana»)",
+       "answer": "«Bas itu bertolak dari mana?»"
+      },
+      {
+       "prompt": "Ask how far your colleague runs. («berapa jauh»)",
+       "answer": "«Berapa jauh encik berlari?»"
+      },
+      {
+       "prompt": "Ask how long your colleague walks to the station. («berapa lama»)",
+       "answer": "«Berapa lama encik berjalan kaki ke stesen?»"
+      },
+      {
+       "prompt": "Ask how many cups of coffee your colleague drinks. («berapa» with a counter)",
+       "answer": "«Berapa cawan kopi encik minum?»"
+      },
+      {
+       "prompt": "Ask who made the coffee. («siapa» with «oleh»)",
+       "answer": "«Kopi ini dibuat oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 10: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 10 adds no new question word. The ber- verbs fit every question you know: «Pukul berapa kita bertolak?», «Mesyuarat bermula pada hari apa?», «Encik berbual dengan siapa?», «Encik bersarapan di mana?», «Berapa lama encik berjalan kaki ke stesen?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "key": []
+  },
+  {
+   "id": "10b-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Saya berasal dari Osaka.»"
+      },
+      {
+       "prompt": "«Saya bekerja di sebuah syarikat Jepun.»"
+      },
+      {
+       "prompt": "«Saya sudah berkahwin.»"
+      },
+      {
+       "prompt": "«Saya tinggal berdua dengan isteri saya.»"
+      },
+      {
+       "prompt": "«Anak saya masih bersekolah.»"
+      },
+      {
+       "prompt": "«Saya baru berpindah ke sini.»"
+      },
+      {
+       "prompt": "«Kami berjiran.»"
+      },
+      {
+       "prompt": "«Pada hari Ahad kami berkumpul di rumah saya.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "then": {
+    "en": "Frame: «Saya berasal dari» [«Osaka» / «Ipoh» / «Fukuoka»]. «Saya bekerja di» [«sebuah syarikat Jepun» / «sebuah bank» / «hospital»]."
+   },
+   "key": [
+    {
+     "en": "Read each line twice. «berasal» takes «dari»; «bekerja» and «tinggal» take «di»; a person takes «dengan»."
+    },
+    {
+     "en": "Cover the line and say it from the English: I am from Osaka; I work at a Japanese company; I am married; I live with my wife, just the two of us; my child is still at school; I have just moved here; we are neighbours; on Sunday we get together at my home."
+    }
+   ]
+  },
+  {
+   "id": "10b-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Saya berasal dari Osaka.» (cue: «Fukuoka»)",
+       "answer": "«Saya berasal dari Fukuoka.»"
+      },
+      {
+       "prompt": "«Saya bekerja di sebuah syarikat Jepun.» (cue: «sebuah bank»)",
+       "answer": "«Saya bekerja di sebuah bank.»"
+      },
+      {
+       "prompt": "«Saya tinggal berdua dengan isteri saya.» (cue: «kakak saya»)",
+       "answer": "«Saya tinggal berdua dengan kakak saya.»"
+      },
+      {
+       "prompt": "«Anak saya masih bersekolah.» (cue: «sepupu saya»)",
+       "answer": "«Sepupu saya masih bersekolah.»"
+      },
+      {
+       "prompt": "«Saya baru berpindah ke sini.» (cue: «Puan Siti»)",
+       "answer": "«Puan Siti baru berpindah ke sini.»"
+      },
+      {
+       "prompt": "«Kami berjiran.» (cue: «berkawan»)",
+       "answer": "«Kami berkawan.»"
+      },
+      {
+       "prompt": "«Pada hari Ahad kami berkumpul di rumah saya.» (cue: «hari Sabtu», «rumah Encik Lim»)",
+       "answer": "«Pada hari Sabtu kami berkumpul di rumah Encik Lim.»"
+      },
+      {
+       "prompt": "«Saya suka berbelanja di pasar.» (cue: «isteri saya»)",
+       "answer": "«Isteri saya suka berbelanja di pasar.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "10b-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Everyday to standard: «Asal saya dari Osaka.»",
+       "answer": "«Saya berasal dari Osaka.»"
+      },
+      {
+       "prompt": "Spoken to standard: «Saya baru pindah.»",
+       "answer": "«Saya baru berpindah.»"
+      },
+      {
+       "prompt": "Make it formal (introducing someone): «Nama anak saya Yuki.»",
+       "answer": "«Anak saya bernama Yuki.»"
+      },
+      {
+       "prompt": "Make it formal: «Umur dia lapan tahun.»",
+       "answer": "«Dia berumur lapan tahun.»"
+      },
+      {
+       "prompt": "Answer \"not yet\" with «belum»: «Encik sudah berkahwin?»",
+       "answer": "«Belum.» (or «Saya belum berkahwin.»)"
+      },
+      {
+       "prompt": "Make it a question with «Adakah»: «Puan Siti sudah berkeluarga.»",
+       "answer": "«Adakah Puan Siti sudah berkeluarga?»"
+      },
+      {
+       "prompt": "Put both people before the verb: «Saya berkawan dengan Rahman.»",
+       "answer": "«Saya dan Rahman berkawan.» (or «Kami berkawan.»)"
+      },
+      {
+       "prompt": "Time cue «bulan depan» (marker «akan»): «Kami bercuti.»",
+       "answer": "«Bulan depan kami akan bercuti.»"
+      },
+      {
+       "prompt": "Marker «baru»: «Saya berkenalan dengan Encik Lim.»",
+       "answer": "«Saya baru berkenalan dengan Encik Lim.»"
+      },
+      {
+       "prompt": "Make it negative: «Saya bercuti minggu ini.»",
+       "answer": "«Saya tidak bercuti minggu ini.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "10b-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Encik berasal dari mana?» (cue: Nagoya)",
+       "answer": "«Saya berasal dari Nagoya.»"
+      },
+      {
+       "prompt": "«Encik tinggal dengan siapa?» (cue: with your wife, just the two of you)",
+       "answer": "«Saya tinggal berdua dengan isteri saya.»"
+      },
+      {
+       "prompt": "«Anak puan berumur berapa tahun?» (cue: nine)",
+       "answer": "«Dia berumur sembilan tahun.»"
+      },
+      {
+       "prompt": "«Encik sudah lama tinggal di sini?» (cue: no, you have just moved)",
+       "answer": "«Belum. Saya baru berpindah ke sini.»"
+      },
+      {
+       "prompt": "You hear: «Saya bekerja di sebuah bank.» Ask the question («di mana»).",
+       "answer": "«Encik bekerja di mana?»"
+      },
+      {
+       "prompt": "You hear: «Kami berkumpul pukul empat.» Ask the question.",
+       "answer": "«Pukul berapa kita berkumpul?»"
+      },
+      {
+       "prompt": "You hear: «Anak saya bernama Ken.» Ask the question («siapa»).",
+       "answer": "«Siapa nama anak encik?»"
+      },
+      {
+       "prompt": "You hear: «Saya bercuti bulan Disember.» Ask the question («bila»).",
+       "answer": "«Bila encik bercuti?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "10b-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Encik berasal ___?» → «Dari Osaka.»",
+       "answer": "«dari mana»"
+      },
+      {
+       "prompt": "«Encik bekerja ___?» → «Di sebuah bank.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«Encik tinggal dengan ___?» → «Dengan isteri saya.»",
+       "answer": "«siapa»"
+      },
+      {
+       "prompt": "«Anak puan berumur ___ tahun?» → «Lapan tahun.»",
+       "answer": "«berapa»"
+      },
+      {
+       "prompt": "«___ kita berkumpul?» → «Hari Ahad.»",
+       "answer": "«Bila» (or «Hari apa»)"
+      },
+      {
+       "prompt": "«___ encik berpindah ke sini?» → «Sebab pejabat saya dekat.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Rumah Puan Siti ___?» → «Yang di sebelah lif.»",
+       "answer": "«yang mana»"
+      },
+      {
+       "prompt": "«Encik bercuti ___?» → «Ke Jepun.»",
+       "answer": "«ke mana»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 10)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "10b-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "at the lift",
+       "prompt": "A: «Encik jiran baru, ya?»  B: «Ya, saya baru berpindah ke sini.»  A: ____",
+       "answer": "«Selamat berkenalan! Saya Siti.»"
+      },
+      {
+       "cue": "at a gathering",
+       "prompt": "A: «Encik berasal dari mana?»  B: «Saya berasal dari Osaka.»  A: ____",
+       "answer": "«Wah! Encik bekerja di mana?» (or «Selamat berkenalan.»)"
+      },
+      {
+       "cue": "at the door",
+       "prompt": "A: «Puan sudah lama tinggal di sini?»  B: «Sudah sepuluh tahun. Kami sudah lama berjiran.»  A: ____",
+       "answer": "«Bagus! Nanti kita berbual lagi.»"
+      },
+      {
+       "cue": "an invitation",
+       "prompt": "A: «Pada hari Ahad, kami berkumpul di rumah saya.»  B: «Terima kasih! Pukul berapa?»  A: ____",
+       "answer": "«Pukul empat petang. Datang, ya!»"
+      },
+      {
+       "cue": "talking about work",
+       "prompt": "A: «Di pejabat encik berpakaian bagaimana?»  B: «Kami berpakaian kemas.»  A: ____",
+       "answer": "«Pada hujung minggu pula?» (or «Di kedai saya pun sama.»)"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "10b-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with ber- verbs: life events"
+   },
+   "block": "B",
+   "unit": "10B",
+   "explain": {
+    "en": "Combine the chapter 4 markers with the ber- verbs of life events: the verb never changes, only the marker does.",
+    "ja": "第4章のマーカーを、人生のできごとを表す ber- の動詞（«berkahwin»・«berpindah»・«bersekolah» など）と組み合わせて言います。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Saya berpindah ke sini.» (marker: «baru»)",
+       "answer": "«Saya baru berpindah ke sini.»"
+      },
+      {
+       "prompt": "«Anak saya bersekolah.» (marker: «masih»)",
+       "answer": "«Anak saya masih bersekolah.»"
+      },
+      {
+       "prompt": "«Puan Siti berkahwin.» (marker: «sudah»)",
+       "answer": "«Puan Siti sudah berkahwin.»"
+      },
+      {
+       "prompt": "«Kami bercuti ke Jepun.» (time cue: «bulan depan», marker: «akan»)",
+       "answer": "«Bulan depan kami akan bercuti ke Jepun.»"
+      },
+      {
+       "prompt": "«Saya berkenalan dengan jiran baru.» (marker: «belum»)",
+       "answer": "«Saya belum berkenalan dengan jiran baru.»"
+      },
+      {
+       "prompt": "«Farah berniaga di pasar.» (marker: «masih»)",
+       "answer": "«Farah masih berniaga di pasar.»"
+      },
+      {
+       "prompt": "Answer «Sudah berkahwin?» (marker: «belum»)",
+       "answer": "«Belum. Saya belum berkahwin.»"
+      },
+      {
+       "prompt": "«Mereka berkumpul di rumah Puan Siti.» (time cue: «sekarang», marker: «sedang»)",
+       "answer": "«Sekarang mereka sedang berkumpul di rumah Puan Siti.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker or time cue in brackets. The ber- verb never changes; only the marker does."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g07"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "then": {
+    "en": "«baru berpindah» ≈ 引っ越してきたばかり · «masih bersekolah» ≈ まだ学校に通っている · «sudah berkahwin» ≈ 結婚している · «belum berkahwin» ≈ まだ結婚していない Japanese uses ている for a state (結婚している); Malay uses «sudah» for an event that has happened, and the verb stays the same. / 日本語は状態を「ている」で表しますが、マレー語はできごとが起きたことを «sudah» で表し、動詞はそのままです。"
+   },
+   "key": []
+  },
+  {
+   "id": "10b-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "10B",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 10).",
+    "ja": "第1章から第10章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Greet your new neighbour and ask how they are. («apa»)",
+       "answer": "«Apa khabar?»"
+      },
+      {
+       "prompt": "Ask who lives next door. («siapa»)",
+       "answer": "«Siapa tinggal di sebelah?»"
+      },
+      {
+       "prompt": "Ask where your neighbour works. («di mana»)",
+       "answer": "«Encik bekerja di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether your neighbour is married. («Adakah»)",
+       "answer": "«Adakah encik sudah berkahwin?»"
+      },
+      {
+       "prompt": "Ask politely whether you may come on Sunday. («Bolehkah»)",
+       "answer": "«Bolehkah saya datang pada hari Ahad?»"
+      },
+      {
+       "prompt": "Ask how old your neighbour's child is. («berapa»)",
+       "answer": "«Anak puan berumur berapa tahun?»"
+      },
+      {
+       "prompt": "Ask when your neighbour moved here. («bila»)",
+       "answer": "«Bila encik berpindah ke sini?»"
+      },
+      {
+       "prompt": "Ask what time the gathering starts. («pukul berapa»)",
+       "answer": "«Pukul berapa kita berkumpul?»"
+      },
+      {
+       "prompt": "Ask on what day the neighbours get together. («hari apa»)",
+       "answer": "«Pada hari apa kita berkumpul?»"
+      },
+      {
+       "prompt": "Ask how the new home is. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana rumah baru encik?» (spoken: «Macam mana rumah baru encik?»)"
+      },
+      {
+       "prompt": "Ask why your neighbour moved here. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa encik berpindah ke sini?» / «Mengapa …?» / «Apa sebab …?» «Sebab pejabat saya dekat.» / «Kerana pejabat saya dekat.»"
+      },
+      {
+       "prompt": "Ask which house is «Puan» Siti's. («yang mana»)",
+       "answer": "«Rumah Puan Siti yang mana?»"
+      },
+      {
+       "prompt": "Ask where your neighbour is going on holiday. («ke mana»)",
+       "answer": "«Encik bercuti ke mana?»"
+      },
+      {
+       "prompt": "Ask where your neighbour is from. («dari mana»)",
+       "answer": "«Encik berasal dari mana?»"
+      },
+      {
+       "prompt": "Ask how far the school is. («berapa jauh»)",
+       "answer": "«Berapa jauh sekolah itu dari sini?»"
+      },
+      {
+       "prompt": "Ask how long your neighbour has lived here. («berapa lama»)",
+       "answer": "«Berapa lama encik tinggal di sini?»"
+      },
+      {
+       "prompt": "Ask how many children your neighbour has. («berapa» with a counter)",
+       "answer": "«Berapa orang anak puan?»"
+      },
+      {
+       "prompt": "Ask who made the cake. («siapa» with «oleh»)",
+       "answer": "«Kek ini dibuat oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 10: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 10 adds no new question word. Background questions use the ones you know: «Encik berasal dari mana?», «Encik bekerja di mana?», «Encik tinggal dengan siapa?», «Anak encik berumur berapa tahun?», «Bila encik berpindah ke sini?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "key": []
+  }
+ ],
+ "conversations": [
+  {
+   "id": "10a-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "10A",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+   ],
+   "model": [
+    {
+     "speaker": "Aini",
+     "ms": "Selamat pagi, Encik Tanaka! Biasanya pukul berapa encik bertolak ke pejabat?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya bertolak pukul tujuh. Saya naik bas. Bas itu berhenti di depan pejabat."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Encik bersarapan di rumah?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak. Saya bersarapan di kedai mamak dekat pejabat."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pada hujung minggu pula, encik buat apa?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Pada hari Sabtu saya berenang. Pada hari Ahad saya berbasikal dengan kawan."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Wah, encik selalu bersenam! Saya pula suka berehat di rumah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Itu pun bagus! Puan bermain badminton?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Kadang-kadang. Saya berlatih dengan anak saya pada hari Sabtu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Seronok! Puan, mesyuarat kita bermula pukul berapa?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pukul sembilan. Encik sudah bersedia?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Sudah. Kita berjumpa di bilik mesyuarat, ya?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Ya. Oh, sudah pukul sembilan. Mesyuarat kita bermula sekarang!"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, mari kita pergi."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Aini",
+     "ms": "Selamat pagi, Encik Tanaka! Biasanya pukul berapa encik bertolak ke pejabat?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Encik bersarapan di rumah?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pada hujung minggu pula, encik buat apa?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Wah, encik selalu bersenam! Saya pula suka berehat di rumah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Itu pun bagus! Puan bermain badminton?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Seronok! Puan, mesyuarat kita bermula pukul berapa?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Sudah. Kita berjumpa di bilik mesyuarat, ya?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, mari kita pergi."
+    }
+   ],
+   "gap_key": [
+    "Saya bertolak pukul tujuh. Saya naik bas. Bas itu berhenti di depan pejabat.",
+    "Tidak. Saya bersarapan di kedai mamak dekat pejabat.",
+    "Pada hari Sabtu saya berenang. Pada hari Ahad saya berbasikal dengan kawan.",
+    "Kadang-kadang. Saya berlatih dengan anak saya pada hari Sabtu.",
+    "Pukul sembilan. Encik sudah bersedia?",
+    "Ya. Oh, sudah pukul sembilan. Mesyuarat kita bermula sekarang!"
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Rahman",
+      "ms": "Selamat pagi, Mei Ling! Pukul berapa awak bertolak dari rumah?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Saya bertolak pukul tujuh setengah. Saya berjalan kaki ke stesen."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Awak bersarapan di mana?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Di rumah. Saya bersarapan dengan suami saya."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Pada hujung minggu awak buat apa?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Pada hari Sabtu saya berlari di taman. Pada hari Ahad saya berenang di kolam renang."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Saya pula bermain golf dengan kawan."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Mesyuarat kita bermula pukul berapa?"
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Pukul sepuluh. Awak sudah bersedia?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Belum! Saya bersiap sekarang."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 14 turns. Gaps: turns 2, 4, 6, 9, 11, 13."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  },
+  {
+   "id": "10b-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "10B",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+   ],
+   "model": [
+    {
+     "speaker": "Siti",
+     "ms": "Selamat petang. Encik jiran baru, ya?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Ya, saya baru berpindah minggu lepas. Nama saya Tanaka. Saya berasal dari Osaka."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Selamat berkenalan! Saya Siti. Encik bekerja di mana?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya bekerja di sebuah syarikat Jepun di Kuala Lumpur. Puan pula?"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Saya berniaga. Saya ada kedai kek dekat stesen."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Wah, bagus! Puan sudah lama tinggal di sini?"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Sudah sepuluh tahun. Saya sudah berkahwin. Dua orang anak saya masih bersekolah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya pula tinggal berdua dengan isteri saya."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Isteri encik pun bekerja?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak. Dia belajar bahasa Melayu di kelas dekat sini."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Bagus! Pada hari Ahad, kami berkumpul di rumah saya. Encik dan isteri datang, ya!"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih! Pukul berapa?"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Pukul empat petang. Kita boleh berbual dan berkenalan dengan jiran lain."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, terima kasih! Nanti kita berbual lagi."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Siti",
+     "ms": "Selamat petang. Encik jiran baru, ya?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Selamat berkenalan! Saya Siti. Encik bekerja di mana?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Saya berniaga. Saya ada kedai kek dekat stesen."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Wah, bagus! Puan sudah lama tinggal di sini?"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "___"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Isteri encik pun bekerja?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Tidak. Dia belajar bahasa Melayu di kelas dekat sini."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih! Pukul berapa?"
+    },
+    {
+     "speaker": "Siti",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, terima kasih! Nanti kita berbual lagi."
+    }
+   ],
+   "gap_key": [
+    "Ya, saya baru berpindah minggu lepas. Nama saya Tanaka. Saya berasal dari Osaka.",
+    "Saya bekerja di sebuah syarikat Jepun di Kuala Lumpur. Puan pula?",
+    "Sudah sepuluh tahun. Saya sudah berkahwin. Dua orang anak saya masih bersekolah.",
+    "Saya pula tinggal berdua dengan isteri saya.",
+    "Bagus! Pada hari Ahad, kami berkumpul di rumah saya. Encik dan isteri datang, ya!",
+    "Pukul empat petang. Kita boleh berbual dan berkenalan dengan jiran lain."
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Kumar",
+      "ms": "Selamat pagi. Cik jiran baru, ya?"
+     },
+     {
+      "speaker": "Rina",
+      "ms": "Ya, saya baru berpindah ke sini. Nama saya Rina. Saya berasal dari Fukuoka."
+     },
+     {
+      "speaker": "Kumar",
+      "ms": "Selamat berkenalan! Saya Kumar. Cik bekerja di mana?"
+     },
+     {
+      "speaker": "Rina",
+      "ms": "Saya bekerja di sebuah bank di Petaling Jaya. Encik pula?"
+     },
+     {
+      "speaker": "Kumar",
+      "ms": "Saya guru. Saya sudah berkahwin. Anak saya berumur tujuh tahun. Dia baru bersekolah."
+     },
+     {
+      "speaker": "Rina",
+      "ms": "Saya pula tinggal berdua dengan kakak saya."
+     },
+     {
+      "speaker": "Kumar",
+      "ms": "Pada hari Sabtu, kami berkumpul di rumah saya. Cik datang, ya!"
+     },
+     {
+      "speaker": "Rina",
+      "ms": "Terima kasih! Pukul berapa?"
+     },
+     {
+      "speaker": "Kumar",
+      "ms": "Pukul lima petang."
+     },
+     {
+      "speaker": "Rina",
+      "ms": "Baik. Nanti kita berbual lagi."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 14 turns. Gaps: turns 2, 4, 7, 8, 11, 13."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "10a-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "10A",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan Aini, bagaimana rutin puan setiap hari?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Setiap pagi saya bangun pukul lima setengah. Saya bersenam di rumah sebelum bersarapan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Wah, awal! Pukul berapa puan bertolak ke pejabat?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pukul tujuh. Saya hantar anak ke sekolah dulu. Kemudian saya beratur di stesen."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan naik kereta api?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Ya. Waktu pagi, ramai orang beratur di stesen. Kereta api selalu penuh."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan sampai di pejabat pukul berapa?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pukul lapan setengah. Saya bersarapan di pejabat, kemudian saya bekerja."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan berehat pukul berapa?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pukul satu. Saya makan tengah hari dan berbual dengan Mei Ling."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Pukul berapa puan habis kerja?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pukul enam. Tetapi pada hari Rabu saya berlatih badminton selepas kerja."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan bermain badminton di mana?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Dekat rumah saya. Saya bermain dengan kawan dari pejabat."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Pada hujung minggu pula?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Pada hari Sabtu saya berjalan kaki dengan keluarga. Pada hari Ahad saya berehat sahaja!"
+    }
+   ],
+   "before": [
+    {
+     "en": "During the afternoon break «Encik» Tanaka asks «Puan» Aini about her daily routine.",
+     "ja": "午後の休憩時間に、田中さんがアイニさんに毎日の日課をたずねます。"
+    },
+    {
+     "en": "Predict: which ber- verbs will you hear? Write three guesses (for example «bersenam», «bersarapan», «berehat»).",
+     "ja": "聞こえそうな ber- の動詞を三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time does Aini get up?",
+     "a": "5.30 a.m."
+    },
+    {
+     "q": "What does she do before breakfast?",
+     "a": "she exercises at home"
+    },
+    {
+     "q": "What does she do before she queues at the station?",
+     "a": "she takes her child to school"
+    },
+    {
+     "q": "How does she travel, and what is the train like in the morning?",
+     "a": "by train; it is always crowded"
+    },
+    {
+     "q": "Where does she have breakfast?",
+     "a": "at the office"
+    },
+    {
+     "q": "When does she take a break, and with whom does she chat?",
+     "a": "at 1 p.m.; with Mei Ling"
+    },
+    {
+     "q": "What time does she finish work?",
+     "a": "6 p.m."
+    },
+    {
+     "q": "What does she do on Wednesdays after work?",
+     "a": "she practises badminton"
+    },
+    {
+     "q": "What does she do on Saturday and on Sunday?",
+     "a": "Saturday: she walks with her family; Sunday: she just rests"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 2, 6 and 12 after the teacher.",
+     "ja": "答えを比べ、2・6・12行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner your own routine in four sentences with ber- verbs and «pukul».",
+     "ja": "自分の日課を ber- の動詞と «pukul» を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  },
+  {
+   "id": "10b-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "10B",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Siti",
+     "ms": "Encik Tanaka, mari berkenalan dengan keluarga saya. Ini suami saya, Encik Rashid."
+    },
+    {
+     "speaker": "Rashid",
+     "ms": "Selamat berkenalan. Saya berasal dari Johor Bahru. Saya bekerja di hospital."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat berkenalan. Encik doktor?"
+    },
+    {
+     "speaker": "Rashid",
+     "ms": "Ya, saya doktor. Kadang-kadang saya bekerja pada waktu malam."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Ini sepupu saya, Farah. Dia berniaga di pasar pagi."
+    },
+    {
+     "speaker": "Farah",
+     "ms": "Ya, saya berniaga baju di pasar. Encik Tanaka berasal dari mana?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya berasal dari Osaka. Saya baru berpindah ke sini dengan isteri saya."
+    },
+    {
+     "speaker": "Farah",
+     "ms": "Encik sudah lama di Malaysia?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Belum. Ini pengalaman pertama saya di Malaysia. Baru enam bulan."
+    },
+    {
+     "speaker": "Siti",
+     "ms": "Itu Encik Lim, jiran kita di tingkat lima. Kami sudah lama berjiran."
+    },
+    {
+     "speaker": "Lim",
+     "ms": "Selamat petang. Saya sudah berkeluarga. Anak saya bernama Ken. Dia berumur sembilan tahun dan masih bersekolah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Encik suka bersenam?"
+    },
+    {
+     "speaker": "Lim",
+     "ms": "Suka. Pada hujung minggu saya berbasikal dengan anak saya."
+    },
+    {
+     "speaker": "Farah",
+     "ms": "Wah, seronok! Kita berkumpul lagi bulan depan, ya!"
+    }
+   ],
+   "before": [
+    {
+     "en": "On Sunday afternoon «Encik» Tanaka goes to «Puan» Siti's gathering. She introduces her family and a neighbour.",
+     "ja": "日曜の午後、田中さんがシティさんの集まりに行きます。シティさんが家族と隣人を紹介します。"
+    },
+    {
+     "en": "Predict: which background words will you hear? Write three guesses (for example «berasal», «bekerja», «berumur»).",
+     "ja": "聞こえそうな背景の言葉を三つ予想しましょう。"
+    },
+    {
+     "en": "Draw three boxes, one for each person (Rashid, Farah, «Encik» Lim), and read the eight questions below.",
+     "ja": "三人（ラシッドさん、ファラさん、リムさん）の欄を作り、下の8つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is «Encik» Rashid from?",
+     "a": "Johor Bahru"
+    },
+    {
+     "q": "Where does he work, and what is his job?",
+     "a": "at a hospital; he is a doctor"
+    },
+    {
+     "q": "Who is Farah, and what does she do?",
+     "a": "Siti's cousin; she sells clothes (runs a business) at the morning market"
+    },
+    {
+     "q": "How long has Tanaka been in Malaysia?",
+     "a": "six months (it is his first time in Malaysia)"
+    },
+    {
+     "q": "Where does «Encik» Lim live?",
+     "a": "on the fifth floor"
+    },
+    {
+     "q": "What is the name of «Encik» Lim's child, and how old is the child?",
+     "a": "Ken; nine years old"
+    },
+    {
+     "q": "What does «Encik» Lim do at the weekend?",
+     "a": "he cycles with his child"
+    },
+    {
+     "q": "When will they get together again?",
+     "a": "next month"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare your boxes, then shadow lines 2, 9 and 11 after the teacher.",
+     "ja": "欄を比べ、2・9・11行目をシャドーイングします。"
+    },
+    {
+     "en": "Introduce one person from the listening to your partner in three sentences («Dia berasal dari …», «Dia bekerja di …»).",
+     "ja": "聞いた中の一人を、3文でパートナーに紹介しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "10a-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A message to the team"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "10A",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional message in the team chat (all names, places and times are invented)",
+     "ms": "Selamat pagi semua. Esok mesyuarat bermula pukul sembilan, bukan pukul sepuluh. Sila bersedia."
+    },
+    {
+     "ms": "Selepas mesyuarat, kita berjumpa dengan pengurus dari Osaka."
+    },
+    {
+     "ms": "Pukul dua kita bertolak ke Shah Alam. Bas berhenti di depan pejabat pukul satu setengah."
+    },
+    {
+     "ms": "Kita balik ke pejabat pukul lima. Terima kasih. Aini"
+    },
+    {
+     "label": "Sign at the bus stop",
+     "ms": "Bas berhenti di sini."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time does the meeting start tomorrow?",
+     "a": "at nine (not ten)"
+    },
+    {
+     "q": "What does Aini ask everyone to do?",
+     "a": "to be ready («Sila bersedia»)"
+    },
+    {
+     "q": "Whom do they meet after the meeting?",
+     "a": "the manager from Osaka"
+    },
+    {
+     "q": "What time do they set off, and where to?",
+     "a": "at two, to Shah Alam"
+    },
+    {
+     "q": "Where and when does the bus stop?",
+     "a": "in front of the office at half past one"
+    },
+    {
+     "q": "What time do they come back?",
+     "a": "at five"
+    },
+    {
+     "q": "Say in Malay: \"The class starts at seven.\"",
+     "a": "«Kelas bermula pukul tujuh.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write your own working day in four or five sentences, each with a ber- verb and a time.",
+      "ja": "ber- の動詞と時刻を使って、自分の仕事の日を4〜5文で書きましょう。"
+     },
+     "lines": 3,
+     "model": "Setiap pagi saya bersenam pukul enam. Saya bersarapan di rumah pukul tujuh. Saya bertolak ke pejabat pukul tujuh setengah. Mesyuarat bermula pukul sembilan. Saya berehat pukul satu. Itu rutin saya setiap hari."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  },
+  {
+   "id": "10b-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A welcome in the residents' chat"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "10B",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional message in the chat group of a condominium (all names, floors and times are invented)",
+     "ms": "Selamat datang, jiran baru! Encik Tanaka berasal dari Osaka."
+    },
+    {
+     "ms": "Dia bekerja di sebuah syarikat Jepun di Kuala Lumpur. Dia dan isteri tinggal berdua di tingkat tujuh."
+    },
+    {
+     "ms": "Isteri dia berminat untuk belajar masak makanan Malaysia."
+    },
+    {
+     "ms": "Pada hari Ahad, kita berkumpul di rumah Puan Siti, tingkat tiga, pukul empat petang. Sila datang dan berkenalan!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is «Encik» Tanaka from?",
+     "a": "Osaka"
+    },
+    {
+     "q": "Where does he work?",
+     "a": "at a Japanese company in Kuala Lumpur"
+    },
+    {
+     "q": "Who does he live with, and on which floor?",
+     "a": "with his wife, just the two of them; on the seventh floor"
+    },
+    {
+     "q": "What is his wife interested in?",
+     "a": "learning to cook Malaysian food"
+    },
+    {
+     "q": "When and where is the gathering?",
+     "a": "on Sunday at 4 p.m., at «Puan» Siti's home on the third floor"
+    },
+    {
+     "q": "What does the message ask the neighbours to do?",
+     "a": "to come and get to know each other"
+    },
+    {
+     "q": "Say in Malay: \"We are neighbours.\"",
+     "a": "«Kami berjiran.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write a short message to introduce yourself to the residents' chat in four or five sentences, with ber- verbs.",
+      "ja": "ber- の動詞を使って、住民のグループへの自己紹介メッセージを4〜5文で書きましょう。"
+     },
+     "lines": 3,
+     "model": "Selamat petang semua. Nama saya Tanaka. Saya berasal dari Osaka. Saya baru berpindah ke tingkat tujuh. Saya tinggal berdua dengan isteri saya. Selamat berkenalan!"
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "10b-writing-1",
+   "title": {
+    "en": "Writing block · My background and my week"
+   },
+   "block": "W",
+   "minutes": 45,
+   "unit": "10B",
+   "explain": {
+    "en": "The writing block after unit 10B (45 minutes): write your background and your week in six to eight sentences with ber- verbs; an invented persona is fine.",
+    "ja": "ユニット10Bのあとの書く練習（45分）：自分の背景と一週間を、ber- の動詞を使って6〜8文で書きます。架空の人物で書いてもかまいません。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g08"
+   ],
+   "goal": {
+    "en": "I can write a short personal background and my weekly routine in six to eight sentences with ber- verbs."
+   },
+   "sections": [
+    {
+     "heading": {
+      "en": "Model",
+      "ja": "例"
+     },
+     "lines": [
+      {
+       "en": "Fictional model: a message to the residents' chat group of a condominium (all details invented):"
+      },
+      {
+       "en": "«Selamat petang semua. Nama saya Yamada Emi. Saya berasal dari Nagoya. Saya baru berpindah ke tingkat sembilan minggu lepas. Saya tinggal berdua dengan suami saya.»"
+      },
+      {
+       "en": "«Saya bekerja di sebuah bank di Kuala Lumpur. Setiap pagi saya bertolak pukul tujuh setengah. Pada hari Rabu saya berlatih badminton selepas kerja. Pada hujung minggu saya suka berenang dan berbelanja di pasar.»"
+      },
+      {
+       "en": "«Saya berminat untuk belajar masak makanan Malaysia. Selamat berkenalan!»"
+      },
+      {
+       "en": "Notice: background first (from, home, who you live with), then the week (times and days), then one interest and a greeting. Standard ‹ber-› forms in writing: «berasal», «bekerja», «bertolak».",
+       "ja": "気づくこと：最初に背景（出身・住まい・同居の人）、次に一週間（時刻と曜日）、最後に興味と一言のあいさつ。書くときは標準の ‹ber-› の形：«berasal»・«bekerja»・«bertolak»。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Plan · 45 minutes",
+      "ja": "進め方"
+     },
+     "lines": [
+      {
+       "en": "0–5 Recall: say your name, where you are from and when you set off in the morning (units 10A and 10B)."
+      },
+      {
+       "en": "5–15 Model and notice: read the model; underline every ber- verb and its root; compare «Asal saya dari …» (spoken) with «Saya berasal dari …» (written)."
+      },
+      {
+       "en": "15–30 Guided draft: write your own message with the checklist below (a real or an invented persona)."
+      },
+      {
+       "en": "30–40 Peer or teacher feedback with the peer check."
+      },
+      {
+       "en": "40–45 Rewrite one sentence and read the message aloud."
+      },
+      {
+       "en": "0–5 復習・5–15 例文を読んで気づく・15–30 下書き・30–40 ペアまたは先生の確認・40–45 一文を書き直して音読。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Your turn",
+      "ja": "自分で"
+     },
+     "lines": [
+      {
+       "en": "Write six to eight sentences for your own residents' chat or a new colleague. Include:",
+       "ja": "自分のコンドミニアムのグループ、または新しい同僚へのメッセージを6〜8文で書きましょう。"
+      },
+      {
+       "en": "☐ where you are from, where you live and who you live with («berasal dari», «tinggal», «berdua» or «sudah / belum berkahwin», if you wish)",
+       "ja": "出身・住まい・同居の人。家族のことは書かなくても、架空の人物でもかまいません。"
+      },
+      {
+       "en": "☐ where you work and two things from your week with times («bekerja di», «Setiap pagi saya … pukul …», «Pada hari … saya …»)",
+       "ja": "仕事と一週間のこと二つ（時刻つき）。"
+      },
+      {
+       "en": "☐ one interest («Saya suka …» or «Saya berminat untuk …») and a greeting («Selamat berkenalan!»)",
+       "ja": "興味一つとあいさつを入れます。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Peer check",
+      "ja": "互いに確認"
+     },
+     "lines": [
+      {
+       "en": "☐ Every ber- verb is spelt as on its card (be- in «berehat», «berenang», «bekerja»).",
+       "ja": "ber- の動詞のつづり"
+      },
+      {
+       "en": "☐ «dari» after «berasal», «di» after «bekerja» and «tinggal», «dengan» before a person.",
+       "ja": "«berasal dari»・«bekerja di»・«dengan» ＋人"
+      },
+      {
+       "en": "☐ Times have «pukul»; days have «pada hari».",
+       "ja": "«pukul»・«pada hari» を確認し"
+      },
+      {
+       "en": "☐ No spoken form, no meN- verb; the partner can answer one question about the message.",
+       "ja": "パートナーが質問を一つします。"
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Model: Any six to eight correct sentences that cover the checklist. Model: «Selamat petang semua. Nama saya Yamada Emi. Saya berasal dari Nagoya. Saya baru berpindah ke tingkat sembilan minggu lepas. Saya tinggal berdua dengan suami saya. Saya bekerja di sebuah bank di Kuala Lumpur. Setiap pagi saya bertolak pukul tujuh setengah. Pada hujung minggu saya suka berenang. Selamat berkenalan!»"
+    },
+    {
+     "en": "Mark for the task first (background, week, interest, greeting), then for form (ber- spelling, «dari» / «di» / «dengan», «pukul»). Accept the spoken forms a learner knows («Asal saya dari …») but ask for the standard form once in the rewrite."
+    },
+    {
+     "en": "Personal details are optional: a learner may write as an invented persona. Do not ask anyone to share marital or family details."
+    },
+    {
+     "en": "This is the extra 45-minute writing block after unit 10B."
+    }
+   ],
+   "tasks": [
+    {
+     "task": {
+      "en": "Write six to eight sentences for your own residents' chat or a new colleague (background, two things from your week with times, one interest and a greeting).",
+      "ja": "自分のコンドミニアムのグループ、または新しい同僚へのメッセージを6〜8文で書きましょう。"
+     },
+     "lines": 4,
+     "model": "Selamat petang semua. Nama saya Yamada Emi. Saya berasal dari Nagoya. Saya baru berpindah ke tingkat sembilan minggu lepas. Saya tinggal berdua dengan suami saya. Saya bekerja di sebuah bank di Kuala Lumpur. Setiap pagi saya bertolak pukul tujuh setengah. Pada hujung minggu saya suka berenang. Selamat berkenalan!"
+    }
+   ]
+  }
+ ],
+ "review": [],
+ "tasks": [
+  {
+   "id": "10a-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Find a time to play badminton"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "10A",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your week (fictional): Monday you run after work; Wednesday you practise badminton at 7 p.m.; Thursday you meet a friend after work; Saturday morning you are free. Ask B about B's week and find an evening to play badminton together. Say when you finish work and when you can set off.",
+      "ja": "Aの一週間（架空）：月曜は仕事のあと走る、水曜は午後7時にバドミントンの練習、木曜は仕事のあと友達に会う、土曜の朝は空いている。Bの一週間をたずね、一緒にバドミントンをする夕方を決めます。仕事が終わる時刻と出発できる時刻を言います。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "Your week (fictional): Tuesday you swim after work; Wednesday your meeting starts at 5 p.m.; Thursday you are free after 6 p.m.; Saturday you cycle with your family in the morning. Answer A with ber- verbs and times, and agree on a day, a time and where you meet.",
+      "ja": "Bの一週間（架空）：火曜は仕事のあと泳ぐ、水曜は午後5時から会議、木曜は午後6時以降空いている、土曜の朝は家族と自転車に乗る。ber- の動詞と時刻でAに答え、日・時刻・待ち合わせ場所を決めます。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, B says: «Maaf, hari Khamis saya bekerja sampai pukul lapan.» A and B choose another day and ask «Pukul berapa kita bertolak?»",
+    "ja": "途中でBが «Maaf, hari Khamis saya bekerja sampai pukul lapan.» と言います。AとBは別の日を選び、«Pukul berapa kita bertolak?» とたずねます。"
+   },
+   "criteria": [
+    {
+     "en": "Both partners say at least three things about their week with ber- verbs and «pukul»."
+    },
+    {
+     "en": "A asks with «Pukul berapa …?» or «Pada hari apa …?», and B answers with a full sentence."
+    },
+    {
+     "en": "After the change, they agree a new day, a time to set off and a place to meet."
+    }
+   ],
+   "sample": [
+    "«Encik bekerja sampai pukul berapa hari Rabu?» — «Mesyuarat saya bermula pukul lima.» — «Hari Khamis pula?» — «Hari Khamis saya habis kerja pukul enam.» — «Bagus. Kita bermain badminton hari Khamis.» — Change: «Maaf, hari Khamis saya bekerja sampai pukul lapan.» — «Hari Sabtu pula? Pagi saya berbasikal, tetapi petang saya ada masa.» — «Baik. Pukul berapa kita bertolak?» — «Pukul tiga. Kita berjumpa di stesen.»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  },
+  {
+   "id": "10b-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Meeting a neighbour at the lift"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "10B",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "You (or your persona) have just moved in. Persona card (fictional): from Sapporo, works at a Japanese company in Mont Kiara, lives with a cousin on the eighth floor, likes swimming. Introduce yourself, ask B two background questions, and find one thing you both like.",
+      "ja": "Aは引っ越してきたばかりです（本人か架空の人物）。人物カード（架空）：札幌出身、モントキアラの日本企業で働く、8階でいとこと住んでいる、泳ぐのが好き。自己紹介をし、Bに背景について二つ質問し、二人とも好きなことを一つ見つけます。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You have lived here for ten years. Persona card (fictional): from Penang, runs a shop near the station, married, two children at school, likes cycling and swimming. Answer A, ask where A is from and who A lives with, and invite A to the neighbours' gathering on Saturday.",
+      "ja": "Bはここに10年住んでいます。人物カード（架空）：ペナン出身、駅の近くで店を営む、結婚していて子どもが二人学校に通っている、自転車と水泳が好き。Aに答え、出身と同居の人をたずね、土曜日の近所の集まりにAを招きます。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, B says: «Tetapi bulan depan kami akan berpindah ke Penang.» A asks why and when, and they agree to get together before then.",
+    "ja": "途中でBが «Tetapi bulan depan kami akan berpindah ke Penang.» と言います。Aは理由と時期をたずね、その前に集まる約束をします。"
+   },
+   "criteria": [
+    {
+     "en": "Both partners use at least three different ber- verbs from unit 10B."
+    },
+    {
+     "en": "A asks with «dari mana», «di mana» or «dengan siapa», and B answers with a full sentence."
+    },
+    {
+     "en": "After the change, A asks «Kenapa …?» or «Bila …?», and they agree a day and a time to get together."
+    }
+   ],
+   "sample": [
+    "«Selamat petang. Saya baru berpindah ke tingkat lapan.» — «Selamat berkenalan! Encik berasal dari mana?» — «Saya berasal dari Sapporo. Saya bekerja di Mont Kiara. Puan pula?» — «Saya berniaga. Saya ada kedai dekat stesen.» — «Saya suka berenang.» — «Saya pun suka berenang!» — Change: «Tetapi bulan depan kami akan berpindah ke Penang.» — «Kenapa puan berpindah?» — «Sebab keluarga saya di Penang.» — «Pada hari Sabtu kita berkumpul, ya!»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "id": "10a-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "10A",
+   "explain": {
+    "en": "Read about hearing the standard ‹ber-› form and the everyday root, the spelling of ‹ber-›, and two verbs whose meaning changes.",
+    "ja": "マレーシアで同じ動詞を標準の ‹ber-› の形と日常の短い形で聞くこと、‹ber-› のつづり、意味が変わる動詞について読みます。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "en": [
+    "In Malaysia you will hear the same verb in two forms. News, forms, notices and polite speech use the ‹ber-› form: «Saya bekerja di Kuala Lumpur», «Encik sudah bersarapan?» In a relaxed chat many people use the root alone: «Saya kerja di KL», «Sudah sarapan?», «Saya cakap bahasa Melayu». Both are correct Malaysian Malay. This course teaches the ‹ber-› form first, as the standard, and you will understand the short form when you hear it.",
+    "‹ber-› is the easiest Malay verb prefix: it has no nasal sound changes. Its only spelling variants are ‹be-› before a root that starts with r («berehat», «berenang») and in «bekerja», and ‹bel-› in «belajar», the one exception. Learners from Japan often write *berrehat or *berkerja: say the word aloud and you hear only one r.",
+    "Two verbs change their meaning with ‹ber-›. «tolak» on a door means push, but «bertolak» means set off: «Pukul berapa kita bertolak?» «berhenti» means stop, so «Bas berhenti di sini», but «berhenti kerja» means to quit your job. To say that you finish work for the day, use «habis kerja»: «Saya habis kerja pukul enam.»",
+    "Malaysian colleagues often chat about breakfast and the weekend. «Sudah sarapan?» is a friendly greeting, not a real question about food, as in chapter 4."
+   ],
+   "ja": [
+    "マレーシアでは、同じ動詞を二つの形で耳にします。ニュース、書類、掲示、ていねいな会話では ‹ber-› の形を使います：«Saya bekerja di Kuala Lumpur»、«Encik sudah bersarapan?» くだけたおしゃべりでは、語根だけを使う人も多いです：«Saya kerja di KL»、«Sudah sarapan?»、«Saya cakap bahasa Melayu»。どちらも正しいマレーシアのマレー語です。このコースでは標準として ‹ber-› の形を先に教え、短い形は聞いて分かるようにします。",
+    "‹ber-› はマレー語の動詞の接頭辞でいちばんやさしいもので、鼻音の変化がありません。つづりの違いは、r で始まる語根の前（«berehat»・«berenang»）と «bekerja» の ‹be-›、そして例外の «belajar» の ‹bel-› だけです。日本の学習者は *berrehat や *berkerja と書きがちですが、声に出すと r は一つしか聞こえません。",
+    "‹ber-› が付くと意味が変わる動詞が二つあります。ドアの «tolak» は「押す」ですが、«bertolak» は「出発する」です：«Pukul berapa kita bertolak?» «berhenti» は「止まる」なので «Bas berhenti di sini» と言いますが、«berhenti kerja» は「仕事を辞める」です。その日の仕事が終わることは «habis kerja» と言います：«Saya habis kerja pukul enam.»",
+    "マレーシアの同僚は、朝ごはんや週末の話をよくします。第4章と同じく、«Sudah sarapan?» は食べ物について本当にたずねる質問ではなく、親しみのこもったあいさつです。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Charter section 5 (Cikgu Sensai, archived repository; ber- before meN-; ber- has no nasal sound changes, only be- and bel-: Sam, 13 Nov 2026) and plan section 3 (secondary grammar sources, [INFERRED] until the end-of-project Kamus Dewan check)"
+     }
+    },
+    {
+     "name": {
+      "en": "Kata-Kata chapter 10 card notes ms-c10-001 («bekerja»: spelt be-, standard for «Saya kerja di …»), -005 and -007 (be- before r), -013 («bersarapan»: everyday speech often just says «sarapan»), -015 («berhenti kerja» = to quit a job), -020 («bertolak»: «tolak» (push) changes meaning with ber-)"
+     },
+     "cards": [
+      "ms-c10-001",
+      "ms-c10-005",
+      "ms-c10-007",
+      "ms-c10-013",
+      "ms-c10-015",
+      "ms-c10-020"
+     ]
+    },
+    {
+     "name": {
+      "en": "ledger L-0473 Sam's notes («bercakap» is the standard written form of «cakap»)"
+     },
+     "ledger": [
+      "L-0473"
+     ]
+    },
+    {
+     "name": {
+      "en": "chapter 4 unit 4B culture note («Sudah makan?» as a greeting)"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule about Malaysia."
+   },
+   "prompt": {
+    "en": "Does Japanese have a formal and a casual form of the same verb (働く / 勤務する, 朝食をとる / 朝ごはんを食べる)? When do you use each?"
+   },
+   "key": []
+  },
+  {
+   "id": "10b-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "10B",
+   "explain": {
+    "en": "Read about neighbours in Malaysia, standard and everyday forms, and introducing yourself to a new neighbour.",
+    "ja": "マレーシアの近所付き合い、標準の形と日常の形、新しい隣人への自己紹介について読みます。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "en": [
+    "Many Japanese professionals in Malaysia live in a condominium or a terrace house, with neighbours from several communities. The ledger's phrase ‹hidup berjiran› means living as good neighbours, and the Kata-Kata card gives «Kami berjiran» for \"we are neighbours\". A short introduction at the lift or the door is a good start: «Selamat berkenalan! Saya baru berpindah ke sini.»",
+    "In chapter 9 you met the «rumah terbuka»: during a festival, families welcome friends and neighbours from other communities. «Puan» Siti's Sunday gathering is smaller, but it is the same spirit: «Pada hari Ahad, kami berkumpul di rumah saya. Encik datang, ya!»",
+    "Standard and everyday forms again: a form or a letter says «Saya berasal dari Osaka», «Anak saya bernama Yuki» and «Dia berumur lapan tahun»; in speech people usually say «Asal saya dari Osaka», «Nama dia Yuki», «Umur dia lapan tahun». «berpindah» is standard; «pindah» is spoken. «berbelanja» is to shop; ‹belanja› alone means to treat someone (chapter 17).",
+    "New neighbours may ask about your family. «Sudah.» or «Belum.» is a complete answer, and in class you may use an invented persona."
+   ],
+   "ja": [
+    "マレーシアに住む日本人の多くは、コンドミニアムやテラスハウスに住み、いろいろな民族の隣人がいます。台帳にある ‹hidup berjiran› は、よい隣人として暮らすことを表し、Kata-Kata のカードは「隣同士です」を «Kami berjiran» としています。エレベーターや玄関での短いあいさつは、よい始まりです：«Selamat berkenalan! Saya baru berpindah ke sini.»",
+    "第9章で «rumah terbuka» を学びました。行事のとき、家族が別の民族の友人や隣人を迎えます。シティさんの日曜日の集まりはもっと小さなものですが、同じ気持ちから来ています：«Pada hari Ahad, kami berkumpul di rumah saya. Encik datang, ya!»",
+    "ここでも標準の形と日常の形があります。書類や手紙では «Saya berasal dari Osaka»・«Anak saya bernama Yuki»・«Dia berumur lapan tahun» と書き、話すときはふつう «Asal saya dari Osaka»・«Nama dia Yuki»・«Umur dia lapan tahun» と言います。«berpindah» は標準、«pindah» は話し言葉です。«berbelanja» は買い物をすること、‹belanja› だけだと「おごる」（第17章）です。",
+    "新しい隣人に家族のことをたずねられることがあります。«Sudah.» や «Belum.» だけで十分な答えで、授業では架空の人物になって答えてもかまいません。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Ledger L-0779 gloss (‹hidup berjiran› = neighbourly living) and Kata-Kata card ms-c10-028 note («Kami berjiran»)"
+     },
+     "cards": [
+      "ms-c10-028"
+     ],
+     "ledger": [
+      "L-0779"
+     ]
+    },
+    {
+     "name": {
+      "en": "Kata-Kata card notes ms-c10-021 («berumur» standard, «Umur saya …» everyday), -024 («Asal saya dari Osaka» = «Saya berasal dari Osaka»), -025 («bernama» written or formal), -029 and -041 («berpindah» standard, «pindah» spoken), -032 (‹belanja› alone comes in Ch17)"
+     },
+     "cards": [
+      "ms-c10-021",
+      "ms-c10-024",
+      "ms-c10-025",
+      "ms-c10-029",
+      "ms-c10-041",
+      "ms-c10-032"
+     ]
+    },
+    {
+     "name": {
+      "en": "open houses that welcome neighbours and friends from other communities: the chapter 9 festival note and its sources (EMGS Connect, Arab News, Malay Mail, seen in search summaries only). That Japanese residents often live in condominiums or terrace houses is general knowledge, no source retrieved"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note gives no figure. «Puan» Siti's gathering, the floors and the people are fictional."
+   },
+   "prompt": {
+    "en": "In Japan, do you greet a new neighbour (引っ越しのあいさつ)? What do you say, and what would you say in Malay?"
+   },
+   "key": []
+  }
+ ],
+ "tests": [
+  {
+   "id": "10a-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "10A",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c10-g02",
+    "ms-c10-g03",
+    "ms-c10-g04",
+    "ms-c10-g05",
+    "ms-c10-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice",
+     "ms": "PERHATIAN: Mesyuarat hari Isnin bermula pukul sepuluh. Kita bertolak ke Shah Alam pukul dua. Bas berhenti di depan pejabat. Sila bersedia pukul satu setengah."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "What does Aini do before breakfast?",
+     "read": "Setiap pagi saya bangun pukul lima setengah. Saya bersenam di rumah sebelum bersarapan.",
+     "answer": "she exercises at home",
+     "cards": [
+      "ms-c10-006",
+      "ms-c03-070",
+      "ms-c10-013"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "What does she do at the station?",
+     "read": "Pukul tujuh. Saya hantar anak ke sekolah dulu. Kemudian saya beratur di stesen.",
+     "answer": "she queues at the station",
+     "cards": [
+      "ms-c10-012",
+      "ms-c06-034"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "Where does she have breakfast?",
+     "read": "Pukul lapan setengah. Saya bersarapan di pejabat, kemudian saya bekerja.",
+     "answer": "at the office",
+     "cards": [
+      "ms-c10-013",
+      "ms-c10-001"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "With whom does she chat at lunch?",
+     "read": "Pukul satu. Saya makan tengah hari dan berbual dengan Mei Ling.",
+     "answer": "with Mei Ling",
+     "cards": [
+      "ms-c10-011",
+      "ms-c02-042"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "What does she do on Wednesdays after work?",
+     "read": "Pukul enam. Tetapi pada hari Rabu saya berlatih badminton selepas kerja.",
+     "answer": "she practises badminton",
+     "cards": [
+      "ms-c10-018",
+      "ms-c02-066"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "What does she do on Sunday?",
+     "read": "Pada hari Sabtu saya berjalan kaki dengan keluarga. Pada hari Ahad saya berehat sahaja!",
+     "answer": "she just rests",
+     "cards": [
+      "ms-c10-002",
+      "ms-c10-005"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to set off, to depart",
+     "answer": "«bertolak»",
+     "cards": [
+      "ms-c10-020"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to begin (a meeting)",
+     "answer": "«bermula»",
+     "cards": [
+      "ms-c10-014"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to rest, to take a break",
+     "answer": "«berehat»",
+     "cards": [
+      "ms-c10-005"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to queue",
+     "answer": "«beratur»",
+     "cards": [
+      "ms-c10-012"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to chat",
+     "answer": "«berbual»",
+     "cards": [
+      "ms-c10-011"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to swim",
+     "answer": "«berenang»",
+     "cards": [
+      "ms-c10-007"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Write the standard form: «Saya kerja di sebuah syarikat Jepun.»",
+     "answer": "«Saya bekerja di sebuah syarikat Jepun.»",
+     "cards": [
+      "ms-c10-001",
+      "ms-c02-031"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"What time does the meeting start?\"",
+     "answer": "«Pukul berapa mesyuarat bermula?» (or «Mesyuarat bermula pukul berapa?»)",
+     "cards": [
+      "ms-c04-003",
+      "ms-c03-018",
+      "ms-c04-056",
+      "ms-c10-014"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Correct the sentence: «Saya berjumpa di pengurus.»",
+     "answer": "«Saya berjumpa dengan pengurus.»",
+     "cards": [
+      "ms-c10-010",
+      "ms-c02-042"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Add «sudah» and say it: «Encik Tanaka bersedia.»",
+     "answer": "«Encik Tanaka sudah bersedia.»",
+     "cards": [
+      "ms-c04-039",
+      "ms-c10-017"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "What time does Monday's meeting start?",
+     "answer": "at ten",
+     "cards": [
+      "ms-c10-014",
+      "ms-c04-056"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "What time do they set off?",
+     "answer": "at two",
+     "cards": [
+      "ms-c10-020"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "Where does the bus stop?",
+     "answer": "in front of the office",
+     "cards": [
+      "ms-c10-015",
+      "ms-c04-019",
+      "ms-c02-029"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "When should everyone be ready?",
+     "answer": "at half past one",
+     "cards": [
+      "ms-c10-017",
+      "ms-c03-040"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Tell the teacher about your working day in four sentences with ber- verbs and times, then answer one question about your weekend.",
+     "answer": "Check: at least three different ber- verbs spelt and said correctly («bekerja», «berehat»); a time with «pukul»; «suka» + a ber- verb for the weekend. Accept the everyday root in speech if the ber- form was also used once.",
+     "cards": [
+      "ms-c10-001",
+      "ms-c10-013",
+      "ms-c10-020",
+      "ms-c10-014",
+      "ms-c02-038"
+     ],
+     "points": [
+      "ms-c10-g02",
+      "ms-c10-g03",
+      "ms-c10-g04",
+      "ms-c10-g05",
+      "ms-c10-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can say when I do things on a working day with a taught ber- verb and «pukul».",
+     "ja": "習った ber- の動詞と «pukul» で、仕事の日にいつ何をするかを言える。"
+    },
+    {
+     "en": "I can ask and answer about routines: «Pukul berapa …?», «… bermula», «… bertolak», «suka» + a ber- verb.",
+     "ja": "«Pukul berapa …?»・«… bermula»・«… bertolak»・«suka» ＋ ber- の動詞で、日課についてたずね、答えられる。"
+    },
+    {
+     "en": "I can follow a colleague's day and a team message, and plan a time that fits two routines.",
+     "ja": "同僚の一日とチームへのメッセージが分かり、二人の日課に合う時間を決められる。"
+    },
+    {
+     "en": "I can explain a changed workday in a short role-play.",
+     "ja": "短いロールプレイで、いつもと違う仕事の日について説明できる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  },
+  {
+   "id": "10b-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "10B",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c10-g06",
+    "ms-c10-g07",
+    "ms-c10-g05",
+    "ms-c10-g04",
+    "ms-c10-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional message",
+     "ms": "Selamat datang, jiran baru! Cik Rina berasal dari Fukuoka. Dia bekerja di sebuah bank. Dia tinggal berdua dengan kakak dia di tingkat sembilan. Pada hari Sabtu, kita berkumpul di rumah Encik Kumar."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "Where is «Encik» Rashid from?",
+     "read": "Selamat berkenalan. Saya berasal dari Johor Bahru. Saya bekerja di hospital.",
+     "answer": "Johor Bahru",
+     "cards": [
+      "ms-c10-024",
+      "ms-c02-019"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "Who is Farah, and what does she do?",
+     "read": "Ini sepupu saya, Farah. Dia berniaga di pasar pagi.",
+     "answer": "Siti's cousin; she runs a business at the morning market",
+     "cards": [
+      "ms-c10-038",
+      "ms-c10-031"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "How long has Tanaka been in Malaysia?",
+     "read": "Belum. Ini pengalaman pertama saya di Malaysia. Baru enam bulan.",
+     "answer": "six months; it is his first time in Malaysia",
+     "cards": [
+      "ms-c10-039",
+      "ms-c04-040"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "Where does «Encik» Lim live, and what does Siti say about him?",
+     "read": "Itu Encik Lim, jiran kita di tingkat lima. Kami sudah lama berjiran.",
+     "answer": "on the fifth floor; they have been neighbours a long time",
+     "cards": [
+      "ms-c10-037",
+      "ms-c10-028"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "Tell three things about «Encik» Lim's child.",
+     "read": "Selamat petang. Saya sudah berkeluarga. Anak saya bernama Ken. Dia berumur sembilan tahun dan masih bersekolah.",
+     "answer": "Ken, nine years old, still at school",
+     "cards": [
+      "ms-c10-025",
+      "ms-c10-021",
+      "ms-c10-026"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "When will they get together again?",
+     "read": "Wah, seronok! Kita berkumpul lagi bulan depan, ya!",
+     "answer": "next month",
+     "cards": [
+      "ms-c10-033",
+      "ms-c04-014"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to come from (a place)",
+     "answer": "«berasal»",
+     "cards": [
+      "ms-c10-024"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to be married",
+     "answer": "«berkahwin»",
+     "cards": [
+      "ms-c10-022"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to move (home) (standard)",
+     "answer": "«berpindah»",
+     "cards": [
+      "ms-c10-029"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to gather, to get together",
+     "answer": "«berkumpul»",
+     "cards": [
+      "ms-c10-033"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: neighbour",
+     "answer": "«jiran»",
+     "cards": [
+      "ms-c10-037"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: experience",
+     "answer": "«pengalaman»",
+     "cards": [
+      "ms-c10-039"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Write the standard form: «Asal saya dari Osaka.»",
+     "answer": "«Saya berasal dari Osaka.»",
+     "cards": [
+      "ms-c10-024",
+      "ms-c02-019"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Answer \"not yet\" to: «Encik sudah berkahwin?»",
+     "answer": "«Belum.» (or «Saya belum berkahwin.»)",
+     "cards": [
+      "ms-c04-040",
+      "ms-c10-022"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"I live with my wife, just the two of us.\"",
+     "answer": "«Saya tinggal berdua dengan isteri saya.»",
+     "cards": [
+      "ms-c02-036",
+      "ms-c10-040",
+      "ms-c02-045"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Correct the sentence: «Saya berkenalan di Encik Lim.»",
+     "answer": "«Saya berkenalan dengan Encik Lim.»",
+     "cards": [
+      "ms-c10-034",
+      "ms-c02-042"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "Where is «Cik» Rina from?",
+     "answer": "Fukuoka",
+     "cards": [
+      "ms-c10-024",
+      "ms-c02-019"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "Where does she work?",
+     "answer": "at a bank",
+     "cards": [
+      "ms-c10-001",
+      "ms-c07-041"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "Who does she live with?",
+     "answer": "with her older sister, just the two of them",
+     "cards": [
+      "ms-c02-036",
+      "ms-c10-040"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "What happens on Saturday?",
+     "answer": "the neighbours get together at «Encik» Kumar's home",
+     "cards": [
+      "ms-c10-033",
+      "ms-c02-035"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Introduce yourself (or a persona) to a new neighbour in four sentences with ber- verbs, then answer one question about who you live with.",
+     "answer": "Check: «berasal dari» and «bekerja di» used correctly; one of «sudah / belum» + a ber- verb, «baru berpindah» or «tinggal berdua dengan»; a full-sentence answer. Never require real family details; «Belum.» is a complete answer.",
+     "cards": [
+      "ms-c10-024",
+      "ms-c10-001",
+      "ms-c10-029",
+      "ms-c10-040",
+      "ms-c10-034"
+     ],
+     "points": [
+      "ms-c10-g06",
+      "ms-c10-g07",
+      "ms-c10-g05",
+      "ms-c10-g04",
+      "ms-c10-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can give two background details with ber- verbs («berasal dari», «bekerja di», «sudah / belum berkahwin»).",
+     "ja": "ber- の動詞（«berasal dari»・«bekerja di»・«sudah / belum berkahwin»）で、自分の背景を二つ言える。"
+    },
+    {
+     "en": "I can exchange background questions with a new neighbour and say who I live with.",
+     "ja": "新しい隣人と背景についてたずね合い、誰と住んでいるかを言える。"
+    },
+    {
+     "en": "I can identify neighbours from a short introduction and a residents' message, and introduce myself in a role-play.",
+     "ja": "短い紹介と住民へのメッセージから隣人が誰か分かり、ロールプレイで自己紹介できる。"
+    },
+    {
+     "en": "I can introduce myself to a different neighbour and accept an invitation to a gathering.",
+     "ja": "別の隣人に自己紹介し、集まりへの招待を受けられる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  }
+ ],
+ "skills": [],
+ "fast": {
+  "id": "fast",
+  "title": {
+   "en": "Fast-course summary pack",
+   "ja": "速習コース"
+  },
+  "block": "Fast",
+  "minutes": 45,
+  "explain": {
+   "en": "Chapter 10 in one 45-minute session: 44 core words, ber- verbs (spelling variants ‹be-› and ‹bel-› only), a routine with times, weekend activities, background and life events with «sudah» / «belum»; then self-study in Kata-Kata. All names and details are fictional.",
+   "ja": "第10章速習：45分で基本の44語、ber- の動詞（つづりは ‹be-›・‹bel-› だけ）、日課と時刻、週末にすること、出身・仕事・人生のできごと «sudah»・«belum» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+  },
+  "goals": [
+   {
+    "en": "I can say when I do things on a working day with ber- verbs and «pukul».",
+    "ja": "ber- の動詞と «pukul» で、仕事の日にいつ何をするかを言える。"
+   },
+   {
+    "en": "I can ask what time something starts or when we set off.",
+    "ja": "何時に始まるか、何時に出発するかをたずねられる。"
+   },
+   {
+    "en": "I can give my background with «berasal dari» and «bekerja di».",
+    "ja": "«berasal dari»・«bekerja di» で自分の背景を言える。"
+   },
+   {
+    "en": "I can introduce myself to a new neighbour and accept an invitation.",
+    "ja": "新しい隣人に自己紹介し、招待を受けられる。"
+   }
+  ],
+  "core": [
+   "ms-c10-001",
+   "ms-c10-003",
+   "ms-c10-005",
+   "ms-c10-006",
+   "ms-c10-007",
+   "ms-c10-010",
+   "ms-c10-013",
+   "ms-c10-014",
+   "ms-c10-015",
+   "ms-c10-020",
+   "ms-c10-024",
+   "ms-c10-022",
+   "ms-c10-026",
+   "ms-c10-029",
+   "ms-c10-040",
+   "ms-c10-037",
+   "ms-c10-028",
+   "ms-c10-034",
+   "ms-c10-033",
+   "ms-c10-030",
+   "ms-c10-042",
+   "ms-c10-043",
+   "ms-c10-044",
+   "ms-c10-045",
+   "ms-c10-016",
+   "ms-c10-002",
+   "ms-c10-012",
+   "ms-c10-019",
+   "ms-c10-011",
+   "ms-c10-017",
+   "ms-c10-004",
+   "ms-c10-008",
+   "ms-c10-009",
+   "ms-c10-018",
+   "ms-c10-025",
+   "ms-c10-021",
+   "ms-c10-023",
+   "ms-c10-038",
+   "ms-c10-027",
+   "ms-c10-031",
+   "ms-c10-032",
+   "ms-c10-035",
+   "ms-c10-036",
+   "ms-c10-039"
+  ],
+  "core_note": {
+   "en": "Recognise only: «pindah», the spoken form of «berpindah». The full course adds the revision words of both units."
+  },
+  "patterns": [
+   {
+    "frames": [
+     "ms-c10-f01"
+    ],
+    "examples": [
+     "Setiap pagi saya bersarapan pukul tujuh.",
+     "Setiap pagi saya bertolak pukul tujuh setengah."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c10-f02"
+    ],
+    "examples": [
+     "Pukul berapa mesyuarat bermula?",
+     "Pukul berapa kita bertolak?"
+    ]
+   },
+   {
+    "frames": [
+     "ms-c10-f03"
+    ],
+    "examples": [
+     "Pada hujung minggu saya suka berenang di kolam renang.",
+     "Saya bersenam tiga kali seminggu."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c10-f05"
+    ],
+    "examples": [
+     "Saya berasal dari Osaka.",
+     "Saya bekerja di Kuala Lumpur."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c10-f06"
+    ],
+    "examples": [
+     "Saya sudah berkahwin.",
+     "Saya belum berkenalan dengan jiran."
+    ]
+   }
+  ],
+  "remember": {
+   "en": "Remember: ‹ber-› has no nasal sound changes; it is spelt ‹be-› before r and in «bekerja», and ‹bel-› only in «belajar». A ber- verb never changes; the markers do the work. «bertolak» is set off (not push); «berhenti kerja» is quit a job. In speech you will hear the root («kerja», «sarapan», «pindah»); write the ‹ber-› form.",
+   "ja": "‹ber-› には鼻音の変化がなく、r の前と «bekerja» で ‹be-›、«belajar» だけ ‹bel-› になります。ber- の動詞は形が変わらず、マーカーが時を表します。«bertolak» は「出発する」（「押す」ではない）、«berhenti kerja» は「仕事を辞める」です。話し言葉では語根（«kerja»・«sarapan»・«pindah»）も聞きますが、書くときは ‹ber-› の形を使います。"
+  },
+  "model": [
+   {
+    "speaker": "Siti",
+    "ms": "Selamat petang. Encik jiran baru, ya?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Ya, saya baru berpindah minggu lepas. Saya berasal dari Osaka."
+   },
+   {
+    "speaker": "Siti",
+    "ms": "Selamat berkenalan! Saya Siti. Encik bekerja di mana?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Saya bekerja di sebuah syarikat Jepun di Kuala Lumpur."
+   },
+   {
+    "speaker": "Siti",
+    "ms": "Pukul berapa encik bertolak ke pejabat?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Setiap pagi saya bertolak pukul tujuh. Saya bersarapan di kedai mamak."
+   },
+   {
+    "speaker": "Siti",
+    "ms": "Pada hujung minggu encik buat apa?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Saya suka berenang. Puan pula?"
+   },
+   {
+    "speaker": "Siti",
+    "ms": "Saya suka berehat di rumah. Pada hari Ahad, kami berkumpul di rumah saya. Encik datang, ya!"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Terima kasih! Nanti kita berbual lagi."
+   }
+  ],
+  "task": [
+   {
+    "en": "A: You have just moved into a condominium (a real or invented persona). Introduce yourself, say where you work and when you set off in the morning.",
+    "ja": "A：コンドミニアムに引っ越してきたばかりです（本人か架空の人物）。自己紹介し、勤め先と朝の出発時刻を言います。"
+   },
+   {
+    "en": "B: You are a neighbour. Ask where A is from and what A does at the weekend, say one thing about yourself, and invite A to a gathering on Sunday.",
+    "ja": "B：隣人として、Aの出身と週末にすることをたずね、自分のことを一つ話し、日曜日の集まりに招きます。"
+   },
+   {
+    "en": "Change of plan: B says «Maaf, hari Ahad saya bercuti. Kita berkumpul hari Sabtu, ya?» A asks the time.",
+    "ja": "変更：Bが «Maaf, hari Ahad saya bercuti. Kita berkumpul hari Sabtu, ya?» と言い、Aは時刻をたずねます。"
+   }
+  ],
+  "guide": [
+   {
+    "en": "Before the session: Kata-Kata Sedia Kelas c10 (frames ms-c10-f01 and ms-c10-f02)."
+   },
+   {
+    "en": "After the session: all 45 Kata-Kata chapter 10 cards (ms-c10-001 to ms-c10-045; ms-c10-041 «pindah» is recognise only) and frames ms-c10-f01 to ms-c10-f06 in the frame drill and Susun Ayat; the Kata-Kata scenario \"A working day and a new neighbour\" matches this pack.",
+    "ja": "授業後：第10章のカードと文型を復習しましょう。"
+   },
+   {
+    "en": "No Dunia scene primes chapter 10. Hanashishou scenes for chapter 10 (grab_ride_chat, new_neighbour) are not yet tagged by chapter, so they are not assigned yet."
+   },
+   {
+    "en": "Optional full-course Cikgu Sensai units: unit 10A (the working day) and unit 10B (background and neighbours), with a writing block."
+   },
+   {
+    "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure).",
+    "ja": "自習の目安は約9〜10時間です。"
+   }
+  ],
+  "steps": [
+   {
+    "from": 0,
+    "to": 5,
+    "do": {
+     "en": "recall chapter 9 (the door signs; «tolak» before «bertolak»)"
+    }
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "do": {
+     "en": "core words with their roots"
+    }
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "do": {
+     "en": "patterns 1 to 5"
+    }
+   },
+   {
+    "from": 25,
+    "to": 35,
+    "do": {
+     "en": "model conversation in pairs"
+    }
+   },
+   {
+    "from": 35,
+    "to": 45,
+    "do": {
+     "en": "task with the change of plan, then the self-check."
+    }
+   }
+  ],
+  "self_check": [
+   {
+    "prompt": "Say \"Every morning I set off at seven.\": ____________________",
+    "answer": "«Setiap pagi saya bertolak pukul tujuh.»"
+   },
+   {
+    "prompt": "Ask \"What time does the meeting start?\": ____________________",
+    "answer": "«Pukul berapa mesyuarat bermula?»"
+   },
+   {
+    "prompt": "Say \"I am from Osaka.\": ____________________",
+    "answer": "«Saya berasal dari Osaka.»"
+   },
+   {
+    "prompt": "Say \"I have just moved here.\": ____________________",
+    "answer": "«Saya baru berpindah ke sini.»"
+   },
+   {
+    "prompt": "Answer \"not yet\" to «Sudah berkahwin?»: ____________________",
+    "answer": "«Belum.» (or «Saya belum berkahwin.»)"
+   }
+  ],
+  "points": [
+   "ms-c10-g02",
+   "ms-c10-g03",
+   "ms-c10-g04",
+   "ms-c10-g05",
+   "ms-c10-g06",
+   "ms-c10-g07",
+   "ms-c10-g08"
+  ]
+ }
+}

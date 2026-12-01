@@ -1,0 +1,5531 @@
+{
+ "schema": "katakata.guru/1",
+ "lang": "ms",
+ "id": "g12",
+ "chapter": 12,
+ "status": "live",
+ "ja_review": "pending",
+ "source": {
+  "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+  "commit": "53c89c9",
+  "files": [
+   "suite/ms_c12a.py",
+   "suite/ms_c12b.py",
+   "suite/fast.py (chapter 12)"
+  ],
+  "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c10-c13-port.md)."
+ },
+ "title": {
+  "en": "‹-kan› and ‹-i› verbs",
+  "ja": "‹-kan› と ‹-i› の動詞"
+ },
+ "genre": {
+  "en": "Housing"
+ },
+ "goal": {
+  "en": "Ask a guard to keep, bring, show or deliver something with a ‹-kan› request, collect a parcel, and read a parcel label."
+ },
+ "scene": {
+  "en": "12A: A Wednesday afternoon at a fictional condominium in Kuala Lumpur: «Encik» Tanaka, Block B, unit 12-3, collects a parcel at the guardhouse. The guard keeps the small parcel that is not his. All names, blocks, units and times are fictional. 12B: A Thursday morning at a fictional condominium in Kuala Lumpur: «Encik» Tanaka, Block B, unit 12-3, telephones the management office about a leak in his bathroom ceiling. All names, blocks, units and times are fictional.",
+  "ja": "12A：水曜日の午後、クアラルンプールの架空のコンドミニアム。田中さん（B棟12-3号室）が守衛所で荷物を受け取ります。自分のものではない小さな荷物は守衛さんが預かります。名前・棟・部屋番号・時刻はすべて架空です。 12B：木曜日の朝、クアラルンプールの架空のコンドミニアム。田中さん（B棟12-3号室）が、浴室の天井の水漏れについて管理事務所に電話します。名前・棟・部屋番号・時刻はすべて架空です。"
+ },
+ "plan": {
+  "units": [
+   {
+    "id": "12A",
+    "title": {
+     "en": "Unit 12A · Housing"
+    },
+    "goal": {
+     "en": "Ask a guard to keep, bring, show or deliver something with a ‹-kan› request, collect a parcel, and read a parcel label."
+    }
+   },
+   {
+    "id": "12B",
+    "title": {
+     "en": "Unit 12B · Housing"
+    },
+    "goal": {
+     "en": "Report a leak to the management office, ask for a repair with «baiki» and «hubungi», and use the ‹-kan› verbs for switching, cleaning and filling."
+    }
+   }
+  ],
+  "before_after": [
+   {
+    "en": "12A: Before Block A: Kata-Kata Sedia Kelas c12 (frames ms-c12-f01 and ms-c12-f02)."
+   },
+   {
+    "en": "12A: After Block D: the Kata-Kata chapter 12 deck with spaced review, frames ms-c12-f01, ms-c12-f02, ms-c12-f03 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "12A: Hanashishou (Stage 2): the plan links chapter 12 to the home-condo scenes (parcel, guardhouse, management office). Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+   },
+   {
+    "en": "12A: Next: the writing block after 12A, then unit 12B (the leak and the repair)."
+   },
+   {
+    "en": "12B: Before Block A: Kata-Kata Sedia Kelas c12 (frames ms-c12-f01 and ms-c12-f02)."
+   },
+   {
+    "en": "12B: After Block D: the Kata-Kata chapter 12 deck with spaced review, frames ms-c12-f05, ms-c12-f04, ms-c12-f06, ms-c12-f01 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "12B: Hanashishou (Stage 2): the plan links chapter 12 to the home-condo scenes (a leak, the management office, a technician). Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+   },
+   {
+    "en": "12B: Next: the review block after 12B (chapters 10 to 12), then chapter 13 (health situations)."
+   }
+  ],
+  "blocks": [
+   {
+    "id": "A",
+    "unit": "12A",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can ask for a favour with «Tolong» or «Boleh» and a ‹-kan› verb: «Tolong simpankan bungkusan ini.», «Boleh tunjukkan mesej itu?»",
+     "ja": "«Tolong» か «Boleh» と ‹-kan› の動詞でお願いができる：«Tolong simpankan bungkusan ini.»、«Boleh tunjukkan mesej itu?»"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: chapters 8 and 11 («Tolong» + the root; meN- verbs at the office) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first (the request and the polite question), question and answer before the rule; then the vocabulary in three groups with each root, its chapter and what ‹-kan› adds (for someone, or to make it happen 12, the guardhouse 6, the parcel 5 and the spoken «nombor tracking»). Write the root and the suffix side by side («hantar» + ‹-kan›) and point out the two k in «letakkan» and «tunjukkan»."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "12a-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "12A",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can ask and answer about a parcel at the guardhouse, and choose between the root («ambil») and the ‹-kan› form («ambilkan»).",
+     "ja": "守衛所の荷物についてたずね、答えられる。語根（«ambil»）と ‹-kan› の形（«ambilkan»）を使い分けられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say one request with «Tolong» and one with «Boleh», first with the ‹-kan› form and then with the everyday root."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (root to ‹-kan› first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "12a-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "12a-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "12a-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "12A",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a guard's questions about a parcel and read a notice and a message about a parcel on a label.",
+     "ja": "荷物についての守衛さんの質問が分かり、荷物のラベルについての掲示とメッセージを読める。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one thing they would ask a guard to keep, bring or show."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "12a-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "12a-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "12a-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "12A",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check the spelling of the ‹-kan› verbs (two k in «letakkan» and «tunjukkan») and correct a short request.",
+     "ja": "‹-kan› の動詞のつづり（«letakkan»・«tunjukkan» は k が二つ）を確認し、短い依頼を直せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 12), then the markers drill with new cues and a spelling check of «letakkan», «tunjukkan», «berikan», «simpankan», «bawakan»."
+      },
+      "ref": "12a-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "12a-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "12a-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: unit 12B: the leak and the repair (Kata-Kata c12 cards ms-c12-025 to ms-c12-049 and frames f04, f05 and f06)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "12A",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can collect a parcel in a short role-play and handle a torn label.",
+     "ja": "短いロールプレイで荷物を受け取り、ラベルが破れている場合にも対応できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three requests with a ‹-kan› verb that you could make in a building."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c12-s01 to ms-c12-s10 (Tanaka and the guard: the parcel, the torn label) twice; learners tick the ‹-kan› verbs they hear."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own block, unit and parcel, without the script."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a parcel in the wrong place: the big parcel is at the lobby and the small one is still in the guardhouse; B asks A to bring one and keep the other, and A confirms with «Saya bawakan …» and «Saya simpankan …»."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "12a-culture-1"
+     }
+    ]
+   },
+   {
+    "id": "A",
+    "unit": "12B",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can ask someone to contact a person with «Boleh hubungi …?» and say that a technician is repairing something with «sedang membaiki».",
+     "ja": "«Boleh hubungi …?» で人に連絡してもらうよう頼み、«sedang membaiki» で技術者が修理中だと言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: unit 12A (‹-kan› requests and the parcel) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first («hubungi», then «sedang membaiki»), question and answer before the rule; then the vocabulary in three groups with each root, its chapter and what the suffix adds (the leak and the report 8, repair and contact 7, switch, empty, clean, fill 6). Write ‹-kan› (for someone, or make it happen) and ‹-i› (to or at a person or place) side by side on the board."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "12b-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "12B",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can report a leak with «Ada kebocoran di … saya», answer the office's questions and book a slot.",
+     "ja": "«Ada kebocoran di … saya» で水漏れを伝え、事務所の質問に答え、時間帯を決められる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say one request with «Tolong» + a ‹-kan› verb and one with «hubungi»."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (standard to everyday first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "12b-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "12b-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "12b-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "12B",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a call to the management office and read a complaint form and a notice about a repair.",
+     "ja": "管理事務所への電話が分かり、苦情の用紙と修理についての掲示を読める。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one problem at home and who they would contact."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "12b-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "12b-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "12b-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "12B",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can choose between ‹-kan› and ‹-i› and spell «membaiki», «menghubungi», «bersihkan» correctly.",
+     "ja": "‹-kan› と ‹-i› を使い分け、«membaiki»・«menghubungi»・«bersihkan» を正しくつづれる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 12), then the markers drill with new cues and a spelling check of «membaiki», «menghubungi», «bersihkan», «hidupkan», «matikan»."
+      },
+      "ref": "12b-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "12b-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "12b-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: the review block for chapters 10 to 12 (45 minutes), then chapter 13 (negation, permission and advice in health situations)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "12B",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can report a problem and agree a repair time in a short role-play, and handle a changed time.",
+     "ja": "短いロールプレイで問題を伝えて修理の時間を決め、時間の変更にも対応できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three things you can ask the management office to do."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c12-s11 to ms-c12-s19 (Tanaka and the management office: the ceiling leak, the slot, the complaint form) twice; learners tick the ‹-kan› and ‹-i› verbs they hear."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own block, unit and problem, without the script."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a changed time: the office says the technician now comes at two; the resident agrees, says what to switch off and asks to be contacted."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "12b-culture-1"
+     }
+    ]
+   }
+  ],
+  "listen_for": [
+   {
+    "en": "12A: Load: 23 core words in three groups (for someone, or to make it happen 12; the guardhouse 6; the parcel 5), one recognition word («nombor tracking»), and revision of the roots, the parcel and the building, asking politely and the markers. Suggested order: Block A the first group with patterns 1 and 2; Block B the second group with pattern 3; the third group in Block B or C. If the pilot shows 23 is too many, the natural cut is: «simpankan», «hantarkan», «tunjukkan», «bawakan», «ambilkan», «letakkan», «pengawal», «pondok pengawal», «unit», «penerima» first; the rest second."
+   },
+   {
+    "en": "12A: The scene lines ms-c12-s09 (and s14 and s17 in unit 12B) use «hubungi», a unit 12B core word (card ms-c12-027). Gloss it as \"contact\" and treat it as recognition here; it is taught in 12B with the other ‹-i› verb."
+   },
+   {
+    "en": "12A: The ‹-kan› choice (plan section 3, Sam 13 Nov 2026): ‹-kan› means to do it for someone or to make it happen («simpankan», «hantarkan», «tunjukkan», «matikan», «bersihkan»); ‹-i› means to or at a person or place (unit 12B). Show the root, its chapter and what the suffix adds in every vocabulary entry. Spelling: two k in «letakkan» and «tunjukkan» (card ms-c12-008 and -011); «berikan» is ‹beri› + ‹-kan›, not ‹ber-› + «ikan» (card ms-c12-010). The pe- and ke-an words («pengawal», «pemilik», «penerima», «kebocoran», «kerosakan») are whole words: their roots (‹kawal›, ‹milik›, ‹terima›) are not taught alone (cards ms-c12-013, -017, -019)."
+   },
+   {
+    "en": "12A: Where Japanese learners usually slip: (1) putting ‹-kan› on every verb as if it were a polite ending: «Tolong baca emel ini» takes the root, and so does «Saya mahu ambil bungkusan» (card ms-c12-003 is for another person); (2) forgetting the double k: *letakan, *tunjukan; (3) hearing «berikan» as ‹ber-› + «ikan»; (4) a full ‹meN-› + ‹-kan› form (*menyimpankan, *menghantarkan) is not natural and is not taught: see the ‹-kan› rule below; (5) 〜てください covering both «Tolong» + root and «Tolong» + ‹-kan›: ask for whom the action is."
+   },
+   {
+    "en": "12A: the ‹-kan› rule (Sam, 13 Nov 2026): use the bare ‹-kan› verb for a request («Tolong simpankan …», «Boleh bawakan …?») and for a first-person offer or reply («Saya hantarkan sekarang.», «Baik, saya matikan sekarang.»); in a statement with a third-person doer or with «sudah», «sedang», «belum», «akan», «baru» or «masih», use the meN- verb the course has («Pengawal menyimpan bungkusan itu.», «Pengawal menghantar bungkusan itu.», «Pengawal membuka pintu itu.», «Saya sedang membawa bungkusan itu ke lif.»); where the course has no meN- verb («letakkan», «bukakan», «matikan», «bersihkan»), rephrase: «Saya letakkan bungkusan itu di sini sekarang.», «Saya bersihkan lantai itu sekarang.» Do not teach forms such as *menyimpankan or *menghantarkan: they are not natural."
+   },
+   {
+    "en": "12A: Guardhouse (general knowledge, not a rule and not source-checked; no figure): in many Malaysian condominiums the guard keeps parcels and may ask to see the delivery message. Buildings differ, so tell learners to ask at their own guardhouse."
+   },
+   {
+    "en": "12A: Standard first: teach the ‹-kan› form, accept the everyday root in speech («simpan», «hantar», «tutup», «buka»), and never mark it wrong in a speaking task. «nombor tracking» is spoken; the written label is «nombor penjejakan» (recognition only, never in a key)."
+   },
+   {
+    "en": "12A: The scene follows Kata-Kata c12 (scenario lines ms-c12-s01 to s10, frames f01, f02 and f03). All names, blocks, units and times are fictional; learners may use their real building or an invented one."
+   },
+   {
+    "en": "12A: Cumulative question words: chapters 1 to 12. Chapter 12 adds no new question word."
+   },
+   {
+    "en": "12B: Load: 25 core words in three groups (the leak and the report 10; repair and contact 9; switch, empty, clean, fill 6), no recognition word (no Dunia scene primes chapter 12), and revision of the roots, the home, asking and feelings, and the markers. Suggested order: Block A the first group with patterns 1 and 2; Block B the second group with pattern 3; the third group with pattern 4 in Block B or C. If the pilot shows 25 is too many, the natural cut is: «hubungi», «membaiki», «baiki», «kebocoran», «siling», «juruteknik», «matikan», «hidupkan», «aduan», «slot» first; the rest second."
+   },
+   {
+    "en": "12B: The ‹-kan› and ‹-i› choice (plan section 3, Sam 13 Nov 2026): ‹-kan› is to do it for someone or to make it happen («matikan», «bersihkan», «kosongkan»); ‹-i› is to or at a person or place («hubungi»). Spelling traps from the cards: «baiki» has the same spelling as «baik» but means to repair (card ms-c12-025); «membaiki» has ‹mem-› before b (ms-c12-026); «menghubungi» has ‹meng-› before h (ms-c12-028); «bersihkan» is «bersih» + ‹-kan›, not ‹ber-› + ‹sih› (ms-c12-034). The pe-, ke-an and -an words («pengawal», «kebocoran», «kerosakan», «aduan», «tempahan») are whole words (cards ms-c12-029, -035, -041, -042)."
+   },
+   {
+    "en": "12B: Where Japanese learners usually slip: (1) putting ‹-kan› on every verb as if it were a polite ending; (2) adding a に-word such as «dengan» after «hubungi»; (3) *perbaiki for a repair (Indonesian): the course uses «baiki» and «membaiki»; (4) *bersihan or *berbersih for «bersihkan»; (5) treating «baiki» as «baik» (good); (6) 直す covers «membaiki» and correcting a mistake: only the first is «baiki»."
+   },
+   {
+    "en": "12B: the ‹-kan› rule (Sam, 13 Nov 2026): use the bare ‹-kan› verb for a request («Tolong simpankan …», «Boleh bawakan …?») and for a first-person offer or reply («Saya hantarkan sekarang.», «Baik, saya matikan sekarang.»); in a statement with a third-person doer or with «sudah», «sedang», «belum», «akan», «baru» or «masih», use the meN- verb the course has («Pengawal menyimpan bungkusan itu.», «Juruteknik akan membaiki paip itu.», «Kami akan menghubungi juruteknik.», «Saya sedang membawa bungkusan itu ke lif.»); where the course has no meN- verb («letakkan», «bukakan», «matikan», «bersihkan»), rephrase: «Saya letakkan bungkusan itu di sini sekarang.», «Saya bersihkan lantai itu sekarang.» The same goes for ‹-i› verbs: «hubungi» and «baiki» are for requests and first-person replies, «menghubungi» and «membaiki» for the rest. Do not teach forms such as *menyimpankan or *menghantarkan: they are not natural."
+   },
+   {
+    "en": "12B: Management office (general knowledge, not a rule and not source-checked; no figure): in many Malaysian condominiums residents report a leak or a fault to the management office, which may book a technician for a time slot. Buildings differ, so tell learners to ask the office about their own case."
+   },
+   {
+    "en": "12B: Spoken forms: «buka lampu» and «tutup lampu» for «hidupkan» and «matikan» (card notes ms-c12-032 and -033), and «isi» for «isikan» (ms-c12-030). They are everyday words; accept them in speech and never mark them wrong. Standard first: teach the ‹-kan› form."
+   },
+   {
+    "en": "12B: The scene follows Kata-Kata c12 (scenario lines ms-c12-s11 to s19, frames f04, f05 and f06, with f01 returning). All names, blocks, units and times are fictional; learners may use their real building or an invented one."
+   },
+   {
+    "en": "12B: Cumulative question words: chapters 1 to 12. Chapter 12 adds no new question word."
+   }
+  ],
+  "key": [
+   {
+    "en": "Answer keys are on each component. Japanese text awaits native review."
+   },
+   {
+    "en": "Standard forms first; spoken forms are labelled. ber- verbs are taught as whole ledger forms, each with its root; no meN- verb (chapter 11) and no suffixed verb form (chapter 12)."
+   }
+  ]
+ },
+ "opener": {
+  "id": "opener",
+  "title": {
+   "en": "Chapter opener",
+   "ja": "導入"
+  },
+  "block": "A",
+  "minutes": 5,
+  "explain": {
+   "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+   "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+  },
+  "sections": [
+   {
+    "heading": {
+     "en": "12A · Setting and recall",
+     "ja": "12A・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from chapters 8 and 11: say two requests with «Tolong» and the plain root (for example «Tolong semak draf ini»), and two things you do with a meN- verb at the office.",
+      "ja": "第8章と第11章の復習：語根を使った «Tolong» の依頼を二つ、meN- の動詞で職場でしていることを二つ言いましょう（例：«Tolong semak draf ini»）。"
+     },
+     {
+      "en": "Recall prompt: «Tolong …» (check this draft) «Siapa yang menghantar fail itu?» «Saya mahu menyewa …»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "12A · Classroom and home learning",
+     "ja": "12A・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c12 (frames ms-c12-f01 and ms-c12-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c12（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 12 cards for this unit (the 24 cards ms-c12-001 to ms-c12-024 (the card ms-c12-024 «nombor tracking» is recognise only)) and the frames ms-c12-f01, f02 and f03.",
+      "ja": "授業後：このユニットの第12章のカード（24枚：ms-c12-001〜ms-c12-024。ms-c12-024 «nombor tracking» は聞いて分かればよい）と文型 f01・f02・f03。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "12B · Setting and recall",
+     "ja": "12B・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from unit 12A: say two requests with a ‹-kan› verb («Tolong simpankan …», «Boleh tunjukkan …?») and one with the plain root.",
+      "ja": "12Aの復習：‹-kan› の動詞を使った依頼を二つ、語根だけの依頼を一つ言いましょう。"
+     },
+     {
+      "en": "Recall prompt: «Tolong …» (keep this parcel) «Boleh …?» (show the message) «Saya mahu ambil …»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "12B · Classroom and home learning",
+     "ja": "12B・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c12 (frames ms-c12-f01 and ms-c12-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c12（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 12 cards for this unit (the 25 cards ms-c12-025 to ms-c12-045 and ms-c12-046 to ms-c12-049) and the frames ms-c12-f04, f05, f06 and f01.",
+      "ja": "授業後：このユニットの第12章のカード（25枚：ms-c12-025〜ms-c12-045 と ms-c12-046〜ms-c12-049）と文型 f04・f05・f06・f01。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "12A: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "12A: Recall answers: e.g. «Tolong semak draf ini.» «Tolong buka pintu.» «Puan Aini membaca emel itu.» «Saya menghantar fail itu ke Osaka.» Then show the new step: the same roots with ‹-kan› when the favour is for someone («Tolong bukakan pintu»)."
+   },
+   {
+    "en": "12B: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "12B: Recall answers: e.g. «Tolong simpankan bungkusan ini.» «Boleh tunjukkan mesej itu?» «Tolong tutup pintu itu.» Then show the new step: the other suffix, ‹-i›, and the same ‹-kan› verbs for things in the home."
+   }
+  ]
+ },
+ "grammar": {
+  "id": "grammar",
+  "title": {
+   "en": "Pattern and grammar focus",
+   "ja": "文型と文法"
+  },
+  "block": "A",
+  "minutes": 20,
+  "explain": {
+   "en": "Practise the questions and answers aloud first, then read the explanation.",
+   "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+  },
+  "key": [
+   {
+    "en": "12A: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "12A: Pattern IDs are the Kata-Kata chapter 12 frames f01, f02 and f03 (f04, f05 and f06 are unit 12B; f01 returns there). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "12A: Pattern 1: «Tolong» + a ‹-kan› verb + the thing. If a learner says «Tolong simpan bungkusan ini», accept it as everyday speech and model «simpankan». Write the root and the suffix side by side on the board («hantar» + ‹-kan›) and let the class find the double k in «letakkan» and «tunjukkan»."
+   },
+   {
+    "en": "12A: Pattern 2: «Boleh» + a ‹-kan› verb + the thing. Check that the thing follows the verb with nothing between them. The answer «Boleh.» or «Maaf, tidak boleh.» is enough."
+   },
+   {
+    "en": "12A: Pattern 3: «ambil» (for yourself) against «ambilkan» (for someone). Check that learners do not put ‹-kan› on «Saya mahu ambil bungkusan»."
+   },
+   {
+    "en": "12B: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "12B: Pattern IDs are the Kata-Kata chapter 12 frames f05, f04, f06 and f01 (f01, f02 and f03 are unit 12A; f01 returns here). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "12B: Pattern 1: «Boleh» or «Tolong» + «hubungi» + the person. Check that nothing comes between the verb and the person (no «dengan» and no «kepada»). Accept «Saya hubungi» and «Kami menghubungi» in a reply."
+   },
+   {
+    "en": "12B: Pattern 2: «sedang membaiki» + the thing. Check ‹mem-› before b. Keep «baiki» for a repair and «baik» for good, and do not use «baiki» for correcting a mistake."
+   },
+   {
+    "en": "12B: Pattern 3: «Ada kebocoran / kerosakan di» + the place + «saya». Check «di» before the place."
+   },
+   {
+    "en": "12B: Pattern 4: «Tolong» + a ‹-kan› verb + the thing. Check «matikan» and «hidupkan», and the spelling of «bersihkan». Accept «tutup lampu» and «buka lampu» in speech."
+   }
+  ],
+  "points": [
+   {
+    "id": "ms-c12-g02",
+    "label": {
+     "en": "‹-kan›: do it for someone or make it happen; «Tolong simpankan bungkusan ini»; the plain root is the everyday form"
+    }
+   },
+   {
+    "id": "ms-c12-g03",
+    "label": {
+     "en": "«Boleh» + ‹-kan› verb + the thing: «Boleh tunjukkan mesej itu?»"
+    }
+   },
+   {
+    "id": "ms-c12-g04",
+    "label": {
+     "en": "‹-i›: to or at a person or place; «Boleh hubungi juruteknik?»; ‹meN-› + «hubungi» / «baiki»"
+    }
+   },
+   {
+    "id": "ms-c12-g05",
+    "label": {
+     "en": "The root for yourself, ‹-kan› for someone else: «Saya mahu ambil bungkusan» / «Boleh ambilkan bungkusan saya?»"
+    }
+   },
+   {
+    "id": "ms-c12-g06",
+    "label": {
+     "en": "«Juruteknik sedang membaiki paip»; «baiki», «membaiki» and «gantikan»"
+    }
+   },
+   {
+    "id": "ms-c12-g07",
+    "label": {
+     "en": "Reporting a problem: «Ada kebocoran di siling saya»; «kebocoran», «kerosakan», «aduan», «slot»"
+    }
+   },
+   {
+    "id": "ms-c12-g08",
+    "label": {
+     "en": "Spelling of ‹-kan›: double k in «letakkan» and «tunjukkan»; «berikan» = ‹beri› + ‹-kan›; «bersihkan» = «bersih» + ‹-kan›; ‹pe-›, ‹ke-an› and ‹-an› words as whole words"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "12a-pattern-1",
+    "unit": "12A",
+    "frames": [
+     "ms-c12-f01"
+    ],
+    "qa": [
+     {
+      "a": "Tolong simpankan bungkusan ini.",
+      "b": "Baik, encik. Saya simpankan di pondok pengawal."
+     },
+     {
+      "a": "Tolong hantarkan bungkusan kecil itu ke unit 8-1.",
+      "b": "Baik. Saya hantarkan sekarang."
+     },
+     {
+      "a": "Tolong bukakan pintu itu.",
+      "b": "Baik. Pintu sudah dibuka."
+     },
+     {
+      "a": "Tolong tutupkan pintu itu.",
+      "b": "Baik, saya tutupkan."
+     },
+     {
+      "a": "Tolong letakkan kotak itu di sini.",
+      "b": "Di sini, ya? Baik."
+     },
+     {
+      "a": "Tolong pastikan bungkusan itu tidak basah.",
+      "b": "Baik. Saya letakkan di atas meja."
+     }
+    ],
+    "note": {
+     "en": "‹-kan› goes on the end of a root and gives the verb a new job: do it for someone, or make it happen. «hantar» (send, Dunia, chapter 2) becomes «hantarkan» (send it for me); «simpan» (keep) becomes «simpankan» (keep it for me); «letak» becomes «letakkan» (put it there). A request has «Tolong» first, then the ‹-kan› verb, then the thing: «Tolong simpankan bungkusan ini.» (the Kata-Kata frame). Everyday speech often drops the suffix: «Tolong simpan bungkusan ini», «Tolong tutup pintu itu». Both are correct. This course teaches the ‹-kan› form first, because it shows who the action is for, and you will understand the short form when you hear it. Watch the spelling: two k in «letakkan» and «tunjukkan» (the root ends in k and ‹-kan› starts with k), and «berikan» is ‹beri› + ‹-kan›, not ‹ber-› + «ikan». «Pastikan» means to make sure. The thing follows the verb with no little word for it.",
+     "ja": "‹-kan› は語根の終わりに付いて、動詞に「誰かのためにする」「そうなるようにする」という働きを加えます。«hantar»（送る、Dunia・第2章）は «hantarkan»（送ってあげる）、«simpan»（預かる）は «simpankan»（預かってあげる）、«letak» は «letakkan»（そこに置く）になります。依頼は «Tolong» が先で、次に ‹-kan› の動詞、最後に物：«Tolong simpankan bungkusan ini.»（Kata-Kata の文型）。日常会話では接尾辞を落とすことも多いです：«Tolong simpan bungkusan ini.»、«Tolong tutup pintu itu.» どちらも正しい言い方です。このコースでは、誰のための動作かが分かるので ‹-kan› の形を先に教え、短い形は聞いて分かるようにします。つづりに注意：«letakkan» と «tunjukkan» は k が二つ（語根の終わりの k と ‹-kan› の k）で、«berikan» は ‹beri› ＋ ‹-kan›（‹ber-› ＋ «ikan» ではありません）。«Pastikan» は「確かめる」です。物は動詞のすぐあとに置き、「を」にあたる語はありません。"
+    },
+    "contrast": {
+     "en": "Japanese 〜てください is one pattern for every verb, and 〜てあげる / 〜てくれる says who the action is for. ‹-kan› is closer to 〜てあげる, but it is part of the verb, not a separate word. It is not a politeness ending, so do not put it on every verb: «Tolong baca emel ini» (read this email) takes no ‹-kan›.",
+     "ja": "日本語の「〜てください」はどの動詞にも使える一つの型で、「〜てあげる」「〜てくれる」は誰のための動作かを表します。‹-kan› は「〜てあげる」に近いですが、別の語ではなく動詞の一部です。ていねいさを表す語尾ではないので、どの動詞にも付けてはいけません：«Tolong baca emel ini»（このメールを読んでください）に ‹-kan› は付きません。"
+    }
+   },
+   {
+    "id": "12a-pattern-2",
+    "unit": "12A",
+    "frames": [
+     "ms-c12-f02"
+    ],
+    "qa": [
+     {
+      "a": "Boleh tunjukkan mesej itu?",
+      "b": "Boleh. Ini mesej saya."
+     },
+     {
+      "a": "Boleh ambilkan fail itu?",
+      "b": "Boleh. Fail yang mana?"
+     },
+     {
+      "a": "Boleh belikan kopi untuk saya?",
+      "b": "Boleh. Satu atau dua?"
+     },
+     {
+      "a": "Boleh bawakan beg saya ke lif?",
+      "b": "Boleh. Beg yang kecil ini?"
+     },
+     {
+      "a": "Boleh berikan nombor telefon puan?",
+      "b": "Boleh. Saya tulis di kertas ini."
+     },
+     {
+      "a": "Boleh pulangkan pen saya?",
+      "b": "Maaf, saya lupa. Ini pen encik."
+     }
+    ],
+    "note": {
+     "en": "«Boleh» + a ‹-kan› verb + the thing is the polite question for the same idea: «Boleh tunjukkan mesej itu?» (the Kata-Kata frame) asks for a favour. The answer is «Boleh.» or «Maaf, tidak boleh.», and a short extra word is natural. The suffix says that the favour is for the speaker: «ambilkan» (get it for me), «belikan» (buy it for me), «bawakan» (bring it for me), «berikan» (give it to me), «pulangkan» (give it back). Everyday speech often has the root: «Boleh bagi nombor telefon puan?» («bagi» is the everyday word for «berikan», Dunia, chapter 4). You can put «Tolong» in front for a softer request: «Boleh tolong hantarkan bungkusan kecil itu ke unit 8-1?»",
+     "ja": "«Boleh» ＋ ‹-kan› の動詞 ＋ 物は、同じ内容のていねいな質問です：«Boleh tunjukkan mesej itu?»（Kata-Kata の文型）でお願いをします。答えは «Boleh.» か «Maaf, tidak boleh.» で、短いひとことを足すと自然です。接尾辞は「話し手のために」を表します：«ambilkan»（取ってきて）、«belikan»（買ってきて）、«bawakan»（持ってきて）、«berikan»（渡して）、«pulangkan»（返して）。日常会話では語根だけのこともあります：«Boleh bagi nombor telefon puan?»（«bagi» は «berikan» の日常語、Dunia・第4章）。前に «Tolong» を付けるとやわらかい依頼になります：«Boleh tolong hantarkan bungkusan kecil itu ke unit 8-1?»"
+    },
+    "contrast": {
+     "en": "Japanese 〜てもらえますか is one pattern for every verb. In Malay the favour is in the verb: «tunjukkan» already means 見せてもらえますか in this question. Say «Boleh tunjukkan mesej itu?» and do not add anything for 〜てもらえますか.",
+     "ja": "日本語の「〜てもらえますか」はどの動詞にも使える一つの型です。マレー語ではお願いの気持ちが動詞の中にあります：この質問の «tunjukkan» が「見せて」にあたります。«Boleh tunjukkan mesej itu?» と言い、「〜てもらえますか」にあたる語を足さないでください。"
+    }
+   },
+   {
+    "id": "12a-pattern-3",
+    "unit": "12A",
+    "frames": [
+     "ms-c12-f03"
+    ],
+    "qa": [
+     {
+      "a": "Saya mahu ambil bungkusan. Sudah sampai?",
+      "b": "Sudah, encik. Unit berapa?"
+     },
+     {
+      "a": "Blok B, unit 12-3.",
+      "b": "Ada dua bungkusan di pondok pengawal."
+     },
+     {
+      "a": "Siapa penerima bungkusan ini?",
+      "b": "Penerima Encik Tanaka."
+     },
+     {
+      "a": "Bungkusan kecil itu bukan untuk saya.",
+      "b": "Label itu koyak, tetapi nombor unit ada di sini: Blok A, unit 8-1."
+     },
+     {
+      "a": "Saya tidak ada di rumah. Boleh ambilkan bungkusan saya?",
+      "b": "Boleh. Saya ambilkan petang ini."
+     },
+     {
+      "a": "Bungkusan saya sudah sampai di lobi?",
+      "b": "Belum. Tolong tunggu sekejap."
+     }
+    ],
+    "note": {
+     "en": "To collect something yourself, use the plain root: «Saya mahu ambil bungkusan.» (the Kata-Kata frame). The root is enough because the action is for you and nobody does it on your behalf. When the guard does it for you, the verb takes ‹-kan›: «Boleh ambilkan bungkusan saya?» This is the whole idea of the unit: the same root, with ‹-kan› when the action is for someone else or makes something happen. «Sudah sampai?» asks whether it has arrived. On the label you will read «penerima» (recipient), «nombor penjejakan» (tracking number; spoken «nombor tracking») and the block and unit: «Blok B, unit 12-3.» «Pengawal», «pemilik» and «penerima» are learned as whole words; ‹pe-› words as a family come in Stage 3.",
+     "ja": "自分で受け取るときは語根のままです：«Saya mahu ambil bungkusan.»（Kata-Kata の文型）。動作が自分のためで、誰かが代わりにするわけではないので、語根で十分です。守衛さんがしてくれるときは動詞に ‹-kan› が付きます：«Boleh ambilkan bungkusan saya?» これがこのユニットの中心です：同じ語根に、他の人のための動作やそうなるようにする動作のとき ‹-kan› が付きます。«Sudah sampai?» は「もう届いていますか」とたずねます。ラベルでは «penerima»（受取人）、«nombor penjejakan»（追跡番号、話し言葉は «nombor tracking»）、棟と部屋番号を読みます：«Blok B, unit 12-3.» «Pengawal»・«pemilik»・«penerima» は一語として覚えます。‹pe-› の語を仲間として習うのは第3段階です。"
+    },
+    "contrast": {
+     "en": "Japanese 受け取りたいのですが and 取ってきてください both use 取る. Malay separates them: «ambil» when you do it, «ambilkan» when you ask someone to do it for you.",
+     "ja": "日本語では「受け取りたいのですが」も「取ってきてください」も「取る」を使います。マレー語は分けます：自分でするなら «ambil»、誰かにしてもらうなら «ambilkan» です。"
+    }
+   },
+   {
+    "id": "12b-pattern-1",
+    "unit": "12B",
+    "frames": [
+     "ms-c12-f05"
+    ],
+    "qa": [
+     {
+      "a": "Boleh hubungi juruteknik?",
+      "b": "Boleh. Saya hubungi sekarang."
+     },
+     {
+      "a": "Boleh hubungi pejabat pengurusan?",
+      "b": "Boleh. Nombor telefon ada di sini."
+     },
+     {
+      "a": "Juruteknik sudah dihubungi?",
+      "b": "Sudah. Juruteknik sudah dihubungi."
+     },
+     {
+      "a": "Tolong hubungi saya sebelum juruteknik sampai.",
+      "b": "Baik. Saya hubungi encik."
+     },
+     {
+      "a": "Awak sudah menghubungi pemilik unit itu?",
+      "b": "Belum. Saya akan menelefon dia petang ini."
+     },
+     {
+      "a": "Kami akan menghubungi juruteknik.",
+      "b": "Terima kasih. Bila juruteknik boleh datang?"
+     }
+    ],
+    "note": {
+     "en": "‹-i› goes on the end of a root and points the action at a person or a place: «hubungi» is ‹hubung› + ‹-i›, and it means to get in touch with someone. The person follows the verb directly, with no little word between them: «Boleh hubungi juruteknik?» (the Kata-Kata frame), not a word like «dengan» before the person. On notices you read «Sila hubungi pejabat pengurusan.» With ‹meN-› in front, «hubungi» becomes «menghubungi» (‹meng-› before h): «Kami akan menghubungi juruteknik.» Choose the form by the sentence: after «Tolong», «Boleh» or «Sila», and in a first-person reply («Saya hubungi sekarang.»), use «hubungi»; after a doer such as «kami» or «pejabat pengurusan», or after «sudah», «belum», «sedang» or «akan», use «menghubungi». This is the same rule as for the ‹-kan› verbs. «menelefon» (chapter 11) means to phone, and «hubungi» does not say how you get in touch. The suffix ‹-i› does not mean the same as ‹-kan›: ‹-i› is to or at a person or place, ‹-kan› is for someone or to make it happen.",
+     "ja": "‹-i› は語根の終わりに付いて、動作を人や場所に向けます：«hubungi» は ‹hubung› ＋ ‹-i› で、誰かと連絡を取るという意味です。人は動詞のすぐあとに置き、間に小さな語は入りません：«Boleh hubungi juruteknik?»（Kata-Kata の文型）。「に」にあたる語は入りません。掲示では «Sila hubungi pejabat pengurusan.» と読みます。前に ‹meN-› が付くと «hubungi» は «menghubungi»（h の前は ‹meng-›）になります：«Kami akan menghubungi juruteknik.» 使い分けは文で決まります：«Tolong»・«Boleh»・«Sila» のあと、また一人称の返事（«Saya hubungi sekarang.»）では «hubungi»、«kami» や «pejabat pengurusan» のような動作主のあと、また «sudah»・«belum»・«sedang»・«akan» のあとでは «menghubungi» を使います。‹-kan› の動詞と同じ規則です。«menelefon»（第11章）は電話をかけることで、«hubungi» は連絡の手段を言いません。‹-i› と ‹-kan› は同じではありません：‹-i› は人や場所へ向かう動作、‹-kan› は誰かのため・そうなるようにする動作です。"
+    },
+    "contrast": {
+     "en": "Japanese 連絡する takes に: 技術者に連絡する. Malay has no に-word after «hubungi»: the person follows the verb directly. Do not add «kepada» or «dengan».",
+     "ja": "日本語の「連絡する」は「技術者に連絡する」のように「に」を取ります。マレー語の «hubungi» のあとには「に」にあたる語がなく、人は動詞のすぐあとに来ます。«kepada» や «dengan» を足さないでください。"
+    }
+   },
+   {
+    "id": "12b-pattern-2",
+    "unit": "12B",
+    "frames": [
+     "ms-c12-f04"
+    ],
+    "qa": [
+     {
+      "a": "Juruteknik sedang membaiki paip.",
+      "b": "Paip yang mana?"
+     },
+     {
+      "a": "Juruteknik sedang membaiki apa?",
+      "b": "Dia sedang membaiki paip bilik air saya."
+     },
+     {
+      "a": "Paip itu sudah dibaiki?",
+      "b": "Sudah. Paip itu sudah dibaiki oleh juruteknik."
+     },
+     {
+      "a": "Tolong baiki paip ini.",
+      "b": "Baik. Saya baiki sekarang."
+     },
+     {
+      "a": "Kontraktor sudah membaiki siling itu?",
+      "b": "Belum. Kontraktor akan membaiki siling itu esok."
+     },
+     {
+      "a": "Bila juruteknik boleh membaiki paip itu?",
+      "b": "Ada slot petang ini, pukul tiga."
+     }
+    ],
+    "note": {
+     "en": "«baiki» is «baik» + ‹-i›. It looks like «baik» (good) but means to repair. With ‹meN-› in front, ‹mem-› before b gives «membaiki»: «Juruteknik sedang membaiki paip.» (the Kata-Kata frame). «sedang» goes in front of the verb, as in chapter 11. A request uses the root form: «Tolong baiki paip ini.» This course uses «baiki» and «membaiki» for a repair in Malaysian Malay. «Gantikan» («ganti» + ‹-kan›) means to replace something: «Tolong gantikan lampu itu.», and «ganti» alone means to replace or to stand in for someone. Notice that the doer comes first and the thing follows the verb: «Juruteknik membaiki paip.»",
+     "ja": "«baiki» は «baik» ＋ ‹-i› です。«baik»（良い）に似ていますが、修理するという意味です。前に ‹meN-› が付き、b の前は ‹mem-› なので «membaiki» になります：«Juruteknik sedang membaiki paip.»（Kata-Kata の文型）。«sedang» は第11章と同じく動詞の前に置きます。依頼は語根の形です：«Tolong baiki paip ini.» このコースでは、マレーシアのマレー語として «baiki»・«membaiki» を使います。«Gantikan»（«ganti» ＋ ‹-kan›）は何かを取り替えることで、«Tolong gantikan lampu itu.»、«ganti» だけなら取り替える・誰かの代わりをするです。動作主が先で、物は動詞のすぐあとに来ることに注意：«Juruteknik membaiki paip.»"
+    },
+    "contrast": {
+     "en": "Japanese 直す and 修理する both fit «membaiki». But 直す also covers correcting a mistake, and Malay does not use «baiki» for that. Do not mix it up with «baik» (good).",
+     "ja": "日本語の「直す」「修理する」はどちらも «membaiki» にあたります。ただし「直す」は間違いを直す意味でも使いますが、マレー語ではその意味に «baiki» は使いません。«baik»（良い）と混同しないでください。"
+    }
+   },
+   {
+    "id": "12b-pattern-3",
+    "unit": "12B",
+    "frames": [
+     "ms-c12-f06"
+    ],
+    "qa": [
+     {
+      "a": "Ada kebocoran di siling saya.",
+      "b": "Siling bilik air atau siling dapur?"
+     },
+     {
+      "a": "Ada kebocoran di siling bilik air saya.",
+      "b": "Air turun dari siling atau dari paip?"
+     },
+     {
+      "a": "Ada kerosakan di paip dapur saya.",
+      "b": "Kami akan menghubungi juruteknik."
+     },
+     {
+      "a": "Saya Tanaka, Blok B, unit 12-3.",
+      "b": "Selamat pagi, Encik Tanaka. Apa aduan encik?"
+     },
+     {
+      "a": "Encik sudah melaporkan kebocoran itu?",
+      "b": "Sudah. Saya melaporkan kebocoran itu kepada pengurus."
+     },
+     {
+      "a": "Bila juruteknik boleh datang?",
+      "b": "Ada slot petang ini, pukul tiga. Boleh?"
+     }
+    ],
+    "note": {
+     "en": "To report a problem in your own home, say what is wrong and where: «Ada kebocoran di siling saya.» (the Kata-Kata frame). «kebocoran» (a leak) and «kerosakan» (damage, a fault) are learned as whole words, as are «aduan» (a complaint or problem report) and «tempahan» (a booking). Start the call with your name, block and unit, as «Encik» Tanaka does. The office answers with a question and then a request: «Tolong matikan lampu itu dulu.» and gives you a «slot» with the technician («juruteknik») or the contractor («kontraktor»). Say the place after «di»: «di siling bilik air saya», «di paip dapur saya».",
+     "ja": "自分の家の問題を伝えるときは、何がどこでおかしいかを言います：«Ada kebocoran di siling saya.»（Kata-Kata の文型）。«kebocoran»（水漏れ）と «kerosakan»（故障・破損）は一語として覚え、«aduan»（苦情・問題の報告）と «tempahan»（予約）も同じです。田中さんのように、まず名前・棟・部屋番号を言って電話を始めます。事務所は質問のあとに依頼で答えます：«Tolong matikan lampu itu dulu.» そして技術者（«juruteknik»）か業者（«kontraktor»）の «slot» を教えてくれます。場所は «di» のあとに言います：«di siling bilik air saya»、«di paip dapur saya»。"
+    },
+    "contrast": {
+     "en": "Japanese 〜が漏れています uses the verb 漏れる. Malay says «Ada kebocoran» (there is a leak), with «ada» and a noun, and «di» for the place. Do not look for a verb meaning to leak.",
+     "ja": "日本語の「水漏れしています」は動詞を使いますが、マレー語は «Ada kebocoran»（水漏れがある）のように «ada» と名詞を使い、場所は «di» で言います。漏れるという動詞を探さないでください。"
+    }
+   },
+   {
+    "id": "12b-pattern-4",
+    "unit": "12B",
+    "frames": [
+     "ms-c12-f01"
+    ],
+    "qa": [
+     {
+      "a": "Tolong matikan lampu itu dulu.",
+      "b": "Baik, saya matikan sekarang."
+     },
+     {
+      "a": "Tolong hidupkan kipas itu.",
+      "b": "Baik. Saya hidupkan kipas sekarang."
+     },
+     {
+      "a": "Tolong bersihkan lantai itu.",
+      "b": "Baik. Lantai itu basah. Saya bersihkan sekarang."
+     },
+     {
+      "a": "Tolong kosongkan meja itu dan bukakan tingkap.",
+      "b": "Baik, saya kosongkan dulu."
+     },
+     {
+      "a": "Tolong isikan borang aduan ini.",
+      "b": "Baik. Saya isi sekarang."
+     },
+     {
+      "a": "Tolong perlahankan muzik itu.",
+      "b": "Maaf. Saya perlahankan sekarang."
+     }
+    ],
+    "note": {
+     "en": "These are the ‹-kan› verbs of 12A again, now for things in the home: «matikan» (switch off), «hidupkan» (switch on), «bersihkan» (clean), «kosongkan» (empty), «isikan» (fill in) and «perlahankan» (lower, slow down). Each is a root with ‹-kan›: ‹mati› + ‹-kan›, ‹hidup› + ‹-kan›, «bersih» (chapter 6) + ‹-kan› (it is «bersih» + ‹-kan›, not ‹ber-› + ‹sih›), «kosong» (chapter 3) + ‹-kan›, «isi» (Dunia, chapter 3) + ‹-kan›, «perlahan» (chapter 6) + ‹-kan›. Everyday speech: «tutup lampu» for «matikan lampu» and «buka lampu» for «hidupkan lampu» (also for the aircon); «Sila isi borang ini» for «isikan». Both forms are correct; teach the ‹-kan› form first and recognise the everyday one.",
+     "ja": "12A の ‹-kan› の動詞が、今度は家の中の物に使われます：«matikan»（消す）、«hidupkan»（つける）、«bersihkan»（きれいにする）、«kosongkan»（空にする）、«isikan»（記入する）、«perlahankan»（小さくする・ゆっくりにする）。どれも語根に ‹-kan› が付いた形です：‹mati› ＋ ‹-kan›、‹hidup› ＋ ‹-kan›、«bersih»（第6章）＋ ‹-kan›（«bersih» ＋ ‹-kan› で、‹ber-› ＋ ‹sih› ではありません）、«kosong»（第3章）＋ ‹-kan›、«isi»（Dunia・第3章）＋ ‹-kan›、«perlahan»（第6章）＋ ‹-kan›。日常会話では «matikan lampu» の代わりに «tutup lampu»、«hidupkan lampu» の代わりに «buka lampu»（エアコンも同じ）、«isikan» の代わりに «Sila isi borang ini» と言います。どちらも正しいので、‹-kan› の形を先に教え、日常の形は聞いて分かるようにします。"
+    },
+    "contrast": {
+     "en": "Japanese uses one verb for each: 消す, つける, 掃除する. In Malay the suffix does the work: «matikan» is \"make it dead\", «hidupkan» is \"make it alive\". The meaning of ‹-kan› here is cause: you make something happen.",
+     "ja": "日本語では「消す」「つける」「掃除する」とそれぞれ別の動詞を使います。マレー語では接尾辞が働きます：«matikan» は「死んだ状態にする」、«hidupkan» は「生きた状態にする」です。ここでの ‹-kan› の意味は「そうなるようにする」です。"
+    }
+   }
+  ]
+ },
+ "examples": {
+  "id": "examples",
+  "title": {
+   "en": "Vocabulary focus",
+   "ja": "単語"
+  },
+  "block": "A",
+  "minutes": 10,
+  "explain": {
+   "en": "Learn and use the core words; recognise the listening-only words; the revision words come from earlier chapters.",
+   "ja": "基本語は覚えて使います。「聞いて分かる」の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+  },
+  "key": [
+   {
+    "en": "12A: 23 new core entries, 1 recognition entries and 33 revision entries."
+   },
+   {
+    "en": "12A: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "12A: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "12A: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   },
+   {
+    "en": "12B: 25 new core entries, 0 recognition entries and 31 revision entries."
+   },
+   {
+    "en": "12B: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "12B: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "12B: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   }
+  ],
+  "groups": [
+   {
+    "title": {
+     "en": "Core words · For someone, or to make it happen",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-001",
+      "ms": "Tolong hantarkan bungkusan kecil itu ke unit 8-1."
+     },
+     {
+      "card": "ms-c12-002",
+      "ms": "Tolong simpankan bungkusan ini.",
+      "label": {
+       "en": "everyday: «Tolong simpan bungkusan ini.»"
+      }
+     },
+     {
+      "card": "ms-c12-003",
+      "ms": "Boleh ambilkan fail itu?"
+     },
+     {
+      "card": "ms-c12-004",
+      "ms": "Boleh belikan kopi untuk saya?"
+     },
+     {
+      "card": "ms-c12-005",
+      "ms": "Boleh bawakan beg saya ke lif?"
+     },
+     {
+      "card": "ms-c12-006",
+      "ms": "Tolong tutupkan pintu itu."
+     },
+     {
+      "card": "ms-c12-007",
+      "ms": "Boleh bukakan pintu itu?"
+     },
+     {
+      "card": "ms-c12-008",
+      "ms": "Tolong letakkan beg di sini."
+     },
+     {
+      "card": "ms-c12-009",
+      "ms": "Tolong pulangkan buku itu."
+     },
+     {
+      "card": "ms-c12-010",
+      "ms": "Boleh berikan nombor telefon puan?",
+      "label": {
+       "en": "everyday: «Boleh bagi nombor telefon puan?»"
+      }
+     },
+     {
+      "card": "ms-c12-011",
+      "ms": "Boleh tunjukkan mesej itu?"
+     },
+     {
+      "card": "ms-c12-012",
+      "ms": "Tolong pastikan bungkusan itu tidak basah."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Core words · The guardhouse",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-013",
+      "ms": "Pengawal menyimpan bungkusan di pondok pengawal."
+     },
+     {
+      "card": "ms-c12-016",
+      "ms": "Bungkusan kecil itu ada di pondok pengawal."
+     },
+     {
+      "card": "ms-c12-015",
+      "ms": "Pejabat pengurusan ada di tingkat satu."
+     },
+     {
+      "card": "ms-c12-017",
+      "ms": "Pemilik unit itu belum ada di rumah."
+     },
+     {
+      "card": "ms-c12-014",
+      "ms": "Blok B, unit 12-3."
+     },
+     {
+      "card": "ms-c12-023",
+      "ms": "Blok A, unit 8-1."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Core words · The parcel",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-018",
+      "ms": "Label ini koyak, tetapi nombor unit ada di sini."
+     },
+     {
+      "card": "ms-c12-019",
+      "ms": "Penerima Encik Tanaka."
+     },
+     {
+      "card": "ms-c12-020",
+      "ms": "Nombor penjejakan ada dalam mesej ini.",
+      "label": {
+       "en": "spoken: «nombor tracking»"
+      }
+     },
+     {
+      "card": "ms-c12-021",
+      "ms": "Bungkusan besar itu ada di lobi."
+     },
+     {
+      "card": "ms-c12-022",
+      "ms": "Kotak itu koyak."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "To recognise · Spoken partner of «nombor penjejakan»",
+     "ja": "聞いて分かればよい"
+    },
+    "items": [
+     {
+      "card": "ms-c12-024",
+      "ms": "Nombor tracking ada dalam mesej ini.",
+      "label": {
+       "en": "spoken; written and formal: «nombor penjejakan»"
+      }
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The roots of the ‹-kan› verbs"
+    },
+    "items": [
+     {
+      "card": "ms-d-pejabat-pagi-06",
+      "ms": "Saya hantarkan bungkusan itu sekarang.",
+      "label": {
+       "en": "«hantar» → «hantarkan»"
+      }
+     },
+     {
+      "card": "ms-d-pejabat-pagi-07",
+      "ms": "Saya simpankan bungkusan itu di pondok pengawal.",
+      "label": {
+       "en": "«simpan» → «simpankan»"
+      }
+     },
+     {
+      "card": "ms-d-hari-tanaka-11",
+      "ms": "Saya mahu ambil bungkusan.",
+      "label": {
+       "en": "«ambil» → «ambilkan»"
+      }
+     },
+     {
+      "card": "ms-d-hari-tanaka-13",
+      "ms": "Saya bawa bungkusan besar ini ke atas.",
+      "label": {
+       "en": "«bawa» → «bawakan»"
+      }
+     },
+     {
+      "card": "ms-d-hari-tanaka-14",
+      "ms": "Tolong buka pintu itu.",
+      "label": {
+       "en": "«buka» → «bukakan»"
+      }
+     },
+     {
+      "card": "ms-d-hari-tanaka-15",
+      "ms": "Tolong tutup pintu itu.",
+      "label": {
+       "en": "«tutup» → «tutupkan»"
+      }
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-11",
+      "ms": "Letak beg di sini.",
+      "label": {
+       "en": "«letak» → «letakkan»"
+      }
+     },
+     {
+      "card": "ms-d-hari-tanaka-12",
+      "ms": "bagi"
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The parcel and the building"
+    },
+    "items": [
+     {
+      "card": "ms-d-bank-pos-13",
+      "ms": "Ada dua bungkusan di pondok pengawal."
+     },
+     {
+      "card": "ms-c11-039",
+      "ms": "Nombor penjejakan ada dalam mesej ini."
+     },
+     {
+      "card": "ms-c08-020",
+      "ms": "Kotak besar itu berat."
+     },
+     {
+      "card": "ms-c08-034",
+      "ms": "Surat itu untuk Puan Siti."
+     },
+     {
+      "card": "ms-c04-050",
+      "ms": "Bungkusan saya sudah sampai?"
+     },
+     {
+      "card": "ms-c05-031",
+      "ms": "Bungkusan kecil itu bukan untuk encik."
+     },
+     {
+      "card": "ms-c05-030",
+      "ms": "Bungkusan besar ini untuk encik."
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-02",
+      "ms": "Tolong bukakan pintu itu."
+     },
+     {
+      "card": "ms-c07-038",
+      "ms": "Lif di sebelah kiri."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Asking politely"
+    },
+    "items": [
+     {
+      "card": "ms-c08-042",
+      "ms": "Tolong simpankan bungkusan ini."
+     },
+     {
+      "card": "ms-c02-041",
+      "ms": "Boleh tunjukkan mesej itu?"
+     },
+     {
+      "card": "ms-c09-025",
+      "ms": "Sila tunjukkan mesej dan nombor penjejakan."
+     },
+     {
+      "card": "ms-c05-007",
+      "ms": "Label ini koyak, tetapi nombor unit ada di sini."
+     },
+     {
+      "card": "ms-c01-028",
+      "ms": "Tolong hubungi pemilik unit itu nanti."
+     },
+     {
+      "card": "ms-c01-023",
+      "ms": "Saya simpankan bungkusan itu di pondok pengawal dulu."
+     },
+     {
+      "card": "ms-c04-074",
+      "ms": "Tolong tunggu sekejap."
+     },
+     {
+      "card": "ms-c01-016",
+      "ms": "Terima kasih, encik."
+     },
+     {
+      "card": "ms-c01-018",
+      "ms": "Maaf, label itu koyak."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah menyimpan bungkusan itu."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Saya belum membuka pintu itu."
+     },
+     {
+      "card": "ms-c04-035",
+      "ms": "Saya sedang membawa bungkusan itu ke lif."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Saya akan menghantar bungkusan itu petang ini."
+     },
+     {
+      "card": "ms-c04-041",
+      "ms": "Pengawal baru membuka pintu itu."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Saya masih tunggu bungkusan itu."
+     },
+     {
+      "card": "ms-c04-007",
+      "ms": "Sekarang saya hantarkan bungkusan itu."
+     }
+    ],
+    "unit": "12A"
+   },
+   {
+    "title": {
+     "en": "Core words · The leak and the report",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-035",
+      "ms": "Ada kebocoran di siling saya."
+     },
+     {
+      "card": "ms-c12-038",
+      "ms": "Air turun dari siling."
+     },
+     {
+      "card": "ms-c12-037",
+      "ms": "Juruteknik sedang membaiki paip."
+     },
+     {
+      "card": "ms-c12-041",
+      "ms": "Ada kerosakan di paip dapur saya."
+     },
+     {
+      "card": "ms-c12-042",
+      "ms": "Saya isi borang aduan sekarang."
+     },
+     {
+      "card": "ms-c12-036",
+      "ms": "Boleh hubungi juruteknik?"
+     },
+     {
+      "card": "ms-c12-039",
+      "ms": "Kami akan menghubungi kontraktor."
+     },
+     {
+      "card": "ms-c12-040",
+      "ms": "Ada slot petang ini, pukul tiga."
+     },
+     {
+      "card": "ms-c12-046",
+      "ms": "Saya melaporkan kebocoran itu kepada pengurus."
+     },
+     {
+      "card": "ms-c12-047",
+      "ms": "Tolong simpankan salinan borang itu."
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Core words · Repair and contact",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-025",
+      "ms": "Tolong baiki paip ini.",
+      "label": {
+       "en": "same spelling as «baik», a different meaning"
+      }
+     },
+     {
+      "card": "ms-c12-026",
+      "ms": "Juruteknik sedang membaiki paip."
+     },
+     {
+      "card": "ms-c12-027",
+      "ms": "Boleh hubungi juruteknik?",
+      "label": {
+       "en": "everyday on notices: «Sila hubungi pejabat pengurusan.»"
+      }
+     },
+     {
+      "card": "ms-c12-028",
+      "ms": "Kami akan menghubungi juruteknik."
+     },
+     {
+      "card": "ms-c12-045",
+      "ms": "Tolong ganti lampu itu.",
+      "label": {
+       "en": "also «gantikan»; for a plan: «Kontraktor akan menukar paip itu.»"
+      }
+     },
+     {
+      "card": "ms-c12-043",
+      "ms": "Tolong gantikan lampu itu."
+     },
+     {
+      "card": "ms-c12-029",
+      "ms": "Tempahan slot juruteknik ada di pejabat pengurusan."
+     },
+     {
+      "card": "ms-c12-048",
+      "ms": "Juruteknik sudah dihubungi."
+     },
+     {
+      "card": "ms-c12-049",
+      "ms": "Paip itu sudah dibaiki."
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Core words · Switch, empty, clean, fill",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c12-030",
+      "ms": "Tolong isikan borang ini.",
+      "label": {
+       "en": "everyday: «Sila isi borang ini.»"
+      }
+     },
+     {
+      "card": "ms-c12-031",
+      "ms": "Tolong kosongkan meja itu."
+     },
+     {
+      "card": "ms-c12-032",
+      "ms": "Tolong hidupkan lampu itu.",
+      "label": {
+       "en": "everyday: «Tolong buka lampu itu.»"
+      }
+     },
+     {
+      "card": "ms-c12-033",
+      "ms": "Tolong matikan lampu itu dulu.",
+      "label": {
+       "en": "everyday: «Tolong tutup lampu itu.»"
+      }
+     },
+     {
+      "card": "ms-c12-034",
+      "ms": "Tolong bersihkan lantai itu."
+     },
+     {
+      "card": "ms-c12-044",
+      "ms": "Tolong perlahankan muzik itu."
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Roots of the ‹-kan› and ‹-i› verbs"
+    },
+    "items": [
+     {
+      "card": "ms-c01-013",
+      "ms": "Baik, saya baiki sekarang.",
+      "label": {
+       "en": "«baik» → «baiki»"
+      }
+     },
+     {
+      "card": "ms-d-bank-pos-03",
+      "ms": "Sila isi borang aduan.",
+      "label": {
+       "en": "«isi» → «isikan»"
+      }
+     },
+     {
+      "card": "ms-c03-001",
+      "ms": "Lantai itu kosong.",
+      "label": {
+       "en": "«kosong» → «kosongkan»"
+      }
+     },
+     {
+      "card": "ms-c06-031",
+      "ms": "Lantai itu bersih.",
+      "label": {
+       "en": "«bersih» → «bersihkan»"
+      }
+     },
+     {
+      "card": "ms-c06-026",
+      "ms": "Tolong bercakap perlahan.",
+      "label": {
+       "en": "«perlahan» → «perlahankan»"
+      }
+     },
+     {
+      "card": "ms-d-telefon-baru-11",
+      "ms": "Lampu itu rosak.",
+      "label": {
+       "en": "«rosak» → «kerosakan»"
+      }
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The home"
+    },
+    "items": [
+     {
+      "card": "ms-d-rumah-ruang-tamu-06",
+      "ms": "Tolong matikan lampu itu dulu."
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-07",
+      "ms": "Tolong matikan kipas itu."
+     },
+     {
+      "card": "ms-d-rumah-bangun-pagi-06",
+      "ms": "Ada kebocoran di siling bilik air saya."
+     },
+     {
+      "card": "ms-c05-053",
+      "ms": "Air turun dari siling atau dari paip?"
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-08",
+      "ms": "Lantai itu basah."
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-03",
+      "ms": "Tolong bukakan tingkap itu."
+     },
+     {
+      "card": "ms-d-dapur-masak-01",
+      "ms": "Paip dapur saya rosak."
+     },
+     {
+      "card": "ms-d-bank-pos-02",
+      "ms": "Saya isi borang aduan sekarang."
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Asking, feelings and place"
+    },
+    "items": [
+     {
+      "card": "ms-c08-042",
+      "ms": "Tolong matikan lampu itu dulu."
+     },
+     {
+      "card": "ms-c02-041",
+      "ms": "Boleh hubungi juruteknik?"
+     },
+     {
+      "card": "ms-c09-025",
+      "ms": "Sila hubungi pejabat pengurusan."
+     },
+     {
+      "card": "ms-c01-028",
+      "ms": "Tolong hubungi pemilik unit itu nanti."
+     },
+     {
+      "card": "ms-c01-023",
+      "ms": "Tolong matikan lampu itu dulu."
+     },
+     {
+      "card": "ms-c06-030",
+      "ms": "Muzik itu bising."
+     },
+     {
+      "card": "ms-c05-041",
+      "ms": "Saya takut lampu itu rosak."
+     },
+     {
+      "card": "ms-c07-018",
+      "ms": "Dari siling, dekat lampu."
+     },
+     {
+      "card": "ms-c11-017",
+      "ms": "Juruteknik akan melihat siling itu."
+     },
+     {
+      "card": "ms-c11-040",
+      "ms": "Saya akan menelefon pejabat pengurusan."
+     }
+    ],
+    "unit": "12B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah menghubungi juruteknik."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Juruteknik belum membaiki paip itu."
+     },
+     {
+      "card": "ms-c04-035",
+      "ms": "Juruteknik sedang membaiki paip."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Kami akan menghubungi juruteknik."
+     },
+     {
+      "card": "ms-c04-007",
+      "ms": "Saya matikan lampu itu sekarang."
+     },
+     {
+      "card": "ms-c04-060",
+      "ms": "Bila juruteknik boleh datang?"
+     },
+     {
+      "card": "ms-c04-003",
+      "ms": "Juruteknik datang pukul tiga."
+     }
+    ],
+    "unit": "12B"
+   }
+  ]
+ },
+ "drills": [
+  {
+   "id": "12a-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Tolong simpankan bungkusan ini.»"
+      },
+      {
+       "prompt": "«Boleh tunjukkan mesej itu?»"
+      },
+      {
+       "prompt": "«Saya mahu ambil bungkusan. Sudah sampai?»"
+      },
+      {
+       "prompt": "«Tolong hantarkan bungkusan kecil itu ke unit 8-1.»"
+      },
+      {
+       "prompt": "«Saya simpankan bungkusan itu di pondok pengawal dulu.»"
+      },
+      {
+       "prompt": "«Tolong letakkan kotak itu di sini.»"
+      },
+      {
+       "prompt": "«Boleh bawakan beg saya ke lif?»"
+      },
+      {
+       "prompt": "«Pemilik unit itu belum ada di rumah.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "then": {
+    "en": "Frame: «Tolong» [«simpankan» / «hantarkan» / «bukakan»] [«bungkusan ini» / «pintu itu» / «fail itu»]."
+   },
+   "key": [
+    {
+     "en": "Read each line twice. The root comes first, then ‹-kan›, then the thing; «Tolong» or «Boleh» is in front."
+    },
+    {
+     "en": "Cover the line and say it from the English: please keep this parcel; can you show me the message?; I would like to collect a parcel, has it arrived?; please deliver the small parcel to unit 8-1; I will keep the parcel in the guardhouse for now; please put the box here; can you bring my bag to the lift?; the owner of that unit is not home yet."
+    }
+   ]
+  },
+  {
+   "id": "12a-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Tolong simpankan bungkusan ini.» (cue: «hantarkan», «surat»)",
+       "answer": "«Tolong hantarkan surat ini.»"
+      },
+      {
+       "prompt": "«Boleh tunjukkan mesej itu?» (cue: «berikan», «nombor telefon»)",
+       "answer": "«Boleh berikan nombor telefon itu?»"
+      },
+      {
+       "prompt": "«Tolong bukakan pintu itu.» (cue: «tutupkan»)",
+       "answer": "«Tolong tutupkan pintu itu.»"
+      },
+      {
+       "prompt": "«Boleh belikan kopi?» (cue: «bawakan», «beg»)",
+       "answer": "«Boleh bawakan beg?»"
+      },
+      {
+       "prompt": "«Saya mahu ambil bungkusan.» (cue: «surat»)",
+       "answer": "«Saya mahu ambil surat.»"
+      },
+      {
+       "prompt": "«Pemilik unit itu belum ada di rumah.» (cue: «jiran saya»)",
+       "answer": "«Jiran saya belum ada di rumah.»"
+      },
+      {
+       "prompt": "«Tolong letakkan kotak itu di sini.» (cue: «beg», «di lobi»)",
+       "answer": "«Tolong letakkan beg itu di lobi.»"
+      },
+      {
+       "prompt": "«Tolong pulangkan pen saya.» (cue: «buku»)",
+       "answer": "«Tolong pulangkan buku saya.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": []
+  },
+  {
+   "id": "12a-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Root to the ‹-kan› form, for someone: «Tolong simpan bungkusan ini.»",
+       "answer": "«Tolong simpankan bungkusan ini.»"
+      },
+      {
+       "prompt": "Root to the ‹-kan› form: «Tolong buka pintu itu.»",
+       "answer": "«Tolong bukakan pintu itu.»"
+      },
+      {
+       "prompt": "Root to the ‹-kan› form: «Tolong ambil fail itu.»",
+       "answer": "«Tolong ambilkan fail itu.»"
+      },
+      {
+       "prompt": "Back to the everyday root: «Tolong tutupkan pintu itu.»",
+       "answer": "«Tolong tutup pintu itu.»"
+      },
+      {
+       "prompt": "Make it a polite question with «Boleh»: «Tunjukkan mesej itu.»",
+       "answer": "«Boleh tunjukkan mesej itu?»"
+      },
+      {
+       "prompt": "Not yet («belum»; change the verb): «Saya simpankan bungkusan itu.»",
+       "answer": "«Saya belum menyimpan bungkusan itu.»"
+      },
+      {
+       "prompt": "Add «sedang» (and change the verb): «Saya bawakan bungkusan itu ke lif.»",
+       "answer": "«Saya sedang membawa bungkusan itu ke lif.»"
+      },
+      {
+       "prompt": "Make the question with «Siapa yang»: «Pengawal menyimpan bungkusan itu.»",
+       "answer": "«Siapa yang menyimpan bungkusan itu?»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": []
+  },
+  {
+   "id": "12a-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Bungkusan itu untuk siapa?» (cue: «Encik» Tanaka)",
+       "answer": "«Bungkusan itu untuk Encik Tanaka.»"
+      },
+      {
+       "prompt": "«Bungkusan kecil itu di mana?» (cue: «pondok pengawal»)",
+       "answer": "«Bungkusan kecil itu di pondok pengawal.»"
+      },
+      {
+       "prompt": "«Unit berapa?» (cue: «Blok B, unit 12-3»)",
+       "answer": "«Blok B, unit 12-3.»"
+      },
+      {
+       "prompt": "«Label itu bagaimana?» (cue: «koyak»)",
+       "answer": "«Label itu koyak.»"
+      },
+      {
+       "prompt": "You hear: «Pengawal menyimpan bungkusan itu di pondok pengawal.» Ask the question («di mana»).",
+       "answer": "«Pengawal menyimpan bungkusan itu di mana?»"
+      },
+      {
+       "prompt": "You hear: «Saya hantarkan bungkusan itu pukul tiga.» Ask the question («pukul berapa»).",
+       "answer": "«Pukul berapa awak menghantar bungkusan itu?»"
+      },
+      {
+       "prompt": "You hear: «Bungkusan besar itu untuk Encik Tanaka.» Ask the question («untuk siapa»).",
+       "answer": "«Bungkusan besar itu untuk siapa?»"
+      },
+      {
+       "prompt": "You hear: «Ada dua bungkusan di lobi.» Ask the question («berapa»).",
+       "answer": "«Berapa bungkusan di lobi?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": []
+  },
+  {
+   "id": "12a-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Bungkusan ini untuk ___?» → «Untuk Encik Tanaka.»",
+       "answer": "«siapa»"
+      },
+      {
+       "prompt": "«Boleh tunjukkan ___?» → «Mesej ini.»",
+       "answer": "«apa»"
+      },
+      {
+       "prompt": "«Unit ___?» → «Unit 12-3.»",
+       "answer": "«berapa»"
+      },
+      {
+       "prompt": "«Pengawal menyimpan bungkusan itu di ___?» → «Di pondok pengawal.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«___ bungkusan itu sampai?» → «Pagi tadi.»",
+       "answer": "«Bila»"
+      },
+      {
+       "prompt": "«___ label ini koyak?» → «Sebab hujan.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Bungkusan ___ untuk encik?» → «Yang besar.»",
+       "answer": "«yang mana»"
+      },
+      {
+       "prompt": "«___ lama awak tunggu di lobi?» → «Lima belas minit.»",
+       "answer": "«Berapa»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 12)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": []
+  },
+  {
+   "id": "12a-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "at the guardhouse",
+       "prompt": "A: «Boleh tunjukkan mesej itu?»  B: «Boleh. Ini nombor penjejakan saya.»  A: ____",
+       "answer": "«Terima kasih. Saya ada nombor itu di sini.»"
+      },
+      {
+       "cue": "in the lobby",
+       "prompt": "A: «Tolong simpankan bungkusan ini.»  B: «Baik. Saya simpankan di pondok pengawal.»  A: ____",
+       "answer": "«Terima kasih, encik.»"
+      },
+      {
+       "cue": "reading a label",
+       "prompt": "A: «Bungkusan ini untuk siapa?»  B: «Untuk Puan Siti, Blok A, unit 8-1.»  A: ____",
+       "answer": "«Baik. Saya hantarkan ke unit itu.»"
+      },
+      {
+       "cue": "at the entrance",
+       "prompt": "A: «Boleh bawakan beg saya ke lif?»  B: «Boleh. Lif di sebelah kiri.»  A: ____",
+       "answer": "«Terima kasih banyak.»"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "12a-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with ‹-kan› verbs"
+   },
+   "block": "B",
+   "unit": "12A",
+   "explain": {
+    "en": "Say the chapter 4 markers and change the bare ‹-kan› verb to the meN- verb («menyimpan», «menghantar», «membawa», «membuka») after a marker.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を言い、‹-kan› の動詞を meN- の動詞（«menyimpan»・«menghantar»・«membawa»・«membuka»）に直します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Saya simpankan bungkusan itu.» (marker: «sudah»)",
+       "answer": "«Saya sudah menyimpan bungkusan itu.»"
+      },
+      {
+       "prompt": "«Pengawal menghantar bungkusan itu.» (marker: «belum»)",
+       "answer": "«Pengawal belum menghantar bungkusan itu.»"
+      },
+      {
+       "prompt": "«Saya bawakan bungkusan itu ke lif.» (marker: «sedang»)",
+       "answer": "«Saya sedang membawa bungkusan itu ke lif.»"
+      },
+      {
+       "prompt": "«Saya hantarkan bungkusan itu petang ini.» (marker: «akan»)",
+       "answer": "«Saya akan menghantar bungkusan itu petang ini.»"
+      },
+      {
+       "prompt": "«Pengawal membuka pintu itu.» (marker: «baru»)",
+       "answer": "«Pengawal baru membuka pintu itu.»"
+      },
+      {
+       "prompt": "«Saya tunggu bungkusan itu.» (marker: «masih»)",
+       "answer": "«Saya masih tunggu bungkusan itu.»"
+      },
+      {
+       "prompt": "Answer «Bungkusan itu sudah sampai?» (marker: «belum»)",
+       "answer": "«Belum. Bungkusan itu belum sampai.»"
+      },
+      {
+       "prompt": "«Pengawal menyimpan bungkusan itu.» (marker: «masih»)",
+       "answer": "«Pengawal masih menyimpan bungkusan itu.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker in brackets. After «sudah», «sedang», «belum», «akan», «baru» or «masih», or with a third-person doer, the bare ‹-kan› verb becomes the meN- verb: «simpankan» → «menyimpan», «hantarkan» → «menghantar»."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g05"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "then": {
+    "en": "«sudah menyimpan» ≈ もう預かった · «belum menghantar» ≈ まだ届けていない · «sedang membawa» ≈ 持っていくところ · «akan menghantar» ≈ 届ける予定 · «baru membuka» ≈ 開けたばかり Japanese changes the verb ending (預かった / 預かっていない); Malay puts the marker in front and uses the meN- verb («menyimpan»), not «simpankan». / 日本語は動詞の語尾が変わります。マレー語はマーカーを前に置き、«simpankan» ではなく meN- の動詞（«menyimpan»）を使います。"
+   },
+   "key": []
+  },
+  {
+   "id": "12a-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "12A",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 12).",
+    "ja": "第1章から第12章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask a neighbour what he is bringing to the lobby. («apa»)",
+       "answer": "«Awak bawa apa ke lobi?»"
+      },
+      {
+       "prompt": "Ask who keeps the parcels. («siapa»)",
+       "answer": "«Siapa yang menyimpan bungkusan?»"
+      },
+      {
+       "prompt": "Ask where the guardhouse is. («di mana»)",
+       "answer": "«Pondok pengawal di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether your parcel has arrived. («Adakah»)",
+       "answer": "«Adakah bungkusan saya sudah sampai?»"
+      },
+      {
+       "prompt": "Ask politely whether you may leave a bag here. («Bolehkah»)",
+       "answer": "«Bolehkah saya letakkan beg di sini?»"
+      },
+      {
+       "prompt": "Ask how many parcels there are. («berapa»)",
+       "answer": "«Ada berapa bungkusan?»"
+      },
+      {
+       "prompt": "Ask when the parcel arrived. («bila»)",
+       "answer": "«Bila bungkusan itu sampai?»"
+      },
+      {
+       "prompt": "Ask what time the parcel arrived. («pukul berapa»)",
+       "answer": "«Pukul berapa bungkusan itu sampai?»"
+      },
+      {
+       "prompt": "Ask on what day the parcel arrives. («hari apa»)",
+       "answer": "«Pada hari apa bungkusan itu sampai?»"
+      },
+      {
+       "prompt": "Ask how you collect a parcel. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana saya ambil bungkusan?» (spoken: «Macam mana saya ambil bungkusan?»)"
+      },
+      {
+       "prompt": "Ask why the label is torn. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa label itu koyak?» / «Mengapa …?» / «Apa sebab …?» «Sebab hujan.» / «Kerana hujan.»"
+      },
+      {
+       "prompt": "Ask which parcel is for you. («yang mana»)",
+       "answer": "«Bungkusan yang mana untuk saya?»"
+      },
+      {
+       "prompt": "Ask where the guard takes the small parcel. («ke mana»)",
+       "answer": "«Pengawal bawa bungkusan kecil itu ke mana?»"
+      },
+      {
+       "prompt": "Ask where the parcel came from. («dari mana»)",
+       "answer": "«Bungkusan ini datang dari mana?»"
+      },
+      {
+       "prompt": "Ask how far the lobby is from the guardhouse. («berapa jauh»)",
+       "answer": "«Berapa jauh lobi dari pondok pengawal?»"
+      },
+      {
+       "prompt": "Ask how long you wait for the parcel. («berapa lama»)",
+       "answer": "«Berapa lama saya tunggu bungkusan itu?»"
+      },
+      {
+       "prompt": "Ask how many boxes are in the lobby. («berapa»)",
+       "answer": "«Ada berapa kotak di lobi?»"
+      },
+      {
+       "prompt": "Ask who brought the parcel. («siapa» with «oleh»)",
+       "answer": "«Bungkusan itu dibawa oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 12: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 12 adds no new question word. The ‹-kan› verbs fit every question you know: «Siapa yang menyimpan bungkusan itu?», «Bungkusan itu untuk siapa?», «Unit berapa?», «Bila bungkusan itu sampai?», «Berapa lama awak tunggu?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "key": []
+  },
+  {
+   "id": "12b-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Boleh hubungi juruteknik?»"
+      },
+      {
+       "prompt": "«Juruteknik sedang membaiki paip.»"
+      },
+      {
+       "prompt": "«Ada kebocoran di siling saya.»"
+      },
+      {
+       "prompt": "«Tolong matikan lampu itu dulu.»"
+      },
+      {
+       "prompt": "«Kami akan menghubungi juruteknik.»"
+      },
+      {
+       "prompt": "«Ada slot petang ini, pukul tiga.»"
+      },
+      {
+       "prompt": "«Tolong hubungi saya sebelum juruteknik sampai.»"
+      },
+      {
+       "prompt": "«Saya isi borang aduan sekarang.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "then": {
+    "en": "Frame: «Boleh» [«hubungi» / «baiki» / «matikan»] [«juruteknik» / «paip itu» / «lampu itu»]?"
+   },
+   "key": [
+    {
+     "en": "Read each line twice. «Boleh» or «Tolong» first, then the verb, then the person or the thing; «hubungi» takes the person directly."
+    },
+    {
+     "en": "Cover the line and say it from the English: can you contact the technician?; the technician is repairing the pipe; there is a leak in my ceiling; please switch that light off first; we will contact the technician; there is a slot this afternoon at three; please contact me before the technician arrives; I am filling in the complaint form now."
+    }
+   ]
+  },
+  {
+   "id": "12b-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Boleh hubungi juruteknik?» (cue: «kontraktor»)",
+       "answer": "«Boleh hubungi kontraktor?»"
+      },
+      {
+       "prompt": "«Juruteknik sedang membaiki paip.» (cue: «kontraktor», «siling»)",
+       "answer": "«Kontraktor sedang membaiki siling.»"
+      },
+      {
+       "prompt": "«Ada kebocoran di siling saya.» (cue: «kerosakan», «paip dapur»)",
+       "answer": "«Ada kerosakan di paip dapur saya.»"
+      },
+      {
+       "prompt": "«Tolong matikan lampu itu.» (cue: «hidupkan», «kipas»)",
+       "answer": "«Tolong hidupkan kipas itu.»"
+      },
+      {
+       "prompt": "«Tolong bersihkan lantai itu.» (cue: «kosongkan», «meja»)",
+       "answer": "«Tolong kosongkan meja itu.»"
+      },
+      {
+       "prompt": "«Kami akan menghubungi juruteknik.» (cue: «pemilik unit itu»)",
+       "answer": "«Kami akan menghubungi pemilik unit itu.»"
+      },
+      {
+       "prompt": "«Tolong gantikan lampu itu.» (cue: «perlahankan», «muzik»)",
+       "answer": "«Tolong perlahankan muzik itu.»"
+      },
+      {
+       "prompt": "«Ada slot petang ini.» (cue: «esok pagi»)",
+       "answer": "«Ada slot esok pagi.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "12b-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Request to question: «Hubungi juruteknik.» (with «Boleh»)",
+       "answer": "«Boleh hubungi juruteknik?»"
+      },
+      {
+       "prompt": "Standard to everyday: «Tolong matikan lampu itu.» (with «tutup»)",
+       "answer": "«Tolong tutup lampu itu.»"
+      },
+      {
+       "prompt": "Everyday to standard: «Tolong isi borang ini.» (with «isikan»)",
+       "answer": "«Tolong isikan borang ini.»"
+      },
+      {
+       "prompt": "Add «sudah» (and change the verb): «Saya hubungi juruteknik.»",
+       "answer": "«Saya sudah menghubungi juruteknik.»"
+      },
+      {
+       "prompt": "Add «sedang»: «Juruteknik membaiki paip.»",
+       "answer": "«Juruteknik sedang membaiki paip.»"
+      },
+      {
+       "prompt": "Not yet («belum»): «Kontraktor membaiki siling itu.»",
+       "answer": "«Kontraktor belum membaiki siling itu.»"
+      },
+      {
+       "prompt": "Make the question with «Siapa yang»: «Pejabat pengurusan menghubungi juruteknik.»",
+       "answer": "«Siapa yang menghubungi juruteknik?»"
+      },
+      {
+       "prompt": "Add «akan»: «Kami menghubungi kontraktor.»",
+       "answer": "«Kami akan menghubungi kontraktor.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "12b-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Siapa yang sedang membaiki paip?» (cue: «juruteknik»)",
+       "answer": "«Juruteknik yang sedang membaiki paip.»"
+      },
+      {
+       "prompt": "«Ada kebocoran di mana?» (cue: «siling bilik air saya»)",
+       "answer": "«Ada kebocoran di siling bilik air saya.»"
+      },
+      {
+       "prompt": "«Bila juruteknik boleh datang?» (cue: «petang ini, pukul tiga»)",
+       "answer": "«Juruteknik boleh datang petang ini, pukul tiga.»"
+      },
+      {
+       "prompt": "«Air turun dari siling atau dari paip?» (cue: «siling»)",
+       "answer": "«Air turun dari siling.»"
+      },
+      {
+       "prompt": "You hear: «Saya Tanaka, Blok B, unit 12-3.» Ask the question («unit berapa»).",
+       "answer": "«Unit berapa?»"
+      },
+      {
+       "prompt": "You hear: «Kami akan menghubungi juruteknik.» Ask the question («Bila …?»).",
+       "answer": "«Bila kami akan menghubungi juruteknik?»"
+      },
+      {
+       "prompt": "You hear: «Saya takut lampu itu rosak.» Ask the question («kenapa»).",
+       "answer": "«Kenapa awak takut?»"
+      },
+      {
+       "prompt": "You hear: «Ada dua slot.» Ask the question («berapa»).",
+       "answer": "«Ada berapa slot?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "12b-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«___ yang sedang membaiki paip?» → «Juruteknik.»",
+       "answer": "«Siapa»"
+      },
+      {
+       "prompt": "«Ada kebocoran di ___?» → «Di siling bilik air saya.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«___ juruteknik boleh datang?» → «Petang ini.»",
+       "answer": "«Bila»"
+      },
+      {
+       "prompt": "«___ pukul juruteknik datang?» → «Pukul tiga.»",
+       "answer": "«Pukul berapa»"
+      },
+      {
+       "prompt": "«Siapa ___ menghubungi kontraktor?» → «Pejabat pengurusan yang menghubungi kontraktor.»",
+       "answer": "«yang»"
+      },
+      {
+       "prompt": "«___ lampu itu rosak?» → «Sebab air turun dari siling.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Paip ___ rosak?» → «Paip dapur.»",
+       "answer": "«yang mana»"
+      },
+      {
+       "prompt": "«___ lama awak tunggu juruteknik?» → «Satu jam.»",
+       "answer": "«Berapa»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 12)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "12b-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "at the management office",
+       "prompt": "A: «Boleh hubungi juruteknik?»  B: «Boleh. Saya hubungi sekarang.»  A: ____",
+       "answer": "«Terima kasih. Nanti saya hubungi encik.»"
+      },
+      {
+       "cue": "on the phone",
+       "prompt": "A: «Ada kebocoran di siling saya.»  B: «Air turun dari siling atau dari paip?»  A: ____",
+       "answer": "«Dari siling, dekat lampu.»"
+      },
+      {
+       "cue": "in the bathroom",
+       "prompt": "A: «Tolong matikan lampu itu dulu.»  B: «Baik, saya matikan sekarang.»  A: ____",
+       "answer": "«Terima kasih. Saya takut lampu itu rosak.»"
+      },
+      {
+       "cue": "booking a slot",
+       "prompt": "A: «Bila juruteknik boleh datang?»  B: «Ada slot petang ini, pukul tiga.»  A: ____",
+       "answer": "«Boleh. Terima kasih.»"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "12b-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with ‹-kan› and ‹-i› verbs"
+   },
+   "block": "B",
+   "unit": "12B",
+   "explain": {
+    "en": "Say the chapter 4 markers and change the bare ‹-i› verb to the meN- verb («menghubungi», «membaiki», «mengisi») after a marker.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を言い、素の ‹-i› の動詞を meN- の動詞（«menghubungi»・«membaiki»・«mengisi»）に直します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Saya hubungi juruteknik.» (marker: «sudah»)",
+       "answer": "«Saya sudah menghubungi juruteknik.»"
+      },
+      {
+       "prompt": "«Kontraktor membaiki siling itu.» (marker: «belum»)",
+       "answer": "«Kontraktor belum membaiki siling itu.»"
+      },
+      {
+       "prompt": "«Juruteknik membaiki paip.» (marker: «sedang»)",
+       "answer": "«Juruteknik sedang membaiki paip.»"
+      },
+      {
+       "prompt": "«Kami menghubungi kontraktor.» (marker: «akan»)",
+       "answer": "«Kami akan menghubungi kontraktor.»"
+      },
+      {
+       "prompt": "«Saya mengisi borang aduan.» (marker: «baru»)",
+       "answer": "«Saya baru mengisi borang aduan.»"
+      },
+      {
+       "prompt": "«Saya tunggu juruteknik.» (marker: «masih»)",
+       "answer": "«Saya masih tunggu juruteknik.»"
+      },
+      {
+       "prompt": "Answer «Juruteknik sudah sampai?» (marker: «belum»)",
+       "answer": "«Belum. Juruteknik belum sampai.»"
+      },
+      {
+       "prompt": "«Pejabat pengurusan menghubungi juruteknik.» (marker: «sedang»)",
+       "answer": "«Pejabat pengurusan sedang menghubungi juruteknik.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker in brackets. After «sudah», «sedang», «belum», «akan», «baru» or «masih», or with a third-person doer, use «menghubungi» and «membaiki», not the bare «hubungi» and «baiki»."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "then": {
+    "en": "«sudah menghubungi» ≈ もう連絡した · «belum membaiki» ≈ まだ修理していない · «sedang membaiki» ≈ 修理している · «akan menghubungi» ≈ 連絡する予定 · «baru mengisi» ≈ 記入したばかり Japanese changes the verb ending (連絡した / 連絡していない); Malay puts the marker in front and uses the meN- verb («menghubungi»), not the bare «hubungi». / 日本語は動詞の語尾が変わります。マレー語はマーカーを前に置き、素の «hubungi» ではなく meN- の動詞（«menghubungi»）を使います。"
+   },
+   "key": []
+  },
+  {
+   "id": "12b-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "12B",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 12).",
+    "ja": "第1章から第12章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask what the technician is repairing. («apa»)",
+       "answer": "«Juruteknik sedang membaiki apa?»"
+      },
+      {
+       "prompt": "Ask who contacts the technician. («siapa»)",
+       "answer": "«Siapa yang menghubungi juruteknik?»"
+      },
+      {
+       "prompt": "Ask where the leak is. («di mana»)",
+       "answer": "«Ada kebocoran di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether the technician has arrived. («Adakah»)",
+       "answer": "«Adakah juruteknik sudah sampai?»"
+      },
+      {
+       "prompt": "Ask politely whether you may switch the light off. («Bolehkah»)",
+       "answer": "«Bolehkah saya matikan lampu itu?»"
+      },
+      {
+       "prompt": "Ask how many slots there are. («berapa»)",
+       "answer": "«Ada berapa slot?»"
+      },
+      {
+       "prompt": "Ask when the technician can come. («bila»)",
+       "answer": "«Bila juruteknik boleh datang?»"
+      },
+      {
+       "prompt": "Ask what time the technician arrives. («pukul berapa»)",
+       "answer": "«Pukul berapa juruteknik sampai?»"
+      },
+      {
+       "prompt": "Ask on what day the contractor comes. («hari apa»)",
+       "answer": "«Pada hari apa kontraktor datang?»"
+      },
+      {
+       "prompt": "Ask how you contact the management office. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana saya menghubungi pejabat pengurusan?» (spoken: «Macam mana saya menghubungi pejabat pengurusan?»)"
+      },
+      {
+       "prompt": "Ask why the light is damaged. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa lampu itu rosak?» / «Mengapa …?» / «Apa sebab …?» «Sebab air turun dari siling.» / «Kerana air turun dari siling.»"
+      },
+      {
+       "prompt": "Ask which pipe is broken. («yang mana»)",
+       "answer": "«Paip yang mana rosak?»"
+      },
+      {
+       "prompt": "Ask where the water goes. («ke mana»)",
+       "answer": "«Air itu turun ke mana?»"
+      },
+      {
+       "prompt": "Ask where the water comes from. («dari mana»)",
+       "answer": "«Air itu turun dari mana?»"
+      },
+      {
+       "prompt": "Ask how far the management office is. («berapa jauh»)",
+       "answer": "«Berapa jauh pejabat pengurusan?»"
+      },
+      {
+       "prompt": "Ask how long you wait for the technician. («berapa lama»)",
+       "answer": "«Berapa lama saya tunggu juruteknik?»"
+      },
+      {
+       "prompt": "Ask how many lamps are damaged. («berapa»)",
+       "answer": "«Ada berapa lampu yang rosak?»"
+      },
+      {
+       "prompt": "Ask who wrote the complaint form. («siapa» with «oleh»)",
+       "answer": "«Borang aduan itu ditulis oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 12: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 12 adds no new question word. The ‹-kan› and ‹-i› verbs fit every question you know: «Siapa yang menghubungi juruteknik?», «Ada kebocoran di mana?», «Bila juruteknik boleh datang?», «Pukul berapa juruteknik sampai?», «Berapa lama awak tunggu?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "key": []
+  }
+ ],
+ "conversations": [
+  {
+   "id": "12a-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "12A",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f03"
+   ],
+   "model": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat petang. Saya mahu ambil bungkusan. Sudah sampai?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Sudah, encik. Unit berapa?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Blok B, unit 12-3."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Ada dua bungkusan. Boleh tunjukkan mesej itu?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Nombor penjejakan ada dalam mesej ini."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Terima kasih. Bungkusan besar ini untuk encik. Bungkusan kecil itu bukan untuk encik. Label ini koyak, tetapi nombor unit ada di sini: Blok A, unit 8-1."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, bukan untuk saya. Boleh tolong hantarkan bungkusan kecil itu ke unit 8-1?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Pemilik unit itu belum ada di rumah. Saya simpankan bungkusan itu di pondok pengawal dulu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Tolong hubungi pemilik unit itu nanti. Saya bawa bungkusan besar ini ke atas."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Ya, encik. Saya letakkan bungkusan kecil itu di atas meja dan pastikan pintu pondok pengawal ditutup."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, encik. Saya naik dulu."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Baik, encik. Selamat petang!"
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat petang. Saya mahu ambil bungkusan. Sudah sampai?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Blok B, unit 12-3."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Nombor penjejakan ada dalam mesej ini."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, bukan untuk saya. Boleh tolong hantarkan bungkusan kecil itu ke unit 8-1?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Tolong hubungi pemilik unit itu nanti. Saya bawa bungkusan besar ini ke atas."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, encik. Saya naik dulu."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "___"
+    }
+   ],
+   "gap_key": [
+    "Sudah, encik. Unit berapa?",
+    "Ada dua bungkusan. Boleh tunjukkan mesej itu?",
+    "Terima kasih. Bungkusan besar ini untuk encik. Bungkusan kecil itu bukan untuk encik. Label ini koyak, tetapi nombor unit ada di sini: Blok A, unit 8-1.",
+    "Pemilik unit itu belum ada di rumah. Saya simpankan bungkusan itu di pondok pengawal dulu.",
+    "Ya, encik. Saya letakkan bungkusan kecil itu di atas meja dan pastikan pintu pondok pengawal ditutup.",
+    "Baik, encik. Selamat petang!"
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Siti",
+      "ms": "Selamat pagi, encik. Saya mahu ambil bungkusan saya. Sudah sampai?"
+     },
+     {
+      "speaker": "Guard",
+      "ms": "Sudah, puan. Unit berapa?"
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Blok A, unit 8-1."
+     },
+     {
+      "speaker": "Guard",
+      "ms": "Penerima Puan Siti, ya? Boleh tunjukkan mesej daripada kedai itu?"
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Boleh. Ini nombor penjejakan saya."
+     },
+     {
+      "speaker": "Guard",
+      "ms": "Terima kasih. Bungkusan ini berat. Saya bawakan ke lif."
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Terima kasih banyak. Satu lagi: boleh simpankan bungkusan suami saya? Dia sampai petang nanti."
+     },
+     {
+      "speaker": "Guard",
+      "ms": "Boleh, puan. Saya simpankan di pondok pengawal."
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Baik. Tolong letakkan di atas meja, bukan di lantai."
+     },
+     {
+      "speaker": "Guard",
+      "ms": "Baik, puan. Selamat pagi!"
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 12 turns. Gaps: turns 2, 4, 6, 8, 10, 12."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  },
+  {
+   "id": "12b-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "12B",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c12-f01",
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+   ],
+   "model": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat pagi. Saya Tanaka, Blok B, unit 12-3. Ada kebocoran di siling bilik air saya."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Selamat pagi, Encik Tanaka. Air turun dari siling atau dari paip?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Dari siling, dekat lampu. Saya takut lampu itu rosak."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Tolong matikan lampu itu dulu. Kami akan menghubungi juruteknik."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, saya matikan lampu itu sekarang. Bila juruteknik boleh datang?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "Ada slot petang ini, pukul tiga. Boleh?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Tolong hubungi saya sebelum juruteknik sampai."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Baik. Juruteknik akan melihat siling itu. Saya isi borang aduan sekarang."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh saya kosongkan meja dan kerusi di bawah siling itu?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "Boleh, encik. Terima kasih."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Saya tunggu di rumah."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat pagi. Saya Tanaka, Blok B, unit 12-3. Ada kebocoran di siling bilik air saya."
+    },
+    {
+     "speaker": "Office",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Dari siling, dekat lampu. Saya takut lampu itu rosak."
+    },
+    {
+     "speaker": "Office",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik, saya matikan lampu itu sekarang. Bila juruteknik boleh datang?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Tolong hubungi saya sebelum juruteknik sampai."
+    },
+    {
+     "speaker": "Office",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh saya kosongkan meja dan kerusi di bawah siling itu?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Saya tunggu di rumah."
+    }
+   ],
+   "gap_key": [
+    "Selamat pagi, Encik Tanaka. Air turun dari siling atau dari paip?",
+    "Tolong matikan lampu itu dulu. Kami akan menghubungi juruteknik.",
+    "Ada slot petang ini, pukul tiga. Boleh?",
+    "Baik. Juruteknik akan melihat siling itu. Saya isi borang aduan sekarang.",
+    "Boleh, encik. Terima kasih."
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Siti",
+      "ms": "Selamat petang. Saya Puan Siti, Blok A, unit 8-1. Ada kerosakan di paip dapur saya."
+     },
+     {
+      "speaker": "Office",
+      "ms": "Selamat petang, puan. Air keluar dari paip atau dari bawah?"
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Dari bawah. Lantai dapur basah."
+     },
+     {
+      "speaker": "Office",
+      "ms": "Tolong matikan air dulu. Kami akan menghubungi kontraktor."
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Baik. Bila kontraktor boleh membaiki paip itu?"
+     },
+     {
+      "speaker": "Office",
+      "ms": "Ada slot esok pagi, pukul sepuluh. Boleh?"
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Boleh. Tolong hubungi saya sebelum kontraktor sampai."
+     },
+     {
+      "speaker": "Office",
+      "ms": "Baik, puan. Saya isi borang aduan sekarang."
+     },
+     {
+      "speaker": "Siti",
+      "ms": "Terima kasih. Saya bersihkan lantai dapur dulu."
+     },
+     {
+      "speaker": "Office",
+      "ms": "Baik, puan. Terima kasih."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 11 turns. Gaps: turns 2, 4, 6, 8, 10."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "12a-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "12A",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Mei Ling",
+     "ms": "Selamat petang, encik. Ada bungkusan untuk saya?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Ada, cik. Unit berapa?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Blok C, unit 5-2."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Boleh tunjukkan mesej daripada kedai itu? Nombor penjejakan ada dalam mesej."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Boleh. Ini mesej saya."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Terima kasih. Penerima Cik Mei Ling. Ada dua kotak, satu besar dan satu kecil."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Kotak besar itu berat. Boleh bawakan kotak itu ke lif?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Boleh, cik. Saya bawakan kotak besar itu dan saya letakkan di depan lif."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Terima kasih banyak. Satu lagi: tolong simpankan kotak kecil itu di pondok pengawal. Suami saya akan ambil kotak itu petang nanti."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Baik, cik. Saya simpankan kotak kecil itu di sini. Tolong minta suami cik tunjukkan mesej itu juga."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik. Nombor telefon saya ada di label. Pastikan label itu tidak koyak, ya?"
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Baik, cik. Saya pastikan. Selamat petang!"
+    }
+   ],
+   "before": [
+    {
+     "en": "In the afternoon «Cik» Mei Ling collects two boxes at the guardhouse.",
+     "ja": "午後、メイリンさんが守衛所で二つの箱を受け取ります。"
+    },
+    {
+     "en": "Predict: which ‹-kan› verbs will you hear? Write three guesses (for example «simpankan», «bawakan», «tunjukkan»).",
+     "ja": "聞こえそうな ‹-kan› の動詞を三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Mei Ling ask about at the start?",
+     "a": "a parcel for her"
+    },
+    {
+     "q": "Which block and unit does she live in?",
+     "a": "Block C, unit 5-2"
+    },
+    {
+     "q": "What does the guard ask her to show?",
+     "a": "the message from the shop (with the tracking number)"
+    },
+    {
+     "q": "Who is the recipient?",
+     "a": "Mei Ling"
+    },
+    {
+     "q": "How many boxes are there?",
+     "a": "two: one big and one small"
+    },
+    {
+     "q": "Why does she ask the guard to bring the big box?",
+     "a": "it is heavy"
+    },
+    {
+     "q": "Where does the guard put the big box?",
+     "a": "in front of the lift"
+    },
+    {
+     "q": "Who will collect the small box, and when?",
+     "a": "her husband, in the evening"
+    },
+    {
+     "q": "What does she ask the guard to make sure of?",
+     "a": "that the label does not tear"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 4, 8 and 9 after the teacher.",
+     "ja": "答えを比べ、4・8・9行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner what you would ask a guard to do for you in four sentences with ‹-kan› verbs.",
+     "ja": "守衛さんに頼みたいことを、‹-kan› の動詞を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  },
+  {
+   "id": "12b-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "12B",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Mei Ling",
+     "ms": "Selamat pagi. Saya Mei Ling, Blok C, unit 5-2. Ada kebocoran di paip bilik air saya."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Selamat pagi, cik. Bila kebocoran itu bermula?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Malam tadi. Air banyak di lantai."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Tolong matikan kipas dan lampu dulu. Kami akan menghubungi juruteknik."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik, saya matikan sekarang. Bila juruteknik boleh datang?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "Ada dua slot, petang ini pukul empat atau esok pagi."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Petang ini, pukul empat. Tolong hubungi saya sebelum juruteknik sampai."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Baik. Juruteknik akan membaiki paip itu. Kalau paip itu rosak, juruteknik akan menukar paip itu."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Satu lagi. Tolong perlahankan muzik di unit sebelah. Bising sangat."
+    },
+    {
+     "speaker": "Office",
+     "ms": "Baik, cik. Saya hubungi jiran cik itu. Tolong bersihkan lantai dulu, ya?"
+    },
+    {
+     "speaker": "Office",
+     "ms": "Satu lagi, cik. Tolong kosongkan meja dan kerusi di bawah siling itu dulu."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik, saya kosongkan sekarang. Saya tidak ada di rumah pagi ini, tetapi saya ada di rumah petang ini."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Terima kasih banyak."
+    }
+   ],
+   "before": [
+    {
+     "en": "In the morning «Cik» Mei Ling telephones the management office about a leak in her bathroom.",
+     "ja": "朝、メイリンさんが浴室の水漏れについて管理事務所に電話します。"
+    },
+    {
+     "en": "Predict: which ‹-kan› and ‹-i› verbs will you hear? Write three guesses (for example «matikan», «hubungi», «baiki»).",
+     "ja": "聞こえそうな ‹-kan›・‹-i› の動詞を三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which block and unit is Mei Ling in?",
+     "a": "Block C, unit 5-2"
+    },
+    {
+     "q": "When did the leak start?",
+     "a": "last night"
+    },
+    {
+     "q": "What does the office ask her to switch off?",
+     "a": "the fan and the light"
+    },
+    {
+     "q": "Which two slots does the office offer?",
+     "a": "this afternoon at four, or tomorrow morning"
+    },
+    {
+     "q": "Which slot does Mei Ling choose?",
+     "a": "this afternoon at four"
+    },
+    {
+     "q": "What does she ask the office to do before the technician arrives?",
+     "a": "contact her"
+    },
+    {
+     "q": "What will the technician do if the pipe is broken?",
+     "a": "replace the pipe"
+    },
+    {
+     "q": "What is the second problem?",
+     "a": "loud music in the next unit"
+    },
+    {
+     "q": "Who will the office contact about it?",
+     "a": "the neighbour"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 4, 7 and 9 after the teacher.",
+     "ja": "答えを比べ、4・7・9行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner about a problem at home in four sentences with ‹-kan› or ‹-i› verbs.",
+     "ja": "家の問題について、‹-kan›・‹-i› の動詞を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "12a-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A notice and a message about a parcel"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "12A",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional notice at the guardhouse and message in the residents' chat (all names, blocks and units are invented)",
+     "ms": "PERHATIAN: Pengawal menyimpan bungkusan di pondok pengawal. Sila tunjukkan mesej dan nombor penjejakan."
+    },
+    {
+     "ms": "Selamat malam semua. Ada bungkusan kecil di pondok pengawal. Label itu koyak, tetapi nombor unit ada di sini: Blok A, unit 8-1. Penerima: Puan Siti. Puan Siti, tolong ambil bungkusan itu esok pagi. Terima kasih. Tanaka, Blok B, unit 12-3"
+    },
+    {
+     "label": "Sign in the lobby",
+     "ms": "Sila letakkan kotak di sini."
+    },
+    {
+     "label": "Sign on the lift",
+     "ms": "Pejabat pengurusan ada di tingkat satu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the guard keep the parcels?",
+     "a": "in the guardhouse"
+    },
+    {
+     "q": "What must you show?",
+     "a": "the message and the tracking number"
+    },
+    {
+     "q": "Whose parcel is in the guardhouse?",
+     "a": "«Puan» Siti"
+    },
+    {
+     "q": "What is wrong with the label?",
+     "a": "it is torn"
+    },
+    {
+     "q": "Which block and unit are on the label?",
+     "a": "Block A, unit 8-1"
+    },
+    {
+     "q": "When should «Puan» Siti collect the parcel?",
+     "a": "tomorrow morning"
+    },
+    {
+     "q": "Say in Malay: \"Please keep this parcel.\"",
+     "a": "«Tolong simpankan bungkusan ini.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write four or five sentences asking a guard to do things for you (keep, bring, put or show), each with a ‹-kan› verb.",
+      "ja": "守衛さんに頼みたいこと（預かる・持っていく・置く・見せる）を、‹-kan› の動詞を使って4〜5文で書きましょう。"
+     },
+     "lines": 3,
+     "model": "Selamat petang, encik. Tolong simpankan bungkusan saya di pondok pengawal. Boleh bawakan kotak besar itu ke lif? Tolong letakkan kotak kecil itu di lobi. Terima kasih, encik."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  },
+  {
+   "id": "12b-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A complaint form and a notice"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "12B",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional complaint form and notice (all names, blocks and units are invented)",
+     "ms": "BORANG ADUAN. Nama: Mei Ling. Blok C, unit 5-2. Aduan: kebocoran di paip bilik air. Juruteknik datang pukul empat petang. Hubungi saya sebelum juruteknik sampai."
+    },
+    {
+     "label": "Sign at the management office",
+     "ms": "Sila hubungi pejabat pengurusan. Sila isi borang aduan."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who wrote the complaint?",
+     "a": "Mei Ling"
+    },
+    {
+     "q": "Which block and unit?",
+     "a": "Block C, unit 5-2"
+    },
+    {
+     "q": "What is the complaint?",
+     "a": "a leak at the bathroom pipe"
+    },
+    {
+     "q": "What time does the technician come?",
+     "a": "at four in the afternoon"
+    },
+    {
+     "q": "What does the writer ask for before the technician arrives?",
+     "a": "to be contacted"
+    },
+    {
+     "q": "What does the sign ask you to do?",
+     "a": "to contact the management office and fill in the complaint form"
+    },
+    {
+     "q": "Say in Malay: \"The technician is repairing the pipe.\"",
+     "a": "«Juruteknik sedang membaiki paip.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write four or five sentences to the management office about a problem at home: say what is wrong and where, and ask for a repair and a contact.",
+      "ja": "家の問題について管理事務所にあてて4〜5文を書きましょう：何がどこでおかしいかを言い、修理と連絡を頼みます。"
+     },
+     "lines": 3,
+     "model": "Selamat pagi. Saya Tanaka, Blok B, unit 12-3. Ada kebocoran di siling bilik air saya. Tolong baiki siling itu. Tolong hubungi saya sebelum juruteknik sampai. Terima kasih."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "12a-writing-1",
+   "title": {
+    "en": "Writing block · Collecting a parcel"
+   },
+   "block": "W",
+   "minutes": 45,
+   "unit": "12A",
+   "explain": {
+    "en": "The writing block after unit 12A (45 minutes): write a message to the residents' chat and a note for the guard about a parcel in six to eight sentences with ‹-kan› requests; names and units may be invented.",
+    "ja": "ユニット12Aのあとの書く練習（45分）：荷物の受け取りについて、住民グループへのお知らせと守衛さんへのメモを、‹-kan› の依頼を使って6〜8文で書きます。名前や部屋番号は架空でかまいません。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05"
+   ],
+   "goal": {
+    "en": "I can write short instructions and a message about collecting a parcel at the guardhouse, in six to eight sentences with ‹-kan› requests."
+   },
+   "sections": [
+    {
+     "heading": {
+      "en": "Model",
+      "ja": "例"
+     },
+     "lines": [
+      {
+       "en": "Fictional model: a message from a resident to the residents' chat of a condominium, and a note for the guard (all names, blocks and units are invented):"
+      },
+      {
+       "en": "«Selamat malam semua. Ada bungkusan kecil di pondok pengawal. Label itu koyak, tetapi nombor unit ada di sini: Blok A, unit 8-1. Penerima: Puan Siti. Puan Siti, tolong ambil bungkusan itu esok pagi. Terima kasih. Tanaka, Blok B, unit 12-3»"
+      },
+      {
+       "en": "«Encik, tolong simpankan bungkusan saya di pondok pengawal. Boleh bawakan kotak besar itu ke lif? Saya ambil bungkusan itu petang nanti. Terima kasih.»"
+      },
+      {
+       "en": "Notice: who the parcel is for, where it is and what to do, then the requests in the order of the day. Standard ‹-kan› forms in writing: «simpankan», «bawakan».",
+       "ja": "気づくこと：荷物が誰あてか、どこにあるか、何をすればよいかを書き、そのあとに頼みごとを順番に書きます。書くときは標準の ‹-kan› の形：«simpankan»・«bawakan»。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Plan · 45 minutes",
+      "ja": "進め方"
+     },
+     "lines": [
+      {
+       "en": "0–5 Recall: say three requests with «Tolong …» and two with «Boleh …?» (unit 12A)."
+      },
+      {
+       "en": "5–15 Model and notice: read the model; underline every ‹-kan› verb and its root; compare «Tolong simpan bungkusan ini» (everyday) with «Tolong simpankan bungkusan ini»."
+      },
+      {
+       "en": "15–30 Guided draft: write your own message to the residents' chat and a note for the guard with the checklist below."
+      },
+      {
+       "en": "30–40 Peer or teacher feedback with the peer check."
+      },
+      {
+       "en": "40–45 Rewrite one sentence and read the note aloud."
+      },
+      {
+       "en": "0–5 復習・5–15 例文を読んで気づく・15–30 下書き・30–40 ペアまたは先生の確認・40–45 一文を書き直して音読。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Your turn",
+      "ja": "自分で"
+     },
+     "lines": [
+      {
+       "en": "Write six to eight sentences: a message to your residents' chat about a parcel, and a note asking the guard to do two things. Include:",
+       "ja": "住民グループへの荷物のお知らせと、守衛さんに二つのことを頼むメモを6〜8文で書きましょう。"
+      },
+      {
+       "en": "☐ where the parcel is and who it is for («di pondok pengawal», «Penerima: …», «Blok …, unit …»)",
+       "ja": "荷物の場所と宛先。"
+      },
+      {
+       "en": "☐ one request to the neighbour with «Tolong …» («Tolong ambil bungkusan itu …»)",
+       "ja": "隣人への «Tolong …»。"
+      },
+      {
+       "en": "☐ two requests to the guard with a ‹-kan› verb («Tolong simpankan …», «Boleh bawakan …?», «Tolong letakkan …»)",
+       "ja": "守衛さんへの ‹-kan› の依頼二つ。"
+      },
+      {
+       "en": "☐ a greeting and «Terima kasih»",
+       "ja": "あいさつと «Terima kasih» を入れます。名前・棟・部屋番号は架空でかまいません。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Peer check",
+      "ja": "互いに確認"
+     },
+     "lines": [
+      {
+       "en": "☐ Every ‹-kan› verb is spelt as on its card (two k in «letakkan» and «tunjukkan»; «berikan» is ‹beri› + ‹-kan›).",
+       "ja": "‹-kan› の動詞のつづり"
+      },
+      {
+       "en": "☐ The thing follows the verb with no little word for it («Tolong simpankan bungkusan ini»).",
+       "ja": "物が動詞のすぐあとにあること"
+      },
+      {
+       "en": "☐ «Blok» and «unit» come before the numbers.",
+       "ja": "«Blok»・«unit» ＋番号を確認し"
+      },
+      {
+       "en": "☐ No ‹-kan› on verbs that do not take it («Tolong ambil bungkusan itu» for yourself); the partner can answer one question about the message.",
+       "ja": "パートナーが質問を一つします。"
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Model: Any six to eight correct sentences that cover the checklist. Model: «Selamat malam semua. Ada bungkusan kecil di pondok pengawal. Penerima: Puan Siti, Blok A, unit 8-1. Puan Siti, tolong ambil bungkusan itu esok pagi. Encik, tolong simpankan bungkusan saya di pondok pengawal. Boleh bawakan kotak besar itu ke lif? Terima kasih.»"
+    },
+    {
+     "en": "Mark for the task first (the parcel, the place, the recipient, one request to the neighbour and two to the guard), then for form (‹-kan› spelling, «Blok» and «unit», the thing after the verb). Accept the everyday root in a learner's first draft («Tolong simpan …») but ask for the ‹-kan› form once in the rewrite."
+    },
+    {
+     "en": "Names, blocks and units are fictional. Do not ask anyone to share a real address or phone number."
+    },
+    {
+     "en": "This is the extra 45-minute writing block after unit 12A."
+    }
+   ],
+   "tasks": [
+    {
+     "task": {
+      "en": "Write six to eight sentences: a message to your residents' chat about a parcel, and a note asking the guard to do two things.",
+      "ja": "住民グループへの荷物のお知らせと、守衛さんに二つのことを頼むメモを6〜8文で書きましょう。"
+     },
+     "lines": 4,
+     "model": "Selamat malam semua. Ada bungkusan kecil di pondok pengawal. Penerima: Puan Siti, Blok A, unit 8-1. Puan Siti, tolong ambil bungkusan itu esok pagi. Encik, tolong simpankan bungkusan saya di pondok pengawal. Boleh bawakan kotak besar itu ke lif? Terima kasih."
+    }
+   ]
+  }
+ ],
+ "review": [
+  {
+   "id": "12b-review-1",
+   "title": {
+    "en": "Review block · Chapters 10 to 12: a request and a reply"
+   },
+   "block": "R",
+   "minutes": 45,
+   "unit": "12B",
+   "explain": {
+    "en": "The review block after unit 12B (45 minutes): use ber- verbs, meN- verbs, ‹-kan› and ‹-i› verbs and the markers in one request and reply without notes, then cope with a changed situation.",
+    "ja": "ユニット12Bのあとの復習（45分）：ber-・meN-・‹-kan›・‹-i› の動詞とマーカーを一つの依頼と返事でノートなしで使い、状況の変更にも対応します。日本語は未監修です。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g04",
+    "ms-c12-g06"
+   ],
+   "goal": {
+    "en": "I can use ber- verbs, meN- verbs, ‹-kan› and ‹-i› verbs and the markers together in one request and reply, without notes."
+   },
+   "sections": [
+    {
+     "heading": {
+      "en": "Model",
+      "ja": "例"
+     },
+     "lines": [
+      {
+       "en": "Chapters 10 to 12 in one exchange (all names and times are fictional):"
+      },
+      {
+       "en": "A: «Selamat pagi, Puan Aini. Saya bekerja di rumah hari ini. Boleh hubungi juruteknik?» B: «Boleh. Saya sudah menelefon pejabat pengurusan.»"
+      },
+      {
+       "en": "A: «Siapa yang menghantar borang aduan itu?» B: «Encik Rahman yang menghantar borang itu. Tolong simpankan salinan borang itu di pejabat.»"
+      },
+      {
+       "en": "A: «Juruteknik sedang membaiki paip. Boleh tunjukkan mesej itu?» B: «Boleh. Nombor penjejakan ada dalam mesej ini.»"
+      },
+      {
+       "en": "A: «Pukul berapa juruteknik sampai?» B: «Pukul tiga. Tolong matikan lampu itu dan kosongkan meja dulu.»"
+      },
+      {
+       "en": "Notice: ber- verbs have no object; meN- verbs take the thing directly; ‹-kan› is for someone or makes it happen; ‹-i› points at a person or place; the markers go in front of any of them.",
+       "ja": "気づくこと：ber- の動詞は目的語をとらず、meN- の動詞は物をすぐあとに置き、‹-kan› は誰かのため・そうなるようにする動作、‹-i› は人や場所へ向かう動作で、マーカーはどれの前にも付きます。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Plan · 45 minutes",
+      "ja": "進め方"
+     },
+     "lines": [
+      {
+       "en": "0–5 Recall: say one request with «Tolong» + a ‹-kan› verb and one thing you did with a meN- verb at the office."
+      },
+      {
+       "en": "5–15 Mixed input: read the model; underline every ber- verb, meN- verb, ‹-kan› verb and ‹-i› verb and name the marker in front of each."
+      },
+      {
+       "en": "15–30 Alternating role task: in pairs, one is a resident who asks and one is the office who answers; swap after seven minutes (task below)."
+      },
+      {
+       "en": "30–40 Changed situation: the office says the technician now comes earlier; the resident explains who contacts whom and what they switch off."
+      },
+      {
+       "en": "40–45 Self-check against the list below, then one thing to practise at home."
+      },
+      {
+       "en": "0–5 復習・5–15 混合の入力・15–30 役割交代のタスク・30–40 状況の変更・40–45 自己チェック。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Your turn",
+      "ja": "自分で"
+     },
+     "lines": [
+      {
+       "en": "Part 1 (15 min, alternating): A is a resident and reports a problem («Ada kebocoran di siling saya.»), asks the office to do two things («Tolong …», «Boleh hubungi …?») and answers «Bila …?». B is the office and asks the block and unit, says what to switch off and offers a slot. After seven minutes swap.",
+       "ja": "パート1：交代で住民と事務所を演じます。"
+      },
+      {
+       "en": "Part 2 (10 min, changed situation): B says «Maaf, juruteknik datang pukul dua, bukan pukul tiga.» A says who will contact the technician, what A is switching off and what A is emptying.",
+       "ja": "パート2：状況が変わり、住民は誰が技術者に連絡し、何を消し、何を空にするかを説明します。"
+      },
+      {
+       "en": "Part 3 (5 min): write three sentences about your own home, one with a meN- verb, one with a ‹-kan› verb and one with «hubungi».",
+       "ja": "パート3：自分の家について、meN- の動詞・‹-kan› の動詞・«hubungi» を一つずつ使った3文を書きます。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Peer check",
+      "ja": "互いに確認"
+     },
+     "lines": [
+      {
+       "en": "☐ meN- verbs have the right front for the first sound of the root («membaiki», «menghubungi», «menyemak»)."
+      },
+      {
+       "en": "☐ ‹-kan› verbs keep the spelling of their card (two k in «letakkan» and «tunjukkan»; «bersihkan», not *berbersih)."
+      },
+      {
+       "en": "☐ The person follows «hubungi» directly, with no extra word."
+      },
+      {
+       "en": "☐ A request uses «Tolong» or «Boleh» and the thing follows the verb."
+      },
+      {
+       "en": "☐ The marker («sudah», «belum», «sedang», «akan») stands in front of the verb, and a bare «hubungi» or «baiki» becomes «menghubungi» or «membaiki» after it."
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Model: Any natural exchange that follows the checklist. Model: «Ada kebocoran di siling saya. Tolong hubungi juruteknik. Saya matikan lampu itu sekarang dan kosongkan meja dulu. Juruteknik sedang membaiki paip, dan Encik Rahman akan menelefon saya.»"
+    },
+    {
+     "en": "Mark for the task first (the right kind of verb in each answer, a marker, one request), then for form (the spelling of the suffixed verb, the person after «hubungi»). Accept the everyday root in speech, but ask for the standard form once in the written part."
+    },
+    {
+     "en": "A review block has no new words. Every word is from chapters 1 to 12; the core groups of 10A to 12B all return."
+    },
+    {
+     "en": "This is the extra 45-minute review block after unit 12B."
+    }
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "12a-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Collect a parcel at the guardhouse"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "12A",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your information (fictional): you are the guard. Two parcels are in the guardhouse: a big one for Block B, unit 12-3 (recipient «Encik» Tanaka) and a small one with a torn label (the unit number is Block A, unit 8-1). The owner of unit 8-1 is not home yet. Ask B the unit, ask B to show the message and say which parcel is for B. Offer to keep the small parcel in the guardhouse.",
+      "ja": "Aの情報（架空）：あなたは守衛です。守衛所にはB棟12-3号室（受取人は田中さん）の大きな荷物と、ラベルが破れた小さな荷物（部屋番号はA棟8-1）があります。8-1の所有者はまだ帰宅していません。Bに部屋番号をたずね、メッセージを見せてもらい、どちらがBの荷物か伝えます。小さな荷物は守衛所で預かると言います。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You want to collect your parcel (Block B, unit 12-3). Say what you want, give your unit, show the message and thank the guard. The small parcel is not yours: ask the guard to deliver it or keep it. Ask the guard to bring the big parcel to the lift.",
+      "ja": "Bは荷物を受け取りに来ました（B棟12-3号室）。用件を言い、部屋番号を伝え、メッセージを見せ、守衛にお礼を言います。小さな荷物は自分のものではないので、守衛に届けるか預かってもらうよう頼みます。大きな荷物をエレベーターまで持っていってもらうよう頼みます。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, A says: «Maaf, encik. Pemilik unit 8-1 sudah ada di rumah. Boleh encik bawakan bungkusan kecil itu ke atas?» B agrees and asks A to give the parcel: «Boleh. Tolong berikan bungkusan itu.»",
+    "ja": "途中でAが «Maaf, encik. Pemilik unit 8-1 sudah ada di rumah. Boleh encik bawakan bungkusan kecil itu ke atas?» と言います。Bは引き受け、«Boleh. Tolong berikan bungkusan itu.» と頼みます。"
+   },
+   "criteria": [
+    {
+     "en": "B asks for the parcel with «Saya mahu ambil bungkusan» and shows the message."
+    },
+    {
+     "en": "B makes at least two requests with a ‹-kan› verb («Tolong …», «Boleh …?»)."
+    },
+    {
+     "en": "After the change, B takes the small parcel and asks A to give it («Tolong berikan …»)."
+    }
+   ],
+   "sample": [
+    "«Saya mahu ambil bungkusan. Sudah sampai?» — «Sudah, encik. Unit berapa?» — «Blok B, unit 12-3.» — «Boleh tunjukkan mesej itu?» — «Boleh. Nombor penjejakan ada dalam mesej ini.» — «Bungkusan besar ini untuk encik. Bungkusan kecil itu bukan untuk encik.» — «Tolong simpankan bungkusan kecil itu di pondok pengawal.» — «Boleh bawakan bungkusan besar ini ke lif?» — Change: «Maaf, encik. Pemilik unit 8-1 sudah ada di rumah. Boleh encik bawakan bungkusan kecil itu ke atas?» — «Boleh. Tolong berikan bungkusan itu.»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  },
+  {
+   "id": "12b-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Report a leak and book a slot"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "12B",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your information (fictional): you are a resident, Block B, unit 12-3. There is a leak in your bathroom ceiling, near the light. The light may be damaged. Telephone the office. Say who you are, what is wrong and where. Switch off what the office asks. Ask when the technician can come, and ask the office to contact you before the technician arrives.",
+      "ja": "Aの情報（架空）：あなたはB棟12-3号室の住民です。浴室の天井の電灯の近くで水漏れがあり、電灯が壊れているかもしれません。事務所に電話し、名前・何がどこでおかしいかを伝え、事務所に言われたものを消し、技術者はいつ来られるかをたずね、技術者が着く前に連絡してもらうよう頼みます。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You are the management office. Ask the block and unit, whether the water comes from the ceiling or a pipe, and tell A to switch the light off. Offer a slot this afternoon at three. Say you will contact the technician and fill in the complaint form. Say what the technician will do.",
+      "ja": "Bは管理事務所です。棟と部屋番号、水が天井から来るのか管などから来るのかをたずね、電灯を消すよう言います。今日の午後3時の時間帯を提案します。技術者に連絡して苦情の用紙に記入すると言い、技術者が何をするかを伝えます。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, B says: «Maaf, juruteknik datang pukul dua, bukan pukul tiga. Boleh?» A agrees and asks B to contact A before the technician arrives.",
+    "ja": "途中でBが «Maaf, juruteknik datang pukul dua, bukan pukul tiga. Boleh?» と言います。Aは了承し、技術者が着く前に連絡してほしいと頼みます。"
+   },
+   "criteria": [
+    {
+     "en": "A reports the problem with «Ada kebocoran di … saya» and gives block and unit."
+    },
+    {
+     "en": "A uses «hubungi» with the person directly and at least one ‹-kan› verb («matikan», «kosongkan»)."
+    },
+    {
+     "en": "After the change, A agrees to the new time and repeats the request to be contacted."
+    }
+   ],
+   "sample": [
+    "«Saya Tanaka, Blok B, unit 12-3. Ada kebocoran di siling bilik air saya.» — «Air turun dari siling atau dari paip?» — «Dari siling, dekat lampu.» — «Tolong matikan lampu itu dulu. Kami akan menghubungi juruteknik.» — «Baik, saya matikan sekarang. Bila juruteknik boleh datang?» — «Ada slot petang ini, pukul tiga. Boleh?» — «Boleh. Tolong hubungi saya sebelum juruteknik sampai.» — Change: «Maaf, juruteknik datang pukul dua, bukan pukul tiga. Boleh?» — «Boleh. Tolong hubungi saya sebelum juruteknik sampai.»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "id": "12a-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "12A",
+   "explain": {
+    "en": "Read about hearing the same request with ‹-kan› and with the bare root, the spelling points, the usual slip of Japanese learners, and the general custom of a guardhouse.",
+    "ja": "マレーシアで同じお願いを ‹-kan› の形と語根だけの形で聞くこと、つづり（k が二つ、«berikan»）、日本人学習者がしがちな間違い、守衛所の一般的な習慣を読みます。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "en": [
+    "Most of these ‹-kan› words have an everyday partner without the suffix. In a careful or written request you hear «Tolong simpankan bungkusan ini.» In a quick chat many people say the root: «Tolong simpan bungkusan ini.» Both are correct Malaysian Malay. This course teaches the ‹-kan› form first, because it shows who the action is for, and you will understand the short form when you hear it. «Berikan» works the same way: everyday speech says «bagi».",
+    "Two points of spelling matter. «letakkan» and «tunjukkan» have two k, because the root ends in k and the suffix begins with k. And «berikan» is ‹beri› + ‹-kan›, not ‹ber-› + «ikan». Japanese learners often put ‹-kan› on every verb, as if it were a polite ending. It is not: «Tolong baca emel ini» takes the root.",
+    "General knowledge, not a rule and not a checked fact: in many Malaysian condominiums a guard keeps parcels at a guardhouse and may ask to see the delivery message. Arrangements differ from one building to another, so ask at your own guardhouse.",
+    "A short, plain request with «Tolong» or «Boleh» is polite and clear. Address the guard as «Encik» (or «Cik»), say «Terima kasih» when you have your parcel, and expect a short, friendly answer."
+   ],
+   "ja": [
+    "この ‹-kan› の語の多くには、接尾辞のない日常の形があります。ていねいな依頼や書き言葉では «Tolong simpankan bungkusan ini.» を使い、気軽なおしゃべりでは語根だけの «Tolong simpan bungkusan ini.» と言う人が多いです。どちらも正しいマレーシアのマレー語です。このコースでは、誰のための動作かが分かるので ‹-kan› の形を先に教え、短い形は聞いて分かるようにします。«Berikan» も同じで、日常では «bagi» と言います。",
+    "つづりには二つ注意があります。«letakkan» と «tunjukkan» は、語根の終わりが k で接尾辞の初めも k なので k が二つになります。また «berikan» は ‹beri› ＋ ‹-kan› で、‹ber-› ＋ «ikan» ではありません。日本人の学習者は ‹-kan› をていねいな語尾のようにどの動詞にも付けがちですが、そうではありません：«Tolong baca emel ini» は語根のままです。",
+    "一般的な知識であり、規則でも確認済みの事実でもありません：マレーシアの多くのコンドミニアムでは、守衛さんが守衛所で荷物を預かり、配達のメッセージを見せるように言われることがあります。建物によって違うので、自分の建物の守衛所で聞きましょう。",
+    "«Tolong» か «Boleh» を使った短くて簡単な依頼で、ていねいさは十分です。守衛さんには «Encik»（女性なら «Cik»）と呼びかけ、荷物を受け取ったら «Terima kasih» と言いましょう。短くて親しみのある返事が返ってきます。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata chapter 12 card notes ms-c12-001 and -002 («hantarkan», «simpankan»; the roots «hantar» and «simpan»), -008 and -011 (double k in «letakkan» and «tunjukkan»), -010 («berikan» is ‹beri› + ‹-kan›; everyday «bagi»), -013, -017 and -019 (whole words) and -020 and -024 («nombor penjejakan» written, «nombor tracking» spoken)"
+     },
+     "cards": [
+      "ms-c12-001",
+      "ms-c12-002",
+      "ms-c12-008",
+      "ms-c12-011",
+      "ms-c12-010",
+      "ms-c12-013",
+      "ms-c12-017",
+      "ms-c12-019",
+      "ms-c12-020",
+      "ms-c12-024"
+     ]
+    },
+    {
+     "name": {
+      "en": "stage 2 plan section 3 (‹-kan› is not a universal politeness ending). The paragraph on guardhouses is general knowledge of condominium life in Malaysia, labelled as such and not source-checked"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule."
+   },
+   "prompt": {
+    "en": "In Japanese, how do you ask someone to do something for you (〜てください / 〜てもらえますか)? When would you say «Tolong simpankan …» and when «Tolong simpan …»?"
+   },
+   "key": []
+  },
+  {
+   "id": "12b-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "12B",
+   "explain": {
+    "en": "Read about the difference between ‹-kan› and ‹-i›, the everyday forms, the general way of reporting a problem to a management office, and the usual slip of Japanese learners.",
+    "ja": "‹-kan› と ‹-i› の違い、日常の言い方（«buka lampu»・«tutup lampu»）、管理事務所への連絡の一般的な流れ、日本人学習者がしがちな間違いを読みます。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "en": [
+    "Two suffixes, two jobs. ‹-kan› is for someone or to make it happen («matikan», «bersihkan»); ‹-i› is to or at a person or place («hubungi»). A few roots take either one, and the meaning changes, so each verb is learned with its object: «hubungi juruteknik», «baiki paip», «matikan lampu». Notices say «Sila hubungi pejabat pengurusan», and for a repair Malaysian Malay uses «baiki» and «membaiki».",
+    "Everyday speech often uses the plain verb: «buka lampu» and «tutup lampu» for «hidupkan lampu» and «matikan lampu» (also for the aircon), and «Sila isi borang ini» for «isikan». Both are correct. This course teaches the ‹-kan› form first and you will understand the everyday form when you hear it.",
+    "General knowledge, not a rule and not a checked fact: in many Malaysian condominiums residents report a problem such as a leak to the management office, which may book a technician for a time slot. Buildings differ, so ask the office about your own case.",
+    "Japanese learners often put ‹-kan› on every verb. Here that is a mistake: «Tolong baca emel ini» and «Saya hubungi juruteknik» do not need it. Start the call with your name and unit, say plainly what is wrong, and thank the office at the end."
+   ],
+   "ja": [
+    "二つの接尾辞に二つの働きがあります。‹-kan› は誰かのため・そうなるようにする動作（«matikan»・«bersihkan»）、‹-i› は人や場所へ向かう動作（«hubungi»）です。語根によってはどちらも取れて、意味が変わるので、動詞は目的語と一緒に覚えます：«hubungi juruteknik»・«baiki paip»・«matikan lampu»。掲示では «Sila hubungi pejabat pengurusan» と書かれ、修理にはマレーシアのマレー語で «baiki»・«membaiki» を使います。",
+    "日常会話では素の動詞がよく使われます：«hidupkan lampu»・«matikan lampu» の代わりに «buka lampu»・«tutup lampu»（エアコンも同じ）、«isikan» の代わりに «Sila isi borang ini» です。どちらも正しいので、このコースでは ‹-kan› の形を先に教え、日常の形は聞いて分かるようにします。",
+    "一般的な知識であり、規則でも確認済みの事実でもありません：マレーシアの多くのコンドミニアムでは、水漏れなどの問題は管理事務所に連絡し、事務所が技術者を時間帯で予約することがあります。建物によって違うので、自分の場合は事務所に聞いてください。",
+    "日本人の学習者は ‹-kan› をどの動詞にも付けがちですが、ここでは間違いです：«Tolong baca emel ini» や «Saya hubungi juruteknik» には要りません。電話は名前と部屋番号から始め、何がおかしいかをはっきり言い、最後に事務所にお礼を言いましょう。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata chapter 12 card notes ms-c12-025 and -026 («baiki», «membaiki»; same spelling as «baik»), -027 and -028 («hubungi», «menghubungi»; common on notices), -030, -032 and -033 (everyday «isi», «buka» and «tutup» for lights and aircon), -034 («bersihkan» is «bersih» + ‹-kan›), -035, -041 and -042 (whole words)"
+     },
+     "cards": [
+      "ms-c12-025",
+      "ms-c12-026",
+      "ms-c12-027",
+      "ms-c12-028",
+      "ms-c12-030",
+      "ms-c12-032",
+      "ms-c12-033",
+      "ms-c12-034",
+      "ms-c12-035",
+      "ms-c12-041",
+      "ms-c12-042"
+     ]
+    },
+    {
+     "name": {
+      "en": "stage 2 plan section 3 (‹-kan› is not a universal politeness ending; ‹-i› has no one English or Japanese equivalent). The paragraph on the management office is general knowledge of condominium life in Malaysia, labelled as such and not source-checked"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule."
+   },
+   "prompt": {
+    "en": "In Japanese, who do you contact when something breaks in your home (管理会社・管理人)? How would you say what is wrong and where, and when the repair can come?"
+   },
+   "key": []
+  }
+ ],
+ "tests": [
+  {
+   "id": "12a-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "12A",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c12-g02",
+    "ms-c12-g03",
+    "ms-c12-g05",
+    "ms-c12-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice at the guardhouse",
+     "ms": "PERHATIAN: Pengawal menyimpan bungkusan di pondok pengawal. Sila tunjukkan mesej dan nombor penjejakan. Bungkusan kecil: label koyak. Penerima: Puan Siti, Blok A, unit 8-1."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "Which block and unit does Mei Ling live in?",
+     "read": "Blok C, unit 5-2.",
+     "answer": "Block C, unit 5-2",
+     "cards": [
+      "ms-c12-023",
+      "ms-c12-014"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "What does the guard ask her to show?",
+     "read": "Boleh tunjukkan mesej daripada kedai itu? Nombor penjejakan ada dalam mesej.",
+     "answer": "the message from the shop",
+     "cards": [
+      "ms-c12-011",
+      "ms-c11-039"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "How many boxes are there?",
+     "read": "Terima kasih. Penerima Cik Mei Ling. Ada dua kotak, satu besar dan satu kecil.",
+     "answer": "two boxes: one big and one small",
+     "cards": [
+      "ms-c03-003",
+      "ms-c08-020"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "Where does the guard put the big box?",
+     "read": "Boleh, cik. Saya bawakan kotak besar itu dan saya letakkan di depan lif.",
+     "answer": "in front of the lift",
+     "cards": [
+      "ms-c12-005",
+      "ms-c12-008",
+      "ms-c04-019"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "Who will collect the small box, and when?",
+     "read": "Terima kasih banyak. Satu lagi: tolong simpankan kotak kecil itu di pondok pengawal. Suami saya akan ambil kotak itu petang nanti.",
+     "answer": "her husband, in the evening",
+     "cards": [
+      "ms-c12-002",
+      "ms-c02-045",
+      "ms-c04-010"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "What does she ask the guard to make sure of?",
+     "read": "Baik. Nombor telefon saya ada di label. Pastikan label itu tidak koyak, ya?",
+     "answer": "that the label does not tear",
+     "cards": [
+      "ms-c12-012",
+      "ms-c12-018",
+      "ms-c12-022"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: send or deliver for someone",
+     "answer": "«hantarkan»",
+     "cards": [
+      "ms-c12-001"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: keep for someone",
+     "answer": "«simpankan»",
+     "cards": [
+      "ms-c12-002"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: show",
+     "answer": "«tunjukkan»",
+     "cards": [
+      "ms-c12-011"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: put, place",
+     "answer": "«letakkan»",
+     "cards": [
+      "ms-c12-008"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: security guard",
+     "answer": "«pengawal»",
+     "cards": [
+      "ms-c12-013"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: torn",
+     "answer": "«koyak»",
+     "cards": [
+      "ms-c12-022"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Write the request: please keep this parcel.",
+     "answer": "«Tolong simpankan bungkusan ini.»",
+     "cards": [
+      "ms-c08-042",
+      "ms-c12-002",
+      "ms-d-bank-pos-13"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"Can you show me the message?\"",
+     "answer": "«Boleh tunjukkan mesej itu?»",
+     "cards": [
+      "ms-c02-041",
+      "ms-c12-011",
+      "ms-c11-039"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Write the ‹-kan› form of «letak» and use it in a request.",
+     "answer": "«letakkan»: for example «Tolong letakkan beg di sini.»",
+     "cards": [
+      "ms-c12-008",
+      "ms-d-pakaian-kedai-05"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"Could you please deliver the small parcel to unit 8-1?\"",
+     "answer": "«Boleh tolong hantarkan bungkusan kecil itu ke unit 8-1?»",
+     "cards": [
+      "ms-c12-001",
+      "ms-d-bank-pos-13",
+      "ms-c12-014"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "Where does the guard keep the parcels?",
+     "answer": "in the guardhouse",
+     "cards": [
+      "ms-c12-016"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "What must you show?",
+     "answer": "the message and the tracking number",
+     "cards": [
+      "ms-c12-011",
+      "ms-c12-020"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "What is wrong with the label of the small parcel?",
+     "answer": "it is torn",
+     "cards": [
+      "ms-c12-018",
+      "ms-c12-022"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "Who is the recipient?",
+     "answer": "«Puan» Siti",
+     "cards": [
+      "ms-c12-019"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Ask the guard for your parcel: give your block and unit, show the message and make two requests with a ‹-kan› verb («Tolong simpankan …», «Boleh bawakan …?»).",
+     "answer": "Check: «Saya mahu ambil bungkusan» (the root, not ‹-kan›); the unit said with «Blok» and «unit»; at least two different ‹-kan› verbs spelt and said correctly («simpankan», «bawakan», «tunjukkan», «letakkan»). Accept the everyday root in speech if the ‹-kan› form was also used once.",
+     "cards": [
+      "ms-c08-042",
+      "ms-c02-041",
+      "ms-c12-002",
+      "ms-c12-005",
+      "ms-c12-014"
+     ],
+     "points": [
+      "ms-c12-g02",
+      "ms-c12-g03",
+      "ms-c12-g05",
+      "ms-c12-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can ask for a favour with «Tolong» or «Boleh» and a ‹-kan› verb: «Tolong simpankan bungkusan ini.», «Boleh tunjukkan mesej itu?»",
+     "ja": "«Tolong» か «Boleh» と ‹-kan› の動詞でお願いができる：«Tolong simpankan bungkusan ini.»、«Boleh tunjukkan mesej itu?»"
+    },
+    {
+     "en": "I can ask and answer about a parcel at the guardhouse, and choose between the root («ambil») and the ‹-kan› form («ambilkan»).",
+     "ja": "守衛所の荷物についてたずね、答えられる。語根（«ambil»）と ‹-kan› の形（«ambilkan»）を使い分けられる。"
+    },
+    {
+     "en": "I can follow a guard's questions about a parcel and read a notice and a message about a parcel on a label.",
+     "ja": "荷物についての守衛さんの質問が分かり、荷物のラベルについての掲示とメッセージを読める。"
+    },
+    {
+     "en": "I can collect a parcel in a short role-play and handle a torn label.",
+     "ja": "短いロールプレイで荷物を受け取り、ラベルが破れている場合にも対応できる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  },
+  {
+   "id": "12b-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "12B",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c12-g04",
+    "ms-c12-g06",
+    "ms-c12-g07",
+    "ms-c12-g02",
+    "ms-c12-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice at the management office",
+     "ms": "Sila hubungi pejabat pengurusan. Sila isi borang aduan. Juruteknik datang petang ini, pukul tiga. Ada kebocoran di siling Blok B, unit 12-3."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "Which block and unit is Mei Ling in?",
+     "read": "Selamat pagi. Saya Mei Ling, Blok C, unit 5-2. Ada kebocoran di paip bilik air saya.",
+     "answer": "Block C, unit 5-2",
+     "cards": [
+      "ms-c12-023",
+      "ms-c12-014",
+      "ms-c12-035"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "When did the leak start?",
+     "read": "Malam tadi. Air banyak di lantai.",
+     "answer": "last night",
+     "cards": [
+      "ms-c04-011",
+      "ms-d-rumah-ruang-tamu-08"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "What does the office ask her to switch off?",
+     "read": "Tolong matikan kipas dan lampu dulu. Kami akan menghubungi juruteknik.",
+     "answer": "the fan and the light",
+     "cards": [
+      "ms-c12-033",
+      "ms-d-rumah-ruang-tamu-07",
+      "ms-d-rumah-ruang-tamu-06"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "Which slot does she choose?",
+     "read": "Petang ini, pukul empat. Tolong hubungi saya sebelum juruteknik sampai.",
+     "answer": "this afternoon at four",
+     "cards": [
+      "ms-c04-010",
+      "ms-c04-003",
+      "ms-c12-027"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "What will the technician do if the pipe is broken?",
+     "read": "Baik. Juruteknik akan membaiki paip itu. Kalau paip itu rosak, juruteknik akan menukar paip itu.",
+     "answer": "replace the pipe",
+     "cards": [
+      "ms-c12-025",
+      "ms-c11-026",
+      "ms-c12-037"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "What is the second problem?",
+     "read": "Satu lagi. Tolong perlahankan muzik di unit sebelah. Bising sangat.",
+     "answer": "loud music in the next unit",
+     "cards": [
+      "ms-c12-044",
+      "ms-c02-074",
+      "ms-c06-030"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to repair",
+     "answer": "«membaiki»",
+     "cards": [
+      "ms-c12-026"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: contact (a request)",
+     "answer": "«hubungi»",
+     "cards": [
+      "ms-c12-027"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: switch off (a request)",
+     "answer": "«matikan»",
+     "cards": [
+      "ms-c12-033"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: ceiling",
+     "answer": "«siling»",
+     "cards": [
+      "ms-c12-038"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: technician",
+     "answer": "«juruteknik»",
+     "cards": [
+      "ms-c12-036"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: complaint, problem report",
+     "answer": "«aduan»",
+     "cards": [
+      "ms-c12-042"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"Can you contact the technician?\"",
+     "answer": "«Boleh hubungi juruteknik?»",
+     "cards": [
+      "ms-c02-041",
+      "ms-c12-027",
+      "ms-c12-036"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"The technician is repairing the pipe.\"",
+     "answer": "«Juruteknik sedang membaiki paip.»",
+     "cards": [
+      "ms-c04-035",
+      "ms-c12-026",
+      "ms-c12-037"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"There is a leak in my ceiling.\"",
+     "answer": "«Ada kebocoran di siling saya.»",
+     "cards": [
+      "ms-c12-035",
+      "ms-c12-038"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Write the request: please switch that light off first.",
+     "answer": "«Tolong matikan lampu itu dulu.»",
+     "cards": [
+      "ms-c08-042",
+      "ms-c12-033",
+      "ms-d-rumah-ruang-tamu-06"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "Whom should you contact?",
+     "answer": "the management office",
+     "cards": [
+      "ms-c12-027",
+      "ms-c12-015"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "What should you fill in?",
+     "answer": "the complaint form",
+     "cards": [
+      "ms-d-bank-pos-02",
+      "ms-c12-042"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "When does the technician come?",
+     "answer": "this afternoon at three",
+     "cards": [
+      "ms-c12-036",
+      "ms-c04-003"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "Where is the leak?",
+     "answer": "in the ceiling of Block B, unit 12-3",
+     "cards": [
+      "ms-c12-035",
+      "ms-c12-038"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Telephone the management office: give your block and unit, report a leak with «Ada kebocoran di … saya», and ask the office to do two things («Tolong matikan …», «Boleh hubungi …?»).",
+     "answer": "Check: «Ada kebocoran di … saya» with «di» and the place; «hubungi» with the person directly; one ‹-kan› verb spelt and said correctly («matikan», «bersihkan», «kosongkan»); a time asked with «Bila …?» Accept «tutup lampu» in speech if the ‹-kan› form was also used once.",
+     "cards": [
+      "ms-c12-035",
+      "ms-c12-038",
+      "ms-c12-027",
+      "ms-c12-033",
+      "ms-c12-036"
+     ],
+     "points": [
+      "ms-c12-g04",
+      "ms-c12-g06",
+      "ms-c12-g07",
+      "ms-c12-g02",
+      "ms-c12-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can ask someone to contact a person with «Boleh hubungi …?» and say that a technician is repairing something with «sedang membaiki».",
+     "ja": "«Boleh hubungi …?» で人に連絡してもらうよう頼み、«sedang membaiki» で技術者が修理中だと言える。"
+    },
+    {
+     "en": "I can report a leak with «Ada kebocoran di … saya», answer the office's questions and book a slot.",
+     "ja": "«Ada kebocoran di … saya» で水漏れを伝え、事務所の質問に答え、時間帯を決められる。"
+    },
+    {
+     "en": "I can follow a call to the management office and read a complaint form and a notice about a repair.",
+     "ja": "管理事務所への電話が分かり、苦情の用紙と修理についての掲示を読める。"
+    },
+    {
+     "en": "I can report a problem and agree a repair time in a short role-play, and handle a changed time.",
+     "ja": "短いロールプレイで問題を伝えて修理の時間を決め、時間の変更にも対応できる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  }
+ ],
+ "skills": [],
+ "fast": {
+  "id": "fast",
+  "title": {
+   "en": "Fast-course summary pack",
+   "ja": "速習コース"
+  },
+  "block": "Fast",
+  "minutes": 45,
+  "explain": {
+   "en": "Chapter 12 in one 45-minute session: 48 core words, the ‹-kan› and ‹-i› verbs (the root, what the suffix adds and the spelling), the request «Tolong simpankan …», collecting a parcel and reporting a leak; then self-study in Kata-Kata. All names and details are fictional.",
+   "ja": "第12章速習：45分で基本の48語、‹-kan› と ‹-i› の動詞（語根・接尾辞の働き・つづり）、依頼 «Tolong simpankan …»、荷物の受け取り、水漏れの連絡 «Ada kebocoran di … saya» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+  },
+  "goals": [
+   {
+    "en": "I can ask a guard to keep, bring or show something with a ‹-kan› verb.",
+    "ja": "‹-kan› の動詞で守衛さんに預かる・持ってくる・見せるよう頼める。"
+   },
+   {
+    "en": "I can collect a parcel and read a parcel label.",
+    "ja": "荷物を受け取り、荷物のラベルを読める。"
+   },
+   {
+    "en": "I can report a leak to the management office.",
+    "ja": "管理事務所に水漏れを連絡できる。"
+   },
+   {
+    "en": "I can ask the office to contact me and say that a technician is repairing something.",
+    "ja": "事務所に連絡を頼み、技術者が修理中だと言える。"
+   }
+  ],
+  "core": [
+   "ms-c12-001",
+   "ms-c12-002",
+   "ms-c12-003",
+   "ms-c12-005",
+   "ms-c12-006",
+   "ms-c12-008",
+   "ms-c12-011",
+   "ms-c12-013",
+   "ms-c12-016",
+   "ms-c12-014",
+   "ms-c12-018",
+   "ms-c12-022",
+   "ms-c12-035",
+   "ms-c12-038",
+   "ms-c12-036",
+   "ms-c12-026",
+   "ms-c12-027",
+   "ms-c12-033",
+   "ms-c12-034",
+   "ms-c12-040",
+   "ms-c12-046",
+   "ms-c12-047",
+   "ms-c12-048",
+   "ms-c12-049",
+   "ms-c12-004",
+   "ms-c12-007",
+   "ms-c12-009",
+   "ms-c12-010",
+   "ms-c12-012",
+   "ms-c12-015",
+   "ms-c12-017",
+   "ms-c12-023",
+   "ms-c12-019",
+   "ms-c12-020",
+   "ms-c12-021",
+   "ms-c12-037",
+   "ms-c12-041",
+   "ms-c12-042",
+   "ms-c12-039",
+   "ms-c12-025",
+   "ms-c12-028",
+   "ms-c12-045",
+   "ms-c12-043",
+   "ms-c12-029",
+   "ms-c12-030",
+   "ms-c12-031",
+   "ms-c12-032",
+   "ms-c12-044"
+  ],
+  "core_note": {
+   "en": "Recognise only: «nombor tracking», the spoken form of «nombor penjejakan». The full course adds the revision words of both units."
+  },
+  "patterns": [
+   {
+    "frames": [
+     "ms-c12-f01"
+    ],
+    "examples": [
+     "Tolong simpankan bungkusan ini.",
+     "Tolong hantarkan bungkusan itu."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c12-f02"
+    ],
+    "examples": [
+     "Boleh tunjukkan mesej itu?",
+     "Boleh bawakan beg saya?"
+    ]
+   },
+   {
+    "frames": [
+     "ms-c12-f03",
+     "ms-c12-f02"
+    ],
+    "examples": [
+     "Saya mahu ambil bungkusan.",
+     "Boleh ambilkan bungkusan saya?"
+    ]
+   },
+   {
+    "frames": [
+     "ms-c12-f05",
+     "ms-c12-f04"
+    ],
+    "examples": [
+     "Boleh hubungi juruteknik?",
+     "Juruteknik sedang membaiki paip."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c12-f06",
+     "ms-c12-f01"
+    ],
+    "examples": [
+     "Ada kebocoran di siling saya.",
+     "Tolong matikan lampu itu dulu."
+    ]
+   }
+  ],
+  "remember": {
+   "en": "Remember: ‹-kan› on a root means do it for someone or make it happen («simpan» → «simpankan», ‹mati› → «matikan»); ‹-i› points at a person or place («hubungi»). Two k in «letakkan» and «tunjukkan»; «berikan» is ‹beri› + ‹-kan›, not ‹ber-› + «ikan»; «bersihkan» is «bersih» + ‹-kan›. In speech you will hear the root alone («simpan», «tutup»); say the ‹-kan› form. After «sudah», «sedang», «belum» or «akan», or with a third-person doer, use the meN- verb: «menyimpan», «menghantar».",
+   "ja": "‹-kan› は語根に付いて「誰かのためにする」「そうなるようにする」を表し（«simpan» → «simpankan»、‹mati› → «matikan»）、‹-i› は人や場所へ向かう動作です（«hubungi»）。«letakkan» と «tunjukkan» は k が二つで、«berikan» は ‹beri› ＋ ‹-kan›（‹ber-› ＋ «ikan» ではありません）、«bersihkan» は «bersih» ＋ ‹-kan› です。話し言葉では語根だけも聞きますが、言うときは ‹-kan› の形を使います。«sudah»・«sedang»・«belum»・«akan» のあと、または三人称の動作主のときは meN- の動詞（«menyimpan»・«menghantar»）を使います。"
+  },
+  "model": [
+   {
+    "speaker": "Tanaka",
+    "ms": "Selamat petang. Saya mahu ambil bungkusan. Sudah sampai?"
+   },
+   {
+    "speaker": "Guard",
+    "ms": "Sudah, encik. Unit berapa?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Blok B, unit 12-3."
+   },
+   {
+    "speaker": "Guard",
+    "ms": "Ada dua bungkusan. Boleh tunjukkan mesej itu?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Boleh. Nombor penjejakan ada dalam mesej ini."
+   },
+   {
+    "speaker": "Guard",
+    "ms": "Bungkusan kecil itu bukan untuk encik. Label ini koyak."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Oh, bukan untuk saya. Tolong simpankan bungkusan kecil itu di pondok pengawal."
+   },
+   {
+    "speaker": "Guard",
+    "ms": "Baik, encik."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Selamat pagi. Ada kebocoran di siling bilik air saya."
+   },
+   {
+    "speaker": "Office",
+    "ms": "Tolong matikan lampu itu dulu. Kami akan menghubungi juruteknik."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Baik, saya matikan lampu itu sekarang. Bila juruteknik boleh datang?"
+   },
+   {
+    "speaker": "Office",
+    "ms": "Ada slot petang ini, pukul tiga. Boleh?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Boleh. Tolong hubungi saya sebelum juruteknik sampai."
+   }
+  ],
+  "task": [
+   {
+    "en": "A: You are the guard or the office (fictional). Two parcels are in the guardhouse; the small one has a torn label. Later the resident reports a leak.",
+    "ja": "A：守衛または管理事務所の担当です（架空）。守衛所に荷物が二つあり、小さい方はラベルが破れています。あとで住民が水漏れを連絡します。"
+   },
+   {
+    "en": "B: You are the resident. Collect your parcel, ask the guard to keep the small one, then report a leak in your ceiling, switch off the light and ask to be contacted.",
+    "ja": "B：住民です。荷物を受け取り、小さい荷物を預かってもらい、天井の水漏れを連絡し、電灯を消し、連絡を頼みます。"
+   },
+   {
+    "en": "Change of plan: A says «Maaf, juruteknik datang pukul dua, bukan pukul tiga.» B agrees and asks to be contacted before the technician arrives.",
+    "ja": "変更：Aが «Maaf, juruteknik datang pukul dua, bukan pukul tiga.» と言い、Bは了承して技術者が着く前の連絡を頼みます。"
+   }
+  ],
+  "guide": [
+   {
+    "en": "Before the session: Kata-Kata Sedia Kelas c12 (frames ms-c12-f01 and ms-c12-f02)."
+   },
+   {
+    "en": "After the session: all 49 Kata-Kata chapter 12 cards (ms-c12-001 to ms-c12-049; ms-c12-024 «nombor tracking» is recognise only) and frames ms-c12-f01 to ms-c12-f06 in the frame drill and Susun Ayat; the Kata-Kata scenario \"Parcels and a leak\" matches this pack.",
+    "ja": "授業後：第12章のカードと文型を復習しましょう。"
+   },
+   {
+    "en": "No Dunia scene primes chapter 12. The Hanashishou home-condo scenes for chapter 12 are not yet tagged by chapter, so they are not assigned yet."
+   },
+   {
+    "en": "Optional full-course Cikgu Sensai units: unit 12A (parcels and ‹-kan› requests, with a writing block) and unit 12B (the leak and the repair, with a review block)."
+   },
+   {
+    "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure).",
+    "ja": "自習の目安は約9〜10時間です。"
+   }
+  ],
+  "steps": [
+   {
+    "from": 0,
+    "to": 5,
+    "do": {
+     "en": "recall chapter 11 (meN- verbs) and the request «Tolong» + root"
+    }
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "do": {
+     "en": "core words with their roots"
+    }
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "do": {
+     "en": "patterns 1 to 5"
+    }
+   },
+   {
+    "from": 25,
+    "to": 35,
+    "do": {
+     "en": "model conversation in pairs"
+    }
+   },
+   {
+    "from": 35,
+    "to": 45,
+    "do": {
+     "en": "task with the change of plan, then the self-check."
+    }
+   }
+  ],
+  "self_check": [
+   {
+    "prompt": "Say \"Please keep this parcel.\": ____________________",
+    "answer": "«Tolong simpankan bungkusan ini.»"
+   },
+   {
+    "prompt": "Say \"Can you show me the message?\": ____________________",
+    "answer": "«Boleh tunjukkan mesej itu?»"
+   },
+   {
+    "prompt": "Say \"Can you contact the technician?\": ____________________",
+    "answer": "«Boleh hubungi juruteknik?»"
+   },
+   {
+    "prompt": "Say \"There is a leak in my ceiling.\": ____________________",
+    "answer": "«Ada kebocoran di siling saya.»"
+   },
+   {
+    "prompt": "Say \"Please switch that light off first.\": ____________________",
+    "answer": "«Tolong matikan lampu itu dulu.»"
+   }
+  ],
+  "points": [
+   "ms-c12-g02",
+   "ms-c12-g03",
+   "ms-c12-g04",
+   "ms-c12-g05",
+   "ms-c12-g06",
+   "ms-c12-g07",
+   "ms-c12-g08"
+  ]
+ }
+}

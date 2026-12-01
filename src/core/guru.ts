@@ -276,8 +276,8 @@ export function stageSectionsOf(s: GuruStage): StageSection[] {
 
 /** The Guru screens in teaching order: every chapter, with a stage entry right after its last chapter. */
 export type GuruStop = { kind: 'chapter'; chapter: GuruChapter } | { kind: 'stage'; stage: GuruStage };
-export function guruSequence(chapters: GuruChapter[], stages: GuruStage[]): GuruStop[] {
-  const out: GuruStop[] = [];
+export function guruSequence<C extends { chapter: number }, S extends { stage: number; after_chapter: number }>(chapters: C[], stages: S[]): Array<{ kind: 'chapter'; chapter: C } | { kind: 'stage'; stage: S }> {
+  const out: Array<{ kind: 'chapter'; chapter: C } | { kind: 'stage'; stage: S }> = [];
   for (const c of chapters) {
     out.push({ kind: 'chapter', chapter: c });
     for (const s of stages.filter((x) => x.after_chapter === c.chapter)) out.push({ kind: 'stage', stage: s });
@@ -293,17 +293,36 @@ export function guruSequence(chapters: GuruChapter[], stages: GuruStage[]): Guru
   return out;
 }
 
-let mod: Promise<{ guru: unknown[]; stages: unknown[] }> | null = null;
+/** What the list and the previous / next buttons need of a chapter or a stage: loaded with the index, without the files themselves. */
+export interface GuruChapterRef {
+  chapter: number;
+  id: string;
+}
+export interface GuruStageRef {
+  id: string;
+  stage: number;
+  after_chapter: number;
+  title: GText;
+}
+export type GuruRefStop = { kind: 'chapter'; chapter: GuruChapterRef } | { kind: 'stage'; stage: GuruStageRef };
+
+let mod: Promise<typeof import('virtual:katakata-guru')> | null = null;
 const data = () => (mod ??= import('virtual:katakata-guru'));
-let cache: Promise<GuruChapter[]> | null = null;
-let stageCache: Promise<GuruStage[]> | null = null;
-/** Every live Guru chapter (lazy: the data is its own bundle chunk, precached for offline use like the rest). */
-export function loadGuru(): Promise<GuruChapter[]> {
-  cache ??= data().then((m) => (m.guru as GuruChapter[]).slice().sort((a, b) => a.chapter - b.chapter));
-  return cache;
+const loaded = new Map<string, Promise<unknown>>();
+/** The index: chapter numbers and stage titles, in teaching order's raw lists (small; the files load one at a time). */
+export async function loadGuruIndex(): Promise<{ chapters: GuruChapterRef[]; stages: GuruStageRef[] }> {
+  const m = await data();
+  return { chapters: m.index.chapters.slice().sort((a, b) => a.chapter - b.chapter), stages: m.index.stages.slice().sort((a, b) => a.stage - b.stage) };
 }
-/** Every live stage entry (Stage 1 after chapter 9, Stage 2 after chapter 18), in the same lazy chunk. */
-export function loadStages(): Promise<GuruStage[]> {
-  stageCache ??= data().then((m) => (m.stages as GuruStage[]).slice().sort((a, b) => a.stage - b.stage));
-  return stageCache;
+function loadFile<T>(key: string): Promise<T | undefined> {
+  let p = loaded.get(key);
+  if (!p) {
+    p = data().then((m) => m.loaders[key]?.().then((x) => x.default));
+    loaded.set(key, p);
+  }
+  return p as Promise<T | undefined>;
 }
+/** One Guru chapter (its own chunk, fetched when its screen opens). */
+export const loadChapter = (n: number) => loadFile<GuruChapter>(String(n));
+/** One stage entry (its own chunk). */
+export const loadStage = (id: string) => loadFile<GuruStage>(id);

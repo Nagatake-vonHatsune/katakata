@@ -32,7 +32,8 @@ def main() -> None:
         'components': unit['components'](ledger),
     }
     if fast is not None:
-        packs = importlib.import_module('suite.fast').PACKS
+        fastmod = importlib.import_module('suite.fast')
+        packs = fastmod.PACKS + getattr(fastmod, 'STAGE2_PACKS', [])  # chapters 10 to 18 are in STAGE2_PACKS
         pack = next(p for p in packs if p['chapter_id'] == f'ms-c{fast:02d}')
         out['fast'] = {k: v for k, v in pack.items() if k != 'components'} | {'components': pack['components'](ledger)}
     grammar = [g for g in suite.GRAMMAR if g['chapter_id'] == out['unit']['chapter_id']]

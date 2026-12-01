@@ -1,0 +1,5510 @@
+{
+ "schema": "katakata.guru/1",
+ "lang": "ms",
+ "id": "g11",
+ "chapter": 11,
+ "status": "live",
+ "ja_review": "pending",
+ "source": {
+  "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+  "commit": "53c89c9",
+  "files": [
+   "suite/ms_c11a.py",
+   "suite/ms_c11b.py",
+   "suite/fast.py (chapter 11)"
+  ],
+  "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c10-c13-port.md)."
+ },
+ "title": {
+  "en": "meN- verbs",
+  "ja": "meN- の動詞"
+ },
+ "genre": {
+  "en": "Work"
+ },
+ "goal": {
+  "en": "Say who did what at the office with meN- verbs, ask who sent or received a file, and turn a meN- line into its «di-» partner."
+ },
+ "scene": {
+  "en": "11A: A Tuesday morning at a fictional Japanese company in Kuala Lumpur: «Encik» Tanaka asks «Puan» Aini and «Encik» Rahman who has read, sent, received and opened the email and the file from Japan. All names, times and files are fictional. 11B: A Tuesday afternoon at a fictional Japanese company in Kuala Lumpur: «Encik» Tanaka and «Cik» Mei Ling check a slide draft and its deadline, then talk about the weekend over coffee. All names, times and plans are fictional.",
+  "ja": "11A：火曜日の朝、クアラルンプールの架空の日本企業。田中さんが、アイニさんとラーマンさんに、日本から来たメールとファイルを誰が読み、送り、受け取り、開けたかをたずねます。名前・時刻・ファイルはすべて架空です。 11B：火曜日の午後、クアラルンプールの架空の日本企業。田中さんとメイリンさんが、スライドの下書きと締め切りを確認し、そのあとコーヒーを飲みながら週末の話をします。名前・時刻・予定はすべて架空です。"
+ },
+ "plan": {
+  "units": [
+   {
+    "id": "11A",
+    "title": {
+     "en": "Unit 11A · Work"
+    },
+    "goal": {
+     "en": "Say who did what at the office with meN- verbs, ask who sent or received a file, and turn a meN- line into its «di-» partner."
+    }
+   },
+   {
+    "id": "11B",
+    "title": {
+     "en": "Unit 11B · Work"
+    },
+    "goal": {
+     "en": "Check a draft and confirm a deadline, say what you will do at the weekend, and use the rest of the meN- spelling: meny-, meng- for k, menge-."
+    }
+   }
+  ],
+  "before_after": [
+   {
+    "en": "11A: Before Block A: Kata-Kata Sedia Kelas c11 (frames ms-c11-f01 and ms-c11-f02)."
+   },
+   {
+    "en": "11A: After Block D: the Kata-Kata chapter 11 deck with spaced review, frames ms-c11-f01, ms-c11-f02, ms-c11-f03, ms-c11-f05 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "11A: Hanashishou (Stage 2): the plan links chapter 11 to the office scene report_deadline for unit 11B, with «mendaki» from the social pack. Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+   },
+   {
+    "en": "11A: Next: unit 11B (the draft, the deadline and the weekend), then the review block after 11B."
+   },
+   {
+    "en": "11B: Before Block A: Kata-Kata Sedia Kelas c11 (frames ms-c11-f01 and ms-c11-f02)."
+   },
+   {
+    "en": "11B: After Block D: the Kata-Kata chapter 11 deck with spaced review, frames ms-c11-f04, ms-c11-f06, ms-c11-f01, ms-c11-f03 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+   },
+   {
+    "en": "11B: Hanashishou (Stage 2): the plan links chapter 11 to the office scene report_deadline for this unit, with «mendaki» from the social pack. Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet. The full story already contains later words and suffixes."
+   },
+   {
+    "en": "11B: Next: the review block after 11B (chapters 10 and 11), then chapter 12 (suffixed verb forms)."
+   }
+  ],
+  "blocks": [
+   {
+    "id": "A",
+    "unit": "11A",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can say who did what with a taught meN- verb and a thing: «Puan Aini membaca emel itu.»",
+     "ja": "習った meN- の動詞と物で、誰が何をしたかを言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: chapters 9 and 10 («di-» partners; ber- routines) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first (the active line and its «di-» partner), question and answer before the rule; then the vocabulary in three groups with each root, its chapter and the nasal change (reading, writing and files 7, buying, paying and carrying 6, senses, calling and everyday tasks 7). Write the six fronts ‹mem-›, ‹men-›, ‹meng-›, ‹me-› and the dropped t and p on the board."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "11a-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "11A",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can ask and answer «Siapa yang …?» and «Awak sedang … apa?» with meN- verbs, and turn a meN- line into its «di-» partner.",
+     "ja": "meN- の動詞で «Siapa yang …?» と «Awak sedang … apa?» をたずね、答えられる。meN- の文を «di-» の文に言い換えられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say who sent the file, with the doer first and then with the thing first."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (spoken to standard first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "11a-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "11a-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "11a-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "11A",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a colleague's morning with files and emails, and report who sent, received and opened what.",
+     "ja": "同僚の朝のファイルやメールの話が分かり、誰が何を送り、受け取り、開けたかを伝えられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one thing they sent and one thing they received."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "11a-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "11a-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "11a-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "11A",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check the meN- spelling of each verb and its «di-» partner, and correct a short report.",
+     "ja": "各 meN- の動詞のつづりと «di-» の相手を確認し、短い報告を直せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 11), then the markers drill with new cues and a spelling check of «membeli», «menulis», «memanggil», «mencari», «menghantar»."
+      },
+      "ref": "11a-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "11a-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "11a-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: unit 11B: the draft, the deadline and the weekend (Kata-Kata c11 cards ms-c11-021 to ms-c11-043 and ms-c11-045 to ms-c11-047, and frames f04, f06)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "11A",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can explain who read, sent and received a file in a short role-play, and change one fact.",
+     "ja": "短いロールプレイで、誰がファイルを読み、送り、受け取ったかを説明し、事実を一つ変えられる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three things you did at work yesterday with meN- verbs."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c11-s01 to ms-c11-s08 (Tanaka, «Puan» Aini and «Encik» Rahman, the email and the file) twice; learners tick the meN- verbs they hear."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own files and names, without the script."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a changed morning: the file cannot be opened, so A explains who sent it, who received it and who is looking for the password; B asks «Siapa yang …?» and «Awak sedang … apa?»"
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "11a-culture-1"
+     }
+    ]
+   },
+   {
+    "id": "A",
+    "unit": "11B",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can request a check with «Tolong semak …» and say what I want to do this weekend with «mahu» and a meN- verb.",
+     "ja": "«Tolong semak …» で確認を頼み、«mahu» ＋ meN- の動詞で今週末したいことを言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: unit 11A (who sent and received the file) from the opener prompts."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu questions from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Pattern focus: patterns 1 and 2 first (the request and the weekend plan), question and answer before the rule; then the vocabulary in three groups with each root and the nasal change (the draft and the deadline 6, messages, phones, money and choices 7, free time, help and renting 8). Write the full spelling table on the board."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions (Drill 2, items 1 to 3)."
+      },
+      "ref": "11b-drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "unit": "11B",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can ask and answer about a draft, a deadline and the weekend, and spell the meN- verbs with s, k and one-syllable roots.",
+     "ja": "下書き・締め切り・週末についてたずね、答えられる。s・k・一音節の語根の meN- の動詞をつづれる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say your weekend plan with «Hujung minggu ini saya mahu …»."
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: pattern table, substitution, transformation (spoken to standard first), question and answer, question-word choice, short dialogues, then the markers drill."
+      },
+      "ref": "11b-drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation, gapped form, then the changed-facts variant."
+      },
+      "ref": "11b-conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal without the script."
+      },
+      "ref": "11b-conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "unit": "11B",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow a colleague's weekend plans and a message about a draft, and agree when the draft will be ready.",
+     "ja": "同僚の週末の予定と下書きについてのメッセージが分かり、下書きがいつできるかを決められる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: each learner says one thing they asked a colleague to check."
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: read the questions, two readings, check, then shadow three lines."
+      },
+      "ref": "11b-listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing."
+      },
+      "ref": "11b-reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task with role cards; announce the change of plan halfway."
+      },
+      "ref": "11b-task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "unit": "11B",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check the spelling of the meN- verbs and correct a short message about a draft.",
+     "ja": "meN- の動詞のつづりを確認し、下書きについての短いメッセージを直せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (chapters 1 to 11), then the markers drill with new cues and a spelling check of «menyewa», «mengira», «mengecas», «memesan», «meminjam»."
+      },
+      "ref": "11b-drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Unit test (low-stakes)."
+      },
+      "ref": "11b-test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback."
+      },
+      "ref": "11b-test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview: the review block for chapters 10 and 11 (45 minutes), then chapter 12 (suffixed verb forms)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "unit": "11B",
+    "title": {
+     "en": "Scene transfer"
+    },
+    "goal": {
+     "en": "I can confirm a deadline and chat about the weekend in a short role-play, and handle a moved deadline.",
+     "ja": "短いロールプレイで締め切りを確認して週末の話をし、締め切りの変更にも対応できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: say three things you do for work and one thing you want to do this weekend."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: read the Kata-Kata scenario lines ms-c11-s09 to ms-c11-s18 (Tanaka and «Cik» Mei Ling: the draft, the deadline, the weekend, the coffee) twice; learners tick the meN- verbs they hear."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play in pairs: pairs play the same scene with their own draft and weekend plan, without the script."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Changed situation: a moved deadline: B says the deadline is now Thursday; A says when the draft will be ready, who will check it and who will send it."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture and usage note discussion, and the home-practice briefing."
+      },
+      "ref": "11b-culture-1"
+     }
+    ]
+   }
+  ],
+  "listen_for": [
+   {
+    "en": "11A: Load: 21 core words in three groups (reading, writing and files 8; buying, paying and carrying 6; senses, calling and everyday tasks 7), no recognition word (no Dunia scene primes chapter 11), and revision of the roots, the «di-» partners, the office words and the markers. Suggested order: Block A the first group with patterns 1 and 2; Block B the second group with pattern 3; the third group with pattern 4 in Block B or C. If the pilot shows 21 is too many, the natural cut is: «membaca», «menulis», «menghantar», «menerima», «membuka», «membeli», «membayar», «mencari», «menunggu», «memanggil» first; the rest second."
+   },
+   {
+    "en": "11A: The scene lines ms-c11-s06 and ms-c11-s07 use «menelefon», a unit 11B core word (card ms-c11-040). Gloss it as \"to phone\" and treat it as recognition here; it is taught in 11B."
+   },
+   {
+    "en": "11A: meN- rule (plan section 3, Sam 13 Nov 2026): ‹mem-› before b; ‹men-› before c, d, j; ‹meng-› before h or a vowel; ‹me-› before l and m; t and p drop («menulis», «memanggil»). The nasal-change traps from the Kata-Kata cards: «memanggil», not *mempanggil (card ms-c11-013); «menulis», not *mentulis (ms-c11-003); «menutup», not *mentutup (ms-c11-008); «menunggu», not *mentunggu (ms-c11-019). «memasak» keeps its m (ms-c11-004): not *memmasak. Unit 11B adds s and k and the one-syllable roots («menyewa», ‹menyapu› as a mention only, «mengira», «mengecas»)."
+   },
+   {
+    "en": "11A: Common traps from the cards: «menerima» (ms-c11-015) and «melihat» (ms-c11-017) are whole words; their roots are not taught alone. «melihat» is standard, everyday speech says «tengok» (ms-c11-017). «menghantar» (ms-c11-014) also means to take someone to a place. The «di-» partner appears only where the card names one (chapter 9); do not make a «di-» form for «mencari», «menjawab», «melihat», «mendengar», «menunggu» or «menerima»."
+   },
+   {
+    "en": "11A: Where Japanese learners usually slip: (1) treating ‹meN-› like ます or like the past, and so adding it to every verb; (2) a requested action takes the plain root («Tolong baca emel ini»), not the meN- form: *«Tolong membaca emel ini» is wrong; (3) 聞く covers «mendengar» (hear, listen to) and asking a question («tanya», chapter 2): ask which they mean; (4) spelling: dropping the first sound of b, c, d, j («membeli» is right, *meli is wrong) or keeping it for t and p (*mentulis, *mempanggil); (5) reading the «di-» form as a complaint because the Japanese passive often is one; (6) 見る covers «melihat» and «tengok»: teach «melihat» first, accept «tengok» in speech."
+   },
+   {
+    "en": "11A: In conversation, focus the doer with «yang» («Encik Tanaka yang membeli kopi itu», «Siapa yang membaca emel itu?»); the model conversation does this. Keep «di-» … «oleh» for the drills and for written notices (Sam, 13 Nov 2026: in speech people focus with «yang»)."
+   },
+   {
+    "en": "11A: Standard first: teach the meN- form, accept the everyday root in speech («baca», «hantar», «beli», «tengok»), and never mark it wrong in a speaking task. No other spoken contraction is needed in this unit."
+   },
+   {
+    "en": "11A: The scene follows Kata-Kata c11 (scenario lines ms-c11-s01 to s08, frames f01, f02, f03 and f05). All names, times and files are fictional; learners may use their real office or an invented one."
+   },
+   {
+    "en": "11A: Cumulative question words: chapters 1 to 11. Chapter 11 adds no new question word."
+   },
+   {
+    "en": "11B: Load: 24 core words in three groups (the draft and the deadline 6; messages, phones, money and choices 7; free time, help and renting 11), two recognition entries («tukar» and «deadline»), and revision of the roots, the office, free time and the markers. Suggested order: Block A the first group with patterns 1 and 2; Block B the second group with pattern 3 (the spelling table); the third group with pattern 4 in Block B or C. If the pilot shows 24 is too many, the natural cut is: «menyemak», «semak», «draf», «tarikh akhir», «mesej», «menelefon», «mendaki», «memesan», «menyewa», «mengecas» first; the rest second."
+   },
+   {
+    "en": "11B: The nasal-change traps from the Kata-Kata cards: «menyewa», not *mensewa (card ms-c11-021); «mengira», not *mengkira (ms-c11-027); «mengecas», not *mengcas (ms-c11-041); «memilih», «meminjam» and «memesan» drop the p (ms-c11-029 to -031); «menolong» drops the t (ms-c11-032). The same rule for ‹menyapu› (to sweep; a practice-pool word, ledger L-1304, not taught in class; quoted only): ‹meny-›, not *mensapu. Say the root aloud first, then the front, then the whole verb."
+   },
+   {
+    "en": "11B: Other traps: «semak» as a request takes the plain root (card ms-c11-038: «Tolong semak draf ini»), not the meN- form. «menyewa» is to rent and «meminjam» to borrow for a while (ms-c11-030); 借りる covers both. «menolong» is a verb (\"to help\"); «tolong» is the request (chapter 8, ms-c11-032). «melancong» takes no object and has no «di-» form (ms-c11-022). «rancangan» is learned as a whole word (ms-c11-037)."
+   },
+   {
+    "en": "11B: Spoken forms (recognition only): «tukar» for «menukar» (ms-c11-042) and «deadline» for «tarikh akhir» (ms-c11-043). Both are labelled spoken wherever they appear and never in a key, a dialogue or the listening. «nak» (spoken «mahu») is a Stage 1 pair: accept it in speech."
+   },
+   {
+    "en": "11B: Where Japanese learners usually slip: (1) 借りる for both «menyewa» and «meminjam»; (2) using the meN- form in a request: *«Tolong menyemak draf ini»; (3) repeating the first sound of the root: *mensewa, *mengkira; (4) forgetting ‹menge-› for a one-syllable root (*mengcas); (5) hearing «mahu» + a meN- verb as a polite future: «mahu» is \"want\", and «akan» is \"will\"; (6) 聞く, 見る and 払う have more than one Malay verb: decide the meaning first."
+   },
+   {
+    "en": "11B: Standard first: teach the meN- form, accept the everyday root in speech («semak», «tukar», «cas», «telefon»), and never mark it wrong in a speaking task. The review block after this unit has no new words."
+   },
+   {
+    "en": "11B: The scene follows Kata-Kata c11 (scenario lines ms-c11-s09 to s18, frames f04 and f06, with f01 and f03 returning). All names, times and plans are fictional; learners may use their real week or an invented one."
+   },
+   {
+    "en": "11B: Cumulative question words: chapters 1 to 11. Chapter 11 adds no new question word."
+   }
+  ],
+  "key": [
+   {
+    "en": "Answer keys are on each component. Japanese text awaits native review."
+   },
+   {
+    "en": "Standard forms first; spoken forms are labelled. ber- verbs are taught as whole ledger forms, each with its root; no meN- verb (chapter 11) and no suffixed verb form (chapter 12)."
+   }
+  ]
+ },
+ "opener": {
+  "id": "opener",
+  "title": {
+   "en": "Chapter opener",
+   "ja": "導入"
+  },
+  "block": "A",
+  "minutes": 5,
+  "explain": {
+   "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+   "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+  },
+  "sections": [
+   {
+    "heading": {
+     "en": "11A · Setting and recall",
+     "ja": "11A・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from chapters 9 and 10: say three things with «di-» (what was made, bought and sent) and three things you do in the morning with ber- verbs.",
+      "ja": "第9章と第10章の復習：«di-» で、作られたもの・買われたもの・送られたものを三つ、ber- の動詞で毎朝することを三つ言いましょう。"
+     },
+     {
+      "en": "Recall prompt: «Kek ini dibuat oleh siapa?» «Fail itu dihantar oleh siapa?» «Pukul berapa encik bersarapan?»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "11A · Classroom and home learning",
+     "ja": "11A・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c11 (frames ms-c11-f01 and ms-c11-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c11（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 11 cards for this unit (the 21 cards ms-c11-001 to ms-c11-020 and ms-c11-044) and the frames ms-c11-f01, f02, f03 and f05.",
+      "ja": "授業後：このユニットの第11章のカード（21枚：ms-c11-001〜ms-c11-020 と ms-c11-044）と文型 f01・f02・f03・f05。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "11B · Setting and recall",
+     "ja": "11B・場面と復習"
+    },
+    "lines": [
+     {
+      "en": "Without notes, from unit 11A: say who sent a file, who received it and what you are doing now, with the doer first.",
+      "ja": "ユニット11Aの復習：誰がファイルを送り、誰が受け取ったか、今何をしているかを、動作主を先にして言いましょう。"
+     },
+     {
+      "en": "Recall prompt: «Siapa yang menghantar fail itu?» «Siapa yang menerima fail itu?» «Awak sedang menulis apa?»"
+     },
+     {
+      "en": "Write one question for Tanya Cikgu before you look at the new words.",
+      "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "11B · Classroom and home learning",
+     "ja": "11B・授業と自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas c11 (frames ms-c11-f01 and ms-c11-f02).",
+      "ja": "授業前：Kata-Kata Sedia Kelas c11（文型 f01・f02）。"
+     },
+     {
+      "en": "After class: the chapter 11 cards for this unit (the 26 cards ms-c11-021 to ms-c11-043 and ms-c11-045 to ms-c11-047 (the cards ms-c11-042 «tukar» and ms-c11-043 «deadline» are recognise only)) and the frames ms-c11-f04, f06, f01 and f03.",
+      "ja": "授業後：このユニットの第11章のカード（26枚：ms-c11-021〜ms-c11-043 と ms-c11-045〜ms-c11-047。ms-c11-042 «tukar» と ms-c11-043 «deadline» は聞いて分かればよい）と文型 f04・f06・f01・f03。"
+     },
+     {
+      "en": "Self-study planning figure: about three hours for this full-course unit.",
+      "ja": "自習の目安：このユニットで約3時間。"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "11A: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "11A: Recall answers: e.g. «Kek ini dibuat oleh isteri saya.» «Kopi ini dibeli oleh Encik Tanaka.» «Fail itu dihantar oleh Puan Aini.» «Setiap pagi saya bersarapan pukul tujuh.» Then show the new standard forms behind «dibuat», «dibeli» and «dihantar»: «membuat», «membeli», «menghantar»."
+   },
+   {
+    "en": "11B: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+   },
+   {
+    "en": "11B: Recall answers: e.g. «Puan Aini yang menghantar fail itu.» «Encik Rahman yang menerima fail itu.» «Saya sedang menulis emel.» Then show the new request form: «Tolong semak draf ini.»"
+   }
+  ]
+ },
+ "grammar": {
+  "id": "grammar",
+  "title": {
+   "en": "Pattern and grammar focus",
+   "ja": "文型と文法"
+  },
+  "block": "A",
+  "minutes": 20,
+  "explain": {
+   "en": "Practise the questions and answers aloud first, then read the explanation.",
+   "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+  },
+  "key": [
+   {
+    "en": "11A: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "11A: Pattern IDs are the Kata-Kata chapter 11 frames f01, f02, f03 and f05 (f04 and f06 are unit 11B; f03 and f01 return there). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "11A: Pattern 1: doer + meN- verb + the thing. If a learner says «Puan Aini baca emel itu», accept it as everyday speech and model «membaca». Write the front of each verb on the board and let the class find the rule from the first sound of the root."
+   },
+   {
+    "en": "11A: Pattern 2: the «di-» partner of the same line. Check that «oleh» comes before the doer and that the nasal change is gone: «dibaca», not *dimembaca. Verbs without a taught partner («mencari», «menjawab», «melihat», «mendengar», «menunggu», «menerima») stay active."
+   },
+   {
+    "en": "11A: Pattern 3: «Siapa yang» + meN- verb. Accept the short answer «Puan Aini.» and the full «Puan Aini yang menghantar fail itu.»"
+   },
+   {
+    "en": "11A: Pattern 4: «sedang» + meN- verb + «apa» at the end. Combine with «sudah», «belum» and «akan» in the markers drill."
+   },
+   {
+    "en": "11B: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+   },
+   {
+    "en": "11B: Pattern IDs are the Kata-Kata chapter 11 frames f04 and f06, with f01 and f03 from unit 11A returning with the 11B verbs (f02 and f05 are unit 11A). Explanations and Japanese comparisons are drafts."
+   },
+   {
+    "en": "11B: Pattern 1: the request takes the plain root («Tolong semak draf ini»). If a learner says *«Tolong menyemak draf ini», accept the meaning and model the root. Teach «tarikh akhir» in writing and accept «deadline» in speech."
+   },
+   {
+    "en": "11B: Pattern 2: «mahu» + a meN- verb. Contrast «menyewa» (rent) and «meminjam» (borrow). «melancong» takes «ke» + a place and no object."
+   },
+   {
+    "en": "11B: Pattern 3: the spelling session. Use the full table: ‹mem-› before b; t, p, s, k drop; ‹meng-› before h or a vowel; ‹men-› before c, d, j; ‹me-› before l, m, n, r, w, y; ‹menge-› before a one-syllable root. Say the root aloud first. Do not drill a verb that is not in the ledger."
+   },
+   {
+    "en": "11B: Pattern 4: «Siapa yang» + a meN- verb, answered with the doer in front of «yang» or with a short name."
+   }
+  ],
+  "points": [
+   {
+    "id": "ms-c11-g02",
+    "label": {
+     "en": "meN- verbs as whole words, each with its root, the nasal change and its ‹di-› partner: doer + verb + thing"
+    }
+   },
+   {
+    "id": "ms-c11-g03",
+    "label": {
+     "en": "The same event with the chapter 9 ‹di-› partner: Aini «membaca buku itu» = «Buku itu dibaca oleh» Aini"
+    }
+   },
+   {
+    "id": "ms-c11-g04",
+    "label": {
+     "en": "«Siapa yang» + meN- verb; the answer with the doer before «yang»"
+    }
+   },
+   {
+    "id": "ms-c11-g05",
+    "label": {
+     "en": "«sedang» / «sudah» / «belum» / «akan» + meN- verb; «Awak sedang» ___ «apa»?"
+    }
+   },
+   {
+    "id": "ms-c11-g06",
+    "label": {
+     "en": "A request takes the plain root: «Tolong semak» ___ «ini»; «tarikh akhir» (spoken deadline)"
+    }
+   },
+   {
+    "id": "ms-c11-g07",
+    "label": {
+     "en": "Plans with «mahu» + meN- verb: «Hujung minggu ini saya mahu» ___"
+    }
+   },
+   {
+    "id": "ms-c11-g08",
+    "label": {
+     "en": "Spelling of meN-: mem- before b; t, p, s, k drop; meng- before h or a vowel; men- before c, d, j; me- before l, m, n, r, w, y; menge- before a one-syllable root"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "11a-pattern-1",
+    "unit": "11A",
+    "frames": [
+     "ms-c11-f01"
+    ],
+    "qa": [
+     {
+      "a": "Puan Aini membaca emel itu?",
+      "b": "Ya. Puan Aini membaca emel itu pagi tadi."
+     },
+     {
+      "a": "Encik Rahman membuka fail itu?",
+      "b": "Ya. Dia membuka fail itu sekarang."
+     },
+     {
+      "a": "Encik Tanaka menulis jawapan itu?",
+      "b": "Tidak. Encik Rahman menulis jawapan itu."
+     },
+     {
+      "a": "Awak membeli apa di gerai?",
+      "b": "Saya membeli nasi lemak dan teh tarik."
+     },
+     {
+      "a": "Cik Mei Ling membawa payung?",
+      "b": "Ya. Dia membawa payung kerana hari hujan."
+     },
+     {
+      "a": "Awak menghantar apa kepada pengurus?",
+      "b": "Saya menghantar emel kepada pengurus."
+     }
+    ],
+    "note": {
+     "en": "A meN- verb is a root with ‹meN-› in front: «baca» → «membaca», «tulis» → «menulis». The doer comes first, then the verb, then the thing, with no little word for it: «Aini membaca buku itu.» (the Kata-Kata frame) or «Puan Aini membaca emel itu.» Only the front changes shape, and the first sound of the root decides how. ‹mem-› before b («membeli», «membaca», «membuat», «membuka», «membawa», «membayar»); ‹men-› before c, d and j («mencari», «mencuci», «mendengar», «menjawab», «menjual»); ‹meng-› before h or a vowel («menghantar», «mengambil»); ‹me-› before l and m («melihat», «memasak»: the m of «masak» stays). With t and p the first sound drops out: «tulis» → «menulis», «tutup» → «menutup», «tunggu» → «menunggu», «panggil» → «memanggil». Unit 11B adds s, k and one-syllable roots. In everyday speech people often leave meN- off: «Puan Aini baca emel itu» (spoken). The meN- form is the standard, so say it first; the verb never changes for who or when («sedang», «sudah» and «akan» do that job).",
+     "ja": "meN- の動詞は、語根の前に ‹meN-› を付けた形です：«baca» → «membaca»、«tulis» → «menulis»。動作主が先、次に動詞、最後に物が来て、「を」にあたる語はありません：«Puan Aini membaca emel itu.» 形が変わるのは前の部分だけで、語根の最初の音で決まります。b の前は ‹mem-›（«membeli»・«membaca»・«membuat»・«membuka»・«membawa»・«membayar»）、c・d・j の前は ‹men-›（«mencari»・«mencuci»・«mendengar»・«menjawab»・«menjual»）、h か母音の前は ‹meng-›（«menghantar»・«mengambil»）、l と m の前は ‹me-›（«melihat»・«memasak»：«masak» の m は残ります）。t と p は最初の音が落ちます：«tulis» → «menulis»、«tutup» → «menutup»、«tunggu» → «menunggu»、«panggil» → «memanggil»。s・k・一音節の語根は11Bで習います。日常会話では meN- を付けないこともよくあります：«Puan Aini baca emel itu»（話し言葉）。標準は meN- の形なので、まずこちらを言います。動詞は人や時で形が変わらず、«sedang»・«sudah»・«akan» が時を表します。"
+    },
+    "contrast": {
+     "en": "Japanese verbs have no prefix, so the nasal change is new, but the order doer + verb + thing matches 〜が〜を〜する. Two things mislead: ‹meN-› is not ます (it adds no politeness and no past), and there is no を: the thing follows the verb directly.",
+     "ja": "日本語の動詞には接頭辞がないので鼻音の変化は初めてですが、動作主＋動詞＋物の順は「〜が〜を〜する」と同じです。ただし二点に注意：‹meN-› は「ます」ではなく（ていねいさも過去も表しません）、「を」にあたる語もないので、物は動詞のすぐあとに置きます。"
+    }
+   },
+   {
+    "id": "11a-pattern-2",
+    "unit": "11A",
+    "frames": [
+     "ms-c11-f02"
+    ],
+    "qa": [
+     {
+      "a": "Siapa yang membaca emel itu?",
+      "b": "Emel itu dibaca oleh Puan Aini."
+     },
+     {
+      "a": "Fail itu dihantar oleh siapa?",
+      "b": "Fail itu dihantar oleh Puan Aini."
+     },
+     {
+      "a": "Kek ini dibuat oleh siapa?",
+      "b": "Kek ini dibuat oleh isteri saya."
+     },
+     {
+      "a": "Pintu itu dibuka oleh siapa?",
+      "b": "Pintu itu dibuka oleh Encik Rahman."
+     },
+     {
+      "a": "Kopi ini dibayar oleh siapa?",
+      "b": "Kopi ini dibayar oleh Cik Mei Ling."
+     },
+     {
+      "a": "Surat itu ditulis oleh Encik Tanaka?",
+      "b": "Ya. Surat itu ditulis oleh Encik Tanaka."
+     }
+    ],
+    "note": {
+     "en": "Chapter 9 gave you the «di-» verb: the thing comes first and «oleh» introduces the doer. It is the same event as the meN- line: «Aini membaca buku itu.» = «Buku itu dibaca oleh Aini.» and «Puan Aini membaca emel itu.» = «Emel itu dibaca oleh Puan Aini.» Choose by what you want to talk about: the doer first (meN-) or the thing first («di-»). Notice that the nasal change disappears in the «di-» form because «di-» is added to the plain root: «baca» → «membaca» but «dibaca»; «tulis» → «menulis» but «ditulis»; «panggil» → «memanggil» but «dipanggil». Not every meN- verb has a «di-» partner in this course: «mencari», «menjawab», «melihat», «mendengar», «menunggu» and «menerima» stay active here.",
+     "ja": "第9章で習った «di-» の動詞は、物が先に来て、«oleh» のあとに動作主を置きます。meN- の文と同じできごとです：«Puan Aini membaca emel itu.» ＝ «Emel itu dibaca oleh Puan Aini.» 何について話したいかで選びます：動作主が先なら meN-、物が先なら «di-» です。«di-» の形では鼻音の変化がなくなることに注意してください。«di-» は元の語根に付くからです：«baca» → «membaca» ですが «dibaca»、«tulis» → «menulis» ですが «ditulis»、«panggil» → «memanggil» ですが «dipanggil»。このコースでは、すべての meN- の動詞に «di-» の相手があるわけではありません：«mencari»・«menjawab»・«melihat»・«mendengar»・«menunggu»・«menerima» は、ここでは能動のまま使います。"
+    },
+    "contrast": {
+     "en": "Japanese passive (〜に読まれる) is the nearest idea, but the Japanese passive often suggests that something was done to you. The Malay «di-» form is neutral: «Fail itu dihantar oleh Puan Aini» only says who sent the file. Do not hear a complaint in it.",
+     "ja": "日本語の受け身（〜に読まれる）がいちばん近い考え方ですが、日本語の受け身は「迷惑を受けた」という意味になることがあります。マレー語の «di-» の形は中立で、«Fail itu dihantar oleh Puan Aini» は誰が送ったかを言うだけです。不満の気持ちを読み取らないでください。"
+    }
+   },
+   {
+    "id": "11a-pattern-3",
+    "unit": "11A",
+    "frames": [
+     "ms-c11-f03"
+    ],
+    "qa": [
+     {
+      "a": "Siapa yang menghantar fail itu?",
+      "b": "Puan Aini yang menghantar fail itu."
+     },
+     {
+      "a": "Siapa yang menerima fail itu?",
+      "b": "Encik Rahman yang menerima fail itu."
+     },
+     {
+      "a": "Siapa yang membuka pintu?",
+      "b": "Cik Mei Ling yang membuka pintu."
+     },
+     {
+      "a": "Siapa yang memanggil Encik Tanaka?",
+      "b": "Pengurus yang memanggil Encik Tanaka."
+     },
+     {
+      "a": "Siapa yang menjawab soalan itu?",
+      "b": "Saya yang menjawab soalan itu."
+     },
+     {
+      "a": "Siapa yang menunggu di luar?",
+      "b": "Encik Rahman yang menunggu di luar."
+     }
+    ],
+    "note": {
+     "en": "«Siapa yang» + a meN- verb asks who did something: «Siapa yang menghantar fail itu?» The answer repeats the pattern with the doer in front of «yang»: «Puan Aini yang menghantar fail itu.» (It was «Puan» Aini who sent the file.) This puts the weight on the person, which is what the question asks about. A short answer is fine too: «Puan Aini.» You can use the same frame for «Siapa yang menelefon?» in unit 11B.",
+     "ja": "«Siapa yang» ＋ meN- の動詞で、誰がしたかをたずねます：«Siapa yang menghantar fail itu?» 答えも同じ形で、«yang» の前に動作主を置きます：«Puan Aini yang menghantar fail itu.»（そのファイルを送ったのはアイニさんです。）人に重点を置く言い方で、質問がたずねている点と合います。«Puan Aini.» だけの短い答えもかまいません。同じ型は11Bの «Siapa yang menelefon?» にも使えます。"
+    },
+    "contrast": {
+     "en": "Japanese 誰が〜しましたか and 〜したのはアイニさんです match closely, and the «yang» is the の of 送ったのは. The word order is the same, so this pattern is easy for Japanese speakers.",
+     "ja": "日本語の「誰が〜しましたか」と「〜したのはアイニさんです」はよく対応し、«yang» は「送ったのは」の「の」にあたります。語順も同じなので、この型は日本語話者にとってやさしいです。"
+    }
+   },
+   {
+    "id": "11a-pattern-4",
+    "unit": "11A",
+    "frames": [
+     "ms-c11-f05"
+    ],
+    "qa": [
+     {
+      "a": "Awak sedang menulis apa?",
+      "b": "Saya sedang menulis emel."
+     },
+     {
+      "a": "Encik sedang membaca apa?",
+      "b": "Saya sedang membaca surat khabar."
+     },
+     {
+      "a": "Puan Aini sedang mencari apa?",
+      "b": "Dia sedang mencari fail itu."
+     },
+     {
+      "a": "Awak sedang memasak apa?",
+      "b": "Saya sedang memasak nasi dan sup."
+     },
+     {
+      "a": "Awak sedang membeli apa?",
+      "b": "Saya sedang membeli buah di pasar."
+     },
+     {
+      "a": "Awak sedang mendengar apa?",
+      "b": "Saya sedang mendengar lagu Melayu."
+     }
+    ],
+    "note": {
+     "en": "«sedang» (chapter 4) says that the action is happening now, and it goes in front of the meN- verb: «Saya sedang menulis emel.» The question word «apa» goes at the end and asks about the thing: «Awak sedang menulis apa?» The answer replaces «apa» with the thing. The other markers work the same way: «Saya sudah menulis emel» (done), «Saya belum menulis emel» (not yet), «Saya akan menulis emel» (will). The verb never changes.",
+     "ja": "«sedang»（第4章）は今その動作が進行中であることを表し、meN- の動詞の前に置きます：«Saya sedang menulis emel.» 疑問語 «apa» は最後に置いて物をたずね、答えでは «apa» を物に置き換えます：«Awak sedang menulis apa?» ほかのマーカーも同じです：«Saya sudah menulis emel»（済み）、«Saya belum menulis emel»（まだ）、«Saya akan menulis emel»（これから）。動詞は変わりません。"
+    },
+    "contrast": {
+     "en": "Japanese 〜ている (書いている) is the same idea as «sedang menulis», and the question 何を書いていますか puts the question word before the verb, but Malay puts «apa» at the end. Say the whole sentence first, then add «apa».",
+     "ja": "日本語の「〜ている」（書いている）は «sedang menulis» と同じ考え方です。ただし「何を書いていますか」は疑問語が動詞の前に来ますが、マレー語では «apa» が最後に来ます。まず文全体を言い、そのあとに «apa» を付けましょう。"
+    }
+   },
+   {
+    "id": "11b-pattern-1",
+    "unit": "11B",
+    "frames": [
+     "ms-c11-f04"
+    ],
+    "qa": [
+     {
+      "a": "Tolong semak draf ini.",
+      "b": "Baik. Tarikh akhir draf ini bila?"
+     },
+     {
+      "a": "Tolong semak slaid ini.",
+      "b": "Boleh. Saya semak sekarang."
+     },
+     {
+      "a": "Tolong semak jumlah ini.",
+      "b": "Baik. Saya mengira sekali lagi."
+     },
+     {
+      "a": "Tolong semak borang ini.",
+      "b": "Sudah betul. Tolong tandatangan di sini."
+     },
+     {
+      "a": "Tolong semak mesej ini dulu.",
+      "b": "Boleh. Mesej ini sudah baik."
+     },
+     {
+      "a": "Tolong semak emel ini, ya.",
+      "b": "Baik. Saya menyemak emel itu petang ini."
+     }
+    ],
+    "note": {
+     "en": "«Tolong semak» + the thing is the everyday request: «Tolong semak draf ini.» (Please check this draft.) A request takes the plain root, not the meN- form: «semak», not «menyemak». The same root becomes «menyemak» when you say what someone is doing: «Cik Mei Ling sedang menyemak draf itu.» The deadline is «tarikh akhir» in a notice or a message; in speech you will hear «deadline» (spoken), so the answer to «Tarikh akhir bila?» can be «Hari Jumaat.» or «Deadline hari Jumaat.» Say it in writing with «tarikh akhir».",
+     "ja": "«Tolong semak» ＋ 物は、日常のいちばん使う依頼の言い方です：«Tolong semak draf ini.»（この下書きを確認してください。）依頼には meN- の形ではなく、語根をそのまま使います：«semak» で、«menyemak» ではありません。同じ語根でも、誰かがしていることを言うときは «menyemak» になります：«Cik Mei Ling sedang menyemak draf itu.» 締め切りは、掲示やメッセージでは «tarikh akhir» で、話し言葉では «deadline»（話し言葉）も聞きます。«Tarikh akhir bila?» への答えは «Hari Jumaat.» でも «Deadline hari Jumaat.» でもよいですが、書くときは «tarikh akhir» を使います。"
+    },
+    "contrast": {
+     "en": "Japanese 〜してください (確認してください) matches «Tolong semak …», and the Japanese verb stem is used without a polite ending in the plain request, much as Malay uses the bare root. The mistake is to copy a polite verb into Malay: *«Tolong menyemak draf ini» sounds odd; use the root.",
+     "ja": "日本語の「〜してください」（確認してください）は «Tolong semak …» にあたります。丁寧な語尾を付けずに語根をそのまま使うところも、マレー語の語根のままの依頼に似ています。間違いやすいのは丁寧な動詞形をそのままマレー語にすることです：*«Tolong menyemak draf ini» は不自然なので、語根を使います。"
+    }
+   },
+   {
+    "id": "11b-pattern-2",
+    "unit": "11B",
+    "frames": [
+     "ms-c11-f06"
+    ],
+    "qa": [
+     {
+      "a": "Hujung minggu ini awak buat apa?",
+      "b": "Hujung minggu ini saya mahu memasak."
+     },
+     {
+      "a": "Awak mahu mendaki di mana?",
+      "b": "Saya mahu mendaki bukit dengan kawan saya."
+     },
+     {
+      "a": "Encik mahu melancong ke mana?",
+      "b": "Hujung minggu ini saya mahu melancong ke Johor Bahru. Kami menempah kereta, seratus ringgit sehari."
+     },
+     {
+      "a": "Puan mahu memesan apa?",
+      "b": "Saya mahu memesan teh tarik."
+     },
+     {
+      "a": "Awak mahu meminjam apa?",
+      "b": "Saya mahu meminjam buku itu."
+     },
+     {
+      "a": "Awak mahu menyewa rumah di mana?",
+      "b": "Saya mahu menyewa rumah dekat stesen."
+     }
+    ],
+    "note": {
+     "en": "«mahu» + a meN- verb says what you plan to do: «Hujung minggu ini saya mahu mendaki.» Nothing comes between «mahu» and the verb, and the verb keeps its meN- form after «mahu». «Rancangan» is the plan itself: «Apa rancangan awak?» (What are your plans?). In everyday talk people say «nak» for «mahu» (spoken); say «mahu» first. «melancong» is a trip for pleasure and takes no object, so «melancong ke Johor Bahru» uses «ke» for the place and has no «di-» form. «menyewa» is to rent as a tenant, «meminjam» to borrow for a while: the two are not the same word.",
+     "ja": "«mahu» ＋ meN- の動詞で、したいことを言います：«Hujung minggu ini saya mahu mendaki.» «mahu» と動詞の間には何も入れず、動詞は «mahu» のあとでも meN- の形のままです。«Rancangan» は計画そのものです：«Apa rancangan awak?»（ご予定は？）日常会話では «mahu» の代わりに «nak»（話し言葉）とも言いますが、まず «mahu» を言います。«melancong» は楽しみの旅行で目的語をとらないので、«melancong ke Johor Bahru» のように場所には «ke» を使い、«di-» の形はありません。«menyewa» は借り手として賃借すること、«meminjam» は一時的に借りることで、同じ語ではありません。"
+    },
+    "contrast": {
+     "en": "Japanese 借りる covers both «menyewa» (rent a flat) and «meminjam» (borrow a pen): ask which one is meant. 〜したい (料理したい) matches «mahu memasak», but Japanese puts a の/こと after the verb in some patterns; Malay never does.",
+     "ja": "日本語の「借りる」は «menyewa»（部屋を借りる）と «meminjam»（ペンを借りる）の両方にあたります。どちらの意味かを確かめましょう。「〜したい」（料理したい）は «mahu memasak» にあたります。日本語では動詞のあとに「の・こと」が付く型がありますが、マレー語では付けません。"
+    }
+   },
+   {
+    "id": "11b-pattern-3",
+    "unit": "11B",
+    "frames": [
+     "ms-c11-f01"
+    ],
+    "qa": [
+     {
+      "a": "Cik Mei Ling menyemak draf itu?",
+      "b": "Ya. Dia menyemak draf itu pagi tadi."
+     },
+     {
+      "a": "Encik Rahman mengira jumlah itu?",
+      "b": "Ya. Dia mengira jumlah itu semalam."
+     },
+     {
+      "a": "Puan Aini memilih slaid yang mana?",
+      "b": "Dia memilih slaid yang pertama."
+     },
+     {
+      "a": "Isteri encik mengajar apa?",
+      "b": "Isteri saya mengajar saya memasak."
+     },
+     {
+      "a": "Awak mengisi borang itu?",
+      "b": "Sudah. Saya mengisi borang itu di pejabat."
+     },
+     {
+      "a": "Awak menyimpan fail itu di mana?",
+      "b": "Saya menyimpan fail itu di komputer saya."
+     }
+    ],
+    "note": {
+     "en": "These are the rest of the spelling changes. s drops and ‹meny-› is used: «sewa» → «menyewa», «simpan» → «menyimpan», «semak» → «menyemak». k drops and ‹meng-› is used: «kira» → «mengira». p and t drop: «memilih», «meminjam», «memesan», «menukar», «menolong», «menelefon». ‹meng-› before a vowel: «mengisi», «mengajar». A root of one syllable takes ‹menge-›: «cas» → «mengecas». All the cases together: ‹mem-› before b; t, p, s and k drop; ‹meng-› before h or a vowel; ‹men-› before c, d and j; ‹me-› before l, m, n, r, w and y; ‹menge-› before a one-syllable root. The word ‹menyapu› (to sweep) is spelt the same way, with ‹meny-›, not *mensapu.",
+     "ja": "残りのつづりの変化です。s は落ちて ‹meny-› になります：«sewa» → «menyewa»、«simpan» → «menyimpan»、«semak» → «menyemak»。k は落ちて ‹meng-› になります：«kira» → «mengira»。p と t は落ちます：«memilih»・«meminjam»・«memesan»・«menukar»・«menolong»・«menelefon»。母音の前は ‹meng-›：«mengisi»・«mengajar»。一音節の語根には ‹menge-› を付けます：«cas» → «mengecas»。まとめると、b の前は ‹mem-›、t・p・s・k は落ちる、h か母音の前は ‹meng-›、c・d・j の前は ‹men-›、l・m・n・r・w・y の前は ‹me-›、一音節の語根は ‹menge-› です。‹menyapu›（掃く）も同じで、‹meny-› を使い、*mensapu とは書きません。"
+    },
+    "contrast": {
+     "en": "Japanese has no sound change like this, so the spelling has to be practised aloud: say the root, say the front, then the verb. Two traps for a reader of English or Japanese: the first sound of a root such as «sewa» or «kira» is not repeated (*mensewa, *mengkira are wrong), and «cas» needs ‹menge-›, not ‹meng-› alone.",
+     "ja": "日本語にはこのような音の変化がないので、声に出して練習しましょう：語根を言い、前の部分を言い、そのあと動詞を言います。英語や日本語を読む人が陥りやすい二つの落とし穴：«sewa» や «kira» のような語根の最初の音は残さず（*mensewa や *mengkira は間違い）、«cas» には ‹meng-› だけでなく ‹menge-› が必要です。"
+    }
+   },
+   {
+    "id": "11b-pattern-4",
+    "unit": "11B",
+    "frames": [
+     "ms-c11-f03"
+    ],
+    "qa": [
+     {
+      "a": "Siapa yang menyemak draf itu?",
+      "b": "Cik Mei Ling yang menyemak draf itu."
+     },
+     {
+      "a": "Siapa yang menelefon pejabat di Jepun?",
+      "b": "Encik Rahman yang menelefon mereka."
+     },
+     {
+      "a": "Siapa yang menyewa rumah itu?",
+      "b": "Kawan saya yang menyewa rumah itu."
+     },
+     {
+      "a": "Siapa yang memesan kopi ini?",
+      "b": "Puan Aini yang memesan kopi ini."
+     },
+     {
+      "a": "Siapa yang meminjam pen saya?",
+      "b": "Encik Tanaka yang meminjam pen itu."
+     },
+     {
+      "a": "Siapa yang menolong awak?",
+      "b": "Cik Mei Ling yang menolong saya."
+     }
+    ],
+    "note": {
+     "en": "The frame from unit 11A returns with the new verbs: «Siapa yang menyemak draf itu?» The answer puts the doer in front of «yang»: «Cik Mei Ling yang menyemak draf itu.» The same frame asks about the plan: «Siapa yang akan menelefon?» (Who will phone?) with «akan». For «menolong», remember the difference between asking for help and talking about it: «Tolong!» or «Tolong semak draf ini» is the request (chapter 8), and «Cik Mei Ling menolong saya» says that she helped.",
+     "ja": "11Aの型が新しい動詞で戻ってきます：«Siapa yang menyemak draf itu?» 答えでは «yang» の前に動作主を置きます：«Cik Mei Ling yang menyemak draf itu.» 同じ型で予定もたずねられます：«Siapa yang akan menelefon?»（誰が電話しますか。）«akan» を使います。«menolong» は、頼むことと話すことの違いを覚えてください：«Tolong!» や «Tolong semak draf ini» が依頼（第8章）で、«Cik Mei Ling menolong saya» は助けてくれたという報告です。"
+    },
+    "contrast": {
+     "en": "Japanese 誰が〜しますか and 〜するのは◯◯さんです match closely, just as in unit 11A. 助ける and 手伝う both fit «menolong», and the request 手伝ってください is «Tolong …» with the root.",
+     "ja": "日本語の「誰が〜しますか」と「〜するのは◯◯さんです」は、11Aと同じようによく対応します。「助ける」も「手伝う」も «menolong» にあたり、依頼の「手伝ってください」は語根を使った «Tolong …» です。"
+    }
+   }
+  ]
+ },
+ "examples": {
+  "id": "examples",
+  "title": {
+   "en": "Vocabulary focus",
+   "ja": "単語"
+  },
+  "block": "A",
+  "minutes": 10,
+  "explain": {
+   "en": "Learn and use the core words; recognise the listening-only words; the revision words come from earlier chapters.",
+   "ja": "基本語は覚えて使います。「聞いて分かる」の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+  },
+  "key": [
+   {
+    "en": "11A: 21 new core entries, 0 recognition entries and 38 revision entries."
+   },
+   {
+    "en": "11A: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "11A: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "11A: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   },
+   {
+    "en": "11B: 24 new core entries, 2 recognition entries and 33 revision entries."
+   },
+   {
+    "en": "11B: Recognition words are for listening only. The unit test never treats them as new vocabulary."
+   },
+   {
+    "en": "11B: Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+   },
+   {
+    "en": "11B: Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+   }
+  ],
+  "groups": [
+   {
+    "title": {
+     "en": "Core words · Reading, writing and files",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-002",
+      "ms": "Puan Aini membaca emel itu.",
+      "label": {
+       "en": "spoken: «Puan Aini baca emel itu.»"
+      }
+     },
+     {
+      "card": "ms-c11-003",
+      "ms": "Encik Rahman sedang menulis jawapan."
+     },
+     {
+      "card": "ms-c11-014",
+      "ms": "Siapa yang menghantar fail itu?",
+      "label": {
+       "en": "also: «Saya menghantar anak ke sekolah.»"
+      }
+     },
+     {
+      "card": "ms-c11-015",
+      "ms": "Encik Rahman menerima fail itu."
+     },
+     {
+      "card": "ms-c11-007",
+      "ms": "Sekarang dia sedang membuka fail itu."
+     },
+     {
+      "card": "ms-c11-008",
+      "ms": "Tolong tutup pintu.",
+      "label": {
+       "en": "also «Dia menutup pintu bilik mesyuarat.»"
+      }
+     },
+     {
+      "card": "ms-c11-016",
+      "ms": "Saya menjawab soalan itu."
+     },
+     {
+      "card": "ms-c11-044",
+      "ms": "Saya menghantar emel kepada pengurus.",
+      "label": {
+       "en": "«kepada» for a person, «ke» for a place: «Saya pergi ke pejabat.»"
+      }
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Core words · Buying, paying and carrying",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-001",
+      "ms": "Saya membeli nasi lemak di gerai."
+     },
+     {
+      "card": "ms-c11-020",
+      "ms": "Kedai itu menjual baju dan kasut."
+     },
+     {
+      "card": "ms-c11-010",
+      "ms": "Siapa yang membayar kopi ini?"
+     },
+     {
+      "card": "ms-c11-009",
+      "ms": "Saya membawa payung hari ini."
+     },
+     {
+      "card": "ms-c11-005",
+      "ms": "Saya mengambil fail itu dari atas meja."
+     },
+     {
+      "card": "ms-c11-011",
+      "ms": "Saya mencari bilik mesyuarat."
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Core words · Senses, calling and everyday tasks",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-017",
+      "ms": "Saya melihat jam. Sudah pukul sembilan.",
+      "label": {
+       "en": "spoken: «tengok»"
+      }
+     },
+     {
+      "card": "ms-c11-018",
+      "ms": "Saya mendengar lagu di rumah."
+     },
+     {
+      "card": "ms-c11-013",
+      "ms": "Pengurus memanggil Encik Tanaka."
+     },
+     {
+      "card": "ms-c11-019",
+      "ms": "Saya menunggu bas di stesen."
+     },
+     {
+      "card": "ms-c11-004",
+      "ms": "Isteri saya memasak nasi lemak."
+     },
+     {
+      "card": "ms-c11-012",
+      "ms": "Dia mencuci pinggan di dapur."
+     },
+     {
+      "card": "ms-c11-006",
+      "ms": "Siapa yang membuat kek ini?"
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Roots of the meN- verbs and «masak», «buat», «panggil», «cuci»"
+    },
+    "items": [
+     {
+      "card": "ms-d-hari-tanaka-04",
+      "ms": "baca"
+     },
+     {
+      "card": "ms-d-hari-tanaka-05",
+      "ms": "tulis"
+     },
+     {
+      "card": "ms-d-pejabat-pagi-06",
+      "ms": "hantar"
+     },
+     {
+      "card": "ms-d-hari-tanaka-11",
+      "ms": "ambil"
+     },
+     {
+      "card": "ms-d-hari-tanaka-14",
+      "ms": "buka"
+     },
+     {
+      "card": "ms-d-hari-tanaka-15",
+      "ms": "tutup"
+     },
+     {
+      "card": "ms-c03-030",
+      "ms": "beli"
+     },
+     {
+      "card": "ms-c04-051",
+      "ms": "Saya menunggu jawapan itu.",
+      "label": {
+       "en": "«tunggu» → «menunggu»"
+      }
+     },
+     {
+      "card": "ms-c02-078",
+      "ms": "masak"
+     },
+     {
+      "card": "ms-c09-032",
+      "ms": "panggil"
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The «di-» partners (chapter 9)"
+    },
+    "items": [
+     {
+      "card": "ms-c09-009",
+      "ms": "Emel itu dibaca oleh Puan Aini."
+     },
+     {
+      "card": "ms-c09-005",
+      "ms": "Kopi ini dibeli oleh Encik Tanaka."
+     },
+     {
+      "card": "ms-c09-010",
+      "ms": "Jawapan itu ditulis oleh Encik Rahman."
+     },
+     {
+      "card": "ms-c09-014",
+      "ms": "Fail itu dihantar oleh Puan Aini."
+     },
+     {
+      "card": "ms-c09-011",
+      "ms": "Pintu itu dibuka oleh Encik Rahman."
+     },
+     {
+      "card": "ms-c09-004",
+      "ms": "Kek ini dibuat oleh isteri saya."
+     },
+     {
+      "card": "ms-c09-001",
+      "ms": "Fail itu dihantar oleh Puan Aini."
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The office"
+    },
+    "items": [
+     {
+      "card": "ms-d-pejabat-pagi-04",
+      "ms": "Saya membaca emel itu pagi tadi."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-03",
+      "ms": "Saya menghantar fail itu."
+     },
+     {
+      "card": "ms-c02-062",
+      "ms": "Saya menunggu jawapan itu."
+     },
+     {
+      "card": "ms-c02-061",
+      "ms": "Saya menjawab soalan itu."
+     },
+     {
+      "card": "ms-c02-029",
+      "ms": "Saya sampai di pejabat pukul sembilan."
+     },
+     {
+      "card": "ms-c02-055",
+      "ms": "Pengurus memanggil Encik Tanaka."
+     },
+     {
+      "card": "ms-c04-056",
+      "ms": "Mesyuarat bermula pukul sebelas."
+     },
+     {
+      "card": "ms-d-telefon-baru-04",
+      "ms": "Saya mencari kata laluan."
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-14",
+      "ms": "Saya tengok jam.",
+      "label": {
+       "en": "spoken for «melihat»"
+      }
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-035",
+      "ms": "Saya sedang menulis emel."
+     },
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah membuka fail itu."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Saya belum membaca emel itu."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Saya akan menelefon mereka petang ini."
+     },
+     {
+      "card": "ms-c04-041",
+      "ms": "Saya baru menerima fail itu."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Saya masih menunggu jawapan itu."
+     },
+     {
+      "card": "ms-c09-003",
+      "ms": "Saya membaca emel itu pagi tadi."
+     },
+     {
+      "card": "ms-c04-007",
+      "ms": "Sekarang dia sedang membuka fail itu."
+     },
+     {
+      "card": "ms-c07-026",
+      "ms": "Saya membaca emel itu, kemudian saya menghantar fail itu."
+     },
+     {
+      "card": "ms-c03-069",
+      "ms": "Saya membaca emel itu selepas makan tengah hari."
+     },
+     {
+      "card": "ms-c03-070",
+      "ms": "Saya membaca emel itu sebelum mesyuarat."
+     },
+     {
+      "card": "ms-c04-028",
+      "ms": "Setiap pagi saya membaca emel."
+     }
+    ],
+    "unit": "11A"
+   },
+   {
+    "title": {
+     "en": "Core words · The draft and the deadline",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-025",
+      "ms": "Cik Mei Ling sedang menyemak draf itu."
+     },
+     {
+      "card": "ms-c11-038",
+      "ms": "Tolong semak draf ini."
+     },
+     {
+      "card": "ms-c11-034",
+      "ms": "Draf slaid itu belum siap."
+     },
+     {
+      "card": "ms-c11-035",
+      "ms": "Saya membuat slaid untuk mesyuarat."
+     },
+     {
+      "card": "ms-c11-036",
+      "ms": "Tarikh akhir draf itu hari Jumaat.",
+      "label": {
+       "en": "spoken: «Deadline hari Jumaat.»"
+      }
+     },
+     {
+      "card": "ms-c11-037",
+      "ms": "Apa rancangan awak pada hujung minggu?"
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Core words · Messages, phones, money and choices",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-039",
+      "ms": "Nanti saya menghantar mesej."
+     },
+     {
+      "card": "ms-c11-040",
+      "ms": "Saya akan menelefon mereka petang ini."
+     },
+     {
+      "card": "ms-c11-041",
+      "ms": "Boleh saya mengecas telefon saya di sini?"
+     },
+     {
+      "card": "ms-c11-026",
+      "ms": "Saya menukar duit di bank.",
+      "label": {
+       "en": "spoken: «tukar»"
+      }
+     },
+     {
+      "card": "ms-c11-027",
+      "ms": "Saya mengira jumlah itu semalam."
+     },
+     {
+      "card": "ms-c11-028",
+      "ms": "Saya mengisi borang di pejabat pos."
+     },
+     {
+      "card": "ms-c11-029",
+      "ms": "Saya memilih slaid yang pertama."
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Core words · Free time, help and renting",
+     "ja": "学習する"
+    },
+    "items": [
+     {
+      "card": "ms-c11-023",
+      "ms": "Hujung minggu ini saya mahu mendaki dengan kawan saya."
+     },
+     {
+      "card": "ms-c11-022",
+      "ms": "Kami suka melancong pada hujung minggu."
+     },
+     {
+      "card": "ms-c11-021",
+      "ms": "Kami menyewa rumah dekat stesen."
+     },
+     {
+      "card": "ms-c11-030",
+      "ms": "Boleh saya meminjam pen awak?"
+     },
+     {
+      "card": "ms-c11-031",
+      "ms": "Saya memesan teh tarik dan roti canai."
+     },
+     {
+      "card": "ms-c11-032",
+      "ms": "Cik Mei Ling menolong saya."
+     },
+     {
+      "card": "ms-c11-033",
+      "ms": "Isteri saya mengajar saya memasak."
+     },
+     {
+      "card": "ms-c11-024",
+      "ms": "Saya menyimpan fail itu di komputer saya."
+     },
+     {
+      "card": "ms-c11-046",
+      "ms": "Kami menempah kereta untuk hujung minggu."
+     },
+     {
+      "card": "ms-c11-045",
+      "ms": "Seratus ringgit sehari.",
+      "label": {
+       "en": "«sehari» = per day; «setiap hari» = every day"
+      }
+     },
+     {
+      "card": "ms-c11-047",
+      "ms": "Kami mahu mendaki bukit pada hari Ahad."
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "To recognise · Spoken partners of «menukar» and «tarikh akhir»",
+     "ja": "聞いて分かればよい"
+    },
+    "items": [
+     {
+      "card": "ms-c11-042",
+      "ms": "Saya mahu tukar bilik.",
+      "label": {
+       "en": "spoken; standard: «Saya mahu menukar bilik.»"
+      }
+     },
+     {
+      "card": "ms-c11-043",
+      "ms": "Deadline hari Jumaat.",
+      "label": {
+       "en": "spoken; formal and written: «Tarikh akhir hari Jumaat.»"
+      }
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Roots of the meN- verbs"
+    },
+    "items": [
+     {
+      "card": "ms-d-pejabat-pagi-07",
+      "ms": "Simpan fail itu di sini.",
+      "label": {
+       "en": "«simpan» → «menyimpan»"
+      }
+     },
+     {
+      "card": "ms-d-lepak-mamak-11",
+      "ms": "Tolong kira jumlah ini.",
+      "label": {
+       "en": "«kira» → «mengira»"
+      }
+     },
+     {
+      "card": "ms-c08-042",
+      "ms": "Tolong semak draf ini.",
+      "label": {
+       "en": "«tolong» → «menolong»"
+      }
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-10",
+      "ms": "telefon"
+     },
+     {
+      "card": "ms-d-telefon-baru-06",
+      "ms": "cas"
+     },
+     {
+      "card": "ms-c06-035",
+      "ms": "Sewa rumah itu tiga ratus ringgit sebulan.",
+      "label": {
+       "en": "«sewa» → «menyewa»"
+      }
+     },
+     {
+      "card": "ms-c02-078",
+      "ms": "Saya mahu memasak nasi lemak.",
+      "label": {
+       "en": "«masak» → «memasak»"
+      }
+     },
+     {
+      "card": "ms-c09-020",
+      "ms": "disewa"
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · The office and the draft"
+    },
+    "items": [
+     {
+      "card": "ms-d-pejabat-pagi-04",
+      "ms": "Tolong semak emel ini."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-03",
+      "ms": "Fail itu sudah siap."
+     },
+     {
+      "card": "ms-c03-063",
+      "ms": "Tolong semak jumlah itu sekali lagi."
+     },
+     {
+      "card": "ms-d-bank-pos-02",
+      "ms": "Borang itu belum diisi."
+     },
+     {
+      "card": "ms-c04-056",
+      "ms": "Mesyuarat bermula pukul sebelas."
+     },
+     {
+      "card": "ms-c02-029",
+      "ms": "Saya sampai di pejabat pukul sembilan."
+     },
+     {
+      "card": "ms-d-pejabat-pagi-01",
+      "ms": "Saya menyimpan fail itu di komputer saya."
+     },
+     {
+      "card": "ms-d-rumah-ruang-tamu-04",
+      "ms": "Letak telefon itu di atas meja."
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Free time and food"
+    },
+    "items": [
+     {
+      "card": "ms-c04-058",
+      "ms": "Hujung minggu ini saya mahu mendaki."
+     },
+     {
+      "card": "ms-c01-033",
+      "ms": "Tidak, hujung minggu ini saya sibuk."
+     },
+     {
+      "card": "ms-c02-043",
+      "ms": "Saya mahu mendaki dengan kawan saya."
+     },
+     {
+      "card": "ms-c02-044",
+      "ms": "Saya mahu melancong dengan keluarga saya."
+     },
+     {
+      "card": "ms-c05-056",
+      "ms": "Saya mahu memasak nasi lemak."
+     },
+     {
+      "card": "ms-d-lepak-mamak-04",
+      "ms": "Saya mahu memesan teh tarik."
+     },
+     {
+      "card": "ms-d-lepak-mamak-05",
+      "ms": "Saya memesan roti canai."
+     },
+     {
+      "card": "ms-d-lepak-mamak-06",
+      "ms": "Saya memesan kopi O."
+     }
+    ],
+    "unit": "11B"
+   },
+   {
+    "title": {
+     "en": "Revision · 復習 · Time and markers"
+    },
+    "items": [
+     {
+      "card": "ms-c04-035",
+      "ms": "Saya sedang menyemak draf itu."
+     },
+     {
+      "card": "ms-c04-039",
+      "ms": "Saya sudah menyemak draf itu."
+     },
+     {
+      "card": "ms-c04-040",
+      "ms": "Draf itu belum siap."
+     },
+     {
+      "card": "ms-c04-038",
+      "ms": "Saya akan menelefon mereka petang ini."
+     },
+     {
+      "card": "ms-c04-037",
+      "ms": "Saya masih menyemak draf itu."
+     },
+     {
+      "card": "ms-c04-007",
+      "ms": "Sekarang saya mahu mengecas telefon saya."
+     },
+     {
+      "card": "ms-c04-025",
+      "ms": "Tarikh akhir hari Jumaat."
+     },
+     {
+      "card": "ms-c04-024",
+      "ms": "Mesyuarat hari Khamis."
+     },
+     {
+      "card": "ms-c05-005",
+      "ms": "Saya mahu memasak.",
+      "label": {
+       "en": "spoken: «Saya nak masak.»"
+      }
+     }
+    ],
+    "unit": "11B"
+   }
+  ]
+ },
+ "drills": [
+  {
+   "id": "11a-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Puan Aini membaca emel itu.»"
+      },
+      {
+       "prompt": "«Emel itu dibaca oleh Puan Aini.»"
+      },
+      {
+       "prompt": "«Siapa yang menghantar fail itu?»"
+      },
+      {
+       "prompt": "«Encik Rahman yang menerima fail itu.»"
+      },
+      {
+       "prompt": "«Sekarang dia sedang membuka fail itu.»"
+      },
+      {
+       "prompt": "«Awak sedang menulis apa?»"
+      },
+      {
+       "prompt": "«Saya membeli nasi lemak di gerai.»"
+      },
+      {
+       "prompt": "«Saya menunggu jawapan itu.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "then": {
+    "en": "Frame: «Puan Aini» [«membaca» / «menghantar» / «menulis»] [«emel itu» / «fail itu» / «jawapan itu»]."
+   },
+   "key": [
+    {
+     "en": "Read each line twice. The doer comes first, then the meN- verb, then the thing; in the «di-» line the thing comes first."
+    },
+    {
+     "en": "Cover the line and say it from the English: Aini reads the email; the email is read by Aini; who sent the file?; it is «Encik» Rahman who received the file; now he is opening the file; what are you writing?; I buy «nasi lemak» at the stall; I am waiting for the answer."
+    }
+   ]
+  },
+  {
+   "id": "11a-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Puan Aini membaca emel itu.» (cue: «menghantar», «fail»)",
+       "answer": "«Puan Aini menghantar fail itu.»"
+      },
+      {
+       "prompt": "«Saya membeli nasi lemak.» (cue: «memasak»)",
+       "answer": "«Saya memasak nasi lemak.»"
+      },
+      {
+       "prompt": "«Encik Rahman membuka pintu.» (cue: «menutup», «tingkap»)",
+       "answer": "«Encik Rahman menutup tingkap.»"
+      },
+      {
+       "prompt": "«Saya menunggu bas.» (cue: «mencari», «bilik mesyuarat»)",
+       "answer": "«Saya mencari bilik mesyuarat.»"
+      },
+      {
+       "prompt": "«Saya sedang menulis emel.» (cue: «membaca», «surat»)",
+       "answer": "«Saya sedang membaca surat.»"
+      },
+      {
+       "prompt": "«Fail itu dihantar oleh Puan Aini.» (cue: «dibuka», «Encik Rahman»)",
+       "answer": "«Fail itu dibuka oleh Encik Rahman.»"
+      },
+      {
+       "prompt": "«Siapa yang menerima fail itu?» (cue: «menjawab», «soalan»)",
+       "answer": "«Siapa yang menjawab soalan itu?»"
+      },
+      {
+       "prompt": "«Kedai itu menjual baju.» (cue: «kasut»)",
+       "answer": "«Kedai itu menjual kasut.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": []
+  },
+  {
+   "id": "11a-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Spoken to standard: «Saya baca emel itu.»",
+       "answer": "«Saya membaca emel itu.»"
+      },
+      {
+       "prompt": "Spoken to standard: «Dia hantar fail itu.»",
+       "answer": "«Dia menghantar fail itu.»"
+      },
+      {
+       "prompt": "Spoken to standard: «Kami beli nasi lemak.»",
+       "answer": "«Kami membeli nasi lemak.»"
+      },
+      {
+       "prompt": "Active to «di-»: «Puan Aini membaca emel itu.»",
+       "answer": "«Emel itu dibaca oleh Puan Aini.»"
+      },
+      {
+       "prompt": "Active to «di-»: «Encik Rahman membuka fail itu.»",
+       "answer": "«Fail itu dibuka oleh Encik Rahman.»"
+      },
+      {
+       "prompt": "«Di-» to active: «Kek ini dibuat oleh isteri saya.»",
+       "answer": "«Isteri saya membuat kek ini.»"
+      },
+      {
+       "prompt": "Make the question with «Siapa yang»: «Puan Aini menghantar fail itu.»",
+       "answer": "«Siapa yang menghantar fail itu?»"
+      },
+      {
+       "prompt": "Marker «sedang»: «Saya menulis emel.»",
+       "answer": "«Saya sedang menulis emel.»"
+      },
+      {
+       "prompt": "Make it negative: «Saya menerima fail itu.»",
+       "answer": "«Saya tidak menerima fail itu.»"
+      },
+      {
+       "prompt": "Marker «belum»: «Encik Rahman membaca emel itu.»",
+       "answer": "«Encik Rahman belum membaca emel itu.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": []
+  },
+  {
+   "id": "11a-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Siapa yang membaca emel itu?» (cue: Aini)",
+       "answer": "«Puan Aini yang membaca emel itu.» (or «Puan Aini.»)"
+      },
+      {
+       "prompt": "«Encik Rahman sedang membuka apa?» (cue: the file)",
+       "answer": "«Dia sedang membuka fail itu.»"
+      },
+      {
+       "prompt": "«Awak membeli apa di gerai?» (cue: «nasi lemak» and «teh tarik»)",
+       "answer": "«Saya membeli nasi lemak dan teh tarik.»"
+      },
+      {
+       "prompt": "«Kopi ini dibayar oleh siapa?» (cue: Mei Ling)",
+       "answer": "«Kopi ini dibayar oleh Cik Mei Ling.»"
+      },
+      {
+       "prompt": "You hear: «Saya menghantar fail itu pagi tadi.» Ask the question («bila»).",
+       "answer": "«Bila awak menghantar fail itu?»"
+      },
+      {
+       "prompt": "You hear: «Encik Rahman menerima fail itu.» Ask the question («Siapa yang …?»).",
+       "answer": "«Siapa yang menerima fail itu?»"
+      },
+      {
+       "prompt": "You hear: «Saya sedang menunggu bas.» Ask the question («Awak sedang … apa?»).",
+       "answer": "«Awak sedang menunggu apa?»"
+      },
+      {
+       "prompt": "You hear: «Kuih itu dibeli di pasar.» Ask the question («di mana»).",
+       "answer": "«Kuih itu dibeli di mana?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": []
+  },
+  {
+   "id": "11a-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«___ yang menghantar fail itu?» → «Puan Aini.»",
+       "answer": "«Siapa»"
+      },
+      {
+       "prompt": "«Encik Rahman sedang membuka ___?» → «Fail itu.»",
+       "answer": "«apa»"
+      },
+      {
+       "prompt": "«Awak menunggu bas di ___?» → «Di stesen.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«___ awak menulis emel itu?» → «Pagi tadi.»",
+       "answer": "«Bila»"
+      },
+      {
+       "prompt": "«Kek ini dibuat oleh ___?» → «Isteri saya.»",
+       "answer": "«siapa»"
+      },
+      {
+       "prompt": "«___ awak tidak membaca emel itu?» → «Sebab saya sibuk.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Awak membeli ___ cawan kopi?» → «Tiga cawan.»",
+       "answer": "«berapa»"
+      },
+      {
+       "prompt": "«Awak mencari bilik ___?» → «Bilik mesyuarat.»",
+       "answer": "«yang mana»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 11)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": []
+  },
+  {
+   "id": "11a-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "in the office",
+       "prompt": "A: «Siapa yang menghantar fail itu?»  B: «Puan Aini yang menghantar fail itu.»  A: ____",
+       "answer": "«Terima kasih. Dia menghantar fail itu pagi tadi.»"
+      },
+      {
+       "cue": "at a desk",
+       "prompt": "A: «Awak sedang menulis apa?»  B: «Saya sedang menulis emel.»  A: ____",
+       "answer": "«Emel untuk pengurus?» (or «Banyak emel hari ini.»)"
+      },
+      {
+       "cue": "in the corridor",
+       "prompt": "A: «Emel itu sudah dibaca?»  B: «Belum. Saya sedang membaca emel itu.»  A: ____",
+       "answer": "«Baik. Saya tunggu.»"
+      },
+      {
+       "cue": "after lunch",
+       "prompt": "A: «Awak membeli apa di gerai?»  B: «Saya membeli kuih dan kopi.»  A: ____",
+       "answer": "«Sedap! Saya pun mahu membeli kuih itu.»"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "11a-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers with meN- verbs"
+   },
+   "block": "B",
+   "unit": "11A",
+   "explain": {
+    "en": "Combine the chapter 4 markers with the meN- verbs: the verb never changes, only the marker does.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を、第11章の meN- の動詞と組み合わせて言います。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Encik Rahman membuka fail itu.» (marker: «sudah»)",
+       "answer": "«Encik Rahman sudah membuka fail itu.»"
+      },
+      {
+       "prompt": "«Saya membaca emel itu.» (marker: «belum»)",
+       "answer": "«Saya belum membaca emel itu.»"
+      },
+      {
+       "prompt": "«Puan Aini menulis jawapan.» (marker: «sedang»)",
+       "answer": "«Puan Aini sedang menulis jawapan.»"
+      },
+      {
+       "prompt": "«Saya menghantar fail itu petang ini.» (marker: «akan»)",
+       "answer": "«Saya akan menghantar fail itu petang ini.»"
+      },
+      {
+       "prompt": "«Kami menerima fail itu.» (marker: «baru»)",
+       "answer": "«Kami baru menerima fail itu.»"
+      },
+      {
+       "prompt": "«Saya menunggu jawapan itu.» (marker: «masih»)",
+       "answer": "«Saya masih menunggu jawapan itu.»"
+      },
+      {
+       "prompt": "Answer «Emel itu sudah dibaca?» (marker: «belum»)",
+       "answer": "«Belum. Saya belum membaca emel itu.»"
+      },
+      {
+       "prompt": "«Cik Mei Ling mencari fail itu.» (time cue: «sekarang», marker: «masih»)",
+       "answer": "«Sekarang Cik Mei Ling masih mencari fail itu.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker or time cue in brackets. The meN- verb never changes; only the marker does."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g05"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "then": {
+    "en": "«sudah membuka» ≈ もう開けた · «belum membaca» ≈ まだ読んでいない · «sedang menulis» ≈ 書いている · «akan menghantar» ≈ 送る予定 · «baru menerima» ≈ 受け取ったばかり Japanese changes the verb ending (読んだ / 読んでいない); Malay keeps «membaca» and changes only the marker. / 日本語は動詞の語尾が変わりますが、マレー語は «membaca» のままで、前の語だけが変わります。"
+   },
+   "key": []
+  },
+  {
+   "id": "11a-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "11A",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 11).",
+    "ja": "第1章から第11章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask a colleague what they are reading. («apa»)",
+       "answer": "«Awak sedang membaca apa?»"
+      },
+      {
+       "prompt": "Ask who sent the file. («siapa»)",
+       "answer": "«Siapa yang menghantar fail itu?»"
+      },
+      {
+       "prompt": "Ask where your colleague waits for the bus. («di mana»)",
+       "answer": "«Awak menunggu bas di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether the email has been read. («Adakah»)",
+       "answer": "«Adakah emel itu sudah dibaca?»"
+      },
+      {
+       "prompt": "Ask politely whether you may open the window. («Bolehkah»)",
+       "answer": "«Bolehkah saya membuka tingkap?»"
+      },
+      {
+       "prompt": "Ask how many cups of coffee your colleague buys. («berapa»)",
+       "answer": "«Berapa cawan kopi awak beli?»"
+      },
+      {
+       "prompt": "Ask when your colleague sent the file. («bila»)",
+       "answer": "«Bila awak menghantar fail itu?»"
+      },
+      {
+       "prompt": "Ask what time the file arrived. («pukul berapa»)",
+       "answer": "«Pukul berapa fail itu sampai?»"
+      },
+      {
+       "prompt": "Ask on what day your colleague writes the reply. («hari apa»)",
+       "answer": "«Pada hari apa awak menulis jawapan itu?»"
+      },
+      {
+       "prompt": "Ask how your colleague opens the file. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana awak membuka fail itu?» (spoken: «Macam mana awak buka fail itu?»)"
+      },
+      {
+       "prompt": "Ask why your colleague did not read the email. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa awak tidak membaca emel itu?» / «Mengapa …?» / «Apa sebab …?» «Sebab saya sibuk.» / «Kerana saya sibuk.»"
+      },
+      {
+       "prompt": "Ask which file Aini sent. («yang mana»)",
+       "answer": "«Fail yang mana dihantar oleh Puan Aini?»"
+      },
+      {
+       "prompt": "Ask where your colleague takes the parcel. («ke mana»)",
+       "answer": "«Awak membawa bungkusan itu ke mana?»"
+      },
+      {
+       "prompt": "Ask where the file came from. («dari mana»)",
+       "answer": "«Fail itu datang dari mana?»"
+      },
+      {
+       "prompt": "Ask how far your colleague walks to buy coffee. («berapa jauh»)",
+       "answer": "«Berapa jauh awak berjalan untuk membeli kopi?»"
+      },
+      {
+       "prompt": "Ask how long your colleague waits for the answer. («berapa lama»)",
+       "answer": "«Berapa lama awak menunggu jawapan itu?»"
+      },
+      {
+       "prompt": "Ask how many pens your colleague brings. («berapa» with a counter)",
+       "answer": "«Awak membawa berapa batang pen?»"
+      },
+      {
+       "prompt": "Ask who wrote the reply. («siapa» with «oleh»)",
+       "answer": "«Jawapan itu ditulis oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 11: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 11 adds no new question word. The meN- verbs fit every question you know: «Siapa yang menghantar fail itu?», «Awak sedang menulis apa?», «Awak menunggu bas di mana?», «Bila awak membaca emel itu?», «Berapa lama awak menunggu?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "key": []
+  },
+  {
+   "id": "11b-drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Tolong semak draf ini.»"
+      },
+      {
+       "prompt": "«Cik Mei Ling sedang menyemak draf itu.»"
+      },
+      {
+       "prompt": "«Tarikh akhir draf itu hari Jumaat.»"
+      },
+      {
+       "prompt": "«Hujung minggu ini saya mahu mendaki dengan kawan saya.»"
+      },
+      {
+       "prompt": "«Boleh saya mengecas telefon saya di sini?»"
+      },
+      {
+       "prompt": "«Isteri saya mengajar saya memasak nasi lemak.»"
+      },
+      {
+       "prompt": "«Siapa yang akan menelefon pejabat di Jepun?»"
+      },
+      {
+       "prompt": "«Saya yang membayar.»"
+      }
+     ],
+     "setup": [
+      "Read every combination aloud, then cover the line and say it again."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "then": {
+    "en": "Frame: «Tolong semak» [«draf» / «slaid» / «jumlah»] «ini.» «Hujung minggu ini saya mahu» [«mendaki» / «memasak» / «melancong»]."
+   },
+   "key": [
+    {
+     "en": "Read each line twice. The request takes the plain root; the statement takes the meN- verb."
+    },
+    {
+     "en": "Cover the line and say it from the English: please check this draft; Mei Ling is checking the draft; the deadline of the draft is Friday; this weekend I want to go hiking with my friend; may I charge my phone here?; my wife is teaching me to cook «nasi lemak»; who will phone the office in Japan?; I am the one who pays."
+    }
+   ]
+  },
+  {
+   "id": "11b-drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Tolong semak draf ini.» (cue: «slaid»)",
+       "answer": "«Tolong semak slaid ini.»"
+      },
+      {
+       "prompt": "«Hujung minggu ini saya mahu mendaki.» (cue: «melancong», «ke Johor Bahru»)",
+       "answer": "«Hujung minggu ini saya mahu melancong ke Johor Bahru.»"
+      },
+      {
+       "prompt": "«Saya memesan teh tarik.» (cue: «kopi O»)",
+       "answer": "«Saya memesan kopi O.»"
+      },
+      {
+       "prompt": "«Cik Mei Ling menyemak draf itu.» (cue: «Encik Rahman», «mengira», «jumlah»)",
+       "answer": "«Encik Rahman mengira jumlah itu.»"
+      },
+      {
+       "prompt": "«Kami menyewa rumah dekat stesen.» (cue: «bilik», «dekat pejabat»)",
+       "answer": "«Kami menyewa bilik dekat pejabat.»"
+      },
+      {
+       "prompt": "«Boleh saya meminjam pen awak?» (cue: «mengecas», «telefon saya»)",
+       "answer": "«Boleh saya mengecas telefon saya?»"
+      },
+      {
+       "prompt": "«Siapa yang menyemak draf itu?» (cue: «menyimpan», «fail»)",
+       "answer": "«Siapa yang menyimpan fail itu?»"
+      },
+      {
+       "prompt": "«Isteri saya mengajar saya memasak.» (cue: «kawan saya»)",
+       "answer": "«Kawan saya mengajar saya memasak.»"
+      }
+     ],
+     "setup": [
+      "Replace one part with the cue and say the whole sentence."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "11b-drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "Spoken to standard: «Saya tukar bilik.»",
+       "answer": "«Saya menukar bilik.»"
+      },
+      {
+       "prompt": "Spoken to standard: «Deadline hari Jumaat.»",
+       "answer": "«Tarikh akhir hari Jumaat.»"
+      },
+      {
+       "prompt": "Spoken to standard: «Saya nak masak nasi lemak.»",
+       "answer": "«Saya mahu memasak nasi lemak.»"
+      },
+      {
+       "prompt": "Request to statement with «sedang»: «Tolong semak draf ini.» («Cik» Mei Ling)",
+       "answer": "«Cik Mei Ling sedang menyemak draf itu.»"
+      },
+      {
+       "prompt": "Statement to request: «Saya menyemak slaid itu.»",
+       "answer": "«Tolong semak slaid itu.»"
+      },
+      {
+       "prompt": "Make it a question with «Siapa yang»: «Encik Rahman menelefon mereka.»",
+       "answer": "«Siapa yang menelefon mereka?»"
+      },
+      {
+       "prompt": "Make it negative: «Saya menyewa rumah itu.»",
+       "answer": "«Saya tidak menyewa rumah itu.»"
+      },
+      {
+       "prompt": "Marker «akan»: «Saya menghantar mesej.»",
+       "answer": "«Saya akan menghantar mesej.»"
+      },
+      {
+       "prompt": "Marker «sudah»: «Mei Ling menyemak draf itu.»",
+       "answer": "«Mei Ling sudah menyemak draf itu.»"
+      },
+      {
+       "prompt": "Add «hujung minggu ini» and «mahu»: «Saya mendaki dengan kawan saya.»",
+       "answer": "«Hujung minggu ini saya mahu mendaki dengan kawan saya.»"
+      }
+     ],
+     "setup": [
+      "Change the sentence as the cue says."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "11b-drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«Tarikh akhir draf itu bila?» (cue: Friday)",
+       "answer": "«Tarikh akhir draf itu hari Jumaat.»"
+      },
+      {
+       "prompt": "«Hujung minggu ini awak buat apa?» (cue: hiking with a friend)",
+       "answer": "«Hujung minggu ini saya mahu mendaki dengan kawan saya.»"
+      },
+      {
+       "prompt": "«Awak mahu memesan apa?» (cue: «teh tarik»)",
+       "answer": "«Saya mahu memesan teh tarik.»"
+      },
+      {
+       "prompt": "«Siapa yang membayar?» (cue: I do)",
+       "answer": "«Saya yang membayar.»"
+      },
+      {
+       "prompt": "You hear: «Saya menyewa rumah dekat stesen.» Ask the question («di mana»).",
+       "answer": "«Awak menyewa rumah di mana?»"
+      },
+      {
+       "prompt": "You hear: «Cik Mei Ling menyemak draf itu.» Ask the question («Siapa yang …?»).",
+       "answer": "«Siapa yang menyemak draf itu?»"
+      },
+      {
+       "prompt": "You hear: «Saya mahu melancong ke Johor Bahru.» Ask the question («ke mana»).",
+       "answer": "«Awak mahu melancong ke mana?»"
+      },
+      {
+       "prompt": "You hear: «Draf itu akan siap petang ini.» Ask the question («bila»).",
+       "answer": "«Bila draf itu akan siap?»"
+      }
+     ],
+     "setup": [
+      "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "11b-drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+    "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Practice",
+      "ja": "練習"
+     },
+     "items": [
+      {
+       "prompt": "«___ yang menyemak draf itu?» → «Cik Mei Ling.»",
+       "answer": "«Siapa»"
+      },
+      {
+       "prompt": "«Tarikh akhir draf itu ___?» → «Hari Jumaat.»",
+       "answer": "«bila»"
+      },
+      {
+       "prompt": "«Hujung minggu ini awak buat ___?» → «Saya mahu mendaki.»",
+       "answer": "«apa»"
+      },
+      {
+       "prompt": "«Awak mahu melancong ___?» → «Ke Johor Bahru.»",
+       "answer": "«ke mana»"
+      },
+      {
+       "prompt": "«___ awak tidak menelefon mereka?» → «Sebab saya sibuk.»",
+       "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+      },
+      {
+       "prompt": "«Awak menyewa rumah di ___?» → «Dekat stesen.»",
+       "answer": "«di mana»"
+      },
+      {
+       "prompt": "«Draf itu siap ___?» → «Pukul lima.»",
+       "answer": "«pukul berapa»"
+      },
+      {
+       "prompt": "«Sewa rumah itu ___ sebulan?» → «Tiga ratus ringgit.»",
+       "answer": "«berapa»"
+      }
+     ],
+     "setup": [
+      "Fill the gap with a question word taught so far (chapters 1 to 11)."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": []
+  },
+  {
+   "id": "11b-drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Read the two lines and add a third that fits. Swap roles.",
+    "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two lines, then add a third",
+      "ja": "二行＋自分の一行"
+     },
+     "items": [
+      {
+       "cue": "at the desk",
+       "prompt": "A: «Draf itu sudah siap?»  B: «Belum. Saya masih menyemak draf itu.»  A: ____",
+       "answer": "«Tarikh akhir hari Jumaat, ya?»"
+      },
+      {
+       "cue": "on a Friday",
+       "prompt": "A: «Hujung minggu ini awak buat apa?»  B: «Saya mahu mendaki dengan kawan saya.»  A: ____",
+       "answer": "«Baik. Nanti saya menghantar mesej.» (or «Tolong semak sekali lagi.»)"
+      },
+      {
+       "cue": "in the office",
+       "prompt": "A: «Boleh saya mengecas telefon saya di sini?»  B: «Boleh. Letak telefon itu di atas meja.»  A: ____",
+       "answer": "«Seronok! Saya pun suka mendaki.»"
+      },
+      {
+       "cue": "at the cafe",
+       "prompt": "A: «Awak mahu memesan apa?»  B: «Saya mahu memesan teh tarik.»  A: ____",
+       "answer": "«Terima kasih. Bateri saya sudah habis.»"
+      }
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": [
+    {
+     "en": "Any third line that answers B naturally is correct. Possible third lines:"
+    }
+   ]
+  },
+  {
+   "id": "11b-drill-markers",
+   "type": "markers",
+   "title": {
+    "en": "Markers and the request with meN- verbs"
+   },
+   "block": "B",
+   "unit": "11B",
+   "explain": {
+    "en": "Combine the chapter 4 markers with the meN- verbs and practise the request «Tolong semak …»: the verb never changes, only the marker does.",
+    "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を、第11章の meN- の動詞と組み合わせて言い、依頼の «Tolong semak …» も練習します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Say it with the marker",
+      "ja": "マーカーを付けて言う"
+     },
+     "items": [
+      {
+       "prompt": "«Cik Mei Ling menyemak draf itu.» (marker: «sudah»)",
+       "answer": "«Cik Mei Ling sudah menyemak draf itu.»"
+      },
+      {
+       "prompt": "«Saya menghantar mesej.» (marker: «belum»)",
+       "answer": "«Saya belum menghantar mesej.»"
+      },
+      {
+       "prompt": "«Encik Rahman menelefon mereka.» (marker: «akan»)",
+       "answer": "«Encik Rahman akan menelefon mereka.»"
+      },
+      {
+       "prompt": "«Saya mengira jumlah itu.» (marker: «sedang»)",
+       "answer": "«Saya sedang mengira jumlah itu.»"
+      },
+      {
+       "prompt": "«Saya menyewa rumah itu.» (marker: «baru»)",
+       "answer": "«Saya baru menyewa rumah itu.»"
+      },
+      {
+       "prompt": "«Kami memilih slaid itu.» (marker: «masih»)",
+       "answer": "«Kami masih memilih slaid itu.»"
+      },
+      {
+       "prompt": "Answer «Draf itu sudah disemak?» (marker: «belum»)",
+       "answer": "«Belum. Draf itu belum disemak.» (or «Belum. Saya belum menyemak draf itu.»)"
+      },
+      {
+       "prompt": "Make a request about the slide: «semak»",
+       "answer": "«Tolong semak slaid ini.»"
+      }
+     ],
+     "setup": [
+      "Say each sentence again with the marker or time cue in brackets. The meN- verb never changes; only the marker does. A request uses the plain root."
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g05"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "then": {
+    "en": "«sudah menyemak» ≈ もう確認した · «belum menghantar» ≈ まだ送っていない · «akan menelefon» ≈ 電話する予定 · «sedang mengira» ≈ 計算している · «baru menyewa» ≈ 借りたばかり Japanese changes the verb ending (確認した / 確認していない); Malay keeps «menyemak» and changes only the marker. / 日本語は動詞の語尾が変わりますが、マレー語は «menyemak» のままで、前の語だけが変わります。"
+   },
+   "key": []
+  },
+  {
+   "id": "11b-drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "unit": "11B",
+   "minutes": 5,
+   "explain": {
+    "en": "Ask questions with every question word taught so far (chapters 1 to 11).",
+    "ja": "第1章から第11章までの疑問語をすべて使って質問します。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Cumulative set",
+      "ja": "これまでの疑問語"
+     },
+     "items": [
+      {
+       "prompt": "Ask a colleague what they are checking. («apa»)",
+       "answer": "«Awak sedang menyemak apa?»"
+      },
+      {
+       "prompt": "Ask who is checking the draft. («siapa»)",
+       "answer": "«Siapa yang menyemak draf itu?»"
+      },
+      {
+       "prompt": "Ask where your colleague rents a flat. («di mana»)",
+       "answer": "«Awak menyewa rumah di mana?»"
+      },
+      {
+       "prompt": "Ask formally whether the slide is ready. («Adakah»)",
+       "answer": "«Adakah slaid itu sudah siap?»"
+      },
+      {
+       "prompt": "Ask politely whether you may charge your phone. («Bolehkah»)",
+       "answer": "«Bolehkah saya mengecas telefon saya?»"
+      },
+      {
+       "prompt": "Ask how many slides there are. («berapa»)",
+       "answer": "«Berapa slaid ada?»"
+      },
+      {
+       "prompt": "Ask when the deadline is. («bila»)",
+       "answer": "«Tarikh akhir bila?»"
+      },
+      {
+       "prompt": "Ask what time the draft will be ready. («pukul berapa»)",
+       "answer": "«Pukul berapa draf itu akan siap?»"
+      },
+      {
+       "prompt": "Ask on what day your colleague goes hiking. («hari apa»)",
+       "answer": "«Pada hari apa awak mendaki?»"
+      },
+      {
+       "prompt": "Ask how your colleague counts the total. («bagaimana»; spoken «macam mana»)",
+       "answer": "«Bagaimana awak mengira jumlah itu?» (spoken: «Macam mana awak kira jumlah itu?»)"
+      },
+      {
+       "prompt": "Ask why your colleague did not phone Japan. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+       "answer": "«Kenapa awak tidak menelefon Jepun?» / «Mengapa …?» / «Apa sebab …?» «Sebab saya sibuk.» / «Kerana saya sibuk.»"
+      },
+      {
+       "prompt": "Ask which slide your colleague chose. («yang mana»)",
+       "answer": "«Awak memilih slaid yang mana?»"
+      },
+      {
+       "prompt": "Ask where your colleague travels at the weekend. («ke mana»)",
+       "answer": "«Hujung minggu ini awak melancong ke mana?»"
+      },
+      {
+       "prompt": "Ask where the message came from. («dari mana»)",
+       "answer": "«Mesej itu datang dari mana?»"
+      },
+      {
+       "prompt": "Ask how far the station is from the office. («berapa jauh»)",
+       "answer": "«Berapa jauh stesen dari pejabat?»"
+      },
+      {
+       "prompt": "Ask how long your colleague waits for the draft. («berapa lama»)",
+       "answer": "«Berapa lama awak menunggu draf itu?»"
+      },
+      {
+       "prompt": "Ask how many cups of tea your colleague orders. («berapa» with a counter)",
+       "answer": "«Awak memesan berapa cawan teh?»"
+      },
+      {
+       "prompt": "Ask who made the coffee. («siapa» with «oleh»)",
+       "answer": "«Kopi ini dibuat oleh siapa?»"
+      }
+     ],
+     "setup": [
+      "Chapters 1 to 11: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+      "Chapter 11 adds no new question word. The meN- verbs fit every question you know: «Siapa yang menyemak draf itu?», «Tarikh akhir draf itu bila?», «Awak mahu melancong ke mana?», «Awak menyewa rumah di mana?», «Berapa sewa rumah itu?»"
+     ]
+    }
+   ],
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "key": []
+  }
+ ],
+ "conversations": [
+  {
+   "id": "11a-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "11A",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f05"
+   ],
+   "model": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan Aini, emel dari Jepun itu sudah dibaca?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Sudah. Saya membaca emel itu pagi tadi, kemudian saya menghantar fail itu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, Encik Rahman yang menerima fail itu?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Ya. Sekarang dia sedang membuka fail itu."
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Selamat pagi, Encik Tanaka. Saya sudah membuka fail itu. Sekarang saya sedang menulis jawapan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Siapa yang akan menelefon pejabat di Jepun?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Saya akan menelefon mereka petang ini."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Baik, encik. Saya menunggu jawapan itu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Encik Rahman, siapa yang membuka pintu bilik mesyuarat tadi?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Cik Mei Ling yang membuka pintu itu. Dia juga membawa kopi untuk kita."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Siapa yang membeli kopi itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Encik Tanaka yang membeli kopi itu. Saya yang membayar kuih."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, Encik Rahman. Mari kita minum kopi dulu."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Baik. Selepas itu saya menghantar jawapan itu ke Jepun."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Puan Aini, emel dari Jepun itu sudah dibaca?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, Encik Rahman yang menerima fail itu?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Selamat pagi, Encik Tanaka. Saya sudah membuka fail itu. Sekarang saya sedang menulis jawapan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Siapa yang akan menelefon pejabat di Jepun?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "___"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Baik, encik. Saya menunggu jawapan itu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Encik Rahman, siapa yang membuka pintu bilik mesyuarat tadi?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "___"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Siapa yang membeli kopi itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, Encik Rahman. Mari kita minum kopi dulu."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___"
+    }
+   ],
+   "gap_key": [
+    "Sudah. Saya membaca emel itu pagi tadi, kemudian saya menghantar fail itu.",
+    "Ya. Sekarang dia sedang membuka fail itu.",
+    "Saya akan menelefon mereka petang ini.",
+    "Cik Mei Ling yang membuka pintu itu. Dia juga membawa kopi untuk kita.",
+    "Encik Tanaka yang membeli kopi itu. Saya yang membayar kuih.",
+    "Baik. Selepas itu saya menghantar jawapan itu ke Jepun."
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Rahman",
+      "ms": "Cik Mei Ling, surat daripada bank itu sudah dibaca?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Sudah. Saya membaca surat itu semalam, kemudian saya menulis jawapan."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Siapa yang menghantar jawapan itu?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Puan Aini yang menghantar jawapan itu. Sekarang bank sedang menerima fail kita."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Baik. Awak sedang mencari apa?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Saya mencari pen saya. Awak membawa pen?"
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Ada. Ambil pen ini."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Terima kasih. Nanti saya menjawab emel bank."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Baik. Saya menunggu di bilik mesyuarat."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Saya datang sekejap lagi."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 14 turns. Gaps: turns 2, 4, 7, 10, 12, 14."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  },
+  {
+   "id": "11b-conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "unit": "11B",
+   "explain": {
+    "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+    "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c11-f01",
+    "ms-c11-f02",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f06"
+   ],
+   "model": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Cik Mei Ling, draf slaid itu sudah siap?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Belum. Saya masih menyemak draf itu. Tarikh akhir hari Jumaat, ya?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Ya, hari Jumaat. Saya mengira jumlah itu semalam, tetapi tolong semak sekali lagi."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Baik. Draf itu akan siap petang ini. Nanti saya menghantar mesej."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Hujung minggu ini cik buat apa?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Saya mahu mendaki dengan kawan saya. Encik pula?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya mahu memasak. Isteri saya mengajar saya memasak nasi lemak."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Wah, bagus! Boleh saya mengecas telefon saya di sini? Bateri sudah habis."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Letak telefon itu di atas meja."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Terima kasih! Mari kita minum kopi. Saya yang membayar."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, cik. Saya mahu memesan kopi O."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Saya pula mahu memesan teh tarik dan roti canai."
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Cik Mei Ling, draf slaid itu sudah siap?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Ya, hari Jumaat. Saya mengira jumlah itu semalam, tetapi tolong semak sekali lagi."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Hujung minggu ini cik buat apa?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya mahu memasak. Isteri saya mengajar saya memasak nasi lemak."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Boleh. Letak telefon itu di atas meja."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, cik. Saya mahu memesan kopi O."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "___"
+    }
+   ],
+   "gap_key": [
+    "Belum. Saya masih menyemak draf itu. Tarikh akhir hari Jumaat, ya?",
+    "Baik. Draf itu akan siap petang ini. Nanti saya menghantar mesej.",
+    "Saya mahu mendaki dengan kawan saya. Encik pula?",
+    "Wah, bagus! Boleh saya mengecas telefon saya di sini? Bateri sudah habis.",
+    "Terima kasih! Mari kita minum kopi. Saya yang membayar.",
+    "Saya pula mahu memesan teh tarik dan roti canai."
+   ],
+   "changed": {
+    "setting": {
+     "en": "Changed facts variant",
+     "ja": "情報を変更"
+    },
+    "lines": [
+     {
+      "speaker": "Rahman",
+      "ms": "Puan Aini, slaid itu sudah dihantar?"
+     },
+     {
+      "speaker": "Aini",
+      "ms": "Belum. Saya masih memilih gambar untuk slaid itu. Tarikh akhir hari Khamis, ya?"
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Ya, hari Khamis. Tolong semak jumlah itu sekali lagi."
+     },
+     {
+      "speaker": "Aini",
+      "ms": "Baik. Slaid itu akan siap esok. Nanti saya menghantar mesej."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Terima kasih. Hujung minggu ini puan buat apa?"
+     },
+     {
+      "speaker": "Aini",
+      "ms": "Saya mahu melancong ke Johor Bahru dengan keluarga saya. Encik pula?"
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Saya mahu menyewa basikal dan berbasikal dengan kawan."
+     },
+     {
+      "speaker": "Aini",
+      "ms": "Seronok! Boleh saya meminjam pen encik? Pen saya rosak."
+     },
+     {
+      "speaker": "Rahman",
+      "ms": "Boleh. Ambil pen ini."
+     },
+     {
+      "speaker": "Aini",
+      "ms": "Terima kasih! Mari kita minum teh. Saya yang membayar."
+     }
+    ]
+   },
+   "key": [
+    {
+     "en": "The model has 12 turns. Gaps: turns 2, 4, 6, 8, 10, 12."
+    },
+    {
+     "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "11a-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "11A",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Encik Rahman, fail dari Osaka itu sudah sampai?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Sudah. Puan Aini menghantar fail itu pukul sembilan, dan saya menerima fail itu pukul sembilan setengah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Encik sudah membaca fail itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Belum. Fail itu tidak boleh dibuka. Saya sedang mencari kata laluan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Siapa yang tahu kata laluan itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Cik Mei Ling tahu. Saya memanggil dia sekarang."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Kemudian encik menulis jawapan, ya?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Ya. Saya menulis jawapan sebelum makan tengah hari. Selepas itu saya menghantar jawapan itu ke Osaka."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Pukul berapa mereka menerima jawapan itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Lebih kurang pukul dua petang. Selepas itu saya menunggu jawapan mereka."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Bagus. Siapa yang membuat kopi pagi ini? Kopi itu sedap!"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Kopi itu dibuat oleh Puan Aini. Saya membawa kuih dari rumah."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Wah, isteri encik memasak kuih itu?"
+    },
+    {
+     "speaker": "Rahman",
+     "ms": "Ya. Isteri saya memasak kuih itu semalam."
+    }
+   ],
+   "before": [
+    {
+     "en": "In the afternoon «Encik» Tanaka asks «Encik» Rahman what happened with the file from Osaka.",
+     "ja": "午後、田中さんがラーマンさんに、大阪から来たファイルがどうなったかをたずねます。"
+    },
+    {
+     "en": "Predict: which meN- verbs will you hear? Write three guesses (for example «menghantar», «menerima», «membuka»).",
+     "ja": "聞こえそうな meN- の動詞を三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time did Aini send the file, and when did Rahman receive it?",
+     "a": "sent at nine; received at half past nine"
+    },
+    {
+     "q": "Has Rahman read the file? Why not?",
+     "a": "no; the file cannot be opened and he is looking for the password"
+    },
+    {
+     "q": "Whom does he call?",
+     "a": "Mei Ling"
+    },
+    {
+     "q": "What does he write before lunch?",
+     "a": "the reply"
+    },
+    {
+     "q": "Where does he send the reply?",
+     "a": "to Osaka"
+    },
+    {
+     "q": "Roughly when will they receive the reply?",
+     "a": "about two in the afternoon"
+    },
+    {
+     "q": "What does he do after sending it?",
+     "a": "he waits for their answer"
+    },
+    {
+     "q": "Who made the coffee?",
+     "a": "Aini"
+    },
+    {
+     "q": "Who cooked the «kuih», and when?",
+     "a": "his wife; yesterday"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 2, 4 and 8 after the teacher.",
+     "ja": "答えを比べ、2・4・8行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner what you did with a file or an email this morning in four sentences with meN- verbs.",
+     "ja": "今朝ファイルかメールにしたことを、meN- の動詞を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  },
+  {
+   "id": "11b-listening-1",
+   "title": {
+    "en": "Listening focus · «Encik» Tanaka"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "11B",
+   "explain": {
+    "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+    "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "read": {
+    "en": "The teacher reads the script twice at natural speed. No audio file."
+   },
+   "script": [
+    {
+     "speaker": "Tanaka",
+     "ms": "Cik Mei Ling, apa rancangan cik pada hujung minggu?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Pada hari Sabtu saya mahu mendaki bukit dengan kawan saya. Kami bertolak pukul enam pagi."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Cik membawa apa?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Saya membawa air dan roti. Malam ini saya juga mahu mengecas telefon saya."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Pada hari Ahad pula?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Saya mahu melancong ke Johor Bahru dengan keluarga saya. Kami menempah kereta di sana."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Wah! Berapa sewa kereta itu?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Seratus ringgit sehari. Kawan saya membayar dulu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Seronok! Tetapi draf slaid itu bagaimana? Tarikh akhir hari Isnin, ya?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Ya. Saya menyemak draf itu hari Jumaat. Selepas itu saya menghantar draf itu ke Osaka."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Baik. Siapa yang akan menelefon Osaka?"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Encik Rahman yang akan menelefon mereka hari Isnin pagi."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, cik. Selamat bercuti!"
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Terima kasih, encik. Saya pergi dulu, kawan saya sedang menunggu di lif."
+    }
+   ],
+   "before": [
+    {
+     "en": "On Friday afternoon «Encik» Tanaka asks «Cik» Mei Ling about her weekend plans and about the draft.",
+     "ja": "金曜日の午後、田中さんがメイリンさんに週末の予定と下書きのことをたずねます。"
+    },
+    {
+     "en": "Predict: which meN- verbs will you hear? Write three guesses (for example «mendaki», «mengecas», «menyemak»).",
+     "ja": "聞こえそうな meN- の動詞を三つ予想しましょう。"
+    },
+    {
+     "en": "Read the nine questions below before the first listening.",
+     "ja": "1回目の前に下の9つの質問を読みます。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Mei Ling want to do on Saturday, and when do they set off?",
+     "a": "go hiking with a friend; at six in the morning"
+    },
+    {
+     "q": "What does she bring?",
+     "a": "water and bread"
+    },
+    {
+     "q": "What does she want to do tonight?",
+     "a": "charge her phone"
+    },
+    {
+     "q": "Where does she want to travel on Sunday?",
+     "a": "Johor Bahru"
+    },
+    {
+     "q": "What do they book there, and for how much?",
+     "a": "a car (a hundred «ringgit» a day)"
+    },
+    {
+     "q": "When is the deadline of the draft?",
+     "a": "Monday"
+    },
+    {
+     "q": "When does she check the draft?",
+     "a": "on Friday"
+    },
+    {
+     "q": "Where does she send the draft?",
+     "a": "to Osaka"
+    },
+    {
+     "q": "Who will phone Osaka, and when?",
+     "a": "Rahman; Monday morning"
+    }
+   ],
+   "after": [
+    {
+     "en": "Compare answers, then shadow lines 2, 4 and 8 after the teacher.",
+     "ja": "答えを比べ、2・4・8行目をシャドーイングします。"
+    },
+    {
+     "en": "Tell your partner your plans for this weekend in four sentences with «mahu» and a meN- verb.",
+     "ja": "今週末の予定を、«mahu» と meN- の動詞を使って4文でパートナーに話しましょう。"
+    }
+   ],
+   "key": [
+    {
+     "en": "Do not hand out the script before the second listening."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "11a-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A message to the team"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "11A",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional message in the team chat (all names, files and times are invented)",
+     "ms": "Selamat pagi semua. Fail dari Osaka sudah sampai. Saya membuka fail itu pukul sepuluh."
+    },
+    {
+     "ms": "Jawapan ditulis oleh Cik Mei Ling dan dihantar oleh Puan Aini."
+    },
+    {
+     "ms": "Kopi dan kuih dibeli oleh Encik Tanaka. Saya sudah membayar."
+    },
+    {
+     "ms": "Sila tunggu di bilik mesyuarat. Mesyuarat bermula pukul sebelas. Terima kasih. Rahman"
+    },
+    {
+     "label": "Sign on the meeting-room door",
+     "ms": "Sila tutup pintu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time did Rahman open the file?",
+     "a": "at ten"
+    },
+    {
+     "q": "Who wrote the reply?",
+     "a": "Mei Ling"
+    },
+    {
+     "q": "Who sent it?",
+     "a": "Aini"
+    },
+    {
+     "q": "Who bought the coffee and the «kuih»?",
+     "a": "Tanaka"
+    },
+    {
+     "q": "Where should everyone wait?",
+     "a": "in the meeting room"
+    },
+    {
+     "q": "What time does the meeting start?",
+     "a": "at eleven"
+    },
+    {
+     "q": "Say in Malay: \"The file was sent by Aini.\"",
+     "a": "«Fail itu dihantar oleh Puan Aini.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write four or five sentences about what you did with a file or an email yesterday, each with a meN- verb.",
+      "ja": "昨日、ファイルかメールにしたことを、meN- の動詞を使って4〜5文で書きましょう。"
+     },
+     "lines": 3,
+     "model": "Semalam saya membaca emel dari Osaka. Saya menulis jawapan, kemudian saya menghantar jawapan itu pukul lima. Puan Aini menerima jawapan itu. Saya menunggu jawapan mereka hari ini."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  },
+  {
+   "id": "11b-reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · A message about a draft"
+   },
+   "block": "C",
+   "minutes": 10,
+   "unit": "11B",
+   "explain": {
+    "en": "Read a short practical text, answer the questions, then write your own.",
+    "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "text": [
+    {
+     "label": "Fictional message in the team chat (all names, places and times are invented)",
+     "ms": "Selamat petang, Encik Tanaka. Draf slaid sudah siap. Saya sudah menyemak draf itu dua kali."
+    },
+    {
+     "ms": "Tarikh akhir hari Jumaat. Saya akan menghantar slaid itu pukul lima."
+    },
+    {
+     "ms": "Tolong semak jumlah di slaid kedua. Terima kasih. Mei Ling"
+    },
+    {
+     "label": "Notice on the board",
+     "ms": "BILIK DISEWA. Dekat stesen. Sewa tiga ratus ringgit sebulan. Sila telefon Encik Lim."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is ready?",
+     "a": "the slide draft"
+    },
+    {
+     "q": "How many times has Mei Ling checked the draft?",
+     "a": "twice"
+    },
+    {
+     "q": "When is the deadline?",
+     "a": "Friday"
+    },
+    {
+     "q": "What time will she send the slides?",
+     "a": "at five"
+    },
+    {
+     "q": "What should Tanaka check?",
+     "a": "the total on the second slide"
+    },
+    {
+     "q": "What is for rent, and what does it cost a month?",
+     "a": "a room; three hundred «ringgit»"
+    },
+    {
+     "q": "Say in Malay: \"Please check this message.\"",
+     "a": "«Tolong semak mesej ini.»"
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Write a short message to a colleague about a draft: say that you checked it, give the deadline and ask the colleague to check one thing.",
+      "ja": "同僚に下書きについての短いメッセージを書きましょう。確認したこと、締め切り、同僚に確認してほしいことを一つ入れます。"
+     },
+     "lines": 3,
+     "model": "Selamat pagi, Puan Aini. Saya sudah menyemak draf itu. Tarikh akhir hari Jumaat. Tolong semak slaid kedua, ya. Terima kasih."
+    }
+   ],
+   "key": [
+    {
+     "en": "All times, dates and names in the text are fictional."
+    }
+   ]
+  }
+ ],
+ "writing": [],
+ "review": [
+  {
+   "id": "11b-review-1",
+   "title": {
+    "en": "Review block · Chapters 10 and 11 with the passive and the markers"
+   },
+   "block": "R",
+   "minutes": 45,
+   "unit": "11B",
+   "explain": {
+    "en": "The review block after unit 11B (45 minutes): use ber- verbs, meN- verbs, «di-» verbs and the markers in one exchange without notes, then cope with a changed situation.",
+    "ja": "ユニット11Bのあとの復習（45分）：ber-・meN-・«di-» の動詞とマーカーを一つの会話でノートなしで使い、状況の変更にも対応します。日本語は未監修です。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "goal": {
+    "en": "I can use ber- verbs, meN- verbs, «di-» verbs and the markers «sudah», «belum», «sedang», «akan» together in one office exchange without notes."
+   },
+   "sections": [
+    {
+     "heading": {
+      "en": "Model",
+      "ja": "例"
+     },
+     "lines": [
+      {
+       "en": "Chapters 10 and 11 in one exchange (all names and times are fictional):"
+      },
+      {
+       "en": "A: «Selamat pagi, Puan Aini. Pukul berapa mesyuarat bermula?» B: «Pukul sepuluh. Encik Rahman sudah membaca emel itu.»"
+      },
+      {
+       "en": "A: «Siapa yang menghantar fail itu?» B: «Fail itu dihantar oleh Cik Mei Ling. Dia bekerja dari rumah hari ini.»"
+      },
+      {
+       "en": "A: «Saya sedang menulis jawapan. Puan sudah bersarapan?» B: «Belum. Saya membeli kopi dan kuih di gerai.»"
+      },
+      {
+       "en": "A: «Pukul berapa kita bertolak ke Shah Alam?» B: «Pukul dua. Saya akan menunggu encik di lif.»"
+      },
+      {
+       "en": "A: «Kenapa Encik Rahman tidak berehat?» B: «Sebab dia masih menyemak draf itu.»"
+      },
+      {
+       "en": "Notice: ber- verbs have no object («bermula», «bekerja», «bertolak»); meN- verbs take the thing directly («membaca emel»); the «di-» partner puts the thing first («Fail itu dihantar oleh …»); the markers go in front of any of them.",
+       "ja": "気づくこと：ber- の動詞は目的語をとらず、meN- の動詞は物をすぐあとに置き、«di-» の相手は物が先に来て、マーカーはどれの前にも付きます。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Plan · 45 minutes",
+      "ja": "進め方"
+     },
+     "lines": [
+      {
+       "en": "0–5 Recall: say three things you do every morning (ber-) and three things you did with a file (meN-)."
+      },
+      {
+       "en": "5–15 Mixed input: read the model; underline every ber- verb, meN- verb and «di-» verb and name the marker in front of each."
+      },
+      {
+       "en": "15–30 Alternating role task: in pairs, one is a manager who asks and one is the colleague who answers; swap after seven minutes (task below)."
+      },
+      {
+       "en": "30–40 Changed situation: the manager says the meeting now starts earlier and the file has not arrived; the colleague explains who is doing what."
+      },
+      {
+       "en": "40–45 Self-check against the list below, then one thing to practise at home."
+      },
+      {
+       "en": "0–5 復習・5–15 混合の入力・15–30 役割交代のタスク・30–40 状況の変更・40–45 自己チェック。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Your turn",
+      "ja": "自分で"
+     },
+     "lines": [
+      {
+       "en": "Part 1 (15 min, alternating): A is the manager and asks about the morning: «Pukul berapa mesyuarat bermula?», «Siapa yang menghantar fail itu?», «Awak sedang menulis apa?», «Awak sudah bersarapan?» B answers with at least one ber- verb, one meN- verb and one «di-» sentence. After seven minutes swap.",
+       "ja": "パート1：交代でマネージャーと同僚を演じます。"
+      },
+      {
+       "en": "Part 2 (10 min, changed situation): A says «Maaf, mesyuarat bermula pukul sembilan dan fail itu belum sampai.» B says who will phone, who is checking the draft and who is waiting, using «akan», «sedang» and «belum».",
+       "ja": "パート2：状況が変わり、同僚は誰が電話し、誰が下書きを確認し、誰が待っているかを説明します。"
+      },
+      {
+       "en": "Part 3 (5 min): write three sentences about your own morning, one with each kind of verb.",
+       "ja": "パート3：自分の朝について、三種類の動詞を一つずつ使った3文を書きます。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Peer check",
+      "ja": "互いに確認"
+     },
+     "lines": [
+      {
+       "en": "☐ ber- verbs have no object and keep the spelling of their card (be- in «bekerja», «berehat»)."
+      },
+      {
+       "en": "☐ meN- verbs have the right front for the first sound of the root («membaca», «menulis», «memanggil», «menyemak», «mengecas»)."
+      },
+      {
+       "en": "☐ The «di-» sentence puts the thing first and «oleh» before the doer."
+      },
+      {
+       "en": "☐ A request uses the plain root («Tolong semak draf ini»)."
+      },
+      {
+       "en": "☐ The marker («sudah», «belum», «sedang», «akan») stands in front of the verb and the verb does not change."
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Model: Any natural exchange that follows the checklist. Model: «Mesyuarat bermula pukul sembilan. Saya sudah membaca emel itu. Fail itu dihantar oleh Cik Mei Ling. Encik Rahman akan menelefon Osaka. Saya sedang menyemak draf itu, dan Puan Aini sedang menunggu di lif.»"
+    },
+    {
+     "en": "Mark for the task first (the right kind of verb in each answer, a marker, one «di-» sentence), then for form (the spelling of the front, «oleh»). Accept the everyday root in speech, but ask for the standard form once in the written part."
+    },
+    {
+     "en": "A review block has no new words. Every word is from chapters 1 to 11; the three core groups of 10A, 10B, 11A and 11B all return."
+    },
+    {
+     "en": "This is the extra 45-minute review block after unit 11B."
+    }
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "11a-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Who did what with the file?"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "11A",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your information (fictional): «Puan» Aini read the email at nine; «Cik» Mei Ling wrote the reply; «Encik» Rahman sent the reply at ten; «Encik» Tanaka bought the coffee. B asks you who did what. Answer with the doer first, and once with the thing first.",
+      "ja": "Aの情報（架空）：アイニさんが9時にメールを読んだ、メイリンさんが返事を書いた、ラーマンさんが10時に返事を送った、田中さんがコーヒーを買った。Bの質問に答えます。動作主が先の文で答え、一回は物が先の文でも答えます。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You were out of the office this morning. Ask A «Siapa yang …?» and «… sedang … apa?» to find out who read the email, who wrote and sent the reply, and who bought the coffee. Report back to your partner in the «di-» form (for example «Jawapan itu ditulis oleh …»).",
+      "ja": "Bは今朝席を外していました。Aに «Siapa yang …?» と «… sedang … apa?» でたずね、誰がメールを読み、返事を書いて送り、コーヒーを買ったかを調べます。そのあと、«di-» の形でパートナーに報告します（例：«Jawapan itu ditulis oleh …»）。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, A says: «Maaf, bukan Encik Rahman. Puan Aini yang menghantar jawapan itu pukul sebelas.» B changes the report.",
+    "ja": "途中でAが «Maaf, bukan Encik Rahman. Puan Aini yang menghantar jawapan itu pukul sebelas.» と言います。Bは報告を直します。"
+   },
+   "criteria": [
+    {
+     "en": "B asks at least three questions with «Siapa yang …?» or «… sedang … apa?»."
+    },
+    {
+     "en": "A answers with a full sentence and uses both the meN- form and the «di-» form once."
+    },
+    {
+     "en": "After the change, B corrects the report with the right doer and time."
+    }
+   ],
+   "sample": [
+    "«Siapa yang membaca emel itu?» — «Puan Aini yang membaca emel itu pukul sembilan.» — «Siapa yang menulis jawapan?» — «Cik Mei Ling menulis jawapan itu. Jawapan itu dihantar oleh Encik Rahman pukul sepuluh.» — «Kopi itu dibeli oleh siapa?» — «Kopi itu dibeli oleh Encik Tanaka.» — Change: «Maaf, bukan Encik Rahman. Puan Aini yang menghantar jawapan itu pukul sebelas.» — «Oh, jawapan itu dihantar oleh Puan Aini pukul sebelas.»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  },
+  {
+   "id": "11b-task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · Check a draft and confirm when it will be ready"
+   },
+   "block": "C",
+   "minutes": 15,
+   "unit": "11B",
+   "explain": {
+    "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+    "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "cards": [
+    {
+     "role": {
+      "en": "Role card A",
+      "ja": "Aのカード"
+     },
+     "brief": {
+      "en": "Your information (fictional): you wrote a slide draft. You are still checking it; you will finish this afternoon; the deadline is Friday; at the weekend you want to go hiking. B asks about the draft. Answer, and ask B about the weekend.",
+      "ja": "Aの情報（架空）：スライドの下書きを書きました。まだ確認中で、今日の午後に終わります。締め切りは金曜日で、週末はハイキングに行きたいです。Bの質問に答え、Bに週末のことをたずねます。"
+     }
+    },
+    {
+     "role": {
+      "en": "Role card B",
+      "ja": "Bのカード"
+     },
+     "brief": {
+      "en": "You are the manager. Ask A whether the draft is ready, who is checking it, when the deadline is, and ask A to check the total once more. Then say what you want to do at the weekend, and offer to pay for the coffee.",
+      "ja": "Bはマネージャーです。Aに下書きができたか、誰が確認しているか、締め切りはいつかをたずね、合計をもう一度確認してほしいと頼みます。そのあと、週末にしたいことを言い、コーヒーをおごると申し出ます。"
+     }
+    }
+   ],
+   "change": {
+    "en": "Halfway, B says: «Maaf, tarikh akhir sudah hari Khamis.» A says when the draft will be ready and what A will do.",
+    "ja": "途中でBが «Maaf, tarikh akhir sudah hari Khamis.» と言います。Aは下書きがいつできるか、何をするかを言います。"
+   },
+   "criteria": [
+    {
+     "en": "B uses «Tolong semak …» for the request and «Siapa yang …?» or «… sedang … apa?» once."
+    },
+    {
+     "en": "A answers with a meN- verb and a marker («masih», «sedang», «akan»)."
+    },
+    {
+     "en": "After the change, A gives a new time and a plan, and they agree."
+    }
+   ],
+   "sample": [
+    "«Draf itu sudah siap?» — «Belum. Saya masih menyemak draf itu. Tarikh akhir hari Jumaat, ya?» — «Ya. Tolong semak jumlah itu sekali lagi.» — «Baik. Draf itu akan siap petang ini.» — «Hujung minggu ini awak buat apa?» — «Saya mahu mendaki dengan kawan saya.» — Change: «Maaf, tarikh akhir sudah hari Khamis.» — «Baik. Saya akan menghantar draf itu esok.»"
+   ],
+   "key": [
+    {
+     "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+    }
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "id": "11a-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "11A",
+   "explain": {
+    "en": "Read about hearing the standard meN- form and the everyday short form, three verbs that need a word of warning, and how to put the doer or the thing first at work.",
+    "ja": "マレーシアで同じ動詞を標準の meN- の形と日常の短い形で聞くこと、«menerima»・«melihat»・«menghantar» の使い方、職場での「誰が」と「何が」の言い方を読みます。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "en": [
+    "In Malaysia you will hear most of these verbs in two forms. Writing, notices, meetings and polite speech use the meN- form: «Puan Aini membaca emel itu.» In a relaxed chat many people drop the front and say the root: «Puan Aini baca emel itu», «Saya tengok jam» for «Saya melihat jam». Both are correct Malaysian Malay. This course teaches the meN- form first, as the standard, and you will understand the short form when you hear it.",
+    "Two verbs need a word of warning. «menerima» and «melihat» are learned as whole words, because their roots ‹terima› and ‹lihat› are not taught on their own in this course (you already know «terima kasih»). And «menghantar» has two everyday uses: to send a file, and to take someone to a place: «Saya menghantar anak ke sekolah» means that you take your child to school.",
+    "In an office, who did what often matters, so you will hear both lines of a pair: the doer first («Puan Aini menghantar fail itu») when you ask or say who acted, and the thing first («Fail itu dihantar oleh Puan Aini») when the file is what you are talking about. Neither sounds rude or critical. Choose the one that fits the sentence you want to say.",
+    "Japanese colleagues often ask «Sudah dibaca?» or «Sudah dihantar?» to check progress. A short, plain answer such as «Sudah.» or «Belum.» is polite and clear."
+   ],
+   "ja": [
+    "マレーシアでは、これらの動詞の多くを二つの形で耳にします。書き言葉、掲示、会議、ていねいな会話では meN- の形を使います：«Puan Aini membaca emel itu.»くだけたおしゃべりでは、前の部分を落として語根だけを言う人も多いです：«Puan Aini baca emel itu»、«Saya melihat jam»の代わりに«Saya tengok jam»。どちらも正しいマレーシアのマレー語です。このコースでは標準として meN- の形を先に教え、短い形は聞いて分かるようにします。",
+    "注意が必要な動詞が二つあります。«menerima» と «melihat» は一語として覚えます。語根の ‹terima› と ‹lihat› は、このコースでは単独では教えないからです（«terima kasih» はすでに知っています）。また «menghantar» には日常で二つの使い方があります：ファイルを送ることと、人をある場所に連れて行くことです：«Saya menghantar anak ke sekolah» は、子どもを学校に送っていくという意味です。",
+    "職場では、誰が何をしたかが大切なことがよくあるので、ペアの両方の文を耳にします。誰が動いたかをたずねたり言ったりするときは動作主が先（«Puan Aini menghantar fail itu»）、ファイルについて話すときは物が先（«Fail itu dihantar oleh Puan Aini»）です。どちらも失礼でも批判的でもありません。言いたい文に合うほうを選びます。",
+    "日本人の同僚は、進み具合を確かめるために «Sudah dibaca?» や «Sudah dihantar?» とよくたずねます。«Sudah.» か «Belum.» の短くはっきりした答えで、ていねいで十分です。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata chapter 11 card notes ms-c11-002 («Aini membaca buku itu» = «Buku itu dibaca oleh Aini»; «dibaca», chapter 9), -003 and -008 (the t drops), -013 (the p drops), -014 («menghantar»), -015 and -017 («menerima» and «melihat» as whole words; everyday «tengok», chapter 7)"
+     },
+     "cards": [
+      "ms-c11-002",
+      "ms-c11-003",
+      "ms-c11-008",
+      "ms-c11-013",
+      "ms-c11-014",
+      "ms-c11-015",
+      "ms-c11-017"
+     ]
+    },
+    {
+     "name": {
+      "en": "stage 2 plan section 3 (meN- from chapter 11; «menghantar» also means to drop someone off: the audit note on the unit 11A table) and section 5 (Japanese passive is not the Malay «di-»: potential adversative reading)"
+     }
+    },
+    {
+     "name": {
+      "en": "charter section 5 (Cikgu Sensai, archived repository; ber- before meN-)"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule about Malaysia."
+   },
+   "prompt": {
+    "en": "In Japanese, who gets named when a file is sent: the sender (送りました) or the file (送られました)? When do you use each?"
+   },
+   "key": []
+  },
+  {
+   "id": "11b-culture-1",
+   "title": {
+    "en": "Culture and usage note"
+   },
+   "block": "E",
+   "minutes": 5,
+   "unit": "11B",
+   "explain": {
+    "en": "Read about hearing «tarikh akhir» and «deadline», «menukar» and «tukar» at work, the two Malay verbs for borrowing, the short request, and charging a phone and weekend talk.",
+    "ja": "マレーシアの職場で «tarikh akhir» と «deadline»、«menukar» と «tukar» を聞くこと、「借りる」の二つのマレー語、短い依頼、充電と週末の話題について読みます。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "en": [
+    "In the office you will meet «tarikh akhir» in a notice, a form or an email, and «deadline» in a chat or at a meeting: «Tarikh akhir hari Jumaat» and «Deadline hari Jumaat» mean the same. This course teaches «tarikh akhir» first, as the formal and written word, and you will understand «deadline» when you hear it. In the same way «menukar» (to change, to exchange) is the standard word and «tukar» is what people usually say: «Saya mahu tukar bilik.»",
+    "Japanese learners are often caught by 借りる. Malay has two verbs: «menyewa» is to rent as a tenant, for a longer time and for money, and «meminjam» is to borrow something for a while: «Kami menyewa rumah» but «Saya meminjam pen awak.» Likewise 聞く and 見る each have several Malay verbs, so decide which meaning you want before you pick the verb.",
+    "A request to a colleague is short and plain. «Tolong semak draf ini» uses the bare root «semak», and the colleague answers «Baik» or «Boleh». You do not add a long polite phrase. When you say what someone is doing, use the meN- form: «Cik Mei Ling sedang menyemak draf itu.»",
+    "«mengecas telefon» is the ordinary Malaysian way to say that you are charging a phone, and asking «Boleh saya mengecas telefon saya di sini?» is polite and normal in an office. Weekend plans such as «mendaki» (hiking) and «melancong» (travelling for pleasure) are a friendly topic: ask «Hujung minggu ini awak buat apa?» and listen for the plan."
+   ],
+   "ja": [
+    "職場では、掲示・書類・メールでは «tarikh akhir»、チャットや会議では «deadline» を目にします。«Tarikh akhir hari Jumaat»と«Deadline hari Jumaat»は同じ意味です。このコースでは、あらたまった書き言葉として «tarikh akhir» を先に教え、«deadline» は聞いて分かるようにします。同じように、«menukar»（替える・交換する）が標準の語で、ふだんは «tukar» と言う人が多いです：«Saya mahu tukar bilik.»",
+    "日本人の学習者は「借りる」でつまずきがちです。マレー語には二つの動詞があります。«menyewa» は借り手として、長い期間、お金を払って借りること、«meminjam» は物を一時的に借りることです：«Kami menyewa rumah»ですが«Saya meminjam pen awak»です。同じように「聞く」と「見る」にも、それぞれいくつかのマレー語の動詞があるので、言いたい意味を決めてから動詞を選びましょう。",
+    "同僚への依頼は短くシンプルです。«Tolong semak draf ini» は語根の «semak» をそのまま使い、同僚は «Baik» か «Boleh» と答えます。長いていねいな言い方を付け足す必要はありません。誰かがしていることを言うときは meN- の形を使います：«Cik Mei Ling sedang menyemak draf itu.»",
+    "«mengecas telefon» は、携帯電話を充電するときのふつうのマレーシアの言い方で、«Boleh saya mengecas telefon saya di sini?» と頼むのは職場でもていねいで自然です。«mendaki»（ハイキング）や «melancong»（楽しみの旅行）のような週末の予定は親しみのある話題です：«Hujung minggu ini awak buat apa?»とたずね、予定を聞きましょう。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata chapter 11 card notes ms-c11-021 («menyewa»: rent) and -030 («meminjam»: borrow for a while), -036 («tarikh akhir»: formal and written), -041 («mengecas»: menge- before a one-syllable root), -042 («tukar»: spoken for «menukar», recognise only) and -043 («deadline»: spoken for «tarikh akhir», recognise only)"
+     },
+     "cards": [
+      "ms-c11-021",
+      "ms-c11-030",
+      "ms-c11-036",
+      "ms-c11-041",
+      "ms-c11-042",
+      "ms-c11-043"
+     ]
+    },
+    {
+     "name": {
+      "en": "stage 2 plan section 2 (unit 11B table: the Japanese for «menyewa» and «meminjam» made specific) and decisions W6 (Sam, 13 Nov 2026: «mengecas telefon» is normal Malaysian Malay)"
+     }
+    }
+   ],
+   "source_note": {
+    "en": "The note states no figure or rule about Malaysia."
+   },
+   "prompt": {
+    "en": "Does Japanese have two words for borrowing like 借りる (rent, borrow)? When do you say 借りる, and when 賃借する?"
+   },
+   "key": []
+  }
+ ],
+ "tests": [
+  {
+   "id": "11a-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "11A",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c11-g02",
+    "ms-c11-g03",
+    "ms-c11-g04",
+    "ms-c11-g05",
+    "ms-c11-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice on the office door",
+     "ms": "PERHATIAN: Fail dari Osaka dihantar oleh Puan Aini pukul sembilan. Encik Rahman menerima fail itu. Mesyuarat bermula pukul sebelas. Sila tunggu di bilik mesyuarat."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "When did Aini send the file, and when did Rahman receive it?",
+     "read": "Sudah. Puan Aini menghantar fail itu pukul sembilan, dan saya menerima fail itu pukul sembilan setengah.",
+     "answer": "sent at nine; received at half past nine",
+     "cards": [
+      "ms-c11-014",
+      "ms-c11-015",
+      "ms-c04-003"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "Has Rahman read the file?",
+     "read": "Belum. Fail itu tidak boleh dibuka. Saya sedang mencari kata laluan.",
+     "answer": "no; the file cannot be opened",
+     "cards": [
+      "ms-c11-002",
+      "ms-c09-011",
+      "ms-c11-011"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "Whom does Rahman call?",
+     "read": "Cik Mei Ling tahu. Saya memanggil dia sekarang.",
+     "answer": "Mei Ling",
+     "cards": [
+      "ms-c11-013",
+      "ms-c04-007"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "Where does he send the reply?",
+     "read": "Ya. Saya menulis jawapan sebelum makan tengah hari. Selepas itu saya menghantar jawapan itu ke Osaka.",
+     "answer": "to Osaka",
+     "cards": [
+      "ms-c11-003",
+      "ms-c11-014"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "When will they receive the reply?",
+     "read": "Lebih kurang pukul dua petang. Selepas itu saya menunggu jawapan mereka.",
+     "answer": "about two in the afternoon",
+     "cards": [
+      "ms-c11-015",
+      "ms-c04-003"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "Who made the coffee?",
+     "read": "Kopi itu dibuat oleh Puan Aini. Saya membawa kuih dari rumah.",
+     "answer": "Aini",
+     "cards": [
+      "ms-c09-004",
+      "ms-c09-001"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to send, to deliver",
+     "answer": "«menghantar»",
+     "cards": [
+      "ms-c11-014"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to receive",
+     "answer": "«menerima»",
+     "cards": [
+      "ms-c11-015"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to open",
+     "answer": "«membuka»",
+     "cards": [
+      "ms-c11-007"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to sell",
+     "answer": "«menjual»",
+     "cards": [
+      "ms-c11-020"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to look for",
+     "answer": "«mencari»",
+     "cards": [
+      "ms-c11-011"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to wait",
+     "answer": "«menunggu»",
+     "cards": [
+      "ms-c11-019"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Write the standard form: «Saya baca surat itu.»",
+     "answer": "«Saya membaca surat itu.»",
+     "cards": [
+      "ms-c11-002",
+      "ms-c08-034"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Make it a «di-» sentence: «Puan Aini menghantar fail itu.»",
+     "answer": "«Fail itu dihantar oleh Puan Aini.»",
+     "cards": [
+      "ms-c09-014",
+      "ms-c09-001",
+      "ms-d-pejabat-pagi-03"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"Who sent the file?\"",
+     "answer": "«Siapa yang menghantar fail itu?»",
+     "cards": [
+      "ms-c02-014",
+      "ms-c11-014",
+      "ms-d-pejabat-pagi-03"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Write the meN- form of «tulis» and use it in a sentence about a reply.",
+     "answer": "«menulis»: for example «Saya menulis jawapan.»",
+     "cards": [
+      "ms-c11-003",
+      "ms-c02-062"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "Who sent the file?",
+     "answer": "«Puan» Aini",
+     "cards": [
+      "ms-c09-014",
+      "ms-c09-001"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "Who received the file?",
+     "answer": "«Encik» Rahman",
+     "cards": [
+      "ms-c11-015"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "What time does the meeting start?",
+     "answer": "at eleven",
+     "cards": [
+      "ms-c10-014",
+      "ms-c04-003"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "Where should people wait?",
+     "answer": "in the meeting room",
+     "cards": [
+      "ms-c04-051",
+      "ms-c06-036"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Tell the teacher what you did with a file or an email this morning in four sentences with meN- verbs, then answer one question with «Siapa yang …?».",
+     "answer": "Check: at least three different meN- verbs spelt and said correctly («membaca», «menghantar», «menulis»); one sentence with a marker; one answer to «Siapa yang …?». Accept the everyday root in speech if the meN- form was also used once.",
+     "cards": [
+      "ms-c11-002",
+      "ms-c11-014",
+      "ms-c11-003",
+      "ms-c02-014",
+      "ms-c05-004"
+     ],
+     "points": [
+      "ms-c11-g02",
+      "ms-c11-g03",
+      "ms-c11-g04",
+      "ms-c11-g05",
+      "ms-c11-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can say who did what with a taught meN- verb and a thing: «Puan Aini membaca emel itu.»",
+     "ja": "習った meN- の動詞と物で、誰が何をしたかを言える。"
+    },
+    {
+     "en": "I can ask and answer «Siapa yang …?» and «Awak sedang … apa?» with meN- verbs, and turn a meN- line into its «di-» partner.",
+     "ja": "meN- の動詞で «Siapa yang …?» と «Awak sedang … apa?» をたずね、答えられる。meN- の文を «di-» の文に言い換えられる。"
+    },
+    {
+     "en": "I can follow a colleague's morning with files and emails, and report who sent, received and opened what.",
+     "ja": "同僚の朝のファイルやメールの話が分かり、誰が何を送り、受け取り、開けたかを伝えられる。"
+    },
+    {
+     "en": "I can explain who read, sent and received a file in a short role-play, and change one fact.",
+     "ja": "短いロールプレイで、誰がファイルを読み、送り、受け取ったかを説明し、事実を一つ変えられる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  },
+  {
+   "id": "11b-test",
+   "title": {
+    "en": "Unit test and self-check"
+   },
+   "block": "D",
+   "minutes": 10,
+   "unit": "11B",
+   "explain": {
+    "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+    "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+   },
+   "points": [
+    "ms-c11-g06",
+    "ms-c11-g07",
+    "ms-c11-g02",
+    "ms-c11-g04",
+    "ms-c11-g08"
+   ],
+   "reading_text": [
+    {
+     "label": "Fictional notice",
+     "ms": "BILIK DISEWA. Dekat stesen. Sewa tiga ratus ringgit sebulan. Tarikh akhir: hari Jumaat. Sila telefon Encik Lim."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "What does Mei Ling want to do on Saturday, and when do they set off?",
+     "read": "Pada hari Sabtu saya mahu mendaki bukit dengan kawan saya. Kami bertolak pukul enam pagi.",
+     "answer": "go hiking with a friend; at six",
+     "cards": [
+      "ms-c11-023",
+      "ms-c10-020",
+      "ms-c04-003"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "What does she bring, and what does she want to do tonight?",
+     "read": "Saya membawa air dan roti. Malam ini saya juga mahu mengecas telefon saya.",
+     "answer": "water and bread; charge her phone",
+     "cards": [
+      "ms-c11-009",
+      "ms-c11-041",
+      "ms-d-rumah-ruang-tamu-10"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "Where does she travel on Sunday, and what do they book?",
+     "read": "Saya mahu melancong ke Johor Bahru dengan keluarga saya. Kami menempah kereta di sana.",
+     "answer": "she travels to Johor Bahru and they book a car",
+     "cards": [
+      "ms-c11-022",
+      "ms-c11-046"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "When is the deadline of the draft?",
+     "read": "Seronok! Tetapi draf slaid itu bagaimana? Tarikh akhir hari Isnin, ya?",
+     "answer": "on Monday",
+     "cards": [
+      "ms-c11-036",
+      "ms-c04-012"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "When does she check the draft, and where does she send it?",
+     "read": "Ya. Saya menyemak draf itu hari Jumaat. Selepas itu saya menghantar draf itu ke Osaka.",
+     "answer": "on Friday; to Osaka",
+     "cards": [
+      "ms-c11-025",
+      "ms-c11-014"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "L6",
+     "sub_type": "listening",
+     "prompt": "Who will phone Osaka, and when?",
+     "read": "Encik Rahman yang akan menelefon mereka hari Isnin pagi.",
+     "answer": "Rahman, on Monday morning",
+     "cards": [
+      "ms-c11-040",
+      "ms-c04-012",
+      "ms-c04-008"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to check, to review",
+     "answer": "«menyemak»",
+     "cards": [
+      "ms-c11-025"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to phone",
+     "answer": "«menelefon»",
+     "cards": [
+      "ms-c11-040"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to charge (a phone)",
+     "answer": "«mengecas»",
+     "cards": [
+      "ms-c11-041"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to rent as a tenant",
+     "answer": "«menyewa»",
+     "cards": [
+      "ms-c11-021"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: to borrow",
+     "answer": "«meminjam»",
+     "cards": [
+      "ms-c11-030"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Write the Malay for: deadline (formal, written)",
+     "answer": "«tarikh akhir»",
+     "cards": [
+      "ms-c11-036"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G1",
+     "sub_type": "grammar",
+     "prompt": "Write the request: please check this draft.",
+     "answer": "«Tolong semak draf ini.»",
+     "cards": [
+      "ms-c08-042",
+      "ms-c11-038",
+      "ms-c11-034"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G2",
+     "sub_type": "grammar",
+     "prompt": "Say in Malay: \"This weekend I want to go hiking.\"",
+     "answer": "«Hujung minggu ini saya mahu mendaki.»",
+     "cards": [
+      "ms-c04-058",
+      "ms-c05-005",
+      "ms-c11-023"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G3",
+     "sub_type": "grammar",
+     "prompt": "Write the standard form: «Saya nak masak nasi lemak.» (spoken «nak»)",
+     "answer": "«Saya mahu memasak nasi lemak.»",
+     "cards": [
+      "ms-c05-005",
+      "ms-c11-004"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "G4",
+     "sub_type": "grammar",
+     "prompt": "Write the meN- form of «sewa» in a sentence about a flat.",
+     "answer": "«menyewa»: for example «Kami menyewa rumah dekat stesen.»",
+     "cards": [
+      "ms-c11-021",
+      "ms-c02-035"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "What is for rent?",
+     "answer": "a room",
+     "cards": [
+      "ms-c09-020",
+      "ms-c06-036"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "How much is the rent a month?",
+     "answer": "three hundred «ringgit»",
+     "cards": [
+      "ms-c06-035",
+      "ms-c03-020"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "When is the deadline?",
+     "answer": "Friday",
+     "cards": [
+      "ms-c11-036",
+      "ms-c04-012"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "Whom should you phone?",
+     "answer": "«Encik» Lim",
+     "cards": [
+      "ms-d-rumah-ruang-tamu-10"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Tell the teacher what you want to do this weekend in three sentences with «mahu» and a meN- verb, then ask for a check: «Tolong semak …».",
+     "answer": "Check: three different meN- verbs spelt and said correctly («mendaki», «memasak», «melancong», «menyewa»); «mahu» in front of the verb; one request with the plain root («Tolong semak …»). Accept «nak» or the everyday root in speech if the standard form was also used once.",
+     "cards": [
+      "ms-c05-005",
+      "ms-c11-023",
+      "ms-c11-004",
+      "ms-c08-042",
+      "ms-c11-038"
+     ],
+     "points": [
+      "ms-c11-g06",
+      "ms-c11-g07",
+      "ms-c11-g02",
+      "ms-c11-g04",
+      "ms-c11-g08"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can request a check with «Tolong semak …» and say what I want to do this weekend with «mahu» and a meN- verb.",
+     "ja": "«Tolong semak …» で確認を頼み、«mahu» ＋ meN- の動詞で今週末したいことを言える。"
+    },
+    {
+     "en": "I can ask and answer about a draft, a deadline and the weekend, and spell the meN- verbs with s, k and one-syllable roots.",
+     "ja": "下書き・締め切り・週末についてたずね、答えられる。s・k・一音節の語根の meN- の動詞をつづれる。"
+    },
+    {
+     "en": "I can follow a colleague's weekend plans and a message about a draft, and agree when the draft will be ready.",
+     "ja": "同僚の週末の予定と下書きについてのメッセージが分かり、下書きがいつできるかを決められる。"
+    },
+    {
+     "en": "I can confirm a deadline and chat about the weekend in a short role-play, and handle a moved deadline.",
+     "ja": "短いロールプレイで締め切りを確認して週末の話をし、締め切りの変更にも対応できる。"
+    }
+   ],
+   "key": [
+    {
+     "en": "The teacher reads 6 lines from the listening script."
+    },
+    {
+     "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+    },
+    {
+     "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+    }
+   ]
+  }
+ ],
+ "skills": [],
+ "fast": {
+  "id": "fast",
+  "title": {
+   "en": "Fast-course summary pack",
+   "ja": "速習コース"
+  },
+  "block": "Fast",
+  "minutes": 45,
+  "explain": {
+   "en": "Chapter 11 in one 45-minute session: 45 core words, meN- verbs (the root, the spelling change and the «di-» partner), the question «Siapa yang …?», the request «Tolong semak …» and weekend plans with «mahu»; then self-study in Kata-Kata. All names and details are fictional.",
+   "ja": "第11章速習：45分で基本の45語、meN- の動詞（語根・つづりの変化・«di-» の相手）、「誰が」の質問、依頼 «Tolong semak …»、週末の予定 «mahu» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+  },
+  "goals": [
+   {
+    "en": "I can say who did what with a meN- verb and its «di-» partner.",
+    "ja": "meN- の動詞とその «di-» の相手で、誰が何をしたかを言える。"
+   },
+   {
+    "en": "I can ask who sent or received a file.",
+    "ja": "誰がファイルを送ったか、受け取ったかをたずねられる。"
+   },
+   {
+    "en": "I can ask a colleague to check a draft.",
+    "ja": "同僚に下書きの確認を頼める。"
+   },
+   {
+    "en": "I can say what I want to do this weekend.",
+    "ja": "今週末にしたいことを言える。"
+   }
+  ],
+  "core": [
+   "ms-c11-002",
+   "ms-c11-003",
+   "ms-c11-001",
+   "ms-c11-004",
+   "ms-c11-005",
+   "ms-c11-007",
+   "ms-c11-010",
+   "ms-c11-011",
+   "ms-c11-014",
+   "ms-c11-015",
+   "ms-c11-019",
+   "ms-c11-016",
+   "ms-c11-025",
+   "ms-c11-023",
+   "ms-c11-040",
+   "ms-c11-041",
+   "ms-c11-027",
+   "ms-c11-021",
+   "ms-c11-031",
+   "ms-c11-033",
+   "ms-c11-044",
+   "ms-c11-045",
+   "ms-c11-046",
+   "ms-c11-047",
+   "ms-c11-008",
+   "ms-c11-020",
+   "ms-c11-009",
+   "ms-c11-017",
+   "ms-c11-018",
+   "ms-c11-013",
+   "ms-c11-012",
+   "ms-c11-006",
+   "ms-c11-038",
+   "ms-c11-034",
+   "ms-c11-035",
+   "ms-c11-036",
+   "ms-c11-037",
+   "ms-c11-039",
+   "ms-c11-026",
+   "ms-c11-028",
+   "ms-c11-029",
+   "ms-c11-022",
+   "ms-c11-030",
+   "ms-c11-032",
+   "ms-c11-024"
+  ],
+  "core_note": {
+   "en": "Recognise only: «tukar» and «deadline», the spoken forms of «menukar» and «tarikh akhir». The full course adds the revision words of both units."
+  },
+  "patterns": [
+   {
+    "frames": [
+     "ms-c11-f01"
+    ],
+    "examples": [
+     "Puan Aini membaca emel itu.",
+     "Encik Rahman menerima fail itu."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c11-f02"
+    ],
+    "examples": [
+     "Emel itu dibaca oleh Puan Aini.",
+     "Fail itu dihantar oleh Puan Aini."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c11-f03"
+    ],
+    "examples": [
+     "Siapa yang menghantar fail itu?",
+     "Puan Aini yang menghantar fail itu."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c11-f04"
+    ],
+    "examples": [
+     "Tolong semak draf ini.",
+     "Tolong semak slaid ini."
+    ]
+   },
+   {
+    "frames": [
+     "ms-c11-f06"
+    ],
+    "examples": [
+     "Hujung minggu ini saya mahu mendaki.",
+     "Hujung minggu ini saya mahu memasak."
+    ]
+   }
+  ],
+  "remember": {
+   "en": "Remember: a meN- verb is a root with ‹meN-› in front, and the first sound of the root decides the front: ‹mem-› before b; t, p, s and k drop; ‹meng-› before h or a vowel; ‹men-› before c, d and j; ‹me-› before l, m, n, r, w and y; ‹menge-› before a one-syllable root («cas» → «mengecas»). A request takes the plain root («Tolong semak …»), not the meN- form. In speech you will hear the root alone («baca», «tukar»); say the meN- form. meN- の動詞は語根の前に ‹meN-› を付けた形で、語根の最初の音で前の部分が決まります：b の前は ‹mem-›、t・p・s・k は落ちる、h か母音の前は ‹meng-›、c・d・j の前は ‹men-›、l・m・n・r・w・y の前は ‹me-›、一音節の語根は ‹menge-› です（«cas» → «mengecas»）。依頼は meN- の形ではなく語根をそのまま使います（«Tolong semak …»）。話し言葉では語根だけも聞きますが、言うときは meN- の形を使います。"
+  },
+  "model": [
+   {
+    "speaker": "Tanaka",
+    "ms": "Puan Aini, emel dari Jepun itu sudah dibaca?"
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Sudah. Saya membaca emel itu pagi tadi, kemudian saya menghantar fail itu."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Oh, Encik Rahman yang menerima fail itu?"
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Ya. Sekarang dia sedang membuka fail itu."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Cik Mei Ling, draf slaid itu sudah siap?"
+   },
+   {
+    "speaker": "Mei Ling",
+    "ms": "Belum. Saya masih menyemak draf itu. Tarikh akhir hari Jumaat, ya?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Ya, hari Jumaat. Tolong semak sekali lagi."
+   },
+   {
+    "speaker": "Mei Ling",
+    "ms": "Baik. Nanti saya menghantar mesej. Hujung minggu ini encik buat apa?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Saya mahu memasak. Isteri saya mengajar saya memasak nasi lemak."
+   },
+   {
+    "speaker": "Mei Ling",
+    "ms": "Wah, bagus! Saya mahu mendaki dengan kawan saya. Boleh saya mengecas telefon saya di sini?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Boleh. Mari kita minum kopi. Saya yang membayar."
+   }
+  ],
+  "task": [
+   {
+    "en": "A: You are a colleague who knows the morning (fictional): Aini read the email, Mei Ling checked the draft, Rahman sent the reply. Answer B with the doer first.",
+    "ja": "A：今朝のことを知っている同僚です（架空）：アイニさんがメールを読み、メイリンさんが下書きを確認し、ラーマンさんが返事を送りました。Bに動作主を先にして答えます。"
+   },
+   {
+    "en": "B: You were out. Ask A who read the email, who checked the draft and who sent the reply, ask A to check one thing, and ask what A wants to do at the weekend.",
+    "ja": "B：席を外していました。誰がメールを読み、下書きを確認し、返事を送ったかをたずね、確認してほしいことを一つ頼み、週末にしたいことをたずねます。"
+   },
+   {
+    "en": "Change of plan: A says «Maaf, bukan Encik Rahman. Puan Aini yang menghantar jawapan itu.» B corrects the report with the «di-» form.",
+    "ja": "変更：Aが «Maaf, bukan Encik Rahman. Puan Aini yang menghantar jawapan itu.» と言い、Bは «di-» の形で報告を直します。"
+   }
+  ],
+  "guide": [
+   {
+    "en": "Before the session: Kata-Kata Sedia Kelas c11 (frames ms-c11-f01 and ms-c11-f02)."
+   },
+   {
+    "en": "After the session: all 47 Kata-Kata chapter 11 cards (ms-c11-001 to ms-c11-047; ms-c11-042 «tukar» and ms-c11-043 «deadline» are recognise only) and frames ms-c11-f01 to ms-c11-f06 in the frame drill and Susun Ayat; the Kata-Kata scenario \"Who did what in the office\" matches this pack.",
+    "ja": "授業後：第11章のカードと文型を復習しましょう。"
+   },
+   {
+    "en": "No Dunia scene primes chapter 11. The Hanashishou office scene for chapter 11 (report_deadline) is not yet tagged by chapter, so it is not assigned yet."
+   },
+   {
+    "en": "Optional full-course Cikgu Sensai units: unit 11A (who did what at the office) and unit 11B (the draft, the deadline and the weekend), with a review block."
+   },
+   {
+    "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure).",
+    "ja": "自習の目安は約9〜10時間です。"
+   }
+  ],
+  "steps": [
+   {
+    "from": 0,
+    "to": 5,
+    "do": {
+     "en": "recall chapter 10 (ber- verbs have no object) and chapter 9 («dibaca», «dihantar»)"
+    }
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "do": {
+     "en": "core words with their roots"
+    }
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "do": {
+     "en": "patterns 1 to 5"
+    }
+   },
+   {
+    "from": 25,
+    "to": 35,
+    "do": {
+     "en": "model conversation in pairs"
+    }
+   },
+   {
+    "from": 35,
+    "to": 45,
+    "do": {
+     "en": "task with the change of plan, then the self-check."
+    }
+   }
+  ],
+  "self_check": [
+   {
+    "prompt": "Say \"Aini reads the email.\": ____________________",
+    "answer": "«Puan Aini membaca emel itu.»"
+   },
+   {
+    "prompt": "Say \"The email is read by Aini.\": ____________________",
+    "answer": "«Emel itu dibaca oleh Puan Aini.»"
+   },
+   {
+    "prompt": "Ask \"Who sent the file?\": ____________________",
+    "answer": "«Siapa yang menghantar fail itu?»"
+   },
+   {
+    "prompt": "Say \"Please check this draft.\": ____________________",
+    "answer": "«Tolong semak draf ini.»"
+   },
+   {
+    "prompt": "Say \"This weekend I want to go hiking.\": ____________________",
+    "answer": "«Hujung minggu ini saya mahu mendaki.»"
+   }
+  ],
+  "points": [
+   "ms-c11-g02",
+   "ms-c11-g03",
+   "ms-c11-g04",
+   "ms-c11-g05",
+   "ms-c11-g06",
+   "ms-c11-g07",
+   "ms-c11-g08"
+  ]
+ }
+}

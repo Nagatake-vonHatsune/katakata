@@ -45,30 +45,48 @@ function contentPlugin(): Plugin {
 }
 
 /**
- * virtual:katakata-guru — every *live* teacher-material file under content/guru (the Guru area in teacher mode): `guru` the chapters, `stages` the stage entries. Imported
- * lazily (import()), so it is its own chunk: learners never download it until a teacher opens Guru, and the service worker
- * precaches it like every other built file.
+ * virtual:katakata-guru — the Guru area in teacher mode: `index` (chapter numbers and stage titles, small) and `loaders` (one dynamic import per live chapter or
+ * stage file, so each is its own chunk and loads when that screen opens). Learners never download any of it; the service worker precaches every chunk like the
+ * rest of the build.
  */
 function guruPlugin(): Plugin {
   const id = 'virtual:katakata-guru';
   const resolved = '\0' + id;
+  const files = () => walk(join(root, 'content', 'guru')).filter((f) => f.endsWith('.json') && !f.endsWith('mentions.json')).sort();
   return {
     name: 'katakata-guru',
     resolveId(source) {
-      return source === id ? resolved : null;
+      if (source === id) return resolved;
+      return source.startsWith(id + '/') ? '\0' + source : null;
     },
     load(source) {
+      // one module per chapter or stage file (virtual:katakata-guru/c10): each becomes its own chunk, loaded when that screen opens
+      if (source.startsWith(resolved + '/')) {
+        const key = source.slice(resolved.length + 1);
+        for (const f of files()) {
+          const g = JSON.parse(readFileSync(f, 'utf8'));
+          const k = g.schema === 'katakata.guru.stage/1' ? g.id : String(g.chapter);
+          if (g.status === 'live' && k === key) {
+            this.addWatchFile(f);
+            return `export default ${JSON.stringify(g)};\n`;
+          }
+        }
+        return null;
+      }
       if (source !== resolved) return null;
-      const files = walk(join(root, 'content', 'guru')).filter((f) => f.endsWith('.json')).sort();
-      const guru: unknown[] = [];
-      const stages: unknown[] = [];
-      for (const f of files) {
+      const chapters: Array<{ chapter: number; id: string }> = [];
+      const stages: Array<{ id: string; stage: number; after_chapter: number; title: unknown }> = [];
+      for (const f of files()) {
         this.addWatchFile(f);
         const g = JSON.parse(readFileSync(f, 'utf8'));
-        // chapters (cNN.json) and stage entries (stageN.json: a stage's review, test and record) are separate lists
-        if (g.status === 'live') (g.schema === 'katakata.guru.stage/1' ? stages : guru).push(g);
+        if (g.status !== 'live') continue;
+        if (g.schema === 'katakata.guru.stage/1') stages.push({ id: g.id, stage: g.stage, after_chapter: g.after_chapter, title: g.title });
+        else chapters.push({ chapter: g.chapter, id: g.id });
       }
-      return `export const guru = ${JSON.stringify(guru)};\nexport const stages = ${JSON.stringify(stages)};\n`;
+      const loaders = [...chapters.map((c) => [String(c.chapter), c.chapter]), ...stages.map((x) => [x.id, x.id])]
+        .map(([k, key]) => `${JSON.stringify(k)}: () => import(${JSON.stringify(id + '/' + key)})`)
+        .join(',\n  ');
+      return `export const index = ${JSON.stringify({ chapters, stages })};\nexport const loaders = {\n  ${loaders}\n};\n`;
     },
   };
 }
