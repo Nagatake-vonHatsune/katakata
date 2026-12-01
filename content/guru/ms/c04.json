@@ -1,0 +1,5126 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g04",
+  "chapter": 4,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c04a.py",
+      "suite/ms_c04b.py",
+      "suite/fast.py (chapter 4)"
+    ],
+    "note": "Ported 30 Nov 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c02-c05-port.md)."
+  },
+  "title": {
+    "en": "Time and tense",
+    "ja": "時間と時制"
+  },
+  "genre": {
+    "en": "Time and routines"
+  },
+  "goal": {
+    "en": "Tell the time and day, describe a routine, and say what is done, not yet done, under way or planned."
+  },
+  "scene": {
+    "en": "4A: «Encik» Tanaka sorts out his Malay class times at the language centre and plans a Saturday «badminton» game with his colleague «Cik» Farah. 4B: A working day for «Encik» Tanaka: getting up, going to work, lunch with a colleague, a meeting, and going home.",
+    "ja": "4A：田中さんは語学センターでマレー語クラスの時間を決め、同僚のファラさんと土曜日のバドミントンの予定を立てます。 4B：田中さんの仕事の一日：起きる、仕事に行く、同僚と昼ごはん、会議、そして帰宅。"
+  },
+  "plan": {
+    "units": [
+      {
+        "id": "4A",
+        "title": {
+          "en": "Unit 4A · Time and routines"
+        },
+        "goal": {
+          "en": "Tell the time, name the days and dates, and say when and how often things happen."
+        }
+      },
+      {
+        "id": "4B",
+        "title": {
+          "en": "Unit 4B · Time and routines"
+        },
+        "goal": {
+          "en": "Describe a daily routine and say what is done, not yet done, under way, still going on or planned."
+        }
+      }
+    ],
+    "before_after": [
+      {
+        "en": "4A: Before Block A: Kata-Kata Sedia Kelas c04 (frames ms-c04-f01 and ms-c04-f02)."
+      },
+      {
+        "en": "4A: Before Block E: Kata-Kata Dunia «Hujan petang» and \"A beach holiday\"; learners only need to recognise the scene words."
+      },
+      {
+        "en": "4A: After Block D: the Kata-Kata chapter 4 deck with spaced review, frames ms-c04-f01, ms-c04-f02 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+      },
+      {
+        "en": "4A: Hanashishou starts at A2, so there is no Hanashishou scene for this unit. Listening uses the teacher-read script."
+      },
+      {
+        "en": "4B: Before Block A: Kata-Kata Sedia Kelas c04 (frames ms-c04-f01 and ms-c04-f02)."
+      },
+      {
+        "en": "4B: Before Block E: Kata-Kata Dunia «Satu hari Encik Tanaka» and «Bangun pagi»; learners only need to recognise the scene words."
+      },
+      {
+        "en": "4B: After Block D: the Kata-Kata chapter 4 deck with spaced review, frames ms-c04-f03, ms-c04-f04, ms-c04-f05, ms-c04-f06, ms-c04-f07 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+      },
+      {
+        "en": "4B: Hanashishou starts at A2, so there is no Hanashishou scene for this unit. Listening uses the teacher-read script."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can tell the time, name the days and say how often I do something.",
+          "ja": "時刻と曜日が言え、何かをする頻度が言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapter 3 prices, ages and phone numbers (opener prompts)."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions from Kata-Kata."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary focus: core words first; Dunia and revision words are only pointed out."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Pattern focus: patterns 1 to 4 (clock time, days and dates, frequency, «bila» and «jam»), Q&A first, rule second."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions (Drill 2, items 1 to 3)."
+            },
+            "ref": "4a-drill-2"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask and answer when something happens with «bila», «hari apa» and «pukul berapa».",
+          "ja": "«bila»・«hari apa»・«pukul berapa» で、いつ何があるかをたずね、答えられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: say the time now and the day today without notes."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order: pattern table, substitution, transformation, question and answer, question-word choice, short dialogues."
+            },
+            "ref": "4a-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped form, then the changed-facts variant."
+            },
+            "ref": "4a-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal without the script."
+            },
+            "ref": "4a-conversation"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can understand a class timetable and arrange a weekly activity.",
+          "ja": "クラスの時間割が分かり、毎週の予定を決められる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: learners ask each other «Bila …?» about their week."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: read the questions, two readings, check, then shadow three lines."
+            },
+            "ref": "4a-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading and writing."
+            },
+            "ref": "4a-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task with role cards; announce the change of plan halfway."
+            },
+            "ref": "4a-task-1"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check my time, day and frequency language in a short test.",
+          "ja": "時刻・曜日・頻度の表現を短いテストで確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill (chapters 1 to 4, including «bila», «pukul berapa», «hari apa»), then chapter 3 numbers."
+            },
+            "ref": "4a-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test (low-stakes)."
+            },
+            "ref": "4a-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "4a-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview: unit 4B cards in Kata-Kata («sudah», «belum», «sedang», «akan»; daily verbs)."
+            }
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise weather and holiday words in two Kata-Kata Dunia scenes.",
+          "ja": "Kata-Kata の二つの Dunia 場面で、天気と休暇の語を聞いて分かる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: the weather today and the time now."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Kata-Kata Dunia scenes «Hujan petang» and \"A beach holiday\" as listening (teacher reads, learners point to pictures or words)."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play of one scene."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: the weather changes (it starts to rain), or a holiday flight moves to another day."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture and usage note discussion."
+            },
+            "ref": "4a-culture-1"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can describe my daily routine with times and say what I have done, am doing and will do.",
+          "ja": "時刻を入れて一日の流れを話し、したこと・していること・することが言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: unit 4A time, day and frequency (opener prompts)."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions from Kata-Kata."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary focus: core words first; Dunia and revision words are only pointed out."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Pattern focus: patterns 1 to 5 («sudah» / «belum», «sedang» / «masih», «akan», «pernah», «mula» / «habis»), Q&A first, rule second."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions (Drill 2, items 1 to 3)."
+            },
+            "ref": "4b-drill-2"
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask and answer «Sudah …?» questions and use «belum», «masih» and «pernah».",
+          "ja": "«Sudah …?» の質問に答え、«belum»・«masih»・«pernah» が使える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: «Sudah makan?» round the class; each learner answers «Sudah» or «Belum»."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order: pattern table, substitution, time-cue transformation, question and answer, question-word choice, short dialogues, then the timeline drill."
+            },
+            "ref": "4b-drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped form, then the changed-facts variant."
+            },
+            "ref": "4b-conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal without the script."
+            },
+            "ref": "4b-conversation"
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow a description of someone's day and reply to a message about a changed meeting.",
+          "ja": "ある人の一日の話が分かり、会議の変更についてのメッセージに返信できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: learners say what they did this morning and what they will do tonight."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: read the questions, two readings, check, then shadow three lines."
+            },
+            "ref": "4b-listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading and writing."
+            },
+            "ref": "4b-reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task with role cards; announce the change of plan halfway."
+            },
+            "ref": "4b-task-1"
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check my use of the tense markers and daily verbs in a short test.",
+          "ja": "時制のマーカーと日常の動詞を短いテストで確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill (chapters 1 to 4), then the timeline drill with new cues."
+            },
+            "ref": "4b-drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test (low-stakes)."
+            },
+            "ref": "4b-test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "4b-test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview: chapter 5 Kata-Kata set (adjectives); the review block for chapters 1 to 4 comes next."
+            }
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise words for a working day and a morning at home in two Kata-Kata Dunia scenes.",
+          "ja": "Kata-Kata の二つの Dunia 場面で、仕事の一日と朝の家の語を聞いて分かる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: what time you got up and what you have not done yet today."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Kata-Kata Dunia scenes «Satu hari Encik Tanaka» and «Bangun pagi» as listening (teacher reads, learners point to pictures or words)."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play of one scene."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: the alarm clock does not ring, or the boss arrives early."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture and usage note discussion."
+            },
+            "ref": "4b-culture-1"
+          }
+        ],
+        "unit": "4B"
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "4A: «pukul» before the number for clock time; «jam» after the number for how long."
+      },
+      {
+        "en": "4A: Do not teach ‹kurang suku›. For :45 say the minutes: «pukul empat empat puluh lima minit» (Sam, ledger Journal)."
+      },
+      {
+        "en": "4A: Dates (Sam, 12 Nov 2026): «Hari ini hari apa?» asks the weekday; «Hari ini hari bulan berapa?» asks the day of the month («Hari bulan sebelas.», «hari bulan» first); «Apa tarikh hari ini?» asks the full date («Sebelas November.»). Sam notes that «Hari ini hari bulan apa?» is also heard and can be taken as the weekday or the date depending on the listener; teach the two clear questions and accept either answer to it."
+      },
+      {
+        "en": "4A: Use only root verbs from chapters 2 to 4 («main», «kerja», «belajar», «masak»). Daily-routine verbs come in unit 4B."
+      },
+      {
+        "en": "4A: Dunia words from «Hujan petang» and \"A beach holiday\" are for recognition in Block E only."
+      },
+      {
+        "en": "4B: Standard first: «sudah» before spoken «dah»; «sedang» before spoken «tengah». Once both are on the board, accept spoken forms in pair work."
+      },
+      {
+        "en": "4B: ‹ke› (to) is a chapter 7 word, so this unit uses «pergi kerja», «balik rumah» and «sampai di …», which are everyday Malaysian speech. Sam (12 Nov 2026): show ‹ke› in explainers and notes to sensitise learners, but do not drill or test it before chapter 7."
+      },
+      {
+        "en": "4B: With «semalam» a plain verb is natural («Semalam saya balik lambat»); «sudah» is not required. With «esok» or «minggu depan», «akan» is optional."
+      },
+      {
+        "en": "4B: If «Sudah …?» is answered «Tidak» where \"not yet\" is meant, model «Belum»."
+      },
+      {
+        "en": "4B: Root verbs only («makan», «minum», «tidur», «mandi», «pergi», «bangun», «mula», «datang»); affixed forms wait for chapters 10 and 11."
+      },
+      {
+        "en": "4B: Dunia words from «Satu hari Encik Tanaka» and «Bangun pagi» are for recognition in Block E only."
+      }
+    ],
+    "key": [
+      {
+        "en": "Answer keys are on each component. Japanese text awaits native review."
+      },
+      {
+        "en": "Standard forms first; spoken forms are labelled. No productive ber- or me- verbs (root verbs only)."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "4A: Read the unit goals and the setting, recall earlier language without notes, then move on to the new material. 4B: Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+      "ja": "4A：ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。 4B：ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "4A · Setting and recall",
+          "ja": "4A・場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes, from chapter 3: say a price, an age and a telephone number.",
+            "ja": "第3章の復習：値段・年齢・電話番号を言いましょう。"
+          },
+          {
+            "en": "Recall prompt: «Berapa harga ini?» «Berapa umur encik?» «Nombor telefon encik?»"
+          },
+          {
+            "en": "Write one question for Tanya Cikgu before you look at the new words.",
+            "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "4A · Classroom and home learning",
+          "ja": "4A・授業と自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c04 (frames ms-c04-f01 and ms-c04-f02). / 授業前：Kata-Kata Sedia Kelas c04（文型 f01・f02）。"
+          },
+          {
+            "en": "After class: the chapter 4 cards and the Dunia scenes «Hujan petang» and \"A beach holiday\". / 授業後：第4章のカードと Dunia の場面 «Hujan petang»\"A beach holiday\"。"
+          },
+          {
+            "en": "Self-study planning figure: about three hours for this full-course unit.",
+            "ja": "自習の目安：このユニットで約3時間。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "4B · Setting and recall",
+          "ja": "4B・場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes, from unit 4A: say the time now, the day today and one thing you do every week.",
+            "ja": "ユニット4Aの復習：今の時刻、今日の曜日、毎週することを一つ言いましょう。"
+          },
+          {
+            "en": "Recall prompt: «Pukul berapa sekarang?» «Hari ini hari apa?» «Encik main badminton setiap minggu?»"
+          },
+          {
+            "en": "Write one question for Tanya Cikgu before you look at the new words.",
+            "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "4B · Classroom and home learning",
+          "ja": "4B・授業と自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c04 (frames ms-c04-f01 and ms-c04-f02). / 授業前：Kata-Kata Sedia Kelas c04（文型 f01・f02）。"
+          },
+          {
+            "en": "After class: the chapter 4 cards and the Dunia scenes «Satu hari Encik Tanaka» and «Bangun pagi». / 授業後：第4章のカードと Dunia の場面 «Satu hari Encik Tanaka»«Bangun pagi»。"
+          },
+          {
+            "en": "Self-study planning figure: about three hours for this full-course unit.",
+            "ja": "自習の目安：このユニットで約3時間。"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "4A: Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+      },
+      {
+        "en": "4A: Recall answers: e.g. «Lapan ringgit lima puluh sen.» «Umur saya tiga puluh lima tahun.» «Kosong satu dua, tiga empat lima.»"
+      },
+      {
+        "en": "4B: Recall answers: e.g. «Sekarang pukul tujuh setengah malam.» «Hari ini hari Selasa.» «Ya, saya main setiap hari Sabtu.»"
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "4A: Practise the questions and answers aloud first, then read the explanation. 4B: Practise the questions and answers aloud first, then read the explanation. Looking ahead (not tested): in writing you will often see ‹ke› (\"to\") before a place: «pergi» ‹ke› «pejabat», «balik» ‹ke› «rumah». You will learn ‹ke› in chapter 7; for now «pergi kerja» and «balik rumah» are what people say.",
+      "ja": "4A：まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。 4B：まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。先取り（テストなし）：書き言葉では、場所の前に ‹ke›（〜へ）がよく付きます：«pergi» ‹ke› «pejabat»、«balik» ‹ke› «rumah»。‹ke› は第7章で学びます。"
+    },
+    "points": [
+      {
+        "id": "ms-c04-g02",
+        "label": {
+          "en": "Clock time with «pukul» and the parts of the day; «suku» and «setengah»"
+        }
+      },
+      {
+        "id": "ms-c04-g03",
+        "label": {
+          "en": "Days of the week, days around today and dates («hari apa», «hari bulan»)"
+        }
+      },
+      {
+        "id": "ms-c04-g04",
+        "label": {
+          "en": "Frequency: «setiap», «selalu», «biasanya», «kadang-kadang», «jarang», «tidak pernah», «sekali»"
+        }
+      },
+      {
+        "id": "ms-c04-g05",
+        "label": {
+          "en": "When: «bila», «pukul berapa», «hari apa»; «pukul» (clock) versus «jam» (duration)"
+        }
+      },
+      {
+        "id": "ms-c04-g06",
+        "label": {
+          "en": "Aspect markers: «sudah», «belum», «sedang», «masih», «akan», «baru»"
+        }
+      },
+      {
+        "id": "ms-c04-g07",
+        "label": {
+          "en": "Experience with «pernah», «belum pernah», «tidak pernah»"
+        }
+      },
+      {
+        "id": "ms-c04-g08",
+        "label": {
+          "en": "Daily routine with root verbs; «mula», «habis», «sampai»; «awal» and «lambat»; «sebelum» and «selepas»"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "4a-pattern-1",
+        "qa": [
+          {
+            "a": "Pukul berapa sekarang?",
+            "b": "Sekarang pukul sembilan pagi."
+          },
+          {
+            "a": "Pukul berapa sekarang?",
+            "b": "Sekarang pukul empat suku petang."
+          },
+          {
+            "a": "Pukul berapa sekarang?",
+            "b": "Pukul dua setengah."
+          },
+          {
+            "a": "Sekarang pukul berapa, puan?",
+            "b": "Pukul sebelas empat puluh lima minit."
+          },
+          {
+            "a": "Pukul berapa sekarang?",
+            "b": "Pukul satu tengah hari."
+          }
+        ],
+        "note": {
+          "en": "«pukul» comes before the hour. Then add the minutes: «suku» for :15, «setengah» for :30, or the number of minutes («empat puluh lima minit» for :45). Add «pagi», «tengah hari», «petang» or «malam» when the part of the day is not obvious.",
+          "ja": "«pukul» は時の数字の前に置きます。分は «suku»（15分）、«setengah»（30分）、または分の数（45分なら «empat puluh lima minit»）で言います。時間帯がはっきりしないときは «pagi»・«tengah hari»・«petang»・«malam» を付けます。"
+        },
+        "frame": "ms-c04-f01",
+        "contrast": {
+          "en": "Like 〜時, «pukul» marks clock time, but it comes before the number. The part of the day works like 午前・午後, but it goes at the end: «pukul empat petang» = 午後4時.",
+          "ja": "「〜時」と同じく時刻を表しますが、«pukul» は数字の前に来ます。時間帯は午前・午後に似ていますが、最後に置きます：«pukul empat petang»＝午後4時。"
+        },
+        "unit": "4A"
+      },
+      {
+        "id": "4a-pattern-2",
+        "qa": [
+          {
+            "a": "Hari ini hari apa?",
+            "b": "Hari ini hari Khamis."
+          },
+          {
+            "a": "Semalam hari apa?",
+            "b": "Semalam hari Rabu."
+          },
+          {
+            "a": "Lusa hari apa?",
+            "b": "Lusa hari Sabtu."
+          },
+          {
+            "a": "Hari ini hari bulan berapa?",
+            "b": "Hari bulan sebelas."
+          },
+          {
+            "a": "Apa tarikh hari ini?",
+            "b": "Sebelas November."
+          },
+          {
+            "a": "Apa tarikh kelas pertama?",
+            "b": "Lima Januari."
+          }
+        ],
+        "note": {
+          "en": "Put «hari» before the name of the day: «hari Isnin». «Hari apa?» asks the day of the week. «Hari ini hari bulan berapa?» asks the day of the month: answer «hari bulan» + the number, «hari bulan sebelas» (the 11th). «Apa tarikh hari ini?» asks the full date: the day, then the month, «sebelas November». Days around today: «kelmarin», «semalam», «hari ini», «esok», «lusa».",
+          "ja": "曜日の名前の前に «hari» を置きます：«hari Isnin»。«Hari apa?» は曜日をたずねます。«Hari ini hari bulan berapa?» は「何日」をたずね、«hari bulan»＋数で答えます：«hari bulan sebelas»（11日）。«Apa tarikh hari ini?» は日付全体をたずね、日、月の順で答えます：«sebelas November»（11月11日）。今日の前後：«kelmarin»（おととい）、«semalam»（昨日）、«hari ini»（今日）、«esok»（明日）、«lusa»（あさって）。"
+        },
+        "frame": "ms-c04-f01",
+        "contrast": {
+          "en": "Malay has one word each for おととい («kelmarin») and あさって («lusa»), as Japanese does and English does not. The day names are not built from 月・火・水, so learn them as words. Dates go day first, then month («sebelas November»), the reverse of 11月11日; most month names are close to English («Januari», «Ogos» = August).",
+          "ja": "おととい（«kelmarin»）とあさって（«lusa»）にそれぞれ一語あるのは日本語と同じで、英語とは違います。曜日の名前は月・火・水のような組み立てではないので、単語として覚えます。日付は日、月の順（«sebelas November»）で、11月11日とは逆です。月の名前の多くは英語に近い語です（«Januari»、«Ogos»＝8月）。"
+        },
+        "unit": "4A"
+      },
+      {
+        "id": "4a-pattern-3",
+        "qa": [
+          {
+            "a": "Encik main badminton?",
+            "b": "Ya, setiap hari Sabtu."
+          },
+          {
+            "a": "Puan selalu masak?",
+            "b": "Kadang-kadang sahaja."
+          },
+          {
+            "a": "Encik selalu kerja di rumah?",
+            "b": "Jarang. Biasanya saya kerja di pejabat."
+          },
+          {
+            "a": "Cik Farah belajar bahasa Jepun?",
+            "b": "Ya, seminggu sekali, hari Rabu."
+          },
+          {
+            "a": "Awak main golf?",
+            "b": "Tidak pernah."
+          }
+        ],
+        "note": {
+          "en": "A frequency word goes before the verb («Saya selalu masak») or, for «biasanya» and «kadang-kadang», often at the start. «setiap» + time comes after the activity: «setiap hari», «setiap hari Sabtu». For a count use «sekali» or a number + «kali»: «seminggu sekali», «dua kali seminggu».",
+          "ja": "頻度の語は動詞の前（«Saya selalu masak»）、«biasanya»・«kadang-kadang» は文頭にもよく来ます。«setiap»＋時は活動のあと：«setiap hari»、«setiap hari Sabtu»。回数は «sekali» か 数＋«kali»：«seminggu sekali»（週に一回）、«dua kali seminggu»（週に二回）。"
+        },
+        "frame": "ms-c04-f02",
+        "contrast": {
+          "en": "毎日・いつも・時々 map closely to «setiap hari», «selalu», «kadang-kadang». Watch «tidak pernah»: it means \"never\" as a habit, not 〜しない once.",
+          "ja": "毎日・いつも・時々 は «setiap hari»・«selalu»・«kadang-kadang» にほぼ対応します。«tidak pernah» は習慣として「一度も〜ない」で、一回だけ「しない」という意味ではありません。"
+        },
+        "unit": "4A"
+      },
+      {
+        "id": "4a-pattern-4",
+        "qa": [
+          {
+            "a": "Bila kelas encik?",
+            "b": "Hari Selasa, pukul tujuh setengah malam."
+          },
+          {
+            "a": "Kelas berapa jam?",
+            "b": "Dua jam."
+          },
+          {
+            "a": "Bila kita main badminton?",
+            "b": "Hari Sabtu ini, pukul lapan pagi."
+          },
+          {
+            "a": "Encik main berapa jam?",
+            "b": "Biasanya satu jam setengah."
+          },
+          {
+            "a": "Bila encik cuti?",
+            "b": "Dua minggu lagi."
+          }
+        ],
+        "note": {
+          "en": "«bila» asks \"when?\" and is answered with a day, a date or a time. «Pukul berapa?» asks only for the clock time. «pukul tiga» is three o'clock; «tiga jam» is three hours. In casual speech many people also say «jam tiga» for three o'clock: that is fine too, but this course practises «pukul tiga».",
+          "ja": "«bila» は「いつ」で、曜日・日付・時刻で答えます。«Pukul berapa?» は時刻だけをたずねます。«pukul tiga» は3時、«tiga jam» は3時間です。くだけた会話では3時を «jam tiga» と言う人も多く、それも正しいですが、このコースでは «pukul tiga» を練習します。"
+        },
+        "frame": "ms-c04-f01",
+        "contrast": {
+          "en": "いつ = «bila». Japanese separates 時 and 時間 with a suffix; Malay uses two different words in two positions: «pukul tiga» (before) and «tiga jam» (after).",
+          "ja": "いつ＝«bila»。日本語は「時」と「時間」を語尾で区別しますが、マレー語は別の語を別の位置に置きます：«pukul tiga»（前）と «tiga jam»（後）。"
+        },
+        "unit": "4A"
+      },
+      {
+        "id": "4b-pattern-1",
+        "qa": [
+          {
+            "a": "Sudah makan?",
+            "b": "Sudah, terima kasih."
+          },
+          {
+            "a": "Encik sudah sampai?",
+            "b": "Belum. Lima minit lagi."
+          },
+          {
+            "a": "Bos sudah datang?",
+            "b": "Belum. Dia akan datang pukul sepuluh."
+          },
+          {
+            "a": "Mesyuarat sudah habis?",
+            "b": "Sudah. Habis pukul empat."
+          }
+        ],
+        "note": {
+          "en": "«sudah» before the verb means it has happened. «belum» means not yet: it is still expected. A short answer is just the marker: «Sudah.» / «Belum.» The verb itself never changes.",
+          "ja": "«sudah» を動詞の前に置くと「もう〜した」。«belum» は「まだ〜していない」で、これから起こることを表します。短く答えるときは «Sudah.»／«Belum.» だけで十分です。動詞の形は変わりません。"
+        },
+        "frame": "ms-c04-f05",
+        "contrast": {
+          "en": "«sudah» ≈ もう, «belum» ≈ まだ〜ていない. Japanese changes the verb (食べた / 食べていない); Malay keeps «makan» and changes only the marker.",
+          "ja": "«sudah» ≈ もう、«belum» ≈ まだ〜ていない。日本語は動詞の形が変わります（食べた／食べていない）が、マレー語は «makan» のままで、前の語だけが変わります。"
+        },
+        "unit": "4B"
+      },
+      {
+        "id": "4b-pattern-2",
+        "qa": [
+          {
+            "a": "Encik Tanaka di mana?",
+            "b": "Dia sedang makan."
+          },
+          {
+            "a": "Puan sibuk?",
+            "b": "Ya, saya masih ada kerja."
+          },
+          {
+            "a": "Anak encik sudah bangun?",
+            "b": "Belum, dia masih tidur."
+          },
+          {
+            "a": "Awak di mana sekarang?",
+            "b": "Saya tengah makan."
+          }
+        ],
+        "note": {
+          "en": "«sedang» means in the middle of doing something now. «masih» means still: it started before and has not stopped. In speech «tengah» replaces «sedang».",
+          "ja": "«sedang» は「今〜しているところ」。«masih» は「まだ〜している」で、前に始まってまだ終わっていないことを表します。話し言葉では «sedang» の代わりに «tengah» を使います。"
+        },
+        "frame": "ms-c04-f03",
+        "contrast": {
+          "en": "Both translate as 〜ている, but 〜ている also means a finished state (結婚している). «sedang» is only for an action in progress.",
+          "ja": "どちらも「〜ている」と訳せますが、日本語の「〜ている」は結果の状態（結婚している）も表します。«sedang» は進行中の動作だけです。"
+        },
+        "unit": "4B"
+      },
+      {
+        "id": "4b-pattern-3",
+        "qa": [
+          {
+            "a": "Bila encik akan balik?",
+            "b": "Saya akan balik pukul tujuh."
+          },
+          {
+            "a": "Minggu depan encik cuti?",
+            "b": "Ya, saya akan cuti seminggu."
+          },
+          {
+            "a": "Bos akan datang hari ini?",
+            "b": "Tidak. Dia akan datang esok."
+          },
+          {
+            "a": "Bila kelas akan mula?",
+            "b": "Kelas akan mula lusa."
+          }
+        ],
+        "note": {
+          "en": "«akan» before the verb means will. When a future time word is already there («esok», «minggu depan»), many speakers leave «akan» out: «Esok saya cuti.»",
+          "ja": "«akan» を動詞の前に置くと「〜する予定・〜するつもり」。«esok»・«minggu depan» など未来の時の語があれば、«akan» を省くこともよくあります：«Esok saya cuti.»"
+        },
+        "frame": "ms-c04-f04",
+        "contrast": {
+          "en": "Japanese uses the same form for now and later (明日行きます). Malay can do the same with a time word; «akan» adds 〜する予定.",
+          "ja": "日本語は現在と未来で同じ形を使います（明日行きます）。マレー語も時の語があれば同じですが、«akan» を付けると「〜する予定」がはっきりします。"
+        },
+        "unit": "4B"
+      },
+      {
+        "id": "4b-pattern-4",
+        "qa": [
+          {
+            "a": "Encik pernah main golf?",
+            "b": "Pernah, dua kali."
+          },
+          {
+            "a": "Puan pernah tinggal di Jepun?",
+            "b": "Belum pernah."
+          },
+          {
+            "a": "Encik pernah makan masakan Melayu?",
+            "b": "Pernah. Saya selalu makan masakan Melayu."
+          },
+          {
+            "a": "Encik pernah cuti di Malaysia?",
+            "b": "Pernah. Tahun lepas, di Penang."
+          }
+        ],
+        "note": {
+          "en": "«pernah» means have done at least once (experience). «belum pernah» is not yet, but it may happen; «tidak pernah» is never (unit 4A).",
+          "ja": "«pernah» は「〜したことがある」（経験）。«belum pernah» は「まだ〜したことがない」（これからあり得る）、«tidak pernah» は「一度も〜ない」（ユニット4A）です。"
+        },
+        "frame": "ms-c04-f06",
+        "contrast": {
+          "en": "«pernah» ≈ 〜たことがある, and «belum pernah» ≈ まだ〜たことがない. The verb stays the same.",
+          "ja": "«pernah» ≈ 〜たことがある、«belum pernah» ≈ まだ〜たことがない。動詞の形は変わりません。"
+        },
+        "unit": "4B"
+      },
+      {
+        "id": "4b-pattern-5",
+        "qa": [
+          {
+            "a": "Mesyuarat mula pukul berapa?",
+            "b": "Mesyuarat mula pukul tiga dan habis pukul lima."
+          },
+          {
+            "a": "Kelas habis pukul berapa?",
+            "b": "Habis pukul sembilan setengah malam."
+          },
+          {
+            "a": "Waktu pejabat pukul berapa?",
+            "b": "Pukul sembilan pagi sampai pukul enam petang."
+          },
+          {
+            "a": "Encik sampai pukul berapa?",
+            "b": "Saya sampai awal, pukul lapan suku."
+          }
+        ],
+        "note": {
+          "en": "«mula» means to start and «habis» to finish (and also to run out). «sampai» means to arrive, and also until: «sampai pukul enam». «awal» is early and «lambat» is late.",
+          "ja": "«mula» は「始まる」、«habis» は「終わる」（「なくなる」の意味も）。«sampai» は「着く」と「〜まで」：«sampai pukul enam»。«awal» は早い、«lambat» は遅い。"
+        },
+        "frame": "ms-c04-f07",
+        "contrast": {
+          "en": "One word «mula» covers both 始まる and 始める. «sampai» is both 着く and 〜まで, so read the sentence for the meaning.",
+          "ja": "«mula» 一語で「始まる」も「始める」も表します。«sampai» は「着く」と「〜まで」の両方なので、文の中で意味を判断します。"
+        },
+        "unit": "4B"
+      }
+    ],
+    "key": [
+      {
+        "en": "4A: Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+      },
+      {
+        "en": "4A: Pattern IDs are the Kata-Kata chapter 4 frames. Explanations and Japanese comparisons are drafts."
+      },
+      {
+        "en": "4A: Pattern 1: check the order «pukul» + number + part of day; correct «tiga pukul» to «pukul tiga»."
+      },
+      {
+        "en": "4A: Pattern 2: «hari apa» asks the weekday; «hari bulan berapa» asks the day of the month («hari bulan» + number); «tarikh» is the full date, day before month."
+      },
+      {
+        "en": "4A: Pattern 4: if a learner answers «Bila?» with only a clock time, accept it; then ask «Hari apa?»"
+      },
+      {
+        "en": "4B: Pattern 1: if a learner answers «Tidak» to «Sudah makan?», model «Belum» and explain \"not yet\"."
+      },
+      {
+        "en": "4B: Pattern 2: «tengah» is the spoken form; accept it in pair work once «sedang» has been practised."
+      },
+      {
+        "en": "4B: Pattern 4: «belum pernah» (not yet) versus «tidak pernah» (never): ask \"Will you, one day?\""
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "4A: Learn and use the core words; recognise the Dunia scene words; the revision words come from earlier chapters. 4B: Learn and use the core words; recognise the Dunia scene words; the revision words come from earlier chapters.",
+      "ja": "4A：基本語は覚えて使います。Dunia の場面の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。 4B：基本語は覚えて使います。Dunia の場面の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "Core words · Telling the time",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-003",
+            "ms": "Sekarang pukul sembilan pagi."
+          },
+          {
+            "card": "ms-c04-004",
+            "ms": "Kelas bahasa Melayu dua jam.",
+            "label": {
+              "en": "how long; «jam» is also a clock or watch"
+            }
+          },
+          {
+            "card": "ms-c04-005",
+            "ms": "Pukul sembilan sepuluh minit.",
+            "label": {
+              "en": "9:10"
+            }
+          },
+          {
+            "card": "ms-c04-006",
+            "ms": "Tiga puluh saat lagi!"
+          },
+          {
+            "card": "ms-c04-007",
+            "ms": "Saya sibuk sekarang."
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Core words · Days and dates",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-012",
+            "ms": "Kelas saya hari Selasa."
+          },
+          {
+            "card": "ms-c04-013",
+            "ms": "Minggu ini saya sibuk."
+          },
+          {
+            "card": "ms-c04-014",
+            "ms": "Bulan ini saya cuti seminggu."
+          },
+          {
+            "card": "ms-c04-015",
+            "ms": "Hari ini hari Isnin."
+          },
+          {
+            "card": "ms-c04-016",
+            "ms": "Semalam hari Ahad."
+          },
+          {
+            "card": "ms-c04-017",
+            "ms": "Kelmarin hari Sabtu."
+          },
+          {
+            "card": "ms-c04-018",
+            "ms": "Lusa hari Rabu."
+          },
+          {
+            "card": "ms-c04-021",
+            "ms": "Hari Isnin saya sibuk."
+          },
+          {
+            "card": "ms-c04-022",
+            "ms": "Kelas bahasa Melayu hari Selasa, pukul tujuh malam."
+          },
+          {
+            "card": "ms-c04-023",
+            "ms": "Hari Rabu saya kerja di rumah."
+          },
+          {
+            "card": "ms-c04-024",
+            "ms": "Hari Khamis saya jumpa bos."
+          },
+          {
+            "card": "ms-c04-025",
+            "ms": "Jumpa hari Jumaat!"
+          },
+          {
+            "card": "ms-c04-026",
+            "ms": "Hari Sabtu saya main badminton."
+          },
+          {
+            "card": "ms-c04-027",
+            "ms": "Hari Ahad saya di rumah."
+          },
+          {
+            "card": "ms-c04-061",
+            "ms": "Apa tarikh hari ini?",
+            "label": {
+              "en": "also «Sebelas November.»"
+            }
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Core words · Months",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-062",
+            "ms": "Kelas kita mula lima Januari."
+          },
+          {
+            "card": "ms-c04-063",
+            "ms": "Biasanya Februari ada dua puluh lapan hari."
+          },
+          {
+            "card": "ms-c04-064",
+            "ms": "Saya cuti bulan Mac."
+          },
+          {
+            "card": "ms-c04-065",
+            "ms": "Mesyuarat kita tiga April."
+          },
+          {
+            "card": "ms-c04-066",
+            "ms": "Bulan Mei saya sibuk."
+          },
+          {
+            "card": "ms-c04-067",
+            "ms": "Saya balik Jepun bulan Jun."
+          },
+          {
+            "card": "ms-c04-068",
+            "ms": "Hari ini satu Julai."
+          },
+          {
+            "card": "ms-c04-069",
+            "ms": "Kami cuti di pulau bulan Ogos."
+          },
+          {
+            "card": "ms-c04-070",
+            "ms": "Kelas habis bulan September."
+          },
+          {
+            "card": "ms-c04-071",
+            "ms": "Bulan Oktober saya akan cuti."
+          },
+          {
+            "card": "ms-c04-072",
+            "ms": "Hari ini sebelas November."
+          },
+          {
+            "card": "ms-c04-073",
+            "ms": "Saya cuti dua minggu bulan Disember."
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Core words · How often and when",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-028",
+            "ms": "Saya belajar bahasa Melayu setiap hari."
+          },
+          {
+            "card": "ms-c04-029",
+            "ms": "Encik Tanaka selalu sibuk."
+          },
+          {
+            "card": "ms-c04-030",
+            "ms": "Biasanya saya kerja di pejabat."
+          },
+          {
+            "card": "ms-c04-031",
+            "ms": "Kadang-kadang saya masak."
+          },
+          {
+            "card": "ms-c04-032",
+            "ms": "Saya jarang main golf."
+          },
+          {
+            "card": "ms-c04-033",
+            "ms": "Dia tidak pernah masak."
+          },
+          {
+            "card": "ms-c04-034",
+            "ms": "Saya beli buah di pasar seminggu sekali."
+          },
+          {
+            "card": "ms-c04-060",
+            "ms": "Bila kelas encik?"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Hujan petang»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-cuaca-hujan-01",
+            "ms": "Cuaca hari ini cerah."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-02",
+            "ms": "Pagi ini cerah."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-03",
+            "ms": "Petang ini mendung."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-04",
+            "ms": "Biasanya hujan pukul empat petang."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-05",
+            "ms": "Malam ini ada ribut."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-06",
+            "ms": "Ada angin petang ini."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-07",
+            "ms": "Ada payung?"
+          },
+          {
+            "card": "ms-d-cuaca-hujan-08",
+            "ms": "Kaki saya basah."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-09",
+            "ms": "Hari ini kering, tidak ada hujan."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-10",
+            "ms": "Pagi ini ada matahari."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-11",
+            "ms": "Langit mendung petang ini."
+          },
+          {
+            "card": "ms-d-cuaca-hujan-12",
+            "ms": "Buka mata!"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · \"A beach holiday\"",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-cuti-pantai-01",
+            "ms": "Hari Sabtu kami di pantai."
+          },
+          {
+            "card": "ms-d-cuti-pantai-02",
+            "ms": "Kami suka laut."
+          },
+          {
+            "card": "ms-d-cuti-pantai-03",
+            "ms": "Kami cuti di pulau."
+          },
+          {
+            "card": "ms-d-cuti-pantai-04",
+            "ms": "Kaki saya ada pasir."
+          },
+          {
+            "card": "ms-d-cuti-pantai-05",
+            "ms": "Hotel ini seratus ringgit satu malam."
+          },
+          {
+            "card": "ms-d-cuti-pantai-06",
+            "ms": "Tiket saya untuk hari Jumaat."
+          },
+          {
+            "card": "ms-d-cuti-pantai-07",
+            "ms": "Kapal terbang pukul tujuh pagi."
+          },
+          {
+            "card": "ms-d-cuti-pantai-08",
+            "ms": "Kami di lapangan terbang sekarang."
+          },
+          {
+            "card": "ms-d-cuti-pantai-09",
+            "ms": "Saya tempah hotel untuk dua malam."
+          },
+          {
+            "card": "ms-d-cuti-pantai-10",
+            "ms": "Ada peta pulau ini?"
+          },
+          {
+            "card": "ms-d-cuti-pantai-11",
+            "ms": "Jom ambil gambar!"
+          },
+          {
+            "card": "ms-d-cuti-pantai-12",
+            "ms": "Saya beli cenderamata untuk kawan pejabat."
+          },
+          {
+            "card": "ms-d-cuti-pantai-13",
+            "ms": "Cuti ini seronok!"
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Chapters 1 to 3 (times of day, fractions, «kali», «berapa», «cuti»)"
+        },
+        "items": [
+          {
+            "card": "ms-c04-008",
+            "ms": "pukul tujuh pagi"
+          },
+          {
+            "card": "ms-c04-009",
+            "ms": "pukul satu tengah hari"
+          },
+          {
+            "card": "ms-c04-010",
+            "ms": "pukul empat petang"
+          },
+          {
+            "card": "ms-c04-011",
+            "ms": "pukul sembilan malam"
+          },
+          {
+            "card": "ms-c01-027",
+            "ms": "Jumpa esok!"
+          },
+          {
+            "card": "ms-c03-040",
+            "ms": "pukul dua setengah",
+            "label": {
+              "en": "2:30"
+            }
+          },
+          {
+            "card": "ms-c03-041",
+            "ms": "pukul empat suku",
+            "label": {
+              "en": "4:15"
+            }
+          },
+          {
+            "card": "ms-c03-035",
+            "ms": "dua kali seminggu"
+          },
+          {
+            "card": "ms-c03-018",
+            "ms": "Pukul berapa sekarang?"
+          },
+          {
+            "card": "ms-d-pejabat-pagi-12",
+            "ms": "Hari Ahad saya cuti."
+          }
+        ],
+        "unit": "4A"
+      },
+      {
+        "title": {
+          "en": "Core words · Tense and aspect markers",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-035",
+            "ms": "Saya sedang makan."
+          },
+          {
+            "card": "ms-c04-036",
+            "ms": "Saya tengah makan.",
+            "label": {
+              "en": "spoken; spoken; standard «sedang»"
+            }
+          },
+          {
+            "card": "ms-c04-037",
+            "ms": "Dia masih tidur."
+          },
+          {
+            "card": "ms-c04-038",
+            "ms": "Saya akan balik pukul enam."
+          },
+          {
+            "card": "ms-c04-039",
+            "ms": "Sudah makan?",
+            "label": {
+              "en": "spoken; also «Sudah.» (spoken: «Dah makan?»)"
+            }
+          },
+          {
+            "card": "ms-c04-040",
+            "ms": "Belum. Saya belum makan."
+          },
+          {
+            "card": "ms-c04-041",
+            "ms": "Saya baru sampai.",
+            "label": {
+              "en": "just; «baru» = new comes in chapter 6"
+            }
+          },
+          {
+            "card": "ms-c04-042",
+            "ms": "Saya pernah tinggal di Osaka."
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Core words · The daily routine",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-043",
+            "ms": "Saya makan tengah hari pukul satu."
+          },
+          {
+            "card": "ms-c04-044",
+            "ms": "Jom minum!"
+          },
+          {
+            "card": "ms-c04-045",
+            "ms": "Saya tidur pukul sebelas malam."
+          },
+          {
+            "card": "ms-c04-046",
+            "ms": "Saya bangun pukul enam pagi."
+          },
+          {
+            "card": "ms-c04-047",
+            "ms": "Saya mandi pagi dan malam."
+          },
+          {
+            "card": "ms-c04-048",
+            "ms": "Saya pergi kerja pukul lapan.",
+            "label": {
+              "en": "in writing you will also see «pergi» ‹ke› «pejabat»; ‹ke› = \"to\", chapter 7"
+            }
+          },
+          {
+            "card": "ms-c04-049",
+            "ms": "Saya balik rumah pukul tujuh.",
+            "label": {
+              "en": "also «Dia pulang pukul enam petang.» (in writing also «balik» ‹ke› «rumah»)"
+            }
+          },
+          {
+            "card": "ms-c04-050",
+            "ms": "Saya sampai di pejabat pukul sembilan."
+          },
+          {
+            "card": "ms-c04-051",
+            "ms": "Tunggu lima minit, ya."
+          },
+          {
+            "card": "ms-c04-059",
+            "ms": "Bos datang pukul sepuluh."
+          },
+          {
+            "card": "ms-c04-052",
+            "ms": "Kelas mula pukul tujuh setengah."
+          },
+          {
+            "card": "ms-c04-053",
+            "ms": "Pisang sudah habis.",
+            "label": {
+              "en": "sold out; also \"to finish\""
+            }
+          },
+          {
+            "card": "ms-c04-057",
+            "ms": "Saya sarapan pukul tujuh.",
+            "label": {
+              "en": "also «Sudah sarapan?»"
+            }
+          },
+          {
+            "card": "ms-c04-074",
+            "ms": "Tunggu sekejap, ya."
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Core words · The working day",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c04-001",
+            "ms": "Encik ada masa petang ini?"
+          },
+          {
+            "card": "ms-c04-002",
+            "ms": "Waktu pejabat pukul sembilan pagi sampai pukul enam petang."
+          },
+          {
+            "card": "ms-c04-019",
+            "ms": "Saya cuti minggu depan."
+          },
+          {
+            "card": "ms-c04-020",
+            "ms": "Minggu lepas saya sibuk."
+          },
+          {
+            "card": "ms-c04-054",
+            "ms": "Hari ini saya sampai awal."
+          },
+          {
+            "card": "ms-c04-055",
+            "ms": "Maaf, saya lambat."
+          },
+          {
+            "card": "ms-c04-075",
+            "ms": "Malam ini saya balik lewat.",
+            "label": {
+              "en": "«lewat» and «lambat» both mean late; «lambat» also means slow"
+            }
+          },
+          {
+            "card": "ms-c04-056",
+            "ms": "Mesyuarat mula pukul tiga dan habis pukul lima."
+          },
+          {
+            "card": "ms-c04-058",
+            "ms": "Hujung minggu saya main badminton."
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Satu hari Encik Tanaka»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-hari-tanaka-01",
+            "ms": "Saya duduk dan tunggu."
+          },
+          {
+            "card": "ms-d-hari-tanaka-02",
+            "ms": "Saya dengar muzik setiap pagi."
+          },
+          {
+            "card": "ms-d-hari-tanaka-04",
+            "ms": "Saya baca e-mel dulu."
+          },
+          {
+            "card": "ms-d-hari-tanaka-05",
+            "ms": "Saya tulis e-mel untuk bos."
+          },
+          {
+            "card": "ms-d-hari-tanaka-06",
+            "ms": "Encik faham?",
+            "label": {
+              "en": "also «Faham.»"
+            }
+          },
+          {
+            "card": "ms-d-hari-tanaka-07",
+            "ms": "Maaf, saya tidak tahu."
+          },
+          {
+            "card": "ms-d-hari-tanaka-08",
+            "ms": "Encik ingat nama saya?"
+          },
+          {
+            "card": "ms-d-hari-tanaka-09",
+            "ms": "Alamak, saya lupa!"
+          },
+          {
+            "card": "ms-d-hari-tanaka-10",
+            "ms": "Saya guna komputer setiap hari."
+          },
+          {
+            "card": "ms-d-hari-tanaka-11",
+            "ms": "Saya ambil fail ini, ya."
+          },
+          {
+            "card": "ms-d-hari-tanaka-12",
+            "ms": "Saya bagi buku ini untuk anak saya."
+          },
+          {
+            "card": "ms-d-hari-tanaka-13",
+            "ms": "Saya bawa makanan dari rumah."
+          },
+          {
+            "card": "ms-d-hari-tanaka-14",
+            "ms": "Pejabat buka pukul sembilan."
+          },
+          {
+            "card": "ms-d-hari-tanaka-15",
+            "ms": "Pasar tutup pukul satu tengah hari."
+          },
+          {
+            "card": "ms-d-hari-tanaka-16",
+            "ms": "Saya kemas rumah hari Sabtu."
+          },
+          {
+            "card": "ms-d-hari-tanaka-17",
+            "ms": "Saya baca buku sebelum tidur."
+          },
+          {
+            "card": "ms-d-hari-tanaka-18",
+            "ms": "Kaki saya basah."
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Bangun pagi»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-rumah-bangun-pagi-02",
+            "ms": "Saya masih di katil."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-03",
+            "ms": "Ada bantal lagi?"
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-04",
+            "ms": "Selimut ini untuk anak saya."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-05",
+            "ms": "Jam loceng saya pukul enam."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-06",
+            "ms": "Bilik air di mana?"
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-07",
+            "ms": "Ada cermin di bilik air."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-08",
+            "ms": "Gosok gigi dulu!"
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-09",
+            "ms": "Ini berus gigi anak saya."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-10",
+            "ms": "Ubat gigi sudah habis."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-11",
+            "ms": "Saya gosok gigi sebelum tidur."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-12",
+            "ms": "Ada sabun?"
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-13",
+            "ms": "Tuala saya basah."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-14",
+            "ms": "Saya pakai jam."
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Chapters 1 to 3"
+        },
+        "items": [
+          {
+            "card": "ms-c03-069",
+            "ms": "Selepas kerja, saya main badminton."
+          },
+          {
+            "card": "ms-c03-070",
+            "ms": "Sebelum tidur, saya mandi."
+          },
+          {
+            "card": "ms-c02-030",
+            "ms": "Hari ini saya kerja di rumah."
+          },
+          {
+            "card": "ms-c02-035",
+            "ms": "Saya di rumah sekarang."
+          },
+          {
+            "card": "ms-c02-029",
+            "ms": "Pejabat saya di KL."
+          },
+          {
+            "card": "ms-c02-040",
+            "ms": "Jom makan!"
+          },
+          {
+            "card": "ms-c02-056",
+            "ms": "Jom beli makanan."
+          },
+          {
+            "card": "ms-c01-028",
+            "ms": "Jumpa nanti!"
+          }
+        ],
+        "unit": "4B"
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Unit 4A"
+        },
+        "items": [
+          {
+            "card": "ms-c04-007",
+            "ms": "Sekarang saya sedang makan."
+          },
+          {
+            "card": "ms-c04-016",
+            "ms": "Semalam saya balik lambat."
+          },
+          {
+            "card": "ms-c04-030",
+            "ms": "Biasanya saya bangun pukul enam."
+          },
+          {
+            "card": "ms-c04-060",
+            "ms": "Bila encik balik?"
+          },
+          {
+            "card": "ms-c04-018",
+            "ms": "Lusa saya akan cuti."
+          }
+        ],
+        "unit": "4B"
+      }
+    ],
+    "key": [
+      {
+        "en": "4A: 40 new core entries, 25 Dunia recognition entries and 10 revision entries."
+      },
+      {
+        "en": "4A: Dunia words are for recognition in Block E. The unit test never treats them as new vocabulary."
+      },
+      {
+        "en": "4A: Revision words were taught earlier; they are listed so learners can see them reused, not counted as new."
+      },
+      {
+        "en": "4A: A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\"."
+      },
+      {
+        "en": "4B: 31 new core entries, 30 Dunia recognition entries and 13 revision entries."
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "4a-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Sekarang pukul tujuh pagi.»"
+            },
+            {
+              "prompt": "«Sekarang pukul satu tengah hari.»"
+            },
+            {
+              "prompt": "«Sekarang pukul empat suku petang.»"
+            },
+            {
+              "prompt": "«Sekarang pukul sembilan setengah malam.»"
+            },
+            {
+              "prompt": "«Saya belajar bahasa Melayu setiap hari Selasa.»"
+            },
+            {
+              "prompt": "«Saya main badminton setiap hari Sabtu.»"
+            },
+            {
+              "prompt": "«Saya kadang-kadang masak.»"
+            },
+            {
+              "prompt": "«Saya jarang kerja di rumah.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "then": {
+        "en": "Frame: «Sekarang pukul» [number] [«pagi» / «tengah hari» / «petang» / «malam»] · «Saya» [activity] «setiap» [day]"
+      },
+      "key": [
+        {
+          "en": "1–4: the part of the day matches the time (7 a.m. «pagi», 1 p.m. «tengah hari», 4.15 p.m. «petang», 9.30 p.m. «malam»)."
+        },
+        {
+          "en": "5–6: «setiap» + day comes after the activity. 7–8: the frequency word comes straight after «Saya»."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Sekarang pukul tujuh pagi.» (cue: 8 a.m.)",
+              "answer": "«Sekarang pukul lapan pagi.»"
+            },
+            {
+              "prompt": "«Sekarang pukul tiga petang.» (cue: 3.15 p.m.)",
+              "answer": "«Sekarang pukul tiga suku petang.»"
+            },
+            {
+              "prompt": "«Kelas saya hari Selasa.» (cue: Thursday)",
+              "answer": "«Kelas saya hari Khamis.»"
+            },
+            {
+              "prompt": "«Saya main badminton setiap hari Sabtu.» (cue: Sunday)",
+              "answer": "«Saya main badminton setiap hari Ahad.»"
+            },
+            {
+              "prompt": "«Saya selalu masak.» (cue: sometimes)",
+              "answer": "«Saya kadang-kadang masak.»"
+            },
+            {
+              "prompt": "«Saya jarang kerja di rumah.» (cue: usually)",
+              "answer": "«Biasanya saya kerja di rumah.»"
+            },
+            {
+              "prompt": "«Saya beli buah di pasar seminggu sekali.» (cue: every day)",
+              "answer": "«Saya beli buah di pasar setiap hari.»"
+            },
+            {
+              "prompt": "«Kelas dua jam.» (cue: one and a half hours)",
+              "answer": "«Kelas satu jam setengah.»"
+            }
+          ],
+          "setup": [
+            "Replace one part with the cue and say the whole sentence."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Ask the question: «Sekarang pukul sepuluh.»",
+              "answer": "«Pukul berapa sekarang?»"
+            },
+            {
+              "prompt": "Ask the question: «Hari ini hari Rabu.»",
+              "answer": "«Hari ini hari apa?»"
+            },
+            {
+              "prompt": "Ask with «bila»: «Kelas saya hari Jumaat.»",
+              "answer": "«Bila kelas encik?»"
+            },
+            {
+              "prompt": "Make it \"never\": «Saya main golf.»",
+              "answer": "«Saya tidak pernah main golf.»"
+            },
+            {
+              "prompt": "Today is Monday. Change to yesterday: «Hari ini hari Isnin.»",
+              "answer": "«Semalam hari Ahad.»"
+            },
+            {
+              "prompt": "Today is Monday. Change to the day after tomorrow: «Hari ini hari Isnin.»",
+              "answer": "«Lusa hari Rabu.»"
+            },
+            {
+              "prompt": "Change the clock time to a length of time: «pukul dua»",
+              "answer": "«dua jam»"
+            },
+            {
+              "prompt": "Say the 24-hour time 21:30 the way people say it.",
+              "answer": "«pukul sembilan setengah malam»"
+            }
+          ],
+          "setup": [
+            "Change the sentence as the cue says."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Pukul berapa sekarang?» (cue: 8.30 a.m.)",
+              "answer": "«Sekarang pukul lapan setengah pagi.»"
+            },
+            {
+              "prompt": "«Hari ini hari apa?» (cue: Thursday)",
+              "answer": "«Hari ini hari Khamis.»"
+            },
+            {
+              "prompt": "«Bila kelas bahasa Melayu?» (cue: Tuesday, 7 p.m.)",
+              "answer": "«Hari Selasa, pukul tujuh malam.»"
+            },
+            {
+              "prompt": "«Encik selalu masak?» (cue: rarely)",
+              "answer": "«Jarang.» or «Saya jarang masak.»"
+            },
+            {
+              "prompt": "You hear: «Sekarang pukul empat suku petang.» Ask the question.",
+              "answer": "«Pukul berapa sekarang?»"
+            },
+            {
+              "prompt": "You hear: «Hari Sabtu.» Ask the question with «bila».",
+              "answer": "«Bila …?» e.g. «Bila kelas encik?»"
+            },
+            {
+              "prompt": "You hear: «Dua jam.» Ask the question.",
+              "answer": "«Berapa jam?»"
+            },
+            {
+              "prompt": "You hear: «Seminggu sekali.» Ask how many times a week.",
+              "answer": "«Berapa kali seminggu?»"
+            },
+            {
+              "prompt": "«Apa tarikh hari ini?» (cue: 11 November)",
+              "answer": "«Sebelas November.»"
+            },
+            {
+              "prompt": "«Hari ini hari bulan berapa?» (cue: the 11th)",
+              "answer": "«Hari bulan sebelas.»"
+            }
+          ],
+          "setup": [
+            "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ khabar, puan?» → «Khabar baik.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«___ nama cikgu kita?» → «Puan Aini.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«Encik tinggal ___?» → «Di Bangsar.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ harga tiket ini?» → «Lima puluh ringgit.»",
+              "answer": "«Berapa»"
+            },
+            {
+              "prompt": "«___ kelas encik?» → «Hari Selasa.»",
+              "answer": "«Bila»"
+            },
+            {
+              "prompt": "«___ sekarang?» → «Pukul tiga petang.»",
+              "answer": "«Pukul berapa»"
+            },
+            {
+              "prompt": "«Hari ini hari ___?» → «Hari Jumaat.»",
+              "answer": "«apa»"
+            },
+            {
+              "prompt": "«___ saya tanya?» → «Boleh.»",
+              "answer": "«Bolehkah»"
+            }
+          ],
+          "setup": [
+            "Fill the gap with a question word taught so far (chapters 1 to 4)."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the two lines and add a third that fits. Swap roles.",
+        "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "at the end of the working day",
+              "prompt": "A: «Pukul berapa sekarang?»  B: «Pukul lima suku.»  A: ____",
+              "answer": "«Oh, terima kasih.» or «Jom balik!»… (any natural closing)"
+            },
+            {
+              "cue": "planning lunch with a colleague",
+              "prompt": "A: «Bila kita jumpa?»  B: «Hari Jumaat, pukul satu tengah hari.»  A: ____",
+              "answer": "«Baik. Jumpa hari Jumaat!»"
+            },
+            {
+              "cue": "small talk on Monday morning",
+              "prompt": "A: «Encik selalu main golf?»  B: «Tidak. Saya jarang main.»  A: ____",
+              "answer": "«Saya pun jarang main.»"
+            },
+            {
+              "cue": "filling in a form at a counter",
+              "prompt": "A: «Hari ini hari bulan berapa?»  B: «Hari bulan dua puluh.»  A: ____",
+              "answer": "«Terima kasih.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [
+        {
+          "en": "Any third line that answers B naturally is correct. Possible third lines:"
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4a-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Ask questions with every question word taught so far, including «bila».",
+        "ja": "第1章から第4章までの疑問語をすべて使って質問します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask a colleague how they are. («apa»)",
+              "answer": "«Apa khabar?»"
+            },
+            {
+              "prompt": "Ask who the new teacher is. («siapa»)",
+              "answer": "«Siapa nama cikgu kita?»"
+            },
+            {
+              "prompt": "Ask where the class is. («di mana»)",
+              "answer": "«Di mana kelas kita?» / «Di manakah kelas kita?»"
+            },
+            {
+              "prompt": "Ask formally whether the class is on Tuesday. («Adakah»)",
+              "answer": "«Adakah kelas kita hari Selasa?»"
+            },
+            {
+              "prompt": "Ask politely whether you may ask a question. («Bolehkah»)",
+              "answer": "«Bolehkah saya tanya?»"
+            },
+            {
+              "prompt": "Ask the price of a ticket. («berapa»)",
+              "answer": "«Berapa harga tiket ini?»"
+            },
+            {
+              "prompt": "Ask when the next class is. («bila»)",
+              "answer": "«Bila kelas kita?»"
+            },
+            {
+              "prompt": "Ask the time now. («pukul berapa»)",
+              "answer": "«Pukul berapa sekarang?»"
+            },
+            {
+              "prompt": "Ask what day it is today. («hari apa»)",
+              "answer": "«Hari ini hari apa?»"
+            }
+          ],
+          "setup": [
+            "Chapters 1 to 4: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa»",
+            "New in chapter 4: «bila» (when), «pukul berapa» (what time), «hari apa» (what day). / 第4章で増えた疑問語：«bila»（いつ）、«pukul berapa»（何時）、«hari apa»（何曜日）。"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "key": [
+        {
+          "en": "Model questions in order:"
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Saya sudah makan.»"
+            },
+            {
+              "prompt": "«Saya belum makan.»"
+            },
+            {
+              "prompt": "«Saya sedang makan.»"
+            },
+            {
+              "prompt": "«Saya akan makan.»"
+            },
+            {
+              "prompt": "«Saya sudah minum.»"
+            },
+            {
+              "prompt": "«Saya masih tidur.»"
+            },
+            {
+              "prompt": "«Saya akan tidur pukul sebelas.»"
+            },
+            {
+              "prompt": "«Saya baru bangun.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "then": {
+        "en": "Frame: «Saya» [«sudah» / «belum» / «sedang» / «masih» / «akan» / «baru»] [«makan» / «minum» / «tidur» / «bangun»]"
+      },
+      "key": [
+        {
+          "en": "Read each line twice. The verb «makan» never changes; only the marker in front of it does."
+        },
+        {
+          "en": "«sudah» done, «belum» not yet, «sedang» now, «akan» later, «masih» still, «baru» just."
+        }
+      ],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Saya sudah makan.» (cue: «minum»)",
+              "answer": "«Saya sudah minum.»"
+            },
+            {
+              "prompt": "«Saya sudah makan.» (cue: «belum»)",
+              "answer": "«Saya belum makan.»"
+            },
+            {
+              "prompt": "«Dia sedang tidur.» (cue: «mandi»)",
+              "answer": "«Dia sedang mandi.»"
+            },
+            {
+              "prompt": "«Saya akan balik pukul tujuh.» (cue: «sampai»)",
+              "answer": "«Saya akan sampai pukul tujuh.»"
+            },
+            {
+              "prompt": "«Mesyuarat mula pukul tiga.» (cue: «habis»)",
+              "answer": "«Mesyuarat habis pukul tiga.»"
+            },
+            {
+              "prompt": "«Saya bangun pukul enam.» (cue: «awal»)",
+              "answer": "«Saya bangun awal.»"
+            },
+            {
+              "prompt": "«Saya pernah main golf.» (cue: «belum pernah»)",
+              "answer": "«Saya belum pernah main golf.»"
+            },
+            {
+              "prompt": "«Bos datang minggu lepas.» (cue: «minggu depan»)",
+              "answer": "«Bos akan datang minggu depan.»"
+            }
+          ],
+          "setup": [
+            "Replace one part with the cue and say the whole sentence."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Time cue «sekarang»: «Saya makan.»",
+              "answer": "«Sekarang saya sedang makan.»"
+            },
+            {
+              "prompt": "Time cue «esok»: «Saya pergi kerja.»",
+              "answer": "«Esok saya akan pergi kerja.»"
+            },
+            {
+              "prompt": "Time cue «semalam, pukul sepuluh malam»: «Saya balik rumah.»",
+              "answer": "«Semalam saya balik rumah pukul sepuluh malam.» (no «sudah» needed)"
+            },
+            {
+              "prompt": "Add «masih»: «Dia tidur.»",
+              "answer": "«Dia masih tidur.»"
+            },
+            {
+              "prompt": "Add «baru»: «Saya sampai.»",
+              "answer": "«Saya baru sampai.»"
+            },
+            {
+              "prompt": "Make it \"not yet\": «Saya sudah makan.»",
+              "answer": "«Saya belum makan.»"
+            },
+            {
+              "prompt": "Make a formal question with -kah: «Encik sudah makan.»",
+              "answer": "«Sudahkah encik makan?»"
+            },
+            {
+              "prompt": "Change to the standard form: «Dah makan?» (spoken)",
+              "answer": "«Sudah makan?»"
+            }
+          ],
+          "setup": [
+            "Change the sentence as the cue says."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Sudah makan?» (cue: not yet)",
+              "answer": "«Belum.»"
+            },
+            {
+              "prompt": "«Encik pernah main golf?» (cue: once)",
+              "answer": "«Pernah, sekali.»"
+            },
+            {
+              "prompt": "«Bila encik akan balik?» (cue: 7 p.m.)",
+              "answer": "«Saya akan balik pukul tujuh malam.»"
+            },
+            {
+              "prompt": "«Mesyuarat habis pukul berapa?» (cue: 5 o'clock)",
+              "answer": "«Habis pukul lima.»"
+            },
+            {
+              "prompt": "You hear: «Belum, dia masih tidur.» Ask the question about the child.",
+              "answer": "«Anak encik sudah bangun?»"
+            },
+            {
+              "prompt": "You hear: «Pukul enam pagi.» Ask the question about getting up.",
+              "answer": "«Encik bangun pukul berapa?»"
+            },
+            {
+              "prompt": "You hear: «Minggu depan.» Ask when the leave is.",
+              "answer": "«Bila encik cuti?»"
+            },
+            {
+              "prompt": "You hear: «Sudah, terima kasih.» Ask the question.",
+              "answer": "«Sudah makan?»"
+            }
+          ],
+          "setup": [
+            "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ encik balik Jepun?» → «Bulan depan.»",
+              "answer": "«Bila»"
+            },
+            {
+              "prompt": "«Mesyuarat mula ___?» → «Pukul tiga.»",
+              "answer": "«pukul berapa»"
+            },
+            {
+              "prompt": "«___ nama bos encik?» → «Encik Rahman.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«Encik tinggal ___?» → «Di Mont Kiara.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ encik sudah makan?» → «Sudah.» (formal)",
+              "answer": "«Adakah»"
+            },
+            {
+              "prompt": "«___ saya balik awal hari ini?» → «Boleh.»",
+              "answer": "«Bolehkah»"
+            },
+            {
+              "prompt": "«Kelas encik hari ___?» → «Hari Rabu.»",
+              "answer": "«apa»"
+            },
+            {
+              "prompt": "«___ jam mesyuarat ini?» → «Dua jam.»",
+              "answer": "«Berapa»"
+            }
+          ],
+          "setup": [
+            "Fill the gap with a question word taught so far (chapters 1 to 4)."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the two lines and add a third that fits. Swap roles.",
+        "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "lunchtime at the office",
+              "prompt": "A: «Sudah makan?»  B: «Belum. Saya masih ada kerja.»  A: ____",
+              "answer": "«Jom makan!» or «Nanti kita makan, ya.»"
+            },
+            {
+              "cue": "meeting a colleague",
+              "prompt": "A: «Encik sudah sampai?»  B: «Belum. Tunggu sekejap, lima minit lagi.»  A: ____",
+              "answer": "«Baik, saya tunggu.»"
+            },
+            {
+              "cue": "small talk after work",
+              "prompt": "A: «Encik pernah main badminton di Malaysia?»  B: «Belum pernah.»  A: ____",
+              "answer": "«Jom main dengan kami hari Sabtu!»"
+            },
+            {
+              "cue": "arriving late to a meeting",
+              "prompt": "A: «Mesyuarat sudah mula?»  B: «Sudah. Mula pukul tiga.»  A: ____",
+              "answer": "«Maaf, saya lambat.»"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [
+        {
+          "en": "Any third line that answers B naturally is correct. Possible third lines:"
+        }
+      ],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-timeline",
+      "type": "timeline",
+      "title": {
+        "en": "Tense timeline drill"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Place the time words and the markers on a line, then say one sentence for each point.",
+        "ja": "線の上に時間の語と «sudah»・«belum» などを置き、それぞれの点で一文言います。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Say a sentence for each point",
+            "ja": "各点で一文"
+          },
+          "items": [
+            {
+              "prompt": "He got up at 6.00.",
+              "answer": "«Dia sudah bangun.»"
+            },
+            {
+              "prompt": "Lunch started at 1.00.",
+              "answer": "«Dia sudah makan.»"
+            },
+            {
+              "prompt": "He is reading e-mail now.",
+              "answer": "«Dia sedang baca e-mel.» (spoken: «Dia tengah baca e-mel.»)"
+            },
+            {
+              "prompt": "He arrived at the office at 8.15 and is still there.",
+              "answer": "«Dia masih di pejabat.»"
+            },
+            {
+              "prompt": "The meeting is at 3.00.",
+              "answer": "«Mesyuarat akan mula pukul tiga.»"
+            },
+            {
+              "prompt": "He goes home at 7.00.",
+              "answer": "«Dia belum balik.» / «Dia akan balik pukul tujuh.»"
+            },
+            {
+              "prompt": "He played golf once, last year.",
+              "answer": "«Dia pernah main golf.»"
+            },
+            {
+              "prompt": "He finished lunch at 1.55, a few minutes ago.",
+              "answer": "«Dia baru makan.»"
+            }
+          ],
+          "setup": [
+            "Draw on the board: «kelmarin» — «semalam» — «hari ini» / «sekarang» — «esok» — «lusa»",
+            "Place each marker on the line: «pernah» (some time before) · «sudah» (done) · «baru» (just now) · «sedang» / «tengah» (spoken) (now) · «masih» (from before until now) · «belum» (not yet, still expected) · «akan» (later)",
+            "«Encik» Tanaka's day today. It is now 2 p.m.: 6.00 got up · 8.15 arrived at the office · 1.00 to 1.55 lunch · 2.00 reading e-mail · 3.00 meeting · 7.00 going home."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "then": {
+        "en": "«sudah» ≈ もう · «belum» ≈ まだ〜ていない · «sedang» ≈ 〜ている（進行中） · «masih» ≈ まだ〜ている · «akan» ≈ 〜する予定 · «baru» ≈ 〜したばかり · «pernah» ≈ 〜たことがある Malay verbs do not change form: the marker carries the time.",
+        "ja": "マレー語の動詞は形が変わりません。時は前の語で表します。"
+      },
+      "key": [],
+      "unit": "4B"
+    },
+    {
+      "id": "4b-drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Ask questions with every question word taught so far, including «bila».",
+        "ja": "第1章から第4章までの疑問語をすべて使って質問します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask a colleague how they are. («apa»)",
+              "answer": "«Apa khabar?»"
+            },
+            {
+              "prompt": "Ask who is coming to the meeting. («siapa»)",
+              "answer": "«Siapa datang?»"
+            },
+            {
+              "prompt": "Ask where the meeting is. («di mana»)",
+              "answer": "«Di mana mesyuarat?» / «Di manakah mesyuarat kita?»"
+            },
+            {
+              "prompt": "Ask formally whether your colleague has eaten. («Adakah»)",
+              "answer": "«Adakah encik sudah makan?»"
+            },
+            {
+              "prompt": "Ask politely whether you may go home early. («Bolehkah»)",
+              "answer": "«Bolehkah saya balik awal?»"
+            },
+            {
+              "prompt": "Ask how many hours the meeting is. («berapa»)",
+              "answer": "«Berapa jam mesyuarat ini?»"
+            },
+            {
+              "prompt": "Ask when the boss is coming. («bila»)",
+              "answer": "«Bila bos datang?»"
+            },
+            {
+              "prompt": "Ask what time the meeting finishes. («pukul berapa»)",
+              "answer": "«Mesyuarat habis pukul berapa?»"
+            },
+            {
+              "prompt": "Ask what day the class is. («hari apa»)",
+              "answer": "«Kelas kita hari apa?»"
+            }
+          ],
+          "setup": [
+            "Chapters 1 to 4: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa»",
+            "New in chapter 4: «bila» (when), «pukul berapa» (what time), «hari apa» (what day). / 第4章で増えた疑問語：«bila»（いつ）、«pukul berapa»（何時）、«hari apa»（何曜日）。"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "key": [
+        {
+          "en": "Model questions in order:"
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "4a-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+        "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+      },
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "frames": [
+        "ms-c04-f01",
+        "ms-c04-f02"
+      ],
+      "model": [
+        {
+          "speaker": "Farah",
+          "ms": "Encik Tanaka, encik main badminton?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, saya main setiap minggu."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Hari apa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Biasanya hari Sabtu, pukul lapan pagi."
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah, pagi betul! Berapa jam?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dua jam. Cik Farah pun main badminton?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Kadang-kadang sahaja. Saya selalu sibuk."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Jom main dengan kami hari Sabtu ini!"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Sabtu ini saya tidak boleh. Hari Ahad boleh?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Hari Ahad kami tidak main. Bila Cik Farah boleh?"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Dua minggu lagi, hari Sabtu."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Pukul lapan pagi, ya. Jumpa nanti!"
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Farah",
+          "ms": "Encik Tanaka, encik main badminton?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Hari apa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Wah, pagi betul! Berapa jam?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Kadang-kadang sahaja. Saya selalu sibuk."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Sabtu ini saya tidak boleh. Hari Ahad boleh?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Farah",
+          "ms": "Dua minggu lagi, hari Sabtu."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Pukul lapan pagi, ya. Jumpa nanti!"
+        }
+      ],
+      "gap_key": [
+        "Ya, saya main setiap minggu.",
+        "Biasanya hari Sabtu, pukul lapan pagi.",
+        "Dua jam. Cik Farah pun main badminton?",
+        "Jom main dengan kami hari Sabtu ini!",
+        "Hari Ahad kami tidak main. Bila Cik Farah boleh?"
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Farah",
+            "ms": "Encik Tanaka, encik main golf?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Ya, saya main sebulan sekali."
+          },
+          {
+            "speaker": "Farah",
+            "ms": "Hari apa?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Biasanya hari Ahad, pukul tujuh pagi."
+          },
+          {
+            "speaker": "Farah",
+            "ms": "Wah, pagi betul! Berapa jam?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Empat jam. Cik Farah pun main golf?"
+          },
+          {
+            "speaker": "Farah",
+            "ms": "Tidak. Saya tidak pernah main golf."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Jom main dengan kami hari Ahad ini!"
+          },
+          {
+            "speaker": "Farah",
+            "ms": "Ahad ini saya tidak boleh. Hari Sabtu boleh?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Hari Sabtu kami tidak main. Bila Cik Farah boleh?"
+          },
+          {
+            "speaker": "Farah",
+            "ms": "Bulan depan, hari Ahad."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Baik. Pukul tujuh pagi, ya. Jumpa nanti!"
+          }
+        ],
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        }
+      },
+      "key": [
+        {
+          "en": "The model has 12 turns. Gaps: turns 2, 4, 6, 8, 10."
+        },
+        {
+          "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+        "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+      },
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "frames": [
+        "ms-c04-f03",
+        "ms-c04-f04",
+        "ms-c04-f05",
+        "ms-c04-f06",
+        "ms-c04-f07"
+      ],
+      "model": [
+        {
+          "speaker": "Rahman",
+          "ms": "Encik Tanaka, sudah makan?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Belum. Saya masih ada kerja."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Sekarang sudah pukul satu suku. Jom makan!"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Mesyuarat kita pukul berapa?"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Mesyuarat akan mula pukul tiga petang."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Habis pukul berapa?"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Biasanya habis pukul lima."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Encik selalu makan tengah hari pukul satu?"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Ya, biasanya. Encik pula?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Kadang-kadang pukul dua. Saya selalu lambat!"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Jom, kita pergi sekarang. Puan Aini pun belum makan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Saya tutup komputer dulu."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Rahman",
+          "ms": "Encik Tanaka, sudah makan?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Sekarang sudah pukul satu suku. Jom makan!"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Mesyuarat akan mula pukul tiga petang."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Biasanya habis pukul lima."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Ya, biasanya. Encik pula?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Jom, kita pergi sekarang. Puan Aini pun belum makan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Saya tutup komputer dulu."
+        }
+      ],
+      "gap_key": [
+        "Belum. Saya masih ada kerja.",
+        "Baik. Mesyuarat kita pukul berapa?",
+        "Habis pukul berapa?",
+        "Encik selalu makan tengah hari pukul satu?",
+        "Kadang-kadang pukul dua. Saya selalu lambat!"
+      ],
+      "changed": {
+        "lines": [
+          {
+            "speaker": "Aini",
+            "ms": "Encik Tanaka, sudah makan?"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Sudah. Saya baru makan."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Oh! Saya belum makan. Sekarang pukul dua setengah."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Puan masih ada kerja?"
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Ya. Mesyuarat saya akan mula pukul tiga."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Habis pukul berapa?"
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Pukul empat setengah. Selepas mesyuarat, saya makan."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Puan selalu makan lambat?"
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Tidak. Jarang. Biasanya saya makan pukul satu."
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Saya ada pisang. Ini untuk puan."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Wah, terima kasih, Encik Tanaka!"
+          },
+          {
+            "speaker": "Tanaka",
+            "ms": "Sama-sama. Jumpa nanti."
+          }
+        ],
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        }
+      },
+      "key": [
+        {
+          "en": "The model has 12 turns. Gaps: turns 2, 4, 6, 8, 10."
+        },
+        {
+          "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "4a-listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "explain": {
+        "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+        "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+      },
+      "read": {
+        "en": "The teacher reads the script twice at natural speed. No audio file."
+      },
+      "script": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, puan. Saya Tanaka, pelajar kelas bahasa Melayu."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, Encik Tanaka. Ada apa, encik?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Puan, kelas saya hari apa dan pukul berapa?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Kelas encik setiap hari Selasa dan Khamis, pukul tujuh setengah malam."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Satu kelas berapa jam?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Dua jam."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Maaf, puan. Hari Khamis saya selalu sibuk di pejabat. Ada kelas hari Sabtu?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Ada. Hari Sabtu pukul sepuluh pagi. Kelas Sabtu tiga jam."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Tiga jam. Baik, saya boleh."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Baik. Kelas encik hari Selasa malam dan hari Sabtu pagi, ya?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, betul. Hari ini hari Isnin. Bila kelas pertama hari Sabtu?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sabtu ini. Lima hari lagi."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Sabtu ini, pukul sepuluh pagi. Baik."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Satu lagi, encik. Sebulan sekali, tidak ada kelas hari Sabtu."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bila, puan?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Bulan ini, hari bulan dua puluh empat."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Hari bulan dua puluh empat. Terima kasih, puan. Jumpa esok!"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sama-sama. Jumpa esok, Encik Tanaka."
+        }
+      ],
+      "before": [
+        {
+          "en": "«Encik» Tanaka is at the counter of his language centre on a Monday morning, asking about his class times.",
+          "ja": "月曜日の朝、田中さんが語学センターの受付でクラスの時間をたずねます。"
+        },
+        {
+          "en": "Predict: which question words will you hear?",
+          "ja": "どんな疑問語が出てくるか予想しましょう。"
+        },
+        {
+          "en": "Read the eight questions below before the first listening.",
+          "ja": "1回目の前に下の8つの質問を読みます。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "On which two days is Tanaka's class at first?",
+          "a": "Tuesday and Thursday"
+        },
+        {
+          "q": "What time does that class start?",
+          "a": "7.30 p.m."
+        },
+        {
+          "q": "How long is one class?",
+          "a": "two hours"
+        },
+        {
+          "q": "Why can Tanaka not come on Thursdays?",
+          "a": "he is always busy at the office on Thursdays"
+        },
+        {
+          "q": "What time is the Saturday class, and how long is it?",
+          "a": "10 a.m., three hours"
+        },
+        {
+          "q": "What day is it today?",
+          "a": "Monday"
+        },
+        {
+          "q": "When is his first Saturday class?",
+          "a": "this Saturday, in five days"
+        },
+        {
+          "q": "How often is there no Saturday class, and on what date this month?",
+          "a": "once a month; the 24th"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare your answers with a partner, then shadow lines 4, 8 and 14 after the teacher.",
+          "ja": "ペアで答えを比べ、4・8・14行目をシャドーイングします。"
+        },
+        {
+          "en": "Change one fact (the day or the time) and tell your partner your own class schedule.",
+          "ja": "曜日か時刻を一つ変えて、自分のクラスの予定を言いましょう。"
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not hand out the script before the second listening."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "explain": {
+        "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+        "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+      },
+      "read": {
+        "en": "The teacher reads the script twice at natural speed. No audio file."
+      },
+      "script": [
+        {
+          "speaker": "Aini",
+          "ms": "Encik Tanaka, encik bangun pukul berapa setiap hari?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Biasanya saya bangun pukul enam pagi. Saya mandi, sarapan, dan pukul tujuh setengah saya pergi kerja."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik sampai di pejabat pukul berapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pukul lapan suku. Saya selalu sampai awal. Waktu pejabat mula pukul sembilan."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik makan tengah hari dengan siapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Biasanya dengan kawan pejabat, pukul satu."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik balik rumah pukul berapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Biasanya pukul tujuh malam. Minggu lepas saya selalu balik lambat, pukul sepuluh malam."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Minggu ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Minggu ini saya balik awal. Semalam saya sampai di rumah pukul enam setengah."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik tidur pukul berapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pukul sebelas. Sebelum tidur, saya baca buku."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik pernah belajar bahasa Melayu sebelum kelas ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Belum pernah. Ini kali pertama."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Hujung minggu ini encik sibuk?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya. Hari Sabtu saya akan main badminton pukul lapan pagi. Selepas itu, saya akan kemas rumah."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sekarang pukul berapa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Sekarang pukul sembilan malam. Kelas kita belum habis?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Belum! Setengah jam lagi."
+        }
+      ],
+      "before": [
+        {
+          "en": "In the evening class, «Puan» Aini asks «Encik» Tanaka about his day.",
+          "ja": "夜のクラスで、アイニ先生が田中さんに一日のことをたずねます。"
+        },
+        {
+          "en": "Predict: what times will Tanaka give? Write three guesses.",
+          "ja": "田中さんが言いそうな時刻を三つ予想しましょう。"
+        },
+        {
+          "en": "Read the eight questions below before the first listening.",
+          "ja": "1回目の前に下の8つの質問を読みます。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Tanaka usually get up?",
+          "a": "6 a.m."
+        },
+        {
+          "q": "What does he do before he goes to work?",
+          "a": "he showers and has breakfast («mandi», «sarapan»)"
+        },
+        {
+          "q": "What time does he reach the office, and when do office hours start?",
+          "a": "8.15; office hours start at 9"
+        },
+        {
+          "q": "Who does he usually eat lunch with, and at what time?",
+          "a": "office friends, at 1 p.m."
+        },
+        {
+          "q": "Last week, what time did he often get home?",
+          "a": "10 p.m. (late)"
+        },
+        {
+          "q": "What time did he get home yesterday?",
+          "a": "6.30 p.m."
+        },
+        {
+          "q": "Has he studied Malay before this class?",
+          "a": "no, this is his first time"
+        },
+        {
+          "q": "What will he do this Saturday?",
+          "a": "«badminton» at 8 a.m., then tidy the house"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers, then shadow lines 2, 8 and 16 after the teacher.",
+          "ja": "答えを比べ、2・8・16行目をシャドーイングします。"
+        },
+        {
+          "en": "Tell your partner about your own day: one thing you have done, one you are doing and one you will do.",
+          "ja": "自分の一日について、したこと・していること・することを一つずつ話しましょう。"
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not hand out the script before the second listening."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "reading": [
+    {
+      "id": "4a-reading-1",
+      "type": "note",
+      "title": {
+        "en": "Reading and writing · A class timetable"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "explain": {
+        "en": "Read a short practical text, answer the questions, then write your own.",
+        "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional notice at a language centre",
+          "ms": "Kelas bahasa Melayu"
+        },
+        {
+          "ms": "Isnin dan Rabu: pukul sepuluh pagi (dua jam)"
+        },
+        {
+          "ms": "Selasa dan Khamis: pukul tujuh setengah malam (dua jam)"
+        },
+        {
+          "ms": "Sabtu: pukul sepuluh pagi (tiga jam)"
+        },
+        {
+          "ms": "Jumaat dan Ahad: tidak ada kelas"
+        },
+        {
+          "ms": "Sebulan sekali, tidak ada kelas hari Sabtu."
+        },
+        {
+          "ms": "Tarikh mula kelas: lima Januari."
+        }
+      ],
+      "questions": [
+        {
+          "q": "On which two weekdays are there morning classes?",
+          "a": "1. Monday and Wednesday"
+        },
+        {
+          "q": "How long is the Saturday class?",
+          "a": "2. three hours"
+        },
+        {
+          "q": "On which days is there no class?",
+          "a": "3. Friday and Sunday"
+        },
+        {
+          "q": "What time is the Thursday class?",
+          "a": "4. 7.30 p.m."
+        },
+        {
+          "q": "How often is there no Saturday class?",
+          "a": "5. once a month"
+        },
+        {
+          "q": "Write in Malay: \"The Tuesday class is at 7.30 p.m.\"",
+          "a": "6. «Kelas hari Selasa pukul tujuh setengah malam.»"
+        },
+        {
+          "q": "On what date do the classes start?",
+          "a": "7. 5 January («lima Januari»)"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write your week in three or four lines: two activities with a day and a time, and one with a frequency word. Fictional times are fine. / 自分の一週間を3〜4行で書きましょう。"
+          },
+          "lines": 3,
+          "model": "Saya belajar bahasa Melayu setiap hari Selasa, pukul tujuh setengah malam. Saya main badminton seminggu sekali, hari Sabtu pagi. Saya jarang masak. Hari Ahad saya di rumah."
+        }
+      ],
+      "key": [
+        {
+          "en": "All times, dates and names in the text are fictional."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-reading-1",
+      "type": "message",
+      "title": {
+        "en": "Reading and writing · A message about a meeting"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "explain": {
+        "en": "Read a short practical text, answer the questions, then write your own.",
+        "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional WhatsApp message from Puan Aini, 12.40 p.m.",
+          "ms": "Encik Tanaka, mesyuarat hari ini mula pukul tiga setengah, bukan pukul tiga."
+        },
+        {
+          "ms": "Encik Rahman belum sampai. Dia masih di Penang."
+        },
+        {
+          "ms": "Mesyuarat akan habis pukul lima setengah."
+        },
+        {
+          "ms": "Encik sudah hantar fail untuk mesyuarat?"
+        },
+        {
+          "ms": "Saya tunggu fail encik sebelum pukul tiga. Terima kasih!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time will the meeting start now?",
+          "a": "1. 3.30"
+        },
+        {
+          "q": "Why does it start later?",
+          "a": "2. «Encik» Rahman has not arrived; he is still in Penang"
+        },
+        {
+          "q": "What time will the meeting finish?",
+          "a": "3. 5.30"
+        },
+        {
+          "q": "What does «Puan» Aini ask Tanaka?",
+          "a": "4. whether he has sent the file for the meeting"
+        },
+        {
+          "q": "By what time does she need the file?",
+          "a": "5. before 3 o'clock"
+        },
+        {
+          "q": "Answer her question in Malay: you have not sent it yet, and you will send it at 2 o'clock.",
+          "a": "6. «Belum. Saya akan hantar fail pukul dua.»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Reply to the message in two or three lines: say whether you have sent the file, when you will send it, and check the new meeting time. / メッセージに2〜3行で返信しましょう。"
+          },
+          "lines": 3,
+          "model": "Terima kasih, puan. Saya belum hantar fail. Saya akan hantar pukul dua. Mesyuarat mula pukul tiga setengah, ya?"
+        }
+      ],
+      "key": [
+        {
+          "en": "All times, dates and names in the text are fictional."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "writing": [],
+  "review": [
+    {
+      "id": "4b-review-1",
+      "title": {
+        "en": "Review block · Chapters 1 to 4"
+      },
+      "block": "R",
+      "minutes": 45,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "goal": {
+        "en": "I can use greetings, introductions, numbers, prices, times and tense markers together without notes."
+      },
+      "explain": {
+        "en": "An extra 45-minute block reviewing chapters 1 to 4 without notes.",
+        "ja": "第1章から第4章までを復習する追加の45分ブロックです。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Model",
+            "ja": "例"
+          },
+          "lines": [
+            {
+              "en": "Chapters 1 to 4 in one exchange:"
+            },
+            {
+              "en": "A: «Selamat pagi, Encik Tanaka. Apa khabar?» B: «Khabar baik. Puan pula?»"
+            },
+            {
+              "en": "A: «Sudah makan?» B: «Belum. Pukul berapa sekarang?» A: «Pukul satu suku.»"
+            },
+            {
+              "en": "A: «Berapa harga makanan ini?» B: «Lapan ringgit.»"
+            },
+            {
+              "en": "A: «Bila kelas kita?» B: «Hari Selasa, pukul tujuh setengah malam.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Your turn",
+            "ja": "自分で"
+          },
+          "lines": [
+            {
+              "en": "Part 1 (10 min): without notes, ask your partner one question from each chapter: a greeting (1), a name or home (2), a price or an age (3), a time, a day or a «Sudah …?» question (4)."
+            },
+            {
+              "en": "Part 2 (20 min): write four sentences about yesterday and tomorrow with «semalam», «sudah», «esok» and «akan». Fictional details are fine."
+            },
+            {
+              "en": "Part 3 (15 min): read your partner's sentences aloud and ask two questions with «bila» or «pukul berapa».",
+              "ja": "パート1：各章から一つずつ質問。パート2：昨日と明日について4文。パート3：相手の文を読み、«bila»・«pukul berapa» で質問。"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Peer check",
+            "ja": "互いに確認"
+          },
+          "lines": [
+            {
+              "en": "☐ The greeting fits the time of day (chapter 1)."
+            },
+            {
+              "en": "☐ Title before the name; no «awak» to a senior (chapter 2)."
+            },
+            {
+              "en": "☐ Numbers and prices are correct (chapter 3)."
+            },
+            {
+              "en": "☐ «pukul» for the clock, «jam» for how long; the marker fits the time word (chapter 4)."
+            }
+          ]
+        }
+      ],
+      "key": [
+        {
+          "en": "Model: «Semalam saya bangun pukul enam. Saya pergi kerja pukul tujuh setengah. Esok saya akan main badminton pukul lapan pagi. Selepas itu, saya akan kemas rumah.»"
+        },
+        {
+          "en": "This is the extra 45-minute review block after unit 4B."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "4a-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Find a time for a weekly game"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "explain": {
+        "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+        "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "You want to play «badminton» with B every week. Your fictional week: busy on Monday, Wednesday and Friday evenings; free on Thursday evening and Saturday morning. Ask B which days and times B is free. Suggest a day and time, and say how long you usually play.",
+            "ja": "Aは毎週Bとバドミントンをしたい。月・水・金の夜は忙しく、木曜の夜と土曜の朝は空いています。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "Your fictional week: Malay class on Tuesday and Thursday at 7.30 p.m.; free on Saturday after 9 a.m. and on Sunday morning. Answer A, say how often you play sport, and agree a day and a time.",
+            "ja": "Bは火・木の午後7時半にマレー語クラス。土曜の午前9時以降と日曜の朝は空いています。"
+          }
+        }
+      ],
+      "change": {
+        "en": "This week only, B has a work event on Saturday morning. B tells A. Choose another day for this week, then confirm the usual day for the following weeks.",
+        "ja": "今週だけ、Bは土曜の朝に仕事があります。今週の別の日を決め、次の週からのいつもの日も確認します。"
+      },
+      "criteria": [
+        {
+          "en": "Both say a day with «hari» and a time with «pukul» + «pagi» / «petang» / «malam»."
+        },
+        {
+          "en": "The frequency is clear («setiap hari Sabtu», «seminggu sekali»)."
+        },
+        {
+          "en": "After the change, both repeat the new day and time back to each other."
+        }
+      ],
+      "sample": [
+        "«Bila awak boleh main?» — «Hari Sabtu, pukul sembilan pagi.» — «Kita main setiap hari Sabtu, dua jam.» Change: «Sabtu ini saya tidak boleh. Hari Ahad pagi boleh?» — «Boleh. Pukul sembilan pagi, ya.»"
+      ],
+      "key": [
+        {
+          "en": "All schedules on the cards are fictional. Learners may swap in their real week if they wish."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Catch up on a busy day"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "explain": {
+        "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+        "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "It is 12.30 p.m. at the office. Ask B whether B has eaten and whether B has sent the file for the meeting. Invite B to lunch at a time that suits you both.",
+            "ja": "Aは同僚Bに、もう食べたか、会議のファイルを送ったかをたずね、昼ごはんに誘います。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "Your fictional day: you got up at 6, arrived at 8.15, have not eaten, are still working on the file, and the meeting starts at 3. Answer A with «sudah», «belum», «masih» and «akan».",
+            "ja": "Bは6時に起き、8時15分に着きました。まだ食べておらず、ファイルを作っている途中で、会議は3時からです。"
+          }
+        }
+      ],
+      "change": {
+        "en": "The meeting moves to 1.30 p.m. B cannot go for lunch now. Agree on a new plan: eat after the meeting, or A brings food back for B.",
+        "ja": "会議が午後1時半に変わり、Bは今は昼ごはんに行けません。新しい予定を決めます。"
+      },
+      "criteria": [
+        {
+          "en": "A asks two «Sudah …?» questions; B answers with «sudah» or «belum» and a time."
+        },
+        {
+          "en": "B uses «masih» or «sedang» for something still under way."
+        },
+        {
+          "en": "After the change, both use «akan» to state the new plan."
+        }
+      ],
+      "sample": [
+        "«Sudah makan?» — «Belum. Saya masih ada kerja.» — «Encik sudah hantar fail?» — «Belum. Saya akan hantar pukul dua.» Change: «Mesyuarat akan mula pukul satu setengah. Saya akan makan selepas mesyuarat.»"
+      ],
+      "key": [
+        {
+          "en": "All schedules on the cards are fictional. Learners may swap in their real week if they wish."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "culture": [
+    {
+      "id": "4a-culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "explain": {
+        "en": "Read about how time and routines are talked about in Malaysia. Word-building notes come only from Kata-Kata card notes.",
+        "ja": "マレーシアでの時間や日々の言い方について読みます。語の成り立ちは Kata-Kata のカード注記だけを使っています。"
+      },
+      "en": [
+        "In everyday speech most Malaysians use the 12-hour clock and add the part of the day: «pukul tujuh pagi» (7 a.m.), «pukul satu tengah hari» (1 p.m.), «pukul empat petang» (4 p.m.) and «pukul sembilan malam» (9 p.m.). «Petang» covers the afternoon until about sunset; after dark it is «malam». Quarters and halves come from chapter 3: «pukul empat suku» is 4:15 and «pukul dua setengah» is 2:30. For 4:45, say the minutes: «pukul empat empat puluh lima minit». In casual talk you may also hear «jam» used for the clock time; in this course «pukul» is for the clock and «jam» for how long.",
+        "Two card notes in Kata-Kata show how frequency words are built: «seminggu sekali» (once a week) is ‹se-› (one) + «minggu», then «sekali» (card ms-c04-034), and «biasanya» is ‹biasa› (usual) + «-nya» (card ms-c04-030).",
+        "All of Malaysia keeps one time, Malaysian Standard Time (UTC+8). Until the end of 1981 Peninsular Malaysia was half an hour behind Sabah and Sarawak; on 1 January 1982 it moved its clocks forward 30 minutes so the whole country shares one time. Malaysia is one hour behind Japan, so 9 a.m. in Tokyo is 8 a.m. in Kuala Lumpur.",
+        "In Kuala Lumpur and Selangor most offices work Monday to Friday, and the weekend («hujung minggu») is Saturday and Sunday. Kedah, Kelantan and Terengganu have a Friday and Saturday weekend instead; Johor moved back to Saturday and Sunday on 1 January 2025. In Peninsular Malaysia the Employment Act 1955 limits normal working hours to 45 a week; the limit came down from 48 hours on 1 January 2023."
+      ],
+      "ja": [
+        "日常会話では、ほとんどのマレーシア人は12時間制で時刻を言い、時間帯を付け加えます：«pukul tujuh pagi»（午前7時）、«pukul satu tengah hari»（午後1時）、«pukul empat petang»（午後4時）、«pukul sembilan malam»（午後9時）。«petang» は午後から日没ごろまでで、暗くなると «malam» です。15分と30分は第3章の語を使います：«pukul empat suku» は4時15分、«pukul dua setengah» は2時30分です。4時45分は分の数で言います：«pukul empat empat puluh lima minit»。くだけた会話では時刻に «jam» を使う人もいますが、このコースでは時刻は «pukul»、かかる時間は «jam» で言います。",
+        "Kata-Kata のカード注記に、頻度の語の成り立ちが二つあります：«seminggu sekali»（週に一回）は ‹se-›（一つ）＋«minggu»、そのあとに «sekali»（カード ms-c04-034）。«biasanya» は ‹biasa›（ふつうの）＋«-nya»（カード ms-c04-030）です。",
+        "マレーシア全土は一つの時刻、マレーシア標準時（UTC+8）を使っています。1981年末まで、マレー半島はサバ州・サラワク州より30分遅れていましたが、1982年1月1日に時計を30分進め、国全体が同じ時刻になりました。マレーシアは日本より1時間遅いので、東京の午前9時はクアラルンプールの午前8時です。",
+        "クアラルンプールとセランゴール州では、ほとんどの職場が月曜日から金曜日まで働き、週末（«hujung minggu»）は土曜日と日曜日です。ケダ州、クランタン州、トレンガヌ州では金曜日と土曜日が週末です。ジョホール州は2025年1月1日に土曜日・日曜日の週末に戻りました。マレー半島では、1955年雇用法により通常の労働時間は週45時間までと決められています。この上限は2023年1月1日に48時間から引き下げられました。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata card notes"
+          },
+          "cards": [
+            "ms-c04-030",
+            "ms-c04-034"
+          ]
+        },
+        {
+          "name": {
+            "en": "Malaysian Standard Time Act 1981 and the 1982 change (see docs/STEP-5b-report.md for the references checked)"
+          }
+        },
+        {
+          "name": {
+            "en": "the Saturday and Sunday weekend in Selangor and Kuala Lumpur (The Star, 9 Dec 2013)"
+          }
+        },
+        {
+          "name": {
+            "en": "Friday and Saturday in Kedah, Kelantan and Terengganu and Johor's return to Saturday and Sunday on 1 Jan 2025 (Bernama and The Star, 7 Oct 2024"
+          }
+        },
+        {
+          "name": {
+            "en": "Malay Mail, 18 Jan 2025)"
+          }
+        },
+        {
+          "name": {
+            "en": "Employment Act 1955 as amended by the Employment (Amendment) Act 2022, in force 1 January 2023 (Department of Labour Peninsular Malaysia)"
+          }
+        }
+      ],
+      "prompt": {
+        "en": "What time is it in Japan now? How do people in your office say the time: 12-hour or 24-hour?"
+      },
+      "unit": "4A"
+    },
+    {
+      "id": "4b-culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "explain": {
+        "en": "Read about how time and routines are talked about in Malaysia. Word-building notes come only from Kata-Kata card notes.",
+        "ja": "マレーシアでの時間や日々の言い方について読みます。語の成り立ちは Kata-Kata のカード注記だけを使っています。"
+      },
+      "en": [
+        "Among Malaysians, «Sudah makan?» (Have you eaten?) is a friendly way to check in with someone, at work as well as at home, and it often turns into an invitation: «Belum? Jom makan!» The Kata-Kata chapter 4 scene «Sudah makan?» shows exactly this exchange between two colleagues at lunchtime.",
+        "Answer with «Belum» (not yet), not «Tidak», for anything that is expected to happen: eating, arriving, finishing work, sending a file. «Belum» keeps the door open; «Tidak» says \"no\" and can sound like a refusal.",
+        "In conversation and in text messages you will hear the spoken forms «dah» for «sudah» and «tengah» for «sedang»: «Dah makan?» «Tengah makan.» Learn the standard forms first, and recognise the spoken ones when you hear them. Both «balik» and «pulang» mean going back home; «balik» is the one you hear most in everyday talk.",
+        "The Kata-Kata cards add some word notes. «minggu depan» is next week and «minggu lepas» is last week (cards ms-c04-019 and ms-c04-020); «depan» also means \"front\", and «lepas» also means \"after\". The card for «baru» (ms-c04-041) notes that the same word means \"new\", which you will meet in chapter 6."
+      ],
+      "ja": [
+        "マレーシアでは、«Sudah makan?»（もう食べた？）は相手の様子を気づかう親しいあいさつで、職場でも家庭でも使われます。そこから誘いになることもよくあります：«Belum? Jom makan!»（まだ？じゃあ食べに行こう！）。Kata-Kata 第4章の場面 «Sudah makan?» は、昼休みの同僚二人のまさにこのやりとりです。",
+        "食事・到着・仕事の終わり・ファイルの送信など、これから起こるはずのことには «Tidak» ではなく «Belum»（まだ）で答えます。«Belum» はこれからの可能性を残しますが、«Tidak» は「いいえ」で、断っているように聞こえることがあります。",
+        "会話やメッセージでは、«sudah» の代わりに «dah»、«sedang» の代わりに «tengah» という話し言葉をよく聞きます：«Dah makan?» «Tengah makan.» まず標準形を覚え、話し言葉は聞いて分かるようにしましょう。«balik» と «pulang» はどちらも「家に帰る」で、日常会話でよく聞くのは «balik» です。",
+        "Kata-Kata のカードには語の注記もあります。«minggu depan» は来週、«minggu lepas» は先週です（カード ms-c04-019、ms-c04-020）。«depan» には「前」、«lepas» には「〜の後」という意味もあります。«baru» のカード（ms-c04-041）には、同じ語が「新しい」という意味にもなると書かれています。これは第6章で学びます。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata chapter 4 scenario «Sudah makan?» (ms-c04-s01 to s10) and cards ms-c04-019, ms-c04-020 and ms-c04-041"
+          },
+          "cards": [
+            "ms-c04-019",
+            "ms-c04-020",
+            "ms-c04-041"
+          ]
+        },
+        {
+          "name": {
+            "en": "register notes follow charter section 8 (standard first, spoken forms marked). No dated or legal facts in this note"
+          }
+        }
+      ],
+      "prompt": {
+        "en": "In Japan, what do colleagues say to invite each other to lunch? When would you answer «Belum» rather than «Tidak»?"
+      },
+      "unit": "4B"
+    }
+  ],
+  "tests": [
+    {
+      "id": "4a-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c04-g02",
+        "ms-c04-g03",
+        "ms-c04-g04",
+        "ms-c04-g05"
+      ],
+      "explain": {
+        "en": "Seventeen low-stakes items plus one speaking task and an \"I can\" self-check.",
+        "ja": "聞く・語彙・文型・読むの17問と話す課題1つです。間違いは次の授業で練習します。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional message",
+          "ms": "Kelas badminton setiap hari Rabu, pukul lapan malam. Satu kelas satu jam setengah. Minggu ini tidak ada kelas hari Rabu; kelas hari Khamis, pukul lapan malam."
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "When is the class? Write the days and the time.",
+          "read": "Kelas encik setiap hari Selasa dan Khamis, pukul tujuh setengah malam.",
+          "answer": "Tuesday and Thursday, 7.30 p.m.",
+          "cards": [
+            "ms-c04-028",
+            "ms-c04-003"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "How long is one class?",
+          "read": "Dua jam.",
+          "answer": "two hours",
+          "cards": [
+            "ms-c04-004"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "What time is the Saturday class, and how long?",
+          "read": "Ada. Hari Sabtu pukul sepuluh pagi. Kelas Sabtu tiga jam.",
+          "answer": "10 a.m., three hours",
+          "cards": [
+            "ms-c04-003",
+            "ms-c04-004"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "When is the first Saturday class?",
+          "read": "Sabtu ini. Lima hari lagi.",
+          "answer": "this Saturday (in five days)",
+          "cards": [
+            "ms-c04-060",
+            "ms-c04-012"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "On what date is there no class this month?",
+          "read": "Bulan ini, hari bulan dua puluh empat.",
+          "answer": "the 24th",
+          "cards": [
+            "ms-c04-012",
+            "ms-c04-014"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: the day after tomorrow",
+          "answer": "«lusa»",
+          "cards": [
+            "ms-c04-018"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: the day before yesterday",
+          "answer": "«kelmarin»",
+          "cards": [
+            "ms-c04-017"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: every",
+          "answer": "«setiap»",
+          "cards": [
+            "ms-c04-028"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: rarely",
+          "answer": "«jarang»",
+          "cards": [
+            "ms-c04-032"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: the date (day and month)",
+          "answer": "«tarikh»",
+          "cards": [
+            "ms-c04-061"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: August",
+          "answer": "«Ogos»",
+          "cards": [
+            "ms-c04-069"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Say 4.15 p.m. in Malay.",
+          "answer": "«pukul empat suku petang»",
+          "cards": [
+            "ms-c04-003",
+            "ms-c03-041",
+            "ms-c04-010"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Choose «pukul» or «jam»: «Kelas saya tiga ___.» (The class is three hours.)",
+          "answer": "«jam»",
+          "cards": [
+            "ms-c04-004",
+            "ms-c04-003"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "On which day is the class every week?",
+          "answer": "Wednesday («hari Rabu»)",
+          "cards": [
+            "ms-c04-012",
+            "ms-c04-028"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "What time does it start?",
+          "answer": "8 p.m.",
+          "cards": [
+            "ms-c04-003",
+            "ms-c04-011"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "How long is one class?",
+          "answer": "one and a half hours",
+          "cards": [
+            "ms-c04-004"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "What is different this week?",
+          "answer": "no class on Wednesday; the class is on Thursday at 8 p.m.",
+          "cards": [
+            "ms-c04-013",
+            "ms-c04-012"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Tell your partner your fictional week: two activities with a day and a time, and how often you do one of them. Then ask your partner a question with «bila».",
+          "answer": "Check: «hari» + day; «pukul» + number + part of day; one frequency word in the right place; a «bila» question.",
+          "cards": [
+            "ms-c04-012",
+            "ms-c04-003",
+            "ms-c04-060"
+          ],
+          "points": [
+            "ms-c04-g02",
+            "ms-c04-g03",
+            "ms-c04-g04",
+            "ms-c04-g05"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can tell the time, name the days and say how often I do something.",
+          "ja": "時刻と曜日が言え、何かをする頻度が言える。"
+        },
+        {
+          "en": "I can ask and answer when something happens with «bila», «hari apa» and «pukul berapa».",
+          "ja": "«bila»・«hari apa»・«pukul berapa» で、いつ何があるかをたずね、答えられる。"
+        },
+        {
+          "en": "I can understand a class timetable and arrange a weekly activity.",
+          "ja": "クラスの時間割が分かり、毎週の予定を決められる。"
+        },
+        {
+          "en": "I can recognise weather and holiday words in two Kata-Kata Dunia scenes.",
+          "ja": "Kata-Kata の二つの Dunia 場面で、天気と休暇の語を聞いて分かる。"
+        }
+      ],
+      "key": [
+        {
+          "en": "The teacher reads five lines from the listening script."
+        },
+        {
+          "en": "G1: «pukul empat suku petang»"
+        },
+        {
+          "en": "G2: «jam»"
+        },
+        {
+          "en": "17 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+        }
+      ],
+      "unit": "4A"
+    },
+    {
+      "id": "4b-test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c04-g06",
+        "ms-c04-g07",
+        "ms-c04-g08"
+      ],
+      "explain": {
+        "en": "Seventeen low-stakes items plus one speaking task and an \"I can\" self-check.",
+        "ja": "聞く・語彙・文型・読むの17問と話す課題1つです。間違いは次の授業で練習します。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional note",
+          "ms": "Encik Tanaka, saya sudah balik. Saya belum hantar e-mel untuk bos. Esok saya akan sampai awal, pukul lapan. Jumpa esok! Aini"
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "What time does Tanaka get up?",
+          "read": "Biasanya saya bangun pukul enam pagi. Saya mandi, sarapan, dan pukul tujuh setengah saya pergi kerja.",
+          "answer": "6 a.m.",
+          "cards": [
+            "ms-c04-046",
+            "ms-c04-003"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "What time does he reach the office?",
+          "read": "Pukul lapan suku. Saya selalu sampai awal. Waktu pejabat mula pukul sembilan.",
+          "answer": "8.15",
+          "cards": [
+            "ms-c04-050",
+            "ms-c04-054"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "What time did he get home last week?",
+          "read": "Biasanya pukul tujuh malam. Minggu lepas saya selalu balik lambat, pukul sepuluh malam.",
+          "answer": "10 p.m.",
+          "cards": [
+            "ms-c04-020",
+            "ms-c04-055",
+            "ms-c04-049"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Has he studied Malay before?",
+          "read": "Belum pernah. Ini kali pertama.",
+          "answer": "no (this is the first time)",
+          "cards": [
+            "ms-c04-042",
+            "ms-c04-040"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "What will he do on Saturday?",
+          "read": "Ya. Hari Sabtu saya akan main badminton pukul lapan pagi. Selepas itu, saya akan kemas rumah.",
+          "answer": "«badminton» at 8 a.m., then tidy the house",
+          "cards": [
+            "ms-c04-038"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: not yet",
+          "answer": "«belum»",
+          "cards": [
+            "ms-c04-040"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: have ever (done)",
+          "answer": "«pernah»",
+          "cards": [
+            "ms-c04-042"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: still",
+          "answer": "«masih»",
+          "cards": [
+            "ms-c04-037"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: early",
+          "answer": "«awal»",
+          "cards": [
+            "ms-c04-054"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: to arrive",
+          "answer": "«sampai»",
+          "cards": [
+            "ms-c04-050"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: meeting",
+          "answer": "«mesyuarat»",
+          "cards": [
+            "ms-c04-056"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Complete with the right marker: «Esok saya ___ pergi kerja.»",
+          "answer": "«akan»",
+          "cards": [
+            "ms-c04-038",
+            "ms-c01-027"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Answer \"not yet\" to «Sudah makan?»",
+          "answer": "«Belum.»",
+          "cards": [
+            "ms-c04-040",
+            "ms-c04-039"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "Is Aini still at the office?",
+          "answer": "No, she has gone home («sudah balik»).",
+          "cards": [
+            "ms-c04-039",
+            "ms-c04-049"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "What has she not done yet?",
+          "answer": "sent the e-mail to the boss",
+          "cards": [
+            "ms-c04-040"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "What time will she arrive tomorrow?",
+          "answer": "8 a.m.",
+          "cards": [
+            "ms-c04-038",
+            "ms-c04-050"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "Is that early or late?",
+          "answer": "early («awal»)",
+          "cards": [
+            "ms-c04-054"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Describe your fictional day: two things you have already done, one you are doing now and one you will do later, with times. Your partner asks one «Sudah …?» question.",
+          "answer": "Check: «sudah» + verb twice, «sedang» (or spoken «tengah») once, «akan» once, «pukul» times; a «Belum» answer where \"not yet\" fits.",
+          "cards": [
+            "ms-c04-039",
+            "ms-c04-035",
+            "ms-c04-038"
+          ],
+          "points": [
+            "ms-c04-g06",
+            "ms-c04-g07",
+            "ms-c04-g08"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can describe my daily routine with times and say what I have done, am doing and will do.",
+          "ja": "時刻を入れて一日の流れを話し、したこと・していること・することが言える。"
+        },
+        {
+          "en": "I can ask and answer «Sudah …?» questions and use «belum», «masih» and «pernah».",
+          "ja": "«Sudah …?» の質問に答え、«belum»・«masih»・«pernah» が使える。"
+        },
+        {
+          "en": "I can follow a description of someone's day and reply to a message about a changed meeting.",
+          "ja": "ある人の一日の話が分かり、会議の変更についてのメッセージに返信できる。"
+        },
+        {
+          "en": "I can recognise words for a working day and a morning at home in two Kata-Kata Dunia scenes.",
+          "ja": "Kata-Kata の二つの Dunia 場面で、仕事の一日と朝の家の語を聞いて分かる。"
+        }
+      ],
+      "key": [
+        {
+          "en": "The teacher reads five lines from the listening script."
+        },
+        {
+          "en": "G1: «akan»"
+        },
+        {
+          "en": "G2: «Belum.»"
+        },
+        {
+          "en": "17 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+        }
+      ],
+      "unit": "4B"
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "points": [
+      "ms-c04-g02",
+      "ms-c04-g03",
+      "ms-c04-g04",
+      "ms-c04-g05",
+      "ms-c04-g06",
+      "ms-c04-g07",
+      "ms-c04-g08"
+    ],
+    "explain": {
+      "en": "Chapter 4 in one 45-minute session: 20 core words, time, days and frequency, and the markers «sudah», «belum», «sedang», «akan» and «pernah»; then self-study in Kata-Kata. All times are fictional.",
+      "ja": "第4章速習：45分で基本の20語、時刻・曜日・頻度、«sudah»・«belum»・«sedang»・«akan»・«pernah» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+    },
+    "goals": [
+      {
+        "en": "I can tell the time and the day, and ask «Bila …?»",
+        "ja": "時刻と曜日が言え、«Bila …?» とたずねられる。"
+      },
+      {
+        "en": "I can say how often I do something.",
+        "ja": "何かをする頻度が言える。"
+      },
+      {
+        "en": "I can answer «Sudah …?» with «Sudah» or «Belum».",
+        "ja": "«Sudah …?» に «Sudah» か «Belum» で答えられる。"
+      },
+      {
+        "en": "I can describe my day: what I have done, am doing and will do.",
+        "ja": "一日について、したこと・していること・することが言える。"
+      }
+    ],
+    "core": [
+      "ms-c04-003",
+      "ms-c04-004",
+      "ms-c04-005",
+      "ms-c04-007",
+      "ms-c04-012",
+      "ms-c04-013",
+      "ms-c04-015",
+      "ms-c04-016",
+      "ms-c04-028",
+      "ms-c04-030",
+      "ms-c04-031",
+      "ms-c04-060",
+      "ms-c04-039",
+      "ms-c04-040",
+      "ms-c04-035",
+      "ms-c04-038",
+      "ms-c04-042",
+      "ms-c04-043",
+      "ms-c04-049",
+      "ms-c04-056"
+    ],
+    "patterns": [
+      {
+        "frame": "ms-c04-f01",
+        "examples": [
+          "Sekarang pukul empat suku petang.",
+          "Sekarang pukul dua setengah."
+        ]
+      },
+      {
+        "frame": "ms-c04-f01",
+        "examples": [
+          "Hari ini hari Khamis.",
+          "Hari bulan sebelas."
+        ]
+      },
+      {
+        "frame": "ms-c04-f02",
+        "examples": [
+          "Saya main badminton setiap hari Sabtu.",
+          "Kadang-kadang saya masak."
+        ]
+      },
+      {
+        "frame": "ms-c04-f01",
+        "examples": [
+          "Bila kelas encik? Hari Selasa.",
+          "Kelas berapa jam? Dua jam."
+        ]
+      },
+      {
+        "frame": "ms-c04-f05",
+        "examples": [
+          "Sudah makan? Belum.",
+          "Bos sudah datang? Sudah."
+        ]
+      },
+      {
+        "frame": "ms-c04-f03",
+        "examples": [
+          "Saya sedang makan.",
+          "Saya akan balik pukul tujuh."
+        ]
+      },
+      {
+        "frame": "ms-c04-f06",
+        "examples": [
+          "Saya pernah main golf.",
+          "Saya belum pernah main badminton."
+        ]
+      },
+      {
+        "frame": "ms-c04-f07",
+        "examples": [
+          "Mesyuarat mula pukul tiga dan habis pukul lima.",
+          "Kelas mula pukul tujuh setengah."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "Recall chapter 3 numbers"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "Core words and clock times"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "Patterns 1 to 8"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "Model conversation in pairs"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "Task with the change of plan, then the self-check"
+        }
+      }
+    ],
+    "core_note": {
+      "en": "Spoken forms: «dah» for «sudah», «tengah» for «sedang». Revision: «pagi», «tengah hari», «petang», «malam» (chapter 1); «suku», «setengah» (chapter 3)."
+    },
+    "remember": {
+      "en": "Remember: «pukul» + number for the clock, number + «jam» for how long. For :45 say the minutes («pukul empat empat puluh lima minit»). The verb never changes; the marker in front shows the time.",
+      "ja": "時刻は «pukul»＋数、かかる時間は 数＋«jam»。45分は分の数で言います。動詞は変わらず、前の語が時を表します。"
+    },
+    "model": [
+      {
+        "speaker": "Rahman",
+        "ms": "Encik Tanaka, sudah makan?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Belum. Saya masih ada kerja. Pukul berapa sekarang?"
+      },
+      {
+        "speaker": "Rahman",
+        "ms": "Sekarang pukul satu suku. Jom makan!"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Baik. Mesyuarat kita pukul berapa?"
+      },
+      {
+        "speaker": "Rahman",
+        "ms": "Mesyuarat akan mula pukul tiga dan habis pukul lima."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Encik biasanya makan pukul satu?"
+      },
+      {
+        "speaker": "Rahman",
+        "ms": "Ya, setiap hari. Encik pula?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Kadang-kadang pukul dua. Saya selalu lambat!"
+      },
+      {
+        "speaker": "Rahman",
+        "ms": "Hari Sabtu ini encik sibuk? Kami main badminton pukul lapan pagi."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya belum pernah main badminton di Malaysia. Jom!"
+      }
+    ],
+    "task": [
+      {
+        "en": "A: It is 12.30 p.m. Ask B whether B has eaten, what time B's meeting is, and invite B to lunch."
+      },
+      {
+        "en": "B: Your fictional day: got up at 6, arrived at 8.15, have not eaten, meeting from 3 to 5. Answer with «sudah», «belum», «masih» and «akan»."
+      },
+      {
+        "en": "Change of plan: the meeting moves to 1.30 p.m. Agree a new plan, then arrange a weekly game: day, time and how long.",
+        "ja": "A：Bに、もう食べたか、会議は何時かをたずね、昼ごはんに誘います。変更：会議が1時半に変わります。新しい予定と、毎週のスポーツの曜日・時刻を決めます。"
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Say 4.15 p.m.: ____",
+        "answer": "«pukul empat suku petang»"
+      },
+      {
+        "prompt": "Ask what day it is today: ____",
+        "answer": "«Hari ini hari apa?»"
+      },
+      {
+        "prompt": "«Sudah makan?» Answer \"not yet\": ____",
+        "answer": "«Belum.»"
+      },
+      {
+        "prompt": "Say you will go home at 7: ____",
+        "answer": "«Saya akan balik pukul tujuh.»"
+      },
+      {
+        "prompt": "Say you play «badminton» every Saturday: ____",
+        "answer": "«Saya main badminton setiap hari Sabtu.»"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before the session: Kata-Kata Sedia Kelas c04 (frames ms-c04-f01 and ms-c04-f02)."
+      },
+      {
+        "en": "After the session: all 71 Kata-Kata chapter 4 cards (ms-c04-001 to ms-c04-075; cards ms-c04-008 to -011, «pagi», «tengah hari», «petang» and «malam», now belong to chapter 1 and are revision here), including the new cards for «datang» and «bila»; frames ms-c04-f01 to ms-c04-f07 in the frame drill and Susun Ayat."
+      },
+      {
+        "en": "Dunia scenes (recognise only): «Hujan petang» and \"A beach holiday\" (unit 4A), «Satu hari Encik Tanaka» and «Bangun pagi» (unit 4B)."
+      },
+      {
+        "en": "Optional full-course Cikgu Sensai units: 4A (time, days, frequency) and 4B (routine and tense markers, timeline drill)."
+      },
+      {
+        "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
+        "ja": "授業後：第4章のカードと Dunia の4場面を復習しましょう。自習の目安は約9〜10時間です。"
+      }
+    ],
+    "key": [
+      {
+        "en": "Same content and ledger limits as units 4A and 4B. All Japanese is a draft awaiting native review."
+      }
+    ]
+  }
+}

@@ -103,7 +103,7 @@ export interface GuruChapter {
   opener?: GSheet;
   grammar: Omit<GComponent, 'points'> & {
     points: Array<{ id: string; label: GText }>;
-    notes: Array<{ id: string; frame: string; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
+    notes: Array<{ id: string; unit?: string; frame?: string; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
   };
   examples: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };
   drills: GDrill[];

@@ -110,7 +110,9 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     const chapters = await page.$$eval('.guru-chapter', (els) => els.map((e) => [e.dataset.chapter, e.disabled]));
     assert(chapters.length === 18, 'the list shows all 18 chapters');
     assert(chapters.find((c) => c[0] === '1')[1] === false, 'chapter 1 is open for a learner with no progress');
-    assert(chapters.filter((c) => c[1]).length === 17, 'chapters with no material yet are listed as not ported');
+    const ported = fs.readdirSync(path.join(ROOT, 'content', 'guru', 'ms')).filter((f) => /^c\d\d\.json$/.test(f)).map((f) => String(Number(f.slice(1, 3))));
+    assert(chapters.filter((c) => !c[1]).map((c) => c[0]).join(',') === ported.join(','), `the ported chapters (${ported.join(', ')}) are open`);
+    assert(chapters.filter((c) => c[1]).length === 18 - ported.length, 'chapters with no material yet are listed as not ported');
     assert(await noSideways(page), 'phone: the chapter list has no sideways scrolling');
     await shot(page, 'phone-01-list.png');
 
@@ -150,6 +152,22 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await page.click('.guru-tabs [data-sec="conversation"]');
     await page.waitForSelector('.guru-page[data-section="conversation"]');
     await shot(page, 'phone-04-conversation.png');
+
+    // Every other ported chapter: its sections, its units and its blocks; no sideways scrolling.
+    for (const n of ported.filter((x) => x !== '1')) {
+      const g = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'guru', 'ms', `c${n.padStart(2, '0')}.json`), 'utf8'));
+      await page.goto(BASE + `#/guru/${n}`);
+      await page.waitForSelector('.guru-page[data-section="plan"]');
+      const secs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
+      assert(['plan', 'grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'culture', 'test', 'fast'].every((x) => secs.includes(x)), `chapter ${n} has its sections (${secs.join(', ')})`);
+      assert((await page.$$('.guru-page [data-id^="block-"]')).length === g.plan.blocks.length, `chapter ${n}: the plan shows ${g.plan.blocks.length} blocks`);
+      for (const u of g.plan.units ?? []) assert((await page.textContent('.guru-page')).includes(`Unit ${u.id}`), `chapter ${n}: unit ${u.id} is labelled`);
+      for (const sec of secs) {
+        await page.click(`.guru-tabs [data-sec="${sec}"]`);
+        await page.waitForSelector(`.guru-page[data-section="${sec}"] .guru-item`);
+        assert(await noSideways(page), `phone: chapter ${n} ${sec} has no sideways scrolling`);
+      }
+    }
 
     const after = await idbAll(page);
     assert(before === after, 'nothing in IndexedDB changed (learner state, teacher setting, slots)');
