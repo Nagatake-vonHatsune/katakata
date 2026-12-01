@@ -6,4 +6,5 @@ declare module 'virtual:katakata-content' {
 
 declare module 'virtual:katakata-guru' {
   export const guru: unknown[];
+  export const stages: unknown[];
 }

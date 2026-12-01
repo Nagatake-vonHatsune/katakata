@@ -190,9 +190,120 @@ export function pick(x: GText | undefined, lang: 'en' | 'ja'): string {
   return lang === 'ja' && x.ja ? x.ja : x.en;
 }
 
+/** One item of a stage test paper (a question, a form, the self-introduction or a role-play card) with its marks and key. */
+export interface GStageItem {
+  id: string;
+  prompt: GText;
+  /** A role-play card's title and its tasks. */
+  title?: GText;
+  tasks?: GText[];
+  /** The examiner's lines (speaking). */
+  examiner?: string[];
+  marks: number;
+  chapters: number[];
+  answer: string;
+  cards?: string[];
+  compulsory?: 'comparison' | 'card';
+}
+export interface GStagePart {
+  id: string;
+  title: GText;
+  context?: GText;
+  /** What the learner reads or fills in. */
+  lines?: string[];
+  /** What the teacher reads aloud (listening). */
+  script?: Array<{ speaker: string; ms: string }>;
+  items: GStageItem[];
+}
+export interface GStagePaper {
+  id: string;
+  sub_type: 'listening' | 'reading' | 'writing' | 'speaking';
+  title: GText;
+  minutes: number;
+  marks: number;
+  goal: GText;
+  explain: GText;
+  instructions: GText[];
+  parts: GStagePart[];
+  key?: GText[];
+}
+/** A stage's entry in the Guru area: the stage review, the stage test (two parallel versions), the administration sheet and the record. */
+export interface GuruStage {
+  schema: 'katakata.guru.stage/1';
+  lang: 'ms';
+  id: string;
+  stage: number;
+  /** Listed after this chapter. */
+  after_chapter: number;
+  chapters: number[];
+  status: 'live' | 'draft';
+  ja_review: 'pending' | 'reviewed';
+  source: { repo: string; commit: string; files: string[]; note?: string };
+  title: GText;
+  goal: GText;
+  review: GSheet;
+  test: {
+    id: string;
+    title: GText;
+    cefr: string;
+    marks: { section: number; total: number };
+    minutes: { listening: number; reading: number; writing: number; speaking: number };
+    /** Teacher guidance shown with the test, not a gate: nothing in the app checks it or records a result. */
+    pass: { total: number; section: number; status: GText };
+    compulsory_chapter: number;
+    versions: Array<{ id: string; papers: GStagePaper[] }>;
+    scripts_note?: GText[];
+  };
+  sheet: GSheet;
+  record: {
+    id: string;
+    title: GText;
+    cefr: string;
+    chapters: number[];
+    completion: { flag: string; label: string; rule: GText; note?: GText };
+    learner_records: GText;
+    review_status: string;
+  };
+}
+
+/** The sections of a stage entry in screen order. */
+export const STAGE_SECTIONS = ['review', 'test', 'scripts', 'sheet', 'record'] as const;
+export type StageSection = (typeof STAGE_SECTIONS)[number];
+export function stageSectionsOf(s: GuruStage): StageSection[] {
+  const hasScripts = s.test.versions.some((v) => v.papers.some((p) => p.parts.some((x) => x.script?.length)));
+  return STAGE_SECTIONS.filter((x) => x !== 'scripts' || hasScripts);
+}
+
+/** The Guru screens in teaching order: every chapter, with a stage entry right after its last chapter. */
+export type GuruStop = { kind: 'chapter'; chapter: GuruChapter } | { kind: 'stage'; stage: GuruStage };
+export function guruSequence(chapters: GuruChapter[], stages: GuruStage[]): GuruStop[] {
+  const out: GuruStop[] = [];
+  for (const c of chapters) {
+    out.push({ kind: 'chapter', chapter: c });
+    for (const s of stages.filter((x) => x.after_chapter === c.chapter)) out.push({ kind: 'stage', stage: s });
+  }
+  // A stage whose last chapter is not ported yet still has its place (after the chapters before it).
+  for (const s of stages.filter((x) => !chapters.some((c) => c.chapter === x.after_chapter))) {
+    let at = -1;
+    out.forEach((x, i) => {
+      if (x.kind === 'chapter' && x.chapter.chapter < s.after_chapter) at = i;
+    });
+    out.splice(at + 1, 0, { kind: 'stage', stage: s });
+  }
+  return out;
+}
+
+let mod: Promise<{ guru: unknown[]; stages: unknown[] }> | null = null;
+const data = () => (mod ??= import('virtual:katakata-guru'));
 let cache: Promise<GuruChapter[]> | null = null;
+let stageCache: Promise<GuruStage[]> | null = null;
 /** Every live Guru chapter (lazy: the data is its own bundle chunk, precached for offline use like the rest). */
 export function loadGuru(): Promise<GuruChapter[]> {
-  cache ??= import('virtual:katakata-guru').then((m) => (m.guru as GuruChapter[]).slice().sort((a, b) => a.chapter - b.chapter));
+  cache ??= data().then((m) => (m.guru as GuruChapter[]).slice().sort((a, b) => a.chapter - b.chapter));
   return cache;
+}
+/** Every live stage entry (Stage 1 after chapter 9, Stage 2 after chapter 18), in the same lazy chunk. */
+export function loadStages(): Promise<GuruStage[]> {
+  stageCache ??= data().then((m) => (m.stages as GuruStage[]).slice().sort((a, b) => a.stage - b.stage));
+  return stageCache;
 }

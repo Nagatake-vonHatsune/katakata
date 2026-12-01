@@ -3113,6 +3113,37 @@ body[data-class-run] .teacher-strip {
   margin: 0;
   padding-left: 1.4em;
 }
+.guru-marks {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.guru-flag {
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.guru-passmark {
+  font-weight: 600;
+}
+.guru-card-tasks {
+  margin: 4px 0;
+}
+.guru-examiner p {
+  margin: 2px 0;
+}
+.guru-record {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 12px;
+  margin: 0;
+}
+.guru-record dt {
+  font-weight: 600;
+}
+.guru-record dd {
+  margin: 0;
+}
 .guru-script summary {
   cursor: pointer;
   font-weight: 600;
@@ -3132,7 +3163,8 @@ body[data-class-run] .teacher-strip {
   flex-direction: column;
   gap: 8px;
 }
-.guru-chapter {
+.guru-chapter,
+.guru-stage {
   width: 100%;
   text-align: left;
   min-height: var(--tap);
@@ -3143,6 +3175,9 @@ body[data-class-run] .teacher-strip {
   color: var(--text);
   font: inherit;
   cursor: pointer;
+}
+.guru-stage {
+  border-style: dashed;
 }
 .guru-chapter:disabled {
   opacity: 0.55;

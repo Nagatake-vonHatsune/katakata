@@ -23,8 +23,10 @@ session and per pull request (AGENTS.md rule 4).
 
 The fast-course packs are in `suite/fast.py` (`PACKS`, one per chapter). The Stage 1 and Stage 2 reviews and tests go in their own Guru
 entries (Sam, 30 Nov 2026): `content/guru/ms/stage1.json` after chapter 9 (c09) and `content/guru/ms/stage2.json` after chapter 18 (c18), not inside
-the chapter files. The pass mark (48 of 80) is teacher guidance shown with the test, not a gate: nothing in the app blocks on it. The
-loader, schema and routes do not support a stage entry yet; add that (a structural change, pull request) when porting the first one.
+the chapter files. The pass mark (48 of 80) is teacher guidance shown with the test, not a gate: nothing in the app blocks on it. Stage entries are
+supported since the Stage 1 port ([guru-c06-c09-port.md](guru-c06-c09-port.md)): format `katakata.guru.stage/1` (`content/schema/guru-stage.schema.json`), loader
+`loadStages`, route `#/guru/stageN`, listed after the stage's last chapter, checked by `tools/guru-check.mjs` (marks, parallel versions, item maps, Malay at the last
+chapter). Stage 2 follows the Stage 1 file: review, test versions, administration sheet, record, in `stage2.json` with `after_chapter: 18`.
 
 ## 1. Dump the raw material
 
@@ -52,7 +54,7 @@ Copy the shape of `c01.json`. Rules:
   | Teaching plan | `plan` (`before_after`, `blocks` with `steps` `{from, to, do, ref}`, `listen_for`, `key`); each step's `ref` names the component it uses |
   | Opener | `opener` (sheet); its can-do goals and scene go to `goal`, block goals and `scene` |
   | Vocabulary | `examples.groups[].items[]` `{card, ms, label?}`: the card is the ledger row's Kelas card (column J, the `ms-cNN-` ID) |
-  | Pattern and grammar | `grammar.points` (from the dump's `grammar_points`), `grammar.notes[]` `{frame, points, qa: [{a, b}], note, contrast}` |
+  | Pattern and grammar | `grammar.points` (from the dump's `grammar_points`), `grammar.notes[]` `{frames, points, qa: [{a, b}], note, contrast}`: `frames` are the Kata-Kata frames whose sentence the pattern drills (one or more; none when no frame has it); check each against the frame's content, not Cikgu's numbering |
   | Drill (all sub-types) | `drills[]` `{type, parts: [{heading, setup, items: [{cue?, prompt, answer?}]}], then, key}`; split a "1 … 2 …" key into one answer per item |
   | Model conversation | `conversations[]` `{model, gapped, gap_key, changed: {setting, lines, then}}`; a cue line is `{cue: {en, ja}}` |
   | Listening | `listening[]` `{read, script, before, questions: [{q, a}], after}` (the script is in Cikgu's key) |
@@ -63,7 +65,7 @@ Copy the shape of `c01.json`. Rules:
   | Culture note | `culture[]` `{en: [...], ja: [...], sources: [{name, cards?, ledger?, where?}], source_note, prompt}`: name every source Cikgu names |
   | Test | `tests[]` `{reading_text, items: [{id, sub_type, prompt, read?, answer, cards, points}], self_check}`; "Teacher reads: «…»" goes in `read` |
   | Pronunciation or other skills block | `skills[]` (sheet) |
-  | Fast-course pack | `fast` (`goals`, `core` as card IDs, `patterns: [{frame, examples}]`, `model`, `task`, `self_check`, `guide`, `steps`) |
+  | Fast-course pack | `fast` (`goals`, `core` as card IDs, `patterns: [{frames, examples}]` (the same rule), `model`, `task`, `self_check`, `guide`, `steps`) |
 
 - **Malay:** a field named `ms`, a `gap_key` entry, a grammar Q&A line, a test item's `read` and a writing `model` are Malay only,
   with no marks. In every other string, wrap Malay in «…» (as Cikgu does). A word quoted only as a root or standard form named in a

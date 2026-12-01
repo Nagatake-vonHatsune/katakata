@@ -9,6 +9,12 @@
   - Fixtures 174 to 195 (21 new); unit tests 261 to 272.
   - `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied from Cikgu Sensai `d612d1d`.
 
+- **Guru chapters 6 to 9 and Stage 1 (1 Dec 2026).** `content/guru/ms/c06.json` to `c09.json` and `stage1.json`, notes: [docs/guru-c06-c09-port.md](docs/guru-c06-c09-port.md).
+  - Chapters 6 to 9 (comparing; locations and directions; counters; the `di-` passive) in full: 18, 18, 17 and 18 components, the fast packs, the review block of chapter 6 and the writing block of chapter 7; counts equal Cikgu Sensai's (tables in the notes). No new ledger rows; nothing left out.
+  - Stage 1 (`katakata.guru.stage/1`, `content/schema/guru-stage.schema.json`): the stage review, the A1 test (versions A and B, listening, reading, writing, speaking), the listening scripts, the administration sheet and the record, shown at `#/guru/stage1` after chapter 9 (teacher mode). The 48 / 80 pass mark is teacher guidance, not a gate. Loader (`loadStages`, `guruSequence`), checks (marks, parallel versions, item maps, Malay at chapter 9) and screens are new.
+  - Chapters 2 to 5: pattern notes and fast patterns link `frames: []` (Kata-Kata frame content decides; 17 links changed or removed), the chapter 5 shadowing lines agree (4, 8, 12), culture sources named for 3B (Bank Negara Malaysia, 1 April 2008) and 4A (Department of Labour, Employment (Amendment) Act 2022, in force 1 January 2023), Japanese re-paired where one Cikgu line covered several English lines, dropped «Drill 1» instructions restored.
+  - Tests: unit `guru.test.ts` 15 to 21 (293 in all); e2e `guru.cjs` covers chapters 6 to 9 and the Stage 1 screens. Guru chunk 872 kB (236 kB gzip), lazy.
+
 - **Guru chapters 2 to 5 (1 Dec 2026).** `content/guru/ms/c02.json` to `c05.json` (units 2A/2B, 3A/3B/3C, 4A/4B, 5), notes: [docs/guru-c02-c05-port.md](docs/guru-c02-c05-port.md). Schema: IDs may start with a digit, a pattern note's `frame` is optional, drill type `timeline`; plan labels for writing and review blocks; `formal`, `digit`, `idea` on the Guru homograph list.
 - **Guru: Cikgu Sensai's class material moves into Kata-Kata (30 Nov 2026).** Notes: [docs/guru-c01-port.md](docs/guru-c01-port.md); template: [docs/guru-template.md](docs/guru-template.md).
   - `AGENTS.md`: read HANDOFF first; structural changes on a branch with a PR; content-only changes may go to main; new chapter material by PR for Claude's review; `content/rules/` only with Sam's approval and a fixture.

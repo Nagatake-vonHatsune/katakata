@@ -36,7 +36,7 @@ const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai'
 export const ENGLISH_HOMOGRAPHS = new Set(
   ('zip main oh pun best bank hotel menu fail golf set unit april september november hospital internet kilometer pen tin batik ' +
     'bernama label badminton travel hiking deadline slot mamak ' +
-    'formal digit idea a b c d e i k l o r u ng kh aa am pm ok per cafe platform hall town radio').split(' '),
+    'formal digit idea a b c d e i k l o r u ng kh aa am pm ok per cafe platform hall town radio had data').split(' '),
 );
 
 /** content/guru/mentions.json: every ‹…› term with its source (Cikgu Sensai's malay-mentions.json rule). */
@@ -54,12 +54,21 @@ function walk(dir) {
 }
 
 /** Every Guru file on disk, parsed, with `_file` (repo-relative path). */
-export function loadGuruFiles(dir = GURU_DIR) {
+function loadAll(dir) {
   return walk(dir)
     .filter((f) => basename(f) !== 'mentions.json')
     .sort()
     .map((f) => ({ ...JSON.parse(readFileSync(f, 'utf8')), _file: relative(ROOT, f) }));
 }
+/** The chapter files (content/guru/<lang>/cNN.json). */
+export function loadGuruFiles(dir = GURU_DIR) {
+  return loadAll(dir).filter((g) => g.schema !== STAGE_SCHEMA);
+}
+/** The stage files (content/guru/<lang>/stageN.json): a stage's review, test and record, shown after its last chapter. */
+export function loadStageFiles(dir = GURU_DIR) {
+  return loadAll(dir).filter((g) => g.schema === STAGE_SCHEMA);
+}
+export const STAGE_SCHEMA = 'katakata.guru.stage/1';
 
 const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v);
 
@@ -96,7 +105,7 @@ export function guruStrings(g) {
         if (k.startsWith('_')) continue;
         const next = { ...ctx };
         if (k === 'qa') next.qa = true;
-        if (k === 'items' && path[0] === 'tests') next.test = true;
+        if (k === 'items' && (path[0] === 'tests' || path[0] === 'test')) next.test = true;
         if (k === 'write' || k === 'tasks' && path[0] === 'writing') next.write = true;
         visit(x, [...path, k], next);
       }
@@ -143,9 +152,36 @@ function checkSteps(steps, minutes, where, errors) {
 const fill = (line, answers) => line.replace(/___/g, () => answers.shift() ?? '___');
 
 /**
+ * Check every Malay string of one Guru or stage file at chapter N, after the core packs of chapters 1 to N, with every check
+ * blocking (affix, Malaysian form, register, ledger placement, ledger gap), and that Malay is marked and every mention has a
+ * source. Returns the Malay segments (their count is reported).
+ */
+function checkMalay(g, N, unit, at, ctx, errors) {
+  const { checker, mentions, ledgerWords, core } = ctx;
+  const segs = [];
+  for (const s of guruStrings(g)) {
+    for (const span of malaySpans(s)) {
+      if (span.mention && !(span.text in mentions)) errors.push(`${at}: ${s.path}: ‹${span.text}› is not listed with a source in content/guru/mentions.json`);
+      segs.push({ unit, chapter: N, source: `${at}#${s.path}`, text: span.text, source_text: s.text, kind: span.mention ? 'mention' : s.kind, field: s.field });
+    }
+    if (s.role === 'prose') {
+      const words = tokens(unmarked(s.text)).filter((w) => ledgerWords.has(w) && !ENGLISH_HOMOGRAPHS.has(w) && !checker.proper.has(w));
+      if (words.length) errors.push(`${at}: ${s.path}: Malay outside «…»: ${[...new Set(words)].join(', ')} in "${s.text}"`);
+    }
+    if (/[«»‹›]/.test(s.text.replace(TARGET, '').replace(MENTION, ''))) errors.push(`${at}: ${s.path}: unbalanced «» or ‹› in "${s.text}"`);
+  }
+  const before = core.filter((p) => guardChapter(p) <= N).flatMap(packSegments);
+  const r = checker.inspect([...before, ...segs]);
+  for (const e of [...Object.values(r.violations), ...Object.values(r.ledger_gaps)].filter((v) => v.unit === unit))
+    for (const ev of e.evidence) errors.push(`${at}: ${e.check} «${e.term}» in «${ev.text}» (${ev.source.split('#')[1]}): ${e.reasons.join(' ')}`);
+  return segs;
+}
+
+/**
  * Check every Guru file. `packs`: the validated content packs (tools/check-content.mjs). Returns {errors, files}.
  * @param {any[]} packs
- * @param {{files?: any[], checker?: Checker, ledger?: any[]}} [opts]
+ * @param {{files?: any[], stages?: any[], mentions?: Record<string, string>, checker?: Checker, ledger?: any[]}} [opts] `files` limits the check to
+ *   those chapter files (and then no stage file is checked unless `stages` is given too)
  */
 export function checkGuru(packs, opts = {}) {
   const errors = [];
@@ -250,25 +286,106 @@ export function checkGuru(packs, opts = {}) {
     }
 
     // Malay
-    const strings = guruStrings(g);
     const unit = `guru-c${nn}`;
-    const segs = [];
-    for (const s of strings) {
-      for (const span of malaySpans(s)) {
-        if (span.mention && !(span.text in mentions)) errors.push(`${at}: ${s.path}: ‹${span.text}› is not listed with a source in content/guru/mentions.json`);
-        segs.push({ unit, chapter: N, source: `${at}#${s.path}`, text: span.text, source_text: s.text, kind: span.mention ? 'mention' : s.kind, field: s.field });
-      }
-      if (s.role === 'prose') {
-        const words = tokens(unmarked(s.text)).filter((w) => ledgerWords.has(w) && !ENGLISH_HOMOGRAPHS.has(w) && !checker.proper.has(w));
-        if (words.length) errors.push(`${at}: ${s.path}: Malay outside «…»: ${[...new Set(words)].join(', ')} in "${s.text}"`);
-      }
-      if (/[«»‹›]/.test(s.text.replace(TARGET, '').replace(MENTION, ''))) errors.push(`${at}: ${s.path}: unbalanced «» or ‹› in "${s.text}"`);
-    }
-    const before = core.filter((p) => guardChapter(p) <= N).flatMap(packSegments);
-    const r = checker.inspect([...before, ...segs]);
-    for (const e of [...Object.values(r.violations), ...Object.values(r.ledger_gaps)].filter((v) => v.unit === unit))
-      for (const ev of e.evidence) errors.push(`${at}: ${e.check} «${e.term}» in «${ev.text}» (${ev.source.split('#')[1]}): ${e.reasons.join(' ')}`);
+    const segs = checkMalay(g, N, unit, at, { checker, mentions, ledgerWords, core }, errors);
     ok.push({ file: at, chapter: N, segments: segs.length });
+  }
+  // Stage files (content/guru/<lang>/stageN.json): the stage review, the stage test and the record.
+  const stages = opts.stages ?? (opts.files ? [] : loadStageFiles());
+  const stageSchema = JSON.parse(readFileSync(join(ROOT, 'content', 'schema', 'guru-stage.schema.json'), 'utf8'));
+  const validateStage = new Ajv({ allErrors: true }).compile(stageSchema);
+  const seenStages = new Set();
+  for (const g of stages) {
+    const at = g._file;
+    const { _file, ...data } = g;
+    if (!validateStage(data)) {
+      for (const e of validateStage.errors) errors.push(`${at}: schema ${e.instancePath || '/'} ${e.message}`);
+      continue;
+    }
+    const N = g.after_chapter;
+    if (basename(at) !== `${g.id}.json`) errors.push(`${at}: stage ${g.stage} belongs in stage${g.stage}.json`);
+    if (g.id !== `stage${g.stage}`) errors.push(`${at}: id must be stage${g.stage}`);
+    if (!at.split(/[\\/]/).includes(g.lang)) errors.push(`${at}: lang ${g.lang} must match its folder`);
+    if (seenStages.has(g.stage)) errors.push(`${at}: a second Guru file for stage ${g.stage}`);
+    seenStages.add(g.stage);
+    if (g.chapters[g.chapters.length - 1] !== N) errors.push(`${at}: the stage's last chapter ${g.chapters[g.chapters.length - 1]} is not after_chapter ${N}`);
+    if (!g.chapters.every((c, i) => i === 0 || c === g.chapters[i - 1] + 1)) errors.push(`${at}: chapters must be consecutive`);
+    for (const c of g.chapters) if (!packs.some((p) => p.kind === 'kelas' && p.chapter === c)) errors.push(`${at}: no Kelas pack for chapter ${c}`);
+    const test = g.test;
+    // ids unique across the file; cards exist and are not from a later chapter; chapters named are in the stage
+    const seen = new Set();
+    const items = [];
+    for (const v of test.versions) {
+      for (const paper of v.papers) {
+        if (paper.marks !== test.marks.section) errors.push(`${at}: paper ${paper.id} has ${paper.marks} marks, the section is ${test.marks.section}`);
+        if (paper.minutes !== test.minutes[paper.sub_type]) errors.push(`${at}: paper ${paper.id} takes ${paper.minutes} minutes, test.minutes.${paper.sub_type} is ${test.minutes[paper.sub_type]}`);
+        for (const part of paper.parts) {
+          if (paper.sub_type === 'listening' && !part.script) errors.push(`${at}: ${paper.id} ${part.id} has no script`);
+          for (const it of part.items) {
+            if (seen.has(it.id)) errors.push(`${at}: item ${it.id} is used twice`);
+            seen.add(it.id);
+            if (it.id[0] !== v.id) errors.push(`${at}: item ${it.id} is in version ${v.id}`);
+            if (it.id[2] !== paper.sub_type[0].toUpperCase()) errors.push(`${at}: item ${it.id} is not a ${paper.sub_type} item`);
+            for (const c of it.chapters) if (!g.chapters.includes(c)) errors.push(`${at}: item ${it.id} names chapter ${c}, which is not in the stage`);
+            for (const id of it.cards ?? []) {
+              const c = cards.get(id);
+              if (!c) errors.push(`${at}: item ${it.id} card ${id} does not exist`);
+              else if (typeof c.chapter !== 'number' || c.chapter > N) errors.push(`${at}: item ${it.id} card ${id} is from chapter ${c.chapter}, after ${N}`);
+            }
+            items.push({ v: v.id, paper: paper.sub_type, part, it });
+          }
+        }
+        // listening, reading and writing papers add up to the section marks; speaking is the self-introduction and two cards
+        const marks = paper.parts.flatMap((x) => x.items);
+        if (paper.sub_type !== 'speaking') {
+          const sum = marks.reduce((n, x) => n + x.marks, 0);
+          if (sum !== paper.marks) errors.push(`${at}: ${paper.id} items add up to ${sum} marks, not ${paper.marks}`);
+        } else {
+          const intro = marks.find((x) => x.id.endsWith('-S1'));
+          const cardMarks = marks.filter((x) => /-S2\./.test(x.id));
+          const flagged = cardMarks.filter((x) => x.compulsory === 'card');
+          const others = cardMarks.filter((x) => x.compulsory !== 'card');
+          if (!intro || flagged.length !== 1 || !others.length || intro.marks + flagged[0].marks + Math.max(...others.map((x) => x.marks)) !== paper.marks)
+            errors.push(`${at}: ${paper.id}: the self-introduction, the compulsory card and one other card must add up to ${paper.marks} marks`);
+        }
+      }
+    }
+    if (test.pass.total > test.marks.total || test.pass.section > test.marks.section) errors.push(`${at}: the pass mark is higher than the marks`);
+    if (test.marks.total !== test.marks.section * 4) errors.push(`${at}: total marks must be four sections of ${test.marks.section}`);
+    // the versions are parallel: same sections, tasks and marks; every chapter of the stage is tested in each version, and each has one compulsory
+    // comparison item and one compulsory card (chapter 6, comparing, in Stage 1)
+    const [first, ...rest] = test.versions;
+    const shape = (v) => v.papers.map((p) => p.parts.map((x) => x.items.map((i) => `${i.id.slice(2)}:${i.marks}:${i.compulsory ?? ''}`).join(' ')).join(' | ')).join(' || ');
+    for (const v of rest) if (shape(v) !== shape(first)) errors.push(`${at}: version ${v.id} is not parallel to version ${first.id} (items, marks or the compulsory flags differ)`);
+    for (const v of test.versions) {
+      const mine = items.filter((x) => x.v === v.id);
+      for (const c of g.chapters) if (!mine.some((x) => x.it.chapters.includes(c))) errors.push(`${at}: version ${v.id} has no item for chapter ${c}`);
+      const flagged = mine.filter((x) => x.it.compulsory);
+      if (flagged.filter((x) => x.it.compulsory === 'comparison').length !== 1 || flagged.filter((x) => x.it.compulsory === 'card').length !== 1)
+        errors.push(`${at}: version ${v.id} needs one compulsory comparison item and one compulsory card`);
+      for (const x of flagged) if (!x.it.chapters.includes(test.compulsory_chapter)) errors.push(`${at}: compulsory item ${x.it.id} does not test chapter ${test.compulsory_chapter}`);
+    }
+    // the administration sheet's item maps are made from the items: they must say what the items say
+    for (const v of test.versions) {
+      const sec = g.sheet.sections.find((x) => x.heading.en === `Item map · Version ${v.id}`);
+      if (!sec) {
+        errors.push(`${at}: the administration sheet has no item map for version ${v.id}`);
+        continue;
+      }
+      const mine = items.filter((x) => x.v === v.id);
+      const want = mine.map((x) => `${x.it.id} · ${x.it.marks} · ch ${[...new Set(x.it.chapters)].sort((a, b) => a - b).join(', ')}${x.it.compulsory ? ` · compulsory (chapter ${test.compulsory_chapter})` : ''}`);
+      const got = sec.lines.map((l) => l.en).filter((l) => new RegExp(`^${v.id}-[LRWS]`).test(l) && l.includes(' · ch '));
+      if (JSON.stringify(got) !== JSON.stringify(want)) errors.push(`${at}: the item map of version ${v.id} does not match its items`);
+      for (const c of g.chapters) {
+        const line = sec.lines.map((l) => l.en).find((l) => l.startsWith(`Ch ${c} · `));
+        const codes = line ? line.slice(line.lastIndexOf(': ') + 2).split(', ') : [];
+        const wantCodes = mine.filter((x) => x.it.chapters.includes(c)).map((x) => x.it.id);
+        if (JSON.stringify(codes) !== JSON.stringify(wantCodes)) errors.push(`${at}: version ${v.id}: the chapter ${c} line of the item map does not match its items`);
+      }
+    }
+    // Malay: checked at the stage's last chapter, after the core packs of chapters 1 to N, as its own unit
+    const segs = checkMalay(g, N, `guru-stage${g.stage}`, at, { checker, mentions, ledgerWords, core }, errors);
+    ok.push({ file: at, chapter: N, stage: g.stage, segments: segs.length });
   }
   return { errors, files: ok };
 }

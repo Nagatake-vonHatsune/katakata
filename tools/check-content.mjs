@@ -126,7 +126,9 @@ const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';
-console.log(`guru: ${guru.files.length} chapter file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`);
+console.log(
+  `guru: ${guru.files.filter((f) => !f.stage).length} chapter file(s) and ${guru.files.filter((f) => f.stage).length} stage file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`,
+);
 console.log(`affix guard: ${flags.length} flags, ${passes.length} derivations checked; Stage 1 findings that do not block: ${notBlocking}`);
 if (errors.length) {
   console.error(errors.map((e) => `  ✗ ${e}`).join('\n'));

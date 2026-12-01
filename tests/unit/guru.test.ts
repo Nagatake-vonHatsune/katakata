@@ -1,8 +1,8 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkGuru, guruCounts, loadGuruFiles, malaySpans, guruStrings } from '../../tools/guru-check.mjs';
-import { runs, sectionsOf, sectionOfComponent, pick, type GuruChapter } from '../../src/core/guru';
+import { checkGuru, guruCounts, loadGuruFiles, loadStageFiles, malaySpans, guruStrings } from '../../tools/guru-check.mjs';
+import { guruSequence, runs, sectionsOf, sectionOfComponent, stageSectionsOf, pick, type GuruChapter, type GuruStage } from '../../src/core/guru';
 
 const ROOT = join(__dirname, '../..');
 function allPacks() {
@@ -161,5 +161,81 @@ describe('Guru screen helpers', () => {
       expect(src, f).not.toMatch(/from '\.\.?\/(core\/)?(state|db|slots|savefile|mistakes)'/);
       expect(src, f).not.toMatch(/indexedDB|localStorage/);
     }
+  });
+});
+
+describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
+  const stages = loadStageFiles();
+  const st1 = () => JSON.parse(JSON.stringify(stages.find((x: any) => x.stage === 1)));
+  const stageErrors = (g: any) => checkGuru(packs, { files: [], stages: [g] }).errors;
+
+  it('Stage 1 passes the schema, links, marks, parallel-versions, item-map and Malay checks (every Malay check blocking, at chapter 9)', () => {
+    expect(stages.map((x: any) => x.id)).toEqual(['stage1']);
+    expect(stageErrors(st1())).toEqual([]);
+    expect(files.some((f: any) => f.id === 'stage1' || f.schema !== 'katakata.guru/1')).toBe(false);
+  });
+
+  it('holds the review, two parallel test versions, the scripts, the administration sheet and the record', () => {
+    const g = st1();
+    expect(g.after_chapter).toBe(9);
+    expect(g.chapters).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    expect(g.review.sections.map((x: any) => x.heading.en.split(' (')[0])).toEqual(['Goal and the week', 'Recall without notes', 'Model · Read in pairs', 'Your turn · Role cards', 'Read and write', 'Can-do self-check · Stage 1']);
+    expect(g.review.minutes).toBe(45);
+    expect(g.test.versions.map((v: any) => v.id)).toEqual(['A', 'B']);
+    for (const v of g.test.versions) {
+      expect(v.papers.map((p: any) => p.sub_type)).toEqual(['listening', 'reading', 'writing', 'speaking']);
+      const items = v.papers.flatMap((p: any) => p.parts.flatMap((x: any) => x.items));
+      expect(items.length).toBe(27);
+      expect(items.filter((i: any) => i.compulsory).map((i: any) => i.compulsory).sort()).toEqual(['card', 'comparison']);
+      for (const p of v.papers.filter((x: any) => x.sub_type !== 'speaking')) expect(p.parts.flatMap((x: any) => x.items).reduce((n: number, i: any) => n + i.marks, 0)).toBe(20);
+      expect(v.papers[0].parts.every((x: any) => x.script.length > 0)).toBe(true);
+    }
+    expect(g.sheet.sections.map((x: any) => x.heading.en)).toContain('Item map · Version B');
+    expect(g.record).toMatchObject({ cefr: 'A1', completion: { label: 'Malay A1 · Stage 1 complete' } });
+  });
+
+  it('the pass mark is teacher guidance (48 of 80, at least 10 of 20 in each section), not a gate: the data says so and no code reads it', () => {
+    const g = st1();
+    expect(g.test.pass).toMatchObject({ total: 48, section: 10 });
+    expect(g.test.marks).toEqual({ section: 20, total: 80 });
+    expect(g.test.pass.status.en).toMatch(/not a gate/);
+    for (const f of ['src/views/guru.ts', 'src/core/guru.ts']) expect(readFileSync(join(ROOT, f), 'utf8'), f).not.toMatch(/\.pass\.(total|section)\s*[<>]/);
+  });
+
+  it('blocks marks that do not add up, versions that are not parallel, an item map that does not match, and a card from a later chapter', () => {
+    let g = st1();
+    g.test.versions[0].papers[0].parts[0].items[0].marks = 3;
+    expect(stageErrors(g).join('\n')).toMatch(/a-listening items add up to 21 marks, not 20/);
+    g = st1();
+    g.test.versions[1].papers[1].parts[0].items.pop();
+    expect(stageErrors(g).join('\n')).toMatch(/version B is not parallel to version A/);
+    g = st1();
+    g.sheet.sections.find((x: any) => x.heading.en === 'Item map · Version A').lines[1].en = 'A-L1 · 9 · ch 3, 4, 9';
+    expect(stageErrors(g).join('\n')).toMatch(/the item map of version A does not match its items/);
+    g = st1();
+    g.test.versions[0].papers[1].parts[0].items[0].cards = ['ms-c12-001'];
+    expect(stageErrors(g).join('\n')).toMatch(/card ms-c12-001 (does not exist|is from chapter 12, after 9)/);
+    g = st1();
+    g.test.versions[0].papers[2].parts[0].items[0].id = 'A-L1';
+    expect(stageErrors(g).join('\n')).toMatch(/item A-L1 is used twice/);
+  });
+
+  it('checks the stage Malay at its last chapter: a word placed after chapter 9 and an unmarked Malay word both fail', () => {
+    let g = st1();
+    g.review.sections[1].lines[0].en = 'Say «Saya bekerja di pejabat.»';
+    expect(stageErrors(g).join('\n')).toMatch(/affix|ledger|me-|ber-/);
+    g = st1();
+    g.review.sections[0].lines[0].en = 'Say selamat pagi in the morning.';
+    expect(stageErrors(g).join('\n')).toMatch(/Malay outside «…»: selamat, pagi/);
+  });
+
+  it('lists the stage right after chapter 9 and its sections, and keeps the stage out of the chapter list', () => {
+    const stage = st1() as GuruStage;
+    const chapters = files.map((f: any) => f) as GuruChapter[];
+    const seq = guruSequence(chapters, [stage]);
+    const at = seq.findIndex((x) => x.kind === 'stage');
+    expect(seq[at - 1]).toMatchObject({ kind: 'chapter', chapter: { chapter: 9 } });
+    expect(seq.filter((x) => x.kind === 'chapter').length).toBe(9);
+    expect(stageSectionsOf(stage)).toEqual(['review', 'test', 'scripts', 'sheet', 'record']);
   });
 });
