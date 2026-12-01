@@ -136,13 +136,13 @@ function grammarSection(g: GuruChapter): HTMLElement[] {
   ];
   const seenInUnit = new Map<string, number>();
   g.grammar.notes.forEach((n) => {
-    const f = n.frame ? content.frames.get(n.frame) : undefined;
+    const fs = (n.frames ?? []).map((id) => content.frames.get(id)).filter((f): f is NonNullable<typeof f> => !!f);
     const no = (seenInUnit.get(n.unit ?? '') ?? 0) + 1;
     seenInUnit.set(n.unit ?? '', no);
     const pts = n.points?.map((p) => pick(label.get(p), readLang())).join(' · ');
     out.push(
-      item(n.id, { en: `${t('guru.pattern', { n: no })} · ${n.frame ?? n.points?.map((p) => p.slice(-3)).join(', ') ?? ''}` }, { unit: n.unit }, [
-        f ? h('p', { class: 'guru-frame' }, ms(f.frame, 'gm guru-frame-ms'), h('br'), ms(f.example), h('span', { class: 'muted' }, ' · ', readLang() === 'ja' ? f.meaning_ja ?? f.meaning_en : f.meaning_en)) : null,
+      item(n.id, { en: `${t('guru.pattern', { n: no })} · ${n.frames?.join(', ') ?? n.points?.map((p) => p.slice(-3)).join(', ') ?? ''}` }, { unit: n.unit }, [
+        ...fs.map((f) => h('p', { class: 'guru-frame' }, ms(f.frame, 'gm guru-frame-ms'), h('br'), ms(f.example), h('span', { class: 'muted' }, ' · ', readLang() === 'ja' ? f.meaning_ja ?? f.meaning_en : f.meaning_en))),
         h('table', { class: 'guru-qa' }, h('tbody', null, n.qa.map((x) => h('tr', null, h('th', null, 'A'), h('td', null, ms(x.a)), h('th', null, 'B'), h('td', null, ms(x.b)))))),
         txt(n.note, 'p'),
         n.contrast ? h('p', { class: 'guru-contrast' }, '🇯🇵 ', txt(n.contrast, 'span')) : null,
@@ -356,7 +356,7 @@ function fastSection(g: GuruChapter): HTMLElement[] {
       ),
       sub(
         t('guru.patterns'),
-        h('ol', null, f.patterns.map((p) => h('li', null, ms(content.frames.get(p.frame)?.frame ?? p.frame, 'gm guru-frame-ms'), h('br'), p.examples.map((x, i) => [i ? ' / ' : '', ms(x)])))),
+        h('ol', null, f.patterns.map((p) => h('li', null, (p.frames ?? []).map((id, i) => [i ? ' · ' : '', ms(content.frames.get(id)?.frame ?? id, 'gm guru-frame-ms')]), p.frames?.length ? h('br') : null, p.examples.map((x, i) => [i ? ' / ' : '', ms(x)])))),
         f.remember ? txt(f.remember, 'p') : null,
       ),
       f.model ? sub(t('guru.model'), lines(f.model)) : null,

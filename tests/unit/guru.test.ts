@@ -46,9 +46,18 @@ describe('Guru material (content/guru)', () => {
     expect((files.find((f: any) => f.chapter === 3) as any).plan.units.map((u: any) => u.id)).toEqual(['3A', '3B', '3C']);
   });
 
-  it('a pattern that teaches a grammar point only (2B box 5) has no frame; the plan time wins for the culture note and the test', () => {
+  it('a pattern note links the Kata-Kata frames it drills (none when no frame has its sentence); the plan time wins for the culture note and the test', () => {
     const c2: any = files.find((f: any) => f.chapter === 2);
-    expect(c2.grammar.notes.filter((n: any) => !n.frame).map((n: any) => n.id)).toEqual(['2b-pattern-5']);
+    expect(c2.grammar.notes.filter((n: any) => !n.frames?.length).map((n: any) => n.id)).toEqual(['2b-pattern-5']);
+    const unlinked = (n: number) => (files.find((f: any) => f.chapter === n) as any).grammar.notes.filter((x: any) => !x.frames?.length).map((x: any) => x.id);
+    expect(unlinked(3)).toEqual(['3a-pattern-4', '3b-pattern-3', '3b-pattern-4', '3c-pattern-4']);
+    expect(unlinked(4)).toEqual(['4a-pattern-2', '4a-pattern-4']);
+    const c5: any = files.find((f: any) => f.chapter === 5);
+    expect(c5.grammar.notes.find((x: any) => x.id === 'pattern-4').frames).toEqual(['ms-c05-f04', 'ms-c05-f06']);
+    expect((files.find((f: any) => f.chapter === 2) as any).grammar.notes.find((x: any) => x.id === '2b-pattern-1').frames).toEqual(['ms-c02-f04', 'ms-c02-f05']);
+    // Every frame a note or a fast-course pattern names has the sentence its examples use: the fast pack's phone numbers are f07, not f04.
+    const c3: any = files.find((f: any) => f.chapter === 3);
+    expect(c3.fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c03-f01'], ['ms-c03-f02'], ['ms-c03-f03'], ['ms-c03-f07'], ['ms-c03-f04'], ['ms-c03-f05'], ['ms-c03-f06']]);
     for (const f of files.filter((x: any) => x.chapter >= 2) as any[]) {
       for (const c of f.culture) expect(c.minutes).toBe(5);
       for (const t of f.tests) expect(t.minutes).toBe(10);
@@ -77,7 +86,7 @@ describe('Guru material (content/guru)', () => {
   it('blocks a card or frame from a later chapter, a step that names no component, and a block that is not 45 minutes', () => {
     const g = c01();
     g.examples.groups[0].items[0].card = 'ms-c05-001';
-    g.grammar.notes[0].frame = 'ms-c02-f01';
+    g.grammar.notes[0].frames = ['ms-c02-f01'];
     g.plan.blocks[0].steps[0].ref = 'nothing';
     g.plan.blocks[1].steps[0].to = 4;
     const e = errorsFor(g).join('\n');

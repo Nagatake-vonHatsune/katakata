@@ -103,7 +103,7 @@ export interface GuruChapter {
   opener?: GSheet;
   grammar: Omit<GComponent, 'points'> & {
     points: Array<{ id: string; label: GText }>;
-    notes: Array<{ id: string; unit?: string; frame?: string; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
+    notes: Array<{ id: string; unit?: string; frames?: string[]; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
   };
   examples: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };
   drills: GDrill[];
@@ -120,7 +120,7 @@ export interface GuruChapter {
     goals: GText[];
     core: string[];
     core_note?: GText;
-    patterns: Array<{ frame: string; examples: string[] }>;
+    patterns: Array<{ frames?: string[]; examples: string[] }>;
     remember?: GText;
     model?: GLine[];
     task?: GText[];

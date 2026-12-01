@@ -214,9 +214,9 @@
               "id": {
                 "$ref": "#/$defs/cid"
               },
-              "frame": {
-                "$ref": "#/$defs/frameId",
-                "description": "The Kata-Kata frame this pattern teaches; absent for a pattern that teaches a grammar point only (Cikgu Sensai 2B box 5, pe- and -an)."
+              "frames": {
+                "$ref": "#/$defs/frames",
+                "description": "The Kata-Kata frames this pattern teaches, in the order the note uses them (one or more). Absent when no Kata-Kata frame has the sentence the pattern drills (a grammar point only, as Cikgu Sensai 2B box 5, pe- and -an; the days and dates of 4A; fractions)."
               },
               "points": {
                 "$ref": "#/$defs/points"
@@ -758,12 +758,12 @@
             "type": "object",
             "additionalProperties": false,
             "required": [
-              "frame",
               "examples"
             ],
             "properties": {
-              "frame": {
-                "$ref": "#/$defs/frameId"
+              "frames": {
+                "$ref": "#/$defs/frames",
+                "description": "The Kata-Kata frames the examples show; absent when none of them has the sentence."
               },
               "examples": {
                 "type": "array",
