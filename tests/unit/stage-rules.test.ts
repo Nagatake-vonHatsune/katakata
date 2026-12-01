@@ -1,22 +1,34 @@
-import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { runAffixGuard } from '../../tools/affix-guard.mjs';
-import { Checker, fixtureAgrees, isExtensionPlace, placedChapter, runFixtureCase } from '../../tools/stage-rules.mjs';
+import { Checker, fixtureAgrees, isExtensionPlace, loadLedger, loadRules, placedChapter, ruleProblems, runFixtureCase } from '../../tools/stage-rules.mjs';
 
 const rulesDir = join(__dirname, '../../content/rules');
 const source = JSON.parse(readFileSync(join(rulesDir, 'SOURCE.json'), 'utf8'));
 const cases = JSON.parse(readFileSync(join(rulesDir, 'stage-rules-fixtures.json'), 'utf8')).cases;
 const checker = new Checker();
 
-describe('stage rules (shared with Cikgu Sensai)', () => {
-  it('the copied rule files are unedited (hashes in content/rules/SOURCE.json)', () => {
-    for (const [name, f] of Object.entries<{ sha256: string }>(source.files))
-      expect(createHash('sha256').update(readFileSync(join(rulesDir, name))).digest('hex'), name).toBe(f.sha256);
+describe('stage rules (maintained in Kata-Kata since 30 Nov 2026)', () => {
+  it('SOURCE.json says the rules are maintained here, with the Cikgu Sensai origin', () => {
+    expect(source.maintained_here).toBe(true);
+    expect(source.origin.repository).toContain('Cikgu-Sensai');
+    expect(source.origin.commit).toBe('7e436f382c39654211f9535fa366e30c06ddfb61');
+    expect(Object.keys(source.files).sort()).toEqual(['malay-proper-nouns.json', 'malay-roots.json', 'stage-rules-fixtures.json', 'stage-rules.json']);
+    for (const name of Object.keys(source.files)) expect(() => JSON.parse(readFileSync(join(rulesDir, name), 'utf8')), name).not.toThrow();
   });
-  it('runs all 174 shared fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
-    expect(cases).toHaveLength(174);
+  it('has well-formed fixtures: unique ids, an expectation, a check for every fail, segments with a chapter or null', () => {
+    const ids = cases.map((c: any) => c.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const c of cases) {
+      expect(['pass', 'fail'], c.id).toContain(c.expect);
+      if (c.expect === 'fail') expect(['affix', 'ledger', 'register', 'malaysian-form'], c.id).toContain(c.check);
+      expect(c.segments.length, c.id).toBeGreaterThan(0);
+      for (const s of c.segments) expect(s.chapter === null || typeof s.chapter === 'number', c.id).toBe(true);
+    }
+  });
+  it('runs all 195 fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
+    expect(cases).toHaveLength(195);
     const wrong = cases.filter((c: any) => !fixtureAgrees(c, runFixtureCase(checker, c))).map((c: any) => c.id);
     expect(wrong).toEqual([]);
   });
@@ -39,6 +51,89 @@ describe('stage rules (shared with Cikgu Sensai)', () => {
     for (const w of ['tertinggal', 'terlepas', 'terlupa']) expect([...checker.families(w, 15)]).toEqual(['ter- accident']);
     expect(checker.families('termurah', 6).size).toBe(0);
     expect(checker.families('masakan', 2).size).toBe(0);
+  });
+});
+
+describe('rule data against the ledger (ported from Cikgu Sensai, test_whole_words_match_the_ledger and test_local_roots_are_shared)', () => {
+  const { rules } = loadRules();
+  const roots = JSON.parse(readFileSync(join(rulesDir, 'malay-roots.json'), 'utf8')).roots;
+  const ledger = loadLedger();
+  it('is consistent with the current ledger snapshot (L-0001 to L-2034)', () => {
+    expect(ledger.at(-1)!.ID).toBe('L-2034');
+    expect(ruleProblems({ rules, roots, ledger })).toEqual([]);
+  });
+  it('every whole word is the first ledger row of its form, at the chapter the rule says', () => {
+    for (const w of rules.whole_words) {
+      expect(checker.rowsOf(w.form)[0].ID, w.form).toBe(w.ledger_id);
+      expect(placedChapter(ledger.find((r: any) => r.ID === w.ledger_id)!['Kata-Kata place']), w.form).toBe(w.chapter);
+    }
+  });
+  it('reports a whole word whose row or chapter moved', () => {
+    const moved = JSON.parse(JSON.stringify(rules));
+    moved.whole_words.find((w: any) => w.form === 'mesti').chapter = 12;
+    moved.whole_words.find((w: any) => w.form === 'mesej').ledger_id = 'L-0001';
+    moved.whole_words.push({ form: 'tiada', chapter: 1, ledger_id: 'L-9999', reason: 'x' });
+    const found = ruleProblems({ rules: moved, roots, ledger }).join('\n');
+    expect(found).toContain('«mesti»');
+    expect(found).toContain('«mesej»');
+    expect(found).toContain('L-9999 does not exist');
+  });
+  it('«terbaru» (L-1779) and «tertinggi» (L-1780) are Ch6 extension rows, so they are no whole words and pass the superlative check', () => {
+    expect(new Set(rules.ter_superlatives)).toEqual(new Set(['termurah', 'terbesar', 'terbaik', 'tercantik', 'terbaru', 'tertinggi']));
+    expect(checker.rowsOf('terbaru').map((r: any) => `${r.ID} ${r['Kata-Kata place']}`)).toEqual(['L-1779 Ch6 (extension)']);
+    expect(checker.rowsOf('tertinggi').map((r: any) => `${r.ID} ${r['Kata-Kata place']}`)).toEqual(['L-1780 Ch6 (extension)']);
+    expect(rules.whole_words.map((w: any) => w.form)).not.toContain('terbaru');
+    expect(rules.whole_words.map((w: any) => w.form)).not.toContain('tertinggi');
+  });
+  it('a superlative with a row anywhere else is a mismatch', () => {
+    const rows = (place: string, status = 'Draft') => [...ledger, { ...ledger[0], ID: 'L-9001', Malay: 'terpanjang', 'Kata-Kata place': place, 'Review status': status }];
+    const r2 = { ...rules, ter_superlatives: [...rules.ter_superlatives, 'terpanjang'] };
+    expect(ruleProblems({ rules: r2, roots, ledger: rows('Ch6 (extension)') })).toEqual([]);
+    expect(ruleProblems({ rules: r2, roots, ledger: rows('Ch7 (extension)') }).join()).toContain('terpanjang');
+    expect(ruleProblems({ rules: r2, roots, ledger: rows('Ch6') }).join()).toContain('terpanjang');
+    expect(ruleProblems({ rules: r2, roots, ledger: rows('Retired: duplicate', 'Retired') })).toEqual([]);
+  });
+  it('malay-roots.json equals lookalike_roots.sam_local, and holds Sam\'s 17 Nov additions', () => {
+    expect(new Set(roots)).toEqual(new Set(rules.lookalike_roots.sam_local));
+    for (const w of ['belon', 'mekanik', 'meriah']) expect(roots).toContain(w);
+    expect(ruleProblems({ rules, roots: [...roots, 'xx'], ledger }).join()).toContain('malay-roots.json');
+    expect(ruleProblems({ rules, roots: roots.slice(1), ledger }).join()).toContain('malay-roots.json');
+  });
+});
+
+describe('casual register pairs (30 Nov 2026): standard first, spoken marked', () => {
+  const { rules } = loadRules();
+  const pair = (spoken: string) => rules.register_pairs.find((p: any) => p.spoken === spoken);
+  it('has the four pairs, standard to spoken, from chapter 17', () => {
+    for (const [spoken, standard] of [['kesian', 'kasihan'], ['makin', 'semakin'], ['mak', 'emak'], ['ngantuk', 'mengantuk']]) {
+      expect(pair(spoken).standard, spoken).toBe(standard);
+      expect(pair(spoken).from_chapter, spoken).toBe(17);
+    }
+    expect(pair('mak').except).toEqual(['mak cik']);
+  });
+  it('their ledger rows are the Ch17 extension rows (L-2028 to L-2034, L-0768)', () => {
+    const rows = (t: string) => checker.rowsOf(t).map((r: any) => `${r.ID} ${r['Kata-Kata place']}`);
+    for (const t of ['kasihan', 'kesian', 'semakin', 'makin', 'emak', 'mak', 'mengantuk', 'ngantuk']) expect(rows(t), t).toEqual([expect.stringMatching(/Ch17 \(extension\)$/)]);
+  });
+  it('«mak cik» (L-0035, a title) is no spoken «mak»', () => {
+    const seg = (text: string, chapter = 17) => [{ unit: `fixture-c${chapter}`, chapter, source: 'fixture', text, kind: 'model' }];
+    const reg = (text: string) => Object.values(checker.inspect(seg(text)).violations).filter((e: any) => e.check === 'register').map((e: any) => e.term);
+    expect(reg('Mak cik datang.')).toEqual([]);
+    expect(reg('Pak cik dan mak cik datang.')).toEqual([]);
+    expect(reg('Mak saya datang.')).toEqual(['mak']);
+    expect(reg('Mak cik dan mak saya datang.')).toEqual(['mak']);
+  });
+  it('the ⚡ 17 pack still passes them (cards: standard first, spoken marked)', () => {
+    const x17 = JSON.parse(readFileSync(join(__dirname, '../../content/ms/stretch/x17.json'), 'utf8'));
+    const order = x17.cards.map((c: any) => c.term);
+    for (const [standard, spoken] of [['kasihan', 'kesian'], ['semakin', 'makin'], ['emak', 'mak'], ['mengantuk', 'ngantuk']]) {
+      expect(order.indexOf(standard), standard).toBeGreaterThanOrEqual(0);
+      expect(order.indexOf(standard), standard).toBeLessThan(order.indexOf(spoken));
+      expect(x17.cards[order.indexOf(spoken)].note, spoken).toMatch(/^Spoken:/);
+    }
+    // x17 alone (no core packs before it): only the four new pairs are asked about; the standard form comes from its own earlier cards.
+    const words = ['kesian', 'makin', 'mak', 'ngantuk'];
+    expect(runAffixGuard([x17]).flags.filter((f: any) => f.check === 'register' && words.includes(f.word))).toEqual([]);
   });
 });
 

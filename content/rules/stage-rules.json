@@ -15,7 +15,7 @@
     "whole_words": "List of {form, chapter, ledger_id, reason}. Lexicalised or allow-listed whole words that look affixed. Each is a whole word at its own chapter (equal to its ledger row's chapter); before that chapter the normal rules apply. Never a family exemption for any other word.",
     "ter_superlatives": "The chapter 6 lexical superlatives, from chapter 6. They never open the accident ter- family. A listed form that has a ledger row of its own (termurah, terbesar, terbaik, tercantik) is a whole word at that row's chapter (and in whole_words); a listed form with no row of its own (terbaru, tertinggi, added 17 Nov 2026) is read as ter- + its base, placed where the base is placed, from chapter 6.",
     "lookalike_roots": "Roots that only look affixed (beri, merah, mesti, belon, mekanik, meriah ...). Classification only: they do not create ledger rows or chapter placements. Sam's local additions also stay in curriculum/malay-roots.json, which must remain a subset of this list.",
-    "register_pairs": "List of {spoken, standard, from_chapter, decision}. In any unit whose chapter is from_chapter or later (and in unplaced units), the spoken form fails unless the standard form has been taught earlier in vocabulary or a model and the spoken form has been taught with an explicit 'spoken' label. Multi-word forms match as whole phrases. register_notes records Sam's decisions on how a pair is presented.",
+    "register_pairs": "List of {spoken, standard, from_chapter, decision}. In any unit whose chapter is from_chapter or later (and in unplaced units), the spoken form fails unless the standard form has been taught earlier in vocabulary or a model and the spoken form has been taught with an explicit 'spoken' label. Multi-word forms match as whole phrases. An optional except list holds phrases that contain the spoken form but are not that word (except: [\"mak cik\"] for mak, the title in L-0035); they are removed from the text before the spoken form is looked for. register_notes records Sam's decisions on how a pair is presented.",
     "particles": "List of {form, decision, rule, not_particle}. Recognition particles: allowed in prompts and listening once placed, never required in a test answer key («lah» as a word or as an ending on a known form with no ledger row of its own, except the not_particle words; «kan» as a word). A key that must name the particle quotes it as a ‹…› mention.",
     "disallowed_forms": "Map form -> Malaysian form to use. Matched as whole words, also inside hyphenated words; a form of two words («tanda tangan») is matched as the two words in that order. Fails everywhere, including mentions, except inside a ‹…› mention whose source in curriculum/malay-mentions.json says 'do not use'."
   },
@@ -58,7 +58,7 @@
     "kata_kata_allow_list": "berat bersih belok belakang belas belum beli besar bebas beliau berus merah meja meter mesyuarat mereka mendung menu belanja menang",
     "kata_kata_note": "Exact copy of the pinned upstream Kata-Kata affix guard's root allow-list (was ROOTS in language_checks.py).",
     "sam_local": ["beri", "mesej", "memang", "mesti", "beritahu", "mengapa", "belon", "mekanik", "meriah"],
-    "sam_local_note": "Same list as curriculum/malay-roots.json (Sam, 11 and 12 Nov 2026; belon, mekanik and meriah added 17 Nov 2026: they only look like be- and me- forms and are roots)."
+    "sam_local_note": "Same list as content/rules/malay-roots.json (was curriculum/malay-roots.json in Cikgu Sensai) (Sam, 11 and 12 Nov 2026; belon, mekanik and meriah added 17 Nov 2026: they only look like be- and me- forms and are roots)."
   },
   "register_pairs": [
     {"spoken": "nak", "standard": "mahu", "from_chapter": 1, "decision": "Stage 1"},
@@ -82,7 +82,11 @@
     {"spoken": "motor", "standard": "motosikal", "from_chapter": 17, "decision": "Sam approved 17 Nov 2026"},
     {"spoken": "komplen", "standard": "aduan", "from_chapter": 17, "decision": "Sam approved 17 Nov 2026"},
     {"spoken": "bisnes", "standard": "perniagaan", "from_chapter": 17, "decision": "Sam approved 17 Nov 2026"},
-    {"spoken": "takkan", "standard": "tidak akan", "from_chapter": 17, "decision": "Sam approved 17 Nov 2026"}
+    {"spoken": "takkan", "standard": "tidak akan", "from_chapter": 17, "decision": "Sam approved 17 Nov 2026"},
+    {"spoken": "kesian", "standard": "kasihan", "from_chapter": 17, "decision": "Kata-Kata, 30 Nov 2026 (Build B3 section 8 pair; ledger L-2028 and L-2029, Ch17 extension)"},
+    {"spoken": "makin", "standard": "semakin", "from_chapter": 17, "decision": "Kata-Kata, 30 Nov 2026 (Build B3 section 8 pair; ledger L-2030 and L-2031, Ch17 extension)"},
+    {"spoken": "mak", "standard": "emak", "from_chapter": 17, "decision": "Kata-Kata, 30 Nov 2026 (Build B3 section 8 pair; ledger L-2032 and L-2033, Ch17 extension). «mak cik» is a title (L-0035), not this pair: see except", "except": ["mak cik"]},
+    {"spoken": "ngantuk", "standard": "mengantuk", "from_chapter": 17, "decision": "Kata-Kata, 30 Nov 2026 (Build B3 section 8 pair; ledger L-0768 and L-2034, Ch17 extension)"}
   ],
   "register_notes": {
     "tidak mengapa": "Sam, 13 Nov 2026: teach «tidak mengapa» with both spoken forms, shown as «tidak mengapa» (spoken: «takpe» / «tak apa»). The tak apa pair applies from chapter 10 because Stage 1 unit 5 already shows «tak apa» as Dunia recognition (L-0940, primes chapter 5). «takpe» needs a ledger row before content uses it."
@@ -124,7 +128,8 @@
     "persen": "peratus"
   },
   "sources": {
-    "sam_17_nov_2026": "Sam approved 17 Nov 2026: (1) «pasar» is no longer on the proper-noun list: the lower-case common nouns «pasar», «pasar raya» and «pasar malam» are words that need ledger rows, a capitalised place name («Pasar Seni») is still a name (format.pasar_names); (2) a full reduplication X-X of a word with a row is read as placed where X is placed, and a reduplicated form with its own ledger row keeps its own row and chapter (format.reduplication); (3) chapter 17 register pairs, spoken to standard: je to sahaja, tau to tahu, kejap to sekejap, motor to motosikal, komplen to aduan, bisnes to perniagaan, takkan to tidak akan; (4) ter_superlatives gains terbaru and tertinggi, placed at chapter 6 (comparisons) instead of waiting for ter- at chapter 16; (5) lookalike_roots gains belon, mekanik and meriah (they only look like be- and me- forms). Rules commit: see HANDOFF.md."
+    "sam_17_nov_2026": "Sam approved 17 Nov 2026: (1) «pasar» is no longer on the proper-noun list: the lower-case common nouns «pasar», «pasar raya» and «pasar malam» are words that need ledger rows, a capitalised place name («Pasar Seni») is still a name (format.pasar_names); (2) a full reduplication X-X of a word with a row is read as placed where X is placed, and a reduplicated form with its own ledger row keeps its own row and chapter (format.reduplication); (3) chapter 17 register pairs, spoken to standard: je to sahaja, tau to tahu, kejap to sekejap, motor to motosikal, komplen to aduan, bisnes to perniagaan, takkan to tidak akan; (4) ter_superlatives gains terbaru and tertinggi, placed at chapter 6 (comparisons) instead of waiting for ter- at chapter 16; (5) lookalike_roots gains belon, mekanik and meriah (they only look like be- and me- forms). Rules commit: see HANDOFF.md.",
+    "kata_kata_30_nov_2026": "Kata-Kata became the maintainer of this file on 30 Nov 2026 (Sam: Cikgu Sensai frozen and archived, its Python checker retired). Added the four casual register pairs kesian / makin / mak / ngantuk (from chapter 17, standard first) and the except key for «mak cik». ter_superlatives terbaru and tertinggi now have ledger rows of their own (L-1779 and L-1780, Ch6 extension); they stay out of whole_words, which are core words."
   },
   "disallowed_forms_sources": {
     "charter_step3": "nomor, bis, apel, setelah, beda, mobil, toilet, wc, karcis, toko, uang (the Stage 1 list).",

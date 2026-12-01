@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Kata-Kata owns the shared stage rules (30 Nov 2026).** Cikgu Sensai is frozen and archived; its Python checker is retired. Report: [docs/RULES-OWNER-report.md](docs/RULES-OWNER-report.md).
+  - `content/rules/SOURCE.json` says "maintained here" (origin Cikgu Sensai `7e436f3`); the hash-lock test is a normal fixtures test; headers of `tools/stage-rules.mjs` and `tools/affix-guard.mjs` and HANDOFF's Rules section say so.
+  - Two Cikgu Sensai checks ported (`ruleProblems()` in `tools/stage-rules.mjs`, run by `npm run content:check` and the unit tests): whole words match the ledger; `content/rules/malay-roots.json` equals `lookalike_roots.sam_local`. Both pass on L-2034. The ter- superlative part of the whole-words check accepts «terbaru» (L-1779) and «tertinggi» (L-1780), which have «Ch6 (extension)» rows of their own; no rule or ledger change.
+  - Four casual register pairs from chapter 17: kasihan / kesian, semakin / makin, emak / mak, mengantuk / ngantuk (standard first). «mak cik» is a title (`except`); the spoken label now counts for the whole word only.
+  - Fixtures 174 to 195 (21 new); unit tests 261 to 272.
+  - `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied from Cikgu Sensai `d612d1d`.
+
 - **Final polish: Sam's native review (first batch) and two teacher-mode answers (28 Nov 2026).** Report: [docs/FINAL-POLISH-report.md](docs/FINAL-POLISH-report.md).
   - Review: ⚡ 1 «Baik. Terima kasih, Cik Mei Ling.» (no «Jaga diri»); «Selamat jalan» is glossed as said to the person leaving (ms-x01-f03, d11). `npm run review:fixes -- <csv>` lists a Review sheet export's Fix notes beside the source file and key of each string (`--pending` lists the unreviewed rows). `docs/review/stretch-lines.csv` re-exported.
   - Teacher mode: chapter dialogues have reply steps in class (every line after the first; wrong replies are other lines of the same dialogue, as in the app); «All chapter words» is a class activity next to the Sedia Kelas words.
