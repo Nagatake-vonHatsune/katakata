@@ -9,6 +9,13 @@
   - Fixtures 174 to 195 (21 new); unit tests 261 to 272.
   - `docs/stage-2-plan.md` and `docs/stage-2-decisions.md` copied from Cikgu Sensai `d612d1d`.
 
+- **Guru: Cikgu Sensai's class material moves into Kata-Kata (30 Nov 2026).** Notes: [docs/guru-c01-port.md](docs/guru-c01-port.md); template: [docs/guru-template.md](docs/guru-template.md).
+  - `AGENTS.md`: read HANDOFF first; structural changes on a branch with a PR; content-only changes may go to main; new chapter material by PR for Claude's review; `content/rules/` only with Sam's approval and a fixture.
+  - Format `katakata.guru/1` (`content/schema/guru.schema.json`): can-do goals, 45-minute A to E blocks (and units), grammar notes and Q&A on frame IDs, example sentences on card IDs, drills with keys, model conversation (gapped and changed facts), teacher-read listening scripts, reading, writing, review and skills blocks, task cards, culture notes with named sources, unit tests with keys, the fast-course pack. `tools/guru-check.mjs` in `content:check` (all stage-rule checks blocking).
+  - Chapter 1 ported in full (18 components and the fast pack; 676 Malay segments pass at chapter 1). No new ledger rows.
+  - 📘 Guru in teacher mode (teacher menu, `#/guru`, `#/guru/N/section`): every chapter open whatever the learner has done; answers hidden until R; → / ← / PageDown / PageUp walk the items; H switches English and Japanese; phone and TV layouts; never reads or writes learner data.
+  - Tests: new unit `guru.test.ts` (13), new e2e `guru.cjs`.
+
 - **Final polish: Sam's native review (first batch) and two teacher-mode answers (28 Nov 2026).** Report: [docs/FINAL-POLISH-report.md](docs/FINAL-POLISH-report.md).
   - Review: ⚡ 1 «Baik. Terima kasih, Cik Mei Ling.» (no «Jaga diri»); «Selamat jalan» is glossed as said to the person leaving (ms-x01-f03, d11). `npm run review:fixes -- <csv>` lists a Review sheet export's Fix notes beside the source file and key of each string (`--pending` lists the unreviewed rows). `docs/review/stretch-lines.csv` re-exported.
   - Teacher mode: chapter dialogues have reply steps in class (every line after the first; wrong replies are other lines of the same dialogue, as in the app); «All chapter words» is a class activity next to the Sedia Kelas words.

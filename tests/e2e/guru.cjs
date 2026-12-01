@@ -1,0 +1,207 @@
+// End-to-end: the Guru area (teacher mode, 30 Nov 2026). A brand-new learner (no progress at all) is on the device; with
+// teacher mode off, #/guru goes Home. With teacher mode on, the teacher menu opens Guru, chapter 1 opens with every section,
+// the answers are hidden until R (or the button), → / PageDown walk the items and move on to the next section, a plan step
+// jumps to its component, H switches the teacher text to Japanese, and nothing in IndexedDB changes (learner state, teacher
+// setting, slots). Phone upright (390×844) and TV (1920×1080, 1280×720) have no sideways scrolling. Screenshots go to
+// docs/guru/ (or GURU_SHOT_DIR).
+// Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/guru.cjs
+const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+
+const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+const OUT = process.env.GURU_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'guru');
+fs.mkdirSync(OUT, { recursive: true });
+const ROOT = path.join(__dirname, '..', '..');
+const guru = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'guru', 'ms', 'c01.json'), 'utf8'));
+const assert = (ok, msg) => {
+  if (!ok) throw new Error('FAILED: ' + msg);
+  console.log('ok:', msg);
+};
+
+const learner = () => ({
+  schemaVersion: 1,
+  createdAt: '2026-11-30T00:00:00.000Z',
+  profile: { name: 'New Learner', onboarded: true, voice: 'none' },
+  settings: { lang: 'en', theme: 'light', kanaHints: true, backupReminder: false, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true },
+  srs: {},
+  kanaSeen: {},
+  frames: {},
+  lines: {},
+  dialogues: {},
+  myHooks: {},
+  questions: [],
+  reports: [],
+  stamps: [],
+  studySeconds: {},
+  howToSeen: {},
+  scores: { bestSession: 0, bestCombo: 0, fastestMs: 0, total: 0, lajuBest: 0, lajuPlays: 0 },
+});
+
+const idbAll = (page) =>
+  page.evaluate(
+    () =>
+      new Promise((resolve) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onupgradeneeded = () => req.result.createObjectStore('kv');
+        req.onsuccess = () => {
+          const out = {};
+          const cur = req.result.transaction('kv').objectStore('kv').openCursor();
+          cur.onsuccess = () => {
+            const c = cur.result;
+            if (!c) return resolve(JSON.stringify(out));
+            out[c.key] = c.value;
+            c.continue();
+          };
+        };
+      }),
+  );
+
+async function seed(page, state, teacherPrefs, theme = 'light', palette = 'kancil') {
+  await page.goto(BASE);
+  await page.evaluate(
+    ([s, tp]) =>
+      new Promise((resolve, reject) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onupgradeneeded = () => req.result.createObjectStore('kv');
+        req.onsuccess = () => {
+          const tx = req.result.transaction('kv', 'readwrite');
+          tx.objectStore('kv').put(s, 'state');
+          if (tp) tx.objectStore('kv').put(tp, 'teacher');
+          else tx.objectStore('kv').delete('teacher');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [{ ...state, settings: { ...state.settings, theme, palette } }, teacherPrefs],
+  );
+  await page.reload();
+}
+const noSideways = (page) => page.evaluate(() => document.scrollingElement.scrollWidth <= innerWidth + 1);
+const shot = (page, name) => page.screenshot({ path: path.join(OUT, name), fullPage: false });
+const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: false };
+
+(async () => {
+  const browser = await chromium.launch();
+  const errors = [];
+
+  // ---- 1. Teacher mode off: no Guru ----
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.on('pageerror', (e) => errors.push(e.message));
+    await seed(page, learner(), null);
+    await page.waitForSelector('.home');
+    await page.goto(BASE + '#/guru/1');
+    await page.waitForSelector('.home');
+    assert(!(await page.$('.guru')), 'teacher mode off: #/guru/1 goes Home');
+    await page.close();
+  }
+
+  // ---- 2. Phone upright, teacher mode on, a learner with no progress ----
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+    page.on('pageerror', (e) => errors.push(e.message));
+    await seed(page, learner(), TEACHER);
+    await page.waitForSelector('.teacher-menu .teacher-guru');
+    const before = await idbAll(page);
+    await page.click('.teacher-menu .teacher-guru');
+    await page.waitForSelector('.guru-chapters');
+    assert(page.url().endsWith('#/guru'), 'the teacher menu opens #/guru');
+    const chapters = await page.$$eval('.guru-chapter', (els) => els.map((e) => [e.dataset.chapter, e.disabled]));
+    assert(chapters.length === 18, 'the list shows all 18 chapters');
+    assert(chapters.find((c) => c[0] === '1')[1] === false, 'chapter 1 is open for a learner with no progress');
+    assert(chapters.filter((c) => c[1]).length === 17, 'chapters with no material yet are listed as not ported');
+    assert(await noSideways(page), 'phone: the chapter list has no sideways scrolling');
+    await shot(page, 'phone-01-list.png');
+
+    await page.click('.guru-chapter[data-chapter="1"]');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    const tabs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
+    assert(tabs.join(',') === 'plan,grammar,words,drills,conversation,listening,reading,tasks,culture,test,skills,fast', `chapter 1 has every section (${tabs.join(', ')})`);
+    assert((await page.$$('.guru-page [data-id^="block-"]')).length === guru.plan.blocks.length, `the plan shows ${guru.plan.blocks.length} blocks`);
+    assert((await page.textContent('.guru-ja-draft')).includes('draft'), 'the Japanese-draft note is shown');
+    assert((await page.textContent('.guru-links')).includes('Sedia Kelas'), 'the Kata-Kata links are listed');
+    assert(await noSideways(page), 'phone: the plan has no sideways scrolling');
+    await shot(page, 'phone-02-plan.png');
+
+    // A plan step jumps to its component.
+    await page.click('[data-id="block-a"] tr:last-child .guru-ref');
+    await page.waitForSelector('.guru-page[data-section="drills"]');
+    assert(await page.$eval('.guru-item.guru-focus', (e) => e.dataset.id) === 'drill-2', 'Block A, 40–45 jumps to Drill 2');
+
+    // Answers hidden until R.
+    await page.click('.guru-tabs [data-sec="grammar"]');
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    assert(await page.$eval('.guru-key', (e) => e.hidden), 'answers are hidden at first');
+    await page.keyboard.press('r');
+    assert(!(await page.$eval('.guru-key', (e) => e.hidden)), 'R shows the answers');
+    assert(await noSideways(page), 'phone: grammar has no sideways scrolling');
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await shot(page, 'phone-03-grammar-answers.png');
+    await page.click('.guru-answers');
+    assert(await page.$eval('.guru-key', (e) => e.hidden), 'the button hides them again');
+
+    // Every section renders on the phone with no sideways scrolling.
+    for (const s of tabs) {
+      await page.click(`.guru-tabs [data-sec="${s}"]`);
+      await page.waitForSelector(`.guru-page[data-section="${s}"] .guru-item`);
+      assert(await noSideways(page), `phone: ${s} has no sideways scrolling`);
+    }
+    await page.click('.guru-tabs [data-sec="conversation"]');
+    await page.waitForSelector('.guru-page[data-section="conversation"]');
+    await shot(page, 'phone-04-conversation.png');
+
+    const after = await idbAll(page);
+    assert(before === after, 'nothing in IndexedDB changed (learner state, teacher setting, slots)');
+    await page.close();
+  }
+
+  // ---- 3. TV, keys and clicker ----
+  for (const [w, hgt, theme, palette] of [[1920, 1080, 'light', 'kancil'], [1280, 720, 'dark', 'rebel']]) {
+    const page = await browser.newPage({ viewport: { width: w, height: hgt }, deviceScaleFactor: w === 1920 ? 1 : 2 });
+    page.on('pageerror', (e) => errors.push(e.message));
+    await seed(page, learner(), TEACHER, theme, palette);
+    await page.waitForSelector('.launcher');
+    const before = await idbAll(page);
+    await page.goto(BASE + '#/guru/1');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    const tag = `tv-${w}x${hgt}-${palette}-${theme}`;
+    assert(await noSideways(page), `${tag}: no sideways scrolling`);
+    await shot(page, `${tag}-01-plan.png`);
+    const items = (await page.$$('.guru-item')).length;
+    for (let i = 0; i < items; i++) await page.keyboard.press('ArrowRight');
+    assert(await page.$eval('.guru-item.guru-focus', (e) => e.dataset.id) === 'plan-notes', `${tag}: → walks the plan items to the last one`);
+    await page.keyboard.press('PageDown');
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    assert(true, `${tag}: PageDown after the last item moves on to the next section`);
+    await page.keyboard.press('PageUp');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    assert(await page.$eval('.guru-item.guru-focus', (e) => e.dataset.id) === 'plan-notes', `${tag}: PageUp at the first item goes back to the last item of the previous section`);
+    await page.goto(BASE + '#/guru/1/drills');
+    await page.waitForSelector('.guru-page[data-section="drills"]');
+    await page.keyboard.press('r');
+    await page.keyboard.press('ArrowRight');
+    assert(!(await page.$eval('.guru-ans', (e) => e.hidden)), `${tag}: R shows the drill answers`);
+    assert(await noSideways(page), `${tag}: drills have no sideways scrolling`);
+    await shot(page, `${tag}-02-drill-answers.png`);
+    await page.keyboard.press('r');
+    await page.goto(BASE + '#/guru/1/listening');
+    await page.waitForSelector('.guru-page[data-section="listening"]');
+    await page.keyboard.press('h');
+    await page.waitForFunction(() => document.querySelector('.guru-tabs [data-sec="listening"]') && /五つの場所/.test(document.querySelector('.guru-body').textContent));
+    assert(true, `${tag}: H switches the teacher text to Japanese`);
+    await page.click('.guru-script summary');
+    await shot(page, `${tag}-03-listening-ja.png`);
+    await page.keyboard.press('h');
+    const after = await idbAll(page);
+    assert(before === after, `${tag}: nothing in IndexedDB changed`);
+    await page.close();
+  }
+
+  await browser.close();
+  assert(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
+  console.log('guru e2e passed');
+})().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

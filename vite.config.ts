@@ -44,6 +44,33 @@ function contentPlugin(): Plugin {
   };
 }
 
+/**
+ * virtual:katakata-guru — every *live* teacher-material file under content/guru (the Guru area in teacher mode). Imported
+ * lazily (import()), so it is its own chunk: learners never download it until a teacher opens Guru, and the service worker
+ * precaches it like every other built file.
+ */
+function guruPlugin(): Plugin {
+  const id = 'virtual:katakata-guru';
+  const resolved = '\0' + id;
+  return {
+    name: 'katakata-guru',
+    resolveId(source) {
+      return source === id ? resolved : null;
+    },
+    load(source) {
+      if (source !== resolved) return null;
+      const files = walk(join(root, 'content', 'guru')).filter((f) => f.endsWith('.json')).sort();
+      const guru = [];
+      for (const f of files) {
+        this.addWatchFile(f);
+        const g = JSON.parse(readFileSync(f, 'utf8'));
+        if (g.status === 'live') guru.push(g);
+      }
+      return `export const guru = ${JSON.stringify(guru)};\n`;
+    },
+  };
+}
+
 /** Writes dist/sw.js with a precache list of every built file (offline after first visit). */
 function serviceWorkerPlugin(): Plugin {
   let outDir = 'dist';
@@ -76,7 +103,7 @@ const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 export default defineConfig({
   base: './',
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
-  plugins: [contentPlugin(), serviceWorkerPlugin()],
+  plugins: [contentPlugin(), guruPlugin(), serviceWorkerPlugin()],
   build: {
     target: 'es2020',
     rollupOptions: {

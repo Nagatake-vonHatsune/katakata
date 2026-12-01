@@ -1,0 +1,1400 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "katakata.guru/1",
+  "title": "Kata-Kata teacher material (Guru) for one chapter",
+  "description": "content/guru/<lang>/cNN.json. Classroom material ported from Cikgu Sensai (frozen 30 Nov 2026). Malay rules: a field named `ms` (and every entry of `gap_key`) is Malay only; in every other string, Malay is wrapped in «…» and a root or standard form named in a card note in ‹…›. tools/guru-check.mjs checks every Malay span at the chapter, after the core packs of chapters 1 to N, with every check blocking. Japanese (`ja`) is a draft until `ja_review` is `reviewed`. A chapter taught as several units (2A, 2B …) tags blocks and components with `unit`. Kept print-friendly: plain ordered data, no layout, numbering comes from the order.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "lang",
+    "id",
+    "chapter",
+    "status",
+    "ja_review",
+    "source",
+    "title",
+    "goal",
+    "plan",
+    "grammar",
+    "examples",
+    "drills",
+    "conversations",
+    "listening",
+    "reading",
+    "writing",
+    "review",
+    "tasks",
+    "culture",
+    "tests",
+    "skills"
+  ],
+  "properties": {
+    "schema": {
+      "const": "katakata.guru/1"
+    },
+    "lang": {
+      "const": "ms"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^g\\d\\d$"
+    },
+    "chapter": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 18
+    },
+    "status": {
+      "enum": [
+        "live",
+        "draft"
+      ]
+    },
+    "ja_review": {
+      "enum": [
+        "pending",
+        "reviewed"
+      ],
+      "description": "pending: every ja string is a draft for native review (the Guru screen says so)."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repo",
+        "commit",
+        "files"
+      ],
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "minLength": 7
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "title": {
+      "$ref": "#/$defs/text"
+    },
+    "genre": {
+      "$ref": "#/$defs/text"
+    },
+    "goal": {
+      "$ref": "#/$defs/text",
+      "description": "The chapter's can-do goal."
+    },
+    "scene": {
+      "$ref": "#/$defs/text"
+    },
+    "plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "blocks"
+      ],
+      "properties": {
+        "before_after": {
+          "$ref": "#/$defs/texts"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/block"
+          }
+        },
+        "listen_for": {
+          "$ref": "#/$defs/texts"
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "units": {
+          "type": "array",
+          "description": "The chapter's Cikgu Sensai units in order, when it has more than one.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "goal"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^\\d{1,2}[A-C]?$",
+                "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "goal": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "opener": {
+      "$ref": "#/$defs/sheet"
+    },
+    "grammar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "points",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "$ref": "#/$defs/blockId"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "label"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/pointId"
+              },
+              "label": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "notes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "frame",
+              "qa",
+              "note"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/cid"
+              },
+              "frame": {
+                "$ref": "#/$defs/frameId"
+              },
+              "points": {
+                "$ref": "#/$defs/points"
+              },
+              "qa": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "a",
+                    "b"
+                  ],
+                  "properties": {
+                    "a": {
+                      "$ref": "#/$defs/ms"
+                    },
+                    "b": {
+                      "$ref": "#/$defs/ms"
+                    }
+                  }
+                }
+              },
+              "note": {
+                "$ref": "#/$defs/text"
+              },
+              "contrast": {
+                "$ref": "#/$defs/text"
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "^\\d{1,2}[A-C]?$",
+                "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+              }
+            }
+          }
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    },
+    "examples": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "groups"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "$ref": "#/$defs/blockId"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "points": {
+          "$ref": "#/$defs/points"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "items"
+            ],
+            "properties": {
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "card",
+                    "ms"
+                  ],
+                  "properties": {
+                    "card": {
+                      "$ref": "#/$defs/cardId"
+                    },
+                    "ms": {
+                      "$ref": "#/$defs/ms"
+                    },
+                    "label": {
+                      "$ref": "#/$defs/text"
+                    }
+                  }
+                }
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "^\\d{1,2}[A-C]?$",
+                "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+              }
+            }
+          }
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    },
+    "drills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/drill"
+      }
+    },
+    "listening": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "script",
+          "questions"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "read": {
+            "$ref": "#/$defs/text",
+            "description": "How the teacher reads the script (no audio)."
+          },
+          "script": {
+            "$ref": "#/$defs/lines"
+          },
+          "before": {
+            "$ref": "#/$defs/texts"
+          },
+          "questions": {
+            "$ref": "#/$defs/qas"
+          },
+          "after": {
+            "$ref": "#/$defs/texts"
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "reading": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "text",
+          "questions"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "type": {
+            "type": "string"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "text": {
+            "$ref": "#/$defs/passage"
+          },
+          "questions": {
+            "$ref": "#/$defs/qas"
+          },
+          "write": {
+            "$ref": "#/$defs/writeTasks"
+          },
+          "check": {
+            "$ref": "#/$defs/text"
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "writing": {
+      "type": "array",
+      "description": "Stand-alone writing blocks (Stage 1 skills blocks: units 2B, 3C, 5, 7).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "tasks"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "goal": {
+            "$ref": "#/$defs/text"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "sections": {
+            "$ref": "#/$defs/sections"
+          },
+          "tasks": {
+            "$ref": "#/$defs/writeTasks"
+          },
+          "check": {
+            "$ref": "#/$defs/text"
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "array",
+      "description": "Review blocks (Stage 1: after units 3A, 4B, 6; the stage review).",
+      "items": {
+        "$ref": "#/$defs/sheet"
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "cards",
+          "criteria"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "type": {
+            "type": "string"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "cards": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "role",
+                "brief"
+              ],
+              "properties": {
+                "role": {
+                  "$ref": "#/$defs/text"
+                },
+                "brief": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          },
+          "change": {
+            "$ref": "#/$defs/text"
+          },
+          "criteria": {
+            "$ref": "#/$defs/texts"
+          },
+          "sample": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "culture": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "en",
+          "sources"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "en": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "ja": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Named sources for every claim: Kata-Kata cards, ledger rows, or a named work (with where it says so).",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "$ref": "#/$defs/text"
+                },
+                "cards": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/cardId"
+                  }
+                },
+                "ledger": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^L-\\d{4}$"
+                  }
+                },
+                "where": {
+                  "type": "string",
+                  "description": "Edition, page or URL of a named work."
+                }
+              }
+            }
+          },
+          "source_note": {
+            "$ref": "#/$defs/text"
+          },
+          "prompt": {
+            "$ref": "#/$defs/text"
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "description": "Skills blocks (Stage 1: pronunciation in chapter 1).",
+      "items": {
+        "$ref": "#/$defs/sheet"
+      }
+    },
+    "fast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "goals",
+        "core",
+        "patterns",
+        "steps"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "const": "Fast"
+        },
+        "minutes": {
+          "const": 45
+        },
+        "points": {
+          "$ref": "#/$defs/points"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "goals": {
+          "$ref": "#/$defs/texts"
+        },
+        "core": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/cardId"
+          }
+        },
+        "core_note": {
+          "$ref": "#/$defs/text"
+        },
+        "patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "frame",
+              "examples"
+            ],
+            "properties": {
+              "frame": {
+                "$ref": "#/$defs/frameId"
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ms"
+                }
+              }
+            }
+          }
+        },
+        "remember": {
+          "$ref": "#/$defs/text"
+        },
+        "model": {
+          "$ref": "#/$defs/lines"
+        },
+        "task": {
+          "$ref": "#/$defs/texts"
+        },
+        "self_check": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "guide": {
+          "$ref": "#/$defs/texts"
+        },
+        "steps": {
+          "$ref": "#/$defs/steps"
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    },
+    "conversations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "model",
+          "gapped",
+          "gap_key",
+          "changed"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "frames": {
+            "$ref": "#/$defs/frames"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "setting": {
+            "$ref": "#/$defs/text"
+          },
+          "model": {
+            "$ref": "#/$defs/lines"
+          },
+          "gapped": {
+            "$ref": "#/$defs/lines"
+          },
+          "gap_key": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/ms"
+            },
+            "description": "Malay, in gap order; filling the gaps must give the model lines."
+          },
+          "changed": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "setting",
+              "lines"
+            ],
+            "properties": {
+              "setting": {
+                "$ref": "#/$defs/text"
+              },
+              "lines": {
+                "$ref": "#/$defs/lines"
+              },
+              "then": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    },
+    "tests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "items"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/cid"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "block": {
+            "$ref": "#/$defs/blockId"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "points": {
+            "$ref": "#/$defs/points"
+          },
+          "explain": {
+            "$ref": "#/$defs/text"
+          },
+          "reading_text": {
+            "$ref": "#/$defs/passage"
+          },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "sub_type",
+                "prompt",
+                "answer"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Z]\\d+$"
+                },
+                "sub_type": {
+                  "enum": [
+                    "listening",
+                    "words",
+                    "grammar",
+                    "reading",
+                    "speaking",
+                    "writing"
+                  ]
+                },
+                "prompt": {
+                  "type": "string"
+                },
+                "read": {
+                  "$ref": "#/$defs/ms",
+                  "description": "What the teacher reads aloud (listening items)."
+                },
+                "answer": {
+                  "type": "string"
+                },
+                "cards": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/cardId"
+                  },
+                  "description": "Words actually tested."
+                },
+                "points": {
+                  "$ref": "#/$defs/points"
+                }
+              }
+            }
+          },
+          "self_check": {
+            "$ref": "#/$defs/texts"
+          },
+          "key": {
+            "$ref": "#/$defs/texts"
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^\\d{1,2}[A-C]?$",
+            "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ja": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Prose in English, with a Japanese draft when the source has one. Malay inside is wrapped in «…»."
+    },
+    "texts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "ms": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Malay only. ___ marks a gap."
+    },
+    "cid": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "blockId": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "P",
+        "W",
+        "R",
+        "Fast"
+      ]
+    },
+    "pointId": {
+      "type": "string",
+      "pattern": "^ms-c\\d\\d-g\\d\\d$"
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pointId"
+      }
+    },
+    "frameId": {
+      "type": "string",
+      "pattern": "^ms-c\\d\\d-f\\d\\d$"
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/frameId"
+      }
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^ms-"
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to",
+        "do"
+      ],
+      "properties": {
+        "from": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "to": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "do": {
+          "$ref": "#/$defs/text"
+        },
+        "ref": {
+          "$ref": "#/$defs/cid",
+          "description": "The component this step uses."
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/step"
+      },
+      "description": "Minutes from 0, back to back, ending at the block's minutes."
+    },
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "goal",
+        "minutes",
+        "steps"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/blockId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "goal": {
+          "$ref": "#/$defs/text"
+        },
+        "minutes": {
+          "const": 45
+        },
+        "steps": {
+          "$ref": "#/$defs/steps"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    },
+    "line": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "speaker",
+            "ms"
+          ],
+          "properties": {
+            "speaker": {
+              "type": "string"
+            },
+            "ms": {
+              "$ref": "#/$defs/ms"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cue"
+          ],
+          "properties": {
+            "cue": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      ]
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/line"
+      }
+    },
+    "passage": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ms"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "ms": {
+            "$ref": "#/$defs/ms"
+          }
+        }
+      }
+    },
+    "qas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "q",
+          "a"
+        ],
+        "properties": {
+          "q": {
+            "type": "string"
+          },
+          "a": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "writeTasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "task",
+          "model"
+        ],
+        "properties": {
+          "task": {
+            "$ref": "#/$defs/text"
+          },
+          "lines": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Writing lines to print."
+          },
+          "model": {
+            "$ref": "#/$defs/ms"
+          }
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt"
+      ],
+      "properties": {
+        "cue": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "answer": {
+          "type": "string"
+        }
+      }
+    },
+    "drill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "title",
+        "parts"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "type": {
+          "enum": [
+            "repeat",
+            "substitute",
+            "transform",
+            "question and answer",
+            "question-word choice",
+            "question-word set",
+            "free",
+            "markers",
+            "composition"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "$ref": "#/$defs/blockId"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "points": {
+          "$ref": "#/$defs/points"
+        },
+        "frames": {
+          "$ref": "#/$defs/frames"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "heading",
+              "items"
+            ],
+            "properties": {
+              "heading": {
+                "$ref": "#/$defs/text"
+              },
+              "setup": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/item"
+                }
+              }
+            }
+          }
+        },
+        "then": {
+          "$ref": "#/$defs/text"
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "heading",
+          "lines"
+        ],
+        "properties": {
+          "heading": {
+            "$ref": "#/$defs/text"
+          },
+          "lines": {
+            "$ref": "#/$defs/texts"
+          }
+        }
+      }
+    },
+    "sheet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "sections"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "$ref": "#/$defs/blockId"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "points": {
+          "$ref": "#/$defs/points"
+        },
+        "goal": {
+          "$ref": "#/$defs/text"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "sections": {
+          "$ref": "#/$defs/sections"
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^\\d{1,2}[A-C]?$",
+          "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        }
+      }
+    }
+  }
+}

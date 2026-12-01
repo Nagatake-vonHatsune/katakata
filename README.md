@@ -34,6 +34,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | Points (speed bonus, combo, personal bests; never subtracted) and the 60-second Laju! ⏱️ round | `src/core/score.ts`, `src/views/points.ts`, `src/views/laju.ts` |
 | Colour palettes (Kancil Green, First Sound Cyan, Royal Red Gold, Rebel Blue) and text size S–XL | `src/views/settings.ts`, `src/styles.css` |
 | 🎓 Teacher mode (Settings): projector layout, class launcher, teacher-paced slides with keys and clicker, class runs that never change learner data ([guide](docs/teacher-guide.md), [keys](docs/teacher-mode-keys.md)) | `src/core/teacher.ts`, `src/core/classroom.ts`, `src/views/classroom.ts`, `src/views/teacher.ts` |
+| 📘 Guru (teacher mode): each chapter's class material from Cikgu Sensai (lesson plan, grammar, drills, conversation, listening, reading and writing, tasks, culture, unit test), open for every chapter, never touching learner data | `content/guru/`, `src/core/guru.ts`, `src/views/guru.ts`, `tools/guru-check.mjs` |
 | 💾 Memory cards (savefile), 📄 progress reports (HTML), the mistake log, 👥 student slots (teacher mode) | `src/core/savefile.ts`, `src/core/progressreport.ts`, `src/core/mistakes.ts`, `src/core/slots.ts`, `src/views/memorycard.ts`, `src/views/students.ts` |
 
 Also in: Japanese-first UI with an English toggle, やり方 cards and a `?` button on every activity,
@@ -78,6 +79,13 @@ affix_tag, note, links[], scene, chapter, image`.
   rows placed «ChN (extension)» and the hand-written `content/source/stretch/xNN.json`; shipped through `live_stretch` in
   `tools/import-overrides.json`. ⚡ 1 to 18 exist (⚡ 4 pilot, 15 Nov 2026; 1 to 3 and 5 to 9 Build B1, 10 to 18 Build B2, 17 Nov 2026; Sam's fixes and a new ⚡ 17 dialogue in Build B3; ⚡ 18 is a harder review with no cards, done when every frame is built and its dialogue passed). A ⚡ dialogue line may carry a usage note (`note`, `note_ja`), shown directly under its own line. The guard checks a ⚡ pack at its chapter with only its own
   extension rows placed, every check blocking; core packs read extension rows as no row. See [docs/BUILD-A-report.md](docs/BUILD-A-report.md), [docs/BUILD-B1-report.md](docs/BUILD-B1-report.md), [docs/BUILD-B2-report.md](docs/BUILD-B2-report.md) and [docs/BUILD-B3-report.md](docs/BUILD-B3-report.md).
+- **Guru (teacher material):** `content/guru/ms/cNN.json`, one file per chapter, validated against
+  `content/schema/guru.schema.json` and checked by `tools/guru-check.mjs` inside `npm run content:check`: links to cards, frames
+  and grammar points at or before the chapter, 45-minute blocks, the gapped conversation against its model, and every Malay
+  string at its chapter with every stage-rule check blocking (Malay is an `ms` field or a «…» span; ‹…› mentions need a source in
+  `content/guru/mentions.json`). Ported from Cikgu Sensai (frozen 30 Nov 2026); chapter 1 is done
+  ([port notes](docs/guru-c01-port.md)), chapters 2 to 18 follow [docs/guru-template.md](docs/guru-template.md). Bundled as a lazy
+  chunk (`virtual:katakata-guru`). The shared stage rules now live here (see [AGENTS.md](AGENTS.md)).
 - Recorded audio (plan B for phones without a Malay voice): `public/audio/ms/<card-id>.mp3`
 
 **All Japanese text (glosses, frame meanings, scene titles, interface) is a Claude draft and needs a native check before students see it. The Malay interface (`i18n/ms.json`) and the v3/v4 scenes are Claude drafts too.**
@@ -100,6 +108,7 @@ node tests/e2e/fun.cjs     # points, Laju!, palettes, text size
 node tests/e2e/nombor.cjs  # Nombor & Masa (screenshots to docs/nombor-masa/)
 node tests/e2e/teacher.cjs # teacher mode (screenshots to docs/teacher-mode/)
 node tests/e2e/cards.cjs   # memory cards, slots, reports, Teacher Desk (screenshots to docs/teacher-mode/cards/)
+node tests/e2e/guru.cjs    # the Guru area: phone and TV, keys, answers, no learner data touched (screenshots to docs/guru/)
 node tests/e2e/stretch.cjs # 🔥 checkpoints, the 60 % dialogue rule, ⚡ soon, every ⚡ stage (screenshots to docs/stretch-stage/)
 ```
 

@@ -1,0 +1,2845 @@
+{
+ "schema": "katakata.guru/1",
+ "lang": "ms",
+ "id": "g01",
+ "chapter": 1,
+ "status": "live",
+ "ja_review": "pending",
+ "source": {
+  "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+  "commit": "53c89c9",
+  "files": [
+   "suite/ms_c01.py",
+   "suite/fast.py (chapter1)"
+  ],
+  "note": "Ported 30 Nov 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c01-port.md)."
+ },
+ "title": {
+  "en": "Greetings, titles, asking after someone, leave-taking",
+  "ja": "あいさつ・敬称・様子をたずねる・別れ"
+ },
+ "genre": {
+  "en": "Social life",
+  "ja": "社会生活"
+ },
+ "goal": {
+  "en": "Greet by time of day, use titles, ask after someone and take leave.",
+  "ja": "時間帯に合わせてあいさつし、敬称を使い、様子をたずね、別れのあいさつができる。"
+ },
+ "scene": {
+  "en": "«Encik» Tanaka starts work at an office in Kuala Lumpur. On his first day he greets «Puan» Aini at reception, meets «Cik» Mei Ling and «Encik» Rahman, thanks a «Kakak» at the food stall and says goodbye to the «Pak cik» at the door.",
+  "ja": "田中さんはクアラルンプールの会社で働き始めます。初日、受付のアイニさんにあいさつし、メイリンさんとラーマンさんに会い、屋台の店員さんにお礼を言い、帰りに門の警備員さんにあいさつします。"
+ },
+ "plan": {
+  "before_after": [
+   {
+    "en": "Before Block A: learners do Kata-Kata Sedia Kelas c01 (frames ms-c01-f01, f02) and send Tanya Cikgu questions."
+   },
+   {
+    "en": "After Block B: the whole chapter 1 deck with spaced review. After Block D: preview Sedia Kelas c02 (chapter 2)."
+   },
+   {
+    "en": "Self-study planning figure: about 3 hours of Kata-Kata for this unit. Hanashishou starts at A2; there is no A1 scene yet."
+   },
+   {
+    "en": "Audio: teacher-read scripts only (charter section 11)."
+   }
+  ],
+  "blocks": [
+   {
+    "id": "A",
+    "title": {
+     "en": "Words and patterns"
+    },
+    "goal": {
+     "en": "I can greet people at the right time of day and use the right title.",
+     "ja": "時間帯に合ったあいさつをして、正しい敬称が使える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall (Opener): \"Say every Malay greeting you know.\" Expected: «Selamat pagi», «Terima kasih»."
+      },
+      "ref": "opener"
+     },
+     {
+      "from": 5,
+      "to": 10,
+      "do": {
+       "en": "Tanya Cikgu: answer the questions sent from Kata-Kata."
+      }
+     },
+     {
+      "from": 10,
+      "to": 20,
+      "do": {
+       "en": "Vocabulary: say a time or a person; learners answer with the greeting or title (key on the vocabulary sheet)."
+      },
+      "ref": "examples"
+     },
+     {
+      "from": 20,
+      "to": 40,
+      "do": {
+       "en": "Patterns 1 to 5: model each A line; the class gives the B line; then pairs. Ask \"Who says «Selamat jalan»?\" Expected: the one who stays."
+      },
+      "ref": "grammar"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "First substitutions: Drill 2, items 1 to 4, orally."
+      },
+      "ref": "drill-2"
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "title": {
+     "en": "Drills and conversation"
+    },
+    "goal": {
+     "en": "I can ask how someone is, answer, and return the question.",
+     "ja": "相手の様子をたずね、答え、同じ質問を返せる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: \"It is 1 pm. Greet «Cik» Mei Ling.\" Expected: «Selamat tengah hari, Cik Mei Ling.»"
+      }
+     },
+     {
+      "from": 5,
+      "to": 25,
+      "do": {
+       "en": "Drill ladder in order: 1 pattern table, 2 substitution, 3 transformation, 4 question and answer, 5 question-word choice, 6 short dialogues."
+      },
+      "ref": "drill-1"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "do": {
+       "en": "Model conversation: read, then the gapped version with books closed on the model, then the variant."
+      },
+      "ref": "conversation"
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Pair rehearsal: play the model with your own names."
+      },
+      "ref": "conversation"
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "title": {
+     "en": "Listening and task"
+    },
+    "goal": {
+     "en": "I can follow short greetings when I hear them and read greeting messages.",
+     "ja": "短いあいさつを聞いて分かり、あいさつのメッセージが読める。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: \"Return the question to «Puan» Aini.\" Expected: «Khabar baik, terima kasih. Puan pula?»"
+      }
+     },
+     {
+      "from": 5,
+      "to": 20,
+      "do": {
+       "en": "Listening: before task; read each scene twice (script on the listening key); while task; after task."
+      },
+      "ref": "listening-1"
+     },
+     {
+      "from": 20,
+      "to": 30,
+      "do": {
+       "en": "Reading and writing: messages, six questions, then the reply and the 8 pm message."
+      },
+      "ref": "reading-1"
+     },
+     {
+      "from": 30,
+      "to": 45,
+      "do": {
+       "en": "Task: role cards A and B; announce the change at minute 38; check the success criteria."
+      },
+      "ref": "task-1"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "title": {
+     "en": "Review and test"
+    },
+    "goal": {
+     "en": "I can check my greetings and leave-taking in a short test and say what I can do.",
+     "ja": "小テストであいさつと別れの表現を確かめ、できることが言える。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 15,
+      "do": {
+       "en": "Mixed review: cumulative question-word drill (all six items); then pairs greet at four times of day."
+      },
+      "ref": "drill-qw"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Chapter test, items L1 to R4 (read listening items twice)."
+      },
+      "ref": "test"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Self-check and feedback: go through the key together; learners note one item to recycle."
+      },
+      "ref": "test"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Preview Kata-Kata Sedia Kelas c02 (pronouns, names, who and where)."
+      }
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "title": {
+     "en": "Scene"
+    },
+    "goal": {
+     "en": "I can act out a first-day greeting scene and handle a change of plan.",
+     "ja": "初出勤のあいさつ場面を演じ、予定の変更に対応できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall: \"Take your leave from «Puan» Aini.\" Expected: «Maaf, Puan. Saya minta diri dulu. Jumpa esok!»"
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Scene listening: run the chapter 1 Dialogue from the class launcher (the scenario \"First day at the office\", lines ms-c01-s01 to s10), or read it aloud. The Dunia scene \"Greetings at the office\" (pejabat-salam) is word practice for self-study, not a dialogue."
+      }
+     },
+     {
+      "from": 15,
+      "to": 30,
+      "do": {
+       "en": "Role-play the scene in threes (Tanaka, «Puan» Aini, narrator for the time change)."
+      }
+     },
+     {
+      "from": 30,
+      "to": 40,
+      "do": {
+       "en": "Free variation: change the time, the people and the reason for leaving."
+      }
+     },
+     {
+      "from": 40,
+      "to": 45,
+      "do": {
+       "en": "Culture note (or set it as homework). No Hanashishou link at A1."
+      },
+      "ref": "culture-1"
+     }
+    ]
+   },
+   {
+    "id": "P",
+    "title": {
+     "en": "Pronunciation and spelling"
+    },
+    "goal": {
+     "en": "I can read greetings aloud using Malay spelling rules.",
+     "ja": "つづりのルールを使ってあいさつを音読できる。"
+    },
+    "minutes": 45,
+    "steps": [
+     {
+      "from": 0,
+      "to": 5,
+      "do": {
+       "en": "Recall greetings."
+      }
+     },
+     {
+      "from": 5,
+      "to": 15,
+      "do": {
+       "en": "Vowels, including the two sounds of e."
+      },
+      "ref": "pronunciation"
+     },
+     {
+      "from": 15,
+      "to": 25,
+      "do": {
+       "en": "Consonants: c, ng, kh, final k, r and l."
+      },
+      "ref": "pronunciation"
+     },
+     {
+      "from": 25,
+      "to": 35,
+      "do": {
+       "en": "Read-aloud lists in pairs."
+      },
+      "ref": "pronunciation"
+     },
+     {
+      "from": 35,
+      "to": 45,
+      "do": {
+       "en": "Dictation of eight words (key on the pronunciation sheet)."
+      },
+      "ref": "pronunciation"
+     }
+    ]
+   }
+  ],
+  "listen_for": [
+   {
+    "en": "Title before the name; no «Tanaka Encik». «pun» after the word. «Selamat jalan» from the person staying."
+   },
+   {
+    "en": "Final k as a catch, not a full く: «baik», «tidak». No vowel added after final consonants: «Encik», not \"enchiku\"."
+   },
+   {
+    "en": "Spoken «tak» only after «tidak» has been taught, and always labelled spoken."
+   }
+  ],
+  "key": [
+   {
+    "en": "Answer keys are on each component's teacher page. This plan follows the block timings in charter section 6."
+   },
+   {
+    "en": "All Japanese in this unit is a draft awaiting native review."
+   }
+  ]
+ },
+ "opener": {
+  "id": "opener",
+  "title": {
+   "en": "Chapter opener",
+   "ja": "導入"
+  },
+  "block": "A",
+  "minutes": 5,
+  "points": [
+   "ms-c01-g02",
+   "ms-c01-g03"
+  ],
+  "explain": {
+   "en": "Read the goals and the scene, then recall any Malay greetings you already know.",
+   "ja": "この課の目標と場面を確認し、知っているあいさつを思い出します。"
+  },
+  "sections": [
+   {
+    "heading": {
+     "en": "Recall (5 min)",
+     "ja": "思い出そう（5分）"
+    },
+    "lines": [
+     {
+      "en": "There is no earlier chapter. Before class you met this chapter in Kata-Kata (Sedia Kelas set c01).",
+      "ja": "前のレッスンはありません。授業前に Kata-Kata（Sedia Kelas c01）でこの課の単語を見ています。"
+     },
+     {
+      "en": "1. Close your notes. Say every Malay greeting you remember. Your partner counts them.",
+      "ja": "ノートを閉じて、覚えているあいさつを全部言いましょう。"
+     },
+     {
+      "en": "2. Which greeting fits 8 am? Which fits 9 pm? Say them.",
+      "ja": "朝8時と夜9時のあいさつはどれですか。"
+     },
+     {
+      "en": "3. Write one question you want to ask (Tanya Cikgu): ____________________"
+     }
+    ]
+   },
+   {
+    "heading": {
+     "en": "Self-study",
+     "ja": "自習"
+    },
+    "lines": [
+     {
+      "en": "Before class: Kata-Kata Sedia Kelas set c01 (frames ms-c01-f01 and f02).",
+      "ja": "授業前：Kata-Kata の Sedia Kelas c01。"
+     },
+     {
+      "en": "After class: the whole Kata-Kata chapter 1 deck with spaced review. Planning figure: about 3 hours of Kata-Kata per unit.",
+      "ja": "授業後：第1章のカード全部を復習。目安は1ユニット約3時間。"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "No fixed answers. Expected recall: «Selamat pagi» (8 am), «Selamat malam» (9 pm); possibly «Apa khabar?», «Terima kasih»."
+   },
+   {
+    "en": "Collect Tanya Cikgu questions for Block A, minutes 5 to 10."
+   }
+  ]
+ },
+ "grammar": {
+  "id": "grammar",
+  "title": {
+   "en": "Pattern and grammar focus",
+   "ja": "文型と文法"
+  },
+  "block": "A",
+  "minutes": 20,
+  "explain": {
+   "en": "Five sentence patterns from Kata-Kata, each with question-and-answer examples. Read the examples in pairs first, then the explanation.",
+   "ja": "五つの文型を、例の質問と答えで練習します。先にペアで例を読み、そのあと説明を読みましょう。"
+  },
+  "points": [
+   {
+    "id": "ms-c01-g02",
+    "label": {
+     "en": "Time-of-day greetings: «Selamat pagi», «tengah hari», «petang», «malam»"
+    }
+   },
+   {
+    "id": "ms-c01-g03",
+    "label": {
+     "en": "Titles before names; a title as polite \"you\""
+    }
+   },
+   {
+    "id": "ms-c01-g04",
+    "label": {
+     "en": "Asking after someone: «Apa khabar?», «pula», «pun»"
+    }
+   },
+   {
+    "id": "ms-c01-g05",
+    "label": {
+     "en": "Thanks, apology and polite attention; «ya» and «tidak»"
+    }
+   },
+   {
+    "id": "ms-c01-g06",
+    "label": {
+     "en": "Taking leave: «minta diri dulu», «Jumpa» ___, «Selamat jalan» / «Selamat tinggal»"
+    }
+   },
+   {
+    "id": "ms-c01-g07",
+    "label": {
+     "en": "Malay spelling and sounds"
+    }
+   },
+   {
+    "id": "ms-c01-g08",
+    "label": {
+     "en": "Standard and spoken forms («tidak» / «tak»)"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "pattern-1",
+    "frame": "ms-c01-f01",
+    "points": [
+     "ms-c01-g02",
+     "ms-c01-g03"
+    ],
+    "qa": [
+     {
+      "a": "Selamat pagi, Puan Aini.",
+      "b": "Selamat pagi, Encik Tanaka."
+     },
+     {
+      "a": "Selamat tengah hari, Cik Mei Ling.",
+      "b": "Selamat tengah hari, Encik Rahman."
+     },
+     {
+      "a": "Selamat petang, Pak cik.",
+      "b": "Selamat petang, Encik."
+     },
+     {
+      "a": "Selamat malam, Mak cik.",
+      "b": "Selamat malam."
+     },
+     {
+      "a": "Selamat datang, Encik Tanaka!",
+      "b": "Terima kasih, Puan."
+     }
+    ],
+    "note": {
+     "en": "«Selamat» plus a time word makes a greeting: «pagi» (morning), «tengah hari» (around midday), «petang» (mid-afternoon to dusk), «malam» (night). Add a title and then the name. A title alone is also polite: «Selamat pagi, Puan.»",
+     "ja": "«Selamat» に時間帯の語をつけるとあいさつになります。«pagi»（朝）、«tengah hari»（昼ごろ）、«petang»（午後〜夕方）、«malam»（夜）。そのあとに敬称と名前を言います。敬称だけでも丁寧です：«Selamat pagi, Puan.»"
+    },
+    "contrast": {
+     "en": "Titles work like さん, but they come before the name: «Encik» Tanaka. «Selamat malam» covers both こんばんは and おやすみなさい. こんにちは is split in two: «Selamat tengah hari» around midday, «Selamat petang» later.",
+     "ja": "敬称はさんに似ていますが、名前の前に来ます。«Selamat malam» は「こんばんは」と「おやすみなさい」の両方です。「こんにちは」は二つに分かれます：昼ごろは «Selamat tengah hari»、午後は «Selamat petang»。"
+    }
+   },
+   {
+    "id": "pattern-2",
+    "frame": "ms-c01-f02",
+    "points": [
+     "ms-c01-g04"
+    ],
+    "qa": [
+     {
+      "a": "Apa khabar, Encik Tanaka?",
+      "b": "Khabar baik, terima kasih."
+     },
+     {
+      "a": "Apa khabar, Puan Aini?",
+      "b": "Baik, terima kasih."
+     },
+     {
+      "a": "Apa khabar, Pak cik?",
+      "b": "Baik. Terima kasih."
+     },
+     {
+      "a": "Selamat pagi, Kakak. Apa khabar?",
+      "b": "Khabar baik."
+     }
+    ],
+    "note": {
+     "en": "«Apa khabar?» (literally \"what news?\") asks how someone is. Answer «Khabar baik» (\"good news\") or just «Baik». Add the title at the end to make it personal.",
+     "ja": "«Apa khabar?»（直訳「どんな便り？」）は相手の様子をたずねます。答えは «Khabar baik»（よい便り）か «Baik» だけでも大丈夫です。最後に敬称をつけると丁寧です。"
+    },
+    "contrast": {
+     "en": "It is close to お元気ですか, but Malaysians use it more widely, for example with someone they have just met.",
+     "ja": "「お元気ですか」に近いですが、初めて会った人にも使えるなど、もっと広く使われます。"
+    }
+   },
+   {
+    "id": "pattern-3",
+    "frame": "ms-c01-f03",
+    "points": [
+     "ms-c01-g03",
+     "ms-c01-g04"
+    ],
+    "qa": [
+     {
+      "a": "Khabar baik, terima kasih. Puan pula?",
+      "b": "Saya pun baik."
+     },
+     {
+      "a": "Baik, terima kasih. Encik pula?",
+      "b": "Baik, terima kasih."
+     },
+     {
+      "a": "Khabar baik. Cik Mei Ling pula?",
+      "b": "Saya pun baik, terima kasih."
+     },
+     {
+      "a": "Saya baik. Pak cik pula?",
+      "b": "Pak cik pun baik."
+     }
+    ],
+    "note": {
+     "en": "«pula» turns the question back to the other person (\"and you?\"). «pun» after a word means \"too\": «Saya pun baik» = I am fine too. Use the person's title, not a word for \"you\". Older speakers often call themselves «Pak cik» or «Mak cik».",
+     "ja": "«pula» は質問を相手に返します（「あなたは？」）。«pun» は語のあとについて「〜も」の意味です：«Saya pun baik»＝私も元気です。「あなた」ではなく相手の敬称を使います。年配の人は自分を «Pak cik»・«Mak cik» と呼ぶことがよくあります。"
+    },
+    "contrast": {
+     "en": "«pun» comes after the word it adds to, just like も: «Saya pun» ≈ 私も. «pula?» ≈ 〜は？ in あなたは？",
+     "ja": "«pun» は「も」と同じく語のあとに来ます：«Saya pun»≈私も。«pula?» は「あなたは？」の「は？」に近いです。"
+    }
+   },
+   {
+    "id": "pattern-4",
+    "frame": "ms-c01-f04",
+    "points": [
+     "ms-c01-g05",
+     "ms-c01-g08"
+    ],
+    "qa": [
+     {
+      "a": "Maaf, tumpang tanya. Encik Tanaka?",
+      "b": "Ya, saya Tanaka."
+     },
+     {
+      "a": "Maaf, tumpang tanya. Puan Aini?",
+      "b": "Tidak. Saya Mei Ling."
+     },
+     {
+      "a": "Maaf, Pak cik. Tumpang tanya.",
+      "b": "Ya?"
+     },
+     {
+      "a": "Maaf, Encik Rahman?",
+      "b": "Ya, saya."
+     },
+     {
+      "a": "Terima kasih, Kakak.",
+      "b": "Sama-sama."
+     }
+    ],
+    "note": {
+     "en": "«Maaf» is \"sorry\" or \"excuse me\". «Tumpang tanya» politely asks to ask something. Confirm with «ya» or deny with «tidak» (spoken: «tak»). Answer thanks with «Sama-sama».",
+     "ja": "«Maaf» は「すみません・ごめんなさい」。«Tumpang tanya» は「ちょっとお尋ねします」。確認は «ya»、否定は «tidak»（話し言葉では «tak»）。お礼には «Sama-sama» で答えます。"
+    },
+    "contrast": {
+     "en": "«Maaf, tumpang tanya» ≈ すみません、ちょっとお尋ねします. But Japanese すみません can also mean thank you; in Malay, thanks is always «terima kasih».",
+     "ja": "«Maaf, tumpang tanya» は「すみません、ちょっとお尋ねします」に近いです。ただし日本語の「すみません」はお礼にも使いますが、マレー語のお礼は必ず «terima kasih» です。"
+    }
+   },
+   {
+    "id": "pattern-5",
+    "frame": "ms-c01-f05",
+    "points": [
+     "ms-c01-g06"
+    ],
+    "qa": [
+     {
+      "a": "Saya minta diri dulu. Jumpa esok!",
+      "b": "Jumpa esok. Selamat jalan!"
+     },
+     {
+      "a": "Maaf, saya minta diri dulu.",
+      "b": "Ya. Jumpa lagi!"
+     },
+     {
+      "a": "Jumpa nanti, Cik Mei Ling.",
+      "b": "Jumpa nanti."
+     },
+     {
+      "a": "Selamat malam, Puan. Jumpa esok.",
+      "b": "Selamat malam. Jaga diri!"
+     },
+     {
+      "a": "Terima kasih, Pak cik. Jumpa lagi!",
+      "b": "Hati-hati, Encik!"
+     }
+    ],
+    "note": {
+     "en": "«Saya minta diri dulu» means \"I will take my leave first\". «Jumpa» + «esok» / «lagi» / «nanti» = see you tomorrow / again / later. «Selamat jalan» is said to the person leaving; «Selamat tinggal» to the person staying, and it sounds final.",
+     "ja": "«Saya minta diri dulu» は「お先に失礼します」。«Jumpa» ＋ «esok»・«lagi»・«nanti»＝また明日・またね・あとで。«Selamat jalan» は出かける人に、«Selamat tinggal» は残る人に言います。«Selamat tinggal» は別れの響きが強い言葉です。"
+    },
+    "contrast": {
+     "en": "«Saya minta diri dulu» ≈ お先に失礼します. Careful: «Selamat jalan» is said by the person staying (≈ いってらっしゃい), not by the one who leaves.",
+     "ja": "«Saya minta diri dulu»≈お先に失礼します。注意：«Selamat jalan» は残る人が言う言葉（≈いってらっしゃい）で、帰る本人は言いません。"
+    }
+   }
+  ],
+  "key": [
+   {
+    "en": "Patterns are Kata-Kata frames ms-c01-f01 to f05, unchanged."
+   },
+   {
+    "en": "Teacher prompts: read each A line; the class answers with the B line, then swap. Then change the time or the title and ask again."
+   },
+   {
+    "en": "Check: pattern 1 time words in order of the day: «pagi», «tengah hari», «petang», «malam»."
+   },
+   {
+    "en": "Check: «Saya pun baik» (not «Pun saya baik»); the title, not a pronoun, returns the question: «Puan pula?»"
+   }
+  ]
+ },
+ "examples": {
+  "id": "examples",
+  "title": {
+   "en": "Vocabulary focus",
+   "ja": "単語"
+  },
+  "block": "A",
+  "minutes": 10,
+  "points": [
+   "ms-c01-g02",
+   "ms-c01-g03",
+   "ms-c01-g04",
+   "ms-c01-g05",
+   "ms-c01-g06",
+   "ms-c01-g08"
+  ],
+  "explain": {
+   "en": "All chapter 1 words, grouped by use, each with its Kata-Kata card and one example. Read every example aloud. Spoken forms are marked \"spoken\".",
+   "ja": "第1章の単語を、使う場面ごとにまとめました。意味を確認し、例文を声に出して読みましょう。話し言葉の形には spoken と書いてあります。"
+  },
+  "groups": [
+   {
+    "title": {
+     "en": "Greetings by time of day",
+     "ja": "時間帯のあいさつ"
+    },
+    "items": [
+     {
+      "card": "ms-c01-001",
+      "ms": "Selamat datang, Encik Tanaka."
+     },
+     {
+      "card": "ms-c04-008",
+      "ms": "Selamat pagi, Puan."
+     },
+     {
+      "card": "ms-c01-002",
+      "ms": "Selamat pagi, Pak cik!"
+     },
+     {
+      "card": "ms-c04-009",
+      "ms": "Selamat tengah hari, Cik Mei Ling."
+     },
+     {
+      "card": "ms-c01-003",
+      "ms": "Selamat tengah hari, Abang."
+     },
+     {
+      "card": "ms-c04-010",
+      "ms": "Selamat petang, Mak cik."
+     },
+     {
+      "card": "ms-c01-004",
+      "ms": "Selamat petang, Encik Rahman."
+     },
+     {
+      "card": "ms-c04-011",
+      "ms": "Selamat malam, Kakak."
+     },
+     {
+      "card": "ms-c01-005",
+      "ms": "Selamat malam, Puan Aini. Jumpa esok."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Meeting and welcome",
+     "ja": "出会いと歓迎"
+    },
+    "items": [
+     {
+      "card": "ms-c01-006",
+      "ms": "Selamat datang, Encik Kimura!"
+     },
+     {
+      "card": "ms-c01-031",
+      "ms": "Saya Tanaka. Selamat berkenalan.",
+      "label": {
+       "en": "fixed phrase",
+       "ja": "決まった言い方"
+      }
+     },
+     {
+      "card": "ms-c02-001",
+      "ms": "Saya Yamada."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Asking after someone",
+     "ja": "様子をたずねる"
+    },
+    "items": [
+     {
+      "card": "ms-c01-010",
+      "ms": "Apa khabar, Puan?"
+     },
+     {
+      "card": "ms-c01-011",
+      "ms": "Apa khabar, Cik Mei Ling?"
+     },
+     {
+      "card": "ms-c01-012",
+      "ms": "Apa khabar, Encik Tanaka?"
+     },
+     {
+      "card": "ms-c01-013",
+      "ms": "Saya baik, terima kasih."
+     },
+     {
+      "card": "ms-c01-014",
+      "ms": "Khabar baik, terima kasih."
+     },
+     {
+      "card": "ms-c01-015",
+      "ms": "Khabar baik. Encik pula?"
+     },
+     {
+      "card": "ms-c01-039",
+      "ms": "Saya pun baik."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Titles",
+     "ja": "敬称・呼びかけ"
+    },
+    "items": [
+     {
+      "card": "ms-c01-034",
+      "ms": "Selamat pagi, Encik Rahman."
+     },
+     {
+      "card": "ms-c01-035",
+      "ms": "Apa khabar, Puan Aini?"
+     },
+     {
+      "card": "ms-c01-036",
+      "ms": "Terima kasih, Cik Mei Ling."
+     },
+     {
+      "card": "ms-c01-037",
+      "ms": "Terima kasih, Kakak.",
+      "label": {
+       "en": "spoken short form: ‹Kak›",
+       "ja": "話し言葉の短い形：‹Kak›"
+      }
+     },
+     {
+      "card": "ms-c01-038",
+      "ms": "Selamat malam, Pak cik."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Thanks, sorry, yes and no",
+     "ja": "お礼・おわび・はい・いいえ"
+    },
+    "items": [
+     {
+      "card": "ms-c01-016",
+      "ms": "Terima kasih, Puan."
+     },
+     {
+      "card": "ms-c01-017",
+      "ms": "Sama-sama, Encik."
+     },
+     {
+      "card": "ms-c01-018",
+      "ms": "Maaf, Encik Tanaka."
+     },
+     {
+      "card": "ms-c01-019",
+      "ms": "Maaf, Pak cik, tumpang tanya."
+     },
+     {
+      "card": "ms-c01-032",
+      "ms": "Ya, saya Tanaka."
+     },
+     {
+      "card": "ms-c01-033",
+      "ms": "Tidak, saya Kimura.",
+      "label": {
+       "en": "«tidak»: no, not (standard)",
+       "ja": "«tidak»：いいえ・〜ない（標準形）"
+      }
+     },
+     {
+      "card": "ms-c01-033",
+      "ms": "Tak, saya Kimura.",
+      "label": {
+       "en": "«tak»: spoken form of «tidak»",
+       "ja": "«tak»：«tidak» の話し言葉"
+      }
+     },
+     {
+      "card": "ms-c01-040",
+      "ms": "Oh, Encik Tanaka! Selamat datang."
+     }
+    ]
+   },
+   {
+    "title": {
+     "en": "Taking leave",
+     "ja": "別れのあいさつ"
+    },
+    "items": [
+     {
+      "card": "ms-c01-020",
+      "ms": "Saya minta diri dulu."
+     },
+     {
+      "card": "ms-c01-021",
+      "ms": "Jaga diri, Puan."
+     },
+     {
+      "card": "ms-c01-022",
+      "ms": "Maaf, saya minta diri dulu."
+     },
+     {
+      "card": "ms-c01-023",
+      "ms": "Saya minta diri dulu, Encik.",
+      "label": {
+       "en": "standard form: ‹dahulu›",
+       "ja": "標準形：‹dahulu›"
+      }
+     },
+     {
+      "card": "ms-c01-024",
+      "ms": "Jumpa esok, Cik Mei Ling."
+     },
+     {
+      "card": "ms-c01-025",
+      "ms": "Jumpa lagi, Abang!"
+     },
+     {
+      "card": "ms-c01-026",
+      "ms": "Terima kasih. Jumpa lagi!"
+     },
+     {
+      "card": "ms-c01-027",
+      "ms": "Selamat malam. Jumpa esok!"
+     },
+     {
+      "card": "ms-c01-028",
+      "ms": "Jumpa nanti, Encik Rahman."
+     },
+     {
+      "card": "ms-c01-007",
+      "ms": "Selamat jalan, Encik Tanaka!"
+     },
+     {
+      "card": "ms-c01-008",
+      "ms": "Selamat tinggal, Puan Aini."
+     },
+     {
+      "card": "ms-c01-029",
+      "ms": "Jaga diri, Mak cik."
+     },
+     {
+      "card": "ms-c01-030",
+      "ms": "Hati-hati, Encik!"
+     }
+    ]
+   }
+  ],
+  "key": [
+   {
+    "en": "Kata-Kata cards: ms-c01-001 to ms-c01-040 (card ms-c01-009, a faith-specific greeting, was removed in the Kata-Kata clean-up; such greetings are not taught). «saya» is card ms-c02-001; «pagi», «tengah hari», «petang», «malam» are cards ms-c04-008 to 011, all placed in chapter 1 (chapters 2 and 4 review them)."
+   },
+   {
+    "en": "Check in class: say a time (8 am, 1 pm, 5 pm, 9 pm); learners answer with the greeting. Say a person (young woman, older man); learners give the title."
+   },
+   {
+    "en": "Expected: 8 am «Selamat pagi»; 1 pm «Selamat tengah hari»; 5 pm «Selamat petang»; 9 pm «Selamat malam»; young woman «Cik»; older man «Pak cik»."
+   }
+  ]
+ },
+ "drills": [
+  {
+   "id": "drill-1",
+   "type": "repeat",
+   "title": {
+    "en": "Drill 1 · Pattern table",
+    "ja": "ドリル1・文型表"
+   },
+   "block": "B",
+   "minutes": 3,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g06"
+   ],
+   "frames": [
+    "ms-c01-f01",
+    "ms-c01-f05"
+   ],
+   "explain": {
+    "en": "Combine the words in the table and read every sentence aloud.",
+    "ja": "表の言葉を組み合わせて、全部の文を声に出して読みます。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Table 1",
+      "ja": "表1"
+     },
+     "setup": [
+      "«Selamat» [ «pagi» / «tengah hari» / «petang» / «malam» ] , [ «Encik» / «Puan» / «Cik» ] (name).",
+      "Names: Tanaka, Aini, Mei Ling."
+     ],
+     "items": [
+      {
+       "prompt": "«Selamat pagi, Encik Tanaka.»"
+      },
+      {
+       "prompt": "«Selamat tengah hari, Puan Aini.»"
+      },
+      {
+       "prompt": "«Selamat petang, Cik Mei Ling.»"
+      },
+      {
+       "prompt": "«Selamat malam, Encik Tanaka.»"
+      },
+      {
+       "prompt": "«Selamat pagi, Puan Aini.»"
+      },
+      {
+       "prompt": "«Selamat petang, Encik Tanaka.»"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Table 2",
+      "ja": "表2"
+     },
+     "setup": [
+      "«Jumpa» [ «esok» / «lagi» / «nanti» ] , [ «Pak cik» / «Mak cik» / «Abang» / «Kakak» ] ."
+     ],
+     "items": [
+      {
+       "prompt": "«Jumpa esok, Pak cik.»"
+      },
+      {
+       "prompt": "«Jumpa lagi, Kakak.»"
+      },
+      {
+       "prompt": "«Jumpa nanti, Abang.»"
+      },
+      {
+       "prompt": "«Jumpa lagi, Mak cik.»"
+      }
+     ]
+    }
+   ],
+   "then": {
+    "en": "Now read the combinations that are not printed. Your partner points at the table.",
+    "ja": "印刷されていない組み合わせも読みましょう。パートナーが表を指します。"
+   },
+   "key": [
+    {
+     "en": "Twelve combinations in table 1 and twelve in table 2 are all correct. Listen for the title before the name."
+    }
+   ]
+  },
+  {
+   "id": "drill-2",
+   "type": "substitute",
+   "title": {
+    "en": "Drill 2 · Substitution",
+    "ja": "ドリル2・置き換え"
+   },
+   "block": "B",
+   "minutes": 3,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g06"
+   ],
+   "frames": [
+    "ms-c01-f01",
+    "ms-c01-f05"
+   ],
+   "explain": {
+    "en": "Replace one part with the cue. Each answer becomes the next starting sentence.",
+    "ja": "（　）の言葉を入れて、文を言いかえます。前の答えを次の文のもとにします。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Change one part",
+      "ja": "一つだけ変える"
+     },
+     "setup": [
+      "Start: «Selamat pagi, Puan Aini.»"
+     ],
+     "items": [
+      {
+       "prompt": "( «petang» )",
+       "answer": "«Selamat petang, Puan Aini.»"
+      },
+      {
+       "prompt": "( «Encik» Rahman )",
+       "answer": "«Selamat petang, Encik Rahman.»"
+      },
+      {
+       "prompt": "( «malam» )",
+       "answer": "«Selamat malam, Encik Rahman.»"
+      },
+      {
+       "prompt": "( «Mak cik» )",
+       "answer": "«Selamat malam, Mak cik.»"
+      },
+      {
+       "prompt": "( «tengah hari» )",
+       "answer": "«Selamat tengah hari, Mak cik.»"
+      },
+      {
+       "prompt": "( «Cik» Mei Ling )",
+       "answer": "«Selamat tengah hari, Cik Mei Ling.»"
+      },
+      {
+       "prompt": "( «pagi» )",
+       "answer": "«Selamat pagi, Cik Mei Ling.»"
+      },
+      {
+       "prompt": "( «Pak cik» )",
+       "answer": "«Selamat pagi, Pak cik.»"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Change one part",
+      "ja": "一つだけ変える"
+     },
+     "setup": [
+      "Start: «Saya minta diri dulu. Jumpa esok!»"
+     ],
+     "items": [
+      {
+       "prompt": "( «lagi» )",
+       "answer": "«Saya minta diri dulu. Jumpa lagi!»"
+      },
+      {
+       "prompt": "( «nanti» )",
+       "answer": "«Saya minta diri dulu. Jumpa nanti!»"
+      }
+     ]
+    }
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-3",
+   "type": "transform",
+   "title": {
+    "en": "Drill 3 · Transformation",
+    "ja": "ドリル3・変形"
+   },
+   "block": "B",
+   "minutes": 4,
+   "points": [
+    "ms-c01-g04",
+    "ms-c01-g05",
+    "ms-c01-g06",
+    "ms-c01-g08"
+   ],
+   "frames": [
+    "ms-c01-f03",
+    "ms-c01-f04"
+   ],
+   "explain": {
+    "en": "Change the form as the cue says: return the question, add \"too\", yes to no, standard to spoken.",
+    "ja": "指示どおりに文の形を変えます（質問を返す・「も」・肯定と否定・標準形と話し言葉）。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Change the form",
+      "ja": "形を変える"
+     },
+     "items": [
+      {
+       "prompt": "Return the question to «Puan»: «Khabar baik, terima kasih.»",
+       "answer": "«Khabar baik, terima kasih. Puan pula?»"
+      },
+      {
+       "prompt": "Return the question to «Encik»: «Baik, terima kasih.»",
+       "answer": "«Baik, terima kasih. Encik pula?»"
+      },
+      {
+       "prompt": "Say \"me too\": «Saya baik.»",
+       "answer": "«Saya pun baik.»"
+      },
+      {
+       "prompt": "He is leaving now, not arriving: «Selamat datang, Encik Tanaka.»",
+       "answer": "«Selamat jalan, Encik Tanaka.»"
+      },
+      {
+       "prompt": "Answer no; you are Kimura: «Ya, saya Tanaka.»",
+       "answer": "«Tidak, saya Kimura.»"
+      },
+      {
+       "prompt": "Make number 5 spoken.",
+       "answer": "«Tak, saya Kimura.» (spoken)"
+      },
+      {
+       "prompt": "Friendly title for a waiter about your age: «Terima kasih, Encik.»",
+       "answer": "«Terima kasih, Abang.»"
+      },
+      {
+       "prompt": "Add an apology first: «Tumpang tanya.»",
+       "answer": "«Maaf, tumpang tanya.»"
+      }
+     ]
+    }
+   ],
+   "key": []
+  },
+  {
+   "id": "drill-4",
+   "type": "question and answer",
+   "title": {
+    "en": "Drill 4 · Question and answer",
+    "ja": "ドリル4・質問と答え"
+   },
+   "block": "B",
+   "minutes": 4,
+   "points": [
+    "ms-c01-g04",
+    "ms-c01-g05",
+    "ms-c01-g06"
+   ],
+   "frames": [
+    "ms-c01-f02",
+    "ms-c01-f03",
+    "ms-c01-f04",
+    "ms-c01-f05"
+   ],
+   "explain": {
+    "en": "Part 1: answer. Part 2: hear the answer and say the question or line that fits before it.",
+    "ja": "前半は質問に答えます。後半は答えを聞いて、それに合う質問やあいさつを言います。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Part 1 · Answer",
+      "ja": "答える"
+     },
+     "items": [
+      {
+       "prompt": "«Apa khabar, Encik?»",
+       "answer": "«Khabar baik, terima kasih.»"
+      },
+      {
+       "prompt": "«Terima kasih, Puan.»",
+       "answer": "«Sama-sama.»"
+      },
+      {
+       "prompt": "«Maaf, tumpang tanya.»",
+       "answer": "«Ya?»"
+      },
+      {
+       "prompt": "«Encik Tanaka?» (You are Tanaka.)",
+       "answer": "«Ya, saya Tanaka.»"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "Part 2 · Reverse",
+      "ja": "前の文を言う"
+     },
+     "items": [
+      {
+       "prompt": "____ → «Khabar baik.»",
+       "answer": "«Apa khabar?»"
+      },
+      {
+       "prompt": "____ → «Sama-sama.»",
+       "answer": "«Terima kasih.»"
+      },
+      {
+       "prompt": "____ → «Saya pun baik.»",
+       "answer": "«Khabar baik. Puan pula?» (any title)"
+      },
+      {
+       "prompt": "____ → «Jumpa esok, Encik!»",
+       "answer": "«Saya minta diri dulu.» (or «Jumpa esok!»)"
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Accept any title that suits the cue."
+    }
+   ]
+  },
+  {
+   "id": "drill-5",
+   "type": "question-word choice",
+   "title": {
+    "en": "Drill 5 · Question-word choice",
+    "ja": "ドリル5・疑問詞を選ぶ"
+   },
+   "block": "B",
+   "minutes": 3,
+   "points": [
+    "ms-c01-g04"
+   ],
+   "frames": [
+    "ms-c01-f02",
+    "ms-c01-f03"
+   ],
+   "explain": {
+    "en": "The only question word so far is «apa». Decide whether each gap needs «apa» or another word from the box.",
+    "ja": "第1章の疑問詞は «apa» だけです。空欄に «apa» が入るか、ほかの語が入るかを選びます。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Choose",
+      "ja": "選ぶ"
+     },
+     "setup": [
+      "Box: «apa» / «pula» / «pun» / «baik»"
+     ],
+     "items": [
+      {
+       "prompt": "«___ khabar, Puan?»",
+       "answer": "«Apa»"
+      },
+      {
+       "prompt": "«Khabar ___, terima kasih.»",
+       "answer": "«baik»"
+      },
+      {
+       "prompt": "«Baik. Encik ___?»",
+       "answer": "«pula»"
+      },
+      {
+       "prompt": "«Saya ___ baik.»",
+       "answer": "«pun»"
+      },
+      {
+       "prompt": "«Selamat pagi, Pak cik. ___ khabar?»",
+       "answer": "«Apa»"
+      },
+      {
+       "prompt": "«Khabar baik. Cik Mei Ling ___?»",
+       "answer": "«pula»"
+      },
+      {
+       "prompt": "«Saya Tanaka. ___ khabar?»",
+       "answer": "«Apa»"
+      },
+      {
+       "prompt": "«Mak cik ___ baik.»",
+       "answer": "«pun»"
+      }
+     ]
+    }
+   ],
+   "then": {
+    "en": "Question-word set to date (charter section 14): chapter 1 «apa»."
+   },
+   "key": []
+  },
+  {
+   "id": "drill-6",
+   "type": "free",
+   "title": {
+    "en": "Drill 6 · Short dialogues",
+    "ja": "ドリル6・短い会話"
+   },
+   "block": "B",
+   "minutes": 3,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04",
+    "ms-c01-g06"
+   ],
+   "frames": [
+    "ms-c01-f01",
+    "ms-c01-f02",
+    "ms-c01-f03",
+    "ms-c01-f05"
+   ],
+   "explain": {
+    "en": "Read the two lines in the cued situation, then add one more line of your own. Swap roles.",
+    "ja": "ヒントの場面で二行の会話を読み、もう一行を自分で足します。役を交代しましょう。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Two turns, then add one",
+      "ja": "二行＋一行"
+     },
+     "items": [
+      {
+       "cue": "8 am, office door, «Puan» Aini",
+       "prompt": "A: «Selamat pagi, Puan Aini.»  B: «Selamat pagi. Apa khabar?»  A: ____",
+       "answer": "«Khabar baik, terima kasih. Puan pula?»"
+      },
+      {
+       "cue": "6 pm, you leave before «Encik» Rahman",
+       "prompt": "A: «Maaf, saya minta diri dulu.»  B: «Ya. Jumpa esok!»  A: ____",
+       "answer": "«Jumpa esok, Encik Rahman.»"
+      },
+      {
+       "cue": "1 pm, a food stall, the waiter is about your age",
+       "prompt": "A: «Terima kasih, Abang.»  B: «Sama-sama.»  A: ____",
+       "answer": "«Jumpa lagi!»"
+      },
+      {
+       "cue": "9 pm, the lift at your condo, an older woman",
+       "prompt": "A: «Selamat malam, Mak cik.»  B: «Selamat malam. Apa khabar?»  A: ____",
+       "answer": "«Khabar baik, terima kasih. Mak cik pula?»"
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "These third lines are possible answers. Accept any third line that fits the time, the person and the turn before it."
+    }
+   ]
+  },
+  {
+   "id": "drill-qw",
+   "type": "question-word set",
+   "title": {
+    "en": "Cumulative question-word drill",
+    "ja": "疑問詞の総まとめ"
+   },
+   "block": "D",
+   "minutes": 5,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04"
+   ],
+   "frames": [
+    "ms-c01-f01",
+    "ms-c01-f02"
+   ],
+   "explain": {
+    "en": "Use every question word so far (chapter 1: «apa») with the right greeting and title. For the Block D review.",
+    "ja": "これまでの疑問詞（第1章は «apa»）を使って、時間と相手に合わせて質問します。ブロックDの復習で使います。"
+   },
+   "parts": [
+    {
+     "heading": {
+      "en": "Greet and ask",
+      "ja": "あいさつして、たずねる"
+     },
+     "setup": [
+      "Set to date: «apa» (chapter 1). Chapter 2 adds the words for who and where, and the -kah forms."
+     ],
+     "items": [
+      {
+       "prompt": "8 am · «Puan» Aini",
+       "answer": "«Selamat pagi, Puan Aini. Apa khabar?»"
+      },
+      {
+       "prompt": "1 pm · «Cik» Mei Ling",
+       "answer": "«Selamat tengah hari, Cik Mei Ling. Apa khabar?»"
+      },
+      {
+       "prompt": "5 pm · an older man at the gate",
+       "answer": "«Selamat petang, Pak cik. Apa khabar?»"
+      },
+      {
+       "prompt": "9 pm · an older woman in the lift",
+       "answer": "«Selamat malam, Mak cik. Apa khabar?»"
+      },
+      {
+       "prompt": "12.30 pm · a waiter about your age",
+       "answer": "«Selamat tengah hari, Abang. Apa khabar?»"
+      },
+      {
+       "prompt": "7 pm · «Encik» Rahman, leaving the office",
+       "answer": "«Selamat petang, Encik Rahman. Apa khabar?» (7 pm: «petang» or «malam»)"
+      }
+     ]
+    }
+   ],
+   "then": {
+    "en": "Then answer your partner and return the question.",
+    "ja": "そのあと、パートナーに答えて質問を返しましょう。"
+   },
+   "key": []
+  }
+ ],
+ "conversations": [
+  {
+   "id": "conversation",
+   "title": {
+    "en": "Model conversation",
+    "ja": "モデル会話"
+   },
+   "block": "B",
+   "minutes": 15,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04",
+    "ms-c01-g06"
+   ],
+   "frames": [
+    "ms-c01-f01",
+    "ms-c01-f02",
+    "ms-c01-f03",
+    "ms-c01-f05"
+   ],
+   "explain": {
+    "en": "«Encik» Tanaka's first day, in 12 turns. Read it in pairs, then do the gapped version, then the variant with changed facts.",
+    "ja": "田中さんの初出勤の会話（12ターン）です。ペアで読み、次に空欄版、最後に事実を変えた版を演じます。"
+   },
+   "setting": {
+    "en": "First day, 8 am",
+    "ja": "初出勤 朝8時"
+   },
+   "model": [
+    {
+     "speaker": "Aini",
+     "ms": "Selamat pagi! Selamat datang."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat pagi, Puan. Saya Tanaka."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Oh, Encik Tanaka! Apa khabar?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Khabar baik, terima kasih. Puan pula?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Saya pun baik. Selamat berkenalan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat berkenalan, Puan Aini."
+    },
+    {
+     "cue": {
+      "en": "6 pm",
+      "ja": "午後6時"
+     }
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Maaf, Puan Aini. Saya minta diri dulu."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Ya, ya. Jumpa esok, Encik Tanaka."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Jumpa esok. Terima kasih, Puan."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Sama-sama. Selamat jalan!"
+    },
+    {
+     "cue": {
+      "en": "At the door",
+      "ja": "門で"
+     }
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat petang, Pak cik."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Selamat petang, Encik. Hati-hati!"
+    }
+   ],
+   "gapped": [
+    {
+     "speaker": "Aini",
+     "ms": "Selamat ___! ___."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat pagi, ___. Saya Tanaka."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Oh, Encik Tanaka! ___ khabar?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Khabar ___, terima kasih. Puan ___?"
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Saya ___ baik. Selamat berkenalan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat berkenalan, Puan Aini."
+    },
+    {
+     "cue": {
+      "en": "6 pm",
+      "ja": "午後6時"
+     }
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Maaf, Puan Aini. Saya minta ___ dulu."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "Ya, ya. Jumpa ___, Encik Tanaka."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Jumpa esok. Terima kasih, Puan."
+    },
+    {
+     "speaker": "Aini",
+     "ms": "___. Selamat jalan!"
+    },
+    {
+     "cue": {
+      "en": "At the door",
+      "ja": "門で"
+     }
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat ___, Pak cik."
+    },
+    {
+     "speaker": "Guard",
+     "ms": "Selamat petang, Encik. Hati-hati!"
+    }
+   ],
+   "gap_key": [
+    "pagi",
+    "Selamat datang",
+    "Puan",
+    "Apa",
+    "baik",
+    "pula",
+    "pun",
+    "diri",
+    "esok",
+    "Sama-sama",
+    "petang"
+   ],
+   "changed": {
+    "setting": {
+     "en": "Now it is 12.30 pm. «Cik» Mei Ling welcomes «Encik» Kimura. He leaves at 9 pm.",
+     "ja": "昼12時半。メイリンさんが木村さんを迎えます。木村さんは夜9時に帰ります。"
+    },
+    "lines": [
+     {
+      "speaker": "Mei Ling",
+      "ms": "Selamat tengah hari! Selamat datang."
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Selamat tengah hari, Cik. Saya Kimura."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Oh, Encik Kimura! Apa khabar?"
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Baik, terima kasih. Cik pula?"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Saya pun baik. Selamat berkenalan."
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Selamat berkenalan, Cik Mei Ling."
+     },
+     {
+      "cue": {
+       "en": "9 pm",
+       "ja": "午後9時"
+      }
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Maaf, Cik Mei Ling. Saya minta diri dulu."
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Ya. Jumpa lagi, Encik Kimura."
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Jumpa lagi. Jaga diri!"
+     },
+     {
+      "speaker": "Mei Ling",
+      "ms": "Terima kasih. Selamat jalan!"
+     },
+     {
+      "cue": {
+       "en": "At the lift",
+       "ja": "エレベーターで"
+      }
+     },
+     {
+      "speaker": "Kimura",
+      "ms": "Selamat malam, Mak cik."
+     },
+     {
+      "speaker": "Cleaner",
+      "ms": "Selamat malam, Encik."
+     }
+    ],
+    "then": {
+     "en": "Change two more facts yourselves (the time, a person) and play it again.",
+     "ja": "さらに二つ（時間・人）を自分たちで変えて、もう一度演じましょう。"
+    }
+   },
+   "key": [
+    {
+     "en": "Variant check: «Selamat tengah hari» at 12.30 pm; «Cik» for Mei Ling; «Selamat malam» at 9 pm."
+    },
+    {
+     "en": "At 6 pm «Selamat petang» fits («petang» runs to dusk). Accept «Jumpa lagi» for «Jumpa esok» if the learner explains the change."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "listening-1",
+   "title": {
+    "en": "Listening focus · Tanaka's first day",
+    "ja": "リスニング・田中さんの初日"
+   },
+   "block": "C",
+   "minutes": 15,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04",
+    "ms-c01-g05",
+    "ms-c01-g06"
+   ],
+   "explain": {
+    "en": "Your teacher reads five short scenes from «Encik» Tanaka's day. Listen for the time of day and the person. The script is on the teacher page.",
+    "ja": "先生が田中さんの一日の五つの場面を読みます。場面ごとに時間帯と相手を聞き取りましょう。台本は先生用のページにあります。"
+   },
+   "read": {
+    "en": "Read each scene twice; say only \"Scene 1\" etc. before it. No audio: the teacher reads.",
+    "ja": "各場面を2回読みます（音声なし、先生が読む）。"
+   },
+   "script": [
+    {
+     "cue": {
+      "en": "Scene 1",
+      "ja": "場面1"
+     }
+    },
+    {
+     "speaker": "Woman",
+     "ms": "Selamat pagi, Encik Tanaka!"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, selamat pagi, Mak cik. Apa khabar?"
+    },
+    {
+     "speaker": "Woman",
+     "ms": "Khabar baik, terima kasih. Encik pula?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Saya pun baik. Maaf, Mak cik, saya minta diri dulu."
+    },
+    {
+     "speaker": "Woman",
+     "ms": "Ya, ya. Jumpa nanti, Encik!"
+    },
+    {
+     "cue": {
+      "en": "Scene 2",
+      "ja": "場面2"
+     }
+    },
+    {
+     "speaker": "Man",
+     "ms": "Selamat pagi! Maaf, tumpang tanya. Encik Tanaka?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Ya, saya Tanaka."
+    },
+    {
+     "speaker": "Man",
+     "ms": "Saya Rahman. Selamat datang, Encik Tanaka. Selamat berkenalan."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Selamat berkenalan, Encik Rahman."
+    },
+    {
+     "speaker": "Man",
+     "ms": "Apa khabar?"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Khabar baik, terima kasih. Encik pula?"
+    },
+    {
+     "speaker": "Man",
+     "ms": "Baik, terima kasih."
+    },
+    {
+     "cue": {
+      "en": "Scene 3",
+      "ja": "場面3"
+     }
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat tengah hari, Kakak."
+    },
+    {
+     "speaker": "Woman",
+     "ms": "Selamat tengah hari, Encik."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, Kakak."
+    },
+    {
+     "speaker": "Woman",
+     "ms": "Sama-sama. Jumpa lagi!"
+    },
+    {
+     "cue": {
+      "en": "Scene 4",
+      "ja": "場面4"
+     }
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Maaf, Encik Tanaka. Saya minta diri dulu."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Oh, ya. Jumpa esok, Cik Mei Ling."
+    },
+    {
+     "speaker": "Mei Ling",
+     "ms": "Jumpa esok! Jaga diri, Encik."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih. Selamat jalan!"
+    },
+    {
+     "cue": {
+      "en": "Scene 5",
+      "ja": "場面5"
+     }
+    },
+    {
+     "speaker": "Man",
+     "ms": "Selamat malam, Encik."
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Selamat malam, Pak cik. Terima kasih."
+    },
+    {
+     "speaker": "Man",
+     "ms": "Sama-sama. Hati-hati, Encik!"
+    },
+    {
+     "speaker": "Tanaka",
+     "ms": "Terima kasih, Pak cik. Jumpa esok!"
+    }
+   ],
+   "before": [
+    {
+     "en": "The five places: the condo lobby, the office reception, a food stall, the office, the condo gate."
+    },
+    {
+     "en": "Which greeting do you expect in each place? Write one: ____________________",
+     "ja": "五つの場所でどのあいさつが聞こえると思いますか。"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Scene 1: What time of day is it? ( «pagi» / «tengah hari» / «petang» / «malam» )",
+     "a": "«pagi»"
+    },
+    {
+     "q": "Scene 1: Who greets Tanaka? ( a young woman / an older woman / a man )",
+     "a": "an older woman («Mak cik»)"
+    },
+    {
+     "q": "Scene 2: What is the man's name?",
+     "a": "Rahman"
+    },
+    {
+     "q": "Scene 2: Is this their first meeting? Which phrase tells you?",
+     "a": "yes: «Selamat berkenalan» / «Selamat datang»"
+    },
+    {
+     "q": "Scene 3: Who does Tanaka thank? What does she answer?",
+     "a": "the waiter («Kakak»); «Sama-sama»"
+    },
+    {
+     "q": "Scene 4: Who leaves first? When will they meet again?",
+     "a": "Mei Ling; tomorrow («esok»)"
+    },
+    {
+     "q": "Scene 5: What time of day is it? What does the man wish Tanaka?",
+     "a": "«malam»; «Hati-hati»"
+    },
+    {
+     "q": "Which scene has «Saya pun baik»?",
+     "a": "Scene 1"
+    }
+   ],
+   "after": [
+    {
+     "en": "Retell «Encik» Tanaka's day: say one Malay line for each scene, without the script.",
+     "ja": "場面ごとに一文ずつ言って、田中さんの一日を話しましょう。"
+    },
+    {
+     "en": "Then act out scene 4 with your own names and a new time."
+    }
+   ],
+   "key": []
+  }
+ ],
+ "reading": [
+  {
+   "id": "reading-1",
+   "type": "message",
+   "title": {
+    "en": "Reading and writing · Messages on Tanaka's phone",
+    "ja": "読む・書く・田中さんのスマホのメッセージ"
+   },
+   "block": "C",
+   "minutes": 10,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g04",
+    "ms-c01-g06"
+   ],
+   "explain": {
+    "en": "Read the messages on Tanaka's phone and answer the questions. Then write a reply and a message of your own.",
+    "ja": "田中さんのスマートフォンに届いたメッセージを読み、質問に答えます。次に、返信と自分のメッセージを書きます。"
+   },
+   "text": [
+    {
+     "label": "Sign on the office door",
+     "ms": "SELAMAT DATANG"
+    },
+    {
+     "label": "7.50 am · Aini",
+     "ms": "Selamat pagi, Encik Tanaka. Selamat datang!"
+    },
+    {
+     "label": "10.15 am · Rahman",
+     "ms": "Selamat pagi, Encik Tanaka. Apa khabar?"
+    },
+    {
+     "label": "10.20 am · Tanaka",
+     "ms": "Khabar baik, terima kasih. Encik Rahman pula?"
+    },
+    {
+     "label": "10.21 am · Rahman",
+     "ms": "Saya pun baik. Jumpa nanti!"
+    },
+    {
+     "label": "5.40 pm · Mei Ling",
+     "ms": "Maaf, Encik Tanaka, saya minta diri dulu. Jumpa esok!"
+    },
+    {
+     "label": "9.30 pm · Aini",
+     "ms": "Selamat malam. Jaga diri!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who welcomes Tanaka, and at what time?",
+     "a": "Aini, at 7.50 am."
+    },
+    {
+     "q": "Who asks how Tanaka is?",
+     "a": "Rahman."
+    },
+    {
+     "q": "How does Tanaka return the question?",
+     "a": "«Khabar baik, terima kasih. Encik Rahman pula?»"
+    },
+    {
+     "q": "Who leaves the office first?",
+     "a": "Mei Ling."
+    },
+    {
+     "q": "When will Mei Ling see Tanaka again?",
+     "a": "Tomorrow («esok»)."
+    },
+    {
+     "q": "Which message is sent at night, and what does it wish him?",
+     "a": "Aini at 9.30 pm: «Jaga diri» (take care)."
+    }
+   ],
+   "write": [
+    {
+     "task": {
+      "en": "Reply to Mei Ling's message at 5.40 pm. Thank her and say see you tomorrow.",
+      "ja": "メイリンさんの午後5時40分のメッセージに返信しましょう。お礼を言い、「また明日」と書きます。"
+     },
+     "lines": 1,
+     "model": "Baik, Cik Mei Ling. Terima kasih. Jumpa esok!"
+    },
+    {
+     "task": {
+      "en": "It is 8 pm. Write to «Encik» Rahman: greet him, ask how he is and say see you tomorrow.",
+      "ja": "夜8時です。ラーマンさんにあいさつし、様子をたずね、「また明日」と書きましょう。"
+     },
+     "lines": 2,
+     "model": "Selamat malam, Encik Rahman. Apa khabar? Jumpa esok!"
+    }
+   ],
+   "check": {
+    "en": "Check: right greeting for the time? title before the name?",
+    "ja": "確認：時間に合ったあいさつ？名前の前に敬称？"
+   },
+   "key": [
+    {
+     "en": "Accept «Jumpa lagi» or «Jumpa nanti» if the learner explains when they meet."
+    }
+   ]
+  }
+ ],
+ "writing": [],
+ "review": [],
+ "tasks": [
+  {
+   "id": "task-1",
+   "type": "role-play",
+   "title": {
+    "en": "Task · First day at reception",
+    "ja": "タスク・受付での初日"
+   },
+   "block": "C",
+   "minutes": 15,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04",
+    "ms-c01-g06"
+   ],
+   "explain": {
+    "en": "Use the role cards to play the reception greeting with no script. Your teacher will announce a change of plan.",
+    "ja": "役割カードを使って、台本なしで受付のあいさつをします。途中で先生が予定の変更を伝えます。"
+   },
+   "cards": [
+    {
+     "role": {
+      "en": "A · New employee",
+      "ja": "A・新入社員"
+     },
+     "brief": {
+      "en": "You are a new employee. It is 8.30 am on your first day. Greet the receptionist with the right greeting and title. Say your name. Ask how they are and answer when they ask you.",
+      "ja": "あなたは新入社員です。初日の朝8時半。受付の人にあいさつし、名前を言い、様子をたずねましょう。"
+     }
+    },
+    {
+     "role": {
+      "en": "B · Receptionist",
+      "ja": "B・受付"
+     },
+     "brief": {
+      "en": "You are the receptionist. A new employee arrives. Welcome them. Check their name. Answer when they ask how you are, then return the question. Say \"nice to meet you\".",
+      "ja": "あなたは受付です。新入社員を歓迎し、名前を確かめ、様子をたずね合い、「よろしく」と言いましょう。"
+     }
+    }
+   ],
+   "change": {
+    "en": "It is now 6 pm. A must leave before B. Take your leave politely and agree when you will meet again. Then: B is much older than A. Play the morning greeting again with the right title.",
+    "ja": "午後6時になりました。Aが先に帰ります。丁寧に別れ、次に会う時を決めましょう。次に、Bをずっと年上の人にして、朝のあいさつをやり直します。"
+   },
+   "criteria": [
+    {
+     "en": "The greeting fits the time of day."
+    },
+    {
+     "en": "The title comes before the name, and a title replaces \"you\"."
+    },
+    {
+     "en": "«Apa khabar?» is asked and returned with «pula», or answered with «pun»."
+    },
+    {
+     "en": "Leave-taking uses «minta diri dulu» and «Jumpa» + a time word."
+    },
+    {
+     "en": "Thanks get «Sama-sama»."
+    },
+    {
+     "en": "After the change, the title changes («Pak cik» / «Mak cik»)."
+    }
+   ],
+   "sample": [
+    "A «Selamat pagi, Puan. Saya Tanaka.» B «Oh, Encik Tanaka! Selamat datang. Apa khabar?» A «Khabar baik, terima kasih. Puan pula?» B «Saya pun baik. Selamat berkenalan.»",
+    "Change: A «Maaf, Puan. Saya minta diri dulu. Jumpa esok!» B «Jumpa esok. Selamat jalan!» Older B: «Selamat pagi, Pak cik.» / «Mak cik»."
+   ],
+   "key": [
+    {
+     "en": "For one-to-one classes the teacher plays B."
+    }
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "id": "culture-1",
+   "title": {
+    "en": "Culture and word-origin note",
+    "ja": "文化と語源"
+   },
+   "block": "E",
+   "minutes": 10,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g06"
+   ],
+   "explain": {
+    "en": "Read where the greeting words come from and how they are used (English and Japanese).",
+    "ja": "あいさつの言葉の由来と使い方を読みます（英語と日本語）。"
+   },
+   "en": [
+    "«Selamat», the first word of most greetings, comes from Arabic salāma, \"wellbeing\". «Selamat pagi» is a wish: may your morning be well. «Khabar» is also Arabic and means \"news\", so «Apa khabar?» asks \"what news?\" and «Khabar baik» answers \"good news\".",
+    "«Terima kasih» joins ‹terima›, \"receive\", and ‹kasih›, \"affection\": you receive someone's kindness. «Tumpang tanya» pairs ‹tumpang›, \"ride along\", with ‹tanya›, \"ask\": you borrow a moment of someone's time.",
+    "Two goodbyes depend on who moves. «Selamat jalan», \"safe going\", is said to the person leaving; «Selamat tinggal», \"safe staying\", to the person who stays. «Selamat tinggal» sounds final, so everyday partings use «Jumpa lagi» or «Jumpa esok».",
+    "Titles matter. Use «Encik» for a man, «Puan» for a married or senior woman and «Cik» for a young woman, before the name. A title on its own is the polite \"you\": «Puan pula?» «Abang» and «Kakak», \"older brother\" and \"older sister\", are friendly titles for waiters, drivers and shop staff of about your age; «Pak cik» and «Mak cik», \"uncle\" and \"auntie\", are for older people."
+   ],
+   "ja": [
+    "あいさつの最初の語 «Selamat» は、アラビア語の salāma（無事・平安）から来ています。«Selamat pagi» は「よい朝でありますように」という願いです。«Khabar» もアラビア語で「便り」の意味なので、«Apa khabar?» は「どんな便り？」、«Khabar baik» は「よい便り」です。",
+    "«Terima kasih» は ‹terima›（受け取る）と ‹kasih›（愛情）から成り、相手の好意を受け取るという意味です。«Tumpang tanya» は ‹tumpang›（相乗りする）と ‹tanya›（たずねる）で、相手の時間を少し借りる表現です。",
+    "別れのあいさつは、だれが動くかで変わります。«Selamat jalan»（無事に行って）は出かける人に、«Selamat tinggal»（無事に残って）は残る人に言います。«Selamat tinggal» は別れの響きが強いので、ふだんは «Jumpa lagi» や «Jumpa esok» を使います。",
+    "敬称も大切です。男性には «Encik»、既婚・年上の女性には «Puan»、若い女性には «Cik» を名前の前につけます。敬称だけで丁寧な「あなた」になります：«Puan pula?»。«Abang»・«Kakak»（兄・姉）は同年代の店員や運転手への親しい呼びかけ、«Pak cik»・«Mak cik»（おじさん・おばさん）は年上の人への呼びかけです。"
+   ],
+   "sources": [
+    {
+     "name": {
+      "en": "Kata-Kata card notes"
+     },
+     "cards": [
+      "ms-c01-001",
+      "ms-c01-007",
+      "ms-c01-008",
+      "ms-c01-011",
+      "ms-c01-016",
+      "ms-c01-019",
+      "ms-c01-037"
+     ]
+    },
+    {
+     "name": {
+      "en": "Ledger meanings (titles)"
+     },
+     "ledger": [
+      "L-0031",
+      "L-0032",
+      "L-0033",
+      "L-0034",
+      "L-0035"
+     ]
+    }
+   ],
+   "source_note": {
+    "en": "Sam's own etymology notes were not available to the Cikgu Sensai builder; add them here when supplied. Not checked against Kamus Dewan."
+   },
+   "prompt": {
+    "en": "Which Malay greeting has no single Japanese equivalent?",
+    "ja": "どのマレー語のあいさつに、ぴったりの日本語がありませんか。"
+   },
+   "key": [
+    {
+     "en": "Expected: «Selamat tengah hari» / «Selamat petang» split こんにちは."
+    }
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "test",
+   "title": {
+    "en": "Chapter test and self-check",
+    "ja": "小テストとできるチェック"
+   },
+   "block": "D",
+   "minutes": 10,
+   "points": [
+    "ms-c01-g02",
+    "ms-c01-g03",
+    "ms-c01-g04",
+    "ms-c01-g05",
+    "ms-c01-g06",
+    "ms-c01-g08"
+   ],
+   "explain": {
+    "en": "A ten-minute, low-stakes check: listening, words and grammar, reading, and one speaking task. Then tick the \"I can\" list.",
+    "ja": "10分の小テストです（点数より確認のため）。聞く・単語と文法・読む、そして話す課題が一つあります。最後に「できる」チェックをします。"
+   },
+   "reading_text": [
+    {
+     "label": "Message",
+     "ms": "Selamat malam, Encik Tanaka. Maaf, saya minta diri dulu. Jumpa esok! — Mei Ling"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "sub_type": "listening",
+     "prompt": "Listen. What time of day is it? ( morning / around midday / afternoon to dusk / night )",
+     "read": "Selamat petang, Encik.",
+     "answer": "afternoon to dusk",
+     "cards": [
+      "ms-c01-004"
+     ],
+     "points": [
+      "ms-c01-g02"
+     ]
+    },
+    {
+     "id": "L2",
+     "sub_type": "listening",
+     "prompt": "Listen. What time of day is it? ( morning / around midday / afternoon to dusk / night )",
+     "read": "Selamat malam, Puan.",
+     "answer": "night",
+     "cards": [
+      "ms-c01-005"
+     ],
+     "points": [
+      "ms-c01-g02"
+     ]
+    },
+    {
+     "id": "L3",
+     "sub_type": "listening",
+     "prompt": "Listen. Is the speaker arriving or leaving?",
+     "read": "Saya minta diri dulu. Jumpa esok!",
+     "answer": "leaving",
+     "cards": [
+      "ms-c01-022",
+      "ms-c01-024",
+      "ms-c01-027"
+     ],
+     "points": [
+      "ms-c01-g06"
+     ]
+    },
+    {
+     "id": "L4",
+     "sub_type": "listening",
+     "prompt": "Listen. Who is being asked: a man, a young woman or an older woman?",
+     "read": "Apa khabar, Cik Mei Ling?",
+     "answer": "a young woman",
+     "cards": [
+      "ms-c01-036",
+      "ms-c01-012"
+     ],
+     "points": [
+      "ms-c01-g03"
+     ]
+    },
+    {
+     "id": "L5",
+     "sub_type": "listening",
+     "prompt": "Listen and choose the reply: a «Sama-sama.» b «Selamat datang.» c «Maaf.»",
+     "read": "Terima kasih, Pak cik.",
+     "answer": "a «Sama-sama.»",
+     "cards": [
+      "ms-c01-016",
+      "ms-c01-017"
+     ],
+     "points": [
+      "ms-c01-g05"
+     ]
+    },
+    {
+     "id": "V1",
+     "sub_type": "words",
+     "prompt": "It is 8 am. «Selamat ___, Puan.»",
+     "answer": "«pagi»",
+     "cards": [
+      "ms-c04-008",
+      "ms-c01-002"
+     ],
+     "points": [
+      "ms-c01-g02"
+     ]
+    },
+    {
+     "id": "V2",
+     "sub_type": "words",
+     "prompt": "Greet Mr Rahman politely: «Selamat pagi, ___ Rahman.»",
+     "answer": "«Encik»",
+     "cards": [
+      "ms-c01-034"
+     ],
+     "points": [
+      "ms-c01-g03"
+     ]
+    },
+    {
+     "id": "V3",
+     "sub_type": "grammar",
+     "prompt": "Return the question: «Khabar baik, terima kasih. Encik ___?»",
+     "answer": "«pula»",
+     "cards": [
+      "ms-c01-015"
+     ],
+     "points": [
+      "ms-c01-g04"
+     ]
+    },
+    {
+     "id": "V4",
+     "sub_type": "grammar",
+     "prompt": "Say \"I am fine too\": «Saya ___ baik.»",
+     "answer": "«pun»",
+     "cards": [
+      "ms-c01-039"
+     ],
+     "points": [
+      "ms-c01-g04"
+     ]
+    },
+    {
+     "id": "V5",
+     "sub_type": "grammar",
+     "prompt": "Put in order: «dulu / saya / diri / minta»",
+     "answer": "«Saya minta diri dulu.»",
+     "cards": [
+      "ms-c01-022",
+      "ms-c01-023"
+     ],
+     "points": [
+      "ms-c01-g06"
+     ]
+    },
+    {
+     "id": "V6",
+     "sub_type": "words",
+     "prompt": "Someone says «Terima kasih.» You answer: ____",
+     "answer": "«Sama-sama.»",
+     "cards": [
+      "ms-c01-017"
+     ],
+     "points": [
+      "ms-c01-g05"
+     ]
+    },
+    {
+     "id": "V7",
+     "sub_type": "words",
+     "prompt": "Politely get a stranger's attention to ask something: ____",
+     "answer": "«Maaf, tumpang tanya.»",
+     "cards": [
+      "ms-c01-018",
+      "ms-c01-019"
+     ],
+     "points": [
+      "ms-c01-g05"
+     ]
+    },
+    {
+     "id": "V8",
+     "sub_type": "words",
+     "prompt": "Write the spoken form of «tidak»: ____",
+     "answer": "«tak» (spoken)",
+     "cards": [
+      "ms-c01-033"
+     ],
+     "points": [
+      "ms-c01-g08"
+     ]
+    },
+    {
+     "id": "R1",
+     "sub_type": "reading",
+     "prompt": "Read the message above. When was it sent: morning or night?",
+     "answer": "night («Selamat malam»)",
+     "cards": [
+      "ms-c01-005"
+     ],
+     "points": [
+      "ms-c01-g02"
+     ]
+    },
+    {
+     "id": "R2",
+     "sub_type": "reading",
+     "prompt": "Who wrote it?",
+     "answer": "Mei Ling",
+     "cards": [
+      "ms-c01-036"
+     ],
+     "points": [
+      "ms-c01-g03"
+     ]
+    },
+    {
+     "id": "R3",
+     "sub_type": "reading",
+     "prompt": "What is she doing: arriving, or leaving first?",
+     "answer": "leaving first («minta diri dulu»)",
+     "cards": [
+      "ms-c01-022",
+      "ms-c01-023"
+     ],
+     "points": [
+      "ms-c01-g06"
+     ]
+    },
+    {
+     "id": "R4",
+     "sub_type": "reading",
+     "prompt": "When will they meet again?",
+     "answer": "tomorrow («esok»)",
+     "cards": [
+      "ms-c01-027"
+     ],
+     "points": [
+      "ms-c01-g06"
+     ]
+    },
+    {
+     "id": "S1",
+     "sub_type": "speaking",
+     "prompt": "Speaking: it is 6 pm. Your teacher is a colleague. Greet them, ask how they are, answer, and take your leave.",
+     "answer": "Check: «Selamat petang» + title; «Apa khabar?»; «Khabar baik ... pula?»; «Saya minta diri dulu. Jumpa esok!»",
+     "cards": [
+      "ms-c01-004",
+      "ms-c01-012",
+      "ms-c01-022"
+     ],
+     "points": [
+      "ms-c01-g02",
+      "ms-c01-g04",
+      "ms-c01-g06"
+     ]
+    }
+   ],
+   "self_check": [
+    {
+     "en": "I can greet people at the right time of day and use the right title.",
+     "ja": "時間帯に合ったあいさつをして、正しい敬称が使える。"
+    },
+    {
+     "en": "I can ask how someone is, answer, and return the question.",
+     "ja": "相手の様子をたずね、答え、同じ質問を返せる。"
+    },
+    {
+     "en": "I can follow short greetings when I hear them and read greeting messages.",
+     "ja": "短いあいさつを聞いて分かり、あいさつのメッセージが読める。"
+    },
+    {
+     "en": "I can act out a first-day greeting scene and handle a change of plan.",
+     "ja": "初出勤のあいさつ場面を演じ、予定の変更に対応できる。"
+    },
+    {
+     "en": "One thing I will practise in Kata-Kata this week: ____________________",
+     "ja": "今週 Kata-Kata で練習すること：____________________"
+    }
+   ],
+   "key": [
+    {
+     "en": "Low-stakes: record items to recycle in the chapter 2 recall, not a score."
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "pronunciation",
+   "title": {
+    "en": "Pronunciation and spelling block",
+    "ja": "発音とつづり"
+   },
+   "block": "P",
+   "minutes": 45,
+   "points": [
+    "ms-c01-g07"
+   ],
+   "goal": {
+    "en": "I can read greetings aloud using Malay spelling rules.",
+    "ja": "つづりのルールを使ってあいさつを音読できる。"
+   },
+   "explain": {
+    "en": "Malay spelling is close to regular. Practise the sounds Japanese speakers find tricky, then take a short dictation.",
+    "ja": "マレー語のつづりと発音はほぼ規則的です。日本語話者が注意したい音を練習し、最後に書き取りをします。"
+   },
+   "sections": [
+    {
+     "heading": {
+      "en": "1 · Vowels",
+      "ja": "1・母音"
+     },
+     "lines": [
+      {
+       "en": "a, i, o are close to Japanese あ, い, お. u is rounder than う: «Jumpa», «Puan»."
+      },
+      {
+       "en": "e has two sounds and the spelling does not show which. Weak e (like the a in \"about\"): «selamat», «petang», «terima kasih», «Encik»."
+      },
+      {
+       "en": "Clear e (like え): «esok». Learn each word with its sound.",
+       "ja": "e には二つの音があり、つづりでは区別しません。弱い e（あいまい母音）：«selamat»、«petang»。はっきりした e（え）：«esok»。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "2 · Consonants",
+      "ja": "2・子音"
+     },
+     "lines": [
+      {
+       "en": "c sounds like ち: «Cik», «Encik», «Pak cik»."
+      },
+      {
+       "en": "ng is one sound, as in \"sing\" (no ぐ after it): «petang», «tengah hari»."
+      },
+      {
+       "en": "kh, from Arabic, is a soft sound from the back of the throat: «khabar»."
+      },
+      {
+       "en": "Final k is a catch in the throat, not a full く: «baik», «tidak», «Pak cik», «Mak cik»."
+      },
+      {
+       "en": "r and l are different sounds: «terima kasih», «diri» (tap the r); «selamat», «lagi», «malam» (tongue touches for l)."
+      },
+      {
+       "en": "No extra vowel after a final consonant: «maaf», not \"maafu\"; «malam», not \"maramu\". Double aa in «maaf» is two syllables: ma-af.",
+       "ja": "ち・ん・のどの音などに注意。語末に母音を足さないこと。r と l は別の音です。"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "3 · Read aloud in pairs",
+      "ja": "3・ペアで音読"
+     },
+     "lines": [
+      {
+       "en": "«pagi» · «petang» · «malam» · «esok»"
+      },
+      {
+       "en": "«Encik» · «Cik» · «Pak cik» · «Mak cik»"
+      },
+      {
+       "en": "«baik» · «tidak» · «maaf»"
+      },
+      {
+       "en": "«terima kasih» · «selamat» · «lagi» · «diri»"
+      },
+      {
+       "en": "«sama-sama» · «hati-hati» (a repeated word is written with a hyphen)"
+      },
+      {
+       "en": "«Selamat berkenalan» · «khabar» · «Apa khabar?»"
+      }
+     ]
+    },
+    {
+     "heading": {
+      "en": "4 · Dictation",
+      "ja": "4・書き取り"
+     },
+     "lines": [
+      {
+       "en": "Your teacher reads eight words. Write them.",
+       "ja": "先生が八つの語を読みます。書きましょう。"
+      },
+      {
+       "en": "1 ________  2 ________  3 ________  4 ________"
+      },
+      {
+       "en": "5 ________  6 ________  7 ________  8 ________"
+      },
+      {
+       "en": "Check: is there a hyphen in a repeated word? Did you write ng, c and kh correctly?"
+      }
+     ]
+    }
+   ],
+   "key": [
+    {
+     "en": "Dictation (read twice): 1 «pagi» 2 «malam» 3 «esok» 4 «baik» 5 «Encik» 6 «khabar» 7 «petang» 8 «sama-sama»."
+    },
+    {
+     "en": "Unverified: these pronunciation notes are from general knowledge of standard Malaysian Malay, not checked against a reference. Sam to confirm before teaching."
+    }
+   ]
+  }
+ ],
+ "fast": {
+  "id": "fast",
+  "title": {
+   "en": "Fast-course summary pack",
+   "ja": "速習コース"
+  },
+  "block": "Fast",
+  "minutes": 45,
+  "points": [
+   "ms-c01-g02",
+   "ms-c01-g03",
+   "ms-c01-g04",
+   "ms-c01-g05",
+   "ms-c01-g06"
+  ],
+  "explain": {
+   "en": "Fast course: chapter 1 in one 45-minute session, then self-study in Kata-Kata. Goals, 20 core words, patterns, a conversation, a task, a self-check and a self-study guide.",
+   "ja": "速習コース用：第1章を45分1回で学び、残りは Kata-Kata で自習します。目標、基本の20語、文型、会話、タスク、チェック、自習ガイドがあります。"
+  },
+  "goals": [
+   {
+    "en": "I can greet people at the right time of day and use the right title.",
+    "ja": "時間帯に合ったあいさつと敬称が使える。"
+   },
+   {
+    "en": "I can ask how someone is, answer, and return the question.",
+    "ja": "様子をたずね、答え、質問を返せる。"
+   },
+   {
+    "en": "I can thank, apologise and politely ask for attention.",
+    "ja": "お礼・おわび・呼びかけができる。"
+   },
+   {
+    "en": "I can take my leave politely.",
+    "ja": "丁寧に別れのあいさつができる。"
+   }
+  ],
+  "core": [
+   "ms-c01-002",
+   "ms-c01-003",
+   "ms-c01-004",
+   "ms-c01-005",
+   "ms-c01-006",
+   "ms-c01-031",
+   "ms-c01-012",
+   "ms-c01-014",
+   "ms-c01-015",
+   "ms-c01-039",
+   "ms-c01-016",
+   "ms-c01-017",
+   "ms-c01-018",
+   "ms-c01-019",
+   "ms-c01-034",
+   "ms-c01-035",
+   "ms-c01-036",
+   "ms-c01-022",
+   "ms-c01-026",
+   "ms-c01-027"
+  ],
+  "core_note": {
+   "en": "Spoken form: «tak» is the spoken form of «tidak» (no, not).",
+   "ja": "話し言葉：«tak» は «tidak»（いいえ・〜ない）の話し言葉です。"
+  },
+  "patterns": [
+   {
+    "frame": "ms-c01-f01",
+    "examples": [
+     "Selamat pagi, Puan Aini.",
+     "Selamat malam, Pak cik."
+    ]
+   },
+   {
+    "frame": "ms-c01-f02",
+    "examples": [
+     "Apa khabar, Encik Tanaka?",
+     "Apa khabar, Cik Mei Ling?"
+    ]
+   },
+   {
+    "frame": "ms-c01-f03",
+    "examples": [
+     "Khabar baik, terima kasih. Puan pula?",
+     "Saya pun baik."
+    ]
+   },
+   {
+    "frame": "ms-c01-f04",
+    "examples": [
+     "Maaf, tumpang tanya. Encik Tanaka?",
+     "Ya, saya Tanaka."
+    ]
+   },
+   {
+    "frame": "ms-c01-f05",
+    "examples": [
+     "Saya minta diri dulu. Jumpa esok!",
+     "Jumpa lagi!"
+    ]
+   }
+  ],
+  "remember": {
+   "en": "Remember: the title comes before the name; «pun» comes after the word; «Selamat jalan» is said to the person leaving.",
+   "ja": "敬称は名前の前、«pun» は語のあと、«Selamat jalan» は出かける人に言います。"
+  },
+  "model": [
+   {
+    "speaker": "Aini",
+    "ms": "Selamat pagi! Selamat datang."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Selamat pagi, Puan. Saya Tanaka."
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Oh, Encik Tanaka! Apa khabar?"
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Khabar baik, terima kasih. Puan pula?"
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Saya pun baik. Selamat berkenalan."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Selamat berkenalan, Puan Aini."
+   },
+   {
+    "cue": {
+     "en": "6 pm",
+     "ja": "午後6時"
+    }
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Maaf, Puan Aini. Saya minta diri dulu."
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Ya, ya. Jumpa esok, Encik Tanaka."
+   },
+   {
+    "speaker": "Tanaka",
+    "ms": "Jumpa esok. Terima kasih, Puan."
+   },
+   {
+    "speaker": "Aini",
+    "ms": "Sama-sama. Selamat jalan!"
+   }
+  ],
+  "task": [
+   {
+    "en": "A: It is your first morning at a new office. Greet the receptionist, say your name, ask how they are.",
+    "ja": "A：新しい会社の初日の朝。受付にあいさつし、名前を言い、様子をたずねます。"
+   },
+   {
+    "en": "B: Welcome A, answer and return the question, say \"nice to meet you\".",
+    "ja": "B：歓迎し、答えて質問を返し、「よろしく」と言います。"
+   },
+   {
+    "en": "Change of plan: it is 6 pm and A leaves first. Then play it again with an older B («Pak cik» / «Mak cik»).",
+    "ja": "変更：午後6時、Aが先に帰ります。次に、Bを年上の人にしてもう一度。"
+   }
+  ],
+  "self_check": [
+   {
+    "prompt": "It is 9 pm. Greet «Puan» Aini.",
+    "answer": "«Selamat malam, Puan Aini.»"
+   },
+   {
+    "prompt": "Return the question: «Khabar baik, terima kasih. Encik ___?»",
+    "answer": "«pula»"
+   },
+   {
+    "prompt": "Someone says «Terima kasih.» You answer:",
+    "answer": "«Sama-sama.»"
+   },
+   {
+    "prompt": "Take your leave until tomorrow:",
+    "answer": "«Saya minta diri dulu. Jumpa esok!»"
+   }
+  ],
+  "guide": [
+   {
+    "en": "Before the session: Kata-Kata Sedia Kelas c01 (frames ms-c01-f01 and f02).",
+    "ja": "授業前：Sedia Kelas c01。"
+   },
+   {
+    "en": "After the session: the whole Kata-Kata chapter 1 deck with daily spaced review; frames ms-c01-f01 to f05 in the frame drill and Susun Ayat; the chapter 1 scenario \"First day at the office\"; the Dunia scene \"Greetings at the office\" (pejabat-salam).",
+    "ja": "授業後：第1章のカード全部を毎日復習し、文型を Susun Ayat で練習。Dunia の場面「オフィスのあいさつ」も。"
+   },
+   {
+    "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
+    "ja": "自習の目安は約9〜10時間。"
+   },
+   {
+    "en": "Optional take-home sheets from unit 1: vocabulary focus, drills 1 to 6, the listening focus (with a partner reading the script)."
+   }
+  ],
+  "steps": [
+   {
+    "from": 0,
+    "to": 5,
+    "do": {
+     "en": "Recall greetings learners know."
+    }
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "do": {
+     "en": "Core words (times and titles)."
+    }
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "do": {
+     "en": "Patterns 1 to 5."
+    }
+   },
+   {
+    "from": 25,
+    "to": 35,
+    "do": {
+     "en": "Model conversation in pairs."
+    }
+   },
+   {
+    "from": 35,
+    "to": 45,
+    "do": {
+     "en": "Task with the change of plan, then the self-check."
+    }
+   }
+  ],
+  "key": [
+   {
+    "en": "Same content and ledger limits as unit 1. All Japanese is a draft awaiting native review."
+   }
+  ]
+ }
+}

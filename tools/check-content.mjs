@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import { runAffixGuard } from './affix-guard.mjs';
 import { isExtensionPlace, loadLedger, placedChapter, ruleProblems } from './stage-rules.mjs';
+import { checkGuru } from './guru-check.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -116,10 +117,16 @@ for (const p of ruleProblems({ ledger })) errors.push(`rules: ${p}`);
 const { flags, passes, findings } = runAffixGuard(packs);
 for (const f of flags) errors.push(`affix guard: ${f.id} (${f.unit}, ${f.check}) "${f.word}" in "${f.text}": ${f.reason}`);
 
+// Teacher material (content/guru/<lang>/cNN.json, Guru area in teacher mode): schema, links, block timings, the gapped conversation,
+// and every Malay string at its chapter with every check blocking (tools/guru-check.mjs).
+const guru = checkGuru(packs);
+errors.push(...guru.errors.map((e) => `guru: ${e}`));
+
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';
+console.log(`guru: ${guru.files.length} chapter file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`);
 console.log(`affix guard: ${flags.length} flags, ${passes.length} derivations checked; Stage 1 findings that do not block: ${notBlocking}`);
 if (errors.length) {
   console.error(errors.map((e) => `  ✗ ${e}`).join('\n'));

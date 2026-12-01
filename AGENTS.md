@@ -1,0 +1,23 @@
+# Working on Kata-Kata (for Claude, Sonnet and other agents)
+
+1. **Read [docs/HANDOFF.md](docs/HANDOFF.md) first.** It holds the current state, the checks to run and the open items. Then the
+   README. Update HANDOFF.md at the end of a session that changes anything.
+2. **Structural changes go on a branch with a pull request.** Structural means the format (a JSON schema, the pack or Guru
+   file shape, the ledger snapshot's columns), the engine (anything under `src/`, `tools/`, the build or the tests) or the
+   routes (`#/…`). Do not merge your own pull request; Sam merges.
+3. **Content-only changes may go straight to `main`**: fixing a card, a note, a frame, a Japanese draft or an existing Guru
+   string, with `npm run check` passing. A change that needs a new ledger row is not content-only (see 6).
+4. **New chapter material goes through a pull request so Claude can review it.** That covers a new Kelas or Dunia pack, a new ⚡
+   stage, and every new or newly ported Guru chapter (`content/guru/ms/cNN.json`, [docs/guru-template.md](docs/guru-template.md)).
+5. **The shared stage rules in `content/rules/` change only with Sam's approval and a fixture.** The rules are the Malay
+   affix gates, register pairs, disallowed forms and the rest that every pack and Guru file is checked against. Cikgu Sensai is
+   frozen (30 Nov 2026), so Kata-Kata now holds them: a change needs Sam's approval (written down in HANDOFF.md), a new or
+   changed case in `content/rules/stage-rules-fixtures.json` that shows it, a line in `sources` of `stage-rules.json`, and
+   `npm run check` passing (there is no hash lock). Never edit a rule to make content pass: change the content.
+6. **No new ledger rows without Sam.** If a word you need has no ledger row, or its row is placed in a later chapter, rewrite the
+   line or list the word for Sam (and Claude) in your report. The ledger sheet is Sam's.
+7. **Malay is Malaysian standard as in Kamus Dewan, never Indonesian.** Standard forms first, spoken forms marked. Japanese is a
+   draft until a native speaker has reviewed it (`ja_review: "pending"`).
+8. **Before you push:** `npm run check`, then the e2e scripts listed in HANDOFF.md ("Checks") against `npx vite preview --port 4173`.
+   Do not commit regenerated screenshots unless the screen they show changed.
+9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area never read or write learner data.
