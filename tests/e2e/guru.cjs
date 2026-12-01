@@ -114,6 +114,9 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     assert(chapters.filter((c) => !c[1]).map((c) => c[0]).join(',') === ported.join(','), `the ported chapters (${ported.join(', ')}) are open`);
     assert(chapters.filter((c) => c[1]).length === 18 - ported.length, 'chapters with no material yet are listed as not ported');
     assert(await noSideways(page), 'phone: the chapter list has no sideways scrolling');
+    // Stage 1 is listed right after chapter 9.
+    const order = await page.$$eval('.guru-chapters > li', (els) => els.map((e) => (e.querySelector('.guru-stage') ? 'stage' + e.querySelector('.guru-stage').dataset.stage : e.querySelector('.guru-chapter').dataset.chapter)));
+    assert(order.indexOf('stage1') === order.indexOf('9') + 1 && order.length === 19, `Stage 1 is listed right after chapter 9 (${order.slice(7, 12).join(', ')} ...)`);
     await shot(page, 'phone-01-list.png');
 
     await page.click('.guru-chapter[data-chapter="1"]');
@@ -168,6 +171,35 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
         assert(await noSideways(page), `phone: chapter ${n} ${sec} has no sideways scrolling`);
       }
     }
+
+    // Chapter 9 leads on to Stage 1, and Stage 1 back to chapter 9.
+    await page.goto(BASE + '#/guru/9');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    assert((await page.textContent('.guru-foot')).includes('Stage 1 ›'), 'chapter 9: the next link is Stage 1');
+    await page.click('.guru-foot .btn:last-child');
+    await page.waitForSelector('.guru-stage-page[data-section="review"]');
+    assert(page.url().endsWith('#/guru/stage1'), 'the Stage 1 link opens #/guru/stage1');
+    assert((await page.textContent('.guru-foot')).includes('‹ Chapter 9'), 'Stage 1: the previous link is chapter 9');
+    const stageTabs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
+    assert(stageTabs.join(',') === 'review,test,scripts,sheet,record', `Stage 1 has its sections (${stageTabs.join(', ')})`);
+    assert((await page.textContent('.guru-ja-draft')).includes('draft'), 'Stage 1: the Japanese-draft note is shown');
+    for (const sec of stageTabs) {
+      await page.click(`.guru-tabs [data-sec="${sec}"]`);
+      await page.waitForSelector(`.guru-stage-page[data-section="${sec}"] .guru-item`);
+      assert(await noSideways(page), `phone: Stage 1 ${sec} has no sideways scrolling`);
+    }
+    await page.click('.guru-tabs [data-sec="test"]');
+    await page.waitForSelector('.guru-stage-page[data-section="test"] .guru-passmark');
+    assert((await page.textContent('.guru-passmark')).includes('48 of 80'), 'the test shows the 48 / 80 pass mark as guidance');
+    assert((await page.$$('.guru-stage-page [data-item^="A-L"]')).length === 10 && (await page.$$('.guru-stage-page [data-item^="B-L"]')).length === 10, 'both versions list their 10 listening items');
+    assert(await page.$eval('.guru-stage-page [data-item="A-L1"] .guru-ans', (e) => e.hidden), 'the answers are hidden at first');
+    await page.keyboard.press('r');
+    assert(!(await page.$eval('.guru-stage-page [data-item="A-L1"] .guru-ans', (e) => e.hidden)), 'R shows the answers');
+    await shot(page, 'phone-05-stage1-test.png');
+    await page.keyboard.press('r');
+    await page.click('.guru-tabs [data-sec="scripts"]');
+    await page.waitForSelector('.guru-stage-page[data-section="scripts"] .guru-lines');
+    await shot(page, 'phone-06-stage1-scripts.png');
 
     const after = await idbAll(page);
     assert(before === after, 'nothing in IndexedDB changed (learner state, teacher setting, slots)');

@@ -1,0 +1,575 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "katakata.guru.stage/1",
+  "title": "Kata-Kata teacher material (Guru) for one stage: its review block, its stage test and the record",
+  "description": "content/guru/<lang>/stageN.json. The stage review, the stage test (two parallel versions, each with a listening, reading, writing and speaking paper), the teacher's administration sheet and the stage record, ported from Cikgu Sensai (frozen 30 Nov 2026) and shown in the Guru area after the last chapter of the stage (Stage 1 after chapter 9). The pass mark is teacher guidance shown with the test: nothing in the app checks it or records a result. Malay rules as in guru.schema.json: a field named `ms` (and a script line) is Malay only; in every other string Malay is wrapped in «…» and a root or standard form named in a card note in ‹…›. tools/guru-check.mjs checks every Malay span at the stage's last chapter, after the core packs of chapters 1 to that chapter, with every check blocking.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "lang",
+    "id",
+    "stage",
+    "after_chapter",
+    "chapters",
+    "status",
+    "ja_review",
+    "source",
+    "title",
+    "goal",
+    "review",
+    "test",
+    "sheet",
+    "record"
+  ],
+  "properties": {
+    "schema": {
+      "const": "katakata.guru.stage/1"
+    },
+    "lang": {
+      "const": "ms"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^stage\\d$"
+    },
+    "stage": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "after_chapter": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 18,
+      "description": "The stage entry is listed after this chapter and its Malay is checked at this chapter."
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 18
+      }
+    },
+    "status": {
+      "enum": [
+        "live",
+        "draft"
+      ]
+    },
+    "ja_review": {
+      "enum": [
+        "pending",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repo",
+        "commit",
+        "files"
+      ],
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "minLength": 7
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "title": {
+      "$ref": "#/$defs/text"
+    },
+    "goal": {
+      "$ref": "#/$defs/text"
+    },
+    "review": {
+      "$ref": "#/$defs/sheet"
+    },
+    "test": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "cefr",
+        "marks",
+        "minutes",
+        "pass",
+        "versions",
+        "compulsory_chapter"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "cefr": {
+          "type": "string"
+        },
+        "marks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "section",
+            "total"
+          ],
+          "properties": {
+            "section": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "minutes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "listening",
+            "reading",
+            "writing",
+            "speaking"
+          ],
+          "properties": {
+            "listening": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "reading": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "writing": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "speaking": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "pass": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "total",
+            "section",
+            "status"
+          ],
+          "properties": {
+            "total": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "section": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "status": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "description": "The pass mark: teacher guidance shown with the test, not a gate (Sam, 30 Nov 2026)."
+        },
+        "versions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "papers"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Z]$"
+              },
+              "papers": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/paper"
+                }
+              }
+            }
+          }
+        },
+        "scripts_note": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "How the teacher reads the listening scripts (the scripts themselves are in each listening paper)."
+        },
+        "compulsory_chapter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 18,
+          "description": "The chapter every version must test in two places: one compulsory comparison item and one compulsory card (Stage 1: chapter 6, comparing)."
+        }
+      }
+    },
+    "sheet": {
+      "$ref": "#/$defs/sheet"
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "cefr",
+        "chapters",
+        "completion",
+        "learner_records",
+        "review_status"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "cefr": {
+          "type": "string"
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 18
+          }
+        },
+        "completion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "flag",
+            "label",
+            "rule"
+          ],
+          "properties": {
+            "flag": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            },
+            "rule": {
+              "$ref": "#/$defs/text"
+            },
+            "note": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "learner_records": {
+          "$ref": "#/$defs/text"
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "reviewed"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ja": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Prose in English, with a Japanese draft when the source has one. Malay inside is wrapped in «…»."
+    },
+    "texts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "cid": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^ms-"
+    },
+    "ms": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Malay only."
+    },
+    "sheet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "sections"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "block": {
+          "type": "string"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "goal": {
+          "$ref": "#/$defs/text"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "heading",
+              "lines"
+            ],
+            "properties": {
+              "heading": {
+                "$ref": "#/$defs/text"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          }
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        }
+      }
+    },
+    "paper": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sub_type",
+        "title",
+        "minutes",
+        "marks",
+        "goal",
+        "explain",
+        "instructions",
+        "parts"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "sub_type": {
+          "enum": [
+            "listening",
+            "reading",
+            "writing",
+            "speaking"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "marks": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "goal": {
+          "$ref": "#/$defs/text"
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        },
+        "instructions": {
+          "$ref": "#/$defs/texts"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        },
+        "key": {
+          "$ref": "#/$defs/texts"
+        }
+      }
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "items"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cid"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "context": {
+          "$ref": "#/$defs/text"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "What the learner reads or fills in (signs, a price board, a form): prose with Malay in «…»."
+        },
+        "script": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "speaker",
+              "ms"
+            ],
+            "properties": {
+              "speaker": {
+                "type": "string"
+              },
+              "ms": {
+                "$ref": "#/$defs/ms"
+              }
+            }
+          },
+          "description": "The text the teacher reads aloud (listening)."
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "prompt",
+        "marks",
+        "chapters",
+        "answer"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]-[LRWS]\\d+(\\.\\d+)?$"
+        },
+        "prompt": {
+          "$ref": "#/$defs/text"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "tasks": {
+          "$ref": "#/$defs/texts"
+        },
+        "examiner": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "The examiner's lines (speaking): prose with Malay in «…»."
+        },
+        "marks": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "chapters": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 18
+          }
+        },
+        "answer": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cardId"
+          },
+          "description": "Words actually tested."
+        },
+        "compulsory": {
+          "enum": [
+            "comparison",
+            "card"
+          ],
+          "description": "Chapter 6 (comparing) is compulsory in both versions: one listening item and speaking card 2."
+        }
+      }
+    }
+  }
+}

@@ -8,7 +8,26 @@
 import { content } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
-import { loadGuru, pick, runs, sectionOfComponent, sectionsOf, type GLine, type GSheet, type GText, type GuruChapter, type GuruSection } from '../core/guru';
+import {
+  guruSequence,
+  loadGuru,
+  loadStages,
+  pick,
+  runs,
+  sectionOfComponent,
+  sectionsOf,
+  stageSectionsOf,
+  type GLine,
+  type GSheet,
+  type GStageItem,
+  type GStagePaper,
+  type GText,
+  type GuruChapter,
+  type GuruSection,
+  type GuruStage,
+  type GuruStop,
+  type StageSection,
+} from '../core/guru';
 import { teacher } from '../core/teacher';
 import { button, h, mount } from '../core/ui';
 
@@ -136,13 +155,13 @@ function grammarSection(g: GuruChapter): HTMLElement[] {
   ];
   const seenInUnit = new Map<string, number>();
   g.grammar.notes.forEach((n) => {
-    const f = n.frame ? content.frames.get(n.frame) : undefined;
+    const fs = (n.frames ?? []).map((id) => content.frames.get(id)).filter((f): f is NonNullable<typeof f> => !!f);
     const no = (seenInUnit.get(n.unit ?? '') ?? 0) + 1;
     seenInUnit.set(n.unit ?? '', no);
     const pts = n.points?.map((p) => pick(label.get(p), readLang())).join(' · ');
     out.push(
-      item(n.id, { en: `${t('guru.pattern', { n: no })} · ${n.frame ?? n.points?.map((p) => p.slice(-3)).join(', ') ?? ''}` }, { unit: n.unit }, [
-        f ? h('p', { class: 'guru-frame' }, ms(f.frame, 'gm guru-frame-ms'), h('br'), ms(f.example), h('span', { class: 'muted' }, ' · ', readLang() === 'ja' ? f.meaning_ja ?? f.meaning_en : f.meaning_en)) : null,
+      item(n.id, { en: `${t('guru.pattern', { n: no })} · ${n.frames?.join(', ') ?? n.points?.map((p) => p.slice(-3)).join(', ') ?? ''}` }, { unit: n.unit }, [
+        ...fs.map((f) => h('p', { class: 'guru-frame' }, ms(f.frame, 'gm guru-frame-ms'), h('br'), ms(f.example), h('span', { class: 'muted' }, ' · ', readLang() === 'ja' ? f.meaning_ja ?? f.meaning_en : f.meaning_en))),
         h('table', { class: 'guru-qa' }, h('tbody', null, n.qa.map((x) => h('tr', null, h('th', null, 'A'), h('td', null, ms(x.a)), h('th', null, 'B'), h('td', null, ms(x.b)))))),
         txt(n.note, 'p'),
         n.contrast ? h('p', { class: 'guru-contrast' }, '🇯🇵 ', txt(n.contrast, 'span')) : null,
@@ -356,7 +375,7 @@ function fastSection(g: GuruChapter): HTMLElement[] {
       ),
       sub(
         t('guru.patterns'),
-        h('ol', null, f.patterns.map((p) => h('li', null, ms(content.frames.get(p.frame)?.frame ?? p.frame, 'gm guru-frame-ms'), h('br'), p.examples.map((x, i) => [i ? ' / ' : '', ms(x)])))),
+        h('ol', null, f.patterns.map((p) => h('li', null, (p.frames ?? []).map((id, i) => [i ? ' · ' : '', ms(content.frames.get(id)?.frame ?? id, 'gm guru-frame-ms')]), p.frames?.length ? h('br') : null, p.examples.map((x, i) => [i ? ' / ' : '', ms(x)])))),
         f.remember ? txt(f.remember, 'p') : null,
       ),
       f.model ? sub(t('guru.model'), lines(f.model)) : null,
@@ -405,7 +424,7 @@ function measureStrip(): void {
   if (strip) document.documentElement.style.setProperty('--guru-strip', `${strip.offsetHeight}px`);
 }
 
-function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[]): void {
+function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[], stages: GuruStage[]): void {
   const have = new Map(guru.map((g) => [g.chapter, g]));
   const lang = getLang();
   mount(
@@ -418,21 +437,40 @@ function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[]): void 
       h(
         'ul',
         { class: 'list guru-chapters' },
-        content.chapters.map((ch) => {
+        content.chapters.flatMap((ch) => {
           const g = have.get(ch.chapter);
-          return h(
-            'li',
-            null,
+          return [
             h(
-              'button',
-              { class: 'guru-chapter' + (g ? '' : ' empty'), type: 'button', disabled: !g, 'data-chapter': String(ch.chapter), onclick: () => nav.go(`guru/${ch.chapter}`) },
-              h('b', { class: 'ln-num' }, String(ch.chapter)),
-              ' ',
-              h('span', { lang: 'ms' }, ch.title.ms),
-              h('span', { class: 'muted small' }, ' · ', lang === 'ja' ? ch.title.ja ?? ch.title.en : ch.title.en),
-              g ? null : h('span', { class: 'muted small guru-not-yet' }, ' · ', t('guru.not_yet')),
+              'li',
+              null,
+              h(
+                'button',
+                { class: 'guru-chapter' + (g ? '' : ' empty'), type: 'button', disabled: !g, 'data-chapter': String(ch.chapter), onclick: () => nav.go(`guru/${ch.chapter}`) },
+                h('b', { class: 'ln-num' }, String(ch.chapter)),
+                ' ',
+                h('span', { lang: 'ms' }, ch.title.ms),
+                h('span', { class: 'muted small' }, ' · ', lang === 'ja' ? ch.title.ja ?? ch.title.en : ch.title.en),
+                g ? null : h('span', { class: 'muted small guru-not-yet' }, ' · ', t('guru.not_yet')),
+              ),
             ),
-          );
+            // a stage's review, test and record are listed right after its last chapter
+            ...stages
+              .filter((st) => st.after_chapter === ch.chapter)
+              .map((st) =>
+                h(
+                  'li',
+                  { class: 'guru-stage-row' },
+                  h(
+                    'button',
+                    { class: 'guru-stage', type: 'button', 'data-stage': String(st.stage), onclick: () => nav.go(`guru/${st.id}`) },
+                    h('b', { class: 'ln-num' }, '📋'),
+                    ' ',
+                    h('span', null, pick(st.title, lang === 'ja' ? 'ja' : 'en')),
+                    h('span', { class: 'muted small' }, ' · ', t('guru.stage_after', { n: st.after_chapter })),
+                  ),
+                ),
+              ),
+          ];
         }),
       ),
     ),
@@ -455,12 +493,25 @@ const RENDER: Record<GuruSection, (g: GuruChapter, go: (s: GuruSection, id?: str
   fast: fastSection,
 };
 
-function chapterScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[], g: GuruChapter, section: GuruSection, focusId?: string): void {
+const stopRoute = (x: GuruStop) => (x.kind === 'chapter' ? `guru/${x.chapter.chapter}` : `guru/${x.stage.id}`);
+const stopLabel = (x: GuruStop) => (x.kind === 'chapter' ? t('common.chapter', { n: x.chapter.chapter }) : t('guru.stage_label', { n: x.stage.stage }));
+
+function footer(nav: GuruNav, seq: GuruStop[], at: (x: GuruStop) => boolean): HTMLElement {
+  const idx = seq.findIndex(at);
+  const prev = seq[idx - 1];
+  const next = seq[idx + 1];
+  return h(
+    'div',
+    { class: 'row guru-foot' },
+    prev ? button(`‹ ${stopLabel(prev)}`, () => nav.go(stopRoute(prev)), 'btn btn-ghost') : null,
+    h('span', { class: 'strip-gap' }),
+    next ? button(`${stopLabel(next)} ›`, () => nav.go(stopRoute(next)), 'btn btn-ghost') : null,
+  );
+}
+
+function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], g: GuruChapter, section: GuruSection, focusId?: string): void {
   const secs = sectionsOf(g);
   const ch = content.chapters.find((c) => c.chapter === g.chapter);
-  const idx = guru.indexOf(g);
-  const prev = guru[idx - 1];
-  const next = guru[idx + 1];
   const go = (s: GuruSection, id?: string) => {
     if (view.focus !== -2) view.focus = -1;
     nav.go(`guru/${g.chapter}/${s}${id ? '/' + id : ''}`);
@@ -507,13 +558,7 @@ function chapterScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapter[], g: 
         answersBtn,
       ),
       h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.sec.${section}`) }, body),
-      h(
-        'div',
-        { class: 'row guru-foot' },
-        prev ? button(`‹ ${t('common.chapter', { n: prev.chapter })}`, () => nav.go(`guru/${prev.chapter}`), 'btn btn-ghost') : null,
-        h('span', { class: 'strip-gap' }),
-        next ? button(`${t('common.chapter', { n: next.chapter })} ›`, () => nav.go(`guru/${next.chapter}`), 'btn btn-ghost') : null,
-      ),
+      footer(nav, seq, (x) => x.kind === 'chapter' && x.chapter === g),
       h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
     ),
   );
@@ -558,6 +603,177 @@ function toggleLang(): void {
   redraw?.();
 }
 
+
+// ---------------------------------------------------------------- stage entries (Stage 1 after chapter 9)
+
+const SUBTYPE_ICON: Record<GStagePaper['sub_type'], string> = { listening: '🎧', reading: '📖', writing: '✍️', speaking: '🗣' };
+
+function stageItemRow(it: GStageItem, c: GuruStage): HTMLElement {
+  const compulsory = it.compulsory ? h('span', { class: 'guru-flag' }, ' ', t('guru.stage_compulsory_item', { n: c.test.compulsory_chapter })) : null;
+  return h(
+    'li',
+    { 'data-item': it.id },
+    h('b', null, it.id, '. '),
+    it.title ? txt(it.title, 'span') : txt(it.prompt, 'span'),
+    ' ',
+    h('span', { class: 'guru-marks' }, t('guru.stage_marks_n', { n: it.marks })),
+    compulsory,
+    it.tasks?.length ? h('ol', { class: 'guru-items guru-card-tasks' }, it.tasks.map((x) => txt(x, 'li'))) : null,
+    h(
+      'div',
+      { class: 'guru-ans', hidden: !view.answers },
+      it.examiner?.length ? h('div', { class: 'guru-examiner' }, h('b', null, '🗣 ', t('guru.stage_examiner'), ': '), it.examiner.map((x) => prose(x, 'p'))) : null,
+      h('p', null, h('b', null, '→ '), prose(it.answer)),
+      h('p', { class: 'muted small' }, t('guru.stage_chapters', { c: it.chapters.join(', ') })),
+    ),
+  );
+}
+
+function paperCard(p: GStagePaper, versionId: string, c: GuruStage): HTMLElement {
+  const lang = readLang();
+  return item(
+    `${versionId.toLowerCase()}-${p.sub_type}`,
+    { en: `${SUBTYPE_ICON[p.sub_type]} ${t('guru.stage_version', { v: versionId })} · ${t(`guru.stage_paper.${p.sub_type}`)}` },
+    { minutes: p.minutes, explain: p.explain },
+    [
+      h('p', { class: 'guru-goal' }, '🎯 ', txt(p.goal, 'span')),
+      ...p.instructions.map((x) => txt(x, 'p', 'muted small')),
+      ...p.parts.map((part) =>
+        sub(
+          pick(part.title, lang),
+          part.context ? txt(part.context, 'p') : null,
+          part.lines?.length ? h('div', { class: 'guru-passage' }, part.lines.map((l) => prose(l, 'p'))) : null,
+          h('ol', { class: 'guru-items guru-test' }, part.items.map((x) => stageItemRow(x, c))),
+        ),
+      ),
+    ],
+    keyLines(p.key),
+  );
+}
+
+function stageTestSection(c: GuruStage): HTMLElement[] {
+  const T = c.test;
+  const out: HTMLElement[] = [
+    item('test-overview', T.title, {}, [
+      h('p', null, t('guru.stage_marks_line', { section: T.marks.section, total: T.marks.total })),
+      h('p', { class: 'guru-passmark' }, '🎯 ', t('guru.stage_pass', { total: T.pass.total, of: T.marks.total, section: T.pass.section, marks: T.marks.section })),
+      txt(T.pass.status, 'p', 'muted small'),
+      h('p', { class: 'muted small' }, t('guru.stage_compulsory', { n: T.compulsory_chapter })),
+      h('p', { class: 'muted small' }, t('guru.stage_versions')),
+    ]),
+  ];
+  for (const v of T.versions) for (const p of v.papers) out.push(paperCard(p, v.id, c));
+  return out;
+}
+
+function stageScriptsSection(c: GuruStage): HTMLElement[] {
+  const T = c.test;
+  const out: HTMLElement[] = [];
+  if (T.scripts_note?.length) out.push(item('scripts-note', { en: t('guru.stage_scripts_head') }, {}, T.scripts_note.map((x) => txt(x, 'p'))));
+  for (const v of T.versions)
+    for (const p of v.papers.filter((x) => x.sub_type === 'listening'))
+      out.push(
+        item(`scripts-${v.id.toLowerCase()}`, { en: `📜 ${t('guru.stage_version', { v: v.id })} · ${t('guru.stage_paper.listening')}` }, { minutes: p.minutes }, [
+          ...p.parts.map((part) => sub(pick(part.title, readLang()), part.context ? txt(part.context, 'p', 'muted small') : null, part.script ? lines(part.script) : null)),
+        ]),
+      );
+  return out;
+}
+
+function stageRecordSection(c: GuruStage): HTMLElement[] {
+  const r = c.record;
+  const T = c.test;
+  return [
+    item('record', r.title, {}, [
+      h(
+        'dl',
+        { class: 'guru-record' },
+        h('dt', null, t('guru.stage_rec_cefr')),
+        h('dd', null, r.cefr),
+        h('dt', null, t('guru.stage_rec_chapters')),
+        h('dd', null, r.chapters.join(', ')),
+        h('dt', null, t('guru.stage_rec_label')),
+        h('dd', null, r.completion.label),
+        h('dt', null, t('guru.stage_rec_rule')),
+        h('dd', null, txt(r.completion.rule, 'span')),
+        h('dt', null, t('guru.stage_rec_pass')),
+        h('dd', null, t('guru.stage_pass', { total: T.pass.total, of: T.marks.total, section: T.pass.section, marks: T.marks.section }), ' ', txt(T.pass.status, 'span')),
+        h('dt', null, t('guru.stage_rec_learner')),
+        h('dd', null, txt(r.learner_records, 'span')),
+        h('dt', null, t('guru.stage_rec_status')),
+        h('dd', null, r.review_status),
+      ),
+      r.completion.note ? txt(r.completion.note, 'p', 'muted small') : null,
+    ]),
+  ];
+}
+
+const STAGE_RENDER: Record<StageSection, (c: GuruStage) => HTMLElement[]> = {
+  review: (c) => [sheet(c.review)],
+  test: stageTestSection,
+  scripts: stageScriptsSection,
+  sheet: (c) => [sheet(c.sheet)],
+  record: stageRecordSection,
+};
+
+function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruStop[], c: GuruStage, section: StageSection, focusId?: string): void {
+  const secs = stageSectionsOf(c);
+  const go = (sec: StageSection, id?: string) => {
+    if (view.focus !== -2) view.focus = -1;
+    nav.go(`guru/${c.id}/${sec}${id ? '/' + id : ''}`);
+  };
+  const lang = readLang();
+  const answersBtn = button(view.answers ? t('guru.answers_hide') : t('guru.answers_show'), () => toggleAnswers(), 'btn guru-answers' + (view.answers ? ' on' : ''));
+  answersBtn.setAttribute('aria-pressed', String(view.answers));
+  const langBtn = button(lang === 'ja' ? 'EN' : '日本語', () => toggleLang(), 'btn guru-lang');
+  langBtn.setAttribute('aria-label', t('guru.reading_lang'));
+  mount(
+    root,
+    h(
+      'div',
+      { class: 'screen guru guru-page guru-stage-page', 'data-stage': String(c.stage), 'data-section': section },
+      header(`📋 ${pick(c.title, lang)}`, () => nav.go('guru'), [langBtn]),
+      h(
+        'section',
+        { class: 'guru-intro card-box' },
+        h('p', { class: 'guru-goal' }, '🎯 ', txt(c.goal, 'span')),
+        h('p', { class: 'muted small' }, t('guru.stage_covers', { a: c.chapters[0], b: c.chapters[c.chapters.length - 1] })),
+        h(
+          'p',
+          { class: 'muted small guru-source' },
+          t('guru.source', { commit: c.source.commit }),
+          c.ja_review === 'pending' ? h('span', { class: 'guru-ja-draft' }, ' · ', t('guru.ja_draft')) : null,
+        ),
+      ),
+      h(
+        'nav',
+        { class: 'guru-tabs', 'aria-label': t('guru.title') },
+        h(
+          'div',
+          { class: 'seg guru-seg', role: 'tablist' },
+          secs.map((x) =>
+            h('button', { class: 'seg-btn' + (x === section ? ' on' : ''), type: 'button', role: 'tab', 'aria-selected': String(x === section), 'data-sec': x, onclick: () => go(x) }, t(`guru.stage_sec.${x}`)),
+          ),
+        ),
+        answersBtn,
+      ),
+      h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.stage_sec.${section}`) }, STAGE_RENDER[section](c)),
+      footer(nav, seq, (x) => x.kind === 'stage' && x.stage === c),
+      h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
+    ),
+  );
+  measureStrip();
+  root.querySelector('.guru-tabs .seg-btn.on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  window.scrollTo(0, 0);
+  if (focusId) {
+    const items = [...root.querySelectorAll<HTMLElement>('.guru-item')];
+    const i = items.findIndex((el) => el.dataset.id === focusId);
+    if (i >= 0) setFocus(i);
+  } else if (view.focus === -2) {
+    setFocus(root.querySelectorAll('.guru-item').length - 1);
+  }
+}
+
 /** Keys and a presenter clicker on the Guru chapter screen (installed once; acts only while a Guru page is shown). */
 function onKey(e: KeyboardEvent): void {
   const page = document.querySelector<HTMLElement>('.guru-page');
@@ -589,7 +805,7 @@ function onKey(e: KeyboardEvent): void {
 }
 let installed = false;
 
-/** #/guru and #/guru/N[/section[/component]]. Teacher mode only: otherwise it goes Home. */
+/** #/guru, #/guru/N[/section[/component]] and #/guru/stageN[/section[/component]]. Teacher mode only: otherwise it goes Home. */
 export function renderGuru(root: HTMLElement, nav: GuruNav, arg?: string, section?: string, focusId?: string): void {
   if (!teacher.on) return nav.go('');
   if (!installed) {
@@ -598,16 +814,25 @@ export function renderGuru(root: HTMLElement, nav: GuruNav, arg?: string, sectio
   }
   mount(root, h('div', { class: 'screen guru' }, h('p', { class: 'muted' }, t('guru.loading'))));
   const hash = location.hash;
-  void loadGuru().then((guru) => {
+  void Promise.all([loadGuru(), loadStages()]).then(([guru, stages]) => {
     if (location.hash !== hash) return;
+    const seq = guruSequence(guru, stages);
     const draw = () => {
-      if (!arg) return listScreen(root, nav, guru);
+      if (!arg) return listScreen(root, nav, guru, stages);
+      if (/^stage\d+$/.test(arg)) {
+        const st = stages.find((x) => x.id === arg);
+        if (!st) return nav.go('guru');
+        const secs = stageSectionsOf(st);
+        const sec = secs.includes(section as StageSection) ? (section as StageSection) : secs[0];
+        if (view.focus !== -2) view.focus = -1;
+        return stageScreen(root, nav, seq, st, sec, focusId);
+      }
       const g = guru.find((x) => x.chapter === Number(arg));
       if (!g) return nav.go('guru');
       const secs = sectionsOf(g);
       const s = secs.includes(section as GuruSection) ? (section as GuruSection) : secs[0];
       if (view.focus !== -2) view.focus = -1;
-      chapterScreen(root, nav, guru, g, s, focusId);
+      chapterScreen(root, nav, seq, g, s, focusId);
     };
     redraw = () => {
       const keep = view.focus;

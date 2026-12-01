@@ -1,8 +1,8 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkGuru, guruCounts, loadGuruFiles, malaySpans, guruStrings } from '../../tools/guru-check.mjs';
-import { runs, sectionsOf, sectionOfComponent, pick, type GuruChapter } from '../../src/core/guru';
+import { checkGuru, guruCounts, loadGuruFiles, loadStageFiles, malaySpans, guruStrings } from '../../tools/guru-check.mjs';
+import { guruSequence, runs, sectionsOf, sectionOfComponent, stageSectionsOf, pick, type GuruChapter, type GuruStage } from '../../src/core/guru';
 
 const ROOT = join(__dirname, '../..');
 function allPacks() {
@@ -29,12 +29,16 @@ describe('Guru material (content/guru)', () => {
     });
   });
 
-  it('chapters 2 to 5 hold every Cikgu Sensai unit, tagged by unit', () => {
+  it('chapters 2 to 9 hold every Cikgu Sensai unit, tagged by unit', () => {
     const want: Record<number, object> = {
       2: { plan_blocks: 11, plan_steps: 49, grammar_points: 13, grammar_notes: 9, grammar_qa: 47, examples: 113, drills: 14, drill_items: 116, conversations: 2, conversation_gaps: 23, listening_lines: 25, reading_questions: 13, writing_tasks: 5, review_blocks: 0, task_cards: 4, test_items: 36, fast_core_words: 20 },
       3: { plan_blocks: 15, plan_steps: 66, grammar_points: 7, grammar_notes: 12, grammar_qa: 48, examples: 120, drills: 21, drill_items: 152, conversations: 3, conversation_gaps: 15, listening_lines: 53, reading_questions: 18, writing_tasks: 5, review_blocks: 1, task_cards: 6, test_items: 54, fast_core_words: 20 },
       4: { plan_blocks: 10, plan_steps: 44, grammar_points: 7, grammar_notes: 9, grammar_qa: 41, examples: 149, drills: 15, drill_items: 116, conversations: 2, conversation_gaps: 10, listening_lines: 37, reading_questions: 13, writing_tasks: 2, review_blocks: 1, task_cards: 4, test_items: 36, fast_core_words: 20 },
       5: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 27, examples: 136, drills: 8, drill_items: 63, conversations: 1, conversation_gaps: 5, listening_lines: 14, reading_questions: 7, writing_tasks: 2, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      6: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 79, drills: 8, drill_items: 64, conversations: 1, conversation_gaps: 5, listening_lines: 16, reading_questions: 8, writing_tasks: 1, review_blocks: 1, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      7: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 139, drills: 8, drill_items: 73, conversations: 1, conversation_gaps: 5, listening_lines: 19, reading_questions: 8, writing_tasks: 2, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      8: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 105, drills: 8, drill_items: 71, conversations: 1, conversation_gaps: 5, listening_lines: 18, reading_questions: 7, writing_tasks: 1, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      9: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 149, drills: 8, drill_items: 74, conversations: 1, conversation_gaps: 5, listening_lines: 16, reading_questions: 9, writing_tasks: 1, review_blocks: 0, task_cards: 2, test_items: 21, fast_core_words: 20 },
     };
     for (const [n, counts] of Object.entries(want)) {
       const g: any = files.find((f: any) => f.chapter === Number(n));
@@ -46,11 +50,25 @@ describe('Guru material (content/guru)', () => {
     expect((files.find((f: any) => f.chapter === 3) as any).plan.units.map((u: any) => u.id)).toEqual(['3A', '3B', '3C']);
   });
 
-  it('a pattern that teaches a grammar point only (2B box 5) has no frame; the plan time wins for the culture note and the test', () => {
+  it('a pattern note links the Kata-Kata frames it drills (none when no frame has its sentence); the plan time wins for the culture note and the test', () => {
     const c2: any = files.find((f: any) => f.chapter === 2);
-    expect(c2.grammar.notes.filter((n: any) => !n.frame).map((n: any) => n.id)).toEqual(['2b-pattern-5']);
+    expect(c2.grammar.notes.filter((n: any) => !n.frames?.length).map((n: any) => n.id)).toEqual(['2b-pattern-5']);
+    const unlinked = (n: number) => (files.find((f: any) => f.chapter === n) as any).grammar.notes.filter((x: any) => !x.frames?.length).map((x: any) => x.id);
+    expect(unlinked(3)).toEqual(['3a-pattern-4', '3b-pattern-3', '3b-pattern-4', '3c-pattern-4']);
+    expect(unlinked(4)).toEqual(['4a-pattern-2', '4a-pattern-4']);
+    const c5: any = files.find((f: any) => f.chapter === 5);
+    expect(c5.grammar.notes.find((x: any) => x.id === 'pattern-4').frames).toEqual(['ms-c05-f04', 'ms-c05-f06']);
+    expect((files.find((f: any) => f.chapter === 2) as any).grammar.notes.find((x: any) => x.id === '2b-pattern-1').frames).toEqual(['ms-c02-f04', 'ms-c02-f05']);
+    // Chapters 6 to 9: every note links its frames; chapter 9's pattern 3 also covers the doer-before-the-verb frame f06; chapter 6's fast pack
+    // followed Cikgu Sensai's frame numbers (sama dengan is f03, not f02) and now follows the Kata-Kata frames.
+    for (const n of [6, 7, 8, 9]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
+    expect((files.find((f: any) => f.chapter === 9) as any).grammar.notes.find((x: any) => x.id === 'pattern-3').frames).toEqual(['ms-c09-f03', 'ms-c09-f06']);
+    expect((files.find((f: any) => f.chapter === 6) as any).fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c06-f01', 'ms-c06-f02'], ['ms-c06-f03'], ['ms-c06-f04'], ['ms-c06-f06'], ['ms-c06-f05', 'ms-c06-f07']]);
+    // Every frame a note or a fast-course pattern names has the sentence its examples use: the fast pack's phone numbers are f07, not f04.
+    const c3: any = files.find((f: any) => f.chapter === 3);
+    expect(c3.fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c03-f01'], ['ms-c03-f02'], ['ms-c03-f03'], ['ms-c03-f07'], ['ms-c03-f04'], ['ms-c03-f05'], ['ms-c03-f06']]);
     for (const f of files.filter((x: any) => x.chapter >= 2) as any[]) {
-      for (const c of f.culture) expect(c.minutes).toBe(5);
+      for (const c of f.culture) expect(c.minutes, `${f.chapter} ${c.id}`).toBe(c.id === 'culture-open-houses' ? 10 : 5);
       for (const t of f.tests) expect(t.minutes).toBe(10);
     }
   });
@@ -77,7 +95,7 @@ describe('Guru material (content/guru)', () => {
   it('blocks a card or frame from a later chapter, a step that names no component, and a block that is not 45 minutes', () => {
     const g = c01();
     g.examples.groups[0].items[0].card = 'ms-c05-001';
-    g.grammar.notes[0].frame = 'ms-c02-f01';
+    g.grammar.notes[0].frames = ['ms-c02-f01'];
     g.plan.blocks[0].steps[0].ref = 'nothing';
     g.plan.blocks[1].steps[0].to = 4;
     const e = errorsFor(g).join('\n');
@@ -143,5 +161,81 @@ describe('Guru screen helpers', () => {
       expect(src, f).not.toMatch(/from '\.\.?\/(core\/)?(state|db|slots|savefile|mistakes)'/);
       expect(src, f).not.toMatch(/indexedDB|localStorage/);
     }
+  });
+});
+
+describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
+  const stages = loadStageFiles();
+  const st1 = () => JSON.parse(JSON.stringify(stages.find((x: any) => x.stage === 1)));
+  const stageErrors = (g: any) => checkGuru(packs, { files: [], stages: [g] }).errors;
+
+  it('Stage 1 passes the schema, links, marks, parallel-versions, item-map and Malay checks (every Malay check blocking, at chapter 9)', () => {
+    expect(stages.map((x: any) => x.id)).toEqual(['stage1']);
+    expect(stageErrors(st1())).toEqual([]);
+    expect(files.some((f: any) => f.id === 'stage1' || f.schema !== 'katakata.guru/1')).toBe(false);
+  });
+
+  it('holds the review, two parallel test versions, the scripts, the administration sheet and the record', () => {
+    const g = st1();
+    expect(g.after_chapter).toBe(9);
+    expect(g.chapters).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    expect(g.review.sections.map((x: any) => x.heading.en.split(' (')[0])).toEqual(['Goal and the week', 'Recall without notes', 'Model · Read in pairs', 'Your turn · Role cards', 'Read and write', 'Can-do self-check · Stage 1']);
+    expect(g.review.minutes).toBe(45);
+    expect(g.test.versions.map((v: any) => v.id)).toEqual(['A', 'B']);
+    for (const v of g.test.versions) {
+      expect(v.papers.map((p: any) => p.sub_type)).toEqual(['listening', 'reading', 'writing', 'speaking']);
+      const items = v.papers.flatMap((p: any) => p.parts.flatMap((x: any) => x.items));
+      expect(items.length).toBe(27);
+      expect(items.filter((i: any) => i.compulsory).map((i: any) => i.compulsory).sort()).toEqual(['card', 'comparison']);
+      for (const p of v.papers.filter((x: any) => x.sub_type !== 'speaking')) expect(p.parts.flatMap((x: any) => x.items).reduce((n: number, i: any) => n + i.marks, 0)).toBe(20);
+      expect(v.papers[0].parts.every((x: any) => x.script.length > 0)).toBe(true);
+    }
+    expect(g.sheet.sections.map((x: any) => x.heading.en)).toContain('Item map · Version B');
+    expect(g.record).toMatchObject({ cefr: 'A1', completion: { label: 'Malay A1 · Stage 1 complete' } });
+  });
+
+  it('the pass mark is teacher guidance (48 of 80, at least 10 of 20 in each section), not a gate: the data says so and no code reads it', () => {
+    const g = st1();
+    expect(g.test.pass).toMatchObject({ total: 48, section: 10 });
+    expect(g.test.marks).toEqual({ section: 20, total: 80 });
+    expect(g.test.pass.status.en).toMatch(/not a gate/);
+    for (const f of ['src/views/guru.ts', 'src/core/guru.ts']) expect(readFileSync(join(ROOT, f), 'utf8'), f).not.toMatch(/\.pass\.(total|section)\s*[<>]/);
+  });
+
+  it('blocks marks that do not add up, versions that are not parallel, an item map that does not match, and a card from a later chapter', () => {
+    let g = st1();
+    g.test.versions[0].papers[0].parts[0].items[0].marks = 3;
+    expect(stageErrors(g).join('\n')).toMatch(/a-listening items add up to 21 marks, not 20/);
+    g = st1();
+    g.test.versions[1].papers[1].parts[0].items.pop();
+    expect(stageErrors(g).join('\n')).toMatch(/version B is not parallel to version A/);
+    g = st1();
+    g.sheet.sections.find((x: any) => x.heading.en === 'Item map · Version A').lines[1].en = 'A-L1 · 9 · ch 3, 4, 9';
+    expect(stageErrors(g).join('\n')).toMatch(/the item map of version A does not match its items/);
+    g = st1();
+    g.test.versions[0].papers[1].parts[0].items[0].cards = ['ms-c12-001'];
+    expect(stageErrors(g).join('\n')).toMatch(/card ms-c12-001 (does not exist|is from chapter 12, after 9)/);
+    g = st1();
+    g.test.versions[0].papers[2].parts[0].items[0].id = 'A-L1';
+    expect(stageErrors(g).join('\n')).toMatch(/item A-L1 is used twice/);
+  });
+
+  it('checks the stage Malay at its last chapter: a word placed after chapter 9 and an unmarked Malay word both fail', () => {
+    let g = st1();
+    g.review.sections[1].lines[0].en = 'Say «Saya bekerja di pejabat.»';
+    expect(stageErrors(g).join('\n')).toMatch(/affix|ledger|me-|ber-/);
+    g = st1();
+    g.review.sections[0].lines[0].en = 'Say selamat pagi in the morning.';
+    expect(stageErrors(g).join('\n')).toMatch(/Malay outside «…»: selamat, pagi/);
+  });
+
+  it('lists the stage right after chapter 9 and its sections, and keeps the stage out of the chapter list', () => {
+    const stage = st1() as GuruStage;
+    const chapters = files.map((f: any) => f) as GuruChapter[];
+    const seq = guruSequence(chapters, [stage]);
+    const at = seq.findIndex((x) => x.kind === 'stage');
+    expect(seq[at - 1]).toMatchObject({ kind: 'chapter', chapter: { chapter: 9 } });
+    expect(seq.filter((x) => x.kind === 'chapter').length).toBe(9);
+    expect(stageSectionsOf(stage)).toEqual(['review', 'test', 'scripts', 'sheet', 'record']);
   });
 });

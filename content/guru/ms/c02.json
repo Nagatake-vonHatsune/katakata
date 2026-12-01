@@ -673,10 +673,11 @@
         "lines": [
           {
             "en": "Before class: Kata-Kata Sedia Kelas set c02 (frames ms-c02-f01 and f02).",
-            "ja": "授業前：Sedia Kelas c02。授業後：このユニットのカードと Dunia「給湯室でおしゃべり」。目安は1ユニット約3時間。"
+            "ja": "授業前：Sedia Kelas c02。"
           },
           {
-            "en": "After class: the chapter 2 cards for this unit and the Dunia scene \"Chatting in the pantry\". Planning figure: about 3 hours per unit."
+            "en": "After class: the chapter 2 cards for this unit and the Dunia scene \"Chatting in the pantry\". Planning figure: about 3 hours per unit.",
+            "ja": "授業後：このユニットのカードと Dunia「給湯室でおしゃべり」。目安は1ユニット約3時間。"
           }
         ]
       },
@@ -702,11 +703,12 @@
         },
         "lines": [
           {
-            "en": "Before class: the Kata-Kata chapter 2 cards for work, home and family (ms-c02-029 to ms-c02-063) and the Dunia scene «Pagi di pejabat»."
+            "en": "Before class: the Kata-Kata chapter 2 cards for work, home and family (ms-c02-029 to ms-c02-063) and the Dunia scene «Pagi di pejabat».",
+            "ja": "授業前：第2章の仕事・家・家族のカードと Dunia«Pagi di pejabat»。"
           },
           {
             "en": "After class: spaced review of all chapter 2 cards. Planning figure: about 3 hours per unit.",
-            "ja": "授業前：第2章の仕事・家・家族のカードと Dunia«Pagi di pejabat»。授業後：第2章のカード全部を復習。目安は1ユニット約3時間。"
+            "ja": "授業後：第2章のカード全部を復習。目安は1ユニット約3時間。"
           }
         ]
       }
@@ -844,12 +846,14 @@
           "en": "Two nouns side by side make a sentence: «Nama saya Tanaka» (my name, Tanaka). There is no word for \"is\". «saya» after «nama» means \"my\". «ini» (this) is near you, «itu» (that) is further away. «-nya» on a noun means his, her or its: «namanya» = his or her name.",
           "ja": "名詞を二つ並べると文になります：«Nama saya Tanaka»。「〜です」にあたる語はありません。«nama» のあとの «saya» は「私の」。«ini»（これ・この）は近く、«itu»（それ・あれ）は遠く。名詞に «-nya» をつけると「彼の・彼女の・その」：«namanya»＝その人の名前。"
         },
-        "frame": "ms-c02-f01",
         "contrast": {
           "en": "Japanese also puts the owner first in 私の名前, but Malay puts it last: «nama saya» = name + me. No は, の or です are needed.",
           "ja": "日本語の「私の名前」とは逆に、マレー語は持ち主が後ろに来ます：«nama saya»＝名前＋私。「は」「の」「です」はいりません。"
         },
-        "unit": "2A"
+        "unit": "2A",
+        "frames": [
+          "ms-c02-f01"
+        ]
       },
       {
         "id": "2a-pattern-2",
@@ -879,12 +883,14 @@
           "en": "«siapa» means \"who\". Malay asks for a name with \"who\": «Siapa nama encik?» The question word can also stay where the answer goes: «Itu siapa?» (that is who?). Use the title as \"you\" with people you do not know well.",
           "ja": "«siapa» は「だれ」。名前をたずねる時も「だれ」を使います：«Siapa nama encik?»。疑問詞を答えの位置に置いたままでもかまいません：«Itu siapa?»（あれはだれ？）。よく知らない相手には「あなた」の代わりに敬称を使います。"
         },
-        "frame": "ms-c02-f02",
         "contrast": {
           "en": "お名前は何ですか uses 何 (what), but Malay uses «siapa» (who). Like Japanese, the question word can stay in place: «Itu siapa?» ≈ あれはだれ？",
           "ja": "「お名前は何ですか」は「何」ですが、マレー語は «siapa»（だれ）です。日本語と同じく、疑問詞をそのままの位置に置けます：«Itu siapa?»≈あれはだれ？"
         },
-        "unit": "2A"
+        "unit": "2A",
+        "frames": [
+          "ms-c02-f02"
+        ]
       },
       {
         "id": "2a-pattern-3",
@@ -914,12 +920,14 @@
           "en": "«orang» (person) + a country = nationality: «orang Jepun», «orang Malaysia». «asal» is origin and «dari» is \"from\". A yes/no question can be a statement said with a rising voice: «Encik orang Jepun?»",
           "ja": "«orang»（人）＋国名で国籍になります：«orang Jepun»、«orang Malaysia»。«asal» は出身、«dari» は「〜から」。はい・いいえの質問は、文の終わりを上げて言うだけでもできます：«Encik orang Jepun?»"
         },
-        "frame": "ms-c02-f03",
         "contrast": {
           "en": "«orang Jepun» is built like 日本人 (Japan + person), but in the opposite order: person + Japan. A rising voice works like か.",
           "ja": "«orang Jepun» は「日本人」と同じ作りですが、順番が逆です（人＋日本）。文末を上げるのは「か」と同じ働きです。"
         },
-        "unit": "2A"
+        "unit": "2A",
+        "frames": [
+          "ms-c02-f03"
+        ]
       },
       {
         "id": "2a-pattern-4",
@@ -949,12 +957,14 @@
           "en": "«di mana» is \"where\": «di» (at) + ‹mana› (which place). Put it at the end, where the answer goes, or at the front. «di» is written as a separate word before a place: «di Osaka».",
           "ja": "«di mana» は「どこ」：«di»（〜に）＋ ‹mana›。答えが入る文末に置いても、文頭に置いてもかまいません。«di» は場所の前に離して書きます：«di Osaka»。"
         },
-        "frame": "ms-c02-f08",
         "contrast": {
           "en": "Like どこ, «di mana» can sit where the answer goes. But «di» comes before the place (in Osaka), the reverse of 大阪に.",
           "ja": "「どこ」と同じく、答えの位置に置けます。ただし «di» は場所の前に来ます（«di Osaka»）。「大阪に」とは逆です。"
         },
-        "unit": "2A"
+        "unit": "2A",
+        "frames": [
+          "ms-c02-f08"
+        ]
       },
       {
         "id": "2b-pattern-1",
@@ -984,12 +994,15 @@
           "en": "«kerja di» + a place says where you work; «belajar di» + a place, where you study. A job is just a noun after the person: «Saya jurutera». «Apa kerja …?» asks someone's job. «kerja» is everyday speech; the formal written form is ‹bekerja› (a later chapter).",
           "ja": "«kerja di»＋場所で働いている所、«belajar di»＋場所で勉強している所を言います。職業は人のあとに名詞を置くだけです：«Saya jurutera»。«Apa kerja …?» で職業をたずねます。«kerja» は話し言葉で、書き言葉では ‹bekerja›（後の章）です。"
         },
-        "frame": "ms-c02-f04",
         "contrast": {
           "en": "«di» works like で in 会社で働いています. But Malay verbs never change: «kerja» covers 働く, 働いている and 働きます.",
           "ja": "«di» は「会社で働いています」の「で」に近いです。ただしマレー語の動詞は形が変わりません：«kerja» で「働く・働いている・働きます」を表します。"
         },
-        "unit": "2B"
+        "unit": "2B",
+        "frames": [
+          "ms-c02-f04",
+          "ms-c02-f05"
+        ]
       },
       {
         "id": "2b-pattern-2",
@@ -1019,12 +1032,14 @@
           "en": "«tinggal di» = live in. «dengan» = with. «ada» = have or there is; answer a yes/no question with «Ada» (yes) or «Tidak ada» (no). The owner comes after the thing: «anak saya» = my child, «rumah cik» = your house.",
           "ja": "«tinggal di»＝〜に住んでいる。«dengan»＝〜と一緒に。«ada»＝ある・いる・持っている。答えは «Ada»（はい）か «Tidak ada»（いいえ）。持ち主はもののあとに来ます：«anak saya»＝私の子ども、«rumah cik»＝あなたの家。"
         },
-        "frame": "ms-c02-f06",
         "contrast": {
           "en": "«dengan» is close to と in 夫と住んでいます. «ada» covers ある, いる and 持っている.",
           "ja": "«dengan» は「夫と住んでいます」の「と」に近いです。«ada» は「ある」「いる」「持っている」をまとめて表します。"
         },
-        "unit": "2B"
+        "unit": "2B",
+        "frames": [
+          "ms-c02-f06"
+        ]
       },
       {
         "id": "2b-pattern-3",
@@ -1058,12 +1073,14 @@
           "en": "«suka» (like) comes before a noun or a verb: «suka masakan Malaysia», «suka main». «tidak suka» = do not like. For «Hobi saya ___», pick a word from the hobby word bank («karaoke», «golf», «hiking», «oshikatsu» …) or ask your teacher.",
           "ja": "«suka»（好き）は名詞や動詞の前に来ます：«suka masakan Malaysia»、«suka main»。«tidak suka»＝好きではない。«Hobi saya ___» には趣味のことば（«karaoke»、«golf»、«hiking»、«oshikatsu» など）から選ぶか、先生に聞きましょう。"
         },
-        "frame": "ms-c02-f07",
         "contrast": {
           "en": "In Japanese the thing you like comes first (料理が好き); in Malay it comes after «suka»: «suka masakan». No が is needed.",
           "ja": "日本語は「料理が好き」と好きなものが先ですが、マレー語は «suka» のあとです：«suka masakan»。「が」はいりません。"
         },
-        "unit": "2B"
+        "unit": "2B",
+        "frames": [
+          "ms-c02-f07"
+        ]
       },
       {
         "id": "2b-pattern-4",
@@ -1097,12 +1114,14 @@
           "en": "-kah on a question word makes a formal question, used in writing, forms and announcements: «Siapakah», «Apakah», «di manakah». «Adakah» opens a formal yes/no question; answer «Ya» or «Tidak». «Bolehkah» asks politely if something is possible; answer «Boleh» or «Tidak boleh». In everyday speech a rising voice is enough: «Encik orang Jepun?»",
           "ja": "疑問詞に -kah をつけると、書き言葉・書類・アナウンスで使う改まった質問になります：«Siapakah»、«Apakah»、«di manakah»。«Adakah» は改まった「はい・いいえ」の質問を始め、答えは «Ya» か «Tidak»。«Bolehkah» は「〜してもいいですか・できますか」と丁寧にたずね、答えは «Boleh» か «Tidak boleh»。ふだんの会話では文末を上げるだけで十分です：«Encik orang Jepun?»"
         },
-        "frame": "ms-c02-f08",
         "contrast": {
           "en": "-kah works like か, but it sits on the word being asked about, not at the end. «Bolehkah saya …?» ≈ 〜してもいいですか.",
           "ja": "-kah は「か」に似ていますが、文末ではなく、たずねたい語につきます。«Bolehkah saya …?»≈「〜してもいいですか」。"
         },
-        "unit": "2B"
+        "unit": "2B",
+        "frames": [
+          "ms-c02-f08"
+        ]
       },
       {
         "id": "2b-pattern-5",
@@ -3688,10 +3707,11 @@
       "after": [
         {
           "en": "Close the table. Introduce one person from the meeting to your partner: «Ini …» Then use «Dia …» twice.",
-          "ja": "表を閉じて、ミーティングの人を一人紹介しましょう。そのあと自分も同じように自己紹介します。"
+          "ja": "表を閉じて、ミーティングの人を一人紹介しましょう。"
         },
         {
-          "en": "Then introduce yourself in the same way to the class."
+          "en": "Then introduce yourself in the same way to the class.",
+          "ja": "そのあと自分も同じように自己紹介します。"
         }
       ],
       "key": [],
@@ -3826,10 +3846,11 @@
       "after": [
         {
           "en": "Close the table. Tell your partner about the Tanaka family in four sentences: «Encik Tanaka …», «Isterinya …», «Anak mereka …»",
-          "ja": "表を閉じて、田中さん一家について四文で話しましょう。次に自分の家族（または知っている家族）を同じように紹介します。"
+          "ja": "表を閉じて、田中さん一家について四文で話しましょう。"
         },
         {
-          "en": "Then introduce your own family, or a family you know, in the same way."
+          "en": "Then introduce your own family, or a family you know, in the same way.",
+          "ja": "次に自分の家族（または知っている家族）を同じように紹介します。"
         }
       ],
       "key": [],
@@ -5057,49 +5078,64 @@
     ],
     "patterns": [
       {
-        "frame": "ms-c02-f01",
+        "frames": [
+          "ms-c02-f01"
+        ],
         "examples": [
           "Nama saya Tanaka.",
           "Ini kawan saya. Namanya Ali."
         ]
       },
       {
-        "frame": "ms-c02-f02",
+        "frames": [
+          "ms-c02-f02"
+        ],
         "examples": [
           "Siapa nama encik?",
           "Itu siapa?"
         ]
       },
       {
-        "frame": "ms-c02-f03",
+        "frames": [
+          "ms-c02-f03"
+        ],
         "examples": [
           "Saya orang Jepun. Asal saya dari Osaka.",
           "Saya boleh cakap bahasa Melayu sedikit."
         ]
       },
       {
-        "frame": "ms-c02-f04",
+        "frames": [
+          "ms-c02-f04",
+          "ms-c02-f05"
+        ],
         "examples": [
           "Saya kerja di syarikat Jepun. Saya jurutera.",
           "Saya belajar di Universiti Malaya."
         ]
       },
       {
-        "frame": "ms-c02-f06",
+        "frames": [
+          "ms-c02-f06"
+        ],
         "examples": [
           "Saya tinggal di Mont Kiara.",
           "Saya tinggal dengan keluarga saya."
         ]
       },
       {
-        "frame": "ms-c02-f07",
+        "frames": [
+          "ms-c02-f07"
+        ],
         "examples": [
           "Saya suka masakan Malaysia.",
           "Apa hobi encik? — Hobi saya karaoke."
         ]
       },
       {
-        "frame": "ms-c02-f08",
+        "frames": [
+          "ms-c02-f08"
+        ],
         "examples": [
           "Di manakah pejabat encik?",
           "Bolehkah saya tanya?"
@@ -5200,10 +5236,11 @@
     "task": [
       {
         "en": "A and B meet at a welcome event. Ask and answer: name, country, hometown, work, home, likes. Find two things in common.",
-        "ja": "歓迎会でAとBが会います。名前・国・出身地・仕事・家・好きなことをたずね合い、共通点を二つ見つけます。変更：Bは語学学校の責任者になり、丁寧な質問で同じことをたずねます。"
+        "ja": "歓迎会でAとBが会います。名前・国・出身地・仕事・家・好きなことをたずね合い、共通点を二つ見つけます。"
       },
       {
-        "en": "Change of plan: B is now the manager of a language school. B asks the same questions formally, with -kah, «Adakah» and «Bolehkah»."
+        "en": "Change of plan: B is now the manager of a language school. B asks the same questions formally, with -kah, «Adakah» and «Bolehkah».",
+        "ja": "変更：Bは語学学校の責任者になり、丁寧な質問で同じことをたずねます。"
       }
     ],
     "self_check": [
@@ -5226,14 +5263,16 @@
     ],
     "guide": [
       {
-        "en": "Before the session: Kata-Kata Sedia Kelas c02 (frames ms-c02-f01 and f02)."
+        "en": "Before the session: Kata-Kata Sedia Kelas c02 (frames ms-c02-f01 and f02).",
+        "ja": "授業前：Sedia Kelas c02。"
       },
       {
-        "en": "After the session: the whole Kata-Kata chapter 2 deck with daily spaced review; frames ms-c02-f01 to f08 in the frame drill and Susun Ayat; the Dunia scenes \"Chatting in the pantry\" and «Pagi di pejabat»."
+        "en": "After the session: the whole Kata-Kata chapter 2 deck with daily spaced review; frames ms-c02-f01 to f08 in the frame drill and Susun Ayat; the Dunia scenes \"Chatting in the pantry\" and «Pagi di pejabat».",
+        "ja": "授業後：第2章のカード全部を毎日復習し、Dunia の二つの場面を練習。"
       },
       {
         "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
-        "ja": "授業前：Sedia Kelas c02。授業後：第2章のカード全部を毎日復習し、Dunia の二つの場面を練習。自習の目安は約9〜10時間。"
+        "ja": "自習の目安は約9〜10時間。"
       },
       {
         "en": "Optional take-home sheets from units 2A and 2B: vocabulary focus, drills 1 to 6, the writing block (self-introduction form)."

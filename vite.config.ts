@@ -45,7 +45,7 @@ function contentPlugin(): Plugin {
 }
 
 /**
- * virtual:katakata-guru — every *live* teacher-material file under content/guru (the Guru area in teacher mode). Imported
+ * virtual:katakata-guru — every *live* teacher-material file under content/guru (the Guru area in teacher mode): `guru` the chapters, `stages` the stage entries. Imported
  * lazily (import()), so it is its own chunk: learners never download it until a teacher opens Guru, and the service worker
  * precaches it like every other built file.
  */
@@ -60,13 +60,15 @@ function guruPlugin(): Plugin {
     load(source) {
       if (source !== resolved) return null;
       const files = walk(join(root, 'content', 'guru')).filter((f) => f.endsWith('.json')).sort();
-      const guru = [];
+      const guru: unknown[] = [];
+      const stages: unknown[] = [];
       for (const f of files) {
         this.addWatchFile(f);
         const g = JSON.parse(readFileSync(f, 'utf8'));
-        if (g.status === 'live') guru.push(g);
+        // chapters (cNN.json) and stage entries (stageN.json: a stage's review, test and record) are separate lists
+        if (g.status === 'live') (g.schema === 'katakata.guru.stage/1' ? stages : guru).push(g);
       }
-      return `export const guru = ${JSON.stringify(guru)};\n`;
+      return `export const guru = ${JSON.stringify(guru)};\nexport const stages = ${JSON.stringify(stages)};\n`;
     },
   };
 }
@@ -116,5 +118,8 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/unit/**/*.test.ts'],
+    // The content checks (the affix guard over every pack, the Guru check over every chapter and stage) take several seconds on a slow
+    // CI runner while the other test files run beside them; the default 5 s timed out there.
+    testTimeout: 30000,
   },
 } as Parameters<typeof defineConfig>[0]);

@@ -1,0 +1,3397 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g07",
+  "chapter": 7,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c07.py",
+      "suite/fast.py (chapter 7)"
+    ],
+    "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c06-c09-port.md)."
+  },
+  "title": {
+    "en": "Directions and location",
+    "ja": "方向と場所"
+  },
+  "genre": {
+    "en": "Wayfinding"
+  },
+  "goal": {
+    "en": "Say where places are, ask for and give directions, and talk about distance, time and transport."
+  },
+  "scene": {
+    "en": "A new office: «Encik» Tanaka asks the way to a bank and to a bus stop, then follows «Puan» Aini's directions to her office. All places, routes and times are fictional.",
+    "ja": "新しいオフィス：田中さんが銀行とバス乗り場への道をたずね、アイニ先生の道案内でオフィスに向かいます。場所・道順・時間はすべて架空です。"
+  },
+  "plan": {
+    "before_after": [
+      {
+        "en": "Before Block A: Kata-Kata Sedia Kelas c07 (frames ms-c07-f01 and ms-c07-f02)."
+      },
+      {
+        "en": "Before Block E: Kata-Kata Dunia scenes «Di ruang tamu», «Telefon baru» and «Lintas jalan»; learners only need to recognise the scene words."
+      },
+      {
+        "en": "After Block D: the Kata-Kata chapter 7 deck with spaced review, frames ms-c07-f01, ms-c07-f02, ms-c07-f03, ms-c07-f04, ms-c07-f05 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+      },
+      {
+        "en": "Hanashishou starts at A2, so there is no Hanashishou scene for this unit. Listening uses the teacher-read script."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say where something is with «di» and a position word, and where I am going and coming from with «ke» and «dari».",
+          "ja": "«di» と位置を表す語でものの場所を言い、«ke»・«dari» で行き先と出発点を言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapter 6 (comparing two homes, «Yang mana paling …?») from the opener prompts."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions from Kata-Kata."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary focus: core words first; Dunia and revision words are only pointed out."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Pattern focus: patterns 1 and 2, question and answer first, rule second; teach the position words and the distance and direction words in Blocks A and B, and the landmarks and transport in Block C, not all in one sitting."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions (Drill 2, items 1 to 3)."
+            },
+            "ref": "drill-2"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can give and follow a route with «jalan terus», «kemudian belok kiri» or «kanan», say «jangan belok» and name a landmark, and ask «Berapa jauh?» and «Berapa lama?».",
+          "ja": "«jalan terus»・«kemudian belok kiri/kanan»・目印で道順を言ったり聞いたりでき、«jangan belok» と言え、«Berapa jauh?»・«Berapa lama?» とたずねられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: two things in the room: «Yang mana di sebelah kiri?» round the class."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order: pattern table, substitution, transformation, question and answer, question-word choice, short dialogues, then the markers drill."
+            },
+            "ref": "drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped form, then the changed-facts variant."
+            },
+            "ref": "conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal without the script."
+            },
+            "ref": "conversation"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow directions to an office and read a building directory.",
+          "ja": "オフィスまでの道案内が分かり、ビルの案内板が読める。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: learners say where five things in the room are: «Telefon di atas meja.»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: read the questions, two readings, check, then shadow three lines."
+            },
+            "ref": "listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading and writing."
+            },
+            "ref": "reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task with role cards; announce the change of plan halfway."
+            },
+            "ref": "task-1"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check position words, route words and the distance and time questions in a short test.",
+          "ja": "位置の語・道順の語・距離と時間の質問を短いテストで確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill (chapters 1 to 7, including «ke mana», «dari mana», «berapa jauh», «berapa lama»), then the markers drill with new cues."
+            },
+            "ref": "drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test (low-stakes)."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview: the writing block for unit 7 (directions by message, 45 minutes) comes next; then unit 8 (counters) and the chapter 8 Kata-Kata set."
+            }
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise words for the living room, the new phone and crossing the road in the Kata-Kata Dunia scenes and say where things are.",
+          "ja": "Kata-Kata の Dunia の場面で、リビング・新しいスマートフォン・道路の横断の語を聞いて分かり、ものの場所を言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: give a route from the door to another room with «terus», «kemudian belok» and a landmark."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Kata-Kata Dunia scenes «Di ruang tamu», «Telefon baru» and «Lintas jalan» as listening (teacher reads, learners point to pictures or words)."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play of the scene in pairs."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: a pair role-play: one learner hides a phone in the room and gives clues («di atas», «di bawah», «di sebelah»), the other finds it."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture and usage note discussion."
+            },
+            "ref": "culture-1"
+          }
+        ]
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "Load: 62 core words in five groups (position words 13; distance, time and direction 11; turning and moving 11; landmarks and transport 23; compass points 4). Suggested order: Block A position words and the distance, time and direction words; Block B the turning and moving words and the route pattern; Block C the landmarks and transport (the six places of worship together, as one set of landmarks) and the compass points; Block D and E recycle them. If the pilot shows 62 is too many for one unit, the natural cut is A/B: position, distance, direction and turning words first; landmarks, transport and compass points second."
+      },
+      {
+        "en": "Going straight on (Sam, 12 Nov 2026): say «terus», «jalan terus», «pergi terus» or «terus depan». «jalan lurus» is not used for directions; if a learner says it, give the Malay form and move on. «lurus» (L-0318) is only the adjective \"straight\" for a road or line: «Jalan ini lurus.» The Kata-Kata card ms-c07-024 «lurus» now says to use «terus» for directions, and frame ms-c07-f03 reads «Jalan terus, kemudian belok …»."
+      },
+      {
+        "en": "«ke» is now taught. Earlier chapters used «pergi kerja» and «balik rumah» and mentioned ‹ke› only to explain why it was not used. Show «pergi ke pejabat» and «balik ke rumah» as the standard written form and the earlier forms as everyday speech: both are right."
+      },
+      {
+        "en": "Traffic (Sam, 12 Nov 2026): say «kalau tidak jam / sesak» so that «jam» (traffic, spoken) is not read as «jam» (hour, chapter 4). «sesak» (L-0620) is a core word beside «jam» (L-0342); «sesak» is standard and «jam» is everyday speech (Sam, 12 Nov 2026). «satu jam» is still an hour."
+      },
+      {
+        "en": "Places of worship (Sam, 12 Nov 2026): «masjid», «gereja», «kuil», «tokong», «gurdwara» and «surau» are one set, used as plain landmarks. Show no bias: rotate them evenly in examples and drills, never single one out, and do not add worship, dress or etiquette content. The spelling «gurdwara» is confirmed. There is no separate word for a Buddhist temple; «tokong» stays."
+      },
+      {
+        "en": "Ledger notes: L-0592 «pintu masuk» is Retired as a duplicate of L-0330 «pintu masuk / pintu keluar» (Sam, 12 Nov 2026). L-0304 «depan / hadapan» is «depan», taught in chapter 4 (L-0173); «hadapan» is the formal form. «hospital» and «kapal terbang» were placed as recognition words in chapters 5 and 4, so they are revision here. «tumpang tanya» (L-0019) is chapter 1 revision, used to start a question to a stranger."
+      },
+      {
+        "en": "New in step 5f (Sam, 12 Nov 2026): «kilometer» (long distances; «meter» for short ones), «terus», «tangga», «jangan» and «sebulan». «sebulan» is a whole word, like «seminggu sekali» in chapter 4; this unit does not drill making ‹se-› words (chapter 8 teaches ‹se-› with every counter). «jangan» is only used with root verbs («Jangan belok kiri.»). «tengok» is everyday speech for \"to look\"; the standard word is not in the ledger."
+      },
+      {
+        "en": "Do not use words placed after chapter 7 (the rest of the ledger from chapter 8 and 9). The Kata-Kata chapter 7 scene uses several words outside the ledger, a rail line, a ride-hailing service and real shopping-centre names, so the scenes here use a bank, a station and an office instead. All routes, distances, rents and times are fictional."
+      },
+      {
+        "en": "«Di ruang tamu», «Telefon baru» and «Lintas jalan» are for recognition. The phone words are labels (no passwords or accounts are asked for); the road words are labels, not safety rules."
+      },
+      {
+        "en": "Cumulative question words now include «ke mana», «dari mana», «berapa jauh» and «berapa lama» (chapters 1 to 7). The writing block for unit 7 (directions by message) is the separate 45-minute block that follows this unit."
+      }
+    ],
+    "key": [
+      {
+        "en": "Answer keys are on each component. Japanese text awaits native review."
+      },
+      {
+        "en": "Standard forms first; spoken forms are labelled. No productive ber- or me- verbs (root verbs only)."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+      "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Setting and recall",
+          "ja": "場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes, from chapter 6: compare two places or two homes with «lebih … daripada» and say which is «paling …».",
+            "ja": "第6章の復習：二つの場所や家を «lebih … daripada» で比べ、«paling …» で一番を言いましょう。"
+          },
+          {
+            "en": "Recall prompt: «Kondo A atau kondo B lebih mahal?» «Yang mana paling sunyi?» «Berapa sewa kondo itu?»"
+          },
+          {
+            "en": "Write one question for Tanya Cikgu before you look at the new words.",
+            "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Classroom and home learning",
+          "ja": "授業と自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c07 (frames ms-c07-f01 and ms-c07-f02).",
+            "ja": "授業前：Kata-Kata Sedia Kelas c07（文型 f01・f02）。"
+          },
+          {
+            "en": "After class: the chapter 7 cards and the Dunia scenes «Di ruang tamu», «Telefon baru» and «Lintas jalan».",
+            "ja": "授業後：第7章のカードと Dunia の場面 «Di ruang tamu»«Telefon baru»«Lintas jalan»。"
+          },
+          {
+            "en": "Self-study planning figure: about three hours for this full-course unit.",
+            "ja": "自習の目安：このユニットで約3時間。"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+      },
+      {
+        "en": "Recall answers: e.g. «Kondo A lebih mahal daripada kondo B.» «Kondo D paling sunyi.» «Dua ribu lima ratus ringgit setiap bulan.»"
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "Practise the questions and answers aloud first, then read the explanation.",
+      "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+    },
+    "points": [
+      {
+        "id": "ms-c07-g02",
+        "label": {
+          "en": "Going and coming: «ke», «ke mana», «dari mana»; «pergi ke» and «balik ke»"
+        }
+      },
+      {
+        "id": "ms-c07-g03",
+        "label": {
+          "en": "Position words with «di»: «di depan», «di sebelah», «di antara»; «sini», «situ», «sana»; compass points"
+        }
+      },
+      {
+        "id": "ms-c07-g04",
+        "label": {
+          "en": "Route directions: «jalan terus», «kemudian belok kiri» or «kanan di», «jangan belok», «naik», «turun», «masuk», «keluar»"
+        }
+      },
+      {
+        "id": "ms-c07-g05",
+        "label": {
+          "en": "Distance: «dekat», «jauh», «berapa jauh», «lebih kurang», kilometer; «kalau»; «sebulan»"
+        }
+      },
+      {
+        "id": "ms-c07-g06",
+        "label": {
+          "en": "Duration and transport: «berapa lama», «naik bas», «kereta api», «jalan kaki»; «jam» / «sesak» (traffic)"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "pattern-1",
+        "frames": [
+          "ms-c07-f01"
+        ],
+        "qa": [
+          {
+            "a": "Encik pergi ke mana?",
+            "b": "Saya pergi ke pejabat."
+          },
+          {
+            "a": "Awak mahu pergi ke mana?",
+            "b": "Saya mahu pergi ke bank."
+          },
+          {
+            "a": "Puan datang dari mana?",
+            "b": "Saya datang dari rumah."
+          },
+          {
+            "a": "Encik balik ke rumah sekarang?",
+            "b": "Ya, saya balik ke rumah pukul enam."
+          },
+          {
+            "a": "Dari mana?",
+            "b": "Dari pasar. Sekarang saya pergi ke stesen."
+          },
+          {
+            "a": "Saya pergi kerja. Awak pergi ke mana?",
+            "b": "Saya pergi ke sekolah."
+          }
+        ],
+        "note": {
+          "en": "«ke» comes before the place you are going to: «pergi ke bank». «ke mana?» asks where to, and «dari mana?» asks where from; the answer starts with «ke» or «dari». «di» is for being at a place («di bank»), «ke» is for going to it. You have already heard «pergi kerja» and «balik rumah» with no «ke»: that is everyday speech. «pergi ke pejabat» and «balik ke rumah» are the standard forms, and the ones you will read.",
+          "ja": "«ke» は行き先の前に置きます：«pergi ke bank»。«ke mana?» は「どこへ」、«dari mana?» は「どこから」で、答えは «ke» か «dari» で始まります。«di» は場所にいること（«di bank»）、«ke» はそこへ行くことです。これまでに聞いた «pergi kerja»・«balik rumah» は «ke» のない日常の話し言葉です。«pergi ke pejabat»・«balik ke rumah» が標準の形で、読むときに出てくるのはこちらです。"
+        },
+        "contrast": {
+          "en": "Japanese marks the goal after the noun (銀行へ・銀行に); Malay puts «ke» before it. «dari» (から) also comes first: «dari rumah». «di» matches で・に of location, but again comes first.",
+          "ja": "日本語は目的地のあとに「へ・に」を付けますが、マレー語は «ke» を名詞の前に置きます。「から」にあたる «dari» も前です：«dari rumah»。場所の「で・に」にあたる «di» も前に置きます。"
+        }
+      },
+      {
+        "id": "pattern-2",
+        "frames": [
+          "ms-c07-f02"
+        ],
+        "qa": [
+          {
+            "a": "Bank di mana?",
+            "b": "Bank di depan stesen."
+          },
+          {
+            "a": "Sekolah di mana?",
+            "b": "Sekolah di utara stesen, pasar di selatan."
+          },
+          {
+            "a": "Tandas di mana?",
+            "b": "Tandas di sebelah lif, di tingkat dua."
+          },
+          {
+            "a": "Pasar di antara stesen dan sekolah?",
+            "b": "Ya, di antara stesen dan sekolah."
+          },
+          {
+            "a": "Bank di sini atau di sana?",
+            "b": "Di sana, di seberang jalan."
+          },
+          {
+            "a": "Kereta encik di mana?",
+            "b": "Di bawah, di tempat letak kereta."
+          }
+        ],
+        "note": {
+          "en": "The position word comes after «di» and before the landmark: «di depan stesen», «di sebelah bank», «di antara A dan B». «kiri» and «kanan» follow «sebelah»: «di sebelah kiri». «di sini» is here, «di situ» there near you, «di sana» over there. The compass words work the same way: «di utara stesen», «di selatan», «di timur», «di barat». No word for \"is\" is needed.",
+          "ja": "位置を表す語は «di» のあと、目印の前に置きます：«di depan stesen»、«di sebelah bank»、«di antara A dan B»。«kiri» と «kanan» は «sebelah» のあとに付きます：«di sebelah kiri»。«di sini» はここ、«di situ» はそこ（近く）、«di sana» はあそこです。方位の語も同じです：«di utara stesen»、«di selatan»、«di timur»、«di barat»。「ある」にあたる語は要りません。"
+        },
+        "contrast": {
+          "en": "Japanese says 駅の前に: the landmark comes first and the position word after (の前に). Malay reverses it: «di depan stesen», the position word first. Japanese also needs ある/います; Malay does not.",
+          "ja": "日本語は「駅の前に」と、目印が先で位置の語があとです。マレー語は逆で、«di depan stesen» のように位置の語が先に来ます。日本語の「ある・いる」にあたる語もマレー語には要りません。"
+        }
+      },
+      {
+        "id": "pattern-3",
+        "frames": [
+          "ms-c07-f03"
+        ],
+        "qa": [
+          {
+            "a": "Maaf, tumpang tanya, stesen di mana?",
+            "b": "Jalan terus, kemudian belok kanan di lampu isyarat."
+          },
+          {
+            "a": "Bank di mana?",
+            "b": "Belok kiri di simpang. Bank di sebelah kanan."
+          },
+          {
+            "a": "Kedai itu di mana?",
+            "b": "Jalan terus sampai bulatan, kemudian belok kiri."
+          },
+          {
+            "a": "Hospital di mana?",
+            "b": "Terus depan. Hospital di seberang gereja."
+          },
+          {
+            "a": "Pasar di mana?",
+            "b": "Pergi terus. Jangan belok di lampu isyarat. Pasar di sebelah kiri, selepas tokong."
+          },
+          {
+            "a": "Tandas di mana?",
+            "b": "Naik tangga ke tingkat dua, kemudian belok kiri."
+          }
+        ],
+        "note": {
+          "en": "A route is a list of short steps joined by «kemudian» (then): «Jalan terus, kemudian belok kanan di lampu isyarat.» «terus» means straight on: «jalan terus», «pergi terus» or «terus depan» (straight ahead). «belok» is the verb to turn, «kiri» or «kanan» says which way, and «di» names the landmark where you do it. «Jangan» before a verb means do not: «Jangan belok kiri.» «jalan» is the road and also the verb to go on foot. For up, down, in and out use «naik», «turun», «masuk» and «keluar»: «naik tangga» is to go up the stairs. «lurus» only describes a straight road or line («Jalan ini lurus.»); it is not used to say go straight on.",
+          "ja": "道順は短い手順を «kemudian»（それから）でつなぎます：«Jalan terus, kemudian belok kanan di lampu isyarat.» «terus» は「まっすぐ」で、«jalan terus»・«pergi terus»・«terus depan»（まっすぐ前）と言います。«belok» は「曲がる」、«kiri» か «kanan» で方向を言い、«di» のあとに曲がる目印を置きます。動詞の前の «jangan» は「〜しないで」の意味です：«Jangan belok kiri.» «jalan» は「道」でも「歩く・進む」でもあります。上る・下りる・入る・出るには «naik»・«turun»・«masuk»・«keluar» を使い、«naik tangga» は階段を上ることです。«lurus» は道や線の形（まっすぐな）を表すだけで、「まっすぐ進む」の意味では使いません：«Jalan ini lurus.»"
+        },
+        "contrast": {
+          "en": "Japanese joins steps with て (まっすぐ行って、曲がって); Malay keeps each verb plain and adds «kemudian», or just a comma. The landmark comes after «di», not before を. A Japanese \"do not\" ends the verb (曲がらないで); Malay puts «jangan» first.",
+          "ja": "日本語は「まっすぐ行って、曲がって」と動詞を「て」でつなぎますが、マレー語は動詞の形を変えずに «kemudian» かコンマでつなぎます。目印は «di» のあとに置きます。日本語の「曲がらないで」は動詞の終わりで禁止を表しますが、マレー語は «jangan» を動詞の前に置きます。"
+        }
+      },
+      {
+        "id": "pattern-4",
+        "frames": [
+          "ms-c07-f04"
+        ],
+        "qa": [
+          {
+            "a": "Berapa jauh stesen dari sini?",
+            "b": "Lebih kurang lima ratus meter."
+          },
+          {
+            "a": "Jauh dari sini?",
+            "b": "Tidak jauh. Dekat sahaja."
+          },
+          {
+            "a": "Bank dekat dengan pejabat?",
+            "b": "Ya, dekat. Jalan kaki lebih kurang dua minit."
+          },
+          {
+            "a": "Berapa jauh hospital dari kondo?",
+            "b": "Lebih kurang dua kilometer."
+          },
+          {
+            "a": "Rumah awak jauh dari pejabat?",
+            "b": "Jauh. Lebih kurang sepuluh kilometer. Saya naik kereta api."
+          },
+          {
+            "a": "Berapa sewa kondo itu sebulan?",
+            "b": "Tiga ribu ringgit sebulan. Kondo itu dekat dengan stesen."
+          }
+        ],
+        "note": {
+          "en": "«berapa jauh» asks how far; answer with «lebih kurang» (about) and a distance in «meter» or, for a longer distance, «kilometer». «dekat» (near) goes with «dengan» («dekat dengan stesen»); «jauh» (far) goes with «dari» («jauh dari sini»). Say «tidak jauh» for not far. «kalau» (if) starts a condition: «Kalau jauh, naik teksi.» «sebulan» (per month, a month) comes after the amount: «tiga ribu ringgit sebulan». It is one whole word; do not build other words like it.",
+          "ja": "«berapa jauh» は「どのくらい遠いか」で、«lebih kurang»（約）と «meter»、長い距離なら «kilometer» で答えます。«dekat»（近い）は «dengan» と、«jauh»（遠い）は «dari» と使います：«dekat dengan stesen»、«jauh dari sini»。遠くないときは «tidak jauh» と言います。«kalau»（もし）は条件を始めます：«Kalau jauh, naik teksi.» «sebulan»（1か月につき）は金額のあとに置きます：«tiga ribu ringgit sebulan»。ひとかたまりの語で、同じ形の語を自分で作ることはしません。"
+        },
+        "contrast": {
+          "en": "Japanese says 駅に近い / 駅から遠い with different particles (に・から); Malay likewise uses «dengan» and «dari». 約 comes first in Malay: «lebih kurang» before the number. 月3000リンギット is amount first, then the period, in both languages.",
+          "ja": "日本語は「駅に近い」「駅から遠い」と助詞を使い分けますが、マレー語も «dengan» と «dari» を使い分けます。「約」にあたる «lebih kurang» は数字の前に置きます。「月3,000リンギット」のように、金額が先で期間があとに来る点は両言語で同じです。"
+        }
+      },
+      {
+        "id": "pattern-5",
+        "frames": [
+          "ms-c07-f05"
+        ],
+        "qa": [
+          {
+            "a": "Berapa lama ke pejabat?",
+            "b": "Lebih kurang dua puluh minit naik bas."
+          },
+          {
+            "a": "Berapa lama jalan kaki ke stesen?",
+            "b": "Lebih kurang sepuluh minit."
+          },
+          {
+            "a": "Berapa lama ke sekolah naik kereta?",
+            "b": "Lebih kurang lima belas minit, kalau tidak jam / sesak."
+          },
+          {
+            "a": "Berapa lama ke hospital naik teksi?",
+            "b": "Lebih kurang sepuluh minit. Kalau jam / sesak, lebih lama."
+          },
+          {
+            "a": "Encik naik apa ke pejabat?",
+            "b": "Saya naik kereta api, kemudian jalan kaki."
+          },
+          {
+            "a": "Berapa lama encik tunggu bas?",
+            "b": "Lebih kurang lima minit."
+          }
+        ],
+        "note": {
+          "en": "«berapa lama» asks how long; the answer is «lebih kurang» with «minit» or «jam» (hour, chapter 4). «naik» takes the vehicle: «naik bas», «naik teksi», «naik kereta api». You get off with «turun»: «Turun di stesen.» Walking is «jalan kaki». In speech «jam» also means heavy traffic, so «kalau tidak jam» could be heard as an hour; pair it with «sesak» (crowded, jammed): «kalau tidak jam / sesak». («satu jam» is an hour.)",
+          "ja": "«berapa lama» は「どのくらい時間がかかるか」で、«lebih kurang» と «minit» か «jam»（時間、第4章）で答えます。乗り物は «naik» のあとに置きます：«naik bas»、«naik teksi»、«naik kereta api»。降りるのは «turun» です：«Turun di stesen.» 歩くのは «jalan kaki» です。話し言葉では «jam» に「渋滞」の意味もあり、«kalau tidak jam» は「一時間」と聞き違えられるので、«sesak»（混んでいる・渋滞している）と並べて «kalau tidak jam / sesak» と言います。（«satu jam» は「一時間」）"
+        },
+        "contrast": {
+          "en": "Japanese uses 乗る for all vehicles (バスに乗る); Malay «naik» also means to go up, and the vehicle follows with no particle. 降りる ≈ «turun». Japanese 渋滞 is one word; Malay has two, spoken «jam» and «sesak».",
+          "ja": "日本語の「乗る」にあたる «naik» は「上がる」の意味もあり、乗り物は助詞なしでそのあとに来ます。「降りる」は «turun» です。日本語の「渋滞」は一語ですが、マレー語では話し言葉の «jam» と «sesak» の二つがあります。"
+        }
+      }
+    ],
+    "key": [
+      {
+        "en": "Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+      },
+      {
+        "en": "Pattern IDs are the Kata-Kata chapter 7 frames, one pattern for each of f01 to f05. Explanations and Japanese comparisons are drafts."
+      },
+      {
+        "en": "Pattern 1: if a learner says «pergi kerja», accept it as everyday speech and model «pergi ke pejabat» as the standard form. «ke» goes before the place, never after."
+      },
+      {
+        "en": "Pattern 2: the position word comes straight after «di». If a learner puts it after the landmark (Japanese order), model «di depan stesen» again and tap the order. Use all six places of worship in turn as landmarks, and no one of them more often than the others."
+      },
+      {
+        "en": "Pattern 3: a route is short steps joined by «kemudian». Accept a comma instead. «belok» needs «kiri» or «kanan»."
+      },
+      {
+        "en": "Pattern 4: «dekat dengan» and «jauh dari» are the two partners. «lebih kurang» comes before the distance."
+      },
+      {
+        "en": "Pattern 5: «naik» takes the vehicle with no word between. «jam» (traffic) is spoken; if a learner says it as an hour, check which meaning they want."
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "Learn and use the core words; recognise the Dunia scene words; the revision words come from earlier chapters.",
+      "ja": "基本語は覚えて使います。Dunia の場面の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "Core words · Position words",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c07-007",
+            "ms": "Bank di sebelah kiri."
+          },
+          {
+            "card": "ms-c07-008",
+            "ms": "Stesen di sebelah kanan."
+          },
+          {
+            "card": "ms-c07-010",
+            "ms": "Tandas di belakang kedai."
+          },
+          {
+            "card": "ms-c07-011",
+            "ms": "Pejabat saya di atas, di tingkat tiga."
+          },
+          {
+            "card": "ms-c07-012",
+            "ms": "Kedai di bawah, pejabat di atas."
+          },
+          {
+            "card": "ms-c07-013",
+            "ms": "Telefon saya di dalam kereta."
+          },
+          {
+            "card": "ms-c07-014",
+            "ms": "Tandas di luar, bukan di dalam."
+          },
+          {
+            "card": "ms-c07-015",
+            "ms": "Kedai itu di sebelah bank."
+          },
+          {
+            "card": "ms-c07-016",
+            "ms": "Pasar di antara stesen dan sekolah."
+          },
+          {
+            "card": "ms-c07-017",
+            "ms": "Stesen di seberang jalan."
+          },
+          {
+            "card": "ms-c07-004",
+            "ms": "Saya tunggu di sini."
+          },
+          {
+            "card": "ms-c07-005",
+            "ms": "Tunggu di situ, ya."
+          },
+          {
+            "card": "ms-c07-006",
+            "ms": "Bank di sana, di seberang jalan."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Distance and direction",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c07-001",
+            "ms": "Saya pergi ke pejabat.",
+            "label": {
+              "en": "everyday speech: «Saya pergi kerja.»"
+            }
+          },
+          {
+            "card": "ms-c07-002",
+            "ms": "Encik pergi ke mana?"
+          },
+          {
+            "card": "ms-c07-003",
+            "ms": "Puan datang dari mana?"
+          },
+          {
+            "card": "ms-c07-018",
+            "ms": "Stesen dekat dengan kondo saya."
+          },
+          {
+            "card": "ms-c07-019",
+            "ms": "Pantai itu jauh dari sini."
+          },
+          {
+            "card": "ms-c07-021",
+            "ms": "Berapa jauh bank dari sini?"
+          },
+          {
+            "card": "ms-c07-022",
+            "ms": "Berapa lama ke pejabat?"
+          },
+          {
+            "card": "ms-c07-023",
+            "ms": "Lebih kurang sepuluh minit."
+          },
+          {
+            "card": "ms-c07-024",
+            "ms": "Jalan ini lurus."
+          },
+          {
+            "card": "ms-c07-062",
+            "ms": "Hospital lebih kurang dua kilometer dari sini."
+          },
+          {
+            "card": "ms-c07-066",
+            "ms": "Sewa kondo itu tiga ribu ringgit sebulan."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Turning and moving",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c07-025",
+            "ms": "Belok kiri di simpang."
+          },
+          {
+            "card": "ms-c07-026",
+            "ms": "Jalan terus, kemudian belok kanan."
+          },
+          {
+            "card": "ms-c07-027",
+            "ms": "Jalan ini panjang.",
+            "label": {
+              "en": "road; also «Jalan terus.» (to go)"
+            }
+          },
+          {
+            "card": "ms-c07-028",
+            "ms": "Saya jalan kaki ke stesen."
+          },
+          {
+            "card": "ms-c07-029",
+            "ms": "Saya naik bas ke pejabat.",
+            "label": {
+              "en": "also «Naik lif ke tingkat tiga.»"
+            }
+          },
+          {
+            "card": "ms-c07-030",
+            "ms": "Turun di stesen ini."
+          },
+          {
+            "card": "ms-c07-031",
+            "ms": "Masuk di pintu depan."
+          },
+          {
+            "card": "ms-c07-032",
+            "ms": "Keluar di pintu belakang."
+          },
+          {
+            "card": "ms-c07-048",
+            "ms": "Kalau jauh, naik teksi."
+          },
+          {
+            "card": "ms-c07-063",
+            "ms": "Jalan terus, kemudian belok kanan."
+          },
+          {
+            "card": "ms-c07-065",
+            "ms": "Jangan belok kiri di sini."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Landmarks and transport",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c07-033",
+            "ms": "Bank di simpang itu."
+          },
+          {
+            "card": "ms-c07-034",
+            "ms": "Belok kanan di lampu isyarat."
+          },
+          {
+            "card": "ms-c07-035",
+            "ms": "Belok kiri selepas bulatan."
+          },
+          {
+            "card": "ms-c07-056",
+            "ms": "Lintasan pejalan kaki di depan stesen."
+          },
+          {
+            "card": "ms-c07-036",
+            "ms": "Pintu masuk di depan, pintu keluar di belakang."
+          },
+          {
+            "card": "ms-c07-037",
+            "ms": "Pejabat saya di tingkat tiga."
+          },
+          {
+            "card": "ms-c07-038",
+            "ms": "Lif di sebelah tandas."
+          },
+          {
+            "card": "ms-c07-039",
+            "ms": "Tandas di tingkat dua."
+          },
+          {
+            "card": "ms-c07-051",
+            "ms": "Tempat ini sunyi dan bersih."
+          },
+          {
+            "card": "ms-c07-040",
+            "ms": "Ada kedai di tingkat satu."
+          },
+          {
+            "card": "ms-c07-041",
+            "ms": "Bank di depan stesen."
+          },
+          {
+            "card": "ms-c07-043",
+            "ms": "Stesen di belakang masjid."
+          },
+          {
+            "card": "ms-c07-057",
+            "ms": "Kedai itu di sebelah gereja."
+          },
+          {
+            "card": "ms-c07-058",
+            "ms": "Bank di seberang kuil."
+          },
+          {
+            "card": "ms-c07-059",
+            "ms": "Pasar di depan tokong."
+          },
+          {
+            "card": "ms-c07-060",
+            "ms": "Sekolah di sebelah gurdwara."
+          },
+          {
+            "card": "ms-c07-061",
+            "ms": "Kondo saya dekat dengan surau."
+          },
+          {
+            "card": "ms-c07-064",
+            "ms": "Naik tangga ke tingkat dua."
+          },
+          {
+            "card": "ms-c07-044",
+            "ms": "Kereta saya di bawah."
+          },
+          {
+            "card": "ms-c07-045",
+            "ms": "Saya naik bas, tetapi esok saya naik teksi."
+          },
+          {
+            "card": "ms-c07-046",
+            "ms": "Saya naik kereta api ke Ipoh."
+          },
+          {
+            "card": "ms-c07-049",
+            "ms": "Pagi Isnin selalu jam.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-c07-050",
+            "ms": "Kalau tidak sesak, lima belas minit."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Compass points",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c07-052",
+            "ms": "Sekolah di utara stesen."
+          },
+          {
+            "card": "ms-c07-053",
+            "ms": "Pasar di selatan stesen."
+          },
+          {
+            "card": "ms-c07-054",
+            "ms": "Bank di timur stesen."
+          },
+          {
+            "card": "ms-c07-055",
+            "ms": "Hospital di barat stesen."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Di ruang tamu»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-rumah-ruang-tamu-01",
+            "ms": "Telefon saya di ruang tamu."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-02",
+            "ms": "Pintu di sebelah kiri."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-03",
+            "ms": "Tingkap di belakang kerusi."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-04",
+            "ms": "Telefon saya di atas meja."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-05",
+            "ms": "Kerusi di sebelah meja."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-06",
+            "ms": "Lampu di atas meja."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-07",
+            "ms": "Hari ini panas. Buka kipas."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-08",
+            "ms": "Lantai ini bersih."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-09",
+            "ms": "Jam di dinding."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-10",
+            "ms": "Telefon di atas meja."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-11",
+            "ms": "Letak telefon di atas meja."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-12",
+            "ms": "Saya cari telefon saya."
+          },
+          {
+            "card": "ms-d-rumah-ruang-tamu-14",
+            "ms": "Tengok, telefon saya di bawah kerusi!"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Telefon baru»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-telefon-baru-01",
+            "ms": "Telefon bimbit saya baru."
+          },
+          {
+            "card": "ms-d-telefon-baru-02",
+            "ms": "Aplikasi ini bagus."
+          },
+          {
+            "card": "ms-d-telefon-baru-03",
+            "ms": "Muat turun aplikasi ini."
+          },
+          {
+            "card": "ms-d-telefon-baru-04",
+            "ms": "Kata laluan saya panjang."
+          },
+          {
+            "card": "ms-d-telefon-baru-05",
+            "ms": "Bateri telefon saya habis."
+          },
+          {
+            "card": "ms-d-telefon-baru-06",
+            "ms": "Saya cas telefon bimbit di pejabat."
+          },
+          {
+            "card": "ms-d-telefon-baru-07",
+            "ms": "Skrin telefon ini besar."
+          },
+          {
+            "card": "ms-d-telefon-baru-08",
+            "ms": "Tekan di sini."
+          },
+          {
+            "card": "ms-d-telefon-baru-09",
+            "ms": "Internet di sini cepat."
+          },
+          {
+            "card": "ms-d-telefon-baru-10",
+            "ms": "Talian telefon rosak."
+          },
+          {
+            "card": "ms-d-telefon-baru-11",
+            "ms": "Lif rosak hari ini."
+          },
+          {
+            "card": "ms-d-telefon-baru-12",
+            "ms": "Kamera telefon ini bagus."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Lintas jalan»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-jalan-lintas-01",
+            "ms": "Motosikal itu di luar."
+          },
+          {
+            "card": "ms-d-jalan-lintas-02",
+            "ms": "Lori itu besar."
+          },
+          {
+            "card": "ms-d-jalan-lintas-03",
+            "ms": "Basikal saya baru."
+          },
+          {
+            "card": "ms-d-jalan-lintas-04",
+            "ms": "Lintas jalan di lintasan pejalan kaki."
+          },
+          {
+            "card": "ms-d-jalan-lintas-05",
+            "ms": "Tempat letak kereta di bawah."
+          },
+          {
+            "card": "ms-d-jalan-lintas-06",
+            "ms": "Pejalan kaki tunggu di lampu isyarat."
+          },
+          {
+            "card": "ms-d-jalan-lintas-07",
+            "ms": "Jejantas di depan stesen."
+          },
+          {
+            "card": "ms-d-jalan-lintas-10",
+            "ms": "Jalan ini bahaya."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 1 · politeness and finding",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c01-018",
+            "ms": "Maaf, bank di mana?"
+          },
+          {
+            "card": "ms-c01-019",
+            "ms": "Maaf, tumpang tanya, bank di mana?"
+          },
+          {
+            "card": "ms-c01-016",
+            "ms": "Terima kasih, cik."
+          },
+          {
+            "card": "ms-c01-017",
+            "ms": "Sama-sama, encik."
+          },
+          {
+            "card": "ms-c01-030",
+            "ms": "Hati-hati di jalan!"
+          },
+          {
+            "card": "ms-c01-024",
+            "ms": "Saya jumpa telefon saya!"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapters 2 and 3 · places, home and numbers",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c02-029",
+            "ms": "Pejabat saya dekat dengan stesen."
+          },
+          {
+            "card": "ms-c02-035",
+            "ms": "Rumah saya di utara stesen."
+          },
+          {
+            "card": "ms-c02-032",
+            "ms": "Sekolah di seberang jalan."
+          },
+          {
+            "card": "ms-c02-030",
+            "ms": "Saya pergi kerja pukul tujuh."
+          },
+          {
+            "card": "ms-c02-036",
+            "ms": "Saya tinggal di kondo."
+          },
+          {
+            "card": "ms-c02-022",
+            "ms": "Ada kedai di tingkat satu."
+          },
+          {
+            "card": "ms-c02-017",
+            "ms": "Tandas di mana?"
+          },
+          {
+            "card": "ms-d-pasar-pagi-01",
+            "ms": "Pasar di sebelah tokong."
+          },
+          {
+            "card": "ms-d-bank-pos-08",
+            "ms": "Pejabat pos di tingkat satu."
+          },
+          {
+            "card": "ms-c03-054",
+            "ms": "Lebih kurang tiga ratus meter."
+          },
+          {
+            "card": "ms-c03-068",
+            "ms": "Dekat sahaja.",
+            "label": {
+              "en": "spoken: «saja»"
+            }
+          },
+          {
+            "card": "ms-c03-069",
+            "ms": "Belok kiri selepas bulatan."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 4 · going, coming and time",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c04-048",
+            "ms": "Saya pergi ke bank."
+          },
+          {
+            "card": "ms-c04-049",
+            "ms": "Saya balik ke rumah pukul enam.",
+            "label": {
+              "en": "everyday speech: «Saya balik rumah.»"
+            }
+          },
+          {
+            "card": "ms-c04-059",
+            "ms": "Mereka datang dari pasar."
+          },
+          {
+            "card": "ms-c04-050",
+            "ms": "Jalan terus sampai bulatan."
+          },
+          {
+            "card": "ms-c04-005",
+            "ms": "Lebih kurang dua puluh minit."
+          },
+          {
+            "card": "ms-c04-004",
+            "ms": "Satu jam naik bas."
+          },
+          {
+            "card": "ms-c04-051",
+            "ms": "Saya tunggu bas di sini."
+          },
+          {
+            "card": "ms-c04-019",
+            "ms": "Bank di depan stesen."
+          },
+          {
+            "card": "ms-c04-028",
+            "ms": "Setiap pagi saya naik bas."
+          },
+          {
+            "card": "ms-c07-047",
+            "ms": "Saya naik kapal terbang ke Penang."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 5 · places, wanting and reasons",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c07-042",
+            "ms": "Hospital di belakang stesen."
+          },
+          {
+            "card": "ms-d-badan-klinik-01",
+            "ms": "Klinik di sebelah bank."
+          },
+          {
+            "card": "ms-c05-005",
+            "ms": "Saya mahu pergi ke stesen.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-c05-006",
+            "ms": "Kiri atau kanan?"
+          },
+          {
+            "card": "ms-c05-007",
+            "ms": "Dekat, tetapi jalan ini bahaya.",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-c05-059",
+            "ms": "Saya naik teksi sebab jauh."
+          },
+          {
+            "card": "ms-c05-009",
+            "ms": "Terima kasih banyak!"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 6 · comparing and describing",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c06-022",
+            "ms": "Berapa lama?",
+            "label": {
+              "en": "a long time; in chapter 6: «Komputer saya lama,» old"
+            }
+          },
+          {
+            "card": "ms-c06-034",
+            "ms": "Stesen dekat dengan kondo saya."
+          },
+          {
+            "card": "ms-c06-033",
+            "ms": "Kondo saya di tingkat lima."
+          },
+          {
+            "card": "ms-c06-036",
+            "ms": "Bilik air di sebelah lif."
+          },
+          {
+            "card": "ms-c06-025",
+            "ms": "Kereta api cepat."
+          },
+          {
+            "card": "ms-c06-028",
+            "ms": "Stesen ramai pukul lapan."
+          },
+          {
+            "card": "ms-c06-001",
+            "ms": "Bank lebih dekat daripada stesen."
+          },
+          {
+            "card": "ms-c06-011",
+            "ms": "Yang mana paling dekat?"
+          },
+          {
+            "card": "ms-c06-016",
+            "ms": "Pintu keluar yang mana?"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "62 new core entries, 33 Dunia recognition entries and 44 revision entries."
+      },
+      {
+        "en": "Dunia words are for recognition in Block E. The unit test never treats them as new vocabulary."
+      },
+      {
+        "en": "Revision words were taught earlier; they are listed so learners can see them reused, not counted as new."
+      },
+      {
+        "en": "A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\"."
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Bank di depan masjid.»"
+            },
+            {
+              "prompt": "«Kedai di belakang gereja.»"
+            },
+            {
+              "prompt": "«Pasar di sebelah kuil.»"
+            },
+            {
+              "prompt": "«Sekolah di seberang tokong.»"
+            },
+            {
+              "prompt": "«Bank di sebelah gurdwara.»"
+            },
+            {
+              "prompt": "«Kedai di depan surau.»"
+            },
+            {
+              "prompt": "«Pasar di belakang stesen.»"
+            },
+            {
+              "prompt": "«Sekolah di seberang bank.»"
+            }
+          ],
+          "setup": [
+            "Read every combination aloud, then cover the line and say it again."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "then": {
+        "en": "Frame: [«Bank» / «Kedai» / «Pasar» / «Sekolah»] «di» [«depan» / «belakang» / «sebelah» / «seberang»] [«stesen» / «masjid» / «gereja» / «kuil» / «tokong» / «gurdwara» / «surau»]"
+      },
+      "key": [
+        {
+          "en": "Read each line twice. The position word comes straight after «di» and before the landmark."
+        },
+        {
+          "en": "Landmarks rotate through «masjid», «gereja», «kuil», «tokong», «gurdwara» and «surau»; none is more important than the others."
+        }
+      ]
+    },
+    {
+      "id": "drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Bank di depan stesen.» (cue: «belakang»)",
+              "answer": "«Bank di belakang stesen.»"
+            },
+            {
+              "prompt": "«Saya pergi ke pejabat.» (cue: «sekolah»)",
+              "answer": "«Saya pergi ke sekolah.»"
+            },
+            {
+              "prompt": "«Belok kiri di simpang.» (cue: «lampu isyarat»)",
+              "answer": "«Belok kiri di lampu isyarat.»"
+            },
+            {
+              "prompt": "«Saya naik bas ke pejabat.» (cue: «kereta api»)",
+              "answer": "«Saya naik kereta api ke pejabat.»"
+            },
+            {
+              "prompt": "«Tandas di tingkat dua.» (cue: «tiga»)",
+              "answer": "«Tandas di tingkat tiga.»"
+            },
+            {
+              "prompt": "«Pasar dekat dengan stesen.» (cue: «sekolah»)",
+              "answer": "«Sekolah dekat dengan stesen.»"
+            },
+            {
+              "prompt": "«Lebih kurang sepuluh minit naik bas.» (cue: «kereta api»)",
+              "answer": "«Lebih kurang sepuluh minit naik kereta api.»"
+            },
+            {
+              "prompt": "«Sekolah di utara stesen.» (cue: «selatan»)",
+              "answer": "«Sekolah di selatan stesen.»"
+            },
+            {
+              "prompt": "«Hospital lebih kurang dua kilometer dari sini.» (cue: «tiga»)",
+              "answer": "«Hospital lebih kurang tiga kilometer dari sini.»"
+            },
+            {
+              "prompt": "«Naik tangga ke tingkat dua.» (cue: «tiga»)",
+              "answer": "«Naik tangga ke tingkat tiga.»"
+            }
+          ],
+          "setup": [
+            "Replace one part with the cue and say the whole sentence."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Make a question with «di mana»: «Bank di depan stesen.»",
+              "answer": "«Bank di mana?»"
+            },
+            {
+              "prompt": "Make a question with «ke mana»: «Encik pergi ke bank.»",
+              "answer": "«Encik pergi ke mana?» (or «Awak pergi ke mana?»)"
+            },
+            {
+              "prompt": "Make a question with «dari mana»: «Dia datang dari rumah.»",
+              "answer": "«Dia datang dari mana?»"
+            },
+            {
+              "prompt": "Say the opposite side: «Bank di sebelah kiri.»",
+              "answer": "«Bank di sebelah kanan.»"
+            },
+            {
+              "prompt": "Join the two steps with «kemudian»: «Jalan terus.» «Belok kanan.»",
+              "answer": "«Jalan terus, kemudian belok kanan.»"
+            },
+            {
+              "prompt": "Make it negative: «Stesen jauh dari sini.»",
+              "answer": "«Stesen tidak jauh dari sini.»"
+            },
+            {
+              "prompt": "Start with «kalau»: «Jauh. Saya naik teksi.»",
+              "answer": "«Kalau jauh, saya naik teksi.»"
+            },
+            {
+              "prompt": "Say the standard form with «ke» (the given sentence is everyday speech): «Saya balik rumah.»",
+              "answer": "«Saya balik ke rumah.»"
+            },
+            {
+              "prompt": "Say it as a \"do not\": «Belok kiri di sini.»",
+              "answer": "«Jangan belok kiri di sini.»"
+            }
+          ],
+          "setup": [
+            "Change the sentence as the cue says."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Bank di mana?» (cue: in front of the station)",
+              "answer": "«Bank di depan stesen.»"
+            },
+            {
+              "prompt": "«Encik pergi ke mana?» (cue: the bank)",
+              "answer": "«Saya pergi ke bank.»"
+            },
+            {
+              "prompt": "«Puan datang dari mana?» (cue: the market)",
+              "answer": "«Saya datang dari pasar.»"
+            },
+            {
+              "prompt": "«Berapa jauh stesen dari sini?» (cue: about 500 metres)",
+              "answer": "«Lebih kurang lima ratus meter.»"
+            },
+            {
+              "prompt": "You hear: «Lebih kurang dua puluh minit naik bas.» Ask the question.",
+              "answer": "«Berapa lama ke pejabat naik bas?» (or «Berapa lama?»)"
+            },
+            {
+              "prompt": "You hear: «Saya pergi ke sekolah.» Ask the question.",
+              "answer": "«Awak pergi ke mana?»"
+            },
+            {
+              "prompt": "You hear: «Dari rumah.» Ask the question.",
+              "answer": "«Awak datang dari mana?»"
+            },
+            {
+              "prompt": "You hear: «Dekat sahaja.» Ask the question.",
+              "answer": "«Jauh dari sini?» (or «Berapa jauh?»)"
+            },
+            {
+              "prompt": "You hear: «Lebih kurang dua kilometer.» Ask the question.",
+              "answer": "«Berapa jauh hospital dari sini?» (or «Berapa jauh?»)"
+            },
+            {
+              "prompt": "You hear: «Tiga ribu ringgit sebulan.» Ask the question.",
+              "answer": "«Berapa sewa sebulan?» (or «Berapa sewa?»)"
+            }
+          ],
+          "setup": [
+            "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ bank?» → «Di depan stesen.»",
+              "answer": "«Di mana»"
+            },
+            {
+              "prompt": "«___ encik pergi?» → «Ke bank.»",
+              "answer": "«Ke mana»"
+            },
+            {
+              "prompt": "«___ puan datang?» → «Dari rumah.»",
+              "answer": "«Dari mana»"
+            },
+            {
+              "prompt": "«___ stesen dari sini?» → «Lebih kurang lima ratus meter.»",
+              "answer": "«Berapa jauh»"
+            },
+            {
+              "prompt": "«___ ke pejabat naik bas?» → «Lebih kurang dua puluh minit.»",
+              "answer": "«Berapa lama»"
+            },
+            {
+              "prompt": "«___ encik pergi kerja?» → «Pukul tujuh.»",
+              "answer": "«Pukul berapa» (or «Bila»)"
+            },
+            {
+              "prompt": "«___ encik tidak naik bas?» → «Sebab jalan sesak.»",
+              "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer «sebab jalan sesak», or spoken «sebab jam»)"
+            },
+            {
+              "prompt": "«___ lebih dekat, bank atau kedai?» → «Bank.»",
+              "answer": "«Yang mana»"
+            }
+          ],
+          "setup": [
+            "Fill the gap with a question word taught so far (chapters 1 to 7)."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the two lines and add a third that fits. Swap roles.",
+        "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "in an office building",
+              "prompt": "A: «Maaf, tandas di mana?»  B: «Di tingkat dua, di sebelah lif.»  A: ____",
+              "answer": "«Terima kasih.» (or «Tingkat dua, ya?»)"
+            },
+            {
+              "cue": "on the street",
+              "prompt": "A: «Encik pergi ke mana?»  B: «Saya pergi ke bank.»  A: ____",
+              "answer": "«Bank dekat atau jauh?» (or «Saya pun pergi ke sana.»)"
+            },
+            {
+              "cue": "asking at a front desk",
+              "prompt": "A: «Berapa lama ke stesen?»  B: «Lebih kurang sepuluh minit jalan kaki.»  A: ____",
+              "answer": "«Saya jalan kaki sahaja.» (or «Kalau jalan kaki, jauh?»)"
+            },
+            {
+              "cue": "asking a neighbour",
+              "prompt": "A: «Berapa jauh sekolah dari sini?»  B: «Dekat sahaja.»  A: ____",
+              "answer": "«Berapa meter?» (or «Saya jalan kaki ke sana.»)"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": [
+        {
+          "en": "Any third line that answers B naturally is correct. Possible third lines:"
+        }
+      ]
+    },
+    {
+      "id": "drill-markers",
+      "type": "markers",
+      "title": {
+        "en": "Markers with places and routes"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Combine the chapter 4 markers with places and routes: the verb and the place never change, only the marker does.",
+        "ja": "第4章の «sudah»・«belum»・«masih»・«akan» を、第7章の行き先や道案内の文と組み合わせて言います。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Say it with the marker",
+            "ja": "マーカーを付けて言う"
+          },
+          "items": [
+            {
+              "prompt": "«Saya pergi ke bank.» (marker: «sudah»)",
+              "answer": "«Saya sudah pergi ke bank.»"
+            },
+            {
+              "prompt": "«Dia balik ke rumah.» (time cue: «esok», marker: «akan»)",
+              "answer": "«Esok dia akan balik ke rumah.»"
+            },
+            {
+              "prompt": "«Kami sampai di stesen.» (marker: «belum»)",
+              "answer": "«Kami belum sampai di stesen.»"
+            },
+            {
+              "prompt": "«Encik tunggu di luar.» (marker: «masih»)",
+              "answer": "«Encik masih tunggu di luar.»"
+            },
+            {
+              "prompt": "«Saya naik bas ke pejabat.» (time cue: «semalam»)",
+              "answer": "«Semalam saya naik bas ke pejabat.»"
+            },
+            {
+              "prompt": "«Mereka datang dari pasar.» (marker: «baru»)",
+              "answer": "«Mereka baru datang dari pasar.»"
+            },
+            {
+              "prompt": "Answer «Sudah sampai?» (marker: «belum»)",
+              "answer": "«Belum. Saya belum sampai.»"
+            },
+            {
+              "prompt": "«Kami turun di bulatan.» (time cue: «nanti», marker: «akan»)",
+              "answer": "«Nanti kami akan turun di bulatan.»"
+            }
+          ],
+          "setup": [
+            "Say each sentence again with the marker or time cue in brackets. The verb and the place never change; only the marker does."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "then": {
+        "en": "«sudah pergi» ≈ もう行った · «belum sampai» ≈ まだ着いていない · «masih tunggu» ≈ まだ待っている · «akan turun» ≈ 降りる予定 Japanese changes the verb (行く / 行った); Malay keeps «pergi» and changes only the marker or the time word.",
+        "ja": "日本語は動詞が変わりますが、マレー語は «pergi» のままで、前の語だけが変わります。"
+      },
+      "key": []
+    },
+    {
+      "id": "drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Ask questions with every question word taught so far, including «yang mana».",
+        "ja": "第1章から第7章までの疑問語をすべて使って質問します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask a colleague how they are. («apa»)",
+              "answer": "«Apa khabar?»"
+            },
+            {
+              "prompt": "Ask who is in the office. («siapa»)",
+              "answer": "«Siapa ada di pejabat?»"
+            },
+            {
+              "prompt": "Ask where the bank is. («di mana»)",
+              "answer": "«Bank di mana?» / «Di manakah bank?»"
+            },
+            {
+              "prompt": "Ask formally whether the station is near. («Adakah»)",
+              "answer": "«Adakah stesen dekat?»"
+            },
+            {
+              "prompt": "Ask politely whether you may go in. («Bolehkah»)",
+              "answer": "«Bolehkah saya masuk?»"
+            },
+            {
+              "prompt": "Ask the price of a taxi to the station. («berapa»)",
+              "answer": "«Berapa harga teksi ke stesen?»"
+            },
+            {
+              "prompt": "Ask when the bus comes. («bila»)",
+              "answer": "«Bila bas datang?»"
+            },
+            {
+              "prompt": "Ask what time you leave for the office. («pukul berapa»)",
+              "answer": "«Pukul berapa kita pergi ke pejabat?»"
+            },
+            {
+              "prompt": "Ask what day your colleague goes to the office. («hari apa»)",
+              "answer": "«Hari apa awak pergi ke pejabat?»"
+            },
+            {
+              "prompt": "Ask how the new station is. («bagaimana»; spoken «macam mana»)",
+              "answer": "«Bagaimana stesen baru?» (spoken: «Macam mana stesen baru?»)"
+            },
+            {
+              "prompt": "Ask why a colleague does not take the bus. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+              "answer": "«Kenapa awak tidak naik bas?» / «Mengapa awak tidak naik bas?» / «Apa sebab awak tidak naik bas?» «Sebab jam.» / «Kerana jauh.»"
+            },
+            {
+              "prompt": "Ask which exit your friend means. («yang mana»)",
+              "answer": "«Pintu keluar yang mana?»"
+            },
+            {
+              "prompt": "Ask where your colleague is going. («ke mana»)",
+              "answer": "«Awak pergi ke mana?»"
+            },
+            {
+              "prompt": "Ask where a visitor comes from. («dari mana»)",
+              "answer": "«Puan datang dari mana?»"
+            },
+            {
+              "prompt": "Ask how far the station is. («berapa jauh»)",
+              "answer": "«Berapa jauh stesen dari sini?»"
+            },
+            {
+              "prompt": "Ask how long it takes to walk to the station. («berapa lama»)",
+              "answer": "«Berapa lama jalan kaki ke stesen?»"
+            }
+          ],
+          "setup": [
+            "Chapters 1 to 7: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama»",
+            "New in chapter 7: «ke mana» (where to; answer with «ke» and the place: «Ke pejabat.»), «dari mana» (where from; answer with «dari» and the place: «Dari rumah.»), «berapa jauh» (how far; answer with «lebih kurang» and metres) and «berapa lama» (how long; answer with «lebih kurang» and minutes or hours). Chapter 6 added «yang mana» (which one) with «pilih» in the answer. / 第7章で増えた疑問語：«ke mana»（どこへ。«ke» と場所で答える）、«dari mana»（どこから。«dari» と場所で答える）、«berapa jauh»（どのくらい遠い。«lebih kurang» と距離で答える）、«berapa lama»（どのくらいの時間。«lebih kurang» と分や時間で答える）。第6章の «yang mana»（どれ）と «pilih»（選ぶ）も引き続き使います。"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "key": [
+        {
+          "en": "Model questions in order:"
+        }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+        "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+      },
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "frames": [
+        "ms-c07-f01",
+        "ms-c07-f02",
+        "ms-c07-f03",
+        "ms-c07-f04",
+        "ms-c07-f05"
+      ],
+      "model": [
+        {
+          "speaker": "Siti",
+          "ms": "Selamat pagi, encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, cik. Maaf, tumpang tanya, bank di mana?"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Encik jalan terus, kemudian belok kanan di lampu isyarat. Jangan belok kiri."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Berapa jauh dari sini?"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Tidak jauh. Lebih kurang lima ratus meter. Jalan kaki lebih kurang sepuluh minit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bank di sebelah kiri atau kanan?"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Di sebelah kanan, di antara kedai dan tokong."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Pejabat saya jauh dari sini. Berapa lama ke sana naik bas?"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Lebih kurang dua puluh minit, kalau tidak sesak."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya naik bas di mana?"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Di seberang jalan, di depan stesen. Encik turun di bulatan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih banyak, cik!"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Sama-sama, encik. Hati-hati!"
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Siti",
+          "ms": "Selamat pagi, encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Encik jalan terus, kemudian belok kanan di lampu isyarat. Jangan belok kiri."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Tidak jauh. Lebih kurang lima ratus meter. Jalan kaki lebih kurang sepuluh minit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Di sebelah kanan, di antara kedai dan tokong."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Lebih kurang dua puluh minit, kalau tidak sesak."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Di seberang jalan, di depan stesen. Encik turun di bulatan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih banyak, cik!"
+        },
+        {
+          "speaker": "Siti",
+          "ms": "Sama-sama, encik. Hati-hati!"
+        }
+      ],
+      "gap_key": [
+        "Selamat pagi, cik. Maaf, tumpang tanya, bank di mana?",
+        "Berapa jauh dari sini?",
+        "Bank di sebelah kiri atau kanan?",
+        "Pejabat saya jauh dari sini. Berapa lama ke sana naik bas?",
+        "Saya naik bas di mana?"
+      ],
+      "changed": {
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        },
+        "lines": [
+          {
+            "speaker": "Rahman",
+            "ms": "Selamat petang, puan."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Selamat petang, encik. Maaf, tumpang tanya, pasar di mana?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Puan belok kiri di simpang, kemudian pergi terus."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Berapa jauh dari sini?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Dekat sahaja. Lebih kurang tiga ratus meter. Jalan kaki lebih kurang lima minit."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Pasar di sebelah kiri atau kanan?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Di sebelah kiri, di antara bank dan kuil."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Hospital jauh dari sini. Berapa jauh, encik?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Lebih kurang tujuh kilometer. Naik teksi lebih kurang lima belas minit, kalau jalan tidak sesak."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Saya naik teksi di mana?"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Di luar stesen, di depan pintu masuk. Puan turun di depan hospital."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Terima kasih banyak, encik!"
+          },
+          {
+            "speaker": "Rahman",
+            "ms": "Sama-sama, puan. Hati-hati!"
+          }
+        ]
+      },
+      "key": [
+        {
+          "en": "The model has 13 turns. Gaps: turns 2, 4, 6, 8, 10."
+        },
+        {
+          "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "explain": {
+        "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+        "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+      },
+      "read": {
+        "en": "The teacher reads the script twice at natural speed. No audio file."
+      },
+      "script": [
+        {
+          "speaker": "Aini",
+          "ms": "Selamat pagi, Encik Tanaka. Encik di mana sekarang?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, Puan Aini. Saya di stesen, di pintu keluar."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Dari pintu keluar, encik jalan terus. Kemudian belok kiri di bulatan."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Belok kiri di bulatan. Kemudian ke mana, puan?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Jalan terus lebih kurang tiga ratus meter. Jangan belok kanan. Pejabat saya di sebelah gereja."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Di sebelah gereja. Pejabat puan di tingkat berapa?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Di tingkat tiga. Naik lif atau naik tangga, kemudian belok kanan. Pejabat saya yang pertama."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Berapa lama jalan kaki dari stesen?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Lebih kurang sepuluh minit. Jangan naik teksi pagi ini, jalan sesak."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik, saya jalan kaki sahaja."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik datang dari mana pagi ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dari kondo kawan saya. Jauh, lebih kurang dua puluh kilometer, tetapi kereta api cepat."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Berapa lama naik kereta api?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Lebih kurang empat puluh minit. Kereta api tidak lambat."
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Encik mahu kondo dekat pejabat?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, puan. Berapa sewa sebulan?"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Lebih kurang tiga ribu ringgit sebulan. Mahal, tetapi dekat dengan stesen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih, puan. Jumpa nanti!"
+        },
+        {
+          "speaker": "Aini",
+          "ms": "Sama-sama. Saya tunggu di tingkat tiga."
+        }
+      ],
+      "before": [
+        {
+          "en": "On Monday morning «Encik» Tanaka phones «Puan» Aini from the station to ask the way to her office.",
+          "ja": "月曜の朝、田中さんが駅からアイニ先生に電話をして、オフィスへの道をたずねます。"
+        },
+        {
+          "en": "Predict: which route words will Aini use? Write three guesses (for example «terus», «belok», «sebelah»).",
+          "ja": "アイニ先生が使いそうな道案内の言葉を三つ予想しましょう。"
+        },
+        {
+          "en": "Read the nine questions below before the first listening.",
+          "ja": "1回目の前に下の9つの質問を読みます。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Tanaka at the start?",
+          "a": "at the station, at the exit"
+        },
+        {
+          "q": "What does he do at the roundabout?",
+          "a": "he turns left"
+        },
+        {
+          "q": "How far does he go straight on after the roundabout, and which way must he not turn?",
+          "a": "about 300 metres; not right"
+        },
+        {
+          "q": "What is next to Aini's office building?",
+          "a": "a church"
+        },
+        {
+          "q": "Which floor is the office on, and how can he go up?",
+          "a": "the third floor; by lift or by the stairs, then right"
+        },
+        {
+          "q": "How long is the walk from the station, and why does Aini say not to take a taxi?",
+          "a": "about ten minutes; the road is jammed («sesak»)"
+        },
+        {
+          "q": "Where does Tanaka come from this morning, how far is it and how does he come?",
+          "a": "from his friend's condo, about 20 kilometres, by train"
+        },
+        {
+          "q": "How long is the train ride, and is the train late?",
+          "a": "about 40 minutes; no, it is not late"
+        },
+        {
+          "q": "How much is the rent of a condo near the station?",
+          "a": "about RM 3,000 a month"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers, then shadow lines 3, 5 and 7 after the teacher.",
+          "ja": "答えを比べ、3・5・7行目をシャドーイングします。"
+        },
+        {
+          "en": "Tell your partner the way from the station to your home or office: «jalan terus», «kemudian belok» and one landmark.",
+          "ja": "駅から自分の家や職場までの道を、«jalan terus»・«kemudian belok»・目印を一つ使って話しましょう。"
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not hand out the script before the second listening."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "reading-1",
+      "type": "message",
+      "title": {
+        "en": "Reading and writing · A building directory"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "explain": {
+        "en": "Read a short practical text, answer the questions, then write your own.",
+        "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional directory board in an office building (all names are invented)",
+          "ms": "Pintu masuk di depan. Pintu keluar di belakang."
+        },
+        {
+          "ms": "Bawah: tempat letak kereta"
+        },
+        {
+          "ms": "Tingkat 1: bank, kedai"
+        },
+        {
+          "ms": "Tingkat 2: surau, tandas"
+        },
+        {
+          "ms": "Tingkat 3: pejabat Puan Aini"
+        },
+        {
+          "ms": "Lif di sebelah kanan. Tangga di sebelah kiri."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is the car park?",
+          "a": "at the bottom («bawah»)"
+        },
+        {
+          "q": "Which floor is the bank on?",
+          "a": "floor 1"
+        },
+        {
+          "q": "What is on the second floor?",
+          "a": "a «surau» and the toilets"
+        },
+        {
+          "q": "Which floor is «Puan» Aini's office on?",
+          "a": "floor 3"
+        },
+        {
+          "q": "Is the lift on the left or the right?",
+          "a": "on the right («di sebelah kanan»)"
+        },
+        {
+          "q": "Where is the exit?",
+          "a": "at the back («di belakang»)"
+        },
+        {
+          "q": "Say in Malay that the shop is on the first floor.",
+          "a": "«Kedai di tingkat satu.»"
+        },
+        {
+          "q": "On which side are the stairs?",
+          "a": "on the left («di sebelah kiri»)"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write a message to a friend who is visiting you: how to come from the station to your home or office in three or four sentences.",
+            "ja": "訪ねてくる友だちに、駅から自分の家や職場までの道を3〜4文でメッセージに書きましょう。"
+          },
+          "lines": 3,
+          "model": "Dari stesen, jalan terus lebih kurang tiga ratus meter. Belok kiri di lampu isyarat. Kondo saya di sebelah kanan, di depan bank. Naik lif ke tingkat lima."
+        }
+      ],
+      "key": [
+        {
+          "en": "All times, dates and names in the text are fictional."
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "writing-1",
+      "title": {
+        "en": "Writing block · Directions by message"
+      },
+      "block": "W",
+      "minutes": 45,
+      "points": [
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05"
+      ],
+      "goal": {
+        "en": "I can write a short message asking the way and a reply that gives directions: the route, a landmark, the distance and the time."
+      },
+      "explain": {
+        "en": "A 45-minute writing block for unit 7: write a message that asks the way and a reply that gives directions with a route, a landmark, the distance and the time, then check each other's messages.",
+        "ja": "第7章の書く練習です。道をたずねるメッセージと、道順を教える返信を書きます（道順・目印・距離・時間）。日本語は未監修です。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Model",
+            "ja": "例"
+          },
+          "lines": [
+            {
+              "en": "Model messages (fictional; all places, distances and times are invented):"
+            },
+            {
+              "en": "«Maaf, tumpang tanya, kondo encik di mana? Berapa jauh dari stesen?»"
+            },
+            {
+              "en": "«Kondo saya lebih kurang dua kilometer dari stesen. Dari stesen, jalan terus lebih kurang tiga ratus meter. Jangan belok kiri di lampu isyarat. Belok kanan di bulatan. Kondo saya di sebelah gereja, di depan bank. Naik lif ke tingkat lima. Jalan kaki lebih kurang sepuluh minit, kalau tidak sesak.»"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Your turn",
+            "ja": "自分で"
+          },
+          "lines": [
+            {
+              "en": "Part 1 (15 min): read the model reply. Underline the route steps («jalan terus», «belok»), the landmarks after «di», the distance, the time and the «jangan».",
+              "ja": "パート1：見本の返信を読み、道順の語・目印・距離・時間・«jangan» に線を引く。"
+            },
+            {
+              "en": "Part 2 (15 min): write a two-sentence message to a friend or a colleague asking the way to their home or office (where it is, how far). Swap with your partner and write the reply: four or five sentences with one landmark, one distance with «lebih kurang», one time in «minit» and one «jangan».",
+              "ja": "パート2：友だちか同僚に家や職場への行き方をたずねる2文を書く（どこか、どのくらい遠いか）。ペアと交換し、目印・«lebih kurang» の距離・«minit» の時間・«jangan» を一つずつ入れた4〜5文の返信を書く。"
+            },
+            {
+              "en": "Part 3 (15 min): read the reply you received and check it with the list below. Write one line back («Terima kasih! Saya sampai pukul …») and correct your own reply once.",
+              "ja": "パート3：もらった返信を下のリストで確認し、お礼と到着時刻を一行返す。自分の返信も一度直す。"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Peer check",
+            "ja": "互いに確認"
+          },
+          "lines": [
+            {
+              "en": "☐ Going straight on is «terus», «jalan terus» or «pergi terus» (not «jalan lurus»)."
+            },
+            {
+              "en": "☐ Every turn has «kiri» or «kanan» and a landmark after «di»; the position word comes straight after «di»."
+            },
+            {
+              "en": "☐ The distance has «lebih kurang» and «meter» or «kilometer»; the time has «minit» or «jam»."
+            },
+            {
+              "en": "☐ «jangan» stands before a verb («Jangan belok kiri.»)."
+            },
+            {
+              "en": "☐ In writing, traffic is «sesak»; spoken «jam» is left for speech. «ke» goes before the place you are going to."
+            }
+          ]
+        }
+      ],
+      "key": [
+        {
+          "en": "This is the extra 45-minute writing block after unit 7."
+        }
+      ],
+      "tasks": [
+        {
+          "task": {
+            "en": "Part 1 (15 min): read the model reply. Underline the route steps («jalan terus», «belok»), the landmarks after «di», the distance, the time and the «jangan»."
+          },
+          "lines": 6,
+          "model": "Kondo saya lebih kurang dua kilometer dari stesen. Dari stesen, jalan terus lebih kurang tiga ratus meter. Jangan belok kiri di lampu isyarat. Belok kanan di bulatan. Kondo saya di sebelah gereja, di depan bank. Naik lif ke tingkat lima. Jalan kaki lebih kurang sepuluh minit, kalau tidak sesak."
+        }
+      ]
+    }
+  ],
+  "review": [],
+  "tasks": [
+    {
+      "id": "task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Asking the way to the hospital"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "explain": {
+        "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+        "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "You are a visitor at the station (fictional). You want to go to the hospital. Ask B where it is, how far it is, how long it takes on foot and whether there is a bus.",
+            "ja": "Aは駅にいる旅行者です。病院に行きたいので、Bに場所、距離、歩いて何分か、バスがあるかをたずねます。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "You live nearby. From the station: straight on 300 metres, turn left at the traffic lights; the hospital is on the right, opposite the «gurdwara»; about 800 metres, about fifteen minutes on foot; the bus takes five minutes. Give the route with «jalan terus», «kemudian belok» and a landmark.",
+            "ja": "Bは近所の人です。駅から：まっすぐ300メートル、信号を左、病院は右側でグルドワラの向かい。約800メートル、歩いて約15分、バスなら5分。«jalan terus»・«kemudian belok»・目印で道を教えます。"
+          }
+        }
+      ],
+      "change": {
+        "en": "Halfway, B says: «Hari ini jam. Bas lambat.» A asks «Kalau jalan kaki, berapa lama?» and decides how to go.",
+        "ja": "途中でBが «Hari ini jam. Bas lambat.» と言います。Aは «Kalau jalan kaki, berapa lama?» とたずね、どうやって行くかを決めます。"
+      },
+      "criteria": [
+        {
+          "en": "A asks where, how far and how long («di mana», «berapa jauh», «berapa lama»)."
+        },
+        {
+          "en": "B gives the route with «jalan terus», «kemudian belok» and a landmark."
+        },
+        {
+          "en": "After the change, A asks «Kalau jalan kaki, berapa lama?» and says how they will go."
+        }
+      ],
+      "sample": [
+        "«Maaf, tumpang tanya, hospital di mana?» — «Jalan terus lebih kurang tiga ratus meter, kemudian belok kiri di lampu isyarat. Hospital di sebelah kanan, di seberang gurdwara.» — «Berapa jauh dari sini?» — «Lebih kurang lapan ratus meter.» — «Berapa lama jalan kaki?» — «Lebih kurang lima belas minit. Naik bas lima minit.» — Change: «Hari ini jam. Bas lambat.» (or «Hari ini jalan sesak.») — «Kalau jalan kaki, berapa lama?» — «Lebih kurang lima belas minit.» — «Baik, saya jalan kaki. Terima kasih!»"
+      ],
+      "key": [
+        {
+          "en": "All schedules on the cards are fictional. Learners may swap in their real week if they wish."
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "id": "culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "explain": {
+        "en": "Read about how places and routes are talked about in Malaysia. Word-building notes come only from Kata-Kata card notes.",
+        "ja": "マレーシアで場所や道順を話すときの言い方について読みます。語の成り立ちは Kata-Kata のカード注記だけを使っています。"
+      },
+      "en": [
+        "Earlier chapters used «pergi kerja» and «balik rumah». They are everyday speech, and perfectly normal. Now that you have «ke», you can say the standard forms, «pergi ke pejabat» and «balik ke rumah», which are the ones you will read. Ask «ke mana?» or «dari mana?» and the answer starts with «ke» or «dari».",
+        "Traffic in Malaysia keeps to the left, a legacy of British rule according to guidebooks and news sources. That is worth knowing when you give a route to someone in a car: «belok kanan» crosses the other lane.",
+        "This unit uses six places of worship as ordinary landmarks, like a bank or a station: a «masjid», a «gereja», a «kuil» (Hindu temple), a «tokong» (Chinese temple), a «gurdwara» (Sikh temple) and a «surau» (a small prayer hall). Reports of the 2020 census name Muslim, Buddhist, Christian and Hindu communities among the largest groups, so all of them are part of the street scene. You only need to say where they are.",
+        "Kata-Kata's card notes explain some words. «lebih kurang» is literally \"more-less\"; «kereta api» is \"fire carriage\"; «bulatan» comes from ‹bulat› (round); «belok» is a root word, not a ber- form; «hadapan» is the more formal «depan». To say straight on, Malaysians use «terus», «jalan terus», «pergi terus» or «terus depan»; «lurus» describes a straight road or line. In speech «jam» has a third meaning, heavy traffic, so it is paired with «sesak»: «kalau tidak jam / sesak»."
+      ],
+      "ja": [
+        "前の章では «pergi kerja» と «balik rumah» を使いました。どちらも日常の話し言葉で、ごく普通の言い方です。«ke» が使えるようになったので、標準の形である «pergi ke pejabat»・«balik ke rumah» も言えます。読むときに出てくるのはこちらです。«ke mana?» や «dari mana?» とたずねると、答えは «ke» か «dari» で始まります。",
+        "マレーシアの車は左側通行で、旅行や報道の情報源によればイギリス統治時代の名残です。車の人に道を教えるときは覚えておくとよいでしょう：«belok kanan»（右折）は反対車線を横切ります。",
+        "このユニットでは、銀行や駅と同じ普通の目印として、六つの礼拝の場を使います：«masjid»、«gereja»、«kuil»（ヒンドゥー教寺院）、«tokong»（中国寺院）、«gurdwara»（シク教寺院）、«surau»（小さな礼拝所）です。2020年の国勢調査の報道では、イスラム教徒、仏教徒、キリスト教徒、ヒンドゥー教徒が大きな集団に挙げられているので、どれも街の風景の一部です。ここでは、それがどこにあるかを言えれば十分です。",
+        "Kata-Kata のカード注記が、いくつかの語のなりたちを説明しています。«lebih kurang» は文字どおり「もっと・より少ない」、«kereta api» は「火の車」、«bulatan» は ‹bulat›（丸い）から、«belok» は語根の単語で接頭辞の付いた形ではなく、«hadapan» は «depan» の改まった形です。「まっすぐ進む」はマレーシアでは «terus»・«jalan terus»・«pergi terus»・«terus depan» と言い、«lurus» は道や線の形を表します。話し言葉の «jam» には「渋滞」という三つ目の意味もあるので、«sesak» と並べて «kalau tidak jam / sesak» と言います。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata chapter 7 cards ms-c04-019 («depan» / «hadapan» more formal; the chapter 7 card ms-c07-009 was merged into it in the clean-up), ms-c07-023 («lebih kurang», lit. more-less), -025 («belok», a root word, not a ber- form), -035 (‹bulat› → «bulatan»), -046 («kereta api», lit. fire carriage), -049 («jam», third meaning) and the Sedia Kelas list"
+          },
+          "cards": [
+            "ms-c04-019",
+            "ms-c07-023",
+            "ms-c07-025",
+            "ms-c07-035",
+            "ms-c07-046",
+            "ms-c07-049"
+          ]
+        },
+        {
+          "name": {
+            "en": "ledger L-0296 and Sam's brief of 12 Nov 2026 (the earlier forms «pergi kerja» and «balik rumah» as everyday speech; «pergi ke pejabat» and «balik ke rumah» as the standard written form)"
+          },
+          "ledger": [
+            "L-0296"
+          ]
+        },
+        {
+          "name": {
+            "en": "Sam's decision of 12 Nov 2026 (ledger Journal rows 66 and 67): «masjid», «gereja», «kuil», «tokong», «gurdwara» and «surau» as one even-handed set of landmarks"
+          }
+        },
+        {
+          "name": {
+            "en": "Sam's decision of 12 Nov 2026 (ledger Journal rows 68 to 70): «terus» / «jalan terus» / «pergi terus» / «terus depan» for going straight on, «lurus» only as the adjective, and «kalau tidak jam / sesak» for traffic"
+          }
+        },
+        {
+          "name": {
+            "en": "left-hand traffic and its British-era origin: SAYS Malaysia, \"Why Do M'sians Drive On The Left Side Of The Road While Most Countries Drive On The Right?\", Malay Mail, 29 June 2015, a primer on driving in Malaysia, and WorldAtlas, \"Countries That Drive on the Left\", all seen in search summaries only (Rank 3; the Road Transport Act 1987 text was not read)"
+          }
+        },
+        {
+          "name": {
+            "en": "religious groups in the 2020 census: Sinar Daily, \"Malaysia's population now stands at 32.4 mil, 63.5 per cent Muslims\", reporting the Department of Statistics Malaysia key findings, seen in a search summary (Rank 3; the DOSM religion table itself was not opened, so no percentage is given in the note)"
+          }
+        }
+      ],
+      "source_note": {
+        "en": "Sam, 12 Nov 2026: keep the left-hand traffic and 2020 census sentences. The note makes no claim about any real route, distance or place; the practice routes are fictional."
+      },
+      "prompt": {
+        "en": "How do you give directions in Japanese: with a landmark or with a road name? Which of the six landmarks would you meet on your own street?"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c07-g02",
+        "ms-c07-g03",
+        "ms-c07-g04",
+        "ms-c07-g05",
+        "ms-c07-g06"
+      ],
+      "explain": {
+        "en": "19 low-stakes items plus one speaking task and an \"I can\" self-check.",
+        "ja": "聞く・語彙・文型・読むの19問と話す課題1つです。間違いは次の授業で練習します。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional message",
+          "ms": "Encik Tanaka, kondo saya dekat dengan stesen. Dari stesen, jalan terus lebih kurang tiga ratus meter. Belok kiri di bulatan. Kondo saya di sebelah kuil, di depan bank. Saya di tingkat lima. Naik lif. Jumpa nanti! Aini"
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "Where is Tanaka now?",
+          "read": "Selamat pagi, Puan Aini. Saya di stesen, di pintu keluar.",
+          "answer": "at the station, at the exit",
+          "cards": [
+            "ms-c06-034",
+            "ms-c07-036",
+            "ms-c02-017"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "What does he do at the roundabout?",
+          "read": "Dari pintu keluar, encik jalan terus. Kemudian belok kiri di bulatan.",
+          "answer": "he turns left at the roundabout",
+          "cards": [
+            "ms-c07-025",
+            "ms-c07-007",
+            "ms-c07-035",
+            "ms-c07-026"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "How far is the straight stretch, which way must he not turn, and what is next to the office?",
+          "read": "Jalan terus lebih kurang tiga ratus meter. Jangan belok kanan. Pejabat saya di sebelah gereja.",
+          "answer": "about 300 metres, not right; next to a church",
+          "cards": [
+            "ms-c07-023",
+            "ms-c03-054",
+            "ms-c07-065",
+            "ms-c07-015",
+            "ms-c07-057"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "Which floor is the office on, and how can he go up?",
+          "read": "Di tingkat tiga. Naik lif atau naik tangga, kemudian belok kanan. Pejabat saya yang pertama.",
+          "answer": "third floor; lift or stairs, then turn right",
+          "cards": [
+            "ms-c07-037",
+            "ms-c07-029",
+            "ms-c07-038",
+            "ms-c07-064"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "How long is the walk from the station, and why does Aini say not to take a taxi?",
+          "read": "Lebih kurang sepuluh minit. Jangan naik teksi pagi ini, jalan sesak.",
+          "answer": "about ten minutes; do not take a taxi, the road is jammed",
+          "cards": [
+            "ms-c07-023",
+            "ms-c04-005",
+            "ms-c07-065",
+            "ms-c07-050"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "L6",
+          "sub_type": "listening",
+          "prompt": "How much is the rent of a condo near the station, per month?",
+          "read": "Lebih kurang tiga ribu ringgit sebulan. Mahal, tetapi dekat dengan stesen.",
+          "answer": "about RM 3,000 a month",
+          "cards": [
+            "ms-c06-035",
+            "ms-c07-066",
+            "ms-c07-023"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: next to, beside",
+          "answer": "«sebelah»",
+          "cards": [
+            "ms-c07-015"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: across, opposite side",
+          "answer": "«seberang»",
+          "cards": [
+            "ms-c07-017"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: to turn",
+          "answer": "«belok»",
+          "cards": [
+            "ms-c07-025"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: straight on (in directions)",
+          "answer": "«terus»",
+          "cards": [
+            "ms-c07-063"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: on foot",
+          "answer": "«jalan kaki»",
+          "cards": [
+            "ms-c07-028"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: traffic light",
+          "answer": "«lampu isyarat»",
+          "cards": [
+            "ms-c07-034"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Complete: «Saya pergi ___ bank. Saya datang ___ rumah.»",
+          "answer": "«ke» … «dari»",
+          "cards": [
+            "ms-c07-001",
+            "ms-c02-019"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Give directions to the bank in Malay: straight on, then left at the traffic lights.",
+          "answer": "«Jalan terus, kemudian belok kiri di lampu isyarat.»",
+          "cards": [
+            "ms-c07-063",
+            "ms-c07-026",
+            "ms-c07-025",
+            "ms-c07-007",
+            "ms-c07-034"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "G3",
+          "sub_type": "grammar",
+          "prompt": "Write the question for the answer «Lebih kurang dua puluh minit.»",
+          "answer": "«Berapa lama?» (for example «Berapa lama ke pejabat?»)",
+          "cards": [
+            "ms-c07-022",
+            "ms-c07-023",
+            "ms-c04-005"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "How far is the walk from the station?",
+          "answer": "about 300 metres",
+          "cards": [
+            "ms-c07-023",
+            "ms-c03-054",
+            "ms-c06-034"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "Where does Tanaka turn left?",
+          "answer": "at the roundabout",
+          "cards": [
+            "ms-c07-025",
+            "ms-c07-007",
+            "ms-c07-035"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "What is next to the condo, and what is in front of it?",
+          "answer": "a Hindu temple is next to it; the bank is in front",
+          "cards": [
+            "ms-c07-015",
+            "ms-c07-058",
+            "ms-c04-019",
+            "ms-c07-041"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "Which floor, and how does he go up?",
+          "answer": "floor 5, by lift",
+          "cards": [
+            "ms-c07-037",
+            "ms-c07-029",
+            "ms-c07-038"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Ask your partner the way to a place in your town: where it is, how far and how long. Your partner gives a route with «jalan terus», «kemudian belok» and one landmark.",
+          "answer": "Check: «di mana», «berapa jauh» and «berapa lama» are all asked; «jalan terus», «kemudian belok kiri/kanan di» and a landmark in the route; the position word comes right after «di».",
+          "cards": [
+            "ms-c02-017",
+            "ms-c07-021",
+            "ms-c07-022",
+            "ms-c07-063",
+            "ms-c07-025",
+            "ms-c07-026"
+          ],
+          "points": [
+            "ms-c07-g02",
+            "ms-c07-g03",
+            "ms-c07-g04",
+            "ms-c07-g05",
+            "ms-c07-g06"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say where something is with «di» and a position word, and where I am going and coming from with «ke» and «dari».",
+          "ja": "«di» と位置を表す語でものの場所を言い、«ke»・«dari» で行き先と出発点を言える。"
+        },
+        {
+          "en": "I can give and follow a route with «jalan terus», «kemudian belok kiri» or «kanan», say «jangan belok» and name a landmark, and ask «Berapa jauh?» and «Berapa lama?».",
+          "ja": "«jalan terus»・«kemudian belok kiri/kanan»・目印で道順を言ったり聞いたりでき、«jangan belok» と言え、«Berapa jauh?»・«Berapa lama?» とたずねられる。"
+        },
+        {
+          "en": "I can follow directions to an office and read a building directory.",
+          "ja": "オフィスまでの道案内が分かり、ビルの案内板が読める。"
+        },
+        {
+          "en": "I can recognise words for the living room, the new phone and crossing the road in the Kata-Kata Dunia scenes and say where things are.",
+          "ja": "Kata-Kata の Dunia の場面で、リビング・新しいスマートフォン・道路の横断の語を聞いて分かり、ものの場所を言える。"
+        }
+      ],
+      "key": [
+        {
+          "en": "The teacher reads 6 lines from the listening script."
+        },
+        {
+          "en": "19 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+        }
+      ]
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "points": [
+      "ms-c07-g02",
+      "ms-c07-g03",
+      "ms-c07-g04",
+      "ms-c07-g05",
+      "ms-c07-g06"
+    ],
+    "explain": {
+      "en": "Chapter 7 in one 45-minute session: 20 core words, «ke» and «dari», «di» with position words, «jalan terus, kemudian belok», «Berapa jauh?» and «Berapa lama?»; then self-study in Kata-Kata. All places, routes and times are fictional.",
+      "ja": "第7章速習：45分で基本の20語、«ke»・«dari»、«di» と位置の語、«jalan terus, kemudian belok»、«Berapa jauh?»・«Berapa lama?» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+    },
+    "goals": [
+      {
+        "en": "I can say where I am going and where I come from with «ke» and «dari».",
+        "ja": "«ke»・«dari» で行き先と出発点を言える。"
+      },
+      {
+        "en": "I can say where something is with «di» and a position word.",
+        "ja": "«di» と位置の語でものの場所を言える。"
+      },
+      {
+        "en": "I can give and follow a route with «jalan terus», «kemudian belok kiri» or «kanan».",
+        "ja": "«jalan terus»・«kemudian belok kiri/kanan» で道順を言ったり聞いたりできる。"
+      },
+      {
+        "en": "I can ask «Berapa jauh?» and «Berapa lama?» and answer with «lebih kurang».",
+        "ja": "«Berapa jauh?»・«Berapa lama?» とたずね、«lebih kurang» で答えられる。"
+      }
+    ],
+    "core": [
+      "ms-c07-001",
+      "ms-c07-002",
+      "ms-c07-003",
+      "ms-c07-007",
+      "ms-c07-008",
+      "ms-c07-010",
+      "ms-c07-015",
+      "ms-c07-017",
+      "ms-c07-018",
+      "ms-c07-019",
+      "ms-c07-021",
+      "ms-c07-022",
+      "ms-c07-023",
+      "ms-c07-063",
+      "ms-c07-025",
+      "ms-c07-026",
+      "ms-c07-028",
+      "ms-c07-029",
+      "ms-c07-034",
+      "ms-c07-037"
+    ],
+    "core_note": {
+      "en": "«depan» (front) is a chapter 4 word; «hadapan» is its formal form. The full unit also teaches the landmarks, transport and compass words."
+    },
+    "patterns": [
+      {
+        "frames": [
+          "ms-c07-f01"
+        ],
+        "examples": [
+          "Saya pergi ke pejabat.",
+          "Puan datang dari mana?"
+        ]
+      },
+      {
+        "frames": [
+          "ms-c07-f02"
+        ],
+        "examples": [
+          "Bank di depan stesen.",
+          "Tandas di sebelah lif."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c07-f03"
+        ],
+        "examples": [
+          "Jalan terus, kemudian belok kanan di lampu isyarat.",
+          "Belok kiri di simpang."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c07-f04"
+        ],
+        "examples": [
+          "Berapa jauh stesen dari sini?",
+          "Lebih kurang lima ratus meter."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c07-f05"
+        ],
+        "examples": [
+          "Berapa lama ke pejabat?",
+          "Lebih kurang dua puluh minit naik bas."
+        ]
+      }
+    ],
+    "remember": {
+      "en": "Remember: «ke» goes before the place you go to, «di» before the place you are at, «dari» before the place you come from. The position word comes straight after «di». «pergi kerja» and «balik rumah» are everyday speech; «pergi ke pejabat» and «balik ke rumah» are the standard forms.",
+      "ja": "«ke» は行き先の前、«di» はいる場所の前、«dari» は出発点の前に置きます。位置の語は «di» のすぐあとに来ます。«pergi kerja»・«balik rumah» は日常の話し言葉で、«pergi ke pejabat»・«balik ke rumah» が標準の形です。"
+    },
+    "model": [
+      {
+        "speaker": "Tanaka",
+        "ms": "Maaf, tumpang tanya, bank di mana?"
+      },
+      {
+        "speaker": "Siti",
+        "ms": "Jalan terus, kemudian belok kanan di lampu isyarat."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Berapa jauh dari sini?"
+      },
+      {
+        "speaker": "Siti",
+        "ms": "Tidak jauh. Lebih kurang lima ratus meter."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Bank di sebelah kiri atau kanan?"
+      },
+      {
+        "speaker": "Siti",
+        "ms": "Di sebelah kanan, di seberang kedai."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Pejabat saya jauh. Berapa lama ke sana naik bas?"
+      },
+      {
+        "speaker": "Siti",
+        "ms": "Lebih kurang dua puluh minit."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Terima kasih banyak, cik!"
+      },
+      {
+        "speaker": "Siti",
+        "ms": "Sama-sama, encik."
+      }
+    ],
+    "task": [
+      {
+        "en": "A: You are at the station (fictional). Ask B the way to the hospital: where it is, how far and how long on foot.",
+        "ja": "A：駅にいる旅行者。病院への道、距離、歩いて何分かをたずねます。"
+      },
+      {
+        "en": "B: You live nearby. Give the route with «jalan terus», «kemudian belok» and a landmark (invented distances)."
+      },
+      {
+        "en": "Change of plan: B says «Hari ini jam. Bas lambat.» A asks «Kalau jalan kaki, berapa lama?» and decides.",
+        "ja": "変更：Bが «Hari ini jam. Bas lambat.» と言い、Aは «Kalau jalan kaki, berapa lama?» とたずねて決めます。"
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Say \"I am going to the bank.\": ____",
+        "answer": "«Saya pergi ke bank.»"
+      },
+      {
+        "prompt": "Say \"The bank is in front of the station.\": ____",
+        "answer": "«Bank di depan stesen.»"
+      },
+      {
+        "prompt": "Say \"Go straight, then turn left at the traffic lights.\": ____",
+        "answer": "«Jalan terus, kemudian belok kiri di lampu isyarat.»"
+      },
+      {
+        "prompt": "Ask \"How far is the station from here?\": ____",
+        "answer": "«Berapa jauh stesen dari sini?»"
+      },
+      {
+        "prompt": "Ask \"How long does it take to the office by bus?\": ____",
+        "answer": "«Berapa lama ke pejabat naik bas?»"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before the session: Kata-Kata Sedia Kelas c07 (frames ms-c07-f01 and ms-c07-f02)."
+      },
+      {
+        "en": "After the session: all 65 Kata-Kata chapter 7 cards (ms-c07-001 to ms-c07-066; ms-c07-009 «depan» is now one card with chapter 4, ms-c04-019) and frames ms-c07-f01 to ms-c07-f05 in the frame drill and Susun Ayat; the places of worship («gereja», «kuil», «tokong», «gurdwara», «surau») and the words added in step 5f («kilometer», «terus», «tangga», «jangan», «sebulan») now have their cards, and directions are «jalan terus», «pergi terus» and «terus depan».",
+        "ja": "授業後：第7章のカードと Dunia の場面を復習しましょう。"
+      },
+      {
+        "en": "Dunia scenes (recognise only): «Di ruang tamu», «Telefon baru» and «Lintas jalan»."
+      },
+      {
+        "en": "Optional full-course Cikgu Sensai unit: unit 7 (locations and directions)."
+      },
+      {
+        "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
+        "ja": "自習の目安は約9〜10時間です。"
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "Recall chapter 6 (compare two homes, «Yang mana …?»)"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "Core words by theme"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "Patterns 1 to 5"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "Model conversation in pairs"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "Task with the change of plan, then the self-check"
+        }
+      }
+    ],
+    "key": [
+      {
+        "en": "Same content and ledger limits as unit 7. All Japanese is a draft awaiting native review."
+      }
+    ]
+  }
+}
