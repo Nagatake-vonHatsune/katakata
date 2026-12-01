@@ -36,7 +36,7 @@ const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai'
 export const ENGLISH_HOMOGRAPHS = new Set(
   ('zip main oh pun best bank hotel menu fail golf set unit april september november hospital internet kilometer pen tin batik ' +
     'bernama label badminton travel hiking deadline slot mamak ' +
-    'formal digit idea a b c d e i k l o r u ng kh aa am pm ok per').split(' '),
+    'formal digit idea a b c d e i k l o r u ng kh aa am pm ok per cafe platform hall town radio').split(' '),
 );
 
 /** content/guru/mentions.json: every ‹…› term with its source (Cikgu Sensai's malay-mentions.json rule). */

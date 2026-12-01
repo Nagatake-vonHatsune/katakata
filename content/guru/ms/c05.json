@@ -1226,7 +1226,8 @@
       },
       {
         "title": {
-          "en": "Revision · 復習 · Chapters 1 to 3"
+          "en": "Revision · Chapters 1 to 3",
+          "ja": "復習"
         },
         "items": [
           {
@@ -1302,7 +1303,8 @@
       },
       {
         "title": {
-          "en": "Revision · 復習 · Chapter 4"
+          "en": "Revision · Chapter 4",
+          "ja": "復習"
         },
         "items": [
           {
@@ -1377,6 +1379,9 @@
             "en": "Practice",
             "ja": "練習"
           },
+          "setup": [
+            "Read every combination aloud, then cover the line and say it again."
+          ],
           "items": [
             {
               "prompt": "«Teh ini manis.»"
@@ -2375,31 +2380,31 @@
       "questions": [
         {
           "q": "How much is a hot «teh tarik»?",
-          "a": "1. RM 2.50"
+          "a": "RM 2.50"
         },
         {
           "q": "Which drink costs RM 1.00?",
-          "a": "2. «air kosong»"
+          "a": "«air kosong»"
         },
         {
           "q": "Which dish is marked spicy?",
-          "a": "3. «mi goreng»"
+          "a": "«mi goreng»"
         },
         {
           "q": "You want an iced «teh tarik». How much is it?",
-          "a": "4. RM 2.80"
+          "a": "RM 2.80"
         },
         {
           "q": "What can you say if you want less sugar?",
-          "a": "5. «kurang manis»"
+          "a": "«kurang manis»"
         },
         {
           "q": "Order in Malay: a «teh tarik», less sweet, and one «roti canai».",
-          "a": "6. «Saya mahu teh tarik, kurang manis, dan roti canai satu.»"
+          "a": "«Saya mahu teh tarik, kurang manis, dan roti canai satu.»"
         },
         {
           "q": "What comes with the «roti canai»?",
-          "a": "7. «kuah»"
+          "a": "«kuah»"
         }
       ],
       "write": [
@@ -2461,13 +2466,15 @@
           "lines": [
             {
               "en": "Part 1 (15 min): choose a drink, a dish or a place you know. Write four to six sentences: colour, size, taste, hot or cold. Use «tetapi» once and «sebab» once.",
-              "ja": "パート1：飲み物・料理・場所を選び、4〜6文で描写（色・大きさ・味・温度）。«tetapi» と «sebab» を一回ずつ。パート2：交換して音読し、«Bagaimana …?»・«Kenapa …?» で質問。パート3：質問を受けて、色か大きさの形容詞を一つ足して書き直す。"
+              "ja": "パート1：飲み物・料理・場所を選び、4〜6文で描写（色・大きさ・味・温度）。«tetapi» と «sebab» を一回ずつ。"
             },
             {
-              "en": "Part 2 (15 min): swap with your partner and read aloud. Your partner asks «Bagaimana …?» and «Kenapa …?»."
+              "en": "Part 2 (15 min): swap with your partner and read aloud. Your partner asks «Bagaimana …?» and «Kenapa …?».",
+              "ja": "パート2：交換して音読し、«Bagaimana …?»・«Kenapa …?» で質問。"
             },
             {
-              "en": "Part 3 (15 min): rewrite your text after the questions, adding one adjective for colour or size."
+              "en": "Part 3 (15 min): rewrite your text after the questions, adding one adjective for colour or size.",
+              "ja": "パート3：質問を受けて、色か大きさの形容詞を一つ足して書き直す。"
             }
           ]
         },
@@ -2635,17 +2642,7 @@
         },
         {
           "name": {
-            "en": "Wikipedia, \"«Mamak» stall\" and \"«Mamak» people\" (stalls serve Tamil Muslim-derived food and are run by that community"
-          }
-        },
-        {
-          "name": {
-            "en": "the word is best kept for the stall, not for people"
-          }
-        },
-        {
-          "name": {
-            "en": "Rank 3, not checked against a primary source)"
+            "en": "Wikipedia, \"«Mamak» stall\" and \"«Mamak» people\" (stalls serve Tamil Muslim-derived food and are run by that community; the word is best kept for the stall, not for people; Rank 3, not checked against a primary source)"
           }
         },
         {
@@ -2655,20 +2652,13 @@
         },
         {
           "name": {
-            "en": "Encyclopaedia Britannica, Malaysia, \"Climate\" (hot and humid all year"
-          }
-        },
-        {
-          "name": {
-            "en": "not checked against MetMalaysia). The note names the community that traditionally runs «mamak» stalls (Sam approved this on 12 Nov 2026)"
-          }
-        },
-        {
-          "name": {
-            "en": "it has no food rules, religious expressions, dated or legal facts"
+            "en": "Encyclopaedia Britannica, Malaysia, \"Climate\" (hot and humid all year; not checked against MetMalaysia)"
           }
         }
       ],
+      "source_note": {
+        "en": "The note names the community that traditionally runs «mamak» stalls (Sam approved this on 12 Nov 2026); it has no food rules, religious expressions, dated or legal facts."
+      },
       "prompt": {
         "en": "What do you say in Japan to customise a drink (sugar, ice)? Which of those slots does Malay put in the same order?"
       }

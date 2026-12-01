@@ -1,0 +1,3130 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g08",
+  "chapter": 8,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c08.py",
+      "suite/fast.py (chapter 8)"
+    ],
+    "note": "Ported 1 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c06-c09-port.md)."
+  },
+  "title": {
+    "en": "Counters",
+    "ja": "助数詞"
+  },
+  "genre": {
+    "en": "Shopping and ordering"
+  },
+  "goal": {
+    "en": "Order and count things with the right classifier, ask how many and how much, and order food to eat here or take away."
+  },
+  "scene": {
+    "en": "A Saturday morning: «Encik» Tanaka buys fish, eggs and a chicken at the morning market, buys flowers, and then orders breakfast to take away at a «gerai». In the task you order at a «mamak» stall. All stalls, prices and names are fictional.",
+    "ja": "土曜の朝：田中さんが朝市で魚・卵・鶏を買い、花を買い、そのあと «gerai»（屋台）で朝ごはんを持ち帰りで注文します。タスクではママックの店で注文します。店・値段・名前はすべて架空です。"
+  },
+  "plan": {
+    "before_after": [
+      {
+        "en": "Before Block A: Kata-Kata Sedia Kelas c08 (frames ms-c08-f01 and ms-c08-f02)."
+      },
+      {
+        "en": "Before Block E: Kata-Kata Dunia scenes «Beli baju»; learners only need to recognise the scene words."
+      },
+      {
+        "en": "After Block D: the Kata-Kata chapter 8 deck with spaced review, frames ms-c08-f01, ms-c08-f02, ms-c08-f03, ms-c08-f04, ms-c08-f05 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+      },
+      {
+        "en": "Hanashishou starts at A2, so there is no Hanashishou scene for this unit. Listening uses the teacher-read script."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say how many of something I want with a number, a counter and the noun, and say \"one\" with ‹se-› and the counter («sehelai», «secawan») or «satu» and the counter.",
+          "ja": "数と助数詞と名詞でほしい数を言え、「1」を ‹se-› ＋助数詞（«sehelai»・«secawan»）か «satu» ＋助数詞で言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapter 7 (asking the way to the market) from the opener prompts."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions from Kata-Kata."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary focus: core words first; Dunia and revision words are only pointed out."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Pattern focus: patterns 1 and 2, question and answer first, rule second; teach the classifiers with their ‹se-› forms in Block A, the containers, the things counted and the «gerai» words in Block B, not all in one sitting."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions (Drill 2, items 1 to 3)."
+            },
+            "ref": "drill-2"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can ask «Berapa biji?» or «Berapa ekor?», ask and give the price of one and of everything, order «Tolong bungkus …», add «Tambah satu lagi», or eat here.",
+          "ja": "«Berapa biji?»・«Berapa ekor?» とたずね、1つの値段と全部の値段をたずねたり言ったりでき、«Tolong bungkus …»、«Tambah satu lagi»、店内飲食を頼める。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: count three things in the room: «Ada tiga batang pen.»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order: pattern table, substitution, transformation, question and answer, question-word choice, short dialogues, then the markers drill."
+            },
+            "ref": "drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped form, then the changed-facts variant."
+            },
+            "ref": "conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal without the script."
+            },
+            "ref": "conversation"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow a market order and a price board and write a short order.",
+          "ja": "市場の注文や値段表が分かり、短い注文が書ける。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: learners order two things at an imaginary stall: «Saya mahu dua ekor ikan.»"
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: read the questions, two readings, check, then shadow three lines."
+            },
+            "ref": "listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading and writing."
+            },
+            "ref": "reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task with role cards; announce the change of plan halfway."
+            },
+            "ref": "task-1"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can check counters, containers and ‹se-› forms in a short test.",
+          "ja": "助数詞・容器や量の語・‹se-› の形を短いテストで確認できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill (chapters 1 to 8, including «berapa» with a counter), then the markers drill with new cues."
+            },
+            "ref": "drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test (low-stakes)."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview: chapter 9 (the passive, signs and notices): set the Kata-Kata chapter 9 Sedia Kelas cards and frames ms-c09-f01 and ms-c09-f02 before the next class."
+            }
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Dunia scene"
+        },
+        "goal": {
+          "en": "I can recognise the clothes-shop words in the Kata-Kata Dunia scene «Beli baju» and count shirts and shoes with the right counter.",
+          "ja": "Kata-Kata の Dunia の場面で服の店の語を聞いて分かり、シャツや靴を正しい助数詞で数えられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: order a drink, then a plate of food, with the careful form and the everyday form."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Kata-Kata Dunia scenes «Beli baju» as listening (teacher reads, learners point to pictures or words)."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play of the scene in pairs."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Free variation: a pair role-play in a clothes shop: A asks for two shirts and a pair of shoes, B asks the size; they change the colour."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture and usage note discussion."
+            },
+            "ref": "culture-1"
+          }
+        ]
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "Load: 41 core words in five groups (classifiers 14; containers and portions 7; the things counted 12; the «gerai» 5; «semua», «tolong» and «Makan sini atau bungkus?» 3), plus 11 Dunia recognition words. It is the heaviest unit after unit 7. Suggested order: Block A the classifiers with their ‹se-› forms; Block B the containers and portions, the things counted and the «gerai» words; Block C the shopping and ordering scenes; Block D and E recycle them. If the pilot shows 41 is too many, the natural cut is A/B: «ekor», «biji», «batang», «helai», «orang», «buah», «seekor», «sebiji», «sebuah», the containers, «semua», «tolong» and «tambah» first; «keping», «pucuk», «kuntum», «pasang», «ulas», «naskhah» and the «gerai» foods second."
+      },
+      {
+        "en": "‹se-› + any counter is normal Malay and is the chapter 8 pattern (Sam, 12 Nov 2026; this corrects the step 5f brief). Teach and drill it with every counter, beside «satu» + counter: «sehelai baju» = «satu helai baju». Accept both as right. ‹se-› means \"one\" only. «seekor», «sebiji» and «sebuah» are also whole ledger words (L-0360 to L-0362)."
+      },
+      {
+        "en": "Earlier units deliberately avoided counters. Unit 3B has «dua epal» and unit 5 has «Mi goreng satu» and «roti canai dua»; these are everyday speech and stay as they are. This unit shows the counter form beside them: «dua biji epal», «sepinggan mi goreng». Do not correct the earlier units."
+      },
+      {
+        "en": "Register (Sam, 12 Nov 2026): «pucuk» and «naskhah» are formal counters, mostly seen in writing; «tapau» is everyday speech; «nak» is spoken for «mahu». «pisang goreng» is standard and «goreng pisang» is the everyday name (ledger L-1068). Do not mark «goreng pisang» as an error."
+      },
+      {
+        "en": "Counter cards in the Kata-Kata chapter 8 deck that the ledger placed earlier: «orang» (card ms-c08-001, ledger chapter 2, now with the counter sense in its note). The Kata-Kata card ms-c08-010 «kaki» (counter: umbrellas) was removed in the clean-up because «kaki» is not a counter (Sam: too rare). The counter «buah» is ledger row L-1067 and its card now points there; «buah» as fruit stays L-0514."
+      },
+      {
+        "en": "Scenes: a fish, egg and chicken stall at a morning market, a flower stall, a «gerai» («nasi lemak», «pisang goreng», «keropok lekor», «teh tarik») and a «mamak» stall. All stalls, prices and names are fictional. No food rules or religious expressions are taught; ask Sam before adding any."
+      },
+      {
+        "en": "«Beli baju» is for recognition. The clothes words are labels; the size and fit sentences («Saiz berapa?», «Baju ini ketat.», «Boleh saya cuba baju ini?») are chunks to recognise and say, not new grammar."
+      },
+      {
+        "en": "Cumulative question words now include «berapa» with a counter (chapters 1 to 8). Chapter 9 adds no new question word; «siapa» returns in the passive."
+      }
+    ],
+    "key": [
+      {
+        "en": "Answer keys are on each component. Japanese text awaits native review."
+      },
+      {
+        "en": "Standard forms first; spoken forms are labelled. No productive ber- or me- verbs (root verbs only)."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+      "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Setting and recall",
+          "ja": "場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes, from chapter 7: ask where the market is, how far it is and how long it takes on foot.",
+            "ja": "第7章の復習：市場がどこか、どのくらい遠いか、歩いて何分かをたずねましょう。"
+          },
+          {
+            "en": "Recall prompt: «Pasar di mana?» «Berapa jauh dari sini?» «Berapa lama jalan kaki?»"
+          },
+          {
+            "en": "Write one question for Tanya Cikgu before you look at the new words.",
+            "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Classroom and home learning",
+          "ja": "授業と自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c08 (frames ms-c08-f01 and ms-c08-f02).",
+            "ja": "授業前：Kata-Kata Sedia Kelas c08（文型 f01・f02）。"
+          },
+          {
+            "en": "After class: the chapter 8 cards and the Dunia scene «Beli baju».",
+            "ja": "授業後：第8章のカードと Dunia の場面 «Beli baju»。"
+          },
+          {
+            "en": "Self-study planning figure: about three hours for this full-course unit.",
+            "ja": "自習の目安：このユニットで約3時間。"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+      },
+      {
+        "en": "Recall answers: e.g. «Pasar di depan stesen.» «Lebih kurang tiga ratus meter.» «Lebih kurang lima minit.»"
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "Practise the questions and answers aloud first, then read the explanation.",
+      "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+    },
+    "points": [
+      {
+        "id": "ms-c08-g02",
+        "label": {
+          "en": "Number + counter + noun: «dua ekor ikan»; the counter never changes"
+        }
+      },
+      {
+        "id": "ms-c08-g03",
+        "label": {
+          "en": "se- + counter for \"one\" («sehelai», «secawan», «seekor») beside «satu» + counter"
+        }
+      },
+      {
+        "id": "ms-c08-g04",
+        "label": {
+          "en": "«Berapa» + counter: how many («Berapa biji telur»?)"
+        }
+      },
+      {
+        "id": "ms-c08-g05",
+        "label": {
+          "en": "Price per counter and the total: «lima ringgit satu kuntum»; «semua»"
+        }
+      },
+      {
+        "id": "ms-c08-g06",
+        "label": {
+          "en": "Ordering: «tolong», «Makan sini atau bungkus»?; containers and portions"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "pattern-1",
+        "frames": [
+          "ms-c08-f01"
+        ],
+        "qa": [
+          {
+            "a": "Encik mahu apa?",
+            "b": "Saya mahu dua ekor ikan."
+          },
+          {
+            "a": "Puan mahu apa?",
+            "b": "Saya mahu sepuluh biji telur."
+          },
+          {
+            "a": "Awak mahu apa?",
+            "b": "Saya mahu tiga batang pen dan dua helai kertas."
+          },
+          {
+            "a": "Cik mahu bunga?",
+            "b": "Ya, saya mahu lima kuntum bunga merah."
+          },
+          {
+            "a": "Awak hantar apa di pejabat pos?",
+            "b": "Saya hantar dua pucuk surat."
+          },
+          {
+            "a": "Encik mahu kasut?",
+            "b": "Ya, saya mahu satu pasang kasut hitam."
+          }
+        ],
+        "note": {
+          "en": "The number comes first, then the counter, then the noun: «dua ekor ikan» (two fish). The counter says what kind of thing you are counting: «ekor» for animals, «biji» for small round things, «batang» for long thin things, «helai» for clothes and sheets of paper, «kuntum» for flowers, «pasang» for pairs, «orang» for people, «buah» for large or general things. The noun never changes for plural. «mahu» is the standard word for \"want\"; in speech you will also hear «nak» (spoken).",
+          "ja": "数・助数詞・名詞の順です：«dua ekor ikan»（魚2匹）。助数詞は数えるものの種類を表します：動物は «ekor»、小さくて丸いものは «biji»、細長いものは «batang»、衣類や紙は «helai»、花は «kuntum»、対のものは «pasang»、人は «orang»、大きいものや一般のものは «buah»。名詞は複数でも形が変わりません。「ほしい」の標準の語は «mahu» で、話し言葉では «nak» も聞きます。"
+        },
+        "contrast": {
+          "en": "Japanese has the same idea (匹, 個, 枚, 本) but puts the number and counter after the noun (魚を二匹); Malay puts them before it. Japanese counters change sound (一本, 二本, 三本); a Malay counter never changes.",
+          "ja": "日本語にも同じ考え方（匹・個・枚・本）がありますが、数と助数詞は名詞のあとに置きます（魚を二匹）。マレー語は名詞の前です。日本語の助数詞は音が変わります（一本・二本・三本）が、マレー語の助数詞は形が変わりません。"
+        }
+      },
+      {
+        "id": "pattern-2",
+        "frames": [
+          "ms-c08-f02"
+        ],
+        "qa": [
+          {
+            "a": "Awak ada kucing?",
+            "b": "Ya, saya ada seekor kucing."
+          },
+          {
+            "a": "Encik makan apa pagi ini?",
+            "b": "Saya makan sekeping roti dan sebiji telur."
+          },
+          {
+            "a": "Ada kedai di sini?",
+            "b": "Ada. Ada sebuah kedai di depan stesen."
+          },
+          {
+            "a": "Encik mahu berapa helai baju?",
+            "b": "Satu helai sahaja, tolong."
+          },
+          {
+            "a": "Encik beli apa?",
+            "b": "Sebuah buku, sebotol air kosong dan sekotak tisu."
+          },
+          {
+            "a": "Kasut ini berapa?",
+            "b": "Sembilan puluh ringgit sepasang."
+          }
+        ],
+        "note": {
+          "en": "‹se-› joins \"one\" to the counter: «sehelai» = «satu helai», «sebatang» = «satu batang». It works with every counter: «seekor», «sebiji», «sebuah», «sebatang», «sehelai», «sekeping», «sepucuk», «sekuntum», «sepasang», «seulas», «senaskhah», «sebungkus», «secawan», «sepinggan», «semangkuk», «sebotol», «setin», «sekotak» and «seorang». Say «sehelai baju» or «satu helai baju»: both are right and you will hear both. The noun follows: «sehelai baju». Use ‹se-› only for \"one\"; for two or more say the number and the counter: «dua helai baju». Three of them, «seekor», «sebiji» and «sebuah», are also whole words in the ledger.",
+          "ja": "‹se-› は「1」と助数詞をひとつにします：«sehelai» = «satu helai»、«sebatang» = «satu batang»。どの助数詞にも使えます：«seekor»・«sebiji»・«sebuah»・«sebatang»・«sehelai»・«sekeping»・«sepucuk»・«sekuntum»・«sepasang»・«seulas»・«senaskhah»・«sebungkus»・«secawan»・«sepinggan»・«semangkuk»・«sebotol»・«setin»・«sekotak»・«seorang»。«sehelai baju» でも «satu helai baju» でも正しく、どちらもよく聞きます。名詞はそのあとに続きます：«sehelai baju»。‹se-› は「1」のときだけ使い、2つ以上は数と助数詞で言います：«dua helai baju»。«seekor»・«sebiji»・«sebuah» の三つは台帳ではひとつの語としても載っています。"
+        },
+        "contrast": {
+          "en": "Japanese 一匹, 一枚, 一本 fuse the number and the counter, and so does Malay: ‹se-› is the Malay 一 fused to the counter. The order is the difference: Japanese puts it after the noun (卵を一個), Malay before it («sebiji telur»). Malay ‹se-› only ever means one; Japanese changes the sound of the counter for other numbers (一本, 二本, 三本).",
+          "ja": "日本語の「一匹・一枚・一本」も数と助数詞がひとつになりますが、マレー語の ‹se-› はそれにあたる「一」です。違いは語順で、日本語は名詞のあと（卵を一個）、マレー語は名詞の前（«sebiji telur»）です。マレー語の ‹se-› は「1」の意味だけで、日本語のように助数詞の音が数によって変わる（一本・二本・三本）ことはありません。"
+        }
+      },
+      {
+        "id": "pattern-3",
+        "frames": [
+          "ms-c08-f03"
+        ],
+        "qa": [
+          {
+            "a": "Encik mahu berapa biji telur?",
+            "b": "Sepuluh biji."
+          },
+          {
+            "a": "Berapa ekor ikan?",
+            "b": "Dua ekor, tolong."
+          },
+          {
+            "a": "Selamat malam. Berapa orang?",
+            "b": "Tiga orang."
+          },
+          {
+            "a": "Cik mahu berapa helai baju?",
+            "b": "Dua helai, satu biru dan satu putih."
+          },
+          {
+            "a": "Awak ada berapa pasang kasut?",
+            "b": "Saya ada lima pasang kasut."
+          },
+          {
+            "a": "Berapa botol air kosong?",
+            "b": "Enam botol, tolong."
+          }
+        ],
+        "note": {
+          "en": "«berapa» before a counter asks how many: «Berapa biji telur?» The answer is a number and the counter: «Sepuluh biji.» «berapa» on its own asks a price or a plain number (chapter 3): «Berapa harga?» The counter is what makes it a count. At a restaurant door the staff ask «Berapa orang?» (how many people?) and you answer «Tiga orang.»",
+          "ja": "助数詞の前の «berapa» は「いくつ」をたずねます：«Berapa biji telur?» 答えは数と助数詞です：«Sepuluh biji.» 助数詞のない «berapa» は値段や数だけをたずねます（第3章）：«Berapa harga?» 助数詞が付くと「数」の質問になります。レストランの入口では «Berapa orang?»（何名様？）とたずねられ、«Tiga orang.» と答えます。"
+        },
+        "contrast": {
+          "en": "Japanese asks with 何 + counter (何個, 何匹, 何枚, 何名); Malay asks with «berapa» + counter. The order is the same, question word first. Japanese puts it after the noun (卵は何個?), Malay before the noun.",
+          "ja": "日本語は「何」＋助数詞（何個・何匹・何枚・何名）でたずね、マレー語は «berapa» ＋助数詞でたずねます。疑問語が先に来る順は同じです。日本語は名詞のあと（卵は何個？）、マレー語は名詞の前です。"
+        }
+      },
+      {
+        "id": "pattern-4",
+        "frames": [
+          "ms-c08-f04"
+        ],
+        "qa": [
+          {
+            "a": "Berapa harga sebiji telur?",
+            "b": "Lima puluh sen sebiji."
+          },
+          {
+            "a": "Bunga ini berapa sekuntum?",
+            "b": "Lima ringgit sekuntum."
+          },
+          {
+            "a": "Pen ini berapa sebatang?",
+            "b": "Dua ringgit sebatang."
+          },
+          {
+            "a": "Berapa harga sekotak tisu?",
+            "b": "Empat ringgit sekotak."
+          },
+          {
+            "a": "Nasi lemak ini berapa sebungkus?",
+            "b": "Tiga ringgit sebungkus."
+          },
+          {
+            "a": "Berapa harga semua?",
+            "b": "Semua dua puluh ringgit."
+          }
+        ],
+        "note": {
+          "en": "To give the price of one, say the amount first and then ‹se-› and the counter: «lima ringgit sekuntum» (five «ringgit» a flower), «lima puluh sen sebiji» (fifty «sen» an egg). To ask, put «berapa» before it: «berapa sekuntum?» «satu» + counter works too: «lima ringgit satu kuntum». «semua» means all or everything, and «Berapa harga semua?» asks for the total. The answer begins with «Semua»: «Semua dua puluh ringgit.»",
+          "ja": "1つあたりの値段は、金額が先で、そのあとに ‹se-› と助数詞を言います：«lima ringgit sekuntum»（花1輪5リンギット）、«lima puluh sen sebiji»（卵1個50セン）。たずねるときは前に «berapa» を置きます：«berapa sekuntum?» «satu» ＋ 助数詞でも言えます：«lima ringgit satu kuntum»。«semua» は「全部」で、«Berapa harga semua?» は合計をたずねます。答えは «Semua» で始まります：«Semua dua puluh ringgit.»"
+        },
+        "contrast": {
+          "en": "Japanese says 1個50セン, counter first; Malay says the price first: «lima puluh sen sebiji». The total is 全部で in Japanese and «Semua» in Malay, both at the start.",
+          "ja": "日本語は「1個50セン」と助数詞が先ですが、マレー語は «lima puluh sen sebiji» と値段が先です。合計は日本語の「全部で」にあたる «Semua» を文の初めに置きます。"
+        }
+      },
+      {
+        "id": "pattern-5",
+        "frames": [
+          "ms-c08-f05"
+        ],
+        "qa": [
+          {
+            "a": "Makan sini atau bungkus?",
+            "b": "Bungkus, tolong."
+          },
+          {
+            "a": "Encik mahu apa?",
+            "b": "Sebungkus nasi lemak dan dua keping pisang goreng, tolong."
+          },
+          {
+            "a": "Ada lagi?",
+            "b": "Tambah satu lagi pisang goreng, tolong."
+          },
+          {
+            "a": "Encik mahu minum apa?",
+            "b": "Dua teh tarik, tolong."
+          },
+          {
+            "a": "Tambah lagi?",
+            "b": "Cukup, terima kasih. Berapa harga semua?"
+          },
+          {
+            "a": "Makan sini atau tapau?",
+            "b": "Tapau, tolong."
+          }
+        ],
+        "note": {
+          "en": "At a stall you hear «Makan sini atau bungkus?» (eat here or take away?). To take food away say «Tolong bungkus» and the amount: «Tolong bungkus dua roti canai.» «tolong» (please, help me) goes in front of the verb. To order more, say «Tambah» (add): «Tambah satu lagi.» means one more. At a stall people usually drop the counter and say «dua teh tarik» or «mi goreng satu»: that is everyday speech. The careful form is «dua cawan teh tarik» and «sepinggan mi goreng». In speech «tapau» is another word for «bungkus» (spoken). At a «gerai» you may see «pisang goreng»; the everyday name is «goreng pisang».",
+          "ja": "店では «Makan sini atau bungkus?»（店内ですか、持ち帰りですか）とたずねられます。持ち帰りは «Tolong bungkus» と量で言います：«Tolong bungkus dua roti canai.» «tolong»（お願いします）は動詞の前に置きます。追加で頼むときは «Tambah»（足す）を使います：«Tambah satu lagi.» は「もう一つ」の意味です。店では助数詞を落として «dua teh tarik» や «mi goreng satu» と言うのがふつうで、これは日常の話し言葉です。ていねいな形は «dua cawan teh tarik»、«sepinggan mi goreng» です。話し言葉では «tapau» も «bungkus» と同じ意味で使います。«gerai»（屋台）では «pisang goreng» と書いてあることがあり、日常の呼び方は «goreng pisang» です。"
+        },
+        "contrast": {
+          "en": "Japanese also drops the counter when ordering (ラーメン二つ, コーヒーひとつ) and puts the number after the noun. Malay stalls say «teh tarik dua» or «dua teh tarik»; both orders are heard. 持ち帰り is a noun in Japanese; Malay uses the verb «bungkus». 追加で (「もう一つ追加で」) matches «Tambah satu lagi».",
+          "ja": "日本語でも注文のときは助数詞を省いたり簡単にしたりして、数を名詞のあとに置きます（ラーメン二つ、コーヒーひとつ）。マレーシアの屋台でも «teh tarik dua» と «dua teh tarik» のどちらも聞きます。日本語の「持ち帰り」は名詞ですが、マレー語では動詞 «bungkus» を使います。「もう一つ追加で」にあたるのが «Tambah satu lagi» です。"
+        }
+      }
+    ],
+    "key": [
+      {
+        "en": "Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+      },
+      {
+        "en": "Pattern IDs are the Kata-Kata chapter 8 frames, one pattern for each of f01 to f05. Explanations and Japanese comparisons are drafts."
+      },
+      {
+        "en": "Pattern 1: the counter sits between the number and the noun. If a learner puts the number after the noun (Japanese order), model «dua ekor ikan» again. Accept «nak» in pair work, as spoken."
+      },
+      {
+        "en": "Pattern 2: ‹se-› + any counter is normal Malay (Sam, 12 Nov 2026). Drill it with every counter, beside «satu» + counter, and accept both as right. ‹se-› is for \"one\" only; two or more is the number and the counter."
+      },
+      {
+        "en": "Pattern 3: «berapa» + counter asks a count; «berapa» alone asks a price. Ask «Berapa harga?» and «Berapa biji?» one after the other."
+      },
+      {
+        "en": "Pattern 4: price first, then the counter: «lima ringgit satu kuntum». «semua» starts the total."
+      },
+      {
+        "en": "Pattern 5: at a stall the counter is often dropped; accept «dua teh tarik» as everyday speech and model «dua cawan teh tarik». «Tambah satu lagi» adds one more. «tapau» is everyday speech."
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "Learn and use the core words; recognise the Dunia scene words; the revision words come from earlier chapters.",
+      "ja": "基本語は覚えて使います。Dunia の場面の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "Core words · Classifiers",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c08-002",
+            "ms": "Saya mahu dua ekor ikan."
+          },
+          {
+            "card": "ms-c08-004",
+            "ms": "Saya beli lima biji telur."
+          },
+          {
+            "card": "ms-c08-005",
+            "ms": "Saya mahu tiga batang pen.",
+            "label": {
+              "en": "also «Sebatang pen dua ringgit.»"
+            }
+          },
+          {
+            "card": "ms-c08-006",
+            "ms": "Dia beli dua helai baju.",
+            "label": {
+              "en": "also «Saya mahu sehelai baju biru.»"
+            }
+          },
+          {
+            "card": "ms-c08-007",
+            "ms": "Saya makan dua keping roti pagi ini.",
+            "label": {
+              "en": "also «Sekeping roti, tolong.»"
+            }
+          },
+          {
+            "card": "ms-c08-008",
+            "ms": "Saya hantar sepucuk surat."
+          },
+          {
+            "card": "ms-c08-009",
+            "ms": "Saya mahu enam kuntum bunga.",
+            "label": {
+              "en": "also «Bunga ini lima ringgit sekuntum.»"
+            }
+          },
+          {
+            "card": "ms-c08-011",
+            "ms": "Dia beli sepasang kasut.",
+            "label": {
+              "en": "also «Saya mahu dua pasang kasut.»"
+            }
+          },
+          {
+            "card": "ms-c08-012",
+            "ms": "Saya goreng tiga ulas bawang putih.",
+            "label": {
+              "en": "also «Seulas bawang putih sahaja.»"
+            }
+          },
+          {
+            "card": "ms-c08-013",
+            "ms": "Dia beli senaskhah surat khabar."
+          },
+          {
+            "card": "ms-c08-021",
+            "ms": "Ada seekor kucing di atas kerusi."
+          },
+          {
+            "card": "ms-c08-022",
+            "ms": "Saya makan sebiji telur setiap pagi."
+          },
+          {
+            "card": "ms-c08-023",
+            "ms": "Ada sebuah kedai di depan stesen."
+          },
+          {
+            "card": "ms-c08-003",
+            "ms": "Ada dua buah gerai di depan stesen."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Containers and portions",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c08-014",
+            "ms": "Sebungkus nasi lemak, tolong.",
+            "label": {
+              "en": "also «Dua bungkus mi goreng.»"
+            }
+          },
+          {
+            "card": "ms-c08-015",
+            "ms": "Saya minum dua cawan teh.",
+            "label": {
+              "en": "also «Secawan teh tarik, tolong.»"
+            }
+          },
+          {
+            "card": "ms-c08-016",
+            "ms": "Sepinggan mi goreng, tolong.",
+            "label": {
+              "en": "also «Satu pinggan sahaja.»"
+            }
+          },
+          {
+            "card": "ms-c08-017",
+            "ms": "Semangkuk sup, tolong.",
+            "label": {
+              "en": "also «Dua mangkuk sup.»"
+            }
+          },
+          {
+            "card": "ms-c08-018",
+            "ms": "Dua botol air kosong, tolong.",
+            "label": {
+              "en": "also «Sebotol sahaja.»"
+            }
+          },
+          {
+            "card": "ms-c08-019",
+            "ms": "Dia beli dua tin air.",
+            "label": {
+              "en": "also «Setin air dua ringgit.»"
+            }
+          },
+          {
+            "card": "ms-c08-020",
+            "ms": "Sekotak tisu empat ringgit.",
+            "label": {
+              "en": "also «Dua kotak tisu.»"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · The things counted",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c08-024",
+            "ms": "Kucing saya kecil dan putih."
+          },
+          {
+            "card": "ms-c08-026",
+            "ms": "Ayam goreng ini sedap."
+          },
+          {
+            "card": "ms-c08-027",
+            "ms": "Saya makan telur setiap pagi."
+          },
+          {
+            "card": "ms-c08-029",
+            "ms": "Pen merah ini dua ringgit."
+          },
+          {
+            "card": "ms-c08-030",
+            "ms": "Ada pokok besar di depan sekolah."
+          },
+          {
+            "card": "ms-c08-033",
+            "ms": "Gambar ini cantik."
+          },
+          {
+            "card": "ms-c08-035",
+            "ms": "Saya baca surat khabar setiap pagi."
+          },
+          {
+            "card": "ms-c08-036",
+            "ms": "Bunga putih ini cantik."
+          },
+          {
+            "card": "ms-c08-037",
+            "ms": "Kasut hitam saya baru."
+          },
+          {
+            "card": "ms-c08-039",
+            "ms": "Sup ini panas dan sedap."
+          },
+          {
+            "card": "ms-c08-040",
+            "ms": "Tisu ada di atas meja."
+          },
+          {
+            "card": "ms-c08-031",
+            "ms": "Baju biru ini murah."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · At the «gerai»",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c08-044",
+            "ms": "Saya makan nasi lemak setiap pagi."
+          },
+          {
+            "card": "ms-c08-045",
+            "ms": "Gerai itu jual nasi lemak dan pisang goreng."
+          },
+          {
+            "card": "ms-c08-046",
+            "ms": "Tambah satu lagi, tolong."
+          },
+          {
+            "card": "ms-c08-047",
+            "ms": "Dua keping pisang goreng, tolong.",
+            "label": {
+              "en": "everyday name: «goreng pisang»"
+            }
+          },
+          {
+            "card": "ms-c08-048",
+            "ms": "Sebungkus keropok lekor, lima ringgit."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · All, please and takeaway",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c08-041",
+            "ms": "Berapa harga semua?"
+          },
+          {
+            "card": "ms-c08-042",
+            "ms": "Tolong bungkus, ya."
+          },
+          {
+            "card": "ms-c08-043",
+            "ms": "Makan sini atau bungkus?",
+            "label": {
+              "en": "also «Bungkus.»"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dunia · To recognise · «Beli baju»",
+          "ja": "聞いて分かればよい"
+        },
+        "items": [
+          {
+            "card": "ms-d-pakaian-kedai-02",
+            "ms": "Seluar biru ini murah."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-03",
+            "ms": "Dua pasang stokin, tolong."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-04",
+            "ms": "Topi putih itu besar."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-05",
+            "ms": "Beg hitam ini mahal."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-06",
+            "ms": "Butang baju ini kecil."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-07",
+            "ms": "Saiz berapa?"
+          },
+          {
+            "card": "ms-d-pakaian-kedai-08",
+            "ms": "Boleh saya cuba baju ini?"
+          },
+          {
+            "card": "ms-d-pakaian-kedai-09",
+            "ms": "Seluar ini longgar."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-10",
+            "ms": "Baju ini ketat."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-11",
+            "ms": "Baju batik ini cantik."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-12",
+            "ms": "Baju ini ada corak bunga."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapters 1 to 3 · manners, numbers and money",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c01-016",
+            "ms": "Terima kasih, Pak cik!"
+          },
+          {
+            "card": "ms-c01-017",
+            "ms": "Sama-sama, encik."
+          },
+          {
+            "card": "ms-c01-026",
+            "ms": "Terima kasih. Jumpa lagi!"
+          },
+          {
+            "card": "ms-c01-030",
+            "ms": "Hati-hati, encik!"
+          },
+          {
+            "card": "ms-c01-038",
+            "ms": "Selamat pagi, Pak cik."
+          },
+          {
+            "card": "ms-c03-002",
+            "ms": "Satu botol air, tolong."
+          },
+          {
+            "card": "ms-c03-003",
+            "ms": "Dua orang."
+          },
+          {
+            "card": "ms-c03-004",
+            "ms": "Tiga biji epal.",
+            "label": {
+              "en": "everyday speech: «tiga epal»"
+            }
+          },
+          {
+            "card": "ms-c03-011",
+            "ms": "Sepuluh biji telur."
+          },
+          {
+            "card": "ms-c03-014",
+            "ms": "Dua puluh ringgit."
+          },
+          {
+            "card": "ms-c03-018",
+            "ms": "Berapa biji?"
+          },
+          {
+            "card": "ms-c03-019",
+            "ms": "Berapa harga sebiji telur?"
+          },
+          {
+            "card": "ms-c03-020",
+            "ms": "Lima ringgit sekuntum.",
+            "label": {
+              "en": "also «Lima ringgit satu kuntum.»"
+            }
+          },
+          {
+            "card": "ms-c03-021",
+            "ms": "Lima puluh sen sebiji."
+          },
+          {
+            "card": "ms-c03-027",
+            "ms": "Baki lima ringgit."
+          },
+          {
+            "card": "ms-c03-029",
+            "ms": "Saya bayar tunai."
+          },
+          {
+            "card": "ms-c03-030",
+            "ms": "Saya beli seekor ayam."
+          },
+          {
+            "card": "ms-c03-025",
+            "ms": "Tunai sahaja."
+          },
+          {
+            "card": "ms-c03-063",
+            "ms": "Jumlah dua puluh ringgit."
+          },
+          {
+            "card": "ms-c03-064",
+            "ms": "Cukup, terima kasih."
+          },
+          {
+            "card": "ms-c03-023",
+            "ms": "Ayam mahal hari ini."
+          },
+          {
+            "card": "ms-c03-024",
+            "ms": "Telur murah hari ini."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapters 2 to 4 · the market and shop words",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c02-023",
+            "ms": "Meja untuk tiga orang.",
+            "label": {
+              "en": "also «Berapa orang?»; also «Seorang sahaja.»"
+            }
+          },
+          {
+            "card": "ms-d-pasar-pagi-03",
+            "ms": "Buah ini manis."
+          },
+          {
+            "card": "ms-d-pasar-pagi-01",
+            "ms": "Saya pergi ke pasar setiap Sabtu."
+          },
+          {
+            "card": "ms-c07-040",
+            "ms": "Kedai itu jual pen dan kertas."
+          },
+          {
+            "card": "ms-c08-025",
+            "ms": "Ikan di pasar murah."
+          },
+          {
+            "card": "ms-d-pasar-pagi-07",
+            "ms": "Ikan ini segar."
+          },
+          {
+            "card": "ms-c03-071",
+            "ms": "Dua biji epal, tolong.",
+            "label": {
+              "en": "everyday speech: «dua epal»"
+            }
+          },
+          {
+            "card": "ms-c08-034",
+            "ms": "Surat itu di atas meja."
+          },
+          {
+            "card": "ms-c08-028",
+            "ms": "Buku ini lima belas ringgit."
+          },
+          {
+            "card": "ms-c08-032",
+            "ms": "Saya mahu sepuluh helai kertas."
+          },
+          {
+            "card": "ms-c08-038",
+            "ms": "Payung hitam itu besar."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 5 · food, drink and the «mamak» stall",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c05-057",
+            "ms": "Saya mahu mi, tolong."
+          },
+          {
+            "card": "ms-d-dapur-masak-09",
+            "ms": "Mi goreng ini pedas."
+          },
+          {
+            "card": "ms-d-lepak-mamak-05",
+            "ms": "Tiga roti canai, tolong."
+          },
+          {
+            "card": "ms-c05-058",
+            "ms": "Saya makan roti setiap pagi."
+          },
+          {
+            "card": "ms-d-lepak-mamak-04",
+            "ms": "Dua cawan teh tarik, tolong.",
+            "label": {
+              "en": "everyday speech: «dua teh tarik»"
+            }
+          },
+          {
+            "card": "ms-c05-053",
+            "ms": "Air ini sejuk."
+          },
+          {
+            "card": "ms-c05-054",
+            "ms": "Dua botol air kosong."
+          },
+          {
+            "card": "ms-c05-062",
+            "ms": "Roti canai dengan kuah."
+          },
+          {
+            "card": "ms-c05-017",
+            "ms": "Teh tarik kurang manis, tolong."
+          },
+          {
+            "card": "ms-d-lepak-mamak-07",
+            "ms": "Makan sini atau tapau?",
+            "label": {
+              "en": "spoken"
+            }
+          },
+          {
+            "card": "ms-d-lepak-mamak-08",
+            "ms": "Makan sini, tolong."
+          },
+          {
+            "card": "ms-d-lepak-mamak-01",
+            "ms": "Kedai mamak itu dekat dengan stesen."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · Chapter 5 · colours, sizes and wanting",
+          "ja": "復習"
+        },
+        "items": [
+          {
+            "card": "ms-c05-019",
+            "ms": "Dua kuntum bunga merah."
+          },
+          {
+            "card": "ms-c05-023",
+            "ms": "Sehelai baju biru."
+          },
+          {
+            "card": "ms-c05-028",
+            "ms": "Enam kuntum bunga putih."
+          },
+          {
+            "card": "ms-c05-027",
+            "ms": "Tiga batang pen hitam."
+          },
+          {
+            "card": "ms-c05-030",
+            "ms": "Ayam besar, seekor."
+          },
+          {
+            "card": "ms-c05-031",
+            "ms": "Semangkuk kecil, tolong."
+          },
+          {
+            "card": "ms-c05-005",
+            "ms": "Saya mahu dua ekor ikan.",
+            "label": {
+              "en": "spoken: «nak»"
+            }
+          },
+          {
+            "card": "ms-c05-006",
+            "ms": "Ikan atau ayam?"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "41 new core entries, 11 Dunia recognition entries and 53 revision entries."
+      },
+      {
+        "en": "Dunia words are for recognition in Block E. The unit test never treats them as new vocabulary."
+      },
+      {
+        "en": "Revision words were taught earlier; they are listed so learners can see them reused, not counted as new."
+      },
+      {
+        "en": "A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\"."
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Saya mahu dua ekor ikan.»"
+            },
+            {
+              "prompt": "«Saya mahu lima biji telur.»"
+            },
+            {
+              "prompt": "«Saya mahu tiga batang pen.»"
+            },
+            {
+              "prompt": "«Saya mahu dua helai baju.»"
+            },
+            {
+              "prompt": "«Saya mahu sepasang kasut.»"
+            },
+            {
+              "prompt": "«Saya mahu enam kuntum bunga.»"
+            },
+            {
+              "prompt": "«Saya mahu dua keping roti.»"
+            },
+            {
+              "prompt": "«Saya mahu sekotak tisu.»"
+            }
+          ],
+          "setup": [
+            "Read every combination aloud, then cover the line and say it again."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "then": {
+        "en": "Frame: «Saya mahu» (number) (counter) (noun)"
+      },
+      "key": [
+        {
+          "en": "Read each line twice. The counter sits between the number and the noun."
+        },
+        {
+          "en": "Cover the line and say it from the picture or the English: two fish, five eggs, three pens, two shirts, a pair of shoes, six flowers, two slices of bread, a box of tissues."
+        }
+      ]
+    },
+    {
+      "id": "drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Saya mahu dua ekor ikan.» (cue: «ayam»)",
+              "answer": "«Saya mahu dua ekor ayam.»"
+            },
+            {
+              "prompt": "«Saya mahu sepuluh biji telur.» (cue: «lima»)",
+              "answer": "«Saya mahu lima biji telur.»"
+            },
+            {
+              "prompt": "«Saya mahu tiga batang pen.» (cue: «helai», «baju»)",
+              "answer": "«Saya mahu tiga helai baju.»"
+            },
+            {
+              "prompt": "«Dia beli dua pasang kasut.» (cue: «tiga»)",
+              "answer": "«Dia beli tiga pasang kasut.»"
+            },
+            {
+              "prompt": "«Semangkuk sup, tolong.» (cue: «sepinggan», «mi goreng»)",
+              "answer": "«Sepinggan mi goreng, tolong.»"
+            },
+            {
+              "prompt": "«Sebotol air kosong, tolong.» (cue: «sekotak», «tisu»)",
+              "answer": "«Sekotak tisu, tolong.»"
+            },
+            {
+              "prompt": "«Lima ringgit sekuntum.» (cue: «sebatang», «dua ringgit»)",
+              "answer": "«Dua ringgit sebatang.»"
+            },
+            {
+              "prompt": "«Ada seekor kucing di atas kerusi.» (cue: «sebuah», «payung»)",
+              "answer": "«Ada sebuah payung di atas kerusi.»"
+            }
+          ],
+          "setup": [
+            "Replace one part with the cue and say the whole sentence."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Make a question with «berapa» and the counter: «Saya mahu sepuluh biji telur.»",
+              "answer": "«Berapa biji telur?» (or «Encik mahu berapa biji telur?»)"
+            },
+            {
+              "prompt": "Ask the price of one: «Telur ini lima puluh sen sebiji.»",
+              "answer": "«Telur ini berapa sebiji?»"
+            },
+            {
+              "prompt": "Say it with ‹se-›: «Satu helai baju.»",
+              "answer": "«Sehelai baju.»"
+            },
+            {
+              "prompt": "Say it with ‹se-›: «Satu batang pen.»",
+              "answer": "«Sebatang pen.»"
+            },
+            {
+              "prompt": "Say it with ‹se-›: «Satu cawan teh tarik.»",
+              "answer": "«Secawan teh tarik.»"
+            },
+            {
+              "prompt": "Say it with «satu» and the counter: «Sekeping roti.»",
+              "answer": "«Satu keping roti.»"
+            },
+            {
+              "prompt": "Say it with «satu» and the counter: «Sebungkus nasi lemak.»",
+              "answer": "«Satu bungkus nasi lemak.»"
+            },
+            {
+              "prompt": "Ask how many people: «Meja untuk tiga orang.»",
+              "answer": "«Meja untuk berapa orang?»"
+            },
+            {
+              "prompt": "Say the careful form (the given sentence is everyday speech): «Dua teh tarik.»",
+              "answer": "«Dua cawan teh tarik.»"
+            },
+            {
+              "prompt": "Say the total for the two prices: «Telur sepuluh ringgit. Ikan dua puluh ringgit.»",
+              "answer": "«Semua tiga puluh ringgit.»"
+            }
+          ],
+          "setup": [
+            "Change the sentence as the cue says."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Encik mahu apa?» (cue: two fish)",
+              "answer": "«Saya mahu dua ekor ikan.»"
+            },
+            {
+              "prompt": "«Berapa biji telur?» (cue: ten)",
+              "answer": "«Sepuluh biji.»"
+            },
+            {
+              "prompt": "«Berapa orang?» (cue: three)",
+              "answer": "«Tiga orang.»"
+            },
+            {
+              "prompt": "«Telur itu berapa sebiji?» (cue: fifty «sen»)",
+              "answer": "«Lima puluh sen sebiji.»"
+            },
+            {
+              "prompt": "You hear: «Saya mahu enam kuntum bunga.» Ask the question.",
+              "answer": "«Berapa kuntum?» (or «Encik mahu berapa kuntum bunga?»)"
+            },
+            {
+              "prompt": "You hear: «Lima ringgit sekuntum.» Ask the question.",
+              "answer": "«Bunga ini berapa sekuntum?»"
+            },
+            {
+              "prompt": "You hear: «Semua dua puluh ringgit.» Ask the question.",
+              "answer": "«Berapa harga semua?»"
+            },
+            {
+              "prompt": "You hear: «Bungkus.» Ask the question.",
+              "answer": "«Makan sini atau bungkus?»"
+            }
+          ],
+          "setup": [
+            "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ ekor ikan?» → «Dua ekor.»",
+              "answer": "«Berapa» (a count, with «ekor»)"
+            },
+            {
+              "prompt": "«___ harga semua?» → «Semua dua puluh ringgit.»",
+              "answer": "«Berapa» (a price)"
+            },
+            {
+              "prompt": "«___ encik beli telur?» → «Di pasar.»",
+              "answer": "«Di mana»"
+            },
+            {
+              "prompt": "«___ encik pergi ke pasar?» → «Pagi Sabtu.»",
+              "answer": "«Bila»"
+            },
+            {
+              "prompt": "«___ encik suka, ikan atau ayam?» → «Ikan.»",
+              "answer": "«Yang mana»"
+            },
+            {
+              "prompt": "«___ encik tidak mahu ikan?» → «Sebab mahal.»",
+              "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+            },
+            {
+              "prompt": "«___ roti canai itu?» → «Sedap.»",
+              "answer": "«Bagaimana» (spoken «macam mana»)"
+            },
+            {
+              "prompt": "«___ orang kawan encik?» → «Tiga orang.»",
+              "answer": "«Berapa» (with «orang»)"
+            }
+          ],
+          "setup": [
+            "Fill the gap with a question word taught so far (chapters 1 to 8)."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the two lines and add a third that fits. Swap roles.",
+        "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "at the market",
+              "prompt": "A: «Maaf, telur ini berapa sebiji?»  B: «Lima puluh sen sebiji.»  A: ____",
+              "answer": "«Saya mahu sepuluh biji.» (or «Murah!»)"
+            },
+            {
+              "cue": "at a «gerai»",
+              "prompt": "A: «Makan sini atau bungkus?»  B: «Bungkus, tolong.»  A: ____",
+              "answer": "«Sebungkus nasi lemak dan dua keping pisang goreng.» (or «Terima kasih.»)"
+            },
+            {
+              "cue": "at the door of a restaurant",
+              "prompt": "A: «Berapa orang?»  B: «Dua orang.»  A: ____",
+              "answer": "«Ada meja di dalam?» (or «Ada meja?»)"
+            },
+            {
+              "cue": "in a clothes shop",
+              "prompt": "A: «Encik mahu berapa helai baju?»  B: «Dua helai.»  A: ____",
+              "answer": "«Satu biru, satu putih.» (or «Berapa harga satu helai?»)"
+            }
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": [
+        {
+          "en": "Any third line that answers B naturally is correct. Possible third lines:"
+        }
+      ]
+    },
+    {
+      "id": "drill-markers",
+      "type": "markers",
+      "title": {
+        "en": "Markers with buying and counting"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Combine the chapter 4 markers with buying and ordering: the verb, the number and the counter never change, only the marker does.",
+        "ja": "第4章の «sudah»・«belum»・«masih»・«akan» を、第8章の買い物や注文の文と組み合わせて言います。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Say it with the marker",
+            "ja": "マーカーを付けて言う"
+          },
+          "items": [
+            {
+              "prompt": "«Saya beli dua ekor ikan.» (marker: «sudah»)",
+              "answer": "«Saya sudah beli dua ekor ikan.»"
+            },
+            {
+              "prompt": "«Dia bayar semua.» (marker: «belum»)",
+              "answer": "«Dia belum bayar semua.»"
+            },
+            {
+              "prompt": "«Ada tiga botol air.» (marker: «masih»)",
+              "answer": "«Masih ada tiga botol air.»"
+            },
+            {
+              "prompt": "«Saya beli seekor ayam.» (time cue: «esok», marker: «akan»)",
+              "answer": "«Esok saya akan beli seekor ayam.»"
+            },
+            {
+              "prompt": "«Mereka beli sebuah kereta.» (time cue: «semalam»)",
+              "answer": "«Semalam mereka beli sebuah kereta.»"
+            },
+            {
+              "prompt": "«Dia beli satu pasang kasut.» (marker: «baru»)",
+              "answer": "«Dia baru beli satu pasang kasut.»"
+            },
+            {
+              "prompt": "Answer «Sudah bayar?» (marker: «belum»)",
+              "answer": "«Belum. Saya belum bayar.»"
+            },
+            {
+              "prompt": "«Kami ambil dua botol air.» (time cue: «nanti», marker: «akan»)",
+              "answer": "«Nanti kami akan ambil dua botol air.»"
+            }
+          ],
+          "setup": [
+            "Say each sentence again with the marker or time cue in brackets. The verb, the number and the counter never change; only the marker does."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "then": {
+        "en": "«sudah beli» ≈ もう買った · «belum bayar» ≈ まだ払っていない · «masih ada» ≈ まだある · «akan beli» ≈ 買う予定 Japanese changes the verb (買う / 買った); Malay keeps «beli» and changes only the marker or the time word.",
+        "ja": "日本語は動詞が変わりますが、マレー語は «beli» のままで、前の語だけが変わります。"
+      },
+      "key": []
+    },
+    {
+      "id": "drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Ask questions with every question word taught so far, including «yang mana».",
+        "ja": "第1章から第8章までの疑問語をすべて使って質問します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask a friend how they are. («apa»)",
+              "answer": "«Apa khabar?»"
+            },
+            {
+              "prompt": "Ask who is at the stall. («siapa»)",
+              "answer": "«Siapa ada di kedai?»"
+            },
+            {
+              "prompt": "Ask where the market is. («di mana»)",
+              "answer": "«Pasar di mana?» / «Di manakah pasar?»"
+            },
+            {
+              "prompt": "Ask formally whether this fish is fresh. («Adakah»)",
+              "answer": "«Adakah ikan ini segar?»"
+            },
+            {
+              "prompt": "Ask politely whether you may try a shirt. («Bolehkah»)",
+              "answer": "«Bolehkah saya cuba baju ini?»"
+            },
+            {
+              "prompt": "Ask the price of a box of tissues. («berapa»)",
+              "answer": "«Berapa harga satu kotak tisu?»"
+            },
+            {
+              "prompt": "Ask when the stall opens. («bila»)",
+              "answer": "«Bila kedai buka?»"
+            },
+            {
+              "prompt": "Ask what time you go to the market. («pukul berapa»)",
+              "answer": "«Pukul berapa kita pergi ke pasar?»"
+            },
+            {
+              "prompt": "Ask what day your friend goes to the market. («hari apa»)",
+              "answer": "«Hari apa awak pergi ke pasar?»"
+            },
+            {
+              "prompt": "Ask how the «roti canai» is. («bagaimana»; spoken «macam mana»)",
+              "answer": "«Bagaimana roti canai itu?» (spoken: «Macam mana roti canai itu?»)"
+            },
+            {
+              "prompt": "Ask why a friend does not buy the fish. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+              "answer": "«Kenapa awak tidak beli ikan?» / «Mengapa awak tidak beli ikan?» / «Apa sebab awak tidak beli ikan?» «Sebab mahal.» / «Kerana mahal.»"
+            },
+            {
+              "prompt": "Ask which shirt your friend likes. («yang mana»)",
+              "answer": "«Baju yang mana awak suka?»"
+            },
+            {
+              "prompt": "Ask where your friend is going. («ke mana»)",
+              "answer": "«Awak pergi ke mana?»"
+            },
+            {
+              "prompt": "Ask where these eggs come from. («dari mana»)",
+              "answer": "«Telur ini dari mana?»"
+            },
+            {
+              "prompt": "Ask how far the market is. («berapa jauh»)",
+              "answer": "«Berapa jauh pasar dari sini?»"
+            },
+            {
+              "prompt": "Ask how long it takes to walk to the market. («berapa lama»)",
+              "answer": "«Berapa lama jalan kaki ke pasar?»"
+            },
+            {
+              "prompt": "Ask how many eggs your friend wants. («berapa» with a counter)",
+              "answer": "«Awak mahu berapa biji telur?»"
+            }
+          ],
+          "setup": [
+            "Chapters 1 to 8: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?»)",
+            "New in chapter 8: «berapa» with a counter, to ask how many of a thing: «Berapa biji telur?» (answer with a number and the counter: «Sepuluh biji.»), «Berapa ekor?», «Berapa orang?». «berapa» alone still asks the price or a number (chapter 3); with a counter it asks for a count. Chapter 7 added «ke mana», «dari mana», «berapa jauh» and «berapa lama»; chapter 6 added «yang mana» (which one) with «pilih» in the answer. / 第8章で増えた疑問語：数える語（助数詞）の付いた «berapa»。ものがいくつあるかをたずねます：«Berapa biji telur?»（数と助数詞で答える：«Sepuluh biji.»）、«Berapa ekor?»、«Berapa orang?»。助数詞のない «berapa» は、これまでどおり値段や数をたずねます（第3章）。第7章の «ke mana»・«dari mana»・«berapa jauh»・«berapa lama» と、第6章の «yang mana» も引き続き使います。"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "key": [
+        {
+          "en": "Model questions in order:"
+        }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+        "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+      },
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "frames": [
+        "ms-c08-f01",
+        "ms-c08-f02",
+        "ms-c08-f03",
+        "ms-c08-f04",
+        "ms-c08-f05"
+      ],
+      "model": [
+        {
+          "speaker": "Ali",
+          "ms": "Selamat pagi, encik. Encik mahu apa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, Pak cik. Ikan ini berapa seekor?"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Ikan besar lapan ringgit seekor, ikan kecil lima ringgit seekor. Telur lima puluh sen sebiji."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Baik. Saya mahu dua ekor ikan besar dan sepuluh biji telur."
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Ayam juga? Ayam besar, empat belas ringgit seekor."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, seekor ayam. Berapa harga semua?"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Semua tiga puluh lima ringgit."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Tolong bungkus ikan dan ayam, ya. Ini lima puluh ringgit."
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Baki lima belas ringgit. Terima kasih, encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih, Pak cik!"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Sama-sama. Hati-hati, encik!"
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Ali",
+          "ms": "Selamat pagi, encik. Encik mahu apa?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Ikan besar lapan ringgit seekor, ikan kecil lima ringgit seekor. Telur lima puluh sen sebiji."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Ayam juga? Ayam besar, empat belas ringgit seekor."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "___"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Baki lima belas ringgit. Terima kasih, encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih, Pak cik!"
+        },
+        {
+          "speaker": "Ali",
+          "ms": "Sama-sama. Hati-hati, encik!"
+        }
+      ],
+      "gap_key": [
+        "Selamat pagi, Pak cik. Ikan ini berapa seekor?",
+        "Baik. Saya mahu dua ekor ikan besar dan sepuluh biji telur.",
+        "Ya, seekor ayam. Berapa harga semua?",
+        "Semua tiga puluh lima ringgit.",
+        "Tolong bungkus ikan dan ayam, ya. Ini lima puluh ringgit."
+      ],
+      "changed": {
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        },
+        "lines": [
+          {
+            "speaker": "Rina",
+            "ms": "Selamat pagi, puan. Puan mahu apa?"
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Selamat pagi. Pen ini berapa sebatang?"
+          },
+          {
+            "speaker": "Rina",
+            "ms": "Dua ringgit sebatang. Ada pen merah, ada pen hitam."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Baik. Saya mahu tiga batang pen hitam, dua kotak tisu dan sepuluh helai kertas."
+          },
+          {
+            "speaker": "Rina",
+            "ms": "Tisu empat ringgit sekotak. Kertas lima puluh sen sehelai."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Berapa harga semua?"
+          },
+          {
+            "speaker": "Rina",
+            "ms": "Semua sembilan belas ringgit."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Ini dua puluh ringgit."
+          },
+          {
+            "speaker": "Rina",
+            "ms": "Baki satu ringgit. Terima kasih, puan."
+          },
+          {
+            "speaker": "Aini",
+            "ms": "Terima kasih. Jumpa lagi!"
+          },
+          {
+            "speaker": "Rina",
+            "ms": "Sama-sama, puan. Jumpa lagi!"
+          }
+        ]
+      },
+      "key": [
+        {
+          "en": "The model has 11 turns. Gaps: turns 2, 4, 6, 7, 8."
+        },
+        {
+          "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "explain": {
+        "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+        "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+      },
+      "read": {
+        "en": "The teacher reads the script twice at natural speed. No audio file."
+      },
+      "script": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Selamat pagi, puan. Bunga ini berapa sekuntum?"
+        },
+        {
+          "speaker": "Rina",
+          "ms": "Lima ringgit sekuntum. Bunga merah ada, bunga putih pun ada."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya mahu enam kuntum bunga putih dan dua kuntum bunga merah."
+        },
+        {
+          "speaker": "Rina",
+          "ms": "Lapan kuntum, empat puluh ringgit. Tolong tunggu sekejap, ya."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Boleh bungkus? Bunga ini untuk kawan saya."
+        },
+        {
+          "speaker": "Rina",
+          "ms": "Boleh. Semua empat puluh ringgit. Bunga putih ini segar."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ini lima puluh ringgit."
+        },
+        {
+          "speaker": "Rina",
+          "ms": "Baki sepuluh ringgit. Terima kasih, encik."
+        },
+        {
+          "speaker": "Rashid",
+          "ms": "Selamat pagi, encik. Hari ini ramai orang. Makan sini atau bungkus?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bungkus. Sebungkus nasi lemak dan dua keping pisang goreng, tolong."
+        },
+        {
+          "speaker": "Rashid",
+          "ms": "Nasi lemak tiga ringgit sebungkus. Pisang goreng satu ringgit sekeping."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Tambah satu lagi pisang goreng. Ada keropok lekor?"
+        },
+        {
+          "speaker": "Rashid",
+          "ms": "Ada. Lima ringgit sebungkus."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Sebungkus, tolong. Dan secawan teh tarik kurang manis."
+        },
+        {
+          "speaker": "Rashid",
+          "ms": "Baik. Jumlah semua empat belas ringgit lima puluh sen."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ini dua puluh ringgit."
+        },
+        {
+          "speaker": "Rashid",
+          "ms": "Baki lima ringgit lima puluh sen. Terima kasih, encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Sama-sama. Jumpa lagi."
+        }
+      ],
+      "before": [
+        {
+          "en": "On Saturday morning «Encik» Tanaka buys flowers at a stall in the morning market, then orders breakfast to take away at a «gerai».",
+          "ja": "土曜の朝、田中さんが朝市の花屋で花を買い、そのあと «gerai»（屋台）で朝ごはんを持ち帰りで注文します。"
+        },
+        {
+          "en": "Predict: which counters will you hear? Write three guesses (for example «sekuntum», «sebungkus», «secawan»).",
+          "ja": "聞こえそうな助数詞を三つ予想しましょう。"
+        },
+        {
+          "en": "Read the nine questions below before the first listening.",
+          "ja": "1回目の前に下の9つの質問を読みます。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much is one flower?",
+          "a": "RM5"
+        },
+        {
+          "q": "Which flowers does Tanaka choose, and how many of each?",
+          "a": "six white and two red"
+        },
+        {
+          "q": "How much do the flowers cost altogether?",
+          "a": "RM40"
+        },
+        {
+          "q": "What does Tanaka ask the flower seller to do, and for whom are the flowers?",
+          "a": "to wrap them; for his friend"
+        },
+        {
+          "q": "What does the «gerai» ask Tanaka?",
+          "a": "«Makan sini atau bungkus?» (eat here or take away?)"
+        },
+        {
+          "q": "What does Tanaka order first?",
+          "a": "a pack of «nasi lemak» and two pieces of «pisang goreng»"
+        },
+        {
+          "q": "What does he add?",
+          "a": "one more «pisang goreng», a pack of «keropok lekor» and a cup of «teh tarik» (less sweet)"
+        },
+        {
+          "q": "How much is the «gerai» order altogether?",
+          "a": "RM14.50"
+        },
+        {
+          "q": "How much change does Tanaka get at the «gerai»?",
+          "a": "RM5.50"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers, then shadow lines 10, 11 and 14 after the teacher.",
+          "ja": "答えを比べ、10・11・14行目をシャドーイングします。"
+        },
+        {
+          "en": "Tell your partner what you would order at a «gerai» in the morning, with ‹se-› and the counter.",
+          "ja": "朝の «gerai» で何を注文するか、‹se-› と助数詞を使って話しましょう。"
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not hand out the script before the second listening."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "reading-1",
+      "type": "order",
+      "title": {
+        "en": "Reading and writing · A price board and an order"
+      },
+      "block": "C",
+      "minutes": 10,
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "explain": {
+        "en": "Read a short practical text, answer the questions, then write your own.",
+        "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+      },
+      "text": [
+        {
+          "label": "Fictional price board at a stall in a morning market (all names and prices are invented)",
+          "ms": "Gerai Pagi"
+        },
+        {
+          "ms": "Nasi lemak: RM3 sebungkus"
+        },
+        {
+          "ms": "Pisang goreng: RM1 sekeping"
+        },
+        {
+          "ms": "Keropok lekor: RM5 sebungkus"
+        },
+        {
+          "ms": "Teh tarik: RM3.50 secawan"
+        },
+        {
+          "ms": "Air kosong: RM1 sebotol"
+        },
+        {
+          "ms": "Tunai sahaja. Terima kasih. Datang lagi."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much is one pack of «nasi lemak»?",
+          "a": "RM3"
+        },
+        {
+          "q": "How much is one piece of «pisang goreng»?",
+          "a": "RM1"
+        },
+        {
+          "q": "How much are four pieces of «pisang goreng»?",
+          "a": "RM4"
+        },
+        {
+          "q": "Which costs more, a pack of «keropok lekor» or a cup of «teh tarik»?",
+          "a": "the pack of «keropok lekor» (RM5; the «teh tarik» is RM3.50)"
+        },
+        {
+          "q": "How can you pay at this stall?",
+          "a": "cash only («tunai sahaja»)"
+        },
+        {
+          "q": "How much are two packs of «nasi lemak» and one cup of «teh tarik»?",
+          "a": "RM9.50"
+        },
+        {
+          "q": "Say in Malay: \"A bottle of plain water, please.\"",
+          "a": "«Sebotol air kosong, tolong.»"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write an order to a seller in three or four sentences: what you want, with ‹se-› or numbers and counters, a request to wrap it, and a question about the total.",
+            "ja": "売り手への注文を3〜4文で書きましょう（ほしいものを ‹se-› か数と助数詞で、包んでほしいというお願い、合計の質問）。"
+          },
+          "lines": 3,
+          "model": "Saya mahu sebungkus nasi lemak, dua keping pisang goreng dan secawan teh tarik. Tolong bungkus. Berapa harga semua?"
+        }
+      ],
+      "key": [
+        {
+          "en": "All times, dates and names in the text are fictional."
+        }
+      ]
+    }
+  ],
+  "writing": [],
+  "review": [],
+  "tasks": [
+    {
+      "id": "task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · Ordering at a «mamak» stall"
+      },
+      "block": "C",
+      "minutes": 15,
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "explain": {
+        "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+        "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+      },
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "You are a customer at a «mamak» stall (fictional). Order one plate of «mi goreng» and one «teh tarik» to eat here, and three «roti canai» with gravy to take away. Say how many with ‹se-› and the counter, «satu» and the counter, or the everyday form, answer «Makan sini atau bungkus?» and ask for the total.",
+            "ja": "Aはママックの店の客です。ミー・ゴレン1皿とテ・タリック1杯は店内で、ロティ・チャナイ3枚はカレーソース付きで持ち帰りにします。数を ‹se-› ＋助数詞、«satu» ＋助数詞、または日常の言い方で言い、«Makan sini atau bungkus?» に答え、合計をたずねます。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "You work at the stall. Prices (fictional): «mi goreng» RM6 a plate, «roti canai» RM2.50 each, «teh tarik» RM3.50 a cup, soup RM5 a bowl. Ask «Makan sini atau bungkus?», repeat the order and give the total.",
+            "ja": "Bは店の人です。値段（架空）：ミー・ゴレン1皿6リンギット、ロティ・チャナイ1枚2.50リンギット、テ・タリック1杯3.50リンギット、スープ1杯5リンギット。«Makan sini atau bungkus?» とたずね、注文を繰り返し、合計を言います。"
+          }
+        }
+      ],
+      "change": {
+        "en": "Halfway, A says: «Dua orang kawan datang. Tambah dua cawan teh tarik, tolong.» B gives the new total.",
+        "ja": "途中でAが «Dua orang kawan datang. Tambah dua cawan teh tarik, tolong.» と言います。Bは新しい合計を言います。"
+      },
+      "criteria": [
+        {
+          "en": "A orders with the right counter (‹se-› or «satu» and the counter, or the everyday form) and says what is eaten here and what is taken away."
+        },
+        {
+          "en": "B asks «Makan sini atau bungkus?» and gives a total in «ringgit» and «sen»."
+        },
+        {
+          "en": "After the change, A adds two more cups with «Tambah» and B gives the new total."
+        }
+      ],
+      "sample": [
+        "«Selamat pagi. Sepinggan mi goreng dan secawan teh tarik, makan sini. Tolong bungkus tiga roti canai dengan kuah.» — «Baik. Makan sini atau bungkus?» — «Mi goreng dan teh tarik makan sini. Roti canai bungkus.» — «Berapa harga semua?» — «Semua tujuh belas ringgit.» — Change: «Dua orang kawan datang. Tambah dua cawan teh tarik, tolong.» — «Baik. Semua dua puluh empat ringgit.» — «Ini tiga puluh ringgit.» — «Baki enam ringgit. Terima kasih!»"
+      ],
+      "key": [
+        {
+          "en": "All schedules on the cards are fictional. Learners may swap in their real week if they wish."
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "id": "culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "explain": {
+        "en": "Read about how things are counted and ordered in Malaysia. Word-building notes come only from Kata-Kata card notes.",
+        "ja": "マレーシアでものを数えたり注文したりするときの言い方について読みます。語の成り立ちは Kata-Kata のカード注記だけを使っています。"
+      },
+      "en": [
+        "Malay counters, ‹penjodoh bilangan›, are the small words between a number and a noun: «dua ekor ikan», «tiga helai baju». For \"one\", Malay joins ‹se-› to the counter: «sehelai baju», «sekeping roti», «secawan teh», «sebungkus nasi lemak». «satu helai baju» means the same. Both forms are right, and you will hear both. At a stall or a «mamak», people often drop the counter and just say «dua teh tarik» or «roti canai tiga»; that is everyday speech, and perfectly normal.",
+        "Prices use the same words: «lima ringgit sekuntum» (five «ringgit» a flower) and «lima puluh sen sebiji» (fifty «sen» an egg). To ask how many you want, put «berapa» before the counter: «Berapa biji telur?»",
+        "Kata-Kata's card notes show where some counters come from: «ekor» is literally \"tail\", «biji» \"seed\", «batang» \"stem\", «helai» \"strand\", «kuntum» \"bud\" and «pucuk» \"shoot\". «pucuk» and «naskhah» are formal counters, mostly seen in writing.",
+        "At a «gerai» (a food or market stall) you may see «nasi lemak», «pisang goreng» (banana fritters) and «keropok lekor», a fish snack that the ledger calls a Terengganu speciality. «pisang goreng» is the standard order of the words, with the noun first; «goreng pisang» is the everyday name at the stall, and both are understood. At a food stall you will also hear «Makan sini atau bungkus?» (eat here or take away?); Kata-Kata's card for it says it is heard at every food stall. In speech many people say «tapau» for «bungkus»."
+      ],
+      "ja": [
+        "マレー語の助数詞（‹penjodoh bilangan›）は、数と名詞のあいだに入る小さな語です：«dua ekor ikan»、«tiga helai baju»。「1」のときは助数詞に ‹se-› を付けます：«sehelai baju»、«sekeping roti»、«secawan teh»、«sebungkus nasi lemak»。«satu helai baju» も正しく、どちらもよく聞きます。屋台やママック（«mamak»）の店では、助数詞を落として «dua teh tarik» や «roti canai tiga» と言うことがよくあります。これは日常の話し言葉で、ごく普通の言い方です。",
+        "値段にも同じ語を使います：«lima ringgit sekuntum»（花1輪5リンギット）、«lima puluh sen sebiji»（卵1個50セン）。いくつほしいかをたずねるときは、助数詞の前に «berapa» を置きます：«Berapa biji telur?»",
+        "Kata-Kata のカード注記が、助数詞のなりたちをいくつか示しています：«ekor» は文字どおり「しっぽ」、«biji» は「種」、«batang» は「茎」、«helai» は「ひとすじ」、«kuntum» は「つぼみ」、«pucuk» は「新芽」です。«pucuk» と «naskhah» は改まった助数詞で、おもに書き言葉で見かけます。",
+        "«gerai»（食べ物や市場の屋台）では、«nasi lemak»、«pisang goreng»（揚げバナナ）、«keropok lekor» などを見かけます。«keropok lekor» は魚のすり身のおやつで、台帳ではトレンガヌ名物とされています。«pisang goreng» が名詞を先に置く標準の語順で、屋台での日常の呼び方は «goreng pisang» です。どちらも通じます。食べ物の屋台では «Makan sini atau bungkus?»（店内ですか、持ち帰りですか）ともたずねられます。Kata-Kata の該当カードには、どの屋台でも聞くと書かれています。話し言葉では «bungkus» の代わりに «tapau» と言う人も多くいます。"
+      ],
+      "sources": [
+        {
+          "name": {
+            "en": "Sam's brief of 12 Nov 2026 (the counter is often dropped in everyday speech: «Mi goreng satu», «dua epal»; the careful form keeps it) and Sam's answers of 12 Nov 2026 (‹se-› + any counter is normal Malay; «pucuk» and «naskhah» are formal counters mostly seen in writing; «tapau» is everyday speech; Journal rows 75 to 80)"
+          }
+        },
+        {
+          "name": {
+            "en": "Kata-Kata chapter 8 cards ms-c08-002 («ekor», lit. tail), -004 («biji», lit. seed), -005 («batang», lit. stem), -006 («helai», lit. strand), -008 («pucuk», lit. shoot), -009 («kuntum», lit. bud), and ms-c08-043 («Makan sini atau bungkus?», note: \"Heard at every food stall\")"
+          },
+          "cards": [
+            "ms-c08-002",
+            "ms-c08-004",
+            "ms-c08-005",
+            "ms-c08-006",
+            "ms-c08-008",
+            "ms-c08-009",
+            "ms-c08-043"
+          ]
+        },
+        {
+          "name": {
+            "en": "ledger L-0937 («tapau», to take away, Dunia \"«Lepak di kedai» mamak\")"
+          },
+          "ledger": [
+            "L-0937"
+          ]
+        },
+        {
+          "name": {
+            "en": "ledger L-1068 (Sam's note: «pisang goreng» follows the Malay noun-then-modifier order and is standard, «goreng pisang» is the everyday name; Journal row 77, which records a Sinar Harian column on the noun-then-modifier rule and recipe sites, not reopened in this session)"
+          },
+          "ledger": [
+            "L-1068"
+          ]
+        },
+        {
+          "name": {
+            "en": "ledger L-1069 (the gloss: a Terengganu speciality)"
+          },
+          "ledger": [
+            "L-1069"
+          ]
+        }
+      ],
+      "source_note": {
+        "en": "The note makes no claim about any real stall, price or law; the practice stalls, prices and names are fictional."
+      },
+      "prompt": {
+        "en": "How do you order several of one thing in a Japanese shop or restaurant: with a counter, or with the number alone? Which Japanese counters do you use most?"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "points": [
+        "ms-c08-g02",
+        "ms-c08-g03",
+        "ms-c08-g04",
+        "ms-c08-g05",
+        "ms-c08-g06"
+      ],
+      "explain": {
+        "en": "19 low-stakes items plus one speaking task and an \"I can\" self-check.",
+        "ja": "聞く・語彙・文型・読むの19問と話す課題1つです。間違いは次の授業で練習します。"
+      },
+      "reading_text": [
+        {
+          "label": "Fictional message",
+          "ms": "Rina, saya mahu tiga batang pen hitam, dua kotak tisu dan sepuluh helai kertas. Tolong bungkus. Berapa harga semua? Terima kasih. Aini"
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "What is the price of one flower?",
+          "read": "Lima ringgit sekuntum. Bunga merah ada, bunga putih pun ada.",
+          "answer": "RM5 a flower",
+          "cards": [
+            "ms-c03-018",
+            "ms-c08-009",
+            "ms-c03-020"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "How many flowers does he buy, and what is the price for all of them?",
+          "read": "Lapan kuntum, empat puluh ringgit. Tolong tunggu sekejap, ya.",
+          "answer": "eight flowers, RM40",
+          "cards": [
+            "ms-c08-009",
+            "ms-c03-020",
+            "ms-c08-042"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "What does the «gerai» ask?",
+          "read": "Bungkus. Sebungkus nasi lemak dan dua keping pisang goreng, tolong.",
+          "answer": "eat here or take away?",
+          "cards": [
+            "ms-c08-043"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "What does Tanaka order first, and does he eat here or take away?",
+          "read": "Nasi lemak tiga ringgit sebungkus. Pisang goreng satu ringgit sekeping.",
+          "answer": "a pack of «nasi lemak» and two pieces of «pisang goreng», to take away",
+          "cards": [
+            "ms-c08-042",
+            "ms-c08-014",
+            "ms-c08-044",
+            "ms-c08-047"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "What is the total at the «gerai»?",
+          "read": "Ini dua puluh ringgit.",
+          "answer": "RM14.50 altogether",
+          "cards": [
+            "ms-c03-063",
+            "ms-c08-041",
+            "ms-c03-020",
+            "ms-c03-021"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "L6",
+          "sub_type": "listening",
+          "prompt": "How much change does he get?",
+          "read": "Sama-sama. Jumpa lagi.",
+          "answer": "RM5.50 change",
+          "cards": [
+            "ms-c03-027",
+            "ms-c03-020",
+            "ms-c03-021"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: counter for animals (fish, cats)",
+          "answer": "«ekor»",
+          "cards": [
+            "ms-c08-002"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: counter for shirts and sheets of paper",
+          "answer": "«helai»",
+          "cards": [
+            "ms-c08-006"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: counter for pens and trees",
+          "answer": "«batang»",
+          "cards": [
+            "ms-c08-005"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: bottle (the counter)",
+          "answer": "«botol»",
+          "cards": [
+            "ms-c08-018"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: all, everything (as in \"How much for everything?\")",
+          "answer": "«semua»",
+          "cards": [
+            "ms-c08-041"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: to add (as in \"Add one more\")",
+          "answer": "«tambah»",
+          "cards": [
+            "ms-c08-046"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Say in Malay: \"I want two fish.\"",
+          "answer": "«Saya mahu dua ekor ikan.»",
+          "cards": [
+            "ms-c05-005",
+            "ms-c08-002",
+            "ms-c08-025",
+            "ms-c03-003"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Ask in Malay how many eggs.",
+          "answer": "«Berapa biji telur?»",
+          "cards": [
+            "ms-c03-018",
+            "ms-c08-004",
+            "ms-c08-027"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "G3",
+          "sub_type": "grammar",
+          "prompt": "Write \"one\" with ‹se-› and the right counter: «___ baju», «___ ikan», «___ telur».",
+          "answer": "«sehelai», «seekor», «sebiji»",
+          "cards": [
+            "ms-c08-006",
+            "ms-c08-002",
+            "ms-c08-004"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "How many pens does Aini want, and what colour?",
+          "answer": "three, black",
+          "cards": [
+            "ms-c08-005",
+            "ms-c08-029",
+            "ms-c05-027"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "How many boxes of tissues?",
+          "answer": "two",
+          "cards": [
+            "ms-c08-020",
+            "ms-c08-040"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "How many sheets of paper?",
+          "answer": "ten",
+          "cards": [
+            "ms-c08-006",
+            "ms-c08-032"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "What does she ask the seller to do, and what does she ask?",
+          "answer": "to wrap the order; the total price",
+          "cards": [
+            "ms-c08-042",
+            "ms-c08-014",
+            "ms-c03-018",
+            "ms-c08-041"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "At a «gerai» or a «mamak» stall: order food and drink with numbers and counters (use ‹se-› for \"one\"), say whether you eat here or take away, and ask for the total.",
+          "answer": "Check: a number and a counter (‹se-› or «satu» and the counter, or the everyday form) for each item; «Makan sini» or «Tolong bungkus» chosen; «Berapa harga semua?» asked.",
+          "cards": [
+            "ms-c03-018",
+            "ms-c08-041",
+            "ms-c08-042",
+            "ms-c08-014",
+            "ms-d-lepak-mamak-08"
+          ],
+          "points": [
+            "ms-c08-g02",
+            "ms-c08-g03",
+            "ms-c08-g04",
+            "ms-c08-g05",
+            "ms-c08-g06"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say how many of something I want with a number, a counter and the noun, and say \"one\" with ‹se-› and the counter («sehelai», «secawan») or «satu» and the counter.",
+          "ja": "数と助数詞と名詞でほしい数を言え、「1」を ‹se-› ＋助数詞（«sehelai»・«secawan»）か «satu» ＋助数詞で言える。"
+        },
+        {
+          "en": "I can ask «Berapa biji?» or «Berapa ekor?», ask and give the price of one and of everything, order «Tolong bungkus …», add «Tambah satu lagi», or eat here.",
+          "ja": "«Berapa biji?»・«Berapa ekor?» とたずね、1つの値段と全部の値段をたずねたり言ったりでき、«Tolong bungkus …»、«Tambah satu lagi»、店内飲食を頼める。"
+        },
+        {
+          "en": "I can follow a market order and a price board and write a short order.",
+          "ja": "市場の注文や値段表が分かり、短い注文が書ける。"
+        },
+        {
+          "en": "I can recognise the clothes-shop words in the Kata-Kata Dunia scene «Beli baju» and count shirts and shoes with the right counter.",
+          "ja": "Kata-Kata の Dunia の場面で服の店の語を聞いて分かり、シャツや靴を正しい助数詞で数えられる。"
+        }
+      ],
+      "key": [
+        {
+          "en": "The teacher reads 6 lines from the listening script."
+        },
+        {
+          "en": "19 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+        }
+      ]
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "points": [
+      "ms-c08-g02",
+      "ms-c08-g03",
+      "ms-c08-g04",
+      "ms-c08-g05",
+      "ms-c08-g06"
+    ],
+    "explain": {
+      "en": "Chapter 8 in one 45-minute session: 20 core words, number + counter + noun, ‹se-› + counter («sehelai», «secawan»), «Berapa biji?», «Tolong bungkus», «Makan sini atau bungkus?» and «Tambah satu lagi»; then self-study in Kata-Kata. All stalls, prices and names are fictional.",
+      "ja": "第8章速習：45分で基本の20語、数＋助数詞＋名詞、‹se-› ＋助数詞（«sehelai»・«secawan»）、«Berapa biji?»、«Tolong bungkus»・«Makan sini atau bungkus?»・«Tambah satu lagi» を練習し、残りは Kata-Kata で自習します。日本語は未監修です。"
+    },
+    "goals": [
+      {
+        "en": "I can say how many of something I want with a number, a counter and the noun.",
+        "ja": "数・助数詞・名詞でほしい数が言える。"
+      },
+      {
+        "en": "I can say \"one\" with ‹se-› and a counter («sehelai», «secawan») or with «satu» and the counter.",
+        "ja": "「1」を ‹se-› ＋助数詞（«sehelai»・«secawan»）か «satu» ＋助数詞で言える。"
+      },
+      {
+        "en": "I can ask «Berapa biji?» and the price of one and of everything.",
+        "ja": "«Berapa biji?» と、1つと全部の値段がたずねられる。"
+      },
+      {
+        "en": "I can order «Tolong bungkus …», add «Tambah satu lagi» and answer «Makan sini atau bungkus?».",
+        "ja": "«Tolong bungkus …» と注文し、«Tambah satu lagi» で追加し、«Makan sini atau bungkus?» に答えられる。"
+      }
+    ],
+    "core": [
+      "ms-c08-002",
+      "ms-c08-004",
+      "ms-c08-005",
+      "ms-c08-006",
+      "ms-c08-007",
+      "ms-c08-011",
+      "ms-c08-014",
+      "ms-c08-015",
+      "ms-c08-018",
+      "ms-c08-020",
+      "ms-c08-021",
+      "ms-c08-022",
+      "ms-c08-023",
+      "ms-c08-044",
+      "ms-c08-045",
+      "ms-c08-046",
+      "ms-c08-047",
+      "ms-c08-041",
+      "ms-c08-042",
+      "ms-c08-043"
+    ],
+    "core_note": {
+      "en": "The full unit also teaches the other counters («pucuk», «kuntum», «ulas», «naskhah»), the plates, bowls and tins, «keropok lekor», and the things counted. Every counter has a ‹se-› form: «sehelai», «sebatang», «sekeping», «sepasang», «sebungkus», «secawan», «sebotol», «sekotak»."
+    },
+    "patterns": [
+      {
+        "frames": [
+          "ms-c08-f01"
+        ],
+        "examples": [
+          "Saya mahu dua ekor ikan.",
+          "Saya mahu tiga batang pen."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c08-f02"
+        ],
+        "examples": [
+          "Sehelai baju, tolong.",
+          "Satu helai baju, tolong."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c08-f03"
+        ],
+        "examples": [
+          "Berapa biji telur?",
+          "Sepuluh biji."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c08-f04"
+        ],
+        "examples": [
+          "Bunga ini berapa sekuntum?",
+          "Lima ringgit sekuntum."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c08-f05"
+        ],
+        "examples": [
+          "Makan sini atau bungkus?",
+          "Sebungkus nasi lemak, tolong. Tambah satu lagi."
+        ]
+      }
+    ],
+    "remember": {
+      "en": "Remember: the counter sits between the number and the noun and never changes. For \"one\", ‹se-› + counter and «satu» + counter are both right: «sehelai baju» = «satu helai baju». At a stall people often drop the counter («dua teh tarik»): that is everyday speech.",
+      "ja": "助数詞は数と名詞のあいだに置き、形は変わりません。「1」は ‹se-› ＋助数詞でも «satu» ＋助数詞でも正しく、«sehelai baju» = «satu helai baju» です。屋台では助数詞を落として «dua teh tarik» と言うこともあり、これは日常の話し言葉です。"
+    },
+    "model": [
+      {
+        "speaker": "Ali",
+        "ms": "Selamat pagi, encik. Encik mahu apa?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Ikan ini berapa seekor?"
+      },
+      {
+        "speaker": "Ali",
+        "ms": "Lapan ringgit seekor. Telur lima puluh sen sebiji."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya mahu dua ekor ikan dan sepuluh biji telur."
+      },
+      {
+        "speaker": "Ali",
+        "ms": "Ayam juga? Ayam besar, empat belas ringgit seekor."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Ya, seekor ayam. Berapa harga semua?"
+      },
+      {
+        "speaker": "Ali",
+        "ms": "Semua tiga puluh lima ringgit."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Tolong bungkus ikan dan ayam, ya."
+      },
+      {
+        "speaker": "Ali",
+        "ms": "Baik. Terima kasih, encik."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Sama-sama, Pak cik."
+      }
+    ],
+    "task": [
+      {
+        "en": "A: You are at a «mamak» stall (fictional). Order one plate of «mi goreng» and one «teh tarik» to eat here and three «roti canai» to take away. Ask the total.",
+        "ja": "A：ママックの店で、ミー・ゴレン1皿とテ・タリック1杯は店内、ロティ・チャナイ3枚は持ち帰りで注文し、合計をたずねます。"
+      },
+      {
+        "en": "B: You work at the stall. Ask «Makan sini atau bungkus?», repeat the order and give the total (invented prices)."
+      },
+      {
+        "en": "Change of plan: A says «Dua orang kawan datang. Tambah dua cawan teh tarik, tolong.» B gives the new total.",
+        "ja": "変更：Aが «Dua orang kawan datang. Tambah dua cawan teh tarik, tolong.» と言い、Bが新しい合計を言います。"
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Say \"I want two fish.\": ____",
+        "answer": "«Saya mahu dua ekor ikan.»"
+      },
+      {
+        "prompt": "Say \"One shirt.\" with ‹se-›: ____",
+        "answer": "«Sehelai baju.» (or «Satu helai baju.»)"
+      },
+      {
+        "prompt": "Ask \"How many eggs?\": ____",
+        "answer": "«Berapa biji telur?»"
+      },
+      {
+        "prompt": "Ask \"How much for everything?\": ____",
+        "answer": "«Berapa harga semua?»"
+      },
+      {
+        "prompt": "Say \"Please wrap three «roti canai».\": ____",
+        "answer": "«Tolong bungkus tiga roti canai.»"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before the session: Kata-Kata Sedia Kelas c08 (frames ms-c08-f01 and ms-c08-f02)."
+      },
+      {
+        "en": "After the session: all 47 Kata-Kata chapter 8 cards (ms-c08-001 to ms-c08-048; ms-c08-010 was removed in the Kata-Kata clean-up) and frames ms-c08-f01 to ms-c08-f05 in the frame drill and Susun Ayat; the Kata-Kata scenario \"Morning market and takeaway\" uses «nasi lemak», which is a chapter 8 ledger word (L-1064) with its own card.",
+        "ja": "授業後：第8章のカードと Dunia の場面を復習しましょう。"
+      },
+      {
+        "en": "Dunia scene (recognise only): «Beli baju»."
+      },
+      {
+        "en": "Optional full-course Cikgu Sensai unit: unit 8 (counters)."
+      },
+      {
+        "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure). Hanashishou starts at A2.",
+        "ja": "自習の目安は約9〜10時間です。"
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "Recall chapter 7 (ask the way to the market)"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "Core words by theme"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "Patterns 1 to 5"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "Model conversation in pairs"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "Task with the change of plan, then the self-check"
+        }
+      }
+    ],
+    "key": [
+      {
+        "en": "Same content and ledger limits as unit 8. All Japanese is a draft awaiting native review."
+      }
+    ]
+  }
+}

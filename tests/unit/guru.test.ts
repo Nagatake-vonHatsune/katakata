@@ -29,12 +29,16 @@ describe('Guru material (content/guru)', () => {
     });
   });
 
-  it('chapters 2 to 5 hold every Cikgu Sensai unit, tagged by unit', () => {
+  it('chapters 2 to 9 hold every Cikgu Sensai unit, tagged by unit', () => {
     const want: Record<number, object> = {
       2: { plan_blocks: 11, plan_steps: 49, grammar_points: 13, grammar_notes: 9, grammar_qa: 47, examples: 113, drills: 14, drill_items: 116, conversations: 2, conversation_gaps: 23, listening_lines: 25, reading_questions: 13, writing_tasks: 5, review_blocks: 0, task_cards: 4, test_items: 36, fast_core_words: 20 },
       3: { plan_blocks: 15, plan_steps: 66, grammar_points: 7, grammar_notes: 12, grammar_qa: 48, examples: 120, drills: 21, drill_items: 152, conversations: 3, conversation_gaps: 15, listening_lines: 53, reading_questions: 18, writing_tasks: 5, review_blocks: 1, task_cards: 6, test_items: 54, fast_core_words: 20 },
       4: { plan_blocks: 10, plan_steps: 44, grammar_points: 7, grammar_notes: 9, grammar_qa: 41, examples: 149, drills: 15, drill_items: 116, conversations: 2, conversation_gaps: 10, listening_lines: 37, reading_questions: 13, writing_tasks: 2, review_blocks: 1, task_cards: 4, test_items: 36, fast_core_words: 20 },
       5: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 27, examples: 136, drills: 8, drill_items: 63, conversations: 1, conversation_gaps: 5, listening_lines: 14, reading_questions: 7, writing_tasks: 2, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      6: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 79, drills: 8, drill_items: 64, conversations: 1, conversation_gaps: 5, listening_lines: 16, reading_questions: 8, writing_tasks: 1, review_blocks: 1, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      7: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 139, drills: 8, drill_items: 73, conversations: 1, conversation_gaps: 5, listening_lines: 19, reading_questions: 8, writing_tasks: 2, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      8: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 105, drills: 8, drill_items: 71, conversations: 1, conversation_gaps: 5, listening_lines: 18, reading_questions: 7, writing_tasks: 1, review_blocks: 0, task_cards: 2, test_items: 20, fast_core_words: 20 },
+      9: { plan_blocks: 5, plan_steps: 22, grammar_points: 5, grammar_notes: 5, grammar_qa: 30, examples: 149, drills: 8, drill_items: 74, conversations: 1, conversation_gaps: 5, listening_lines: 16, reading_questions: 9, writing_tasks: 1, review_blocks: 0, task_cards: 2, test_items: 21, fast_core_words: 20 },
     };
     for (const [n, counts] of Object.entries(want)) {
       const g: any = files.find((f: any) => f.chapter === Number(n));
@@ -55,11 +59,16 @@ describe('Guru material (content/guru)', () => {
     const c5: any = files.find((f: any) => f.chapter === 5);
     expect(c5.grammar.notes.find((x: any) => x.id === 'pattern-4').frames).toEqual(['ms-c05-f04', 'ms-c05-f06']);
     expect((files.find((f: any) => f.chapter === 2) as any).grammar.notes.find((x: any) => x.id === '2b-pattern-1').frames).toEqual(['ms-c02-f04', 'ms-c02-f05']);
+    // Chapters 6 to 9: every note links its frames; chapter 9's pattern 3 also covers the doer-before-the-verb frame f06; chapter 6's fast pack
+    // followed Cikgu Sensai's frame numbers (sama dengan is f03, not f02) and now follows the Kata-Kata frames.
+    for (const n of [6, 7, 8, 9]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
+    expect((files.find((f: any) => f.chapter === 9) as any).grammar.notes.find((x: any) => x.id === 'pattern-3').frames).toEqual(['ms-c09-f03', 'ms-c09-f06']);
+    expect((files.find((f: any) => f.chapter === 6) as any).fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c06-f01', 'ms-c06-f02'], ['ms-c06-f03'], ['ms-c06-f04'], ['ms-c06-f06'], ['ms-c06-f05', 'ms-c06-f07']]);
     // Every frame a note or a fast-course pattern names has the sentence its examples use: the fast pack's phone numbers are f07, not f04.
     const c3: any = files.find((f: any) => f.chapter === 3);
     expect(c3.fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c03-f01'], ['ms-c03-f02'], ['ms-c03-f03'], ['ms-c03-f07'], ['ms-c03-f04'], ['ms-c03-f05'], ['ms-c03-f06']]);
     for (const f of files.filter((x: any) => x.chapter >= 2) as any[]) {
-      for (const c of f.culture) expect(c.minutes).toBe(5);
+      for (const c of f.culture) expect(c.minutes, `${f.chapter} ${c.id}`).toBe(c.id === 'culture-open-houses' ? 10 : 5);
       for (const t of f.tests) expect(t.minutes).toBe(10);
     }
   });
