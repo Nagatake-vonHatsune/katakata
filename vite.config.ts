@@ -118,5 +118,8 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/unit/**/*.test.ts'],
+    // The content checks (the affix guard over every pack, the Guru check over every chapter and stage) take several seconds on a slow
+    // CI runner while the other test files run beside them; the default 5 s timed out there.
+    testTimeout: 30000,
   },
 } as Parameters<typeof defineConfig>[0]);
