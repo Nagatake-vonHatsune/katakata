@@ -1,0 +1,1266 @@
+{
+ "schema": "katakata.concepts/1",
+ "source": "2026-12-03_KataKata-Hanashishou_ConceptLadder_Plan_v1.md, A.2 and A.3 (Sam decided on 3 Dec 2026 that the list lives here)",
+ "hanashishou_index": "hanashishou-index.json",
+ "concepts": [
+  {
+   "id": "tense-aspect",
+   "name": {
+    "en": "Tense and aspect",
+    "ja": "時制とアスペクト"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c04-g06",
+      "g:c04-g07",
+      "f:c04-f03..f06",
+      "x04"
+     ],
+     "A2": [
+      "g:c09-g04",
+      "g:c10-g07",
+      "g:c11-g05",
+      "g:c13-g02",
+      "g:c14-g06",
+      "f:c10-f06",
+      "f:c11-f05",
+      "f:c12-f04",
+      "f:c18-f03",
+      "x18"
+     ],
+     "B1": [
+      "ep:office/standup_update",
+      "fw:present_past_future"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "focus:tenses/pp_ps@2",
+      "focus:tenses/plans@2",
+      "focus:tenses/report@2",
+      "lesson:tenses-lesson",
+      "talk:intro-company"
+     ],
+     "B2": [
+      "focus:tenses@3",
+      "talk:project-update"
+     ],
+     "C1": [
+      "focus:tenses/future@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A2": "g:c14-g06 (semasa, sejak)",
+     "B1": "ep:office/standup_update (ch15, fw:present_past_future). GAP: «telah» (formal perfective) has no ledger row"
+    },
+    "en": {
+     "A2": "GAP for drills (HS band 1 episode lines only)",
+     "C1": "labelled \"C1 stretch\"; see flag 6"
+    }
+   }
+  },
+  {
+   "id": "frequency",
+   "name": {
+    "en": "Frequency and routine",
+    "ja": "頻度と習慣"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c04-g04",
+      "f:c04-f02",
+      "x04"
+     ],
+     "A2": [
+      "g:c10-g03",
+      "f:c10-f01",
+      "x10",
+      "x11"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "c04 dialogue; x04 («kerap», «sekali»)",
+     "A2": "x10, x11 «setiap pagi» frames (checked: x11 has the «setiap pagi» frame; x10's frame is «setiap hari»)",
+     "B1": "(«sering», «sesekali», «acap kali» have no ledger row)"
+    },
+    "en": {
+     "B1": "(only incidental in talk:small-talk)",
+     "B2": "(used to, would, tend to)"
+    }
+   }
+  },
+  {
+   "id": "time-dates",
+   "name": {
+    "en": "Telling the time and dates",
+    "ja": "時刻と日付"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "#/nombor/hari",
+      "#/nombor/bulan",
+      "#/nombor/masa",
+      "g:c04-g02",
+      "g:c04-g03",
+      "g:c04-g05",
+      "f:c04-f01",
+      "f:c04-f07",
+      "g:c09-g05"
+     ],
+     "A2": [
+      "f:c10-f02",
+      "f:c17-f04"
+     ],
+     "B1": [
+      "lf:specifies_time",
+      "lf:deadline",
+      "lf:duration"
+     ],
+     "B2": [
+      "lf:specifies_time@3",
+      "lf:deadline@3",
+      "lf:duration@3"
+     ],
+     "C1": [
+      "lf:specifies_time@4",
+      "lf:deadline@4",
+      "lf:duration@4"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:specifies_time@1"
+     ],
+     "B1": [
+      "focus:prepositions/time@2"
+     ],
+     "B2": [
+      "focus:prepositions/time@3"
+     ],
+     "C1": [
+      "focus:prepositions/time@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "B1": "HS ms ladders",
+     "B2": "same, bands 3 to 4",
+     "C1": "same"
+    },
+    "en": {
+     "A1": "(no English Nombor & Masa)",
+     "A2": "HS band 1 ladders",
+     "C1": "(1 item)"
+    }
+   }
+  },
+  {
+   "id": "numbers-quantity",
+   "name": {
+    "en": "Numbers, money and quantity",
+    "ja": "数・お金・量"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "#/nombor/nombor",
+      "#/nombor/pecahan",
+      "#/nombor/wang",
+      "g:c03-g02..g08",
+      "f:c03-f01..f07",
+      "g:c08-g02..g06",
+      "f:c08-f01..f05",
+      "x03",
+      "x08"
+     ],
+     "A2": [
+      "ep:daily-life/price_haggle"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "lesson:biz-numbers@2"
+     ],
+     "B2": [
+      "lesson:biz-numbers@3"
+     ],
+     "C1": [
+      "lesson:biz-numbers@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "ch8 counters",
+     "A2": "GAP (no new quantity work in ch10 to 18)"
+    },
+    "en": {
+     "B1": "(plurals and countables error type)"
+    }
+   }
+  },
+  {
+   "id": "comparison",
+   "name": {
+    "en": "Comparison",
+    "ja": "比較"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c06-g02..g06",
+      "f:c06-f01..f07",
+      "x06",
+      "x07"
+     ],
+     "A2": [
+      "g:c16-g06",
+      "f:c16-f05",
+      "x18"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "lesson:biz-numbers"
+     ],
+     "B2": [
+      "lesson:biz-numbers"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "x06 («dua kali ganda», «sebaik»); x07 («secepat»)",
+     "A2": "g:c16-g06 (two ter-); x18 «lebih … daripada» frame"
+    },
+    "en": {
+     "B1": "(comparing periods)",
+     "B2": "same"
+    }
+   }
+  },
+  {
+   "id": "place-direction",
+   "name": {
+    "en": "Place and direction",
+    "ja": "場所と方向"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c02-g08",
+      "g:c07-g02..g06",
+      "f:c07-f01..f05",
+      "x07"
+     ],
+     "A2": [
+      "f:c12-f06",
+      "f:c16-f01",
+      "ep:daily-life/ask_directions",
+      "fw:location_landmark_time",
+      "ep:home-condo/visitor_parking"
+     ],
+     "B1": [
+      "lf:precise_landmark"
+     ],
+     "B2": [
+      "lf:precise_landmark@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "ep:daily-life/ask_directions"
+     ],
+     "B1": [
+      "focus:prepositions/place@2",
+      "lesson:prepositions-lesson"
+     ],
+     "B2": [
+      "lesson:prepositions-lesson@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A2": "ep:daily-life/ask_directions (ch14, fw:location_landmark_time); ep:home-condo/visitor_parking (ch14)",
+     "B2": "same"
+    },
+    "en": {
+     "A2": "band 1"
+    }
+   }
+  },
+  {
+   "id": "describing",
+   "name": {
+    "en": "Describing people and things",
+    "ja": "人や物の描写"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c02-g06",
+      "g:c05-g02..g05",
+      "f:c05-f01..f04"
+     ],
+     "A2": [
+      "g:c15-g02..g08",
+      "f:c15-f01..f06",
+      "x15"
+     ],
+     "B1": [
+      "ep:daily-life/lost_wallet",
+      "ep:health/clinic_visit",
+      "fw:symptom_since_detail"
+     ],
+     "B2": [
+      "lf:*@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "ep:daily-life/lost_wallet"
+     ],
+     "B1": [
+      "talk:report-problem@2",
+      "fw:problem_place_time"
+     ],
+     "B2": [
+      "talk:describe-process@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "B1": "ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail)",
+     "B2": "ms ladders band 3"
+    },
+    "en": {
+     "A2": "band 1"
+    }
+   }
+  },
+  {
+   "id": "questions",
+   "name": {
+    "en": "Asking questions",
+    "ja": "質問のしかた"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c02-g04",
+      "g:c02-g12",
+      "g:c03-g04",
+      "g:c04-g05",
+      "g:c05-g05",
+      "g:c06-g06",
+      "g:c07-g02"
+     ],
+     "A2": [
+      "g:c11-g04",
+      "f:c11-f03",
+      "f:c11-f05",
+      "f:c15-f05"
+     ],
+     "B1": [
+      "lf:possibility_question",
+      "lf:asks_back",
+      "lf:tag_check",
+      "fw:pause_ask_check"
+     ],
+     "B2": [
+      "lf:possibility_question@3",
+      "lf:asks_back@3",
+      "lf:tag_check@3",
+      "fw:pause_ask_check"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:*@1"
+     ],
+     "B1": [
+      "lesson:biz-calls@2",
+      "email:ask-info",
+      "fw:answer_detail_askback"
+     ],
+     "B2": [
+      "lf:indirect_request",
+      "lesson:biz-calls@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "g:c03 «berapa» (plan wrote g:c03 with no point number; g:c03-g04 is the point that teaches «berapa harga»)",
+     "B2": "same, band 3"
+    },
+    "en": {
+     "A2": "HS band 1 ladders"
+    }
+   }
+  },
+  {
+   "id": "requests-politeness",
+   "name": {
+    "en": "Requests and politeness",
+    "ja": "依頼と丁寧さ"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c01-g03",
+      "g:c01-g05",
+      "f:c01-f04",
+      "g:c08-g06",
+      "f:c08-f05",
+      "g:c09-g06"
+     ],
+     "A2": [
+      "g:c11-g06",
+      "g:c12-g02..g05",
+      "f:c12-f01",
+      "f:c12-f02",
+      "f:c12-f05",
+      "g:c13-g03",
+      "f:c16-f06"
+     ],
+     "B1": [
+      "ep:office/report_deadline",
+      "fw:request_reason_deadline",
+      "lf:polite_request",
+      "lf:indirect_request"
+     ],
+     "B2": [
+      "lf:*@3"
+     ],
+     "C1": [
+      "lf:*@4"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:basic_request@1"
+     ],
+     "B1": [
+      "focus:softening/requests@2",
+      "focus:softening/modals@2",
+      "lesson:softening-lesson",
+      "email:ask-info",
+      "email:reschedule"
+     ],
+     "B2": [
+      "focus:softening@3",
+      "email:chase",
+      "email:decline"
+     ],
+     "C1": [
+      "focus:softening/advanced@4",
+      "email:complaint",
+      "email:apologise"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "g:c09-g06 («Sila»)",
+     "A2": "Stage 2 compulsory request card (ch12)",
+     "B1": "ep:office/report_deadline (fw:request_reason_deadline)",
+     "B2": "ms ladders band 3. GAP: «mohon» has no ledger row",
+     "C1": "ms ladders band 4"
+    }
+   }
+  },
+  {
+   "id": "linking",
+   "name": {
+    "en": "Linking: reason, condition, contrast, purpose, sequence",
+    "ja": "つなぎ言葉（理由・条件・逆接・目的・順序）"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c04-g08",
+      "g:c05-g03",
+      "g:c05-g05",
+      "g:c07-g04",
+      "g:c07-g05"
+     ],
+     "A2": [
+      "g:c14-g02..g08",
+      "f:c14-f01..f06",
+      "x14",
+      "f:c18-f04"
+     ],
+     "B1": [
+      "lf:linked_clauses",
+      "lf:reason_phrase",
+      "lf:condition_clause",
+      "lf:contrast"
+     ],
+     "B2": [
+      "lf:linked_clauses@3",
+      "lf:reason_phrase@3",
+      "lf:condition_clause@3",
+      "lf:contrast@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:gives_reason@1"
+     ],
+     "B1": [
+      "focus:softening/conditionals@2",
+      "talk:opinion-proposal",
+      "fw:point_reason_example_point"
+     ],
+     "B2": [
+      "focus:softening/conditionals@3",
+      "lesson:biz-negotiating"
+     ],
+     "C1": [
+      "focus:softening/advanced@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "g:c04-g08 (sebelum, selepas); g:c05-g03 (tetapi), g:c05-g05 (sebab, kerana); g:c07-g04 (kemudian), g:c07-g05 (kalau)",
+     "A2": "f:c18-f04 (jadi)",
+     "B1": "(ms ladders)",
+     "B2": "same, band 3"
+    },
+    "en": {
+     "C1": "GAP: although, however, so that as a taught set"
+    }
+   }
+  },
+  {
+   "id": "modality",
+   "name": {
+    "en": "Permission, need and obligation",
+    "ja": "許可・必要・義務"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c02-g12"
+     ],
+     "A2": [
+      "g:c13-g03..g07",
+      "f:c13-f02..f06",
+      "x13"
+     ],
+     "B1": [
+      "ep:health/clinic_registration",
+      "ep:health/clinic_visit",
+      "ep:health/pharmacy_advice"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "focus:softening/modals@2",
+      "lesson:daily-health"
+     ],
+     "B2": [
+      "focus:softening/modals@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "g:c02-g12 («bolehkah»)",
+     "B1": "ep:health/* (ch13 planned)"
+    }
+   }
+  },
+  {
+   "id": "passive",
+   "name": {
+    "en": "The passive",
+    "ja": "受け身"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c09-g02..g06",
+      "f:c09-f01..f06",
+      "x09"
+     ],
+     "A2": [
+      "g:c11-g03",
+      "f:c11-f02",
+      "x18"
+     ],
+     "B1": [
+      "lf:passive_di"
+     ],
+     "B2": [
+      "lf:passive_di@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A2": "x18 «sudah … oleh»",
+     "B1": "(ms ladders)",
+     "B2": "same"
+    },
+    "en": {
+     "B1": "(no Focus topic; passives appear only incidentally)"
+    }
+   }
+  },
+  {
+   "id": "mishaps-apology",
+   "name": {
+    "en": "Mishaps and apologising",
+    "ja": "うっかりとおわび"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c01-g05"
+     ],
+     "A2": [
+      "g:c16-g02..g09",
+      "f:c16-f01..f06",
+      "x16"
+     ],
+     "B1": [
+      "ep:daily-life/wrong_order",
+      "ep:home-condo/blocked_car"
+     ],
+     "B2": [
+      "lf:*@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:apology_opener@1"
+     ],
+     "B1": [
+      "talk:explain-delay@2",
+      "fw:acknowledge_apologise_thank"
+     ],
+     "B2": [
+      "lesson:daily-services"
+     ],
+     "C1": [
+      "email:apologise@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A2": "Stage 2 compulsory mishap card (ch16)",
+     "B1": "ep:daily-life/wrong_order (ch16), ep:home-condo/blocked_car",
+     "B2": "ms ladders band 3"
+    }
+   }
+  },
+  {
+   "id": "invitations",
+   "name": {
+    "en": "Inviting, accepting, declining",
+    "ja": "誘う・受ける・断る"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "g:c17-g02..g04",
+      "f:c17-f01..f05",
+      "x17"
+     ],
+     "B1": [
+      "ep:social/weekend_plans",
+      "ep:social/wedding_invite",
+      "ep:office/team_dinner"
+     ],
+     "B2": [
+      "lf:*@3"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "lf:*@1"
+     ],
+     "B1": [
+      "lesson:daily-social@2",
+      "fw:acknowledge_reason_alternative"
+     ],
+     "B2": [
+      "lesson:daily-social@3",
+      "email:decline"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "B1": "(ch17)",
+     "B2": "ms ladders band 3"
+    },
+    "en": {
+     "A2": "HS band 1 ladders"
+    }
+   }
+  },
+  {
+   "id": "register",
+   "name": {
+    "en": "Register: spoken and standard, casual and formal",
+    "ja": "文体（話し言葉と書き言葉）"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "langs_note": "ms, en (rules differ)",
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c01-g08"
+     ],
+     "A2": [
+      "g:c17-g05..g08",
+      "x17"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "GAP"
+     ],
+     "B1": [
+      "focus:emails@2"
+     ],
+     "B2": [
+      "focus:emails@3"
+     ],
+     "C1": [
+      "focus:emails@4"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "g:c01-g08 (tidak / tak)",
+     "A2": "⚡ 17 casual pairs",
+     "B1": "HS ms spoken forms with explainers",
+     "B2": "(formal written Malay)"
+    },
+    "en": {
+     "B1": "email gaps (too casual / right / too stiff)@2; the lesson \"blunt\" verdict",
+     "B2": "emails@3",
+     "C1": "emails@4"
+    }
+   }
+  },
+  {
+   "id": "greetings-self",
+   "name": {
+    "en": "Greetings and introducing yourself",
+    "ja": "あいさつと自己紹介"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms",
+    "en"
+   ],
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c01-g02..g06",
+      "g:c02-g02..g14",
+      "x01",
+      "x02"
+     ],
+     "A2": [
+      "g:c10-g06"
+     ],
+     "B1": [
+      "ep:office/new_joiner"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    },
+    "en": {
+     "A1": [
+      "GAP"
+     ],
+     "A2": [
+      "ep:tutorial/how_to_play",
+      "ep:office/new_joiner"
+     ],
+     "B1": [
+      "talk:intro-company@2"
+     ],
+     "B2": [
+      "GAP"
+     ],
+     "C1": [
+      "GAP"
+     ]
+    }
+   },
+   "level_check": {
+    "en": {
+     "A1": "unverified_egp",
+     "A2": "unverified_egp",
+     "B1": "unverified_egp",
+     "B2": "unverified_egp",
+     "C1": "unverified_egp"
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "ch1, ch2",
+     "A2": "g:c10-g06 (berasal, bekerja, bernama)"
+    },
+    "en": {
+     "A2": "band 1"
+    }
+   }
+  },
+  {
+   "id": "ms-affixes",
+   "name": {
+    "en": "Malay affixes (ber-, meN-, di-, -kan, -i, ter-)",
+    "ja": "マレー語の接辞"
+   },
+   "ja_review": "pending",
+   "langs": [
+    "ms"
+   ],
+   "langs_note": "ms only",
+   "rungs": {
+    "ms": {
+     "A1": [
+      "g:c09-g02",
+      "g:c08-g03",
+      "g:c02-g10",
+      "g:c02-g11"
+     ],
+     "A2": [
+      "g:c10-g02",
+      "g:c11-g02",
+      "g:c12-g02",
+      "g:c12-g04",
+      "g:c16-g02"
+     ],
+     "B1": [
+      "GAP"
+     ],
+     "B2": [
+      "lf:affixed_verbs@3"
+     ],
+     "C1": [
+      "lf:affixed_verbs@4"
+     ]
+    }
+   },
+   "notes": {
+    "ms": {
+     "A1": "di- (g:c09-g02); se- counters (g:c08-g03); pe-/-an nouns (g:c02-g10, g:c02-g11)",
+     "A2": "ch10 ber-, ch11 meN-, ch12 -kan/-i, ch16 ter-",
+     "B1": "B1 to C1: HS ms bands 3 to 4 (lf:affixed_verbs, 359 uses); band 2 has no affixed verbs",
+     "B2": "HS ms bands 3 to 4",
+     "C1": "HS ms bands 3 to 4"
+    }
+   }
+  }
+ ]
+}

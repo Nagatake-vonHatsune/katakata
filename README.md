@@ -86,6 +86,9 @@ affix_tag, note, links[], scene, chapter, image`.
   `content/guru/mentions.json`). Ported from Cikgu Sensai (frozen 30 Nov 2026); chapters 1 to 9 and the Stage 1 entry are done
   ([chapter 1](docs/guru-c01-port.md), [chapters 2 to 5](docs/guru-c02-c05-port.md), [chapters 6 to 9 and Stage 1](docs/guru-c06-c09-port.md)), chapters 10 to 18 follow [docs/guru-template.md](docs/guru-template.md). Bundled as a lazy
   chunk (`virtual:katakata-guru`). The shared stage rules now live here (see [AGENTS.md](AGENTS.md)).
+- **Concept ladders:** `content/concepts/concepts.json` (17 concepts, rungs A1 to C1 in Malay and English, each rung pointers into Kata-Kata or Hanashishou or an explicit GAP;
+  format `content/schema/concepts.schema.json`), the pinned Hanashishou index `content/concepts/hanashishou-index.json` (`npm run concepts:index`) and the generated table
+  [docs/concepts.md](docs/concepts.md) (`npm run concepts:doc`). `npm run content:check` resolves every pointer. Changes need Sam's agreement (see [AGENTS.md](AGENTS.md)).
 - Recorded audio (plan B for phones without a Malay voice): `public/audio/ms/<card-id>.mp3`
 
 **All Japanese text (glosses, frame meanings, scene titles, interface) is a Claude draft and needs a native check before students see it. The Malay interface (`i18n/ms.json`) and the v3/v4 scenes are Claude drafts too.**
