@@ -1,0 +1,68 @@
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { checkConcepts, conceptStats, expandRange, loadKataKata, resolvePointer } from '../../tools/concepts-check.mjs';
+import { docProblems } from '../../tools/concepts-doc.mjs';
+
+const root = join(__dirname, '../..');
+const walk = (d: string): string[] => readdirSync(d).flatMap((n) => {
+  const p = join(d, n);
+  return statSync(p).isDirectory() ? walk(p) : p.endsWith('.json') ? [p] : [];
+});
+const packs = walk(join(root, 'content', 'ms')).map((f) => JSON.parse(readFileSync(f, 'utf8')));
+const doc = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'concepts.json'), 'utf8'));
+const hs = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'hanashishou-index.json'), 'utf8'));
+const kk = loadKataKata(packs);
+
+describe('concept ladders (content/concepts/)', () => {
+  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in both languages', () => {
+    expect(doc.concepts).toHaveLength(17);
+    expect(doc.concepts.filter((c: any) => c.langs.join() === 'ms').map((c: any) => c.id)).toEqual(['ms-affixes']);
+    for (const c of doc.concepts) expect(c.ja_review, c.id).toBe('pending');
+  });
+  it('resolves every pointer (schema, Kata-Kata content, the pinned Hanashishou index) and keeps docs/concepts.md current', () => {
+    expect(checkConcepts(packs)).toEqual([]);
+    expect(docProblems()).toEqual([]);
+  });
+  it('marks every English rung unverified against the English Grammar Profile', () => {
+    for (const c of doc.concepts.filter((c: any) => c.langs.includes('en'))) {
+      expect(Object.keys(c.level_check.en), c.id).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
+      for (const v of Object.values(c.level_check.en)) expect(v).toBe('unverified_egp');
+    }
+  });
+  it('pins Hanashishou to a full commit, the way the Jambatan importer does', () => {
+    expect(hs.commit).toMatch(/^[0-9a-f]{40}$/);
+    expect(hs.source).toBe(`hanashishou@${hs.commit}`);
+  });
+  it('expands ranges member by member', () => {
+    expect(expandRange('f:c04-f03..f06')?.ids).toEqual(['ms-c04-f03', 'ms-c04-f04', 'ms-c04-f05', 'ms-c04-f06']);
+    expect(expandRange('g:c03-g02..g04')?.ids).toEqual(['ms-c03-g02', 'ms-c03-g03', 'ms-c03-g04']);
+    expect(expandRange('g:c03')).toBeNull();
+    expect(expandRange('f:c04-g03')).toBeNull();
+  });
+  it('rejects pointers that do not exist or sit on the wrong language', () => {
+    const bad = (p: string, lang = 'ms') => resolvePointer(p, lang, kk, hs).length > 0;
+    expect(bad('f:c04-f99')).toBe(true);
+    expect(bad('g:c04-g99')).toBe(true);
+    expect(bad('f:c04-f03..f09')).toBe(true);
+    expect(bad('x19')).toBe(true);
+    expect(bad('#/nombor/jam')).toBe(true);
+    expect(bad('#/kala/ms')).toBe(true);
+    expect(bad('ep:office/nope', 'en')).toBe(true);
+    expect(bad('fw:nope', 'en')).toBe(true);
+    expect(bad('lf:affixed_verbs@2')).toBe(true);
+    expect(bad('focus:tenses/future@2', 'en')).toBe(true);
+    expect(bad('talk:small-talk@3', 'en')).toBe(true);
+    expect(bad('focus:tenses@3', 'ms')).toBe(true);
+    expect(bad('f:c04-f01', 'en')).toBe(true);
+    expect(bad('f:c04-f01')).toBe(false);
+    expect(bad('#/nombor/masa')).toBe(false);
+    expect(bad('x04')).toBe(false);
+    expect(bad('lf:affixed_verbs@3')).toBe(false);
+  });
+  it('counts pointers and GAPs per language', () => {
+    const t = conceptStats(doc).find((s: any) => s.id === 'frequency');
+    expect(t.langs.en).toEqual({ pointers: 0, gaps: 5 });
+    expect(t.langs.ms.gaps).toBe(3);
+  });
+});

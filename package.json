@@ -14,7 +14,9 @@
     "review:fixes": "node tools/review-fixes.mjs",
     "check": "npm run typecheck && npm run test && npm run build",
     "deploy": "npm run build && wrangler deploy",
-    "bridge:import": "python3 -I tools/import_hanashishou_bridge.py ../hanashishou"
+    "bridge:import": "python3 -I tools/import_hanashishou_bridge.py ../hanashishou",
+    "concepts:index": "node tools/hanashishou-index.mjs ../hanashishou",
+    "concepts:doc": "node tools/concepts-doc.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

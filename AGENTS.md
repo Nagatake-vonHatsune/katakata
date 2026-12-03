@@ -21,3 +21,8 @@
 8. **Before you push:** `npm run check`, then the e2e scripts listed in HANDOFF.md ("Checks") against `npx vite preview --port 4173`.
    Do not commit regenerated screenshots unless the screen they show changed.
 9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area never read or write learner data.
+10. **Changes to `content/concepts/` need Sam's agreement and a Journal row, like rule 5 for `content/rules/`.** That is the concept
+   list and its ladders (`concepts.json`), shared with Hanashishou. Adding, removing or moving a concept, rung or pointer is Sam's
+   call, written down in HANDOFF.md; Claude keeps the Journal (list each change in your report, one row each). Run
+   `npm run concepts:doc` to remake `docs/concepts.md` (`content:check` fails when it is stale). `hanashishou-index.json` is
+   generated, never edited: `npm run concepts:index` against a clean Hanashishou checkout at the commit you mean to pin.

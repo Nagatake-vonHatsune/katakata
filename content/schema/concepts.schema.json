@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "katakata.concepts/1",
+  "title": "Kata-Kata concept ladders",
+  "description": "content/concepts/concepts.json. The concept list shared with Hanashishou: for each concept and language, what practises it at each CEFR rung (A1 to C1). A rung is a non-empty list of pointers, or exactly [\"GAP\"] when nothing practises it (never an empty list; GAP never sits beside a pointer, which tools/concepts-check.mjs enforces). Pointers: Kata-Kata `f:cNN-fNN` (frame ms-cNN-fNN; `f:cNN-fAA..BB` is a range), `g:cNN-gNN` (Guru point ms-cNN-gNN; ranges the same), `xNN` (the ⚡ stage), `#/route`; Hanashishou `focus:pack[/topic][@band]`, `lesson:id[@band]`, `talk:id[@band]`, `email:id[@band]`, `ep:pack/episode`, `fw:framework`, `lf:feature[@band]` (`lf:*@band` = the plan names the band's ladders but no feature). Band 1 is about A2, 2 about B1, 3 about B2, 4 about C1. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs (Hanashishou's Focus and Lesson mode are English only). English rung levels are unverified against the English Grammar Profile (`level_check`). tools/concepts-check.mjs (inside `content:check`) resolves every pointer: Kata-Kata ones against the live packs, Guru files and routes, Hanashishou ones against content/concepts/hanashishou-index.json. Changes to this file need Sam's agreement and a Journal row (AGENTS.md rule 10).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "source", "hanashishou_index", "concepts"],
+  "properties": {
+    "schema": { "const": "katakata.concepts/1" },
+    "source": { "type": "string", "minLength": 1 },
+    "hanashishou_index": { "const": "hanashishou-index.json" },
+    "concepts": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/concept" }
+    }
+  },
+  "definitions": {
+    "level": { "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "pointer": {
+      "type": "string",
+      "pattern": "^(GAP|#/[a-z0-9/-]+|[fg]:[cx][0-9]{2}-[fg][0-9]{2}(\\.\\.[fg]?[0-9]{2})?|x[0-9]{2}|focus:[a-z]+(/[a-z_]+)?(@[1-4])?|lesson:[a-z-]+(@[1-4])?|talk:[a-z-]+(@[1-4])?|email:[a-z-]+(@[1-4])?|ep:[a-z-]+/[a-z_]+|fw:[a-z_]+|lf:([a-z_]+|\\*)(@[1-4])?)$"
+    },
+    "rung": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/definitions/pointer" }
+    },
+    "ladder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["A1", "A2", "B1", "B2", "C1"],
+      "properties": {
+        "A1": { "$ref": "#/definitions/rung" },
+        "A2": { "$ref": "#/definitions/rung" },
+        "B1": { "$ref": "#/definitions/rung" },
+        "B2": { "$ref": "#/definitions/rung" },
+        "C1": { "$ref": "#/definitions/rung" }
+      }
+    },
+    "levelNotes": {
+      "type": "object",
+      "additionalProperties": false,
+      "propertyNames": { "$ref": "#/definitions/level" },
+      "patternProperties": { "^(A1|A2|B1|B2|C1)$": { "type": "string", "minLength": 1 } }
+    },
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "ja_review", "langs", "rungs"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)*$" },
+        "name": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["en", "ja"],
+          "properties": { "en": { "type": "string", "minLength": 1 }, "ja": { "type": "string", "minLength": 1 } }
+        },
+        "ja_review": { "enum": ["pending", "reviewed"] },
+        "langs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["ms", "en"] }
+        },
+        "langs_note": { "type": "string" },
+        "rungs": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "ms": { "$ref": "#/definitions/ladder" }, "en": { "$ref": "#/definitions/ladder" } }
+        },
+        "level_check": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "en": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["A1", "A2", "B1", "B2", "C1"],
+              "properties": {
+                "A1": { "enum": ["unverified_egp", "verified_egp"] },
+                "A2": { "enum": ["unverified_egp", "verified_egp"] },
+                "B1": { "enum": ["unverified_egp", "verified_egp"] },
+                "B2": { "enum": ["unverified_egp", "verified_egp"] },
+                "C1": { "enum": ["unverified_egp", "verified_egp"] }
+              }
+            }
+          }
+        },
+        "notes": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "ms": { "$ref": "#/definitions/levelNotes" }, "en": { "$ref": "#/definitions/levelNotes" } }
+        }
+      }
+    }
+  }
+}

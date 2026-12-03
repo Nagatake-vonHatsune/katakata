@@ -8,6 +8,8 @@ import Ajv from 'ajv';
 import { runAffixGuard } from './affix-guard.mjs';
 import { isExtensionPlace, loadLedger, placedChapter, ruleProblems } from './stage-rules.mjs';
 import { checkGuru } from './guru-check.mjs';
+import { checkConcepts } from './concepts-check.mjs';
+import { docProblems } from './concepts-doc.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -121,6 +123,11 @@ for (const f of flags) errors.push(`affix guard: ${f.id} (${f.unit}, ${f.check})
 // and every Malay string at its chapter with every check blocking (tools/guru-check.mjs).
 const guru = checkGuru(packs);
 errors.push(...guru.errors.map((e) => `guru: ${e}`));
+
+// Concept ladders (content/concepts/concepts.json): schema, and every Kata-Kata and Hanashishou pointer resolves (tools/concepts-check.mjs).
+const conceptErrors = checkConcepts(packs);
+errors.push(...conceptErrors.map((e) => `concepts: ${e}`));
+if (!conceptErrors.length) errors.push(...docProblems().map((e) => `concepts: ${e}`));
 
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
