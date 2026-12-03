@@ -61,7 +61,7 @@ describe('Guru material (content/guru)', () => {
     expect((files.find((f: any) => f.chapter === 2) as any).grammar.notes.find((x: any) => x.id === '2b-pattern-1').frames).toEqual(['ms-c02-f04', 'ms-c02-f05']);
     // Chapters 6 to 9: every note links its frames; chapter 9's pattern 3 also covers the doer-before-the-verb frame f06; chapter 6's fast pack
     // followed Cikgu Sensai's frame numbers (sama dengan is f03, not f02) and now follows the Kata-Kata frames.
-    for (const n of [6, 7, 8, 9, 10, 11, 12, 13]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
+    for (const n of [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]) expect(unlinked(n), `chapter ${n}`).toEqual([]);
     expect((files.find((f: any) => f.chapter === 9) as any).grammar.notes.find((x: any) => x.id === 'pattern-3').frames).toEqual(['ms-c09-f03', 'ms-c09-f06']);
     // Chapters 10 to 13: Cikgu Sensai's frame numbers equal Kata-Kata's (checked by content); a fast pattern whose second example is another frame's sentence links both
     const fastFrames = (n: number) => (files.find((f: any) => f.chapter === n) as any).fast.patterns.map((p: any) => p.frames.map((f: string) => f.slice(-3)));
@@ -69,13 +69,17 @@ describe('Guru material (content/guru)', () => {
     expect(fastFrames(11)).toEqual([['f01'], ['f02'], ['f03'], ['f04'], ['f06']]);
     expect(fastFrames(12)).toEqual([['f01'], ['f02'], ['f03', 'f02'], ['f05', 'f04'], ['f06', 'f01']]);
     expect(fastFrames(13)).toEqual([['f01'], ['f02'], ['f03'], ['f04'], ['f05', 'f06']]);
+    expect(fastFrames(14)).toEqual([['f01'], ['f02', 'f03'], ['f04'], ['f05'], ['f06']]);
+    expect(fastFrames(15)).toEqual([['f02'], ['f01', 'f03'], ['f04'], ['f06'], ['f05']]);
+    expect(fastFrames(16)).toEqual([['f01'], ['f02'], ['f04'], ['f03', 'f06'], ['f05']]);
+    expect(fastFrames(17)).toEqual([['f01'], ['f02'], ['f03'], ['f04', 'f05'], ['f06']]);
     expect((files.find((f: any) => f.chapter === 6) as any).fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c06-f01', 'ms-c06-f02'], ['ms-c06-f03'], ['ms-c06-f04'], ['ms-c06-f06'], ['ms-c06-f05', 'ms-c06-f07']]);
     // Every frame a note or a fast-course pattern names has the sentence its examples use: the fast pack's phone numbers are f07, not f04.
     const c3: any = files.find((f: any) => f.chapter === 3);
     expect(c3.fast.patterns.map((p: any) => p.frames)).toEqual([['ms-c03-f01'], ['ms-c03-f02'], ['ms-c03-f03'], ['ms-c03-f07'], ['ms-c03-f04'], ['ms-c03-f05'], ['ms-c03-f06']]);
     for (const f of files.filter((x: any) => x.chapter >= 2) as any[]) {
       for (const c of f.culture) expect(c.minutes, `${f.chapter} ${c.id}`).toBe(c.id === 'culture-open-houses' ? 10 : 5);
-      for (const t of f.tests) expect(t.minutes).toBe(10);
+      for (const t of f.tests ?? []) expect(t.minutes).toBe(10);
     }
   });
 
@@ -176,9 +180,9 @@ describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
   const stageErrors = (g: any) => checkGuru(packs, { files: [], stages: [g] }).errors;
 
   it('Stage 1 passes the schema, links, marks, parallel-versions, item-map and Malay checks (every Malay check blocking, at chapter 9)', () => {
-    expect(stages.map((x: any) => x.id)).toEqual(['stage1']);
+    expect(stages.map((x: any) => x.id)).toEqual(['stage1', 'stage2']);
     expect(stageErrors(st1())).toEqual([]);
-    expect(files.some((f: any) => f.id === 'stage1' || f.schema !== 'katakata.guru/1')).toBe(false);
+    expect(files.some((f: any) => f.id === 'stage1' || f.id === 'stage2' || f.schema !== 'katakata.guru/1')).toBe(false);
   });
 
   it('holds the review, two parallel test versions, the scripts, the administration sheet and the record', () => {
@@ -243,5 +247,138 @@ describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
     expect(seq[at - 1]).toMatchObject({ kind: 'chapter', chapter: { chapter: 9 } });
     expect(seq.filter((x) => x.kind === 'chapter').length).toBe(chapters.length);
     expect(stageSectionsOf(stage)).toEqual(['review', 'test', 'scripts', 'sheet', 'record']);
+  });
+});
+
+describe('Guru chapters 14 to 18 and Stage 2 (ported 3 Dec 2026)', () => {
+  const ch = (n: number) => files.find((f: any) => f.chapter === n) as any;
+  it('chapters 14 to 17 hold their Cikgu Sensai unit and fast pack', () => {
+    const want: Record<number, object> = {
+      14: { plan_blocks: 5, plan_steps: 22, grammar_points: 8, grammar_notes: 5, grammar_qa: 30, examples: 71, drills: 8, drill_items: 72, conversations: 1, conversation_gaps: 6, listening_lines: 12, reading_questions: 8, writing_tasks: 2, task_cards: 2, culture_notes: 1, test_items: 21, fast_core_words: 29 },
+      15: { plan_blocks: 5, plan_steps: 22, grammar_points: 8, grammar_notes: 5, grammar_qa: 30, examples: 60, drills: 8, drill_items: 72, conversations: 1, conversation_gaps: 6, listening_lines: 13, reading_questions: 8, writing_tasks: 1, review_blocks: 1, task_cards: 2, culture_notes: 1, test_items: 21, fast_core_words: 23 },
+      16: { plan_blocks: 5, plan_steps: 22, grammar_points: 8, grammar_notes: 5, grammar_qa: 30, examples: 70, drills: 8, drill_items: 72, conversations: 1, conversation_gaps: 5, listening_lines: 12, reading_questions: 7, writing_tasks: 2, task_cards: 2, culture_notes: 1, test_items: 21, fast_core_words: 27 },
+      17: { plan_blocks: 5, plan_steps: 22, grammar_points: 8, grammar_notes: 5, grammar_qa: 30, examples: 72, drills: 8, drill_items: 72, conversations: 1, conversation_gaps: 5, listening_lines: 14, reading_questions: 7, writing_tasks: 1, task_cards: 2, culture_notes: 1, test_items: 21, fast_core_words: 25 },
+    };
+    for (const [n, counts] of Object.entries(want)) expect(guruCounts(ch(Number(n))), `chapter ${n}`).toMatchObject(counts);
+    // the extra 45-minute blocks of Stage 2: a writing block after 14 and 16, a review block after 15 (Stage 2 plan section 1: 4 writing, 3 review blocks)
+    expect([14, 16].map((n) => ch(n).writing.map((w: any) => `${w.id}:${w.block}:${w.minutes}`))).toEqual([['writing-1:W:45'], ['writing-1:W:45']]);
+    expect(ch(15).review.map((w: any) => `${w.id}:${w.block}:${w.minutes}`)).toEqual(['review-1:R:45']);
+    expect([17].map((n) => ch(n).writing.length + ch(n).review.length)).toEqual([0]);
+  });
+
+  it('chapter 18 is the review chapter: three review sheets, no teaching content of its own, linked to the Kata-Kata c18 pack and to Stage 2', () => {
+    const g = ch(18);
+    expect(g.kind).toBe('review');
+    expect(g.stage).toBe('stage2');
+    for (const k of ['grammar', 'examples', 'drills', 'conversations', 'listening', 'reading', 'tests']) expect(g[k], k).toBeUndefined();
+    expect(g.review.map((x: any) => x.id)).toEqual(['review-18a', 'review-18b', 'review-18e']);
+    expect(guruCounts(g)).toMatchObject({ plan_blocks: 5, plan_steps: 19, review_blocks: 3, fast_core_words: 20 });
+    const pack: any = packs.find((p: any) => p.kind === 'kelas' && p.chapter === 18);
+    expect(g.review_pack.frames).toEqual(pack.frames.map((f: any) => f.id));
+    expect(g.review_pack.lines).toHaveLength(22);
+    expect(g.review_pack.cards).toEqual(pack.sedia_kelas.cards);
+    expect(g.fast.core).toEqual(pack.sedia_kelas.cards);
+    for (const b of g.plan.blocks) expect(b.minutes).toBe(45);
+    // blocks C and D lead to the stage entry
+    const stageSteps = g.plan.blocks.flatMap((b: any) => b.steps.filter((x: any) => x.stage));
+    expect(stageSteps.map((x: any) => `${x.stage}/${x.stage_section}`)).toEqual(['stage2/test', 'stage2/test', 'stage2/test', 'stage2/sheet', 'stage2/test']);
+    expect(sectionsOf(g as GuruChapter)).toEqual(['plan', 'test', 'fast']);
+  });
+
+  it('a chapter file without kind review needs its teaching content; a review chapter needs its stage and pack, and they must match', () => {
+    const base = () => JSON.parse(JSON.stringify(ch(18)));
+    let g = base();
+    g.review_pack.cards.pop();
+    expect(errorsFor(g).join('\n')).toMatch(/review_pack\.cards does not match the Kelas pack of chapter 18/);
+    g = base();
+    g.review_pack.frames = ['ms-c18-f01'];
+    expect(errorsFor(g).join('\n')).toMatch(/review_pack\.frames does not match/);
+    g = base();
+    delete g.review_pack;
+    expect(errorsFor(g).join('\n')).toMatch(/a review chapter needs review_pack/);
+    g = base();
+    delete g.kind;
+    expect(errorsFor(g).join('\n')).toMatch(/schema/);
+    g = JSON.parse(JSON.stringify(ch(17)));
+    g.stage = 'stage2';
+    expect(errorsFor(g).join('\n')).toMatch(/only a review chapter has stage and review_pack/);
+    g = base();
+    g.plan.blocks[2].steps[0].stage = 'stage9';
+    expect(errorsFor(g).join('\n')).toMatch(/names stage stage9, which has no file/);
+  });
+
+  it('chapter 17 passes the four new register pairs (kesian, makin, mak, ngantuk): it uses none, and a bare spoken form fails there', () => {
+    expect(errorsFor(JSON.parse(JSON.stringify(ch(17))))).toEqual([]);
+    expect(JSON.stringify(ch(17))).not.toMatch(/\b(kesian|makin|mak|ngantuk)\b/i);
+    for (const [spoken, standard] of [['kesian', 'kasihan'], ['makin', 'semakin'], ['mak', 'emak'], ['ngantuk', 'mengantuk']]) {
+      const g = JSON.parse(JSON.stringify(ch(17)));
+      g.examples.groups[0].items[0].ms = `Saya ${spoken} dia.`;
+      expect(errorsFor(g).join('\n'), spoken).toMatch(new RegExp(`register[^\\n]*${spoken}|${spoken}[^\\n]*${standard}`));
+    }
+  });
+});
+
+describe('Guru Stage 2 (content/guru/ms/stage2.json)', () => {
+  const stages = loadStageFiles();
+  const st2 = () => JSON.parse(JSON.stringify(stages.find((x: any) => x.stage === 2)));
+  const stageErrors = (g: any) => checkGuru(packs, { stages: [g] }).errors;
+
+  it('passes the schema, links, marks, parallel-versions, compulsory-pair, item-map and Malay checks (at chapter 18)', () => {
+    expect(stageErrors(st2())).toEqual([]);
+  });
+
+  it('holds two parallel versions of 27 items, the scripts, the administration sheet and the record, shown after chapter 18', () => {
+    const g = st2();
+    expect(g.after_chapter).toBe(18);
+    expect(g.review).toBeUndefined();
+    expect(g.review_chapter).toEqual({ chapter: 18, components: ['review-18a', 'review-18b', 'review-18e'] });
+    expect(g.test.minutes).toEqual({ listening: 12, reading: 15, writing: 18, speaking: 7 });
+    for (const v of g.test.versions) {
+      expect(v.papers.map((p: any) => p.sub_type)).toEqual(['listening', 'reading', 'writing', 'speaking']);
+      const items = v.papers.flatMap((p: any) => p.parts.flatMap((x: any) => x.items));
+      expect(items.length).toBe(27);
+      expect(items.filter((i: any) => i.compulsory).map((i: any) => `${i.id.slice(2)}:${i.compulsory}`)).toEqual(['S2.1:request', 'S2.2:request', 'S2.3:mishap', 'S2.4:mishap']);
+      for (const p of v.papers.filter((x: any) => x.sub_type !== 'speaking')) expect(p.parts.flatMap((x: any) => x.items).reduce((n: number, i: any) => n + i.marks, 0)).toBe(20);
+      for (const i of items) expect(i.frames?.length, i.id).toBeGreaterThan(0);
+    }
+    expect(g.record).toMatchObject({ cefr: 'A2', completion: { label: 'Malay A2 · Stage 2 complete' }, hours: { total_blocks: 67, total_hours: 50.25 }, carry_forward: { chapters: [16, 17] } });
+    expect(stageSectionsOf(g as GuruStage)).toEqual(['test', 'scripts', 'sheet', 'record']);
+  });
+
+  it('the pass mark is teacher guidance (48 of 80, at least 10 of 20 in each section), not a gate', () => {
+    const g = st2();
+    expect(g.test.pass).toMatchObject({ total: 48, section: 10 });
+    expect(g.test.pass.status.en).toMatch(/not a gate/);
+  });
+
+  it('is linked both ways with chapter 18, and follows it in the teaching order', () => {
+    const chapters = files.map((f: any) => f) as GuruChapter[];
+    const seq = guruSequence(chapters, stages as GuruStage[]);
+    const at = seq.findIndex((x) => x.kind === 'stage' && x.stage.stage === 2);
+    expect(seq[at - 1]).toMatchObject({ kind: 'chapter', chapter: { chapter: 18 } });
+    let g = st2();
+    g.review_chapter.components[2] = 'review-18z';
+    expect(checkGuru(packs, { stages: [g] }).errors.join('\n')).toMatch(/review component review-18z is not in chapter 18/);
+  });
+
+  it('blocks a missing compulsory card, an item map that does not match and a version that is not parallel', () => {
+    let g = st2();
+    g.test.versions[0].papers[3].parts[1].items[0].compulsory = 'mishap';
+    expect(stageErrors(g).join('\n')).toMatch(/version A needs 2 compulsory request cards, not 1/);
+    g = st2();
+    g.sheet.sections.find((x: any) => x.heading.en === 'Item map · Version B').lines[1].en = 'B-L1 · 2 · ch 12 · c12-f04';
+    expect(stageErrors(g).join('\n')).toMatch(/the item map of version B does not match its items/);
+    g = st2();
+    g.test.versions[1].papers[1].parts[0].items.pop();
+    expect(stageErrors(g).join('\n')).toMatch(/version B is not parallel to version A/);
+    g = st2();
+    g.test.versions[0].papers[0].parts[0].items[0].frames = ['ms-c12-f99'];
+    expect(stageErrors(g).join('\n')).toMatch(/frame ms-c12-f99 does not exist/);
+    g = st2();
+    g.record.hours.blocks.writing = 3;
+    expect(stageErrors(g).join('\n')).toMatch(/the hours check says 3 writing blocks, the chapter files have 4/);
+    g = st2();
+    g.record.hours.total_blocks = 66;
+    expect(stageErrors(g).join('\n')).toMatch(/hours check blocks add up to 67, not 66/);
   });
 });

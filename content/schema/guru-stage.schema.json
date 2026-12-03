@@ -17,7 +17,6 @@
     "source",
     "title",
     "goal",
-    "review",
     "test",
     "sheet",
     "record"
@@ -102,6 +101,29 @@
     "review": {
       "$ref": "#/$defs/sheet"
     },
+    "review_chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chapter",
+        "components"
+      ],
+      "description": "When the stage's review is a chapter of its own (Stage 2: chapter 18, blocks 18A, 18B and 18E), the chapter and the ids of its review sheets. That chapter file names this stage in `stage`. Exactly one of `review` and `review_chapter` is present. The review chapter has no item in the test.",
+      "properties": {
+        "chapter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 18
+        },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/cid"
+          }
+        }
+      }
+    },
     "test": {
       "type": "object",
       "additionalProperties": false,
@@ -112,8 +134,7 @@
         "marks",
         "minutes",
         "pass",
-        "versions",
-        "compulsory_chapter"
+        "versions"
       ],
       "properties": {
         "id": {
@@ -231,6 +252,37 @@
           "minimum": 1,
           "maximum": 18,
           "description": "The chapter every version must test in two places: one compulsory comparison item and one compulsory card (Stage 1: chapter 6, comparing)."
+        },
+        "compulsory_kinds": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Stage 2: the compulsory cards, in pairs. Each version must have exactly `items` cards flagged with `kind`, all testing `chapter`; the examiner uses one of each pair. Used instead of compulsory_chapter.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "chapter",
+              "items"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "request",
+                  "mishap"
+                ]
+              },
+              "chapter": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 18
+              },
+              "items": {
+                "type": "integer",
+                "minimum": 2
+              }
+            }
+          }
         }
       }
     },
@@ -298,6 +350,63 @@
             "draft",
             "reviewed"
           ]
+        },
+        "hours": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "blocks",
+            "total_blocks",
+            "block_minutes",
+            "total_hours",
+            "note"
+          ],
+          "description": "The stage's hours check: the blocks by kind add up to total_blocks, and total_blocks × block_minutes ÷ 60 is total_hours.",
+          "properties": {
+            "blocks": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "total_blocks": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "block_minutes": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "total_hours": {
+              "type": "number"
+            },
+            "note": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "carry_forward": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "chapters",
+            "note"
+          ],
+          "description": "Chapters whose last spaced return falls after this stage (Stage 2: chapters 16 and 17, back in Stage 3).",
+          "properties": {
+            "chapters": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 18
+              }
+            },
+            "note": {
+              "$ref": "#/$defs/text"
+            }
+          }
         }
       }
     }
@@ -565,9 +674,19 @@
         "compulsory": {
           "enum": [
             "comparison",
-            "card"
+            "card",
+            "request",
+            "mishap"
           ],
-          "description": "Chapter 6 (comparing) is compulsory in both versions: one listening item and speaking card 2."
+          "description": "Stage 1: chapter 6 (comparing) is compulsory in both versions: one listening item and speaking card 2. Stage 2: one request card (chapter 12) and one mishap card (chapter 16) are always used, each from a pair."
+        },
+        "frames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ms-c\\d\\d-f\\d\\d$"
+          },
+          "description": "Kata-Kata frames the item tests (Stage 2 item maps list them)."
         }
       }
     }

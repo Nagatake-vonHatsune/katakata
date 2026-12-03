@@ -1,0 +1,2823 @@
+{
+  "schema": "katakata.guru.stage/1",
+  "lang": "ms",
+  "id": "stage2",
+  "stage": 2,
+  "after_chapter": 18,
+  "chapters": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/stage2.py",
+      "suite/stage2_test_a.py",
+      "suite/stage2_test_b.py"
+    ],
+    "note": "Ported 3 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c14-c18-port.md)."
+  },
+  "title": {
+    "en": "Stage 2 · A2 test"
+  },
+  "goal": {
+    "en": "I can run the A2 stage test that closes Stage 2 (chapters 10 to 17) and the review chapter 18 that leads up to it, and tell each learner which can-do goals to revisit.",
+    "ja": "第2段階（第10〜17章）を締めくくる A2 段階テストと、その前の復習の第18章を実施し、学習者ごとに見直す「できること」を伝えられる。"
+  },
+  "review_chapter": {
+    "chapter": 18,
+    "components": [
+      "review-18a",
+      "review-18b",
+      "review-18e"
+    ]
+  },
+  "test": {
+    "id": "a2-test",
+    "title": {
+      "en": "A2 stage test"
+    },
+    "cefr": "A2",
+    "marks": {
+      "section": 20,
+      "total": 80
+    },
+    "minutes": {
+      "listening": 12,
+      "reading": 15,
+      "writing": 18,
+      "speaking": 7
+    },
+    "pass": {
+      "total": 48,
+      "section": 10,
+      "status": {
+        "en": "Sam's decision A1 of 13 Nov 2026 (the Stage 1 rule carried over: 60 per cent overall, half of each section); the charter gives no A2 rule, and it is not taken from a JF, Irodori or CEFR document. Teacher guidance shown with the test, not a gate: nothing in Kata-Kata checks it or records a result (Sam, 30 Nov 2026).",
+        "ja": "Samの決定 A1（2026年11月13日、第1段階の基準を引き継いだもの：全体の60％、各セクションの半分）です。憲章に A2 の基準はなく、JF・いろどり・CEFRの基準でもありません。テストに添える先生用の目安で、関門ではありません。Kata-Kata は確認も記録もしません（Sam、2026年11月30日）。"
+      }
+    },
+    "compulsory_kinds": [
+      {
+        "kind": "request",
+        "chapter": 12,
+        "items": 2
+      },
+      {
+        "kind": "mishap",
+        "chapter": 16,
+        "items": 2
+      }
+    ],
+    "versions": [
+      {
+        "id": "A",
+        "papers": [
+          {
+            "id": "a-listening",
+            "sub_type": "listening",
+            "title": {
+              "en": "A2 stage test · Version A · Listening"
+            },
+            "minutes": 12,
+            "marks": 20,
+            "goal": {
+              "en": "I can understand announcements and everyday conversations about routines, office tasks, parcels, clinics, mishaps and invitations, and note the facts I need.",
+              "ja": "日課、職場の作業、荷物、クリニック、トラブル、招待についてのお知らせや日常会話を聞いて分かり、必要な情報を書き取れる。"
+            },
+            "explain": {
+              "en": "The listening paper of the A2 stage test (block 18C). The teacher reads each script twice; the scripts are in the teacher key.",
+              "ja": "A2 段階テストの聞く問題です（ブロック18C）。先生が台本を2回読みます。台本は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version A. Answer in English or Japanese unless a question asks for Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンA。マレー語で書くよう指示がある問題以外は、英語か日本語で答えます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "12 minutes, 20 marks. The teacher reads each text twice. Read the questions first.",
+                "ja": "12分、20点。先生が各文を2回読みます。先に質問を読みましょう。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "task-1",
+                "title": {
+                  "en": "Two announcements",
+                  "ja": "二つのお知らせ"
+                },
+                "context": {
+                  "en": "You hear an announcement from the management office of your condominium, then one at a clinic.",
+                  "ja": "コンドミニアムの管理事務所のお知らせと、クリニックのお知らせを聞きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Management office",
+                    "ms": "Selamat pagi. Ini pengumuman daripada pejabat pengurusan. Esok air akan dipotong dari pukul sepuluh pagi hingga pukul dua petang, kerana juruteknik akan membaiki paip di Blok B."
+                  },
+                  {
+                    "speaker": "Clinic",
+                    "ms": "Selamat petang. Klinik ini dibuka hingga pukul sembilan malam. Kalau ini kali pertama anda di sini, anda perlu mendaftar di kaunter dulu. Tidak dibenarkan makan di bilik menunggu."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "A-L1",
+                    "prompt": {
+                      "en": "When is the water off tomorrow, and why?",
+                      "ja": "明日、水が止まるのは何時から何時までですか。理由は何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "from ten in the morning until two in the afternoon (1); a technician will repair the pipes in Block B (1)",
+                    "frames": [
+                      "ms-c12-f04"
+                    ],
+                    "cards": [
+                      "ms-d-dapur-masak-08",
+                      "ms-c12-036",
+                      "ms-c12-026",
+                      "ms-c12-037",
+                      "ms-c05-064"
+                    ]
+                  },
+                  {
+                    "id": "A-L2",
+                    "prompt": {
+                      "en": "What must a first-time patient do first? What is not allowed in the waiting room?",
+                      "ja": "初めての人はまず何をしなければなりませんか。待合室で禁止されていることは何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "register at the counter (1); eating (1)",
+                    "frames": [
+                      "ms-c13-f03",
+                      "ms-c13-f05"
+                    ],
+                    "cards": [
+                      "ms-c13-001",
+                      "ms-c13-025",
+                      "ms-c13-004",
+                      "ms-c11-019",
+                      "ms-c06-036"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-2",
+                "title": {
+                  "en": "A new colleague",
+                  "ja": "新しい同僚"
+                },
+                "context": {
+                  "en": "«Encik» Tanaka meets a new colleague in the office pantry.",
+                  "ja": "田中さんが事務所の給湯室で新しい同僚に会います。"
+                },
+                "script": [
+                  {
+                    "speaker": "Farah",
+                    "ms": "Selamat pagi. Saya Farah. Saya baru bekerja di sini."
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Selamat datang, Cik Farah! Cik berasal dari mana?"
+                  },
+                  {
+                    "speaker": "Farah",
+                    "ms": "Saya berasal dari Ipoh, tetapi sekarang saya tinggal di Subang Jaya. Setiap pagi saya bertolak pukul tujuh."
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Pada hujung minggu cik suka buat apa?"
+                  },
+                  {
+                    "speaker": "Farah",
+                    "ms": "Saya suka berenang. Pada hari Ahad saya berbasikal di taman."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "A-L3",
+                    "prompt": {
+                      "en": "Where is she from, and where does she live now?",
+                      "ja": "女性の出身はどこですか。今はどこに住んでいますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      10
+                    ],
+                    "answer": "from Ipoh («berasal dari Ipoh») (1); in Subang Jaya (1)",
+                    "frames": [
+                      "ms-c10-f05"
+                    ],
+                    "cards": [
+                      "ms-c10-024",
+                      "ms-c02-036"
+                    ]
+                  },
+                  {
+                    "id": "A-L4",
+                    "prompt": {
+                      "en": "What time does she set off every morning? What does she do on Sundays?",
+                      "ja": "毎朝何時に出発しますか。日曜日には何をしますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      10
+                    ],
+                    "answer": "at seven («bertolak pukul tujuh») (1); she cycles in the park («berbasikal di taman») (1)",
+                    "frames": [
+                      "ms-c10-f01",
+                      "ms-c10-f03"
+                    ],
+                    "cards": [
+                      "ms-c10-020",
+                      "ms-c10-009",
+                      "ms-c10-043"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-3",
+                "title": {
+                  "en": "Who did what?",
+                  "ja": "誰が何をした？"
+                },
+                "context": {
+                  "en": "«Puan» Aini asks «Encik» Tanaka about a draft.",
+                  "ja": "アイニさんが田中さんに下書きについてたずねます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Aini",
+                    "ms": "Encik Tanaka, siapa yang menulis draf ini?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Encik Rahman yang menulis draf itu. Cik Mei Ling sedang menyemak draf itu sekarang."
+                  },
+                  {
+                    "speaker": "Aini",
+                    "ms": "Bila draf itu dihantar kepada pengurus?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Draf itu akan dihantar oleh Cik Mei Ling petang ini. Tarikh akhir hari Khamis."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "A-L5",
+                    "prompt": {
+                      "en": "Who wrote the draft, and who is checking it now?",
+                      "ja": "下書きを書いたのは誰ですか。今、確認しているのは誰ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11
+                    ],
+                    "answer": "«Encik» Rahman (1); «Cik» Mei Ling (1)",
+                    "frames": [
+                      "ms-c11-f03",
+                      "ms-c11-f05"
+                    ],
+                    "cards": [
+                      "ms-c11-003",
+                      "ms-c11-025",
+                      "ms-c11-034"
+                    ]
+                  },
+                  {
+                    "id": "A-L6",
+                    "prompt": {
+                      "en": "When will the draft be sent to the manager, and when is the deadline?",
+                      "ja": "下書きはいつマネージャーに送られますか。締め切りはいつですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11
+                    ],
+                    "answer": "this afternoon (1); Thursday («tarikh akhir hari Khamis») (1)",
+                    "frames": [
+                      "ms-c11-f02"
+                    ],
+                    "cards": [
+                      "ms-c09-014",
+                      "ms-c09-001",
+                      "ms-c11-036"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-4",
+                "title": {
+                  "en": "At the guardhouse",
+                  "ja": "守衛所で"
+                },
+                "context": {
+                  "en": "«Encik» Tanaka goes to the condominium guardhouse for a parcel.",
+                  "ja": "田中さんがコンドミニアムの守衛所へ荷物を取りに行きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Selamat petang. Saya mahu ambil bungkusan. Sudah sampai?"
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Sudah. Ada dua kotak. Encik tinggal di unit berapa?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Blok B, unit 12-3."
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Kotak besar ini untuk encik. Kotak kecil itu untuk unit 12-5. Boleh tunjukkan mesej encik?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Maaf, telefon saya tertinggal di pejabat."
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Tidak mengapa. Nama encik ada pada label kotak ini."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "A-L7",
+                    "prompt": {
+                      "en": "How many boxes are there, and which one is his?",
+                      "ja": "箱はいくつありますか。田中さんのはどれですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12
+                    ],
+                    "answer": "two (1); the big box (1)",
+                    "frames": [
+                      "ms-c12-f03"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c08-020",
+                      "ms-c12-014"
+                    ]
+                  },
+                  {
+                    "id": "A-L8",
+                    "prompt": {
+                      "en": "Why can he not show the message? What does the guard check instead?",
+                      "ja": "なぜメッセージを見せられないのですか。守衛は代わりに何を確かめますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      16,
+                      12
+                    ],
+                    "answer": "he left his phone at the office («tertinggal di pejabat») (1); his name on the label (1)",
+                    "frames": [
+                      "ms-c12-f02",
+                      "ms-c16-f01"
+                    ],
+                    "cards": [
+                      "ms-c16-002",
+                      "ms-c12-011",
+                      "ms-c12-018"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-5",
+                "title": {
+                  "en": "An invitation",
+                  "ja": "招待"
+                },
+                "context": {
+                  "en": "«Puan» Aini invites «Encik» Tanaka to dinner.",
+                  "ja": "アイニさんが田中さんを夕食に招きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Aini",
+                    "ms": "Encik Tanaka, sudikah encik datang makan malam di rumah saya hari Sabtu?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Terima kasih, puan. Sayangnya hari Sabtu saya tidak lapang, kerana kawan saya datang dari Jepun."
+                  },
+                  {
+                    "speaker": "Aini",
+                    "ms": "Tidak mengapa. Bagaimana kalau hari Ahad, pukul tujuh?"
+                  },
+                  {
+                    "speaker": "Tanaka",
+                    "ms": "Setuju! Hari Ahad, pukul tujuh. Saya bawa kek."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "A-L9",
+                    "prompt": {
+                      "en": "Can he come on Saturday? Why or why not?",
+                      "ja": "土曜日に行けますか。理由は何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17,
+                      14
+                    ],
+                    "answer": "no («Sayangnya … tidak lapang») (1); a friend is coming from Japan (1)",
+                    "frames": [
+                      "ms-c17-f01",
+                      "ms-c17-f02",
+                      "ms-c14-f02"
+                    ],
+                    "cards": [
+                      "ms-c17-005",
+                      "ms-c17-011",
+                      "ms-c17-006",
+                      "ms-c05-064"
+                    ]
+                  },
+                  {
+                    "id": "A-L10",
+                    "prompt": {
+                      "en": "What do they agree on, and what will he bring?",
+                      "ja": "何を決めましたか。田中さんは何を持っていきますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17
+                    ],
+                    "answer": "Sunday at seven (1); a cake (1)",
+                    "frames": [
+                      "ms-c17-f03",
+                      "ms-c17-f04",
+                      "ms-c17-f05"
+                    ],
+                    "cards": [
+                      "ms-c17-014",
+                      "ms-c17-007",
+                      "ms-c05-002",
+                      "ms-c07-048"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "a-reading",
+            "sub_type": "reading",
+            "title": {
+              "en": "A2 stage test · Version A · Reading"
+            },
+            "minutes": 15,
+            "marks": 20,
+            "goal": {
+              "en": "I can read a notice, a message, a form, an invitation and a short incident note, and act on them.",
+              "ja": "掲示、メッセージ、届け、招待、短い事故のメモを読んで、その内容どおりに行動できる。"
+            },
+            "explain": {
+              "en": "The reading paper of the A2 stage test (block 18C): a notice, a message, a form, an invitation and an incident note.",
+              "ja": "A2 段階テストの読む問題です（ブロック18C）：掲示、メッセージ、届け、招待、事故のメモ。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version A. Answer in English or Japanese unless a question asks for Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンA。マレー語で書くよう指示がある問題以外は、英語か日本語で答えます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "15 minutes, 20 marks.",
+                "ja": "15分、20点。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "A notice at a panel clinic",
+                  "ja": "パネルクリニックの掲示"
+                },
+                "lines": [
+                  "A fictional notice:",
+                  "«KLINIK PANEL · PERHATIAN»",
+                  "«Kalau ini kali pertama anda di sini, anda wajib mendaftar di kaunter.»",
+                  "«Borang kesihatan wajib diisi.»",
+                  "«Tidak dibenarkan makan dan minum di bilik menunggu.»",
+                  "«Klinik dibuka dari pukul lapan pagi hingga pukul sepuluh malam. Pada hari Ahad, klinik ditutup.»"
+                ],
+                "items": [
+                  {
+                    "id": "A-R1",
+                    "prompt": {
+                      "en": "It is your first visit. What must you do at the counter, and what must you fill in?",
+                      "ja": "初めての来院です。受付で何をしなければなりませんか。何に記入しなければなりませんか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "register («mendaftar») (1); the health form («borang kesihatan») (1)",
+                    "frames": [
+                      "ms-c13-f06"
+                    ],
+                    "cards": [
+                      "ms-c13-003",
+                      "ms-c13-025",
+                      "ms-d-bank-pos-02",
+                      "ms-c13-014",
+                      "ms-d-bank-pos-03"
+                    ]
+                  },
+                  {
+                    "id": "A-R2",
+                    "prompt": {
+                      "en": "It is Sunday evening. Can you see a doctor here? Where are food and drink not allowed?",
+                      "ja": "日曜日の夜です。ここで診てもらえますか。飲食が禁止されているのはどこですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "no, the clinic is closed on Sunday (1); in the waiting room (1)",
+                    "frames": [
+                      "ms-c13-f05"
+                    ],
+                    "cards": [
+                      "ms-c13-004",
+                      "ms-c09-012",
+                      "ms-c11-019",
+                      "ms-c06-036"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "A message from the management office",
+                  "ja": "管理事務所からのメッセージ"
+                },
+                "lines": [
+                  "A fictional WhatsApp message:",
+                  "«Selamat pagi, Encik Tanaka. Bungkusan encik sudah sampai di pondok pengawal. Label bungkusan itu koyak, jadi sila bawa mesej ini. Juruteknik akan datang ke unit encik esok pukul sepuluh pagi untuk membaiki paip yang rosak. Kalau encik tidak ada di rumah, sila tinggalkan kunci di pejabat pengurusan. Terima kasih. Pejabat Pengurusan»"
+                ],
+                "items": [
+                  {
+                    "id": "A-R3",
+                    "prompt": {
+                      "en": "Where is your parcel? What must you bring, and why?",
+                      "ja": "荷物はどこにありますか。何を持っていく必要がありますか。なぜですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "at the guardhouse («pondok pengawal») (1); this message, because the label is torn (1)",
+                    "frames": [
+                      "ms-c12-f03"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c12-016",
+                      "ms-c12-022",
+                      "ms-c14-017"
+                    ]
+                  },
+                  {
+                    "id": "A-R4",
+                    "prompt": {
+                      "en": "When will the technician come, and what will he do? What do you do if you are out?",
+                      "ja": "技術者はいつ来て、何をしますか。留守のときはどうしますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "tomorrow at ten in the morning, to repair the broken pipe (1); leave the key at the management office (1)",
+                    "frames": [
+                      "ms-c12-f04",
+                      "ms-c14-f01"
+                    ],
+                    "cards": [
+                      "ms-c12-036",
+                      "ms-c12-026",
+                      "ms-c07-048",
+                      "ms-c13-029"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-3",
+                "title": {
+                  "en": "A lost-property form",
+                  "ja": "遺失物の届け"
+                },
+                "lines": [
+                  "A fictional lost-property form at a station counter:",
+                  "«Barang: beg tangan. Ciri: berwarna biru, kulit, ada zip dan dua poket. Bentuk: segi empat, seperti kotak kecil. Hilang di: kereta api, pukul enam petang.»",
+                  "Three bags at the counter:",
+                  "«Beg A: beg tangan merah yang ada tali panjang.»",
+                  "«Beg B: beg tangan biru yang ada zip dan dua poket.»",
+                  "«Beg C: beg besar berwarna biru yang ada zip.»"
+                ],
+                "items": [
+                  {
+                    "id": "A-R5",
+                    "prompt": {
+                      "en": "Which bag, A, B or C, is the one on the form?",
+                      "ja": "届けのかばんはA・B・Cのどれですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      15
+                    ],
+                    "answer": "B (2: the handbag that is blue and has a zip and two pockets)",
+                    "frames": [
+                      "ms-c15-f01",
+                      "ms-c15-f04",
+                      "ms-c15-f05"
+                    ],
+                    "cards": [
+                      "ms-c05-004",
+                      "ms-c15-021",
+                      "ms-c15-007",
+                      "ms-c15-013"
+                    ]
+                  },
+                  {
+                    "id": "A-R6",
+                    "prompt": {
+                      "en": "Where and when was the bag lost? What shape is it?",
+                      "ja": "かばんはどこで、何時になくなりましたか。形はどうですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      15
+                    ],
+                    "answer": "on the train, at six in the evening (1); square, like a small box (1)",
+                    "frames": [
+                      "ms-c15-f02",
+                      "ms-c15-f06"
+                    ],
+                    "cards": [
+                      "ms-c15-001",
+                      "ms-c15-010",
+                      "ms-c15-012",
+                      "ms-c15-014"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-4",
+                "title": {
+                  "en": "An invitation and a reply",
+                  "ja": "招待と返事"
+                },
+                "lines": [
+                  "A fictional invitation and reply by email:",
+                  "«Jemputan makan malam pejabat: hari Jumaat, pukul tujuh malam, di kafe Sakura. Bos belanja. Sila balas sebelum hari Rabu. Puan Aini»",
+                  "«Terima kasih atas jemputan puan. Sayangnya hari Jumaat saya tidak lapang, kerana saya ada kelas. Bagaimana kalau kita makan tengah hari pada hari Isnin? Mei Ling»"
+                ],
+                "items": [
+                  {
+                    "id": "A-R7",
+                    "prompt": {
+                      "en": "When and where is the dinner? Who pays?",
+                      "ja": "夕食会はいつ、どこですか。誰が払いますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17
+                    ],
+                    "answer": "Friday at seven in the evening, at the Sakura café (1); the boss («Bos belanja») (1)",
+                    "frames": [
+                      "ms-c17-f01"
+                    ],
+                    "cards": [
+                      "ms-c17-021",
+                      "ms-c17-017",
+                      "ms-c17-025"
+                    ]
+                  },
+                  {
+                    "id": "A-R8",
+                    "prompt": {
+                      "en": "Does Mei Ling accept? Why or why not? What does she suggest?",
+                      "ja": "メイリンさんは受けますか。理由は何ですか。何を提案していますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17,
+                      14
+                    ],
+                    "answer": "no, because she has a class («kerana saya ada kelas») (1); lunch together on Monday (1)",
+                    "frames": [
+                      "ms-c17-f02",
+                      "ms-c17-f03",
+                      "ms-c14-f02"
+                    ],
+                    "cards": [
+                      "ms-c17-011",
+                      "ms-c17-006",
+                      "ms-c05-064",
+                      "ms-c05-002",
+                      "ms-c07-048"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-5",
+                "title": {
+                  "en": "A note about a small accident",
+                  "ja": "小さな事故のメモ"
+                },
+                "lines": [
+                  "A fictional note on the office board:",
+                  "«Pagi tadi air kopi tertumpah di meja Encik Rahman. Cawan itu terjatuh ke lantai dan pecah. Lantai itu sudah dicuci oleh Cik Mei Ling, tetapi lantai masih licin. Sila hati-hati. Encik Rahman tidak apa-apa.»"
+                ],
+                "items": [
+                  {
+                    "id": "A-R9",
+                    "prompt": {
+                      "en": "What happened to the coffee, and to the cup?",
+                      "ja": "コーヒーとカップはどうなりましたか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "it spilt on «Encik» Rahman's desk («tertumpah di meja») (1); it fell to the floor and broke (1)",
+                    "frames": [
+                      "ms-c16-f03"
+                    ],
+                    "cards": [
+                      "ms-c16-007",
+                      "ms-c16-001",
+                      "ms-c16-021"
+                    ]
+                  },
+                  {
+                    "id": "A-R10",
+                    "prompt": {
+                      "en": "Who cleaned the floor? Is the floor safe now?",
+                      "ja": "床を拭いたのは誰ですか。床はもう安全ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11,
+                      16
+                    ],
+                    "answer": "«Cik» Mei Ling («dicuci oleh Cik Mei Ling») (1); no, it is still slippery (1)",
+                    "frames": [
+                      "ms-c11-f02"
+                    ],
+                    "cards": [
+                      "ms-c09-018",
+                      "ms-c09-001",
+                      "ms-c16-020"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "a-writing",
+            "sub_type": "writing",
+            "title": {
+              "en": "A2 stage test · Version A · Writing"
+            },
+            "minutes": 18,
+            "marks": 20,
+            "goal": {
+              "en": "I can fill in a lost-property form and write a short message that explains and rearranges a plan.",
+              "ja": "遺失物の届けに記入し、予定の説明と変更を伝える短いメッセージを書ける。"
+            },
+            "explain": {
+              "en": "The writing paper of the A2 stage test (block 18C): a lost-property form and a message that rearranges a plan. The marking rubric and the accepted variants are in the teacher key.",
+              "ja": "A2 段階テストの書く問題です（ブロック18C）：遺失物の届けと予定変更のメッセージ。採点基準は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version A. Write in Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンA。マレー語で書きます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "18 minutes, 20 marks.",
+                "ja": "18分、20点。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "A lost-property form",
+                  "ja": "遺失物の届け"
+                },
+                "context": {
+                  "en": "You lost something on the way to work. Fill in the station's lost-property form in Malay (fictional). If you prefer, use this card: Kimura Kenji, phone 012-345 6789, a black leather wallet, square, with a zip, brand Sakura, lost on 12 March at about eight in the morning, on the train.",
+                  "ja": "通勤中に物をなくしました。駅の遺失物の届け（架空）をマレー語で記入しましょう。このカードを使ってもかまいません：木村健二、電話 012-345 6789、黒い革の財布、四角、ファスナー付き、ブランドはサクラ、3月12日の朝8時ごろ、電車の中でなくした。"
+                },
+                "lines": [
+                  "«Borang barang hilang»",
+                  "«Nama»",
+                  "«Nombor telefon»",
+                  "«Barang»",
+                  "«Warna»",
+                  "«Bentuk»",
+                  "«Ciri»",
+                  "«Jenama»",
+                  "«Tarikh»",
+                  "«Masa»",
+                  "«Hilang di»"
+                ],
+                "items": [
+                  {
+                    "id": "A-W1",
+                    "prompt": {
+                      "en": "Fill in the ten fields of the form.",
+                      "ja": "届けの10の欄を記入しましょう。"
+                    },
+                    "marks": 10,
+                    "chapters": [
+                      15,
+                      3,
+                      4
+                    ],
+                    "answer": "One mark per field when the answer is true for the learner (or the card) and in Malay where a Malay word is needed; a spelling slip that does not change the word is not penalised; any natural Malaysian answer with the same meaning is accepted. Card answers: 1 «Kimura Kenji»; 2 «012-345 6789»; 3 «dompet»; 4 «hitam»; 5 «segi empat»; 6 «kulit, ada zip» (or «dompet kulit yang ada zip»); 7 «Sakura»; 8 «12 Mac»; 9 «pukul lapan pagi» (or «lebih kurang pukul lapan pagi»); 10 «kereta api» (or «di dalam kereta api»).",
+                    "frames": [
+                      "ms-c15-f04",
+                      "ms-c15-f06"
+                    ],
+                    "cards": [
+                      "ms-c15-018",
+                      "ms-c15-001",
+                      "ms-c05-018",
+                      "ms-c15-010",
+                      "ms-c15-002",
+                      "ms-c15-019",
+                      "ms-c04-061"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "A message to change a plan",
+                  "ja": "予定を変えるメッセージ"
+                },
+                "context": {
+                  "en": "You and two colleagues planned to go hiking on Saturday. Write a WhatsApp message of five to seven sentences to the group: say why you cannot go on Saturday; ask to put the plan off to Sunday; give one condition (if it rains); put the Sunday plan in order (first, then, finally) with a time and a meeting place; and close.",
+                  "ja": "同僚二人と土曜日にハイキングに行く予定でした。グループに WhatsApp のメッセージを5〜7文で書きましょう：土曜日に行けない理由、日曜日への延期の提案、条件を一つ（雨なら）、日曜日の予定を順番に（まず・それから・最後に）時刻と集合場所を入れて、結びのあいさつ。"
+                },
+                "items": [
+                  {
+                    "id": "A-W2",
+                    "prompt": {
+                      "en": "Write the message.",
+                      "ja": "メッセージを書きましょう。"
+                    },
+                    "marks": 10,
+                    "chapters": [
+                      14,
+                      10,
+                      17
+                    ],
+                    "answer": "Content 4: the reason 1; the new day 1; the condition 1; the plan in order with a time and a place 1. Language 4: a reason with «kerana» or «sebab» 1; a condition with «kalau» or «jika» 1; putting off with «tangguhkan» (or «Boleh kita … ke hari Ahad?») 1; the order with «mula-mula», «kemudian» (or «selepas itu») and «akhirnya» 1. Accuracy 2: 2 = Malaysian standard forms, inclusive «kita» for the group and the meaning always clear; 1 = a few slips, the meaning clear; 0 = the meaning often unclear. Accept the natural variants «kalau» / «jika», «kerana» / «sebab», «kemudian» / «selepas itu», «tangguhkan» / «menangguhkan» (after a third-person doer); standard written forms are always right; spoken forms are accepted where the meaning is clear but are not needed. Model: «Selamat petang, semua. Maaf, hari Sabtu saya tidak boleh mendaki kerana saya bekerja. Boleh kita tangguhkan rancangan mendaki ke hari Ahad? Kalau hujan, kita makan di kafe. Mula-mula kita berjumpa di stesen pukul tujuh pagi, kemudian kita mendaki bukit, akhirnya kita makan tengah hari di kafe. Jumpa hari Ahad!»",
+                    "frames": [
+                      "ms-c14-f01",
+                      "ms-c14-f02",
+                      "ms-c14-f06",
+                      "ms-c18-f04"
+                    ],
+                    "cards": [
+                      "ms-c05-064",
+                      "ms-c07-048",
+                      "ms-c14-021",
+                      "ms-c14-009",
+                      "ms-c07-026",
+                      "ms-c14-008"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "a-speaking",
+            "sub_type": "speaking",
+            "title": {
+              "en": "A2 stage test · Version A · Speaking"
+            },
+            "minutes": 7,
+            "marks": 20,
+            "goal": {
+              "en": "I can introduce myself and my working day, answer an invitation, make a request and report a small mishap, including a change of plan.",
+              "ja": "自己紹介と仕事の一日を話し、招待に答え、依頼をし、小さなトラブルを報告でき、予定変更にも対応できる。"
+            },
+            "explain": {
+              "en": "The speaking test of the A2 stage test (block 18D): a self-introduction with an invitation, and a request card and a mishap card. The examiner's lines and the rubric are in the teacher key.",
+              "ja": "A2 段階テストの話す問題です（ブロック18D）：自己紹介と招待への返事、依頼とトラブルのロールカード。試験官の台詞と採点基準は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version A. Speak in Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンA。マレー語で話します。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "About 7 minutes for each learner, 20 marks: the self-introduction and invitation (8) and two role-play cards (6 each). One request card (card 1 or 2) and one mishap card (card 3 or 4) are always used.",
+                "ja": "一人約7分、20点：自己紹介と招待への返事（8点）とロールカード二枚（各6点）。依頼のカード（1か2）とトラブルのカード（3か4）を必ず一枚ずつ使います。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "Part 1 · Self-introduction and an invitation",
+                  "ja": "自己紹介と招待"
+                },
+                "items": [
+                  {
+                    "id": "A-S1",
+                    "prompt": {
+                      "en": "Self-introduction and a working day (about two minutes). Introduce yourself to a new colleague: greet; where you are from and where you work; what you do on a working day, with two times; and one thing you like doing at the weekend. The examiner then asks one question and invites you to something: accept or decline with a reason.",
+                      "ja": "自己紹介と仕事の一日（約2分）。新しい同僚に自己紹介しましょう：あいさつ、出身と勤め先、仕事の日にすること（時刻を二つ入れて）、週末に好きなことを一つ。そのあと試験官が質問を一つして、何かに誘います。理由を言って受けるか断りましょう。"
+                    },
+                    "marks": 8,
+                    "chapters": [
+                      10,
+                      11,
+                      14,
+                      17
+                    ],
+                    "answer": "Content 4: greeting, origin and workplace 1; a working day with two times 1; a weekend activity 1; the follow-up answered in a sentence 1. Language 2: 2 = ber- and meN- verbs right («berasal», «bekerja», «bertolak», «membaca»), «pukul» with the times; 1 = some slips; 0 = mostly single words. Interaction 2: accepts or declines the invitation clearly 1; gives a reason («kerana» / «sebab») or another time 1. ‹lah› and ‹kan› are not needed; a declined invitation with «Sayangnya …» or «Maaf, …» is as good as an accepted one. Model: «Selamat pagi. Saya Kimura. Saya berasal dari Osaka. Saya bekerja di Kuala Lumpur. Setiap pagi saya bertolak pukul tujuh, kemudian saya membaca emel. Mesyuarat bermula pukul sepuluh. Pada hujung minggu saya suka berenang.» Follow-up: «Saya bertolak pukul tujuh.» Invitation: «Terima kasih. Sayangnya hari Jumaat saya tidak lapang, kerana saya ada kelas. Lain kali, ya?» or «Terima kasih, saya akan datang.»",
+                    "frames": [
+                      "ms-c10-f01",
+                      "ms-c10-f05",
+                      "ms-c18-f01",
+                      "ms-c17-f02"
+                    ],
+                    "cards": [
+                      "ms-c10-024",
+                      "ms-c10-001",
+                      "ms-c10-020",
+                      "ms-c17-005",
+                      "ms-c17-011",
+                      "ms-c05-064"
+                    ],
+                    "examiner": [
+                      "«Selamat pagi. Saya Aini. Encik berasal dari mana?» (or «puan», «cik»)",
+                      "Follow-up: «Pukul berapa encik bertolak ke pejabat?»",
+                      "Invitation: «Sudikah encik datang makan malam pejabat hari Jumaat ini?»"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "Part 2 · Role-play cards",
+                  "ja": "ロールカード"
+                },
+                "context": {
+                  "en": "Read your card, then talk with the examiner without a script. The examiner will change one thing.",
+                  "ja": "カードを読み、台本なしで試験官と話します。試験官が途中で一つ変更します。"
+                },
+                "items": [
+                  {
+                    "id": "A-S2.1",
+                    "prompt": {
+                      "en": "Card 1 · A parcel at the guardhouse (request)",
+                      "ja": "カード1・守衛所の荷物（依頼）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      12
+                    ],
+                    "answer": "Task 3: «Saya mahu ambil bungkusan …» with the block and unit 1; asks «Sudah sampai?» and offers the message 1; the request with ‹-kan› («Tolong simpankan …») 1. Language 2: the ‹-kan› request and «Boleh …?» right 2, partly 1. Change of plan 1: gives the unit again and checks the parcel. Model: «Saya mahu ambil bungkusan. Sudah sampai? Saya tinggal di Blok B, unit 12-3. Ini mesej saya. Tolong simpankan bungkusan kecil itu untuk jiran saya.»",
+                    "frames": [
+                      "ms-c12-f01",
+                      "ms-c12-f03",
+                      "ms-c18-f02"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c12-002",
+                      "ms-c12-014"
+                    ],
+                    "examiner": [
+                      "You are the guard: «Selamat petang. Ada apa, encik?»",
+                      "«Ada dua bungkusan. Boleh tunjukkan mesej?»",
+                      "Change of plan: «Maaf, label bungkusan ini koyak. Encik tinggal di unit berapa?» (the learner gives the unit again and asks for the right parcel)"
+                    ],
+                    "title": {
+                      "en": "Card 1 · A parcel at the guardhouse (request)",
+                      "ja": "カード1・守衛所の荷物（依頼）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Say you have come for a parcel and give your block and unit.",
+                        "ja": "荷物を取りに来たと言い、ブロックと部屋番号を伝えましょう。"
+                      },
+                      {
+                        "en": "Ask whether it has arrived and show a message.",
+                        "ja": "届いているかたずね、メッセージを見せましょう。"
+                      },
+                      {
+                        "en": "Ask the guard to keep a second parcel for your neighbour.",
+                        "ja": "もう一つの荷物を隣人のために預かってくれるよう守衛に頼みましょう。"
+                      }
+                    ],
+                    "compulsory": "request"
+                  },
+                  {
+                    "id": "A-S2.2",
+                    "prompt": {
+                      "en": "Card 2 · A leak in the ceiling (request)",
+                      "ja": "カード2・天井の水漏れ（依頼）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "Task 3: «Ada kebocoran di siling dapur saya.» 1; «Boleh hubungi juruteknik?» or «Tolong hubungi …» 1; agrees a day and a time 1. Language 2: the ‹-i› request and the place right 2, partly 1. Change of plan 1: accepts the new day or gives another time with a reason. Model: «Ada kebocoran di siling dapur saya. Boleh hubungi juruteknik? Esok pukul sepuluh, boleh.» After the change: «Hari Khamis boleh. Pukul berapa?»",
+                    "frames": [
+                      "ms-c12-f05",
+                      "ms-c12-f06"
+                    ],
+                    "cards": [
+                      "ms-c12-035",
+                      "ms-c12-038",
+                      "ms-c12-027",
+                      "ms-c12-036"
+                    ],
+                    "examiner": [
+                      "You are the management office: «Pejabat pengurusan. Boleh saya tolong?»",
+                      "«Baik. Juruteknik boleh datang esok pukul sepuluh pagi.»",
+                      "Change of plan: «Maaf, esok juruteknik tidak boleh datang. Bagaimana kalau hari Khamis?» (the learner agrees or gives another time)"
+                    ],
+                    "title": {
+                      "en": "Card 2 · A leak in the ceiling (request)",
+                      "ja": "カード2・天井の水漏れ（依頼）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Report a leak in your kitchen ceiling to the management office.",
+                        "ja": "台所の天井の水漏れを管理事務所に伝えましょう。"
+                      },
+                      {
+                        "en": "Ask them to contact a technician.",
+                        "ja": "技術者に連絡してくれるよう頼みましょう。"
+                      },
+                      {
+                        "en": "Agree a day and a time for the visit.",
+                        "ja": "来てもらう日と時刻を決めましょう。"
+                      }
+                    ],
+                    "compulsory": "request"
+                  },
+                  {
+                    "id": "A-S2.3",
+                    "prompt": {
+                      "en": "Card 3 · Locked out (mishap)",
+                      "ja": "カード3・締め出された（トラブル）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "Task 3: «Pintu saya terkunci.» and the key inside 1; «Maaf, saya terlupa.» or «Kunci saya tertinggal di dalam rumah.» 1; a clear request («Boleh tolong hubungi pejabat pengurusan?») 1. Language 2: accident ‹ter-› forms right 2, partly 1. Change of plan 1: asks another step («Boleh saya pinjam telefon encik?»). Model: «Maaf, pintu saya terkunci. Kunci saya tertinggal di dalam rumah. Saya terlupa. Boleh tolong hubungi pejabat pengurusan?»",
+                    "frames": [
+                      "ms-c16-f01",
+                      "ms-c16-f02",
+                      "ms-c16-f06",
+                      "ms-c18-f06"
+                    ],
+                    "cards": [
+                      "ms-c16-009",
+                      "ms-c16-002",
+                      "ms-c16-003"
+                    ],
+                    "examiner": [
+                      "You are the guard: «Ya, encik? Ada masalah?»",
+                      "«Encik tinggal di unit berapa?»",
+                      "Change of plan: «Maaf, pejabat pengurusan sudah ditutup.» (the learner asks for another step, for example to borrow a phone)"
+                    ],
+                    "title": {
+                      "en": "Card 3 · Locked out (mishap)",
+                      "ja": "カード3・締め出された（トラブル）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Tell the guard that your door is locked and your key is inside.",
+                        "ja": "ドアがロックされて鍵が中にあると守衛に伝えましょう。"
+                      },
+                      {
+                        "en": "Say what happened (you forgot it).",
+                        "ja": "何が起きたか言いましょう（うっかり忘れた）。"
+                      },
+                      {
+                        "en": "Ask for one practical next step.",
+                        "ja": "具体的な次の対応を一つ頼みましょう。"
+                      }
+                    ],
+                    "compulsory": "mishap"
+                  },
+                  {
+                    "id": "A-S2.4",
+                    "prompt": {
+                      "en": "Card 4 · Coffee on a colleague's desk (mishap)",
+                      "ja": "カード4・同僚の机にコーヒー（トラブル）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "Task 3: «Air kopi saya tertumpah di meja encik.» 1; «Maaf, saya tidak sengaja.» 1; offers a step with a first-person form («Saya bersihkan meja ini sekarang.» or «Saya ambil tisu.») 1. Language 2: ‹ter-› and «tidak sengaja» right 2, partly 1. Change of plan 1: asks «Telefon encik tidak apa-apa?» or picks it up. Model: «Maaf, air kopi saya tertumpah di meja encik. Saya tidak sengaja. Saya bersihkan meja ini sekarang.»",
+                    "frames": [
+                      "ms-c16-f03",
+                      "ms-c16-f04"
+                    ],
+                    "cards": [
+                      "ms-c16-007",
+                      "ms-c16-015",
+                      "ms-c16-001"
+                    ],
+                    "examiner": [
+                      "You are the colleague: «Apa yang berlaku?»",
+                      "«Fail saya basah?»",
+                      "Change of plan: «Telefon saya pun terjatuh ke lantai!» (the learner checks and offers help)"
+                    ],
+                    "title": {
+                      "en": "Card 4 · Coffee on a colleague's desk (mishap)",
+                      "ja": "カード4・同僚の机にコーヒー（トラブル）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Tell your colleague what happened: your coffee spilt on his desk by accident.",
+                        "ja": "何が起きたか同僚に言いましょう：あなたのコーヒーが誤って同僚の机にこぼれました。"
+                      },
+                      {
+                        "en": "Apologise.",
+                        "ja": "あやまりましょう。"
+                      },
+                      {
+                        "en": "Offer one thing you will do now.",
+                        "ja": "今からすることを一つ申し出ましょう。"
+                      }
+                    ],
+                    "compulsory": "mishap"
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "papers": [
+          {
+            "id": "b-listening",
+            "sub_type": "listening",
+            "title": {
+              "en": "A2 stage test · Version B · Listening"
+            },
+            "minutes": 12,
+            "marks": 20,
+            "goal": {
+              "en": "I can understand announcements and everyday conversations about routines, office tasks, parcels, clinics, mishaps and invitations, and note the facts I need.",
+              "ja": "日課、職場の作業、荷物、クリニック、トラブル、招待についてのお知らせや日常会話を聞いて分かり、必要な情報を書き取れる。"
+            },
+            "explain": {
+              "en": "The listening paper of the A2 stage test (block 18C). The teacher reads each script twice; the scripts are in the teacher key.",
+              "ja": "A2 段階テストの聞く問題です（ブロック18C）。先生が台本を2回読みます。台本は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version B. Answer in English or Japanese unless a question asks for Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンB。マレー語で書くよう指示がある問題以外は、英語か日本語で答えます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "12 minutes, 20 marks. The teacher reads each text twice. Read the questions first.",
+                "ja": "12分、20点。先生が各文を2回読みます。先に質問を読みましょう。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "task-1",
+                "title": {
+                  "en": "Two announcements",
+                  "ja": "二つのお知らせ"
+                },
+                "context": {
+                  "en": "You hear an announcement in your office building, then one at a clinic.",
+                  "ja": "事務所ビルのお知らせと、クリニックのお知らせを聞きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Building office",
+                    "ms": "Selamat petang, semua. Lif di Blok A rosak. Juruteknik sedang membaiki lif itu, jadi sila guna tangga hingga pukul lima petang."
+                  },
+                  {
+                    "speaker": "Clinic",
+                    "ms": "Perhatian kepada semua. Sila ambil nombor dan tunggu di bilik menunggu. Anda perlu mengisi borang kesihatan dulu. Tidak dibenarkan minum di bilik doktor."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "B-L1",
+                    "prompt": {
+                      "en": "What is wrong in Block A, and what must you use until five?",
+                      "ja": "Aブロックで何が故障していますか。5時まで何を使いますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "the lift is broken; a technician is repairing it (1); the stairs, until five in the afternoon (1)",
+                    "frames": [
+                      "ms-c12-f04"
+                    ],
+                    "cards": [
+                      "ms-d-telefon-baru-11",
+                      "ms-c12-036",
+                      "ms-c12-026",
+                      "ms-c14-017",
+                      "ms-c07-064"
+                    ]
+                  },
+                  {
+                    "id": "B-L2",
+                    "prompt": {
+                      "en": "What must you fill in first? What is not allowed in the doctor's room?",
+                      "ja": "まず何に記入しなければなりませんか。診察室で禁止されていることは何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "the health form («borang kesihatan») (1); drinking (1)",
+                    "frames": [
+                      "ms-c13-f03",
+                      "ms-c13-f05"
+                    ],
+                    "cards": [
+                      "ms-c13-001",
+                      "ms-c11-028",
+                      "ms-d-bank-pos-02",
+                      "ms-c13-004"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-2",
+                "title": {
+                  "en": "A new neighbour",
+                  "ja": "新しい隣人"
+                },
+                "context": {
+                  "en": "«Encik» Kimura meets a new neighbour at the lift.",
+                  "ja": "木村さんがエレベーターの前で新しい隣人に会います。"
+                },
+                "script": [
+                  {
+                    "speaker": "Hafiz",
+                    "ms": "Selamat pagi. Nama saya Hafiz. Saya baru berpindah ke unit 9-2."
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Selamat berkenalan, Encik Hafiz! Encik berasal dari mana?"
+                  },
+                  {
+                    "speaker": "Hafiz",
+                    "ms": "Saya berasal dari Penang. Saya bekerja di sebuah bank di Bangsar. Setiap pagi saya bertolak pukul lapan."
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Pada hujung minggu encik suka buat apa?"
+                  },
+                  {
+                    "speaker": "Hafiz",
+                    "ms": "Saya suka bermain badminton. Pada hari Sabtu saya berlari di taman."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "B-L3",
+                    "prompt": {
+                      "en": "Where is he from, and where does he work?",
+                      "ja": "男性の出身はどこですか。どこで働いていますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      10
+                    ],
+                    "answer": "from Penang («berasal dari Penang») (1); at a bank in Bangsar (1)",
+                    "frames": [
+                      "ms-c10-f05"
+                    ],
+                    "cards": [
+                      "ms-c10-024",
+                      "ms-c10-001"
+                    ]
+                  },
+                  {
+                    "id": "B-L4",
+                    "prompt": {
+                      "en": "What time does he set off every morning? What does he do on Saturdays?",
+                      "ja": "毎朝何時に出発しますか。土曜日には何をしますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      10
+                    ],
+                    "answer": "at eight («bertolak pukul lapan») (1); he runs in the park («berlari di taman») (1)",
+                    "frames": [
+                      "ms-c10-f01",
+                      "ms-c10-f03"
+                    ],
+                    "cards": [
+                      "ms-c10-020",
+                      "ms-c10-008",
+                      "ms-c10-043"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-3",
+                "title": {
+                  "en": "Who did what?",
+                  "ja": "誰が何をした？"
+                },
+                "context": {
+                  "en": "«Puan» Aini asks «Encik» Kimura about some slides.",
+                  "ja": "アイニさんが木村さんにスライドについてたずねます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Aini",
+                    "ms": "Encik Kimura, siapa yang membuat slaid ini?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Cik Devi yang membuat slaid itu. Encik Lim sedang membaca slaid itu sekarang."
+                  },
+                  {
+                    "speaker": "Aini",
+                    "ms": "Bila slaid itu dihantar kepada bos?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Slaid itu akan dihantar oleh Encik Lim esok pagi. Tarikh akhir hari Jumaat."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "B-L5",
+                    "prompt": {
+                      "en": "Who made the slides, and who is reading them now?",
+                      "ja": "スライドを作ったのは誰ですか。今、読んでいるのは誰ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11
+                    ],
+                    "answer": "«Cik» Devi (1); «Encik» Lim (1)",
+                    "frames": [
+                      "ms-c11-f03",
+                      "ms-c11-f05"
+                    ],
+                    "cards": [
+                      "ms-c11-006",
+                      "ms-c11-002",
+                      "ms-c11-035"
+                    ]
+                  },
+                  {
+                    "id": "B-L6",
+                    "prompt": {
+                      "en": "When will the slides be sent to the boss, and when is the deadline?",
+                      "ja": "スライドはいつ上司に送られますか。締め切りはいつですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11
+                    ],
+                    "answer": "tomorrow morning (1); Friday («tarikh akhir hari Jumaat») (1)",
+                    "frames": [
+                      "ms-c11-f02"
+                    ],
+                    "cards": [
+                      "ms-c09-014",
+                      "ms-c09-001",
+                      "ms-c11-036"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-4",
+                "title": {
+                  "en": "At the guardhouse",
+                  "ja": "守衛所で"
+                },
+                "context": {
+                  "en": "«Encik» Kimura goes to the guardhouse for a parcel.",
+                  "ja": "木村さんが守衛所へ荷物を取りに行きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Selamat malam. Saya mahu ambil bungkusan. Sudah sampai?"
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Sudah. Ada tiga bungkusan. Encik tinggal di unit berapa?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Blok C, unit 7-4."
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Bungkusan kecil ini untuk encik. Dua bungkusan besar itu untuk unit 7-1. Boleh tunjukkan mesej encik?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Maaf, saya terlupa nombor penjejakan itu."
+                  },
+                  {
+                    "speaker": "Guard",
+                    "ms": "Tidak mengapa. Nama dan nombor unit encik ada pada label bungkusan ini."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "B-L7",
+                    "prompt": {
+                      "en": "How many parcels are there, and which one is his?",
+                      "ja": "荷物はいくつありますか。木村さんのはどれですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12
+                    ],
+                    "answer": "three (1); the small parcel (1)",
+                    "frames": [
+                      "ms-c12-f03"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c12-014"
+                    ]
+                  },
+                  {
+                    "id": "B-L8",
+                    "prompt": {
+                      "en": "What did he forget? What does the guard check instead?",
+                      "ja": "木村さんは何を忘れましたか。守衛は代わりに何を確かめますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      16,
+                      12
+                    ],
+                    "answer": "the tracking number («terlupa nombor penjejakan») (1); his name and unit number on the label (1)",
+                    "frames": [
+                      "ms-c12-f02",
+                      "ms-c16-f02"
+                    ],
+                    "cards": [
+                      "ms-c16-003",
+                      "ms-c12-020",
+                      "ms-c12-018"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "task-5",
+                "title": {
+                  "en": "An invitation",
+                  "ja": "招待"
+                },
+                "context": {
+                  "en": "«Cik» Mei Ling invites «Encik» Kimura to lunch.",
+                  "ja": "メイリンさんが木村さんを昼食に招きます。"
+                },
+                "script": [
+                  {
+                    "speaker": "Mei Ling",
+                    "ms": "Encik Kimura, sudikah encik makan tengah hari dengan kami hari Khamis?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Terima kasih, cik. Sayangnya hari Khamis saya tidak lapang, kerana saya ada mesyuarat."
+                  },
+                  {
+                    "speaker": "Mei Ling",
+                    "ms": "Tidak mengapa. Bagaimana kalau hari Jumaat, pukul satu?"
+                  },
+                  {
+                    "speaker": "Kimura",
+                    "ms": "Setuju! Hari Jumaat, pukul satu. Saya belanja kopi."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "B-L9",
+                    "prompt": {
+                      "en": "Can he come on Thursday? Why or why not?",
+                      "ja": "木曜日に行けますか。理由は何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17,
+                      14
+                    ],
+                    "answer": "no («Sayangnya … tidak lapang») (1); he has a meeting (1)",
+                    "frames": [
+                      "ms-c17-f01",
+                      "ms-c17-f02",
+                      "ms-c14-f02"
+                    ],
+                    "cards": [
+                      "ms-c17-005",
+                      "ms-c17-011",
+                      "ms-c17-006",
+                      "ms-c05-064"
+                    ]
+                  },
+                  {
+                    "id": "B-L10",
+                    "prompt": {
+                      "en": "What do they agree on, and what will he do?",
+                      "ja": "何を決めましたか。木村さんは何をしますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17
+                    ],
+                    "answer": "Friday at one (1); he will treat them to coffee («Saya belanja kopi») (1)",
+                    "frames": [
+                      "ms-c17-f03",
+                      "ms-c17-f04",
+                      "ms-c17-f05"
+                    ],
+                    "cards": [
+                      "ms-c17-014",
+                      "ms-c17-007",
+                      "ms-c17-017"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "b-reading",
+            "sub_type": "reading",
+            "title": {
+              "en": "A2 stage test · Version B · Reading"
+            },
+            "minutes": 15,
+            "marks": 20,
+            "goal": {
+              "en": "I can read a notice, a message, a form, an invitation and a short incident note, and act on them.",
+              "ja": "掲示、メッセージ、届け、招待、短い事故のメモを読んで、その内容どおりに行動できる。"
+            },
+            "explain": {
+              "en": "The reading paper of the A2 stage test (block 18C): a notice, a message, a form, an invitation and an incident note.",
+              "ja": "A2 段階テストの読む問題です（ブロック18C）：掲示、メッセージ、届け、招待、事故のメモ。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version B. Answer in English or Japanese unless a question asks for Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンB。マレー語で書くよう指示がある問題以外は、英語か日本語で答えます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "15 minutes, 20 marks.",
+                "ja": "15分、20点。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "A notice at a pharmacy",
+                  "ja": "薬局の掲示"
+                },
+                "lines": [
+                  "A fictional notice:",
+                  "«FARMASI · PERHATIAN»",
+                  "«Sila ambil nombor dan tunggu. Anda perlu tunjukkan kad klinik.»",
+                  "«Borang ini wajib diisi sebelum anda berjumpa ahli farmasi.»",
+                  "«Tidak dibenarkan makan dan minum di dalam farmasi.»",
+                  "«Farmasi dibuka dari pukul sembilan pagi hingga pukul sembilan malam. Pada hari Sabtu, farmasi ditutup pada pukul satu.»"
+                ],
+                "items": [
+                  {
+                    "id": "B-R1",
+                    "prompt": {
+                      "en": "What must you show, and what must you fill in before you see the pharmacist?",
+                      "ja": "何を見せる必要がありますか。薬剤師に会う前に何に記入しなければなりませんか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "the clinic card («kad klinik») (1); the form («Borang ini wajib diisi») (1)",
+                    "frames": [
+                      "ms-c13-f06"
+                    ],
+                    "cards": [
+                      "ms-c13-001",
+                      "ms-c13-003",
+                      "ms-d-bank-pos-02",
+                      "ms-d-bank-pos-03",
+                      "ms-c13-028"
+                    ]
+                  },
+                  {
+                    "id": "B-R2",
+                    "prompt": {
+                      "en": "It is Saturday at three in the afternoon. Is the pharmacy open? What is not allowed inside?",
+                      "ja": "土曜日の午後3時です。薬局は開いていますか。中で禁止されていることは何ですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      13
+                    ],
+                    "answer": "no, it closes at one on Saturday (1); eating and drinking (1)",
+                    "frames": [
+                      "ms-c13-f05"
+                    ],
+                    "cards": [
+                      "ms-c13-004",
+                      "ms-c09-012"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "A message from the guardhouse",
+                  "ja": "守衛所からのメッセージ"
+                },
+                "lines": [
+                  "A fictional WhatsApp message:",
+                  "«Selamat petang, Encik Kimura. Ada dua bungkusan untuk encik di pondok pengawal. Satu kotak basah, jadi kami menyimpan kotak itu di pejabat. Juruteknik akan datang ke unit encik hari Selasa pukul tiga petang untuk membaiki lampu dapur. Kalau encik pulang lewat, sila hubungi pondok pengawal. Terima kasih. Pengawal»"
+                ],
+                "items": [
+                  {
+                    "id": "B-R3",
+                    "prompt": {
+                      "en": "Where is the wet box, and why is it there?",
+                      "ja": "濡れた箱はどこにありますか。なぜそこにあるのですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "in the office (1); because it is wet («Satu kotak basah, jadi …») (1)",
+                    "frames": [
+                      "ms-c12-f03"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c12-016",
+                      "ms-d-cuaca-hujan-08",
+                      "ms-c14-017"
+                    ]
+                  },
+                  {
+                    "id": "B-R4",
+                    "prompt": {
+                      "en": "When will the technician come, and what will he do? What do you do if you come home late?",
+                      "ja": "技術者はいつ来て、何をしますか。帰りが遅くなるときはどうしますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "Tuesday at three in the afternoon, to repair the kitchen light (1); contact the guardhouse (1)",
+                    "frames": [
+                      "ms-c12-f04",
+                      "ms-c14-f01",
+                      "ms-c12-f05"
+                    ],
+                    "cards": [
+                      "ms-c12-036",
+                      "ms-c12-026",
+                      "ms-c07-048",
+                      "ms-c12-027"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-3",
+                "title": {
+                  "en": "A lost-property form",
+                  "ja": "遺失物の届け"
+                },
+                "lines": [
+                  "A fictional lost-property form at a shopping centre counter:",
+                  "«Barang: payung. Ciri: berwarna hijau, panjang, ada tali hitam. Bentuk: bulat di atas, seperti bola. Hilang di: kafe, pukul dua petang.»",
+                  "Three umbrellas at the counter:",
+                  "«Payung A: payung hijau yang ada tali hitam.»",
+                  "«Payung B: payung kecil berwarna hijau yang tidak ada tali.»",
+                  "«Payung C: payung hitam yang ada tali hijau.»"
+                ],
+                "items": [
+                  {
+                    "id": "B-R5",
+                    "prompt": {
+                      "en": "Which umbrella, A, B or C, is the one on the form?",
+                      "ja": "届けの傘はA・B・Cのどれですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      15
+                    ],
+                    "answer": "A (2: the green umbrella that has a black strap)",
+                    "frames": [
+                      "ms-c15-f01",
+                      "ms-c15-f04",
+                      "ms-c15-f05"
+                    ],
+                    "cards": [
+                      "ms-c05-004",
+                      "ms-c15-021",
+                      "ms-c08-038",
+                      "ms-c15-004"
+                    ]
+                  },
+                  {
+                    "id": "B-R6",
+                    "prompt": {
+                      "en": "Where and when was the umbrella lost? What does its shape look like?",
+                      "ja": "傘はどこで、何時になくなりましたか。形は何のようですか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      15
+                    ],
+                    "answer": "at the café, at two in the afternoon (1); round at the top, like a ball (1)",
+                    "frames": [
+                      "ms-c15-f02",
+                      "ms-c15-f06"
+                    ],
+                    "cards": [
+                      "ms-c15-001",
+                      "ms-c15-010",
+                      "ms-c15-011",
+                      "ms-c15-014"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-4",
+                "title": {
+                  "en": "An invitation and a reply",
+                  "ja": "招待と返事"
+                },
+                "lines": [
+                  "A fictional invitation and reply by email:",
+                  "«Jemputan makan tengah hari pejabat: hari Rabu, pukul dua belas, di kedai mamak dekat pejabat. Encik Rahman belanja. Sila balas sebelum hari Isnin. Cik Mei Ling»",
+                  "«Terima kasih atas jemputan cik. Sayangnya hari Rabu saya tidak lapang, kerana saya ke Penang. Bagaimana kalau kita minum kopi pada hari Khamis? Kimura»"
+                ],
+                "items": [
+                  {
+                    "id": "B-R7",
+                    "prompt": {
+                      "en": "When and where is the lunch? Who pays?",
+                      "ja": "昼食会はいつ、どこですか。誰が払いますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17
+                    ],
+                    "answer": "Wednesday at twelve, at the «kedai mamak» near the office (1); «Encik» Rahman («Encik Rahman belanja») (1)",
+                    "frames": [
+                      "ms-c17-f01"
+                    ],
+                    "cards": [
+                      "ms-c17-021",
+                      "ms-c17-017",
+                      "ms-c17-025"
+                    ]
+                  },
+                  {
+                    "id": "B-R8",
+                    "prompt": {
+                      "en": "Does Kimura accept? Why or why not? What does he suggest?",
+                      "ja": "木村さんは受けますか。理由は何ですか。何を提案していますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      17,
+                      14
+                    ],
+                    "answer": "no, because he is going to Penang («kerana saya ke Penang») (1); coffee on Thursday (1)",
+                    "frames": [
+                      "ms-c17-f02",
+                      "ms-c17-f03",
+                      "ms-c14-f02"
+                    ],
+                    "cards": [
+                      "ms-c17-011",
+                      "ms-c17-006",
+                      "ms-c05-064",
+                      "ms-c05-002",
+                      "ms-c07-048"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-5",
+                "title": {
+                  "en": "A note about a small accident",
+                  "ja": "小さな事故のメモ"
+                },
+                "lines": [
+                  "A fictional note on the office board:",
+                  "«Semalam air teh tertumpah di lantai dapur. Puan Aini tergelincir, tetapi dia tidak apa-apa. Lantai itu sudah dibersihkan oleh Encik Lim. Hati-hati di dapur.»"
+                ],
+                "items": [
+                  {
+                    "id": "B-R9",
+                    "prompt": {
+                      "en": "What spilt, and what happened to «Puan» Aini?",
+                      "ja": "何がこぼれましたか。アイニさんはどうなりましたか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "tea, on the kitchen floor («tertumpah di lantai dapur») (1); she slipped but is all right (1)",
+                    "frames": [
+                      "ms-c16-f03"
+                    ],
+                    "cards": [
+                      "ms-c16-007",
+                      "ms-c16-011",
+                      "ms-c16-024"
+                    ]
+                  },
+                  {
+                    "id": "B-R10",
+                    "prompt": {
+                      "en": "Who cleaned the floor? What does the note ask you to do?",
+                      "ja": "床をきれいにしたのは誰ですか。メモは何をするように言っていますか。"
+                    },
+                    "marks": 2,
+                    "chapters": [
+                      11,
+                      16
+                    ],
+                    "answer": "«Encik» Lim («dibersihkan oleh Encik Lim») (1); be careful in the kitchen («Sila hati-hati») (1)",
+                    "frames": [
+                      "ms-c11-f02"
+                    ],
+                    "cards": [
+                      "ms-c12-034",
+                      "ms-c09-001"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "b-writing",
+            "sub_type": "writing",
+            "title": {
+              "en": "A2 stage test · Version B · Writing"
+            },
+            "minutes": 18,
+            "marks": 20,
+            "goal": {
+              "en": "I can fill in a lost-property form and write a short message that explains and rearranges a plan.",
+              "ja": "遺失物の届けに記入し、予定の説明と変更を伝える短いメッセージを書ける。"
+            },
+            "explain": {
+              "en": "The writing paper of the A2 stage test (block 18C): a lost-property form and a message that rearranges a plan. The marking rubric and the accepted variants are in the teacher key.",
+              "ja": "A2 段階テストの書く問題です（ブロック18C）：遺失物の届けと予定変更のメッセージ。採点基準は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version B. Write in Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンB。マレー語で書きます。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "18 minutes, 20 marks.",
+                "ja": "18分、20点。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "A lost-property form",
+                  "ja": "遺失物の届け"
+                },
+                "context": {
+                  "en": "You left something in a taxi. Fill in the taxi company's lost-property form in Malay (fictional). If you prefer, use this card: Yamada Yuki, phone 017-222 3344, a red bag, round, with a long strap, brand Sakura, lost on 3 June at about nine at night, in a taxi from KL Sentral.",
+                  "ja": "タクシーに物を忘れました。タクシー会社の遺失物の届け（架空）をマレー語で記入しましょう。このカードを使ってもかまいません：山田ゆき、電話 017-222 3344、赤いかばん、丸い、長いひも付き、ブランドはサクラ、6月3日の夜9時ごろ、KLセントラルからのタクシーでなくした。"
+                },
+                "lines": [
+                  "«Borang barang hilang»",
+                  "«Nama»",
+                  "«Nombor telefon»",
+                  "«Barang»",
+                  "«Warna»",
+                  "«Bentuk»",
+                  "«Ciri»",
+                  "«Jenama»",
+                  "«Tarikh»",
+                  "«Masa»",
+                  "«Hilang di»"
+                ],
+                "items": [
+                  {
+                    "id": "B-W1",
+                    "prompt": {
+                      "en": "Fill in the ten fields of the form.",
+                      "ja": "届けの10の欄を記入しましょう。"
+                    },
+                    "marks": 10,
+                    "chapters": [
+                      15,
+                      3,
+                      4
+                    ],
+                    "answer": "One mark per field when the answer is true for the learner (or the card) and in Malay where a Malay word is needed; a spelling slip that does not change the word is not penalised; any natural Malaysian answer with the same meaning is accepted. Card answers: 1 «Yamada Yuki»; 2 «017-222 3344»; 3 «beg»; 4 «merah»; 5 «bulat»; 6 «ada tali panjang» (or «beg yang ada tali panjang»); 7 «Sakura»; 8 «3 Jun»; 9 «pukul sembilan malam» (or «lebih kurang pukul sembilan malam»); 10 «teksi» (or «di dalam teksi dari KL Sentral»).",
+                    "frames": [
+                      "ms-c15-f04",
+                      "ms-c15-f06"
+                    ],
+                    "cards": [
+                      "ms-c15-018",
+                      "ms-c15-001",
+                      "ms-c05-018",
+                      "ms-c15-010",
+                      "ms-c15-002",
+                      "ms-c15-019",
+                      "ms-c04-061"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "A message to change a plan",
+                  "ja": "予定を変えるメッセージ"
+                },
+                "context": {
+                  "en": "You and two friends planned to have dinner at a café on Friday. Write a WhatsApp message of five to seven sentences to the group: say why you cannot come on Friday; ask to put the dinner off to Saturday; give one condition (if the café is full); put the Saturday plan in order (first, then, finally) with a time and a meeting place; and close.",
+                  "ja": "友人二人と金曜日にカフェで夕食の予定でした。グループに WhatsApp のメッセージを5〜7文で書きましょう：金曜日に行けない理由、土曜日への延期の提案、条件を一つ（カフェが満席なら）、土曜日の予定を順番に（まず・それから・最後に）時刻と集合場所を入れて、結びのあいさつ。"
+                },
+                "items": [
+                  {
+                    "id": "B-W2",
+                    "prompt": {
+                      "en": "Write the message.",
+                      "ja": "メッセージを書きましょう。"
+                    },
+                    "marks": 10,
+                    "chapters": [
+                      14,
+                      10,
+                      17
+                    ],
+                    "answer": "Content 4: the reason 1; the new day 1; the condition 1; the plan in order with a time and a place 1. Language 4: a reason with «kerana» or «sebab» 1; a condition with «kalau» or «jika» 1; putting off with «tangguhkan» (or «Boleh kita … ke hari Sabtu?») 1; the order with «mula-mula», «kemudian» (or «selepas itu») and «akhirnya» 1. Accuracy 2: 2 = Malaysian standard forms, inclusive «kita» for the group and the meaning always clear; 1 = a few slips, the meaning clear; 0 = the meaning often unclear. Accept the natural variants «kalau» / «jika», «kerana» / «sebab», «kemudian» / «selepas itu», «tangguhkan» / «menangguhkan» (after a third-person doer); standard written forms are always right; spoken forms are accepted where the meaning is clear but are not needed. Model: «Selamat pagi, semua. Maaf, hari Jumaat saya tidak boleh datang kerana saya ada mesyuarat. Boleh kita tangguhkan rancangan makan malam ke hari Sabtu? Kalau kafe itu penuh, kita makan di kedai mamak. Mula-mula kita berjumpa di stesen pukul tujuh, kemudian kita makan, akhirnya kita minum teh tarik. Jumpa hari Sabtu!»",
+                    "frames": [
+                      "ms-c14-f01",
+                      "ms-c14-f02",
+                      "ms-c14-f06",
+                      "ms-c18-f04"
+                    ],
+                    "cards": [
+                      "ms-c05-064",
+                      "ms-c07-048",
+                      "ms-c14-021",
+                      "ms-c14-009",
+                      "ms-c07-026",
+                      "ms-c14-008"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          },
+          {
+            "id": "b-speaking",
+            "sub_type": "speaking",
+            "title": {
+              "en": "A2 stage test · Version B · Speaking"
+            },
+            "minutes": 7,
+            "marks": 20,
+            "goal": {
+              "en": "I can introduce myself and my working day, answer an invitation, make a request and report a small mishap, including a change of plan.",
+              "ja": "自己紹介と仕事の一日を話し、招待に答え、依頼をし、小さなトラブルを報告でき、予定変更にも対応できる。"
+            },
+            "explain": {
+              "en": "The speaking test of the A2 stage test (block 18D): a self-introduction with an invitation, and a request card and a mishap card. The examiner's lines and the rubric are in the teacher key.",
+              "ja": "A2 段階テストの話す問題です（ブロック18D）：自己紹介と招待への返事、依頼とトラブルのロールカード。試験官の台詞と採点基準は先生用キーにあります。日本語は未監修です。"
+            },
+            "instructions": [
+              {
+                "en": "Version B. Speak in Malay. All names, shops, prices, times, units and places are fictional.",
+                "ja": "バージョンB。マレー語で話します。名前、店、値段、時刻、部屋番号、場所はすべて架空です。"
+              },
+              {
+                "en": "About 7 minutes for each learner, 20 marks: the self-introduction and invitation (8) and two role-play cards (6 each). One request card (card 1 or 2) and one mishap card (card 3 or 4) are always used.",
+                "ja": "一人約7分、20点：自己紹介と招待への返事（8点）とロールカード二枚（各6点）。依頼のカード（1か2）とトラブルのカード（3か4）を必ず一枚ずつ使います。"
+              }
+            ],
+            "parts": [
+              {
+                "id": "part-1",
+                "title": {
+                  "en": "Part 1 · Self-introduction and an invitation",
+                  "ja": "自己紹介と招待"
+                },
+                "items": [
+                  {
+                    "id": "B-S1",
+                    "prompt": {
+                      "en": "Self-introduction and a working day (about two minutes). Introduce yourself to a new neighbour: greet; where you are from and where you work; what you do on a working day, with two times; and one thing you like doing at the weekend. The examiner then asks one question and invites you to something: accept or decline with a reason.",
+                      "ja": "自己紹介と仕事の一日（約2分）。新しい隣人に自己紹介しましょう：あいさつ、出身と勤め先、仕事の日にすること（時刻を二つ入れて）、週末に好きなことを一つ。そのあと試験官が質問を一つして、何かに誘います。理由を言って受けるか断りましょう。"
+                    },
+                    "marks": 8,
+                    "chapters": [
+                      10,
+                      11,
+                      14,
+                      17
+                    ],
+                    "answer": "Content 4: greeting, origin and workplace 1; a working day with two times 1; a weekend activity 1; the follow-up answered in a sentence 1. Language 2: 2 = ber- and meN- verbs right («berasal», «bekerja», «bertolak», «menulis»), «pukul» with the times; 1 = some slips; 0 = mostly single words. Interaction 2: accepts or declines the invitation clearly 1; gives a reason («kerana» / «sebab») or another time 1. ‹lah› and ‹kan› are not needed; a declined invitation with «Sayangnya …» or «Maaf, …» is as good as an accepted one. Model: «Selamat petang. Saya Yamada. Saya berasal dari Kyoto. Saya bekerja di Cyberjaya. Setiap pagi saya bertolak pukul lapan, kemudian saya menulis emel. Saya balik pukul enam. Pada hujung minggu saya suka berbasikal.» Follow-up: «Saya balik pukul enam.» Invitation: «Terima kasih. Sayangnya hari Ahad saya tidak lapang, kerana kawan saya datang. Lain kali, ya?» or «Terima kasih, saya akan datang.»",
+                    "frames": [
+                      "ms-c10-f01",
+                      "ms-c10-f05",
+                      "ms-c18-f01",
+                      "ms-c17-f02"
+                    ],
+                    "cards": [
+                      "ms-c10-024",
+                      "ms-c10-001",
+                      "ms-c10-020",
+                      "ms-c17-005",
+                      "ms-c17-011",
+                      "ms-c05-064"
+                    ],
+                    "examiner": [
+                      "«Selamat petang. Saya Siti, jiran baru. Encik berasal dari mana?» (or «puan», «cik»)",
+                      "Follow-up: «Pukul berapa encik balik dari pejabat?»",
+                      "Invitation: «Sudikah encik datang ke rumah saya hari Ahad? Kami berkumpul pukul empat.»"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "part-2",
+                "title": {
+                  "en": "Part 2 · Role-play cards",
+                  "ja": "ロールカード"
+                },
+                "context": {
+                  "en": "Read your card, then talk with the examiner without a script. The examiner will change one thing.",
+                  "ja": "カードを読み、台本なしで試験官と話します。試験官が途中で一つ変更します。"
+                },
+                "items": [
+                  {
+                    "id": "B-S2.1",
+                    "prompt": {
+                      "en": "Card 1 · A parcel for a neighbour (request)",
+                      "ja": "カード1・隣人の荷物（依頼）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      12
+                    ],
+                    "answer": "Task 3: «Saya mahu ambil bungkusan …» with the block and unit 1; asks «Sudah sampai?» and offers the message 1; the request with ‹-kan› («Tolong hantarkan …») 1. Language 2: the ‹-kan› request and «Boleh …?» right 2, partly 1. Change of plan 1: gives the unit again and asks the guard to check. Model: «Saya mahu ambil bungkusan. Sudah sampai? Saya tinggal di Blok C, unit 7-4. Ini mesej saya. Tolong hantarkan bungkusan besar itu ke unit 7-1.»",
+                    "frames": [
+                      "ms-c12-f01",
+                      "ms-c12-f03",
+                      "ms-c18-f02"
+                    ],
+                    "cards": [
+                      "ms-d-bank-pos-13",
+                      "ms-c12-001",
+                      "ms-c12-014"
+                    ],
+                    "examiner": [
+                      "You are the guard: «Selamat malam. Ada apa, cik?»",
+                      "«Ada tiga bungkusan. Boleh tunjukkan mesej?»",
+                      "Change of plan: «Maaf, nama pada label ini bukan nama cik.» (the learner gives the unit again and asks the guard to check)"
+                    ],
+                    "title": {
+                      "en": "Card 1 · A parcel for a neighbour (request)",
+                      "ja": "カード1・隣人の荷物（依頼）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Tell the guard you have come for your parcel and give your block and unit.",
+                        "ja": "荷物を取りに来たと守衛に言い、ブロックと部屋番号を伝えましょう。"
+                      },
+                      {
+                        "en": "Ask whether it has arrived and show a message.",
+                        "ja": "届いているかたずね、メッセージを見せましょう。"
+                      },
+                      {
+                        "en": "Ask the guard to send a second parcel to your neighbour's unit.",
+                        "ja": "もう一つの荷物を隣人の部屋に届けてくれるよう頼みましょう。"
+                      }
+                    ],
+                    "compulsory": "request"
+                  },
+                  {
+                    "id": "B-S2.2",
+                    "prompt": {
+                      "en": "Card 2 · Water on the bathroom floor (request)",
+                      "ja": "カード2・浴室の床の水（依頼）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      12,
+                      14
+                    ],
+                    "answer": "Task 3: «Ada kebocoran di bilik air saya.» 1; «Boleh hubungi juruteknik?» or «Tolong hubungi …» 1; agrees a day and a time 1. Language 2: the ‹-i› request and the place right 2, partly 1. Change of plan 1: accepts the new day or gives another time with a reason. Model: «Ada kebocoran di bilik air saya. Boleh hubungi juruteknik? Hari Isnin pukul dua, boleh.» After the change: «Hari Selasa boleh. Pukul berapa?»",
+                    "frames": [
+                      "ms-c12-f05",
+                      "ms-c12-f06"
+                    ],
+                    "cards": [
+                      "ms-c12-035",
+                      "ms-d-rumah-bangun-pagi-06",
+                      "ms-c12-027",
+                      "ms-c12-036"
+                    ],
+                    "examiner": [
+                      "You are the management office: «Pejabat pengurusan. Ada masalah?»",
+                      "«Baik. Juruteknik boleh datang hari Isnin pukul dua petang.»",
+                      "Change of plan: «Maaf, hari Isnin juruteknik tidak boleh datang. Bagaimana kalau hari Selasa?» (the learner agrees or gives another time)"
+                    ],
+                    "title": {
+                      "en": "Card 2 · Water on the bathroom floor (request)",
+                      "ja": "カード2・浴室の床の水（依頼）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Report a leak in your bathroom to the management office.",
+                        "ja": "浴室の水漏れを管理事務所に伝えましょう。"
+                      },
+                      {
+                        "en": "Ask them to contact a technician.",
+                        "ja": "技術者に連絡してくれるよう頼みましょう。"
+                      },
+                      {
+                        "en": "Agree a day and a time for the visit.",
+                        "ja": "来てもらう日と時刻を決めましょう。"
+                      }
+                    ],
+                    "compulsory": "request"
+                  },
+                  {
+                    "id": "B-S2.3",
+                    "prompt": {
+                      "en": "Card 3 · A phone left at the office (mishap)",
+                      "ja": "カード3・事務所に置き忘れた電話（トラブル）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "Task 3: «Saya tertinggal telefon di pejabat.» 1; «Maaf, saya terlupa.» and where it is 1; a clear request («Boleh tolong bukakan pintu pejabat?») 1. Language 2: accident ‹ter-› forms right 2, partly 1. Change of plan 1: asks another step («Boleh saya pinjam telefon encik?»). Model: «Maaf, saya tertinggal telefon di pejabat, di atas meja saya. Saya terlupa. Boleh tolong bukakan pintu pejabat?»",
+                    "frames": [
+                      "ms-c16-f01",
+                      "ms-c16-f02",
+                      "ms-c16-f06",
+                      "ms-c18-f06"
+                    ],
+                    "cards": [
+                      "ms-c16-002",
+                      "ms-c16-003",
+                      "ms-c16-009"
+                    ],
+                    "examiner": [
+                      "You are the guard: «Ya, cik? Ada masalah?»",
+                      "«Pejabat cik di tingkat berapa?»",
+                      "Change of plan: «Maaf, pintu pejabat itu sudah terkunci.» (the learner asks for another step, for example to call a colleague)"
+                    ],
+                    "title": {
+                      "en": "Card 3 · A phone left at the office (mishap)",
+                      "ja": "カード3・事務所に置き忘れた電話（トラブル）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Tell the office guard that you left your phone in the office.",
+                        "ja": "事務所に電話を置き忘れたと警備員に伝えましょう。"
+                      },
+                      {
+                        "en": "Say what happened (you forgot it on your desk).",
+                        "ja": "何が起きたか言いましょう（机の上にうっかり忘れた）。"
+                      },
+                      {
+                        "en": "Ask for one practical next step.",
+                        "ja": "具体的な次の対応を一つ頼みましょう。"
+                      }
+                    ],
+                    "compulsory": "mishap"
+                  },
+                  {
+                    "id": "B-S2.4",
+                    "prompt": {
+                      "en": "Card 4 · A broken cup at a café (mishap)",
+                      "ja": "カード4・カフェで割れたカップ（トラブル）"
+                    },
+                    "marks": 6,
+                    "chapters": [
+                      16
+                    ],
+                    "answer": "Task 3: «Cawan itu terjatuh ke lantai.» or «Saya terlanggar cawan itu.» 1; «Maaf, saya tidak sengaja.» 1; offers a step with a first-person form («Saya bayar cawan itu.» or «Saya bersihkan meja ini.») 1. Language 2: ‹ter-› and «tidak sengaja» right 2, partly 1. Change of plan 1: asks for help («Boleh saya ambil tisu?»). Model: «Maaf, saya tidak sengaja terlanggar cawan itu. Cawan itu terjatuh ke lantai dan pecah. Saya bayar cawan itu.»",
+                    "frames": [
+                      "ms-c16-f03",
+                      "ms-c16-f04"
+                    ],
+                    "cards": [
+                      "ms-c16-001",
+                      "ms-c16-015",
+                      "ms-c16-008"
+                    ],
+                    "examiner": [
+                      "You are the café worker: «Apa yang berlaku, cik?»",
+                      "«Cik tidak apa-apa?»",
+                      "Change of plan: «Air kopi itu pun tertumpah di beg cik!» (the learner checks the bag and asks for help)"
+                    ],
+                    "title": {
+                      "en": "Card 4 · A broken cup at a café (mishap)",
+                      "ja": "カード4・カフェで割れたカップ（トラブル）"
+                    },
+                    "tasks": [
+                      {
+                        "en": "Tell the café worker what happened: you knocked a cup off the table by accident.",
+                        "ja": "何が起きたかカフェの店員に言いましょう：誤ってカップをテーブルから落としました。"
+                      },
+                      {
+                        "en": "Apologise.",
+                        "ja": "あやまりましょう。"
+                      },
+                      {
+                        "en": "Offer one thing you will do now.",
+                        "ja": "今からすることを一つ申し出ましょう。"
+                      }
+                    ],
+                    "compulsory": "mishap"
+                  }
+                ]
+              }
+            ],
+            "key": [
+              {
+                "en": "Section total: 20 marks. The pass mark and the item map are on the administration sheet."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripts_note": [
+      {
+        "en": "Read each text twice at a natural speed, with a short pause between the two readings. Say the speaker's name before each line. Read the standard forms as written; do not add ‹lah› or ‹kan›. Do not hand out this sheet. The scripts and the answers are in the listening papers."
+      },
+      {
+        "en": "All names, shops, prices, times, units and places are fictional."
+      }
+    ]
+  },
+  "sheet": {
+    "id": "administration",
+    "title": {
+      "en": "A2 stage test · Administration sheet (teacher)"
+    },
+    "goal": {
+      "en": "I can run and mark the A2 stage test and tell each learner which can-do goals to revisit."
+    },
+    "explain": {
+      "en": "How to run the A2 stage test: timing, materials, procedure, scoring and the pass rule, the item maps (chapter and pattern for every item) and a result sheet.",
+      "ja": "A2 段階テストの実施要領（先生用）：時間、準備、手順、採点と合格基準、問題と章・文型の対応表、結果記入表。日本語は未監修です。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "What the test is",
+          "ja": "テストについて"
+        },
+        "lines": [
+          {
+            "en": "The A2 stage test closes Stage 2 (chapters 10 to 17; chapter 18 is the review). It checks the Stage 2 can-do goals at CEFR A2 with tasks that have a real outcome: understand an announcement, act on a notice or a message, fill in a lost-property form, rearrange a plan, make a request, report a mishap, answer an invitation.",
+            "ja": "A2 段階テストは第2段階（第10〜17章）のまとめのテストです。第2段階の「できること」を CEFR A2 で、実際の目的のある課題で確かめます。"
+          },
+          {
+            "en": "Every chapter from 10 to 17 is tested in both versions, by at least two items (item maps below). Only words taught in chapters 1 to 17 are used; the Kata-Kata practice words and the words taught to recognise only are never tested.",
+            "ja": "第10〜17章はどちらのバージョンでも2問以上で確かめます。使う語は第1〜17章で習った語だけです。"
+          },
+          {
+            "en": "Compulsory in both versions (Sam's decision A2, 13 Nov 2026): one request card (chapter 12: card 1 or 2) and one mishap card (chapter 16: card 3 or 4). Change the card of each pair from learner to learner.",
+            "ja": "必須（Samの決定 A2）：依頼のカード（第12章：1か2）とトラブルのカード（第16章：3か4）を一枚ずつ。"
+          },
+          {
+            "en": "Two parallel versions, A and B, with the same sections, tasks, marks and chapter spread and different fictional details. Use A for the main sitting; use B for a second group, a re-sit or the next course. Do not give both versions to one learner in the same week.",
+            "ja": "同じ構成で細部の違うバージョンAとBがあります。本試験はA、別のグループ・再試験・次の講座はBを使います。"
+          },
+          {
+            "en": "The test is summative but low-stakes in spirit (charter rule 9): the result tells the learner which can-do goals to revisit. A pass means the learner has met the Stage 2 goals at A2 as this course defines them; it is not an official CEFR certificate.",
+            "ja": "合格は、この講座の定める A2 の第2段階の目標を達成したという意味で、公式の CEFR 証明ではありません。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Timing",
+          "ja": "時間"
+        },
+        "lines": [
+          {
+            "en": "Block 18C, the written papers: listening 12 minutes, reading 15, writing 18 (45 minutes in all). Collect each paper before the next one."
+          },
+          {
+            "en": "Block 18D, speaking: about 7 minutes for each learner, one at a time; one examiner can assess six learners in the block. Each further six learners needs another speaking block (or a second examiner), outside the 67 blocks of Stage 2 (Sam's decision A3). The others work on their 18A self-check or Kata-Kata meanwhile."
+          },
+          {
+            "en": "Do the review (18A) and the rehearsal (18B) before the test; go over the results in 18E."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Materials",
+          "ja": "準備するもの"
+        },
+        "lines": [
+          {
+            "en": "For each learner: the listening, reading and writing papers of the version you use (without the teacher keys)."
+          },
+          {
+            "en": "For the speaking test: the speaking sheet, with the four role-play cards cut apart; the teacher key with the examiner's lines and the rubric."
+          },
+          {
+            "en": "For the teacher: the listening scripts sheet, the four teacher keys, this sheet and one result sheet per learner. No audio is needed: the teacher reads the scripts."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Running the test",
+          "ja": "実施の手順"
+        },
+        "lines": [
+          {
+            "en": "Listening: read the instructions, give one minute to read the questions, then read each text twice at a natural speed. Learners answer in English or Japanese, or in Malay where the question asks for it."
+          },
+          {
+            "en": "Reading and writing: learners work alone without notes or dictionaries. Answer questions about the instructions only."
+          },
+          {
+            "en": "Speaking: greet the learner first (not marked). Part 1, the self-introduction, the follow-up question and the invitation. Part 2: one request card (1 or 2) and one mishap card (3 or 4); give 30 seconds to read the card; play your part from the key and bring in the change of plan halfway. Mark with the rubric straight after each part."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Scoring and pass rule",
+          "ja": "採点と合格基準"
+        },
+        "lines": [
+          {
+            "en": "Four sections of 20 marks: 80 in all. Listening and reading: one mark for each fact in the key. Writing and speaking: the rubric in each key (content, language, accuracy or interaction)."
+          },
+          {
+            "en": "Pass: 48 or more out of 80 (60 per cent), and at least 10 out of 20 in every section. This is Sam's decision A1 of 13 Nov 2026 (the Stage 1 rule carried over); the charter gives no A2 rule, and it is not taken from a JF, Irodori or CEFR document.",
+            "ja": "合格：80点中48点以上（60％）、かつ各セクション20点中10点以上。これはSamの決定 A1（2026年11月13日、第1段階の基準を引き継いだもの）で、憲章・JF・いろどり・CEFRの基準ではありません。"
+          },
+          {
+            "en": "A pass is recorded as \"Malay A2 · Stage 2 complete\" (CEFR A2). \"Not yet\": go back to the chapters of the items that were missed (item map below), then sit the other version."
+          },
+          {
+            "en": "Standard production is always accepted. Spoken forms («tak», «nak», «dah», «kat», «set», «takpe») are recognised and accepted where the meaning is clear, never required. ‹lah› and ‹kan› are never required and never cost a mark. Accept any natural answer with the same meaning (the writing keys list the variants: «kalau» / «jika», «kerana» / «sebab», «kemudian» / «selepas itu»). In listening and reading, a spelling slip that does not change the meaning loses no mark. No half marks."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Item map · Version A",
+          "ja": "問題と章の対応"
+        },
+        "lines": [
+          {
+            "en": "■ Version A: item, marks, chapters whose can-do goals it tests, Kata-Kata patterns"
+          },
+          {
+            "en": "A-L1 · 2 · ch 12, 14 · c12-f04"
+          },
+          {
+            "en": "A-L2 · 2 · ch 13 · c13-f03 c13-f05"
+          },
+          {
+            "en": "A-L3 · 2 · ch 10 · c10-f05"
+          },
+          {
+            "en": "A-L4 · 2 · ch 10 · c10-f01 c10-f03"
+          },
+          {
+            "en": "A-L5 · 2 · ch 11 · c11-f03 c11-f05"
+          },
+          {
+            "en": "A-L6 · 2 · ch 11 · c11-f02"
+          },
+          {
+            "en": "A-L7 · 2 · ch 12 · c12-f03"
+          },
+          {
+            "en": "A-L8 · 2 · ch 12, 16 · c12-f02 c16-f01"
+          },
+          {
+            "en": "A-L9 · 2 · ch 14, 17 · c17-f01 c17-f02 c14-f02"
+          },
+          {
+            "en": "A-L10 · 2 · ch 17 · c17-f03 c17-f04 c17-f05"
+          },
+          {
+            "en": "A-R1 · 2 · ch 13 · c13-f06"
+          },
+          {
+            "en": "A-R2 · 2 · ch 13 · c13-f05"
+          },
+          {
+            "en": "A-R3 · 2 · ch 12, 14 · c12-f03"
+          },
+          {
+            "en": "A-R4 · 2 · ch 12, 14 · c12-f04 c14-f01"
+          },
+          {
+            "en": "A-R5 · 2 · ch 15 · c15-f01 c15-f04 c15-f05"
+          },
+          {
+            "en": "A-R6 · 2 · ch 15 · c15-f02 c15-f06"
+          },
+          {
+            "en": "A-R7 · 2 · ch 17 · c17-f01"
+          },
+          {
+            "en": "A-R8 · 2 · ch 14, 17 · c17-f02 c17-f03 c14-f02"
+          },
+          {
+            "en": "A-R9 · 2 · ch 16 · c16-f03"
+          },
+          {
+            "en": "A-R10 · 2 · ch 11, 16 · c11-f02"
+          },
+          {
+            "en": "A-W1 · 10 · ch 3, 4, 15 · c15-f04 c15-f06"
+          },
+          {
+            "en": "A-W2 · 10 · ch 10, 14, 17 · c14-f01 c14-f02 c14-f06 c18-f04"
+          },
+          {
+            "en": "A-S1 · 8 · ch 10, 11, 14, 17 · c10-f01 c10-f05 c18-f01 c17-f02"
+          },
+          {
+            "en": "A-S2.1 · 6 · ch 12 · c12-f01 c12-f03 c18-f02 · compulsory pair"
+          },
+          {
+            "en": "A-S2.2 · 6 · ch 12, 14 · c12-f05 c12-f06 · compulsory pair"
+          },
+          {
+            "en": "A-S2.3 · 6 · ch 16 · c16-f01 c16-f02 c16-f06 c18-f06 · compulsory pair"
+          },
+          {
+            "en": "A-S2.4 · 6 · ch 16 · c16-f03 c16-f04 · compulsory pair"
+          },
+          {
+            "en": "■ Version A: chapter, its can-do goal, the items that test it"
+          },
+          {
+            "en": "Ch 10 · Retell your day and your background in full sentences: A-L3, A-L4, A-W2, A-S1"
+          },
+          {
+            "en": "Ch 11 · Say who did what at the office, check a draft and a deadline, and say your weekend plan: A-L5, A-L6, A-R10, A-S1"
+          },
+          {
+            "en": "Ch 12 · Ask for a favour, collect a parcel, and report a problem such as a leak to the management office: A-L1, A-L7, A-L8, A-R3, A-R4, A-S2.1, A-S2.2"
+          },
+          {
+            "en": "Ch 13 · Say what is not done yet, ask permission, say what you need and understand advice and rules at a clinic and a pharmacy: A-L2, A-R1, A-R2"
+          },
+          {
+            "en": "Ch 14 · Give a reason, a condition, a purpose and a contrast, put a plan in order, and put off or cancel a plan with a reason: A-L1, A-L9, A-R3, A-R4, A-R8, A-W2, A-S1, A-S2.2"
+          },
+          {
+            "en": "Ch 15 · Say that something is lost, describe a thing or a person with «yang», colour, shape and what they wear, and say which one: A-R5, A-R6, A-W1"
+          },
+          {
+            "en": "Ch 16 · Say what happened by accident with ter-, apologise for a small slip, report a locked door, a spill or a minor fall in plain facts, and keep ter- (the most) apart from ter- (by accident): A-L8, A-R9, A-R10, A-S2.3, A-S2.4"
+          },
+          {
+            "en": "Ch 17 · Understand and use the taught spoken forms with friends and colleagues, write the standard forms, recognise ‹lah› and ‹kan›, and invite, accept or decline politely with a reason or another time: A-L9, A-L10, A-R7, A-R8, A-W2, A-S1"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Item map · Version B",
+          "ja": "問題と章の対応"
+        },
+        "lines": [
+          {
+            "en": "■ Version B: item, marks, chapters whose can-do goals it tests, Kata-Kata patterns"
+          },
+          {
+            "en": "B-L1 · 2 · ch 12, 14 · c12-f04"
+          },
+          {
+            "en": "B-L2 · 2 · ch 13 · c13-f03 c13-f05"
+          },
+          {
+            "en": "B-L3 · 2 · ch 10 · c10-f05"
+          },
+          {
+            "en": "B-L4 · 2 · ch 10 · c10-f01 c10-f03"
+          },
+          {
+            "en": "B-L5 · 2 · ch 11 · c11-f03 c11-f05"
+          },
+          {
+            "en": "B-L6 · 2 · ch 11 · c11-f02"
+          },
+          {
+            "en": "B-L7 · 2 · ch 12 · c12-f03"
+          },
+          {
+            "en": "B-L8 · 2 · ch 12, 16 · c12-f02 c16-f02"
+          },
+          {
+            "en": "B-L9 · 2 · ch 14, 17 · c17-f01 c17-f02 c14-f02"
+          },
+          {
+            "en": "B-L10 · 2 · ch 17 · c17-f03 c17-f04 c17-f05"
+          },
+          {
+            "en": "B-R1 · 2 · ch 13 · c13-f06"
+          },
+          {
+            "en": "B-R2 · 2 · ch 13 · c13-f05"
+          },
+          {
+            "en": "B-R3 · 2 · ch 12, 14 · c12-f03"
+          },
+          {
+            "en": "B-R4 · 2 · ch 12, 14 · c12-f04 c14-f01 c12-f05"
+          },
+          {
+            "en": "B-R5 · 2 · ch 15 · c15-f01 c15-f04 c15-f05"
+          },
+          {
+            "en": "B-R6 · 2 · ch 15 · c15-f02 c15-f06"
+          },
+          {
+            "en": "B-R7 · 2 · ch 17 · c17-f01"
+          },
+          {
+            "en": "B-R8 · 2 · ch 14, 17 · c17-f02 c17-f03 c14-f02"
+          },
+          {
+            "en": "B-R9 · 2 · ch 16 · c16-f03"
+          },
+          {
+            "en": "B-R10 · 2 · ch 11, 16 · c11-f02"
+          },
+          {
+            "en": "B-W1 · 10 · ch 3, 4, 15 · c15-f04 c15-f06"
+          },
+          {
+            "en": "B-W2 · 10 · ch 10, 14, 17 · c14-f01 c14-f02 c14-f06 c18-f04"
+          },
+          {
+            "en": "B-S1 · 8 · ch 10, 11, 14, 17 · c10-f01 c10-f05 c18-f01 c17-f02"
+          },
+          {
+            "en": "B-S2.1 · 6 · ch 12 · c12-f01 c12-f03 c18-f02 · compulsory pair"
+          },
+          {
+            "en": "B-S2.2 · 6 · ch 12, 14 · c12-f05 c12-f06 · compulsory pair"
+          },
+          {
+            "en": "B-S2.3 · 6 · ch 16 · c16-f01 c16-f02 c16-f06 c18-f06 · compulsory pair"
+          },
+          {
+            "en": "B-S2.4 · 6 · ch 16 · c16-f03 c16-f04 · compulsory pair"
+          },
+          {
+            "en": "■ Version B: chapter, its can-do goal, the items that test it"
+          },
+          {
+            "en": "Ch 10 · Retell your day and your background in full sentences: B-L3, B-L4, B-W2, B-S1"
+          },
+          {
+            "en": "Ch 11 · Say who did what at the office, check a draft and a deadline, and say your weekend plan: B-L5, B-L6, B-R10, B-S1"
+          },
+          {
+            "en": "Ch 12 · Ask for a favour, collect a parcel, and report a problem such as a leak to the management office: B-L1, B-L7, B-L8, B-R3, B-R4, B-S2.1, B-S2.2"
+          },
+          {
+            "en": "Ch 13 · Say what is not done yet, ask permission, say what you need and understand advice and rules at a clinic and a pharmacy: B-L2, B-R1, B-R2"
+          },
+          {
+            "en": "Ch 14 · Give a reason, a condition, a purpose and a contrast, put a plan in order, and put off or cancel a plan with a reason: B-L1, B-L9, B-R3, B-R4, B-R8, B-W2, B-S1, B-S2.2"
+          },
+          {
+            "en": "Ch 15 · Say that something is lost, describe a thing or a person with «yang», colour, shape and what they wear, and say which one: B-R5, B-R6, B-W1"
+          },
+          {
+            "en": "Ch 16 · Say what happened by accident with ter-, apologise for a small slip, report a locked door, a spill or a minor fall in plain facts, and keep ter- (the most) apart from ter- (by accident): B-L8, B-R9, B-R10, B-S2.3, B-S2.4"
+          },
+          {
+            "en": "Ch 17 · Understand and use the taught spoken forms with friends and colleagues, write the standard forms, recognise ‹lah› and ‹kan›, and invite, accept or decline politely with a reason or another time: B-L9, B-L10, B-R7, B-R8, B-W2, B-S1"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "After the test",
+          "ja": "テストのあと"
+        },
+        "lines": [
+          {
+            "en": "Go over the answers in 18E. Errors return as practice, not as red crosses (charter rule 9)."
+          },
+          {
+            "en": "Fill in a result sheet for each learner on paper. Cikgu Sensai keeps no learner records."
+          },
+          {
+            "en": "■ Result sheet"
+          },
+          {
+            "en": "Name: ______________________   Version: A / B   Date: __________"
+          },
+          {
+            "en": "Listening __ / 20   Reading __ / 20   Writing __ / 20   Speaking __ / 20"
+          },
+          {
+            "en": "Total __ / 80   ☐ Malay A2 · Stage 2 complete (pass)   ☐ Not yet"
+          },
+          {
+            "en": "Speaking cards used: request 1 / 2   mishap 3 / 4"
+          },
+          {
+            "en": "Chapters to revisit: ______________________"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "The pass rule (60 per cent overall, half of each section) is Sam's decision A1 of 13 Nov 2026, carried over from Stage 1; the charter gives no A2 rule. The item maps are generated from the item data, so they always match the papers."
+      },
+      {
+        "en": "Answer keys: on each paper. Listening scripts: on the scripts sheet and in the listening keys."
+      }
+    ]
+  },
+  "record": {
+    "id": "stage2",
+    "title": {
+      "en": "Stage 2"
+    },
+    "cefr": "A2",
+    "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "completion": {
+      "flag": "stage2_complete",
+      "label": "Malay A2 · Stage 2 complete",
+      "rule": {
+        "en": "pass the A2 stage test (either version) by the pass rule"
+      },
+      "note": {
+        "en": "Hanashishou band 1 (Foundation) is roughly A2 (charter section 7); a learner who completes Stage 2 starts band 1 scenes. Scenes get chapter tags in build step 6; nothing is built in Hanashishou here."
+      }
+    },
+    "hours": {
+      "blocks": {
+        "teaching_units": 55,
+        "reviews": 3,
+        "writing": 4,
+        "chapter18": 5
+      },
+      "total_blocks": 67,
+      "block_minutes": 45,
+      "total_hours": 50.25,
+      "note": {
+        "en": "Plan section 1: 11 teaching units x 5 blocks, 3 reviews, 4 writing blocks, 5 chapter 18 blocks. Each further six learners adds a speaking block outside this total (Sam, A3)."
+      }
+    },
+    "carry_forward": {
+      "chapters": [
+        16,
+        17
+      ],
+      "note": {
+        "en": "Chapters 16 and 17 have their own chapter 18 tasks: every one of their frames returns in 18A and 18B. Their third return (chapters n+3 and 18 for the others) falls after chapter 18, so it is carried forward to Stage 3."
+      }
+    },
+    "learner_records": {
+      "en": "none: the result sheet is paper; Cikgu Sensai stores no learner data. Kata-Kata does not read or write learner data in the Guru area either."
+    },
+    "review_status": "draft"
+  }
+}

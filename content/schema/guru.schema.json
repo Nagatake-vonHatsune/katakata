@@ -16,17 +16,10 @@
     "title",
     "goal",
     "plan",
-    "grammar",
-    "examples",
-    "drills",
-    "conversations",
-    "listening",
-    "reading",
     "writing",
     "review",
     "tasks",
     "culture",
-    "tests",
     "skills"
   ],
   "properties": {
@@ -44,6 +37,47 @@
       "type": "integer",
       "minimum": 1,
       "maximum": 18
+    },
+    "kind": {
+      "enum": [
+        "review"
+      ],
+      "description": "Only for the Stage review chapter (chapter 18 of Stage 2): it has no grammar, examples, drills, conversation, listening, reading or test of its own (those are in the stage file), only the review sheets in `review`. Absent for a teaching chapter, which must have all of them."
+    },
+    "stage": {
+      "type": "string",
+      "pattern": "^stage\\d+$",
+      "description": "The stage file (content/guru/<lang>/stageN.json) whose test this chapter's review blocks lead to; the stage's `after_chapter` is this chapter."
+    },
+    "review_pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frames",
+        "lines",
+        "cards"
+      ],
+      "description": "The Kata-Kata review pack this chapter is built on (the Kelas pack of the same chapter): its frames, its scenario lines and its Sedia Kelas review cards. Checked against the pack.",
+      "properties": {
+        "frames": {
+          "$ref": "#/$defs/frames"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^ms-c\\d\\d-s\\d\\d$"
+          }
+        },
+        "cards": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/cardId"
+          }
+        }
+      }
     },
     "status": {
       "enum": [
@@ -1082,6 +1116,19 @@
         "ref": {
           "$ref": "#/$defs/cid",
           "description": "The component this step uses."
+        },
+        "stage": {
+          "type": "string",
+          "pattern": "^stage\\d+$",
+          "description": "The stage entry this step uses (the A2 stage test papers in blocks 18C and 18D)."
+        },
+        "stage_section": {
+          "enum": [
+            "test",
+            "sheet",
+            "record"
+          ],
+          "description": "The section of that stage entry."
         }
       }
     },
@@ -1394,8 +1441,58 @@
           "type": "string",
           "pattern": "^\\d{1,2}[A-C]?$",
           "description": "Cikgu Sensai unit (2A, 2B …) when a chapter has several; omitted for a one-unit chapter."
+        },
+        "frames": {
+          "$ref": "#/$defs/frames",
+          "description": "The Kata-Kata frames the sheet reviews (review sheets)."
         }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "kind"
+        ],
+        "properties": {
+          "kind": {
+            "const": "review"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "grammar"
+              ]
+            },
+            {
+              "required": [
+                "conversations"
+              ]
+            },
+            {
+              "required": [
+                "tests"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "grammar",
+          "examples",
+          "drills",
+          "conversations",
+          "listening",
+          "reading",
+          "tests"
+        ]
+      }
+    }
+  ]
 }
