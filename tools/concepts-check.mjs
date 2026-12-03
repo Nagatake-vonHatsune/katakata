@@ -4,7 +4,7 @@
 // 2. Every pointer resolves:
 //    - Kata-Kata: `f:cNN-fNN` against the frames of the live Kelas packs (ms-cNN-fNN), `f:xNN-fNN` against a ⚡ pack's frames,
 //      `g:cNN-gNN` against the Guru chapter files' grammar points (ms-cNN-gNN), `xNN` against a live ⚡ pack, `#/route` against
-//      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts). `..` ranges resolve member by member.
+//      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts). `..` ranges resolve member by member.
 //    - Hanashishou: against content/concepts/hanashishou-index.json, pinned to one Hanashishou commit (tools/hanashishou-index.mjs).
 // 3. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs; every English rung has a level_check.
 import { readFileSync, readdirSync } from 'node:fs';
@@ -36,13 +36,16 @@ export function loadKataKata(packs, root = ROOT) {
     if (g.status !== 'live') continue;
     for (const pt of g.grammar?.points ?? []) points.add(pt.id);
   }
-  // Routes: the cases of the router in src/main.ts; `nombor` also takes one of its parts, `sedia/N` a chapter with a Kelas pack.
+  // Routes: the cases of the router in src/main.ts; `nombor` also takes one of its parts, `sedia/N` a chapter with a Kelas pack,
+  // `kala/ms` (Sudah & Selalu, Malay only) optionally one of its parts (src/core/kala.ts).
   const main = readFileSync(join(root, 'src', 'main.ts'), 'utf8');
   const top = new Set([...main.matchAll(/case '([a-z]+)':/g)].map((m) => m[1]));
   const partsSrc = readFileSync(join(root, 'src', 'core', 'nombor.ts'), 'utf8').match(/export const PARTS: PartId\[\] = \[([^\]]*)\]/);
   const nomborParts = new Set(partsSrc ? [...partsSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
+  const kalaSrc = readFileSync(join(root, 'src', 'core', 'kala.ts'), 'utf8').match(/export const KALA_PARTS: KalaPart\[\] = \[([^\]]*)\]/);
+  const kalaParts = new Set(kalaSrc ? [...kalaSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const chapters = new Set(packs.filter((p) => p.kind === 'kelas' && p.status === 'live').map((p) => p.chapter));
-  return { frames, stretch, points, top, nomborParts, chapters };
+  return { frames, stretch, points, top, nomborParts, kalaParts, chapters };
 }
 
 /** Expand `f:c04-f03..f06` to its member ids; a plain pointer gives itself. Returns null when the shape is not a Kata-Kata id pointer. */
@@ -73,6 +76,7 @@ export function resolvePointer(ptr, lang, kk, hs) {
     if (!kk.top.has(route)) return bad(`no route "${route}" in src/main.ts`);
     if (route === 'nombor' && !(arg && kk.nomborParts.has(arg) && !sub)) return bad(`Nombor & Masa has no part "${arg}"`);
     if (route === 'sedia' && !(arg && kk.chapters.has(Number(arg)))) return bad(`no live Kelas chapter ${arg}`);
+    if (route === 'kala' && !(arg === 'ms' && (!sub || kk.kalaParts.has(sub)))) return bad(`Sudah & Selalu has no page "${[arg, sub].filter(Boolean).join('/')}" (kala/ms or kala/ms/<part>)`);
     return [];
   }
   if (/^[fg]:/.test(ptr)) {

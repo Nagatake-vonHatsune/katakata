@@ -1871,6 +1871,77 @@ button.nm-rel-cell { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .nm-flip, .nm-pop { animation: none; } }
 .nm-rel-cell b { font-size: 0.92rem; overflow-wrap: anywhere; }
 
+/* Sudah & Selalu (src/views/kala.ts, kala-charts.ts): the timeline, the week strip with ticks, the explorer controls. Theme variables only. */
+.kala-level { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.kala-chip { font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--text); }
+.kala-chip.on { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.kala-chip-ch { background: var(--brand-soft); border-color: var(--brand); color: var(--brand); }
+.kala-pick { display: flex; flex-direction: column; gap: 4px; }
+.kala-pick-label { font-weight: 700; color: var(--muted); }
+.kala-chips { flex-wrap: wrap; gap: 6px; }
+.kala-chips .btn { flex: 0 0 auto; min-height: 40px; }
+.kala-chip-btn.on { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.kala-chip-btn:disabled { opacity: 0.4; }
+.kala-stage { min-height: 120px; }
+.kala-slider { width: 100%; accent-color: var(--accent); min-height: 32px; }
+.kala-meaning { margin: 0; }
+.kala-note { background: var(--surface-2); border-radius: 10px; padding: 6px 10px; margin: 0; }
+.kala-approx { display: flex; flex-direction: column; gap: 4px; padding: 8px 12px; border-radius: 12px; border: 1.5px dashed var(--line); }
+.kala-approx p { margin: 0; }
+.kala-tag-approx { background: var(--surface-2); color: var(--muted); }
+.kala-line { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; overflow: visible; }
+.kala-line-small { max-width: 220px; }
+.kala-axis { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; }
+.kala-arrow { fill: var(--muted); }
+.kala-tick { stroke: var(--muted); stroke-width: 2; }
+.kala-day-label, .kala-end-label, .kala-now-label { font-size: 11px; fill: var(--muted); font-weight: 700; }
+.kala-now-label { fill: var(--text); }
+.kala-gap { font-size: 14px; fill: var(--muted); }
+.kala-count-label { font-size: 11px; font-weight: 800; fill: var(--text); }
+.kala-now { stroke: var(--text); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.kala-done { fill: var(--ok); }
+.kala-check { fill: none; stroke: var(--brand-ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.kala-on { fill: var(--accent); }
+.kala-play-glyph { fill: var(--surface); }
+.kala-open { fill: var(--surface); stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.kala-glyph { font-size: 13px; font-weight: 800; fill: var(--accent); }
+.kala-none { fill: var(--surface); stroke: var(--danger); stroke-width: 2.5; }
+.kala-cross { stroke: var(--danger); stroke-width: 2.5; stroke-linecap: round; }
+.kala-span { stroke: var(--accent); stroke-width: 7; stroke-linecap: round; }
+.kala-span-dash { stroke: var(--accent); stroke-width: 4; stroke-dasharray: 4 4; }
+.kala-span-faint { stroke: var(--ok); stroke-width: 5; stroke-linecap: round; opacity: 0.35; }
+.kala-span-empty { stroke: var(--danger); stroke-width: 3; stroke-dasharray: 2 5; opacity: 0.6; }
+.kala-band { fill: var(--accent); opacity: 0.22; }
+.kala-pulse { fill: var(--accent); opacity: 0.25; transform-box: fill-box; transform-origin: center; animation: kala-pulse 1.6s ease-in-out infinite; }
+@keyframes kala-pulse { 50% { transform: scale(1.25); opacity: 0.08; } }
+.kala-icon { font-size: 20px; }
+.kala-week { display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 360px; margin: 0 auto; }
+.kala-week-head { display: flex; justify-content: center; align-items: center; gap: 10px; }
+.kala-icon-big { font-size: 1.6rem; }
+.kala-week-count { font-weight: 800; }
+.kala-week-small { max-width: 240px; gap: 2px; }
+.kala-week-small .kala-icon-big { font-size: 1.1rem; }
+.kala-week-small .kala-week-count { font-size: 0.85rem; }
+.kala-week-small .nm-week-day { min-height: 0; padding: 2px 0; font-size: 0.7rem; }
+.nm-week-day.ticked { background: var(--accent); border-color: var(--accent); color: #fff; }
+.nm-week-day.ticked .nm-week-mark { font-weight: 800; }
+.kala-pic { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; }
+.kala-cue { margin-top: 6px; }
+.kala-q-stage { flex-direction: column; gap: 6px; }
+.kala-options-pics .kala-opt { justify-content: center; padding: 6px; }
+.kala-chart-row { display: flex; gap: 10px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.kala-chart-pic { flex: 0 0 46%; max-width: 200px; }
+.kala-spoken { color: var(--brand); font-weight: 700; }
+.kala-scale { display: flex; flex-direction: column; gap: 6px; }
+.kala-scale-row { display: grid; grid-template-columns: 7.5rem 1fr; gap: 2px 8px; align-items: center; }
+.kala-scale-row .small { grid-column: 1 / -1; }
+.kala-scale-bar { height: 10px; border-radius: 999px; background: linear-gradient(to right, transparent calc(var(--from) / 7 * 100% - 7%), var(--accent) calc(var(--from) / 7 * 100% - 7%), var(--accent) calc(var(--to) / 7 * 100%), transparent calc(var(--to) / 7 * 100%)), var(--surface-2); opacity: 0.85; }
+.kala-hs { margin-top: 8px; text-align: left; }
+.kala-hs ul { padding-left: 1.2em; }
+.kala-hs a { font-weight: 700; }
+.kala-drill-btn { margin-top: 4px; }
+@media (prefers-reduced-motion: reduce) { .kala-pulse { animation: none; } }
+
 /* 🔥 checkpoint bar (docs/STRETCH-STAGE-design.md section 2): one track, one segment per checkpoint, a mark at each end */
 .cp {
   position: relative;

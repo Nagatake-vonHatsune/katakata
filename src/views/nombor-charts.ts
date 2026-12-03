@@ -136,14 +136,17 @@ export function calendarPage(day: number | null, month: number, year: number, on
 }
 
 /** The week from Ahad to Sabtu; today and an optional target day are marked. */
-export function weekStrip(today: number | null, target: number | null, onPick?: (d: number) => void, names = true): HTMLElement {
+export function weekStrip(today: number | null, target: number | null, onPick?: (d: number) => void, names = true, ticks?: ReadonlySet<number>): HTMLElement {
   return h(
     'div',
     { class: 'nm-week' },
     DAYS.map((d, i) => {
-      const cls = 'nm-week-day' + (i === today ? ' today' : '') + (i === target ? ' target' : '');
-      const inner = [names ? h('b', { lang: 'ms' }, d) : h('b', null, dayName(i).slice(0, getLang() === 'ja' ? 1 : 3)), h('span', { class: 'nm-week-mark', 'aria-hidden': 'true' }, i === target ? '❓' : i === today ? '📍' : '')];
-      return onPick ? h('button', { class: cls, type: 'button', onclick: () => onPick(i) }, inner) : h('span', { class: cls }, inner);
+      // ticks (Sudah & Selalu's frequency strip): the days the action happens, each marked ✓.
+      const ticked = ticks?.has(i) ?? false;
+      const cls = 'nm-week-day' + (i === today ? ' today' : '') + (i === target ? ' target' : '') + (ticked ? ' ticked' : '');
+      const inner = [names ? h('b', { lang: 'ms' }, d) : h('b', null, dayName(i).slice(0, getLang() === 'ja' ? 1 : 3)), h('span', { class: 'nm-week-mark', 'aria-hidden': 'true' }, i === target ? '❓' : i === today ? '📍' : ticked ? '✓' : '')];
+      const pressed = ticks && onPick ? { 'aria-pressed': String(ticked) } : {};
+      return onPick ? h('button', { class: cls, type: 'button', ...pressed, onclick: () => onPick(i) }, inner) : h('span', { class: cls }, inner);
     }),
   );
 }

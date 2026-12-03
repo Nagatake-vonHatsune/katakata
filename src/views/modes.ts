@@ -78,6 +78,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
           ? h('div', { class: 'stretch-entry' }, stretchChip(chapter, nav))
           : null,
       dialogueSection(chapter, nav),
+      // Chapter 4 teaches the aspect and frequency words: a way into the Sudah & Selalu drill (Sam, 3 Dec 2026).
+      chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: 'ms' }, f.frame), h('br'), h('span', { class: 'muted small' }, lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en))))),
       scene
         ? h(
