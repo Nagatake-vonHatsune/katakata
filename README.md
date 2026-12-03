@@ -133,7 +133,7 @@ Kata-Kata is the step before [Hanashishou 話匠](https://hanashishou.vonhatsune
   ordered by how many scenes use the word. Card text comes from the ledger row; the note gives a real line, the standard partner of a
   spoken form and the scenes. Which scene meets which row is Hanashishou's own audit, kept in `content/bridge/hanashishou-metfirst.json`
   (`tools/bridge-metfirst.sh ../hanashishou` remakes it); `npm run bridge:import` then rebuilds the packs (Hanashishou checkout at
-  `../hanashishou`, now `4be57ac`) and gives the same files on a second run, before or after the ledger write-back.
+  `../hanashishou`, now `0c6cef2`) and gives the same files on a second run, before or after the ledger write-back.
 - **Hand-off:** 話匠へ exports `katakata-words_<name>_<date>.json` (format: `src/core/bridge.ts`, version 1)
   and opens Hanashishou's `#/katakata?ui=<lang>` import screen. Hanashishou adds matching words to its Malay
   deck, sets Malay as the learnt language and suggests a starting band (always 1, after Stage 1 and
