@@ -361,23 +361,40 @@ describe('Guru Stage 2 (content/guru/ms/stage2.json)', () => {
     expect(checkGuru(packs, { stages: [g] }).errors.join('\n')).toMatch(/review component review-18z is not in chapter 18/);
   });
 
-  it('blocks a missing compulsory card, an item map that does not match and a version that is not parallel', () => {
-    let g = st2();
+  // Each case re-runs the whole chapter check (about 4 s), so six of them in one test came close to the 30 s timeout on a slow CI run.
+  // One test per case keeps every assertion and gives each its own budget.
+  it('blocks a missing compulsory card', () => {
+    const g = st2();
     g.test.versions[0].papers[3].parts[1].items[0].compulsory = 'mishap';
     expect(stageErrors(g).join('\n')).toMatch(/version A needs 2 compulsory request cards, not 1/);
-    g = st2();
+  });
+
+  it('blocks an item map that does not match', () => {
+    const g = st2();
     g.sheet.sections.find((x: any) => x.heading.en === 'Item map · Version B').lines[1].en = 'B-L1 · 2 · ch 12 · c12-f04';
     expect(stageErrors(g).join('\n')).toMatch(/the item map of version B does not match its items/);
-    g = st2();
+  });
+
+  it('blocks a version that is not parallel', () => {
+    const g = st2();
     g.test.versions[1].papers[1].parts[0].items.pop();
     expect(stageErrors(g).join('\n')).toMatch(/version B is not parallel to version A/);
-    g = st2();
+  });
+
+  it('blocks a frame that does not exist', () => {
+    const g = st2();
     g.test.versions[0].papers[0].parts[0].items[0].frames = ['ms-c12-f99'];
     expect(stageErrors(g).join('\n')).toMatch(/frame ms-c12-f99 does not exist/);
-    g = st2();
+  });
+
+  it('blocks a record whose writing blocks differ from the chapter files', () => {
+    const g = st2();
     g.record.hours.blocks.writing = 3;
     expect(stageErrors(g).join('\n')).toMatch(/the hours check says 3 writing blocks, the chapter files have 4/);
-    g = st2();
+  });
+
+  it('blocks a record whose total blocks do not add up', () => {
+    const g = st2();
     g.record.hours.total_blocks = 66;
     expect(stageErrors(g).join('\n')).toMatch(/hours check blocks add up to 67, not 66/);
   });
