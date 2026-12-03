@@ -234,8 +234,8 @@ def main(hana, map_out=None):
             ex = r["example"]["text"].strip()
         ex = ex.strip() if ex else None
         if ex and term.strip().lower() == "hari bulan":
-            # Sam, 15 Nov 2026 (L-1410): two words. Hanashishou's scenes still write «haribulan» until its next sync;
-            # the card note quotes the corrected spelling.
+            # Sam, 15 Nov 2026 (L-1410): two words. Hanashishou writes «hari bulan» since ca7adbf (28 Nov 2026); the
+            # replace stays for an older Hanashishou checkout, so the card note always quotes the corrected spelling.
             ex = ex.replace("haribulan", "hari bulan")
         if ex:
             parts.append(f"Hanashishou: {ex}" if ex[-1] in ".!?…»\"" else f"Hanashishou: {ex}.")
@@ -250,7 +250,7 @@ def main(hana, map_out=None):
         if sc:
             parts.append(sc)
         if not r["eps"] and old_card and old_card.get("note"):
-            # A card no scene meets any more (L-1410 «hari bulan»: Hanashishou still writes «haribulan» until its next sync)
+            # A card no scene meets any more (L-1410 «hari bulan», while Hanashishou still wrote «haribulan»; ca7adbf fixed that)
             # keeps the note it had.
             return old_card["note"]
         return " ".join(parts) or None

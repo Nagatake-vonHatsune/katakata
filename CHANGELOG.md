@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Jambatan re-pinned to Hanashishou `0c6cef2` (3 Dec 2026)** (was `4be57ac`; Hanashishou's Stage 3 alignment changed 33 `course.json` entries).
+  - `content/bridge/hanashishou-metfirst.json` remade (877 ledger rows; ⚡ and class rows are now listed, the importer still builds 512 cards); the importer's second run is identical.
+  - Card set unchanged (512 cards, nine scenes, none added or removed). Two notes changed: `ms-j-daily-life-52` «hari bulan» (example «1 hari bulan», was «10 hari bulan») and `ms-j-daily-life-122` «diperbaharui» (quotes «1 hari bulan»). `ms-j-daily-life-52` moves to the front of its scene (4 scenes now meet it).
+  - No word needs a new ledger row: the audit's list of scene words with no ledger row lost only «haribulan» (75 left, none new).
+  - HANDOFF: Hanashishou lines brought up to date; the release step now pushes only the session branch and opens a pull request.
+
 - **Kata-Kata owns the shared stage rules (30 Nov 2026).** Cikgu Sensai is frozen and archived; its Python checker is retired. Report: [docs/RULES-OWNER-report.md](docs/RULES-OWNER-report.md).
   - `content/rules/SOURCE.json` says "maintained here" (origin Cikgu Sensai `7e436f3`); the hash-lock test is a normal fixtures test; headers of `tools/stage-rules.mjs` and `tools/affix-guard.mjs` and HANDOFF's Rules section say so.
   - Two Cikgu Sensai checks ported (`ruleProblems()` in `tools/stage-rules.mjs`, run by `npm run content:check` and the unit tests): whole words match the ledger; `content/rules/malay-roots.json` equals `lookalike_roots.sam_local`. Both pass on L-2034. The ter- superlative part of the whole-words check accepts «terbaru» (L-1779) and «tertinggi» (L-1780), which have «Ch6 (extension)» rows of their own; no rule or ledger change.

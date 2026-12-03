@@ -15,7 +15,7 @@ now show (used for the ledger write-back).
 
 Then run:
     python3 -I tools/import_vocab_bank.py <out-v6.xlsx>
-    python3 -I tools/import_hanashishou_bridge.py ../hanashishou   (Hanashishou at 4be57ac, the commit the
+    python3 -I tools/import_hanashishou_bridge.py ../hanashishou   (Hanashishou at 0c6cef2, the commit the
                                                                     Jambatan packs come from)
 so the Jambatan packs follow the ledger (step 6b: a card for every word the scenes meet first).
 """
