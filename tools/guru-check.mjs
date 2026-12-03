@@ -225,8 +225,8 @@ export function checkGuru(packs, opts = {}) {
     const ids = componentIds(g);
     const dup = ids.filter((x, i) => ids.indexOf(x) !== i);
     for (const d of new Set(dup)) errors.push(`${at}: component id ${d} is used twice`);
-    const pointIds = new Set(g.grammar.points.map((p) => p.id));
-    for (const p of g.grammar.points) if (Number(p.id.slice(4, 6)) !== N) errors.push(`${at}: grammar point ${p.id} is not a chapter ${N} point`);
+    const pointIds = new Set((g.grammar?.points ?? []).map((p) => p.id));
+    for (const p of g.grammar?.points ?? []) if (Number(p.id.slice(4, 6)) !== N) errors.push(`${at}: grammar point ${p.id} is not a chapter ${N} point`);
     const walkRefs = (v, path) => {
       if (Array.isArray(v)) return v.forEach((x, i) => walkRefs(x, [...path, i]));
       if (!isObj(v)) return;
@@ -256,6 +256,40 @@ export function checkGuru(packs, opts = {}) {
     };
     walkRefs(g, []);
 
+    // A review chapter names its stage (both ways) and the Kata-Kata review pack it is built on.
+    if (g.kind === 'review') {
+      const st = (opts.stages ?? (opts.files ? [] : loadStageFiles())).find((x) => x.id === g.stage);
+      if (!g.stage) errors.push(`${at}: a review chapter must name its stage`);
+      else if (opts.files && !opts.stages) {
+        /* partial run: the stage file is not loaded */
+      } else if (!st) errors.push(`${at}: stage ${g.stage} has no file`);
+      else {
+        if (st.after_chapter !== N) errors.push(`${at}: ${g.stage} is shown after chapter ${st.after_chapter}, not after this review chapter ${N}`);
+        if (st.review_chapter?.chapter !== N) errors.push(`${at}: ${st.id} does not name chapter ${N} as its review chapter`);
+        for (const id of st.review_chapter?.components ?? []) if (!(g.review ?? []).some((r) => r.id === id)) errors.push(`${at}: ${st.id} review component ${id} is not a review sheet of this chapter`);
+        for (const r of g.review ?? []) if (!(st.review_chapter?.components ?? []).includes(r.id) && r.id !== 'opener') errors.push(`${at}: review sheet ${r.id} is not named by ${st.id}`);
+      }
+      const pack = packs.find((p) => p.kind === 'kelas' && p.chapter === N);
+      const rp = g.review_pack;
+      if (!rp) errors.push(`${at}: a review chapter needs review_pack`);
+      else if (pack) {
+        const want = {
+          frames: (pack.frames ?? []).map((f) => f.id),
+          lines: (pack.scenario?.lines ?? []).map((l) => l.id),
+          cards: pack.sedia_kelas?.cards ?? [],
+        };
+        for (const k of Object.keys(want)) if (JSON.stringify(rp[k]) !== JSON.stringify(want[k])) errors.push(`${at}: review_pack.${k} does not match the Kelas pack of chapter ${N}`);
+      }
+    } else if (g.stage || g.review_pack) errors.push(`${at}: only a review chapter has stage and review_pack`);
+    for (const b of g.plan.blocks) for (const x of b.steps) {
+      if (x.stage) {
+        const st = (opts.stages ?? loadStageFiles()).find((y) => y.id === x.stage);
+        if (!st) errors.push(`${at}: plan block ${b.id} names stage ${x.stage}, which has no file`);
+        else if (st.after_chapter !== N) errors.push(`${at}: plan block ${b.id} names ${x.stage}, which is not this chapter's stage`);
+        if (x.stage && !x.stage_section) errors.push(`${at}: plan block ${b.id} step ${x.from} names a stage without a section`);
+      }
+    }
+
     // Time
     for (const b of g.plan.blocks) checkSteps(b.steps, b.minutes, `${at}: plan block ${b.id}`, errors);
     const blockIds = g.plan.blocks.map((b) => `${b.unit ? b.unit + ' ' : ''}${b.id}`);
@@ -271,7 +305,7 @@ export function checkGuru(packs, opts = {}) {
     if (g.fast) checkSteps(g.fast.steps, g.fast.minutes, `${at}: fast course`, errors);
 
     // Conversations: the gapped version filled from gap_key is the model.
-    for (const c of g.conversations) {
+    for (const c of g.conversations ?? []) {
     const answers = [...c.gap_key];
     const gaps = c.gapped.reduce((n, l) => n + (l.ms?.match(/___/g)?.length ?? 0), 0);
     if (gaps !== c.gap_key.length) errors.push(`${at}: ${c.id} has ${gaps} gaps but ${c.gap_key.length} gap_key entries`);
@@ -311,7 +345,19 @@ export function checkGuru(packs, opts = {}) {
     if (g.chapters[g.chapters.length - 1] !== N) errors.push(`${at}: the stage's last chapter ${g.chapters[g.chapters.length - 1]} is not after_chapter ${N}`);
     if (!g.chapters.every((c, i) => i === 0 || c === g.chapters[i - 1] + 1)) errors.push(`${at}: chapters must be consecutive`);
     for (const c of g.chapters) if (!packs.some((p) => p.kind === 'kelas' && p.chapter === c)) errors.push(`${at}: no Kelas pack for chapter ${c}`);
+    const reviewCh = g.review_chapter?.chapter;
+    if (!!g.review === !!g.review_chapter) errors.push(`${at}: exactly one of review and review_chapter is needed`);
+    if (g.review_chapter) {
+      if (reviewCh !== N) errors.push(`${at}: review_chapter ${reviewCh} is not after_chapter ${N}`);
+      const rc = files.find((x) => x.chapter === reviewCh);
+      if (!opts.files && !rc) errors.push(`${at}: review chapter ${reviewCh} has no Guru file`);
+      else if (rc) {
+        if (rc.stage !== g.id) errors.push(`${at}: chapter ${reviewCh} does not name ${g.id} in stage`);
+        for (const id of g.review_chapter.components) if (!(rc.review ?? []).some((r) => r.id === id)) errors.push(`${at}: review component ${id} is not in chapter ${reviewCh}`);
+      }
+    }
     const test = g.test;
+    const frameIds = new Set(frames.keys());
     // ids unique across the file; cards exist and are not from a later chapter; chapters named are in the stage
     const seen = new Set();
     const items = [];
@@ -326,7 +372,12 @@ export function checkGuru(packs, opts = {}) {
             seen.add(it.id);
             if (it.id[0] !== v.id) errors.push(`${at}: item ${it.id} is in version ${v.id}`);
             if (it.id[2] !== paper.sub_type[0].toUpperCase()) errors.push(`${at}: item ${it.id} is not a ${paper.sub_type} item`);
-            for (const c of it.chapters) if (!g.chapters.includes(c)) errors.push(`${at}: item ${it.id} names chapter ${c}, which is not in the stage`);
+            // an item may test an earlier chapter's skill in a stage task (Stage 2: the lost-property form uses chapters 3 and 4 words)
+            for (const c of it.chapters) if (!g.chapters.includes(c) && c > N) errors.push(`${at}: item ${it.id} names chapter ${c}, after the stage`);
+            for (const id of it.frames ?? []) {
+              if (!frameIds.has(id)) errors.push(`${at}: item ${it.id} frame ${id} does not exist`);
+              else if (frames.get(id) > N) errors.push(`${at}: item ${it.id} frame ${id} is from chapter ${frames.get(id)}, after ${N}`);
+            }
             for (const id of it.cards ?? []) {
               const c = cards.get(id);
               if (!c) errors.push(`${at}: item ${it.id} card ${id} does not exist`);
@@ -343,10 +394,12 @@ export function checkGuru(packs, opts = {}) {
         } else {
           const intro = marks.find((x) => x.id.endsWith('-S1'));
           const cardMarks = marks.filter((x) => /-S2\./.test(x.id));
-          const flagged = cardMarks.filter((x) => x.compulsory === 'card');
-          const others = cardMarks.filter((x) => x.compulsory !== 'card');
-          if (!intro || flagged.length !== 1 || !others.length || intro.marks + flagged[0].marks + Math.max(...others.map((x) => x.marks)) !== paper.marks)
-            errors.push(`${at}: ${paper.id}: the self-introduction, the compulsory card and one other card must add up to ${paper.marks} marks`);
+          // the examiner uses one card of each group: the cards flagged alike are alternatives (Stage 1: the compulsory card and one of the
+          // others; Stage 2: one request card and one mishap card)
+          const groups = new Map();
+          for (const x of cardMarks) groups.set(x.compulsory ?? '', Math.max(groups.get(x.compulsory ?? '') ?? 0, x.marks));
+          if (!intro || !groups.size || intro.marks + [...groups.values()].reduce((a, b) => a + b, 0) !== paper.marks)
+            errors.push(`${at}: ${paper.id}: the self-introduction and one card of each group must add up to ${paper.marks} marks`);
         }
       }
     }
@@ -359,11 +412,21 @@ export function checkGuru(packs, opts = {}) {
     for (const v of rest) if (shape(v) !== shape(first)) errors.push(`${at}: version ${v.id} is not parallel to version ${first.id} (items, marks or the compulsory flags differ)`);
     for (const v of test.versions) {
       const mine = items.filter((x) => x.v === v.id);
-      for (const c of g.chapters) if (!mine.some((x) => x.it.chapters.includes(c))) errors.push(`${at}: version ${v.id} has no item for chapter ${c}`);
+      for (const c of g.chapters) if (c !== reviewCh && !mine.some((x) => x.it.chapters.includes(c))) errors.push(`${at}: version ${v.id} has no item for chapter ${c}`);
       const flagged = mine.filter((x) => x.it.compulsory);
-      if (flagged.filter((x) => x.it.compulsory === 'comparison').length !== 1 || flagged.filter((x) => x.it.compulsory === 'card').length !== 1)
-        errors.push(`${at}: version ${v.id} needs one compulsory comparison item and one compulsory card`);
-      for (const x of flagged) if (!x.it.chapters.includes(test.compulsory_chapter)) errors.push(`${at}: compulsory item ${x.it.id} does not test chapter ${test.compulsory_chapter}`);
+      if (test.compulsory_kinds) {
+        for (const k of test.compulsory_kinds) {
+          const of = flagged.filter((x) => x.it.compulsory === k.kind);
+          if (of.length !== k.items) errors.push(`${at}: version ${v.id} needs ${k.items} compulsory ${k.kind} cards, not ${of.length}`);
+          for (const x of of) if (!x.it.chapters.includes(k.chapter)) errors.push(`${at}: compulsory item ${x.it.id} does not test chapter ${k.chapter}`);
+        }
+        for (const x of flagged) if (!test.compulsory_kinds.some((k) => k.kind === x.it.compulsory)) errors.push(`${at}: item ${x.it.id} is compulsory (${x.it.compulsory}) but the test names no such kind`);
+      } else {
+        if (test.compulsory_chapter === undefined) errors.push(`${at}: the test needs compulsory_chapter or compulsory_kinds`);
+        if (flagged.filter((x) => x.it.compulsory === 'comparison').length !== 1 || flagged.filter((x) => x.it.compulsory === 'card').length !== 1)
+          errors.push(`${at}: version ${v.id} needs one compulsory comparison item and one compulsory card`);
+        for (const x of flagged) if (!x.it.chapters.includes(test.compulsory_chapter)) errors.push(`${at}: compulsory item ${x.it.id} does not test chapter ${test.compulsory_chapter}`);
+      }
     }
     // the administration sheet's item maps are made from the items: they must say what the items say
     for (const v of test.versions) {
@@ -373,15 +436,40 @@ export function checkGuru(packs, opts = {}) {
         continue;
       }
       const mine = items.filter((x) => x.v === v.id);
-      const want = mine.map((x) => `${x.it.id} · ${x.it.marks} · ch ${[...new Set(x.it.chapters)].sort((a, b) => a - b).join(', ')}${x.it.compulsory ? ` · compulsory (chapter ${test.compulsory_chapter})` : ''}`);
+      // Stage 1: `code · marks · ch N · compulsory (chapter 6)`; Stage 2 adds the frames, `code · marks · ch N, M · c12-f04 …`, and ends a pair card with ` · compulsory pair`
+      const want = mine.map(
+        (x) =>
+          `${x.it.id} · ${x.it.marks} · ch ${[...new Set(x.it.chapters)].sort((a, b) => a - b).join(', ')}` +
+          (x.it.frames?.length ? ` · ${x.it.frames.map((f) => f.slice(3)).join(' ')}` : '') +
+          (x.it.compulsory ? (test.compulsory_kinds ? ' · compulsory pair' : ` · compulsory (chapter ${test.compulsory_chapter})`) : ''),
+      );
       const got = sec.lines.map((l) => l.en).filter((l) => new RegExp(`^${v.id}-[LRWS]`).test(l) && l.includes(' · ch '));
       if (JSON.stringify(got) !== JSON.stringify(want)) errors.push(`${at}: the item map of version ${v.id} does not match its items`);
-      for (const c of g.chapters) {
+      for (const c of g.chapters.filter((x) => x !== reviewCh)) {
         const line = sec.lines.map((l) => l.en).find((l) => l.startsWith(`Ch ${c} · `));
         const codes = line ? line.slice(line.lastIndexOf(': ') + 2).split(', ') : [];
         const wantCodes = mine.filter((x) => x.it.chapters.includes(c)).map((x) => x.it.id);
         if (JSON.stringify(codes) !== JSON.stringify(wantCodes)) errors.push(`${at}: version ${v.id}: the chapter ${c} line of the item map does not match its items`);
       }
+    }
+    const hrs = g.record.hours;
+    if (hrs) {
+      const sum = Object.values(hrs.blocks).reduce((x, y) => x + y, 0);
+      if (sum !== hrs.total_blocks) errors.push(`${at}: the hours check blocks add up to ${sum}, not ${hrs.total_blocks}`);
+      // Stage 2: the hours check is made from the chapter files: the teaching blocks of its teaching chapters (units × 5), the review and writing blocks
+      // after chapters, and the review chapter's own blocks
+      if (hrs.blocks.teaching_units !== undefined && !opts.files) {
+        const mine = files.filter((x) => g.chapters.includes(x.chapter));
+        const teaching = mine.filter((x) => x.kind !== 'review');
+        const count = {
+          teaching_units: teaching.reduce((n, x) => n + x.plan.blocks.length, 0),
+          reviews: teaching.reduce((n, x) => n + (x.review ?? []).filter((r) => r.block === 'R').length, 0),
+          writing: teaching.reduce((n, x) => n + (x.writing ?? []).filter((r) => r.block === 'W').length, 0),
+          chapter18: mine.filter((x) => x.kind === 'review').reduce((n, x) => n + x.plan.blocks.length, 0),
+        };
+        for (const [k, v] of Object.entries(count)) if (hrs.blocks[k] !== v) errors.push(`${at}: the hours check says ${hrs.blocks[k]} ${k} blocks, the chapter files have ${v}`);
+      }
+      if (hrs.total_blocks * hrs.block_minutes / 60 !== hrs.total_hours) errors.push(`${at}: ${hrs.total_blocks} blocks of ${hrs.block_minutes} minutes are ${hrs.total_blocks * hrs.block_minutes / 60} hours, not ${hrs.total_hours}`);
     }
     // Malay: checked at the stage's last chapter, after the core packs of chapters 1 to N, as its own unit
     const segs = checkMalay(g, N, `guru-stage${g.stage}`, at, { checker, mentions, ledgerWords, core }, errors);
@@ -397,16 +485,16 @@ export function guruCounts(g) {
   return {
     plan_blocks: g.plan.blocks.length,
     plan_steps: g.plan.blocks.reduce((n, b) => n + b.steps.length, 0),
-    grammar_points: g.grammar.points.length,
-    grammar_notes: g.grammar.notes.length,
-    grammar_qa: g.grammar.notes.reduce((n, x) => n + x.qa.length, 0),
-    examples: g.examples.groups.reduce((n, x) => n + x.items.length, 0),
+    grammar_points: g.grammar?.points.length ?? 0,
+    grammar_notes: g.grammar?.notes.length ?? 0,
+    grammar_qa: (g.grammar?.notes ?? []).reduce((n, x) => n + x.qa.length, 0),
+    examples: (g.examples?.groups ?? []).reduce((n, x) => n + x.items.length, 0),
     drills: (g.drills ?? []).length,
     drill_items: drillItems,
-    conversations: g.conversations.length,
-    conversation_model_turns: g.conversations.reduce((n, c) => n + lines(c.model), 0),
-    conversation_gaps: g.conversations.reduce((n, c) => n + c.gap_key.length, 0),
-    conversation_changed_turns: g.conversations.reduce((n, c) => n + lines(c.changed.lines), 0),
+    conversations: (g.conversations ?? []).length,
+    conversation_model_turns: (g.conversations ?? []).reduce((n, c) => n + lines(c.model), 0),
+    conversation_gaps: (g.conversations ?? []).reduce((n, c) => n + c.gap_key.length, 0),
+    conversation_changed_turns: (g.conversations ?? []).reduce((n, c) => n + lines(c.changed.lines), 0),
     listening: (g.listening ?? []).length,
     listening_lines: (g.listening ?? []).reduce((n, x) => n + lines(x.script), 0),
     listening_questions: (g.listening ?? []).reduce((n, x) => n + x.questions.length, 0),
@@ -416,8 +504,8 @@ export function guruCounts(g) {
     review_blocks: (g.review ?? []).length,
     task_cards: (g.tasks ?? []).reduce((n, x) => n + x.cards.length, 0),
     culture_notes: (g.culture ?? []).length,
-    tests: g.tests.length,
-    test_items: g.tests.reduce((n, x) => n + x.items.length, 0),
+    tests: (g.tests ?? []).length,
+    test_items: (g.tests ?? []).reduce((n, x) => n + x.items.length, 0),
     skills_blocks: (g.skills ?? []).length,
     fast_core_words: g.fast?.core.length ?? 0,
   };

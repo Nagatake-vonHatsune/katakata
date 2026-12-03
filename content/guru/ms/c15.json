@@ -1,0 +1,3082 @@
+{
+  "schema": "katakata.guru/1",
+  "lang": "ms",
+  "id": "g15",
+  "chapter": 15,
+  "status": "live",
+  "ja_review": "pending",
+  "source": {
+    "repo": "Nagatake-vonHatsune/Cikgu-Sensai",
+    "commit": "53c89c9",
+    "files": [
+      "suite/ms_c15.py",
+      "suite/fast.py (chapter 15)"
+    ],
+    "note": "Ported 3 Dec 2026. Where Cikgu Sensai and Kata-Kata differ, Kata-Kata wins (docs/guru-c14-c18-port.md)."
+  },
+  "title": {
+    "en": "Describing with «yang»",
+    "ja": "«yang» で特徴を言う"
+  },
+  "genre": {
+    "en": "Lost property"
+  },
+  "goal": {
+    "en": "Say that something of yours is lost, describe it by colour, shape and features, say which one with «yang», and describe a person by what they wear, at a lost-property counter and at a station."
+  },
+  "scene": {
+    "en": "A weekday at the station in Kuala Lumpur: «Encik» Tanaka has lost his wallet and describes it at the lost-property counter. Then he tells «Encik» Rahman which of the Japanese visitors to look for, by what they wear and carry. All names, items and times are fictional.",
+    "ja": "クアラルンプールの駅の平日。田中さんは財布をなくし、遺失物の窓口で特徴を説明します。そのあと、日本からの訪問客のうちどの人を迎えればよいかを、身につけているものや持ち物でラーマンさんに伝えます。名前・物・時刻はすべて架空です。"
+  },
+  "plan": {
+    "before_after": [
+      {
+        "en": "Before Block A: Kata-Kata Sedia Kelas c15 (frames ms-c15-f01 and ms-c15-f02)."
+      },
+      {
+        "en": "After Block D: the Kata-Kata chapter 15 deck with spaced review, frames ms-c15-f01, ms-c15-f02, ms-c15-f03, ms-c15-f04, ms-c15-f05, ms-c15-f06 in the frame drill and Susun Ayat; about 3 hours of self-study for this unit (planning figure)."
+      },
+      {
+        "en": "Hanashishou (Stage 2): the plan links chapter 15 to the lost-property and station scenes. Their Malay is not yet tagged by chapter (build step 6), so do not assign them yet."
+      },
+      {
+        "en": "Next: the review block after chapter 15 (chapters 13 to 15 and earlier verb contrasts), then unit 16 (Kata-Kata c16)."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "A",
+        "title": {
+          "en": "Words and patterns"
+        },
+        "goal": {
+          "en": "I can say that something of mine is lost and describe it with «yang», a colour and a feature.",
+          "ja": "自分の物がなくなったことを言い、«yang»・色・特徴で説明できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: chapters 5, 8 and 14 (a colour, a piece of clothing, a counter, «kerana») from the opener prompts."
+            },
+            "ref": "opener"
+          },
+          {
+            "from": 5,
+            "to": 10,
+            "do": {
+              "en": "Tanya Cikgu questions from Kata-Kata."
+            }
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "do": {
+              "en": "Vocabulary focus: core words first, with each root; recognition and revision words are only pointed out."
+            },
+            "ref": "examples"
+          },
+          {
+            "from": 20,
+            "to": 40,
+            "do": {
+              "en": "Pattern focus: patterns 1 and 2 first («___ saya hilang», «yang ada» and «yang memakai»), question and answer before the rule; then the vocabulary in four groups with each whole word and its root (lost things 6, parts and materials 5, colour, shape and likeness 6, people and what they wear 4). Draw the order: Japanese 黒い財布 against Malay «dompet hitam» and «dompet yang hitam»."
+            },
+            "ref": "grammar"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "First substitutions (Drill 2, items 1 to 3)."
+            },
+            "ref": "drill-2"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": {
+          "en": "Drills and conversation"
+        },
+        "goal": {
+          "en": "I can describe a wallet or a bag by colour, shape and features, and say which one with «Yang mana satu?».",
+          "ja": "財布やバッグを色・形・特徴で説明し、«Yang mana satu?» でどれかを言える。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: say what is lost and give one colour."
+            }
+          },
+          {
+            "from": 5,
+            "to": 25,
+            "do": {
+              "en": "Drill ladder in order: pattern table, substitution, transformation (join with «yang» first), question and answer, question-word choice, short dialogues, then the markers drill."
+            },
+            "ref": "drill-1"
+          },
+          {
+            "from": 25,
+            "to": 40,
+            "do": {
+              "en": "Model conversation, gapped form, then the changed-facts variant."
+            },
+            "ref": "conversation"
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Pair rehearsal without the script."
+            },
+            "ref": "conversation"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "title": {
+          "en": "Listening and task"
+        },
+        "goal": {
+          "en": "I can follow a call that describes two visitors, read a lost-property form and tell a person by what they wear.",
+          "ja": "訪問客を二人説明する電話が分かり、遺失物の書類を読み、身につけているもので人を見分けられる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: each learner describes one thing in the room in two sentences without naming it."
+            }
+          },
+          {
+            "from": 5,
+            "to": 20,
+            "do": {
+              "en": "Listening: read the questions, two readings, check, then shadow three lines."
+            },
+            "ref": "listening-1"
+          },
+          {
+            "from": 20,
+            "to": 30,
+            "do": {
+              "en": "Reading and writing."
+            },
+            "ref": "reading-1"
+          },
+          {
+            "from": 30,
+            "to": 45,
+            "do": {
+              "en": "Task with role cards; announce the change of plan halfway."
+            },
+            "ref": "task-1"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "title": {
+          "en": "Review and test"
+        },
+        "goal": {
+          "en": "I can decide when «yang» is needed, use «memakai» for what people wear, and correct a short description.",
+          "ja": "«yang» が要るかどうかを判断し、身につけるものに «memakai» を使い、短い説明を直せる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 15,
+            "do": {
+              "en": "Mixed review: cumulative question-word drill (chapters 1 to 15), then the markers drill with new cues and a check of «yang» against no «yang»."
+            },
+            "ref": "drill-qw"
+          },
+          {
+            "from": 15,
+            "to": 25,
+            "do": {
+              "en": "Unit test (low-stakes)."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 25,
+            "to": 35,
+            "do": {
+              "en": "Self-check and feedback."
+            },
+            "ref": "test"
+          },
+          {
+            "from": 35,
+            "to": 45,
+            "do": {
+              "en": "Preview: the review block after chapter 15 (chapters 13 to 15 and earlier verb contrasts), then unit 16 (accidents and complaints; Kata-Kata c16)."
+            }
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "title": {
+          "en": "Scene transfer"
+        },
+        "goal": {
+          "en": "I can handle a short role-play at a lost-property counter or at a station, including a second item that looks the same.",
+          "ja": "遺失物の窓口や駅での短いロールプレイができ、よく似た二つ目の物にも対応できる。"
+        },
+        "minutes": 45,
+        "steps": [
+          {
+            "from": 0,
+            "to": 5,
+            "do": {
+              "en": "Recall: say three sentences that describe a bag or a person with «yang», «berwarna» and «seperti»."
+            }
+          },
+          {
+            "from": 5,
+            "to": 15,
+            "do": {
+              "en": "Scene listening: read the Kata-Kata scenario lines ms-c15-s01 to ms-c15-s17 (the lost-property counter, then the visitors) twice; learners tick «hilang», «yang», «memakai», «berwarna» and «seperti» when they hear them, and listen for «Yang itu!» in line 9."
+            }
+          },
+          {
+            "from": 15,
+            "to": 30,
+            "do": {
+              "en": "Role-play in pairs: pairs play the counter scene with their own fictional item, colour and features, without the script; then swap and describe a visitor at a station."
+            }
+          },
+          {
+            "from": 30,
+            "to": 40,
+            "do": {
+              "en": "Changed situation: a changed item: a second bag looks the same; one asks «Yang mana satu?», the other chooses by one feature and names something inside."
+            }
+          },
+          {
+            "from": 40,
+            "to": 45,
+            "do": {
+              "en": "Culture and usage note discussion, and the home-practice briefing."
+            },
+            "ref": "culture-1"
+          }
+        ]
+      }
+    ],
+    "listen_for": [
+      {
+        "en": "Load: 23 core words in four groups (lost things 7, parts and materials 5, colour, shape and likeness 7, people and what they wear 4), no recognition word, and revision of describing, clothes and papers, places and people, and talking. Suggested order: Block A the first two groups with patterns 1 and 2; Block B the last two groups with patterns 3 to 5. If the pilot shows 23 is too many, the natural cut is: «hilang», «dompet», «beg tangan», «zip», «berwarna», «bentuk», «seperti», «lelaki», «perempuan», «memakai» first; the rest second."
+      },
+      {
+        "en": "«yang» is the connector Japanese does not need. Japanese puts the whole description before the noun and links it with nothing: 黒い財布, 眼鏡をかけている男性. Malay puts the noun first and joins the description with «yang»: «dompet yang hitam» and «dompet hitam» both exist (the first stresses \"the black one\" against another), and «lelaki yang memakai cermin mata» needs «yang» because the description has a verb. «yang» is one word for \"who\", \"which\" and \"that\", for people and things."
+      },
+      {
+        "en": "When «yang» can be dropped: a single adjective straight after the noun («dompet hitam», «beg besar», «lelaki tinggi»). When it cannot: a clause with a verb or «ada» («beg yang ada zip», «perempuan yang memakai topi»), because «beg ada zip» is a whole sentence (\"the bag has a zip\"). «yang» stays when the noun is left out («Yang ada zip.», «Yang itu!») and after «yang mana» when one of two is chosen. A learner who drops «yang» before an adjective is understood; a learner who drops it before «ada» is not."
+      },
+      {
+        "en": "«memakai» covers glasses, clothes, a hat and shoes («memakai cermin mata», «memakai baju», «memakai topi», «memakai kasut»), where Japanese changes the verb: かける for glasses, 着る for clothes, かぶる for a hat and はく for shoes and trousers. It is the standard form of the everyday «pakai» (chapter 4): a dialogue may use «pakai», and the pattern examples and keys use «memakai». «memakai» also means \"to use\", which this unit does not drill."
+      },
+      {
+        "en": "«hilang» (lost) against ‹tertinggal› (left behind), which chapter 16 teaches: «Dompet saya hilang.» means you cannot find the wallet; ‹tertinggal› is for something you left somewhere by accident. Keep to «hilang» in this unit (the plan asks for «hilang» here and ‹tertinggal› in chapter 16). If a learner says ‹tertinggal›, accept it and say the word comes next chapter."
+      },
+      {
+        "en": "«seperti» and «seperti itu» / «seperti ini»: «seperti» is the standard word, and everyday speech says «macam» (chapter 5). «seperti itu» is the standard form of the spoken ‹macam tu›, which chapter 17 teaches, so it is only named here. «ini» is the thing near the speaker or in the hand, «itu» the one that is not."
+      },
+      {
+        "en": "Whole words and roots: «berjalur» (‹ber-› + ‹jalur›) and «berwarna» (‹ber-› + «warna») are each learned whole; «memakai» is ‹me-› + «pakai» with the p dropped; «bentuknya» is «bentuk» + ‹-nya›. «ciri» may be printed doubled, ‹ciri-ciri›, on forms: recognise both (repeated words come in Stage 3). «beg tangan», «cermin mata», «nombor plat» and «segi empat» are learned as phrases (cards ms-c15-007, -017, -009, -012)."
+      },
+      {
+        "en": "The ‹-kan› and bare-root rules from chapters 12 to 14 still hold: a dialogue line may keep Kata-Kata's everyday bare root («Saya sudah jumpa dia.»), and the pattern examples, keys and written forms use the meN- form («mencari», «membawa», «memakai»). A request takes the plain root («Tolong cari telefon saya.»). «dari» is for places («dari Jepun») and «daripada» for people and organisations."
+      },
+      {
+        "en": "Where Japanese learners usually slip: (1) leaving out «yang» before «ada» or a verb; (2) putting the description before the noun; (3) «saya hilang» for \"I lost it\" (it says \"I am missing\"); (4) one verb for each kind of clothing instead of «memakai»; (5) «seperti» followed by a clause instead of a noun; (6) answering «Yang mana satu?» with the noun again instead of «Yang ___.»"
+      },
+      {
+        "en": "Natural speech: «Yang itu!», «Seperti ini?» and «Ya, seperti itu, tetapi …» at the counter; «memakai», «yang» and «berwarna» in a description; the form says «Ciri» (often printed doubled, ‹ciri-ciri›) and «Sila ambil …». The scene follows Kata-Kata c15 (scenario lines ms-c15-s01 to s17, frames f01 to f06); turn 11 of the model joins s11 and s12. All names, items and times are fictional; learners may use an invented item."
+      },
+      {
+        "en": "Cumulative question words: chapters 1 to 15. Chapter 15 adds no new question word; «yang mana» (chapter 6) now picks one by its description."
+      }
+    ],
+    "key": [
+      {
+        "en": "Answer keys are on each component. Japanese text awaits native review."
+      },
+      {
+        "en": "Standard forms first; spoken forms are labelled. ber- verbs are taught as whole ledger forms, each with its root; no meN- verb (chapter 11) and no suffixed verb form (chapter 12)."
+      }
+    ]
+  },
+  "opener": {
+    "id": "opener",
+    "title": {
+      "en": "Chapter opener",
+      "ja": "導入"
+    },
+    "block": "A",
+    "minutes": 5,
+    "explain": {
+      "en": "Read the unit goals and the setting, recall earlier language without notes, then move on to the new material.",
+      "ja": "ユニットの目標と場面を確認し、前の章の表現を思い出してから新しい内容に進みます。"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Setting and recall",
+          "ja": "場面と復習"
+        },
+        "lines": [
+          {
+            "en": "Without notes, from chapters 5, 8 and 14: name a colour and a piece of clothing («Baju saya …»), say one thing with a counter («Ada dua …») and give one reason with «kerana».",
+            "ja": "第5章・第8章・第14章の復習：色と服を一つ言い（«Baju saya …»）、助数詞を使った文を一つ言い（«Ada dua …»）、«kerana» で理由を一つ言いましょう。"
+          },
+          {
+            "en": "Recall prompt: «Baju saya berwarna …» «Ada dua …» «Saya … kerana …»"
+          },
+          {
+            "en": "Write one question for Tanya Cikgu before you look at the new words.",
+            "ja": "新しい単語を見る前に、Tanya Cikgu への質問を一つ書きましょう。"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Classroom and home learning",
+          "ja": "授業と自習"
+        },
+        "lines": [
+          {
+            "en": "Before class: Kata-Kata Sedia Kelas c15 (frames ms-c15-f01 and ms-c15-f02).",
+            "ja": "授業前：Kata-Kata Sedia Kelas c15（文型 f01・f02）。"
+          },
+          {
+            "en": "After class: the chapter 15 cards for this unit (the 23 cards ms-c15-001 to ms-c15-023) and the frames ms-c15-f01 to f06.",
+            "ja": "授業後：このユニットの第15章のカード（23枚：ms-c15-001〜ms-c15-023）と文型 f01〜f06。"
+          },
+          {
+            "en": "Self-study planning figure: about three hours for this full-course unit.",
+            "ja": "自習の目安：このユニットで約3時間。"
+          }
+        ]
+      }
+    ],
+    "key": [
+      {
+        "en": "Recall is retrieval practice, not a score. Let learners try without notes first, then check together."
+      },
+      {
+        "en": "Recall answers: e.g. «Baju saya berwarna biru.» «Ada dua beg.» «Saya tidak datang kerana saya bekerja.» Then show the new step: «hilang» for lost, «yang» for which one, «berwarna» for colour and «seperti» for likeness."
+      }
+    ]
+  },
+  "grammar": {
+    "id": "grammar",
+    "title": {
+      "en": "Pattern and grammar focus",
+      "ja": "文型と文法"
+    },
+    "block": "A",
+    "minutes": 20,
+    "explain": {
+      "en": "Practise the questions and answers aloud first, then read the explanation.",
+      "ja": "まず質問と答えを声に出して練習し、そのあとで説明を読みます。日本語との比較は未監修です。"
+    },
+    "key": [
+      {
+        "en": "Model each A line; learners answer as B, then swap. Explain the rule only after they have used the pattern."
+      },
+      {
+        "en": "Pattern IDs are the Kata-Kata chapter 15 frames f01 to f06 (pattern 2 shows f01 and f03 together, the thing or person that has or wears; the patterns run f02, f01 and f03, f04, f06, f05). Explanations and Japanese comparisons are drafts."
+      },
+      {
+        "en": "Pattern 1: the thing comes first, then «saya», then «hilang». If a learner says «saya hilang dompet», give the situation (a wallet that cannot be found) and ask who or what is lost. Accept «hilang» for something you cannot find; if a learner means something left behind by accident, say that chapter 16 has a word for it."
+      },
+      {
+        "en": "Pattern 2: the noun, then «yang», then a short clause with «ada», «memakai» or «membawa». Check that «yang» is not left out before «ada» or a verb, and that the description is not put before the noun."
+      },
+      {
+        "en": "Pattern 3: «berwarna» + a colour, then «dan ada» + a feature. Accept «hitam» or «warna hitam» in a quick answer. Check «apa warna» for the question."
+      },
+      {
+        "en": "Pattern 4: «bentuknya» + «segi empat» or «bulat», then «seperti» + a noun; «seperti ini» for the thing in front of you and «seperti itu» for the one that is not. Accept «macam» in speech; do not teach ‹macam tu› yet."
+      },
+      {
+        "en": "Pattern 5: «Yang mana satu?» then «Yang ___ atau yang ___?». The answer is «Yang» + a feature, with no noun. Check that «tidak ada» is the opposite of «ada»."
+      }
+    ],
+    "points": [
+      {
+        "id": "ms-c15-g02",
+        "label": {
+          "en": "Something of mine is lost: «Dompet saya hilang»; «barang hilang»; «hilang» against ‹tertinggal› (chapter 16)"
+        }
+      },
+      {
+        "id": "ms-c15-g03",
+        "label": {
+          "en": "«yang» + a short clause: «beg yang ada» zip, «lelaki yang memakai cermin mata»; the description comes after the noun"
+        }
+      },
+      {
+        "id": "ms-c15-g04",
+        "label": {
+          "en": "Colour and features: «berwarna» + a colour, «dan ada» + a feature; «apa warna»; «berjalur», «kulit», zip, «poket», «tali», «ciri»"
+        }
+      },
+      {
+        "id": "ms-c15-g05",
+        "label": {
+          "en": "Shape and likeness: bentuknya «segi empat» / «bulat», «seperti» + noun; «seperti itu» and «seperti ini» (standard; spoken «macam»)"
+        }
+      },
+      {
+        "id": "ms-c15-g06",
+        "label": {
+          "en": "Which one: «Yang mana satu»? «Yang» ___ «atau yang» ___?; the answer «Yang» ___ with no noun; «yang itu»"
+        }
+      },
+      {
+        "id": "ms-c15-g07",
+        "label": {
+          "en": "«memakai» for glasses, clothes, a hat and shoes (everyday «pakai»); «lelaki», «perempuan», «cermin mata»"
+        }
+      },
+      {
+        "id": "ms-c15-g08",
+        "label": {
+          "en": "When «yang» can be dropped (one adjective: «dompet hitam») and when it stays (a clause with «ada» or a verb)"
+        }
+      },
+      {
+        "id": "ms-c15-g09",
+        "label": {
+          "en": "Lost-property words: «barang», «dompet», «beg tangan», «nombor plat», «jenama», «ciri», «bentuk»"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "pattern-1",
+        "frames": [
+          "ms-c15-f02"
+        ],
+        "qa": [
+          {
+            "a": "Maaf, apa yang hilang?",
+            "b": "Dompet saya hilang."
+          },
+          {
+            "a": "Beg tangan awak hilang di mana?",
+            "b": "Beg tangan saya hilang di stesen."
+          },
+          {
+            "a": "Kad awak pun hilang?",
+            "b": "Tidak. Kad saya ada, tetapi pasport saya hilang."
+          },
+          {
+            "a": "Bila barang awak hilang?",
+            "b": "Barang saya hilang tadi."
+          },
+          {
+            "a": "Maaf, ini kaunter barang hilang?",
+            "b": "Ya. Kakitangan stesen ada di kaunter. Barang apa yang hilang, encik?"
+          },
+          {
+            "a": "Telefon awak hilang?",
+            "b": "Ya, telefon saya hilang. Tolong cari telefon saya."
+          }
+        ],
+        "note": {
+          "en": "«___ saya hilang.» says that something of mine is lost: the thing first, then «saya» (my), then «hilang» (the Kata-Kata frame): «Dompet saya hilang.» «hilang» means you cannot find it. The thing is the subject: you do not say «saya hilang dompet». «barang hilang» is lost property, and «kaunter barang hilang» is the lost-property counter. Add where and when after the thing: «Beg tangan saya hilang di stesen.» «Barang saya hilang tadi.» Do not use «hilang» for something you left behind by accident; chapter 16 teaches that.",
+          "ja": "«___ saya hilang.» は私の〜がなくなった、という意味です：物が先、次に «saya»（私の）、最後に «hilang»（Kata-Kata の文型）：«Dompet saya hilang.» «hilang» は見つからないことです。なくなった物が主語で、«saya hilang dompet» とは言いません。«barang hilang» は遺失物、«kaunter barang hilang» は遺失物の窓口です。場所や時はあとに足します：«Beg tangan saya hilang di stesen.» «Barang saya hilang tadi.» うっかり置き忘れたときには «hilang» を使いません。それは第16章で学びます。"
+        },
+        "contrast": {
+          "en": "Japanese says 財布をなくした with a doer who loses it. Malay makes the wallet the subject: the wallet is lost. 私の財布 puts the owner first; Malay puts it after the thing: «dompet saya». A learner who says «saya hilang» has said that \"I\" am missing.",
+          "ja": "日本語は「財布をなくした」と、なくした人を主語にして言います。マレー語は財布を主語にして「財布がなくなった」と言います。「私の財布」は持ち主が先ですが、マレー語は物のあとに «saya» を置きます：«dompet saya»。«saya hilang» と言うと、「私が行方不明だ」という意味になります。"
+        }
+      },
+      {
+        "id": "pattern-2",
+        "frames": [
+          "ms-c15-f01",
+          "ms-c15-f03"
+        ],
+        "qa": [
+          {
+            "a": "Awak mencari apa?",
+            "b": "Saya mencari beg yang ada zip."
+          },
+          {
+            "a": "Beg yang mana?",
+            "b": "Beg yang ada tali panjang."
+          },
+          {
+            "a": "Siapa lelaki itu?",
+            "b": "Lelaki yang memakai cermin mata."
+          },
+          {
+            "a": "Perempuan yang mana?",
+            "b": "Perempuan yang memakai topi."
+          },
+          {
+            "a": "Awak mencari dompet yang mana?",
+            "b": "Dompet yang ada satu poket kecil."
+          },
+          {
+            "a": "Tetamu kita yang mana?",
+            "b": "Lelaki yang memakai baju berjalur."
+          }
+        ],
+        "note": {
+          "en": "Say the thing or the person first, then «yang», then a short clause that tells which one: «Saya mencari beg yang ada zip.» (the Kata-Kata frame) and «Lelaki yang memakai cermin mata.» (the Kata-Kata frame). «yang ada ___» says what the thing has, and «yang memakai ___» says what the person wears. «yang» is one word for \"who\", \"which\" and \"that\", for things and for people, and it stands between the noun and the description. The clause is short and has its own verb: «ada», «memakai», «membawa». Without «yang», «beg ada zip» is a whole sentence (the bag has a zip), not a description of the bag.",
+          "ja": "まず物か人を言い、次に «yang»、そのあとに、どれかを示す短い節を置きます：«Saya mencari beg yang ada zip.»（Kata-Kata の文型）、«Lelaki yang memakai cermin mata.»（Kata-Kata の文型）。«yang ada ___» は持っているもの、«yang memakai ___» は身につけているものを言います。«yang» は「〜する（人・物）」にあたる一語で、物にも人にも使い、名詞と説明のあいだに置きます。節は短く、«ada»・«memakai»・«membawa» のような動詞を持ちます。«yang» がないと «beg ada zip» は「そのバッグはファスナーがある」という一つの文になり、バッグの説明にはなりません。"
+        },
+        "contrast": {
+          "en": "Japanese puts the whole description before the noun: ファスナーが付いているバッグ, 眼鏡をかけている男性. Malay reverses it: the noun first, then «yang» and the clause: «beg yang ada zip», «lelaki yang memakai cermin mata». Japanese needs no linking word, so «yang» is the word learners forget.",
+          "ja": "日本語は説明全体を名詞の前に置きます：「ファスナーが付いているバッグ」「眼鏡をかけている男性」。マレー語は逆で、名詞が先、次に «yang» と節：«beg yang ada zip»、«lelaki yang memakai cermin mata»。日本語には結ぶ語が要らないので、«yang» は忘れやすい語です。"
+        }
+      },
+      {
+        "id": "pattern-3",
+        "frames": [
+          "ms-c15-f04"
+        ],
+        "qa": [
+          {
+            "a": "Apa warna beg itu?",
+            "b": "Beg itu berwarna hitam dan ada tali panjang."
+          },
+          {
+            "a": "Apa warna dompet itu?",
+            "b": "Hitam. Dompet kulit. Ada zip dan satu poket kecil."
+          },
+          {
+            "a": "Baju lelaki itu berwarna apa?",
+            "b": "Baju itu putih dan berjalur."
+          },
+          {
+            "a": "Topi perempuan itu berwarna apa?",
+            "b": "Topi itu berwarna merah."
+          },
+          {
+            "a": "Beg itu besar atau kecil?",
+            "b": "Beg itu kecil dan berwarna biru."
+          },
+          {
+            "a": "Apa lagi ciri beg itu?",
+            "b": "Ada zip dan dua poket."
+          }
+        ],
+        "note": {
+          "en": "«berwarna» + a colour word gives the colour: «Beg itu berwarna hitam.» «dan ada ___» adds what it has: «Beg itu berwarna hitam dan ada tali panjang.» (the Kata-Kata frame). Ask the colour with «Apa warna ___ itu?» or «berwarna apa?». The colour word alone also works in everyday speech («Hitam.», «Beg itu hitam.», «warna hitam»). «berjalur» (striped) is learned whole. «ciri» is a feature: «Apa ciri beg itu?» «ada» names a feature the thing has: «ada zip», «ada satu poket kecil», «ada tali panjang». Two features are usually enough to find one bag.",
+          "ja": "«berwarna» ＋色の語で色を言います：«Beg itu berwarna hitam.» «dan ada ___» で持っているものを足します：«Beg itu berwarna hitam dan ada tali panjang.»（Kata-Kata の文型）。色は «Apa warna ___ itu?» か «berwarna apa?» でたずねます。日常では色の語だけでもかまいません（«Hitam.»・«Beg itu hitam.»・«warna hitam»）。«berjalur»（しま模様の）は一語として覚えます。«ciri» は特徴です：«Apa ciri beg itu?» «ada» はその物が持つ特徴を言います：«ada zip»・«ada satu poket kecil»・«ada tali panjang»。バッグを見つけるには、特徴が二つあればたいてい十分です。"
+        },
+        "contrast": {
+          "en": "Japanese has the adjective 黒い and the noun 黒色, and says バッグは黒で、ひもが長い with に・で・が. Malay says «berwarna hitam» (is black-coloured) and uses «ada» (has) for every feature where Japanese says 付き or 〜がある: ファスナー付き is «ada zip».",
+          "ja": "日本語には形容詞の「黒い」と名詞の「黒色」があり、「バッグは黒で、ひもが長い」と言います。マレー語は «berwarna hitam» と言い、持っている特徴は日本語の「〜付き」「〜がある」にあたる «ada» で言います：「ファスナー付き」は «ada zip»。"
+        }
+      },
+      {
+        "id": "pattern-4",
+        "frames": [
+          "ms-c15-f06"
+        ],
+        "qa": [
+          {
+            "a": "Bagaimana bentuk dompet itu?",
+            "b": "Bentuknya segi empat, seperti kotak."
+          },
+          {
+            "a": "Bagaimana bentuk beg itu?",
+            "b": "Bulat, seperti bola."
+          },
+          {
+            "a": "Seperti ini?",
+            "b": "Ya, seperti itu, tetapi ada zip."
+          },
+          {
+            "a": "Dompet awak seperti ini?",
+            "b": "Tidak, bukan seperti ini. Dompet saya segi empat."
+          },
+          {
+            "a": "Bagaimana bentuk meja di kafe itu?",
+            "b": "Bulat. Seperti pinggan besar."
+          },
+          {
+            "a": "Beg itu seperti beg awak?",
+            "b": "Ya, seperti beg saya. Warna beg itu pun sama."
+          }
+        ],
+        "note": {
+          "en": "«bentuk» is shape, and «bentuknya» (‹-nya›, chapter 2) is \"its shape\": «Bentuknya segi empat, seperti kotak.» (the Kata-Kata frame). «seperti» + a noun says what it looks like: «seperti kotak», «seperti bola». «seperti ini» is \"like this one\" (the thing is near the speaker or in the hand), and «seperti itu» is \"like that one\": «Seperti ini?» «Ya, seperti itu, tetapi ada zip.» (Kata-Kata lines). «seperti» is the standard word. In speech people say «macam» (chapter 5); the spoken ‹macam tu› for «seperti itu» comes in chapter 17, so this unit only names it. «segi empat» and «bulat» tell the shape: four-sided or round.",
+          "ja": "«bentuk» は形、«bentuknya»（‹-nya›、第2章）は「その形」です：«Bentuknya segi empat, seperti kotak.»（Kata-Kata の文型）。«seperti» ＋名詞で何に似ているかを言います：«seperti kotak»・«seperti bola»。«seperti ini» は「これのような」（話し手の近くや手にある物）、«seperti itu» は「それのような」です：«Seperti ini?» «Ya, seperti itu, tetapi ada zip.»（Kata-Kata の文）。«seperti» は標準の語です。話すときは «macam»（第5章）を使い、«seperti itu» にあたる話し言葉の ‹macam tu› は第17章なので、このユニットでは名前だけ出します。«segi empat» と «bulat» は形を言います：四角か丸です。"
+        },
+        "contrast": {
+          "en": "Japanese 〜のような and 〜みたい both mean «seperti»; そのような is «seperti itu» and このような is «seperti ini». Japanese says 形は四角で、箱のようです with a ような that changes form; Malay keeps «seperti» as it is and puts the noun after it.",
+          "ja": "日本語の「〜のような」「〜みたい」はどちらも «seperti» です。「そのような」は «seperti itu»、「このような」は «seperti ini»。日本語は「箱のようです」と「ような」が形を変えますが、マレー語は «seperti» の形を変えず、あとに名詞を置きます。"
+        }
+      },
+      {
+        "id": "pattern-5",
+        "frames": [
+          "ms-c15-f05"
+        ],
+        "qa": [
+          {
+            "a": "Yang mana satu? Yang ada zip atau yang tidak ada zip?",
+            "b": "Yang ada zip."
+          },
+          {
+            "a": "Beg yang mana? Yang besar atau yang kecil?",
+            "b": "Yang kecil."
+          },
+          {
+            "a": "Lelaki yang mana? Yang memakai topi atau yang memakai cermin mata?",
+            "b": "Yang memakai cermin mata."
+          },
+          {
+            "a": "Yang mana satu? Yang berwarna hitam atau yang berwarna biru?",
+            "b": "Yang berwarna biru. Yang itu!"
+          },
+          {
+            "a": "Perempuan yang mana? Yang tinggi atau yang pendek?",
+            "b": "Yang tinggi."
+          },
+          {
+            "a": "Yang mana satu, encik?",
+            "b": "Yang itu! Yang ada zip."
+          }
+        ],
+        "note": {
+          "en": "«Yang mana satu?» asks which one of two or more things or people. Offer the choice with «Yang ___ atau yang ___?» (the Kata-Kata frame): «Yang ada zip atau yang tidak ada zip?» The answer is «Yang» + the feature, and the noun is left out because it is already clear: «Yang ada zip.» «Yang itu!» points at the one. «tidak ada» is the opposite of «ada»: «yang tidak ada zip». «yang mana» was taught in chapter 6; now it picks one by its description.",
+          "ja": "«Yang mana satu?» は、二つ以上の中からどれかをたずねます。«Yang ___ atau yang ___?»（Kata-Kata の文型）で選択肢を出します：«Yang ada zip atau yang tidak ada zip?» 答えは «Yang» ＋特徴で、名詞は分かっているので省きます：«Yang ada zip.» «Yang itu!» はその一つを指します。«tidak ada» は «ada» の反対です：«yang tidak ada zip»。«yang mana» は第6章で学びました。ここでは特徴で一つを選びます。"
+        },
+        "contrast": {
+          "en": "Japanese asks どれ? and answers with の: 黒いの, ファスナー付きのやつ. Malay does the same with «yang»: «yang hitam», «yang ada zip». The Japanese の (the one) is «yang», and the noun can be dropped after it.",
+          "ja": "日本語は「どれ？」とたずね、「の」で答えます：「黒いの」「ファスナー付きのやつ」。マレー語も «yang» で同じことをします：«yang hitam»・«yang ada zip»。日本語の「の」（その物）にあたるのが «yang» で、そのあとの名詞は省けます。"
+        }
+      }
+    ]
+  },
+  "examples": {
+    "id": "examples",
+    "title": {
+      "en": "Vocabulary focus",
+      "ja": "単語"
+    },
+    "block": "A",
+    "minutes": 10,
+    "explain": {
+      "en": "Learn and use the core words; recognise the listening-only words; the revision words come from earlier chapters.",
+      "ja": "基本語は覚えて使います。「聞いて分かる」の語は聞いて分かれば十分です。復習語は前の章で学んだ語です。日本語訳は未監修です。"
+    },
+    "key": [
+      {
+        "en": "23 new core entries, 0 recognition entries and 37 revision entries."
+      },
+      {
+        "en": "Recognition words are for listening only. The unit test never treats them as new vocabulary."
+      },
+      {
+        "en": "Revision words were taught earlier; they are listed because this unit really uses them, not counted as new."
+      },
+      {
+        "en": "Each ber- word shows its root as the Kata-Kata card note gives it. A slash variant under one ledger ID counts as one entry; spoken forms are marked \"spoken\", formal or written forms \"formal\"."
+      }
+    ],
+    "groups": [
+      {
+        "title": {
+          "en": "Core words · Lost things",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c15-001",
+            "ms": "Dompet saya hilang."
+          },
+          {
+            "card": "ms-c15-018",
+            "ms": "Barang saya hilang di stesen."
+          },
+          {
+            "card": "ms-c15-006",
+            "ms": "Saya mencari dompet saya."
+          },
+          {
+            "card": "ms-c15-007",
+            "ms": "Beg tangan saya berwarna merah."
+          },
+          {
+            "card": "ms-c15-009",
+            "ms": "Apa nombor plat kereta itu?"
+          },
+          {
+            "card": "ms-c15-019",
+            "ms": "Ada jenama?"
+          },
+          {
+            "card": "ms-c15-022",
+            "ms": "Kakitangan stesen ada di kaunter."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Parts and materials",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c15-008",
+            "ms": "Ini dompet kulit."
+          },
+          {
+            "card": "ms-c15-005",
+            "ms": "Dompet itu ada satu poket kecil."
+          },
+          {
+            "card": "ms-c15-013",
+            "ms": "Beg itu ada zip."
+          },
+          {
+            "card": "ms-c15-004",
+            "ms": "Beg itu ada tali panjang."
+          },
+          {
+            "card": "ms-c15-002",
+            "ms": "Apa ciri dompet itu?"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · Colour, shape and likeness",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c15-021",
+            "ms": "Beg itu berwarna hitam."
+          },
+          {
+            "card": "ms-c15-003",
+            "ms": "Dia memakai baju berjalur."
+          },
+          {
+            "card": "ms-c15-010",
+            "ms": "Bentuknya segi empat."
+          },
+          {
+            "card": "ms-c15-011",
+            "ms": "Cermin mata itu bulat."
+          },
+          {
+            "card": "ms-c15-012",
+            "ms": "Dompet itu segi empat."
+          },
+          {
+            "card": "ms-c15-014",
+            "ms": "Bentuknya segi empat, seperti kotak."
+          },
+          {
+            "card": "ms-c15-023",
+            "ms": "Bulat, seperti bola."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Core words · People and what they wear",
+          "ja": "学習する"
+        },
+        "items": [
+          {
+            "card": "ms-c15-015",
+            "ms": "Lelaki itu memakai topi."
+          },
+          {
+            "card": "ms-c15-016",
+            "ms": "Perempuan itu membawa beg tangan."
+          },
+          {
+            "card": "ms-c15-017",
+            "ms": "Lelaki itu memakai cermin mata."
+          },
+          {
+            "card": "ms-c15-020",
+            "ms": "Perempuan itu memakai baju berjalur."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Describing: colour, size and which one"
+        },
+        "items": [
+          {
+            "card": "ms-c05-004",
+            "ms": "Saya mencari beg yang ada zip."
+          },
+          {
+            "card": "ms-c06-016",
+            "ms": "Dompet yang mana?"
+          },
+          {
+            "card": "ms-c05-018",
+            "ms": "Apa warna dompet itu?"
+          },
+          {
+            "card": "ms-c05-027",
+            "ms": "Dompet saya hitam."
+          },
+          {
+            "card": "ms-c05-028",
+            "ms": "Lelaki itu memakai baju putih."
+          },
+          {
+            "card": "ms-c05-019",
+            "ms": "Beg tangan perempuan itu merah."
+          },
+          {
+            "card": "ms-c05-023",
+            "ms": "Beg itu berwarna biru."
+          },
+          {
+            "card": "ms-c05-030",
+            "ms": "Beg itu besar."
+          },
+          {
+            "card": "ms-c05-031",
+            "ms": "Dompet itu ada satu poket kecil."
+          },
+          {
+            "card": "ms-c03-048",
+            "ms": "Beg itu ada tali panjang."
+          },
+          {
+            "card": "ms-c05-032",
+            "ms": "Tali beg itu pendek."
+          },
+          {
+            "card": "ms-c03-046",
+            "ms": "Lelaki itu tinggi."
+          },
+          {
+            "card": "ms-d-badan-bayi-09",
+            "ms": "Rambut perempuan itu pendek."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Clothes and papers"
+        },
+        "items": [
+          {
+            "card": "ms-c08-031",
+            "ms": "Lelaki itu memakai baju putih."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-02",
+            "ms": "Dia memakai seluar hitam."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-04",
+            "ms": "Dia dengan seorang perempuan yang memakai topi."
+          },
+          {
+            "card": "ms-c08-037",
+            "ms": "Dia memakai kasut putih."
+          },
+          {
+            "card": "ms-d-pakaian-kedai-05",
+            "ms": "Mereka membawa beg yang ada tali panjang."
+          },
+          {
+            "card": "ms-d-rumah-bangun-pagi-14",
+            "ms": "Dia pakai topi.",
+            "label": {
+              "en": "everyday; standard «memakai»"
+            }
+          },
+          {
+            "card": "ms-c03-026",
+            "ms": "Kad saya ada di dalam."
+          },
+          {
+            "card": "ms-d-bank-pos-04",
+            "ms": "Pasport saya tidak ada."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Places and people"
+        },
+        "items": [
+          {
+            "card": "ms-c06-034",
+            "ms": "Tetamu dari Jepun sudah sampai di stesen."
+          },
+          {
+            "card": "ms-d-bank-pos-06",
+            "ms": "Maaf, ini kaunter barang hilang?"
+          },
+          {
+            "card": "ms-c07-038",
+            "ms": "Dia di sebelah lif."
+          },
+          {
+            "card": "ms-c07-015",
+            "ms": "Dia di sebelah lif."
+          },
+          {
+            "card": "ms-c07-018",
+            "ms": "Dia dekat kaunter."
+          },
+          {
+            "card": "ms-d-perayaan-raya-06",
+            "ms": "Tetamu dari Jepun sudah sampai."
+          },
+          {
+            "card": "ms-c02-025",
+            "ms": "Tetamu dari Jepun sudah sampai."
+          },
+          {
+            "card": "ms-c07-044",
+            "ms": "Kereta itu berwarna putih."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Revision · 復習 · Talking"
+        },
+        "items": [
+          {
+            "card": "ms-c11-011",
+            "ms": "Saya mencari dompet saya."
+          },
+          {
+            "card": "ms-c11-009",
+            "ms": "Mereka membawa beg yang ada tali panjang."
+          },
+          {
+            "card": "ms-d-hari-tanaka-08",
+            "ms": "Saya tidak ingat jenamanya."
+          },
+          {
+            "card": "ms-c01-024",
+            "ms": "Oh, saya sudah jumpa dia."
+          },
+          {
+            "card": "ms-c09-003",
+            "ms": "Dompet saya hilang tadi."
+          },
+          {
+            "card": "ms-c02-022",
+            "ms": "Ada zip dan satu poket kecil."
+          },
+          {
+            "card": "ms-c05-061",
+            "ms": "Kenapa awak mencari beg itu?"
+          },
+          {
+            "card": "ms-c04-060",
+            "ms": "Bila dompet itu hilang?"
+          }
+        ]
+      }
+    ]
+  },
+  "drills": [
+    {
+      "id": "drill-1",
+      "type": "repeat",
+      "title": {
+        "en": "Drill 1 · Pattern table",
+        "ja": "ドリル1・文型表"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "then": {
+        "en": "Frame: «Saya mencari» [«beg» / «dompet»] «yang ada» [«zip» / «tali panjang»] «.»"
+      },
+      "key": [
+        {
+          "en": "Read each line twice. «yang» comes after the noun and before the clause; «hilang» comes last in «___ saya hilang»; «berwarna» is followed by the colour; «seperti» is followed by a noun."
+        },
+        {
+          "en": "Cover the line and say it from the English: my wallet is lost; I am looking for a bag that has a zip; the man who wears glasses; the bag is black and has a long strap; which one, the one with a zip or the one without; its shape is rectangular, like a box; yes, like that one, but it has a zip; he is with a woman who wears a hat."
+        }
+      ],
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Dompet saya hilang.»"
+            },
+            {
+              "prompt": "«Saya mencari beg yang ada zip.»"
+            },
+            {
+              "prompt": "«Lelaki yang memakai cermin mata.»"
+            },
+            {
+              "prompt": "«Beg itu berwarna hitam dan ada tali panjang.»"
+            },
+            {
+              "prompt": "«Yang mana satu? Yang ada zip atau yang tidak ada zip?»"
+            },
+            {
+              "prompt": "«Bentuknya segi empat, seperti kotak.»"
+            },
+            {
+              "prompt": "«Ya, seperti itu, tetapi ada zip.»"
+            },
+            {
+              "prompt": "«Dia dengan seorang perempuan yang memakai topi.»"
+            }
+          ],
+          "setup": [
+            "Read every combination aloud, then cover the line and say it again."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ]
+    },
+    {
+      "id": "drill-2",
+      "type": "substitute",
+      "title": {
+        "en": "Drill 2 · Substitution",
+        "ja": "ドリル2・置き換え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Saya mencari beg yang ada zip.» (cue: «dompet», «satu poket kecil»)",
+              "answer": "«Saya mencari dompet yang ada satu poket kecil.»"
+            },
+            {
+              "prompt": "«Dompet saya hilang.» (cue: «beg tangan»)",
+              "answer": "«Beg tangan saya hilang.»"
+            },
+            {
+              "prompt": "«Lelaki yang memakai cermin mata.» (cue: «perempuan», «topi»)",
+              "answer": "«Perempuan yang memakai topi.»"
+            },
+            {
+              "prompt": "«Beg itu berwarna hitam dan ada tali panjang.» (cue: «dompet», «biru», «zip»)",
+              "answer": "«Dompet itu berwarna biru dan ada zip.»"
+            },
+            {
+              "prompt": "«Bentuknya segi empat, seperti kotak.» (cue: «bulat», «bola»)",
+              "answer": "«Bentuknya bulat, seperti bola.»"
+            },
+            {
+              "prompt": "«Yang ada zip atau yang tidak ada zip?» (cue: «yang besar», «yang kecil»)",
+              "answer": "«Yang besar atau yang kecil?»"
+            },
+            {
+              "prompt": "«Dia memakai baju berjalur.» (cue: «seluar hitam», «kasut putih»)",
+              "answer": "«Dia memakai seluar hitam.» (and «Dia memakai kasut putih.»)"
+            },
+            {
+              "prompt": "«Saya tidak ingat jenamanya.» (cue: «warna»)",
+              "answer": "«Saya tidak ingat warnanya.»"
+            }
+          ],
+          "setup": [
+            "Replace one part with the cue and say the whole sentence."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-3",
+      "type": "transform",
+      "title": {
+        "en": "Drill 3 · Transformation",
+        "ja": "ドリル3・変形"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "Join with «yang»: «Saya mencari beg. Beg itu ada tali panjang.»",
+              "answer": "«Saya mencari beg yang ada tali panjang.»"
+            },
+            {
+              "prompt": "Join with «yang»: «Saya jumpa seorang perempuan. Perempuan itu memakai topi.»",
+              "answer": "«Saya jumpa seorang perempuan yang memakai topi.»"
+            },
+            {
+              "prompt": "Join with «yang»: «Lelaki itu tinggi. Lelaki itu memakai cermin mata.» (say who: the tall one)",
+              "answer": "«Lelaki yang tinggi memakai cermin mata.» (or «Lelaki yang memakai cermin mata itu tinggi.»)"
+            },
+            {
+              "prompt": "Say it with «berwarna»: «Beg itu hitam.»",
+              "answer": "«Beg itu berwarna hitam.»"
+            },
+            {
+              "prompt": "Say it with «seperti»: «Bentuk dompet itu segi empat. Kotak pun segi empat.»",
+              "answer": "«Bentuk dompet itu segi empat, seperti kotak.»"
+            },
+            {
+              "prompt": "Say the opposite: «Beg itu ada zip.» (use «tidak ada»)",
+              "answer": "«Beg itu tidak ada zip.»"
+            },
+            {
+              "prompt": "Say only the one you mean: «Dompet yang ada zip.» (leave out the noun)",
+              "answer": "«Yang ada zip.»"
+            },
+            {
+              "prompt": "Make it a question: «Dompet itu berwarna hitam.» (ask the colour)",
+              "answer": "«Apa warna dompet itu?»"
+            },
+            {
+              "prompt": "Make it a question: «Ada dua dompet hitam di sini.» (ask which one)",
+              "answer": "«Yang mana satu?»"
+            },
+            {
+              "prompt": "Say it with «sudah»: «Dompet saya hilang.»",
+              "answer": "«Dompet saya sudah hilang.»"
+            }
+          ],
+          "setup": [
+            "Change the sentence as the cue says."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-4",
+      "type": "question and answer",
+      "title": {
+        "en": "Drill 4 · Question and answer",
+        "ja": "ドリル4・質問と答え"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«Apa warna dompet itu?» (cue: «hitam»)",
+              "answer": "«Hitam.»"
+            },
+            {
+              "prompt": "«Dompet itu ada apa?» (cue: «zip», «satu poket kecil»)",
+              "answer": "«Ada zip dan satu poket kecil.»"
+            },
+            {
+              "prompt": "«Ada jenama?» (cue: «tidak ingat»)",
+              "answer": "«Saya tidak ingat jenamanya.»"
+            },
+            {
+              "prompt": "«Bagaimana bentuknya?» (cue: «segi empat», «kotak»)",
+              "answer": "«Bentuknya segi empat, seperti kotak.»"
+            },
+            {
+              "prompt": "You hear: «Dia memakai baju berjalur.» Ask the question («siapa»).",
+              "answer": "«Siapa yang memakai baju berjalur?»"
+            },
+            {
+              "prompt": "You hear: «Lelaki yang memakai cermin mata ada di sebelah lif.» Ask the question («di mana»).",
+              "answer": "«Lelaki yang memakai cermin mata ada di mana?»"
+            },
+            {
+              "prompt": "You hear: «Beg itu berwarna biru.» Ask the question («apa warna»).",
+              "answer": "«Apa warna beg itu?»"
+            },
+            {
+              "prompt": "You hear: «Ada dua dompet hitam di sini.» Ask the question («yang mana»).",
+              "answer": "«Yang mana satu?»"
+            }
+          ],
+          "setup": [
+            "Items 1 to 4: answer with the cue. Items 5 to 8: you hear the answer; ask the question."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-5",
+      "type": "question-word choice",
+      "title": {
+        "en": "Drill 5 · Question-word choice",
+        "ja": "ドリル5・疑問詞を選ぶ"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Practise aloud in numbered order and swap roles. Answers are in the teacher key.",
+        "ja": "番号順に口で練習し、ペアで役を交代します。答えは先生用キーにあります。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Practice",
+            "ja": "練習"
+          },
+          "items": [
+            {
+              "prompt": "«___ warna dompet itu?» → «Hitam.»",
+              "answer": "«Apa»"
+            },
+            {
+              "prompt": "«___ satu? Yang ada zip atau yang tidak ada zip?» → «Yang ada zip.»",
+              "answer": "«Yang mana»"
+            },
+            {
+              "prompt": "«Dompet itu hilang ___?» → «Di stesen.»",
+              "answer": "«di mana»"
+            },
+            {
+              "prompt": "«___ dompet itu hilang?» → «Tadi pagi.»",
+              "answer": "«Bila»"
+            },
+            {
+              "prompt": "«Ada ___ dompet hitam di sini?» → «Dua.»",
+              "answer": "«berapa»"
+            },
+            {
+              "prompt": "«___ yang memakai topi?» → «Perempuan itu.»",
+              "answer": "«Siapa»"
+            },
+            {
+              "prompt": "«Tetamu itu dari ___?» → «Dari Jepun.»",
+              "answer": "«dari mana»"
+            },
+            {
+              "prompt": "«___ awak mencari beg itu?» → «Sebab kad saya ada di dalam.»",
+              "answer": "«Kenapa» (also «Mengapa», «Apa sebab»; the answer starts with «sebab» or «kerana»)"
+            }
+          ],
+          "setup": [
+            "Fill the gap with a question word taught so far (chapters 1 to 15)."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-6",
+      "type": "free",
+      "title": {
+        "en": "Drill 6 · Short dialogues",
+        "ja": "ドリル6・短い会話"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Read the two lines and add a third that fits. Swap roles.",
+        "ja": "二行の会話を読み、自分で三行目を加えます。役を交代します。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Two lines, then add a third",
+            "ja": "二行＋自分の一行"
+          },
+          "items": [
+            {
+              "cue": "at the counter",
+              "prompt": "A: «Maaf, ini kaunter barang hilang?»  B: «Ya. Apa yang hilang?»  A: ____",
+              "answer": "«Dompet saya hilang. Saya mencari dompet saya.»"
+            },
+            {
+              "cue": "describing a bag",
+              "prompt": "A: «Apa warna beg itu?»  B: «Beg itu berwarna biru.»  A: ____",
+              "answer": "«Ada tali panjang dan satu poket.»"
+            },
+            {
+              "cue": "checking an item",
+              "prompt": "A: «Seperti ini?»  B: «Ya, seperti itu, tetapi ada zip.»  A: ____",
+              "answer": "«Betul. Ini beg saya.»"
+            },
+            {
+              "cue": "finding a visitor",
+              "prompt": "A: «Lelaki yang mana?»  B: «Lelaki yang memakai cermin mata.»  A: ____",
+              "answer": "«Dia dekat kaunter, di sebelah lif.»"
+            }
+          ]
+        }
+      ],
+      "key": [
+        {
+          "en": "Any third line that answers B naturally is correct. Possible third lines:"
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ]
+    },
+    {
+      "id": "drill-markers",
+      "type": "markers",
+      "title": {
+        "en": "Markers with the lost-property verbs"
+      },
+      "block": "B",
+      "explain": {
+        "en": "Combine the chapter 4 markers with the chapter 15 verbs. «sudah» also goes in front of «hilang».",
+        "ja": "第4章の «sudah»・«belum»・«sedang»・«masih»・«akan»・«baru» を、第15章の動詞と組み合わせて言います。«hilang» の前にも «sudah» を置けます。"
+      },
+      "then": {
+        "en": "«sudah hilang» ≈ もうなくなった · «sedang memakai» ≈ 身につけているところ · «masih mencari» ≈ まだ探している · «akan menunggu» ≈ 待つ予定 · «baru mengambil» ≈ 取ったばかり · «belum jumpa» ≈ まだ見つかっていない Japanese changes the verb ending (なくなった / まだ見つかっていない); Malay puts the marker in front and keeps the verb («memakai»). «belum» is まだ〜ていない, «sudah» is もう〜た. / 日本語は動詞の語尾が変わります。マレー語はマーカーを前に置き、動詞（«memakai»）はそのままです。«belum» は「まだ〜ていない」、«sudah» は「もう〜た」です。"
+      },
+      "parts": [
+        {
+          "heading": {
+            "en": "Say it with the marker",
+            "ja": "マーカーを付けて言う"
+          },
+          "items": [
+            {
+              "prompt": "«Dompet saya hilang.» (marker: «sudah»)",
+              "answer": "«Dompet saya sudah hilang.»"
+            },
+            {
+              "prompt": "«Dia memakai cermin mata.» (marker: «sedang»)",
+              "answer": "«Dia sedang memakai cermin mata.»"
+            },
+            {
+              "prompt": "«Saya mencari beg tangan itu.» (marker: «masih»)",
+              "answer": "«Saya masih mencari beg tangan itu.»"
+            },
+            {
+              "prompt": "«Encik Rahman menunggu tetamu.» (marker: «akan»)",
+              "answer": "«Encik Rahman akan menunggu tetamu.»"
+            },
+            {
+              "prompt": "«Encik Tanaka mengambil dompet itu.» (marker: «baru»)",
+              "answer": "«Encik Tanaka baru mengambil dompet itu.»"
+            },
+            {
+              "prompt": "Answer «Awak sudah jumpa beg awak?» (marker: «belum»)",
+              "answer": "«Belum. Saya belum jumpa beg saya.»"
+            },
+            {
+              "prompt": "«Mereka membawa beg yang ada tali panjang.» (marker: «sedang»)",
+              "answer": "«Mereka sedang membawa beg yang ada tali panjang.»"
+            },
+            {
+              "prompt": "«Perempuan itu memakai topi.» (marker: «masih»)",
+              "answer": "«Perempuan itu masih memakai topi.»"
+            }
+          ],
+          "setup": [
+            "Say each sentence again with the marker in brackets. Keep the verb as the course teaches it; only the marker is added in front."
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "key": []
+    },
+    {
+      "id": "drill-qw",
+      "type": "question-word set",
+      "title": {
+        "en": "Cumulative question-word drill",
+        "ja": "疑問詞の総まとめ"
+      },
+      "block": "D",
+      "minutes": 5,
+      "explain": {
+        "en": "Ask questions with every question word taught so far (chapters 1 to 15).",
+        "ja": "第1章から第15章までの疑問語をすべて使って質問します。"
+      },
+      "key": [],
+      "parts": [
+        {
+          "heading": {
+            "en": "Cumulative set",
+            "ja": "これまでの疑問語"
+          },
+          "items": [
+            {
+              "prompt": "Ask what is lost. («apa»)",
+              "answer": "«Apa yang hilang?»"
+            },
+            {
+              "prompt": "Ask who wears the hat. («siapa»)",
+              "answer": "«Siapa yang memakai topi?»"
+            },
+            {
+              "prompt": "Ask where the wallet was lost. («di mana»)",
+              "answer": "«Dompet itu hilang di mana?»"
+            },
+            {
+              "prompt": "Ask formally whether this is the lost-property counter. («Adakah»)",
+              "answer": "«Adakah ini kaunter barang hilang?»"
+            },
+            {
+              "prompt": "Ask politely whether you may see the wallet. («Bolehkah»)",
+              "answer": "«Bolehkah saya melihat dompet itu?»"
+            },
+            {
+              "prompt": "Ask how many wallets there are. («berapa»)",
+              "answer": "«Ada berapa dompet?»"
+            },
+            {
+              "prompt": "Ask when the wallet was lost. («bila»)",
+              "answer": "«Bila dompet itu hilang?»"
+            },
+            {
+              "prompt": "Ask what time the visitors arrive. («pukul berapa»)",
+              "answer": "«Pukul berapa tetamu sampai?»"
+            },
+            {
+              "prompt": "Ask on what day the wallet was lost. («hari apa»)",
+              "answer": "«Pada hari apa dompet itu hilang?»"
+            },
+            {
+              "prompt": "Ask how the wallet looks. («bagaimana»; spoken «macam mana»)",
+              "answer": "«Bagaimana dompet itu?» (spoken: «Macam mana dompet itu?»)"
+            },
+            {
+              "prompt": "Ask why the owner is looking for the bag. («kenapa»; also «mengapa» or «apa sebab»; the answer starts with «sebab» or «kerana»)",
+              "answer": "«Kenapa awak mencari beg itu?» / «Mengapa …?» / «Apa sebab …?» «Sebab kad saya ada di dalam.» / «Kerana kad saya ada di dalam.»"
+            },
+            {
+              "prompt": "Ask which wallet it is. («yang mana»)",
+              "answer": "«Dompet yang mana?»"
+            },
+            {
+              "prompt": "Ask where the visitors go next. («ke mana»)",
+              "answer": "«Selepas stesen, tetamu pergi ke mana?»"
+            },
+            {
+              "prompt": "Ask where the visitors are from. («dari mana»)",
+              "answer": "«Tetamu itu dari mana?»"
+            },
+            {
+              "prompt": "Ask how far the lift is. («berapa jauh»)",
+              "answer": "«Berapa jauh lif?»"
+            },
+            {
+              "prompt": "Ask how long the visitors wait. («berapa lama»)",
+              "answer": "«Berapa lama tetamu menunggu?»"
+            },
+            {
+              "prompt": "Ask how many cards are inside. («berapa» with a counter)",
+              "answer": "«Ada berapa keping kad di dalam?»"
+            },
+            {
+              "prompt": "Ask who made the form. («siapa» with «oleh»)",
+              "answer": "«Borang ini dibuat oleh siapa?»"
+            }
+          ],
+          "setup": [
+            "Chapters 1 to 15: «apa» / «siapa» / «di mana» / «Siapakah» (-kah) / «Apakah» (-kah) / «di manakah» (-kah) / «Adakah» / «Bolehkah» / «berapa» / «bila» / «pukul berapa» / «hari apa» / «bagaimana» (spoken: «macam mana») / «kenapa» (= «mengapa», «apa sebab»; answer: «sebab» or «kerana») / «yang mana» / «ke mana» / «dari mana» / «berapa jauh» / «berapa lama» / «berapa» with a counter («Berapa biji?») / «siapa» with «oleh» («Kek ini dibuat oleh siapa?»)",
+            "Chapter 15 adds no new question word. The description questions use the ones you know: «Apa warna dompet itu?», «Yang mana satu?», «Dompet itu hilang di mana?», «Bila dompet itu hilang?», «Siapa yang memakai topi?», «Kenapa awak mencari beg itu?» / 第15章で新しい疑問語は増えません。説明の質問は知っている疑問語で作ります：«Apa warna dompet itu?»、«Yang mana satu?»、«Dompet itu hilang di mana?»、«Bila dompet itu hilang?»、«Siapa yang memakai topi?»、«Kenapa awak mencari beg itu?»"
+          ]
+        }
+      ],
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conversation",
+      "title": {
+        "en": "Model conversation",
+        "ja": "モデル会話"
+      },
+      "block": "B",
+      "minutes": 15,
+      "explain": {
+        "en": "Read the model, fill the gaps, then perform the changed-facts version without the script.",
+        "ja": "会話を読み、空所版を埋め、条件を変えた版を台本なしで話します。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "frames": [
+        "ms-c15-f01",
+        "ms-c15-f02",
+        "ms-c15-f03",
+        "ms-c15-f04",
+        "ms-c15-f05",
+        "ms-c15-f06"
+      ],
+      "model": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Maaf, ini kaunter barang hilang? Saya mencari dompet saya."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Ya, encik. Dompet yang mana? Apa warna dompet itu?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Hitam. Dompet kulit. Ada zip dan satu poket kecil."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Ada jenama?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tidak ingat jenamanya. Bentuknya segi empat, seperti kotak kecil."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Seperti ini?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, seperti itu, tetapi ada zip."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Ada dua dompet hitam di sini. Yang mana satu? Yang ada zip atau yang tidak ada zip?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Yang ada zip. Yang itu! Kad saya ada di dalam, tetapi pasport saya tidak ada."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Betul, ada kad encik di dalam. Ini dompet encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih banyak! Encik Rahman, tetamu dari Jepun sudah sampai di stesen."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Saya tidak tahu siapa dia. Lelaki yang mana?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Lelaki yang memakai cermin mata dan baju berjalur. Dia dengan seorang perempuan yang memakai topi. Mereka membawa beg yang ada tali panjang."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Dia di mana sekarang?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dia dekat kaunter, di sebelah lif."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Oh, saya sudah jumpa dia."
+        }
+      ],
+      "gapped": [
+        {
+          "speaker": "Tanaka",
+          "ms": "Maaf, ini kaunter barang hilang? Saya mencari dompet saya."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Hitam. Dompet kulit. Ada zip dan satu poket kecil."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Saya tidak ingat jenamanya. Bentuknya segi empat, seperti kotak kecil."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya, seperti itu, tetapi ada zip."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Yang ada zip. Yang itu! Kad saya ada di dalam, tetapi pasport saya tidak ada."
+        },
+        {
+          "speaker": "Staff",
+          "ms": "Betul, ada kad encik di dalam. Ini dompet encik."
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Terima kasih banyak! Encik Rahman, tetamu dari Jepun sudah sampai di stesen."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Lelaki yang memakai cermin mata dan baju berjalur. Dia dengan seorang perempuan yang memakai topi. Mereka membawa beg yang ada tali panjang."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "___"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Dia dekat kaunter, di sebelah lif."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Oh, saya sudah jumpa dia."
+        }
+      ],
+      "gap_key": [
+        "Ya, encik. Dompet yang mana? Apa warna dompet itu?",
+        "Ada jenama?",
+        "Seperti ini?",
+        "Ada dua dompet hitam di sini. Yang mana satu? Yang ada zip atau yang tidak ada zip?",
+        "Saya tidak tahu siapa dia. Lelaki yang mana?",
+        "Dia di mana sekarang?"
+      ],
+      "changed": {
+        "setting": {
+          "en": "Changed facts variant",
+          "ja": "情報を変更"
+        },
+        "lines": [
+          {
+            "speaker": "Mei Ling",
+            "ms": "Maaf, ini kaunter barang hilang? Beg tangan saya hilang."
+          },
+          {
+            "speaker": "Staff",
+            "ms": "Beg tangan yang mana? Apa warna beg itu?"
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Merah. Beg tangan kulit. Ada dua poket dan tali panjang."
+          },
+          {
+            "speaker": "Staff",
+            "ms": "Ada jenama?"
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Ada, tetapi saya tidak ingat jenamanya. Bentuknya segi empat, seperti kotak besar."
+          },
+          {
+            "speaker": "Staff",
+            "ms": "Seperti ini?"
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Ya, seperti itu, tetapi tidak ada zip."
+          },
+          {
+            "speaker": "Staff",
+            "ms": "Ada dua beg merah di sini. Yang mana satu? Yang ada poket atau yang ada tali panjang?"
+          },
+          {
+            "speaker": "Mei Ling",
+            "ms": "Yang ada tali panjang. Yang itu!"
+          },
+          {
+            "speaker": "Staff",
+            "ms": "Betul. Ini beg tangan puan."
+          }
+        ]
+      },
+      "key": [
+        {
+          "en": "The model has 16 turns. Gaps: turns 2, 4, 6, 8, 12, 14."
+        },
+        {
+          "en": "Then perform the changed-facts variant without the script, changing one more fact of your own."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening-1",
+      "title": {
+        "en": "Listening focus · «Encik» Tanaka"
+      },
+      "block": "C",
+      "minutes": 15,
+      "explain": {
+        "en": "The teacher reads the script twice; read the questions first, listen for the details, then shadow.",
+        "ja": "先生が台本を2回読みます。音声ファイルはありません。質問を先に読んでから聞きます。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "read": {
+        "en": "The teacher reads the script twice at natural speed. No audio file."
+      },
+      "script": [
+        {
+          "speaker": "Rahman",
+          "ms": "Encik Tanaka, saya sudah di stesen. Tetamu yang mana satu?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ada dua orang, seorang lelaki dan seorang perempuan. Lelaki itu tinggi. Dia memakai baju putih, seluar hitam dan kasut hitam."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Lelaki yang memakai cermin mata?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bukan. Dia tidak memakai cermin mata. Dia memakai topi."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Perempuan itu pula?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Perempuan itu memakai baju berjalur. Rambut perempuan itu pendek. Dia membawa beg tangan yang berwarna merah."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Beg tangan itu bulat atau segi empat?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Bentuknya segi empat, seperti kotak kecil. Ada zip dan satu poket."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Mereka naik kereta?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Ya. Kereta itu berwarna putih. Saya tidak ingat nombor plat kereta itu, tetapi nombor plat ada dalam mesej saya."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Baik. Ada dua lelaki dekat lif. Yang mana satu? Yang memakai topi atau yang memakai cermin mata?"
+        },
+        {
+          "speaker": "Tanaka",
+          "ms": "Yang memakai topi. Dia dengan perempuan yang memakai baju berjalur."
+        },
+        {
+          "speaker": "Rahman",
+          "ms": "Oh, saya sudah jumpa mereka. Terima kasih, encik."
+        }
+      ],
+      "before": [
+        {
+          "en": "On a weekday «Encik» Rahman waits at the station and telephones «Encik» Tanaka to ask which visitors he should look for.",
+          "ja": "平日、ラーマンさんが駅で待ちながら田中さんに電話し、どの訪問客を探せばよいかをたずねます。"
+        },
+        {
+          "en": "Predict: which of «yang», «memakai», «berwarna» and «seperti» will you hear? Write three guesses.",
+          "ja": "«yang»・«memakai»・«berwarna»・«seperti» のうち聞こえそうなものを三つ予想しましょう。"
+        },
+        {
+          "en": "Read the nine questions below before the first listening.",
+          "ja": "1回目の前に下の9つの質問を読みます。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many visitors are there, and who are they?",
+          "a": "two: a man and a woman"
+        },
+        {
+          "q": "What does the man wear?",
+          "a": "a white shirt, black trousers and black shoes"
+        },
+        {
+          "q": "Does the man wear glasses?",
+          "a": "no, he wears a hat"
+        },
+        {
+          "q": "What does the woman wear, and how is her hair?",
+          "a": "a striped shirt; short hair"
+        },
+        {
+          "q": "What colour is her handbag, and what shape?",
+          "a": "red; rectangular, like a small box"
+        },
+        {
+          "q": "What does the handbag have?",
+          "a": "a zip and one pocket"
+        },
+        {
+          "q": "What colour is the car?",
+          "a": "white"
+        },
+        {
+          "q": "Where are the two men Rahman sees?",
+          "a": "near the lift"
+        },
+        {
+          "q": "Which man is the guest, and who is he with?",
+          "a": "the one in the hat; the woman in the striped shirt"
+        }
+      ],
+      "after": [
+        {
+          "en": "Compare answers, then shadow lines 2, 6 and 8 after the teacher.",
+          "ja": "答えを比べ、2・6・8行目をシャドーイングします。"
+        },
+        {
+          "en": "Describe one classmate to your partner in four sentences with «yang», «memakai» and «berwarna», and let your partner guess who it is.",
+          "ja": "クラスメートを一人、«yang»・«memakai»・«berwarna» を使って4文で説明し、パートナーにだれか当ててもらいましょう。"
+        }
+      ],
+      "key": [
+        {
+          "en": "Do not hand out the script before the second listening."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "reading-1",
+      "type": "message",
+      "title": {
+        "en": "Reading and writing · A lost-property form"
+      },
+      "block": "C",
+      "minutes": 10,
+      "explain": {
+        "en": "Read a short practical text, answer the questions, then write your own.",
+        "ja": "短い実用文を読んで質問に答え、自分でも短く書きます。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "text": [
+        {
+          "label": "Fictional lost-property form and a reply from the counter (written Malay; all names are invented)",
+          "ms": "Nama: Encik Tanaka. Barang: dompet. Ciri: dompet kulit, berwarna hitam, ada zip dan satu poket kecil. Bentuk: segi empat, seperti kotak kecil. Jenama: tidak ingat. Tempat: stesen. Kad ada di dalam dompet, tetapi pasport tidak ada."
+        },
+        {
+          "label": "Reply from the counter",
+          "ms": "Dompet yang ada zip sudah ada di kaunter. Sila ambil dompet itu pada hari Selasa."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is lost?",
+          "a": "a wallet"
+        },
+        {
+          "q": "What colour is it, and what is it made of?",
+          "a": "black; leather"
+        },
+        {
+          "q": "What does it have?",
+          "a": "a zip and one small pocket"
+        },
+        {
+          "q": "What shape is it?",
+          "a": "rectangular, like a small box"
+        },
+        {
+          "q": "What is inside, and what is not?",
+          "a": "a card is inside, a passport is not"
+        },
+        {
+          "q": "Which wallet is at the counter?",
+          "a": "the one with a zip"
+        },
+        {
+          "q": "On which day can he collect it?",
+          "a": "Tuesday"
+        },
+        {
+          "q": "Which word on the form means the features of the wallet?",
+          "a": "«ciri» (forms often print it doubled, ‹ciri-ciri›)"
+        }
+      ],
+      "write": [
+        {
+          "task": {
+            "en": "Write four or five sentences about something you have lost (fictional): say what is lost, its colour, its shape, one feature and where it was lost.",
+            "ja": "架空でよいので、なくした物について4〜5文を書きましょう：何がなくなったか、色、形、特徴を一つ、どこでなくしたかを書きます。"
+          },
+          "lines": 3,
+          "model": "Beg saya hilang di stesen. Beg itu berwarna biru dan ada tali panjang. Bentuknya segi empat, seperti kotak. Ada satu poket kecil. Saya tidak ingat jenamanya."
+        }
+      ],
+      "key": [
+        {
+          "en": "All times, dates and names in the text are fictional."
+        }
+      ]
+    }
+  ],
+  "writing": [],
+  "review": [
+    {
+      "id": "review-1",
+      "title": {
+        "en": "Review block · Chapters 13 to 15: a lost bag at the clinic"
+      },
+      "block": "R",
+      "minutes": 45,
+      "explain": {
+        "en": "The review block after chapter 15 (45 minutes): use «belum», permission and need, a reason or a condition and a description with «yang» in one exchange, and keep ber-, meN-, ‹-kan› and ‹-i› verbs apart, without notes, then cope with a changed situation.",
+        "ja": "ユニット15のあとの復習（45分）：第13〜15章の «belum»・許可・必要、理由や条件、«yang» での説明を、ber-・meN-・‹-kan›・‹-i› の動詞の使い分けと一緒に、ノートなしで一つのやりとりの中で使います。日本語は未監修です。"
+      },
+      "points": [
+        "ms-c15-g03"
+      ],
+      "goal": {
+        "en": "I can use «belum», permission and need, a reason or a condition, and a description with «yang» in one exchange, and keep ber-, meN-, ‹-kan› and ‹-i› verbs apart, without notes."
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Model",
+            "ja": "例"
+          },
+          "lines": [
+            {
+              "en": "Chapters 13 to 15 and the verb families in one exchange at a clinic reception (all names and times are fictional):"
+            },
+            {
+              "en": "A: «Selamat pagi. Saya belum mendaftar, tetapi beg saya hilang di klinik ini.» B: «Beg yang mana? Apa warna beg itu?»"
+            },
+            {
+              "en": "A: «Beg itu berwarna biru dan ada tali panjang. Bentuknya segi empat, seperti kotak.» B: «Ada dua beg biru di sini. Yang mana satu? Yang ada zip atau yang tidak ada zip?»"
+            },
+            {
+              "en": "A: «Yang ada zip. Boleh saya ambil beg itu sekarang?» B: «Boleh. Tetapi encik perlu mendaftar dulu supaya doktor boleh berjumpa encik.»"
+            },
+            {
+              "en": "A: «Baik. Walaupun saya sibuk, saya akan menunggu doktor di sini. Tolong hubungi pejabat saya, ya? Saya bekerja di sana.» B: «Baik. Kalau doktor sudah ada, kami panggil encik.»"
+            },
+            {
+              "en": "Notice: «belum» and «sudah» stand in front of the verb; «perlu» says what you must do and «supaya» why; «yang» opens a description after the noun; a ber- verb has no object («bekerja», «berjumpa»), a meN- verb takes the thing («mendaftar», «menunggu doktor»), a request takes the plain root («Tolong hubungi …») and ‹-i› points at a person or place.",
+              "ja": "気づくこと：«belum»・«sudah» は動詞の前、«perlu» はすべきこと、«supaya» は目的、«yang» は名詞のあとの説明を始めます。ber- の動詞は目的語をとらず（«bekerja»・«berjumpa»）、meN- の動詞は物をすぐあとに置き（«mendaftar»・«menunggu doktor»）、依頼は素の語根（«Tolong hubungi …»）、‹-i› は人や場所へ向かう動作です。"
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Plan · 45 minutes",
+            "ja": "進め方"
+          },
+          "lines": [
+            {
+              "en": "0–5 Recall: say one thing you have not done yet with «belum» and describe one thing in the room with «yang».",
+              "ja": "0–5 復習・5–15 混合の入力・15–30 役割交代のタスク・30–40 状況の変更・40–45 自己チェック。"
+            },
+            {
+              "en": "5–15 Mixed input: read the model; underline every «yang» clause, every ber- verb, meN- verb and ‹-i› verb, and say why each marker or connector is there."
+            },
+            {
+              "en": "15–30 Alternating role task: in pairs, one is a visitor who has lost a bag and one is the receptionist; swap after seven minutes (task below)."
+            },
+            {
+              "en": "30–40 Changed situation: the receptionist says the doctor comes later and there are two choices; the visitor chooses with a reason and describes a second item."
+            },
+            {
+              "en": "40–45 Self-check against the list below, then one thing to practise at home."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Your turn",
+            "ja": "自分で"
+          },
+          "lines": [
+            {
+              "en": "Part 1 (15 min, alternating): A is a visitor at a clinic reception who has lost a bag («Beg saya hilang.»), describes it with «yang», «berwarna» and «seperti», says what A has not done yet («Saya belum mendaftar.») and asks permission («Boleh saya …?»). B is the receptionist and asks the colour, asks «Yang mana satu?», says what A needs to do and gives a reason. After seven minutes swap.",
+              "ja": "パート1：交代で来院者と受付を演じます。パート2：状況が変わり、来院者は理由か条件をつけて選び、バッグについてもう一つ言います。パート3：なくした物について、«yang»・«belum»・meN- の動詞を一つずつ使った3文を書きます。"
+            },
+            {
+              "en": "Part 2 (10 min, changed situation): B says «Maaf, doktor datang pukul empat. Ada dua pilihan: tunggu atau datang esok.» A chooses with «kerana» or «kalau» and says one more thing about the bag."
+            },
+            {
+              "en": "Part 3 (5 min): write three sentences about a lost item of your own: one with «yang», one with «belum» and one with a meN- verb."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Peer check",
+            "ja": "互いに確認"
+          },
+          "lines": [
+            {
+              "en": "☐ «yang» is in front of «ada» or a verb («beg yang ada zip»), and the description comes after the noun."
+            },
+            {
+              "en": "☐ «belum» stands in front of the verb, and the verb keeps its form («belum mendaftar»)."
+            },
+            {
+              "en": "☐ A ber- verb has no object, and a meN- verb has the thing right after it («mencari beg», «menunggu doktor»)."
+            },
+            {
+              "en": "☐ A request takes the plain root («Tolong hubungi …»), and «perlu» or «supaya» gives the need or the purpose."
+            },
+            {
+              "en": "☐ «Yang mana satu?» is answered with «Yang ___.» and one feature."
+            }
+          ]
+        }
+      ],
+      "key": [
+        {
+          "en": "Model: Any natural exchange that follows the checklist. Model: «Beg saya hilang. Saya mencari beg yang berwarna biru dan ada tali panjang. Saya belum mendaftar, jadi saya perlu mendaftar dulu. Kalau doktor sibuk, saya menunggu di sini. Yang ada zip, ya.»"
+        },
+        {
+          "en": "Mark for the task first (the lost item described with «yang», a «belum» sentence, a permission question, a reason or a condition), then for form (the position of «yang», the marker in front of the verb, the right kind of verb). Accept the everyday bare root in speech («daftar», «panggil»), but ask for the standard form once in the written part."
+        },
+        {
+          "en": "A review block has no new words. Every word is from chapters 1 to 15; the core groups of 13, 14 and 15 all return."
+        },
+        {
+          "en": "This is the extra 45-minute review block after unit 15."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "type": "role-play",
+      "title": {
+        "en": "Task · At the lost-property counter"
+      },
+      "block": "C",
+      "minutes": 15,
+      "explain": {
+        "en": "Use the role cards without a script; deal with the change of plan halfway through.",
+        "ja": "役割カードを見て台本なしで話し、途中で予定が変わります。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "cards": [
+        {
+          "role": {
+            "en": "Role card A",
+            "ja": "Aのカード"
+          },
+          "brief": {
+            "en": "Your information (fictional): you lost a bag, a wallet or a phone at the station. You know its colour, one feature and its shape, but you do not remember the brand. Something inside is still there, and something is not. Say what is lost with «___ saya hilang», describe it with «yang», «berwarna» and «seperti», answer «Seperti ini?» with «Ya, seperti itu, tetapi …», and choose with «Yang ___.».",
+            "ja": "Aの情報（架空）：駅でバッグ・財布・携帯電話のどれかをなくしました。色・特徴・形は分かりますが、ブランドは覚えていません。中に残っている物と、ない物があります。«___ saya hilang» でなくした物を言い、«yang»・«berwarna»・«seperti» で説明し、«Seperti ini?» には «Ya, seperti itu, tetapi …» と答え、«Yang ___.» で選びます。"
+          }
+        },
+        {
+          "role": {
+            "en": "Role card B",
+            "ja": "Bのカード"
+          },
+          "brief": {
+            "en": "You are B, the counter staff (fictional). Ask the colour, the brand and what it has, and show an item with «Seperti ini?». Say that there are two items that look the same, and ask «Yang mana satu? Yang ___ atau yang ___?». When A chooses, check one thing inside and hand it over.",
+            "ja": "Bは窓口の係員です（架空）。色・ブランド・特徴をたずね、«Seperti ini?» と言って物を見せます。よく似た物が二つあると言い、«Yang mana satu? Yang ___ atau yang ___?» とたずねます。Aが選んだら、中身を一つ確かめて渡します。"
+          }
+        }
+      ],
+      "change": {
+        "en": "Halfway, B says: «Maaf, ada dua beg seperti itu. Yang mana satu? Yang ada poket atau yang ada tali panjang?» A chooses by one feature and says what is inside: «Yang ada tali panjang. Kad saya ada di dalam.»",
+        "ja": "途中でBが «Maaf, ada dua beg seperti itu. Yang mana satu? Yang ada poket atau yang ada tali panjang?» と言います。Aは特徴を一つ言って選び、中身を言います：«Yang ada tali panjang. Kad saya ada di dalam.»"
+      },
+      "criteria": [
+        {
+          "en": "A says what is lost with «___ saya hilang» and gives a colour, a shape and one feature."
+        },
+        {
+          "en": "B asks about the colour and the brand and shows an item with «Seperti ini?»; A answers with «seperti itu»."
+        },
+        {
+          "en": "After the change B asks «Yang mana satu?» and A chooses with «Yang ___.» and names something inside."
+        }
+      ],
+      "sample": [
+        "«Maaf, ini kaunter barang hilang? Beg saya hilang.» — «Beg yang mana? Apa warna beg itu?» — «Biru. Ada zip dan tali panjang. Bentuknya segi empat, seperti kotak.» — «Ada jenama?» — «Saya tidak ingat jenamanya.» — «Seperti ini?» — «Ya, seperti itu, tetapi ada zip.» — Change: «Maaf, ada dua beg seperti itu. Yang mana satu? Yang ada poket atau yang ada tali panjang?» — «Yang ada tali panjang. Kad saya ada di dalam.» — «Betul. Ini beg encik.»"
+      ],
+      "key": [
+        {
+          "en": "All schedules and personal details on the cards are fictional. Learners may use their real week or an invented persona."
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "id": "culture-1",
+      "title": {
+        "en": "Culture and usage note"
+      },
+      "block": "E",
+      "minutes": 5,
+      "explain": {
+        "en": "Read about the description before the noun against «yang» after it, how to talk at a lost-property counter, the general knowledge sentence, and where Japanese learners slip with «yang».",
+        "ja": "名詞の前の説明と名詞のあとの «yang»、遺失物の窓口での話し方、一般的な知識、日本人学習者が «yang» でつまずく点を読みます。日本語は未監修です。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "en": [
+        "In Japanese the description comes before the noun: 黒い財布, 眼鏡をかけている男性. Malay puts the noun first and the description after it: «dompet hitam», «lelaki yang memakai cermin mata». A single adjective can follow the noun by itself, while a clause with a verb or «ada» needs «yang» («beg yang ada zip»). «yang» also stands for \"the one\" when the noun is left out: «Yang ada zip.»",
+        "At a lost-property counter people start with what can be seen, not with a brand: the colour, the material, the shape and one small feature such as a zip or a pocket. Staff often hold something up and ask «Seperti ini?» A good answer says «Ya, seperti itu, tetapi …» and names the difference. One clear difference helps the counter more than a plain \"no\".",
+        "General knowledge, not a rule and not a checked fact: stations, offices and shopping centres in Malaysia often have a counter for lost property, and staff may ask for a description and a form before they hand something back. What each place asks for differs, so ask at the counter. The items, places and times in this course are fictional.",
+        "Japanese learners often drop «yang» before «ada» or a verb, or put the description before the noun as in Japanese. They may also add «yang» to every adjective. «dompet hitam» and «dompet yang hitam» are both heard, but «beg yang ada zip» needs «yang». And one verb, «memakai», covers glasses, clothes, a hat and shoes, where Japanese changes the verb each time."
+      ],
+      "ja": [
+        "日本語では説明が名詞の前に来ます：「黒い財布」「眼鏡をかけている男性」。マレー語は名詞が先で、説明があとに来ます：«dompet hitam»、«lelaki yang memakai cermin mata»。形容詞が一つなら名詞のすぐあとに置けますが、動詞や «ada» のある節には «yang» が要ります（«beg yang ada zip»）。名詞を省くと、«yang» は「その一つ」にもなります：«Yang ada zip.»",
+        "遺失物の窓口では、ブランドからではなく、目に見えること、つまり色・材料・形、そしてファスナーやポケットのような小さな特徴から話します。窓口の人が物を見せて «Seperti ini?» とたずねることもよくあります。良い答えは «Ya, seperti itu, tetapi …» と違いを言うことです。はっきりした違いを一つ言うほうが、ただ「違います」と言うより窓口の助けになります。",
+        "一般的な知識であり、規則でも確認済みの事実でもありません：マレーシアの駅・会社・ショッピングセンターには遺失物の窓口があることが多く、物を返す前に、特徴をたずねたり書類を書かせたりすることがあります。場所によって違うので、窓口で聞いてください。このコースの物・場所・時刻はすべて架空です。",
+        "日本人の学習者は、«ada» や動詞の前の «yang» を落としたり、日本語のように説明を名詞の前に置いたりしがちです。形容詞ごとに «yang» を付けすぎることもあります。«dompet hitam» も «dompet yang hitam» も聞かれますが、«beg yang ada zip» には «yang» が要ります。また、めがね・服・帽子・靴のどれにも、日本語は動詞を変えますが、マレー語は «memakai» の一語です。"
+      ],
+      "prompt": {
+        "en": "In Japanese, how do you describe a lost bag to a station clerk, and where does the description go in the sentence? Which Malay words carry colour, shape and features?"
+      },
+      "key": [],
+      "sources": [
+        {
+          "name": {
+            "en": "Kata-Kata chapter 15 card notes ms-c15-001 («hilang», «barang hilang»), -002 («ciri» and ‹ciri-ciri›), -007 («beg tangan»), -009 («nombor plat»), -014 («seperti», «seperti itu», the spoken ‹macam tu› in chapter 17), -020 («memakai» and «pakai»), -021 («berwarna»)"
+          },
+          "cards": [
+            "ms-c15-001",
+            "ms-c15-002",
+            "ms-c15-007",
+            "ms-c15-009",
+            "ms-c15-014",
+            "ms-c15-020",
+            "ms-c15-021"
+          ]
+        },
+        {
+          "name": {
+            "en": "scenario lines ms-c15-s01 to s17 (the lost-property counter and the visitors)"
+          }
+        },
+        {
+          "name": {
+            "en": "the plan, chapter 15 («hilang» rather than ‹tertinggal›; handbag; Japanese modifiers before the noun). The sentence about lost-property counters is general knowledge of life in Malaysia, labelled as such and not source-checked."
+          }
+        }
+      ],
+      "source_note": {
+        "en": "The note states no figure or rule; the one general-knowledge sentence is labelled as such and is not source-checked."
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "test",
+      "title": {
+        "en": "Unit test and self-check"
+      },
+      "block": "D",
+      "minutes": 10,
+      "explain": {
+        "en": "20 low-stakes items plus one speaking task and an \"I can\" self-check.",
+        "ja": "聞く・語彙・文型・読むの20問と話す課題1つです。間違いは次の授業で練習します。"
+      },
+      "points": [
+        "ms-c15-g02",
+        "ms-c15-g03",
+        "ms-c15-g04",
+        "ms-c15-g05",
+        "ms-c15-g06",
+        "ms-c15-g07"
+      ],
+      "reading_text": [
+        {
+          "label": "Fictional lost-property form",
+          "ms": "Barang: beg tangan. Ciri: berwarna merah, kulit, ada dua poket dan tali panjang. Bentuk: bulat, seperti bola besar. Tempat: stesen. Kad ada di dalam beg tangan."
+        }
+      ],
+      "items": [
+        {
+          "id": "L1",
+          "sub_type": "listening",
+          "prompt": "What does the man wear?",
+          "read": "Ada dua orang, seorang lelaki dan seorang perempuan. Lelaki itu tinggi. Dia memakai baju putih, seluar hitam dan kasut hitam.",
+          "answer": "a white shirt, black trousers and black shoes",
+          "cards": [
+            "ms-c08-031",
+            "ms-d-pakaian-kedai-02",
+            "ms-c05-027"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "L2",
+          "sub_type": "listening",
+          "prompt": "What does the man not wear, and what does he wear instead?",
+          "read": "Bukan. Dia tidak memakai cermin mata. Dia memakai topi.",
+          "answer": "a hat, not glasses",
+          "cards": [
+            "ms-d-pakaian-kedai-04",
+            "ms-c15-017",
+            "ms-c15-020"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "L3",
+          "sub_type": "listening",
+          "prompt": "What does the woman wear, and what colour is her handbag?",
+          "read": "Perempuan itu memakai baju berjalur. Rambut perempuan itu pendek. Dia membawa beg tangan yang berwarna merah.",
+          "answer": "a striped shirt, short hair, a red handbag",
+          "cards": [
+            "ms-c15-003",
+            "ms-d-badan-bayi-09",
+            "ms-c05-019"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "L4",
+          "sub_type": "listening",
+          "prompt": "What shape is the handbag, and what does it have?",
+          "read": "Bentuknya segi empat, seperti kotak kecil. Ada zip dan satu poket.",
+          "answer": "rectangular, like a small box; a zip and a pocket",
+          "cards": [
+            "ms-c15-012",
+            "ms-c15-013",
+            "ms-c15-005"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "L5",
+          "sub_type": "listening",
+          "prompt": "What colour is the car, and where is the number plate?",
+          "read": "Ya. Kereta itu berwarna putih. Saya tidak ingat nombor plat kereta itu, tetapi nombor plat ada dalam mesej saya.",
+          "answer": "a white car; the number plate is in the message",
+          "cards": [
+            "ms-c07-044",
+            "ms-c15-009",
+            "ms-c11-039"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "L6",
+          "sub_type": "listening",
+          "prompt": "Which man is the guest?",
+          "read": "Yang memakai topi. Dia dengan perempuan yang memakai baju berjalur.",
+          "answer": "the man in the hat, with the woman in the striped shirt",
+          "cards": [
+            "ms-c05-004",
+            "ms-d-pakaian-kedai-04",
+            "ms-c15-003"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V1",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: lost, missing",
+          "answer": "«hilang»",
+          "cards": [
+            "ms-c15-001"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V2",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: wallet",
+          "answer": "«dompet»",
+          "cards": [
+            "ms-c15-006"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V3",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: coloured; to be (a colour)",
+          "answer": "«berwarna»",
+          "cards": [
+            "ms-c15-021"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V4",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: to wear (standard form)",
+          "answer": "«memakai»",
+          "cards": [
+            "ms-c15-020"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V5",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: like, such as (standard)",
+          "answer": "«seperti»",
+          "cards": [
+            "ms-c15-014"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "V6",
+          "sub_type": "words",
+          "prompt": "Write the Malay for: zip",
+          "answer": "«zip»",
+          "cards": [
+            "ms-c15-013"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "G1",
+          "sub_type": "grammar",
+          "prompt": "Say in Malay: \"My wallet is lost.\"",
+          "answer": "«Dompet saya hilang.»",
+          "cards": [
+            "ms-c15-006",
+            "ms-c15-001"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "G2",
+          "sub_type": "grammar",
+          "prompt": "Say in Malay: \"I am looking for a bag that has a zip.\"",
+          "answer": "«Saya mencari beg yang ada zip.»",
+          "cards": [
+            "ms-c05-004",
+            "ms-c15-013"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "G3",
+          "sub_type": "grammar",
+          "prompt": "Say in Malay: \"The man who wears glasses.\"",
+          "answer": "«Lelaki yang memakai cermin mata.»",
+          "cards": [
+            "ms-c15-015",
+            "ms-c15-020",
+            "ms-c15-017"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "G4",
+          "sub_type": "grammar",
+          "prompt": "Say in Malay: \"Which one? The one with a zip or the one without?\"",
+          "answer": "«Yang mana satu? Yang ada zip atau yang tidak ada zip?»",
+          "cards": [
+            "ms-c06-016",
+            "ms-c15-013"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "R1",
+          "sub_type": "reading",
+          "prompt": "What is lost?",
+          "answer": "a handbag",
+          "cards": [
+            "ms-c15-007",
+            "ms-c15-001"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "R2",
+          "sub_type": "reading",
+          "prompt": "What colour is it, and what is it made of?",
+          "answer": "red; leather",
+          "cards": [
+            "ms-c15-021",
+            "ms-c15-008"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "R3",
+          "sub_type": "reading",
+          "prompt": "What shape is it?",
+          "answer": "round, like a big clock",
+          "cards": [
+            "ms-c15-011",
+            "ms-c15-014"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "R4",
+          "sub_type": "reading",
+          "prompt": "What does it have?",
+          "answer": "two pockets and a long strap",
+          "cards": [
+            "ms-c15-005",
+            "ms-c15-004"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        },
+        {
+          "id": "S1",
+          "sub_type": "speaking",
+          "prompt": "Describe something you have lost (fictional) at a counter: say what is lost, its colour and shape with «berwarna» and «seperti», one feature with «yang ada», and choose between two with «Yang ___.»",
+          "answer": "Check: «___ saya hilang»; «berwarna» + a colour; «bentuknya» + «segi empat» or «bulat» with «seperti»; «yang ada» + a feature; a choice with «Yang ___.». Accept «hitam» for «berwarna hitam» in a quick answer, and the everyday «macam» for «seperti». Do not mark «dompet hitam» without «yang» wrong.",
+          "cards": [
+            "ms-c15-001",
+            "ms-c05-004",
+            "ms-c15-021",
+            "ms-c15-014",
+            "ms-c15-013"
+          ],
+          "points": [
+            "ms-c15-g02",
+            "ms-c15-g03",
+            "ms-c15-g04",
+            "ms-c15-g05",
+            "ms-c15-g06",
+            "ms-c15-g07"
+          ]
+        }
+      ],
+      "self_check": [
+        {
+          "en": "I can say that something of mine is lost and describe it with «yang», a colour and a feature.",
+          "ja": "自分の物がなくなったことを言い、«yang»・色・特徴で説明できる。"
+        },
+        {
+          "en": "I can describe a wallet or a bag by colour, shape and features, and say which one with «Yang mana satu?».",
+          "ja": "財布やバッグを色・形・特徴で説明し、«Yang mana satu?» でどれかを言える。"
+        },
+        {
+          "en": "I can follow a call that describes two visitors, read a lost-property form and tell a person by what they wear.",
+          "ja": "訪問客を二人説明する電話が分かり、遺失物の書類を読み、身につけているもので人を見分けられる。"
+        },
+        {
+          "en": "I can handle a short role-play at a lost-property counter or at a station, including a second item that looks the same.",
+          "ja": "遺失物の窓口や駅での短いロールプレイができ、よく似た二つ目の物にも対応できる。"
+        }
+      ],
+      "key": [
+        {
+          "en": "The teacher reads 6 lines from the listening script."
+        },
+        {
+          "en": "20 scored items and one speaking task. Low-stakes: go over mistakes in the next class."
+        },
+        {
+          "en": "Accept any natural Malaysian answer that does the task; a standard form is always right."
+        }
+      ]
+    }
+  ],
+  "skills": [],
+  "fast": {
+    "id": "fast",
+    "title": {
+      "en": "Fast-course summary pack",
+      "ja": "速習コース"
+    },
+    "block": "Fast",
+    "minutes": 45,
+    "explain": {
+      "en": "Chapter 15 in one 45-minute session: 23 core words, «___ saya hilang», descriptions with «yang», «berwarna», «seperti» and «Yang mana satu?», and «memakai»; then the scene at the lost-property counter and the station, and self-study in Kata-Kata. All names and items are fictional.",
+      "ja": "第15章速習：45分で基本の23語、«___ saya hilang»、«yang» での説明、«berwarna»・«seperti»・«Yang mana satu?»、«memakai» を練習し、遺失物の窓口と駅の場面を演じ、残りは Kata-Kata で自習します。日本語は未監修です。"
+    },
+    "goals": [
+      {
+        "en": "I can say that something of mine is lost with «___ saya hilang».",
+        "ja": "«___ saya hilang» で自分の物がなくなったと言える。"
+      },
+      {
+        "en": "I can describe a thing or a person with «yang», «ada» and «memakai».",
+        "ja": "«yang»・«ada»・«memakai» で物や人を説明できる。"
+      },
+      {
+        "en": "I can give a colour and a shape with «berwarna», «bentuknya» and «seperti».",
+        "ja": "«berwarna»・«bentuknya»・«seperti» で色と形を言える。"
+      },
+      {
+        "en": "I can say which one with «Yang mana satu? Yang ___ atau yang ___?».",
+        "ja": "«Yang mana satu? Yang ___ atau yang ___?» でどれかを言える。"
+      }
+    ],
+    "core": [
+      "ms-c15-001",
+      "ms-c15-018",
+      "ms-c15-006",
+      "ms-c15-007",
+      "ms-c15-009",
+      "ms-c15-019",
+      "ms-c15-008",
+      "ms-c15-005",
+      "ms-c15-013",
+      "ms-c15-004",
+      "ms-c15-002",
+      "ms-c15-021",
+      "ms-c15-003",
+      "ms-c15-010",
+      "ms-c15-011",
+      "ms-c15-012",
+      "ms-c15-014",
+      "ms-c15-015",
+      "ms-c15-016",
+      "ms-c15-017",
+      "ms-c15-020",
+      "ms-c15-022",
+      "ms-c15-023"
+    ],
+    "core_note": {
+      "en": "The full course adds the revision words of the whole unit."
+    },
+    "patterns": [
+      {
+        "frames": [
+          "ms-c15-f02"
+        ],
+        "examples": [
+          "Dompet saya hilang.",
+          "Beg tangan saya hilang di stesen."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c15-f01",
+          "ms-c15-f03"
+        ],
+        "examples": [
+          "Saya mencari beg yang ada zip.",
+          "Lelaki yang memakai cermin mata."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c15-f04"
+        ],
+        "examples": [
+          "Beg itu berwarna hitam dan ada tali panjang.",
+          "Dompet kulit. Ada zip dan satu poket kecil."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c15-f06"
+        ],
+        "examples": [
+          "Bentuknya segi empat, seperti kotak.",
+          "Ya, seperti itu, tetapi ada zip."
+        ]
+      },
+      {
+        "frames": [
+          "ms-c15-f05"
+        ],
+        "examples": [
+          "Yang mana satu? Yang ada zip atau yang tidak ada zip?",
+          "Yang itu! Yang ada zip."
+        ]
+      }
+    ],
+    "remember": {
+      "en": "Remember: say the noun first and the description after it: «beg yang ada zip» (a clause needs «yang»); one adjective can follow the noun by itself («dompet hitam»). «hilang» is lost (you cannot find it), and «memakai» covers glasses, clothes, a hat and shoes. «seperti» is standard; everyday speech says «macam».",
+      "ja": "名詞が先、説明があと：«beg yang ada zip»（節には «yang» が要ります）。形容詞一つなら名詞のすぐあとに置けます（«dompet hitam»）。«hilang» は見つからないこと、«memakai» はめがね・服・帽子・靴に使います。«seperti» は標準語で、日常は «macam» です。"
+    },
+    "model": [
+      {
+        "speaker": "Tanaka",
+        "ms": "Maaf, ini kaunter barang hilang? Saya mencari dompet saya."
+      },
+      {
+        "speaker": "Staff",
+        "ms": "Ya, encik. Dompet yang mana? Apa warna dompet itu?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Hitam. Dompet kulit. Ada zip dan satu poket kecil."
+      },
+      {
+        "speaker": "Staff",
+        "ms": "Ada jenama?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Saya tidak ingat jenamanya. Bentuknya segi empat, seperti kotak kecil."
+      },
+      {
+        "speaker": "Staff",
+        "ms": "Seperti ini?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Ya, seperti itu, tetapi ada zip."
+      },
+      {
+        "speaker": "Staff",
+        "ms": "Ada dua dompet hitam di sini. Yang mana satu? Yang ada zip atau yang tidak ada zip?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Yang ada zip. Yang itu! Kad saya ada di dalam, tetapi pasport saya tidak ada."
+      },
+      {
+        "speaker": "Staff",
+        "ms": "Betul, ada kad encik di dalam. Ini dompet encik."
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Terima kasih banyak! Encik Rahman, tetamu dari Jepun sudah sampai di stesen."
+      },
+      {
+        "speaker": "Rahman",
+        "ms": "Saya tidak tahu siapa dia. Lelaki yang mana?"
+      },
+      {
+        "speaker": "Tanaka",
+        "ms": "Lelaki yang memakai cermin mata dan baju berjalur. Dia dengan seorang perempuan yang memakai topi. Mereka membawa beg yang ada tali panjang."
+      }
+    ],
+    "task": [
+      {
+        "en": "A: You lost a bag at the station (fictional). Say what is lost, its colour, its shape and one feature, and answer «Seperti ini?».",
+        "ja": "A：駅でバッグをなくしました（架空）。なくした物・色・形・特徴を一つ言い、«Seperti ini?» に答えます。"
+      },
+      {
+        "en": "B: You are the counter staff. Ask the colour and the brand, show an item, and ask «Yang mana satu? Yang ___ atau yang ___?».",
+        "ja": "B：窓口の係員です。色とブランドをたずね、物を見せ、«Yang mana satu? Yang ___ atau yang ___?» とたずねます。"
+      },
+      {
+        "en": "Change of plan: B says «Maaf, ada dua beg seperti itu. Yang mana satu? Yang ada poket atau yang ada tali panjang?» A chooses by one feature and says what is inside.",
+        "ja": "変更：Bが «Maaf, ada dua beg seperti itu. Yang mana satu? Yang ada poket atau yang ada tali panjang?» と言い、Aは特徴を一つ言って選び、中身を言います。"
+      }
+    ],
+    "guide": [
+      {
+        "en": "Before the session: Kata-Kata Sedia Kelas c15 (frames ms-c15-f01 and ms-c15-f02)."
+      },
+      {
+        "en": "After the session: all 23 Kata-Kata chapter 15 cards (ms-c15-001 to ms-c15-023) and frames ms-c15-f01 to ms-c15-f06 in the frame drill and Susun Ayat; the Kata-Kata scenario \"A lost wallet and a visitor\" matches this pack.",
+        "ja": "授業後：第15章のカードと文型を復習しましょう。"
+      },
+      {
+        "en": "No Dunia scene primes chapter 15. The Hanashishou scenes with lost property and stations are not yet tagged by chapter, so they are not assigned yet."
+      },
+      {
+        "en": "Optional full-course Cikgu Sensai unit: unit 15 (describing things and people), with the review block after chapter 15."
+      },
+      {
+        "en": "Expected self-study: about 9 to 10 hours for this chapter (planning figure).",
+        "ja": "自習の目安は約9〜10時間です。"
+      }
+    ],
+    "steps": [
+      {
+        "from": 0,
+        "to": 5,
+        "do": {
+          "en": "recall chapters 5, 8 and 14 (a colour, clothes, «kerana»)"
+        }
+      },
+      {
+        "from": 5,
+        "to": 15,
+        "do": {
+          "en": "core words"
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "do": {
+          "en": "patterns 1 to 5"
+        }
+      },
+      {
+        "from": 25,
+        "to": 35,
+        "do": {
+          "en": "model conversation in pairs"
+        }
+      },
+      {
+        "from": 35,
+        "to": 45,
+        "do": {
+          "en": "task with the change of plan, then the self-check."
+        }
+      }
+    ],
+    "self_check": [
+      {
+        "prompt": "Say \"My wallet is lost.\": ____________________",
+        "answer": "«Dompet saya hilang.»"
+      },
+      {
+        "prompt": "Say \"I am looking for a bag that has a zip.\": ____________________",
+        "answer": "«Saya mencari beg yang ada zip.»"
+      },
+      {
+        "prompt": "Say \"The man who wears glasses.\": ____________________",
+        "answer": "«Lelaki yang memakai cermin mata.»"
+      },
+      {
+        "prompt": "Say \"The bag is black and has a long strap.\": ____________________",
+        "answer": "«Beg itu berwarna hitam dan ada tali panjang.»"
+      },
+      {
+        "prompt": "Say \"Which one? The one with a zip or the one without?\": ____________________",
+        "answer": "«Yang mana satu? Yang ada zip atau yang tidak ada zip?»"
+      }
+    ],
+    "points": [
+      "ms-c15-g02",
+      "ms-c15-g03",
+      "ms-c15-g04",
+      "ms-c15-g05",
+      "ms-c15-g06",
+      "ms-c15-g07",
+      "ms-c15-g08",
+      "ms-c15-g09"
+    ]
+  }
+}

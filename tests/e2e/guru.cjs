@@ -123,7 +123,8 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     assert(await noSideways(page), 'phone: the chapter list has no sideways scrolling');
     // Stage 1 is listed right after chapter 9.
     const order = await page.$$eval('.guru-chapters > li', (els) => els.map((e) => (e.querySelector('.guru-stage') ? 'stage' + e.querySelector('.guru-stage').dataset.stage : e.querySelector('.guru-chapter').dataset.chapter)));
-    assert(order.indexOf('stage1') === order.indexOf('9') + 1 && order.length === 19, `Stage 1 is listed right after chapter 9 (${order.slice(7, 12).join(', ')} ...)`);
+    assert(order.indexOf('stage1') === order.indexOf('9') + 1 && order.length === 20, `Stage 1 is listed right after chapter 9 (${order.slice(7, 12).join(', ')} ...)`);
+    assert(order.indexOf('stage2') === order.indexOf('18') + 1 && order[order.length - 1] === 'stage2', 'Stage 2 is listed right after chapter 18, the last entry');
     await shot(page, 'phone-01-list.png');
 
     await page.click('.guru-chapter[data-chapter="1"]');
@@ -170,7 +171,9 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
       await page.goto(BASE + `#/guru/${n}`);
       await page.waitForSelector('.guru-page[data-section="plan"]');
       const secs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
-      assert(['plan', 'grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'culture', 'test', 'fast'].every((x) => secs.includes(x)), `chapter ${n} has its sections (${secs.join(', ')})`);
+      // chapter 18 is the review chapter: its plan, its review sheets (the test tab) and the fast pack only
+      const need = g.kind === 'review' ? ['plan', 'test', 'fast'] : ['plan', 'grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'culture', 'test', 'fast'];
+      assert(need.every((x) => secs.includes(x)) && (g.kind !== 'review' || secs.length === 3), `chapter ${n} has its sections (${secs.join(', ')})`);
       assert((await page.$$('.guru-page [data-id^="block-"]')).length === g.plan.blocks.length, `chapter ${n}: the plan shows ${g.plan.blocks.length} blocks`);
       for (const u of g.plan.units ?? []) assert((await page.textContent('.guru-page')).includes(`Unit ${u.id}`), `chapter ${n}: unit ${u.id} is labelled`);
       for (const sec of secs) {
@@ -208,6 +211,38 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await page.click('.guru-tabs [data-sec="scripts"]');
     await page.waitForSelector('.guru-stage-page[data-section="scripts"] .guru-lines');
     await shot(page, 'phone-06-stage1-scripts.png');
+
+    // Chapter 18 (the review chapter) leads to Stage 2 and back.
+    await page.goto(BASE + '#/guru/18');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    assert((await page.textContent('.guru-foot')).includes('Stage 2 ›'), 'chapter 18: the next link is Stage 2');
+    assert((await page.$$('.guru-page [data-id^="block-"]')).length === 5, 'chapter 18: the plan shows its five blocks (18A to 18E)');
+    await shot(page, 'phone-07-c18-plan.png');
+    await page.click('[data-id="block-c"] tr:first-child .guru-ref-stage');
+    await page.waitForSelector('.guru-stage-page[data-section="test"] .guru-passmark');
+    assert(page.url().endsWith('#/guru/stage2/test'), 'block 18C leads to #/guru/stage2/test');
+    assert((await page.textContent('.guru-tabs')).includes('A2 test'), 'Stage 2: the test tab says A2');
+    const st2Tabs = await page.$$eval('.guru-tabs [data-sec]', (els) => els.map((e) => e.dataset.sec));
+    assert(st2Tabs.join(',') === 'test,scripts,sheet,record', `Stage 2 has its sections, its review being chapter 18 (${st2Tabs.join(', ')})`);
+    assert((await page.textContent('.guru-foot')).includes('‹ Chapter 18'), 'Stage 2: the previous link is chapter 18');
+    assert((await page.textContent('.guru-passmark')).includes('48 of 80'), 'Stage 2: the 48 / 80 pass mark is shown as guidance');
+    assert((await page.$$('.guru-stage-page [data-item^="A-L"]')).length === 10 && (await page.$$('.guru-stage-page [data-item^="B-S2."]')).length === 4, 'Stage 2: 10 listening items and 4 speaking cards per version');
+    assert((await page.$$eval('.guru-stage-page [data-item^="A-S2."] .guru-flag', (els) => els.map((e) => e.textContent.trim()))).join('|') === 'compulsory pair: request (chapter 12)|compulsory pair: request (chapter 12)|compulsory pair: mishap (chapter 16)|compulsory pair: mishap (chapter 16)', 'Stage 2: the four cards are flagged as two compulsory pairs');
+    for (const sec of st2Tabs) {
+      await page.click(`.guru-tabs [data-sec="${sec}"]`);
+      await page.waitForSelector(`.guru-stage-page[data-section="${sec}"] .guru-item`);
+      assert(await noSideways(page), `phone: Stage 2 ${sec} has no sideways scrolling`);
+    }
+    await page.click('.guru-tabs [data-sec="test"]');
+    await page.waitForSelector('.guru-stage-page[data-section="test"] .guru-passmark');
+    await shot(page, 'phone-08-stage2-test.png');
+    await page.click('.guru-review-link');
+    await page.waitForSelector('.guru-page[data-section="test"] [data-id="review-pack"]');
+    assert(page.url().endsWith('#/guru/18/test'), 'Stage 2 leads back to the review sheets of chapter 18');
+    assert((await page.$$('.guru-page [data-id^="review-18"]')).length === 3 && (await page.$$('.guru-page [data-id="review-pack"] .guru-frame')).length === 6, 'chapter 18: the review pack (6 frames) and the three review sheets');
+    assert((await page.$$('.guru-page [data-id="review-pack"] .guru-words li')).length === 20, 'chapter 18: the 20 Sedia Kelas review cards are listed');
+    assert(await noSideways(page), 'phone: the chapter 18 review has no sideways scrolling');
+    await shot(page, 'phone-09-c18-review.png');
 
     const after = await idbAll(page);
     assert(before === after, 'nothing in IndexedDB changed (learner state, teacher setting, slots)');

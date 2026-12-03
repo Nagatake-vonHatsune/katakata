@@ -13,6 +13,9 @@ export interface GStep {
   to: number;
   do: GText;
   ref?: string;
+  /** Stage 2: the stage entry this step uses (the papers of blocks 18C and 18D) and the section of it. */
+  stage?: string;
+  stage_section?: 'test' | 'sheet' | 'record';
 }
 export interface GBlock {
   id: string;
@@ -39,6 +42,8 @@ interface GComponent {
 }
 export interface GSheet extends GComponent {
   goal?: GText;
+  /** The Kata-Kata frames a review sheet reviews. */
+  frames?: string[];
   sections: GSection[];
 }
 export interface GItem {
@@ -89,9 +94,15 @@ export interface GTest extends GComponent {
 }
 export interface GuruChapter {
   schema: 'katakata.guru/1';
+  /** A review chapter (Stage 2: chapter 18) has no grammar, words, drills, conversation, listening, reading or test of its own: its review sheets lead to the stage entry. */
+  kind?: 'review';
   lang: 'ms';
   id: string;
   chapter: number;
+  /** The stage entry (content/guru/ms/stageN.json) the review chapter leads to. */
+  stage?: string;
+  /** The Kata-Kata review pack the chapter is built on: its frames, its scenario lines and its Sedia Kelas review cards. */
+  review_pack?: { frames: string[]; lines: string[]; cards: string[] };
   status: 'live' | 'draft';
   ja_review: 'pending' | 'reviewed';
   source: { repo: string; commit: string; files: string[]; note?: string };
@@ -101,20 +112,20 @@ export interface GuruChapter {
   scene?: GText;
   plan: { units?: Array<{ id: string; title: GText; goal: GText }>; before_after?: GText[]; blocks: GBlock[]; listen_for?: GText[]; key?: GText[] };
   opener?: GSheet;
-  grammar: Omit<GComponent, 'points'> & {
+  grammar?: Omit<GComponent, 'points'> & {
     points: Array<{ id: string; label: GText }>;
     notes: Array<{ id: string; unit?: string; frames?: string[]; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
   };
-  examples: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };
-  drills: GDrill[];
-  conversations: GConversation[];
-  listening: Array<GComponent & { read?: GText; script: GLine[]; before?: GText[]; questions: GQa[]; after?: GText[] }>;
-  reading: Array<GComponent & { type?: string; text: GPassageLine[]; questions: GQa[]; write?: GWriteTask[]; check?: GText }>;
+  examples?: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };
+  drills?: GDrill[];
+  conversations?: GConversation[];
+  listening?: Array<GComponent & { read?: GText; script: GLine[]; before?: GText[]; questions: GQa[]; after?: GText[] }>;
+  reading?: Array<GComponent & { type?: string; text: GPassageLine[]; questions: GQa[]; write?: GWriteTask[]; check?: GText }>;
   writing: Array<GComponent & { goal?: GText; sections?: GSection[]; tasks: GWriteTask[]; check?: GText }>;
   review: GSheet[];
   tasks: Array<GComponent & { type?: string; cards: Array<{ role: GText; brief: GText }>; change?: GText; criteria: GText[]; sample?: string[] }>;
   culture: Array<GComponent & { en: string[]; ja?: string[]; sources: Array<{ name: GText; cards?: string[]; ledger?: string[]; where?: string }>; source_note?: GText; prompt?: GText }>;
-  tests: GTest[];
+  tests?: GTest[];
   skills: GSheet[];
   fast?: GComponent & {
     goals: GText[];
@@ -137,15 +148,15 @@ export type GuruSection = (typeof GURU_SECTIONS)[number];
 export function sectionsOf(g: GuruChapter): GuruSection[] {
   const has: Record<GuruSection, boolean> = {
     plan: g.plan.blocks.length > 0,
-    grammar: g.grammar.notes.length > 0,
-    words: g.examples.groups.length > 0,
-    drills: g.drills.length > 0,
-    conversation: g.conversations.length > 0,
-    listening: g.listening.length > 0,
-    reading: g.reading.length + g.writing.length > 0,
+    grammar: (g.grammar?.notes.length ?? 0) > 0,
+    words: (g.examples?.groups.length ?? 0) > 0,
+    drills: (g.drills?.length ?? 0) > 0,
+    conversation: (g.conversations?.length ?? 0) > 0,
+    listening: (g.listening?.length ?? 0) > 0,
+    reading: (g.reading?.length ?? 0) + g.writing.length > 0,
     tasks: g.tasks.length > 0,
     culture: g.culture.length > 0,
-    test: g.tests.length > 0 || g.review.length > 0,
+    test: (g.tests?.length ?? 0) > 0 || g.review.length > 0,
     skills: g.skills.length > 0,
     fast: !!g.fast,
   };
@@ -155,15 +166,15 @@ export function sectionsOf(g: GuruChapter): GuruSection[] {
 /** The section a component ID belongs to (plan steps link to components). */
 export function sectionOfComponent(g: GuruChapter, id: string): GuruSection | null {
   if (g.opener?.id === id) return 'plan';
-  if (g.grammar.id === id || g.grammar.notes.some((n) => n.id === id)) return 'grammar';
-  if (g.examples.id === id) return 'words';
-  if (g.drills.some((d) => d.id === id)) return 'drills';
-  if (g.conversations.some((x) => x.id === id || id.startsWith(x.id + '-'))) return 'conversation';
-  if (g.listening.some((x) => x.id === id)) return 'listening';
-  if (g.reading.some((x) => x.id === id) || g.writing.some((x) => x.id === id)) return 'reading';
+  if (g.grammar && (g.grammar.id === id || g.grammar.notes.some((n) => n.id === id))) return 'grammar';
+  if (g.examples?.id === id) return 'words';
+  if (g.drills?.some((d) => d.id === id)) return 'drills';
+  if (g.conversations?.some((x) => x.id === id || id.startsWith(x.id + '-'))) return 'conversation';
+  if (g.listening?.some((x) => x.id === id)) return 'listening';
+  if (g.reading?.some((x) => x.id === id) || g.writing.some((x) => x.id === id)) return 'reading';
   if (g.tasks.some((x) => x.id === id)) return 'tasks';
   if (g.culture.some((x) => x.id === id)) return 'culture';
-  if (g.tests.some((x) => x.id === id) || g.review.some((x) => x.id === id)) return 'test';
+  if (g.tests?.some((x) => x.id === id) || g.review.some((x) => x.id === id)) return 'test';
   if (g.skills.some((x) => x.id === id)) return 'skills';
   if (g.fast?.id === id) return 'fast';
   return null;
@@ -203,7 +214,10 @@ export interface GStageItem {
   chapters: number[];
   answer: string;
   cards?: string[];
-  compulsory?: 'comparison' | 'card';
+  /** Stage 1: comparison / card (chapter 6). Stage 2: the request cards (chapter 12) and the mishap cards (chapter 16), one of each pair is always used. */
+  compulsory?: 'comparison' | 'card' | 'request' | 'mishap';
+  /** The Kata-Kata frames the item tests (Stage 2). */
+  frames?: string[];
 }
 export interface GStagePart {
   id: string;
@@ -241,7 +255,9 @@ export interface GuruStage {
   source: { repo: string; commit: string; files: string[]; note?: string };
   title: GText;
   goal: GText;
-  review: GSheet;
+  /** The stage's own review sheet (Stage 1). Stage 2's review is chapter 18: see review_chapter. */
+  review?: GSheet;
+  review_chapter?: { chapter: number; components: string[] };
   test: {
     id: string;
     title: GText;
@@ -250,7 +266,8 @@ export interface GuruStage {
     minutes: { listening: number; reading: number; writing: number; speaking: number };
     /** Teacher guidance shown with the test, not a gate: nothing in the app checks it or records a result. */
     pass: { total: number; section: number; status: GText };
-    compulsory_chapter: number;
+    compulsory_chapter?: number;
+    compulsory_kinds?: Array<{ kind: 'request' | 'mishap'; chapter: number; items: number }>;
     versions: Array<{ id: string; papers: GStagePaper[] }>;
     scripts_note?: GText[];
   };
@@ -261,6 +278,8 @@ export interface GuruStage {
     cefr: string;
     chapters: number[];
     completion: { flag: string; label: string; rule: GText; note?: GText };
+    hours?: { blocks: Record<string, number>; total_blocks: number; block_minutes: number; total_hours: number; note: GText };
+    carry_forward?: { chapters: number[]; note: GText };
     learner_records: GText;
     review_status: string;
   };
@@ -271,7 +290,7 @@ export const STAGE_SECTIONS = ['review', 'test', 'scripts', 'sheet', 'record'] a
 export type StageSection = (typeof STAGE_SECTIONS)[number];
 export function stageSectionsOf(s: GuruStage): StageSection[] {
   const hasScripts = s.test.versions.some((v) => v.papers.some((p) => p.parts.some((x) => x.script?.length)));
-  return STAGE_SECTIONS.filter((x) => x !== 'scripts' || hasScripts);
+  return STAGE_SECTIONS.filter((x) => (x !== 'scripts' || hasScripts) && (x !== 'review' || !!s.review));
 }
 
 /** The Guru screens in teaching order: every chapter, with a stage entry right after its last chapter. */
