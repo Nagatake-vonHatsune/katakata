@@ -113,7 +113,8 @@ export interface GuruChapter {
   plan: { units?: Array<{ id: string; title: GText; goal: GText }>; before_after?: GText[]; blocks: GBlock[]; listen_for?: GText[]; key?: GText[] };
   opener?: GSheet;
   grammar?: Omit<GComponent, 'points'> & {
-    points: Array<{ id: string; label: GText }>;
+    /** `drills`: on-screen drills for the point (a Kata-Kata route and a label in en, ja and ms), shown as «drill on screen» links. */
+    points: Array<{ id: string; label: GText; drills?: Array<{ route: string; label: { en: string; ja: string; ms: string } }> }>;
     notes: Array<{ id: string; unit?: string; frames?: string[]; points?: string[]; qa: Array<{ a: string; b: string }>; note: GText; contrast?: GText }>;
   };
   examples?: GComponent & { groups: Array<{ unit?: string; title: GText; items: Array<{ card: string; ms: string; label?: GText }> }> };

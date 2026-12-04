@@ -161,7 +161,7 @@ function grammarSection(g: GuruChapter): HTMLElement[] {
   if (!g.grammar) return [];
   const label = new Map(g.grammar.points.map((p) => [p.id, p.label]));
   const out = [
-    item(g.grammar.id, g.grammar.title, g.grammar, [h('ul', { class: 'guru-points' }, g.grammar.points.map((p) => h('li', null, h('code', null, p.id.slice(-3)), ' ', txt(p.label, 'span'))))], keyLines(g.grammar.key)),
+    item(g.grammar.id, g.grammar.title, g.grammar, [h('ul', { class: 'guru-points' }, g.grammar.points.map((p) => h('li', null, h('code', null, p.id.slice(-3)), ' ', txt(p.label, 'span'), p.drills?.map((d) => h('a', { class: 'guru-drill', href: d.route, 'data-route': d.route, title: d.label.ms }, '▶ ', t('guru.drill'), ': ', prose(pick(d.label, readLang()), 'span'))))))], keyLines(g.grammar.key)),
   ];
   const seenInUnit = new Map<string, number>();
   g.grammar.notes.forEach((n) => {

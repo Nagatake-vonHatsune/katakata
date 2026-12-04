@@ -5,6 +5,7 @@ import { ClassRun, optionCount, rightOption, type ClassActivity, type ClassSourc
 import { content, gloss } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction, type KeyAction } from '../core/keys';
+import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
 import { buildMatches } from '../core/nombor';
 import { fullscreenSupported, toggleFullscreen } from '../core/screen';
 import { beginClassRun, endClassRun } from '../core/state';
@@ -13,6 +14,8 @@ import { speak, stopSpeech } from '../core/tts';
 import type { Card, ScenarioLine } from '../core/types';
 import { button, h, mount } from '../core/ui';
 import { layout } from '../games/cari-benda';
+import { explorer as kalaExplorer } from './kala';
+import { shownPicture } from './kala-charts';
 import { explorer, numberLevel, PART_ICON, PART_MS, promptFor, readingBox, shownEl, showQuestion } from './nombor';
 
 export const LAJU_CLASS_SECONDS = 60;
@@ -22,6 +25,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   const act = t(`teach.act.${activity}`);
   if (src.kind === 'chapter') return `${t('common.chapter', { n: src.chapter })} · ${act}`;
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return `${sc ? sc.title.ms : src.sceneId} · ${act}`;
 }
@@ -79,6 +83,8 @@ export function slideAudio(s: Slide, revealed: boolean): { text: string; cardId?
       return { text: split(l.speaker, l.ms).text };
     }
     case 'nm':
+      return s.q.shown.kind === 'ms' ? { text: s.q.shown.text } : revealed ? { text: s.q.reading.text } : null;
+    case 'kq':
       return s.q.shown.kind === 'ms' ? { text: s.q.shown.text } : revealed ? { text: s.q.reading.text } : null;
     default:
       return null;
@@ -144,7 +150,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         const was = run.index;
         const r = run.next();
         draw();
-        if (r === 'moved' && run.index !== was && teacher.autoplay && run.slide?.kind !== 'reply' && run.slide?.kind !== 'frame' && run.slide?.kind !== 'nm') play();
+        if (r === 'moved' && run.index !== was && teacher.autoplay && run.slide?.kind !== 'reply' && run.slide?.kind !== 'frame' && run.slide?.kind !== 'nm' && run.slide?.kind !== 'kq') play();
         if (r === 'revealed' && (run.slide?.kind === 'reply' || run.slide?.kind === 'frame')) play();
         return;
       }
@@ -387,6 +393,62 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     return el;
   };
 
+  /** Sudah & Selalu: a picture (timeline or week strip) or Malay text, as the app shows it. */
+  const kalaShown = (x: KalaShown, big: boolean): HTMLElement =>
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic' + (big ? ' kala-pic-big' : '') }, shownPicture(x, !big));
+
+  const kqSlide = (s: Extract<Slide, { kind: 'kq' }>) => {
+    const q = s.q;
+    const right = rightOption(s);
+    const lang = getLang();
+    const meaning = (m: { en: string; ja: string }) => (lang === 'ja' ? m.ja : m.en);
+    const stage = h('div', { class: 'nm-q-stage cl-nm-stage kala-q-stage' }, kalaShown(q.shown, true));
+    if (q.dir === 'reply') {
+      if (q.questionMeaning && transShown(true)) stage.append(h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.questionMeaning)));
+      if (q.cue) stage.append(h('div', { class: 'kala-pic kala-cue' }, shownPicture(q.cue, false)));
+    }
+    let body: HTMLElement;
+    if (q.dir === 'build') {
+      const blocks = q.blocks ?? [];
+      const left = blocks.map((w, i) => ({ w, i })).filter((x) => !run.built.includes(x.i));
+      const ok = run.revealed && run.built.length ? kalaBuildMatches(q, run.built.map((i) => blocks[i])) : null;
+      body = h(
+        'div',
+        { class: 'stack' },
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+      );
+    } else {
+      const pics = q.options[0].kind !== 'ms';
+      body = h(
+        'div',
+        { class: 'options nm-options cl-options' + (pics ? ' kala-options-pics' : '') },
+        q.options.map((o, i) => numbered(i + 1, h('span', { class: pics ? 'kala-opt-pic' : '' }, kalaShown(o, false)), 'nm-opt kala-opt ' + optClass(i, right), () => act({ kind: 'choose', n: i + 1 }))),
+      );
+    }
+    return h(
+      'div',
+      { class: 'cl-two cl-nm cl-kq nm kala', 'data-part': s.part, 'data-dir': q.dir },
+      h(
+        'div',
+        { class: 'cl-main' },
+        h('p', { class: 'cl-instr' }, t('kala.q.' + q.dir)),
+        stage,
+        // The answer goes under the picture, not under the options, so the options column keeps its height when R is pressed
+        // (a phone held sideways still fits the revealed slide). The reading box shows only when the answer is not already on
+        // screen as an option: tiles, or a spoken / alternative form.
+        run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning)), q.note ? h('p', { class: 'small kala-note' }, t(q.note)) : null) : null,
+      ),
+      h('div', { class: 'cl-side' }, body, run.revealed ? null : h('p', { class: 'cl-hint small' }, t('teach.call_out'))),
+    );
+  };
+
+  const kexploreSlide = (s: Extract<Slide, { kind: 'kexplore' }>) => {
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala', 'data-part': s.part }, kalaExplorer(s.part));
+    keep.set(s, el);
+    return el;
+  };
+
   const exploreSlide = (s: Extract<Slide, { kind: 'explore' }>) => {
     const el = keep.get(s) ?? h('div', { class: 'cl-explore nm', 'data-part': s.part }, explorer(s.part));
     keep.set(s, el);
@@ -426,6 +488,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       case 'laju': return lajuSlide(s);
       case 'nm': return nmSlide(s);
       case 'explore': return exploreSlide(s);
+      case 'kq': return kqSlide(s);
+      case 'kexplore': return kexploreSlide(s);
     }
   };
 
@@ -470,7 +534,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   startClock();
   draw();
-  if (teacher.autoplay && run.slide && run.slide.kind !== 'reply' && run.slide.kind !== 'frame' && run.slide.kind !== 'nm') play();
+  if (teacher.autoplay && run.slide && run.slide.kind !== 'reply' && run.slide.kind !== 'frame' && run.slide.kind !== 'nm' && run.slide.kind !== 'kq') play();
 }
 
 /** Turn teacher mode off from the badge (also used by the strip on other screens). */

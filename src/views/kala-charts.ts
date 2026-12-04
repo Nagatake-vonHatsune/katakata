@@ -3,7 +3,7 @@
 // dark mode work. The picture never shows the Malay answer: labels are in the interface language (English for a Malay
 // interface, as in Nombor & Masa).
 import { getLang, t } from '../core/i18n';
-import { activity, APPROX, APPROX_EN, APPROX_JA, countPhrase, WEEK_TICKS, WHEN, type KalaShown, type Mark, type When } from '../core/kala';
+import { activity, countPhrase, LADDER, rungOf, WEEK_TICKS, WHEN, type KalaShown, type Mark, type When } from '../core/kala';
 import { h } from '../core/ui';
 import { svg, weekStrip } from './nombor-charts';
 
@@ -81,14 +81,58 @@ export function timeline(mark: Mark, act: string, when?: When, small = false): S
 }
 
 /** The week with the days ticked for a count, the action's icon and the count in digits (never the Malay). */
-export function weekPicture(count: number, act: string, small = false, onPick?: (d: number) => void, ticks?: ReadonlySet<number>): HTMLElement {
+export function weekPicture(count: number, act: string, small = false, onPick?: (d: number) => void, ticks?: ReadonlySet<number>, names = !small): HTMLElement {
   const on = ticks ?? new Set(WEEK_TICKS[count]);
   return h(
     'div',
     { class: 'kala-week' + (small ? ' kala-week-small' : ''), 'data-count': String(on.size), role: onPick ? null : 'img', 'aria-label': onPick ? null : t('kala.count', { n: on.size }) },
     h('div', { class: 'kala-week-head' }, h('span', { class: 'kala-icon-big', 'aria-hidden': 'true' }, activity(act).icon), h('span', { class: 'kala-week-count' }, t('kala.count', { n: on.size }))),
-    weekStrip(null, null, onPick, !small, on),
+    weekStrip(null, null, onPick, names, on),
   );
+}
+
+/**
+ * The percentage ladder (Sam, 4 Dec 2026): five rungs, selalu at the top, tidak pernah at the bottom, every share approximate
+ * and never graded. `on` lights one rung (the week strip's word). «jarang» carries an English and Japanese explanation only.
+ * The ladder is not computed from the strip, and no "X/7 = Y%" figure is ever shown.
+ */
+export function ladder(on: string | null = null): HTMLElement {
+  return h(
+    'ol',
+    { class: 'kala-ladder', 'aria-label': t('kala.ladder') },
+    LADDER.map((r) =>
+      h(
+        'li',
+        { class: 'kala-rung' + (on === r.word ? ' on' : ''), 'data-word': r.word, 'aria-current': on === r.word ? 'true' : null },
+        h('div', { class: 'kala-rung-main' }, h('b', { lang: 'ms' }, r.word), h('span', { class: 'kala-rung-pct' }, r.pct)),
+        h('div', { class: 'kala-rung-sub small muted' }, h('span', { lang: 'ja' }, r.ja), ' · ', r.en),
+        r.explain ? h('div', { class: 'kala-rung-explain small' }, r.explain.en, ' · ', h('span', { lang: 'ja' }, r.explain.ja)) : null,
+      ),
+    ),
+  );
+}
+
+/**
+ * The week strip with the ladder beside it: tap days, and the rung of the matching word lights up. With `onChange` the caller
+ * redraws (the explorer); without it the board redraws itself (the chart).
+ */
+export function freqBoard(act: string, start: ReadonlySet<number>, onChange?: (ticks: Set<number>) => void, small = false): HTMLElement {
+  const box = h('div', { class: 'kala-freq' + (small ? ' kala-freq-small' : ''), 'data-count': String(start.size) });
+  const draw = (ticks: ReadonlySet<number>) => {
+    box.setAttribute('data-count', String(ticks.size));
+    box.replaceChildren(
+      weekPicture(ticks.size, act, small, (d) => {
+        const next = new Set(ticks);
+        if (next.has(d)) next.delete(d);
+        else next.add(d);
+        if (onChange) onChange(next);
+        else draw(next);
+      }, ticks, false),
+      ladder(rungOf(ticks.size)),
+    );
+  };
+  draw(start);
+  return box;
 }
 
 /** A question's picture, or an option's. */
@@ -145,14 +189,8 @@ export function chartContent(id: KalaChart): HTMLElement {
     h('section', { class: 'nm-chart-sec' },
       h('h4', null, t('kala.chart.approx')),
       h('p', { class: 'small' }, t('kala.approx_note')),
-      h(
-        'div',
-        { class: 'kala-scale' },
-        ['selalu', 'biasanya', 'kadang-kadang', 'jarang'].map((w) => {
-          const ns = Object.entries(APPROX).filter(([, v]) => v === w).map(([k]) => Number(k));
-          return h('div', { class: 'kala-scale-row' }, h('b', { lang: 'ms' }, w), h('span', { class: 'kala-scale-bar', style: `--from:${Math.min(...ns)};--to:${Math.max(...ns)}`, 'aria-hidden': 'true' }), h('span', { class: 'small muted' }, `≈ ${Math.min(...ns)}–${Math.max(...ns)} / 7 · ${meaning(APPROX_EN[w], APPROX_JA[w])}`));
-        }),
-      ),
+      freqBoard('golf', new Set([1, 3, 5]), undefined, true),
+      h('p', { class: 'small muted' }, t('kala.ladder_note')),
       h('p', { class: 'small' }, t('kala.chart.position')),
     ),
   );

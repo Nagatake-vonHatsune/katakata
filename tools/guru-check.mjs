@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import { Checker, loadLedger, tokens } from './stage-rules.mjs';
 import { guardChapter, packSegments } from './affix-guard.mjs';
+import { loadKataKata, resolvePointer } from './concepts-check.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 export const GURU_DIR = join(ROOT, 'content', 'guru');
@@ -31,7 +32,7 @@ export const TARGET = /«([^«»‹›]+)»/g;
 export const MENTION = /‹([^«»‹›]+)›/g;
 
 // Product and screen names written in English text without marks (they are names, not Malay teaching).
-const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai', 'Susun Ayat', 'Kad Kata', 'Cari Benda', 'Nombor & Masa', 'Dunia', 'Jambatan', 'Laju', 'Kelas', 'Hanashishou', 'Guru', 'Kamus Dewan'];
+const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai', 'Susun Ayat', 'Kad Kata', 'Cari Benda', 'Nombor & Masa', 'Sudah & Selalu', 'Dunia', 'Jambatan', 'Laju', 'Kelas', 'Hanashishou', 'Guru', 'Kamus Dewan'];
 // English (or romanised Japanese) words spelt like a ledger entry; Cikgu Sensai's ENGLISH_HOMOGRAPHS plus the ones these files use.
 export const ENGLISH_HOMOGRAPHS = new Set(
   ('zip main oh pun best bank hotel menu fail golf set unit april september november hospital internet kilometer pen tin batik ' +
@@ -87,7 +88,7 @@ export function guruStrings(g) {
       if (keyName === 'ms' || parent === 'gap_key' || parent === 'examples' || keyName === 'a' && ctx.qa || keyName === 'b' && ctx.qa || keyName === 'read' && ctx.test || keyName === 'model' && ctx.write) role = 'ms';
       if (keyName === 'speaker' || keyName === 'label' || keyName === 'id' || keyName === 'card' || keyName === 'frame' || keyName === 'ref' ||
           keyName === 'type' || keyName === 'sub_type' || keyName === 'block' || keyName === 'schema' || keyName === 'lang' || keyName === 'status' ||
-          keyName === 'ja_review' || parent === 'source' || parent === 'files' || parent === 'cards' || parent === 'core' || parent === 'frames' ||
+          keyName === 'ja_review' || keyName === 'route' || parent === 'source' || parent === 'files' || parent === 'cards' || parent === 'core' || parent === 'frames' ||
           parent === 'points' || parent === 'ledger' || keyName === 'where') role = 'name';
       if (path[0] === 'source') role = 'name';
       let kind = 'model';
@@ -204,6 +205,7 @@ export function checkGuru(packs, opts = {}) {
     .sort((a, b) => guardChapter(a) - guardChapter(b) || (a.kind === 'kelas' ? -1 : 1) - (b.kind === 'kelas' ? -1 : 1));
   const ok = [];
   const seenChapters = new Set();
+  let kataKata = null;
 
   for (const g of files) {
     const at = g._file;
@@ -227,6 +229,12 @@ export function checkGuru(packs, opts = {}) {
     for (const d of new Set(dup)) errors.push(`${at}: component id ${d} is used twice`);
     const pointIds = new Set((g.grammar?.points ?? []).map((p) => p.id));
     for (const p of g.grammar?.points ?? []) if (Number(p.id.slice(4, 6)) !== N) errors.push(`${at}: grammar point ${p.id} is not a chapter ${N} point`);
+    // A point's on-screen drills (`drills`): each route must resolve to a live Kata-Kata page (the concepts pointer check's rules).
+    for (const p of g.grammar?.points ?? []) {
+      const routes = (p.drills ?? []).map((d) => d.route);
+      if (new Set(routes).size !== routes.length) errors.push(`${at}: grammar point ${p.id} lists a drill route twice`);
+      for (const d of p.drills ?? []) for (const why of resolvePointer(d.route, 'ms', (kataKata ??= loadKataKata(packs)), null)) errors.push(`${at}: grammar point ${p.id} drill ${why}`);
+    }
     const walkRefs = (v, path) => {
       if (Array.isArray(v)) return v.forEach((x, i) => walkRefs(x, [...path, i]));
       if (!isObj(v)) return;

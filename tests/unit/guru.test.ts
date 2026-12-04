@@ -174,6 +174,56 @@ describe('Guru screen helpers', () => {
   });
 });
 
+describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
+  const c04 = () => JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 4)));
+  const point = (g: any, id: string) => g.grammar.points.find((p: any) => p.id === id);
+
+  it('chapter 4: the frequency point g04 and the aspect points g06 and g07 link to the matching Sudah & Selalu parts', () => {
+    const g = c04();
+    expect(point(g, 'ms-c04-g04').label.en).toMatch(/^Frequency/);
+    expect(point(g, 'ms-c04-g06').label.en).toMatch(/^Aspect markers/);
+    expect(point(g, 'ms-c04-g07').label.en).toMatch(/^Experience with «pernah»/);
+    expect(point(g, 'ms-c04-g04').drills.map((d: any) => d.route)).toEqual(['#/kala/ms/kali']);
+    expect(point(g, 'ms-c04-g06').drills.map((d: any) => d.route)).toEqual(['#/kala/ms/sudah', '#/kala/ms/sedang', '#/kala/ms/akan']);
+    expect(point(g, 'ms-c04-g07').drills.map((d: any) => d.route)).toEqual(['#/kala/ms/pernah']);
+    // The other chapter 4 points carry none; every drill has its label in en, ja and ms.
+    expect(g.grammar.points.filter((p: any) => p.drills).map((p: any) => p.id)).toEqual(['ms-c04-g04', 'ms-c04-g06', 'ms-c04-g07']);
+    for (const p of g.grammar.points) for (const d of p.drills ?? []) for (const k of ['en', 'ja', 'ms']) expect(typeof d.label[k]).toBe('string');
+    expect(errorsFor(g)).toEqual([]);
+  });
+
+  it('no other chapter has a drill yet', () => {
+    for (const f of files as any[]) if (f.chapter !== 4) expect(f.grammar?.points?.some((p: any) => p.drills) ?? false).toBe(false);
+  });
+
+  it('blocks a drill route that is not a live page, a duplicate route, a missing label language and a stray key', () => {
+    const g = c04();
+    point(g, 'ms-c04-g04').drills[0].route = '#/kala/ms/jarang';
+    expect(errorsFor(g).join('\n')).toMatch(/grammar point ms-c04-g04 drill #\/kala\/ms\/jarang: Sudah & Selalu has no page/);
+    const dup = c04();
+    point(dup, 'ms-c04-g06').drills[1].route = '#/kala/ms/sudah';
+    expect(errorsFor(dup).join('\n')).toMatch(/lists a drill route twice/);
+    const nolang = c04();
+    delete point(nolang, 'ms-c04-g07').drills[0].label.ms;
+    expect(errorsFor(nolang).join('\n')).toMatch(/schema .*drills\/0\/label must have required property 'ms'/);
+    const stray = c04();
+    point(stray, 'ms-c04-g07').drills[0].url = 'x';
+    expect(errorsFor(stray).join('\n')).toMatch(/schema .*drills\/0 must NOT have additional properties/);
+    const gone = c04();
+    point(gone, 'ms-c04-g07').drills[0].route = '#/nowhere/ms';
+    expect(errorsFor(gone).join('\n')).toMatch(/no route "nowhere"/);
+  });
+
+  it('checks the Malay in a drill label at the chapter (a word placed later fails) and the English label for Malay outside «…»', () => {
+    const late = c04();
+    point(late, 'ms-c04-g07').drills[0].label.ms = 'Sudah & Selalu: bekerja';
+    expect(errorsFor(late).join('\n')).toMatch(/bekerja/);
+    const raw = c04();
+    point(raw, 'ms-c04-g07').drills[0].label.en = 'Sudah & Selalu: makan siang';
+    expect(errorsFor(raw).join('\n')).toMatch(/Malay outside «…»/);
+  });
+});
+
 describe('Guru stage entries (content/guru/ms/stage1.json)', () => {
   const stages = loadStageFiles();
   const st1 = () => JSON.parse(JSON.stringify(stages.find((x: any) => x.stage === 1)));

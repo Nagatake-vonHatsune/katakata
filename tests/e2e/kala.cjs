@@ -111,6 +111,40 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
       // Week strip: two days ticked at the start (dua kali seminggu); tick Ahad for three, then all seven, then none.
       assert((await reading()).endsWith('dua kali seminggu.'), `kali explorer starts at two: ${await reading()}`);
       assert((await page.locator('.kala-approx').getAttribute('data-word')) === 'kadang-kadang', 'two a week: approximate label «kadang-kadang»');
+      // The % ladder beside the week strip (Sam, 4 Dec 2026): five rungs, the strip's word lit, «jarang» explained in English and Japanese only.
+      assert((await page.locator('.kala-explore .kala-ladder .kala-rung').count()) === 5, 'the ladder has five rungs');
+      const rungs = await page.locator('.kala-explore .kala-rung').evaluateAll((els) => els.map((e) => ({ word: e.getAttribute('data-word'), text: e.innerText.replace(/\s+/g, ' ').trim() })));
+      assert(rungs.map((r) => r.word).join('|') === 'selalu|biasanya|kadang-kadang|jarang|tidak pernah', `ladder order: ${rungs.map((r) => r.word).join(' ')}`);
+      for (const [w, pct, ja] of [['selalu', '~90–100%', 'いつも'], ['biasanya', '~70–80%', 'たいてい・ふだん'], ['kadang-kadang', '~30–50%', 'ときどき'], ['jarang', '~10% or less', 'めったに〜ない'], ['tidak pernah', '0%', '全然〜ない']]) {
+        const r = rungs.find((x) => x.word === w);
+        assert(r.text.includes(pct) && r.text.includes(ja), `ladder rung «${w}»: ${r.text}`);
+      }
+      const jarangText = rungs.find((r) => r.word === 'jarang').text;
+      assert(jarangText.includes('about once a month or less') && jarangText.includes('月に1回以下'), `«jarang» is explained in English and Japanese: ${jarangText}`);
+      assert(!/\b(sebulan|sekali sebulan|sebulan sekali)\b/i.test(jarangText), 'no new Malay sentence on the «jarang» rung');
+      assert(rungs.filter((r) => /月に1回以下|once a month/.test(r.text)).length === 1, 'only «jarang» carries an explanation');
+      const geo = await page.evaluate(() => {
+        const a = document.querySelector('.kala-explore .nm-week').getBoundingClientRect();
+        const b = document.querySelector('.kala-explore .kala-ladder').getBoundingClientRect();
+        return { weekRight: a.right, ladderLeft: b.left, weekTop: a.top, ladderTop: b.top, overflow: document.scrollingElement.scrollWidth > innerWidth + 1 };
+      });
+      assert(geo.weekRight <= geo.ladderLeft + 1 && Math.abs(geo.weekTop - geo.ladderTop) < 80 && !geo.overflow, `the ladder sits beside the week strip, no sideways scroll (${JSON.stringify(geo)})`);
+      // Every count 0 to 7 lights its rung: 7 and 6 selalu, 5 and 4 biasanya, 3 to 1 kadang-kadang, 0 «tidak pernah»; never «jarang»; no X/7 = Y% figure.
+      const days = page.locator('.kala-explore .nm-week-day');
+      for (let d = 0; d < 7; d++) if (!(await days.nth(d).evaluate((el) => el.classList.contains('ticked')))) await days.nth(d).click();
+      const want = { 7: 'selalu', 6: 'selalu', 5: 'biasanya', 4: 'biasanya', 3: 'kadang-kadang', 2: 'kadang-kadang', 1: 'kadang-kadang', 0: 'tidak pernah' };
+      for (let n = 7; n >= 0; n--) {
+        if (n < 7) await page.locator('.kala-explore .nm-week-day').nth(7 - n - 1).click();
+        const lit = await page.locator('.kala-explore .kala-rung.on').evaluateAll((els) => els.map((e) => e.getAttribute('data-word')));
+        assert(lit.length === 1 && lit[0] === want[n] && lit[0] !== 'jarang', `${n} days a week lights «${want[n]}» only (${lit.join(',')})`);
+        const txt = await page.locator('.kala-explore').innerText();
+        assert(!/\d\s*\/\s*7|=\s*\d+\s*%/.test(txt), `${n} days: no "X/7 = Y%" figure on screen`);
+        const approxWord = await page.locator('.kala-approx').count() ? await page.locator('.kala-approx').getAttribute('data-word') : null;
+        assert(approxWord === (want[n] === 'tidak pernah' ? null : want[n]), `${n} days: approximate sentence word ${approxWord}`);
+      }
+      // Back to two days (Isnin, Khamis), where this test continues.
+      for (const d of [1, 4]) await page.locator('.kala-explore .nm-week-day').nth(d).click();
+      assert((await reading()).endsWith('dua kali seminggu.'), `back to two a week: ${await reading()}`);
       await page.locator('.kala-explore .nm-week-day').nth(0).click();
       assert((await reading()).endsWith('tiga kali seminggu.'), `tick a day: ${await reading()}`);
       for (const d of [2, 3, 5, 6]) await page.locator('.kala-explore .nm-week-day').nth(d).click();
@@ -178,6 +212,18 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
         await page.waitForSelector('.sheet .nm-chart');
         await page.waitForTimeout(200);
         const id = await page.locator('.sheet .nm-chart').getAttribute('data-chart');
+        if (id === 'freq') {
+          assert((await page.locator('.sheet .kala-ladder .kala-rung').count()) === 5, 'the frequency chart has the five-rung ladder');
+          const g = await page.evaluate(() => {
+            const a = document.querySelector('.sheet .kala-freq .nm-week').getBoundingClientRect();
+            const b = document.querySelector('.sheet .kala-freq .kala-ladder').getBoundingClientRect();
+            return a.right <= b.left + 1;
+          });
+          assert(g, 'the chart shows the ladder beside the week strip');
+          const chartText = await page.locator('.sheet .nm-chart').innerText();
+          assert(chartText.includes('月に1回以下') && !/\d\s*\/\s*7\s*[·=]|≈\s*\d/.test(chartText), 'the chart explains «jarang» and shows no X/7 = Y% figure');
+          assert((await page.locator('.sheet .kala-rung.on').count()) === 1, 'the chart lights one rung');
+        }
         await collect();
         await shot(`chart-${id}`);
         await page.locator('.sheet').evaluate((el) => (el.scrollTop = el.scrollHeight));

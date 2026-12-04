@@ -3,7 +3,8 @@
 // badge, and the learner's saved state and 🔥 are exactly as before. At 844×390 (a phone held sideways) the launcher, a frame
 // and a reply step fit without scrolling. Screenshots at 1280×720, 1920×1080, 844×390 and 1180×820 in kancil light and
 // rebel dark go to docs/teacher-mode/ (or TEACHER_SHOT_DIR); the launcher with "All chapter words" and a chapter dialogue reply step
-// go to docs/final-polish/ (or FINAL_SHOT_DIR).
+// go to docs/final-polish/ (or FINAL_SHOT_DIR). Sudah & Selalu in class (⏳ tab: explorer with the % ladder, a round of 8, keys only,
+// nothing saved) is proved in part 1 and photographed in part 5, into docs/sudah-selalu/ (or KALA_TEACHER_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/teacher.cjs
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -12,7 +13,10 @@ const path = require('path');
 const BASE = process.env.BASE_URL || 'http://localhost:4173/';
 const OUT = process.env.TEACHER_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'teacher-mode');
 const FINAL = process.env.FINAL_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'final-polish');
+// Sudah & Selalu in class (4 Dec 2026): its screenshots live with the drill's own.
+const KALA_OUT = process.env.KALA_TEACHER_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'sudah-selalu');
 fs.mkdirSync(OUT, { recursive: true });
+fs.mkdirSync(KALA_OUT, { recursive: true });
 fs.mkdirSync(FINAL, { recursive: true });
 const assert = (ok, msg) => {
   if (!ok) throw new Error('FAILED: ' + msg);
@@ -164,6 +168,64 @@ const fits = (page) => page.evaluate(() => {
     }
     assert(!!(await page.$('.cl-done')), 'All chapter words: Next reveals, then moves on, to the end');
     await page.click('.cl-done .btn:not(.btn-primary)');
+    // Sudah & Selalu in class (4 Dec 2026): the ⏳ tab beside Nombor & Masa, the explorer with the ladder, a round of 8 on the keys
+    // only; the class run writes nothing (AGENTS.md rule 9): the saved state is byte for byte as before.
+    await page.waitForSelector('.launcher');
+    const tabs = await page.$$eval('.launch-tabs [data-tab]', (els) => els.map((e) => e.getAttribute('data-tab')));
+    assert(tabs.join(' ') === 'chapters jambatan cari nombor kala', `the launcher has the ⏳ tab right after Nombor & Masa (${tabs.join(' ')})`);
+    assert((await page.textContent('[data-tab=kala]')).includes('⏳') && (await page.textContent('[data-tab=kala]')).includes('Sudah & Selalu'), 'the tab says ⏳ Sudah & Selalu');
+    await page.click('[data-tab=kala]');
+    assert((await page.$$('.launch-item')).length === 6, 'the ⏳ tab lists the six parts');
+    await page.click('.launch-item >> nth=4'); // Berapa kali?
+    const kalaActs = await page.$$eval('.launch-act', (els) => els.map((e) => e.getAttribute('data-act')));
+    assert(kalaActs.join(' ') === 'explore kala', `a part offers the explorer and a round (${kalaActs.join(' ')})`);
+    assert((await page.textContent('[data-act=kala]')).includes('8'), 'the round shows its 8 slides');
+    await page.click('[data-act=explore]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=kexplore] .kala-ladder');
+    assert((await page.$$('.cl-explore .kala-rung')).length === 5, 'the class explorer shows the five-rung ladder');
+    assert(Number((await page.textContent('.cl-pos')).split('/')[1]) === 1, 'the explorer is one slide');
+    const litBefore = await page.$eval('.cl-explore .kala-rung.on', (e) => e.getAttribute('data-word'));
+    for (let d = 0; d < 7; d++) if (!(await page.locator('.cl-explore .nm-week-day').nth(d).evaluate((e) => e.classList.contains('ticked')))) await page.locator('.cl-explore .nm-week-day').nth(d).click();
+    assert((await page.$eval('.cl-explore .kala-rung.on', (e) => e.getAttribute('data-word'))) === 'selalu' && litBefore === 'kadang-kadang', `ticking the week lights «selalu» on the ladder (was «${litBefore}»)`);
+    await page.keyboard.press('ArrowRight');
+    assert(!!(await page.$('.cl-done')), 'Next leaves the explorer (nothing to reveal)');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=kala]');
+    await page.click('.launch-item >> nth=0'); // Sudah / Belum
+    await page.click('[data-act=kala]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=kq]');
+    assert(Number((await page.textContent('.cl-pos')).split('/')[1]) === 8, 'the round has 8 slides');
+    const dirs = [];
+    for (let i = 0; i < 8; i++) {
+      await page.waitForSelector('.class-run[data-kind=kq]');
+      const dir = await page.getAttribute('.cl-kq', 'data-dir');
+      dirs.push(dir);
+      if (dir === 'build') {
+        const nTiles = (await page.$$('.cl-bank .cl-tile')).length;
+        for (let k = 0; k < nTiles; k++) await page.keyboard.press('1');
+        assert((await page.$$('.cl-built .tile')).length === nTiles, `slide ${i + 1} (build): the number keys place every tile`);
+      } else {
+        await page.keyboard.press('2');
+        assert(!!(await page.$('.cl-opt.cl-chosen')), `slide ${i + 1} (${dir}): a number key marks the option the class called out`);
+      }
+      await page.keyboard.press('r');
+      assert(!!(await page.$('.cl-kq-answer .kala-meaning')) && (dir === 'build' ? !!(await page.$('.nm-reading-main')) : !!(await page.$('.cl-opt.opt-correct, .cl-opt.opt-answer'))), `slide ${i + 1} (${dir}): R reveals the right answer and its meaning`);
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(dirs.join(' ') === 'read read pick reply read build pick reply', `a round of 8 mixes read, pick, reply and build (${dirs.join(' ')})`);
+    assert(!!(await page.$('.cl-done')), 'the kala round ends');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.waitForTimeout(400);
+    const afterKala = await readKey(page, 'state');
+    assert(JSON.stringify(afterKala) === JSON.stringify(stateBefore), 'after the Sudah & Selalu class runs the learner\'s saved state is byte for byte as before (record, mistake log and all)');
+    assert(JSON.stringify(afterKala.kala) === JSON.stringify(learner().kala) && afterKala.mistakes.log.length === 1, 'state.kala and the mistake log are untouched');
+    // Back to the chapter 4 source for the ⚡ round below.
+    await page.click('[data-tab=chapters]');
+    await page.click('.launch-item >> nth=3');
     // A ⚡ 4 frame round, keyboard only.
     await page.waitForSelector('.launcher');
     await page.click('[data-act=xframes]');
@@ -308,6 +370,50 @@ const fits = (page) => page.evaluate(() => {
     await page.screenshot({ path: path.join(FINAL, '1280x720-chapter-dialogue-reply-step.png') });
     await page.keyboard.press('r');
     await page.screenshot({ path: path.join(FINAL, '1280x720-chapter-dialogue-reply-revealed.png') });
+    await page.close();
+  }
+  // ---- 5. Sudah & Selalu in class: the launcher tab, the explorer with the ladder, a question, its answer (4 Dec 2026) ----
+  const seededRandom = () => {
+    let a = 0x2545f491;
+    Math.random = () => {
+      a = (a + 0x6d2b79f5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  };
+  for (const [tname, th, w, hgt] of [['kancil-light', themes[0][1], 1280, 720], ['kancil-light', themes[0][1], 844, 390], ['rebel-dark', themes[1][1], 1280, 720]]) {
+    const page = await browser.newPage({ viewport: { width: w, height: hgt } });
+    await page.addInitScript(seededRandom);
+    page.on('pageerror', (e) => errors.push(e.message));
+    const tag = `${w}x${hgt}-${tname}`;
+    const shot = (name) => page.screenshot({ path: path.join(KALA_OUT, `teacher-${tag}-${name}.png`) });
+    const phone = w === 844;
+    await seed(page, learner(th), { on: true, translations: false, lajuTimer: false, autoplay: false });
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=kala]');
+    await page.click('.launch-item >> nth=4');
+    if (phone) assert(await page.evaluate(() => document.querySelector('.launcher').getBoundingClientRect().bottom <= innerHeight + 1), `${tag}: the ⏳ launcher fits without scrolling`);
+    await shot('01-launcher');
+    await page.click('[data-act=explore]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=kexplore] .kala-ladder');
+    assert(await page.evaluate(() => { const a = document.querySelector('.cl-explore .nm-week').getBoundingClientRect(); const b = document.querySelector('.cl-explore .kala-ladder').getBoundingClientRect(); return a.right <= b.left + 1; }), `${tag}: the ladder sits beside the week strip in class`);
+    await page.locator('.cl-explore .nm-week-day').nth(0).click();
+    await page.locator('.cl-explore .nm-week-day').nth(2).click();
+    await shot('02-explore');
+    await page.click('.cl-exit');
+    await page.click('[data-act=kala]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=kq]');
+    if (phone) assert(await fits(page), `${tag}: a Sudah & Selalu question fits without scrolling`);
+    await shot('03-question');
+    await page.keyboard.press('2');
+    await page.keyboard.press('r');
+    await shot('04-revealed');
+    if (phone) assert(await fits(page), `${tag}: a revealed Sudah & Selalu question fits without scrolling`);
+    await shot('04-revealed');
+    await page.click('.cl-exit');
     await page.close();
   }
   // the upright-phone hint, once per theme

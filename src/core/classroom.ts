@@ -1,8 +1,9 @@
-// Class runs (teacher mode, Sam 17 Nov 2026): a chapter, a Jambatan scene, a Cari Benda board or a Nombor & Masa part, shown
+// Class runs (teacher mode, Sam 17 Nov 2026): a chapter, a Jambatan scene, a Cari Benda board, a Nombor & Masa part or a Sudah & Selalu part, shown
 // on a projector one slide at a time and paced by the teacher. Everything is open, whatever the device's learner has unlocked.
 // Slides are built from the content only; the run (src/views/classroom.ts) plays on a copy of the learner (beginClassRun in
 // state.ts), so nothing here can reach the learner's data. Kept free of DOM code so it can be tested.
 import { content, srsKey } from './content';
+import { round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round, type NumberLevel, type PartId, type Question } from './nombor';
 import { stretchPack } from './progress';
 import { cariCards, CARI_BOARD, distractors, otherLineReplies, type ReplyOption } from './session';
@@ -15,10 +16,12 @@ export type ClassSource =
   | { kind: 'scene'; sceneId: string }
   /** A Cari Benda board: any Dunia scene with at least four drawn objects. */
   | { kind: 'board'; sceneId: string }
-  | { kind: 'nombor'; part: PartId };
+  | { kind: 'nombor'; part: PartId }
+  /** Sudah & Selalu (Malay only, Level 1): a part's explorer and its round of 8. */
+  | { kind: 'kala'; lang: 'ms'; part: KalaPart };
 
 /** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
-export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'explore';
+export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'explore';
 
 export type Slide =
   | { kind: 'word'; cardId: string }
@@ -32,10 +35,16 @@ export type Slide =
   | { kind: 'laju'; cardId: string; options: string[] }
   | { kind: 'nm'; part: PartId; q: Question }
   /** Nombor & Masa: the part's hands-on explorer (roll the numbers, turn the calendar, spin the clock). */
-  | { kind: 'explore'; part: PartId };
+  | { kind: 'explore'; part: PartId }
+  /** Sudah & Selalu: one question of the round (read, pick, build or reply). */
+  | { kind: 'kq'; part: KalaPart; q: KalaQuestion }
+  /** Sudah & Selalu: the part's hands-on explorer (move the marker along the timeline, tick the week strip, watch the ladder). */
+  | { kind: 'kexplore'; part: KalaPart };
 
 /** At most this many Cari Benda rounds in one class run. */
 export const CLASS_CARI_ROUNDS = 8;
+/** A Sudah & Selalu class round: 8 slides, as in the app. */
+export const KALA_CLASS_QUESTIONS = 8;
 
 function chapterPack(n: number) {
   return content.chapters.find((c) => c.chapter === n);
@@ -100,6 +109,9 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
     }
   } else if (src.kind === 'board') {
     push('cari', Math.min(CLASS_CARI_ROUNDS, cariCards(src.sceneId).length));
+  } else if (src.kind === 'kala') {
+    push('explore', 1);
+    push('kala', KALA_CLASS_QUESTIONS);
   } else {
     push('explore', 1);
     push('nombor', 8);
@@ -142,6 +154,10 @@ function lajuSlides(ids: string[]): Slide[] {
 
 /** The slides of one class activity. Option and tile orders are fixed here, so Back shows the same slide again. */
 export function buildSlides(src: ClassSource, activity: ClassActivity, level: NumberLevel = 'n10'): Slide[] {
+  if (src.kind === 'kala') {
+    if (activity === 'explore') return [{ kind: 'kexplore', part: src.part }];
+    return activity === 'kala' ? kalaRound(src.part, Math.random, KALA_CLASS_QUESTIONS).map((q) => ({ kind: 'kq' as const, part: src.part, q })) : [];
+  }
   if (src.kind === 'nombor') {
     if (activity === 'explore') return [{ kind: 'explore', part: src.part }];
     return activity === 'nombor' ? round(src.part, Math.random, level).map((q) => ({ kind: 'nm' as const, part: src.part, q })) : [];
@@ -217,6 +233,8 @@ export function optionCount(s: Slide): number {
       return s.board.length;
     case 'nm':
       return s.q.dir === 'build' ? s.q.blocks?.length ?? 0 : s.q.options.length;
+    case 'kq':
+      return s.q.dir === 'build' ? s.q.blocks?.length ?? 0 : s.q.options.length;
     case 'frame':
       return s.bank.length;
     default:
@@ -234,6 +252,7 @@ export function rightOption(s: Slide): number | null {
     case 'cari':
       return s.board.indexOf(s.cardId);
     case 'nm':
+    case 'kq':
       return s.q.dir === 'build' ? null : s.q.answer;
     default:
       return null;
@@ -249,7 +268,7 @@ export class ClassRun {
   revealed = false;
   /** The option the class chose (0-based), shown before the reveal. */
   chosen: number | null = null;
-  /** Frames and Nombor build questions: the bank tiles placed, in order (indices into the bank). */
+  /** Frames and Nombor / Sudah & Selalu build questions: the bank tiles placed, in order (indices into the bank). */
   built: number[] = [];
   /** Laju!: answers right in this run (shown on screen only; never saved). */
   right = 0;
@@ -265,9 +284,9 @@ export class ClassRun {
     return this.index >= this.slides.length;
   }
 
-  /** A line of a dialogue and the Nombor explorer have nothing to reveal (R still shows a line's translation). */
+  /** A line of a dialogue and the explorers have nothing to reveal (R still shows a line's translation). */
   hasAnswer(s: Slide | undefined = this.slide): boolean {
-    return !!s && s.kind !== 'line' && s.kind !== 'explore';
+    return !!s && s.kind !== 'line' && s.kind !== 'explore' && s.kind !== 'kexplore';
   }
 
   private reset(): void {
@@ -304,7 +323,7 @@ export class ClassRun {
   choose(n: number): boolean {
     const s = this.slide;
     if (!s || this.revealed || n < 1 || n > optionCount(s)) return false;
-    if (s.kind === 'frame' || (s.kind === 'nm' && s.q.dir === 'build')) {
+    if (s.kind === 'frame' || ((s.kind === 'nm' || s.kind === 'kq') && s.q.dir === 'build')) {
       const left = [...Array(optionCount(s)).keys()].filter((i) => !this.built.includes(i));
       if (n > left.length) return false;
       this.built.push(left[n - 1]);

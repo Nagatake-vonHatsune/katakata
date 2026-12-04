@@ -13,7 +13,7 @@ import { update } from '../core/state';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
-import { chartContent, shownPicture, timeline, weekPicture, type KalaChart } from './kala-charts';
+import { chartContent, freqBoard, shownPicture, timeline, type KalaChart } from './kala-charts';
 import { topBar } from './widgets';
 
 const PART_CHART: Record<KalaPart, KalaChart> = { sudah: 'timeline', sedang: 'timeline', akan: 'timeline', pernah: 'timeline', kali: 'freq', bila: 'timeline' };
@@ -154,12 +154,10 @@ export function explorer(part: KalaPart): HTMLElement {
     what.replaceChildren(...validActs().map((x) => chip([h('span', { 'aria-hidden': 'true' }, x.icon + ' '), h('span', { lang: 'ms' }, x.ms)], x.id === actId, () => ((actId = x.id), draw()), ' kala-act')));
     if (part === 'kali') {
       const n = ticks.size;
-      stage.replaceChildren(weekPicture(n, actId, false, (d) => {
-        ticks = new Set(ticks);
-        if (ticks.has(d)) ticks.delete(d);
-        else ticks.add(d);
+      stage.replaceChildren(freqBoard(actId, ticks, (next) => {
+        ticks = next;
         draw();
-      }, ticks));
+      }));
       const s = sentence(`kali-${n}` as Form, subjectId, actId);
       const approx = approxSentence(n, subjectId, actId);
       out.replaceChildren(

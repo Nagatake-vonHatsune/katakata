@@ -318,27 +318,57 @@ export function sentence(form: Form, subjectId: SubjectId, actId: string, when?:
 
 /**
  * The frequency word that roughly fits a count per week: an approximate label for the explorer only, never a graded
- * answer (Sam, 3 Dec 2026). Draft mapping for Sam's approval: 6 or 7 selalu, 4 or 5 biasanya, 2 or 3 kadang-kadang,
- * 1 jarang; 0 has no label («tidak pernah» is exact).
+ * answer. Sam, 4 Dec 2026 (replacing the 3 Dec draft, which put one day a week at «jarang»): 7 and 6 days «selalu», 5 and 4
+ * «biasanya», 3 to 1 «kadang-kadang», 0 none («tidak pernah» is exact). «jarang» means about once a month or once in two
+ * months, so no count of days in a week ever maps to it. The strip only picks which rung of the ladder lights up; the
+ * ladder is not computed from the strip and no "X/7 = Y%" figure is shown.
  */
-export const APPROX: Record<number, string | null> = { 0: null, 1: 'jarang', 2: 'kadang-kadang', 3: 'kadang-kadang', 4: 'biasanya', 5: 'biasanya', 6: 'selalu', 7: 'selalu' };
+export const APPROX: Record<number, string | null> = { 0: null, 1: 'kadang-kadang', 2: 'kadang-kadang', 3: 'kadang-kadang', 4: 'biasanya', 5: 'biasanya', 6: 'selalu', 7: 'selalu' };
 
-export const APPROX_EN: Record<string, string> = { selalu: 'always, often', biasanya: 'usually', 'kadang-kadang': 'sometimes', jarang: 'rarely' };
-export const APPROX_JA: Record<string, string> = { selalu: 'いつも・よく', biasanya: 'ふだんは', 'kadang-kadang': 'ときどき', jarang: 'めったに〜ない' };
+/** One rung of the percentage ladder (Sam, 4 Dec 2026): all labels approximate, never graded. */
+export interface Rung {
+  /** The Malay frequency word (a chapter 4 ledger row, L-0183 to L-0187). */
+  word: string;
+  /** The approximate share of the time, as printed. */
+  pct: string;
+  /** The Japanese anchor (a draft: ja_review pending). */
+  ja: string;
+  /** English gloss of the word. */
+  en: string;
+  /** The adverb in the explorer's English and Japanese approximate sentences. */
+  enAdv: string;
+  jaAdv: string;
+  /** An explanation in English and Japanese only (no Malay sentence). */
+  explain?: { en: string; ja: string };
+}
+
+/** The ladder, top to bottom. «jarang» is about once a month or rarer, so it sits below anything a week strip can show. */
+export const LADDER: Rung[] = [
+  { word: 'selalu', pct: '~90–100%', ja: 'いつも', en: 'always', enAdv: 'always', jaAdv: 'いつも' },
+  { word: 'biasanya', pct: '~70–80%', ja: 'たいてい・ふだん', en: 'usually', enAdv: 'usually', jaAdv: 'たいてい' },
+  { word: 'kadang-kadang', pct: '~30–50%', ja: 'ときどき', en: 'sometimes', enAdv: 'sometimes', jaAdv: 'ときどき' },
+  {
+    word: 'jarang', pct: '~10% or less', ja: 'めったに〜ない', en: 'rarely', enAdv: 'rarely', jaAdv: 'めったに',
+    explain: { en: 'about once a month or less', ja: '月に1回以下' },
+  },
+  { word: 'tidak pernah', pct: '0%', ja: '全然〜ない', en: 'never', enAdv: 'never', jaAdv: '全然' },
+];
+
+/** The ladder rung a count of days lights up: the approximate word, or «tidak pernah» for none (exact, not approximate). */
+export const rungOf = (n: number): string | null => APPROX[n] ?? (n === 0 ? 'tidak pernah' : null);
 
 /** The approximate sentence for the explorer: the frequency word goes before the verb («Saya kadang-kadang main golf.»). */
 export function approxSentence(n: number, subjectId: SubjectId, actId: string): { word: string; text: string; en: string; ja: string } | null {
   const word = APPROX[n];
   if (!word) return null;
+  const rung = LADDER.find((r) => r.word === word)!;
   const s = subject(subjectId);
   const a = activity(actId);
-  const jaAdv: Record<string, string> = { selalu: 'よく', biasanya: 'ふだん', 'kadang-kadang': 'ときどき', jarang: 'めったに' };
-  const enAdv: Record<string, string> = { selalu: 'often', biasanya: 'usually', 'kadang-kadang': 'sometimes', jarang: 'rarely' };
   return {
     word,
     text: `${s.ms} ${word} ${a.ms}.`,
-    en: `${s.en} ${enAdv[word]} ${pres(s, a)}.`,
-    ja: word === 'jarang' ? `${s.ja}めったに${jaNeg(a.ja.masu)}。` : `${s.ja}${jaAdv[word]}${a.ja.masu}。`,
+    en: `${s.en} ${rung.enAdv} ${pres(s, a)}.`,
+    ja: `${s.ja}${rung.jaAdv}${a.ja.masu}。`,
   };
 }
 
