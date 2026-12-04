@@ -92,6 +92,7 @@ export function defaultState(): AppState {
     mistakes: { log: [], counts: {} },
     nombor: {},
     kala: {},
+    banding: {},
   };
 }
 
@@ -113,6 +114,7 @@ export function migrate(raw: Partial<AppState> & Record<string, unknown>): AppSt
     },
     nombor: { ...((raw.nombor as AppState['nombor']) ?? {}) },
     kala: Object.fromEntries(Object.entries((raw.kala as AppState['kala']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
+    banding: Object.fromEntries(Object.entries((raw.banding as AppState['banding']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
     srs: moveCards(Object.fromEntries(Object.entries(raw.srs ?? {}).map(([k, v]) => [k, migrateSrs(v as unknown as Record<string, unknown>)]))),
   } as AppState;
 }

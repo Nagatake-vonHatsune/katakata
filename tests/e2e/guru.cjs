@@ -314,6 +314,18 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     assert(page.url().endsWith('#/kala/ms/kali'), 'the link opens the frequency explorer with the ladder');
     await page.goBack();
     await page.waitForSelector('.guru-page[data-section="grammar"]');
+    // Chapter 6: the comparison points g02 to g06 link to the Lebih & Paling parts.
+    await page.goto(BASE + '#/guru/6/grammar');
+    await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+    const links6 = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+    assert(JSON.stringify(links6.map((x) => [x.id, x.routes])) === JSON.stringify([['g02', ['#/banding/ms/lebih', '#/banding/ms/kurang']], ['g03', ['#/banding/ms/sama']], ['g04', ['#/banding/ms/paling']], ['g05', ['#/banding/ms/sangat']], ['g06', ['#/banding/ms/mana']]]), `chapter 6: g02 to g06 carry the Lebih & Paling links ${JSON.stringify(links6.map((x) => [x.id, x.routes]))}`);
+    assert(links6.every((x) => x.text.every((t) => t.includes('Lebih & Paling'))), 'each chapter 6 link names the drill');
+    assert(await noSideways(page), 'phone: the chapter 6 links cause no sideways scrolling');
+    await page.click('a.guru-drill[href="#/banding/ms/paling"]');
+    await page.waitForSelector('.screen[data-part="paling"] .bd-bars');
+    assert(page.url().endsWith('#/banding/ms/paling'), 'the link opens the «paling» explorer with its bars');
+    await page.goBack();
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
     assert(before === (await idbAll(page)), 'following a drill link changes nothing in IndexedDB');
     await page.close();
   }

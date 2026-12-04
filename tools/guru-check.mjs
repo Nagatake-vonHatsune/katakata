@@ -32,7 +32,7 @@ export const TARGET = /«([^«»‹›]+)»/g;
 export const MENTION = /‹([^«»‹›]+)›/g;
 
 // Product and screen names written in English text without marks (they are names, not Malay teaching).
-const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai', 'Susun Ayat', 'Kad Kata', 'Cari Benda', 'Nombor & Masa', 'Sudah & Selalu', 'Dunia', 'Jambatan', 'Laju', 'Kelas', 'Hanashishou', 'Guru', 'Kamus Dewan'];
+const PRODUCT_NAMES = ['Kata-Kata', 'Sedia Kelas', 'Tanya Cikgu', 'Cikgu Sensai', 'Susun Ayat', 'Kad Kata', 'Cari Benda', 'Nombor & Masa', 'Sudah & Selalu', 'Lebih & Paling', 'Dunia', 'Jambatan', 'Laju', 'Kelas', 'Hanashishou', 'Guru', 'Kamus Dewan'];
 // English (or romanised Japanese) words spelt like a ledger entry; Cikgu Sensai's ENGLISH_HOMOGRAPHS plus the ones these files use.
 export const ENGLISH_HOMOGRAPHS = new Set(
   ('zip main oh pun best bank hotel menu fail golf set unit april september november hospital internet kilometer pen tin batik ' +

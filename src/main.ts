@@ -15,6 +15,8 @@ import { renderSettings } from './views/settings';
 import { renderLaju } from './views/laju';
 import { renderNombor } from './views/nombor';
 import { renderKala } from './views/kala';
+import { renderBanding } from './views/banding';
+import { deepLink } from './core/route';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
 import { loadTeacher } from './core/teacher';
@@ -68,7 +70,11 @@ const nav = { go, run, startToday: () => run(buildToday()), runClass: runClassRu
 
 function render(): void {
   if (inSession) return;
-  if (!state.profile.onboarded) return renderOnboarding(root, () => go(''));
+  // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
+  if (!state.profile.onboarded) {
+    const asked = deepLink(location.hash);
+    return renderOnboarding(root, () => go(asked));
+  }
   const [route, arg, sub, extra] = location.hash.replace(/^#\/?/, '').split('/');
   switch (route) {
     case 'sedia':
@@ -95,6 +101,8 @@ function render(): void {
       return renderNombor(root, go, arg);
     case 'kala':
       return renderKala(root, go, arg, sub);
+    case 'banding':
+      return renderBanding(root, go, arg, sub);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':

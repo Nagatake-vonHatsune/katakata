@@ -1959,6 +1959,35 @@ button.nm-rel-cell { cursor: pointer; }
 .kala-hs { margin-top: 8px; text-align: left; }
 .kala-hs ul { padding-left: 1.2em; }
 .kala-hs a { font-weight: 700; }
+
+/* Lebih & Paling: bars with values, the gauge with its limit line (theme colours, so every palette and dark mode work). */
+.bd-bars, .bd-gauge { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; overflow: visible; }
+.bd-bars-small { max-width: 200px; }
+.bd-gauge-small { max-width: 220px; }
+.bd-base { stroke: var(--muted); stroke-width: 2; }
+.bd-bar { fill: var(--accent); }
+.bd-value { font-size: 12px; font-weight: 800; fill: var(--text); }
+.bd-icon { font-size: 15px; }
+.bd-label { font-size: 12px; font-weight: 700; fill: var(--muted); }
+.bd-g-icon, .bd-g-adj { font-size: 24px; }
+.bd-zone-low { fill: var(--surface-2); stroke: var(--line); }
+.bd-zone-mid { fill: var(--brand-soft); }
+.bd-zone-over { fill: var(--danger); opacity: 0.3; }
+.bd-limit { stroke: var(--danger); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.bd-marker { fill: var(--text); }
+.bd-face { font-size: 20px; }
+.bd-end { font-size: 14px; font-weight: 800; fill: var(--muted); }
+.banding-slider-row { display: grid; grid-template-columns: minmax(4.5rem, auto) 1fr; gap: 8px; align-items: center; }
+.banding-slider-label { font-weight: 700; color: var(--muted); }
+.banding-control { gap: 2px; }
+.banding-also { margin-top: 6px; }
+.banding-also ul { margin: 0; }
+.banding-ask { margin-bottom: 4px; }
+.banding-options-pics .banding-opt { min-height: 0; }
+.cl-explore.banding { max-width: 52rem; }
+.cl-explore.banding .bd-bars, .cl-explore.banding .bd-gauge { max-width: min(34rem, 100%); }
+.cl-kq .kala-pic-big .bd-bars, .cl-kq .kala-pic-big .bd-gauge { max-width: min(30rem, 100%); }
+.cl-kq .kala-opt-pic .bd-bars, .cl-kq .kala-opt-pic .bd-gauge { max-width: 14rem; }
 .kala-drill-btn { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .kala-pulse { animation: none; } }
 

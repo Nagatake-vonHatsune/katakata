@@ -33,9 +33,10 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | 🔥 checkpoints per chapter (class prep, the chapter dialogue passed at 60 % first time, every word known) and the optional ⚡ stage («4 ⚡»: extension words, harder frames with decoy tiles, a dialogue with reply steps, Cari Benda ⚡ where there are pictures; «⚡ soon» where no stage exists yet) | `src/core/progress.ts`, `src/core/session.ts`, `src/views/stretch.ts`, `src/games/reply/` |
 | Points (speed bonus, combo, personal bests; never subtracted) and the 60-second Laju! ⏱️ round | `src/core/score.ts`, `src/views/points.ts`, `src/views/laju.ts` |
 | Colour palettes (Kancil Green, First Sound Cyan, Royal Red Gold, Rebel Blue) and text size S–XL | `src/views/settings.ts`, `src/styles.css` |
-| 🎓 Teacher mode (Settings): projector layout, class launcher, teacher-paced slides with keys and clicker, class runs that never change learner data, including Sudah & Selalu ([guide](docs/teacher-guide.md), [keys](docs/teacher-mode-keys.md)) | `src/core/teacher.ts`, `src/core/classroom.ts`, `src/views/classroom.ts`, `src/views/teacher.ts` |
+| 🎓 Teacher mode (Settings): projector layout, class launcher, teacher-paced slides with keys and clicker, class runs that never change learner data, including Sudah & Selalu and Lebih & Paling ([guide](docs/teacher-guide.md), [keys](docs/teacher-mode-keys.md)) | `src/core/teacher.ts`, `src/core/classroom.ts`, `src/views/classroom.ts`, `src/views/teacher.ts` |
 | 📘 Guru (teacher mode): each chapter's class material from Cikgu Sensai (lesson plan, grammar, drills, conversation, listening, reading and writing, tasks, culture, unit test; Stage 1: review, A1 test, scripts, administration sheet, record; a grammar point may carry a «drill on screen» link to the matching app screen), open for every chapter, never touching learner data | `content/guru/`, `src/core/guru.ts`, `src/views/guru.ts`, `tools/guru-check.mjs` |
 | ⏳ Sudah & Selalu (時制と頻度, `#/kala/ms`): when things happen and how often, Malay only, Level 1 (chapter 4 words), open from day one; timeline, week-strip and % ladder explorer, 8-question rounds, Hanashishou episode links; also a teacher-mode tab (⏳, explorer on the TV plus an 8-slide round, nothing written to learner data) | `src/core/kala.ts`, `src/views/kala.ts`, `src/views/kala-charts.ts` |
+| ⚖️ Lebih & Paling (比較, `#/banding/ms`): comparing in Malay (lebih, kurang, sama, paling, sangat, terlalu, yang mana), Malay only, Level 1 (chapter 6 words), open from day one; bars and a gauge you move, 8-question rounds graded by what the picture shows; also a teacher-mode tab (⚖️) and drill links on Guru chapter 6 | `src/core/banding.ts`, `src/views/banding.ts`, `src/views/banding-charts.ts` |
 | 💾 Memory cards (savefile), 📄 progress reports (HTML), the mistake log, 👥 student slots (teacher mode) | `src/core/savefile.ts`, `src/core/progressreport.ts`, `src/core/mistakes.ts`, `src/core/slots.ts`, `src/views/memorycard.ts`, `src/views/students.ts` |
 
 Also in: Japanese-first UI with an English toggle, やり方 cards and a `?` button on every activity,
@@ -113,7 +114,8 @@ node tests/e2e/smoke.cjs
 node tests/e2e/fun.cjs     # points, Laju!, palettes, text size
 node tests/e2e/nombor.cjs  # Nombor & Masa (screenshots to docs/nombor-masa/)
 node tests/e2e/kala.cjs    # Sudah & Selalu, four themes (screenshots to docs/sudah-selalu/)
-node tests/e2e/teacher.cjs # teacher mode, incl. the ⏳ Sudah & Selalu tab (screenshots to docs/teacher-mode/ and docs/sudah-selalu/)
+node tests/e2e/teacher.cjs # teacher mode, incl. the ⏳ Sudah & Selalu and ⚖️ Lebih & Paling tabs (screenshots to docs/teacher-mode/ and docs/sudah-selalu/)
+node tests/e2e/banding.cjs # Lebih & Paling and the first-run deep link (screenshots to docs/lebih-paling/)
 node tests/e2e/cards.cjs   # memory cards, slots, reports, Teacher Desk (screenshots to docs/teacher-mode/cards/)
 node tests/e2e/guru.cjs    # the Guru area: phone and TV, keys, answers, no learner data touched (screenshots to docs/guru/)
 node tests/e2e/stretch.cjs # 🔥 checkpoints, the 60 % dialogue rule, ⚡ soon, every ⚡ stage (screenshots to docs/stretch-stage/)
