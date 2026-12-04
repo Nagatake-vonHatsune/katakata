@@ -55,6 +55,7 @@ function learner(settings = {}) {
     nombor: { masa: { plays: 1, best: 5, total: 8, last: '2026-11-16T00:00:00Z' } },
     kala: { ms: { sudah: { plays: 1, best: 6, total: 8, last: '2026-11-16T00:00:00Z' } } },
     banding: { ms: { paling: { plays: 1, best: 7, total: 8, last: '2026-12-03T00:00:00Z' } } },
+    sambung: { ms: { kalau: { plays: 1, best: 6, total: 8, last: '2026-12-04T00:00:00Z' } } },
   };
 }
 
@@ -173,7 +174,7 @@ const fits = (page) => page.evaluate(() => {
     // only; the class run writes nothing (AGENTS.md rule 9): the saved state is byte for byte as before.
     await page.waitForSelector('.launcher');
     const tabs = await page.$$eval('.launch-tabs [data-tab]', (els) => els.map((e) => e.getAttribute('data-tab')));
-    assert(tabs.join(' ') === 'chapters jambatan cari nombor kala banding', `the launcher has the ⏳ tab right after Nombor & Masa, then ⚖️ (${tabs.join(' ')})`);
+    assert(tabs.join(' ') === 'chapters jambatan cari nombor kala banding sambung', `the launcher has the ⏳ tab right after Nombor & Masa, then ⚖️ and 🔗 (${tabs.join(' ')})`);
     assert((await page.textContent('[data-tab=kala]')).includes('⏳') && (await page.textContent('[data-tab=kala]')).includes('Sudah & Selalu'), 'the tab says ⏳ Sudah & Selalu');
     await page.click('[data-tab=kala]');
     assert((await page.$$('.launch-item')).length === 6, 'the ⏳ tab lists the six parts');
@@ -276,6 +277,57 @@ const fits = (page) => page.evaluate(() => {
     const afterBanding = await readKey(page, 'state');
     assert(JSON.stringify(afterBanding) === JSON.stringify(stateBefore), 'after the Lebih & Paling class runs the learner\'s saved state is byte for byte as before');
     assert(JSON.stringify(afterBanding.banding) === JSON.stringify(learner().banding), 'state.banding is untouched');
+    // Sebab & Kalau in class: the 🔗 tab after ⚖️, the explorer (a fork), a round of 8 on the keys only; writes nothing.
+    assert((await page.textContent('[data-tab=sambung]')).includes('🔗') && (await page.textContent('[data-tab=sambung]')).includes('Sebab & Kalau'), 'the tab says 🔗 Sebab & Kalau');
+    await page.click('[data-tab=sambung]');
+    assert((await page.$$('.launch-item')).length === 5, 'the 🔗 tab lists the five parts');
+    await page.click('.launch-item >> nth=4'); // Kalau
+    const sambungActs = await page.$$eval('.launch-act', (els) => els.map((e) => e.getAttribute('data-act')));
+    assert(sambungActs.join(' ') === 'explore sambung', `a 🔗 part offers the explorer and a round (${sambungActs.join(' ')})`);
+    assert((await page.textContent('[data-act=sambung]')).includes('8'), 'the 🔗 round shows its 8 slides');
+    await page.click('[data-act=explore]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=sexplore] .sb-fork');
+    const sSaid = await page.textContent('.cl-explore .nm-reading-main b');
+    await page.locator('.cl-explore .sambung-branch').nth(1).click();
+    const sSaidAfter = await page.textContent('.cl-explore .nm-reading-main b');
+    assert(sSaid !== sSaidAfter && /^Kalau /.test(sSaidAfter), `choosing the other branch in the class explorer changes the sentence (${sSaid} → ${sSaidAfter})`);
+    await page.evaluate(() => document.activeElement && document.activeElement.blur());
+    await page.keyboard.press('ArrowRight');
+    assert(!!(await page.$('.cl-done')), 'Next leaves the 🔗 explorer (nothing to reveal)');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=sambung]');
+    await page.click('.launch-item >> nth=0'); // Sebelum / Selepas
+    await page.click('[data-act=sambung]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=sq]');
+    assert(Number((await page.textContent('.cl-pos')).split('/')[1]) === 8, 'the 🔗 round has 8 slides');
+    const sdirs = [];
+    for (let i = 0; i < 8; i++) {
+      await page.waitForSelector('.class-run[data-kind=sq]');
+      const dir = await page.getAttribute('.cl-sq', 'data-dir');
+      sdirs.push(dir);
+      if (dir === 'build') {
+        const nTiles = (await page.$$('.cl-bank .cl-tile')).length;
+        for (let k = 0; k < nTiles; k++) await page.keyboard.press('1');
+        assert((await page.$$('.cl-built .tile')).length === nTiles, `🔗 slide ${i + 1} (build): the number keys place every tile`);
+      } else {
+        await page.keyboard.press('2');
+        assert(!!(await page.$('.cl-opt.cl-chosen')), `🔗 slide ${i + 1} (${dir}): a number key marks the option`);
+      }
+      await page.keyboard.press('r');
+      assert(!!(await page.$('.cl-kq-answer .kala-meaning')), `🔗 slide ${i + 1} (${dir}): R reveals the answer and its meaning`);
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(sdirs.includes('reply') && sdirs.includes('build') && sdirs.includes('pick'), `the 🔗 round mixes read, pick, reply and build (${sdirs.join(' ')})`);
+    assert(!!(await page.$('.cl-done')), 'the 🔗 round ends');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.waitForTimeout(400);
+    const afterSambung = await readKey(page, 'state');
+    assert(JSON.stringify(afterSambung) === JSON.stringify(stateBefore), "after the Sebab & Kalau class runs the learner's saved state is byte for byte as before");
+    assert(JSON.stringify(afterSambung.sambung) === JSON.stringify(learner().sambung), 'state.sambung is untouched');
     // Back to the chapter 4 source for the ⚡ round below.
     await page.click('[data-tab=chapters]');
     await page.click('.launch-item >> nth=3');

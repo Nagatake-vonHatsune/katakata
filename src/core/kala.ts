@@ -727,7 +727,11 @@ export const HS_CONCEPT: Record<KalaPart, string> = {
 };
 
 /** Hanashishou episode link: target=ms, and from / concept / back for the «← Kata-Kata» chip. Pure. */
-export const hsEpisodeUrl = (base: string, pack: string, episode: string, part: KalaPart): string => {
-  const q = new URLSearchParams({ target: 'ms', from: 'katakata', concept: HS_CONCEPT[part], back: `#/kala/ms/${part}` });
+export const hsEpisodeUrl = (base: string, pack: string, episode: string, part: KalaPart): string =>
+  hsPlayUrl(base, pack, episode, HS_CONCEPT[part], `#/kala/ms/${part}`);
+
+/** Any Kata-Kata drill's link to a Malay Hanashishou episode: target=ms, and from / concept / back for the chip. Pure. */
+export const hsPlayUrl = (base: string, pack: string, episode: string, concept: string, back: string): string => {
+  const q = new URLSearchParams({ target: 'ms', from: 'katakata', concept, back });
   return `${base}#/play/${encodeURIComponent(pack)}/${encodeURIComponent(episode)}?${q.toString()}`;
 };

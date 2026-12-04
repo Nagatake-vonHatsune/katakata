@@ -9,6 +9,7 @@ import { groupMistakes, type MistakeItem } from './mistakes';
 import { PARTS } from './nombor';
 import { KALA_PART_MS, KALA_PARTS } from './kala';
 import { BANDING_PART_MS, BANDING_PARTS } from './banding';
+import { SAMBUNG_PART_MS, SAMBUNG_PARTS } from './sambung';
 import {
   chapterProgress, checkpoints, currentChapter, dialogueKey, dialogueReplyIds, dialogueScore, isReady, knownCount, minutesThisWeek, streak, stretchOpen, stretchPack, stretchProgress, weakestWords,
 } from './progress';
@@ -82,6 +83,7 @@ export function reportFromState(s: AppState, now = new Date(), source: TeacherRe
     nombor: s.nombor ?? {},
     kala: s.kala ?? {},
     banding: s.banding ?? {},
+    sambung: s.sambung ?? {},
     nextSteps: nextSteps(s, now).map((x) => tIn('en', x.key, x.params)),
     source,
   };
@@ -162,6 +164,9 @@ export function buildReportHtml(s: AppState, uiLang: Lang, now = new Date()): { 
   // Lebih & Paling: one line, the parts played (Malay, Level 1).
   const banding = BANDING_PARTS.filter((p) => s.banding?.ms?.[p]?.plays);
   const bandingLine = banding.length ? banding.map((p) => `${ms(BANDING_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.banding.ms[p].plays, a: s.banding.ms[p].best, b: s.banding.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  // Sebab & Kalau: one line, the parts played (Malay, Level 1).
+  const sambung = SAMBUNG_PARTS.filter((p) => s.sambung?.ms?.[p]?.plays);
+  const sambungLine = sambung.length ? sambung.map((p) => `${ms(SAMBUNG_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.sambung.ms[p].plays, a: s.sambung.ms[p].best, b: s.sambung.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
   const steps = nextSteps(s, now);
   const qs = s.questions;
   const html = `<!doctype html>
@@ -194,6 +199,7 @@ ${rows.map((r) => `<tr><td>${r.chapter}. ${chapterTitle(r.chapter)}</td><td>${r.
 ${nm.length ? `<ul>${nm.map((p) => `<li>${ms(p)}: ${esc(T('rep.nm_line', { n: s.nombor[p].plays, a: s.nombor[p].best, b: s.nombor[p].total }))}</li>`).join('')}</ul>` : `<p class="muted">${esc(T('rep.nm_none'))}</p>`}
 <p><b>Sudah &amp; Selalu</b>: ${kalaLine}</p>
 <p><b>Lebih &amp; Paling</b>: ${bandingLine}</p>
+<p><b>Sebab &amp; Kalau</b>: ${sambungLine}</p>
 <h2>${esc(T('rep.weakest'))}</h2>
 ${report.weakest!.length ? `<table><thead><tr><th>${esc(T('rep.th.malay'))}</th><th>${esc(T('rep.th.meaning'))}</th><th>${esc(T('rep.th.chapter'))}</th></tr></thead><tbody>
 ${report.weakest!.map((w) => { const c = content.cards.get(w.id); return `<tr><td>${ms(w.term)}</td><td>${esc(l === 'ja' && c ? c.gloss_ja : w.gloss_en)}</td><td>${w.chapter}</td></tr>`; }).join('\n')}

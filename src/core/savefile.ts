@@ -95,6 +95,9 @@ function mergeKala(a: AppState['kala'] = {}, b: AppState['kala'] = {}): AppState
 /** Lebih & Paling records: the same shape as Sudah & Selalu's. */
 const mergeBanding = (a: AppState['banding'] = {}, b: AppState['banding'] = {}): AppState['banding'] => mergeKala(a, b);
 
+/** Sebab & Kalau records: the same shape again. */
+const mergeSambung = (a: AppState['sambung'] = {}, b: AppState['sambung'] = {}): AppState['sambung'] => mergeKala(a, b);
+
 function later(a?: string, b?: string): boolean {
   return (a ?? '') > (b ?? '');
 }
@@ -166,6 +169,7 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     nombor: mergeNombor(local.nombor, incoming.nombor),
     kala: mergeKala(local.kala, incoming.kala),
     banding: mergeBanding(local.banding, incoming.banding),
+    sambung: mergeSambung(local.sambung, incoming.sambung),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }
