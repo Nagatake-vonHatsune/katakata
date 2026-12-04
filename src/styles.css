@@ -1932,10 +1932,30 @@ button.nm-rel-cell { cursor: pointer; }
 .kala-chart-row { display: flex; gap: 10px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--line); }
 .kala-chart-pic { flex: 0 0 46%; max-width: 200px; }
 .kala-spoken { color: var(--brand); font-weight: 700; }
-.kala-scale { display: flex; flex-direction: column; gap: 6px; }
-.kala-scale-row { display: grid; grid-template-columns: 7.5rem 1fr; gap: 2px 8px; align-items: center; }
-.kala-scale-row .small { grid-column: 1 / -1; }
-.kala-scale-bar { height: 10px; border-radius: 999px; background: linear-gradient(to right, transparent calc(var(--from) / 7 * 100% - 7%), var(--accent) calc(var(--from) / 7 * 100% - 7%), var(--accent) calc(var(--to) / 7 * 100%), transparent calc(var(--to) / 7 * 100%)), var(--surface-2); opacity: 0.85; }
+/* Frequency ladder (Sam, 4 Dec 2026): a vertical % ladder beside the week strip; the word the strip picks lights its rung */
+.kala-freq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8.4rem, 11.5rem); gap: 10px 12px; align-items: start; width: 100%; }
+.kala-freq .kala-week { max-width: none; margin: 0; }
+.kala-freq .nm-week { gap: 3px; }
+.kala-freq .nm-week-day { padding: 4px 0; min-height: 2.4rem; overflow: hidden; }
+.kala-freq .nm-week-day b { font-size: 0.7rem; font-weight: 700; max-width: 100%; }
+.kala-ladder { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; position: relative; }
+.kala-ladder::before { content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--line); }
+.kala-rung { position: relative; margin: 0; padding: 3px 6px 3px 20px; border-radius: 10px; border: 1.5px solid transparent; }
+.kala-rung::before { content: ''; position: absolute; left: 3px; top: 0.85rem; width: 11px; height: 11px; border-radius: 50%; background: var(--surface); border: 2px solid var(--muted); }
+.kala-rung-main { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 6px; line-height: 1.25; }
+.kala-rung-main b { font-size: 0.92rem; }
+.kala-rung-pct { font-weight: 700; font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.kala-rung-sub, .kala-rung-explain { line-height: 1.25; margin: 0; }
+.kala-rung-explain { font-size: 0.72rem; }
+.kala-rung.on { border-color: var(--accent); background: var(--brand-soft); }
+.kala-rung.on::before { background: var(--accent); border-color: var(--accent); }
+.kala-rung.on .kala-rung-pct { color: var(--text); }
+.kala-freq-small { grid-template-columns: minmax(0, 1fr) minmax(7.6rem, 9.5rem); }
+.kala-freq-small .kala-rung-main b { font-size: 0.85rem; }
+@media (max-width: 380px) { .kala-freq { grid-template-columns: minmax(0, 1fr) 7.8rem; gap: 8px; } .kala-rung-pct { font-size: 0.72rem; } }
+/* Guru: a grammar point's «drill on screen» link (Sam, 4 Dec 2026) */
+.guru-drill { display: inline-block; margin: 2px 0 2px 8px; padding: 1px 10px; border-radius: 999px; border: 1.5px solid var(--accent); color: var(--text); font-size: 0.88em; font-weight: 700; text-decoration: none; }
+.guru-drill:hover, .guru-drill:focus-visible { background: var(--brand-soft); }
 .kala-hs { margin-top: 8px; text-align: left; }
 .kala-hs ul { padding-left: 1.2em; }
 .kala-hs a { font-weight: 700; }
@@ -2794,6 +2814,40 @@ body[data-class-run] .teacher-strip {
 .cl-nm-stage {
   display: flex;
   justify-content: center;
+}
+.cl-explore.kala {
+  max-width: 60rem;
+}
+.cl-explore.kala .kala-freq {
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  gap: 14px 24px;
+}
+.cl-explore.kala .kala-rung-main b {
+  font-size: 1.1rem;
+}
+.cl-explore.kala .kala-rung-pct {
+  font-size: 0.95rem;
+}
+.cl-explore.kala .kala-rung-sub {
+  font-size: 0.9rem;
+}
+.cl-kq .kala-q-stage {
+  flex-direction: column;
+  align-items: center;
+}
+.cl-kq .kala-pic-big .kala-line,
+.cl-kq .kala-pic-big .kala-week {
+  max-width: min(30rem, 100%);
+}
+.cl-kq .nm-ms-prompt {
+  font-size: 1.8rem;
+}
+.cl-kq .kala-opt-pic {
+  min-width: 0;
+}
+.cl-kq .kala-opt-pic .kala-line,
+.cl-kq .kala-opt-pic .kala-week {
+  max-width: 14rem;
 }
 .cl-explore {
   max-width: 44rem;

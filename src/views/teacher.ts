@@ -4,6 +4,7 @@ import { activities, boards, chapterBoard, jambatanScenes, buildSlides, type Cla
 import { content } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
+import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS } from '../core/kala';
 import { PARTS } from '../core/nombor';
 import { isIOS } from '../core/platform';
 import { fullscreenSupported, keepAwake, toggleFullscreen } from '../core/screen';
@@ -69,7 +70,7 @@ export function renderStrip(): void {
 
 // ---------------------------------------------------------------- the class launcher (Home, teacher mode)
 
-type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor';
+type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor' | 'kala';
 const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null } = { tab: 'chapters', src: null, act: null };
 
 function sameSrc(a: ClassSource | null, b: ClassSource): boolean {
@@ -83,6 +84,7 @@ function srcTitle(src: ClassSource): string {
     return `${t('common.chapter', { n: src.chapter })} · ${ch?.title.ms ?? ''}`;
   }
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]}`;
+  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return sc ? `${sc.title.ms}${lang !== 'ms' && sc.title.en ? ' · ' + (lang === 'ja' ? sc.title.ja ?? sc.title.en : sc.title.en) : ''}` : src.sceneId;
 }
@@ -104,6 +106,8 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
       });
     case 'nombor':
       return PARTS.map((p, i) => ({ src: { kind: 'nombor', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, PART_MS[p])) }));
+    case 'kala':
+      return KALA_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, KALA_PART_MS[p])) }));
   }
 }
 
@@ -115,7 +119,7 @@ export function launcher(nav: TeacherNav): HTMLElement {
     if (pick.act && !acts.some((a) => a.id === pick.act)) pick.act = null;
     if (pick.src && !pick.act && acts.length === 1) pick.act = acts[0].id;
     const chosen = acts.find((a) => a.id === pick.act);
-    const count = pick.src && pick.act ? (pick.act === 'nombor' ? 8 : chosen?.count ?? 0) : 0;
+    const count = pick.src && pick.act ? (pick.act === 'nombor' || pick.act === 'kala' ? 8 : chosen?.count ?? 0) : 0;
     box.replaceChildren(
       h(
         'div',
@@ -124,7 +128,7 @@ export function launcher(nav: TeacherNav): HTMLElement {
         h(
           'div',
           { class: 'seg launch-tabs', role: 'tablist' },
-          (['chapters', 'jambatan', 'cari', 'nombor'] as Tab[]).map((tab) =>
+          (['chapters', 'jambatan', 'cari', 'nombor', 'kala'] as Tab[]).map((tab) =>
             h(
               'button',
               {
@@ -191,7 +195,7 @@ export function launcher(nav: TeacherNav): HTMLElement {
                       },
                     },
                     t(`teach.act.${a.id}`),
-                    a.id === 'explore' ? null : h('span', { class: 'launch-n' }, ` ${a.id === 'nombor' ? 8 : a.count}`),
+                    a.id === 'explore' ? null : h('span', { class: 'launch-n' }, ` ${a.id === 'nombor' || a.id === 'kala' ? 8 : a.count}`),
                   ),
                 ),
               )

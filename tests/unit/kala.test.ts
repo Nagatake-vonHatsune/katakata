@@ -13,7 +13,7 @@ import hsIndex from '../../content/concepts/hanashishou-index.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
   ACTIVITIES, activitiesFor, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_EPISODES, KALA_CHAPTER,
-  KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, listed, PART_FORMS, partSentences, questionStrings, round, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
+  KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
   type Rng,
 } from '../../src/core/kala';
 import * as st from '../../src/core/state';
@@ -62,6 +62,8 @@ function everyString(): Shown[] {
         if (x) out.push({ text: x.text });
       }
   for (const w of DECOY_WORDS) out.push({ text: w });
+  // The ladder's five words, shown as the rungs of the % ladder (explorer and chart).
+  for (const r of LADDER) out.push({ text: r.word });
   for (const p of KALA_PARTS) out.push({ text: KALA_PART_MS[p] });
   // The explorer's form buttons («akan … esok», «belum pernah»): the words of the forms and time words.
   for (const w of ['sudah', 'belum', 'sedang', 'masih', 'akan', 'pernah', 'belum pernah', 'baru', ...Object.keys(WHEN)]) out.push({ text: w });
@@ -242,7 +244,52 @@ describe('rounds', () => {
       }
     // The approximate words appear only in the explorer's label, never as an accepted answer.
     for (const s of partSentences('kali')) for (const a of accepted(s.reading)) expect(a).not.toMatch(approxWords);
-    expect(Object.values(APPROX).filter(Boolean).sort()).toEqual(['biasanya', 'biasanya', 'jarang', 'kadang-kadang', 'kadang-kadang', 'selalu', 'selalu']);
+    expect(Object.values(APPROX).filter(Boolean).sort()).toEqual(['biasanya', 'biasanya', 'kadang-kadang', 'kadang-kadang', 'kadang-kadang', 'selalu', 'selalu']);
+  });
+
+  it('no week count maps to «jarang»: it means about once a month or once in two months (Sam, 4 Dec 2026)', () => {
+    for (let n = 0; n <= 7; n++) {
+      expect(APPROX[n]).not.toBe('jarang');
+      expect(rungOf(n)).not.toBe('jarang');
+      for (const a of activitiesFor('kali'))
+        for (const s of subjectsFor(a)) {
+          const x = approxSentence(n, s.id, a.id);
+          if (x) {
+            expect(x.word).not.toBe('jarang');
+            expect(x.text).not.toMatch(/\bjarang\b/);
+            expect(x.en).not.toMatch(/rarely/);
+          }
+        }
+    }
+  });
+
+  it('every count 0 to 7 maps to its word: 7 and 6 selalu, 5 and 4 biasanya, 3 to 1 kadang-kadang, 0 none («tidak pernah» is exact)', () => {
+    expect(APPROX).toEqual({ 0: null, 1: 'kadang-kadang', 2: 'kadang-kadang', 3: 'kadang-kadang', 4: 'biasanya', 5: 'biasanya', 6: 'selalu', 7: 'selalu' });
+    expect([7, 6, 5, 4, 3, 2, 1, 0].map((n) => rungOf(n))).toEqual(['selalu', 'selalu', 'biasanya', 'biasanya', 'kadang-kadang', 'kadang-kadang', 'kadang-kadang', 'tidak pernah']);
+    // The explorer's approximate sentence follows the mapping («Saya kadang-kadang main golf.») and none exists for 0.
+    expect(approxSentence(1, 'saya', 'golf')!.text).toBe('Saya kadang-kadang main golf.');
+    expect(approxSentence(3, 'saya', 'golf')!.text).toBe('Saya kadang-kadang main golf.');
+    expect(approxSentence(4, 'dia', 'masak')!.text).toBe('Dia biasanya masak.');
+    expect(approxSentence(6, 'kami', 'badminton')!.text).toBe('Kami selalu main badminton.');
+    expect(approxSentence(0, 'saya', 'golf')).toBeNull();
+  });
+
+  it('the % ladder: five rungs with Sam\'s approximate shares and Japanese anchors; «jarang» is explained in English and Japanese only (Sam, 4 Dec 2026)', () => {
+    expect(LADDER.map((r) => [r.word, r.pct, r.ja])).toEqual([
+      ['selalu', '~90–100%', 'いつも'],
+      ['biasanya', '~70–80%', 'たいてい・ふだん'],
+      ['kadang-kadang', '~30–50%', 'ときどき'],
+      ['jarang', '~10% or less', 'めったに〜ない'],
+      ['tidak pernah', '0%', '全然〜ない'],
+    ]);
+    const jarang = LADDER.find((r) => r.word === 'jarang')!;
+    expect(jarang.explain).toEqual({ en: 'about once a month or less', ja: '月に1回以下' });
+    expect(jarang.explain!.en + jarang.explain!.ja).not.toMatch(/\b(jarang|sebulan|sekali|kali)\b/i);
+    expect(LADDER.filter((r) => r.explain).map((r) => r.word)).toEqual(['jarang']);
+    // No rung is computed from a week strip: no "X/7 = Y%" figure anywhere in the ladder's text.
+    for (const r of LADDER) expect(JSON.stringify(r)).not.toMatch(/\d\s*\/\s*7/);
+    // Every ladder word is a chapter 4 ledger row.
+    for (const r of LADDER) for (const w of r.word.split(' ')) expect(WORDS[r.word] ?? WORDS[w]).toBeTruthy();
   });
 
   it('pictures never repeat between the right option and a wrong one, and confusable forms are never rivals', () => {
@@ -354,8 +401,13 @@ function reviewCsv(): string {
         for (const s of subjectsFor(a))
           for (let n = 1; n <= 7; n++) {
             const x = approxSentence(n, s.id, a.id);
-            if (x) add(p, `explorer approximate label (${n}/7, not graded)`, x.text, x.en, x.ja);
+            if (x) add(p, `explorer approximate label (${n} days a week, not graded)`, x.text, x.en, x.ja);
           }
+    if (p === 'kali') {
+      // Sam, 4 Dec 2026: the % ladder. The Japanese anchors are drafts (ja_review pending) for Sam's native read.
+      for (const r of LADDER) add(p, `frequency ladder rung (${r.pct}, approximate, not graded)`, r.word, r.en, r.ja);
+      for (const r of LADDER) if (r.explain) rows.push([p, `frequency ladder: ${r.word} explained (English and Japanese only, no Malay)`, '', r.explain.en, r.explain.ja, KALA_JA_REVIEW, '', '']);
+    }
   }
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';

@@ -1,6 +1,8 @@
 // Teacher mode (Sam, 17 Nov 2026): class runs never change the learner, the unlock bypass is teacher-mode only, the keys,
 // and the class slides.
 import 'fake-indexeddb/auto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import * as db from '../../src/core/db';
 import { activities, buildSlides, ClassRun, optionCount, rightOption, type Slide } from '../../src/core/classroom';
@@ -188,6 +190,97 @@ describe('class slides', () => {
     for (const part of ['nombor', 'hari', 'bulan', 'pecahan', 'wang', 'masa'] as const) {
       expect(buildSlides({ kind: 'nombor', part }, 'nombor')).toHaveLength(8);
       expect(buildSlides({ kind: 'nombor', part }, 'explore')).toEqual([{ kind: 'explore', part }]);
+    }
+  });
+});
+
+describe('Sudah & Selalu in class (4 Dec 2026): ClassSource kala, activities kala and explore', () => {
+  const parts = ['sudah', 'sedang', 'akan', 'pernah', 'kali', 'bila'] as const;
+  const src = (part: (typeof parts)[number]) => ({ kind: 'kala', lang: 'ms', part }) as const;
+
+  it('a part offers its explorer (1 slide) and a round of 8, and nothing else', () => {
+    for (const part of parts) expect(activities(src(part))).toEqual([{ id: 'explore', count: 1 }, { id: 'kala', count: 8 }]);
+  });
+
+  it('the round has 8 question slides of the part; the explorer is one slide with nothing to reveal', () => {
+    for (const part of parts) {
+      const slides = buildSlides(src(part), 'kala');
+      expect(slides).toHaveLength(8);
+      for (const s of slides) {
+        expect(s.kind).toBe('kq');
+        if (s.kind === 'kq') {
+          expect(s.part).toBe(part);
+          expect(['read', 'pick', 'build', 'reply']).toContain(s.q.dir);
+        }
+      }
+      expect(buildSlides(src(part), 'explore')).toEqual([{ kind: 'kexplore', part }]);
+      expect(new ClassRun(buildSlides(src(part), 'explore')).hasAnswer()).toBe(false);
+      // Activities that belong to other sources make no slides here.
+      expect(buildSlides(src(part), 'nombor')).toEqual([]);
+      expect(buildSlides(src(part), 'words')).toEqual([]);
+    }
+  });
+
+  it('the keys work on a round: 1 to 4 choose, Next reveals first, a build question takes tiles', () => {
+    for (const part of parts) {
+      const run = new ClassRun(buildSlides(src(part), 'kala'));
+      let built = 0;
+      for (let i = 0; i < 8; i++) {
+        const s = run.slide as Extract<Slide, { kind: 'kq' }>;
+        expect(run.hasAnswer()).toBe(true);
+        if (s.q.dir === 'build') {
+          expect(optionCount(s)).toBe(s.q.blocks!.length);
+          expect(rightOption(s)).toBeNull();
+          expect(run.choose(1)).toBe(true);
+          expect(run.built).toEqual([0]);
+          built++;
+        } else {
+          expect(optionCount(s)).toBe(s.q.options.length);
+          expect(rightOption(s)).toBe(s.q.answer);
+          expect(run.choose(s.q.answer + 1)).toBe(true);
+          expect(run.chosen).toBe(s.q.answer);
+        }
+        expect(run.next()).toBe('revealed');
+        expect(run.choose(1)).toBe(false);
+        expect(run.next()).toBe(i === 7 ? 'end' : 'moved');
+      }
+      expect(run.done).toBe(true);
+      expect(built).toBeGreaterThan(0);
+    }
+  });
+
+  it('a kala class run writes nothing to the learner (rule 9): the saved state, the record state.kala and the mistake log are as before', async () => {
+    const s = st.defaultState();
+    s.kala = { ms: { sudah: { plays: 2, best: 6, total: 8, last: '2026-12-01T00:00:00Z' } } };
+    s.mistakes = { log: [{ id: 'kala:ms:sudah:Saya sudah makan.', game: 'kala', answer: 'x', right: 'y', date: '2026-12-01T00:00:00Z' }], counts: { 'kala:ms:sudah:Saya sudah makan.': 1 } };
+    await st.replaceState(s);
+    const before = clone(st.state);
+    const savedBefore = clone(await db.get('state'));
+    st.beginClassRun();
+    for (const part of parts) {
+      for (const act of ['kala', 'explore'] as const) {
+        const run = new ClassRun(buildSlides(src(part), act));
+        for (let i = 0; i < 20 && !run.done; i++) {
+          run.choose(1);
+          run.next();
+          run.next();
+        }
+        expect(run.done).toBe(act === 'kala' || run.index >= 1);
+      }
+    }
+    await st.saveNow(); // a class run never saves
+    st.endClassRun();
+    expect(clone(st.state)).toEqual(before);
+    expect(st.state.kala).toEqual(before.kala);
+    expect(st.state.mistakes).toEqual(before.mistakes);
+    await new Promise((r) => setTimeout(r, 20));
+    expect(await db.get('state')).toEqual(savedBefore);
+  });
+
+  it('the class code has no path to the round\'s record or the mistake log', () => {
+    for (const f of ['src/core/classroom.ts', 'src/views/classroom.ts']) {
+      const code = readFileSync(join(__dirname, '../..', f), 'utf8');
+      expect(code, f).not.toMatch(/logMistake|\bstate\.kala|\bkala\?\?=|\bupdate\(|from '\.\.?\/(core\/)?(mistakes|savefile|slots)'/);
     }
   });
 });

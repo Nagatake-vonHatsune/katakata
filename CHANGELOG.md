@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Sudah & Selalu in class, the % frequency ladder, Guru drill links (4 Dec 2026, F3/F4).**
+  - Teacher mode: `ClassSource {kind:'kala'}`, activities Explore (timeline, week strip and % ladder on the TV) and Round (8 slides), the ⏳ Sudah & Selalu launcher tab beside 🔢; keys unchanged; class runs write nothing (the teacher unit test and e2e compare the saved state).
+  - Frequency scale (Sam): a vertical % ladder beside the week strip in the explorer and the chart (selalu ~90–100 %, biasanya ~70–80 %, kadang-kadang ~30–50 %, jarang ~10 % or less with an English/Japanese explanation only, tidak pernah 0 %); new `APPROX` 7 and 6 selalu, 5 and 4 biasanya, 3 to 1 kadang-kadang; no count maps to «jarang»; no «X/7 = Y %» on screen. Japanese anchors are drafts in `docs/review/kala-ms-lines.csv`.
+  - Guru: optional `drills` on grammar points (schema, check, screen); `ms-c04-g04`, `g06`, `g07` link to `#/kala/ms/kali`, sudah/sedang/akan and pernah.
+  - `content/concepts/concepts.json` (Sam's agreement, 4 Dec): `#/kala/ms/kali` on frequency ms A1; sudah, sedang, akan, pernah on tense-aspect ms A1; `#/kala/ms/bila` on time-dates ms A1; `docs/concepts.md` regenerated.
+  - Screenshots refreshed: Home, the frequency explorer and chart, teacher-mode kala. No ledger row, no stage-rule change.
+
 - **Sudah & Selalu (3 Dec 2026, section B of the Kata-Kata × Hanashishou concept-ladder plan, Malay only, Level 1).** A drill for when things happen and how often (時制と頻度, Japanese draft), ⏳ on Home beside Nombor & Masa, route `#/kala/ms[/<part>]`, open from day one.
   - Six parts: Sudah / Belum, Sedang / Masih, Akan, Pernah / Baru, Berapa kali?, Bila?; explorer (timeline with a slider, week strip with ticks), rounds of 8 (read, pick, build, reply), summary with Malay Hanashishou episode links. Generators in `src/core/kala.ts`, every word a ledger row placed at chapter ≤ 4.
   - Frequency rounds grade exact counts only; «selalu», «biasanya», «kadang-kadang», «jarang» are an approximate label in the explorer and chart.

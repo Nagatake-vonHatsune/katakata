@@ -291,6 +291,33 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await page.close();
   }
 
+  // ---- Grammar points with a «drill on screen» link (chapter 4, 4 Dec 2026): links go to Sudah & Selalu; nothing is written ----
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.on('pageerror', (e) => errors.push(e.message));
+    await seed(page, learner(), TEACHER);
+    await page.waitForSelector('.launcher');
+    const before = await idbAll(page);
+    await page.goto(BASE + '#/guru/1');
+    await page.waitForSelector('.guru-page[data-section="plan"]');
+    await page.click('.guru-tabs [data-sec="grammar"]');
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    assert((await page.$$('.guru-drill')).length === 0, 'chapter 1 grammar points have no drill links');
+    await page.goto(BASE + '#/guru/4/grammar');
+    await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+    const links = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+    assert(JSON.stringify(links.map((x) => [x.id, x.routes])) === JSON.stringify([['g04', ['#/kala/ms/kali']], ['g06', ['#/kala/ms/sudah', '#/kala/ms/sedang', '#/kala/ms/akan']], ['g07', ['#/kala/ms/pernah']]]), `chapter 4: g04, g06 and g07 carry the drill links ${JSON.stringify(links.map((x) => [x.id, x.routes]))}`);
+    assert(links.every((x) => x.text.every((t) => t.includes('Sudah & Selalu'))), 'each link names the drill');
+    assert(await noSideways(page), 'phone: the links cause no sideways scrolling');
+    await page.click('a.guru-drill[href="#/kala/ms/kali"]');
+    await page.waitForSelector('.screen[data-part="kali"] .kala-ladder');
+    assert(page.url().endsWith('#/kala/ms/kali'), 'the link opens the frequency explorer with the ladder');
+    await page.goBack();
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    assert(before === (await idbAll(page)), 'following a drill link changes nothing in IndexedDB');
+    await page.close();
+  }
+
   await browser.close();
   assert(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
   console.log('guru e2e passed');

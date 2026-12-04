@@ -21,7 +21,7 @@ TV. If a word does not play the first time on an iPhone or iPad, tap ▶ once: A
 
 **Run a class activity:** on Home, the **Class launcher** comes first.
 
-1. Pick a tab: **Chapters**, **Jambatan**, **Cari Benda** or **Nombor & Masa**, then a chapter, scene, board or part.
+1. Pick a tab: **Chapters**, **Jambatan**, **Cari Benda**, **Nombor & Masa** or **⏳ Sudah & Selalu**, then a chapter, scene, board or part.
 2. Pick an activity: Words, Frames, Dialogue, ⚡ Words, ⚡ Frames, ⚡ Dialogue, Cari Benda, ⚡ Cari Benda, Laju! (Nombor &
    Masa: Explore or Round). The number is how many slides.
 3. Press **▶ Start**.
@@ -77,4 +77,5 @@ for their own page (next steps, mistakes to review, weakest words, open question
    only the Sedia Kelas list): show the Malay, the class says the meaning, R reveals it with the card note.
 5. **Cari Benda on the TV**: the class points at the object; you press its number, then R.
 6. **Nombor & Masa → Masa → Explore**: drag the clock hands on screen and have the class say the time; then a Round.
+   **⏳ Sudah & Selalu → Berapa kali? → Explore**: tick the days of the week on screen and read the % ladder beside the strip (selalu, biasanya, kadang-kadang, jarang, tidak pernah); then a Round (8 questions on exact counts only). Nothing is saved.
 7. **Laju!** with the 60-second clock on (switch on the launcher) for a team race at the end of the lesson.
