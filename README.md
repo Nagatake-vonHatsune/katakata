@@ -47,6 +47,8 @@ a simple 単語ネット word list with "my hook" notes.
 
 **Malay vocabulary source of truth:** the Google Sheet "Malay Vocabulary Ledger" (see `content/ledger/README.md`).
 Changes start there, are logged in its Journal, and are pushed to the content files below.
+The multilingual tabs (Senses, English, Japanese, Links) are seeded but not yet imported: `content/ledger/seed/`
+(phase P1 of the multilingual ledger design note v2; `python3 -I tools/ledger/seed_multilingual.py`).
 
 One JSON file per chapter or scene, validated against `content/schema/pack.schema.json`.
 Card fields follow the shared Hanashishou format: `id, lang, term, gloss_en, gloss_ja, pos,

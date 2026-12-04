@@ -25,3 +25,6 @@ the reference for audit and development of Malay vocabulary in both Kata-Kata an
   unofficial text conversion; page numbers are PDF pages). The dictionary text is never committed: only
   whether and where a term was found.
 - The sheet's hidden **Check** tab holds a per-row fingerprint used to verify uploads.
+- `tools/ledger/seed_multilingual.py` builds the import CSVs for the multilingual tabs (Senses, English, Japanese, Links,
+  Languages) beside the Ledger tab, with a review list for Sam and a `verify` mode for the read-back: see
+  [seed/README.md](seed/README.md). It never changes `malay-ledger.csv`.

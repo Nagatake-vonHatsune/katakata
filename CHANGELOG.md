@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Multilingual ledger, phase P1: the seed (4 Dec 2026; design note v2, Sam's decisions of 4 Dec, Journal 298).** Nothing written to the sheet; the Ledger tab, `malay-ledger.csv`, the existing ledger tools, app code, rules and concepts are unchanged.
+  - `tools/ledger/seed_multilingual.py` (`seed`, `extract`, `build`, `check`, `report`, `verify`) writes import-ready CSVs to `content/ledger/seed/`: `senses.csv` 2,398 rows (estimate ≈ 2,150 to 2,350; no merge applied yet), `english.csv` 414 (≈ 400), `japanese.csv` 406 (≈ 405, phase J1 only), `links.csv` 2,950 (≈ 3,000: sense 2,882, register 24, variant 7, false_friend 37), `languages.csv` 3. Headers as the design note's tabs (English with TSL and TOEIC topic after EVP level, blank until P5b); IDs pre-assigned; Changed by «Claude (seed)»; ledger and Hanashishou commits in `SOURCE.json`.
+  - Merge rules M1 to M8: M1 and M2 applied, M8 (no sense for Retired rows) applied; M3, M5, M6 and M7 proposed in `seed-review.csv` (798 rows, each with a proposal and an empty «Sam's verdict»); a filled verdict is applied by the next `build`, with IDs kept stable. Register links only for `content/rules/` pairs; the 37 Hanashishou false friends as Links with subtypes; equivalent and partial never stored.
+  - Hanashishou's input is extracted once into `content/ledger/seed/hanashishou-input.json` (`0c6cef2`), so `build` needs no checkout; a second run gives identical bytes. `verify <tab> <read.json>…` compares a tab read back from the sheet with the seed.
+  - Tests: `tests/unit/ledger-seed.test.ts` (13). README, `content/ledger/README.md`, `content/ledger/seed/README.md` and HANDOFF updated.
+
 - **Sudah & Selalu in class, the % frequency ladder, Guru drill links (4 Dec 2026, F3/F4).**
   - Teacher mode: `ClassSource {kind:'kala'}`, activities Explore (timeline, week strip and % ladder on the TV) and Round (8 slides), the ⏳ Sudah & Selalu launcher tab beside 🔢; keys unchanged; class runs write nothing (the teacher unit test and e2e compare the saved state).
   - Frequency scale (Sam): a vertical % ladder beside the week strip in the explorer and the chart (selalu ~90–100 %, biasanya ~70–80 %, kadang-kadang ~30–50 %, jarang ~10 % or less with an English/Japanese explanation only, tidak pernah 0 %); new `APPROX` 7 and 6 selalu, 5 and 4 biasanya, 3 to 1 kadang-kadang; no count maps to «jarang»; no «X/7 = Y %» on screen. Japanese anchors are drafts in `docs/review/kala-ms-lines.csv`.
