@@ -15,6 +15,7 @@ import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { chartContent, freqBoard, shownPicture, timeline, type KalaChart } from './kala-charts';
 import { topBar } from './widgets';
+import { ladderLinks } from './konsep';
 
 const PART_CHART: Record<KalaPart, KalaChart> = { sudah: 'timeline', sedang: 'timeline', akan: 'timeline', pernah: 'timeline', kali: 'freq', bila: 'timeline' };
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -85,6 +86,7 @@ export function renderKala(root: HTMLElement, go: (r: string) => void, lang?: st
         h('h3', null, t('nm.charts')),
         h('div', { class: 'row' }, (['timeline', 'freq'] as KalaChart[]).map((c) => button('📊 ' + t('kala.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small kala-chart-open'))),
       ),
+      ladderLinks('kala'),
       voiceNote(),
     ),
   );
