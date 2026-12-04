@@ -10,9 +10,10 @@ import en from '../../i18n/en.json';
 import ja from '../../i18n/ja.json';
 import msUi from '../../i18n/ms.json';
 import hsIndex from '../../content/concepts/hanashishou-index.json';
+import conceptsJson from '../../content/concepts/concepts.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
-  ACTIVITIES, activitiesFor, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_EPISODES, KALA_CHAPTER,
+  ACTIVITIES, activitiesFor, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_CONCEPT, hsEpisodeUrl, HS_EPISODES, KALA_CHAPTER,
   KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
   type Rng,
 } from '../../src/core/kala';
@@ -333,6 +334,34 @@ describe('Hanashishou links (B.5)', () => {
       }
     expect(HS_EPISODES.kali).toEqual([]);
     expect(HS_EPISODES.sudah.some((e) => e.episode === 'standup_update')).toBe(true);
+  });
+
+  // Hanashishou's own allowlist for `back` (SPEC 8.2, src/app/links.ts), copied.
+  const BACK_OK = /^#\/(kala|banding|nombor)(\/[A-Za-z0-9_-]+)*$|^#\/sedia\/[0-9]+(\/[A-Za-z0-9_-]+)?$|^#\/konsep\/[A-Za-z0-9_-]+$|^#\/main(\/[A-Za-z0-9_-]+)?$|^#\/jambatan$/;
+
+  it('episode links carry target=ms, from, concept and back; the concept lists the part in concepts.json', () => {
+    const base = 'https://hanashishou.example/';
+    expect(hsEpisodeUrl(base, 'office', 'standup_update', 'sudah')).toBe(
+      `${base}#/play/office/standup_update?target=ms&from=katakata&concept=tense-aspect&back=%23%2Fkala%2Fms%2Fsudah`,
+    );
+    const concepts = (conceptsJson as { concepts: Array<{ id: string; rungs: { ms?: Record<string, string[]> } }> }).concepts;
+    for (const p of KALA_PARTS) {
+      const c = concepts.find((x) => x.id === HS_CONCEPT[p]);
+      expect(c, p).toBeTruthy();
+      expect(Object.values(c!.rungs.ms ?? {}).flat(), p).toContain(`#/kala/ms/${p}`);
+      for (const e of HS_EPISODES[p]) {
+        const u = new URL(hsEpisodeUrl(base, e.pack, e.episode, p));
+        const [path, query] = u.hash.slice(1).split('?');
+        expect(path).toBe(`/play/${e.pack}/${e.episode}`);
+        const q = new URLSearchParams(query);
+        expect([...q.keys()].sort()).toEqual(['back', 'concept', 'from', 'target']);
+        expect(q.get('target')).toBe('ms');
+        expect(q.get('from')).toBe('katakata');
+        expect(q.get('concept')).toBe(HS_CONCEPT[p]);
+        expect(q.get('back')).toBe(`#/kala/ms/${p}`);
+        expect(BACK_OK.test(q.get('back')!), q.get('back')!).toBe(true);
+      }
+    }
   });
 });
 
