@@ -13,7 +13,7 @@ import hsIndex from '../../content/concepts/hanashishou-index.json';
 import conceptsJson from '../../content/concepts/concepts.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
-  ACTIVITIES, activitiesFor, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_CONCEPT, hsEpisodeUrl, HS_EPISODES, KALA_CHAPTER,
+  ACTIVITIES, activitiesFor, AKAN_WHEN, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_CONCEPT, hsEpisodeUrl, HS_EPISODES, KALA_CHAPTER,
   KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
   type Rng,
 } from '../../src/core/kala';
@@ -204,6 +204,51 @@ describe('sentences', () => {
     const n = Object.fromEntries(KALA_PARTS.map((p) => [p, partSentences(p).length]));
     expect(Object.values(n).every((x) => x > 30)).toBe(true);
     expect(allSentences().length).toBe(Object.values(n).reduce((a, b) => a + b, 0));
+  });
+});
+
+describe('wrong options are plausible', () => {
+  // A wrong sentence is the same person and the same activity in another aspect or time form the drill lists for that activity
+  // («Saya masih makan» for «Saya sudah makan»); a wrong reply is something one can say about the question asked. Never a past
+  // word as the answer to a question about the future.
+  const norm = (t: string) => t.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/).join(' ');
+  const byText = new Map<string, ReturnType<typeof allSentences>>();
+  for (const x of allSentences()) for (const t of accepted(x.reading)) byText.set(norm(t), [...(byText.get(norm(t)) ?? []), x]);
+
+  it('read and pick: every wrong option is a listed sentence of the same subject and activity, in a form that activity takes', () => {
+    const rng = seeded(31);
+    for (const part of KALA_PARTS)
+      for (const s of partSentences(part))
+        for (const dir of ['read', 'pick'] as const) {
+          const q = sentenceQuestion(s, dir, rng);
+          q.options.forEach((o, i) => {
+            if (i === q.answer) return;
+            const label = `${part}: «${s.reading.text}» (${dir})`;
+            if (dir === 'read') {
+              expect(o.kind).toBe('ms');
+              const cs = byText.get(norm((o as { text: string }).text));
+              expect(cs, `${label} offered ${JSON.stringify(o)}`).toBeTruthy();
+              expect(cs!.some((c) => c.subject === s.subject && c.act === s.act && listed(c.form, c.subject, c.act, c.when)), `${label} offered ${JSON.stringify(o)}`).toBe(true);
+            } else {
+              // A wrong picture is another timeline or week strip of the same activity.
+              expect(o.kind === 'line' || o.kind === 'week', label).toBe(true);
+              expect((o as { act: string }).act, label).toBe(s.act);
+            }
+          });
+        }
+  });
+
+  it('reply: «akan» questions are answered with a time ahead («Esok», «Lusa», «Minggu depan», «Hari ini»), never «Semalam»; the others offer only counts, days and «Sudah / Belum / Tidak»', () => {
+    for (const e of allExchanges()) {
+      expect(e.options.filter((o) => o !== e.answer.text).length, e.question.ms).toBeGreaterThanOrEqual(2);
+      for (const o of e.options) {
+        const label = `${e.part}: «${e.question.ms}» offered «${o}»`;
+        if (e.part === 'akan') expect([...AKAN_WHEN.map((w) => `${w[0].toUpperCase()}${w.slice(1)}.`), 'Hari ini.'], label).toContain(o);
+        if (e.part === 'sudah') expect(['Sudah.', 'Belum.', 'Tidak.'], label).toContain(o);
+        if (e.part === 'bila') expect(['Semalam.', 'Hari ini.', 'Esok.', 'Lusa.'], label).toContain(o);
+        if (e.part === 'kali') expect(o === 'Tidak pernah.' || o === 'Setiap hari.' || /^(Sekali|Dua kali|Tiga kali|Empat kali|Lima kali|Enam kali) seminggu\.$/.test(o), label).toBe(true);
+      }
+    }
   });
 });
 
