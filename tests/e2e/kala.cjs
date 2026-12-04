@@ -238,16 +238,19 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
     if (['sudah', 'akan', 'kali', 'bila'].includes(part)) assert(dirs.includes('reply'), `${part}: the round has a reply question`);
     assert(dirs.includes('build'), `${part}: the round has a build question`);
 
-    // Summary: Hanashishou episode links (Malay chapter, opens in Hanashishou's own language), none for frequency.
+    // Summary: Hanashishou episode links (Malay chapter, target=ms, concept and back parameters), none for frequency.
     const links = page.locator('.kala-hs-link');
     if (part === 'kali') {
       assert((await links.count()) === 0, 'kali summary: no Hanashishou episode teaches frequency');
     } else {
       const hrefs = await links.evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-      assert(hrefs.length > 0 && hrefs.every((x) => /^https:\/\/hanashishou\.vonhatsune\.workers\.dev\/#\/play\/[a-z-]+\/[a-z_]+$/.test(x)), `${part} summary links: ${hrefs.join(' ')}`);
+      assert(hrefs.length > 0 && hrefs.every((x) => /^https:\/\/hanashishou\.vonhatsune\.workers\.dev\/#\/play\/[a-z-]+\/[a-z_]+\?target=ms&from=katakata&concept=[a-z-]+&back=%23%2Fkala%2Fms%2F[a-z]+$/.test(x)), `${part} summary links: ${hrefs.join(' ')}`);
       assert(!hrefs.some((x) => /focus|lesson/.test(x)), `${part}: no Focus links`);
-      if (part !== 'pernah') assert(hrefs.some((x) => x.endsWith('#/play/office/standup_update')), `${part}: links the stand-up update`);
-      assert(/話匠/.test(await page.locator('.kala-hs').innerText()) && /言語/.test(await page.locator('.kala-hs').innerText()), `${part}: the note says the episode opens in Hanashishou's language`);
+      const concept = part === 'bila' ? 'time-dates' : 'tense-aspect';
+      assert(hrefs.every((x) => new URL(x).hash.includes(`&concept=${concept}&back=%23%2Fkala%2Fms%2F${part}`)), `${part}: concept ${concept} and back to this part`);
+      if (part !== 'pernah') assert(hrefs.some((x) => x.includes('#/play/office/standup_update?target=ms')), `${part}: links the stand-up update`);
+      const note = await page.locator('.kala-hs').innerText();
+      assert(/話匠/.test(note) && /確認/.test(note) && /Kata-Kata/.test(note), `${part}: the note says Hanashishou asks before switching and a button comes back`);
     }
     if (part === 'sudah' || part === 'kali') await shot(`${n}-${part}-summary`);
   }

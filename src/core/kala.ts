@@ -704,8 +704,8 @@ export function kalaItem(q: KalaQuestion): string {
  * office/standup_update (ch15) and social/azula_interview (ch14) close on framework present_past_future ("what is done,
  * what is going on, what is next"; "what you do now, what you did before, what you want next"); social/jinx_late_parts
  * (ch17) on present_past_future too (what happened, the new date). No Hanashishou episode teaches frequency, so «Berapa
- * kali?» has none. Focus is English only, so no Focus links. #/play does not set the learnt language yet (no target
- * parameter): the episode opens in whatever language Hanashishou is set to.
+ * kali?» has none. Focus is English only, so no Focus links. Hanashishou's #/play accepts target=ms (it asks before
+ * switching) and from / concept / back (a «← Kata-Kata» chip), SPEC 8.2.
  */
 export const HS_EPISODES: Record<KalaPart, Array<{ pack: string; episode: string; chapter: number }>> = {
   sudah: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'jinx_late_parts', chapter: 17 }],
@@ -716,4 +716,18 @@ export const HS_EPISODES: Record<KalaPart, Array<{ pack: string; episode: string
   bila: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'azula_interview', chapter: 14 }],
 };
 
-export const hsEpisodeUrl = (base: string, pack: string, episode: string) => `${base}#/play/${encodeURIComponent(pack)}/${encodeURIComponent(episode)}`;
+/** The concept whose ladder lists the part's route in content/concepts/concepts.json (the unit test checks it). */
+export const HS_CONCEPT: Record<KalaPart, string> = {
+  sudah: 'tense-aspect',
+  sedang: 'tense-aspect',
+  akan: 'tense-aspect',
+  pernah: 'tense-aspect',
+  kali: 'frequency',
+  bila: 'time-dates',
+};
+
+/** Hanashishou episode link: target=ms, and from / concept / back for the «← Kata-Kata» chip. Pure. */
+export const hsEpisodeUrl = (base: string, pack: string, episode: string, part: KalaPart): string => {
+  const q = new URLSearchParams({ target: 'ms', from: 'katakata', concept: HS_CONCEPT[part], back: `#/kala/ms/${part}` });
+  return `${base}#/play/${encodeURIComponent(pack)}/${encodeURIComponent(episode)}?${q.toString()}`;
+};

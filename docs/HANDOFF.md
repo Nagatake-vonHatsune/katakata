@@ -111,7 +111,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 - Sudah & Selalu, for Sam: the approximate scale (the % ladder and `APPROX` above are Sam's of 4 Dec; the Japanese anchors are drafts); «seminggu» (its own row L-1275 is Ch10;
   the drill rests on «minggu» L-0167 and the rule that se- + a time noun follows its base's chapter); the Japanese drafts in `docs/review/kala-ms-lines.csv`;
   the six `concepts.json` Journal rows (4 Dec) for Sam to write in the sheet.
-  Not built yet: English, Level 2 (tadi, kerap and the rest), drills links on Guru points outside chapters 4 and 6.
+  Hanashishou episode links carry `target=ms&from=katakata&concept=…&back=#/kala/ms/<part>` (SPEC 8.2, 4 Dec; the Japanese note is a draft). Not built yet: English, Level 2 (tadi, kerap and the rest), drills links on Guru points outside chapters 4 and 6.
 
 - Lebih & Paling, for Sam: (1) the name and route: «Lebih & Paling» / `#/banding/ms` (working), or «Lebih & Kurang», or «Perbandingan» (the pack's
   title; no ledger row); routes `#/lebih/ms` or `#/compare/ms` (a rename touches the route, the Guru c06 drills and the tests). (2) The stage checker
@@ -121,7 +121,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
   (Ch6 extension); sebesar, semurah, termahal, terkecil, seluas (no row); laju (Jambatan). (4) Proposed `concepts.json` pointers on comparison ms A1
   (rule 10, not applied): `#/banding/ms`, and `#/banding/ms/lebih`, `kurang`, `sama`, `paling`, `sangat`, `mana`; perhaps `#/banding/ms/sangat` on
   describing ms A1. (5) The Japanese drafts in `docs/review/banding-ms-lines.csv` and the interface strings. Not built: Level 2 (se-/ter- building,
-  berbanding, kedua-dua), English, Hanashishou links (none known).
+  berbanding, kedua-dua), English, Hanashishou links (none known; when one is added, give it target=ms, from, concept, back like `hsEpisodeUrl`).
 
 - Nombor & Masa: all section 4 questions answered and applied. Journal rows 226 and 227 are for Sam to close. Kamus Dewan and the UKM kit still not read from a session.
 

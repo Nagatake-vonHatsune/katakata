@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Sudah & Selalu: Hanashishou episode links use the new hash parameters (4 Dec 2026; Hanashishou SPEC 8.2).** `hsEpisodeUrl(base, pack, episode, part)` (`src/core/kala.ts`, pure, `URLSearchParams`) now adds `target=ms` (Hanashishou asks before switching), `from=katakata`, `concept` (`tense-aspect` for sudah, sedang, akan, pernah; `time-dates` for bila; the unit test reads the part's route in `concepts.json`) and `back=#/kala/ms/<part>` for the «← Kata-Kata» chip. The note under the links (`kala.hs.lang`, en/ja/ms) now says so (Japanese a draft, pending review). Unit test checks every generated `back` against the allowlist; `tests/e2e/kala.cjs` updated. No other Kata-Kata view links to an episode or lesson; Jambatan's word hand-off is unchanged. No concept, rule or ledger change.
+
 - **Lebih & Paling (4 Dec 2026, F8 of the Kata-Kata × Hanashishou concept-ladder plan, Malay only, Level 1).** A drill for comparing (比較, Japanese draft), ⚖️ on Home beside ⏳, route `#/banding/ms[/<part>]`, open from day one; name and route are working choices for Sam.
   - Six parts from Guru chapter 6 (g02 to g06, frames f01 to f07): Lebih … daripada, Kurang … daripada, Sama … dengan (setinggi, semahal), Paling (termurah, terbesar, terbaik), Sangat / Terlalu (… sekali, amat), Yang mana? (Saya pilih …). Generators in `src/core/banding.ts`, every word a core ledger row placed at chapter ≤ 6.
   - Pictures a Japanese learner reads without English: bars with values (RM, m², cm, °C, ★, people) and a gauge with a dashed limit line. An option is right exactly when its claim holds for the picture, so equivalent wordings are never marked wrong.

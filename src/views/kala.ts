@@ -304,7 +304,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart): 
   next();
 }
 
-/** «Next in Hanashishou 話匠»: Malay episodes only (Focus is English only); the link cannot set the learnt language yet. */
+/** «Next in Hanashishou 話匠»: Malay episodes only (Focus is English only); the link asks Hanashishou to switch to Malay (it confirms first) and adds a back button. */
 function hanashishou(part: KalaPart): HTMLElement {
   const eps = HS_EPISODES[part];
   return h(
@@ -314,7 +314,7 @@ function hanashishou(part: KalaPart): HTMLElement {
     eps.length
       ? [
           h('p', { class: 'small' }, t('kala.hs.body')),
-          h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsEpisodeUrl(HANASHISHOU_URL, e.pack, e.episode), target: '_blank', rel: 'noopener', class: 'kala-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`kala.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
+          h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsEpisodeUrl(HANASHISHOU_URL, e.pack, e.episode, part), target: '_blank', rel: 'noopener', class: 'kala-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`kala.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
           h('p', { class: 'small muted' }, t('kala.hs.lang')),
         ]
       : h('p', { class: 'small muted' }, t('kala.hs.none')),
