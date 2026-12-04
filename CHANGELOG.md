@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- **Lebih & Paling (4 Dec 2026, F8 of the Kata-Kata × Hanashishou concept-ladder plan, Malay only, Level 1).** A drill for comparing (比較, Japanese draft), ⚖️ on Home beside ⏳, route `#/banding/ms[/<part>]`, open from day one; name and route are working choices for Sam.
+  - Six parts from Guru chapter 6 (g02 to g06, frames f01 to f07): Lebih … daripada, Kurang … daripada, Sama … dengan (setinggi, semahal), Paling (termurah, terbesar, terbaik), Sangat / Terlalu (… sekali, amat), Yang mana? (Saya pilih …). Generators in `src/core/banding.ts`, every word a core ledger row placed at chapter ≤ 6.
+  - Pictures a Japanese learner reads without English: bars with values (RM, m², cm, °C, ★, people) and a gauge with a dashed limit line. An option is right exactly when its claim holds for the picture, so equivalent wordings are never marked wrong.
+  - Explorer (move the bars or the gauge; the sentence and other true wordings follow), rounds of 8 (read, pick, build with decoys, reply), two charts. Record `state.banding` (migrate, savefile merge, progress-report line), mistakes with game `banding`, a drill button on Sedia Kelas chapter 6.
+  - Teacher mode: `ClassSource {kind:'banding'}`, Explore and Round (8 slides), launcher tab ⚖️ after ⏳; keys unchanged; class runs write nothing.
+  - Guru chapter 6: g02 to g06 carry drill links to the parts. `tools/concepts-check.mjs` and `tools/guru-check.mjs` accept `#/banding/ms[/<part>]`.
+  - Guard: `tests/unit/banding.test.ts` checks all 1,180 generated Malay strings with the stage checker at chapter 6. Review file `docs/review/banding-ms-lines.csv` (`npm run banding:review`). e2e `tests/e2e/banding.cjs`, screenshots `docs/lebih-paling/`.
+  - No ledger row, rule or `content/concepts/` change (proposed pointers are in HANDOFF).
+
+- **First-run deep links survive onboarding (4 Dec 2026).** A new device opening `#/banding/ms/paling` (or any route) goes through onboarding and then opens that route instead of Home (`src/core/route.ts`). Unit and e2e tests.
+
 - **Multilingual ledger, phase P1: the seed (4 Dec 2026; design note v2, Sam's decisions of 4 Dec, Journal 298).** Nothing written to the sheet; the Ledger tab, `malay-ledger.csv`, the existing ledger tools, app code, rules and concepts are unchanged.
   - `tools/ledger/seed_multilingual.py` (`seed`, `extract`, `build`, `check`, `report`, `verify`) writes import-ready CSVs to `content/ledger/seed/`: `senses.csv` 2,398 rows (estimate ≈ 2,150 to 2,350; no merge applied yet), `english.csv` 414 (≈ 400), `japanese.csv` 406 (≈ 405, phase J1 only), `links.csv` 2,950 (≈ 3,000: sense 2,882, register 24, variant 7, false_friend 37), `languages.csv` 3. Headers as the design note's tabs (English with TSL and TOEIC topic after EVP level, blank until P5b); IDs pre-assigned; Changed by «Claude (seed)»; ledger and Hanashishou commits in `SOURCE.json`.
   - Merge rules M1 to M8: M1 and M2 applied, M8 (no sense for Retired rows) applied; M3, M5, M6 and M7 proposed in `seed-review.csv` (798 rows, each with a proposal and an empty «Sam's verdict»); a filled verdict is applied by the next `build`, with IDs kept stable. Register links only for `content/rules/` pairs; the 37 Hanashishou false friends as Links with subtypes; equivalent and partial never stored.

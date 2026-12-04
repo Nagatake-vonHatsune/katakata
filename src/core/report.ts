@@ -46,6 +46,8 @@ export interface TeacherReport {
   nombor?: Record<string, { plays: number; best: number; total: number; last?: string }>;
   /** Sudah & Selalu rounds per language and part (3 Dec 2026). */
   kala?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
+  /** Lebih & Paling rounds per language and part (4 Dec 2026). */
+  banding?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
   /** Next steps, in English (the report shows them in its own language). */
   nextSteps?: string[];
   /** Where the Teacher Desk read it from: the send-to-teacher file, a memory card or a progress report (HTML). */

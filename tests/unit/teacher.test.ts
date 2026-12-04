@@ -285,6 +285,97 @@ describe('Sudah & Selalu in class (4 Dec 2026): ClassSource kala, activities kal
   });
 });
 
+describe('Lebih & Paling in class: ClassSource banding, activities banding and explore', () => {
+  const parts = ['lebih', 'kurang', 'sama', 'paling', 'sangat', 'mana'] as const;
+  const src = (part: (typeof parts)[number]) => ({ kind: 'banding', lang: 'ms', part }) as const;
+
+  it('a part offers its explorer (1 slide) and a round of 8, and nothing else', () => {
+    for (const part of parts) expect(activities(src(part))).toEqual([{ id: 'explore', count: 1 }, { id: 'banding', count: 8 }]);
+  });
+
+  it('the round has 8 question slides of the part; the explorer is one slide with nothing to reveal', () => {
+    for (const part of parts) {
+      const slides = buildSlides(src(part), 'banding');
+      expect(slides).toHaveLength(8);
+      for (const s of slides) {
+        expect(s.kind).toBe('bq');
+        if (s.kind === 'bq') {
+          expect(s.part).toBe(part);
+          expect(['read', 'pick', 'build', 'reply']).toContain(s.q.dir);
+        }
+      }
+      expect(buildSlides(src(part), 'explore')).toEqual([{ kind: 'bexplore', part }]);
+      expect(new ClassRun(buildSlides(src(part), 'explore')).hasAnswer()).toBe(false);
+      expect(buildSlides(src(part), 'kala')).toEqual([]);
+      expect(buildSlides(src(part), 'words')).toEqual([]);
+    }
+  });
+
+  it('the keys work on a round: 1 to 4 choose, Next reveals first, a build question takes tiles', () => {
+    for (const part of parts) {
+      const run = new ClassRun(buildSlides(src(part), 'banding'));
+      let built = 0;
+      for (let i = 0; i < 8; i++) {
+        const s = run.slide as Extract<Slide, { kind: 'bq' }>;
+        expect(run.hasAnswer()).toBe(true);
+        if (s.q.dir === 'build') {
+          expect(optionCount(s)).toBe(s.q.blocks!.length);
+          expect(rightOption(s)).toBeNull();
+          expect(run.choose(1)).toBe(true);
+          expect(run.built).toEqual([0]);
+          built++;
+        } else {
+          expect(optionCount(s)).toBe(s.q.options.length);
+          expect(optionCount(s)).toBeLessThanOrEqual(4);
+          expect(rightOption(s)).toBe(s.q.answer);
+          expect(run.choose(s.q.answer + 1)).toBe(true);
+          expect(run.chosen).toBe(s.q.answer);
+        }
+        expect(run.next()).toBe('revealed');
+        expect(run.choose(1)).toBe(false);
+        expect(run.next()).toBe(i === 7 ? 'end' : 'moved');
+      }
+      expect(run.done).toBe(true);
+      expect(built).toBeGreaterThan(0);
+    }
+  });
+
+  it('a banding class run writes nothing to the learner (rule 9): the saved state, the record state.banding and the mistake log are as before', async () => {
+    const s = st.defaultState();
+    s.banding = { ms: { paling: { plays: 2, best: 6, total: 8, last: '2026-12-01T00:00:00Z' } } };
+    s.mistakes = { log: [{ id: 'banding:ms:paling:Kondo C paling murah.', game: 'banding', answer: 'x', right: 'y', date: '2026-12-01T00:00:00Z' }], counts: { 'banding:ms:paling:Kondo C paling murah.': 1 } };
+    await st.replaceState(s);
+    const before = clone(st.state);
+    const savedBefore = clone(await db.get('state'));
+    st.beginClassRun();
+    for (const part of parts) {
+      for (const act of ['banding', 'explore'] as const) {
+        const run = new ClassRun(buildSlides(src(part), act));
+        for (let i = 0; i < 20 && !run.done; i++) {
+          run.choose(1);
+          run.next();
+          run.next();
+        }
+        expect(run.done).toBe(act === 'banding' || run.index >= 1);
+      }
+    }
+    await st.saveNow(); // a class run never saves
+    st.endClassRun();
+    expect(clone(st.state)).toEqual(before);
+    expect(st.state.banding).toEqual(before.banding);
+    expect(st.state.mistakes).toEqual(before.mistakes);
+    await new Promise((r) => setTimeout(r, 20));
+    expect(await db.get('state')).toEqual(savedBefore);
+  });
+
+  it('the class code has no path to the round\'s record or the mistake log', () => {
+    for (const f of ['src/core/classroom.ts', 'src/views/classroom.ts']) {
+      const code = readFileSync(join(__dirname, '../..', f), 'utf8');
+      expect(code, f).not.toMatch(/logMistake|\bstate\.banding|\bbanding\?\?=|\bupdate\(|from '\.\.?\/(core\/)?(mistakes|savefile|slots)'/);
+    }
+  });
+});
+
 describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () => {
   const dialogue = (n: number) => buildSlides({ kind: 'chapter', chapter: n }, 'dialogue');
   it('every line after the first is a reply step; the first stays a plain line; the slide count is the line count', () => {
