@@ -37,6 +37,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | 📘 Guru (teacher mode): each chapter's class material from Cikgu Sensai (lesson plan, grammar, drills, conversation, listening, reading and writing, tasks, culture, unit test; Stage 1: review, A1 test, scripts, administration sheet, record; a grammar point may carry a «drill on screen» link to the matching app screen), open for every chapter, never touching learner data | `content/guru/`, `src/core/guru.ts`, `src/views/guru.ts`, `tools/guru-check.mjs` |
 | ⏳ Sudah & Selalu (時制と頻度, `#/kala/ms`): when things happen and how often, Malay only, Level 1 (chapter 4 words), open from day one; timeline, week-strip and % ladder explorer, 8-question rounds, Hanashishou episode links; also a teacher-mode tab (⏳, explorer on the TV plus an 8-slide round, nothing written to learner data) | `src/core/kala.ts`, `src/views/kala.ts`, `src/views/kala-charts.ts` |
 | ⚖️ Lebih & Paling (比較, `#/banding/ms`): comparing in Malay (lebih, kurang, sama, paling, sangat, terlalu, yang mana), Malay only, Level 1 (chapter 6 words), open from day one; bars and a gauge you move, 8-question rounds graded by what the picture shows; also a teacher-mode tab (⚖️) and drill links on Guru chapter 6 | `src/core/banding.ts`, `src/views/banding.ts`, `src/views/banding-charts.ts` |
+| 🪜 Concept ladders (`#/konsep`, `#/konsep/<id>`): the 17 concepts of `concepts.json`, one page per concept with a block for Malay and one for English, rungs A1 to C1, each pointer a readable line (Kata-Kata routes and chapter lines open in the app, Hanashishou pointers open Hanashishou with a «← Kata-Kata» chip back to the page, GAP shown as «not yet», English rungs «level not yet verified»); a «See the whole ladder» line on the Sudah & Selalu, Lebih & Paling, Sebab & Kalau and Nombor & Masa hubs; read-only, no teacher mode | `src/core/konsep.ts`, `src/core/pointers.mjs`, `src/views/konsep.ts` |
 | 🔗 Sebab & Kalau (つなぎ言葉, `#/sambung/ms`): joining sentences in Malay (sebelum, selepas, sebab, kerana, tetapi, kemudian, kalau), Malay only, Level 1, each part open from the chapter that teaches it (4, 5, 7); step strips, reasons, 👍/👎 points, routes and condition forks, 8-question rounds graded by what the picture shows; also a teacher-mode tab (🔗), Guru drill links on chapters 4, 5 and 7 and Hanashishou episode links | `src/core/sambung.ts`, `src/views/sambung.ts`, `src/views/sambung-charts.ts` |
 | 💾 Memory cards (savefile), 📄 progress reports (HTML), the mistake log, 👥 student slots (teacher mode) | `src/core/savefile.ts`, `src/core/progressreport.ts`, `src/core/mistakes.ts`, `src/core/slots.ts`, `src/views/memorycard.ts`, `src/views/students.ts` |
 
@@ -94,6 +95,7 @@ affix_tag, note, links[], scene, chapter, image`.
 - **Concept ladders:** `content/concepts/concepts.json` (17 concepts, rungs A1 to C1 in Malay and English, each rung pointers into Kata-Kata or Hanashishou or an explicit GAP;
   format `content/schema/concepts.schema.json`), the pinned Hanashishou index `content/concepts/hanashishou-index.json` (`npm run concepts:index`) and the generated table
   [docs/concepts.md](docs/concepts.md) (`npm run concepts:doc`). `npm run content:check` resolves every pointer. Changes need Sam's agreement (see [AGENTS.md](AGENTS.md)).
+  The pointer grammar, parser and resolver are one pure module, `src/core/pointers.mjs`, shared by the check and by the `#/konsep` screens (`src/core/konsep.ts`, `src/views/konsep.ts`).
 - Recorded audio (plan B for phones without a Malay voice): `public/audio/ms/<card-id>.mp3`
 
 **All Japanese text (glosses, frame meanings, scene titles, interface) is a Claude draft and needs a native check before students see it. The Malay interface (`i18n/ms.json`) and the v3/v4 scenes are Claude drafts too.**
@@ -118,6 +120,7 @@ node tests/e2e/kala.cjs    # Sudah & Selalu, four themes (screenshots to docs/su
 node tests/e2e/teacher.cjs # teacher mode, incl. the ⏳ Sudah & Selalu, ⚖️ Lebih & Paling and 🔗 Sebab & Kalau tabs (screenshots to docs/teacher-mode/ and docs/sudah-selalu/)
 node tests/e2e/banding.cjs # Lebih & Paling and the first-run deep link (screenshots to docs/lebih-paling/)
 node tests/e2e/sambung.cjs # Sebab & Kalau (screenshots to docs/sebab-kalau/)
+node tests/e2e/konsep.cjs  # concept ladder screens and the hub links, three interface languages (screenshots to docs/konsep/)
 node tests/e2e/cards.cjs   # memory cards, slots, reports, Teacher Desk (screenshots to docs/teacher-mode/cards/)
 node tests/e2e/guru.cjs    # the Guru area: phone and TV, keys, answers, no learner data touched (screenshots to docs/guru/)
 node tests/e2e/stretch.cjs # 🔥 checkpoints, the 60 % dialogue rule, ⚡ soon, every ⚡ stage (screenshots to docs/stretch-stage/)

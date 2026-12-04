@@ -17,6 +17,7 @@ import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { chartContent, PART_CHART, shownPicture, type SambungChart } from './sambung-charts';
 import { topBar } from './widgets';
+import { ladderLinks } from './konsep';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -93,6 +94,7 @@ export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?:
         h('h3', null, t('nm.charts')),
         h('div', { class: 'row' }, (['order', 'join'] as SambungChart[]).map((c) => button('📊 ' + t('sambung.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small sambung-chart-open'))),
       ),
+      ladderLinks('sambung'),
       voiceNote(),
     ),
   );

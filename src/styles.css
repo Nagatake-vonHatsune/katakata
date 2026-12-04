@@ -3397,3 +3397,20 @@ body[data-class-run] .teacher-strip {
     display: revert !important;
   }
 }
+
+/* Concept ladders (src/views/konsep.ts): the list, one block per language, rungs A1 to C1, the hub «See the whole ladder» line. Theme variables only. */
+.konsep-item .li-title { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.konsep-draft { background: var(--surface-2); color: var(--muted); }
+.konsep-unverified { align-self: flex-start; background: var(--surface-2); color: var(--muted); }
+.konsep-block-title { margin: 0 0 8px; font-size: 1.1rem; }
+.konsep-ladder { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.konsep-rung { display: grid; grid-template-columns: 3rem 1fr; gap: 10px; padding: 10px 0; border-top: 1.5px solid var(--line); }
+.konsep-rung:first-child { border-top: 0; }
+.konsep-level { font-weight: 800; color: var(--brand); }
+.konsep-rung-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.konsep-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.konsep-line { overflow-wrap: anywhere; }
+.konsep-line a { font-weight: 700; }
+.konsep-gap { margin: 0; font-style: italic; }
+.konsep-hub-link { margin: 4px 0; }
+.konsep-hub-link a { font-weight: 700; }

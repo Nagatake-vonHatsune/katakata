@@ -1,0 +1,235 @@
+// Concept ladders on screen (#/konsep and #/konsep/<id>): the model behind the screens, as pure functions.
+// Data: content/concepts/concepts.json (read-only here; changes to it need Sam, AGENTS.md rule 10). Each pointer is parsed by
+// src/core/pointers.mjs, the module tools/concepts-check.mjs resolves them with, so what the screen links to is what the check proved exists.
+// Nothing here reads or writes learner data.
+import conceptsJson from '../../content/concepts/concepts.json';
+import { tIn, type Lang } from './i18n';
+import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
+
+export type RungLang = 'ms' | 'en';
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+
+export interface Concept {
+  id: string;
+  name: { en: string; ja: string };
+  ja_review: 'pending' | 'reviewed';
+  langs: RungLang[];
+  rungs: Partial<Record<RungLang, Record<Level, string[]>>>;
+  level_check?: { en?: Partial<Record<Level, string>> };
+}
+
+export const LEVEL_LIST = LEVELS as Level[];
+export const CONCEPTS: Concept[] = (conceptsJson as unknown as { concepts: Concept[] }).concepts;
+export const conceptById = (id: string | undefined): Concept | undefined => CONCEPTS.find((c) => c.id === id);
+
+/** The concept's name in the interface language. Only en and ja exist; the Malay interface shows the English name. */
+export const conceptName = (c: Concept, ui: Lang): string => (ui === 'ja' ? c.name.ja : c.name.en);
+/** A Japanese name is a draft until a native speaker has reviewed it. */
+export const isDraftName = (c: Concept, ui: Lang): boolean => ui === 'ja' && c.ja_review === 'pending';
+
+// ---------------------------------------------------------------- Hanashishou links
+
+/**
+ * The only Kata-Kata route a Hanashishou return chip is sent to from here. Hanashishou's own allowlist (src/app/links.ts `safeBack`, SPEC 8.2)
+ * accepts `^#/konsep(/[A-Za-z0-9_-]{1,40}){1,2}$`; a `back` that fails it would simply get no chip, so we never build one.
+ */
+export const BACK_KONSEP = /^#\/konsep(\/[A-Za-z0-9_-]{1,40}){1,2}$/;
+/** Hanashishou's concept parameter (src/app/links.ts `CONCEPT`). */
+const CONCEPT_OK = /^[a-z0-9][a-z0-9-]{0,40}$/;
+
+/** The return route for a concept page. */
+export const konsepBack = (conceptId: string): string => `#/konsep/${conceptId}`;
+
+const enc = encodeURIComponent;
+
+/**
+ * Where a Hanashishou pointer opens, with the return chip parameters: `from=katakata&concept=<id>&back=#/konsep/<id>` (SPEC 8.2), or null when the
+ * pointer has no screen there (ladder features `lf:`, frameworks `fw:`, and every Kata-Kata pointer). Pure; `base` is Hanashishou's address with a
+ * trailing slash. The query is built with URLSearchParams, so `#` and `/` in `back` are percent-encoded and Hanashishou decodes them.
+ *   focus:pack/topic@band  →  #/focus/<pack>?mode=<band>&topic=<topic>      (grammar round; no mode or topic when the pointer has none)
+ *   lesson:id              →  #/focus/lesson/<id>?target=en                 (lessons are English)
+ *   talk:id / email:id     →  #/focus/talk/<id> / #/focus/emails/<id>       (the packs are `talk` and `emails`)
+ *   ep:pack/episode        →  #/play/<pack>/<episode>?target=<rung language>
+ */
+export function hsLink(p: Pointer, rungLang: RungLang, conceptId: string, base: string): string | null {
+  const back = konsepBack(conceptId);
+  if (!BACK_KONSEP.test(back) || !CONCEPT_OK.test(conceptId)) return null;
+  const q = new URLSearchParams();
+  let path: string;
+  switch (p.kind) {
+    case 'focus':
+      path = `/focus/${enc(p.pack)}`;
+      if (p.band) q.set('mode', String(p.band));
+      if (p.topic) q.set('topic', p.topic);
+      break;
+    case 'lesson':
+      path = `/focus/lesson/${enc(p.id)}`;
+      q.set('target', 'en');
+      break;
+    case 'talk':
+      path = `/focus/talk/${enc(p.id)}`;
+      break;
+    case 'email':
+      path = `/focus/emails/${enc(p.id)}`;
+      break;
+    case 'episode':
+      path = `/play/${enc(p.pack)}/${enc(p.episode)}`;
+      q.set('target', rungLang);
+      break;
+    default:
+      return null;
+  }
+  q.set('from', 'katakata');
+  q.set('concept', conceptId);
+  q.set('back', back);
+  return `${base}#${path}?${q.toString()}`;
+}
+
+// ---------------------------------------------------------------- the lines of a rung
+
+/** One pointer as a readable line. `app` is a Kata-Kata route without «#/»; `hs` an absolute Hanashishou address; neither: text only. */
+export interface LineView {
+  ptr: string;
+  label: string;
+  app?: string;
+  hs?: string;
+  /** Why a line has no link (a Hanashishou ladder feature or framework has no page). */
+  note?: string;
+}
+export interface RungView {
+  level: Level;
+  gap: boolean;
+  /** English rungs only: the level comes from Hanashishou's bands and is not checked against the English Grammar Profile yet. */
+  unverified: boolean;
+  lines: LineView[];
+}
+export interface BlockView {
+  lang: RungLang;
+  rungs: RungView[];
+}
+export interface ConceptView {
+  id: string;
+  name: string;
+  draft: boolean;
+  blocks: BlockView[];
+}
+
+/** The drills, as the route's first segment: their product title, icon and the key of a part's description. */
+const DRILL: Record<string, { title: string; icon: string; part: (arg: string | undefined, sub: string | undefined) => string | null }> = {
+  kala: { title: 'kala.title', icon: '⏳', part: (_a, s) => (s ? `kala.part.${s}` : null) },
+  nombor: { title: 'nm.title', icon: '🔢', part: (a) => (a ? `nm.part.${a}` : null) },
+  banding: { title: 'banding.title', icon: '⚖️', part: (_a, s) => (s ? `banding.part.${s}` : null) },
+  sambung: { title: 'sambung.title', icon: '🔗', part: (_a, s) => (s ? `sambung.part.${s}` : null) },
+};
+
+const words = (id: string) => id.replace(/[_-]/g, ' ');
+
+function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept, ui: Lang, hsBase: string): LineView {
+  const tt = (key: string, params: Record<string, string | number> = {}) => tIn(ui, key, params);
+  const chapter = (n: number) => tt('common.chapter', { n });
+  const range = (one: string, many: string, from: number, to: number) => (from === to ? tt(one, { a: from }) : tt(many, { a: from, b: to }));
+  if (!p || p.kind === 'gap') return { ptr, label: ptr };
+  switch (p.kind) {
+    case 'frame':
+      return {
+        ptr,
+        app: p.stage ? `sedia/${p.chapter}/x` : `sedia/${p.chapter}`,
+        label: [chapter(p.chapter), p.stage ? tt('konsep.stage') : null, range('konsep.frame', 'konsep.frames', p.from, p.to)].filter(Boolean).join(' · '),
+      };
+    case 'guru':
+      return {
+        ptr,
+        app: p.stage ? `sedia/${p.chapter}/x` : `sedia/${p.chapter}`,
+        label: [chapter(p.chapter), range('konsep.guru', 'konsep.gurus', p.from, p.to)].join(' · '),
+      };
+    case 'stretch':
+      return { ptr, app: `sedia/${p.chapter}/x`, label: [chapter(p.chapter), tt('konsep.stage')].join(' · ') };
+    case 'route': {
+      const app = ptr.slice(2);
+      const drill = DRILL[p.route];
+      if (drill) {
+        const part = drill.part(p.arg, p.sub);
+        return { ptr, app, label: [`${drill.icon} ${tt(drill.title)}`, part ? tt(part) : null].filter(Boolean).join(' · ') };
+      }
+      if (p.route === 'sedia' && p.arg) return { ptr, app, label: [chapter(Number(p.arg)), p.sub === 'x' ? tt('konsep.stage') : null].filter(Boolean).join(' · ') };
+      return { ptr, app, label: ptr };
+    }
+    default: {
+      // Hanashishou
+      const band = p.kind !== 'episode' && p.kind !== 'framework' && p.band ? tt('konsep.band', { n: p.band }) : null;
+      const what = tt(`konsep.hs.${p.kind}`);
+      let name: string;
+      if (p.kind === 'focus') name = [p.pack, p.topic].filter(Boolean).map((x) => words(x as string)).join(' · ');
+      else if (p.kind === 'episode') name = `${words(p.pack)} · ${words(p.episode)}`;
+      else if (p.kind === 'feature') name = p.id === '*' ? tt('konsep.hs.any') : words(p.id);
+      else name = words(p.id);
+      const label = ['Hanashishou', what, name, band].filter(Boolean).join(' · ');
+      const hs = hsLink(p, rungLang, c.id, hsBase);
+      return hs ? { ptr, hs, label } : { ptr, label, note: tt('konsep.no_page') };
+    }
+  }
+}
+
+/** The whole ladder of one concept for the interface language `ui`. `hsBase` is Hanashishou's address (HANASHISHOU_URL). */
+export function conceptView(c: Concept, ui: Lang, hsBase: string): ConceptView {
+  const blocks: BlockView[] = c.langs.map((lang) => ({
+    lang,
+    rungs: LEVEL_LIST.map((level) => {
+      const ptrs = c.rungs[lang]?.[level] ?? ['GAP'];
+      const gap = ptrs.length === 1 && ptrs[0] === 'GAP';
+      return {
+        level,
+        gap,
+        unverified: lang === 'en' && c.level_check?.en?.[level] === 'unverified_egp',
+        lines: gap ? [] : ptrs.map((ptr) => lineFor(ptr, parsePointer(ptr), lang, c, ui, hsBase)),
+      };
+    }),
+  }));
+  return { id: c.id, name: conceptName(c, ui), draft: isDraftName(c, ui), blocks };
+}
+
+export interface IndexItem {
+  id: string;
+  name: string;
+  draft: boolean;
+  langs: RungLang[];
+  /** Rungs with at least one pointer, out of every rung of every language the concept covers. */
+  practised: number;
+  total: number;
+}
+
+/** The list on #/konsep. */
+export function conceptIndex(ui: Lang): IndexItem[] {
+  return CONCEPTS.map((c) => {
+    const rungs = c.langs.flatMap((lang) => LEVEL_LIST.map((lv) => c.rungs[lang]?.[lv] ?? ['GAP']));
+    return {
+      id: c.id,
+      name: conceptName(c, ui),
+      draft: isDraftName(c, ui),
+      langs: c.langs,
+      practised: rungs.filter((r) => !(r.length === 1 && r[0] === 'GAP')).length,
+      total: rungs.length,
+    };
+  });
+}
+
+// ---------------------------------------------------------------- drill hubs
+
+export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung';
+/** The route a hub lives at, without «#/»: a concept lists the drill when one of its Malay pointers is this route or sits under it. */
+export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms' };
+/**
+ * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling
+ * and Sebab & Kalau have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.
+ */
+export const HUB_FALLBACK: Partial<Record<Hub, string[]>> = { banding: ['comparison'], sambung: ['linking'] };
+
+/** The concepts whose Malay ladders list this drill's route (a pointer equal to it or under it), in list order; the fallback when none does. */
+export function hubConcepts(hub: Hub): Concept[] {
+  const base = `#/${HUB_ROUTE[hub]}`;
+  const listed = CONCEPTS.filter((c) =>
+    Object.values(c.rungs.ms ?? {}).some((rung) => rung.some((ptr) => ptr === base || ptr.startsWith(base + '/'))),
+  );
+  if (listed.length) return listed;
+  return (HUB_FALLBACK[hub] ?? []).map((id) => conceptById(id)).filter((c): c is Concept => !!c);
+}

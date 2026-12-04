@@ -14,6 +14,7 @@ import {
   reels, skyStrip, weekStrip,
 } from './nombor-charts';
 import { topBar } from './widgets';
+import { ladderLinks } from './konsep';
 import { logMistake, nomborItem, shownLabel } from '../core/mistakes';
 import { update } from '../core/state';
 
@@ -93,6 +94,7 @@ export function renderNombor(root: HTMLElement, go: (r: string) => void, arg?: s
           (['nombor', 'masa', 'bulan'] as PartId[]).map((p) => button(t('nm.chart.' + PART_CHART[p]), () => openChart(p), 'btn btn-ghost btn-small')),
         ),
       ),
+      ladderLinks('nombor'),
     ),
   );
 }

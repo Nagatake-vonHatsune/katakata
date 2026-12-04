@@ -15,6 +15,7 @@ import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { chartContent, itemLabel, shownPicture, type BandingChart } from './banding-charts';
 import { topBar } from './widgets';
+import { ladderLinks } from './konsep';
 
 const PART_CHART: Record<BandingPart, BandingChart> = { lebih: 'compare', kurang: 'compare', sama: 'compare', paling: 'compare', sangat: 'degree', mana: 'compare' };
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -85,6 +86,7 @@ export function renderBanding(root: HTMLElement, go: (r: string) => void, lang?:
         h('h3', null, t('nm.charts')),
         h('div', { class: 'row' }, (['compare', 'degree'] as BandingChart[]).map((c) => button('📊 ' + t('banding.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small banding-chart-open'))),
       ),
+      ladderLinks('banding'),
       voiceNote(),
     ),
   );
