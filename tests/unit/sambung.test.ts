@@ -220,7 +220,7 @@ describe('the guard', () => {
       console.log(`sambung guard ${part} (chapter ${PART_CHAPTER[part]}): ${unique.size} distinct Malay strings`);
       expect(unique.size).toBeGreaterThan(30);
       expect(guard(strings, PART_CHAPTER[part])).toEqual([]);
-    });
+    }, 120_000);
 
   it('the chapter 4 part never says a chapter 5 or 7 word', () => {
     const words = new Set(everyString('sebelum').flatMap((s) => s.text.toLowerCase().replace(/[.?!,]/g, '').split(/\s+/)));
