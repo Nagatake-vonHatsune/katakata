@@ -512,10 +512,19 @@ class Seed:
         self.concept_ids = {c["id"] for c in json.loads(CONCEPTS.read_text(encoding="utf-8"))["concepts"]}
         self.hs = json.loads(HS_INPUT.read_text(encoding="utf-8"))
         self.hs7 = self.hs["commit"][:7]
-        try:
-            self.ledger_commit = git(["log", "-1", "--format=%H", "--", str(LEDGER.relative_to(ROOT))], ROOT)
-        except (subprocess.CalledProcessError, FileNotFoundError):
-            self.ledger_commit = ""
+        # The ledger commit comes from the committed SOURCE.json while the snapshot is unchanged, so `build` needs no git
+        # history (CI checks out with fetch-depth 1). git log is asked only when the snapshot has changed since the seed.
+        self.ledger_commit = ""
+        pinned = SEED_DIR / "SOURCE.json"
+        if pinned.exists():
+            led = json.loads(pinned.read_text(encoding="utf-8")).get("ledger", {})
+            if led.get("blob") == git_blob(self.ledger_bytes):
+                self.ledger_commit = led.get("commit", "")
+        if not self.ledger_commit:
+            try:
+                self.ledger_commit = git(["log", "-1", "--format=%H", "--", str(LEDGER.relative_to(ROOT))], ROOT)
+            except (subprocess.CalledProcessError, FileNotFoundError):
+                self.ledger_commit = ""
         self.l7 = self.ledger_commit[:7] or git_blob(self.ledger_bytes)[:7]
         self.verdicts = {}
         review = Path(review)
