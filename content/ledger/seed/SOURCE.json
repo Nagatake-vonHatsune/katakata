@@ -1,0 +1,45 @@
+{
+ "made_by": "python3 -I tools/ledger/seed_multilingual.py build",
+ "design": "Multilingual ledger: design note v2 (4 Dec 2026), phase P1; Sam's decisions of 4 Dec 2026 (Journal 298)",
+ "seed_date": "2026-12-04",
+ "ledger": {
+  "path": "content/ledger/malay-ledger.csv",
+  "commit": "cd4eb357ffcfcd6844cb81f31445b46ff3a1a609",
+  "blob": "a210154dd03640d091831f2f3e7d8d32c1ccfef8"
+ },
+ "hanashishou": {
+  "source": "hanashishou@0c6cef2805adb5b603152eddb602167c666a24d7",
+  "commit": "0c6cef2805adb5b603152eddb602167c666a24d7",
+  "input": "content/ledger/seed/hanashishou-input.json",
+  "input_blob": "ce876ea4df73ded57479f08ece29c9e669f82ee6"
+ },
+ "rules_blob": "df2600d59629dc763927c886293c70556c40a11b",
+ "concepts_blob": "216e7aa25708ae364aa544b8cb56467e68fdf675",
+ "review_verdicts": 0,
+ "files": {
+  "english.csv": {
+   "rows": 414,
+   "blob": "7452d9d771441c811af4050470d01b8762f32dc3"
+  },
+  "japanese.csv": {
+   "rows": 406,
+   "blob": "b301ec58f09ca894ed4fdca844f5d4167d415e6d"
+  },
+  "languages.csv": {
+   "rows": 3,
+   "blob": "a326ee4784f1d17a8a6916150de891f04c96f5f6"
+  },
+  "links.csv": {
+   "rows": 2950,
+   "blob": "96e6161979b707d393bf2940d84a96d405552f9e"
+  },
+  "seed-review.csv": {
+   "rows": 798,
+   "blob": "35598fbe928ddde89ea0142eec4c97f82eff0e7e"
+  },
+  "senses.csv": {
+   "rows": 2398,
+   "blob": "e18c84929a7f32b17bea257d3545f53329939f52"
+  }
+ }
+}
