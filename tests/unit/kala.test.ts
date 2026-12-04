@@ -1,0 +1,372 @@
+// Sudah & Selalu (src/core/kala.ts): the word lists against the ledger, the guard (every Malay string the generators can
+// produce runs the stage checker at chapter 4, malaysian-form included, and must come out clean), the rounds, the
+// frequency rule (rounds grade exact counts only), the learner record, and the review file docs/review/kala-ms-lines.csv.
+//
+// Remake the review file after a change to the generators: KALA_REVIEW_WRITE=1 npx vitest run tests/unit/kala.test.ts
+import { readFileSync, writeFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { Checker, isExtensionPlace, loadLedger, placedChapter } from '../../tools/stage-rules.mjs';
+import en from '../../i18n/en.json';
+import ja from '../../i18n/ja.json';
+import msUi from '../../i18n/ms.json';
+import hsIndex from '../../content/concepts/hanashishou-index.json';
+import { accepted, indonesianForms } from '../../src/core/nombor';
+import {
+  ACTIVITIES, activitiesFor, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_EPISODES, KALA_CHAPTER,
+  KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, listed, PART_FORMS, partSentences, questionStrings, round, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
+  type Rng,
+} from '../../src/core/kala';
+import * as st from '../../src/core/state';
+import { mergeStates } from '../../src/core/savefile';
+import { buildReportHtml } from '../../src/core/progressreport';
+import type { AppState } from '../../src/core/types';
+
+function seeded(seed: number): Rng {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const ledger = loadLedger() as Array<Record<string, string>>;
+const byId = new Map(ledger.map((r) => [r.ID, r]));
+const corePlaced = (id: string) => {
+  const r = byId.get(id)!;
+  return isExtensionPlace(r['Kata-Kata place']) ? null : placedChapter(r['Kata-Kata place']);
+};
+
+/** A Malay string as the drill shows it: the text, and the label it carries on screen (spoken forms are labelled). */
+interface Shown { text: string; label?: string }
+
+/** Every Malay string the drill can show or speak, in teaching order (a standard form before its labelled spoken form). */
+function everyString(): Shown[] {
+  const out: Shown[] = [];
+  const reading = (r: { text: string; variants: Array<{ text: string; label: string }> }) => {
+    out.push({ text: r.text });
+    for (const v of r.variants) out.push({ text: v.text, label: v.label });
+  };
+  for (const s of allSentences()) reading(s.reading);
+  for (const e of allExchanges()) {
+    out.push({ text: e.question.ms });
+    for (const o of e.options) out.push({ text: o });
+    reading(e.answer);
+  }
+  for (const a of activitiesFor('kali'))
+    for (const s of subjectsFor(a))
+      for (let n = 0; n <= 7; n++) {
+        const x = approxSentence(n, s.id, a.id);
+        if (x) out.push({ text: x.text });
+      }
+  for (const w of DECOY_WORDS) out.push({ text: w });
+  for (const p of KALA_PARTS) out.push({ text: KALA_PART_MS[p] });
+  // The explorer's form buttons («akan … esok», «belum pernah»): the words of the forms and time words.
+  for (const w of ['sudah', 'belum', 'sedang', 'masih', 'akan', 'pernah', 'belum pernah', 'baru', ...Object.keys(WHEN)]) out.push({ text: w });
+  return out;
+}
+
+/** The guard: the stage checker at chapter 4 (every check, malaysian-form included) plus Nombor & Masa's own Indonesian list. */
+function guard(strings: Shown[]): string[] {
+  const checker = new Checker();
+  const segments = strings.map((s, i) => ({
+    unit: 'kala-ms',
+    chapter: KALA_CHAPTER,
+    source: `kala|${i}`,
+    text: s.text,
+    // On screen a spoken form carries its label («Spoken» / 話し言葉), as the chapter 4 card «sudah / dah» does.
+    source_text: s.label === 'spoken' ? `Spoken: ${s.text}` : s.text,
+    kind: 'model',
+  }));
+  const r = checker.inspect(segments);
+  const found = [
+    ...Object.values(r.violations as Record<string, { check: string; term: string; reasons: string[] }>).map((v) => `${v.check}: ${v.term} (${v.reasons.join(' ')})`),
+    ...Object.values(r.ledger_gaps as Record<string, { term: string }>).map((v) => `ledger gap: ${v.term}`),
+  ];
+  // Nombor & Masa's list reads «minggu» as the Indonesian name for Sunday (Malaysian: Ahad). Here «minggu depan» is
+  // "next week", standard Malaysian (L-0167 + L-0173), so only that phrase is set aside; «hari Minggu» is still caught.
+  for (const s of strings) for (const f of indonesianForms(s.text.replace(/\bminggu depan\b/gi, ''))) found.push(`indonesian: ${s.text}: ${f}`);
+  return found;
+}
+
+describe('word lists', () => {
+  it('every ledger ID exists, its Malay is the word, and it is placed at chapter 4 or earlier (core, not extension)', () => {
+    const ids: Array<[string, string]> = [
+      ...SUBJECTS.map((s) => [s.ledger, s.ms] as [string, string]),
+      [AWAK.ledger, AWAK.ms],
+      ...ACTIVITIES.flatMap((a) => a.ledger.map((id) => [id, ''] as [string, string])),
+      ...Object.entries(WHEN).flatMap(([w, x]) => x.ledger.map((id) => [id, x.ledger.length === 1 ? w : ''] as [string, string])),
+      ...Object.entries(WORDS).flatMap(([w, list]) => list.map((id) => [id, w === 'seminggu' ? 'minggu' : w] as [string, string])),
+    ];
+    for (const [id, word] of ids) {
+      const row = byId.get(id);
+      expect(row, id).toBeTruthy();
+      expect(row!['Review status']).not.toBe('Retired');
+      if (word) expect(row!.Malay.toLowerCase().split('/').map((x) => x.trim()), id).toContain(word.toLowerCase());
+      const ch = corePlaced(id);
+      expect(ch, `${id} ${row!.Malay} ${row!['Kata-Kata place']}`).not.toBeNull();
+      expect(ch!).toBeLessThanOrEqual(KALA_CHAPTER);
+    }
+    // Every word of every activity phrase has its row listed.
+    for (const a of ACTIVITIES) {
+      const words = a.ledger.flatMap((id) => byId.get(id)!.Malay.toLowerCase().split('/').map((x) => x.trim()));
+      for (const w of a.ms.toLowerCase().split(' ')) expect(words, `${a.id}: ${w}`).toContain(w);
+    }
+  });
+
+  it('«seminggu»: its own row L-1275 is Ch10, so the drill rests on minggu (L-0167, Ch4) and the se- + time noun rule', () => {
+    expect(placedChapter(byId.get('L-1275')!['Kata-Kata place'])).toBe(10);
+    expect(corePlaced('L-0167')).toBe(4);
+    const rules = JSON.parse(readFileSync(new URL('../../content/rules/stage-rules.json', import.meta.url), 'utf8'));
+    expect(JSON.stringify(rules)).toContain("Time nouns (seminggu) follow their base's chapter (4)");
+  });
+
+  it('words left out of Level 1 really are later or missing in the ledger (the report lists them)', () => {
+    const forms = (w: string) => ledger.filter((r) => r.Malay.toLowerCase().split('/').map((x) => x.trim()).includes(w));
+    // tadi: Ch9 (the plan puts it at Level 2); kekerapan, kala, sering, telah: no row.
+    expect(forms('tadi').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([9]);
+    for (const w of ['kekerapan', 'kala', 'sering', 'telah']) expect(forms(w), w).toEqual([]);
+    // kerap (the plan's ⚡ 4 word) is a «Ch4 (extension)» row: not core chapter 4.
+    expect(forms('kerap').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
+  });
+});
+
+describe('the guard', () => {
+  const strings = everyString();
+
+  it('every generated Malay string passes the stage checker at chapter 4 and the Malaysian-form checks', () => {
+    const unique = new Set(strings.map((s) => s.text));
+    console.log(`kala guard: ${unique.size} distinct Malay strings (${strings.length} in teaching order)`);
+    expect(unique.size).toBeGreaterThan(700);
+    expect(guard(strings)).toEqual([]);
+  });
+
+  it('fails on a blocked word: a later chapter, an affix, no ledger row, an Indonesian form, an unlabelled spoken form', () => {
+    const blocked: Array<[string, RegExp]> = [
+      ['Saya minum kopi setiap hari.', /ledger: kopi/],
+      ['Saya pergi ke pejabat.', /ledger: ke\b/],
+      ['Dia bekerja dua kali seminggu.', /affix: bekerja/],
+      ['Saya makan durian.', /ledger gap: durian/],
+      ['Saya telah makan.', /ledger gap: telah/],
+      ['Dia sering main golf.', /ledger gap: sering/],
+      ['Saya tadi makan.', /ledger: tadi/],
+      ['Dia main golf hari Minggu.', /malaysian-form|indonesian/],
+    ];
+    for (const [text, re] of blocked) expect(guard([{ text }]).join('\n'), text).toMatch(re);
+    // «dah» with no standard form before it and no Spoken label: the register check stops it.
+    expect(guard([{ text: 'Saya dah makan.' }]).join('\n')).toMatch(/register: dah/);
+    // The same line after «sudah» and with its label passes, as the drill shows it.
+    expect(guard([{ text: 'Saya sudah makan.' }, { text: 'Saya dah makan.', label: 'spoken' }])).toEqual([]);
+  });
+
+  it('the guard is complete: every string a round shows is in the enumerated set', () => {
+    const known = new Set(strings.map((s) => s.text));
+    // Build tiles are single words: each must be a word of an enumerated string (so the guard has read it).
+    const knownWords = new Set(strings.flatMap((s) => s.text.toLowerCase().replace(/[.?!,]/g, '').split(/\s+/)));
+    const rng = seeded(42);
+    for (const p of KALA_PARTS)
+      for (let k = 0; k < 150; k++)
+        for (const q of round(p, rng)) {
+          for (const t of q.blocks ?? []) expect(knownWords.has(t.toLowerCase()), `${p} tile: ${t}`).toBe(true);
+          for (const s of questionStrings(q)) if (!q.blocks || s !== q.blocks.join(' ')) expect(known.has(s), `${p}: ${s}`).toBe(true);
+        }
+  });
+});
+
+describe('sentences', () => {
+  it('standard forms first: «dah» and «tengah» are only ever a labelled spoken variant, never required', () => {
+    for (const s of allSentences()) {
+      expect(s.reading.text).not.toMatch(/\b(dah|tengah)\b/);
+      for (const v of s.reading.variants) if (/\b(dah|tengah)\b/.test(v.text)) expect(v.label).toBe('spoken');
+    }
+    for (const e of allExchanges()) expect(e.answer.text).not.toMatch(/\bdah\b/i);
+  });
+
+  it('the verb never changes: the same activity phrase appears in every form', () => {
+    for (const s of allSentences()) expect(s.reading.text).toContain(ACTIVITIES.find((a) => a.id === s.act)!.ms);
+  });
+
+  it('every sentence has an English and a Japanese meaning (Japanese is a draft)', () => {
+    expect(KALA_JA_REVIEW).toBe('pending');
+    for (const s of allSentences()) {
+      expect(s.en).toMatch(/^[A-Z].*\.$/);
+      expect(s.ja).toMatch(/。$/);
+      expect(`${s.en} ${s.ja}`).not.toMatch(/undefined|\{/);
+    }
+  });
+
+  it('counts per part', () => {
+    const n = Object.fromEntries(KALA_PARTS.map((p) => [p, partSentences(p).length]));
+    expect(Object.values(n).every((x) => x > 30)).toBe(true);
+    expect(allSentences().length).toBe(Object.values(n).reduce((a, b) => a + b, 0));
+  });
+});
+
+describe('rounds', () => {
+  it('8 questions per part; the answer is right; options differ; build tiles hold the sentence; replies where a part has them', () => {
+    const rng = seeded(7);
+    for (const p of KALA_PARTS)
+      for (let k = 0; k < 60; k++) {
+        const qs = round(p, rng);
+        expect(qs).toHaveLength(8);
+        for (const q of qs) {
+          if (q.dir === 'build') {
+            expect(buildMatches(q, q.tilesAnswer!)).toBe(true);
+            for (const w of q.tilesAnswer!) expect(q.blocks).toContain(w);
+            expect(q.blocks!.length).toBe(q.tilesAnswer!.length + 2);
+            continue;
+          }
+          expect(q.options.length).toBeGreaterThanOrEqual(3);
+          expect(new Set(q.options.map((o) => JSON.stringify(o))).size).toBe(q.options.length);
+          const right = q.options[q.answer];
+          if (q.dir === 'pick') expect(right).toEqual(q.shown.kind === 'ms' ? expect.anything() : q.shown);
+          else expect(right).toEqual({ kind: 'ms', text: q.reading.text });
+          // No wrong option is also an accepted form of the answer.
+          const ok = new Set(accepted(q.reading));
+          q.options.forEach((o, i) => i !== q.answer && o.kind === 'ms' && expect(ok.has(o.text)).toBe(false));
+        }
+        if (['sudah', 'akan', 'kali', 'bila'].includes(p)) expect(qs.some((q) => q.dir === 'reply')).toBe(true);
+      }
+  });
+
+  it('frequency rounds grade exact counts only: setiap hari, tidak pernah, sekali / X kali seminggu (Sam, 3 Dec 2026)', () => {
+    const rng = seeded(11);
+    const approxWords = /\b(selalu|biasanya|kadang-kadang|jarang)\b/;
+    const exact = /((^|\s)tidak pernah[ .]|(setiap hari|sekali seminggu|seminggu sekali|(dua|tiga|empat|lima|enam) kali seminggu)\.$)/i;
+    for (let k = 0; k < 200; k++)
+      for (const q of round('kali', rng)) {
+        for (const s of questionStrings(q)) expect(s).not.toMatch(approxWords);
+        expect(q.reading.text).toMatch(exact);
+      }
+    // The approximate words appear only in the explorer's label, never as an accepted answer.
+    for (const s of partSentences('kali')) for (const a of accepted(s.reading)) expect(a).not.toMatch(approxWords);
+    expect(Object.values(APPROX).filter(Boolean).sort()).toEqual(['biasanya', 'biasanya', 'jarang', 'kadang-kadang', 'kadang-kadang', 'selalu', 'selalu']);
+  });
+
+  it('pictures never repeat between the right option and a wrong one, and confusable forms are never rivals', () => {
+    const rng = seeded(3);
+    for (const p of KALA_PARTS)
+      for (let k = 0; k < 80; k++)
+        for (const q of round(p, rng)) {
+          if (q.dir !== 'read') continue;
+          const texts = q.options.map((o) => (o.kind === 'ms' ? o.text : ''));
+          const has = (re: RegExp) => texts.some((x) => re.test(x));
+          if (has(/ baru /) ) expect(has(/ sudah /)).toBe(false);
+          if (has(/ masih /)) expect(has(/ sedang /)).toBe(false);
+        }
+  });
+
+  it('every sentence of every part can be asked as read, pick and build, with at least two fair wrong options', () => {
+    const rng = seeded(5);
+    for (const p of KALA_PARTS)
+      for (const s of partSentences(p))
+        for (let k = 0; k < 3; k++)
+          for (const dir of ['read', 'pick', 'build'] as const) {
+            const q = sentenceQuestion(s, dir, rng);
+            if (dir !== 'build') expect(q.options.length, `${dir} ${s.reading.text}`).toBeGreaterThanOrEqual(3);
+          }
+  });
+
+  it('distractor sentences are listed (so the guard has read them)', () => {
+    for (const p of KALA_PARTS) for (const f of PART_FORMS[p]) for (const s of partSentences(p).filter((x) => x.form === f)) expect(listed(s.form, s.subject, s.act, s.when)).toBe(true);
+  });
+});
+
+describe('Hanashishou links (B.5)', () => {
+  it('every episode is in the pinned index, Malay chapter as given; frequency has none; no Focus links', () => {
+    const eps = hsIndex.episodes as Record<string, Record<string, { ms_chapter: number }>>;
+    for (const p of KALA_PARTS)
+      for (const e of HS_EPISODES[p]) {
+        expect(eps[e.pack]?.[e.episode], `${e.pack}/${e.episode}`).toBeTruthy();
+        expect(eps[e.pack][e.episode].ms_chapter).toBe(e.chapter);
+        expect((en as Record<string, string>)[`kala.hs.ep.${e.episode}`]).toBeTruthy();
+        expect((ja as Record<string, string>)[`kala.hs.ep.${e.episode}`]).toBeTruthy();
+      }
+    expect(HS_EPISODES.kali).toEqual([]);
+    expect(HS_EPISODES.sudah.some((e) => e.episode === 'standup_update')).toBe(true);
+  });
+});
+
+describe('learner record and report', () => {
+  it('migrate() fills state.kala; old saves load; merge keeps the best of both', () => {
+    const old = st.defaultState() as Partial<AppState> & Record<string, unknown>;
+    delete old.kala;
+    expect(st.migrate(old).kala).toEqual({});
+    const a = st.migrate({ ...st.defaultState(), kala: { ms: { sudah: { plays: 2, best: 6, total: 8, last: '2026-12-01T00:00:00Z' } } } } as AppState & Record<string, unknown>);
+    const b = st.migrate({ ...st.defaultState(), kala: { ms: { sudah: { plays: 1, best: 8, total: 8, last: '2026-12-03T00:00:00Z' }, kali: { plays: 1, best: 5, total: 8 } } } } as AppState & Record<string, unknown>);
+    const m = mergeStates(a, b);
+    expect(m.kala.ms.sudah).toEqual({ plays: 2, best: 8, total: 8, last: '2026-12-03T00:00:00Z' });
+    expect(m.kala.ms.kali.best).toBe(5);
+  });
+
+  it('the progress report has one Sudah & Selalu line', () => {
+    const s = st.migrate({ ...st.defaultState(), kala: { ms: { akan: { plays: 3, best: 7, total: 8 } } } } as AppState & Record<string, unknown>);
+    for (const lang of ['en', 'ja'] as const) {
+      const { html, report } = buildReportHtml(s, lang, new Date('2026-12-03T09:00:00Z'));
+      expect(html.match(/<b>Sudah &amp; Selalu<\/b>/g)).toHaveLength(1);
+      expect(html).toContain('<span lang="ms" class="ms">Akan</span>');
+      expect(report.kala).toEqual({ ms: { akan: { plays: 3, best: 7, total: 8 } } });
+    }
+  });
+});
+
+describe('interface text', () => {
+  it('every kala.* key exists in en and ja; the Malay interface text passes the Malaysian-form check', () => {
+    const e = Object.keys(en).filter((k) => k.startsWith('kala.') || k === 'mode.kala');
+    const j = new Set(Object.keys(ja));
+    expect(e.filter((k) => !j.has(k))).toEqual([]);
+    const m = Object.keys(msUi).filter((k) => k.startsWith('kala.') || k === 'mode.kala');
+    expect(m.length).toBeGreaterThan(15);
+    const texts = m.map((k) => (msUi as Record<string, string>)[k]);
+    const r = new Checker().inspect(texts.map((text, i) => ({ unit: 'kala-ui', chapter: null, source: `ui|${i}`, text, kind: 'model' })));
+    expect(Object.values(r.violations as Record<string, { check: string }>).filter((v) => v.check === 'malaysian-form')).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------- review file
+
+const csv = (x: string) => (/[",\n]/.test(x) ? `"${x.replace(/"/g, '""')}"` : x);
+
+/** One row per distinct Malay string, in part and form order: what Sam reads (G = OK, H = Fix, as the ⚡ review sheet). */
+function reviewCsv(): string {
+  const rows: string[][] = [];
+  const seen = new Set<string>();
+  const add = (part: string, type: string, ms: string, en: string, ja: string) => {
+    if (seen.has(ms)) return;
+    seen.add(ms);
+    rows.push([part, type, ms, en, ja, KALA_JA_REVIEW, '', '']);
+  };
+  for (const p of KALA_PARTS) {
+    for (const s of partSentences(p)) {
+      add(p, `sentence (${s.form}${s.when && s.form === 'akan' ? ' ' + s.when : ''})`, s.reading.text, s.en, s.ja);
+      for (const v of s.reading.variants) add(p, `variant: ${v.label}`, v.text, s.en, s.ja);
+    }
+    for (const e of allExchanges().filter((x) => x.part === p)) {
+      add(p, 'reply question', e.question.ms, e.question.en, e.question.ja);
+      add(p, 'reply answer', e.answer.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const v of e.answer.variants) add(p, `reply answer variant: ${v.label}`, v.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const o of e.options) add(p, 'reply option (wrong here)', o, '', '');
+    }
+    if (p === 'kali')
+      for (const a of activitiesFor('kali'))
+        for (const s of subjectsFor(a))
+          for (let n = 1; n <= 7; n++) {
+            const x = approxSentence(n, s.id, a.id);
+            if (x) add(p, `explorer approximate label (${n}/7, not graded)`, x.text, x.en, x.ja);
+          }
+  }
+  const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
+  return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';
+}
+
+describe('review file', () => {
+  it('docs/review/kala-ms-lines.csv lists every generated sentence (remake: KALA_REVIEW_WRITE=1)', () => {
+    const file = new URL('../../docs/review/kala-ms-lines.csv', import.meta.url);
+    const want = reviewCsv();
+    if (process.env.KALA_REVIEW_WRITE) writeFileSync(file, want);
+    expect(readFileSync(file, 'utf8')).toBe(want);
+    console.log(`kala review file: ${want.split('\n').length - 2} rows`);
+  });
+});

@@ -16,6 +16,7 @@
     "deploy": "npm run build && wrangler deploy",
     "bridge:import": "python3 -I tools/import_hanashishou_bridge.py ../hanashishou",
     "concepts:index": "node tools/hanashishou-index.mjs ../hanashishou",
+    "kala:review": "KALA_REVIEW_WRITE=1 vitest run tests/unit/kala.test.ts",
     "concepts:doc": "node tools/concepts-doc.mjs"
   },
   "devDependencies": {

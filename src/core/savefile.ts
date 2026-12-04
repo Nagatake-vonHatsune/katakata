@@ -85,6 +85,13 @@ function mergeNombor(a: AppState['nombor'] = {}, b: AppState['nombor'] = {}): Ap
   return out;
 }
 
+/** Sudah & Selalu records: per language, merged part by part like Nombor & Masa. */
+function mergeKala(a: AppState['kala'] = {}, b: AppState['kala'] = {}): AppState['kala'] {
+  const out: AppState['kala'] = { ...a };
+  for (const [lang, parts] of Object.entries(b)) out[lang] = mergeNombor(out[lang], parts);
+  return out;
+}
+
 function later(a?: string, b?: string): boolean {
   return (a ?? '') > (b ?? '');
 }
@@ -154,6 +161,7 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     scores: mergeRecords(local.scores ?? emptyRecords(), incoming.scores ?? emptyRecords()),
     mistakes: mergeMistakes(local.mistakes, incoming.mistakes),
     nombor: mergeNombor(local.nombor, incoming.nombor),
+    kala: mergeKala(local.kala, incoming.kala),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }

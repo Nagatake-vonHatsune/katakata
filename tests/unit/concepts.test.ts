@@ -47,7 +47,9 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('f:c04-f03..f09')).toBe(true);
     expect(bad('x19')).toBe(true);
     expect(bad('#/nombor/jam')).toBe(true);
-    expect(bad('#/kala/ms')).toBe(true);
+    expect(bad('#/kala/en')).toBe(true);
+    expect(bad('#/kala/ms/nope')).toBe(true);
+    expect(bad('#/kala')).toBe(true);
     expect(bad('ep:office/nope', 'en')).toBe(true);
     expect(bad('fw:nope', 'en')).toBe(true);
     expect(bad('lf:affixed_verbs@2')).toBe(true);
@@ -57,6 +59,8 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('f:c04-f01', 'en')).toBe(true);
     expect(bad('f:c04-f01')).toBe(false);
     expect(bad('#/nombor/masa')).toBe(false);
+    expect(bad('#/kala/ms')).toBe(false);
+    expect(bad('#/kala/ms/kali')).toBe(false);
     expect(bad('x04')).toBe(false);
     expect(bad('lf:affixed_verbs@3')).toBe(false);
   });

@@ -35,6 +35,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | Colour palettes (Kancil Green, First Sound Cyan, Royal Red Gold, Rebel Blue) and text size S–XL | `src/views/settings.ts`, `src/styles.css` |
 | 🎓 Teacher mode (Settings): projector layout, class launcher, teacher-paced slides with keys and clicker, class runs that never change learner data ([guide](docs/teacher-guide.md), [keys](docs/teacher-mode-keys.md)) | `src/core/teacher.ts`, `src/core/classroom.ts`, `src/views/classroom.ts`, `src/views/teacher.ts` |
 | 📘 Guru (teacher mode): each chapter's class material from Cikgu Sensai (lesson plan, grammar, drills, conversation, listening, reading and writing, tasks, culture, unit test; Stage 1: review, A1 test, scripts, administration sheet, record), open for every chapter, never touching learner data | `content/guru/`, `src/core/guru.ts`, `src/views/guru.ts`, `tools/guru-check.mjs` |
+| ⏳ Sudah & Selalu (時制と頻度, `#/kala/ms`): when things happen and how often, Malay only, Level 1 (chapter 4 words), open from day one; timeline and week-strip explorer, 8-question rounds, Hanashishou episode links | `src/core/kala.ts`, `src/views/kala.ts`, `src/views/kala-charts.ts` |
 | 💾 Memory cards (savefile), 📄 progress reports (HTML), the mistake log, 👥 student slots (teacher mode) | `src/core/savefile.ts`, `src/core/progressreport.ts`, `src/core/mistakes.ts`, `src/core/slots.ts`, `src/views/memorycard.ts`, `src/views/students.ts` |
 
 Also in: Japanese-first UI with an English toggle, やり方 cards and a `?` button on every activity,
@@ -109,6 +110,7 @@ npx vite build && npx vite preview --port 4173 &
 node tests/e2e/smoke.cjs
 node tests/e2e/fun.cjs     # points, Laju!, palettes, text size
 node tests/e2e/nombor.cjs  # Nombor & Masa (screenshots to docs/nombor-masa/)
+node tests/e2e/kala.cjs    # Sudah & Selalu, four themes (screenshots to docs/sudah-selalu/)
 node tests/e2e/teacher.cjs # teacher mode (screenshots to docs/teacher-mode/)
 node tests/e2e/cards.cjs   # memory cards, slots, reports, Teacher Desk (screenshots to docs/teacher-mode/cards/)
 node tests/e2e/guru.cjs    # the Guru area: phone and TV, keys, answers, no learner data touched (screenshots to docs/guru/)

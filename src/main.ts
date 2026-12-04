@@ -14,6 +14,7 @@ import { renderJambatan } from './views/jambatan';
 import { renderSettings } from './views/settings';
 import { renderLaju } from './views/laju';
 import { renderNombor } from './views/nombor';
+import { renderKala } from './views/kala';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
 import { loadTeacher } from './core/teacher';
@@ -92,6 +93,8 @@ function render(): void {
       return renderLaju(root, go);
     case 'nombor':
       return renderNombor(root, go, arg);
+    case 'kala':
+      return renderKala(root, go, arg, sub);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':

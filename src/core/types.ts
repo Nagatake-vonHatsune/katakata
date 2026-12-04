@@ -204,12 +204,18 @@ export interface AppState {
   mistakes: MistakeLog;
   /** Nombor & Masa rounds played per part (practice only; for the progress report). Added with teacher mode. */
   nombor: Record<string, { plays: number; best: number; total: number; last?: string }>;
+  /**
+   * Sudah & Selalu rounds played per language and part (practice only; for the progress report): kala.ms.sudah …
+   * Added 3 Dec 2026; migrate() gives old saves an empty record.
+   */
+  kala: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
 }
 
-export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor';
+export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala';
 
 export interface MistakeEntry {
-  /** The item: a card ID, a frame ID, a dialogue line ID, or "nombor:<part>:<right answer>". */
+  /** The item: a card ID, a frame ID, a dialogue line ID, or "nombor:<part>:<right answer>",
+   *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"). */
   id: string;
   game: MistakeGame;
   /** What the learner answered; null = «わからない» or not recalled. */
