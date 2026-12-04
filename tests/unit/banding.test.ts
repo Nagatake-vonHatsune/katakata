@@ -358,6 +358,84 @@ describe('rounds', () => {
   });
 });
 
+describe('wrong options are plausible', () => {
+  // Every wrong option, in every direction, is a comparison of the pictured items on the scene's own adjectives (or the same
+  // thing on the gauge), never an adjective from another scene or an item that is not in the picture. Checked from the scene
+  // lists, not from the generators' own pool.
+  const norm = (t: string) => t.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/).join(' ');
+  const claimsByText = new Map<string, Claim[]>();
+  const put = (c: Claim) => { for (const t of accepted(claimReading(c))) claimsByText.set(norm(t), [...(claimsByText.get(norm(t)) ?? []), c]); };
+  for (const sc of SCENES_ORDER) sceneClaims(sc).forEach(put);
+  for (const d of DEGREE_ITEMS) for (const level of LEVELS) put({ rel: 'degree', item: d.id, level });
+  const sensible = (c: Claim, shown: BandingShown): boolean => {
+    if (c.rel === 'degree') return shown.kind === 'gauge' && shown.item === c.item;
+    if (shown.kind !== 'bars' || c.scene !== shown.scene) return false;
+    const sc = SCENES[c.scene];
+    const a = sc.adjs.find((x) => x.ms === c.adj);
+    if (!a || !shown.items.includes(c.x) || (c.rel !== 'most' && !shown.items.includes(c.y))) return false;
+    if (c.rel === 'less') return !!a.kurang;
+    if (c.rel === 'equal') return a === sc.adjs.find((x) => x.pole === 1);
+    if (c.rel === 'most') return shown.items.length >= 3;
+    return true;
+  };
+
+  it('read: every wrong sentence compares the pictured items on the scene\'s adjectives and is false of the picture', () => {
+    const rng = seeded(21);
+    for (const part of BANDING_PARTS)
+      for (const s of partSentences(part)) {
+        const q = sentenceQuestion(s, 'read', rng);
+        q.options.forEach((o, i) => {
+          if (i === q.answer || o.kind !== 'ms') return;
+          const cs = claimsByText.get(norm(o.text));
+          expect(cs, `${part}: «${s.reading.text}» offered «${o.text}»`).toBeTruthy();
+          expect(cs!.some((c) => sensible(c, q.shown) && !holds(c, q.shown)), `${part}: «${s.reading.text}» offered «${o.text}»`).toBe(true);
+        });
+      }
+  });
+
+  it('pick: every wrong picture shows the same items (or the same gauge) with other values, and the sentence is false of it', () => {
+    const rng = seeded(22);
+    for (const part of BANDING_PARTS)
+      for (const s of partSentences(part)) {
+        const q = sentenceQuestion(s, 'pick', rng);
+        const right = q.options[q.answer];
+        q.options.forEach((o, i) => {
+          if (i === q.answer) return;
+          expect(holds(s.claim, o), `${part}: ${s.reading.text}`).toBe(false);
+          if (o.kind === 'bars' && right.kind === 'bars') { expect(o.scene).toBe(right.scene); expect(o.items).toEqual(right.items); }
+          else if (o.kind === 'gauge' && right.kind === 'gauge') expect(o.item).toBe(right.item);
+          else throw new Error(`${part}: ${s.reading.text}`);
+        });
+      }
+  });
+
+  it('reply: every wrong answer names pictured items on the scene\'s adjectives (or the three degree words of the thing asked about)', () => {
+    for (const e of allExchanges()) {
+      const wrong = e.options.filter((o) => o !== e.answer.text);
+      expect(wrong.length, e.question.ms).toBeGreaterThanOrEqual(2);
+      for (const o of wrong) {
+        const label = `${e.part}: «${e.question.ms}» offered «${o}»`;
+        if (e.cue.kind === 'gauge') {
+          const d = DEGREE_ITEMS.find((x) => x.id === (e.cue as { item: string }).item)!;
+          expect([`Ya, sangat ${d.adj}.`, `Ya, terlalu ${d.adj}.`, `Tidak, kurang ${d.adj}.`], label).toContain(o);
+          continue;
+        }
+        if (e.cue.kind !== 'bars') throw new Error(label);
+        const sc = SCENES[e.cue.scene];
+        const names = e.cue.items.map((id) => sc.items.find((i) => i.id === id)!.ms);
+        const adjs = sc.adjs.map((a) => a.ms);
+        const body = o.replace(/^(Ya|Tidak), /, '');
+        const ok = [
+          ...names.flatMap((n) => adjs.flatMap((a) => [`${n} lebih ${a}.`, `${n} kurang ${a}.`, `${n} paling ${a}.`])),
+          ...adjs.flatMap((a) => [`sama ${a}.`, `Sama ${a}.`]),
+          ...names.flatMap((n) => [`${n[0].toUpperCase()}${n.slice(1)}.`, `Saya pilih ${n}.`]),
+        ];
+        expect(ok, label).toContain(body);
+      }
+    }
+  });
+});
+
 describe('Hanashishou links', () => {
   it('none: no episode in the pinned index is known to practise comparison (plan A.3: Malay B1 comparison is a GAP)', () => {
     for (const p of BANDING_PARTS) expect(HS_EPISODES[p]).toEqual([]);

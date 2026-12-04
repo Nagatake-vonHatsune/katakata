@@ -139,6 +139,8 @@ export const ORDER_TRIPLES: Array<[string, string, string]> = [
   ['bangun', 'mandi', 'makan'], ['mandi', 'makan', 'kerja'], ['makan', 'mandi', 'tidur'], ['balik', 'makan', 'tidur'],
   ['badminton', 'mandi', 'makan'], ['makan', 'belajar', 'tidur'], ['mesyuarat', 'makan', 'balik'],
 ];
+/** Pairs whose reversal is not a day anyone has («bangun, mandi» the other way is «mandi, then bangun»): never offered reversed. */
+export const ORDER_NO_FLIP: Array<[string, string]> = [['bangun', 'mandi'], ['bangun', 'makan'], ['badminton', 'mandi'], ['turun', 'kaki']];
 /** Chapter 7 strips with a subject (getting about), joined by «kemudian». */
 export const KEMUDIAN_PAIRS: Array<[string, string]> = [
   ['keretaapi', 'kaki'], ['bas', 'kaki'], ['kaki', 'bas'], ['kaki', 'keretaapi'], ['turun', 'kaki'], ['turun', 'teksi'],
@@ -234,6 +236,14 @@ export const OUTCOMES: Outcome[] = [
 export const CAUSE_PAIRS: Array<[string, string]> = [
   ['penat', 'tidur'], ['lapar', 'makan'], ['dahaga', 'air'], ['kenyang', 'tidakmakan'], ['sakit', 'tidakkerja'], ['sejuk', 'teh'],
 ];
+/**
+ * Other reasons that could lead to the same outcome but are not the one a picture shows (a judgement call, Sam to confirm):
+ * the wrong answers to «Kenapa awak …?», where the question fixes the outcome. A reason never appears with an outcome it
+ * cannot explain. The read and pick options use the other CAUSE_PAIRS only.
+ */
+export const CAUSE_ALSO: Record<string, string[]> = {
+  tidur: ['sakit', 'kenyang'], makan: ['penat', 'sejuk'], air: ['sakit', 'penat'], tidakmakan: ['sakit', 'penat'], tidakkerja: ['penat', 'sejuk'], teh: ['sakit', 'penat', 'dahaga'],
+};
 export const reasonOf = (id: string): Reason => REASONS.find((r) => r.id === id)!;
 export const outcomeOf = (id: string): Outcome => OUTCOMES.find((o) => o.id === id)!;
 
@@ -295,10 +305,16 @@ export interface Rule {
   outs: Array<{ ms: string; ledger: string[]; icon: string; not?: boolean; en: string; ja: string }>;
   /** The outcome comes first with a comma (dialogue s11: «Lebih kurang dua puluh minit, kalau tidak sesak.»). */
   comma?: boolean;
+  /**
+   * Condition and outcome that do not go together in the picture (c, o) but still make sense in daily life, so a wrong option
+   * may say them («Kalau dekat, naik teksi»). Absent: the rule's reverse is not a sentence anyone says («Kalau lapar, saya tidak
+   * makan»), and the wrong options are the other rules' sentences instead.
+   */
+  alsoOk?: Array<[number, number]>;
 }
 export const RULES: Rule[] = [
   {
-    id: 'jarak', icon: '📏', conds: [
+    id: 'jarak', icon: '📏', alsoOk: [[0, 1], [1, 0]], conds: [
       { ms: 'jauh', ledger: ['L-0314'], icon: '5 km', en: "it's far", ja: '遠かったら' },
       { ms: 'dekat', ledger: ['L-0313'], icon: '300 m', en: "it's near", ja: '近かったら', alt: { ms: 'tidak jauh', ledger: ['L-0030', 'L-0314'], en: "it's not far", ja: '遠くなかったら' } },
     ],
@@ -308,7 +324,7 @@ export const RULES: Rule[] = [
     ],
   },
   {
-    id: 'sesak', icon: '🚗', comma: true, conds: [
+    id: 'sesak', icon: '🚗', comma: true, alsoOk: [[0, 1], [1, 0]], conds: [
       { ms: 'sesak', ledger: ['L-0620'], icon: '🚗🚗🚗', en: "there's a traffic jam", ja: '渋滞していたら' },
       { ms: 'tidak sesak', ledger: ['L-0030', 'L-0620'], icon: '🛣️', en: "there's no traffic jam", ja: '渋滞していなかったら' },
     ],
@@ -318,7 +334,7 @@ export const RULES: Rule[] = [
     ],
   },
   {
-    id: 'harga', icon: '🛍️', conds: [
+    id: 'harga', icon: '🛍️', alsoOk: [[0, 1], [1, 0]], conds: [
       { ms: 'mahal', ledger: ['L-0121'], icon: 'RM 90', en: "it's expensive", ja: '高かったら' },
       { ms: 'murah', ledger: ['L-0122'], icon: 'RM 9', en: "it's cheap", ja: '安かったら' },
     ],
@@ -338,7 +354,7 @@ export const RULES: Rule[] = [
     ],
   },
   {
-    id: 'cuaca', icon: '🌡️', conds: [
+    id: 'cuaca', icon: '🌡️', alsoOk: [[0, 1]], conds: [
       { ms: 'panas', ledger: ['L-0256'], icon: '☀️', en: "it's hot", ja: '暑かったら' },
       { ms: 'sejuk', ledger: ['L-0257'], icon: '❄️', en: "it's cold", ja: '寒かったら' },
     ],
@@ -576,6 +592,23 @@ export function claimSentence(c: Claim, part: SambungPart): SSentence {
 
 /** The order pairs a part draws: chapter 4 days in the sebelum part; at chapter 7 the getting-about strips as well. */
 export const orderPairsOf = (part: SambungPart): Array<[string, string]> => (part === 'kemudian' ? KEMUDIAN_PAIRS : ORDER_PAIRS);
+/**
+ * Every two-step day a wrong option may say: the part's curated pairs, and each of them the other way round when that still
+ * reads as a day («makan, tidur» → «tidur, makan»), never any other two activities. This is what «sebelum ↔ selepas» and a
+ * reversed clause order say (the meaning flips) and what another curated pair says.
+ */
+export function plausibleOrders(part: SambungPart): Array<[string, string]> {
+  const base = orderPairsOf(part);
+  const out = [...base];
+  for (const [a, b] of base) {
+    if (ORDER_NO_FLIP.some(([x, y]) => x === a && y === b)) continue;
+    if (!out.some(([x, y]) => x === b && y === a)) out.push([b, a]);
+  }
+  return out;
+}
+export const orderPlausible = (a: string, b: string, part: SambungPart = 'sebelum'): boolean => plausibleOrders(part).some(([x, y]) => x === a && y === b);
+/** Routes a wrong option may say: the curated routes, and each the other way round (a turn, then straight on). */
+export const plausibleRoutes = (): Array<[string, string]> => [...ROUTES, ...ROUTES.filter(([a, b]) => !ROUTES.some(([x, y]) => x === b && y === a)).map(([a, b]) => [b, a] as [string, string])];
 
 /** Every claim a part's questions can be about (its true sentences, each in each wording it shows). */
 export function partClaims(part: SambungPart): Claim[] {
@@ -619,29 +652,50 @@ export function claimPool(part: SambungPart, shown: SambungShown): Claim[] {
   const out: Claim[] = [];
   switch (shown.kind) {
     case 'seq': {
-      const ids = new Set([...shown.acts, ...orderPairsOf(part).flat()]);
+      // What the picture says (each step before each later one) and the curated days: never any other two activities.
+      const pairs = new Map<string, [string, string]>();
+      for (const [a, b] of plausibleOrders(part)) pairs.set(`${a}|${b}`, [a, b]);
+      shown.acts.forEach((a, i) => shown.acts.slice(i + 1).forEach((b) => pairs.set(`${a}|${b}`, [a, b])));
       const forms = PART_CHAPTER[part] >= 7 ? ['kemudian', ...ORDER_FORMS_C4] : ORDER_FORMS_C4;
-      for (const subj of SUBJ_ORDER) for (const a of ids) for (const b of ids) if (a !== b) for (const form of forms) out.push({ rel: 'order', subj, a, b, form });
+      for (const subj of SUBJ_ORDER) for (const [a, b] of pairs.values()) for (const form of forms) out.push({ rel: 'order', subj, a, b, form });
       break;
     }
-    case 'route':
-      for (const a of STEPS) for (const b of STEPS) if (a.id !== b.id) out.push({ rel: 'route', a: a.id, b: b.id });
+    case 'route': {
+      const pairs = new Map<string, [string, string]>();
+      for (const [a, b] of plausibleRoutes()) pairs.set(`${a}|${b}`, [a, b]);
+      // What the picture says, also with a bare «belok kanan» for a turn at a landmark (true, only less precise).
+      const bare = (id: string) => id.replace(/^(kiri|kanan)-.*$/, '$1');
+      shown.steps.slice(0, -1).forEach((a, i) => {
+        const b = shown.steps[i + 1];
+        for (const x of new Set([a, bare(a)])) for (const y of new Set([b, bare(b)])) pairs.set(`${x}|${y}`, [x, y]);
+      });
+      for (const [a, b] of pairs.values()) out.push({ rel: 'route', a, b });
       break;
+    }
     case 'cause':
-      for (const subj of SUBJ_ORDER) for (const r of REASONS) for (const o of OUTCOMES) for (const form of ['sebab', 'kerana']) out.push({ rel: 'cause', subj, reason: r.id, out: o.id, form });
+      for (const subj of SUBJ_ORDER) for (const [reason, o] of CAUSE_PAIRS) for (const form of ['sebab', 'kerana']) out.push({ rel: 'cause', subj, reason, out: o, form });
       break;
     case 'eval': {
+      // The thing's curated points (one 👍, one 👎, from different scales), either way round, and what the picture itself says.
       const T = thingOf(shown.thing);
-      const ids = PROPS.filter((p) => p.dim !== 'perisa' || T.flavours.includes(p.id) || T.flavours.includes(FLIP[p.id])).map((p) => p.id);
-      for (const x of ids) for (const y of ids) if (propOf(x).dim !== propOf(y).dim) out.push({ rel: 'contrast', thing: T.id, x, y });
+      const pairs = new Map<string, [string, string]>();
+      for (const [g, b] of evalPairs(T.id)) { pairs.set(`${g}|${b}`, [g, b]); pairs.set(`${b}|${g}`, [b, g]); }
+      pairs.set(`${shown.props[0]}|${shown.props[1]}`, shown.props);
+      for (const [x, y] of pairs.values()) out.push({ rel: 'contrast', thing: T.id, x, y });
       break;
     }
-    case 'fork':
+    case 'fork': {
+      // This rule: each condition with its own outcome, and the swaps that still make sense («Kalau dekat, naik teksi»).
+      const R = ruleOf(shown.rule);
       for (const c of [0, 1]) for (const o of [0, 1]) {
+        if (c !== o && !R.alsoOk?.some(([cc, oo]) => cc === c && oo === o)) continue;
         for (const form of ['front', 'back']) out.push({ rel: 'cond', rule: shown.rule, c, o, form });
-        if (ruleOf(shown.rule).conds[c].alt) for (const form of ['front', 'back']) out.push({ rel: 'cond', rule: shown.rule, c, o, form, alt: true });
+        if (R.conds[c].alt) for (const form of ['front', 'back']) out.push({ rel: 'cond', rule: shown.rule, c, o, form, alt: true });
       }
+      // Other rules: each of their own sentences (true of another picture, plausible, false of this one).
+      for (const O of RULES) if (O.id !== shown.rule) for (const c of [0, 1]) for (const form of ['front', 'back']) out.push({ rel: 'cond', rule: O.id, c, o: c, form });
       break;
+    }
   }
   return out;
 }
@@ -683,18 +737,33 @@ export function pictureFor(c: Claim): SambungShown {
   }
 }
 
-/** Wrong pictures for a claim: the steps swapped, another step or reason, a point flipped, a fork's outcomes swapped. */
+/** Does a picture show one of the part's curated sequences, routes, causes, point pairs or rules (nothing else is ever offered)? */
+export function curatedPicture(part: SambungPart, s: SambungShown): boolean {
+  switch (s.kind) {
+    case 'seq': return s.acts.length === 2 && orderPlausible(s.acts[0], s.acts[1], part);
+    case 'route': return s.steps.length === 2 && plausibleRoutes().some(([a, b]) => a === s.steps[0] && b === s.steps[1]);
+    case 'cause': return CAUSE_PAIRS.some(([r, o]) => r === s.reason && o === s.out);
+    case 'eval': return evalPairs(s.thing).some(([g, b]) => (g === s.props[0] && b === s.props[1]) || (g === s.props[1] && b === s.props[0]));
+    case 'fork': return s.map[0] === 0 && s.map[1] === 1 || (s.map[0] === 1 && s.map[1] === 0 && !!ruleOf(s.rule).alsoOk && [[0, 1], [1, 0]].every(([c, o]) => ruleOf(s.rule).alsoOk!.some(([cc, oo]) => cc === c && oo === o)));
+    case 'ms': return false;
+  }
+}
+
+/**
+ * Wrong pictures for a claim: the right sequence the other way round when that is still a day, then another curated pair
+ * (one that shares a step first), another curated cause, the thing's other point pairs, another rule's fork. Always curated.
+ */
 function wrongPictures(c: Claim, part: SambungPart, rng: Rng): SambungShown[] {
   const out: SambungShown[] = [];
   const add = (s: SambungShown) => {
-    if (!holds(c, s) && !out.some((o) => key(o) === key(s))) out.push(s);
+    if (curatedPicture(part, s) && !holds(c, s) && !out.some((o) => key(o) === key(s))) out.push(s);
   };
   switch (c.rel) {
     case 'order': {
       add({ kind: 'seq', acts: [c.b, c.a] });
-      const others = shuffled(rng, [...new Set(orderPairsOf(part).flat())].filter((x) => x !== c.a && x !== c.b));
-      add({ kind: 'seq', acts: [c.a, others[0]] });
-      add({ kind: 'seq', acts: [others[1], c.b] });
+      const rest = plausibleOrders(part).filter(([x, y]) => !(x === c.a && y === c.b) && !(x === c.b && y === c.a));
+      const shares = ([x, y]: [string, string]) => x === c.a || y === c.b || x === c.b || y === c.a;
+      for (const [x, y] of [...shuffled(rng, rest.filter(shares)), ...shuffled(rng, rest.filter((p) => !shares(p)))]) add({ kind: 'seq', acts: [x, y] });
       break;
     }
     case 'route': {
@@ -703,33 +772,31 @@ function wrongPictures(c: Claim, part: SambungPart, rng: Rng): SambungShown[] {
       add({ kind: 'route', steps: [mirror(c.a), mirror(c.b)] });
       const lm = (id: string) => { const m = id.match(/-(\w+)$/); return m ? id.replace(m[1], pick(rng, Object.keys(LANDMARKS).filter((x) => x !== m[1]))) : id; };
       add({ kind: 'route', steps: [lm(c.a), lm(c.b)] });
+      for (const [x, y] of shuffled(rng, plausibleRoutes())) add({ kind: 'route', steps: [x, y] });
       break;
     }
     case 'cause':
       for (const [r, o] of shuffled(rng, CAUSE_PAIRS)) add({ kind: 'cause', reason: r, out: o });
       break;
     case 'contrast': {
-      add({ kind: 'eval', thing: c.thing, props: [FLIP[c.x], c.y] });
-      add({ kind: 'eval', thing: c.thing, props: [c.x, FLIP[c.y]] });
-      add({ kind: 'eval', thing: c.thing, props: [FLIP[c.x], FLIP[c.y]] });
-      // The same two points about another thing that can have them; one point swapped for another of the same kind (👍 or 👎).
-      for (const T of shuffled(rng, THINGS)) if (T.id !== c.thing && [c.x, c.y].every((p) => propOf(p).dim !== 'perisa' || T.flavours.includes(p))) add({ kind: 'eval', thing: T.id, props: [c.x, c.y] });
-      const T0 = thingOf(c.thing);
-      const valid = PROPS.filter((p) => p.pol !== 0 && (p.dim !== 'perisa' || T0.flavours.includes(p.id)));
-      for (const p of shuffled(rng, valid)) {
-        if (p.pol === propOf(c.x).pol && p.dim !== propOf(c.y).dim && p.id !== c.x) add({ kind: 'eval', thing: c.thing, props: [p.id, c.y] });
-        if (p.pol === propOf(c.y).pol && p.dim !== propOf(c.x).dim && p.id !== c.y) add({ kind: 'eval', thing: c.thing, props: [c.x, p.id] });
-      }
+      // Another curated pair of the same thing, the same way round (👍 first or 👎 first), one that shares a point first.
+      const goodFirst = propOf(c.x).pol === 1;
+      const own = new Set([c.x, c.y]);
+      const others = evalPairs(c.thing).filter(([g, b]) => !(own.has(g) && own.has(b)));
+      const shares = ([g, b]: [string, string]) => own.has(g) || own.has(b);
+      for (const [g, b] of [...shuffled(rng, others.filter(shares)), ...shuffled(rng, others.filter((p) => !shares(p)))]) add({ kind: 'eval', thing: c.thing, props: goodFirst ? [g, b] : [b, g] });
+      // The same two points about another thing that has that pair.
+      for (const T of shuffled(rng, THINGS)) if (T.id !== c.thing) add({ kind: 'eval', thing: T.id, props: [c.x, c.y] });
       break;
     }
-    case 'cond':
+    case 'cond': {
+      // The fork swapped when that is still sensible, then another rule's fork.
       add({ kind: 'fork', rule: c.rule, map: [1, 0] });
-      add({ kind: 'fork', rule: c.rule, map: [c.c === 0 ? 1 : 0, c.c === 0 ? 1 : 0] as [number, number] });
-      add({ kind: 'fork', rule: c.rule, map: [c.c === 0 ? 0 : 1, c.c === 0 ? 0 : 1] as [number, number] });
+      for (const R of shuffled(rng, RULES)) if (R.id !== c.rule) add({ kind: 'fork', rule: R.id, map: [0, 1] });
       break;
+    }
   }
-  // Pictures whose drawn points must have a polarity (a negated flavour is never drawn).
-  return out.filter((s) => s.kind !== 'eval' || s.props.every((p) => propOf(p).pol !== 0));
+  return out;
 }
 
 // ---------------------------------------------------------------- the explorer
@@ -867,7 +934,16 @@ export interface Exchange {
 export function bilaExchange(triple: [string, string, string], usePrev: boolean): Exchange {
   const [x, y, z] = triple.map(actOf);
   const right = usePrev ? `Selepas ${x.after}.` : `Sebelum ${z.after}.`;
-  const wrong = usePrev ? [`Sebelum ${x.after}.`, `Selepas ${z.after}.`] : [`Selepas ${z.after}.`, `Sebelum ${x.after}.`];
+  // Wrong answers are days that make sense: the other side's linker swapped («Sebelum bangun.» is not a day, so it is never
+  // offered), then the activities that curated days put right before or after the one asked about.
+  const flipX = orderPlausible(y.id, x.id) ? `Sebelum ${x.after}.` : null;
+  const flipZ = orderPlausible(z.id, y.id) ? `Selepas ${z.after}.` : null;
+  const near: string[] = [];
+  for (const [u, v] of plausibleOrders('sebelum')) {
+    if (v === y.id && !triple.includes(u)) near.push(`Selepas ${actOf(u).after}.`);
+    if (u === y.id && !triple.includes(v)) near.push(`Sebelum ${actOf(v).after}.`);
+  }
+  const wrong = [...new Set([...(usePrev ? [flipX, flipZ] : [flipZ, flipX]), ...near])].filter((t): t is string => !!t && t !== right).slice(0, 2);
   const afterEn = (a: Act) => a.en.after ?? `I ${a.en.base}`;
   return {
     part: 'sebelum',
@@ -893,7 +969,7 @@ const causeAnswer = (subj: SubjId, reason: string, w: 'sebab' | 'kerana') => `${
 export function sebabExchange(subj: SubjId, pair: number, why: WhyWord, rng: Rng): Exchange {
   const [reason, o] = CAUSE_PAIRS[pair];
   const q = causeQuestion(subj, o, why);
-  const others = shuffled(rng, REASONS.filter((r) => r.id !== reason)).slice(0, 2);
+  const others = shuffled(rng, CAUSE_ALSO[o].filter((r) => r !== reason)).slice(0, 2).map((r) => reasonOf(r));
   const S = SUBJECTS[subj];
   return {
     part: 'sebab',
@@ -912,6 +988,12 @@ export function tetapiExchange(thing: string, flavour: string, goodFirst: boolea
   const c: Claim = { rel: 'contrast', thing, x, y, form: 'short' };
   const r = claimReading(c, 'tetapi');
   const shortOf = (a: string, b: string) => `${cap(propOf(a).ms)}, tetapi ${propOf(b).ms}.`;
+  // Wrong answers are the thing's other curated pairs, the same way round: another point beside «sedap», and «tidak sedap»
+  // beside «murah». Never a flipped point («Tidak sedap, tetapi pedas» says two bad things).
+  const say = ([g, b]: [string, string]) => (goodFirst ? shortOf(g, b) : shortOf(b, g));
+  const others = evalPairs(thing).filter(([g, b]) => !(g === 'sedap' && b === flavour));
+  const withSedap = others.find(([g, b]) => g === 'sedap' && T.flavours.includes(b)) ?? others.find(([g]) => g === 'sedap')!;
+  const noSedap = others.find(([g, b]) => g === 'murah' && b === 'tidaksedap')!;
   const m = claimMeaning(c);
   return {
     part: 'tetapi',
@@ -919,7 +1001,7 @@ export function tetapiExchange(thing: string, flavour: string, goodFirst: boolea
     cue: { kind: 'eval', thing, props: [x, y] },
     answer: r,
     answerMeaning: m,
-    options: [r.text, shortOf(FLIP[x], y), shortOf(x, FLIP[y])],
+    options: [r.text, say(withSedap), say(noSedap)],
   };
 }
 
@@ -1106,29 +1188,61 @@ function choose(rng: Rng, right: SambungShown, wrong: SambungShown[], max = 3): 
 }
 
 /**
- * The wrong sentences tried first for a claim: the same words with the linker or the order swapped (sebelum ↔ selepas, the
- * steps the other way round), then a swapped word (another reason, a flipped point, the other outcome). Only false ones.
+ * The wrong sentences tried first for a claim, best first. The pool holds only curated pairs (see `claimPool`), so every one
+ * is a sentence that makes sense and is false of the picture: the right pair with the linker swapped or the order reversed,
+ * then another curated pair that shares a word with it, then any other curated pair. One wording per meaning.
  */
 function rivalClaims(c: Claim, part: SambungPart, shown: SambungShown, rng: Rng): Claim[] {
   const pool = claimPool(part, shown).filter((d) => !holds(d, shown));
-  const same = (d: Claim) => d.rel === c.rel && ('subj' in d && 'subj' in c ? d.subj === c.subj : true);
-  const sameWords = (d: Claim): boolean => {
-    if (d.rel === 'order' && c.rel === 'order') return new Set([d.a, d.b, c.a, c.b]).size === 2 && d.form === c.form;
-    if (d.rel === 'route' && c.rel === 'route') return d.a === c.b && d.b === c.a;
-    if (d.rel === 'cond' && c.rel === 'cond') return d.form === c.form && !d.alt;
-    if (d.rel === 'contrast' && c.rel === 'contrast') return (d.x === c.x || d.y === c.y) && (FLIP[d.x] === c.x || FLIP[d.y] === c.y);
-    if (d.rel === 'cause' && c.rel === 'cause') return d.form === c.form && d.out === c.out;
-    return false;
+  const layout = (f?: string) => (f === 'kemudian' ? 'kemudian' : f?.endsWith('-front') ? 'front' : 'back');
+  const meaning = (d: Claim): string => {
+    switch (d.rel) {
+      case 'order': return `${d.subj}|${d.a}|${d.b}`;
+      case 'route': return `${d.a}|${d.b}`;
+      case 'cause': return `${d.subj}|${d.reason}|${d.out}`;
+      case 'contrast': return `${d.x}|${d.y}`;
+      case 'cond': return `${d.rule}|${d.c}|${d.o}`;
+    }
   };
-  const near = (d: Claim): boolean => {
-    if (d.rel === 'order' && c.rel === 'order') return d.form === c.form && (d.a === c.a || d.b === c.b || d.a === c.b || d.b === c.a);
-    if (d.rel === 'route' && c.rel === 'route') return (d.a === c.a || d.b === c.b) && (stepOf(d.a).ms.split(' ')[0] === stepOf(c.a).ms.split(' ')[0]);
-    if (d.rel === 'cause' && c.rel === 'cause') return d.form === c.form && (d.reason === c.reason || d.out === c.out);
-    if (d.rel === 'contrast' && c.rel === 'contrast') return [d.x, d.y].every((p) => [c.x, c.y, FLIP[c.x], FLIP[c.y]].includes(p));
-    return false;
-  };
-  const p = pool.filter(same);
-  return [...shuffled(rng, p.filter(sameWords)), ...shuffled(rng, p.filter((d) => !sameWords(d) && near(d)))];
+  let groups: Claim[][];
+  switch (c.rel) {
+    case 'order': {
+      const p = pool.filter((d) => d.rel === 'order' && d.subj === c.subj && layout(d.form) === layout(c.form));
+      const flip = (d: Claim) => d.rel === 'order' && d.a === c.b && d.b === c.a;
+      const shares = (d: Claim) => d.rel === 'order' && [d.a, d.b].some((x) => x === c.a || x === c.b);
+      groups = [p.filter(flip), p.filter((d) => !flip(d) && shares(d)), p.filter((d) => !flip(d) && !shares(d))];
+      break;
+    }
+    case 'route': {
+      const p = pool.filter((d) => d.rel === 'route');
+      const flip = (d: Claim) => d.rel === 'route' && d.a === c.b && d.b === c.a;
+      const near = (d: Claim) => d.rel === 'route' && (d.a === c.a || d.b === c.b) && stepOf(d.a).ms.split(' ')[0] === stepOf(c.a).ms.split(' ')[0];
+      groups = [p.filter(flip), p.filter((d) => !flip(d) && near(d)), p.filter((d) => !flip(d) && !near(d))];
+      break;
+    }
+    case 'cause': {
+      const p = pool.filter((d) => d.rel === 'cause' && d.subj === c.subj && d.form === c.form);
+      groups = [p];
+      break;
+    }
+    case 'contrast': {
+      const goodFirst = propOf(c.x).pol === 1;
+      const p = pool.filter((d) => d.rel === 'contrast' && (propOf(d.x).pol === 1) === goodFirst);
+      const shares = (d: Claim) => d.rel === 'contrast' && [d.x, d.y].some((x) => x === c.x || x === c.y);
+      groups = [p.filter(shares), p.filter((d) => !shares(d))];
+      break;
+    }
+    case 'cond': {
+      const p = pool.filter((d) => d.rel === 'cond' && d.form === c.form && !d.alt);
+      const sameRule = (d: Claim) => d.rel === 'cond' && d.rule === c.rule;
+      groups = [p.filter(sameRule), p.filter((d) => !sameRule(d))];
+      break;
+    }
+  }
+  const seen = new Set<string>();
+  const out: Claim[] = [];
+  for (const g of groups) for (const d of shuffled(rng, g)) if (!seen.has(meaning(d))) { seen.add(meaning(d)); out.push(d); }
+  return out;
 }
 
 function readQ(part: SambungPart, s: SSentence, shown: SambungShown, rng: Rng): SambungQuestion {

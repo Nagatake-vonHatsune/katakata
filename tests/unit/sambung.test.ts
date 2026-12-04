@@ -17,7 +17,7 @@ import packC05 from '../../content/ms/kelas/c05.json';
 import packC07 from '../../content/ms/kelas/c07.json';
 import { indonesianForms } from '../../src/core/nombor';
 import {
-  ACTS, allExchanges, allForms, allSentences, CAUSE_PAIRS, claimMeaning, claimPool, claimReading, decoyWords, explorerPicks, explorerPicture, explorerSays,
+  ACTS, allExchanges, allForms, allSentences, CAUSE_ALSO, CAUSE_PAIRS, claimMeaning, evalPairs, KEMUDIAN_PAIRS, ORDER_NO_FLIP, ORDER_PAIRS, ROUTES, claimPool, claimReading, decoyWords, explorerPicks, explorerPicture, explorerSays,
   explorerStart, explorerStrings, holds, HS_EPISODES, LANDMARKS, OUTCOMES, PART_CHAPTER, PART_SOURCES, partClaims, partSentences, pictureFor,
   PLACES, PROPS, questionStrings, REASONS, round, RULES, SAMBUNG_CHAPTER, SAMBUNG_JA_REVIEW, SAMBUNG_PART_MS, SAMBUNG_PARTS, sambungItem,
   sentenceQuestion, STEPS, THINGS, tilesOf, trueForms, WORDS, buildMatches, type Claim, type Rng, type SambungPart, type SambungQuestion,
@@ -375,10 +375,11 @@ describe('rounds', () => {
     // «Bila awak mandi?» on bangun → mandi → makan: «Selepas bangun.» or «Sebelum makan.», never «Selepas makan.».
     const bila = allExchanges().filter((e) => e.question.ms === 'Bila awak mandi?' && (e.cue as any).acts.join() === 'bangun,mandi,makan');
     expect(bila.map((e) => e.answer.text).sort()).toEqual(['Sebelum makan.', 'Selepas bangun.']);
-    // The other true answer is never offered beside it; the wrong ones put the step on the wrong side.
+    // The other true answer is never offered beside it. «Sebelum bangun.» is not a day anyone has, so it is never a wrong answer:
+    // the wrong ones are the other side's linker swapped («Selepas makan.»), then an activity a curated day puts beside «mandi».
     for (const e of bila) {
       expect(e.options.filter((o) => ['Sebelum makan.', 'Selepas bangun.'].includes(o))).toEqual([e.answer.text]);
-      expect(e.options.slice(1).sort()).toEqual(['Sebelum bangun.', 'Selepas makan.']);
+      expect(e.options.slice(1)).toEqual(['Selepas makan.', 'Sebelum pergi kerja.']);
     }
   });
 
@@ -469,6 +470,147 @@ describe('interface text', () => {
     expect(Object.values(r.violations as Record<string, { check: string }>).filter((v) => v.check === 'malaysian-form')).toEqual([]);
   });
 });
+
+// ---------------------------------------------------------------- wrong options
+
+describe('wrong options are curated', () => {
+  // Written out here from the curated lists, not taken from the generators: a wrong option is a sentence or picture that makes
+  // sense in daily life and is false of the picture, built from a curated pair or from the right pair transformed.
+  const noFlip = (a: string, b: string) => ORDER_NO_FLIP.some(([x, y]) => x === a && y === b);
+  /** A curated day, or a curated day the other way round (the linker swapped or the clauses reversed) that still reads as a day. */
+  const dayOk = (part: SambungPart, a: string, b: string) => {
+    const base = part === 'kemudian' ? KEMUDIAN_PAIRS : ORDER_PAIRS;
+    return base.some(([x, y]) => x === a && y === b) || (base.some(([x, y]) => x === b && y === a) && !noFlip(b, a));
+  };
+  const routeOk = (a: string, b: string) => ROUTES.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
+  const forkOk = (rule: string, map: [number, number]) => {
+    const R = RULES.find((r) => r.id === rule)!;
+    return (map[0] === 0 && map[1] === 1) || (map[0] === 1 && map[1] === 0 && [[0, 1], [1, 0]].every(([c, o]) => R.alsoOk?.some(([cc, oo]) => cc === c && oo === o)));
+  };
+  const evalOk = (thing: string, x: string, y: string) => evalPairs(thing).some(([g, b]) => (g === x && b === y) || (g === y && b === x));
+  const norm = (t: string) => t.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/).join(' ');
+
+  /** Every sentence a wrong read option may be, written from the curated lists. */
+  function curatedTexts(part: SambungPart): Set<string> {
+    const out = new Set<string>();
+    const put = (c: Claim) => { const r = claimReading(c, part); out.add(norm(r.text)); for (const v of r.variants) out.add(norm(v.text)); };
+    const layouts = part === 'kemudian' ? ['kemudian', 'sebelum', 'selepas', 'sebelum-front', 'selepas-front'] : ['sebelum', 'selepas', 'sebelum-front', 'selepas-front'];
+    switch (part) {
+      case 'sebelum':
+      case 'kemudian': {
+        const base = part === 'kemudian' ? KEMUDIAN_PAIRS : ORDER_PAIRS;
+        for (const [a, b] of base) for (const [x, y] of noFlip(a, b) ? [[a, b]] : [[a, b], [b, a]]) for (const subj of ['saya', 'dia'] as const) for (const form of layouts) put({ rel: 'order', subj, a: x, b: y, form });
+        if (part === 'kemudian') for (const [a, b] of ROUTES) { put({ rel: 'route', a, b }); put({ rel: 'route', a: b, b: a }); }
+        break;
+      }
+      case 'sebab':
+        for (const [reason, o] of CAUSE_PAIRS) for (const subj of ['saya', 'dia'] as const) for (const form of ['sebab', 'kerana']) put({ rel: 'cause', subj, reason, out: o, form });
+        break;
+      case 'tetapi':
+        for (const T of THINGS) for (const [g, b] of evalPairs(T.id)) { put({ rel: 'contrast', thing: T.id, x: g, y: b }); put({ rel: 'contrast', thing: T.id, x: b, y: g }); }
+        break;
+      case 'kalau':
+        for (const R of RULES) for (const c of [0, 1]) for (const o of [0, 1]) {
+          if (c !== o && !R.alsoOk?.some(([cc, oo]) => cc === c && oo === o)) continue;
+          for (const form of ['front', 'back']) put({ rel: 'cond', rule: R.id, c, o, form });
+        }
+        break;
+    }
+    return out;
+  }
+
+  it('never offers the nonsense sentences that were reported, and lists no implausible day, cause, point pair or rule', () => {
+    // The options (the pool of wrong sentences and the reply answers). The explorer says what the learner built, so it is not in it.
+    const all = SAMBUNG_PARTS.flatMap((p) => [
+      ...partClaims(p).flatMap((c) => claimPool(p, pictureFor(c)).flatMap((d) => allForms(d, p))),
+      ...allExchanges().filter((e) => e.part === p).flatMap((e) => e.options),
+    ]).map(norm);
+    for (const bad of ['sebelum balik rumah saya bangun', 'sebelum pergi kerja saya tidur', 'saya tidak makan sebab saya sejuk', 'saya tidur sebab saya lapar', 'saya makan sebab saya penat', 'tidak sedap tetapi pedas', 'sedap tetapi tidak pedas', 'kalau lapar saya tidak makan', 'kalau lambat saya jalan kaki', 'sebelum bangun saya mandi'])
+      expect(all, bad).not.toContain(bad);
+  });
+
+  it('read: every wrong sentence is a curated pair or the right pair the other way round, and false of the picture', () => {
+    const rng = seeded(11);
+    for (const p of SAMBUNG_PARTS) {
+      const ok = curatedTexts(p);
+      for (const s of partSentences(p))
+        for (let k = 0; k < 2; k++) {
+          const q = sentenceQuestion(s, 'read', rng);
+          q.options.forEach((o, i) => {
+            if (i === q.answer || o.kind !== 'ms') return;
+            expect(ok.has(norm(o.text)), `${p}: «${s.reading.text}» offered «${o.text}»`).toBe(true);
+            expect(trueForms(p, q.shown, 'subj' in s.claim ? s.claim.subj : undefined).has(norm(o.text)), `${p}: «${o.text}» is true of the picture`).toBe(false);
+          });
+        }
+    }
+  });
+
+  it('pick: every wrong picture is a curated sequence, route, cause, point pair or rule, and false of the sentence', () => {
+    const rng = seeded(12);
+    for (const p of SAMBUNG_PARTS)
+      for (const s of partSentences(p))
+        for (let k = 0; k < 2; k++) {
+          const q = sentenceQuestion(s, 'pick', rng);
+          q.options.forEach((o, i) => {
+            if (i === q.answer) return;
+            const label = `${p}: «${s.reading.text}» offered ${JSON.stringify(o)}`;
+            expect(holds(s.claim, o), label).toBe(false);
+            switch (o.kind) {
+              case 'seq': expect(o.acts.length === 2 && dayOk(p, o.acts[0], o.acts[1]), label).toBe(true); break;
+              case 'route': expect(o.steps.length === 2 && routeOk(o.steps[0], o.steps[1]), label).toBe(true); break;
+              case 'cause': expect(CAUSE_PAIRS.some(([r, x]) => r === o.reason && x === o.out), label).toBe(true); break;
+              case 'eval': expect(evalOk(o.thing, o.props[0], o.props[1]), label).toBe(true); break;
+              case 'fork': expect(forkOk(o.rule, o.map), label).toBe(true); break;
+              default: throw new Error(label);
+            }
+          });
+        }
+  });
+
+  it('reply: every wrong answer is a curated pair for the question asked, and false of the picture', () => {
+    const okTexts = new Map(SAMBUNG_PARTS.map((p) => [p, curatedTexts(p)]));
+    const bySay = (ms: string) => ACTS.find((a) => a.after === ms)!;
+    for (const e of allExchanges()) {
+      const wrong = e.options.filter((o) => o !== e.answer.text);
+      expect(wrong.length, e.question.ms).toBeGreaterThanOrEqual(2);
+      for (const o of wrong) {
+        const label = `${e.part}: «${e.question.ms}» offered «${o}»`;
+        switch (e.part) {
+          case 'sebelum': {
+            // «Bila awak mandi?»: «Sebelum X.» puts X after the asked step, «Selepas X.» before it; X is a curated neighbour.
+            const acts = (e.cue as { acts: string[] }).acts;
+            const y = ACTS.find((a) => `Bila awak ${a.clause}?` === e.question.ms)!.id;
+            const m = o.match(/^(Sebelum|Selepas) (.+)\.$/)!;
+            const x = bySay(m[2]).id;
+            expect(m && x, label).toBeTruthy();
+            if (m[1] === 'Sebelum') { expect(dayOk('sebelum', y, x), label).toBe(true); expect(acts.indexOf(x) > acts.indexOf(y) && acts.indexOf(x) >= 0, label).toBe(false); }
+            else { expect(dayOk('sebelum', x, y), label).toBe(true); expect(acts.indexOf(x) >= 0 && acts.indexOf(x) < acts.indexOf(y), label).toBe(false); }
+            break;
+          }
+          case 'sebab': {
+            const cue = e.cue as { reason: string; out: string };
+            const reason = REASONS.find((r) => o.endsWith(` ${r.ms}.`))!.id;
+            expect(CAUSE_ALSO[cue.out], label).toContain(reason);
+            expect(reason, label).not.toBe(cue.reason);
+            break;
+          }
+          case 'tetapi': {
+            const cue = e.cue as { thing: string; props: [string, string] };
+            const m = o.match(/^(.+), tetapi (.+)\.$/)!;
+            const id = (t: string) => PROPS.find((x) => cap(x.ms) === t || x.ms === t)!.id;
+            const [x, y] = [id(m[1]), id(m[2])];
+            expect(evalOk(cue.thing, x, y), label).toBe(true);
+            expect(new Set([x, y]).size === 2 && [x, y].every((v) => cue.props.includes(v)), label).toBe(false);
+            break;
+          }
+          case 'kemudian':
+          case 'kalau': expect(okTexts.get(e.part)!.has(norm(o)), label).toBe(true); break;
+        }
+      }
+    }
+  });
+});
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
 
 // ---------------------------------------------------------------- review file
 

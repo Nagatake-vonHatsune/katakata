@@ -404,7 +404,7 @@ export function sudahExchange(actId: string, done: boolean): Exchange {
   };
 }
 
-/** «Bila awak akan balik?» → «Esok.» / «Lusa.» / «Minggu depan.» (a past word as the trap). */
+/** «Bila awak akan balik?» → «Esok.» / «Lusa.» / «Minggu depan.» / «Hari ini.» (all things one can say about a plan; a past word never answers «akan»). */
 export function akanExchange(actId: string, when: When): Exchange {
   const a = activity(actId);
   return {
@@ -414,7 +414,7 @@ export function akanExchange(actId: string, when: When): Exchange {
     cue: { kind: 'line', mark: 'future', when, act: actId },
     answer: reading(`${cap(when)}.`),
     answerMeaning: { en: `${cap(WHEN[when].en)}.`, ja: `${WHEN[when].ja}です。` },
-    options: [...AKAN_WHEN.map((w) => `${cap(w)}.`), 'Semalam.'],
+    options: [...AKAN_WHEN.map((w) => `${cap(w)}.`), 'Hari ini.'],
   };
 }
 
