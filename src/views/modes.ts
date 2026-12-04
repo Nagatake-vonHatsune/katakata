@@ -82,6 +82,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
       // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.
       chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
+      // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
+      chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: 'ms' }, f.frame), h('br'), h('span', { class: 'muted small' }, lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en))))),
       scene
         ? h(

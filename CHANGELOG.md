@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- **Sebab & Kalau (4 Dec 2026, F8 of the Kata-Kata × Hanashishou concept-ladder plan, the linking ladder, Malay only, Level 1).** A drill for joining sentences (つなぎ言葉, Japanese draft), 🔗 on Home after ⚖️, route `#/sambung/ms[/<part>]`, open from day one; name and route are working choices for Sam.
+  - Five parts, each open from the chapter its linker is taught and guarded at that chapter: Sebelum / Selepas (ch 4, g08), Sebab / Kerana (ch 5, g05, f06), Tetapi (ch 5, g03, f02), Kemudian (ch 7, g04, f03; routes to the station, bank, toilet, hospital), Kalau (ch 7, g05, f05). Generators in `src/core/sambung.ts`, every word a core ledger row placed at or before the part's chapter.
+  - Pictures without English: numbered step strips, a 💡 reason ⇒ outcome, a thing with 👍 and 👎 points, a route, a condition fork. An option is right exactly when its claim holds for the picture, so «Saya makan sebelum tidur» and «Saya tidur selepas makan» are both right; builds accept every true wording and their decoys swap the linker or the clause order. The spoken «tapi» is only a labelled variant of «tetapi».
+  - Explorer (picture first; the sentence and the other true wordings follow the chips), rounds of 8 (read, pick, build, reply), two charts. Record `state.sambung` (migrate, savefile merge, progress-report line), mistakes with game `sambung`, a drill button on Sedia Kelas chapter 7. Hanashishou: nine Malay episodes (chapters 14 to 16) as plain `#/play` links.
+  - Teacher mode: `ClassSource {kind:'sambung'}`, Explore and Round (8 slides), launcher tab 🔗 after ⚖️; keys unchanged; class runs write nothing.
+  - Guru chapters 4, 5 and 7: c04 g08, c05 g03 and g05, c07 g04 and g05 carry drill links to the parts (Malay labels are part titles only). `tools/concepts-check.mjs` and `tools/guru-check.mjs` accept `#/sambung/ms[/<part>]`.
+  - Guard: `tests/unit/sambung.test.ts` checks every generated Malay string (4,199 distinct across the parts) with the stage checker at its part's chapter. Review file `docs/review/sambung-ms-lines.csv` (`npm run sambung:review`). e2e `tests/e2e/sambung.cjs`, screenshots `docs/sebab-kalau/`.
+  - No ledger row, rule or `content/concepts/` change (proposed pointers and words wanted are in HANDOFF).
+
 - **Lebih & Paling (4 Dec 2026, F8 of the Kata-Kata × Hanashishou concept-ladder plan, Malay only, Level 1).** A drill for comparing (比較, Japanese draft), ⚖️ on Home beside ⏳, route `#/banding/ms[/<part>]`, open from day one; name and route are working choices for Sam.
   - Six parts from Guru chapter 6 (g02 to g06, frames f01 to f07): Lebih … daripada, Kurang … daripada, Sama … dengan (setinggi, semahal), Paling (termurah, terbesar, terbaik), Sangat / Terlalu (… sekali, amat), Yang mana? (Saya pilih …). Generators in `src/core/banding.ts`, every word a core ledger row placed at chapter ≤ 6.
   - Pictures a Japanese learner reads without English: bars with values (RM, m², cm, °C, ★, people) and a gauge with a dashed limit line. An option is right exactly when its claim holds for the picture, so equivalent wordings are never marked wrong.

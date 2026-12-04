@@ -306,8 +306,8 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await page.goto(BASE + '#/guru/4/grammar');
     await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
     const links = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
-    assert(JSON.stringify(links.map((x) => [x.id, x.routes])) === JSON.stringify([['g04', ['#/kala/ms/kali']], ['g06', ['#/kala/ms/sudah', '#/kala/ms/sedang', '#/kala/ms/akan']], ['g07', ['#/kala/ms/pernah']]]), `chapter 4: g04, g06 and g07 carry the drill links ${JSON.stringify(links.map((x) => [x.id, x.routes]))}`);
-    assert(links.every((x) => x.text.every((t) => t.includes('Sudah & Selalu'))), 'each link names the drill');
+    assert(JSON.stringify(links.map((x) => [x.id, x.routes])) === JSON.stringify([['g04', ['#/kala/ms/kali']], ['g06', ['#/kala/ms/sudah', '#/kala/ms/sedang', '#/kala/ms/akan']], ['g07', ['#/kala/ms/pernah']], ['g08', ['#/sambung/ms/sebelum']]]), `chapter 4: g04, g06, g07 and g08 carry the drill links ${JSON.stringify(links.map((x) => [x.id, x.routes]))}`);
+    assert(links.every((x) => x.text.every((t) => t.includes(x.id === 'g08' ? 'Sebab & Kalau' : 'Sudah & Selalu'))), 'each link names the drill');
     assert(await noSideways(page), 'phone: the links cause no sideways scrolling');
     await page.click('a.guru-drill[href="#/kala/ms/kali"]');
     await page.waitForSelector('.screen[data-part="kali"] .kala-ladder');
@@ -324,6 +324,20 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await page.click('a.guru-drill[href="#/banding/ms/paling"]');
     await page.waitForSelector('.screen[data-part="paling"] .bd-bars');
     assert(page.url().endsWith('#/banding/ms/paling'), 'the link opens the «paling» explorer with its bars');
+    await page.goBack();
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    // Chapters 5 and 7: the linking points link to the Sebab & Kalau parts (chapter 4 g08 is checked above).
+    for (const [ch, want] of [[5, [['g03', ['#/sambung/ms/tetapi']], ['g05', ['#/sambung/ms/sebab']]]], [7, [['g04', ['#/sambung/ms/kemudian']], ['g05', ['#/sambung/ms/kalau']]]]]) {
+      await page.goto(BASE + `#/guru/${ch}/grammar`);
+      await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+      const ls = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+      assert(JSON.stringify(ls.map((x) => [x.id, x.routes])) === JSON.stringify(want), `chapter ${ch}: the linking points carry the Sebab & Kalau links ${JSON.stringify(ls.map((x) => [x.id, x.routes]))}`);
+      assert(ls.every((x) => x.text.every((t) => t.includes('Sebab & Kalau'))), `each chapter ${ch} link names the drill`);
+      assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
+    }
+    await page.click('a.guru-drill[href="#/sambung/ms/kalau"]');
+    await page.waitForSelector('.screen[data-part="kalau"] .sb-fork');
+    assert(page.url().endsWith('#/sambung/ms/kalau'), 'the link opens the «kalau» explorer with its fork');
     await page.goBack();
     await page.waitForSelector('.guru-page[data-section="grammar"]');
     assert(before === (await idbAll(page)), 'following a drill link changes nothing in IndexedDB');

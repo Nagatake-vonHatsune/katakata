@@ -16,6 +16,7 @@ import { renderLaju } from './views/laju';
 import { renderNombor } from './views/nombor';
 import { renderKala } from './views/kala';
 import { renderBanding } from './views/banding';
+import { renderSambung } from './views/sambung';
 import { deepLink } from './core/route';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
@@ -103,6 +104,8 @@ function render(): void {
       return renderKala(root, go, arg, sub);
     case 'banding':
       return renderBanding(root, go, arg, sub);
+    case 'sambung':
+      return renderSambung(root, go, arg, sub);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':
