@@ -154,7 +154,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
   jika, apabila, supaya, walaupun, jadi, kata (Ch14); campur, salah (extension); sambung, penghubung, gosok gigi, «selepas itu» / «sebelum itu» and «apa
   sebab» as phrases (no row). Guru's own examples «Saya baca buku sebelum tidur» and «Kerana hujan» could not be used. (3) Proposed `concepts.json`
   pointers on linking ms A1 (rule 10, not applied): `#/sambung/ms`, and `#/sambung/ms/sebelum`, `sebab`, `tetapi`, `kemudian`, `kalau`. (4) Hanashishou:
-  its `BACK_PATTERNS` has no `#/sambung` yet, and Kata-Kata does not send the L1 link parameters, so the episode links are plain `#/play`. (5) The
+  the episode links carry target=ms, from=katakata, concept=linking and back=#/sambung/ms/<part> (`hsPlayUrl`); Hanashishou's `BACK_PATTERNS` accepts `#/sambung` from its PR #11. (5) The
   Japanese drafts in `docs/review/sambung-ms-lines.csv` and the interface strings; native reading of the Malay lines. Not built: Level 2 (jika,
   apabila, supaya, walaupun, jadi), English.
 

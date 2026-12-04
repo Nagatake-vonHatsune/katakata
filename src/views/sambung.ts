@@ -4,7 +4,7 @@
 // nothing here touches the review schedule. Route #/sambung/ms[/<part>].
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
-import { hsEpisodeUrl } from '../core/kala';
+import { hsPlayUrl } from '../core/kala';
 import {
   actOf, CAUSE_PAIRS, evalPairs, explorerActs, explorerPicture, explorerSays, explorerStart, HS_EPISODES, PART_CHAPTER, propOf, reasonOf, round, RULES,
   SAMBUNG_CHAPTER, SAMBUNG_PART_ICON, SAMBUNG_PART_MS, SAMBUNG_PARTS, sambungItem, buildMatches, STEPS, SUBJ_ORDER, SUBJECTS, thingOf, THINGS,
@@ -333,7 +333,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
 
 /**
  * «Next in Hanashishou 話匠»: Malay episodes where the linker comes up in a line the learner says (checked in the story files).
- * A plain #/play link, as Sudah & Selalu's: Kata-Kata does not send Hanashishou's link parameters (target, from, back) yet.
+ * Links carry target=ms, from=katakata, concept=linking and back=#/sambung/ms/<part> (Hanashishou SPEC 8.2), like Sudah & Selalu's.
  */
 function hanashishou(part: SambungPart): HTMLElement {
   const eps = HS_EPISODES[part];
@@ -342,7 +342,7 @@ function hanashishou(part: SambungPart): HTMLElement {
     { class: 'card-box stack kala-hs sambung-hs' },
     h('h3', null, t('sambung.hs.title')),
     h('p', { class: 'small' }, t('sambung.hs.body')),
-    h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsEpisodeUrl(HANASHISHOU_URL, e.pack, e.episode), target: '_blank', rel: 'noopener', class: 'kala-hs-link sambung-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sambung.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
+    h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsPlayUrl(HANASHISHOU_URL, e.pack, e.episode, 'linking', `#/sambung/ms/${part}`), target: '_blank', rel: 'noopener', class: 'kala-hs-link sambung-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sambung.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
     part === 'tetapi' ? h('p', { class: 'small muted' }, t('sambung.hs.tapi')) : null,
     h('p', { class: 'small muted' }, t('kala.hs.lang')),
   );

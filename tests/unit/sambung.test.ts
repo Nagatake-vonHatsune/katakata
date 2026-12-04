@@ -518,3 +518,20 @@ describe('review file', () => {
     console.log(`sambung review file: ${want.split('\n').length - 2} rows`);
   });
 });
+
+describe('Sebab & Kalau Hanashishou links (hsPlayUrl)', () => {
+  it('carry target=ms, from, concept=linking and an allowed back route', async () => {
+    const { hsPlayUrl } = await import('../../src/core/kala');
+    const { HS_EPISODES, SAMBUNG_PARTS } = await import('../../src/core/sambung');
+    const BACK = /^#\/sambung(\/[A-Za-z0-9_-]{1,40}){0,3}$/;
+    for (const part of SAMBUNG_PARTS) for (const e of HS_EPISODES[part]) {
+      const u = new URL(hsPlayUrl('https://hanashishou.vonhatsune.workers.dev/', e.pack, e.episode, 'linking', `#/sambung/ms/${part}`));
+      const q = new URLSearchParams(u.hash.slice(u.hash.indexOf('?') + 1));
+      expect(q.get('target')).toBe('ms');
+      expect(q.get('from')).toBe('katakata');
+      expect(q.get('concept')).toBe('linking');
+      expect(q.get('back')).toBe(`#/sambung/ms/${part}`);
+      expect(BACK.test(q.get('back')!)).toBe(true);
+    }
+  });
+});

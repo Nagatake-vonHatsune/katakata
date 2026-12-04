@@ -229,7 +229,7 @@ const LATER_FOR_4 = /\b(kemudian|kalau|sebab|kerana|tetapi|tapi|naik|jalan|lapar
     assert(dirs.includes('build'), `${part}: the round has a build question`);
     const links = page.locator('.sambung-hs-link');
     assert((await links.count()) >= 1, `${part}: the summary links Hanashishou episodes`);
-    for (const href of await links.evaluateAll((as) => as.map((a) => a.getAttribute('href')))) assert(/#\/play\/[a-z-]+\/[a-z_]+$/.test(href), `${part}: a plain #/play link (${href})`);
+    for (const href of await links.evaluateAll((as) => as.map((a) => a.getAttribute('href')))) assert(new RegExp(`#/play/[a-z-]+/[a-z_]+\\?target=ms&from=katakata&concept=linking&back=%23%2Fsambung%2Fms%2F${part}$`).test(href), `${part}: #/play link with target, concept and back (${href})`);
     if (part === 'kalau') await shot(`${n}-${part}-summary`);
   }
   assert(chartsShot.size === 2, 'both charts were opened from feedback');
