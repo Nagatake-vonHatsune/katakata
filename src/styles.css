@@ -1988,6 +1988,45 @@ button.nm-rel-cell { cursor: pointer; }
 .cl-explore.banding .bd-bars, .cl-explore.banding .bd-gauge { max-width: min(34rem, 100%); }
 .cl-kq .kala-pic-big .bd-bars, .cl-kq .kala-pic-big .bd-gauge { max-width: min(30rem, 100%); }
 .cl-kq .kala-opt-pic .bd-bars, .cl-kq .kala-opt-pic .bd-gauge { max-width: 14rem; }
+
+/* Sebab & Kalau: pictures are icons with circled step numbers, 👍/👎 marks and arrows (no words). */
+.sb-pic { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 8px 10px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); }
+.sb-step { display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 10px; background: var(--surface, #fff); border: 1px solid var(--line); }
+.sb-num { font-size: 1.25rem; font-weight: 800; color: var(--muted); }
+.sb-icon { font-size: 1.9rem; line-height: 1.1; }
+.sb-small .sb-icon { font-size: 1.35rem; }
+.sb-small .sb-num { font-size: 1rem; }
+.sb-small { padding: 4px 6px; gap: 4px; }
+.sb-arrow { font-size: 1.4rem; font-weight: 800; color: var(--muted); }
+.sb-at { font-size: 1.3rem; }
+.sb-not { position: relative; }
+.sb-not::after { content: ''; position: absolute; left: -2px; right: -2px; top: 50%; border-top: 3px solid var(--danger); transform: rotate(-35deg); }
+.sb-reason { background: var(--brand-soft); }
+.sb-thing { font-size: 2.3rem; }
+.sb-point { display: inline-flex; align-items: center; gap: 2px; padding: 3px 8px; border-radius: 999px; border: 2px solid var(--line); }
+.sb-good { border-color: var(--accent); }
+.sb-bad { border-color: var(--danger); }
+.sb-mark { font-size: 1.3rem; }
+.sb-price { font-size: 1.05rem; font-weight: 800; }
+.sb-small .sb-price { font-size: 0.9rem; }
+.sb-fork { flex-wrap: nowrap; }
+.sb-root { font-size: 2rem; }
+.sb-branches { display: flex; flex-direction: column; gap: 6px; }
+.sb-branch { display: flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 10px; border: 2px solid transparent; }
+.sb-branch.on { border-color: var(--accent); background: var(--brand-soft); }
+.sb-cond { font-size: 1.2rem; font-weight: 800; }
+.sb-fork-arm { color: var(--muted); font-size: 1.2rem; }
+.sb-goal { background: var(--brand-soft); }
+.sambung-part-ch { margin-left: 8px; font-size: 0.8rem; }
+.sambung-also { margin-top: 6px; }
+.sambung-also ul { margin: 0; }
+.sambung-ask { margin-bottom: 4px; }
+.sambung-ask-answer { margin: 2px 0 8px; }
+.sambung-control { gap: 2px; }
+.sambung-options-pics .sambung-opt { min-height: 0; }
+.cl-explore.sambung { max-width: 52rem; }
+.cl-kq .kala-pic-big .sb-pic .sb-icon { font-size: 2.6rem; }
+.cl-kq .kala-opt-pic .sb-pic { max-width: 16rem; }
 .kala-drill-btn { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .kala-pulse { animation: none; } }
 

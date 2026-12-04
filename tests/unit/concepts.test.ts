@@ -53,6 +53,9 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('#/banding/en')).toBe(true);
     expect(bad('#/banding/ms/ter')).toBe(true);
     expect(bad('#/banding')).toBe(true);
+    expect(bad('#/sambung/en')).toBe(true);
+    expect(bad('#/sambung/ms/jika')).toBe(true);
+    expect(bad('#/sambung')).toBe(true);
     expect(bad('ep:office/nope', 'en')).toBe(true);
     expect(bad('fw:nope', 'en')).toBe(true);
     expect(bad('lf:affixed_verbs@2')).toBe(true);
@@ -66,6 +69,8 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('#/kala/ms/kali')).toBe(false);
     expect(bad('#/banding/ms')).toBe(false);
     for (const part of ['lebih', 'kurang', 'sama', 'paling', 'sangat', 'mana']) expect(bad(`#/banding/ms/${part}`)).toBe(false);
+    expect(bad('#/sambung/ms')).toBe(false);
+    for (const part of ['sebelum', 'sebab', 'tetapi', 'kemudian', 'kalau']) expect(bad(`#/sambung/ms/${part}`)).toBe(false);
     expect(bad('x04')).toBe(false);
     expect(bad('lf:affixed_verbs@3')).toBe(false);
   });
