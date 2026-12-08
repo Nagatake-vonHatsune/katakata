@@ -468,7 +468,7 @@ describe('Sebab & Kalau in class: ClassSource sambung, activities sambung and ex
 });
 
 describe('Warna & Saiz in class: ClassSource sifat, activities sifat and explore', () => {
-  const parts = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa'] as const;
+  const parts = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan'] as const;
   const src = (part: (typeof parts)[number]) => ({ kind: 'sifat', lang: 'ms', part }) as const;
 
   it('a part offers its explorer (1 slide) and a round of 8, and nothing else', () => {
@@ -491,6 +491,15 @@ describe('Warna & Saiz in class: ClassSource sifat, activities sifat and explore
       expect(buildSlides(src(part), 'sambung')).toEqual([]);
       expect(buildSlides(src(part), 'words')).toEqual([]);
     }
+  });
+
+  it('a class round of «yang» carries the chapter 6 «Yang mana?» items, each marked ch 6 («Bab 6»); no other part has any', () => {
+    for (let k = 0; k < 20; k++) {
+      const slides = buildSlides(src('yang'), 'sifat') as Array<Extract<Slide, { kind: 'fq' }>>;
+      expect(slides.filter((x) => x.q.ch === 6)).toHaveLength(3);
+      for (const x of slides.filter((y) => y.q.ch === 6)) expect(`${x.q.shown.kind === 'ms' ? x.q.shown.text : ''} ${x.q.reading.text}`.trim()).toMatch(/mana|^Yang /);
+    }
+    for (const part of parts.filter((x) => x !== 'yang')) for (const x of buildSlides(src(part), 'sifat') as Array<Extract<Slide, { kind: 'fq' }>>) expect(x.q.ch, part).toBeUndefined();
   });
 
   it('the keys work on a round: 1 to 4 choose, Next reveals first, a build question takes tiles', () => {

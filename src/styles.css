@@ -2062,6 +2062,16 @@ button.nm-rel-cell { cursor: pointer; }
 .rf-meaning { margin-top: 2px; }
 .rf-draft { margin-left: 6px; font-size: 0.7rem; padding: 0 6px; }
 .rf-note { margin: 8px 0 0; }
+.rf-chip { margin-left: 6px; font-size: 0.7rem; padding: 0 6px; }
+/* The two uses of «rasa» side by side (a taste, a feeling): two halves on a wide card, stacked on a phone. */
+.rf-versus { display: block; }
+.rf-heading { font-weight: 700; margin-bottom: 4px; }
+.rf-halves { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: stretch; }
+.rf-half { display: grid; grid-template-rows: auto 1fr; gap: 6px; padding: 8px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card, transparent); align-content: start; }
+.rf-vs { align-self: center; font-weight: 800; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+@media (max-width: 34rem) { .rf-halves { grid-template-columns: 1fr; } .rf-vs { justify-self: center; } }
+.cl-explore .rf-halves, :root[data-teacher] .rf-halves { grid-template-columns: 1fr auto 1fr; }
+.sifat-bab { display: inline-block; margin-left: 6px; font-size: 0.75rem; padding: 0 8px; border-radius: 999px; background: var(--brand-soft); color: var(--text); font-weight: 700; vertical-align: 1px; }
 .kala-drill-btn { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .kala-pulse { animation: none; } }
 

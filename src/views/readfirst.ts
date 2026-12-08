@@ -19,6 +19,11 @@ export interface ReadFirstItem {
   picture?: Element | null;
   /** A wrong word order, shown crossed out. */
   wrong?: string;
+  /** A small chip on the row (a chapter label such as «Bab 6»). */
+  chip?: string;
+  /** A second half shown beside this one («rasa» for a taste against «rasa» for a feeling); `heading` names the pair. */
+  versus?: ReadFirstItem;
+  heading?: string;
 }
 
 export interface ReadFirstOptions {
@@ -49,31 +54,38 @@ function formEl(form: string, slot: (id: string) => string): HTMLElement {
 
 export function readFirstCard(o: ReadFirstOptions): HTMLElement {
   const slot = o.slot ?? ((id: string) => id);
-  const rows = o.items.map((it) =>
+  /** The picture and the text of one row (or of one half of a «versus» row). */
+  const body = (it: ReadFirstItem): Array<HTMLElement | null> => [
+    it.picture ? h('div', { class: 'rf-pic' }, it.picture) : null,
     h(
-      'li',
-      { class: 'rf-row' },
-      it.picture ? h('div', { class: 'rf-pic' }, it.picture) : null,
+      'div',
+      { class: 'rf-text' },
+      h('div', { class: 'rf-head' }, formEl(it.form, slot), h('span', { class: 'rf-use small' }, ' · ', it.use), it.chip ? h('span', { class: 'kala-chip rf-chip', lang: 'ms' }, it.chip) : null),
       h(
         'div',
-        { class: 'rf-text' },
-        h('div', { class: 'rf-head' }, formEl(it.form, slot), h('span', { class: 'rf-use small' }, ' · ', it.use)),
-        h(
-          'div',
-          { class: 'rf-example' },
-          h('b', { lang: 'ms' }, it.example.text),
-          canSpeak() ? button('🔊', () => void speak(it.example.text), 'btn btn-audio btn-small rf-listen') : null,
-          it.example.variants.length ? h('span', { class: 'small muted rf-variants' }, it.example.variants.map((v) => h('span', null, ' · ', t('nm.label.' + v.label), ': ', h('span', { lang: 'ms' }, v.text)))) : null,
-        ),
-        it.wrong ? h('div', { class: 'rf-wrong small' }, h('span', { 'aria-hidden': 'true' }, '✗ '), h('s', { lang: 'ms' }, it.wrong)) : null,
-        h(
-          'div',
-          { class: 'rf-meaning small muted' },
-          h('span', { lang: 'en' }, it.meaning.en),
-          h('span', { class: 'rf-ja', lang: 'ja' }, ' · ', it.meaning.ja, o.jaPending ? h('span', { class: 'kala-chip rf-draft' }, t('rf.draft')) : null),
-        ),
+        { class: 'rf-example' },
+        h('b', { lang: 'ms' }, it.example.text),
+        canSpeak() ? button('🔊', () => void speak(it.example.text), 'btn btn-audio btn-small rf-listen') : null,
+        it.example.variants.length ? h('span', { class: 'small muted rf-variants' }, it.example.variants.map((v) => h('span', null, ' · ', t('nm.label.' + v.label), ': ', h('span', { lang: 'ms' }, v.text)))) : null,
+      ),
+      it.wrong ? h('div', { class: 'rf-wrong small' }, h('span', { 'aria-hidden': 'true' }, '✗ '), h('s', { lang: 'ms' }, it.wrong)) : null,
+      h(
+        'div',
+        { class: 'rf-meaning small muted' },
+        h('span', { lang: 'en' }, it.meaning.en),
+        h('span', { class: 'rf-ja', lang: 'ja' }, ' · ', it.meaning.ja, o.jaPending ? h('span', { class: 'kala-chip rf-draft' }, t('rf.draft')) : null),
       ),
     ),
+  ];
+  const rows = o.items.map((it) =>
+    it.versus
+      ? h(
+          'li',
+          { class: 'rf-row rf-versus' },
+          it.heading ? h('div', { class: 'rf-heading' }, it.heading) : null,
+          h('div', { class: 'rf-halves' }, h('div', { class: 'rf-half' }, body(it)), h('span', { class: 'rf-vs', 'aria-hidden': 'true' }, 'vs'), h('div', { class: 'rf-half' }, body(it.versus))),
+        )
+      : h('li', { class: 'rf-row' }, body(it)),
   );
   const box = h(
     'details',
