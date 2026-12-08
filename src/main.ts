@@ -17,6 +17,7 @@ import { renderNombor } from './views/nombor';
 import { renderKala } from './views/kala';
 import { renderBanding } from './views/banding';
 import { renderSambung } from './views/sambung';
+import { renderSifat } from './views/sifat';
 import { renderKonsep } from './views/konsep';
 import { deepLink } from './core/route';
 import { renderStretch } from './views/stretch';
@@ -107,6 +108,8 @@ function render(): void {
       return renderBanding(root, go, arg, sub);
     case 'sambung':
       return renderSambung(root, go, arg, sub);
+    case 'sifat':
+      return renderSifat(root, go, arg, sub);
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'students':

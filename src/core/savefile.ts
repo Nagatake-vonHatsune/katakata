@@ -98,6 +98,9 @@ const mergeBanding = (a: AppState['banding'] = {}, b: AppState['banding'] = {}):
 /** Sebab & Kalau records: the same shape again. */
 const mergeSambung = (a: AppState['sambung'] = {}, b: AppState['sambung'] = {}): AppState['sambung'] => mergeKala(a, b);
 
+/** Warna & Saiz records: the same shape again. */
+const mergeSifat = (a: AppState['sifat'] = {}, b: AppState['sifat'] = {}): AppState['sifat'] => mergeKala(a, b);
+
 function later(a?: string, b?: string): boolean {
   return (a ?? '') > (b ?? '');
 }
@@ -170,6 +173,7 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     kala: mergeKala(local.kala, incoming.kala),
     banding: mergeBanding(local.banding, incoming.banding),
     sambung: mergeSambung(local.sambung, incoming.sambung),
+    sifat: mergeSifat(local.sifat, incoming.sifat),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }

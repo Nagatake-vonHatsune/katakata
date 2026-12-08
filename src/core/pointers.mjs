@@ -65,7 +65,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -89,6 +89,7 @@ export function resolvePointer(ptr, lang, kk, hs) {
       if (route === 'kala' && !(arg === 'ms' && (!sub || kk.kalaParts.has(sub)))) return bad(`Sudah & Selalu has no page "${[arg, sub].filter(Boolean).join('/')}" (kala/ms or kala/ms/<part>)`);
       if (route === 'banding' && !(arg === 'ms' && (!sub || kk.bandingParts.has(sub)))) return bad(`Lebih & Paling has no page "${[arg, sub].filter(Boolean).join('/')}" (banding/ms or banding/ms/<part>)`);
       if (route === 'sambung' && !(arg === 'ms' && (!sub || kk.sambungParts.has(sub)))) return bad(`Sebab & Kalau has no page "${[arg, sub].filter(Boolean).join('/')}" (sambung/ms or sambung/ms/<part>)`);
+      if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms or sifat/ms/<part>)`);
       return [];
     }
     case 'frame':

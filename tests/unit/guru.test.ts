@@ -209,8 +209,8 @@ describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
   it('chapters 4, 5 and 7: each linking point links to its Sebab & Kalau part', () => {
     const routes = (ch: number, id: string) => point(JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === ch))), id).drills.map((d: any) => d.route);
     expect(routes(4, 'ms-c04-g08')).toEqual(['#/sambung/ms/sebelum']);
-    expect(routes(5, 'ms-c05-g03')).toEqual(['#/sambung/ms/tetapi']);
-    expect(routes(5, 'ms-c05-g05')).toEqual(['#/sambung/ms/sebab']);
+    expect(routes(5, 'ms-c05-g03')).toEqual(['#/sambung/ms/tetapi', '#/sifat/ms/warna', '#/sifat/ms/rasa']);
+    expect(routes(5, 'ms-c05-g05')).toEqual(['#/sambung/ms/sebab', '#/sifat/ms/rasa']);
     expect(routes(7, 'ms-c07-g04')).toEqual(['#/sambung/ms/kemudian']);
     expect(routes(7, 'ms-c07-g05')).toEqual(['#/sambung/ms/kalau']);
     for (const ch of [4, 5, 7]) {
@@ -225,6 +225,17 @@ describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
     const g4 = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 4)));
     point(g4, 'ms-c04-g08').drills[0].label.ms = 'Sebab & Kalau: Sebelum / Selepas';
     expect(errorsFor(g4).join('\n')).toMatch(/kalau/);
+  });
+
+  it('chapter 5: the adjective points link to their Warna & Saiz parts; a part that is not a page is blocked', () => {
+    const g = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 5)));
+    const routes = (id: string) => point(g, id).drills.map((d: any) => d.route);
+    expect(routes('ms-c05-g02')).toEqual(['#/sifat/ms/susunan', '#/sifat/ms/saiz', '#/sifat/ms/tidak']);
+    expect(routes('ms-c05-g04')).toEqual(['#/sifat/ms/yang']);
+    expect(routes('ms-c05-g06')).toEqual(['#/sifat/ms/saiz']);
+    expect(errorsFor(g)).toEqual([]);
+    point(g, 'ms-c05-g04').drills[0].route = '#/sifat/ms/bentuk';
+    expect(errorsFor(g).join('\n')).toMatch(/drill #\/sifat\/ms\/bentuk: Warna & Saiz has no page/);
   });
 
   it('no other chapter has a drill yet', () => {

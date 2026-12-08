@@ -59,7 +59,7 @@ export function nomborItem(q: Question): string {
 
 export interface MistakeItem {
   id: string;
-  kind: 'card' | 'frame' | 'line' | 'nombor' | 'kala' | 'banding' | 'sambung';
+  kind: 'card' | 'frame' | 'line' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
   game: MistakeGame;
   /** The Malay of the item (the word, the sentence, the line, or the number's reading). */
   text: string;
@@ -95,6 +95,7 @@ export function groupMistakes(s: AppState = state, limit = 40): MistakeItem[] {
       else if (e.id.startsWith('kala:')) Object.assign(it, { kind: 'kala', text: e.right });
       else if (e.id.startsWith('banding:')) Object.assign(it, { kind: 'banding', text: e.right });
       else if (e.id.startsWith('sambung:')) Object.assign(it, { kind: 'sambung', text: e.right });
+      else if (e.id.startsWith('sifat:')) Object.assign(it, { kind: 'sifat', text: e.right });
       by.set(e.id, it);
     }
     if (!it.answers.includes(e.answer) && it.answers.length < 3) it.answers.push(e.answer);

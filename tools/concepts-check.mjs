@@ -4,7 +4,7 @@
 // 2. Every pointer resolves:
 //    - Kata-Kata: `f:cNN-fNN` against the frames of the live Kelas packs (ms-cNN-fNN), `f:xNN-fNN` against a ⚡ pack's frames,
 //      `g:cNN-gNN` against the Guru chapter files' grammar points (ms-cNN-gNN), `xNN` against a live ⚡ pack, `#/route` against
-//      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts, the Lebih & Paling parts in src/core/banding.ts, the Sebab & Kalau parts in src/core/sambung.ts). `..` ranges resolve member by member.
+//      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts, the Lebih & Paling parts in src/core/banding.ts, the Sebab & Kalau parts in src/core/sambung.ts, the Warna & Saiz parts in src/core/sifat.ts). `..` ranges resolve member by member.
 //      (the resolver itself is src/core/pointers.mjs, shared with the #/konsep screens).
 //    - Hanashishou: against content/concepts/hanashishou-index.json, pinned to one Hanashishou commit (tools/hanashishou-index.mjs).
 // 3. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs; every English rung has a level_check.
@@ -40,8 +40,8 @@ export function loadKataKata(packs, root = ROOT) {
   }
   // Routes: the cases of the router in src/main.ts; `nombor` also takes one of its parts, `sedia/N` a chapter with a Kelas pack,
   // `kala/ms` (Sudah & Selalu, Malay only) optionally one of its parts (src/core/kala.ts), `banding/ms` (Lebih & Paling,
-  // Malay only) optionally one of its parts (src/core/banding.ts), and `sambung/ms` (Sebab & Kalau, Malay only) optionally one
-  // of its parts (src/core/sambung.ts).
+  // Malay only) optionally one of its parts (src/core/banding.ts), `sambung/ms` (Sebab & Kalau, Malay only) optionally one
+  // of its parts (src/core/sambung.ts), and `sifat/ms` (Warna & Saiz, Malay only) optionally one of its parts (src/core/sifat.ts).
   const main = readFileSync(join(root, 'src', 'main.ts'), 'utf8');
   const top = new Set([...main.matchAll(/case '([a-z]+)':/g)].map((m) => m[1]));
   const partsSrc = readFileSync(join(root, 'src', 'core', 'nombor.ts'), 'utf8').match(/export const PARTS: PartId\[\] = \[([^\]]*)\]/);
@@ -53,7 +53,9 @@ export function loadKataKata(packs, root = ROOT) {
   const bandingParts = new Set(bandingSrc ? [...bandingSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const sambungSrc = readFileSync(join(root, 'src', 'core', 'sambung.ts'), 'utf8').match(/export const SAMBUNG_PARTS: SambungPart\[\] = \[([^\]]*)\]/);
   const sambungParts = new Set(sambungSrc ? [...sambungSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
-  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, chapters };
+  const sifatSrc = readFileSync(join(root, 'src', 'core', 'sifat.ts'), 'utf8').match(/export const SIFAT_PARTS: SifatPart\[\] = \[([^\]]*)\]/);
+  const sifatParts = new Set(sifatSrc ? [...sifatSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
+  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */

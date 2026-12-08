@@ -1,0 +1,439 @@
+// End-to-end: Warna & Saiz (形容詞, #/sifat/ms). Opens the drill from the home screen of a brand-new learner, plays each of the
+// six parts once (Read-first card, explorer, 8 questions, feedback with the picture and its words, the summary with its
+// Hanashishou links), checks the record (state.sifat.ms) and the mistake log, the «Show names» switch, the Sedia Kelas chapter 5
+// button, the Malay interface and a first-run deep link. Then it photographs every picture type in light and dark on a phone,
+// and the teacher view (launcher tab, explorer slides, a question and its answer) in kancil light and rebel dark.
+// Screenshots go to docs/sifat/ (or SIFAT_SHOT_DIR).
+// Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/sifat.cjs
+const { chromium, devices } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+
+const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+const OUT = process.env.SIFAT_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'sifat');
+fs.mkdirSync(OUT, { recursive: true });
+const assert = (ok, msg) => {
+  if (!ok) throw new Error('FAILED: ' + msg);
+  console.log('ok:', msg);
+};
+
+function freshState(lang, settings = {}) {
+  return {
+    schemaVersion: 1,
+    createdAt: new Date().toISOString(),
+    profile: { name: 'Tanaka', onboarded: true, voice: 'none' },
+    settings: { lang, theme: 'light', kanaHints: true, backupReminder: false, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true, ...settings },
+    srs: {}, kanaSeen: {}, frames: {}, myHooks: {}, questions: [], reports: [], stamps: [], studySeconds: {}, howToSeen: {},
+  };
+}
+
+async function seed(page, state, teacherPrefs) {
+  await page.goto(BASE);
+  await page.evaluate(
+    ([s, tp]) =>
+      new Promise((resolve, reject) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onupgradeneeded = () => req.result.createObjectStore('kv');
+        req.onsuccess = () => {
+          const tx = req.result.transaction('kv', 'readwrite');
+          tx.objectStore('kv').put(s, 'state');
+          if (tp) tx.objectStore('kv').put(tp, 'teacher');
+          else tx.objectStore('kv').delete('teacher');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [state, teacherPrefs],
+  );
+  await page.reload();
+}
+
+const readState = (page) =>
+  page.evaluate(
+    () =>
+      new Promise((resolve, reject) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onsuccess = () => {
+          const g = req.result.transaction('kv').objectStore('kv').get('state');
+          g.onsuccess = () => resolve(g.result);
+          g.onerror = () => reject(g.error);
+        };
+      }),
+  );
+
+const seededRandom = () => {
+  let a = 0x2545f491;
+  Math.random = () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
+
+/** JSON with sorted keys, to compare two saved states whatever order their keys were written in. */
+const canon = (v) => JSON.stringify(v, (_k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, x[k]])) : x));
+
+const PARTS = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa'];
+// Indonesian forms, and words this drill must never show: later chapters (baju, kasut, kereta, cantik, sangat, kurang, buku,
+// payung, jalan), Dunia-only (cili, gula, garam, beg, meja, bos), no ledger row (pensel, tua, muda, gemuk, kurus, gelap).
+const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|payung|jalan|cili|gula|garam|beg|meja|bos|pensel|tua|muda|gemuk|kurus|gelap|saiz|warnanya)\b/i;
+
+(async () => {
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ ...devices['Pixel 7'], reducedMotion: 'no-preference' });
+  await ctx.addInitScript(seededRandom);
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  const shot = (n, p = page, opts = {}) => p.screenshot({ path: path.join(OUT, n + '.png'), ...opts });
+  const seenMalay = new Set();
+  const collect = async (p = page) => {
+    // The drill's own Malay (the product name «Warna & Saiz» in titles is a name, not a sentence).
+    const texts = await p.locator('.sifat [lang="ms"], .sheet [lang="ms"]').allInnerTexts();
+    for (const t of texts) seenMalay.add(t);
+    return texts;
+  };
+
+  await seed(page, freshState('ja'));
+  await page.waitForSelector('.today');
+  await page.getByRole('button', { name: /形容詞/ }).click();
+  await page.waitForSelector('.sifat-part-item');
+  assert(page.url().endsWith('#/sifat/ms'), 'the Home tile opens #/sifat/ms');
+  assert((await page.locator('.sifat-part-item').count()) === 6, 'six parts on the Warna & Saiz screen');
+  const hubText = await page.locator('.screen').innerText();
+  assert(/第5課/.test(hubText) && /A1/.test(hubText), 'the hub shows chapter 5 and Level 1 (A1)');
+  assert((await page.locator('.konsep-hub-link a[data-concept="describing"]').count()) === 1, 'the hub links the «describing» ladder');
+  await collect();
+  await shot('00-hub');
+
+  const reading = () => page.locator('.sifat-explore .nm-reading-main b').first().innerText();
+  const START = {
+    warna: 'Rumah ini merah.', saiz: 'Rumah ini besar.', susunan: 'Ini rumah merah.', tidak: 'Rumah ini tidak besar.', yang: 'Saya mahu mangga yang besar.', rasa: 'Kopi ini pahit.',
+  };
+  for (const [idx, part] of PARTS.entries()) {
+    await page.goto(BASE + '#/sifat/ms');
+    await page.locator(`.sifat-part-item[data-part="${part}"]`).click();
+    await page.waitForSelector(`.screen[data-part="${part}"] .sifat-explore`);
+    const n = String(idx + 1).padStart(2, '0');
+    // The Read-first card comes before Play, open, with a picture per row and the Japanese marked as a draft.
+    const rf = page.locator('.sifat-readfirst');
+    assert(await rf.evaluate((el) => el.open), `${part}: the Read-first card is open`);
+    const rows = await rf.locator('.rf-row').count();
+    assert(rows >= 3 && (await rf.locator('.rf-row .sf-pic').count()) === rows, `${part}: the Read-first card has ${rows} rows, each with its picture`);
+    assert((await rf.locator('.rf-draft').count()) === rows, `${part}: each Japanese meaning is marked as a draft`);
+    assert(await page.evaluate(() => { const a = document.querySelector('.sifat-readfirst').getBoundingClientRect(); const b = document.querySelector('.sifat-play').getBoundingClientRect(); return a.bottom <= b.top; }), `${part}: the card is before Play`);
+    await shot(`${n}-${part}-readfirst`, page, { fullPage: false });
+    await rf.screenshot({ path: path.join(OUT, `${n}-${part}-readfirst-card.png`) });
+
+    const first = await reading();
+    assert(first === START[part], `${part}: the explorer starts on «${START[part]}» (${first})`);
+    assert((await page.locator('.sifat-stage .sf-pic').count()) === 1, `${part}: the picture is drawn`);
+    if (part === 'warna') {
+      assert((await page.locator('.sifat-stage .sf-name').count()) === 1, 'warna: the explorer shows the colour name under the swatch');
+      await page.locator('.sifat-colour', { hasText: 'jingga' }).click();
+      assert((await reading()) === 'Rumah ini jingga.', `warna: jingga is the standard form (${await reading()})`);
+      const alt = await page.locator('.sifat-explore .nm-reading-alt').allInnerTexts();
+      assert(alt.some((t) => /Rumah ini oren\./.test(t)), `warna: «oren» is a labelled variant (${alt.join(' | ')})`);
+      await page.locator('.sifat-noun', { hasText: 'pisang' }).click();
+      const colours = await page.locator('.sifat-colour').allInnerTexts();
+      assert(colours.length === 3 && !colours.some((c) => /biru|ungu/.test(c)), `warna: a banana is offered only its own colours (${colours.join(' · ')})`);
+    } else if (part === 'saiz') {
+      await page.locator('.sifat-mark').nth(1).click();
+      assert((await reading()) === 'Rumah ini kecil.', `saiz: the arrow on the small one says «kecil» (${await reading()})`);
+      await page.locator('.sifat-pair', { hasText: 'tinggi / pendek' }).click();
+      assert((await page.locator('.sifat-note').getAttribute('data-note')) === 'sifat.note.tinggi', 'saiz: tall/short people carry the tinggi note');
+      await page.locator('.sifat-pair', { hasText: 'panjang / pendek' }).click();
+      assert((await page.locator('.sifat-ask b').innerText()).startsWith('Berapa panjang'), 'saiz: the ruler asks «Berapa panjang …?» (chapter 3)');
+      await page.locator('.sifat-pair', { hasText: 'besar / kecil' }).click();
+    } else if (part === 'susunan') {
+      assert((await page.locator('.sifat-also li').allInnerTexts()).some((t) => t.startsWith('Rumah ini merah.')), 'susunan: the phrase and the sentence side by side');
+      assert((await page.locator('.sifat-readfirst .rf-wrong s').allInnerTexts()).includes('Ini merah rumah.'), 'susunan: the wrong order is shown crossed out');
+    } else if (part === 'tidak') {
+      await page.locator('.sifat-mode-bukan').click();
+      assert((await reading()) === 'Ini bukan epal. Ini mangga.', `tidak: «bukan» with a noun (${await reading()})`);
+      await page.locator('.sifat-mode-size').click();
+    } else if (part === 'yang') {
+      assert((await page.locator('.sifat-ask b').innerText()) === 'Awak mahu mangga yang besar atau yang kecil?', 'yang: the Guru question with «atau»');
+      await page.locator('.sifat-pick').nth(1).click();
+      assert((await reading()) === 'Saya mahu mangga yang kecil.', `yang: ticking the other one (${await reading()})`);
+    } else if (part === 'rasa') {
+      assert((await page.locator('.sifat-ask b').innerText()) === 'Bagaimana rasa kopi ini?', 'rasa: «Bagaimana rasa kopi ini?»');
+      await page.locator('.sifat-mode-feel').click();
+      assert((await reading()) === 'Saya rasa penat.', `rasa: a feeling with «rasa» (${await reading()})`);
+      await page.locator('.sifat-mode-taste').click();
+    }
+    await collect();
+    await page.locator('.sifat-explore').scrollIntoViewIfNeeded();
+    await shot(`${n}-${part}-explore`);
+
+    // Play one round of 8.
+    await page.locator('.sifat-play').click();
+    let right = 0;
+    const dirs = [];
+    for (let q = 0; q < 8; q++) {
+      await page.waitForSelector('.sifat-round');
+      const dir = await page.locator('.sifat-round').getAttribute('data-dir');
+      dirs.push(dir);
+      assert((await page.locator('.sifat-round .sf-pic').count()) >= 1, `${part} q${q + 1} (${dir}): the item shows a picture`);
+      if (q === 0) await shot(`${n}-${part}-q`);
+      const opts = await page.locator('.sifat-opt').count();
+      if (dir !== 'build') assert(opts >= 3 && opts <= 4, `${part} q${q + 1} (${dir}): 3 or 4 options (${opts})`);
+      if (dir !== 'build') assert((await page.locator('.sifat-opt[data-right="true"]').count()) === 1, `${part} q${q + 1}: exactly one right option`);
+      if (part === 'warna' && q === 0) {
+        assert((await page.locator('.sifat-round .sf-name').count()) === 0, 'warna: colour names are off by default in questions');
+        await page.locator('.sifat-names-toggle').check();
+        assert((await page.locator('.sifat-round .sf-name').count()) >= 1, 'warna: «Show names» writes the colour names under the swatches');
+        await shot(`${n}-${part}-q-names`);
+      }
+      if (dir === 'build') {
+        const answer = await page.locator('.nm-builder').getAttribute('data-answer');
+        const bank = await page.locator('.nm-bank .tile').allInnerTexts();
+        const tiles = [];
+        let rest = answer;
+        while (rest.length) {
+          const t = bank.filter((b) => rest === b || rest.startsWith(b + ' ')).sort((a, b) => b.length - a.length)[0];
+          assert(!!t, `${part}: a tile starts «${rest}»`);
+          tiles.push(t);
+          rest = rest.slice(t.length).trimStart();
+        }
+        for (const w of tiles) await page.locator('.nm-bank .tile', { hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+        if (!fs.existsSync(path.join(OUT, `${n}-${part}-build.png`))) await shot(`${n}-${part}-build`);
+        await page.locator('.nm-check').click();
+      } else {
+        if (dir === 'reply' && !fs.existsSync(path.join(OUT, `${n}-${part}-reply.png`))) await shot(`${n}-${part}-reply`);
+        if (dir === 'pick' && !fs.existsSync(path.join(OUT, `${n}-${part}-pick.png`))) await shot(`${n}-${part}-pick`);
+        await page.locator(`.sifat-opt[data-right="${q === 1 ? 'false' : 'true'}"]`).first().click();
+      }
+      await page.waitForSelector('.nm-feedback .feedback');
+      if ((await page.locator('.nm-feedback .feedback.ok').count()) > 0) right++;
+      // Feedback draws the picture again with the Malay words on it (both words of a pair).
+      const fb = page.locator('.sifat-fb-pic .sf-pic');
+      assert((await fb.count()) === 1 && (await fb.locator('.sf-word').count()) >= 1, `${part} q${q + 1}: feedback shows the picture with its words`);
+      if ((await fb.getAttribute('data-kind')) === 'pair') assert((await fb.locator('.sf-word').count()) === 2, `${part} q${q + 1}: a pair shows both words`);
+      await collect();
+      if (q === 1) {
+        await page.locator('.nm-feedback').scrollIntoViewIfNeeded();
+        await shot(`${n}-${part}-feedback`);
+      }
+      if (q === 2 && part === 'warna') {
+        await page.locator('.sifat-fb-rf').click();
+        await page.waitForSelector('.sheet .sifat-readfirst');
+        await collect();
+        await shot('readfirst-sheet');
+        await page.locator('.sheet').getByRole('button', { name: '閉じる' }).click();
+      }
+      await page.locator('.nm-next').click();
+    }
+    await page.waitForSelector('.nm-score');
+    const score = await page.locator('.nm-score').innerText();
+    assert(score.includes(`${right}問正解`) && right === 7, `${part}: round of 8 played (${dirs.join(' ')}), ${score}`);
+    assert(dirs.includes('reply') && dirs.includes('build') && dirs.includes('pick'), `${part}: the round has reply, build and pick`);
+    const links = page.locator('.sifat-hs-link');
+    assert((await links.count()) >= 1, `${part}: the summary links Hanashishou episodes`);
+    for (const href of await links.evaluateAll((as) => as.map((a) => a.getAttribute('href')))) assert(new RegExp(`#/play/[a-z-]+/[a-z_]+\\?target=ms&from=katakata&concept=describing&back=%23%2Fsifat%2Fms%2F${part}$`).test(href), `${part}: #/play link with target, concept and back (${href})`);
+    if (part === 'rasa') await shot(`${n}-${part}-summary`);
+  }
+
+  let st = await readState(page);
+  for (let k = 0; k < 20 && !st.sifat?.ms?.rasa; k++) {
+    await page.waitForTimeout(150);
+    st = await readState(page);
+  }
+  for (const p of PARTS) assert(st.sifat?.ms?.[p]?.plays === 1 && st.sifat.ms[p].best === 7 && st.sifat.ms[p].total === 8, `state.sifat.ms.${p} recorded`);
+  const mistakes = (st.mistakes?.log ?? []).filter((e) => e.game === 'sifat');
+  assert(mistakes.length === 6 && mistakes.every((e) => /^sifat:ms:[a-z]+:/.test(e.id)), `six mistakes logged with game 'sifat' (${mistakes.map((e) => e.id).join(' | ')})`);
+
+  // Sedia Kelas chapter 5 has the drill button; chapter 4 does not.
+  await page.goto(BASE + '#/sedia/4');
+  await page.waitForSelector('.cp-status');
+  assert((await page.locator('.sifat-drill-btn').count()) === 0, 'no 🎨 drill button on chapter 4');
+  await page.goto(BASE + '#/sedia/5');
+  await page.waitForSelector('.sifat-drill-btn');
+  await page.locator('.sifat-drill-btn').scrollIntoViewIfNeeded();
+  await shot('07-sedia-c05-button');
+  await page.locator('.sifat-drill-btn').click();
+  await page.waitForSelector('.sifat-part-item');
+  assert(page.url().endsWith('#/sifat/ms'), 'the chapter 5 button opens #/sifat/ms');
+
+  // The Malay interface; any other language in the route falls back to Malay.
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, freshState('ms'));
+    await p.goto(BASE + '#/sifat/en');
+    await p.waitForSelector('.sifat-part-item');
+    assert(p.url().endsWith('#/sifat/ms'), '#/sifat/en falls back to #/sifat/ms (Malay only)');
+    await p.goto(BASE + '#/sifat/ms/saiz');
+    await p.waitForSelector('.sifat-explore');
+    await collect(p);
+    await shot('08-saiz-ms-ui', p);
+    await c.close();
+  }
+
+  // Every picture type, light and dark, on a phone (the explorer's stage, with its words and colour names).
+  for (const theme of ['light', 'dark']) {
+    const c = await browser.newContext({ ...devices['Pixel 7'], colorScheme: theme });
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, freshState('en', { theme }));
+    const stage = (name) => p.locator('.sifat-stage .sf-pic').screenshot({ path: path.join(OUT, `pic-${name}-${theme}.png`) });
+    await p.goto(BASE + '#/sifat/ms/warna');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    await stage('colour-rumah');
+    for (const noun of ['kad', 'jam', 'epal', 'pisang', 'mangga', 'nasi']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      await stage(`colour-${noun}`);
+    }
+    if (theme === 'light') await shot('pic-phone-warna-light', p);
+    await p.goto(BASE + '#/sifat/ms/saiz');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    const pairs = await p.locator('.sifat-pair').allInnerTexts();
+    for (let k = 0; k < pairs.length; k++) {
+      await p.locator('.sifat-pair').nth(k).click();
+      await stage(`pair-${pairs[k].replace(/\s*\/\s*/, '-')}`);
+    }
+    await p.goto(BASE + '#/sifat/ms/tidak');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    await p.locator('.sifat-mode-bukan').click();
+    await stage('thing-mangga');
+    await p.goto(BASE + '#/sifat/ms/yang');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    const sets = await p.locator('.sifat-set').count();
+    for (let k = 0; k < sets; k++) {
+      await p.locator('.sifat-set').nth(k).click();
+      await stage(`choice-${k + 1}`);
+    }
+    await p.goto(BASE + '#/sifat/ms/rasa');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    for (const food of ['kopi', 'teh', 'mangga', 'epal', 'mi']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${food}$`) }).click();
+      const tastes = await p.locator('.sifat-taste').allInnerTexts();
+      for (let k = 0; k < tastes.length; k++) {
+        await p.locator('.sifat-taste').nth(k).click();
+        await stage(`taste-${food}-${tastes[k].trim()}`);
+      }
+    }
+    await p.locator('.sifat-mode-feel').click();
+    const feels = await p.locator('.sifat-feel').allInnerTexts();
+    for (let k = 0; k < feels.length; k++) {
+      await p.locator('.sifat-feel').nth(k).click();
+      await stage(`face-${feels[k].trim()}`);
+    }
+    await p.locator('.sifat-mode-temp').click();
+    for (const noun of ['kopi', 'teh', 'air', 'hari ini']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      for (const t of ['panas', 'sejuk']) {
+        await p.locator('.sifat-temp', { hasText: t }).click();
+        await stage(`temp-${noun.replace(' ', '-')}-${t}`);
+      }
+    }
+    await shot(`pic-phone-rasa-${theme}`, p);
+    // The swatch on its own: a «Warna apa?» reply.
+    await c.addInitScript(seededRandom);
+    let swatch = false;
+    for (let r = 0; r < 12 && !swatch; r++) {
+      await p.goto(BASE + '#/sifat/ms');
+      await p.waitForSelector('.sifat-part-item');
+      await p.goto(BASE + '#/sifat/ms/warna');
+      await p.waitForSelector('.sifat-play');
+      await p.locator('.sifat-play').click();
+      for (let q = 0; q < 8 && !swatch; q++) {
+        await p.waitForSelector('.sifat-round');
+        if ((await p.locator('.kala-cue .sf-pic[data-kind="swatch"]').count()) === 1) {
+          await p.locator('.kala-cue .sf-pic').screenshot({ path: path.join(OUT, `pic-swatch-${theme}.png`) });
+          swatch = true;
+          break;
+        }
+        if ((await p.locator('.nm-builder').count()) === 1) {
+          await p.locator('.nm-bank .tile').first().click();
+          await p.locator('.nm-check').click();
+        } else await p.locator('.sifat-opt').first().click();
+        await p.locator('.nm-next').click();
+      }
+    }
+    assert(swatch, `${theme}: a «Warna apa?» swatch was photographed`);
+    await c.close();
+  }
+
+  // The teacher view: the 🎨 tab, each part's explorer, a question and its answer (nothing is saved).
+  for (const [tname, settings, w, hgt] of [['kancil-light', { palette: 'kancil', theme: 'light' }, 1280, 720], ['rebel-dark', { palette: 'rebel', theme: 'dark' }, 1280, 720]]) {
+    const p = await browser.newPage({ viewport: { width: w, height: hgt }, colorScheme: settings.theme });
+    await p.addInitScript(seededRandom);
+    p.on('pageerror', (e) => errors.push(e.message));
+    const tag = `teacher-${w}x${hgt}-${tname}`;
+    // A learner whose saved state already has every record (as the app writes it), so a class run has nothing to add.
+    await seed(p, { ...freshState('en', settings), lines: {}, dialogues: {}, scores: { bestSession: 0, bestCombo: 0, fastestMs: null, total: 0, lajuBest: 0, lajuPlays: 0 }, mistakes: { log: [], counts: {} }, nombor: {}, kala: {}, banding: {}, sambung: {}, sifat: {} }, { on: true, translations: false, lajuTimer: false, autoplay: false });
+    await p.waitForSelector('.launcher');
+    const before = canon(await readState(p));
+    await p.click('[data-tab=sifat]');
+    assert((await p.$$('.launch-item')).length === 6, `${tag}: the 🎨 tab lists the six parts`);
+    await p.click('.launch-item >> nth=0');
+    const acts = await p.$$eval('.launch-act', (els) => els.map((e) => e.getAttribute('data-act')));
+    assert(acts.join(' ') === 'explore sifat', `${tag}: a 🎨 part offers the explorer and a round (${acts.join(' ')})`);
+    await p.screenshot({ path: path.join(OUT, `${tag}-01-launcher.png`) });
+    for (let k = 0; k < PARTS.length; k++) {
+      await p.click('[data-tab=sifat]');
+      await p.click(`.launch-item >> nth=${k}`);
+      await p.click('[data-act=explore]');
+      await p.click('.launch-start');
+      await p.waitForSelector('.class-run[data-kind=fexplore] .sf-pic');
+      await p.screenshot({ path: path.join(OUT, `${tag}-02-explore-${PARTS[k]}.png`) });
+      await p.click('.cl-exit');
+      await p.waitForSelector('.launcher');
+    }
+    await p.click('[data-tab=sifat]');
+    await p.click('.launch-item >> nth=1');
+    await p.click('[data-act=sifat]');
+    await p.click('.launch-start');
+    await p.waitForSelector('.class-run[data-kind=fq]');
+    for (let i = 0; i < 8; i++) {
+      await p.waitForSelector('.class-run[data-kind=fq]');
+      const dir = await p.getAttribute('.cl-fq', 'data-dir');
+      if (i < 3) await p.screenshot({ path: path.join(OUT, `${tag}-03-question-${i + 1}-${dir}.png`) });
+      if (dir === 'build') {
+        const nTiles = (await p.$$('.cl-bank .cl-tile')).length;
+        for (let k = 0; k < nTiles; k++) await p.keyboard.press('1');
+      } else await p.keyboard.press('2');
+      await p.keyboard.press('r');
+      assert(!!(await p.$('.cl-kq-answer .kala-meaning')), `${tag} slide ${i + 1} (${dir}): R reveals the answer`);
+      if (i < 3) await p.screenshot({ path: path.join(OUT, `${tag}-04-revealed-${i + 1}-${dir}.png`) });
+      await p.keyboard.press('ArrowRight');
+    }
+    assert(!!(await p.$('.cl-done')), `${tag}: the 🎨 round ends`);
+    await p.click('.cl-done .btn:not(.btn-primary)');
+    await p.waitForSelector('.launcher');
+    await p.waitForTimeout(300);
+    const after = canon(await readState(p));
+    assert(after === before, `${tag}: the class run leaves the saved state as before (same keys and values)`);
+    await p.close();
+  }
+
+  // A first-run deep link: onboarding first, then the link opens (not Home).
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await p.goto(BASE + '#/sifat/ms/rasa');
+    await p.waitForSelector('.onboarding');
+    await p.locator('.lang-pick .btn', { hasText: 'English' }).click();
+    for (let k = 0; k < 2; k++) await p.getByRole('button', { name: 'Next' }).click();
+    await p.getByRole('button', { name: "I can't hear it" }).click();
+    await p.getByRole('button', { name: 'Next' }).click();
+    await p.getByRole('button', { name: "Let's start" }).click();
+    await p.waitForSelector('.screen[data-part="rasa"] .sifat-explore');
+    assert(p.url().endsWith('#/sifat/ms/rasa'), 'after onboarding a first-run deep link opens its route (#/sifat/ms/rasa)');
+    await c.close();
+  }
+  const bad = [...seenMalay].filter((t) => BANNED.test(t));
+  assert(bad.length === 0, `no Indonesian, later-chapter or unlisted words in ${seenMalay.size} Malay strings on screen${bad.length ? ': ' + bad.join(' | ') : ''}`);
+  console.log(errors.length ? 'PAGE ERRORS:\n' + errors.join('\n') : 'no page errors');
+  await browser.close();
+  if (errors.length) process.exit(1);
+})().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

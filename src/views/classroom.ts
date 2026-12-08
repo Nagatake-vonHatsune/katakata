@@ -8,6 +8,7 @@ import { keyAction, type KeyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
 import { BANDING_PART_ICON, BANDING_PART_MS, buildMatches as bandingBuildMatches, type BandingShown } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, buildMatches as sambungBuildMatches, type SambungShown } from '../core/sambung';
+import { SIFAT_PART_ICON, SIFAT_PART_MS, buildMatches as sifatBuildMatches, type SifatShown } from '../core/sifat';
 import { buildMatches } from '../core/nombor';
 import { fullscreenSupported, toggleFullscreen } from '../core/screen';
 import { beginClassRun, endClassRun } from '../core/state';
@@ -22,6 +23,8 @@ import { explorer as bandingExplorer, promptKey as bandingPrompt } from './bandi
 import { shownPicture as bandingPicture } from './banding-charts';
 import { explorer as sambungExplorer, promptKey as sambungPrompt } from './sambung';
 import { shownPicture as sambungPicture } from './sambung-charts';
+import { explorer as sifatExplorer, promptKey as sifatPrompt } from './sifat';
+import { sifatPicture } from './sifat-pictures';
 import { explorer, numberLevel, PART_ICON, PART_MS, promptFor, readingBox, shownEl, showQuestion } from './nombor';
 
 export const LAJU_CLASS_SECONDS = 60;
@@ -34,6 +37,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return `${sc ? sc.title.ms : src.sceneId} · ${act}`;
 }
@@ -95,6 +99,7 @@ export function slideAudio(s: Slide, revealed: boolean): { text: string; cardId?
     case 'kq':
     case 'bq':
     case 'sq':
+    case 'fq':
       return s.q.shown.kind === 'ms' ? { text: s.q.shown.text } : revealed ? { text: s.q.reading.text } : null;
     default:
       return null;
@@ -160,7 +165,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         const was = run.index;
         const r = run.next();
         draw();
-        if (r === 'moved' && run.index !== was && teacher.autoplay && run.slide?.kind !== 'reply' && run.slide?.kind !== 'frame' && run.slide?.kind !== 'nm' && run.slide?.kind !== 'kq' && run.slide?.kind !== 'bq' && run.slide?.kind !== 'sq') play();
+        if (r === 'moved' && run.index !== was && teacher.autoplay && run.slide?.kind !== 'reply' && run.slide?.kind !== 'frame' && run.slide?.kind !== 'nm' && run.slide?.kind !== 'kq' && run.slide?.kind !== 'bq' && run.slide?.kind !== 'sq' && run.slide?.kind !== 'fq') play();
         if (r === 'revealed' && (run.slide?.kind === 'reply' || run.slide?.kind === 'frame')) play();
         return;
       }
@@ -563,6 +568,57 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     return el;
   };
 
+  /** Warna & Saiz: a picture or Malay text, as the app shows it; once revealed, the picture carries its Malay words. */
+  const sifatShown = (x: SifatShown, big: boolean, words = false): HTMLElement =>
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic sifat-pic' + (big ? ' kala-pic-big' : '') }, sifatPicture(x, { small: !big, words, names: words }));
+
+  const fqSlide = (s: Extract<Slide, { kind: 'fq' }>) => {
+    const q = s.q;
+    const right = rightOption(s);
+    const lang = getLang();
+    const meaning = (m: { en: string; ja: string }) => (lang === 'ja' ? m.ja : m.en);
+    const stage = h('div', { class: 'nm-q-stage cl-nm-stage kala-q-stage' }, sifatShown(q.shown, true, run.revealed));
+    if (q.questionMeaning && transShown(true)) stage.append(h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.questionMeaning)));
+    if (q.cue) stage.append(h('div', { class: 'kala-pic kala-cue sifat-pic' }, sifatPicture(q.cue, { words: run.revealed, names: run.revealed })));
+    let body: HTMLElement;
+    if (q.dir === 'build') {
+      const blocks = q.blocks ?? [];
+      const left = blocks.map((w, i) => ({ w, i })).filter((x) => !run.built.includes(x.i));
+      const ok = run.revealed && run.built.length ? sifatBuildMatches(q, run.built.map((i) => blocks[i])) : null;
+      body = h(
+        'div',
+        { class: 'stack' },
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+      );
+    } else {
+      const pics = q.options[0].kind !== 'ms';
+      body = h(
+        'div',
+        { class: 'options nm-options cl-options' + (pics ? ' kala-options-pics' : '') },
+        q.options.map((o, i) => numbered(i + 1, h('span', { class: pics ? 'kala-opt-pic' : '' }, sifatShown(o, false, run.revealed && i === q.answer)), 'nm-opt kala-opt ' + optClass(i, right), () => act({ kind: 'choose', n: i + 1 }))),
+      );
+    }
+    return h(
+      'div',
+      { class: 'cl-two cl-nm cl-kq cl-fq nm kala sifat', 'data-part': s.part, 'data-dir': q.dir },
+      h(
+        'div',
+        { class: 'cl-main' },
+        h('p', { class: 'cl-instr' }, t(sifatPrompt(q))),
+        stage,
+        run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
+      ),
+      h('div', { class: 'cl-side' }, body, run.revealed ? null : h('p', { class: 'cl-hint small' }, t('teach.call_out'))),
+    );
+  };
+
+  const fexploreSlide = (s: Extract<Slide, { kind: 'fexplore' }>) => {
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sifat', 'data-part': s.part }, sifatExplorer(s.part));
+    keep.set(s, el);
+    return el;
+  };
+
   const exploreSlide = (s: Extract<Slide, { kind: 'explore' }>) => {
     const el = keep.get(s) ?? h('div', { class: 'cl-explore nm', 'data-part': s.part }, explorer(s.part));
     keep.set(s, el);
@@ -608,6 +664,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       case 'bexplore': return bexploreSlide(s);
       case 'sq': return sqSlide(s);
       case 'sexplore': return sexploreSlide(s);
+      case 'fq': return fqSlide(s);
+      case 'fexplore': return fexploreSlide(s);
     }
   };
 
@@ -652,7 +710,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   startClock();
   draw();
-  if (teacher.autoplay && run.slide && run.slide.kind !== 'reply' && run.slide.kind !== 'frame' && run.slide.kind !== 'nm' && run.slide.kind !== 'kq' && run.slide.kind !== 'bq' && run.slide.kind !== 'sq') play();
+  if (teacher.autoplay && run.slide && run.slide.kind !== 'reply' && run.slide.kind !== 'frame' && run.slide.kind !== 'nm' && run.slide.kind !== 'kq' && run.slide.kind !== 'bq' && run.slide.kind !== 'sq' && run.slide.kind !== 'fq') play();
 }
 
 /** Turn teacher mode off from the badge (also used by the strip on other screens). */

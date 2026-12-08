@@ -2027,6 +2027,41 @@ button.nm-rel-cell { cursor: pointer; }
 .cl-explore.sambung { max-width: 52rem; }
 .cl-kq .kala-pic-big .sb-pic .sb-icon { font-size: 2.6rem; }
 .cl-kq .kala-opt-pic .sb-pic { max-width: 16rem; }
+/* Warna & Saiz: inline SVG pictures on a fixed light card (true hues in either theme), and the reusable «Read first» card. */
+.sf-pic { display: block; width: 100%; height: auto; margin: 0 auto; }
+.sf-pic text { font-family: inherit; }
+.sf-pic-small { max-height: 9.5rem; }
+.sifat-options-pics .sifat-opt { min-height: 0; padding: 6px; }
+.sifat-pic .sf-pic:not(.sf-pic-small) { max-height: 15rem; }
+.sifat-fb-pic { margin: 6px 0; }
+.sifat-names { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.sifat-names input { width: 1.1rem; height: 1.1rem; }
+.sf-dot { display: inline-block; width: 0.9rem; height: 0.9rem; border-radius: 4px; border: 1.5px solid #2b2b2b; margin-right: 5px; vertical-align: -2px; }
+.sifat-also { margin-top: 6px; }
+.sifat-also ul { margin: 0; }
+.sifat-ask { margin-bottom: 4px; }
+.sifat-ask-answer { margin: 2px 0 8px; }
+.sifat-control { gap: 2px; }
+.sifat-stage .sf-pic { max-height: 17rem; }
+.cl-explore.sifat { max-width: 52rem; }
+.cl-explore.sifat .sf-pic { max-height: 22rem; }
+.cl-kq .kala-pic-big .sf-pic { max-height: min(46vh, 26rem); max-width: none; }
+.cl-kq .kala-opt-pic .sf-pic { max-height: 22vh; }
+.readfirst { padding: 10px 14px; }
+.readfirst > summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; padding: 4px 0; }
+.rf-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.rf-row { display: grid; grid-template-columns: minmax(6.5rem, 8.5rem) 1fr; gap: 10px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); }
+.rf-row:first-child { border-top: 0; }
+.rf-pic .sf-pic { max-height: 6.5rem; }
+.rf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px; }
+.rf-form { font-weight: 800; }
+.rf-slot { display: inline-block; padding: 0 6px; margin: 0 2px; border-radius: 6px; background: var(--brand-soft); color: var(--text); font-weight: 600; font-size: 0.85em; }
+.rf-use { color: var(--muted); }
+.rf-example { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; }
+.rf-wrong { color: var(--danger); }
+.rf-meaning { margin-top: 2px; }
+.rf-draft { margin-left: 6px; font-size: 0.7rem; padding: 0 6px; }
+.rf-note { margin: 8px 0 0; }
 .kala-drill-btn { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .kala-pulse { animation: none; } }
 
