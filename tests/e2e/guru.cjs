@@ -326,13 +326,15 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     assert(page.url().endsWith('#/banding/ms/paling'), 'the link opens the «paling» explorer with its bars');
     await page.goBack();
     await page.waitForSelector('.guru-page[data-section="grammar"]');
-    // Chapters 5 and 7: the linking points link to the Sebab & Kalau parts (chapter 4 g08 is checked above).
-    for (const [ch, want] of [[5, [['g03', ['#/sambung/ms/tetapi']], ['g05', ['#/sambung/ms/sebab']]]], [7, [['g04', ['#/sambung/ms/kemudian']], ['g05', ['#/sambung/ms/kalau']]]]]) {
+    // Chapters 5 and 7: the linking points link to the Sebab & Kalau parts (chapter 4 g08 is checked above); chapter 5's
+    // adjective points (g02 to g06) also link to the Warna & Saiz parts.
+    const C5 = [['g02', ['#/sifat/ms/susunan', '#/sifat/ms/saiz', '#/sifat/ms/tidak']], ['g03', ['#/sambung/ms/tetapi', '#/sifat/ms/warna', '#/sifat/ms/rasa']], ['g04', ['#/sifat/ms/yang']], ['g05', ['#/sambung/ms/sebab', '#/sifat/ms/rasa']], ['g06', ['#/sifat/ms/saiz']]];
+    for (const [ch, want] of [[5, C5], [7, [['g04', ['#/sambung/ms/kemudian']], ['g05', ['#/sambung/ms/kalau']]]]]) {
       await page.goto(BASE + `#/guru/${ch}/grammar`);
       await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
       const ls = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
       assert(JSON.stringify(ls.map((x) => [x.id, x.routes])) === JSON.stringify(want), `chapter ${ch}: the linking points carry the Sebab & Kalau links ${JSON.stringify(ls.map((x) => [x.id, x.routes]))}`);
-      assert(ls.every((x) => x.text.every((t) => t.includes('Sebab & Kalau'))), `each chapter ${ch} link names the drill`);
+      assert(ls.every((x) => x.text.every((t) => t.includes('Sebab & Kalau') || t.includes('Warna & Saiz'))), `each chapter ${ch} link names its drill`);
       assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
     }
     await page.click('a.guru-drill[href="#/sambung/ms/kalau"]');

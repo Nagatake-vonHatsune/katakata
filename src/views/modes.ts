@@ -81,6 +81,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       // Chapter 4 teaches the aspect and frequency words: a way into the Sudah & Selalu drill (Sam, 3 Dec 2026).
       chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
       // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.
+      // Chapter 5 teaches adjectives (colours, sizes, taste, feelings): a way into the Warna & Saiz drill.
+      chapter === 5 ? button('🎨 ' + t('sifat.drill_button'), () => nav.go('sifat/ms'), 'btn btn-wide sifat-drill-btn') : null,
       chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
       // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,

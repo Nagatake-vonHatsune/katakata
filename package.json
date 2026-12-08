@@ -19,6 +19,7 @@
     "kala:review": "KALA_REVIEW_WRITE=1 vitest run tests/unit/kala.test.ts",
     "banding:review": "BANDING_REVIEW_WRITE=1 vitest run tests/unit/banding.test.ts",
     "sambung:review": "SAMBUNG_REVIEW_WRITE=1 vitest run tests/unit/sambung.test.ts",
+    "sifat:review": "SIFAT_REVIEW_WRITE=1 vitest run tests/unit/sifat.test.ts",
     "concepts:doc": "node tools/concepts-doc.mjs"
   },
   "devDependencies": {

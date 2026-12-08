@@ -265,8 +265,8 @@ describe('«See the whole ladder» on the drill hubs', () => {
       }
     }
   });
-  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Lebih & Paling, Sebab & Kalau today)', () => {
-    for (const hub of ['banding', 'sambung'] as Hub[]) {
+  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Lebih & Paling, Sebab & Kalau, Warna & Saiz today)', () => {
+    for (const hub of ['banding', 'sambung', 'sifat'] as Hub[]) {
       const base = `#/${HUB_ROUTE[hub]}`;
       const listed = CONCEPTS.filter((c) => Object.values(c.rungs.ms!).flat().some((p) => p === base || p.startsWith(base + '/')));
       expect(listed, `${hub}: concepts.json lists the drill, so the fallback is no longer needed`).toEqual([]);
@@ -275,6 +275,7 @@ describe('«See the whole ladder» on the drill hubs', () => {
     }
     expect(ids('banding')).toEqual(['comparison']);
     expect(ids('sambung')).toEqual(['linking']);
+    expect(ids('sifat')).toEqual(['describing']);
   });
   it('every hub gets at least one concept page that exists', () => {
     for (const hub of Object.keys(HUB_ROUTE) as Hub[]) expect(hubConcepts(hub).length, hub).toBeGreaterThan(0);

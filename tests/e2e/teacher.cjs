@@ -56,6 +56,7 @@ function learner(settings = {}) {
     kala: { ms: { sudah: { plays: 1, best: 6, total: 8, last: '2026-11-16T00:00:00Z' } } },
     banding: { ms: { paling: { plays: 1, best: 7, total: 8, last: '2026-12-03T00:00:00Z' } } },
     sambung: { ms: { kalau: { plays: 1, best: 6, total: 8, last: '2026-12-04T00:00:00Z' } } },
+    sifat: { ms: { warna: { plays: 1, best: 7, total: 8, last: '2026-12-08T00:00:00Z' } } },
   };
 }
 
@@ -174,7 +175,7 @@ const fits = (page) => page.evaluate(() => {
     // only; the class run writes nothing (AGENTS.md rule 9): the saved state is byte for byte as before.
     await page.waitForSelector('.launcher');
     const tabs = await page.$$eval('.launch-tabs [data-tab]', (els) => els.map((e) => e.getAttribute('data-tab')));
-    assert(tabs.join(' ') === 'chapters jambatan cari nombor kala banding sambung', `the launcher has the ⏳ tab right after Nombor & Masa, then ⚖️ and 🔗 (${tabs.join(' ')})`);
+    assert(tabs.join(' ') === 'chapters jambatan cari nombor kala banding sambung sifat', `the launcher has the ⏳ tab right after Nombor & Masa, then ⚖️, 🔗 and 🎨 (${tabs.join(' ')})`);
     assert((await page.textContent('[data-tab=kala]')).includes('⏳') && (await page.textContent('[data-tab=kala]')).includes('Sudah & Selalu'), 'the tab says ⏳ Sudah & Selalu');
     await page.click('[data-tab=kala]');
     assert((await page.$$('.launch-item')).length === 6, 'the ⏳ tab lists the six parts');

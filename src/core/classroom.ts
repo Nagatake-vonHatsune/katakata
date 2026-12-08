@@ -7,6 +7,7 @@ import { content, srsKey } from './content';
 import { round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round as bandingRound, type BandingPart, type BandingQuestion } from './banding';
 import { round as sambungRound, type SambungPart, type SambungQuestion } from './sambung';
+import { round as sifatRound, type SifatPart, type SifatQuestion } from './sifat';
 import { round, type NumberLevel, type PartId, type Question } from './nombor';
 import { stretchPack } from './progress';
 import { cariCards, CARI_BOARD, distractors, otherLineReplies, type ReplyOption } from './session';
@@ -25,10 +26,12 @@ export type ClassSource =
   /** Lebih & Paling (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'banding'; lang: 'ms'; part: BandingPart }
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
-  | { kind: 'sambung'; lang: 'ms'; part: SambungPart };
+  | { kind: 'sambung'; lang: 'ms'; part: SambungPart }
+  /** Warna & Saiz (Malay only, Level 1): a part's explorer and its round of 8. */
+  | { kind: 'sifat'; lang: 'ms'; part: SifatPart };
 
 /** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
-export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'explore';
+export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore';
 
 export type Slide =
   | { kind: 'word'; cardId: string }
@@ -54,7 +57,11 @@ export type Slide =
   /** Sebab & Kalau: one question of the round (read, pick, build or reply). */
   | { kind: 'sq'; part: SambungPart; q: SambungQuestion }
   /** Sebab & Kalau: the part's hands-on explorer (put the steps in order, choose a reason, the 👍 and 👎, a branch). */
-  | { kind: 'sexplore'; part: SambungPart };
+  | { kind: 'sexplore'; part: SambungPart }
+  /** Warna & Saiz: one question of the round (read, pick, build or reply). */
+  | { kind: 'fq'; part: SifatPart; q: SifatQuestion }
+  /** Warna & Saiz: the part's hands-on explorer (a thing and its colour, two sizes, a taste, a face, a choice). */
+  | { kind: 'fexplore'; part: SifatPart };
 
 /** At most this many Cari Benda rounds in one class run. */
 export const CLASS_CARI_ROUNDS = 8;
@@ -64,6 +71,8 @@ export const KALA_CLASS_QUESTIONS = 8;
 export const BANDING_CLASS_QUESTIONS = 8;
 /** A Sebab & Kalau class round: 8 slides, as in the app. */
 export const SAMBUNG_CLASS_QUESTIONS = 8;
+/** A Warna & Saiz class round: 8 slides, as in the app. */
+export const SIFAT_CLASS_QUESTIONS = 8;
 
 function chapterPack(n: number) {
   return content.chapters.find((c) => c.chapter === n);
@@ -137,6 +146,9 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
   } else if (src.kind === 'sambung') {
     push('explore', 1);
     push('sambung', SAMBUNG_CLASS_QUESTIONS);
+  } else if (src.kind === 'sifat') {
+    push('explore', 1);
+    push('sifat', SIFAT_CLASS_QUESTIONS);
   } else {
     push('explore', 1);
     push('nombor', 8);
@@ -179,6 +191,10 @@ function lajuSlides(ids: string[]): Slide[] {
 
 /** The slides of one class activity. Option and tile orders are fixed here, so Back shows the same slide again. */
 export function buildSlides(src: ClassSource, activity: ClassActivity, level: NumberLevel = 'n10'): Slide[] {
+  if (src.kind === 'sifat') {
+    if (activity === 'explore') return [{ kind: 'fexplore', part: src.part }];
+    return activity === 'sifat' ? sifatRound(src.part, Math.random, SIFAT_CLASS_QUESTIONS).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
+  }
   if (src.kind === 'sambung') {
     if (activity === 'explore') return [{ kind: 'sexplore', part: src.part }];
     return activity === 'sambung' ? sambungRound(src.part, Math.random, SAMBUNG_CLASS_QUESTIONS).map((q) => ({ kind: 'sq' as const, part: src.part, q })) : [];
@@ -269,6 +285,7 @@ export function optionCount(s: Slide): number {
     case 'kq':
     case 'bq':
     case 'sq':
+    case 'fq':
       return s.q.dir === 'build' ? s.q.blocks?.length ?? 0 : s.q.options.length;
     case 'frame':
       return s.bank.length;
@@ -290,6 +307,7 @@ export function rightOption(s: Slide): number | null {
     case 'kq':
     case 'bq':
     case 'sq':
+    case 'fq':
       return s.q.dir === 'build' ? null : s.q.answer;
     default:
       return null;
@@ -323,7 +341,7 @@ export class ClassRun {
 
   /** A line of a dialogue and the explorers have nothing to reveal (R still shows a line's translation). */
   hasAnswer(s: Slide | undefined = this.slide): boolean {
-    return !!s && s.kind !== 'line' && s.kind !== 'explore' && s.kind !== 'kexplore' && s.kind !== 'bexplore' && s.kind !== 'sexplore';
+    return !!s && s.kind !== 'line' && s.kind !== 'explore' && s.kind !== 'kexplore' && s.kind !== 'bexplore' && s.kind !== 'sexplore' && s.kind !== 'fexplore';
   }
 
   private reset(): void {
@@ -360,7 +378,7 @@ export class ClassRun {
   choose(n: number): boolean {
     const s = this.slide;
     if (!s || this.revealed || n < 1 || n > optionCount(s)) return false;
-    if (s.kind === 'frame' || ((s.kind === 'nm' || s.kind === 'kq' || s.kind === 'bq' || s.kind === 'sq') && s.q.dir === 'build')) {
+    if (s.kind === 'frame' || ((s.kind === 'nm' || s.kind === 'kq' || s.kind === 'bq' || s.kind === 'sq' || s.kind === 'fq') && s.q.dir === 'build')) {
       const left = [...Array(optionCount(s)).keys()].filter((i) => !this.built.includes(i));
       if (n > left.length) return false;
       this.built.push(left[n - 1]);

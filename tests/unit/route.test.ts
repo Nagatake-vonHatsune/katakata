@@ -8,6 +8,7 @@ describe('deepLink', () => {
     expect(deepLink('#/banding/ms/')).toBe('banding/ms');
     expect(deepLink('#/kala/ms')).toBe('kala/ms');
     expect(deepLink('#/sambung/ms/kalau')).toBe('sambung/ms/kalau');
+    expect(deepLink('#/sifat/ms/warna')).toBe('sifat/ms/warna');
     expect(deepLink('#/guru/ms/6')).toBe('guru/ms/6');
     expect(deepLink('#/')).toBe('');
     expect(deepLink('')).toBe('');

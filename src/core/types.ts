@@ -219,13 +219,18 @@ export interface AppState {
    * Added 4 Dec 2026; migrate() gives old saves an empty record.
    */
   sambung: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
+  /**
+   * Warna & Saiz rounds played per language and part (practice only; for the progress report): sifat.ms.warna …
+   * Added 8 Dec 2026; migrate() gives old saves an empty record.
+   */
+  sifat: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
 }
 
-export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung';
+export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
 
 export interface MistakeEntry {
   /** The item: a card ID, a frame ID, a dialogue line ID, or "nombor:<part>:<right answer>",
-   *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"), or the same with "banding:ms:" or "sambung:ms:". */
+   *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"), or the same with "banding:ms:", "sambung:ms:" or "sifat:ms:". */
   id: string;
   game: MistakeGame;
   /** What the learner answered; null = «わからない» or not recalled. */
