@@ -664,6 +664,7 @@ def ch15(b):
     for lid, note, opt in cards:
         kc(b, 15, lid, note, **opt)
     step3e(b, 15)
+    sifat_level2(b)
 
     # Frames: the plan's section 3 example (Saya mencari beg yang ada zip.) and the block goals: say what is lost,
     # describe it with a yang clause, ask a question that separates two items, give shape and likeness.
@@ -1056,6 +1057,36 @@ def sam_notes_1117(b):
     chapter 5 card, so later content may use «tapi». The Japanese note is `kelas_note_ja` in tools/import-overrides.json."""
     b.edit_kelas("ms-c05-007", note="Spoken: «tapi» for «tetapi». «tetapi» is the standard form for writing and formal speech; "
                                      "«tapi» is what you will hear in everyday conversation.")
+
+
+# Warna & Saiz Level 2 (Sam, 8 Dec 2026; Journal rows 313 to 320; ledger L-2035 to L-2039, and Ch15 added to L-0504 beg and
+# L-0567 meja). These rows are newer than LEDGER_BASELINE, so they are read from the snapshot commit that added them; the
+# cards are appended at the end of c15 (after step 3e), so no earlier card ID moves. Every example passes
+# tools/stage-check.mjs at chapter 15. The Japanese notes are `kelas_note_ja` in tools/import-overrides.json.
+LEDGER_SIFAT2 = "3947410"  # "Ledger snapshot: L-2035 to L-2039 and Ch15 for beg, meja (Sam, 8 Dec)"
+SIFAT2_ROWS = ("L-2035", "L-2036", "L-2037", "L-2038", "L-2039", "L-0504", "L-0567")
+SIFAT2_CARDS = [
+    ("L-2035", "Old, of people: Lelaki itu tua. Of things, «lama» (Ch6) is the everyday word: Kasut ini lama. Opposite: muda."),
+    ("L-2036", "Young: Perempuan itu muda. With a colour it means light: biru muda = light blue. Opposite: tua (people), gelap (colours)."),
+    ("L-2037", "Fat, plump. Blunt: never say it to or about someone who is there. Use it for pictures and stories: Lelaki itu gemuk. Opposite: kurus."),
+    ("L-2038", "Thin, slim, of people and animals: Perempuan itu kurus. For things, «nipis» (Ch5): Buku ini nipis. Opposite: gemuk."),
+    ("L-2039", "Dark: Bilik ini gelap. With a colour: biru gelap = dark blue; biru muda = light blue. Beg saya biru gelap."),
+    ("L-0504", "A bag: Beg itu berwarna hitam dan ada tali panjang. A handbag is «beg tangan» (above)."),
+    ("L-0567", "A table, a desk: Meja ini bulat. Meja itu segi empat."),
+]
+
+
+def sifat_level2(b):
+    if not all(lid in b.ledger and re.search(r"\bCh15\b", b.ledger[lid]["Kata-Kata place"]) for lid in SIFAT2_ROWS):
+        text = subprocess.run(["git", "-C", str(ROOT), "show", f"{LEDGER_SIFAT2}:content/ledger/malay-ledger.csv"], capture_output=True, text=True, check=True).stdout
+        rows = {r["ID"]: r for r in csv.DictReader(io.StringIO(text, newline=""))}
+        for lid in SIFAT2_ROWS:
+            row = dict(rows[lid])
+            # The baseline's card IDs (the Dunia cards of beg and meja), without any c15 card a later write-back added.
+            row["Kata-Kata (card IDs)"] = ", ".join(i.strip() for i in row["Kata-Kata (card IDs)"].split(",") if i.strip() and not i.strip().startswith("ms-c15-"))
+            b.ledger[lid] = row
+    for lid, note in SIFAT2_CARDS:
+        kc(b, 15, lid, note)
 
 
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}
