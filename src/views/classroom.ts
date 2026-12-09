@@ -605,7 +605,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(sifatPrompt(q))),
+        h('p', { class: 'cl-instr' }, t(sifatPrompt(q)), q.ch === 6 ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': '6' }, t('sifat.bab6'))] : null),
         stage,
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
       ),
@@ -614,7 +614,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   const fexploreSlide = (s: Extract<Slide, { kind: 'fexplore' }>) => {
-    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sifat', 'data-part': s.part }, sifatExplorer(s.part));
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sifat', 'data-part': s.part }, sifatExplorer(s.part, 6));
     keep.set(s, el);
     return el;
   };

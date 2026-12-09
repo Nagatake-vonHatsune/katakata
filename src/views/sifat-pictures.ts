@@ -2,7 +2,8 @@
 // One flat style: thick dark outlines, true hues, each picture on its own light card, so a colour reads the same in the
 // light and the dark theme, on a phone and on the classroom TV. A picture never shows the Malay answer: measurements are
 // numbers and units, prices are «RM» and a number, and colour names (the «Show names» toggle, for colour-blind learners)
-// are in the interface language. Feedback draws the same picture with the Malay words on it (`words`).
+// are in the interface language: Japanese for ja (赤, 青, 黄色 …), English for en, none for ms (the Malay word is already on
+// the picture). Feedback draws the same picture with the Malay words on it (`words`).
 import { getLang } from '../core/i18n';
 import {
   colourOf, feelOf, nounOf, pairOf, tasteOf, TEMPS, attrKind, TYPICAL,
@@ -29,6 +30,10 @@ export function shade(hex: string, amount: number): string {
 /** A name in the interface language (English for a Malay interface, so a question never shows its own answer). */
 const local = (x: { en: string; ja: string | { attr: string } }): string => (getLang() === 'ja' ? (typeof x.ja === 'string' ? x.ja : x.ja.attr.replace(/[いの]$/, '')) : x.en);
 export const colourName = (id: string): string => local(colourOf(id));
+/** The label written under a swatch: the colour's name in the interface language, none for ms (never the answer's own word). */
+export const colourLabel = (id: string): string => (getLang() === 'ms' ? '' : colourName(id));
+/** Are colour names drawn? Asked for (`names`), and not in the Malay interface. */
+export const namesOn = (names?: boolean): boolean => !!names && getLang() !== 'ms';
 export const thingName = (id: string): string => (id === 'hari' ? (getLang() === 'ja' ? '今日' : 'today') : local(nounOf(id)));
 
 // ---------------------------------------------------------------- things (each in a 100 × 100 box, standing on y = 100)
@@ -128,6 +133,32 @@ function roti(): G {
     svg('path', { d: 'M16 96 L16 60 C16 44 32 40 50 40 C68 40 84 44 84 60 L84 96 Z', fill: BREAD }),
   );
 }
+/** A slice of bread (roti) from the front: 50 wide, 78 tall. */
+const SLICE_D = 'M2 78 L2 38 C-9 25 -1 2 25 2 C51 2 59 25 48 38 L48 78 Z';
+const SLICE_W = 50;
+const SLICE_H = 78;
+/** How far the thickness runs up the page per unit of depth (a corner view). */
+const SLICE_RISE = 0.42;
+/** The depth of the thick and the thin slice. */
+const SLICE_DEPTH = [26, 7];
+/**
+ * A slice of bread with its thickness `d`: the face (crumb inside a crust ring) at the front and the edge running back to the
+ * upper right as crust, so it reads as bread and the thickness is plain. Drawn as a stack of copies: an ink outline pass under a
+ * crust pass leaves one clean outline around the whole.
+ */
+function slice(d: number): G {
+  const steps = Math.max(3, Math.round(d / 1.5));
+  const at = (i: number, extra: Record<string, string | number>) => svg('path', { d: SLICE_D, transform: `translate(${(d * i) / steps} ${-(d * SLICE_RISE * i) / steps})`, ...extra });
+  const order = Array.from({ length: steps + 1 }, (_, i) => steps - i);
+  return g({ class: 'sf-slice', 'data-depth': d },
+    ...order.map((i) => at(i, { fill: INK, stroke: INK, 'stroke-width': 6, 'stroke-linejoin': 'round' })),
+    ...order.map((i) => at(i, { fill: '#9a6226' })),
+    svg('path', { d: SLICE_D, fill: '#c0803a', stroke: INK, 'stroke-width': 3, 'stroke-linejoin': 'round' }),
+    svg('path', { d: SLICE_D, fill: '#f4e0b3', transform: 'translate(25 42) scale(0.8) translate(-25 -42)' }),
+    ...[[17, 40], [31, 34], [24, 56], [36, 50], [15, 62], [33, 66]].map(([x, y]) => svg('circle', { cx: x, cy: y, r: 1.6, fill: '#d6a85f' })),
+  );
+}
+
 /** Drinks in a glass, so the colour of the drink shows: coffee dark, tea amber with its tag, water clear. */
 const DRINK: Record<string, string> = { kopi: '#4e342e', teh: '#c27a2c', air: '#cfe8f7' };
 function glass(liquid: string, opts: { level?: number; ice?: number; tag?: boolean } = {}): G {
@@ -246,7 +277,7 @@ function objPicture(s: Extract<SifatShown, { kind: 'obj' }>, o: PicOpts): SVGEle
   box.append(place(thing(s.noun, s.colour), 65, o.words && !s.swatch ? 112 : 122, 1));
   if (s.swatch) {
     box.append(swatch(128, 34, 40, s.colour));
-    if (o.names) box.append(nameLabel(148, 92, colourName(s.colour), 62));
+    if (namesOn(o.names)) box.append(nameLabel(148, 92, colourName(s.colour), 62));
     if (o.words) box.append(word(148, 112, colourOf(s.colour).ms, 'sf-word', 62));
   } else if (o.words) box.append(word(65, 132, nounOf(s.noun).ms));
   return box;
@@ -255,7 +286,7 @@ function objPicture(s: Extract<SifatShown, { kind: 'obj' }>, o: PicOpts): SVGEle
 function swatchPicture(s: Extract<SifatShown, { kind: 'swatch' }>, o: PicOpts): SVGElement {
   const box = frame(130, 140, s, o, colourName(s.colour));
   box.append(swatch(25, 18, 80, s.colour));
-  if (o.names) box.append(nameLabel(65, 116, colourName(s.colour), 120));
+  if (namesOn(o.names)) box.append(nameLabel(65, 116, colourName(s.colour), 120));
   if (o.words) box.append(word(65, 134, colourOf(s.colour).ms, 'sf-word', 120));
   return box;
 }
@@ -304,13 +335,10 @@ function pairPicture(s: Extract<SifatShown, { kind: 'pair' }>, o: PicOpts): SVGE
       break;
     }
     case 'slices': {
-      const widths = [36, 9];
-      for (const pole of [0, 1] as const) {
-        const x = xOfPole(pole);
-        const wd = widths[pole];
-        box.append(shape('rect', { x: x - wd / 2, y: base - 90, width: wd, height: 90, rx: 3 }, BREAD), svg('rect', { x: x - wd / 2, y: base - 90, width: wd, height: 8, fill: CRUST }));
-      }
-      markTop = base - 96;
+      // Two slices of bread (roti) seen from a corner: the same face, one thick and one thin; the thickness is the crust along the edge.
+      const depth = SLICE_DEPTH;
+      for (const pole of [0, 1] as const) box.append(g({ transform: `translate(${xOfPole(pole) - (SLICE_W + depth[pole]) / 2} ${base - SLICE_H})` }, slice(depth[pole])));
+      markTop = base - SLICE_H - depth[s.mark === side(0) ? 0 : 1] * SLICE_RISE - 8;
       break;
     }
     case 'fill': {
@@ -485,9 +513,24 @@ function face(f: string): G {
       k.push(body, head, arm('M34 100 L44 66'), arm('M96 100 L86 66'), eye(53, 'wide'), eye(77, 'wide'), brows('M45 38 l12 -5', 'M85 38 l-12 -5'), mouth('M58 72 a7 8 0 1 0 14 0 a7 8 0 1 0 -14 0', '#5d4037'),
         ...[14, 112].map((x) => svg('path', { d: `M${x} 40 l4 6 l-4 6 l4 6`, stroke: INK, 'stroke-width': 2.5, fill: 'none' })));
       break;
-    case 'penat':
-      k.push(shape('path', { d: 'M24 130 C24 104 36 98 65 98 C94 98 106 104 106 130 Z' }, '#26a69a'), g({ transform: 'translate(0 8) rotate(-8 65 54)' }, head, eye(53, 'half'), eye(77, 'half'), mouth('M56 72 L74 72')), sweat(98, 34), sweat(30, 44));
+    case 'penat': {
+      // Tired: shoulders slumped low, head dropped and tilted, heavy half-closed eyes with bags under them, a wide yawn and «zzz».
+      // (No sweat drops: bosan has the clock and the propped chin, sakit the thermometer and the ice pack.)
+      const bag = (x: number) => svg('path', { d: `M${x - 6} 59 q6 4 12 0`, stroke: '#9c6b3a', 'stroke-width': 2.2, fill: 'none', 'stroke-linecap': 'round' });
+      const z = (x: number, y: number, size: number, t: string) => svg('text', { x, y, class: 'sf-zzz', fill: '#5c6bc0', 'font-size': size, 'font-weight': 800, 'font-style': 'italic' }, t);
+      k.push(
+        shape('path', { d: 'M18 130 C20 112 40 104 65 104 C90 104 110 112 112 130 Z' }, '#26a69a'),
+        svg('rect', { x: 56, y: 88, width: 18, height: 20, fill: SKIN }),
+        g({ transform: 'translate(0 9) rotate(-9 65 54)' },
+          head,
+          eye(53, 'half'), eye(77, 'half'), bag(53), bag(77),
+          brows('M45 44 q8 -1 15 3', 'M85 44 q-8 -1 -15 3'),
+          svg('path', { d: 'M57 67 a8 11 0 1 0 16 0 a8 11 0 1 0 -16 0 Z', fill: '#5d4037', stroke: INK, 'stroke-width': 3, 'stroke-linejoin': 'round' }),
+          svg('path', { d: 'M60 80 q5 -6 10 0 q-5 4 -10 0 Z', fill: '#e57373' }),
+        ),
+        z(98, 36, 19, 'Z'), z(110, 24, 15, 'z'), z(119, 13, 12, 'z'));
       break;
+    }
     case 'lapar':
       k.push(body, head, eye(53, 'dot'), eye(77, 'dot'), mouth('M56 68 a9 8 0 1 0 18 0 Z', '#5d4037'), shape('path', { d: 'M74 76 q2 8 0 10 q-3 -2 0 -10 Z' }, '#81d4fa'),
         place(bowl(), 108, 128, 0.34), svg('path', { d: 'M54 112 q11 -10 22 0', stroke: '#ffffff', 'stroke-width': 3, fill: 'none' }), svg('path', { d: 'M56 118 q9 -8 18 0', stroke: '#ffffff', 'stroke-width': 3, fill: 'none' }));
@@ -515,9 +558,13 @@ function face(f: string): G {
 }
 function facePicture(s: Extract<SifatShown, { kind: 'face' }>, o: PicOpts): SVGElement {
   const F = feelOf(s.feel);
-  const box = frame(130, o.words ? 156 : 136, s, o, getLang() === 'ja' ? F.ja : F.en);
-  box.append(g({ transform: 'translate(0 4)' }, face(s.feel)));
-  if (o.words) box.append(word(65, 150, F.ms));
+  // «Dia rasa …»: the same face with the blue arrow on it (the one meant), a little lower to make room.
+  const dia = s.who === 'dia';
+  const extra = dia ? 24 : 0;
+  const box = frame(130, (o.words ? 156 : 136) + extra, s, o, `${getLang() === 'ja' ? F.ja : F.en}${dia ? (getLang() === 'ja' ? ' · あの人' : ' · he or she') : ''}`);
+  box.append(g({ transform: `translate(0 ${4 + extra})` }, face(s.feel)));
+  if (dia) box.append(pointer(65, 48));
+  if (o.words) box.append(word(65, 150 + extra, F.ms));
   return box;
 }
 
@@ -532,10 +579,30 @@ function choicePicture(s: Extract<SifatShown, { kind: 'choice' }>, o: PicOpts): 
     const el = k === 'colour' ? thing(s.noun, a) : k === 'temp' ? thing(s.noun, undefined, { t: a as Temp }) : thing(s.noun);
     const scale = k === 'size' ? (a === 'besar' ? 1 : 0.55) : 0.9;
     box.append(place(el, xs[i], base, scale));
-    if (k === 'colour' && o.names) box.append(nameLabel(xs[i], base + 14, colourName(a)));
-    if (o.words) box.append(word(xs[i], base + (o.names && k === 'colour' ? 32 : 26), k === 'colour' ? colourOf(a).ms : a));
+    if (k === 'colour' && namesOn(o.names)) box.append(nameLabel(xs[i], base + 14, colourName(a)));
+    if (o.words) box.append(word(xs[i], base + (namesOn(o.names) && k === 'colour' ? 32 : 26), k === 'colour' ? colourOf(a).ms : a));
   });
   box.append(tick(xs[s.pick] + 42, 26));
+  return box;
+}
+
+/** Chapter 6: two or three of a thing in a row, one ticked («Yang mana merah?» → «Yang merah.»). */
+function whichPicture(s: Extract<SifatShown, { kind: 'which' }>, o: PicOpts): SVGElement {
+  const n = s.items.length;
+  const W = n === 3 ? 330 : 250;
+  const box = frame(W, o.words ? 170 : 150, s, o, `${thingName(s.noun)}: ${s.items.map((a) => (attrKind(a) === 'colour' ? colourName(a) : a)).join(' / ')}`);
+  const xs = n === 3 ? [60, 165, 270] : [70, 180];
+  const base = 132;
+  s.items.forEach((a, i) => {
+    const k = attrKind(a);
+    const el = k === 'colour' ? thing(s.noun, a) : k === 'temp' ? thing(s.noun, undefined, { t: a as Temp }) : thing(s.noun);
+    const scale = k === 'size' ? (a === 'besar' ? 1 : 0.55) : n === 3 ? 0.78 : 0.9;
+    box.append(g({ 'data-which': String(i) }, place(el, xs[i], base, scale)));
+    if (k === 'colour' && namesOn(o.names)) box.append(nameLabel(xs[i], base + 14, colourName(a)));
+    if (o.words) box.append(word(xs[i], base + (namesOn(o.names) && k === 'colour' ? 32 : 26), k === 'colour' ? colourOf(a).ms : a));
+  });
+  const sc = attrKind(s.items[s.pick]) === 'size' ? (s.items[s.pick] === 'besar' ? 1 : 0.55) : n === 3 ? 0.78 : 0.9;
+  box.append(tick(xs[s.pick] + 42 * sc, base - 100 * sc - 4));
   return box;
 }
 
@@ -549,6 +616,7 @@ export function sifatPicture(s: SifatShown, o: PicOpts = {}): SVGElement {
     case 'taste': return tastePicture(s, o);
     case 'face': return facePicture(s, o);
     case 'choice': return choicePicture(s, o);
+    case 'which': return whichPicture(s, o);
     case 'ms': {
       const box = svg('svg', { viewBox: '0 0 10 10', class: 'sf-pic' });
       return box;

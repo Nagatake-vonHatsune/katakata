@@ -10,9 +10,17 @@
 //                  («tidak manis»), «bukan» before a noun («Ini bukan teh.»).
 //   c05 g03 / f02  taste and colour words; «Bagaimana rasa …?»; «Warna apa?», «Apa warna payung encik? Biru.»
 //   c05 g04 / f03  «yang» (the one that is) and «atau»: «Awak mahu mangga yang besar atau yang kecil? Yang besar.»
-//   c05 g05 / f04  feelings with «rasa»: «Saya rasa penat.»
+//   c05 g05 / f04  feelings with «rasa»: «Saya rasa penat.»; Guru c05 g03 core words: «Hari ini panas.», «Air ini sejuk.»
+//   c06 g06        «yang mana» (which one): «Yang mana lebih selesa?» «Kondo D.»; ledger L-0279, placed at chapter 6.
 //   c05 g06 / f05  ordering: «ais sedikit», «kuah banyak» (the amount after the noun).
 // Chapter 5 never puts two adjectives on one noun (colour + size), so the drill does not either.
+//
+// Seven parts: warna, saiz, susunan, tidak, yang, rasa (taste: «Bagaimana rasa …?», hot and cold drinks) and perasaan (feelings:
+// «Saya rasa penat.», «Dia rasa gembira.», the day «Hari ini panas.»). Every part is guarded at chapter 5. «yang» has a chapter 6
+// extension (SIFAT_EXT_CHAPTER, ledger L-0279 «yang mana» is placed at chapter 6): from chapter 6 the part adds «Yang mana
+// merah?» → «Yang merah.» on pictures of two or three things and the reply «Awak mahu yang mana?» → «Yang kecil.». Everything
+// takes a `level` (5 or 6, default 5): level 5 produces exactly the chapter 5 drill, level 6 adds the extension, so the guard
+// can check the chapter 5 strings at chapter 5 and the extension at chapter 6.
 //
 // The drill never checks a sentence against a list of right answers: every sentence is a claim about a picture (an object in
 // its colour, two of a thing side by side with one pointed at, a thermometer, a food with its taste cue, a face, a choice
@@ -33,10 +41,21 @@ export const SIFAT_JA_REVIEW = 'pending';
 /** Level 1 is chapter 5: every word is placed at chapter 5 or earlier. */
 export const SIFAT_CHAPTER = 5;
 
-export type SifatPart = 'warna' | 'saiz' | 'susunan' | 'tidak' | 'yang' | 'rasa';
-export const SIFAT_PARTS: SifatPart[] = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa'];
+/** The chapter the extension is placed at (ledger L-0279 «yang mana», Ch6). */
+export const SIFAT_EXT_CHAPTER = 6;
+/** A drill level: 5 is Level 1 as it was merged; 6 adds the chapter 6 extension of the «yang» part. */
+export type SifatLevel = 5 | 6;
+/** The level a learner who has reached `chapter` gets (teacher mode always asks for 6). */
+export const sifatLevel = (chapter: number): SifatLevel => (chapter >= SIFAT_EXT_CHAPTER ? 6 : 5);
 
-/** Part titles (Malay): every word is a chapter 5 row or earlier («saiz» and «susunan» have no usable row). */
+export type SifatPart = 'warna' | 'saiz' | 'susunan' | 'tidak' | 'yang' | 'rasa' | 'perasaan';
+export const SIFAT_PARTS: SifatPart[] = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan'];
+/** The chapter each part is guarded at (every word a Kelas row placed at this chapter or earlier). */
+export const PART_CHAPTER: Record<SifatPart, number> = { warna: 5, saiz: 5, susunan: 5, tidak: 5, yang: 5, rasa: 5, perasaan: 5 };
+/** Parts that add items from a later chapter, and that chapter. */
+export const PART_EXT: Partial<Record<SifatPart, number>> = { yang: SIFAT_EXT_CHAPTER };
+
+/** Part titles (Malay): every word is a chapter 5 row or earlier («saiz», «susunan» and «perasaan» have no usable row). */
 export const SIFAT_PART_MS: Record<SifatPart, string> = {
   warna: 'Warna',
   saiz: 'Besar / Kecil',
@@ -44,8 +63,9 @@ export const SIFAT_PART_MS: Record<SifatPart, string> = {
   tidak: 'Tidak / Bukan',
   yang: 'Yang / Atau',
   rasa: 'Rasa',
+  perasaan: 'Saya rasa',
 };
-export const SIFAT_PART_ICON: Record<SifatPart, string> = { warna: '🎨', saiz: '📏', susunan: '🧩', tidak: '🚫', yang: '👉', rasa: '😋' };
+export const SIFAT_PART_ICON: Record<SifatPart, string> = { warna: '🎨', saiz: '📏', susunan: '🧩', tidak: '🚫', yang: '👉', rasa: '😋', perasaan: '🙂' };
 
 /** The Guru grammar points and Kelas frames each part drills (for the report, the Guru links and the tests). */
 export const PART_SOURCES: Record<SifatPart, { points: string[]; frames: string[] }> = {
@@ -54,8 +74,11 @@ export const PART_SOURCES: Record<SifatPart, { points: string[]; frames: string[
   susunan: { points: ['ms-c05-g02'], frames: ['ms-c05-f01'] },
   tidak: { points: ['ms-c05-g02'], frames: ['ms-c05-f01'] },
   yang: { points: ['ms-c05-g04'], frames: ['ms-c05-f03'] },
-  rasa: { points: ['ms-c05-g03', 'ms-c05-g05'], frames: ['ms-c05-f02', 'ms-c05-f04'] },
+  rasa: { points: ['ms-c05-g03'], frames: ['ms-c05-f02'] },
+  perasaan: { points: ['ms-c05-g05', 'ms-c05-g03'], frames: ['ms-c05-f04'] },
 };
+/** The extra Guru point of a part's chapter 6 extension (checked by the tests). */
+export const PART_SOURCES_EXT: Partial<Record<SifatPart, { points: string[] }>> = { yang: { points: ['ms-c06-g06'] } };
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const reading = (text: string, variants: Reading['variants'] = []): Reading => ({ text, variants });
@@ -222,6 +245,14 @@ export const TEMPS: Record<Temp, { ms: string; ledger: string; en: string; ja: {
 };
 /** What is hot or cold: drinks and the day («Hari ini panas.»). */
 export const TEMP_NOUNS = ['kopi', 'teh', 'air', 'hari'];
+/** The drinks: «Teh ini panas.» is taste-side (the «rasa» part); the day is the feelings part's («perasaan»). */
+export const DRINK_NOUNS = TEMP_NOUNS.filter((n) => n !== 'hari');
+/**
+ * The day's temperatures the feelings part says. Chapter 5 gives «Hari ini panas.» word for word (Guru c05, core words, card
+ * ms-c05-050); «Hari ini sejuk.» has no chapter 5 line of its own, so the feelings part leaves it out (listed for Sam).
+ * (The «tidak» part keeps its day claims as merged.)
+ */
+export const DAY_TEMPS: Temp[] = ['panas'];
 
 /** Tastes (chapter 5), each with the cue the picture draws beside the food. */
 export interface Taste { id: string; ms: string; ledger: string; cue: 'sugar' | 'salt' | 'lemon' | 'chilli' | 'gourd' | 'nosugar'; en: string; ja: string }
@@ -265,6 +296,8 @@ export const FEELS: Feel[] = [
   { id: 'sakit', ms: 'sakit', ledger: 'L-0255', en: 'ill', ja: '具合が悪いです' },
 ];
 export const feelOf = (id: string): Feel => FEELS.find((x) => x.id === id)!;
+/** Who feels it: «Saya rasa penat.» (the speaker, the plain face) or «Dia rasa penat.» (someone else, an arrow on the face). */
+export type Who = 'saya' | 'dia';
 /** Faces that could be read either way: never offered as each other's wrong option. */
 export const FEEL_CONFUSABLE: Array<[string, string]> = [['penat', 'bosan'], ['risau', 'takut'], ['penat', 'sakit'], ['sedih', 'risau']];
 export const feelsConfusable = (a: string, b: string): boolean => FEEL_CONFUSABLE.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
@@ -289,6 +322,32 @@ const yangAttrs = (n: string, opts: [string, string]): string[] => {
   if (k === 'colour') return NOUN_COLOURS[n] ?? opts;
   return k === 'size' ? ['besar', 'kecil'] : ['panas', 'sejuk'];
 };
+
+/**
+ * Chapter 6 «Yang mana?» (Guru c06 g06, ledger L-0279): a thing in two or three kinds, one ticked. Colours are the thing's own
+ * (NOUN_COLOURS), sizes are besar / kecil, temperatures panas / sejuk for drinks. Each set is shown in every rotation of its
+ * order, so the ticked one is not always in the same place.
+ */
+export interface ManaSet { noun: string; items: string[] }
+const MANA_BASE: ManaSet[] = [
+  { noun: 'epal', items: ['merah', 'hijau', 'kuning'] },
+  { noun: 'pisang', items: ['kuning', 'hijau', 'coklat'] },
+  { noun: 'mangga', items: ['hijau', 'kuning', 'jingga'] },
+  { noun: 'kad', items: ['merah', 'biru', 'hijau'] },
+  { noun: 'rumah', items: ['merah', 'kuning', 'biru'] },
+  { noun: 'jam', items: ['merah', 'biru', 'hitam'] },
+  { noun: 'mangga', items: ['besar', 'kecil'] },
+  { noun: 'rumah', items: ['besar', 'kecil'] },
+  { noun: 'epal', items: ['besar', 'kecil'] },
+  { noun: 'kopi', items: ['panas', 'sejuk'] },
+  { noun: 'teh', items: ['panas', 'sejuk'] },
+];
+const rotate = <T,>(a: T[], k: number): T[] => [...a.slice(k), ...a.slice(0, k)];
+/** Every display order of every set (a three-set has three, a two-set two). */
+export const MANA_SETS: ManaSet[] = MANA_BASE.flatMap((S) => S.items.map((_, k) => ({ noun: S.noun, items: rotate(S.items, k) })));
+const manaKey = (S: { noun: string; items: string[] }) => `${S.noun}|${S.items.join(',')}`;
+const MANA_KEYS = new Set(MANA_SETS.map(manaKey));
+
 const attrMs = (a: string): string => (attrKind(a) === 'colour' ? colourOf(a).ms : attrKind(a) === 'size' ? (a === 'besar' ? 'besar' : 'kecil') : TEMPS[a as Temp].ms);
 const attrAlt = (a: string): string | undefined => (attrKind(a) === 'colour' ? colourOf(a).variant?.ms : undefined);
 const attrEn = (a: string): string => (attrKind(a) === 'colour' ? colourOf(a).en : attrKind(a) === 'size' ? (a === 'besar' ? 'big' : 'small') : TEMPS[a as Temp].en);
@@ -325,10 +384,12 @@ export type SifatShown =
   | { kind: 'temp'; noun: string; t: Temp }
   /** A food with the cue of its taste. */
   | { kind: 'taste'; food: string; taste: string }
-  /** A face with a body cue. */
-  | { kind: 'face'; feel: string }
+  /** A face with a body cue; `who: 'dia'` puts an arrow on it («Dia rasa …»), a plain face is the speaker's. */
+  | { kind: 'face'; feel: string; who?: 'dia' }
   /** Two kinds of a thing, one ticked (the one chosen). */
   | { kind: 'choice'; noun: string; opts: [string, string]; pick: 0 | 1 }
+  /** Chapter 6: two or three of a thing in a row (`items` in display order: colours, besar / kecil or panas / sejuk), one ticked. */
+  | { kind: 'which'; noun: string; items: string[]; pick: number }
   | { kind: 'ms'; text: string };
 
 /** What a sentence says, whatever its wording. */
@@ -347,8 +408,10 @@ export type Sem =
   | { rel: 'want'; noun: string; attr: string }
   /** «Kopi ini pahit.» */
   | { rel: 'taste'; food: string; taste: string }
-  /** «Saya rasa penat.» */
-  | { rel: 'feel'; feel: string };
+  /** «Saya rasa penat.», «Dia rasa gembira.» (`who: 'dia'`) */
+  | { rel: 'feel'; feel: string; who?: 'dia' }
+  /** Chapter 6, the answer to «Yang mana merah?» / «Awak mahu yang mana?»: «Yang merah.» (the ticked one is red) */
+  | { rel: 'which'; noun: string; items: string[]; attr: string };
 
 export type Claim = Sem;
 
@@ -381,7 +444,10 @@ export function holds(c: Sem, shown: SifatShown): boolean {
     case 'taste':
       return shown.kind === 'taste' && shown.food === c.food && shown.taste === c.taste;
     case 'feel':
-      return shown.kind === 'face' && shown.feel === c.feel;
+      return shown.kind === 'face' && shown.feel === c.feel && (shown.who ?? 'saya') === (c.who ?? 'saya');
+    case 'which':
+      // «Yang merah.» says the ticked one is red, whatever the thing is.
+      return shown.kind === 'which' && shown.items[shown.pick] === c.attr;
   }
 }
 
@@ -452,8 +518,15 @@ export function formsOf(c: Claim): Forms {
     }
     case 'taste':
       return { reading: reading(`${cap(nounOf(c.food).ms)} ini ${tasteOf(c.taste).ms}.`), silent: [] };
-    case 'feel':
-      return { reading: reading(`Saya rasa ${feelOf(c.feel).ms}.`), silent: [`Saya ${feelOf(c.feel).ms}.`] };
+    case 'feel': {
+      const w = c.who === 'dia' ? 'Dia' : 'Saya';
+      return { reading: reading(`${w} rasa ${feelOf(c.feel).ms}.`), silent: [`${w} ${feelOf(c.feel).ms}.`] };
+    }
+    case 'which': {
+      const a = attrMs(c.attr);
+      const text = `Yang ${a}.`;
+      return { reading: reading(text, withAlt(text, a, attrAlt(c.attr), 'everyday')), silent: [] };
+    }
   }
 }
 export const claimReading = (c: Claim): Reading => formsOf(c).reading;
@@ -519,10 +592,26 @@ export function claimMeaning(c: Claim): { en: string; ja: string } {
     }
     case 'feel': {
       const F = feelOf(c.feel);
+      if (c.who === 'dia') return { en: `He or she feels ${F.en}.`, ja: `あの人は${F.ja}。` };
       return { en: `I feel ${F.en}.`, ja: `${F.ja}。` };
     }
+    case 'which':
+      return { en: `The ${attrEn(c.attr)} one.`, ja: `${attrJa(c.attr)}のです。`.replace(/のの/, 'の') };
   }
 }
+
+/** The Japanese predicate of an attribute: 赤いです, 大きいです, 熱いです (for «どれが赤いですか»). */
+const attrPredJa = (a: string): string => {
+  if (attrKind(a) === 'colour') return colourOf(a).ja.pred;
+  if (attrKind(a) === 'size') return A[a as 'besar' | 'kecil'].ja.pred;
+  return TEMPS[a as Temp].ja.drink;
+};
+/** «Yang mana merah?» "Which one is red?": the question a chapter 6 «yang» answer replies to. */
+export function claimAsk(c: Extract<Claim, { rel: 'which' }>): { ms: string; en: string; ja: string } {
+  return { ms: `Yang mana ${attrMs(c.attr)}?`, en: `Which one is ${attrEn(c.attr)}?`, ja: `どれが${attrPredJa(c.attr)}か。` };
+}
+/** «Awak mahu yang mana?» "Which one do you want?": the reply question of chapter 6 (the picture shows the one ticked). */
+export const MANA_REPLY = { ms: 'Awak mahu yang mana?', en: 'Which one do you want?', ja: 'どれがほしいですか。' };
 /** Nouns of the pronoun pairs (a box, a road) are drawn, not said. */
 function nounOf_(id: string): Noun {
   if (id === 'kotak') return { id, ms: '', ledger: [], en: 'box', article: 'a', ja: '箱' };
@@ -557,8 +646,8 @@ const sizeNouns = (P: Pair) => P.nouns;
 /** Pairs drilled inside a noun phrase («Ini rumah besar.»): those with two or more things, so a wrong option can name the other. */
 const PHRASE_PAIRS = ['besar', 'panjang', 'harga'];
 
-/** Every claim a part's questions can be about (its true sentences, each in each wording it shows). */
-export function partClaims(part: SifatPart): Claim[] {
+/** Every claim a part's questions can be about (its true sentences, each in each wording it shows). `level` 6 adds the chapter 6 «Yang mana?» claims. */
+export function partClaims(part: SifatPart, level: SifatLevel = 5): Claim[] {
   const out: Claim[] = [];
   switch (part) {
     case 'warna':
@@ -579,21 +668,30 @@ export function partClaims(part: SifatPart): Claim[] {
       break;
     case 'yang':
       for (const S of YANG_SETS) for (const attr of S.opts) out.push({ rel: 'want', noun: S.noun, attr });
+      if (level >= SIFAT_EXT_CHAPTER) out.push(...manaClaims());
       break;
     case 'rasa':
       for (const f of TASTE_FOODS) for (const taste of FOOD_TASTES[f].drawn) out.push({ rel: 'taste', food: f, taste });
-      for (const F of FEELS) out.push({ rel: 'feel', feel: F.id });
-      for (const n of TEMP_NOUNS) for (const t of ['panas', 'sejuk'] as Temp[]) out.push({ rel: 'temp', noun: n, t });
+      for (const n of DRINK_NOUNS) for (const t of ['panas', 'sejuk'] as Temp[]) out.push({ rel: 'temp', noun: n, t });
+      break;
+    case 'perasaan':
+      for (const F of FEELS) out.push({ rel: 'feel', feel: F.id }, { rel: 'feel', feel: F.id, who: 'dia' });
+      for (const t of DAY_TEMPS) out.push({ rel: 'temp', noun: 'hari', t });
       break;
   }
   return out;
 }
 
-export function partSentences(part: SifatPart): FSentence[] {
-  return partClaims(part).map((c) => claimSentence(c, part));
+/** The chapter 6 claims: every display order of every set, each of its kinds ticked. */
+export function manaClaims(): Claim[] {
+  return MANA_SETS.flatMap((S) => S.items.map((attr): Claim => ({ rel: 'which', noun: S.noun, items: S.items, attr })));
 }
-export function allSentences(): FSentence[] {
-  return SIFAT_PARTS.flatMap(partSentences);
+
+export function partSentences(part: SifatPart, level: SifatLevel = 5): FSentence[] {
+  return partClaims(part, level).map((c) => claimSentence(c, part));
+}
+export function allSentences(level: SifatLevel = 5): FSentence[] {
+  return SIFAT_PARTS.flatMap((p) => partSentences(p, level));
 }
 
 /**
@@ -635,6 +733,8 @@ export function claimPool(part: SifatPart, shown: SifatShown): Claim[] {
       for (const n of TEMP_NOUNS) for (const t of ['panas', 'sejuk'] as Temp[]) {
         // A drink and the day are never each other's wrong option (a hot drink says nothing about the day).
         if (n !== shown.noun && (t !== shown.t || (n === 'hari') !== (shown.noun === 'hari'))) continue;
+        // The feelings part says the day only as «Hari ini panas.» (chapter 5 has no line for the cold day).
+        if (part === 'perasaan' && n === 'hari' && !DAY_TEMPS.includes(t)) continue;
         if (part === 'susunan') { if (n !== 'hari') out.push({ rel: 'phrase', noun: n, t }); continue; }
         out.push({ rel: 'temp', noun: n, t });
         if (part === 'tidak') out.push({ rel: 'temp', noun: n, t, neg: true });
@@ -645,7 +745,12 @@ export function claimPool(part: SifatPart, shown: SifatShown): Claim[] {
       for (const f of TASTE_FOODS) for (const taste of tastesOf(f)) if (f === shown.food || taste === shown.taste) out.push({ rel: 'taste', food: f, taste });
       break;
     case 'face':
-      for (const F of FEELS) if (F.id === shown.feel || !feelsConfusable(F.id, shown.feel)) out.push({ rel: 'feel', feel: F.id });
+      // Each feeling for the speaker and for someone else (the same feeling for the other person is a fair wrong option).
+      for (const F of FEELS) if (F.id === shown.feel || !feelsConfusable(F.id, shown.feel)) out.push({ rel: 'feel', feel: F.id }, { rel: 'feel', feel: F.id, who: 'dia' });
+      break;
+    case 'which':
+      // The same row with each of its kinds ticked.
+      for (const attr of shown.items) out.push({ rel: 'which', noun: shown.noun, items: shown.items, attr });
       break;
     case 'choice': {
       for (const a of yangAttrs(shown.noun, shown.opts)) out.push({ rel: 'want', noun: shown.noun, attr: a });
@@ -705,7 +810,8 @@ export function pictureFor(c: Claim): SifatShown {
       return { kind: 'choice', noun: c.noun, opts: S.opts, pick: S.opts[0] === c.attr ? 0 : 1 };
     }
     case 'taste': return { kind: 'taste', food: c.food, taste: c.taste };
-    case 'feel': return { kind: 'face', feel: c.feel };
+    case 'feel': return c.who === 'dia' ? { kind: 'face', feel: c.feel, who: 'dia' } : { kind: 'face', feel: c.feel };
+    case 'which': return { kind: 'which', noun: c.noun, items: c.items, pick: c.items.indexOf(c.attr) };
   }
 }
 
@@ -717,7 +823,8 @@ export function curatedPicture(s: SifatShown): boolean {
     case 'pair': return PAIRS.some((P) => P.id === s.pair && P.nouns.includes(s.noun));
     case 'temp': return TEMP_NOUNS.includes(s.noun);
     case 'taste': return !!FOOD_TASTES[s.food]?.drawn.includes(s.taste);
-    case 'face': return FEELS.some((f) => f.id === s.feel);
+    case 'face': return FEELS.some((f) => f.id === s.feel) && (s.who === undefined || s.who === 'dia');
+    case 'which': return MANA_KEYS.has(manaKey(s)) && s.pick >= 0 && s.pick < s.items.length;
     case 'choice': return YANG_SETS.some((S) => S.noun === s.noun && S.opts[0] === s.opts[0] && S.opts[1] === s.opts[1]);
     case 'ms': return false;
   }
@@ -790,9 +897,26 @@ export function wrongPictures(c: Claim, rng: Rng): SifatShown[] {
       for (const f of shuffled(rng, TASTE_FOODS)) if (FOOD_TASTES[f].drawn.includes(c.taste)) add({ kind: 'taste', food: f, taste: c.taste });
       for (const f of shuffled(rng, TASTE_FOODS)) for (const t of FOOD_TASTES[f].drawn) add({ kind: 'taste', food: f, taste: t });
       break;
-    case 'feel':
-      for (const F of shuffled(rng, FEELS)) if (!feelsConfusable(F.id, c.feel)) add({ kind: 'face', feel: F.id });
+    case 'feel': {
+      // Other feelings for the same person (never one the face could be read as), and the same feeling for the other person.
+      const dia = c.who === 'dia';
+      const face = (feel: string, who: 'saya' | 'dia'): SifatShown => (who === 'dia' ? { kind: 'face', feel, who: 'dia' } : { kind: 'face', feel });
+      const others = shuffled(rng, FEELS.filter((F) => !feelsConfusable(F.id, c.feel)));
+      for (const x of shuffled(rng, [face(c.feel, dia ? 'saya' : 'dia'), ...others.slice(0, 2).map((F) => face(F.id, dia ? 'dia' : 'saya'))])) add(x);
+      for (const F of others) add(face(F.id, dia ? 'dia' : 'saya'));
       break;
+    }
+    case 'which': {
+      // The same row with the tick on another one, then another thing's row ticked on something else.
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'which' }>;
+      for (const k of shuffled(rng, right.items.map((_, i) => i))) add({ ...right, pick: k });
+      for (const S of shuffled(rng, MANA_SETS)) {
+        if (attrKind(S.items[0]) !== attrKind(c.attr)) continue;
+        const ks = S.items.map((_, i) => i).filter((i) => S.items[i] !== c.attr);
+        if (ks.length) add({ kind: 'which', noun: S.noun, items: S.items, pick: pick(rng, ks) });
+      }
+      break;
+    }
   }
   return out;
 }
@@ -804,6 +928,8 @@ export interface ExplorerSays {
   main: FSentence;
   /** A question the sentence answers («Apa warna rumah ini? Merah.», «Bagaimana rasa kopi ini? Pahit.»). */
   ask?: { ms: string; answer: Reading; en: string; ja: string };
+  /** Other questions the same picture answers (chapter 6: «Yang mana merah?» and «Awak mahu yang mana?»). */
+  more?: Array<{ ms: string; answer: Reading; en: string; ja: string }>;
   /** An i18n key: a note on the picture. */
   note?: string;
   /** Other true sentences about the same picture. */
@@ -820,8 +946,10 @@ export type ExplorerPick =
   | { kind: 'is'; is: string; not: string }
   | { kind: 'choice'; set: number; pick: 0 | 1 }
   | { kind: 'taste'; food: string; taste: string }
-  | { kind: 'feel'; feel: string }
-  | { kind: 'temp'; noun: string; t: Temp };
+  | { kind: 'feel'; feel: string; who?: 'dia' }
+  | { kind: 'temp'; noun: string; t: Temp }
+  /** Chapter 6: set `set` of MANA_BASE with the `pick`th ticked. */
+  | { kind: 'which'; set: number; pick: number };
 
 export function explorerPicture(p: ExplorerPick): SifatShown {
   switch (p.kind) {
@@ -837,7 +965,8 @@ export function explorerPicture(p: ExplorerPick): SifatShown {
     case 'is': return { kind: 'obj', noun: p.is, colour: TYPICAL[p.is] };
     case 'choice': return { kind: 'choice', noun: YANG_SETS[p.set].noun, opts: YANG_SETS[p.set].opts, pick: p.pick };
     case 'taste': return { kind: 'taste', food: p.food, taste: p.taste };
-    case 'feel': return { kind: 'face', feel: p.feel };
+    case 'feel': return p.who === 'dia' ? { kind: 'face', feel: p.feel, who: 'dia' } : { kind: 'face', feel: p.feel };
+    case 'which': return { kind: 'which', noun: MANA_BASE[p.set].noun, items: MANA_BASE[p.set].items, pick: p.pick };
   }
 }
 
@@ -928,14 +1057,36 @@ export function explorerSays(part: SifatPart, p: ExplorerPick): ExplorerSays {
         also: [],
       };
     }
-    case 'feel':
+    case 'feel': {
+      const F = feelOf(p.feel);
+      if (p.who === 'dia')
+        return {
+          main: said({ rel: 'feel', feel: p.feel, who: 'dia' }),
+          ask: { ms: 'Dia rasa bagaimana?', answer: reading(`Dia rasa ${F.ms}.`), en: 'How does he or she feel?', ja: 'あの人の気分はどうですか。' },
+          note: 'sifat.note.dia',
+          also: [],
+        };
       return {
         main: said({ rel: 'feel', feel: p.feel }),
-        ask: { ms: 'Encik rasa bagaimana hari ini?', answer: reading(`Saya rasa ${feelOf(p.feel).ms}.`), en: 'How do you feel today?', ja: '今日の気分はどうですか。' },
+        ask: { ms: 'Encik rasa bagaimana hari ini?', answer: reading(`Saya rasa ${F.ms}.`), en: 'How do you feel today?', ja: '今日の気分はどうですか。' },
         also: [],
       };
+    }
     case 'temp':
       return { main: said({ rel: 'temp', noun: p.noun, t: p.t }), also: [] };
+    case 'which': {
+      const S = MANA_BASE[p.set];
+      const c: Extract<Claim, { rel: 'which' }> = { rel: 'which', noun: S.noun, items: S.items, attr: S.items[p.pick] };
+      const q = claimAsk(c);
+      const answer = claimReading(c);
+      return {
+        main: said(c),
+        ask: { ms: q.ms, answer, en: q.en, ja: q.ja },
+        more: [{ ms: MANA_REPLY.ms, answer, en: MANA_REPLY.en, ja: MANA_REPLY.ja }],
+        note: 'sifat.note.mana',
+        also: [],
+      };
+    }
   }
 }
 
@@ -948,11 +1099,15 @@ export function explorerStart(part: SifatPart): ExplorerPick {
     case 'tidak': return { kind: 'neg', pair: 'besar', noun: 'rumah', mark: 1 };
     case 'yang': return { kind: 'choice', set: 2, pick: 0 };
     case 'rasa': return { kind: 'taste', food: 'kopi', taste: 'pahit' };
+    case 'perasaan': return { kind: 'feel', feel: 'penat' };
   }
 }
 
-/** Every pick the explorer allows in a part. */
-export function explorerPicks(part: SifatPart): ExplorerPick[] {
+/** The sets the chapter 6 explorer offers: each set once, in its base order. */
+export const MANA_BASE_SETS: ManaSet[] = MANA_BASE;
+
+/** Every pick the explorer allows in a part (`level` 6 adds the chapter 6 pictures of «yang»). */
+export function explorerPicks(part: SifatPart, level: SifatLevel = 5): ExplorerPick[] {
   const out: ExplorerPick[] = [];
   switch (part) {
     case 'warna':
@@ -973,23 +1128,27 @@ export function explorerPicks(part: SifatPart): ExplorerPick[] {
       break;
     case 'yang':
       YANG_SETS.forEach((_, set) => { for (const p of [0, 1] as const) out.push({ kind: 'choice', set, pick: p }); });
+      if (level >= SIFAT_EXT_CHAPTER) MANA_BASE.forEach((S, set) => S.items.forEach((_, pick) => out.push({ kind: 'which', set, pick })));
       break;
     case 'rasa':
       for (const f of TASTE_FOODS) for (const taste of FOOD_TASTES[f].drawn) out.push({ kind: 'taste', food: f, taste });
-      for (const F of FEELS) out.push({ kind: 'feel', feel: F.id });
-      for (const n of TEMP_NOUNS) for (const t of ['panas', 'sejuk'] as Temp[]) out.push({ kind: 'temp', noun: n, t });
+      for (const n of DRINK_NOUNS) for (const t of ['panas', 'sejuk'] as Temp[]) out.push({ kind: 'temp', noun: n, t });
+      break;
+    case 'perasaan':
+      for (const F of FEELS) out.push({ kind: 'feel', feel: F.id }, { kind: 'feel', feel: F.id, who: 'dia' });
+      for (const t of DAY_TEMPS) out.push({ kind: 'temp', noun: 'hari', t });
       break;
   }
   return out;
 }
 
 /** Every string the explorer can say in a part (for the guard), with the label it carries on screen. */
-export function explorerStrings(part: SifatPart): Array<{ text: string; label?: string }> {
+export function explorerStrings(part: SifatPart, level: SifatLevel = 5): Array<{ text: string; label?: string }> {
   const out = new Map<string, string | undefined>();
   const r = (x: Reading) => { out.set(x.text, out.get(x.text)); for (const v of x.variants) out.set(v.text, v.label); };
-  for (const p of explorerPicks(part)) {
+  for (const p of explorerPicks(part, level)) {
     const e = explorerSays(part, p);
-    if (e.ask) { out.set(e.ask.ms, undefined); r(e.ask.answer); }
+    for (const a of [...(e.ask ? [e.ask] : []), ...(e.more ?? [])]) { out.set(a.ms, undefined); r(a.answer); }
     for (const s of [e.main, ...e.also]) r(s.reading);
   }
   return [...out].map(([text, label]) => ({ text, label }));
@@ -1005,6 +1164,8 @@ export interface Exchange {
   answer: Reading;
   answerMeaning: { en: string; ja: string };
   options: string[];
+  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6». */
+  ch?: 6;
 }
 
 /** «Apa warna rumah ini?» → «Merah.»; the wrong answers are other colours the thing really comes in. */
@@ -1171,22 +1332,47 @@ export function rasaExchange(food: string, taste: string, rng: Rng): Exchange {
     options: [`${cap(T.ms)}.`, ...others.map((t) => `${cap(tasteOf(t).ms)}.`)],
   };
 }
-/** «Encik rasa bagaimana hari ini?» → «Saya rasa penat.» (Guru c05 g05); wrong: feelings the face cannot be mistaken for. */
-export function feelExchange(feel: string, rng: Rng): Exchange {
+/**
+ * «Encik rasa bagaimana hari ini?» → «Saya rasa penat.» (Guru c05 g05); wrong: feelings the face cannot be mistaken for.
+ * With `who: 'dia'`: «Dia rasa bagaimana?» → «Dia rasa penat.» (the face has the arrow on it).
+ */
+export function feelExchange(feel: string, rng: Rng, who?: 'dia'): Exchange {
   const others = shuffled(rng, FEELS.filter((f) => f.id !== feel && !feelsConfusable(f.id, feel))).slice(0, 2);
   const F = feelOf(feel);
+  const W = who === 'dia' ? 'Dia' : 'Saya';
+  const m = claimMeaning({ rel: 'feel', feel, ...(who ? { who } : {}) });
   return {
-    part: 'rasa',
-    question: { ms: 'Encik rasa bagaimana hari ini?', en: 'How do you feel today?', ja: '今日の気分はどうですか。' },
-    cue: { kind: 'face', feel },
-    answer: reading(`Saya rasa ${F.ms}.`),
-    answerMeaning: { en: `I feel ${F.en}.`, ja: `${F.ja}。` },
-    options: [`Saya rasa ${F.ms}.`, ...others.map((f) => `Saya rasa ${f.ms}.`)],
+    part: 'perasaan',
+    question: who === 'dia' ? { ms: 'Dia rasa bagaimana?', en: 'How does he or she feel?', ja: 'あの人の気分はどうですか。' } : { ms: 'Encik rasa bagaimana hari ini?', en: 'How do you feel today?', ja: '今日の気分はどうですか。' },
+    cue: who === 'dia' ? { kind: 'face', feel, who: 'dia' } : { kind: 'face', feel },
+    answer: reading(`${W} rasa ${F.ms}.`),
+    answerMeaning: m,
+    options: [`${W} rasa ${F.ms}.`, ...others.map((f) => `${W} rasa ${f.ms}.`)],
   };
 }
 
-/** Every exchange the drill can ask (for the guard and the review file). */
-export function allExchanges(): Exchange[] {
+/** The claims of the chapter 6 part that a direction can ask (a read question needs two wrong answers: a row of three). */
+export function manaClaimsFor(dir: 'read' | 'pick' | 'build'): Claim[] {
+  return claimsFor('yang', dir, 6).filter((c) => c.rel === 'which');
+}
+/** «Awak mahu yang mana?» → «Yang kecil.» (chapter 6); wrong: another one of the row, «Saya tidak mahu.» */
+export function manaExchange(c: Extract<Claim, { rel: 'which' }>, rng: Rng): Exchange {
+  const others = shuffled(rng, c.items.filter((a) => a !== c.attr));
+  const r = claimReading(c);
+  const m = claimMeaning(c);
+  return {
+    part: 'yang',
+    ch: 6,
+    question: { ...MANA_REPLY },
+    cue: pictureFor(c),
+    answer: r,
+    answerMeaning: m,
+    options: [r.text, claimReading({ ...c, attr: others[0] }).text, 'Saya tidak mahu.'],
+  };
+}
+
+/** Every exchange the drill can ask (for the guard and the review file); `level` 6 adds the chapter 6 reply. */
+export function allExchanges(level: SifatLevel = 5): Exchange[] {
   const rng = fixedRng();
   const out: Exchange[] = [];
   for (const n of COLOUR_NOUNS) for (const c of NOUN_COLOURS[n]) for (let k = 0; k < 4; k++) out.push(warnaExchange(n, c, rng));
@@ -1199,10 +1385,12 @@ export function allExchanges(): Exchange[] {
   YANG_SETS.forEach((_, set) => { for (const p of [0, 1] as const) out.push(yangExchange(set, p)); });
   for (const f of TASTE_FOODS) for (const t of FOOD_TASTES[f].drawn) for (let k = 0; k < 3; k++) out.push(rasaExchange(f, t, rng));
   for (const F of FEELS) for (let k = 0; k < 6; k++) out.push(feelExchange(F.id, rng));
+  for (const F of FEELS) for (let k = 0; k < 4; k++) out.push(feelExchange(F.id, rng, 'dia'));
+  if (level >= SIFAT_EXT_CHAPTER) for (const c of manaClaims()) for (let k = 0; k < 2; k++) out.push(manaExchange(c as Extract<Claim, { rel: 'which' }>, rng));
   return out;
 }
 
-export function randomExchange(part: SifatPart, rng: Rng): Exchange {
+export function randomExchange(part: SifatPart, rng: Rng, ext = false): Exchange {
   switch (part) {
     case 'warna': {
       if (rng() < 0.4) return swatchExchange(pick(rng, COLOURS).id, rng);
@@ -1227,14 +1415,14 @@ export function randomExchange(part: SifatPart, rng: Rng): Exchange {
       return bukanExchange(not, is);
     }
     case 'yang':
+      if (ext) return manaExchange(pick(rng, manaClaims()) as Extract<Claim, { rel: 'which' }>, rng);
       return yangExchange(Math.floor(rng() * YANG_SETS.length), rng() < 0.5 ? 0 : 1);
     case 'rasa': {
-      if (rng() < 0.5) {
-        const f = pick(rng, TASTE_FOODS);
-        return rasaExchange(f, pick(rng, FOOD_TASTES[f].drawn), rng);
-      }
-      return feelExchange(pick(rng, FEELS).id, rng);
+      const f = pick(rng, TASTE_FOODS);
+      return rasaExchange(f, pick(rng, FOOD_TASTES[f].drawn), rng);
     }
+    case 'perasaan':
+      return feelExchange(pick(rng, FEELS).id, rng, rng() < 0.3 ? 'dia' : undefined);
   }
 }
 
@@ -1259,6 +1447,10 @@ export interface SifatQuestion {
   tilesAnswer?: string[];
   /** build: every wording true of the picture (normalised): a build is right when it says any of them. */
   accept?: string[];
+  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6». */
+  ch?: 6;
+  /** An i18n key for the instruction when it is not `sifat.q.<dir>` (the chapter 6 questions). */
+  prompt?: string;
 }
 
 /** Phrases that stay one tile in a build. */
@@ -1306,6 +1498,8 @@ function decoysFor(part: SifatPart, tiles: string[], rng: Rng): string[] {
   const cand: string[] = [];
   if (part === 'tidak') cand.push(lower.includes('tidak') ? 'bukan' : 'tidak');
   if (part === 'yang') cand.push('itu');
+  // «Saya rasa …» against «Dia rasa …»: who it is about is the point of the feelings part.
+  if (part === 'perasaan') cand.push(lower.includes('saya') ? 'dia' : lower.includes('dia') ? 'saya' : 'itu');
   for (const x of shuffled(rng, lower)) for (const d of shuffled(rng, swapsFor(x))) if (!lower.includes(d)) cand.push(d);
   const out: string[] = [];
   for (const d of cand) if (out.length < 2 && !out.includes(d)) out.push(d);
@@ -1314,13 +1508,13 @@ function decoysFor(part: SifatPart, tiles: string[], rng: Rng): string[] {
 }
 /** Fillers when a sentence has fewer than two swappable words. */
 const PART_FILLERS: Record<SifatPart, string[]> = {
-  warna: ['itu', 'yang'], saiz: ['tidak', 'yang'], susunan: ['yang', 'itu'], tidak: ['bukan', 'tidak', 'ya'], yang: ['itu', 'atau'], rasa: ['tidak', 'mahu'],
+  warna: ['itu', 'yang'], saiz: ['tidak', 'yang'], susunan: ['yang', 'itu'], tidak: ['bukan', 'tidak', 'ya'], yang: ['itu', 'atau'], rasa: ['tidak', 'mahu'], perasaan: ['tidak', 'mahu'],
 };
 
 function buildQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
   const w = tilesOf(s.reading.text);
   return {
-    part: s.part, dir: 'build', shown, options: [], answer: -1, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim,
+    part: s.part, dir: 'build', shown, options: [], answer: -1, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...(s.claim.rel === 'which' ? { ch: 6 as const } : {}),
     blocks: shuffled(rng, [...w, ...decoysFor(s.part, w, rng)]), tilesAnswer: w,
     accept: [...new Set([...trueForms(s.part, shown), ...accepted(s.reading).map(normal)])],
   };
@@ -1377,12 +1571,17 @@ function readQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
     if (texts.length === 3) break;
   }
   const { options, answer } = choose(rng, { kind: 'ms', text: s.reading.text }, texts.map((text) => ({ kind: 'ms', text })));
-  return { part: s.part, dir: 'read', shown, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim };
+  return { part: s.part, dir: 'read', shown, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...(s.claim.rel === 'which' ? { ch: 6 as const, prompt: 'sifat.q.manaread' } : {}) };
 }
 
 function pickQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
   const { options, answer } = choose(rng, shown, wrongPictures(s.claim, rng));
-  return { part: s.part, dir: 'pick', shown: { kind: 'ms', text: s.reading.text }, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim };
+  // A chapter 6 pick asks «Yang mana merah?»; the picture whose tick is the answer «Yang merah.» is right.
+  const which = s.claim.rel === 'which';
+  return {
+    part: s.part, dir: 'pick', shown: { kind: 'ms', text: which ? claimAsk(s.claim as Extract<Claim, { rel: 'which' }>).ms : s.reading.text }, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim,
+    ...(which ? { ch: 6 as const, prompt: 'sifat.q.manapick' } : {}),
+  };
 }
 
 function replyQ(e: Exchange, rng: Rng): SifatQuestion {
@@ -1391,11 +1590,19 @@ function replyQ(e: Exchange, rng: Rng): SifatQuestion {
     part: e.part, dir: 'reply', shown: { kind: 'ms', text: e.question.ms }, cue: e.cue, options: opts,
     answer: opts.findIndex((o) => o.kind === 'ms' && o.text === e.answer.text), reading: e.answer, meaning: e.answerMeaning,
     questionMeaning: { en: e.question.en, ja: e.question.ja },
+    ...(e.ch ? { ch: e.ch } : {}),
   };
 }
 
-/** One question of a part, in a given direction. */
-export function question(part: SifatPart, dir: SifatQuestion['dir'], rng: Rng = Math.random): SifatQuestion {
+/**
+ * One question of a part, in a given direction. `ext` asks for the chapter 6 kind of the part («Yang mana?», only for a part
+ * that has one); the chapter 5 question is the same as ever.
+ */
+export function question(part: SifatPart, dir: SifatQuestion['dir'], rng: Rng = Math.random, ext = false): SifatQuestion {
+  if (ext && PART_EXT[part]) {
+    if (dir === 'reply') return replyQ(randomExchange(part, rng, true), rng);
+    return sentenceQuestion(claimSentence(pick(rng, manaClaimsFor(dir)), part), dir, rng);
+  }
   if (dir === 'reply') return replyQ(randomExchange(part, rng), rng);
   return sentenceQuestion(claimSentence(pick(rng, claimsFor(part, dir)), part), dir, rng);
 }
@@ -1406,10 +1613,10 @@ const usable = new Map<string, Claim[]>();
  * two curated wrong pictures. Claims about the day («Hari ini panas.») have only one of each (a drink is never the day's wrong
  * option), so they are built and explored but not read or picked.
  */
-export function claimsFor(part: SifatPart, dir: 'read' | 'pick' | 'build'): Claim[] {
-  const key = part + '|' + dir;
+export function claimsFor(part: SifatPart, dir: 'read' | 'pick' | 'build', level: SifatLevel = 5): Claim[] {
+  const key = part + '|' + dir + '|' + level;
   if (!usable.has(key)) {
-    usable.set(key, partClaims(part).filter((c) => {
+    usable.set(key, partClaims(part, level).filter((c) => {
       if (dir === 'build') return true;
       try {
         sentenceQuestion(claimSentence(c, part), dir, fixedRng());
@@ -1437,15 +1644,19 @@ const ROUND_DIRS: Record<SifatPart, SifatQuestion['dir'][]> = {
   tidak: ['read', 'reply', 'pick', 'build', 'read', 'reply', 'build', 'pick'],
   yang: ['read', 'pick', 'reply', 'build', 'read', 'reply', 'pick', 'build'],
   rasa: ['read', 'read', 'pick', 'reply', 'read', 'build', 'pick', 'reply'],
+  perasaan: ['read', 'read', 'pick', 'reply', 'read', 'build', 'pick', 'reply'],
 };
+/** At level 6 the «yang» round gives the slots 4 (read), 5 (reply) and 6 (pick) to the chapter 6 «Yang mana?» items. */
+const EXT_SLOTS = [4, 5, 6];
 
-/** One round of a part: 8 questions. */
-export function round(part: SifatPart, rng: Rng = Math.random, size = 8): SifatQuestion[] {
+/** One round of a part: 8 questions. At `level` 6 the «yang» part mixes in the chapter 6 items; every other round is as at chapter 5. */
+export function round(part: SifatPart, rng: Rng = Math.random, size = 8, level: SifatLevel = 5): SifatQuestion[] {
   const out: SifatQuestion[] = [];
   const seen = new Set<string>();
   const dirs = ROUND_DIRS[part];
   for (let i = 0; out.length < size && i < size * 10; i++) {
-    const q = question(part, dirs[out.length % dirs.length], rng);
+    const slot = out.length % dirs.length;
+    const q = question(part, dirs[slot], rng, level >= SIFAT_EXT_CHAPTER && !!PART_EXT[part] && EXT_SLOTS.includes(slot));
     const k = `${q.dir}|${q.reading.text}|${q.shown.kind === 'ms' ? q.shown.text : ''}`;
     if (seen.has(k)) continue;
     seen.add(k);
@@ -1470,10 +1681,10 @@ export function sifatItem(q: SifatQuestion): string {
 }
 
 /** Every decoy tile a part can show (for the guard). */
-export function decoyWords(part: SifatPart): string[] {
+export function decoyWords(part: SifatPart, level: SifatLevel = 5): string[] {
   const rng = fixedRng();
   const out = new Set<string>(PART_FILLERS[part]);
-  for (const s of partSentences(part)) for (let k = 0; k < 4; k++) for (const d of decoysFor(part, tilesOf(s.reading.text), rng)) out.add(d);
+  for (const s of partSentences(part, level)) for (let k = 0; k < 4; k++) for (const d of decoysFor(part, tilesOf(s.reading.text), rng)) out.add(d);
   return [...out];
 }
 
@@ -1497,12 +1708,42 @@ export function fixedRng(): Rng {
  * draws with the same functions the items use, so the card cannot drift from the drill. `wrong` is a word order shown crossed
  * out (never asked).
  */
-export interface ReadFirstRow { form: string; use: string | { en: string; ja: string }; example: Claim; wrong?: string }
+export interface ReadFirstRow {
+  form: string;
+  use: string | { en: string; ja: string };
+  example: Claim;
+  wrong?: string;
+  /** The example as a question and its answer («Yang mana merah? Yang merah.»), when the card shows both. */
+  say?: { ms: string; en: string; ja: string };
+  /** 6: a chapter 6 row («Bab 6» chip). */
+  ch?: 6;
+  /** A second half shown beside this one: the two uses of «rasa» (an i18n key for the row's heading in `heading`). */
+  versus?: Omit<ReadFirstRow, 'versus' | 'heading'>;
+  heading?: string;
+}
 
 /** The slots a Read-first pattern may hold (shown in the interface language, never as Malay words). */
 export const READ_FIRST_SLOTS = ['thing', 'colour', 'adj', 'taste', 'feeling', 'food', 'drink'];
 
-export function readFirstRows(part: SifatPart): ReadFirstRow[] {
+/**
+ * The row both «rasa» cards end with: the two uses of «rasa» side by side. «Bagaimana rasa kopi ini? Pahit.» (rasa + a food =
+ * its taste) against «Saya rasa penat.» (saya rasa + an adjective = how you feel).
+ */
+function rasaContrast(): ReadFirstRow {
+  const taste: Claim = { rel: 'taste', food: 'kopi', taste: 'pahit' };
+  const ask = explorerSays('rasa', { kind: 'taste', food: 'kopi', taste: 'pahit' }).ask!;
+  return {
+    heading: 'sifat.rf.contrast',
+    form: 'Bagaimana rasa [food] ini?',
+    use: 'sifat.rf.contrast.taste',
+    example: taste,
+    say: { ms: `${ask.ms} ${ask.answer.text}`, en: `${ask.en} ${cap(tasteOf('pahit').en)}.`, ja: `${ask.ja}${tasteOf('pahit').ja}。` },
+    versus: { form: 'Saya rasa [feeling].', use: 'sifat.rf.contrast.feel', example: { rel: 'feel', feel: 'penat' } },
+  };
+}
+
+/** The rows of a part's «Read first» card; `level` 6 adds the chapter 6 rows of «yang» (each marked `ch: 6`). */
+export function readFirstRows(part: SifatPart, level: SifatLevel = 5): ReadFirstRow[] {
   switch (part) {
     case 'warna':
       return [
@@ -1532,29 +1773,58 @@ export function readFirstRows(part: SifatPart): ReadFirstRow[] {
         { form: '[drink] ini tidak panas.', use: 'sifat.rf.tidak.temp', example: { rel: 'temp', noun: 'kopi', t: 'panas', neg: true } },
         { form: 'Ini bukan [thing]. Ini [thing].', use: 'sifat.rf.tidak.bukan', example: { rel: 'is', not: 'epal', is: 'mangga' }, wrong: 'Ini tidak epal.' },
       ];
-    case 'yang':
-      return [
+    case 'yang': {
+      const rows: ReadFirstRow[] = [
         { form: 'Saya mahu [thing] yang [colour].', use: 'sifat.rf.yang.want', example: { rel: 'want', noun: 'epal', attr: 'merah' } },
         { form: 'Saya mahu [thing] yang [adj].', use: 'sifat.rf.yang.size', example: { rel: 'want', noun: 'mangga', attr: 'besar' } },
         { form: 'Saya mahu [drink] yang panas.', use: 'sifat.rf.yang.temp', example: { rel: 'want', noun: 'kopi', attr: 'panas' } },
       ];
+      if (level >= SIFAT_EXT_CHAPTER) {
+        const which = (noun: string, items: string[], attr: string): Extract<Claim, { rel: 'which' }> => ({ rel: 'which', noun, items, attr });
+        const said = (c: Extract<Claim, { rel: 'which' }>, q: { ms: string; en: string; ja: string }): ReadFirstRow['say'] => {
+          const m = claimMeaning(c);
+          return { ms: `${q.ms} ${claimReading(c).text}`, en: `${q.en} ${m.en}`, ja: `${q.ja}${m.ja}` };
+        };
+        const red = which('epal', ['merah', 'hijau', 'kuning'], 'merah');
+        const big = which('mangga', ['besar', 'kecil'], 'besar');
+        const small = which('mangga', ['kecil', 'besar'], 'kecil');
+        rows.push(
+          { form: 'Yang mana [colour]?', use: 'sifat.rf.yang.mana', example: red, say: said(red, claimAsk(red)), ch: 6 },
+          { form: 'Yang mana [adj]?', use: 'sifat.rf.yang.manasize', example: big, say: said(big, claimAsk(big)), ch: 6 },
+          { form: 'Awak mahu yang mana?', use: 'sifat.rf.yang.reply', example: small, say: said(small, MANA_REPLY), ch: 6 },
+        );
+      }
+      return rows;
+    }
     case 'rasa':
       return [
         ...TASTES.map((T): ReadFirstRow => ({ form: `[food] ini ${T.ms}.`, use: `sifat.rf.rasa.${T.id}`, example: { rel: 'taste', food: TASTE_FOODS.find((f) => FOOD_TASTES[f].drawn.includes(T.id))!, taste: T.id } })),
-        { form: 'Saya rasa [feeling].', use: 'sifat.rf.rasa.feel', example: { rel: 'feel', feel: 'penat' } },
-        { form: '[drink] ini panas / sejuk.', use: 'sifat.rf.rasa.temp', example: { rel: 'temp', noun: 'kopi', t: 'panas' } },
+        { form: '[drink] ini panas / sejuk.', use: 'sifat.rf.rasa.temp', example: { rel: 'temp', noun: 'teh', t: 'panas' } },
+        rasaContrast(),
+      ];
+    case 'perasaan':
+      return [
+        { form: 'Saya rasa [feeling].', use: 'sifat.rf.perasaan.saya', example: { rel: 'feel', feel: 'penat' } },
+        { form: 'Dia rasa [feeling].', use: 'sifat.rf.perasaan.dia', example: { rel: 'feel', feel: 'gembira', who: 'dia' } },
+        ...FEELS.map((F): ReadFirstRow => ({ form: F.ms, use: { en: F.en, ja: F.ja.replace(/です$/, '') }, example: { rel: 'feel', feel: F.id } })),
+        { form: 'Hari ini panas.', use: 'sifat.rf.perasaan.day', example: { rel: 'temp', noun: 'hari', t: 'panas' } },
+        rasaContrast(),
       ];
   }
 }
 
 /** Every Malay string a part's Read-first card shows (slots taken out), for the guard. */
-export function readFirstStrings(part: SifatPart): Array<{ text: string; label?: string }> {
+export function readFirstStrings(part: SifatPart, level: SifatLevel = 5): Array<{ text: string; label?: string }> {
   const out: Array<{ text: string; label?: string }> = [];
-  for (const r of readFirstRows(part)) {
+  const row = (r: Omit<ReadFirstRow, 'versus' | 'heading'>) => {
     out.push({ text: r.form.replace(/\[\w+\]\s*/g, '').replace(/[↔·/]/g, ' ').replace(/\s+/g, ' ').trim() });
     const rd = claimReading(r.example);
-    out.push({ text: rd.text });
+    out.push({ text: r.say ? r.say.ms : rd.text });
     for (const v of rd.variants) out.push({ text: v.text, label: v.label });
+  };
+  for (const r of readFirstRows(part, level)) {
+    row(r);
+    if (r.versus) row(r.versus);
   }
   return out;
 }
@@ -1570,7 +1840,8 @@ export function readFirstStrings(part: SifatPart): Array<{ text: string; label?:
  *   susunan  social/miku_karaoke «Ada teh panas?» (band 1)
  *   tidak    daily-life/wrong_order «Saya tunggu. Tak pedas, ya.» (band 1, the spoken «tak»)
  *   yang     daily-life/shoe_size «Okey. Saya cuba yang hitam.» (band 1)
- *   rasa     social/monday_catchup «Seronok. Tapi saya penat lepas itu.» (band ≤ 2); office/team_dinner «Sikit boleh. Jangan pedas sangat.» (band 1)
+ *   rasa     office/team_dinner «Sikit boleh. Jangan pedas sangat.» (band 1)
+ *   perasaan social/monday_catchup «Seronok. Tapi saya penat lepas itu.» (band ≤ 2)
  * Every one is placed at course chapter 16 or 17 (A2), after this drill. «describing» is the concept these links carry.
  */
 export const HS_EPISODES: Record<SifatPart, Array<{ pack: string; episode: string; chapter: number }>> = {
@@ -1579,7 +1850,8 @@ export const HS_EPISODES: Record<SifatPart, Array<{ pack: string; episode: strin
   susunan: [{ pack: 'social', episode: 'miku_karaoke', chapter: 17 }],
   tidak: [{ pack: 'daily-life', episode: 'wrong_order', chapter: 16 }],
   yang: [{ pack: 'daily-life', episode: 'shoe_size', chapter: 17 }],
-  rasa: [{ pack: 'social', episode: 'monday_catchup', chapter: 17 }, { pack: 'office', episode: 'team_dinner', chapter: 17 }],
+  rasa: [{ pack: 'office', episode: 'team_dinner', chapter: 17 }],
+  perasaan: [{ pack: 'social', episode: 'monday_catchup', chapter: 17 }],
 };
 /** The concept the Hanashishou links carry (content/concepts/concepts.json). */
 export const HS_CONCEPT = 'describing';

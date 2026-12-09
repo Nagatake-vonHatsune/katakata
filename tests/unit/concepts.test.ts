@@ -75,7 +75,7 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('#/sambung/ms')).toBe(false);
     for (const part of ['sebelum', 'sebab', 'tetapi', 'kemudian', 'kalau']) expect(bad(`#/sambung/ms/${part}`)).toBe(false);
     expect(bad('#/sifat/ms')).toBe(false);
-    for (const part of ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa']) expect(bad(`#/sifat/ms/${part}`)).toBe(false);
+    for (const part of ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan']) expect(bad(`#/sifat/ms/${part}`)).toBe(false);
     expect(bad('x04')).toBe(false);
     expect(bad('lf:affixed_verbs@3')).toBe(false);
   });

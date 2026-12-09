@@ -210,7 +210,7 @@ describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
     const routes = (ch: number, id: string) => point(JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === ch))), id).drills.map((d: any) => d.route);
     expect(routes(4, 'ms-c04-g08')).toEqual(['#/sambung/ms/sebelum']);
     expect(routes(5, 'ms-c05-g03')).toEqual(['#/sambung/ms/tetapi', '#/sifat/ms/warna', '#/sifat/ms/rasa']);
-    expect(routes(5, 'ms-c05-g05')).toEqual(['#/sambung/ms/sebab', '#/sifat/ms/rasa']);
+    expect(routes(5, 'ms-c05-g05')).toEqual(['#/sambung/ms/sebab', '#/sifat/ms/perasaan']);
     expect(routes(7, 'ms-c07-g04')).toEqual(['#/sambung/ms/kemudian']);
     expect(routes(7, 'ms-c07-g05')).toEqual(['#/sambung/ms/kalau']);
     for (const ch of [4, 5, 7]) {
