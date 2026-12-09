@@ -6,8 +6,8 @@
 // the picture). Feedback draws the same picture with the Malay words on it (`words`).
 import { getLang } from '../core/i18n';
 import {
-  colourOf, feelOf, nounOf, pairOf, tasteOf, TEMPS, attrKind, TYPICAL,
-  type SifatShown, type Temp,
+  colourOf, feelOf, nounOf, pairOf, tasteOf, TEMPS, attrKind, TYPICAL, ATTR2, FEATURES, SHADE_BASES, TONES,
+  type Attr2, type Feature, type Sex, type SifatShown, type Temp,
 } from '../core/sifat';
 import { svg } from './nombor-charts';
 
@@ -195,13 +195,149 @@ function orang(h: number, shirt: string): G {
     shape('circle', { cx: 50, cy: top + head, r: head }, SKIN),
   );
 }
+// ---------------------------------------------------------------- Level 2 things and people
+
+/** The colour a Level 2 thing is drawn in when its colour is not the point. */
+const TYPICAL2: Record<string, string> = { baju: 'biru', kasut: 'hitam', buku: 'merah', payung: 'hitam', pen: 'biru', beg: 'hitam', dompet: 'coklat', meja: 'coklat' };
+/** A T-shirt; `stripes` draws it white with bands of the colour. */
+function baju(c: string, stripes = false): G {
+  const body = 'M30 22 L42 16 Q50 26 58 16 L70 22 L92 40 L81 54 L72 47 L72 98 L28 98 L28 47 L19 54 L8 40 Z';
+  return g({ 'data-stripes': stripes ? '1' : '0' },
+    shape('path', { d: body }, stripes ? '#ffffff' : c),
+    ...(stripes ? [52, 63, 74, 85].map((y) => svg('line', { x1: 29.5, y1: y, x2: 70.5, y2: y, stroke: c, 'stroke-width': 6 })) : []),
+    svg('path', { d: body, fill: 'none', ...NS_STROKE }),
+    svg('path', { d: 'M42 16 Q50 26 58 16', fill: 'none', stroke: INK, 'stroke-width': 3 }),
+  );
+}
+/** A pair of shoes, side on. */
+function kasut(c: string): G {
+  const shoe = (dx: number, dy: number) => g({ transform: `translate(${dx} ${dy})` },
+    shape('path', { d: 'M6 90 L6 70 Q8 60 20 61 L36 64 Q52 72 72 74 Q90 76 90 90 Z' }, c),
+    shape('rect', { x: 5, y: 88, width: 86, height: 6, rx: 2 }, shade(c === '#ffffff' ? '#9e9e9e' : c, -0.45)),
+    svg('path', { d: 'M30 66 l8 6 M38 64 l8 7', stroke: c === '#212121' ? '#9e9e9e' : '#ffffff', 'stroke-width': 2 }),
+  );
+  return g({}, shoe(4, -18), shoe(-2, 4));
+}
+/** A book: the cover facing, the pages along the right edge; `depth` is its thickness. */
+function buku(c: string, depth = 12): G {
+  const w = 56;
+  const x = 50 - (w + depth) / 2;
+  return g({ class: 'sf-book', 'data-depth': depth },
+    shape('path', { d: `M${x + w} 22 L${x + w + depth} 14 L${x + w + depth} 92 L${x + w} 100 Z` }, '#fffdf2'),
+    ...Array.from({ length: Math.max(1, Math.floor(depth / 5)) }, (_, i) => svg('line', { x1: x + w + 3 + i * 5, y1: 22 - (3 + i * 5) * (8 / Math.max(depth, 1)), x2: x + w + 3 + i * 5, y2: 98, stroke: '#cfc6b0', 'stroke-width': 1 })),
+    shape('path', { d: `M${x} 22 L${x + depth} 14 L${x + w + depth} 14 L${x + w} 22 Z` }, shade(c, -0.25)),
+    shape('rect', { x, y: 22, width: w, height: 78, rx: 2 }, c),
+    svg('rect', { x: x + 4, y: 22, width: 6, height: 78, fill: shade(c, -0.3) }),
+    shape('rect', { x: x + 18, y: 38, width: 28, height: 10, rx: 2 }, '#fffdf2'),
+  );
+}
+function payung(c: string): G {
+  return g({},
+    svg('path', { d: 'M50 52 L50 90 q0 9 -9 9 q-7 0 -7 -7', fill: 'none', stroke: INK, 'stroke-width': 4, 'stroke-linecap': 'round' }),
+    shape('path', { d: 'M4 54 Q50 -4 96 54 Q84 45 73 54 Q62 45 50 54 Q38 45 27 54 Q16 45 4 54 Z' }, c),
+    svg('path', { d: 'M50 6 L27 54 M50 6 L73 54', stroke: shade(c === '#ffffff' ? '#9e9e9e' : c, -0.35), 'stroke-width': 2, fill: 'none' }),
+    shape('circle', { cx: 50, cy: 6, r: 3 }, INK),
+  );
+}
+/** A pen lying on a slant (a ballpoint with a cap in its colour). */
+function pen(c: string): G {
+  return g({ transform: 'rotate(-38 50 60)' },
+    shape('rect', { x: 44, y: 8, width: 12, height: 74, rx: 4 }, '#eceff1'),
+    shape('rect', { x: 44, y: 8, width: 12, height: 26, rx: 4 }, c),
+    svg('rect', { x: 55, y: 14, width: 3, height: 22, fill: c, stroke: INK, 'stroke-width': 1 }),
+    shape('path', { d: 'M44 82 L56 82 L50 98 Z' }, '#b0bec5'),
+  );
+}
+/** A bag in a colour, with one feature: a long strap, a zip along the top, a pocket on the front. */
+function beg(c: string, feature?: Feature): G {
+  const dark = shade(c === '#ffffff' ? '#9e9e9e' : c, -0.4);
+  const kids: G[] = [];
+  if (feature === 'tali') kids.push(svg('path', { d: 'M20 46 Q50 -36 80 46', fill: 'none', stroke: dark, 'stroke-width': 6, 'stroke-linecap': 'round', class: 'sf-feature', 'data-feature': 'tali' }));
+  else kids.push(svg('path', { d: 'M34 42 q0 -22 16 -22 q16 0 16 22', fill: 'none', stroke: INK, 'stroke-width': 5, 'stroke-linecap': 'round' }));
+  kids.push(shape('rect', { x: 12, y: 40, width: 76, height: 58, rx: 9 }, c));
+  if (feature === 'zip')
+    kids.push(g({ class: 'sf-feature', 'data-feature': 'zip' },
+      svg('line', { x1: 18, y1: 50, x2: 82, y2: 50, stroke: '#cfd8dc', 'stroke-width': 4 }),
+      ...Array.from({ length: 16 }, (_, i) => svg('line', { x1: 19 + i * 4, y1: 47, x2: 19 + i * 4, y2: 53, stroke: INK, 'stroke-width': 1.3 })),
+      shape('rect', { x: 66, y: 50, width: 8, height: 14, rx: 2 }, '#cfd8dc')));
+  if (feature === 'poket') kids.push(g({ class: 'sf-feature', 'data-feature': 'poket' }, shape('rect', { x: 28, y: 62, width: 44, height: 28, rx: 4 }, shade(c === '#ffffff' ? '#eeeeee' : c, -0.15)), svg('line', { x1: 28, y1: 70, x2: 72, y2: 70, stroke: INK, 'stroke-width': 2 })));
+  return g({}, ...kids);
+}
+/** A wallet, folded, with one feature (a zip along the top or a pocket on the front). */
+function dompet(c: string, feature?: Feature): G {
+  const kids: G[] = [shape('rect', { x: 10, y: 46, width: 80, height: 52, rx: 7 }, c), svg('line', { x1: 12, y1: 60, x2: 88, y2: 60, stroke: shade(c, -0.35), 'stroke-width': 2 })];
+  if (feature === 'zip')
+    kids.push(g({ class: 'sf-feature', 'data-feature': 'zip' },
+      svg('line', { x1: 16, y1: 53, x2: 84, y2: 53, stroke: '#cfd8dc', 'stroke-width': 4 }),
+      ...Array.from({ length: 17 }, (_, i) => svg('line', { x1: 17 + i * 4, y1: 50, x2: 17 + i * 4, y2: 56, stroke: INK, 'stroke-width': 1.3 })),
+      shape('rect', { x: 76, y: 53, width: 7, height: 12, rx: 2 }, '#cfd8dc')));
+  if (feature === 'poket') kids.push(g({ class: 'sf-feature', 'data-feature': 'poket' }, shape('rect', { x: 26, y: 68, width: 48, height: 24, rx: 4 }, shade(c, -0.15)), svg('line', { x1: 26, y1: 74, x2: 74, y2: 74, stroke: INK, 'stroke-width': 2 })));
+  return g({}, ...kids);
+}
+function meja(c: string): G {
+  return g({},
+    shape('rect', { x: 14, y: 54, width: 9, height: 46 }, shade(c, -0.25)),
+    shape('rect', { x: 77, y: 54, width: 9, height: 46 }, shade(c, -0.25)),
+    shape('rect', { x: 4, y: 44, width: 92, height: 12, rx: 2 }, c),
+  );
+}
+
+/** How a person is drawn: height, age, build and what they wear. Plain, friendly figures; no feature is exaggerated. */
+export interface PersonLook { sex: Sex; h?: number; age?: 'tua' | 'muda'; build?: 'gemuk' | 'kurus' | 'biasa'; shirt?: string; stripes?: boolean; shoes?: string; glasses?: boolean }
+const HAIR = { muda: '#3e2723', tua: '#cfd8dc' };
+/** A standing person `h` units tall in a 100-wide box, standing on y = 100. */
+export function person(o: PersonLook): G {
+  const h = o.h ?? 100;
+  const top = 100 - h;
+  const k = h / 100;
+  const head = 11 * Math.max(k, 0.8);
+  const hx = 50;
+  const hy = top + head + 2;
+  const w = o.build === 'gemuk' ? 46 : o.build === 'kurus' ? 22 : 32;
+  const neckY = hy + head;
+  const legY = neckY + (h - 2 * head) * 0.46;
+  const shirt = o.shirt ?? colourOf('biru').hex;
+  const shoes = o.shoes ?? colourOf('hitam').hex;
+  const hair = HAIR[o.age ?? 'muda'];
+  const legGap = o.build === 'gemuk' ? 9 : o.build === 'kurus' ? 5 : 7;
+  const kids: G[] = [];
+  // Long hair falls behind the shoulders (drawn first); short hair is a cap on the head.
+  if (o.sex === 'perempuan') kids.push(shape('path', { d: `M${hx - head - 3} ${hy} Q${hx - head - 4} ${hy + head * 2.4} ${hx - head + 2} ${hy + head * 2.6} L${hx + head - 2} ${hy + head * 2.6} Q${hx + head + 4} ${hy + head * 2.4} ${hx + head + 3} ${hy} Z` }, hair));
+  kids.push(
+    svg('line', { x1: hx - legGap, y1: legY - 2, x2: hx - legGap - 1, y2: 96, stroke: '#455a64', 'stroke-width': 9, 'stroke-linecap': 'round' }),
+    svg('line', { x1: hx + legGap, y1: legY - 2, x2: hx + legGap + 1, y2: 96, stroke: '#455a64', 'stroke-width': 9, 'stroke-linecap': 'round' }),
+    shape('ellipse', { cx: hx - legGap - 4, cy: 97, rx: 8, ry: 4, class: 'sf-shoe' }, shoes),
+    shape('ellipse', { cx: hx + legGap + 4, cy: 97, rx: 8, ry: 4, class: 'sf-shoe' }, shoes),
+    svg('line', { x1: hx - w / 2 + 3, y1: neckY + 6, x2: hx - w / 2 - 5, y2: legY - 4, stroke: SKIN, 'stroke-width': 7, 'stroke-linecap': 'round' }),
+    svg('line', { x1: hx + w / 2 - 3, y1: neckY + 6, x2: hx + w / 2 + 5, y2: legY - 4, stroke: SKIN, 'stroke-width': 7, 'stroke-linecap': 'round' }),
+    shape('rect', { x: hx - w / 2, y: neckY, width: w, height: legY - neckY + 4, rx: Math.min(10, w / 3), class: 'sf-shirt' }, o.stripes ? '#ffffff' : shirt),
+  );
+  if (o.stripes) {
+    for (let y = neckY + 7; y < legY; y += 8) kids.push(svg('line', { x1: hx - w / 2 + 1.5, y1: y, x2: hx + w / 2 - 1.5, y2: y, stroke: shirt, 'stroke-width': 4 }));
+    kids.push(svg('rect', { x: hx - w / 2, y: neckY, width: w, height: legY - neckY + 4, rx: Math.min(10, w / 3), fill: 'none', ...NS_STROKE }));
+  }
+  kids.push(shape('circle', { cx: hx, cy: hy, r: head }, SKIN));
+  kids.push(o.sex === 'perempuan'
+    ? shape('path', { d: `M${hx - head - 2} ${hy + 2} Q${hx - head} ${hy - head - 4} ${hx} ${hy - head - 3} Q${hx + head} ${hy - head - 4} ${hx + head + 2} ${hy + 2} Q${hx + 4} ${hy - head + 2} ${hx - head - 2} ${hy + 2} Z` }, hair)
+    : shape('path', { d: `M${hx - head - 1} ${hy - 1} Q${hx - head} ${hy - head - 3} ${hx} ${hy - head - 2} Q${hx + head} ${hy - head - 3} ${hx + head + 1} ${hy - 1} Q${hx} ${hy - head + 3} ${hx - head - 1} ${hy - 1} Z` }, hair));
+  kids.push(svg('circle', { cx: hx - head * 0.38, cy: hy + 1, r: 1.6, fill: INK }), svg('circle', { cx: hx + head * 0.38, cy: hy + 1, r: 1.6, fill: INK }), svg('path', { d: `M${hx - 3.5} ${hy + head * 0.5} q3.5 3 7 0`, stroke: INK, 'stroke-width': 1.6, fill: 'none', 'stroke-linecap': 'round' }));
+  if (o.glasses)
+    kids.push(g({ class: 'sf-glasses', 'data-glasses': '1' },
+      svg('circle', { cx: hx - head * 0.4, cy: hy + 1, r: head * 0.32, fill: '#e3f2fd', 'fill-opacity': 0.5, stroke: INK, 'stroke-width': 1.8 }),
+      svg('circle', { cx: hx + head * 0.4, cy: hy + 1, r: head * 0.32, fill: '#e3f2fd', 'fill-opacity': 0.5, stroke: INK, 'stroke-width': 1.8 }),
+      svg('line', { x1: hx - head * 0.08, y1: hy + 1, x2: hx + head * 0.08, y2: hy + 1, stroke: INK, 'stroke-width': 1.8 })));
+  // An older person: grey hair and a walking stick.
+  if (o.age === 'tua') kids.push(svg('path', { d: `M${hx + w / 2 + 6} ${legY - 6} L${hx + w / 2 + 10} 99`, stroke: '#6d4c41', 'stroke-width': 3.5, 'stroke-linecap': 'round', class: 'sf-stick' }), svg('path', { d: `M${hx + w / 2 + 6} ${legY - 6} q-1 -5 -6 -5`, stroke: '#6d4c41', 'stroke-width': 3.5, fill: 'none', 'stroke-linecap': 'round' }));
+  return g({ class: 'sf-person', 'data-sex': o.sex, 'data-age': o.age ?? 'muda', 'data-build': o.build ?? 'biasa' }, ...kids);
+}
+
 function kotak(): G {
   return g({}, shape('rect', { x: 14, y: 30, width: 72, height: 70, rx: 3 }, '#c8a165'), svg('line', { x1: 50, y1: 30, x2: 50, y2: 52, stroke: '#8d6e3f', 'stroke-width': 6 }));
 }
 
 /** A thing in a colour (its typical colour when the colour is not the point). */
-export function thing(noun: string, colour?: string, opts: { amount?: number; t?: Temp } = {}): G {
-  const c = colourOf(colour ?? TYPICAL[noun] ?? 'putih').hex;
+export function thing(noun: string, colour?: string, opts: { amount?: number; t?: Temp; hex?: string; feature?: Feature } = {}): G {
+  const c = opts.hex ?? colourOf(colour ?? TYPICAL[noun] ?? TYPICAL2[noun] ?? 'putih').hex;
   switch (noun) {
     case 'rumah': return rumah(c);
     case 'kad': return kad(c);
@@ -219,6 +355,16 @@ export function thing(noun: string, colour?: string, opts: { amount?: number; t?
     case 'air': return g({}, drink(noun, { ice: opts.t === 'sejuk' ? 3 : 0 }), opts.t === 'panas' ? steam() : null);
     case 'orang': return orang(100, '#1e88e5');
     case 'kotak': return kotak();
+    case 'baju': return baju(c);
+    case 'kasut': return kasut(c);
+    case 'buku': return buku(c);
+    case 'payung': return payung(c);
+    case 'pen': return pen(c);
+    case 'beg': return beg(c, opts.feature);
+    case 'dompet': return dompet(c, opts.feature);
+    case 'meja': return meja(c);
+    case 'lelaki':
+    case 'perempuan': return person({ sex: noun });
     default: return g({});
   }
 }
@@ -320,8 +466,30 @@ function pairPicture(s: Extract<SifatShown, { kind: 'pair' }>, o: PicOpts): SVGE
       break;
     }
     case 'people': {
+      if (s.noun === 'lelaki' || s.noun === 'perempuan') {
+        // Level 2: a tall and a short person of the same kind, in different shirts.
+        box.append(place(person({ sex: s.noun, h: 100, shirt: colourOf('biru').hex }), xOfPole(0), base, 1), place(person({ sex: s.noun, h: 66, shirt: colourOf('hijau').hex }), xOfPole(1), base, 1));
+        markTop = s.mark === side(0) ? base - 100 - 6 : base - 66 - 6;
+        break;
+      }
       box.append(place(orang(100, '#1e88e5'), xOfPole(0), base, 1), place(orang(60, '#43a047'), xOfPole(1), base, 1));
       markTop = s.mark === side(0) ? base - 100 - 6 : base - 60 - 6;
+      break;
+    }
+    case 'age':
+    case 'build': {
+      // Level 2: two people of the same height, one older (grey hair, a walking stick) and one younger, or one plump and one thin.
+      const sex = s.noun as Sex;
+      const look = (pole: 0 | 1) => (P.pic === 'age' ? { age: pole === 0 ? ('tua' as const) : ('muda' as const) } : { build: pole === 0 ? ('gemuk' as const) : ('kurus' as const) });
+      box.append(place(person({ sex, h: 96, shirt: colourOf('ungu').hex, ...look(0) }), xOfPole(0), base, 1), place(person({ sex, h: 96, shirt: colourOf('kuning').hex, ...look(1) }), xOfPole(1), base, 1));
+      markTop = base - 96 - 6;
+      break;
+    }
+    case 'books': {
+      // Level 2: two books of one size, standing, a thick one and a thin one; the thickness is the block of pages.
+      const depth = [30, 6];
+      for (const pole of [0, 1] as const) box.append(place(buku(colourOf(pole === 0 ? 'biru' : 'merah').hex, depth[pole]), xOfPole(pole), base, 1));
+      markTop = base - 92;
       break;
     }
     case 'building': {
@@ -412,7 +580,9 @@ function pairPicture(s: Extract<SifatShown, { kind: 'pair' }>, o: PicOpts): SVGE
       for (const pole of [0, 1] as const) {
         const len = (pole === 0 ? hi : lo) * k;
         const y = rows[side(pole)];
-        const item = s.noun === 'pisang'
+        const item = s.noun === 'pen'
+          ? g({}, shape('rect', { x: x0, y: y - 2, width: len - 10, height: 14, rx: 4 }, '#eceff1'), shape('rect', { x: x0, y: y - 2, width: len * 0.35, height: 14, rx: 4 }, colourOf(pole === 0 ? 'biru' : 'merah').hex), shape('path', { d: `M${x0 + len - 10} ${y - 2} L${x0 + len} ${y + 5} L${x0 + len - 10} ${y + 12} Z` }, '#b0bec5'))
+          : s.noun === 'pisang'
           ? shape('path', { d: `M${x0} ${y} C${x0 + len * 0.2} ${y + 22} ${x0 + len * 0.8} ${y + 22} ${x0 + len} ${y} C${x0 + len * 0.8} ${y + 10} ${x0 + len * 0.2} ${y + 10} ${x0} ${y} Z` }, colourOf('kuning').hex)
           : shape('rect', { x: x0, y: y - 6, width: len, height: 24, rx: 11 }, BREAD);
         box.append(g({},
@@ -606,6 +776,132 @@ function whichPicture(s: Extract<SifatShown, { kind: 'which' }>, o: PicOpts): SV
   return box;
 }
 
+// ---------------------------------------------------------------- Level 2 pictures
+
+/** The hue of a shade («biru gelap», «biru muda»). */
+const shadeHex = (base: string, tone: 'gelap' | 'muda'): string => SHADE_BASES[base][tone];
+/** A shade's name in the interface language («dark blue», 濃い青). */
+export const shadeName = (base: string, tone: 'gelap' | 'muda'): string => (getLang() === 'ja' ? TONES[tone].ja + colourName(base) : `${TONES[tone].en} ${colourName(base)}`);
+
+/**
+ * Level 2, chapter 8: two of a thing in two colours, the big (or dear) one on the left, the hand on one («Payung hitam ini besar.»).
+ * A price pair shows both the same size with their tags.
+ */
+function comboPicture(s: Extract<SifatShown, { kind: 'combo' }>, o: PicOpts): SVGElement {
+  const P = pairOf(s.pair);
+  const W = 260;
+  const H = o.words ? 186 : 162;
+  const box = frame(W, H, s, o, `${thingName(s.noun)}: ${s.colours.map(colourName).join(', ')}`);
+  const base = 140;
+  const xs = [75, 190];
+  let markTop: number;
+  if (P.pic === 'tags') {
+    const [hi, lo] = P.prices![s.noun];
+    box.append(place(thing(s.noun, s.colours[0]), xs[0] - 18, base, 0.7), place(thing(s.noun, s.colours[1]), xs[1] - 18, base, 0.7));
+    box.append(tag(xs[0] + 2, base - 92, fmtMoney(hi)), tag(xs[1] + 2, base - 92, fmtMoney(lo)));
+    markTop = base - 112;
+  } else {
+    box.append(place(thing(s.noun, s.colours[0]), xs[0], base, 1), place(thing(s.noun, s.colours[1]), xs[1], base, 0.5));
+    markTop = s.mark === 0 ? base - 106 : base - 56;
+  }
+  for (const i of [0, 1] as const) {
+    if (namesOn(o.names)) box.append(nameLabel(xs[i], base + 14, colourName(s.colours[i]), 110));
+    if (o.words) box.append(word(xs[i], base + (namesOn(o.names) ? 34 : 26), `${colourOf(s.colours[i]).ms} · ${P.poles[i].ms}`, 'sf-word', 120));
+  }
+  box.append(pointer(xs[s.mark] + (P.pic === 'tags' ? -18 : 0), markTop));
+  return box;
+}
+
+/** Level 2, chapter 15: a dark and a light one of a thing, each with its swatch, the hand on one («Baju ini biru gelap.»). */
+function shadePicture(s: Extract<SifatShown, { kind: 'shade' }>, o: PicOpts): SVGElement {
+  const W = 260;
+  const H = o.words ? 194 : 172;
+  const tones = (side: 0 | 1): 'gelap' | 'muda' => (side === s.dark ? 'gelap' : 'muda');
+  const box = frame(W, H, s, o, `${thingName(s.noun)}: ${shadeName(s.base, tones(0))}, ${shadeName(s.base, tones(1))}`);
+  const base = 124;
+  const xs = [75, 190];
+  for (const i of [0, 1] as const) {
+    const hex = shadeHex(s.base, tones(i));
+    box.append(place(thing(s.noun, undefined, { hex }), xs[i], base, 0.84));
+    box.append(shape('rect', { x: xs[i] - 16, y: base + 8, width: 32, height: 18, rx: 5, class: 'sf-swatch', 'data-colour': `${s.base}-${tones(i)}` }, hex));
+    if (namesOn(o.names)) box.append(nameLabel(xs[i], base + 40, shadeName(s.base, tones(i)), 110));
+    if (o.words) box.append(word(xs[i], base + (namesOn(o.names) ? 60 : 46), `${s.base} ${TONES[tones(i)].ms}`, 'sf-word', 120));
+  }
+  box.append(pointer(xs[s.mark], base - 90));
+  return box;
+}
+
+/** Level 2, chapter 15: a person and what they wear («Dia memakai baju biru.»), the arrow on them («Dia»). */
+function personPicture(s: Extract<SifatShown, { kind: 'person' }>, o: PicOpts): SVGElement {
+  const W = 170;
+  // The names line (colour-blind labels) and the words line each get their own row under the feet.
+  const names = namesOn(o.names);
+  const H = 196 + (names ? 14 : 0) + (o.words ? 20 : 0);
+  const parts = [s.stripes ? (getLang() === 'ja' ? 'しま' : 'stripes') : colourName(s.shirt), colourName(s.shoes), ...(s.glasses ? [getLang() === 'ja' ? 'めがね' : 'glasses'] : [])];
+  const box = frame(W, H, s, o, `${thingName(s.sex)}: ${parts.join(', ')}`);
+  box.append(place(person({ sex: s.sex, h: 100, shirt: colourOf(s.shirt).hex, stripes: s.stripes, shoes: colourOf(s.shoes).hex, glasses: s.glasses }), 85, 186, 1.6));
+  box.append(pointer(85, 26));
+  if (names) box.append(nameLabel(85, 204, parts.join(' · '), 160));
+  if (o.words) box.append(word(85, names ? 226 : 212, s.stripes ? 'baju berjalur' : `baju ${colourOf(s.shirt).ms}`, 'sf-word', 160));
+  return box;
+}
+
+/** Level 2, chapter 15: a lost thing on a lost-property card (a ticket with a question mark), in its colour with its feature. */
+function lostPicture(s: Extract<SifatShown, { kind: 'lost' }>, o: PicOpts): SVGElement {
+  const W = 220;
+  const H = o.words ? 178 : 160;
+  const box = frame(W, H, s, o, `${thingName(s.noun)} · ${colourName(s.colour)} · ${getLang() === 'ja' ? FEATURES[s.feature].ja : FEATURES[s.feature].en}`);
+  box.append(svg('rect', { x: 10, y: 10, width: W - 20, height: 140, rx: 10, fill: '#fff8e1', stroke: '#c9a227', 'stroke-width': 2, 'stroke-dasharray': '6 4', class: 'sf-lost-card' }));
+  box.append(g({ class: 'sf-lost-q' }, shape('circle', { cx: W - 34, cy: 36, r: 16 }, '#ffffff'), svg('text', { x: W - 34, y: 43, 'text-anchor': 'middle', fill: '#c62828', 'font-size': 22, 'font-weight': 800 }, '?')));
+  box.append(place(thing(s.noun, s.colour, { feature: s.feature }), 88, 140, 1.05));
+  box.append(swatch(W - 56, 70, 36, s.colour));
+  if (namesOn(o.names)) box.append(nameLabel(W - 38, 124, colourName(s.colour), 60));
+  if (o.words) box.append(word(W / 2, 170, `${colourOf(s.colour).ms} · ${FEATURES[s.feature].ms}`, 'sf-word', W - 20));
+  return box;
+}
+
+/** How one side of a «yang» choice is drawn: a thing with a feature, size or colour, or a person with glasses, a height or an age. */
+function pick2Item(noun: string, a: Attr2): { el: G; scale: number; top: number } {
+  if (noun === 'lelaki' || noun === 'perempuan') {
+    const look: PersonLook = { sex: noun, shirt: colourOf('biru').hex };
+    if (a === 'cermin') look.glasses = true;
+    if (a === 'tua') look.age = 'tua';
+    const h = a === 'pendek' ? 66 : 96;
+    return { el: person({ ...look, h }), scale: 1, top: 100 - h };
+  }
+  const colour = ['hitam', 'biru', 'coklat', 'merah'].includes(a) ? a : noun === 'beg' ? 'hitam' : 'coklat';
+  const feature: Feature | undefined = a === 'zip' || a === 'poket' || a === 'tali' ? a : undefined;
+  const scale = a === 'besar' ? 1 : a === 'kecil' ? 0.55 : 0.9;
+  return { el: thing(noun, colour, { feature }), scale, top: feature === 'tali' ? 6 : 20 };
+}
+/** Level 2, chapter 15: two of a thing (or two people) that differ in one way, one ticked («Beg yang ada zip.»). */
+function pick2Picture(s: Extract<SifatShown, { kind: 'pick2' }>, o: PicOpts): SVGElement {
+  const W = 260;
+  const words = s.items.map((a) => ATTR2[a].ms.replace(/^berwarna /, ''));
+  // A long label («tidak memakai cermin mata») goes on two lines rather than shrinking past reading.
+  const two = o.words && words.some((w) => w.length > 16);
+  const H = o.words ? (two ? 202 : 186) : 166;
+  const label = (a: Attr2) => (getLang() === 'ja' ? ATTR2[a].ja : ATTR2[a].en);
+  const box = frame(W, H, s, o, `${thingName(s.noun)}: ${s.items.map(label).join(' / ')}`);
+  const base = 144;
+  const xs = [72, 188];
+  const tops: number[] = [];
+  s.items.forEach((a, i) => {
+    const it = pick2Item(s.noun, a);
+    box.append(g({ 'data-item': a }, place(it.el, xs[i], base, it.scale)));
+    tops.push(base - (100 - it.top) * it.scale);
+    if (!o.words) return;
+    const w = words[i];
+    if (w.length <= 16) box.append(word(xs[i], base + (two ? 24 : 26), w, 'sf-word', 116));
+    else {
+      const cut = w.lastIndexOf(' ', Math.ceil(w.length / 2) + 2);
+      box.append(word(xs[i], base + 24, w.slice(0, cut), 'sf-word', 116), word(xs[i], base + 42, w.slice(cut + 1), 'sf-word', 116));
+    }
+  });
+  box.append(tick(xs[s.pick] + 44, Math.max(24, tops[s.pick] - 2)));
+  return box;
+}
+
 /** A question's picture, or an option's. */
 export function sifatPicture(s: SifatShown, o: PicOpts = {}): SVGElement {
   switch (s.kind) {
@@ -617,6 +913,11 @@ export function sifatPicture(s: SifatShown, o: PicOpts = {}): SVGElement {
     case 'face': return facePicture(s, o);
     case 'choice': return choicePicture(s, o);
     case 'which': return whichPicture(s, o);
+    case 'combo': return comboPicture(s, o);
+    case 'shade': return shadePicture(s, o);
+    case 'person': return personPicture(s, o);
+    case 'lost': return lostPicture(s, o);
+    case 'pick2': return pick2Picture(s, o);
     case 'ms': {
       const box = svg('svg', { viewBox: '0 0 10 10', class: 'sf-pic' });
       return box;

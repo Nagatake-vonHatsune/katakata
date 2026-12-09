@@ -174,6 +174,7 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     banding: mergeBanding(local.banding, incoming.banding),
     sambung: mergeSambung(local.sambung, incoming.sambung),
     sifat: mergeSifat(local.sifat, incoming.sifat),
+    sifat2: mergeSifat(local.sifat2, incoming.sifat2),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }

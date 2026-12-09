@@ -7,7 +7,7 @@ import { keyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS } from '../core/kala';
 import { BANDING_PART_ICON, BANDING_PART_MS, BANDING_PARTS } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, SAMBUNG_PARTS } from '../core/sambung';
-import { SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS } from '../core/sifat';
+import { L2_PARTS, SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS } from '../core/sifat';
 import { PARTS } from '../core/nombor';
 import { isIOS } from '../core/platform';
 import { fullscreenSupported, keepAwake, toggleFullscreen } from '../core/screen';
@@ -74,7 +74,7 @@ export function renderStrip(): void {
 // ---------------------------------------------------------------- the class launcher (Home, teacher mode)
 
 type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
-const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null } = { tab: 'chapters', src: null, act: null };
+const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null; sifatLevel: 1 | 2 } = { tab: 'chapters', src: null, act: null, sifatLevel: 1 };
 
 function sameSrc(a: ClassSource | null, b: ClassSource): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
@@ -90,7 +90,7 @@ function srcTitle(src: ClassSource): string {
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]}`;
-  if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}`;
+  if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return sc ? `${sc.title.ms}${lang !== 'ms' && sc.title.en ? ' · ' + (lang === 'ja' ? sc.title.ja ?? sc.title.en : sc.title.en) : ''}` : src.sceneId;
 }
@@ -119,6 +119,9 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
     case 'sambung':
       return SAMBUNG_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS[p])) }));
     case 'sifat':
+      // Level 2 (the level choice above the list): the four parts with a Level 2, chapters 8 and 15 together.
+      if (pick.sifatLevel === 2)
+        return L2_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
       return SIFAT_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
   }
 }
@@ -158,6 +161,32 @@ export function launcher(nav: TeacherNav): HTMLElement {
             ),
           ),
         ),
+        pick.tab === 'sifat'
+          ? h(
+              'div',
+              { class: 'seg launch-level sifat-launch-level', role: 'radiogroup', 'aria-label': t('sifat.level') },
+              ([1, 2] as const).map((lv) =>
+                h(
+                  'button',
+                  {
+                    class: 'seg-btn' + (pick.sifatLevel === lv ? ' on' : ''),
+                    type: 'button',
+                    role: 'radio',
+                    'aria-checked': String(pick.sifatLevel === lv),
+                    'data-level': String(lv),
+                    onclick: () => {
+                      if (pick.sifatLevel === lv) return;
+                      pick.sifatLevel = lv;
+                      pick.src = null;
+                      pick.act = null;
+                      draw();
+                    },
+                  },
+                  t(lv === 1 ? 'sifat.level1' : 'sifat.level2'),
+                ),
+              ),
+            )
+          : null,
       ),
       h(
         'div',

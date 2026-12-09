@@ -86,6 +86,7 @@ export function reportFromState(s: AppState, now = new Date(), source: TeacherRe
     banding: s.banding ?? {},
     sambung: s.sambung ?? {},
     sifat: s.sifat ?? {},
+    sifat2: s.sifat2 ?? {},
     nextSteps: nextSteps(s, now).map((x) => tIn('en', x.key, x.params)),
     source,
   };
@@ -169,9 +170,13 @@ export function buildReportHtml(s: AppState, uiLang: Lang, now = new Date()): { 
   // Sebab & Kalau: one line, the parts played (Malay, Level 1).
   const sambung = SAMBUNG_PARTS.filter((p) => s.sambung?.ms?.[p]?.plays);
   const sambungLine = sambung.length ? sambung.map((p) => `${ms(SAMBUNG_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.sambung.ms[p].plays, a: s.sambung.ms[p].best, b: s.sambung.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
-  // Warna & Saiz: one line, the parts played (Malay, Level 1).
-  const sifat = SIFAT_PARTS.filter((p) => s.sifat?.ms?.[p]?.plays);
-  const sifatLine = sifat.length ? sifat.map((p) => `${ms(SIFAT_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.sifat.ms[p].plays, a: s.sifat.ms[p].best, b: s.sifat.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  // Warna & Saiz: one line, the parts played at each level (Malay; Level 1, then Level 2 when any Level 2 round was played).
+  const sifatParts = (rec: AppState['sifat'] | undefined) => {
+    const played = SIFAT_PARTS.filter((p) => rec?.ms?.[p]?.plays);
+    return played.length ? played.map((p) => `${ms(SIFAT_PART_MS[p])} ${esc(T('rep.nm_line', { n: rec!.ms[p].plays, a: rec!.ms[p].best, b: rec!.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  };
+  const sifat2Played = SIFAT_PARTS.some((p) => s.sifat2?.ms?.[p]?.plays);
+  const sifatLine = sifat2Played ? `${esc(T('rep.level', { n: 1 }))}: ${sifatParts(s.sifat)}. ${esc(T('rep.level', { n: 2 }))}: ${sifatParts(s.sifat2)}` : sifatParts(s.sifat);
   const steps = nextSteps(s, now);
   const qs = s.questions;
   const html = `<!doctype html>

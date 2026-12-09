@@ -57,6 +57,7 @@ function learner(settings = {}) {
     banding: { ms: { paling: { plays: 1, best: 7, total: 8, last: '2026-12-03T00:00:00Z' } } },
     sambung: { ms: { kalau: { plays: 1, best: 6, total: 8, last: '2026-12-04T00:00:00Z' } } },
     sifat: { ms: { warna: { plays: 1, best: 7, total: 8, last: '2026-12-08T00:00:00Z' } } },
+    sifat2: { ms: { saiz: { plays: 1, best: 6, total: 8, last: '2026-12-09T00:00:00Z' } } },
   };
 }
 
@@ -329,6 +330,33 @@ const fits = (page) => page.evaluate(() => {
     const afterSambung = await readKey(page, 'state');
     assert(JSON.stringify(afterSambung) === JSON.stringify(stateBefore), "after the Sebab & Kalau class runs the learner's saved state is byte for byte as before");
     assert(JSON.stringify(afterSambung.sambung) === JSON.stringify(learner().sambung), 'state.sambung is untouched');
+    // Warna & Saiz Level 2 in class (9 Dec 2026): the 🎨 tab's level choice; Level 2 lists its four parts, a round of 8 labels each
+    // question «Bab 8» or «Bab 15»; nothing is written (rule 9).
+    await page.click('[data-tab=sifat]');
+    const levels = await page.$$eval('.sifat-launch-level [data-level]', (els) => els.map((e) => `${e.getAttribute('data-level')}:${e.getAttribute('aria-checked')}`));
+    assert(levels.join(' ') === '1:true 2:false', `the 🎨 tab has a level choice, Level 1 first (${levels.join(' ')})`);
+    assert((await page.$$('.launch-item')).length === 7, 'Level 1 lists the seven parts');
+    await page.click('.sifat-launch-level [data-level="2"]');
+    assert((await page.$$('.launch-item')).length === 4, 'Level 2 lists the four Level 2 parts');
+    await page.click('.launch-item >> nth=1'); // saiz
+    await page.click('[data-act=sifat]');
+    await page.click('.launch-start');
+    const babs = [];
+    for (let i = 0; i < 8; i++) {
+      await page.waitForSelector('.class-run[data-kind=fq]');
+      babs.push(await page.textContent('.cl-fq .sifat-bab'));
+      await page.keyboard.press('r');
+      assert(!!(await page.$('.cl-kq-answer .kala-meaning')), `🎨 Level 2 slide ${i + 1}: R reveals the answer and its meaning`);
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(babs.filter((x) => x === 'Bab 15').length === 4 && babs.filter((x) => x === 'Bab 8').length === 4, `a Level 2 class round is half chapter 8, half chapter 15, each labelled (${babs.join(' ')})`);
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=sifat]');
+    await page.click('.sifat-launch-level [data-level="1"]');
+    await page.waitForTimeout(400);
+    const afterSifat2 = await readKey(page, 'state');
+    assert(JSON.stringify(afterSifat2) === JSON.stringify(stateBefore), "after the Warna & Saiz Level 2 class run the learner's saved state is byte for byte as before");
     // Back to the chapter 4 source for the ⚡ round below.
     await page.click('[data-tab=chapters]');
     await page.click('.launch-item >> nth=3');

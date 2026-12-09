@@ -55,7 +55,10 @@ export function loadKataKata(packs, root = ROOT) {
   const sambungParts = new Set(sambungSrc ? [...sambungSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const sifatSrc = readFileSync(join(root, 'src', 'core', 'sifat.ts'), 'utf8').match(/export const SIFAT_PARTS: SifatPart\[\] = \[([^\]]*)\]/);
   const sifatParts = new Set(sifatSrc ? [...sifatSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
-  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, chapters };
+  // Warna & Saiz Level 2 (sifat/ms/<part>/2): the parts in L2_PART_CHAPTER, each with the chapter its Level 2 opens at.
+  const sifatL2Src = readFileSync(join(root, 'src', 'core', 'sifat.ts'), 'utf8').match(/export const L2_PART_CHAPTER[^=]*= \{([^}]*)\}/);
+  const sifatL2Parts = new Map(sifatL2Src ? [...sifatL2Src[1].matchAll(/([a-z]+): (\d+)/g)].map((m) => [m[1], Number(m[2])]) : []);
+  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */

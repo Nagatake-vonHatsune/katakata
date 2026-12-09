@@ -337,6 +337,25 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
       assert(ls.every((x) => x.text.every((t) => t.includes('Sebab & Kalau') || t.includes('Warna & Saiz'))), `each chapter ${ch} link names its drill`);
       assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
     }
+    // Chapters 8 and 15: the describing points link to Warna & Saiz Level 2 (#/sifat/ms/<part>/2).
+    const C8 = [['g02', ['#/sifat/ms/warna/2', '#/sifat/ms/susunan/2']], ['g05', ['#/sifat/ms/saiz/2']]];
+    const C15 = [['g03', ['#/sifat/ms/yang/2']], ['g04', ['#/sifat/ms/warna/2']], ['g06', ['#/sifat/ms/yang/2']], ['g07', ['#/sifat/ms/susunan/2', '#/sifat/ms/saiz/2']], ['g08', ['#/sifat/ms/susunan/2']]];
+    for (const [ch, want] of [[8, C8], [15, C15]]) {
+      await page.goto(BASE + `#/guru/${ch}/grammar`);
+      await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+      const ls = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+      assert(JSON.stringify(ls.map((x) => [x.id, x.routes])) === JSON.stringify(want), `chapter ${ch}: the describing points carry the Warna & Saiz Level 2 links ${JSON.stringify(ls.map((x) => [x.id, x.routes]))}`);
+      assert(ls.every((x) => x.text.every((t) => t.includes('Warna & Saiz'))), `each chapter ${ch} link names the drill`);
+      assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
+    }
+    // On a teacher's device every Level 2 part is open: the chapter 15 «yang» link opens Level 2.
+    await page.click('a.guru-drill[href="#/sifat/ms/yang/2"] >> nth=0');
+    await page.waitForSelector('.sifat-level2[data-part="yang"] .sifat-explore');
+    assert(page.url().endsWith('#/sifat/ms/yang/2'), 'the link opens the «yang» Level 2 explorer');
+    await page.goBack();
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    await page.goto(BASE + '#/guru/7/grammar');
+    await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
     await page.click('a.guru-drill[href="#/sambung/ms/kalau"]');
     await page.waitForSelector('.screen[data-part="kalau"] .sb-fork');
     assert(page.url().endsWith('#/sambung/ms/kalau'), 'the link opens the «kalau» explorer with its fork');

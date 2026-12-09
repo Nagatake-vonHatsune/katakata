@@ -5,6 +5,10 @@
 // deep link. A chapter 5 learner never meets «Yang mana?»; a chapter 6 learner does («Bab 6»: Read-first rows, the explorer mode,
 // three questions of the round). Then it photographs every picture type in light and dark on a phone, and the teacher view
 // (launcher tab, explorer slides, a question and its answer, the «Bab 6» questions) in kancil light and rebel dark.
+// Level 2 (chapters 8 and 15): a chapter 5 learner never sees it; a chapter 8 learner plays warna, saiz and susunan (chapter 8
+// items only, «yang» locked); a chapter 15 learner all four (half of each round chapter 15, all of «yang»), with the Sedia Kelas
+// buttons, the records (state.sifat2) and the mistake IDs (sifat:ms2:…); every Level 2 picture type in light and dark (pic2-*);
+// the teacher's level choice, Level 2 explorers and class rounds labelled «Bab 8» / «Bab 15».
 // Screenshots go to docs/sifat/ (or SIFAT_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/sifat.cjs
 const { chromium, devices } = require('playwright');
@@ -376,6 +380,259 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await c.close();
   }
 
+  // ---------------------------------------------------------------- Level 2 (chapters 8 and 15; Sam, 8 Dec 2026)
+  // A chapter 5 learner never sees it; a chapter 8 learner gets warna, saiz and susunan («yang» locked); a chapter 15 learner all
+  // four, with the chapter 15 items. Records go to state.sifat2 and mistakes to «sifat:ms2:…». Every new picture type is photographed.
+  const BANNED2 = /\b(nol|persen|enak|tas|sepatu|kemeja|celana|pakai|topi|seluar|rambut|gendut|langsing)\b/i;
+  const LATE15 = /\b(tua|muda|gemuk|kurus|gelap|beg|meja|dompet|lelaki|perempuan|berwarna|memakai|berjalur|zip|poket|tali|mencari|dia)\b/i;
+  const seen2 = { 8: new Set(), 15: new Set() };
+  const collect2 = async (p, level) => {
+    for (const t of await p.locator('.sifat [lang="ms"], .sheet [lang="ms"]').allInnerTexts()) seen2[level].add(t);
+  };
+  const learnerAt = (ch, lang, settings = {}) => ({ ...freshState(lang, settings), srs: { [`ms-c${String(ch).padStart(2, '0')}-001`]: { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
+  // Chapter 5 (the learner above): no Level 2 anywhere; its route falls back to Level 1.
+  await page.goto(BASE + '#/sifat/ms');
+  await page.waitForSelector('.sifat-part-item');
+  assert((await page.locator('.sifat-l2').count()) === 0, 'chapter 5: the hub has no Level 2 section');
+  await page.goto(BASE + '#/sifat/ms/warna/2');
+  await page.waitForSelector('.screen[data-part="warna"] .sifat-explore');
+  assert(page.url().endsWith('#/sifat/ms/warna') && (await page.locator('.sifat-level-pick').count()) === 0, 'chapter 5: #/sifat/ms/warna/2 falls back to Level 1, with no level choice');
+
+  const playL2 = async (p, part, level, tag) => {
+    await p.locator('.sifat-play').click();
+    const chs = [];
+    let right = 0;
+    for (let q = 0; q < 8; q++) {
+      await p.waitForSelector('.sifat-round2');
+      chs.push(Number(await p.locator('.sifat-round').getAttribute('data-ch')));
+      const dir = await p.locator('.sifat-round').getAttribute('data-dir');
+      assert((await p.locator('.sifat-round .sf-pic').count()) >= 1, `${tag} q${q + 1} (${dir}): the item shows a picture`);
+      if (q === 0) await shot(`${tag}-q`, p);
+      if (dir === 'build') {
+        const answer = await p.locator('.nm-builder').getAttribute('data-answer');
+        const bank = await p.locator('.nm-bank .tile').allInnerTexts();
+        let rest = answer;
+        while (rest.length) {
+          const t = bank.filter((b) => rest === b || rest.startsWith(b + ' ')).sort((a, b) => b.length - a.length)[0];
+          assert(!!t, `${tag}: a tile starts «${rest}»`);
+          await p.locator('.nm-bank .tile', { hasText: new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+          rest = rest.slice(t.length).trimStart();
+        }
+        await p.locator('.nm-check').click();
+      } else {
+        assert((await p.locator('.sifat-opt[data-right="true"]').count()) === 1, `${tag} q${q + 1}: exactly one right option`);
+        if (dir === 'pick' && !fs.existsSync(path.join(OUT, `${tag}-pick.png`))) await shot(`${tag}-pick`, p);
+        await p.locator(`.sifat-opt[data-right="${q === 1 ? 'false' : 'true'}"]`).first().click();
+      }
+      await p.waitForSelector('.nm-feedback .feedback');
+      if ((await p.locator('.nm-feedback .feedback.ok').count()) > 0) right++;
+      assert((await p.locator('.sifat-fb-pic .sf-pic').count()) === 1, `${tag} q${q + 1}: feedback shows the picture again`);
+      await collect2(p, level);
+      if (q === 1) {
+        await p.locator('.nm-feedback').scrollIntoViewIfNeeded();
+        await shot(`${tag}-feedback`, p);
+      }
+      await p.locator('.nm-next').click();
+    }
+    await p.waitForSelector('.nm-score');
+    assert(right === 7, `${tag}: a round of 8 played (${right} right)`);
+    return chs;
+  };
+
+  // Chapter 8 (English interface).
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(8, 'en'));
+    await p.goto(BASE + '#/sifat/ms');
+    await p.waitForSelector('.sifat-l2');
+    assert((await p.locator('.sifat-l2-item').count()) === 4 && (await p.locator('.sifat-l2-item[disabled]').count()) === 1 && (await p.locator('.sifat-l2-item[data-part="yang"]').getAttribute('disabled')) !== null, 'chapter 8: the hub has Level 2 with four parts, «yang» locked until chapter 15');
+    assert(/chapter 15/i.test(await p.locator('.sifat-l2-item[data-part="yang"]').innerText()), 'chapter 8: the locked part says it opens at chapter 15');
+    await p.locator('.sifat-l2').scrollIntoViewIfNeeded();
+    await shot('10-hub-l2-ch8', p);
+    await p.goto(BASE + '#/sifat/ms/yang/2');
+    await p.waitForSelector('.screen[data-part="yang"] .sifat-explore');
+    assert(p.url().endsWith('#/sifat/ms/yang') && (await p.locator('.sifat-level-pick').count()) === 0, 'chapter 8: «yang» Level 2 falls back to Level 1 (no level choice for it yet)');
+    // Level 1 → Level 2 from the part screen.
+    await p.goto(BASE + '#/sifat/ms/warna');
+    await p.waitForSelector('.sifat-level-pick');
+    await p.locator('.sifat-level-btn[data-level="2"]').click();
+    await p.waitForSelector('.sifat-level2 .sifat-explore');
+    assert(p.url().endsWith('#/sifat/ms/warna/2'), 'chapter 8: the level choice opens #/sifat/ms/warna/2');
+    const START8 = { warna: 'Baju ini biru.', saiz: 'Payung ini besar.', susunan: 'Payung hitam ini besar.' };
+    for (const [k, part] of ['warna', 'saiz', 'susunan'].entries()) {
+      const tag = `1${k + 1}-l2-${part}-ch8`;
+      await p.goto(BASE + `#/sifat/ms/${part}/2`);
+      await p.waitForSelector('.sifat-level2 .sifat-explore');
+      const rf = p.locator('.sifat-readfirst2');
+      const rows = await rf.locator('.rf-row').count();
+      assert(rows >= 2 && (await rf.locator('.rf-row .sf-pic').count()) >= rows, `${tag}: the Level 2 Read-first card has ${rows} rows with pictures`);
+      const chips = await rf.locator('.rf-chip').allInnerTexts();
+      assert(chips.length === rows && chips.every((x) => x === 'Bab 8'), `${tag}: every row is marked «Bab 8» (${chips.join(' ')})`);
+      assert((await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === START8[part], `${tag}: the explorer starts on «${START8[part]}»`);
+      assert((await p.locator('.sifat-bab-line').innerText()) === 'Bab 8', `${tag}: the explorer marks its picture «Bab 8»`);
+      if (part === 'susunan') {
+        assert((await rf.locator('.rf-wrong s').allInnerTexts()).includes('Hitam payung ini besar.'), `${tag}: the colour-first order is crossed out`);
+        assert((await p.locator('.sifat-mode-wear').count()) === 0, `${tag}: no «memakai» mode before chapter 15`);
+        await p.locator('.sifat-mode-combo').click();
+        assert((await p.locator('.sifat-stage .sf-pic[data-kind="combo"]').count()) === 1, `${tag}: colour + size draws two of a thing in two colours`);
+      }
+      if (part === 'warna') assert((await p.locator('.sifat-mode-shade').count()) === 0, `${tag}: no shades before chapter 15`);
+      if (part === 'saiz') {
+        const pairs = await p.locator('.sifat-pair').allInnerTexts();
+        assert(pairs.length === 4 && !pairs.some((x) => /tua|gemuk|tinggi/.test(x)), `${tag}: the chapter 8 pairs only (${pairs.join(' · ')})`);
+        await p.locator('.sifat-pair', { hasText: 'mahal / murah' }).click();
+        assert((await p.locator('.sifat-ask b').innerText()).startsWith('Berapa harga'), `${tag}: price tags ask «Berapa harga …?»`);
+      }
+      await collect2(p, 8);
+      await shot(`${tag}-readfirst`, p);
+      await p.locator('.sifat-explore').scrollIntoViewIfNeeded();
+      await shot(`${tag}-explore`, p);
+      const chs = await playL2(p, part, 8, tag);
+      assert(chs.every((x) => x === 8), `${tag}: every question is a chapter 8 item (${chs.join(' ')})`);
+    }
+    let s = await readState(p);
+    for (let k = 0; k < 20 && !s.sifat2?.ms?.susunan; k++) { await p.waitForTimeout(150); s = await readState(p); }
+    for (const part of ['warna', 'saiz', 'susunan']) assert(s.sifat2?.ms?.[part]?.plays === 1 && s.sifat2.ms[part].best === 7, `state.sifat2.ms.${part} recorded`);
+    assert(!s.sifat?.ms?.warna, 'a Level 2 round does not touch the Level 1 record');
+    const m2 = (s.mistakes?.log ?? []).filter((e) => e.game === 'sifat');
+    assert(m2.length === 3 && m2.every((e) => /^sifat:ms2:(warna|saiz|susunan):/.test(e.id)), `Level 2 mistakes have their own IDs (${m2.map((e) => e.id).join(' | ')})`);
+    // Sedia Kelas chapter 8 opens Level 2.
+    await p.goto(BASE + '#/sedia/8');
+    await p.waitForSelector('.sifat-drill-btn2');
+    await p.locator('.sifat-drill-btn2').scrollIntoViewIfNeeded();
+    await shot('14-sedia-c08-button', p);
+    await p.locator('.sifat-drill-btn2').click();
+    await p.waitForSelector('.sifat-level2');
+    assert(p.url().endsWith('#/sifat/ms/warna/2'), 'the chapter 8 button opens #/sifat/ms/warna/2');
+    await c.close();
+  }
+
+  // Chapter 15 (Japanese interface).
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(15, 'ja'));
+    await p.goto(BASE + '#/sifat/ms');
+    await p.waitForSelector('.sifat-l2');
+    assert((await p.locator('.sifat-l2-item').count()) === 4 && (await p.locator('.sifat-l2-item[disabled]').count()) === 0, 'chapter 15: all four Level 2 parts are open');
+    await p.locator('.sifat-l2').scrollIntoViewIfNeeded();
+    await shot('15-hub-l2-ch15', p);
+    for (const [k, part] of ['warna', 'saiz', 'susunan', 'yang'].entries()) {
+      const tag = `1${6 + k}-l2-${part}-ch15`;
+      await p.goto(BASE + `#/sifat/ms/${part}/2`);
+      await p.waitForSelector('.sifat-level2 .sifat-explore');
+      const chips = await p.locator('.sifat-readfirst2 .rf-chip').allInnerTexts();
+      assert(chips.includes('Bab 15') && (part === 'yang' ? chips.every((x) => x === 'Bab 15') : chips.includes('Bab 8')), `${tag}: Read-first rows marked by chapter (${chips.join(' ')})`);
+      if (part === 'warna') {
+        await p.locator('.sifat-mode-shade').click();
+        assert((await p.locator('.sifat-stage .sf-pic[data-kind="shade"]').count()) === 1 && (await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Baju ini biru gelap.', `${tag}: shades: «Baju ini biru gelap.»`);
+        await p.locator('.sifat-mode-lost').click();
+        assert((await p.locator('.sifat-stage .sf-pic[data-kind="lost"]').count()) === 1 && /berwarna hitam dan ada tali panjang/.test(await p.locator('.sifat-explore .nm-reading-main b').first().innerText()), `${tag}: a lost thing by colour and feature`);
+      } else if (part === 'saiz') {
+        await p.locator('.sifat-pair', { hasText: 'gemuk / kurus' }).click();
+        assert((await p.locator('.sifat-note').getAttribute('data-note')) === 'sifat.note.gemuk' && (await p.locator('.sifat-ask').count()) === 0, `${tag}: «gemuk» is a picture only, with its note and no question`);
+        await p.locator('.sifat-pair', { hasText: 'tua / muda' }).click();
+        assert((await p.locator('.sifat-ask b').innerText()) === 'Lelaki ini tua atau muda?', `${tag}: «Lelaki ini tua atau muda?»`);
+      } else if (part === 'susunan') {
+        await p.locator('.sifat-mode-wear').click();
+        assert((await p.locator('.sifat-stage .sf-pic[data-kind="person"]').count()) === 1 && (await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Dia memakai baju biru.', `${tag}: «Dia memakai baju biru.»`);
+        await p.locator('.sifat-glass').nth(1).click();
+        assert((await p.locator('.sifat-also li').allInnerTexts()).some((x) => x.startsWith('Dia memakai cermin mata.')), `${tag}: glasses on: «Dia memakai cermin mata.»`);
+      } else {
+        assert((await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Beg yang ada zip.', `${tag}: the explorer starts on «Beg yang ada zip.»`);
+        assert((await p.locator('.sifat-ask b').first().innerText()) === 'Yang mana satu? Yang ada zip atau yang tidak ada zip?', `${tag}: the Guru question «Yang mana satu? …»`);
+        assert((await p.locator('.sifat-stage .sf-pic[data-kind="pick2"]').count()) === 1, `${tag}: two bags, one ticked`);
+      }
+      await collect2(p, 15);
+      assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${tag}: nothing is wider than the phone (long «yang» sets wrap)`);
+      await shot(`${tag}-readfirst`, p);
+      await p.locator('.sifat-explore').scrollIntoViewIfNeeded();
+      await shot(`${tag}-explore`, p);
+      const chs = await playL2(p, part, 15, tag);
+      const n15 = chs.filter((x) => x === 15).length;
+      assert(n15 === (part === 'yang' ? 8 : 4), `${tag}: ${n15} of 8 are chapter 15 items (${chs.join(' ')})`);
+    }
+    await p.goto(BASE + '#/sedia/15');
+    await p.waitForSelector('.sifat-drill-btn2');
+    await p.locator('.sifat-drill-btn2').click();
+    await p.waitForSelector('.sifat-level2');
+    assert(p.url().endsWith('#/sifat/ms/yang/2'), 'the chapter 15 button opens #/sifat/ms/yang/2');
+    await c.close();
+  }
+  {
+    const bad8 = [...seen2[8]].filter((t) => BANNED2.test(t) || LATE15.test(t));
+    assert(bad8.length === 0, `chapter 8: no Indonesian or chapter 15 words in ${seen2[8].size} Malay strings${bad8.length ? ': ' + bad8.join(' | ') : ''}`);
+    const bad15 = [...seen2[15]].filter((t) => BANNED2.test(t) || (/\bgemuk\b/.test(t) && /\bawak\b/i.test(t)));
+    assert(bad15.length === 0, `chapter 15: no Indonesian words and no «gemuk» said to «awak» in ${seen2[15].size} Malay strings${bad15.length ? ': ' + bad15.join(' | ') : ''}`);
+  }
+
+  // Every Level 2 picture type, light and dark (a chapter 15 learner's explorer stage).
+  for (const theme of ['light', 'dark']) {
+    const c = await browser.newContext({ ...devices['Pixel 7'], colorScheme: theme });
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(15, 'en', { theme }));
+    const stage = (name) => p.locator('.sifat-stage .sf-pic').screenshot({ path: path.join(OUT, `pic2-${name}-${theme}.png`) });
+    await p.goto(BASE + '#/sifat/ms/warna/2');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    for (const noun of ['baju', 'kasut', 'buku', 'payung', 'pen', 'beg', 'dompet', 'meja']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      await stage(`colour-${noun}`);
+    }
+    await p.locator('.sifat-mode-shade').click();
+    for (const noun of ['baju', 'beg']) for (const base of ['biru', 'hijau']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      await p.locator('.sifat-base', { hasText: base }).click();
+      await stage(`shade-${noun}-${base}`);
+    }
+    await p.locator('.sifat-mode-lost').click();
+    for (const noun of ['beg', 'dompet']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      const feats = await p.locator('.sifat-feature').allInnerTexts();
+      for (let k = 0; k < feats.length; k++) {
+        await p.locator('.sifat-feature').nth(k).click();
+        await stage(`lost-${noun}-${feats[k].trim().replace(/\s+/g, '-')}`);
+      }
+    }
+    if (theme === 'light') await shot('pic2-phone-warna-light', p);
+    await p.goto(BASE + '#/sifat/ms/saiz/2');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    const n = await p.locator('.sifat-pair').count();
+    for (let k = 0; k < n; k++) {
+      await p.locator('.sifat-pair').nth(k).click();
+      const id = (await p.locator('.sifat-stage .sf-pic').getAttribute('data-shown')).match(/"pair":"([a-z0-9]+)"/)[1];
+      await stage(`pair-${id}`);
+    }
+    await p.goto(BASE + '#/sifat/ms/susunan/2');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    await p.locator('.sifat-mode-combo').click();
+    for (let k = 0; k < 4; k++) {
+      await p.locator('.sifat-set').nth(k * 2).click();
+      await stage(`combo-${k + 1}`);
+    }
+    await p.locator('.sifat-mode-wear').click();
+    await stage('person-lelaki');
+    await p.locator('.sifat-sex', { hasText: 'perempuan' }).click();
+    await p.locator('.sifat-glass').nth(1).click();
+    await stage('person-perempuan-glasses');
+    await p.locator('.sifat-stripes').click();
+    await stage('person-perempuan-stripes');
+    if (theme === 'light') await shot('pic2-phone-susunan-light', p);
+    await p.goto(BASE + '#/sifat/ms/yang/2');
+    await p.waitForSelector('.sifat-stage .sf-pic');
+    const sets = await p.locator('.sifat-set').count();
+    for (let k = 0; k < sets; k++) {
+      await p.locator('.sifat-set').nth(k).click();
+      await stage(`pick2-${k + 1}`);
+    }
+    await c.close();
+  }
+
   // Every picture type, light and dark, on a phone (the explorer's stage, with its words and colour names).
   for (const theme of ['light', 'dark']) {
     const c = await browser.newContext({ ...devices['Pixel 7'], colorScheme: theme });
@@ -512,7 +769,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     p.on('pageerror', (e) => errors.push(e.message));
     const tag = `teacher-${w}x${hgt}-${tname}`;
     // A learner whose saved state already has every record (as the app writes it), so a class run has nothing to add.
-    await seed(p, { ...freshState('en', settings), lines: {}, dialogues: {}, scores: { bestSession: 0, bestCombo: 0, fastestMs: null, total: 0, lajuBest: 0, lajuPlays: 0 }, mistakes: { log: [], counts: {} }, nombor: {}, kala: {}, banding: {}, sambung: {}, sifat: {} }, { on: true, translations: false, lajuTimer: false, autoplay: false });
+    await seed(p, { ...freshState('en', settings), lines: {}, dialogues: {}, scores: { bestSession: 0, bestCombo: 0, fastestMs: null, total: 0, lajuBest: 0, lajuPlays: 0 }, mistakes: { log: [], counts: {} }, nombor: {}, kala: {}, banding: {}, sambung: {}, sifat: {}, sifat2: {} }, { on: true, translations: false, lajuTimer: false, autoplay: false });
     await p.waitForSelector('.launcher');
     const before = canon(await readState(p));
     await p.click('[data-tab=sifat]');
@@ -583,6 +840,47 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     assert(!!(await p.$('.cl-done')), `${tag}: the 🎨 round ends`);
     await p.click('.cl-done .btn:not(.btn-primary)');
     await p.waitForSelector('.launcher');
+    // Level 2 in class: the level choice on the 🎨 tab lists the four Level 2 parts; their explorers are the chapter 15 ones and a
+    // class round labels every question «Bab 8» or «Bab 15».
+    await p.click('[data-tab=sifat]');
+    await p.click('.sifat-launch-level [data-level="2"]');
+    assert((await p.$$('.launch-item')).length === 4, `${tag}: Level 2 lists four parts`);
+    await p.click('.launch-item >> nth=0');
+    assert(/Level 2/.test(await p.locator('.launch-src').innerText()), `${tag}: the source names Level 2`);
+    await p.screenshot({ path: path.join(OUT, `${tag}-05-launcher-l2.png`) });
+    for (const [k, part] of ['warna', 'saiz', 'susunan', 'yang'].entries()) {
+      await p.click('[data-tab=sifat]');
+      await p.click(`.launch-item >> nth=${k}`);
+      await p.click('[data-act=explore]');
+      await p.click('.launch-start');
+      await p.waitForSelector('.class-run[data-kind=fexplore] .sf-pic');
+      assert((await p.locator('.cl-explore[data-level="15"] .sifat-bab-line').count()) === 1, `${tag}: the Level 2 ${part} explorer marks its chapter`);
+      await p.screenshot({ path: path.join(OUT, `${tag}-06-explore-l2-${part}.png`) });
+      await p.click('.cl-exit');
+      await p.waitForSelector('.launcher');
+    }
+    for (const [k, part] of [[0, 'warna'], [3, 'yang']]) {
+      await p.click('[data-tab=sifat]');
+      await p.click(`.launch-item >> nth=${k}`);
+      await p.click('[data-act=sifat]');
+      await p.click('.launch-start');
+      const labels = [];
+      for (let i = 0; i < 8; i++) {
+        await p.waitForSelector('.class-run[data-kind=fq]');
+        labels.push(await p.locator('.cl-fq .sifat-bab').innerText());
+        if (i === 0) await p.screenshot({ path: path.join(OUT, `${tag}-07-question-l2-${part}.png`) });
+        await p.keyboard.press('r');
+        if (i === 0) await p.screenshot({ path: path.join(OUT, `${tag}-08-revealed-l2-${part}.png`) });
+        await p.keyboard.press('ArrowRight');
+      }
+      const n15 = labels.filter((x) => x === 'Bab 15').length;
+      assert(labels.every((x) => x === 'Bab 8' || x === 'Bab 15') && n15 === (part === 'yang' ? 8 : 4), `${tag}: a Level 2 class round of ${part} labels each question (${labels.join(' ')})`);
+      await p.click('.cl-done .btn:not(.btn-primary)');
+      await p.waitForSelector('.launcher');
+    }
+    await p.click('[data-tab=sifat]');
+    await p.click('.sifat-launch-level [data-level="1"]');
+    assert((await p.$$('.launch-item')).length === 7, `${tag}: back to Level 1, seven parts`);
     await p.waitForTimeout(300);
     const after = canon(await readState(p));
     assert(after === before, `${tag}: the class run leaves the saved state as before (same keys and values)`);
