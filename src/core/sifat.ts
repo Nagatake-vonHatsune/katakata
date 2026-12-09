@@ -301,6 +301,8 @@ export const NOUNS2: Noun2[] = [
   noun2('meja', 'L-0567', 'table', 'a', 'テーブル', 15),
   noun2('lelaki', 'L-1230', 'man', 'a', '男の人', 15, { person: true }),
   noun2('perempuan', 'L-1231', 'woman', 'a', '女の人', 15, { person: true }),
+  // The noun «box» (L-0359, Ch15; Sam, 9 Dec): sizes only. A Level 1 pronoun pair draws a box without naming it (`nounOf_`).
+  noun2('kotak', 'L-0359', 'box', 'a', '箱', 15),
 ];
 const noun2Of = (id: string): Noun2 | undefined => NOUNS2.find((x) => x.id === id);
 /** Is a noun a Level 2 one? */
@@ -331,7 +333,7 @@ export const PAIRS2: Pair[] = [
   { id: 'tebal8', poles: [A.tebal, A.nipis], nouns: ['buku'], subj: 'noun', pic: 'books', ch: 8 },
   { id: 'panjang8', poles: [A.panjang, A.pendek], nouns: ['pen'], subj: 'noun', pic: 'ruler', measure: { word: 'panjang', unit: 'sentimeter', sym: 'cm', values: { pen: [15, 10, 12] } }, ch: 8 },
   { id: 'harga8', poles: [A.mahal, A.murah], nouns: ['baju', 'kasut', 'buku'], subj: 'noun', pic: 'tags', prices: { baju: [90, 20], kasut: [200, 40], buku: [60, 15] }, ch: 8 },
-  { id: 'besar15', poles: [A.besar, A.kecil], nouns: ['beg', 'meja'], subj: 'noun', pic: 'scale', ch: 15 },
+  { id: 'besar15', poles: [A.besar, A.kecil], nouns: ['beg', 'meja', 'kotak'], subj: 'noun', pic: 'scale', ch: 15 },
   { id: 'tinggi15', poles: [A.tinggiP, A.pendekP], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'people', note: 'sifat.note.tinggi', ch: 15 },
   { id: 'tua15', poles: [A.tua, A.muda], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'age', ch: 15 },
   { id: 'gemuk15', poles: [A.gemuk, A.kurus], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'build', note: 'sifat.note.gemuk', ch: 15 },
@@ -369,8 +371,13 @@ export const SHADE_BASES: Record<string, { gelap: string; muda: string }> = {
 };
 export type Tone = 'gelap' | 'muda';
 export const SHADE_NOUNS = ['baju', 'beg'];
-export const TONES: Record<Tone, { ms: string; ledger: string; en: string; ja: string }> = {
-  gelap: { ms: 'gelap', ledger: 'L-2039', en: 'dark', ja: '濃い' },
+/**
+ * `alt` is an equal other form of a dark shade (Sam, 9 Dec, Journal 325 to 333): «biru gelap» and «biru tua» (ledger L-2035 tua:
+ * «dark (of colours: biru tua)»), always shown together as «oren / jingga» are. «muda» has no equal form: «biru cerah» (L-0432,
+ * bright) is only an «also said» line, because neither Guru c15 nor the card says it is the same as «biru muda».
+ */
+export const TONES: Record<Tone, { ms: string; ledger: string; en: string; ja: string; alt?: { ms: string; ledger: string } }> = {
+  gelap: { ms: 'gelap', ledger: 'L-2039', en: 'dark', ja: '濃い', alt: { ms: 'tua', ledger: 'L-2035' } },
   muda: { ms: 'muda', ledger: 'L-2036', en: 'light', ja: '薄い' },
 };
 
@@ -379,7 +386,13 @@ export const SHIRTS = ['biru', 'merah', 'putih', 'hijau', 'kuning', 'hitam'];
 export const SHOES = ['hitam', 'putih', 'coklat'];
 export type Sex = 'lelaki' | 'perempuan';
 /** A worn thing a sentence names: a shirt in a colour, shoes in a colour, glasses, a striped shirt. */
-export type Worn = 'baju' | 'kasut' | 'cermin' | 'jalur';
+export type Worn = 'baju' | 'kasut' | 'seluar' | 'topi' | 'cermin' | 'jalur';
+/** Trousers and a hat in the colours a person is drawn in (Kelas c15 cards ms-c15-032 seluar, ms-c15-033 topi; Sam, 9 Dec). */
+export const TROUSERS = ['hitam', 'biru', 'coklat', 'kelabu'];
+export const HATS = ['merah', 'biru', 'putih', 'hitam'];
+/** Hair (ms-c15-034 rambut): «Rambut dia panjang.»; unless a picture says so, a woman is drawn with long hair and a man with short. */
+export type Hair = 'panjang' | 'pendek';
+export const hairOf = (p: { sex: Sex; hair?: Hair }): Hair => p.hair ?? (p.sex === 'perempuan' ? 'panjang' : 'pendek');
 
 /** Lost things (chapter 15, frame f04 «Beg itu berwarna hitam dan ada tali panjang.»): a colour and one feature. */
 export type Feature = 'tali' | 'zip' | 'poket';
@@ -434,6 +447,8 @@ const YANG2_BASE: Yang2Set[] = [
   { noun: 'perempuan', items: ['tinggi', 'pendek'], third: 'cermin' },
   { noun: 'perempuan', items: ['cermin', 'nocermin'], third: 'tua' },
   { noun: 'perempuan', items: ['tua', 'muda'], third: 'cermin' },
+  // Appended last so no earlier set index moves.
+  { noun: 'kotak', items: ['besar', 'kecil'], third: 'merah' },
 ];
 /** Every «yang» set in both orders (the ticked one is not always on the left). */
 export const YANG2_SETS: Yang2Set[] = YANG2_BASE.flatMap((S) => [S, { ...S, items: [S.items[1], S.items[0]] as [Attr2, Attr2] }]);
@@ -609,7 +624,7 @@ export type SifatShown =
   /** Level 2, chapter 15: two of a thing in a dark and a light hue of one colour (`dark` is the dark one's side), with swatches. */
   | { kind: 'shade'; noun: string; base: string; dark: 0 | 1; mark: 0 | 1 }
   /** Level 2, chapter 15: a person and what they wear (a shirt, plain or striped, shoes, glasses or none). */
-  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean }
+  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean; trousers?: string; hat?: string; hair?: Hair }
   /** Level 2, chapter 15: a lost thing on a lost-property card, in a colour with one feature. */
   | { kind: 'lost'; noun: string; colour: string; feature: Feature }
   /** Level 2, chapter 15: two of a thing (or two people) that differ in one way, one ticked. */
@@ -640,8 +655,10 @@ export type Sem =
   | { rel: 'combo'; noun: string; pair: string; colours: [string, string]; colour: string; pole: Pole; ref: 'ini' | 'itu' }
   /** Level 2, chapter 15: «Baju ini biru gelap.» */
   | { rel: 'shade'; noun: string; base: string; tone: Tone; ref: 'ini' | 'itu' }
-  /** Level 2, chapter 15: «Dia memakai baju biru.», «Dia memakai kasut putih.», «Dia (tidak) memakai cermin mata.», «Dia memakai baju berjalur.» */
+  /** Level 2, chapter 15: «Dia memakai baju biru.», «Dia memakai kasut putih.», «Dia memakai seluar hitam.», «Dia memakai topi merah.», «Dia (tidak) memakai cermin mata.», «Dia memakai baju berjalur.» (each also with «pakai») */
   | { rel: 'wear'; item: Worn; colour?: string; neg?: boolean }
+  /** Level 2, chapter 15: «Rambut dia panjang.» */
+  | { rel: 'hair'; len: Hair }
   /** Level 2, chapter 15: «Beg saya berwarna hitam dan ada tali panjang.» */
   | { rel: 'lost'; noun: string; colour: string; feature: Feature }
   /** Level 2, chapter 15: «Beg yang ada zip.» (the ticked one has a zip); the answer «Yang ada zip.» */
@@ -699,8 +716,12 @@ export function holds(c: Sem, shown: SifatShown): boolean {
       if (c.item === 'cermin') return !!shown.glasses !== !!c.neg;
       if (c.item === 'jalur') return !!shown.stripes;
       if (c.item === 'kasut') return shown.shoes === c.colour;
+      if (c.item === 'seluar') return shown.trousers === c.colour;
+      if (c.item === 'topi') return shown.hat === c.colour;
       return !shown.stripes && shown.shirt === c.colour;
     }
+    case 'hair':
+      return shown.kind === 'person' && hairOf(shown) === c.len;
     case 'lost':
       return shown.kind === 'lost' && shown.noun === c.noun && shown.colour === c.colour && shown.feature === c.feature;
     case 'yang2':
@@ -717,7 +738,7 @@ export function claimChapter(c: Claim): number {
     case 'phrase': return c.pair ? pairCh(c.pair) : isNoun2(c.noun) ? nounCh(c.noun) : 5;
     case 'which': return 6;
     case 'combo': return comboCh(c);
-    case 'shade': case 'wear': case 'lost': case 'yang2': case 'seek': return 15;
+    case 'shade': case 'wear': case 'hair': case 'lost': case 'yang2': case 'seek': return 15;
     default: return 5;
   }
 }
@@ -807,10 +828,19 @@ export function formsOf(c: Claim): Forms {
       const text = `${cap(nounOf(c.noun).ms)} ${w.ms} ${c.ref} ${pairOf(c.pair).poles[c.pole].ms}.`;
       return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [] };
     }
-    case 'shade':
-      return { reading: reading(`${cap(nounOf(c.noun).ms)} ${c.ref} ${c.base} ${TONES[c.tone].ms}.`), silent: [] };
-    case 'wear':
-      return { reading: reading(wearMs(c)), silent: [] };
+    case 'shade': {
+      const T = TONES[c.tone];
+      const text = `${cap(nounOf(c.noun).ms)} ${c.ref} ${c.base} ${T.ms}.`;
+      // «biru gelap» and «biru tua» are two equal forms: the second is always shown with the first.
+      return { reading: reading(text, T.alt ? [{ text: text.replace(` ${T.ms}.`, ` ${T.alt.ms}.`), label: 'also' }] : []), silent: [] };
+    }
+    case 'wear': {
+      // «memakai» is the model; «pakai» is its everyday form and both are right (Guru c15 g07; Sam, 9 Dec).
+      const text = wearMs(c);
+      return { reading: reading(text, [{ text: text.replace('memakai', 'pakai'), label: 'everyday' }]), silent: [] };
+    }
+    case 'hair':
+      return { reading: reading(`Rambut dia ${c.len}.`), silent: [] };
     case 'lost': {
       const N = cap(nounOf(c.noun).ms);
       const F = FEATURES[c.feature].ms;
@@ -826,7 +856,7 @@ export function formsOf(c: Claim): Forms {
 function wearMs(c: Extract<Claim, { rel: 'wear' }>): string {
   if (c.item === 'cermin') return `Dia ${c.neg ? 'tidak ' : ''}memakai cermin mata.`;
   if (c.item === 'jalur') return 'Dia memakai baju berjalur.';
-  return `Dia memakai ${c.item} ${colourOf(c.colour!).ms}.`;
+  return `Dia memakai ${c.item} ${colourOf(c.colour!).ms}.`; // baju, kasut, seluar, topi
 }
 export const claimReading = (c: Claim): Reading => formsOf(c).reading;
 /** Every accepted wording of a claim (shown and silent). */
@@ -913,8 +943,12 @@ export function claimMeaning(c: Claim): { en: string; ja: string } {
       if (c.item === 'jalur') return { en: 'He or she is wearing a striped shirt.', ja: 'あの人はしまのシャツを着ています。' };
       const C = colourOf(c.colour!);
       if (c.item === 'kasut') return { en: `He or she is wearing ${C.en} shoes.`, ja: `あの人は${C.ja.attr}靴をはいています。` };
+      if (c.item === 'seluar') return { en: `He or she is wearing ${C.en} trousers.`, ja: `あの人は${C.ja.attr}ズボンをはいています。` };
+      if (c.item === 'topi') return { en: `He or she is wearing ${/^[aeiou]/.test(C.en) ? 'an' : 'a'} ${C.en} hat.`, ja: `あの人は${C.ja.attr}帽子をかぶっています。` };
       return { en: `He or she is wearing ${/^[aeiou]/.test(C.en) ? 'an' : 'a'} ${C.en} shirt.`, ja: `あの人は${C.ja.attr}シャツを着ています。` };
     }
+    case 'hair':
+      return { en: `His or her hair is ${c.len === 'panjang' ? 'long' : 'short'}.`, ja: `あの人の髪は${c.len === 'panjang' ? '長い' : '短い'}です。` };
     case 'lost': {
       const N = nounOf(c.noun);
       const F = FEATURES[c.feature];
@@ -1155,6 +1189,7 @@ export function pictureFor(c: Claim): SifatShown {
       return { kind: 'shade', noun: c.noun, base: c.base, dark: 0, mark: c.ref === 'ini' ? side : ((1 - side) as 0 | 1) };
     }
     case 'wear': return personFor(c);
+    case 'hair': return personForHair(c);
     case 'lost': return { kind: 'lost', noun: c.noun, colour: c.colour, feature: c.feature };
     case 'yang2':
     case 'seek': return { kind: 'pick2', noun: c.noun, items: c.items, pick: c.items[0] === c.attr ? 0 : 1 };
@@ -1169,7 +1204,7 @@ export function curatedPicture(s: SifatShown): boolean {
     case 'pair': return [...PAIRS, ...PAIRS2].some((P) => P.id === s.pair && P.nouns.includes(s.noun));
     case 'combo': return COMBO_SETS.some((S) => S.noun === s.noun && S.pair === s.pair && S.colours[0] === s.colours[0] && S.colours[1] === s.colours[1]);
     case 'shade': return SHADE_NOUNS.includes(s.noun) && !!SHADE_BASES[s.base];
-    case 'person': return SHIRTS.includes(s.shirt) && SHOES.includes(s.shoes) && (s.sex === 'lelaki' || s.sex === 'perempuan');
+    case 'person': return SHIRTS.includes(s.shirt) && SHOES.includes(s.shoes) && (s.sex === 'lelaki' || s.sex === 'perempuan') && (!s.trousers || TROUSERS.includes(s.trousers)) && (!s.hat || HATS.includes(s.hat));
     case 'lost': return !!LOST[s.noun]?.colours.includes(s.colour) && LOST[s.noun].features.includes(s.feature);
     case 'pick2': return YANG2_SETS.some((S) => S.noun === s.noun && S.items[0] === s.items[0] && S.items[1] === s.items[1]);
     case 'temp': return TEMP_NOUNS.includes(s.noun);
@@ -1307,7 +1342,7 @@ export type ExplorerPick =
   /** Level 2: a dark and a light one, the hand on `mark` (side 0 is the dark one). */
   | { kind: 'shade'; noun: string; base: string; mark: 0 | 1 }
   /** Level 2: a person and what they wear. */
-  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean }
+  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean; trousers?: string; hat?: string; hair?: Hair }
   /** Level 2: a lost thing. */
   | { kind: 'lost'; noun: string; colour: string; feature: Feature }
   /** Level 2: set `set` of YANG2_BASE_SETS with the `pick`th ticked. */
@@ -1335,6 +1370,9 @@ export function explorerPicture(p: ExplorerPick): SifatShown {
       const out: Extract<SifatShown, { kind: 'person' }> = { kind: 'person', sex: p.sex, shirt: p.shirt, shoes: p.shoes };
       if (p.stripes) out.stripes = true;
       if (p.glasses) out.glasses = true;
+      if (p.trousers) out.trousers = p.trousers;
+      if (p.hat) out.hat = p.hat;
+      if (p.hair) out.hair = p.hair;
       return out;
     }
     case 'lost': return { kind: 'lost', noun: p.noun, colour: p.colour, feature: p.feature };
@@ -1517,7 +1555,13 @@ export function explorerSays2(part: SifatPart, p: ExplorerPick, level: SifatLeve
         main,
         ask: { ms: 'Dia memakai apa?', answer: main.reading, en: 'What is he or she wearing?', ja: 'あの人は何を着ていますか。' },
         note: 'sifat.note.memakai',
-        also: [said({ rel: 'wear', item: 'kasut', colour: p.shoes }), said(p.glasses ? { rel: 'wear', item: 'cermin' } : { rel: 'wear', item: 'cermin', neg: true })],
+        also: [
+          said({ rel: 'wear', item: 'kasut', colour: p.shoes }),
+          ...(p.trousers ? [said({ rel: 'wear', item: 'seluar', colour: p.trousers })] : []),
+          ...(p.hat ? [said({ rel: 'wear', item: 'topi', colour: p.hat })] : []),
+          said(p.glasses ? { rel: 'wear', item: 'cermin' } : { rel: 'wear', item: 'cermin', neg: true }),
+          said({ rel: 'hair', len: hairOf(p) }),
+        ],
       };
     }
     case 'lost': {
@@ -1627,6 +1671,14 @@ export function explorerPicks2(part: SifatPart, level: SifatLevel2): ExplorerPic
       if (level >= 15)
         for (const sex of ['lelaki', 'perempuan'] as Sex[]) for (const shirt of [...SHIRTS, 'jalur']) for (const shoes of SHOES) for (const glasses of [false, true])
           out.push({ kind: 'person', sex, shirt: shirt === 'jalur' ? 'biru' : shirt, ...(shirt === 'jalur' ? { stripes: true } : {}), shoes, ...(glasses ? { glasses: true } : {}) });
+      // Trousers, a hat and either hair length each on a plain person (not every combination).
+      if (level >= 15)
+        for (const sex of ['lelaki', 'perempuan'] as Sex[]) {
+          const plain = { kind: 'person' as const, sex, shirt: 'biru', shoes: 'hitam' };
+          for (const trousers of TROUSERS) out.push({ ...plain, trousers });
+          for (const hat of HATS) out.push({ ...plain, hat });
+          for (const hair of ['panjang', 'pendek'] as Hair[]) out.push({ ...plain, hair });
+        }
       break;
     case 'yang':
       YANG2_BASE.forEach((_, set) => { for (const pick of [0, 1] as const) out.push({ kind: 'pick2', set, pick }); });
@@ -1947,12 +1999,13 @@ export function shadeExchange(noun: string, base: string, tone: Tone): Exchange 
   const otherBase = Object.keys(SHADE_BASES).find((b) => b !== base)!;
   const say = (b: string, t: Tone) => `${cap(b)} ${TONES[t].ms}.`;
   const C = colourOf(base);
+  const alt = TONES[tone].alt;
   return {
     part: 'warna',
     ch: 15,
     question: { ms: `Apa warna ${N.ms} ini?`, en: `What colour is this ${N.en}?`, ja: `この${N.ja}は何色ですか。` },
     cue,
-    answer: reading(say(base, tone)),
+    answer: reading(say(base, tone), alt ? [{ text: `${cap(base)} ${alt.ms}.`, label: 'also' }] : []),
     answerMeaning: { en: `${cap(TONES[tone].en)} ${C.en}.`, ja: `${TONES[tone].ja}${C.ja.attr.replace(/[いの]$/, '')}です。` },
     options: [say(base, tone), say(base, other), say(otherBase, tone)],
   };
@@ -2439,16 +2492,27 @@ function personFor(c: Extract<Claim, { rel: 'wear' }>): Extract<SifatShown, { ki
   const p: Extract<SifatShown, { kind: 'person' }> = { kind: 'person', sex: 'lelaki', shirt: 'putih', shoes: 'hitam' };
   if (c.item === 'baju') { p.shirt = c.colour!; if (['merah', 'kuning', 'hijau'].includes(c.colour!)) p.sex = 'perempuan'; }
   if (c.item === 'kasut') { p.shoes = c.colour!; p.shirt = 'biru'; if (c.colour === 'coklat') p.sex = 'perempuan'; }
+  if (c.item === 'seluar') { p.trousers = c.colour!; p.shirt = c.colour === 'biru' ? 'putih' : 'biru'; if (c.colour === 'coklat') p.sex = 'perempuan'; }
+  if (c.item === 'topi') { p.hat = c.colour!; p.shirt = c.colour === 'biru' ? 'putih' : 'biru'; if (c.colour === 'merah' || c.colour === 'putih') p.sex = 'perempuan'; }
   if (c.item === 'jalur') { p.stripes = true; p.sex = 'perempuan'; p.shirt = 'biru'; }
   if (c.item === 'cermin') { p.shirt = 'hijau'; if (!c.neg) p.glasses = true; else p.sex = 'perempuan'; }
   return p;
 }
+
+/** The person a hair claim is about: long or short hair (a woman drawn with long hair, a man with short, so the picture is plain). */
+function personForHair(c: Extract<Claim, { rel: 'hair' }>): Extract<SifatShown, { kind: 'person' }> {
+  return { kind: 'person', sex: c.len === 'panjang' ? 'perempuan' : 'lelaki', shirt: 'hijau', shoes: 'hitam' };
+}
+/** Both hair claims (chapter 15: «Rambut dia panjang.», «Rambut dia pendek.»). */
+export const hairClaims = (): Claim[] => (['panjang', 'pendek'] as Hair[]).map((len): Claim => ({ rel: 'hair', len }));
 
 /** Every «memakai» claim (chapter 15). */
 export function wearClaims(): Claim[] {
   return [
     ...SHIRTS.map((colour): Claim => ({ rel: 'wear', item: 'baju', colour })),
     ...SHOES.map((colour): Claim => ({ rel: 'wear', item: 'kasut', colour })),
+    ...TROUSERS.map((colour): Claim => ({ rel: 'wear', item: 'seluar', colour })),
+    ...HATS.map((colour): Claim => ({ rel: 'wear', item: 'topi', colour })),
     { rel: 'wear', item: 'cermin' }, { rel: 'wear', item: 'cermin', neg: true }, { rel: 'wear', item: 'jalur' },
   ];
 }
@@ -2482,7 +2546,7 @@ export function partClaims2(part: SifatPart, level: SifatLevel2): Claim[] {
       for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) out.push({ rel: 'phrase', noun: n, colour });
       for (const id of PHRASE_PAIRS2) if (pairCh(id) <= level) for (const n of pairOf(id).nouns) for (const pole of [0, 1] as Pole[]) out.push({ rel: 'phrase', noun: n, pair: id, pole });
       for (const S of COMBO_SETS) if (comboCh(S) <= level) out.push(...comboClaims(S));
-      if (level >= 15) out.push(...wearClaims());
+      if (level >= 15) out.push(...wearClaims(), ...hairClaims());
       break;
     case 'yang':
       for (const S of YANG2_SETS) out.push(...yang2Claims(S));
@@ -2520,7 +2584,7 @@ function claimPool2(part: SifatPart, shown: SifatShown, level: SifatLevel2): Cla
       out.push(...shadeClaims(shown.noun));
       break;
     case 'person':
-      out.push(...wearClaims());
+      out.push(...wearClaims(), ...hairClaims());
       break;
     case 'lost':
       // The thing in each of its colours and features, and the other thing with the same colour and feature.
@@ -2593,10 +2657,22 @@ function wrongPictures2(c: Claim, rng: Rng): SifatShown[] {
       if (c.item === 'jalur') for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, stripes: undefined, shirt });
       if (c.item === 'baju') { for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, shirt }); add({ ...right, stripes: true }); }
       if (c.item === 'kasut') for (const shoes of shuffled(rng, SHOES)) add({ ...right, shoes });
+      if (c.item === 'seluar') for (const trousers of shuffled(rng, TROUSERS)) add({ ...right, trousers });
+      if (c.item === 'topi') { for (const hat of shuffled(rng, HATS)) add({ ...right, hat }); add({ ...right, hat: undefined }); }
       // The same picture changed on the other person.
       if (c.item === 'cermin') add({ ...right, sex: other, glasses: !right.glasses || undefined });
       if (c.item === 'baju' || c.item === 'jalur') for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, sex: other, stripes: undefined, shirt });
       if (c.item === 'kasut') for (const shoes of shuffled(rng, SHOES)) add({ ...right, sex: other, shoes });
+      if (c.item === 'seluar') for (const trousers of shuffled(rng, TROUSERS)) add({ ...right, sex: other, trousers });
+      if (c.item === 'topi') for (const hat of shuffled(rng, HATS)) add({ ...right, sex: other, hat });
+      break;
+    }
+    case 'hair': {
+      // The other length on the same person, then on the other one: a picture with a different length is the only wrong one.
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'person' }>;
+      const flip: Hair = c.len === 'panjang' ? 'pendek' : 'panjang';
+      add({ ...right, hair: flip });
+      add({ ...right, sex: right.sex === 'lelaki' ? 'perempuan' : 'lelaki', hair: flip });
       break;
     }
     case 'lost': {
@@ -2747,7 +2823,8 @@ export function readFirstRows2(part: SifatPart, level: SifatLevel2): ReadFirstRo
       if (late) {
         rows.push(
           { form: '[thing] ini berwarna [colour].', use: 'sifat.rf.warna2.ber', example: { rel: 'colour', noun: 'beg', colour: 'hitam', ber: true }, ch: 15 },
-          { form: '[colour] gelap · [colour] muda', use: 'sifat.rf.warna2.shade', example: { rel: 'shade', noun: 'baju', base: 'biru', tone: 'gelap', ref: 'ini' }, ch: 15 },
+          { form: '[colour] gelap · [colour] tua', use: 'sifat.rf.warna2.shade', example: { rel: 'shade', noun: 'baju', base: 'biru', tone: 'gelap', ref: 'ini' }, ch: 15 },
+          { form: '[colour] muda', use: 'sifat.rf.warna2.muda', example: { rel: 'shade', noun: 'baju', base: 'biru', tone: 'muda', ref: 'ini' }, ch: 15 },
           { form: '[thing] saya berwarna [colour] dan ada [feature].', use: 'sifat.rf.warna2.lost', example: { rel: 'lost', noun: 'beg', colour: 'hitam', feature: 'tali' }, ch: 15 },
         );
       }
@@ -2768,7 +2845,8 @@ export function readFirstRows2(part: SifatPart, level: SifatLevel2): ReadFirstRo
       );
       if (late)
         rows.push(
-          { form: 'Dia memakai [thing] [colour].', use: 'sifat.rf.susunan2.wear', example: { rel: 'wear', item: 'baju', colour: 'biru' }, ch: 15 },
+          { form: 'Dia memakai [thing] [colour].', use: 'sifat.rf.susunan2.wear', example: { rel: 'wear', item: 'topi', colour: 'merah' }, ch: 15 },
+          { form: 'Rambut dia [adj].', use: 'sifat.rf.susunan2.rambut', example: { rel: 'hair', len: 'panjang' }, ch: 15, versus: { form: 'Rambut dia pendek.', use: 'sifat.rf.susunan2.rambutpendek', example: { rel: 'hair', len: 'pendek' } }, heading: 'sifat.rf.susunan2.rambuthead' },
           { form: 'Dia memakai cermin mata.', use: 'sifat.rf.susunan2.glasses', example: { rel: 'wear', item: 'cermin' }, ch: 15, versus: { form: 'Dia tidak memakai cermin mata.', use: 'sifat.rf.susunan2.noglasses', example: { rel: 'wear', item: 'cermin', neg: true } }, heading: 'sifat.rf.susunan2.glasseshead' },
         );
       return rows;

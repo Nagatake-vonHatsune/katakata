@@ -393,3 +393,136 @@ describe('Level 2 records and interface', () => {
     }
   });
 });
+
+// ---------------------------------------------------------------- the follow-up of 9 Dec 2026 (Sam, Journal 325 to 333)
+
+describe('Level 2 follow-up: pakai, seluar, topi, rambut, cerah, kotak, «biru tua»', () => {
+  const cards = (packC15 as { cards: Array<{ id: string; term: string; chapter: number; pos: string; gloss_en: string; gloss_ja: string; note: string; note_ja?: string }> }).cards;
+  const card = (id: string) => cards.find((x) => x.id === id)!;
+
+  it('six new Kelas cards (ms-c15-031 to 036) in the ledger snapshot, each with a Japanese draft; tua and gelap carry «biru tua»', () => {
+    const want: Record<string, [string, string]> = {
+      'L-0563': ['ms-c15-031', 'pakai'], 'L-0501': ['ms-c15-032', 'seluar'], 'L-0503': ['ms-c15-033', 'topi'],
+      'L-0927': ['ms-c15-034', 'rambut'], 'L-0432': ['ms-c15-035', 'cerah'], 'L-0359': ['ms-c15-036', 'kotak'],
+    };
+    for (const [lid, [cid, term]] of Object.entries(want)) {
+      const c = card(cid);
+      expect(c?.term, cid).toBe(term);
+      expect(c.chapter).toBe(15);
+      expect(c.note_ja, cid).toBeTruthy();
+      const row = byId.get(lid)!;
+      expect(row['Kata-Kata (card IDs)'].split(',').map((x) => x.trim()), lid).toContain(cid);
+      expect(row['Action (open)'], lid).toBe('Kelas c15 card');
+      expect(kelasPlaced(lid), lid).toBeLessThanOrEqual(15);
+    }
+    // The card of a word that has two uses teaches only the new one; the Dunia and counter cards stay where they were.
+    expect(byId.get('L-0359')!['Kata-Kata (card IDs)']).toContain('ms-c08-020');
+    expect(card('ms-c15-036')).toMatchObject({ pos: 'noun', gloss_en: 'box' });
+    expect(card('ms-c15-035').gloss_en).toBe('bright (of colours: biru cerah)');
+    expect(card('ms-c15-031').note).toMatch(/everyday form of «memakai»[^.]*both are correct/);
+    expect(card('ms-c15-020').note).not.toMatch(/not a class card/);
+    expect(card('ms-c15-024').gloss_en).toBe(byId.get('L-2035')!['Meaning (EN)']);
+    expect(card('ms-c15-024').note).toMatch(/biru tua = dark blue, the same as biru gelap/);
+    expect(card('ms-c15-024').note_ja).toMatch(/biru tua = 濃い青/);
+    expect(card('ms-c15-028').note).toMatch(/also biru tua/);
+    // The weather sense of cerah stays its Dunia card; the card here is the colour sense and says «biru cerah» is not «muda».
+    expect(card('ms-c15-035').note).toMatch(/biru muda, above, is light blue/);
+    expect((packC15 as { ja_review: string }).ja_review).toBe('pending');
+  });
+
+  it('«biru gelap» and «biru tua» are two equal forms of a dark shade, always shown together; «muda» has no equal form and «cerah» is never a variant', () => {
+    expect(TONES.gelap.alt).toEqual({ ms: 'tua', ledger: 'L-2035' });
+    expect(TONES.muda.alt).toBeUndefined();
+    let dark = 0;
+    for (const p of L2_PARTS) {
+      for (const s of partSentences(p, 15)) {
+        const r = s.reading;
+        if (/\b(biru|hijau) gelap\b/.test(r.text)) {
+          dark++;
+          expect(r.variants.map((v) => v.text), r.text).toEqual([r.text.replace(' gelap.', ' tua.')]);
+          expect(r.variants[0].label).toBe('also');
+        }
+        expect(/\b(biru|hijau) tua\b/.test(r.text), `the model is «gelap»: ${r.text}`).toBe(false);
+        if (/\bmuda\b/.test(r.text)) expect(r.variants.length, r.text).toBe(0);
+      }
+      for (const e of allExchanges(15).filter((x) => x.part === p)) {
+        if (/^(Biru|Hijau) gelap\.$/.test(e.answer.text)) expect(e.answer.variants.map((v) => v.text)).toEqual([e.answer.text.replace('gelap', 'tua')]);
+        expect([e.answer.text, ...e.options].some((x) => /\b(biru|hijau) tua\b/i.test(x)), `«tua» is a right form, never an option: ${e.answer.text}`).toBe(false);
+      }
+    }
+    expect(dark).toBeGreaterThanOrEqual(8);
+    // «cerah» only as an «also said» line (the shade note and the «muda» Read-first row), never in a sentence the drill generates.
+    for (const p of L2_PARTS) for (const s of everyString2(p, 15)) expect(/\bcerah\b/.test(s.text), s.text).toBe(false);
+    for (const L of [en, ja] as Array<Record<string, string>>) {
+      expect(L['sifat.rf.warna2.muda']).toMatch(/biru cerah/);
+      expect(L['sifat.note.shade']).toMatch(/biru cerah/);
+      expect(L['sifat.rf.warna2.shade']).toMatch(/tua/);
+    }
+    // A build accepts «tua» for a dark picture and never for a light one.
+    const dk = { rel: 'shade', noun: 'baju', base: 'biru', tone: 'gelap', ref: 'ini' } as const;
+    const lt = { rel: 'shade', noun: 'baju', base: 'biru', tone: 'muda', ref: 'ini' } as const;
+    expect([...trueForms('warna', pictureFor(dk), 15)]).toEqual(expect.arrayContaining(['baju ini biru gelap', 'baju ini biru tua']));
+    expect([...trueForms('warna', pictureFor(lt), 15)]).not.toContain('baju ini biru tua');
+    // The Read-first card shows both dark forms on one row.
+    const rows = readFirstRows('warna', 15);
+    expect(rows.some((r) => /gelap.*tua/.test(r.form))).toBe(true);
+  });
+
+  it('«memakai» is the model answer and «pakai» its everyday form: both shown, both accepted, never an option', () => {
+    for (const c of readWear()) {
+      const r = formsOf(c).reading;
+      expect(r.text).toMatch(/memakai/);
+      expect(r.variants).toEqual([{ text: r.text.replace('memakai', 'pakai'), label: 'everyday' }]);
+      expect(allForms(c)).toEqual(expect.arrayContaining([r.text, r.text.replace('memakai', 'pakai')]));
+      expect(trueForms('susunan', pictureFor(c), 15).has(normal(r.text.replace('memakai', 'pakai'))), r.text).toBe(true);
+    }
+    for (const e of allExchanges(15)) if (e.question.ms === 'Dia memakai apa?') {
+      expect(e.answer.text).toMatch(/memakai/);
+      expect([e.answer.text, ...e.options].some((x) => /\bpakai\b/.test(x)), e.answer.text).toBe(false);
+    }
+    expect(guard([{ text: 'Dia pakai topi merah.' }, { text: 'Dia tidak pakai cermin mata.' }], 15)).toEqual([]);
+  });
+
+  it('topi, seluar and rambut: people with a hat, trousers and long or short hair; each sentence is true of its picture and only of it', () => {
+    const all = new Set(everyString2('susunan', 15).map((s) => s.text));
+    for (const text of ['Dia memakai topi merah.', 'Dia pakai topi merah.', 'Dia memakai seluar hitam.', 'Dia pakai seluar hitam.', 'Rambut dia panjang.', 'Rambut dia pendek.']) expect(all.has(text), text).toBe(true);
+    for (const colour of ['merah', 'biru', 'putih', 'hitam']) expect(holds({ rel: 'wear', item: 'topi', colour }, pictureFor({ rel: 'wear', item: 'topi', colour }))).toBe(true);
+    expect(holds({ rel: 'wear', item: 'topi', colour: 'merah' }, pictureFor({ rel: 'wear', item: 'topi', colour: 'biru' }))).toBe(false);
+    expect(holds({ rel: 'wear', item: 'seluar', colour: 'hitam' }, pictureFor({ rel: 'wear', item: 'baju', colour: 'biru' }))).toBe(false);
+    // A person drawn with no hat or trousers is never said to wear one.
+    expect(holds({ rel: 'wear', item: 'topi', colour: 'merah' }, { kind: 'person', sex: 'lelaki', shirt: 'biru', shoes: 'hitam' })).toBe(false);
+    // Hair follows the picture: a woman long and a man short unless the picture says otherwise; neither claim is about the other.
+    expect(holds({ rel: 'hair', len: 'panjang' }, { kind: 'person', sex: 'perempuan', shirt: 'biru', shoes: 'hitam' })).toBe(true);
+    expect(holds({ rel: 'hair', len: 'panjang' }, { kind: 'person', sex: 'lelaki', shirt: 'biru', shoes: 'hitam' })).toBe(false);
+    expect(holds({ rel: 'hair', len: 'panjang' }, { kind: 'person', sex: 'lelaki', shirt: 'biru', shoes: 'hitam', hair: 'panjang' })).toBe(true);
+    expect(holds({ rel: 'hair', len: 'pendek' }, { kind: 'person', sex: 'perempuan', shirt: 'biru', shoes: 'hitam', hair: 'pendek' })).toBe(true);
+    // The explorer offers each of them, and every line it says is true (checked by the explorer test above).
+    const picks = explorerPicks('susunan', 15) as Array<{ kind: string; hat?: string; trousers?: string; hair?: string; sex?: string }>;
+    expect(picks.filter((x) => x.hat).length).toBe(8);
+    expect(picks.filter((x) => x.trousers).length).toBe(8);
+    expect(picks.filter((x) => x.hair).length).toBe(4);
+    expect(picks.filter((x) => x.kind === 'person' && x.hair === 'panjang' && x.sex === 'lelaki').length).toBe(1);
+    // «Rambut dia panjang.» is placed by chapter 5 («panjang»), «rambut» by chapter 15; a chapter 8 round never shows them.
+    expect(everyString2('susunan', 8).some((s) => /rambut|topi|seluar/.test(s.text))).toBe(false);
+    expect(readFirstRows('susunan', 15).some((r) => r.example.rel === 'hair')).toBe(true);
+  });
+
+  it('kotak (the noun, Ch15): «Kotak itu besar.» and «Saya mencari kotak yang besar.» at chapter 15 only; the counter and the Level 1 weight pair are unchanged', () => {
+    const saiz = new Set(everyString2('saiz', 15).map((s) => s.text));
+    for (const text of ['Kotak ini besar.', 'Kotak itu besar.', 'Kotak itu kecil.']) expect(saiz.has(text), text).toBe(true);
+    expect(new Set(everyString2('yang', 15).map((s) => s.text)).has('Saya mencari kotak yang besar.')).toBe(true);
+    for (const p of L2_PARTS.filter((x) => l2Open(x, 8))) expect(everyString2(p, 8).some((s) => /\bkotak\b/.test(s.text)), p).toBe(false);
+    expect(NOUNS2.find((n) => n.id === 'kotak')).toMatchObject({ ledger: ['L-0359'], ch: 15 });
+    expect(PAIRS2.find((P) => P.id === 'besar15')!.nouns).toContain('kotak');
+    expect(YANG2_SETS.some((S) => S.noun === 'kotak')).toBe(true);
+    expect(holds({ rel: 'size', pair: 'besar15', noun: 'kotak', pole: 0, ref: 'itu' }, pictureFor({ rel: 'size', pair: 'besar15', noun: 'kotak', pole: 0, ref: 'itu' }))).toBe(true);
+    // A box is never given a colour or a feature it does not have in the drill.
+    expect(NOUN_COLOURS2.kotak).toBeUndefined();
+    expect(LOST.kotak).toBeUndefined();
+  });
+});
+
+/** Every «memakai» claim of the drill (shirts, shoes, trousers, hats, glasses, stripes). */
+function readWear() {
+  return partClaims('susunan', 15).filter((c): c is Extract<typeof c, { rel: 'wear' }> => c.rel === 'wear');
+}

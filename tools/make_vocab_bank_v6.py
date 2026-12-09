@@ -658,7 +658,7 @@ def ch15(b):
         ("L-1233", "Things, belongings: barang hilang = lost property.", {}),
         ("L-1234", "A brand: Ada jenama?", {}),
         # Step 3d (Sam, 13 Nov 2026; ledger L-1271, L-1272). The root pakai is not a class card: it is the everyday form (Dunia).
-        ("L-1271", "meN- + pakai: to wear; to use. The p drops: memakai. The root pakai is not a class card: it is the everyday form you know from Dunia (Ch4). Lelaki yang memakai cermin mata.", {}),
+        ("L-1271", "meN- + pakai: to wear; to use. The p drops: memakai. The root pakai (Dunia, Ch4) has its own card below: it is the everyday form, and both are correct. Lelaki yang memakai cermin mata.", {}),
         ("L-1272", "ber- + warna (Ch5): coloured; berwarna hitam = black. Beg itu berwarna hitam.", {}),
     ]
     for lid, note, opt in cards:
@@ -1060,19 +1060,31 @@ def sam_notes_1117(b):
 
 
 # Warna & Saiz Level 2 (Sam, 8 Dec 2026; Journal rows 313 to 320; ledger L-2035 to L-2039, and Ch15 added to L-0504 beg and
-# L-0567 meja). These rows are newer than LEDGER_BASELINE, so they are read from the snapshot commit that added them; the
-# cards are appended at the end of c15 (after step 3e), so no earlier card ID moves. Every example passes
-# tools/stage-check.mjs at chapter 15. The Japanese notes are `kelas_note_ja` in tools/import-overrides.json.
-LEDGER_SIFAT2 = "3947410"  # "Ledger snapshot: L-2035 to L-2039 and Ch15 for beg, meja (Sam, 8 Dec)"
-SIFAT2_ROWS = ("L-2035", "L-2036", "L-2037", "L-2038", "L-2039", "L-0504", "L-0567")
+# L-0567 meja) and its follow-up (Sam, 9 Dec 2026; Journal 325 to 333; Ch15 for L-0563 pakai, L-0501 seluar, L-0503 topi, L-0927
+# rambut, the colour sense «biru cerah» on L-0432 cerah, the noun «box» on L-0359 kotak, and «biru tua» on L-2035 tua). These rows
+# are newer than LEDGER_BASELINE, so they are read from the snapshot commit that has them; the cards are appended at the end of c15
+# (after step 3e), so no earlier card ID moves. Every example passes tools/stage-check.mjs at chapter 15. The Japanese notes are
+# `kelas_note_ja` in tools/import-overrides.json.
+LEDGER_SIFAT2 = "e13be87"  # "Merge PR #22: ledger snapshot after Sam's W3 decisions of 9 Dec" (every row below in its 9 Dec state)
+SIFAT2_ROWS = ("L-2035", "L-2036", "L-2037", "L-2038", "L-2039", "L-0504", "L-0567",
+               "L-0563", "L-0501", "L-0503", "L-0927", "L-0432", "L-0359")
 SIFAT2_CARDS = [
-    ("L-2035", "Old, of people: Lelaki itu tua. Of things, «lama» (Ch6) is the everyday word: Kasut ini lama. Opposite: muda."),
-    ("L-2036", "Young: Perempuan itu muda. With a colour it means light: biru muda = light blue. Opposite: tua (people), gelap (colours)."),
-    ("L-2037", "Fat, plump. Blunt: never say it to or about someone who is there. Use it for pictures and stories: Lelaki itu gemuk. Opposite: kurus."),
-    ("L-2038", "Thin, slim, of people and animals: Perempuan itu kurus. For things, «nipis» (Ch5): Buku ini nipis. Opposite: gemuk."),
-    ("L-2039", "Dark: Bilik ini gelap. With a colour: biru gelap = dark blue; biru muda = light blue. Beg saya biru gelap."),
-    ("L-0504", "A bag: Beg itu berwarna hitam dan ada tali panjang. A handbag is «beg tangan» (above)."),
-    ("L-0567", "A table, a desk: Meja ini bulat. Meja itu segi empat."),
+    ("L-2035", "Old, of people: Lelaki itu tua. With a colour it means dark: biru tua = dark blue, the same as biru gelap. Old things take «lama» (Ch6): Kasut ini lama. Opposite: muda.", {}),
+    ("L-2036", "Young: Perempuan itu muda. With a colour it means light: biru muda = light blue. Opposite: tua (people), gelap (colours).", {}),
+    ("L-2037", "Fat, plump. Blunt: never say it to or about someone who is there. Use it for pictures and stories: Lelaki itu gemuk. Opposite: kurus.", {}),
+    ("L-2038", "Thin, slim, of people and animals: Perempuan itu kurus. For things, «nipis» (Ch5): Buku ini nipis. Opposite: gemuk.", {}),
+    ("L-2039", "Dark: Bilik ini gelap. With a colour: biru gelap = dark blue (also biru tua); biru muda = light blue. Beg saya biru gelap.", {}),
+    ("L-0504", "A bag: Beg itu berwarna hitam dan ada tali panjang. A handbag is «beg tangan» (above).", {}),
+    ("L-0567", "A table, a desk: Meja ini bulat. Meja itu segi empat.", {}),
+    # 9 Dec: ms-c15-031 to 036
+    ("L-0563", "The everyday form of «memakai» (above): both are correct, for clothes, a hat and shoes. Dia pakai topi merah. Dia memakai topi merah.", {}),
+    ("L-0501", "Trousers. Worn with «memakai», like baju and kasut: Dia memakai seluar hitam. Japanese changes the verb (はく).", {}),
+    ("L-0503", "A hat, a cap. Worn with «memakai»: Perempuan itu memakai topi merah. Japanese changes the verb (かぶる).", {}),
+    ("L-0927", "Hair on the head: Rambut perempuan itu pendek. Rambut dia panjang.", {}),
+    ("L-0432", "Bright. With a colour: biru cerah = bright blue (biru muda, above, is light blue). The same word means sunny for the weather, the card you know from Dunia.",
+     {"en": "bright (of colours: biru cerah)", "ja": "（色が）明るい"}),
+    ("L-0359", "A box (the noun): Kotak itu besar. Bentuknya segi empat, seperti kotak. The counter «kotak» (sekotak, Ch8) has its own card.",
+     {"en": "box", "ja": "箱", "pos": "noun"}),
 ]
 
 
@@ -1082,11 +1094,11 @@ def sifat_level2(b):
         rows = {r["ID"]: r for r in csv.DictReader(io.StringIO(text, newline=""))}
         for lid in SIFAT2_ROWS:
             row = dict(rows[lid])
-            # The baseline's card IDs (the Dunia cards of beg and meja), without any c15 card a later write-back added.
+            # The baseline's card IDs (the Dunia and counter cards), without any c15 card a later write-back added.
             row["Kata-Kata (card IDs)"] = ", ".join(i.strip() for i in row["Kata-Kata (card IDs)"].split(",") if i.strip() and not i.strip().startswith("ms-c15-"))
             b.ledger[lid] = row
-    for lid, note in SIFAT2_CARDS:
-        kc(b, 15, lid, note)
+    for lid, note, opt in SIFAT2_CARDS:
+        kc(b, 15, lid, note, **opt)
 
 
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}

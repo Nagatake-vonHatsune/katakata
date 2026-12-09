@@ -211,6 +211,8 @@ describe('every concept renders, in every interface language', () => {
     // Kata-Kata route, in the app
     expect(line('tense-aspect', 'ms', 'A1', '#/kala/ms/sudah')).toMatchObject({ app: 'kala/ms/sudah', label: expect.stringContaining('Sudah & Selalu') });
     expect(line('time-dates', 'ms', 'A1', '#/nombor/hari')).toMatchObject({ app: 'nombor/hari', label: expect.stringContaining('Nombor & Masa') });
+    // Warna & Saiz Level 2 (Sam, 9 Dec 2026, Journal 325): the in-app link is the three-segment route and the label says Level 2
+    expect(line('describing', 'ms', 'A2', '#/sifat/ms/warna/2')).toMatchObject({ app: 'sifat/ms/warna/2', label: expect.stringMatching(/Warna & Saiz · .+ · Level 2/) });
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
     expect(line('tense-aspect', 'ms', 'A1', 'g:c04-g06')).toEqual({ ptr: 'g:c04-g06', app: 'sedia/4', label: 'Chapter 4 · grammar point 6' });
     expect(line('tense-aspect', 'ms', 'A1', 'f:c04-f03..f06')).toEqual({ ptr: 'f:c04-f03..f06', app: 'sedia/4', label: 'Chapter 4 · sentence patterns 3 to 6' });
@@ -258,15 +260,19 @@ describe('«See the whole ladder» on the drill hubs', () => {
   it('lists the concepts whose Malay ladders list the drill route', () => {
     expect(ids('kala')).toEqual(['tense-aspect', 'frequency', 'time-dates']);
     expect(ids('nombor')).toEqual(['time-dates', 'numbers-quantity']);
-    for (const hub of ['kala', 'nombor'] as Hub[]) {
+    // Warna & Saiz: the four Level 2 pointers (Sam, 9 Dec 2026, Journal 325) on describing ms A2 list the drill.
+    expect(ids('sifat')).toEqual(['describing']);
+    expect(CONCEPTS.find((c) => c.id === 'describing')!.rungs.ms!.A2.filter((p) => p.startsWith('#/sifat/')))
+      .toEqual(['#/sifat/ms/warna/2', '#/sifat/ms/saiz/2', '#/sifat/ms/susunan/2', '#/sifat/ms/yang/2']);
+    for (const hub of ['kala', 'nombor', 'sifat'] as Hub[]) {
       for (const c of hubConcepts(hub)) {
         const base = `#/${HUB_ROUTE[hub]}`;
         expect(Object.values(c.rungs.ms!).flat().some((p) => p === base || p.startsWith(base + '/')), `${hub} ${c.id}`).toBe(true);
       }
     }
   });
-  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Lebih & Paling, Sebab & Kalau, Warna & Saiz today)', () => {
-    for (const hub of ['banding', 'sambung', 'sifat'] as Hub[]) {
+  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Lebih & Paling and Sebab & Kalau today; Warna & Saiz is listed since 9 Dec 2026)', () => {
+    for (const hub of ['banding', 'sambung'] as Hub[]) {
       const base = `#/${HUB_ROUTE[hub]}`;
       const listed = CONCEPTS.filter((c) => Object.values(c.rungs.ms!).flat().some((p) => p === base || p.startsWith(base + '/')));
       expect(listed, `${hub}: concepts.json lists the drill, so the fallback is no longer needed`).toEqual([]);
@@ -275,7 +281,6 @@ describe('«See the whole ladder» on the drill hubs', () => {
     }
     expect(ids('banding')).toEqual(['comparison']);
     expect(ids('sambung')).toEqual(['linking']);
-    expect(ids('sifat')).toEqual(['describing']);
   });
   it('every hub gets at least one concept page that exists', () => {
     for (const hub of Object.keys(HUB_ROUTE) as Hub[]) expect(hubConcepts(hub).length, hub).toBeGreaterThan(0);
