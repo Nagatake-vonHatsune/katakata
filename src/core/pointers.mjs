@@ -7,6 +7,9 @@
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
+/** The drills with a Level 2 page (<route>/ms/<part>/2), by route. */
+const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu' };
+
 const pad = (n) => String(n).padStart(2, '0');
 
 /**
@@ -65,7 +68,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -82,10 +85,11 @@ export function resolvePointer(ptr, lang, kk, hs) {
       const wrong = onlyMs();
       if (wrong.length) return wrong;
       const { route, arg, sub } = p;
-      // Warna & Saiz Level 2 is one more segment: sifat/ms/<part>/2, for a part that has a Level 2.
-      const sifatL2 = route === 'sifat' && p.extra === 1 && p.rest[0] === '2';
-      if (p.extra && !sifatL2) return bad('too many segments in the route');
-      if (sifatL2 && !kk.sifatL2Parts?.has(sub)) return bad(`Warna & Saiz has no Level 2 of "${sub}" (sifat/ms/<part>/2 for ${[...(kk.sifatL2Parts?.keys() ?? [])].join(', ')})`);
+      // Level 2 is one more segment: sifat/ms/<part>/2 (Warna & Saiz) or kala/ms/<part>/2 (Sudah & Selalu), for a part that has one.
+      const l2Parts = route === 'sifat' ? kk.sifatL2Parts : route === 'kala' ? kk.kalaL2Parts : undefined;
+      const level2 = !!l2Parts && p.extra === 1 && p.rest[0] === '2';
+      if (p.extra && !level2) return bad('too many segments in the route');
+      if (level2 && !l2Parts.has(sub)) return bad(`${L2_NAME[route]} has no Level 2 of "${sub}" (${route}/ms/<part>/2 for ${[...l2Parts.keys()].join(', ')})`);
       if (!kk.top.has(route)) return bad(`no route "${route}" in src/main.ts`);
       if (route === 'nombor' && !(arg && kk.nomborParts.has(arg) && !sub)) return bad(`Nombor & Masa has no part "${arg}"`);
       if (route === 'sedia' && !(arg && kk.chapters.has(Number(arg)) && (!sub || sub === 'x'))) return bad(`no live Kelas chapter ${arg}${sub ? '/' + sub : ''}`);

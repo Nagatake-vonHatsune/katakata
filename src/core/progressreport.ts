@@ -87,6 +87,7 @@ export function reportFromState(s: AppState, now = new Date(), source: TeacherRe
     sambung: s.sambung ?? {},
     sifat: s.sifat ?? {},
     sifat2: s.sifat2 ?? {},
+    kala2: s.kala2 ?? {},
     nextSteps: nextSteps(s, now).map((x) => tIn('en', x.key, x.params)),
     source,
   };
@@ -161,9 +162,13 @@ export function buildReportHtml(s: AppState, uiLang: Lang, now = new Date()): { 
     return ch ? `${ms(ch.title.ms)}<br><span class="muted small">${esc(l === 'ja' ? ch.title.ja ?? ch.title.en : ch.title.en)}</span>` : '';
   };
   const nm = PARTS.filter((p) => s.nombor?.[p]?.plays);
-  // Sudah & Selalu: one line, the parts played (Malay, Level 1).
-  const kala = KALA_PARTS.filter((p) => s.kala?.ms?.[p]?.plays);
-  const kalaLine = kala.length ? kala.map((p) => `${ms(KALA_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.kala.ms[p].plays, a: s.kala.ms[p].best, b: s.kala.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  // Sudah & Selalu: one line, the parts played at each level (Malay; Level 1, then Level 2 when any Level 2 round was played).
+  const kalaParts = (rec: AppState['kala'] | undefined) => {
+    const played = KALA_PARTS.filter((p) => rec?.ms?.[p]?.plays);
+    return played.length ? played.map((p) => `${ms(KALA_PART_MS[p])} ${esc(T('rep.nm_line', { n: rec!.ms[p].plays, a: rec!.ms[p].best, b: rec!.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  };
+  const kala2Played = KALA_PARTS.some((p) => s.kala2?.ms?.[p]?.plays);
+  const kalaLine = kala2Played ? `${esc(T('rep.level', { n: 1 }))}: ${kalaParts(s.kala)}. ${esc(T('rep.level', { n: 2 }))}: ${kalaParts(s.kala2)}` : kalaParts(s.kala);
   // Lebih & Paling: one line, the parts played (Malay, Level 1).
   const banding = BANDING_PARTS.filter((p) => s.banding?.ms?.[p]?.plays);
   const bandingLine = banding.length ? banding.map((p) => `${ms(BANDING_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.banding.ms[p].plays, a: s.banding.ms[p].best, b: s.banding.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));

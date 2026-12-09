@@ -87,6 +87,11 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       // lost things, shades and «yang» + a clause at 15.
       chapter === 8 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/warna/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
       chapter === 15 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/yang/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
+      // Chapters 9 to 11 open Sudah & Selalu Level 2: «di-» verbs and «pagi tadi» at 9, ber- verbs and «Setiap pagi … pukul …» at
+      // 10, meN- verbs («Awak sedang menulis apa?») at 11.
+      chapter === 9 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sudah/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
+      chapter === 10 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/kali/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
+      chapter === 11 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sedang/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
       chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
       // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,

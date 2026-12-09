@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- **Sudah & Selalu Level 2: chapters 9 to 11, A2 (9 Dec 2026; the concept-ladder plan B.1 and the A2 rungs of the tense-aspect and frequency ladders).** All six parts gain a Level 2 at `#/kala/ms/<part>/2`.
+  - Chapter 9 (Guru c09 g04, g05): «sudah / belum» + a «di-» verb with the thing first («Kek sudah dibeli.», «Surat belum dihantar.», «Kedai akan dibuka esok.»), and «pagi tadi» in «Bila?» with a «tadi» tick on the timeline.
+  - Chapter 10 (c10 g03, g07): ber- verbs in every part (life events «Saya sudah berkahwin.», «Dia masih bersekolah.», «baru berpindah»), and «Setiap pagi saya bersarapan pukul tujuh.» with a week strip and clock.
+  - Chapter 11 (c11 g05): meN- verbs and their things («Saya sudah menghantar surat.», «Awak sedang menulis apa?»).
+  - Left out, taught later: belum against tidak (chapter 13, a note only), semasa / sejak (chapter 14); kerap (extension only); sehari as a frequency.
+  - A level selector on each part, a Level 2 block on the hub (locked before its chapter), «Bab N» on every Level 2 item, a Level 2 section in the chart. Same item types, true-of-picture marking, curated wrong options. Level 1 output unchanged.
+  - Records `state.kala2` apart from Level 1 (migrate, savefile merge); the progress-report line shows both levels; mistakes `kala:ms2:…`.
+  - Teacher mode: a Level 1 / Level 2 choice on the ⏳ tab; nothing written. Guru drill links on c09 g04, g05; c10 g03, g07; c11 g05. Sedia Kelas «Drill: Sudah & Selalu Level 2» at chapters 9, 10 and 11. Hanashishou: seven Malay episodes (chapters 14 to 17) on the Level 2 parts.
+  - Guard (`tests/unit/kala2.test.ts`): 1,967 distinct Level 2 strings pass the stage checker at their own chapter and at 11, malaysian-form, the Indonesian list and Kelas core only. Review file: 1,938 Level 2 rows marked `<part> L2 (chN)`. No change to `content/rules/`, `content/concepts/` or the ledger (proposed pointers and words wanted in HANDOFF).
 - **Warna & Saiz Level 2 follow-up (9 Dec 2026, Sam's approval of backlog 10 to 13, Journal 325 to 333).**
   - Kelas c15: six new cards, ms-c15-031 to 036: pakai, seluar, topi, rambut, cerah (colour sense) and kotak (noun); the tua and gelap notes say «biru tua = biru gelap». Japanese drafts pending; the card IDs are in the ledger snapshot's «Kata-Kata (card IDs)» column, no ledger row added.
   - Drill: «biru gelap» and «biru tua» are two equal forms, shown together; «biru cerah» is an «also said» line beside «biru muda»; «pakai» is an «Everyday» variant of «memakai» (the model); people pictures gain a hat, trousers and hair length («Dia memakai topi merah.», «Dia memakai seluar hitam.», «Rambut dia panjang.»); «Kotak itu besar.» with a box pair.

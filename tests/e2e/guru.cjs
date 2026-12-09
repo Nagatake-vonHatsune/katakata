@@ -348,6 +348,26 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
       assert(ls.every((x) => x.text.every((t) => t.includes('Warna & Saiz'))), `each chapter ${ch} link names the drill`);
       assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
     }
+    // Chapters 9 to 11: the aspect points link to Sudah & Selalu Level 2 (#/kala/ms/<part>/2).
+    const C9 = [['g04', ['#/kala/ms/sudah/2']], ['g05', ['#/kala/ms/bila/2']]];
+    const C10 = [['g03', ['#/kala/ms/kali/2']], ['g07', ['#/kala/ms/sudah/2', '#/kala/ms/sedang/2', '#/kala/ms/pernah/2']]];
+    const C11 = [['g05', ['#/kala/ms/sedang/2', '#/kala/ms/sudah/2', '#/kala/ms/akan/2']]];
+    for (const [ch, want] of [[9, C9], [10, C10], [11, C11]]) {
+      await page.goto(BASE + `#/guru/${ch}/grammar`);
+      await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+      const ls = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+      assert(JSON.stringify(ls.map((x) => [x.id, x.routes])) === JSON.stringify(want), `chapter ${ch}: the aspect points carry the Sudah & Selalu Level 2 links ${JSON.stringify(ls.map((x) => [x.id, x.routes]))}`);
+      assert(ls.every((x) => x.text.every((t) => t.includes('Sudah & Selalu'))), `each chapter ${ch} link names the drill`);
+      assert(await noSideways(page), `phone: the chapter ${ch} links cause no sideways scrolling`);
+    }
+    // On a teacher's device every Level 2 part is open: the chapter 11 «sedang» link opens Level 2.
+    await page.click('a.guru-drill[href="#/kala/ms/sedang/2"]');
+    await page.waitForSelector('.kala-level2[data-part="sedang"] .kala-explore');
+    assert(page.url().endsWith('#/kala/ms/sedang/2'), 'the link opens the «sedang» Level 2 explorer');
+    await page.goBack();
+    await page.waitForSelector('.guru-page[data-section="grammar"]');
+    await page.goto(BASE + '#/guru/15/grammar');
+    await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
     // On a teacher's device every Level 2 part is open: the chapter 15 «yang» link opens Level 2.
     await page.click('a.guru-drill[href="#/sifat/ms/yang/2"] >> nth=0');
     await page.waitForSelector('.sifat-level2[data-part="yang"] .sifat-explore');

@@ -4,7 +4,7 @@
 // Slides are built from the content only; the run (src/views/classroom.ts) plays on a copy of the learner (beginClassRun in
 // state.ts), so nothing here can reach the learner's data. Kept free of DOM code so it can be tested.
 import { content, srsKey } from './content';
-import { round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
+import { KALA_L2_CHAPTER, round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round as bandingRound, type BandingPart, type BandingQuestion } from './banding';
 import { round as sambungRound, type SambungPart, type SambungQuestion } from './sambung';
 import { l2Open, round as sifatRound, round2 as sifatRound2, type SifatPart, type SifatQuestion } from './sifat';
@@ -21,8 +21,8 @@ export type ClassSource =
   /** A Cari Benda board: any Dunia scene with at least four drawn objects. */
   | { kind: 'board'; sceneId: string }
   | { kind: 'nombor'; part: PartId }
-  /** Sudah & Selalu (Malay only, Level 1): a part's explorer and its round of 8. */
-  | { kind: 'kala'; lang: 'ms'; part: KalaPart }
+  /** Sudah & Selalu (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 9 to 11, all open). */
+  | { kind: 'kala'; lang: 'ms'; part: KalaPart; level?: 2 }
   /** Lebih & Paling (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'banding'; lang: 'ms'; part: BandingPart }
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
@@ -49,7 +49,7 @@ export type Slide =
   /** Sudah & Selalu: one question of the round (read, pick, build or reply). */
   | { kind: 'kq'; part: KalaPart; q: KalaQuestion }
   /** Sudah & Selalu: the part's hands-on explorer (move the marker along the timeline, tick the week strip, watch the ladder). */
-  | { kind: 'kexplore'; part: KalaPart }
+  | { kind: 'kexplore'; part: KalaPart; level?: 2 }
   /** Lebih & Paling: one question of the round (read, pick, build or reply). */
   | { kind: 'bq'; part: BandingPart; q: BandingQuestion }
   /** Lebih & Paling: the part's hands-on explorer (move the bars or the gauge; the sentence follows). */
@@ -211,8 +211,10 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
     return activity === 'banding' ? bandingRound(src.part, Math.random, BANDING_CLASS_QUESTIONS).map((q) => ({ kind: 'bq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'kala') {
-    if (activity === 'explore') return [{ kind: 'kexplore', part: src.part }];
-    return activity === 'kala' ? kalaRound(src.part, Math.random, KALA_CLASS_QUESTIONS).map((q) => ({ kind: 'kq' as const, part: src.part, q })) : [];
+    // Level 2 in class is level 11: every part open, chapter 9, 10 and 11 items together, each labelled «Bab 9» … «Bab 11».
+    const l2 = src.level === 2 ? KALA_L2_CHAPTER : undefined;
+    if (activity === 'explore') return [{ kind: 'kexplore', part: src.part, ...(l2 ? { level: 2 as const } : {}) }];
+    return activity === 'kala' ? kalaRound(src.part, Math.random, KALA_CLASS_QUESTIONS, l2).map((q) => ({ kind: 'kq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'nombor') {
     if (activity === 'explore') return [{ kind: 'explore', part: src.part }];

@@ -3,6 +3,7 @@
 // frequency rule (rounds grade exact counts only), the learner record, and the review file docs/review/kala-ms-lines.csv.
 //
 // Remake the review file after a change to the generators: KALA_REVIEW_WRITE=1 npx vitest run tests/unit/kala.test.ts
+// (Level 1 rows first, then the Level 2 rows, each marked «<part> L2 (chN)»; Level 2 itself is tested in kala2.test.ts.)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { Checker, isExtensionPlace, loadLedger, placedChapter } from '../../tools/stage-rules.mjs';
@@ -14,7 +15,7 @@ import conceptsJson from '../../content/concepts/concepts.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
   ACTIVITIES, activitiesFor, AKAN_WHEN, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_CONCEPT, hsEpisodeUrl, HS_EPISODES, KALA_CHAPTER,
-  KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
+  isLevel2, KALA_L2_CHAPTER, sentenceChapter, KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
   type Rng,
 } from '../../src/core/kala';
 import * as st from '../../src/core/state';
@@ -482,6 +483,28 @@ function reviewCsv(): string {
       for (const r of LADDER) add(p, `frequency ladder rung (${r.pct}, approximate, not graded)`, r.word, r.en, r.ja);
       for (const r of LADDER) if (r.explain) rows.push([p, `frequency ladder: ${r.word} explained (English and Japanese only, no Malay)`, '', r.explain.en, r.explain.ja, KALA_JA_REVIEW, '', '']);
     }
+  }
+  // Level 2 (chapters 9 to 11): the new lines only, each part marked with its level and the chapter of the line («sudah L2 (ch9)»).
+  for (const p of KALA_PARTS) {
+    const tag = (ch: number) => `${p} L2 (ch${ch})`;
+    for (const s of partSentences(p, KALA_L2_CHAPTER).filter(isLevel2)) {
+      const when = s.form === 'akan' ? ' ' + s.when : s.form === 'harian' ? ` ${s.at!.dp} ${s.at!.hour}` : '';
+      add(tag(sentenceChapter(s)), `sentence (${s.form}${when})`, s.reading.text, s.en, s.ja);
+      for (const v of s.reading.variants) add(tag(sentenceChapter(s)), `variant: ${v.label}`, v.text, s.en, s.ja);
+    }
+    for (const e of allExchanges(KALA_L2_CHAPTER).filter((x) => x.part === p)) {
+      add(tag(e.ch!), 'reply question', e.question.ms, e.question.en, e.question.ja);
+      add(tag(e.ch!), 'reply answer', e.answer.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const v of e.answer.variants) add(tag(e.ch!), `reply answer variant: ${v.label}`, v.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const o of e.options) add(tag(e.ch!), 'reply option (wrong here)', o, '', '');
+    }
+    if (p === 'kali')
+      for (const a of activitiesFor('kali', 'kali-2', KALA_L2_CHAPTER).filter((x) => x.ch))
+        for (const s of subjectsFor(a))
+          for (let n = 1; n <= 7; n++) {
+            const x = approxSentence(n, s.id, a.id);
+            if (x) add(tag(a.ch!), `explorer approximate label (${n} days a week, not graded)`, x.text, x.en, x.ja);
+          }
   }
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';

@@ -55,10 +55,15 @@ export function loadKataKata(packs, root = ROOT) {
   const sambungParts = new Set(sambungSrc ? [...sambungSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const sifatSrc = readFileSync(join(root, 'src', 'core', 'sifat.ts'), 'utf8').match(/export const SIFAT_PARTS: SifatPart\[\] = \[([^\]]*)\]/);
   const sifatParts = new Set(sifatSrc ? [...sifatSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
-  // Warna & Saiz Level 2 (sifat/ms/<part>/2): the parts in L2_PART_CHAPTER, each with the chapter its Level 2 opens at.
-  const sifatL2Src = readFileSync(join(root, 'src', 'core', 'sifat.ts'), 'utf8').match(/export const L2_PART_CHAPTER[^=]*= \{([^}]*)\}/);
-  const sifatL2Parts = new Map(sifatL2Src ? [...sifatL2Src[1].matchAll(/([a-z]+): (\d+)/g)].map((m) => [m[1], Number(m[2])]) : []);
-  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, chapters };
+  // Level 2 pages (<drill>/ms/<part>/2: Warna & Saiz, Sudah & Selalu): the parts in each drill's L2_PART_CHAPTER, each with the
+  // chapter its Level 2 opens at.
+  const l2Of = (file) => {
+    const src = readFileSync(join(root, 'src', 'core', file), 'utf8').match(/export const L2_PART_CHAPTER[^=]*= \{([^}]*)\}/);
+    return new Map(src ? [...src[1].matchAll(/([a-z]+): (\d+)/g)].map((m) => [m[1], Number(m[2])]) : []);
+  };
+  const sifatL2Parts = l2Of('sifat.ts');
+  const kalaL2Parts = l2Of('kala.ts');
+  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */

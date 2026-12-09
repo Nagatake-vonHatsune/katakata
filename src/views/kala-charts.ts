@@ -3,18 +3,22 @@
 // dark mode work. The picture never shows the Malay answer: labels are in the interface language (English for a Malay
 // interface, as in Nombor & Masa).
 import { getLang, t } from '../core/i18n';
-import { activity, countPhrase, LADDER, rungOf, WEEK_TICKS, WHEN, type KalaShown, type Mark, type When } from '../core/kala';
+import { activity, countPhrase, LADDER, rungOf, WEEK_TICKS, WHEN, type DayPart, type KalaShown, type Mark, type When, type When2 } from '../core/kala';
+import { formatTime } from '../core/nombor';
 import { h } from '../core/ui';
-import { svg, weekStrip } from './nombor-charts';
+import { clockFace, PART_ICON, svg, weekStrip } from './nombor-charts';
 
 const NOW_X = 150;
 const AXIS_Y = 62;
 /** Where each day sits on the line (today is the "now" line). */
 const DAY_X: Record<number, number> = { [-1]: 72, 0: NOW_X, 1: 214, 2: 254, 7: 298 };
-const dayX = (w: When) => DAY_X[WHEN[w].day];
+/** «pagi tadi» (Level 2): earlier today, between yesterday and now. */
+const TADI_X = 116;
+const dayX = (w: When2) => (w === 'pagi tadi' ? TADI_X : DAY_X[WHEN[w].day]);
+const whenLabel = (w: When2) => (w === 'pagi tadi' ? t('kala.day.tadi') : dayLabel(WHEN[w].day));
 
 /** The x of a mark (for the activity icon above it). */
-function markX(mark: Mark, when?: When): number {
+function markX(mark: Mark, when?: When2): number {
   switch (mark) {
     case 'done': return 96;
     case 'notyet': return 206;
@@ -35,10 +39,10 @@ const dayLabel = (d: number) => t(`kala.day.${d}`);
  * The timeline: past ← now → future, the action as a mark, its icon above. Day ticks (yesterday … next week) show when the
  * mark is a day or a future day. `small` draws an answer option.
  */
-export function timeline(mark: Mark, act: string, when?: When, small = false): SVGElement {
+export function timeline(mark: Mark, act: string, when?: When2, small = false): SVGElement {
   const days = mark === 'day' || mark === 'future' || (mark === 'now' && when === 'sekarang');
   const box = svg('svg', { viewBox: '0 0 320 104', class: 'kala-line' + (small ? ' kala-line-small' : ''), role: 'img', 'data-mark': mark, ...(when ? { 'data-when': when } : {}) });
-  box.setAttribute('aria-label', `${t('kala.mark.' + mark)}${when ? ' · ' + dayLabel(WHEN[when].day) : ''}`);
+  box.setAttribute('aria-label', `${t('kala.mark.' + mark)}${when ? ' · ' + whenLabel(when) : ''}`);
   // Axis with an arrow to the future.
   box.append(svg('line', { x1: 10, y1: AXIS_Y, x2: 304, y2: AXIS_Y, class: 'kala-axis' }), svg('path', { d: `M304 ${AXIS_Y - 6} L314 ${AXIS_Y} L304 ${AXIS_Y + 6} Z`, class: 'kala-arrow' }));
   if (days) {
@@ -47,6 +51,10 @@ export function timeline(mark: Mark, act: string, when?: When, small = false): S
       if (!small || d === 0) box.append(svg('text', { x: DAY_X[d], y: AXIS_Y + 22, class: 'kala-day-label', 'text-anchor': 'middle' }, dayLabel(d)));
     }
     if (!small) box.append(svg('text', { x: (DAY_X[2] + DAY_X[7]) / 2, y: AXIS_Y - 8, class: 'kala-gap', 'text-anchor': 'middle' }, '…'));
+    if (when === 'pagi tadi') {
+      // Level 2: this morning, a tick between yesterday and now with its own label (above the axis, clear of «today»).
+      box.append(svg('line', { x1: TADI_X, y1: AXIS_Y - 5, x2: TADI_X, y2: AXIS_Y + 5, class: 'kala-tick' }), svg('text', { x: TADI_X, y: AXIS_Y + 38, class: 'kala-day-label kala-day-tadi', 'text-anchor': 'middle' }, t('kala.day.tadi')));
+    }
   } else {
     box.append(svg('text', { x: 12, y: AXIS_Y + 22, class: 'kala-end-label' }, t('kala.past')), svg('text', { x: 308, y: AXIS_Y + 22, class: 'kala-end-label', 'text-anchor': 'end' }, t('kala.future')));
   }
@@ -139,7 +147,23 @@ export function freqBoard(act: string, start: ReadonlySet<number>, onChange?: (t
 export function shownPicture(s: KalaShown, small: boolean): HTMLElement | SVGElement {
   if (s.kind === 'line') return timeline(s.mark, s.act, s.when, small);
   if (s.kind === 'week') return weekPicture(s.count, s.act, small);
+  if (s.kind === 'daily') return dailyPicture(s.dp, s.hour, s.act, small);
   return h('span', { lang: 'ms' }, s.text);
+}
+
+/**
+ * Level 2's «Setiap pagi … pukul …» picture: every day (the week strip all ticked, small), the part of the day as its sky icon,
+ * and a clock at the hour with the time in digits (never the Malay words).
+ */
+export function dailyPicture(dp: DayPart, hour: number, act: string, small = false): HTMLElement {
+  const h24 = dp === 'pagi' ? hour % 12 : (hour % 12) + 12;
+  const label = `${t('kala.daily.' + dp)} · ${formatTime(h24, 0, getLang())}`;
+  return h(
+    'div',
+    { class: 'kala-daily' + (small ? ' kala-daily-small' : ''), 'data-dp': dp, 'data-hour': String(hour), role: 'img', 'aria-label': label },
+    h('div', { class: 'kala-week-head' }, h('span', { class: 'kala-icon-big', 'aria-hidden': 'true' }, activity(act).icon), h('span', { class: 'kala-daily-sky', 'aria-hidden': 'true' }, PART_ICON[dp]), h('span', { class: 'kala-week-count' }, label)),
+    h('div', { class: 'kala-daily-row' }, small ? null : weekStrip(null, null, undefined, false, new Set([0, 1, 2, 3, 4, 5, 6])), clockFace(h24, 0, small ? 56 : 96).el),
+  );
 }
 
 // ---------------------------------------------------------------- charts
@@ -152,7 +176,32 @@ function row(pic: HTMLElement | SVGElement | null, ms: string, gloss: string, ex
 
 export type KalaChart = 'timeline' | 'freq';
 
-export function chartContent(id: KalaChart): HTMLElement {
+/** Level 2's rows on a chart (chapters 9 to 11): «pagi tadi» on the timeline, «Setiap pagi … pukul …» on the frequency chart. */
+function level2Sec(id: KalaChart): HTMLElement {
+  return h(
+    'section',
+    { class: 'nm-chart-sec kala-chart-l2' },
+    h('h4', null, t('kala.chart.l2')),
+    id === 'timeline'
+      ? [
+          row(timeline('day', 'bersenam', 'pagi tadi', true), 'pagi tadi', meaning('this morning (earlier today)', '今朝（今日のもっと早い時間）')),
+          h('p', { class: 'small' }, t('kala.chart.tadi')),
+          h('p', { class: 'small' }, t('kala.chart.affix')),
+        ]
+      : [
+          row(dailyPicture('pagi', 7, 'bersarapan', true), 'setiap pagi … pukul tujuh', meaning('every morning at 7', '毎朝7時に')),
+          h('p', { class: 'small' }, t('kala.chart.harian')),
+        ],
+  );
+}
+
+export function chartContent(id: KalaChart, l2 = false): HTMLElement {
+  const box = chartContent1(id);
+  if (l2) box.append(level2Sec(id));
+  return box;
+}
+
+function chartContent1(id: KalaChart): HTMLElement {
   if (id === 'timeline') {
     const act = 'makan';
     return h(
