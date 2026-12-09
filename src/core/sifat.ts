@@ -125,8 +125,8 @@ export interface Colour {
   id: string;
   ms: string;
   ledger: string;
-  /** A labelled other form: «oren» beside the standard «jingga» (card ms-c05-020, Guru c05). */
-  variant?: { ms: string; label: 'everyday' };
+  /** An equal other form, labelled «Also»: «jingga» beside «oren» (ledger L-0227 «oren / jingga»; Sam, 8 Dec: teach both, Journal 313). */
+  variant?: { ms: string; label: 'also' };
   hex: string;
   en: string;
   /** Japanese: as a predicate (赤いです) and before a noun (赤い家, 緑の家). */
@@ -134,7 +134,7 @@ export interface Colour {
 }
 export const COLOURS: Colour[] = [
   { id: 'merah', ms: 'merah', ledger: 'L-0226', hex: '#e53935', en: 'red', ja: { pred: '赤いです', attr: '赤い' } },
-  { id: 'jingga', ms: 'jingga', ledger: 'L-0227', variant: { ms: 'oren', label: 'everyday' }, hex: '#fb8c00', en: 'orange', ja: { pred: 'オレンジ色です', attr: 'オレンジ色の' } },
+  { id: 'jingga', ms: 'oren', ledger: 'L-0227', variant: { ms: 'jingga', label: 'also' }, hex: '#fb8c00', en: 'orange', ja: { pred: 'オレンジ色です', attr: 'オレンジ色の' } },
   { id: 'kuning', ms: 'kuning', ledger: 'L-0228', hex: '#fdd835', en: 'yellow', ja: { pred: '黄色いです', attr: '黄色い' } },
   { id: 'hijau', ms: 'hijau', ledger: 'L-0229', hex: '#43a047', en: 'green', ja: { pred: '緑です', attr: '緑の' } },
   { id: 'biru', ms: 'biru', ledger: 'L-0230', hex: '#1e88e5', en: 'blue', ja: { pred: '青いです', attr: '青い' } },
@@ -470,8 +470,8 @@ function subjectMs(n: string, ref: 'ini' | 'itu', P?: Pair): string {
   if (n === 'hari') return 'Hari ini';
   return `${cap(nounOf(n).ms)} ${ref}`;
 }
-/** Swap in a labelled other colour word («jingga» → «oren»). */
-const withAlt = (text: string, ms: string, alt: string | undefined, label: 'everyday'): Reading['variants'] => (alt ? [{ text: text.replace(new RegExp(`\\b${ms}\\b`), alt), label }] : []);
+/** Swap in the equal other colour word («oren» → «jingga»). */
+const withAlt = (text: string, ms: string, alt: string | undefined, label: 'also'): Reading['variants'] => (alt ? [{ text: text.replace(new RegExp(`\\b${ms}\\b`), alt), label }] : []);
 
 /** The wordings of a claim. */
 export function formsOf(c: Claim): Forms {
@@ -479,7 +479,7 @@ export function formsOf(c: Claim): Forms {
     case 'colour': {
       const w = colourWords(c.colour);
       const text = `${subjectMs(c.noun, 'ini')} ${w.ms}.`;
-      return { reading: reading(text, withAlt(text, w.ms, w.alt, 'everyday')), silent: [`Warna ${nounOf(c.noun).ms} ini ${w.ms}.`] };
+      return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [`Warna ${nounOf(c.noun).ms} ini ${w.ms}.`] };
     }
     case 'size': {
       const P = pairOf(c.pair);
@@ -500,7 +500,7 @@ export function formsOf(c: Claim): Forms {
       if (c.colour) {
         const w = colourWords(c.colour);
         const text = `Ini ${N} ${w.ms}.`;
-        return { reading: reading(text, withAlt(text, w.ms, w.alt, 'everyday')), silent: [] };
+        return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [] };
       }
       if (c.t) return { reading: reading(`Ini ${N} ${TEMPS[c.t].ms}.`), silent: [] };
       return { reading: reading(`Ini ${N} ${pairOf(c.pair!).poles[c.pole!].ms}.`), silent: [] };
@@ -512,7 +512,7 @@ export function formsOf(c: Claim): Forms {
       const text = `Saya mahu ${nounOf(c.noun).ms} yang ${a}.`;
       const alt = attrAlt(c.attr);
       return {
-        reading: reading(text, [{ text: text.replace('mahu', 'nak'), label: 'spoken' }, ...withAlt(text, a, alt, 'everyday')]),
+        reading: reading(text, [{ text: text.replace('mahu', 'nak'), label: 'spoken' }, ...withAlt(text, a, alt, 'also')]),
         silent: [`Saya mahu yang ${a}.`, `Yang ${a}.`],
       };
     }
@@ -525,7 +525,7 @@ export function formsOf(c: Claim): Forms {
     case 'which': {
       const a = attrMs(c.attr);
       const text = `Yang ${a}.`;
-      return { reading: reading(text, withAlt(text, a, attrAlt(c.attr), 'everyday')), silent: [] };
+      return { reading: reading(text, withAlt(text, a, attrAlt(c.attr), 'also')), silent: [] };
     }
   }
 }
@@ -973,7 +973,7 @@ export function explorerPicture(p: ExplorerPick): SifatShown {
 /** «Apa warna rumah ini?» → «Merah.» (with «Oren.» for «Jingga.»). */
 const colourAnswer = (colour: string): Reading => {
   const w = colourWords(colour);
-  return reading(`${cap(w.ms)}.`, w.alt ? [{ text: `${cap(w.alt)}.`, label: 'everyday' }] : []);
+  return reading(`${cap(w.ms)}.`, w.alt ? [{ text: `${cap(w.alt)}.`, label: 'also' }] : []);
 };
 /** «Dua puluh lima sentimeter.» */
 const measureText = (n: number, unit: string) => `${cap(numberToWords(n))} ${unit}.`;
@@ -1047,7 +1047,7 @@ export function explorerSays(part: SifatPart, p: ExplorerPick): ExplorerSays {
       const attr = S.opts[p.pick];
       const c: Claim = { rel: 'want', noun: S.noun, attr };
       const q = yangQuestion(S.noun, S.opts);
-      return { main: said(c), ask: { ms: q.ms, answer: reading(`Yang ${attrMs(attr)}.`, attrAlt(attr) ? [{ text: `Yang ${attrAlt(attr)}.`, label: 'everyday' }] : []), en: q.en, ja: q.ja }, also: [] };
+      return { main: said(c), ask: { ms: q.ms, answer: reading(`Yang ${attrMs(attr)}.`, attrAlt(attr) ? [{ text: `Yang ${attrAlt(attr)}.`, label: 'also' }] : []), en: q.en, ja: q.ja }, also: [] };
     }
     case 'taste': {
       const N = nounOf(p.food);
@@ -1312,7 +1312,7 @@ export function yangExchange(set: number, p: 0 | 1): Exchange {
     part: 'yang',
     question: q,
     cue: { kind: 'choice', noun: S.noun, opts: S.opts, pick: p },
-    answer: reading(`Yang ${attrMs(attr)}.`, alt ? [{ text: `Yang ${alt}.`, label: 'everyday' }] : []),
+    answer: reading(`Yang ${attrMs(attr)}.`, alt ? [{ text: `Yang ${alt}.`, label: 'also' }] : []),
     answerMeaning: { en: `The ${attrEn(attr)} one.`, ja: `${attrJa(attr)}のです。`.replace(/のの/, 'の') },
     options: [`Yang ${attrMs(attr)}.`, `Yang ${attrMs(S.opts[1 - p])}.`, 'Saya tidak mahu.'],
   };

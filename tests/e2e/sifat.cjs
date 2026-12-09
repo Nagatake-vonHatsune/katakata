@@ -144,10 +144,10 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     assert((await page.locator('.sifat-stage .sf-pic').count()) === 1, `${part}: the picture is drawn`);
     if (part === 'warna') {
       assert((await page.locator('.sifat-stage .sf-name').count()) === 1, 'warna: the explorer shows the colour name under the swatch');
-      await page.locator('.sifat-colour', { hasText: 'jingga' }).click();
-      assert((await reading()) === 'Rumah ini jingga.', `warna: jingga is the standard form (${await reading()})`);
+      await page.locator('.sifat-colour', { hasText: 'oren' }).first().click();
+      assert((await reading()) === 'Rumah ini oren.', `warna: «oren» shown first (${await reading()})`);
       const alt = await page.locator('.sifat-explore .nm-reading-alt').allInnerTexts();
-      assert(alt.some((t) => /Rumah ini oren\./.test(t)), `warna: «oren» is a labelled variant (${alt.join(' | ')})`);
+      assert(alt.some((t) => /Rumah ini jingga\./.test(t)), `warna: «jingga» shown as the equal «Also» form (${alt.join(' | ')})`);
       await page.locator('.sifat-noun', { hasText: 'pisang' }).click();
       const colours = await page.locator('.sifat-colour').allInnerTexts();
       assert(colours.length === 3 && !colours.some((c) => /biru|ungu/.test(c)), `warna: a banana is offered only its own colours (${colours.join(' · ')})`);

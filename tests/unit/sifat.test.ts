@@ -170,14 +170,14 @@ describe('word lists', () => {
     for (const id of ['L-0279']) expect(kelasPlaced(id)!).toBeLessThanOrEqual(SIFAT_EXT_CHAPTER);
   });
 
-  it('«jingga» is the standard colour word and «oren» its labelled everyday form, on one ledger row', () => {
+  it('«oren» and «jingga» are two equal forms on one ledger row (Sam, 8 Dec): «oren» shown first, «jingga» labelled «Also»', () => {
     const j = COLOURS.find((c) => c.id === 'jingga')!;
-    expect(j.ms).toBe('jingga');
-    expect(j.variant).toEqual({ ms: 'oren', label: 'everyday' });
+    expect(j.ms).toBe('oren');
+    expect(j.variant).toEqual({ ms: 'jingga', label: 'also' });
     expect(byId.get(j.ledger)!.Malay.toLowerCase().split('/').map((x) => x.trim()).sort()).toEqual(['jingga', 'oren']);
     for (const s of allSentences()) {
-      expect(s.reading.text, 'the shown sentence uses «jingga»').not.toMatch(/\boren\b/);
-      for (const v of s.reading.variants) if (/\boren\b/.test(v.text)) expect(v.label).toBe('everyday');
+      expect(s.reading.text, 'the shown sentence uses «oren»').not.toMatch(/\bjingga\b/);
+      for (const v of s.reading.variants) if (/\bjingga\b/.test(v.text)) expect(v.label).toBe('also');
     }
   });
 
@@ -341,11 +341,10 @@ describe('the guard', () => {
       }
   });
 
-  it('standard forms first: «tak», «nak», «sikit» and «oren» are only ever labelled variants, never required', () => {
+  it('standard forms first: «tak», «nak» and «sikit» are only ever labelled variants, never required', () => {
     const spoken = /\b(tak|nak|sikit)\b/;
     for (const s of allSentences(6)) {
       expect(s.reading.text).not.toMatch(spoken);
-      expect(s.reading.text).not.toMatch(/\boren\b/);
       for (const v of s.reading.variants) if (spoken.test(v.text)) expect(v.label).toBe('spoken');
     }
     for (const e of allExchanges(6)) for (const o of e.options) expect(o, e.question.ms).not.toMatch(spoken);
@@ -356,9 +355,9 @@ describe('the guard', () => {
 describe('chapter 5 is the merged drill', () => {
   // Fingerprints of everything the five unchanged parts said at chapter 5 before «Yang mana?» and the split of «rasa» (sentences
   // with their meanings, option pools, silent wordings, replies, explorer, Read-first strings and decoys; PR #18): the extension
-  // and the split must leave them as they were.
+  // and the split must leave them as they were. Re-pinned 9 Dec for «oren / jingga» as equal forms (Sam, Journal 313).
   const MERGED: Record<string, [number, string]> = {
-    warna: [345, '5a896e9aaadd1d7e'], saiz: [337, '5efd5dd722a42b81'], susunan: [500, '07c373c4576b3eb3'], tidak: [706, 'c6bd0f628fcf2944'], yang: [225, '8df3ed41db13a611'],
+    warna: [345, 'a7a5a5e6ccb94a2a'], saiz: [337, '5efd5dd722a42b81'], susunan: [500, 'ba3ee5dbedf04d44'], tidak: [706, 'c6bd0f628fcf2944'], yang: [225, 'ea73ed454182aae2'],
   };
   const dump = (p: SifatPart): string[] => {
     const set = new Set<string>();
