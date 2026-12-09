@@ -1,8 +1,10 @@
 // End-to-end: Warna & Saiz (形容詞, #/sifat/ms). Opens the drill from the home screen of a brand-new learner, plays each of the
-// six parts once (Read-first card, explorer, 8 questions, feedback with the picture and its words, the summary with its
-// Hanashishou links), checks the record (state.sifat.ms) and the mistake log, the «Show names» switch, the Sedia Kelas chapter 5
-// button, the Malay interface and a first-run deep link. Then it photographs every picture type in light and dark on a phone,
-// and the teacher view (launcher tab, explorer slides, a question and its answer) in kancil light and rebel dark.
+// seven parts once (Read-first card, explorer, 8 questions, feedback with the picture and its words, the summary with its
+// Hanashishou links), checks the record (state.sifat.ms) and the mistake log, the «Show names» switch (its names follow the
+// interface language: Japanese, English, none in Malay), the Sedia Kelas chapter 5 button, the Malay interface and a first-run
+// deep link. A chapter 5 learner never meets «Yang mana?»; a chapter 6 learner does («Bab 6»: Read-first rows, the explorer mode,
+// three questions of the round). Then it photographs every picture type in light and dark on a phone, and the teacher view
+// (launcher tab, explorer slides, a question and its answer, the «Bab 6» questions) in kancil light and rebel dark.
 // Screenshots go to docs/sifat/ (or SIFAT_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/sifat.cjs
 const { chromium, devices } = require('playwright');
@@ -74,7 +76,7 @@ const seededRandom = () => {
 /** JSON with sorted keys, to compare two saved states whatever order their keys were written in. */
 const canon = (v) => JSON.stringify(v, (_k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, x[k]])) : x));
 
-const PARTS = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa'];
+const PARTS = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan'];
 // Indonesian forms, and words this drill must never show: later chapters (baju, kasut, kereta, cantik, sangat, kurang, buku,
 // payung, jalan), Dunia-only (cili, gula, garam, beg, meja, bos), no ledger row (pensel, tua, muda, gemuk, kurus, gelap).
 const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|payung|jalan|cili|gula|garam|beg|meja|bos|pensel|tua|muda|gemuk|kurus|gelap|saiz|warnanya)\b/i;
@@ -101,7 +103,8 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
   await page.getByRole('button', { name: /形容詞/ }).click();
   await page.waitForSelector('.sifat-part-item');
   assert(page.url().endsWith('#/sifat/ms'), 'the Home tile opens #/sifat/ms');
-  assert((await page.locator('.sifat-part-item').count()) === 6, 'six parts on the Warna & Saiz screen');
+  assert((await page.locator('.sifat-part-item').count()) === 7, 'seven parts on the Warna & Saiz screen');
+  assert((await page.locator('.sifat-ext-chip').count()) === 0, 'a chapter 5 learner sees no chapter 6 chip on the hub');
   const hubText = await page.locator('.screen').innerText();
   assert(/第5課/.test(hubText) && /A1/.test(hubText), 'the hub shows chapter 5 and Level 1 (A1)');
   assert((await page.locator('.konsep-hub-link a[data-concept="describing"]').count()) === 1, 'the hub links the «describing» ladder');
@@ -110,7 +113,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
 
   const reading = () => page.locator('.sifat-explore .nm-reading-main b').first().innerText();
   const START = {
-    warna: 'Rumah ini merah.', saiz: 'Rumah ini besar.', susunan: 'Ini rumah merah.', tidak: 'Rumah ini tidak besar.', yang: 'Saya mahu mangga yang besar.', rasa: 'Kopi ini pahit.',
+    warna: 'Rumah ini merah.', saiz: 'Rumah ini besar.', susunan: 'Ini rumah merah.', tidak: 'Rumah ini tidak besar.', yang: 'Saya mahu mangga yang besar.', rasa: 'Kopi ini pahit.', perasaan: 'Saya rasa penat.',
   };
   for (const [idx, part] of PARTS.entries()) {
     await page.goto(BASE + '#/sifat/ms');
@@ -121,9 +124,18 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     const rf = page.locator('.sifat-readfirst');
     assert(await rf.evaluate((el) => el.open), `${part}: the Read-first card is open`);
     const rows = await rf.locator('.rf-row').count();
-    assert(rows >= 3 && (await rf.locator('.rf-row .sf-pic').count()) === rows, `${part}: the Read-first card has ${rows} rows, each with its picture`);
-    assert((await rf.locator('.rf-draft').count()) === rows, `${part}: each Japanese meaning is marked as a draft`);
+    // A «versus» row holds two halves (two uses of «rasa»), each with its own picture and its own draft Japanese.
+    const versus = await rf.locator('.rf-versus').count();
+    assert(rows >= 3 && (await rf.locator('.rf-row .sf-pic').count()) === rows + versus, `${part}: the Read-first card has ${rows} rows, each with its picture (${versus} with two)`);
+    assert((await rf.locator('.rf-draft').count()) === rows + versus, `${part}: each Japanese meaning is marked as a draft`);
     assert(await page.evaluate(() => { const a = document.querySelector('.sifat-readfirst').getBoundingClientRect(); const b = document.querySelector('.sifat-play').getBoundingClientRect(); return a.bottom <= b.top; }), `${part}: the card is before Play`);
+    // «yang» at chapter 5 has no «Bab 6» row; both «rasa» cards end with the one row that sets its two uses side by side.
+    assert((await rf.locator('.sifat-bab, .rf-chip').count()) === 0, `${part}: no «Bab 6» row at chapter 5`);
+    if (part === 'rasa' || part === 'perasaan') {
+      assert((await rf.locator('.rf-versus').count()) === 1 && (await rf.locator('.rf-versus .rf-half').count()) === 2, `${part}: one row contrasts the two uses of «rasa»`);
+      const halves = await rf.locator('.rf-versus .rf-half').allInnerTexts();
+      assert(/Bagaimana rasa/.test(halves[0]) && /Saya rasa/.test(halves[1]), `${part}: rasa + food against saya rasa + a feeling (${halves.map((x) => x.split('\n')[0]).join(' | ')})`);
+    }
     await shot(`${n}-${part}-readfirst`, page, { fullPage: false });
     await rf.screenshot({ path: path.join(OUT, `${n}-${part}-readfirst-card.png`) });
 
@@ -132,10 +144,10 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     assert((await page.locator('.sifat-stage .sf-pic').count()) === 1, `${part}: the picture is drawn`);
     if (part === 'warna') {
       assert((await page.locator('.sifat-stage .sf-name').count()) === 1, 'warna: the explorer shows the colour name under the swatch');
-      await page.locator('.sifat-colour', { hasText: 'jingga' }).click();
-      assert((await reading()) === 'Rumah ini jingga.', `warna: jingga is the standard form (${await reading()})`);
+      await page.locator('.sifat-colour', { hasText: 'oren' }).first().click();
+      assert((await reading()) === 'Rumah ini oren.', `warna: «oren» shown first (${await reading()})`);
       const alt = await page.locator('.sifat-explore .nm-reading-alt').allInnerTexts();
-      assert(alt.some((t) => /Rumah ini oren\./.test(t)), `warna: «oren» is a labelled variant (${alt.join(' | ')})`);
+      assert(alt.some((t) => /Rumah ini jingga\./.test(t)), `warna: «jingga» shown as the equal «Also» form (${alt.join(' | ')})`);
       await page.locator('.sifat-noun', { hasText: 'pisang' }).click();
       const colours = await page.locator('.sifat-colour').allInnerTexts();
       assert(colours.length === 3 && !colours.some((c) => /biru|ungu/.test(c)), `warna: a banana is offered only its own colours (${colours.join(' · ')})`);
@@ -155,14 +167,28 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
       assert((await reading()) === 'Ini bukan epal. Ini mangga.', `tidak: «bukan» with a noun (${await reading()})`);
       await page.locator('.sifat-mode-size').click();
     } else if (part === 'yang') {
+      assert((await page.locator('.sifat-mode-mana').count()) === 0, 'yang: no «Yang mana?» mode at chapter 5');
       assert((await page.locator('.sifat-ask b').innerText()) === 'Awak mahu mangga yang besar atau yang kecil?', 'yang: the Guru question with «atau»');
       await page.locator('.sifat-pick').nth(1).click();
       assert((await reading()) === 'Saya mahu mangga yang kecil.', `yang: ticking the other one (${await reading()})`);
     } else if (part === 'rasa') {
       assert((await page.locator('.sifat-ask b').innerText()) === 'Bagaimana rasa kopi ini?', 'rasa: «Bagaimana rasa kopi ini?»');
-      await page.locator('.sifat-mode-feel').click();
-      assert((await reading()) === 'Saya rasa penat.', `rasa: a feeling with «rasa» (${await reading()})`);
+      assert((await page.locator('.sifat-mode-feel').count()) === 0, 'rasa: faces moved to their own part');
+      await page.locator('.sifat-mode-temp').click();
+      assert((await reading()) === 'Kopi ini panas.', `rasa: a hot drink (${await reading()})`);
+      const drinks = await page.locator('.sifat-noun').allInnerTexts();
+      assert(drinks.join(',') === 'kopi,teh,air', `rasa: only drinks (${drinks.join(',')})`);
       await page.locator('.sifat-mode-taste').click();
+    } else if (part === 'perasaan') {
+      assert((await page.locator('.sifat-ask b').innerText()) === 'Encik rasa bagaimana hari ini?', 'perasaan: «Encik rasa bagaimana hari ini?»');
+      assert((await page.locator('.sifat-feel').count()) === 11, 'perasaan: the 11 faces');
+      await page.locator('.sifat-who', { hasText: 'dia' }).click();
+      assert((await reading()) === 'Dia rasa penat.', `perasaan: «Dia rasa …» for someone else (${await reading()})`);
+      assert((await page.locator('.sifat-stage .sf-pointer').count()) === 1, 'perasaan: the face carries the pointer for someone else');
+      await page.locator('.sifat-who', { hasText: 'saya' }).click();
+      await page.locator('.sifat-mode-day').click();
+      assert((await reading()) === 'Hari ini panas.', `perasaan: the day (${await reading()})`);
+      await page.locator('.sifat-mode-feel').click();
     }
     await collect();
     await page.locator('.sifat-explore').scrollIntoViewIfNeeded();
@@ -185,6 +211,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
         assert((await page.locator('.sifat-round .sf-name').count()) === 0, 'warna: colour names are off by default in questions');
         await page.locator('.sifat-names-toggle').check();
         assert((await page.locator('.sifat-round .sf-name').count()) >= 1, 'warna: «Show names» writes the colour names under the swatches');
+        assert(/[\u3040-\u30ff\u4e00-\u9fff]/.test((await page.locator('.sifat-round .sf-name').first().textContent())) && /色の名前/.test(await page.locator('.sifat-names').innerText()), 'warna: in the Japanese interface the names and the switch are Japanese');
         await shot(`${n}-${part}-q-names`);
       }
       if (dir === 'build') {
@@ -233,17 +260,18 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     const links = page.locator('.sifat-hs-link');
     assert((await links.count()) >= 1, `${part}: the summary links Hanashishou episodes`);
     for (const href of await links.evaluateAll((as) => as.map((a) => a.getAttribute('href')))) assert(new RegExp(`#/play/[a-z-]+/[a-z_]+\\?target=ms&from=katakata&concept=describing&back=%23%2Fsifat%2Fms%2F${part}$`).test(href), `${part}: #/play link with target, concept and back (${href})`);
-    if (part === 'rasa') await shot(`${n}-${part}-summary`);
+    if (part === 'perasaan') await shot(`${n}-${part}-summary`);
+    assert((await page.locator('.sifat-round[data-ch="6"]').count()) === 0, `${part}: no chapter 6 question at chapter 5`);
   }
 
   let st = await readState(page);
-  for (let k = 0; k < 20 && !st.sifat?.ms?.rasa; k++) {
+  for (let k = 0; k < 20 && !st.sifat?.ms?.perasaan; k++) {
     await page.waitForTimeout(150);
     st = await readState(page);
   }
   for (const p of PARTS) assert(st.sifat?.ms?.[p]?.plays === 1 && st.sifat.ms[p].best === 7 && st.sifat.ms[p].total === 8, `state.sifat.ms.${p} recorded`);
   const mistakes = (st.mistakes?.log ?? []).filter((e) => e.game === 'sifat');
-  assert(mistakes.length === 6 && mistakes.every((e) => /^sifat:ms:[a-z]+:/.test(e.id)), `six mistakes logged with game 'sifat' (${mistakes.map((e) => e.id).join(' | ')})`);
+  assert(mistakes.length === 7 && mistakes.every((e) => /^sifat:ms:[a-z]+:/.test(e.id)), `seven mistakes logged with game 'sifat' (${mistakes.map((e) => e.id).join(' | ')})`);
 
   // Sedia Kelas chapter 5 has the drill button; chapter 4 does not.
   await page.goto(BASE + '#/sedia/4');
@@ -271,6 +299,80 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await p.waitForSelector('.sifat-explore');
     await collect(p);
     await shot('08-saiz-ms-ui', p);
+    // The colour-name labels follow the interface language: none in Malay (the Malay name is the answer).
+    await p.goto(BASE + '#/sifat/ms/warna');
+    await p.waitForSelector('.sifat-explore');
+    assert((await p.locator('.sifat-stage .sf-name').count()) === 0 && (await p.locator('.sifat-colour .small').count()) === 0, 'the Malay interface writes no colour names under the swatches or on the chips');
+    await p.locator('.sifat-play').click();
+    await p.waitForSelector('.sifat-round');
+    assert((await p.locator('.sifat-names-toggle').count()) === 0, 'the Malay interface has no «Show names» switch');
+    assert((await p.locator('.sifat-round .sf-name').count()) === 0, 'the Malay interface shows no colour names in a question');
+    await c.close();
+  }
+  // The English interface: English names; the Japanese one is checked in the round above.
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, freshState('en'));
+    await p.goto(BASE + '#/sifat/ms/warna');
+    await p.waitForSelector('.sifat-explore');
+    assert((await p.locator('.sifat-stage .sf-name').first().textContent()) === 'red', 'the English interface names the colour in English');
+    await c.close();
+  }
+  // A learner at chapter 6 (a chapter 6 card is in the review): «Yang mana?» opens, labelled «Bab 6».
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, { ...freshState('en'), srs: { 'ms-c06-001': { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
+    await p.goto(BASE + '#/sifat/ms');
+    await p.waitForSelector('.sifat-part-item');
+    assert((await p.locator('.sifat-ext-chip').count()) === 1 && (await p.locator('.sifat-part-item[data-part="yang"] .sifat-ext-chip').count()) === 1, 'chapter 6: only the «yang» part carries the chapter 6 chip on the hub');
+    await shot('09-hub-ch6', p);
+    await p.locator('.sifat-part-item[data-part="yang"]').click();
+    await p.waitForSelector('.screen[data-part="yang"] .sifat-explore');
+    const rf = p.locator('.sifat-readfirst');
+    assert((await rf.locator('.rf-chip').count()) === 3 && (await rf.locator('.rf-chip').first().innerText()) === 'Bab 6', 'chapter 6: three Read-first rows carry the «Bab 6» chip');
+    const said = await rf.locator('.rf-row').allInnerTexts();
+    assert(said.some((t) => /Yang mana merah\?/.test(t) && /Yang merah\./.test(t)) && said.some((t) => /Awak mahu yang mana\?/.test(t) && /Yang kecil\./.test(t)), 'chapter 6: «Yang mana merah? Yang merah.» and «Awak mahu yang mana? Yang kecil.» are on the card');
+    assert((await rf.locator('.rf-row').first().locator('.rf-chip').count()) === 0, 'chapter 6: the chapter 5 rows carry no chip');
+    await shot('09-yang-ch6-readfirst', p);
+    await rf.screenshot({ path: path.join(OUT, '09-yang-ch6-readfirst-card.png') });
+    assert((await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Saya mahu mangga yang besar.', 'chapter 6: the explorer still starts on the chapter 5 example');
+    await p.locator('.sifat-mode-mana').click();
+    assert((await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Yang merah.', 'chapter 6: «Yang mana?» mode says «Yang merah.»');
+    assert((await p.locator('.sifat-ask b').first().innerText()) === 'Yang mana merah?' && (await p.locator('.sifat-more b').innerText()) === 'Awak mahu yang mana?', 'chapter 6: both questions the picture answers');
+    assert((await p.locator('.sifat-bab-line').count()) === 1, 'chapter 6: the mode is labelled «Bab 6»');
+    assert((await p.locator('.sifat-stage .sf-pic[data-kind="which"]').count()) === 1 && (await p.locator('.sifat-stage .sf-tick').count()) === 1, 'chapter 6: a row of the thing with one ticked');
+    await p.locator('.sifat-pick').nth(1).click();
+    assert((await p.locator('.sifat-explore .nm-reading-main b').first().innerText()) === 'Yang hijau.', 'chapter 6: ticking the second one');
+    await p.locator('.sifat-explore').scrollIntoViewIfNeeded();
+    await shot('09-yang-ch6-explore', p);
+    await p.locator('.sifat-play').click();
+    let mana = 0;
+    for (let q = 0; q < 8; q++) {
+      await p.waitForSelector('.sifat-round');
+      const isMana = (await p.locator('.sifat-round[data-ch="6"]').count()) === 1;
+      const dir = await p.locator('.sifat-round').getAttribute('data-dir');
+      if (isMana) {
+        mana++;
+        assert((await p.locator('.sifat-round .sf-pic').count()) >= 1, `chapter 6 q${q + 1} (${dir}): the item shows a picture`);
+        if (!fs.existsSync(path.join(OUT, `09-yang-ch6-q-${dir}.png`))) await shot(`09-yang-ch6-q-${dir}`, p);
+      }
+      if (dir === 'build') {
+        const nTiles = await p.locator('.nm-bank .tile').count();
+        const answer = (await p.locator('.nm-builder').getAttribute('data-answer')).split(' ');
+        for (const w of answer) await p.locator('.nm-bank .tile', { hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+        await p.locator('.nm-check').click();
+        assert(nTiles >= answer.length, 'a build has its tiles');
+      } else await p.locator('.sifat-opt[data-right="true"]').first().click();
+      await p.waitForSelector('.nm-feedback .feedback');
+      await collect(p);
+      await p.locator('.nm-next').click();
+    }
+    assert(mana === 3, `chapter 6: three of the eight «yang» questions are «Yang mana?» (${mana})`);
     await c.close();
   }
 
@@ -289,12 +391,30 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
       await stage(`colour-${noun}`);
     }
     if (theme === 'light') await shot('pic-phone-warna-light', p);
+    // The colour name under a swatch follows the interface language: Japanese here (ja_review pending), English above.
+    {
+      const cj = await browser.newContext({ ...devices['Pixel 7'], colorScheme: theme });
+      const pj = await cj.newPage();
+      pj.on('pageerror', (e) => errors.push(e.message));
+      await seed(pj, freshState('ja', { theme }));
+      await pj.goto(BASE + '#/sifat/ms/warna');
+      await pj.waitForSelector('.sifat-stage .sf-pic');
+      assert((await pj.locator('.sifat-stage .sf-name').first().textContent()) === '赤', `${theme}: the Japanese interface writes 赤 under a red swatch`);
+      await pj.locator('.sifat-stage .sf-pic').screenshot({ path: path.join(OUT, `pic-colour-rumah-ja-${theme}.png`) });
+      await pj.locator('.sifat-noun', { hasText: /^pisang$/ }).click();
+      await pj.locator('.sifat-colour', { hasText: 'kuning' }).click();
+      assert((await pj.locator('.sifat-stage .sf-name').first().textContent()) === '黄色', `${theme}: 黄色 under a yellow swatch`);
+      await pj.locator('.sifat-stage .sf-pic').screenshot({ path: path.join(OUT, `pic-colour-pisang-ja-${theme}.png`) });
+      await cj.close();
+    }
     await p.goto(BASE + '#/sifat/ms/saiz');
     await p.waitForSelector('.sifat-stage .sf-pic');
     const pairs = await p.locator('.sifat-pair').allInnerTexts();
     for (let k = 0; k < pairs.length; k++) {
       await p.locator('.sifat-pair').nth(k).click();
       await stage(`pair-${pairs[k].replace(/\s*\/\s*/, '-')}`);
+      // Thick and thin: two slices of bread seen from the side, with a crust, not two bars.
+      if (/^tebal/.test(pairs[k].trim())) assert((await p.locator('.sifat-stage .sf-slice').count()) === 2 && (await p.locator('.sifat-stage .sf-slice[data-depth]').count()) === 2, `${theme}: tebal / nipis draws two slices of bread`);
     }
     await p.goto(BASE + '#/sifat/ms/tidak');
     await p.waitForSelector('.sifat-stage .sf-pic');
@@ -317,21 +437,47 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
         await stage(`taste-${food}-${tastes[k].trim()}`);
       }
     }
-    await p.locator('.sifat-mode-feel').click();
+    await p.locator('.sifat-mode-temp').click();
+    for (const noun of ['kopi', 'teh', 'air']) {
+      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
+      for (const t of ['panas', 'sejuk']) {
+        await p.locator('.sifat-temp', { hasText: t }).click();
+        await stage(`temp-${noun}-${t}`);
+      }
+    }
+    await shot(`pic-phone-rasa-${theme}`, p);
+    await p.goto(BASE + '#/sifat/ms/perasaan');
+    await p.waitForSelector('.sifat-stage .sf-pic');
     const feels = await p.locator('.sifat-feel').allInnerTexts();
     for (let k = 0; k < feels.length; k++) {
       await p.locator('.sifat-feel').nth(k).click();
       await stage(`face-${feels[k].trim()}`);
+      // Tired is not bored and not ill: «zzz», no clock, no thermometer, no sweat drops.
+      if (feels[k].trim() === 'penat') assert((await p.locator('.sifat-stage .sf-zzz').count()) === 3, `${theme}: the tired face has its yawn and «zzz»`);
     }
-    await p.locator('.sifat-mode-temp').click();
-    for (const noun of ['kopi', 'teh', 'air', 'hari ini']) {
-      await p.locator('.sifat-noun', { hasText: new RegExp(`^${noun}$`) }).click();
-      for (const t of ['panas', 'sejuk']) {
-        await p.locator('.sifat-temp', { hasText: t }).click();
-        await stage(`temp-${noun.replace(' ', '-')}-${t}`);
+    await p.locator('.sifat-feel', { hasText: /^penat$/ }).click();
+    await p.locator('.sifat-who', { hasText: 'dia' }).click();
+    await stage('face-dia-penat');
+    await p.locator('.sifat-who', { hasText: 'saya' }).click();
+    await p.locator('.sifat-mode-day').click();
+    await stage('temp-hari-ini-panas');
+    await shot(`pic-phone-perasaan-${theme}`, p);
+    // Chapter 6: «Yang mana?» (two or three of a thing, one ticked): every set, with the first one ticked.
+    {
+      const c6 = await browser.newContext({ ...devices['Pixel 7'], colorScheme: theme });
+      const q6 = await c6.newPage();
+      q6.on('pageerror', (e) => errors.push(e.message));
+      await seed(q6, { ...freshState('en', { theme }), srs: { 'ms-c06-001': { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
+      await q6.goto(BASE + '#/sifat/ms/yang');
+      await q6.waitForSelector('.sifat-stage .sf-pic');
+      await q6.locator('.sifat-mode-mana').click();
+      const n6 = await q6.locator('.sifat-set').count();
+      for (let k = 0; k < n6; k++) {
+        await q6.locator('.sifat-set').nth(k).click();
+        await q6.locator('.sifat-stage .sf-pic').screenshot({ path: path.join(OUT, `pic-which-${k + 1}-${theme}.png`) });
       }
+      await c6.close();
     }
-    await shot(`pic-phone-rasa-${theme}`, p);
     // The swatch on its own: a «Warna apa?» reply.
     await c.addInitScript(seededRandom);
     let swatch = false;
@@ -370,7 +516,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await p.waitForSelector('.launcher');
     const before = canon(await readState(p));
     await p.click('[data-tab=sifat]');
-    assert((await p.$$('.launch-item')).length === 6, `${tag}: the 🎨 tab lists the six parts`);
+    assert((await p.$$('.launch-item')).length === 7, `${tag}: the 🎨 tab lists the seven parts`);
     await p.click('.launch-item >> nth=0');
     const acts = await p.$$eval('.launch-act', (els) => els.map((e) => e.getAttribute('data-act')));
     assert(acts.join(' ') === 'explore sifat', `${tag}: a 🎨 part offers the explorer and a round (${acts.join(' ')})`);
@@ -385,6 +531,37 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
       await p.click('.cl-exit');
       await p.waitForSelector('.launcher');
     }
+    // The «yang» explorer on a teacher's device shows «Yang mana?» (all chapters are open), labelled «Bab 6».
+    await p.click('[data-tab=sifat]');
+    await p.click('.launch-item >> nth=4');
+    await p.click('[data-act=explore]');
+    await p.click('.launch-start');
+    await p.waitForSelector('.class-run[data-kind=fexplore] .sf-pic');
+    await p.click('.sifat-mode-mana');
+    assert((await p.locator('.cl-explore .sifat-bab-line').count()) === 1, `${tag}: the class explorer labels «Yang mana?» as «Bab 6»`);
+    await p.screenshot({ path: path.join(OUT, `${tag}-02-explore-yang-mana.png`) });
+    await p.click('.cl-exit');
+    await p.waitForSelector('.launcher');
+    // A class round of «yang» holds three «Bab 6» questions, each labelled.
+    await p.click('[data-tab=sifat]');
+    await p.click('.launch-item >> nth=4');
+    await p.click('[data-act=sifat]');
+    await p.click('.launch-start');
+    let bab = 0;
+    for (let i = 0; i < 8; i++) {
+      await p.waitForSelector('.class-run[data-kind=fq]');
+      const isBab = (await p.locator('.cl-fq .sifat-bab').count()) === 1;
+      if (isBab) {
+        bab++;
+        const dir = await p.getAttribute('.cl-fq', 'data-dir');
+        if (bab === 1) await p.screenshot({ path: path.join(OUT, `${tag}-03-question-yang-mana-${dir}.png`) });
+      }
+      await p.keyboard.press('r');
+      await p.keyboard.press('ArrowRight');
+    }
+    assert(bab === 3, `${tag}: three «Bab 6» questions in a class round of «yang» (${bab})`);
+    await p.click('.cl-done .btn:not(.btn-primary)');
+    await p.waitForSelector('.launcher');
     await p.click('[data-tab=sifat]');
     await p.click('.launch-item >> nth=1');
     await p.click('[data-act=sifat]');

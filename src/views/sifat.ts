@@ -2,22 +2,26 @@
 // Built like Lebih & Paling and Sebab & Kalau: a hub, a screen per part with a «Read first» card, a hands-on explorer and
 // draft memory hooks, an 8-question round, and a summary. Every item shows its meaning as a picture (sifat-pictures.ts).
 // Practice only: nothing here touches the review schedule. Route #/sifat/ms[/<part>].
+// Level: every part is open from day one at chapter 5. From chapter 6 (the learner's chapter, or teacher mode) the «yang» part
+// also asks «Yang mana?» (ledger L-0279, Ch6); the chapter 6 rows and items carry a «Bab 6» label in teacher mode and on the cards.
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
 import { hsPlayUrl } from '../core/kala';
+import { currentChapter } from '../core/progress';
 import {
-  buildMatches, claimMeaning, claimReading, COLOUR_NOUNS, explorerPicture, explorerSays, explorerStart, FEELS, FOOD_TASTES,
-  HS_CONCEPT, HS_EPISODES, IS_GROUPS, NOUN_COLOURS, nounOf, PAIRS, pairOf, pictureFor, readFirstRows, round, SIFAT_CHAPTER, SIFAT_JA_REVIEW,
-  SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS, sifatItem, TASTE_FOODS, tasteOf, TEMP_NOUNS, TEMPS, YANG_SETS, attrKind, colourOf, feelOf,
-  type ExplorerPick, type SifatPart, type SifatQuestion, type SifatShown, type Temp,
+  buildMatches, claimMeaning, claimReading, COLOUR_NOUNS, DRINK_NOUNS, explorerPicture, explorerSays, explorerStart, FEELS, FOOD_TASTES,
+  HS_CONCEPT, HS_EPISODES, IS_GROUPS, MANA_BASE_SETS, NOUN_COLOURS, nounOf, PAIRS, pairOf, PART_EXT, pictureFor, readFirstRows, round, SIFAT_CHAPTER, SIFAT_EXT_CHAPTER, SIFAT_JA_REVIEW,
+  SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS, sifatItem, sifatLevel, TASTE_FOODS, tasteOf, TEMP_NOUNS, TEMPS, YANG_SETS, attrKind, colourOf, feelOf,
+  type ExplorerPick, type SifatLevel, type SifatPart, type SifatQuestion, type SifatShown, type Temp,
 } from '../core/sifat';
 import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
+import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { readFirstCard } from './readfirst';
-import { colourName, sifatPicture } from './sifat-pictures';
+import { colourLabel, sifatPicture } from './sifat-pictures';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 
@@ -40,15 +44,28 @@ function voiceNote(): HTMLElement {
   return note;
 }
 
-function levelLine(): HTMLElement {
+function levelLine(part?: SifatPart, level: SifatLevel = drillLevel()): HTMLElement {
   return h(
     'div',
     { class: 'kala-level' },
     h('span', { class: 'kala-chip on', lang: 'ms' }, 'Bahasa Melayu'),
     h('span', { class: 'kala-chip' }, t('sifat.level1')),
     h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + t('common.chapter', { n: SIFAT_CHAPTER })),
+    // The «yang» part also reaches chapter 6 («Yang mana?») once the learner has.
+    part && PART_EXT[part] && level >= SIFAT_EXT_CHAPTER ? h('span', { class: 'kala-chip kala-chip-ch sifat-ext-chip' }, '📘 + ' + t('common.chapter', { n: SIFAT_EXT_CHAPTER })) : null,
   );
 }
+
+/**
+ * The level of this screen: 6 once the learner has reached chapter 6 (or on a teacher's device, where everything is open),
+ * otherwise 5, so a chapter 5 learner never meets «Yang mana?».
+ */
+export function drillLevel(): SifatLevel {
+  return isTeacherMode() ? 6 : sifatLevel(currentChapter());
+}
+/** The label a chapter 6 item carries in teacher mode (and on the Read-first rows): «Bab 6». */
+export const BAB6 = 'Bab 6';
+const bab6 = (cls = ''): HTMLElement => h('span', { class: 'sifat-bab' + (cls ? ' ' + cls : ''), lang: 'ms', 'data-ch': '6' }, t('sifat.bab6'));
 
 /** «Show names» in questions: colour names under the swatches, for colour-blind learners. Off by default, kept for the session. */
 let showNames = false;
@@ -56,15 +73,18 @@ let showNames = false;
 // ---------------------------------------------------------------- Read first
 
 /** The «Read first» card of a part: built from readFirstRows(), the same claims and pictures the items use. */
-export function sifatReadFirst(part: SifatPart, open = true): HTMLElement {
-  const items = readFirstRows(part).map((r) => ({
+export function sifatReadFirst(part: SifatPart, open = true, level: SifatLevel = drillLevel()): HTMLElement {
+  type Row = ReturnType<typeof readFirstRows>[number];
+  const item = (r: Omit<Row, 'versus' | 'heading'>) => ({
     form: r.form,
     use: typeof r.use === 'string' ? t(r.use) : meaningOf(r.use),
-    example: claimReading(r.example),
-    meaning: claimMeaning(r.example),
+    example: r.say ? { text: r.say.ms, variants: [] } : claimReading(r.example),
+    meaning: r.say ? { en: r.say.en, ja: r.say.ja } : claimMeaning(r.example),
     picture: sifatPicture(pictureFor(r.example), { small: true, names: true, words: true }),
     wrong: r.wrong,
-  }));
+    chip: r.ch === 6 ? t('sifat.bab6') : undefined,
+  });
+  const items = readFirstRows(part, level).map((r) => ({ ...item(r), ...(r.versus ? { versus: item(r.versus), heading: t(r.heading!) } : {}) }));
   return readFirstCard({
     items,
     open,
@@ -75,8 +95,8 @@ export function sifatReadFirst(part: SifatPart, open = true): HTMLElement {
   });
 }
 
-function openReadFirst(part: SifatPart): void {
-  void sheet((close) => [sifatReadFirst(part, true), button(t('common.close'), () => close(), 'btn btn-ghost btn-wide')], { label: t('rf.title') });
+function openReadFirst(part: SifatPart, level: SifatLevel = drillLevel()): void {
+  void sheet((close) => [sifatReadFirst(part, true, level), button(t('common.close'), () => close(), 'btn btn-ghost btn-wide')], { label: t('rf.title') });
   requestAnimationFrame(() => document.querySelector('.sheet')?.scrollTo(0, 0));
 }
 
@@ -88,11 +108,12 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
   if (lang !== 'ms') return void history.replaceState(null, '', '#/sifat/ms'), renderSifat(root, go, 'ms', arg);
   if (arg && (SIFAT_PARTS as string[]).includes(arg)) return renderPart(root, go, arg as SifatPart);
   const ui = getLang();
+  const level = drillLevel();
   mount(
     root,
     h(
       'div',
-      { class: 'screen nm kala sifat' },
+      { class: 'screen nm kala sifat', 'data-level': String(level) },
       topBar('🎨 ' + t('sifat.title'), () => go('')),
       h('p', { class: 'lead' }, t('sifat.lead')),
       levelLine(),
@@ -103,7 +124,7 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
           h(
             'button',
             { class: 'list-item nm-part-item sifat-part-item', type: 'button', 'data-part': p, onclick: () => go(`sifat/ms/${p}`) },
-            h('span', { class: 'li-title' }, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p] + '  '), `${i + 1}. `, h('span', { lang: 'ms' }, SIFAT_PART_MS[p])),
+            h('span', { class: 'li-title' }, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p] + '  '), `${i + 1}. `, h('span', { lang: 'ms' }, SIFAT_PART_MS[p]), PART_EXT[p] && level >= SIFAT_EXT_CHAPTER ? h('span', { class: 'kala-chip kala-chip-ch sifat-ext-chip' }, '📘 + ' + SIFAT_EXT_CHAPTER) : null),
             ui === 'ms' ? null : h('span', { class: 'muted small' }, t('sifat.part.' + p)),
           ),
         ),
@@ -118,18 +139,19 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
 
 function renderPart(root: HTMLElement, go: (r: string) => void, part: SifatPart): void {
   const ui = getLang();
+  const level = drillLevel();
   const hooks = [1, 2].map((n) => h('li', null, t(`sifat.hook.${part}.${n}`)));
   mount(
     root,
     h(
       'div',
-      { class: 'screen nm kala sifat', 'data-part': part },
+      { class: 'screen nm kala sifat', 'data-part': part, 'data-level': String(level) },
       topBar(`${SIFAT_PART_ICON[part]} ${SIFAT_PART_MS[part]}`, () => go('sifat/ms')),
       ui === 'ms' ? null : h('p', { class: 'muted' }, t('sifat.part.' + part)),
-      levelLine(),
-      sifatReadFirst(part),
+      levelLine(part, level),
+      sifatReadFirst(part, true, level),
       button(t('nm.play'), () => playRound(root, go, part), 'btn btn-primary btn-wide nm-play sifat-play'),
-      h('section', { class: 'card-box nm-explore sifat-explore' }, h('h3', null, t('nm.explore')), explorer(part)),
+      h('section', { class: 'card-box nm-explore sifat-explore' }, h('h3', null, t('nm.explore')), explorer(part, level)),
       voiceNote(),
       h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
@@ -141,7 +163,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: SifatPart)
  * temperature, a food and its taste, a face, a choice); the Malay follows at once, standard form first and variants labelled,
  * with a voice button. Every sentence comes from explorerSays() in the core, which the guard reads.
  */
-export function explorer(part: SifatPart): HTMLElement {
+export function explorer(part: SifatPart, level: SifatLevel = drillLevel()): HTMLElement {
   const chip = (label: string | Array<HTMLElement | string | null>, on: boolean, onclick: () => void, cls = '') =>
     h('button', { class: 'btn btn-small kala-chip-btn' + (on ? ' on' : '') + cls, type: 'button', role: 'radio', 'aria-checked': String(on), onclick }, label);
   const group = (labelKey: string, cls: string) => h('div', { class: 'row kala-chips ' + cls, role: 'radiogroup', 'aria-label': t(labelKey) });
@@ -160,9 +182,11 @@ export function explorer(part: SifatPart): HTMLElement {
     const also = said.also.filter((s) => !inBox.has(s.reading.text));
     stage.replaceChildren(sifatPicture(explorerPicture(pick), { names: true, words: true }));
     out.replaceChildren(
+      ...(pick.kind === 'which' ? [h('p', { class: 'small sifat-bab-line' }, bab6())] : []),
       ...(said.ask ? [h('div', { class: 'nm-ms-prompt sifat-ask' }, h('b', { lang: 'ms' }, said.ask.ms), listen(said.ask.ms)), meaningLine(said.ask), h('p', { class: 'sifat-ask-answer' }, h('b', { lang: 'ms' }, said.ask.answer.text), said.ask.answer.variants.map((v) => h('span', { class: 'small muted' }, ' · ', t('nm.label.' + v.label), ': ', h('span', { lang: 'ms' }, v.text))))] : []),
       readingBox(said.main.reading),
       meaningLine(said.main),
+      ...(said.more ?? []).flatMap((m) => [h('div', { class: 'nm-ms-prompt sifat-ask sifat-more' }, h('b', { lang: 'ms' }, m.ms), listen(m.ms)), meaningLine(m)]),
       ...(said.note ? [h('p', { class: 'small kala-note sifat-note', 'data-note': said.note }, t(said.note))] : []),
       ...(also.length ? [h('div', { class: 'sifat-also' }, h('p', { class: 'small kala-pick-label' }, t('sifat.also')), h('ul', { class: 'word-list' }, also.map((s) => h('li', null, h('span', { lang: 'ms' }, s.reading.text), h('span', { class: 'small muted' }, ' = ', meaningOf(s))))))] : []),
     );
@@ -180,7 +204,7 @@ export function explorer(part: SifatPart): HTMLElement {
   };
   const colourChips = (n: string, current: string, set: (c: string) => void) => {
     const g = group('sifat.colour', 'sifat-colours');
-    g.append(...NOUN_COLOURS[n].map((c) => chip([dot(c), h('span', { lang: 'ms' }, colourOf(c).ms), h('span', { class: 'small muted' }, ' ' + colourName(c))], current === c, () => set(c), ' sifat-colour')));
+    g.append(...NOUN_COLOURS[n].map((c) => chip([dot(c), h('span', { lang: 'ms' }, colourOf(c).ms), colourLabel(c) ? h('span', { class: 'small muted' }, ' ' + colourLabel(c)) : null], current === c, () => set(c), ' sifat-colour')));
     return picker('sifat.colour', g);
   };
   const pairChips = (pairs: string[], current: string, set: (p: string) => void) => {
@@ -192,6 +216,11 @@ export function explorer(part: SifatPart): HTMLElement {
     const g = group('sifat.mark', 'sifat-marks');
     g.append(...([0, 1] as const).map((m) => chip(t('sifat.mark.' + m), current === m, () => set(m), ' sifat-mark')));
     return picker('sifat.mark', g);
+  };
+  const whoChips = (current: 'saya' | 'dia', set: (w: 'saya' | 'dia') => void) => {
+    const g = group('sifat.who', 'sifat-whos');
+    g.append(...(['saya', 'dia'] as const).map((w) => chip(ms(w), current === w, () => set(w), ' sifat-who')));
+    return picker('sifat.who', g);
   };
   const modeChips = (modes: Array<[string, boolean, () => void]>) => {
     const g = group('sifat.mode', 'sifat-modes');
@@ -254,33 +283,48 @@ export function explorer(part: SifatPart): HTMLElement {
         }
         break;
       }
-      case 'choice': {
-        const sets = group('sifat.set', 'sifat-sets');
-        sets.append(...YANG_SETS.map((S, i) => chip(ms(`${nounOf(S.noun).ms}: ${S.opts.map((a) => (attrKind(a) === 'colour' ? colourOf(a).ms : a)).join(' / ')}`), p.set === i, () => set({ kind: 'choice', set: i, pick: 0 })(), ' sifat-set')));
-        const S = YANG_SETS[p.set];
-        const which = group('sifat.pick', 'sifat-picks');
-        which.append(...([0, 1] as const).map((k) => chip(['✓ ', h('span', { lang: 'ms' }, attrKind(S.opts[k]) === 'colour' ? colourOf(S.opts[k]).ms : S.opts[k])], p.pick === k, () => set({ ...p, pick: k })(), ' sifat-pick')));
-        rows.push(picker('sifat.set', sets), picker('sifat.pick', which));
+      case 'choice':
+      case 'which': {
+        // «yang» at chapter 5 is the choice; from chapter 6 «Yang mana?» is a second mode (labelled «Bab 6»).
+        if (level >= SIFAT_EXT_CHAPTER) rows.push(modeChips([['yang', p.kind === 'choice', set({ kind: 'choice', set: 2, pick: 0 })], ['mana', p.kind === 'which', set({ kind: 'which', set: 0, pick: 0 })]]));
+        if (p.kind === 'choice') {
+          const sets = group('sifat.set', 'sifat-sets');
+          sets.append(...YANG_SETS.map((S, i) => chip(ms(`${nounOf(S.noun).ms}: ${S.opts.map((a) => (attrKind(a) === 'colour' ? colourOf(a).ms : a)).join(' / ')}`), p.set === i, () => set({ kind: 'choice', set: i, pick: 0 })(), ' sifat-set')));
+          const S = YANG_SETS[p.set];
+          const which = group('sifat.pick', 'sifat-picks');
+          which.append(...([0, 1] as const).map((k) => chip(['✓ ', h('span', { lang: 'ms' }, attrKind(S.opts[k]) === 'colour' ? colourOf(S.opts[k]).ms : S.opts[k])], p.pick === k, () => set({ ...p, pick: k })(), ' sifat-pick')));
+          rows.push(picker('sifat.set', sets), picker('sifat.pick', which));
+        } else {
+          const sets = group('sifat.set', 'sifat-sets sifat-mana-sets');
+          const attrName = (a: string) => (attrKind(a) === 'colour' ? colourOf(a).ms : a);
+          sets.append(...MANA_BASE_SETS.map((S, i) => chip(ms(`${nounOf(S.noun).ms}: ${S.items.map(attrName).join(' / ')}`), p.set === i, () => set({ kind: 'which', set: i, pick: 0 })(), ' sifat-set')));
+          const S = MANA_BASE_SETS[p.set];
+          const which = group('sifat.pick', 'sifat-picks');
+          which.append(...S.items.map((a, k) => chip(['✓ ', h('span', { lang: 'ms' }, attrName(a))], p.pick === k, () => set({ ...p, pick: k })(), ' sifat-pick')));
+          rows.push(picker('sifat.set', sets), picker('sifat.pick', which));
+        }
         break;
       }
       case 'taste':
       case 'feel':
       case 'temp': {
-        rows.push(modeChips([
-          ['taste', p.kind === 'taste', set({ kind: 'taste', food: 'kopi', taste: 'pahit' })],
-          ['feel', p.kind === 'feel', set({ kind: 'feel', feel: 'penat' })],
-          ['temp', p.kind === 'temp', set({ kind: 'temp', noun: 'kopi', t: 'panas' })],
-        ]));
+        if (part === 'rasa')
+          rows.push(modeChips([['taste', p.kind === 'taste', set({ kind: 'taste', food: 'kopi', taste: 'pahit' })], ['temp', p.kind === 'temp', set({ kind: 'temp', noun: 'kopi', t: 'panas' })]]));
+        else if (part === 'perasaan')
+          rows.push(modeChips([['feel', p.kind === 'feel', set({ kind: 'feel', feel: 'penat' })], ['day', p.kind === 'temp', set({ kind: 'temp', noun: 'hari', t: 'panas' })]]));
         if (p.kind === 'taste') {
           rows.push(nounChips(TASTE_FOODS, p.food, (f) => set({ ...p, food: f, taste: FOOD_TASTES[f].drawn.includes(p.taste) ? p.taste : FOOD_TASTES[f].drawn[0] })(), 'sifat-nouns'));
           const tastes = group('sifat.taste', 'sifat-tastes');
           tastes.append(...FOOD_TASTES[p.food].drawn.map((x) => chip(ms(tasteOf(x).ms), p.taste === x, () => set({ ...p, taste: x })(), ' sifat-taste')));
           rows.push(picker('sifat.taste', tastes));
         } else if (p.kind === 'feel') {
+          // «Saya rasa …» (the speaker) or «Dia rasa …» (someone else, an arrow on the face).
+          rows.push(whoChips(p.who ?? 'saya', (w) => set({ kind: 'feel', feel: p.feel, ...(w === 'dia' ? { who: 'dia' as const } : {}) })()));
           const feels = group('sifat.feel', 'sifat-feels');
-          feels.append(...FEELS.map((F) => chip(ms(F.ms), p.feel === F.id, () => set({ kind: 'feel', feel: F.id })(), ' sifat-feel')));
+          feels.append(...FEELS.map((F) => chip(ms(F.ms), p.feel === F.id, () => set({ kind: 'feel', feel: F.id, ...(p.who ? { who: p.who } : {}) })(), ' sifat-feel')));
           rows.push(picker('sifat.feel', feels));
-        } else rows.push(nounChips(TEMP_NOUNS, p.noun, (n) => set({ ...p, noun: n })(), 'sifat-nouns'), tempChips(p.t, (x) => set({ ...p, t: x })()));
+        } else if (part === 'rasa') rows.push(nounChips(DRINK_NOUNS, p.noun, (n) => set({ ...p, noun: n })(), 'sifat-nouns'), tempChips(p.t, (x) => set({ ...p, t: x })()));
+        // perasaan's day: one picture («Hari ini panas.»), nothing to choose.
         break;
       }
     }
@@ -300,7 +344,7 @@ function shownEl(s: SifatShown, big: boolean, o: { words?: boolean } = {}): HTML
 
 /** The instruction for a question. */
 export function promptKey(q: SifatQuestion): string {
-  return 'sifat.q.' + q.dir;
+  return q.prompt ?? 'sifat.q.' + q.dir;
 }
 
 /** What a learner chose, for the mistake log (a picture as a short description). */
@@ -312,8 +356,9 @@ function answerText(o: SifatShown): string {
     case 'pair': return `${o.noun}: ${pairOf(o.pair).poles[o.mark === o.big ? 0 : 1].ms}`;
     case 'temp': return `${o.noun} ${TEMPS[o.t].ms}`;
     case 'taste': return `${nounOf(o.food).ms} ${tasteOf(o.taste).ms}`;
-    case 'face': return feelOf(o.feel).ms;
+    case 'face': return `${o.who === 'dia' ? 'dia' : 'saya'} ${feelOf(o.feel).ms}`;
     case 'choice': return `${nounOf(o.noun).ms} ✓ ${o.opts[o.pick]}`;
+    case 'which': return `${nounOf(o.noun).ms} ✓ ${o.items[o.pick]}`;
   }
 }
 
@@ -324,7 +369,9 @@ function feedbackPicture(q: SifatQuestion): SifatShown | null {
   return q.shown.kind === 'ms' ? null : q.shown;
 }
 
-function namesToggle(onChange: () => void): HTMLElement {
+function namesToggle(onChange: () => void): HTMLElement | null {
+  // The colour-name labels follow the interface language: none in Malay (the Malay name is the answer, so nothing to show).
+  if (getLang() === 'ms') return null;
   const box = h('input', { type: 'checkbox', class: 'sifat-names-toggle' }) as HTMLInputElement;
   box.checked = showNames;
   box.addEventListener('change', () => {
@@ -335,7 +382,8 @@ function namesToggle(onChange: () => void): HTMLElement {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart): void {
-  const qs = round(part, Math.random);
+  const level = drillLevel();
+  const qs = round(part, Math.random, 8, level);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -356,7 +404,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart):
         ...(pic ? [h('div', { class: 'kala-pic sifat-pic sifat-fb-pic' }, sifatPicture(pic, { names: true, words: true }))] : []),
         readingBox(q.reading),
         meaningLine(q.meaning),
-        h('div', { class: 'row' }, button('📖 ' + t('rf.title'), () => openReadFirst(part), 'btn btn-ghost nm-fb-chart sifat-fb-rf'), button(t('nm.next') + ' ›', () => ((i += 1), next()), 'btn btn-primary btn-next nm-next')),
+        h('div', { class: 'row' }, button('📖 ' + t('rf.title'), () => openReadFirst(part, level), 'btn btn-ghost nm-fb-chart sifat-fb-rf'), button(t('nm.next') + ' ›', () => ((i += 1), next()), 'btn btn-primary btn-next nm-next')),
       );
       feedback.querySelector<HTMLButtonElement>('.nm-next')?.focus();
     };
@@ -389,9 +437,9 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart):
       root,
       h(
         'div',
-        { class: 'screen nm nm-round kala kala-round sifat sifat-round', 'data-part': part, 'data-dir': q.dir },
+        { class: 'screen nm nm-round kala kala-round sifat sifat-round', 'data-part': part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
         topBar(`${SIFAT_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part)),
-        h('p', { class: 'instruction' }, t(promptKey(q))),
+        h('p', { class: 'instruction' }, t(promptKey(q)), q.ch === 6 && isTeacherMode() ? [' ', bab6()] : null),
         namesToggle(() => { drawStage(); if (!answered) drawOptions(); }),
         stage,
         body,
@@ -416,7 +464,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart):
         { class: 'screen summary nm kala sifat' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), 'btn btn-primary btn-wide'), button('📖 ' + t('rf.title'), () => openReadFirst(part), 'btn btn-ghost btn-wide'), button(t('sifat.back'), () => go('sifat/ms'), 'btn btn-ghost btn-wide')),
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), 'btn btn-primary btn-wide'), button('📖 ' + t('rf.title'), () => openReadFirst(part, level), 'btn btn-ghost btn-wide'), button(t('sifat.back'), () => go('sifat/ms'), 'btn btn-ghost btn-wide')),
         hanashishou(part),
       ),
     );

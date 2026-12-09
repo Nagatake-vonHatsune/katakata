@@ -192,8 +192,9 @@ function lajuSlides(ids: string[]): Slide[] {
 /** The slides of one class activity. Option and tile orders are fixed here, so Back shows the same slide again. */
 export function buildSlides(src: ClassSource, activity: ClassActivity, level: NumberLevel = 'n10'): Slide[] {
   if (src.kind === 'sifat') {
+    // The class is a teacher's tool: everything is open, so «yang» includes the chapter 6 «Yang mana?» items (labelled «Bab 6»).
     if (activity === 'explore') return [{ kind: 'fexplore', part: src.part }];
-    return activity === 'sifat' ? sifatRound(src.part, Math.random, SIFAT_CLASS_QUESTIONS).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
+    return activity === 'sifat' ? sifatRound(src.part, Math.random, SIFAT_CLASS_QUESTIONS, 6).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'sambung') {
     if (activity === 'explore') return [{ kind: 'sexplore', part: src.part }];
