@@ -383,8 +383,8 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
   // ---------------------------------------------------------------- Level 2 (chapters 8 and 15; Sam, 8 Dec 2026)
   // A chapter 5 learner never sees it; a chapter 8 learner gets warna, saiz and susunan («yang» locked); a chapter 15 learner all
   // four, with the chapter 15 items. Records go to state.sifat2 and mistakes to «sifat:ms2:…». Every new picture type is photographed.
-  const BANNED2 = /\b(nol|persen|enak|tas|sepatu|kemeja|celana|pakai|topi|seluar|rambut|gendut|langsing)\b/i;
-  const LATE15 = /\b(tua|muda|gemuk|kurus|gelap|beg|meja|dompet|lelaki|perempuan|berwarna|memakai|berjalur|zip|poket|tali|mencari|dia)\b/i;
+  const BANNED2 = /\b(nol|persen|enak|tas|sepatu|kemeja|celana|gendut|langsing)\b/i;
+  const LATE15 = /\b(tua|muda|gemuk|kurus|gelap|beg|meja|dompet|lelaki|perempuan|berwarna|memakai|berjalur|zip|poket|tali|mencari|dia|pakai|topi|seluar|rambut|cerah|kotak)\b/i;
   const seen2 = { 8: new Set(), 15: new Set() };
   const collect2 = async (p, level) => {
     for (const t of await p.locator('.sifat [lang="ms"], .sheet [lang="ms"]').allInnerTexts()) seen2[level].add(t);
@@ -608,6 +608,10 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
       const id = (await p.locator('.sifat-stage .sf-pic').getAttribute('data-shown')).match(/"pair":"([a-z0-9]+)"/)[1];
       await stage(`pair-${id}`);
     }
+    // 9 Dec: the noun «kotak» on the chapter 15 big / small pair.
+    await p.locator('.sifat-pair', { hasText: 'kotak' }).click();
+    await p.locator('.sifat-noun', { hasText: /^kotak$/ }).click();
+    await stage('pair-besar15-kotak');
     await p.goto(BASE + '#/sifat/ms/susunan/2');
     await p.waitForSelector('.sifat-stage .sf-pic');
     await p.locator('.sifat-mode-combo').click();
@@ -622,6 +626,16 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await stage('person-perempuan-glasses');
     await p.locator('.sifat-stripes').click();
     await stage('person-perempuan-stripes');
+    // 9 Dec: trousers, a hat and either hair length (Kelas c15 cards seluar, topi, rambut).
+    await p.locator('.sifat-shirts .sifat-colour').first().click();
+    await p.locator('.sifat-trousers .sifat-colour', { hasText: 'hitam' }).first().click();
+    await p.locator('.sifat-hats .sifat-colour', { hasText: 'merah' }).first().click();
+    await stage('person-perempuan-hat-trousers');
+    await p.locator('.sifat-hairlen', { hasText: 'pendek' }).click();
+    await stage('person-perempuan-hair-short');
+    await p.locator('.sifat-sex', { hasText: 'lelaki' }).click();
+    await p.locator('.sifat-hairlen', { hasText: 'panjang' }).click();
+    await stage('person-lelaki-hair-long');
     if (theme === 'light') await shot('pic2-phone-susunan-light', p);
     await p.goto(BASE + '#/sifat/ms/yang/2');
     await p.waitForSelector('.sifat-stage .sf-pic');

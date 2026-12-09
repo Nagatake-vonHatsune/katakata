@@ -150,7 +150,9 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
       const drill = DRILL[p.route];
       if (drill) {
         const part = drill.part(p.arg, p.sub);
-        return { ptr, app, label: [`${drill.icon} ${tt(drill.title)}`, part ? tt(part) : null].filter(Boolean).join(' · ') };
+        // Warna & Saiz Level 2 (`#/sifat/ms/<part>/2`) says so in its label.
+        const level2 = p.route === 'sifat' && p.extra === 1 && (p as { rest?: string[] }).rest?.[0] === '2';
+        return { ptr, app, label: [`${drill.icon} ${tt(drill.title)}`, part ? tt(part) : null, level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
       }
       if (p.route === 'sedia' && p.arg) return { ptr, app, label: [chapter(Number(p.arg)), p.sub === 'x' ? tt('konsep.stage') : null].filter(Boolean).join(' · ') };
       return { ptr, app, label: ptr };
@@ -220,10 +222,11 @@ export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat';
 /** The route a hub lives at, without «#/»: a concept lists the drill when one of its Malay pointers is this route or sits under it. */
 export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms', sifat: 'sifat/ms' };
 /**
- * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling,
- * Sebab & Kalau and Warna & Saiz have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.
+ * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling and
+ * Sebab & Kalau have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.
+ * Warna & Saiz needs none since 9 Dec 2026: its four Level 2 pointers are on describing ms A2 (Sam, Journal 325).
  */
-export const HUB_FALLBACK: Partial<Record<Hub, string[]>> = { banding: ['comparison'], sambung: ['linking'], sifat: ['describing'] };
+export const HUB_FALLBACK: Partial<Record<Hub, string[]>> = { banding: ['comparison'], sambung: ['linking'] };
 
 /** The concepts whose Malay ladders list this drill's route (a pointer equal to it or under it), in list order; the fallback when none does. */
 export function hubConcepts(hub: Hub): Concept[] {
