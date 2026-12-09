@@ -47,7 +47,7 @@ export function parsePointer(ptr) {
   if (ptr === 'GAP') return { kind: 'gap' };
   if (ptr.startsWith('#/')) {
     const [route, arg, sub, ...rest] = ptr.slice(2).split('/');
-    return { kind: 'route', route, arg, sub, extra: rest.length };
+    return { kind: 'route', route, arg, sub, extra: rest.length, rest };
   }
   if (/^[fg]:/.test(ptr)) {
     const r = expandRange(ptr);
@@ -82,7 +82,10 @@ export function resolvePointer(ptr, lang, kk, hs) {
       const wrong = onlyMs();
       if (wrong.length) return wrong;
       const { route, arg, sub } = p;
-      if (p.extra) return bad('too many segments in the route');
+      // Warna & Saiz Level 2 is one more segment: sifat/ms/<part>/2, for a part that has a Level 2.
+      const sifatL2 = route === 'sifat' && p.extra === 1 && p.rest[0] === '2';
+      if (p.extra && !sifatL2) return bad('too many segments in the route');
+      if (sifatL2 && !kk.sifatL2Parts?.has(sub)) return bad(`Warna & Saiz has no Level 2 of "${sub}" (sifat/ms/<part>/2 for ${[...(kk.sifatL2Parts?.keys() ?? [])].join(', ')})`);
       if (!kk.top.has(route)) return bad(`no route "${route}" in src/main.ts`);
       if (route === 'nombor' && !(arg && kk.nomborParts.has(arg) && !sub)) return bad(`Nombor & Masa has no part "${arg}"`);
       if (route === 'sedia' && !(arg && kk.chapters.has(Number(arg)) && (!sub || sub === 'x'))) return bad(`no live Kelas chapter ${arg}${sub ? '/' + sub : ''}`);

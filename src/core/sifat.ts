@@ -31,6 +31,18 @@
 // Every Malay word comes from a closed list below, each with its ledger row (content/ledger/malay-ledger.csv): Kelas core
 // rows placed at chapter 5 or earlier (not «ChN (extension)», not Dunia-only). English and Japanese are drafts
 // (Japanese ja_review: pending).
+//
+// Level 2 (Sam, 8 Dec 2026, Journal 313 to 320): chapters 8 and 15, four parts, each item guarded at its own chapter.
+//   Chapter 8 (Guru c08 examples: «Baju biru ini murah.», «Payung hitam itu besar.», «Pen merah ini dua ringgit.», «Sehelai baju
+//   biru.»): things you buy and carry (baju, kasut, buku, payung, pen) in their colours («Kasut ini hitam.», «Ini baju merah.»),
+//   their sizes and prices («Buku ini tebal.», «Berapa harga kasut ini?»), and colour + size on one thing, the noun first
+//   («Payung hitam ini besar.»). Parts: warna, saiz, susunan.
+//   Chapter 15 (Guru c15 g02 to g08, frames f01 to f05): describing people (lelaki, perempuan: tinggi / pendek, tua / muda,
+//   gemuk / kurus; gemuk only about a picture, never «awak …»), what they wear («Dia memakai baju biru.», «Dia tidak memakai
+//   cermin mata.»), lost things by colour and feature («Beg saya berwarna hitam dan ada tali panjang.»), colour shades
+//   («biru gelap», «biru muda»), «berwarna» («Beg ini berwarna hitam.») and «yang» + a clause («Saya mencari beg yang ada zip.»,
+//   «Yang mana satu? Yang ada zip atau yang tidak ada zip?»). Parts: warna, saiz, susunan and yang (from chapter 15 only).
+// Level 2 takes `level` 8 or 15: 8 is the chapter 8 drill, 15 adds the chapter 15 items. Level 1 output is unchanged.
 
 import { accepted, numberToWords, type Reading, type Rng } from './nombor';
 
@@ -43,10 +55,22 @@ export const SIFAT_CHAPTER = 5;
 
 /** The chapter the extension is placed at (ledger L-0279 «yang mana», Ch6). */
 export const SIFAT_EXT_CHAPTER = 6;
-/** A drill level: 5 is Level 1 as it was merged; 6 adds the chapter 6 extension of the «yang» part. */
-export type SifatLevel = 5 | 6;
+/**
+ * A drill level: 5 is Level 1 as it was merged; 6 adds the chapter 6 extension of the «yang» part. 8 and 15 are Level 2: the
+ * chapter 8 items, and the chapter 8 and 15 items (Level 2 never mixes in Level 1 items; it has its own records).
+ */
+export type SifatLevel = 5 | 6 | 8 | 15;
+/** Level 1 levels and Level 2 levels. */
+export type SifatLevel1 = 5 | 6;
+export type SifatLevel2 = 8 | 15;
 /** The level a learner who has reached `chapter` gets (teacher mode always asks for 6). */
-export const sifatLevel = (chapter: number): SifatLevel => (chapter >= SIFAT_EXT_CHAPTER ? 6 : 5);
+export const sifatLevel = (chapter: number): SifatLevel1 => (chapter >= SIFAT_EXT_CHAPTER ? 6 : 5);
+/** Level 2's chapters. */
+export const SIFAT_L2_CHAPTERS: SifatLevel2[] = [8, 15];
+/** Is a level a Level 2 level? */
+export const isLevel2 = (level: SifatLevel): level is SifatLevel2 => level >= 8;
+/** The Level 2 level a learner at `chapter` gets: null before chapter 8 (Level 2 stays hidden), 8, or 15 from chapter 15. */
+export const sifatLevel2 = (chapter: number): SifatLevel2 | null => (chapter >= 15 ? 15 : chapter >= 8 ? 8 : null);
 
 export type SifatPart = 'warna' | 'saiz' | 'susunan' | 'tidak' | 'yang' | 'rasa' | 'perasaan';
 export const SIFAT_PARTS: SifatPart[] = ['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan'];
@@ -79,6 +103,23 @@ export const PART_SOURCES: Record<SifatPart, { points: string[]; frames: string[
 };
 /** The extra Guru point of a part's chapter 6 extension (checked by the tests). */
 export const PART_SOURCES_EXT: Partial<Record<SifatPart, { points: string[] }>> = { yang: { points: ['ms-c06-g06'] } };
+
+/** Level 2 parts and the chapter each opens at (the others are Level 1 only). */
+export const L2_PART_CHAPTER: Partial<Record<SifatPart, SifatLevel2>> = { warna: 8, saiz: 8, susunan: 8, yang: 15 };
+export const L2_PARTS = SIFAT_PARTS.filter((p) => L2_PART_CHAPTER[p]);
+/** Is Level 2 of a part open at a level? */
+export const l2Open = (part: SifatPart, level: SifatLevel2): boolean => !!L2_PART_CHAPTER[part] && L2_PART_CHAPTER[part]! <= level;
+/**
+ * The Guru grammar points and Kelas frames each Level 2 part drills, per chapter (for the Guru links and the tests). Guru c08's
+ * grammar is counters; its adjective lines are examples («Baju biru ini murah.», «Payung hitam itu besar.»), shown under g02
+ * (number + counter + noun: «sehelai baju biru») and g05 (prices).
+ */
+export const PART_SOURCES_L2: Partial<Record<SifatPart, Partial<Record<SifatLevel2, { points: string[]; frames: string[] }>>>> = {
+  warna: { 8: { points: ['ms-c08-g02'], frames: [] }, 15: { points: ['ms-c15-g04', 'ms-c15-g02'], frames: ['ms-c15-f02', 'ms-c15-f04'] } },
+  saiz: { 8: { points: ['ms-c08-g05'], frames: [] }, 15: { points: ['ms-c15-g07'], frames: [] } },
+  susunan: { 8: { points: ['ms-c08-g02'], frames: [] }, 15: { points: ['ms-c15-g07', 'ms-c15-g08'], frames: ['ms-c15-f03'] } },
+  yang: { 15: { points: ['ms-c15-g03', 'ms-c15-g06'], frames: ['ms-c15-f01', 'ms-c15-f03', 'ms-c15-f05'] } },
+};
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const reading = (text: string, variants: Reading['variants'] = []): Reading => ({ text, variants });
@@ -115,7 +156,7 @@ export const NOUNS: Noun[] = [
   noun('orang', 'orang', 'L-0058', 'person', 'a', '人'),
 ];
 export const nounOf = (id: string): Noun => {
-  const n = NOUNS.find((x) => x.id === id);
+  const n = NOUNS.find((x) => x.id === id) ?? NOUNS2.find((x) => x.id === id);
   if (!n) throw new Error(`no noun ${id}`);
   return n;
 };
@@ -194,6 +235,11 @@ const A = {
   sedikit: adj('sedikit', 'L-0216', 'a little', '少なめで', '少なくないです', '少なめの'),
   mahal: adj('mahal', 'L-0121', 'expensive', '高いです', '高くないです', '高い'),
   murah: adj('murah', 'L-0122', 'cheap', '安いです', '安くないです', '安い'),
+  // Level 2, chapter 15 (Sam, 8 Dec: L-2035 to L-2038).
+  tua: adj('tua', 'L-2035', 'old', '年をとっています', '年をとっていません', '年をとった'),
+  muda: adj('muda', 'L-2036', 'young', '若いです', '若くないです', '若い'),
+  gemuk: adj('gemuk', 'L-2037', 'plump', '太っています', '太っていません', '太った'),
+  kurus: adj('kurus', 'L-2038', 'thin', 'やせています', 'やせていません', 'やせた'),
 };
 
 /**
@@ -207,8 +253,13 @@ export interface Pair {
   poles: [Adj, Adj];
   nouns: string[];
   subj: 'noun' | 'pronoun' | 'phrase';
-  /** What is drawn: one thing in two sizes, on a ruler, buildings, people, a balance, slices side on, roads from above, fill, tags. */
-  pic: 'scale' | 'ruler' | 'building' | 'people' | 'balance' | 'slices' | 'roads' | 'fill' | 'tags';
+  /**
+   * What is drawn: one thing in two sizes, on a ruler, buildings, people, a balance, slices side on, roads from above, fill, tags;
+   * Level 2 adds two books stacked side on (books), a younger and an older person (age), and two builds (build).
+   */
+  pic: 'scale' | 'ruler' | 'building' | 'people' | 'balance' | 'slices' | 'roads' | 'fill' | 'tags' | 'books' | 'age' | 'build';
+  /** Level 2: the chapter the pair is guarded at (8 or 15). */
+  ch?: SifatLevel2;
   /** Chapter 3 measurement (g07): «Berapa panjang …?» and the value of each pole, plus a third value for a wrong answer. */
   measure?: { word: string; unit: 'sentimeter' | 'meter' | 'kilo'; sym: string; values: Record<string, [number, number, number]> };
   /** Prices drawn on the tags (RM), per noun: [mahal, murah]. */
@@ -230,10 +281,173 @@ export const PAIRS: Pair[] = [
   { id: 'harga', poles: [A.mahal, A.murah], nouns: ['jam', 'kopi', 'epal'], subj: 'noun', pic: 'tags', prices: { jam: [2000, 20], kopi: [20, 2], epal: [10, 1] } },
 ];
 export const pairOf = (id: string): Pair => {
-  const p = PAIRS.find((x) => x.id === id);
+  const p = PAIRS.find((x) => x.id === id) ?? PAIRS2.find((x) => x.id === id);
   if (!p) throw new Error(`no pair ${id}`);
   return p;
 };
+// ---------------------------------------------------------------- Level 2 word lists (chapters 8 and 15)
+
+/** A Level 2 thing or person, with the chapter its ledger row is placed at. */
+export interface Noun2 extends Noun { ch: SifatLevel2; person?: boolean }
+const noun2 = (id: string, ledger: string, en: string, article: Noun['article'], ja: string, ch: SifatLevel2, extra: Partial<Noun2> = {}): Noun2 => ({ id, ms: id, ledger: [ledger], en, article, ja, ch, ...extra });
+export const NOUNS2: Noun2[] = [
+  noun2('baju', 'L-0500', 'shirt', 'a', 'シャツ', 8),
+  noun2('kasut', 'L-0371', 'shoes', '', '靴', 8, { plural: true }),
+  noun2('buku', 'L-0487', 'book', 'a', '本', 8),
+  noun2('payung', 'L-0437', 'umbrella', 'an', '傘', 8),
+  noun2('pen', 'L-0366', 'pen', 'a', 'ペン', 8),
+  noun2('beg', 'L-0504', 'bag', 'a', 'かばん', 15),
+  noun2('dompet', 'L-1224', 'wallet', 'a', '財布', 15),
+  noun2('meja', 'L-0567', 'table', 'a', 'テーブル', 15),
+  noun2('lelaki', 'L-1230', 'man', 'a', '男の人', 15, { person: true }),
+  noun2('perempuan', 'L-1231', 'woman', 'a', '女の人', 15, { person: true }),
+];
+const noun2Of = (id: string): Noun2 | undefined => NOUNS2.find((x) => x.id === id);
+/** Is a noun a Level 2 one? */
+export const isNoun2 = (id: string): boolean => !!noun2Of(id);
+/** The chapter a Level 2 noun is placed at. */
+const nounCh = (id: string): SifatLevel2 => noun2Of(id)?.ch ?? 8;
+
+/** The colours each Level 2 thing really comes in (as NOUN_COLOURS: no wrong colour option a thing never has). */
+export const NOUN_COLOURS2: Record<string, string[]> = {
+  baju: ['merah', 'jingga', 'kuning', 'hijau', 'biru', 'ungu', 'merahjambu', 'putih', 'hitam'],
+  kasut: ['hitam', 'putih', 'coklat', 'merah', 'biru'],
+  buku: ['merah', 'jingga', 'kuning', 'hijau', 'biru'],
+  payung: ['hitam', 'merah', 'kuning', 'biru', 'ungu'],
+  pen: ['hitam', 'biru', 'merah'],
+  beg: ['hitam', 'coklat', 'biru', 'merah'],
+  dompet: ['hitam', 'coklat', 'merah'],
+  meja: ['coklat', 'putih', 'hitam'],
+};
+/** The Level 2 things with colours, at a level (chapter 8 things at 8; and the chapter 15 things at 15). */
+export const colourNouns2 = (level: SifatLevel2): string[] => Object.keys(NOUN_COLOURS2).filter((n) => nounCh(n) <= level);
+
+/**
+ * Level 2 pairs. Chapter 8: things you buy and carry (besar / kecil, tebal / nipis on books, a pen on a ruler, prices on tags
+ * as in Guru c08 g05). Chapter 15: a bag and a table (besar / kecil), and people: tinggi / pendek, tua / muda, gemuk / kurus.
+ */
+export const PAIRS2: Pair[] = [
+  { id: 'besar8', poles: [A.besar, A.kecil], nouns: ['baju', 'kasut', 'payung'], subj: 'noun', pic: 'scale', ch: 8 },
+  { id: 'tebal8', poles: [A.tebal, A.nipis], nouns: ['buku'], subj: 'noun', pic: 'books', ch: 8 },
+  { id: 'panjang8', poles: [A.panjang, A.pendek], nouns: ['pen'], subj: 'noun', pic: 'ruler', measure: { word: 'panjang', unit: 'sentimeter', sym: 'cm', values: { pen: [15, 10, 12] } }, ch: 8 },
+  { id: 'harga8', poles: [A.mahal, A.murah], nouns: ['baju', 'kasut', 'buku'], subj: 'noun', pic: 'tags', prices: { baju: [90, 20], kasut: [200, 40], buku: [60, 15] }, ch: 8 },
+  { id: 'besar15', poles: [A.besar, A.kecil], nouns: ['beg', 'meja'], subj: 'noun', pic: 'scale', ch: 15 },
+  { id: 'tinggi15', poles: [A.tinggiP, A.pendekP], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'people', note: 'sifat.note.tinggi', ch: 15 },
+  { id: 'tua15', poles: [A.tua, A.muda], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'age', ch: 15 },
+  { id: 'gemuk15', poles: [A.gemuk, A.kurus], nouns: ['lelaki', 'perempuan'], subj: 'noun', pic: 'build', note: 'sifat.note.gemuk', ch: 15 },
+];
+const pairCh = (id: string): number => PAIRS2.find((P) => P.id === id)?.ch ?? 5;
+/** The Level 2 pairs at a level. */
+export const pairs2 = (level: SifatLevel2): Pair[] => PAIRS2.filter((P) => P.ch! <= level);
+/** Pairs drilled inside a noun phrase at Level 2 («Ini buku tebal.», «Ini kasut mahal.»). gemuk / kurus never: a picture only. */
+const PHRASE_PAIRS2 = ['besar8', 'tebal8', 'harga8', 'besar15'];
+/** Opposite pairs a price question asks about (Guru c08 g05). */
+export const PRICE_PAIR = 'harga8';
+
+/**
+ * Colour + size on one thing (Guru c08: «Payung hitam itu besar.», «Baju biru ini murah.»): two of a thing in two colours, one
+ * big and one small (or one dear and one cheap), the hand on one. `colours[0]` is the big (dear) one.
+ */
+export interface ComboSet { noun: string; pair: 'besar8' | 'harga8' | 'besar15'; colours: [string, string] }
+const COMBO_BASE: ComboSet[] = [
+  { noun: 'payung', pair: 'besar8', colours: ['hitam', 'merah'] },
+  { noun: 'payung', pair: 'besar8', colours: ['kuning', 'biru'] },
+  { noun: 'baju', pair: 'besar8', colours: ['biru', 'putih'] },
+  { noun: 'kasut', pair: 'besar8', colours: ['hitam', 'putih'] },
+  { noun: 'baju', pair: 'harga8', colours: ['merah', 'biru'] },
+  { noun: 'kasut', pair: 'harga8', colours: ['coklat', 'hitam'] },
+  { noun: 'beg', pair: 'besar15', colours: ['hitam', 'coklat'] },
+];
+/** Every combo set in both colour orders (so either colour can be the big one). */
+export const COMBO_SETS: ComboSet[] = COMBO_BASE.flatMap((S) => [S, { ...S, colours: [S.colours[1], S.colours[0]] as [string, string] }]);
+const comboCh = (S: { pair: string }): SifatLevel2 => (pairCh(S.pair) === 15 ? 15 : 8);
+
+/** Colour shades (chapter 15, L-2036 muda and L-2039 gelap): the base colour and its dark and light hues. */
+export const SHADE_BASES: Record<string, { gelap: string; muda: string }> = {
+  biru: { gelap: '#0d47a1', muda: '#90caf9' },
+  hijau: { gelap: '#1b5e20', muda: '#a5d6a7' },
+};
+export type Tone = 'gelap' | 'muda';
+export const SHADE_NOUNS = ['baju', 'beg'];
+export const TONES: Record<Tone, { ms: string; ledger: string; en: string; ja: string }> = {
+  gelap: { ms: 'gelap', ledger: 'L-2039', en: 'dark', ja: '濃い' },
+  muda: { ms: 'muda', ledger: 'L-2036', en: 'light', ja: '薄い' },
+};
+
+/** What a person in a picture wears (chapter 15, «Dia memakai …»; Guru c15 g07). */
+export const SHIRTS = ['biru', 'merah', 'putih', 'hijau', 'kuning', 'hitam'];
+export const SHOES = ['hitam', 'putih', 'coklat'];
+export type Sex = 'lelaki' | 'perempuan';
+/** A worn thing a sentence names: a shirt in a colour, shoes in a colour, glasses, a striped shirt. */
+export type Worn = 'baju' | 'kasut' | 'cermin' | 'jalur';
+
+/** Lost things (chapter 15, frame f04 «Beg itu berwarna hitam dan ada tali panjang.»): a colour and one feature. */
+export type Feature = 'tali' | 'zip' | 'poket';
+export const FEATURES: Record<Feature, { ms: string; ledger: string[]; en: string; ja: string }> = {
+  tali: { ms: 'tali panjang', ledger: ['L-1222', 'L-0146'], en: 'a long strap', ja: '長いひも' },
+  zip: { ms: 'zip', ledger: ['L-1228'], en: 'a zip', ja: 'ファスナー' },
+  poket: { ms: 'poket', ledger: ['L-1223'], en: 'a pocket', ja: 'ポケット' },
+};
+export const LOST: Record<string, { colours: string[]; features: Feature[] }> = {
+  beg: { colours: ['hitam', 'coklat', 'biru', 'merah'], features: ['tali', 'zip', 'poket'] },
+  dompet: { colours: ['hitam', 'coklat', 'merah'], features: ['zip', 'poket'] },
+};
+/** Japanese colour nouns for «黒で», «茶色で» (lost things). */
+const COLOUR_JA_NOUN: Record<string, string> = { hitam: '黒', coklat: '茶色', biru: '青', merah: '赤' };
+
+/**
+ * «yang» + a clause (chapter 15, Guru c15 g03, g06, g08): two of a thing or two people that differ in one way, one ticked. An
+ * attribute is a feature («ada zip»), its absence («tidak ada zip»), a size, a colour («berwarna hitam»), glasses, a height or an
+ * age. gemuk / kurus are never a «yang» choice: pointing someone out by build is blunt (L-2037).
+ */
+export type Attr2 = 'zip' | 'nozip' | 'poket' | 'tali' | 'besar' | 'kecil' | 'hitam' | 'biru' | 'coklat' | 'merah' | 'cermin' | 'nocermin' | 'tinggi' | 'pendek' | 'tua' | 'muda';
+export const ATTR2: Record<Attr2, { ms: string; en: string; pre: boolean; ja: string }> = {
+  zip: { ms: 'ada zip', en: 'with a zip', pre: false, ja: 'ファスナーがある' },
+  nozip: { ms: 'tidak ada zip', en: 'without a zip', pre: false, ja: 'ファスナーがない' },
+  poket: { ms: 'ada poket', en: 'with a pocket', pre: false, ja: 'ポケットがある' },
+  tali: { ms: 'ada tali panjang', en: 'with a long strap', pre: false, ja: '長いひもがある' },
+  besar: { ms: 'besar', en: 'big', pre: true, ja: '大きい' },
+  kecil: { ms: 'kecil', en: 'small', pre: true, ja: '小さい' },
+  hitam: { ms: 'berwarna hitam', en: 'black', pre: true, ja: '黒い' },
+  biru: { ms: 'berwarna biru', en: 'blue', pre: true, ja: '青い' },
+  coklat: { ms: 'berwarna coklat', en: 'brown', pre: true, ja: '茶色の' },
+  merah: { ms: 'berwarna merah', en: 'red', pre: true, ja: '赤い' },
+  cermin: { ms: 'memakai cermin mata', en: 'who wears glasses', pre: false, ja: 'めがねをかけている' },
+  nocermin: { ms: 'tidak memakai cermin mata', en: "who doesn't wear glasses", pre: false, ja: 'めがねをかけていない' },
+  tinggi: { ms: 'tinggi', en: 'tall', pre: true, ja: '背が高い' },
+  pendek: { ms: 'pendek', en: 'short', pre: true, ja: '背が低い' },
+  tua: { ms: 'tua', en: 'old', pre: true, ja: '年をとった' },
+  muda: { ms: 'muda', en: 'young', pre: true, ja: '若い' },
+};
+/** A «yang» set: the thing, its two kinds, and a third kind neither has (the curated third wrong answer). */
+export interface Yang2Set { noun: string; items: [Attr2, Attr2]; third: Attr2 }
+const YANG2_BASE: Yang2Set[] = [
+  { noun: 'beg', items: ['zip', 'nozip'], third: 'poket' },
+  { noun: 'beg', items: ['besar', 'kecil'], third: 'merah' },
+  { noun: 'beg', items: ['hitam', 'biru'], third: 'merah' },
+  { noun: 'beg', items: ['poket', 'tali'], third: 'zip' },
+  { noun: 'dompet', items: ['zip', 'nozip'], third: 'poket' },
+  { noun: 'dompet', items: ['hitam', 'coklat'], third: 'merah' },
+  { noun: 'lelaki', items: ['cermin', 'nocermin'], third: 'tua' },
+  { noun: 'lelaki', items: ['tinggi', 'pendek'], third: 'cermin' },
+  { noun: 'lelaki', items: ['tua', 'muda'], third: 'cermin' },
+  { noun: 'perempuan', items: ['tinggi', 'pendek'], third: 'cermin' },
+  { noun: 'perempuan', items: ['cermin', 'nocermin'], third: 'tua' },
+  { noun: 'perempuan', items: ['tua', 'muda'], third: 'cermin' },
+];
+/** Every «yang» set in both orders (the ticked one is not always on the left). */
+export const YANG2_SETS: Yang2Set[] = YANG2_BASE.flatMap((S) => [S, { ...S, items: [S.items[1], S.items[0]] as [Attr2, Attr2] }]);
+export const YANG2_BASE_SETS = YANG2_BASE;
+const isPerson = (n: string): boolean => !!noun2Of(n)?.person;
+/** The words a Level 2 drill uses beyond the nouns and adjectives (with their ledger rows: Kelas core at 8 or 15 or earlier). */
+export const WORDS2: Record<string, { ledger: string[]; ch: SifatLevel2 }> = {
+  harga: { ledger: ['L-0117'], ch: 8 }, ringgit: { ledger: ['L-0118'], ch: 8 }, dia: { ledger: ['L-0042'], ch: 15 },
+  memakai: { ledger: ['L-1271'], ch: 15 }, berwarna: { ledger: ['L-1272'], ch: 15 }, 'cermin mata': { ledger: ['L-1232'], ch: 15 },
+  berjalur: { ledger: ['L-1221'], ch: 15 }, ada: { ledger: ['L-0057'], ch: 15 }, dan: { ledger: ['L-0055'], ch: 15 },
+  mencari: { ledger: ['L-1133'], ch: 15 }, 'yang mana': { ledger: ['L-0279'], ch: 15 }, satu: { ledger: ['L-0100'], ch: 15 },
+  hilang: { ledger: ['L-1219'], ch: 15 },
+};
+
 /** Pairs whose sentences take «ini» / «itu» (the phrase pair «Ais sedikit» does not). */
 const refsOf = (P: Pair): Array<'ini' | 'itu'> => (P.subj === 'phrase' ? ['ini'] : ['ini', 'itu']);
 
@@ -390,12 +604,22 @@ export type SifatShown =
   | { kind: 'choice'; noun: string; opts: [string, string]; pick: 0 | 1 }
   /** Chapter 6: two or three of a thing in a row (`items` in display order: colours, besar / kecil or panas / sejuk), one ticked. */
   | { kind: 'which'; noun: string; items: string[]; pick: number }
+  /** Level 2, chapter 8: two of a thing in two colours, side 0 big (or dear) in `colours[0]`, the hand on `mark`. */
+  | { kind: 'combo'; noun: string; pair: string; colours: [string, string]; mark: 0 | 1 }
+  /** Level 2, chapter 15: two of a thing in a dark and a light hue of one colour (`dark` is the dark one's side), with swatches. */
+  | { kind: 'shade'; noun: string; base: string; dark: 0 | 1; mark: 0 | 1 }
+  /** Level 2, chapter 15: a person and what they wear (a shirt, plain or striped, shoes, glasses or none). */
+  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean }
+  /** Level 2, chapter 15: a lost thing on a lost-property card, in a colour with one feature. */
+  | { kind: 'lost'; noun: string; colour: string; feature: Feature }
+  /** Level 2, chapter 15: two of a thing (or two people) that differ in one way, one ticked. */
+  | { kind: 'pick2'; noun: string; items: [Attr2, Attr2]; pick: 0 | 1 }
   | { kind: 'ms'; text: string };
 
 /** What a sentence says, whatever its wording. */
 export type Sem =
-  /** «Rumah ini merah.» */
-  | { rel: 'colour'; noun: string; colour: string }
+  /** «Rumah ini merah.»; with `ber` (Level 2, chapter 15): «Beg ini berwarna hitam.» */
+  | { rel: 'colour'; noun: string; colour: string; ber?: boolean }
   /** «Rumah ini besar.», «Rumah itu kecil.», «Ini berat.», «Ais sedikit.»; with `neg`: «Rumah ini tidak besar.» */
   | { rel: 'size'; pair: string; noun: string; pole: Pole; ref: 'ini' | 'itu'; neg?: boolean }
   /** «Kopi ini panas.», «Hari ini panas.»; with `neg`: «Kopi ini tidak panas.» */
@@ -411,7 +635,19 @@ export type Sem =
   /** «Saya rasa penat.», «Dia rasa gembira.» (`who: 'dia'`) */
   | { rel: 'feel'; feel: string; who?: 'dia' }
   /** Chapter 6, the answer to «Yang mana merah?» / «Awak mahu yang mana?»: «Yang merah.» (the ticked one is red) */
-  | { rel: 'which'; noun: string; items: string[]; attr: string };
+  | { rel: 'which'; noun: string; items: string[]; attr: string }
+  /** Level 2, chapter 8: «Payung hitam ini besar.» (the one meant is black and big); `colours` names the picture's two. */
+  | { rel: 'combo'; noun: string; pair: string; colours: [string, string]; colour: string; pole: Pole; ref: 'ini' | 'itu' }
+  /** Level 2, chapter 15: «Baju ini biru gelap.» */
+  | { rel: 'shade'; noun: string; base: string; tone: Tone; ref: 'ini' | 'itu' }
+  /** Level 2, chapter 15: «Dia memakai baju biru.», «Dia memakai kasut putih.», «Dia (tidak) memakai cermin mata.», «Dia memakai baju berjalur.» */
+  | { rel: 'wear'; item: Worn; colour?: string; neg?: boolean }
+  /** Level 2, chapter 15: «Beg saya berwarna hitam dan ada tali panjang.» */
+  | { rel: 'lost'; noun: string; colour: string; feature: Feature }
+  /** Level 2, chapter 15: «Beg yang ada zip.» (the ticked one has a zip); the answer «Yang ada zip.» */
+  | { rel: 'yang2'; noun: string; items: [Attr2, Attr2]; attr: Attr2 }
+  /** Level 2, chapter 15: «Saya mencari beg yang ada zip.» (the one ticked is the one I am looking for) */
+  | { rel: 'seek'; noun: string; items: [Attr2, Attr2]; attr: Attr2 };
 
 export type Claim = Sem;
 
@@ -448,6 +684,41 @@ export function holds(c: Sem, shown: SifatShown): boolean {
     case 'which':
       // «Yang merah.» says the ticked one is red, whatever the thing is.
       return shown.kind === 'which' && shown.items[shown.pick] === c.attr;
+    case 'combo': {
+      if (shown.kind !== 'combo' || shown.noun !== c.noun || shown.pair !== c.pair) return false;
+      const side = c.ref === 'ini' ? shown.mark : ((1 - shown.mark) as 0 | 1);
+      return shown.colours[side] === c.colour && side === c.pole;
+    }
+    case 'shade': {
+      if (shown.kind !== 'shade' || shown.noun !== c.noun || shown.base !== c.base) return false;
+      const side = c.ref === 'ini' ? shown.mark : ((1 - shown.mark) as 0 | 1);
+      return (side === shown.dark ? 'gelap' : 'muda') === c.tone;
+    }
+    case 'wear': {
+      if (shown.kind !== 'person') return false;
+      if (c.item === 'cermin') return !!shown.glasses !== !!c.neg;
+      if (c.item === 'jalur') return !!shown.stripes;
+      if (c.item === 'kasut') return shown.shoes === c.colour;
+      return !shown.stripes && shown.shirt === c.colour;
+    }
+    case 'lost':
+      return shown.kind === 'lost' && shown.noun === c.noun && shown.colour === c.colour && shown.feature === c.feature;
+    case 'yang2':
+    case 'seek':
+      return shown.kind === 'pick2' && shown.noun === c.noun && shown.items[shown.pick] === c.attr;
+  }
+}
+
+/** The chapter a claim belongs to: 5 (or 6, «Yang mana?») for Level 1; 8 or 15 for Level 2. */
+export function claimChapter(c: Claim): number {
+  switch (c.rel) {
+    case 'colour': return isNoun2(c.noun) ? (c.ber ? 15 : nounCh(c.noun)) : 5;
+    case 'size': return pairCh(c.pair);
+    case 'phrase': return c.pair ? pairCh(c.pair) : isNoun2(c.noun) ? nounCh(c.noun) : 5;
+    case 'which': return 6;
+    case 'combo': return comboCh(c);
+    case 'shade': case 'wear': case 'lost': case 'yang2': case 'seek': return 15;
+    default: return 5;
   }
 }
 
@@ -478,6 +749,10 @@ export function formsOf(c: Claim): Forms {
   switch (c.rel) {
     case 'colour': {
       const w = colourWords(c.colour);
+      if (c.ber) {
+        const text = `${subjectMs(c.noun, 'ini')} berwarna ${w.ms}.`;
+        return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [`${subjectMs(c.noun, 'ini')} ${w.ms}.`] };
+      }
       const text = `${subjectMs(c.noun, 'ini')} ${w.ms}.`;
       return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [`Warna ${nounOf(c.noun).ms} ini ${w.ms}.`] };
     }
@@ -527,7 +802,31 @@ export function formsOf(c: Claim): Forms {
       const text = `Yang ${a}.`;
       return { reading: reading(text, withAlt(text, a, attrAlt(c.attr), 'also')), silent: [] };
     }
+    case 'combo': {
+      const w = colourWords(c.colour);
+      const text = `${cap(nounOf(c.noun).ms)} ${w.ms} ${c.ref} ${pairOf(c.pair).poles[c.pole].ms}.`;
+      return { reading: reading(text, withAlt(text, w.ms, w.alt, 'also')), silent: [] };
+    }
+    case 'shade':
+      return { reading: reading(`${cap(nounOf(c.noun).ms)} ${c.ref} ${c.base} ${TONES[c.tone].ms}.`), silent: [] };
+    case 'wear':
+      return { reading: reading(wearMs(c)), silent: [] };
+    case 'lost': {
+      const N = cap(nounOf(c.noun).ms);
+      const F = FEATURES[c.feature].ms;
+      return { reading: reading(`${N} saya berwarna ${colourOf(c.colour).ms} dan ada ${F}.`), silent: [`${N} saya ${colourOf(c.colour).ms} dan ada ${F}.`] };
+    }
+    case 'yang2':
+      return { reading: reading(`${cap(nounOf(c.noun).ms)} yang ${ATTR2[c.attr].ms}.`), silent: [`Yang ${ATTR2[c.attr].ms}.`] };
+    case 'seek':
+      return { reading: reading(`Saya mencari ${nounOf(c.noun).ms} yang ${ATTR2[c.attr].ms}.`), silent: [] };
   }
+}
+/** «Dia memakai baju biru.», «Dia memakai kasut putih.», «Dia memakai cermin mata.», «Dia tidak memakai cermin mata.», «Dia memakai baju berjalur.» */
+function wearMs(c: Extract<Claim, { rel: 'wear' }>): string {
+  if (c.item === 'cermin') return `Dia ${c.neg ? 'tidak ' : ''}memakai cermin mata.`;
+  if (c.item === 'jalur') return 'Dia memakai baju berjalur.';
+  return `Dia memakai ${c.item} ${colourOf(c.colour!).ms}.`;
 }
 export const claimReading = (c: Claim): Reading => formsOf(c).reading;
 /** Every accepted wording of a claim (shown and silent). */
@@ -597,6 +896,38 @@ export function claimMeaning(c: Claim): { en: string; ja: string } {
     }
     case 'which':
       return { en: `The ${attrEn(c.attr)} one.`, ja: `${attrJa(c.attr)}のです。`.replace(/のの/, 'の') };
+    case 'combo': {
+      const N = nounOf(c.noun);
+      const C = colourOf(c.colour);
+      const a = pairOf(c.pair).poles[c.pole];
+      const det = N.plural ? (c.ref === 'ini' ? 'These' : 'Those') : c.ref === 'ini' ? 'This' : 'That';
+      return { en: `${det} ${C.en} ${N.en} ${N.plural ? 'are' : 'is'} ${a.en}.`, ja: `${c.ref === 'ini' ? 'この' : 'あの'}${C.ja.attr}${N.ja}は${a.ja.pred}。` };
+    }
+    case 'shade': {
+      const S = enSubject(c.noun, c.ref);
+      const base = colourOf(c.base);
+      return { en: `${S.s} ${S.be} ${TONES[c.tone].en} ${base.en}.`, ja: `${jaThis(c.noun, c.ref)}${TONES[c.tone].ja}${base.ja.attr.replace(/[いの]$/, '')}です。` };
+    }
+    case 'wear': {
+      if (c.item === 'cermin') return c.neg ? { en: "He or she isn't wearing glasses.", ja: 'あの人はめがねをかけていません。' } : { en: 'He or she is wearing glasses.', ja: 'あの人はめがねをかけています。' };
+      if (c.item === 'jalur') return { en: 'He or she is wearing a striped shirt.', ja: 'あの人はしまのシャツを着ています。' };
+      const C = colourOf(c.colour!);
+      if (c.item === 'kasut') return { en: `He or she is wearing ${C.en} shoes.`, ja: `あの人は${C.ja.attr}靴をはいています。` };
+      return { en: `He or she is wearing ${/^[aeiou]/.test(C.en) ? 'an' : 'a'} ${C.en} shirt.`, ja: `あの人は${C.ja.attr}シャツを着ています。` };
+    }
+    case 'lost': {
+      const N = nounOf(c.noun);
+      const F = FEATURES[c.feature];
+      return { en: `My ${N.en} is ${colourOf(c.colour).en} and has ${F.en}.`, ja: `私の${N.ja}は${COLOUR_JA_NOUN[c.colour]}で、${F.ja}があります。` };
+    }
+    case 'yang2':
+    case 'seek': {
+      const N = nounOf(c.noun);
+      const A2 = ATTR2[c.attr];
+      const np = A2.pre ? `the ${A2.en} ${N.en}` : `the ${N.en} ${A2.en}`;
+      if (c.rel === 'seek') return { en: `I'm looking for ${np}.`, ja: `${A2.ja}${N.ja}を探しています。` };
+      return { en: `${cap(np)}.`, ja: `${A2.ja}${N.ja}。` };
+    }
   }
 }
 
@@ -648,6 +979,7 @@ const PHRASE_PAIRS = ['besar', 'panjang', 'harga'];
 
 /** Every claim a part's questions can be about (its true sentences, each in each wording it shows). `level` 6 adds the chapter 6 «Yang mana?» claims. */
 export function partClaims(part: SifatPart, level: SifatLevel = 5): Claim[] {
+  if (isLevel2(level)) return partClaims2(part, level);
   const out: Claim[] = [];
   switch (part) {
     case 'warna':
@@ -699,7 +1031,8 @@ export function allSentences(level: SifatLevel = 5): FSentence[] {
  * a built sentence is checked against. Only curated combinations: a thing's own colours, tastes and pairs, the other side of
  * the same pair, and the same word about another thing that has it.
  */
-export function claimPool(part: SifatPart, shown: SifatShown): Claim[] {
+export function claimPool(part: SifatPart, shown: SifatShown, level: SifatLevel = 5): Claim[] {
+  if (isL2Shown(shown)) return claimPool2(part, shown, isLevel2(level) ? level : 15);
   const out: Claim[] = [];
   switch (shown.kind) {
     case 'obj':
@@ -766,9 +1099,9 @@ export function claimPool(part: SifatPart, shown: SifatShown): Claim[] {
 }
 
 /** Every wording that says something true of the picture (in the part's own words): what a build may say. */
-export function trueForms(part: SifatPart, shown: SifatShown): Set<string> {
+export function trueForms(part: SifatPart, shown: SifatShown, level: SifatLevel = 5): Set<string> {
   const out = new Set<string>();
-  for (const c of claimPool(part, shown)) if (holds(c, shown)) for (const f of allForms(c)) out.add(normal(f));
+  for (const c of claimPool(part, shown, level)) if (holds(c, shown)) for (const f of allForms(c)) out.add(normal(f));
   return out;
 }
 
@@ -812,15 +1145,33 @@ export function pictureFor(c: Claim): SifatShown {
     case 'taste': return { kind: 'taste', food: c.food, taste: c.taste };
     case 'feel': return c.who === 'dia' ? { kind: 'face', feel: c.feel, who: 'dia' } : { kind: 'face', feel: c.feel };
     case 'which': return { kind: 'which', noun: c.noun, items: c.items, pick: c.items.indexOf(c.attr) };
+    case 'combo': {
+      // Side `pole` carries the claim's colour; the hand is on it for «ini», on the other for «itu».
+      const colours: [string, string] = c.colours[c.pole] === c.colour ? c.colours : [c.colours[1], c.colours[0]];
+      return { kind: 'combo', noun: c.noun, pair: c.pair, colours, mark: c.ref === 'ini' ? c.pole : ((1 - c.pole) as 0 | 1) };
+    }
+    case 'shade': {
+      const side: 0 | 1 = c.tone === 'gelap' ? 0 : 1;
+      return { kind: 'shade', noun: c.noun, base: c.base, dark: 0, mark: c.ref === 'ini' ? side : ((1 - side) as 0 | 1) };
+    }
+    case 'wear': return personFor(c);
+    case 'lost': return { kind: 'lost', noun: c.noun, colour: c.colour, feature: c.feature };
+    case 'yang2':
+    case 'seek': return { kind: 'pick2', noun: c.noun, items: c.items, pick: c.items[0] === c.attr ? 0 : 1 };
   }
 }
 
 /** Is a picture one the drill draws (a curated colour, pair, taste, choice …)? Nothing else is ever offered. */
 export function curatedPicture(s: SifatShown): boolean {
   switch (s.kind) {
-    case 'obj': return colourPlausible(s.noun, s.colour) || (TYPICAL[s.noun] === s.colour && IS_GROUPS.some((g) => g.includes(s.noun)));
+    case 'obj': return colourPlausible(s.noun, s.colour) || (TYPICAL[s.noun] === s.colour && IS_GROUPS.some((g) => g.includes(s.noun))) || !!NOUN_COLOURS2[s.noun]?.includes(s.colour);
     case 'swatch': return COLOURS.some((c) => c.id === s.colour);
-    case 'pair': return PAIRS.some((P) => P.id === s.pair && P.nouns.includes(s.noun));
+    case 'pair': return [...PAIRS, ...PAIRS2].some((P) => P.id === s.pair && P.nouns.includes(s.noun));
+    case 'combo': return COMBO_SETS.some((S) => S.noun === s.noun && S.pair === s.pair && S.colours[0] === s.colours[0] && S.colours[1] === s.colours[1]);
+    case 'shade': return SHADE_NOUNS.includes(s.noun) && !!SHADE_BASES[s.base];
+    case 'person': return SHIRTS.includes(s.shirt) && SHOES.includes(s.shoes) && (s.sex === 'lelaki' || s.sex === 'perempuan');
+    case 'lost': return !!LOST[s.noun]?.colours.includes(s.colour) && LOST[s.noun].features.includes(s.feature);
+    case 'pick2': return YANG2_SETS.some((S) => S.noun === s.noun && S.items[0] === s.items[0] && S.items[1] === s.items[1]);
     case 'temp': return TEMP_NOUNS.includes(s.noun);
     case 'taste': return !!FOOD_TASTES[s.food]?.drawn.includes(s.taste);
     case 'face': return FEELS.some((f) => f.id === s.feel) && (s.who === undefined || s.who === 'dia');
@@ -832,6 +1183,7 @@ export function curatedPicture(s: SifatShown): boolean {
 
 /** Wrong pictures for a claim: the same thing the other way (other colour, other side pointed at, other taste), then another thing. */
 export function wrongPictures(c: Claim, rng: Rng): SifatShown[] {
+  if (claimChapter(c) >= 8) return wrongPictures2(c, rng);
   const out: SifatShown[] = [];
   const add = (s: SifatShown) => {
     if (curatedPicture(s) && !holds(c, s) && !out.some((o) => shownKey(o) === shownKey(s))) out.push(s);
@@ -949,7 +1301,17 @@ export type ExplorerPick =
   | { kind: 'feel'; feel: string; who?: 'dia' }
   | { kind: 'temp'; noun: string; t: Temp }
   /** Chapter 6: set `set` of MANA_BASE with the `pick`th ticked. */
-  | { kind: 'which'; set: number; pick: number };
+  | { kind: 'which'; set: number; pick: number }
+  /** Level 2: combo set `set` of COMBO_SETS, the hand on `mark`. */
+  | { kind: 'combo'; set: number; mark: 0 | 1 }
+  /** Level 2: a dark and a light one, the hand on `mark` (side 0 is the dark one). */
+  | { kind: 'shade'; noun: string; base: string; mark: 0 | 1 }
+  /** Level 2: a person and what they wear. */
+  | { kind: 'person'; sex: Sex; shirt: string; stripes?: boolean; shoes: string; glasses?: boolean }
+  /** Level 2: a lost thing. */
+  | { kind: 'lost'; noun: string; colour: string; feature: Feature }
+  /** Level 2: set `set` of YANG2_BASE_SETS with the `pick`th ticked. */
+  | { kind: 'pick2'; set: number; pick: 0 | 1 };
 
 export function explorerPicture(p: ExplorerPick): SifatShown {
   switch (p.kind) {
@@ -967,6 +1329,16 @@ export function explorerPicture(p: ExplorerPick): SifatShown {
     case 'taste': return { kind: 'taste', food: p.food, taste: p.taste };
     case 'feel': return p.who === 'dia' ? { kind: 'face', feel: p.feel, who: 'dia' } : { kind: 'face', feel: p.feel };
     case 'which': return { kind: 'which', noun: MANA_BASE[p.set].noun, items: MANA_BASE[p.set].items, pick: p.pick };
+    case 'combo': { const S = COMBO_SETS[p.set]; return { kind: 'combo', noun: S.noun, pair: S.pair, colours: S.colours, mark: p.mark }; }
+    case 'shade': return { kind: 'shade', noun: p.noun, base: p.base, dark: 0, mark: p.mark };
+    case 'person': {
+      const out: Extract<SifatShown, { kind: 'person' }> = { kind: 'person', sex: p.sex, shirt: p.shirt, shoes: p.shoes };
+      if (p.stripes) out.stripes = true;
+      if (p.glasses) out.glasses = true;
+      return out;
+    }
+    case 'lost': return { kind: 'lost', noun: p.noun, colour: p.colour, feature: p.feature };
+    case 'pick2': { const S = YANG2_BASE[p.set]; return { kind: 'pick2', noun: S.noun, items: S.items, pick: p.pick }; }
   }
 }
 
@@ -979,7 +1351,8 @@ const colourAnswer = (colour: string): Reading => {
 const measureText = (n: number, unit: string) => `${cap(numberToWords(n))} ${unit}.`;
 
 /** What the explorer says about the picture the learner has set. Pure, so the guard reads every string it can say. */
-export function explorerSays(part: SifatPart, p: ExplorerPick): ExplorerSays {
+export function explorerSays(part: SifatPart, p: ExplorerPick, level: SifatLevel = 5): ExplorerSays {
+  if (isLevel2(level)) return explorerSays2(part, p, level);
   const said = (c: Claim) => claimSentence(c, part);
   switch (p.kind) {
     case 'colour': {
@@ -1087,11 +1460,100 @@ export function explorerSays(part: SifatPart, p: ExplorerPick): ExplorerSays {
         also: [],
       };
     }
+    default:
+      return explorerSays2(part, p, 15);
   }
 }
 
-/** The explorer's starting picture per part (the Guru examples). */
-export function explorerStart(part: SifatPart): ExplorerPick {
+/** The explorer at Level 2: the same shape (a sentence, a question it answers, other true sentences), from the Level 2 lists. */
+export function explorerSays2(part: SifatPart, p: ExplorerPick, level: SifatLevel2): ExplorerSays {
+  const said = (c: Claim) => claimSentence(c, part);
+  const fromEx = (e: Exchange) => ({ ms: e.question.ms, answer: e.answer, en: e.question.en, ja: e.question.ja });
+  switch (p.kind) {
+    case 'colour': {
+      const c: Claim = { rel: 'colour', noun: p.noun, colour: p.colour };
+      const also = [said({ rel: 'phrase', noun: p.noun, colour: p.colour })];
+      if (level >= 15) also.push(said({ rel: 'colour', noun: p.noun, colour: p.colour, ber: true }));
+      return { main: said(c), ask: fromEx(warnaExchange2(p.noun, p.colour, fixedRng())), also };
+    }
+    case 'size': {
+      const P = pairOf(p.pair);
+      const pic = explorerPicture(p) as Extract<SifatShown, { kind: 'pair' }>;
+      const mine = poleAt(pic, 'ini');
+      const c: Claim = { rel: 'size', pair: p.pair, noun: p.noun, pole: mine, ref: 'ini' };
+      const ask = P.measure ? fromEx(measureExchange2(p.noun, p.mark)) : P.id === PRICE_PAIR ? fromEx(priceExchange(p.noun, p.mark)) : ASK_PAIRS15.includes(P.id) ? fromEx(eitherExchange(P.id, p.noun, p.mark)) : undefined;
+      return { main: said(c), ask, note: P.note, also: [said({ rel: 'size', pair: p.pair, noun: p.noun, pole: (1 - mine) as Pole, ref: 'itu' })] };
+    }
+    case 'phrase': {
+      const c: Claim = p.mode === 'colour' ? { rel: 'phrase', noun: p.noun, colour: p.colour } : { rel: 'phrase', noun: p.noun, pair: p.pair, pole: p.pole };
+      const sentence: Claim = p.mode === 'colour' ? { rel: 'colour', noun: p.noun, colour: p.colour! } : { rel: 'size', pair: p.pair!, noun: p.noun, pole: p.pole!, ref: 'ini' };
+      return { main: said(c), note: 'sifat.note.order', also: [said(sentence)] };
+    }
+    case 'combo': {
+      const S = COMBO_SETS[p.set];
+      const other = (1 - p.mark) as Pole;
+      const c: Claim = { rel: 'combo', noun: S.noun, pair: S.pair, colours: S.colours, colour: S.colours[p.mark], pole: p.mark, ref: 'ini' };
+      return {
+        main: said(c),
+        note: 'sifat.note.combo',
+        also: [said({ rel: 'combo', noun: S.noun, pair: S.pair, colours: S.colours, colour: S.colours[other], pole: other, ref: 'itu' })],
+      };
+    }
+    case 'shade': {
+      const side = p.mark;
+      const tone: Tone = side === 0 ? 'gelap' : 'muda';
+      const otherTone: Tone = tone === 'gelap' ? 'muda' : 'gelap';
+      return {
+        main: said({ rel: 'shade', noun: p.noun, base: p.base, tone, ref: 'ini' }),
+        ask: fromEx(shadeExchange(p.noun, p.base, tone)),
+        note: 'sifat.note.shade',
+        also: [said({ rel: 'shade', noun: p.noun, base: p.base, tone: otherTone, ref: 'itu' })],
+      };
+    }
+    case 'person': {
+      const shirt: Claim = p.stripes ? { rel: 'wear', item: 'jalur' } : { rel: 'wear', item: 'baju', colour: p.shirt };
+      const main = said(shirt);
+      return {
+        main,
+        ask: { ms: 'Dia memakai apa?', answer: main.reading, en: 'What is he or she wearing?', ja: 'あの人は何を着ていますか。' },
+        note: 'sifat.note.memakai',
+        also: [said({ rel: 'wear', item: 'kasut', colour: p.shoes }), said(p.glasses ? { rel: 'wear', item: 'cermin' } : { rel: 'wear', item: 'cermin', neg: true })],
+      };
+    }
+    case 'lost': {
+      const N = nounOf(p.noun);
+      return {
+        main: said({ rel: 'lost', noun: p.noun, colour: p.colour, feature: p.feature }),
+        ask: { ms: `Apa warna ${N.ms} itu?`, answer: colourAnswer(p.colour), en: `What colour is that ${N.en}?`, ja: `その${N.ja}は何色ですか。` },
+        note: 'sifat.note.lost',
+        also: [],
+      };
+    }
+    case 'pick2': {
+      const S = YANG2_BASE[p.set];
+      const attr = S.items[p.pick];
+      const e = yang2Exchange(S, p.pick);
+      return {
+        main: said({ rel: 'yang2', noun: S.noun, items: S.items, attr }),
+        ask: fromEx(e),
+        note: isPerson(S.noun) ? 'sifat.note.yang2person' : 'sifat.note.yang2',
+        also: isPerson(S.noun) ? [] : [said({ rel: 'seek', noun: S.noun, items: S.items, attr })],
+      };
+    }
+    default:
+      return { main: said({ rel: 'colour', noun: 'baju', colour: 'biru' }), also: [] };
+  }
+}
+
+/** The explorer's starting picture per part (the Guru examples); Level 2 starts on its own (chapter 8, or 15 for «yang»). */
+export function explorerStart(part: SifatPart, level: SifatLevel = 5): ExplorerPick {
+  if (isLevel2(level))
+    switch (part) {
+      case 'warna': return { kind: 'colour', noun: 'baju', colour: 'biru' };
+      case 'saiz': return { kind: 'size', pair: 'besar8', noun: 'payung', mark: 0 };
+      case 'susunan': return { kind: 'combo', set: 0, mark: 0 };
+      default: return { kind: 'pick2', set: 0, pick: 0 };
+    }
   switch (part) {
     case 'warna': return { kind: 'colour', noun: 'rumah', colour: 'merah' };
     case 'saiz': return { kind: 'size', pair: 'besar', noun: 'rumah', mark: 0 };
@@ -1108,6 +1570,7 @@ export const MANA_BASE_SETS: ManaSet[] = MANA_BASE;
 
 /** Every pick the explorer allows in a part (`level` 6 adds the chapter 6 pictures of «yang»). */
 export function explorerPicks(part: SifatPart, level: SifatLevel = 5): ExplorerPick[] {
+  if (isLevel2(level)) return explorerPicks2(part, level);
   const out: ExplorerPick[] = [];
   switch (part) {
     case 'warna':
@@ -1142,12 +1605,44 @@ export function explorerPicks(part: SifatPart, level: SifatLevel = 5): ExplorerP
   return out;
 }
 
+/** Every Level 2 pick the explorer allows in a part at a level. */
+export function explorerPicks2(part: SifatPart, level: SifatLevel2): ExplorerPick[] {
+  const out: ExplorerPick[] = [];
+  if (!l2Open(part, level)) return out;
+  switch (part) {
+    case 'warna':
+      for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) out.push({ kind: 'colour', noun: n, colour });
+      if (level >= 15) {
+        for (const noun of SHADE_NOUNS) for (const base of Object.keys(SHADE_BASES)) for (const mark of [0, 1] as const) out.push({ kind: 'shade', noun, base, mark });
+        for (const [noun, L] of Object.entries(LOST)) for (const colour of L.colours) for (const feature of L.features) out.push({ kind: 'lost', noun, colour, feature });
+      }
+      break;
+    case 'saiz':
+      for (const P of pairs2(level)) for (const n of P.nouns) for (const mark of [0, 1] as const) out.push({ kind: 'size', pair: P.id, noun: n, mark });
+      break;
+    case 'susunan':
+      for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) out.push({ kind: 'phrase', mode: 'colour', noun: n, colour });
+      for (const id of PHRASE_PAIRS2) if (pairCh(id) <= level) for (const n of pairOf(id).nouns) for (const pole of [0, 1] as Pole[]) out.push({ kind: 'phrase', mode: 'size', noun: n, pair: id, pole });
+      COMBO_SETS.forEach((S, set) => { if (comboCh(S) <= level) for (const mark of [0, 1] as const) out.push({ kind: 'combo', set, mark }); });
+      if (level >= 15)
+        for (const sex of ['lelaki', 'perempuan'] as Sex[]) for (const shirt of [...SHIRTS, 'jalur']) for (const shoes of SHOES) for (const glasses of [false, true])
+          out.push({ kind: 'person', sex, shirt: shirt === 'jalur' ? 'biru' : shirt, ...(shirt === 'jalur' ? { stripes: true } : {}), shoes, ...(glasses ? { glasses: true } : {}) });
+      break;
+    case 'yang':
+      YANG2_BASE.forEach((_, set) => { for (const pick of [0, 1] as const) out.push({ kind: 'pick2', set, pick }); });
+      break;
+  }
+  return out;
+}
+/** The things the Level 2 explorer offers per part, for its chips. */
+export const PHRASE_PAIRS2_IDS = PHRASE_PAIRS2;
+
 /** Every string the explorer can say in a part (for the guard), with the label it carries on screen. */
 export function explorerStrings(part: SifatPart, level: SifatLevel = 5): Array<{ text: string; label?: string }> {
   const out = new Map<string, string | undefined>();
   const r = (x: Reading) => { out.set(x.text, out.get(x.text)); for (const v of x.variants) out.set(v.text, v.label); };
   for (const p of explorerPicks(part, level)) {
-    const e = explorerSays(part, p);
+    const e = explorerSays(part, p, level);
     for (const a of [...(e.ask ? [e.ask] : []), ...(e.more ?? [])]) { out.set(a.ms, undefined); r(a.answer); }
     for (const s of [e.main, ...e.also]) r(s.reading);
   }
@@ -1164,8 +1659,8 @@ export interface Exchange {
   answer: Reading;
   answerMeaning: { en: string; ja: string };
   options: string[];
-  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6». */
-  ch?: 6;
+  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6»; Level 2: 8 or 15. */
+  ch?: 6 | 8 | 15;
 }
 
 /** «Apa warna rumah ini?» → «Merah.»; the wrong answers are other colours the thing really comes in. */
@@ -1373,6 +1868,7 @@ export function manaExchange(c: Extract<Claim, { rel: 'which' }>, rng: Rng): Exc
 
 /** Every exchange the drill can ask (for the guard and the review file); `level` 6 adds the chapter 6 reply. */
 export function allExchanges(level: SifatLevel = 5): Exchange[] {
+  if (isLevel2(level)) return allExchanges2(level);
   const rng = fixedRng();
   const out: Exchange[] = [];
   for (const n of COLOUR_NOUNS) for (const c of NOUN_COLOURS[n]) for (let k = 0; k < 4; k++) out.push(warnaExchange(n, c, rng));
@@ -1426,6 +1922,191 @@ export function randomExchange(part: SifatPart, rng: Rng, ext = false): Exchange
   }
 }
 
+// ---------------------------------------------------------------- Level 2 exchanges
+
+/** «Apa warna kasut ini?» → «Hitam.» (chapter 8 things; chapter 15 things at 15); wrong: other colours the thing comes in. */
+export function warnaExchange2(n: string, colour: string, rng: Rng): Exchange {
+  const N = nounOf(n);
+  const others = shuffled(rng, NOUN_COLOURS2[n].filter((c) => c !== colour)).slice(0, 2);
+  const C = colourOf(colour);
+  return {
+    part: 'warna',
+    ch: nounCh(n),
+    question: { ms: `Apa warna ${N.ms} ini?`, en: `What colour ${N.plural ? 'are these' : 'is this'} ${N.en}?`, ja: `この${N.ja}は何色ですか。` },
+    cue: { kind: 'obj', noun: n, colour, swatch: true },
+    answer: colourAnswer(colour),
+    answerMeaning: { en: `${cap(C.en)}.`, ja: `${C.ja.pred.replace(/いです$/, '').replace(/です$/, '')}です。` },
+    options: [colourAnswer(colour).text, ...others.map((c) => colourAnswer(c).text)],
+  };
+}
+/** «Apa warna baju ini?» on a dark and a light one, the hand on one → «Biru gelap.»; wrong: the other hue, another colour's hue. */
+export function shadeExchange(noun: string, base: string, tone: Tone): Exchange {
+  const cue = pictureFor({ rel: 'shade', noun, base, tone, ref: 'ini' });
+  const N = nounOf(noun);
+  const other: Tone = tone === 'gelap' ? 'muda' : 'gelap';
+  const otherBase = Object.keys(SHADE_BASES).find((b) => b !== base)!;
+  const say = (b: string, t: Tone) => `${cap(b)} ${TONES[t].ms}.`;
+  const C = colourOf(base);
+  return {
+    part: 'warna',
+    ch: 15,
+    question: { ms: `Apa warna ${N.ms} ini?`, en: `What colour is this ${N.en}?`, ja: `この${N.ja}は何色ですか。` },
+    cue,
+    answer: reading(say(base, tone)),
+    answerMeaning: { en: `${cap(TONES[tone].en)} ${C.en}.`, ja: `${TONES[tone].ja}${C.ja.attr.replace(/[いの]$/, '')}です。` },
+    options: [say(base, tone), say(base, other), say(otherBase, tone)],
+  };
+}
+/** The third price a price question offers (neither of the two on the tags). */
+const PRICE_THIRD: Record<string, number> = { baju: 45, kasut: 80, buku: 30 };
+const ringgit = (n: number) => `${cap(numberToWords(n))} ringgit.`;
+/** «Berapa harga buku ini?» → «Lima belas ringgit.» (Guru c08 g05: «Buku ini lima belas ringgit.»); wrong: the other price, a third. */
+export function priceExchange(n: string, mark: 0 | 1): Exchange {
+  const P = pairOf(PRICE_PAIR);
+  const cue: SifatShown = { kind: 'pair', pair: PRICE_PAIR, noun: n, big: 0, mark };
+  const [hi, lo] = P.prices![n];
+  const right = mark === 0 ? hi : lo;
+  const N = nounOf(n);
+  return {
+    part: 'saiz',
+    ch: 8,
+    question: { ms: `Berapa harga ${N.ms} ini?`, en: `How much ${N.plural ? 'are these' : 'is this'} ${N.en}?`, ja: `この${N.ja}はいくらですか。` },
+    cue,
+    answer: reading(ringgit(right)),
+    answerMeaning: { en: `${right} ringgit.`, ja: `${right}リンギットです。` },
+    options: [ringgit(right), ringgit(mark === 0 ? lo : hi), ringgit(PRICE_THIRD[n])],
+  };
+}
+/** «Berapa panjang pen ini?» → «Lima belas sentimeter.» (chapter 3 measures on a chapter 8 thing). */
+export function measureExchange2(n: string, mark: 0 | 1): Exchange {
+  return { ...measureExchange('panjang8', n, mark), ch: 8 };
+}
+/**
+ * «Lelaki ini tua atau muda?» → «Lelaki ini muda.» (chapter 15 people; also height, and a bag's or a table's size); wrong: the
+ * other word, and the same word about the other one («Lelaki itu muda.»: that one is old). Never gemuk / kurus: a question about
+ * someone's build is blunt (L-2037), so build is only ever said about a picture, not asked.
+ */
+export const ASK_PAIRS15 = ['tua15', 'tinggi15', 'besar15'];
+export function eitherExchange(pairId: string, n: string, mark: 0 | 1): Exchange {
+  const P = pairOf(pairId);
+  const cue: SifatShown = { kind: 'pair', pair: pairId, noun: n, big: 0, mark };
+  const pole = poleAt(cue as Extract<SifatShown, { kind: 'pair' }>, 'ini');
+  const right: Claim = { rel: 'size', pair: pairId, noun: n, pole, ref: 'ini' };
+  const N = nounOf(n);
+  const [a, b] = P.poles;
+  const r = claimReading(right);
+  return {
+    part: 'saiz',
+    ch: 15,
+    question: { ms: `${cap(N.ms)} ini ${a.ms} atau ${b.ms}?`, en: `Is this ${N.en} ${a.en} or ${b.en}?`, ja: `この${N.ja}は${a.ja.pred.replace(/。$/, '')}か、${b.ja.pred}か。` },
+    cue,
+    answer: r,
+    answerMeaning: claimMeaning(right),
+    options: [r.text, claimReading({ ...right, pole: (1 - pole) as Pole }).text, claimReading({ ...right, ref: 'itu' }).text],
+  };
+}
+/** «Apa ini?» → «Ini kasut hitam.» (Level 2 things); wrong: the thing in another colour, another thing in this colour. */
+export function apaIniExchange2(c: Extract<Claim, { rel: 'phrase' }>, rng: Rng, level: SifatLevel2): Exchange {
+  const cue = pictureFor(c);
+  const right = claimReading(c);
+  const wrong: string[] = [];
+  const pool = shuffled(rng, claimPool('susunan', cue, level).filter((d) => !holds(d, cue)));
+  const sameNoun = pool.filter((d) => d.rel === 'phrase' && d.noun === c.noun);
+  const other = pool.filter((d) => d.rel === 'phrase' && d.noun !== c.noun);
+  for (const d of [...sameNoun.slice(0, 1), ...other.slice(0, 1), ...sameNoun.slice(1), ...other.slice(1)]) {
+    const t = claimReading(d).text;
+    if (!wrong.includes(t) && wrong.length < 2) wrong.push(t);
+  }
+  return { part: 'susunan', ch: claimChapter(c) === 15 ? 15 : 8, question: { ms: 'Apa ini?', en: 'What is this?', ja: 'これは何ですか。' }, cue, answer: right, answerMeaning: claimMeaning(c), options: [right.text, ...wrong] };
+}
+/** «Dia memakai apa?» → «Dia memakai baju biru.» (chapter 15); wrong: the same thing in colours the picture does not show. */
+export function wearExchange(c: Extract<Claim, { rel: 'wear' }>, rng: Rng): Exchange {
+  const cue = pictureFor(c);
+  const r = claimReading(c);
+  const same = shuffled(rng, wearClaims().filter((d) => d.rel === 'wear' && d.item === c.item && !d.neg && !holds(d, cue)));
+  const rest = shuffled(rng, wearClaims().filter((d) => d.rel === 'wear' && d.item !== c.item && d.item !== 'cermin' && !holds(d, cue)));
+  const wrong = [...same, ...rest].slice(0, 2).map((d) => claimReading(d).text);
+  return { part: 'susunan', ch: 15, question: { ms: 'Dia memakai apa?', en: 'What is he or she wearing?', ja: 'あの人は何を着ていますか。' }, cue, answer: r, answerMeaning: claimMeaning(c), options: [r.text, ...wrong] };
+}
+/** The things a «memakai» reply can ask about (a shirt or shoes in a colour, a striped shirt; glasses are a «yang» choice). */
+export const WEAR_ASK = (): Array<Extract<Claim, { rel: 'wear' }>> => wearClaims().filter((c): c is Extract<Claim, { rel: 'wear' }> => c.rel === 'wear' && c.item !== 'cermin');
+/**
+ * «Yang mana satu? Yang ada zip atau yang tidak ada zip?» → «Yang ada zip.» (Guru c15 f05); people and sizes: «Perempuan yang mana?
+ * Yang tinggi atau yang pendek?» (Guru c15). Wrong: the other one, and a kind neither has (the set's `third`).
+ */
+export function yang2Question(S: { noun: string; items: [Attr2, Attr2] }): { ms: string; en: string; ja: string } {
+  const N = nounOf(S.noun);
+  const [a, b] = S.items.map((x) => ATTR2[x]);
+  const lead = S.items.includes('zip') ? 'Yang mana satu?' : `${cap(N.ms)} yang mana?`;
+  const enOne = (x: (typeof ATTR2)[Attr2]) => (x.pre ? `the ${x.en} one` : `the one ${x.en}`);
+  const zip = S.items.includes('zip');
+  return {
+    ms: `${lead} Yang ${a.ms} atau yang ${b.ms}?`,
+    en: `Which ${zip ? 'one' : N.en}? ${cap(enOne(a))} or ${enOne(b)}?`,
+    ja: `${zip ? 'どれ' : 'どの' + N.ja}ですか。${a.ja}ほうですか、${b.ja}ほうですか。`,
+  };
+}
+export function yang2Exchange(S: Yang2Set, p: 0 | 1): Exchange {
+  const attr = S.items[p];
+  const A2 = ATTR2[attr];
+  const say = (x: Attr2) => `Yang ${ATTR2[x].ms}.`;
+  return {
+    part: 'yang',
+    ch: 15,
+    question: yang2Question(S),
+    cue: { kind: 'pick2', noun: S.noun, items: S.items, pick: p },
+    answer: reading(say(attr)),
+    answerMeaning: { en: A2.pre ? `The ${A2.en} one.` : `The one ${A2.en}.`, ja: `${A2.ja}ほうです。` },
+    options: [say(attr), say(S.items[1 - p]), say(S.third)],
+  };
+}
+
+/** Every Level 2 exchange at a level (for the guard and the review file). */
+export function allExchanges2(level: SifatLevel2): Exchange[] {
+  const rng = fixedRng();
+  const out: Exchange[] = [];
+  for (const n of colourNouns2(level)) for (const c of NOUN_COLOURS2[n]) for (let k = 0; k < 3; k++) out.push(warnaExchange2(n, c, rng));
+  for (const n of pairOf(PRICE_PAIR).nouns) for (const m of [0, 1] as const) out.push(priceExchange(n, m));
+  for (const m of [0, 1] as const) out.push(measureExchange2('pen', m));
+  for (const c of partClaims2('susunan', level)) if (c.rel === 'phrase') for (let k = 0; k < 3; k++) out.push(apaIniExchange2(c, rng, level));
+  if (level >= 15) {
+    for (const n of SHADE_NOUNS) for (const b of Object.keys(SHADE_BASES)) for (const t of ['gelap', 'muda'] as Tone[]) out.push(shadeExchange(n, b, t));
+    for (const id of ASK_PAIRS15) for (const n of pairOf(id).nouns) for (const m of [0, 1] as const) out.push(eitherExchange(id, n, m));
+    for (const c of WEAR_ASK()) for (let k = 0; k < 3; k++) out.push(wearExchange(c, rng));
+    for (const S of YANG2_SETS) for (const p of [0, 1] as const) out.push(yang2Exchange(S, p));
+  }
+  return out.filter((e) => e.ch! <= level);
+}
+
+/** A Level 2 reply question of a part (of chapter `ch` when given). */
+export function randomExchange2(part: SifatPart, rng: Rng, level: SifatLevel2, ch?: SifatLevel2): Exchange {
+  const late = ch ? ch === 15 : level >= 15 && rng() < 0.5;
+  switch (part) {
+    case 'warna': {
+      if (late && rng() < 0.5) return shadeExchange(pick(rng, SHADE_NOUNS), pick(rng, Object.keys(SHADE_BASES)), rng() < 0.5 ? 'gelap' : 'muda');
+      const nouns = colourNouns2(level).filter((n) => (late ? nounCh(n) === 15 : nounCh(n) === 8));
+      const n = pick(rng, nouns);
+      return warnaExchange2(n, pick(rng, NOUN_COLOURS2[n]), rng);
+    }
+    case 'saiz': {
+      if (late) {
+        const id = pick(rng, ASK_PAIRS15);
+        return eitherExchange(id, pick(rng, pairOf(id).nouns), rng() < 0.5 ? 0 : 1);
+      }
+      if (rng() < 0.75) return priceExchange(pick(rng, pairOf(PRICE_PAIR).nouns), rng() < 0.5 ? 0 : 1);
+      return measureExchange2('pen', rng() < 0.5 ? 0 : 1);
+    }
+    case 'susunan': {
+      if (late && rng() < 0.6) return wearExchange(pick(rng, WEAR_ASK()), rng);
+      const cs = partClaims2('susunan', level).filter((c): c is Extract<Claim, { rel: 'phrase' }> => c.rel === 'phrase' && (claimChapter(c) === 15) === late);
+      return apaIniExchange2(pick(rng, cs.length ? cs : partClaims2('susunan', 8).filter((c): c is Extract<Claim, { rel: 'phrase' }> => c.rel === 'phrase')), rng, level);
+    }
+    case 'yang':
+    default:
+      return yang2Exchange(pick(rng, YANG2_SETS), rng() < 0.5 ? 0 : 1);
+  }
+}
+
 // ---------------------------------------------------------------- questions
 
 export interface SifatQuestion {
@@ -1447,14 +2128,14 @@ export interface SifatQuestion {
   tilesAnswer?: string[];
   /** build: every wording true of the picture (normalised): a build is right when it says any of them. */
   accept?: string[];
-  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6». */
-  ch?: 6;
+  /** 6 for a chapter 6 item («Yang mana?»): the class shows it labelled «Bab 6». Level 2 items carry 8 or 15 («Bab 8», «Bab 15»). */
+  ch?: 6 | 8 | 15;
   /** An i18n key for the instruction when it is not `sifat.q.<dir>` (the chapter 6 questions). */
   prompt?: string;
 }
 
 /** Phrases that stay one tile in a build. */
-export const TILE_CHUNKS: string[] = ['merah jambu', 'hari ini'];
+export const TILE_CHUNKS: string[] = ['merah jambu', 'hari ini', 'cermin mata'];
 
 /** The tiles of a sentence: words, but a chunk («merah jambu», «hari ini») is one tile. */
 export function tilesOf(text: string): string[] {
@@ -1480,11 +2161,13 @@ export function tilesOf(text: string): string[] {
 /** Opposites and look-alikes a decoy tile swaps in. */
 function swapsFor(w: string): string[] {
   const out: string[] = [];
-  for (const P of PAIRS) {
+  // Level 2 pairs come after Level 1's, so a Level 1 word gets the same swaps in the same order as before (tua, muda, gemuk and
+  // kurus are new).
+  for (const P of [...PAIRS, ...PAIRS2]) {
     if (P.poles[0].ms === w) out.push(P.poles[1].ms);
     if (P.poles[1].ms === w) out.push(P.poles[0].ms);
   }
-  const sw: Record<string, string[]> = { ini: ['itu'], itu: ['ini'], tidak: ['bukan'], bukan: ['tidak'], panas: ['sejuk'], sejuk: ['panas'], mahu: ['rasa'], rasa: ['mahu'] };
+  const sw: Record<string, string[]> = { ini: ['itu'], itu: ['ini'], tidak: ['bukan'], bukan: ['tidak'], panas: ['sejuk'], sejuk: ['panas'], mahu: ['rasa'], rasa: ['mahu'], gelap: ['muda'], ada: ['tidak'], zip: ['poket'], poket: ['zip'] };
   out.push(...(sw[w] ?? []));
   if (COLOURS.some((c) => c.ms === w)) out.push(...COLOURS.filter((c) => c.ms !== w).map((c) => c.ms).slice(0, 2));
   if (TASTES.some((t) => t.ms === w)) out.push(...TASTES.filter((t) => t.ms !== w).map((t) => t.ms));
@@ -1511,12 +2194,18 @@ const PART_FILLERS: Record<SifatPart, string[]> = {
   warna: ['itu', 'yang'], saiz: ['tidak', 'yang'], susunan: ['yang', 'itu'], tidak: ['bukan', 'tidak', 'ya'], yang: ['itu', 'atau'], rasa: ['tidak', 'mahu'], perasaan: ['tidak', 'mahu'],
 };
 
-function buildQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
+/** The «Bab N» a question carries: 6 for «Yang mana?», 8 or 15 for a Level 2 item, none for chapter 5. */
+const chOf = (c: Claim): { ch?: 6 | 8 | 15 } => {
+  const n = claimChapter(c);
+  return n === 6 || n === 8 || n === 15 ? { ch: n } : {};
+};
+
+function buildQ(s: FSentence, shown: SifatShown, rng: Rng, level: SifatLevel = 5): SifatQuestion {
   const w = tilesOf(s.reading.text);
   return {
-    part: s.part, dir: 'build', shown, options: [], answer: -1, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...(s.claim.rel === 'which' ? { ch: 6 as const } : {}),
+    part: s.part, dir: 'build', shown, options: [], answer: -1, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...chOf(s.claim),
     blocks: shuffled(rng, [...w, ...decoysFor(s.part, w, rng)]), tilesAnswer: w,
-    accept: [...new Set([...trueForms(s.part, shown), ...accepted(s.reading).map(normal)])],
+    accept: [...new Set([...trueForms(s.part, shown, level), ...accepted(s.reading).map(normal)])],
   };
 }
 
@@ -1547,10 +2236,12 @@ const meaningKey = (d: Claim) => JSON.stringify(d);
  * The wrong sentences tried first for a claim, best first: the same thing with the other pole, colour or taste (or «itu» for
  * «ini»), then the same word about another thing. Every one makes sense and is false of the picture.
  */
-function rivalClaims(c: Claim, part: SifatPart, shown: SifatShown, rng: Rng): Claim[] {
+function rivalClaims(c: Claim, part: SifatPart, shown: SifatShown, rng: Rng, level: SifatLevel = 5): Claim[] {
   const negOf = (x: Claim) => !!(x as { neg?: boolean }).neg;
-  const pool = claimPool(part, shown).filter((d) => !holds(d, shown) && d.rel === c.rel && negOf(d) === negOf(c));
-  const thing = (d: Claim): string => ('noun' in d ? d.noun : 'food' in d ? d.food : 'is' in d ? d.is : '');
+  // Level 2: «berwarna» against «berwarna» (a chapter 15 wording is never a chapter 8 item's wrong option).
+  const berOf = (x: Claim) => !!(x as { ber?: boolean }).ber;
+  const pool = claimPool(part, shown, level).filter((d) => !holds(d, shown) && d.rel === c.rel && negOf(d) === negOf(c) && berOf(d) === berOf(c));
+  const thing = (d: Claim): string => ('noun' in d ? d.noun : 'food' in d ? d.food : 'is' in d ? d.is : 'item' in d ? d.item : '');
   // A «yang» choice: the other kind in the picture first («yang merah» when «yang biru» is ticked).
   const inPicture = (d: Claim) => (d.rel === 'want' && shown.kind === 'choice' && shown.opts.includes(d.attr) ? 0 : 1);
   const same = pool.filter((d) => thing(d) === thing(c));
@@ -1561,17 +2252,17 @@ function rivalClaims(c: Claim, part: SifatPart, shown: SifatShown, rng: Rng): Cl
   return out;
 }
 
-function readQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
-  const ok = trueForms(s.part, shown);
+function readQ(s: FSentence, shown: SifatShown, rng: Rng, level: SifatLevel = 5): SifatQuestion {
+  const ok = trueForms(s.part, shown, level);
   const texts: string[] = [];
-  for (const d of rivalClaims(s.claim, s.part, shown, rng)) {
+  for (const d of rivalClaims(s.claim, s.part, shown, rng, level)) {
     const r = claimReading(d);
     if (accepted(r).some((x) => ok.has(normal(x))) || texts.includes(r.text) || r.text === s.reading.text) continue;
     texts.push(r.text);
     if (texts.length === 3) break;
   }
   const { options, answer } = choose(rng, { kind: 'ms', text: s.reading.text }, texts.map((text) => ({ kind: 'ms', text })));
-  return { part: s.part, dir: 'read', shown, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...(s.claim.rel === 'which' ? { ch: 6 as const, prompt: 'sifat.q.manaread' } : {}) };
+  return { part: s.part, dir: 'read', shown, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim, ...chOf(s.claim), ...(s.claim.rel === 'which' ? { prompt: 'sifat.q.manaread' } : {}) };
 }
 
 function pickQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
@@ -1580,7 +2271,7 @@ function pickQ(s: FSentence, shown: SifatShown, rng: Rng): SifatQuestion {
   const which = s.claim.rel === 'which';
   return {
     part: s.part, dir: 'pick', shown: { kind: 'ms', text: which ? claimAsk(s.claim as Extract<Claim, { rel: 'which' }>).ms : s.reading.text }, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja }, claim: s.claim,
-    ...(which ? { ch: 6 as const, prompt: 'sifat.q.manapick' } : {}),
+    ...chOf(s.claim), ...(which ? { prompt: 'sifat.q.manapick' } : {}),
   };
 }
 
@@ -1619,7 +2310,7 @@ export function claimsFor(part: SifatPart, dir: 'read' | 'pick' | 'build', level
     usable.set(key, partClaims(part, level).filter((c) => {
       if (dir === 'build') return true;
       try {
-        sentenceQuestion(claimSentence(c, part), dir, fixedRng());
+        sentenceQuestion(claimSentence(c, part), dir, fixedRng(), level);
         return true;
       } catch {
         return false;
@@ -1630,10 +2321,10 @@ export function claimsFor(part: SifatPart, dir: 'read' | 'pick' | 'build', level
 }
 
 /** A read, pick or build question about one sentence (its own picture). */
-export function sentenceQuestion(s: FSentence, dir: 'read' | 'pick' | 'build', rng: Rng = Math.random): SifatQuestion {
+export function sentenceQuestion(s: FSentence, dir: 'read' | 'pick' | 'build', rng: Rng = Math.random, level: SifatLevel = 5): SifatQuestion {
   const shown = pictureFor(s.claim);
-  if (dir === 'build') return buildQ(s, shown, rng);
-  return dir === 'pick' ? pickQ(s, shown, rng) : readQ(s, shown, rng);
+  if (dir === 'build') return buildQ(s, shown, rng, level);
+  return dir === 'pick' ? pickQ(s, shown, rng) : readQ(s, shown, rng, level);
 }
 
 /** The directions of a round of 8; «Rumah merah» (word order) builds more. */
@@ -1651,12 +2342,42 @@ const EXT_SLOTS = [4, 5, 6];
 
 /** One round of a part: 8 questions. At `level` 6 the «yang» part mixes in the chapter 6 items; every other round is as at chapter 5. */
 export function round(part: SifatPart, rng: Rng = Math.random, size = 8, level: SifatLevel = 5): SifatQuestion[] {
+  if (isLevel2(level)) return round2(part, rng, size, level);
   const out: SifatQuestion[] = [];
   const seen = new Set<string>();
   const dirs = ROUND_DIRS[part];
   for (let i = 0; out.length < size && i < size * 10; i++) {
     const slot = out.length % dirs.length;
     const q = question(part, dirs[slot], rng, level >= SIFAT_EXT_CHAPTER && !!PART_EXT[part] && EXT_SLOTS.includes(slot));
+    const k = `${q.dir}|${q.reading.text}|${q.shown.kind === 'ms' ? q.shown.text : ''}`;
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(q);
+  }
+  return out;
+}
+
+/** At level 15 the parts that open at chapter 8 give these slots to chapter 15 items (half the round). */
+const L2_15_SLOTS = [1, 3, 4, 6];
+
+/** One Level 2 question of a part; `ch` asks for an item of that chapter only. */
+export function question2(part: SifatPart, dir: SifatQuestion['dir'], rng: Rng, level: SifatLevel2, ch?: SifatLevel2): SifatQuestion {
+  if (dir === 'reply') return replyQ(randomExchange2(part, rng, level, ch), rng);
+  const pool = claimsFor(part, dir, level).filter((c) => !ch || claimChapter(c) === ch);
+  return sentenceQuestion(claimSentence(pick(rng, pool), part), dir, rng, level);
+}
+
+/** One Level 2 round of a part: 8 questions; at 15 half of them are chapter 15 items (all of them for «yang»). */
+export function round2(part: SifatPart, rng: Rng = Math.random, size = 8, level: SifatLevel2 = 15): SifatQuestion[] {
+  if (!l2Open(part, level)) return [];
+  const out: SifatQuestion[] = [];
+  const seen = new Set<string>();
+  const dirs = ROUND_DIRS[part];
+  const opens = L2_PART_CHAPTER[part]!;
+  for (let i = 0; out.length < size && i < size * 10; i++) {
+    const slot = out.length % dirs.length;
+    const ch: SifatLevel2 = level === 15 && (opens === 15 || L2_15_SLOTS.includes(slot)) ? 15 : 8;
+    const q = question2(part, dirs[slot], rng, level, ch);
     const k = `${q.dir}|${q.reading.text}|${q.shown.kind === 'ms' ? q.shown.text : ''}`;
     if (seen.has(k)) continue;
     seen.add(k);
@@ -1677,7 +2398,8 @@ export function questionStrings(q: SifatQuestion): string[] {
 /** The mistake-log item ID of a question: one per part and right answer. */
 export function sifatItem(q: SifatQuestion): string {
   const ask = q.dir === 'reply' && q.shown.kind === 'ms' ? `${q.shown.text} → ` : '';
-  return `sifat:ms:${q.part}:${ask}${q.reading.text}`;
+  // Level 2 items have their own IDs (sifat:ms2:…), so the two levels' mistakes never merge.
+  return `sifat:${q.ch === 8 || q.ch === 15 ? 'ms2' : 'ms'}:${q.part}:${ask}${q.reading.text}`;
 }
 
 /** Every decoy tile a part can show (for the guard). */
@@ -1700,6 +2422,204 @@ export function fixedRng(): Rng {
   };
 }
 
+// ---------------------------------------------------------------- Level 2: claims, pools, pictures
+
+/** Is a picture a Level 2 one (a new kind, or a Level 2 thing or pair)? */
+export function isL2Shown(s: SifatShown): boolean {
+  switch (s.kind) {
+    case 'combo': case 'shade': case 'person': case 'lost': case 'pick2': return true;
+    case 'obj': return isNoun2(s.noun);
+    case 'pair': return pairCh(s.pair) >= 8;
+    default: return false;
+  }
+}
+
+/** The person a «memakai» claim is about: a plain picture with the thing worn as the claim says (and nothing that makes it ambiguous). */
+function personFor(c: Extract<Claim, { rel: 'wear' }>): Extract<SifatShown, { kind: 'person' }> {
+  const p: Extract<SifatShown, { kind: 'person' }> = { kind: 'person', sex: 'lelaki', shirt: 'putih', shoes: 'hitam' };
+  if (c.item === 'baju') { p.shirt = c.colour!; if (['merah', 'kuning', 'hijau'].includes(c.colour!)) p.sex = 'perempuan'; }
+  if (c.item === 'kasut') { p.shoes = c.colour!; p.shirt = 'biru'; if (c.colour === 'coklat') p.sex = 'perempuan'; }
+  if (c.item === 'jalur') { p.stripes = true; p.sex = 'perempuan'; p.shirt = 'biru'; }
+  if (c.item === 'cermin') { p.shirt = 'hijau'; if (!c.neg) p.glasses = true; else p.sex = 'perempuan'; }
+  return p;
+}
+
+/** Every «memakai» claim (chapter 15). */
+export function wearClaims(): Claim[] {
+  return [
+    ...SHIRTS.map((colour): Claim => ({ rel: 'wear', item: 'baju', colour })),
+    ...SHOES.map((colour): Claim => ({ rel: 'wear', item: 'kasut', colour })),
+    { rel: 'wear', item: 'cermin' }, { rel: 'wear', item: 'cermin', neg: true }, { rel: 'wear', item: 'jalur' },
+  ];
+}
+const comboClaims = (S: ComboSet): Claim[] =>
+  ([0, 1] as Pole[]).flatMap((pole) => (['ini', 'itu'] as const).map((ref): Claim => ({ rel: 'combo', noun: S.noun, pair: S.pair, colours: S.colours, colour: S.colours[pole], pole, ref })));
+const shadeClaims = (noun: string): Claim[] =>
+  Object.keys(SHADE_BASES).flatMap((base) => (['gelap', 'muda'] as Tone[]).flatMap((tone) => (['ini', 'itu'] as const).map((ref): Claim => ({ rel: 'shade', noun, base, tone, ref }))));
+const lostClaims = (): Claim[] => Object.entries(LOST).flatMap(([noun, L]) => L.colours.flatMap((colour) => L.features.map((feature): Claim => ({ rel: 'lost', noun, colour, feature }))));
+const yang2Claims = (S: Yang2Set): Claim[] => [
+  ...S.items.map((attr): Claim => ({ rel: 'yang2', noun: S.noun, items: S.items, attr })),
+  ...(isPerson(S.noun) ? [] : S.items.map((attr): Claim => ({ rel: 'seek', noun: S.noun, items: S.items, attr }))),
+];
+
+/** Every claim of a part at Level 2: the chapter 8 items, and at 15 the chapter 15 items too. */
+export function partClaims2(part: SifatPart, level: SifatLevel2): Claim[] {
+  const out: Claim[] = [];
+  if (!l2Open(part, level)) return out;
+  switch (part) {
+    case 'warna':
+      for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) out.push({ rel: 'colour', noun: n, colour });
+      if (level >= 15) {
+        for (const n of colourNouns2(15)) for (const colour of NOUN_COLOURS2[n]) out.push({ rel: 'colour', noun: n, colour, ber: true });
+        for (const n of SHADE_NOUNS) out.push(...shadeClaims(n));
+        out.push(...lostClaims());
+      }
+      break;
+    case 'saiz':
+      for (const P of pairs2(level)) for (const n of P.nouns) for (const pole of [0, 1] as Pole[]) for (const ref of ['ini', 'itu'] as const) out.push({ rel: 'size', pair: P.id, noun: n, pole, ref });
+      break;
+    case 'susunan':
+      for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) out.push({ rel: 'phrase', noun: n, colour });
+      for (const id of PHRASE_PAIRS2) if (pairCh(id) <= level) for (const n of pairOf(id).nouns) for (const pole of [0, 1] as Pole[]) out.push({ rel: 'phrase', noun: n, pair: id, pole });
+      for (const S of COMBO_SETS) if (comboCh(S) <= level) out.push(...comboClaims(S));
+      if (level >= 15) out.push(...wearClaims());
+      break;
+    case 'yang':
+      for (const S of YANG2_SETS) out.push(...yang2Claims(S));
+      break;
+  }
+  return out;
+}
+
+/** The pool of a Level 2 picture: its own kind of claim, curated as at Level 1, within the level. */
+function claimPool2(part: SifatPart, shown: SifatShown, level: SifatLevel2): Claim[] {
+  const out: Claim[] = [];
+  switch (shown.kind) {
+    case 'obj':
+      for (const n of colourNouns2(level)) for (const colour of NOUN_COLOURS2[n]) {
+        if (n !== shown.noun && colour !== shown.colour) continue;
+        if (part === 'susunan') out.push({ rel: 'phrase', noun: n, colour });
+        else {
+          out.push({ rel: 'colour', noun: n, colour });
+          if (level >= 15) out.push({ rel: 'colour', noun: n, colour, ber: true });
+        }
+      }
+      break;
+    case 'pair': {
+      const P = pairOf(shown.pair);
+      for (const n of P.nouns) for (const pole of [0, 1] as Pole[]) {
+        if (part === 'susunan') { if (PHRASE_PAIRS2.includes(P.id)) out.push({ rel: 'phrase', noun: n, pair: P.id, pole }); continue; }
+        for (const ref of ['ini', 'itu'] as const) out.push({ rel: 'size', pair: P.id, noun: n, pole, ref });
+      }
+      break;
+    }
+    case 'combo':
+      for (const S of COMBO_SETS) if (S.noun === shown.noun && S.pair === shown.pair && S.colours[0] === shown.colours[0] && S.colours[1] === shown.colours[1]) out.push(...comboClaims(S));
+      break;
+    case 'shade':
+      out.push(...shadeClaims(shown.noun));
+      break;
+    case 'person':
+      out.push(...wearClaims());
+      break;
+    case 'lost':
+      // The thing in each of its colours and features, and the other thing with the same colour and feature.
+      for (const c of lostClaims()) if (c.rel === 'lost' && (c.noun === shown.noun || (c.colour === shown.colour && c.feature === shown.feature))) out.push(c);
+      break;
+    case 'pick2': {
+      const S = YANG2_SETS.find((x) => x.noun === shown.noun && x.items[0] === shown.items[0] && x.items[1] === shown.items[1]);
+      if (!S) break;
+      out.push(...yang2Claims(S));
+      // The third kind, which neither has.
+      out.push({ rel: 'yang2', noun: S.noun, items: S.items, attr: S.third });
+      if (!isPerson(S.noun)) out.push({ rel: 'seek', noun: S.noun, items: S.items, attr: S.third });
+      break;
+    }
+    default:
+      break;
+  }
+  return out;
+}
+
+/** Wrong pictures for a Level 2 claim: the same thing the other way first, then another thing, all within the claim's chapter. */
+function wrongPictures2(c: Claim, rng: Rng): SifatShown[] {
+  const out: SifatShown[] = [];
+  const ch = claimChapter(c) as SifatLevel2;
+  const add = (s: SifatShown) => {
+    if (curatedPicture(s) && !holds(c, s) && !out.some((o) => shownKey(o) === shownKey(s))) out.push(s);
+  };
+  switch (c.rel) {
+    case 'colour':
+    case 'phrase': {
+      if (c.rel === 'phrase' && c.pair) {
+        const right = pictureFor(c) as Extract<SifatShown, { kind: 'pair' }>;
+        add({ ...right, mark: (1 - right.mark) as 0 | 1 });
+        for (const n of shuffled(rng, pairOf(right.pair).nouns)) add({ ...right, noun: n });
+        for (const P of shuffled(rng, pairs2(ch).filter((x) => !x.nouns.includes(right.noun)))) add({ kind: 'pair', pair: P.id, noun: pick(rng, P.nouns), big: 0, mark: right.mark });
+        break;
+      }
+      const colour = c.colour!;
+      const sw = c.rel === 'colour' ? { swatch: true } : {};
+      for (const col of shuffled(rng, NOUN_COLOURS2[c.noun])) add({ kind: 'obj', noun: c.noun, colour: col, ...sw });
+      for (const n of shuffled(rng, colourNouns2(ch as SifatLevel2))) if (NOUN_COLOURS2[n].includes(colour)) add({ kind: 'obj', noun: n, colour, ...sw });
+      break;
+    }
+    case 'size': {
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'pair' }>;
+      add({ ...right, mark: (1 - right.mark) as 0 | 1 });
+      for (const n of shuffled(rng, pairOf(right.pair).nouns)) add({ ...right, noun: n });
+      for (const n of shuffled(rng, pairOf(right.pair).nouns)) add({ ...right, noun: n, mark: (1 - right.mark) as 0 | 1 });
+      for (const P of shuffled(rng, pairs2(ch).filter((x) => !x.nouns.includes(right.noun)))) add({ kind: 'pair', pair: P.id, noun: pick(rng, P.nouns), big: 0, mark: right.mark });
+      break;
+    }
+    case 'combo': {
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'combo' }>;
+      add({ ...right, mark: (1 - right.mark) as 0 | 1 });
+      add({ ...right, colours: [right.colours[1], right.colours[0]] });
+      for (const S of shuffled(rng, COMBO_SETS.filter((x) => comboCh(x) <= ch))) add({ kind: 'combo', noun: S.noun, pair: S.pair, colours: S.colours, mark: right.mark });
+      break;
+    }
+    case 'shade': {
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'shade' }>;
+      add({ ...right, mark: (1 - right.mark) as 0 | 1 });
+      for (const base of shuffled(rng, Object.keys(SHADE_BASES))) add({ ...right, base });
+      for (const noun of shuffled(rng, SHADE_NOUNS)) add({ ...right, noun, mark: (1 - right.mark) as 0 | 1 });
+      break;
+    }
+    case 'wear': {
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'person' }>;
+      const other: Sex = right.sex === 'lelaki' ? 'perempuan' : 'lelaki';
+      if (c.item === 'cermin') add({ ...right, glasses: !right.glasses || undefined });
+      if (c.item === 'jalur') for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, stripes: undefined, shirt });
+      if (c.item === 'baju') { for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, shirt }); add({ ...right, stripes: true }); }
+      if (c.item === 'kasut') for (const shoes of shuffled(rng, SHOES)) add({ ...right, shoes });
+      // The same picture changed on the other person.
+      if (c.item === 'cermin') add({ ...right, sex: other, glasses: !right.glasses || undefined });
+      if (c.item === 'baju' || c.item === 'jalur') for (const shirt of shuffled(rng, SHIRTS)) add({ ...right, sex: other, stripes: undefined, shirt });
+      if (c.item === 'kasut') for (const shoes of shuffled(rng, SHOES)) add({ ...right, sex: other, shoes });
+      break;
+    }
+    case 'lost': {
+      const L = LOST[c.noun];
+      for (const colour of shuffled(rng, L.colours)) add({ kind: 'lost', noun: c.noun, colour, feature: c.feature });
+      for (const feature of shuffled(rng, L.features)) add({ kind: 'lost', noun: c.noun, colour: c.colour, feature });
+      for (const noun of shuffled(rng, Object.keys(LOST))) for (const feature of LOST[noun].features) add({ kind: 'lost', noun, colour: LOST[noun].colours.includes(c.colour) ? c.colour : LOST[noun].colours[0], feature });
+      break;
+    }
+    case 'yang2':
+    case 'seek': {
+      const right = pictureFor(c) as Extract<SifatShown, { kind: 'pick2' }>;
+      add({ ...right, pick: (1 - right.pick) as 0 | 1 });
+      add({ ...right, items: [right.items[1], right.items[0]] });
+      for (const S of shuffled(rng, YANG2_SETS)) if (S.noun === c.noun || (isPerson(S.noun) === isPerson(c.noun) && c.rel === 'yang2')) add({ kind: 'pick2', noun: S.noun, items: S.items, pick: rng() < 0.5 ? 0 : 1 });
+      break;
+    }
+    default:
+      break;
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------- Read first (the reference card before Play)
 
 /**
@@ -1715,15 +2635,15 @@ export interface ReadFirstRow {
   wrong?: string;
   /** The example as a question and its answer («Yang mana merah? Yang merah.»), when the card shows both. */
   say?: { ms: string; en: string; ja: string };
-  /** 6: a chapter 6 row («Bab 6» chip). */
-  ch?: 6;
+  /** 6: a chapter 6 row («Bab 6» chip); Level 2 rows carry 8 or 15. */
+  ch?: 6 | 8 | 15;
   /** A second half shown beside this one: the two uses of «rasa» (an i18n key for the row's heading in `heading`). */
   versus?: Omit<ReadFirstRow, 'versus' | 'heading'>;
   heading?: string;
 }
 
 /** The slots a Read-first pattern may hold (shown in the interface language, never as Malay words). */
-export const READ_FIRST_SLOTS = ['thing', 'colour', 'adj', 'taste', 'feeling', 'food', 'drink'];
+export const READ_FIRST_SLOTS = ['thing', 'colour', 'adj', 'taste', 'feeling', 'food', 'drink', 'feature', 'person'];
 
 /**
  * The row both «rasa» cards end with: the two uses of «rasa» side by side. «Bagaimana rasa kopi ini? Pahit.» (rasa + a food =
@@ -1744,6 +2664,7 @@ function rasaContrast(): ReadFirstRow {
 
 /** The rows of a part's «Read first» card; `level` 6 adds the chapter 6 rows of «yang» (each marked `ch: 6`). */
 export function readFirstRows(part: SifatPart, level: SifatLevel = 5): ReadFirstRow[] {
+  if (isLevel2(level)) return readFirstRows2(part, level);
   switch (part) {
     case 'warna':
       return [
@@ -1810,6 +2731,62 @@ export function readFirstRows(part: SifatPart, level: SifatLevel = 5): ReadFirst
         { form: 'Hari ini panas.', use: 'sifat.rf.perasaan.day', example: { rel: 'temp', noun: 'hari', t: 'panas' } },
         rasaContrast(),
       ];
+  }
+}
+
+/** The rows of a part's Level 2 «Read first» card (each marked with its chapter, 8 or 15). */
+export function readFirstRows2(part: SifatPart, level: SifatLevel2): ReadFirstRow[] {
+  const rows: ReadFirstRow[] = [];
+  const late = level >= 15;
+  const ask = (e: Exchange): ReadFirstRow['say'] => ({ ms: `${e.question.ms} ${e.answer.text}`, en: `${e.question.en} ${e.answerMeaning.en}`, ja: `${e.question.ja}${e.answerMeaning.ja}` });
+  switch (part) {
+    case 'warna': {
+      rows.push({ form: '[thing] ini [colour].', use: 'sifat.rf.warna2.is', example: { rel: 'colour', noun: 'kasut', colour: 'hitam' }, ch: 8 });
+      const e = warnaExchange2('baju', 'biru', fixedRng());
+      rows.push({ form: 'Apa warna [thing] ini?', use: 'sifat.rf.warna2.ask', example: { rel: 'colour', noun: 'baju', colour: 'biru' }, say: ask(e), ch: 8 });
+      if (late) {
+        rows.push(
+          { form: '[thing] ini berwarna [colour].', use: 'sifat.rf.warna2.ber', example: { rel: 'colour', noun: 'beg', colour: 'hitam', ber: true }, ch: 15 },
+          { form: '[colour] gelap · [colour] muda', use: 'sifat.rf.warna2.shade', example: { rel: 'shade', noun: 'baju', base: 'biru', tone: 'gelap', ref: 'ini' }, ch: 15 },
+          { form: '[thing] saya berwarna [colour] dan ada [feature].', use: 'sifat.rf.warna2.lost', example: { rel: 'lost', noun: 'beg', colour: 'hitam', feature: 'tali' }, ch: 15 },
+        );
+      }
+      return rows;
+    }
+    case 'saiz':
+      for (const P of pairs2(level)) {
+        const row: ReadFirstRow = { form: `${P.poles[0].ms} ↔ ${P.poles[1].ms}`, use: `sifat.rf.saiz2.${P.id}`, example: { rel: 'size', pair: P.id, noun: P.nouns[0], pole: 0, ref: 'ini' }, ch: P.ch };
+        if (P.id === PRICE_PAIR) row.say = ask(priceExchange('buku', 1));
+        rows.push(row);
+      }
+      return rows;
+    case 'susunan':
+      rows.push(
+        { form: 'Ini [thing] [colour].', use: 'sifat.rf.susunan2.phrase', example: { rel: 'phrase', noun: 'kasut', colour: 'hitam' }, wrong: 'Ini hitam kasut.', ch: 8 },
+        { form: '[thing] [colour] ini [adj].', use: 'sifat.rf.susunan2.combo', example: { rel: 'combo', noun: 'payung', pair: 'besar8', colours: ['hitam', 'merah'], colour: 'hitam', pole: 0, ref: 'ini' }, wrong: 'Hitam payung ini besar.', ch: 8 },
+        { form: 'Ini [thing] [adj].', use: 'sifat.rf.susunan2.size', example: { rel: 'phrase', noun: 'buku', pair: 'tebal8', pole: 0 }, ch: 8 },
+      );
+      if (late)
+        rows.push(
+          { form: 'Dia memakai [thing] [colour].', use: 'sifat.rf.susunan2.wear', example: { rel: 'wear', item: 'baju', colour: 'biru' }, ch: 15 },
+          { form: 'Dia memakai cermin mata.', use: 'sifat.rf.susunan2.glasses', example: { rel: 'wear', item: 'cermin' }, ch: 15, versus: { form: 'Dia tidak memakai cermin mata.', use: 'sifat.rf.susunan2.noglasses', example: { rel: 'wear', item: 'cermin', neg: true } }, heading: 'sifat.rf.susunan2.glasseshead' },
+        );
+      return rows;
+    case 'yang': {
+      if (!late) return rows;
+      const zip = YANG2_BASE[0];
+      const tall = YANG2_BASE.find((S) => S.noun === 'perempuan' && S.items[0] === 'tinggi')!;
+      rows.push(
+        { form: '[thing] yang ada [feature].', use: 'sifat.rf.yang2.ada', example: { rel: 'yang2', noun: 'beg', items: zip.items, attr: 'zip' }, ch: 15 },
+        { form: '[person] yang memakai cermin mata.', use: 'sifat.rf.yang2.memakai', example: { rel: 'yang2', noun: 'lelaki', items: ['cermin', 'nocermin'], attr: 'cermin' }, ch: 15 },
+        { form: 'Saya mencari [thing] yang ada [feature].', use: 'sifat.rf.yang2.seek', example: { rel: 'seek', noun: 'beg', items: zip.items, attr: 'zip' }, ch: 15 },
+        { form: 'Yang mana satu? Yang [feature] atau yang [feature]?', use: 'sifat.rf.yang2.mana', example: { rel: 'yang2', noun: 'beg', items: zip.items, attr: 'zip' }, say: ask(yang2Exchange(zip, 0)), ch: 15 },
+        { form: '[person] yang mana? Yang [adj] atau yang [adj]?', use: 'sifat.rf.yang2.person', example: { rel: 'yang2', noun: 'perempuan', items: tall.items, attr: 'tinggi' }, say: ask(yang2Exchange(tall, 0)), ch: 15 },
+      );
+      return rows;
+    }
+    default:
+      return rows;
   }
 }
 

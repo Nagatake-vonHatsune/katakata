@@ -1471,8 +1471,8 @@
     },
     "drillRoute": {
       "type": "string",
-      "pattern": "^#/[a-z]+(/[a-z0-9-]+){0,2}$",
-      "description": "A Kata-Kata route, for example #/kala/ms/kali (Sudah & Selalu, Malay, a part)."
+      "pattern": "^#/[a-z]+(/[a-z0-9-]+){0,3}$",
+      "description": "A Kata-Kata route, for example #/kala/ms/kali (Sudah & Selalu, Malay, a part) or #/sifat/ms/warna/2 (a part's Level 2)."
     },
     "drillLabel": {
       "type": "object",

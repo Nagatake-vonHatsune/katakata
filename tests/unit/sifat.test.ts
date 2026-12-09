@@ -24,7 +24,7 @@ import {
   DAY_TEMPS, decoyWords, DRINK_NOUNS, explorerPicks, explorerPicture, explorerSays, explorerStart, explorerStrings, FEEL_CONFUSABLE, FEELS, FOOD_TASTES, formsOf, holds,
   HS_CONCEPT, HS_EPISODES, MANA_BASE_SETS, MANA_REPLY, manaClaims, NOUN_COLOURS, NOUNS, normal, PAIRS, PART_CHAPTER, PART_EXT, PART_SOURCES, PART_SOURCES_EXT, partClaims, partSentences, pictureFor, questionStrings,
   READ_FIRST_SLOTS, readFirstRows, readFirstStrings, round, sentenceQuestion, SIFAT_CHAPTER, SIFAT_EXT_CHAPTER, SIFAT_JA_REVIEW, SIFAT_PART_MS, SIFAT_PARTS, sifatItem, sifatLevel,
-  TASTE_FOODS, TASTES, TEMPS, tilesOf, trueForms, WORDS, YANG_SETS, type Claim, type Rng, type SifatLevel, type SifatPart, type SifatQuestion, type SifatShown,
+  TASTE_FOODS, TASTES, TEMPS, tilesOf, trueForms, WORDS, YANG_SETS, L2_PARTS, l2Open, type Claim, type Rng, type SifatLevel, type SifatPart, type SifatQuestion, type SifatShown,
 } from '../../src/core/sifat';
 import * as st from '../../src/core/state';
 import { mergeStates } from '../../src/core/savefile';
@@ -851,7 +851,10 @@ const claimType = (c: Claim) => `sentence (${c.rel}${'neg' in c && c.neg ? ', ti
 function reviewRows(level: SifatLevel): Array<{ part: SifatPart; type: string; ms: string; en: string; ja: string }> {
   const rows: Array<{ part: SifatPart; type: string; ms: string; en: string; ja: string }> = [];
   const seen = new Set<string>();
-  for (const p of SIFAT_PARTS) {
+  // Level 2 (8, 15) lists its own parts, its pools at its level; Level 1 keeps its calls as they were.
+  const l2 = level >= 8;
+  const pool = (p: SifatPart, c: Claim) => (l2 ? claimPool(p, pictureFor(c), level) : claimPool(p, pictureFor(c)));
+  for (const p of l2 ? L2_PARTS.filter((x) => l2Open(x, level as 8 | 15)) : SIFAT_PARTS) {
     const add = (type: string, ms: string, enText: string, jaText: string) => {
       if (seen.has(ms)) return;
       seen.add(ms);
@@ -871,7 +874,7 @@ function reviewRows(level: SifatLevel): Array<{ part: SifatPart; type: string; m
     // Every other sentence a read question can offer (true of some picture, wrong for the one shown), then the explorer's and
     // the Read-first card's.
     for (const c of partClaims(p, level))
-      for (const d of claimPool(p, pictureFor(c))) {
+      for (const d of pool(p, c)) {
         const r = claimReading(d);
         const m = claimMeaning(d);
         add(`${claimType(d)}: option`, r.text, m.en, m.ja);
@@ -897,6 +900,11 @@ function reviewRows(level: SifatLevel): Array<{ part: SifatPart; type: string; m
 function reviewCsv(): string {
   const five = new Set(reviewRows(5).map((r) => r.ms));
   const rows = reviewRows(6).map((r) => [`${r.part} (ch${five.has(r.ms) ? PART_CHAPTER[r.part] : PART_EXT[r.part]})`, r.type, r.ms, r.en, r.ja, SIFAT_JA_REVIEW, '', '']);
+  // Level 2 (Sam, 8 Dec 2026): after the Level 1 rows, the lines Level 1 does not already list, marked «<part> L2 (ch8)» for a
+  // line a chapter 8 learner meets and «<part> L2 (ch15)» for one that only appears from chapter 15.
+  const level1 = new Set(reviewRows(6).map((r) => r.ms));
+  const eight = new Set(reviewRows(8).map((r) => r.ms));
+  for (const r of reviewRows(15)) if (!level1.has(r.ms)) rows.push([`${r.part} L2 (ch${eight.has(r.ms) ? 8 : 15})`, r.type, r.ms, r.en, r.ja, SIFAT_JA_REVIEW, '', '']);
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '\ufeff' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';
 }
@@ -911,11 +919,13 @@ describe('review file', () => {
     expect(readFileSync(file, 'utf8')).toBe(want);
     // Every row is marked with its part and its chapter; chapter 6 appears only on the «yang» part and only on «mana» lines or their answers.
     const marks = want.split('\n').slice(1, -1).map((l) => l.split(',')[0]);
-    expect(new Set(marks.map((m) => m.replace(/^\ufeff/, ''))).size).toBe(SIFAT_PARTS.length + 1);
-    expect(marks.every((m) => /^[a-z]+ \(ch[56]\)$/.test(m)), 'a row has no chapter mark').toBe(true);
+    // Level 1: seven parts at chapter 5 and «yang» at 6; Level 2: three parts at 8 and the four parts at 15.
+    expect(new Set(marks.map((m) => m.replace(/^\ufeff/, ''))).size).toBe(SIFAT_PARTS.length + 1 + 3 + 4);
+    expect(marks.every((m) => /^[a-z]+ (\(ch[56]\)|L2 \(ch(8|15)\))$/.test(m)), 'a row has no chapter mark').toBe(true);
+    expect(marks.filter((m) => m.endsWith('L2 (ch8)')).some((m) => m.startsWith('yang')), '«yang» Level 2 opens at chapter 15').toBe(false);
     expect(marks.filter((m) => m.endsWith('(ch6)')).every((m) => m === 'yang (ch6)')).toBe(true);
     const five = new Set(reviewRows(5).map((r) => r.ms));
     for (const r of reviewRows(6)) if (!five.has(r.ms)) expect(r.part, r.ms).toBe('yang');
-    console.log(`sifat review file: ${want.split('\n').length - 2} rows`);
+    console.log(`sifat review file: ${want.split('\n').length - 2} rows (${marks.filter((m) => m.includes('L2 (ch8)')).length} Level 2 at chapter 8, ${marks.filter((m) => m.includes('L2 (ch15)')).length} at chapter 15)`);
   });
 });

@@ -109,7 +109,7 @@ function render(): void {
     case 'sambung':
       return renderSambung(root, go, arg, sub);
     case 'sifat':
-      return renderSifat(root, go, arg, sub);
+      return renderSifat(root, go, arg, sub, extra);
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'students':

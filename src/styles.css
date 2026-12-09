@@ -2042,6 +2042,14 @@ button.nm-rel-cell { cursor: pointer; }
 .sifat-ask { margin-bottom: 4px; }
 .sifat-ask-answer { margin: 2px 0 8px; }
 .sifat-control { gap: 2px; }
+/* Level 2 sets can be long («perempuan: memakai cermin mata / tidak memakai cermin mata»): the chip wraps inside the screen. */
+.sifat-sets .kala-chip-btn { white-space: normal; max-width: 100%; text-align: left; }
+/* Level 2 on the hub and the part screen. */
+.sifat-l2 { margin-top: 14px; }
+.sifat-l2-title { margin: 0; font-size: 1.1rem; }
+.sifat-locked { opacity: 0.55; }
+.sifat-level-pick { margin: 2px 0 6px; }
+.sifat-launch-level .seg-btn { min-height: 2.1rem; }
 .sifat-stage .sf-pic { max-height: 17rem; }
 .cl-explore.sifat { max-width: 52rem; }
 .cl-explore.sifat .sf-pic { max-height: 22rem; }

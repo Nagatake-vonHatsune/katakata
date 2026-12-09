@@ -83,6 +83,10 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.
       // Chapter 5 teaches adjectives (colours, sizes, taste, feelings): a way into the Warna & Saiz drill.
       chapter === 5 ? button('🎨 ' + t('sifat.drill_button'), () => nav.go('sifat/ms'), 'btn btn-wide sifat-drill-btn') : null,
+      // Chapters 8 and 15 open Warna & Saiz Level 2 (Sam, 8 Dec 2026): things you buy and carry at 8; people, what they wear,
+      // lost things, shades and «yang» + a clause at 15.
+      chapter === 8 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/warna/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
+      chapter === 15 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/yang/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
       chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
       // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,

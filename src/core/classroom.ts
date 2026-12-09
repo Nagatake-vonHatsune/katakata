@@ -7,7 +7,7 @@ import { content, srsKey } from './content';
 import { round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round as bandingRound, type BandingPart, type BandingQuestion } from './banding';
 import { round as sambungRound, type SambungPart, type SambungQuestion } from './sambung';
-import { round as sifatRound, type SifatPart, type SifatQuestion } from './sifat';
+import { l2Open, round as sifatRound, round2 as sifatRound2, type SifatPart, type SifatQuestion } from './sifat';
 import { round, type NumberLevel, type PartId, type Question } from './nombor';
 import { stretchPack } from './progress';
 import { cariCards, CARI_BOARD, distractors, otherLineReplies, type ReplyOption } from './session';
@@ -27,8 +27,8 @@ export type ClassSource =
   | { kind: 'banding'; lang: 'ms'; part: BandingPart }
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'sambung'; lang: 'ms'; part: SambungPart }
-  /** Warna & Saiz (Malay only, Level 1): a part's explorer and its round of 8. */
-  | { kind: 'sifat'; lang: 'ms'; part: SifatPart };
+  /** Warna & Saiz (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 8 and 15, all open). */
+  | { kind: 'sifat'; lang: 'ms'; part: SifatPart; level?: 2 };
 
 /** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
 export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore';
@@ -61,7 +61,7 @@ export type Slide =
   /** Warna & Saiz: one question of the round (read, pick, build or reply). */
   | { kind: 'fq'; part: SifatPart; q: SifatQuestion }
   /** Warna & Saiz: the part's hands-on explorer (a thing and its colour, two sizes, a taste, a face, a choice). */
-  | { kind: 'fexplore'; part: SifatPart };
+  | { kind: 'fexplore'; part: SifatPart; level?: 2 };
 
 /** At most this many Cari Benda rounds in one class run. */
 export const CLASS_CARI_ROUNDS = 8;
@@ -193,6 +193,12 @@ function lajuSlides(ids: string[]): Slide[] {
 export function buildSlides(src: ClassSource, activity: ClassActivity, level: NumberLevel = 'n10'): Slide[] {
   if (src.kind === 'sifat') {
     // The class is a teacher's tool: everything is open, so «yang» includes the chapter 6 «Yang mana?» items (labelled «Bab 6»).
+    // Level 2 in class is level 15 (chapter 8 and 15 items, each labelled «Bab 8» / «Bab 15»); a part with no Level 2 has none.
+    if (src.level === 2) {
+      if (!l2Open(src.part, 15)) return [];
+      if (activity === 'explore') return [{ kind: 'fexplore', part: src.part, level: 2 }];
+      return activity === 'sifat' ? sifatRound2(src.part, Math.random, SIFAT_CLASS_QUESTIONS, 15).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
+    }
     if (activity === 'explore') return [{ kind: 'fexplore', part: src.part }];
     return activity === 'sifat' ? sifatRound(src.part, Math.random, SIFAT_CLASS_QUESTIONS, 6).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
   }

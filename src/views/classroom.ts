@@ -23,7 +23,7 @@ import { explorer as bandingExplorer, promptKey as bandingPrompt } from './bandi
 import { shownPicture as bandingPicture } from './banding-charts';
 import { explorer as sambungExplorer, promptKey as sambungPrompt } from './sambung';
 import { shownPicture as sambungPicture } from './sambung-charts';
-import { explorer as sifatExplorer, promptKey as sifatPrompt } from './sifat';
+import { explorer as sifatExplorer, explorer2 as sifatExplorer2, promptKey as sifatPrompt } from './sifat';
 import { sifatPicture } from './sifat-pictures';
 import { explorer, numberLevel, PART_ICON, PART_MS, promptFor, readingBox, shownEl, showQuestion } from './nombor';
 
@@ -37,7 +37,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]} · ${act}`;
-  if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return `${sc ? sc.title.ms : src.sceneId} · ${act}`;
 }
@@ -605,7 +605,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(sifatPrompt(q)), q.ch === 6 ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': '6' }, t('sifat.bab6'))] : null),
+        h('p', { class: 'cl-instr' }, t(sifatPrompt(q)), q.ch ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': String(q.ch) }, q.ch === 6 ? t('sifat.bab6') : t('sifat.babn', { n: q.ch }))] : null),
         stage,
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
       ),
@@ -614,7 +614,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   const fexploreSlide = (s: Extract<Slide, { kind: 'fexplore' }>) => {
-    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sifat', 'data-part': s.part }, sifatExplorer(s.part, 6));
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sifat', 'data-part': s.part, ...(s.level === 2 ? { 'data-level': '15' } : {}) }, s.level === 2 ? sifatExplorer2(s.part, 15) : sifatExplorer(s.part, 6));
     keep.set(s, el);
     return el;
   };
