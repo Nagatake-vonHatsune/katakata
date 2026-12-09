@@ -1,15 +1,15 @@
 # Multilingual ledger seed: report
 
-Built by `python3 -I tools/ledger/seed_multilingual.py build` from the ledger snapshot at `001d79a` and Hanashishou `0c6cef2` (full commits and blob hashes in `SOURCE.json`). Generated: do not edit.
+Built by `python3 -I tools/ledger/seed_multilingual.py build` from the ledger snapshot at `6a86153` and Hanashishou `0c6cef2` (full commits and blob hashes in `SOURCE.json`). Generated: do not edit.
 
 ## Rows per tab against the design note's estimates (section 3)
 
 | Tab | Rows | Estimate | Note |
 |---|---|---|---|
-| senses | 2,404 | ≈ 2,150 to 2,350 | 2042 from the ledger, 166 English-only, 48 false-friend, 148 Japanese-only; no M3/M5/M7 merge is applied until Sam accepts it (0 Merged now) |
+| senses | 2,403 | ≈ 2,150 to 2,350 | 2041 from the ledger, 166 English-only, 48 false-friend, 148 Japanese-only; no M3/M5/M7 merge is applied until Sam accepts it (0 Merged now) |
 | english | 414 | ≈ 400 | 357 Hanashishou English words + 57 false-friend trap and correct words |
 | japanese | 406 | ≈ 405 | 374 Hanashishou Japanese-target words + 32 false-friend forms (phase J1 only) |
-| links | 2,956 | ≈ 3,000 | sense 2888, register 24, variant 7, false_friend 37 |
+| links | 2,955 | ≈ 3,000 | sense 2887, register 24, variant 7, false_friend 37 |
 | languages | 3 | ≈ 3 | ms, en, ja |
 
 Links by type and fit / subtype:
@@ -23,7 +23,7 @@ Links by type and fit / subtype:
 | false_friend | wasei | 9 |
 | register | spoken | 24 |
 | sense | broader | 1 |
-| sense | exact | 2874 |
+| sense | exact | 2873 |
 | sense | narrower | 3 |
 | sense | overlap | 10 |
 | variant | regional | 1 |
@@ -45,10 +45,10 @@ Links by type and fit / subtype:
 | M2 split | 8 |
 | M3 same EN and JA gloss | 36 |
 | M5 same EN gloss, different JA | 73 |
-| M6 extra gloss | 244 |
+| M6 extra gloss | 245 |
 | M7 standard and spoken rows | 18 |
 
-Total: 802 rows; 0 with a verdict or note from Sam.
+Total: 803 rows; 0 with a verdict or note from Sam.
 
 ## Merge rules applied
 
@@ -58,8 +58,8 @@ Total: 802 rows; 0 with a verdict or note from Sam.
 - M5: 73 groups with the same English gloss and different Japanese (all same-English groups: 105 / 225 rows; design note 113 / 243): listed.
 - M6: rows with several glosses seed from the first; the rest are listed as candidate senses.
 - M7: 18 standard / spoken pairs on separate rows (rules pairs): register link in the seed, merge proposed.
-- M8: 6 Retired rows: no sense.
-- Concept tags: 182 senses carry at least one (function words only).
+- M8: 7 Retired rows: no sense.
+- Concept tags: 181 senses carry at least one (function words only).
 
 ## Rule pairs (`content/rules/stage-rules.json`, register_pairs)
 
