@@ -198,7 +198,7 @@ function orang(h: number, shirt: string): G {
 // ---------------------------------------------------------------- Level 2 things and people
 
 /** The colour a Level 2 thing is drawn in when its colour is not the point. */
-const TYPICAL2: Record<string, string> = { baju: 'biru', kasut: 'hitam', buku: 'merah', payung: 'hitam', pen: 'biru', beg: 'hitam', dompet: 'coklat', meja: 'coklat' };
+const TYPICAL2: Record<string, string> = { baju: 'biru', kasut: 'hitam', buku: 'merah', payung: 'hitam', pen: 'biru', beg: 'hitam', dompet: 'coklat', meja: 'coklat', kotak: 'coklat' };
 /** A T-shirt; `stripes` draws it white with bands of the colour. */
 function baju(c: string, stripes = false): G {
   const body = 'M30 22 L42 16 Q50 26 58 16 L70 22 L92 40 L81 54 L72 47 L72 98 L28 98 L28 47 L19 54 L8 40 Z';
@@ -283,7 +283,7 @@ function meja(c: string): G {
 }
 
 /** How a person is drawn: height, age, build and what they wear. Plain, friendly figures; no feature is exaggerated. */
-export interface PersonLook { sex: Sex; h?: number; age?: 'tua' | 'muda'; build?: 'gemuk' | 'kurus' | 'biasa'; shirt?: string; stripes?: boolean; shoes?: string; glasses?: boolean }
+export interface PersonLook { sex: Sex; h?: number; age?: 'tua' | 'muda'; build?: 'gemuk' | 'kurus' | 'biasa'; shirt?: string; stripes?: boolean; shoes?: string; glasses?: boolean; trousers?: string; hat?: string; hair?: 'panjang' | 'pendek' }
 const HAIR = { muda: '#3e2723', tua: '#cfd8dc' };
 /** A standing person `h` units tall in a 100-wide box, standing on y = 100. */
 export function person(o: PersonLook): G {
@@ -299,13 +299,15 @@ export function person(o: PersonLook): G {
   const shirt = o.shirt ?? colourOf('biru').hex;
   const shoes = o.shoes ?? colourOf('hitam').hex;
   const hair = HAIR[o.age ?? 'muda'];
+  const trousers = o.trousers ?? '#455a64';
   const legGap = o.build === 'gemuk' ? 9 : o.build === 'kurus' ? 5 : 7;
   const kids: G[] = [];
   // Long hair falls behind the shoulders (drawn first); short hair is a cap on the head.
-  if (o.sex === 'perempuan') kids.push(shape('path', { d: `M${hx - head - 3} ${hy} Q${hx - head - 4} ${hy + head * 2.4} ${hx - head + 2} ${hy + head * 2.6} L${hx + head - 2} ${hy + head * 2.6} Q${hx + head + 4} ${hy + head * 2.4} ${hx + head + 3} ${hy} Z` }, hair));
+  const longHair = o.hair ? o.hair === 'panjang' : o.sex === 'perempuan';
+  if (longHair) kids.push(shape('path', { d: `M${hx - head - 3} ${hy} Q${hx - head - 4} ${hy + head * 2.4} ${hx - head + 2} ${hy + head * 2.6} L${hx + head - 2} ${hy + head * 2.6} Q${hx + head + 4} ${hy + head * 2.4} ${hx + head + 3} ${hy} Z` }, hair));
   kids.push(
-    svg('line', { x1: hx - legGap, y1: legY - 2, x2: hx - legGap - 1, y2: 96, stroke: '#455a64', 'stroke-width': 9, 'stroke-linecap': 'round' }),
-    svg('line', { x1: hx + legGap, y1: legY - 2, x2: hx + legGap + 1, y2: 96, stroke: '#455a64', 'stroke-width': 9, 'stroke-linecap': 'round' }),
+    svg('line', { x1: hx - legGap, y1: legY - 2, x2: hx - legGap - 1, y2: 96, stroke: trousers, 'stroke-width': 9, 'stroke-linecap': 'round', class: 'sf-trousers' }),
+    svg('line', { x1: hx + legGap, y1: legY - 2, x2: hx + legGap + 1, y2: 96, stroke: trousers, 'stroke-width': 9, 'stroke-linecap': 'round', class: 'sf-trousers' }),
     shape('ellipse', { cx: hx - legGap - 4, cy: 97, rx: 8, ry: 4, class: 'sf-shoe' }, shoes),
     shape('ellipse', { cx: hx + legGap + 4, cy: 97, rx: 8, ry: 4, class: 'sf-shoe' }, shoes),
     svg('line', { x1: hx - w / 2 + 3, y1: neckY + 6, x2: hx - w / 2 - 5, y2: legY - 4, stroke: SKIN, 'stroke-width': 7, 'stroke-linecap': 'round' }),
@@ -326,9 +328,15 @@ export function person(o: PersonLook): G {
       svg('circle', { cx: hx - head * 0.4, cy: hy + 1, r: head * 0.32, fill: '#e3f2fd', 'fill-opacity': 0.5, stroke: INK, 'stroke-width': 1.8 }),
       svg('circle', { cx: hx + head * 0.4, cy: hy + 1, r: head * 0.32, fill: '#e3f2fd', 'fill-opacity': 0.5, stroke: INK, 'stroke-width': 1.8 }),
       svg('line', { x1: hx - head * 0.08, y1: hy + 1, x2: hx + head * 0.08, y2: hy + 1, stroke: INK, 'stroke-width': 1.8 })));
+  // A hat: a crown and a brim on top of the head (the face and eyes stay clear).
+  if (o.hat)
+    kids.push(g({ class: 'sf-hat', 'data-hat': '1' },
+      shape('path', { d: `M${hx - head - 1} ${hy - head + 3} Q${hx - head + 1} ${hy - head - 10} ${hx} ${hy - head - 10} Q${hx + head - 1} ${hy - head - 10} ${hx + head + 1} ${hy - head + 3} Z` }, o.hat),
+      shape('ellipse', { cx: hx, cy: hy - head + 3, rx: head + 6, ry: 2.8 }, o.hat),
+      svg('ellipse', { cx: hx, cy: hy - head + 3, rx: head + 6, ry: 2.8, fill: 'none', ...NS_STROKE })));
   // An older person: grey hair and a walking stick.
   if (o.age === 'tua') kids.push(svg('path', { d: `M${hx + w / 2 + 6} ${legY - 6} L${hx + w / 2 + 10} 99`, stroke: '#6d4c41', 'stroke-width': 3.5, 'stroke-linecap': 'round', class: 'sf-stick' }), svg('path', { d: `M${hx + w / 2 + 6} ${legY - 6} q-1 -5 -6 -5`, stroke: '#6d4c41', 'stroke-width': 3.5, fill: 'none', 'stroke-linecap': 'round' }));
-  return g({ class: 'sf-person', 'data-sex': o.sex, 'data-age': o.age ?? 'muda', 'data-build': o.build ?? 'biasa' }, ...kids);
+  return g({ class: 'sf-person', 'data-sex': o.sex, 'data-age': o.age ?? 'muda', 'data-build': o.build ?? 'biasa', 'data-hair': longHair ? 'panjang' : 'pendek' }, ...kids);
 }
 
 function kotak(): G {
@@ -442,7 +450,7 @@ function pairPicture(s: Extract<SifatShown, { kind: 'pair' }>, o: PicOpts): SVGE
   const P = pairOf(s.pair);
   const W = 260;
   const H = o.words ? 178 : 160;
-  const box = frame(W, H, s, o, `${thingName(s.noun === 'kotak' || s.noun === 'jalan' ? 'rumah' : s.noun)}`);
+  const box = frame(W, H, s, o, `${thingName(P.subj === 'pronoun' && (s.noun === 'kotak' || s.noun === 'jalan') ? 'rumah' : s.noun)}`);
   const base = 140;
   const xs = [75, 190];
   const words = (y = base + 26) => (o.words ? [word(xs[0], y, P.poles[0].ms), word(xs[1], y, P.poles[1].ms)] : []);
@@ -837,12 +845,22 @@ function personPicture(s: Extract<SifatShown, { kind: 'person' }>, o: PicOpts): 
   // The names line (colour-blind labels) and the words line each get their own row under the feet.
   const names = namesOn(o.names);
   const H = 196 + (names ? 14 : 0) + (o.words ? 20 : 0);
-  const parts = [s.stripes ? (getLang() === 'ja' ? 'しま' : 'stripes') : colourName(s.shirt), colourName(s.shoes), ...(s.glasses ? [getLang() === 'ja' ? 'めがね' : 'glasses'] : [])];
+  const ja = getLang() === 'ja';
+  const parts = [
+    s.stripes ? (ja ? 'しま' : 'stripes') : colourName(s.shirt), colourName(s.shoes),
+    ...(s.trousers ? [`${colourName(s.trousers)}${ja ? 'のズボン' : ' trousers'}`] : []),
+    ...(s.hat ? [`${colourName(s.hat)}${ja ? 'の帽子' : ' hat'}`] : []),
+    ...(s.glasses ? [ja ? 'めがね' : 'glasses'] : []),
+    ...(s.hair ? [s.hair === 'panjang' ? (ja ? '長い髪' : 'long hair') : (ja ? '短い髪' : 'short hair')] : []),
+  ];
   const box = frame(W, H, s, o, `${thingName(s.sex)}: ${parts.join(', ')}`);
-  box.append(place(person({ sex: s.sex, h: 100, shirt: colourOf(s.shirt).hex, stripes: s.stripes, shoes: colourOf(s.shoes).hex, glasses: s.glasses }), 85, 186, 1.6));
-  box.append(pointer(85, 26));
+  box.append(place(person({ sex: s.sex, h: 100, shirt: colourOf(s.shirt).hex, stripes: s.stripes, shoes: colourOf(s.shoes).hex, glasses: s.glasses, trousers: s.trousers ? colourOf(s.trousers).hex : undefined, hat: s.hat ? colourOf(s.hat).hex : undefined, hair: s.hair }), 85, 186, s.hat ? 1.48 : 1.6));
+  box.append(pointer(85, s.hat ? 19 : 26));
   if (names) box.append(nameLabel(85, 204, parts.join(' · '), 160));
-  if (o.words) box.append(word(85, names ? 226 : 212, s.stripes ? 'baju berjalur' : `baju ${colourOf(s.shirt).ms}`, 'sf-word', 160));
+  if (o.words) {
+    const said = [s.stripes ? 'baju berjalur' : `baju ${colourOf(s.shirt).ms}`, ...(s.trousers ? [`seluar ${colourOf(s.trousers).ms}`] : []), ...(s.hat ? [`topi ${colourOf(s.hat).ms}`] : []), ...(s.hair ? [`rambut ${s.hair}`] : [])];
+    box.append(word(85, names ? 226 : 212, said.join(' · '), 'sf-word', 160));
+  }
   return box;
 }
 

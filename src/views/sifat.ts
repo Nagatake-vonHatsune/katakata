@@ -14,8 +14,8 @@ import {
   buildMatches, claimMeaning, claimReading, COLOUR_NOUNS, DRINK_NOUNS, explorerPicture, explorerSays, explorerStart, FEELS, FOOD_TASTES,
   HS_CONCEPT, HS_EPISODES, IS_GROUPS, MANA_BASE_SETS, NOUN_COLOURS, nounOf, PAIRS, pairOf, PART_EXT, pictureFor, readFirstRows, round, SIFAT_CHAPTER, SIFAT_EXT_CHAPTER, SIFAT_JA_REVIEW,
   SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS, sifatItem, sifatLevel, sifatLevel2, TASTE_FOODS, tasteOf, TEMP_NOUNS, TEMPS, YANG_SETS, attrKind, colourOf, feelOf,
-  ATTR2, claimChapter, COMBO_SETS, FEATURES, L2_PART_CHAPTER, L2_PARTS, l2Open, LOST, NOUN_COLOURS2, PHRASE_PAIRS2_IDS, SHADE_BASES, SHADE_NOUNS, SHIRTS, SHOES, TONES, YANG2_BASE_SETS, colourNouns2, pairs2, round2,
-  type ExplorerPick, type Feature, type Sex, type SifatLevel, type SifatLevel2, type SifatPart, type SifatQuestion, type SifatShown, type Temp,
+  ATTR2, claimChapter, COMBO_SETS, FEATURES, HATS, hairOf, L2_PART_CHAPTER, L2_PARTS, l2Open, LOST, NOUN_COLOURS2, PHRASE_PAIRS2_IDS, SHADE_BASES, SHADE_NOUNS, SHIRTS, SHOES, TONES, TROUSERS, YANG2_BASE_SETS, colourNouns2, pairs2, round2,
+  type ExplorerPick, type Feature, type Hair, type Sex, type SifatLevel, type SifatLevel2, type SifatPart, type SifatQuestion, type SifatShown, type Temp,
 } from '../core/sifat';
 import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
@@ -521,10 +521,22 @@ export function explorer2(part: SifatPart, level: SifatLevel2): HTMLElement {
           rows.push(
             picker('sifat.sex', 'sifat-sexes', (['lelaki', 'perempuan'] as Sex[]).map((x) => chip(ms(x), p.sex === x, () => set({ ...p, sex: x })(), ' sifat-sex'))),
             picker('sifat.shirt', 'sifat-shirts', [
-              ...SHIRTS.map((c) => colourChip(c, !p.stripes && p.shirt === c, () => set({ kind: 'person', sex: p.sex, shirt: c, shoes: p.shoes, ...(p.glasses ? { glasses: true } : {}) })())),
-              chip(ms('berjalur'), !!p.stripes, () => set({ kind: 'person', sex: p.sex, shirt: 'biru', stripes: true, shoes: p.shoes, ...(p.glasses ? { glasses: true } : {}) })(), ' sifat-stripes'),
+              ...SHIRTS.map((c) => colourChip(c, !p.stripes && p.shirt === c, () => { const { stripes: _s, ...rest } = p; set({ ...rest, shirt: c })(); })),
+              chip(ms('berjalur'), !!p.stripes, () => set({ ...p, shirt: 'biru', stripes: true })(), ' sifat-stripes'),
             ]),
             picker('sifat.shoes', 'sifat-shoes', SHOES.map((c) => colourChip(c, p.shoes === c, () => set({ ...p, shoes: c })()))),
+            picker('sifat.trousers', 'sifat-trousers', [
+              chip(t('sifat.wear.none'), !p.trousers, () => { const { trousers: _t, ...rest } = p; set(rest)(); }, ' sifat-notrousers'),
+              ...TROUSERS.map((c) => colourChip(c, p.trousers === c, () => set({ ...p, trousers: c })())),
+            ]),
+            picker('sifat.hat', 'sifat-hats', [
+              chip(t('sifat.wear.none'), !p.hat, () => { const { hat: _h, ...rest } = p; set(rest)(); }, ' sifat-nohat'),
+              ...HATS.map((c) => colourChip(c, p.hat === c, () => set({ ...p, hat: c })())),
+            ]),
+            picker('sifat.hair', 'sifat-hair', (['panjang', 'pendek'] as Hair[]).map((x) => chip(ms(x), hairOf(p) === x, () => {
+              const { hair: _r, ...rest } = p;
+              set(x === (p.sex === 'perempuan' ? 'panjang' : 'pendek') ? rest : { ...rest, hair: x })();
+            }, ' sifat-hairlen'))),
             picker('sifat.glasses', 'sifat-glasses', [false, true].map((g) => chip(t('sifat.glasses.' + (g ? 'yes' : 'no')), !!p.glasses === g, () => {
               const { glasses: _g, ...rest } = p;
               set(g ? { ...rest, glasses: true } : rest)();
@@ -576,7 +588,7 @@ function answerText(o: SifatShown): string {
     case 'which': return `${nounOf(o.noun).ms} ✓ ${o.items[o.pick]}`;
     case 'combo': return `${nounOf(o.noun).ms} ${colourOf(o.colours[o.mark]).ms}: ${pairOf(o.pair).poles[o.mark === 0 ? 0 : 1].ms}`;
     case 'shade': return `${nounOf(o.noun).ms} ${colourOf(o.base).ms} ${o.mark === o.dark ? 'gelap' : 'muda'}`;
-    case 'person': return `${o.sex}: baju ${o.stripes ? 'berjalur' : colourOf(o.shirt).ms}, kasut ${colourOf(o.shoes).ms}${o.glasses ? ', cermin mata' : ''}`;
+    case 'person': return `${o.sex}: baju ${o.stripes ? 'berjalur' : colourOf(o.shirt).ms}, kasut ${colourOf(o.shoes).ms}${o.trousers ? `, seluar ${colourOf(o.trousers).ms}` : ''}${o.hat ? `, topi ${colourOf(o.hat).ms}` : ''}${o.glasses ? ', cermin mata' : ''}, rambut ${hairOf(o)}`;
     case 'lost': return `${nounOf(o.noun).ms} ${colourOf(o.colour).ms}, ${FEATURES[o.feature].ms}`;
     case 'pick2': return `${nounOf(o.noun).ms} ✓ ${ATTR2[o.items[o.pick]].ms}`;
   }
