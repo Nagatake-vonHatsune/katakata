@@ -152,8 +152,8 @@ describe('Level 2 word lists', () => {
     for (const [w, x] of Object.entries(WORDS2)) for (const id of x.ledger) expect(kelasPlaced(id) ?? 99, `${w} ${id}`).toBeLessThanOrEqual(x.ch);
     for (const t of Object.values(TONES)) expect(kelasPlaced(t.ledger), t.ms).toBe(15);
     for (const f of Object.values(FEATURES)) for (const id of f.ledger) expect(kelasPlaced(id) ?? 99, `${f.ms} ${id}`).toBeLessThanOrEqual(15);
-    // «pakai» is Dunia-only (L-0563): the drill says «memakai» (L-1271, chapter 15), never «pakai».
-    expect(forms('pakai').every((r) => kelasPlaced(r.ID) === null)).toBe(true);
+    // «pakai» (L-0563) is placed at chapter 15 since Sam's decision of 9 Dec (Journal 326), beside «memakai» (L-1271).
+    expect(forms('pakai').some((r) => kelasPlaced(r.ID) === 15)).toBe(true);
   });
 
   it('four parts, warna, saiz and susunan from chapter 8 and «yang» from chapter 15; each names Guru points that exist', async () => {

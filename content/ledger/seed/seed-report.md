@@ -1,6 +1,6 @@
 # Multilingual ledger seed: report
 
-Built by `python3 -I tools/ledger/seed_multilingual.py build` from the ledger snapshot at `cd4eb35` and Hanashishou `0c6cef2` (full commits and blob hashes in `SOURCE.json`). Generated: do not edit.
+Built by `python3 -I tools/ledger/seed_multilingual.py build` from the ledger snapshot at `6a86153` and Hanashishou `0c6cef2` (full commits and blob hashes in `SOURCE.json`). Generated: do not edit.
 
 ## Rows per tab against the design note's estimates (section 3)
 
@@ -45,10 +45,10 @@ Links by type and fit / subtype:
 | M2 split | 8 |
 | M3 same EN and JA gloss | 36 |
 | M5 same EN gloss, different JA | 73 |
-| M6 extra gloss | 243 |
+| M6 extra gloss | 245 |
 | M7 standard and spoken rows | 18 |
 
-Total: 801 rows; 0 with a verdict or note from Sam.
+Total: 803 rows; 0 with a verdict or note from Sam.
 
 ## Merge rules applied
 
@@ -58,8 +58,8 @@ Total: 801 rows; 0 with a verdict or note from Sam.
 - M5: 73 groups with the same English gloss and different Japanese (all same-English groups: 105 / 225 rows; design note 113 / 243): listed.
 - M6: rows with several glosses seed from the first; the rest are listed as candidate senses.
 - M7: 18 standard / spoken pairs on separate rows (rules pairs): register link in the seed, merge proposed.
-- M8: 6 Retired rows: no sense.
-- Concept tags: 182 senses carry at least one (function words only).
+- M8: 7 Retired rows: no sense.
+- Concept tags: 181 senses carry at least one (function words only).
 
 ## Rule pairs (`content/rules/stage-rules.json`, register_pairs)
 

@@ -118,7 +118,7 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
   it('gives every live ledger row and every English and Japanese row a sense link, and no Retired L- row a sense', () => {
     const withSense = new Set(links.filter((l) => l.Type === 'sense').map((l) => l['From ID']));
     const retired = ledger.filter((r) => r['Review status'] === 'Retired').map((r) => r.ID);
-    expect(retired).toHaveLength(6);
+    expect(retired).toHaveLength(7); // L-2040 kotak retired 9 Dec (merged into L-0359)
     for (const r of ledger) expect(withSense.has(r.ID), r.ID).toBe(r['Review status'] !== 'Retired');
     for (const r of [...english, ...japanese]) expect(withSense.has(r.ID), r.ID).toBe(true);
     for (const l of links) for (const id of retired) expect([l['From ID'], l['To ID'], l['Correct ID']]).not.toContain(id);
