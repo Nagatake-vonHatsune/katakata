@@ -58,6 +58,7 @@ function learner(settings = {}) {
     sambung: { ms: { kalau: { plays: 1, best: 6, total: 8, last: '2026-12-04T00:00:00Z' } } },
     sifat: { ms: { warna: { plays: 1, best: 7, total: 8, last: '2026-12-08T00:00:00Z' } } },
     sifat2: { ms: { saiz: { plays: 1, best: 6, total: 8, last: '2026-12-09T00:00:00Z' } } },
+    kala2: { ms: { bila: { plays: 1, best: 5, total: 8, last: '2026-12-09T00:00:00Z' } } },
   };
 }
 
@@ -357,6 +358,42 @@ const fits = (page) => page.evaluate(() => {
     await page.waitForTimeout(400);
     const afterSifat2 = await readKey(page, 'state');
     assert(JSON.stringify(afterSifat2) === JSON.stringify(stateBefore), "after the Warna & Saiz Level 2 class run the learner's saved state is byte for byte as before");
+    // Sudah & Selalu Level 2 in class (9 Dec 2026): the ⏳ tab has the same level choice; Level 2 lists the six parts, the explorer
+    // offers the chapter 9 to 11 verbs, a round of 8 labels each question «Bab 9», «Bab 10» or «Bab 11»; nothing is written (rule 9).
+    await page.click('[data-tab=kala]');
+    const klevels = await page.$$eval('.kala-launch-level [data-level]', (els) => els.map((e) => `${e.getAttribute('data-level')}:${e.getAttribute('aria-checked')}`));
+    assert(klevels.join(' ') === '1:true 2:false', `the ⏳ tab has a level choice, Level 1 first (${klevels.join(' ')})`);
+    await page.click('.kala-launch-level [data-level="2"]');
+    assert((await page.$$('.launch-item')).length === 6, 'Level 2 lists the six parts');
+    await page.click('.launch-item >> nth=1'); // Sedang / Masih
+    await page.click('[data-act=explore]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=kexplore] .cl-explore[data-level="11"]');
+    const kacts = await page.$$eval('.cl-explore .kala-act [lang="ms"]', (els) => els.map((e) => e.textContent));
+    assert(kacts.length > 5 && kacts.every((a) => /^(ber|be|me|di)/.test(a)) && kacts.includes('menulis surat'), `the Level 2 class explorer offers the chapter 9 to 11 verbs (${kacts.slice(0, 5).join(', ')} …)`);
+    await page.keyboard.press('ArrowRight');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=kala]');
+    await page.click('.launch-item >> nth=0'); // Sudah / Belum, Level 2
+    await page.click('[data-act=kala]');
+    await page.click('.launch-start');
+    const kbabs = [];
+    for (let i = 0; i < 8; i++) {
+      await page.waitForSelector('.class-run[data-kind=kq]');
+      kbabs.push(await page.textContent('.cl-kq .kala-bab'));
+      await page.keyboard.press('r');
+      assert(!!(await page.$('.cl-kq-answer .kala-meaning')), `⏳ Level 2 slide ${i + 1}: R reveals the answer and its meaning`);
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(kbabs.every((x) => /^Bab (9|10|11)$/.test(x)) && kbabs.filter((x) => x === 'Bab 11').length >= 4, `a Level 2 class round is at least half chapter 11, each labelled (${kbabs.join(' ')})`);
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=kala]');
+    await page.click('.kala-launch-level [data-level="1"]');
+    await page.waitForTimeout(400);
+    const afterKala2 = await readKey(page, 'state');
+    assert(JSON.stringify(afterKala2) === JSON.stringify(stateBefore), "after the Sudah & Selalu Level 2 class run the learner's saved state is byte for byte as before");
     // Back to the chapter 4 source for the ⚡ round below.
     await page.click('[data-tab=chapters]');
     await page.click('.launch-item >> nth=3');

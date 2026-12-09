@@ -54,6 +54,8 @@ export interface TeacherReport {
   sifat?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
   /** Warna & Saiz Level 2 (chapters 8 and 15). */
   sifat2?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
+  /** Sudah & Selalu Level 2 (chapters 9 to 11), kept apart from Level 1. */
+  kala2?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
   /** Next steps, in English (the report shows them in its own language). */
   nextSteps?: string[];
   /** Where the Teacher Desk read it from: the send-to-teacher file, a memory card or a progress report (HTML). */

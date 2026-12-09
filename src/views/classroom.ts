@@ -17,7 +17,7 @@ import { speak, stopSpeech } from '../core/tts';
 import type { Card, ScenarioLine } from '../core/types';
 import { button, h, mount } from '../core/ui';
 import { layout } from '../games/cari-benda';
-import { explorer as kalaExplorer } from './kala';
+import { babN as kalaBab, explorer as kalaExplorer } from './kala';
 import { shownPicture } from './kala-charts';
 import { explorer as bandingExplorer, promptKey as bandingPrompt } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
@@ -34,7 +34,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   const act = t(`teach.act.${activity}`);
   if (src.kind === 'chapter') return `${t('common.chapter', { n: src.chapter })} · ${act}`;
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]} · ${act}`;
-  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''} · ${act}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''} · ${act}`;
@@ -443,11 +443,11 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     }
     return h(
       'div',
-      { class: 'cl-two cl-nm cl-kq nm kala', 'data-part': s.part, 'data-dir': q.dir },
+      { class: 'cl-two cl-nm cl-kq nm kala', 'data-part': s.part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t('kala.q.' + q.dir)),
+        h('p', { class: 'cl-instr' }, t('kala.q.' + q.dir), q.ch ? [' ', kalaBab(q.ch)] : null),
         stage,
         // The answer goes under the picture, not under the options, so the options column keeps its height when R is pressed
         // (a phone held sideways still fits the revealed slide). The reading box shows only when the answer is not already on
@@ -459,7 +459,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   const kexploreSlide = (s: Extract<Slide, { kind: 'kexplore' }>) => {
-    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala', 'data-part': s.part }, kalaExplorer(s.part));
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala', 'data-part': s.part, ...(s.level === 2 ? { 'data-level': '11' } : {}) }, kalaExplorer(s.part, s.level === 2 ? 11 : undefined));
     keep.set(s, el);
     return el;
   };

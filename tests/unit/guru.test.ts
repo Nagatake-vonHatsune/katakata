@@ -262,8 +262,30 @@ describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
     expect(errorsFor(g8).join('\n')).toMatch(/too many segments/);
   });
 
+  it('chapters 9 to 11: the aspect points link to Sudah & Selalu Level 2; a Level 2 route before its chapter is blocked', () => {
+    const routes = (ch: number, id: string) => point(JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === ch))), id).drills.map((d: any) => d.route);
+    expect(routes(9, 'ms-c09-g04')).toEqual(['#/kala/ms/sudah/2']);
+    expect(routes(9, 'ms-c09-g05')).toEqual(['#/kala/ms/bila/2']);
+    expect(routes(10, 'ms-c10-g03')).toEqual(['#/kala/ms/kali/2']);
+    expect(routes(10, 'ms-c10-g07')).toEqual(['#/kala/ms/sudah/2', '#/kala/ms/sedang/2', '#/kala/ms/pernah/2']);
+    expect(routes(11, 'ms-c11-g05')).toEqual(['#/kala/ms/sedang/2', '#/kala/ms/sudah/2', '#/kala/ms/akan/2']);
+    for (const ch of [9, 10, 11]) {
+      const g = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === ch)));
+      for (const p of g.grammar.points) for (const d of p.drills ?? []) for (const k of ['en', 'ja', 'ms']) expect(typeof d.label[k]).toBe('string');
+      expect(errorsFor(g)).toEqual([]);
+    }
+    // «Berapa kali?» Level 2 opens at chapter 10: a chapter 9 link to it is blocked; Level 3 is not a page.
+    const g9 = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 9)));
+    point(g9, 'ms-c09-g05').drills[0].route = '#/kala/ms/kali/2';
+    expect(errorsFor(g9).join('\n')).toMatch(/Sudah & Selalu Level 2 of "kali" opens at chapter 10/);
+    point(g9, 'ms-c09-g05').drills[0].route = '#/kala/ms/jarang/2';
+    expect(errorsFor(g9).join('\n')).toMatch(/Sudah & Selalu has no Level 2 of "jarang"/);
+    point(g9, 'ms-c09-g05').drills[0].route = '#/kala/ms/bila/3';
+    expect(errorsFor(g9).join('\n')).toMatch(/too many segments/);
+  });
+
   it('no other chapter has a drill yet', () => {
-    for (const f of files as any[]) if (![4, 5, 6, 7, 8, 15].includes(f.chapter)) expect(f.grammar?.points?.some((p: any) => p.drills) ?? false).toBe(false);
+    for (const f of files as any[]) if (![4, 5, 6, 7, 8, 9, 10, 11, 15].includes(f.chapter)) expect(f.grammar?.points?.some((p: any) => p.drills) ?? false).toBe(false);
   });
 
   it('blocks a drill route that is not a live page, a duplicate route, a missing label language and a stray key', () => {

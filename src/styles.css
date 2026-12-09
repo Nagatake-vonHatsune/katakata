@@ -1935,6 +1935,21 @@ button.nm-rel-cell { cursor: pointer; }
 /* Frequency ladder (Sam, 4 Dec 2026): a vertical % ladder beside the week strip; the word the strip picks lights its rung */
 .kala-freq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8.4rem, 11.5rem); gap: 10px 12px; align-items: start; width: 100%; }
 .kala-freq .kala-week { max-width: none; margin: 0; }
+/* Sudah & Selalu Level 2: «Setiap pagi … pukul …» (every day, the part of the day, a clock), the hub section, «Bab N». */
+.kala-daily { display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 360px; margin: 0 auto; }
+.kala-daily-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.kala-daily-row .nm-week { flex: 1; }
+.kala-daily-sky { font-size: 1.4rem; }
+.kala-daily-small { max-width: 200px; gap: 2px; }
+.kala-daily-small .kala-icon-big, .kala-daily-small .kala-daily-sky { font-size: 1.1rem; }
+.kala-daily-small .kala-week-count { font-size: 0.8rem; }
+.kala-day-tadi { fill: var(--brand); }
+.kala-l2 { margin-top: 14px; }
+.kala-l2-title { margin: 0; font-size: 1.1rem; }
+.kala-locked { opacity: 0.55; }
+.kala-level-pick { margin: 2px 0 6px; }
+.kala-bab-slot:empty { display: none; }
+.kala-bab-slot .kala-bab { margin-left: 0; }
 .kala-freq .nm-week { gap: 3px; }
 .kala-freq .nm-week-day { padding: 4px 0; min-height: 2.4rem; overflow: hidden; }
 .kala-freq .nm-week-day b { font-size: 0.7rem; font-weight: 700; max-width: 100%; }

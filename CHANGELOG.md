@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- **Sudah & Selalu Level 2: chapters 9 to 11, A2 (9 Dec 2026; the concept-ladder plan B.1 and the A2 rungs of the tense-aspect and frequency ladders).** All six parts gain a Level 2 at `#/kala/ms/<part>/2`.
+  - Chapter 9 (Guru c09 g04, g05): «sudah / belum» + a «di-» verb with the thing first («Kek sudah dibeli.», «Surat belum dihantar.», «Kedai akan dibuka esok.»), and «pagi tadi» in «Bila?» with a «tadi» tick on the timeline.
+  - Chapter 10 (c10 g03, g07): ber- verbs in every part (life events «Saya sudah berkahwin.», «Dia masih bersekolah.», «baru berpindah»), and «Setiap pagi saya bersarapan pukul tujuh.» with a week strip and clock.
+  - Chapter 11 (c11 g05): meN- verbs and their things («Saya sudah menghantar surat.», «Awak sedang menulis apa?»).
+  - Left out, taught later: belum against tidak (chapter 13, a note only), semasa / sejak (chapter 14); kerap (extension only); sehari as a frequency.
+  - A level selector on each part, a Level 2 block on the hub (locked before its chapter), «Bab N» on every Level 2 item, a Level 2 section in the chart. Same item types, true-of-picture marking, curated wrong options. Level 1 output unchanged.
+  - Records `state.kala2` apart from Level 1 (migrate, savefile merge); the progress-report line shows both levels; mistakes `kala:ms2:…`.
+  - Teacher mode: a Level 1 / Level 2 choice on the ⏳ tab; nothing written. Guru drill links on c09 g04, g05; c10 g03, g07; c11 g05. Sedia Kelas «Drill: Sudah & Selalu Level 2» at chapters 9, 10 and 11. Hanashishou: seven Malay episodes (chapters 14 to 17) on the Level 2 parts.
+  - Guard (`tests/unit/kala2.test.ts`): 1,967 distinct Level 2 strings pass the stage checker at their own chapter and at 11, malaysian-form, the Indonesian list and Kelas core only. Review file: 1,938 Level 2 rows marked `<part> L2 (chN)`. No change to `content/rules/`, `content/concepts/` or the ledger (proposed pointers and words wanted in HANDOFF).
 - **Warna & Saiz Level 2: chapters 8 and 15 (9 Dec 2026, Sam's decisions of 8 Dec, Journal 313 to 320).** Four parts gain a Level 2 at `#/sifat/ms/<part>/2`.
   - Chapter 8 (Guru c08 g02, g05): warna, saiz and susunan on things you buy and carry (baju, kasut, buku, payung, pen): colours, besar / kecil, tebal / nipis, a pen on a ruler, mahal / murah on price tags («Berapa harga kasut ini?»), and colour + size on one thing («Payung hitam ini besar.»).
   - Chapter 15 (Guru c15 g02 to g08): people (tinggi / pendek, tua / muda, gemuk / kurus; gemuk only about a picture, never to «awak»), «Dia memakai …» (shirt, stripes, shoes, glasses), lost things by colour and feature («Beg saya berwarna hitam dan ada tali panjang.»), shades («biru gelap», «hijau muda»), beg and meja, and a new «yang» Level 2: «Saya mencari beg yang ada zip.», «Yang mana satu? Yang … atau yang …?». «oren / jingga» always together.

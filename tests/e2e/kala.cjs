@@ -1,7 +1,9 @@
 // End-to-end: Sudah & Selalu (時制と頻度, #/kala/ms). Opens the drill from the home screen of a brand-new learner, plays
 // each of the six parts once (explorer, 8 questions, the charts from feedback, the summary with its Hanashishou links),
 // checks the record (state.kala.ms) and the mistake log, the Sedia Kelas chapter 4 button and the Malay interface, then
-// takes the main screens in kancil dark, rebel light and rebel dark. Phone-size screenshots go to docs/sudah-selalu/.
+// takes the main screens in kancil dark, rebel light and rebel dark. Then Level 2 (chapters 9 to 11): hidden at chapter 4,
+// two parts at chapter 9, all six at chapter 11, records in state.kala2, the Sedia Kelas buttons at 9 to 11.
+// Phone-size screenshots go to docs/sudah-selalu/ (Level 2: l2-*).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/kala.cjs
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
@@ -333,6 +335,163 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
     assert(pics, `${tag}: a round with picture options was shown`);
     await c.close();
   }
+
+  // ---------------------------------------------------------------- Level 2 (chapters 9 to 11, A2)
+  // A chapter 4 learner never sees it; a chapter 9 learner gets «Sudah / Belum» («di-» verbs) and «Bila?» («pagi tadi»), the
+  // other parts locked until chapter 10; a chapter 11 learner all six (half of each round chapter 11 items). Records go to
+  // state.kala2 and mistakes to «kala:ms2:…»; the Sedia Kelas buttons at 9, 10 and 11; the summary's Hanashishou links come back
+  // to the Level 2 screen. New screens only are photographed (l2-*).
+  const learnerAt = (ch, lang, settings = {}) => ({ ...freshState(lang, settings), srs: { [`ms-c${String(ch).padStart(2, '0')}-001`]: { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
+  // Indonesian forms and words Level 2 never shows: taught later (semasa, sejak: chapter 14), extension or no core row.
+  const BANNED2 = /\b(nol|persen|telah|sering|kekerapan|semasa|sejak|kerap|bil|emel|sedang bersekolah|sedang dibuka)\b|hari minggu/i;
+  const seen2 = new Set();
+  const collect2 = async (p) => {
+    for (const t of await p.locator('.kala [lang="ms"], .sheet [lang="ms"]').allInnerTexts()) seen2.add(t);
+  };
+  const playL2 = async (p, part, tag, shots = false) => {
+    await p.locator('.kala-play').click();
+    const chs = [];
+    let right = 0;
+    for (let q = 0; q < 8; q++) {
+      await p.waitForSelector('.kala-round2');
+      chs.push(Number(await p.locator('.kala-round').getAttribute('data-ch')));
+      const dir = await p.locator('.kala-round').getAttribute('data-dir');
+      if (shots && q === 0) await shot(`${tag}-q`, p);
+      if (dir === 'build') {
+        const answer = await p.locator('.nm-builder').getAttribute('data-answer');
+        for (const w of answer.split(' ')) await p.locator('.nm-bank .tile', { hasText: new RegExp(`^${w}$`) }).first().click();
+        await p.locator('.nm-check').click();
+      } else {
+        assert((await p.locator('.kala-opt[data-right="true"]').count()) === 1, `${tag} q${q + 1} (${dir}): exactly one right option`);
+        await p.locator(`.kala-opt[data-right="${q === 1 ? 'false' : 'true'}"]`).first().click();
+      }
+      await p.waitForSelector('.nm-feedback .feedback');
+      if ((await p.locator('.nm-feedback .feedback.ok').count()) > 0) right++;
+      await collect2(p);
+      await p.locator('.nm-next').click();
+    }
+    await p.waitForSelector('.nm-score');
+    assert(right === 7, `${tag}: a round of 8 played (${right} right)`);
+    return chs;
+  };
+
+  // Chapter 4 (the first learner): no Level 2 anywhere; its route falls back to Level 1.
+  await page.goto(BASE + '#/kala/ms');
+  await page.waitForSelector('.kala-part-item');
+  assert((await page.locator('.kala-l2').count()) === 0, 'chapter 4: the hub has no Level 2 section');
+  await page.goto(BASE + '#/kala/ms/sudah/2');
+  await page.waitForSelector('.screen[data-part="sudah"] .kala-explore');
+  assert(page.url().endsWith('#/kala/ms/sudah') && (await page.locator('.kala-level-pick').count()) === 0, 'chapter 4: #/kala/ms/sudah/2 falls back to Level 1, with no level choice');
+
+  // Chapter 9 (English interface).
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(9, 'en'));
+    await p.goto(BASE + '#/kala/ms');
+    await p.waitForSelector('.kala-l2');
+    const locked = await p.locator('.kala-l2-item[disabled]').evaluateAll((els) => els.map((e) => e.getAttribute('data-part')));
+    assert((await p.locator('.kala-l2-item').count()) === 6 && locked.join(' ') === 'sedang akan pernah kali', `chapter 9: Level 2 has six parts, four locked until chapter 10 (${locked.join(' ')})`);
+    assert(/chapter 10/i.test(await p.locator('.kala-l2-item[data-part="kali"]').innerText()), 'chapter 9: a locked part says it opens at chapter 10');
+    await p.locator('.kala-l2').scrollIntoViewIfNeeded();
+    await shot('l2-00-hub-ch9', p);
+    await p.goto(BASE + '#/kala/ms/kali/2');
+    await p.waitForSelector('.screen[data-part="kali"] .kala-explore');
+    assert(p.url().endsWith('#/kala/ms/kali'), 'chapter 9: «Berapa kali?» Level 2 falls back to Level 1');
+    assert((await p.locator('.kala-level-btn[data-level="2"]').getAttribute('disabled')) !== null && /chapter 10/i.test(await p.locator('.kala-level-btn[data-level="2"]').innerText()), 'chapter 9: its Level 2 button is off and says chapter 10');
+    // Level 1 → Level 2 from the part screen.
+    await p.goto(BASE + '#/kala/ms/sudah');
+    await p.waitForSelector('.kala-level-pick');
+    await p.locator('.kala-level-btn[data-level="2"]').click();
+    await p.waitForSelector('.kala-level2 .kala-explore');
+    assert(p.url().endsWith('#/kala/ms/sudah/2'), 'chapter 9: the level choice opens #/kala/ms/sudah/2');
+    const who = await p.locator('.kala-explore .kala-pick').first().locator('[lang="ms"]').allInnerTexts();
+    assert(who.join(' ') === 'Kek Surat Pinggan Nasi Kedai', `sudah/2 at chapter 9: things, not people (${who.join(' ')})`);
+    assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Kek sudah dibeli.' && (await p.locator('.kala-bab-slot').innerText()) === 'Bab 9', 'sudah/2: «Kek sudah dibeli.», marked «Bab 9»');
+    await p.locator('.kala-explore .kala-act', { hasText: 'dibuka' }).click();
+    assert((await p.locator('.kala-explore .kala-meaning').innerText()).includes('The shop is already open.'), 'sudah/2: «Kedai sudah dibuka.» means the shop is open');
+    await collect2(p);
+    await shot('l2-01-sudah-ch9', p);
+    let chs = await playL2(p, 'sudah', 'l2-02-sudah-ch9', true);
+    assert(chs.every((x) => x === 9), `sudah/2 at chapter 9: every question is a chapter 9 item (${chs.join(' ')})`);
+    await p.goto(BASE + '#/kala/ms/bila/2');
+    await p.waitForSelector('.kala-level2 .kala-explore');
+    assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Pagi tadi saya masak.' && (await p.locator('.kala-explore svg[data-when="pagi tadi"]').count()) === 1, 'bila/2: «Pagi tadi saya masak.» on the timeline');
+    const forms = await p.locator('.kala-explore .kala-form').allInnerTexts();
+    assert(forms.join('|') === 'semalam|pagi tadi|sekarang|esok', `bila/2: «hari ini» gives way to «pagi tadi» (${forms.join(' ')})`);
+    await collect2(p);
+    await shot('l2-03-bila-ch9', p);
+    chs = await playL2(p, 'bila', 'l2-04-bila-ch9');
+    assert(chs.every((x) => x === 9), `bila/2 at chapter 9: every question is a chapter 9 item (${chs.join(' ')})`);
+    const links = await p.locator('.kala-hs-link').evaluateAll((els) => els.map((e) => e.getAttribute('href')));
+    assert(links.length >= 3 && links.every((h) => h.includes('back=%23%2Fkala%2Fms%2Fbila%2F2')) && links.some((h) => h.includes('lost_wallet')), `bila/2 summary: Hanashishou links come back to Level 2 (${links.length})`);
+    await shot('l2-05-bila-summary', p);
+    let s = await readState(p);
+    for (let k = 0; k < 20 && !s.kala2?.ms?.bila; k++) { await p.waitForTimeout(150); s = await readState(p); }
+    for (const part of ['sudah', 'bila']) assert(s.kala2?.ms?.[part]?.plays === 1 && s.kala2.ms[part].best === 7, `state.kala2.ms.${part} recorded`);
+    assert(!s.kala?.ms?.sudah && !s.kala?.ms?.bila, 'a Level 2 round does not touch the Level 1 record');
+    const m2 = (s.mistakes?.log ?? []).filter((e) => e.game === 'kala');
+    assert(m2.length === 2 && m2.every((e) => /^kala:ms2:(sudah|bila):/.test(e.id)), `Level 2 mistakes have their own IDs (${m2.map((e) => e.id).join(' | ')})`);
+    // Sedia Kelas chapter 9 opens Level 2.
+    await p.goto(BASE + '#/sedia/9');
+    await p.waitForSelector('.kala-drill-btn2');
+    await p.locator('.kala-drill-btn2').click();
+    await p.waitForSelector('.kala-level2');
+    assert(p.url().endsWith('#/kala/ms/sudah/2'), 'the chapter 9 button opens #/kala/ms/sudah/2');
+    await c.close();
+  }
+
+  // Chapter 11 (Japanese interface): every part open; half of each round is chapter 11.
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(11, 'ja'));
+    await p.goto(BASE + '#/kala/ms');
+    await p.waitForSelector('.kala-l2');
+    assert((await p.locator('.kala-l2-item').count()) === 6 && (await p.locator('.kala-l2-item[disabled]').count()) === 0, 'chapter 11: all six Level 2 parts are open');
+    for (const part of PARTS) {
+      await p.goto(BASE + `#/kala/ms/${part}/2`);
+      await p.waitForSelector('.kala-level2 .kala-explore');
+      const acts = await p.locator('.kala-explore .kala-act [lang="ms"]').allInnerTexts();
+      assert(acts.length > 0 && acts.every((a) => /^(ber|be|me|di)/.test(a) || part === 'bila'), `${part}/2: the explorer offers the Level 2 verbs (${acts.slice(0, 4).join(', ')} …)`);
+      if (part === 'kali') {
+        await p.locator('.kala-mode-btn').nth(1).click();
+        const daily = await p.locator('.kala-explore .kala-act [lang="ms"]').allInnerTexts();
+        assert(daily.join(' ') === 'bersarapan bertolak bersenam berenang membaca buku membaca surat khabar memasak', `kali/2 «Setiap pagi …»: only activities with curated times (${daily.join(', ')})`);
+        await p.locator('.kala-explore .kala-act', { hasText: 'bersarapan' }).click();
+        assert((await p.locator('.kala-explore .kala-daily').count()) === 1 && /^Setiap pagi saya bersarapan pukul (enam|tujuh|lapan)\.$/.test(await p.locator('.kala-explore .nm-reading-main b').innerText()), 'kali/2: «Setiap pagi saya bersarapan pukul …» on a clock');
+        await p.locator('.kala-explore .kala-time').nth(1).click();
+        assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Setiap pagi saya bersarapan pukul tujuh.', 'kali/2: the second time is seven');
+        await shot('l2-06-kali-daily-ch11', p);
+      }
+      if (part === 'sedang') {
+        await p.locator('.kala-explore .kala-act', { hasText: 'menulis surat' }).click();
+        assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Saya sedang menulis surat.' && (await p.locator('.kala-bab-slot').innerText()) === 'Bab 11', 'sedang/2: «Saya sedang menulis surat.», marked «Bab 11»');
+        await shot('l2-07-sedang-ch11', p);
+      }
+      await collect2(p);
+      const chs = await playL2(p, part, `l2-${part}-ch11`, part === 'kali');
+      const n11 = chs.filter((x) => x === 11).length;
+      assert(chs.every((x) => x >= 9 && x <= 11) && n11 >= 4, `${part}/2 at chapter 11: ${n11} of 8 are chapter 11 items (${chs.join(' ')})`);
+    }
+    let s = await readState(p);
+    for (let k = 0; k < 20 && !s.kala2?.ms?.bila; k++) { await p.waitForTimeout(150); s = await readState(p); }
+    assert(PARTS.every((x) => s.kala2?.ms?.[x]?.plays === 1), 'chapter 11: a Level 2 record for each part');
+    for (const [ch, route] of [[10, 'kali'], [11, 'sedang']]) {
+      await p.goto(BASE + `#/sedia/${ch}`);
+      await p.waitForSelector('.kala-drill-btn2');
+      await p.locator('.kala-drill-btn2').click();
+      await p.waitForSelector('.kala-level2');
+      assert(p.url().endsWith(`#/kala/ms/${route}/2`), `the chapter ${ch} button opens #/kala/ms/${route}/2`);
+    }
+    await c.close();
+  }
+  const bad2 = [...seen2].filter((t) => BANNED2.test(t));
+  assert(bad2.length === 0, `Level 2: no Indonesian, later or blocked forms in ${seen2.size} Malay strings on screen${bad2.length ? ': ' + bad2.join(' | ') : ''}`);
 
   const bad = [...seenMalay].filter((t) => BANNED.test(t));
   assert(bad.length === 0, `no Indonesian or blocked forms in ${seenMalay.size} Malay strings on screen${bad.length ? ': ' + bad.join(' | ') : ''}`);

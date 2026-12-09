@@ -103,7 +103,7 @@ function render(): void {
     case 'nombor':
       return renderNombor(root, go, arg);
     case 'kala':
-      return renderKala(root, go, arg, sub);
+      return renderKala(root, go, arg, sub, extra);
     case 'banding':
       return renderBanding(root, go, arg, sub);
     case 'sambung':

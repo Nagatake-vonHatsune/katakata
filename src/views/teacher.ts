@@ -4,7 +4,7 @@ import { activities, boards, chapterBoard, jambatanScenes, buildSlides, type Cla
 import { content } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
-import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS } from '../core/kala';
+import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, L2_PARTS as KALA_L2_PARTS } from '../core/kala';
 import { BANDING_PART_ICON, BANDING_PART_MS, BANDING_PARTS } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, SAMBUNG_PARTS } from '../core/sambung';
 import { L2_PARTS, SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS } from '../core/sifat';
@@ -74,7 +74,9 @@ export function renderStrip(): void {
 // ---------------------------------------------------------------- the class launcher (Home, teacher mode)
 
 type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
-const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null; sifatLevel: 1 | 2 } = { tab: 'chapters', src: null, act: null, sifatLevel: 1 };
+/** `level`: the Level 1 | Level 2 choice of the tabs that have a Level 2 (Warna & Saiz, Sudah & Selalu), shared between them. */
+const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null; level: 1 | 2 } = { tab: 'chapters', src: null, act: null, level: 1 };
+const LEVEL_TABS: Tab[] = ['kala', 'sifat'];
 
 function sameSrc(a: ClassSource | null, b: ClassSource): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
@@ -87,7 +89,7 @@ function srcTitle(src: ClassSource): string {
     return `${t('common.chapter', { n: src.chapter })} · ${ch?.title.ms ?? ''}`;
   }
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]}`;
-  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}`;
+  if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''}`;
@@ -113,6 +115,9 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
     case 'nombor':
       return PARTS.map((p, i) => ({ src: { kind: 'nombor', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, PART_MS[p])) }));
     case 'kala':
+      // Level 2 (the level choice above the list): every part, chapters 9 to 11 together.
+      if (pick.level === 2)
+        return KALA_L2_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, KALA_PART_MS[p])) }));
       return KALA_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, KALA_PART_MS[p])) }));
     case 'banding':
       return BANDING_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, BANDING_PART_MS[p])) }));
@@ -120,7 +125,7 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
       return SAMBUNG_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS[p])) }));
     case 'sifat':
       // Level 2 (the level choice above the list): the four parts with a Level 2, chapters 8 and 15 together.
-      if (pick.sifatLevel === 2)
+      if (pick.level === 2)
         return L2_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
       return SIFAT_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
   }
@@ -161,28 +166,28 @@ export function launcher(nav: TeacherNav): HTMLElement {
             ),
           ),
         ),
-        pick.tab === 'sifat'
+        LEVEL_TABS.includes(pick.tab)
           ? h(
               'div',
-              { class: 'seg launch-level sifat-launch-level', role: 'radiogroup', 'aria-label': t('sifat.level') },
+              { class: `seg launch-level ${pick.tab}-launch-level`, role: 'radiogroup', 'aria-label': t('sifat.level') },
               ([1, 2] as const).map((lv) =>
                 h(
                   'button',
                   {
-                    class: 'seg-btn' + (pick.sifatLevel === lv ? ' on' : ''),
+                    class: 'seg-btn' + (pick.level === lv ? ' on' : ''),
                     type: 'button',
                     role: 'radio',
-                    'aria-checked': String(pick.sifatLevel === lv),
+                    'aria-checked': String(pick.level === lv),
                     'data-level': String(lv),
                     onclick: () => {
-                      if (pick.sifatLevel === lv) return;
-                      pick.sifatLevel = lv;
+                      if (pick.level === lv) return;
+                      pick.level = lv;
                       pick.src = null;
                       pick.act = null;
                       draw();
                     },
                   },
-                  t(lv === 1 ? 'sifat.level1' : 'sifat.level2'),
+                  t(`${pick.tab}.level${lv}`),
                 ),
               ),
             )

@@ -70,6 +70,14 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('#/nombor/masa')).toBe(false);
     expect(bad('#/kala/ms')).toBe(false);
     expect(bad('#/kala/ms/kali')).toBe(false);
+    // Sudah & Selalu Level 2 (kala/ms/<part>/2): every part has one; no Level 3, no Level 2 hub.
+    for (const part of ['sudah', 'sedang', 'akan', 'pernah', 'kali', 'bila']) expect(bad(`#/kala/ms/${part}/2`)).toBe(false);
+    expect(kk.kalaL2Parts.get('sudah')).toBe(9);
+    expect(kk.kalaL2Parts.get('kali')).toBe(10);
+    expect(bad('#/kala/ms/jarang/2')).toBe(true);
+    expect(bad('#/kala/ms/sudah/3')).toBe(true);
+    expect(bad('#/kala/ms/sudah/2/x')).toBe(true);
+    expect(bad('#/banding/ms/lebih/2')).toBe(true);
     expect(bad('#/banding/ms')).toBe(false);
     for (const part of ['lebih', 'kurang', 'sama', 'paling', 'sangat', 'mana']) expect(bad(`#/banding/ms/${part}`)).toBe(false);
     expect(bad('#/sambung/ms')).toBe(false);
