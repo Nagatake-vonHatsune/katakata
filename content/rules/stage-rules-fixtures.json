@@ -1248,24 +1248,411 @@
    "check": "affix"
   },
   {
-   "id": "derivation-before-row-chapter-still-applies",
-   "why": "rule 1 starts at the row's own chapter: «seminggu» (L-1275, chapter 10) is still se- + the placed «minggu» (chapter 4) when it appears earlier, as the Stage 1 units use it",
-   "expect": "pass",
+   "id": "whole-word-first-seminggu-before-own-row-fails",
+   "why": "whole word first (Sam, 9 Dec 2026, Journal 340): «seminggu» has its own row (L-1275, chapter 10), so it is checked there and never split into se- + minggu in chapter 4, although «minggu» is placed at 4 (until 9 Dec 2026 it passed as a derivation)",
+   "expect": "fail",
    "segments": [
     {
      "text": "seminggu",
      "chapter": 4
     }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "whole-word-first-seminggu-at-own-row-passes",
+   "why": "«seminggu» passes at its own row chapter (10) and later",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "seminggu",
+     "chapter": 10
+    },
+    {
+     "text": "seminggu",
+     "chapter": 17
+    }
    ]
   },
   {
-   "id": "practice-pool-disemak-keeps-its-derivation",
-   "why": "rule 3: «disemak» is a practice-pool row (L-1305, primes Ch18); at chapter 11 it is still di- + the placed «semak» (chapter 11), as in unit 11B",
-   "expect": "pass",
+   "id": "whole-word-first-disemak-before-own-row-fails",
+   "why": "whole word first (Sam, 9 Dec 2026): «disemak» is a practice-pool row (L-1305, primes Ch18) and is checked there, not as di- + the placed «semak» in chapter 11 (until 9 Dec 2026 it passed as a derivation, as in unit 11B)",
+   "expect": "fail",
    "segments": [
     {
      "text": "disemak",
      "chapter": 11
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "whole-word-first-disemak-at-own-row-passes",
+   "why": "«disemak» passes at its own row chapter (18)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "disemak",
+     "chapter": 18
+    }
+   ]
+  },
+  {
+   "id": "whole-word-first-semasa-13-fails",
+   "why": "whole word first: «semasa» (L-1211, chapter 14) is not se- + masa in chapter 13, although «masa» is placed at 4",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "semasa",
+     "chapter": 13
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "whole-word-first-semasa-14-passes",
+   "why": "«semasa» passes at its own row chapter (14)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "semasa",
+     "chapter": 14
+    }
+   ]
+  },
+  {
+   "id": "se-equative-sebesar-6-fails",
+   "why": "se- equative is not taught (Guru c06 g03 teaches only the whole words setinggi and semahal): «sebesar» has no row of its own and fails at chapter 6",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sebesar",
+     "chapter": 6
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-equative-semurah-6-fails",
+   "why": "«semurah» (no row; the whole word is semahal) fails at chapter 6",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "semurah",
+     "chapter": 6
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-equative-seluas-6-fails",
+   "why": "«seluas» (no row) fails at chapter 6, «luas» being a chapter 6 adjective",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "seluas",
+     "chapter": 6
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-equative-sebesar-17-still-fails",
+   "why": "se- equative is taught in no chapter: «sebesar» still fails at chapter 17",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sebesar",
+     "chapter": 17
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-equative-whole-words-pass-at-6",
+   "why": "the two chapter 6 whole words setinggi and semahal pass at 6 (own rows L-0269 and L-0270)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "setinggi",
+     "chapter": 6
+    },
+    {
+     "text": "semahal",
+     "chapter": 6
+    }
+   ]
+  },
+  {
+   "id": "se-equative-whole-word-before-6-fails",
+   "why": "«setinggi» before its own row (chapter 6) fails: whole word first",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "setinggi",
+     "chapter": 5
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "ter-superlative-termahal-6-fails",
+   "why": "productive ter- + an adjective with no row of its own is not taught before chapter 16 (Guru c06 g06): «termahal» fails at chapter 6",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "termahal",
+     "chapter": 6
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "ter-superlative-terkecil-6-fails",
+   "why": "«terkecil» (no row) fails at chapter 6",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "terkecil",
+     "chapter": 6
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "ter-superlative-termahal-15-fails",
+   "why": "«termahal» still fails at chapter 15",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "termahal",
+     "chapter": 15
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "ter-superlative-termahal-16-passes",
+   "why": "from chapter 16 (Guru c06 g06, c16 g16) «termahal» is ter- + the known adjective «mahal»",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "termahal",
+     "chapter": 16
+    }
+   ]
+  },
+  {
+   "id": "ter-superlative-whole-words-pass-at-6",
+   "why": "the chapter 6 whole words pass at 6 (own rows) and the listed terbaru and tertinggi pass at 6 as ter- + a known adjective",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "termurah",
+     "chapter": 6
+    },
+    {
+     "text": "terbesar",
+     "chapter": 6
+    },
+    {
+     "text": "terbaik",
+     "chapter": 6
+    },
+    {
+     "text": "tercantik",
+     "chapter": 6
+    },
+    {
+     "text": "terbaru",
+     "chapter": 6
+    },
+    {
+     "text": "tertinggi",
+     "chapter": 6
+    }
+   ]
+  },
+  {
+   "id": "se-counter-seorang-7-fails",
+   "why": "se- + counter is taught at chapter 8 (Guru c08 g03): «seorang» (a Ch8 extension row, no row in core content) fails at chapter 7",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "seorang",
+     "chapter": 7
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-counter-seorang-8-passes",
+   "why": "«seorang» passes at chapter 8 as se- + the counter «orang» (card ms-c08-001)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "seorang",
+     "chapter": 8
+    }
+   ]
+  },
+  {
+   "id": "se-counter-sebuah-8-passes",
+   "why": "«sebuah» passes at its own row chapter (8, L-0362)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "sebuah",
+     "chapter": 8
+    }
+   ]
+  },
+  {
+   "id": "se-counter-sebuah-7-fails",
+   "why": "«sebuah» before its own row fails: whole word first, no se- + buah in chapter 7",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sebuah",
+     "chapter": 7
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "se-counter-sehelai-8-passes",
+   "why": "«sehelai» (Ch8 extension row, no row in core content) is se- + the counter «helai» from chapter 8",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "sehelai",
+     "chapter": 8
+    }
+   ]
+  },
+  {
+   "id": "se-counter-sehelai-7-fails",
+   "why": "«sehelai» fails at chapter 7 (se- + counter is taught at 8)",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sehelai",
+     "chapter": 7
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-time-setahun-not-taught-fails",
+   "why": "se- + a time noun is not taught as a pattern (Guru c04, c07 g07: whole words only): «setahun» (a Ch4 extension row, no row in core content) fails even at chapter 17",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "setahun",
+     "chapter": 17
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "se-time-sehari-before-own-row-fails",
+   "why": "«sehari» (L-1278, chapter 11) fails at chapter 10: whole word first",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sehari",
+     "chapter": 10
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "se-time-sehari-at-own-row-passes",
+   "why": "«sehari» and «sebulan» pass at their own rows (11 and 7)",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "sebulan",
+     "chapter": 7
+    },
+    {
+     "text": "sehari",
+     "chapter": 11
+    }
+   ]
+  },
+  {
+   "id": "se-other-serumah-fails",
+   "why": "se- + another known word («serumah», a Ch10 extension row, no row in core content) is no taught sense: it fails at chapter 12",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "serumah",
+     "chapter": 12
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "whole-words-pass-at-their-own-rows",
+   "why": "forms that look like se- or ter- words with a row of their own pass at that row: sekolah 2, sekarang 4, selalu 4, setiap 4, sebab 5, terus 7, semua 8",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "sekolah",
+     "chapter": 2
+    },
+    {
+     "text": "sekarang",
+     "chapter": 4
+    },
+    {
+     "text": "selalu",
+     "chapter": 4
+    },
+    {
+     "text": "setiap",
+     "chapter": 4
+    },
+    {
+     "text": "sebab",
+     "chapter": 5
+    },
+    {
+     "text": "terus",
+     "chapter": 7
+    },
+    {
+     "text": "semua",
+     "chapter": 8
+    }
+   ]
+  },
+  {
+   "id": "whole-words-before-their-own-rows-fail",
+   "why": "«sekarang» in chapter 3 and «setiap» in chapter 3 are checked at their own row (4), not as se- + a known word",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "sekarang",
+     "chapter": 3
+    },
+    {
+     "text": "setiap",
+     "chapter": 3
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "terima-passes-in-its-extension-view",
+   "why": "«terima» (L-1349, Ch9 (extension)) passes in ⚡ 9 content, where its row is placed, and is not split into ter- + ima",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "terima",
+     "chapter": 9,
+     "extension": 9
     }
    ]
   },

@@ -180,6 +180,9 @@ export class Checker {
     this.notParticle = new Set(rules.particles.flatMap((p) => p.not_particle ?? []));
     this.wholeWords = rules.whole_words.map((w) => [w.form, w.chapter]);
     this.superlatives = new Set(rules.ter_superlatives);
+    // Productive se- and ter- senses and the chapter Guru first teaches each (stage-rules.json, affix_senses); chapter null = not taught.
+    this.senseList = rules.affix_senses ?? [];
+    this.timeBases = new Set(this.senseList.find((x) => x.sense === 'se- + time noun')?.bases ?? []);
     const look = rules.lookalike_roots;
     this.roots = new Set([...look.kata_kata_allow_list.split(/\s+/).filter(Boolean), ...look.sam_local]);
     this.mentions = Object.fromEntries(Object.entries(opts.mentions ?? {}).map(([k, v]) => [norm(k), v]));
@@ -220,19 +223,52 @@ export class Checker {
     return this.rowsOf(term).every((r) => r._chapter === null) && parts.every((t) => this.entries.has(t));
   }
   knownBy(term, ch) { return this.rowsOf(term).some((r) => r._chapter !== null && r._chapter <= ch); }
-  noun(t) {
-    return this.cardsOf(t).some((c) => ['n', 'noun', 'counter', 'num'].includes(c.pos)) ||
-      this.rowsOf(t).some((r) => r._chapter !== null && ['n', 'noun', 'counter'].includes(r.POS));
-  }
   isAdj(t) { return this.cardsOf(t).some((c) => c.pos === 'adj'); }
   isVerb(t) { return this.cardsOf(t).some((c) => c.pos === 'v'); }
+
+  /** True when the form has a live ledger row of its own with a chapter in this view (an extension row counts only in an extension view). */
+  ownRow(w) { return this.rowsOf(w).some((r) => r._chapter !== null && r['Review status'] !== 'Retired'); }
+  /** A counter (penjodoh bilangan): a Kelas card or a ledger row of that part of speech. */
+  isCounter(t) {
+    return this.cardsOf(t).some((c) => c.pos === 'counter') ||
+      this.rowsOf(t).some((r) => r._chapter !== null && ['counter', 'classifier'].includes(r.POS));
+  }
+  /** The chapter Guru first teaches a se- / ter- sense; null when it teaches none (whole words only). */
+  senseFrom(sense) {
+    const e = this.senseList.find((x) => x.sense === sense);
+    return e && typeof e.chapter === 'number' ? e.chapter : null;
+  }
+
+  /**
+   * A form read as se- or ter- + a known base, with no ledger row of its own (Sam, 9 Dec 2026, Journal 340): which sense it would be and the chapter
+   * Guru first teaches that sense (`from`; null = not taught, so only a ledger row of its own can make the form legal). A form with a row of its own
+   * is a whole word and is never split (null). A ter- + verb form is the accident family, gated in `families()`, not here.
+   * @returns {{sense: string, base: string, from: number|null}|null}
+   */
+  affixSense(w) {
+    if (this.ownRow(w)) return null;
+    if (w.startsWith('se') && w.length > 3) {
+      const base = w.slice(2);
+      if (!this.isBase(base)) return null;
+      if (this.isCounter(base)) return { sense: 'se- counter', base, from: this.senseFrom('se- counter') };
+      if (this.timeBases.has(base)) return { sense: 'se- + time noun', base, from: this.senseFrom('se- + time noun') };
+      if (this.isAdj(base)) return { sense: 'se- equative', base, from: this.senseFrom('se- equative') };
+      return { sense: 'se- + other word', base, from: null };
+    }
+    if (w.startsWith('ter') && w.length > 5) {
+      const base = w.slice(3);
+      if (this.superlatives.has(w)) return { sense: 'ter- superlative (listed)', base, from: this.gates['ter- superlative'] };
+      if (this.isBase(base) && this.isAdj(base)) return { sense: 'ter- superlative', base, from: this.senseFrom('ter- superlative') };
+    }
+    return null;
+  }
 
   /** Productive Stage 1 forms only after their rule; the root is checked separately. Returns [base, rule] or null. */
   derivation(w, ch) {
     if (ch === null) return null;
-    // Rule 1: a form whose own ledger row is placed at or before this chapter is a whole word, never split (biasanya, akhirnya, terlalu).
-    // Before its row's chapter a regular derivation from a placed base still applies (seminggu in chapter 4; «disemak», placed Ch18, in 11B).
-    if (this.placedBy(w, ch)) return null;
+    // Whole word first (Sam, 9 Dec 2026, Journal 340): a form with a ledger row of its own is checked at that row's chapter and is never split into an
+    // affix and a root, before that chapter either (semasa, Ch14, is not se- + masa in chapter 13; seminggu, Ch10, is not se- + minggu in chapter 4).
+    if (this.ownRow(w)) return null;
     // Full reduplication X-X (kesan-kesan, buku-buku) is read as placed where X is placed; a form with a ledger row of its own
     // (kanak-kanak, malam-malam, pagi-pagi, sama-sama) keeps that row and chapter: its own row always wins (Sam, 17 Nov 2026).
     const rd = /^([a-z]+)-([a-z]+)$/.exec(w);
@@ -247,13 +283,16 @@ export class Checker {
     // form and the whole word is not a ledger word or a listed non-particle (adalah, masalah).
     if (w.endsWith('lah') && w.length > 5 && this.placedBy('lah', ch) && !this.placed.has(w) && !this.notParticle.has(w) && this.known.has(w.slice(0, -3)))
       return [w.slice(0, -3), '-lah'];
+    // se- and ter- forms with no row of their own pass only from the chapter where Guru teaches that sense (affixSense); the base is checked separately.
     if (w.startsWith('se') && w.length > 3) {
-      const base = w.slice(2);
-      if (this.noun(base)) return [base, 'se- noun; base chapter checked separately'];
-      if (ch >= g['se- comparison'] && this.knownBy(base, ch) && this.isAdj(base)) return [base, 'se- comparison'];
+      const sn = this.affixSense(w);
+      if (sn && sn.from !== null && ch >= sn.from) return [sn.base, `${sn.sense}; base chapter checked separately`];
     }
     if (w.startsWith('di') && ch >= g['di-'] && this.knownBy(w.slice(2), ch)) return [w.slice(2), 'di- passive'];
-    if (w.startsWith('ter') && ch >= g['ter- superlative'] && this.superlative(w) && this.knownBy(w.slice(3), ch)) return [w.slice(3), 'ter- superlative'];
+    if (w.startsWith('ter')) {
+      const sn = this.affixSense(w);
+      if (sn && sn.from !== null && ch >= sn.from && this.knownBy(sn.base, ch)) return [sn.base, 'ter- superlative'];
+    }
     if (w.endsWith('an') && ch >= g['-an'] && this.knownBy(w.slice(0, -2), ch) && this.isVerb(w.slice(0, -2))) return [w.slice(0, -2), '-an nominalisation'];
     return null;
   }
@@ -367,6 +406,15 @@ export class Checker {
           if (ch < g['di-'] && w.startsWith('di') && ck.placed.has(w.slice(2)) && ck.isVerb(w.slice(2))) early.push(`di- passive before chapter ${g['di-']}`);
           if (ch < g['ter- superlative'] && w.startsWith('ter') && ck.isAdj(w.slice(3))) early.push(`ter- superlative before chapter ${g['ter- superlative']}`);
           for (const reason of early) add(violations, s, 'affix', w, reason);
+        }
+        // se- / ter- with no row of its own: only from the chapter Guru teaches that sense (Sam, 9 Dec 2026, Journal 340).
+        if (ch !== null && !exempt.has(w)) {
+          const sn = ck.affixSense(w);
+          if (sn && (sn.from === null || ch < sn.from))
+            add(violations, s, 'affix', w,
+              sn.from === null
+                ? `${sn.sense} form (${sn.base}): Guru teaches no such pattern, only whole words, so it needs a ledger row of its own.`
+                : `${sn.sense} form (${sn.base}) before chapter ${sn.from}, where Guru teaches it; it has no ledger row of its own.`);
         }
         const derivedForm = ck.derivation(w, ch);
         const affixBase = derivedForm ? derivedForm[0] : w;
@@ -497,6 +545,17 @@ export function ruleProblems(opts = {}) {
       if (placedChapter(r['Kata-Kata place']) !== 6 || !isExtensionPlace(r['Kata-Kata place']))
         problems.push(`ter- superlative «${form}»: ledger ${r.ID} is placed «${r['Kata-Kata place']}»; a superlative with its own row must be a chapter 6 whole word or a «Ch6 (extension)» row`);
   }
+  // The se- / ter- senses (Sam, 9 Dec 2026): every sense has a chapter 1 to 18 or null (not taught), and the accident sense matches its gate.
+  const senses = rules.affix_senses ?? [];
+  for (const need of ['se- counter', 'se- equative', 'se- + time noun', 'ter- superlative', 'ter- accident'])
+    if (!senses.some((x) => x.sense === need)) problems.push(`affix_senses: no entry for «${need}»`);
+  for (const x of senses)
+    if (x.chapter !== null && !(Number.isInteger(x.chapter) && x.chapter >= 1 && x.chapter <= 18)) problems.push(`affix_senses «${x.sense}»: chapter ${x.chapter} is not 1 to 18 or null`);
+  const acc = senses.find((x) => x.sense === 'ter- accident');
+  const gate = rules.affix_gates.find((x) => x.family === 'ter- accident');
+  if (acc && gate && acc.chapter !== gate.chapter) problems.push(`affix_senses «ter- accident» chapter ${acc.chapter} is not the ter- accident gate (${gate.chapter})`);
+  for (const old of ['se- comparison', 'se- + classifier'])
+    if (rules.affix_gates.some((x) => x.family === old)) problems.push(`affix_gates still has «${old}»; affix_senses replaced it`);
   const sam = [...rules.lookalike_roots.sam_local].sort();
   const file = [...roots].sort();
   if (JSON.stringify(sam) !== JSON.stringify(file))
