@@ -27,8 +27,8 @@ describe('stage rules (maintained in Kata-Kata since 30 Nov 2026)', () => {
       for (const s of c.segments) expect(s.chapter === null || typeof s.chapter === 'number', c.id).toBe(true);
     }
   });
-  it('runs all 195 fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
-    expect(cases).toHaveLength(195);
+  it('runs all 226 fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
+    expect(cases).toHaveLength(226);
     const wrong = cases.filter((c: any) => !fixtureAgrees(c, runFixtureCase(checker, c))).map((c: any) => c.id);
     expect(wrong).toEqual([]);
   });
@@ -193,11 +193,23 @@ describe('rows with no chapter (shared rule, Cikgu Sensai step 6c-1, rules commi
     expect(keys(new Checker({ ledger: other }), 'Biasa sahaja.')).toEqual([]);
     expect(gaps(new Checker({ ledger: other }), 'Biasa sahaja.')).toEqual(['biasa', 'sahaja']);
   });
-  it('before its own chapter a placed form still derives from a placed root, and a retired row is not live', () => {
+  it('whole word from its row, or earlier only as a taught affix sense plus a placed root (Sam, 10 Dec 2026); a retired row is not live', () => {
+    // se- + a time noun is taught in no chapter, so a seminggu whose row is Ch10 is not se- + minggu in chapter 4.
     const l = [row('L-0001', 'minggu', 'Ch2', { Origin: 'Vocab Bank v2' }), row('L-0002', 'seminggu', 'Ch10', { Origin: 'Vocab Bank v2' })];
-    expect(keys(new Checker({ ledger: l }), 'seminggu', 4)).toEqual([]);
-    expect(new Checker({ ledger: l }).derivation('seminggu', 4)).toEqual(['minggu', 'se- noun; base chapter checked separately']);
+    expect(keys(new Checker({ ledger: l }), 'seminggu', 4)).toEqual(['ledger:seminggu']);
+    expect(new Checker({ ledger: l }).derivation('seminggu', 4)).toBeNull();
     expect(new Checker({ ledger: l }).derivation('seminggu', 10)).toBeNull();
+    expect(keys(new Checker({ ledger: l }), 'seminggu', 10)).toEqual([]);
+    // Placed from Ch4 (L-1275, L-1063 after Journal 341), it is a whole word at 4.
+    const placed = [row('L-0001', 'minggu', 'Ch4', { Origin: 'Vocab Bank v2' }), row('L-0002', 'seminggu', 'Ch4; Ch10 (unit 10A)', { Origin: 'Vocab Bank v2' })];
+    expect(keys(new Checker({ ledger: placed }), 'seminggu', 4)).toEqual([]);
+    expect(new Checker({ ledger: placed }).derivation('seminggu', 4)).toBeNull();
+    // di- is taught from chapter 9, so disemak (row Ch18) is di- + the placed semak from chapter 11 on, not before 9.
+    const d = [row('L-0003', 'semak', 'Ch11', { 'Affix tag': 'root' }), row('L-0004', 'disemak', 'Kata-Kata practice pool (not core); Dunia · Kata biasa (primes Ch18)', { 'Affix tag': 'di-' })];
+    expect(new Checker({ ledger: d }).derivation('disemak', 11)).toEqual(['semak', 'di- passive']);
+    expect(new Checker({ ledger: d }).derivation('disemak', 8)).toBeNull();
+    const retired = [row('L-0001', 'minggu', 'Ch2'), row('L-0002', 'seminggu', 'Retired: duplicate', { 'Review status': 'Retired' })];
+    expect(new Checker({ ledger: retired }).ownRow('seminggu')).toBe(false);
   });
 });
 
@@ -231,5 +243,50 @@ describe('extension rows (shared rule, rules commit fc7dec4)', () => {
     // ⚡ 9 may not use chapter 6's extension word: it counts as no row there.
     expect(found(c, [seg(9, 'pertandingan', 9)])).toEqual(['ledger gap:pertandingan']);
     expect(found(c, [seg(4, 'tanding', 4)])).toEqual([]);
+  });
+});
+
+describe('se- and ter- forms with no row of their own (Sam, 9 and 10 Dec 2026, Journal 340 and 342)', () => {
+  const rules = loadRules().rules;
+  const seg = (chapter: number, text: string, extension?: number) => [{ unit: `fixture-c${chapter}`, chapter, source: 'fixture', text, kind: 'model', extension }];
+  const bad = (chapter: number, text: string) => Object.values(checker.inspect(seg(chapter, text)).violations).map((e: any) => `${e.check}:${e.term}`);
+  it('keeps the sense table: counter 8, ter- 16, equative and time not taught', () => {
+    const by = Object.fromEntries(rules.affix_senses.map((x: any) => [x.sense, x.chapter]));
+    expect(by).toEqual({ 'se- counter': 8, 'se- equative': null, 'se- + time noun': null, 'ter- superlative': 16, 'ter- accident': 16 });
+  });
+  it('«disemak» passes at chapter 11 (di- + semak) and fails at 8; «seminggu» and «sebulan» pass at chapter 4 as whole words (L-1275, L-1063)', () => {
+    expect(bad(11, 'disemak')).toEqual([]);
+    expect(bad(8, 'disemak')).toContain('ledger:disemak');
+    for (const w of ['seminggu', 'sebulan']) {
+      expect(bad(4, w), w).toEqual([]);
+      expect(bad(3, w), `${w} before its row`).toContain(`ledger:${w}`);
+    }
+  });
+  it('«semasa» fails at chapter 13 and passes at 14', () => {
+    expect(bad(13, 'semasa')).toEqual(['ledger:semasa']);
+    expect(bad(14, 'semasa')).toEqual([]);
+  });
+  it('sebesar, semurah, termahal, terkecil and seluas fail at chapter 6', () => {
+    for (const w of ['sebesar', 'semurah', 'termahal', 'terkecil', 'seluas']) expect(bad(6, w), w).toContain(`affix:${w}`);
+  });
+  it('seorang and sebuah pass at their teaching chapter (8) and not before', () => {
+    expect(bad(8, 'seorang')).toEqual([]);
+    expect(bad(8, 'sebuah')).toEqual([]);
+    expect(bad(7, 'seorang')).toContain('affix:seorang');
+    expect(bad(7, 'sebuah')).toContain('ledger:sebuah');
+  });
+  it('sekolah, sekarang, selalu, setiap, sebab, semua, terima and terus pass at their own rows', () => {
+    for (const [ch, w] of [[2, 'sekolah'], [4, 'sekarang'], [4, 'selalu'], [4, 'setiap'], [5, 'sebab'], [8, 'semua'], [7, 'terus']] as const) {
+      expect(bad(ch, w), w).toEqual([]);
+      expect(bad(ch - 1, w), `${w} before its row`).toContain(`ledger:${w}`);
+    }
+    // terima is L-1349, Ch9 (extension): placed in ⚡ 9 content only
+    expect(Object.values(checker.inspect(seg(9, 'terima', 9)).violations)).toEqual([]);
+  });
+  it('productive ter- + an adjective opens at 16, the listed superlatives at 6', () => {
+    expect(bad(15, 'termahal')).toContain('affix:termahal');
+    expect(bad(16, 'termahal')).toEqual([]);
+    expect(bad(6, 'terbaru')).toEqual([]);
+    expect(bad(5, 'terbaru')).toContain('affix:terbaru');
   });
 });

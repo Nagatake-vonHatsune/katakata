@@ -102,7 +102,7 @@ describe('word lists', () => {
       [AWAK.ledger, AWAK.ms],
       ...ACTIVITIES.flatMap((a) => a.ledger.map((id) => [id, ''] as [string, string])),
       ...Object.entries(WHEN).flatMap(([w, x]) => x.ledger.map((id) => [id, x.ledger.length === 1 ? w : ''] as [string, string])),
-      ...Object.entries(WORDS).flatMap(([w, list]) => list.map((id) => [id, w === 'seminggu' ? 'minggu' : w] as [string, string])),
+      ...Object.entries(WORDS).flatMap(([w, list]) => list.map((id) => [id, w] as [string, string])),
     ];
     for (const [id, word] of ids) {
       const row = byId.get(id);
@@ -120,11 +120,17 @@ describe('word lists', () => {
     }
   });
 
-  it('«seminggu»: its own row L-1275 is Ch10, so the drill rests on minggu (L-0167, Ch4) and the se- + time noun rule', () => {
-    expect(placedChapter(byId.get('L-1275')!['Kata-Kata place'])).toBe(10);
+  it('«seminggu» and «sebulan» are whole words placed from Ch4 (Sam, 10 Dec 2026, Journal 341); the rules teach no se- + time noun', () => {
+    // L-1275 «Ch4; Ch10 (unit 10A)» and L-1063 «Ch4; Ch7»: a «ChA; ChB» cell is placed at its earliest chapter (as L-0359 kotak «Ch8; Ch15»).
+    expect(placedChapter(byId.get('L-1275')!['Kata-Kata place'])).toBe(4);
+    expect(placedChapter(byId.get('L-1063')!['Kata-Kata place'])).toBe(4);
+    expect(placedChapter(byId.get('L-0359')!['Kata-Kata place'])).toBe(8);
+    expect(corePlaced('L-1275')).toBe(4);
     expect(corePlaced('L-0167')).toBe(4);
     const rules = JSON.parse(readFileSync(new URL('../../content/rules/stage-rules.json', import.meta.url), 'utf8'));
-    expect(JSON.stringify(rules)).toContain("Time nouns (seminggu) follow their base's chapter (4)");
+    const time = rules.affix_senses.find((x: any) => x.sense === 'se- + time noun');
+    expect(time.chapter).toBeNull();
+    expect(rules.format.ledger_rows_and_chapters).toContain('Sam, 10 Dec 2026, Journal 342');
   });
 
   it('words left out of Level 1 really are later or missing in the ledger (the report lists them)', () => {
