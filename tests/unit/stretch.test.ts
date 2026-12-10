@@ -48,7 +48,7 @@ describe('⚡ content', () => {
   it('ships the live ⚡ packs; ⚡ 4 has 19 extension cards, 6 frames with decoys, 14 dialogue lines with 5 reply steps', () => {
     const live = (JSON.parse(readFileSync(join(root, 'tools/import-overrides.json'), 'utf8')).live_stretch as string[]).slice().sort();
     expect(content.stretch.map((x) => x.id).sort()).toEqual(live);
-    expect(x04.cards).toHaveLength(19);
+    expect(x04.cards).toHaveLength(18);
     expect(x04.frames).toHaveLength(6);
     expect(x04.scenario.lines).toHaveLength(14);
     expect(stretchReplyIds(4)).toHaveLength(5);
@@ -56,7 +56,10 @@ describe('⚡ content', () => {
   it('every ⚡ pack: sequential card IDs, 4 to 6 frames with decoys that are no tile, 8 to 14 lines with 3 to 5 reply steps', () => {
     for (const x of content.stretch) {
       const n = String(x.chapter).padStart(2, '0');
-      expect(x.cards.map((c) => c.id), x.id).toEqual(Array.from({ length: x.cards.length }, (_, i) => `ms-x${n}-${String(i + 1).padStart(3, '0')}`));
+      // Sequential, except for a retired ⚡ ID (its row became core; the number is never reused, so the card after it keeps its ID): ms-x04-012 (S2b, 10 Dec 2026).
+      const retired = Object.keys(MOVED_CARDS).filter((id) => id.startsWith(`ms-x${n}-`));
+      const want = Array.from({ length: x.cards.length + retired.length }, (_, i) => `ms-x${n}-${String(i + 1).padStart(3, '0')}`).filter((id) => !retired.includes(id));
+      expect(x.cards.map((c) => c.id), x.id).toEqual(want);
       expect(x.frames.length, x.id).toBeGreaterThanOrEqual(4);
       expect(x.frames.length, x.id).toBeLessThanOrEqual(6);
       for (const f of x.frames) {
@@ -221,7 +224,7 @@ describe('⚡ unlock', () => {
     for (const c of x04.cards) s.srs[c.id] = known();
     expect(stretchProgress(4, s).done).toBe(false);
     for (const f of x04.frames) s.frames[f.id] = { tries: 1, correct: 1 };
-    expect(stretchProgress(4, s)).toMatchObject({ known: 19, total: 19, framesBuilt: 6, framesTotal: 6, done: false });
+    expect(stretchProgress(4, s)).toMatchObject({ known: 18, total: 18, framesBuilt: 6, framesTotal: 6, done: false });
     recordDialogue(s, 'x04', 2, 5);
     expect(stretchProgress(4, s).done).toBe(false);
     recordDialogue(s, 'x04', 3, 5);
@@ -275,14 +278,20 @@ describe('Cari Benda ⚡', () => {
 });
 
 describe('moved cards (Jambatan → ⚡)', () => {
-  it('maps every promoted Jambatan ID to a live ⚡ card with the same word in its ledger row; the old IDs are retired', () => {
+  it('maps every promoted Jambatan ID to a live ⚡ card with the same word in its ledger row (and ms-x04-012 to the Kelas card of «kerap»); the old IDs are retired', () => {
     expect(Object.keys(MOVED_CARDS).length).toBeGreaterThanOrEqual(7);
     const importer = readFileSync(join(root, 'tools/import_hanashishou_bridge.py'), 'utf8');
     const ledger = readFileSync(join(root, 'content/ledger/malay-ledger.csv'), 'utf8');
     for (const [from, to] of Object.entries(MOVED_CARDS)) {
       expect(content.cards.has(from), from).toBe(false);
-      expect(content.cards.get(to)?.scene, to).toBe(`stretch-${to.slice(3, 6)}`);
       expect(importer).toContain(`"${from}"`);
+      if (to.startsWith('ms-c')) {
+        // S2b (10 Dec 2026): «kerap» became a core row, so its ⚡ card moved to the Kelas card.
+        expect(content.cards.get(to)?.scene, to).toBe(`kelas-c${to.slice(4, 6)}`);
+        expect(ledger, to).toMatch(new RegExp(`,(${to}|"[^"]*${to}[^"]*"),Ch${Number(to.slice(4, 6))},`));
+        continue;
+      }
+      expect(content.cards.get(to)?.scene, to).toBe(`stretch-${to.slice(3, 6)}`);
       expect(ledger, to).toMatch(new RegExp(`,${to},Ch${Number(to.slice(4, 6))} \\(extension\\),`));
     }
     expect(content.cards.get(MOVED_CARDS['ms-j-social-22'])!.term).toBe('beri');

@@ -39,7 +39,7 @@ export const KALA_PART_ICON: Record<KalaPart, string> = { sudah: '✅', sedang: 
 
 export type SubjectId = 'saya' | 'dia' | 'kami' | 'mereka' | ThingId;
 /** Level 2 (chapter 9): the thing a «di-» sentence is about comes first, as its subject («Kek sudah dibeli.»). */
-export type ThingId = 'kek' | 'surat' | 'pinggan' | 'nasi' | 'kedai';
+export type ThingId = 'kek' | 'surat' | 'pinggan' | 'nasi' | 'kedai' | 'emel' | 'borang' | 'fail' | 'teh' | 'pintu' | 'pasar';
 export interface Subject {
   id: SubjectId;
   ms: string;
@@ -79,8 +79,8 @@ export interface Activity {
   slots: Slot[];
   /** Subjects that make a natural sentence (all when absent). */
   subjects?: SubjectId[];
-  /** Level 2: the chapter that teaches the verb (9 «di-», 10 ber-, 11 meN-); Level 1 activities have none (chapter 4). */
-  ch?: KalaLevel2;
+  /** Level 2: the chapter that teaches the verb (9 «di-», 10 ber-, 11 meN-), or 7 for a line whose only later word is «ke» (S2b); Level 1 activities have none (chapter 4). */
+  ch?: KalaChapter;
   /** Level 2: the only forms the activity takes within its slots (all when absent). */
   forms?: Form[];
   /** Level 2: an English or Japanese line for a form where the generic one would be wrong («Saya sudah berkahwin» = I am married). */
@@ -421,6 +421,32 @@ export function approxSentence(n: number, subjectId: SubjectId, actId: string): 
     ja: `${s.ja}${rung.jaAdv}${a.ja.masu}。`,
   };
 }
+
+/**
+ * «kerap» (L-1498, often; the formal partner of «selalu»; core Kelas Ch4 since 10 Dec 2026, Sam, Journal 343 to 345) joins the rough
+ * frequency words: it is shown beside the ladder and never graded. It has no rung and no percentage (Sam's scale of 4 Dec is
+ * unchanged: «kerap» sits between «biasanya» and «kadang-kadang» in meaning, which is a call for Sam), so no count of days maps to it
+ * (`APPROX`, `rungOf` and `LADDER` never name it), and no round asks for it or offers it. Only the lines of the S2b proposals
+ * (docs/review/s2b-ledger-proposals.csv) exist: one at chapter 4 and two at chapter 10.
+ */
+export const KERAP = { word: 'kerap', ledger: ['L-1498'], en: 'often', ja: 'よく' } as const;
+export interface KerapLine { subject: SubjectId; act: string; ch: 4 | 10 }
+export const KERAP_LINES: KerapLine[] = [
+  { subject: 'saya', act: 'golf', ch: 4 },
+  { subject: 'saya', act: 'bersenam', ch: 10 },
+  { subject: 'dia', act: 'berenang', ch: 10 },
+];
+export interface KerapSentence { word: 'kerap'; text: string; en: string; ja: string; ch: 4 | 10; subject: SubjectId; act: string }
+const kerapOf = (l: KerapLine): KerapSentence => {
+  const s = subject(l.subject);
+  const a = activity(l.act);
+  return { word: 'kerap', text: `${s.ms} kerap ${a.ms}.`, en: `${s.en} often ${pres(s, a)}.`, ja: `${s.ja}よく${a.ja.masu}。`, ch: l.ch, subject: l.subject, act: l.act };
+};
+/** The «kerap» lines a level shows: Level 1 (no level) the chapter 4 line, a Level 2 level the lines up to that chapter. */
+export const kerapLines = (level?: KalaLevel2): KerapSentence[] => KERAP_LINES.filter((l) => l.ch <= (level ?? 4)).map(kerapOf);
+/** The «kerap» line for the explorer's chosen person and activity, if it is one of the curated lines open at the level. */
+export const kerapSentence = (subjectId: SubjectId, actId: string, level?: KalaLevel2): KerapSentence | null =>
+  kerapLines(level).find((k) => k.subject === subjectId && k.act === actId) ?? null;
 
 // ---------------------------------------------------------------- reply exchanges
 
@@ -839,6 +865,8 @@ export const hsPlayUrl = (base: string, pack: string, episode: string, concept: 
 
 /** A Level 2 level: the learner's chapter, 9 to 11 (11 on a teacher's device and in class). */
 export type KalaLevel2 = 9 | 10 | 11;
+/** The chapter a Level 2 line is checked at: 9 to 11, or 7 (S2b, 10 Dec 2026: «Kami sudah pergi ke pantai.», «Saya pernah ke Malaysia.»; Level 1 stops at 4, so they sit in Level 2 under their own chapter). */
+export type KalaChapter = 7 | KalaLevel2;
 /** The chapter every Level 2 string is checked at (the top of Level 2). */
 export const KALA_L2_CHAPTER = 11;
 /** The chapter each part's Level 2 opens at (Bab 9: «di-» and «tadi»; Bab 10: ber- verbs). */
@@ -855,13 +883,20 @@ export const l2Open = (part: KalaPart, level: KalaLevel2): boolean => {
   return ch !== undefined && level >= ch;
 };
 
-/** Things that come first in a «di-» sentence (Kelas rows: kek Ch9, surat Ch8, pinggan Ch8, nasi Ch5, kedai Ch7). */
+/** Things that come first in a «di-» sentence (Kelas rows: kek Ch9, surat Ch8, pinggan Ch8, nasi Ch5, kedai Ch7, emel and fail Ch2, borang Ch3, teh tarik Ch5, pintu Ch7, pasar Ch3; «itu» Ch2). */
 export const THINGS: Subject[] = [
   { id: 'kek', ms: 'Kek', ledger: 'L-0403', en: 'The cake', enIn: 'the cake', ja: 'ケーキは', third: true, plural: false },
   { id: 'surat', ms: 'Surat', ledger: 'L-0426', en: 'The letter', enIn: 'the letter', ja: '手紙は', third: true, plural: false },
   { id: 'pinggan', ms: 'Pinggan', ledger: 'L-0355', en: 'The plates', enIn: 'the plates', ja: 'お皿は', third: false, plural: true },
   { id: 'nasi', ms: 'Nasi', ledger: 'L-0262', en: 'The rice', enIn: 'the rice', ja: 'ご飯は', third: true, plural: false },
   { id: 'kedai', ms: 'Kedai', ledger: 'L-0334', en: 'The shop', enIn: 'the shop', ja: 'お店は', third: true, plural: false },
+  // S2b (10 Dec 2026, Journal 343 to 345): core Kelas rows for words the Dunia scenes had (emel, fail Ch2, borang Ch3, teh tarik Ch5, pintu Ch7, pasar Ch3).
+  { id: 'emel', ms: 'Emel itu', ledger: 'L-0526', en: 'The email', enIn: 'the email', ja: 'メールは', third: true, plural: false },
+  { id: 'borang', ms: 'Borang itu', ledger: 'L-0419', en: 'The form', enIn: 'the form', ja: '用紙は', third: true, plural: false },
+  { id: 'fail', ms: 'Fail itu', ledger: 'L-0525', en: 'The file', enIn: 'the file', ja: 'ファイルは', third: true, plural: false },
+  { id: 'teh', ms: 'Teh tarik', ledger: 'L-0934', en: 'The teh tarik', enIn: 'the teh tarik', ja: 'テ・タリッは', third: true, plural: false },
+  { id: 'pintu', ms: 'Pintu', ledger: 'L-0565', en: 'The door', enIn: 'the door', ja: 'ドアは', third: true, plural: false },
+  { id: 'pasar', ms: 'Pasar', ledger: 'L-0512', en: 'The market', enIn: 'the market', ja: '市場は', third: true, plural: false },
 ];
 
 const en5 = (base: string, s: string, past: string, pp: string, ing: string) => ({ base, s, past, pp, ing });
@@ -877,19 +912,23 @@ const SV = (s: Subject) => `${s.en} ${s.id === 'saya' ? 'am' : s.third ? 'is' : 
 export const ACTIVITIES2: Activity[] = [
   // ---- chapter 9: «di-» verbs, the thing first (Guru ms-c09-g04, frame f03)
   { id: 'kek-dibeli', ms: 'dibeli', ledger: ['L-0381'], icon: '🎂🛒', ch: 9, subjects: ['kek'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('bought'), ja: ja3('買われます', '買われて', '買われた') },
-  { id: 'surat-dihantar', ms: 'dihantar', ledger: ['L-0390'], icon: '✉️📤', ch: 9, subjects: ['surat'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('sent'), ja: ja3('送られます', '送られて', '送られた') },
+  { id: 'surat-dihantar', ms: 'dihantar', ledger: ['L-0390'], icon: '✉️📤', ch: 9, subjects: ['surat', 'emel', 'borang', 'fail'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('sent'), ja: ja3('送られます', '送られて', '送られた') },
   { id: 'pinggan-dicuci', ms: 'dicuci', ledger: ['L-0394'], icon: '🍽️🧽', ch: 9, subjects: ['pinggan'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('washed'), ja: ja3('洗われます', '洗われて', '洗われた') },
   { id: 'nasi-dimasak', ms: 'dimasak', ledger: ['L-0393'], icon: '🍚🔥', ch: 9, subjects: ['nasi'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('cooked'), ja: ja3('炊かれます', '炊かれて', '炊かれた') },
   {
-    id: 'kedai-dibuka', ms: 'dibuka', ledger: ['L-0387'], icon: '🏪', ch: 9, subjects: ['kedai'], slots: ['sudah', 'sedang', 'akan'], forms: ['sudah', 'belum', 'masih', 'akan'], en: passive('opened'), ja: ja3('開きます', '開いて', '開いた'),
-    // A shop that «sudah dibuka» is open now: say so («Pintu masih dibuka», still open, Guru c09 pattern 3).
+    id: 'kedai-dibuka', ms: 'dibuka', ledger: ['L-0387'], icon: '🏪', ch: 9, subjects: ['kedai', 'pintu', 'pasar'], slots: ['sudah', 'sedang', 'akan'], forms: ['sudah', 'belum', 'masih', 'akan'], en: passive('opened'), ja: ja3('開きます', '開いて', '開いた'),
+    // A shop (door, market) that «sudah dibuka» is open now: say so («Pintu masih dibuka», still open, Guru c09 pattern 3). Pintu and pasar join the shop (S2b, 10 Dec 2026).
     over: {
-      sudah: { en: () => 'The shop is already open.', ja: () => 'お店はもう開いています。' },
-      belum: { en: () => "The shop isn't open yet.", ja: () => 'お店はまだ開いていません。' },
-      masih: { en: () => 'The shop is still open.', ja: () => 'お店はまだ開いています。' },
-      akan: { en: (_s, w) => `The shop will open ${w}.`, ja: (_s, w) => `お店は${w}開きます。` },
+      sudah: { en: (s) => `${s.en} is already open.`, ja: (s) => `${s.ja}もう開いています。` },
+      belum: { en: (s) => `${s.en} isn't open yet.`, ja: (s) => `${s.ja}まだ開いていません。` },
+      masih: { en: (s) => `${s.en} is still open.`, ja: (s) => `${s.ja}まだ開いています。` },
+      akan: { en: (s, w) => `${s.en} will open ${w}.`, ja: (s, w) => `${s.ja}${w}開きます。` },
     },
   },
+  // S2b (10 Dec 2026): emel, borang and fail join «dihantar», pintu and pasar join «dibuka» (the activities above); teh tarik and pintu get their own verbs here (Guru ms-c09-g04).
+  { id: 'teh-diminum', ms: 'diminum', ledger: ['L-0384'], icon: '🧋', ch: 9, subjects: ['teh'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('drunk'), ja: ja3('飲まれます', '飲まれて', '飲まれた') },
+  { id: 'pintu-ditutup', ms: 'ditutup', ledger: ['L-0388'], icon: '🚪', ch: 9, subjects: ['pintu'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('closed'), ja: ja3('閉められます', '閉められて', '閉められた') },
+  { id: 'minum-teh-tarik', ms: 'minum teh tarik', ledger: ['L-0198', 'L-0934'], icon: '🧋', ch: 9, subjects: ['saya'], slots: ['sudah', 'bila'], en: en5('drink teh tarik', 'drinks teh tarik', 'drank teh tarik', 'drunk teh tarik', 'drinking teh tarik'), ja: ja3('テ・タリッを飲みます', 'テ・タリッを飲んで', 'テ・タリッを飲んだ') },
   // ---- chapter 10: ber- verbs (Guru ms-c10-g02 to g07)
   { id: 'bersarapan', ms: 'bersarapan', ledger: ['L-1101'], icon: '🥣', ch: 10, slots: ['sudah', 'sedang', 'baru', 'harian'], forms: ['sudah', 'belum', 'sedang', 'baru', 'harian'], en: en5('have breakfast', 'has breakfast', 'had breakfast', 'had breakfast', 'having breakfast'), ja: ja3('朝ごはんを食べます', '朝ごはんを食べて', '朝ごはんを食べた') },
   { id: 'bertolak', ms: 'bertolak', ledger: ['L-1106'], icon: '🧳', ch: 10, slots: ['sudah', 'akan', 'baru', 'harian'], en: en5('set off', 'sets off', 'set off', 'set off', 'setting off'), ja: ja3('出発します', '出発して', '出発した') },
@@ -911,6 +950,9 @@ export const ACTIVITIES2: Activity[] = [
   { id: 'bersiap', ms: 'bersiap', ledger: ['L-0807'], icon: '👔', ch: 10, slots: ['sudah', 'sedang'], en: en5('get ready', 'gets ready', 'got ready', 'got ready', 'getting ready'), ja: ja3('支度します', '支度して', '支度した') },
   { id: 'bersenam', ms: 'bersenam', ledger: ['L-1094'], icon: '🤸', ch: 10, slots: ['sudah', 'sedang', 'akan', 'kali', 'harian', 'bila'], en: en5('exercise', 'exercises', 'exercised', 'exercised', 'exercising'), ja: ja3('運動します', '運動して', '運動した') },
   { id: 'berenang', ms: 'berenang', ledger: ['L-1095'], icon: '🏊', ch: 10, slots: ['sedang', 'akan', 'kali', 'harian', 'bila'], en: en5('swim', 'swims', 'swam', 'swum', 'swimming'), ja: ja3('泳ぎます', '泳いで', '泳いだ') },
+  // S2b (10 Dec 2026): laut and pantai (Ch4) with «di»: «Kami sudah berenang di laut.»
+  { id: 'berenang-laut', ms: 'berenang di laut', ledger: ['L-1095', 'L-0053', 'L-0444'], icon: '🌊', ch: 10, subjects: ['kami'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: en5('swim in the sea', 'swims in the sea', 'swam in the sea', 'swum in the sea', 'swimming in the sea'), ja: ja3('海で泳ぎます', '海で泳いで', '海で泳いだ') },
+  { id: 'berenang-pantai', ms: 'berenang di pantai', ledger: ['L-1095', 'L-0053', 'L-0443'], icon: '🏖️', ch: 10, subjects: ['kami'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: en5('swim at the beach', 'swims at the beach', 'swam at the beach', 'swum at the beach', 'swimming at the beach'), ja: ja3('海辺で泳ぎます', '海辺で泳いで', '海辺で泳いだ') },
   { id: 'berbasikal', ms: 'berbasikal', ledger: ['L-1097'], icon: '🚲', ch: 10, slots: ['sedang', 'akan', 'kali', 'bila'], en: en5('cycle', 'cycles', 'cycled', 'cycled', 'cycling'), ja: ja3('自転車に乗ります', '自転車に乗って', '自転車に乗った') },
   { id: 'berlari', ms: 'berlari', ledger: ['L-1096'], icon: '🏃', ch: 10, slots: ['sedang', 'kali', 'bila'], en: en5('run', 'runs', 'ran', 'run', 'running'), ja: ja3('走ります', '走って', '走った') },
   { id: 'bermain-golf', ms: 'bermain golf', ledger: ['L-1092', 'L-1025'], icon: '⛳', ch: 10, slots: ['sedang', 'akan', 'exp', 'kali', 'bila'], en: en5('play golf', 'plays golf', 'played golf', 'played golf', 'playing golf'), ja: ja3('ゴルフをします', 'ゴルフをして', 'ゴルフをした') },
@@ -940,7 +982,15 @@ export const ACTIVITIES2: Activity[] = [
   { id: 'mendengar-lagu', ms: 'mendengar lagu', ledger: ['L-1140', 'L-1022'], icon: '🎧🎵', ch: 11, slots: ['sedang', 'kali', 'bila'], en: en5('listen to songs', 'listens to songs', 'listened to songs', 'listened to songs', 'listening to songs'), ja: ja3('歌を聞きます', '歌を聞いて', '歌を聞いた') },
   { id: 'mencuci-pinggan', ms: 'mencuci pinggan', ledger: ['L-1134', 'L-0355'], icon: '🧽🍽️', ch: 11, slots: ['sudah', 'sedang'], en: en5('wash the plates', 'washes the plates', 'washed the plates', 'washed the plates', 'washing the plates'), ja: ja3('お皿を洗います', 'お皿を洗って', 'お皿を洗った') },
   { id: 'membeli-kek', ms: 'membeli kek', ledger: ['L-1123', 'L-0403'], icon: '🛒🎂', ch: 11, slots: ['sudah', 'akan'], en: en5('buy a cake', 'buys a cake', 'bought a cake', 'bought a cake', 'buying a cake'), ja: ja3('ケーキを買います', 'ケーキを買って', 'ケーキを買った') },
+  // S2b (10 Dec 2026): emel, fail, bil (Ch11), buah and pasar (Ch3) as the thing of a meN- verb.
+  { id: 'membaca-emel', ms: 'membaca emel itu', ledger: ['L-1124', 'L-0526', 'L-0986'], icon: '👀📧', ch: 11, subjects: ['saya'], slots: ['sudah', 'bila'], en: en5('read the email', 'reads the email', 'read the email', 'read the email', 'reading the email'), ja: ja3('メールを読みます', 'メールを読んで', 'メールを読んだ') },
+  { id: 'menghantar-fail', ms: 'menghantar fail itu', ledger: ['L-1136', 'L-0525', 'L-0986'], icon: '📤🗂️', ch: 11, subjects: ['saya'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: en5('send the file', 'sends the file', 'sent the file', 'sent the file', 'sending the file'), ja: ja3('ファイルを送ります', 'ファイルを送って', 'ファイルを送った') },
+  { id: 'membayar-bil', ms: 'membayar bil', ledger: ['L-1132', 'L-0602'], icon: '💳🧾', ch: 11, subjects: ['saya'], slots: ['sudah', 'bila'], en: en5('pay the bill', 'pays the bill', 'paid the bill', 'paid the bill', 'paying the bill'), ja: ja3('請求書を払います', '請求書を払って', '請求書を払った') },
+  { id: 'membeli-buah', ms: 'membeli buah di pasar', ledger: ['L-1123', 'L-0514', 'L-0053', 'L-0512'], icon: '🛒🍎', ch: 11, subjects: ['saya'], slots: ['sudah', 'sedang'], forms: ['sudah', 'belum', 'sedang'], en: en5('buy fruit at the market', 'buys fruit at the market', 'bought fruit at the market', 'bought fruit at the market', 'buying fruit at the market'), ja: ja3('市場で果物を買います', '市場で果物を買って', '市場で果物を買った') },
   { id: 'mendaki-bukit', ms: 'mendaki bukit', ledger: ['L-0865', 'L-1280'], icon: '🥾⛰️', ch: 11, slots: ['akan', 'exp', 'kali', 'bila'], en: en5('climb a hill', 'climbs a hill', 'climbed a hill', 'climbed a hill', 'climbing a hill'), ja: ja3('丘に登ります', '丘に登って', '丘に登った') },
+  // ---- chapter 7 (S2b, 10 Dec 2026, Sam; docs/review/s2b-ledger-proposals.csv): «ke» is the only word above Level 1's chapter 4. Listed last so no part's first activity changes.
+  { id: 'pergi-pantai', ms: 'pergi ke pantai', ledger: ['L-0201', 'L-0296', 'L-0443'], icon: '🏖️', ch: 7, subjects: ['kami'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: en5('go to the beach', 'goes to the beach', 'went to the beach', 'gone to the beach', 'going to the beach'), ja: ja3('海辺に行きます', '海辺に行って', '海辺に行った') },
+  { id: 'ke-malaysia', ms: 'ke Malaysia', ledger: ['L-0296', 'L-2041'], icon: '🇲🇾', ch: 7, slots: ['exp', 'baru'], forms: ['pernah', 'belum-pernah', 'baru'], en: en5('go to Malaysia', 'goes to Malaysia', 'went to Malaysia', 'been to Malaysia', 'going to Malaysia'), ja: ja3('マレーシアに行きます', 'マレーシアに行って', 'マレーシアに行った') },
 ];
 
 /** The Level 1 activities «pagi tadi» comes with at chapter 9 (the Bila? part, before the ber- verbs of chapter 10). */
@@ -980,7 +1030,7 @@ export const hourMs = (n: number): string => HOURS_MS[n];
 /** Level 2's own words beside the Level 1 lists, with their ledger rows (for the tests and the report). */
 export const WORDS2: Record<string, string[]> = {
   tadi: ['L-0379'], pagi: ['L-0162'], petang: ['L-0164'], malam: ['L-0165'], pukul: ['L-0157'], seminggu: ['L-1275'], apa: ['L-0010'],
-  sepuluh: ['L-0109'], sebelas: ['L-0110'],
+  sepuluh: ['L-0109'], sebelas: ['L-0110'], itu: ['L-0986'],
 };
 
 /** The forms each part teaches at Level 2: «Bila?» trades «hari ini» for «pagi tadi»; «Berapa kali?» adds «Setiap pagi … pukul …». */
@@ -1019,8 +1069,8 @@ function partSentences2(part: KalaPart, level: KalaLevel2): Sentence[] {
   return kept;
 }
 
-/** A Level 2 sentence is new at Level 2 (chapter 9 or later): only these are asked; Level 1 lines may be wrong options. */
-export const isLevel2 = (s: Sentence): boolean => sentenceChapter(s) >= 9;
+/** A Level 2 sentence is new at Level 2 (chapter 7 or later: 7 for the S2b «ke» lines, otherwise 9): only these are asked; Level 1 lines may be wrong options. */
+export const isLevel2 = (s: Sentence): boolean => sentenceChapter(s) >= 7;
 
 /** Decoy tiles at Level 2: Level 1's, and «pagi tadi» ↔ «semalam», «pagi» ↔ «petang» ↔ «malam». */
 const DECOYS2: Record<string, string[]> = { ...DECOYS, tadi: ['semalam'], pagi: ['petang'], petang: ['malam'], malam: ['pagi'] };
@@ -1147,7 +1197,7 @@ export function newestSlot(part: KalaPart, level: KalaLevel2, index: number): bo
 /** One Level 2 question of a part: only new items (chapter 9 or later) are asked; `newest` keeps to the level's own chapter. */
 function question2(part: KalaPart, dir: KalaQuestion['dir'], rng: Rng, level: KalaLevel2, newest = false): KalaQuestion {
   const fit = <T,>(xs: T[], ch: (x: T) => number): T[] => {
-    const all = xs.filter((x) => ch(x) >= 9);
+    const all = xs.filter((x) => ch(x) >= 7);
     const top = newest ? all.filter((x) => ch(x) === level) : all;
     return top.length ? top : all;
   };

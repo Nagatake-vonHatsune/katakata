@@ -8,7 +8,7 @@
 import { getLang, t } from '../core/i18n';
 import {
   activitiesFor, activity, AKAN_WHEN, approxSentence, buildMatches, DAILY, hsEpisodes2, hsEpisodeUrl, hsEpisodeUrl2, HS_EPISODES, KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, kalaItem,
-  kalaLevel2, L2_PART_CHAPTER, L2_PARTS, l2Open, PART_FORMS, PART_FORMS2, round, sentence, sentenceChapter, subjectsFor, SUBJECTS, THINGS,
+  kalaLevel2, kerapSentence, L2_PART_CHAPTER, L2_PARTS, l2Open, PART_FORMS, PART_FORMS2, round, sentence, sentenceChapter, subjectsFor, SUBJECTS, THINGS,
   type Daily, type Form, type KalaLevel2, type KalaPart, type KalaQuestion, type KalaShown, type SubjectId, type When2,
 } from '../core/kala';
 import { currentChapter } from '../core/progress';
@@ -276,6 +276,8 @@ export function explorer(part: KalaPart, level?: KalaLevel2): HTMLElement {
       }));
       const s = sentence(`kali-${n}` as Form, subjectId, actId);
       const approx = approxSentence(n, subjectId, actId);
+      // «kerap» (S2b, Sam 10 Dec 2026): a rough word beside the ladder, for the curated lines only; not tied to a number of days, never asked.
+      const kerap = n > 0 ? kerapSentence(subjectId, actId, level ?? undefined) : null;
       control.replaceChildren();
       bab.replaceChildren(level ? babN(sentenceChapter(s)) : '');
       out.replaceChildren(
@@ -287,6 +289,14 @@ export function explorer(part: KalaPart, level?: KalaLevel2): HTMLElement {
               { class: 'kala-approx', 'data-word': approx.word },
               h('div', { class: 'nm-reading-alt' }, h('span', { class: 'nm-tag kala-tag-approx' }, '≈ ' + t('kala.approx')), h('span', { lang: 'ms' }, approx.text), listen(approx.text)),
               h('p', { class: 'small muted' }, '= ', meaningOf(approx), ' · ', t('kala.approx_hint')),
+            )]
+          : []),
+        ...(kerap
+          ? [h(
+              'div',
+              { class: 'kala-approx kala-kerap', 'data-word': 'kerap' },
+              h('div', { class: 'nm-reading-alt' }, h('span', { class: 'nm-tag kala-tag-approx' }, '≈ ' + t('kala.approx')), h('span', { lang: 'ms' }, kerap.text), listen(kerap.text)),
+              h('p', { class: 'small muted' }, '= ', meaningOf(kerap), ' · ', t('kala.kerap_hint')),
             )]
           : []),
       );

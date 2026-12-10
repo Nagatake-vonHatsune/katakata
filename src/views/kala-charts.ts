@@ -241,6 +241,7 @@ function chartContent1(id: KalaChart): HTMLElement {
       freqBoard('golf', new Set([1, 3, 5]), undefined, true),
       h('p', { class: 'small muted' }, t('kala.ladder_note')),
       h('p', { class: 'small' }, t('kala.chart.position')),
+      h('p', { class: 'small kala-kerap-note' }, h('b', { lang: 'ms' }, 'kerap'), ' · ', t('kala.chart.kerap')),
     ),
   );
 }

@@ -10,7 +10,7 @@ import hsIndex from '../../content/concepts/hanashishou-index.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
   ACTIVITIES, ACTIVITIES2, activitiesFor, activity, AKAN_WHEN, allExchanges, allSentences, approxSentence, DAILY, DAY_PART, DECOY_WORDS, DECOY_WORDS2, HS_EPISODES2, hsEpisodes2, hsEpisodeUrl2,
-  isLevel2, KALA_L2_CHAPTER, KALA_PART_MS, KALA_PARTS, kalaItem, kalaLevel2, L2_PART_CHAPTER, L2_PARTS, l2Open, listed, partSentences, questionStrings,
+  isLevel2, KALA_L2_CHAPTER, KALA_PART_MS, KALA_PARTS, kalaItem, kalaLevel2, kerapLines, L2_PART_CHAPTER, L2_PARTS, l2Open, listed, partSentences, questionStrings,
   REPLY_PARTS2, round, sentenceChapter, sentenceQuestion, subjectsFor, TADI_ACTS, THINGS, WORDS2, type KalaLevel2, type KalaPart, type Rng,
 } from '../../src/core/kala';
 import * as st from '../../src/core/state';
@@ -77,6 +77,8 @@ function everyString2(part: KalaPart, level: KalaLevel2): Shown[] {
         }
   for (const w of DECOY_WORDS2) out.push({ text: w, ch: 9 });
   out.push({ text: KALA_PART_MS[part], ch: 4 });
+  // «kerap» (S2b): the rough word beside the ladder, with its curated lines open at the level (chapter 4, and chapter 10).
+  if (part === 'kali') for (const k of kerapLines(level)) out.push({ text: k.text, ch: k.ch });
   // The explorer's chips: subjects, things and activities open at the level, and the day parts and hours of «Setiap pagi».
   for (const a of ACTIVITIES2) if ((a.ch ?? 4) <= level) out.push({ text: a.ms, ch: a.ch! });
   for (const x of THINGS) out.push({ text: x.ms, ch: 9 });
@@ -143,7 +145,8 @@ describe('Level 2 levels and word lists', () => {
       expect(parts.join(' '), a.id).toBe(a.ms.toLowerCase());
       a.ledger.forEach((id, i) => rows.push([id, parts[i], a.ch!]));
     }
-    for (const x of THINGS) rows.push([x.ledger, x.ms.toLowerCase(), 9]);
+    // «Emel itu», «Borang itu», «Fail itu» (S2b): the thing and its «itu» (L-0986, in WORDS2).
+    for (const x of THINGS) rows.push([x.ledger, x.ms.toLowerCase().replace(/ itu$/, ''), 9]);
     for (const [w, ids] of Object.entries(WORDS2)) for (const id of ids) rows.push([id, w, 11]);
     for (const [id, w, ch] of rows) {
       const r = byId.get(id);
@@ -159,8 +162,11 @@ describe('Level 2 levels and word lists', () => {
     // Taught later: belum against tidak (chapter 13 point), semasa and sejak (chapter 14).
     expect(coreChapter('semasa') ?? 99).toBeGreaterThan(11);
     expect(coreChapter('sejak') ?? 99).toBeGreaterThan(11);
-    // «kerap» is a «Ch4 (extension)» row only; «emel», «borang» and «fail» are Dunia rows; «bil» has no row.
-    for (const w of ['kerap', 'emel', 'borang', 'bil']) expect(coreChapter(w), w).toBeNull();
+    // S2b (10 Dec 2026, Journal 343 to 345): kerap (Ch4), emel and fail (Ch2), borang, buah and pasar (Ch3), teh tarik (Ch5), pintu (Ch7), laut, pantai and kaki (Ch4),
+    // bil (Ch11) and Malaysia (L-2041, Ch2) are Kelas core rows now. «berjalan kaki» is still no row, and «Kaki saya masih sakit.» fits no part (below).
+    const core: Record<string, number> = { kerap: 4, emel: 2, fail: 2, borang: 3, buah: 3, pasar: 3, 'teh tarik': 5, pintu: 7, laut: 4, pantai: 4, kaki: 4, bil: 11, malaysia: 2 };
+    for (const [w, ch] of Object.entries(core)) expect(coreChapter(w), w).toBe(ch);
+    expect(rowsOf('berjalan kaki')).toEqual([]);
   });
 });
 
@@ -178,7 +184,7 @@ describe('the Level 2 guard', () => {
     for (const l of LEVELS) {
       const all = allStrings2(l);
       expect(all.every((s) => s.ch <= l), `level ${l}`).toBe(true);
-      for (const ch of [9, 10, 11].filter((c) => c <= l)) {
+      for (const ch of [7, 9, 10, 11].filter((c) => c <= l)) {
         const at = all.filter((s) => s.ch <= ch);
         expect(guard(at, ch), `level ${l}, chapter ${ch}`).toEqual([]);
         expect(coreOnly(at, ch), `level ${l}, chapter ${ch}`).toEqual([]);
@@ -198,14 +204,16 @@ describe('the Level 2 guard', () => {
     const blocked: Array<[string, RegExp]> = [
       ['Saya sering berenang.', /ledger gap: sering/],
       ['Dia telah bertolak.', /ledger gap: telah/],
-      ['Saya sudah membayar bil.', /bil|membayar/],
     ];
     for (const [text, re] of blocked) expect(guard([{ text }], 11).join('\n'), text).toMatch(re);
     // «semasa» (Ch14) is no longer read as se- + «masa» at chapter 11 (Sam, 10 Dec 2026: se- + a time noun is taught in no chapter), so the
-    // stage checker stops it as a ledger finding; «kerap» has a «Ch4 (extension)» row, which only the core-ledger-only rule stops.
+    // stage checker stops it as a ledger finding, and the core-ledger-only rule says «semasa» is Ch14.
     expect(guard([{ text: 'Saya berenang semasa cuti.' }], 11).join('\n')).toMatch(/semasa/);
     expect(coreOnly([{ text: 'Saya berenang semasa cuti.', ch: 11 }], 11).join('\n')).toMatch(/semasa \(14\)/);
-    expect(coreOnly([{ text: 'Saya kerap bersenam.', ch: 11 }], 11).join('\n')).toMatch(/kerap/);
+    // «kerap» is a core Ch4 row since 10 Dec 2026: «Saya kerap bersenam.» passes both checks at chapter 10, and fails at 9 only through «bersenam».
+    expect(coreOnly([{ text: 'Saya kerap bersenam.', ch: 10 }], 10)).toEqual([]);
+    expect(guard([{ text: 'Saya kerap bersenam.' }], 10)).toEqual([]);
+    expect(guard([{ text: 'Saya kerap bersenam.' }], 9).join('\n')).toMatch(/bersenam/);
   });
 
   it('the guard is complete: every string a Level 2 round shows is in the enumerated set, at its level', () => {
@@ -263,11 +271,13 @@ describe('Level 2 sentences', () => {
     expect([...texts].some((t) => /sedang bersekolah|sedang dibuka/.test(t))).toBe(false);
   });
 
-  it('chapter 9 is «di-» and «pagi tadi» only; chapter 10 is the ber- verbs and «Setiap pagi … pukul …»; chapter 11 the meN- verbs', () => {
+  it('chapter 9 is «di-» and «pagi tadi» only; chapter 10 is the ber- verbs and «Setiap pagi … pukul …»; chapter 11 the meN- verbs (the S2b lines aside: chapter 7 «ke», and Level 1 verbs with a core noun at 9)', () => {
+    const s2b9 = ['minum-teh-tarik']; // «minum» is a chapter 4 verb; the line is chapter 9 because of «teh tarik … diminum» and «pagi tadi» (a Level 1 verb with a core noun)
     for (const s of allSentences(11).filter(isLevel2)) {
       const ch = sentenceChapter(s);
       const a = activity(s.act);
-      if (ch === 9) expect(/^di/.test(a.ms) || s.form === 'tadi', s.reading.text).toBe(true);
+      if (ch === 7) expect(['pergi-pantai', 'ke-malaysia'], s.reading.text).toContain(s.act);
+      if (ch === 9) expect(/^di/.test(a.ms) || s.form === 'tadi' || s2b9.includes(s.act), s.reading.text).toBe(true);
       if (ch === 10) expect(/^be/.test(a.ms) || s.form === 'harian', s.reading.text).toBe(true);
       if (ch === 11) expect(/^me/.test(a.ms), s.reading.text).toBe(true);
     }
@@ -275,6 +285,74 @@ describe('Level 2 sentences', () => {
     for (const s of allSentences(11).filter((x) => x.form === 'harian')) expect(DAILY[s.act]).toContainEqual(s.at);
     expect(DAILY.bersarapan.every((d) => d.dp === 'pagi')).toBe(true);
     expect(DAILY['membaca-buku'].every((d) => d.dp === 'malam')).toBe(true);
+  });
+});
+
+describe('S2b: the lines of docs/review/s2b-ledger-proposals.csv (10 Dec 2026, Journal 343 to 345)', () => {
+  /** Every line that fits a part's pattern, with its chapter and the part it sits in. The proposals' lines that fit no part are in the HANDOFF. */
+  const WANT: Array<[string, number, KalaPart]> = [
+    ['Kami sudah pergi ke pantai.', 7, 'sudah'], ['Saya pernah ke Malaysia.', 7, 'pernah'],
+    ['Emel itu sudah dihantar.', 9, 'sudah'], ['Borang itu belum dihantar.', 9, 'sudah'], ['Borang itu sudah dihantar.', 9, 'sudah'], ['Fail itu sudah dihantar.', 9, 'sudah'],
+    ['Teh tarik sudah diminum.', 9, 'sudah'], ['Pintu sudah ditutup.', 9, 'sudah'], ['Pintu akan dibuka esok.', 9, 'akan'], ['Pasar akan dibuka esok.', 9, 'akan'],
+    ['Saya sudah minum teh tarik.', 9, 'sudah'], ['Pagi tadi saya minum teh tarik.', 9, 'bila'],
+    ['Kami sudah berenang di laut.', 10, 'sudah'], ['Kami sudah berenang di pantai.', 10, 'sudah'],
+    ['Saya sudah membaca emel itu.', 11, 'sudah'], ['Pagi tadi saya membaca emel itu.', 11, 'bila'], ['Saya sudah menghantar fail itu.', 11, 'sudah'],
+    ['Saya sudah membayar bil.', 11, 'sudah'], ['Saya sudah membeli buah di pasar.', 11, 'sudah'], ['Saya sedang membeli buah di pasar.', 11, 'sedang'],
+  ];
+  const at11 = allSentences(11);
+
+  it('every listed line exists in its part, at its own chapter, and is asked at Level 2 (not a wrong option only)', () => {
+    for (const [text, ch, part] of WANT) {
+      const s = at11.find((x) => x.reading.text === text);
+      expect(s, text).toBeTruthy();
+      expect(s!.part, text).toBe(part);
+      expect(sentenceChapter(s!), text).toBe(ch);
+      expect(isLevel2(s!), text).toBe(true);
+    }
+  });
+
+  it('each line passes the stage checker and the Kelas-core-rows rule at its own chapter, and fails one chapter earlier', () => {
+    for (const [text, ch] of WANT) {
+      expect(guard([{ text }], ch), text).toEqual([]);
+      expect(coreOnly([{ text, ch }], ch), text).toEqual([]);
+      // One chapter earlier: the word the chapter adds is not taught yet (ke Ch7; di- verbs Ch9; ber- verbs Ch10; meN- verbs Ch11).
+      const before = ch === 7 ? 6 : ch === 9 ? 8 : ch - 1;
+      const blocked = guard([{ text }], before).length + coreOnly([{ text, ch }], before).length;
+      expect(blocked, `${text} at ${before}`).toBeGreaterThan(0);
+    }
+  });
+
+  it('a Level 2 level lists only the lines up to its chapter (the chapter 7 lines from the first Level 2 level, 9)', () => {
+    for (const l of LEVELS) {
+      const known = new Set(allSentences(l).flatMap((x) => accepted(x.reading)));
+      for (const [text, ch] of WANT) expect(known.has(text), `${text} at ${l}`).toBe(ch <= l);
+    }
+    // A part's Level 2 still opens at its own chapter (pernah at 10): a learner at chapter 9 sees no «pernah» round.
+    expect(l2Open('pernah', 9)).toBe(false);
+  });
+
+  it('the sentences of the new activities carry English and Japanese meanings, and the English reads naturally', () => {
+    const said = (t: string) => at11.find((x) => x.reading.text === t)!;
+    expect(said('Emel itu sudah dihantar.').en).toBe('The email has already been sent.');
+    expect(said('Borang itu belum dihantar.').en).toBe("The form hasn't been sent yet.");
+    expect(said('Pintu sudah ditutup.').en).toBe('The door has already been closed.');
+    expect(said('Pintu akan dibuka esok.').en).toBe('The door will open tomorrow.');
+    expect(said('Pasar akan dibuka esok.').ja).toBe('市場は明日開きます。');
+    expect(said('Kami sudah pergi ke pantai.').en).toBe('We have already gone to the beach.');
+    expect(said('Saya pernah ke Malaysia.').en).toBe('I have been to Malaysia before.');
+    expect(said('Saya sudah membayar bil.').en).toBe('I have already paid the bill.');
+    for (const [text] of WANT) expect(said(text).ja, text).toMatch(/。$/);
+  });
+
+  it('three or more forms for every line, so a read or pick question has two wrong options; «kerap» and the lines that fit no part are not here', () => {
+    for (const [text] of WANT) {
+      const s = at11.find((x) => x.reading.text === text)!;
+      const forms = new Set(at11.filter((x) => x.act === s.act && x.subject === s.subject).map((x) => x.form));
+      expect(forms.size, text).toBeGreaterThanOrEqual(3);
+    }
+    const texts = new Set(at11.flatMap((x) => accepted(x.reading)));
+    for (const t of ['Kaki saya masih sakit.', 'Saya berjalan kaki ke stesen setiap pagi.', 'Awak pernah ke Malaysia?', 'Saya sudah membaca emel itu pagi tadi.']) expect(texts.has(t), t).toBe(false);
+    expect([...texts].some((t) => /\bkerap\b/.test(t))).toBe(false);
   });
 });
 
@@ -348,7 +426,7 @@ describe('Level 2 wrong options are plausible (PR #17, extended)', () => {
 });
 
 describe('Level 2 rounds', () => {
-  it('8 questions; only new items asked (chapter 9 or later, never later than the level); one right answer; replies where a part has them', () => {
+  it('8 questions; only new items asked (chapter 9 or later, or 7 for the S2b «ke» lines; never later than the level); one right answer; replies where a part has them', () => {
     for (const l of LEVELS) {
       const rng = seeded(7 + l);
       for (const p of KALA_PARTS.filter((x) => l2Open(x, l)))
@@ -357,7 +435,7 @@ describe('Level 2 rounds', () => {
           expect(qs.length, `${p} ${l}`).toBe(8);
           for (const q of qs) {
             expect(q.level).toBe(l);
-            expect(q.ch!, `${p} ${l}: ${q.reading.text}`).toBeGreaterThanOrEqual(9);
+            expect(q.ch!, `${p} ${l}: ${q.reading.text}`).toBeGreaterThanOrEqual(7);
             expect(q.ch!, `${p} ${l}: ${q.reading.text}`).toBeLessThanOrEqual(l);
             expect(kalaItem(q).startsWith(`kala:ms2:${p}:`)).toBe(true);
             if (q.dir !== 'build') {
