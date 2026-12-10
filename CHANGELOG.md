@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Fix: `tests/e2e/sifat.cjs` «the class run leaves the saved state as before» (10 Dec 2026; a pull request, Sam merges).** Test only, no app change. The teacher-view learner in that test was seeded with every record except `kala2`, which Sudah & Selalu Level 2 (`68b8928`, 9 Dec) added to `migrate()` and `defaultState()`. `beginClassRun()` and `endClassRun()` call `saveNow()` by design, so the first class run wrote the migrated copy of the same learner, adding `kala2: {}`; that was the whole diff (no learner data, no other key). The seed now has `kala2: {}`, like the other records; the assertion is unchanged. The other drills' class runs share the same `beginClassRun` / `endClassRun` in `src/core/state.ts` and write nothing more. Tests 582 unit (unchanged); e2e all twelve scripts pass.
+
 - **S2b follow-up: snapshot sync, Kelas cards for kerap and bil, S2b drill lines (10 Dec 2026, Sam's instructions, Journal 343 to 345; a pull request, Sam merges).**
   - Ledger snapshot (`content/ledger/malay-ledger.csv`, mirroring the sheet; nothing was written to the sheet from here): core places for L-1498 kerap «Ch4», L-0526 emel, L-0419 borang, L-0525 fail, L-0934 teh tarik, L-0565 pintu, L-0514 buah, L-0512 pasar, L-0444 laut, L-0443 pantai, L-0488 kaki and L-0602 bil «Ch11; Jambatan · Daily life» (K, Q, R, S, T); L-2041 Malaysia appended; Action cleared on ms-c15-031 to 036; card IDs in J for L-1498 and L-0602. Seed rebuilt (senses 2,404, links 2,956).
   - Kelas cards `ms-c04-076` kerap and `ms-c11-048` bil (Japanese drafts); ⚡ `ms-x04-012` retired into `ms-c04-076` (`MOVED_CARDS`, `RETIRED_IDS`; ⚡ 4 has 18 cards). 1995 live cards.
