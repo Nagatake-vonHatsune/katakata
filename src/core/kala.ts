@@ -181,15 +181,14 @@ export const AKAN_WHEN: When[] = ['esok', 'lusa', 'minggu depan'];
 export const BILA_WHEN: When[] = ['semalam', 'hari ini', 'sekarang', 'esok'];
 
 /**
- * Every word of the drill with its ledger row (for the tests and the report). All are placed at chapter 4 or earlier,
- * except «seminggu»: its own row L-1275 is placed Ch10, but the shared rules read se- + a time noun at its base's chapter
- * (stage-rules.json, «se- + classifier»: "Time nouns (seminggu) follow their base's chapter (4)"; minggu L-0167), and Sam
- * named «dua kali seminggu» in the decisions of 3 Dec 2026.
+ * Every word of the drill with its ledger row (for the tests and the report). All are placed at chapter 4 or earlier.
+ * «seminggu» is the whole word L-1275, placed from Ch4 (Sam, 10 Dec 2026, Journal 341; until then its row said Ch10 and the drill leaned on
+ * se- + «minggu»). The shared rules teach no se- + time-noun pattern (stage-rules.json, affix_senses), so the row is what makes it legal.
  */
 export const WORDS: Record<string, string[]> = {
   sudah: ['L-0193'], dah: ['L-0193'], belum: ['L-0194'], sedang: ['L-0189'], tengah: ['L-0190'], masih: ['L-0191'],
   akan: ['L-0192'], pernah: ['L-0196'], 'tidak pernah': ['L-0187'], baru: ['L-0195'], setiap: ['L-0182'], hari: ['L-0166'],
-  kali: ['L-0133'], sekali: ['L-0188'], seminggu: ['L-0167'], minggu: ['L-0167'], berapa: ['L-0116'], bila: ['L-1007'],
+  kali: ['L-0133'], sekali: ['L-0188'], seminggu: ['L-1275'], minggu: ['L-0167'], berapa: ['L-0116'], bila: ['L-1007'],
   selalu: ['L-0183'], biasanya: ['L-0184'], 'kadang-kadang': ['L-0185'], jarang: ['L-0186'], tidak: ['L-0030'], ya: ['L-0029'],
   dua: ['L-0101'], tiga: ['L-0102'], empat: ['L-0103'], lima: ['L-0104'], enam: ['L-0105'],
 };
@@ -830,7 +829,7 @@ export const hsPlayUrl = (base: string, pack: string, episode: string, concept: 
 //           the «di-» line «Kedai akan dibuka esok.» (ms-c09-g04 note: «Pintu akan ditutup») is a chapter 9 line used here
 //   pernah  ch10 «baru» + a ber- verb (ms-c10-g07, «baru berpindah»), «pernah» with ber- and meN- verbs (no new word)
 //   kali    ch10 «Setiap pagi saya bersarapan pukul tujuh.» (ms-c10-g03, frame f01) and counts with ber- verbs («Saya bersenam
-//           tiga kali seminggu.», 10A pattern 3); ch11 meN- verbs; «seminggu» now has its own Ch10 row (L-1275)
+//           tiga kali seminggu.», 10A pattern 3); ch11 meN- verbs; «seminggu» is the whole word L-1275, placed from Ch4
 //   bila    ch9 «pagi tadi» (ms-c09-g05; «tadi» L-0379, card note «pagi tadi = this morning»); ch10 and ch11 verbs
 // Left out (taught later): «belum» against «tidak» (ms-c13-g02, chapter 13: only the feedback note «see chapter 13» on «Belum.»),
 // «semasa» and «sejak» (ms-c14-g06, chapter 14), «kerap» (a «Ch4 (extension)» row, not core), «sehari» as a frequency (Ch11 row,

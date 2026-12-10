@@ -201,9 +201,9 @@ describe('the Level 2 guard', () => {
       ['Saya sudah membayar bil.', /bil|membayar/],
     ];
     for (const [text, re] of blocked) expect(guard([{ text }], 11).join('\n'), text).toMatch(re);
-    // The stage checker reads «semasa» (Ch14) as se- + «masa» and lets it through at chapter 11, and «kerap» has a «Ch4
-    // (extension)» row: the core-ledger-only rule stops both (reported to Sam; the shared rules are not changed here).
-    expect(guard([{ text: 'Saya berenang semasa cuti.' }], 11)).toEqual([]);
+    // «semasa» (Ch14) is no longer read as se- + «masa» at chapter 11 (Sam, 10 Dec 2026: se- + a time noun is taught in no chapter), so the
+    // stage checker stops it as a ledger finding; «kerap» has a «Ch4 (extension)» row, which only the core-ledger-only rule stops.
+    expect(guard([{ text: 'Saya berenang semasa cuti.' }], 11).join('\n')).toMatch(/semasa/);
     expect(coreOnly([{ text: 'Saya berenang semasa cuti.', ch: 11 }], 11).join('\n')).toMatch(/semasa \(14\)/);
     expect(coreOnly([{ text: 'Saya kerap bersenam.', ch: 11 }], 11).join('\n')).toMatch(/kerap/);
   });

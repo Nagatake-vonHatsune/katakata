@@ -1248,20 +1248,19 @@
    "check": "affix"
   },
   {
-   "id": "whole-word-first-seminggu-before-own-row-fails",
-   "why": "whole word first (Sam, 9 Dec 2026, Journal 340): «seminggu» has its own row (L-1275, chapter 10), so it is checked there and never split into se- + minggu in chapter 4, although «minggu» is placed at 4 (until 9 Dec 2026 it passed as a derivation)",
-   "expect": "fail",
+   "id": "derivation-before-row-chapter-still-applies",
+   "why": "seminggu is L-1275, placed from Ch4 since 10 Dec 2026 (Sam, Journal 341: a whole word, card ms-c04-034), so it is checked as a whole word at chapter 4 as the Stage 1 units use it; the rule it first tested, a regular derivation before the row's chapter, now rests on practice-pool-disemak-keeps-its-derivation",
+   "expect": "pass",
    "segments": [
     {
      "text": "seminggu",
      "chapter": 4
     }
-   ],
-   "check": "ledger"
+   ]
   },
   {
    "id": "whole-word-first-seminggu-at-own-row-passes",
-   "why": "«seminggu» passes at its own row chapter (10) and later",
+   "why": "«seminggu» passes from its own row chapter (4) on, here at 10 and 17",
    "expect": "pass",
    "segments": [
     {
@@ -1275,13 +1274,55 @@
    ]
   },
   {
-   "id": "whole-word-first-disemak-before-own-row-fails",
-   "why": "whole word first (Sam, 9 Dec 2026): «disemak» is a practice-pool row (L-1305, primes Ch18) and is checked there, not as di- + the placed «semak» in chapter 11 (until 9 Dec 2026 it passed as a derivation, as in unit 11B)",
-   "expect": "fail",
+   "id": "practice-pool-disemak-keeps-its-derivation",
+   "why": "rule 3 and the refined whole-word rule (Sam, 10 Dec 2026, Journal 342): «disemak» is a practice-pool row (L-1305, primes Ch18); at chapter 11 it is still di- (taught from chapter 9) + the placed «semak» (chapter 11), as in unit 11B",
+   "expect": "pass",
    "segments": [
     {
      "text": "disemak",
      "chapter": 11
+    }
+   ]
+  },
+  {
+   "id": "whole-words-seminggu-sebulan-pass-at-4",
+   "why": "«seminggu» (L-1275) and «sebulan» (L-1063) are placed from Ch4 (Sam, 10 Dec 2026, Journal 341): whole words at chapter 4, with no se- + time-noun pattern taught",
+   "expect": "pass",
+   "segments": [
+    {
+     "text": "seminggu",
+     "chapter": 4
+    },
+    {
+     "text": "sebulan",
+     "chapter": 4
+    }
+   ]
+  },
+  {
+   "id": "whole-words-seminggu-sebulan-before-4-fail",
+   "why": "before their rows (chapter 4) «seminggu» and «sebulan» are not se- + minggu / bulan: se- + a time noun is taught in no chapter",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "seminggu",
+     "chapter": 3
+    },
+    {
+     "text": "sebulan",
+     "chapter": 3
+    }
+   ],
+   "check": "ledger"
+  },
+  {
+   "id": "practice-pool-disemak-before-di-gate-fails",
+   "why": "«disemak» (practice-pool row, Ch18) is read as di- + semak only from chapter 9, where Guru teaches di-: at chapter 8 it fails as a ledger finding",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "disemak",
+     "chapter": 8
     }
    ],
    "check": "ledger"
@@ -1568,7 +1609,7 @@
   },
   {
    "id": "se-time-sehari-at-own-row-passes",
-   "why": "«sehari» and «sebulan» pass at their own rows (11 and 7)",
+   "why": "«sehari» and «sebulan» pass at their own rows (sehari L-1278 chapter 11; sebulan L-1063, placed from Ch4, here at 7)",
    "expect": "pass",
    "segments": [
     {

@@ -79,8 +79,8 @@ affix_tag, note, links[], scene, chapter, image`.
   - stage-aware affix guard: the rules (affix gates, whole words, look-alike roots, register pairs, Indonesian forms) are
     maintained here in `content/rules/` (since 30 Nov 2026; origin Cikgu Sensai `7e436f3`, see `SOURCE.json`), read by
     `tools/stage-rules.mjs`, which also checks the rule data against the ledger (whole words, ter- superlatives, `malay-roots.json`). Every text is checked at its own chapter; chunk exemptions count only from their own chapter.
-    Stage 2 packs (chapter 10 on) and ⚡ packs must also use only ledger words placed by their chapter. The 195 fixtures run
-    in the unit tests. Check a line before writing it: `node tools/stage-check.mjs 10 "Pukul berapa kita bertolak?"`
+    Stage 2 packs (chapter 10 on) and ⚡ packs must also use only ledger words placed by their chapter. The 226 fixtures run
+    in the unit tests; se- and ter- forms with no ledger row pass only from the chapter Guru teaches them (`affix_senses`), and a form with its own row is a whole word from that row's chapter. Check a line before writing it: `node tools/stage-check.mjs 10 "Pukul berapa kita bertolak?"`
   - link check (targets exist; pair links only to same or earlier chapter)
 - ⚡ stages: `content/ms/stretch/xNN.json` (kind `stretch`), built by `python3 -I tools/build_stretch.py N` from the ledger
   rows placed «ChN (extension)» and the hand-written `content/source/stretch/xNN.json`; shipped through `live_stretch` in

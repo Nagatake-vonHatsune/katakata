@@ -240,13 +240,13 @@ export class Checker {
   }
 
   /**
-   * A form read as se- or ter- + a known base, with no ledger row of its own (Sam, 9 Dec 2026, Journal 340): which sense it would be and the chapter
-   * Guru first teaches that sense (`from`; null = not taught, so only a ledger row of its own can make the form legal). A form with a row of its own
-   * is a whole word and is never split (null). A ter- + verb form is the accident family, gated in `families()`, not here.
+   * A form read as se- or ter- + a known base (Sam, 9 Dec 2026, Journal 340; refined 10 Dec, Journal 342): which sense it would be and the chapter
+   * Guru first teaches that sense (`from`; null = not taught, so only a ledger row of its own, at its own chapter, can make the form legal).
+   * The caller decides whether the form's own row has been reached (`derivation` stops at a row placed at or before the chapter; the affix check
+   * below skips a form with any row). A ter- + verb form is the accident family, gated in `families()`, not here.
    * @returns {{sense: string, base: string, from: number|null}|null}
    */
   affixSense(w) {
-    if (this.ownRow(w)) return null;
     if (w.startsWith('se') && w.length > 3) {
       const base = w.slice(2);
       if (!this.isBase(base)) return null;
@@ -266,9 +266,11 @@ export class Checker {
   /** Productive Stage 1 forms only after their rule; the root is checked separately. Returns [base, rule] or null. */
   derivation(w, ch) {
     if (ch === null) return null;
-    // Whole word first (Sam, 9 Dec 2026, Journal 340): a form with a ledger row of its own is checked at that row's chapter and is never split into an
-    // affix and a root, before that chapter either (semasa, Ch14, is not se- + masa in chapter 13; seminggu, Ch10, is not se- + minggu in chapter 4).
-    if (this.ownRow(w)) return null;
+    // Whole word from its own row's chapter (Rule 1: biasanya, akhirnya, terlalu are never split once their row is reached). Before that chapter a form
+    // with a row of its own passes only if it splits into an affix sense already taught plus a root already placed (Sam, 10 Dec 2026, Journal 342):
+    // disemak (practice-pool row, Ch18) is di- (chapter 9) + semak in chapter 11, but semasa (Ch14) is not se- + masa in chapter 13, because Guru
+    // teaches no se- + time noun. se- and ter- go through the affix_senses table below; every other affix through its gate in affix_gates.
+    if (this.placedBy(w, ch)) return null;
     // Full reduplication X-X (kesan-kesan, buku-buku) is read as placed where X is placed; a form with a ledger row of its own
     // (kanak-kanak, malam-malam, pagi-pagi, sama-sama) keeps that row and chapter: its own row always wins (Sam, 17 Nov 2026).
     const rd = /^([a-z]+)-([a-z]+)$/.exec(w);
@@ -408,7 +410,8 @@ export class Checker {
           for (const reason of early) add(violations, s, 'affix', w, reason);
         }
         // se- / ter- with no row of its own: only from the chapter Guru teaches that sense (Sam, 9 Dec 2026, Journal 340).
-        if (ch !== null && !exempt.has(w)) {
+        // A form with a row of its own (at a later chapter) is checked as a ledger finding unless `derivation` reads it as a taught sense plus a placed root.
+        if (ch !== null && !exempt.has(w) && !ck.ownRow(w)) {
           const sn = ck.affixSense(w);
           if (sn && (sn.from === null || ch < sn.from))
             add(violations, s, 'affix', w,
