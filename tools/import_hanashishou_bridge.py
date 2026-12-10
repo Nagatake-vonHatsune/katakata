@@ -116,7 +116,9 @@ RETIRED_IDS = ["ms-j-health-22", "ms-j-social-22", "ms-j-home-condo-29", "ms-j-d
                "ms-j-social-36", "ms-j-office-34", "ms-j-daily-life-38", "ms-j-social-23", "ms-j-social-25", "ms-j-health-23", "ms-j-office-35", "ms-j-social-45", "ms-j-office-27", "ms-j-office-31", "ms-j-social-38", "ms-j-social-40", "ms-j-social-46", "ms-j-home-condo-50", "ms-j-social-29", "ms-j-office-26", "ms-j-daily-life-46", "ms-j-home-condo-26",
                # Build B3 (17 Nov 2026): «mengantuk» (L-0768) promoted to ⚡ 17 (it already had a row); and the ⚡ 3 card of the retired
                # row L-1638 «satu per satu», merged into L-1532 (ms-x03-022). ⚡ IDs are listed here so no tool reuses them.
-               "ms-j-health-37", "ms-x03-023"]
+               "ms-j-health-37", "ms-x03-023",
+               # S2b (Sam, 10 Dec 2026): «kerap» (L-1498) became core Ch4; its ⚡ 4 card moves to the Kelas card ms-c04-076
+               "ms-x04-012"]
 
 
 def is_extension(row):

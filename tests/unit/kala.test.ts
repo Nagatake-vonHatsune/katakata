@@ -15,7 +15,7 @@ import conceptsJson from '../../content/concepts/concepts.json';
 import { accepted, indonesianForms } from '../../src/core/nombor';
 import {
   ACTIVITIES, activitiesFor, AKAN_WHEN, allExchanges, allSentences, APPROX, approxSentence, AWAK, buildMatches, DECOY_WORDS, HS_CONCEPT, hsEpisodeUrl, HS_EPISODES, KALA_CHAPTER,
-  isLevel2, KALA_L2_CHAPTER, sentenceChapter, KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
+  isLevel2, KALA_L2_CHAPTER, KERAP, KERAP_LINES, kerapLines, kerapSentence, sentenceChapter, KALA_JA_REVIEW, KALA_PART_MS, KALA_PARTS, LADDER, listed, PART_FORMS, partSentences, questionStrings, round, rungOf, sentenceQuestion, SUBJECTS, subjectsFor, WHEN, WORDS,
   type Rng,
 } from '../../src/core/kala';
 import * as st from '../../src/core/state';
@@ -64,6 +64,9 @@ function everyString(): Shown[] {
         if (x) out.push({ text: x.text });
       }
   for (const w of DECOY_WORDS) out.push({ text: w });
+  // «kerap» (S2b, 10 Dec 2026): the chapter 4 line beside the ladder (the explorer and the chart; never asked).
+  for (const k of kerapLines()) out.push({ text: k.text });
+  out.push({ text: 'kerap' });
   // The ladder's five words, shown as the rungs of the % ladder (explorer and chart).
   for (const r of LADDER) out.push({ text: r.word });
   for (const p of KALA_PARTS) out.push({ text: KALA_PART_MS[p] });
@@ -138,8 +141,8 @@ describe('word lists', () => {
     // tadi: Ch9 (the plan puts it at Level 2); kekerapan, kala, sering, telah: no row.
     expect(forms('tadi').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([9]);
     for (const w of ['kekerapan', 'kala', 'sering', 'telah']) expect(forms(w), w).toEqual([]);
-    // kerap (the plan's ⚡ 4 word) is a «Ch4 (extension)» row: not core chapter 4.
-    expect(forms('kerap').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
+    // kerap was a «Ch4 (extension)» row (the ⚡ 4 word); since 10 Dec 2026 (Sam, Journal 343 to 345) it is core Ch4 with a Kelas card (ms-c04-076).
+    expect(forms('kerap').map((r) => [r.ID, r['Kata-Kata place'], corePlaced(r.ID)])).toEqual([['L-1498', 'Ch4', 4]]);
   });
 });
 
@@ -288,7 +291,7 @@ describe('rounds', () => {
 
   it('frequency rounds grade exact counts only: setiap hari, tidak pernah, sekali / X kali seminggu (Sam, 3 Dec 2026)', () => {
     const rng = seeded(11);
-    const approxWords = /\b(selalu|biasanya|kadang-kadang|jarang)\b/;
+    const approxWords = /\b(selalu|biasanya|kadang-kadang|jarang|kerap)\b/;
     const exact = /((^|\s)tidak pernah[ .]|(setiap hari|sekali seminggu|seminggu sekali|(dua|tiga|empat|lima|enam) kali seminggu)\.$)/i;
     for (let k = 0; k < 200; k++)
       for (const q of round('kali', rng)) {
@@ -314,6 +317,34 @@ describe('rounds', () => {
           }
         }
     }
+  });
+
+  it('«kerap» (L-1498, core Ch4 since 10 Dec 2026) is a rough word beside the ladder: curated lines only, no rung, no count, never asked or offered (Sam, Journal 343 to 345)', () => {
+    expect(corePlaced('L-1498')).toBe(4);
+    expect(byId.get('L-1498')!.Malay).toBe(KERAP.word);
+    expect(KERAP.ledger).toEqual(['L-1498']);
+    // Not on the ladder or the strip's mapping: no percentage, no count of days.
+    expect(LADDER.map((r) => r.word)).not.toContain('kerap');
+    expect(Object.values(APPROX)).not.toContain('kerap');
+    for (let n = 0; n <= 7; n++) {
+      expect(rungOf(n)).not.toBe('kerap');
+      for (const a of activitiesFor('kali')) for (const s of subjectsFor(a)) expect(approxSentence(n, s.id, a.id)?.text ?? '').not.toMatch(/\bkerap\b/);
+    }
+    // The lines of the S2b proposals: one at chapter 4 (Level 1), two at chapter 10 (Level 2).
+    expect(KERAP_LINES.map((l) => [l.subject, l.act, l.ch])).toEqual([['saya', 'golf', 4], ['saya', 'bersenam', 10], ['dia', 'berenang', 10]]);
+    expect(kerapLines().map((k) => k.text)).toEqual(['Saya kerap main golf.']);
+    expect(kerapLines(9).map((k) => k.text)).toEqual(['Saya kerap main golf.']);
+    expect(kerapLines(10).map((k) => k.text)).toEqual(['Saya kerap main golf.', 'Saya kerap bersenam.', 'Dia kerap berenang.']);
+    expect(kerapSentence('saya', 'golf')).toMatchObject({ text: 'Saya kerap main golf.', en: 'I often play golf.', ja: '私はよくゴルフをします。', ch: 4 });
+    expect(kerapSentence('dia', 'berenang', 10)).toMatchObject({ text: 'Dia kerap berenang.', en: 'He/She often swims.', ch: 10 });
+    expect(kerapSentence('dia', 'golf')).toBeNull();
+    expect(kerapSentence('saya', 'bersenam')).toBeNull(); // chapter 10: not at Level 1
+    // No round, answer or option, in any part, ever shows it.
+    const rng = seeded(21);
+    for (const p of KALA_PARTS)
+      for (let k = 0; k < 120; k++) for (const q of round(p, rng)) for (const str of questionStrings(q)) expect(str, `${p}: ${str}`).not.toMatch(/\bkerap\b/);
+    for (const e of allExchanges()) for (const o of [e.question.ms, ...e.options, ...accepted(e.answer)]) expect(o).not.toMatch(/\bkerap\b/);
+    for (const x of allSentences()) for (const a of accepted(x.reading)) expect(a).not.toMatch(/\bkerap\b/);
   });
 
   it('every count 0 to 7 maps to its word: 7 and 6 selalu, 5 and 4 biasanya, 3 to 1 kadang-kadang, 0 none («tidak pernah» is exact)', () => {
@@ -484,6 +515,8 @@ function reviewCsv(): string {
             const x = approxSentence(n, s.id, a.id);
             if (x) add(p, `explorer approximate label (${n} days a week, not graded)`, x.text, x.en, x.ja);
           }
+    if (p === 'kali')
+      for (const k of kerapLines()) add(p, 'explorer rough word «kerap» (not on the ladder, not graded)', k.text, k.en, k.ja);
     if (p === 'kali') {
       // Sam, 4 Dec 2026: the % ladder. The Japanese anchors are drafts (ja_review pending) for Sam's native read.
       for (const r of LADDER) add(p, `frequency ladder rung (${r.pct}, approximate, not graded)`, r.word, r.en, r.ja);
@@ -511,6 +544,8 @@ function reviewCsv(): string {
             const x = approxSentence(n, s.id, a.id);
             if (x) add(tag(a.ch!), `explorer approximate label (${n} days a week, not graded)`, x.text, x.en, x.ja);
           }
+    if (p === 'kali')
+      for (const k of kerapLines(KALA_L2_CHAPTER).filter((x) => x.ch === 10)) add(tag(k.ch), 'explorer rough word «kerap» (not on the ladder, not graded)', k.text, k.en, k.ja);
   }
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';

@@ -412,7 +412,7 @@ describe('Level 2 follow-up: pakai, seluar, topi, rambut, cerah, kotak, «biru t
       expect(c.note_ja, cid).toBeTruthy();
       const row = byId.get(lid)!;
       expect(row['Kata-Kata (card IDs)'].split(',').map((x) => x.trim()), lid).toContain(cid);
-      expect(row['Action (open)'], lid).toBe('Kelas c15 card');
+      expect(row['Action (open)'], lid).toBe(''); // cleared 10 Dec 2026 (Journal 344, 345): the cards exist
       expect(kelasPlaced(lid), lid).toBeLessThanOrEqual(15);
     }
     // The card of a word that has two uses teaches only the new one; the Dunia and counter cards stay where they were.

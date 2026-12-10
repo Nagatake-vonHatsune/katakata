@@ -1101,6 +1101,25 @@ def sifat_level2(b):
         kc(b, 15, lid, note, **opt)
 
 
+# S2b core places (Sam, 10 Dec 2026; Journal 343 to 345): kerap L-1498 is core Ch4 (it was «Ch4 (extension)», taught by ⚡ card ms-x04-012) and bil L-0602 is
+# Ch11 beside «Jambatan · Daily life» (card ms-j-daily-life-13). Each gets a Kelas card at the end of its pack (no earlier ID moves); the ⚡ and Jambatan cards stay.
+# The rows are newer than LEDGER_BASELINE, so they are read from the snapshot commit that has them (the sync of 10 Dec). The Japanese notes are `kelas_note_ja`.
+LEDGER_S2B = "017881e"  # "Ledger snapshot sync (Journal 344, 345): S2b core places, L-2041 Malaysia, Action cleared on ms-c15-031 to 036"
+S2B_CARDS = [
+    (4, "L-1498", "Often, frequently: the formal partner of «selalu». A rough word like biasanya, not a count. Saya kerap main golf."),
+    (11, "L-0602", "The bill you pay, in a restaurant or at home. Saya sudah membayar bil."),
+]
+
+
+def s2b_cards(b):
+    text = subprocess.run(["git", "-C", str(ROOT), "show", f"{LEDGER_S2B}:content/ledger/malay-ledger.csv"], capture_output=True, text=True, check=True).stdout
+    rows = {r["ID"]: r for r in csv.DictReader(io.StringIO(text, newline=""))}
+    for _, lid, _ in S2B_CARDS:
+        b.ledger[lid] = dict(rows[lid])  # the extension and Jambatan cards stay beside the new class card
+    for ch, lid, note in S2B_CARDS:
+        b.add_kelas(ch, lid, note=note)
+
+
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}
 
 
@@ -1121,6 +1140,7 @@ def main():
         alias_terms(b)
         nombor_followups(b)
         sam_notes_1117(b)
+        s2b_cards(b)
     marked = b.mark_seen_twins()
     built = min(a.through, max(CHAPTERS))
     b.wb["README"]["A1"] = (

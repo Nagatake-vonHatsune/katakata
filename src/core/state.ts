@@ -8,6 +8,7 @@ import type { AppState, SrsState } from './types';
  * 17 Nov 2026) got new
  * ⚡ card IDs; migrate() copies the old schedule to the new ID once, if the new ID has none, so a learner who knew «beri»
  * from Jambatan starts ⚡ 4 with «beri» known. The old IDs are in RETIRED_IDS (tools/import_hanashishou_bridge.py).
+ * One entry goes the other way (10 Dec 2026): a ⚡ card whose row became core moves to its new Kelas card.
  */
 export const MOVED_CARDS: Record<string, string> = {
   'ms-j-social-22': 'ms-x04-001', // beri (L-1312)
@@ -61,6 +62,8 @@ export const MOVED_CARDS: Record<string, string> = {
   'ms-x03-023': 'ms-x03-022', // satu per satu (L-1638 → L-1532)
   // Build B3: «mengantuk» (L-0768, a Jambatan row) promoted to ⚡ 17, before its spoken partner «ngantuk».
   'ms-j-health-37': 'ms-x17-022', // mengantuk (L-0768)
+  // S2b (Sam, 10 Dec 2026, Journal 343 to 345): «kerap» (L-1498) is core Ch4, no longer «Ch4 (extension)», so its ⚡ 4 card is retired and its schedule moves to the Kelas card.
+  'ms-x04-012': 'ms-c04-076', // kerap (L-1498)
 };
 
 export function moveCards(srs: Record<string, SrsState>, moved: Record<string, string> = MOVED_CARDS): Record<string, SrsState> {

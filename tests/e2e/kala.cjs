@@ -342,8 +342,8 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
   // state.kala2 and mistakes to «kala:ms2:…»; the Sedia Kelas buttons at 9, 10 and 11; the summary's Hanashishou links come back
   // to the Level 2 screen. New screens only are photographed (l2-*).
   const learnerAt = (ch, lang, settings = {}) => ({ ...freshState(lang, settings), srs: { [`ms-c${String(ch).padStart(2, '0')}-001`]: { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
-  // Indonesian forms and words Level 2 never shows: taught later (semasa, sejak: chapter 14), extension or no core row.
-  const BANNED2 = /\b(nol|persen|telah|sering|kekerapan|semasa|sejak|kerap|bil|emel|sedang bersekolah|sedang dibuka)\b|hari minggu/i;
+  // Indonesian forms and words Level 2 never shows: taught later (semasa, sejak: chapter 14), the former extension and no-row words (kerap, bil, emel) are core now (S2b).
+  const BANNED2 = /\b(nol|persen|telah|sering|kekerapan|semasa|sejak|sedang bersekolah|sedang dibuka)\b|hari minggu/i;
   const seen2 = new Set();
   const collect2 = async (p) => {
     for (const t of await p.locator('.kala [lang="ms"], .sheet [lang="ms"]').allInnerTexts()) seen2.add(t);
@@ -408,14 +408,15 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
     await p.waitForSelector('.kala-level2 .kala-explore');
     assert(p.url().endsWith('#/kala/ms/sudah/2'), 'chapter 9: the level choice opens #/kala/ms/sudah/2');
     const who = await p.locator('.kala-explore .kala-pick').first().locator('[lang="ms"]').allInnerTexts();
-    assert(who.join(' ') === 'Kek Surat Pinggan Nasi Kedai', `sudah/2 at chapter 9: things, not people (${who.join(' ')})`);
+    assert(who.join(' ') === 'Kek Surat Pinggan Nasi Kedai Emel itu Borang itu Fail itu Teh tarik Pintu Pasar', `sudah/2 at chapter 9: things, not people (${who.join(' ')})`);
     assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Kek sudah dibeli.' && (await p.locator('.kala-bab-slot').innerText()) === 'Bab 9', 'sudah/2: «Kek sudah dibeli.», marked «Bab 9»');
     await p.locator('.kala-explore .kala-act', { hasText: 'dibuka' }).click();
     assert((await p.locator('.kala-explore .kala-meaning').innerText()).includes('The shop is already open.'), 'sudah/2: «Kedai sudah dibuka.» means the shop is open');
     await collect2(p);
     await shot('l2-01-sudah-ch9', p);
     let chs = await playL2(p, 'sudah', 'l2-02-sudah-ch9', true);
-    assert(chs.every((x) => x === 9), `sudah/2 at chapter 9: every question is a chapter 9 item (${chs.join(' ')})`);
+    // 9, or 7 for «Kami sudah pergi ke pantai.» (S2b, 10 Dec 2026: a «ke» line sits in Level 2 under its own chapter).
+    assert(chs.every((x) => x === 9 || x === 7), `sudah/2 at chapter 9: every question is a chapter 9 item, or chapter 7 (${chs.join(' ')})`);
     await p.goto(BASE + '#/kala/ms/bila/2');
     await p.waitForSelector('.kala-level2 .kala-explore');
     assert((await p.locator('.kala-explore .nm-reading-main b').innerText()) === 'Pagi tadi saya masak.' && (await p.locator('.kala-explore svg[data-when="pagi tadi"]').count()) === 1, 'bila/2: «Pagi tadi saya masak.» on the timeline');
@@ -424,7 +425,7 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
     await collect2(p);
     await shot('l2-03-bila-ch9', p);
     chs = await playL2(p, 'bila', 'l2-04-bila-ch9');
-    assert(chs.every((x) => x === 9), `bila/2 at chapter 9: every question is a chapter 9 item (${chs.join(' ')})`);
+    assert(chs.every((x) => x === 9 || x === 7), `bila/2 at chapter 9: every question is a chapter 9 item, or chapter 7 (${chs.join(' ')})`);
     const links = await p.locator('.kala-hs-link').evaluateAll((els) => els.map((e) => e.getAttribute('href')));
     assert(links.length >= 3 && links.every((h) => h.includes('back=%23%2Fkala%2Fms%2Fbila%2F2')) && links.some((h) => h.includes('lost_wallet')), `bila/2 summary: Hanashishou links come back to Level 2 (${links.length})`);
     await shot('l2-05-bila-summary', p);
@@ -457,7 +458,7 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
       await p.goto(BASE + `#/kala/ms/${part}/2`);
       await p.waitForSelector('.kala-level2 .kala-explore');
       const acts = await p.locator('.kala-explore .kala-act [lang="ms"]').allInnerTexts();
-      assert(acts.length > 0 && acts.every((a) => /^(ber|be|me|di)/.test(a) || part === 'bila'), `${part}/2: the explorer offers the Level 2 verbs (${acts.slice(0, 4).join(', ')} …)`);
+      assert(acts.length > 0 && acts.every((a) => /^(ber|be|me|di)/.test(a) || /^(minum teh tarik|pergi ke pantai|ke Malaysia)$/.test(a) || part === 'bila'), `${part}/2: the explorer offers the Level 2 verbs (${acts.slice(0, 4).join(', ')} …)`);
       if (part === 'kali') {
         await p.locator('.kala-mode-btn').nth(1).click();
         const daily = await p.locator('.kala-explore .kala-act [lang="ms"]').allInnerTexts();
@@ -476,7 +477,7 @@ const APPROX = /\b(selalu|biasanya|kadang-kadang|jarang)\b/i;
       await collect2(p);
       const chs = await playL2(p, part, `l2-${part}-ch11`, part === 'kali');
       const n11 = chs.filter((x) => x === 11).length;
-      assert(chs.every((x) => x >= 9 && x <= 11) && n11 >= 4, `${part}/2 at chapter 11: ${n11} of 8 are chapter 11 items (${chs.join(' ')})`);
+      assert(chs.every((x) => x >= 7 && x <= 11) && n11 >= 4, `${part}/2 at chapter 11: ${n11} of 8 are chapter 11 items (${chs.join(' ')})`);
     }
     let s = await readState(p);
     for (let k = 0; k < 20 && !s.kala2?.ms?.bila; k++) { await p.waitForTimeout(150); s = await readState(p); }
