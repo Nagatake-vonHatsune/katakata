@@ -1,5 +1,5 @@
 {
- "source": "hanashishou@c806d3c scripts/malay-audit.ts --words-out",
+ "source": "hanashishou@b9b498c scripts/malay-audit.ts --words-out",
  "rows": {
   "L-0590": {
    "forms": [
@@ -2137,6 +2137,22 @@
    "example": {
     "ep": "post_parcel",
     "text": "Saya pilih pos udara. Makanan ringan itu mungkin tamat tempoh kalau ambil masa dua bulan."
+   }
+  },
+  "L-0753": {
+   "forms": [
+    "bagasi tangan"
+   ],
+   "band": 1,
+   "eps": [
+    [
+     "daily-life",
+     "airport_checkin"
+    ]
+   ],
+   "example": {
+    "ep": "airport_checkin",
+    "text": "Oh, maaf. Boleh saya pindah sikit barang ke bagasi tangan?"
    }
   },
   "L-0755": {
@@ -10158,11 +10174,15 @@
     [
      "office",
      "azula_town_hall"
+    ],
+    [
+     "social",
+     "borrowed_money"
     ]
    ],
    "example": {
-    "ep": "airport_checkin",
-    "text": "Boleh lepaskan saja kali ini?"
+    "ep": "borrowed_money",
+    "text": "Lepaskan saja."
    }
   },
   "L-1458": {
@@ -10361,7 +10381,7 @@
    ],
    "example": {
     "ep": "phone_plan",
-    "text": "Wah, fon telinga percuma!"
+    "text": "Wah, earphone percuma!"
    }
   },
   "L-1466": {
@@ -12214,7 +12234,7 @@
    ],
    "example": {
     "ep": "phone_plan",
-    "text": "Fon telinga itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50?"
+    "text": "Earphone itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50?"
    }
   },
   "L-1566": {
@@ -14439,7 +14459,7 @@
    ],
    "example": {
     "ep": "jinx_fireworks",
-    "text": "Set! Taman, pukul 9, jauh dari langsir. Janji jari kelingking!"
+    "text": "Setuju! Taman, pukul 9, jauh dari langsir. Janji jari kelingking!"
    }
   },
   "L-1700": {
@@ -15031,7 +15051,7 @@
    ],
    "example": {
     "ep": "sick_day",
-    "text": "Set! Sembuh dulu!"
+    "text": "Setuju! Sembuh dulu!"
    }
   },
   "L-1736": {
@@ -18103,7 +18123,7 @@
    ],
    "example": {
     "ep": "azula_group_project",
-    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih fon."
+    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih font."
    }
   },
   "L-1919": {
@@ -19747,7 +19767,7 @@
    ],
    "example": {
     "ep": "azula_group_project",
-    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih fon."
+    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih font."
    }
   },
   "L-2019": {
@@ -19795,7 +19815,7 @@
    ],
    "example": {
     "ep": "azula_group_project",
-    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih fon."
+    "text": "Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih font."
    }
   },
   "L-2022": {

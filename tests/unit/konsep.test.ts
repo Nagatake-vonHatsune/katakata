@@ -210,6 +210,9 @@ describe('every concept renders, in every interface language', () => {
     const line = (id: string, lang: 'ms' | 'en', level: string, ptr: string, ui: Lang = 'en') => view(id, ui).blocks.find((b) => b.lang === lang)!.rungs.find((r) => r.level === level)!.lines.find((l) => l.ptr === ptr)!;
     // Kata-Kata route, in the app
     expect(line('tense-aspect', 'ms', 'A1', '#/kala/ms/sudah')).toMatchObject({ app: 'kala/ms/sudah', label: expect.stringContaining('Sudah & Selalu') });
+    // Tenses & Frequency (Sam, 12 Dec 2026): English rungs link the English side of Sudah & Selalu under its own name
+    expect(line('tense-aspect', 'en', 'A1', '#/kala/en/past')).toMatchObject({ app: 'kala/en/past', label: expect.stringMatching(/^⏳ Tenses & Frequency · What happened/) });
+    expect(line('frequency', 'en', 'A1', '#/kala/en/often')).toMatchObject({ app: 'kala/en/often', label: expect.stringContaining('Tenses & Frequency') });
     expect(line('time-dates', 'ms', 'A1', '#/nombor/hari')).toMatchObject({ app: 'nombor/hari', label: expect.stringContaining('Nombor & Masa') });
     // Warna & Saiz Level 2 (Sam, 9 Dec 2026, Journal 325): the in-app link is the three-segment route and the label says Level 2
     expect(line('describing', 'ms', 'A2', '#/sifat/ms/warna/2')).toMatchObject({ app: 'sifat/ms/warna/2', label: expect.stringMatching(/Warna & Saiz · .+ · Level 2/) });
@@ -243,7 +246,7 @@ describe('every Kata-Kata link resolves to a real screen', () => {
     for (const app of links) {
       const [route, a, sub] = app.split('/');
       expect(kk.top.has(route), `route ${route} in src/main.ts`).toBe(true);
-      expect(resolvePointer('#/' + app, 'ms', kk, hs), app).toEqual([]);
+      expect(resolvePointer('#/' + app, app.startsWith('kala/en/') ? 'en' : 'ms', kk, hs), app).toEqual([]);
       if (route === 'sedia') {
         expect(kk.chapters.has(Number(a)), `Kelas chapter ${a}`).toBe(true);
         if (sub === 'x') expect(kk.stretch.has(`x${String(a).padStart(2, '0')}`), `⚡ stage ${a}`).toBe(true);

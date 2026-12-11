@@ -48,6 +48,9 @@ export function loadKataKata(packs, root = ROOT) {
   const nomborParts = new Set(partsSrc ? [...partsSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const kalaSrc = readFileSync(join(root, 'src', 'core', 'kala.ts'), 'utf8').match(/export const KALA_PARTS: KalaPart\[\] = \[([^\]]*)\]/);
   const kalaParts = new Set(kalaSrc ? [...kalaSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
+  // Tenses & Frequency (kala/en/<part>, English, on en rungs): the parts in EN_PARTS of src/core/kala-en.ts.
+  const kalaEnSrc = readFileSync(join(root, 'src', 'core', 'kala-en.ts'), 'utf8').match(/export const EN_PARTS: EnPart\[\] = \[([^\]]*)\]/);
+  const kalaEnParts = new Set(kalaEnSrc ? [...kalaEnSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const chapters = new Set(packs.filter((p) => p.kind === 'kelas' && p.status === 'live').map((p) => p.chapter));
   const bandingSrc = readFileSync(join(root, 'src', 'core', 'banding.ts'), 'utf8').match(/export const BANDING_PARTS: BandingPart\[\] = \[([^\]]*)\]/);
   const bandingParts = new Set(bandingSrc ? [...bandingSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
@@ -65,7 +68,7 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaL2Parts = l2Of('kala.ts');
   const sambungL2Parts = l2Of('sambung2.ts');
   const bandingL2Parts = l2Of('banding2.ts');
-  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, chapters };
+  return { frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */
