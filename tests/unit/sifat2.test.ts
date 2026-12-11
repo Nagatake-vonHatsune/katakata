@@ -417,7 +417,7 @@ describe('Level 2 follow-up: pakai, seluar, topi, rambut, cerah, kotak, «biru t
     }
     // The card of a word that has two uses teaches only the new one; the Dunia and counter cards stay where they were.
     expect(byId.get('L-0359')!['Kata-Kata (card IDs)']).toContain('ms-c08-020');
-    expect(card('ms-c15-036')).toMatchObject({ pos: 'noun', gloss_en: 'box' });
+    expect(card('ms-c15-036')).toMatchObject({ pos: 'noun', gloss_en: 'box (noun)' });
     expect(card('ms-c15-035').gloss_en).toBe('bright (of colours: biru cerah)');
     expect(card('ms-c15-031').note).toMatch(/everyday form of «memakai»[^.]*both are correct/);
     expect(card('ms-c15-020').note).not.toMatch(/not a class card/);

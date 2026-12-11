@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { linkProblems, loadTabs, sharedJson, sharedMeanings } from '../../tools/ledger/multilingual.mjs';
+import { cardGlossProblems, linkProblems, liveCards, loadTabs, sharedJson, sharedMeanings } from '../../tools/ledger/multilingual.mjs';
 import { sharedRows, type SharedIndex } from '../../src/core/shared';
 import type { Card } from '../../src/core/types';
 
@@ -13,6 +13,23 @@ const index = JSON.parse(readFileSync(join(root, 'content', 'ledger', 'shared-me
 const card = (id: string, gloss_en: string, gloss_ja: string) => ({ id, term: 'x', gloss_en, gloss_ja }) as unknown as Card;
 
 describe('multilingual ledger tabs', () => {
+  it('give every live card its gloss from its ledger row', () => {
+    expect(cardGlossProblems(tabs, liveCards(root))).toEqual([]);
+  });
+
+  it('accept a whole meaning, one of its parts or a linked sense, and catch any other gloss', () => {
+    // sekali L-0188 «once; very (after an adjective)»; jumpa L-0576 «to find; to meet, see (someone)» (sense «to find»)
+    const ok = [
+      { id: 'ms-c04-034', gloss_en: 'once', gloss_ja: '一回' },
+      { id: 'ms-c06-008', gloss_en: 'very (after an adjective)', gloss_ja: 'とても（後置）' },
+      { id: 'ms-c01-024', gloss_en: 'to find; to meet, see (someone)', gloss_ja: '見つける；会う' },
+    ];
+    expect(cardGlossProblems(tabs, ok)).toEqual([]);
+    const p = cardGlossProblems(tabs, [{ id: 'ms-c06-008', gloss_en: 'very much', gloss_ja: 'とても（後置）' }]);
+    expect(p).toHaveLength(1);
+    expect(p[0]).toContain('ms-c06-008 gloss_en «very much»');
+  });
+
   it('pass the links check', () => {
     expect(linkProblems(tabs)).toEqual([]);
   });
