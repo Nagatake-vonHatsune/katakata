@@ -97,6 +97,7 @@ const docFacts = (page) =>
     testLines: d.querySelectorAll('.guru-test > li .gp-line').length,
     testItems: d.querySelectorAll('.guru-test > li').length,
     papers: [...d.querySelectorAll('.gp-paper')].map((x) => x.dataset.id),
+    stageScripts: [...d.querySelectorAll('.guru-item[data-id^="scripts-"]')].map((x) => x.dataset.id),
     items: d.querySelectorAll('.guru-item').length,
     secs: [...d.querySelectorAll('.gp-sec-title')].map((x) => x.textContent),
   }));
@@ -223,7 +224,7 @@ const pdfBox = (buf) => {
     await page.waitForSelector('.guru-print-doc[data-kind="key"][data-version="B"]');
     assert(page.url().endsWith('#/guru/stage1/print/key-b'), 'switching to the key keeps version B');
     f = await docFacts(page);
-    assert(f.answers > 10 && f.scripts > 0 && f.papers.every((p) => p.startsWith('b-')), `the version B key holds answers and its scripts only (${f.answers} answers)`);
+    assert(f.answers > 10 && f.papers.join(',') === 'b-listening,b-reading,b-writing,b-speaking' && f.stageScripts.includes('scripts-b') && !f.stageScripts.includes('scripts-a'), `the version B key holds its own answers and scripts only (${f.answers} answers; ${f.papers.join(', ')}; ${f.stageScripts.join(', ')})`);
     for (const st of ['stage1', 'stage2']) {
       for (const k of ['review', 'test', 'scripts', 'key', 'all', 'test-a', 'key-a']) {
         if (st === 'stage2' && k === 'review') continue;
