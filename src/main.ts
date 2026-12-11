@@ -106,7 +106,7 @@ function render(): void {
     case 'kala':
       return renderKala(root, go, arg, sub, extra);
     case 'banding':
-      return renderBanding(root, go, arg, sub);
+      return renderBanding(root, go, arg, sub, extra);
     case 'sambung':
       return renderSambung(root, go, arg, sub, extra);
     case 'sifat':

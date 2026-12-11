@@ -389,6 +389,19 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
       await page.goBack();
       await page.waitForSelector('.guru-page[data-section="grammar"]');
     }
+    // Chapter 16: the two ter- points link to Lebih & Paling Level 2 («ter», #/banding/ms/ter/2); on a teacher's device it is open.
+    {
+      await page.goto(BASE + '#/guru/16/grammar');
+      await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
+      const ls = await page.$$eval('.guru-points li', (lis) => lis.map((li) => ({ id: li.querySelector('code').textContent, routes: [...li.querySelectorAll('a.guru-drill')].map((a) => a.getAttribute('href')), text: [...li.querySelectorAll('a.guru-drill')].map((a) => a.textContent) })).filter((x) => x.routes.length));
+      assert(JSON.stringify(ls.map((x) => [x.id, x.routes])) === JSON.stringify([['g02', ['#/banding/ms/ter/2']], ['g06', ['#/banding/ms/ter/2']]]), `chapter 16: the two ter- points carry the Lebih & Paling Level 2 link ${JSON.stringify(ls.map((x) => [x.id, x.routes]))}`);
+      assert(ls.every((x) => x.text.every((t) => t.includes('Lebih & Paling'))), 'each chapter 16 link names the drill');
+      await page.click('a.guru-drill[href="#/banding/ms/ter/2"] >> nth=0');
+      await page.waitForSelector('.banding-level2[data-part="ter"] .banding-ter-item');
+      assert(page.url().endsWith('#/banding/ms/ter/2'), 'the link opens the «ter» Level 2 explorer');
+      await page.goBack();
+      await page.waitForSelector('.guru-page[data-section="grammar"]');
+    }
     await page.goto(BASE + '#/guru/7/grammar');
     await page.waitForSelector('.guru-page[data-section="grammar"] .guru-points');
     await page.click('a.guru-drill[href="#/sambung/ms/kalau"]');

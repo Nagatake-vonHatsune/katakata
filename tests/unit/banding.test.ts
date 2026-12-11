@@ -19,6 +19,7 @@ import {
   questionStrings, round, SCENES, SCENES_ORDER, sceneClaims, scenesFor, sentenceQuestion, tilesOf, trueClaims, WORDS, type BandingQuestion, type BandingShown,
   type Claim, type Rng,
 } from '../../src/core/banding';
+import { allExchanges2, allSentences2, BANDING_L2_CHAPTER, claimPool2, explorerStrings2, L2_PARTS, partSentences2, type Claim2 } from '../../src/core/banding2';
 import * as st from '../../src/core/state';
 import { mergeStates } from '../../src/core/savefile';
 import { buildReportHtml } from '../../src/core/progressreport';
@@ -511,6 +512,27 @@ function reviewCsv(): string {
       const { en: e, ja: j } = (allSentences().find((s) => s.reading.text === r.text) ?? { en: '', ja: '' }) as { en: string; ja: string };
       add('(any)', `${claimType(c)}: wrong option`, r.text, e, j);
     }
+  // Level 2 (chapter 16): the new lines only, each part marked with its level («lebih L2 (ch16)»); Level 2 itself is tested in
+  // banding2.test.ts.
+  const tag = (p: string) => `${p} L2 (ch${BANDING_L2_CHAPTER})`;
+  const type2 = (c: Claim2) => (c.rel === 'oops' ? `sentence (oops: ${c.oops.what})` : claimType(c));
+  for (const p of L2_PARTS) {
+    for (const s of partSentences2(p)) {
+      add(tag(p), type2(s.claim), s.reading.text, s.en, s.ja);
+      for (const v of s.reading.variants) add(tag(p), `variant: ${v.label}`, v.text, s.en, s.ja);
+    }
+    for (const e of allExchanges2().filter((x) => x.part === p)) {
+      add(tag(p), 'reply question', e.question.ms, e.question.en, e.question.ja);
+      add(tag(p), 'reply answer', e.answer.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const v of e.answer.variants) add(tag(p), `reply answer variant: ${v.label}`, v.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const o of e.options) add(tag(p), 'reply option (wrong for that picture)', o, '', '');
+    }
+  }
+  for (const t of claimPool2()) {
+    const m = allSentences2().find((x) => x.reading.text === t) ?? { en: '', ja: '' };
+    add(tag('(any)'), 'wrong option', t, m.en, m.ja);
+  }
+  for (const t of explorerStrings2()) add(tag('(any)'), 'explorer', t, '', '');
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';
 }

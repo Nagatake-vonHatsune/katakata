@@ -12,6 +12,7 @@ import { EN_PARTS, EN_PART_TITLE } from './kala-en';
 import { BANDING_PART_MS, BANDING_PARTS } from './banding';
 import { SAMBUNG_PART_MS, SAMBUNG_PARTS } from './sambung';
 import { SAMBUNG_PART_MS2 } from './sambung2';
+import { BANDING_PART_MS2, L2_PARTS } from './banding2';
 import { SIFAT_PART_MS, SIFAT_PARTS } from './sifat';
 import {
   chapterProgress, checkpoints, currentChapter, dialogueKey, dialogueReplyIds, dialogueScore, isReady, knownCount, minutesThisWeek, streak, stretchOpen, stretchPack, stretchProgress, weakestWords,
@@ -91,6 +92,7 @@ export function reportFromState(s: AppState, now = new Date(), source: TeacherRe
     sifat2: s.sifat2 ?? {},
     kala2: s.kala2 ?? {},
     sambung2: s.sambung2 ?? {},
+    banding2: s.banding2 ?? {},
     nextSteps: nextSteps(s, now).map((x) => tIn('en', x.key, x.params)),
     source,
   };
@@ -176,8 +178,15 @@ export function buildReportHtml(s: AppState, uiLang: Lang, now = new Date()): { 
   const kalaEn = EN_PARTS.filter((p) => s.kala?.en?.[p]?.plays);
   const kalaLine = kalaEn.length ? `${kalaMsLine}. ${esc(T('rep.kala_en'))}: ${kalaEn.map((p) => `<span lang="en">${esc(EN_PART_TITLE[p])}</span> ${esc(T('rep.nm_line', { n: s.kala.en[p].plays, a: s.kala.en[p].best, b: s.kala.en[p].total }))}`).join('; ')}` : kalaMsLine;
   // Lebih & Paling: one line, the parts played (Malay, Level 1).
-  const banding = BANDING_PARTS.filter((p) => s.banding?.ms?.[p]?.plays);
-  const bandingLine = banding.length ? banding.map((p) => `${ms(BANDING_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.banding.ms[p].plays, a: s.banding.ms[p].best, b: s.banding.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  // Lebih & Paling: one line, Level 1 then Level 2 when any Level 2 round was played (Level 2 parts by their own titles).
+  const bandingParts = (rec: AppState['banding'] | undefined, parts: string[], names: Record<string, string>) => {
+    const played = parts.filter((p) => rec?.ms?.[p]?.plays);
+    return played.length ? played.map((p) => `${ms(names[p])} ${esc(T('rep.nm_line', { n: rec!.ms[p].plays, a: rec!.ms[p].best, b: rec!.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
+  };
+  const banding2Played = L2_PARTS.some((p) => s.banding2?.ms?.[p]?.plays);
+  const bandingLine = banding2Played
+    ? `${esc(T('rep.level', { n: 1 }))}: ${bandingParts(s.banding, BANDING_PARTS, BANDING_PART_MS)}. ${esc(T('rep.level', { n: 2 }))}: ${bandingParts(s.banding2, L2_PARTS, BANDING_PART_MS2)}`
+    : bandingParts(s.banding, BANDING_PARTS, BANDING_PART_MS);
   // Sebab & Kalau: one line, the parts played (Malay, Level 1).
   // Sebab & Kalau: one line, Level 1 then Level 2 when any Level 2 round was played (Level 2 parts by their own linkers).
   const sambungParts = (rec: AppState['sambung'] | undefined, names: Record<string, string>) => {

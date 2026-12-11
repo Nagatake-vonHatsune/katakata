@@ -4,14 +4,15 @@
 // interface language (as in Sudah & Selalu).
 import { getLang, t } from '../core/i18n';
 import {
-  claimMeaning, claimReading, degreeItem, formatValue, GAUGE_LIMIT, item, levelOf, SCENES,
+  degreeItem, formatValue, GAUGE_LIMIT, item, levelOf, SCENES,
   type BandingShown, type Claim, type DegreeId, type Level, type SceneId,
 } from '../core/banding';
+import { claimMeaning2, claimReading2, DRINKS, PLACES, terExamplePicture, terExamples, THINGS, type Claim2, type Oops, type Shown2 } from '../core/banding2';
 import { h } from '../core/ui';
 import { svg } from './nombor-charts';
 
 /** The icon under each bar: what the letters stand for. */
-export const ITEM_ICON: Record<SceneId, string> = { sewa: '🏢', saiz: '🚪', tinggi: '🧍', suhu: '🌡️', nilai: '☕', ramai: '🚉' };
+export const ITEM_ICON: Record<SceneId, string> = { sewa: '🏢', saiz: '🚪', tinggi: '🧍', suhu: '🌡️', nilai: '☕', ramai: '🚉', jarak: '📍', umur: '🧍' };
 /** A face per gauge zone: «kurang» (not very), «sangat» (very), «terlalu» (too: past the line). */
 const FACE: Record<Level, string> = { kurang: '😐', sangat: '😮', terlalu: '😣' };
 
@@ -77,8 +78,29 @@ export function gauge(id: DegreeId, value: number, small = false): SVGElement {
   return box;
 }
 
-/** A question's picture, or an option's. */
-export function shownPicture(s: BandingShown, small: boolean): HTMLElement | SVGElement {
+/**
+ * Level 2: what happened by accident (chapter 16 ter-), drawn with icons only: the thing left at a place with the person walking
+ * away, the train leaving without them, a name tag with a question mark, a drink spilled on the table.
+ */
+export function oopsPicture(o: Oops, small = false): HTMLElement {
+  const icons =
+    o.what === 'tinggal' ? [PLACES[o.place].icon, THINGS[o.thing].icon, '🚶']
+      : o.what === 'lepas' ? ['🏃', '🚆💨']
+        : o.what === 'lupa' ? ['🙂', '🏷️', '❓']
+          : [DRINKS[o.drink].icon, '💦', '🍽️'];
+  return h(
+    'div',
+    {
+      class: 'bd-oops' + (small ? ' bd-oops-small' : ''), role: 'img', 'aria-label': icons.join(' '), 'data-oops': o.what,
+      ...(o.what === 'tinggal' ? { 'data-thing': o.thing, 'data-place': o.place } : {}), ...(o.what === 'tumpah' ? { 'data-drink': o.drink } : {}),
+    },
+    icons.map((i) => h('span', { class: 'bd-oops-icon', 'aria-hidden': 'true' }, i)),
+  );
+}
+
+/** A question's picture, or an option's (Level 2 adds the accident pictures). */
+export function shownPicture(s: BandingShown | Shown2, small: boolean): HTMLElement | SVGElement {
+  if (s.kind === 'oops') return oopsPicture(s.oops, small);
   if (s.kind === 'bars') return bars(s.scene, s.items, s.values, small);
   if (s.kind === 'gauge') return gauge(s.item, s.value, small);
   return h('span', { lang: 'ms' }, s.text);
@@ -88,8 +110,8 @@ export function shownPicture(s: BandingShown, small: boolean): HTMLElement | SVG
 
 const meaning = (m: { en: string; ja: string }) => (getLang() === 'ja' ? m.ja : m.en);
 
-function row(pic: HTMLElement | SVGElement, c: Claim): HTMLElement {
-  const r = claimReading(c);
+function row(pic: HTMLElement | SVGElement, c: Claim | Claim2): HTMLElement {
+  const r = claimReading2(c);
   return h(
     'div',
     { class: 'kala-chart-row bd-chart-row' },
@@ -99,14 +121,35 @@ function row(pic: HTMLElement | SVGElement, c: Claim): HTMLElement {
       null,
       h('b', { lang: 'ms' }, r.text),
       r.variants.map((v) => h('div', { class: 'small kala-spoken' }, t('nm.label.' + v.label), ': ', h('span', { lang: 'ms' }, v.text))),
-      h('div', { class: 'small muted' }, meaning(claimMeaning(c))),
+      h('div', { class: 'small muted' }, meaning(claimMeaning2(c))),
     ),
   );
 }
 
 export type BandingChart = 'compare' | 'degree';
 
-export function chartContent(id: BandingChart): HTMLElement {
+/** The Level 2 sections of the Comparing chart (chapter 16): distance, age, «sama umur», and the two ter-. */
+function level2Sections(): HTMLElement[] {
+  const ter = terExamples();
+  return [
+    h('section', { class: 'nm-chart-sec bd-chart-l2', 'data-level': '16' },
+      h('h4', null, t('banding2.chart.title')),
+      row(bars('jarak', ['bank', 'sekolah'], [2, 9], true), { rel: 'more', scene: 'jarak', x: 'bank', y: 'sekolah', adj: 'dekat' }),
+      row(bars('umur', ['rahman', 'meiling'], [58, 30], true), { rel: 'more', scene: 'umur', x: 'rahman', y: 'meiling', adj: 'tua' }),
+      row(bars('umur', ['tanaka', 'aini'], [40, 40], true), { rel: 'equal', scene: 'umur', x: 'tanaka', y: 'aini', adj: 'tua' }),
+      row(bars('umur', ['tanaka', 'meiling', 'aini'], [40, 30, 52], true), { rel: 'most', scene: 'umur', x: 'meiling', adj: 'muda' }),
+      h('p', { class: 'small' }, t('banding2.chart.umur')),
+      h('p', { class: 'small' }, t('banding2.chart.siapa')),
+    ),
+    h('section', { class: 'nm-chart-sec bd-chart-ter' },
+      h('h4', null, '🔀 ' + t('banding2.chart.ter')),
+      h('p', { class: 'small' }, t('banding2.chart.ter_note')),
+      ter.map((ex) => row(ex.claim.rel === 'oops' ? oopsPicture(ex.claim.oops, true) : shownPicture(terExamplePicture(ex), true), ex.claim)),
+    ),
+  ];
+}
+
+export function chartContent(id: BandingChart, l2 = false): HTMLElement {
   if (id === 'compare') {
     const two = () => bars('sewa', ['kondo-A', 'kondo-B'], [2500, 1800], true);
     return h(
@@ -125,6 +168,7 @@ export function chartContent(id: BandingChart): HTMLElement {
         h('p', { class: 'small' }, t('banding.chart.whole')),
       ),
       h('section', { class: 'nm-chart-sec' }, h('h4', null, '👉 Yang mana?'), h('p', { class: 'small' }, t('banding.chart.mana'))),
+      l2 ? level2Sections() : null,
     );
   }
   return h(

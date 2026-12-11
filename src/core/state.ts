@@ -101,6 +101,7 @@ export function defaultState(): AppState {
     sifat2: {},
     kala2: {},
     sambung2: {},
+    banding2: {},
   };
 }
 
@@ -128,6 +129,7 @@ export function migrate(raw: Partial<AppState> & Record<string, unknown>): AppSt
     sifat2: Object.fromEntries(Object.entries((raw.sifat2 as AppState['sifat2']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
     kala2: Object.fromEntries(Object.entries((raw.kala2 as AppState['kala2']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
     sambung2: Object.fromEntries(Object.entries((raw.sambung2 as AppState['sambung2']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
+    banding2: Object.fromEntries(Object.entries((raw.banding2 as AppState['banding2']) ?? {}).map(([lang, parts]) => [lang, { ...parts }])),
     srs: moveCards(Object.fromEntries(Object.entries(raw.srs ?? {}).map(([k, v]) => [k, migrateSrs(v as unknown as Record<string, unknown>)]))),
   } as AppState;
 }

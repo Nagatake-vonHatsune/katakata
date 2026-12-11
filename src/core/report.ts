@@ -58,6 +58,8 @@ export interface TeacherReport {
   kala2?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
   /** Sebab & Kalau Level 2 (chapter 14), kept apart from Level 1. */
   sambung2?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
+  /** Lebih & Paling Level 2 (chapter 16), kept apart from Level 1. */
+  banding2?: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
   /** Next steps, in English (the report shows them in its own language). */
   nextSteps?: string[];
   /** Where the Teacher Desk read it from: the send-to-teacher file, a memory card or a progress report (HTML). */

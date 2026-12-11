@@ -6,9 +6,10 @@ import { content, gloss } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction, type KeyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
-import { BANDING_PART_ICON, BANDING_PART_MS, buildMatches as bandingBuildMatches, type BandingShown } from '../core/banding';
+import { BANDING_PART_ICON, BANDING_PART_MS, buildMatches as bandingBuildMatches, type BandingPart, type BandingQuestion, type BandingShown } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, buildMatches as sambungBuildMatches, type SambungShown } from '../core/sambung';
 import { SAMBUNG_PART_MS2 } from '../core/sambung2';
+import { BANDING_PART_ICON2, BANDING_PART_MS2, type BandingPart2, type Shown2 } from '../core/banding2';
 import { SIFAT_PART_ICON, SIFAT_PART_MS, buildMatches as sifatBuildMatches, type SifatShown } from '../core/sifat';
 import { buildMatches } from '../core/nombor';
 import { fullscreenSupported, toggleFullscreen } from '../core/screen';
@@ -20,7 +21,7 @@ import { button, h, mount } from '../core/ui';
 import { layout } from '../games/cari-benda';
 import { babN as kalaBab, explorer as kalaExplorer } from './kala';
 import { shownPicture } from './kala-charts';
-import { explorer as bandingExplorer, promptKey as bandingPrompt } from './banding';
+import { explorer as bandingExplorer, promptKey as bandingPrompt, terExplorer as bandingTerExplorer } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
 import { explorer as sambungExplorer, explorer2 as sambungExplorer2, promptKey as sambungPrompt } from './sambung';
 import { shownPicture as sambungPicture } from './sambung-charts';
@@ -31,12 +32,18 @@ import { explorer, numberLevel, PART_ICON, PART_MS, promptFor, readingBox, shown
 export const LAJU_CLASS_SECONDS = 60;
 
 /** The run's title: "Chapter 4 · ⚡ Frames", "Jambatan · Health · Words", "🕒 Masa · Round". */
+/** A Lebih & Paling source's title: its part, and «Tahap 2» at Level 2 (chapter 16; the «ter» part is Level 2 only). */
+export function bandingTitle(src: Extract<ClassSource, { kind: 'banding' }>): string {
+  if (src.level === 2) return `${BANDING_PART_ICON2[src.part as BandingPart2]} ${BANDING_PART_MS2[src.part as BandingPart2]} · ${t('banding2.level2')}`;
+  return `${BANDING_PART_ICON[src.part as BandingPart]} ${BANDING_PART_MS[src.part as BandingPart]}`;
+}
+
 export function runTitle(src: ClassSource, activity: ClassActivity): string {
   const act = t(`teach.act.${activity}`);
   if (src.kind === 'chapter') return `${t('common.chapter', { n: src.chapter })} · ${act}`;
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]} · ${act}`;
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''} · ${act}`;
-  if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'banding') return `${bandingTitle(src)} · ${act}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${src.level === 2 ? SAMBUNG_PART_MS2[src.part] + ' · ' + t('sambung2.level2') : SAMBUNG_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
@@ -466,7 +473,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   /** Lebih & Paling: bars, a gauge or Malay text, as the app shows them. */
-  const bandingShown = (x: BandingShown, big: boolean): HTMLElement =>
+  const bandingShown = (x: BandingShown | Shown2, big: boolean): HTMLElement =>
     x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic banding-pic' + (big ? ' kala-pic-big' : '') }, bandingPicture(x, !big));
 
   const bqSlide = (s: Extract<Slide, { kind: 'bq' }>) => {
@@ -481,7 +488,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     if (q.dir === 'build') {
       const blocks = q.blocks ?? [];
       const left = blocks.map((w, i) => ({ w, i })).filter((x) => !run.built.includes(x.i));
-      const ok = run.revealed && run.built.length ? bandingBuildMatches(q, run.built.map((i) => blocks[i])) : null;
+      const ok = run.revealed && run.built.length ? bandingBuildMatches(q as BandingQuestion, run.built.map((i) => blocks[i])) : null;
       body = h(
         'div',
         { class: 'stack' },
@@ -512,7 +519,9 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   const bexploreSlide = (s: Extract<Slide, { kind: 'bexplore' }>) => {
-    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala banding', 'data-part': s.part }, bandingExplorer(s.part));
+    const el =
+      keep.get(s) ??
+      h('div', { class: 'cl-explore nm kala banding', 'data-part': s.part, ...(s.level === 2 ? { 'data-level': '16' } : {}) }, s.level === 2 && s.part === 'ter' ? bandingTerExplorer() : bandingExplorer(s.part as BandingPart, s.level === 2));
     keep.set(s, el);
     return el;
   };

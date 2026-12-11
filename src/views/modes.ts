@@ -97,6 +97,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
       // Chapter 14 opens Sebab & Kalau Level 2 (sambil, jadi, supaya, walaupun, mula-mula … akhirnya, jika).
       chapter === 14 ? button('🔗 ' + t('sambung2.drill_button'), () => nav.go('sambung/ms/sebab/2'), 'btn btn-wide sambung-drill-btn sambung-drill-btn2') : null,
+      // Chapter 16 opens Lebih & Paling Level 2 (the two ter-, distance, age); the button opens the «ter» part, the chapter's point.
+      chapter === 16 ? button('⚖️ ' + t('banding2.drill_button'), () => nav.go('banding/ms/ter/2'), 'btn btn-wide banding-drill-btn banding-drill-btn2') : null,
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: 'ms' }, f.frame), h('br'), h('span', { class: 'muted small' }, lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en))))),
       scene
         ? h(
