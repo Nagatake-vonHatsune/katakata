@@ -1,5 +1,6 @@
 // Shared pieces: word header, association chips, Ask Teacher and Report sheets, How-to cards.
 import { isInHanashishou } from '../core/bridge';
+import { loadShared, sharedRows, type SharedRow } from '../core/shared';
 import { langButton } from './langswitch';
 import { content, gloss } from '../core/content';
 import { uid } from '../core/dates';
@@ -88,6 +89,44 @@ export function pronunciationTips(card: Card): HTMLElement | null {
 export function glossLine(card: Card): HTMLElement {
   const lang = getLang();
   return h('div', { class: 'gloss' }, gloss(card, lang), lang === 'ja' ? h('span', { class: 'gloss-sub' }, card.gloss_en) : null);
+}
+
+/**
+ * The shared meanings of a card (multilingual ledger): each meaning in the interface language with the same meaning's words in
+ * English and Japanese. Empty when the card has none worth showing; filled in once the index has loaded.
+ */
+export function sharedLine(card: Card): HTMLElement {
+  const lang = getLang();
+  const box = h('div', { class: 'shared', hidden: true });
+  const fill = (rows: SharedRow[] | null) => {
+    if (!rows?.length) return;
+    box.append(
+      h('span', { class: 'shared-label' }, t('shared.label')),
+      h(
+        'ul',
+        { class: 'shared-list' },
+        rows.map((r) =>
+          h(
+            'li',
+            null,
+            h('span', { class: 'shared-gloss', lang: lang === 'ja' ? 'ja' : 'en' }, r.gloss),
+            r.words.length
+              ? h(
+                  'span',
+                  { class: 'shared-words' },
+                  r.words.flatMap((w, i) => [i ? ' · ' : '', h('span', { class: 'shared-tag', 'aria-hidden': 'true' }, w.lang.toUpperCase()), ' ', h('span', { lang: w.lang }, w.text)]),
+                )
+              : null,
+          ),
+        ),
+      ),
+    );
+    box.hidden = false;
+  };
+  const now = sharedRows(card, lang);
+  if (now) fill(now);
+  else void loadShared().then(() => fill(sharedRows(card, lang)));
+  return box;
 }
 
 export async function editHook(card: Card): Promise<void> {

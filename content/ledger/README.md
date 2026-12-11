@@ -28,3 +28,8 @@ the reference for audit and development of Malay vocabulary in both Kata-Kata an
 - `tools/ledger/seed_multilingual.py` builds the import CSVs for the multilingual tabs (Senses, English, Japanese, Links,
   Languages) beside the Ledger tab, with a review list for Sam and a `verify` mode for the read-back: see
   [seed/README.md](seed/README.md). It never changes `malay-ledger.csv`.
+- Since 11 Dec 2026 (P3) those tabs are in the sheet, and `senses.csv`, `english.csv`, `japanese.csv`, `links.csv` and `languages.csv` here are
+  their snapshots (CRLF, the tabs' headers). `tools/ledger/sheet_to_snapshot.py --tab <Senses|English|Japanese|Links|Languages> <values.json…>`
+  turns a read of a tab (in parts, joined) into its snapshot.
+- `tools/ledger/multilingual.mjs` reads the six snapshots, checks the links (`npm run content:check`) and builds
+  `shared-meanings.json` (`npm run ledger:shared`), the shared meanings the word cards show.

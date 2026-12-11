@@ -1,5 +1,6 @@
 import './styles.css';
 import { content } from './core/content';
+import { loadShared } from './core/shared';
 import { isLang, setLang } from './core/i18n';
 import { buildToday, buildUlang, type Session } from './core/session';
 import { loadState, saveNow, state, update } from './core/state';
@@ -141,6 +142,7 @@ window.addEventListener('hashchange', () => {
 });
 
 async function start(): Promise<void> {
+  void loadShared();
   await loadState();
   await loadTeacher();
   await loadSlots();

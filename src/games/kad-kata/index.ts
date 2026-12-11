@@ -5,7 +5,7 @@ import { distractors, type Step } from '../../core/session';
 import { Rating, type Grade } from '../../core/srs';
 import { speak } from '../../core/tts';
 import { add, button, h, shuffle } from '../../core/ui';
-import { chips, contextFor, glossLine, pronunciationTips, wordHeader } from '../../views/widgets';
+import { chips, contextFor, glossLine, pronunciationTips, sharedLine, wordHeader } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
 
@@ -18,6 +18,7 @@ function intro(step: KadStep, ctx: GameContext): Promise<StepResult> {
       h('p', { class: 'eyebrow' }, t('sess.new_word')),
       wordHeader(card, { autoplay: true }),
       glossLine(card),
+      sharedLine(card),
       chips(card),
       pronunciationTips(card),
       ctx.footer(contextFor(card), () => resolve({ outcome: 'seen' }), t('sess.got_it')),
@@ -50,6 +51,7 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
         toMalay ? wordHeader(card, { kana: false }) : null,
         !toMalay || !correct ? glossLine(card) : null,
+        sharedLine(card),
         chips(card),
         ctx.footer(contextFor(card), () => resolve({ outcome: correct ? 'correct' : 'wrong' })),
       );
@@ -89,6 +91,7 @@ function recall(step: Extract<Step, { kind: 'recall' }>, ctx: GameContext): Prom
       };
       add(answer, 
         wordHeader(card, { autoplay: true, kana: false }),
+        sharedLine(card),
         chips(card),
         gaveUp
           ? ctx.footer(contextFor(card), () => rate(Rating.Again))

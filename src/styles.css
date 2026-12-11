@@ -775,6 +775,37 @@ textarea.input {
   color: var(--muted);
 }
 
+.shared {
+  margin: 6px auto 0;
+  max-width: 34rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.shared-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.shared-list {
+  list-style: none;
+  margin: 2px 0 0;
+  padding: 0;
+}
+
+.shared-words {
+  margin-left: 0.5em;
+  color: var(--muted);
+}
+
+.shared-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
 .prompt-gloss {
   text-align: center;
   font-size: 1.35rem;
