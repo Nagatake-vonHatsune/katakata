@@ -59,6 +59,7 @@ function learner(settings = {}) {
     sifat: { ms: { warna: { plays: 1, best: 7, total: 8, last: '2026-12-08T00:00:00Z' } } },
     sifat2: { ms: { saiz: { plays: 1, best: 6, total: 8, last: '2026-12-09T00:00:00Z' } } },
     kala2: { ms: { bila: { plays: 1, best: 5, total: 8, last: '2026-12-09T00:00:00Z' } } },
+    sambung2: { ms: { sebab: { plays: 1, best: 6, total: 8, last: '2026-12-11T00:00:00Z' } } },
   };
 }
 
