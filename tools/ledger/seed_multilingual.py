@@ -510,6 +510,24 @@ RETIRED_AFTER_SEED = {"L-0703", "L-1689", "L-1841"}
 RETIRED_ON = "2026-12-11"
 
 
+# Register pairs Sam removed from content/rules/ after the seed (11 Dec 2026: setuju / set went with L-0703). The seed keeps
+# them in their old place, so their register links keep their R-IDs (and show Retired with the row) and no later R-ID moves.
+RULE_PAIRS_RETIRED_AFTER_SEED = [
+    ("tak tahan", {"spoken": "set", "standard": "setuju", "from_chapter": 1, "decision": "R3"}),
+]
+
+
+def seeded_rules(rules):
+    """content/rules/ as the seed reads it: each pair removed after the seed goes back after the pair it used to follow."""
+    pairs = list(rules["register_pairs"])
+    for after, pair in RULE_PAIRS_RETIRED_AFTER_SEED:
+        if any(p["spoken"] == pair["spoken"] and p["standard"] == pair["standard"] for p in pairs):
+            continue
+        i = next(i for i, p in enumerate(pairs) if p["spoken"] == after)
+        pairs.insert(i + 1, pair)
+    return {**rules, "register_pairs": pairs}
+
+
 def retired_row(r):
     """True for a Retired ledger row that the seed leaves out (M8); not for the rows retired after the seed."""
     return r["Review status"] == "Retired" and r["ID"] not in RETIRED_AFTER_SEED
@@ -520,7 +538,7 @@ class Seed:
         self.ledger_bytes = LEDGER.read_bytes()
         self.ledger = list(csv.DictReader(io.StringIO(self.ledger_bytes.decode("utf-8"), newline="")))
         self.by_lid = {r["ID"]: r for r in self.ledger}
-        self.rules = json.loads(RULES.read_text(encoding="utf-8"))
+        self.rules = seeded_rules(json.loads(RULES.read_text(encoding="utf-8")))
         self.concept_ids = {c["id"] for c in json.loads(CONCEPTS.read_text(encoding="utf-8"))["concepts"]}
         self.hs = json.loads(HS_INPUT.read_text(encoding="utf-8"))
         self.hs7 = self.hs["commit"][:7]
@@ -1506,7 +1524,7 @@ def load_seed(d):
 
 def check(d=SEED_DIR):
     tables = load_seed(d)
-    rules = json.loads(RULES.read_text(encoding="utf-8"))
+    rules = seeded_rules(json.loads(RULES.read_text(encoding="utf-8")))
     cids = {c["id"] for c in json.loads(CONCEPTS.read_text(encoding="utf-8"))["concepts"]}
     ledger = list(csv.DictReader(io.StringIO(LEDGER.read_bytes().decode("utf-8"), newline="")))
     problems = check_tables(tables, rules, cids, ledger)
