@@ -1,7 +1,8 @@
 // End-to-end: Lebih & Paling (比較, #/banding/ms). Opens the drill from the home screen of a brand-new learner, plays each of
 // the six parts once (explorer, 8 questions, the chart from feedback, the summary), checks the record (state.banding.ms) and
 // the mistake log, the Sedia Kelas chapter 6 button, the Malay interface, kancil dark, and a
-// first-run deep link (a new device opens #/banding/ms/paling: onboarding first, then the drill, not Home).
+// first-run deep link (a new device opens #/banding/ms/paling: onboarding first, then the drill, not Home). Then Level 2
+// (chapter 16): hidden before it, five parts at chapter 16, records in state.banding2, the Sedia Kelas button.
 // Phone-size screenshots of the new screens go to docs/lebih-paling/ (or BANDING_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/banding.cjs
 const { chromium, devices } = require('playwright');
@@ -299,6 +300,143 @@ const BANNED = /\b(nol|persen|kereta|bintang|darjah|berbanding|perbandingan|kedu
     assert(!/#\/./.test(p.url()), `with no deep link, onboarding ends on Home (${p.url()})`);
     await c.close();
   }
+
+  // ---------------------------------------------------------------- Level 2 (chapter 16, A2)
+  // A learner before chapter 16 never sees it; at chapter 16 the five parts open (lebih, sama, paling and mana on distance and
+  // age, and «ter»: the most against by accident). Records go to state.banding2, mistakes to «banding:ms2:…»; the Sedia Kelas
+  // button at 16 opens «ter». Its Malay is collected apart (seen2): it rightly says kereta api, which Level 1 never shows.
+  const BANNED2 = /\b(nol|persen|terdekat|terjauh|tertua|termuda|sebaya|lupa|telefon|bas)\b|sama (tua|muda)/i;
+  const seen2 = new Set();
+  const collect2 = async (p) => {
+    for (const t of await p.locator('[lang="ms"]').allInnerTexts()) seen2.add(t);
+  };
+  // Chapter 1 (the first learner): no Level 2 anywhere; its routes fall back.
+  await page.goto(BASE + '#/banding/ms');
+  await page.waitForSelector('.banding-part-item');
+  assert((await page.locator('.banding-l2').count()) === 0, 'before chapter 16: the hub has no Level 2 section');
+  await page.goto(BASE + '#/banding/ms/lebih/2');
+  await page.waitForSelector('.screen[data-part="lebih"] .banding-explore');
+  assert(page.url().endsWith('#/banding/ms/lebih') && (await page.locator('.kala-level-pick').count()) === 0, 'before chapter 16: #/banding/ms/lebih/2 falls back to Level 1, with no level choice');
+  await page.goto(BASE + '#/banding/ms/ter/2');
+  await page.waitForSelector('.banding-part-item');
+  assert(page.url().endsWith('#/banding/ms') && (await page.locator('.banding-ter-item').count()) === 0, 'before chapter 16: #/banding/ms/ter/2 (Level 2 only) shows the hub');
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    const at16 = { ...freshState('en'), srs: { 'ms-c16-001': { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } };
+    await seed(p, at16);
+    await p.goto(BASE + '#/banding/ms');
+    await p.waitForSelector('.banding-l2');
+    assert((await p.locator('.banding-l2 .kala-l2-item').count()) === 5, 'chapter 16: Level 2 lists five parts');
+    assert((await p.locator('.banding-part-item').count()) === 6, 'chapter 16: Level 1 still lists its six parts');
+    await p.locator('.banding-l2').scrollIntoViewIfNeeded();
+    await shot('l2-00-hub-ch16', p);
+    // Level 1 → Level 2 from a part screen; a part with no Level 2 has no level choice.
+    await p.goto(BASE + '#/banding/ms/kurang');
+    await p.waitForSelector('.screen[data-part="kurang"] .banding-explore');
+    assert((await p.locator('.kala-level-pick').count()) === 0, 'chapter 16: «kurang» has no Level 2 and no level choice');
+    await p.goto(BASE + '#/banding/ms/lebih');
+    await p.waitForSelector('.kala-level-pick');
+    await p.locator('.kala-level-btn[data-level="2"]').click();
+    await p.waitForSelector('.banding-level2 .banding-explore');
+    assert(p.url().endsWith('#/banding/ms/lebih/2'), 'chapter 16: the level choice opens #/banding/ms/lebih/2');
+    const FIRST = { lebih: 'Kedai lebih dekat daripada bank.', sama: 'Bank sama jauh dengan kedai.', paling: 'Hospital paling dekat.', mana: 'Hospital.', ter: 'Kondo C termurah.' };
+    const reading2 = () => p.locator('.banding-explore .nm-reading-main b').first().innerText();
+    let chartSeen = false;
+    for (const [idx, part] of ['lebih', 'sama', 'paling', 'mana', 'ter'].entries()) {
+      await p.goto(BASE + `#/banding/ms/${part}/2`);
+      await p.waitForSelector(`.banding-level2[data-part="${part}"] .banding-explore`);
+      const first = await reading2();
+      assert(first === FIRST[part], `${part}/2: the explorer starts on «${FIRST[part]}» (${first})`);
+      if (part === 'ter') {
+        const kinds = await p.locator('.banding-ter-item').evaluateAll((els) => els.map((e) => e.getAttribute('data-kind')));
+        assert(kinds.slice(0, 4).join(' ') === 'most oops most oops', `ter/2: the two ter- sit side by side (${kinds.join(' ')})`);
+        assert((await p.locator('.banding-stage .bd-bars').count()) === 1 && (await p.locator('.banding-note').getAttribute('data-note')) === 'banding2.ter.most', 'ter/2: «termurah» is drawn as bars and marked as «the most»');
+        await p.locator('.banding-ter-item[data-item="oops-tinggal"]').click();
+        assert((await reading2()) === 'Saya tertinggal dompet di rumah.' && (await p.locator('.banding-stage .bd-oops').count()) === 1, `ter/2: «tertinggal» is an accident, drawn without words (${await reading2()})`);
+        assert((await p.locator('.banding-note').getAttribute('data-note')) === 'banding2.ter.oops' && /16/.test(await p.locator('.banding-explore .sifat-bab-line').innerText()), 'ter/2: the accident is marked as chapter 16');
+      } else {
+        assert((await p.locator('.banding-stage .bd-bars').count()) === 1, `${part}/2: the bars are drawn`);
+        if (part === 'mana') assert((await p.locator('.banding-ask b').innerText()) === 'Yang mana paling dekat?', 'mana/2: places are asked with «Yang mana»');
+        // The age scene: people.
+        await p.locator('.banding-scene').nth(1).click();
+        const age = await reading2();
+        assert(/Encik|Cik|Puan/.test(age), `${part}/2: the age scene compares people (${age})`);
+        if (part === 'sama') assert(/sama umur dengan/.test(age), `sama/2: the same age is «sama umur» (${age})`);
+        if (part === 'mana') assert(/^Siapa paling /.test(await p.locator('.banding-ask b').innerText()), 'mana/2: people are asked with «Siapa»');
+      }
+      await collect2(p);
+      await shot(`l2-${String(idx + 1).padStart(2, '0')}-${part}`, p);
+      await p.locator('.banding-play').click();
+      let right = 0;
+      const dirs = [];
+      for (let q = 0; q < 8; q++) {
+        await p.waitForSelector('.banding-round2');
+        const dir = await p.locator('.banding-round').getAttribute('data-dir');
+        dirs.push(dir);
+        if (q === 0 && ['lebih', 'ter'].includes(part)) {
+          await p.waitForTimeout(300);
+          await shot(`l2-${part}-q`, p);
+        }
+        if (dir === 'build') {
+          const answer = await p.locator('.nm-builder').getAttribute('data-answer');
+          const bank = await p.locator('.nm-bank .tile').allInnerTexts();
+          let rest = answer;
+          const tiles = [];
+          while (rest.length) {
+            const t = bank.filter((b) => rest === b || rest.startsWith(b + ' ')).sort((a, b) => b.length - a.length)[0];
+            assert(!!t, `${part}/2: a tile starts «${rest}»`);
+            tiles.push(t);
+            rest = rest.slice(t.length).trimStart();
+          }
+          for (const w of tiles) await p.locator('.nm-bank .tile', { hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+          await p.locator('.nm-check').click();
+        } else {
+          assert((await p.locator('.banding-opt[data-right="true"]').count()) === 1, `${part}/2 q${q + 1} (${dir}): exactly one right option`);
+          await p.locator(`.banding-opt[data-right="${q === 1 ? 'false' : 'true'}"]`).first().click();
+        }
+        await p.waitForSelector('.nm-feedback .feedback');
+        if ((await p.locator('.nm-feedback .feedback.ok').count()) > 0) right++;
+        await collect2(p);
+        if (!chartSeen) {
+          chartSeen = true;
+          await p.locator('.nm-fb-chart').click();
+          await p.waitForSelector('.sheet .bd-chart-l2');
+          assert((await p.locator('.sheet .bd-chart-ter').count()) === 1, 'the Level 2 chart has the two ter- side by side');
+          await collect2(p);
+          await p.locator('.sheet').evaluate((el) => (el.scrollTop = el.scrollHeight));
+          await shot('l2-chart', p);
+          await p.locator('.sheet').getByRole('button', { name: 'Close' }).click();
+        }
+        await p.locator('.nm-next').click();
+      }
+      await p.waitForSelector('.nm-score');
+      assert(right === 7, `${part}/2: a round of 8 played (${dirs.join(' ')}, ${right} right)`);
+      assert(dirs.includes('reply') === (part !== 'ter'), `${part}/2: ${part === 'ter' ? 'no reply step' : 'the round has a reply question'} (${dirs.join(' ')})`);
+    }
+    let s2 = await readState(p);
+    for (let k = 0; k < 20 && !s2.banding2?.ms?.ter; k++) {
+      await p.waitForTimeout(150);
+      s2 = await readState(p);
+    }
+    for (const part of ['lebih', 'sama', 'paling', 'mana', 'ter']) assert(s2.banding2?.ms?.[part]?.plays === 1 && s2.banding2.ms[part].best === 7, `state.banding2.ms.${part} recorded`);
+    assert(!s2.banding?.ms?.lebih, 'Level 2 rounds leave the Level 1 record alone');
+    const m2 = (s2.mistakes?.log ?? []).filter((e) => e.game === 'banding');
+    assert(m2.length === 5 && m2.every((e) => /^banding:ms2:[a-z]+:/.test(e.id)), `five Level 2 mistakes logged (${m2.map((e) => e.id).join(' | ')})`);
+    // Sedia Kelas chapter 16 opens Level 2 at «ter».
+    await p.goto(BASE + '#/sedia/16');
+    await p.waitForSelector('.banding-drill-btn2');
+    await p.locator('.banding-drill-btn2').scrollIntoViewIfNeeded();
+    await shot('l2-sedia-c16-button', p);
+    await p.locator('.banding-drill-btn2').click();
+    await p.waitForSelector('.banding-level2[data-part="ter"] .banding-ter-item');
+    assert(p.url().endsWith('#/banding/ms/ter/2'), 'the chapter 16 button opens #/banding/ms/ter/2');
+    await c.close();
+  }
+  const bad2 = [...seen2].filter((t) => BANNED2.test(t));
+  assert(bad2.length === 0, `no Indonesian or blocked forms in ${seen2.size} Level 2 Malay strings${bad2.length ? ': ' + bad2.join(' | ') : ''}`);
 
   const bad = [...seenMalay].filter((t) => BANNED.test(t));
   assert(bad.length === 0, `no Indonesian or blocked forms in ${seenMalay.size} Malay strings on screen${bad.length ? ': ' + bad.join(' | ') : ''}`);

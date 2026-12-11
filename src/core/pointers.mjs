@@ -8,7 +8,7 @@
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 /** The drills with a Level 2 page (<route>/ms/<part>/2), by route. */
-const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu', sambung: 'Sebab & Kalau' };
+const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu', sambung: 'Sebab & Kalau', banding: 'Lebih & Paling' };
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -68,7 +68,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -85,7 +85,7 @@ export function resolvePointer(ptr, lang, kk, hs) {
       const wrong = onlyMs();
       if (wrong.length) return wrong;
       const { route, arg, sub } = p;
-      // Level 2 is one more segment: <route>/ms/<part>/2 for a drill in L2_NAME (Warna & Saiz, Sudah & Selalu, Sebab & Kalau), for a
+      // Level 2 is one more segment: <route>/ms/<part>/2 for a drill in L2_NAME (Warna & Saiz, Sudah & Selalu, Sebab & Kalau, Lebih & Paling), for a
       // part that has one.
       const l2Parts = route in L2_NAME ? kk[`${route}L2Parts`] : undefined;
       const level2 = !!l2Parts && p.extra === 1 && p.rest[0] === '2';
@@ -95,7 +95,8 @@ export function resolvePointer(ptr, lang, kk, hs) {
       if (route === 'nombor' && !(arg && kk.nomborParts.has(arg) && !sub)) return bad(`Nombor & Masa has no part "${arg}"`);
       if (route === 'sedia' && !(arg && kk.chapters.has(Number(arg)) && (!sub || sub === 'x'))) return bad(`no live Kelas chapter ${arg}${sub ? '/' + sub : ''}`);
       if (route === 'kala' && !(arg === 'ms' && (!sub || kk.kalaParts.has(sub)))) return bad(`Sudah & Selalu has no page "${[arg, sub].filter(Boolean).join('/')}" (kala/ms or kala/ms/<part>)`);
-      if (route === 'banding' && !(arg === 'ms' && (!sub || kk.bandingParts.has(sub)))) return bad(`Lebih & Paling has no page "${[arg, sub].filter(Boolean).join('/')}" (banding/ms or banding/ms/<part>)`);
+      // Lebih & Paling's «ter» part has only a Level 2 (banding/ms/ter/2).
+      if (route === 'banding' && !(arg === 'ms' && (!sub || kk.bandingParts.has(sub) || level2))) return bad(`Lebih & Paling has no page "${[arg, sub].filter(Boolean).join('/')}" (banding/ms or banding/ms/<part>)`);
       if (route === 'sambung' && !(arg === 'ms' && (!sub || kk.sambungParts.has(sub)))) return bad(`Sebab & Kalau has no page "${[arg, sub].filter(Boolean).join('/')}" (sambung/ms or sambung/ms/<part>)`);
       if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms or sifat/ms/<part>)`);
       return [];

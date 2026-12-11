@@ -77,7 +77,12 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('#/kala/ms/jarang/2')).toBe(true);
     expect(bad('#/kala/ms/sudah/3')).toBe(true);
     expect(bad('#/kala/ms/sudah/2/x')).toBe(true);
-    expect(bad('#/banding/ms/lebih/2')).toBe(true);
+    // Lebih & Paling Level 2 (chapter 16): lebih, sama, paling, mana and the Level 2 only «ter»; kurang and sangat have none.
+    for (const part of ['lebih', 'sama', 'paling', 'mana', 'ter']) expect(bad(`#/banding/ms/${part}/2`)).toBe(false);
+    expect(kk.bandingL2Parts.get('ter')).toBe(16);
+    expect(bad('#/banding/ms/kurang/2')).toBe(true);
+    expect(bad('#/banding/ms/sangat/2')).toBe(true);
+    expect(bad('#/banding/ms/lebih/3')).toBe(true);
     expect(bad('#/banding/ms')).toBe(false);
     for (const part of ['lebih', 'kurang', 'sama', 'paling', 'sangat', 'mana']) expect(bad(`#/banding/ms/${part}`)).toBe(false);
     expect(bad('#/sambung/ms')).toBe(false);

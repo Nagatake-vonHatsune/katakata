@@ -312,8 +312,21 @@ describe('Guru grammar points with on-screen drills (4 Dec 2026)', () => {
     expect(errorsFor(g11).join('\n')).toMatch(/Sebab & Kalau Level 2 of "sebab" opens at chapter 14/);
   });
 
+  it('chapter 16: the two ter- points link to Lebih & Paling Level 2 («ter»); a Level 2 route before chapter 16 is blocked', () => {
+    const g16 = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 16)));
+    const routes = (id: string) => point(g16, id).drills.map((d: any) => d.route);
+    expect(routes('ms-c16-g02')).toEqual(['#/banding/ms/ter/2']);
+    expect(routes('ms-c16-g06')).toEqual(['#/banding/ms/ter/2']);
+    expect(errorsFor(g16)).toEqual([]);
+    const g15 = JSON.parse(JSON.stringify(files.find((f: any) => f.chapter === 15)));
+    point(g15, g15.grammar.points.find((p: any) => p.drills).id).drills[0].route = '#/banding/ms/lebih/2';
+    expect(errorsFor(g15).join('\n')).toMatch(/Lebih & Paling Level 2 of "lebih" opens at chapter 16/);
+    point(g15, g15.grammar.points.find((p: any) => p.drills).id).drills[0].route = '#/banding/ms/sangat/2';
+    expect(errorsFor(g15).join('\n')).toMatch(/Lebih & Paling has no Level 2 of "sangat"/);
+  });
+
   it('no other chapter has a drill yet', () => {
-    for (const f of files as any[]) if (![4, 5, 6, 7, 8, 9, 10, 11, 14, 15].includes(f.chapter)) expect(f.grammar?.points?.some((p: any) => p.drills) ?? false).toBe(false);
+    for (const f of files as any[]) if (![4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16].includes(f.chapter)) expect(f.grammar?.points?.some((p: any) => p.drills) ?? false).toBe(false);
   });
 
   it('blocks a drill route that is not a live page, a duplicate route, a missing label language and a stray key', () => {

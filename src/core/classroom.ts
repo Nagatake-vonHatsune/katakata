@@ -6,6 +6,7 @@
 import { content, srsKey } from './content';
 import { KALA_L2_CHAPTER, round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round as bandingRound, type BandingPart, type BandingQuestion } from './banding';
+import { round2 as bandingRound2, type BandingPart2, type BandingQuestion2 } from './banding2';
 import { round as sambungRound, type SambungPart, type SambungQuestion } from './sambung';
 import { round2 as sambungRound2 } from './sambung2';
 import { l2Open, round as sifatRound, round2 as sifatRound2, type SifatPart, type SifatQuestion } from './sifat';
@@ -25,7 +26,7 @@ export type ClassSource =
   /** Sudah & Selalu (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 9 to 11, all open). */
   | { kind: 'kala'; lang: 'ms'; part: KalaPart; level?: 2 }
   /** Lebih & Paling (Malay only, Level 1): a part's explorer and its round of 8. */
-  | { kind: 'banding'; lang: 'ms'; part: BandingPart }
+  | { kind: 'banding'; lang: 'ms'; part: BandingPart | BandingPart2; level?: 2 }
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'sambung'; lang: 'ms'; part: SambungPart; level?: 2 }
   /** Warna & Saiz (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 8 and 15, all open). */
@@ -52,9 +53,9 @@ export type Slide =
   /** Sudah & Selalu: the part's hands-on explorer (move the marker along the timeline, tick the week strip, watch the ladder). */
   | { kind: 'kexplore'; part: KalaPart; level?: 2 }
   /** Lebih & Paling: one question of the round (read, pick, build or reply). */
-  | { kind: 'bq'; part: BandingPart; q: BandingQuestion }
+  | { kind: 'bq'; part: BandingPart | BandingPart2; q: BandingQuestion | BandingQuestion2 }
   /** Lebih & Paling: the part's hands-on explorer (move the bars or the gauge; the sentence follows). */
-  | { kind: 'bexplore'; part: BandingPart }
+  | { kind: 'bexplore'; part: BandingPart | BandingPart2; level?: 2 }
   /** Sebab & Kalau: one question of the round (read, pick, build or reply). */
   | { kind: 'sq'; part: SambungPart; q: SambungQuestion }
   /** Sebab & Kalau: the part's hands-on explorer (put the steps in order, choose a reason, the 👍 and 👎, a branch). */
@@ -209,8 +210,11 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
     return activity === 'sambung' ? (src.level === 2 ? sambungRound2 : sambungRound)(src.part, Math.random, SAMBUNG_CLASS_QUESTIONS).map((q) => ({ kind: 'sq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'banding') {
-    if (activity === 'explore') return [{ kind: 'bexplore', part: src.part }];
-    return activity === 'banding' ? bandingRound(src.part, Math.random, BANDING_CLASS_QUESTIONS).map((q) => ({ kind: 'bq' as const, part: src.part, q })) : [];
+    // Level 2 in class: chapter 16, every Level 2 part open (distance, age, «Siapa», the two ter-).
+    if (activity === 'explore') return [{ kind: 'bexplore', part: src.part, ...(src.level === 2 ? { level: 2 as const } : {}) }];
+    if (activity !== 'banding') return [];
+    const qs: Array<BandingQuestion | BandingQuestion2> = src.level === 2 ? bandingRound2(src.part as BandingPart2, Math.random, BANDING_CLASS_QUESTIONS) : bandingRound(src.part as BandingPart, Math.random, BANDING_CLASS_QUESTIONS);
+    return qs.map((q) => ({ kind: 'bq' as const, part: src.part, q }));
   }
   if (src.kind === 'kala') {
     // Level 2 in class is level 11: every part open, chapter 9, 10 and 11 items together, each labelled «Bab 9» … «Bab 11».

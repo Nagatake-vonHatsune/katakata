@@ -54,7 +54,8 @@ export const PART_SOURCES: Record<BandingPart, { points: string[]; frames: strin
 
 // ---------------------------------------------------------------- closed word lists (ledger rows at chapter ≤ 6)
 
-export type SceneId = 'sewa' | 'saiz' | 'tinggi' | 'suhu' | 'nilai' | 'ramai';
+export type SceneId = 'sewa' | 'saiz' | 'tinggi' | 'suhu' | 'nilai' | 'ramai' | 'jarak' | 'umur';
+/** Level 1 scenes (chapter 6). The Level 2 scenes («jarak», «umur»; banding2.ts) live in SCENES too, but never in this list. */
 export const SCENES_ORDER: SceneId[] = ['sewa', 'saiz', 'tinggi', 'suhu', 'nilai', 'ramai'];
 
 export interface Item {
@@ -87,6 +88,11 @@ export interface Adj {
   se?: { word: string; ledger: string };
   /** The chapter 6 whole word for «paling ___» (termurah, terbesar, terbaik) and its ledger row. */
   ter?: { word: string; ledger: string };
+  /**
+   * Level 2: the word after «sama» when it is not the adjective itself («sama umur dengan», never «sama tua dengan»), with its
+   * ledger row and meanings (English after "is": "the same age as"; short answer: "the same age"; Japanese predicate).
+   */
+  eq?: { ms: string; ledger: string; en: string; enShort: string; ja: string };
 }
 
 export interface Scene {
@@ -100,7 +106,7 @@ export interface Scene {
   /** Whether «Saya pilih …» fits (places you choose: condos, rooms, cafés). */
   choose: boolean;
   /** How a value is written under its bar (numbers and symbols only, never Malay). */
-  unit: 'rm' | 'm2' | 'cm' | 'c' | 'star' | 'people';
+  unit: 'rm' | 'm2' | 'cm' | 'c' | 'star' | 'people' | 'km' | 'age';
 }
 
 const letters = (noun: string, ledger: string, en: string, ja: string): Item[] =>
@@ -120,7 +126,20 @@ const ADJ = {
   ramai: { ms: 'ramai', ledger: 'L-0289', pole: 1, kurang: true, en: { base: 'crowded', more: 'more crowded', most: 'the most crowded', less: 'less crowded than' }, ja: { pred: '混んでいます', not: '混んでいません' } },
 } satisfies Record<string, Adj>;
 export type AdjId = keyof typeof ADJ;
+/** Level 1 adjectives (chapter 6 or earlier; the Level 1 guard reads every one). */
 export const ADJS: Record<string, Adj> = ADJ;
+
+/**
+ * Level 2 adjectives (chapter 16; banding2.ts): dekat, jauh (Ch7), tua, muda (Ch15). Not in ADJS, so Level 1 never offers them.
+ * «sama umur» (L-0131, Ch3) is how Malay says "the same age"; «sama tua» is not used.
+ */
+const UMUR = { ms: 'umur', ledger: 'L-0131', en: 'the same age as', enShort: 'the same age', ja: '同い年です' };
+export const ADJS2: Record<string, Adj> = {
+  dekat: { ms: 'dekat', ledger: 'L-0313', pole: -1, en: { base: 'near', more: 'nearer', most: 'the nearest' }, ja: { pred: '近いです', not: '近くないです' } },
+  jauh: { ms: 'jauh', ledger: 'L-0314', pole: 1, en: { base: 'far', more: 'farther', most: 'the farthest' }, ja: { pred: '遠いです', not: '遠くないです' } },
+  tua: { ms: 'tua', ledger: 'L-2035', pole: 1, en: { base: 'old', more: 'older', most: 'the oldest' }, ja: { pred: '年上です', not: '年上ではありません' }, eq: UMUR },
+  muda: { ms: 'muda', ledger: 'L-2036', pole: -1, en: { base: 'young', more: 'younger', most: 'the youngest' }, ja: { pred: '若いです', not: '若くないです' }, eq: UMUR },
+};
 
 export const SCENES: Record<SceneId, Scene> = {
   // f01 to f04 and the chapter dialogue: four condos and their rent.
@@ -148,6 +167,26 @@ export const SCENES: Record<SceneId, Scene> = {
   nilai: { id: 'nilai', icon: '⭐', items: letters('kafe', 'L-1026', 'café', 'カフェ'), adjs: [ADJ.baik, ADJ.bagus], min: 1, max: 5, step: 1, choose: true, unit: 'star' },
   // Guru g04: «Bila stesen paling ramai?»
   ramai: { id: 'ramai', icon: '👥', items: letters('stesen', 'L-0295', 'station', '駅'), adjs: [ADJ.ramai], min: 5, max: 60, step: 5, choose: false, unit: 'people' },
+  // Level 2 (chapter 16; not in SCENES_ORDER). Distance from home to four places (Ch7: dekat, jauh, kilometre; the labels are icons).
+  jarak: {
+    id: 'jarak', icon: '📍', adjs: [ADJS2.dekat, ADJS2.jauh], min: 1, max: 15, step: 1, choose: false, unit: 'km',
+    items: [
+      { id: 'bank', ms: 'bank', ledger: ['L-0335'], label: '🏦', en: 'the bank', ja: '銀行' },
+      { id: 'kedai', ms: 'kedai', ledger: ['L-0334'], label: '🏪', en: 'the shop', ja: '店' },
+      { id: 'sekolah', ms: 'sekolah', ledger: ['L-0067'], label: '🏫', en: 'the school', ja: '学校' },
+      { id: 'hospital', ms: 'hospital', ledger: ['L-0336'], label: '🏥', en: 'the hospital', ja: '病院' },
+    ],
+  },
+  // Ages (Ch15: tua, muda; Ch3: umur). The same four people as «tinggi».
+  umur: {
+    id: 'umur', icon: '🎂', adjs: [ADJS2.tua, ADJS2.muda], min: 22, max: 64, step: 2, choose: false, unit: 'age',
+    items: [
+      { id: 'tanaka', ms: 'Encik Tanaka', ledger: ['L-0031'], label: 'Tanaka', en: 'Mr Tanaka', ja: '田中さん' },
+      { id: 'meiling', ms: 'Cik Mei Ling', ledger: ['L-0033'], label: 'Mei Ling', en: 'Ms Mei Ling', ja: 'メイリンさん' },
+      { id: 'rahman', ms: 'Encik Rahman', ledger: ['L-0031'], label: 'Rahman', en: 'Mr Rahman', ja: 'ラーマンさん' },
+      { id: 'aini', ms: 'Puan Aini', ledger: ['L-0032'], label: 'Aini', en: 'Mrs Aini', ja: 'アイニさん' },
+    ],
+  },
 };
 
 /** The single things a degree word describes (Guru g05: «Mi goreng ini pedas?» «Terlalu pedas untuk saya.»). */
@@ -216,7 +255,7 @@ export interface BSentence {
   ja: string;
 }
 
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+export const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const reading = (text: string, variants: Reading['variants'] = []): Reading => ({ text, variants });
 
 export const scene = (id: SceneId): Scene => SCENES[id];
@@ -226,7 +265,7 @@ export function item(sc: SceneId, id: string): Item {
   return it;
 }
 export function adj(id: string): Adj {
-  const a = ADJS[id];
+  const a = ADJS[id] ?? ADJS2[id];
   if (!a) throw new Error(`no adjective ${id}`);
   return a;
 }
@@ -245,7 +284,7 @@ const yesNo = (yes: boolean, m: { en: string; ja: string }, i: { en: string }) =
   ja: `${yes ? 'はい' : 'いいえ'}、${m.ja}`,
 });
 /** An English yes/no question about an item: «Is condo A …?», «Was yesterday …?», «Will tomorrow be …?». */
-const enAsk = (i: Item, rest: string) => (enBe(i) === 'was' ? `Was ${i.en} ${rest}?` : enBe(i) === 'will be' ? `Will ${i.en} be ${rest}?` : `Is ${i.en} ${rest}?`);
+export const enAsk = (i: Item, rest: string) => (enBe(i) === 'was' ? `Was ${i.en} ${rest}?` : enBe(i) === 'will be' ? `Will ${i.en} be ${rest}?` : `Is ${i.en} ${rest}?`);
 const jaPred = (a: Adj, i: Item) => (i.jaPast && a.ja.past ? a.ja.past : a.ja.pred);
 const jaNot = (a: Adj, i: Item) => (i.jaPast && a.ja.notPast ? a.ja.notPast : a.ja.not);
 
@@ -263,7 +302,7 @@ export function claimReading(c: Claim): Reading {
   if (c.rel === 'less') return reading(`${X} kurang ${a.ms} daripada ${item(c.scene, c.y).ms}.`);
   if (c.rel === 'equal') {
     const Y = item(c.scene, c.y).ms;
-    const plain = `${X} sama ${a.ms} dengan ${Y}.`;
+    const plain = `${X} sama ${a.eq?.ms ?? a.ms} dengan ${Y}.`;
     if (!a.se) return reading(plain);
     const whole = `${X} ${a.se.word} ${Y}.`;
     return c.whole ? reading(whole, [{ text: plain, label: 'also' }]) : reading(plain, [{ text: whole, label: 'also' }]);
@@ -288,6 +327,7 @@ export function claimMeaning(c: Claim): { en: string; ja: string } {
   const y = item(c.scene, c.y);
   if (c.rel === 'more') return { en: `${enX(x)} ${enBe(x)} ${a.en.more} than ${y.en}.`, ja: `${x.ja}は${y.ja}より${jaPred(a, x)}。` };
   if (c.rel === 'less') return { en: `${enX(x)} ${enBe(x)} ${a.en.less ?? `not as ${a.en.base} as`} ${y.en}.`, ja: `${x.ja}は${y.ja}ほど${jaNot(a, x)}。` };
+  if (a.eq) return { en: `${enX(x)} ${enBe(x)} ${a.eq.en} ${y.en}.`, ja: `${x.ja}は${y.ja}と${a.eq.ja}。` };
   return { en: `${enX(x)} ${enBe(x)} as ${a.en.base} as ${y.en}.`, ja: `${x.ja}は${y.ja}と同じくらい${jaPred(a, x)}。` };
 }
 
@@ -408,10 +448,10 @@ export function shuffled<T>(rng: Rng, arr: readonly T[]): T[] {
   }
   return a;
 }
-const pick = <T,>(rng: Rng, arr: readonly T[]): T => arr[Math.floor(rng() * arr.length)];
+export const pick = <T,>(rng: Rng, arr: readonly T[]): T => arr[Math.floor(rng() * arr.length)];
 
 /** Distinct random values of a scene, n of them, spread so bars differ clearly (at least 2 steps apart). */
-function distinctValues(rng: Rng, sc: Scene, n: number): number[] {
+export function distinctValues(rng: Rng, sc: Scene, n: number): number[] {
   const steps = Math.floor((sc.max - sc.min) / sc.step);
   const gap = sc.unit === 'star' ? 1 : 2;
   for (let tries = 0; tries < 200; tries++) {
@@ -424,7 +464,7 @@ function distinctValues(rng: Rng, sc: Scene, n: number): number[] {
 }
 
 /** Items of a picture in scene order. */
-const inOrder = (sc: SceneId, ids: string[]) => SCENES[sc].items.map((i) => i.id).filter((id) => ids.includes(id));
+export const inOrder = (sc: SceneId, ids: string[]) => SCENES[sc].items.map((i) => i.id).filter((id) => ids.includes(id));
 
 /** A picture for which a comparison claim is true (random values; the items it names, plus others for «paling»). */
 export function pictureFor(c: Claim, rng: Rng, size?: number): BandingShown {
@@ -452,7 +492,7 @@ export function pictureFor(c: Claim, rng: Rng, size?: number): BandingShown {
 }
 
 /** Wrong pictures for a claim: the same items, values moved so the claim is false. */
-function wrongPictures(c: Claim, right: BandingShown, rng: Rng): BandingShown[] {
+export function wrongPictures(c: Claim, right: BandingShown, rng: Rng): BandingShown[] {
   if (right.kind === 'gauge') {
     const d = (c as Extract<Claim, { rel: 'degree' }>);
     return LEVELS.filter((l) => l !== d.level).map((l) => ({ kind: 'gauge', item: d.item, value: pick(rng, LEVEL_VALUES[l]) }) as BandingShown);
@@ -484,7 +524,7 @@ function wrongPictures(c: Claim, right: BandingShown, rng: Rng): BandingShown[] 
   return out;
 }
 
-const key = (s: BandingShown) => JSON.stringify(s);
+export const key = (s: BandingShown) => JSON.stringify(s);
 
 /** Every true claim of a picture (the explorer's "the same picture, said another way" list). */
 export function trueClaims(shown: BandingShown): Claim[] {
@@ -634,7 +674,7 @@ export function lebihExchange(sc: SceneId, x: string, y: string, a: string, trut
     : pictureFor({ rel: 'more', scene: sc, x: truth === 'x' ? x : y, y: truth === 'x' ? y : x, adj: a }, rng);
   const ya = `Ya, ${X.ms} lebih ${A.ms}.`;
   const tidakY = `Tidak, ${Y.ms} lebih ${A.ms}.`;
-  const sama = `Tidak, sama ${A.ms}.`;
+  const sama = `Tidak, sama ${A.eq?.ms ?? A.ms}.`;
   const ans = truth === 'x' ? ya : truth === 'y' ? tidakY : sama;
   const m = truth === 'x' ? claimMeaning({ rel: 'more', scene: sc, x, y, adj: a }) : claimMeaning({ rel: 'more', scene: sc, x: y, y: x, adj: a });
   return {
@@ -642,7 +682,7 @@ export function lebihExchange(sc: SceneId, x: string, y: string, a: string, trut
     question: { ms: `${cap(X.ms)} lebih ${A.ms} daripada ${Y.ms}?`, en: enAsk(X, `${A.en.more} than ${Y.en}`), ja: q.ja.replace(/。$/, 'か。') },
     cue,
     answer: reading(ans),
-    answerMeaning: truth === 'eq' ? { en: `No, they are just as ${A.en.base}.`, ja: `いいえ、同じくらい${A.ja.pred}。` } : yesNo(truth === 'x', m, truth === 'x' ? X : Y),
+    answerMeaning: truth === 'eq' ? (A.eq ? { en: `No, they are ${A.eq.enShort}.`, ja: `いいえ、${A.eq.ja}。` } : { en: `No, they are just as ${A.en.base}.`, ja: `いいえ、同じくらい${A.ja.pred}。` }) : yesNo(truth === 'x', m, truth === 'x' ? X : Y),
     options: [ya, tidakY, sama],
   };
 }
@@ -675,14 +715,14 @@ export function samaExchange(sc: SceneId, x: string, y: string, whole: boolean, 
   const A = adjsFor('sama', sc)[0];
   const c: Claim = { rel: 'equal', scene: sc, x, y, adj: A.ms, whole: whole && !!A.se };
   const cue = truth === 'eq' ? pictureFor(c, rng) : pictureFor({ rel: 'more', scene: sc, x: truth === 'x' ? x : y, y: truth === 'x' ? y : x, adj: A.ms }, rng);
-  const ya = `Ya, sama ${A.ms}.`;
+  const ya = `Ya, sama ${A.eq?.ms ?? A.ms}.`;
   const tx = `Tidak, ${X.ms} lebih ${A.ms}.`;
   const ty = `Tidak, ${Y.ms} lebih ${A.ms}.`;
   const q = claimMeaning(c);
-  const m = truth === 'eq' ? { en: `Yes, just as ${A.en.base}.`, ja: `はい、同じくらい${A.ja.pred}。` } : yesNo(false, claimMeaning({ rel: 'more', scene: sc, x: truth === 'x' ? x : y, y: truth === 'x' ? y : x, adj: A.ms }), truth === 'x' ? X : Y);
+  const m = truth === 'eq' ? (A.eq ? { en: `Yes, ${A.eq.enShort}.`, ja: `はい、${A.eq.ja}。` } : { en: `Yes, just as ${A.en.base}.`, ja: `はい、同じくらい${A.ja.pred}。` }) : yesNo(false, claimMeaning({ rel: 'more', scene: sc, x: truth === 'x' ? x : y, y: truth === 'x' ? y : x, adj: A.ms }), truth === 'x' ? X : Y);
   return {
     part: 'sama',
-    question: { ms: claimReading(c).text.replace(/\.$/, '?'), en: enAsk(X, `as ${A.en.base} as ${Y.en}`), ja: q.ja.replace(/。$/, 'か。') },
+    question: { ms: claimReading(c).text.replace(/\.$/, '?'), en: enAsk(X, A.eq ? `${A.eq.en} ${Y.en}` : `as ${A.en.base} as ${Y.en}`), ja: q.ja.replace(/。$/, 'か。') },
     cue,
     answer: reading(truth === 'eq' ? ya : truth === 'x' ? tx : ty),
     answerMeaning: m,
@@ -763,7 +803,7 @@ export function manaExchange(kind: ManaKind, sc: SceneId, a: string, rng: Rng): 
       answer: reading(`${cap(item(sc, x).ms)}.`, [{ text: claimReading({ rel: 'more', scene: sc, x, y, adj: a }).text.replace(/ daripada .*\.$/, '.'), label: 'also' }]),
       answerMeaning: { en: m.en, ja: m.ja },
       // Two in the picture: «Sama ___.» is the third (wrong here: the bars differ).
-      options: [...names.map((id) => `${cap(item(sc, id).ms)}.`), ...(names.length < 3 ? [`Sama ${A.ms}.`] : [])],
+      options: [...names.map((id) => `${cap(item(sc, id).ms)}.`), ...(names.length < 3 ? [`Sama ${A.eq?.ms ?? A.ms}.`] : [])],
     };
   }
   const top = pick(rng, S.items).id;
@@ -881,8 +921,8 @@ export interface BandingQuestion {
 }
 
 /** The tiles of a sentence: words, but a name («kondo A», «Cik Mei Ling», «hari ini», «yang mana») is one tile. */
-export function tilesOf(text: string): string[] {
-  const names = [...new Set([...Object.values(SCENES).flatMap((s) => s.items.map((i) => i.ms)), ...DEGREE_ITEMS.map((d) => d.ms), 'yang mana'])].sort((a, b) => b.length - a.length);
+export function tilesOf(text: string, more: string[] = []): string[] {
+  const names = [...new Set([...Object.values(SCENES).flatMap((s) => s.items.map((i) => i.ms)), ...DEGREE_ITEMS.map((d) => d.ms), 'yang mana', ...more])].sort((a, b) => b.length - a.length);
   const body = text.replace(/[.?!,]/g, '');
   const out: string[] = [];
   let rest = body;
@@ -912,14 +952,16 @@ const FILLER_DECOYS = ['lebih', 'kurang', 'paling', 'sangat'];
 /** Every decoy tile the drill can show (for the guard). */
 export const DECOY_WORDS = [...new Set([...Object.values(DECOYS).flat(), ...FILLER_DECOYS])];
 
-const normal = (text: string) => text.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/).filter(Boolean).join(' ');
+export const normal = (text: string) => text.replace(/[.?!,]/g, '').toLowerCase().split(/\s+/).filter(Boolean).join(' ');
 
-function buildQ(s: BSentence, shown: BandingShown, rng: Rng, extra?: Partial<BandingQuestion>): BandingQuestion {
-  const w = tilesOf(s.reading.text);
+/** Level 2 passes its own tile names (multi-word things) and decoys, so Level 1's lists and its guard stay as they are. */
+export interface TileLists { names?: string[]; decoys?: Record<string, string[]>; filler?: string[] }
+export function buildQ(s: BSentence, shown: BandingShown, rng: Rng, extra?: Partial<BandingQuestion>, lists: TileLists = {}): BandingQuestion {
+  const w = tilesOf(s.reading.text, lists.names);
   const lower = w.map((x) => x.toLowerCase());
   const decoys = new Set<string>();
-  for (const x of lower) for (const d of DECOYS[x] ?? []) if (!lower.includes(d)) decoys.add(d);
-  for (const d of shuffled(rng, FILLER_DECOYS)) if (decoys.size < 2 && !lower.includes(d)) decoys.add(d);
+  for (const x of lower) for (const d of lists.decoys?.[x] ?? DECOYS[x] ?? []) if (!lower.includes(d)) decoys.add(d);
+  for (const d of shuffled(rng, lists.filler ?? FILLER_DECOYS)) if (decoys.size < 2 && !lower.includes(d)) decoys.add(d);
   return {
     part: s.part, dir: 'build', shown, options: [], answer: -1, reading: s.reading, meaning: { en: s.en, ja: s.ja },
     blocks: shuffled(rng, [...w, ...[...decoys].slice(0, 2)]), tilesAnswer: w, ...extra,
@@ -932,7 +974,7 @@ export function buildMatches(q: BandingQuestion, built: string[]): boolean {
   return accepted(q.reading).some((r) => normal(r) === b);
 }
 
-function choose(rng: Rng, right: BandingShown, wrong: BandingShown[], max = 3): { options: BandingShown[]; answer: number } {
+export function choose(rng: Rng, right: BandingShown, wrong: BandingShown[], max = 3): { options: BandingShown[]; answer: number } {
   const seen = new Set([key(right)]);
   const picked: BandingShown[] = [];
   for (const w of wrong) {
@@ -947,7 +989,7 @@ function choose(rng: Rng, right: BandingShown, wrong: BandingShown[], max = 3): 
 }
 
 /** The wrong claims tried first for a claim (its own part's contrast), then every other claim on the picture. */
-function rivalClaims(c: Claim, shown: BandingShown, rng: Rng): Claim[] {
+export function rivalClaims(c: Claim, shown: BandingShown, rng: Rng): Claim[] {
   if (c.rel === 'degree') return LEVELS.filter((l) => l !== c.level).map((level) => ({ rel: 'degree', item: c.item, level }));
   if (shown.kind !== 'bars') return [];
   // «paling» needs three or more: never offered on a picture of two.
@@ -959,7 +1001,7 @@ function rivalClaims(c: Claim, shown: BandingShown, rng: Rng): Claim[] {
   return ranked;
 }
 
-function readQ(s: BSentence, shown: BandingShown, rng: Rng): BandingQuestion {
+export function readQ(s: BSentence, shown: BandingShown, rng: Rng): BandingQuestion {
   const ok = new Set(trueClaims(shown).map((c) => accepted(claimReading(c)).map(normal)).flat());
   for (const a of accepted(s.reading)) ok.add(normal(a));
   const texts: string[] = [];
@@ -979,12 +1021,12 @@ function readQ(s: BSentence, shown: BandingShown, rng: Rng): BandingQuestion {
   return { part: s.part, dir: 'read', shown, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja } };
 }
 
-function pickQ(s: BSentence, shown: BandingShown, rng: Rng): BandingQuestion {
+export function pickQ(s: BSentence, shown: BandingShown, rng: Rng): BandingQuestion {
   const { options, answer } = choose(rng, shown, wrongPictures(s.claim, shown, rng));
   return { part: s.part, dir: 'pick', shown: { kind: 'ms', text: s.reading.text }, options, answer, reading: s.reading, meaning: { en: s.en, ja: s.ja } };
 }
 
-function replyQ(e: Exchange, rng: Rng): BandingQuestion {
+export function replyQ(e: Exchange, rng: Rng): BandingQuestion {
   const opts = shuffled(rng, e.options.map((text) => ({ kind: 'ms', text }) as BandingShown));
   return {
     part: e.part, dir: 'reply', shown: { kind: 'ms', text: e.question.ms }, cue: e.cue, options: opts,
@@ -1105,11 +1147,13 @@ export function formatValue(unit: Scene['unit'], v: number): string {
     // A digit, not a row of stars: ★★★★★ and ★★★★☆ are too close to tell apart at option size.
     case 'star': return `★ ${v}/5`;
     case 'people': return `👤 ${v}`;
+    case 'km': return `${v} km`;
+    case 'age': return `🎂 ${v}`;
   }
 }
 
 /** A fixed generator for the enumerations (allExchanges): the words do not depend on it, only the pictures. */
-function fixedRng(): Rng {
+export function fixedRng(): Rng {
   let a = 0x9e3779b9;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;

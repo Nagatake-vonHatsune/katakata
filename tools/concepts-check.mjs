@@ -64,7 +64,8 @@ export function loadKataKata(packs, root = ROOT) {
   const sifatL2Parts = l2Of('sifat.ts');
   const kalaL2Parts = l2Of('kala.ts');
   const sambungL2Parts = l2Of('sambung2.ts');
-  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, chapters };
+  const bandingL2Parts = l2Of('banding2.ts');
+  return { frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */

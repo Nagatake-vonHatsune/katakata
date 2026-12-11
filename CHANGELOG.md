@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Lebih & Paling Level 2: chapter 16, A2 (11 Dec 2026).** Four parts gain a Level 2 at `#/banding/ms/<part>/2` (lebih, sama, paling, mana), and a new part «ter» is Level 2 only.
+  - Comparing on two new scenes: distance (dekat, jauh; a bank, shop, school and hospital in km) and age (tua, muda; four named people). The same age is «sama umur», never «sama tua»; people are asked with «Siapa», places with «Yang mana».
+  - «ter»: the two ter- of the course side by side, «termurah / terbesar / terbaik» (the most, chapter 6) against «tertinggal / terlupa / terlepas / tertumpah» (by accident, Guru c16 g02 and g06), each accident drawn as a row of icons.
+  - A level selector on each part that has both levels, a Level 2 block on the hub from chapter 16, «Bab N» on each ter- example, a Level 2 section and a ter- table in the Comparing chart. Level 1 output unchanged (review rows identical).
+  - Records `state.banding2` (migrate, savefile merge), the progress-report line shows both levels; mistakes `banding:ms2:…`.
+  - Teacher mode: a Level 1 / Level 2 choice on the ⚖️ tab; nothing written. Guru drill links on c16 g02 and g06. Sedia Kelas «Drill: Lebih & Paling Level 2» at chapter 16 (opens «ter»).
+  - Guard `tests/unit/banding2.test.ts`; review file gains 326 Level 2 rows. No change to `content/rules/`, `content/concepts/` or the ledger (proposed pointers and wanted words in HANDOFF).
 - **Sebab & Kalau Level 2: chapter 14, A2 (11 Dec 2026).** All five parts gain a Level 2 at `#/sambung/ms/<part>/2`, the linkers of Guru c14 g02 to g08.
   - «sambil» (two things at once, against two in order), «jadi» / «Oleh itu» and «supaya» (a 🎯 goal against a 💡 reason), «walaupun» / «namun», «Mula-mula … kemudian / seterusnya … akhirnya», «jika» beside «kalau».
   - A level selector on each part, a Level 2 block on the hub from chapter 14, «Bab N» on each line, a Level 2 section in both charts. Same item types, true-of-picture marking, curated wrong options. Level 1 output unchanged.
