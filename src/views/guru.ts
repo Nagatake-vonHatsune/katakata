@@ -990,7 +990,7 @@ function stagePrintScreen(root: HTMLElement, nav: GuruNav, c: GuruStage, kind: S
   const sub = `${t(`guru.print_kind.${kind}`)}${byVersion ? ' · ' + (version ? t('guru.stage_version', { v: version }) : t('guru.print_both')) : ''}`;
   const doc = h(
     'article',
-    { class: 'guru-print-doc', 'data-kind': kind, 'data-stage': String(c.stage), lang: readLang() },
+    { class: 'guru-print-doc', 'data-kind': kind, 'data-stage': String(c.stage), 'data-version': version ?? 'both', lang: readLang() },
     printHead(where, sub, spec, h('p', { class: 'guru-goal' }, '🎯 ', txt(c.goal, 'span'))),
     body,
     h('footer', { class: 'gp-foot muted small' }, where, ' · ', sub, !spec.learner && c.ja_review === 'pending' ? ` · ${t('guru.ja_draft')}` : ''),

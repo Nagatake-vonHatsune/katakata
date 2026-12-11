@@ -209,24 +209,25 @@ const pdfBox = (buf) => {
     // stages
     await open(page, '#/guru/stage1/test', '.guru-stage-page[data-section="test"]');
     await page.click('.guru-top .guru-print-btn');
-    await page.waitForSelector('.guru-print-doc[data-kind="test"][data-stage="1"]');
+    await page.waitForSelector('.guru-print-doc[data-kind="test"][data-stage="1"][data-version="both"]');
     assert(page.url().endsWith('#/guru/stage1/print/test'), 'from the Stage 1 test, 🖨 opens the test papers');
     f = await docFacts(page);
     assert(f.papers.length === 8 && f.teacherOnly === 0 && f.hidden === 0 && f.nameLine, `Stage 1 test papers: both versions, 8 papers, no answers (${f.papers.join(', ')})`);
     await page.click('.gp-versions [data-version="B"]');
-    await page.waitForSelector('.guru-print-doc[data-kind="test"]');
-    await page.waitForFunction(() => location.hash === '#/guru/stage1/print/test-b');
+    await page.waitForSelector('.guru-print-doc[data-kind="test"][data-version="B"]');
+    assert(page.url().endsWith('#/guru/stage1/print/test-b'), 'the version B button opens #/guru/stage1/print/test-b');
     f = await docFacts(page);
     assert(f.papers.join(',') === 'b-listening,b-reading,b-writing,b-speaking', `version B prints only its own four papers (${f.papers.join(', ')})`);
     await shot(page, 'phone-04-stage1-test-b.png');
     await page.click('.gp-kinds [data-kind="key"]');
-    await page.waitForFunction(() => location.hash === '#/guru/stage1/print/key-b');
+    await page.waitForSelector('.guru-print-doc[data-kind="key"][data-version="B"]');
+    assert(page.url().endsWith('#/guru/stage1/print/key-b'), 'switching to the key keeps version B');
     f = await docFacts(page);
     assert(f.answers > 10 && f.scripts > 0 && f.papers.every((p) => p.startsWith('b-')), `the version B key holds answers and its scripts only (${f.answers} answers)`);
     for (const st of ['stage1', 'stage2']) {
       for (const k of ['review', 'test', 'scripts', 'key', 'all', 'test-a', 'key-a']) {
         if (st === 'stage2' && k === 'review') continue;
-        await open(page, `#/guru/${st}/print/${k}`, `.guru-print-doc[data-kind="${k.replace(/-.*/, '')}"][data-stage="${st.slice(5)}"]`);
+        await open(page, `#/guru/${st}/print/${k}`, `.guru-print-doc[data-kind="${k.replace(/-.*/, '')}"][data-stage="${st.slice(5)}"][data-version="${k.endsWith('-a') ? 'A' : 'both'}"]`);
         const x = await docFacts(page);
         if (x.hidden || x.buttons || x.items === 0 || (['review', 'test', 'test-a'].includes(k) && x.teacherOnly)) throw new Error(`FAILED: ${st} ${k}: ${JSON.stringify(x)}`);
       }
@@ -251,7 +252,7 @@ const pdfBox = (buf) => {
     assert(box && Math.abs(box[0] - 595.3) < 2 && Math.abs(box[1] - 841.9) < 2, `the PDF is A4 portrait (${box && box.join(' × ')} pt)`);
     assert(pdfPages(handout) >= 2, `the chapter 4 handout runs to ${pdfPages(handout)} pages`);
     await page.emulateMedia({ media: 'screen' });
-    await open(page, '#/guru/stage1/print/test-a', '.guru-print-doc[data-kind="test"][data-stage="1"]');
+    await open(page, '#/guru/stage1/print/test-a', '.guru-print-doc[data-kind="test"][data-stage="1"][data-version="A"]');
     const papers = (await docFacts(page)).papers.length;
     await page.emulateMedia({ media: 'print' });
     const test = await page.pdf({ preferCSSPageSize: true, printBackground: true });
