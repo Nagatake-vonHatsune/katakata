@@ -2,6 +2,7 @@
 // each of the five parts once (explorer, 8 questions, the chart from feedback, the summary with its Hanashishou links), checks the
 // record (state.sambung.ms) and the mistake log, that the chapter 4 part shows no word of chapters 5 or 7, the Sedia Kelas
 // chapter 7 button, the Malay interface, kancil dark, and a first-run deep link (#/sambung/ms/kalau: onboarding first, then the drill).
+// Then Level 2 (chapter 14): hidden before it, all five parts at chapter 14, records in state.sambung2, the Sedia Kelas button.
 // Phone-size screenshots of the new screens go to docs/sebab-kalau/ (or SAMBUNG_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/sambung.cjs
 const { chromium, devices } = require('playwright');
@@ -305,6 +306,132 @@ const LATER_FOR_4 = /\b(kemudian|kalau|sebab|kerana|tetapi|tapi|naik|jalan|lapar
     assert(saved?.profile?.onboarded === true, 'onboarding is saved as done');
     await c.close();
   }
+  // ---------------------------------------------------------------- Level 2 (chapter 14, A2)
+  // A learner before chapter 14 never sees it; at chapter 14 all five parts open. Records go to state.sambung2 and mistakes to
+  // «sambung:ms2:…»; the Sedia Kelas button at 14; the summary's Hanashishou links come back to the Level 2 screen. Its Malay
+  // is collected apart (seen2): it rightly says jika, supaya, walaupun and baca, which Level 1 never shows.
+  const BANNED2 = /\b(nol|persen|enak|apabila|hujan|cuaca|bos|gosok|semasa|sejak|laju)\b/i;
+  const seen2 = new Set();
+  const collect2 = async (p) => {
+    for (const t of await p.locator('[lang="ms"]').allInnerTexts()) seen2.add(t);
+  };
+  // Chapter 1 (the first learner): no Level 2 anywhere; its route falls back to Level 1.
+  await page.goto(BASE + '#/sambung/ms');
+  await page.waitForSelector('.sambung-part-item');
+  assert((await page.locator('.sambung-l2').count()) === 0, 'before chapter 14: the hub has no Level 2 section');
+  await page.goto(BASE + '#/sambung/ms/sebab/2');
+  await page.waitForSelector('.screen[data-part="sebab"] .sambung-explore');
+  assert(page.url().endsWith('#/sambung/ms/sebab') && (await page.locator('.kala-level-pick').count()) === 0, 'before chapter 14: #/sambung/ms/sebab/2 falls back to Level 1, with no level choice');
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    const at14 = { ...freshState('en'), srs: { 'ms-c14-001': { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } };
+    await seed(p, at14);
+    await p.goto(BASE + '#/sambung/ms');
+    await p.waitForSelector('.sambung-l2');
+    assert((await p.locator('.sambung-l2 .kala-l2-item').count()) === 5 && (await p.locator('.sambung-l2 .kala-l2-item[disabled]').count()) === 0, 'chapter 14: Level 2 lists all five parts, none locked');
+    await p.locator('.sambung-l2').scrollIntoViewIfNeeded();
+    await shot('l2-00-hub-ch14', p);
+    // Level 1 → Level 2 from a part screen.
+    await p.goto(BASE + '#/sambung/ms/sebelum');
+    await p.waitForSelector('.kala-level-pick');
+    await p.locator('.kala-level-btn[data-level="2"]').click();
+    await p.waitForSelector('.sambung-level2 .sambung-explore');
+    assert(p.url().endsWith('#/sambung/ms/sebelum/2'), 'chapter 14: the level choice opens #/sambung/ms/sebelum/2');
+    const FIRST = {
+      sebelum: 'Saya makan sambil membaca surat khabar.',
+      sebab: 'Saya penat, jadi saya tidur.',
+      tetapi: 'Walaupun mahal, mi ini sedap.',
+      kemudian: 'Mula-mula saya bangun, kemudian saya mandi, akhirnya saya makan.',
+      kalau: 'Jika jauh, naik teksi.',
+    };
+    const reading2 = () => p.locator('.sambung-explore2 .nm-reading-main b').first().innerText();
+    let chartSeen = false;
+    for (const [idx, part] of PARTS.entries()) {
+      await p.goto(BASE + `#/sambung/ms/${part}/2`);
+      await p.waitForSelector(`.sambung-level2[data-part="${part}"] .sambung-explore2`);
+      const first = await reading2();
+      assert(first === FIRST[part], `${part}/2: the explorer starts on «${FIRST[part]}» (${first})`);
+      assert((await p.locator('.sambung-stage .sb-pic').count()) === 1 && (await p.locator('.sambung-explore2 .sifat-bab-line').innerText()).length > 0, `${part}/2: the picture is drawn and the line is marked with its chapter`);
+      if (part === 'sebelum') {
+        assert((await p.locator('.sambung-stage .sb-both').count()) === 1, 'sebelum/2: two things at once are drawn together');
+        assert((await p.locator('.sambung-ask b').innerText()) === 'Apa awak buat sambil makan?', 'sebelum/2: the question «Apa awak buat sambil makan?» is shown');
+      }
+      if (part === 'sebab') {
+        const purpose = p.locator('.sambung-item[data-item^="purpose-"]').first();
+        await purpose.click();
+        assert(/ supaya /.test(await reading2()) && (await p.locator('.sambung-stage .sb-purpose').count()) === 1, `sebab/2: a goal takes «supaya» and is drawn with 🎯 (${await reading2()})`);
+      }
+      if (part === 'tetapi') assert((await p.locator('.sambung-explore2 .nm-reading-alt').allInnerTexts()).some((t) => /namun/.test(t)), 'tetapi/2: «namun» is a labelled variant');
+      if (part === 'kalau') assert((await p.locator('.sambung-explore2 .nm-reading-alt').allInnerTexts()).some((t) => /Kalau jauh, naik teksi\./.test(t)), 'kalau/2: «Kalau» says the same as «Jika»');
+      await collect2(p);
+      await shot(`l2-${String(idx + 1).padStart(2, '0')}-${part}`, p);
+      await p.locator('.sambung-play').click();
+      let right = 0;
+      for (let q = 0; q < 8; q++) {
+        await p.waitForSelector('.sambung-round2');
+        const dir = await p.locator('.sambung-round').getAttribute('data-dir');
+        if (q === 0 && idx < 2) {
+          await p.waitForTimeout(300);
+          await shot(`l2-${part}-q`, p);
+        }
+        if (dir === 'build') {
+          const answer = await p.locator('.nm-builder').getAttribute('data-answer');
+          const bank = await p.locator('.nm-bank .tile').allInnerTexts();
+          let rest = answer;
+          const tiles = [];
+          while (rest.length) {
+            const t = bank.filter((b) => rest === b || rest.startsWith(b + ' ')).sort((a, b) => b.length - a.length)[0];
+            assert(!!t, `${part}/2: a tile starts «${rest}»`);
+            tiles.push(t);
+            rest = rest.slice(t.length).trimStart();
+          }
+          for (const w of tiles) await p.locator('.nm-bank .tile', { hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+          await p.locator('.nm-check').click();
+        } else {
+          assert((await p.locator('.sambung-opt[data-right="true"]').count()) === 1, `${part}/2 q${q + 1} (${dir}): exactly one right option`);
+          await p.locator(`.sambung-opt[data-right="${q === 1 ? 'false' : 'true'}"]`).first().click();
+        }
+        await p.waitForSelector('.nm-feedback .feedback');
+        if ((await p.locator('.nm-feedback .feedback.ok').count()) > 0) right++;
+        await collect2(p);
+        if (!chartSeen) {
+          chartSeen = true;
+          await p.locator('.nm-fb-chart').click();
+          await p.waitForSelector('.sheet .sb-chart-l2-box');
+          await collect2(p);
+          await p.locator('.sheet').evaluate((el) => (el.scrollTop = el.scrollHeight));
+          await shot('l2-chart', p);
+          await p.locator('.sheet').getByRole('button', { name: 'Close' }).click();
+        }
+        await p.locator('.nm-next').click();
+      }
+      await p.waitForSelector('.nm-score');
+      assert(right === 7, `${part}/2: a round of 8 played (${right} right)`);
+      for (const href of await p.locator('.sambung-hs-link').evaluateAll((as) => as.map((a) => a.getAttribute('href')))) assert(href.endsWith(`back=%23%2Fsambung%2Fms%2F${part}%2F2`), `${part}/2: the Hanashishou link comes back to Level 2 (${href})`);
+    }
+    let s2 = await readState(p);
+    for (let k = 0; k < 20 && !s2.sambung2?.ms?.kalau; k++) {
+      await p.waitForTimeout(150);
+      s2 = await readState(p);
+    }
+    for (const part of PARTS) assert(s2.sambung2?.ms?.[part]?.plays === 1 && s2.sambung2.ms[part].best === 7, `state.sambung2.ms.${part} recorded`);
+    assert(!s2.sambung?.ms?.sebab, 'Level 2 rounds leave the Level 1 record alone');
+    const m2 = (s2.mistakes?.log ?? []).filter((e) => e.game === 'sambung');
+    assert(m2.length === 5 && m2.every((e) => /^sambung:ms2:[a-z]+:/.test(e.id)), `five Level 2 mistakes logged (${m2.map((e) => e.id).join(' | ')})`);
+    // Sedia Kelas chapter 14 opens Level 2.
+    await p.goto(BASE + '#/sedia/14');
+    await p.waitForSelector('.sambung-drill-btn2');
+    await p.locator('.sambung-drill-btn2').click();
+    await p.waitForSelector('.sambung-level2 .sambung-explore2');
+    assert(p.url().endsWith('#/sambung/ms/sebab/2'), 'the chapter 14 button opens #/sambung/ms/sebab/2');
+    await c.close();
+  }
+  const bad2 = [...seen2].filter((t) => BANNED2.test(t));
+  assert(bad2.length === 0, `no Indonesian or blocked forms in ${seen2.size} Level 2 Malay strings${bad2.length ? ': ' + bad2.join(' | ') : ''}`);
+
   const bad = [...seenMalay].filter((t) => BANNED.test(t));
   assert(bad.length === 0, `no Indonesian or blocked forms in ${seenMalay.size} Malay strings on screen${bad.length ? ': ' + bad.join(' | ') : ''}`);
   console.log(errors.length ? 'PAGE ERRORS:\n' + errors.join('\n') : 'no page errors');

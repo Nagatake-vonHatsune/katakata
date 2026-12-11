@@ -10,6 +10,9 @@ import { Checker, loadLedger } from '../../tools/stage-rules.mjs';
 import en from '../../i18n/en.json';
 import ja from '../../i18n/ja.json';
 import msUi from '../../i18n/ms.json';
+import {
+  allExchanges2, claimMeaning2, claimPool2, claimReading2, explorerStrings2, L2_PARTS, partClaims2, partSentences2, pictureFor2, SAMBUNG_L2_CHAPTER, sentenceChapter2, type Claim2,
+} from '../../src/core/sambung2';
 import guruC04 from '../../content/guru/ms/c04.json';
 import guruC05 from '../../content/guru/ms/c05.json';
 import guruC07 from '../../content/guru/ms/c07.json';
@@ -646,6 +649,30 @@ function reviewCsv(): string {
         for (const v of r.variants) add(`${p} (ch${PART_CHAPTER[p]})`, `${claimType(d)}: option variant: ${v.label}`, v.text, m.en, m.ja);
       }
     for (const s of explorerStrings(p)) add(`${p} (ch${PART_CHAPTER[p]})`, 'explorer', s, '', '');
+  }
+  // Level 2 (chapter 14): the new lines only, each part marked with its level and the chapter of the line («sebab L2 (ch14)»);
+  // Level 2 itself is tested in sambung2.test.ts.
+  const type2 = (c: Claim2) => `sentence (${c.rel}${'form' in c && c.form ? ', ' + c.form : ''})`;
+  for (const p of L2_PARTS) {
+    const tag = (ch: number) => `${p} L2 (ch${ch})`;
+    for (const s of partSentences2(p)) {
+      add(tag(s.ch), type2(s.claim), s.reading.text, s.en, s.ja);
+      for (const v of s.reading.variants) add(tag(s.ch), `variant: ${v.label}`, v.text, s.en, s.ja);
+    }
+    for (const e of allExchanges2().filter((x) => x.part === p)) {
+      add(tag(e.ch), 'reply question', e.question.ms, e.question.en, e.question.ja);
+      add(tag(e.ch), 'reply answer', e.answer.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const v of e.answer.variants) add(tag(e.ch), `reply answer variant: ${v.label}`, v.text, e.answerMeaning.en, e.answerMeaning.ja);
+      for (const o of e.options) add(tag(e.ch), 'reply option (wrong for that picture)', o, '', '');
+    }
+    for (const c of partClaims2(p))
+      for (const d of claimPool2(p, pictureFor2(c))) {
+        const r = claimReading2(d);
+        const m = claimMeaning2(d);
+        add(tag(sentenceChapter2(d)), `${type2(d)}: option`, r.text, m.en, m.ja);
+        for (const v of r.variants) add(tag(sentenceChapter2(d)), `${type2(d)}: option variant: ${v.label}`, v.text, m.en, m.ja);
+      }
+    for (const s of explorerStrings2(p)) add(tag(SAMBUNG_L2_CHAPTER), 'explorer', s, '', '');
   }
   const head = ['part', 'type', 'Malay', 'English', 'Japanese (draft)', 'ja_review', 'OK', 'Fix'];
   return '﻿' + [head, ...rows].map((r) => r.map(csv).join(',')).join('\n') + '\n';

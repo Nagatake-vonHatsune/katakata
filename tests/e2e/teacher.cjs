@@ -394,6 +394,37 @@ const fits = (page) => page.evaluate(() => {
     await page.waitForTimeout(400);
     const afterKala2 = await readKey(page, 'state');
     assert(JSON.stringify(afterKala2) === JSON.stringify(stateBefore), "after the Sudah & Selalu Level 2 class run the learner's saved state is byte for byte as before");
+    // Sebab & Kalau Level 2 in class: the 🔗 tab has the same level choice; Level 2 lists the five parts (chapter 14), the explorer
+    // draws two things at once for «sambil», a round labels each question with its chapter; nothing is written (rule 9).
+    await page.click('[data-tab=sambung]');
+    await page.click('.sambung-launch-level [data-level="2"]');
+    assert((await page.$$('.launch-item')).length === 5, 'the 🔗 Level 2 lists the five parts');
+    await page.click('.launch-item >> nth=0'); // Sambil
+    await page.click('[data-act=explore]');
+    await page.click('.launch-start');
+    await page.waitForSelector('.class-run[data-kind=sexplore] .cl-explore[data-level="14"] .sb-both');
+    await page.keyboard.press('ArrowRight');
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=sambung]');
+    await page.click('.launch-item >> nth=1'); // Jadi / Supaya
+    await page.click('[data-act=sambung]');
+    await page.click('.launch-start');
+    const sbabs = [];
+    for (let i = 0; i < 8; i++) {
+      await page.waitForSelector('.class-run[data-kind=sq]');
+      sbabs.push(await page.textContent('.cl-sq .kala-bab'));
+      await page.keyboard.press('r');
+      await page.keyboard.press('ArrowRight');
+    }
+    assert(sbabs.every((x) => /^Bab (5|7|10|14)$/.test(x)) && sbabs.includes('Bab 14'), `a 🔗 Level 2 class round labels each question with its chapter (${sbabs.join(' ')})`);
+    await page.click('.cl-done .btn:not(.btn-primary)');
+    await page.waitForSelector('.launcher');
+    await page.click('[data-tab=sambung]');
+    await page.click('.sambung-launch-level [data-level="1"]');
+    await page.waitForTimeout(400);
+    const afterSambung2 = await readKey(page, 'state');
+    assert(JSON.stringify(afterSambung2) === JSON.stringify(stateBefore), "after the Sebab & Kalau Level 2 class run the learner's saved state is byte for byte as before");
     // Back to the chapter 4 source for the ⚡ round below.
     await page.click('[data-tab=chapters]');
     await page.click('.launch-item >> nth=3');

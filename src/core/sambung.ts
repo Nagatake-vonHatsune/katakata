@@ -69,7 +69,7 @@ export const PART_SOURCES: Record<SambungPart, { points: string[]; frames: strin
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const reading = (text: string, variants: Reading['variants'] = []): Reading => ({ text, variants });
 
-export type SubjId = 'saya' | 'dia';
+export type SubjId = 'saya' | 'dia' | 'kita';
 export interface Subject {
   id: SubjId;
   ms: string;
@@ -83,6 +83,8 @@ export interface Subject {
 export const SUBJECTS: Record<SubjId, Subject> = {
   saya: { id: 'saya', ms: 'saya', ledger: 'L-0036', en: 'I', enBe: "I'm", third: false, ja: '私は' },
   dia: { id: 'dia', ms: 'dia', ledger: 'L-0042', en: 'he/she', enBe: 'he/she is', third: true, ja: '彼（彼女）は' },
+  // Level 2 only (sambung2.ts): «Kita berjalan sambil bercakap.» (Kelas c14 scenario: «Kita boleh bercakap sambil berjalan.»).
+  kita: { id: 'kita', ms: 'kita', ledger: 'L-0045', en: 'we', enBe: "we're", third: false, ja: '私たちは' },
 };
 export const SUBJ_ORDER: SubjId[] = ['saya', 'dia'];
 /** The listener in a question («Bila awak mandi?», «Kenapa awak tidur?»). */
@@ -97,15 +99,15 @@ export interface Act {
   icon: string;
   /** The chapter of its newest word (4: the chapter 4 part may use it; 7: only the chapter 7 part). */
   chapter: number;
-  en: { base: string; s: string; /** after "before / after" (a noun phrase); verbs say the subject again: "before I sleep". */ after?: string };
-  /** Japanese drafts: polite (〜ます), te-form (〜て), before 前に (dictionary form, or 〜の), before 後で (〜た, or 〜の). */
-  ja: { masu: string; te: string; pre: string; post: string };
+  en: { base: string; s: string; /** after "before / after" (a noun phrase); verbs say the subject again: "before I sleep". */ after?: string; /** Level 2, after «sambil» (while …): "reading the newspaper". */ ing?: string };
+  /** Japanese drafts: polite (〜ます), te-form (〜て), before 前に (dictionary form, or 〜の), before 後で (〜た, or 〜の); Level 2: 〜ながら. */
+  ja: { masu: string; te: string; pre: string; post: string; nagara?: string };
 }
 
 const act = (id: string, clause: string, ledger: string[], icon: string, chapter: number, en: Act['en'], ja: Act['ja'], after = clause): Act => ({ id, clause, after, ledger, icon, chapter, en, ja });
 
 export const ACTS: Act[] = [
-  act('makan', 'makan', ['L-0197'], '🍽️', 4, { base: 'eat', s: 'eats' }, { masu: '食べます', te: '食べて', pre: '食べる', post: '食べた' }),
+  act('makan', 'makan', ['L-0197'], '🍽️', 4, { base: 'eat', s: 'eats', ing: 'eating' }, { masu: '食べます', te: '食べて', pre: '食べる', post: '食べた', nagara: '食べながら' }),
   act('mandi', 'mandi', ['L-0200'], '🚿', 4, { base: 'shower', s: 'showers' }, { masu: 'シャワーを浴びます', te: 'シャワーを浴びて', pre: 'シャワーを浴びる', post: 'シャワーを浴びた' }),
   act('tidur', 'tidur', ['L-0199'], '😴', 4, { base: 'go to bed', s: 'goes to bed' }, { masu: '寝ます', te: '寝て', pre: '寝る', post: '寝た' }),
   act('bangun', 'bangun', ['L-0550'], '⏰', 4, { base: 'get up', s: 'gets up' }, { masu: '起きます', te: '起きて', pre: '起きる', post: '起きた' }),
@@ -121,6 +123,15 @@ export const ACTS: Act[] = [
   act('teksi', 'naik teksi', ['L-0323', 'L-0339'], '🚕', 7, { base: 'take a taxi', s: 'takes a taxi' }, { masu: 'タクシーに乗ります', te: 'タクシーに乗って', pre: 'タクシーに乗る', post: 'タクシーに乗った' }),
   act('kaki', 'jalan kaki', ['L-0322'], '🚶', 7, { base: 'walk', s: 'walks' }, { masu: '歩きます', te: '歩いて', pre: '歩く', post: '歩いた' }),
   act('turun', 'turun di stesen', ['L-0324', 'L-0053', 'L-0295'], '🚉', 7, { base: 'get off at the station', s: 'gets off at the station' }, { masu: '駅で降ります', te: '駅で降りて', pre: '駅で降りる', post: '駅で降りた' }),
+  // Level 2 only (sambung2.ts, chapter 14 «sambil», Guru ms-c14-g06, frame ms-c14-f05 «Dia makan sambil membaca surat khabar.»):
+  // ber- verbs from chapter 10 and meN- verbs from chapter 11. Their chapter keeps them out of every Level 1 part.
+  act('baca', 'membaca surat khabar', ['L-1124', 'L-0369'], '📰', 11, { base: 'read the newspaper', s: 'reads the newspaper', ing: 'reading the newspaper' }, { masu: '新聞を読みます', te: '新聞を読んで', pre: '新聞を読む', post: '新聞を読んだ', nagara: '新聞を読みながら' }),
+  act('buku', 'membaca buku', ['L-1124', 'L-0487'], '📖', 11, { base: 'read a book', s: 'reads a book', ing: 'reading a book' }, { masu: '本を読みます', te: '本を読んで', pre: '本を読む', post: '本を読んだ', nagara: '本を読みながら' }),
+  act('minumteh', 'minum teh', ['L-0198', 'L-0261'], '🍵', 11, { base: 'drink tea', s: 'drinks tea', ing: 'drinking tea' }, { masu: 'お茶を飲みます', te: 'お茶を飲んで', pre: 'お茶を飲む', post: 'お茶を飲んだ', nagara: 'お茶を飲みながら' }),
+  act('masak', 'memasak', ['L-1126'], '🍳', 11, { base: 'cook', s: 'cooks', ing: 'cooking' }, { masu: '料理します', te: '料理して', pre: '料理する', post: '料理した', nagara: '料理しながら' }),
+  act('muzik', 'mendengar muzik', ['L-1140', 'L-1019'], '🎧', 11, { base: 'listen to music', s: 'listens to music', ing: 'listening to music' }, { masu: '音楽を聞きます', te: '音楽を聞いて', pre: '音楽を聞く', post: '音楽を聞いた', nagara: '音楽を聞きながら' }),
+  act('berjalan', 'berjalan', ['L-1090'], '🚶', 10, { base: 'walk', s: 'walks', ing: 'walking' }, { masu: '歩きます', te: '歩いて', pre: '歩く', post: '歩いた', nagara: '歩きながら' }),
+  act('cakap', 'bercakap', ['L-1091'], '🗣️', 10, { base: 'talk', s: 'talks', ing: 'talking' }, { masu: '話します', te: '話して', pre: '話す', post: '話した', nagara: '話しながら' }),
 ];
 export function actOf(id: string): Act {
   const a = ACTS.find((x) => x.id === id);
@@ -244,8 +255,18 @@ export const CAUSE_PAIRS: Array<[string, string]> = [
 export const CAUSE_ALSO: Record<string, string[]> = {
   tidur: ['sakit', 'kenyang'], makan: ['penat', 'sejuk'], air: ['sakit', 'penat'], tidakmakan: ['sakit', 'penat'], tidakkerja: ['penat', 'sejuk'], teh: ['sakit', 'penat', 'dahaga'],
 };
-export const reasonOf = (id: string): Reason => REASONS.find((r) => r.id === id)!;
-export const outcomeOf = (id: string): Outcome => OUTCOMES.find((o) => o.id === id)!;
+/**
+ * Level 2 only (sambung2.ts, chapter 14): «Saya lambat, jadi saya naik teksi.», «Saya berehat kerana saya penat.», the reasons
+ * beside the «supaya» pictures (a reason first, or a goal after). Level 1 never draws them (CAUSE_PAIRS is unchanged).
+ */
+export const REASONS2: Reason[] = [{ id: 'lambat', ms: 'lambat', ledger: 'L-0207', icon: '⏰❗', en: 'late', ja: '遅れているので' }];
+export const OUTCOMES2: Outcome[] = [
+  { id: 'teksi', ms: 'naik teksi', ledger: ['L-0323', 'L-0339'], icon: '🚕', en: { i: "I'm taking a taxi", s3: 'he/she is taking a taxi', q: 'are you taking a taxi' }, ja: 'タクシーに乗ります', jaQ: 'タクシーに乗るんですか' },
+  { id: 'berehat', ms: 'berehat', ledger: ['L-1093'], icon: '🛋️', en: { i: "I'm resting", s3: 'he/she is resting', q: 'are you resting' }, ja: '休みます', jaQ: '休むんですか' },
+];
+export const CAUSE_PAIRS2: Array<[string, string]> = [['lambat', 'teksi'], ['penat', 'berehat']];
+export const reasonOf = (id: string): Reason => [...REASONS, ...REASONS2].find((r) => r.id === id)!;
+export const outcomeOf = (id: string): Outcome => [...OUTCOMES, ...OUTCOMES2].find((o) => o.id === id)!;
 
 /** Things to judge and the points shown about them (the 👍/👎 pairs of the tetapi part, chapter 5). */
 export type Dim = 'rasa' | 'harga' | 'perisa';
@@ -374,7 +395,30 @@ export const RULES: Rule[] = [
     ],
   },
 ];
-export const ruleOf = (id: string): Rule => RULES.find((r) => r.id === id)!;
+/** Level 2 only (sambung2.ts, chapter 14, «kalau» and «jika»): rules with ber- verbs (chapter 10) and «sihat» (chapter 13). */
+export const RULES2: Rule[] = [
+  {
+    id: 'penat', icon: '🔋', conds: [
+      { ms: 'penat', ledger: ['L-0249'], icon: '😫', en: "I'm tired", ja: '疲れていたら' },
+      { ms: 'tidak penat', ledger: ['L-0030', 'L-0249'], icon: '💪', en: "I'm not tired", ja: '疲れていなかったら' },
+    ],
+    outs: [
+      { ms: 'saya berehat', ledger: ['L-0036', 'L-1093'], icon: '🛋️', en: 'I rest', ja: '休みます' },
+      { ms: 'saya bersenam', ledger: ['L-0036', 'L-1094'], icon: '🏃', en: 'I exercise', ja: '運動します' },
+    ],
+  },
+  {
+    id: 'sakit', icon: '🩺', conds: [
+      { ms: 'sakit', ledger: ['L-0255'], icon: '🤒', en: "I'm ill", ja: '具合が悪かったら' },
+      { ms: 'sihat', ledger: ['L-1285'], icon: '🙂', en: "I'm well", ja: '元気なら' },
+    ],
+    outs: [
+      { ms: 'saya tidak pergi kerja', ledger: ['L-0036', 'L-0030', 'L-0201', 'L-0065'], icon: '💼', not: true, en: "I don't go to work", ja: '仕事に行きません' },
+      { ms: 'saya pergi kerja', ledger: ['L-0036', 'L-0201', 'L-0065'], icon: '💼', en: 'I go to work', ja: '仕事に行きます' },
+    ],
+  },
+];
+export const ruleOf = (id: string): Rule => [...RULES, ...RULES2].find((r) => r.id === id)!;
 
 /**
  * Every grammar word of the drill with its ledger row (for the tests and the report): the linkers, the question words and
@@ -401,6 +445,10 @@ export type SambungShown =
   | { kind: 'route'; steps: string[]; place?: string }
   /** A condition fork: map[c] is the outcome of condition c (the true picture maps 0→0 and 1→1). */
   | { kind: 'fork'; rule: string; map: [number, number] }
+  /** Level 2: two things done at the same time by one person («sambil»). */
+  | { kind: 'both'; acts: [string, string] }
+  /** Level 2: something done, and the goal it is done for («supaya»; sambung2.ts PURPOSES). */
+  | { kind: 'purpose'; id: string }
   | { kind: 'ms'; text: string };
 
 /** What a sentence says, whatever its wording. */
@@ -745,7 +793,8 @@ export function curatedPicture(part: SambungPart, s: SambungShown): boolean {
     case 'cause': return CAUSE_PAIRS.some(([r, o]) => r === s.reason && o === s.out);
     case 'eval': return evalPairs(s.thing).some(([g, b]) => (g === s.props[0] && b === s.props[1]) || (g === s.props[1] && b === s.props[0]));
     case 'fork': return s.map[0] === 0 && s.map[1] === 1 || (s.map[0] === 1 && s.map[1] === 0 && !!ruleOf(s.rule).alsoOk && [[0, 1], [1, 0]].every(([c, o]) => ruleOf(s.rule).alsoOk!.some(([cc, oo]) => cc === c && oo === o)));
-    case 'ms': return false;
+    // Level 2 pictures (sambung2.ts) are never offered at Level 1.
+    case 'both': case 'purpose': case 'ms': return false;
   }
 }
 
@@ -1097,6 +1146,9 @@ export interface SambungQuestion {
   tilesAnswer?: string[];
   /** build: every wording true of the picture (normalised): a build is right when it says any of them. */
   accept?: string[];
+  /** Level 2 (sambung2.ts): the level the question was made at (14) and the chapter its answer belongs to («Bab 14»). */
+  level?: 14;
+  ch?: number;
 }
 
 /** Phrases that stay one tile in a build («pergi kerja», «lampu isyarat», «mi ini», «lebih kurang» …). */
@@ -1106,6 +1158,8 @@ export const TILE_CHUNKS: string[] = [
     'jalan terus', 'belok kiri', 'belok kanan', 'lampu isyarat', 'naik tangga', 'tingkat dua',
     ...THINGS.map((t) => t.ms), 'tidak sedap', 'tidak pedas', 'tidak manis', 'tidak masin',
     ...OUTCOMES.map((o) => o.ms),
+    // Level 2 (sambung2.ts): none of these is in a Level 1 sentence, so Level 1 tiles do not change.
+    ...OUTCOMES2.map((o) => o.ms), 'bangun awal', 'tidak lambat', 'tidak dahaga', 'tidak penat', 'tidak lapar', 'bahasa melayu', 'oleh itu', 'pergi kerja',
     'lebih kurang', 'dua puluh minit', 'empat puluh minit', 'tidak sesak', 'naik teksi', 'jalan kaki', 'air sejuk', 'teh panas', 'tidak beli', 'tidak makan', 'tidak jauh',
   ].filter((x) => x.includes(' '))),
 ].sort((a, b) => b.length - a.length);

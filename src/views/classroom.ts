@@ -8,6 +8,7 @@ import { keyAction, type KeyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
 import { BANDING_PART_ICON, BANDING_PART_MS, buildMatches as bandingBuildMatches, type BandingShown } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, buildMatches as sambungBuildMatches, type SambungShown } from '../core/sambung';
+import { SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { SIFAT_PART_ICON, SIFAT_PART_MS, buildMatches as sifatBuildMatches, type SifatShown } from '../core/sifat';
 import { buildMatches } from '../core/nombor';
 import { fullscreenSupported, toggleFullscreen } from '../core/screen';
@@ -21,7 +22,7 @@ import { babN as kalaBab, explorer as kalaExplorer } from './kala';
 import { shownPicture } from './kala-charts';
 import { explorer as bandingExplorer, promptKey as bandingPrompt } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
-import { explorer as sambungExplorer, promptKey as sambungPrompt } from './sambung';
+import { explorer as sambungExplorer, explorer2 as sambungExplorer2, promptKey as sambungPrompt } from './sambung';
 import { shownPicture as sambungPicture } from './sambung-charts';
 import { explorer as sifatExplorer, explorer2 as sifatExplorer2, promptKey as sifatPrompt } from './sifat';
 import { sifatPicture } from './sifat-pictures';
@@ -36,7 +37,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]} · ${act}`;
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''} · ${act}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]} · ${act}`;
-  if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${src.level === 2 ? SAMBUNG_PART_MS2[src.part] + ' · ' + t('sambung2.level2') : SAMBUNG_PART_MS[src.part]} · ${act}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return `${sc ? sc.title.ms : src.sceneId} · ${act}`;
@@ -549,11 +550,11 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     }
     return h(
       'div',
-      { class: 'cl-two cl-nm cl-kq cl-sq nm kala sambung', 'data-part': s.part, 'data-dir': q.dir },
+      { class: 'cl-two cl-nm cl-kq cl-sq nm kala sambung', 'data-part': s.part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(sambungPrompt(q))),
+        h('p', { class: 'cl-instr' }, t(sambungPrompt(q)), q.ch ? [' ', kalaBab(q.ch)] : null),
         stage,
         // As in Sudah & Selalu: the answer goes under the picture, so the options column keeps its height on R.
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
@@ -563,7 +564,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   };
 
   const sexploreSlide = (s: Extract<Slide, { kind: 'sexplore' }>) => {
-    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sambung', 'data-part': s.part }, sambungExplorer(s.part));
+    const el = keep.get(s) ?? h('div', { class: 'cl-explore nm kala sambung', 'data-part': s.part, ...(s.level === 2 ? { 'data-level': '14' } : {}) }, s.level === 2 ? sambungExplorer2(s.part) : sambungExplorer(s.part));
     keep.set(s, el);
     return el;
   };
