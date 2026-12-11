@@ -6,10 +6,10 @@ Built by `python3 -I tools/ledger/seed_multilingual.py build` from the ledger sn
 
 | Tab | Rows | Estimate | Note |
 |---|---|---|---|
-| senses | 2,404 | ≈ 2,150 to 2,350 | 2042 from the ledger, 166 English-only, 48 false-friend, 148 Japanese-only; no M3/M5/M7 merge is applied until Sam accepts it (0 Merged now) |
+| senses | 2,483 | ≈ 2,150 to 2,350 | 2110 from the ledger, 170 English-only, 48 false-friend, 155 Japanese-only; 132 Merged, each on one of Sam's verdicts (no M3/M5/M7 merge without one) |
 | english | 414 | ≈ 400 | 357 Hanashishou English words + 57 false-friend trap and correct words |
 | japanese | 406 | ≈ 405 | 374 Hanashishou Japanese-target words + 32 false-friend forms (phase J1 only) |
-| links | 2,956 | ≈ 3,000 | sense 2888, register 24, variant 7, false_friend 37 |
+| links | 3,071 | ≈ 3,000 | sense 3002, register 24, variant 8, false_friend 37 |
 | languages | 3 | ≈ 3 | ms, en, ja |
 
 Links by type and fit / subtype:
@@ -23,11 +23,11 @@ Links by type and fit / subtype:
 | false_friend | wasei | 9 |
 | register | spoken | 24 |
 | sense | broader | 1 |
-| sense | exact | 2874 |
+| sense | exact | 2988 |
 | sense | narrower | 3 |
 | sense | overlap | 10 |
 | variant | regional | 1 |
-| variant | spelling | 6 |
+| variant | spelling | 7 |
 
 ## Review list (`seed-review.csv`)
 
@@ -36,11 +36,11 @@ Links by type and fit / subtype:
 | Concept tags | 15 |
 | English word, no sense match | 166 |
 | English word, sense match to check | 13 |
-| English word, several sense matches | 13 |
+| English word, several sense matches | 11 |
 | Hanashishou meaning differs | 1 |
 | Japanese word, no sense match | 148 |
 | Japanese word, sense match to check | 35 |
-| Japanese word, several sense matches | 13 |
+| Japanese word, several sense matches | 12 |
 | M1 two forms | 19 |
 | M2 split | 8 |
 | M3 same EN and JA gloss | 36 |
@@ -48,7 +48,7 @@ Links by type and fit / subtype:
 | M6 extra gloss | 245 |
 | M7 standard and spoken rows | 18 |
 
-Total: 803 rows; 0 with a verdict or note from Sam.
+Total: 800 rows; 800 with a verdict or note from Sam.
 
 ## Merge rules applied
 
