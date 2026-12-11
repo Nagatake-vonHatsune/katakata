@@ -2,7 +2,22 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { checkGuru, guruCounts, loadGuruFiles, loadStageFiles, malaySpans, guruStrings } from '../../tools/guru-check.mjs';
-import { guruSequence, runs, sectionsOf, sectionOfComponent, stageSectionsOf, pick, type GuruChapter, type GuruStage } from '../../src/core/guru';
+import {
+  chapterPrintKinds,
+  chapterPrintSpec,
+  defaultPrintKind,
+  guruSequence,
+  parseStagePrint,
+  runs,
+  sectionsOf,
+  sectionOfComponent,
+  stagePrintKinds,
+  stagePrintSpec,
+  stageSectionsOf,
+  pick,
+  type GuruChapter,
+  type GuruStage,
+} from '../../src/core/guru';
 
 const ROOT = join(__dirname, '../..');
 function allPacks() {
@@ -540,5 +555,50 @@ describe('Guru Stage 2 (content/guru/ms/stage2.json)', () => {
     const g = st2();
     g.record.hours.total_blocks = 66;
     expect(stageErrors(g).join('\n')).toMatch(/hours check blocks add up to 67, not 66/);
+  });
+});
+
+describe('Guru print export (11 Dec 2026)', () => {
+  const chapters = files as GuruChapter[];
+  const stages = loadStageFiles() as GuruStage[];
+  it('every chapter offers the lesson plan, the class handout, the test paper, the key and the full copy (review chapter 18: no handout)', () => {
+    expect(chapters.length).toBe(18);
+    for (const g of chapters) expect(chapterPrintKinds(g), `chapter ${g.chapter}`).toEqual(g.chapter === 18 ? ['plan', 'test', 'key', 'all'] : ['plan', 'handout', 'test', 'key', 'all']);
+  });
+  it('a learner printout has no answers or scripts and leaves out the plan, the culture notes and the fast course', () => {
+    for (const g of chapters) {
+      for (const k of ['handout', 'test'] as const) {
+        const p = chapterPrintSpec(g, k);
+        expect(p, `${g.chapter} ${k}`).toMatchObject({ learner: true, answers: false, scripts: false });
+        expect(p.sections).not.toContain('plan');
+        expect(p.sections).not.toContain('culture');
+        expect(p.sections).not.toContain('fast');
+      }
+      expect(chapterPrintSpec(g, 'test').sections).toEqual(['test']);
+      expect(chapterPrintSpec(g, 'plan')).toMatchObject({ sections: ['plan'], learner: false, scripts: false });
+      expect(chapterPrintSpec(g, 'key')).toMatchObject({ learner: false, answers: true, scripts: true });
+      expect(chapterPrintSpec(g, 'all').sections).toEqual(sectionsOf(g));
+    }
+    expect(chapterPrintSpec(c01() as GuruChapter, 'handout').sections).toEqual(['grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'skills']);
+  });
+  it('the Print button opens the printout that fits the section', () => {
+    expect(defaultPrintKind('plan')).toBe('plan');
+    expect(defaultPrintKind('fast')).toBe('plan');
+    expect(defaultPrintKind('test')).toBe('test');
+    expect(defaultPrintKind('drills')).toBe('handout');
+    expect(defaultPrintKind(undefined)).toBe('handout');
+  });
+  it('both stages print the review (Stage 1), the test papers, the scripts, the key and the full copy, one version or both', () => {
+    expect(stages.map((s) => s.stage)).toEqual([1, 2]);
+    for (const s of stages) {
+      expect(stagePrintKinds(s)).toEqual(s.review ? ['review', 'test', 'scripts', 'key', 'all'] : ['test', 'scripts', 'key', 'all']);
+      expect(stagePrintSpec(s, 'test')).toMatchObject({ sections: ['test'], learner: true, answers: false, scripts: false });
+      expect(stagePrintSpec(s, 'key')).toMatchObject({ sections: ['test', 'scripts'], learner: false, answers: true, scripts: true });
+      expect(stagePrintSpec(s, 'all').sections).toEqual(stageSectionsOf(s));
+      expect(parseStagePrint('test-a', s)).toEqual({ kind: 'test', version: 'A' });
+      expect(parseStagePrint('key', s)).toEqual({ kind: 'key', version: null });
+      expect(parseStagePrint('test-z', s)).toBeNull();
+      expect(parseStagePrint('print', s)).toBeNull();
+    }
   });
 });
