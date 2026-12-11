@@ -1,0 +1,76 @@
+name: e2e
+
+# The screen tests (tests/e2e/*.cjs, Playwright + headless Chromium) on every pull request and every push to main,
+# the same twelve scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
+# served on 4179) and shots-final-polish.cjs (screenshots only) are left out, as in HANDOFF.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # Screenshots go here instead of docs/, and are uploaded if a script fails.
+      SHOT_DIR: e2e-shots/misc
+      NM_SHOT_DIR: e2e-shots/nombor
+      KALA_SHOT_DIR: e2e-shots/kala
+      STRETCH_SHOT_DIR: e2e-shots/stretch
+      TEACHER_SHOT_DIR: e2e-shots/teacher
+      FINAL_SHOT_DIR: e2e-shots/teacher-final
+      KALA_TEACHER_SHOT_DIR: e2e-shots/teacher-kala
+      CARDS_SHOT_DIR: e2e-shots/cards
+      GURU_SHOT_DIR: e2e-shots/guru
+      BANDING_SHOT_DIR: e2e-shots/banding
+      SAMBUNG_SHOT_DIR: e2e-shots/sambung
+      KONSEP_SHOT_DIR: e2e-shots/konsep
+      SIFAT_SHOT_DIR: e2e-shots/sifat
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The scripts `require('playwright')`; it is not a devDependency, so it is added here without touching package.json.
+      - run: npm install --no-save playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - name: Phone-like fonts (Inter for the system font, see .github/fonts)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/
+          fc-cache -f
+          echo "system-ui -> $(fc-match system-ui)"; echo "sans-serif -> $(fc-match sans-serif)"
+      - run: npm run build
+      - name: Start the preview server on 4173
+        run: |
+          npx vite preview --port 4173 --strictPort > preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:4173/ > /dev/null && exit 0; sleep 1; done
+          cat preview.log; exit 1
+      - name: Run the e2e scripts
+        run: |
+          failed=""
+          for s in smoke fun nombor kala stretch teacher cards guru banding sambung konsep sifat; do
+            echo "::group::$s"
+            start=$(date +%s)
+            if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
+          echo "All twelve e2e scripts passed."
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: |
+            e2e-shots/
+            test-results/
+          retention-days: 7
+          if-no-files-found: ignore
