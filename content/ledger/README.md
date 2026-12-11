@@ -34,4 +34,4 @@ the reference for audit and development of Malay vocabulary in both Kata-Kata an
 - `tools/ledger/multilingual.mjs` reads the six snapshots, checks the links (`npm run content:check`) and builds
   `shared-meanings.json` (`npm run ledger:shared`), the shared meanings the word cards show.
 
-The ledger is the one word reference for Kata-Kata and Hanashishou (Sam, 11 Dec 2026). `content:check` fails a live card whose `gloss_en` or `gloss_ja` is not its row's whole Meaning, one of its «; » («；») parts, or the gloss of one of the row's senses. To change what a card says, change the row (sheet, then snapshot) first.
+The ledger is the one word reference for Kata-Kata and Hanashishou (Sam, 11 Dec 2026). `content:check` fails a live card whose `gloss_en` or `gloss_ja` is not its row's whole Meaning, one of its «; » («；») parts, or the gloss of one of the row's senses. To change what a card says, change the row (sheet, then snapshot) first. Hanashishou keeps byte copies of this snapshot and the four tab files (`docs/katakata-malay-ledger.csv`, `docs/katakata-{senses,english,japanese,links}.csv`): copy them over again whenever these change (Sam, 11 Dec 2026).
