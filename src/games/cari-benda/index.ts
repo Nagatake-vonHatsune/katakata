@@ -5,7 +5,7 @@ import { cariCards, type Step } from '../../core/session';
 import { state } from '../../core/state';
 import { speak } from '../../core/tts';
 import { add, button, h } from '../../core/ui';
-import { contextFor, glossLine } from '../../views/widgets';
+import { contextFor, glossLine, sharedLine } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
 
@@ -51,6 +51,7 @@ function run(step: CariStep, ctx: GameContext): Promise<StepResult> {
       add(answer, 
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
         glossLine(target),
+        sharedLine(target),
         ctx.footer(contextFor(target), () => resolve({ outcome: correct ? 'correct' : 'wrong' })),
       );
     };
