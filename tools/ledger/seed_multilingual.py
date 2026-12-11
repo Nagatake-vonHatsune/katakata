@@ -538,6 +538,7 @@ class Seed:
         self.e_by_label, self.j_by_form = {}, {}
         self.notes = []          # build notes for the report
         self.deferred = []       # senses Sam asked for («New» verdicts), created after the seeded ones
+        self.ja_main = []        # (S-ID, Japanese gloss, review ID): Sam's «JA main: …» notes on M6 rows
 
     # -- senses -------------------------------------------------------------------------------------------------
     def new_sense(self, en, ja, wclass, origin, concepts=(), distinction=""):
@@ -556,6 +557,15 @@ class Seed:
         self.links.append({"From ID": frm, "From form": from_form, "Type": typ, "Fit / subtype": fit, "To ID": to or "",
                            "To form": to_form, "Trap form": trap, "Correct ID": correct, "Note (EN)": note_en, "Note (JA)": note_ja,
                            "Evidence": evidence, "Status": "Draft", "JA review": ja_review, "Last changed": SEED_DATE, "Changed by": BY})
+
+    def directives(self, rid):
+        """Sam's note on a review row as «EN: …», «JA: …» / «JA new: …» and «JA main: …», separated by « | »."""
+        out = {}
+        for part in self.verdicts.get(rid, ("", ""))[1].split(" | "):
+            m = re.match(r"^\s*(EN|JA new|JA main|JA)\s*:\s*(.+?)\s*$", part)
+            if m:
+                out["JA new" if m.group(1) == "JA" else m.group(1)] = m.group(2)
+        return out
 
     def add_review(self, rid, category, items, forms, evidence, proposed, applied, options):
         v, note = self.verdicts.get(rid, ("", ""))
@@ -789,8 +799,15 @@ class Seed:
             else:
                 prop = "Keep apart (different Japanese: likely different senses)"
             v = self.add_review(rid, "M5 same EN gloss, different JA", ids, forms, gl, prop, "No",
-                                "Accept | Merge all into the first | Keep all apart")
-            if v.startswith("accept"):
+                                "Accept | Merge all into the first | Merge S-…, S-… into S-… | Keep all apart")
+            part = re.match(r"^merge (s-\d{4}(?:\s*,\s*s-\d{4})*) into (s-\d{4})\s*$", v)
+            if part:
+                mine = {self.sense_of_row[r["ID"]][0] for r in g}
+                into = part.group(2).upper()
+                for o in re.findall(r"s-\d{4}", part.group(1)):
+                    assert o.upper() in mine and into in mine, (rid, v)
+                    self.merge(o.upper(), into, f"Sam's verdict on {rid}")
+            elif v.startswith("accept"):
                 for rs in m4:
                     for r in rs[1:]:
                         self.merge(self.sense_of_row[r["ID"]][0], self.sense_of_row[rs[0]["ID"]][0], f"Sam's verdict on {rid}")
@@ -808,6 +825,10 @@ class Seed:
                                 "Accept (merge) | Keep apart (say why)")
             if v.startswith("accept") or v.startswith("merge"):
                 self.merge(b, a, f"Sam's verdict on {rid}")
+            elif v.startswith("keep"):
+                note = self.verdicts.get(rid, ("", ""))[1]
+                if note:
+                    self.sense(a)["Distinction"] = self.sense(b)["Distinction"] = note
 
     def m6_review(self):
         base_index = self.index_en(include_new=False)
@@ -839,9 +860,23 @@ class Seed:
                         (f"; or one of {', '.join(hits)}" if hits else ""))
                 v = self.add_review(rid, cat, lid, r["Malay"], f"EN «{r['Meaning (EN)']}» · JA «{r['Meaning (JA)']}»"
                                     + (f" · Hanashishou «{r['Hanashishou meaning (if different)']}»" if cat.startswith("Hanashishou") else ""),
-                                    prop, "No", "Accept | an S-ID to link instead | Reject (gloss stays on the row only)")
-                if v.startswith("accept") or re.match(r"^s-\d{4}$", v):
-                    self.m6_new.append((lid, e, j, hits[0] if (len(hits) == 1 and v.startswith("accept")) else (v.upper() if v.startswith("s-") else ""), rid))
+                                    prop, "No", "Accept | New (a new sense even when one sense matches) | an S-ID to link instead | "
+                                    "M6:L-…:n (the sense another row's verdict makes) | Reject (gloss stays on the row only); note: "
+                                    "«EN: …», «JA new: …», «JA main: …» (the row's own sense), separated by « | »")
+                d = self.directives(rid)
+                e, j = d.get("EN", e), d.get("JA new", j)
+                if "JA main" in d:
+                    self.ja_main.append((self.sense_of_row[lid][0], d["JA main"], rid))
+                if v.startswith("accept") or v.startswith("new") or re.match(r"^s-\d{4}$", v) or re.match(r"^(m6|hs):l-\d{4}(:\d+)?$", v):
+                    if v.startswith("accept") and len(hits) == 1:
+                        to = hits[0]
+                    elif v.startswith("s-"):
+                        to = v.upper()
+                    elif v.startswith(("m6:", "hs:")):
+                        to = "REF:" + v.upper()
+                    else:
+                        to = ""
+                    self.m6_new.append((lid, e, j, to, rid))
 
     def apply_deferred(self):
         made = {}
@@ -852,12 +887,26 @@ class Seed:
                 l["To ID"] = made[l["To ID"]]
 
     def apply_m6(self):
+        made = {}
         for lid, e, j, existing, rid in self.m6_new:
+            if existing.startswith("REF:"):
+                continue
             r = self.by_lid[lid]
             sid = existing or self.new_sense(e, j, word_class(r["POS"]), f"Seed from {lid} @{self.l7} (extra gloss, {rid})")
+            made[rid.upper()] = sid
             if not j and not existing:
                 self.sense(sid)["Sam's notes"] = "Gloss (JA) to write"
             self.link(lid, "sense", "exact", sid, evidence=f"ledger {lid} Meaning (EN/JA); Sam's verdict on {rid}")
+        for lid, e, j, existing, rid in self.m6_new:
+            if existing.startswith("REF:"):
+                ref = existing[4:]
+                if ref not in made:
+                    raise SystemExit(f"{rid}: verdict names {ref}, which makes no sense (accept or New it first)")
+                self.link(lid, "sense", "exact", made[ref], evidence=f"ledger {lid} Meaning (EN/JA); Sam's verdict on {rid} (sense of {ref})")
+        # Japanese glosses Sam corrected on a row's own sense, applied after the English and Japanese words were matched
+        for sid, ja, rid in self.ja_main:
+            self.sense(sid)["Gloss (JA)"] = ja
+            self.sense(sid)["Sam's notes"] = f"Gloss (JA) from Sam's note on {rid}"
 
     # -- English and Japanese rows ---------------------------------------------------------------------------------
     def index_en(self, include_new=True):
@@ -1290,7 +1339,7 @@ def report_md(seed, tables):
     notes = {
         "senses": f"{origin['from the ledger']} from the ledger, {origin['English-only (Hanashishou)']} English-only, "
                   f"{origin['false-friend words']} false-friend, {origin['Japanese-only (Hanashishou)']} Japanese-only; "
-                  f"no M3/M5/M7 merge is applied until Sam accepts it ({statuses.get('Merged', 0)} Merged now)",
+                  f"{statuses.get('Merged', 0)} Merged, each on one of Sam's verdicts (no M3/M5/M7 merge without one)",
         "english": f"{len(seed.hs['english'])} Hanashishou English words + {len(FF_EN)} false-friend trap and correct words",
         "japanese": f"{len(seed.hs['japanese'])} Hanashishou Japanese-target words + {len(FF_JA)} false-friend forms (phase J1 only)",
         "links": ", ".join(f"{t} {sum(v for (tt, _), v in by_type.items() if tt == t)}" for t in ["sense", "register", "variant", "false_friend"]),

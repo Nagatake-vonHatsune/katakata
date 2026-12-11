@@ -264,6 +264,9 @@ describe('«See the whole ladder» on the drill hubs', () => {
     expect(ids('sifat')).toEqual(['describing']);
     expect(CONCEPTS.find((c) => c.id === 'describing')!.rungs.ms!.A2.filter((p) => p.startsWith('#/sifat/')))
       .toEqual(['#/sifat/ms/warna/2', '#/sifat/ms/saiz/2', '#/sifat/ms/susunan/2', '#/sifat/ms/yang/2']);
+    // and the seven Level 1 parts on describing ms A1 (Sam, 11 Dec 2026, HANDOFF backlog item 7)
+    expect(CONCEPTS.find((c) => c.id === 'describing')!.rungs.ms!.A1.filter((p) => p.startsWith('#/sifat/')))
+      .toEqual(['warna', 'saiz', 'susunan', 'tidak', 'yang', 'rasa', 'perasaan'].map((p) => `#/sifat/ms/${p}`));
     for (const hub of ['kala', 'nombor', 'sifat'] as Hub[]) {
       for (const c of hubConcepts(hub)) {
         const base = `#/${HUB_ROUTE[hub]}`;

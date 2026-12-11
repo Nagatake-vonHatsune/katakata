@@ -174,38 +174,68 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
     expect(new Set(links.map((l) => l.Type))).toEqual(new Set(['sense', 'register', 'variant', 'false_friend']));
   });
 
-  it('lists every decision in seed-review.csv with a proposal and an empty verdict column', () => {
+  it('lists every decision in seed-review.csv with a proposal and Sam\'s verdict, and merges only on a verdict', () => {
     const cats = new Set(review.map((r) => r.Category));
     for (const c of ['M2 split', 'M3 same EN and JA gloss', 'M5 same EN gloss, different JA', 'M6 extra gloss', 'M7 standard and spoken rows',
       'English word, no sense match', 'Japanese word, no sense match']) expect(cats.has(c), c).toBe(true);
     for (const r of review) {
       expect(r.Proposed, r['Review ID']).not.toBe('');
-      expect(r["Sam's verdict"]).toBe('');
+      expect(r["Sam's verdict"], r['Review ID']).not.toBe('');
     }
     expect(new Set(review.map((r) => r['Review ID'])).size).toBe(review.length);
-    // no M3 merge is applied silently
-    expect(senses.filter((s) => s.Status === 'Merged')).toHaveLength(0);
+    // every merge comes from one of Sam's verdicts
+    for (const s of senses.filter((x) => x.Status === 'Merged')) expect(s["Sam's notes"], s.ID).toMatch(/^Sam's verdict on /);
   });
 
-  it('applies Sam\'s verdicts on the next build and keeps every existing ID', () => {
+  /** Builds from the committed review file with every verdict cleared and then the given ones set. */
+  const buildWith = (verdicts: Record<string, [string, string?]>) => {
     const dir = mkdtempSync(join(tmpdir(), 'seed-v-'));
     const [head, ...rows] = parseCsv(readFileSync(join(seedDir, 'seed-review.csv'), 'utf8'));
-    const verdicts: Record<string, string> = { 'M3:L-0128+L-1123': 'Accept', 'M2:L-0261': 'Keep one sense', 'CT:passive': 'Reject', 'M6:L-0168:1': 'Accept' };
-    for (const r of rows) if (verdicts[r[0]]) r[9] = verdicts[r[0]];
+    for (const r of rows) {
+      const [v, n = ''] = verdicts[r[0]] ?? [''];
+      r[9] = v;
+      r[10] = n;
+    }
     const q = (c: string) => (/[",\r\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c);
     writeFileSync(join(dir, 'review.csv'), [head, ...rows].map((r) => r.map(q).join(',')).join('\r\n') + '\r\n');
     build(join(dir, 'out'), '--review', join(dir, 'review.csv'));
-    const after = table(join(dir, 'out'), 'senses.csv');
-    for (const s of senses) expect(after.find((a) => a.ID === s.ID)!['Gloss (EN)']).toBe(s['Gloss (EN)']);
-    const sid = (lid: string) => links.find((l) => l['From ID'] === lid && l.Type === 'sense')!['To ID'];
+    expect(spawnSync('python3', ['-I', tool, 'check', join(dir, 'out')], { cwd: root }).status).toBe(0);
+    return { senses: table(join(dir, 'out'), 'senses.csv'), links: table(join(dir, 'out'), 'links.csv') };
+  };
+  const senseOf = (ls: Record<string, string>[], lid: string) => ls.filter((l) => l['From ID'] === lid && l.Type === 'sense').map((l) => l['To ID']);
+
+  it('applies Sam\'s verdicts on the next build and keeps every existing ID', () => {
+    const base = buildWith({});
+    expect(base.senses.filter((a) => a.Status === 'Merged')).toHaveLength(0);
+    const after = buildWith({ 'M3:L-0128+L-1123': ['Accept'], 'M2:L-0261': ['Keep one sense'], 'CT:passive': ['Reject'], 'M6:L-0168:1': ['Accept'] }).senses;
+    for (const s of base.senses) expect(after.find((a) => a.ID === s.ID)!['Gloss (EN)']).toBe(s['Gloss (EN)']);
+    // the committed seed keeps every seeded ID too
+    for (const s of base.senses) expect(senses.find((a) => a.ID === s.ID)!['Gloss (EN)']).toBe(s['Gloss (EN)']);
+    const sid = (lid: string) => senseOf(base.links, lid)[0];
     expect(after.find((a) => a.ID === sid('L-1123'))).toMatchObject({ Status: 'Merged', 'Merged into': sid('L-0128') });
     expect(after.filter((a) => a.Status === 'Merged')).toHaveLength(2);
     expect(after.some((a) => a.Concepts.includes('passive'))).toBe(false);
     expect(after.at(-1)).toMatchObject({ 'Gloss (EN)': 'moon', 'Gloss (JA)': '月' });
-    const afterLinks = table(join(dir, 'out'), 'links.csv');
-    expect(afterLinks.filter((l) => l['From ID'] === 'L-1123' && l.Type === 'sense').map((l) => l['To ID'])).toEqual([sid('L-0128')]);
-    expect(spawnSync('python3', ['-I', tool, 'check', join(dir, 'out')], { cwd: root }).status).toBe(0);
-  }, 60_000);
+  }, 120_000);
+
+  it('takes New, another row\'s sense, gloss notes and a partial merge as verdicts', () => {
+    const base = buildWith({});
+    const sid = (lid: string) => senseOf(base.links, lid)[0];
+    const out = buildWith({
+      'M6:L-2036:1': ['New', 'EN: light (of colours) | JA new: （色が）薄い | JA main: 若い'],
+      'M6:L-0432:1': ['M6:L-2036:1'],
+      'M5:L-0479+L-0644+L-1689': [`Merge ${sid('L-0644')} into ${sid('L-0479')}`],
+      'M7:L-1255+L-0703': ['Keep apart', 'not in common use'],
+    });
+    const made = out.senses.at(-1)!;
+    expect(made).toMatchObject({ 'Gloss (EN)': 'light (of colours)', 'Gloss (JA)': '（色が）薄い' });
+    expect(senseOf(out.links, 'L-2036')).toContain(made.ID);
+    expect(senseOf(out.links, 'L-0432')).toContain(made.ID);
+    expect(out.senses.find((s) => s.ID === sid('L-2036'))!['Gloss (JA)']).toBe('若い');
+    expect(senseOf(out.links, 'L-0644')).toEqual([sid('L-0479')]);
+    expect(senseOf(out.links, 'L-1689')).toEqual([sid('L-1689')]);
+    expect(out.senses.find((s) => s.ID === sid('L-0703'))!.Distinction).toBe('not in common use');
+  }, 120_000);
 
   it('verify accepts a faithful read-back and reports a changed cell', () => {
     const dir = mkdtempSync(join(tmpdir(), 'seed-r-'));

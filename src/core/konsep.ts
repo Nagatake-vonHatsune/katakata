@@ -224,7 +224,8 @@ export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor
 /**
  * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling and
  * Sebab & Kalau have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.
- * Warna & Saiz needs none since 9 Dec 2026: its four Level 2 pointers are on describing ms A2 (Sam, Journal 325).
+ * Warna & Saiz needs none since 9 Dec 2026: its four Level 2 pointers are on describing ms A2 (Sam, Journal 325), and its seven
+ * Level 1 parts on describing ms A1 since 11 Dec 2026 (Sam, Journal 359).
  */
 export const HUB_FALLBACK: Partial<Record<Hub, string[]>> = { banding: ['comparison'], sambung: ['linking'] };
 
