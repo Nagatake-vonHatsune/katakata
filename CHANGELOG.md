@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Sudah & Selalu gets an English side: Tenses & Frequency, `#/kala/en` (11 Dec 2026; Sam's plan that Kata-Kata becomes the beginner to elementary primer for Malay and English learners; a pull request).**
+  - Hub tabs «Bahasa Melayu / English»; six English parts (past, now, future with going to, perfect with already / just / yet / ever / never, how often, when) with the timeline and week-strip explorer, the five forms of the verb with the one in use lit, a verb chart and the frequency ladder (always ~100 %, usually ~80 %, sometimes ~40 %, rarely ~10 %, never 0 %; rough words never graded).
+  - Rounds of 8: read, pick, build and a one-word gap. Record `state.kala.en`, mistakes `kala:en:…`, the English parts on the progress report's Sudah & Selalu line.
+  - Hanashishou: the summary links the tenses Focus (pp_ps, plans), the lesson «Giving a project update» (target=en) and the talk «Introduce your company», with a back link to the part.
+  - Levels are estimates, marked «level not yet verified» until the English Grammar Profile check; Japanese meanings are drafts (`docs/review/kala-en-lines.csv`, `ja_review: pending`).
+  - Not changed: `content/concepts/` (pointers proposed in HANDOFF, rule 10), the ledger, `content/rules/`, Hanashishou.
+
 - **One word list for both apps: every card's gloss comes from its ledger row (11 Dec 2026; Sam: «we will have one central word reference list that is shared with the two», and «beg tangan» is handbag; Journal 372 to 374; a pull request).**
   - Check: `cardGlossProblems` in `tools/ledger/multilingual.mjs`, run by `content:check`: each live card's `gloss_en` and `gloss_ja` must be its ledger row's whole Meaning, one of its «; » («；») parts, or the gloss of one of the row's senses (a card on several rows passes when one fits). `liveCards` moved there from the check script. Two unit tests.
   - Reconciled: 15 cards on 12 rows differed (the earlier count of 54 was wrong). None disagreed in meaning, so they were merged the same way as the 44 notes: L-0576 jumpa «to find; to meet, see (someone)» / 見つける；会う; L-0058 orang «person; counter: people» / 人；〜人; L-1067 buah (and sense S-1071) «counter: … (lit. fruit; dua buah kereta)» / 〜台・〜軒・〜冊など（…）; L-0432 cerah JA 晴れ・明るい；（色が）明るい; L-0034 Abang / Kakak «… (friendly address, also for a waiter)», with S-0033 «older brother (also: a friendly way to call a waiter)» for the waiter card; S-0276 «very» (shared by sangat, amat, gila, sekali). Cards brought to their row: ms-c01-024, ms-c01-037, ms-c06-008, ms-c06-025, ms-c08-001, ms-c08-003, ms-c08-008, ms-c15-036 («box (noun)»), ms-d-lepak-mamak-12, ms-d-rumah-ruang-tamu-13.

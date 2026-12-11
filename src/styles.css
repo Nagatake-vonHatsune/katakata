@@ -1916,6 +1916,18 @@ button.nm-rel-cell { cursor: pointer; }
 .kala-stage { min-height: 120px; }
 .kala-slider { width: 100%; accent-color: var(--accent); min-height: 32px; }
 .kala-meaning { margin: 0; }
+/* English side of Sudah & Selalu (src/views/kala-en.ts). */
+.kala-lang-tabs { margin: 4px 0 2px; }
+.kala-chip-lvl { margin-left: 6px; font-size: 0.72rem; padding: 1px 8px; vertical-align: middle; }
+.kala-chip-unverified { border-style: dashed; color: var(--muted); }
+.kala-en-title { margin: 0; }
+.kala-en-verbs { display: block; overflow-x: auto; border-collapse: collapse; max-width: 100%; font-size: 0.85rem; }
+.kala-en-verbs th, .kala-en-verbs td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.kala-en-verbs th { color: var(--muted); font-weight: 700; }
+.kala-en-forms { margin: 0; overflow-wrap: anywhere; }
+.kala-en-form-on { color: var(--brand); }
+.kala-en-gap { margin: 0; font-size: 1.15rem; text-align: center; letter-spacing: 0.01em; }
+.kala-en-words .btn { font-size: 1.05rem; }
 .kala-note { background: var(--surface-2); border-radius: 10px; padding: 6px 10px; margin: 0; }
 .kala-approx { display: flex; flex-direction: column; gap: 4px; padding: 8px 12px; border-radius: 12px; border: 1.5px dashed var(--line); }
 .kala-approx p { margin: 0; }
