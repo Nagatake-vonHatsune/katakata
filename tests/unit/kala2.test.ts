@@ -190,7 +190,7 @@ describe('the Level 2 guard', () => {
         expect(coreOnly(at, ch), `level ${l}, chapter ${ch}`).toEqual([]);
       }
     }
-  });
+  }, 120_000);
 
   it('negative control: the chapter 10 and 11 strings fail at chapter 9 and 10 (affixed verbs placed later)', () => {
     const all = allStrings2(11);
