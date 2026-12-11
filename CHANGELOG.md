@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Fix: `tests/unit/kala2.test.ts` time limit (11 Dec 2026; Sam's OK, Journal 349; a pull request).** Test only, no app change. «each string also passes at its own chapter (9, 10 or 11) …» walks three levels and up to four chapters each, and took 30.96 s on CI at `5d6ec5c` against vitest's 30 s default, so the `check` job failed on main (581 of 582 passed; the same test passed on `201df16`). The test now has a 120 s limit, as the long guard tests in `sifat.test.ts` and `sambung.test.ts` do. Assertions unchanged.
+
 - **Fix: `tests/e2e/sifat.cjs` «the class run leaves the saved state as before» (10 Dec 2026; a pull request, Sam merges).** Test only, no app change. The teacher-view learner in that test was seeded with every record except `kala2`, which Sudah & Selalu Level 2 (`68b8928`, 9 Dec) added to `migrate()` and `defaultState()`. `beginClassRun()` and `endClassRun()` call `saveNow()` by design, so the first class run wrote the migrated copy of the same learner, adding `kala2: {}`; that was the whole diff (no learner data, no other key). The seed now has `kala2: {}`, like the other records; the assertion is unchanged. The other drills' class runs share the same `beginClassRun` / `endClassRun` in `src/core/state.ts` and write nothing more. Tests 582 unit (unchanged); e2e all twelve scripts pass.
 
 - **S2b follow-up: snapshot sync, Kelas cards for kerap and bil, S2b drill lines (10 Dec 2026, Sam's instructions, Journal 343 to 345; a pull request, Sam merges).**
