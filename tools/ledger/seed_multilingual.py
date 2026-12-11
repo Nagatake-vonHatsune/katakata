@@ -503,6 +503,18 @@ def extract(hs_dir):
 # ---------------------------------------------------------------------------------------------------------------
 
 
+# Ledger rows Sam retired after he reviewed the seed (11 Dec 2026: «set», «lupakan» and «fon» are not in everyday use). They are
+# seeded as live rows, so no S-, E-, J- or R- ID moves and his verdicts still apply; then their links get Status "Retired", and
+# so does a sense that only they link to (finish()). A row retired before the seed stays out of it (M8).
+RETIRED_AFTER_SEED = {"L-0703", "L-1689", "L-1841"}
+RETIRED_ON = "2026-12-11"
+
+
+def retired_row(r):
+    """True for a Retired ledger row that the seed leaves out (M8); not for the rows retired after the seed."""
+    return r["Review status"] == "Retired" and r["ID"] not in RETIRED_AFTER_SEED
+
+
 class Seed:
     def __init__(self, review=REVIEW):
         self.ledger_bytes = LEDGER.read_bytes()
@@ -584,10 +596,10 @@ class Seed:
                 concept_by_id[lid].append(cid)
         for lid in concept_by_id:
             r = self.by_lid[lid]
-            assert r["Review status"] != "Retired", lid
+            assert not retired_row(r), lid
         for r in self.ledger:
             lid = r["ID"]
-            if r["Review status"] == "Retired":  # M8
+            if retired_row(r):  # M8
                 continue
             forms = self.forms(r["Malay"])
             en_all, ja_all = en_parts(r["Meaning (EN)"]), None
@@ -627,14 +639,14 @@ class Seed:
                     self.link(lid, "sense", "exact", sid, from_form=f, evidence=f"ledger {lid} Meaning (EN/JA)")
         for lid, forms in M2.items():
             assert lid in self.sense_of_row, lid
-        two = [r["ID"] for r in self.ledger if " / " in r["Malay"] and r["Review status"] != "Retired"]
+        two = [r["ID"] for r in self.ledger if " / " in r["Malay"] and not retired_row(r)]
         self.two_form = two
 
     # -- register and variant links (Malay) ----------------------------------------------------------------------
     def find_form(self, form):
         hits = []
         for r in self.ledger:
-            if r["Review status"] == "Retired":
+            if retired_row(r):
                 continue
             fs = self.forms(r["Malay"])
             for f in fs:
@@ -730,7 +742,7 @@ class Seed:
         def nja(r):
             return re.sub(r"\s+", "", re.sub(r"（[^）]*）|\([^)]*\)", "", r["Meaning (JA)"]))
 
-        live = [r for r in self.ledger if r["Review status"] != "Retired" and r["ID"] not in M2]
+        live = [r for r in self.ledger if not retired_row(r) and r["ID"] not in M2]
         by_en, by_both = defaultdict(list), defaultdict(list)
         for r in live:
             by_en[nen(r)].append(r)
@@ -835,7 +847,7 @@ class Seed:
         self.m6_new = []
         for r in self.ledger:
             lid = r["ID"]
-            if r["Review status"] == "Retired" or lid in M2:
+            if retired_row(r) or lid in M2:
                 continue
             extra = []
             ens = en_parts(r["Meaning (EN)"])
@@ -1256,6 +1268,18 @@ class Seed:
         self.links = links
         for i, l in enumerate(self.links, 1):
             l["ID"] = f"R-{i:04d}"
+        gone = {lid for lid in RETIRED_AFTER_SEED if self.by_lid[lid]["Review status"] == "Retired"}
+        live_sense = set()
+        for l in self.links:
+            if gone & {l["From ID"], l["To ID"], l["Correct ID"]}:
+                l.update({"Status": "Retired", "Last changed": RETIRED_ON, "Changed by": "Claude (Sam's decision)"})
+            elif l["Type"] == "sense":
+                live_sense.add(l["To ID"])
+        for l in self.links:
+            if l["Status"] == "Retired" and l["Type"] == "sense" and l["To ID"] not in live_sense:
+                s = self.sense(l["To ID"])
+                s.update({"Status": "Retired", "Last changed": RETIRED_ON, "Changed by": "Claude (Sam's decision)"})
+                s["Sam's notes"] = "; ".join(x for x in (s["Sam's notes"], f"Retired with {l['From ID']} (Sam, 11 Dec 2026)") if x)
         for i, r in enumerate(self.review, 1):
             r[1] = str(i)
 
@@ -1366,7 +1390,8 @@ def report_md(seed, tables):
               f"(all same-English groups: {seed.counts_groups['same-EN groups']} / {seed.counts_groups['same-EN rows']} rows; design note 113 / 243): listed.",
               f"- M6: rows with several glosses seed from the first; the rest are listed as candidate senses.",
               f"- M7: {len(seed.m7)} standard / spoken pairs on separate rows (rules pairs): register link in the seed, merge proposed.",
-              f"- M8: {sum(1 for r in seed.ledger if r['Review status'] == 'Retired')} Retired rows: no sense.",
+              f"- M8: {sum(1 for r in seed.ledger if retired_row(r))} Retired rows: no sense"
+              f" ({len(RETIRED_AFTER_SEED)} more, retired after the seed, keep their senses with their links marked Retired).",
               f"- Concept tags: {tagged} senses carry at least one (function words only).", "",
               "## Rule pairs (`content/rules/stage-rules.json`, register_pairs)", "",
               "| Spoken | Standard | Standard row | Spoken row |", "|---|---|---|---|"]
@@ -1425,6 +1450,10 @@ def check_tables(tables, rules, concept_ids, ledger):
     has_sense = set()
     for r in tables["links"][1:]:
         rid, frm, ffm, typ, fit, to, tfm, trap, correct = r[:9]
+        if r[12] == "Retired":  # a link of a row retired after the seed (RETIRED_AFTER_SEED): it must name one
+            if not ({frm, to, correct} & RETIRED_AFTER_SEED & retired):
+                problems.append(f"{rid}: Retired link names no row retired after the seed")
+            continue
         if typ not in LINK_TYPES or fit not in LINK_TYPES[typ]:
             problems.append(f"{rid}: type/fit {typ}/{fit} not in the enums")
         for x in (frm, to, correct):

@@ -56,8 +56,10 @@ describe('⚡ content', () => {
   it('every ⚡ pack: sequential card IDs, 4 to 6 frames with decoys that are no tile, 8 to 14 lines with 3 to 5 reply steps', () => {
     for (const x of content.stretch) {
       const n = String(x.chapter).padStart(2, '0');
-      // Sequential, except for a retired ⚡ ID (its row became core; the number is never reused, so the card after it keeps its ID): ms-x04-012 (S2b, 10 Dec 2026).
-      const retired = Object.keys(MOVED_CARDS).filter((id) => id.startsWith(`ms-x${n}-`));
+      // Sequential, except for a retired ⚡ ID (the number is never reused, so the card after it keeps its ID): ms-x03-023 (B3), ms-x04-012
+      // (S2b, 10 Dec 2026: its row became core), ms-x12-005 (11 Dec 2026: «lupakan» retired, Sam). RETIRED_IDS of the Jambatan importer lists them.
+      const importer = readFileSync(join(root, 'tools/import_hanashishou_bridge.py'), 'utf8');
+      const retired = [...importer.matchAll(/"(ms-x\d\d-\d{3})"/g)].map((m) => m[1]).filter((id) => id.startsWith(`ms-x${n}-`));
       const want = Array.from({ length: x.cards.length + retired.length }, (_, i) => `ms-x${n}-${String(i + 1).padStart(3, '0')}`).filter((id) => !retired.includes(id));
       expect(x.cards.map((c) => c.id), x.id).toEqual(want);
       expect(x.frames.length, x.id).toBeGreaterThanOrEqual(4);
@@ -699,7 +701,7 @@ describe("Build B3 (Sam's answers of 17 Nov 2026)", () => {
 
   it('adds placement batch 2 to Jambatan: every new Jambatan row has one card in the scene its place names; «bisnes» is paired with «perniagaan»', () => {
     const rows = ledger.split('\n').filter((l) => /^L-(18[2-9]\d|181[7-9]|19\d\d|20\d\d),/.test(l) && /,Jambatan · /.test(l));
-    expect(rows.length).toBe(211);
+    expect(rows.length).toBe(210); // 211 until L-1841 «fon» was retired (Sam, 11 Dec 2026)
     for (const r of rows) {
       const id = r.match(/,(ms-j-[a-z-]+-\d+),Jambatan · ([^,]+),/)!;
       expect(id, r.slice(0, 40)).toBeTruthy();
