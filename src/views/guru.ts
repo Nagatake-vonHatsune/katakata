@@ -9,7 +9,16 @@ import { content } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
 import {
+  chapterPrintKinds,
+  chapterPrintSpec,
+  defaultPrintKind,
   guruSequence,
+  parseStagePrint,
+  stagePrintKinds,
+  stagePrintSpec,
+  type PrintKind,
+  type PrintSpec,
+  type StagePrintKind,
   loadGuruIndex,
   loadChapter,
   loadStage,
@@ -272,7 +281,7 @@ function listeningSection(g: GuruChapter): HTMLElement[] {
 
 function readingSection(g: GuruChapter): HTMLElement[] {
   const writeList = (ts: Array<{ task: GText; lines?: number; model: string }>) =>
-    h('ol', { class: 'guru-items' }, ts.map((w) => h('li', null, txt(w.task, 'span'), h('span', { class: 'guru-ans', hidden: !view.answers }, ' → ', ms(w.model)))));
+    h('ol', { class: 'guru-items' }, ts.map((w) => h('li', { 'data-lines': String(w.lines ?? 2) }, txt(w.task, 'span'), h('span', { class: 'guru-ans', hidden: !view.answers }, ' → ', ms(w.model)))));
   return [
     ...(g.reading ?? []).map((r) =>
       item(
@@ -559,7 +568,7 @@ function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], g: G
     h(
       'div',
       { class: 'screen guru guru-page', 'data-chapter': String(g.chapter), 'data-section': section },
-      header(`📘 ${t('common.chapter', { n: g.chapter })} · ${ch?.title.ms ?? ''}`, () => nav.go('guru'), [langBtn]),
+      header(`📘 ${t('common.chapter', { n: g.chapter })} · ${ch?.title.ms ?? ''}`, () => nav.go('guru'), [printBtn(nav, `guru/${g.chapter}/print/${defaultPrintKind(section)}`, `guru/${g.chapter}/${section}`), langBtn]),
       h(
         'section',
         { class: 'guru-intro card-box' },
@@ -769,7 +778,7 @@ function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], c: Gur
     h(
       'div',
       { class: 'screen guru guru-page guru-stage-page', 'data-stage': String(c.stage), 'data-section': section },
-      header(`📋 ${pick(c.title, lang)}`, () => nav.go('guru'), [langBtn]),
+      header(`📋 ${pick(c.title, lang)}`, () => nav.go('guru'), [printBtn(nav, `guru/${c.id}/print/${section === 'scripts' ? 'scripts' : section === 'review' ? 'review' : 'test'}`, `guru/${c.id}/${section}`), langBtn]),
       h(
         'section',
         { class: 'guru-intro card-box' },
@@ -818,6 +827,197 @@ function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], c: Gur
   } else if (view.focus === -2) {
     setFocus(root.querySelectorAll('.guru-item').length - 1);
   }
+}
+
+// ---------------------------------------------------------------- print export (Sam, 11 Dec 2026)
+// #/guru/N/print/<kind> and #/guru/stageN/print/<kind>[-a|-b]: a paper-like preview of one printout and a Print button that
+// opens the browser's own print sheet (A4 portrait; on a phone the same sheet saves a PDF). Nothing is fetched or saved: the
+// printout is the screen's own renderers with the answers set for the kind, then tidied for paper (learner copies lose every
+// answer, key, script, teacher note and link; teacher copies print the answers and the scripts open).
+
+/** Where the print screen's back button returns to (the section the Print button was pressed on). */
+let printBack: string | null = null;
+
+function printBtn(nav: GuruNav, route: string, from: string): HTMLElement {
+  const b = button('🖨', () => {
+    printBack = from;
+    nav.go(route);
+  }, 'btn guru-print-btn');
+  b.setAttribute('aria-label', t('guru.print'));
+  b.title = t('guru.print');
+  return b;
+}
+
+/** Render with the answers set for this printout (the renderers read `view.answers`), then restore the screen's own setting. */
+function withAnswers<T>(on: boolean, f: () => T): T {
+  const keep = view.answers;
+  view.answers = on;
+  try {
+    return f();
+  } finally {
+    view.answers = keep;
+  }
+}
+
+/** Blank writing lines for a learner copy. */
+const blankLines = (n: number) => h('div', { class: 'gp-lines', 'aria-hidden': 'true' }, Array.from({ length: n }, () => h('span', { class: 'gp-line' })));
+
+/** Make rendered Guru items fit for paper. */
+function tidyForPaper(doc: HTMLElement, spec: PrintSpec<unknown>): void {
+  doc.querySelectorAll('a.guru-drill').forEach((el) => el.remove());
+  doc.querySelectorAll('button').forEach((b) => b.replaceWith(h('span', { class: 'gp-ref' }, b.textContent ?? '')));
+  doc.querySelectorAll<HTMLElement>('.guru-item').forEach((el) => {
+    el.removeAttribute('tabindex');
+    el.removeAttribute('id');
+  });
+  if (spec.learner) {
+    doc.querySelectorAll('.guru-key, .guru-ans, .guru-script, .guru-meta, [hidden]').forEach((el) => el.remove());
+    // a short line after each test question, the asked number of lines under a writing task
+    doc.querySelectorAll('.guru-test > li').forEach((li) => li.append(blankLines(li.querySelector('.guru-card-tasks') ? 0 : 1)));
+    doc.querySelectorAll<HTMLElement>('li[data-lines]').forEach((li) => li.append(blankLines(Math.max(1, Math.min(8, Number(li.dataset.lines) || 2)))));
+  } else {
+    doc.querySelectorAll<HTMLElement>('[hidden]').forEach((el) => (el.hidden = false));
+    doc.querySelectorAll('details.guru-script').forEach((d) => {
+      if (!spec.scripts) return d.remove();
+      const summary = d.querySelector('summary');
+      const div = h('div', { class: 'guru-script gp-script' }, h('h4', null, summary?.textContent ?? t('guru.script')));
+      [...d.childNodes].filter((n) => n !== summary).forEach((n) => div.append(n));
+      d.replaceWith(div);
+    });
+  }
+}
+
+function printHead(title: string, sub: string, spec: PrintSpec<unknown>, note: HTMLElement | null): HTMLElement {
+  return h(
+    'header',
+    { class: 'gp-head' },
+    h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t(spec.learner ? 'guru.print_learner_copy' : 'guru.print_teacher_copy')),
+    h('h1', { class: 'gp-title' }, title),
+    h('p', { class: 'gp-sub' }, sub),
+    spec.learner
+      ? h(
+          'div',
+          { class: 'gp-name' },
+          ['guru.print_name', 'guru.print_class', 'guru.print_date'].map((k) => h('span', { class: 'gp-field' }, t(k), h('span', { class: 'gp-fill' }))),
+        )
+      : note,
+  );
+}
+
+function printControls<K extends string>(kinds: readonly K[], at: K, label: (k: K) => string, goKind: (k: K) => void, extra: HTMLElement | null): HTMLElement {
+  return h(
+    'section',
+    { class: 'guru-print-controls card-box' },
+    h(
+      'div',
+      { class: 'seg guru-seg gp-kinds', role: 'radiogroup', 'aria-label': t('guru.print_what') },
+      kinds.map((k) =>
+        h('button', { class: 'seg-btn' + (k === at ? ' on' : ''), type: 'button', role: 'radio', 'aria-checked': String(k === at), 'data-kind': k, onclick: () => goKind(k) }, label(k)),
+      ),
+    ),
+    extra,
+    h('p', { class: 'muted small gp-hint' }, t(`guru.print_hint.${at}`)),
+    h('div', { class: 'row gp-go' }, button(t('guru.print_go'), () => window.print(), 'btn btn-primary gp-print'), h('span', { class: 'muted small' }, t('guru.print_help'))),
+  );
+}
+
+function printFrame(root: HTMLElement, nav: GuruNav, back: string, title: string, controls: HTMLElement, doc: HTMLElement): void {
+  const lang = readLang();
+  const langBtn = button(lang === 'ja' ? 'EN' : '日本語', () => toggleLang(), 'btn guru-lang');
+  langBtn.setAttribute('aria-label', t('guru.reading_lang'));
+  mount(
+    root,
+    h(
+      'div',
+      { class: 'screen guru guru-print-screen' },
+      h('div', { class: 'guru-print-bar' }, header(`🖨 ${title}`, () => nav.go(printBack && (printBack === back || printBack.startsWith(back + '/')) ? printBack : back), [langBtn]), controls),
+      doc,
+    ),
+  );
+  measureStrip();
+  window.scrollTo(0, 0);
+}
+
+const sectionHead = (label: string, i: number, newPage: boolean) => h('h2', { class: 'gp-sec-title' + (i > 0 && newPage ? ' gp-newpage' : '') }, label);
+
+function chapterPrintScreen(root: HTMLElement, nav: GuruNav, g: GuruChapter, kind: PrintKind): void {
+  const spec = chapterPrintSpec(g, kind);
+  const ch = content.chapters.find((c) => c.chapter === g.chapter);
+  const where = `${t('common.chapter', { n: g.chapter })} · ${ch?.title.ms ?? ''}`;
+  const noop = () => undefined;
+  const body = withAnswers(spec.answers, () =>
+    spec.sections.flatMap((s, i) => [
+      // a test paper and the plan start on their own page in the full copy; the rest runs on
+      sectionHead(t(`guru.sec.${s}`), i, kind === 'all' && (s === 'test' || s === 'culture')),
+      ...RENDER[s](g, noop),
+    ]),
+  );
+  const doc = h(
+    'article',
+    { class: 'guru-print-doc', 'data-kind': kind, 'data-chapter': String(g.chapter), lang: readLang() },
+    printHead(where, t(`guru.print_kind.${kind}`), spec, kind === 'plan' || kind === 'all' ? h('div', { class: 'gp-links' }, h('p', { class: 'guru-goal' }, '🎯 ', txt(g.goal, 'span')), linksBox(g.chapter)) : null),
+    body,
+    h('footer', { class: 'gp-foot muted small' }, where, ' · ', t(`guru.print_kind.${kind}`), !spec.learner && g.ja_review === 'pending' ? ` · ${t('guru.ja_draft')}` : ''),
+  );
+  tidyForPaper(doc, spec);
+  printFrame(
+    root,
+    nav,
+    `guru/${g.chapter}`,
+    t('guru.print_title', { where: t('common.chapter', { n: g.chapter }) }),
+    printControls(chapterPrintKinds(g), kind, (k) => t(`guru.print_kind.${k}`), (k) => nav.go(`guru/${g.chapter}/print/${k}`), null),
+    doc,
+  );
+}
+
+function stagePrintScreen(root: HTMLElement, nav: GuruNav, c: GuruStage, kind: StagePrintKind, version: string | null): void {
+  const spec = stagePrintSpec(c, kind);
+  const where = pick(c.title, readLang());
+  const versions = c.test.versions.map((v) => v.id);
+  const byVersion = kind === 'test' || kind === 'key' || kind === 'scripts';
+  const route = (k: StagePrintKind, v: string | null) => `guru/${c.id}/print/${k}${v ? '-' + v.toLowerCase() : ''}`;
+  const body = withAnswers(spec.answers, () =>
+    spec.sections.flatMap((s, i) => {
+      let items = STAGE_RENDER[s](c);
+      // one version only: drop the other version's papers and scripts; a learner paper leaves out the overview (pass marks)
+      if (byVersion && version) items = items.filter((el) => !/^(?:scripts-)?([a-z])(?:-|$)/.test(el.dataset.id ?? '') || el.dataset.id?.replace(/^scripts-/, '').startsWith(version.toLowerCase()));
+      if (spec.learner) items = items.filter((el) => el.dataset.id !== 'test-overview');
+      // every test paper starts on a new page
+      if (s === 'test') items.forEach((el) => /^[a-z]-/.test(el.dataset.id ?? '') && el.classList.add('gp-paper'));
+      return [sectionHead(t(`guru.stage_sec.${s}`, { cefr: c.test.cefr }), i, kind === 'all'), ...items];
+    }),
+  );
+  const sub = `${t(`guru.print_kind.${kind}`)}${byVersion ? ' · ' + (version ? t('guru.stage_version', { v: version }) : t('guru.print_both')) : ''}`;
+  const doc = h(
+    'article',
+    { class: 'guru-print-doc', 'data-kind': kind, 'data-stage': String(c.stage), 'data-version': version ?? 'both', lang: readLang() },
+    printHead(where, sub, spec, h('p', { class: 'guru-goal' }, '🎯 ', txt(c.goal, 'span'))),
+    body,
+    h('footer', { class: 'gp-foot muted small' }, where, ' · ', sub, !spec.learner && c.ja_review === 'pending' ? ` · ${t('guru.ja_draft')}` : ''),
+  );
+  tidyForPaper(doc, spec);
+  const vSeg =
+    byVersion && versions.length > 1
+      ? h(
+          'div',
+          { class: 'seg guru-seg gp-versions', role: 'radiogroup', 'aria-label': t('guru.print_version') },
+          [null, ...versions].map((v) =>
+            h(
+              'button',
+              { class: 'seg-btn' + (v === version ? ' on' : ''), type: 'button', role: 'radio', 'aria-checked': String(v === version), 'data-version': v ?? 'both', onclick: () => nav.go(route(kind, v)) },
+              v ? t('guru.stage_version', { v }) : t('guru.print_both'),
+            ),
+          ),
+        )
+      : null;
+  printFrame(
+    root,
+    nav,
+    `guru/${c.id}`,
+    t('guru.print_title', { where: t('guru.stage_label', { n: c.stage }) }),
+    printControls(stagePrintKinds(c), kind, (k) => t(`guru.print_kind.${k}`), (k) => nav.go(route(k, k === 'test' || k === 'key' || k === 'scripts' ? version : null)), vSeg),
+    doc,
+  );
 }
 
 /** Keys and a presenter clicker on the Guru chapter screen (installed once; acts only while a Guru page is shown). */
@@ -873,6 +1073,10 @@ export function renderGuru(root: HTMLElement, nav: GuruNav, arg?: string, sectio
       if (/^stage\d+$/.test(arg)) {
         const st = stage;
         if (!st) return nav.go('guru');
+        if (section === 'print') {
+          const p = parseStagePrint(focusId, st) ?? { kind: stagePrintKinds(st)[0] ?? 'all', version: null };
+          return stagePrintScreen(root, nav, st, p.kind, p.version);
+        }
         const secs = stageSectionsOf(st);
         const sec = secs.includes(section as StageSection) ? (section as StageSection) : secs[0];
         if (view.focus !== -2) view.focus = -1;
@@ -880,6 +1084,11 @@ export function renderGuru(root: HTMLElement, nav: GuruNav, arg?: string, sectio
       }
       const g = chap;
       if (!g) return nav.go('guru');
+      if (section === 'print') {
+        const kinds = chapterPrintKinds(g);
+        const k = kinds.includes(focusId as PrintKind) ? (focusId as PrintKind) : kinds[0] ?? 'all';
+        return chapterPrintScreen(root, nav, g, k);
+      }
       const secs = sectionsOf(g);
       const s = secs.includes(section as GuruSection) ? (section as GuruSection) : secs[0];
       if (view.focus !== -2) view.focus = -1;

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Guru print export: lesson plans, handouts and tests print as A4 class handouts (11 Dec 2026; Sam asked for it on 11 Dec; a pull request).**
+  - A 🖨 button in the top bar of every Guru chapter and stage screen opens a print screen with the printout that fits the section (the plan → lesson plan, the test → test paper, any other section → class handout). Chapter printouts: Lesson plan, Class handout, Test paper, Answers and scripts, Full teacher copy (review chapter 18 has no handout). Stage printouts: Stage review (Stage 1), Test paper, Listening scripts, Answers and scripts, Full teacher copy, each test, script or key for version A, B or both.
+  - Learner copies carry no answer, key, script, timing, drill link or button, and have name, class and date lines and writing lines under the test questions and writing tasks. Teacher copies print the answers and the listening scripts open. Each stage test paper starts a new page.
+  - The preview is white paper in every theme; in print only the printout shows. A4 portrait through the browser's own print sheet, which also saves a PDF on a phone or PC. Offline, nothing saved, no learner data read.
+  - Routes `#/guru/N/print/<kind>` and `#/guru/stageN/print/<kind>[-a|-b]`; `chapterPrintSpec`, `stagePrintSpec`, `parseStagePrint` in `src/core/guru.ts` (unit tests in `tests/unit/guru.test.ts`); new e2e `tests/e2e/guru-print.cjs`, also in `.github/workflows/e2e.yml`. Strings in English, Japanese and Malay.
+  - Not changed: Guru content, `content/rules/`, `content/concepts/`, no ledger rows.
 - **Sudah & Selalu gets an English side: Tenses & Frequency, `#/kala/en` (11 Dec 2026; Sam's plan that Kata-Kata becomes the beginner to elementary primer for Malay and English learners; a pull request).**
   - Hub tabs «Bahasa Melayu / English»; six English parts (past, now, future with going to, perfect with already / just / yet / ever / never, how often, when) with the timeline and week-strip explorer, the five forms of the verb with the one in use lit, a verb chart and the frequency ladder (always ~100 %, usually ~80 %, sometimes ~40 %, rarely ~10 %, never 0 %; rough words never graded).
   - Rounds of 8: read, pick, build and a one-word gap. Record `state.kala.en`, mistakes `kala:en:…`, the English parts on the progress report's Sudah & Selalu line.

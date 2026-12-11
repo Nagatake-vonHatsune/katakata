@@ -164,6 +164,72 @@ export function sectionsOf(g: GuruChapter): GuruSection[] {
   return GURU_SECTIONS.filter((s) => has[s]);
 }
 
+/**
+ * Print export (Sam, 11 Dec 2026): what each printout holds. A learner printout (handout, test paper, stage review) has no
+ * answers, no teacher keys, no listening scripts and name and date lines; a teacher printout shows the answers and the
+ * scripts. The print screen is #/guru/N/print/<kind> and #/guru/stageN/print/<kind>[-a|-b] (a stage test or key can be one
+ * version only). A4 portrait, offline, through the browser's own print sheet (which can also save a PDF).
+ */
+export const PRINT_KINDS = ['plan', 'handout', 'test', 'key', 'all'] as const;
+export type PrintKind = (typeof PRINT_KINDS)[number];
+export interface PrintSpec<S> {
+  sections: S[];
+  /** for learners: answers, keys, scripts, teacher meta and drill links are left out */
+  learner: boolean;
+  /** answers and keys shown (teacher printouts) */
+  answers: boolean;
+  /** listening scripts printed open */
+  scripts: boolean;
+}
+
+const CHAPTER_PRINT: Record<PrintKind, { sections: GuruSection[] | 'all'; learner: boolean }> = {
+  plan: { sections: ['plan'], learner: false },
+  handout: { sections: ['grammar', 'words', 'drills', 'conversation', 'listening', 'reading', 'tasks', 'skills'], learner: true },
+  test: { sections: ['test'], learner: true },
+  key: { sections: ['drills', 'conversation', 'listening', 'reading', 'tasks', 'test'], learner: false },
+  all: { sections: 'all', learner: false },
+};
+
+/** The printouts a chapter offers (those with something to print). */
+export function chapterPrintKinds(g: GuruChapter): PrintKind[] {
+  return PRINT_KINDS.filter((k) => chapterPrintSpec(g, k).sections.length > 0);
+}
+
+export function chapterPrintSpec(g: GuruChapter, kind: PrintKind): PrintSpec<GuruSection> {
+  const has = sectionsOf(g);
+  const c = CHAPTER_PRINT[kind];
+  const sections = c.sections === 'all' ? has : has.filter((s) => (c.sections as GuruSection[]).includes(s));
+  return { sections, learner: c.learner, answers: !c.learner, scripts: !c.learner && kind !== 'plan' };
+}
+
+/** The printout the Print button opens from a section: the lesson plan from the plan, the test paper from the test. */
+export function defaultPrintKind(section: string | undefined): PrintKind {
+  return section === 'plan' || section === 'fast' ? 'plan' : section === 'test' ? 'test' : 'handout';
+}
+
+export const STAGE_PRINT_KINDS = ['review', 'test', 'scripts', 'key', 'all'] as const;
+export type StagePrintKind = (typeof STAGE_PRINT_KINDS)[number];
+
+export function stagePrintKinds(s: GuruStage): StagePrintKind[] {
+  return STAGE_PRINT_KINDS.filter((k) => stagePrintSpec(s, k).sections.length > 0);
+}
+
+export function stagePrintSpec(s: GuruStage, kind: StagePrintKind): PrintSpec<StageSection> {
+  const has = stageSectionsOf(s);
+  const want: Record<StagePrintKind, StageSection[]> = { review: ['review'], test: ['test'], scripts: ['scripts'], key: ['test', 'scripts'], all: has };
+  const learner = kind === 'review' || kind === 'test';
+  return { sections: has.filter((x) => want[kind].includes(x)), learner, answers: !learner, scripts: kind === 'scripts' || kind === 'key' || kind === 'all' };
+}
+
+/** «test-a» → test, version A; «key» → key, both versions; anything unknown → null. */
+export function parseStagePrint(arg: string | undefined, s: GuruStage): { kind: StagePrintKind; version: string | null } | null {
+  const m = /^([a-z]+)(?:-([a-z]))?$/.exec(arg ?? '');
+  if (!m || !(STAGE_PRINT_KINDS as readonly string[]).includes(m[1])) return null;
+  const version = m[2] ? m[2].toUpperCase() : null;
+  if (version && !s.test.versions.some((v) => v.id === version)) return null;
+  return { kind: m[1] as StagePrintKind, version };
+}
+
 /** The section a component ID belongs to (plan steps link to components). */
 export function sectionOfComponent(g: GuruChapter, id: string): GuruSection | null {
   if (g.opener?.id === id) return 'plan';

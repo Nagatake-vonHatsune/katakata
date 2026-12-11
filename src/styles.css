@@ -3509,6 +3509,203 @@ body[data-class-run] .teacher-strip {
   }
 }
 
+/* Guru print export (Sam, 11 Dec 2026; src/views/guru.ts, #/guru/N/print/<kind>): a paper-like preview on screen in every theme
+   (the printout is always black on white), A4 portrait on paper. Learner copies carry name, class and date lines and blank
+   writing lines; every stage test paper starts on a new page. On paper only the printout shows. */
+.guru-print-btn {
+  flex: 0 0 auto;
+}
+.guru-print-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.gp-kinds,
+.gp-versions {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+.gp-go {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.guru-print-doc {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f2f2f2;
+  --text: #111111;
+  --muted: #4a4a4a;
+  --line: #b9b9b9;
+  --brand: #1f4d38;
+  --brand-ink: #ffffff;
+  --brand-soft: #e6efe9;
+  --accent: #6b3f1d;
+  --ok: #1f4d38;
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 18px 20px 24px;
+  background: #ffffff;
+  color: #111111;
+  border: 1.5px solid #d0d0d0;
+  border-radius: 6px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  font-size: 1rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.guru-print-doc .card-box {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+.guru-print-doc .guru-item {
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--line);
+  gap: 6px;
+}
+.guru-print-doc .gp-sec-title + .guru-item {
+  border-top: 0;
+}
+.gp-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #111111;
+  margin-bottom: 6px;
+}
+.gp-brand {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+.gp-title {
+  margin: 0;
+  font-size: 1.35rem;
+}
+.gp-sub {
+  margin: 0;
+  font-weight: 700;
+}
+.gp-name {
+  display: grid;
+  grid-template-columns: 3fr 1.3fr 1.6fr;
+  gap: 6px 16px;
+  margin-top: 10px;
+}
+.gp-field {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  white-space: nowrap;
+}
+.gp-fill {
+  flex: 1;
+  min-width: 2rem;
+  border-bottom: 1px solid #111111;
+  height: 1.1em;
+}
+.gp-links {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.gp-sec-title {
+  margin: 16px 0 2px;
+  font-size: 1.1rem;
+  padding: 3px 8px;
+  background: var(--surface-2);
+  border-left: 4px solid var(--brand);
+}
+.gp-lines {
+  display: flex;
+  flex-direction: column;
+}
+.gp-line {
+  display: block;
+  height: 1.9em;
+  border-bottom: 1px solid #8a8a8a;
+}
+.gp-ref {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+.gp-script h4 {
+  margin: 6px 0 4px;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+.gp-foot {
+  margin-top: 16px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+:root[data-teacher] .guru-print-doc {
+  font-size: 0.85rem;
+}
+@page {
+  size: A4 portrait;
+  margin: 14mm 13mm 15mm;
+}
+@media print {
+  :root,
+  :root[data-teacher],
+  :root[data-teacher][data-text] {
+    font-size: 10.5pt !important;
+  }
+  html,
+  body,
+  .app {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .guru-print-bar {
+    display: none !important;
+  }
+  :root .screen.guru-print-screen {
+    max-width: none;
+    margin: 0;
+    padding: 0 !important;
+  }
+  .guru-print-doc {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 1rem;
+  }
+  .guru-print-doc h1,
+  .guru-print-doc h2,
+  .guru-print-doc h3,
+  .guru-print-doc h4,
+  .guru-print-doc .guru-item-head {
+    break-after: avoid;
+  }
+  .guru-print-doc li,
+  .guru-print-doc tr,
+  .guru-print-doc .guru-role,
+  .guru-print-doc .guru-frame,
+  .guru-print-doc .guru-passage,
+  .guru-print-doc .gp-name {
+    break-inside: avoid;
+  }
+  .guru-print-doc .gp-newpage,
+  .guru-print-doc .gp-paper ~ .gp-paper {
+    break-before: page;
+  }
+  .guru-print-doc .gm,
+  .guru-print-doc .guru-ans {
+    color: #111111;
+  }
+}
+
 /* Concept ladders (src/views/konsep.ts): the list, one block per language, rungs A1 to C1, the hub «See the whole ladder» line. Theme variables only. */
 .konsep-item .li-title { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .konsep-draft { background: var(--surface-2); color: var(--muted); }
