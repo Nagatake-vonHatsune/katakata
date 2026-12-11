@@ -819,7 +819,8 @@ def ch17(b):
         ("L-0689", "To invite someone along, informally: Saya ajak encik. Compare jom (Ch2) and jemput (Dunia, Ch9): the tone differs; they are not the same word in short form.", {}),
         ("L-0828", "To be willing, glad to (polite). We use it to ask the other person, not about ourselves: Sudikah encik datang?", {}),
         ("L-0656", "Free, not busy: Hari Sabtu saya tidak lapang.", {}),
-        ("L-1255", "To agree. The standard form; the spoken partner is «set!» (below). Learn it as a whole word.", {}),
+        # Sam, 11 Dec 2026: «Set!» is not common parlance (L-0703 Retired), so setuju has no spoken partner here.
+        ("L-1255", "To agree. Learn it as a whole word. On its own, «Setuju!» means Agreed!", {}),
         ("L-1256", "meN- + tolak (Ch9). The t drops: menolak. A new sense of tolak (push): to decline, to refuse. Saya segan untuk menolak jemputan puan.", {}),
         ("L-1257", "cadang + -an: a suggestion. Itu cadangan yang bagus.", {}),
         ("L-1258", "Hesitant, shy about doing something: Saya segan untuk menolak jemputan puan.", {}),
@@ -857,7 +858,7 @@ def ch17(b):
          "Unfortunately I'm not free. Another time, then?"),
         ("ms-c17-f03", "Bagaimana kalau ___?", "Bagaimana kalau hari Jumaat?", "How about Friday?"),
         ("ms-c17-f04", "___! Hari Jumaat, pukul tujuh.", "Setuju! Hari Jumaat, pukul tujuh.",
-         "Agreed! Friday at seven. (Spoken: Set!)"),
+         "Agreed! Friday at seven."),
         ("ms-c17-f05", "Tidak mengapa. ___.", "Tidak mengapa. Kita cuba lain kali.",
          "It's all right. We'll try another time. (Spoken: Takpe.)"),
         ("ms-c17-f06", "Jom makan kat ___ ni!", "Jom makan kat kafe ni!",
@@ -894,7 +895,7 @@ def ch17(b):
         ("Tanaka", "Ada kedai mamak dekat pejabat?", "Is there a mamak stall near the office?"),
         ("Cik Mei Ling", "Ada, kedai mamak kat depan pejabat tu. Dekat sahaja.", "Yes, the mamak stall in front of the office. It's very close."),
         ("Tanaka", "Setuju! Mari kita pergi.", "Agreed! Let's go."),
-        ("Cik Mei Ling", "Set!", "Deal!"),
+        ("Cik Mei Ling", "Jom!", "Let's go!"),  # was «Set!» (Sam, 11 Dec 2026: not common parlance)
     ]
     for i, (speaker, ms, en) in enumerate(lines, 1):
         b.ks.append([f"ms-c17-s{i:02d}", 17, title, speaker, ms, en])
@@ -958,7 +959,7 @@ def ch18(b):
         ("Cik Mei Ling", "Terima kasih, Puan Aini. Sayangnya hari Sabtu saya tidak lapang.", "Thank you, Puan Aini. Unfortunately I'm not free on Saturday."),
         ("Puan Aini", "Tidak mengapa. Bagaimana kalau hari Ahad?", "That's all right. How about Sunday?"),
         ("Cik Mei Ling", "Boleh. Hari Ahad saya lapang.", "Yes. I'm free on Sunday."),
-        ("Puan Aini", "Set! Hari Ahad, pukul tujuh.", "Deal! Sunday at seven."),
+        ("Puan Aini", "Setuju! Hari Ahad, pukul tujuh.", "Agreed! Sunday at seven."),  # was «Set!» (Sam, 11 Dec 2026)
         ("Cik Mei Ling", "Baik. Jumpa kat pejabat dulu, ya?", "Okay. Let's meet at the office first, shall we?"),
     ]
     for i, (speaker, ms, en) in enumerate(lines, 1):
@@ -1120,6 +1121,12 @@ def s2b_cards(b):
         b.add_kelas(ch, lid, note=note)
 
 
+def sam_1211(b):
+    """Sam, 11 Dec 2026 (seed review): L-0703 «set» is Retired («Set!» is not common parlance; «Setuju» or «OK» is said). Its
+    class card goes; its schedule moves to setuju (src/core/state.ts MOVED_CARDS), and the ID is never reused."""
+    b.remove_kelas("ms-c17-016")
+
+
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}
 
 
@@ -1141,6 +1148,7 @@ def main():
         nombor_followups(b)
         sam_notes_1117(b)
         s2b_cards(b)
+        sam_1211(b)
     marked = b.mark_seen_twins()
     built = min(a.through, max(CHAPTERS))
     b.wb["README"]["A1"] = (

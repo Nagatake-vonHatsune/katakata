@@ -82,7 +82,8 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
   it('numbers every tab from 0001 without gaps, changed by «Claude (seed)», and leaves TSL, TOEIC topic and EVP blank', () => {
     for (const [rows, p] of [[senses, 'S-'], [english, 'E-'], [japanese, 'J-'], [links, 'R-']] as const) {
       rows.forEach((r, i) => expect(r.ID).toBe(`${p}${String(i + 1).padStart(4, '0')}`));
-      for (const r of rows) expect(r['Changed by']).toBe('Claude (seed)');
+      // Rows retired after the seed (Sam, 11 Dec 2026) were changed on his decision.
+      for (const r of rows) expect(r['Changed by']).toBe(r.Status === 'Retired' ? "Claude (Sam's decision)" : 'Claude (seed)');
     }
     for (const r of english) {
       expect([r.TSL, r['TOEIC topic'], r['EVP level'], r['EVP checked']]).toEqual(['', '', '', '']);
@@ -103,7 +104,7 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
   it('resolves every Links ID within the seed (or to a live ledger row)', () => {
     const ids = new Set([...senses, ...english, ...japanese, ...links].map((r) => r.ID));
     const live = new Set(ledger.filter((r) => r['Review status'] !== 'Retired').map((r) => r.ID));
-    for (const l of links) {
+    for (const l of links.filter((l) => l.Status !== 'Retired')) {
       for (const k of ['From ID', 'To ID', 'Correct ID']) {
         const v = l[k];
         if (!v) continue;
@@ -115,14 +116,22 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
     for (const l of links.filter((l) => l.Type === 'sense')) expect(byId.get(l['To ID'])!.Status, l.ID).not.toBe('Merged');
   });
 
-  it('gives every live ledger row and every English and Japanese row a sense link, and no Retired L- row a sense', () => {
-    const withSense = new Set(links.filter((l) => l.Type === 'sense').map((l) => l['From ID']));
+  it('gives every live ledger row and every English and Japanese row a sense link, and no Retired L- row a live link', () => {
+    const live = links.filter((l) => l.Status !== 'Retired');
+    const withSense = new Set(live.filter((l) => l.Type === 'sense').map((l) => l['From ID']));
+    // Retired after the seed (Sam, 11 Dec 2026): set, lupakan, fon keep their senses (no ID moves); their links are Retired.
+    const after = ['L-0703', 'L-1689', 'L-1841'];
     const retired = ledger.filter((r) => r['Review status'] === 'Retired').map((r) => r.ID);
-    expect(retired).toHaveLength(7); // L-2040 kotak retired 9 Dec (merged into L-0359)
+    expect(retired).toHaveLength(10); // L-2040 kotak retired 9 Dec (merged into L-0359); the three above on 11 Dec
     for (const r of ledger) expect(withSense.has(r.ID), r.ID).toBe(r['Review status'] !== 'Retired');
     for (const r of [...english, ...japanese]) expect(withSense.has(r.ID), r.ID).toBe(true);
-    for (const l of links) for (const id of retired) expect([l['From ID'], l['To ID'], l['Correct ID']]).not.toContain(id);
-    for (const s of senses) for (const id of retired) expect(s.Origin.includes(`${id} `) || s.Origin.endsWith(id)).toBe(false);
+    for (const l of live) for (const id of retired) expect([l['From ID'], l['To ID'], l['Correct ID']]).not.toContain(id);
+    for (const s of senses) for (const id of retired.filter((x) => !after.includes(x))) expect(s.Origin.includes(`${id} `) || s.Origin.endsWith(id)).toBe(false);
+    for (const l of links.filter((l) => l.Status === 'Retired')) expect([l['From ID'], l['To ID'], l['Correct ID']].some((x) => after.includes(x)), l.ID).toBe(true);
+    const byId = new Map(senses.map((s) => [s.ID, s]));
+    expect(['S-0708', 'S-1691', 'S-1843'].map((id) => byId.get(id)!.Origin)).toEqual(after.map((id) => `Seed from ${id} @d18aeac`));
+    // A sense only a retired row linked to is Retired too; «Deal!» stays, as Hanashishou's English «deal» still links to it.
+    expect(['S-0708', 'S-1691', 'S-1843'].map((id) => byId.get(id)!.Status)).toEqual(['Draft', 'Retired', 'Retired']);
   });
 
   it('keeps every register link in agreement with the register pairs of content/rules/', () => {

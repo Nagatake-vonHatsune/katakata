@@ -58,7 +58,7 @@ Total: 800 rows; 800 with a verdict or note from Sam.
 - M5: 73 groups with the same English gloss and different Japanese (all same-English groups: 105 / 225 rows; design note 113 / 243): listed.
 - M6: rows with several glosses seed from the first; the rest are listed as candidate senses.
 - M7: 18 standard / spoken pairs on separate rows (rules pairs): register link in the seed, merge proposed.
-- M8: 7 Retired rows: no sense.
+- M8: 7 Retired rows: no sense (3 more, retired after the seed, keep their senses with their links marked Retired).
 - Concept tags: 181 senses carry at least one (function words only).
 
 ## Rule pairs (`content/rules/stage-rules.json`, register_pairs)

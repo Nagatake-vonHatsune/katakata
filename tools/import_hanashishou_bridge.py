@@ -118,7 +118,10 @@ RETIRED_IDS = ["ms-j-health-22", "ms-j-social-22", "ms-j-home-condo-29", "ms-j-d
                # row L-1638 «satu per satu», merged into L-1532 (ms-x03-022). ⚡ IDs are listed here so no tool reuses them.
                "ms-j-health-37", "ms-x03-023",
                # S2b (Sam, 10 Dec 2026): «kerap» (L-1498) became core Ch4; its ⚡ 4 card moves to the Kelas card ms-c04-076
-               "ms-x04-012"]
+               "ms-x04-012",
+               # Sam, 11 Dec 2026 (seed review): L-0703 «set», L-1689 «lupakan» and L-1841 «fon» Retired (not in everyday use); their cards
+               # go and their schedules move nowhere (no other card is the same word)
+               "ms-c17-016", "ms-x12-005", "ms-j-daily-life-102"]
 
 
 def is_extension(row):
