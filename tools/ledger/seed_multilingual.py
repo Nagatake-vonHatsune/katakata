@@ -98,6 +98,7 @@ M1 = {
     "L-0082": ("synonym",), "L-0099": ("synonym",), "L-0120": ("synonym",), "L-0138": ("synonym",),
     "L-0141": ("synonym",), "L-0202": ("synonym",), "L-0227": ("synonym",), "L-0285": ("synonym",),
     "L-0304": ("synonym",), "L-1068": ("synonym",),
+    "L-0753": ("synonym",),  # «bagasi tangan» added beside «bagasi kabin» after the seed (Sam, 11 Dec 2026: «Use both»)
     "L-0411": ("variant", "spelling", "selsema"), "L-0502": ("variant", "spelling", "stokin"),
     "L-0526": ("variant", "spelling", "emel"), "L-0708": ("variant", "spelling", "krew"),
     "L-0949": ("variant", "spelling", "kot"),
