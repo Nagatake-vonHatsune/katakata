@@ -2,6 +2,9 @@
 // Mirrors Lebih & Paling and Sudah & Selalu: a hub, a screen per part with a hands-on explorer (put two steps in order, pick a
 // reason, a 👍 and a 👎, a branch of a fork), a chart, draft memory hooks, an 8-question round, and a summary. Practice only:
 // nothing here touches the review schedule. Route #/sambung/ms[/<part>].
+// Level 2 (#/sambung/ms/<part>/2, A2): the linkers of chapter 14 («sambil», «jadi», «supaya», «walaupun», «Mula-mula … akhirnya»,
+// «jika»); a learner before chapter 14 never sees it. Level 2 rounds have their own records (state.sambung2) and mistake IDs
+// (sambung:ms2:…).
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
 import { hsPlayUrl } from '../core/kala';
@@ -10,6 +13,12 @@ import {
   SAMBUNG_CHAPTER, SAMBUNG_PART_ICON, SAMBUNG_PART_MS, SAMBUNG_PARTS, sambungItem, buildMatches, STEPS, SUBJ_ORDER, SUBJECTS, thingOf, THINGS,
   type ExplorerPick, type SambungPart, type SambungQuestion, type SambungShown,
 } from '../core/sambung';
+import {
+  explorerItems2, explorerSays2, l2Open, pictureFor2, L2_PART_CHAPTER, L2_PARTS, round2, SAMBUNG_PART_MS2, sambungItem2, sambungLevel2, type SambungLevel2,
+} from '../core/sambung2';
+import { currentChapter } from '../core/progress';
+import { isTeacherMode } from '../core/teacher';
+import { babN } from './kala';
 import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
@@ -31,8 +40,8 @@ function meaningLine(m: { en: string; ja: string }): HTMLElement {
   return h('p', { class: 'small muted kala-meaning' }, '= ', meaningOf(m));
 }
 
-export function openChart(id: SambungChart): void {
-  void sheet((close) => [chartContent(id), button(t('common.close'), () => close(), 'btn btn-ghost btn-wide')], { label: t('sambung.chart.' + id) });
+export function openChart(id: SambungChart, l2: boolean = drillLevel2() !== null): void {
+  void sheet((close) => [chartContent(id, l2), button(t('common.close'), () => close(), 'btn btn-ghost btn-wide')], { label: t('sambung.chart.' + id) });
   requestAnimationFrame(() => document.querySelector('.sheet')?.scrollTo(0, 0));
 }
 
@@ -53,13 +62,79 @@ function levelLine(chapter = SAMBUNG_CHAPTER): HTMLElement {
   );
 }
 
+// ---------------------------------------------------------------- Level 2
+
+/** The Level 2 level of this screen: 14 on a teacher's device or from chapter 14, otherwise null (Level 2 is not shown). */
+export function drillLevel2(): SambungLevel2 | null {
+  return isTeacherMode() ? 14 : sambungLevel2(currentChapter());
+}
+const l2Here = (part: SambungPart): SambungLevel2 | null => {
+  const l = drillLevel2();
+  return l && l2Open(part, l) ? l : null;
+};
+
+function levelLine2(): HTMLElement {
+  return h(
+    'div',
+    { class: 'kala-level kala-level2-line' },
+    h('span', { class: 'kala-chip on', lang: 'ms' }, 'Bahasa Melayu'),
+    h('span', { class: 'kala-chip' }, t('sambung2.level2')),
+    h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + t('common.chapter', { n: 14 })),
+  );
+}
+
+/** Level 1 | Level 2 on a part's screen, from chapter 14 (or on a teacher's device). */
+function levelPicker(part: SambungPart, l2: boolean, go: (r: string) => void): HTMLElement | null {
+  const level = drillLevel2();
+  if (!level) return null;
+  const open = l2Open(part, level);
+  const b = (on: boolean, label: string, route: string, lv: string, ok = true) =>
+    h('button', { class: 'btn btn-small kala-chip-btn kala-level-btn' + (on ? ' on' : ''), type: 'button', role: 'radio', 'aria-checked': String(on), 'data-level': lv, disabled: !ok, onclick: () => ok && !on && go(route) }, label);
+  return h(
+    'div',
+    { class: 'row kala-chips kala-level-pick', role: 'radiogroup', 'aria-label': t('sifat.level') },
+    b(!l2, t('sambung.level1'), `sambung/ms/${part}`, '1'),
+    b(l2, open ? t('sambung2.level2') : `${t('sambung2.level2')} · ${t('kala.locked', { n: L2_PART_CHAPTER[part] })}`, `sambung/ms/${part}/2`, '2', open),
+  );
+}
+
+/** The hub's Level 2 section: shown from chapter 14 (or on a teacher's device). */
+function hubLevel2(go: (r: string) => void): HTMLElement | null {
+  const level = drillLevel2();
+  if (!level) return null;
+  const ui = getLang();
+  return h(
+    'section',
+    { class: 'stack kala-l2 sambung-l2', 'data-level': String(level) },
+    h('h2', { class: 'kala-l2-title' }, t('sambung2.level2')),
+    h('p', { class: 'small muted' }, t('sambung2.lead')),
+    levelLine2(),
+    h(
+      'div',
+      { class: 'list' },
+      L2_PARTS.map((p) =>
+        h(
+          'button',
+          { class: 'list-item nm-part-item sambung-part-item kala-l2-item', type: 'button', 'data-part': p, 'data-level': '2', onclick: () => go(`sambung/ms/${p}/2`) },
+          h('span', { class: 'li-title' }, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p] + '  '), h('span', { lang: 'ms' }, SAMBUNG_PART_MS2[p]), ' ', h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + L2_PART_CHAPTER[p])),
+          ui === 'ms' ? null : h('span', { class: 'muted small' }, t('sambung2.part.' + p)),
+        ),
+      ),
+    ),
+  );
+}
+
 // ---------------------------------------------------------------- hub
 
-export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?: string, arg?: string): void {
+export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?: string, arg?: string, sub?: string): void {
   stopSpeech();
-  // Malay only for now (Level 1); #/sambung and any other language show the Malay hub.
+  // Malay only for now; #/sambung and any other language show the Malay hub.
   if (lang !== 'ms') return void history.replaceState(null, '', '#/sambung/ms'), renderSambung(root, go, 'ms', arg);
-  if (arg && (SAMBUNG_PARTS as string[]).includes(arg)) return renderPart(root, go, arg as SambungPart);
+  if (arg && (SAMBUNG_PARTS as string[]).includes(arg)) {
+    // #/sambung/ms/<part>/2 is Level 2; before chapter 14 Level 1 shows.
+    if (sub === '2' && !l2Here(arg as SambungPart)) return void history.replaceState(null, '', `#/sambung/ms/${arg}`), renderPart(root, go, arg as SambungPart);
+    return renderPart(root, go, arg as SambungPart, sub === '2');
+  }
   const ui = getLang();
   mount(
     root,
@@ -94,6 +169,7 @@ export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?:
         h('h3', null, t('nm.charts')),
         h('div', { class: 'row' }, (['order', 'join'] as SambungChart[]).map((c) => button('📊 ' + t('sambung.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small sambung-chart-open'))),
       ),
+      hubLevel2(go),
       ladderLinks('sambung'),
       voiceNote(),
     ),
@@ -102,24 +178,25 @@ export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?:
 
 // ---------------------------------------------------------------- part screen with its explorer
 
-function renderPart(root: HTMLElement, go: (r: string) => void, part: SambungPart): void {
+function renderPart(root: HTMLElement, go: (r: string) => void, part: SambungPart, l2 = false): void {
   const ui = getLang();
-  const hooks = [1, 2].map((n) => h('li', null, t(`sambung.hook.${part}.${n}`)));
+  const hooks = l2 ? [h('li', null, t(`sambung2.hook.${part}`))] : [1, 2].map((n) => h('li', null, t(`sambung.hook.${part}.${n}`)));
   mount(
     root,
     h(
       'div',
-      { class: 'screen nm kala sambung', 'data-part': part },
-      topBar(`${SAMBUNG_PART_ICON[part]} ${SAMBUNG_PART_MS[part]}`, () => go('sambung/ms')),
-      ui === 'ms' ? null : h('p', { class: 'muted' }, t('sambung.part.' + part)),
-      levelLine(PART_CHAPTER[part]),
-      h('section', { class: 'card-box nm-explore sambung-explore' }, h('h3', null, t('nm.explore')), explorer(part)),
+      { class: 'screen nm kala sambung' + (l2 ? ' kala-level2 sambung-level2' : ''), 'data-part': part, 'data-l': l2 ? '2' : '1', ...(l2 ? { 'data-level': '14' } : {}) },
+      topBar(`${SAMBUNG_PART_ICON[part]} ${l2 ? SAMBUNG_PART_MS2[part] : SAMBUNG_PART_MS[part]}`, () => go('sambung/ms')),
+      ui === 'ms' ? null : h('p', { class: 'muted' }, t((l2 ? 'sambung2.part.' : 'sambung.part.') + part)),
+      levelPicker(part, l2, go),
+      l2 ? levelLine2() : levelLine(PART_CHAPTER[part]),
+      h('section', { class: 'card-box nm-explore sambung-explore' }, h('h3', null, t('nm.explore')), l2 ? explorer2(part) : explorer(part)),
       voiceNote(),
       h(
         'div',
         { class: 'stack' },
-        button(t('nm.play'), () => playRound(root, go, part), 'btn btn-primary btn-wide nm-play sambung-play'),
-        button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part]), 'btn btn-ghost btn-wide nm-chart-btn'),
+        button(t('nm.play'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide nm-play sambung-play'),
+        button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide nm-chart-btn'),
       ),
       h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
@@ -229,6 +306,43 @@ export function explorer(part: SambungPart): HTMLElement {
   return h('div', { class: 'stack' }, h('p', { class: 'small muted' }, t('sambung.explore_hint.' + part)), stage, out, controls);
 }
 
+/**
+ * The Level 2 explorer: pick a picture (two things at once or one after the other, a reason or a goal, a 👍 and a 👎, three
+ * steps, a branch); the sentence follows with its labelled other wordings, a question it answers, and every other true way to
+ * say the same picture. Every sentence comes from explorerSays2() in the core, which the guard reads.
+ */
+export function explorer2(part: SambungPart): HTMLElement {
+  const items = explorerItems2(part);
+  let id = items[0].id;
+  const stage = h('div', { class: 'nm-stage sambung-stage' });
+  const out = h('div', { class: 'nm-reading-slot sambung-out' });
+  const chips = h('div', { class: 'row kala-chips sambung-items', role: 'radiogroup', 'aria-label': t('sambung2.pick') });
+  const draw = () => {
+    const it = items.find((x) => x.id === id)!;
+    const e = explorerSays2(part, id);
+    const inBox = new Set([e.main.reading.text, ...e.main.reading.variants.map((v) => v.text)]);
+    const also = e.also.filter((s) => !inBox.has(s.reading.text));
+    chips.replaceChildren(
+      ...items.map((x) =>
+        h('button', { class: 'btn btn-small kala-chip-btn sambung-item' + (x.id === id ? ' on' : ''), type: 'button', role: 'radio', 'aria-checked': String(x.id === id), 'data-item': x.id, onclick: () => ((id = x.id), draw()) }, h('span', { 'aria-hidden': 'true' }, x.icon + ' '), h('span', { lang: 'ms' }, x.ms)),
+      ),
+    );
+    stage.replaceChildren(shownPicture(pictureFor2(it.claim), false, it.claim.rel === 'cond' ? it.claim.c : undefined));
+    out.replaceChildren(
+      ...(e.ask ? [h('div', { class: 'nm-ms-prompt sambung-ask' }, h('b', { lang: 'ms' }, e.ask.question.ms), listen(e.ask.question.ms)), meaningLine(e.ask.question), h('p', { class: 'sambung-ask-answer' }, h('b', { lang: 'ms' }, e.ask.answer.text))] : []),
+      h('p', { class: 'small sifat-bab-line' }, babN(e.main.ch)),
+      readingBox(e.main.reading),
+      meaningLine(e.main),
+      ...(e.note ? [h('p', { class: 'small kala-note sambung-note', 'data-note': e.note }, t(e.note))] : []),
+      ...(also.length
+        ? [h('div', { class: 'sambung-also' }, h('p', { class: 'small kala-pick-label' }, t('sambung.also')), h('ul', { class: 'word-list' }, also.map((s) => h('li', null, h('span', { lang: 'ms' }, s.reading.text), h('span', { class: 'small muted' }, ' = ', meaningOf(s))))))]
+        : []),
+    );
+  };
+  draw();
+  return h('div', { class: 'stack sambung-explore2' }, h('p', { class: 'small muted' }, t('sambung2.explore_hint.' + part)), stage, out, h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('sambung2.pick')), chips));
+}
+
 // ---------------------------------------------------------------- the round
 
 function shownEl(s: SambungShown, big: boolean): HTMLElement {
@@ -250,11 +364,13 @@ function answerText(o: SambungShown): string {
     case 'cause': return `${o.reason} ⇒ ${o.out}`;
     case 'eval': return `${thingOf(o.thing).ms}: ${o.props.join(' / ')}`;
     case 'fork': return `${o.rule}: ${o.map.join('/')}`;
+    case 'both': return o.acts.map((id) => actOf(id).clause).join(' + ');
+    case 'purpose': return `${o.id} ⇒ 🎯`;
   }
 }
 
-function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart): void {
-  const qs = round(part, Math.random);
+function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart, l2 = false): void {
+  const qs = l2 ? round2(part, Math.random) : round(part, Math.random);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -266,12 +382,12 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: sambungItem(q), game: 'sambung', answer: answer ?? null, right: q.reading.text });
+      else logMistake({ id: l2 ? sambungItem2(q) : sambungItem(q), game: 'sambung', answer: answer ?? null, right: q.reading.text });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),
         meaningLine(q.meaning),
-        h('div', { class: 'row' }, button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part]), 'btn btn-ghost nm-fb-chart'), button(t('nm.next') + ' ›', () => ((i += 1), next()), 'btn btn-primary btn-next nm-next')),
+        h('div', { class: 'row' }, button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost nm-fb-chart'), button(t('nm.next') + ' ›', () => ((i += 1), next()), 'btn btn-primary btn-next nm-next')),
       );
       feedback.querySelector<HTMLButtonElement>('.nm-next')?.focus();
     };
@@ -296,9 +412,9 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
       root,
       h(
         'div',
-        { class: 'screen nm nm-round kala kala-round sambung sambung-round', 'data-part': part, 'data-dir': q.dir },
-        topBar(`${SAMBUNG_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part)),
-        h('p', { class: 'instruction' }, t(promptKey(q))),
+        { class: 'screen nm nm-round kala kala-round sambung sambung-round' + (l2 ? ' kala-round2 sambung-round2' : ''), 'data-part': part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
+        topBar(`${SAMBUNG_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part, l2)),
+        h('p', { class: 'instruction' }, t(promptKey(q)), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null),
         stage,
         body,
         feedback,
@@ -310,9 +426,9 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
     if (q.cue) stage.append(h('div', { class: 'kala-pic kala-cue sambung-pic' }, shownPicture(q.cue, false)));
   };
   const summary = () => {
-    // Rounds played per part, for the progress report (practice only).
+    // Rounds played per part, for the progress report (practice only). Level 2 rounds are kept apart (state.sambung2).
     update((s) => {
-      const r = (((s.sambung ??= {}).ms ??= {})[part] ??= { plays: 0, best: 0, total: qs.length });
+      const r = (((l2 ? (s.sambung2 ??= {}) : (s.sambung ??= {})).ms ??= {})[part] ??= { plays: 0, best: 0, total: qs.length });
       r.plays++;
       r.best = Math.max(r.best, right);
       r.total = qs.length;
@@ -325,8 +441,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
         { class: 'screen summary nm kala sambung' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), 'btn btn-primary btn-wide'), button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part]), 'btn btn-ghost btn-wide'), button(t('sambung.back'), () => go('sambung/ms'), 'btn btn-ghost btn-wide')),
-        hanashishou(part),
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide'), button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide'), button(t('sambung.back'), () => go('sambung/ms'), 'btn btn-ghost btn-wide')),
+        hanashishou(part, l2),
       ),
     );
   };
@@ -337,14 +453,14 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
  * «Next in Hanashishou 話匠»: Malay episodes where the linker comes up in a line the learner says (checked in the story files).
  * Links carry target=ms, from=katakata, concept=linking and back=#/sambung/ms/<part> (Hanashishou SPEC 8.2), like Sudah & Selalu's.
  */
-function hanashishou(part: SambungPart): HTMLElement {
+function hanashishou(part: SambungPart, l2 = false): HTMLElement {
   const eps = HS_EPISODES[part];
   return h(
     'section',
     { class: 'card-box stack kala-hs sambung-hs' },
     h('h3', null, t('sambung.hs.title')),
     h('p', { class: 'small' }, t('sambung.hs.body')),
-    h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsPlayUrl(HANASHISHOU_URL, e.pack, e.episode, 'linking', `#/sambung/ms/${part}`), target: '_blank', rel: 'noopener', class: 'kala-hs-link sambung-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sambung.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
+    h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsPlayUrl(HANASHISHOU_URL, e.pack, e.episode, 'linking', `#/sambung/ms/${part}${l2 ? '/2' : ''}`), target: '_blank', rel: 'noopener', class: 'kala-hs-link sambung-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sambung.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
     part === 'tetapi' ? h('p', { class: 'small muted' }, t('sambung.hs.tapi')) : null,
     h('p', { class: 'small muted' }, t('kala.hs.lang')),
   );

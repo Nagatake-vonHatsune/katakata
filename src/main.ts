@@ -108,7 +108,7 @@ function render(): void {
     case 'banding':
       return renderBanding(root, go, arg, sub);
     case 'sambung':
-      return renderSambung(root, go, arg, sub);
+      return renderSambung(root, go, arg, sub, extra);
     case 'sifat':
       return renderSifat(root, go, arg, sub, extra);
     case 'konsep':

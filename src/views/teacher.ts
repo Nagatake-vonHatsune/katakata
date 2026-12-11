@@ -7,6 +7,7 @@ import { keyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, L2_PARTS as KALA_L2_PARTS } from '../core/kala';
 import { BANDING_PART_ICON, BANDING_PART_MS, BANDING_PARTS } from '../core/banding';
 import { SAMBUNG_PART_ICON, SAMBUNG_PART_MS, SAMBUNG_PARTS } from '../core/sambung';
+import { L2_PARTS as SAMBUNG_L2_PARTS, SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { L2_PARTS, SIFAT_PART_ICON, SIFAT_PART_MS, SIFAT_PARTS } from '../core/sifat';
 import { PARTS } from '../core/nombor';
 import { isIOS } from '../core/platform';
@@ -76,7 +77,7 @@ export function renderStrip(): void {
 type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
 /** `level`: the Level 1 | Level 2 choice of the tabs that have a Level 2 (Warna & Saiz, Sudah & Selalu), shared between them. */
 const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null; level: 1 | 2 } = { tab: 'chapters', src: null, act: null, level: 1 };
-const LEVEL_TABS: Tab[] = ['kala', 'sifat'];
+const LEVEL_TABS: Tab[] = ['kala', 'sambung', 'sifat'];
 
 function sameSrc(a: ClassSource | null, b: ClassSource): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
@@ -91,7 +92,7 @@ function srcTitle(src: ClassSource): string {
   if (src.kind === 'nombor') return `${PART_ICON[src.part]} ${PART_MS[src.part]}`;
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''}`;
   if (src.kind === 'banding') return `${BANDING_PART_ICON[src.part]} ${BANDING_PART_MS[src.part]}`;
-  if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${SAMBUNG_PART_MS[src.part]}`;
+  if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${src.level === 2 ? SAMBUNG_PART_MS2[src.part] + ' · ' + t('sambung2.level2') : SAMBUNG_PART_MS[src.part]}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return sc ? `${sc.title.ms}${lang !== 'ms' && sc.title.en ? ' · ' + (lang === 'ja' ? sc.title.ja ?? sc.title.en : sc.title.en) : ''}` : src.sceneId;
@@ -122,6 +123,9 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
     case 'banding':
       return BANDING_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, BANDING_PART_MS[p])) }));
     case 'sambung':
+      // Level 2 (the level choice above the list): every part, chapter 14.
+      if (pick.level === 2)
+        return SAMBUNG_L2_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS2[p])) }));
       return SAMBUNG_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS[p])) }));
     case 'sifat':
       // Level 2 (the level choice above the list): the four parts with a Level 2, chapters 8 and 15 together.

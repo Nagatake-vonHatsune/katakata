@@ -7,6 +7,7 @@ import {
   actOf, claimMeaning, claimReading, outcomeOf, propOf, reasonOf, ruleOf, stepOf, thingOf, PLACES,
   type Claim, type SambungPart, type SambungShown,
 } from '../core/sambung';
+import { claimMeaning2, claimReading2, purposeOf, type Claim2 } from '../core/sambung2';
 import { h } from '../core/ui';
 
 const NUM = ['①', '②', '③', '④'];
@@ -87,6 +88,29 @@ function fork(rule: string, map: [number, number], small: boolean, hi?: number):
   );
 }
 
+/** Level 2: two things at the same time («sambil»): 🍽️ + 📰 side by side under one ⏱️, no numbers. */
+function both(acts: [string, string], small: boolean): HTMLElement {
+  const label = `${acts.map((id) => say(actOf(id).en.base, actOf(id).ja.pre)).join(' + ')} (${say('at the same time', '同時に')})`;
+  return h(
+    'div',
+    { class: 'sb-pic sb-both' + (small ? ' sb-small' : ''), role: 'img', 'aria-label': label, 'data-acts': acts.join(' ') },
+    icon('⏱️', false, ' sb-same'),
+    h('span', { class: 'sb-step sb-together' }, icon(actOf(acts[0]).icon), icon('+', false, ' sb-plus'), icon(actOf(acts[1]).icon)),
+  );
+}
+
+/** Level 2: something done, and the goal it is done for («supaya»): 🚕 ⇒ 🎯 ⏰❗ (the goal crossed out when it is a «tidak»). */
+function purpose(id: string, small: boolean): HTMLElement {
+  const P = purposeOf(id);
+  return h(
+    'div',
+    { class: 'sb-pic sb-purpose' + (small ? ' sb-small' : ''), role: 'img', 'aria-label': `${say(P.act.en.base, P.act.ja.masu)} ⇒ ${say(P.goal.en.i, P.goal.ja)}`, 'data-purpose': id },
+    h('span', { class: 'sb-step' }, icon(P.act.icon)),
+    arrow('⇒'),
+    h('span', { class: 'sb-step sb-goal-for' }, icon('🎯'), icon(P.goal.icon, P.goal.not)),
+  );
+}
+
 /** A question's picture, or an option's. `hi` marks a fork's branch (the explorer). */
 export function shownPicture(s: SambungShown, small: boolean, hi?: number): HTMLElement {
   switch (s.kind) {
@@ -95,6 +119,8 @@ export function shownPicture(s: SambungShown, small: boolean, hi?: number): HTML
     case 'cause': return cause(s.reason, s.out, small);
     case 'eval': return evaluation(s.thing, s.props, small);
     case 'fork': return fork(s.rule, s.map, small, hi);
+    case 'both': return both(s.acts, small);
+    case 'purpose': return purpose(s.id, small);
     case 'ms': return h('span', { lang: 'ms' }, s.text);
   }
 }
@@ -122,7 +148,52 @@ function row(pic: HTMLElement, c: Claim, part: SambungPart): HTMLElement {
   );
 }
 
-export function chartContent(id: SambungChart): HTMLElement {
+/** A Level 2 row: the picture, the sentence with its labelled wordings, and what it means. */
+function row2(pic: HTMLElement, c: Claim2): HTMLElement {
+  const r = claimReading2(c);
+  return h(
+    'div',
+    { class: 'kala-chart-row sb-chart-row' },
+    h('div', { class: 'kala-chart-pic sb-chart-pic' }, pic),
+    h(
+      'div',
+      null,
+      h('b', { lang: 'ms' }, r.text),
+      r.variants.map((v) => h('div', { class: 'small kala-spoken' }, t('nm.label.' + v.label), ': ', h('span', { lang: 'ms' }, v.text))),
+      h('div', { class: 'small muted' }, meaning(claimMeaning2(c))),
+    ),
+  );
+}
+
+/** Level 2's rows on a chart (chapter 14): «sambil» and «Mula-mula … akhirnya» on Order; «jadi», «supaya», «walaupun», «jika» on Joining. */
+function level2Sec(id: SambungChart): HTMLElement {
+  const sec = (title: string, key: string, ...rows: HTMLElement[]) => h('section', { class: 'nm-chart-sec sb-chart-l2' }, h('h4', null, title), h('p', { class: 'small' }, t(key)), rows);
+  return h(
+    'div',
+    { class: 'sb-chart-l2-box' },
+    h('h4', { class: 'sb-chart-l2-title' }, t('sambung2.chart.l2')),
+    id === 'order'
+      ? [
+          sec('⏱️ sambil', 'sambung2.chart.sambil', row2(both(['makan', 'baca'], true), { rel: 'while', subj: 'dia', a: 'makan', b: 'baca' }), row2(strip(['makan', 'baca'], true), { rel: 'order', subj: 'dia', a: 'makan', b: 'baca', form: 'kemudian' })),
+          sec('①②③ mula-mula · kemudian · akhirnya', 'sambung2.chart.seq3', row2(strip(['bangun', 'mandi', 'makan'], true), { rel: 'seq3', subj: 'saya', acts: ['bangun', 'mandi', 'makan'] })),
+        ]
+      : [
+          sec('💡 jadi · oleh itu', 'sambung2.chart.jadi', row2(cause('lambat', 'teksi', true), { rel: 'cause', subj: 'saya', reason: 'lambat', out: 'teksi', form: 'jadi' })),
+          sec('🎯 supaya', 'sambung2.chart.supaya', row2(purpose('awal', true), { rel: 'purpose', subj: 'saya', id: 'awal' }), row2(purpose('teksi', true), { rel: 'purpose', subj: 'saya', id: 'teksi' })),
+          sec('👍 walaupun · namun', 'sambung2.chart.walaupun', row2(evaluation('mi', ['sedap', 'pedas'], true), { rel: 'contrast', thing: 'mi', x: 'pedas', y: 'sedap', form: 'walaupun' })),
+          sec('🔀 jika', 'sambung2.chart.jika', row2(fork('penat', [0, 1], true, 0), { rel: 'cond', rule: 'penat', c: 0, o: 0, form: 'jika' })),
+        ],
+  );
+}
+
+/** A chart; with `l2`, Level 2's rows after Level 1's. */
+export function chartContent(id: SambungChart, l2 = false): HTMLElement {
+  const box = chartContent1(id);
+  if (l2) box.append(level2Sec(id));
+  return box;
+}
+
+function chartContent1(id: SambungChart): HTMLElement {
   if (id === 'order') {
     const day = strip(['makan', 'tidur'], true);
     return h(

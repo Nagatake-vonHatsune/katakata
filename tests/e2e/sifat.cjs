@@ -783,7 +783,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     p.on('pageerror', (e) => errors.push(e.message));
     const tag = `teacher-${w}x${hgt}-${tname}`;
     // A learner whose saved state already has every record (as the app writes it), so a class run has nothing to add.
-    await seed(p, { ...freshState('en', settings), lines: {}, dialogues: {}, scores: { bestSession: 0, bestCombo: 0, fastestMs: null, total: 0, lajuBest: 0, lajuPlays: 0 }, mistakes: { log: [], counts: {} }, nombor: {}, kala: {}, banding: {}, sambung: {}, sifat: {}, sifat2: {}, kala2: {} }, { on: true, translations: false, lajuTimer: false, autoplay: false });
+    await seed(p, { ...freshState('en', settings), lines: {}, dialogues: {}, scores: { bestSession: 0, bestCombo: 0, fastestMs: null, total: 0, lajuBest: 0, lajuPlays: 0 }, mistakes: { log: [], counts: {} }, nombor: {}, kala: {}, banding: {}, sambung: {}, sifat: {}, sifat2: {}, kala2: {}, sambung2: {} }, { on: true, translations: false, lajuTimer: false, autoplay: false });
     await p.waitForSelector('.launcher');
     const before = canon(await readState(p));
     await p.click('[data-tab=sifat]');

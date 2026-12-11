@@ -7,6 +7,7 @@ import { content, srsKey } from './content';
 import { KALA_L2_CHAPTER, round as kalaRound, type KalaPart, type KalaQuestion } from './kala';
 import { round as bandingRound, type BandingPart, type BandingQuestion } from './banding';
 import { round as sambungRound, type SambungPart, type SambungQuestion } from './sambung';
+import { round2 as sambungRound2 } from './sambung2';
 import { l2Open, round as sifatRound, round2 as sifatRound2, type SifatPart, type SifatQuestion } from './sifat';
 import { round, type NumberLevel, type PartId, type Question } from './nombor';
 import { stretchPack } from './progress';
@@ -26,7 +27,7 @@ export type ClassSource =
   /** Lebih & Paling (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'banding'; lang: 'ms'; part: BandingPart }
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
-  | { kind: 'sambung'; lang: 'ms'; part: SambungPart }
+  | { kind: 'sambung'; lang: 'ms'; part: SambungPart; level?: 2 }
   /** Warna & Saiz (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 8 and 15, all open). */
   | { kind: 'sifat'; lang: 'ms'; part: SifatPart; level?: 2 };
 
@@ -57,7 +58,7 @@ export type Slide =
   /** Sebab & Kalau: one question of the round (read, pick, build or reply). */
   | { kind: 'sq'; part: SambungPart; q: SambungQuestion }
   /** Sebab & Kalau: the part's hands-on explorer (put the steps in order, choose a reason, the 👍 and 👎, a branch). */
-  | { kind: 'sexplore'; part: SambungPart }
+  | { kind: 'sexplore'; part: SambungPart; level?: 2 }
   /** Warna & Saiz: one question of the round (read, pick, build or reply). */
   | { kind: 'fq'; part: SifatPart; q: SifatQuestion }
   /** Warna & Saiz: the part's hands-on explorer (a thing and its colour, two sizes, a taste, a face, a choice). */
@@ -203,8 +204,9 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
     return activity === 'sifat' ? sifatRound(src.part, Math.random, SIFAT_CLASS_QUESTIONS, 6).map((q) => ({ kind: 'fq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'sambung') {
-    if (activity === 'explore') return [{ kind: 'sexplore', part: src.part }];
-    return activity === 'sambung' ? sambungRound(src.part, Math.random, SAMBUNG_CLASS_QUESTIONS).map((q) => ({ kind: 'sq' as const, part: src.part, q })) : [];
+    // Level 2 in class: the chapter 14 linkers, every part open, each question labelled «Bab N».
+    if (activity === 'explore') return [{ kind: 'sexplore', part: src.part, ...(src.level === 2 ? { level: 2 as const } : {}) }];
+    return activity === 'sambung' ? (src.level === 2 ? sambungRound2 : sambungRound)(src.part, Math.random, SAMBUNG_CLASS_QUESTIONS).map((q) => ({ kind: 'sq' as const, part: src.part, q })) : [];
   }
   if (src.kind === 'banding') {
     if (activity === 'explore') return [{ kind: 'bexplore', part: src.part }];

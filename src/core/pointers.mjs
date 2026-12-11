@@ -8,7 +8,7 @@
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 /** The drills with a Level 2 page (<route>/ms/<part>/2), by route. */
-const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu' };
+const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu', sambung: 'Sebab & Kalau' };
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -68,7 +68,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -85,8 +85,9 @@ export function resolvePointer(ptr, lang, kk, hs) {
       const wrong = onlyMs();
       if (wrong.length) return wrong;
       const { route, arg, sub } = p;
-      // Level 2 is one more segment: sifat/ms/<part>/2 (Warna & Saiz) or kala/ms/<part>/2 (Sudah & Selalu), for a part that has one.
-      const l2Parts = route === 'sifat' ? kk.sifatL2Parts : route === 'kala' ? kk.kalaL2Parts : undefined;
+      // Level 2 is one more segment: <route>/ms/<part>/2 for a drill in L2_NAME (Warna & Saiz, Sudah & Selalu, Sebab & Kalau), for a
+      // part that has one.
+      const l2Parts = route in L2_NAME ? kk[`${route}L2Parts`] : undefined;
       const level2 = !!l2Parts && p.extra === 1 && p.rest[0] === '2';
       if (p.extra && !level2) return bad('too many segments in the route');
       if (level2 && !l2Parts.has(sub)) return bad(`${L2_NAME[route]} has no Level 2 of "${sub}" (${route}/ms/<part>/2 for ${[...l2Parts.keys()].join(', ')})`);

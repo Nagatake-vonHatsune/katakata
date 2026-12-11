@@ -234,12 +234,13 @@ export function checkGuru(packs, opts = {}) {
       const routes = (p.drills ?? []).map((d) => d.route);
       if (new Set(routes).size !== routes.length) errors.push(`${at}: grammar point ${p.id} lists a drill route twice`);
       for (const d of p.drills ?? []) for (const why of resolvePointer(d.route, 'ms', (kataKata ??= loadKataKata(packs)), null)) errors.push(`${at}: grammar point ${p.id} drill ${why}`);
-      // A Level 2 drill (#/sifat/ms/<part>/2, #/kala/ms/<part>/2) only from the chapter that part's Level 2 opens at: earlier, the page is not open.
+      // A Level 2 drill (#/sifat/ms/<part>/2, #/kala/ms/<part>/2, #/sambung/ms/<part>/2) only from the chapter that part's Level 2 opens at: earlier, the page is not open.
       for (const d of p.drills ?? []) {
-        const m = /^#\/(sifat|kala)\/ms\/([a-z]+)\/2$/.exec(d.route);
+        const m = /^#\/(sifat|kala|sambung)\/ms\/([a-z]+)\/2$/.exec(d.route);
         const kk = (kataKata ??= loadKataKata(packs));
-        const opens = m && (m[1] === 'sifat' ? kk.sifatL2Parts : kk.kalaL2Parts)?.get(m[2]);
-        if (opens && N < opens) errors.push(`${at}: grammar point ${p.id} drill ${d.route}: ${m[1] === 'sifat' ? 'Warna & Saiz' : 'Sudah & Selalu'} Level 2 of "${m[2]}" opens at chapter ${opens}`);
+        const opens = m && kk[`${m[1]}L2Parts`]?.get(m[2]);
+        const name = m && { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu', sambung: 'Sebab & Kalau' }[m[1]];
+        if (opens && N < opens) errors.push(`${at}: grammar point ${p.id} drill ${d.route}: ${name} Level 2 of "${m[2]}" opens at chapter ${opens}`);
       }
     }
     const walkRefs = (v, path) => {

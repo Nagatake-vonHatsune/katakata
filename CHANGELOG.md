@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Sebab & Kalau Level 2: chapter 14, A2 (11 Dec 2026).** All five parts gain a Level 2 at `#/sambung/ms/<part>/2`, the linkers of Guru c14 g02 to g08.
+  - «sambil» (two things at once, against two in order), «jadi» / «Oleh itu» and «supaya» (a 🎯 goal against a 💡 reason), «walaupun» / «namun», «Mula-mula … kemudian / seterusnya … akhirnya», «jika» beside «kalau».
+  - A level selector on each part, a Level 2 block on the hub from chapter 14, «Bab N» on each line, a Level 2 section in both charts. Same item types, true-of-picture marking, curated wrong options. Level 1 output unchanged.
+  - Records `state.sambung2` (migrate, savefile merge), the progress-report line shows both levels; mistakes `sambung:ms2:…`.
+  - Teacher mode: a Level 1 / Level 2 choice on the 🔗 tab; nothing written. Guru drill links on c14 g02 to g08. Sedia Kelas «Drill: Sebab & Kalau Level 2» at chapter 14.
+  - Guard `tests/unit/sambung2.test.ts`; review file gains 586 Level 2 rows. No change to `content/rules/`, `content/concepts/` or the ledger (proposed pointers and wanted words in HANDOFF).
 - **Guru print export: lesson plans, handouts and tests print as A4 class handouts (11 Dec 2026; Sam asked for it on 11 Dec; a pull request).**
   - A 🖨 button in the top bar of every Guru chapter and stage screen opens a print screen with the printout that fits the section (the plan → lesson plan, the test → test paper, any other section → class handout). Chapter printouts: Lesson plan, Class handout, Test paper, Answers and scripts, Full teacher copy (review chapter 18 has no handout). Stage printouts: Stage review (Stage 1), Test paper, Listening scripts, Answers and scripts, Full teacher copy, each test, script or key for version A, B or both.
   - Learner copies carry no answer, key, script, timing, drill link or button, and have name, class and date lines and writing lines under the test questions and writing tasks. Teacher copies print the answers and the listening scripts open. Each stage test paper starts a new page.
