@@ -137,7 +137,8 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
   it('keeps every register link in agreement with the register pairs of content/rules/', () => {
     const malay = new Map(ledger.map((r) => [r.ID, r.Malay]));
     const pairs = new Set(rules.register_pairs.map((p: any) => `${p.standard.toLowerCase()} > ${p.spoken.toLowerCase()}`));
-    const reg = links.filter((l) => l.Type === 'register');
+    // A link of a row retired after the seed (setuju > set, R-2081) shows Retired; its pair left content/rules/ on 11 Dec 2026.
+    const reg = links.filter((l) => l.Type === 'register' && l.Status !== 'Retired');
     expect(reg.length).toBeGreaterThan(20);
     for (const l of reg) {
       const from = (l['From form'] || malay.get(l['From ID'])!).toLowerCase();
