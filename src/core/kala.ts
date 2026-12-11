@@ -196,7 +196,8 @@ export const WORDS: Record<string, string[]> = {
 // ---------------------------------------------------------------- sentences
 
 /** A timeline mark: where the action sits against now. */
-export type Mark = 'done' | 'notyet' | 'now' | 'still' | 'future' | 'ever' | 'never' | 'just' | 'day';
+/** 'dayno' (English side, «I didn't … yesterday»): a day with the action crossed out. */
+export type Mark = 'done' | 'notyet' | 'now' | 'still' | 'future' | 'ever' | 'never' | 'just' | 'day' | 'dayno';
 
 /** What a question shows, or an option shows: a timeline, a week strip, or Malay text. */
 export type KalaShown =

@@ -28,7 +28,8 @@ function markX(mark: Mark, when?: When2): number {
     case 'ever': return 46;
     case 'never': return 80;
     case 'just': return 128;
-    case 'day': return dayX(when ?? 'hari ini');
+    case 'day':
+    case 'dayno': return dayX(when ?? 'hari ini');
   }
 }
 
@@ -40,7 +41,7 @@ const dayLabel = (d: number) => t(`kala.day.${d}`);
  * mark is a day or a future day. `small` draws an answer option.
  */
 export function timeline(mark: Mark, act: string, when?: When2, small = false): SVGElement {
-  const days = mark === 'day' || mark === 'future' || (mark === 'now' && when === 'sekarang');
+  const days = mark === 'day' || mark === 'dayno' || mark === 'future' || (mark === 'now' && when === 'sekarang');
   const box = svg('svg', { viewBox: '0 0 320 104', class: 'kala-line' + (small ? ' kala-line-small' : ''), role: 'img', 'data-mark': mark, ...(when ? { 'data-when': when } : {}) });
   box.setAttribute('aria-label', `${t('kala.mark.' + mark)}${when ? ' · ' + whenLabel(when) : ''}`);
   // Axis with an arrow to the future.
@@ -81,6 +82,10 @@ export function timeline(mark: Mark, act: string, when?: When2, small = false): 
       break;
     case 'future': box.append(svg('circle', { cx: x, cy: AXIS_Y, r: 11, class: 'kala-on' })); break;
     case 'day': box.append(svg('rect', { x: x - 22, y: AXIS_Y - 14, width: 44, height: 28, rx: 8, class: 'kala-band' }), svg('circle', { cx: x, cy: AXIS_Y, r: 6, class: 'kala-on' })); break;
+    case 'dayno':
+      // English side («I didn't … yesterday.»): the day, with the action crossed out.
+      box.append(svg('rect', { x: x - 22, y: AXIS_Y - 14, width: 44, height: 28, rx: 8, class: 'kala-band' }), svg('circle', { cx: x, cy: AXIS_Y, r: 11, class: 'kala-none' }), svg('path', { d: `M${x - 5} ${AXIS_Y - 5} l10 10 M${x + 5} ${AXIS_Y - 5} l-10 10`, class: 'kala-cross' }));
+      break;
   }
   // The action's icon above its mark (the "now" marker for «sekarang» sits on the now line).
   const iconX = mark === 'still' ? 100 : x;

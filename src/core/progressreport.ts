@@ -8,6 +8,7 @@ import { tIn, type Lang } from './i18n';
 import { groupMistakes, type MistakeItem } from './mistakes';
 import { PARTS } from './nombor';
 import { KALA_PART_MS, KALA_PARTS } from './kala';
+import { EN_PARTS, EN_PART_TITLE } from './kala-en';
 import { BANDING_PART_MS, BANDING_PARTS } from './banding';
 import { SAMBUNG_PART_MS, SAMBUNG_PARTS } from './sambung';
 import { SIFAT_PART_MS, SIFAT_PARTS } from './sifat';
@@ -168,7 +169,10 @@ export function buildReportHtml(s: AppState, uiLang: Lang, now = new Date()): { 
     return played.length ? played.map((p) => `${ms(KALA_PART_MS[p])} ${esc(T('rep.nm_line', { n: rec!.ms[p].plays, a: rec!.ms[p].best, b: rec!.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));
   };
   const kala2Played = KALA_PARTS.some((p) => s.kala2?.ms?.[p]?.plays);
-  const kalaLine = kala2Played ? `${esc(T('rep.level', { n: 1 }))}: ${kalaParts(s.kala)}. ${esc(T('rep.level', { n: 2 }))}: ${kalaParts(s.kala2)}` : kalaParts(s.kala);
+  const kalaMsLine = kala2Played ? `${esc(T('rep.level', { n: 1 }))}: ${kalaParts(s.kala)}. ${esc(T('rep.level', { n: 2 }))}: ${kalaParts(s.kala2)}` : kalaParts(s.kala);
+  // The English side (state.kala.en), on the same line when any English round was played.
+  const kalaEn = EN_PARTS.filter((p) => s.kala?.en?.[p]?.plays);
+  const kalaLine = kalaEn.length ? `${kalaMsLine}. ${esc(T('rep.kala_en'))}: ${kalaEn.map((p) => `<span lang="en">${esc(EN_PART_TITLE[p])}</span> ${esc(T('rep.nm_line', { n: s.kala.en[p].plays, a: s.kala.en[p].best, b: s.kala.en[p].total }))}`).join('; ')}` : kalaMsLine;
   // Lebih & Paling: one line, the parts played (Malay, Level 1).
   const banding = BANDING_PARTS.filter((p) => s.banding?.ms?.[p]?.plays);
   const bandingLine = banding.length ? banding.map((p) => `${ms(BANDING_PART_MS[p])} ${esc(T('rep.nm_line', { n: s.banding.ms[p].plays, a: s.banding.ms[p].best, b: s.banding.ms[p].total }))}`).join('; ') : esc(T('rep.nm_none'));

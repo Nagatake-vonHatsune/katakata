@@ -22,6 +22,7 @@ import { readingBox } from './nombor';
 import { chartContent, dailyPicture, freqBoard, shownPicture, timeline, type KalaChart } from './kala-charts';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
+import { kalaLangTabs, renderKalaEn } from './kala-en';
 
 const PART_CHART: Record<KalaPart, KalaChart> = { sudah: 'timeline', sedang: 'timeline', akan: 'timeline', pernah: 'timeline', kali: 'freq', bila: 'timeline' };
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -135,7 +136,8 @@ function hubLevel2(go: (r: string) => void): HTMLElement | null {
 
 export function renderKala(root: HTMLElement, go: (r: string) => void, lang?: string, arg?: string, sub?: string): void {
   stopSpeech();
-  // Malay only for now; #/kala and any other language show the Malay hub.
+  // #/kala/en is the English side (Tenses & Frequency); #/kala and any other language show the Malay hub.
+  if (lang === 'en') return renderKalaEn(root, go, arg);
   if (lang !== 'ms') return void history.replaceState(null, '', '#/kala/ms'), renderKala(root, go, 'ms', arg);
   if (arg && (KALA_PARTS as string[]).includes(arg)) {
     // #/kala/ms/<part>/2 is Level 2; where it is not open (before chapter 9, or a chapter 10 part at chapter 9) Level 1 shows.
@@ -149,6 +151,7 @@ export function renderKala(root: HTMLElement, go: (r: string) => void, lang?: st
       'div',
       { class: 'screen nm kala' },
       topBar('⏳ ' + t('kala.title'), () => go('')),
+      kalaLangTabs('ms', go),
       h('p', { class: 'lead' }, t('kala.lead')),
       levelLine(),
       h(

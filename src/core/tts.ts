@@ -36,6 +36,17 @@ function pick(): { voice: SpeechSynthesisVoice | null; kind: VoiceKind } {
   return { voice: null, kind: 'none' };
 }
 
+/** An English voice for the English side of Sudah & Selalu: British first (Malaysian English follows it), then any English. */
+function pickEn(): SpeechSynthesisVoice | null {
+  return voices.find((v) => /^en[-_]GB/i.test(v.lang)) ?? voices.find((v) => /^en[-_]MY/i.test(v.lang)) ?? voices.find((v) => /^en([-_]|$)/i.test(v.lang)) ?? null;
+}
+
+/** Is there an English voice on this device? */
+export async function hasEnglishVoice(): Promise<boolean> {
+  await loadVoices();
+  return pickEn() !== null;
+}
+
 export async function voiceKind(): Promise<VoiceKind> {
   await loadVoices();
   return pick().kind;
@@ -58,7 +69,7 @@ export function sayAs(text: string): string {
   return SAY_AS.reduce((t, [re, to]) => t.replace(re, to), text);
 }
 
-export async function speak(text: string, opts: { slow?: boolean; cardId?: string } = {}): Promise<void> {
+export async function speak(text: string, opts: { slow?: boolean; cardId?: string; lang?: 'ms' | 'en' } = {}): Promise<void> {
   const clip = opts.cardId ? `audio/ms/${opts.cardId}.mp3` : null;
   if (clip && clips.has(clip)) {
     current?.pause();
@@ -71,10 +82,11 @@ export async function speak(text: string, opts: { slow?: boolean; cardId?: strin
   // Once the voices are loaded, speak inside the same tap or key press: iOS only lets speech start from a user gesture,
   // so no await before speechSynthesis.speak() (teacher mode plays on a projector through the device, Sam 17 Nov 2026).
   if (!voicesLoaded) await loadVoices();
-  const { voice } = pick();
+  const en = opts.lang === 'en';
+  const voice = en ? pickEn() : pick().voice;
   speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(sayAs(text).replace(/\s*\/\s*/g, ', ').replace(/[()]/g, ''));
-  u.lang = voice?.lang ?? 'ms-MY';
+  const u = new SpeechSynthesisUtterance((en ? text : sayAs(text)).replace(/\s*\/\s*/g, ', ').replace(/[()]/g, ''));
+  u.lang = voice?.lang ?? (en ? 'en-GB' : 'ms-MY');
   if (voice) u.voice = voice;
   u.rate = opts.slow ? Math.max(0.4, rate * 0.6) : rate;
   speechSynthesis.speak(u);
