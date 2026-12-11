@@ -7,7 +7,7 @@
 // linkProblems() is the links check run by `npm run content:check` (tools/ledger-links-check.mjs).
 // sharedMeanings() builds content/ledger/shared-meanings.json, the index the app reads to show the shared meanings
 // on word cards (`npm run ledger:shared` writes it; the check fails when it is out of date).
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseCsv } from '../review-fixes.mjs';
@@ -175,6 +175,59 @@ export function sharedMeanings(tabs, liveCardIds) {
     const s = senses.get(id);
     const e = exactWords.get(id) ?? { E: [], J: [] };
     out.senses[id] = { en: s['Gloss (EN)'].trim(), ja: s['Gloss (JA)'].trim(), words: { en: e.E, ja: e.J } };
+  }
+  return out;
+}
+
+/** The cards of every live pack under content/ms. */
+function walk(dir) {
+  return readdirSync(dir).flatMap((name) => {
+    const p = join(dir, name);
+    return statSync(p).isDirectory() ? walk(p) : p.endsWith('.json') ? [p] : [];
+  });
+}
+
+export function liveCards(root = ROOT) {
+  const cards = [];
+  for (const f of walk(join(root, 'content', 'ms'))) {
+    const p = JSON.parse(readFileSync(f, 'utf8'));
+    if (p.status === 'live') cards.push(...(p.cards ?? []));
+  }
+  return cards;
+}
+/**
+ * The ledger is the one word reference for both apps (Sam, 11 Dec 2026): a card's gloss comes from its ledger row. Each language
+ * must be the row's whole Meaning, one of its «; » («；») parts, or the gloss of one of the row's senses (a card that teaches one
+ * sense of a word with several, as «sekali» once / very). A card listed on several rows passes when one of them fits.
+ */
+export function cardGlossProblems(tabs, cards) {
+  const senses = new Map(tabs.senses.rows.map((s) => [s.ID, s]));
+  const senseOf = new Map(); // row ID → senses
+  for (const l of tabs.links.rows) {
+    if (l.Type !== 'sense' || !live(l.Status) || l['From ID'][0] !== 'L') continue;
+    const s = resolveSense(senses, l['To ID']);
+    if (s) senseOf.set(l['From ID'], [...(senseOf.get(l['From ID']) ?? []), s]);
+  }
+  const rowsOf = new Map(); // card ID → ledger rows
+  for (const r of tabs.ledger.rows) {
+    if (!live(r['Review status'])) continue;
+    for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter(Boolean)) rowsOf.set(id, [...(rowsOf.get(id) ?? []), r]);
+  }
+  const allowed = (r, lang) => {
+    const whole = r[lang === 'en' ? 'Meaning (EN)' : 'Meaning (JA)'].trim();
+    const parts = whole.split(lang === 'en' ? /;\s+/ : /；/).map((x) => x.trim());
+    const glosses = (senseOf.get(r.ID) ?? []).map((s) => s[lang === 'en' ? 'Gloss (EN)' : 'Gloss (JA)'].trim());
+    return new Set([whole, ...parts, ...glosses]);
+  };
+  const out = [];
+  for (const c of cards) {
+    const rows = rowsOf.get(c.id);
+    if (!rows) continue;
+    for (const lang of ['en', 'ja']) {
+      const g = (c[`gloss_${lang}`] ?? '').trim();
+      if (!rows.some((r) => allowed(r, lang).has(g)))
+        out.push(`${c.id} gloss_${lang} «${g}» is not in its ledger row (${rows.map((r) => `${r.ID} «${r[lang === 'en' ? 'Meaning (EN)' : 'Meaning (JA)']}»`).join(', ')})`);
+    }
   }
   return out;
 }
