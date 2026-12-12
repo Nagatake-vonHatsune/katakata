@@ -116,6 +116,9 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
     await page.locator('.lanjut-item[data-part="simpulan"]').click();
     await page.waitForSelector('.simp-set-item');
     assert((await page.locator('.simp-set-item').count()) === 7, `simpulan (${lang}): seven sets`);
+    // the concept ladders that point here (Sam, 12 Dec 2026, «Add the links»)
+    const simpLadder = await page.locator('.konsep-hub-link[data-hub="simpulan"] a').evaluateAll((as) => as.map((a) => a.getAttribute('data-concept')));
+    assert(simpLadder.join() === 'describing', `simpulan (${lang}): «See the whole ladder» links describing (${simpLadder.join()})`);
     if (lang === 'en') await shot('02-sets-en', { fullPage: true });
 
     // every set: its cards
@@ -174,6 +177,8 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
     await page.locator('.lanjut-item[data-part="imbuhan"]').click();
     await page.waitForSelector('.imb-part-item');
     assert((await page.locator('.imb-part-item').count()) === IMB_PARTS.length, `imbuhan (${lang}): ${IMB_PARTS.length} parts`);
+    const imbLadder = await page.locator('.konsep-hub-link[data-hub="imbuhan"] a').evaluateAll((as) => as.map((a) => a.getAttribute('data-concept')));
+    assert(imbLadder.join() === 'comparison,passive,mishaps-apology,ms-affixes', `imbuhan (${lang}): «See the whole ladder» links four concepts (${imbLadder.join()})`);
     if (lang === 'en') await shot('10-imbuhan-parts-en', { fullPage: true });
     for (const p of IMB_PARTS) {
       await page.goto(BASE + '#/lanjut/imbuhan/' + p);
