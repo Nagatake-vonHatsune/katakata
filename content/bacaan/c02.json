@@ -225,7 +225,44 @@
         "ja": "この人の趣味は{hobby}です。"
       },
       "slot": "hobby"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Asal dia dari ...",
+        "en": "He is from ...",
+        "ja": "彼の出身は…"
+      },
+      "slot": "city"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dia kerja apa?",
+        "en": "What is his job?",
+        "ja": "彼の仕事は何ですか。"
+      },
+      "slot": "job"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apa hobi dia?",
+        "en": "What is his hobby?",
+        "ja": "彼の趣味は何ですか。"
+      },
+      "slot": "hobby"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dia tinggal di {live}.",
+        "en": "He lives in {live}.",
+        "ja": "彼は{live}に住んでいます。"
+      },
+      "slot": "live"
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 5
 }

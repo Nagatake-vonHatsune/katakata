@@ -186,7 +186,87 @@
         "ja": "{nb}には子どもが何人いますか。"
       },
       "slot": "kids"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Emi berasal dari {city}.",
+        "en": "Emi comes from {city}.",
+        "ja": "エミさんは{city}出身です。"
+      },
+      "slot": "city"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siapa jiran Emi?",
+        "en": "Who is Emi's neighbour?",
+        "ja": "エミさんの隣人は誰ですか。"
+      },
+      "slot": "nb"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{nb} ada {kids} anak.",
+        "en": "{nb} has {kids} children.",
+        "ja": "{nb}さんには子どもが{kids}います。"
+      },
+      "slot": "kids"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Pukul berapa Emi bersarapan?",
+        "en": "What time does Emi have breakfast?",
+        "ja": "エミさんは何時に朝食をとりますか。"
+      },
+      "options": [
+        {
+          "ms": "Pukul enam.",
+          "en": "At six.",
+          "ja": "6時。"
+        },
+        {
+          "ms": "Pukul lapan.",
+          "en": "At eight.",
+          "ja": "8時。"
+        },
+        {
+          "ms": "Pukul sembilan.",
+          "en": "At nine.",
+          "ja": "9時。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Emi dan {nb} berbual dalam bahasa apa?",
+        "en": "What language do Emi and {nb} chat in?",
+        "ja": "エミさんと{nb}さんは何語で話しますか。"
+      },
+      "options": [
+        {
+          "ms": "Bahasa Melayu.",
+          "en": "Malay.",
+          "ja": "マレー語。"
+        },
+        {
+          "ms": "Bahasa Jepun.",
+          "en": "Japanese.",
+          "ja": "日本語。"
+        },
+        {
+          "ms": "Bahasa Inggeris.",
+          "en": "English.",
+          "ja": "英語。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

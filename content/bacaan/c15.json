@@ -195,7 +195,70 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Beg itu berwarna {colour}.",
+        "en": "The bag is {colour}.",
+        "ja": "そのかばんは{colour}色です。"
+      },
+      "slot": "colour"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Beg itu ada apa?",
+        "en": "What does the bag have?",
+        "ja": "そのかばんには何がありますか。"
+      },
+      "slot": "feature"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Beg itu yang {size}.",
+        "en": "The bag is the {size} one.",
+        "ja": "そのかばんは{size}ほうです。"
+      },
+      "slot": "size"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Lelaki yang jumpa beg itu memakai {wear}.",
+        "en": "The man who found the bag is wearing {wear}.",
+        "ja": "かばんを見つけた男の人は{wear}を身につけています。"
+      },
+      "slot": "wear"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Lelaki itu jumpa beg di mana?",
+        "en": "Where did the man find the bag?",
+        "ja": "男の人はどこでかばんを見つけましたか。"
+      },
+      "options": [
+        {
+          "ms": "Di lobi.",
+          "en": "In the lobby.",
+          "ja": "ロビーで。"
+        },
+        {
+          "ms": "Di kafe.",
+          "en": "At the café.",
+          "ja": "カフェで。"
+        },
+        {
+          "ms": "Di bilik.",
+          "en": "In a room.",
+          "ja": "部屋で。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

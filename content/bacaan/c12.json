@@ -203,7 +203,61 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Unit nombor berapa?",
+        "en": "What is the unit number?",
+        "ja": "部屋番号は何番ですか。"
+      },
+      "slot": "unit"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ada kebocoran di siling {room}.",
+        "en": "There is a leak in the {room} ceiling.",
+        "ja": "{room}の天井で水漏れがあります。"
+      },
+      "slot": "room"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Unit itu di tingkat berapa?",
+        "en": "Which floor is the unit on?",
+        "ja": "その部屋は何階ですか。"
+      },
+      "slot": "floor"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Juruteknik sedang buat apa?",
+        "en": "What is the technician doing?",
+        "ja": "技術者は何をしていますか。"
+      },
+      "options": [
+        {
+          "ms": "Membaiki paip di blok lain.",
+          "en": "Repairing a pipe in another block.",
+          "ja": "別の棟でパイプを修理しています。"
+        },
+        {
+          "ms": "Menghantar bungkusan.",
+          "en": "Delivering a parcel.",
+          "ja": "荷物を届けています。"
+        },
+        {
+          "ms": "Minum kopi di kafe.",
+          "en": "Drinking coffee at a café.",
+          "ja": "カフェでコーヒーを飲んでいます。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

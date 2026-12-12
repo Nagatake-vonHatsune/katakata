@@ -190,7 +190,35 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mei Ling mahu {num} {item}.",
+        "en": "Mei Ling wants {num} {item}.",
+        "ja": "メイリンさんは{item}を{num}つほしいです。"
+      },
+      "slot": "num"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mei Ling juga mahu {extra}.",
+        "en": "Mei Ling also wants {extra}.",
+        "ja": "メイリンさんは{extra}もほしいです。"
+      },
+      "slot": "extra"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Semua berapa ringgit?",
+        "en": "How many ringgit altogether?",
+        "ja": "全部で何リンギットですか。"
+      },
+      "slot": "total"
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

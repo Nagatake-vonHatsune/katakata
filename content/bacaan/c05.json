@@ -182,7 +182,61 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kenji mahu {drink}.",
+        "en": "Kenji wants {drink}.",
+        "ja": "健二さんは{drink}がほしいです。"
+      },
+      "slot": "drink"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenji makan apa?",
+        "en": "What is Kenji eating?",
+        "ja": "健二さんは何を食べていますか。"
+      },
+      "slot": "dish"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{dish} itu sedap, tetapi {taste}.",
+        "en": "The {dish} is tasty, but {taste}.",
+        "ja": "{dish}はおいしいけど、{taste}です。"
+      },
+      "slot": "taste"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Aini mahu minum apa?",
+        "en": "What does Aini want to drink?",
+        "ja": "アイニさんは何を飲みたいですか。"
+      },
+      "options": [
+        {
+          "ms": "Air kosong yang sejuk.",
+          "en": "Cold plain water.",
+          "ja": "冷たいお水。"
+        },
+        {
+          "ms": "Teh panas.",
+          "en": "Hot tea.",
+          "ja": "温かい紅茶。"
+        },
+        {
+          "ms": "Kopi.",
+          "en": "Coffee.",
+          "ja": "コーヒー。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }
