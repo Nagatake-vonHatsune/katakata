@@ -20,6 +20,7 @@ import { renderBanding } from './views/banding';
 import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
 import { renderKonsep } from './views/konsep';
+import { renderLanjut } from './views/lanjut';
 import { deepLink } from './core/route';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
@@ -112,6 +113,8 @@ function render(): void {
       return renderSambung(root, go, arg, sub, extra);
     case 'sifat':
       return renderSifat(root, go, arg, sub, extra);
+    case 'lanjut':
+      return renderLanjut(root, go, arg, sub);
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'bacaan':

@@ -1,7 +1,7 @@
 name: e2e
 
 # The screen tests (tests/e2e/*.cjs, Playwright + headless Chromium) on every pull request and every push to main,
-# the same fifteen scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
+# the same sixteen scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
 # served on 4179) and shots-final-polish.cjs (screenshots only) are left out, as in HANDOFF.
 on:
   pull_request:
@@ -35,6 +35,7 @@ jobs:
       SIFAT_SHOT_DIR: e2e-shots/sifat
       GURU_PRINT_SHOT_DIR: e2e-shots/guru-print
       BACAAN_SHOT_DIR: e2e-shots/bacaan
+      LANJUT_SHOT_DIR: e2e-shots/lanjut
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -60,14 +61,14 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan; do
+          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
-          echo "All fifteen e2e scripts passed."
+          echo "All sixteen e2e scripts passed."
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
