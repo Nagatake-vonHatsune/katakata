@@ -45,6 +45,7 @@
         }
       }
     },
+    "ask": { "type": "integer", "minimum": 3, "description": "How many of the questions a visit asks, drawn anew each visit (default: all, in a random order)." },
     "ja_review": { "enum": ["pending", "done"] }
   }
 }

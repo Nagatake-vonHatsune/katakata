@@ -7,6 +7,7 @@
 // (sambung:ms2:…).
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import { hsPlayUrl } from '../core/kala';
 import {
   actOf, CAUSE_PAIRS, evalPairs, explorerActs, explorerPicture, explorerSays, explorerStart, HS_EPISODES, PART_CHAPTER, propOf, reasonOf, round, RULES,
@@ -370,7 +371,7 @@ function answerText(o: SambungShown): string {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart, l2 = false): void {
-  const qs = l2 ? round2(part, Math.random) : round(part, Math.random);
+  const qs = freshRound(`sambung:${part}:${l2 ? 2 : 1}`, () => (l2 ? round2(part, Math.random) : round(part, Math.random)), (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {

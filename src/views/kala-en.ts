@@ -4,6 +4,7 @@
 // touches the review schedule. Records in state.kala.en, mistakes as kala:en:<part>:<sentence>.
 // The levels are not yet checked against the English Grammar Profile (plan F0), so every level chip says so.
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import { activity, ACTIVITIES, type KalaShown } from '../core/kala';
 import {
   countEn, EN_GOING_WHEN, EN_HS, EN_LADDER, EN_PART_FORMS, EN_PART_ICON, EN_PART_LEVEL, EN_PART_TITLE, EN_PARTS, enActivitiesFor, enApproxSentence,
@@ -310,7 +311,7 @@ function shownEl(s: EnShown, big: boolean): HTMLElement {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): void {
-  const qs = enRound(part, Math.random, 8);
+  const qs = freshRound(`kala:en:${part}`, () => enRound(part, Math.random, 8), (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {

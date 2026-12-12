@@ -5,7 +5,8 @@
  * review schedule doesn't change. The passages live in content/bacaan/cNN.json (src/core/bacaan.ts has the format).
  */
 import { getLang, t } from '../core/i18n';
-import { build, passageFor, seeded, type ShownLine, type ShownPassage } from '../core/bacaan';
+import { askCount, build, passageFor, seeded, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
+import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { topBar } from './widgets';
@@ -14,6 +15,8 @@ type Mode = 'read' | 'listen';
 
 interface View {
   chapter: number;
+  /** The passage's questions this visit asks, in order. */
+  asked: number[];
   seed: number;
   mode: Mode;
   meanings: boolean;
@@ -22,6 +25,8 @@ interface View {
 }
 
 const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
+/** The questions a new visit asks: a set from the passage's bank that leaves out the last visits' where it can, in a new order. */
+const newAsked = (p: BPassage): number[] => freshPick(`bacaan:${p.chapter}`, p.questions.length, askCount(p));
 
 /** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row). */
 function meaning(l: ShownLine): string {
@@ -37,13 +42,13 @@ export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: s
   const chapter = Number(arg);
   const p = passageFor(chapter);
   if (!p) return go('sedia');
-  const v: View = { chapter, seed: newSeed(), mode: 'read', meanings: false, textShown: false, picked: [] };
+  const v: View = { chapter, seed: newSeed(), asked: newAsked(p), mode: 'read', meanings: false, textShown: false, picked: [] };
   draw(root, go, v);
 }
 
 function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
   const p = passageFor(v.chapter)!;
-  const shown = build(p, seeded(v.seed));
+  const shown = build(p, seeded(v.seed), v.asked);
   if (v.picked.length !== shown.questions.length) v.picked = shown.questions.map(() => null);
   const ui = getLang();
   const redraw = (): void => draw(root, go, v);
@@ -83,7 +88,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
         textVisible ? passageText(shown, v.meanings || v.mode === 'listen') : h('p', { class: 'muted bacaan-hidden' }, t('bacaan.hidden')),
       ),
       questionsSection(shown, v, redraw),
-      h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
+      h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.asked = newAsked(p)), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
       h('p', { class: 'muted small' }, t('bacaan.practice_only'), ui === 'ja' && p.ja_review === 'pending' ? ' ' + t('guru.ja_draft') : ''),
     ),
   );
