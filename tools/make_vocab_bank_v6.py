@@ -1127,6 +1127,33 @@ def sam_1211(b):
     b.remove_kelas("ms-c17-016")
 
 
+# Lebih & Paling Level 2 words (Sam, 12 Dec 2026: "Take all eight"): six new rows L-2042 to L-2047 and Ch16 beside the Dunia
+# cards of L-0479 lupa and L-0573 telefon. They are newer than LEDGER_BASELINE, so they are read from the snapshot in the working
+# tree, without any c16 card a later write-back added; the Dunia cards stay beside the new class cards. Appended at the end of c16
+# (no earlier card ID moves). Every example passes tools/stage-check.mjs at chapter 16. The Japanese notes are `kelas_note_ja`.
+BANDING2_CARDS = [
+    ("L-2042", "ter- + dekat (Ch7): the nearest. The ter- of termurah (Ch6), «the most», not the ter- of accidents. The same as «paling dekat»: Kedai itu terdekat."),
+    ("L-2043", "ter- + jauh (Ch7): the farthest. The same as «paling jauh»: Hospital itu terjauh."),
+    ("L-2044", "ter- + tua (Ch15): the oldest, of people. The same as «paling tua»: Encik Rahman tertua."),
+    ("L-2045", "ter- + muda (Ch15): the youngest. The same as «paling muda»: Cik Mei Ling termuda."),
+    ("L-2046", "The same age; a peer. Learn it as a whole word. «sebaya dengan» means «sama umur dengan» (Ch3): Encik Tanaka sebaya dengan Puan Aini."),
+    ("L-2047", "A bus. Saya terlepas bas."),
+    ("L-0573", "A phone: the card you know from Dunia, now a class word. The root of menelefon (Ch11). Saya tertinggal telefon di rumah."),
+    ("L-0479", "To forget: the card you know from Dunia, now a class word. «terlupa» (above) says it happened without meaning to. Maaf, saya lupa nama awak."),
+]
+
+
+def banding2_words(b):
+    text = (ROOT / "content/ledger/malay-ledger.csv").read_text(encoding="utf-8")
+    rows = {r["ID"]: r for r in csv.DictReader(io.StringIO(text, newline=""))}
+    for lid, _ in BANDING2_CARDS:
+        row = dict(rows[lid])
+        row["Kata-Kata (card IDs)"] = ", ".join(i.strip() for i in row["Kata-Kata (card IDs)"].split(",") if i.strip() and not i.strip().startswith("ms-c16-"))
+        b.ledger[lid] = row
+    for lid, note in BANDING2_CARDS:
+        b.add_kelas(16, lid, note=note)
+
+
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}
 
 
@@ -1149,6 +1176,7 @@ def main():
         sam_notes_1117(b)
         s2b_cards(b)
         sam_1211(b)
+        banding2_words(b)
     marked = b.mark_seen_twins()
     built = min(a.through, max(CHAPTERS))
     b.wb["README"]["A1"] = (
