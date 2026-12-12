@@ -10,6 +10,7 @@ import { SET_EMOJI, SET_WORDS, SIMPULAN_SETS, idiomsOf, meaningText, simpulanRou
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
+import { ladderLinks } from './konsep';
 import { topBar } from './widgets';
 import { renderImbuhan } from './lanjut-imbuhan';
 
@@ -85,6 +86,7 @@ function renderSimpulan(root: HTMLElement, go: (r: string) => void): void {
           ),
         ),
       ),
+      ladderLinks('simpulan'),
     ),
   );
 }

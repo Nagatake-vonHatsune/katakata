@@ -7,6 +7,7 @@ import { freshRound } from '../core/fresh';
 import { IMB, IMB_PARTS, IMB_PART_MS, imbMeaning, imbRound, meaningOf, type ImbItem, type ImbPart, type ImbQuestion } from '../core/imbuhan';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
+import { ladderLinks } from './konsep';
 import { topBar } from './widgets';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -39,6 +40,7 @@ export function renderImbuhan(root: HTMLElement, go: (r: string) => void, sub?: 
           ),
         ),
       ),
+      ladderLinks('imbuhan'),
     ),
   );
 }

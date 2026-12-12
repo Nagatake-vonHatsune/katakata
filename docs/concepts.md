@@ -14,19 +14,19 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [frequency](#frequency) | 9 / 3 | 1 / 4 |
 | [time-dates](#time-dates) | 22 / 0 | 5 / 1 |
 | [numbers-quantity](#numbers-quantity) | 10 / 3 | 3 / 2 |
-| [comparison](#comparison) | 13 / 3 | 2 / 3 |
+| [comparison](#comparison) | 14 / 2 | 2 / 3 |
 | [place-direction](#place-direction) | 11 / 1 | 4 / 2 |
-| [describing](#describing) | 25 / 1 | 4 / 2 |
+| [describing](#describing) | 26 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
 | [requests-politeness](#requests-politeness) | 19 / 0 | 12 / 1 |
 | [linking](#linking) | 17 / 1 | 7 / 1 |
 | [modality](#modality) | 7 / 2 | 3 / 3 |
-| [passive](#passive) | 8 / 1 | 0 / 5 |
-| [mishaps-apology](#mishaps-apology) | 7 / 1 | 5 / 1 |
+| [passive](#passive) | 9 / 1 | 0 / 5 |
+| [mishaps-apology](#mishaps-apology) | 8 / 1 | 5 / 1 |
 | [invitations](#invitations) | 7 / 2 | 5 / 2 |
 | [register](#register) | 4 / 3 | 3 / 2 |
 | [greetings-self](#greetings-self) | 6 / 2 | 3 / 3 |
-| [ms-affixes](#ms-affixes) | 11 / 1 | n/a |
+| [ms-affixes](#ms-affixes) | 23 / 0 | n/a |
 
 ## tense-aspect
 
@@ -92,11 +92,12 @@ Comparison · 比較 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` `#/sifat/ms/abc` | `g:c16-g06` `f:c16-f05` `x18` `#/banding/ms/lebih/2` `#/banding/ms/sama/2` `#/banding/ms/paling/2` `#/banding/ms/mana/2` `#/banding/ms/ter/2` | **GAP** | **GAP** | **GAP** |
+| ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` `#/sifat/ms/abc` | `g:c16-g06` `f:c16-f05` `x18` `#/banding/ms/lebih/2` `#/banding/ms/sama/2` `#/banding/ms/paling/2` `#/banding/ms/mana/2` `#/banding/ms/ter/2` | `#/lanjut/imbuhan/ter` | **GAP** | **GAP** |
 | en † | **GAP** | **GAP** | `lesson:biz-numbers` | `lesson:biz-numbers` | **GAP** |
 
 - ms A1: x06 («dua kali ganda», «sebaik»); x07 («secepat»)
 - ms A2: g:c16-g06 (two ter-); x18 «lebih … daripada» frame
+- ms B1: Lanjutan Imbuhan ter- (ch17): «the most» sorted from «by accident»
 - en B1: (comparing periods)
 - en B2: same
 
@@ -119,10 +120,10 @@ Describing people and things · 人や物の描写 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` | `lf:*@3` | **GAP** |
+| ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `#/lanjut/simpulan` `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` | `lf:*@3` | **GAP** |
 | en † | **GAP** | `ep:daily-life/lost_wallet` | `talk:report-problem@2` `fw:problem_place_time` | `talk:describe-process@3` | **GAP** |
 
-- ms B1: ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail)
+- ms B1: Lanjutan Simpulan Bahasa (ch17): body-word idioms that describe people (baik hati, keras kepala); ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail)
 - ms B2: ms ladders band 3
 - en A2: band 1
 
@@ -187,11 +188,11 @@ The passive · 受け身 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `lf:passive_di` | `lf:passive_di@3` | **GAP** |
+| ms | `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `#/lanjut/imbuhan/di` `lf:passive_di` | `lf:passive_di@3` | **GAP** |
 | en † | **GAP** | **GAP** | **GAP** | **GAP** | **GAP** |
 
 - ms A2: x18 «sudah … oleh»
-- ms B1: (ms ladders)
+- ms B1: Lanjutan Imbuhan di- (ch17); (ms ladders)
 - ms B2: same
 - en B1: (no Focus topic; passives appear only incidentally)
 
@@ -201,11 +202,11 @@ Mishaps and apologising · うっかりとおわび (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c01-g05` | `g:c16-g02..g09` `f:c16-f01..f06` `x16` | `ep:daily-life/wrong_order` `ep:home-condo/blocked_car` | `lf:*@3` | **GAP** |
+| ms | `g:c01-g05` | `g:c16-g02..g09` `f:c16-f01..f06` `x16` | `#/lanjut/imbuhan/ter` `ep:daily-life/wrong_order` `ep:home-condo/blocked_car` | `lf:*@3` | **GAP** |
 | en † | **GAP** | `lf:apology_opener@1` | `talk:explain-delay@2` `fw:acknowledge_apologise_thank` | `lesson:daily-services` | `email:apologise@4` |
 
 - ms A2: Stage 2 compulsory mishap card (ch16)
-- ms B1: ep:daily-life/wrong_order (ch16), ep:home-condo/blocked_car
+- ms B1: Lanjutan Imbuhan ter- «by accident» (tertinggal, ch17); ep:daily-life/wrong_order (ch16), ep:home-condo/blocked_car
 - ms B2: ms ladders band 3
 
 ## invitations
@@ -257,10 +258,10 @@ Malay affixes (ber-, meN-, di-, -kan, -i, ter-) · マレー語の接辞 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c09-g02` `g:c08-g03` `g:c02-g10` `g:c02-g11` | `g:c10-g02` `g:c11-g02` `g:c12-g02` `g:c12-g04` `g:c16-g02` | **GAP** | `lf:affixed_verbs@3` | `lf:affixed_verbs@4` |
+| ms | `g:c09-g02` `g:c08-g03` `g:c02-g10` `g:c02-g11` | `g:c10-g02` `g:c11-g02` `g:c12-g02` `g:c12-g04` `g:c16-g02` | `#/lanjut/imbuhan/ber` `#/lanjut/imbuhan/meN` `#/lanjut/imbuhan/di` `#/lanjut/imbuhan/ter` `#/lanjut/imbuhan/kan` `#/lanjut/imbuhan/i` `#/lanjut/imbuhan/peN` `#/lanjut/imbuhan/an` `#/lanjut/imbuhan/keAn` `#/lanjut/imbuhan/peNan` `#/lanjut/imbuhan/perAn` `#/lanjut/imbuhan/akar` | `lf:affixed_verbs@3` | `lf:affixed_verbs@4` |
 
 - ms A1: di- (g:c09-g02); se- counters (g:c08-g03); pe-/-an nouns (g:c02-g10, g:c02-g11)
 - ms A2: ch10 ber-, ch11 meN-, ch12 -kan/-i, ch16 ter-
-- ms B1: B1 to C1: HS ms bands 3 to 4 (lf:affixed_verbs, 359 uses); band 2 has no affixed verbs
+- ms B1: Lanjutan Imbuhan (ch17, after Level 2): one trainer per main affix, added with Sam's OK on 12 Dec 2026. B2 to C1: HS ms bands 3 to 4 (lf:affixed_verbs, 359 uses); band 2 has no affixed verbs
 - ms B2: HS ms bands 3 to 4
 - ms C1: HS ms bands 3 to 4

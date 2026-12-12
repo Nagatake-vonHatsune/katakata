@@ -115,13 +115,15 @@ export interface ConceptView {
 }
 
 /** The drills, as the route's first segment: their product title, icon and the key of a part's description. */
-const DRILL: Record<string, { title: string; icon: string; part: (arg: string | undefined, sub: string | undefined) => string | null }> = {
+const DRILL: Record<string, { title: string; icon: string; part: (arg: string | undefined, sub: string | undefined) => string | string[] | null }> = {
   kala: { title: 'kala.title', icon: '⏳', part: (a, s) => (s ? (a === 'en' ? `kala.en.part.${s}` : `kala.part.${s}`) : null) },
   nombor: { title: 'nm.title', icon: '🔢', part: (a) => (a ? `nm.part.${a}` : null) },
   banding: { title: 'banding.title', icon: '⚖️', part: (_a, s) => (s ? `banding.part.${s}` : null) },
   sambung: { title: 'sambung.title', icon: '🔗', part: (_a, s) => (s ? `sambung.part.${s}` : null) },
   sifat: { title: 'sifat.title', icon: '🎨', part: (_a, s) => (s === 'abc' ? 'abc.title' : s ? `sifat.part.${s}` : null) },
   silap: { title: 'silap.title', icon: '🛟', part: (_a, s) => (s ? `silap.pack.${s}` : null) },
+  // Lanjutan (#/lanjut/simpulan, #/lanjut/imbuhan[/<part>]): the trainer, then an Imbuhan part's description.
+  lanjut: { title: 'lanjut.title', icon: '🧩', part: (a, s) => (a ? [`lanjut.part.${a}`, ...(a === 'imbuhan' && s ? [`imb.part.${s}`] : [])] : null) },
 };
 
 const words = (id: string) => id.replace(/[_-]/g, ' ');
@@ -155,7 +157,7 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
         const level2 = p.route === 'sifat' && p.extra === 1 && (p as { rest?: string[] }).rest?.[0] === '2';
         // Tenses & Frequency (`#/kala/en/<part>`) is the English side of Sudah & Selalu, under its own name.
         const title = p.route === 'kala' && p.arg === 'en' ? 'kala.en.title' : drill.title;
-        return { ptr, app, label: [`${drill.icon} ${tt(title)}`, part ? tt(part) : null, level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
+        return { ptr, app, label: [`${drill.icon} ${tt(title)}`, ...[part ?? []].flat().map((k) => tt(k)), level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
       }
       if (p.route === 'sedia' && p.arg) return { ptr, app, label: [chapter(Number(p.arg)), p.sub === 'x' ? tt('konsep.stage') : null].filter(Boolean).join(' · ') };
       return { ptr, app, label: ptr };
@@ -221,9 +223,9 @@ export function conceptIndex(ui: Lang): IndexItem[] {
 
 // ---------------------------------------------------------------- drill hubs
 
-export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat';
+export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat' | 'simpulan' | 'imbuhan';
 /** The route a hub lives at, without «#/»: a concept lists the drill when one of its Malay pointers is this route or sits under it. */
-export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms', sifat: 'sifat/ms' };
+export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms', sifat: 'sifat/ms', simpulan: 'lanjut/simpulan', imbuhan: 'lanjut/imbuhan' };
 /**
  * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling and
  * Sebab & Kalau have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.

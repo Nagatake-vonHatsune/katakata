@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { loadKataKata } from '../../tools/concepts-check.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
 import { parsePointer, resolvePointer } from '../../src/core/pointers.mjs';
+import { IMB_PARTS } from '../../src/core/imbuhan';
 import { BACK_KONSEP, CONCEPTS, conceptById, conceptIndex, conceptName, conceptView, HUB_FALLBACK, HUB_ROUTE, hsLink, hubConcepts, konsepBack, LEVEL_LIST, type Hub } from '../../src/core/konsep';
 import type { Lang } from '../../src/core/i18n';
 import en from '../../i18n/en.json';
@@ -68,6 +69,16 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('focus:tenses/pp_ps@2', 'en')).toBe(false);
     expect(bad('focus:tenses/pp_ps@2', 'ms')).toBe(true);
     expect(bad('nonsense')).toBe(true);
+    // Lanjutan (Sam, 12 Dec 2026, «Add the links»): the two trainers, a set or a part, Malay rungs only
+    expect(bad('#/lanjut/simpulan')).toBe(false);
+    expect(bad('#/lanjut/simpulan/hati')).toBe(false);
+    expect(bad('#/lanjut/imbuhan/meN')).toBe(false);
+    expect(bad('#/lanjut/imbuhan/peNan')).toBe(false);
+    expect(bad('#/lanjut/imbuhan/men')).toBe(true);
+    expect(bad('#/lanjut/simpulan/telinga')).toBe(true);
+    expect(bad('#/lanjut/imbuhan/di/more')).toBe(true);
+    expect(bad('#/lanjut/other')).toBe(true);
+    expect(bad('#/lanjut/imbuhan/di', 'en')).toBe(true);
   });
 });
 
@@ -217,6 +228,10 @@ describe('every concept renders, in every interface language', () => {
     // Warna & Saiz Level 2 (Sam, 9 Dec 2026, Journal 325): the in-app link is the three-segment route and the label says Level 2
     expect(line('comparison', 'ms', 'A1', '#/sifat/ms/abc')).toMatchObject({ app: 'sifat/ms/abc', label: expect.stringMatching(/Warna & Saiz · A·B·C/) });
     expect(line('describing', 'ms', 'A2', '#/sifat/ms/warna/2')).toMatchObject({ app: 'sifat/ms/warna/2', label: expect.stringMatching(/Warna & Saiz · .+ · Level 2/) });
+    // Lanjutan (Sam, 12 Dec 2026): the trainer, then an Imbuhan part's description
+    expect(line('describing', 'ms', 'B1', '#/lanjut/simpulan')).toMatchObject({ app: 'lanjut/simpulan', label: '🧩 Lanjutan · Simpulan Bahasa (idioms)' });
+    expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di')).toMatchObject({ app: 'lanjut/imbuhan/di', label: expect.stringMatching(/^🧩 Lanjutan · Imbuhan \(affixes\) · The passive/) });
+    expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di', 'ja').label).toMatch(/^🧩 発展（Lanjutan） · Imbuhan（接辞） · 受け身/);
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
     expect(line('tense-aspect', 'ms', 'A1', 'g:c04-g06')).toEqual({ ptr: 'g:c04-g06', app: 'sedia/4', label: 'Chapter 4 · grammar point 6' });
     expect(line('tense-aspect', 'ms', 'A1', 'f:c04-f03..f06')).toEqual({ ptr: 'f:c04-f03..f06', app: 'sedia/4', label: 'Chapter 4 · sentence patterns 3 to 6' });
@@ -279,6 +294,16 @@ describe('«See the whole ladder» on the drill hubs', () => {
         expect(Object.values(c.rungs.ms!).flat().some((p) => p === base || p.startsWith(base + '/')), `${hub} ${c.id}`).toBe(true);
       }
     }
+  });
+  it('Lanjutan: Simpulan Bahasa and Imbuhan list the concepts whose Malay B1 rungs point at them (Sam, 12 Dec 2026, «Add the links»)', () => {
+    expect(ids('simpulan')).toEqual(['describing']);
+    expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes']);
+    const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1;
+    expect(b1('ms-affixes')).toEqual(IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`));
+    expect(b1('comparison')).toEqual(['#/lanjut/imbuhan/ter']);
+    expect(b1('passive')[0]).toBe('#/lanjut/imbuhan/di');
+    expect(b1('mishaps-apology')[0]).toBe('#/lanjut/imbuhan/ter');
+    expect(b1('describing')[0]).toBe('#/lanjut/simpulan');
   });
   it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Sebab & Kalau today; Warna & Saiz is listed since 9 Dec 2026, Lebih & Paling since 12 Dec 2026)', () => {
     for (const hub of ['sambung'] as Hub[]) {
