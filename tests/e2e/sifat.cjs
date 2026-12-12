@@ -939,7 +939,7 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
       if (step === 'b') await shot('abc-card-b', q, { fullPage: true });
       await q.click('.abc-play');
       for (let k = 0; k < 5; k++) {
-        await q.waitForSelector(`.abc-round .nm-feedback`);
+        await q.waitForSelector('.abc-round .nm-options, .abc-round .nm-builder');
         if ((await q.locator('.nm-builder').count()) > 0) {
           const want = (await q.locator('.nm-builder').getAttribute('data-answer')).split(' ');
           for (const w of want) await q.locator('.nm-bank .tile', { hasText: new RegExp('^' + w + '$') }).first().click();

@@ -388,7 +388,8 @@ const fits = (page) => page.evaluate(() => {
       assert(!!(await page.$('.cl-kq-answer .kala-meaning')), `⏳ Level 2 slide ${i + 1}: R reveals the answer and its meaning`);
       await page.keyboard.press('ArrowRight');
     }
-    assert(kbabs.every((x) => /^Bab (9|10|11)$/.test(x)) && kbabs.filter((x) => x === 'Bab 11').length >= 4, `a Level 2 class round is at least half chapter 11, each labelled (${kbabs.join(' ')})`);
+    // Level 2 asks items from chapter 7 on (question2's `fit`: «pergi ke pantai», «ke Malaysia» are chapter 7 lines since the S2b sync of 10 Dec).
+    assert(kbabs.every((x) => /^Bab (7|9|10|11)$/.test(x)) && kbabs.filter((x) => x === 'Bab 11').length >= 4, `a Level 2 class round is at least half chapter 11, each labelled (${kbabs.join(' ')})`);
     await page.click('.cl-done .btn:not(.btn-primary)');
     await page.waitForSelector('.launcher');
     await page.click('[data-tab=kala]');
