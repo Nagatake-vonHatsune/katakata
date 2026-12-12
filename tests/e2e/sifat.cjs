@@ -901,6 +901,80 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await p.close();
   }
 
+  // A·B·C (#/sifat/ms/abc): plain → lebih → sama → paling → ter-. A chapter 5 learner opens step A only; a chapter 6 learner
+  // plays a round of each step (every answer right, 5 / 5) and the pack writes nothing; a chapter 16 learner sees the chapter 16
+  // ter- words on step E's card, linked to Lebih & Paling.
+  {
+    const c = await browser.newContext({ ...devices['Pixel 7'] });
+    await c.addInitScript(seededRandom);
+    const p = await c.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await seed(p, learnerAt(5, 'en'));
+    await p.goto(BASE + '#/sifat/ms');
+    await p.waitForSelector('.abc-hub');
+    await p.locator('.abc-hub button').click();
+    await p.waitForSelector('.abc-step-item');
+    assert(p.url().endsWith('#/sifat/ms/abc'), 'A·B·C: the hub button opens #/sifat/ms/abc');
+    const openSteps = await p.locator('.abc-step-item:not([disabled])').evaluateAll((els) => els.map((e) => e.getAttribute('data-step')));
+    assert(openSteps.join('') === 'a', `A·B·C: a chapter 5 learner has step A only (${openSteps.join('')})`);
+    await p.goto(BASE + '#/sifat/ms/abc/d');
+    await p.waitForSelector('.abc-step-item');
+    assert(p.url().endsWith('#/sifat/ms/abc'), 'A·B·C: a locked step\'s link goes back to the pack at chapter 5');
+    await c.close();
+
+    const c6 = await browser.newContext({ ...devices['Pixel 7'] });
+    await c6.addInitScript(seededRandom);
+    const q = await c6.newPage();
+    q.on('pageerror', (e) => errors.push(e.message));
+    await seed(q, learnerAt(6, 'en'));
+    await q.goto(BASE + '#/sifat/ms/abc');
+    await q.waitForSelector('.abc-step-item');
+    assert((await q.locator('.abc-step-item:not([disabled])').count()) === 5, 'A·B·C: a chapter 6 learner has all five steps');
+    const before = canon(await readState(q));
+    for (const step of ['a', 'b', 'c', 'd', 'e']) {
+      await q.goto(BASE + '#/sifat/ms/abc/' + step);
+      await q.waitForSelector(`.abc-card[data-step="${step}"]`);
+      assert((await q.locator('.abc-card .abc-slip').count()) >= 2, `A·B·C ${step}: the card shows its slips`);
+      await collect(q);
+      if (step === 'b') await shot('abc-card-b', q, { fullPage: true });
+      await q.click('.abc-play');
+      for (let k = 0; k < 5; k++) {
+        await q.waitForSelector(`.abc-round .nm-feedback`);
+        if ((await q.locator('.nm-builder').count()) > 0) {
+          const want = (await q.locator('.nm-builder').getAttribute('data-answer')).split(' ');
+          for (const w of want) await q.locator('.nm-bank .tile', { hasText: new RegExp('^' + w + '$') }).first().click();
+          await q.click('.nm-check');
+        } else await q.click('.abc-opt[data-right="true"]');
+        await q.waitForSelector('.nm-next');
+        await collect(q);
+        if (step === 'c' && k === 0) await shot('abc-feedback-c', q, { fullPage: true });
+        await q.click('.nm-next');
+      }
+      await q.waitForSelector('.nm-score');
+      assert((await q.locator('.nm-score').innerText()).trim() === '5 of 5 right', `A·B·C ${step}: a round of five, all right`);
+    }
+    await q.waitForTimeout(300);
+    assert(canon(await readState(q)) === before, 'A·B·C: playing the pack leaves the saved state as before');
+    await c6.close();
+
+    const c16 = await browser.newContext({ ...devices['Pixel 7'] });
+    const r = await c16.newPage();
+    r.on('pageerror', (e) => errors.push(e.message));
+    await seed(r, learnerAt(16, 'en'));
+    await r.goto(BASE + '#/sifat/ms/abc/e');
+    await r.waitForSelector('.abc-card[data-step="e"]');
+    const t16 = await r.locator('.abc-ter16').innerText();
+    assert(['terdekat', 'terjauh', 'tertua', 'termuda'].every((w) => t16.includes(w)) && (await r.locator('.abc-link16').getAttribute('href')) === '#/banding/ms/ter/2', 'A·B·C: at chapter 16 step E lists terdekat, terjauh, tertua, termuda and links to Lebih & Paling Level 2');
+    await c16.close();
+    const c6e = await browser.newContext({ ...devices['Pixel 7'] });
+    const r6 = await c6e.newPage();
+    await seed(r6, learnerAt(6, 'en'));
+    await r6.goto(BASE + '#/sifat/ms/abc/e');
+    await r6.waitForSelector('.abc-card[data-step="e"]');
+    assert((await r6.locator('.abc-ter16').count()) === 0, 'A·B·C: at chapter 6 step E shows no chapter 16 words');
+    await c6e.close();
+  }
+
   // A first-run deep link: onboarding first, then the link opens (not Home).
   {
     const c = await browser.newContext({ ...devices['Pixel 7'] });

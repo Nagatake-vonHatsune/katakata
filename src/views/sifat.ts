@@ -27,6 +27,7 @@ import { readFirstCard } from './readfirst';
 import { colourLabel, sifatPicture } from './sifat-pictures';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
+import { renderAbc } from './sifat-abc';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -143,6 +144,8 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
   stopSpeech();
   // Malay only for now; #/sifat and any other language show the Malay hub.
   if (lang !== 'ms') return void history.replaceState(null, '', '#/sifat/ms'), renderSifat(root, go, 'ms', arg);
+  // #/sifat/ms/abc[/<step>]: the A·B·C comparison pack (sifat-abc.ts).
+  if (arg === 'abc') return renderAbc(root, go, sub);
   if (arg && (SIFAT_PARTS as string[]).includes(arg)) {
     // #/sifat/ms/<part>/2 is Level 2; where it is not open (before chapter 8, or «yang» before 15) the Level 1 screen shows.
     if (sub === '2' && !l2Here(arg as SifatPart)) return void history.replaceState(null, '', `#/sifat/ms/${arg}`), renderPart(root, go, arg as SifatPart);
@@ -169,6 +172,12 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
             ui === 'ms' ? null : h('span', { class: 'muted small' }, t('sifat.part.' + p)),
           ),
         ),
+      ),
+      h(
+        'section',
+        { class: 'stack abc-hub' },
+        h('h2', null, '🔤 ' + t('abc.title')),
+        h('button', { class: 'list-item nm-part-item abc-hub-item', type: 'button', onclick: () => go('sifat/ms/abc') }, h('span', { class: 'li-title', lang: 'ms' }, 'besar → lebih besar → paling besar → terbesar'), h('span', { class: 'muted small' }, t('abc.hub'))),
       ),
       hubLevel2(go),
       ladderLinks('sifat'),
