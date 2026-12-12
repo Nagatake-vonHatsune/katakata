@@ -125,7 +125,7 @@ async function answer(page, wrong = false) {
   await page.waitForSelector('.silap-pack-item');
   for (const [p, open] of Object.entries(OPEN_AT_2)) {
     const enabled = await page.locator(`.silap-pack-item[data-pack="${p}"]`).isEnabled();
-    assert(enabled === open.length > 0, `chapter 2: ${p} pack ${open.length ? 'open' : 'locked'}`);
+    assert(enabled === (open.length > 0), `chapter 2: ${p} pack ${open.length ? 'open' : 'locked'}`);
     if (!open.length) continue;
     await page.goto(BASE + `#/silap/ms/${p}`);
     await page.waitForSelector('.silap-step-item');
@@ -179,7 +179,7 @@ async function answer(page, wrong = false) {
       }
       await page.waitForSelector('.summary');
       assert(new Set(seen).size === 5, `${p} ${id}: five different sentences`);
-      if (p === 'tidak' && id === 'b') {
+      if (p === 'tidak' && id === 'a') {
         await shot('08-summary');
         // A repeat run shares no sentence with the run before.
         await page.goto(BASE + `#/silap/ms/${p}/${id}`);
@@ -193,7 +193,7 @@ async function answer(page, wrong = false) {
           await page.locator('.nm-next').click();
         }
         await page.waitForSelector('.summary');
-        assert(again.every((s) => !seen.includes(s)), 'tidak B: a repeat run shares no sentence with the run before');
+        assert(again.every((s) => !seen.includes(s)), 'tidak A: a repeat run shares no sentence with the run before');
       }
     }
   }
