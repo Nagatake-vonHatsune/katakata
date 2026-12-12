@@ -4,6 +4,7 @@
 // Steps open by chapter like the rest of Warna & Saiz (A at chapter 5, B to E at chapter 6; a teacher's device sees all).
 // Practice only: nothing is written (no record, no mistake log, no review schedule).
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
 import {
   ABC_CARD_EXTRA, ABC_CARDS, ABC_LINK, ABC_LINK16, ABC_STEP_CHAPTER, ABC_STEP_MS, ABC_STEPS, ABC_TER16, ABC_TER16_WORDS, abcMeaning, abcReading, abcRound,
@@ -99,7 +100,7 @@ function renderStep(root: HTMLElement, go: (r: string) => void, step: AbcStep): 
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): void {
-  const qs = abcRound(step);
+  const qs = freshRound(`sifat:abc:${step}`, () => abcRound(step), (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {

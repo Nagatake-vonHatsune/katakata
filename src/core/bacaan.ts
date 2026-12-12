@@ -41,6 +41,9 @@ export interface BPassage {
    *  hold a reference: {people}). */
   lines: Array<BText & { who?: string }>;
   questions: BQuestion[];
+  /** How many of `questions` a visit asks (default: all). With a bank longer than this, each visit asks a different set, in a
+   *  different order, so a repeat visit cannot be answered from memory (Sam, 12 Dec 2026). */
+  ask?: number;
   ja_review: 'pending' | 'done';
 }
 
@@ -127,6 +130,8 @@ export interface ShownPassage {
   setting: { en: string; ja: string };
   lines: ShownLine[];
   questions: ShownQuestion[];
+  /** The index in the passage's `questions` of each question shown, in the order shown. */
+  asked: number[];
 }
 
 const shown = (t: BText): ShownLine => ({ ms: t.ms, en: t.en, ja: t.ja });
@@ -134,16 +139,22 @@ const shown = (t: BText): ShownLine => ({ ms: t.ms, en: t.en, ja: t.ja });
 /** How many options a pick question shows (the right one and up to three others from the pool). */
 export const PICK_OPTIONS = 4;
 
-/** One visit's passage: the text and questions with every reference filled from a draw. */
-export function build(p: BPassage, rng: Rng): ShownPassage {
+/** How many questions a visit asks. */
+export const askCount = (p: BPassage): number => Math.min(p.ask ?? p.questions.length, p.questions.length);
+
+/** One visit's passage: the text and questions with every reference filled from a draw. `asked` names the questions to ask, in
+ *  order (indexes into `questions`); without it, `askCount` of them are drawn in a random order. */
+export function build(p: BPassage, rng: Rng, asked?: number[]): ShownPassage {
   const d = draw(p, rng);
+  const ids = asked ?? shuffled(p.questions.map((_, i) => i), rng).slice(0, askCount(p));
   const line = (t: BText & { who?: string }, over?: { ref: string; value: BText }): ShownLine => ({
     ms: fill(p, d, t, 'ms', over),
     en: fill(p, d, t, 'en', over),
     ja: fill(p, d, t, 'ja', over),
     ...(t.who ? { who: t.who.replace(REF, (_m, pool: string, i?: string) => valueOf(p, d, `${pool}.${i ?? 0}`).ms) } : {}),
   });
-  const questions = p.questions.map((q): ShownQuestion => {
+  const questions = ids.map((qi): ShownQuestion => {
+    const q = p.questions[qi];
     if (q.kind === 'choice') {
       const order = shuffled(q.options!.map((_, i) => i), rng);
       return { kind: 'choice', q: line(q.q), options: order.map((i) => shown(q.options![i])), answer: order.indexOf(q.answer!) };
@@ -169,7 +180,7 @@ export function build(p: BPassage, rng: Rng): ShownPassage {
     const other = (prefer.length ? prefer : pool2)[Math.floor(rng() * (prefer.length ? prefer.length : pool2.length))];
     return { kind: 'truefalse', q: line(q.q, { ref, value: p.pools[pool][other] }), options: [], answer: 1 };
   });
-  return { chapter: p.chapter, title: p.title, setting: p.setting, lines: p.lines.map((l) => line(l)), questions };
+  return { chapter: p.chapter, title: p.title, setting: p.setting, lines: p.lines.map((l) => line(l)), questions, asked: ids };
 }
 
 /** The positions of a pool the passage's lines refer to ({place.0}, {place.1} → [0, 1]). */

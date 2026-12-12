@@ -5,7 +5,8 @@ import { describe, expect, it } from 'vitest';
 import Ajv from 'ajv';
 import { Checker } from '../../tools/stage-rules.mjs';
 import schema from '../../content/schema/bacaan.schema.json';
-import { allMalay, build, PASSAGES, refs, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
+import { allMalay, askCount, build, PASSAGES, refs, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
+import { forgetRecent, freshPick } from '../../src/core/fresh';
 
 /** Words Sam has dropped or ruled out (11 Dec 2026): «set», «lupakan», «fon»; no Arabic greeting in class material. */
 const BANNED = [/\bset\b/i, /\blupakan\b/i, /\bfon\b/i, /assalamualaikum/i];
@@ -97,6 +98,36 @@ describe('bacaan build', () => {
       const texts = new Set(Array.from({ length: 8 }, (_, i) => build(p, seeded(i + 1)).lines.map((l) => l.ms).join(' ')));
       expect(texts.size, `c${p.chapter}`).toBeGreaterThan(1);
       expect(build(p, seeded(5))).toEqual(build(p, seeded(5)));
+    }
+  });
+
+  it('asks askCount questions, each once, in an order that changes between visits', () => {
+    for (const p of PASSAGES) {
+      const orders = new Set<string>();
+      for (let seed = 1; seed <= 30; seed++) {
+        const v = build(p, seeded(seed));
+        expect(v.questions.length, `c${p.chapter}`).toBe(askCount(p));
+        expect(new Set(v.asked).size, `c${p.chapter}`).toBe(v.asked.length);
+        orders.add(v.asked.join(','));
+      }
+      expect(orders.size, `c${p.chapter}`).toBeGreaterThan(1);
+    }
+  });
+
+  it('a visit asks the questions it is given, in that order', () => {
+    const p = PASSAGES[3];
+    const v = build(p, seeded(3), [2, 0]);
+    expect(v.asked).toEqual([2, 0]);
+    expect(v.questions.map((q) => q.kind)).toEqual([p.questions[2].kind, p.questions[0].kind]);
+  });
+
+  it('with a bank longer than ask, back-to-back visits ask different questions where they can', () => {
+    forgetRecent();
+    for (const p of PASSAGES.filter((x) => askCount(x) < x.questions.length)) {
+      const first = freshPick(`t:${p.chapter}`, p.questions.length, askCount(p));
+      const second = freshPick(`t:${p.chapter}`, p.questions.length, askCount(p));
+      const left = p.questions.length - askCount(p);
+      expect(second.filter((i) => first.includes(i)).length, `c${p.chapter}`).toBe(Math.max(0, askCount(p) - left));
     }
   });
 });

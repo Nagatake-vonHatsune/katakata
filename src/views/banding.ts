@@ -6,6 +6,7 @@
 // «muda», «sama umur»), people asked with «Siapa …?», and a new part «ter» for the two ter- (termurah against tertinggal). A
 // learner before chapter 16 never sees it. Level 2 rounds have their own records (state.banding2) and mistake IDs (banding:ms2:…).
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import {
   adj, adjsFor, BANDING_CHAPTER, BANDING_PART_ICON, BANDING_PART_MS, BANDING_PARTS, bandingItem, buildMatches, DEGREE_ITEMS, explorerItems,
   explorerSays, explorerStart, formatValue, HS_EPISODES, round, SCENES, scenesFor, type BandingPart, type BandingQuestion, type BandingShown, type DegreeId,
@@ -368,7 +369,11 @@ function answerText(o: BandingShown | Shown2): string {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2 = false): void {
-  const qs: Array<BandingQuestion | BandingQuestion2> = l2 ? round2(part as BandingPart2, Math.random) : round(part as BandingPart, Math.random);
+  const qs: Array<BandingQuestion | BandingQuestion2> = freshRound<BandingQuestion | BandingQuestion2>(
+    `banding:${part}:${l2 ? 2 : 1}`,
+    () => (l2 ? round2(part as BandingPart2, Math.random) : round(part as BandingPart, Math.random)),
+    (q) => q.reading.text,
+  );
   const icon = l2 ? BANDING_PART_ICON2[part as BandingPart2] : BANDING_PART_ICON[part as BandingPart];
   let i = 0;
   let right = 0;

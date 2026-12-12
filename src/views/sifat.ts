@@ -8,6 +8,7 @@
 // never sees it. Level 2 rounds have their own records (state.sifat2) and mistake IDs (sifat:ms2:…).
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import { hsPlayUrl } from '../core/kala';
 import { currentChapter } from '../core/progress';
 import {
@@ -624,7 +625,7 @@ function namesToggle(onChange: () => void): HTMLElement | null {
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, l2 = false): void {
   const level: SifatLevel = l2 ? l2Here(part) ?? 15 : drillLevel();
-  const qs = l2 ? round2(part, Math.random, 8, level as SifatLevel2) : round(part, Math.random, 8, level);
+  const qs = freshRound(`sifat:${part}:${level}`, () => (l2 ? round2(part, Math.random, 8, level as SifatLevel2) : round(part, Math.random, 8, level)), (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {

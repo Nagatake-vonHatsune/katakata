@@ -6,6 +6,7 @@
 // ber- verbs and «Setiap pagi … pukul …» from 10, meN- verbs from 11); a learner before chapter 9 never sees it. Level 2 rounds
 // have their own records (state.kala2) and mistake IDs (kala:ms2:…).
 import { getLang, t } from '../core/i18n';
+import { freshRound } from '../core/fresh';
 import {
   activitiesFor, activity, AKAN_WHEN, approxSentence, buildMatches, DAILY, hsEpisodes2, hsEpisodeUrl, hsEpisodeUrl2, HS_EPISODES, KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, kalaItem,
   kalaLevel2, kerapSentence, L2_PART_CHAPTER, L2_PARTS, l2Open, PART_FORMS, PART_FORMS2, round, sentence, sentenceChapter, subjectsFor, SUBJECTS, THINGS,
@@ -359,7 +360,7 @@ function promptFor(q: KalaQuestion): string {
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, level?: KalaLevel2): void {
   const l2 = level !== undefined;
-  const qs = round(part, Math.random, 8, level);
+  const qs = freshRound(`kala:ms:${part}:${level ?? 1}`, () => round(part, Math.random, 8, level), (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {
