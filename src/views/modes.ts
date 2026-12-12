@@ -1,6 +1,7 @@
 // Sedia Kelas, Main (mini-games) and Jaring Kata screens.
 import { content, gloss, srsKey } from '../core/content';
 import { getLang, t } from '../core/i18n';
+import { passageFor } from '../core/bacaan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
 import { buildCari, buildDialogue, buildKad, buildSedia, buildSusun, cariCards, type Session } from '../core/session';
 import { isKnown } from '../core/srs';
@@ -78,6 +79,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
           ? h('div', { class: 'stretch-entry' }, stretchChip(chapter, nav))
           : null,
       dialogueSection(chapter, nav),
+      // Every chapter has a short reading passage that doubles as listening and reading aloud (Sam, 12 Dec 2026).
+      passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
       // Chapter 4 teaches the aspect and frequency words: a way into the Sudah & Selalu drill (Sam, 3 Dec 2026).
       chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
       // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.

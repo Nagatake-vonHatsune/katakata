@@ -1,0 +1,191 @@
+{
+  "chapter": 4,
+  "title": {
+    "ms": "Hari Ken",
+    "en": "Ken's day",
+    "ja": "ケンさんの一日"
+  },
+  "setting": {
+    "en": "Ken talks about his day and his plans.",
+    "ja": "ケンさんが一日の流れと予定を話します。"
+  },
+  "frames": [
+    "ms-c04-f02",
+    "ms-c04-f03",
+    "ms-c04-f04",
+    "ms-c04-f06",
+    "ms-c04-f07"
+  ],
+  "pools": {
+    "wake": [
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6時"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5時"
+      }
+    ],
+    "end": [
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10時"
+      },
+      {
+        "ms": "sebelas",
+        "en": "eleven",
+        "ja": "11時"
+      },
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12時"
+      }
+    ],
+    "friend": [
+      {
+        "ms": "Aini",
+        "en": "Aini",
+        "ja": "アイニさん"
+      },
+      {
+        "ms": "Kumar",
+        "en": "Kumar",
+        "ja": "クマールさん"
+      },
+      {
+        "ms": "Siti",
+        "en": "Siti",
+        "ja": "シティさん"
+      },
+      {
+        "ms": "Rahman",
+        "en": "Rahman",
+        "ja": "ラーマンさん"
+      }
+    ],
+    "trip": [
+      {
+        "ms": "Bangsar",
+        "en": "Bangsar",
+        "ja": "バンサー"
+      },
+      {
+        "ms": "Mont Kiara",
+        "en": "Mont Kiara",
+        "ja": "モントキアラ"
+      },
+      {
+        "ms": "Subang Jaya",
+        "en": "Subang Jaya",
+        "ja": "スバンジャヤ"
+      },
+      {
+        "ms": "Petaling Jaya",
+        "en": "Petaling Jaya",
+        "ja": "ペタリンジャヤ"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Nama saya Ken. Saya bangun pukul {wake} setiap pagi.",
+      "en": "My name is Ken. I get up at {wake} every morning.",
+      "ja": "ケンです。毎朝{wake}に起きます。"
+    },
+    {
+      "ms": "Selepas mandi, saya makan sarapan.",
+      "en": "After my shower, I eat breakfast.",
+      "ja": "シャワーのあと、朝ごはんを食べます。"
+    },
+    {
+      "ms": "Hari ini mesyuarat mula pukul sembilan dan habis pukul {end}.",
+      "en": "Today the meeting starts at nine and ends at {end}.",
+      "ja": "今日、会議は9時に始まって{end}に終わります。"
+    },
+    {
+      "ms": "Sekarang pukul satu. Saya sedang makan dengan {friend}.",
+      "en": "Now it's one o'clock. I'm eating with {friend}.",
+      "ja": "今、1時です。{friend}と食べています。"
+    },
+    {
+      "ms": "Hujung minggu depan kami akan main badminton di {trip}.",
+      "en": "Next weekend we will play badminton in {trip}.",
+      "ja": "来週末、私たちは{trip}でバドミントンをします。"
+    },
+    {
+      "ms": "Saya belum pernah main badminton!",
+      "en": "I have never played badminton!",
+      "ja": "バドミントンはしたことがありません！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Pukul berapa Ken bangun?",
+        "en": "What time does Ken get up?",
+        "ja": "ケンさんは何時に起きますか。"
+      },
+      "slot": "wake"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mesyuarat habis pukul berapa?",
+        "en": "What time does the meeting end?",
+        "ja": "会議は何時に終わりますか。"
+      },
+      "slot": "end"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Ken sedang makan dengan siapa?",
+        "en": "Who is Ken eating with?",
+        "ja": "ケンさんはだれと食べていますか。"
+      },
+      "slot": "friend"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hujung minggu depan Ken akan main badminton di {trip}.",
+        "en": "Next weekend Ken will play badminton in {trip}.",
+        "ja": "来週末、ケンさんは{trip}でバドミントンをします。"
+      },
+      "slot": "trip"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Ken pernah main badminton?",
+        "en": "Has Ken played badminton before?",
+        "ja": "ケンさんはバドミントンをしたことがありますか。"
+      },
+      "options": [
+        {
+          "ms": "Pernah.",
+          "en": "Yes, he has.",
+          "ja": "あります。"
+        },
+        {
+          "ms": "Belum pernah.",
+          "en": "No, never.",
+          "ja": "まだありません。"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ja_review": "pending"
+}

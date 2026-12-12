@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kata-Kata Bacaan passage (content/bacaan/cNN.json)",
+  "description": "A short reading passage for one Kelas chapter, read on screen, heard (device voice) and read aloud. Values in `pools` fill references such as {people} or {place.1} in the text and questions, drawn anew on every visit. Every Malay string must pass the stage checker at `chapter` (tests/unit/bacaan.test.ts). Japanese is a draft until a native speaker has read it.",
+  "type": "object",
+  "required": ["chapter", "title", "setting", "frames", "pools", "lines", "questions", "ja_review"],
+  "additionalProperties": false,
+  "definitions": {
+    "text": {
+      "type": "object",
+      "required": ["ms", "en", "ja"],
+      "additionalProperties": false,
+      "properties": { "ms": { "type": "string" }, "en": { "type": "string", "minLength": 1 }, "ja": { "type": "string", "minLength": 1 } }
+    }
+  },
+  "properties": {
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
+    "title": { "$ref": "#/definitions/text" },
+    "setting": { "type": "object", "required": ["en", "ja"], "additionalProperties": false, "properties": { "en": { "type": "string" }, "ja": { "type": "string" } } },
+    "frames": { "type": "array", "items": { "type": "string", "pattern": "^ms-c\\d{2}-f\\d{2}$" } },
+    "pools": { "type": "object", "additionalProperties": { "type": "array", "minItems": 2, "items": { "$ref": "#/definitions/text" } } },
+    "lines": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["ms", "en", "ja"],
+        "additionalProperties": false,
+        "properties": { "ms": { "type": "string", "minLength": 1 }, "en": { "type": "string" }, "ja": { "type": "string" }, "who": { "type": "string" } }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["kind", "q"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": { "enum": ["pick", "truefalse", "choice"] },
+          "q": { "$ref": "#/definitions/text" },
+          "slot": { "type": "string", "pattern": "^\\w+(\\.\\d+)?$" },
+          "options": { "type": "array", "items": { "$ref": "#/definitions/text" } },
+          "answer": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "ja_review": { "enum": ["pending", "done"] }
+  }
+}

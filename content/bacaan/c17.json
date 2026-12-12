@@ -1,0 +1,164 @@
+{
+  "chapter": 17,
+  "title": {
+    "ms": "Jemputan makan malam",
+    "en": "A dinner invitation",
+    "ja": "夕食のお誘い"
+  },
+  "setting": {
+    "en": "Aini invites a friend to dinner and they settle on a day.",
+    "ja": "アイニさんが友だちを夕食に誘い、日にちを決めます。"
+  },
+  "frames": [
+    "ms-c17-f01",
+    "ms-c17-f02",
+    "ms-c17-f03",
+    "ms-c17-f04"
+  ],
+  "pools": {
+    "guest": [
+      {
+        "ms": "Yuki",
+        "en": "Yuki",
+        "ja": "ゆきさん"
+      },
+      {
+        "ms": "Kenji",
+        "en": "Kenji",
+        "ja": "健二さん"
+      },
+      {
+        "ms": "Emi",
+        "en": "Emi",
+        "ja": "えみさん"
+      }
+    ],
+    "day": [
+      {
+        "ms": "Jumaat",
+        "en": "Friday",
+        "ja": "金曜日"
+      },
+      {
+        "ms": "Sabtu",
+        "en": "Saturday",
+        "ja": "土曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      },
+      {
+        "ms": "Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      }
+    ],
+    "time": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      },
+      {
+        "ms": "tujuh setengah",
+        "en": "half past seven",
+        "ja": "7時半"
+      }
+    ],
+    "plus": [
+      {
+        "ms": "kawan saya",
+        "en": "my friend",
+        "ja": "友だち"
+      },
+      {
+        "ms": "adik saya",
+        "en": "my younger sibling",
+        "ja": "弟か妹"
+      },
+      {
+        "ms": "sepupu saya",
+        "en": "my cousin",
+        "ja": "いとこ"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Aini",
+      "ms": "Sudikah awak makan malam di rumah saya hari {day.0}?",
+      "en": "Would you like to have dinner at my home on {day.0}?",
+      "ja": "{day.0}にうちで夕食をいかがですか。"
+    },
+    {
+      "who": "{guest}",
+      "ms": "Terima kasih! Sayangnya saya tidak lapang hari {day.0}. Bagaimana kalau hari {day.1}?",
+      "en": "Thank you! Unfortunately I'm not free on {day.0}. How about {day.1}?",
+      "ja": "ありがとう！あいにく{day.0}は空いていません。{day.1}はどうですか。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Setuju! Hari {day.1}, pukul {time}.",
+      "en": "Agreed! {day.1} at {time}.",
+      "ja": "いいですよ！{day.1}の{time}に。"
+    },
+    {
+      "who": "{guest}",
+      "ms": "Boleh saya ajak {plus}?",
+      "en": "May I bring {plus} along?",
+      "ja": "{plus}を誘ってもいいですか。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Boleh! Lagi ramai, lagi seronok. Jumpa hari {day.1}!",
+      "en": "Of course! The more, the merrier. See you on {day.1}!",
+      "ja": "もちろん！にぎやかなほうが楽しいです。{day.1}に会いましょう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mereka akan makan malam pada hari apa?",
+        "en": "On which day will they have dinner?",
+        "ja": "二人は何曜日に夕食を食べますか。"
+      },
+      "slot": "day.1"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{guest} tidak lapang hari {day.0}.",
+        "en": "{guest} is not free on {day.0}.",
+        "ja": "{guest}は{day.0}は空いていません。"
+      },
+      "slot": "day.0"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Makan malam pukul berapa?",
+        "en": "What time is the dinner?",
+        "ja": "夕食は何時ですか。"
+      },
+      "slot": "time"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "{guest} mahu ajak siapa?",
+        "en": "Who does {guest} want to bring along?",
+        "ja": "{guest}はだれを誘いたいですか。"
+      },
+      "slot": "plus"
+    }
+  ],
+  "ja_review": "pending"
+}

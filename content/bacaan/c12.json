@@ -1,0 +1,209 @@
+{
+  "chapter": 12,
+  "title": {
+    "ms": "Di pondok pengawal",
+    "en": "At the guardhouse",
+    "ja": "守衛室で"
+  },
+  "setting": {
+    "en": "A resident reports a leak and asks the guard to keep a parcel.",
+    "ja": "住人が水漏れを伝え、守衛に荷物を預かってもらいます。"
+  },
+  "frames": [
+    "ms-c12-f01",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+  ],
+  "pools": {
+    "res": [
+      {
+        "ms": "Encik Tanaka",
+        "en": "Mr Tanaka",
+        "ja": "田中さん"
+      },
+      {
+        "ms": "Puan Yamada",
+        "en": "Mrs Yamada",
+        "ja": "山田さん"
+      },
+      {
+        "ms": "Cik Emi",
+        "en": "Miss Emi",
+        "ja": "えみさん"
+      }
+    ],
+    "room": [
+      {
+        "ms": "dapur",
+        "en": "kitchen",
+        "ja": "台所"
+      },
+      {
+        "ms": "bilik air",
+        "en": "bathroom",
+        "ja": "浴室"
+      },
+      {
+        "ms": "bilik",
+        "en": "bedroom",
+        "ja": "寝室"
+      },
+      {
+        "ms": "ruang tamu",
+        "en": "living room",
+        "ja": "リビング"
+      }
+    ],
+    "unit": [
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12"
+      },
+      {
+        "ms": "lima belas",
+        "en": "fifteen",
+        "ja": "15"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      }
+    ],
+    "floor": [
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      }
+    ],
+    "time": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2時"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3時"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4時"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{res}",
+      "ms": "Selamat pagi. Ada kebocoran di siling {room} saya.",
+      "en": "Good morning. There's a leak in my {room} ceiling.",
+      "ja": "おはようございます。{room}の天井から水が漏れています。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Baik, saya akan menghubungi juruteknik. Unit nombor berapa?",
+      "en": "All right, I'll contact the technician. What's the unit number?",
+      "ja": "わかりました、技術者に連絡します。部屋番号は？"
+    },
+    {
+      "who": "{res}",
+      "ms": "Unit {unit}, tingkat {floor}.",
+      "en": "Unit {unit}, floor {floor}.",
+      "ja": "{floor}階の{unit}号室です。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Juruteknik sedang membaiki paip di blok lain. Dia akan datang pukul {time}.",
+      "en": "The technician is repairing a pipe in another block. He'll come at {time}.",
+      "ja": "技術者は今、別の棟で配管を修理しています。{time}に来ます。"
+    },
+    {
+      "who": "{res}",
+      "ms": "Terima kasih. Satu lagi: tolong simpankan bungkusan saya di pondok pengawal.",
+      "en": "Thank you. One more thing: please keep my parcel at the guardhouse.",
+      "ja": "ありがとうございます。もう一つ、私の荷物を守衛室で預かってください。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Boleh. Tolong tunjukkan nombor penjejakan.",
+      "en": "Sure. Please show me the tracking number.",
+      "ja": "いいですよ。追跡番号を見せてください。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kebocoran di mana?",
+        "en": "Where is the leak?",
+        "ja": "どこで水が漏れていますか。"
+      },
+      "slot": "room"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Juruteknik akan datang pukul berapa?",
+        "en": "What time will the technician come?",
+        "ja": "技術者は何時に来ますか。"
+      },
+      "slot": "time"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Unit itu di tingkat {floor}.",
+        "en": "The unit is on floor {floor}.",
+        "ja": "その部屋は{floor}階です。"
+      },
+      "slot": "floor"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apa yang disimpan di pondok pengawal?",
+        "en": "What is kept at the guardhouse?",
+        "ja": "守衛室で何を預かりますか。"
+      },
+      "options": [
+        {
+          "ms": "bungkusan",
+          "en": "the parcel",
+          "ja": "荷物"
+        },
+        {
+          "ms": "surat",
+          "en": "a letter",
+          "ja": "手紙"
+        },
+        {
+          "ms": "beg",
+          "en": "a bag",
+          "ja": "かばん"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

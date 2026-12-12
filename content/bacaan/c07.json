@@ -1,0 +1,215 @@
+{
+  "chapter": 7,
+  "title": {
+    "ms": "Tumpang tanya, di mana?",
+    "en": "Excuse me, where is it?",
+    "ja": "すみません、どこですか"
+  },
+  "setting": {
+    "en": "Hiro asks Siti the way.",
+    "ja": "ひろさんがシティさんに道をたずねます。"
+  },
+  "frames": [
+    "ms-c07-f01",
+    "ms-c07-f02",
+    "ms-c07-f03",
+    "ms-c07-f04",
+    "ms-c07-f05"
+  ],
+  "pools": {
+    "dest": [
+      {
+        "ms": "stesen",
+        "en": "station",
+        "ja": "駅"
+      },
+      {
+        "ms": "bank",
+        "en": "bank",
+        "ja": "銀行"
+      },
+      {
+        "ms": "masjid",
+        "en": "mosque",
+        "ja": "モスク"
+      },
+      {
+        "ms": "pejabat pos",
+        "en": "post office",
+        "ja": "郵便局"
+      },
+      {
+        "ms": "klinik",
+        "en": "clinic",
+        "ja": "クリニック"
+      }
+    ],
+    "turn": [
+      {
+        "ms": "kiri",
+        "en": "left",
+        "ja": "左"
+      },
+      {
+        "ms": "kanan",
+        "en": "right",
+        "ja": "右"
+      }
+    ],
+    "mark": [
+      {
+        "ms": "lampu isyarat",
+        "en": "traffic lights",
+        "ja": "信号"
+      },
+      {
+        "ms": "simpang",
+        "en": "junction",
+        "ja": "交差点"
+      },
+      {
+        "ms": "bulatan",
+        "en": "roundabout",
+        "ja": "ロータリー"
+      }
+    ],
+    "next": [
+      {
+        "ms": "kedai kopi",
+        "en": "a coffee shop",
+        "ja": "喫茶店"
+      },
+      {
+        "ms": "hotel",
+        "en": "a hotel",
+        "ja": "ホテル"
+      },
+      {
+        "ms": "sekolah",
+        "en": "a school",
+        "ja": "学校"
+      },
+      {
+        "ms": "tempat letak kereta",
+        "en": "a car park",
+        "ja": "駐車場"
+      }
+    ],
+    "dist": [
+      {
+        "ms": "lima ratus",
+        "en": "five hundred",
+        "ja": "500"
+      },
+      {
+        "ms": "tiga ratus",
+        "en": "three hundred",
+        "ja": "300"
+      },
+      {
+        "ms": "dua ratus",
+        "en": "two hundred",
+        "ja": "200"
+      },
+      {
+        "ms": "enam ratus",
+        "en": "six hundred",
+        "ja": "600"
+      }
+    ],
+    "min": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Hiro",
+      "ms": "Maaf, tumpang tanya. Saya mahu pergi ke {dest}.",
+      "en": "Excuse me. I want to go to the {dest}.",
+      "ja": "すみません。{dest}に行きたいんですが。"
+    },
+    {
+      "who": "Siti",
+      "ms": "Jalan terus, kemudian belok {turn} di {mark}.",
+      "en": "Go straight on, then turn {turn} at the {mark}.",
+      "ja": "まっすぐ行って、{mark}で{turn}に曲がってください。"
+    },
+    {
+      "who": "Siti",
+      "ms": "Ada {dest} di sebelah {next}.",
+      "en": "There is a {dest} next to {next}.",
+      "ja": "{next}のとなりに{dest}があります。"
+    },
+    {
+      "who": "Hiro",
+      "ms": "Berapa jauh dari sini?",
+      "en": "How far is it from here?",
+      "ja": "ここからどのくらいですか。"
+    },
+    {
+      "who": "Siti",
+      "ms": "Lebih kurang {dist} meter. Kalau naik teksi, lebih kurang {min} minit.",
+      "en": "About {dist} metres. By taxi, about {min} minutes.",
+      "ja": "だいたい{dist}メートルです。タクシーならだいたい{min}分です。"
+    },
+    {
+      "who": "Hiro",
+      "ms": "Terima kasih!",
+      "en": "Thank you!",
+      "ja": "ありがとうございます！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hiro mahu pergi ke mana?",
+        "en": "Where does Hiro want to go?",
+        "ja": "ひろさんはどこに行きたいですか。"
+      },
+      "slot": "dest"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hiro belok {turn}.",
+        "en": "Hiro turns {turn}.",
+        "ja": "ひろさんは{turn}に曲がります。"
+      },
+      "slot": "turn"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa jauh dari sini?",
+        "en": "How far is it from here?",
+        "ja": "ここからどのくらいですか。"
+      },
+      "slot": "dist"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ada {dest} di sebelah {next}.",
+        "en": "There is a {dest} next to {next}.",
+        "ja": "{next}のとなりに{dest}があります。"
+      },
+      "slot": "next"
+    }
+  ],
+  "ja_review": "pending"
+}

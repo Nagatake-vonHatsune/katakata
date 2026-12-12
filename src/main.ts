@@ -30,6 +30,7 @@ import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
 import { renderStudents } from './views/students';
 import { renderGuru } from './views/guru';
+import { renderBacaan } from './views/bacaan';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
 
@@ -113,6 +114,8 @@ function render(): void {
       return renderSifat(root, go, arg, sub, extra);
     case 'konsep':
       return renderKonsep(root, go, arg);
+    case 'bacaan':
+      return renderBacaan(root, go, arg);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':

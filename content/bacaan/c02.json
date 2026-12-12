@@ -1,0 +1,231 @@
+{
+  "chapter": 2,
+  "title": {
+    "ms": "Rakan sekerja baharu",
+    "en": "A new colleague",
+    "ja": "新しい同僚"
+  },
+  "setting": {
+    "en": "A new colleague introduces themselves at the morning meeting.",
+    "ja": "新しい同僚が朝のミーティングで自己紹介をします。"
+  },
+  "frames": [
+    "ms-c02-f01",
+    "ms-c02-f03",
+    "ms-c02-f04",
+    "ms-c02-f06",
+    "ms-c02-f07"
+  ],
+  "pools": {
+    "name": [
+      {
+        "ms": "Tanaka Kenji",
+        "en": "Tanaka Kenji",
+        "ja": "田中健司"
+      },
+      {
+        "ms": "Yamada Yuki",
+        "en": "Yamada Yuki",
+        "ja": "山田ゆき"
+      },
+      {
+        "ms": "Sato Emi",
+        "en": "Sato Emi",
+        "ja": "佐藤えみ"
+      },
+      {
+        "ms": "Kimura Hiro",
+        "en": "Kimura Hiro",
+        "ja": "木村ひろ"
+      }
+    ],
+    "city": [
+      {
+        "ms": "Osaka",
+        "en": "Osaka",
+        "ja": "大阪"
+      },
+      {
+        "ms": "Tokyo",
+        "en": "Tokyo",
+        "ja": "東京"
+      },
+      {
+        "ms": "Kyoto",
+        "en": "Kyoto",
+        "ja": "京都"
+      },
+      {
+        "ms": "Sapporo",
+        "en": "Sapporo",
+        "ja": "札幌"
+      },
+      {
+        "ms": "Fukuoka",
+        "en": "Fukuoka",
+        "ja": "福岡"
+      },
+      {
+        "ms": "Nagoya",
+        "en": "Nagoya",
+        "ja": "名古屋"
+      }
+    ],
+    "job": [
+      {
+        "ms": "jurutera",
+        "en": "an engineer",
+        "ja": "エンジニア"
+      },
+      {
+        "ms": "pengurus",
+        "en": "a manager",
+        "ja": "マネージャー"
+      },
+      {
+        "ms": "guru",
+        "en": "a teacher",
+        "ja": "教師"
+      },
+      {
+        "ms": "pemandu",
+        "en": "a driver",
+        "ja": "運転手"
+      }
+    ],
+    "live": [
+      {
+        "ms": "Mont Kiara",
+        "en": "Mont Kiara",
+        "ja": "モントキアラ"
+      },
+      {
+        "ms": "Bangsar",
+        "en": "Bangsar",
+        "ja": "バンサー"
+      },
+      {
+        "ms": "Petaling Jaya",
+        "en": "Petaling Jaya",
+        "ja": "ペタリンジャヤ"
+      },
+      {
+        "ms": "Subang Jaya",
+        "en": "Subang Jaya",
+        "ja": "スバンジャヤ"
+      },
+      {
+        "ms": "Cyberjaya",
+        "en": "Cyberjaya",
+        "ja": "サイバージャヤ"
+      }
+    ],
+    "hobby": [
+      {
+        "ms": "badminton",
+        "en": "badminton",
+        "ja": "バドミントン"
+      },
+      {
+        "ms": "golf",
+        "en": "golf",
+        "ja": "ゴルフ"
+      },
+      {
+        "ms": "karaoke",
+        "en": "karaoke",
+        "ja": "カラオケ"
+      },
+      {
+        "ms": "masak",
+        "en": "cooking",
+        "ja": "料理"
+      },
+      {
+        "ms": "hiking",
+        "en": "hiking",
+        "ja": "ハイキング"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Selamat pagi! Nama saya {name}.",
+      "en": "Good morning! My name is {name}.",
+      "ja": "おはようございます！{name}です。"
+    },
+    {
+      "ms": "Saya orang Jepun. Asal saya dari {city}.",
+      "en": "I'm Japanese. I'm originally from {city}.",
+      "ja": "日本人です。出身は{city}です。"
+    },
+    {
+      "ms": "Saya kerja di Kuala Lumpur. Saya {job}.",
+      "en": "I work in Kuala Lumpur. I'm {job}.",
+      "ja": "クアラルンプールで働いています。{job}です。"
+    },
+    {
+      "ms": "Saya tinggal di {live} dengan keluarga saya.",
+      "en": "I live in {live} with my family.",
+      "ja": "家族と{live}に住んでいます。"
+    },
+    {
+      "ms": "Hobi saya {hobby}. Saya juga suka makanan Malaysia.",
+      "en": "My hobby is {hobby}. I also like Malaysian food.",
+      "ja": "趣味は{hobby}です。マレーシアの食べ物も好きです。"
+    },
+    {
+      "ms": "Selamat berkenalan!",
+      "en": "Nice to meet you!",
+      "ja": "よろしくお願いします！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siapa nama dia?",
+        "en": "What is this person's name?",
+        "ja": "この人の名前は何ですか。"
+      },
+      "slot": "name"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Asal dia dari {city}?",
+        "en": "Is this person from {city}?",
+        "ja": "この人の出身は{city}ですか。"
+      },
+      "slot": "city"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dia tinggal di mana?",
+        "en": "Where does this person live?",
+        "ja": "この人はどこに住んでいますか。"
+      },
+      "slot": "live"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dia {job}.",
+        "en": "This person is {job}.",
+        "ja": "この人は{job}です。"
+      },
+      "slot": "job"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hobi dia {hobby}.",
+        "en": "This person's hobby is {hobby}.",
+        "ja": "この人の趣味は{hobby}です。"
+      },
+      "slot": "hobby"
+    }
+  ],
+  "ja_review": "pending"
+}

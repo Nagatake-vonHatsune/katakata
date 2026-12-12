@@ -1,0 +1,201 @@
+{
+  "chapter": 15,
+  "title": {
+    "ms": "Beg yang hilang",
+    "en": "The lost bag",
+    "ja": "なくしたかばん"
+  },
+  "setting": {
+    "en": "Someone describes a lost bag to the guard in the lobby.",
+    "ja": "ロビーで、なくしたかばんの特徴を守衛に伝えます。"
+  },
+  "frames": [
+    "ms-c15-f02",
+    "ms-c15-f03",
+    "ms-c15-f04",
+    "ms-c15-f05",
+    "ms-c15-f06"
+  ],
+  "pools": {
+    "owner": [
+      {
+        "ms": "Yuki",
+        "en": "Yuki",
+        "ja": "ゆきさん"
+      },
+      {
+        "ms": "Kenji",
+        "en": "Kenji",
+        "ja": "健二さん"
+      },
+      {
+        "ms": "Mei Ling",
+        "en": "Mei Ling",
+        "ja": "メイリンさん"
+      }
+    ],
+    "colour": [
+      {
+        "ms": "hitam",
+        "en": "black",
+        "ja": "黒"
+      },
+      {
+        "ms": "coklat",
+        "en": "brown",
+        "ja": "茶色"
+      },
+      {
+        "ms": "biru",
+        "en": "blue",
+        "ja": "青"
+      },
+      {
+        "ms": "merah",
+        "en": "red",
+        "ja": "赤"
+      }
+    ],
+    "feature": [
+      {
+        "ms": "tali yang panjang",
+        "en": "a long strap",
+        "ja": "長いひも"
+      },
+      {
+        "ms": "zip",
+        "en": "a zip",
+        "ja": "ファスナー"
+      },
+      {
+        "ms": "poket kecil",
+        "en": "a small pocket",
+        "ja": "小さいポケット"
+      }
+    ],
+    "size": [
+      {
+        "ms": "besar",
+        "en": "big",
+        "ja": "大きい"
+      },
+      {
+        "ms": "kecil",
+        "en": "small",
+        "ja": "小さい"
+      }
+    ],
+    "wear": [
+      {
+        "ms": "cermin mata",
+        "en": "glasses",
+        "ja": "めがね"
+      },
+      {
+        "ms": "topi",
+        "en": "a hat",
+        "ja": "帽子"
+      },
+      {
+        "ms": "baju batik",
+        "en": "a batik shirt",
+        "ja": "バティックのシャツ"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{owner}",
+      "ms": "Maaf, beg saya hilang.",
+      "en": "Excuse me, my bag is lost.",
+      "ja": "すみません、かばんをなくしました。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Beg yang bagaimana?",
+      "en": "What kind of bag?",
+      "ja": "どんなかばんですか。"
+    },
+    {
+      "who": "{owner}",
+      "ms": "Beg itu berwarna {colour} dan ada {feature}. Bentuknya segi empat, seperti kotak.",
+      "en": "The bag is {colour} and has {feature}. It's rectangular, like a box.",
+      "ja": "{colour}のかばんで、{feature}があります。形は四角で、箱みたいです。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Ada dua beg di sini. Yang besar atau yang kecil?",
+      "en": "There are two bags here. The big one or the small one?",
+      "ja": "ここにかばんが二つあります。大きいほうですか、小さいほうですか。"
+    },
+    {
+      "who": "{owner}",
+      "ms": "Yang {size}.",
+      "en": "The {size} one.",
+      "ja": "{size}ほうです。"
+    },
+    {
+      "who": "Pengawal",
+      "ms": "Lelaki yang memakai {wear} jumpa beg ini di lobi tadi.",
+      "en": "A man wearing {wear} found this bag in the lobby earlier.",
+      "ja": "{wear}をかけた男の人が、さっきロビーでこのかばんを見つけました。"
+    },
+    {
+      "who": "{owner}",
+      "ms": "Ya, itu beg saya! Terima kasih!",
+      "en": "Yes, that's my bag! Thank you!",
+      "ja": "はい、私のかばんです！ありがとうございます！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Beg itu berwarna apa?",
+        "en": "What colour is the bag?",
+        "ja": "かばんは何色ですか。"
+      },
+      "slot": "colour"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Beg itu ada {feature}.",
+        "en": "The bag has {feature}.",
+        "ja": "かばんには{feature}があります。"
+      },
+      "slot": "feature"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Lelaki yang jumpa beg itu memakai apa?",
+        "en": "What is the man who found the bag wearing?",
+        "ja": "かばんを見つけた男の人は何を身につけていましたか。"
+      },
+      "slot": "wear"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bentuk beg itu bagaimana?",
+        "en": "What shape is the bag?",
+        "ja": "かばんはどんな形ですか。"
+      },
+      "options": [
+        {
+          "ms": "segi empat",
+          "en": "rectangular",
+          "ja": "四角"
+        },
+        {
+          "ms": "bulat",
+          "en": "round",
+          "ja": "丸い"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

@@ -1,0 +1,205 @@
+{
+  "chapter": 3,
+  "title": {
+    "ms": "Di pasar",
+    "en": "At the market",
+    "ja": "市場で"
+  },
+  "setting": {
+    "en": "Emi buys fruit at the market.",
+    "ja": "エミさんが市場で果物を買います。"
+  },
+  "frames": [
+    "ms-c03-f01",
+    "ms-c03-f02",
+    "ms-c03-f05"
+  ],
+  "pools": {
+    "fruit": [
+      {
+        "ms": "epal",
+        "en": "apples",
+        "ja": "りんご"
+      },
+      {
+        "ms": "pisang",
+        "en": "bananas",
+        "ja": "バナナ"
+      },
+      {
+        "ms": "mangga",
+        "en": "mangoes",
+        "ja": "マンゴー"
+      }
+    ],
+    "price": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      },
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      }
+    ],
+    "change": [
+      {
+        "ms": "lima puluh",
+        "en": "fifty",
+        "ja": "50"
+      },
+      {
+        "ms": "dua puluh",
+        "en": "twenty",
+        "ja": "20"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "tiga puluh",
+        "en": "thirty",
+        "ja": "30"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Emi",
+      "ms": "Selamat pagi, mak cik. Berapa harga {fruit} ini?",
+      "en": "Good morning, auntie. How much are these {fruit}?",
+      "ja": "おはようございます。この{fruit}はいくらですか。"
+    },
+    {
+      "who": "Mak cik",
+      "ms": "Satu kilo {price} ringgit.",
+      "en": "One kilo is {price} ringgit.",
+      "ja": "1キロ{price}リンギットです。"
+    },
+    {
+      "who": "Emi",
+      "ms": "Mahal! Ada diskaun?",
+      "en": "That's expensive! Is there a discount?",
+      "ja": "高いですね！割引はありますか。"
+    },
+    {
+      "who": "Mak cik",
+      "ms": "Ada. Diskaun sepuluh peratus.",
+      "en": "Yes. Ten per cent off.",
+      "ja": "ありますよ。10パーセント引きです。"
+    },
+    {
+      "who": "Emi",
+      "ms": "Baik, saya beli dua kilo. Ini duit saya.",
+      "en": "OK, I'll buy two kilos. Here's the money.",
+      "ja": "じゃあ、2キロ買います。はい、お金です。"
+    },
+    {
+      "who": "Mak cik",
+      "ms": "Terima kasih. Ini baki, {change} sen.",
+      "en": "Thank you. Here is the change, {change} sen.",
+      "ja": "ありがとう。おつりの{change}センです。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi beli apa?",
+        "en": "What does Emi buy?",
+        "ja": "エミさんは何を買いますか。"
+      },
+      "slot": "fruit"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa harga satu kilo?",
+        "en": "How much is one kilo?",
+        "ja": "1キロいくらですか。"
+      },
+      "slot": "price"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Emi beli berapa kilo?",
+        "en": "How many kilos does Emi buy?",
+        "ja": "エミさんは何キロ買いますか。"
+      },
+      "options": [
+        {
+          "ms": "satu kilo",
+          "en": "one kilo",
+          "ja": "1キロ"
+        },
+        {
+          "ms": "dua kilo",
+          "en": "two kilos",
+          "ja": "2キロ"
+        },
+        {
+          "ms": "tiga kilo",
+          "en": "three kilos",
+          "ja": "3キロ"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Diskaun berapa peratus?",
+        "en": "How much is the discount?",
+        "ja": "何パーセント引きですか。"
+      },
+      "options": [
+        {
+          "ms": "sepuluh peratus",
+          "en": "ten per cent",
+          "ja": "10パーセント"
+        },
+        {
+          "ms": "dua puluh peratus",
+          "en": "twenty per cent",
+          "ja": "20パーセント"
+        },
+        {
+          "ms": "lima peratus",
+          "en": "five per cent",
+          "ja": "5パーセント"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Baki {change} sen.",
+        "en": "The change is {change} sen.",
+        "ja": "おつりは{change}センです。"
+      },
+      "slot": "change"
+    }
+  ],
+  "ja_review": "pending"
+}

@@ -1,0 +1,196 @@
+{
+  "chapter": 8,
+  "title": {
+    "ms": "Di gerai pagi",
+    "en": "At the morning stall",
+    "ja": "朝の屋台で"
+  },
+  "setting": {
+    "en": "Mei Ling buys breakfast at a stall.",
+    "ja": "メイリンさんが屋台で朝ごはんを買います。"
+  },
+  "frames": [
+    "ms-c08-f01",
+    "ms-c08-f02",
+    "ms-c08-f05"
+  ],
+  "pools": {
+    "num": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      }
+    ],
+    "item": [
+      {
+        "ms": "biji telur",
+        "en": "eggs",
+        "ja": "卵"
+      },
+      {
+        "ms": "ekor ikan",
+        "en": "fish",
+        "ja": "魚"
+      },
+      {
+        "ms": "kuntum bunga",
+        "en": "flowers",
+        "ja": "花"
+      },
+      {
+        "ms": "batang pen",
+        "en": "pens",
+        "ja": "ペン"
+      }
+    ],
+    "extra": [
+      {
+        "ms": "sebungkus nasi lemak",
+        "en": "a packet of nasi lemak",
+        "ja": "ナシレマ1つ"
+      },
+      {
+        "ms": "secawan kopi",
+        "en": "a cup of coffee",
+        "ja": "コーヒー1杯"
+      },
+      {
+        "ms": "sebotol air",
+        "en": "a bottle of water",
+        "ja": "水1本"
+      },
+      {
+        "ms": "sepinggan mi goreng",
+        "en": "a plate of fried noodles",
+        "ja": "焼きそば1皿"
+      }
+    ],
+    "total": [
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12"
+      },
+      {
+        "ms": "lima belas",
+        "en": "fifteen",
+        "ja": "15"
+      },
+      {
+        "ms": "dua puluh",
+        "en": "twenty",
+        "ja": "20"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Mei Ling",
+      "ms": "Selamat pagi, pak cik. Saya mahu {num} {item}.",
+      "en": "Good morning, uncle. I'd like {num} {item}.",
+      "ja": "おはようございます。{item}を{num}つください。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Boleh. Ada lagi?",
+      "en": "Sure. Anything else?",
+      "ja": "はい。ほかには？"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Ya, {extra}.",
+      "en": "Yes, {extra}.",
+      "ja": "はい、{extra}。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Makan sini atau bungkus?",
+      "en": "Eat here or take away?",
+      "ja": "ここで食べますか、持ち帰りですか。"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Tolong bungkus. Semua berapa?",
+      "en": "Take away, please. How much is it all?",
+      "ja": "持ち帰りでお願いします。全部でいくらですか。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Semua {total} ringgit. Terima kasih!",
+      "en": "{total} ringgit altogether. Thank you!",
+      "ja": "全部で{total}リンギットです。ありがとう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mei Ling mahu berapa {item}?",
+        "en": "How many {item} does Mei Ling want?",
+        "ja": "メイリンさんは{item}をいくつほしいですか。"
+      },
+      "slot": "num"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apa lagi Mei Ling mahu?",
+        "en": "What else does Mei Ling want?",
+        "ja": "メイリンさんはほかに何がほしいですか。"
+      },
+      "slot": "extra"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Semua {total} ringgit.",
+        "en": "It is {total} ringgit altogether.",
+        "ja": "全部で{total}リンギットです。"
+      },
+      "slot": "total"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Makan sini atau bungkus?",
+        "en": "Eat here or take away?",
+        "ja": "ここで食べますか、持ち帰りですか。"
+      },
+      "options": [
+        {
+          "ms": "Bungkus.",
+          "en": "Take away.",
+          "ja": "持ち帰り。"
+        },
+        {
+          "ms": "Makan sini.",
+          "en": "Eat here.",
+          "ja": "ここで食べる。"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

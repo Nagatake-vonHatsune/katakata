@@ -1,0 +1,192 @@
+{
+  "chapter": 10,
+  "title": {
+    "ms": "Jiran saya",
+    "en": "My neighbour",
+    "ja": "となりの人"
+  },
+  "setting": {
+    "en": "Emi writes about her routine and her neighbour.",
+    "ja": "エミさんが毎日のことと、となりの人について書きます。"
+  },
+  "frames": [
+    "ms-c10-f01",
+    "ms-c10-f03",
+    "ms-c10-f04",
+    "ms-c10-f05",
+    "ms-c10-f06"
+  ],
+  "pools": {
+    "city": [
+      {
+        "ms": "Osaka",
+        "en": "Osaka",
+        "ja": "大阪"
+      },
+      {
+        "ms": "Tokyo",
+        "en": "Tokyo",
+        "ja": "東京"
+      },
+      {
+        "ms": "Kyoto",
+        "en": "Kyoto",
+        "ja": "京都"
+      },
+      {
+        "ms": "Fukuoka",
+        "en": "Fukuoka",
+        "ja": "福岡"
+      },
+      {
+        "ms": "Sapporo",
+        "en": "Sapporo",
+        "ja": "札幌"
+      }
+    ],
+    "leave": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      },
+      {
+        "ms": "tujuh setengah",
+        "en": "half past seven",
+        "ja": "7時半"
+      }
+    ],
+    "hobby": [
+      {
+        "ms": "berenang",
+        "en": "swimming",
+        "ja": "水泳"
+      },
+      {
+        "ms": "berbasikal",
+        "en": "cycling",
+        "ja": "サイクリング"
+      },
+      {
+        "ms": "bersenam",
+        "en": "exercising",
+        "ja": "運動"
+      },
+      {
+        "ms": "berlari",
+        "en": "running",
+        "ja": "ランニング"
+      }
+    ],
+    "nb": [
+      {
+        "ms": "Hafiz",
+        "en": "Hafiz",
+        "ja": "ハフィズさん"
+      },
+      {
+        "ms": "Farah",
+        "en": "Farah",
+        "ja": "ファラさん"
+      },
+      {
+        "ms": "Kumar",
+        "en": "Kumar",
+        "ja": "クマールさん"
+      },
+      {
+        "ms": "Nora",
+        "en": "Nora",
+        "ja": "ノラさん"
+      }
+    ],
+    "kids": [
+      {
+        "ms": "seorang",
+        "en": "one child",
+        "ja": "子どもが1人"
+      },
+      {
+        "ms": "dua orang",
+        "en": "two children",
+        "ja": "子どもが2人"
+      },
+      {
+        "ms": "tiga orang",
+        "en": "three children",
+        "ja": "子どもが3人"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Nama saya Emi. Saya berasal dari {city}, tetapi sekarang saya bekerja di Kuala Lumpur.",
+      "en": "My name is Emi. I come from {city}, but now I work in Kuala Lumpur.",
+      "ja": "エミです。{city}出身ですが、今はクアラルンプールで働いています。"
+    },
+    {
+      "ms": "Setiap pagi saya bersarapan pukul enam dan bertolak pukul {leave}.",
+      "en": "Every morning I have breakfast at six and set off at {leave}.",
+      "ja": "毎朝6時に朝ごはんを食べて、{leave}に出発します。"
+    },
+    {
+      "ms": "Pada hujung minggu saya suka {hobby}.",
+      "en": "At the weekend I like {hobby}.",
+      "ja": "週末は{hobby}が好きです。"
+    },
+    {
+      "ms": "Jiran saya, {nb}, pun suka {hobby}. Kami berbual dalam bahasa Melayu.",
+      "en": "My neighbour, {nb}, likes {hobby} too. We chat in Malay.",
+      "ja": "となりの{nb}も{hobby}が好きです。私たちはマレー語でおしゃべりします。"
+    },
+    {
+      "ms": "{nb} sudah berkahwin. Dia ada {kids} anak.",
+      "en": "{nb} is married, with {kids}.",
+      "ja": "{nb}は結婚していて、{kids}います。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi berasal dari mana?",
+        "en": "Where does Emi come from?",
+        "ja": "エミさんはどこの出身ですか。"
+      },
+      "slot": "city"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Pukul berapa Emi bertolak?",
+        "en": "What time does Emi set off?",
+        "ja": "エミさんは何時に出発しますか。"
+      },
+      "slot": "leave"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Pada hujung minggu Emi suka {hobby}.",
+        "en": "At the weekend Emi likes {hobby}.",
+        "ja": "週末、エミさんは{hobby}が好きです。"
+      },
+      "slot": "hobby"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa orang anak {nb}?",
+        "en": "How many children does {nb} have?",
+        "ja": "{nb}には子どもが何人いますか。"
+      },
+      "slot": "kids"
+    }
+  ],
+  "ja_review": "pending"
+}

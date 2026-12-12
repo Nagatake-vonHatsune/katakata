@@ -1,0 +1,210 @@
+{
+  "chapter": 18,
+  "title": {
+    "ms": "Minggu Emi yang sibuk",
+    "en": "Emi's busy week",
+    "ja": "えみさんの忙しい一週間"
+  },
+  "setting": {
+    "en": "A review of Stage 2: a routine, a parcel, a clinic visit, a postponed dinner and a lost wallet.",
+    "ja": "ステージ2の復習：日課、荷物、診療所、夕食の延期、なくした財布。"
+  },
+  "frames": [
+    "ms-c18-f01",
+    "ms-c18-f02",
+    "ms-c18-f03",
+    "ms-c18-f04",
+    "ms-c18-f05",
+    "ms-c18-f06"
+  ],
+  "pools": {
+    "start": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      },
+      {
+        "ms": "tujuh setengah",
+        "en": "half past seven",
+        "ja": "7時半"
+      }
+    ],
+    "sick": [
+      {
+        "ms": "demam",
+        "en": "had a fever",
+        "ja": "熱がありました"
+      },
+      {
+        "ms": "batuk",
+        "en": "had a cough",
+        "ja": "せきが出ました"
+      },
+      {
+        "ms": "sakit kepala",
+        "en": "had a headache",
+        "ja": "頭が痛かったです"
+      }
+    ],
+    "friend": [
+      {
+        "ms": "Aini",
+        "en": "Aini",
+        "ja": "アイニさん"
+      },
+      {
+        "ms": "Rina",
+        "en": "Rina",
+        "ja": "リナさん"
+      },
+      {
+        "ms": "Farah",
+        "en": "Farah",
+        "ja": "ファラさん"
+      }
+    ],
+    "colour": [
+      {
+        "ms": "coklat",
+        "en": "brown",
+        "ja": "茶色"
+      },
+      {
+        "ms": "hitam",
+        "en": "black",
+        "ja": "黒"
+      },
+      {
+        "ms": "merah",
+        "en": "red",
+        "ja": "赤"
+      },
+      {
+        "ms": "biru",
+        "en": "blue",
+        "ja": "青"
+      }
+    ],
+    "feature": [
+      {
+        "ms": "zip",
+        "en": "a zip",
+        "ja": "ファスナー"
+      },
+      {
+        "ms": "poket kecil",
+        "en": "a small pocket",
+        "ja": "小さいポケット"
+      },
+      {
+        "ms": "tali yang panjang",
+        "en": "a long strap",
+        "ja": "長いひも"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Minggu ini Emi sangat sibuk.",
+      "en": "Emi is very busy this week.",
+      "ja": "今週、えみさんはとても忙しいです。"
+    },
+    {
+      "ms": "Setiap pagi dia bertolak pukul {start}, kemudian dia membaca emel.",
+      "en": "Every morning she sets off at {start}, then she reads her email.",
+      "ja": "毎朝{start}に出発して、それからメールを読みます。"
+    },
+    {
+      "ms": "Hari Isnin, bungkusan dia sampai. Pengawal simpankan bungkusan itu di pondok pengawal.",
+      "en": "On Monday her parcel arrived. The guard kept it at the guardhouse.",
+      "ja": "月曜日に荷物が届きました。守衛さんが守衛所で預かってくれました。"
+    },
+    {
+      "ms": "Hari Selasa dia {sick}. Dia belum mendaftar di klinik, tetapi dia mesti berjumpa doktor.",
+      "en": "On Tuesday she {sick}. She hasn't registered at the clinic yet, but she must see a doctor.",
+      "ja": "火曜日は{sick}。まだ診療所に登録していませんが、医者に会わなければなりません。"
+    },
+    {
+      "ms": "Dia tidak lapang hari Sabtu, jadi dia tangguhkan makan malam dengan {friend} ke hari Ahad.",
+      "en": "She isn't free on Saturday, so she postponed dinner with {friend} to Sunday.",
+      "ja": "土曜日は都合がつかないので、{friend}との夕食を日曜日に延ばしました。"
+    },
+    {
+      "ms": "Hari Rabu dia tertinggal dompet di kafe. Dompet itu berwarna {colour} dan ada {feature}.",
+      "en": "On Wednesday she left her wallet at a café. The wallet is {colour} and has {feature}.",
+      "ja": "水曜日、カフェに財布を置き忘れました。財布は{colour}で、{feature}があります。"
+    },
+    {
+      "who": "Emi",
+      "ms": "Mereka simpankan dompet itu di kaunter. Terima kasih!",
+      "en": "They kept the wallet at the counter. Thank you!",
+      "ja": "お店がカウンターで財布を預かってくれました。ありがとう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi bertolak pukul berapa setiap pagi?",
+        "en": "What time does Emi set off every morning?",
+        "ja": "えみさんは毎朝何時に出発しますか。"
+      },
+      "slot": "start"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bungkusan itu disimpan di mana?",
+        "en": "Where was the parcel kept?",
+        "ja": "荷物はどこで預かってもらいましたか。"
+      },
+      "options": [
+        {
+          "ms": "di pondok pengawal",
+          "en": "at the guardhouse",
+          "ja": "守衛所"
+        },
+        {
+          "ms": "di kaunter kafe",
+          "en": "at the café counter",
+          "ja": "カフェのカウンター"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hari Selasa Emi {sick}.",
+        "en": "On Tuesday Emi {sick}.",
+        "ja": "火曜日、えみさんは{sick}。"
+      },
+      "slot": "sick"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi makan malam dengan siapa hari Ahad?",
+        "en": "Who is Emi having dinner with on Sunday?",
+        "ja": "えみさんは日曜日にだれと夕食を食べますか。"
+      },
+      "slot": "friend"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dompet Emi berwarna apa?",
+        "en": "What colour is Emi's wallet?",
+        "ja": "えみさんの財布は何色ですか。"
+      },
+      "slot": "colour"
+    }
+  ],
+  "ja_review": "pending"
+}

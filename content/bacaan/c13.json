@@ -1,0 +1,182 @@
+{
+  "chapter": 13,
+  "title": {
+    "ms": "Di klinik",
+    "en": "At the clinic",
+    "ja": "クリニックで"
+  },
+  "setting": {
+    "en": "A patient registers at the clinic and sees the doctor.",
+    "ja": "患者がクリニックで受付をして、医者に診てもらいます。"
+  },
+  "frames": [
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04",
+    "ms-c13-f06"
+  ],
+  "pools": {
+    "pat": [
+      {
+        "ms": "Kenji",
+        "en": "Kenji",
+        "ja": "健二さん"
+      },
+      {
+        "ms": "Yuki",
+        "en": "Yuki",
+        "ja": "ゆきさん"
+      },
+      {
+        "ms": "Hiro",
+        "en": "Hiro",
+        "ja": "ひろさん"
+      }
+    ],
+    "pain": [
+      {
+        "ms": "sakit tekak",
+        "en": "a sore throat",
+        "ja": "のどが痛く"
+      },
+      {
+        "ms": "sakit kepala",
+        "en": "a headache",
+        "ja": "頭が痛く"
+      },
+      {
+        "ms": "sakit perut",
+        "en": "a stomach ache",
+        "ja": "おなかが痛く"
+      },
+      {
+        "ms": "batuk",
+        "en": "a cough",
+        "ja": "せきが出て"
+      }
+    ],
+    "days": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      }
+    ],
+    "dose": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Penyambut tetamu",
+      "ms": "Selamat pagi. Ada temu janji?",
+      "en": "Good morning. Do you have an appointment?",
+      "ja": "おはようございます。予約はありますか。"
+    },
+    {
+      "who": "{pat}",
+      "ms": "Tidak. Saya mahu daftar. Saya {pain} dan demam.",
+      "en": "No. I'd like to register. I have {pain} and a fever.",
+      "ja": "いいえ。受付をお願いします。{pain}、熱もあります。"
+    },
+    {
+      "who": "Penyambut tetamu",
+      "ms": "Sila isi borang ini. Borang ini wajib diisi.",
+      "en": "Please fill in this form. This form must be filled in.",
+      "ja": "この用紙に記入してください。記入は必須です。"
+    },
+    {
+      "who": "Doktor",
+      "ms": "Awak patut berehat. Awak perlu minum banyak air.",
+      "en": "You should rest. You need to drink lots of water.",
+      "ja": "休んだほうがいいです。水をたくさん飲む必要があります。"
+    },
+    {
+      "who": "{pat}",
+      "ms": "Bolehkah saya pergi kerja esok?",
+      "en": "May I go to work tomorrow?",
+      "ja": "明日、仕事に行ってもいいですか。"
+    },
+    {
+      "who": "Doktor",
+      "ms": "Tidak boleh. Ini cuti sakit untuk {days} hari. Makan ubat ini {dose} kali sehari.",
+      "en": "No, you may not. Here is sick leave for {days} days. Take this medicine {dose} times a day.",
+      "ja": "だめです。{days}日分の病気休暇です。この薬を1日{dose}回飲んでください。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dia sakit apa?",
+        "en": "What is wrong with the patient?",
+        "ja": "患者はどこが悪いですか。"
+      },
+      "slot": "pain"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Cuti sakit untuk berapa hari?",
+        "en": "How many days of sick leave?",
+        "ja": "病気休暇は何日ですか。"
+      },
+      "slot": "days"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dia perlu makan ubat {dose} kali sehari.",
+        "en": "The patient has to take the medicine {dose} times a day.",
+        "ja": "患者は薬を1日{dose}回飲みます。"
+      },
+      "slot": "dose"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bolehkah dia pergi kerja esok?",
+        "en": "May the patient go to work tomorrow?",
+        "ja": "患者は明日、仕事に行ってもいいですか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak boleh.",
+          "en": "No.",
+          "ja": "いいえ、だめです。"
+        },
+        {
+          "ms": "Boleh.",
+          "en": "Yes.",
+          "ja": "はい、いいです。"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

@@ -1,0 +1,188 @@
+{
+  "chapter": 5,
+  "title": {
+    "ms": "Di kedai mamak",
+    "en": "At the mamak stall",
+    "ja": "ママックの店で"
+  },
+  "setting": {
+    "en": "Aini and Kenji order drinks and talk about the food.",
+    "ja": "アイニさんと健二さんが飲み物を注文して、料理の話をします。"
+  },
+  "frames": [
+    "ms-c05-f02",
+    "ms-c05-f03",
+    "ms-c05-f04",
+    "ms-c05-f05",
+    "ms-c05-f06"
+  ],
+  "pools": {
+    "drink": [
+      {
+        "ms": "teh tarik",
+        "en": "teh tarik",
+        "ja": "テ・タレ"
+      },
+      {
+        "ms": "kopi",
+        "en": "coffee",
+        "ja": "コーヒー"
+      },
+      {
+        "ms": "teh",
+        "en": "tea",
+        "ja": "紅茶"
+      },
+      {
+        "ms": "kopi O",
+        "en": "black coffee",
+        "ja": "ブラックコーヒー"
+      }
+    ],
+    "dish": [
+      {
+        "ms": "roti canai",
+        "en": "roti canai",
+        "ja": "ロティチャナイ"
+      },
+      {
+        "ms": "mi goreng",
+        "en": "fried noodles",
+        "ja": "焼きそば"
+      },
+      {
+        "ms": "nasi goreng",
+        "en": "fried rice",
+        "ja": "チャーハン"
+      }
+    ],
+    "taste": [
+      {
+        "ms": "pedas",
+        "en": "spicy",
+        "ja": "辛い"
+      },
+      {
+        "ms": "masin",
+        "en": "salty",
+        "ja": "しょっぱい"
+      },
+      {
+        "ms": "manis",
+        "en": "sweet",
+        "ja": "甘い"
+      },
+      {
+        "ms": "masam",
+        "en": "sour",
+        "ja": "すっぱい"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Aini",
+      "ms": "Hari ini panas. Saya dahaga!",
+      "en": "It's hot today. I'm thirsty!",
+      "ja": "今日は暑いです。のどが渇きました！"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Saya pun. Saya mahu {drink}, kurang manis, ais sedikit.",
+      "en": "Me too. I want {drink}, less sweet, a little ice.",
+      "ja": "ぼくも。{drink}を、甘さ控えめ、氷少なめで。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Saya mahu air kosong yang sejuk. Awak makan apa?",
+      "en": "I want cold plain water. What are you eating?",
+      "ja": "私は冷たいお水がいいです。何を食べていますか。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Saya makan {dish}.",
+      "en": "I'm eating {dish}.",
+      "ja": "{dish}を食べています。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Bagaimana rasa {dish}?",
+      "en": "How does the {dish} taste?",
+      "ja": "{dish}の味はどうですか。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Sedap, tetapi {taste}! Saya rasa penat hari ini.",
+      "en": "Delicious, but {taste}! I feel tired today.",
+      "ja": "おいしいけど、{taste}！今日は疲れています。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Kenapa?",
+      "en": "Why?",
+      "ja": "どうして？"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Sebab saya tidur lambat semalam.",
+      "en": "Because I went to bed late yesterday.",
+      "ja": "昨日、寝るのが遅かったからです。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenji mahu minum apa?",
+        "en": "What does Kenji want to drink?",
+        "ja": "健二さんは何を飲みたいですか。"
+      },
+      "slot": "drink"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Bagaimana rasa {dish}?",
+        "en": "How does the {dish} taste?",
+        "ja": "{dish}の味はどうですか。"
+      },
+      "slot": "taste"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kenji makan {dish}.",
+        "en": "Kenji is eating {dish}.",
+        "ja": "健二さんは{dish}を食べています。"
+      },
+      "slot": "dish"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa Kenji penat?",
+        "en": "Why is Kenji tired?",
+        "ja": "健二さんはどうして疲れていますか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab dia tidur lambat.",
+          "en": "Because he went to bed late.",
+          "ja": "寝るのが遅かったから。"
+        },
+        {
+          "ms": "Sebab hari ini panas.",
+          "en": "Because it is hot today.",
+          "ja": "今日は暑いから。"
+        },
+        {
+          "ms": "Sebab dia lapar.",
+          "en": "Because he is hungry.",
+          "ja": "おなかがすいているから。"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

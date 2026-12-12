@@ -1,0 +1,125 @@
+{
+  "chapter": 6,
+  "title": {
+    "ms": "Kondo yang mana?",
+    "en": "Which condo?",
+    "ja": "どのコンドミニアム？"
+  },
+  "setting": {
+    "en": "Rina compares three condos to rent.",
+    "ja": "リナさんが借りるコンドミニアムを3つ比べます。"
+  },
+  "frames": [
+    "ms-c06-f01",
+    "ms-c06-f02",
+    "ms-c06-f04",
+    "ms-c06-f05",
+    "ms-c06-f06",
+    "ms-c06-f07"
+  ],
+  "pools": {
+    "place": [
+      {
+        "ms": "Bangsar",
+        "en": "Bangsar",
+        "ja": "バンサー"
+      },
+      {
+        "ms": "Mont Kiara",
+        "en": "Mont Kiara",
+        "ja": "モントキアラ"
+      },
+      {
+        "ms": "Subang Jaya",
+        "en": "Subang Jaya",
+        "ja": "スバンジャヤ"
+      },
+      {
+        "ms": "Petaling Jaya",
+        "en": "Petaling Jaya",
+        "ja": "ペタリンジャヤ"
+      },
+      {
+        "ms": "Cyberjaya",
+        "en": "Cyberjaya",
+        "ja": "サイバージャヤ"
+      },
+      {
+        "ms": "Shah Alam",
+        "en": "Shah Alam",
+        "ja": "シャー・アラム"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Rina mahu sewa kondo. Ada tiga kondo.",
+      "en": "Rina wants to rent a condo. There are three condos.",
+      "ja": "リナさんはコンドミニアムを借りたいです。候補は3つです。"
+    },
+    {
+      "ms": "Kondo di {place.0} lebih besar daripada kondo di {place.1}.",
+      "en": "The condo in {place.0} is bigger than the condo in {place.1}.",
+      "ja": "{place.0}のコンドミニアムは{place.1}のより大きいです。"
+    },
+    {
+      "ms": "Tetapi kondo di {place.0} lebih mahal dan sangat bising.",
+      "en": "But the condo in {place.0} is more expensive and very noisy.",
+      "ja": "でも、{place.0}のは高くて、とてもうるさいです。"
+    },
+    {
+      "ms": "Kondo di {place.2} paling murah, tetapi terlalu kecil.",
+      "en": "The condo in {place.2} is the cheapest, but it is too small.",
+      "ja": "{place.2}のコンドミニアムが一番安いですが、小さすぎます。"
+    },
+    {
+      "ms": "Kondo di {place.1} kurang mahal, bersih dan sunyi.",
+      "en": "The condo in {place.1} is less expensive, clean and quiet.",
+      "ja": "{place.1}のは安めで、きれいで静かです。"
+    },
+    {
+      "ms": "Yang mana lebih selesa? Rina pilih kondo di {place.1}.",
+      "en": "Which one is more comfortable? Rina chooses the condo in {place.1}.",
+      "ja": "どれがより快適でしょう？リナさんは{place.1}のコンドミニアムを選びます。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kondo yang mana paling murah?",
+        "en": "Which condo is the cheapest?",
+        "ja": "一番安いのはどのコンドミニアムですか。"
+      },
+      "slot": "place.2"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Rina pilih kondo yang mana?",
+        "en": "Which condo does Rina choose?",
+        "ja": "リナさんはどのコンドミニアムを選びますか。"
+      },
+      "slot": "place.1"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kondo di {place.0} lebih besar daripada kondo di {place.1}.",
+        "en": "The condo in {place.0} is bigger than the condo in {place.1}.",
+        "ja": "{place.0}のコンドミニアムは{place.1}のより大きいです。"
+      },
+      "slot": "place.0"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kondo di {place.2} terlalu kecil.",
+        "en": "The condo in {place.2} is too small.",
+        "ja": "{place.2}のコンドミニアムは小さすぎます。"
+      },
+      "slot": "place.2"
+    }
+  ],
+  "ja_review": "pending"
+}

@@ -3733,3 +3733,17 @@ body[data-class-run] .teacher-strip {
 .konsep-gap { margin: 0; font-style: italic; }
 .konsep-hub-link { margin: 4px 0; }
 .konsep-hub-link a { font-weight: 700; }
+
+/* Bacaan: the chapter reading passage (read, listen, questions). */
+.bacaan-tabs { gap: 8px; }
+.bacaan-lines { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.bacaan-line { display: flex; gap: 8px; align-items: flex-start; }
+.bacaan-line .icon-btn { flex: none; }
+.bacaan-ms { font-size: 1.05rem; }
+.bacaan-hidden { margin: 12px 0 4px; font-style: italic; }
+.bacaan-qlist { padding-left: 20px; display: grid; gap: 12px; }
+.bacaan-options { flex-wrap: wrap; gap: 6px; }
+.bacaan-option { text-align: left; }
+.bacaan-option.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.bacaan-option.wrong { text-decoration: line-through; opacity: 0.75; }
+.bacaan-score { font-weight: 700; }
