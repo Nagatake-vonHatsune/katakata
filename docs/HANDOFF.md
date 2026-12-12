@@ -369,8 +369,10 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 
 - **Lebih & Paling Level 2 (11 Dec 2026), for Sam:** (1) *Proposed `concepts.json` pointers (rule 10, not written):* comparison ms A2 `#/banding/ms/lebih/2`,
   `#/banding/ms/sama/2` («sama umur»), `#/banding/ms/paling/2`, `#/banding/ms/mana/2` («Siapa …?»), `#/banding/ms/ter/2` (the two ter-).
-  (2) *Words wanted, not used:* terdekat, terjauh, tertua, termuda (no ledger row: the «most» side of «ter» keeps to chapter 6's termurah, terbesar,
-  terbaik), sebaya, bas (no row), telefon and lupa (Dunia rows only, so «Saya tertinggal telefon» and «Saya lupa» are left out).
+  (2) *Words added (Sam, «Take all eight», 12 Dec 2026):* new rows L-2042 terdekat, L-2043 terjauh, L-2044 tertua, L-2045 termuda, L-2046 sebaya
+  (Kelas c16 cards ms-c16-028 to 032); telefon (L-0573) and lupa (L-0479) gain Kelas cards ms-c16-033 and 034. bas was already core through L-0339
+  «bas / teksi» (Ch7), so L-2047 bas was retired the same day. In the drill: ter- superlatives on distance and age, «A sebaya dengan B» beside «sama umur»,
+  «Saya tertinggal telefon di rumah.», «Saya terlepas bas.», «Maaf, saya lupa nama awak.». The pointers in (1) are still for Sam.
   (3) *Choices made without asking (change any on a word):* Level 2 opens at chapter 16 for all five parts (the chapter that teaches the accidental ter-),
   so tua / muda (Ch15) and dekat / jauh (Ch7) arrive with it; kurang and sangat stay Level 1 only; «ter» has no reply question; the Sedia Kelas button and
   both Guru links open «ter»; no Hanashishou episode is linked. (4) Japanese lines are drafts for native review.

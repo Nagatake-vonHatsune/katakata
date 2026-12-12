@@ -73,7 +73,7 @@ function everyString2(): Shown[] {
   for (const p of L2_PARTS) out.push({ text: BANDING_PART_MS2[p] });
   // The explorer's chips: the adjectives, the ter- words, the item names.
   for (const a of Object.values(ADJS2)) out.push({ text: a.ms }, ...(a.eq ? [{ text: a.eq.ms }] : []));
-  for (const w of ['termurah', 'terbesar', 'terbaik', 'tertinggal', 'terlupa', 'terlepas', 'tertumpah', 'siapa']) out.push({ text: w });
+  for (const w of ['termurah', 'terbesar', 'terbaik', 'terdekat', 'terjauh', 'tertua', 'termuda', 'tertinggal', 'terlupa', 'terlepas', 'tertumpah', 'siapa']) out.push({ text: w });
   for (const sc of L2_SCENES) for (const i of SCENES[sc].items) out.push({ text: i.ms });
   return out;
 }
@@ -157,8 +157,11 @@ describe('Level 2 levels and word lists', () => {
     for (const w of ['tua', 'muda']) expect(coreChapter(w), w).toBe(15);
   });
 
-  it('words left out really are missing, Dunia-only or extension rows (the report lists them)', () => {
-    for (const w of ['terdekat', 'terjauh', 'tertua', 'termuda', 'sebaya']) expect(coreChapter(w), w).toBeNull();
+  it('the eight words Sam added on 12 Dec 2026 are core rows by chapter 16 (bas through «bas / teksi»; telefon and lupa were already primed by Dunia scenes)', () => {
+    for (const w of ['terdekat', 'terjauh', 'tertua', 'termuda', 'sebaya']) expect(coreChapter(w), w).toBe(16);
+    expect(coreChapter('bas')).toBe(7);
+    expect(coreChapter('telefon')).toBe(7);
+    expect(coreChapter('lupa')).toBe(4);
   });
 
   it('each part drills the Guru points and frames it names, and they exist', () => {
@@ -191,9 +194,9 @@ describe('the Level 2 guard', () => {
     }
   }, 120_000);
 
-  it('the only ter- words are the three «most» words of chapter 6 and the four accidents of chapter 16', () => {
+  it('the only ter- words are the «most» words (chapter 6, and terdekat, terjauh, tertua, termuda of chapter 16) and the four accidents', () => {
     const words = new Set(everyString2().flatMap((s) => norm(s.text).split(' ')));
-    expect([...words].filter((w) => /^ter[a-z]{3,}$/.test(w)).sort()).toEqual(['terbaik', 'terbesar', 'terlepas', 'terlupa', 'termurah', 'tertinggal', 'tertumpah']);
+    expect([...words].filter((w) => /^ter[a-z]{3,}$/.test(w)).sort()).toEqual(['terbaik', 'terbesar', 'terdekat', 'terjauh', 'terlepas', 'terlupa', 'termuda', 'termurah', 'tertinggal', 'tertua', 'tertumpah']);
   });
 
   it('the guard is complete: every string a Level 2 round shows is in the enumerated set', () => {
@@ -230,7 +233,8 @@ describe('the truth rule and the two ter-', () => {
     expect(kinds.filter((k) => k === 'most').length).toBeGreaterThan(5);
     expect(kinds.filter((k) => k === 'oops').length).toBe(allOops().length);
     const texts = new Set(allSentences2().flatMap((s) => accepted(s.reading)));
-    for (const t of ['Saya tertinggal dompet di rumah.', 'Saya terlepas kereta api.', 'Maaf, saya terlupa nama awak.', 'Kopi tertumpah di meja.', 'Kondo C termurah.'])
+    for (const t of ['Saya tertinggal dompet di rumah.', 'Saya terlepas kereta api.', 'Maaf, saya terlupa nama awak.', 'Kopi tertumpah di meja.', 'Kondo C termurah.',
+      'Saya tertinggal telefon di rumah.', 'Saya terlepas bas.', 'Maaf, saya lupa nama awak.', 'Encik Rahman tertua.', 'Hospital terjauh.'])
       expect(texts.has(t), t).toBe(true);
   });
 

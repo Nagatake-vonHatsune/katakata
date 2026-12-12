@@ -1127,8 +1127,8 @@ def sam_1211(b):
     b.remove_kelas("ms-c17-016")
 
 
-# Lebih & Paling Level 2 words (Sam, 12 Dec 2026: "Take all eight"): six new rows L-2042 to L-2047 and Ch16 beside the Dunia
-# cards of L-0479 lupa and L-0573 telefon. They are newer than LEDGER_BASELINE, so they are read from the snapshot in the working
+# Lebih & Paling Level 2 words (Sam, 12 Dec 2026: "Take all eight"): five new rows L-2042 to L-2046 and Ch16 beside the Dunia
+# cards of L-0479 lupa and L-0573 telefon. «bas» needs no card: it is core from Ch7 in L-0339 «bas / teksi» (L-2047 was retired into it). They are newer than LEDGER_BASELINE, so they are read from the snapshot in the working
 # tree, without any c16 card a later write-back added; the Dunia cards stay beside the new class cards. Appended at the end of c16
 # (no earlier card ID moves). Every example passes tools/stage-check.mjs at chapter 16. The Japanese notes are `kelas_note_ja`.
 BANDING2_CARDS = [
@@ -1137,7 +1137,6 @@ BANDING2_CARDS = [
     ("L-2044", "ter- + tua (Ch15): the oldest, of people. The same as «paling tua»: Encik Rahman tertua."),
     ("L-2045", "ter- + muda (Ch15): the youngest. The same as «paling muda»: Cik Mei Ling termuda."),
     ("L-2046", "The same age; a peer. Learn it as a whole word. «sebaya dengan» means «sama umur dengan» (Ch3): Encik Tanaka sebaya dengan Puan Aini."),
-    ("L-2047", "A bus. Saya terlepas bas."),
     ("L-0573", "A phone: the card you know from Dunia, now a class word. The root of menelefon (Ch11). Saya tertinggal telefon di rumah."),
     ("L-0479", "To forget: the card you know from Dunia, now a class word. «terlupa» (above) says it happened without meaning to. Maaf, saya lupa nama awak."),
 ]

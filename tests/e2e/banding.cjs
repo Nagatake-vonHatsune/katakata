@@ -305,7 +305,7 @@ const BANNED = /\b(nol|persen|kereta|bintang|darjah|berbanding|perbandingan|kedu
   // A learner before chapter 16 never sees it; at chapter 16 the five parts open (lebih, sama, paling and mana on distance and
   // age, and «ter»: the most against by accident). Records go to state.banding2, mistakes to «banding:ms2:…»; the Sedia Kelas
   // button at 16 opens «ter». Its Malay is collected apart (seen2): it rightly says kereta api, which Level 1 never shows.
-  const BANNED2 = /\b(nol|persen|terdekat|terjauh|tertua|termuda|sebaya|lupa|telefon|bas)\b|sama (tua|muda)/i;
+  const BANNED2 = /\b(nol|persen)\b|sama (tua|muda)/i;
   const seen2 = new Set();
   const collect2 = async (p) => {
     for (const t of await p.locator('[lang="ms"]').allInnerTexts()) seen2.add(t);

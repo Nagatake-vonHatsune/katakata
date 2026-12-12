@@ -122,8 +122,10 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
     // Retired after the seed (Sam, 11 Dec 2026): set, lupakan, fon keep their senses (no ID moves); their links are Retired.
     const after = ['L-0703', 'L-1689', 'L-1841'];
     const retired = ledger.filter((r) => r['Review status'] === 'Retired').map((r) => r.ID);
-    expect(retired).toHaveLength(10); // L-2040 kotak retired 9 Dec (merged into L-0359); the three above on 11 Dec
-    for (const r of ledger) expect(withSense.has(r.ID), r.ID).toBe(r['Review status'] !== 'Retired');
+    expect(retired).toHaveLength(11); // L-2040 kotak retired 9 Dec (merged into L-0359); the three above on 11 Dec; L-2047 bas 12 Dec (merged into L-0339 «bas / teksi»)
+    // Rows added after the seed (L-2042 on, Sam 12 Dec 2026) take their senses and links in content/ledger/ (checked by content:check); the seed stays as built.
+    const seeded = ledger.filter((r) => r.ID <= 'L-2041');
+    for (const r of seeded) expect(withSense.has(r.ID), r.ID).toBe(r['Review status'] !== 'Retired');
     for (const r of [...english, ...japanese]) expect(withSense.has(r.ID), r.ID).toBe(true);
     for (const l of live) for (const id of retired) expect([l['From ID'], l['To ID'], l['Correct ID']]).not.toContain(id);
     for (const s of senses) for (const id of retired.filter((x) => !after.includes(x))) expect(s.Origin.includes(`${id} `) || s.Origin.endsWith(id)).toBe(false);
