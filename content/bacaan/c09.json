@@ -180,7 +180,61 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Ken dijemput oleh siapa?",
+        "en": "Who invited Ken?",
+        "ja": "ケンさんは誰に招待されましたか。"
+      },
+      "slot": "host"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{dish} dimasak oleh {cook}.",
+        "en": "The {dish} was cooked by {cook}.",
+        "ja": "{dish}は{cook}さんが作りました。"
+      },
+      "slot": "cook"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kek itu dibeli di {where}.",
+        "en": "The cake was bought at the {where}.",
+        "ja": "ケーキは{where}で買われました。"
+      },
+      "slot": "where"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Pukul berapa semua {dish} sudah dimakan?",
+        "en": "By what time was all the {dish} eaten?",
+        "ja": "何時に{dish}は全部食べられましたか。"
+      },
+      "options": [
+        {
+          "ms": "Pukul sembilan malam.",
+          "en": "Nine at night.",
+          "ja": "夜9時。"
+        },
+        {
+          "ms": "Pukul tujuh malam.",
+          "en": "Seven at night.",
+          "ja": "夜7時。"
+        },
+        {
+          "ms": "Pukul sembilan pagi.",
+          "en": "Nine in the morning.",
+          "ja": "朝9時。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

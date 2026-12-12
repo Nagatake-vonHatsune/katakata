@@ -185,7 +185,87 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ken bangun pukul {wake} setiap pagi.",
+        "en": "Ken gets up at {wake} every morning.",
+        "ja": "ケンさんは毎朝{wake}時に起きます。"
+      },
+      "slot": "wake"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ken sedang makan dengan {friend}.",
+        "en": "Ken is eating with {friend}.",
+        "ja": "ケンさんは{friend}さんと食事中です。"
+      },
+      "slot": "friend"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hujung minggu depan Ken akan main badminton di mana?",
+        "en": "Where will Ken play badminton next weekend?",
+        "ja": "ケンさんは来週末どこでバドミントンをしますか。"
+      },
+      "slot": "trip"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mesyuarat mula pukul berapa?",
+        "en": "What time does the meeting start?",
+        "ja": "会議は何時に始まりますか。"
+      },
+      "options": [
+        {
+          "ms": "Pukul sembilan.",
+          "en": "At nine.",
+          "ja": "9時です。"
+        },
+        {
+          "ms": "Pukul satu.",
+          "en": "At one.",
+          "ja": "1時です。"
+        },
+        {
+          "ms": "Pukul enam.",
+          "en": "At six.",
+          "ja": "6時です。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Sekarang pukul berapa?",
+        "en": "What time is it now?",
+        "ja": "今、何時ですか。"
+      },
+      "options": [
+        {
+          "ms": "Pukul satu.",
+          "en": "One o'clock.",
+          "ja": "1時です。"
+        },
+        {
+          "ms": "Pukul sembilan.",
+          "en": "Nine o'clock.",
+          "ja": "9時です。"
+        },
+        {
+          "ms": "Pukul dua.",
+          "en": "Two o'clock.",
+          "ja": "2時です。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 5
 }

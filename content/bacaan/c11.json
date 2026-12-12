@@ -186,7 +186,61 @@
         "ja": "今週末、アイニさんは{plan}たいです。"
       },
       "slot": "plan"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Aini sedang menulis {doc}.",
+        "en": "Aini is writing a {doc}.",
+        "ja": "アイニさんは{doc}を書いています。"
+      },
+      "slot": "doc"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{sender} menghantar fail itu pagi tadi.",
+        "en": "{sender} sent that file this morning.",
+        "ja": "{sender}さんが今朝そのファイルを送りました。"
+      },
+      "slot": "sender"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hujung minggu ini Aini mahu buat apa?",
+        "en": "What does Aini want to do this weekend?",
+        "ja": "アイニさんは今週末何をしたいですか。"
+      },
+      "slot": "plan"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "{doc} itu untuk apa?",
+        "en": "What is the {doc} for?",
+        "ja": "その{doc}は何のためですか。"
+      },
+      "options": [
+        {
+          "ms": "Untuk mesyuarat esok.",
+          "en": "For tomorrow's meeting.",
+          "ja": "明日の会議のため。"
+        },
+        {
+          "ms": "Untuk hujung minggu.",
+          "en": "For the weekend.",
+          "ja": "週末のため。"
+        },
+        {
+          "ms": "Untuk kelas bahasa Melayu.",
+          "en": "For the Malay class.",
+          "ja": "マレー語のクラスのため。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

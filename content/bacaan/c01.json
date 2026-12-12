@@ -157,7 +157,52 @@
         "ja": "ユキさんは{person}に会います。"
       },
       "slot": "person"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{greet}, {person}.",
+        "en": "Yuki says «{greet}» to {person}.",
+        "ja": "ユキさんは{person}さんに「{greet}」と言います。"
+      },
+      "slot": "greet"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Jumpa {when}!",
+        "en": "They say: see you {when}!",
+        "ja": "「{when}ね！」と言います。"
+      },
+      "slot": "when"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "What does Yuki say before leaving?",
+        "ja": "ユキさんは帰る前に何と言いますか。"
+      },
+      "options": [
+        {
+          "ms": "Maaf, saya minta diri dulu.",
+          "en": "Excuse me, I'll be going now.",
+          "ja": "すみません、お先に失礼します。"
+        },
+        {
+          "ms": "Terima kasih.",
+          "en": "Thank you.",
+          "ja": "ありがとう。"
+        },
+        {
+          "ms": "Apa khabar?",
+          "en": "How are you?",
+          "ja": "お元気ですか。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

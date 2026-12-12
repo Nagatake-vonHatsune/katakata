@@ -164,7 +164,61 @@
         "ja": "{left}を{where}に置き忘れました。"
       },
       "slot": "where"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hiro terlepas {miss}.",
+        "en": "Hiro missed the {miss}.",
+        "ja": "ヒロさんは{miss}に乗り遅れました。"
+      },
+      "slot": "miss"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kopi tertumpah di {spill}.",
+        "en": "The coffee got spilt on the {spill}.",
+        "ja": "コーヒーが{spill}にこぼれました。"
+      },
+      "slot": "spill"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hiro tertinggal {left} di mana?",
+        "en": "Where did Hiro leave his {left}?",
+        "ja": "ヒロさんは{left}をどこに忘れましたか。"
+      },
+      "slot": "where"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa Hiro bangun lambat?",
+        "en": "Why did Hiro get up late?",
+        "ja": "ヒロさんはどうして起きるのが遅かったのですか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab dia tertidur.",
+          "en": "Because he overslept.",
+          "ja": "寝過ごしたから。"
+        },
+        {
+          "ms": "Sebab dia sakit.",
+          "en": "Because he was ill.",
+          "ja": "病気だったから。"
+        },
+        {
+          "ms": "Sebab hujan.",
+          "en": "Because it rained.",
+          "ja": "雨だったから。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

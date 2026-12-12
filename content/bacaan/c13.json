@@ -176,7 +176,82 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dia {pain} dan demam.",
+        "en": "He has {pain} and a fever.",
+        "ja": "彼は{pain}で、熱があります。"
+      },
+      "slot": "pain"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dia perlu makan ubat berapa kali sehari?",
+        "en": "How many times a day must he take the medicine?",
+        "ja": "彼は薬を一日何回飲まなければなりませんか。"
+      },
+      "slot": "dose"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Cuti sakit untuk {days} hari.",
+        "en": "The sick leave is for {days} days.",
+        "ja": "病気休暇は{days}日間です。"
+      },
+      "slot": "days"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apa yang dia patut buat?",
+        "en": "What should he do?",
+        "ja": "彼は何をしたほうがいいですか。"
+      },
+      "options": [
+        {
+          "ms": "Berehat dan minum banyak air.",
+          "en": "Rest and drink a lot of water.",
+          "ja": "休んで、水をたくさん飲む。"
+        },
+        {
+          "ms": "Pergi kerja esok.",
+          "en": "Go to work tomorrow.",
+          "ja": "明日仕事に行く。"
+        },
+        {
+          "ms": "Bersenam setiap pagi.",
+          "en": "Exercise every morning.",
+          "ja": "毎朝運動する。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Ada temu janji?",
+        "en": "Does he have an appointment?",
+        "ja": "予約はありますか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak.",
+          "en": "No.",
+          "ja": "いいえ。"
+        },
+        {
+          "ms": "Ada.",
+          "en": "Yes.",
+          "ja": "あります。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }
