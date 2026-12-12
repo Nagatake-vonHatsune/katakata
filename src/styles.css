@@ -3747,3 +3747,7 @@ body[data-class-run] .teacher-strip {
 .bacaan-option.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
 .bacaan-option.wrong { text-decoration: line-through; opacity: 0.75; }
 .bacaan-score { font-weight: 700; }
+
+/* Lanjutan › Imbuhan: wrong spellings are crossed out once a spelling question is answered (they are not words). */
+.imb-opt.imb-struck { text-decoration: line-through; opacity: 0.75; }
+.imb-words, .imb-families, .imb-rules { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
