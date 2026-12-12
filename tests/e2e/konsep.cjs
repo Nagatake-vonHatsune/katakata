@@ -147,7 +147,10 @@ const NAMES = {
     assert((await block('en').locator('.konsep-unverified').count()) === 5, `${ui}: all five English rungs say «${say.unverified}»`);
     assert((await block('en').locator('.konsep-unverified').first().innerText()) === say.unverified, `${ui}: the chip reads «${say.unverified}»`);
     assert((await block('ms').locator('.konsep-unverified').count()) === 0, `${ui}: Malay rungs carry no level check`);
-    assert((await rung('en', 'A1').locator('.konsep-gap').innerText()) === say.gap, `${ui}: English A1 is «${say.gap}»`);
+    // English A1 and A2 link Tenses & Frequency in the app (Sam, 12 Dec 2026)
+    const enPast = rung('en', 'A1').locator('a[data-kind="app"][href="#/kala/en/past"]');
+    assert((await enPast.count()) === 1 && (await enPast.innerText()).startsWith('⏳ Tenses & Frequency'), `${ui}: English A1 has an in-app link to #/kala/en/past («${await enPast.innerText()}»)`);
+    assert((await rung('en', 'A2').locator('a[href="#/kala/en/perfect"]').count()) === 1, `${ui}: English A2 links to #/kala/en/perfect`);
 
     // Hanashishou links: the right hash route, the chip parameters, a new tab
     const ep = rung('ms', 'B1').locator('li[data-ptr="ep:office/standup_update"] a');
@@ -181,11 +184,12 @@ const NAMES = {
     await page.waitForSelector('.stretch-screen');
     assert(page.url().endsWith('#/sedia/4/x'), `${ui}: the ⚡ line opens the ⚡ stage of chapter 4`);
 
-    // frequency: every English rung is a gap
+    // frequency: English A1 is Tenses & Frequency «How often?»; A2 to C1 are gaps
     await page.goto(BASE + '#/konsep/frequency');
     await page.waitForSelector('.konsep-block');
     assert((await page.locator('.topbar-title').innerText()).includes(NAMES.frequency[ui]), `${ui}: frequency page is titled «${NAMES.frequency[ui]}»`);
-    assert((await block('en').locator('.konsep-rung[data-gap="yes"]').count()) === 5, `${ui}: frequency has no English practice yet: five «${say.gap}»`);
+    assert((await block('en').locator('.konsep-rung[data-gap="yes"]').count()) === 4, `${ui}: frequency English A2 to C1 are four «${say.gap}»`);
+    assert((await rung('en', 'A1').locator('a[href="#/kala/en/often"]').count()) === 1, `${ui}: frequency en A1 links to #/kala/en/often`);
     assert((await block('en').locator('.konsep-unverified').count()) === 5, `${ui}: and each English rung still says «${say.unverified}»`);
     assert((await rung('ms', 'A1').locator('a[href="#/kala/ms/kali"]').count()) === 1, `${ui}: frequency ms A1 links to #/kala/ms/kali`);
     await shot(`frequency-${ui}`, { fullPage: true });

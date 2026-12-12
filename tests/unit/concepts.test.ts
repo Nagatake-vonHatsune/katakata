@@ -48,6 +48,14 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('x19')).toBe(true);
     expect(bad('#/nombor/jam')).toBe(true);
     expect(bad('#/kala/en')).toBe(true);
+    // Tenses & Frequency (kala/en/<part>): English parts, on en rungs only; no hub pointer, no Level 2.
+    for (const part of ['past', 'now', 'future', 'perfect', 'often', 'when']) {
+      expect(bad(`#/kala/en/${part}`, 'en')).toBe(false);
+      expect(bad(`#/kala/en/${part}`)).toBe(true);
+    }
+    expect(bad('#/kala/en/sudah', 'en')).toBe(true);
+    expect(bad('#/kala/en/past/2', 'en')).toBe(true);
+    expect(bad('#/kala/ms/sudah', 'en')).toBe(true);
     expect(bad('#/kala/ms/nope')).toBe(true);
     expect(bad('#/kala')).toBe(true);
     expect(bad('#/banding/en')).toBe(true);
@@ -94,7 +102,8 @@ describe('concept ladders (content/concepts/)', () => {
   });
   it('counts pointers and GAPs per language', () => {
     const t = conceptStats(doc).find((s: any) => s.id === 'frequency');
-    expect(t.langs.en).toEqual({ pointers: 0, gaps: 5 });
+    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026)
+    expect(t.langs.en).toEqual({ pointers: 1, gaps: 4 });
     expect(t.langs.ms.gaps).toBe(3);
   });
 });

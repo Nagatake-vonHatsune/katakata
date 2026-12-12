@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Tenses & Frequency on the concept ladders; Jambatan re-pinned to Hanashishou b9b498c (12 Dec 2026).**
+  - `concepts.json` (Sam's OK, rule 10, Journal rows listed in HANDOFF): tense-aspect en A1 `#/kala/en/past`, `#/kala/en/now`; A2 `#/kala/en/future`, `#/kala/en/perfect`; frequency en A1 `#/kala/en/often`; time-dates en A2 `#/kala/en/when`. `pointers.mjs` and `concepts-check` accept `#/kala/en/<part>` on en rungs only (parts from `EN_PARTS`); the konsep screen labels them «⏳ Tenses & Frequency · <part>» (i18n `kala.en.title`). `docs/concepts.md` remade.
+  - `content/bridge/hanashishou-ms.json` and `hanashishou-metfirst.json` remade at Hanashishou `b9b498c`: «beg tangan» leaves the word index (the airport scene says «bagasi tangan»), «set» becomes «setuju», and the fon / lupakan example lines follow Hanashishou's rewrites. Jambatan re-run: new card `ms-j-daily-life-128` «bagasi kabin / bagasi tangan» (L-0753, card ID and place written to the sheet and the snapshot), «lepaskan» now cites «Lepaskan saja.» (4 scenes). `shared-meanings.json` remade.
 - **Lebih & Paling Level 2: chapter 16, A2 (11 Dec 2026).** Four parts gain a Level 2 at `#/banding/ms/<part>/2` (lebih, sama, paling, mana), and a new part «ter» is Level 2 only.
   - Comparing on two new scenes: distance (dekat, jauh; a bank, shop, school and hospital in km) and age (tua, muda; four named people). The same age is «sama umur», never «sama tua»; people are asked with «Siapa», places with «Yang mana».
   - «ter»: the two ter- of the course side by side, «termurah / terbesar / terbaik» (the most, chapter 6) against «tertinggal / terlupa / terlepas / tertumpah» (by accident, Guru c16 g02 and g06), each accident drawn as a row of icons.

@@ -6,7 +6,7 @@
   "chapter": 9,
   "status": "live",
   "ja_review": "pending",
-  "source": "hanashishou@c806d3c content/packs/daily-life/targets/ms/course.json firstMet words with a ledger row (content/bridge/hanashishou-metfirst.json)",
+  "source": "hanashishou@b9b498c content/packs/daily-life/targets/ms/course.json firstMet words with a ledger row (content/bridge/hanashishou-metfirst.json)",
   "world": {
     "id": "jambatan",
     "ms": "Jambatan",
@@ -266,6 +266,24 @@
       "pos": "verb",
       "affix_tag": "root",
       "note": "Hanashishou: Saya ketuk pintu. In 4 Hanashishou scenes: Grab pickup, Someone's in my room, The barking dog, The renovation next door.",
+      "links": [
+        {
+          "type": "babak",
+          "target": "dunia-jambatan-daily-life"
+        }
+      ],
+      "scene": "dunia-jambatan-daily-life",
+      "chapter": 9
+    },
+    {
+      "id": "ms-j-daily-life-68",
+      "lang": "ms",
+      "term": "lepaskan",
+      "gloss_en": "to let go, release; to pass up",
+      "gloss_ja": "手放す、逃す",
+      "pos": "verb",
+      "affix_tag": "-kan",
+      "note": "Hanashishou: Lepaskan saja. In 4 Hanashishou scenes: Airport check-in, Moving out, The money she owes, The town hall.",
       "links": [
         {
           "type": "babak",
@@ -590,24 +608,6 @@
       "pos": "adv",
       "affix_tag": "lex",
       "note": "Hanashishou: Ketuk dinding kuat-kuat. In 3 Hanashishou scenes: Quiet, please, The chatty driver, The renovation next door.",
-      "links": [
-        {
-          "type": "babak",
-          "target": "dunia-jambatan-daily-life"
-        }
-      ],
-      "scene": "dunia-jambatan-daily-life",
-      "chapter": 9
-    },
-    {
-      "id": "ms-j-daily-life-68",
-      "lang": "ms",
-      "term": "lepaskan",
-      "gloss_en": "to let go, release; to pass up",
-      "gloss_ja": "手放す、逃す",
-      "pos": "verb",
-      "affix_tag": "-kan",
-      "note": "Hanashishou: Boleh lepaskan saja kali ini? In 3 Hanashishou scenes: Airport check-in, Moving out, The town hall.",
       "links": [
         {
           "type": "babak",
@@ -1058,6 +1058,24 @@
       "pos": "expression",
       "affix_tag": "chunk",
       "note": "Hanashishou: Saya ada tempahan atas nama Tanaka. In 1 Hanashishou scene: Checking in.",
+      "links": [
+        {
+          "type": "babak",
+          "target": "dunia-jambatan-daily-life"
+        }
+      ],
+      "scene": "dunia-jambatan-daily-life",
+      "chapter": 9
+    },
+    {
+      "id": "ms-j-daily-life-128",
+      "lang": "ms",
+      "term": "bagasi kabin / bagasi tangan",
+      "gloss_en": "Cabin baggage; carry-on",
+      "gloss_ja": "機内持ち込み手荷物",
+      "pos": "noun",
+      "affix_tag": "chunk",
+      "note": "Hanashishou: Bagasi tangan maksimum 7 kilo. In 1 Hanashishou scene: Airport check-in.",
       "links": [
         {
           "type": "babak",

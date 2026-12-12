@@ -10,9 +10,9 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 
 | Concept | ms pointers / GAP | en pointers / GAP |
 |---|---|---|
-| [tense-aspect](#tense-aspect) | 24 / 2 | 8 / 2 |
-| [frequency](#frequency) | 9 / 3 | 0 / 5 |
-| [time-dates](#time-dates) | 22 / 0 | 4 / 1 |
+| [tense-aspect](#tense-aspect) | 24 / 2 | 12 / 0 |
+| [frequency](#frequency) | 9 / 3 | 1 / 4 |
+| [time-dates](#time-dates) | 22 / 0 | 5 / 1 |
 | [numbers-quantity](#numbers-quantity) | 10 / 3 | 3 / 2 |
 | [comparison](#comparison) | 7 / 3 | 2 / 3 |
 | [place-direction](#place-direction) | 11 / 1 | 4 / 2 |
@@ -35,11 +35,11 @@ Tense and aspect · 時制とアスペクト (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/kala/ms/sudah` `#/kala/ms/sedang` `#/kala/ms/akan` `#/kala/ms/pernah` `g:c04-g06` `g:c04-g07` `f:c04-f03..f06` `x04` | `#/kala/ms/sudah/2` `#/kala/ms/sedang/2` `#/kala/ms/akan/2` `#/kala/ms/pernah/2` `g:c09-g04` `g:c10-g07` `g:c11-g05` `g:c13-g02` `g:c14-g06` `f:c10-f06` `f:c11-f05` `f:c12-f04` `f:c18-f03` `x18` | `ep:office/standup_update` `fw:present_past_future` | **GAP** | **GAP** |
-| en † | **GAP** | **GAP** | `focus:tenses/pp_ps@2` `focus:tenses/plans@2` `focus:tenses/report@2` `lesson:tenses-lesson` `talk:intro-company` | `focus:tenses@3` `talk:project-update` | `focus:tenses/future@4` |
+| en † | `#/kala/en/past` `#/kala/en/now` | `#/kala/en/future` `#/kala/en/perfect` | `focus:tenses/pp_ps@2` `focus:tenses/plans@2` `focus:tenses/report@2` `lesson:tenses-lesson` `talk:intro-company` | `focus:tenses@3` `talk:project-update` | `focus:tenses/future@4` |
 
 - ms A2: g:c14-g06 (semasa, sejak)
 - ms B1: ep:office/standup_update (ch15, fw:present_past_future). GAP: «telah» (formal perfective) has no ledger row
-- en A2: GAP for drills (HS band 1 episode lines only)
+- en A2: Kata-Kata Tenses & Frequency (Sam, 11 Dec 2026); no Hanashishou drill (HS band 1 episode lines only)
 - en C1: labelled "C1 stretch"; see flag 6
 
 ## frequency
@@ -49,7 +49,7 @@ Frequency and routine · 頻度と習慣 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/kala/ms/kali` `g:c04-g04` `f:c04-f02` `x04` | `#/kala/ms/kali/2` `g:c10-g03` `f:c10-f01` `x10` `x11` | **GAP** | **GAP** | **GAP** |
-| en † | **GAP** | **GAP** | **GAP** | **GAP** | **GAP** |
+| en † | `#/kala/en/often` | **GAP** | **GAP** | **GAP** | **GAP** |
 
 - ms A1: c04 dialogue; x04 («kerap», «sekali»)
 - ms A2: x10, x11 «setiap pagi» frames (checked: x11 has the «setiap pagi» frame; x10's frame is «setiap hari»)
@@ -64,7 +64,7 @@ Telling the time and dates · 時刻と日付 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/nombor/hari` `#/nombor/bulan` `#/nombor/masa` `#/kala/ms/bila` `g:c04-g02` `g:c04-g03` `g:c04-g05` `f:c04-f01` `f:c04-f07` `g:c09-g05` | `#/kala/ms/bila/2` `f:c10-f02` `f:c17-f04` | `lf:specifies_time` `lf:deadline` `lf:duration` | `lf:specifies_time@3` `lf:deadline@3` `lf:duration@3` | `lf:specifies_time@4` `lf:deadline@4` `lf:duration@4` |
-| en † | **GAP** | `lf:specifies_time@1` | `focus:prepositions/time@2` | `focus:prepositions/time@3` | `focus:prepositions/time@4` |
+| en † | **GAP** | `#/kala/en/when` `lf:specifies_time@1` | `focus:prepositions/time@2` | `focus:prepositions/time@3` | `focus:prepositions/time@4` |
 
 - ms B1: HS ms ladders
 - ms B2: same, bands 3 to 4

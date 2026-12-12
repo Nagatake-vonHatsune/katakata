@@ -116,7 +116,7 @@ export interface ConceptView {
 
 /** The drills, as the route's first segment: their product title, icon and the key of a part's description. */
 const DRILL: Record<string, { title: string; icon: string; part: (arg: string | undefined, sub: string | undefined) => string | null }> = {
-  kala: { title: 'kala.title', icon: '⏳', part: (_a, s) => (s ? `kala.part.${s}` : null) },
+  kala: { title: 'kala.title', icon: '⏳', part: (a, s) => (s ? (a === 'en' ? `kala.en.part.${s}` : `kala.part.${s}`) : null) },
   nombor: { title: 'nm.title', icon: '🔢', part: (a) => (a ? `nm.part.${a}` : null) },
   banding: { title: 'banding.title', icon: '⚖️', part: (_a, s) => (s ? `banding.part.${s}` : null) },
   sambung: { title: 'sambung.title', icon: '🔗', part: (_a, s) => (s ? `sambung.part.${s}` : null) },
@@ -152,7 +152,9 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
         const part = drill.part(p.arg, p.sub);
         // Warna & Saiz Level 2 (`#/sifat/ms/<part>/2`) says so in its label.
         const level2 = p.route === 'sifat' && p.extra === 1 && (p as { rest?: string[] }).rest?.[0] === '2';
-        return { ptr, app, label: [`${drill.icon} ${tt(drill.title)}`, part ? tt(part) : null, level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
+        // Tenses & Frequency (`#/kala/en/<part>`) is the English side of Sudah & Selalu, under its own name.
+        const title = p.route === 'kala' && p.arg === 'en' ? 'kala.en.title' : drill.title;
+        return { ptr, app, label: [`${drill.icon} ${tt(title)}`, part ? tt(part) : null, level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
       }
       if (p.route === 'sedia' && p.arg) return { ptr, app, label: [chapter(Number(p.arg)), p.sub === 'x' ? tt('konsep.stage') : null].filter(Boolean).join(' · ') };
       return { ptr, app, label: ptr };
