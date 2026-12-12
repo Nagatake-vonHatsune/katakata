@@ -12,6 +12,7 @@ import {
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
+import { lanjutOpen } from './lanjut';
 import { topBar } from './widgets';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -118,7 +119,8 @@ function renderStep(root: HTMLElement, go: (r: string) => void, step: SilapStep)
       h('p', { class: 'muted' }, t(`silap.${step.pack}.${step.id}`)),
       silapCard(step),
       button(t('abc.play'), () => playRound(root, go, step), 'btn btn-primary btn-wide nm-play silap-play'),
-      step.link ? h('p', { class: 'small' }, h('a', { href: step.link, class: 'silap-more' }, t('silap.more'))) : null,
+      // A link into Lanjutan (opens at chapter 17) shows only once Lanjutan is open, so it never leads to a locked page.
+      step.link && (!step.link.startsWith('#/lanjut') || lanjutOpen()) ? h('p', { class: 'small' }, h('a', { href: step.link, class: 'silap-more' }, t(step.linkLabel ?? 'silap.more'))) : null,
     ),
   );
 }

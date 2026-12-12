@@ -9,7 +9,7 @@ import ja from '../../i18n/ja.json';
 import { indonesianForms } from '../../src/core/nombor';
 import { forgetRecent, freshRound } from '../../src/core/fresh';
 import {
-  SILAP_JA_REVIEW, SILAP_PACKS, SILAP_STEPS, buildMatches, exampleItem, fillGap, itemId, normal, packSteps, silapPool, silapQuestion, silapRound, silapStrings,
+  SILAP_JA_REVIEW, SILAP_PACKS, SILAP_STEPS, SPELLING_SLIPS, buildMatches, exampleItem, fillGap, itemId, normal, packSteps, silapPool, silapQuestion, silapRound, silapStrings,
   type Rng, type SilapStep,
 } from '../../src/core/silap';
 
@@ -36,9 +36,12 @@ function guard(strings: string[], chapter: number): string[] {
   for (const s of strings) for (const f of indonesianForms(s)) found.push(`indonesian: ${s}: ${f}`);
   return found;
 }
-/** The slips are wrong on purpose (order, register), so only the ledger check applies: every word placed by the step's chapter. */
+/** A spelling slip (dirumah, bukubuku) is no word of the ledger: the check reads the right spelling it stands for. */
+const respell = (s: string) => s.replace(/[\p{L}\d-]+/gu, (w) => SPELLING_SLIPS.get(w.toLowerCase()) ?? w);
+/** The slips are wrong on purpose (order, register, spelling), so only the ledger check applies: every word placed by the step's
+ * chapter. */
 function slipWords(strings: string[], chapter: number): string[] {
-  const r = inspect(strings, chapter);
+  const r = inspect(strings.map(respell), chapter);
   return [
     ...Object.values(r.violations as Record<string, { check: string; term: string; reasons: string[] }>).filter((v) => v.check === 'ledger').map((v) => `${v.term} (${v.reasons.join(' ')})`),
     ...Object.values(r.ledger_gaps as Record<string, { term: string }>).map((v) => `ledger gap: ${v.term}`),
@@ -55,6 +58,14 @@ describe('guard', () => {
       expect(slipWords(silapStrings(step).slips, step.chapter)).toEqual([]);
     });
   }
+  it('a spelling slip differs from its right spelling only by a space or a hyphen', () => {
+    for (const step of SILAP_STEPS) silapStrings(step);
+    expect(SPELLING_SLIPS.size).toBeGreaterThan(0);
+    for (const [w, right] of SPELLING_SLIPS) {
+      expect(right.replace(/[\s-]/g, ''), right).toBe(w);
+      expect(right).not.toBe(w);
+    }
+  });
   it('none of the retired words (set, lupakan, fon), no Assalamualaikum', () => {
     for (const step of SILAP_STEPS)
       for (const s of [...silapStrings(step).right, ...silapStrings(step).slips])
@@ -142,6 +153,7 @@ describe('interface strings', () => {
   for (const p of SILAP_PACKS) keys.add(`silap.pack.${p}`);
   for (const s of SILAP_STEPS) {
     keys.add(`silap.${s.pack}.${s.id}`);
+    if (s.linkLabel) keys.add(s.linkLabel);
     for (let i = 1; i <= s.notes; i++) keys.add(`silap.${s.pack}.${s.id}.note.${i}`);
     for (const it of silapPool(s)) [...it.slips, ...it.gap.wrong].forEach((w) => keys.add(`silap.slip.${w.note}`));
   }
