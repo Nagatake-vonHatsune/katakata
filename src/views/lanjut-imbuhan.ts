@@ -88,6 +88,8 @@ function renderPart(root: HTMLElement, go: (r: string) => void, p: ImbPart): voi
       h('p', { class: 'muted small' }, t('imb.part.' + p)),
       button(t('imb.play'), () => playRound(root, go, p), 'btn btn-primary btn-wide nm-play imb-play'),
       partCard(p),
+      // di-: the spelling (dimasak joined, di rumah apart) has its own trainer in Jangan Silap! › Di & di- D.
+      p === 'di' ? h('p', { class: 'small' }, h('a', { href: '#/silap/ms/di/d', class: 'imb-silap' }, t('imb.silap_di'))) : null,
       button(t('imb.play'), () => playRound(root, go, p), 'btn btn-primary btn-wide nm-play imb-play'),
     ),
   );

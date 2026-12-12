@@ -118,7 +118,7 @@ function renderStep(root: HTMLElement, go: (r: string) => void, step: SilapStep)
       h('p', { class: 'muted' }, t(`silap.${step.pack}.${step.id}`)),
       silapCard(step),
       button(t('abc.play'), () => playRound(root, go, step), 'btn btn-primary btn-wide nm-play silap-play'),
-      step.link ? h('p', { class: 'small' }, h('a', { href: step.link, class: 'silap-more' }, t('silap.more'))) : null,
+      step.link ? h('p', { class: 'small' }, h('a', { href: step.link, class: 'silap-more' }, t(step.linkLabel ?? 'silap.more'))) : null,
     ),
   );
 }

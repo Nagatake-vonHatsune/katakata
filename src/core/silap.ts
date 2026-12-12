@@ -1,5 +1,5 @@
 // Jangan Silap! (つまずき対策): Malay trouble-spot trainers (Sam, 12 Dec 2026: «Ok on all, and tidak Bukan ialah adalah»).
-// Five packs, each a few steps in the style of Warna & Saiz · A·B·C (a card with the pattern and notes, slip notes aimed at why a
+// Eight packs, each a few steps in the style of Warna & Saiz · A·B·C (a card with the pattern and notes, slip notes aimed at why a
 // Japanese speaker slips, a five-item round that varies on repeat runs):
 //   ganti    Ganti Nama: saya / aku, the "you" words (Encik, Puan, Cik, Pak cik, Cikgu, awak, kau, anda), kami / kita, dia / beliau / mereka
 //   susunan  Susunan Kata: the owner after the thing (rumah saya), ini / itu after the noun (guru ini), the describing word after the
@@ -8,6 +8,11 @@
 //   yang     Yang & -nya: -nya for his, her, its; -nya pointing back (Harganya …); yang + a describing word (yang merah)
 //   ada      Ada, Adalah & Ialah: ada = have; no word for "is" in everyday speech; ialah before a noun or name; adalah before a
 //            description (formal)
+// Three more (Sam, 12 Dec 2026: «Add all 3»):
+//   bilangan Penjodoh Bilangan: orang / ekor / buah; biji, batang, helai, keping, pasang, kuntum; se- + a container (secawan kopi)
+//   di       Di & di-: «di rumah» (two words); di atas, di dalam; di (at) or ke (to); «dimasak di rumah» (the prefix joined, the place
+//            apart; linked with Lanjutan › Imbuhan › di-)
+//   ganda    Kata Ganda: buku-buku (more than one, with the hyphen); no doubling after a number, banyak or semua
 // Each step's items are made from small word lists, so a step has a pool of sentences (silapPool) and a round draws five of them.
 // Words: core ledger rows only, each placed no later than its step's chapter (tests/unit/silap.test.ts runs the stage checker on
 // every right sentence, and checks that the slips use only words placed by then). Practice only: no record, nothing written.
@@ -16,11 +21,11 @@
 export type Rng = () => number;
 export const SILAP_JA_REVIEW = 'pending';
 
-export type SilapPackId = 'ganti' | 'susunan' | 'tidak' | 'yang' | 'ada';
-export const SILAP_PACKS: SilapPackId[] = ['ganti', 'susunan', 'tidak', 'yang', 'ada'];
+export type SilapPackId = 'ganti' | 'susunan' | 'tidak' | 'yang' | 'ada' | 'bilangan' | 'di' | 'ganda';
+export const SILAP_PACKS: SilapPackId[] = ['ganti', 'susunan', 'tidak', 'yang', 'ada', 'bilangan', 'di', 'ganda'];
 /** The Malay name of each pack (shown in every interface language, like the other drills' names). */
-export const SILAP_PACK_MS: Record<SilapPackId, string> = { ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah' };
-export const SILAP_PACK_ICON: Record<SilapPackId, string> = { ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰' };
+export const SILAP_PACK_MS: Record<SilapPackId, string> = { ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah', bilangan: 'Penjodoh Bilangan', di: 'Di & di-', ganda: 'Kata Ganda' };
+export const SILAP_PACK_ICON: Record<SilapPackId, string> = { ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰', bilangan: '🧮', di: '📍', ganda: '🔁' };
 
 export type SilapDir = 'read' | 'gap' | 'build' | 'fix';
 /** A wrong choice and the slip note that explains it (an i18n key under silap.slip., given {w}: the wrong word or sentence). */
@@ -61,8 +66,9 @@ export interface SilapStep {
   notes: number;
   /** Words the build question may add as the decoy tile when the item's own wrong words are all in the sentence. */
   decoys: string[];
-  /** Where to practise more (another drill's part), if anywhere. */
+  /** Where to practise more (another drill's part), if anywhere, and the i18n key of the link's words (silap.more if none). */
   link?: string;
+  linkLabel?: string;
   items: () => SilapItem[];
 }
 
@@ -763,6 +769,450 @@ function adaD(): SilapItem[] {
   return out;
 }
 
+// ---------------------------------------------------------------- Penjodoh Bilangan (Sam, 12 Dec 2026: «Add all 3»)
+
+/** Numbers for counting (se- is joined to the counter for one: seekor, sebuah). */
+const NUMS: Array<[string, string, string]> = [['dua', 'two', '2'], ['tiga', 'three', '3'], ['empat', 'four', '4'], ['lima', 'five', '5'], ['sepuluh', 'ten', '10']];
+/** A noun with its counter, its English (one, many) and Japanese (the noun, its counter). */
+interface Counted { ms: string; ctr: string; en: [string, string]; ja: [string, string] }
+/** The counters a gap offers as wrong, for each right counter (always a clearly different kind of thing). */
+const CTR_WRONG: Record<string, string[]> = {
+  orang: ['ekor', 'buah'], ekor: ['orang', 'buah'], buah: ['orang', 'ekor'],
+  biji: ['helai', 'batang', 'ekor'], batang: ['biji', 'helai', 'ekor'], helai: ['biji', 'batang', 'ekor'], keping: ['biji', 'batang', 'ekor'],
+  pasang: ['biji', 'helai', 'ekor'], kuntum: ['biji', 'helai', 'ekor'],
+};
+const se = (ctr: string) => 'se' + ctr;
+/** The number and its Japanese counter (3人, 2匹). */
+const numJa = (c: Counted, n: string) => `${n}${c.ja[1]}`;
+/** Japanese いる for people and animals, ある for things. */
+const LIVING = new Set(['orang', 'ekor']);
+const iru = (c: Counted) => (LIVING.has(c.ctr) ? 'います' : 'あります');
+/** "I have …" in Japanese: 私には子どもが2人います, 私は本を2冊持っています. */
+const haveJa = (c: Counted, n: string) => (LIVING.has(c.ctr) ? `私には${c.ja[0]}が${numJa(c, n)}います。` : `私は${c.ja[0]}を${numJa(c, n)}持っています。`);
+/** "two cats" / "a cat" in English. */
+const nounEn = (c: Counted, n: string) => (n === 'one' ? `${/^[aeiou]/.test(c.en[0]) ? 'an' : 'a'} ${c.en[0]}` : `${n} ${c.en[1]}`);
+/** Who has (Saya ada …) and where there are (Ada … di …), for Penjodoh Bilangan A and Kata Ganda B. */
+const HAVE: Counted[] = [
+  { ms: 'anak', ctr: 'orang', en: ['child', 'children'], ja: ['子ども', '人'] },
+  { ms: 'kawan', ctr: 'orang', en: ['friend', 'friends'], ja: ['友達', '人'] },
+  { ms: 'kucing', ctr: 'ekor', en: ['cat', 'cats'], ja: ['猫', '匹'] },
+  { ms: 'ayam', ctr: 'ekor', en: ['chicken', 'chickens'], ja: ['鶏', '羽'] },
+  { ms: 'ikan', ctr: 'ekor', en: ['fish', 'fish'], ja: ['魚', '匹'] },
+  { ms: 'kereta', ctr: 'buah', en: ['car', 'cars'], ja: ['車', '台'] },
+  { ms: 'rumah', ctr: 'buah', en: ['house', 'houses'], ja: ['家', '軒'] },
+  { ms: 'buku', ctr: 'buah', en: ['book', 'books'], ja: ['本', '冊'] },
+  { ms: 'beg', ctr: 'buah', en: ['bag', 'bags'], ja: ['かばん', '個'] },
+];
+interface Where { c: Counted; place: string; en: string; ja: string }
+const THERE: Where[] = [
+  { c: { ms: 'pelajar', ctr: 'orang', en: ['student', 'students'], ja: ['学生', '人'] }, place: 'kelas ini', en: 'in this class', ja: 'このクラスに' },
+  { c: { ms: 'guru', ctr: 'orang', en: ['teacher', 'teachers'], ja: ['先生', '人'] }, place: 'sekolah itu', en: 'at that school', ja: 'その学校に' },
+  { c: { ms: 'pekerja', ctr: 'orang', en: ['worker', 'workers'], ja: ['社員', '人'] }, place: 'pejabat kami', en: 'in our office', ja: '私たちの事務所に' },
+  { c: { ms: 'pelancong', ctr: 'orang', en: ['tourist', 'tourists'], ja: ['観光客', '人'] }, place: 'kedai itu', en: 'in that shop', ja: 'その店に' },
+  { c: { ms: 'kucing', ctr: 'ekor', en: ['cat', 'cats'], ja: ['猫', '匹'] }, place: 'luar', en: 'outside', ja: '外に' },
+  { c: { ms: 'kereta', ctr: 'buah', en: ['car', 'cars'], ja: ['車', '台'] }, place: 'luar', en: 'outside', ja: '外に' },
+  { c: { ms: 'kedai', ctr: 'buah', en: ['shop', 'shops'], ja: ['店', '軒'] }, place: 'jalan ini', en: 'on this street', ja: 'この通りに' },
+  { c: { ms: 'bilik', ctr: 'buah', en: ['room', 'rooms'], ja: ['部屋', '室'] }, place: 'tingkat ini', en: 'on this floor', ja: 'この階に' },
+];
+
+/** Penjodoh Bilangan A and B: number + counter + thing, with the right counter in the gap. */
+function counted(list: Array<{ c: Counted; frame: (np: string) => string; en: (n: string) => string; ja: (n: string) => string }>): SilapItem[] {
+  const out: SilapItem[] = [];
+  list.forEach(({ c, frame, en, ja }, k) => {
+    const wrong = CTR_WRONG[c.ctr];
+    // One with se- (seekor kucing), then numbers (dua ekor kucing), a different number for each noun so the pool stays varied.
+    const one = frame(`${se(c.ctr)} ${c.ms}`);
+    const [pre1, post1] = one.split(`${se(c.ctr)}`);
+    out.push(
+      gapItem(pre1, se(c.ctr), post1, wrong.slice(0, 2).map((w) => ({ w: se(w), note: `ctr_${c.ctr}` })), {
+        en: en('one'),
+        ja: ja('1'),
+        slips: [
+          { w: frame(`satu ${c.ctr} ${c.ms}`), note: 'satu_se' },
+          { w: frame(`${se(wrong[0])} ${c.ms}`), note: `ctr_${c.ctr}` },
+          { w: frame(`${c.ms} ${se(c.ctr)}`), note: 'ctr_after' },
+        ],
+        readWrong: [{ en: en(NUMS[k % NUMS.length][1]), ja: ja(NUMS[k % NUMS.length][2]) }],
+      }),
+    );
+    for (const j of [0, 2]) {
+      const [n, nen, nja] = NUMS[(k + j) % NUMS.length];
+      const s = frame(`${n} ${c.ctr} ${c.ms}`);
+      const at = s.indexOf(` ${c.ctr} ${c.ms}`) + 1;
+      out.push(
+        gapItem(s.slice(0, at), c.ctr, s.slice(at + c.ctr.length), wrong.slice(0, 2).map((w) => ({ w, note: `ctr_${c.ctr}` })), {
+          en: en(nen),
+          ja: ja(nja),
+          slips: [
+            { w: frame(`${n} ${wrong[0]} ${c.ms}`), note: `ctr_${c.ctr}` },
+            { w: frame(`${c.ms} ${n} ${c.ctr}`), note: 'ctr_after' },
+            { w: frame(`${n} ${wrong[1]} ${c.ms}`), note: `ctr_${c.ctr}` },
+          ],
+          readWrong: [{ en: en('one'), ja: ja('1') }],
+        }),
+      );
+    }
+  });
+  return out;
+}
+
+function bilanganA(): SilapItem[] {
+  return counted([
+    ...HAVE.map((c) => ({ c, frame: (np: string) => `Saya ada ${np}.`, en: (n: string) => `I have ${nounEn(c, n)}.`, ja: (n: string) => haveJa(c, n) })),
+    ...THERE.map((x) => ({
+      c: x.c,
+      frame: (np: string) => `Ada ${np} di ${x.place}.`,
+      en: (n: string) => `There ${n === 'one' ? 'is' : 'are'} ${nounEn(x.c, n)} ${x.en}.`,
+      ja: (n: string) => `${x.ja}${x.c.ja[0]}が${numJa(x.c, n)}${iru(x.c)}。`,
+    })),
+  ]);
+}
+
+const SMALL: Counted[] = [
+  { ms: 'telur', ctr: 'biji', en: ['egg', 'eggs'], ja: ['卵', '個'] },
+  { ms: 'epal', ctr: 'biji', en: ['apple', 'apples'], ja: ['りんご', '個'] },
+  { ms: 'mangga', ctr: 'biji', en: ['mango', 'mangoes'], ja: ['マンゴー', '個'] },
+  { ms: 'oren', ctr: 'biji', en: ['orange', 'oranges'], ja: ['オレンジ', '個'] },
+  { ms: 'pen', ctr: 'batang', en: ['pen', 'pens'], ja: ['ペン', '本'] },
+  { ms: 'pokok', ctr: 'batang', en: ['tree', 'trees'], ja: ['木', '本'] },
+  { ms: 'baju', ctr: 'helai', en: ['shirt', 'shirts'], ja: ['シャツ', '枚'] },
+  { ms: 'tisu', ctr: 'helai', en: ['tissue', 'tissues'], ja: ['ティッシュ', '枚'] },
+  { ms: 'gambar', ctr: 'keping', en: ['photo', 'photos'], ja: ['写真', '枚'] },
+  { ms: 'roti', ctr: 'keping', en: ['slice of bread', 'slices of bread'], ja: ['パン', '枚'] },
+  { ms: 'tiket', ctr: 'keping', en: ['ticket', 'tickets'], ja: ['チケット', '枚'] },
+  { ms: 'kasut', ctr: 'pasang', en: ['pair of shoes', 'pairs of shoes'], ja: ['靴', '足'] },
+  { ms: 'bunga', ctr: 'kuntum', en: ['flower', 'flowers'], ja: ['花', '輪'] },
+];
+function bilanganB(): SilapItem[] {
+  return counted(
+    SMALL.map((c, k) =>
+      k % 2
+        ? { c, frame: (np: string) => `Saya ada ${np}.`, en: (n: string) => `I have ${nounEn(c, n)}.`, ja: (n: string) => haveJa(c, n) }
+        : { c, frame: (np: string) => `Saya mahu ${np}.`, en: (n: string) => `I want ${nounEn(c, n)}.`, ja: (n: string) => `${c.ja[0]}を${numJa(c, n)}ください。` },
+    ),
+  );
+}
+
+/** A container (secawan, sebotol …) with the things it holds. */
+const CONTAINERS: Array<{ c: string; en: string; ja: string; one: string; things: Array<[string, string, string]> }> = [
+  { c: 'cawan', en: 'cup', ja: 'カップ', one: '1杯', things: [['kopi', 'coffee', 'コーヒー'], ['teh', 'tea', 'お茶']] },
+  { c: 'botol', en: 'bottle', ja: 'ボトル', one: '1本', things: [['air', 'water', '水']] },
+  { c: 'pinggan', en: 'plate', ja: '皿', one: '1皿', things: [['nasi', 'rice', 'ご飯'], ['mi goreng', 'fried noodles', '焼きそば']] },
+  { c: 'mangkuk', en: 'bowl', ja: 'お椀', one: '1杯', things: [['sup', 'soup', 'スープ'], ['mi', 'noodles', '麺']] },
+  { c: 'bungkus', en: 'packet', ja: '包み', one: '1包み', things: [['nasi lemak', 'nasi lemak', 'ナシレマ'], ['roti', 'bread', 'パン']] },
+  { c: 'kotak', en: 'box', ja: '箱', one: '1箱', things: [['tisu', 'tissues', 'ティッシュ']] },
+  { c: 'tin', en: 'tin', ja: '缶', one: '1缶', things: [['sup', 'soup', 'スープ']] },
+];
+/** Frames for Penjodoh Bilangan C: the Malay start, the English start, and the Japanese (the thing, then how much: コーヒーを1杯). */
+const C_FRAMES: Array<{ ms: string; en: string; ja: (t: string, n: string) => string; drink?: boolean; eat?: boolean }> = [
+  { ms: 'Saya mahu', en: 'I want', ja: (t, n) => `${t}を${n}ください。` },
+  { ms: 'Kami mahu', en: 'We want', ja: (t, n) => `${t}を${n}お願いします。` },
+  { ms: 'Dia minum', en: 'He or she drinks', ja: (t, n) => `彼/彼女は${t}を${n}飲みます。`, drink: true },
+  { ms: 'Saya makan', en: 'I eat', ja: (t, n) => `私は${t}を${n}食べます。`, eat: true },
+  { ms: 'Tolong bagi', en: 'Please give me', ja: (t, n) => `${t}を${n}ください。` },
+];
+const DRINKS = new Set(['kopi', 'teh', 'air']);
+const EATS = new Set(['nasi', 'mi goreng', 'sup', 'mi', 'nasi lemak', 'roti']);
+function bilanganC(): SilapItem[] {
+  const out: SilapItem[] = [];
+  for (const k of CONTAINERS)
+    for (const [t, ten, tja] of k.things)
+      for (const f of C_FRAMES) {
+        if ((f.drink && !DRINKS.has(t)) || (f.eat && (!EATS.has(t) || k.c === 'tin'))) continue;
+        if (f.ms === 'Tolong bagi' && k.c !== 'cawan' && k.c !== 'botol' && k.c !== 'bungkus') continue;
+        out.push(
+          gapItem(`${f.ms} `, se(k.c), ` ${t}.`, [{ w: `satu ${k.c}`, note: 'satu_se' }, { w: k.c, note: 'cup_itself' }], {
+            en: `${f.en} a ${k.en} of ${ten}.`,
+            ja: f.ja(tja, k.one),
+            slips: [
+              { w: `${f.ms} satu ${k.c} ${t}.`, note: 'satu_se' },
+              { w: `${f.ms} ${k.c} ${t}.`, note: 'cup_itself' },
+              { w: `${f.ms} ${t} ${se(k.c)}.`, note: 'ctr_after' },
+            ],
+            // The container itself (a coffee cup), which is what «cawan kopi» without a number means.
+            readWrong: [{ en: `${f.en} a ${ten} ${k.en}.`, ja: f.ja(`${tja}の${k.ja}`, '') }],
+          }),
+        );
+      }
+  return out;
+}
+
+// ---------------------------------------------------------------- Di (word or prefix)
+
+/** Spelling slips (di or ke joined to the next word, a doubled word without its hyphen): the slip spelling, lower-case, and the
+ * right spelling it stands for. The slip spelling is no word of the ledger, so the guard checks the right spelling's words instead. */
+export const SPELLING_SLIPS = new Map<string, string>();
+/** The slip spelling of a right spelling: spaces and hyphens taken out (di rumah → dirumah, buku-buku → bukubuku). */
+function joined(right: string): string {
+  const w = right.replace(/[\s-]/g, '');
+  SPELLING_SLIPS.set(w.toLowerCase(), right.toLowerCase());
+  return w;
+}
+
+interface Place { ms: string; en: string; ja: string }
+const P = (ms: string, en: string, ja: string): Place => ({ ms, en, ja });
+const DI_A: Array<{ s: string; v: string; en: string; ja: (p: string) => string; places: Place[] }> = [
+  { s: 'Saya', v: 'tinggal', en: 'I live', ja: (p) => `私は${p}に住んでいます。`, places: [P('rumah', 'at home', '家'), P('kampung', 'in a village', '村'), P('rumah ini', 'in this house', 'この家')] },
+  { s: 'Dia', v: 'kerja', en: 'He or she works', ja: (p) => `彼/彼女は${p}で働いています。`, places: [P('pejabat', 'in an office', '事務所'), P('sekolah', 'at a school', '学校'), P('kafe', 'at a café', 'カフェ'), P('syarikat itu', 'at that company', 'その会社'), P('universiti', 'at a university', '大学')] },
+  { s: 'Kami', v: 'belajar', en: 'We study', ja: (p) => `私たちは${p}で勉強しています。`, places: [P('sekolah', 'at school', '学校'), P('universiti', 'at university', '大学'), P('kelas ini', 'in this class', 'このクラス'), P('rumah', 'at home', '家'), P('kafe', 'at a café', 'カフェ')] },
+  { s: 'Encik Rahman', v: 'ada', en: 'Mr Rahman is', ja: (p) => `ラーマンさんは${p}にいます。`, places: [P('pejabat', 'at the office', '事務所'), P('rumah', 'at home', '家'), P('kelas', 'in class', 'クラス'), P('sekolah', 'at school', '学校'), P('universiti', 'at the university', '大学')] },
+  { s: 'Mereka', v: 'tinggal', en: 'They live', ja: (p) => `彼らは${p}に住んでいます。`, places: [P('kampung', 'in a village', '村'), P('rumah itu', 'in that house', 'その家'), P('rumah', 'at home', '家')] },
+];
+function diA(): SilapItem[] {
+  return DI_A.flatMap((x) =>
+    x.places.map((p, i) => {
+      const other = x.places[(i + 1) % x.places.length];
+      return gapItem(`${x.s} ${x.v} `, `di ${p.ms}`, '.', [{ w: joined(`di ${p.ms.split(' ')[0]}`) + p.ms.slice(p.ms.split(' ')[0].length), note: 'di_join' }, { w: p.ms, note: 'di_drop' }], {
+        en: `${x.en} ${p.en}.`,
+        ja: x.ja(p.ja),
+        slips: [
+          { w: `${x.s} ${x.v} ${joined(`di ${p.ms.split(' ')[0]}`)}${p.ms.slice(p.ms.split(' ')[0].length)}.`, note: 'di_join' },
+          { w: `${x.s} ${x.v} ${p.ms}.`, note: 'di_drop' },
+        ],
+        readWrong: [{ en: `${x.en} ${other.en}.`, ja: x.ja(other.ja) }],
+      });
+    }),
+  );
+}
+
+const POS: Array<[string, string, string]> = [['atas', 'on', 'の上'], ['bawah', 'under', 'の下'], ['dalam', 'in', 'の中'], ['sebelah', 'next to', 'の隣'], ['depan', 'in front of', 'の前'], ['belakang', 'behind', 'の後ろ']];
+const DI_B: Array<{ s: string; en: string; ja: string; at: Array<[number, string, string, string]> }> = [
+  { s: 'Telefon saya', en: 'My phone is', ja: '私の電話は', at: [[0, 'meja', 'the table', '机'], [2, 'laci', 'the drawer', '引き出し'], [1, 'meja', 'the table', '机'], [3, 'pintu', 'the door', 'ドア']] },
+  { s: 'Buku saya', en: 'My book is', ja: '私の本は', at: [[0, 'meja', 'the table', '机'], [2, 'laci', 'the drawer', '引き出し'], [1, 'meja', 'the table', '机']] },
+  { s: 'Fail itu', en: 'That file is', ja: 'そのファイルは', at: [[2, 'laci', 'the drawer', '引き出し'], [0, 'meja', 'the table', '机'], [1, 'meja', 'the table', '机']] },
+  { s: 'Tandas', en: 'The toilet is', ja: 'トイレは', at: [[3, 'lif', 'the lift', 'エレベーター'], [5, 'kafe', 'the café', 'カフェ'], [3, 'bank', 'the bank', '銀行']] },
+  { s: 'Kafe itu', en: 'That café is', ja: 'そのカフェは', at: [[4, 'bank', 'the bank', '銀行'], [3, 'kedai itu', 'that shop', 'その店'], [0, 'bank', 'the bank', '銀行']] },
+  { s: 'Bank', en: 'The bank is', ja: '銀行は', at: [[4, 'stesen', 'the station', '駅'], [3, 'kafe', 'the café', 'カフェ'], [5, 'pejabat saya', 'my office', '私の事務所']] },
+  { s: 'Payung saya', en: 'My umbrella is', ja: '私の傘は', at: [[5, 'pintu', 'the door', 'ドア'], [1, 'meja', 'the table', '机']] },
+];
+function diB(): SilapItem[] {
+  return DI_B.flatMap((x) =>
+    x.at.map(([pi, n, nen, nja]) => {
+      const [pos, pen, pja] = POS[pi];
+      const post = ` ${n}.`;
+      // The read question's wrong meaning: another place word ("in" only for the drawer).
+      let other = (pi + 1) % POS.length;
+      if (POS[other][0] === 'dalam' && n !== 'laci') other = (other + 1) % POS.length;
+      return gapItem(`${x.s} `, `di ${pos}`, post, [{ w: joined(`di ${pos}`), note: 'di_join' }, { w: `ke ${pos}`, note: 'ke_move' }], {
+        en: `${x.en} ${pen} ${nen}.`,
+        ja: `${x.ja}${nja}${pja}にあります。`,
+        slips: [
+          { w: `${x.s} ${joined(`di ${pos}`)}${post}`, note: 'di_join' },
+          { w: `${x.s} ke ${pos}${post}`, note: 'ke_move' },
+        ],
+        readWrong: [{ en: `${x.en} ${POS[other][1]} ${nen}.`, ja: `${x.ja}${nja}${POS[other][2]}にあります。` }],
+      });
+    }),
+  );
+}
+
+const GO: Array<[string, string, string]> = [['pergi', 'go', '行きます'], ['datang', 'come', '来ます'], ['balik', 'go back', '帰ります']];
+const STAY: Array<[string, string, string]> = [['tunggu', 'wait', 'で待ちます'], ['makan', 'eat', 'で食べます'], ['kerja', 'work', 'で働きます']];
+const DI_C_PLACES: Place[] = [P('pejabat', 'the office', '事務所'), P('sekolah', 'school', '学校'), P('bank', 'the bank', '銀行'), P('kafe', 'the café', 'カフェ'), P('stesen', 'the station', '駅'), P('rumah', 'home', '家')];
+const DI_C_WHO: Array<[string, string, string]> = [['Saya', 'I', '私は'], ['Kami', 'We', '私たちは'], ['Mereka', 'They', '彼らは']];
+/** Going (ke) or being and doing (di) at a place; home takes «balik ke rumah» only. */
+function diC(): SilapItem[] {
+  const out: SilapItem[] = [];
+  DI_C_PLACES.forEach((p, i) => {
+    const home = p.ms === 'rumah';
+    GO.forEach(([g, gen, gja], j) => {
+      if (home !== (g === 'balik')) return;
+      const [s, sen, sja] = DI_C_WHO[(i + j) % 3];
+      out.push(
+        gapItem(`${s} ${g} `, `ke ${p.ms}`, '.', [{ w: `di ${p.ms}`, note: 'di_place' }, { w: joined(`ke ${p.ms}`), note: 'ke_join' }], {
+          en: home ? `${sen} go back home.` : `${sen} ${gen} to ${p.en}.`,
+          ja: `${sja}${p.ja}に${gja}。`,
+          slips: [{ w: `${s} ${g} di ${p.ms}.`, note: 'di_place' }, { w: `${s} ${g} ${joined(`ke ${p.ms}`)}.`, note: 'ke_join' }],
+        }),
+      );
+    });
+    STAY.forEach(([v, ven, vja], j) => {
+      if ((v === 'kerja' && (p.ms === 'stesen' || home)) || (v === 'makan' && (p.ms === 'bank' || p.ms === 'stesen'))) return;
+      const [s, sen, sja] = DI_C_WHO[(i + j + 1) % 3];
+      out.push(
+        gapItem(`${s} ${v} `, `di ${p.ms}`, '.', [{ w: `ke ${p.ms}`, note: 'ke_move' }, { w: joined(`di ${p.ms}`), note: 'di_join' }], {
+          en: `${sen} ${ven} at ${p.en}.`,
+          ja: `${sja}${p.ja}${vja}。`,
+          slips: [{ w: `${s} ${v} ke ${p.ms}.`, note: 'ke_move' }, { w: `${s} ${v} ${joined(`di ${p.ms}`)}.`, note: 'di_join' }],
+        }),
+      );
+    });
+  });
+  return out;
+}
+
+/** The di- verb and its root, and the place (Di D: «Kek itu dimasak di rumah.»). */
+const DI_D: Array<{ thing: string; en: string; ja: string; verb: string; root: string; ven: string; vja: string; place: Place }> = [
+  { thing: 'Kek itu', en: 'That cake', ja: 'そのケーキは', verb: 'dimasak', root: 'masak', ven: 'was made', vja: '作られました', place: P('rumah', 'at home', '家で') },
+  { thing: 'Kek itu', en: 'That cake', ja: 'そのケーキは', verb: 'dibeli', root: 'beli', ven: 'was bought', vja: '買われました', place: P('kedai itu', 'at that shop', 'その店で') },
+  { thing: 'Buku itu', en: 'That book', ja: 'その本は', verb: 'dibeli', root: 'beli', ven: 'was bought', vja: '買われました', place: P('KL', 'in KL', 'KLで') },
+  { thing: 'Buku itu', en: 'That book', ja: 'その本は', verb: 'dibaca', root: 'baca', ven: 'is read', vja: '読まれています', place: P('kelas', 'in class', 'クラスで') },
+  { thing: 'Buku itu', en: 'That book', ja: 'その本は', verb: 'dijual', root: 'jual', ven: 'is sold', vja: '売られています', place: P('kedai itu', 'at that shop', 'その店で') },
+  { thing: 'Surat itu', en: 'That letter', ja: 'その手紙は', verb: 'ditulis', root: 'tulis', ven: 'was written', vja: '書かれました', place: P('pejabat', 'at the office', '事務所で') },
+  { thing: 'Surat itu', en: 'That letter', ja: 'その手紙は', verb: 'dibaca', root: 'baca', ven: 'was read', vja: '読まれました', place: P('rumah', 'at home', '家で') },
+  { thing: 'Borang itu', en: 'That form', ja: 'その用紙は', verb: 'diisi', root: 'isi', ven: 'is filled in', vja: '記入されます', place: P('bank', 'at the bank', '銀行で') },
+  { thing: 'Borang itu', en: 'That form', ja: 'その用紙は', verb: 'diisi', root: 'isi', ven: 'is filled in', vja: '記入されます', place: P('pejabat', 'at the office', '事務所で') },
+  { thing: 'Roti itu', en: 'That bread', ja: 'そのパンは', verb: 'dijual', root: 'jual', ven: 'is sold', vja: '売られています', place: P('kafe', 'at the café', 'カフェで') },
+  { thing: 'Roti itu', en: 'That bread', ja: 'そのパンは', verb: 'dimakan', root: 'makan', ven: 'was eaten', vja: '食べられました', place: P('sekolah', 'at school', '学校で') },
+  { thing: 'Kopi itu', en: 'That coffee', ja: 'そのコーヒーは', verb: 'dibuat', root: 'buat', ven: 'was made', vja: '作られました', place: P('kafe', 'at the café', 'カフェで') },
+  { thing: 'Kopi itu', en: 'That coffee', ja: 'そのコーヒーは', verb: 'diminum', root: 'minum', ven: 'was drunk', vja: '飲まれました', place: P('pejabat', 'at the office', '事務所で') },
+  { thing: 'Teh itu', en: 'That tea', ja: 'そのお茶は', verb: 'dibuat', root: 'buat', ven: 'was made', vja: '作られました', place: P('rumah', 'at home', '家で') },
+  { thing: 'Nasi lemak itu', en: 'That nasi lemak', ja: 'そのナシレマは', verb: 'dijual', root: 'jual', ven: 'is sold', vja: '売られています', place: P('kedai itu', 'at that shop', 'その店で') },
+  { thing: 'Nasi lemak itu', en: 'That nasi lemak', ja: 'そのナシレマは', verb: 'dimasak', root: 'masak', ven: 'was cooked', vja: '作られました', place: P('rumah', 'at home', '家で') },
+  { thing: 'Mi itu', en: 'Those noodles', ja: 'その麺は', verb: 'dimasak', root: 'masak', ven: 'were cooked', vja: '作られました', place: P('kafe', 'at the café', 'カフェで') },
+  { thing: 'Baju itu', en: 'That shirt', ja: 'そのシャツは', verb: 'dibeli', root: 'beli', ven: 'was bought', vja: '買われました', place: P('KL', 'in KL', 'KLで') },
+  { thing: 'Baju itu', en: 'That shirt', ja: 'そのシャツは', verb: 'dicuci', root: 'cuci', ven: 'was washed', vja: '洗われました', place: P('rumah', 'at home', '家で') },
+  { thing: 'Tiket itu', en: 'That ticket', ja: 'そのチケットは', verb: 'dibeli', root: 'beli', ven: 'was bought', vja: '買われました', place: P('stesen', 'at the station', '駅で') },
+  { thing: 'Gambar itu', en: 'That photo', ja: 'その写真は', verb: 'diambil', root: 'ambil', ven: 'was taken', vja: '撮られました', place: P('KL', 'in KL', 'KLで') },
+  { thing: 'Emel itu', en: 'That email', ja: 'そのメールは', verb: 'ditulis', root: 'tulis', ven: 'was written', vja: '書かれました', place: P('rumah', 'at home', '家で') },
+];
+function diD(): SilapItem[] {
+  return DI_D.map((x, i) => {
+    const pw = x.place.ms.split(' ');
+    const placeJoined = joined(`di ${pw[0]}`) + (pw.length > 1 ? ` ${pw.slice(1).join(' ')}` : '');
+    const verbSpaced = `di ${x.root}`;
+    const slips: SilapWrong[] = [
+      { w: `${x.thing} ${verbSpaced} di ${x.place.ms}.`, note: 'di_verb_space' },
+      { w: `${x.thing} ${x.verb} ${placeJoined}.`, note: 'di_join' },
+      { w: `${x.thing} ${verbSpaced} ${placeJoined}.`, note: 'di_swap' },
+    ];
+    const rest = { en: `${x.en} ${x.ven} ${x.place.en}.`, ja: `${x.ja}${x.place.ja}${x.vja}。`, slips };
+    // Every other sentence puts the gap on the verb (dimasak / di masak), the rest on the place (di rumah / dirumah).
+    return i % 2 === 0
+      ? gapItem(`${x.thing} `, x.verb, ` di ${x.place.ms}.`, [{ w: verbSpaced, note: 'di_verb_space' }, { w: x.root, note: 'di_root' }], rest)
+      : gapItem(`${x.thing} ${x.verb} `, `di ${x.place.ms}`, '.', [{ w: placeJoined, note: 'di_join' }, { w: x.place.ms, note: 'di_drop' }], rest);
+  });
+}
+
+// ---------------------------------------------------------------- Kata Ganda (doubled words)
+
+/** Doubled nouns (more than one, no number), what is said about them, and their meanings. */
+const GANDA: Array<[string, string, string]> = [
+  ['buku', 'books', '本'], ['kawan', 'friends', '友達'], ['pelajar', 'students', '学生'], ['rumah', 'houses', '家'], ['kucing', 'cats', '猫'],
+  ['gambar', 'photos', '写真'], ['bunga', 'flowers', '花'], ['guru', 'teachers', '先生'], ['kedai', 'shops', '店'], ['kereta', 'cars', '車'], ['soalan', 'questions', '質問'],
+];
+const GANDA_SAY: Array<{ ms: string; en: string; ja: string; fits: string[] }> = [
+  { ms: 'itu baru', en: 'are new', ja: '新しいです', fits: ['buku', 'rumah', 'kedai', 'kereta', 'gambar'] },
+  { ms: 'itu cantik', en: 'are beautiful', ja: 'きれいです', fits: ['rumah', 'kucing', 'gambar', 'bunga', 'kereta'] },
+  { ms: 'saya baik', en: 'are kind', ja: '親切です', fits: ['kawan', 'guru'] },
+  { ms: 'itu susah', en: 'are difficult', ja: '難しいです', fits: ['soalan', 'buku'] },
+  { ms: 'itu sibuk', en: 'are busy', ja: '忙しいです', fits: ['pelajar', 'guru', 'kedai'] },
+];
+/** People get 〜たち in Japanese (先生たち); things get それらの. */
+const HUMAN = new Set(['pelajar', 'guru', 'kawan']);
+function gandaA(): SilapItem[] {
+  const out: SilapItem[] = [];
+  for (const [n, nen, nja] of GANDA)
+    for (const say of GANDA_SAY) {
+      if (!say.fits.includes(n)) continue;
+      const xx = `${n}-${n}`;
+      const own = say.ms.startsWith('saya');
+      const enThe = own ? `My ${nen}` : `The ${nen}`;
+      const sing = nen.replace(/ies$/, 'y').replace(/s$/, '');
+      out.push(
+        gapItem('', cap(xx), ` ${say.ms}.`, [{ w: cap(joined(xx)), note: 'ganda_hyphen' }, { w: cap(`${n}2`), note: 'ganda_two' }], {
+          en: `${enThe} ${say.en}.`,
+          ja: `${own ? `私の${nja}` : HUMAN.has(n) ? `${nja}たち` : `それらの${nja}`}は${say.ja}。`,
+          slips: [{ w: `${cap(joined(xx))} ${say.ms}.`, note: 'ganda_hyphen' }, { w: `${cap(n)}2 ${say.ms}.`, note: 'ganda_two' }],
+          readWrong: [{ en: `${own ? 'My' : 'The'} ${sing} ${say.en.replace(/^are/, 'is')}.`, ja: `${own ? '私の' : 'その'}${nja}は${say.ja}。` }],
+        }),
+      );
+    }
+  const WHERE: Array<[string, string, string, string]> = [
+    ['Pelajar-pelajar ada di kelas.', 'The students are in class.', '学生たちはクラスにいます。', 'pelajar'],
+    ['Kawan-kawan saya tinggal di KL.', 'My friends live in KL.', '私の友達はKLに住んでいます。', 'kawan'],
+    ['Guru-guru ada di sekolah.', 'The teachers are at school.', '先生たちは学校にいます。', 'guru'],
+    ['Kucing-kucing ada di luar.', 'The cats are outside.', '猫たちは外にいます。', 'kucing'],
+    ['Kereta-kereta ada di luar.', 'The cars are outside.', '車は何台も外にあります。', 'kereta'],
+  ];
+  for (const [ms, en, ja, n] of WHERE) {
+    const xx = cap(`${n}-${n}`);
+    const post = ms.slice(xx.length);
+    out.push(
+      gapItem('', xx, post, [{ w: cap(joined(xx)), note: 'ganda_hyphen' }, { w: cap(`${n}2`), note: 'ganda_two' }], {
+        en,
+        ja,
+        slips: [{ w: `${cap(joined(xx))}${post}`, note: 'ganda_hyphen' }, { w: `${cap(n)}2${post}`, note: 'ganda_two' }],
+      }),
+    );
+  }
+  return out;
+}
+
+function gandaB(): SilapItem[] {
+  const out: SilapItem[] = [];
+  const list: Array<{ c: Counted; frame: (np: string) => string; en: (n: string) => string; ja: (n: string) => string }> = [
+    ...HAVE.map((c) => ({ c, frame: (np: string) => `Saya ada ${np}.`, en: (n: string) => `I have ${nounEn(c, n)}.`, ja: (n: string) => haveJa(c, n) })),
+    ...THERE.map((x) => ({ c: x.c, frame: (np: string) => `Ada ${np} di ${x.place}.`, en: (n: string) => `There are ${nounEn(x.c, n)} ${x.en}.`, ja: (n: string) => `${x.ja}${x.c.ja[0]}が${numJa(x.c, n)}${iru(x.c)}。` })),
+  ];
+  list.forEach(({ c, frame, en, ja }, k) => {
+    for (const j of [0, 3]) {
+      const [n, nen, nja] = NUMS[(k + j) % NUMS.length];
+      const s = frame(`${n} ${c.ctr} ${c.ms}`);
+      const at = s.lastIndexOf(c.ms);
+      const xx = `${c.ms}-${c.ms}`;
+      out.push(
+        gapItem(s.slice(0, at), c.ms, s.slice(at + c.ms.length), [{ w: xx, note: 'ganda_number' }], {
+          en: en(nen),
+          ja: ja(nja),
+          slips: [{ w: frame(`${n} ${c.ctr} ${xx}`), note: 'ganda_number' }, { w: frame(`${n} ${xx}`), note: 'ganda_number' }],
+          alts: c.ctr === 'buah' ? [frame(`${n} ${c.ms}`)] : undefined,
+        }),
+      );
+    }
+  });
+  return out;
+}
+
+function gandaC(): SilapItem[] {
+  const out: SilapItem[] = [];
+  const BANYAK: Array<[string, string, string, string, string, string]> = [
+    ['kereta', 'cars', '車', 'luar', 'outside', '外に'], ['kedai', 'shops', '店', 'jalan ini', 'on this street', 'この通りに'], ['pelajar', 'students', '学生', 'kelas ini', 'in this class', 'このクラスに'],
+    ['pelancong', 'tourists', '観光客', 'KL', 'in KL', 'KLに'], ['kucing', 'cats', '猫', 'kampung itu', 'in that village', 'その村に'], ['rumah', 'houses', '家', 'kampung itu', 'in that village', 'その村に'],
+    ['buku', 'books', '本', 'bilik saya', 'in my room', '私の部屋に'], ['pokok', 'trees', '木', 'luar', 'outside', '外に'],
+  ];
+  for (const [n, nen, nja, place, pen, pja] of BANYAK)
+    out.push(
+      gapItem('Ada banyak ', n, ` di ${place}.`, [{ w: `${n}-${n}`, note: 'ganda_banyak' }], {
+        en: `There are a lot of ${nen} ${pen}.`,
+        ja: `${pja}${nja}がたくさんあります。`.replace(/(学生|観光客|猫)がたくさんあります/, '$1がたくさんいます'),
+        slips: [{ w: `Ada banyak ${n}-${n} di ${place}.`, note: 'ganda_banyak' }, { w: `Ada banyak-banyak ${n} di ${place}.`, note: 'banyak_banyak' }],
+      }),
+    );
+  const SEMUA: Array<[string, string, string, string, string, string]> = [
+    ['pelajar', 'students', '学生', 'kelas ini', 'in this class', 'このクラスの'], ['guru', 'teachers', '先生', 'sekolah itu', 'at that school', 'その学校の'], ['pekerja', 'workers', '社員', 'pejabat kami', 'in our office', '私たちの事務所の'],
+    ['kawan', 'friends', '友達', '', '', ''], ['kedai', 'shops', '店', 'jalan ini', 'on this street', 'この通りの'], ['bilik', 'rooms', '部屋', 'tingkat ini', 'on this floor', 'この階の'],
+  ];
+  const SAY: Record<string, [string, string, string]> = { pelajar: ['sibuk', 'are busy', '忙しいです'], guru: ['baik', 'are kind', '親切です'], pekerja: ['sibuk', 'are busy', '忙しいです'], kawan: ['baik', 'are kind', '親切です'], kedai: ['baru', 'are new', '新しいです'], bilik: ['besar', 'are big', '大きいです'] };
+  for (const [n, nen, nja, place, pen, pja] of SEMUA) {
+    const [adj, aen, aja] = SAY[n];
+    const tail = n === 'kawan' ? ` saya ${adj}.` : ` di ${place} ${adj}.`;
+    const en = n === 'kawan' ? `All my friends ${aen}.` : `All the ${nen} ${pen} ${aen}.`;
+    const ja = n === 'kawan' ? `私の友達はみんな${aja}。` : `${pja}${nja}はみんな${aja}。`;
+    out.push(
+      gapItem('Semua ', n, tail, [{ w: `${n}-${n}`, note: 'ganda_semua' }], {
+        en,
+        ja,
+        slips: [{ w: `Semua ${n}-${n}${tail}`, note: 'ganda_semua' }, { w: `Semua daripada ${n}${tail}`, note: 'semua_daripada' }],
+      }),
+    );
+  }
+  const THOSE: Array<[string, string, string, string, string, string]> = [
+    ['buku', 'books', '本', 'cantik', 'beautiful', 'きれい'], ['buku', 'books', '本', 'baru', 'new', '新しい'], ['buku', 'books', '本', 'susah', 'difficult', '難しい'],
+    ['gambar', 'photos', '写真', 'cantik', 'beautiful', 'きれい'], ['gambar', 'photos', '写真', 'baru', 'new', '新しい'], ['soalan', 'questions', '質問', 'susah', 'difficult', '難しい'],
+    ['bunga', 'flowers', '花', 'cantik', 'beautiful', 'きれい'],
+  ];
+  for (const [n, nen, nja, adj, aen, aja] of THOSE)
+    out.push(
+      gapItem('Semua ', n, ` itu ${adj}.`, [{ w: `${n}-${n}`, note: 'ganda_semua' }], {
+        en: `All those ${nen} are ${aen}.`,
+        ja: `その${nja}はみんな${aja}です。`,
+        slips: [{ w: `Semua ${n}-${n} itu ${adj}.`, note: 'ganda_semua' }, { w: `Semua daripada ${n} itu ${adj}.`, note: 'semua_daripada' }],
+      }),
+    );
+  return out;
+}
+
 // ---------------------------------------------------------------- the steps
 
 const READ: SilapDir[] = ['read', 'gap', 'build', 'gap', 'fix'];
@@ -785,6 +1235,16 @@ export const SILAP_STEPS: SilapStep[] = [
   { pack: 'ada', id: 'b', ms: 'Saya lapar.', chapter: 5, round: READ, pattern: '[orang] + [sifat, benda] (no "is")', example: 'Saya lapar.', notes: 2, decoys: ['ada', 'adalah'], items: adaB },
   { pack: 'ada', id: 'c', ms: 'ialah', chapter: 5, round: READ, pattern: '[benda] + ialah + [benda, nama]', example: 'Pengurus kami ialah Encik Rahman.', notes: 2, decoys: ['adalah', 'ada'], items: adaC },
   { pack: 'ada', id: 'd', ms: 'adalah', chapter: 5, round: READ, pattern: '[benda] + adalah + [sifat] / untuk …', example: 'Jawapan itu adalah betul.', notes: 2, decoys: ['ialah', 'ada'], items: adaD },
+  { pack: 'bilangan', id: 'a', ms: 'seorang, seekor, sebuah', chapter: 8, round: READ, pattern: '[nombor] + orang · ekor · buah + [benda]', example: 'Saya ada seekor kucing.', notes: 3, decoys: ['satu'], items: bilanganA },
+  { pack: 'bilangan', id: 'b', ms: 'biji, batang, helai, keping', chapter: 8, round: READ, pattern: '[nombor] + biji · batang · helai · keping · pasang · kuntum + [benda]', example: 'Saya mahu sebiji telur.', notes: 2, decoys: ['satu', 'buah'], items: bilanganB },
+  { pack: 'bilangan', id: 'c', ms: 'secawan kopi', chapter: 8, round: SAY, pattern: 'se- + cawan · botol · pinggan · mangkuk · bungkus · kotak · tin + [benda]', example: 'Saya mahu secawan kopi.', notes: 2, decoys: ['satu'], items: bilanganC },
+  { pack: 'di', id: 'a', ms: 'di rumah', chapter: 2, round: SAY, pattern: 'di + [tempat] (two words)', example: 'Saya tinggal di rumah.', notes: 2, decoys: ['dari'], items: diA },
+  { pack: 'di', id: 'b', ms: 'di atas, di dalam', chapter: 7, round: READ, pattern: 'di + atas · bawah · dalam · sebelah · depan · belakang + [benda]', example: 'Telefon saya di atas meja.', notes: 2, decoys: ['ke'], items: diB },
+  { pack: 'di', id: 'c', ms: 'di / ke', chapter: 7, round: SAY, pattern: 'ke + [tempat] (going) · di + [tempat] (being, doing)', example: 'Saya pergi ke pejabat.', notes: 2, decoys: ['di', 'ke'], items: diC },
+  { pack: 'di', id: 'd', ms: 'dibeli di KL', chapter: 9, round: READ, pattern: 'di[kerja] (one word) + di [tempat] (two words)', example: 'Kek itu dimasak di rumah.', notes: 3, decoys: ['di'], link: '#/lanjut/imbuhan/di', linkLabel: 'silap.more_imb', items: diD },
+  { pack: 'ganda', id: 'a', ms: 'buku-buku', chapter: 8, round: READ, pattern: '[benda]-[benda] = more than one', example: 'Buku-buku itu baru.', notes: 3, decoys: [], items: gandaA },
+  { pack: 'ganda', id: 'b', ms: 'dua buah buku', chapter: 8, round: SAY, pattern: '[nombor] + [penjodoh] + [benda] (no doubling)', example: 'Saya ada dua buah buku.', notes: 2, decoys: [], items: gandaB },
+  { pack: 'ganda', id: 'c', ms: 'banyak kereta, semua pelajar', chapter: 8, round: READ, pattern: 'banyak · semua + [benda] (no doubling)', example: 'Ada banyak kereta di luar.', notes: 2, decoys: [], items: gandaC },
 ];
 
 export const packSteps = (pack: SilapPackId): SilapStep[] => SILAP_STEPS.filter((s) => s.pack === pack);

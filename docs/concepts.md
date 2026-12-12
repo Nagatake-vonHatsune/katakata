@@ -13,15 +13,15 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [tense-aspect](#tense-aspect) | 24 / 2 | 12 / 0 |
 | [frequency](#frequency) | 9 / 3 | 1 / 4 |
 | [time-dates](#time-dates) | 22 / 0 | 5 / 1 |
-| [numbers-quantity](#numbers-quantity) | 10 / 3 | 3 / 2 |
+| [numbers-quantity](#numbers-quantity) | 12 / 3 | 3 / 2 |
 | [comparison](#comparison) | 14 / 2 | 2 / 3 |
-| [place-direction](#place-direction) | 11 / 1 | 4 / 2 |
+| [place-direction](#place-direction) | 12 / 1 | 4 / 2 |
 | [describing](#describing) | 26 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
 | [requests-politeness](#requests-politeness) | 19 / 0 | 12 / 1 |
 | [linking](#linking) | 17 / 1 | 7 / 1 |
 | [modality](#modality) | 7 / 2 | 3 / 3 |
-| [passive](#passive) | 9 / 1 | 0 / 5 |
+| [passive](#passive) | 10 / 1 | 0 / 5 |
 | [mishaps-apology](#mishaps-apology) | 8 / 1 | 5 / 1 |
 | [invitations](#invitations) | 7 / 2 | 5 / 2 |
 | [register](#register) | 4 / 3 | 3 / 2 |
@@ -79,7 +79,7 @@ Numbers, money and quantity · 数・お金・量 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/nombor/nombor` `#/nombor/pecahan` `#/nombor/wang` `g:c03-g02..g08` `f:c03-f01..f07` `g:c08-g02..g06` `f:c08-f01..f05` `x03` `x08` | `ep:daily-life/price_haggle` | **GAP** | **GAP** | **GAP** |
+| ms | `#/nombor/nombor` `#/nombor/pecahan` `#/nombor/wang` `#/silap/ms/bilangan` `#/silap/ms/ganda` `g:c03-g02..g08` `f:c03-f01..f07` `g:c08-g02..g06` `f:c08-f01..f05` `x03` `x08` | `ep:daily-life/price_haggle` | **GAP** | **GAP** | **GAP** |
 | en † | **GAP** | **GAP** | `lesson:biz-numbers@2` | `lesson:biz-numbers@3` | `lesson:biz-numbers@4` |
 
 - ms A1: ch8 counters
@@ -107,7 +107,7 @@ Place and direction · 場所と方向 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c02-g08` `g:c07-g02..g06` `f:c07-f01..f05` `x07` | `f:c12-f06` `f:c16-f01` `ep:daily-life/ask_directions` `fw:location_landmark_time` `ep:home-condo/visitor_parking` | `lf:precise_landmark` | `lf:precise_landmark@3` | **GAP** |
+| ms | `#/silap/ms/di` `g:c02-g08` `g:c07-g02..g06` `f:c07-f01..f05` `x07` | `f:c12-f06` `f:c16-f01` `ep:daily-life/ask_directions` `fw:location_landmark_time` `ep:home-condo/visitor_parking` | `lf:precise_landmark` | `lf:precise_landmark@3` | **GAP** |
 | en † | **GAP** | `ep:daily-life/ask_directions` | `focus:prepositions/place@2` `lesson:prepositions-lesson` | `lesson:prepositions-lesson@3` | **GAP** |
 
 - ms A2: ep:daily-life/ask_directions (ch14, fw:location_landmark_time); ep:home-condo/visitor_parking (ch14)
@@ -188,7 +188,7 @@ The passive · 受け身 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `#/lanjut/imbuhan/di` `lf:passive_di` | `lf:passive_di@3` | **GAP** |
+| ms | `#/silap/ms/di` `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `#/lanjut/imbuhan/di` `lf:passive_di` | `lf:passive_di@3` | **GAP** |
 | en † | **GAP** | **GAP** | **GAP** | **GAP** | **GAP** |
 
 - ms A2: x18 «sudah … oleh»
