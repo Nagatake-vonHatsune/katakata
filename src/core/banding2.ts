@@ -61,18 +61,28 @@ export const WORDS2: Record<string, string[]> = {
   nama: ['L-0048'], rumah: ['L-0070'], pejabat: ['L-0064'], meja: ['L-0567'], kunci: ['L-1251'], dompet: ['L-1224'],
   'beg tangan': ['L-0623'], 'cermin mata': ['L-1232'], payung: ['L-0437'], 'kereta api': ['L-0340'], kopi: ['L-0261'], teh: ['L-0261'],
   termurah: ['L-0275'], terbesar: ['L-0276'], terbaik: ['L-0277'],
+  // Sam, 12 Dec 2026 ("Take all eight"): chapter 16 rows L-2042 to L-2046, and lupa and telefon placed at chapter 16; bas is Ch7 «bas / teksi».
+  terdekat: ['L-2042'], terjauh: ['L-2043'], tertua: ['L-2044'], termuda: ['L-2045'], sebaya: ['L-2046'], bas: ['L-0339'],
+  telefon: ['L-0573'], lupa: ['L-0479'],
 };
 
 // ---------------------------------------------------------------- the two ter-
 
 /** Things you can leave behind by accident (all core rows at chapter 16 or earlier). */
-export type ThingId = 'kunci' | 'dompet' | 'beg' | 'cermin' | 'payung';
+export type ThingId = 'kunci' | 'dompet' | 'beg' | 'cermin' | 'payung' | 'telefon';
 export const THINGS: Record<ThingId, { ms: string; icon: string; en: string; ja: string }> = {
   kunci: { ms: 'kunci', icon: '🔑', en: 'my key', ja: '鍵' },
   dompet: { ms: 'dompet', icon: '👛', en: 'my wallet', ja: '財布' },
   beg: { ms: 'beg tangan', icon: '👜', en: 'my handbag', ja: 'ハンドバッグ' },
   cermin: { ms: 'cermin mata', icon: '👓', en: 'my glasses', ja: '眼鏡' },
   payung: { ms: 'payung', icon: '☂️', en: 'my umbrella', ja: '傘' },
+  telefon: { ms: 'telefon', icon: '📱', en: 'my phone', ja: '携帯電話' },
+};
+/** What you can miss by accident (terlepas). */
+export type RideId = 'kereta' | 'bas';
+export const RIDES: Record<RideId, { ms: string; icon: string; en: string; ja: string }> = {
+  kereta: { ms: 'kereta api', icon: '🚆', en: 'the train', ja: '電車' },
+  bas: { ms: 'bas', icon: '🚌', en: 'the bus', ja: 'バス' },
 };
 export type PlaceId = 'rumah' | 'pejabat';
 export const PLACES: Record<PlaceId, { ms: string; icon: string; en: string; ja: string }> = {
@@ -88,7 +98,7 @@ export const DRINKS: Record<DrinkId, { ms: string; icon: string; en: string; ja:
 /** An accident (ter- of chapter 16): what the small picture shows. */
 export type Oops =
   | { what: 'tinggal'; thing: ThingId; place: PlaceId }
-  | { what: 'lepas' }
+  | { what: 'lepas'; ride: RideId }
   | { what: 'lupa' }
   | { what: 'tumpah'; drink: DrinkId };
 
@@ -110,7 +120,8 @@ const reading = (text: string, variants: Reading['variants'] = []): Reading => (
 export function allOops(): Oops[] {
   const out: Oops[] = [];
   for (const thing of Object.keys(THINGS) as ThingId[]) for (const place of Object.keys(PLACES) as PlaceId[]) out.push({ what: 'tinggal', thing, place });
-  out.push({ what: 'lepas' }, { what: 'lupa' });
+  for (const ride of Object.keys(RIDES) as RideId[]) out.push({ what: 'lepas', ride });
+  out.push({ what: 'lupa' });
   for (const drink of Object.keys(DRINKS) as DrinkId[]) out.push({ what: 'tumpah', drink });
   return out;
 }
@@ -120,9 +131,9 @@ export function oopsReading(o: Oops): Reading {
     case 'tinggal':
       return reading(`Saya tertinggal ${THINGS[o.thing].ms} di ${PLACES[o.place].ms}.`);
     case 'lepas':
-      return reading('Saya terlepas kereta api.');
+      return reading(`Saya terlepas ${RIDES[o.ride].ms}.`);
     case 'lupa':
-      return reading('Maaf, saya terlupa nama awak.');
+      return reading('Maaf, saya terlupa nama awak.', [{ text: 'Maaf, saya lupa nama awak.', label: 'also' }]);
     case 'tumpah':
       return reading(`${cap(DRINKS[o.drink].ms)} tertumpah di meja.`);
   }
@@ -133,7 +144,7 @@ export function oopsMeaning(o: Oops): { en: string; ja: string } {
     case 'tinggal':
       return { en: `I left ${THINGS[o.thing].en} ${PLACES[o.place].en} by accident.`, ja: `${PLACES[o.place].ja}に${THINGS[o.thing].ja}を置き忘れました。` };
     case 'lepas':
-      return { en: 'I missed the train.', ja: '電車に乗り遅れました。' };
+      return { en: `I missed ${RIDES[o.ride].en}.`, ja: `${RIDES[o.ride].ja}に乗り遅れました。` };
     case 'lupa':
       return { en: 'Sorry, I forgot your name.', ja: 'すみません、お名前をうっかり忘れました。' };
     case 'tumpah':
@@ -141,10 +152,10 @@ export function oopsMeaning(o: Oops): { en: string; ja: string } {
   }
 }
 
-/** The «most» ter- claims of chapter 6 the «ter» part sets against the accidents: the whole words on their own scenes. */
+/** The «most» ter- claims the «ter» part sets against the accidents: chapter 6's whole words, and terdekat, terjauh, tertua, termuda. */
 export function terMostClaims(): Claim[] {
   const out: Claim[] = [];
-  for (const [sc, a] of [['sewa', 'murah'], ['saiz', 'besar'], ['nilai', 'baik']] as Array<[SceneId, string]>)
+  for (const [sc, a] of [['sewa', 'murah'], ['saiz', 'besar'], ['nilai', 'baik'], ['jarak', 'dekat'], ['jarak', 'jauh'], ['umur', 'tua'], ['umur', 'muda']] as Array<[SceneId, string]>)
     for (const x of SCENES[sc].items) out.push({ rel: 'most', scene: sc, x: x.id, adj: a, whole: true });
   return out;
 }
@@ -253,7 +264,7 @@ export interface TerExample {
 }
 export function terExamples(): TerExample[] {
   const most = terMostClaims().filter((c) => c.rel === 'most' && ['kondo-C', 'bilik-B', 'kafe-A'].includes(c.x));
-  const oops: Oops[] = [{ what: 'tinggal', thing: 'dompet', place: 'rumah' }, { what: 'lupa' }, { what: 'lepas' }, { what: 'tumpah', drink: 'kopi' }];
+  const oops: Oops[] = [{ what: 'tinggal', thing: 'dompet', place: 'rumah' }, { what: 'lupa' }, { what: 'lepas', ride: 'kereta' }, { what: 'tumpah', drink: 'kopi' }];
   const out: TerExample[] = [];
   // Interleaved, so the two ter- sit side by side: termurah, tertinggal, terbesar, terlupa, …
   const ms = most.map((c) => ({ id: `most-${(c as Extract<Claim, { rel: 'most' }>).scene}`, claim: c as Claim2, kind: 'most' as const }));
@@ -356,6 +367,7 @@ export const TILES2: TileLists = {
     lebih: ['paling'], paling: ['lebih'], sama: ['lebih'], siapa: ['yang mana'],
     tertinggal: ['termurah'], terlupa: ['tertinggal'], terlepas: ['tertinggal'], tertumpah: ['tertinggal'], termurah: ['tertinggal'],
     terbesar: ['tertinggal'], terbaik: ['terlupa'], di: ['daripada'],
+    terdekat: ['tertinggal'], terjauh: ['terlepas'], tertua: ['terlupa'], termuda: ['tertumpah'], sebaya: ['sama'], lupa: ['terlupa'],
   },
 };
 export const FILLER_DECOYS2 = ['lebih', 'paling', 'tertinggal', 'termurah'];

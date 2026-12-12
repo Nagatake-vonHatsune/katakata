@@ -84,8 +84,8 @@ export interface Adj {
   ja: { pred: string; not: string; past?: string; notPast?: string };
   /** «kurang ___» reads naturally with this adjective (positive-pole only). */
   kurang?: boolean;
-  /** The chapter 6 whole word for «sama ___ dengan» (setinggi, semahal) and its ledger row. */
-  se?: { word: string; ledger: string };
+  /** The chapter 6 whole word for «sama ___ dengan» (setinggi, semahal) and its ledger row; `dengan`: it keeps «dengan» (Level 2: «sebaya dengan»). */
+  se?: { word: string; ledger: string; dengan?: boolean };
   /** The chapter 6 whole word for «paling ___» (termurah, terbesar, terbaik) and its ledger row. */
   ter?: { word: string; ledger: string };
   /**
@@ -131,14 +131,15 @@ export const ADJS: Record<string, Adj> = ADJ;
 
 /**
  * Level 2 adjectives (chapter 16; banding2.ts): dekat, jauh (Ch7), tua, muda (Ch15). Not in ADJS, so Level 1 never offers them.
- * «sama umur» (L-0131, Ch3) is how Malay says "the same age"; «sama tua» is not used.
+ * «sama umur» (L-0131, Ch3) is how Malay says "the same age"; «sama tua» is not used. The whole words (Sam, 12 Dec 2026; chapter 16 rows):
+ * terdekat, terjauh, tertua, termuda beside «paling …», and «sebaya dengan» beside «sama umur dengan».
  */
 const UMUR = { ms: 'umur', ledger: 'L-0131', en: 'the same age as', enShort: 'the same age', ja: '同い年です' };
 export const ADJS2: Record<string, Adj> = {
-  dekat: { ms: 'dekat', ledger: 'L-0313', pole: -1, en: { base: 'near', more: 'nearer', most: 'the nearest' }, ja: { pred: '近いです', not: '近くないです' } },
-  jauh: { ms: 'jauh', ledger: 'L-0314', pole: 1, en: { base: 'far', more: 'farther', most: 'the farthest' }, ja: { pred: '遠いです', not: '遠くないです' } },
-  tua: { ms: 'tua', ledger: 'L-2035', pole: 1, en: { base: 'old', more: 'older', most: 'the oldest' }, ja: { pred: '年上です', not: '年上ではありません' }, eq: UMUR },
-  muda: { ms: 'muda', ledger: 'L-2036', pole: -1, en: { base: 'young', more: 'younger', most: 'the youngest' }, ja: { pred: '若いです', not: '若くないです' }, eq: UMUR },
+  dekat: { ms: 'dekat', ledger: 'L-0313', pole: -1, en: { base: 'near', more: 'nearer', most: 'the nearest' }, ja: { pred: '近いです', not: '近くないです' }, ter: { word: 'terdekat', ledger: 'L-2042' } },
+  jauh: { ms: 'jauh', ledger: 'L-0314', pole: 1, en: { base: 'far', more: 'farther', most: 'the farthest' }, ja: { pred: '遠いです', not: '遠くないです' }, ter: { word: 'terjauh', ledger: 'L-2043' } },
+  tua: { ms: 'tua', ledger: 'L-2035', pole: 1, en: { base: 'old', more: 'older', most: 'the oldest' }, ja: { pred: '年上です', not: '年上ではありません' }, eq: UMUR, ter: { word: 'tertua', ledger: 'L-2044' }, se: { word: 'sebaya', ledger: 'L-2046', dengan: true } },
+  muda: { ms: 'muda', ledger: 'L-2036', pole: -1, en: { base: 'young', more: 'younger', most: 'the youngest' }, ja: { pred: '若いです', not: '若くないです' }, eq: UMUR, ter: { word: 'termuda', ledger: 'L-2045' } },
 };
 
 export const SCENES: Record<SceneId, Scene> = {
@@ -304,7 +305,7 @@ export function claimReading(c: Claim): Reading {
     const Y = item(c.scene, c.y).ms;
     const plain = `${X} sama ${a.eq?.ms ?? a.ms} dengan ${Y}.`;
     if (!a.se) return reading(plain);
-    const whole = `${X} ${a.se.word} ${Y}.`;
+    const whole = `${X} ${a.se.word}${a.se.dengan ? ' dengan' : ''} ${Y}.`;
     return c.whole ? reading(whole, [{ text: plain, label: 'also' }]) : reading(plain, [{ text: whole, label: 'also' }]);
   }
   const plain = `${X} paling ${a.ms}.`;

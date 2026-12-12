@@ -7,7 +7,7 @@ import {
   degreeItem, formatValue, GAUGE_LIMIT, item, levelOf, SCENES,
   type BandingShown, type Claim, type DegreeId, type Level, type SceneId,
 } from '../core/banding';
-import { claimMeaning2, claimReading2, DRINKS, PLACES, terExamplePicture, terExamples, THINGS, type Claim2, type Oops, type Shown2 } from '../core/banding2';
+import { claimMeaning2, claimReading2, DRINKS, PLACES, RIDES, terExamplePicture, terExamples, THINGS, type Claim2, type Oops, type Shown2 } from '../core/banding2';
 import { h } from '../core/ui';
 import { svg } from './nombor-charts';
 
@@ -85,14 +85,14 @@ export function gauge(id: DegreeId, value: number, small = false): SVGElement {
 export function oopsPicture(o: Oops, small = false): HTMLElement {
   const icons =
     o.what === 'tinggal' ? [PLACES[o.place].icon, THINGS[o.thing].icon, '🚶']
-      : o.what === 'lepas' ? ['🏃', '🚆💨']
+      : o.what === 'lepas' ? ['🏃', `${RIDES[o.ride].icon}💨`]
         : o.what === 'lupa' ? ['🙂', '🏷️', '❓']
           : [DRINKS[o.drink].icon, '💦', '🍽️'];
   return h(
     'div',
     {
       class: 'bd-oops' + (small ? ' bd-oops-small' : ''), role: 'img', 'aria-label': icons.join(' '), 'data-oops': o.what,
-      ...(o.what === 'tinggal' ? { 'data-thing': o.thing, 'data-place': o.place } : {}), ...(o.what === 'tumpah' ? { 'data-drink': o.drink } : {}),
+      ...(o.what === 'tinggal' ? { 'data-thing': o.thing, 'data-place': o.place } : {}), ...(o.what === 'tumpah' ? { 'data-drink': o.drink } : {}), ...(o.what === 'lepas' ? { 'data-ride': o.ride } : {}),
     },
     icons.map((i) => h('span', { class: 'bd-oops-icon', 'aria-hidden': 'true' }, i)),
   );
