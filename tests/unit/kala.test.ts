@@ -139,10 +139,10 @@ describe('word lists', () => {
   it('words left out of Level 1 really are later or missing in the ledger (the report lists them)', () => {
     const forms = (w: string) => ledger.filter((r) => r.Malay.toLowerCase().split('/').map((x) => x.trim()).includes(w));
     // tadi: Ch9 (the plan puts it at Level 2); kekerapan, kala, sering: no row.
-    // telah: a Hanashishou-only row since 12 Dec 2026 (L-2048, Sam: «Add them to the sheet»), with no Kata-Kata place.
+    // telah: L-2048 since 12 Dec 2026 (Sam: «Add them to the sheet»), taught from Kelas c17 (ms-c17-026, formal register), so later than Level 1.
     expect(forms('tadi').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([9]);
     for (const w of ['kekerapan', 'kala', 'sering']) expect(forms(w), w).toEqual([]);
-    expect(forms('telah').map((r) => [r.ID, r['Kata-Kata place']])).toEqual([['L-2048', '']]);
+    expect(forms('telah').map((r) => [r.ID, r['Kata-Kata place']])).toEqual([['L-2048', 'Ch17']]);
     // kerap was a «Ch4 (extension)» row (the ⚡ 4 word); since 10 Dec 2026 (Sam, Journal 343 to 345) it is core Ch4 with a Kelas card (ms-c04-076).
     expect(forms('kerap').map((r) => [r.ID, r['Kata-Kata place'], corePlaced(r.ID)])).toEqual([['L-1498', 'Ch4', 4]]);
   });
@@ -164,7 +164,7 @@ describe('the guard', () => {
       ['Saya pergi ke pejabat.', /ledger: ke\b/],
       ['Dia bekerja dua kali seminggu.', /affix: bekerja/],
       ['Saya makan durian.', /ledger gap: durian/],
-      ['Saya telah makan.', /ledger gap: telah/],
+      ['Saya telah makan.', /ledger: telah/],
       ['Dia sering main golf.', /ledger gap: sering/],
       ['Saya tadi makan.', /ledger: tadi/],
       ['Dia main golf hari Minggu.', /malaysian-form|indonesian/],

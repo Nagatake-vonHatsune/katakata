@@ -203,7 +203,7 @@ describe('the Level 2 guard', () => {
     // Blocked words the drill leaves out.
     const blocked: Array<[string, RegExp]> = [
       ['Saya sering berenang.', /ledger gap: sering/],
-      ['Dia telah bertolak.', /ledger gap: telah/],
+      ['Dia telah bertolak.', /ledger: telah/], // Ch17 (formal), ms-c17-026
     ];
     for (const [text, re] of blocked) expect(guard([{ text }], 11).join('\n'), text).toMatch(re);
     // «semasa» (Ch14) is no longer read as se- + «masa» at chapter 11 (Sam, 10 Dec 2026: se- + a time noun is taught in no chapter), so the

@@ -100,7 +100,7 @@ function guard(strings: Shown[], chapter: number): string[] {
 function coreOnly(strings: Shown[], chapter: number): string[] {
   const bad = new Set<string>();
   for (const s of strings)
-    for (const w of s.text.toLowerCase().replace(/[.?!,/…]/g, ' ').replace(/surat khabar/g, 'surat').replace(/kereta api/g, 'kereta_api').split(/\s+/).filter(Boolean)) {
+    for (const w of s.text.toLowerCase().replace(/[.?!,/…]/g, ' ').replace(/surat khabar/g, 'surat').replace(/kereta api/g, 'kereta_api').replace(/walau bagaimanapun/g, 'walau_bagaimanapun').split(/\s+/).filter(Boolean)) {
       const c = coreChapter(w.replace('_', ' '));
       if (c === null || c > chapter) bad.add(`${w} (${c ?? 'no core row'}) in «${s.text}»`);
     }
