@@ -149,7 +149,7 @@ describe('written -lah (Kata-Kata addition, 13 Nov 2026)', () => {
   });
   it('does not read it before the particle row is placed, nor in words that only end in -lah', () => {
     expect(found(16, 'Takpelah.')).toContain('ledger gap:takpelah');
-    // masalah, adalah and salah have no ledger row; what matters is that none is read as a base + lah.
+    // masalah and salah have no ledger row and adalah has one (L-2066, 12 Dec 2026); what matters is that none is read as a base + lah.
     const lah = (text: string) => checker.inspect(seg(17, text)).derivations.filter((d: any) => d.rule === '-lah');
     expect(lah('Itu masalah saya. Dia adalah guru. Itu salah.')).toEqual([]);
     expect(lah('Takpelah.')).toHaveLength(1);
