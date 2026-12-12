@@ -27,7 +27,9 @@ function freshState(lang, settings = {}) {
     srs: {}, kanaSeen: {}, frames: {}, myHooks: {}, questions: [], reports: [], stamps: [], studySeconds: {}, howToSeen: {},
   };
 }
-const learnerAt = (ch, lang, settings = {}) => ({ ...freshState(lang, settings), srs: { [`ms-c${String(ch).padStart(2, '0')}-001`]: { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
+// A card of that chapter in the review (ms-c02-001 sits in chapter 1's pack, so chapter 2 uses its second card).
+const FIRST_CARD = { 2: 'ms-c02-002' };
+const learnerAt = (ch, lang, settings = {}) => ({ ...freshState(lang, settings), srs: { [FIRST_CARD[ch] ?? `ms-c${String(ch).padStart(2, '0')}-001`]: { ease: 2.5, interval: 1, reps: 1, due: Date.now() + 864e5, lapses: 0 } } });
 
 async function seed(page, state) {
   await page.goto(BASE);
