@@ -277,8 +277,8 @@ describe('«See the whole ladder» on the drill hubs', () => {
       }
     }
   });
-  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Lebih & Paling and Sebab & Kalau today; Warna & Saiz is listed since 9 Dec 2026)', () => {
-    for (const hub of ['banding', 'sambung'] as Hub[]) {
+  it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Sebab & Kalau today; Warna & Saiz is listed since 9 Dec 2026, Lebih & Paling since 12 Dec 2026)', () => {
+    for (const hub of ['sambung'] as Hub[]) {
       const base = `#/${HUB_ROUTE[hub]}`;
       const listed = CONCEPTS.filter((c) => Object.values(c.rungs.ms!).flat().some((p) => p === base || p.startsWith(base + '/')));
       expect(listed, `${hub}: concepts.json lists the drill, so the fallback is no longer needed`).toEqual([]);

@@ -14,7 +14,7 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [frequency](#frequency) | 9 / 3 | 1 / 4 |
 | [time-dates](#time-dates) | 22 / 0 | 5 / 1 |
 | [numbers-quantity](#numbers-quantity) | 10 / 3 | 3 / 2 |
-| [comparison](#comparison) | 7 / 3 | 2 / 3 |
+| [comparison](#comparison) | 12 / 3 | 2 / 3 |
 | [place-direction](#place-direction) | 11 / 1 | 4 / 2 |
 | [describing](#describing) | 21 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
@@ -92,7 +92,7 @@ Comparison · 比較 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` | `g:c16-g06` `f:c16-f05` `x18` | **GAP** | **GAP** | **GAP** |
+| ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` | `g:c16-g06` `f:c16-f05` `x18` `#/banding/ms/lebih/2` `#/banding/ms/sama/2` `#/banding/ms/paling/2` `#/banding/ms/mana/2` `#/banding/ms/ter/2` | **GAP** | **GAP** | **GAP** |
 | en † | **GAP** | **GAP** | `lesson:biz-numbers` | `lesson:biz-numbers` | **GAP** |
 
 - ms A1: x06 («dua kali ganda», «sebaik»); x07 («secepat»)

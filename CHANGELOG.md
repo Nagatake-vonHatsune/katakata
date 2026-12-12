@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Lebih & Paling Level 2 on the concept ladder (Sam's yes, 12 Dec 2026).** comparison ms A2 gains `#/banding/ms/lebih/2`, `sama/2`, `paling/2`, `mana/2` and `ter/2` (rule 10, Journal rows). `docs/concepts.md` remade.
 - **Eight words for Lebih & Paling Level 2 (Sam, 12 Dec 2026).** Ledger rows L-2042 terdekat, L-2043 terjauh, L-2044 tertua, L-2045 termuda, L-2046 sebaya (Ch16, senses S-2484 to S-2488, links R-3072 to R-3076); L-2047 bas created and retired the same day (bas is core through L-0339 «bas / teksi», Ch7). Kelas c16 cards ms-c16-028 to 034 (the five, plus telefon L-0573 and lupa L-0479). Level 2: ter- superlatives for distance and age, «sebaya dengan» for the same age, the accidents gain «tertinggal telefon», «terlepas bas» and «lupa nama». Review file gains 64 rows. Ledger tests pinned to L-2047; the seed test leaves post-seed rows to content:check.
 - **Tenses & Frequency on the concept ladders; Jambatan re-pinned to Hanashishou b9b498c (12 Dec 2026).**
   - `concepts.json` (Sam's OK, rule 10, Journal rows listed in HANDOFF): tense-aspect en A1 `#/kala/en/past`, `#/kala/en/now`; A2 `#/kala/en/future`, `#/kala/en/perfect`; frequency en A1 `#/kala/en/often`; time-dates en A2 `#/kala/en/when`. `pointers.mjs` and `concepts-check` accept `#/kala/en/<part>` on en rungs only (parts from `EN_PARTS`); the konsep screen labels them «⏳ Tenses & Frequency · <part>» (i18n `kala.en.title`). `docs/concepts.md` remade.
