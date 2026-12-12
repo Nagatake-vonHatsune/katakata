@@ -67,11 +67,18 @@ const C = {
   biru: { id: 'biru', ms: 'biru', ledger: 'L-0230', en: 'blue', ja: '青い' },
   hitam: { id: 'hitam', ms: 'hitam', ledger: 'L-0234', en: 'black', ja: '黒い' },
   putih: { id: 'putih', ms: 'putih', ledger: 'L-0235', en: 'white', ja: '白い' },
+  ungu: { id: 'ungu', ms: 'ungu', ledger: 'L-0231', en: 'purple', ja: '紫の' },
+  coklat: { id: 'coklat', ms: 'coklat', ledger: 'L-0233', en: 'brown', ja: '茶色の' },
+  kelabu: { id: 'kelabu', ms: 'kelabu', ledger: 'L-0236', en: 'grey', ja: '灰色の' },
 };
 export const ABC_SETS: AbcSet[] = [
   { id: 'epal', noun: { ms: 'epal', ledger: 'L-1003', en: 'apple', ja: 'りんご' }, colours: [C.merah, C.hijau, C.kuning], adjs: ['besar', 'kecil'], draw: 'scale', values: [1, 2, 3] },
   { id: 'rumah', noun: { ms: 'rumah', ledger: 'L-0070', en: 'house', ja: '家' }, colours: [C.merah, C.biru, C.kuning], adjs: ['tinggi', 'rendah'], draw: 'building', values: [4, 8, 12], unit: 'm' },
   { id: 'jam', noun: { ms: 'jam', ledger: 'L-0158', en: 'clock', ja: '時計' }, colours: [C.hitam, C.putih, C.biru], adjs: ['mahal', 'murah'], draw: 'tags', values: [20, 50, 90], unit: 'RM' },
+  // More sets so a repeat round is not the same sentences (Sam, 12 Dec 2026): every noun is a chapter 3 row, every colour chapter 5.
+  { id: 'pisang', noun: { ms: 'pisang', ledger: 'L-1004', en: 'banana', ja: 'バナナ' }, colours: [C.kuning, C.hijau, C.coklat], adjs: ['besar', 'kecil'], draw: 'scale', values: [1, 2, 3] },
+  { id: 'mangga', noun: { ms: 'mangga', ledger: 'L-1005', en: 'mango', ja: 'マンゴー' }, colours: [C.hijau, C.kuning, C.merah], adjs: ['mahal', 'murah'], draw: 'tags', values: [4, 6, 9], unit: 'RM' },
+  { id: 'kad', noun: { ms: 'kad', ledger: 'L-0124', en: 'card', ja: 'カード' }, colours: [C.ungu, C.kelabu, C.biru], adjs: ['mahal', 'murah'], draw: 'tags', values: [5, 10, 15], unit: 'RM' },
 ];
 export const abcSet = (id: string): AbcSet => {
   const s = ABC_SETS.find((x) => x.id === id);

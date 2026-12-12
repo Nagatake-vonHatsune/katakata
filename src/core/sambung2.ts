@@ -94,7 +94,10 @@ export const purposeOf = (id: string): Purpose => PURPOSES.find((p) => p.id === 
 export const CAUSES2: Array<[string, string]> = [...CAUSE_PAIRS, ...CAUSE_PAIRS2];
 
 /** Three-step days for «Mula-mula …, kemudian …, akhirnya …» (Level 1's reply days and two journeys). */
-export const TRIPLES2: Array<[string, string, string]> = [...ORDER_TRIPLES, ['keretaapi', 'turun', 'kaki'], ['bas', 'turun', 'kaki']];
+export const TRIPLES2: Array<[string, string, string]> = [...ORDER_TRIPLES, ['keretaapi', 'turun', 'kaki'], ['bas', 'turun', 'kaki'],
+  // More days so a repeat round is not the same pictures (Sam, 12 Dec 2026): chapter 4 routines and chapter 7 journeys only.
+  ['bangun', 'makan', 'kerja'], ['bangun', 'mandi', 'kerja'], ['kerja', 'balik', 'tidur'], ['kelas', 'makan', 'balik'],
+  ['balik', 'mandi', 'tidur'], ['keretaapi', 'turun', 'teksi'], ['bas', 'turun', 'teksi']];
 /** A three-step order is a day someone has: no pair in it the wrong way round (ORDER_NO_FLIP), every step once. */
 export function tripleOk(t: string[]): boolean {
   if (new Set(t).size !== t.length) return false;
@@ -545,6 +548,7 @@ const SWAP2: Record<string, string[]> = {
   sambil: ['kemudian'], kemudian: ['sambil'], selepas: ['sambil'], sebelum: ['sambil'], jadi: ['kerana'], kerana: ['jadi'], supaya: ['kerana'],
   walaupun: ['tetapi'], 'mula-mula': ['selepas'], akhirnya: ['sebelum'], kalau: ['supaya'], jika: ['supaya'],
   lambat: ['awal'], 'tidak lambat': ['lambat'], penat: ['tidak penat'], 'tidak penat': ['penat'], sakit: ['sihat'], sihat: ['sakit'],
+  sedap: ['masin'], masin: ['sedap'], bising: ['sunyi'], sunyi: ['bising'], pahit: ['manis'], manis: ['pahit'],
 };
 const FILLERS2: Record<SambungPart, string[]> = { sebelum: ['kemudian', 'selepas'], sebab: ['kerana', 'tetapi'], tetapi: ['tetapi', 'sebab'], kemudian: ['selepas', 'sebelum'], kalau: ['supaya', 'tidak'] };
 function decoys2(part: SambungPart, tiles: string[], rng: Rng): string[] {

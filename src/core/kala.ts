@@ -125,7 +125,7 @@ export const ACTIVITIES: Activity[] = [
     id: 'masak', ms: 'masak', ledger: ['L-1023'], icon: '🍳',
     en: { base: 'cook', s: 'cooks', past: 'cooked', pp: 'cooked', ing: 'cooking' },
     ja: { masu: '料理します', te: '料理して', ta: '料理した' },
-    slots: ['sedang', 'akan', 'kali', 'bila'],
+    slots: ['sudah', 'sedang', 'akan', 'kali', 'bila'],
   },
   {
     id: 'badminton', ms: 'main badminton', ledger: ['L-0074', 'L-0968'], icon: '🏸',
@@ -533,7 +533,7 @@ export function bilaExchange(actId: string, when: When): Exchange {
 
 export const REPLY_PARTS: KalaPart[] = ['sudah', 'akan', 'kali', 'bila'];
 const REPLY_ACTS: Record<string, string[]> = {
-  sudah: ['makan', 'mandi', 'sampai', 'balik'],
+  sudah: ['makan', 'mandi', 'sampai', 'balik', 'masak'],
   akan: ['balik', 'sampai', 'masak', 'badminton', 'golf', 'belajar', 'jalan'],
   kali: ['masak', 'badminton', 'golf', 'belajar', 'jalan', 'masakan', 'awal'],
   bila: ['masak', 'badminton', 'golf', 'belajar', 'jalan'],
@@ -927,6 +927,11 @@ export const ACTIVITIES2: Activity[] = [
     },
   },
   // S2b (10 Dec 2026): emel, borang and fail join «dihantar», pintu and pasar join «dibuka» (the activities above); teh tarik and pintu get their own verbs here (Guru ms-c09-g04).
+  // More «di-» lines so a repeat round is not the same sentences (Sam, 12 Dec 2026): chapter 9 verbs and chapter 2 to 9 things only.
+  { id: 'kek-dimakan', ms: 'dimakan', ledger: ['L-0383'], icon: '🎂🍴', ch: 9, subjects: ['kek', 'nasi'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('eaten'), ja: ja3('食べられます', '食べられて', '食べられた') },
+  { id: 'kek-dibuat', ms: 'dibuat', ledger: ['L-0380'], icon: '🎂🥣', ch: 9, subjects: ['kek'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('made'), ja: ja3('作られます', '作られて', '作られた') },
+  { id: 'surat-dibaca', ms: 'dibaca', ledger: ['L-0385'], icon: '✉️👀', ch: 9, subjects: ['surat', 'emel'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('read'), ja: ja3('読まれます', '読まれて', '読まれた') },
+  { id: 'surat-ditulis', ms: 'ditulis', ledger: ['L-0386'], icon: '✉️✍️', ch: 9, subjects: ['surat', 'emel'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('written'), ja: ja3('書かれます', '書かれて', '書かれた') },
   { id: 'teh-diminum', ms: 'diminum', ledger: ['L-0384'], icon: '🧋', ch: 9, subjects: ['teh'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('drunk'), ja: ja3('飲まれます', '飲まれて', '飲まれた') },
   { id: 'pintu-ditutup', ms: 'ditutup', ledger: ['L-0388'], icon: '🚪', ch: 9, subjects: ['pintu'], slots: ['sudah', 'akan'], forms: ['sudah', 'belum', 'akan'], en: passive('closed'), ja: ja3('閉められます', '閉められて', '閉められた') },
   { id: 'minum-teh-tarik', ms: 'minum teh tarik', ledger: ['L-0198', 'L-0934'], icon: '🧋', ch: 9, subjects: ['saya'], slots: ['sudah', 'bila'], en: en5('drink teh tarik', 'drinks teh tarik', 'drank teh tarik', 'drunk teh tarik', 'drinking teh tarik'), ja: ja3('テ・タリッを飲みます', 'テ・タリッを飲んで', 'テ・タリッを飲んだ') },

@@ -394,6 +394,37 @@ export const RULES: Rule[] = [
       { ms: 'saya jalan kaki', ledger: ['L-0036', 'L-0322'], icon: '🚶', en: 'I walk', ja: '歩きます' },
     ],
   },
+  // More rules so a repeat round is not the same sentences (Sam, 12 Dec 2026): every word placed by chapter 7.
+  {
+    id: 'sedap', icon: '🍽️', conds: [
+      { ms: 'sedap', ledger: ['L-0223'], icon: '😋', en: "it's tasty", ja: 'おいしかったら' },
+      { ms: 'masin', ledger: ['L-0219'], icon: '🧂', en: "it's salty", ja: 'しょっぱかったら' },
+    ],
+    outs: [
+      { ms: 'saya makan lagi', ledger: ['L-0036', 'L-0197', 'L-0024'], icon: '🍽️', en: 'I eat more', ja: 'もっと食べます' },
+      { ms: 'saya minum air', ledger: ['L-0036', 'L-0198', 'L-0259'], icon: '💧', en: 'I drink water', ja: '水を飲みます' },
+    ],
+  },
+  {
+    id: 'bising', icon: '🛏️', conds: [
+      { ms: 'bising', ledger: ['L-0291'], icon: '🔊', en: "it's noisy", ja: 'うるさかったら' },
+      { ms: 'sunyi', ledger: ['L-0290'], icon: '🤫', en: "it's quiet", ja: '静かだったら' },
+    ],
+    outs: [
+      { ms: 'saya tidak tidur', ledger: ['L-0036', 'L-0030', 'L-0199'], icon: '🛏️', not: true, en: "I don't sleep", ja: '眠れません' },
+      { ms: 'saya tidur', ledger: ['L-0036', 'L-0199'], icon: '🛏️', en: 'I sleep', ja: '眠ります' },
+    ],
+  },
+  {
+    id: 'pahit', icon: '☕', conds: [
+      { ms: 'pahit', ledger: ['L-0222'], icon: '😣', en: "it's bitter", ja: '苦かったら' },
+      { ms: 'manis', ledger: ['L-0218'], icon: '🍯', en: "it's sweet", ja: '甘かったら' },
+    ],
+    outs: [
+      { ms: 'saya tidak minum', ledger: ['L-0036', 'L-0030', 'L-0198'], icon: '☕', not: true, en: "I don't drink it", ja: '飲みません' },
+      { ms: 'saya minum', ledger: ['L-0036', 'L-0198'], icon: '☕', en: 'I drink it', ja: '飲みます' },
+    ],
+  },
 ];
 /** Level 2 only (sambung2.ts, chapter 14, «kalau» and «jika»): rules with ber- verbs (chapter 10) and «sihat» (chapter 13). */
 export const RULES2: Rule[] = [
@@ -1195,6 +1226,7 @@ function decoysFor(part: SambungPart, tiles: string[], rng: Rng): string[] {
     jauh: ['dekat'], dekat: ['jauh'], sesak: ['tidak sesak'], 'tidak sesak': ['sesak'], 'dua puluh minit': ['empat puluh minit'], 'empat puluh minit': ['dua puluh minit'],
     mahal: ['murah'], murah: ['mahal'], sedap: ['tidak sedap'], lapar: ['kenyang'], kenyang: ['lapar'], panas: ['sejuk'], lambat: ['awal'], awal: ['lambat'],
     'naik teksi': ['jalan kaki'], 'jalan kaki': ['naik teksi'],
+    masin: ['sedap'], bising: ['sunyi'], sunyi: ['bising'], pahit: ['manis'], manis: ['pahit'],
   };
   for (const x of lower) for (const d of swap[x] ?? []) if (!lower.includes(d)) cand.push(d);
   // The order parts: the other linker; the sebab part: another reason.
