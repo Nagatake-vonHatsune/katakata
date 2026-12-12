@@ -101,7 +101,8 @@ export function resolvePointer(ptr, lang, kk, hs) {
       // Lebih & Paling's «ter» part has only a Level 2 (banding/ms/ter/2).
       if (route === 'banding' && !(arg === 'ms' && (!sub || kk.bandingParts.has(sub) || level2))) return bad(`Lebih & Paling has no page "${[arg, sub].filter(Boolean).join('/')}" (banding/ms or banding/ms/<part>)`);
       if (route === 'sambung' && !(arg === 'ms' && (!sub || kk.sambungParts.has(sub)))) return bad(`Sebab & Kalau has no page "${[arg, sub].filter(Boolean).join('/')}" (sambung/ms or sambung/ms/<part>)`);
-      if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms or sifat/ms/<part>)`);
+      // «abc» is the A·B·C comparison pack inside Warna & Saiz (sifat/ms/abc).
+      if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub) || (sub === 'abc' && !level2)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms, sifat/ms/<part> or sifat/ms/abc)`);
       return [];
     }
     case 'frame':

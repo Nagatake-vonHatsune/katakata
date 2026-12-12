@@ -215,6 +215,7 @@ describe('every concept renders, in every interface language', () => {
     expect(line('frequency', 'en', 'A1', '#/kala/en/often')).toMatchObject({ app: 'kala/en/often', label: expect.stringContaining('Tenses & Frequency') });
     expect(line('time-dates', 'ms', 'A1', '#/nombor/hari')).toMatchObject({ app: 'nombor/hari', label: expect.stringContaining('Nombor & Masa') });
     // Warna & Saiz Level 2 (Sam, 9 Dec 2026, Journal 325): the in-app link is the three-segment route and the label says Level 2
+    expect(line('comparison', 'ms', 'A1', '#/sifat/ms/abc')).toMatchObject({ app: 'sifat/ms/abc', label: expect.stringMatching(/Warna & Saiz · A·B·C/) });
     expect(line('describing', 'ms', 'A2', '#/sifat/ms/warna/2')).toMatchObject({ app: 'sifat/ms/warna/2', label: expect.stringMatching(/Warna & Saiz · .+ · Level 2/) });
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
     expect(line('tense-aspect', 'ms', 'A1', 'g:c04-g06')).toEqual({ ptr: 'g:c04-g06', app: 'sedia/4', label: 'Chapter 4 · grammar point 6' });
@@ -264,7 +265,9 @@ describe('«See the whole ladder» on the drill hubs', () => {
     expect(ids('kala')).toEqual(['tense-aspect', 'frequency', 'time-dates']);
     expect(ids('nombor')).toEqual(['time-dates', 'numbers-quantity']);
     // Warna & Saiz: the four Level 2 pointers (Sam, 9 Dec 2026, Journal 325) on describing ms A2 list the drill.
-    expect(ids('sifat')).toEqual(['describing']);
+    // and the A·B·C pack on comparison ms A1 (Sam, 12 Dec 2026, «Add it to the ladder»).
+    expect(ids('sifat')).toEqual(['comparison', 'describing']);
+    expect(CONCEPTS.find((c) => c.id === 'comparison')!.rungs.ms!.A1).toContain('#/sifat/ms/abc');
     expect(CONCEPTS.find((c) => c.id === 'describing')!.rungs.ms!.A2.filter((p) => p.startsWith('#/sifat/')))
       .toEqual(['#/sifat/ms/warna/2', '#/sifat/ms/saiz/2', '#/sifat/ms/susunan/2', '#/sifat/ms/yang/2']);
     // and the seven Level 1 parts on describing ms A1 (Sam, 11 Dec 2026, HANDOFF backlog item 7)

@@ -216,7 +216,7 @@ const NAMES = {
     ['en', 'nombor', '.nm-part-item', ['time-dates', 'numbers-quantity']],
     ['ja', 'banding/ms', '.banding-part-item', ['comparison']],
     ['ms', 'sambung/ms', '.sambung-part-item', ['linking']],
-    ['en', 'sifat/ms', '.sifat-part-item', ['describing']],
+    ['en', 'sifat/ms', '.sifat-part-item', ['comparison', 'describing']], // comparison: the A·B·C pack (12 Dec 2026)
   ]) {
     await seed(page, freshState(lang));
     await page.waitForSelector('.today');
