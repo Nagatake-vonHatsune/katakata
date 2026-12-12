@@ -1,8 +1,8 @@
-// Lanjutan (#/lanjut): the advanced trainers that come after Level 2 of the concept drills. A hub, then Simpulan Bahasa
+// Lanjutan (#/lanjut): the advanced trainers that come after Level 2 of the concept drills. A hub (Simpulan Bahasa, Imbuhan), then Simpulan Bahasa
 // (#/lanjut/simpulan[/<set>]): seven sets of body-word idioms (src/core/simpulan.ts), each with a card list (the idiom, its
 // meaning, an example sentence and a usage note) and an eight-question round (meaning, pick the idiom, fill the sentence, which
 // body word). Opens at chapter 17 (a teacher's device sees it at once). Practice only: nothing is written (no record, no
-// mistake log, no review schedule).
+// mistake log, no review schedule). Imbuhan (#/lanjut/imbuhan[/<part>]) is in lanjut-imbuhan.ts.
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
@@ -11,6 +11,7 @@ import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { topBar } from './widgets';
+import { renderImbuhan } from './lanjut-imbuhan';
 
 /** Lanjutan opens at chapter 17, the last chapter with new words, after the last Level 2 of the concept drills opens (chapter 16). */
 export const LANJUT_CHAPTER = 17;
@@ -28,6 +29,7 @@ export function renderLanjut(root: HTMLElement, go: (r: string) => void, arg?: s
     if (sub && (SIMPULAN_SETS as string[]).includes(sub)) return renderSet(root, go, sub as SimpulanSet);
     return renderSimpulan(root, go);
   }
+  if (arg === 'imbuhan') return renderImbuhan(root, go, sub);
   return hub(root, go);
 }
 
@@ -49,6 +51,12 @@ function hub(root: HTMLElement, go: (r: string) => void): void {
           { class: 'list-item nm-part-item lanjut-item' + (open ? '' : ' sifat-locked'), type: 'button', 'data-part': 'simpulan', disabled: !open, onclick: () => open && go('lanjut/simpulan') },
           h('span', { class: 'li-title' }, '💬 ', h('span', { lang: 'ms' }, 'Simpulan bahasa'), ' ', h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + LANJUT_CHAPTER)),
           h('span', { class: 'muted small' }, open ? t('lanjut.simpulan.sub') : t('sifat.locked', { n: LANJUT_CHAPTER })),
+        ),
+        h(
+          'button',
+          { class: 'list-item nm-part-item lanjut-item' + (open ? '' : ' sifat-locked'), type: 'button', 'data-part': 'imbuhan', disabled: !open, onclick: () => open && go('lanjut/imbuhan') },
+          h('span', { class: 'li-title' }, '🔧 ', h('span', { lang: 'ms' }, 'Imbuhan'), ' ', h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + LANJUT_CHAPTER)),
+          h('span', { class: 'muted small' }, open ? t('lanjut.imbuhan.sub') : t('sifat.locked', { n: LANJUT_CHAPTER })),
         ),
       ),
       h('p', { class: 'small muted' }, t('lanjut.practice_only')),

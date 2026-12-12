@@ -2,7 +2,9 @@
 // locked (no way in, and a deep link to a set falls back to the hub); a chapter 17 learner (and a teacher's device) gets in;
 // Simpulan Bahasa: the seven sets, a set's cards (idiom, meaning, example, note), a full eight-question round answered right
 // (feedback card each time, the summary 8 / 8, «Next set»), one wrong answer (the right option marked, the literal trap noted),
-// the three interface languages, and that nothing is written to learner data. Phone-size screenshots go to docs/lanjut/ (or
+// the three interface languages, and that nothing is written to learner data. Imbuhan: the twelve parts, each part's card (notes,
+// words or word families, the meN- table), full rounds on meN- (wrong spellings crossed out once answered) and di- (meN- or di-
+// in a sentence), a wrong answer on ter-, and nothing written. Phone-size screenshots go to docs/lanjut/ (or
 // LANJUT_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/lanjut.cjs
 const { chromium, devices } = require('playwright');
@@ -72,6 +74,7 @@ const seededRandom = () => {
   };
 };
 
+const IMB_PARTS = ['ber', 'meN', 'di', 'ter', 'kan', 'i', 'peN', 'an', 'keAn', 'peNan', 'perAn', 'akar'];
 const SETS = ['hati', 'tangan', 'kaki', 'mata', 'mulut', 'kepala', 'lain'];
 const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
 
@@ -98,6 +101,10 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
   await page.goto(BASE + '#/lanjut/simpulan/hati');
   await page.waitForSelector('.screen.lanjut .lanjut-locked');
   assert((await page.locator('.simp-card').count()) === 0, 'chapter 1: a deep link to a set shows the locked hub');
+  assert(await page.locator('.lanjut-item[data-part="imbuhan"]').isDisabled(), 'chapter 1: Imbuhan is locked');
+  await page.goto(BASE + '#/lanjut/imbuhan/meN');
+  await page.waitForSelector('.screen.lanjut .lanjut-locked');
+  assert((await page.locator('.imb-card').count()) === 0, 'chapter 1: a deep link to an affix shows the locked hub');
 
   for (const lang of ['en', 'ja', 'ms']) {
     await seed(page, learnerAt(17, lang));
@@ -155,6 +162,70 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
     if (lang === 'ja') await shot('07-wrong-ja');
 
     assert(JSON.stringify(await readState(page)) === before, `(${lang}): nothing is written to learner data`);
+  }
+
+  // Imbuhan: the parts, every part's card, full rounds on meN- and di-, a wrong answer on ter-
+  for (const lang of ['en', 'ja', 'ms']) {
+    await seed(page, learnerAt(17, lang));
+    await page.waitForSelector('.today');
+    const before = JSON.stringify(await readState(page));
+    await page.goto(BASE + '#/lanjut');
+    await page.waitForSelector('.lanjut-item[data-part="imbuhan"]');
+    await page.locator('.lanjut-item[data-part="imbuhan"]').click();
+    await page.waitForSelector('.imb-part-item');
+    assert((await page.locator('.imb-part-item').count()) === IMB_PARTS.length, `imbuhan (${lang}): ${IMB_PARTS.length} parts`);
+    if (lang === 'en') await shot('10-imbuhan-parts-en', { fullPage: true });
+    for (const p of IMB_PARTS) {
+      await page.goto(BASE + '#/lanjut/imbuhan/' + p);
+      await page.waitForSelector(`.screen.imbuhan[data-imb="${p}"] .imb-card`);
+      const notes = await page.locator('.imb-note').count();
+      const words = await page.locator(p === 'akar' ? '.imb-family' : '.imb-word').count();
+      assert(notes >= 2 && words >= 6, `${p} (${lang}): ${notes} notes, ${words} ${p === 'akar' ? 'families' : 'words'}`);
+      if (p === 'meN') assert((await page.locator('.imb-rules li').count()) === 9, `meN- (${lang}): the sound-change table`);
+      assert(!BANNED.test(await msTexts()), `${p} (${lang}): no retired or Indonesian forms`);
+      if (lang === 'en' && ['meN', 'ter', 'akar'].includes(p)) await shot(`11-imbuhan-${p}-en`, { fullPage: true });
+      if (lang === 'ja' && p === 'di') await shot('11-imbuhan-di-ja', { fullPage: true });
+    }
+
+    for (const p of ['meN', 'di']) {
+      await page.goto(BASE + '#/lanjut/imbuhan/' + p);
+      await page.waitForSelector('.imb-play');
+      await page.locator('.imb-play').first().click();
+      const dirs = new Set();
+      for (let i = 0; i < 8; i++) {
+        await page.waitForSelector('.imb-round .imb-opt:not([disabled])');
+        const dir = await page.locator('.imb-round').getAttribute('data-dir');
+        dirs.add(dir);
+        if (lang === 'en' && p === 'meN' && i < 2) await shot(`12-imbuhan-round-${i + 1}-en`);
+        await page.locator('.imb-opt[data-right="true"]').click();
+        await page.waitForSelector('.nm-feedback .feedback.ok');
+        assert((await page.locator('.nm-feedback .imb-answer').count()) === 1, `${p} round (${lang}) ${i + 1}: the feedback shows the answer card`);
+        if (dir === 'form') {
+          assert((await page.locator('.imb-opt.imb-struck').count()) === 3 && (await page.locator('.imb-not-words').count()) === 1, `${p} round (${lang}) ${i + 1}: the three wrong spellings are crossed out`);
+          if (lang === 'en' && !dirs.has('shot')) {
+            await shot('13-imbuhan-spelling-feedback-en');
+            dirs.add('shot');
+          }
+        }
+        await page.locator('.nm-next').click();
+      }
+      dirs.delete('shot');
+      await page.waitForSelector('.screen.summary.imbuhan');
+      assert((await page.locator('.nm-score').innerText()).includes('8'), `${p} round (${lang}): the summary shows 8 of 8`);
+      assert(dirs.has(p === 'meN' ? 'form' : 'cloze'), `${p} round (${lang}): ${p === 'meN' ? 'spelling' : 'sentence'} questions (${[...dirs].join(', ')})`);
+      assert((await page.locator('.imb-next-part').count()) === 1, `${p} round (${lang}): «Next part» is offered`);
+    }
+
+    await page.goto(BASE + '#/lanjut/imbuhan/ter');
+    await page.waitForSelector('.imb-play');
+    await page.locator('.imb-play').first().click();
+    await page.waitForSelector('.imb-round .imb-opt');
+    await page.locator('.imb-opt[data-right="false"]').first().click();
+    await page.waitForSelector('.nm-feedback .feedback.neutral');
+    assert((await page.locator('.imb-opt.opt-answer').count()) === 1 && (await page.locator('.imb-opt.opt-chosen').count()) === 1, `ter- wrong answer (${lang}): the right option is marked`);
+    if (lang === 'ja') await shot('14-imbuhan-wrong-ja');
+
+    assert(JSON.stringify(await readState(page)) === before, `imbuhan (${lang}): nothing is written to learner data`);
   }
 
   // a meaning question answered with the word-for-word trap says so
