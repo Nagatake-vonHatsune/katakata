@@ -19,6 +19,7 @@ import { renderKala } from './views/kala';
 import { renderBanding } from './views/banding';
 import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
+import { renderSilap } from './views/silap';
 import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { deepLink } from './core/route';
@@ -115,6 +116,8 @@ function render(): void {
       return renderSifat(root, go, arg, sub, extra);
     case 'lanjut':
       return renderLanjut(root, go, arg, sub);
+    case 'silap':
+      return renderSilap(root, go, arg, sub, extra);
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'bacaan':

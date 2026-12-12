@@ -68,7 +68,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -103,6 +103,8 @@ export function resolvePointer(ptr, lang, kk, hs) {
       if (route === 'sambung' && !(arg === 'ms' && (!sub || kk.sambungParts.has(sub)))) return bad(`Sebab & Kalau has no page "${[arg, sub].filter(Boolean).join('/')}" (sambung/ms or sambung/ms/<part>)`);
       // «abc» is the A·B·C comparison pack inside Warna & Saiz (sifat/ms/abc).
       if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub) || (sub === 'abc' && !level2)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms, sifat/ms/<part> or sifat/ms/abc)`);
+      // Jangan Silap! (silap/ms[/<pack>]): the Malay trouble-spot trainers, one pack per slip.
+      if (route === 'silap' && !(arg === 'ms' && (!sub || kk.silapPacks?.has(sub)) && !p.extra)) return bad(`Jangan Silap! has no page "${[arg, sub].filter(Boolean).join('/')}" (silap/ms or silap/ms/<pack>)`);
       return [];
     }
     case 'frame':
