@@ -16,7 +16,7 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [numbers-quantity](#numbers-quantity) | 10 / 3 | 3 / 2 |
 | [comparison](#comparison) | 13 / 3 | 2 / 3 |
 | [place-direction](#place-direction) | 11 / 1 | 4 / 2 |
-| [describing](#describing) | 21 / 1 | 4 / 2 |
+| [describing](#describing) | 25 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
 | [requests-politeness](#requests-politeness) | 19 / 0 | 12 / 1 |
 | [linking](#linking) | 17 / 1 | 7 / 1 |
@@ -24,7 +24,7 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [passive](#passive) | 8 / 1 | 0 / 5 |
 | [mishaps-apology](#mishaps-apology) | 7 / 1 | 5 / 1 |
 | [invitations](#invitations) | 7 / 2 | 5 / 2 |
-| [register](#register) | 3 / 3 | 3 / 2 |
+| [register](#register) | 4 / 3 | 3 / 2 |
 | [greetings-self](#greetings-self) | 6 / 2 | 3 / 3 |
 | [ms-affixes](#ms-affixes) | 11 / 1 | n/a |
 
@@ -119,7 +119,7 @@ Describing people and things · 人や物の描写 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` | `lf:*@3` | **GAP** |
+| ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` | `lf:*@3` | **GAP** |
 | en † | **GAP** | `ep:daily-life/lost_wallet` | `talk:report-problem@2` `fw:problem_place_time` | `talk:describe-process@3` | **GAP** |
 
 - ms B1: ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail)
@@ -227,7 +227,7 @@ Register: spoken and standard, casual and formal · 文体（話し言葉と書�
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c01-g08` | `g:c17-g05..g08` `x17` | **GAP** | **GAP** | **GAP** |
+| ms | `g:c01-g08` `#/silap/ms/ganti` | `g:c17-g05..g08` `x17` | **GAP** | **GAP** | **GAP** |
 | en † | **GAP** | **GAP** | `focus:emails@2` | `focus:emails@3` | `focus:emails@4` |
 
 - ms A1: g:c01-g08 (tidak / tak)

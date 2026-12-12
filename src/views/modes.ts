@@ -96,6 +96,11 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       chapter === 10 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/kali/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
       chapter === 11 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sedang/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
       chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
+      // Jangan Silap! (Malay trouble spots, Sam 12 Dec 2026): pronouns, word order, -nya and ada open at chapter 2; tidak / bukan
+      // and Harganya at 3; the chapter 5 steps (rumah besar saya, yang merah, no word for 'is', ialah, adalah) at 5.
+      chapter === 2 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms'), 'btn btn-wide silap-drill-btn') : null,
+      chapter === 3 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/tidak'), 'btn btn-wide silap-drill-btn') : null,
+      chapter === 5 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/ada'), 'btn btn-wide silap-drill-btn') : null,
       // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
       // Chapter 14 opens Sebab & Kalau Level 2 (sambil, jadi, supaya, walaupun, mula-mula … akhirnya, jika).
