@@ -1,0 +1,188 @@
+{
+  "chapter": 14,
+  "title": {
+    "ms": "Rancangan hari Sabtu",
+    "en": "Saturday's plan",
+    "ja": "土曜日の予定"
+  },
+  "setting": {
+    "en": "Ken and a friend plan Saturday by message.",
+    "ja": "ケンさんと友だちがメッセージで土曜日の予定を立てます。"
+  },
+  "frames": [
+    "ms-c14-f01",
+    "ms-c14-f02",
+    "ms-c14-f03",
+    "ms-c14-f04",
+    "ms-c14-f06"
+  ],
+  "pools": {
+    "friend": [
+      {
+        "ms": "Siti",
+        "en": "Siti",
+        "ja": "シティさん"
+      },
+      {
+        "ms": "Kumar",
+        "en": "Kumar",
+        "ja": "クマールさん"
+      },
+      {
+        "ms": "Farah",
+        "en": "Farah",
+        "ja": "ファラさん"
+      },
+      {
+        "ms": "Hafiz",
+        "en": "Hafiz",
+        "ja": "ハフィズさん"
+      }
+    ],
+    "planb": [
+      {
+        "ms": "kafe",
+        "en": "the café",
+        "ja": "カフェ"
+      },
+      {
+        "ms": "rumah saya",
+        "en": "my place",
+        "ja": "うち"
+      },
+      {
+        "ms": "kedai mamak",
+        "en": "the mamak stall",
+        "ja": "ママックの店"
+      }
+    ],
+    "problem": [
+      {
+        "ms": "lambat",
+        "en": "late",
+        "ja": "遅れ"
+      },
+      {
+        "ms": "tunggu lama",
+        "en": "wait a long time",
+        "ja": "長く待た"
+      },
+      {
+        "ms": "penat",
+        "en": "tired",
+        "ja": "疲れ"
+      }
+    ],
+    "busy": [
+      {
+        "ms": "bekerja",
+        "en": "working",
+        "ja": "仕事"
+      },
+      {
+        "ms": "ada mesyuarat",
+        "en": "in a meeting",
+        "ja": "会議"
+      },
+      {
+        "ms": "perlu hantar anak ke sekolah",
+        "en": "taking my child to school",
+        "ja": "子どもを学校に送る用事"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{friend}",
+      "ms": "Jom main badminton hari Sabtu!",
+      "en": "Let's play badminton on Saturday!",
+      "ja": "土曜日にバドミントンしよう！"
+    },
+    {
+      "who": "Ken",
+      "ms": "Boleh. Kalau hujan, kita makan di {planb} sahaja.",
+      "en": "OK. If it rains, we'll just eat at {planb}.",
+      "ja": "いいよ。雨なら{planb}で食べるだけにしよう。"
+    },
+    {
+      "who": "{friend}",
+      "ms": "Baiklah. Kita bertolak awal supaya kita tidak {problem}.",
+      "en": "All right. Let's set off early so that we don't get {problem}.",
+      "ja": "わかった。{problem}ないように早めに出発しよう。"
+    },
+    {
+      "who": "Ken",
+      "ms": "Saya tidak boleh datang pukul lapan kerana saya {busy}.",
+      "en": "I can't come at eight because I'm {busy}.",
+      "ja": "8時は{busy}があるから行けないんだ。"
+    },
+    {
+      "who": "{friend}",
+      "ms": "Jangan risau. Mula-mula kita main badminton, kemudian kita makan, akhirnya kita balik.",
+      "en": "Don't worry. First we play badminton, then we eat, and finally we go home.",
+      "ja": "大丈夫。まずバドミントンして、それから食べて、最後に帰ろう。"
+    },
+    {
+      "who": "Ken",
+      "ms": "Walaupun hujan, saya mahu jumpa awak!",
+      "en": "Even if it rains, I want to see you!",
+      "ja": "雨でも会いたいな！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kalau hujan, mereka makan di mana?",
+        "en": "If it rains, where will they eat?",
+        "ja": "雨なら、二人はどこで食べますか。"
+      },
+      "slot": "planb"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenapa Ken tidak boleh datang pukul lapan? Sebab dia ...",
+        "en": "Why can't Ken come at eight? Because he is ...",
+        "ja": "ケンさんはどうして8時に行けませんか。理由は…"
+      },
+      "slot": "busy"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mereka bertolak awal supaya tidak {problem}.",
+        "en": "They set off early so that they don't get {problem}.",
+        "ja": "二人は{problem}ないように早めに出発します。"
+      },
+      "slot": "problem"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mula-mula mereka buat apa?",
+        "en": "What do they do first?",
+        "ja": "二人はまず何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "main badminton",
+          "en": "play badminton",
+          "ja": "バドミントン"
+        },
+        {
+          "ms": "makan",
+          "en": "eat",
+          "ja": "食べる"
+        },
+        {
+          "ms": "balik",
+          "en": "go home",
+          "ja": "帰る"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

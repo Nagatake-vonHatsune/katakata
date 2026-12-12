@@ -1,0 +1,186 @@
+{
+  "chapter": 9,
+  "title": {
+    "ms": "Rumah terbuka Hari Raya",
+    "en": "A Hari Raya open house",
+    "ja": "ハリラヤのオープンハウス"
+  },
+  "setting": {
+    "en": "Ken goes to a Hari Raya open house.",
+    "ja": "ケンさんがハリラヤのオープンハウスに行きます。"
+  },
+  "frames": [
+    "ms-c09-f01",
+    "ms-c09-f02",
+    "ms-c09-f03",
+    "ms-c09-f06"
+  ],
+  "pools": {
+    "host": [
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Aini",
+        "en": "Mrs Aini",
+        "ja": "アイニさん"
+      },
+      {
+        "ms": "Encik Hafiz",
+        "en": "Mr Hafiz",
+        "ja": "ハフィズさん"
+      },
+      {
+        "ms": "Puan Farah",
+        "en": "Mrs Farah",
+        "ja": "ファラさん"
+      }
+    ],
+    "dish": [
+      {
+        "ms": "rendang",
+        "en": "rendang",
+        "ja": "ルンダン"
+      },
+      {
+        "ms": "ketupat",
+        "en": "ketupat",
+        "ja": "クトゥパッ"
+      },
+      {
+        "ms": "sup ayam",
+        "en": "chicken soup",
+        "ja": "チキンスープ"
+      }
+    ],
+    "cook": [
+      {
+        "ms": "Mak cik Siti",
+        "en": "Auntie Siti",
+        "ja": "シティおばさん"
+      },
+      {
+        "ms": "Cik Nora",
+        "en": "Miss Nora",
+        "ja": "ノラさん"
+      },
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Abang Ali",
+        "en": "Brother Ali",
+        "ja": "アリさん"
+      }
+    ],
+    "where": [
+      {
+        "ms": "pasar",
+        "en": "the market",
+        "ja": "市場"
+      },
+      {
+        "ms": "gerai",
+        "en": "a stall",
+        "ja": "屋台"
+      },
+      {
+        "ms": "kedai",
+        "en": "a shop",
+        "ja": "お店"
+      },
+      {
+        "ms": "hotel",
+        "en": "a hotel",
+        "ja": "ホテル"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Hari ini Hari Raya. Ada rumah terbuka di rumah {host}.",
+      "en": "Today is Hari Raya. There is an open house at {host}'s home.",
+      "ja": "今日はハリラヤです。{host}の家でオープンハウスがあります。"
+    },
+    {
+      "ms": "Ken dijemput oleh {host}. Dia bawa buah tangan, sekotak kuih.",
+      "en": "Ken was invited by {host}. He brings a gift, a box of kuih.",
+      "ja": "ケンさんは{host}に招かれました。おみやげにお菓子を1箱持っていきます。"
+    },
+    {
+      "ms": "{dish} dimasak oleh {cook}. Sangat sedap!",
+      "en": "The {dish} was cooked by {cook}. It's very tasty!",
+      "ja": "{dish}は{cook}が作りました。とてもおいしいです！"
+    },
+    {
+      "ms": "Kek itu dibeli di {where}.",
+      "en": "The cake was bought at {where}.",
+      "ja": "そのケーキは{where}で買ったものです。"
+    },
+    {
+      "ms": "Pada pukul sembilan malam, semua {dish} sudah dimakan!",
+      "en": "At nine at night, all the {dish} has been eaten!",
+      "ja": "夜9時には、{dish}はもう全部食べられていました！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "{dish} dimasak oleh siapa?",
+        "en": "Who cooked the {dish}?",
+        "ja": "{dish}はだれが作りましたか。"
+      },
+      "slot": "cook"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kek itu dibeli di mana?",
+        "en": "Where was the cake bought?",
+        "ja": "ケーキはどこで買いましたか。"
+      },
+      "slot": "where"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ken dijemput oleh {host}.",
+        "en": "Ken was invited by {host}.",
+        "ja": "ケンさんは{host}に招かれました。"
+      },
+      "slot": "host"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apa yang dibawa oleh Ken?",
+        "en": "What did Ken bring?",
+        "ja": "ケンさんは何を持っていきましたか。"
+      },
+      "options": [
+        {
+          "ms": "sekotak kuih",
+          "en": "a box of kuih",
+          "ja": "お菓子1箱"
+        },
+        {
+          "ms": "sebiji kek",
+          "en": "a cake",
+          "ja": "ケーキ1個"
+        },
+        {
+          "ms": "sebotol air",
+          "en": "a bottle of water",
+          "ja": "水1本"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending"
+}

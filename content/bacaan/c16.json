@@ -1,0 +1,170 @@
+{
+  "chapter": 16,
+  "title": {
+    "ms": "Pagi yang malang",
+    "en": "A bad morning",
+    "ja": "ついていない朝"
+  },
+  "setting": {
+    "en": "Hiro has a morning full of small accidents.",
+    "ja": "ひろさんの朝は、うっかりの連続です。"
+  },
+  "frames": [
+    "ms-c16-f01",
+    "ms-c16-f02",
+    "ms-c16-f03"
+  ],
+  "pools": {
+    "miss": [
+      {
+        "ms": "bas",
+        "en": "the bus",
+        "ja": "バス"
+      },
+      {
+        "ms": "kereta api",
+        "en": "the train",
+        "ja": "電車"
+      },
+      {
+        "ms": "mesyuarat pagi",
+        "en": "the morning meeting",
+        "ja": "朝の会議"
+      }
+    ],
+    "spill": [
+      {
+        "ms": "meja",
+        "en": "the table",
+        "ja": "机"
+      },
+      {
+        "ms": "lantai",
+        "en": "the floor",
+        "ja": "床"
+      },
+      {
+        "ms": "fail",
+        "en": "a file",
+        "ja": "ファイル"
+      },
+      {
+        "ms": "kerusi",
+        "en": "the chair",
+        "ja": "いす"
+      }
+    ],
+    "left": [
+      {
+        "ms": "telefon",
+        "en": "phone",
+        "ja": "電話"
+      },
+      {
+        "ms": "dompet",
+        "en": "wallet",
+        "ja": "財布"
+      },
+      {
+        "ms": "kunci",
+        "en": "keys",
+        "ja": "かぎ"
+      },
+      {
+        "ms": "payung",
+        "en": "umbrella",
+        "ja": "かさ"
+      }
+    ],
+    "where": [
+      {
+        "ms": "rumah",
+        "en": "home",
+        "ja": "家"
+      },
+      {
+        "ms": "kafe",
+        "en": "the café",
+        "ja": "カフェ"
+      },
+      {
+        "ms": "kereta",
+        "en": "the car",
+        "ja": "車"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Pagi ini Hiro tertidur dan bangun lambat.",
+      "en": "This morning Hiro overslept and got up late.",
+      "ja": "今朝、ひろさんは寝過ごして、起きるのが遅くなりました。"
+    },
+    {
+      "ms": "Dia terlepas {miss}.",
+      "en": "He missed {miss}.",
+      "ja": "{miss}に乗り遅れました。"
+    },
+    {
+      "ms": "Di pejabat, kopi dia tertumpah di {spill}.",
+      "en": "At the office, his coffee spilled on {spill}.",
+      "ja": "会社でコーヒーが{spill}にこぼれました。"
+    },
+    {
+      "ms": "Kemudian dia tertinggal {left} di {where}.",
+      "en": "Then he left his {left} at {where}.",
+      "ja": "それから、{left}を{where}に置き忘れました。"
+    },
+    {
+      "who": "Hiro",
+      "ms": "Maaf, saya terlupa!",
+      "en": "Sorry, I forgot!",
+      "ja": "すみません、うっかりしていました！"
+    },
+    {
+      "who": "Rina",
+      "ms": "Tidak apa-apa. Esok ada hari baru!",
+      "en": "That's all right. Tomorrow is a new day!",
+      "ja": "大丈夫ですよ。明日は新しい一日です！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hiro terlepas apa?",
+        "en": "What did Hiro miss?",
+        "ja": "ひろさんは何に乗り遅れましたか。"
+      },
+      "slot": "miss"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kopi tertumpah di mana?",
+        "en": "Where did the coffee spill?",
+        "ja": "コーヒーはどこにこぼれましたか。"
+      },
+      "slot": "spill"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hiro tertinggal apa?",
+        "en": "What did Hiro leave behind?",
+        "ja": "ひろさんは何を置き忘れましたか。"
+      },
+      "slot": "left"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dia tertinggal {left} di {where}.",
+        "en": "He left his {left} at {where}.",
+        "ja": "{left}を{where}に置き忘れました。"
+      },
+      "slot": "where"
+    }
+  ],
+  "ja_review": "pending"
+}

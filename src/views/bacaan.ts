@@ -1,0 +1,151 @@
+/**
+ * Bacaan: the chapter's reading passage (Sam, 12 Dec 2026). A few sentences built from that chapter's words and frames,
+ * with details that change on every visit, read three ways: 📖 read it (meanings on tap), 🎧 listen with the text hidden,
+ * 🗣️ read it aloud and compare with the voice. Questions below check the meanings. Practice only: nothing is saved and the
+ * review schedule doesn't change. The passages live in content/bacaan/cNN.json (src/core/bacaan.ts has the format).
+ */
+import { getLang, t } from '../core/i18n';
+import { build, passageFor, seeded, type ShownLine, type ShownPassage } from '../core/bacaan';
+import { speak, stopSpeech } from '../core/tts';
+import { button, h, mount } from '../core/ui';
+import { topBar } from './widgets';
+
+type Mode = 'read' | 'listen';
+
+interface View {
+  chapter: number;
+  seed: number;
+  mode: Mode;
+  meanings: boolean;
+  textShown: boolean;
+  picked: Array<number | null>;
+}
+
+const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
+
+/** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row). */
+function meaning(l: ShownLine): string {
+  const ui = getLang();
+  return ui === 'ja' ? l.ja : ui === 'en' ? l.en : '';
+}
+
+/** A line as one string for the voice, with the speaker's name first. */
+const spoken = (l: ShownLine): string => (l.who ? `${l.who}: ${l.ms}` : l.ms);
+
+export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: string): void {
+  stopSpeech();
+  const chapter = Number(arg);
+  const p = passageFor(chapter);
+  if (!p) return go('sedia');
+  const v: View = { chapter, seed: newSeed(), mode: 'read', meanings: false, textShown: false, picked: [] };
+  draw(root, go, v);
+}
+
+function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
+  const p = passageFor(v.chapter)!;
+  const shown = build(p, seeded(v.seed));
+  if (v.picked.length !== shown.questions.length) v.picked = shown.questions.map(() => null);
+  const ui = getLang();
+  const redraw = (): void => draw(root, go, v);
+  const all = shown.lines.map(spoken).join(' ');
+  const tab = (m: Mode, label: string): HTMLElement =>
+    h(
+      'button',
+      { class: 'btn btn-small bacaan-tab' + (v.mode === m ? ' btn-primary' : ' btn-ghost'), type: 'button', 'aria-pressed': String(v.mode === m), 'data-mode': m, onclick: () => ((v.mode = m), (v.textShown = false), stopSpeech(), redraw()) },
+      label,
+    );
+  const textVisible = v.mode === 'read' || v.textShown;
+  mount(
+    root,
+    h(
+      'div',
+      { class: 'screen bacaan', 'data-chapter': String(v.chapter), 'data-mode': v.mode },
+      topBar('📖 ' + t('bacaan.title'), () => (stopSpeech(), go(`sedia/${v.chapter}`))),
+      h('h2', { lang: 'ms' }, shown.title.ms),
+      ui === 'ms' ? null : h('p', { class: 'muted' }, ui === 'ja' ? shown.title.ja : shown.title.en),
+      h('p', { class: 'muted small' }, ui === 'ja' ? shown.setting.ja : shown.setting.en),
+      h('div', { class: 'row bacaan-tabs', role: 'group', 'aria-label': t('bacaan.title') }, tab('read', '📖 ' + t('bacaan.read')), tab('listen', '🎧 ' + t('bacaan.listen'))),
+      h('p', { class: 'small bacaan-tip' }, v.mode === 'read' ? t('bacaan.tip_read') : t('bacaan.tip_listen')),
+      h(
+        'section',
+        { class: 'card-box bacaan-passage' },
+        h(
+          'div',
+          { class: 'row' },
+          button('🔊 ' + t('bacaan.play_all'), () => void speak(all), 'btn btn-small bacaan-play'),
+          button('🐢 ' + t('bacaan.play_slow'), () => void speak(all, { slow: true }), 'btn btn-small btn-ghost bacaan-slow'),
+          v.mode === 'listen'
+            ? button((v.textShown ? '🙈 ' : '👁 ') + t(v.textShown ? 'bacaan.hide_text' : 'bacaan.show_text'), () => ((v.textShown = !v.textShown), redraw()), 'btn btn-small btn-ghost bacaan-reveal')
+            : ui === 'ms'
+              ? null
+              : button(t(v.meanings ? 'bacaan.hide_meanings' : 'bacaan.show_meanings'), () => ((v.meanings = !v.meanings), redraw()), 'btn btn-small btn-ghost bacaan-meanings'),
+        ),
+        textVisible ? passageText(shown, v.meanings || v.mode === 'listen') : h('p', { class: 'muted bacaan-hidden' }, t('bacaan.hidden')),
+      ),
+      questionsSection(shown, v, redraw),
+      h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
+      h('p', { class: 'muted small' }, t('bacaan.practice_only'), ui === 'ja' && p.ja_review === 'pending' ? ' ' + t('guru.ja_draft') : ''),
+    ),
+  );
+}
+
+/** The passage, one line each with its own 🔊; the meaning sits under each line when shown. */
+function passageText(shown: ShownPassage, withMeaning: boolean): HTMLElement {
+  return h(
+    'ol',
+    { class: 'bacaan-lines' },
+    shown.lines.map((l) => {
+      const m = withMeaning ? meaning(l) : '';
+      return h(
+        'li',
+        { class: 'bacaan-line' },
+        h('button', { class: 'icon-btn bacaan-line-play', type: 'button', 'aria-label': t('bacaan.play_line'), onclick: () => void speak(l.ms) }, '🔊'),
+        h('span', null, l.who ? h('b', { lang: 'ms' }, l.who + ': ') : null, h('span', { lang: 'ms', class: 'bacaan-ms' }, l.ms), m ? h('br') : null, m ? h('span', { class: 'muted small bacaan-meaning' }, m) : null),
+      );
+    }),
+  );
+}
+
+/** A question or option label: the Malay, with its meaning in the interface language (Malay interface: Malay only). */
+function label(l: ShownLine): HTMLElement {
+  const m = meaning(l);
+  if (!l.ms) return h('span', null, m || l.en);
+  return h('span', null, h('span', { lang: 'ms' }, l.ms), m ? h('span', { class: 'muted small' }, ' · ' + m) : null);
+}
+
+function questionsSection(shown: ShownPassage, v: View, redraw: () => void): HTMLElement {
+  const done = v.picked.filter((x) => x !== null).length;
+  const right = shown.questions.filter((q, i) => v.picked[i] === q.answer).length;
+  return h(
+    'section',
+    { class: 'card-box bacaan-questions' },
+    h('h3', null, t('bacaan.questions')),
+    h(
+      'ol',
+      { class: 'bacaan-qlist' },
+      shown.questions.map((q, i) => {
+        const pickedNow = v.picked[i];
+        const opts: ShownLine[] = q.kind === 'truefalse' ? [{ ms: t('bacaan.true'), en: '', ja: '' }, { ms: t('bacaan.false'), en: '', ja: '' }] : q.options;
+        return h(
+          'li',
+          { class: 'bacaan-q', 'data-kind': q.kind, 'data-answer': String(q.answer) },
+          h('p', null, q.kind === 'truefalse' ? h('span', { class: 'muted small' }, t('bacaan.tf_lead') + ' ') : null, label(q.q)),
+          h(
+            'div',
+            { class: 'row bacaan-options' },
+            opts.map((o, j) => {
+              const state = pickedNow === null ? '' : j === q.answer ? ' correct' : j === pickedNow ? ' wrong' : '';
+              return h(
+                'button',
+                { class: 'btn btn-small bacaan-option' + state, type: 'button', disabled: pickedNow !== null, 'data-i': String(j), onclick: () => ((v.picked[i] = j), redraw()) },
+                q.kind === 'truefalse' ? o.ms : label(o),
+              );
+            }),
+          ),
+          pickedNow === null ? null : h('p', { class: 'small bacaan-feedback', role: 'status' }, pickedNow === q.answer ? '✅ ' + t('bacaan.right') : '↩️ ' + t('bacaan.wrong')),
+        );
+      }),
+    ),
+    done === shown.questions.length ? h('p', { class: 'bacaan-score', role: 'status' }, t('bacaan.score', { a: right, b: shown.questions.length })) : null,
+  );
+}

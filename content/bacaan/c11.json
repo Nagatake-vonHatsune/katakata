@@ -1,0 +1,192 @@
+{
+  "chapter": 11,
+  "title": {
+    "ms": "Di pejabat",
+    "en": "At the office",
+    "ja": "オフィスで"
+  },
+  "setting": {
+    "en": "Aini's manager asks about her work.",
+    "ja": "アイニさんの上司が仕事についてたずねます。"
+  },
+  "frames": [
+    "ms-c11-f01",
+    "ms-c11-f03",
+    "ms-c11-f04",
+    "ms-c11-f05",
+    "ms-c11-f06"
+  ],
+  "pools": {
+    "boss": [
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Encik Lim",
+        "en": "Mr Lim",
+        "ja": "リムさん"
+      }
+    ],
+    "doc": [
+      {
+        "ms": "emel",
+        "en": "an email",
+        "ja": "メール"
+      },
+      {
+        "ms": "draf",
+        "en": "a draft",
+        "ja": "下書き"
+      },
+      {
+        "ms": "slaid",
+        "en": "the slides",
+        "ja": "スライド"
+      },
+      {
+        "ms": "surat",
+        "en": "a letter",
+        "ja": "手紙"
+      }
+    ],
+    "time": [
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3時"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4時"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5時"
+      }
+    ],
+    "sender": [
+      {
+        "ms": "Kenji",
+        "en": "Kenji",
+        "ja": "健二さん"
+      },
+      {
+        "ms": "Hiro",
+        "en": "Hiro",
+        "ja": "ひろさん"
+      },
+      {
+        "ms": "Mei Ling",
+        "en": "Mei Ling",
+        "ja": "メイリンさん"
+      },
+      {
+        "ms": "Kumar",
+        "en": "Kumar",
+        "ja": "クマールさん"
+      }
+    ],
+    "plan": [
+      {
+        "ms": "memasak",
+        "en": "to cook",
+        "ja": "料理をし"
+      },
+      {
+        "ms": "mendaki bukit",
+        "en": "to hike up a hill",
+        "ja": "山登りをし"
+      },
+      {
+        "ms": "membaca buku",
+        "en": "to read a book",
+        "ja": "本を読み"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{boss}",
+      "ms": "Aini, awak sedang menulis apa?",
+      "en": "Aini, what are you writing?",
+      "ja": "アイニさん、何を書いていますか。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Saya sedang menulis {doc} untuk mesyuarat esok.",
+      "en": "I'm writing {doc} for tomorrow's meeting.",
+      "ja": "明日の会議の{doc}を書いています。"
+    },
+    {
+      "who": "{boss}",
+      "ms": "Bagus. Tolong semak {doc} itu sebelum pukul {time}.",
+      "en": "Good. Please check {doc} before {time}.",
+      "ja": "いいですね。{time}までに{doc}をチェックしてください。"
+    },
+    {
+      "who": "Aini",
+      "ms": "Baik. Siapa yang menghantar fail ini?",
+      "en": "All right. Who sent this file?",
+      "ja": "わかりました。このファイルはだれが送りましたか。"
+    },
+    {
+      "who": "{boss}",
+      "ms": "{sender} menghantar fail itu pagi tadi.",
+      "en": "{sender} sent that file this morning.",
+      "ja": "{sender}が今朝送りました。"
+    },
+    {
+      "ms": "Hujung minggu ini Aini mahu {plan}.",
+      "en": "This weekend Aini wants {plan}.",
+      "ja": "今週末、アイニさんは{plan}たいです。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Aini sedang menulis apa?",
+        "en": "What is Aini writing?",
+        "ja": "アイニさんは何を書いていますか。"
+      },
+      "slot": "doc"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siapa yang menghantar fail itu?",
+        "en": "Who sent that file?",
+        "ja": "だれがファイルを送りましたか。"
+      },
+      "slot": "sender"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Aini semak {doc} itu sebelum pukul berapa?",
+        "en": "Aini checks {doc} before what time?",
+        "ja": "アイニさんは何時までに{doc}をチェックしますか。"
+      },
+      "slot": "time"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Hujung minggu ini Aini mahu {plan}.",
+        "en": "This weekend Aini wants {plan}.",
+        "ja": "今週末、アイニさんは{plan}たいです。"
+      },
+      "slot": "plan"
+    }
+  ],
+  "ja_review": "pending"
+}

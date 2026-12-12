@@ -1,0 +1,163 @@
+{
+  "chapter": 1,
+  "title": {
+    "ms": "Jumpa di pejabat",
+    "en": "Meeting at the office",
+    "ja": "会社であいさつ"
+  },
+  "setting": {
+    "en": "Yuki meets a colleague and says goodbye.",
+    "ja": "ユキさんが同僚に会い、あいさつして別れます。"
+  },
+  "frames": [
+    "ms-c01-f01",
+    "ms-c01-f02",
+    "ms-c01-f03",
+    "ms-c01-f05"
+  ],
+  "pools": {
+    "greet": [
+      {
+        "ms": "Selamat pagi",
+        "en": "Good morning",
+        "ja": "おはようございます"
+      },
+      {
+        "ms": "Selamat tengah hari",
+        "en": "Good afternoon",
+        "ja": "こんにちは（お昼）"
+      },
+      {
+        "ms": "Selamat petang",
+        "en": "Good afternoon (late)",
+        "ja": "こんにちは（夕方）"
+      },
+      {
+        "ms": "Selamat malam",
+        "en": "Good evening",
+        "ja": "こんばんは"
+      }
+    ],
+    "person": [
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Aini",
+        "en": "Mrs Aini",
+        "ja": "アイニさん"
+      },
+      {
+        "ms": "Cik Siti",
+        "en": "Miss Siti",
+        "ja": "シティさん"
+      },
+      {
+        "ms": "Encik Kumar",
+        "en": "Mr Kumar",
+        "ja": "クマールさん"
+      },
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      }
+    ],
+    "when": [
+      {
+        "ms": "esok",
+        "en": "tomorrow",
+        "ja": "明日"
+      },
+      {
+        "ms": "nanti",
+        "en": "later",
+        "ja": "また後で"
+      },
+      {
+        "ms": "lagi",
+        "en": "again",
+        "ja": "また"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Yuki",
+      "ms": "{greet}, {person}.",
+      "en": "{greet}, {person}.",
+      "ja": "{greet}、{person}。"
+    },
+    {
+      "who": "{person}",
+      "ms": "{greet}, Yuki. Apa khabar?",
+      "en": "{greet}, Yuki. How are you?",
+      "ja": "{greet}、ユキさん。お元気ですか。"
+    },
+    {
+      "who": "Yuki",
+      "ms": "Khabar baik, terima kasih.",
+      "en": "I'm fine, thank you.",
+      "ja": "元気です、ありがとうございます。"
+    },
+    {
+      "who": "{person}",
+      "ms": "Saya pun baik, terima kasih.",
+      "en": "I'm fine too, thank you.",
+      "ja": "私も元気です、ありがとうございます。"
+    },
+    {
+      "who": "Yuki",
+      "ms": "Maaf, saya minta diri dulu. Jumpa {when}!",
+      "en": "Sorry, I must be going. See you {when}!",
+      "ja": "すみません、お先に失礼します。{when}会いましょう！"
+    },
+    {
+      "who": "{person}",
+      "ms": "Ya, jumpa {when}. Jaga diri!",
+      "en": "Yes, see you {when}. Take care!",
+      "ja": "はい、{when}会いましょう。気をつけて！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "Which greeting do they use?",
+        "ja": "二人はどのあいさつを使いますか。"
+      },
+      "slot": "greet"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "Who does Yuki meet?",
+        "ja": "ユキさんはだれに会いますか。"
+      },
+      "slot": "person"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "When will they meet again?",
+        "ja": "次はいつ会いますか。"
+      },
+      "slot": "when"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Yuki jumpa {person}.",
+        "en": "Yuki meets {person}.",
+        "ja": "ユキさんは{person}に会います。"
+      },
+      "slot": "person"
+    }
+  ],
+  "ja_review": "pending"
+}
