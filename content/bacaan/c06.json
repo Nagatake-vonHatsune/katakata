@@ -119,7 +119,61 @@
         "ja": "{place.2}のコンドミニアムは小さすぎます。"
       },
       "slot": "place.2"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kondo yang mana sangat bising?",
+        "en": "Which condo is very noisy?",
+        "ja": "とてもうるさいのはどのコンドミニアムですか。"
+      },
+      "slot": "place.0"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kondo di {place.1} bersih dan sunyi.",
+        "en": "The condo in {place.1} is clean and quiet.",
+        "ja": "{place.1}のコンドミニアムはきれいで静かです。"
+      },
+      "slot": "place.1"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kondo di {place.0} lebih mahal.",
+        "en": "The condo in {place.0} is more expensive.",
+        "ja": "{place.0}のコンドミニアムのほうが高いです。"
+      },
+      "slot": "place.0"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Ada berapa kondo?",
+        "en": "How many condos are there?",
+        "ja": "コンドミニアムはいくつありますか。"
+      },
+      "options": [
+        {
+          "ms": "Tiga.",
+          "en": "Three.",
+          "ja": "三つ。"
+        },
+        {
+          "ms": "Dua.",
+          "en": "Two.",
+          "ja": "二つ。"
+        },
+        {
+          "ms": "Empat.",
+          "en": "Four.",
+          "ja": "四つ。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

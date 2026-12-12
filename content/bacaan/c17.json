@@ -158,7 +158,61 @@
         "ja": "{guest}はだれを誘いたいですか。"
       },
       "slot": "plus"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hari apa {guest} tidak lapang?",
+        "en": "Which day is {guest} not free?",
+        "ja": "{guest}さんは何曜日が空いていませんか。"
+      },
+      "slot": "day.0"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Makan malam pukul {time}.",
+        "en": "Dinner is at {time}.",
+        "ja": "夕食は{time}時です。"
+      },
+      "slot": "time"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{guest} mahu ajak {plus}.",
+        "en": "{guest} wants to bring {plus}.",
+        "ja": "{guest}さんは{plus}を連れて行きたいです。"
+      },
+      "slot": "plus"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Makan malam di rumah siapa?",
+        "en": "Whose house is the dinner at?",
+        "ja": "夕食は誰の家ですか。"
+      },
+      "options": [
+        {
+          "ms": "Rumah Aini.",
+          "en": "Aini's house.",
+          "ja": "アイニさんの家。"
+        },
+        {
+          "ms": "Rumah kawan Aini.",
+          "en": "Aini's friend's house.",
+          "ja": "アイニさんの友だちの家。"
+        },
+        {
+          "ms": "Di kafe.",
+          "en": "At a café.",
+          "ja": "カフェ。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

@@ -209,7 +209,35 @@
         "ja": "{next}のとなりに{dest}があります。"
       },
       "slot": "next"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hiro belok di mana?",
+        "en": "Where does Hiro turn?",
+        "ja": "ヒロさんはどこで曲がりますか。"
+      },
+      "slot": "mark"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kalau naik teksi, lebih kurang berapa minit?",
+        "en": "By taxi, about how many minutes?",
+        "ja": "タクシーなら何分くらいですか。"
+      },
+      "slot": "min"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Lebih kurang {dist} meter dari sini.",
+        "en": "It's about {dist} metres from here.",
+        "ja": "ここから{dist}メートルくらいです。"
+      },
+      "slot": "dist"
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

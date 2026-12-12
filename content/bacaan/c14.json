@@ -182,7 +182,61 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kalau hujan, mereka makan di {planb}.",
+        "en": "If it rains, they will eat at {planb}.",
+        "ja": "雨なら、{planb}で食べます。"
+      },
+      "slot": "planb"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mereka bertolak awal supaya tidak ...",
+        "en": "They set off early so that they are not ...",
+        "ja": "二人は…ないように早く出発します。"
+      },
+      "slot": "problem"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ken tidak boleh datang pukul lapan kerana dia {busy}.",
+        "en": "Ken can't come at eight because he {busy}.",
+        "ja": "ケンさんは{busy}ので8時に来られません。"
+      },
+      "slot": "busy"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bila mereka main badminton?",
+        "en": "When do they play badminton?",
+        "ja": "二人はいつバドミントンをしますか。"
+      },
+      "options": [
+        {
+          "ms": "Hari Sabtu.",
+          "en": "On Saturday.",
+          "ja": "土曜日。"
+        },
+        {
+          "ms": "Hari Ahad.",
+          "en": "On Sunday.",
+          "ja": "日曜日。"
+        },
+        {
+          "ms": "Hari Isnin.",
+          "en": "On Monday.",
+          "ja": "月曜日。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 4
 }

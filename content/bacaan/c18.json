@@ -204,7 +204,96 @@
         "ja": "えみさんの財布は何色ですか。"
       },
       "slot": "colour"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Setiap pagi Emi bertolak pukul {start}.",
+        "en": "Every morning Emi sets off at {start}.",
+        "ja": "エミさんは毎朝{start}時に出発します。"
+      },
+      "slot": "start"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Emi tangguhkan makan malam dengan {friend}.",
+        "en": "Emi postpones dinner with {friend}.",
+        "ja": "エミさんは{friend}さんとの夕食を延期します。"
+      },
+      "slot": "friend"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dompet Emi berwarna {colour}.",
+        "en": "Emi's wallet is {colour}.",
+        "ja": "エミさんの財布は{colour}色です。"
+      },
+      "slot": "colour"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dompet itu ada apa?",
+        "en": "What does the wallet have?",
+        "ja": "その財布には何がありますか。"
+      },
+      "slot": "feature"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Hari apa Emi tertinggal dompet?",
+        "en": "Which day did Emi leave her wallet behind?",
+        "ja": "エミさんは何曜日に財布を忘れましたか。"
+      },
+      "options": [
+        {
+          "ms": "Hari Rabu.",
+          "en": "On Wednesday.",
+          "ja": "水曜日。"
+        },
+        {
+          "ms": "Hari Isnin.",
+          "en": "On Monday.",
+          "ja": "月曜日。"
+        },
+        {
+          "ms": "Hari Selasa.",
+          "en": "On Tuesday.",
+          "ja": "火曜日。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Emi tangguhkan makan malam ke hari apa?",
+        "en": "To which day does Emi postpone dinner?",
+        "ja": "エミさんは夕食を何曜日に延期しますか。"
+      },
+      "options": [
+        {
+          "ms": "Hari Ahad.",
+          "en": "To Sunday.",
+          "ja": "日曜日。"
+        },
+        {
+          "ms": "Hari Sabtu.",
+          "en": "To Saturday.",
+          "ja": "土曜日。"
+        },
+        {
+          "ms": "Hari Isnin.",
+          "en": "To Monday.",
+          "ja": "月曜日。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 5
 }

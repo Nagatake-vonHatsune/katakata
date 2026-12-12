@@ -199,7 +199,56 @@
         "ja": "おつりは{change}センです。"
       },
       "slot": "change"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Emi beli {fruit}.",
+        "en": "Emi buys {fruit}.",
+        "ja": "エミさんは{fruit}を買います。"
+      },
+      "slot": "fruit"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Satu kilo {price} ringgit.",
+        "en": "One kilo is {price} ringgit.",
+        "ja": "1キロ{price}リンギットです。"
+      },
+      "slot": "price"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa baki?",
+        "en": "How much is the change?",
+        "ja": "おつりはいくらですか。"
+      },
+      "slot": "change"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Ada diskaun?",
+        "en": "Is there a discount?",
+        "ja": "割引はありますか。"
+      },
+      "options": [
+        {
+          "ms": "Ada.",
+          "en": "Yes, there is.",
+          "ja": "あります。"
+        },
+        {
+          "ms": "Tidak ada.",
+          "en": "No, there isn't.",
+          "ja": "ありません。"
+        }
+      ],
+      "answer": 0
     }
   ],
-  "ja_review": "pending"
+  "ja_review": "pending",
+  "ask": 5
 }
