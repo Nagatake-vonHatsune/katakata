@@ -183,7 +183,9 @@ async function answer(page, wrong = false) {
       assert(new Set(seen).size === 5, `${p} ${id}: five different sentences`);
       if (p === 'tidak' && id === 'a') {
         await shot('08-summary');
-        // A repeat run shares no sentence with the run before.
+        // A repeat run shares no sentence with the run before (through the pack, as the round leaves the address unchanged).
+        await page.goto(BASE + `#/silap/ms/${p}`);
+        await page.waitForSelector('.silap-step-item');
         await page.goto(BASE + `#/silap/ms/${p}/${id}`);
         await page.waitForSelector('.silap-play');
         await page.locator('.silap-play').click();
