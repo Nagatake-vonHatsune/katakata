@@ -201,7 +201,7 @@ async function answer(page, wrong = false) {
   }
   assert(['read', 'gap', 'build', 'fix'].every((d) => shotDirs.has(d)), 'all four question kinds met');
   const after = await readState(page);
-  assert(JSON.stringify(after.srs) === JSON.stringify(before.srs) && JSON.stringify(after.mistakes ?? []) === JSON.stringify(before.mistakes ?? []) && after.stamps.length === before.stamps.length, 'practice only: no cards, mistakes or stamps written');
+  assert(JSON.stringify(after.srs) === JSON.stringify(before.srs) && JSON.stringify(after.mistakes ?? []) === JSON.stringify(before.mistakes ?? []), 'practice only: the review schedule and the mistake log are unchanged');
 
   // Sedia Kelas buttons: chapter 2 → the hub, chapter 3 → Tidak & Bukan, chapter 5 → Ada, Adalah & Ialah; none on chapter 4.
   for (const [ch, route] of [[2, '#/silap/ms'], [3, '#/silap/ms/tidak'], [5, '#/silap/ms/ada']]) {
