@@ -10,6 +10,7 @@ import {
   type Attr2, type Feature, type Sex, type SifatShown, type Temp,
 } from '../core/sifat';
 import { svg } from './nombor-charts';
+import { abcSet, type AbcShown } from '../core/sifat-abc';
 
 const INK = '#2b2b2b';
 const CARD = '#fffdf8';
@@ -941,4 +942,46 @@ export function sifatPicture(s: SifatShown, o: PicOpts = {}): SVGElement {
       return box;
     }
   }
+}
+
+// ---------------------------------------------------------------- A·B·C (sifat-abc.ts): a row of two or three things
+
+/**
+ * Two or three of a thing in a row on one baseline, each in its colour: apples drawn to scale, houses at their height in metres,
+ * clocks with a price tag. Like every picture here it never shows the Malay answer: `words` (feedback and the card) writes the
+ * colour under each thing; `names` adds the colour name in the interface language.
+ */
+export function abcPicture(s: AbcShown, o: PicOpts = {}): SVGElement {
+  const S = abcSet(s.set);
+  const n = s.items.length;
+  const W = n === 2 ? 260 : 340;
+  const H = o.words || namesOn(o.names) ? 186 : 166;
+  const box = svg('svg', { viewBox: `0 0 ${W} ${H}`, class: 'sf-pic sf-abc' + (o.small ? ' sf-pic-small' : ''), role: 'img', 'data-kind': 'row', 'data-shown': JSON.stringify(s), style: `max-width: ${Math.round(W * (o.small ? 0.75 : 1.5))}px` });
+  box.append(svg('rect', { x: 1, y: 1, width: W - 2, height: H - 2, rx: 12, fill: CARD, stroke: '#d7cfbf', 'stroke-width': 2, class: 'sf-card' }));
+  const base = 148;
+  const step = W / n;
+  const aria: string[] = [];
+  s.items.forEach((k, i) => {
+    const col = S.colours[k];
+    const cx = step * i + step / 2;
+    const v = s.values[i];
+    if (S.draw === 'scale') {
+      const scale = [0.45, 0.72, 1][S.values.indexOf(v)] ?? 1;
+      box.append(place(thing(S.id, col.id), cx, base, scale));
+      aria.push(`${colourName(col.id)} ${thingName(S.id)} ${'●'.repeat(S.values.indexOf(v) + 1)}`);
+    } else if (S.draw === 'building') {
+      const k2 = 9;
+      box.append(place(building(colourOf(col.id).hex, v * k2, Math.max(1, Math.round(v / 4))), cx, base, 0.9));
+      box.append(svg('text', { x: cx, y: base - v * k2 * 0.9 - 24, 'text-anchor': 'middle', class: 'sf-measure', fill: INK, 'font-size': 12, 'font-weight': 700 }, `${v} m`));
+      aria.push(`${colourName(col.id)} ${thingName(S.id)} ${v} m`);
+    } else {
+      box.append(place(thing(S.id, col.id), cx - 10, base, 0.62));
+      box.append(tag(cx - 4, base - 92, fmtMoney(v)));
+      aria.push(`${colourName(col.id)} ${thingName(S.id)} ${fmtMoney(v)}`);
+    }
+    if (o.words) box.append(word(cx, base + 22, col.ms, 'sf-word', step - 8));
+    else if (namesOn(o.names)) box.append(nameLabel(cx, base + 20, colourName(col.id), step - 8));
+  });
+  box.setAttribute('aria-label', aria.join(', '));
+  return box;
 }
