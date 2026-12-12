@@ -11,6 +11,8 @@
 //            written «tetapi» (g08).
 //   kemudian «Mula-mula …, kemudian …, akhirnya …» (g07, f06); «seterusnya» is the written «kemudian» (g08).
 //   kalau    «jika» (g02, g08: «kalau» everyday, «jika» in writing); «Kalau …, apa awak buat?» (g02's question and answer).
+//   The two formal Kelas c14 cards of 12 Dec 2026 (Sam: «Let's do the teaching of the 18 words») join the readings as formal variants:
+//   «sekiranya» (ms-c14-030, L-2051) beside «jika», and «Walau bagaimanapun, …» (ms-c14-032, L-2057) beside «namun».
 // Words: Kelas core rows placed at chapter 14 or earlier only. «hujan» and «cuaca» (the frames' own words) are Dunia rows, so the
 // drill keeps to reasons and conditions it already has (the report lists them as wanted).
 //
@@ -52,6 +54,7 @@ export const PART_SOURCES2: Record<SambungPart, { points: string[]; frames: stri
 export const WORDS2: Record<string, string[]> = {
   sambil: ['L-1205'], jadi: ['L-1217'], 'oleh itu': ['L-1207'], supaya: ['L-1201'], walaupun: ['L-1202'], namun: ['L-1206'],
   'mula-mula': ['L-1209'], kemudian: ['L-0320'], seterusnya: ['L-1210'], akhirnya: ['L-1208'], kalau: ['L-0341'], jika: ['L-1203'],
+  sekiranya: ['L-2051'], 'walau bagaimanapun': ['L-2057'],
   kerana: ['L-1050'], sebab: ['L-0688'], kenapa: ['L-1009'], apa: ['L-0010'], buat: ['L-1076'], awak: ['L-0038'], kita: ['L-0045'],
 };
 
@@ -193,9 +196,10 @@ export function formsOf2(c: Claim2): Forms2 {
       const front = `Walaupun ${x}, ${T.ms} ${y}.`;
       const back = `${cap(T.ms)} ${y} walaupun ${x}.`;
       const namun = `${cap(T.ms)} ${x}, namun ${y}.`;
+      const walau = `${cap(T.ms)} ${x}. Walau bagaimanapun, ${T.ms} ${y}.`;
       // A build may also say it with «tetapi» (Level 1), either way round: it is just as true of the picture.
       const l1 = [...allForms({ rel: 'contrast', thing: c.thing, x: c.x, y: c.y }, 'tetapi'), ...allForms({ rel: 'contrast', thing: c.thing, x: c.y, y: c.x }, 'tetapi')].filter((t) => !/\btapi\b/.test(t));
-      const shown = c.form === 'walaupun-back' ? reading(back, [{ text: front, label: 'also' }, { text: namun, label: 'formal' }]) : reading(front, [{ text: back, label: 'also' }, { text: namun, label: 'formal' }]);
+      const shown = c.form === 'walaupun-back' ? reading(back, [{ text: front, label: 'also' }, { text: namun, label: 'formal' }, { text: walau, label: 'formal' }]) : reading(front, [{ text: back, label: 'also' }, { text: namun, label: 'formal' }, { text: walau, label: 'formal' }]);
       return { reading: shown, silent: l1 };
     }
     case 'seq3': {
@@ -210,9 +214,10 @@ export function formsOf2(c: Claim2): Forms2 {
       const out = R.outs[c.o].ms;
       const front = (w: string) => `${cap(w)} ${cond}, ${out}.`;
       const back = (w: string) => `${cap(out)}${R.comma ? ',' : ''} ${w} ${cond}.`;
-      if (c.form === 'jika') return { reading: reading(front('jika'), [{ text: front('kalau'), label: 'everyday' }]), silent: [back('kalau'), back('jika')] };
-      if (c.form === 'back') return { reading: reading(back('kalau'), [{ text: front('kalau'), label: 'also' }, { text: back('jika'), label: 'formal' }]), silent: [front('jika')] };
-      return { reading: reading(front('kalau'), [{ text: front('jika'), label: 'formal' }, { text: back('kalau'), label: 'also' }]), silent: [back('jika')] };
+      const formal = [front('sekiranya'), back('sekiranya')];
+      if (c.form === 'jika') return { reading: reading(front('jika'), [{ text: front('kalau'), label: 'everyday' }, { text: front('sekiranya'), label: 'formal' }]), silent: [back('kalau'), back('jika'), back('sekiranya')] };
+      if (c.form === 'back') return { reading: reading(back('kalau'), [{ text: front('kalau'), label: 'also' }, { text: back('jika'), label: 'formal' }]), silent: [front('jika'), ...formal] };
+      return { reading: reading(front('kalau'), [{ text: front('jika'), label: 'formal' }, { text: back('kalau'), label: 'also' }]), silent: [back('jika'), ...formal] };
     }
   }
 }

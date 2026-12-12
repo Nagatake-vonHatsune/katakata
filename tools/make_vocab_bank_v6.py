@@ -1153,6 +1153,47 @@ def banding2_words(b):
         b.add_kelas(16, lid, note=note)
 
 
+# The 18 words from Hanashishou's new alternative questions (Sam, 12 Dec 2026: «Add them to the sheet», Journal 414 and 415; then «Let's do the
+# teaching of the 18 words in Kata Kata»). Rows L-2048 to L-2065 (L-2047 bas is retired) get a Kelas card each at the chapter that fits, appended
+# at the end of its pack (no earlier ID moves): plain words where their topic is (tidak lagi and dalam masa at Ch4 beside masih and seminggu, laci at
+# Ch7 with di dalam), ber- / meN- / per-an forms after their affix chapter (bersedih Ch10, memohon Ch11, bergantung kepada Ch14, permukaan Ch15),
+# the formal linkers with chapter 14's kalau / jika / namun, and the formal register words, titles and notices in chapter 17, where spoken and
+# standard Malay are set side by side (dah / sudah / telah). Formal cards carry the register label (`kelas_register` in tools/import-overrides.json).
+# The rows are newer than LEDGER_BASELINE, so they are read from the snapshot in the working tree, without the card IDs this build writes.
+# Every example passes tools/stage-check.mjs at its chapter. The Japanese notes are `kelas_note_ja`.
+NEW18_CARDS = [
+    (4, "L-2062", "No longer: the opposite of «masih» (still). Dia masih di pejabat. Dia tidak lagi di pejabat."),
+    (4, "L-2061", "Within (a length of time), before the time is up. Saya balik dalam masa seminggu."),
+    (7, "L-2063", "A drawer, as in a desk or a cupboard. Buku itu di dalam laci."),
+    (10, "L-2053", "ber- + sedih (Ch5): to feel sad, to grieve. «sedih» describes; «bersedih» is what someone does. Jangan bersedih."),
+    (11, "L-2049", "meN- + mohon: to apply for, in forms, letters and at the office (formal). Everyday speech says «minta». Saya mahu memohon cuti."),
+    (14, "L-2051", "If (formal): the written partner of «kalau» and «jika», in notices and letters. Sekiranya awak lambat, sila beritahu saya."),
+    (14, "L-2056", "On condition that, provided that (formal). Awak boleh pergi dengan syarat awak balik awal."),
+    (14, "L-2057", "However (formal): at the start of a sentence with a comma, like «namun». Harga itu mahal. Walau bagaimanapun, saya mahu beli."),
+    (14, "L-2060", "ber- + gantung + kepada: depends on. Learn it as one phrase. Itu bergantung kepada harga."),
+    (15, "L-2064", "per-an + muka: a surface. Learn it as a whole word. Permukaan meja itu bersih."),
+    (17, "L-2048", "Already, done (formal): in news, letters and notices. Three registers: dah (spoken), sudah (standard), telah (formal). Mesyuarat telah dibatalkan."),
+    (17, "L-2050", "-an + hantar: something sent, a delivery. At a Malay wedding, the gift trays the two families exchange. Hantaran itu sangat cantik."),
+    (17, "L-2052", "We regret to inform: a fixed phrase that opens bad news in a formal letter or notice, never in speech. Dukacita dimaklumkan, kelas hari ini dibatalkan."),
+    (17, "L-2054", "A senior honour title, above Datuk, said before the name and on invitations. Selamat datang, Tan Sri."),
+    (17, "L-2055", "The title of a Tan Sri's wife. Tan Sri dan Puan Sri sudi datang."),
+    (17, "L-2058", "Towards, against (formal): before the person or thing a feeling or act is aimed at. Not the ter- of accidents (Ch16). Dia baik terhadap semua orang."),
+    (17, "L-2059", "About, concerning (formal), in emails, letters and meetings. Ada soalan mengenai kelas itu?"),
+    (17, "L-2065", "-an + maklum: a notice, information. «Untuk makluman» (for your information) opens a formal email. Untuk makluman, kelas mula pukul lapan."),
+]
+
+
+def new18_words(b):
+    text = (ROOT / "content/ledger/malay-ledger.csv").read_text(encoding="utf-8")
+    rows = {r["ID"]: r for r in csv.DictReader(io.StringIO(text, newline=""))}
+    for ch, lid, _ in NEW18_CARDS:
+        row = dict(rows[lid])
+        row["Kata-Kata (card IDs)"] = ", ".join(i.strip() for i in row["Kata-Kata (card IDs)"].split(",") if i.strip() and not i.strip().startswith(f"ms-c{ch:02d}-"))
+        b.ledger[lid] = row
+    for ch, lid, note in NEW18_CARDS:
+        b.add_kelas(ch, lid, note=note)
+
+
 CHAPTERS = {10: ch10, 11: ch11, 12: ch12, 13: ch13, 14: ch14, 15: ch15, 16: ch16, 17: ch17, 18: ch18}
 
 
@@ -1176,6 +1217,7 @@ def main():
         s2b_cards(b)
         sam_1211(b)
         banding2_words(b)
+        new18_words(b)
     marked = b.mark_seen_twins()
     built = min(a.through, max(CHAPTERS))
     b.wb["README"]["A1"] = (
