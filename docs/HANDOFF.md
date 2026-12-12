@@ -354,7 +354,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
   Strings in English and Japanese (Japanese drafts, `ABC_JA_REVIEW = 'pending'`), Malay interface labels. Guard `tests/unit/sifat-abc.test.ts`: every right string of a step
   clean at its chapter with the stage checker and the Indonesian list, every slip word placed by then, ledger IDs live and core, 600 seeded rounds true-of-picture.
   e2e: `sifat.cjs` A·B·C block (locks at ch5, a 5 / 5 round of each step at ch6 writes nothing, the ch16 words), shots `abc-card-b`, `abc-feedback-c`.
-  No change to the ledger, `content/rules/` or `content/concepts/` (a pointer is proposed in Backlog).
+  No change to the ledger or `content/rules/`; the comparison ms A1 pointer followed on Sam's yes (Backlog).
 - **First-run deep link (4 Dec 2026):** a new device opening a link (`#/banding/ms/paling`, a Guru drill link) goes through onboarding and then lands on
   that route, not Home (`deepLink()` in `src/core/route.ts`; `#/ulang` still ends on Home). Unit test `tests/unit/route.test.ts`, e2e in `banding.cjs`.
 - **Sam's native review of the ⚡ strings** ([FINAL-POLISH-report.md](FINAL-POLISH-report.md)): the sheet "Review" (`13xBQlK39JJZvQTFZqoGIT77aaghaFLL8OoC253_hdck`) has the same rows as `docs/review/stretch-lines.csv` (G = OK tick, H = Fix note). Batch 1 (rows 2 to 89) is applied. For the next batch: export the sheet's Review tab as CSV, `npm run review:fixes -- <csv> [--pending]` lists each Fix note with the source file and key (`content/source/stretch/xNN.json`); edit the source, `python3 -I tools/build_stretch.py N`, `python3 -I tools/export_stretch_review.py` (the CSV keeps its row order, so the sheet still lines up), add a unit test, then the checks below. Teacher mode (4 Dec): the ⏳ Sudah & Selalu tab (see above). Teacher mode (18 Nov): chapter dialogues have reply steps in class (`dialogueSlides` in `src/core/classroom.ts`; wrong replies from `otherLineReplies` in `session.ts`, shared with the app) and `allwords` is a class activity (every word of the chapter's own pack).
@@ -380,7 +380,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 
 ## Backlog
 
-- **Warna & Saiz · A·B·C (12 Dec 2026), for Sam:** (1) *proposed `concepts.json` pointer (rule 10, not written):* comparison ms A1 `#/sifat/ms/abc` beside the Lebih & Paling Level 1 pointers. (2) The Japanese card notes and slip notes are drafts for native review.
+- **Warna & Saiz · A·B·C (12 Dec 2026), for Sam:** (1) *`concepts.json` pointer, written 12 Dec on Sam's «Add it to the ladder» (rule 10, Journal):* comparison ms A1 `#/sifat/ms/abc`; `pointers.mjs` accepts `sifat/ms/abc`, the konsep screen labels it «🎨 Warna & Saiz · A·B·C: comparing», and the Warna & Saiz hub now lists comparison and describing. (2) The Japanese card notes and slip notes are drafts for native review.
 - **Lebih & Paling Level 2 (11 Dec 2026), for Sam:** (1) *`concepts.json` pointers, written 12 Dec on Sam's yes (rule 10, Journal):* comparison ms A2 `#/banding/ms/lebih/2`,
   `#/banding/ms/sama/2` («sama umur»), `#/banding/ms/paling/2`, `#/banding/ms/mana/2` («Siapa …?»), `#/banding/ms/ter/2` (the two ter-).
   (2) *Words added (Sam, «Take all eight», 12 Dec 2026):* new rows L-2042 terdekat, L-2043 terjauh, L-2044 tertua, L-2045 termuda, L-2046 sebaya

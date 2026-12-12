@@ -120,7 +120,7 @@ const DRILL: Record<string, { title: string; icon: string; part: (arg: string | 
   nombor: { title: 'nm.title', icon: '🔢', part: (a) => (a ? `nm.part.${a}` : null) },
   banding: { title: 'banding.title', icon: '⚖️', part: (_a, s) => (s ? `banding.part.${s}` : null) },
   sambung: { title: 'sambung.title', icon: '🔗', part: (_a, s) => (s ? `sambung.part.${s}` : null) },
-  sifat: { title: 'sifat.title', icon: '🎨', part: (_a, s) => (s ? `sifat.part.${s}` : null) },
+  sifat: { title: 'sifat.title', icon: '🎨', part: (_a, s) => (s === 'abc' ? 'abc.title' : s ? `sifat.part.${s}` : null) },
 };
 
 const words = (id: string) => id.replace(/[_-]/g, ' ');
