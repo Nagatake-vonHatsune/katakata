@@ -235,7 +235,11 @@ async function answer(page, wrong = false) {
   await page.goto(BASE + '#/silap/ms/yang/c');
   await page.waitForSelector('.silap-more');
   assert((await page.locator('.silap-more').getAttribute('href')) === '#/sifat/ms/yang', 'yang C links to Warna & Saiz «yang»');
-  // Di & di- D and Lanjutan › Imbuhan › di- link to each other.
+  // Di & di- D and Lanjutan › Imbuhan › di- link to each other, once Lanjutan is open (chapter 17); before that, no link.
+  await page.goto(BASE + '#/silap/ms/di/d');
+  await page.waitForSelector('.silap-card');
+  assert((await page.locator('.silap-more').count()) === 0, 'before chapter 17: di D has no link into the locked Lanjutan');
+  await seed(page, learnerAt(17, 'en'));
   await page.goto(BASE + '#/silap/ms/di/d');
   await page.waitForSelector('.silap-more');
   assert((await page.locator('.silap-more').getAttribute('href')) === '#/lanjut/imbuhan/di', 'di D links to Imbuhan › di-');
