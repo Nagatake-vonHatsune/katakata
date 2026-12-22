@@ -109,6 +109,7 @@ async function answerRound(page, kind, n, wrongAt = -1) {
   assert((await page.locator('.tahap3-locked').count()) === 1, 'chapter 1: the hub says it opens at chapter 17');
   assert((await page.locator('.tahap3-unit').count()) === 6, 'six units listed');
   assert(await page.locator('.tahap3-unit[data-unit="1"]').isDisabled(), 'chapter 1: the units are locked');
+  assert((await page.locator('.konsep-hub-link').count()) === 0, 'chapter 1: no ladder line on the locked hub');
   await page.goto(BASE + '#/tahap3/2/laras');
   await page.waitForSelector('.screen.tahap3 .tahap3-locked');
   assert((await page.locator('.tahap3-round, .tahap3-laras').count()) === 0, 'chapter 1: a deep link falls back to the locked hub');
@@ -120,8 +121,20 @@ async function answerRound(page, kind, n, wrongAt = -1) {
     await page.waitForSelector('.tahap3-unit[data-unit="1"]');
     assert((await page.locator('.tahap3-locked').count()) === 0, `chapter 17 (${lang}): the hub is open`);
     assert(!(await page.locator('.tahap3-unit[data-unit="6"]').isDisabled()), `chapter 17 (${lang}): unit 6 is open`);
+    // the concept ladders that list Tahap 3 at B1 (Sam, 22 Dec 2026, «Add to ladders»)
+    const ladders = await page.locator('.konsep-hub-link a').evaluateAll((as) => as.map((a) => a.getAttribute('data-concept')));
+    assert(ladders.join() === 'time-dates,requests-politeness,linking,passive,register', `chapter 17 (${lang}): the ladder line links the five concepts («${ladders.join()}»)`);
     await shot(`hub-${lang}`, { fullPage: true });
   }
+  // the register ladder: B1 is Tahap 3 Laras bahasa, six units, each opening its unit's register round
+  await page.goto(BASE + '#/konsep/register');
+  await page.waitForSelector('.konsep-block');
+  const laras = page.locator('a[data-kind="app"][href^="#/tahap3/"]');
+  assert((await laras.count()) === 6, `the register ladder links six Tahap 3 Laras pages (${await laras.count()})`);
+  assert((await laras.first().innerText()).startsWith('🎓 Tahap 3 · Bab 1'), `a Tahap 3 line names the stage and the unit («${await laras.first().innerText()}»)`);
+  await laras.nth(1).click();
+  await page.waitForSelector('.screen.tahap3-laras[data-unit="2"]');
+  assert(page.url().endsWith('#/tahap3/2/laras'), 'the second line opens #/tahap3/2/laras');
 
   const before = await readState(page);
   await seed(page, learnerAt(17, 'en'));

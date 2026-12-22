@@ -79,6 +79,15 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/lanjut/imbuhan/di/more')).toBe(true);
     expect(bad('#/lanjut/other')).toBe(true);
     expect(bad('#/lanjut/imbuhan/di', 'en')).toBe(true);
+    // Tahap 3 (Sam, 22 Dec 2026, «Add to ladders»): the stage, a unit, or a unit's part, Malay rungs only
+    expect(bad('#/tahap3')).toBe(false);
+    expect(bad('#/tahap3/2')).toBe(false);
+    expect(bad('#/tahap3/6/laras')).toBe(false);
+    expect(bad('#/tahap3/1/bacaan')).toBe(false);
+    expect(bad('#/tahap3/7')).toBe(true);
+    expect(bad('#/tahap3/2/other')).toBe(true);
+    expect(bad('#/tahap3/2/kata/more')).toBe(true);
+    expect(bad('#/tahap3/2', 'en')).toBe(true);
   });
 });
 
@@ -232,6 +241,8 @@ describe('every concept renders, in every interface language', () => {
     expect(line('describing', 'ms', 'B1', '#/lanjut/simpulan')).toMatchObject({ app: 'lanjut/simpulan', label: '🧩 Lanjutan · Simpulan Bahasa (idioms)' });
     expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di')).toMatchObject({ app: 'lanjut/imbuhan/di', label: expect.stringMatching(/^🧩 Lanjutan · Imbuhan \(affixes\) · The passive/) });
     expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di', 'ja').label).toMatch(/^🧩 発展（Lanjutan） · Imbuhan（接辞） · 受け身/);
+    expect(line('register', 'ms', 'B1', '#/tahap3/2/laras')).toMatchObject({ app: 'tahap3/2/laras', label: '🎓 Tahap 3 · Bab 2 · Emel dan surat rasmi · Laras bahasa' });
+    expect(line('linking', 'ms', 'B1', '#/tahap3/6')).toMatchObject({ app: 'tahap3/6', label: '🎓 Tahap 3 · Bab 6 · Pendapat dan perbincangan' });
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
     expect(line('tense-aspect', 'ms', 'A1', 'g:c04-g06')).toEqual({ ptr: 'g:c04-g06', app: 'sedia/4', label: 'Chapter 4 · grammar point 6' });
     expect(line('tense-aspect', 'ms', 'A1', 'f:c04-f03..f06')).toEqual({ ptr: 'f:c04-f03..f06', app: 'sedia/4', label: 'Chapter 4 · sentence patterns 3 to 6' });
@@ -304,6 +315,12 @@ describe('«See the whole ladder» on the drill hubs', () => {
     expect(b1('passive')[0]).toBe('#/lanjut/imbuhan/di');
     expect(b1('mishaps-apology')[0]).toBe('#/lanjut/imbuhan/ter');
     expect(b1('describing')[0]).toBe('#/lanjut/simpulan');
+    // Tahap 3 at B1 (Sam, 22 Dec 2026): Laras bahasa fills the register gap; single units on requests, linking, passive and time
+    expect(b1('register')).toEqual([1, 2, 3, 4, 5, 6].map((n) => `#/tahap3/${n}/laras`));
+    expect(b1('requests-politeness')).toContain('#/tahap3/2');
+    expect(b1('linking')).toContain('#/tahap3/6');
+    expect(b1('passive')).toEqual(expect.arrayContaining(['#/tahap3/2', '#/tahap3/3']));
+    expect(b1('time-dates')).toContain('#/tahap3/1');
   });
   it('falls back to the drill\'s own concept only while concepts.json lists no pointer to the drill (Sebab & Kalau today; Warna & Saiz is listed since 9 Dec 2026, Lebih & Paling since 12 Dec 2026)', () => {
     for (const hub of ['sambung'] as Hub[]) {
