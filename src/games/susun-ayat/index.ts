@@ -8,6 +8,7 @@ import { audioButtons } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
 import { pickVariant } from '../../core/susun';
+import { actionLine } from '../../views/action';
 
 type SusunStep = Extract<Step, { kind: 'susun' }>;
 
@@ -56,7 +57,7 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
     const answerRow = h('div', { class: 'tiles tiles-answer', 'aria-label': 'answer' });
     const bankRow = h('div', { class: 'tiles tiles-bank' });
     const result = h('div', { class: 'answer', 'aria-live': 'polite' });
-    const check = button(t('game.susun.check'), () => finish(isBuilt(built.map((b) => b.w), sentence)), 'btn btn-primary btn-wide');
+    const check = button(t('game.susun.check'), () => finish(isBuilt(built.map((b) => b.w), sentence)), 'btn btn-primary btn-wide susun-check');
     const clear = button(t('game.susun.clear'), () => {
       bank.push(...built.splice(0));
       draw();
@@ -111,7 +112,7 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
     const controls = h('div', { class: 'stack' }, h('div', { class: 'row' }, clear, check), ctx.dontKnow(() => finish(false)));
     const meaning = lang === 'ja' && pick.ja ? pick.ja : pick.en;
     add(ctx.body, 
-      h('p', { class: 'instruction' }, t('game.susun.prompt')),
+      actionLine('build', t('game.susun.prompt'), { button: 'game.susun.check' }),
       decoys.length ? h('p', { class: 'stretch-note' }, '⚡ ', t('stretch.decoy')) : null,
       h('div', { class: 'prompt-gloss' }, meaning),
       answerRow,

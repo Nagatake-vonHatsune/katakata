@@ -11,6 +11,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { topBar } from './widgets';
 import { VISUAL_SIZE, bacaanVisual, visualAlt, visualSrc, visualSrcSet } from '../core/visuals';
+import { actionLine } from './action';
 
 type Mode = 'read' | 'listen';
 
@@ -83,6 +84,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
       ui === 'ms' ? null : h('p', { class: 'muted' }, ui === 'ja' ? shown.title.ja : shown.title.en),
       h('p', { class: 'muted small' }, ui === 'ja' ? shown.setting.ja : shown.setting.en),
       v.chapter === undefined ? null : readingPicture(v.chapter, ui),
+      actionLine('read'),
       h('div', { class: 'row bacaan-tabs', role: 'group', 'aria-label': t('bacaan.title') }, tab('read', '📖 ' + t('bacaan.read')), tab('listen', '🎧 ' + t('bacaan.listen'))),
       h('p', { class: 'small bacaan-tip' }, v.mode === 'read' ? t('bacaan.tip_read') : t('bacaan.tip_listen')),
       h(

@@ -80,6 +80,12 @@ function audio(text: string, cardId?: string): HTMLElement {
   );
 }
 
+/** What the class does on a question slide, in bold before the question: say a number, or say the words in order. */
+function classAction(dir: string): HTMLElement {
+  const kind = dir === 'build' ? 'build' : 'pick';
+  return h('b', { class: 'cl-action', 'data-class-action': kind }, h('span', { 'aria-hidden': 'true' }, '🙋 '), t('action.class.' + kind), ' ');
+}
+
 function numbered(n: number, body: HTMLElement | string, cls: string, onclick: () => void, attrs: Record<string, string> = {}): HTMLButtonElement {
   return h('button', { class: `opt cl-opt ${cls}`, type: 'button', onclick, ...attrs }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(n)), h('span', { class: 'cl-opt-body' }, body)) as HTMLButtonElement;
 }
@@ -250,7 +256,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     return h(
       'div',
       { class: 'cl-frame' },
-      h('p', { class: 'cl-instr' }, t('game.susun.prompt'), decoys.length ? h('span', { class: 'cl-x' }, '  ⚡ ', t('stretch.decoy')) : null),
+      h('p', { class: 'cl-instr' }, classAction('build'), t('game.susun.prompt'), decoys.length ? h('span', { class: 'cl-x' }, '  ⚡ ', t('stretch.decoy')) : null),
       transShown(true) ? h('div', { class: 'cl-meaning' }, meaning) : h('div', { class: 'cl-hidden cl-meaning' }, t('teach.hidden')),
       run.revealed
         ? h(
@@ -306,7 +312,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     const opts = h(
       'div',
       { class: 'cl-replies' },
-      h('p', { class: 'cl-instr' }, t('teach.who_says', { who })),
+      h('p', { class: 'cl-instr' }, classAction('pick'), t('teach.who_says', { who })),
       h(
         'div',
         { class: 'options cl-options' },
@@ -342,7 +348,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t('game.cari.prompt')),
+        h('p', { class: 'cl-instr' }, classAction('pick'), t('game.cari.prompt')),
         h('div', { class: 'cl-term', lang: 'ms' }, target.term),
         audio(target.term, target.id),
         transShown(true) ? cardGloss(target) : null,
@@ -380,6 +386,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         'div',
         { class: 'cl-main' },
         h('button', { class: 'cl-term cl-term-btn', type: 'button', lang: 'ms', onclick: () => void speak(c.term, { cardId: c.id }) }, c.term),
+        h('p', { class: 'cl-instr' }, classAction('pick'), t('sess.choose_meaning')),
         h('p', { class: 'small muted' }, t('teach.tap_word')),
         h('p', { class: 'cl-score' }, t('teach.laju_right', { n: run.right })),
       ),
@@ -422,7 +429,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     const el = h(
       'div',
       { class: 'cl-two cl-nm nm', 'data-part': s.part },
-      h('div', { class: 'cl-main' }, h('p', { class: 'cl-instr' }, promptFor(q)), stage),
+      h('div', { class: 'cl-main' }, h('p', { class: 'cl-instr' }, classAction(q.dir), promptFor(q)), stage),
       h('div', { class: 'cl-side' }, body, run.revealed ? readingBox(q.reading) : h('p', { class: 'cl-hint small' }, t('teach.call_out'))),
     );
     return el;
@@ -467,7 +474,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t('kala.q.' + q.dir), q.ch ? [' ', kalaBab(q.ch)] : null),
+        h('p', { class: 'cl-instr' }, classAction(q.dir), t('kala.q.' + q.dir), q.ch ? [' ', kalaBab(q.ch)] : null),
         stage,
         // The answer goes under the picture, not under the options, so the options column keeps its height when R is pressed
         // (a phone held sideways still fits the revealed slide). The reading box shows only when the answer is not already on
@@ -521,7 +528,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(bandingPrompt(q))),
+        h('p', { class: 'cl-instr' }, classAction(q.dir), t(bandingPrompt(q))),
         stage,
         // As in Sudah & Selalu: the answer goes under the picture, so the options column keeps its height on R.
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
@@ -575,7 +582,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(sambungPrompt(q)), q.ch ? [' ', kalaBab(q.ch)] : null),
+        h('p', { class: 'cl-instr' }, classAction(q.dir), t(sambungPrompt(q)), q.ch ? [' ', kalaBab(q.ch)] : null),
         stage,
         // As in Sudah & Selalu: the answer goes under the picture, so the options column keeps its height on R.
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
@@ -627,7 +634,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, t(sifatPrompt(q)), q.ch ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': String(q.ch) }, q.ch === 6 ? t('sifat.bab6') : t('sifat.babn', { n: q.ch }))] : null),
+        h('p', { class: 'cl-instr' }, classAction(q.dir), t(sifatPrompt(q)), q.ch ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': String(q.ch) }, q.ch === 6 ? t('sifat.bab6') : t('sifat.babn', { n: q.ch }))] : null),
         stage,
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
       ),

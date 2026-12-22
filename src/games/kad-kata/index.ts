@@ -8,6 +8,7 @@ import { add, button, h, shuffle } from '../../core/ui';
 import { chips, contextFor, glossLine, pronunciationTips, sharedLine, wordHeader } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
+import { actionLine } from '../../views/action';
 
 type KadStep = Extract<Step, { kind: 'intro' | 'mc' | 'recall' }>;
 
@@ -16,6 +17,7 @@ function intro(step: KadStep, ctx: GameContext): Promise<StepResult> {
   return new Promise((resolve) => {
     add(ctx.body, 
       h('p', { class: 'eyebrow' }, t('sess.new_word')),
+      actionLine('learn'),
       wordHeader(card, { autoplay: true }),
       glossLine(card),
       sharedLine(card),
@@ -67,8 +69,8 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
     }
     const dk = ctx.dontKnow(() => finish(false));
     add(ctx.body, 
+      actionLine('pick', toMalay ? t('sess.choose_malay') : t('sess.choose_meaning')),
       toMalay ? h('div', { class: 'prompt-gloss' }, gloss(card, lang)) : wordHeader(card, { autoplay: true }),
-      h('p', { class: 'instruction' }, toMalay ? t('sess.choose_malay') : t('sess.choose_meaning')),
       list,
       dk,
       answer,
@@ -98,7 +100,7 @@ function recall(step: Extract<Step, { kind: 'recall' }>, ctx: GameContext): Prom
           : h(
               'div',
               null,
-              h('p', { class: 'instruction' }, t('sess.rate_q')),
+              actionLine('rate', t('sess.rate_q')),
               h(
                 'div',
                 { class: 'rate-row' },
@@ -111,8 +113,8 @@ function recall(step: Extract<Step, { kind: 'recall' }>, ctx: GameContext): Prom
             ),
       );
     };
-    const actions = h('div', { class: 'stack' }, button(t('sess.show'), () => reveal(false), 'btn btn-primary btn-wide'), ctx.dontKnow(() => reveal(true)));
-    add(ctx.body, h('div', { class: 'prompt-gloss' }, glossLine(card)), h('p', { class: 'instruction' }, t('sess.recall')), actions, answer);
+    const actions = h('div', { class: 'stack' }, button(t('sess.show'), () => reveal(false), 'btn btn-primary btn-wide kad-show'), ctx.dontKnow(() => reveal(true)));
+    add(ctx.body, actionLine('say'), h('div', { class: 'prompt-gloss' }, glossLine(card)), actions, answer);
   });
 }
 

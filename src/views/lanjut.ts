@@ -14,6 +14,7 @@ import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
 import { topBar } from './widgets';
 import { renderImbuhan } from './lanjut-imbuhan';
+import { actionLine } from './action';
 
 /** Lanjutan opens at chapter 17, the last chapter with new words, after the last Level 2 of the concept drills opens (chapter 16). */
 export const LANJUT_CHAPTER = 17;
@@ -159,7 +160,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: SimpulanSet)
         'div',
         { class: 'screen nm nm-round kala kala-round lanjut simpulan simp-round', 'data-set': set, 'data-dir': q.dir },
         topBar(`${SET_EMOJI[set]} ${setName(set)} · ${i + 1} / ${qs.length}`, () => renderSet(root, go, set)),
-        h('p', { class: 'instruction' }, t('simp.q.' + q.dir)),
+        actionLine(q.dir === 'use' || q.dir === 'body' ? 'gap' : 'pick', t('simp.q.' + q.dir)),
         prompt,
         options(q, finish),
         feedback,

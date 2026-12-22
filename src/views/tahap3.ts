@@ -12,6 +12,7 @@ import { button, h, mount } from '../core/ui';
 import { renderPassage } from './bacaan';
 import { LANJUT_CHAPTER, lanjutOpen } from './lanjut';
 import { topBar } from './widgets';
+import { actionLine } from './action';
 import { ladderLinks } from './konsep';
 
 /** Tahap 3 opens with Lanjutan (chapter 17). */
@@ -158,7 +159,7 @@ function playWords(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
         'div',
         { class: 'screen nm nm-round kala kala-round lanjut tahap3 tahap3-round', 'data-unit': String(u.unit), 'data-dir': q.dir },
         topBar(`📇 Bab ${u.unit} · ${i + 1} / ${qs.length}`, () => renderWords(root, go, u)),
-        h('p', { class: 'instruction' }, t('tahap3.q.' + q.dir)),
+        actionLine(q.dir === 'use' ? 'gap' : 'pick', t('tahap3.q.' + q.dir)),
         prompt,
         options(q, (o) => (q.dir === 'meaning' ? meaningIn(u, o, getLang()) : o), q.dir !== 'meaning', finish),
         feedback,
@@ -224,7 +225,7 @@ function playLaras(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
         'div',
         { class: 'screen nm nm-round kala kala-round lanjut tahap3 tahap3-round', 'data-unit': String(u.unit), 'data-dir': q.dir },
         topBar(`🎚️ Bab ${u.unit} · ${i + 1} / ${qs.length}`, () => renderLaras(root, go, u)),
-        h('p', { class: 'instruction' }, t('tahap3.q.' + q.dir)),
+        actionLine('pick', t('tahap3.q.' + q.dir)),
         h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, q.item.casual), listen(q.item.casual)),
         options(q, (o) => o, true, finish),
         feedback,
