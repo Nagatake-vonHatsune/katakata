@@ -408,6 +408,14 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 - `src/views/ujian.ts`: levels from the trainer views' `drillLevel`/`drillLevel2` (so teacher mode gets everything); no feedback during the test; countdown (stops when the screen is left); «Skip»; time up or the back arrow ends the test; results: score, time used, «By idea» (`conceptLabel` from semak.ts), misses with the right answer. Every answer goes through `recordAnswer` (mistake log and concept review); the last test's items are kept in fresh-rounds memory (`ujian`), memory only. No new `AppState` field. Tests `tests/unit/ujian.test.ts` (every concept gives 6+ test-form questions at Level 1 and at the top levels, balance, due first, recent avoided, scoring).
 - Fixed on the way: Nombor & Masa decimal «pick» could throw «not enough distractors» (whole part equal to the digits after the point, e.g. 14.14, at the n19 to n999 levels: about 1 round in 300 of Pecahan); a fallback option (whole part + 2) now ends the list.
 
+## Japanese support text (22 Dec 2026, a pull request)
+
+- Dialogue lines (`ja`), their wrong replies (`choices_ja`) and card notes (`note_ja`) have a Japanese draft, shown when the interface is Japanese (`lineMeaning` in `src/core/content.ts`; English where there is none).
+- The source is `content/source/ja-support.json`: each entry holds the Malay line or English note it was written for. `npm run ja:support` puts it into the packs. Run it after `tools/import_vocab_bank.py` or `tools/build_stretch.py`, which rewrite them, and after editing a line or note (update its entry first).
+- `content:check` fails when a pack and the source disagree, and only counts lines and notes that have no Japanese yet.
+- Older notes keep their own Japanese (`kelas_note_ja` in `tools/import-overrides.json`, a ⚡ source note).
+- Jambatan notes are built, so their Japanese is too: `tools/bridge_note_ja.py` (the importer calls it; run it alone with a Hanashishou checkout to refresh `note_ja` only).
+
 ## Concept review (22 Dec 2026, a pull request)
 
 - Sam (voice, 22 Dec): a mistake should not be fixed by memorising the question; the review should test the same concept with a different question. The concept is in every trainer item ID: the first three parts («kala:ms2:sudah», «banding:ms:lebih», «kala:en:past»), the first two for Nombor & Masa («nombor:masa»). Cards, frames and lines are their own concept: cards come back through the spaced review with new distractors and directions, frames through their Susun Ayat alternatives (a retry in a session picks another sentence of the frame through `freshPick`).

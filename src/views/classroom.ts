@@ -2,7 +2,7 @@
 // nothing moves on by itself (Laju! has an optional clock). Keys: → Space PageDown next, ← PageUp back, 1 to 4 choose,
 // R reveal, H translations, P play. The run plays on a copy of the learner (beginClassRun), so no learner data changes.
 import { ClassRun, optionCount, rightOption, type ClassActivity, type ClassSource, type Slide, buildSlides } from '../core/classroom';
-import { content, gloss } from '../core/content';
+import { content, gloss, lineMeaning } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction, type KeyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
@@ -290,7 +290,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       'div',
       { class: 'cl-bubble' + (current ? ' current' : ''), 'data-line': l.id },
       h('div', { class: 'cl-line' }, h('span', { class: 'cl-who' }, sp.who), ' ', h('span', { lang: 'ms', class: 'cl-ms' }, sp.text), audio(sp.text)),
-      transShown(current) ? h('p', { class: 'cl-en' }, l.en) : null,
+      transShown(current) ? h('p', { class: 'cl-en' }, lineMeaning(l, getLang())) : null,
       lineNote(l),
     );
   };
@@ -319,7 +319,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         s.options.map((o, i) =>
           numbered(
             i + 1,
-            h('span', null, h('span', { lang: 'ms' }, split(ref.line.speaker, o.ms).text), run.revealed && transShown(true) && o.en ? h('span', { class: 'cl-opt-en' }, o.en) : null),
+            h('span', null, h('span', { lang: 'ms' }, split(ref.line.speaker, o.ms).text), run.revealed && transShown(true) && o.en ? h('span', { class: 'cl-opt-en' }, lineMeaning(o, getLang())) : null),
             optClass(i, right),
             () => act({ kind: 'choose', n: i + 1 }),
           ),
