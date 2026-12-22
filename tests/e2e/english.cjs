@@ -185,7 +185,10 @@ async function fits(page, what) {
       assert(s.dialogues['en:c01'].best === replies - 1 && !s.dialogues.c01, `${lang}: the score is kept for the English chapter 1, not the Malay one`);
     }
 
-    // The reading: all questions, right answers.
+    // The reading: all questions, right answers. (The summary is left by its button: an address typed over a session is ignored.)
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
+    await hashIs(page, '#/en');
     await page.goto(BASE + '#/en/bacaan/1');
     await page.waitForSelector('.screen.bacaan[data-chapter="1"]');
     const qs = await page.$$eval('.bacaan-q', (x) => x.map((q) => q.getAttribute('data-answer')));
