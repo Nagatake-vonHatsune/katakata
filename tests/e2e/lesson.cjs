@@ -36,6 +36,17 @@ function learner() {
     studySeconds: {},
     howToSeen: { kad: true, cari: true, susun: true, reply: true },
     scores: { bestSession: 0, bestCombo: 0, fastestMs: 0, total: 0, lajuBest: 0, lajuPlays: 0 },
+    // The sections migrate() fills in, so the saved copy already has the shape the app writes back.
+    mistakes: { log: [], counts: {} },
+    nombor: {},
+    kala: {},
+    banding: {},
+    sambung: {},
+    sifat: {},
+    sifat2: {},
+    kala2: {},
+    sambung2: {},
+    banding2: {},
   };
 }
 
