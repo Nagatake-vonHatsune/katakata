@@ -5,6 +5,7 @@
 import conceptsJson from '../../content/concepts/concepts.json';
 import { tIn, type Lang } from './i18n';
 import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
+import { unitOf } from './tahap3';
 
 export type RungLang = 'ms' | 'en';
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
@@ -126,6 +127,9 @@ const DRILL: Record<string, { title: string; icon: string; part: (arg: string | 
   lanjut: { title: 'lanjut.title', icon: '🧩', part: (a, s) => (a ? [`lanjut.part.${a}`, ...(a === 'imbuhan' && s ? [`imb.part.${s}`] : [])] : null) },
 };
 
+/** A Tahap 3 unit part's Malay name, as on its unit page (src/views/tahap3.ts). */
+const TAHAP3_PART_MS: Record<string, string> = { kata: 'Kata baharu', bacaan: 'Bacaan & dengar', laras: 'Laras bahasa' };
+
 const words = (id: string) => id.replace(/[_-]/g, ' ');
 
 function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept, ui: Lang, hsBase: string): LineView {
@@ -151,6 +155,11 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
     case 'route': {
       const app = ptr.slice(2);
       const drill = DRILL[p.route];
+      // Tahap 3 (#/tahap3[/<unit>[/<part>]]): the stage, then the unit as its hub shows it («Bab N · <Malay title>»), then the part's Malay name.
+      if (p.route === 'tahap3') {
+        const u = p.arg ? unitOf(Number(p.arg)) : undefined;
+        return { ptr, app, label: [`🎓 ${tt('tahap3.title')}`, u ? `Bab ${u.unit} · ${u.title.ms}` : null, p.sub ? TAHAP3_PART_MS[p.sub] ?? p.sub : null].filter(Boolean).join(' · ') };
+      }
       if (drill) {
         const part = drill.part(p.arg, p.sub);
         // Warna & Saiz Level 2 (`#/sifat/ms/<part>/2`) says so in its label.
@@ -223,9 +232,9 @@ export function conceptIndex(ui: Lang): IndexItem[] {
 
 // ---------------------------------------------------------------- drill hubs
 
-export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat' | 'simpulan' | 'imbuhan';
+export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat' | 'simpulan' | 'imbuhan' | 'tahap3';
 /** The route a hub lives at, without «#/»: a concept lists the drill when one of its Malay pointers is this route or sits under it. */
-export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms', sifat: 'sifat/ms', simpulan: 'lanjut/simpulan', imbuhan: 'lanjut/imbuhan' };
+export const HUB_ROUTE: Record<Hub, string> = { kala: 'kala/ms', nombor: 'nombor', banding: 'banding/ms', sambung: 'sambung/ms', sifat: 'sifat/ms', simpulan: 'lanjut/simpulan', imbuhan: 'lanjut/imbuhan', tahap3: 'tahap3' };
 /**
  * Until concepts.json lists a drill's route, the hub points at the concept its own Hanashishou links already name (`hsPlayUrl`). Lebih & Paling and
  * Sebab & Kalau have no pointers there yet (proposed in HANDOFF, rule 10: Sam's call); once they have, the listing wins and this is not used.
