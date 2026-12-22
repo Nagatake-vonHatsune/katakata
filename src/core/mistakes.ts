@@ -90,7 +90,7 @@ export function groupMistakes(s: AppState = state, limit = 40): MistakeItem[] {
       const line = content.lines.get(e.id);
       if (card) Object.assign(it, { kind: 'card', text: card.term, en: card.gloss_en, ja: card.gloss_ja, chapter: card.chapter, note: card.note ?? undefined, note_ja: card.note_ja ?? undefined });
       else if (frame) Object.assign(it, { kind: 'frame', text: frame.example, en: frame.meaning_en, ja: frame.meaning_ja ?? undefined, chapter: frame.chapter });
-      else if (line) Object.assign(it, { kind: 'line', text: line.line.ms, en: line.line.en, chapter: line.chapter, note: line.line.note, note_ja: line.line.note_ja });
+      else if (line) Object.assign(it, { kind: 'line', text: line.line.ms, en: line.line.en, ja: line.line.ja, chapter: line.chapter, note: line.line.note, note_ja: line.line.note_ja });
       else if (e.id.startsWith('nombor:')) Object.assign(it, { kind: 'nombor', text: e.right });
       else if (e.id.startsWith('kala:')) Object.assign(it, { kind: 'kala', text: e.right });
       else if (e.id.startsWith('banding:')) Object.assign(it, { kind: 'banding', text: e.right });

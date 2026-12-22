@@ -51,10 +51,14 @@ export interface ScenarioLine {
   speaker: string;
   ms: string;
   en: string;
+  /** Japanese draft of the line (content/source/ja-support.json), shown when the UI is Japanese. */
+  ja?: string;
   /** ⚡ dialogue: the line is a reply step; these are the wrong replies (Malay), shown with the line itself. */
   choices?: string[];
   /** English for each wrong reply, in the same order (shown after answering). */
   choices_en?: string[];
+  /** Japanese for each wrong reply, in the same order. */
+  choices_ja?: string[];
   /** ⚡ dialogue: a usage note on this line (Sam, 17 Nov 2026: «bungkus» vs «balut»), shown directly under its own line (B3). */
   note?: string;
   note_ja?: string;

@@ -1,6 +1,6 @@
 // Reply (the ⚡ stage's dialogue step, also used to play a chapter's dialogue once): hear a line, choose the best reply
 // of three. Built from the Kad Kata multiple-choice pattern; no story player.
-import { content } from '../../core/content';
+import { content, lineMeaning } from '../../core/content';
 import { getLang, t } from '../../core/i18n';
 import { lineContext, replyOptions, type Step } from '../../core/session';
 import type { ScenarioLine } from '../../core/types';
@@ -34,7 +34,7 @@ function contextLine(l: ScenarioLine): HTMLElement {
     { class: 'context-line', 'data-line': l.id },
     h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, s.who), ' ', h('span', { lang: 'ms' }, s.text)),
     audioButtons(s.text),
-    h('p', { class: 'muted small' }, l.en),
+    h('p', { class: 'muted small' }, lineMeaning(l, getLang())),
     lineNote(l),
   );
 }
@@ -67,7 +67,7 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
         h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, who.who), ' ', h('span', { lang: 'ms' }, who.text)),
         audioButtons(who.text),
-        h('p', { class: 'muted small' }, answer.en),
+        h('p', { class: 'muted small' }, lineMeaning(answer, getLang())),
         lineNote(answer),
         ...after.map(contextLine),
         ctx.footer({ kind: 'line', id: answer.id, text: answer.ms, chapter: ref.chapter }, () => resolve({ outcome: correct ? 'correct' : 'wrong' })),

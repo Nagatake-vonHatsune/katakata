@@ -174,9 +174,9 @@ function dialogueSlides(lines: ScenarioLine[], stretch: boolean): Slide[] {
   const ids = lines.map((l) => l.id);
   return lines.map((l, index) => {
     if (index > 0 && (stretch ? l.choices?.length : true)) {
-      const right: ReplyOption = { ms: l.ms, en: l.en, correct: true, lineId: l.id };
+      const right: ReplyOption = { ms: l.ms, en: l.en, ja: l.ja, correct: true, lineId: l.id };
       const wrong: ReplyOption[] = stretch
-        ? l.choices!.slice(0, 2).map((ms, i) => ({ ms, en: l.choices_en?.[i] ?? '', correct: false }))
+        ? l.choices!.slice(0, 2).map((ms, i) => ({ ms, en: l.choices_en?.[i] ?? '', ja: l.choices_ja?.[i], correct: false }))
         : otherLineReplies(lines, index);
       return { kind: 'reply' as const, lineId: l.id, index, lines: ids, options: shuffle([right, ...wrong]) };
     }
