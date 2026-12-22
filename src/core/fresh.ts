@@ -4,8 +4,8 @@
 // learner who plays a part twice in a row meets new sentences wherever the drill has them. Memory only, never saved: it lasts
 // while the app is open, and class runs and the Guru area write nothing (AGENTS rule 9). Pure apart from that memory.
 
-/** Candidate rounds drawn per run. */
-export const FRESH_TRIES = 24;
+/** Candidate rounds drawn per run. 24 left a repeat in up to 1 run in 40 of some Jangan Silap! steps; 120 left none in 2,000. */
+export const FRESH_TRIES = 120;
 /** Runs remembered per drill. */
 export const FRESH_KEEP = 2;
 
