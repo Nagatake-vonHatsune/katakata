@@ -128,6 +128,15 @@
       }
     },
     {
+      "from": 4,
+      "what": "he, she, it + -s",
+      "forms": {
+        "have": [
+          "has"
+        ]
+      }
+    },
+    {
       "from": 6,
       "what": "-er, -est",
       "forms": {
@@ -310,7 +319,7 @@
     },
     {
       "id": "he-dont",
-      "pattern": "\\b(?:[Hh]e|[Ss]he|[Ii]t) (?:don['’]t|have|do|go|like|want|live|work)\\b",
+      "pattern": "(?<!\\b(?:[Dd]oes|[Dd]oesn['’]t|[Dd]id|[Dd]idn['’]t|[Cc]an|[Ww]ill) )\\b(?:[Hh]e|[Ss]he|[Ii]t) (?:don['’]t|have|do|go|like|want|live|work)\\b",
       "why": "he, she, it: doesn't, has, goes, likes"
     },
     {

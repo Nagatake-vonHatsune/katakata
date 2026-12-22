@@ -173,6 +173,12 @@ async function fits(page, what) {
         } else await page.locator('.opt-reply[data-right="1"]').click();
         await page.locator('.btn-next').click();
       }
+      // The missed reply comes back once more at the end; the score counts first tries.
+      await page.waitForSelector('.opt-reply:not([disabled]), .summary');
+      if (await page.locator('.opt-reply').count()) {
+        await page.locator('.opt-reply[data-right="1"]').click();
+        await page.locator('.btn-next').click();
+      }
       await page.waitForSelector('.summary .dialogue-result.passed');
       await page.waitForTimeout(500);
       const s = await readState(page);

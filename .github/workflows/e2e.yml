@@ -76,8 +76,7 @@ jobs:
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
           echo "All twenty-one e2e scripts passed."
-      # Kept on a pass too, so a change to a screen can be looked at without running the scripts by hand.
-      - if: always()
+      - if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: e2e-screenshots

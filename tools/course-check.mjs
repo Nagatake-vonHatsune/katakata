@@ -44,8 +44,9 @@ export class WordGate {
     for (const p of packs)
       for (const c of p.cards) {
         for (const text of [c.text, ...(c.forms ?? [])]) for (const w of this.tokens(text)) add(w, p.chapter);
+        // A verb of several words («get up») bends on its first word: gets up, getting up.
         const words = this.tokens(c.text);
-        if (words.length !== 1) continue;
+        if (words.length !== 1 && c.pos !== 'verb') continue;
         const w = this.key(words[0]);
         for (const e of rules.endings) if (e.pos.includes(c.pos)) for (const end of e.add) for (const f of withEnding(w, end)) add(f, Math.max(p.chapter, e.from));
         for (const i of rules.irregular) for (const f of i.forms[w] ?? []) add(f, Math.max(p.chapter, i.from));
@@ -112,7 +113,8 @@ export function packTexts(p) {
   ];
 }
 
-const JA = /[\u3040-\u30ff\u4e00-\u9fff]/;
+// Japanese has kana or kanji; a plain figure («15») reads the same in every language.
+const JA = /[\u3040-\u30ff\u4e00-\u9fff]|^[0-9,]+$/;
 /** Every {en, ja, ms} in a value, with its path. */
 function* meanings(x, path = '') {
   if (!x || typeof x !== 'object') return;
