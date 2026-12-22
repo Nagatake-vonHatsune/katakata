@@ -1,4 +1,4 @@
-import { content } from '../core/content';
+import { content, support } from '../core/content';
 import { daysBetween, dayKey } from '../core/dates';
 import { getLang, t } from '../core/i18n';
 import { inIOSBrowserTab } from '../core/platform';
@@ -93,7 +93,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
             'button',
             { class: 'next-class', type: 'button', onclick: () => nav.go(`sedia/${ch}`) },
             h('span', null, t('home.next_class', { title: `${t('common.chapter', { n: ch })} ${chPack.title.ms}` })),
-            h('span', { class: 'muted small' }, lang === 'ja' ? chPack.title.ja ?? '' : chPack.title.en),
+            h('span', { class: 'muted small' }, support(chPack.title, lang)),
             checkpointBar(ch),
             h('span', { class: 'small cp-status' }, flamesLine(ch)),
           )

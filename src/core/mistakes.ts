@@ -1,7 +1,8 @@
 // The mistake log (Sam, 17 Nov 2026): every wrong answer in every game, for the progress report and the Teacher Desk.
 // The log keeps the most recent MISTAKE_CAP entries; the count per item is kept for good. Class runs (teacher mode) play on a
 // copy of the learner (beginClassRun), so nothing they do reaches this log.
-import { content } from './content';
+import { contentFor } from './content';
+import { courseOfId } from './course';
 import { DAYS, FRACTIONS, formatMoney, formatNumber, MONTHS, RELATIVE, type Question, type Shown } from './nombor';
 import { state, update } from './state';
 import type { AppState, MistakeEntry, MistakeGame, MistakeLog } from './types';
@@ -85,6 +86,8 @@ export function groupMistakes(s: AppState = state, limit = 40): MistakeItem[] {
     let it = by.get(e.id);
     if (!it) {
       it = { id: e.id, kind: 'card', game: e.game, text: e.right, right: e.right, answers: [], count: s.mistakes.counts[e.id] ?? 1, last: e.date };
+      // Looked up in the item's own course, whichever course is on screen.
+      const content = contentFor(courseOfId(e.id));
       const card = content.cards.get(e.id);
       const frame = content.frames.get(e.id);
       const line = content.lines.get(e.id);

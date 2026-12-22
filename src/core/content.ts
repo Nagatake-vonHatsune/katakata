@@ -1,5 +1,7 @@
 import { packs as livePacks } from 'virtual:katakata-content';
+import { course, DEFAULT_COURSE, setCourseId, type Course } from './course';
 import type { Lang } from './i18n';
+import { readPack, type PackFile } from './packs';
 import type { Card, DuniaPack, Frame, KelasPack, Pack, ScenarioLine, StretchPack } from './types';
 
 /** A dialogue line with where it sits: its chapter, whether it is ⚡ content, and its position in its pack's dialogue. */
@@ -96,7 +98,7 @@ export function buildContent(packs: Pack[]): Content {
     sceneName(sceneId, lang) {
       if (sceneId.startsWith('kelas-')) {
         const ch = chapters.find((c) => `kelas-${c.id}` === sceneId);
-        return ch ? (lang === 'ja' ? ch.scenario.title_ja ?? ch.title.ms : ch.scenario.title_en ?? ch.title.en) : sceneId;
+        return ch ? (lang === 'ja' ? ch.scenario.title_ja ?? ch.title.ms : (lang === 'ms' && ch.scenario.title_my) || (ch.scenario.title_en ?? ch.title.en)) : sceneId;
       }
       const x = stretch.find((p) => `stretch-${p.id}` === sceneId);
       if (x) return `${x.chapter} ⚡`;
@@ -106,19 +108,64 @@ export function buildContent(packs: Pack[]): Content {
   };
 }
 
-export const content: Content = buildContent(livePacks);
+const allPacks: Pack[] = (livePacks as unknown as PackFile[]).map(readPack);
+const built = new Map<Course, Content>();
+
+/** A course's content: its own packs only, built once. */
+export function contentFor(c: Course): Content {
+  let x = built.get(c);
+  if (!x) built.set(c, (x = buildContent(allPacks.filter((p) => p.lang === c))));
+  return x;
+}
+
+/** The content of the course on screen (Malay until `setCourse` is called). */
+export let content: Content = contentFor(DEFAULT_COURSE);
+
+/** Put a course on screen. */
+export function setCourse(c: Course): void {
+  setCourseId(c);
+  content = contentFor(c);
+}
+
+/** Run `fn` with another course on screen (a student slot's summary, a report section), then put the present one back. */
+export function withCourse<T>(c: Course, fn: () => T): T {
+  const now = course;
+  if (c === now) return fn();
+  setCourse(c);
+  try {
+    return fn();
+  } finally {
+    setCourse(now);
+  }
+}
 
 /** The schedule key for a card (Dunia recycled words point at their Kelas card). */
 export function srsKey(cardId: string): string {
   return content.alias.get(cardId) ?? cardId;
 }
 
-/** A dialogue line's (or reply's) meaning in the UI language; English where the Japanese is missing. */
-export function lineMeaning(l: { en: string; ja?: string }, lang: string): string {
-  return lang === 'ja' && l.ja ? l.ja : l.en;
+/** A dialogue line's (or reply's) meaning in the UI language; English where the Japanese is missing. An English course line has a
+ *  Malay meaning (`my`) and no English one: the line itself is English. */
+export function lineMeaning(l: { en: string; ja?: string; my?: string }, lang: string): string {
+  return (lang === 'ja' && l.ja) || (lang === 'ms' && l.my) || l.en;
 }
 
-/** Japanese learners see Japanese; English and Malay interfaces show the English meaning. */
+/** A title or meaning in the UI language, from fields in Japanese, English and (English course) Malay. */
+export function support(x: { en?: string | null; ja?: string | null; my?: string | null }, lang: Lang): string {
+  return (lang === 'ja' && x.ja) || (lang === 'ms' && x.my) || x.en || '';
+}
+
+/** A pattern's example in the UI language. */
+export function frameMeaning(f: Frame, lang: Lang): string {
+  return support({ en: f.meaning_en, ja: f.meaning_ja, my: f.meaning_my }, lang);
+}
+
+/** A card's note in the UI language. */
+export function cardNote(card: Card, lang: Lang): string | null {
+  return (lang === 'ja' && card.note_ja) || (lang === 'ms' && card.note_my) || card.note;
+}
+
+/** Japanese learners see Japanese; English and Malay interfaces show the English meaning (a Malay interface shows Malay for an English word). */
 export function gloss(card: Card, lang: Lang): string {
-  return lang === 'ja' ? card.gloss_ja : card.gloss_en;
+  return lang === 'ja' ? card.gloss_ja : (lang === 'ms' && card.gloss_my) || card.gloss_en;
 }

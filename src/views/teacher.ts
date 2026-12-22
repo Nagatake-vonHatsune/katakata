@@ -1,7 +1,8 @@
 // Teacher mode around the app (Sam, 17 Nov 2026): the projector layout switch, the 先生モード strip, the class launcher and
 // the teacher menu on Home, the upright-phone hint, the screen wake lock, and number keys on ordinary screens.
 import { activities, boards, chapterBoard, jambatanScenes, buildSlides, type ClassActivity, type ClassSource } from '../core/classroom';
-import { content } from '../core/content';
+import { course } from '../core/course';
+import { content, support } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, L2_PARTS as KALA_L2_PARTS } from '../core/kala';
@@ -104,39 +105,39 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
   const lang = getLang();
   switch (tab) {
     case 'chapters':
-      return content.chapters.map((ch) => ({ src: { kind: 'chapter', chapter: ch.chapter } as ClassSource, label: h('span', null, h('b', { class: 'ln-num' }, String(ch.chapter)), ' ', h('span', { lang: 'ms', class: 'ln-name' }, ch.title.ms)), sub: lang === 'ja' ? ch.title.ja ?? ch.title.en : ch.title.en }));
+      return content.chapters.map((ch) => ({ src: { kind: 'chapter', chapter: ch.chapter } as ClassSource, label: h('span', null, h('b', { class: 'ln-num' }, String(ch.chapter)), ' ', h('span', { lang: course, class: 'ln-name' }, ch.title.ms)), sub: support(ch.title, lang) }));
     case 'jambatan':
       return jambatanScenes().map((id) => {
         const sc = content.scenes.find((s) => s.id === id)!;
-        return { src: { kind: 'scene', sceneId: id } as ClassSource, label: h('span', { lang: 'ms', class: 'ln-name' }, sc.title.ms), sub: `${sc.cards.length}` };
+        return { src: { kind: 'scene', sceneId: id } as ClassSource, label: h('span', { lang: course, class: 'ln-name' }, sc.title.ms), sub: `${sc.cards.length}` };
       });
     case 'cari':
       return boards().map((id) => {
         const sc = content.scenes.find((s) => s.id === id)!;
-        return { src: { kind: 'board', sceneId: id } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, cariCards(id).slice(0, 2).map((c) => c.image).join('')), ' ', h('span', { lang: 'ms', class: 'ln-name' }, sc.title.ms)) };
+        return { src: { kind: 'board', sceneId: id } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, cariCards(id).slice(0, 2).map((c) => c.image).join('')), ' ', h('span', { lang: course, class: 'ln-name' }, sc.title.ms)) };
       });
     case 'nombor':
-      return PARTS.map((p, i) => ({ src: { kind: 'nombor', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, PART_MS[p])) }));
+      return PARTS.map((p, i) => ({ src: { kind: 'nombor', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, PART_MS[p])) }));
     case 'kala':
       // Level 2 (the level choice above the list): every part, chapters 9 to 11 together.
       if (pick.level === 2)
-        return KALA_L2_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, KALA_PART_MS[p])) }));
-      return KALA_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, KALA_PART_MS[p])) }));
+        return KALA_L2_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, KALA_PART_MS[p])) }));
+      return KALA_PARTS.map((p, i) => ({ src: { kind: 'kala', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, KALA_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, KALA_PART_MS[p])) }));
     case 'banding':
       // Level 2 (the level choice above the list): the five Level 2 parts, chapter 16.
       if (pick.level === 2)
-        return BANDING_L2_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON2[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, BANDING_PART_MS2[p])) }));
-      return BANDING_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, BANDING_PART_MS[p])) }));
+        return BANDING_L2_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON2[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, BANDING_PART_MS2[p])) }));
+      return BANDING_PARTS.map((p, i) => ({ src: { kind: 'banding', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, BANDING_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, BANDING_PART_MS[p])) }));
     case 'sambung':
       // Level 2 (the level choice above the list): every part, chapter 14.
       if (pick.level === 2)
-        return SAMBUNG_L2_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS2[p])) }));
-      return SAMBUNG_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SAMBUNG_PART_MS[p])) }));
+        return SAMBUNG_L2_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, SAMBUNG_PART_MS2[p])) }));
+      return SAMBUNG_PARTS.map((p, i) => ({ src: { kind: 'sambung', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SAMBUNG_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, SAMBUNG_PART_MS[p])) }));
     case 'sifat':
       // Level 2 (the level choice above the list): the four parts with a Level 2, chapters 8 and 15 together.
       if (pick.level === 2)
-        return L2_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
-      return SIFAT_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: 'ms', class: 'ln-name' }, SIFAT_PART_MS[p])) }));
+        return L2_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p, level: 2 } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, SIFAT_PART_MS[p])) }));
+      return SIFAT_PARTS.map((p, i) => ({ src: { kind: 'sifat', lang: 'ms', part: p } as ClassSource, label: h('span', null, h('span', { 'aria-hidden': 'true' }, SIFAT_PART_ICON[p]), ` ${i + 1}. `, h('span', { lang: course, class: 'ln-name' }, SIFAT_PART_MS[p])) }));
   }
 }
 

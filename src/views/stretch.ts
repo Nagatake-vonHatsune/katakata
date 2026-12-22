@@ -1,7 +1,8 @@
 // 🔥 checkpoint bar, the "N ⚡" chip and the ⚡ screen (docs/STRETCH-STAGE-design.md sections 2 and 4; Sam's decisions of
 // 15 Nov 2026: three checkpoints, the stage has no name in the UI, only "{n} ⚡"; of 17 Nov 2026: the dialogue 🔥 needs 60 %,
 // a chapter with every 🔥 lit but no ⚡ pack yet shows a greyed "⚡ soon").
-import { content, gloss, srsKey } from '../core/content';
+import { content, frameMeaning, gloss, srsKey } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { checkpoints, dialogueKey, dialogueScore, dialogueReplyIds, stretchPack, stretchProgress, stretchSoon, stretchUnlocked, type Checkpoint } from '../core/progress';
 import { buildStretch, buildStretchDialogue, stretchReplyIds, type Session } from '../core/session';
@@ -133,7 +134,7 @@ export function renderStretch(root: HTMLElement, chapter: number, nav: StretchNa
       h(
         'div',
         { class: 'stretch-band' },
-        h('h2', { lang: 'ms' }, ch.title.ms),
+        h('h2', { lang: course }, ch.title.ms),
         h('p', { class: 'small' }, t(review ? 'stretch.tip_review' : 'stretch.tip')),
         h(
           'div',
@@ -154,7 +155,7 @@ export function renderStretch(root: HTMLElement, chapter: number, nav: StretchNa
             'section',
             { class: 'card-box' },
             h('h3', null, t('stretch.dialogue', { n: replies.length })),
-            h('p', { class: 'muted small', lang: 'ms' }, x.scenario.lines.map((l) => l.speaker).filter((v, i, a) => a.indexOf(v) === i && !v.startsWith('(')).join(', ')),
+            h('p', { class: 'muted small', lang: course }, x.scenario.lines.map((l) => l.speaker).filter((v, i, a) => a.indexOf(v) === i && !v.startsWith('(')).join(', ')),
             h(
               'p',
               { class: 'small dialogue-score' },
@@ -175,7 +176,7 @@ export function renderStretch(root: HTMLElement, chapter: number, nav: StretchNa
           { class: 'word-list compact' },
           x.cards.map((c) => {
             const known = isKnown(state.srs[srsKey(c.id)]);
-            return h('li', { class: known ? 'known' : '' }, known ? '✓ ' : '・', h('b', { lang: 'ms' }, c.term), ' — ', known ? gloss(c, lang) : '？');
+            return h('li', { class: known ? 'known' : '' }, known ? '✓ ' : '・', h('b', { lang: course }, c.term), ' — ', known ? gloss(c, lang) : '？');
           }),
         ),
       ),
@@ -187,7 +188,7 @@ export function renderStretch(root: HTMLElement, chapter: number, nav: StretchNa
           'ul',
           { class: 'word-list' },
           x.frames.map((f) =>
-            h('li', null, (state.frames[f.id]?.correct ?? 0) > 0 ? '✓ ' : '', h('b', { lang: 'ms' }, f.frame), h('br'), h('span', { class: 'muted small' }, lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en)),
+            h('li', null, (state.frames[f.id]?.correct ?? 0) > 0 ? '✓ ' : '', h('b', { lang: course }, f.frame), h('br'), h('span', { class: 'muted small' }, frameMeaning(f, lang))),
           ),
         ),
       ),

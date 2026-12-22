@@ -1,5 +1,6 @@
 // Session runner: one step at a time, progress bar, safe mistakes, summary at the end.
 import { content, gloss, srsKey } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { addStudySeconds, awardStamps, dialogueNeeded, isReady, nextChapter, recordDialogue, unseenStretchOpen } from '../core/progress';
 import { estimateMinutes, gameOf, requeue, type Session, type Step } from '../core/session';
@@ -232,7 +233,7 @@ function showSummary(
             'section',
             { class: 'card-box' },
             h('h2', null, t('sum.hardest')),
-            h('ul', { class: 'word-list' }, hardest.map((c) => h('li', null, h('b', { lang: 'ms' }, c.term), ' — ', gloss(c, lang)))),
+            h('ul', { class: 'word-list' }, hardest.map((c) => h('li', null, h('b', { lang: course }, c.term), ' — ', gloss(c, lang)))),
           )
         : null,
       h('p', { class: 'tip' }, tip),

@@ -14,7 +14,7 @@ function walk(dir: string): string[] {
 }
 
 /**
- * virtual:katakata-content — every *live* pack under content/ms, bundled into
+ * virtual:katakata-content — every *live* pack of every course (content/ms, content/en), bundled into
  * the app so it works offline. Draft packs stay in the repo but never ship.
  * Also lists recorded audio clips in public/audio (plan B for phones with no
  * Malay voice).
@@ -29,7 +29,8 @@ function contentPlugin(): Plugin {
     },
     load(source) {
       if (source !== resolved) return null;
-      const files = walk(join(root, 'content', 'ms')).filter((f) => f.endsWith('.json')).sort();
+      // content/<lang>/bacaan holds passages, not packs (src/core/bacaan.ts loads those).
+      const files = ['ms', 'en'].flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/]bacaan[\\/]/.test(f)).sort());
       const packs = [];
       for (const f of files) {
         this.addWatchFile(f);

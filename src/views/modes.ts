@@ -1,5 +1,6 @@
 // Sedia Kelas, Main (mini-games) and Jaring Kata screens.
-import { content, gloss, srsKey } from '../core/content';
+import { content, frameMeaning, gloss, srsKey, support } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { passageFor } from '../core/bacaan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
@@ -38,8 +39,8 @@ export function renderSediaList(root: HTMLElement, nav: ModeNav): void {
             h(
               'button',
               { class: 'list-item', type: 'button', onclick: () => nav.go(`sedia/${ch.chapter}`) },
-              h('span', { class: 'li-title' }, `${t('common.chapter', { n: ch.chapter })}  `, h('span', { lang: 'ms' }, ch.title.ms)),
-              h('span', { class: 'muted small' }, lang === 'ja' ? ch.title.ja ?? ch.title.en : ch.title.en),
+              h('span', { class: 'li-title' }, `${t('common.chapter', { n: ch.chapter })}  `, h('span', { lang: course }, ch.title.ms)),
+              h('span', { class: 'muted small' }, support(ch.title, lang)),
               checkpointBar(ch.chapter),
               h('span', { class: 'small cp-status' }, flamesLine(ch.chapter)),
             ),
@@ -65,8 +66,9 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       'div',
       { class: 'screen' },
       topBar(t('common.chapter', { n: chapter }), () => nav.go('sedia')),
-      h('h2', { lang: 'ms' }, ch.title.ms),
-      h('p', { class: 'muted' }, lang === 'ja' ? ch.title.ja ?? '' : ch.title.en),
+      h('h2', { lang: course }, ch.title.ms),
+      support(ch.title, lang) ? h('p', { class: 'muted' }, support(ch.title, lang)) : null,
+      ch.can ? h('p', { class: 'small chapter-can' }, '🎯 ', support(ch.can, lang)) : null,
       isReady(chapter) ? h('p', { class: 'ready-badge' }, '✅ ' + t('sedia.ready')) : null,
       checkpointBar(chapter),
       h('p', { class: 'small cp-status' }, flamesLine(chapter), ' · ', t('sedia.progress', { a: p.coreKnown, b: p.coreTotal })),
@@ -81,39 +83,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       dialogueSection(chapter, nav),
       // Every chapter has a short reading passage that doubles as listening and reading aloud (Sam, 12 Dec 2026).
       passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
-      // Chapter 4 teaches the aspect and frequency words: a way into the Sudah & Selalu drill (Sam, 3 Dec 2026).
-      chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
-      // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.
-      // Chapter 5 teaches adjectives (colours, sizes, taste, feelings): a way into the Warna & Saiz drill.
-      chapter === 5 ? button('🎨 ' + t('sifat.drill_button'), () => nav.go('sifat/ms'), 'btn btn-wide sifat-drill-btn') : null,
-      // Chapters 8 and 15 open Warna & Saiz Level 2 (Sam, 8 Dec 2026): things you buy and carry at 8; people, what they wear,
-      // lost things, shades and «yang» + a clause at 15.
-      chapter === 8 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/warna/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
-      chapter === 15 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/yang/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
-      // Chapters 9 to 11 open Sudah & Selalu Level 2: «di-» verbs and «pagi tadi» at 9, ber- verbs and «Setiap pagi … pukul …» at
-      // 10, meN- verbs («Awak sedang menulis apa?») at 11.
-      chapter === 9 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sudah/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
-      chapter === 10 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/kali/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
-      chapter === 11 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sedang/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
-      chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
-      // Jangan Silap! (Malay trouble spots, Sam 12 Dec 2026): pronouns, word order, -nya and ada open at chapter 2; tidak / bukan
-      // and Harganya at 3; the chapter 5 steps (rumah besar saya, yang merah, no word for 'is', ialah, adalah) at 5; counting words
-      // and doubled words at 8 (the counter chapter); «di» as a word or the di- prefix at 9 (the passive chapter).
-      chapter === 1 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/salam'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 2 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 3 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/tidak'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 5 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/ada'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 8 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/bilangan'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 9 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/di'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 13 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/modal'), 'btn btn-wide silap-drill-btn') : null,
-      chapter === 17 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/cakap'), 'btn btn-wide silap-drill-btn') : null,
-      // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
-      chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
-      // Chapter 14 opens Sebab & Kalau Level 2 (sambil, jadi, supaya, walaupun, mula-mula … akhirnya, jika).
-      chapter === 14 ? button('🔗 ' + t('sambung2.drill_button'), () => nav.go('sambung/ms/sebab/2'), 'btn btn-wide sambung-drill-btn sambung-drill-btn2') : null,
-      // Chapter 16 opens Lebih & Paling Level 2 (the two ter-, distance, age); the button opens the «ter» part, the chapter's point.
-      chapter === 16 ? button('⚖️ ' + t('banding2.drill_button'), () => nav.go('banding/ms/ter/2'), 'btn btn-wide banding-drill-btn banding-drill-btn2') : null,
-      h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: 'ms' }, f.frame), h('br'), h('span', { class: 'muted small' }, lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en))))),
+      course === 'ms' ? malayDrills(chapter, nav) : null,
+      h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
         ? h(
             'section',
@@ -132,12 +103,50 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
           ch.sedia_kelas.cards.map((id) => {
             const c = content.cards.get(id)!;
             const known = isKnown(state.srs[srsKey(id)]);
-            return h('li', { class: known ? 'known' : '' }, known ? '✓ ' : '・', h('b', { lang: 'ms' }, c.term), ' — ', known ? gloss(c, lang) : '？');
+            return h('li', { class: known ? 'known' : '' }, known ? '✓ ' : '・', h('b', { lang: course }, c.term), ' — ', known ? gloss(c, lang) : '？');
           }),
         ),
       ),
     ),
   );
+}
+
+/** The Malay course's drills, each on the chapter that teaches its words. */
+function malayDrills(chapter: number, nav: ModeNav): Array<HTMLElement | null> {
+  return [
+    // Chapter 4 teaches the aspect and frequency words: a way into the Sudah & Selalu drill (Sam, 3 Dec 2026).
+    chapter === 4 ? button('⏳ ' + t('kala.drill_button'), () => nav.go('kala/ms'), 'btn btn-wide kala-drill-btn') : null,
+    // Chapter 6 teaches comparison: a way into the Lebih & Paling drill.
+    // Chapter 5 teaches adjectives (colours, sizes, taste, feelings): a way into the Warna & Saiz drill.
+    chapter === 5 ? button('🎨 ' + t('sifat.drill_button'), () => nav.go('sifat/ms'), 'btn btn-wide sifat-drill-btn') : null,
+    // Chapters 8 and 15 open Warna & Saiz Level 2 (Sam, 8 Dec 2026): things you buy and carry at 8; people, what they wear,
+    // lost things, shades and «yang» + a clause at 15.
+    chapter === 8 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/warna/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
+    chapter === 15 ? button('🎨 ' + t('sifat.drill_button2'), () => nav.go('sifat/ms/yang/2'), 'btn btn-wide sifat-drill-btn sifat-drill-btn2') : null,
+    // Chapters 9 to 11 open Sudah & Selalu Level 2: «di-» verbs and «pagi tadi» at 9, ber- verbs and «Setiap pagi … pukul …» at
+    // 10, meN- verbs («Awak sedang menulis apa?») at 11.
+    chapter === 9 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sudah/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
+    chapter === 10 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/kali/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
+    chapter === 11 ? button('⏳ ' + t('kala.drill_button2'), () => nav.go('kala/ms/sedang/2'), 'btn btn-wide kala-drill-btn kala-drill-btn2') : null,
+    chapter === 6 ? button('⚖️ ' + t('banding.drill_button'), () => nav.go('banding/ms'), 'btn btn-wide banding-drill-btn') : null,
+    // Jangan Silap! (Malay trouble spots, Sam 12 Dec 2026): pronouns, word order, -nya and ada open at chapter 2; tidak / bukan
+    // and Harganya at 3; the chapter 5 steps (rumah besar saya, yang merah, no word for 'is', ialah, adalah) at 5; counting words
+    // and doubled words at 8 (the counter chapter); «di» as a word or the di- prefix at 9 (the passive chapter).
+    chapter === 1 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/salam'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 2 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 3 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/tidak'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 5 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/ada'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 8 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/bilangan'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 9 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/di'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 13 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/modal'), 'btn btn-wide silap-drill-btn') : null,
+    chapter === 17 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/cakap'), 'btn btn-wide silap-drill-btn') : null,
+    // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
+    chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
+    // Chapter 14 opens Sebab & Kalau Level 2 (sambil, jadi, supaya, walaupun, mula-mula … akhirnya, jika).
+    chapter === 14 ? button('🔗 ' + t('sambung2.drill_button'), () => nav.go('sambung/ms/sebab/2'), 'btn btn-wide sambung-drill-btn sambung-drill-btn2') : null,
+    // Chapter 16 opens Lebih & Paling Level 2 (the two ter-, distance, age); the button opens the «ter» part, the chapter's point.
+    chapter === 16 ? button('⚖️ ' + t('banding2.drill_button'), () => nav.go('banding/ms/ter/2'), 'btn btn-wide banding-drill-btn banding-drill-btn2') : null,
+  ];
 }
 
 /** The chapter dialogue (the 🔥 dialogue checkpoint): hear each line and choose the reply; 60 % right first time lights it. */
@@ -147,7 +156,7 @@ function dialogueSection(chapter: number, nav: ModeNav): HTMLElement | null {
   const cp = checkpoints(chapter).find((c) => c.kind === 'dialogue')!;
   const ch = content.chapters.find((c) => c.chapter === chapter)!;
   const lang = getLang();
-  const title = lang === 'ja' ? ch.scenario.title_ja ?? ch.scenario.title_en : ch.scenario.title_en;
+  const title = support({ en: ch.scenario.title_en, ja: ch.scenario.title_ja, my: ch.scenario.title_my }, lang);
   return h(
     'section',
     { class: 'card-box dialogue-box' },
@@ -181,7 +190,7 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
             h(
               'button',
               { class: 'list-item', type: 'button', onclick: () => nav.run(buildCari(s.id)) },
-              h('span', { class: 'li-title' }, cariCards(s.id).slice(0, 4).map((c) => c.image).join(' '), '  ', h('span', { lang: 'ms' }, s.title.ms)),
+              h('span', { class: 'li-title' }, cariCards(s.id).slice(0, 4).map((c) => c.image).join(' '), '  ', h('span', { lang: course }, s.title.ms)),
               h('span', { class: 'muted small' }, lang === 'ja' ? s.title.ja ?? s.title.en : s.title.en),
             ),
           ),
@@ -204,7 +213,7 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
             h(
               'button',
               { class: 'list-item', type: 'button', onclick: () => nav.run(buildSusun(ch.chapter)) },
-              h('span', { class: 'li-title' }, `${t('common.chapter', { n: ch.chapter })}  `, h('span', { lang: 'ms' }, ch.title.ms)),
+              h('span', { class: 'li-title' }, `${t('common.chapter', { n: ch.chapter })}  `, h('span', { lang: course }, ch.title.ms)),
               h('span', { class: 'muted small' }, `${ch.frames.length} ${t('misc.patterns')}`),
             ),
           ),
@@ -225,7 +234,7 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
         'div',
         { class: 'list' },
         game(t('game.kad.name'), hasWords ? t('game.kad.howto') : t('main.need_words'), () => nav.run(buildKad()), !hasWords),
-        game(t('game.cari.name'), t('game.cari.howto'), () => nav.go('main/cari')),
+        content.scenes.length ? game(t('game.cari.name'), t('game.cari.howto'), () => nav.go('main/cari')) : null,
         game(t('game.susun.name'), t('game.susun.howto'), () => nav.go('main/susun')),
       ),
       h('p', { class: 'muted small' }, t('main.phase2')),
@@ -257,7 +266,7 @@ export function renderJaring(root: HTMLElement, nav: ModeNav): void {
               h(
                 'div',
                 { class: 'jaring-word' },
-                h('button', { class: 'linklike', type: 'button', onclick: async () => { await editHook(c); draw(); } }, h('b', { lang: 'ms' }, c.term), ' — ', gloss(c, lang)),
+                h('button', { class: 'linklike', type: 'button', onclick: async () => { await editHook(c); draw(); } }, h('b', { lang: course }, c.term), ' — ', gloss(c, lang)),
                 chips(c),
               ),
             ),

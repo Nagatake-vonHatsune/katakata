@@ -2,7 +2,8 @@
 // nothing moves on by itself (Laju! has an optional clock). Keys: → Space PageDown next, ← PageUp back, 1 to 4 choose,
 // R reveal, H translations, P play. The run plays on a copy of the learner (beginClassRun), so no learner data changes.
 import { ClassRun, optionCount, rightOption, type ClassActivity, type ClassSource, type Slide, buildSlides } from '../core/classroom';
-import { content, gloss, lineMeaning } from '../core/content';
+import { course } from '../core/course';
+import { cardNote as noteOf, content, frameMeaning, gloss, lineMeaning, support } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { keyAction, type KeyAction } from '../core/keys';
 import { KALA_PART_ICON, KALA_PART_MS, buildMatches as kalaBuildMatches, type KalaShown } from '../core/kala';
@@ -56,12 +57,12 @@ function cardGloss(c: Card): HTMLElement {
 }
 
 function cardNote(c: Card): HTMLElement | null {
-  const note = getLang() === 'ja' && c.note_ja ? c.note_ja : c.note;
+  const note = noteOf(c, getLang());
   return note ? h('p', { class: 'cl-note' }, note) : null;
 }
 
 function lineNote(l: ScenarioLine): HTMLElement | null {
-  const note = getLang() === 'ja' && l.note_ja ? l.note_ja : l.note;
+  const note = support({ en: l.note, ja: l.note_ja, my: l.note_my }, getLang());
   return note ? h('p', { class: 'cl-note', 'data-line': l.id }, note) : null;
 }
 
@@ -237,7 +238,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     return h(
       'div',
       { class: 'cl-two cl-word' },
-      h('div', { class: 'cl-main' }, h('div', { class: 'cl-term', lang: 'ms' }, c.term), audio(c.term, c.id), c.register === 'formal' ? h('span', { class: 'chip chip-register' }, t('reg.formal')) : null),
+      h('div', { class: 'cl-main' }, h('div', { class: 'cl-term', lang: course }, c.term), audio(c.term, c.id), c.register === 'formal' ? h('span', { class: 'chip chip-register' }, t('reg.formal')) : null),
       h(
         'div',
         { class: 'cl-side' },
@@ -250,7 +251,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   const frameSlide = (s: Extract<Slide, { kind: 'frame' }>) => {
     const f = content.frames.get(s.frameId)!;
     const lang = getLang();
-    const meaning = lang === 'ja' && f.meaning_ja ? f.meaning_ja : f.meaning_en;
+    const meaning = frameMeaning(f, lang);
     const left = s.bank.map((w, i) => ({ w, i })).filter((x) => !run.built.includes(x.i));
     const decoys = f.decoys ?? [];
     return h(
@@ -262,10 +263,10 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         ? h(
             'div',
             { class: 'cl-answer' },
-            h('p', { class: 'cl-sentence', lang: 'ms' }, f.example),
+            h('p', { class: 'cl-sentence', lang: course }, f.example),
             audio(f.example),
-            h('p', { class: 'cl-pattern' }, `${t('game.susun.frame')}: `, h('span', { lang: 'ms' }, f.frame)),
-            decoys.length ? h('p', { class: 'cl-note' }, t('stretch.decoy_was'), ' ', h('b', { lang: 'ms' }, decoys.join(', '))) : null,
+            h('p', { class: 'cl-pattern' }, `${t('game.susun.frame')}: `, h('span', { lang: course }, f.frame)),
+            decoys.length ? h('p', { class: 'cl-note' }, t('stretch.decoy_was'), ' ', h('b', { lang: course }, decoys.join(', '))) : null,
           )
         : h(
             'div',
@@ -273,12 +274,12 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
             h(
               'div',
               { class: 'tiles tiles-answer cl-built', 'aria-label': 'answer' },
-              run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, s.bank[i])),
+              run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, s.bank[i])),
             ),
             h(
               'div',
               { class: 'tiles tiles-bank cl-bank' },
-              left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w)),
+              left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w)),
             ),
           ),
     );
@@ -289,7 +290,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     return h(
       'div',
       { class: 'cl-bubble' + (current ? ' current' : ''), 'data-line': l.id },
-      h('div', { class: 'cl-line' }, h('span', { class: 'cl-who' }, sp.who), ' ', h('span', { lang: 'ms', class: 'cl-ms' }, sp.text), audio(sp.text)),
+      h('div', { class: 'cl-line' }, h('span', { class: 'cl-who' }, sp.who), ' ', h('span', { lang: course, class: 'cl-ms' }, sp.text), audio(sp.text)),
       transShown(current) ? h('p', { class: 'cl-en' }, lineMeaning(l, getLang())) : null,
       lineNote(l),
     );
@@ -319,7 +320,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         s.options.map((o, i) =>
           numbered(
             i + 1,
-            h('span', null, h('span', { lang: 'ms' }, split(ref.line.speaker, o.ms).text), run.revealed && transShown(true) && o.en ? h('span', { class: 'cl-opt-en' }, lineMeaning(o, getLang())) : null),
+            h('span', null, h('span', { lang: course }, split(ref.line.speaker, o.ms).text), run.revealed && transShown(true) && lineMeaning(o, getLang()) ? h('span', { class: 'cl-opt-en' }, lineMeaning(o, getLang())) : null),
             optClass(i, right),
             () => act({ kind: 'choose', n: i + 1 }),
           ),
@@ -349,7 +350,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         'div',
         { class: 'cl-main' },
         h('p', { class: 'cl-instr' }, classAction('pick'), t('game.cari.prompt')),
-        h('div', { class: 'cl-term', lang: 'ms' }, target.term),
+        h('div', { class: 'cl-term', lang: course }, target.term),
         audio(target.term, target.id),
         transShown(true) ? cardGloss(target) : null,
       ),
@@ -385,7 +386,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('button', { class: 'cl-term cl-term-btn', type: 'button', lang: 'ms', onclick: () => void speak(c.term, { cardId: c.id }) }, c.term),
+        h('button', { class: 'cl-term cl-term-btn', type: 'button', lang: course, onclick: () => void speak(c.term, { cardId: c.id }) }, c.term),
         h('p', { class: 'cl-instr' }, classAction('pick'), t('sess.choose_meaning')),
         h('p', { class: 'small muted' }, t('teach.tap_word')),
         h('p', { class: 'cl-score' }, t('teach.laju_right', { n: run.right })),
@@ -416,8 +417,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       body = h(
         'div',
         { class: 'stack' },
-        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
-        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
       );
     } else {
       body = h(
@@ -437,7 +438,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   /** Sudah & Selalu: a picture (timeline or week strip) or Malay text, as the app shows it. */
   const kalaShown = (x: KalaShown, big: boolean): HTMLElement =>
-    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic' + (big ? ' kala-pic-big' : '') }, shownPicture(x, !big));
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: course }, x.text)) : h('span', { lang: course }, x.text)) : h('div', { class: 'kala-pic' + (big ? ' kala-pic-big' : '') }, shownPicture(x, !big));
 
   const kqSlide = (s: Extract<Slide, { kind: 'kq' }>) => {
     const q = s.q;
@@ -457,8 +458,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       body = h(
         'div',
         { class: 'stack' },
-        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
-        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
       );
     } else {
       const pics = q.options[0].kind !== 'ms';
@@ -493,7 +494,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   /** Lebih & Paling: bars, a gauge or Malay text, as the app shows them. */
   const bandingShown = (x: BandingShown | Shown2, big: boolean): HTMLElement =>
-    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic banding-pic' + (big ? ' kala-pic-big' : '') }, bandingPicture(x, !big));
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: course }, x.text)) : h('span', { lang: course }, x.text)) : h('div', { class: 'kala-pic banding-pic' + (big ? ' kala-pic-big' : '') }, bandingPicture(x, !big));
 
   const bqSlide = (s: Extract<Slide, { kind: 'bq' }>) => {
     const q = s.q;
@@ -511,8 +512,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       body = h(
         'div',
         { class: 'stack' },
-        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
-        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
       );
     } else {
       const pics = q.options[0].kind !== 'ms';
@@ -547,7 +548,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   /** Sebab & Kalau: a strip of steps, a reason, a 👍/👎 pair, a route, a fork or Malay text, as the app shows them. */
   const sambungShown = (x: SambungShown, big: boolean): HTMLElement =>
-    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic sambung-pic' + (big ? ' kala-pic-big' : '') }, sambungPicture(x, !big));
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: course }, x.text)) : h('span', { lang: course }, x.text)) : h('div', { class: 'kala-pic sambung-pic' + (big ? ' kala-pic-big' : '') }, sambungPicture(x, !big));
 
   const sqSlide = (s: Extract<Slide, { kind: 'sq' }>) => {
     const q = s.q;
@@ -565,8 +566,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       body = h(
         'div',
         { class: 'stack' },
-        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
-        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
       );
     } else {
       const pics = q.options[0].kind !== 'ms';
@@ -599,7 +600,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   /** Warna & Saiz: a picture or Malay text, as the app shows it; once revealed, the picture carries its Malay words. */
   const sifatShown = (x: SifatShown, big: boolean, words = false): HTMLElement =>
-    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.text)) : h('span', { lang: 'ms' }, x.text)) : h('div', { class: 'kala-pic sifat-pic' + (big ? ' kala-pic-big' : '') }, sifatPicture(x, { small: !big, words, names: words }));
+    x.kind === 'ms' ? (big ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: course }, x.text)) : h('span', { lang: course }, x.text)) : h('div', { class: 'kala-pic sifat-pic' + (big ? ' kala-pic-big' : '') }, sifatPicture(x, { small: !big, words, names: words }));
 
   const fqSlide = (s: Extract<Slide, { kind: 'fq' }>) => {
     const q = s.q;
@@ -617,8 +618,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       body = h(
         'div',
         { class: 'stack' },
-        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
-        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: 'ms', onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
+        h('div', { class: 'tiles tiles-answer cl-built' + (ok === true ? ' nm-built-ok' : ok === false ? ' nm-built-no' : '') }, run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, blocks[i]))),
+        run.revealed ? null : h('div', { class: 'tiles tiles-bank cl-bank' }, left.map((x, k) => h('button', { class: 'tile cl-tile', type: 'button', lang: course, onclick: () => act({ kind: 'choose', n: k + 1 }) }, h('span', { class: 'cl-num', 'aria-hidden': 'true' }, String(k + 1)), x.w))),
       );
     } else {
       const pics = q.options[0].kind !== 'ms';
@@ -634,7 +635,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('p', { class: 'cl-instr' }, classAction(q.dir), t(sifatPrompt(q)), q.ch ? [' ', h('span', { class: 'sifat-bab', lang: 'ms', 'data-ch': String(q.ch) }, q.ch === 6 ? t('sifat.bab6') : t('sifat.babn', { n: q.ch }))] : null),
+        h('p', { class: 'cl-instr' }, classAction(q.dir), t(sifatPrompt(q)), q.ch ? [' ', h('span', { class: 'sifat-bab', lang: course, 'data-ch': String(q.ch) }, q.ch === 6 ? t('sifat.bab6') : t('sifat.babn', { n: q.ch }))] : null),
         stage,
         run.revealed ? h('div', { class: 'stack cl-kq-answer' }, q.dir === 'build' || q.reading.variants.length ? readingBox(q.reading) : null, h('p', { class: 'small muted kala-meaning' }, '= ', meaning(q.meaning))) : null,
       ),

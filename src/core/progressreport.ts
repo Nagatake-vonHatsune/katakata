@@ -15,7 +15,7 @@ import { SAMBUNG_PART_MS2 } from './sambung2';
 import { BANDING_PART_MS2, L2_PARTS } from './banding2';
 import { SIFAT_PART_MS, SIFAT_PARTS } from './sifat';
 import {
-  chapterProgress, checkpoints, currentChapter, dialogueKey, dialogueReplyIds, dialogueScore, isReady, knownCount, minutesThisWeek, streak, stretchOpen, stretchPack, stretchProgress, weakestWords,
+  chapterProgress, checkpoints, currentChapter, dialogueKey, dialogueReplyIds, dialogueScore, hasStretchStamp, isReady, knownCount, minutesThisWeek, streak, stretchOpen, stretchPack, stretchProgress, weakestWords,
 } from './progress';
 import { REPORT_KIND, type ChapterProgressRow, type TeacherReport } from './report';
 import { dueIds } from './session';
@@ -27,7 +27,7 @@ export const REPORT_SCRIPT_ID = 'katakata-report';
 export function progressRowsFor(s: AppState): ChapterProgressRow[] {
   return content.chapters.map((ch) => {
     const cps = checkpoints(ch.chapter, s);
-    const stretch = stretchProgress(ch.chapter, s).done || s.stamps.some((x) => x.kind === 'stretch' && x.chapter === ch.chapter) ? 'done' : stretchOpen(ch.chapter, s) ? 'open' : undefined;
+    const stretch = stretchProgress(ch.chapter, s).done || hasStretchStamp(ch.chapter, s) ? 'done' : stretchOpen(ch.chapter, s) ? 'open' : undefined;
     return { chapter: ch.chapter, ...chapterProgress(ch.chapter, s), ready: isReady(ch.chapter, s), flames: cps.filter((c) => c.lit).length, checkpoints: cps.length, ...(stretch ? { stretch } : {}) };
   });
 }

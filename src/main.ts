@@ -1,5 +1,6 @@
 import './styles.css';
-import { content } from './core/content';
+import { content, setCourse } from './core/content';
+import { course, courseAvailable, DEFAULT_COURSE, readRoute, routeIn, savedCourse } from './core/course';
 import { loadShared } from './core/shared';
 import { isLang, setLang } from './core/i18n';
 import { buildToday, buildUlang, type Session } from './core/session';
@@ -26,6 +27,7 @@ import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { renderTahap3 } from './views/tahap3';
 import { deepLink } from './core/route';
+import { renderCourseClosed } from './views/course';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
 import { loadTeacher } from './core/teacher';
@@ -44,8 +46,9 @@ import { watchForPauses } from './views/action';
 const root = document.getElementById('app')!;
 let inSession = false;
 
+/** Open a screen of the course on screen («sedia/1» in the English course is «#/en/sedia/1»). */
 function go(route: string): void {
-  const target = '#/' + route;
+  const target = '#/' + routeIn(course, route);
   if (location.hash === target) render();
   else location.hash = target;
 }
@@ -117,13 +120,26 @@ function renderRoute(): void {
     const asked = deepLink(location.hash);
     return renderOnboarding(root, () => go(asked));
   }
-  const [route, arg, sub, extra] = location.hash.replace(/^#\/?/, '').split('/');
+  // The address says which course: its content goes on screen before anything is drawn. Opening another course's screen moves the
+  // learner to it; a Malay trainer opened from the English course only borrows the Malay content.
+  const at = readRoute(location.hash.replace(/^#\/?/, '').replace(/\/+$/, ''), savedCourse(state));
+  if (!courseAvailable(at.course)) {
+    setCourse(DEFAULT_COURSE);
+    return renderCourseClosed(root, go, at.course);
+  }
+  setCourse(at.course);
+  if (!at.keep && savedCourse(state) !== at.course)
+    update((s) => {
+      if (at.course === DEFAULT_COURSE) delete s.profile.course;
+      else s.profile.course = at.course;
+    });
+  const [route, arg, sub, extra] = at.route.split('/');
   switch (route) {
     case 'sedia':
       if (arg && sub === 'x') return renderStretch(root, Number(arg), nav);
       return arg ? renderSediaChapter(root, Number(arg), nav) : renderSediaList(root, nav);
     case 'ulang':
-      history.replaceState(null, '', '#/');
+      history.replaceState(null, '', '#/' + routeIn(course, ''));
       return run(buildUlang());
     case 'main':
       return renderMain(root, nav, arg);

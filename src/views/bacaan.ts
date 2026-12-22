@@ -5,6 +5,8 @@
  * review schedule doesn't change. The passages live in content/bacaan/cNN.json (src/core/bacaan.ts has the format).
  */
 import { getLang, t } from '../core/i18n';
+import { course, coursePrefix } from '../core/course';
+import { support } from '../core/content';
 import { askCount, build, passageFor, seeded, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
 import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
@@ -35,10 +37,11 @@ const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
 /** The questions a new visit asks: a set from the passage's bank that leaves out the last visits' where it can, in a new order. */
 const newAsked = (p: BPassage, key: string): number[] => freshPick(key, p.questions.length, askCount(p));
 
-/** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row). */
+/** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row;
+ *  an English passage has no English meaning, and a Malay one for the Malay interface). */
 function meaning(l: ShownLine): string {
   const ui = getLang();
-  return ui === 'ja' ? l.ja : ui === 'en' ? l.en : '';
+  return ui === 'ja' ? l.ja : ui === 'en' ? l.en : l.my ?? '';
 }
 
 /** A line as one string for the voice, with the speaker's name first. */
@@ -49,7 +52,7 @@ export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: s
   const chapter = Number(arg);
   const p = passageFor(chapter);
   if (!p) return go('sedia');
-  renderPassage(root, go, p, `sedia/${chapter}`, `bacaan:${chapter}`, chapter);
+  renderPassage(root, go, p, `sedia/${chapter}`, `${coursePrefix()}bacaan:${chapter}`, chapter);
 }
 
 /** A passage screen for any passage in the Bacaan format (Tahap 3 uses it too): `back` is the route of the back arrow, `key`
@@ -80,10 +83,10 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
       'div',
       { class: 'screen bacaan', 'data-chapter': String(p.chapter), 'data-mode': v.mode },
       topBar('📖 ' + t('bacaan.title'), () => (stopSpeech(), go(v.back))),
-      h('h2', { lang: 'ms' }, shown.title.ms),
-      ui === 'ms' ? null : h('p', { class: 'muted' }, ui === 'ja' ? shown.title.ja : shown.title.en),
-      h('p', { class: 'muted small' }, ui === 'ja' ? shown.setting.ja : shown.setting.en),
-      v.chapter === undefined ? null : readingPicture(v.chapter, ui),
+      h('h2', { lang: course }, shown.title.ms),
+      meaning(shown.title) ? h('p', { class: 'muted' }, meaning(shown.title)) : null,
+      h('p', { class: 'muted small' }, support(shown.setting, ui)),
+      v.chapter === undefined || p.lang ? null : readingPicture(v.chapter, ui),
       actionLine('read'),
       h('div', { class: 'row bacaan-tabs', role: 'group', 'aria-label': t('bacaan.title') }, tab('read', '📖 ' + t('bacaan.read')), tab('listen', '🎧 ' + t('bacaan.listen'))),
       h('p', { class: 'small bacaan-tip' }, v.mode === 'read' ? t('bacaan.tip_read') : t('bacaan.tip_listen')),
@@ -97,7 +100,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
           button('🐢 ' + t('bacaan.play_slow'), () => void speak(all, { slow: true }), 'btn btn-small btn-ghost bacaan-slow'),
           v.mode === 'listen'
             ? button((v.textShown ? '🙈 ' : '👁 ') + t(v.textShown ? 'bacaan.hide_text' : 'bacaan.show_text'), () => ((v.textShown = !v.textShown), redraw()), 'btn btn-small btn-ghost bacaan-reveal')
-            : ui === 'ms'
+            : !meaning(shown.lines[0])
               ? null
               : button(t(v.meanings ? 'bacaan.hide_meanings' : 'bacaan.show_meanings'), () => ((v.meanings = !v.meanings), redraw()), 'btn btn-small btn-ghost bacaan-meanings'),
         ),
@@ -142,7 +145,7 @@ function passageText(shown: ShownPassage, withMeaning: boolean): HTMLElement {
         'li',
         { class: 'bacaan-line' },
         h('button', { class: 'icon-btn bacaan-line-play', type: 'button', 'aria-label': t('bacaan.play_line'), onclick: () => void speak(l.ms) }, '🔊'),
-        h('span', null, l.who ? h('b', { lang: 'ms' }, l.who + ': ') : null, h('span', { lang: 'ms', class: 'bacaan-ms' }, l.ms), m ? h('br') : null, m ? h('span', { class: 'muted small bacaan-meaning' }, m) : null),
+        h('span', null, l.who ? h('b', { lang: course }, l.who + ': ') : null, h('span', { lang: course, class: 'bacaan-ms' }, l.ms), m ? h('br') : null, m ? h('span', { class: 'muted small bacaan-meaning' }, m) : null),
       );
     }),
   );
@@ -152,7 +155,7 @@ function passageText(shown: ShownPassage, withMeaning: boolean): HTMLElement {
 function label(l: ShownLine): HTMLElement {
   const m = meaning(l);
   if (!l.ms) return h('span', null, m || l.en);
-  return h('span', null, h('span', { lang: 'ms' }, l.ms), m ? h('span', { class: 'muted small' }, ' · ' + m) : null);
+  return h('span', null, h('span', { lang: course }, l.ms), m && m !== l.ms ? h('span', { class: 'muted small' }, ' · ' + m) : null);
 }
 
 function questionsSection(shown: ShownPassage, v: View, redraw: () => void): HTMLElement {

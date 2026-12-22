@@ -1,5 +1,6 @@
 // Tanya Cikgu list and 先生に送る (send to teacher).
 import { content } from '../core/content';
+import { course, courseOfId } from '../core/course';
 import { t } from '../core/i18n';
 import { chapterProgress, checkpoints, isReady, minutesThisWeek, stretchOpen, stretchProgress, weakestWords } from '../core/progress';
 import { type ChapterProgressRow, buildReport, reportFilename, type Section } from '../core/report';
@@ -30,7 +31,7 @@ export function renderTanya(root: HTMLElement, go: (r: string) => void): void {
           'div',
           { class: 'q-body' },
           h('span', { class: 'q-type' }, t(`tanya.type.${q.type}`)),
-          q.context.text ? h('b', { lang: 'ms' }, ' ', q.context.text) : null,
+          q.context.text ? h('b', { lang: courseOfId(q.context.id ?? '') }, ' ', q.context.text) : null,
           q.context.chapter ? h('span', { class: 'muted small' }, ` (${t('common.chapter', { n: q.context.chapter })})`) : null,
           q.text ? h('p', null, q.text) : null,
         ),
@@ -100,7 +101,7 @@ export async function sendToTeacher(): Promise<void> {
     row('questions', t('send.questions', { n: openQs.length }), openQs.length ? h('ul', { class: 'preview' }, openQs.slice(0, 5).map((q) => h('li', null, `${t(`tanya.type.${q.type}`)}: ${q.context.text ?? ''} ${q.text}`.trim()))) : null),
     row('reports', t('send.reports', { n: state.reports.length })),
     row('progress', t('send.progress')),
-    row('weakest', t('send.weakest'), weakest.length ? h('p', { class: 'preview small', lang: 'ms' }, weakest.map((w) => w.term).join(', ')) : null),
+    row('weakest', t('send.weakest'), weakest.length ? h('p', { class: 'preview small', lang: course }, weakest.map((w) => w.term).join(', ')) : null),
     row('minutes', t('send.minutes', { n: minutes })),
     h('p', { class: 'muted small' }, t('send.note')),
     h('div', { class: 'row' }, button(t('common.cancel'), () => close(false), 'btn btn-ghost'), button(t('send.go'), () => close(true), 'btn btn-primary')),
