@@ -22,6 +22,7 @@ import { renderSifat } from './views/sifat';
 import { renderSilap } from './views/silap';
 import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
+import { renderTahap3 } from './views/tahap3';
 import { deepLink } from './core/route';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
@@ -116,6 +117,8 @@ function render(): void {
       return renderSifat(root, go, arg, sub, extra);
     case 'lanjut':
       return renderLanjut(root, go, arg, sub);
+    case 'tahap3':
+      return renderTahap3(root, go, arg, sub);
     case 'silap':
       return renderSilap(root, go, arg, sub, extra);
     case 'konsep':

@@ -14,7 +14,10 @@ import { topBar } from './widgets';
 type Mode = 'read' | 'listen';
 
 interface View {
-  chapter: number;
+  /** The passage, where the back arrow goes, and the memory key that keeps repeat visits fresh. */
+  p: BPassage;
+  back: string;
+  key: string;
   /** The passage's questions this visit asks, in order. */
   asked: number[];
   seed: number;
@@ -26,7 +29,7 @@ interface View {
 
 const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
 /** The questions a new visit asks: a set from the passage's bank that leaves out the last visits' where it can, in a new order. */
-const newAsked = (p: BPassage): number[] => freshPick(`bacaan:${p.chapter}`, p.questions.length, askCount(p));
+const newAsked = (p: BPassage, key: string): number[] => freshPick(key, p.questions.length, askCount(p));
 
 /** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row). */
 function meaning(l: ShownLine): string {
@@ -42,12 +45,19 @@ export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: s
   const chapter = Number(arg);
   const p = passageFor(chapter);
   if (!p) return go('sedia');
-  const v: View = { chapter, seed: newSeed(), asked: newAsked(p), mode: 'read', meanings: false, textShown: false, picked: [] };
+  renderPassage(root, go, p, `sedia/${chapter}`, `bacaan:${chapter}`);
+}
+
+/** A passage screen for any passage in the Bacaan format (Tahap 3 uses it too): `back` is the route of the back arrow, `key`
+ *  the memory key that keeps a repeat visit's questions fresh. */
+export function renderPassage(root: HTMLElement, go: (r: string) => void, p: BPassage, back: string, key: string): void {
+  stopSpeech();
+  const v: View = { p, back, key, seed: newSeed(), asked: newAsked(p, key), mode: 'read', meanings: false, textShown: false, picked: [] };
   draw(root, go, v);
 }
 
 function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
-  const p = passageFor(v.chapter)!;
+  const p = v.p;
   const shown = build(p, seeded(v.seed), v.asked);
   if (v.picked.length !== shown.questions.length) v.picked = shown.questions.map(() => null);
   const ui = getLang();
@@ -64,8 +74,8 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
     root,
     h(
       'div',
-      { class: 'screen bacaan', 'data-chapter': String(v.chapter), 'data-mode': v.mode },
-      topBar('📖 ' + t('bacaan.title'), () => (stopSpeech(), go(`sedia/${v.chapter}`))),
+      { class: 'screen bacaan', 'data-chapter': String(p.chapter), 'data-mode': v.mode },
+      topBar('📖 ' + t('bacaan.title'), () => (stopSpeech(), go(v.back))),
       h('h2', { lang: 'ms' }, shown.title.ms),
       ui === 'ms' ? null : h('p', { class: 'muted' }, ui === 'ja' ? shown.title.ja : shown.title.en),
       h('p', { class: 'muted small' }, ui === 'ja' ? shown.setting.ja : shown.setting.en),
@@ -88,7 +98,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
         textVisible ? passageText(shown, v.meanings || v.mode === 'listen') : h('p', { class: 'muted bacaan-hidden' }, t('bacaan.hidden')),
       ),
       questionsSection(shown, v, redraw),
-      h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.asked = newAsked(p)), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
+      h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.asked = newAsked(p, v.key)), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
       h('p', { class: 'muted small' }, t('bacaan.practice_only'), ui === 'ja' && p.ja_review === 'pending' ? ' ' + t('guru.ja_draft') : ''),
     ),
   );
