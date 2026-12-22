@@ -97,9 +97,9 @@ function renderPart(root: HTMLElement, go: (r: string) => void, p: ImbPart): voi
   );
 }
 
-const optionText = (q: ImbQuestion, o: string) => (q.dir === 'meaning' ? imbMeaning(o, getLang()) : q.dir === 'sort' ? t(`imb.sort.${q.part}.${o}`) : o);
+export const optionText = (q: ImbQuestion, o: string) => (q.dir === 'meaning' ? imbMeaning(o, getLang()) : q.dir === 'sort' ? t(`imb.sort.${q.part}.${o}`) : o);
 
-function prompt(q: ImbQuestion): HTMLElement {
+export function prompt(q: ImbQuestion): HTMLElement {
   const x = q.item;
   if (q.dir === 'form') return h('div', { class: 'nm-ms-prompt imb-form-prompt' }, h('b', { lang: 'ms' }, IMB_PART_MS[q.part] + ' + ' + x.base), h('p', { class: 'small muted' }, '= ', gloss(x.form)));
   if (q.dir === 'root') return h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, x.form), listen(x.form));
@@ -207,3 +207,6 @@ function options(q: ImbQuestion, finish: (ok: boolean) => void): HTMLElement {
   });
   return list;
 }
+
+/** For the lesson booklet (src/views/booklet.ts): the question's prompt and an option's words, as the round shows them. */
+export { prompt as imbPrompt, optionText as imbOptionText };
