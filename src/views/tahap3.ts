@@ -12,6 +12,7 @@ import { button, h, mount } from '../core/ui';
 import { renderPassage } from './bacaan';
 import { LANJUT_CHAPTER, lanjutOpen } from './lanjut';
 import { topBar } from './widgets';
+import { ladderLinks } from './konsep';
 
 /** Tahap 3 opens with Lanjutan (chapter 17). */
 export const TAHAP3_CHAPTER = LANJUT_CHAPTER;
@@ -58,6 +59,7 @@ function hub(root: HTMLElement, go: (r: string) => void): void {
         ),
       ),
       h('p', { class: 'small muted' }, t('lanjut.practice_only')),
+      open ? ladderLinks('tahap3') : null,
     ),
   );
 }
