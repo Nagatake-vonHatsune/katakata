@@ -122,7 +122,7 @@ describe('multilingual ledger seed (content/ledger/seed/)', () => {
     // Retired after the seed (Sam, 11 Dec 2026): set, lupakan, fon keep their senses (no ID moves); their links are Retired.
     const after = ['L-0703', 'L-1689', 'L-1841'];
     const retired = ledger.filter((r) => r['Review status'] === 'Retired').map((r) => r.ID);
-    expect(retired).toHaveLength(11); // L-2040 kotak retired 9 Dec (merged into L-0359); the three above on 11 Dec; L-2047 bas 12 Dec (merged into L-0339 «bas / teksi»)
+    expect(retired).toHaveLength(12); // L-2040 kotak retired 9 Dec (merged into L-0359); the three above on 11 Dec; L-2047 bas 12 Dec (merged into L-0339 «bas / teksi»); L-2437 mata air 22 Dec (a duplicate of L-2419)
     // Rows added after the seed (L-2042 on, Sam 12 Dec 2026) take their senses and links in content/ledger/ (checked by content:check); the seed stays as built.
     const seeded = ledger.filter((r) => r.ID <= 'L-2041');
     for (const r of seeded) expect(withSense.has(r.ID), r.ID).toBe(r['Review status'] !== 'Retired');
