@@ -12,19 +12,19 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 |---|---|---|
 | [tense-aspect](#tense-aspect) | 24 / 2 | 12 / 0 |
 | [frequency](#frequency) | 9 / 3 | 1 / 4 |
-| [time-dates](#time-dates) | 22 / 0 | 5 / 1 |
+| [time-dates](#time-dates) | 23 / 0 | 5 / 1 |
 | [numbers-quantity](#numbers-quantity) | 12 / 3 | 3 / 2 |
 | [comparison](#comparison) | 14 / 2 | 2 / 3 |
 | [place-direction](#place-direction) | 12 / 1 | 4 / 2 |
 | [describing](#describing) | 26 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
-| [requests-politeness](#requests-politeness) | 19 / 0 | 12 / 1 |
-| [linking](#linking) | 17 / 1 | 7 / 1 |
+| [requests-politeness](#requests-politeness) | 20 / 0 | 12 / 1 |
+| [linking](#linking) | 18 / 1 | 7 / 1 |
 | [modality](#modality) | 7 / 2 | 3 / 3 |
-| [passive](#passive) | 10 / 1 | 0 / 5 |
+| [passive](#passive) | 12 / 1 | 0 / 5 |
 | [mishaps-apology](#mishaps-apology) | 8 / 1 | 5 / 1 |
 | [invitations](#invitations) | 7 / 2 | 5 / 2 |
-| [register](#register) | 4 / 3 | 3 / 2 |
+| [register](#register) | 10 / 2 | 3 / 2 |
 | [greetings-self](#greetings-self) | 6 / 2 | 3 / 3 |
 | [ms-affixes](#ms-affixes) | 23 / 0 | n/a |
 
@@ -63,10 +63,10 @@ Telling the time and dates · 時刻と日付 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/nombor/hari` `#/nombor/bulan` `#/nombor/masa` `#/kala/ms/bila` `g:c04-g02` `g:c04-g03` `g:c04-g05` `f:c04-f01` `f:c04-f07` `g:c09-g05` | `#/kala/ms/bila/2` `f:c10-f02` `f:c17-f04` | `lf:specifies_time` `lf:deadline` `lf:duration` | `lf:specifies_time@3` `lf:deadline@3` `lf:duration@3` | `lf:specifies_time@4` `lf:deadline@4` `lf:duration@4` |
+| ms | `#/nombor/hari` `#/nombor/bulan` `#/nombor/masa` `#/kala/ms/bila` `g:c04-g02` `g:c04-g03` `g:c04-g05` `f:c04-f01` `f:c04-f07` `g:c09-g05` | `#/kala/ms/bila/2` `f:c10-f02` `f:c17-f04` | `lf:specifies_time` `lf:deadline` `lf:duration` `#/tahap3/1` | `lf:specifies_time@3` `lf:deadline@3` `lf:duration@3` | `lf:specifies_time@4` `lf:deadline@4` `lf:duration@4` |
 | en † | **GAP** | `#/kala/en/when` `lf:specifies_time@1` | `focus:prepositions/time@2` | `focus:prepositions/time@3` | `focus:prepositions/time@4` |
 
-- ms B1: HS ms ladders
+- ms B1: Tahap 3 Bab 1 Di pejabat (ch17): a week of office times and dates (pukul, tarikh, Isnin to Sabtu), added with Sam's OK on 22 Dec 2026; HS ms ladders
 - ms B2: same, bands 3 to 4
 - ms C1: same
 - en A1: (no English Nombor & Masa)
@@ -146,12 +146,12 @@ Requests and politeness · 依頼と丁寧さ (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c01-g03` `g:c01-g05` `f:c01-f04` `g:c08-g06` `f:c08-f05` `g:c09-g06` | `g:c11-g06` `g:c12-g02..g05` `f:c12-f01` `f:c12-f02` `f:c12-f05` `g:c13-g03` `f:c16-f06` | `ep:office/report_deadline` `fw:request_reason_deadline` `lf:polite_request` `lf:indirect_request` | `lf:*@3` | `lf:*@4` |
+| ms | `g:c01-g03` `g:c01-g05` `f:c01-f04` `g:c08-g06` `f:c08-f05` `g:c09-g06` | `g:c11-g06` `g:c12-g02..g05` `f:c12-f01` `f:c12-f02` `f:c12-f05` `g:c13-g03` `f:c16-f06` | `ep:office/report_deadline` `fw:request_reason_deadline` `lf:polite_request` `lf:indirect_request` `#/tahap3/2` | `lf:*@3` | `lf:*@4` |
 | en † | **GAP** | `lf:basic_request@1` | `focus:softening/requests@2` `focus:softening/modals@2` `lesson:softening-lesson` `email:ask-info` `email:reschedule` | `focus:softening@3` `email:chase` `email:decline` | `focus:softening/advanced@4` `email:complaint` `email:apologise` |
 
 - ms A1: g:c09-g06 («Sila»)
 - ms A2: Stage 2 compulsory request card (ch12)
-- ms B1: ep:office/report_deadline (fw:request_reason_deadline)
+- ms B1: Tahap 3 Bab 2 Emel dan surat rasmi (ch17): formal emails and letters (dengan hormatnya, sukacita, sekian), added with Sam's OK on 22 Dec 2026; ep:office/report_deadline (fw:request_reason_deadline)
 - ms B2: ms ladders band 3. GAP: «mohon» has no ledger row
 - ms C1: ms ladders band 4
 
@@ -161,12 +161,12 @@ Linking: reason, condition, contrast, purpose, sequence · つなぎ言葉（理
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c04-g08` `g:c05-g03` `g:c05-g05` `g:c07-g04` `g:c07-g05` | `g:c14-g02..g08` `f:c14-f01..f06` `x14` `f:c18-f04` | `lf:linked_clauses` `lf:reason_phrase` `lf:condition_clause` `lf:contrast` | `lf:linked_clauses@3` `lf:reason_phrase@3` `lf:condition_clause@3` `lf:contrast@3` | **GAP** |
+| ms | `g:c04-g08` `g:c05-g03` `g:c05-g05` `g:c07-g04` `g:c07-g05` | `g:c14-g02..g08` `f:c14-f01..f06` `x14` `f:c18-f04` | `lf:linked_clauses` `lf:reason_phrase` `lf:condition_clause` `lf:contrast` `#/tahap3/6` | `lf:linked_clauses@3` `lf:reason_phrase@3` `lf:condition_clause@3` `lf:contrast@3` | **GAP** |
 | en † | **GAP** | `lf:gives_reason@1` | `focus:softening/conditionals@2` `talk:opinion-proposal` `fw:point_reason_example_point` | `focus:softening/conditionals@3` `lesson:biz-negotiating` | `focus:softening/advanced@4` |
 
 - ms A1: g:c04-g08 (sebelum, selepas); g:c05-g03 (tetapi), g:c05-g05 (sebab, kerana); g:c07-g04 (kemudian), g:c07-g05 (kalau)
 - ms A2: f:c18-f04 (jadi)
-- ms B1: (ms ladders)
+- ms B1: Tahap 3 Bab 6 Pendapat dan perbincangan (ch17): selain itu, kesimpulannya, pada pendapat saya, added with Sam's OK on 22 Dec 2026; (ms ladders)
 - ms B2: same, band 3
 - en C1: GAP: although, however, so that as a taught set
 
@@ -188,11 +188,11 @@ The passive · 受け身 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/silap/ms/di` `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `#/lanjut/imbuhan/di` `lf:passive_di` | `lf:passive_di@3` | **GAP** |
+| ms | `#/silap/ms/di` `g:c09-g02..g06` `f:c09-f01..f06` `x09` | `g:c11-g03` `f:c11-f02` `x18` | `#/lanjut/imbuhan/di` `lf:passive_di` `#/tahap3/2` `#/tahap3/3` | `lf:passive_di@3` | **GAP** |
 | en † | **GAP** | **GAP** | **GAP** | **GAP** | **GAP** |
 
 - ms A2: x18 «sudah … oleh»
-- ms B1: Lanjutan Imbuhan di- (ch17); (ms ladders)
+- ms B1: Tahap 3 Bab 2 and Bab 3 (ch17): di- forms in formal letters and the news (dilampirkan, dimaklumkan, dijangka, dipindahkan), added with Sam's OK on 22 Dec 2026; Lanjutan Imbuhan di- (ch17); (ms ladders)
 - ms B2: same
 - en B1: (no Focus topic; passives appear only incidentally)
 
@@ -228,12 +228,12 @@ Register: spoken and standard, casual and formal · 文体（話し言葉と書�
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c01-g08` `#/silap/ms/ganti` | `g:c17-g05..g08` `x17` | **GAP** | **GAP** | **GAP** |
+| ms | `g:c01-g08` `#/silap/ms/ganti` | `g:c17-g05..g08` `x17` | `#/tahap3/1/laras` `#/tahap3/2/laras` `#/tahap3/3/laras` `#/tahap3/4/laras` `#/tahap3/5/laras` `#/tahap3/6/laras` | **GAP** | **GAP** |
 | en † | **GAP** | **GAP** | `focus:emails@2` | `focus:emails@3` | `focus:emails@4` |
 
 - ms A1: g:c01-g08 (tidak / tak)
 - ms A2: ⚡ 17 casual pairs
-- ms B1: HS ms spoken forms with explainers
+- ms B1: Tahap 3 Laras bahasa (ch17, after Lanjutan): spoken and formal Malay side by side in all six units, added with Sam's OK on 22 Dec 2026; HS ms spoken forms with explainers
 - ms B2: (formal written Malay)
 - en B1: email gaps (too casual / right / too stiff)@2; the lesson "blunt" verdict
 - en B2: emails@3
