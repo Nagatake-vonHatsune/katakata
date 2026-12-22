@@ -38,6 +38,7 @@ jobs:
       LANJUT_SHOT_DIR: e2e-shots/lanjut
       SILAP_SHOT_DIR: e2e-shots/silap
       LESSON_SHOT_DIR: e2e-shots/lesson
+      TAHAP3_SHOT_DIR: e2e-shots/tahap3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -63,14 +64,14 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut silap lesson; do
+          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut silap lesson tahap3; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
-          echo "All eighteen e2e scripts passed."
+          echo "All nineteen e2e scripts passed."
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
