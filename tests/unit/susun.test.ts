@@ -60,7 +60,7 @@ describe('Susun Ayat alternatives', () => {
   it('a run picks a sentence the last runs did not use, where the frame has enough', () => {
     forgetRecent();
     const f = frames.get('ms-c06-f01')!;
-    expect(variants(f).length).toBe(3);
+    expect(variants(f).length).toBe(5);
     const picks = [0, 1, 2].map(() => pickVariant(f).ms);
     expect(new Set(picks).size).toBe(3);
   });

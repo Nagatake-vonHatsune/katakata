@@ -3,6 +3,7 @@
 // (#/tahap3/<n>/bacaan: the passage screen of Bacaan) and Laras bahasa (#/tahap3/<n>/laras: spoken and formal Malay side by
 // side, then a round). Opens with Lanjutan at chapter 17 (a teacher's device sees it at once). Practice only: nothing is
 // written (no record, no mistake log, no review schedule).
+import { followUp } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { UNITS, blankOf, larasRound, meaningIn, unitOf, wordRound, type LarasQuestion, type TLaras, type TUnit, type TWord, type WordQuestion } from '../core/tahap3';
@@ -123,7 +124,8 @@ function renderWords(root: HTMLElement, go: (r: string) => void, u: TUnit): void
 }
 
 function playWords(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
-  const qs = freshRound(`tahap3:${u.unit}:kata`, () => wordRound(u), (q) => `${q.dir}:${q.word.ms}`);
+  const make = () => wordRound(u);
+  const qs = freshRound(`tahap3:${u.unit}:kata`, make, (q) => `${q.dir}:${q.word.ms}`);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -133,6 +135,8 @@ function playWords(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => x.word.ms, kindOf: (x) => x.dir, key: `tahap3:${u.unit}:kata`, runIdOf: (x) => `${x.dir}:${x.word.ms}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         wordCard(q.word),
@@ -191,7 +195,8 @@ function renderLaras(root: HTMLElement, go: (r: string) => void, u: TUnit): void
 }
 
 function playLaras(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
-  const qs = freshRound(`tahap3:${u.unit}:laras`, () => larasRound(u), (q) => `${q.dir}:${q.item.casual}`);
+  const make = () => larasRound(u);
+  const qs = freshRound(`tahap3:${u.unit}:laras`, make, (q) => `${q.dir}:${q.item.casual}`);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -201,6 +206,8 @@ function playLaras(root: HTMLElement, go: (r: string) => void, u: TUnit): void {
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => x.item.casual, kindOf: (x) => x.dir, key: `tahap3:${u.unit}:laras`, runIdOf: (x) => `${x.dir}:${x.item.casual}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         ...(q.dir === 'spot' ? [h('p', { class: 'small' }, t('tahap3.laras.spoken_are', { w: q.item.casual_words.join(', ') }))] : []),
