@@ -126,7 +126,7 @@ export function renderSettings(root: HTMLElement, go: (r: string) => void): void
           toggle(t('rekod.backup_rem'), state.settings.backupReminder, (v) => update((s) => (s.settings.backupReminder = v))),
           toggle(t('settings.points'), state.settings.showPoints, (v) => update((s) => (s.settings.showPoints = v))),
           h('p', { class: 'muted small' }, t('settings.points_note')),
-          toggle(t('settings.nudge'), state.settings.nudge, (v) => update((s) => (s.settings.nudge = v))),
+          toggle(t('settings.nudge'), state.settings.nudge !== false, (v) => update((s) => (s.settings.nudge = v))),
           h('p', { class: 'muted small' }, t('settings.nudge_note')),
         ),
         h(
