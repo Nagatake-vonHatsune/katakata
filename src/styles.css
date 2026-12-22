@@ -1829,6 +1829,8 @@ a {
 .nm-phone { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.04em; padding: 12px 18px; border-radius: 16px; background: var(--surface-2); font-variant-numeric: tabular-nums; }
 .nm-daycard { font-size: 1.6rem; font-weight: 800; padding: 16px 24px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); }
 .nm-ms-prompt { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: 1.25rem; }
+/* A sentence with a gap reads as one line of text, not a stack of its three parts. */
+.nm-ms-prompt.silap-gap { display: block; }
 .nm-options-grid { grid-template-columns: 1fr 1fr; }
 .nm-opt { display: flex; align-items: center; gap: 10px; }
 .nm-options-grid .nm-opt { justify-content: center; }
