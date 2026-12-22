@@ -325,7 +325,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): vo
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
       recordAnswer(ok, { id: enKalaItem(q), game: 'kala', answer: answer ?? null, right: q.reading.text });
-      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => x.dir, key: `kala:en:${part}` });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `kala:en:${part}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBoxEn(q.reading),
