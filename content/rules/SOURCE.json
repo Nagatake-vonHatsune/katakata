@@ -12,6 +12,8 @@
     "stage-rules.json": { "from": "curriculum/stage-rules.json", "role": "the rules: gates, whole words, ter- superlatives, look-alike roots, register pairs, particles, disallowed forms" },
     "stage-rules-fixtures.json": { "from": "curriculum/stage-rules-fixtures.json", "role": "the cases tests/unit/stage-rules.test.ts runs" },
     "malay-proper-nouns.json": { "from": "curriculum/malay-proper-nouns.json", "role": "names the checks skip" },
-    "malay-roots.json": { "from": "curriculum/malay-roots.json", "role": "Sam's look-alike roots; must equal stage-rules.json lookalike_roots.sam_local" }
+    "malay-roots.json": { "from": "curriculum/malay-roots.json", "role": "Sam's look-alike roots; must equal stage-rules.json lookalike_roots.sam_local" },
+    "en.json": { "from": "written here, 22 Dec 2026", "role": "the English course's chapter rules (draft, listed for Sam): which word forms and patterns open in which chapter, and forms that are never right; tools/course-check.mjs applies them" },
+    "en-fixtures.json": { "from": "written here, 22 Dec 2026", "role": "the cases tests/unit/course-check.test.ts runs" }
   }
 }

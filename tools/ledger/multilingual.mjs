@@ -132,7 +132,8 @@ function resolveSense(byId, id) {
  *   cards:  card ID → the senses of its ledger row(s), in link order;
  *   senses: sense ID → {en, ja: the shared gloss; words: {en: [...], ja: [...]}, the English and Japanese words that share it
  *           (sense link «exact» on both sides)}.
- * Only senses of live Kata-Kata cards are kept, so the bundle stays small.
+ * Only senses of live Kata-Kata cards are kept, so the bundle stays small. A word that only a Kata-Kata course teaches (an English row
+ * with English course cards and no Hanashishou pack) is left out of `words`: those are the beginner words the gloss already says.
  */
 export function sharedMeanings(tabs, liveCardIds) {
   const senses = new Map(tabs.senses.rows.map((s) => [s.ID, s]));
@@ -147,7 +148,7 @@ export function sharedMeanings(tabs, liveCardIds) {
     const list = of.get(l['From ID']) ?? [];
     if (!list.some((x) => x.s === s.ID)) list.push({ s: s.ID, exact: l['Fit / subtype'] === 'exact' });
     of.set(l['From ID'], list);
-    if (l['Fit / subtype'] === 'exact') {
+    if (l['Fit / subtype'] === 'exact' && !(l['From ID'][0] === 'E' && w['Kata-Kata (card IDs)'].trim() && !w['Hanashishou (pack · band)'].trim())) {
       const e = exactWords.get(s.ID) ?? { L: [], E: [], J: [] };
       const form = w[wordForm[l['From ID'][0]]].trim();
       if (!e[l['From ID'][0]].includes(form)) e[l['From ID'][0]].push(form);
@@ -199,17 +200,18 @@ export function liveCards(root = ROOT) {
  * The ledger is the one word reference for both apps (Sam, 11 Dec 2026): a card's gloss comes from its ledger row. Each language
  * must be the row's whole Meaning, one of its «; » («；») parts, or the gloss of one of the row's senses (a card that teaches one
  * sense of a word with several, as «sekali» once / very). A card listed on several rows passes when one of them fits.
+ * The English course's cards are checked the same way against the English tab (`tab` = 'english').
  */
-export function cardGlossProblems(tabs, cards) {
+export function cardGlossProblems(tabs, cards, tab = 'ledger') {
   const senses = new Map(tabs.senses.rows.map((s) => [s.ID, s]));
   const senseOf = new Map(); // row ID → senses
   for (const l of tabs.links.rows) {
-    if (l.Type !== 'sense' || !live(l.Status) || l['From ID'][0] !== 'L') continue;
+    if (l.Type !== 'sense' || !live(l.Status) || wordTab[l['From ID'][0]] !== tab) continue;
     const s = resolveSense(senses, l['To ID']);
     if (s) senseOf.set(l['From ID'], [...(senseOf.get(l['From ID']) ?? []), s]);
   }
-  const rowsOf = new Map(); // card ID → ledger rows
-  for (const r of tabs.ledger.rows) {
+  const rowsOf = new Map(); // card ID → its rows on the tab (the Malay ledger, or the tab of another course's language)
+  for (const r of tabs[tab].rows) {
     if (!live(r['Review status'])) continue;
     for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter(Boolean)) rowsOf.set(id, [...(rowsOf.get(id) ?? []), r]);
   }

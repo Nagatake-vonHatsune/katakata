@@ -1,0 +1,351 @@
+{
+  "lang": "en",
+  "status": "draft",
+  "note": "The English course's chapter rules (content/en), drafted 22 Dec 2026 under Sam's overnight go-ahead and listed for him to change. tools/course-check.mjs applies them to every English string of a chapter: cards, pattern sentences, dialogue, wrong replies and the reading. A rule change needs Sam's approval and a fixture in en-fixtures.json; never edit a rule to make content pass.",
+  "standard": "British spelling, everyday Malaysian workplaces.",
+  "token": "[A-Za-z]+(?:['’][A-Za-z]+)*",
+  "names": [
+    "Tanaka",
+    "Kimura",
+    "Yamada",
+    "Sato",
+    "Suzuki",
+    "Kenji",
+    "Yuki",
+    "Hiro",
+    "Emi",
+    "Ken",
+    "Aini",
+    "Rahman",
+    "Mei",
+    "Ling",
+    "Siti",
+    "Kumar",
+    "Farah",
+    "Hafiz",
+    "Lim",
+    "Devi",
+    "Nora",
+    "Ali",
+    "Tan",
+    "Osaka",
+    "Tokyo",
+    "Kyoto",
+    "Sapporo",
+    "Fukuoka",
+    "Nagoya",
+    "Yokohama",
+    "Malaysia",
+    "Kuala",
+    "Lumpur",
+    "KL",
+    "Petaling",
+    "Jaya",
+    "PJ",
+    "Mont",
+    "Kiara",
+    "Bangsar",
+    "Shah",
+    "Alam",
+    "Subang",
+    "Johor",
+    "Bahru",
+    "Ipoh",
+    "Penang",
+    "Melaka"
+  ],
+  "endings": [
+    {
+      "pos": [
+        "noun"
+      ],
+      "add": [
+        "s"
+      ],
+      "from": 2,
+      "what": "the plural"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "add": [
+        "s"
+      ],
+      "from": 4,
+      "what": "he, she, it + -s"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "add": [
+        "ing"
+      ],
+      "from": 4,
+      "what": "-ing"
+    },
+    {
+      "pos": [
+        "adjective"
+      ],
+      "add": [
+        "er",
+        "est"
+      ],
+      "from": 6,
+      "what": "-er, -est"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "add": [
+        "ed"
+      ],
+      "from": 9,
+      "what": "-ed"
+    }
+  ],
+  "possessive_from": 2,
+  "irregular": [
+    {
+      "from": 2,
+      "what": "the plural",
+      "forms": {
+        "person": [
+          "people"
+        ],
+        "child": [
+          "children"
+        ],
+        "man": [
+          "men"
+        ],
+        "woman": [
+          "women"
+        ]
+      }
+    },
+    {
+      "from": 6,
+      "what": "-er, -est",
+      "forms": {
+        "good": [
+          "better",
+          "best"
+        ],
+        "bad": [
+          "worse",
+          "worst"
+        ],
+        "far": [
+          "further",
+          "furthest"
+        ]
+      }
+    },
+    {
+      "from": 9,
+      "what": "the past",
+      "forms": {
+        "am": [
+          "was"
+        ],
+        "is": [
+          "was"
+        ],
+        "are": [
+          "were"
+        ],
+        "do": [
+          "did",
+          "didn't"
+        ],
+        "have": [
+          "had"
+        ],
+        "go": [
+          "went"
+        ],
+        "come": [
+          "came"
+        ],
+        "see": [
+          "saw"
+        ],
+        "eat": [
+          "ate"
+        ],
+        "drink": [
+          "drank"
+        ],
+        "buy": [
+          "bought"
+        ],
+        "get": [
+          "got"
+        ],
+        "make": [
+          "made"
+        ],
+        "meet": [
+          "met"
+        ],
+        "take": [
+          "took"
+        ],
+        "leave": [
+          "left"
+        ],
+        "sleep": [
+          "slept"
+        ],
+        "say": [
+          "said"
+        ],
+        "pay": [
+          "paid"
+        ],
+        "read": [
+          "read"
+        ],
+        "write": [
+          "wrote"
+        ],
+        "speak": [
+          "spoke"
+        ],
+        "drive": [
+          "drove"
+        ],
+        "give": [
+          "gave"
+        ],
+        "find": [
+          "found"
+        ],
+        "feel": [
+          "felt"
+        ],
+        "think": [
+          "thought"
+        ],
+        "wake": [
+          "woke"
+        ],
+        "send": [
+          "sent"
+        ],
+        "sit": [
+          "sat"
+        ],
+        "forget": [
+          "forgot"
+        ]
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "present-continuous",
+      "from": 4,
+      "pattern": "(?:\\b(?:am|is|are)|['’](?:m|s|re))(?: not| you| he| she| it| we| they)? (?!(?:morning|evening|something|nothing|anything|everything|interesting|boring|parking|building|meeting)\\b)[a-z]+ing\\b",
+      "what": "I'm …ing now"
+    },
+    {
+      "id": "third-person-question",
+      "from": 4,
+      "pattern": "\\b(?:does|doesn['’]t)\\b",
+      "what": "does, doesn't"
+    },
+    {
+      "id": "would-like",
+      "from": 5,
+      "pattern": "(?:\\bwould|['’]d) like\\b",
+      "what": "I'd like …"
+    },
+    {
+      "id": "comparative",
+      "from": 6,
+      "pattern": "\\b(?:[a-z]+er|more [a-z]+|less [a-z]+) than\\b|\\bthe (?:most|least|best|worst|[a-z]{3,}est)\\b|\\bas [a-z]+ as\\b",
+      "what": "comparing"
+    },
+    {
+      "id": "there-is",
+      "from": 7,
+      "pattern": "\\b(?:[Tt]here (?:is|are|isn['’]t|aren['’]t)|[Tt]here['’]s|(?:[Ii]s|[Aa]re) there)\\b",
+      "what": "there is, there are"
+    },
+    {
+      "id": "past",
+      "from": 9,
+      "pattern": "\\b(?:was|were|wasn['’]t|weren['’]t|did|didn['’]t|yesterday|ago)\\b",
+      "what": "the past"
+    },
+    {
+      "id": "future",
+      "from": 9,
+      "pattern": "\\b(?:will|won['’]t)\\b|['’]ll\\b|\\bgoing to (?!the\\b|a\\b|an\\b|my\\b|your\\b|work\\b|school\\b|bed\\b)[a-z]+\\b",
+      "what": "will, going to"
+    },
+    {
+      "id": "present-perfect",
+      "from": 10,
+      "pattern": "\\b(?:have|has|haven['’]t|hasn['’]t|I['’]ve|you['’]ve|we['’]ve|they['’]ve) (?:never |ever |just |already )?(?:been|gone|done|seen|eaten|lived|worked|finished|started|tried|visited|met|had)\\b",
+      "what": "the present perfect"
+    },
+    {
+      "id": "passive",
+      "from": 10,
+      "pattern": "\\b(?:is|are|was|were) (?:made|written|sold|built|sent|paid|served|spoken) (?:in|by|at|from|with)\\b",
+      "what": "the passive"
+    }
+  ],
+  "never": [
+    {
+      "id": "a-an",
+      "pattern": "\\b[Aa] (?=[aeiou])(?!(?:uni|use|usual|euro|one\\b))[a-z]+|\\b[Aa]n (?=[bcdfgjklmnpqrstvwxyz])[a-z]+|\\b[Aa]n (?=h)(?!hour|honest|honour)[a-z]+",
+      "why": "a before a consonant sound, an before a vowel sound"
+    },
+    {
+      "id": "he-dont",
+      "pattern": "\\b(?:[Hh]e|[Ss]he|[Ii]t) (?:don['’]t|have|do|go|like|want|live|work)\\b",
+      "why": "he, she, it: doesn't, has, goes, likes"
+    },
+    {
+      "id": "did-past",
+      "pattern": "\\b(?:[Dd]id(?:n['’]t)?|[Dd]id not) (?:(?:you|he|she|it|we|they|I) )?(?:went|saw|ate|had|came|bought|got|made|took|was|were|[a-z]{2,}ed)\\b",
+      "why": "did already shows the past: «Did you go?», «I didn't go»"
+    },
+    {
+      "id": "double-comparative",
+      "pattern": "\\bmore (?:better|bigger|cheaper|smaller|faster|easier|nicer|older|newer|worse|taller|hotter|colder|nearer|busier)\\b",
+      "why": "more or -er, not both"
+    },
+    {
+      "id": "spelling",
+      "pattern": "\\b(?:color|favorite|center|gray|neighbor|theater|traveling|jewelry|kilometer|liter|tire)s?\\b",
+      "flags": "i",
+      "why": "British spelling: colour, favourite, centre, grey"
+    },
+    {
+      "id": "american-word",
+      "pattern": "\\b(?:elevator|restroom|sidewalk|soccer|vacation|gas station|parking lot|cell phone|cookies?|movie theater|subway)s?\\b",
+      "flags": "i",
+      "why": "the word used in Malaysia: lift, toilet, football, holiday, petrol station, car park"
+    },
+    {
+      "id": "san",
+      "pattern": "-(?:san|sama|kun|chan)\\b",
+      "flags": "i",
+      "why": "Mr or Ms in English, not -san"
+    },
+    {
+      "id": "faith",
+      "pattern": "\\b(?:assalamualaikum|salam|god bless|merry christmas|selamat hari raya)\\b",
+      "flags": "i",
+      "why": "no faith-specific greetings in class material"
+    }
+  ]
+}
