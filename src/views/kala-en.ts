@@ -17,6 +17,7 @@ import { hasEnglishVoice, speak, stopSpeech } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { shownPicture, timeline, weekPicture } from './kala-charts';
 import { topBar } from './widgets';
+import { actionFor, actionLine } from './action';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -293,7 +294,7 @@ export function explorerEn(part: EnPart): HTMLElement {
   return h(
     'div',
     { class: 'stack' },
-    h('p', { class: 'small muted' }, part === 'often' ? t('kala.en.tick') : t('kala.drag')),
+    actionLine('explore', null, { text: part === 'often' ? t('kala.en.tick') : t('kala.drag') }),
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('kala.who')), who),
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('kala.what')), what),
     stage,
@@ -357,7 +358,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): vo
         'div',
         { class: 'screen nm nm-round kala kala-round kala-en', 'data-part': part, 'data-dir': q.dir, 'data-l': 'en' },
         topBar(`${EN_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part)),
-        h('p', { class: 'instruction' }, t(q.dir === 'form' ? 'kala.en.q.form' : 'kala.en.q.' + q.dir)),
+        actionLine(actionFor(q.dir, !!q.options.length && q.options[0].kind !== 'en'), t(q.dir === 'form' ? 'kala.en.q.form' : 'kala.en.q.' + q.dir)),
         stage,
         body,
         feedback,

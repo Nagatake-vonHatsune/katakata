@@ -27,6 +27,7 @@ import { readingBox } from './nombor';
 import { chartContent, itemLabel, shownPicture, type BandingChart } from './banding-charts';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
+import { actionFor, actionLine } from './action';
 
 type AnyPart = BandingPart | BandingPart2;
 const PART_CHART: Record<AnyPart, BandingChart> = { lebih: 'compare', kurang: 'compare', sama: 'compare', paling: 'compare', sangat: 'degree', mana: 'compare', ter: 'compare' };
@@ -249,7 +250,7 @@ export function explorer(part: BandingPart, l2 = false): HTMLElement {
     return h(
       'div',
       { class: 'stack' },
-      h('p', { class: 'small muted' }, t('banding.gauge_hint')),
+      actionLine('explore', null, { text: t('banding.gauge_hint') }),
       h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('banding.thing')), what),
       stage,
       control,
@@ -304,7 +305,7 @@ export function explorer(part: BandingPart, l2 = false): HTMLElement {
   return h(
     'div',
     { class: 'stack' },
-    h('p', { class: 'small muted' }, t('banding.slide')),
+    actionLine('explore', null, { text: t('banding.slide') }),
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('banding.scene')), which),
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('banding.word')), word),
     stage,
@@ -346,7 +347,7 @@ export function terExplorer(): HTMLElement {
     );
   };
   draw();
-  return h('div', { class: 'stack banding-ter-explore' }, h('p', { class: 'small muted' }, t('banding2.explore_hint.ter')), h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('banding2.pick')), chips), stage, out);
+  return h('div', { class: 'stack banding-ter-explore' }, actionLine('explore', null, { text: t('banding2.explore_hint.ter') }), h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('banding2.pick')), chips), stage, out);
 }
 
 // ---------------------------------------------------------------- the round
@@ -418,7 +419,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2
         'div',
         { class: 'screen nm nm-round kala kala-round banding banding-round' + (l2 ? ' kala-round2 banding-round2' : ''), 'data-part': part, 'data-dir': q.dir },
         topBar(`${icon} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part, l2)),
-        h('p', { class: 'instruction' }, t(promptKey(q))),
+        actionLine(actionFor(q.dir, !!q.options.length && q.options[0].kind !== 'ms'), t(promptKey(q))),
         stage,
         body,
         feedback,

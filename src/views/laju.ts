@@ -14,6 +14,7 @@ import { button, h, mount, shuffle } from '../core/ui';
 import { pointsBadge, scorePill, scoreStats } from './points';
 import { topBar } from './widgets';
 import { logMistake } from '../core/mistakes';
+import { actionLine } from './action';
 
 export const LAJU_SECONDS = 60;
 export const LAJU_MIN_WORDS = 8;
@@ -158,6 +159,7 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
     }
     mount(
       stage,
+      actionLine('quick'),
       h('button', { class: 'laju-word', type: 'button', lang: 'ms', 'data-id': card.id, onclick: () => void speak(card.term, { cardId: card.id }) }, card.term),
       list,
       feedback,

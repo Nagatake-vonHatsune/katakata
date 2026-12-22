@@ -9,6 +9,7 @@ import { add, h } from '../../core/ui';
 import { audioButtons } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
+import { actionLine } from '../../views/action';
 
 type ReplyStep = Extract<Step, { kind: 'reply' }>;
 
@@ -93,7 +94,7 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
             prompt!.choices?.length ? null : lineNote(prompt!),
           )
         : null,
-      h('p', { class: 'instruction' }, t('stretch.reply'), ' ', h('span', { class: 'muted small' }, `(${who.who})`)),
+      actionLine('reply', [t('stretch.reply'), ' ', h('span', { class: 'muted small' }, `(${who.who})`)]),
       list,
       dk,
       result,

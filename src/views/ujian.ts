@@ -13,6 +13,7 @@ import { drillLevel2 as sambungL2 } from './sambung';
 import { conceptLabel } from './semak';
 import { drillLevel as sifatL1, drillLevel2 as sifatL2 } from './sifat';
 import { topBar } from './widgets';
+import { actionLine } from './action';
 
 /** The fresh-rounds key for the last test's items (memory only), so the next test asks others where it can. */
 const RECENT_KEY = 'ujian';
@@ -113,7 +114,7 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
         'div',
         { class: 'screen nm ujian ujian-run', 'data-kind': q.kind, 'data-concept': q.concept },
         topBar(`⏱️ ${i + 1} / ${qs.length}`, () => (finish(false), undefined), clock),
-        h('p', { class: 'instruction' }, t('ujian.q.' + q.kind)),
+        actionLine(q.kind === 'reply' ? 'reply' : 'pick', t('ujian.q.' + q.kind)),
         h('div', { class: 'nm-q-stage ujian-stage' }, promptEl(q)),
         list,
         h('div', { class: 'row' }, button(t('ujian.skip') + ' ›', () => ((i += 1), next()), 'btn btn-ghost ujian-skip')),
