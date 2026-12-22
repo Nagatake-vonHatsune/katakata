@@ -8,6 +8,7 @@ import { add, button, h } from '../../core/ui';
 import { contextFor, glossLine, sharedLine } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
+import { actionLine } from '../../views/action';
 
 type CariStep = Extract<Step, { kind: 'cari' }>;
 
@@ -71,7 +72,7 @@ function run(step: CariStep, ctx: GameContext): Promise<StepResult> {
       h(
         'div',
         { class: 'cari-prompt' },
-        h('p', { class: 'instruction' }, t('game.cari.prompt')),
+        actionLine('listen', t('game.cari.prompt')),
         h(
           'div',
           { class: 'audio-row' },

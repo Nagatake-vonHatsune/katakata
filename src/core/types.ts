@@ -172,6 +172,8 @@ export interface Settings {
   textSize: 's' | 'm' | 'l' | 'xl';
   /** Show points, speed bonus and combo during practice (records are kept either way). */
   showPoints: boolean;
+  /** Outline the next step, with a short tip, when the learner has paused for a long time (src/core/nudge.ts). Absent = on, so an older saved state stays as it is. */
+  nudge?: boolean;
 }
 
 export interface AppState {

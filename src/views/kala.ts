@@ -23,6 +23,7 @@ import { chartContent, dailyPicture, freqBoard, shownPicture, timeline, type Kal
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { kalaLangTabs, renderKalaEn } from './kala-en';
+import { actionFor, actionLine } from './action';
 
 const PART_CHART: Record<KalaPart, KalaChart> = { sudah: 'timeline', sedang: 'timeline', akan: 'timeline', pernah: 'timeline', kali: 'freq', bila: 'timeline' };
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -329,7 +330,7 @@ export function explorer(part: KalaPart, level?: KalaLevel2): HTMLElement {
   return h(
     'div',
     { class: 'stack' },
-    h('p', { class: 'small muted' }, part === 'kali' ? t('kala.tick') : t('kala.drag')),
+    actionLine('explore', null, { text: part === 'kali' ? t('kala.tick') : t('kala.drag') }),
     level && part === 'kali' ? mode : null,
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('kala.who')), who),
     h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('kala.what')), what),
@@ -407,7 +408,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, l
         'div',
         { class: 'screen nm nm-round kala kala-round' + (l2 ? ' kala-round2' : ''), 'data-part': part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
         topBar(`${KALA_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part, l2)),
-        h('p', { class: 'instruction' }, promptFor(q), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null),
+        actionLine(actionFor(q.dir, !!q.options.length && q.options[0].kind !== 'ms'), [promptFor(q), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null]),
         stage,
         body,
         feedback,
