@@ -11,6 +11,7 @@ import { checkGuru } from './guru-check.mjs';
 import { checkConcepts } from './concepts-check.mjs';
 import { docProblems } from './concepts-doc.mjs';
 import { checkVisuals } from './visuals-check.mjs';
+import { jaSupport } from './ja-support.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -134,6 +135,11 @@ if (!conceptErrors.length) errors.push(...docProblems().map((e) => `concepts: ${
 const visuals = checkVisuals();
 errors.push(...visuals.errors.map((e) => `visuals: ${e}`));
 
+// Japanese support text (content/source/ja-support.json, tools/ja-support.mjs). A pack that disagrees with the source is an error; a line
+// or note with no Japanese yet is only counted below (the app shows its English).
+const ja = jaSupport();
+errors.push(...ja.behind.map((f) => `${f}: Japanese support text is not the one in content/source/ja-support.json, run npm run ja:support`));
+
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
@@ -142,6 +148,8 @@ console.log(
   `guru: ${guru.files.filter((f) => !f.stage).length} chapter file(s) and ${guru.files.filter((f) => f.stage).length} stage file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`,
 );
 console.log(`visuals: ${visuals.ready} of ${visuals.total} reading picture(s) ready`);
+const jaGaps = [...ja.missing, ...ja.stale];
+console.log(`Japanese support text: ${jaGaps.length ? `${jaGaps.length} line(s) or note(s) still show English (${jaGaps.slice(0, 8).join(', ')}${jaGaps.length > 8 ? ', …' : ''}): add them to content/source/ja-support.json` : 'every dialogue line, wrong reply and card note has it'}`);
 console.log(`affix guard: ${flags.length} flags, ${passes.length} derivations checked; Stage 1 findings that do not block: ${notBlocking}`);
 if (errors.length) {
   console.error(errors.map((e) => `  ✗ ${e}`).join('\n'));

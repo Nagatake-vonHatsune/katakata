@@ -20,13 +20,15 @@ Writes:
                                             the sheet must now show (tools/ledger/writeback.py plan reads it).
 
 Card text comes from the ledger row (Malay, meanings, POS, affix tag), like a class card. The note gives one real line
-from a scene, the standard/spoken partner where the ledger or Sam names one, and the scenes that use the word.
+from a scene, the standard/spoken partner where the ledger or Sam names one, and the scenes that use the word; its Japanese
+(note_ja) comes from tools/bridge_note_ja.py.
 Card IDs are permanent (progress is keyed by them): a row keeps the ID it has in the ledger's card column, new cards are
 numbered after the highest ID in their pack, and the ID of a dropped card is never reused.
 Re-run after the ledger or Hanashishou's Malay scenes change; a second run gives identical files.
 """
 
 import csv
+import importlib.util
 import json
 import re
 import subprocess
@@ -34,6 +36,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+_spec = importlib.util.spec_from_file_location("bridge_note_ja", ROOT / "tools/bridge_note_ja.py")  # python3 -I does not search tools/
+bridge_ja = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(bridge_ja)
 SCENES = {
     "office": ("Pejabat", "At work", "仕事で"),
     "daily-life": ("Kehidupan harian", "Daily life", "毎日の暮らし"),
@@ -181,6 +186,8 @@ def main(hana, map_out=None):
             if m:
                 titles[m.group(1)] = v
 
+    ja_titles = bridge_ja.title_map(hana)
+
     # Existing cards: the ledger's card column (the sheet is the registry) says which row owns which ID, so a second run
     # before the write-back numbers the new cards the same way.
     registered = {i for row in ledger.values() for i in jambatan_ids(row)}
@@ -278,6 +285,7 @@ def main(hana, map_out=None):
             cid, old_card = f"ms-j-{idp}-{next_n[idp]:02d}", None
         term = row["Malay"]
         card_of[lid] = cid
+        note = note_for(row, r, old_card)
         packs.setdefault(pack, []).append({
             "id": cid,
             "lang": "ms",
@@ -286,7 +294,8 @@ def main(hana, map_out=None):
             "gloss_ja": row["Meaning (JA)"].strip(),
             "pos": row["POS"].strip(),
             "affix_tag": row["Affix tag"].strip() or ("chunk" if " " in term else "root"),
-            "note": note_for(row, r, old_card),
+            "note": note,
+            **({"note_ja": bridge_ja.note_ja(note, ja_titles)} if note else {}),
             "links": [{"type": "babak", "target": f"dunia-jambatan-{pack}"}],
             "scene": f"dunia-jambatan-{pack}",
             "chapter": 9,

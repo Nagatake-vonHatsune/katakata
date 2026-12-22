@@ -239,6 +239,7 @@ export function buildStretchDialogue(chapter: number): Session {
 export interface ReplyOption {
   ms: string;
   en: string;
+  ja?: string;
   correct: boolean;
   /** The line this option is, for a core dialogue (another line of the same dialogue). */
   lineId?: string;
@@ -254,9 +255,9 @@ export function replyOptions(lineId: string): { prompt: ScenarioLine | null; ans
   const { line, lines, index } = ref;
   const prompt = index > 0 ? lines[index - 1] : null;
   const before = lines.slice(0, Math.max(0, index - 1));
-  const right: ReplyOption = { ms: line.ms, en: line.en, correct: true, lineId: line.id };
+  const right: ReplyOption = { ms: line.ms, en: line.en, ja: line.ja, correct: true, lineId: line.id };
   const wrong: ReplyOption[] = line.choices?.length
-    ? line.choices.slice(0, 2).map((ms, i) => ({ ms, en: line.choices_en?.[i] ?? '', correct: false }))
+    ? line.choices.slice(0, 2).map((ms, i) => ({ ms, en: line.choices_en?.[i] ?? '', ja: line.choices_ja?.[i], correct: false }))
     : otherLineReplies(lines, index);
   return { prompt, answer: line, options: shuffle([right, ...wrong]), before };
 }
@@ -272,7 +273,7 @@ export function otherLineReplies(lines: ScenarioLine[], index: number): ReplyOpt
   const others = lines.filter((l, i) => i !== index && i !== index - 1 && l.ms !== line.ms && l.ms !== prompt?.ms);
   const same = shuffle(others.filter((l) => l.speaker === line.speaker));
   const rest = shuffle(others.filter((l) => l.speaker !== line.speaker));
-  return [...same, ...rest].slice(0, 2).map((l) => ({ ms: l.ms, en: l.en, correct: false, lineId: l.id }));
+  return [...same, ...rest].slice(0, 2).map((l) => ({ ms: l.ms, en: l.en, ja: l.ja, correct: false, lineId: l.id }));
 }
 
 /**

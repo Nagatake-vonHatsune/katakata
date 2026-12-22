@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "content:check": "node tools/check-content.mjs && node tools/ledger-links-check.mjs",
+    "ja:support": "node tools/ja-support.mjs --write",
     "ledger:shared": "node tools/ledger-links-check.mjs --write",
     "review:fixes": "node tools/review-fixes.mjs",
     "check": "npm run typecheck && npm run test && npm run build",

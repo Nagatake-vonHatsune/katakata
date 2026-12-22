@@ -113,6 +113,11 @@ export function srsKey(cardId: string): string {
   return content.alias.get(cardId) ?? cardId;
 }
 
+/** A dialogue line's (or reply's) meaning in the UI language; English where the Japanese is missing. */
+export function lineMeaning(l: { en: string; ja?: string }, lang: string): string {
+  return lang === 'ja' && l.ja ? l.ja : l.en;
+}
+
 /** Japanese learners see Japanese; English and Malay interfaces show the English meaning. */
 export function gloss(card: Card, lang: Lang): string {
   return lang === 'ja' ? card.gloss_ja : card.gloss_en;
