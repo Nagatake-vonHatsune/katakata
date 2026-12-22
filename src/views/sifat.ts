@@ -8,6 +8,7 @@
 // never sees it. Level 2 rounds have their own records (state.sifat2) and mistake IDs (sifat:ms2:…).
 import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { HANASHISHOU_URL } from '../core/bridge';
+import { PELANGI_MS } from '../core/pelangi';
 import { getLang, t } from '../core/i18n';
 import { hsPlayUrl } from '../core/kala';
 import { currentChapter } from '../core/progress';
@@ -28,6 +29,7 @@ import { colourLabel, sifatPicture } from './sifat-pictures';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { renderAbc } from './sifat-abc';
+import { renderPelangi } from './pelangi';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -138,6 +140,10 @@ function openReadFirst(part: SifatPart, level: SifatLevel = drillLevel()): void 
   requestAnimationFrame(() => document.querySelector('.sheet')?.scrollTo(0, 0));
 }
 
+/** The way to the rainbow slider: on the hub and on the colours part, beside the trainer. */
+const pelangiLink = (go: (r: string) => void): HTMLElement =>
+  h('button', { class: 'list-item nm-part-item pl-hub-item', type: 'button', onclick: () => go('sifat/ms/pelangi') }, h('span', { class: 'li-title' }, h('span', { 'aria-hidden': 'true' }, '🌈  '), h('span', { lang: 'ms' }, PELANGI_MS)), h('span', { class: 'muted small' }, t('pelangi.hub')));
+
 // ---------------------------------------------------------------- hub
 
 export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: string, arg?: string, sub?: string): void {
@@ -146,6 +152,8 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
   if (lang !== 'ms') return void history.replaceState(null, '', '#/sifat/ms'), renderSifat(root, go, 'ms', arg);
   // #/sifat/ms/abc[/<step>]: the A·B·C comparison pack (sifat-abc.ts).
   if (arg === 'abc') return renderAbc(root, go, sub);
+  // #/sifat/ms/pelangi: the rainbow colour slider (pelangi.ts).
+  if (arg === 'pelangi') return renderPelangi(root, go);
   if (arg && (SIFAT_PARTS as string[]).includes(arg)) {
     // #/sifat/ms/<part>/2 is Level 2; where it is not open (before chapter 8, or «yang» before 15) the Level 1 screen shows.
     if (sub === '2' && !l2Here(arg as SifatPart)) return void history.replaceState(null, '', `#/sifat/ms/${arg}`), renderPart(root, go, arg as SifatPart);
@@ -173,6 +181,7 @@ export function renderSifat(root: HTMLElement, go: (r: string) => void, lang?: s
           ),
         ),
       ),
+      pelangiLink(go),
       h(
         'section',
         { class: 'stack abc-hub' },
@@ -232,6 +241,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: SifatPart,
       sifatReadFirst(part, true, level),
       button(t('nm.play'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide nm-play sifat-play'),
       h('section', { class: 'card-box nm-explore sifat-explore' }, h('h3', null, t('nm.explore')), l2 ? explorer2(part, level as SifatLevel2) : explorer(part, level)),
+      part === 'warna' ? pelangiLink(go) : null,
       voiceNote(),
       h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
