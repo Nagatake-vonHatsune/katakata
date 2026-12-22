@@ -34,6 +34,15 @@ called out; **P** plays the Malay again (▶ and 🐢 on screen for normal and s
 **A class run never changes anyone's data:** no reviews, stamps, 🔥, points, streaks, records or mistakes are saved. The
 learner on the device is exactly as before when the run ends.
 
+## 1b. A whole class from one chapter: 📋 Class lessons
+
+Home → 🎓 Teacher menu → 📋 **Class lessons** (or `#/pelajaran`). Pick a chapter: the app shows a two-hour lesson in nine
+parts along the top (warm-up, reading and listening, new words, grammar point, sentence patterns, drill, dialogue, ⚡ stretch,
+exit check), each with its minutes. The part you are on shows a clock (it only counts; nothing beeps), a tip on how to run it,
+and its steps. Press a step (or its number key) to put it on screen; when a class run ends, «Back to the lesson» brings you
+back. Reading, Guru, Jangan Silap and Imbuhan open as their own screens with a green chip in the corner back to the lesson.
+→ or the clicker moves to the next part. 🖨 prints the plan on A4. As with every class run, nobody's data changes.
+
 ## 2. One-to-one lessons: the memory-card routine
 
 A **memory card** (💾) is one file with a student's whole progress, like a game console's memory card. It works on the

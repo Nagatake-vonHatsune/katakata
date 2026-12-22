@@ -301,6 +301,7 @@ export function teacherMenu(nav: TeacherNav): HTMLElement {
     h(
       'div',
       { class: 'row' },
+      button('📋 ' + t('lesson.title'), () => nav.go('pelajaran'), 'btn btn-primary teacher-lessons'),
       button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru'),
       ...(teacherHooks.menu?.(nav) ?? []),
       h('a', { class: 'btn link-btn teacher-desk-link', href: './teacher/' }, '🗂️ ', t('teach.desk')),
