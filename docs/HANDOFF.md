@@ -371,6 +371,13 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 - Checks: `npm run check && node tests/e2e/smoke.cjs && node tests/e2e/fun.cjs && node tests/e2e/nombor.cjs && node tests/e2e/kala.cjs && node tests/e2e/kala-en.cjs && node tests/e2e/stretch.cjs && node tests/e2e/teacher.cjs && node tests/e2e/cards.cjs && node tests/e2e/guru.cjs && node tests/e2e/guru-print.cjs && node tests/e2e/banding.cjs && node tests/e2e/sambung.cjs && node tests/e2e/konsep.cjs && node tests/e2e/sifat.cjs && node tests/e2e/bacaan.cjs && node tests/e2e/lanjut.cjs && node tests/e2e/silap.cjs` (against `vite preview --port 4173`).
   On GitHub: the `check` workflow runs `npm run check`; the `e2e` workflow (`.github/workflows/e2e.yml`, 11 Dec 2026) runs these seventeen scripts against `vite preview --port 4173` with Playwright 1.63.0 and Chromium, on every pull request and push to main, and uploads their screenshots if one fails. It maps the system font to Inter (`.github/fonts/56-prefer-inter.conf`, a stand-in for the phone's SF Pro); with Ubuntu's default DejaVu Sans the 844×390 fit checks fail. A Claude Duet session cannot run them itself (no browser download there), so it reads the `e2e` result on the pull request instead.
 
+## Reading pictures (22 Dec 2026, a pull request)
+
+Slot for a text-free Canva picture under each Bacaan reading's setting line: `content/visuals/bacaan.json`,
+`src/core/visuals.ts`, `tools/visuals-check.mjs` (in `content:check`), `docs/visuals.md`. Six chapters listed (1, 3, 5, 7, 12,
+13), none ready: the files wait on the work environment being allowed to download from Canva. To add one: put
+`<file>-640.webp` and `<file>-1280.webp` in `public/visuals/bacaan/`, set `ready` to true, run `npm run check`.
+
 ## Bigger pools (12 Dec 2026, a pull request)
 
 - Measured after fresh rounds (400 seeded runs, back-to-back repeat share): the parts still above 10 % had small pools. Each grew from words placed by its chapter, no ledger rows added.
