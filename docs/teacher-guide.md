@@ -41,7 +41,7 @@ parts along the top (warm-up, reading and listening, new words, grammar point, s
 exit check), each with its minutes. The part you are on shows a clock (it only counts; nothing beeps), a tip on how to run it,
 and its steps. Press a step (or its number key) to put it on screen; when a class run ends, «Back to the lesson» brings you
 back. Reading, Guru, Jangan Silap and Imbuhan open as their own screens with a green chip in the corner back to the lesson.
-→ or the clicker moves to the next part. 🖨 prints the plan on A4. As with every class run, nobody's data changes.
+→ or the clicker moves to the next part. 🖨 prints the plan, a student booklet (the whole lesson as worksheets, no answers) or a teacher booklet (answers marked and a key), on A4 in versions A, B and C: print the same version for the class and for yourself so the key matches. As with every class run, nobody's data changes.
 
 ## 2. One-to-one lessons: the memory-card routine
 
