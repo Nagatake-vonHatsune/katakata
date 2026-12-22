@@ -114,6 +114,15 @@ const ROUNDS = [
     await page.goto(BASE + '#/silap/ms/ganti/a');
     await page.locator('.nm-play').click();
     await page.waitForSelector('.silap-round .options');
+    const gap = page.locator('.silap-gap');
+    if (await gap.count()) assert(await gap.evaluate((p) => {
+      const range = document.createRange();
+      const before = p.firstChild.nodeType === 3 && p.firstChild.data.trim() ? p.firstChild : p.lastChild;
+      range.selectNodeContents(before);
+      const t = range.getClientRects()[0];
+      const b = p.querySelector('.silap-blank').getBoundingClientRect();
+      return Math.abs((t.top + t.bottom) / 2 - (b.top + b.bottom) / 2) < 8 || t.width + b.width > p.clientWidth;
+    }), 'the sentence with the gap reads on one line');
     await wait(page, 15);
     assert(!(await tipShown(page)) && !(await outlined(page)).length, 'no tip after 15 seconds');
     const focusBefore = await page.evaluate(() => document.activeElement && document.activeElement.className);
