@@ -2892,7 +2892,7 @@ export function readFirstStrings(part: SifatPart, level: SifatLevel = 5): Array<
  * content/concepts/hanashishou-index.json records):
  *   warna    daily-life/lost_wallet «Warna coklat. Ada IC saya …» (band 1); home-condo/lift_chat «Merah jambu, wah! …» (band ≤ 2)
  *   saiz     daily-life/return_item «Baju ini kecil sangat.» (band ≤ 2); daily-life/shoe_size «Kecil. Ada saiz 42?» (band ≤ 2)
- *   susunan  social/miku_karaoke «Ada teh panas?» (band 1)
+ *   susunan  social/karaoke_night «Ada teh panas?» (band 1)
  *   tidak    daily-life/wrong_order «Saya tunggu. Tak pedas, ya.» (band 1, the spoken «tak»)
  *   yang     daily-life/shoe_size «Okey. Saya cuba yang hitam.» (band 1)
  *   rasa     office/team_dinner «Sikit boleh. Jangan pedas sangat.» (band 1)
@@ -2902,7 +2902,7 @@ export function readFirstStrings(part: SifatPart, level: SifatLevel = 5): Array<
 export const HS_EPISODES: Record<SifatPart, Array<{ pack: string; episode: string; chapter: number }>> = {
   warna: [{ pack: 'daily-life', episode: 'lost_wallet', chapter: 16 }, { pack: 'home-condo', episode: 'lift_chat', chapter: 17 }],
   saiz: [{ pack: 'daily-life', episode: 'return_item', chapter: 17 }, { pack: 'daily-life', episode: 'shoe_size', chapter: 17 }],
-  susunan: [{ pack: 'social', episode: 'miku_karaoke', chapter: 17 }],
+  susunan: [{ pack: 'social', episode: 'karaoke_night', chapter: 17 }],
   tidak: [{ pack: 'daily-life', episode: 'wrong_order', chapter: 16 }],
   yang: [{ pack: 'daily-life', episode: 'shoe_size', chapter: 17 }],
   rasa: [{ pack: 'office', episode: 'team_dinner', chapter: 17 }],
