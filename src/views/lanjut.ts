@@ -3,6 +3,7 @@
 // meaning, an example sentence and a usage note) and an eight-question round (meaning, pick the idiom, fill the sentence, which
 // body word). Opens at chapter 17 (a teacher's device sees it at once). Practice only: nothing is written (no record, no
 // mistake log, no review schedule). Imbuhan (#/lanjut/imbuhan[/<part>]) is in lanjut-imbuhan.ts.
+import { followUp } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
@@ -121,7 +122,8 @@ function renderSet(root: HTMLElement, go: (r: string) => void, set: SimpulanSet)
 const optionText = (q: SimpulanQuestion, o: string) => (q.dir === 'meaning' ? meaningText(o, getLang()) : o);
 
 function playRound(root: HTMLElement, go: (r: string) => void, set: SimpulanSet): void {
-  const qs = freshRound(`lanjut:simpulan:${set}`, () => simpulanRound(set), (q) => `${q.dir}:${q.idiom.id}`);
+  const make = () => simpulanRound(set);
+  const qs = freshRound(`lanjut:simpulan:${set}`, make, (q) => `${q.dir}:${q.idiom.id}`);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -131,6 +133,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: SimpulanSet)
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean, chosen: string) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => x.idiom.id, kindOf: (x) => x.dir, key: `lanjut:simpulan:${set}`, runIdOf: (x) => `${x.dir}:${x.idiom.id}` });
       const trap = q.dir === 'meaning' && chosen.startsWith('lit:');
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),

@@ -3,6 +3,7 @@
 // five-item round (read, pick a picture, build, read, fix a slip) and a summary. Route #/sifat/ms/abc[/<step>].
 // Steps open by chapter like the rest of Warna & Saiz (A at chapter 5, B to E at chapter 6; a teacher's device sees all).
 // Practice only: nothing is written (no record, no mistake log, no review schedule).
+import { followUp } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
@@ -100,7 +101,8 @@ function renderStep(root: HTMLElement, go: (r: string) => void, step: AbcStep): 
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): void {
-  const qs = freshRound(`sifat:abc:${step}`, () => abcRound(step), (q) => q.reading.text);
+  const make = () => abcRound(step);
+  const qs = freshRound(`sifat:abc:${step}`, make, (q) => q.reading.text);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -110,6 +112,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): v
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => x.reading.text, kindOf: (x) => x.dir, key: `sifat:abc:${step}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         pic(q.shown, { words: true }),

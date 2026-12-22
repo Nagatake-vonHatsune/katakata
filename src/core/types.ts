@@ -243,6 +243,25 @@ export interface AppState {
    * Added 11 Dec 2026; migrate() gives old saves an empty record.
    */
   banding2: Record<string, Record<string, { plays: number; best: number; total: number; last?: string }>>;
+  /**
+   * Concept review (Sam, 22 Dec 2026; src/core/review.ts): the trainer concepts the learner missed, by concept ID
+   * ("kala:ms2:sudah", "nombor:jam"). Optional: absent until the first miss, and removed when the last concept clears, so
+   * old saves and seeded states are unchanged. Class runs never write to it.
+   */
+  review?: Record<string, ConceptReview>;
+}
+
+/** One concept waiting for review. */
+export interface ConceptReview {
+  game: MistakeGame;
+  /** Right answers still needed on questions other than the missed ones. */
+  need: number;
+  /** The missed item IDs (newest last, at most REVIEW_KEEP): later rounds steer away from them. */
+  missed: string[];
+  /** Misses on this concept since it last cleared. */
+  misses: number;
+  /** ISO time of the last miss. */
+  last: string;
 }
 
 export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';

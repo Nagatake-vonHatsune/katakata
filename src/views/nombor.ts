@@ -1,6 +1,7 @@
 // Nombor & Masa: a standalone mode, open from day one (Sam, 15 Nov 2026). Six parts (numbers, days, months and dates,
 // fractions, money, time), each with a hands-on explorer (roll the numbers, turn the calendar, spin the clock), a chart,
 // draft memory hooks, and an 8-question round. Practice only: nothing here touches the review schedule.
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import {
   buildMatches, dateReading, DAYS, dayAfter, decimalReading, FRACTIONS, formatMoney, formatNumber, moneyReading, NUMBER_LEVELS, numberReading, PART_CHART, PARTS, percentReading, phoneReading, randomDate,
@@ -15,7 +16,7 @@ import {
 } from './nombor-charts';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
-import { logMistake, nomborItem, shownLabel } from '../core/mistakes';
+import { nomborItem, shownLabel } from '../core/mistakes';
 import { update } from '../core/state';
 
 export const PART_MS: Record<PartId, string> = { nombor: 'Nombor', hari: 'Hari', bulan: 'Bulan dan tarikh', pecahan: 'Pecahan dan peratus', wang: 'Wang', masa: 'Masa' };
@@ -409,7 +410,9 @@ export function promptFor(q: Question): string {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): void {
-  const qs = round(part, Math.random, level);
+  const make = () => round(part, Math.random, level);
+  const idOf = (q: Question) => nomborItem(q);
+  const qs = reviewRound(`nombor:${part}:${level}`, make, idOf, nomborItem);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -421,7 +424,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): vo
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: nomborItem(q), game: 'nombor', answer: answer ?? null, right: q.dir === 'pick' ? shownLabel(q.options[q.answer]) : q.reading.text });
+      recordAnswer(ok, { id: nomborItem(q), game: 'nombor', answer: answer ?? null, right: q.dir === 'pick' ? shownLabel(q.options[q.answer]) : q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `nombor:${part}:${level}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),

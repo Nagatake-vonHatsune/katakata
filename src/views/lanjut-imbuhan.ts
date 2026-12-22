@@ -2,6 +2,7 @@
 // part's card (how the affix works, the meN- sound-change table where it applies, and its words with their roots and ledger
 // meanings) and an eight-question round. The wrong spellings in a spelling question are shown only as options, crossed out once
 // answered, and never spoken. Practice only: nothing is written.
+import { followUp } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { IMB, IMB_PARTS, IMB_PART_MS, imbMeaning, imbRound, meaningOf, type ImbItem, type ImbPart, type ImbQuestion } from '../core/imbuhan';
@@ -126,7 +127,8 @@ function answerCard(q: ImbQuestion): HTMLElement {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, p: ImbPart): void {
-  const qs = freshRound(`lanjut:imbuhan:${p}`, () => imbRound(p), (q) => `${q.dir}:${q.item.form}`);
+  const make = () => imbRound(p);
+  const qs = freshRound(`lanjut:imbuhan:${p}`, make, (q) => `${q.dir}:${q.item.form}`);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -136,6 +138,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, p: ImbPart): void
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => x.item.form, kindOf: (x) => x.dir, key: `lanjut:imbuhan:${p}`, runIdOf: (x) => `${x.dir}:${x.item.form}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         ...(q.dir === 'form' ? [h('p', { class: 'small muted imb-not-words' }, t('imb.not_words'))] : []),

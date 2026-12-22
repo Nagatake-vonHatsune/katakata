@@ -6,9 +6,9 @@
 // also asks «Yang mana?» (ledger L-0279, Ch6); the chapter 6 rows and items carry a «Bab 6» label in teacher mode and on the cards.
 // Level 2 (#/sifat/ms/<part>/2): warna, saiz and susunan from chapter 8, «yang» from chapter 15; a learner before chapter 8
 // never sees it. Level 2 rounds have their own records (state.sifat2) and mistake IDs (sifat:ms2:…).
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
 import { hsPlayUrl } from '../core/kala';
 import { currentChapter } from '../core/progress';
 import {
@@ -18,7 +18,6 @@ import {
   ATTR2, claimChapter, COMBO_SETS, FEATURES, HATS, hairOf, L2_PART_CHAPTER, L2_PARTS, l2Open, LOST, NOUN_COLOURS2, PHRASE_PAIRS2_IDS, SHADE_BASES, SHADE_NOUNS, SHIRTS, SHOES, TONES, TROUSERS, YANG2_BASE_SETS, colourNouns2, pairs2, round2,
   type ExplorerPick, type Feature, type Hair, type Sex, type SifatLevel, type SifatLevel2, type SifatPart, type SifatQuestion, type SifatShown, type Temp,
 } from '../core/sifat';
-import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
@@ -625,7 +624,9 @@ function namesToggle(onChange: () => void): HTMLElement | null {
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, l2 = false): void {
   const level: SifatLevel = l2 ? l2Here(part) ?? 15 : drillLevel();
-  const qs = freshRound(`sifat:${part}:${level}`, () => (l2 ? round2(part, Math.random, 8, level as SifatLevel2) : round(part, Math.random, 8, level)), (q) => q.reading.text);
+  const make = () => (l2 ? round2(part, Math.random, 8, level as SifatLevel2) : round(part, Math.random, 8, level));
+  const idOf = (q: SifatQuestion) => q.reading.text;
+  const qs = reviewRound(`sifat:${part}:${level}`, make, idOf, sifatItem);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -639,7 +640,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, 
     const finish = (ok: boolean, answer?: string | null) => {
       answered = true;
       if (ok) right++;
-      else logMistake({ id: sifatItem(q), game: 'sifat', answer: answer ?? null, right: q.reading.text });
+      recordAnswer(ok, { id: sifatItem(q), game: 'sifat', answer: answer ?? null, right: q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `sifat:${part}:${level}` });
       const pic = feedbackPicture(q);
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),

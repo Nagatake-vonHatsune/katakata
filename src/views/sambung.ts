@@ -5,9 +5,9 @@
 // Level 2 (#/sambung/ms/<part>/2, A2): the linkers of chapter 14 («sambil», «jadi», «supaya», «walaupun», «Mula-mula … akhirnya»,
 // «jika»); a learner before chapter 14 never sees it. Level 2 rounds have their own records (state.sambung2) and mistake IDs
 // (sambung:ms2:…).
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
 import { hsPlayUrl } from '../core/kala';
 import {
   actOf, CAUSE_PAIRS, evalPairs, explorerActs, explorerPicture, explorerSays, explorerStart, HS_EPISODES, PART_CHAPTER, propOf, reasonOf, round, RULES,
@@ -20,7 +20,6 @@ import {
 import { currentChapter } from '../core/progress';
 import { isTeacherMode } from '../core/teacher';
 import { babN } from './kala';
-import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
@@ -371,7 +370,9 @@ function answerText(o: SambungShown): string {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart, l2 = false): void {
-  const qs = freshRound(`sambung:${part}:${l2 ? 2 : 1}`, () => (l2 ? round2(part, Math.random) : round(part, Math.random)), (q) => q.reading.text);
+  const make = () => (l2 ? round2(part, Math.random) : round(part, Math.random));
+  const idOf = (q: SambungQuestion) => q.reading.text;
+  const qs = reviewRound(`sambung:${part}:${l2 ? 2 : 1}`, make, idOf, (q) => (l2 ? sambungItem2(q) : sambungItem(q)));
   let i = 0;
   let right = 0;
   const next = () => {
@@ -383,7 +384,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: l2 ? sambungItem2(q) : sambungItem(q), game: 'sambung', answer: answer ?? null, right: q.reading.text });
+      recordAnswer(ok, { id: l2 ? sambungItem2(q) : sambungItem(q), game: 'sambung', answer: answer ?? null, right: q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `sambung:${part}:${l2 ? 2 : 1}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),

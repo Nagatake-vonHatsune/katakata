@@ -3,8 +3,8 @@
 // to Hanashishou) for English tense, aspect and frequency, A1 to A2. Route #/kala/en[/<part>]. Practice only: nothing here
 // touches the review schedule. Records in state.kala.en, mistakes as kala:en:<part>:<sentence>.
 // The levels are not yet checked against the English Grammar Profile (plan F0), so every level chip says so.
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
 import { activity, ACTIVITIES, type KalaShown } from '../core/kala';
 import {
   countEn, EN_GOING_WHEN, EN_HS, EN_LADDER, EN_PART_FORMS, EN_PART_ICON, EN_PART_LEVEL, EN_PART_TITLE, EN_PARTS, enActivitiesFor, enApproxSentence,
@@ -12,7 +12,6 @@ import {
   type EnForm, type EnHsLink, type EnPart, type EnQuestion, type EnShown, type EnSubjectId, type Reading,
 } from '../core/kala-en';
 import { HANASHISHOU_URL } from '../core/bridge';
-import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { hasEnglishVoice, speak, stopSpeech } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
@@ -311,7 +310,9 @@ function shownEl(s: EnShown, big: boolean): HTMLElement {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): void {
-  const qs = freshRound(`kala:en:${part}`, () => enRound(part, Math.random, 8), (q) => q.reading.text);
+  const make = () => enRound(part, Math.random, 8);
+  const idOf = (q: EnQuestion) => q.reading.text;
+  const qs = reviewRound(`kala:en:${part}`, make, idOf, enKalaItem);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -323,7 +324,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): vo
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: enKalaItem(q), game: 'kala', answer: answer ?? null, right: q.reading.text });
+      recordAnswer(ok, { id: enKalaItem(q), game: 'kala', answer: answer ?? null, right: q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `kala:en:${part}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBoxEn(q.reading),

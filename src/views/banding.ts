@@ -5,8 +5,8 @@
 // Level 2 (#/banding/ms/<part>/2, A2): chapter 16. lebih, sama, paling and mana on distance («dekat», «jauh») and age («tua»,
 // «muda», «sama umur»), people asked with «Siapa …?», and a new part «ter» for the two ter- (termurah against tertinggal). A
 // learner before chapter 16 never sees it. Level 2 rounds have their own records (state.banding2) and mistake IDs (banding:ms2:…).
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
 import {
   adj, adjsFor, BANDING_CHAPTER, BANDING_PART_ICON, BANDING_PART_MS, BANDING_PARTS, bandingItem, buildMatches, DEGREE_ITEMS, explorerItems,
   explorerSays, explorerStart, formatValue, HS_EPISODES, round, SCENES, scenesFor, type BandingPart, type BandingQuestion, type BandingShown, type DegreeId,
@@ -20,7 +20,6 @@ import {
 import { currentChapter } from '../core/progress';
 import { isTeacherMode } from '../core/teacher';
 import { babN } from './kala';
-import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
@@ -369,11 +368,11 @@ function answerText(o: BandingShown | Shown2): string {
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2 = false): void {
-  const qs: Array<BandingQuestion | BandingQuestion2> = freshRound<BandingQuestion | BandingQuestion2>(
-    `banding:${part}:${l2 ? 2 : 1}`,
-    () => (l2 ? round2(part as BandingPart2, Math.random) : round(part as BandingPart, Math.random)),
-    (q) => q.reading.text,
-  );
+  type Q = BandingQuestion | BandingQuestion2;
+  const make = (): Q[] => (l2 ? round2(part as BandingPart2, Math.random) : round(part as BandingPart, Math.random));
+  const idOf = (q: Q) => q.reading.text;
+  const itemOf = (q: Q) => (l2 ? bandingItem2(q as BandingQuestion2) : bandingItem(q as BandingQuestion));
+  const qs: Q[] = reviewRound<Q>(`banding:${part}:${l2 ? 2 : 1}`, make, idOf, itemOf);
   const icon = l2 ? BANDING_PART_ICON2[part as BandingPart2] : BANDING_PART_ICON[part as BandingPart];
   let i = 0;
   let right = 0;
@@ -386,7 +385,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: l2 ? bandingItem2(q as BandingQuestion2) : bandingItem(q as BandingQuestion), game: 'banding', answer: answer ?? null, right: q.reading.text });
+      recordAnswer(ok, { id: l2 ? bandingItem2(q as BandingQuestion2) : bandingItem(q as BandingQuestion), game: 'banding', answer: answer ?? null, right: q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `banding:${part}:${l2 ? 2 : 1}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),
