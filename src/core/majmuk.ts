@@ -75,7 +75,7 @@ export const MAJMUK: Majmuk[] = [
     { ms: 'Panasnya! Tolong pasang kipas angin.', en: 'It’s so hot! Please switch on the fan.', ja: '暑い！扇風機をつけてください。' },
     { en: 'In speech often just «kipas».', ja: '話し言葉では «kipas» だけのことが多いです。' }),
   M('L-0554', 'jam loceng', 'rumah', { en: 'alarm clock', ja: '目覚まし時計' },
-    { ms: 'Saya pasang jam loceng pukul enam.', en: 'I set the alarm clock for six.', ja: '目覚まし時計を六時にセットします。' }),
+    { ms: 'Saya pasang jam loceng pukul enam.', en: 'I put the alarm clock on for six o’clock.', ja: '目覚まし時計を六時にセットします。' }),
   M('L-2420', 'anak tangga', 'rumah', { en: 'step (of a staircase)', ja: '階段の段' },
     { ms: 'Hati-hati, anak tangga ini licin.', en: 'Careful, this step is slippery.', ja: '気をつけて、この段はすべります。' },
     { en: '«anak» in a compound can be a small part of something: «anak tangga» is one step of the stairs, not a child.', ja: '複合語の «anak» は「小さな部分」を表すことがあります：«anak tangga» は階段の一段で、子どもではありません。' }),
