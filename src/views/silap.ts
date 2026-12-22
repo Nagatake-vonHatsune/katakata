@@ -2,6 +2,7 @@
 // a screen per step (its card: the pattern, an example, notes and the common slips, then Play and a link to more practice), a
 // five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
 // Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). Practice only: nothing is written.
+import { followUp } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
@@ -126,7 +127,8 @@ function renderStep(root: HTMLElement, go: (r: string) => void, step: SilapStep)
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep): void {
-  const qs = freshRound(`silap:${step.pack}:${step.id}`, () => silapRound(step), (q) => itemId(q.item));
+  const make = () => silapRound(step);
+  const qs = freshRound(`silap:${step.pack}:${step.id}`, make, (q) => itemId(q.item));
   let i = 0;
   let right = 0;
   const next = () => {
@@ -137,6 +139,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean, chosen?: SilapOption) => {
       if (ok) right++;
+      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
+      else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key: `silap:${step.pack}:${step.id}` });
       const notes: Array<{ w: string; note: string; shown: string }> = [];
       if (q.dir === 'fix') for (const o of q.options) if (o.note) notes.push({ w: o.w!, note: o.note, shown: o.ms! });
       if (q.dir === 'gap' && chosen?.note) notes.push({ w: chosen.w!, note: chosen.note, shown: fillGap(it, chosen.w!) });

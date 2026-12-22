@@ -1,0 +1,184 @@
+// Concept review (Sam, 22 Dec 2026): «if they make a mistake, they can review that wrong question and choose the correct
+// answer, and then it also tests them on that concept using a different question or questions in the future».
+//
+// Every trainer question already carries its concept in its item ID: "kala:ms2:sudah:<sentence>" is the concept
+// "kala:ms2:sudah" (Sudah & Selalu, Level 2, the sudah part), "nombor:jam:<reading>" is "nombor:jam". A miss does three
+// things here:
+//   1. the round shows the fix at once (each trainer view already does) and, a few questions later, asks a DIFFERENT question
+//      of the same concept (followUp), never the same sentence again;
+//   2. the concept is noted in state.review with the missed item IDs; it stays there until the learner gets REVIEW_NEEDED
+//      questions of that concept right that are not the ones they missed;
+//   3. later rounds of that concept steer away from the missed sentences (reviewRound), so a review never re-asks the
+//      question to be memorised, only the idea behind it.
+// Class runs (teacher mode) play on a copy of the learner, so nothing here reaches the learner from a class (AGENTS rule 9).
+// Practice-only trainers (Jangan Silap!, Lanjutan, A·B·C, Bacaan) use followUp alone and save nothing.
+import { FRESH_KEEP, FRESH_TRIES, freshRound, recentRuns, replaceLatestRun } from './fresh';
+import { logMistake } from './mistakes';
+import { state, update } from './state';
+import type { AppState, ConceptReview, MistakeEntry, MistakeGame } from './types';
+
+/** Right answers on other questions of a missed concept before it leaves the review list. */
+export const REVIEW_NEEDED = 2;
+/** Missed item IDs kept per concept (the newest), to steer later rounds away from them. */
+export const REVIEW_KEEP = 8;
+/** A missed question weighs more than a repeat of the last run (FRESH_KEEP) in reviewRound. */
+export const MISSED_WEIGHT = FRESH_KEEP + 2;
+/** Follow-up questions one round may add (one per missed question at most). */
+export const FOLLOW_UP_MAX = 4;
+/** How far after the miss the follow-up comes: «comes back later in the round». */
+export const FOLLOW_UP_GAP = 3;
+
+/** The games whose questions are concept trainers (their item IDs start with the game). */
+export const CONCEPT_GAMES = ['kala', 'banding', 'sambung', 'sifat', 'nombor'] as const;
+
+/**
+ * The concept of an item ID: the first three parts of a trainer ID ("kala:ms2:sudah"), the first two of a Nombor & Masa ID
+ * ("nombor:jam"). A card, frame or line ID is its own concept (cards come back through the spaced review, frames through
+ * their alternative sentences), so it is returned unchanged.
+ */
+export function conceptOf(itemId: string): string {
+  const parts = itemId.split(':');
+  if (parts[0] === 'nombor') return parts.slice(0, 2).join(':');
+  if ((CONCEPT_GAMES as readonly string[]).includes(parts[0]) && parts.length >= 4) return parts.slice(0, 3).join(':');
+  return itemId;
+}
+
+/** True for an item ID that belongs to a concept trainer (and so to concept review). */
+export function isConceptItem(itemId: string): boolean {
+  return conceptOf(itemId) !== itemId;
+}
+
+/** Note a miss on a concept in a state (pure apart from the state it is given). */
+export function noteMiss(s: AppState, itemId: string, game: MistakeGame, date = new Date().toISOString()): void {
+  if (!isConceptItem(itemId)) return;
+  const c = conceptOf(itemId);
+  const r: Record<string, ConceptReview> = (s.review ??= {});
+  const was = r[c];
+  r[c] = {
+    game,
+    need: REVIEW_NEEDED,
+    missed: [...(was?.missed ?? []).filter((x) => x !== itemId), itemId].slice(-REVIEW_KEEP),
+    misses: (was?.misses ?? 0) + 1,
+    last: date,
+  };
+}
+
+/**
+ * Note a right answer: it counts towards clearing its concept only when the question is not one the learner missed (a fresh
+ * question on the same idea). Returns true when the concept leaves the review list.
+ */
+export function noteRight(s: AppState, itemId: string): boolean {
+  const c = conceptOf(itemId);
+  const r = s.review?.[c];
+  if (!r || r.missed.includes(itemId)) return false;
+  r.need -= 1;
+  if (r.need > 0) return false;
+  delete s.review![c];
+  if (!Object.keys(s.review!).length) delete s.review;
+  return true;
+}
+
+/**
+ * Record one answer in a concept trainer: a wrong one goes to the mistake log (as before) and to concept review; a right one
+ * counts towards clearing its concept.
+ */
+export function recordAnswer(ok: boolean, e: Omit<MistakeEntry, 'date'>): void {
+  if (!ok) {
+    logMistake(e);
+    update((s) => noteMiss(s, e.id, e.game));
+  } else if (state.review?.[conceptOf(e.id)]) {
+    update((s) => void noteRight(s, e.id));
+  }
+}
+
+/** The concepts waiting for review, most recent miss first. */
+export function dueConcepts(s: AppState = state): Array<ConceptReview & { concept: string }> {
+  return Object.entries(s.review ?? {})
+    .map(([concept, r]) => ({ concept, ...r }))
+    .sort((a, b) => b.last.localeCompare(a.last));
+}
+
+/** Concepts waiting for review whose ID starts with a prefix ("kala:ms:", "banding:ms2:" …). */
+export function dueUnder(prefix: string, s: AppState = state): string[] {
+  return Object.keys(s.review ?? {}).filter((c) => c.startsWith(prefix));
+}
+
+/** Every missed item ID still under review. */
+export function missedItems(s: AppState = state): Set<string> {
+  return new Set(Object.values(s.review ?? {}).flatMap((r) => r.missed));
+}
+
+/**
+ * A round of a concept trainer: freshRound, steering away from the sentences the learner missed (each weighs more than a
+ * repeat of the last run, so a candidate round without them is preferred). `itemOf` names a question as the mistake log does.
+ */
+export function reviewRound<Q>(key: string, make: () => Q[], idOf: (q: Q) => string, itemOf: (q: Q) => string): Q[] {
+  const missed = missedItems();
+  if (!missed.size) return freshRound(key, make, idOf);
+  return freshRound(key, make, idOf, FRESH_TRIES * 2, (q) => (missed.has(itemOf(q)) ? MISSED_WEIGHT : 0));
+}
+
+const followUps = new WeakSet<object>();
+
+/** True for a question that followUp added (it is not followed up again, and the view may label it). */
+export function isFollowUp(q: unknown): boolean {
+  return typeof q === 'object' && q !== null && followUps.has(q);
+}
+
+/** How a trainer names its questions for followUp. */
+export interface FollowUpOptions<Q> {
+  /** The question's identity for «a different question»: its sentence, or its idiom / word for the Lanjutan trainers. */
+  idOf: (q: Q) => string;
+  /** The kind of question (pick, build, reply …): the follow-up is the same kind, and takes the place of one. */
+  kindOf?: (q: Q) => string;
+  /** The drill's fresh-rounds key: the follow-up also avoids the drill's last runs, and is noted in the current run. */
+  key?: string;
+  /** How the fresh-rounds memory names a question, when not by idOf. */
+  runIdOf?: (q: Q) => string;
+}
+
+/**
+ * After a miss at `index`: a different question of the same concept a few places later in the round (in place). The new
+ * question comes from `make` (a fresh round of the same part and level), is the same kind of question where it can be, and
+ * is neither the missed one nor any other in the round (nor, with `key`, one of the drill's last runs). It takes the place of
+ * a later question of the same kind (FOLLOW_UP_GAP places on, or the nearest after), so a round keeps its length and its mix
+ * of kinds. Returns it, or null when the miss was the last question, was itself a follow-up, the round already has
+ * FOLLOW_UP_MAX follow-ups, or no other question can be found.
+ */
+export function followUp<Q extends object>(qs: Q[], index: number, make: () => Q[], o: FollowUpOptions<Q>): Q | null {
+  const missed = qs[index];
+  if (!missed || index >= qs.length - 1 || followUps.has(missed) || qs.filter((q) => followUps.has(q)).length >= FOLLOW_UP_MAX) return null;
+  const runId = o.runIdOf ?? o.idOf;
+  const used = new Set(qs.map(o.idOf));
+  const recent = new Set(o.key ? recentRuns(o.key).flat() : []);
+  const pool: Q[] = [];
+  for (let tries = 0; tries < 12 && pool.length < 16; tries++) {
+    for (const q of make()) if (!used.has(o.idOf(q)) && !pool.some((p) => o.idOf(p) === o.idOf(q))) pool.push(q);
+  }
+  if (!pool.length) return null;
+  const kind = o.kindOf?.(missed);
+  const sameKind = kind === undefined ? pool : pool.filter((q) => o.kindOf!(q) === kind);
+  const fresh = (list: Q[]) => list.filter((q) => !recent.has(runId(q)));
+  const choice = [fresh(sameKind), sameKind, fresh(pool), pool].find((l) => l.length)!;
+  const pick = choice[Math.floor(Math.random() * choice.length)];
+  // The place: a later question of the follow-up's kind, FOLLOW_UP_GAP on or the nearest after (or before) that.
+  const target = Math.min(index + 1 + FOLLOW_UP_GAP, qs.length - 1);
+  const later = qs.map((_, k) => k).filter((k) => k > index && !followUps.has(qs[k]));
+  if (!later.length) return null;
+  const pickKind = o.kindOf?.(pick);
+  const same = pickKind === undefined ? [] : later.filter((k) => o.kindOf!(qs[k]) === pickKind);
+  const byDistance = (ks: number[]) => ks.slice().sort((a, b) => Math.abs(a - target) - Math.abs(b - target) || b - a)[0];
+  const slot = same.length ? byDistance(same) : byDistance(later);
+  followUps.add(pick);
+  qs[slot] = pick;
+  if (o.key) replaceLatestRun(o.key, qs.map(runId));
+  return pick;
+}
+
+/** Merge two review lists (savefile merge): the later note of each concept wins. */
+export function mergeReview(a?: Record<string, ConceptReview>, b?: Record<string, ConceptReview>): Record<string, ConceptReview> | undefined {
+  if (!a && !b) return undefined;
+  const out: Record<string, ConceptReview> = { ...(a ?? {}) };
+  for (const [c, r] of Object.entries(b ?? {})) if (!out[c] || r.last > out[c].last) out[c] = r;
+  return Object.keys(out).length ? out : undefined;
+}

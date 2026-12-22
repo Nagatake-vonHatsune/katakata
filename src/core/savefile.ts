@@ -2,6 +2,7 @@
 import { emptyRecords, mergeRecords } from './score';
 import { migrate } from './state';
 import { mergeMistakes } from './mistakes';
+import { mergeReview } from './review';
 import type { AppState, SrsState } from './types';
 
 export const SAVEFILE_KIND = 'katakata-savefile';
@@ -178,6 +179,12 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     kala2: mergeKala(local.kala2, incoming.kala2),
     sambung2: mergeSambung(local.sambung2, incoming.sambung2),
     banding2: mergeBanding(local.banding2, incoming.banding2),
+    ...reviewField(mergeReview(local.review, incoming.review)),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
+}
+
+/** The review field only when there is one, so a merged learner with no concept review gets no empty key. */
+function reviewField(r: ReturnType<typeof mergeReview>): { review?: NonNullable<ReturnType<typeof mergeReview>> } {
+  return r ? { review: r } : {};
 }

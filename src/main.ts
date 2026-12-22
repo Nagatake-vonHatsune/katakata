@@ -19,6 +19,7 @@ import { renderKala } from './views/kala';
 import { renderBanding } from './views/banding';
 import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
+import { renderSemak } from './views/semak';
 import { renderSilap } from './views/silap';
 import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
@@ -129,6 +130,8 @@ function renderRoute(): void {
       return renderTanya(root, go);
     case 'rekod':
       return renderRekod(root, go);
+    case 'semak':
+      return renderSemak(root, go);
     case 'jambatan':
       return renderJambatan(root, go);
     case 'settings':
