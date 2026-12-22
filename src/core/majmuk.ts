@@ -163,7 +163,7 @@ export const MAJMUK: Majmuk[] = [
     { ms: 'Saya mahu teh tarik dengan air batu.', en: 'I’d like teh tarik with ice.', ja: '氷入りのテ・タリッをください。' },
     { en: '«stone water»: ice. At a mamak stall «ais» is common too, as in «teh ais».', ja: '「石の水」＝氷。屋台では «teh ais» のように «ais» もよく使います。' }),
   M('L-2439', 'air terjun', 'alam', { en: 'waterfall', ja: '滝' },
-    { ms: 'Kami mandi di air terjun pada hujung minggu.', en: 'We swam at the waterfall at the weekend.', ja: '週末に滝で水浴びをしました。' }),
+    { ms: 'Kami mandi di air terjun pada hari Sabtu.', en: 'We swam at the waterfall on Saturday.', ja: '土曜日に滝で水浴びをしました。' }),
   M('L-2440', 'hari jadi', 'alam', { en: 'birthday', ja: '誕生日' },
     { ms: 'Selamat hari jadi! Ini hadiah untuk awak.', en: 'Happy birthday! This present is for you.', ja: 'お誕生日おめでとう！これはあなたへのプレゼントです。' }),
   M('L-0537', 'Hari Raya', 'alam', { en: 'Hari Raya (the festival at the end of Ramadan)', ja: 'ハリラヤ（断食明けの祭り）' },
