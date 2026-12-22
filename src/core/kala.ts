@@ -806,20 +806,20 @@ export function kalaItem(q: KalaQuestion): string {
 // ---------------------------------------------------------------- Hanashishou (B.5): Malay episode links only
 
 /**
- * Episodes that practise a part, checked in Hanashishou at the pinned commit 0c6cef2 (content/concepts/hanashishou-index.json):
- * office/standup_update (ch15) and social/azula_interview (ch14) close on framework present_past_future ("what is done,
- * what is going on, what is next"; "what you do now, what you did before, what you want next"); social/jinx_late_parts
+ * Episodes that practise a part, checked in Hanashishou at the pinned commit f6fd5c0 (content/concepts/hanashishou-index.json):
+ * office/standup_update (ch15) and social/mock_interview (ch14) close on framework present_past_future ("what is done,
+ * what is going on, what is next"; "what you do now, what you did before, what you want next"); social/late_parts
  * (ch17) on present_past_future too (what happened, the new date). No Hanashishou episode teaches frequency, so «Berapa
  * kali?» has none. Focus is English only, so no Focus links. Hanashishou's #/play accepts target=ms (it asks before
  * switching) and from / concept / back (a «← Kata-Kata» chip), SPEC 8.2.
  */
 export const HS_EPISODES: Record<KalaPart, Array<{ pack: string; episode: string; chapter: number }>> = {
-  sudah: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'jinx_late_parts', chapter: 17 }],
-  sedang: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'azula_interview', chapter: 14 }],
-  akan: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'jinx_late_parts', chapter: 17 }],
-  pernah: [{ pack: 'social', episode: 'azula_interview', chapter: 14 }],
+  sudah: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'late_parts', chapter: 17 }],
+  sedang: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'mock_interview', chapter: 14 }],
+  akan: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'late_parts', chapter: 17 }],
+  pernah: [{ pack: 'social', episode: 'mock_interview', chapter: 14 }],
   kali: [],
-  bila: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'azula_interview', chapter: 14 }],
+  bila: [{ pack: 'office', episode: 'standup_update', chapter: 15 }, { pack: 'social', episode: 'mock_interview', chapter: 14 }],
 };
 
 /** The concept whose ladder lists the part's route in content/concepts/concepts.json (the unit test checks it). */
