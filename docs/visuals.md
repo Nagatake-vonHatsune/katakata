@@ -18,6 +18,9 @@ folder "Teaching apps visuals (Kata-Kata, Hanashishou)". Hanashishou uses the sa
 
 ## Batch 1 (22 Dec 2026)
 
-Made in Canva and listed, not yet ready: chapters 1 (office lobby greeting), 3 (market), 5 (mamak stall), 7 (asking the
-way, remade so a man asks a woman, as in the passage), 12 (guardhouse), 13 (clinic). The files wait on this work
-environment being allowed to download from Canva.
+Made in Canva (text-free, checked at full size): chapters 1 (office lobby greeting), 3 (market), 5 (mamak stall) are in and
+ready. Chapters 7 (asking the way, remade so a man asks a woman, as in the passage), 12 (guardhouse) and 13 (clinic) are
+made and listed but not ready: Canva's AI credits ran out before their full-size copies could be made (Canva only gives
+the full-size file through an enlarged copy). Add them once the credits renew.
+
+Files are made from Canva's full-size image: cropped to 16:9 and saved as WebP quality 80 at 1280 and 640 wide.

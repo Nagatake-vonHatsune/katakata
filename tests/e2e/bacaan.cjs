@@ -138,6 +138,23 @@ const SAY = {
     await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"] .bacaan-line`);
   }
   assert(true, 'chapters 1 to 18: the button is there and each passage opens');
+
+  // reading pictures (content/visuals/bacaan.json): a ready chapter shows its picture, loaded, with alt text; others show none
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'visuals', 'bacaan.json'), 'utf8')).chapters;
+  for (let c = 1; c <= 18; c++) {
+    const v = manifest[String(c)];
+    await page.goto(BASE + '#/bacaan/' + c);
+    await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"] .bacaan-line`);
+    const img = page.locator('.bacaan-picture img');
+    if (v && v.ready) {
+      await img.scrollIntoViewIfNeeded();
+      await page.waitForFunction(() => { const i = document.querySelector('.bacaan-picture img'); return i && i.complete && i.naturalWidth > 0; });
+      const alt = await img.getAttribute('alt');
+      assert(alt === v.alt.en, `chapter ${c}: the picture loads, with its English alt text`);
+    } else {
+      assert((await img.count()) === 0, `chapter ${c}: no picture shown`);
+    }
+  }
   await page.goto(BASE + '#/bacaan/1');
   await page.waitForSelector('.bacaan-q');
   await shot('read-c01-en', { fullPage: true });
