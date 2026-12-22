@@ -121,7 +121,7 @@ Health lost «mengantuk» (now ⚡ 17).
 **The split** is my draft, in `SOCIAL_SPLIT`:
 
 - Parties and food: food, parties, weddings, plans and outings.
-- Music and shows: music, singing, films and stage, fireworks displays, and Jinx's demo-day and workshop words, as the closest fit (dron, demo, kimpal, gogal …).
+- Music and shows: music, singing, films and stage, fireworks displays, and the inventor's demo-day and workshop words, as the closest fit (dron, demo, kimpal, gogal …).
 - Sam may move words: edit `SOCIAL_SPLIT` and rerun the importer. IDs never change.
 - Titles: ms «Parti dan makanan», «Muzik dan persembahan»; en as Sam named them; ja drafts 「パーティーと食べ物」「音楽とショー」.
 

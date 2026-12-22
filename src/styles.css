@@ -2096,6 +2096,31 @@ button.nm-rel-cell { cursor: pointer; }
 .cl-explore.sambung { max-width: 52rem; }
 .cl-kq .kala-pic-big .sb-pic .sb-icon { font-size: 2.6rem; }
 .cl-kq .kala-opt-pic .sb-pic { max-width: 16rem; }
+/* Pelangi: the rainbow colour slider (src/views/pelangi.ts). */
+.pl-pic { max-height: 17rem; }
+.pl-band { cursor: pointer; }
+.pl-band-edge { visibility: hidden; }
+.pl-lit .pl-band { opacity: 0.4; }
+.pl-lit .pl-band.on { opacity: 1; }
+.pl-band.on .pl-band-edge { visibility: visible; }
+.pl-band.on .pl-band-fill { stroke-width: 15; }
+.pl-says { text-align: center; min-height: 5.4rem; }
+.pl-jump.on .muted { color: inherit; }
+.pl-says p { margin: 0; }
+.pl-name-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; }
+.pl-name { font-size: 1.9rem; line-height: 1.25; }
+.pl-extra[hidden] { display: none; }
+.pl-track { display: block; }
+.pl-slider { appearance: none; -webkit-appearance: none; display: block; width: 100%; height: 48px; margin: 0; background: transparent; cursor: pointer; }
+.pl-slider::-webkit-slider-runnable-track { height: 24px; border-radius: 999px; border: 2px solid var(--muted); background: var(--track); }
+.pl-slider::-moz-range-track { height: 20px; border-radius: 999px; border: 2px solid var(--muted); background: var(--track); }
+.pl-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; margin-top: -7px; border-radius: 50%; border: 5px solid #fff; background: transparent; box-shadow: 0 0 0 2px #2b2b2b, inset 0 0 0 2px #2b2b2b; }
+.pl-slider::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; border: 5px solid #fff; background: transparent; box-shadow: 0 0 0 2px #2b2b2b, inset 0 0 0 2px #2b2b2b; }
+.pl-slider:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
+.pl-sentence { margin: 0; text-align: center; }
+.pl-auto { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.pl-auto input { width: 1.2rem; height: 1.2rem; }
+.pl-jump-title { margin: 0; font-size: 1.1rem; }
 /* Warna & Saiz: inline SVG pictures on a fixed light card (true hues in either theme), and the reusable «Read first» card. */
 .sf-pic { display: block; width: 100%; height: auto; margin: 0 auto; }
 .sf-pic text { font-family: inherit; }
