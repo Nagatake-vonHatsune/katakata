@@ -33,7 +33,8 @@ export type ClassSource =
   | { kind: 'sifat'; lang: 'ms'; part: SifatPart; level?: 2 };
 
 /** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
-export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore';
+/** 'check' = the exit check of a class lesson: a few words, frames and reply steps of the chapter mixed (Sam, 22 Dec 2026). */
+export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore' | 'check';
 
 export type Slide =
   | { kind: 'word'; cardId: string }
@@ -64,6 +65,11 @@ export type Slide =
   | { kind: 'fq'; part: SifatPart; q: SifatQuestion }
   /** Warna & Saiz: the part's hands-on explorer (a thing and its colour, two sizes, a taste, a face, a choice). */
   | { kind: 'fexplore'; part: SifatPart; level?: 2 };
+
+/** The exit check: this many word questions (Laju!), frames and reply steps, in that order. */
+export const CHECK_WORDS = 4;
+export const CHECK_FRAMES = 2;
+export const CHECK_REPLIES = 2;
 
 /** At most this many Cari Benda rounds in one class run. */
 export const CLASS_CARI_ROUNDS = 8;
@@ -130,6 +136,7 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
     if (board) push('cari', Math.min(CLASS_CARI_ROUNDS, cariCards(board).length));
     if (x?.cari) push('xcari', Math.min(CLASS_CARI_ROUNDS, x.cards.filter((c) => c.image).length));
     if (ch) push('laju', lajuPool([...ch.cards.map((c) => c.id), ...ch.sedia_kelas.cards]).length);
+    if (ch) push('check', checkSize(src.chapter));
   } else if (src.kind === 'scene') {
     const sc = content.scenes.find((s) => s.id === src.sceneId);
     if (sc) {
@@ -189,6 +196,35 @@ function lajuSlides(ids: string[]): Slide[] {
     const card = content.cards.get(cardId)!;
     return { kind: 'laju' as const, cardId, options: shuffle([cardId, ...distractors(card).map((c) => c.id)]) };
   });
+}
+
+/** How many slides the chapter's exit check has. */
+function checkSize(n: number): number {
+  const ch = chapterPack(n);
+  if (!ch) return 0;
+  const words = Math.min(CHECK_WORDS, lajuPool([...ch.sedia_kelas.cards, ...ch.cards.map((c) => c.id)]).length);
+  const frames = Math.min(CHECK_FRAMES, ch.frames.length);
+  const replies = Math.min(CHECK_REPLIES, Math.max(0, ch.scenario.lines.length - 1));
+  return words + frames + replies;
+}
+
+/**
+ * The exit check of a class lesson: word meanings first (Laju!, from the Sedia Kelas words, then the rest of the pack), then
+ * tile-order frames, then reply steps of the chapter dialogue, each drawn afresh, so a second class meets other items.
+ */
+function checkSlides(n: number): Slide[] {
+  const ch = chapterPack(n);
+  if (!ch) return [];
+  const prep = new Set(ch.sedia_kelas.cards);
+  const pool = lajuPool([...ch.sedia_kelas.cards, ...ch.cards.map((c) => c.id)]);
+  const words = [...shuffle(pool.filter((id) => prep.has(id))), ...shuffle(pool.filter((id) => !prep.has(id)))].slice(0, CHECK_WORDS);
+  const laju = lajuSlides(words).sort((a, b) => words.indexOf((a as { cardId: string }).cardId) - words.indexOf((b as { cardId: string }).cardId));
+  const frames = shuffle(ch.frames)
+    .slice(0, CHECK_FRAMES)
+    .map((f): Slide => ({ kind: 'frame', frameId: f.id, bank: bankOrder(f.example, f.decoys ?? []) }));
+  const steps = dialogueSlides(ch.scenario.lines, false).filter((s) => s.kind === 'reply');
+  const replies = shuffle(steps).slice(0, CHECK_REPLIES).sort((a, b) => (a as { index: number }).index - (b as { index: number }).index);
+  return [...laju, ...frames, ...replies];
 }
 
 /** The slides of one class activity. Option and tile orders are fixed here, so Back shows the same slide again. */
@@ -271,6 +307,8 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
     }
     case 'laju':
       return ch ? lajuSlides([...ch.cards.map((c) => c.id), ...ch.sedia_kelas.cards]) : [];
+    case 'check':
+      return checkSlides(src.chapter);
   }
   return [];
 }

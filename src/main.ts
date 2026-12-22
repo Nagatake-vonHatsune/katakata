@@ -34,6 +34,7 @@ import { loadSlots } from './core/slots';
 import { renderStudents } from './views/students';
 import { renderGuru } from './views/guru';
 import { renderBacaan } from './views/bacaan';
+import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
 
@@ -74,10 +75,40 @@ function runClassRun(src: ClassSource, activity: ClassActivity): void {
   });
 }
 
-const nav = { go, run, startToday: () => run(buildToday()), runClass: runClassRun };
+/** A class run that is a step of a class lesson: when it ends, the teacher is back on the lesson (#/pelajaran/N). */
+function runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, chapter: number): void {
+  inSession = true;
+  void runClass(
+    root,
+    src,
+    activity,
+    {
+      exit: () => {
+        inSession = false;
+        go(`pelajaran/${chapter}`);
+        render();
+      },
+      turnOff: () => {
+        inSession = false;
+        void setTeacherMode(false).then(() => {
+          go('');
+          render();
+        });
+      },
+    },
+    { limit, lesson: true },
+  );
+}
+
+const nav = { go, run, startToday: () => run(buildToday()), runClass: runClassRun, runLessonStep };
 
 function render(): void {
   if (inSession) return;
+  renderRoute();
+  lessonChip(go);
+}
+
+function renderRoute(): void {
   // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
   if (!state.profile.onboarded) {
     const asked = deepLink(location.hash);
@@ -129,6 +160,8 @@ function render(): void {
       return void renderStudents(root, go);
     case 'guru':
       return renderGuru(root, nav, arg, sub, extra);
+    case 'pelajaran':
+      return renderLesson(root, nav, arg, sub);
     default:
       return renderHome(root, nav);
   }

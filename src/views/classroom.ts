@@ -115,17 +115,29 @@ export function slideAudio(s: Slide, revealed: boolean): { text: string; cardId?
 }
 
 export interface ClassHandlers {
-  /** Back to the launcher (the run has ended). */
+  /** Back to the launcher (the run has ended), or to the lesson when the run is a lesson step. */
   exit(): void;
   /** The 先生モード badge: end the run and turn teacher mode off. */
   turnOff(): void;
 }
 
 /** Run one class activity. Resolves when the run ends; the learner is back as it was before the run started. */
-export async function runClass(root: HTMLElement, src: ClassSource, activity: ClassActivity, handlers: ClassHandlers): Promise<void> {
+/** `limit`: at most this many slides (a lesson stage that takes part of an activity); `lesson`: the run is a step of a class
+ *  lesson, so the end screen says «Back to the lesson». */
+export interface ClassRunOptions {
+  limit?: number;
+  lesson?: boolean;
+}
+
+export async function runClass(root: HTMLElement, src: ClassSource, activity: ClassActivity, handlers: ClassHandlers, opts: ClassRunOptions = {}): Promise<void> {
   beginClassRun();
   document.body.dataset.classRun = '1';
-  let run = new ClassRun(buildSlides(src, activity, numberLevel()));
+  const slides = () => {
+    const all = buildSlides(src, activity, numberLevel());
+    return opts.limit ? all.slice(0, opts.limit) : all;
+  };
+  const backLabel = opts.lesson ? t('lesson.back') : t('teach.to_launcher');
+  let run = new ClassRun(slides());
   let showTrans = teacher.translations;
   let clock: ReturnType<typeof setInterval> | null = null;
   let remaining = LAJU_CLASS_SECONDS;
@@ -646,14 +658,14 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         'div',
         { class: 'row' },
         button(t('teach.again'), () => {
-          run = new ClassRun(buildSlides(src, activity, numberLevel()));
+          run = new ClassRun(slides());
           if (clock) clearInterval(clock);
           clock = null;
           timeUp = false;
           startClock();
           draw();
         }, 'btn btn-primary'),
-        button(t('teach.to_launcher'), () => finish(handlers.exit), 'btn'),
+        button(backLabel, () => finish(handlers.exit), opts.lesson ? 'btn btn-primary cl-to-lesson' : 'btn'),
       ),
     );
 
@@ -684,7 +696,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     const hasAnswer = run.hasAnswer();
     timerEl.textContent = activity === 'laju' && teacher.lajuTimer ? `⏱️ ${remaining}` : '';
     const stage = h('main', { class: 'cl-stage', 'data-kind': s?.kind ?? 'done' }, h('p', { class: 'rotate-hint', role: 'note' }, '📱↻ ', t('teach.rotate')), slideBody(s));
-    if (timeUp) stage.append(h('div', { class: 'cl-timeup', role: 'status' }, h('b', null, '⏱️ ', t('teach.time_up')), h('span', null, t('teach.laju_right', { n: run.right })), button(t('teach.to_launcher'), () => finish(handlers.exit), 'btn btn-primary')));
+    if (timeUp) stage.append(h('div', { class: 'cl-timeup', role: 'status' }, h('b', null, '⏱️ ', t('teach.time_up')), h('span', null, t('teach.laju_right', { n: run.right })), button(backLabel, () => finish(handlers.exit), 'btn btn-primary')));
     const n = run.slides.length;
     mount(
       root,
