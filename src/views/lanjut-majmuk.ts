@@ -12,6 +12,7 @@ import {
 } from '../core/majmuk';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
+import { actionLine } from './action';
 import { topBar } from './widgets';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -133,7 +134,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: MajmukSet): 
         'div',
         { class: 'screen nm nm-round kala kala-round lanjut majmuk majmuk-round', 'data-set': set, 'data-dir': q.dir },
         topBar(`${SET_EMOJI[set]} ${SET_MS[set]} · ${i + 1} / ${qs.length}`, () => renderSet(root, go, set)),
-        h('p', { class: 'instruction' }, t('majmuk.q.' + q.dir)),
+        actionLine(q.dir === 'meaning' || q.dir === 'pick' ? 'pick' : 'gap', t('majmuk.q.' + q.dir)),
         prompt,
         options(q, finish),
         feedback,

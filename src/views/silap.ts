@@ -15,6 +15,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { lanjutOpen } from './lanjut';
 import { topBar } from './widgets';
+import { actionFor, actionLine } from './action';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 const listen = (text: string): HTMLElement | null => (canSpeak() ? button(t('sess.listen'), () => void speak(text), 'btn btn-audio btn-small nm-listen') : null);
@@ -160,7 +161,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
         'div',
         { class: 'screen nm nm-round kala kala-round sifat silap silap-round', 'data-pack': step.pack, 'data-step': step.id, 'data-dir': q.dir },
         topBar(`${SILAP_PACK_ICON[step.pack]} ${step.id.toUpperCase()} · ${i + 1} / ${qs.length}`, () => renderStep(root, go, step)),
-        h('p', { class: 'instruction' }, t('silap.q.' + q.dir)),
+        actionLine(actionFor(q.dir, false, false), t('silap.q.' + q.dir)),
         ctxLine(it),
         askLine(it),
         q.dir === 'read'

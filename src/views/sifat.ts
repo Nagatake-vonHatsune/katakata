@@ -29,6 +29,7 @@ import { colourLabel, sifatPicture } from './sifat-pictures';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { renderAbc } from './sifat-abc';
+import { actionFor, actionLine } from './action';
 import { renderPelangi } from './pelangi';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -422,7 +423,7 @@ export function explorer(part: SifatPart, level: SifatLevel = drillLevel()): HTM
     say();
   };
   draw();
-  return h('div', { class: 'stack' }, h('p', { class: 'small muted' }, t('sifat.explore_hint.' + part)), stage, out, controls);
+  return h('div', { class: 'stack' }, actionLine('explore', null, { text: t('sifat.explore_hint.' + part) }), stage, out, controls);
 }
 
 /**
@@ -578,7 +579,7 @@ export function explorer2(part: SifatPart, level: SifatLevel2): HTMLElement {
     say();
   };
   draw();
-  return h('div', { class: 'stack' }, h('p', { class: 'small muted' }, t('sifat.explore_hint2.' + part)), stage, out, controls);
+  return h('div', { class: 'stack' }, actionLine('explore', null, { text: t('sifat.explore_hint2.' + part) }), stage, out, controls);
 }
 
 // ---------------------------------------------------------------- the round
@@ -693,7 +694,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, 
         'div',
         { class: 'screen nm nm-round kala kala-round sifat sifat-round' + (l2 ? ' sifat-round2' : ''), 'data-part': part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
         topBar(`${SIFAT_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part, l2)),
-        h('p', { class: 'instruction' }, t(promptKey(q)), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null),
+        actionLine(actionFor(q.dir, !!q.options.length && q.options[0].kind !== 'ms'), [t(promptKey(q)), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null]),
         namesToggle(() => { drawStage(); if (!answered) drawOptions(); }),
         stage,
         body,

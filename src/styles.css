@@ -3854,6 +3854,99 @@ body[data-class-run] .lesson-chip { display: none; }
   gap: 2px;
 }
 
+/* The action line (src/views/action.ts): what to do, in bold, with the question under it. */
+.ask {
+  display: grid;
+  gap: 2px;
+  text-align: center;
+}
+.ask p {
+  margin: 0;
+}
+.action {
+  font-weight: 700;
+  color: var(--text);
+}
+/* A gadget's own hint can run to two sentences: normal weight, left aligned like the choices under it. */
+.action-own {
+  font-weight: 400;
+  font-size: 0.92rem;
+  text-align: left;
+}
+.cl-action {
+  color: var(--accent);
+}
+
+/* The gentle nudge (src/core/nudge.ts): a soft outline on the next step and a short tip. Three slow pulses (under five
+   seconds, far below three flashes a second), then the outline stays still; with reduced motion it never pulses. */
+.nudge-target {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+  border-radius: 14px;
+  animation: nudge-pulse 1.4s ease-in-out 3;
+}
+@keyframes nudge-pulse {
+  0%, 100% { box-shadow: 0 0 0 5px transparent; }
+  50% { box-shadow: 0 0 0 11px color-mix(in srgb, var(--accent) 45%, transparent); }
+}
+.nudge-tip {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 55;
+  width: max-content;
+  max-width: min(440px, calc(100% - 24px));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 14px;
+  border-radius: 14px;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.95rem;
+  box-shadow: var(--shadow);
+}
+.nudge-tip[hidden] {
+  display: none;
+}
+.nudge-tip[data-side='top'] {
+  top: calc(64px + env(safe-area-inset-top));
+}
+.nudge-close {
+  flex: none;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.nudge-close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+.nudge-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nudge-target {
+    animation: none;
+  }
+}
+@media print {
+  .nudge-tip,
+  .nudge-live {
+    display: none;
+  }
+}
+
 /* Lesson booklets (Sam, 22 Dec 2026; src/views/booklet.ts, #/pelajaran/N/print/student|teacher): the class lesson as Cikgu Sensai
    style worksheets inside the Guru print paper. Numbered items, lettered options (the right one ringed on a teacher copy), tiles in
    boxes, writing lines, Malay in blue as on the Cikgu Sensai sheets, the key on its own page. */

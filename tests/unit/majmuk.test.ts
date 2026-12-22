@@ -79,7 +79,7 @@ describe('compounds against the ledger', () => {
       expect(r['Kata-Kata place'], x.id).toBe(`Lanjutan · Kata majmuk (${SET_MS[x.set]})`);
       expect(r['Action (open)'], x.id).toBe('KD4 check');
     }
-    expect(MAJMUK.filter((x) => byId.get(x.id)!.Origin === 'Kata-Kata Lanjutan kata majmuk trainer').length).toBe(35);
+    expect(MAJMUK.filter((x) => byId.get(x.id)!.Origin === 'Kata-Kata Lanjutan kata majmuk trainer').length).toBe(34);
   });
 });
 

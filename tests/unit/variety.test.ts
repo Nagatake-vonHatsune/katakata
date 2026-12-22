@@ -35,14 +35,7 @@ export const BACAAN_MIN = 6;
 export const VARIETY_SAMPLES = 160;
 
 /** Concepts allowed below the floor, each with its reason. Keep this empty where you can: add questions instead. */
-export const THIN: Record<string, string> = {
-  // Each Simpulan Bahasa set is a group of idioms, and each idiom is its own ledger row checked in DBP's PRPM; a follow-up on a
-  // missed idiom asks another idiom of the set. More idioms need new ledger rows (Sam's sheet, AGENTS rule 6).
-  'simpulan:kaki': 'five idioms with kaki; more need new ledger rows',
-  'simpulan:mata': 'four idioms with mata; more need new ledger rows',
-  'simpulan:mulut': 'five idioms with mulut; more need new ledger rows',
-  'simpulan:kepala': 'four idioms with kepala; more need new ledger rows',
-};
+export const THIN: Record<string, string> = {};
 
 function seeded(seed: number): () => number {
   let s = seed >>> 0 || 1;
