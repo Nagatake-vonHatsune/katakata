@@ -5,7 +5,7 @@
       One English row per card of content/en/kelas/cNN.json, a Senses row for each meaning the sheet does not have
       ({"new": [en, ja, word class, concept]} in content/source/en/cNN-senses.json) and a Links row per sense. --e, --s and --r are the
       first free numbers of the live tabs (read the sheet just before: other batches add rows too). A word that already has an
-      English row ("row": "E-0093") keeps it and only gains its card ID and place.
+      English row ("row": "E-0093") keeps it and only gains its card ID and place (and the meaning, where the row has none).
   python3 -I tools/ledger/en_batch.py verify plan.json English=read.json Senses=read.json Links=read.json
       Checks a read of the sheet (get_values, the planned ranges) against the plan.
   python3 -I tools/ledger/en_batch.py apply plan.json
@@ -48,7 +48,11 @@ def plan(a):
             eid = info['row']
             old = english[eid]
             assert old[1].lower() == c['text'].lower(), (eid, old[1], c['text'])
-            out['EnglishCells'].append({'id': eid, 'cards': ', '.join(x for x in [old[12], c['id']] if x), 'place': '; '.join(x for x in [old[13], place] if x), 'date': a.date, 'who': WHO})
+            cell = {'id': eid, 'cards': ', '.join(x for x in [old[12], c['id']] if x), 'place': '; '.join(x for x in [old[13], place] if x), 'date': a.date, 'who': WHO}
+            # A row with no meaning yet (a false-friend word) takes the card's.
+            if not old[4].strip():
+                cell |= {'en': c['meaning']['en'], 'ja': c['meaning']['ja']}
+            out['EnglishCells'].append(cell)
             continue
         eid = f'E-{e:04d}'
         e += 1
@@ -101,6 +105,8 @@ def apply(a):
             for c in p['EnglishCells']:
                 r = rows[c['id']]
                 r[12], r[13], r[18], r[19] = c['cards'], c['place'], c['date'], c['who']
+                if 'en' in c:
+                    r[4], r[5] = c['en'], c['ja']
         write_csv(tab, [head, *(rows[k] for k in sorted(rows))])
         print(tab, len(rows))
 

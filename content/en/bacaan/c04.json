@@ -1,0 +1,375 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 4,
+  "title": {
+    "text": "My sister's day",
+    "meaning": {
+      "ja": "姉の一日",
+      "ms": "Hari kakak saya"
+    }
+  },
+  "setting": {
+    "en": "Farah writes about her sister, who works in Ipoh.",
+    "ja": "ファラさんが、イポーで働くお姉さんについて書いています。",
+    "ms": "Farah menulis tentang kakaknya yang bekerja di Ipoh."
+  },
+  "patterns": [
+    "en-c04-f02",
+    "en-c04-f03",
+    "en-c04-f04",
+    "en-c04-f07"
+  ],
+  "pools": {
+    "up": [
+      {
+        "text": "six o'clock",
+        "meaning": {
+          "ja": "6時",
+          "ms": "pukul enam"
+        }
+      },
+      {
+        "text": "half past six",
+        "meaning": {
+          "ja": "6時半",
+          "ms": "pukul enam setengah"
+        }
+      },
+      {
+        "text": "seven o'clock",
+        "meaning": {
+          "ja": "7時",
+          "ms": "pukul tujuh"
+        }
+      },
+      {
+        "text": "quarter past seven",
+        "meaning": {
+          "ja": "7時15分",
+          "ms": "pukul tujuh suku"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "a nurse",
+        "meaning": {
+          "ja": "看護師",
+          "ms": "jururawat"
+        }
+      },
+      {
+        "text": "a teacher",
+        "meaning": {
+          "ja": "教師",
+          "ms": "guru"
+        }
+      },
+      {
+        "text": "an engineer",
+        "meaning": {
+          "ja": "エンジニア",
+          "ms": "jurutera"
+        }
+      },
+      {
+        "text": "a manager",
+        "meaning": {
+          "ja": "マネージャー",
+          "ms": "pengurus"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "coffee",
+        "meaning": {
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      },
+      {
+        "text": "tea",
+        "meaning": {
+          "ja": "紅茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "a little coffee",
+        "meaning": {
+          "ja": "少しのコーヒー",
+          "ms": "sedikit kopi"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Tuesday",
+        "meaning": {
+          "ja": "火曜日",
+          "ms": "Selasa"
+        }
+      },
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "Rabu"
+        }
+      },
+      {
+        "text": "Thursday",
+        "meaning": {
+          "ja": "木曜日",
+          "ms": "Khamis"
+        }
+      },
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      }
+    ],
+    "fun": [
+      {
+        "text": "plays badminton",
+        "meaning": {
+          "ja": "バドミントンをします",
+          "ms": "bermain badminton"
+        }
+      },
+      {
+        "text": "cooks with her friends",
+        "meaning": {
+          "ja": "友達と料理をします",
+          "ms": "memasak bersama kawan-kawan"
+        }
+      },
+      {
+        "text": "watches a film",
+        "meaning": {
+          "ja": "映画を見ます",
+          "ms": "menonton filem"
+        }
+      },
+      {
+        "text": "studies Japanese",
+        "meaning": {
+          "ja": "日本語を勉強します",
+          "ms": "belajar bahasa Jepun"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Farah",
+      "text": "My sister is {job} in Ipoh. She gets up at {up} every day.",
+      "meaning": {
+        "ja": "姉はイポーで{job}をしています。毎日{up}に起きます。",
+        "ms": "Kakak saya {job} di Ipoh. Dia bangun {up} setiap hari."
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "She never eats breakfast. She only drinks {drink}.",
+      "meaning": {
+        "ja": "朝ごはんは決して食べません。{drink}を飲むだけです。",
+        "ms": "Dia tidak pernah bersarapan. Dia minum {drink} sahaja."
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "She starts work at nine and usually finishes at six.",
+      "meaning": {
+        "ja": "9時に仕事を始めて、たいてい6時に終わります。",
+        "ms": "Dia mula bekerja pukul sembilan dan biasanya habis pukul enam."
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "On {day} evening she {fun}. Then she goes home late.",
+      "meaning": {
+        "ja": "{day}の夜は{fun}。それから遅く家に帰ります。",
+        "ms": "Pada malam {day}, dia {fun}. Kemudian dia balik lewat."
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "It's Sunday today. She isn't working. She's sleeping!",
+      "meaning": {
+        "ja": "今日は日曜日です。仕事はしていません。寝ています！",
+        "ms": "Hari ini hari Ahad. Dia tidak bekerja. Dia sedang tidur!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "up",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does her sister get up?",
+          "ja": "お姉さんは何時に起きますか。",
+          "ms": "Pukul berapakah kakaknya bangun?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does her sister do?",
+          "ja": "お姉さんの仕事は何ですか。",
+          "ms": "Apakah pekerjaan kakaknya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which evening does she do something with her time after work?",
+          "ja": "仕事の後に何かをするのは何曜日の夜ですか。",
+          "ms": "Malam hari apakah dia ada aktiviti selepas kerja?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "fun",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she do that evening?",
+          "ja": "その夜、何をしますか。",
+          "ms": "Apakah yang dia buat pada malam itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "up",
+      "q": {
+        "text": "She gets up at {up} every day.",
+        "meaning": {
+          "en": "She gets up at {up}.",
+          "ja": "{up}に起きます。",
+          "ms": "Dia bangun {up}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "On {day} evening she goes home late.",
+        "meaning": {
+          "en": "She goes home late on {day}.",
+          "ja": "{day}は遅く家に帰ります。",
+          "ms": "Dia balik lewat pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "drink",
+      "q": {
+        "text": "She only drinks {drink}.",
+        "meaning": {
+          "en": "In the morning she has only {drink}.",
+          "ja": "朝は{drink}を飲むだけです。",
+          "ms": "Pada waktu pagi, dia minum {drink} sahaja."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she eat in the morning?",
+          "ja": "朝、何を食べますか。",
+          "ms": "Apakah yang dia makan pada waktu pagi?"
+        }
+      },
+      "options": [
+        {
+          "text": "She always cooks breakfast.",
+          "meaning": {
+            "en": "A big meal at home.",
+            "ja": "家でしっかり食べます。",
+            "ms": "Sarapan besar di rumah."
+          }
+        },
+        {
+          "text": "She never eats breakfast.",
+          "meaning": {
+            "en": "No food.",
+            "ja": "何も食べません。",
+            "ms": "Tiada apa-apa."
+          }
+        },
+        {
+          "text": "She sometimes has breakfast at the office.",
+          "meaning": {
+            "en": "A little at work.",
+            "ja": "時々、職場で食べます。",
+            "ms": "Kadang-kadang di pejabat."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is she doing now?",
+          "ja": "今、何をしていますか。",
+          "ms": "Apakah yang sedang dia buat sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "She's working.",
+          "meaning": {
+            "en": "She is at work.",
+            "ja": "仕事中です。",
+            "ms": "Bekerja."
+          }
+        },
+        {
+          "text": "She's having dinner.",
+          "meaning": {
+            "en": "She is at the table.",
+            "ja": "晩ごはん中です。",
+            "ms": "Makan malam."
+          }
+        },
+        {
+          "text": "She's sleeping.",
+          "meaning": {
+            "en": "She is in bed.",
+            "ja": "寝ています。",
+            "ms": "Tidur."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

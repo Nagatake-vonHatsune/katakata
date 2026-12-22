@@ -1,0 +1,378 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 3,
+  "title": {
+    "text": "Tickets for the family",
+    "meaning": {
+      "ja": "家族のチケット",
+      "ms": "Tiket untuk keluarga"
+    }
+  },
+  "setting": {
+    "en": "A father buys cinema tickets.",
+    "ja": "お父さんが映画のチケットを買います。",
+    "ms": "Seorang bapa membeli tiket wayang."
+  },
+  "patterns": [
+    "en-c03-f01",
+    "en-c03-f02",
+    "en-c03-f03",
+    "en-c03-f04",
+    "en-c03-f05",
+    "en-c03-f07"
+  ],
+  "pools": {
+    "n": [
+      {
+        "text": "two",
+        "meaning": {
+          "ja": "二",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "三",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "四",
+          "ms": "empat"
+        }
+      },
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "五",
+          "ms": "lima"
+        }
+      }
+    ],
+    "age": [
+      {
+        "text": "seven",
+        "meaning": {
+          "ja": "7",
+          "ms": "tujuh"
+        }
+      },
+      {
+        "text": "nine",
+        "meaning": {
+          "ja": "9",
+          "ms": "sembilan"
+        }
+      },
+      {
+        "text": "eleven",
+        "meaning": {
+          "ja": "11",
+          "ms": "sebelas"
+        }
+      },
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      }
+    ],
+    "price": [
+      {
+        "text": "thirteen",
+        "meaning": {
+          "ja": "13",
+          "ms": "tiga belas"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15",
+          "ms": "lima belas"
+        }
+      },
+      {
+        "text": "eighteen",
+        "meaning": {
+          "ja": "18",
+          "ms": "lapan belas"
+        }
+      },
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      }
+    ],
+    "child": [
+      {
+        "text": "son",
+        "meaning": {
+          "ja": "息子",
+          "ms": "anak lelaki"
+        }
+      },
+      {
+        "text": "daughter",
+        "meaning": {
+          "ja": "娘",
+          "ms": "anak perempuan"
+        }
+      },
+      {
+        "text": "sister",
+        "meaning": {
+          "ja": "妹",
+          "ms": "adik perempuan"
+        }
+      }
+    ],
+    "way": [
+      {
+        "text": "by card",
+        "meaning": {
+          "ja": "カード",
+          "ms": "dengan kad"
+        }
+      },
+      {
+        "text": "in cash",
+        "meaning": {
+          "ja": "現金",
+          "ms": "secara tunai"
+        }
+      },
+      {
+        "text": "by phone",
+        "meaning": {
+          "ja": "スマートフォン",
+          "ms": "dengan telefon"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Mr Ali",
+      "text": "Good evening. {n} tickets, please.",
+      "meaning": {
+        "ja": "こんばんは。チケットを{n}枚お願いします。",
+        "ms": "Selamat malam. Minta {n} tiket."
+      }
+    },
+    {
+      "who": "Ms Lim",
+      "text": "Yes. How old is your {child}?",
+      "meaning": {
+        "ja": "はい。{child}さんは何歳ですか。",
+        "ms": "Baik. Berapa umur {child} encik?"
+      }
+    },
+    {
+      "who": "Mr Ali",
+      "text": "My {child} is {age} years old.",
+      "meaning": {
+        "ja": "{child}は{age}歳です。",
+        "ms": "Umurnya {age} tahun."
+      }
+    },
+    {
+      "who": "Ms Lim",
+      "text": "OK. One ticket is {price} ringgit. We have a discount for children.",
+      "meaning": {
+        "ja": "わかりました。一枚{price}リンギットです。お子さまには割引があります。",
+        "ms": "Okey. Satu tiket {price} ringgit. Ada diskaun untuk kanak-kanak."
+      }
+    },
+    {
+      "who": "Mr Ali",
+      "text": "Good! Can I pay {way}?",
+      "meaning": {
+        "ja": "いいですね！支払いは{way}でできますか。",
+        "ms": "Bagus! Boleh saya bayar {way}?"
+      }
+    },
+    {
+      "who": "Ms Lim",
+      "text": "Yes, you can. Here are your tickets and your receipt.",
+      "meaning": {
+        "ja": "はい、できます。チケットとレシートです。",
+        "ms": "Ya, boleh. Ini tiket dan resit encik."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "n",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many tickets does Mr Ali want?",
+          "ja": "アリさんはチケットを何枚ほしいですか。",
+          "ms": "Berapa tiketkah yang Encik Ali mahu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "age",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How old is the child?",
+          "ja": "その子は何歳ですか。",
+          "ms": "Berapakah umur budak itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is one ticket, in ringgit?",
+          "ja": "チケットは一枚何リンギットですか。",
+          "ms": "Berapa ringgitkah harga satu tiket?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "way",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does he pay?",
+          "ja": "どうやって払いますか。",
+          "ms": "Bagaimanakah dia membayar?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "n",
+      "q": {
+        "text": "{n} tickets, please.",
+        "meaning": {
+          "en": "He wants {n} tickets.",
+          "ja": "チケットを{n}枚買いたいと言っています。",
+          "ms": "Dia mahu {n} tiket."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "age",
+      "q": {
+        "text": "My {child} is {age} years old.",
+        "meaning": {
+          "en": "The child is {age} years old.",
+          "ja": "その子は{age}歳です。",
+          "ms": "Budak itu berumur {age} tahun."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "price",
+      "q": {
+        "text": "One ticket is {price} ringgit.",
+        "meaning": {
+          "en": "One ticket is {price} ringgit.",
+          "ja": "チケットは一枚{price}リンギットです。",
+          "ms": "Satu tiket {price} ringgit."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who gets a discount?",
+          "ja": "割引があるのはだれですか。",
+          "ms": "Siapakah yang mendapat diskaun?"
+        }
+      },
+      "options": [
+        {
+          "text": "Children.",
+          "meaning": {
+            "en": "Young people like the child in the family.",
+            "ja": "子ども。",
+            "ms": "Kanak-kanak."
+          }
+        },
+        {
+          "text": "My wife.",
+          "meaning": {
+            "en": "Mr Ali's wife.",
+            "ja": "アリさんの妻。",
+            "ms": "Isteri Encik Ali."
+          }
+        },
+        {
+          "text": "A manager.",
+          "meaning": {
+            "en": "The person at the desk.",
+            "ja": "係の人。",
+            "ms": "Pekerja itu."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the worker give him at the end?",
+          "ja": "最後に何を渡しますか。",
+          "ms": "Apakah yang diberi oleh pekerja itu pada akhirnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "My phone number.",
+          "meaning": {
+            "en": "A number to call.",
+            "ja": "電話番号。",
+            "ms": "Nombor telefon."
+          }
+        },
+        {
+          "text": "Your change.",
+          "meaning": {
+            "en": "Some money back.",
+            "ja": "おつり。",
+            "ms": "Baki wang."
+          }
+        },
+        {
+          "text": "Your tickets and your receipt.",
+          "meaning": {
+            "en": "Two things: for the film and for the money.",
+            "ja": "チケットとレシート。",
+            "ms": "Tiket dan resit."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

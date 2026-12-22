@@ -1,0 +1,370 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 8,
+  "title": {
+    "text": "A cake for Emi",
+    "meaning": {
+      "ja": "エミさんのケーキ",
+      "ms": "Kek untuk Emi"
+    }
+  },
+  "setting": {
+    "en": "It's Emi's birthday. Ken and Yuki go shopping.",
+    "ja": "エミさんの誕生日です。ケンさんとユキさんが買い物に行きます。",
+    "ms": "Hari jadi Emi. Ken dan Yuki pergi membeli-belah."
+  },
+  "patterns": [
+    "en-c08-f01",
+    "en-c08-f02",
+    "en-c08-f03",
+    "en-c08-f04",
+    "en-c08-f06"
+  ],
+  "pools": {
+    "n": [
+      {
+        "text": "six",
+        "meaning": {
+          "ja": "6",
+          "ms": "enam"
+        }
+      },
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8",
+          "ms": "lapan"
+        }
+      },
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "juice",
+        "meaning": {
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      },
+      {
+        "text": "water",
+        "meaning": {
+          "ja": "水",
+          "ms": "air"
+        }
+      },
+      {
+        "text": "milk",
+        "meaning": {
+          "ja": "牛乳",
+          "ms": "susu"
+        }
+      }
+    ],
+    "fruit": [
+      {
+        "text": "bananas",
+        "meaning": {
+          "ja": "バナナ",
+          "ms": "pisang"
+        }
+      },
+      {
+        "text": "apples",
+        "meaning": {
+          "ja": "りんご",
+          "ms": "epal"
+        }
+      },
+      {
+        "text": "cheese",
+        "meaning": {
+          "ja": "チーズ",
+          "ms": "keju"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "a hat",
+        "meaning": {
+          "ja": "帽子",
+          "ms": "sebuah topi"
+        }
+      },
+      {
+        "text": "an umbrella",
+        "meaning": {
+          "ja": "傘",
+          "ms": "sebatang payung"
+        }
+      },
+      {
+        "text": "a jacket",
+        "meaning": {
+          "ja": "上着",
+          "ms": "sehelai jaket"
+        }
+      }
+    ],
+    "col": [
+      {
+        "text": "yellow",
+        "meaning": {
+          "ja": "黄色",
+          "ms": "kuning"
+        }
+      },
+      {
+        "text": "red",
+        "meaning": {
+          "ja": "赤",
+          "ms": "merah"
+        }
+      },
+      {
+        "text": "blue",
+        "meaning": {
+          "ja": "青",
+          "ms": "biru"
+        }
+      },
+      {
+        "text": "green",
+        "meaning": {
+          "ja": "緑",
+          "ms": "hijau"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Ken",
+      "text": "We want to make a cake. What do we need?",
+      "meaning": {
+        "ja": "ケーキを作りたいね。何が要るかな。",
+        "ms": "Kita mahu buat kek. Kita perlukan apa?"
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "Some eggs, some sugar and a lot of {fruit}.",
+      "meaning": {
+        "ja": "卵と砂糖、それに{fruit}をたくさん。",
+        "ms": "Telur, gula dan banyak {fruit}."
+      }
+    },
+    {
+      "who": "Ken",
+      "text": "How many eggs do we have at home?",
+      "meaning": {
+        "ja": "家に卵はいくつある？",
+        "ms": "Berapa biji telur ada di rumah?"
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "We don't have any! So we need {n} eggs. And two bottles of {drink}.",
+      "meaning": {
+        "ja": "一つもない！だから卵が{n}個要るね。それから{drink}を二本。",
+        "ms": "Tiada langsung! Jadi kita perlukan {n} biji telur. Dan dua botol {drink}."
+      }
+    },
+    {
+      "who": "Ken",
+      "text": "I have a gift for her, too: {gift}. It's {col}.",
+      "meaning": {
+        "ja": "プレゼントもあるよ。{gift}で、色は{col}。",
+        "ms": "Saya ada hadiah untuknya juga: {gift}, warna {col}."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "Good! She doesn't have one.",
+      "meaning": {
+        "ja": "いいね！エミさんは持っていないから。",
+        "ms": "Bagus! Dia tiada yang itu."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "n",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many eggs do they buy?",
+          "ja": "卵を何個買いますか。",
+          "ms": "Berapa biji telurkah yang mereka beli?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "fruit",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they need a lot of?",
+          "ja": "たくさん要る物は何ですか。",
+          "ms": "Apakah yang mereka perlukan banyak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "drink",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is in the two bottles?",
+          "ja": "二本のボトルの中身は何ですか。",
+          "ms": "Apakah isi dua botol itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the gift?",
+          "ja": "プレゼントは何ですか。",
+          "ms": "Apakah hadiahnya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "n",
+      "q": {
+        "text": "We need {n} eggs.",
+        "meaning": {
+          "en": "They need {n} eggs.",
+          "ja": "卵が{n}個要ります。",
+          "ms": "Mereka perlukan {n} biji telur."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "col",
+      "q": {
+        "text": "It's {col}.",
+        "meaning": {
+          "en": "The gift is {col}.",
+          "ja": "プレゼントの色は{col}です。",
+          "ms": "Hadiah itu berwarna {col}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "drink",
+      "q": {
+        "text": "Two bottles of {drink}.",
+        "meaning": {
+          "en": "They need two bottles of {drink}.",
+          "ja": "{drink}が二本要ります。",
+          "ms": "Mereka perlukan dua botol {drink}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many eggs are there at home?",
+          "ja": "家に卵はいくつありますか。",
+          "ms": "Berapa biji telurkah di rumah?"
+        }
+      },
+      "options": [
+        {
+          "text": "There are two eggs.",
+          "meaning": {
+            "en": "Two",
+            "ja": "二つ。",
+            "ms": "Dua biji."
+          }
+        },
+        {
+          "text": "We don't have any.",
+          "meaning": {
+            "en": "Zero",
+            "ja": "一つもない。",
+            "ms": "Tiada."
+          }
+        },
+        {
+          "text": "We have enough.",
+          "meaning": {
+            "en": "Many",
+            "ja": "十分ある。",
+            "ms": "Cukup."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is it a good gift?",
+          "ja": "なぜ良いプレゼントなのですか。",
+          "ms": "Mengapakah hadiah itu sesuai?"
+        }
+      },
+      "options": [
+        {
+          "text": "Emi doesn't have one.",
+          "meaning": {
+            "en": "It is new for her.",
+            "ja": "エミさんは持っていないから。",
+            "ms": "Emi tiada yang itu."
+          }
+        },
+        {
+          "text": "It's very cheap.",
+          "meaning": {
+            "en": "The price is good.",
+            "ja": "とても安いから。",
+            "ms": "Harganya murah."
+          }
+        },
+        {
+          "text": "Emi has two.",
+          "meaning": {
+            "en": "She likes it so much.",
+            "ja": "二つ持っているから。",
+            "ms": "Emi ada dua."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
