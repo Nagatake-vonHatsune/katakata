@@ -901,6 +901,90 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await p.close();
   }
 
+  // Pelangi (#/sifat/ms/pelangi), the rainbow colour slider beside the colours part: opened from the hub and from the part, moved by
+  // mouse, touch and keyboard, every colour named; a chapter 5 learner has no shade words, a chapter 15 learner does; nothing saved.
+  {
+    const open = async (state, opts = {}) => {
+      const c = await browser.newContext({ ...devices['Pixel 7'], ...opts });
+      const p = await c.newPage();
+      p.on('pageerror', (e) => errors.push(e.message));
+      await seed(p, state);
+      return p;
+    };
+    const p = await open(learnerAt(5, 'en'));
+    await p.goto(BASE + '#/sifat/ms/warna');
+    await p.waitForSelector('.pl-hub-item');
+    assert((await p.locator('.sifat-explore .sifat-colour').count()) > 0 && (await p.locator('.sifat-play').count()) === 1, 'Pelangi: the colours part keeps its explorer and its round');
+    await p.click('.pl-hub-item');
+    await p.waitForSelector('.pl-pic');
+    assert(p.url().endsWith('#/sifat/ms/pelangi'), 'Pelangi: the colours part links to the slider');
+    await p.goto(BASE + '#/sifat/ms');
+    await p.waitForSelector('.pl-hub-item');
+    const before = canon(await readState(p));
+    await p.click('.pl-hub-item');
+    await p.waitForSelector('.pl-pic');
+    const name = () => p.locator('.pl-name').innerText();
+    assert((await name()) === 'merah', 'Pelangi: it starts at merah');
+    // Mouse: drag along the whole rainbow.
+    const box = await p.locator('.pl-hue').boundingBox();
+    const y = box.y + box.height / 2;
+    const xAt = (k) => box.x + 17 + (box.width - 34) * k;
+    await p.mouse.move(xAt(0), y);
+    await p.mouse.down();
+    const seen = [];
+    for (let k = 0; k <= 60; k++) {
+      await p.mouse.move(xAt(k / 60), y);
+      const n = await name();
+      if (seen[seen.length - 1] !== n) seen.push(n);
+    }
+    await p.mouse.up();
+    assert(seen.join(',') === 'merah,oren,kuning,hijau,firus,biru,indigo,ungu,merah jambu,kelabu', `Pelangi: dragging names each colour in order (${seen.join(', ')})`);
+    // Touch: a tap on the bar.
+    await p.touchscreen.tap(xAt(5 / 9), y);
+    await p.waitForFunction(() => document.querySelector('.pl-name').textContent === 'biru');
+    assert((await p.locator('.pl-sentence [lang="ms"]').innerText()) === 'Kad ini biru.', 'Pelangi: a tap on the bar moves it, and the sentence follows');
+    // Keyboard: arrows, Home and End; a screen reader hears the Malay name.
+    await p.focus('.pl-hue');
+    await p.keyboard.press('Home');
+    assert((await name()) === 'merah', 'Pelangi: Home goes to merah');
+    for (let k = 0; k < 10; k++) await p.keyboard.press('ArrowRight');
+    assert((await name()) === 'oren' && (await p.getAttribute('.pl-hue', 'aria-valuetext')) === 'oren', 'Pelangi: the arrows move it, and the slider\'s value is the Malay name');
+    assert((await p.locator('.pl-also').innerText()).includes('jingga'), 'Pelangi: oren shows its other form, jingga');
+    await shot('pelangi-oren', p, { fullPage: true });
+    await p.focus('.pl-shade');
+    await p.keyboard.press('End');
+    assert((await name()) === 'hitam', 'Pelangi: the dark end is hitam');
+    await p.keyboard.press('Home');
+    assert((await name()) === 'putih', 'Pelangi: the light end is putih');
+    // The buttons: each lands on its own colour; no shade word at chapter 5.
+    for (const b of await p.locator('.pl-jump').all()) {
+      const want = await b.locator('[lang="ms"]').innerText();
+      await b.click();
+      assert((await name()) === want && (await b.getAttribute('aria-pressed')) === 'true', `Pelangi: the button goes to ${want}`);
+    }
+    await p.click('.pl-jump[data-colour="firus"]');
+    assert(await p.locator('.pl-extra').isVisible(), 'Pelangi: firus is marked as an extra word');
+    await p.click('.pl-jump[data-colour="biru"]');
+    assert(!(await p.locator('.pl-extra').isVisible()), 'Pelangi: biru is not');
+    await p.focus('.pl-shade');
+    for (let k = 0; k < 15; k++) await p.keyboard.press('ArrowRight');
+    assert((await name()) === 'biru', 'Pelangi: at chapter 5 a dark blue is still biru');
+    assert(await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'Pelangi: nothing wider than the phone');
+    await p.waitForTimeout(300);
+    assert(canon(await readState(p)) === before, 'Pelangi: the slider leaves the saved state as before');
+    await p.context().close();
+
+    const q = await open(learnerAt(15, 'ja', { theme: 'dark' }));
+    await q.goto(BASE + '#/sifat/ms/pelangi');
+    await q.waitForSelector('.pl-pic');
+    await q.click('.pl-jump[data-colour="biru"]');
+    await q.focus('.pl-shade');
+    for (let k = 0; k < 15; k++) await q.keyboard.press('ArrowRight');
+    assert((await q.locator('.pl-name').innerText()) === 'biru gelap' && (await q.locator('.pl-also').innerText()).includes('biru tua'), 'Pelangi: from chapter 15, biru gelap (also biru tua)');
+    await shot('pelangi-gelap-ja-dark', q, { fullPage: true });
+    await q.context().close();
+  }
+
   // A·B·C (#/sifat/ms/abc): plain → lebih → sama → paling → ter-. A chapter 5 learner opens step A only; a chapter 6 learner
   // plays a round of each step (every answer right, 5 / 5) and the pack writes nothing; a chapter 16 learner sees the chapter 16
   // ter- words on step E's card, linked to Lebih & Paling.
