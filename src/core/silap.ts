@@ -21,11 +21,11 @@
 export type Rng = () => number;
 export const SILAP_JA_REVIEW = 'pending';
 
-export type SilapPackId = 'ganti' | 'susunan' | 'tidak' | 'yang' | 'ada' | 'bilangan' | 'di' | 'ganda';
-export const SILAP_PACKS: SilapPackId[] = ['ganti', 'susunan', 'tidak', 'yang', 'ada', 'bilangan', 'di', 'ganda'];
+export type SilapPackId = 'salam' | 'ganti' | 'susunan' | 'tidak' | 'yang' | 'ada' | 'bilangan' | 'di' | 'ganda' | 'modal' | 'cakap';
+export const SILAP_PACKS: SilapPackId[] = ['salam', 'ganti', 'susunan', 'tidak', 'yang', 'ada', 'bilangan', 'di', 'ganda', 'modal', 'cakap'];
 /** The Malay name of each pack (shown in every interface language, like the other drills' names). */
-export const SILAP_PACK_MS: Record<SilapPackId, string> = { ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah', bilangan: 'Penjodoh Bilangan', di: 'Di & di-', ganda: 'Kata Ganda' };
-export const SILAP_PACK_ICON: Record<SilapPackId, string> = { ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰', bilangan: '🧮', di: '📍', ganda: '🔁' };
+export const SILAP_PACK_MS: Record<SilapPackId, string> = { salam: 'Salam & Sapaan', modal: 'Boleh, Perlu, Patut', cakap: 'Cakap & Tulis', ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah', bilangan: 'Penjodoh Bilangan', di: 'Di & di-', ganda: 'Kata Ganda' };
+export const SILAP_PACK_ICON: Record<SilapPackId, string> = { salam: '👋', modal: '💊', cakap: '💬', ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰', bilangan: '🧮', di: '📍', ganda: '🔁' };
 
 export type SilapDir = 'read' | 'gap' | 'build' | 'fix';
 /** A wrong choice and the slip note that explains it (an i18n key under silap.slip., given {w}: the wrong word or sentence). */
@@ -1213,11 +1213,278 @@ function gandaC(): SilapItem[] {
   return out;
 }
 
+// ---------------------------------------------------------------- Salam & Sapaan (chapter 1)
+
+/** People greeted in chapters 1 to 3: the title and name said, and how English and Japanese say them. */
+const GREETED: Array<[string, string, string]> = [['Encik Rahman', 'Mr Rahman', 'ラーマンさん'], ['Puan Lim', 'Mrs Lim', 'リムさん'], ['Cik Siti', 'Miss Siti', 'シティさん'], ['Encik Kumar', 'Mr Kumar', 'クマールさん'], ['Puan Devi', 'Mrs Devi', 'デヴィさん'], ['Cik Farah', 'Miss Farah', 'ファラさん'], ['Encik Ali', 'Mr Ali', 'アリさん'], ['Cik Aini', 'Miss Aini', 'アイニさん']];
+/** Times of day: the greeting word, the clock times it fits (shown as the situation), and the greeting in English and Japanese. */
+const TIMES: Array<{ w: string; at: Array<[string, string]>; en: string; ja: string; wrong: SilapWrong[] }> = [
+  { w: 'pagi', at: [['8 in the morning', '朝8時'], ['10 in the morning', '午前10時']], en: 'Good morning', ja: 'おはようございます', wrong: [{ w: 'petang', note: 'petang_time' }, { w: 'malam', note: 'malam_time' }] },
+  { w: 'tengah hari', at: [['12.30, around lunch', '12時半ごろ（昼）'], ['1 in the afternoon', '午後1時']], en: 'Good afternoon (around midday)', ja: 'こんにちは（昼）', wrong: [{ w: 'pagi', note: 'pagi_time' }, { w: 'malam', note: 'malam_time' }] },
+  { w: 'petang', at: [['4 in the afternoon', '午後4時'], ['6 in the evening', '夕方6時']], en: 'Good afternoon (later in the day)', ja: 'こんにちは（夕方）', wrong: [{ w: 'pagi', note: 'pagi_time' }, { w: 'malam', note: 'malam_time' }] },
+  { w: 'malam', at: [['8 at night', '夜8時'], ['10 at night', '夜10時']], en: 'Good evening', ja: 'こんばんは', wrong: [{ w: 'petang', note: 'petang_time' }, { w: 'pagi', note: 'pagi_time' }] },
+];
+function salamA(): SilapItem[] {
+  const out: SilapItem[] = [];
+  for (const t of TIMES)
+    for (const [i, [at, atJa]] of t.at.entries())
+      for (const [who, whoEn, whoJa] of GREETED.filter((_, k) => k % 2 === i)) {
+        const post = `, ${who}.`;
+        out.push(
+          gapItem('Selamat ', t.w, post, t.wrong, {
+            en: `${t.en}, ${whoEn}.`,
+            ja: `${whoJa}、${t.ja}。`,
+            ctx: { en: `At ${at}`, ja: `${atJa}に` },
+            slips: t.wrong.map((x) => ({ w: `Selamat ${x.w}${post}`, note: x.note })),
+            readWrong: TIMES.filter((o) => o.en !== t.en).map((o) => ({ en: `${o.en}, ${whoEn}.`, ja: `${whoJa}、${o.ja}。` })),
+          }),
+        );
+      }
+  return out;
+}
+
+/** Who is leaving, who is arriving: the greeting that fits. */
+const PARTINGS: Array<{ w: string; ctx: (en: string, ja: string) => Meaning; en: string; ja: string; wrong: SilapWrong[] }> = [
+  { w: 'jalan', ctx: (en, ja) => ({ en: `${en} is leaving; you stay`, ja: `${ja}が帰り、あなたは残る` }), en: 'Goodbye (to the one leaving)', ja: 'さようなら（帰る人に）', wrong: [{ w: 'tinggal', note: 'tinggal_stayer' }, { w: 'datang', note: 'datang_arrive' }] },
+  { w: 'tinggal', ctx: (en, ja) => ({ en: `You are leaving; ${en} stays`, ja: `あなたが帰り、${ja}は残る` }), en: 'Goodbye (to the one staying)', ja: 'さようなら（残る人に）', wrong: [{ w: 'jalan', note: 'jalan_leaver' }, { w: 'datang', note: 'datang_arrive' }] },
+  { w: 'datang', ctx: (en, ja) => ({ en: `${en} arrives at your office`, ja: `${ja}が事務所に来た` }), en: 'Welcome', ja: 'ようこそ', wrong: [{ w: 'jalan', note: 'jalan_leaver' }, { w: 'tinggal', note: 'tinggal_stayer' }] },
+];
+function salamB(): SilapItem[] {
+  return PARTINGS.flatMap((p) =>
+    GREETED.map(([who, whoEn, whoJa]) => {
+      const post = `, ${who}.`;
+      return gapItem('Selamat ', p.w, post, p.wrong, {
+        en: `${p.en}, ${whoEn}.`,
+        ja: `${whoJa}、${p.ja}。`,
+        ctx: p.ctx(whoEn, whoJa),
+        slips: p.wrong.map((x) => ({ w: `Selamat ${x.w}${post}`, note: x.note })),
+        readWrong: PARTINGS.filter((o) => o !== p).map((o) => ({ en: `${o.en}, ${whoEn}.`, ja: `${whoJa}、${o.ja}。` })),
+      });
+    }),
+  );
+}
+
+/** Set replies: what someone says, the reply that fits, and the replies people mix up. */
+function salamC(): SilapItem[] {
+  const out: SilapItem[] = [];
+  for (const [who, whoEn, whoJa] of GREETED) {
+    out.push(
+      gapItem('', 'Khabar baik', `, ${who}.`, [{ w: 'Sama-sama', note: 'samasama_thanks' }, { w: 'Selamat datang', note: 'datang_arrive' }], {
+        ask: 'Apa khabar?',
+        en: `I'm fine, ${whoEn}.`,
+        ja: `元気です、${whoJa}。`,
+        ctx: { en: `${whoEn} asks how you are`, ja: `${whoJa}に様子をきかれて` },
+        slips: [{ w: `Sama-sama, ${who}.`, note: 'samasama_thanks' }, { w: `Terima kasih, ${who}.`, note: 'thanks_khabar' }],
+      }),
+      gapItem('', 'Sama-sama', `, ${who}.`, [{ w: 'Khabar baik', note: 'khabar_reply' }, { w: 'Maaf', note: 'maaf_sorry' }], {
+        ask: 'Terima kasih!',
+        en: `You're welcome, ${whoEn}.`,
+        ja: `どういたしまして、${whoJa}。`,
+        ctx: { en: `${whoEn} thanks you`, ja: `${whoJa}にお礼を言われて` },
+        slips: [{ w: `Khabar baik, ${who}.`, note: 'khabar_reply' }, { w: `Maaf, ${who}.`, note: 'maaf_sorry' }],
+      }),
+      gapItem('', 'Jumpa lagi', `, ${who}!`, [{ w: 'Selamat datang', note: 'datang_arrive' }, { w: 'Sama-sama', note: 'samasama_thanks' }], {
+        ask: 'Jumpa lagi!',
+        en: `See you, ${whoEn}!`,
+        ja: `またね、${whoJa}！`,
+        ctx: { en: `${whoEn} says goodbye for today`, ja: `${whoJa}が「また」と帰るところ` },
+        slips: [{ w: `Selamat datang, ${who}!`, note: 'datang_arrive' }, { w: `Sama-sama, ${who}!`, note: 'samasama_thanks' }],
+      }),
+    );
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------- Boleh, Perlu, Patut (chapter 13)
+
+const ASK_PERMISSION: Meaning = { en: 'Asking permission', ja: '許可をたずねる' };
+const SAY_NEED: Meaning = { en: 'Saying what you need', ja: '必要なことを言う' };
+const DOCTOR_ADVICE: Meaning = { en: "The doctor's advice", ja: '医者の助言' };
+const A_RULE: Meaning = { en: 'A rule everyone must follow', ja: '必ず守る決まり' };
+function modalA(): SilapItem[] {
+  const out: SilapItem[] = [];
+  const MAY: Array<[string, string, string]> = [['minum kopi', 'drink coffee', 'コーヒーを飲んでも'], ['makan nasi', 'eat rice', 'ご飯を食べても'], ['balik sekarang', 'go home now', '今帰っても'], ['duduk di sini', 'sit here', 'ここに座っても'], ['pergi ke farmasi', 'go to the pharmacy', '薬局に行っても'], ['tutup pintu', 'close the door', 'ドアを閉めても']];
+  for (const [v, ven, vja] of MAY)
+    out.push(
+      gapItem('', 'Boleh', ` saya ${v}?`, [{ w: 'Perlu', note: 'perlu_need' }, { w: 'Patut', note: 'patut_advice' }], {
+        en: `May I ${ven}?`,
+        ja: `${vja}いいですか。`,
+        ctx: ASK_PERMISSION,
+        slips: [{ w: `Perlu saya ${v}?`, note: 'perlu_need' }, { w: `Patut saya ${v}?`, note: 'patut_advice' }],
+      }),
+    );
+  const NEED: Array<[string, string, string]> = [['jumpa doktor', 'see a doctor', '医者に診てもらう'], ['ubat untuk demam', 'medicine for a fever', '熱の薬が'], ['cuti sakit', 'sick leave', '病欠が'], ['pergi ke farmasi', 'go to the pharmacy', '薬局に行く'], ['berehat', 'rest', '休む'], ['minum banyak air', 'drink a lot of water', '水をたくさん飲む']];
+  for (const [v, ven, vja] of NEED)
+    out.push(
+      gapItem('Saya ', 'perlu', ` ${v}.`, [{ w: 'patut', note: 'patut_advice' }, { w: 'boleh', note: 'boleh_can' }], {
+        en: `I need ${v === 'ubat untuk demam' || v === 'cuti sakit' ? '' : 'to '}${ven}.`,
+        ja: vja.endsWith('が') ? `${vja}必要です。` : `${vja}必要があります。`,
+        ctx: SAY_NEED,
+        slips: [{ w: `Saya patut ${v}.`, note: 'patut_advice' }, { w: `Saya boleh ${v}.`, note: 'boleh_can' }],
+      }),
+    );
+  const ADVICE: Array<[string, string, string, string, string]> = [
+    ['Encik', 'You (Mr …)', 'berehat di rumah', 'should rest at home', '家で休んだほうがいいです'],
+    ['Puan', 'You (Mrs …)', 'minum banyak air', 'should drink a lot of water', '水をたくさん飲んだほうがいいです'],
+    ['Awak', 'You', 'tidur awal', 'should go to bed early', '早く寝たほうがいいです'],
+    ['Encik', 'You (Mr …)', 'minum air kosong', 'should drink plain water', '水を飲んだほうがいいです'],
+    ['Puan', 'You (Mrs …)', 'jumpa doktor', 'should see a doctor', '医者に診てもらったほうがいいです'],
+  ];
+  for (const [s, sen, v, ven, vja] of ADVICE)
+    out.push(
+      gapItem(`${s} `, 'patut', ` ${v}.`, [{ w: 'mesti', note: 'mesti_rule' }, { w: 'boleh', note: 'boleh_permit' }], {
+        en: `${sen} ${ven}.`,
+        ja: `${vja}。`,
+        ctx: DOCTOR_ADVICE,
+        slips: [{ w: `${s} mesti ${v}.`, note: 'mesti_rule' }, { w: `${s} boleh ${v}.`, note: 'boleh_permit' }],
+      }),
+    );
+  const RULES: Array<[string, string, string, string, string]> = [
+    ['Pelajar', 'Students', 'datang pukul sembilan', 'must come at nine', '9時に来なければなりません'],
+    ['Encik', 'You (Mr …)', 'makan ubat ini tiga kali sehari', 'must take this medicine three times a day', 'この薬を1日3回飲まなければなりません'],
+    ['Semua pelajar', 'All students', 'datang', 'must come', '全員来なければなりません'],
+    ['Pekerja', 'Workers', 'mendaftar di kaunter', 'must register at the counter', 'カウンターで登録しなければなりません'],
+  ];
+  for (const [s, sen, v, ven, vja] of RULES)
+    out.push(
+      gapItem(`${s} `, 'mesti', ` ${v}.`, [{ w: 'boleh', note: 'boleh_permit' }, { w: 'patut', note: 'patut_soft' }], {
+        en: `${sen} ${ven}.`,
+        ja: `${vja}。`,
+        ctx: A_RULE,
+        slips: [{ w: `${s} boleh ${v}.`, note: 'boleh_permit' }, { w: `${s} patut ${v}.`, note: 'patut_soft' }],
+        alts: [`${s} perlu ${v}.`],
+      }),
+    );
+  return out;
+}
+
+const NO_NEED: Meaning = { en: "It isn't necessary", ja: 'しなくてもいい' };
+const NOT_ALLOWED: Meaning = { en: "The doctor says it's not allowed", ja: '医者が禁止している' };
+const TELLING_NOT: Meaning = { en: 'Telling someone not to', ja: '「〜しないで」と伝える' };
+function modalB(): SilapItem[] {
+  const out: SilapItem[] = [];
+  const WHO: Array<[string, string]> = [['Encik', 'You (Mr …)'], ['Puan', 'You (Mrs …)'], ['Awak', 'You']];
+  const NOT_NEEDED: Array<[string, string, string]> = [
+    ['datang lagi', "don't need to come again", 'もう来なくてもいいです'],
+    ['makan ubat ini lagi', "don't need to take this medicine any more", 'もうこの薬を飲まなくてもいいです'],
+    ['bayar', "don't need to pay", '払わなくてもいいです'],
+    ['datang esok', "don't need to come tomorrow", '明日は来なくてもいいです'],
+  ];
+  for (const [s, sen] of WHO)
+    for (const [v, ven, vja] of NOT_NEEDED)
+      out.push(
+        gapItem(`${s} `, 'tidak perlu', ` ${v}.`, [{ w: 'jangan', note: 'jangan_order' }, { w: 'tidak boleh', note: 'tidakboleh_forbid' }], {
+          en: `${sen} ${ven}.`,
+          ja: `${vja}。`,
+          ctx: NO_NEED,
+          slips: [{ w: `${s} jangan ${v}.`, note: 'jangan_order' }, { w: `${s} tidak boleh ${v}.`, note: 'tidakboleh_forbid' }],
+        }),
+      );
+  const FORBIDDEN: Array<[string, string, string]> = [
+    ['minum kopi', "can't drink coffee", 'コーヒーを飲んではいけません'],
+    ['makan pedas', "can't eat spicy food", '辛いものを食べてはいけません'],
+  ];
+  for (const [s, sen] of WHO)
+    for (const [v, ven, vja] of FORBIDDEN)
+      out.push(
+        gapItem(`${s} `, 'tidak boleh', ` ${v}.`, [{ w: 'tidak perlu', note: 'tidakperlu_need' }, { w: 'bukan', note: 'bukan_verb' }], {
+          en: `${sen} ${ven}.`,
+          ja: `${vja}。`,
+          ctx: NOT_ALLOWED,
+          slips: [{ w: `${s} tidak perlu ${v}.`, note: 'tidakperlu_need' }, { w: `${s} bukan ${v}.`, note: 'bukan_verb' }],
+        }),
+      );
+  const DONT: Array<[string, string, string]> = [['makan ubat ini', "Don't take this medicine.", 'この薬を飲まないでください。'], ['minum kopi malam ini', "Don't drink coffee tonight.", '今夜はコーヒーを飲まないでください。'], ['tidur lambat', "Don't go to bed late.", '遅く寝ないでください。'], ['lupa ubat awak', "Don't forget your medicine.", '薬を忘れないでください。']];
+  for (const [v, en, ja] of DONT)
+    out.push(
+      gapItem('', 'Jangan', ` ${v}.`, [{ w: 'Tidak', note: 'tidak_order' }, { w: 'Bukan', note: 'bukan_verb' }], {
+        en,
+        ja,
+        ctx: TELLING_NOT,
+        slips: [{ w: `Tidak ${v}.`, note: 'tidak_order' }, { w: `${cap(v)} jangan.`, note: 'neg_end' }],
+      }),
+    );
+  return out;
+}
+
+// ---------------------------------------------------------------- Cakap & Tulis (chapter 17)
+
+const IN_WRITING: Meaning = { en: 'An email to your manager', ja: '上司へのメール' };
+function cakapA(): SilapItem[] {
+  const out: SilapItem[] = [];
+  // [standard sentence parts: pre, standard word, post], the spoken form, another wrong word and its note, meaning
+  const LINES: Array<{ pre: string; w: string; spoken: string; post: string; other?: SilapWrong; en: string; ja: string }> = [];
+  const WE: Array<[string, string, string]> = [['Saya', 'I', '私は'], ['Kami', 'We', '私たちは']];
+  for (const [s, sen, sja] of WE) {
+    const am = sen === 'I' ? "I'm" : "We're";
+    for (const [p, pen, pja] of [['boleh datang esok', `${sen} can't come tomorrow.`, '明日は来られません'], ['lapang hari Sabtu', `${am} not free on Saturday.`, '土曜日は空いていません'], ['sihat hari ini', `${am} not well today.`, '今日は体調がよくありません']])
+      LINES.push({ pre: `${s} `, w: 'tidak', spoken: 'tak', post: ` ${p}.`, other: { w: 'bukan', note: 'bukan_verb' }, en: pen, ja: `${sja}${pja}。` });
+    for (const [pl, plen, plja] of [['pejabat', 'the office', '事務所'], ['stesen', 'the station', '駅'], ['bank', 'the bank', '銀行']])
+      LINES.push({ pre: `${s} tunggu `, w: 'di', spoken: 'kat', post: ` ${pl}.`, other: { w: 'ke', note: 'ke_move' }, en: `${sen} will wait at ${plen}.`, ja: `${sja}${plja}で待っています。` });
+    LINES.push({ pre: `${s} `, w: 'sudah', spoken: 'dah', post: ' hantar fail itu.', other: { w: 'belum', note: 'belum_yet' }, en: `${sen} have already sent that file.`, ja: `${sja}そのファイルをもう送りました。` });
+  }
+  for (const [x, xen, xja] of [['Fail', 'file', 'ファイル'], ['Kopi', 'coffee', 'コーヒー'], ['Surat', 'letter', '手紙']])
+    for (const [y, yen, yja] of [['Encik Rahman', 'Mr Rahman', 'ラーマンさん'], ['Puan Lim', 'Mrs Lim', 'リムさん']])
+      LINES.push({ pre: `${x} `, w: 'ini', spoken: 'ni', post: ` untuk ${y}.`, other: { w: 'itu', note: 'itu_that' }, en: `This ${xen} is for ${yen}.`, ja: `この${xja}は${yja}宛てです。` });
+  for (const [x, post, en, ja] of [['Mesyuarat', ' pukul tiga.', 'That meeting is at three.', 'その会議は3時です。'], ['Mesyuarat', ' pukul sepuluh.', 'That meeting is at ten.', 'その会議は10時です。'], ['Kedai', ' tutup hari ini.', 'That shop is closed today.', 'その店は今日閉まっています。'], ['Kafe', ' tutup hari ini.', 'That café is closed today.', 'そのカフェは今日閉まっています。']])
+    LINES.push({ pre: `${x} `, w: 'itu', spoken: 'tu', post, other: { w: 'ini', note: 'ini_this' }, en, ja });
+  for (const [d, den, dja] of [['esok', 'tomorrow', '明日'], ['hari Jumaat', 'on Friday', '金曜日に']])
+    LINES.push({ pre: 'Saya ', w: 'mahu', spoken: 'nak', post: ` cuti ${d}.`, en: `I would like to take leave ${den}.`, ja: `${dja}休みを取りたいです。` });
+  for (const l of LINES) {
+    const wrong: SilapWrong[] = [{ w: l.spoken, note: 'spoken_written' }, ...(l.other ? [l.other] : [])];
+    out.push(
+      gapItem(l.pre, l.w, l.post, wrong, {
+        en: l.en,
+        ja: l.ja,
+        ctx: IN_WRITING,
+        slips: [{ w: join(l.pre, l.spoken, l.post), note: 'spoken_written' }, l.other ? { w: join(l.pre, l.other.w, l.post), note: l.other.note } : { w: join(l.pre.replace('Saya ', 'Aku '), l.spoken, l.post), note: 'aku_up' }],
+      }),
+    );
+  }
+  return out;
+}
+
+function cakapB(): SilapItem[] {
+  const out: SilapItem[] = [];
+  const INVITES: Array<[string, string, string]> = [
+    ['Sudikah Encik datang makan malam di rumah saya?', 'Mr Rahman invites you to dinner', 'ラーマンさんから夕食に誘われて'],
+    ['Sudikah Puan minum kopi dengan kami?', 'Mrs Lim invites you for coffee', 'リムさんからコーヒーに誘われて'],
+    ['Jom makan tengah hari!', 'A colleague asks you to lunch', '同僚からランチに誘われて'],
+  ];
+  const REASONS: Array<[string, string, string]> = [
+    ['saya tidak lapang', "I'm not free", '都合が悪くて'],
+    ['saya sibuk hari Sabtu', "I'm busy on Saturday", '土曜日は忙しくて'],
+    ['saya ada mesyuarat', 'I have a meeting', '会議があって'],
+    ['saya ada kelas', 'I have a class', '授業があって'],
+    ['saya kurang sihat', "I'm not feeling well", '体調がよくなくて'],
+    ['saya perlu balik awal', 'I need to go home early', '早く帰らなければならなくて'],
+    ['saya ada temu janji', 'I have an appointment', '予約があって'],
+  ];
+  for (const [ask, ctxEn, ctxJa] of INVITES)
+    for (const [r, ren, rja] of REASONS) {
+      const post = ` ${r}. Lain kali, ya?`;
+      out.push(
+        gapItem('', 'Sayangnya', post, [{ w: 'Setuju', note: 'setuju_yes' }, { w: 'Tidak', note: 'tidak_blunt' }], {
+          ask,
+          en: `What a pity, ${ren}. Another time?`,
+          ja: `残念ですが、${rja}。また今度に。`,
+          ctx: { en: `${ctxEn}; you can't go`, ja: `${ctxJa}、行けない` },
+          slips: [{ w: `Tidak${post}`, note: 'tidak_blunt' }, { w: `Saya tak nak.`, note: 'taknak_blunt' }],
+          alts: [`Malangnya${post}`],
+        }),
+      );
+    }
+  return out;
+}
+
 // ---------------------------------------------------------------- the steps
 
 const READ: SilapDir[] = ['read', 'gap', 'build', 'gap', 'fix'];
 const SAY: SilapDir[] = ['gap', 'build', 'fix', 'gap', 'fix'];
 export const SILAP_STEPS: SilapStep[] = [
+  { pack: 'salam', id: 'a', ms: 'Selamat pagi', chapter: 1, round: SAY, pattern: 'Selamat + pagi · tengah hari · petang · malam', example: 'Selamat pagi, Encik Rahman.', notes: 2, decoys: ['petang'], items: salamA },
+  { pack: 'salam', id: 'b', ms: 'Selamat jalan / tinggal', chapter: 1, round: READ, pattern: 'Selamat jalan (to the one leaving) · Selamat tinggal (to the one staying) · Selamat datang', example: 'Selamat jalan, Encik Rahman.', notes: 2, decoys: ['datang'], items: salamB },
+  { pack: 'salam', id: 'c', ms: 'Khabar baik. / Sama-sama.', chapter: 1, round: SAY, pattern: 'Apa khabar? → Khabar baik. · Terima kasih! → Sama-sama.', example: 'Khabar baik, Encik Rahman.', notes: 2, decoys: ['maaf'], items: salamC },
   { pack: 'ganti', id: 'a', ms: 'saya / aku', chapter: 2, round: SAY, pattern: 'saya (everyone) · aku (close friends, family)', example: 'Saya orang Jepun. Encik pula?', notes: 3, decoys: ['aku'], items: gantiA },
   { pack: 'ganti', id: 'b', ms: 'Encik, Puan, Cik, awak, anda', chapter: 2, round: SAY, pattern: 'Encik · Puan · Cik · Pak cik · Mak cik · Cikgu · awak · kau · anda', example: 'Saya sibuk. Puan pula?', notes: 3, decoys: ['anda', 'kau'], items: gantiB },
   { pack: 'ganti', id: 'c', ms: 'kami / kita', chapter: 2, round: READ, pattern: 'kami = we (not you) · kita = we (you too)', example: 'Kita belajar bahasa Melayu.', notes: 2, decoys: ['kami', 'kita'], items: gantiC },
@@ -1245,6 +1512,10 @@ export const SILAP_STEPS: SilapStep[] = [
   { pack: 'ganda', id: 'a', ms: 'buku-buku', chapter: 8, round: READ, pattern: '[benda]-[benda] = more than one', example: 'Buku-buku itu baru.', notes: 3, decoys: [], items: gandaA },
   { pack: 'ganda', id: 'b', ms: 'dua buah buku', chapter: 8, round: SAY, pattern: '[nombor] + [penjodoh] + [benda] (no doubling)', example: 'Saya ada dua buah buku.', notes: 2, decoys: [], items: gandaB },
   { pack: 'ganda', id: 'c', ms: 'banyak kereta, semua pelajar', chapter: 8, round: READ, pattern: 'banyak · semua + [benda] (no doubling)', example: 'Ada banyak kereta di luar.', notes: 2, decoys: [], items: gandaC },
+  { pack: 'modal', id: 'a', ms: 'boleh, perlu, patut, mesti', chapter: 13, round: READ, pattern: 'boleh (may, can) · perlu (need) · patut (should) · mesti (must) + [kerja]', example: 'Encik patut berehat di rumah.', notes: 3, decoys: ['mesti', 'boleh'], items: modalA },
+  { pack: 'modal', id: 'b', ms: 'tidak perlu / tidak boleh / jangan', chapter: 13, round: SAY, pattern: "tidak perlu (don't need to) · tidak boleh (not allowed) · Jangan … (don't …!)", example: 'Encik tidak perlu datang lagi.', notes: 2, decoys: ['jangan'], items: modalB },
+  { pack: 'cakap', id: 'a', ms: 'tidak, di, ini, itu, sudah, mahu', chapter: 17, round: SAY, pattern: 'tak → tidak · kat → di · ni → ini · tu → itu · dah → sudah · nak → mahu (in writing)', example: 'Saya tidak boleh datang esok.', notes: 2, decoys: ['tak', 'kat'], items: cakapA },
+  { pack: 'cakap', id: 'b', ms: 'Sayangnya … Lain kali, ya?', chapter: 17, round: READ, pattern: 'Sayangnya + [sebab]. Lain kali, ya?', example: 'Sayangnya saya tidak lapang. Lain kali, ya?', notes: 2, decoys: ['tak'], items: cakapB },
 ];
 
 export const packSteps = (pack: SilapPackId): SilapStep[] => SILAP_STEPS.filter((s) => s.pack === pack);

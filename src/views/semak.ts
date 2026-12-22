@@ -1,12 +1,13 @@
 // «Practise again» (#/semak; concept review, Sam 22 Dec 2026): the trainer ideas the learner missed. Each line opens its
 // trainer part, which asks fresh questions on that idea (review.ts steers it away from the sentences that were missed). An
-// idea leaves the list after REVIEW_NEEDED right answers on other questions. Reads state only; writes nothing.
+// idea is fixed after REVIEW_NEEDED right answers on other questions, then comes back for spaced checks days later
+// (SPACING_DAYS), listed under «Coming back later» until each is due. Reads state only; writes nothing.
 import { BANDING_PART_MS } from '../core/banding';
 import { BANDING_PART_MS2 } from '../core/banding2';
 import { t } from '../core/i18n';
 import { EN_PART_TITLE } from '../core/kala-en';
 import { KALA_PART_MS } from '../core/kala';
-import { dueConcepts } from '../core/review';
+import { daysUntil, dueConcepts, SPACING_DAYS, upcomingConcepts } from '../core/review';
 import { SAMBUNG_PART_MS } from '../core/sambung';
 import { SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { SIFAT_PART_MS } from '../core/sifat';
@@ -46,18 +47,48 @@ export function conceptLabel(concept: string): string {
 /** The list itself (also used on the Records screen). */
 export function semakList(go: (r: string) => void): HTMLElement {
   const due = dueConcepts().filter((c) => conceptRoute(c.concept));
-  if (!due.length) return h('p', { class: 'muted semak-none' }, t('semak.none'));
+  const later = upcomingConcepts().filter((c) => conceptRoute(c.concept));
+  if (!due.length && !later.length) return h('p', { class: 'muted semak-none' }, t('semak.none'));
   return h(
-    'ul',
-    { class: 'word-list semak-list' },
-    due.map((c) =>
-      h(
-        'li',
-        { class: 'semak-item', 'data-concept': c.concept },
-        h('div', { class: 'stack' }, h('b', null, conceptLabel(c.concept)), h('span', { class: 'small muted' }, t('semak.need', { n: c.need }))),
-        button(t('semak.practise') + ' ›', () => go(conceptRoute(c.concept)!), 'btn btn-small semak-go'),
-      ),
-    ),
+    'div',
+    { class: 'stack' },
+    due.length
+      ? h(
+          'ul',
+          { class: 'word-list semak-list' },
+          due.map((c) =>
+            h(
+              'li',
+              { class: 'semak-item', 'data-concept': c.concept },
+              h(
+                'div',
+                { class: 'stack' },
+                h('b', null, conceptLabel(c.concept)),
+                h('span', { class: 'small muted' }, c.step ? t('semak.check', { k: c.step, n: SPACING_DAYS.length }) : t('semak.need', { n: c.need })),
+              ),
+              button(t('semak.practise') + ' ›', () => go(conceptRoute(c.concept)!), 'btn btn-small semak-go'),
+            ),
+          ),
+        )
+      : h('p', { class: 'muted semak-none-now' }, t('semak.none_now')),
+    later.length
+      ? h(
+          'section',
+          { class: 'semak-later' },
+          h('h3', null, '🗓️ ', t('semak.later')),
+          h(
+            'ul',
+            { class: 'word-list semak-later-list' },
+            later.map((c) =>
+              h(
+                'li',
+                { class: 'semak-item semak-upcoming', 'data-concept': c.concept },
+                h('div', { class: 'stack' }, h('b', null, conceptLabel(c.concept)), h('span', { class: 'small muted' }, t(daysUntil(c.due) === 1 ? 'semak.tomorrow' : 'semak.in_days', { n: daysUntil(c.due), k: c.step ?? 1, total: SPACING_DAYS.length }))),
+              ),
+            ),
+          ),
+        )
+      : null,
   );
 }
 

@@ -99,11 +99,14 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       // Jangan Silap! (Malay trouble spots, Sam 12 Dec 2026): pronouns, word order, -nya and ada open at chapter 2; tidak / bukan
       // and Harganya at 3; the chapter 5 steps (rumah besar saya, yang merah, no word for 'is', ialah, adalah) at 5; counting words
       // and doubled words at 8 (the counter chapter); «di» as a word or the di- prefix at 9 (the passive chapter).
+      chapter === 1 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/salam'), 'btn btn-wide silap-drill-btn') : null,
       chapter === 2 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms'), 'btn btn-wide silap-drill-btn') : null,
       chapter === 3 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/tidak'), 'btn btn-wide silap-drill-btn') : null,
       chapter === 5 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/ada'), 'btn btn-wide silap-drill-btn') : null,
       chapter === 8 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/bilangan'), 'btn btn-wide silap-drill-btn') : null,
       chapter === 9 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/di'), 'btn btn-wide silap-drill-btn') : null,
+      chapter === 13 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/modal'), 'btn btn-wide silap-drill-btn') : null,
+      chapter === 17 ? button('🛟 ' + t('silap.drill_button'), () => nav.go('silap/ms/cakap'), 'btn btn-wide silap-drill-btn') : null,
       // Chapter 7 completes the linking words (kemudian, kalau after sebelum / selepas in 4 and sebab / tetapi in 5): Sebab & Kalau.
       chapter === 7 ? button('🔗 ' + t('sambung.drill_button'), () => nav.go('sambung/ms'), 'btn btn-wide sambung-drill-btn') : null,
       // Chapter 14 opens Sebab & Kalau Level 2 (sambil, jadi, supaya, walaupun, mula-mula … akhirnya, jika).
