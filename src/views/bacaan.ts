@@ -10,6 +10,7 @@ import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { topBar } from './widgets';
+import { VISUAL_SIZE, bacaanVisual, visualAlt, visualSrc, visualSrcSet } from '../core/visuals';
 
 type Mode = 'read' | 'listen';
 
@@ -69,6 +70,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
       h('h2', { lang: 'ms' }, shown.title.ms),
       ui === 'ms' ? null : h('p', { class: 'muted' }, ui === 'ja' ? shown.title.ja : shown.title.en),
       h('p', { class: 'muted small' }, ui === 'ja' ? shown.setting.ja : shown.setting.en),
+      readingPicture(v.chapter, ui),
       h('div', { class: 'row bacaan-tabs', role: 'group', 'aria-label': t('bacaan.title') }, tab('read', '📖 ' + t('bacaan.read')), tab('listen', '🎧 ' + t('bacaan.listen'))),
       h('p', { class: 'small bacaan-tip' }, v.mode === 'read' ? t('bacaan.tip_read') : t('bacaan.tip_listen')),
       h(
@@ -92,6 +94,27 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
       h('p', { class: 'muted small' }, t('bacaan.practice_only'), ui === 'ja' && p.ja_review === 'pending' ? ' ' + t('guru.ja_draft') : ''),
     ),
   );
+}
+
+/** The chapter's picture (src/core/visuals.ts): lazy, sized up front, and gone if the file can't load. */
+function readingPicture(chapter: number, ui: string): HTMLElement | null {
+  const v = bacaanVisual(chapter);
+  if (!v) return null;
+  const fig = h('figure', { class: 'bacaan-picture' });
+  const img = h('img', {
+    src: visualSrc(v, 1280),
+    srcset: visualSrcSet(v),
+    sizes: '(max-width: 720px) 100vw, 680px',
+    width: String(VISUAL_SIZE.width),
+    height: String(VISUAL_SIZE.height),
+    loading: 'lazy',
+    decoding: 'async',
+    alt: visualAlt(v, ui),
+    lang: ui,
+    onerror: () => fig.remove(),
+  });
+  fig.appendChild(img);
+  return fig;
 }
 
 /** The passage, one line each with its own 🔊; the meaning sits under each line when shown. */
