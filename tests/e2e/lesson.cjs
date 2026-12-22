@@ -88,7 +88,11 @@ const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
 
     // Teacher mode on.
     await seed(page, learner(), { on: true, translations: false, lajuTimer: false, autoplay: false });
-    const before = JSON.stringify(await readState(page));
+    // The app fills in a new learner's missing sections on first load and saves them: compare from after that save.
+    await page.waitForSelector('.home');
+    await page.waitForTimeout(600);
+    const beforeState = await readState(page);
+    const before = JSON.stringify(beforeState);
     await page.goto(BASE + '#/pelajaran');
     await page.waitForSelector('.lesson-item');
     assert((await page.$$('.lesson-item')).length === 18, 'the list has a lesson for each of the 18 chapters');
@@ -164,8 +168,10 @@ const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
 
     // Nothing the lesson did changed the learner.
     await page.goto(BASE + '#/');
-    await page.waitForTimeout(300);
-    assert(JSON.stringify(await readState(page)) === before, 'the learner’s saved state is the same after the lesson');
+    await page.waitForTimeout(600);
+    const after = await readState(page);
+    const changed = Object.keys({ ...beforeState, ...after }).filter((k) => JSON.stringify(beforeState[k]) !== JSON.stringify(after[k]));
+    assert(JSON.stringify(after) === before, `the learner’s saved state is the same after the lesson (changed: ${changed.join(', ') || 'none'})`);
   } finally {
     await browser.close();
   }
