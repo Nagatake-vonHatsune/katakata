@@ -39,6 +39,7 @@ import { renderBacaan } from './views/bacaan';
 import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
+import { watchForPauses } from './views/action';
 
 const root = document.getElementById('app')!;
 let inSession = false;
@@ -211,6 +212,7 @@ async function start(): Promise<void> {
   setRate(state.settings.speechRate);
   applyTheme();
   applyTeacher();
+  watchForPauses();
   if (!content.chapters.length) console.warn('No live content packs found.');
   render();
   if ('serviceWorker' in navigator && import.meta.env.PROD) {

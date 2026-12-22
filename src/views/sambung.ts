@@ -27,6 +27,7 @@ import { readingBox } from './nombor';
 import { chartContent, PART_CHART, shownPicture, type SambungChart } from './sambung-charts';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
+import { actionFor, actionLine } from './action';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -303,7 +304,7 @@ export function explorer(part: SambungPart): HTMLElement {
   };
   draw();
   // The picture and its sentence first, so they stay in view; the choices under them.
-  return h('div', { class: 'stack' }, h('p', { class: 'small muted' }, t('sambung.explore_hint.' + part)), stage, out, controls);
+  return h('div', { class: 'stack' }, actionLine('explore', null, { text: t('sambung.explore_hint.' + part) }), stage, out, controls);
 }
 
 /**
@@ -340,7 +341,7 @@ export function explorer2(part: SambungPart): HTMLElement {
     );
   };
   draw();
-  return h('div', { class: 'stack sambung-explore2' }, h('p', { class: 'small muted' }, t('sambung2.explore_hint.' + part)), stage, out, h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('sambung2.pick')), chips));
+  return h('div', { class: 'stack sambung-explore2' }, actionLine('explore', null, { text: t('sambung2.explore_hint.' + part) }), stage, out, h('div', { class: 'kala-pick' }, h('span', { class: 'small kala-pick-label' }, t('sambung2.pick')), chips));
 }
 
 // ---------------------------------------------------------------- the round
@@ -417,7 +418,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SambungPart
         'div',
         { class: 'screen nm nm-round kala kala-round sambung sambung-round' + (l2 ? ' kala-round2 sambung-round2' : ''), 'data-part': part, 'data-dir': q.dir, ...(q.ch ? { 'data-ch': String(q.ch) } : {}) },
         topBar(`${SAMBUNG_PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part, l2)),
-        h('p', { class: 'instruction' }, t(promptKey(q)), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null),
+        actionLine(actionFor(q.dir, !!q.options.length && q.options[0].kind !== 'ms'), [t(promptKey(q)), q.ch && isTeacherMode() ? [' ', babN(q.ch)] : null]),
         stage,
         body,
         feedback,
