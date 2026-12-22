@@ -71,12 +71,9 @@ const seededRandom = () => {
   };
 };
 
-const IMB_PARTS = ['ber', 'meN', 'di', 'ter', 'kan', 'i', 'peN', 'an', 'keAn', 'peNan', 'perAn', 'akar'];
-const SETS = ['hati', 'tangan', 'kaki', 'mata', 'mulut', 'kepala', 'lain'];
-const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
 
 const WORD_SETS = ['rumah', 'bandar', 'barang', 'orang', 'alam', 'kerja', 'rapat'];
-const BANNED = /\b(fon|lupakan|set|sepeda|kantor|bisa)\b/i;
+const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
 
 (async () => {
   const browser = await chromium.launch();
