@@ -860,7 +860,7 @@ function withAnswers<T>(on: boolean, f: () => T): T {
 }
 
 /** Blank writing lines for a learner copy. */
-const blankLines = (n: number) => h('div', { class: 'gp-lines', 'aria-hidden': 'true' }, Array.from({ length: n }, () => h('span', { class: 'gp-line' })));
+export const blankLines = (n: number) => h('div', { class: 'gp-lines', 'aria-hidden': 'true' }, Array.from({ length: n }, () => h('span', { class: 'gp-line' })));
 
 /** Make rendered Guru items fit for paper. */
 function tidyForPaper(doc: HTMLElement, spec: PrintSpec<unknown>): void {
@@ -885,6 +885,15 @@ function tidyForPaper(doc: HTMLElement, spec: PrintSpec<unknown>): void {
       d.replaceWith(div);
     });
   }
+}
+
+/** The grammar section of a chapter for a lesson booklet (src/views/booklet.ts): the same items as the screen, answers shown on a
+ *  teacher copy, tidied for paper (no drill links or buttons). */
+export function grammarForPaper(g: GuruChapter, answers: boolean): HTMLElement[] {
+  const spec: PrintSpec<unknown> = { sections: [], learner: !answers, answers, scripts: false };
+  const box = h('div', null, withAnswers(answers, () => grammarSection(g)));
+  tidyForPaper(box, spec);
+  return [...box.children] as HTMLElement[];
 }
 
 function printHead(title: string, sub: string, spec: PrintSpec<unknown>, note: HTMLElement | null): HTMLElement {
