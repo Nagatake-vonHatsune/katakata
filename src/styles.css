@@ -3098,6 +3098,19 @@ body[data-class-run] .teacher-strip {
   .cl-title {
     display: none;
   }
+  /* The bars wrap, so ✕ (leave the class run) is never off the side. */
+  .class-top,
+  .class-controls {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cl-trans {
+    flex: 1 1 6rem;
+    white-space: normal;
+  }
+  .class-run kbd {
+    display: none;
+  }
 }
 /* A short screen (a phone held sideways): tighter, so a frame or a reply step fits without scrolling. */
 @media (max-height: 480px) {

@@ -212,6 +212,8 @@ async function fits(page, what) {
       await page.click('.launch-start');
       await page.waitForSelector('.class-run');
       for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight');
+      const exit = await page.locator('.cl-exit').boundingBox();
+      assert(exit && exit.x >= 0 && exit.x + exit.width <= 390, `${act}: the button that leaves the class run is on the screen of a phone held upright`);
       if (act === 'dialogue') await shot(page, 'class-dialogue-ms');
       await page.click('.cl-exit');
       await page.waitForSelector('.launcher');
