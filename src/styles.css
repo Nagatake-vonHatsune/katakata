@@ -3921,3 +3921,72 @@ body[data-class-run] .lesson-chip { display: none; }
     display: none;
   }
 }
+
+/* Lesson booklets (Sam, 22 Dec 2026; src/views/booklet.ts, #/pelajaran/N/print/student|teacher): the class lesson as Cikgu Sensai
+   style worksheets inside the Guru print paper. Numbered items, lettered options (the right one ringed on a teacher copy), tiles in
+   boxes, writing lines, Malay in blue as on the Cikgu Sensai sheets, the key on its own page. */
+.bk-section { margin-bottom: 6px; }
+.bk-instr { margin: 6px 0 4px; font-style: italic; color: var(--muted); }
+.bk-instr-q { margin: 0 0 2px; font-size: 0.9em; color: var(--muted); }
+.bk-ms { color: #0b4a7a; }
+.bk-big { font-size: 1.15em; font-weight: 700; }
+.bk-small { font-size: 0.85em; color: var(--muted); margin: 2px 0; }
+.bk-items { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.bk-item { display: grid; grid-template-columns: 2.2em 1fr; align-items: start; }
+.bk-num { font-weight: 700; }
+.bk-body > p { margin: 0 0 3px; }
+.bk-q { margin: 0 0 3px; }
+.bk-opts { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.bk-opt { display: inline-flex; align-items: center; gap: 6px; }
+.bk-opts-pics .bk-opt { align-items: flex-start; }
+.bk-letter { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border: 1px solid #777; border-radius: 50%; font-size: 0.8em; font-weight: 700; flex: 0 0 auto; }
+.bk-right .bk-letter { background: #111; color: #fff; border-color: #111; }
+.bk-right .bk-opt-body { font-weight: 700; }
+.bk-tiles { display: flex; flex-wrap: wrap; gap: 6px; margin: 3px 0; }
+.bk-tile { border: 1px solid #555; border-radius: 4px; padding: 1px 8px; color: #0b4a7a; }
+.bk-ans { margin: 2px 0; font-weight: 700; }
+.bk-gap { display: inline-block; min-width: 9em; border-bottom: 1px solid #555; margin: 0 4px; height: 1em; vertical-align: baseline; }
+.bk-words { width: 100%; border-collapse: collapse; margin: 4px 0; }
+.bk-words td { border-bottom: 1px solid var(--line); padding: 3px 6px; vertical-align: top; }
+.bk-words .bk-w-ms { width: 38%; font-weight: 700; }
+.bk-words .bk-w-blank { width: 28%; }
+.bk-script { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.bk-line.bk-context { color: var(--muted); }
+.bk-reply { padding: 4px 0 4px 0; }
+.bk-reply > .bk-num { margin-right: 6px; }
+.bk-reply .bk-opts { margin-left: 2em; }
+.bk-ans-inline { font-weight: 700; text-decoration: underline; }
+.bk-pics { list-style: none; margin: 4px 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 14px; }
+.bk-pic { display: grid; grid-template-columns: 1.8em 1fr; grid-template-rows: auto auto; align-items: center; }
+.bk-pic-emoji { font-size: 2.2em; line-height: 1.1; }
+.bk-pic-line { grid-column: 2; display: block; border-bottom: 1px solid #555; height: 1.6em; }
+.bk-pic > .bk-ms { grid-column: 2; font-weight: 700; }
+.bk-chart { display: inline-block; max-width: 100%; }
+.bk-chart svg { max-width: 100%; height: auto; }
+.bk-chart-big svg { max-height: 9rem; width: auto; }
+.bk-opts-pics .bk-chart svg { max-height: 4.5rem; width: auto; }
+.bk-passage { border: 1px solid var(--line); border-radius: 4px; padding: 6px 10px; margin: 4px 0 8px; }
+.bk-passage h3 { margin: 0 0 2px; font-size: 1.05em; }
+.bk-passage p { margin: 2px 0; }
+.bk-block-title { margin: 8px 0 2px; font-size: 0.98em; }
+.bk-guru .guru-item { padding: 6px 0; }
+.bk-key-part h3 { margin: 8px 0 2px; font-size: 0.98em; }
+.bk-key-list { columns: 2; margin: 0; padding-left: 2em; font-size: 0.92em; }
+.bk-key-list li { break-inside: avoid; }
+@media print {
+  .lesson-print-doc .bk-item,
+  .lesson-print-doc .bk-reply,
+  .lesson-print-doc .bk-pic,
+  .lesson-print-doc .bk-passage,
+  .lesson-print-doc .bk-words tr { break-inside: avoid; }
+  .lesson-print-doc .bk-sec-title { break-after: avoid; }
+  .lesson-print-doc .bk-ms, .lesson-print-doc .bk-tile { color: #0b4a7a; }
+}
+
+/* More than one course (src/core/course.ts): the switch on Home, the chapter's can-do line, why a wrong reply doesn't fit. */
+.course-switch { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.course-switch .seg-btn { min-height: 44px; }
+.course-preview { font-size: 0.85em; opacity: 0.85; }
+.course-closed .btn { margin-top: 12px; }
+.chapter-can { margin: 0; }
+.reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }

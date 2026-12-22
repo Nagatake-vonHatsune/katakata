@@ -80,6 +80,8 @@ export function renderStrip(): void {
 type Tab = 'chapters' | 'jambatan' | 'cari' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
 /** `level`: the Level 1 | Level 2 choice of the tabs that have a Level 2 (Warna & Saiz, Sudah & Selalu), shared between them. */
 const pick: { tab: Tab; src: ClassSource | null; act: ClassActivity | null; level: 1 | 2 } = { tab: 'chapters', src: null, act: null, level: 1 };
+/** The course the pick was made in: chapter 1 of one course is not chapter 1 of the other. */
+let pickCourse = course;
 const LEVEL_TABS: Tab[] = ['kala', 'banding', 'sambung', 'sifat'];
 
 function sameSrc(a: ClassSource | null, b: ClassSource): boolean {
@@ -144,6 +146,10 @@ function sourcesFor(tab: Tab): Array<{ src: ClassSource; label: HTMLElement | st
 /** The launcher: pick a source, then an activity, then Start. Fits a phone held sideways (844×390) without scrolling. */
 export function launcher(nav: TeacherNav): HTMLElement {
   const box = h('section', { class: 'launcher', 'aria-label': t('teach.launcher') });
+  // The scenes and drills are Malay: another course has its chapters only.
+  const tabs: Tab[] = course === 'ms' ? ['chapters', 'jambatan', 'cari', 'nombor', 'kala', 'banding', 'sambung', 'sifat'] : ['chapters'];
+  if (!tabs.includes(pick.tab) || (pick.src && pickCourse !== course)) Object.assign(pick, { tab: 'chapters', src: null, act: null });
+  pickCourse = course;
   const draw = () => {
     const acts = pick.src ? activities(pick.src) : [];
     if (pick.act && !acts.some((a) => a.id === pick.act)) pick.act = null;
@@ -158,7 +164,7 @@ export function launcher(nav: TeacherNav): HTMLElement {
         h(
           'div',
           { class: 'seg launch-tabs', role: 'tablist' },
-          (['chapters', 'jambatan', 'cari', 'nombor', 'kala', 'banding', 'sambung', 'sifat'] as Tab[]).map((tab) =>
+          tabs.map((tab) =>
             h(
               'button',
               {
@@ -302,8 +308,9 @@ export function teacherMenu(nav: TeacherNav): HTMLElement {
     h(
       'div',
       { class: 'row' },
-      button('📋 ' + t('lesson.title'), () => nav.go('pelajaran'), 'btn btn-primary teacher-lessons'),
-      button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru'),
+      // Class lessons and the Guru notes are the Malay course's.
+      course === 'ms' ? button('📋 ' + t('lesson.title'), () => nav.go('pelajaran'), 'btn btn-primary teacher-lessons') : null,
+      course === 'ms' ? button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru') : null,
       ...(teacherHooks.menu?.(nav) ?? []),
       h('a', { class: 'btn link-btn teacher-desk-link', href: './teacher/' }, '🗂️ ', t('teach.desk')),
       fullscreenSupported() ? button('⛶ ' + t('teach.fullscreen'), () => void toggleFullscreen(), 'btn') : null,

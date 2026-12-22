@@ -1,4 +1,6 @@
 import { content, support } from '../core/content';
+import { course } from '../core/course';
+import { courseSwitch } from './course';
 import { daysBetween, dayKey } from '../core/dates';
 import { getLang, t } from '../core/i18n';
 import { inIOSBrowserTab } from '../core/platform';
@@ -80,6 +82,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
           h('span', { class: 'pill' }, t('home.week', { n: minutesThisWeek() })),
         ),
       ),
+      courseSwitch((r) => nav.go(r)),
       banners(nav),
       h(
         'button',
@@ -109,6 +112,8 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.ulang', 'ulang', '🔁'),
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),
+        // The trainers below are Malay drills: another course gets its own (or none yet).
+        ...(course !== 'ms' ? [] : [
         tile('mode.nombor', 'nombor', '🔢'),
         tile('mode.kala', 'kala/ms', '⏳'),
         tile('mode.banding', 'banding/ms', '⚖️'),
@@ -118,10 +123,11 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.tahap3', 'tahap3', '🎓'),
         tile('mode.silap', 'silap/ms', '🛟'),
         tile('mode.ujian', 'ujian', '⏱️'),
+        ]),
         tile('mode.tanya', 'tanya', '🙋'),
         tile('mode.jaring', 'jaring', '🕸️'),
         tile('mode.rekod', 'rekod', '📒'),
-        tile('mode.jambatan', 'jambatan', '🌉'),
+        course === 'ms' ? tile('mode.jambatan', 'jambatan', '🌉') : null,
         tile('mode.settings', 'settings', '⚙️'),
         tile('mode.cerita', null, '📖'),
       ),

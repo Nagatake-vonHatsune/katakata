@@ -1,7 +1,7 @@
 // End-to-end: Pelajaran, the class lessons (Sam, 22 Dec 2026). Teacher mode off: #/pelajaran offers to turn it on. Teacher mode on:
 // the list has 18 chapters; chapter 4's lesson shows nine timed parts and a clock; a warm-up step runs as a class run and its ✕
 // comes back to the lesson; the Bacaan step opens the passage with a chip back to the lesson; the exit check runs to its end with
-// the keyboard and «Back to the lesson»; the printed plan has nine rows. The learner's saved state is the same at the end.
+// the keyboard and «Back to the lesson»; the printed plan has nine rows; the student and teacher booklets match and version B differs. The learner's saved state is the same at the end.
 // Screenshots at 1280×720 and 844×390 go to docs/lesson/ (or LESSON_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/lesson.cjs
 const { chromium } = require('playwright');
@@ -170,6 +170,36 @@ const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
     assert((await page.$$('.lesson-plan-table tbody tr')).length === 9, 'the printed plan lists nine parts');
     assert((await page.$$('.lesson-print-words li')).length > 0, 'the printed plan lists the words');
     await page.screenshot({ path: path.join(OUT, 'lesson-c04-print-1280x720.png'), fullPage: true });
+
+    // The booklets (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): a student copy without answers and a teacher copy of
+    // the same version with the answers marked and the key; version B is another paper.
+    await page.goto(BASE + '#/pelajaran/4/print/student');
+    await page.waitForSelector('.lesson-print-doc[data-kind="student"] .bk-section');
+    await page.waitForFunction(() => !document.querySelector('.bk-guru p.bk-small') || document.querySelector('.bk-guru .guru-item'), null, { timeout: 10000 }).catch(() => undefined);
+    const student = await page.$$eval('.bk-section', (els) => els.map((e) => e.getAttribute('data-stage')));
+    assert(student.length >= 7, `the student booklet has a section for most parts (${student.join(', ')})`);
+    assert((await page.$$('.bk-right')).length === 0 && (await page.$$('[data-testid="booklet-key"]')).length === 0, 'the student booklet has no answers and no key');
+    assert((await page.$$('.gp-name .gp-field')).length === 3, 'the student booklet has name, class and date lines');
+    assert((await page.$$('.lesson-print-doc button')).length === 0, 'nothing on the paper is a button');
+    const studentItems = await page.$$eval('.bk-item .bk-q', (els) => els.map((e) => e.textContent));
+    await page.screenshot({ path: path.join(OUT, 'lesson-c04-booklet-student-1280x720.png'), fullPage: true });
+    await page.click('.bk-kinds .seg-btn[data-kind="teacher"]');
+    await page.waitForSelector('.lesson-print-doc[data-kind="teacher"] [data-testid="booklet-key"]');
+    assert((await page.$$('.bk-right')).length > 0, 'the teacher booklet marks the answers');
+    assert((await page.$$('.lesson-plan-table tbody tr')).length === 9, 'the teacher booklet starts with the plan');
+    const teacherItems = await page.$$eval('.bk-item .bk-q', (els) => els.map((e) => e.textContent));
+    assert(JSON.stringify(teacherItems) === JSON.stringify(studentItems), 'the teacher booklet asks the same questions as the student copy of its version');
+    await page.screenshot({ path: path.join(OUT, 'lesson-c04-booklet-teacher-1280x720.png'), fullPage: true });
+    await page.click('.bk-versions .seg-btn[data-kind="B"]');
+    await page.waitForSelector('.lesson-print-doc[data-version="B"]');
+    const versionB = await page.$$eval('.bk-item .bk-q', (els) => els.map((e) => e.textContent));
+    assert(JSON.stringify(versionB) !== JSON.stringify(teacherItems), 'version B is another paper');
+    assert(/#\/pelajaran\/4\/print\/teacher-b$/.test(page.url()), 'version B has its own address');
+    for (const n of [1, 9, 13, 18]) {
+      await page.goto(BASE + `#/pelajaran/${n}/print/teacher`);
+      await page.waitForSelector(`.lesson-print-doc[data-chapter="${n}"] [data-testid="booklet-key"]`);
+    }
+    assert(true, 'chapters 1, 9, 13 and 18 print a teacher booklet');
 
     // Phone held sideways.
     await page.setViewportSize({ width: 844, height: 390 });
