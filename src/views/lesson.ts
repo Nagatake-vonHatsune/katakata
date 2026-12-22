@@ -1,17 +1,20 @@
 // Pelajaran (teacher mode, Sam 22 Dec 2026): a ready-to-teach two-hour class for every chapter, on the TV. #/pelajaran lists the
 // chapters; #/pelajaran/N is the lesson: a timeline of nine timed stages, a clock for the stage in hand, and the stage's steps,
 // each a class run (back here when it ends) or a practice-only screen (a chip on that screen brings the teacher back).
-// #/pelajaran/N/print is the lesson plan on A4. The plan is src/core/lesson.ts. The teacher's place in the lesson is kept in
+// #/pelajaran/N/print is the lesson plan on A4; #/pelajaran/N/print/student and /teacher are the lesson booklets (src/views/booklet.ts).
+// The plan is src/core/lesson.ts. The teacher's place in the lesson is kept in
 // sessionStorage, never in learner data; class runs and the practice-only screens write nothing.
 import { type ClassActivity, type ClassSource } from '../core/classroom';
 import { content, gloss } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbPart } from '../core/imbuhan';
+import { BOOKLET_KINDS, BOOKLET_VERSIONS, bookletFor, bookletRoute, parseBookletArg } from '../core/booklet';
 import { goStage, lessonPlan, parsePlace, placeFor, stepCount, STAGES, type Lesson, type LessonPlace, type LessonStep } from '../core/lesson';
 import { silapStep, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId } from '../core/silap';
 import { teacher } from '../core/teacher';
 import { stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
+import { bookletPaper } from './booklet';
 import { runTitle } from './classroom';
 import { setTeacherMode } from './teacher';
 import { topBar } from './widgets';
@@ -71,7 +74,7 @@ function stopClock(): void {
   clock = null;
 }
 
-export function renderLesson(root: HTMLElement, nav: LessonNav, arg?: string, sub?: string): void {
+export function renderLesson(root: HTMLElement, nav: LessonNav, arg?: string, sub?: string, extra?: string): void {
   stopSpeech();
   stopClock();
   if (!teacher.on) return offScreen(root, nav);
@@ -81,7 +84,7 @@ export function renderLesson(root: HTMLElement, nav: LessonNav, arg?: string, su
     if (arg) history.replaceState(null, '', '#/pelajaran');
     return listScreen(root, nav);
   }
-  if (sub === 'print') return printScreen(root, nav, lesson);
+  if (sub === 'print') return printScreen(root, nav, lesson, extra);
   return lessonScreen(root, nav, lesson);
 }
 
@@ -241,61 +244,109 @@ export function lessonChip(go: (r: string) => void): void {
   );
 }
 
-// ---------------------------------------------------------------- the plan on A4
+// ---------------------------------------------------------------- the plan and the booklets on A4
 
-function printScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
+/** The lesson plan on paper: the nine parts with their minutes, steps and tips, the words and the sentence patterns. */
+function planPaper(lesson: Lesson): HTMLElement {
   const n = lesson.chapter;
   const ch = content.chapters.find((c) => c.chapter === n)!;
   const lang = getLang();
   const words = ch.sedia_kelas.cards.map((id) => content.cards.get(id)).filter((c) => !!c);
-  const doc = h(
-    'article',
-    { class: 'guru-print-doc lesson-print-doc', 'data-chapter': String(n) },
+  return h(
+    'div',
+    { class: 'gp-paper bk-plan' },
+    h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t('lesson.print_brand')),
+    h('h1', null, `${t('common.chapter', { n })} · `, h('span', { lang: 'ms' }, ch.title.ms)),
+    h('p', { class: 'muted' }, `${chapterSub(n)} · ${t('lesson.total', { n: lesson.minutes })}`),
     h(
-      'div',
-      { class: 'gp-paper' },
-      h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t('lesson.print_brand')),
-      h('h1', null, `${t('common.chapter', { n })} · `, h('span', { lang: 'ms' }, ch.title.ms)),
-      h('p', { class: 'muted' }, `${chapterSub(n)} · ${t('lesson.total', { n: lesson.minutes })}`),
+      'table',
+      { class: 'lesson-plan-table' },
+      h('thead', null, h('tr', null, h('th', null, '#'), h('th', null, t('lesson.print_part')), h('th', null, t('lesson.print_min')), h('th', null, t('lesson.print_screen')), h('th', null, t('lesson.tip')))),
       h(
-        'table',
-        { class: 'lesson-plan-table' },
-        h('thead', null, h('tr', null, h('th', null, '#'), h('th', null, t('lesson.print_part')), h('th', null, t('lesson.print_min')), h('th', null, t('lesson.print_screen')), h('th', null, t('lesson.tip')))),
-        h(
-          'tbody',
-          null,
-          lesson.stages.map((s, i) =>
-            h(
-              'tr',
-              null,
-              h('td', null, String(i + 1)),
-              h('td', null, t(`lesson.stage.${s.id}`)),
-              h('td', null, String(s.minutes)),
-              h('td', null, h('ul', null, s.steps.map((st) => h('li', null, stepLabel(st))))),
-              h('td', null, t(`lesson.tip.${s.id}`)),
-            ),
+        'tbody',
+        null,
+        lesson.stages.map((s, i) =>
+          h(
+            'tr',
+            null,
+            h('td', null, String(i + 1)),
+            h('td', null, t(`lesson.stage.${s.id}`)),
+            h('td', null, String(s.minutes)),
+            h('td', null, h('ul', null, s.steps.map((st) => h('li', null, stepLabel(st))))),
+            h('td', null, t(`lesson.tip.${s.id}`)),
           ),
         ),
       ),
-      words.length
-        ? h(
-            'section',
-            null,
-            h('h2', null, t('lesson.print_words')),
-            h('ul', { class: 'lesson-print-words' }, words.map((c) => h('li', null, h('b', { lang: 'ms' }, c!.term), ' · ', gloss(c!, lang)))),
-          )
-        : null,
-      ch.frames.length
-        ? h(
-            'section',
-            null,
-            h('h2', null, t('lesson.print_frames')),
-            h('ul', { class: 'lesson-print-frames' }, ch.frames.map((f) => h('li', null, h('span', { lang: 'ms' }, f.example), f.meaning_en ? h('span', { class: 'muted' }, ` · ${f.meaning_en}`) : null))),
-          )
-        : null,
-      h('footer', { class: 'gp-foot muted small' }, t('lesson.print_foot')),
     ),
+    words.length
+      ? h(
+          'section',
+          null,
+          h('h2', null, t('lesson.print_words')),
+          h('ul', { class: 'lesson-print-words' }, words.map((c) => h('li', null, h('b', { lang: 'ms' }, c!.term), ' · ', gloss(c!, lang)))),
+        )
+      : null,
+    ch.frames.length
+      ? h(
+          'section',
+          null,
+          h('h2', null, t('lesson.print_frames')),
+          h('ul', { class: 'lesson-print-frames' }, ch.frames.map((f) => h('li', null, h('span', { lang: 'ms' }, f.example), f.meaning_en ? h('span', { class: 'muted' }, ` · ${f.meaning_en}`) : null))),
+        )
+      : null,
   );
+}
+
+/** #/pelajaran/N/print[/<kind>[-v]]: the lesson plan (as before), the student booklet or the teacher booklet (src/views/booklet.ts),
+ *  versions A, B and C. */
+function printScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson, arg: string | undefined): void {
+  const n = lesson.chapter;
+  const at = parseBookletArg(arg);
+  if (!at) {
+    history.replaceState(null, '', `#/pelajaran/${n}/print`);
+    return printScreen(root, nav, lesson, undefined);
+  }
+  const { kind, version } = at;
+  const ch = content.chapters.find((c) => c.chapter === n)!;
+  const where = `${t('common.chapter', { n })} · ${ch.title.ms}`;
+  let body: HTMLElement[];
+  if (kind === 'plan') body = [planPaper(lesson)];
+  else {
+    const learner = kind === 'student';
+    const booklet = bookletFor(lesson, version);
+    body = [
+      ...(learner ? [] : [planPaper(lesson)]),
+      h(
+        'div',
+        { class: 'gp-paper bk-paper' },
+        h(
+          'header',
+          { class: 'gp-head' },
+          h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t(learner ? 'booklet.student_copy' : 'booklet.teacher_copy'), ' · ', t('booklet.version', { v: version })),
+          h('h1', { class: 'gp-title' }, `${t('common.chapter', { n })} · `, h('span', { lang: 'ms' }, ch.title.ms)),
+          h('p', { class: 'gp-sub' }, `${chapterSub(n)} · ${t('lesson.total', { n: lesson.minutes })}`),
+          learner
+            ? h('div', { class: 'gp-name' }, ['guru.print_name', 'guru.print_class', 'guru.print_date'].map((k) => h('span', { class: 'gp-field' }, t(k), h('span', { class: 'gp-fill' }))))
+            : null,
+        ),
+        bookletPaper(booklet, kind),
+      ),
+    ];
+  }
+  const doc = h(
+    'article',
+    { class: 'guru-print-doc lesson-print-doc', 'data-chapter': String(n), 'data-kind': kind, 'data-version': version },
+    body,
+    h('footer', { class: 'gp-foot muted small' }, where, ' · ', t(`booklet.kind.${kind}`), kind === 'plan' ? '' : ` · ${t('booklet.version', { v: version })}`, ' · ', t('lesson.print_foot')),
+  );
+  // Paper has no buttons: the ▶ listen buttons the shared renderers add are left out.
+  doc.querySelectorAll('button').forEach((b) => b.remove());
+  const seg = <K extends string>(cls: string, label: string, items: readonly K[], on: K, text: (k: K) => string, go: (k: K) => void) =>
+    h(
+      'div',
+      { class: `seg guru-seg ${cls}`, role: 'radiogroup', 'aria-label': label },
+      items.map((k) => h('button', { class: 'seg-btn' + (k === on ? ' on' : ''), type: 'button', role: 'radio', 'aria-checked': String(k === on), 'data-kind': k, onclick: () => go(k) }, text(k))),
+    );
   mount(
     root,
     h(
@@ -305,11 +356,19 @@ function printScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
         'div',
         { class: 'guru-print-bar' },
         topBar(`🖨 ${t('lesson.title')} · ${t('common.chapter', { n })}`, () => nav.go(`pelajaran/${n}`)),
-        h('div', { class: 'guru-print-controls card-box' }, h('div', { class: 'row gp-go' }, button(t('guru.print_go'), () => window.print(), 'btn btn-primary gp-print'), h('span', { class: 'muted small' }, t('guru.print_help')))),
+        h(
+          'section',
+          { class: 'guru-print-controls card-box' },
+          seg('gp-kinds bk-kinds', t('guru.print_what'), BOOKLET_KINDS, kind, (k) => t(`booklet.kind.${k}`), (k) => nav.go(bookletRoute(n, k, version))),
+          kind === 'plan' ? null : seg('gp-versions bk-versions', t('guru.print_version'), BOOKLET_VERSIONS, version, (v) => t('booklet.version', { v }), (v) => nav.go(bookletRoute(n, kind, v))),
+          h('p', { class: 'muted small gp-hint' }, t(`booklet.hint.${kind}`)),
+          h('div', { class: 'row gp-go' }, button(t('guru.print_go'), () => window.print(), 'btn btn-primary gp-print'), h('span', { class: 'muted small' }, t('guru.print_help'))),
+        ),
       ),
       doc,
     ),
   );
+  window.scrollTo(0, 0);
 }
 
 export { STAGES };

@@ -7,6 +7,9 @@
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
+/** The parts of a Tahap 3 unit page (#/tahap3/<unit>/<part>), as in src/views/tahap3.ts. */
+export const TAHAP3_PARTS = ['kata', 'bacaan', 'laras'];
+
 /** The drills with a Level 2 page (<route>/ms/<part>/2), by route. */
 const L2_NAME = { sifat: 'Warna & Saiz', kala: 'Sudah & Selalu', sambung: 'Sebab & Kalau', banding: 'Lebih & Paling' };
 
@@ -68,7 +71,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, tahap3Units, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -107,6 +110,8 @@ export function resolvePointer(ptr, lang, kk, hs) {
       if (route === 'silap' && !(arg === 'ms' && (!sub || kk.silapPacks?.has(sub)) && !p.extra)) return bad(`Jangan Silap! has no page "${[arg, sub].filter(Boolean).join('/')}" (silap/ms or silap/ms/<pack>)`);
       // Lanjutan (lanjut/simpulan[/<set>], lanjut/imbuhan[/<part>]): the advanced trainers; Malay only, like every route but kala/en.
       if (route === 'lanjut' && !(((arg === 'simpulan' && (!sub || kk.simpulanSets?.has(sub))) || (arg === 'imbuhan' && (!sub || kk.imbuhanParts?.has(sub)))) && !p.extra)) return bad(`Lanjutan has no page "${[arg, sub].filter(Boolean).join('/')}" (lanjut/simpulan[/<set>] or lanjut/imbuhan[/<part>])`);
+      // Tahap 3 (tahap3[/<unit>[/kata|bacaan|laras]]): the Stage 3 units after Lanjutan; Malay only, added with Sam's OK on 22 Dec 2026.
+      if (route === 'tahap3' && !((!arg || kk.tahap3Units?.has(arg)) && (!sub || (arg && TAHAP3_PARTS.includes(sub))) && !p.extra)) return bad(`Tahap 3 has no page "${[arg, sub].filter(Boolean).join('/')}" (tahap3, tahap3/<unit> or tahap3/<unit>/${TAHAP3_PARTS.join('|')})`);
       return [];
     }
     case 'frame':
