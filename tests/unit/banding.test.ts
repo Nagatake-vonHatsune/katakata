@@ -147,7 +147,9 @@ describe('word lists', () => {
 
   it('words left out really are later or missing in the ledger (the report lists them)', () => {
     expect(forms('kereta').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([7]);
-    for (const w of ['suhu', 'darjah', 'bintang', 'berbanding', 'perbandingan']) expect(forms(w), w).toEqual([]);
+    for (const w of ['suhu', 'darjah', 'bintang', 'perbandingan']) expect(forms(w), w).toEqual([]);
+    // berbanding: L-2138 since 22 Dec 2026 (Hanashishou Level Check word, Sam: «develop everything»), not placed in Kata-Kata.
+    expect(forms('berbanding').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([null]);
     expect(forms('kedua-dua').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
     expect(forms('tertinggi').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
     // beg, cuaca, gula: Dunia scene words, not Kelas rows (the drill keeps to Kelas chapter rows).
