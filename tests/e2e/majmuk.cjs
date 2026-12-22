@@ -142,7 +142,10 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
       if (lang === 'en') await shot(`05-summary-${s}-en`);
     }
 
-    // one wrong spelling: crossed out, the right one marked, the rule shown
+    // one wrong spelling: crossed out, the right one marked, the rule shown (leave the summary first: the same hash would not
+    // re-render)
+    await page.goto(BASE + '#/lanjut/majmuk');
+    await page.waitForSelector('.majmuk-set-item');
     await page.goto(BASE + '#/lanjut/majmuk/eja');
     await page.waitForSelector('.majmuk-play');
     await page.locator('.majmuk-play').first().click();
