@@ -1435,7 +1435,7 @@ function fixedRng(): Rng {
  *   tetapi   office/feedback_junior «Datanya sangat bagus. Tapi teks banyak sangat.»; daily-life/phone_plan «Terima kasih, tapi …»
  *            (both say the spoken «tapi»)
  *   kemudian daily-life/ask_directions «Terus, kemudian kiri di bank?»
- *   kalau    health/physio_session «Okey ke kalau sakit masa buat?»; social/jinx_board_game «Okey, kalau saya dapat enam, …»
+ *   kalau    health/physio_session «Okey ke kalau sakit masa buat?»; social/board_game_cafe «Okey, kalau saya dapat enam, …»
  * Every one is placed at course chapter 14 to 16 (upper A2), after this drill. The link is a plain #/play link (as in Sudah &
  * Selalu): Kata-Kata does not send Hanashishou's link parameters yet (target, from=katakata, back), so the episode opens in
  * whatever language Hanashishou is set to.
@@ -1445,5 +1445,5 @@ export const HS_EPISODES: Record<SambungPart, Array<{ pack: string; episode: str
   sebab: [{ pack: 'social', episode: 'trio_movie_night', chapter: 14 }, { pack: 'home-condo', episode: 'blocked_car', chapter: 16 }],
   tetapi: [{ pack: 'office', episode: 'feedback_junior', chapter: 14 }, { pack: 'daily-life', episode: 'phone_plan', chapter: 14 }],
   kemudian: [{ pack: 'daily-life', episode: 'ask_directions', chapter: 14 }],
-  kalau: [{ pack: 'health', episode: 'physio_session', chapter: 14 }, { pack: 'social', episode: 'jinx_board_game', chapter: 14 }],
+  kalau: [{ pack: 'health', episode: 'physio_session', chapter: 14 }, { pack: 'social', episode: 'board_game_cafe', chapter: 14 }],
 };

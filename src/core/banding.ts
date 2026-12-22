@@ -1169,7 +1169,7 @@ export function fixedRng(): Rng {
 
 /**
  * No Hanashishou episode is known to practise comparison: the concept-ladder plan (A.3) marks Malay B1 comparison as GAP,
- * and the pinned index (content/concepts/hanashishou-index.json, 0c6cef2) lists episodes without their lines, so none can be
+ * and the pinned index (content/concepts/hanashishou-index.json, f6fd5c0) lists episodes without their lines, so none can be
  * checked here. The summary says so instead of guessing.
  */
 export const HS_EPISODES: Record<BandingPart, Array<{ pack: string; episode: string; chapter: number }>> = {
