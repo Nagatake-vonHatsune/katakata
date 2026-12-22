@@ -17,6 +17,7 @@ import { button, h, mount } from '../core/ui';
 import { readingBox } from './nombor';
 import { abcPicture } from './sifat-pictures';
 import { topBar } from './widgets';
+import { actionFor, actionLine } from './action';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 const listen = (text: string): HTMLElement | null => (canSpeak() ? button(t('sess.listen'), () => void speak(text), 'btn btn-audio btn-small nm-listen') : null);
@@ -130,7 +131,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): v
         'div',
         { class: 'screen nm nm-round kala kala-round sifat abc abc-round', 'data-step': step, 'data-dir': q.dir },
         topBar(`🔤 ${step.toUpperCase()} · ${i + 1} / ${qs.length}`, () => renderStep(root, go, step)),
-        h('p', { class: 'instruction' }, t('abc.q.' + q.dir)),
+        actionLine(actionFor(q.dir, q.dir === 'pick'), t('abc.q.' + q.dir)),
         q.dir === 'pick' ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, q.reading.text), listen(q.reading.text)) : pic(q.shown),
         q.dir === 'build' ? builder(q, finish) : options(q, finish),
         feedback,

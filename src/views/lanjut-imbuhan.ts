@@ -10,6 +10,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
 import { topBar } from './widgets';
+import { actionLine } from './action';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 const listen = (text: string): HTMLElement | null => (canSpeak() ? button(t('sess.listen'), () => void speak(text), 'btn btn-audio btn-small nm-listen') : null);
@@ -155,7 +156,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, p: ImbPart): void
         'div',
         { class: 'screen nm nm-round kala kala-round lanjut imbuhan imb-round', 'data-imb': p, 'data-dir': q.dir },
         topBar(`🔧 ${IMB_PART_MS[p]} · ${i + 1} / ${qs.length}`, () => renderPart(root, go, p)),
-        h('p', { class: 'instruction' }, instruction),
+        actionLine(q.dir === 'cloze' ? 'gap' : 'pick', instruction),
         prompt(q),
         options(q, finish),
         feedback,

@@ -79,7 +79,7 @@ export function defaultState(): AppState {
     schemaVersion: 1,
     createdAt: new Date().toISOString(),
     profile: { name: '', onboarded: false },
-    settings: { lang: 'ja', theme: 'auto', kanaHints: true, backupReminder: true, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true },
+    settings: { lang: 'ja', theme: 'auto', kanaHints: true, backupReminder: true, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true, nudge: true },
     srs: {},
     kanaSeen: {},
     frames: {},

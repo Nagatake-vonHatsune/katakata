@@ -18,6 +18,7 @@ import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { nomborItem, shownLabel } from '../core/mistakes';
 import { update } from '../core/state';
+import { actionFor, actionLine } from './action';
 
 export const PART_MS: Record<PartId, string> = { nombor: 'Nombor', hari: 'Hari', bulan: 'Bulan dan tarikh', pecahan: 'Pecahan dan peratus', wang: 'Wang', masa: 'Masa' };
 export const PART_ICON: Record<PartId, string> = { nombor: '🔢', hari: '🗓️', bulan: '📆', pecahan: '🍰', wang: '💵', masa: '🕒' };
@@ -194,7 +195,7 @@ export function explorer(part: PartId): HTMLElement {
         show({ text: `Hari ini hari ${DAYS[today]}.`, variants: [] });
       };
       draw();
-      return h('div', { class: 'stack' }, h('p', { class: 'small muted' }, t('nm.today_pick')), strip, out);
+      return h('div', { class: 'stack' }, actionLine('explore', null, { text: t('nm.today_pick') }), strip, out);
     }
     case 'bulan': {
       const now = new Date();
@@ -353,7 +354,7 @@ function clockExplorer(show: (r: Reading) => void, out: HTMLElement): HTMLElemen
   return h(
     'div',
     { class: 'stack center' },
-    h('p', { class: 'small muted' }, t('nm.drag')),
+    actionLine('explore', null, { text: t('nm.drag') }),
     h('div', { class: 'nm-clock-wrap' }, clock.el),
     label,
     sky,
@@ -455,7 +456,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): vo
         'div',
         { class: 'screen nm nm-round', 'data-part': part, 'data-dir': q.dir },
         topBar(`${PART_ICON[part]} ${i + 1} / ${qs.length}`, () => renderPart(root, go, part)),
-        h('p', { class: 'instruction' }, promptFor(q)),
+        actionLine(actionFor(q.dir, false, false), promptFor(q)),
         stage,
         body,
         feedback,
