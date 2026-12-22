@@ -42,10 +42,10 @@ const tokens = (s: string) => s.toLowerCase().replace(/[.,!?«»"]/g, ' ').split
 
 describe('idioms against the ledger', () => {
   it('41 idioms in seven sets, each ID once', () => {
-    expect(IDIOMS.length).toBe(41);
+    expect(IDIOMS.length).toBe(50);
     expect(new Set(IDIOMS.map((x) => x.id)).size).toBe(IDIOMS.length);
     expect(new Set(IDIOMS.map((x) => x.ms)).size).toBe(IDIOMS.length);
-    for (const s of SIMPULAN_SETS) expect(idiomsOf(s).length, s).toBeGreaterThanOrEqual(4);
+    for (const s of SIMPULAN_SETS) expect(idiomsOf(s).length, s).toBeGreaterThanOrEqual(6);
   });
   for (const x of IDIOMS)
     it(`${x.ms} (${x.id})`, () => {
