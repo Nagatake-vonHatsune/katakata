@@ -1,6 +1,6 @@
 // Variety check (Sam, 22 Dec 2026: «so that it never presents itself as the same one»; concept review, src/core/review.ts).
 // A missed question comes back as a different question on the same concept, so every concept needs enough questions:
-// VARIETY_MIN distinct questions per concept (a trainer part at a level, a Jangan Silap! step, a Lanjutan set or part, an A·B·C
+// VARIETY_MIN distinct questions per concept (a trainer part at a level, a Jangan Silap! step, a Lanjutan set or part (Kata Majmuk too), an A·B·C
 // step, a Tahap 3 unit's words or register pairs), drawn from VARIETY_SAMPLES seeded rounds. Susun Ayat frames need SUSUN_MIN sentences, Bacaan passages BACAAN_MIN
 // questions in their bank. A concept below its floor fails unless THIN lists it with a reason.
 // `npm run variety:doc` (VARIETY_WRITE=1) rewrites docs/variety.md, the table of every concept and its count; the test fails
@@ -20,6 +20,7 @@ import { ABC_STEPS, abcRound } from '../../src/core/sifat-abc';
 import { SILAP_STEPS, itemId as silapItemId, silapRound } from '../../src/core/silap';
 import { IMB_PARTS, imbRound } from '../../src/core/imbuhan';
 import { SIMPULAN_SETS, simpulanRound } from '../../src/core/simpulan';
+import { MAJMUK_SETS, majmukRound } from '../../src/core/majmuk';
 import { variants } from '../../src/core/susun';
 import { UNITS as TAHAP3_UNITS, larasRound, wordRound } from '../../src/core/tahap3';
 import type { Frame } from '../../src/core/types';
@@ -84,6 +85,7 @@ function rows(): Row[] {
   for (const st of SILAP_STEPS) add('Jangan Silap!', `silap:${st.pack}:${st.id}`, sample((r) => silapRound(st, r), (q) => silapItemId(q.item)));
   for (const p of IMB_PARTS) add('Lanjutan · Imbuhan', `imbuhan:${p}`, sample((r) => imbRound(p, r), (q) => q.item.form));
   for (const s of SIMPULAN_SETS) add('Lanjutan · Simpulan Bahasa', `simpulan:${s}`, sample((r) => simpulanRound(s, r), (q) => q.idiom.id));
+  for (const s of MAJMUK_SETS) add('Lanjutan · Kata Majmuk', `majmuk:${s}`, sample((r) => majmukRound(s, r), (q) => (q.eja ? q.eja.ms : q.word.id)));
   for (const u of TAHAP3_UNITS) {
     add('Tahap 3 · Kata', `tahap3:${u.unit}:kata`, sample((r) => wordRound(u, r), (q) => q.word.ms));
     add('Tahap 3 · Laras', `tahap3:${u.unit}:laras`, sample((r) => larasRound(u, r), (q) => q.item.casual));
