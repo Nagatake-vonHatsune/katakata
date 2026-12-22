@@ -12,6 +12,7 @@ import { checkConcepts } from './concepts-check.mjs';
 import { docProblems } from './concepts-doc.mjs';
 import { checkVisuals } from './visuals-check.mjs';
 import { jaSupport } from './ja-support.mjs';
+import { courseProblems, courses, loadCourse } from './course-check.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -140,9 +141,14 @@ errors.push(...visuals.errors.map((e) => `visuals: ${e}`));
 const ja = jaSupport();
 errors.push(...ja.behind.map((f) => `${f}: Japanese support text is not the one in content/source/ja-support.json, run npm run ja:support`));
 
+// The other courses (content/en …): each with its own format and rules (tools/course-check.mjs).
+const others = courses().map((l) => loadCourse(l));
+for (const c of others) errors.push(...courseProblems(c));
+
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
+for (const c of others) console.log(`course ${c.lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.readings.length} reading(s)`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';
 console.log(
   `guru: ${guru.files.filter((f) => !f.stage).length} chapter file(s) and ${guru.files.filter((f) => f.stage).length} stage file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`,

@@ -2,6 +2,7 @@
 // for ms-*, fall back to Indonesian (close, but not the same accent), and use
 // recorded clips in public/audio/ms/<card-id>.mp3 when they exist (plan B).
 import { audioClips } from 'virtual:katakata-content';
+import { course, type Course } from './course';
 
 let voices: SpeechSynthesisVoice[] = [];
 let voicesLoaded = false;
@@ -69,8 +70,10 @@ export function sayAs(text: string): string {
   return SAY_AS.reduce((t, [re, to]) => t.replace(re, to), text);
 }
 
-export async function speak(text: string, opts: { slow?: boolean; cardId?: string; lang?: 'ms' | 'en' } = {}): Promise<void> {
-  const clip = opts.cardId ? `audio/ms/${opts.cardId}.mp3` : null;
+export async function speak(text: string, opts: { slow?: boolean; cardId?: string; lang?: Course } = {}): Promise<void> {
+  // No language given: the course on screen (a Malay trainer always runs on the Malay course).
+  const lang = opts.lang ?? course;
+  const clip = opts.cardId ? `audio/${lang}/${opts.cardId}.mp3` : null;
   if (clip && clips.has(clip)) {
     current?.pause();
     current = new Audio(clip);
@@ -82,7 +85,7 @@ export async function speak(text: string, opts: { slow?: boolean; cardId?: strin
   // Once the voices are loaded, speak inside the same tap or key press: iOS only lets speech start from a user gesture,
   // so no await before speechSynthesis.speak() (teacher mode plays on a projector through the device, Sam 17 Nov 2026).
   if (!voicesLoaded) await loadVoices();
-  const en = opts.lang === 'en';
+  const en = lang === 'en';
   const voice = en ? pickEn() : pick().voice;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance((en ? text : sayAs(text)).replace(/\s*\/\s*/g, ', ').replace(/[()]/g, ''));

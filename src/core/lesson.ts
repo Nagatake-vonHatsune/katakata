@@ -7,6 +7,7 @@
 // lesson, in the tab's session storage (a teacher's place, not learner data).
 import { activities, type ClassActivity, type ClassSource } from './classroom';
 import { content } from './content';
+import { course } from './course';
 import type { KalaPart } from './kala';
 import type { BandingPart2 } from './banding2';
 import type { BandingPart } from './banding';
@@ -104,9 +105,10 @@ export function lessonPlan(n: number): Lesson | null {
     bacaan: [{ kind: 'route', route: `bacaan/${n}`, label: 'bacaan' }],
     words: live([cls(n, 'words')]),
     // The Guru grammar section (the review chapter has none: its Guru page leads to the Stage 2 review).
-    grammar: [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }],
+    // The English course has no teacher pages yet, so its lesson has no grammar stage.
+    grammar: course === 'ms' ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : [],
     frames: live([cls(n, 'frames')]),
-    drill: live(DRILLS[n] ?? []),
+    drill: live(course === 'ms' ? DRILLS[n] ?? [] : []),
     dialogue: live([cls(n, 'dialogue')]),
     stretch: live([cls(n, 'xframes', STRETCH_FRAMES), cls(n, 'cari', STRETCH_CARI)]),
     check: live([cls(n, 'check')]),

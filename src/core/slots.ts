@@ -5,7 +5,8 @@
 // Display settings (language, theme, palette, text size) follow the device, not the slot: a student's own settings are kept
 // in the slot's list entry and put back in their memory card.
 import * as db from './db';
-import { content } from './content';
+import { content, withCourse } from './content';
+import { savedCourse } from './course';
 import { currentChapter, knownCount } from './progress';
 import { mergeStates } from './savefile';
 import { migrate, replaceState, saveNow, state } from './state';
@@ -78,8 +79,8 @@ export function metaOf(id: string, s: AppState, prev?: Partial<SlotMeta>): SlotM
     name: s.profile.name || prev?.name || (id === ME ? 'Me' : 'Student'),
     createdAt: prev?.createdAt ?? new Date().toISOString(),
     lastPlayed: lastPlayed(s),
-    chapter: content.chapters.length ? currentChapter(s) : 1,
-    words: knownCount(s),
+    // The chapter and words of the course that learner is on.
+    ...withCourse(savedCourse(s), () => ({ chapter: content.chapters.length ? currentChapter(s) : 1, words: knownCount(s) })),
     ...(prev?.settings ? { settings: prev.settings } : {}),
   };
 }

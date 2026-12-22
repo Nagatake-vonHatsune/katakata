@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kata-Kata course pack (content/<lang>/kelas/cNN.json)",
+  "description": "One chapter of a course in a language other than Malay. `text` is the language being learnt; `meaning` explains it in simple English, Japanese and Malay. An English `meaning` on a pattern sentence is a cue (the situation), never the sentence itself. src/core/packs.ts reads it; tools/course-check.mjs checks it with content/rules/<lang>.json. Japanese and Malay support text is a draft until a native speaker has read it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "lang", "kind", "id", "chapter", "status", "level_check", "ja_review", "ms_review", "title", "can", "cards", "patterns", "dialogue", "prep"],
+  "definitions": {
+    "s": { "type": "string", "minLength": 1 },
+    "full": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "support": { "type": "object", "additionalProperties": false, "required": ["ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "review": { "enum": ["pending", "reviewed"] }
+  },
+  "properties": {
+    "schema": { "const": "katakata.pack/2" },
+    "lang": { "enum": ["en"] },
+    "kind": { "const": "kelas" },
+    "id": { "type": "string", "pattern": "^c\\d{2}$" },
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
+    "status": { "enum": ["live", "draft"] },
+    "level_check": { "description": "Whether the levels were checked against the CEFR and the English Profile. Nothing on screen names a level until they are.", "enum": ["unverified_egp", "checked"] },
+    "ja_review": { "$ref": "#/definitions/review" },
+    "ms_review": { "$ref": "#/definitions/review" },
+    "title": { "type": "object", "additionalProperties": false, "required": ["text", "ja", "ms"], "properties": { "text": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "can": { "$ref": "#/definitions/full" },
+    "cards": {
+      "type": "array",
+      "minItems": 40,
+      "maxItems": 70,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text", "pos", "meaning"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z]{2}-c\\d{2}-\\d{3}$" },
+          "text": { "$ref": "#/definitions/s" },
+          "pos": { "$ref": "#/definitions/s" },
+          "meaning": { "$ref": "#/definitions/full" },
+          "note": { "$ref": "#/definitions/full" },
+          "forms": { "description": "Other forms taught with the word («I'm» with «I»).", "type": "array", "items": { "$ref": "#/definitions/s" } },
+          "near": { "description": "Words of the pack too close in meaning to be offered as wrong answers.", "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/s" } },
+          "register": { "enum": ["formal"] }
+        }
+      }
+    },
+    "patterns": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "pattern", "sentences"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z]{2}-c\\d{2}-f\\d{2}$" },
+          "pattern": { "$ref": "#/definitions/s" },
+          "sentences": {
+            "type": "array",
+            "minItems": 5,
+            "items": { "type": "object", "additionalProperties": false, "required": ["text", "meaning"], "properties": { "text": { "$ref": "#/definitions/s" }, "meaning": { "$ref": "#/definitions/full" } } }
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "lines"],
+      "properties": {
+        "title": { "$ref": "#/definitions/full" },
+        "lines": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 13,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "speaker", "text", "meaning"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z]{2}-c\\d{2}-s\\d{2}$" },
+              "speaker": { "$ref": "#/definitions/s" },
+              "text": { "$ref": "#/definitions/s" },
+              "meaning": { "$ref": "#/definitions/support" },
+              "note": { "$ref": "#/definitions/full" },
+              "wrong": {
+                "description": "Two replies that do not fit here (the wrong meaning, or a slip learners make), each with why.",
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": { "type": "object", "additionalProperties": false, "required": ["text", "why"], "properties": { "text": { "$ref": "#/definitions/s" }, "why": { "$ref": "#/definitions/full" } } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "prep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cards", "patterns"],
+      "properties": { "cards": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "patterns": { "type": "array", "minItems": 1, "items": { "type": "string" } } }
+    }
+  }
+}

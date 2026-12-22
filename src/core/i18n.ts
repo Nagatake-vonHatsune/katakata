@@ -1,6 +1,7 @@
 import en from '../../i18n/en.json';
 import ja from '../../i18n/ja.json';
 import ms from '../../i18n/ms.json';
+import { course, DEFAULT_COURSE } from './course';
 
 export type Lang = 'ja' | 'en' | 'ms';
 export const LANGS: Array<{ id: Lang; label: string }> = [
@@ -25,8 +26,13 @@ export function getLang(): Lang {
   return lang;
 }
 
+/** A string that names the language being learnt has a second version for another course: «sess.recall@en» in the English course. */
+function forCourse(d: Record<string, string>, key: string): string | undefined {
+  return (course === DEFAULT_COURSE ? undefined : d[`${key}@${course}`]) ?? d[key];
+}
+
 export function t(key: Key | string, params: Record<string, string | number> = {}): string {
-  const s = dicts[lang][key] ?? dicts.en[key] ?? dicts.ja[key] ?? key;
+  const s = forCourse(dicts[lang], key) ?? forCourse(dicts.en, key) ?? dicts.ja[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (_, k) => String(params[k] ?? `{${k}}`));
 }
 

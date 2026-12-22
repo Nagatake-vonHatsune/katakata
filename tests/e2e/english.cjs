@@ -1,0 +1,235 @@
+// End-to-end: the English course (Sam, 22 Dec 2026). Teacher mode off: Home is as before (no course switch) and #/en offers to turn
+// teacher mode on. Teacher mode on: the switch opens English; its Home has English chapters and none of the Malay trainers; chapter 1's
+// screens show in Japanese, Malay and English; the prep session, the dialogue (a wrong reply says why) and the reading work, and
+// progress lands on English cards only; a class run saves nothing; back on Malay the learner's Malay words are as they were.
+// Screenshots at 390×844 go to docs/english/ (or ENGLISH_SHOT_DIR).
+// Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/english.cjs
+const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+
+const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+const OUT = process.env.ENGLISH_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'english');
+fs.mkdirSync(OUT, { recursive: true });
+const assert = (ok, msg) => {
+  if (!ok) throw new Error('FAILED: ' + msg);
+  console.log('ok:', msg);
+};
+const pack = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas', 'c01.json'), 'utf8'));
+const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: false };
+const STUDENT = { ...TEACHER, on: false };
+
+/** Put a learner and the teacher preference in the app's own store. */
+const write = (page, state, teacher) =>
+  page.evaluate(
+    ([s, tp]) =>
+      new Promise((resolve, reject) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onupgradeneeded = () => req.result.createObjectStore('kv');
+        req.onsuccess = () => {
+          const tx = req.result.transaction('kv', 'readwrite');
+          tx.objectStore('kv').put(s, 'state');
+          tx.objectStore('kv').put(tp, 'teacher');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [state, teacher],
+  );
+const readState = (page) =>
+  page.evaluate(
+    () =>
+      new Promise((resolve) => {
+        const req = indexedDB.open('katakata', 1);
+        req.onsuccess = () => {
+          const g = req.result.transaction('kv').objectStore('kv').get('state');
+          g.onsuccess = () => resolve(g.result);
+        };
+      }),
+  );
+const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
+const shot = (page, name) => page.screenshot({ path: path.join(OUT, name + '.png') });
+
+async function seed(page, lang, teacher) {
+  await page.goto(BASE);
+  const state = {
+    schemaVersion: 1,
+    createdAt: new Date(Date.now() - 86400000).toISOString(),
+    profile: { name: 'Test Learner', onboarded: true, voice: 'none' },
+    settings: { lang, theme: 'light', kanaHints: true, backupReminder: false, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true, nudge: false },
+    srs: { 'ms-c01-001': { ease: 2.5, interval: 10, reps: 3, due: Date.now() + 5 * 86400000, lapses: 0 } },
+    howToSeen: { kad: true, cari: true, susun: true, reply: true },
+  };
+  await write(page, state, teacher);
+  await page.goto(BASE + '#/');
+  await page.reload();
+  await page.waitForSelector('.home');
+}
+
+/** Everything on screen fits the width of the phone. */
+async function fits(page, what) {
+  const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  assert(over <= 0, `${what}: nothing runs off the side`);
+}
+
+(async () => {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.on('pageerror', (e) => {
+      throw e;
+    });
+
+    // Teacher mode off: nothing new, and the link says how to open the course.
+    await seed(page, 'ja', STUDENT);
+    assert((await page.$$('.course-switch')).length === 0, 'teacher mode off: Home has no course switch');
+    await page.goto(BASE + '#/en');
+    await page.waitForSelector('.course-turn-on');
+    await fits(page, 'the closed course');
+    await shot(page, 'closed-ja');
+    await page.click('.course-turn-on');
+    await page.waitForSelector('.course-switch [data-course="en"].on');
+    assert(true, '#/en turns teacher mode on and opens the English course');
+
+    for (const lang of ['ja', 'ms', 'en']) {
+      await seed(page, lang, TEACHER);
+      await page.click('.course-switch [data-course="en"]');
+      await hashIs(page, '#/en');
+      await page.waitForSelector('.course-switch [data-course="en"].on');
+      const tiles = await page.$$eval('.modes .mode', (x) => x.length);
+      assert(tiles <= 10, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
+      await fits(page, `${lang} Home`);
+      await page.locator('.home-head').scrollIntoViewIfNeeded();
+      await shot(page, `home-${lang}`);
+      await page.goto(BASE + '#/en/sedia/1');
+      await page.waitForSelector('.chapter-can');
+      const words = await page.textContent('.screen');
+      assert(words.includes(pack.title.text), `${lang}: chapter 1 opens with its English title`);
+      assert(words.includes(pack.can[lang]), `${lang}: what the learner can do is in the screen's language`);
+      await fits(page, `${lang} chapter 1`);
+      await shot(page, `chapter-${lang}`);
+    }
+    // The prep session: new words, sentence building and recall, to the end. The first question is answered wrong on purpose.
+    await seed(page, 'ja', TEACHER);
+    await page.goto(BASE + '#/en/sedia/1');
+    await page.waitForSelector('.chapter-can');
+    const malayBefore = JSON.stringify((await readState(page)).srs['ms-c01-001']);
+    await page.click('.chapter-can ~ .btn-primary');
+    let steps = 0;
+    const kinds = new Set();
+    for (; steps < 120; steps++) {
+      if (await page.locator('.summary').count()) break;
+      const body = page.locator('.step-body');
+      await body.waitFor();
+      if (await body.locator('.opt').count()) {
+        kinds.add('choose');
+        await body.locator('.opt').first().click();
+      } else if (await body.locator('.tiles-bank').count()) {
+        if (!kinds.has('build')) await shot(page, 'build-ja');
+        kinds.add('build');
+        while (await body.locator('.tiles-bank .tile').count()) await body.locator('.tiles-bank .tile').first().click();
+        await body.locator('.susun-check').click();
+      } else if (await body.locator('.kad-show').count()) {
+        kinds.add('say');
+        await body.locator('.kad-show').click();
+        await body.locator('.rate-row button').last().click();
+        continue;
+      } else {
+        if (!kinds.has('meet')) {
+          await fits(page, 'a word card');
+          await shot(page, 'word-ja');
+        }
+        kinds.add('meet');
+      }
+      await page.locator('.btn-next').click();
+    }
+    await page.waitForSelector('.summary');
+    assert(kinds.has('meet') && kinds.has('choose') && kinds.has('build'), `the prep session meets words, asks and builds sentences (${steps} steps)`);
+    await page.waitForTimeout(500);
+    const after = await readState(page);
+    const learnt = Object.keys(after.srs).filter((id) => id.startsWith('en-c01-'));
+    assert(learnt.length > 0 && Object.keys(after.srs).filter((id) => id.startsWith('ms-')).length === 1, `progress is on the English cards only (${learnt.length})`);
+    assert(JSON.stringify(after.srs['ms-c01-001']) === malayBefore, "the learner's Malay word is as it was");
+    assert(after.profile.course === 'en', 'the learner stays on English');
+
+    // The dialogue: every reply right but the first, which says why it does not fit.
+    for (const lang of ['ja', 'ms']) {
+      await seed(page, lang, TEACHER);
+      await page.goto(BASE + '#/en/sedia/1');
+      await page.waitForSelector('.dialogue-box');
+      await page.click('.dialogue-box .btn');
+      const replies = pack.dialogue.lines.length - 1;
+      for (let i = 0; i < replies; i++) {
+        await page.waitForSelector('.opt-reply:not([disabled])');
+        assert((await page.$$('.opt-reply')).length === 3, `${lang}: reply ${i + 1} of ${replies} has three choices`);
+        if (i === 0) {
+          const wrong = page.locator('.opt-reply[data-right="0"]').first();
+          const text = await wrong.textContent();
+          await wrong.click();
+          const why = pack.dialogue.lines[1].wrong.find((w) => w.text === text).why[lang];
+          assert((await page.textContent('.reply-why')).includes(why), `${lang}: a wrong reply says why it does not fit`);
+          await fits(page, `${lang} the dialogue`);
+          await shot(page, `dialogue-${lang}`);
+        } else await page.locator('.opt-reply[data-right="1"]').click();
+        await page.locator('.btn-next').click();
+      }
+      // The missed reply comes back once more at the end; the score counts first tries.
+      await page.waitForSelector('.opt-reply:not([disabled]), .summary');
+      if (await page.locator('.opt-reply').count()) {
+        await page.locator('.opt-reply[data-right="1"]').click();
+        await page.locator('.btn-next').click();
+      }
+      await page.waitForSelector('.summary .dialogue-result.passed');
+      await page.waitForTimeout(500);
+      const s = await readState(page);
+      assert(s.dialogues['en:c01'].best === replies - 1 && !s.dialogues.c01, `${lang}: the score is kept for the English chapter 1, not the Malay one`);
+    }
+
+    // The reading: all questions, right answers. (The summary is left by its button: an address typed over a session is ignored.)
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
+    await hashIs(page, '#/en');
+    await page.goto(BASE + '#/en/bacaan/1');
+    await page.waitForSelector('.screen.bacaan[data-chapter="1"]');
+    const qs = await page.$$eval('.bacaan-q', (x) => x.map((q) => q.getAttribute('data-answer')));
+    assert(qs.length >= 5, `the reading asks ${qs.length} questions`);
+    for (let i = 0; i < qs.length; i++) {
+      await page.locator('.bacaan-q').nth(i).locator(`.bacaan-option[data-i="${qs[i]}"]`).click();
+      await page.waitForSelector(`.bacaan-q:nth-child(${i + 1}) .bacaan-feedback`);
+    }
+    await fits(page, 'the reading');
+    await shot(page, 'reading-ms');
+
+    // A class run of the English chapter saves nothing.
+    await page.goto(BASE + '#/en');
+    await page.waitForSelector('.launcher');
+    assert((await page.$$('.launch-tabs [data-tab]')).length === 1, 'the class launcher has the English chapters only');
+    await page.waitForTimeout(500);
+    const beforeClass = JSON.stringify(await readState(page));
+    for (const act of ['words', 'frames', 'dialogue']) {
+      await page.click('.launch-item >> nth=0');
+      await page.click(`[data-act=${act}]`);
+      await page.click('.launch-start');
+      await page.waitForSelector('.class-run');
+      for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight');
+      const exit = await page.locator('.cl-exit').boundingBox();
+      assert(exit && exit.x >= 0 && exit.x + exit.width <= 390, `${act}: the button that leaves the class run is on the screen of a phone held upright`);
+      if (act === 'dialogue') await shot(page, 'class-dialogue-ms');
+      await page.click('.cl-exit');
+      await page.waitForSelector('.launcher');
+    }
+    await page.waitForTimeout(500);
+    assert(JSON.stringify(await readState(page)) === beforeClass, 'class runs of words, patterns and the dialogue save nothing');
+
+    // Back to Malay: every tile is there again.
+    await page.click('.course-switch [data-course="ms"]');
+    await page.waitForSelector('.course-switch [data-course="ms"].on');
+    assert((await page.$$('.modes .mode')).length > 15, 'Malay has all its screens');
+    console.log('english e2e passed');
+  } finally {
+    await browser.close();
+  }
+})().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

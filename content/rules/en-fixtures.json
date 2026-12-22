@@ -1,0 +1,199 @@
+{
+ "note": "The cases tests/unit/course-check.test.ts runs: every sentence in `clean` passes the rules at its chapter; every one in `caught` is flagged by the rule named.",
+ "clean": [
+  [
+   1,
+   "I have to go now. See you later!"
+  ],
+  [
+   1,
+   "Good evening, Ms Devi."
+  ],
+  [
+   4,
+   "I'm working now."
+  ],
+  [
+   4,
+   "She doesn't work on Sunday."
+  ],
+  [
+   5,
+   "I'd like a coffee, please."
+  ],
+  [
+   5,
+   "This is an interesting book."
+  ],
+  [
+   6,
+   "This one is cheaper than that one."
+  ],
+  [
+   6,
+   "Which one is the best?"
+  ],
+  [
+   7,
+   "There is a bank next to the station."
+  ],
+  [
+   9,
+   "I didn't go to work yesterday."
+  ],
+  [
+   9,
+   "I'm going to visit Penang next week."
+  ],
+  [
+   2,
+   "I'm an engineer."
+  ],
+  [
+   2,
+   "I work at a university."
+  ],
+  [
+   7,
+   "It takes an hour by train."
+  ],
+  [
+   4,
+   "I'm going to work now."
+  ],
+  [
+   9,
+   "Did you see Mr Tan?"
+  ],
+  [
+   4,
+   "Does she work every day?"
+  ]
+ ],
+ "caught": [
+  [
+   3,
+   "I'm working now.",
+   "present-continuous"
+  ],
+  [
+   3,
+   "She doesn't work here.",
+   "third-person-question"
+  ],
+  [
+   4,
+   "I'd like a coffee, please.",
+   "would-like"
+  ],
+  [
+   5,
+   "This one is cheaper than that one.",
+   "comparative"
+  ],
+  [
+   5,
+   "It is as big as this one.",
+   "comparative"
+  ],
+  [
+   6,
+   "There are two banks here.",
+   "there-is"
+  ],
+  [
+   8,
+   "I was tired.",
+   "past"
+  ],
+  [
+   8,
+   "I'm going to visit Penang.",
+   "future"
+  ],
+  [
+   8,
+   "I'll call you.",
+   "future"
+  ],
+  [
+   9,
+   "I have been to Penang.",
+   "present-perfect"
+  ],
+  [
+   9,
+   "It is made in Japan.",
+   "passive"
+  ],
+  [
+   2,
+   "I'm a engineer.",
+   "a-an"
+  ],
+  [
+   2,
+   "I'm an teacher.",
+   "a-an"
+  ],
+  [
+   4,
+   "She don't work on Sunday.",
+   "he-dont"
+  ],
+  [
+   4,
+   "He work at a bank.",
+   "he-dont"
+  ],
+  [
+   9,
+   "I didn't went to work.",
+   "did-past"
+  ],
+  [
+   9,
+   "Did you finished it?",
+   "did-past"
+  ],
+  [
+   6,
+   "This is more better than that.",
+   "double-comparative"
+  ],
+  [
+   5,
+   "My favorite color is red.",
+   "spelling"
+  ],
+  [
+   7,
+   "Take the elevator.",
+   "american-word"
+  ],
+  [
+   1,
+   "Good morning, Tanaka-san.",
+   "san"
+  ],
+  [
+   1,
+   "Merry Christmas!",
+   "faith"
+  ]
+ ],
+ "words": [
+  {
+   "chapter": 1,
+   "text": "Good morning, Mr Tanaka.",
+   "unknown": []
+  },
+  {
+   "chapter": 1,
+   "text": "Good morning, passenger.",
+   "unknown": [
+    "passenger"
+   ]
+  }
+ ]
+}

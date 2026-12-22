@@ -3100,6 +3100,19 @@ body[data-class-run] .teacher-strip {
   .cl-title {
     display: none;
   }
+  /* The bars wrap, so ✕ (leave the class run) is never off the side. */
+  .class-top,
+  .class-controls {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cl-trans {
+    flex: 1 1 6rem;
+    white-space: normal;
+  }
+  .class-run kbd {
+    display: none;
+  }
 }
 /* A short screen (a phone held sideways): tighter, so a frame or a reply step fits without scrolling. */
 @media (max-height: 480px) {
@@ -4009,3 +4022,11 @@ body[data-class-run] .lesson-chip { display: none; }
   .lesson-print-doc .bk-sec-title { break-after: avoid; }
   .lesson-print-doc .bk-ms, .lesson-print-doc .bk-tile { color: #0b4a7a; }
 }
+
+/* More than one course (src/core/course.ts): the switch on Home, the chapter's can-do line, why a wrong reply doesn't fit. */
+.course-switch { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.course-switch .seg-btn { min-height: 44px; }
+.course-preview { font-size: 0.85em; opacity: 0.85; }
+.course-closed .btn { margin-top: 12px; }
+.chapter-can { margin: 0; }
+.reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }

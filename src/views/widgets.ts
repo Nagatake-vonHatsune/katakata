@@ -1,8 +1,9 @@
 // Shared pieces: word header, association chips, Ask Teacher and Report sheets, How-to cards.
 import { isInHanashishou } from '../core/bridge';
+import { course, courseInfo } from '../core/course';
 import { loadShared, sharedRows, type SharedRow } from '../core/shared';
 import { langButton } from './langswitch';
-import { content, gloss } from '../core/content';
+import { cardNote, content, gloss } from '../core/content';
 import { uid } from '../core/dates';
 import { getLang, t } from '../core/i18n';
 import { pronTips, toKana } from '../core/kana';
@@ -24,7 +25,7 @@ export function audioButtons(text: string, cardId?: string): HTMLElement {
 
 /** Katakana hint, fading over the first few appearances (then gone). */
 export function kanaHint(card: Card): HTMLElement | null {
-  if (!state.settings.kanaHints || getLang() !== 'ja') return null;
+  if (!state.settings.kanaHints || getLang() !== 'ja' || !courseInfo().kana) return null;
   const seen = state.kanaSeen[card.id] ?? 0;
   if (seen >= KANA_SHOWS) return null;
   update((s) => (s.kanaSeen[card.id] = seen + 1));
@@ -37,7 +38,7 @@ export function wordHeader(card: Card, opts: { autoplay?: boolean; kana?: boolea
   return h(
     'div',
     { class: 'word-head' },
-    h('div', { class: 'term', lang: 'ms' }, card.term),
+    h('div', { class: 'term', lang: course }, card.term),
     opts.kana !== false ? kanaHint(card) : null,
     audioButtons(card.term, card.id),
   );
@@ -65,11 +66,11 @@ export function chips(card: Card): HTMLElement {
     else add(t(`link.${l.type}`), l.text ?? (l.target ? content.cards.get(l.target)?.term ?? '' : ''), `chip-${l.type}`);
   }
   if (card.seen_in_class) add(t('sess.seen_in_class', { n: card.seen_in_class }), null, 'chip-class');
-  if (isInHanashishou(card.term)) add('🦁 ' + t('link.hanashishou'), null, 'chip-class');
+  if (card.lang === 'ms' && isInHanashishou(card.term)) add('🦁 ' + t('link.hanashishou'), null, 'chip-class');
   const mine = state.myHooks[card.id];
   if (mine) add(t('link.hook_saya'), mine, 'chip-mine');
   if (card.register === 'formal') add(t('reg.formal'), null, 'chip-register');
-  const note = lang === 'ja' && card.note_ja ? card.note_ja : card.note;
+  const note = cardNote(card, lang);
   if (note) add(t('misc.note'), note, 'chip-note');
   const plus = h('button', { class: 'chip chip-add', type: 'button', 'aria-label': t('link.hook_saya') }, '＋ ' + t('link.hook_saya'));
   plus.addEventListener('click', async () => {
@@ -81,7 +82,7 @@ export function chips(card: Card): HTMLElement {
 }
 
 export function pronunciationTips(card: Card): HTMLElement | null {
-  const tips = pronTips(card.term);
+  const tips = courseInfo().kana ? pronTips(card.term) : [];
   if (!tips.length) return null;
   return h('ul', { class: 'tips' }, tips.map((k) => h('li', null, t(`tip.${k}`))));
 }
@@ -134,7 +135,7 @@ export async function editHook(card: Card): Promise<void> {
   ta.value = state.myHooks[card.id] ?? '';
   await sheet(
     (close) => [
-      h('h3', null, `${t('link.hook_saya')}: `, h('span', { lang: 'ms' }, card.term)),
+      h('h3', null, `${t('link.hook_saya')}: `, h('span', { lang: course }, card.term)),
       ta,
       h(
         'div',
@@ -186,7 +187,7 @@ export async function askTeacher(ctx: ItemContext): Promise<boolean> {
   const saved = await sheet(
     (close) => [
       h('h3', null, t('tanya.title')),
-      ctx.text ? h('p', { class: 'about' }, `${t('tanya.about')}: `, h('b', { lang: 'ms' }, ctx.text)) : null,
+      ctx.text ? h('p', { class: 'about' }, `${t('tanya.about')}: `, h('b', { lang: course }, ctx.text)) : null,
       typeRow,
       ta,
       h(
@@ -229,7 +230,7 @@ export async function reportContent(ctx: ItemContext): Promise<void> {
   );
   const ok = await sheet((close) => [
     h('h3', null, t('report.title')),
-    ctx.text ? h('p', { class: 'about' }, h('b', { lang: 'ms' }, ctx.text)) : null,
+    ctx.text ? h('p', { class: 'about' }, h('b', { lang: course }, ctx.text)) : null,
     seg,
     ta,
     h(

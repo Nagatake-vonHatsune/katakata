@@ -5,7 +5,8 @@
 // The plan is src/core/lesson.ts. The teacher's place in the lesson is kept in
 // sessionStorage, never in learner data; class runs and the practice-only screens write nothing.
 import { type ClassActivity, type ClassSource } from '../core/classroom';
-import { content, gloss } from '../core/content';
+import { course, readRoute, routeIn } from '../core/course';
+import { content, gloss, support } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbPart } from '../core/imbuhan';
 import { BOOKLET_KINDS, BOOKLET_VERSIONS, bookletFor, bookletRoute, parseBookletArg } from '../core/booklet';
@@ -25,19 +26,20 @@ export interface LessonNav {
   runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, chapter: number): void;
 }
 
-const KEY = 'katakata.lesson';
+/** The lesson in progress, one per course. */
+const key = (): string => 'katakata.lesson' + (course === 'ms' ? '' : '.' + course);
 
 export function loadPlace(): LessonPlace | null {
   try {
-    return parsePlace(sessionStorage.getItem(KEY));
+    return parsePlace(sessionStorage.getItem(key()));
   } catch {
     return null;
   }
 }
 function savePlace(p: LessonPlace | null): void {
   try {
-    if (p) sessionStorage.setItem(KEY, JSON.stringify(p));
-    else sessionStorage.removeItem(KEY);
+    if (p) sessionStorage.setItem(key(), JSON.stringify(p));
+    else sessionStorage.removeItem(key());
   } catch {
     // Private browsing with storage off: the lesson still runs, it just forgets its place on reload.
   }
@@ -65,7 +67,7 @@ const mmss = (ms: number): string => {
 const chapterTitle = (n: number): string => content.chapters.find((c) => c.chapter === n)?.title.ms ?? '';
 const chapterSub = (n: number): string => {
   const c = content.chapters.find((x) => x.chapter === n);
-  return c ? (getLang() === 'ja' ? c.title.ja ?? c.title.en : c.title.en) : '';
+  return c ? support(c.title, getLang()) : '';
 };
 
 let clock: ReturnType<typeof setInterval> | null = null;
@@ -81,7 +83,7 @@ export function renderLesson(root: HTMLElement, nav: LessonNav, arg?: string, su
   const n = Number(arg);
   const lesson = arg ? lessonPlan(n) : null;
   if (!lesson) {
-    if (arg) history.replaceState(null, '', '#/pelajaran');
+    if (arg) history.replaceState(null, '', '#/' + routeIn(course, 'pelajaran'));
     return listScreen(root, nav);
   }
   if (sub === 'print') return printScreen(root, nav, lesson, extra);
@@ -121,7 +123,7 @@ function listScreen(root: HTMLElement, nav: LessonNav): void {
           return h(
             'button',
             { class: 'list-item lesson-item', type: 'button', 'data-chapter': String(c.chapter), onclick: () => nav.go(`pelajaran/${c.chapter}`) },
-            h('span', { class: 'li-title' }, h('b', { class: 'ln-num' }, String(c.chapter)), ' ', h('span', { lang: 'ms' }, c.title.ms)),
+            h('span', { class: 'li-title' }, h('b', { class: 'ln-num' }, String(c.chapter)), ' ', h('span', { lang: course }, c.title.ms)),
             h('span', { class: 'li-sub muted small' }, `${chapterSub(c.chapter)} · ${t('lesson.minutes', { n: l.minutes })} · ${t('lesson.parts_n', { n: l.stages.length })}`),
           );
         }),
@@ -231,7 +233,7 @@ function lessonScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
 /** The floating chip on a practice-only screen opened from a lesson: one tap back to the lesson. */
 export function lessonChip(go: (r: string) => void): void {
   document.getElementById('lesson-chip')?.remove();
-  const route = location.hash.replace(/^#\/?/, '').split('/')[0];
+  const route = readRoute(location.hash.replace(/^#\/?/, ''), course).route.split('/')[0];
   const place = loadPlace();
   if (!teacher.on || !place || route === 'pelajaran' || route === '' || !lessonPlan(place.chapter)) return;
   document.body.append(
@@ -256,7 +258,7 @@ function planPaper(lesson: Lesson): HTMLElement {
     'div',
     { class: 'gp-paper bk-plan' },
     h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t('lesson.print_brand')),
-    h('h1', null, `${t('common.chapter', { n })} · `, h('span', { lang: 'ms' }, ch.title.ms)),
+    h('h1', null, `${t('common.chapter', { n })} · `, h('span', { lang: course }, ch.title.ms)),
     h('p', { class: 'muted' }, `${chapterSub(n)} · ${t('lesson.total', { n: lesson.minutes })}`),
     h(
       'table',
@@ -283,7 +285,7 @@ function planPaper(lesson: Lesson): HTMLElement {
           'section',
           null,
           h('h2', null, t('lesson.print_words')),
-          h('ul', { class: 'lesson-print-words' }, words.map((c) => h('li', null, h('b', { lang: 'ms' }, c!.term), ' · ', gloss(c!, lang)))),
+          h('ul', { class: 'lesson-print-words' }, words.map((c) => h('li', null, h('b', { lang: course }, c!.term), ' · ', gloss(c!, lang)))),
         )
       : null,
     ch.frames.length
@@ -291,7 +293,7 @@ function planPaper(lesson: Lesson): HTMLElement {
           'section',
           null,
           h('h2', null, t('lesson.print_frames')),
-          h('ul', { class: 'lesson-print-frames' }, ch.frames.map((f) => h('li', null, h('span', { lang: 'ms' }, f.example), f.meaning_en ? h('span', { class: 'muted' }, ` · ${f.meaning_en}`) : null))),
+          h('ul', { class: 'lesson-print-frames' }, ch.frames.map((f) => h('li', null, h('span', { lang: course }, f.example), f.meaning_en ? h('span', { class: 'muted' }, ` · ${f.meaning_en}`) : null))),
         )
       : null,
   );
@@ -303,7 +305,7 @@ function printScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson, arg: str
   const n = lesson.chapter;
   const at = parseBookletArg(arg);
   if (!at) {
-    history.replaceState(null, '', `#/pelajaran/${n}/print`);
+    history.replaceState(null, '', '#/' + routeIn(course, `pelajaran/${n}/print`));
     return printScreen(root, nav, lesson, undefined);
   }
   const { kind, version } = at;
@@ -323,7 +325,7 @@ function printScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson, arg: str
           'header',
           { class: 'gp-head' },
           h('p', { class: 'gp-brand' }, 'Kata-Kata · ', t(learner ? 'booklet.student_copy' : 'booklet.teacher_copy'), ' · ', t('booklet.version', { v: version })),
-          h('h1', { class: 'gp-title' }, `${t('common.chapter', { n })} · `, h('span', { lang: 'ms' }, ch.title.ms)),
+          h('h1', { class: 'gp-title' }, `${t('common.chapter', { n })} · `, h('span', { lang: course }, ch.title.ms)),
           h('p', { class: 'gp-sub' }, `${chapterSub(n)} · ${t('lesson.total', { n: lesson.minutes })}`),
           learner
             ? h('div', { class: 'gp-name' }, ['guru.print_name', 'guru.print_class', 'guru.print_date'].map((k) => h('span', { class: 'gp-field' }, t(k), h('span', { class: 'gp-fill' }))))

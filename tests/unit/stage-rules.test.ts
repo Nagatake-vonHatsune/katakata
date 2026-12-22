@@ -14,7 +14,7 @@ describe('stage rules (maintained in Kata-Kata since 30 Nov 2026)', () => {
     expect(source.maintained_here).toBe(true);
     expect(source.origin.repository).toContain('Cikgu-Sensai');
     expect(source.origin.commit).toBe('7e436f382c39654211f9535fa366e30c06ddfb61');
-    expect(Object.keys(source.files).sort()).toEqual(['malay-proper-nouns.json', 'malay-roots.json', 'stage-rules-fixtures.json', 'stage-rules.json']);
+    expect(Object.keys(source.files).sort()).toEqual(['en-fixtures.json', 'en.json', 'malay-proper-nouns.json', 'malay-roots.json', 'stage-rules-fixtures.json', 'stage-rules.json']);
     for (const name of Object.keys(source.files)) expect(() => JSON.parse(readFileSync(join(rulesDir, name), 'utf8')), name).not.toThrow();
   });
   it('has well-formed fixtures: unique ids, an expectation, a check for every fail, segments with a chapter or null', () => {

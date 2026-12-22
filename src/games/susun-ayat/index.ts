@@ -1,5 +1,6 @@
 // Susun Ayat: order word tiles into a frame sentence (L3, deliberate study).
-import { content } from '../../core/content';
+import { content, support } from '../../core/content';
+import { course } from '../../core/course';
 import { getLang, t } from '../../core/i18n';
 import type { Step } from '../../core/session';
 import { speak } from '../../core/tts';
@@ -65,7 +66,7 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
     const draw = () => {
       answerRow.replaceChildren(
         ...built.map((b) => {
-          const el = h('button', { class: 'tile tile-on', type: 'button', lang: 'ms' }, b.w);
+          const el = h('button', { class: 'tile tile-on', type: 'button', lang: course }, b.w);
           el.addEventListener('click', () => {
             if (done) return;
             built.splice(built.indexOf(b), 1);
@@ -77,7 +78,7 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
       );
       bankRow.replaceChildren(
         ...bank.map((b) => {
-          const el = h('button', { class: 'tile', type: 'button', lang: 'ms' }, b.w);
+          const el = h('button', { class: 'tile', type: 'button', lang: course }, b.w);
           el.addEventListener('click', () => {
             if (done) return;
             bank.splice(bank.indexOf(b), 1);
@@ -102,15 +103,15 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
       void speak(sentence);
       add(result, 
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
-        h('p', { class: 'sentence', lang: 'ms' }, sentence),
+        h('p', { class: 'sentence', lang: course }, sentence),
         audioButtons(sentence),
-        h('p', { class: 'frame-pattern' }, `${t('game.susun.frame')}: `, h('span', { lang: 'ms' }, frame.frame)),
-        decoys.length ? h('p', { class: 'muted small' }, t('stretch.decoy_was'), ' ', h('b', { lang: 'ms' }, decoys.join(', '))) : null,
+        h('p', { class: 'frame-pattern' }, `${t('game.susun.frame')}: `, h('span', { lang: course }, frame.frame)),
+        decoys.length ? h('p', { class: 'muted small' }, t('stretch.decoy_was'), ' ', h('b', { lang: course }, decoys.join(', '))) : null,
         ctx.footer({ kind: 'frame', id: frame.id, text: sentence, chapter: frame.chapter }, () => resolve({ outcome: correct ? 'correct' : 'wrong' })),
       );
     };
     const controls = h('div', { class: 'stack' }, h('div', { class: 'row' }, clear, check), ctx.dontKnow(() => finish(false)));
-    const meaning = lang === 'ja' && pick.ja ? pick.ja : pick.en;
+    const meaning = support(pick, lang);
     add(ctx.body, 
       actionLine('build', t('game.susun.prompt'), { button: 'game.susun.check' }),
       decoys.length ? h('p', { class: 'stretch-note' }, '⚡ ', t('stretch.decoy')) : null,

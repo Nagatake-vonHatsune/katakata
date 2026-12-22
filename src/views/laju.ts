@@ -2,6 +2,7 @@
 // Practice only: answers here never change the review schedule (timed guessing would distort it), and a
 // miss costs nothing (spec P6). Points, speed bonus and combo come from core/score.ts.
 import { content, gloss, srsKey } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { addStudySeconds } from '../core/progress';
 import { foldRecords, Scorer } from '../core/score';
@@ -160,7 +161,7 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
     mount(
       stage,
       actionLine('quick'),
-      h('button', { class: 'laju-word', type: 'button', lang: 'ms', 'data-id': card.id, onclick: () => void speak(card.term, { cardId: card.id }) }, card.term),
+      h('button', { class: 'laju-word', type: 'button', lang: course, 'data-id': card.id, onclick: () => void speak(card.term, { cardId: card.id }) }, card.term),
       list,
       feedback,
     );

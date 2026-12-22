@@ -1,6 +1,7 @@
 // Reply (the ⚡ stage's dialogue step, also used to play a chapter's dialogue once): hear a line, choose the best reply
 // of three. Built from the Kad Kata multiple-choice pattern; no story player.
-import { content, lineMeaning } from '../../core/content';
+import { content, lineMeaning, support } from '../../core/content';
+import { course } from '../../core/course';
 import { getLang, t } from '../../core/i18n';
 import { lineContext, replyOptions, type Step } from '../../core/session';
 import type { ScenarioLine } from '../../core/types';
@@ -21,7 +22,7 @@ function split(speaker: string, ms: string): { who: string; text: string } {
 
 /** A line's usage note (⚡ dialogue), in the UI language, shown directly under its own line. */
 function lineNote(l: ScenarioLine): HTMLElement | null {
-  const note = getLang() === 'ja' && l.note_ja ? l.note_ja : l.note;
+  const note = support({ en: l.note, ja: l.note_ja, my: l.note_my }, getLang());
   if (!note) return null;
   return h('p', { class: 'line-note small', 'data-line': l.id }, note);
 }
@@ -32,9 +33,9 @@ function contextLine(l: ScenarioLine): HTMLElement {
   return h(
     'div',
     { class: 'context-line', 'data-line': l.id },
-    h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, s.who), ' ', h('span', { lang: 'ms' }, s.text)),
+    h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, s.who), ' ', h('span', { lang: course }, s.text)),
     audioButtons(s.text),
-    h('p', { class: 'muted small' }, lineMeaning(l, getLang())),
+    lineMeaning(l, getLang()) ? h('p', { class: 'muted small' }, lineMeaning(l, getLang())) : null,
     lineNote(l),
   );
 }
@@ -50,7 +51,7 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
     let done = false;
     const result = h('div', { class: 'answer', 'aria-live': 'polite' });
     const list = h('div', { class: 'options replies' });
-    const finish = (correct: boolean, chosen?: HTMLButtonElement, pick?: string) => {
+    const finish = (correct: boolean, chosen?: HTMLButtonElement, pick?: string, why?: string) => {
       if (done) return;
       done = true;
       if (!correct) logMistake({ id: answer.id, game: 'reply', answer: pick ?? null, right: answer.ms });
@@ -65,17 +66,19 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
       add(
         result,
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
-        h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, who.who), ' ', h('span', { lang: 'ms' }, who.text)),
+        h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, who.who), ' ', h('span', { lang: course }, who.text)),
         audioButtons(who.text),
-        h('p', { class: 'muted small' }, lineMeaning(answer, getLang())),
+        lineMeaning(answer, getLang()) ? h('p', { class: 'muted small' }, lineMeaning(answer, getLang())) : null,
+        // Why the chosen reply does not fit, where the pack says (English course).
+        why ? h('p', { class: 'reply-why' }, h('span', { lang: course }, `«${pick}»`), ' ', why) : null,
         lineNote(answer),
         ...after.map(contextLine),
         ctx.footer({ kind: 'line', id: answer.id, text: answer.ms, chapter: ref.chapter }, () => resolve({ outcome: correct ? 'correct' : 'wrong' })),
       );
     };
     for (const o of options) {
-      const b = h('button', { class: 'opt opt-reply', type: 'button', lang: 'ms', 'data-right': o.correct ? '1' : '0' }, split(answer.speaker, o.ms).text) as HTMLButtonElement;
-      b.addEventListener('click', () => finish(o.correct, b, o.ms));
+      const b = h('button', { class: 'opt opt-reply', type: 'button', lang: course, 'data-right': o.correct ? '1' : '0' }, split(answer.speaker, o.ms).text) as HTMLButtonElement;
+      b.addEventListener('click', () => finish(o.correct, b, o.ms, o.why && !o.correct ? lineMeaning(o, getLang()) : undefined));
       list.appendChild(b);
     }
     const dk = ctx.dontKnow(() => finish(false));
@@ -89,7 +92,7 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
         ? h(
             'div',
             { class: 'reply-prompt' },
-            h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, say.who), ' ', h('span', { lang: 'ms', class: 'reply-text' }, say.text)),
+            h('p', { class: 'reply-line' }, h('span', { class: 'reply-who' }, say.who), ' ', h('span', { lang: course, class: 'reply-text' }, say.text)),
             audioButtons(say.text),
             prompt!.choices?.length ? null : lineNote(prompt!),
           )

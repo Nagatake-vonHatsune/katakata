@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kata-Kata course reading (content/<lang>/bacaan/cNN.json)",
+  "description": "The reading of one chapter of a course in a language other than Malay: the same idea as bacaan.schema.json ({references} filled from `pools`, drawn anew on every visit), with `text` in the language being learnt and `meaning` in the support languages.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "lang", "chapter", "title", "setting", "patterns", "pools", "lines", "questions", "ja_review", "ms_review"],
+  "definitions": {
+    "s": { "type": "string", "minLength": 1 },
+    "meaning": { "type": "object", "additionalProperties": false, "required": ["ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "text": { "type": "object", "additionalProperties": false, "required": ["text", "meaning"], "properties": { "text": { "type": "string" }, "meaning": { "$ref": "#/definitions/meaning" } } }
+  },
+  "properties": {
+    "schema": { "const": "katakata.bacaan/2" },
+    "lang": { "enum": ["en"] },
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
+    "title": { "$ref": "#/definitions/text" },
+    "setting": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "patterns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "pools": { "type": "object", "additionalProperties": { "type": "array", "minItems": 3, "items": { "$ref": "#/definitions/text" } } },
+    "lines": { "type": "array", "minItems": 4, "items": { "type": "object", "additionalProperties": false, "required": ["text", "meaning"], "properties": { "who": { "$ref": "#/definitions/s" }, "text": { "$ref": "#/definitions/s" }, "meaning": { "$ref": "#/definitions/meaning" } } } },
+    "questions": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "q"],
+        "properties": { "kind": { "enum": ["pick", "truefalse", "choice"] }, "slot": { "$ref": "#/definitions/s" }, "q": { "$ref": "#/definitions/text" }, "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/definitions/text" } }, "answer": { "type": "integer", "minimum": 0 } }
+      }
+    },
+    "ask": { "type": "integer", "minimum": 3 },
+    "ja_review": { "enum": ["pending", "reviewed"] },
+    "ms_review": { "enum": ["pending", "reviewed"] }
+  }
+}

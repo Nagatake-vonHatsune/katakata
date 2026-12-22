@@ -7,10 +7,15 @@
 // The format is meant to carry exam-style reading later (SKBMW and the like): a passage with no slots and `choice` questions
 // with fixed options is a plain static text.
 
+import { course, type Course } from './course';
+
+/** `ms` is the text in the language of the course (Malay in the Malay course, English in the English one); en, ja and `my` (Malay,
+ *  another course's passages) are its meaning. An English line has an empty `en`. */
 export interface BText {
   ms: string;
   en: string;
   ja: string;
+  my?: string;
 }
 
 /** A question about the passage. `pick`: the answer is the value a slot drew, the options are other values of the same pool.
@@ -32,7 +37,9 @@ export interface BPassage {
   /** Shown above the text. */
   title: BText;
   /** One line in the interface language that sets the scene (en, ja; ms is the Malay heading's own language). */
-  setting: { en: string; ja: string };
+  setting: { en: string; ja: string; my?: string };
+  /** The course it belongs to; absent for Malay. */
+  lang?: Course;
   /** The frames (sentence patterns) of the chapter that the passage shows, by id (ms-cNN-fNN). */
   frames: string[];
   /** Pools of values. A reference {pool} or {pool.0} takes the first value drawn, {pool.1} the second: never the same value. */
@@ -99,18 +106,19 @@ export function valueOf(p: BPassage, d: Draw, ref: string): BText {
 
 /** A text with its references filled, in one language. `over` replaces one reference's value (a false statement). */
 export function fill(p: BPassage, d: Draw, text: BText, lang: keyof BText, over?: { ref: string; value: BText }): string {
-  const out = text[lang].replace(REF, (_m, pool: string, i?: string) => {
+  const out = (text[lang] ?? '').replace(REF, (_m, pool: string, i?: string) => {
     const ref = `${pool}.${i ?? 0}`;
-    return (over && over.ref === ref ? over.value : valueOf(p, d, ref))[lang];
+    return (over && over.ref === ref ? over.value : valueOf(p, d, ref))[lang] ?? '';
   });
   // A sentence that opens with a value («{dish} dimasak …») opens with a capital («Rendang dimasak …»).
-  return text[lang].startsWith('{') ? out.charAt(0).toUpperCase() + out.slice(1) : out;
+  return text[lang]?.startsWith('{') ? out.charAt(0).toUpperCase() + out.slice(1) : out;
 }
 
 export interface ShownLine {
   ms: string;
   en: string;
   ja: string;
+  my?: string;
   who?: string;
 }
 
@@ -127,14 +135,14 @@ export interface ShownQuestion {
 export interface ShownPassage {
   chapter: number;
   title: BText;
-  setting: { en: string; ja: string };
+  setting: { en: string; ja: string; my?: string };
   lines: ShownLine[];
   questions: ShownQuestion[];
   /** The index in the passage's `questions` of each question shown, in the order shown. */
   asked: number[];
 }
 
-const shown = (t: BText): ShownLine => ({ ms: t.ms, en: t.en, ja: t.ja });
+const shown = (t: BText): ShownLine => ({ ms: t.ms, en: t.en, ja: t.ja, ...(t.my !== undefined ? { my: t.my } : {}) });
 
 /** How many options a pick question shows (the right one and up to three others from the pool). */
 export const PICK_OPTIONS = 4;
@@ -151,6 +159,7 @@ export function build(p: BPassage, rng: Rng, asked?: number[]): ShownPassage {
     ms: fill(p, d, t, 'ms', over),
     en: fill(p, d, t, 'en', over),
     ja: fill(p, d, t, 'ja', over),
+    ...(t.my !== undefined ? { my: fill(p, d, t, 'my', over) } : {}),
     ...(t.who ? { who: t.who.replace(REF, (_m, pool: string, i?: string) => valueOf(p, d, `${pool}.${i ?? 0}`).ms) } : {}),
   });
   const questions = ids.map((qi): ShownQuestion => {
@@ -194,11 +203,12 @@ export function usedIndexes(p: BPassage, pool: string): number[] {
  *  references that differ between the languages, questions with too few values to choose from. */
 export function shapeProblems(p: BPassage): string[] {
   const out: string[] = [];
-  const where = `c${String(p.chapter).padStart(2, '0')}`;
+  const where = `${p.lang ? p.lang + ' ' : ''}c${String(p.chapter).padStart(2, '0')}`;
   const checkText = (t: BText, at: string) => {
     const base = t.ms ? 'ms' : 'en';
     const ms = refs(t[base]).sort().join(' ');
-    for (const lang of ['en', 'ja'] as const) if (refs(t[lang]).sort().join(' ') !== ms) out.push(`${where} ${at}: ${lang} references differ from ${base}`);
+    for (const lang of ['en', 'ja', ...(p.lang ? (['my'] as const) : [])] as const)
+      if (!(p.lang === 'en' && lang === 'en' && !t.en) && refs(t[lang] ?? '').sort().join(' ') !== ms) out.push(`${where} ${at}: ${lang} references differ from ${base}`);
     for (const r of refs(t[base])) {
       const [pool, i] = parseRef(r);
       if (!p.pools[pool]) out.push(`${where} ${at}: no pool «${pool}»`);
@@ -253,9 +263,51 @@ export function allMalay(p: BPassage): string[] {
 
 const files = import.meta.glob<BPassage>('../../content/bacaan/c*.json', { eager: true, import: 'default' });
 
-/** Every passage, by chapter. */
+/** Every Malay passage, by chapter. */
 export const PASSAGES: BPassage[] = Object.values(files).sort((a, b) => a.chapter - b.chapter);
 
-export function passageFor(chapter: number): BPassage | undefined {
-  return PASSAGES.find((p) => p.chapter === chapter);
+// ---------------------------------------------------------------- other courses (katakata.bacaan/2, content/<lang>/bacaan/cNN.json)
+
+interface CourseText {
+  text: string;
+  meaning: { en?: string; ja: string; ms: string };
+}
+export interface CoursePassage {
+  schema: 'katakata.bacaan/2';
+  lang: Course;
+  chapter: number;
+  title: CourseText;
+  setting: { en: string; ja: string; ms: string };
+  patterns: string[];
+  pools: Record<string, CourseText[]>;
+  lines: Array<CourseText & { who?: string }>;
+  questions: Array<{ kind: BQuestion['kind']; q: CourseText; slot?: string; options?: CourseText[]; answer?: number }>;
+  ask?: number;
+  ja_review: 'pending' | 'done';
+}
+
+/** A passage of another course in the shape above. A pool value with no English meaning is its own (it fills English questions). */
+export function readPassage(f: CoursePassage): BPassage {
+  const one = (x: CourseText, own = false): BText => ({ ms: x.text, en: x.meaning.en ?? (own ? x.text : ''), ja: x.meaning.ja, my: x.meaning.ms });
+  return {
+    chapter: f.chapter,
+    lang: f.lang,
+    title: one(f.title),
+    setting: { en: f.setting.en, ja: f.setting.ja, my: f.setting.ms },
+    frames: f.patterns,
+    pools: Object.fromEntries(Object.entries(f.pools).map(([k, v]) => [k, v.map((x) => one(x, true))])),
+    lines: f.lines.map((l) => ({ ...one(l), ...(l.who ? { who: l.who } : {}) })),
+    questions: f.questions.map((q): BQuestion => ({ kind: q.kind, q: one(q.q), ...(q.slot ? { slot: q.slot } : {}), ...(q.options ? { options: q.options.map((o) => one(o)), answer: q.answer } : {}) })),
+    ...(f.ask ? { ask: f.ask } : {}),
+    ja_review: f.ja_review,
+  };
+}
+
+const courseFiles = import.meta.glob<CoursePassage>('../../content/*/bacaan/c*.json', { eager: true, import: 'default' });
+/** Every passage of the other courses. */
+export const COURSE_PASSAGES: BPassage[] = Object.values(courseFiles).map(readPassage).sort((a, b) => a.chapter - b.chapter);
+
+/** The passage of a chapter of the course on screen. */
+export function passageFor(chapter: number, c: Course = course): BPassage | undefined {
+  return c === 'ms' ? PASSAGES.find((p) => p.chapter === chapter) : COURSE_PASSAGES.find((p) => p.lang === c && p.chapter === chapter);
 }

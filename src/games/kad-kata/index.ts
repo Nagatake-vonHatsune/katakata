@@ -1,5 +1,6 @@
 // Kad Kata: spaced-repetition word cards, both directions, with hooks (L1, L2).
 import { content, gloss } from '../../core/content';
+import { course } from '../../core/course';
 import { getLang, t } from '../../core/i18n';
 import { distractors, type Step } from '../../core/session';
 import { Rating, type Grade } from '../../core/srs';
@@ -61,7 +62,7 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
     for (const o of options) {
       const b = h(
         'button',
-        { class: 'opt', type: 'button', 'data-id': o.id, lang: toMalay ? 'ms' : lang },
+        { class: 'opt', type: 'button', 'data-id': o.id, lang: toMalay ? course : lang },
         toMalay ? o.term : gloss(o, lang),
       ) as HTMLButtonElement;
       b.addEventListener('click', () => finish(o.id === card.id, b, o));

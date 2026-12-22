@@ -9,6 +9,7 @@ import { letter, type Booklet, type BookletBlock, type BookletKind } from '../co
 import type { ShownPassage } from '../core/bacaan';
 import type { Slide } from '../core/classroom';
 import { content, gloss } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbQuestion } from '../core/imbuhan';
 import type { KalaShown } from '../core/kala';
@@ -31,7 +32,7 @@ import { sifatPicture } from './sifat-pictures';
 
 type Meaning = { en: string; ja: string };
 const two = (m: Meaning | undefined): string => (m ? (getLang() === 'ja' ? m.ja || m.en : m.en) : '');
-const ms = (s: string, cls = 'bk-ms') => h('span', { lang: 'ms', class: cls }, s);
+const ms = (s: string, cls = 'bk-ms') => h('span', { lang: course, class: cls }, s);
 
 /** One numbered answer of the key. */
 interface KeyLine {
@@ -69,7 +70,7 @@ function opts(p: Paper, list: Array<Node | string>, right: number | null, pics =
 const writeOn = (p: Paper, answer: string, lines = 1): HTMLElement => (p.answers ? h('p', { class: 'bk-ans' }, '→ ', ms(answer, 'bk-ms')) : blankLines(lines));
 
 /** Tiles to put in order. */
-const tiles = (words: string[]) => h('p', { class: 'bk-tiles' }, words.map((w) => h('span', { class: 'bk-tile', lang: 'ms' }, w)));
+const tiles = (words: string[]) => h('p', { class: 'bk-tiles' }, words.map((w) => h('span', { class: 'bk-tile', lang: course }, w)));
 
 const instr = (key: string) => h('p', { class: 'bk-instr' }, t(key));
 

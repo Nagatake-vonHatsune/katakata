@@ -3,11 +3,19 @@
 // merges), every link (type, fit, both ends), every live word with a sense, every card's gloss taken from its ledger row; and that content/ledger/shared-meanings.json is the
 // index those tabs give for the live cards. `node tools/ledger-links-check.mjs --write` (npm run ledger:shared) rewrites it.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { courseRowProblems, courses, loadCourse } from './course-check.mjs';
 import { SHARED_FILE, cardGlossProblems, liveCards, linkProblems, loadTabs, sharedJson, sharedMeanings } from './ledger/multilingual.mjs';
-
 
 const tabs = loadTabs();
 const problems = [...linkProblems(tabs), ...cardGlossProblems(tabs, liveCards())];
+// The other courses: every card on a row of its language's own tab, its meaning taken from that row.
+const TAB = { en: ['english', 'English'], ja: ['japanese', 'Japanese'] };
+for (const lang of courses()) {
+  const c = loadCourse(lang);
+  const [tab, form] = TAB[lang];
+  problems.push(...courseRowProblems(c, tabs[tab].rows, form));
+  problems.push(...cardGlossProblems(tabs, c.packs.flatMap((p) => p.cards.map((x) => ({ id: x.id, gloss_en: x.meaning.en, gloss_ja: x.meaning.ja }))), tab));
+}
 const want = sharedJson(sharedMeanings(tabs, new Set(liveCards().map((c) => c.id))));
 if (process.argv.includes('--write')) {
   writeFileSync(SHARED_FILE, want);

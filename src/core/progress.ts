@@ -1,12 +1,14 @@
 import { content, srsKey } from './content';
+import { course, courseOfId, coursePrefix, DEFAULT_COURSE, stampCourse } from './course';
 import { dayKey, daysBetween, uid, weekKeys } from './dates';
 import { isKnown, weakness } from './srs';
 import { state, update } from './state';
 import { isTeacherMode } from './teacher';
 import type { AppState, Stamp } from './types';
 
+/** Words known in the course on screen. */
 export function knownCount(s: AppState = state): number {
-  return Object.values(s.srs).filter(isKnown).length;
+  return Object.entries(s.srs).filter(([id, x]) => isKnown(x) && courseOfId(id) === course).length;
 }
 
 export function chapterProgress(chapter: number, s: AppState = state) {
@@ -51,7 +53,12 @@ export function currentChapter(s: AppState = state): number {
 }
 
 function hasStamp(kind: Stamp['kind'], date: string, chapter?: number, s: AppState = state): boolean {
-  return s.stamps.some((x) => x.kind === kind && (kind === 'day' ? x.date === date : x.chapter === chapter));
+  return s.stamps.some((x) => x.kind === kind && (kind === 'day' ? x.date === date : x.chapter === chapter && stampCourse(x) === course));
+}
+
+/** The chapter has its ⚡ stamp in the course on screen. */
+export function hasStretchStamp(chapter: number, s: AppState = state): boolean {
+  return hasStamp('stretch', '', chapter, s);
 }
 
 // ---- 🔥 checkpoints and the ⚡ stage (docs/STRETCH-STAGE-design.md; Sam's decisions of 15 Nov 2026) ----
@@ -83,9 +90,9 @@ export function dialogueNeeded(total: number): number {
   return Math.ceil((total * 3) / 5);
 }
 
-/** The key of a dialogue in state.dialogues: 'c04' for the chapter 4 dialogue, 'x04' for the ⚡ 4 dialogue. */
+/** The key of a dialogue in state.dialogues: 'c04' for the chapter 4 dialogue, 'x04' for the ⚡ 4 dialogue («en:c04» in the English course). */
 export function dialogueKey(chapter: number, stretch = false): string {
-  return `${stretch ? 'x' : 'c'}${String(chapter).padStart(2, '0')}`;
+  return `${coursePrefix()}${stretch ? 'x' : 'c'}${String(chapter).padStart(2, '0')}`;
 }
 
 /** A dialogue's best play-through: the best score, its reply steps now, how many are needed, and whether it has passed. */
@@ -186,19 +193,21 @@ export function unseenStretchOpen(s: AppState = state): number[] {
 export function awardStamps(practisedToday: boolean): Stamp[] {
   const today = dayKey();
   const fresh: Stamp[] = [];
+  // A chapter stamp of another course than Malay says which one.
+  const of = course === DEFAULT_COURSE ? {} : { course };
   if (practisedToday && !hasStamp('day', today)) fresh.push({ id: uid('st'), kind: 'day', date: today });
   for (const ch of content.chapters) {
     if (isReady(ch.chapter) && !hasStamp('ready', today, ch.chapter))
-      fresh.push({ id: uid('st'), kind: 'ready', date: today, chapter: ch.chapter });
+      fresh.push({ id: uid('st'), kind: 'ready', date: today, chapter: ch.chapter, ...of });
     if (dialogueDone(ch.chapter) && !hasStamp('dialogue', today, ch.chapter))
-      fresh.push({ id: uid('st'), kind: 'dialogue', date: today, chapter: ch.chapter });
+      fresh.push({ id: uid('st'), kind: 'dialogue', date: today, chapter: ch.chapter, ...of });
     const p = chapterProgress(ch.chapter);
     if (p.total && p.known === p.total && !hasStamp('chapter', today, ch.chapter))
-      fresh.push({ id: uid('st'), kind: 'chapter', date: today, chapter: ch.chapter });
+      fresh.push({ id: uid('st'), kind: 'chapter', date: today, chapter: ch.chapter, ...of });
   }
   for (const x of content.stretch)
     if (stretchProgress(x.chapter).done && !hasStamp('stretch', today, x.chapter))
-      fresh.push({ id: uid('st'), kind: 'stretch', date: today, chapter: x.chapter });
+      fresh.push({ id: uid('st'), kind: 'stretch', date: today, chapter: x.chapter, ...of });
   if (fresh.length) update((s) => s.stamps.push(...fresh));
   return fresh;
 }

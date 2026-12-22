@@ -1,7 +1,8 @@
 // Rekod (記録): stamp card, progress by chapter and scene, savefile tools. Settings live in views/settings.ts.
 import { content } from '../core/content';
+import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
-import { chapterProgress, knownCount, minutesThisWeek, sceneProgress, streak, stretchProgress } from '../core/progress';
+import { chapterProgress, hasStretchStamp, knownCount, minutesThisWeek, sceneProgress, streak, stretchProgress } from '../core/progress';
 import { seconds } from '../core/score';
 import { state } from '../core/state';
 import { autosaves, undoLastLoad, slots } from '../core/slots';
@@ -89,11 +90,11 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
           h('h2', null, t('rekod.chapters')),
           content.chapters.map((ch) => {
             const p = chapterProgress(ch.chapter);
-            const done = stretchProgress(ch.chapter).done || state.stamps.some((s) => s.kind === 'stretch' && s.chapter === ch.chapter);
+            const done = stretchProgress(ch.chapter).done || hasStretchStamp(ch.chapter);
             return h(
               'div',
               { class: 'prog-row' },
-              h('span', null, `${t('common.chapter', { n: ch.chapter })} `, h('span', { lang: 'ms' }, ch.title.ms)),
+              h('span', null, `${t('common.chapter', { n: ch.chapter })} `, h('span', { lang: course }, ch.title.ms)),
               progressBar(p.known, p.total),
               h(
                 'span',
@@ -107,7 +108,7 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
           h('h2', null, t('rekod.worlds')),
           content.scenes.map((s) => {
             const p = sceneProgress(s.id);
-            return h('div', { class: 'prog-row' }, h('span', { lang: 'ms' }, `${s.world.ms} · ${s.title.ms}`), progressBar(p.known, p.total), h('span', { class: 'small' }, t('rekod.words', { a: p.known, b: p.total })));
+            return h('div', { class: 'prog-row' }, h('span', { lang: course }, `${s.world.ms} · ${s.title.ms}`), progressBar(p.known, p.total), h('span', { class: 'small' }, t('rekod.words', { a: p.known, b: p.total })));
           }),
         ),
         h(

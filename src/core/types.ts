@@ -1,4 +1,5 @@
 // Shared data shapes. Card fields match the Hanashishou word-library format (spec 5.5).
+import type { Course } from './course';
 import type { ScoreRecords } from './score';
 
 export type LinkType = 'babak' | 'bunyi' | 'kanji' | 'pinjam' | 'keluarga' | 'pasangan' | 'amaran' | 'hook_saya';
@@ -11,15 +12,20 @@ export interface Link {
 
 export interface Card {
   id: string;
-  lang: 'ms';
+  lang: Course;
   term: string;
   gloss_en: string;
   gloss_ja: string;
+  /** The Malay meaning of a word of another course (a Malay word needs none). */
+  gloss_my?: string;
   pos: string;
   affix_tag: string;
   note: string | null;
   /** Japanese version of the note, where the note is written in two languages (shown when the UI is Japanese). */
   note_ja?: string | null;
+  note_my?: string | null;
+  /** Cards too close in meaning to be wrong answers for this one («hi» for «hello»). */
+  near?: string[];
   /** A register label shown as a chip: 'formal' = formal or written use (speech prefers another word, given in the note). */
   register?: 'formal';
   links: Link[];
@@ -30,10 +36,13 @@ export interface Card {
   recognise_only?: boolean;
 }
 
+/** A title: `ms` is the text in the language of the course (Malay in the Malay course, English in the English one); `en`, `ja` and `my`
+ *  (Malay, for another course) are its meaning. */
 export interface Text3 {
   ms: string;
   en: string;
   ja?: string | null;
+  my?: string | null;
 }
 
 export interface Frame {
@@ -42,6 +51,9 @@ export interface Frame {
   example: string;
   meaning_en: string;
   meaning_ja?: string | null;
+  meaning_my?: string | null;
+  /** Other sentences on the same pattern, kept in the pack itself (English course; Malay's are in content/susun/alternatives.json). */
+  more?: Array<{ ms: string; en: string; ja?: string | null; my?: string | null }>;
   /** ⚡ frames: near-miss tiles that must be left out (design note section 4). */
   decoys?: string[];
 }
@@ -49,8 +61,10 @@ export interface Frame {
 export interface ScenarioLine {
   id: string;
   speaker: string;
+  /** The line, in the language of the course (the name is from when Malay was the only course). */
   ms: string;
   en: string;
+  my?: string;
   /** Japanese draft of the line (content/source/ja-support.json), shown when the UI is Japanese. */
   ja?: string;
   /** ⚡ dialogue: the line is a reply step; these are the wrong replies (Malay), shown with the line itself. */
@@ -59,28 +73,34 @@ export interface ScenarioLine {
   choices_en?: string[];
   /** Japanese for each wrong reply, in the same order. */
   choices_ja?: string[];
+  choices_my?: string[];
+  /** choices_en / _ja / _my say why the reply is wrong (English course), not what it means. */
+  choices_why?: boolean;
   /** ⚡ dialogue: a usage note on this line (Sam, 17 Nov 2026: «bungkus» vs «balut»), shown directly under its own line (B3). */
   note?: string;
   note_ja?: string;
+  note_my?: string;
 }
 
 export interface KelasPack {
   schema: string;
-  lang: 'ms';
+  lang: Course;
   kind: 'kelas';
   id: string;
   chapter: number;
   status: 'live' | 'draft';
   title: Text3;
+  /** What the learner can do after the chapter (English course). */
+  can?: { en: string; ja: string; my: string };
   cards: Card[];
   frames: Frame[];
-  scenario: { title_en: string | null; title_ja?: string | null; lines: ScenarioLine[] };
+  scenario: { title_en: string | null; title_ja?: string | null; title_my?: string | null; lines: ScenarioLine[] };
   sedia_kelas: { cards: string[]; frames: string[]; scene: string | null };
 }
 
 export interface DuniaPack {
   schema: string;
-  lang: 'ms';
+  lang: Course;
   kind: 'dunia';
   id: string;
   chapter: number;
@@ -97,7 +117,7 @@ export interface DuniaPack {
  */
 export interface StretchPack {
   schema: string;
-  lang: 'ms';
+  lang: Course;
   kind: 'stretch';
   id: string;
   chapter: number;
@@ -105,7 +125,7 @@ export interface StretchPack {
   title: Text3;
   cards: Card[];
   frames: Frame[];
-  scenario: { title_en: string | null; title_ja?: string | null; lines: ScenarioLine[] };
+  scenario: { title_en: string | null; title_ja?: string | null; title_my?: string | null; lines: ScenarioLine[] };
   /**
    * Cari Benda ⚡ (design note section 4), only where the chapter has a picture scene and at least four extension nouns can be
    * drawn: `scene` is that Dunia scene (its world and title frame the board), `core` the drawn core objects mixed in.
@@ -158,6 +178,8 @@ export interface Stamp {
   kind: 'day' | 'ready' | 'dialogue' | 'chapter' | 'stretch';
   date: string; // YYYY-MM-DD
   chapter?: number;
+  /** The course of a chapter stamp; absent for Malay (and for day stamps). */
+  course?: Course;
 }
 
 export interface Settings {
@@ -179,7 +201,7 @@ export interface Settings {
 export interface AppState {
   schemaVersion: 1;
   createdAt: string;
-  profile: { name: string; onboarded: boolean; persisted?: boolean; voice?: 'ms' | 'id' | 'none' };
+  profile: { name: string; onboarded: boolean; persisted?: boolean; voice?: 'ms' | 'id' | 'none'; /** The course (src/core/course.ts); absent means Malay. */ course?: Course };
   settings: Settings;
   srs: Record<string, SrsState>;
   /** Times a card's term has been shown, for fading katakana hints. */

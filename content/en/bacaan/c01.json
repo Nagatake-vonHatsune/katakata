@@ -1,0 +1,367 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 1,
+  "title": {
+    "text": "Hello again!",
+    "meaning": {
+      "ja": "また会いましたね！",
+      "ms": "Helo sekali lagi!"
+    }
+  },
+  "setting": {
+    "en": "Yuki meets a colleague at the lift. They talk for a moment and say goodbye.",
+    "ja": "ユキさんがエレベーターの前で同僚に会い、少し話して別れます。",
+    "ms": "Yuki berjumpa rakan sekerja di hadapan lif. Mereka berbual sebentar lalu berpisah."
+  },
+  "patterns": [
+    "en-c01-f01",
+    "en-c01-f02",
+    "en-c01-f03",
+    "en-c01-f07"
+  ],
+  "pools": {
+    "greet": [
+      {
+        "text": "Good morning",
+        "meaning": {
+          "ja": "おはようございます",
+          "ms": "Selamat pagi"
+        }
+      },
+      {
+        "text": "Good afternoon",
+        "meaning": {
+          "ja": "こんにちは",
+          "ms": "Selamat petang"
+        }
+      },
+      {
+        "text": "Good evening",
+        "meaning": {
+          "ja": "こんばんは",
+          "ms": "Selamat malam"
+        }
+      },
+      {
+        "text": "Hello",
+        "meaning": {
+          "ja": "こんにちは（いつでも）",
+          "ms": "Helo"
+        }
+      }
+    ],
+    "person": [
+      {
+        "text": "Mr Rahman",
+        "meaning": {
+          "ja": "ラーマンさん",
+          "ms": "Encik Rahman"
+        }
+      },
+      {
+        "text": "Ms Aini",
+        "meaning": {
+          "ja": "アイニさん",
+          "ms": "Cik Aini"
+        }
+      },
+      {
+        "text": "Ms Lim",
+        "meaning": {
+          "ja": "リムさん",
+          "ms": "Cik Lim"
+        }
+      },
+      {
+        "text": "Mr Kumar",
+        "meaning": {
+          "ja": "クマールさん",
+          "ms": "Encik Kumar"
+        }
+      },
+      {
+        "text": "Ms Devi",
+        "meaning": {
+          "ja": "デヴィさん",
+          "ms": "Cik Devi"
+        }
+      }
+    ],
+    "state": [
+      {
+        "text": "fine",
+        "meaning": {
+          "ja": "元気",
+          "ms": "sihat"
+        }
+      },
+      {
+        "text": "very well",
+        "meaning": {
+          "ja": "とても元気",
+          "ms": "sangat sihat"
+        }
+      },
+      {
+        "text": "a bit tired",
+        "meaning": {
+          "ja": "少し疲れ気味",
+          "ms": "penat sedikit"
+        }
+      },
+      {
+        "text": "a bit busy",
+        "meaning": {
+          "ja": "少し忙しい状態",
+          "ms": "sibuk sedikit"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "tomorrow",
+        "meaning": {
+          "ja": "明日",
+          "ms": "esok"
+        }
+      },
+      {
+        "text": "later",
+        "meaning": {
+          "ja": "後で",
+          "ms": "nanti"
+        }
+      },
+      {
+        "text": "next week",
+        "meaning": {
+          "ja": "来週",
+          "ms": "minggu depan"
+        }
+      },
+      {
+        "text": "soon",
+        "meaning": {
+          "ja": "近いうちに",
+          "ms": "tidak lama lagi"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Yuki",
+      "text": "{greet}, {person}.",
+      "meaning": {
+        "ja": "{greet}、{person}。",
+        "ms": "{greet}, {person}."
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "{greet}, Yuki. Nice to see you! How are you today?",
+      "meaning": {
+        "ja": "{greet}、ユキさん。会えてうれしいです！今日の調子はどうですか。",
+        "ms": "{greet}, Yuki. Gembira berjumpa anda! Apa khabar hari ini?"
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "I'm {state} today. And you?",
+      "meaning": {
+        "ja": "今日は{state}です。あなたは？",
+        "ms": "Saya {state} hari ini. Anda pula?"
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "I'm fine, thank you. Oh, sorry, I have to go now.",
+      "meaning": {
+        "ja": "元気です、ありがとう。あ、すみません、もう行かないと。",
+        "ms": "Saya sihat, terima kasih. Oh, maaf, saya perlu pergi sekarang."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "OK. See you {when}, {person}!",
+      "meaning": {
+        "ja": "わかりました。{person}、また{when}！",
+        "ms": "Okey. Jumpa {when}, {person}!"
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "Yes, see you {when}. Take care!",
+      "meaning": {
+        "ja": "はい、また{when}。気をつけて！",
+        "ms": "Ya, jumpa {when}. Jaga diri!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "greet",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How do they greet each other?",
+          "ja": "二人はどのあいさつを使いますか。",
+          "ms": "Apakah ucapan yang mereka gunakan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "person",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does Yuki meet?",
+          "ja": "ユキさんはだれに会いますか。",
+          "ms": "Siapakah yang Yuki jumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "state",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How is Yuki today?",
+          "ja": "ユキさんの今日の調子はどうですか。",
+          "ms": "Bagaimanakah keadaan Yuki hari ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will they meet again?",
+          "ja": "次はいつ会いますか。",
+          "ms": "Bilakah mereka akan berjumpa lagi?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "person",
+      "q": {
+        "text": "Yuki: “{greet}, {person}.”",
+        "meaning": {
+          "en": "Yuki says “{greet}” to {person}.",
+          "ja": "ユキさんは{person}に「{greet}」と言います。",
+          "ms": "Yuki berkata “{greet}” kepada {person}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "state",
+      "q": {
+        "text": "Yuki: “I'm {state} today.”",
+        "meaning": {
+          "en": "Yuki is {state} today.",
+          "ja": "ユキさんは今日、{state}です。",
+          "ms": "Yuki {state} hari ini."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "when",
+      "q": {
+        "text": "Yuki: “See you {when}!”",
+        "meaning": {
+          "en": "They will meet {when}.",
+          "ja": "二人は{when}また会います。",
+          "ms": "Mereka akan berjumpa {when}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do they stop talking?",
+          "ja": "なぜ会話が終わりますか。",
+          "ms": "Mengapakah perbualan mereka tamat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Sorry, I have to go now.",
+          "meaning": {
+            "en": "The colleague must leave.",
+            "ja": "同僚が行かなければならないから。",
+            "ms": "Rakan sekerja itu perlu pergi."
+          }
+        },
+        {
+          "text": "I'm very tired.",
+          "meaning": {
+            "en": "The colleague is very tired.",
+            "ja": "同僚がとても疲れているから。",
+            "ms": "Rakan sekerja itu sangat penat."
+          }
+        },
+        {
+          "text": "Nice to meet you.",
+          "meaning": {
+            "en": "They meet for the first time.",
+            "ja": "初対面だから。",
+            "ms": "Mereka baru berkenalan."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is this the first time they meet? Which words show it?",
+          "ja": "二人は初対面ですか。どの言葉でわかりますか。",
+          "ms": "Adakah ini kali pertama mereka berjumpa? Perkataan manakah yang menunjukkannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Nice to meet you.",
+          "meaning": {
+            "en": "Yes: the colleague says “Nice to meet you”.",
+            "ja": "はい。“Nice to meet you” と言っています。",
+            "ms": "Ya: “Nice to meet you”."
+          }
+        },
+        {
+          "text": "Nice to see you!",
+          "meaning": {
+            "en": "No: the colleague says “Nice to see you”.",
+            "ja": "いいえ。“Nice to see you” と言っています。",
+            "ms": "Tidak: “Nice to see you”."
+          }
+        },
+        {
+          "text": "Welcome!",
+          "meaning": {
+            "en": "Yes: the colleague says “Welcome”.",
+            "ja": "はい。“Welcome” と言っています。",
+            "ms": "Ya: “Welcome”."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

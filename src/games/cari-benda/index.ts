@@ -1,5 +1,6 @@
 // Cari Benda: a drawn scene; hear a word, tap the object (L1, input).
 import { content } from '../../core/content';
+import { course } from '../../core/course';
 import { t } from '../../core/i18n';
 import { cariCards, type Step } from '../../core/session';
 import { state } from '../../core/state';
@@ -35,7 +36,7 @@ function run(step: CariStep, ctx: GameContext): Promise<StepResult> {
   return new Promise((resolve) => {
     let done = false;
     const answer = h('div', { class: 'answer', 'aria-live': 'polite' });
-    const word = h('div', { class: 'cari-word' + (noVoice ? '' : ' hidden'), lang: 'ms' }, target.term);
+    const word = h('div', { class: 'cari-word' + (noVoice ? '' : ' hidden'), lang: course }, target.term);
     const board = h('div', { class: `cari-board world-${scene.world.id}`, role: 'group', 'aria-label': scene.title.ms });
     const finish = (correct: boolean, chosen?: HTMLElement, pick?: string) => {
       if (done) return;

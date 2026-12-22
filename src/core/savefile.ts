@@ -3,6 +3,7 @@ import { emptyRecords, mergeRecords } from './score';
 import { migrate } from './state';
 import { mergeMistakes } from './mistakes';
 import { mergeReview } from './review';
+import { stampCourse } from './course';
 import type { AppState, SrsState } from './types';
 
 export const SAVEFILE_KIND = 'katakata-savefile';
@@ -146,13 +147,13 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     const other = incoming.questions.find((x) => x.id === q.id);
     return other ? { ...q, answered: q.answered || other.answered } : q;
   });
-  // A day stamp is one per date. A chapter stamp (ready, dialogue, chapter, ⚡ stretch) is one per kind and chapter: the
+  // A day stamp is one per date. A chapter stamp (ready, dialogue, chapter, ⚡ stretch) is one per kind, course and chapter: the
   // earliest date wins, so two copies that reached the same checkpoint on different days merge into one stamp.
   const stamps = byId(local.stamps, incoming.stamps)
     .slice()
     .sort((a, b) => a.date.localeCompare(b.date))
     .filter((s, i, all) =>
-      all.findIndex((x) => x.kind === s.kind && (s.kind === 'day' ? x.date === s.date : x.chapter === s.chapter)) === i,
+      all.findIndex((x) => x.kind === s.kind && (s.kind === 'day' ? x.date === s.date : x.chapter === s.chapter && stampCourse(x) === stampCourse(s))) === i,
     );
   return {
     ...local,
