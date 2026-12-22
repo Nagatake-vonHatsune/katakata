@@ -60,10 +60,12 @@ const imbuhan = (part: string): LessonStep => ({ kind: 'route', route: `lanjut/i
 /**
  * The drill stage of each chapter. Its trainers follow the drill links of the chapter's Guru file (content/guru/ms/cNN.json) and
  * the Jangan Silap steps that open at that chapter; chapters whose Guru file links no trainer take the Lanjutan Imbuhan part
- * that matches their affix (9 di-, 10 ber-, 11 meN-, 12 -kan and -i, 16 ter-). Chapters with none of these (1, 13, 17) fall back
- * to the chapter's own ⚡ frames and Laju! in `lessonPlan`. tests/unit/lesson.test.ts checks every route and source here.
+ * that matches their affix (9 di-, 10 ber-, 11 meN-, 12 -kan and -i, 16 ter-). Chapters 1, 13 and 17, whose Guru files link no
+ * trainer, take the Jangan Silap packs made for them (Salam & Sapaan, Boleh Perlu Patut, Cakap & Tulis). A chapter with no drill
+ * falls back to its own ⚡ frames and Laju! in `lessonPlan`. tests/unit/lesson.test.ts checks every route and source here.
  */
 export const DRILLS: Record<number, LessonStep[]> = {
+  1: [silap('salam', 'a'), silap('salam', 'b'), silap('salam', 'c')],
   2: [silap('ganti', 'b'), silap('susunan', 'a')],
   3: [...trainer(nombor('nombor'), 'nombor'), ...trainer(nombor('wang'), 'nombor', false), silap('tidak', 'a')],
   4: [...trainer(kala('sudah'), 'kala'), ...trainer(kala('kali'), 'kala', false)],
@@ -75,9 +77,11 @@ export const DRILLS: Record<number, LessonStep[]> = {
   10: [...trainer(kala('kali', 2), 'kala', false), imbuhan('ber')],
   11: [...trainer(kala('akan', 2), 'kala', false), imbuhan('meN')],
   12: [imbuhan('kan'), imbuhan('i')],
+  13: [silap('modal', 'a'), silap('modal', 'b')],
   14: [...trainer(sambung('sebab', 2), 'sambung'), ...trainer(sambung('kalau', 2), 'sambung', false)],
   15: [...trainer(sifat('yang', 2), 'sifat'), ...trainer(sifat('susunan', 2), 'sifat', false)],
   16: [...trainer(banding('ter', 2), 'banding'), imbuhan('ter')],
+  17: [silap('cakap', 'a'), silap('cakap', 'b')],
   18: [...trainer(kala('sudah', 2), 'kala', false), ...trainer(sambung('sebab', 2), 'sambung', false), ...trainer(banding('ter', 2), 'banding', false)],
 };
 

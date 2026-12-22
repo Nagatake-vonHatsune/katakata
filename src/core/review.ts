@@ -6,8 +6,9 @@
 // things here:
 //   1. the round shows the fix at once (each trainer view already does) and, a few questions later, asks a DIFFERENT question
 //      of the same concept (followUp), never the same sentence again;
-//   2. the concept is noted in state.review with the missed item IDs; it stays there until the learner gets REVIEW_NEEDED
-//      questions of that concept right that are not the ones they missed;
+//   2. the concept is noted in state.review with the missed item IDs; once the learner gets REVIEW_NEEDED questions of that
+//      concept right that are not the ones they missed, it is fixed and comes back for spaced checks (SPACING_DAYS: 2, 6
+//      and 14 days later, one fresh question each); it leaves the list after the last check, and a miss starts it over;
 //   3. later rounds of that concept steer away from the missed sentences (reviewRound), so a review never re-asks the
 //      question to be memorised, only the idea behind it.
 // Class runs (teacher mode) play on a copy of the learner, so nothing here reaches the learner from a class (AGENTS rule 9).
@@ -17,8 +18,15 @@ import { logMistake } from './mistakes';
 import { state, update } from './state';
 import type { AppState, ConceptReview, MistakeEntry, MistakeGame } from './types';
 
-/** Right answers on other questions of a missed concept before it leaves the review list. */
+/** Right answers on other questions of a missed concept before it counts as fixed. */
 export const REVIEW_NEEDED = 2;
+/**
+ * Spaced review (Sam, 22 Dec 2026: «so what students missed comes back days later»): a fixed concept comes back after these
+ * many days, one fresh question each time; a right answer moves it to the next gap, a miss starts it over. After the last
+ * check it leaves the list. Right answers before a check is due do not count (the gap is the point).
+ */
+export const SPACING_DAYS = [2, 6, 14];
+const DAY = 86_400_000;
 /** Missed item IDs kept per concept (the newest), to steer later rounds away from them. */
 export const REVIEW_KEEP = 8;
 /** A missed question weighs more than a repeat of the last run (FRESH_KEEP) in reviewRound. */
@@ -54,6 +62,7 @@ export function noteMiss(s: AppState, itemId: string, game: MistakeGame, date = 
   const c = conceptOf(itemId);
   const r: Record<string, ConceptReview> = (s.review ??= {});
   const was = r[c];
+  // A miss starts the concept over, whatever spaced check it had reached.
   r[c] = {
     game,
     need: REVIEW_NEEDED,
@@ -63,19 +72,33 @@ export function noteMiss(s: AppState, itemId: string, game: MistakeGame, date = 
   };
 }
 
+/** True when a concept can be practised now: being fixed, or its spaced check has come round. */
+export function isDue(r: ConceptReview, now = Date.now()): boolean {
+  return !r.due || Date.parse(r.due) <= now;
+}
+
 /**
- * Note a right answer: it counts towards clearing its concept only when the question is not one the learner missed (a fresh
- * question on the same idea). Returns true when the concept leaves the review list.
+ * Note a right answer: it counts only when the question is not one the learner missed (a fresh question on the same idea) and
+ * the concept is due. When the concept is fixed it is scheduled for its first spaced check; a passed check schedules the next;
+ * after the last one the concept leaves the review list (returns true).
  */
-export function noteRight(s: AppState, itemId: string): boolean {
+export function noteRight(s: AppState, itemId: string, now = Date.now()): boolean {
   const c = conceptOf(itemId);
   const r = s.review?.[c];
-  if (!r || r.missed.includes(itemId)) return false;
+  if (!r || r.missed.includes(itemId) || !isDue(r, now)) return false;
   r.need -= 1;
   if (r.need > 0) return false;
-  delete s.review![c];
-  if (!Object.keys(s.review!).length) delete s.review;
-  return true;
+  const step = (r.step ?? 0) + 1;
+  if (step > SPACING_DAYS.length) {
+    delete s.review![c];
+    if (!Object.keys(s.review!).length) delete s.review;
+    return true;
+  }
+  r.step = step;
+  r.need = 1;
+  r.due = new Date(now + SPACING_DAYS[step - 1] * DAY).toISOString();
+  r.at = new Date(now).toISOString();
+  return false;
 }
 
 /**
@@ -91,11 +114,25 @@ export function recordAnswer(ok: boolean, e: Omit<MistakeEntry, 'date'>): void {
   }
 }
 
-/** The concepts waiting for review, most recent miss first. */
-export function dueConcepts(s: AppState = state): Array<ConceptReview & { concept: string }> {
+/** The concepts to practise now (being fixed, or a spaced check due), most recent miss first. */
+export function dueConcepts(s: AppState = state, now = Date.now()): Array<ConceptReview & { concept: string }> {
   return Object.entries(s.review ?? {})
+    .filter(([, r]) => isDue(r, now))
     .map(([concept, r]) => ({ concept, ...r }))
     .sort((a, b) => b.last.localeCompare(a.last));
+}
+
+/** The concepts whose next spaced check is still ahead, soonest first. */
+export function upcomingConcepts(s: AppState = state, now = Date.now()): Array<ConceptReview & { concept: string; due: string }> {
+  return Object.entries(s.review ?? {})
+    .filter(([, r]) => !isDue(r, now))
+    .map(([concept, r]) => ({ concept, ...r, due: r.due! }))
+    .sort((a, b) => a.due.localeCompare(b.due));
+}
+
+/** Whole days until an ISO time (at least 1 for anything still ahead). */
+export function daysUntil(iso: string, now = Date.now()): number {
+  return Math.max(1, Math.ceil((Date.parse(iso) - now) / DAY));
 }
 
 /** Concepts waiting for review whose ID starts with a prefix ("kala:ms:", "banding:ms2:" …). */
@@ -181,6 +218,7 @@ export function followUp<Q extends object>(qs: Q[], index: number, make: () => Q
 export function mergeReview(a?: Record<string, ConceptReview>, b?: Record<string, ConceptReview>): Record<string, ConceptReview> | undefined {
   if (!a && !b) return undefined;
   const out: Record<string, ConceptReview> = { ...(a ?? {}) };
-  for (const [c, r] of Object.entries(b ?? {})) if (!out[c] || r.last > out[c].last) out[c] = r;
+  const when = (r: ConceptReview) => (r.at && r.at > r.last ? r.at : r.last);
+  for (const [c, r] of Object.entries(b ?? {})) if (!out[c] || when(r) > when(out[c])) out[c] = r;
   return Object.keys(out).length ? out : undefined;
 }

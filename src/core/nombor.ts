@@ -702,7 +702,8 @@ export function fractionQuestion(rng: Rng, dir: Question['dir']): Question {
     const r = decimalReading(v);
     if (dir === 'pick') {
       const [w, f] = v.split('.');
-      const wrong = [`${w}${f}`, `${f}.${w}`, `${Number(w) + 1}.${f}`, ...(f.length === 1 ? [`${w}.0${f}`] : [])];
+      // A fallback last (only used when one above repeats the value, as «14.14» turned round is itself): the whole part + 2.
+      const wrong = [`${w}${f}`, `${f}.${w}`, `${Number(w) + 1}.${f}`, ...(f.length === 1 ? [`${w}.0${f}`] : []), `${Number(w) + 2}.${f}`];
       return pickQ('pecahan', rng, { kind: 'decimal', value: v }, r, wrong.filter((x) => x !== v).map((x) => (x.includes('.') ? { kind: 'decimal', value: x } : { kind: 'number', n: Number(x) })));
     }
     return readQ('pecahan', rng, { kind: 'decimal', value: v }, r, decimalDistractors(v, rng));

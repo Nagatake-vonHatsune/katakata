@@ -45,8 +45,12 @@ describe('lesson plans', () => {
     expect(lessonPlan(5)!.stages[0].steps[0]).toMatchObject({ kind: 'class', src: { kind: 'chapter', chapter: 4 }, activity: 'laju' });
     expect(lessonPlan(4)!.stages.find((s) => s.id === 'drill')!.steps.some((s) => s.kind === 'class' && s.src.kind === 'kala')).toBe(true);
     expect(lessonPlan(6)!.stages.find((s) => s.id === 'drill')!.steps.some((s) => s.kind === 'class' && s.src.kind === 'banding')).toBe(true);
-    // Chapters with no trainer of their own fall back to their ⚡ frames.
-    for (const n of [1, 13, 17]) expect(lessonPlan(n)!.stages.find((s) => s.id === 'drill')!.steps[0]).toMatchObject({ activity: 'xframes' });
+    // Chapters 1, 13 and 17 (no trainer link in Guru) drill the Jangan Silap packs made for them.
+    for (const [n, pack] of [[1, 'salam'], [13, 'modal'], [17, 'cakap']] as const) {
+      const drill = lessonPlan(n)!.stages.find((s) => s.id === 'drill')!.steps;
+      expect(drill.length, `chapter ${n}`).toBeGreaterThan(1);
+      for (const step of drill) expect(step, `chapter ${n}`).toMatchObject({ kind: 'route', route: expect.stringMatching(new RegExp(`^silap/ms/${pack}/`)) });
+    }
   });
   it('every practice-screen step names a screen that exists: Bacaan, Guru, a Jangan Silap step, an Imbuhan part', () => {
     const main = read('src/main.ts');

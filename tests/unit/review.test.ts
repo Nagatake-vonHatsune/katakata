@@ -2,7 +2,9 @@ import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { defaultState, migrate } from '../../src/core/state';
 import { forgetRecent, freshRound, recentRuns } from '../../src/core/fresh';
-import { conceptOf, followUp, isConceptItem, isFollowUp, mergeReview, noteMiss, noteRight, REVIEW_NEEDED } from '../../src/core/review';
+import { conceptOf, daysUntil, dueConcepts, followUp, isConceptItem, isFollowUp, mergeReview, noteMiss, noteRight, REVIEW_NEEDED, SPACING_DAYS, upcomingConcepts } from '../../src/core/review';
+
+const DAY = 86_400_000;
 import { conceptLabel, conceptRoute } from '../../src/views/semak';
 import { round as kalaRound, kalaItem } from '../../src/core/kala';
 import { round2 as sifatRound2 } from '../../src/core/sifat';
@@ -35,21 +37,53 @@ describe('concept review: concepts', () => {
 });
 
 describe('concept review: misses and clearing', () => {
-  it('a miss waits until REVIEW_NEEDED right answers on OTHER questions of the concept', () => {
+  it('a miss waits until REVIEW_NEEDED right answers on OTHER questions of the concept, then comes back on spaced days', () => {
     const s = defaultState();
+    const T0 = Date.parse('2026-12-22T01:00:00Z');
     expect(s.review).toBeUndefined();
     noteMiss(s, 'kala:ms:sudah:Saya sudah makan.', 'kala');
     expect(s.review!['kala:ms:sudah']).toMatchObject({ need: REVIEW_NEEDED, misses: 1, missed: ['kala:ms:sudah:Saya sudah makan.'] });
     // the same question right again does not count: that is memorising, not the idea
-    expect(noteRight(s, 'kala:ms:sudah:Saya sudah makan.')).toBe(false);
+    expect(noteRight(s, 'kala:ms:sudah:Saya sudah makan.', T0)).toBe(false);
     expect(s.review!['kala:ms:sudah'].need).toBe(REVIEW_NEEDED);
     // another concept does not count either
-    expect(noteRight(s, 'kala:ms:akan:Saya akan makan.')).toBe(false);
-    for (let k = 1; k < REVIEW_NEEDED; k++) expect(noteRight(s, `kala:ms:sudah:Dia sudah minum ${k}.`)).toBe(false);
-    expect(noteRight(s, 'kala:ms:sudah:Kami sudah tidur.')).toBe(true);
+    expect(noteRight(s, 'kala:ms:akan:Saya akan makan.', T0)).toBe(false);
+    for (let k = 1; k <= REVIEW_NEEDED; k++) expect(noteRight(s, `kala:ms:sudah:Dia sudah minum ${k}.`, T0)).toBe(false);
+    // fixed: the first spaced check is SPACING_DAYS[0] days away, and the concept is not due until then
+    const r = s.review!['kala:ms:sudah'];
+    expect(r).toMatchObject({ step: 1, need: 1, due: new Date(T0 + SPACING_DAYS[0] * DAY).toISOString() });
+    expect(dueConcepts(s, T0)).toEqual([]);
+    expect(upcomingConcepts(s, T0).map((c) => c.concept)).toEqual(['kala:ms:sudah']);
+    expect(daysUntil(r.due!, T0)).toBe(SPACING_DAYS[0]);
+    // a right answer before the check is due does not count
+    expect(noteRight(s, 'kala:ms:sudah:Kami sudah tidur.', T0 + DAY)).toBe(false);
+    expect(s.review!['kala:ms:sudah'].step).toBe(1);
+    // each check passed moves it to the next gap; after the last one it leaves the list
+    let now = T0;
+    for (let k = 0; k < SPACING_DAYS.length; k++) {
+      now += SPACING_DAYS[k] * DAY;
+      expect(dueConcepts(s, now).map((c) => c.concept)).toEqual(['kala:ms:sudah']);
+      const left = noteRight(s, `kala:ms:sudah:Check ${k}.`, now);
+      expect(left).toBe(k === SPACING_DAYS.length - 1);
+      if (!left) expect(s.review!['kala:ms:sudah']).toMatchObject({ step: k + 2, due: new Date(now + SPACING_DAYS[k + 1] * DAY).toISOString() });
+    }
     // the last concept cleared removes the field, so the state looks as it did before
     expect(s.review).toBeUndefined();
     expect(JSON.stringify(s)).toBe(JSON.stringify({ ...defaultState(), createdAt: s.createdAt }));
+  });
+
+  it('a miss during the spaced checks starts the concept over', () => {
+    const s = defaultState();
+    const T0 = Date.parse('2026-12-22T01:00:00Z');
+    noteMiss(s, 'banding:ms:lebih:A', 'banding', '2026-12-22T01:00:00Z');
+    for (let k = 0; k < REVIEW_NEEDED; k++) noteRight(s, `banding:ms:lebih:R${k}`, T0);
+    expect(s.review!['banding:ms:lebih'].step).toBe(1);
+    noteMiss(s, 'banding:ms:lebih:B', 'banding', '2026-12-24T02:00:00Z');
+    const r = s.review!['banding:ms:lebih'];
+    expect(r).toMatchObject({ need: REVIEW_NEEDED, misses: 2, missed: ['banding:ms:lebih:A', 'banding:ms:lebih:B'] });
+    expect(r.step).toBeUndefined();
+    expect(r.due).toBeUndefined();
+    expect(dueConcepts(s, T0).map((c) => c.concept)).toEqual(['banding:ms:lebih']);
   });
 
   it('a second miss resets the count and keeps both missed questions', () => {
@@ -125,5 +159,18 @@ describe('concept review: the follow-up question', () => {
     const make = () => kalaRound('akan', Math.random, 8);
     const qs = make();
     expect(followUp(qs, qs.length - 1, make, { idOf: (q) => q.reading.text })).toBeNull();
+  });
+});
+
+describe('spaced review: savefile merge', () => {
+  it('the later change wins, a passed spaced check as much as a miss', () => {
+    const a = defaultState();
+    const b = defaultState();
+    noteMiss(a, 'kala:ms:sudah:A', 'kala', '2026-12-22T01:00:00Z');
+    noteMiss(b, 'kala:ms:sudah:A', 'kala', '2026-12-22T01:00:00Z');
+    const T = Date.parse('2026-12-22T05:00:00Z');
+    for (let k = 0; k < REVIEW_NEEDED; k++) noteRight(b, `kala:ms:sudah:R${k}`, T);
+    expect(mergeReview(a.review, b.review)!['kala:ms:sudah'].step).toBe(1);
+    expect(mergeReview(b.review, a.review)!['kala:ms:sudah'].step).toBe(1);
   });
 });

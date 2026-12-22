@@ -1,9 +1,10 @@
 // End-to-end: Jangan Silap! (the Malay trouble-spot trainers, #/silap/ms). Covers: the 🛟 tile on Home, a chapter 1 learner sees
-// every pack locked; a chapter 2 learner has Ganti Nama, Susunan Kata, Yang & -nya A, Ada A and Di A open and the rest locked; a
-// chapter 5 learner has six packs open (Penjodoh Bilangan and Kata Ganda open at chapter 8); a chapter 9 learner plays all
-// twenty-seven steps once (teaching card with its notes and slips, five questions in the step's directions: read, gap, build,
+// Salam & Sapaan open and every other pack locked; a chapter 2 learner has Salam & Sapaan, Ganti Nama, Susunan Kata, Yang & -nya A,
+// Ada A and Di A open and the rest locked; a chapter 5 learner has seven packs open (Penjodoh Bilangan and Kata Ganda open at
+// chapter 8, Boleh Perlu Patut at 13, Cakap & Tulis at 17); a chapter 9 learner has nine; a chapter 17 learner plays all
+// thirty-four steps once (teaching card with its notes and slips, five questions in the step's directions: read, gap, build,
 // fix, answered right; the summary), one wrong answer per pack shows its slip note, a repeat run of a step shares no sentence
-// with the run before, the Sedia Kelas buttons at chapters 2, 3, 5, 8 and 9 (none at chapter 4), the links between Di & di- D
+// with the run before, the Sedia Kelas buttons at chapters 1, 2, 3, 5, 8, 9, 13 and 17 (none at chapter 4), the links between Di & di- D
 // and Imbuhan › di-, the Japanese and Malay interfaces, a first-run deep link, and that nothing is written to the learner's record. Phone-size
 // screenshots in light and dark go to docs/silap/ (or SILAP_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/silap.cjs
@@ -66,6 +67,7 @@ const readState = (page) =>
   );
 
 const STEPS = {
+  salam: ['a', 'b', 'c'],
   ganti: ['a', 'b', 'c', 'd'],
   susunan: ['a', 'b', 'c'],
   tidak: ['a', 'b', 'c'],
@@ -74,8 +76,10 @@ const STEPS = {
   bilangan: ['a', 'b', 'c'],
   di: ['a', 'b', 'c', 'd'],
   ganda: ['a', 'b', 'c'],
+  modal: ['a', 'b'],
+  cakap: ['a', 'b'],
 };
-const OPEN_AT_2 = { ganti: ['a', 'b', 'c', 'd'], susunan: ['a', 'b'], tidak: [], yang: ['a'], ada: ['a'], bilangan: [], di: ['a'], ganda: [] };
+const OPEN_AT_2 = { salam: ['a', 'b', 'c'], ganti: ['a', 'b', 'c', 'd'], susunan: ['a', 'b'], tidak: [], yang: ['a'], ada: ['a'], bilangan: [], di: ['a'], ganda: [], modal: [], cakap: [] };
 
 /** Answers the question on screen, right unless `wrong`; returns the direction. */
 async function answer(page, wrong = false) {
@@ -114,7 +118,7 @@ async function answer(page, wrong = false) {
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   const shot = (name, p = page) => p.screenshot({ path: path.join(OUT, name + '.png') });
 
-  // A chapter 1 learner: the 🛟 tile on Home; every pack locked.
+  // A chapter 1 learner: the 🛟 tile on Home; Salam & Sapaan open, every other pack locked.
   await seed(page, freshState('en'));
   await page.goto(BASE + '#/');
   const tile = page.locator('button.mode', { hasText: 'Jangan Silap!' });
@@ -122,8 +126,9 @@ async function answer(page, wrong = false) {
   await tile.click();
   await page.waitForSelector('.silap-pack-item');
   assert(page.url().endsWith('#/silap/ms'), 'the tile opens #/silap/ms');
-  assert((await page.locator('.silap-pack-item').count()) === 8, 'the hub lists eight packs');
-  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 0, 'a chapter 1 learner has every pack locked');
+  assert((await page.locator('.silap-pack-item').count()) === 11, 'the hub lists eleven packs');
+  const open1 = await page.locator('.silap-pack-item:not([disabled])').evaluateAll((els) => els.map((e) => e.getAttribute('data-pack')));
+  assert(open1.join(',') === 'salam', `a chapter 1 learner has only Salam & Sapaan open (${open1.join(', ')})`);
 
   // A chapter 2 learner: which packs and steps open.
   await seed(page, learnerAt(2, 'en'));
@@ -142,29 +147,36 @@ async function answer(page, wrong = false) {
   }
   await shot('01-hub-ch2');
 
-  // A chapter 5 learner: Penjodoh Bilangan and Kata Ganda (chapter 8) still locked, Di & di- open with its step A only.
+  // A chapter 5 learner: Penjodoh Bilangan and Kata Ganda (chapter 8), Boleh Perlu Patut (13) and Cakap & Tulis (17) still
+  // locked, Di & di- open with its step A only.
   await seed(page, learnerAt(5, 'en'));
   await page.goto(BASE + '#/silap/ms');
   await page.waitForSelector('.silap-pack-item');
-  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 6, 'chapter 5: six packs open');
+  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 7, 'chapter 5: seven packs open');
   await shot('02-hub-ch5');
   await page.goto(BASE + '#/silap/ms/di');
   await page.waitForSelector('.silap-step-item');
   assert((await page.locator('.silap-step-item:not([disabled])').count()) === 1, 'chapter 5: Di & di- has step A open');
 
-  // A chapter 9 learner plays every step once; one wrong answer per pack shows its slip note.
+  // A chapter 9 learner: nine packs open (Boleh Perlu Patut and Cakap & Tulis still locked).
+  await seed(page, learnerAt(9, 'en'));
+  await page.goto(BASE + '#/silap/ms');
+  await page.waitForSelector('.silap-pack-item');
+  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 9, 'chapter 9: nine packs open');
+
+  // A chapter 17 learner plays every step once; one wrong answer per pack shows its slip note.
   const before = await (async () => {
-    await seed(page, learnerAt(9, 'en'));
+    await seed(page, learnerAt(17, 'en'));
     return readState(page);
   })();
   await page.goto(BASE + '#/silap/ms');
   await page.waitForSelector('.silap-pack-item');
-  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 8, 'chapter 9: all eight packs open');
+  assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 11, 'chapter 17: all eleven packs open');
   const shotDirs = new Set();
   for (const [p, ids] of Object.entries(STEPS)) {
     await page.goto(BASE + `#/silap/ms/${p}`);
     await page.waitForSelector('.silap-step-item');
-    assert((await page.locator('.silap-step-item:not([disabled])').count()) === ids.length, `chapter 9: ${p} has all ${ids.length} steps open`);
+    assert((await page.locator('.silap-step-item:not([disabled])').count()) === ids.length, `chapter 17: ${p} has all ${ids.length} steps open`);
     if (p === 'ganti') await shot('03-pack-ganti');
     let wrongDone = false;
     for (const id of ids) {
@@ -218,9 +230,10 @@ async function answer(page, wrong = false) {
   const after = await readState(page);
   assert(JSON.stringify(after.srs) === JSON.stringify(before.srs) && JSON.stringify(after.mistakes ?? []) === JSON.stringify(before.mistakes ?? []), 'practice only: the review schedule and the mistake log are unchanged');
 
-  // Sedia Kelas buttons: chapter 2 → the hub, chapter 3 → Tidak & Bukan, chapter 5 → Ada, Adalah & Ialah, chapter 8 → Penjodoh
-  // Bilangan, chapter 9 → Di & di-; none on chapter 4.
-  for (const [ch, route] of [[2, '#/silap/ms'], [3, '#/silap/ms/tidak'], [5, '#/silap/ms/ada'], [8, '#/silap/ms/bilangan'], [9, '#/silap/ms/di']]) {
+  // Sedia Kelas buttons: chapter 1 → Salam & Sapaan, chapter 2 → the hub, chapter 3 → Tidak & Bukan, chapter 5 → Ada, Adalah &
+  // Ialah, chapter 8 → Penjodoh Bilangan, chapter 9 → Di & di-, chapter 13 → Boleh Perlu Patut, chapter 17 → Cakap & Tulis; none on
+  // chapter 4.
+  for (const [ch, route] of [[1, '#/silap/ms/salam'], [2, '#/silap/ms'], [3, '#/silap/ms/tidak'], [5, '#/silap/ms/ada'], [8, '#/silap/ms/bilangan'], [9, '#/silap/ms/di'], [13, '#/silap/ms/modal'], [17, '#/silap/ms/cakap']]) {
     await page.goto(BASE + `#/sedia/${ch}`);
     await page.waitForSelector('.silap-drill-btn');
     await page.locator('.silap-drill-btn').click();
@@ -236,6 +249,7 @@ async function answer(page, wrong = false) {
   await page.waitForSelector('.silap-more');
   assert((await page.locator('.silap-more').getAttribute('href')) === '#/sifat/ms/yang', 'yang C links to Warna & Saiz «yang»');
   // Di & di- D and Lanjutan › Imbuhan › di- link to each other, once Lanjutan is open (chapter 17); before that, no link.
+  await seed(page, learnerAt(9, 'en'));
   await page.goto(BASE + '#/silap/ms/di/d');
   await page.waitForSelector('.silap-card');
   assert((await page.locator('.silap-more').count()) === 0, 'before chapter 17: di D has no link into the locked Lanjutan');

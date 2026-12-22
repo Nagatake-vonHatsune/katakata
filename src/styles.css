@@ -3810,3 +3810,21 @@ body[data-class-run] .lesson-chip { display: none; }
 .semak-item .semak-go {
   flex: none;
 }
+
+/* Ujian (src/views/ujian.ts): the countdown and the results by idea. */
+.ujian-clock {
+  font-variant-numeric: tabular-nums;
+}
+.ujian-by-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.ujian-by-row[data-weak='true'] b {
+  color: var(--warn);
+}
+.ujian-miss {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
