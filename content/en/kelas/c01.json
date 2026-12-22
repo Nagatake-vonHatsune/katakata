@@ -1,0 +1,1383 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c01",
+  "chapter": 1,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Hello and goodbye",
+    "ja": "あいさつと別れのことば",
+    "ms": "Salam dan selamat tinggal"
+  },
+  "can": {
+    "en": "Greet people at any time of day, ask how they are, and say goodbye politely.",
+    "ja": "一日のどの時間でもあいさつし、調子をたずね、ていねいに別れることができます。",
+    "ms": "Menyapa orang pada bila-bila masa, bertanya khabar dan meminta diri dengan sopan."
+  },
+  "cards": [
+    {
+      "id": "en-c01-001",
+      "text": "hello",
+      "pos": "interjection",
+      "meaning": {
+        "en": "A greeting for any time of day.",
+        "ja": "こんにちは（いつでも使えるあいさつ）",
+        "ms": "helo"
+      },
+      "note": {
+        "en": "You can also say it when you answer the phone.",
+        "ja": "電話に出るとき（もしもし）にも使えます。朝でも夜でも使えます。",
+        "ms": "Boleh juga digunakan semasa menjawab telefon."
+      }
+    },
+    {
+      "id": "en-c01-002",
+      "text": "hi",
+      "pos": "interjection",
+      "meaning": {
+        "en": "A casual “hello”, for friends and colleagues.",
+        "ja": "やあ・どうも（親しい人に）",
+        "ms": "hai"
+      },
+      "note": {
+        "en": "Fine with colleagues. With a customer you have just met, “Hello” or “Good morning” is safer.",
+        "ja": "同僚には問題ありません。初対面のお客様には “Hello” や “Good morning” が無難です。",
+        "ms": "Sesuai dengan rakan sekerja. Dengan pelanggan yang baru dikenali, “Hello” atau “Good morning” lebih selamat."
+      }
+    },
+    {
+      "id": "en-c01-003",
+      "text": "good",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nice; of a high standard.",
+        "ja": "良い",
+        "ms": "baik, bagus"
+      }
+    },
+    {
+      "id": "en-c01-004",
+      "text": "morning",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of the day before 12 noon.",
+        "ja": "朝・午前",
+        "ms": "pagi"
+      }
+    },
+    {
+      "id": "en-c01-005",
+      "text": "afternoon",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time from 12 noon to about 6 p.m.",
+        "ja": "午後",
+        "ms": "tengah hari, petang"
+      }
+    },
+    {
+      "id": "en-c01-006",
+      "text": "evening",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time from about 6 p.m. until you go to bed.",
+        "ja": "夕方・晩（寝る前まで）",
+        "ms": "malam (sebelum tidur)"
+      }
+    },
+    {
+      "id": "en-c01-007",
+      "text": "night",
+      "pos": "noun",
+      "meaning": {
+        "en": "The dark part of the day, when people sleep.",
+        "ja": "夜（眠る時間）",
+        "ms": "malam"
+      }
+    },
+    {
+      "id": "en-c01-008",
+      "text": "Good morning",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A greeting until 12 noon.",
+        "ja": "おはようございます",
+        "ms": "Selamat pagi"
+      },
+      "note": {
+        "en": "At 11.30 it is still “Good morning”.",
+        "ja": "正午まで使えます。午前11時でも “Good morning” です。",
+        "ms": "Gunakan sehingga pukul 12 tengah hari."
+      }
+    },
+    {
+      "id": "en-c01-009",
+      "text": "Good afternoon",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A greeting from 12 noon to about 6 p.m.",
+        "ja": "こんにちは（午後）",
+        "ms": "Selamat tengah hari / Selamat petang"
+      }
+    },
+    {
+      "id": "en-c01-010",
+      "text": "Good evening",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A greeting when you meet someone after about 6 p.m.",
+        "ja": "こんばんは",
+        "ms": "Selamat malam (semasa berjumpa)"
+      },
+      "note": {
+        "en": "You say it when you meet, never when you leave.",
+        "ja": "会ったときのあいさつです。別れるときには使いません。",
+        "ms": "Untuk berjumpa, bukan untuk berpisah. Bahasa Melayu menggunakan “Selamat malam” bagi kedua-duanya."
+      }
+    },
+    {
+      "id": "en-c01-011",
+      "text": "Good night",
+      "pos": "phrase",
+      "meaning": {
+        "en": "What you say when you leave at night, or before you sleep.",
+        "ja": "おやすみなさい・（夜の別れに）さようなら",
+        "ms": "Selamat malam (semasa berpisah)"
+      },
+      "note": {
+        "en": "It means goodbye. When you arrive at a dinner at 8 p.m., say “Good evening”.",
+        "ja": "別れのことばです。夜8時に食事会に着いたときは “Good evening” と言います。",
+        "ms": "Ini ucapan berpisah. Apabila tiba di majlis makan malam pukul 8, sebut “Good evening”."
+      }
+    },
+    {
+      "id": "en-c01-012",
+      "text": "Welcome",
+      "pos": "interjection",
+      "meaning": {
+        "en": "What you say when someone arrives.",
+        "ja": "ようこそ",
+        "ms": "Selamat datang"
+      },
+      "note": {
+        "en": "Not the same as “You're welcome”, the answer to “Thank you”.",
+        "ja": "“You're welcome”（どういたしまして）とは別の表現です。",
+        "ms": "Tidak sama dengan “You're welcome”, iaitu jawapan kepada “Thank you”."
+      }
+    },
+    {
+      "id": "en-c01-013",
+      "text": "how",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks in what way, or in what condition.",
+        "ja": "どう・どのように",
+        "ms": "bagaimana"
+      }
+    },
+    {
+      "id": "en-c01-014",
+      "text": "you",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The person or people you are talking to.",
+        "ja": "あなた・あなたたち",
+        "ms": "anda, awak"
+      },
+      "note": {
+        "en": "The same word for everyone: a friend, a customer or your boss.",
+        "ja": "友人にもお客様にも上司にも使える一語です。名前の代わりに役職で呼ぶ必要はありません。",
+        "ms": "Satu perkataan untuk semua orang: kawan, pelanggan atau bos."
+      }
+    },
+    {
+      "id": "en-c01-015",
+      "text": "How are you?",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A friendly question when you meet someone.",
+        "ja": "お元気ですか",
+        "ms": "Apa khabar?"
+      },
+      "note": {
+        "en": "People expect a short answer, and then the same question back.",
+        "ja": "短く答えて、同じ質問を返すのがふつうです。毎日会う同僚にも使います。",
+        "ms": "Jawab dengan pendek, kemudian tanya semula."
+      }
+    },
+    {
+      "id": "en-c01-016",
+      "text": "I",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The person who is speaking.",
+        "ja": "私",
+        "ms": "saya"
+      },
+      "note": {
+        "en": "Always a capital letter. “I'm” is short for “I am”.",
+        "ja": "いつも大文字で書きます。“I'm” は “I am” の短い形です。",
+        "ms": "Sentiasa ditulis dengan huruf besar. “I'm” ialah bentuk pendek “I am”."
+      },
+      "forms": [
+        "I'm"
+      ]
+    },
+    {
+      "id": "en-c01-017",
+      "text": "fine",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Well; with no problem.",
+        "ja": "元気な・大丈夫な",
+        "ms": "sihat, baik"
+      }
+    },
+    {
+      "id": "en-c01-018",
+      "text": "well",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In good health.",
+        "ja": "健康な・体調が良い",
+        "ms": "sihat"
+      },
+      "note": {
+        "en": "We say “I'm well” or “I'm very well”.",
+        "ja": "“I'm well.” や “I'm very well.” の形で使います。",
+        "ms": "Kita sebut “I'm well” atau “I'm very well”."
+      }
+    },
+    {
+      "id": "en-c01-019",
+      "text": "very",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It makes the next word stronger.",
+        "ja": "とても",
+        "ms": "sangat"
+      }
+    },
+    {
+      "id": "en-c01-020",
+      "text": "I'm fine, thank you.",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The usual answer to “How are you?”",
+        "ja": "元気です、ありがとうございます",
+        "ms": "Khabar baik, terima kasih."
+      }
+    },
+    {
+      "id": "en-c01-021",
+      "text": "And you?",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You ask the same question back.",
+        "ja": "あなたは？（聞き返すとき）",
+        "ms": "Anda pula?"
+      },
+      "note": {
+        "en": "If you leave it out, you can sound uninterested.",
+        "ja": "これを言わないと、そっけなく聞こえることがあります。",
+        "ms": "Tanpa soalan ini, anda mungkin kedengaran tidak berminat."
+      }
+    },
+    {
+      "id": "en-c01-022",
+      "text": "and",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It joins two words or ideas.",
+        "ja": "と・そして",
+        "ms": "dan"
+      }
+    },
+    {
+      "id": "en-c01-023",
+      "text": "not bad",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Quite good (casual).",
+        "ja": "まあまあ良い・けっこう良い",
+        "ms": "boleh tahan"
+      },
+      "note": {
+        "en": "A cheerful, casual answer to “How are you?”. It does not mean “bad”.",
+        "ja": "“How are you?” への気軽な前向きの答えです。「悪い」という意味ではありません。",
+        "ms": "Jawapan santai yang positif, bukan bermaksud “teruk”."
+      }
+    },
+    {
+      "id": "en-c01-024",
+      "text": "a bit",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A little (casual).",
+        "ja": "少し・ちょっと",
+        "ms": "sedikit"
+      }
+    },
+    {
+      "id": "en-c01-025",
+      "text": "tired",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Needing rest or sleep.",
+        "ja": "疲れた",
+        "ms": "penat"
+      },
+      "note": {
+        "en": "Keep the “I'm”: “I'm tired”, not “I tired”.",
+        "ja": "“I'm tired.” と言います。I'm を忘れないようにしましょう。「お疲れさま」の代わりにはなりません。",
+        "ms": "Sebut “I'm tired”, bukan “I tired”. Perkataan “am” tidak boleh ditinggalkan."
+      }
+    },
+    {
+      "id": "en-c01-026",
+      "text": "busy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Having a lot to do; not free.",
+        "ja": "忙しい",
+        "ms": "sibuk"
+      }
+    },
+    {
+      "id": "en-c01-027",
+      "text": "too",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Also.",
+        "ja": "〜も",
+        "ms": "juga"
+      },
+      "note": {
+        "en": "It comes at the end: “I'm fine, too.”",
+        "ja": "文の終わりに置きます。“I'm fine, too.”（私も元気です）",
+        "ms": "Letaknya di hujung ayat: “I'm fine, too.”"
+      }
+    },
+    {
+      "id": "en-c01-028",
+      "text": "Thank you",
+      "pos": "phrase",
+      "meaning": {
+        "en": "What you say when someone helps you or is kind.",
+        "ja": "ありがとうございます",
+        "ms": "Terima kasih"
+      },
+      "note": {
+        "en": "“Thank you” is polite enough for anyone.",
+        "ja": "だれにでも使えるていねいな言い方です。お礼に “Sorry” は使いません。",
+        "ms": "Cukup sopan untuk sesiapa sahaja."
+      }
+    },
+    {
+      "id": "en-c01-029",
+      "text": "Thanks",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A short, casual “thank you”.",
+        "ja": "ありがとう・どうも",
+        "ms": "Terima kasih (santai)"
+      }
+    },
+    {
+      "id": "en-c01-030",
+      "text": "You're welcome",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The answer to “Thank you”.",
+        "ja": "どういたしまして",
+        "ms": "Sama-sama"
+      }
+    },
+    {
+      "id": "en-c01-031",
+      "text": "Sorry",
+      "pos": "interjection",
+      "meaning": {
+        "en": "What you say after a mistake, or when you cause trouble.",
+        "ja": "すみません・ごめんなさい（おわび）",
+        "ms": "Maaf"
+      },
+      "note": {
+        "en": "Only for a mistake or bad news. When someone helps you, say “Thank you”.",
+        "ja": "おわびのことばです。親切にしてもらった「すみません」は “Thank you” と言います。",
+        "ms": "Untuk kesilapan atau berita kurang baik."
+      }
+    },
+    {
+      "id": "en-c01-032",
+      "text": "Excuse me",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A polite way to get someone's attention, or to get past.",
+        "ja": "すみません（声をかけるとき・通るとき）",
+        "ms": "Maaf, tumpang tanya"
+      },
+      "note": {
+        "en": "Before you do something, say “Excuse me”. After a mistake, say “Sorry”.",
+        "ja": "声をかける前や通る前は “Excuse me”、ぶつかった後は “Sorry” です。",
+        "ms": "Sebelum menyapa atau melintas, sebut “Excuse me”. Selepas membuat kesilapan, sebut “Sorry”."
+      }
+    },
+    {
+      "id": "en-c01-033",
+      "text": "yes",
+      "pos": "interjection",
+      "meaning": {
+        "en": "The answer when something is right.",
+        "ja": "はい",
+        "ms": "ya"
+      }
+    },
+    {
+      "id": "en-c01-034",
+      "text": "no",
+      "pos": "interjection",
+      "meaning": {
+        "en": "The answer when something is not right.",
+        "ja": "いいえ",
+        "ms": "tidak, bukan"
+      }
+    },
+    {
+      "id": "en-c01-035",
+      "text": "Mr",
+      "pos": "title",
+      "meaning": {
+        "en": "Before a man's name.",
+        "ja": "〜さん（男性）",
+        "ms": "Encik"
+      },
+      "note": {
+        "en": "Never use it for yourself. In Malaysia people often use it with a first name: Mr Rahman.",
+        "ja": "自分の名前には付けません。マレーシアでは “Mr Rahman” のように、姓ではなく本人の名に付けることもよくあります。",
+        "ms": "Jangan gunakan untuk diri sendiri."
+      }
+    },
+    {
+      "id": "en-c01-036",
+      "text": "Ms",
+      "pos": "title",
+      "meaning": {
+        "en": "Before a woman's name, married or not.",
+        "ja": "〜さん（女性。結婚に関係なく使える）",
+        "ms": "Cik / Puan"
+      },
+      "note": {
+        "en": "Say it like “miz”. It is the safe choice at work.",
+        "ja": "「ミズ」と読みます。仕事ではこれが無難です。",
+        "ms": "Sebutannya “miz”. Pilihan paling selamat di tempat kerja."
+      }
+    },
+    {
+      "id": "en-c01-037",
+      "text": "Mrs",
+      "pos": "title",
+      "meaning": {
+        "en": "Before a married woman's name.",
+        "ja": "〜さん（結婚している女性）",
+        "ms": "Puan (yang sudah berkahwin)"
+      },
+      "note": {
+        "en": "Say it like “missis”. Use it only if she uses it herself.",
+        "ja": "「ミスィズ」と読みます。本人がそう名乗っている場合に使います。",
+        "ms": "Sebutannya “missis”. Gunakan hanya jika dia sendiri menggunakannya."
+      }
+    },
+    {
+      "id": "en-c01-038",
+      "text": "nice",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Pleasant; good to have.",
+        "ja": "感じの良い・うれしい",
+        "ms": "menyenangkan"
+      }
+    },
+    {
+      "id": "en-c01-039",
+      "text": "meet",
+      "pos": "verb",
+      "meaning": {
+        "en": "To see someone for the first time, or by plan.",
+        "ja": "（初めて・約束して）会う",
+        "ms": "berjumpa"
+      }
+    },
+    {
+      "id": "en-c01-040",
+      "text": "Nice to meet you",
+      "pos": "phrase",
+      "meaning": {
+        "en": "What you say the first time you meet someone.",
+        "ja": "はじめまして",
+        "ms": "Selamat berkenalan"
+      },
+      "note": {
+        "en": "Only the first time. After that, say “Nice to see you again”.",
+        "ja": "初対面のときだけです。二回目からは “Nice to see you again” と言います。",
+        "ms": "Hanya kali pertama. Selepas itu, sebut “Nice to see you again”."
+      }
+    },
+    {
+      "id": "en-c01-041",
+      "text": "see",
+      "pos": "verb",
+      "meaning": {
+        "en": "To meet someone; to use your eyes.",
+        "ja": "会う・見る",
+        "ms": "jumpa, lihat"
+      }
+    },
+    {
+      "id": "en-c01-042",
+      "text": "again",
+      "pos": "adverb",
+      "meaning": {
+        "en": "One more time.",
+        "ja": "また・もう一度",
+        "ms": "lagi, sekali lagi"
+      }
+    },
+    {
+      "id": "en-c01-043",
+      "text": "See you",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A casual goodbye, when you will meet again.",
+        "ja": "じゃあ、また",
+        "ms": "Jumpa lagi"
+      }
+    },
+    {
+      "id": "en-c01-044",
+      "text": "today",
+      "pos": "adverb",
+      "meaning": {
+        "en": "This day.",
+        "ja": "今日",
+        "ms": "hari ini"
+      }
+    },
+    {
+      "id": "en-c01-045",
+      "text": "tomorrow",
+      "pos": "adverb",
+      "meaning": {
+        "en": "The day after today.",
+        "ja": "明日",
+        "ms": "esok"
+      }
+    },
+    {
+      "id": "en-c01-046",
+      "text": "later",
+      "pos": "adverb",
+      "meaning": {
+        "en": "After now, often on the same day.",
+        "ja": "後で",
+        "ms": "nanti"
+      }
+    },
+    {
+      "id": "en-c01-047",
+      "text": "soon",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a short time.",
+        "ja": "近いうちに・もうすぐ",
+        "ms": "tidak lama lagi"
+      }
+    },
+    {
+      "id": "en-c01-048",
+      "text": "next week",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The week after this one.",
+        "ja": "来週",
+        "ms": "minggu depan"
+      }
+    },
+    {
+      "id": "en-c01-049",
+      "text": "now",
+      "pos": "adverb",
+      "meaning": {
+        "en": "At this time.",
+        "ja": "今",
+        "ms": "sekarang"
+      }
+    },
+    {
+      "id": "en-c01-050",
+      "text": "go",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move to another place; to leave.",
+        "ja": "行く・帰る",
+        "ms": "pergi"
+      }
+    },
+    {
+      "id": "en-c01-051",
+      "text": "I have to go",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A polite way to say you must leave.",
+        "ja": "もう行かなければなりません・そろそろ失礼します",
+        "ms": "Saya minta diri dahulu"
+      },
+      "note": {
+        "en": "Put “Sorry” in front to be polite.",
+        "ja": "前に “Sorry” を付けるとていねいです。「お先に失礼します」に近い言い方です。",
+        "ms": "Letakkan “Sorry” di depan supaya lebih sopan."
+      }
+    },
+    {
+      "id": "en-c01-052",
+      "text": "Goodbye",
+      "pos": "interjection",
+      "meaning": {
+        "en": "What you say when you leave.",
+        "ja": "さようなら",
+        "ms": "Selamat tinggal / Selamat jalan"
+      },
+      "note": {
+        "en": "A little formal. Colleagues usually say “See you tomorrow”.",
+        "ja": "少し改まった感じです。同僚には “See you tomorrow” がふつうです。",
+        "ms": "Agak formal. Rakan sekerja biasanya menyebut “See you tomorrow”."
+      }
+    },
+    {
+      "id": "en-c01-053",
+      "text": "Bye",
+      "pos": "interjection",
+      "meaning": {
+        "en": "A short, casual “goodbye”.",
+        "ja": "じゃあね・バイバイ",
+        "ms": "Selamat tinggal (santai)"
+      }
+    },
+    {
+      "id": "en-c01-054",
+      "text": "Take care",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A kind goodbye: look after yourself.",
+        "ja": "お気をつけて・お元気で",
+        "ms": "Jaga diri"
+      }
+    },
+    {
+      "id": "en-c01-055",
+      "text": "day",
+      "pos": "noun",
+      "meaning": {
+        "en": "The 24 hours from morning to night.",
+        "ja": "日・一日",
+        "ms": "hari"
+      }
+    },
+    {
+      "id": "en-c01-056",
+      "text": "weekend",
+      "pos": "noun",
+      "meaning": {
+        "en": "Saturday and Sunday.",
+        "ja": "週末",
+        "ms": "hujung minggu"
+      }
+    },
+    {
+      "id": "en-c01-057",
+      "text": "Have a good day",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A kind thing to say when someone leaves.",
+        "ja": "良い一日を",
+        "ms": "Semoga hari anda menyenangkan"
+      },
+      "note": {
+        "en": "You can change the last word: Have a good evening. Have a good weekend.",
+        "ja": "最後の語を入れ替えられます。Have a good evening. / Have a good weekend.",
+        "ms": "Perkataan akhir boleh ditukar: Have a good evening. Have a good weekend."
+      }
+    },
+    {
+      "id": "en-c01-058",
+      "text": "oh",
+      "pos": "interjection",
+      "meaning": {
+        "en": "A small sound of surprise.",
+        "ja": "あ・ああ",
+        "ms": "oh"
+      }
+    },
+    {
+      "id": "en-c01-059",
+      "text": "OK",
+      "pos": "interjection",
+      "meaning": {
+        "en": "Yes; that is fine.",
+        "ja": "わかりました・いいですよ",
+        "ms": "okey"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c01-f01",
+      "pattern": "Good ___, (Mr / Ms) ___.",
+      "sentences": [
+        {
+          "text": "Good morning, Ms Aini.",
+          "meaning": {
+            "en": "It is 9 a.m. You greet Ms Aini.",
+            "ja": "おはようございます、アイニさん。",
+            "ms": "Selamat pagi, Cik Aini."
+          }
+        },
+        {
+          "text": "Good afternoon, Mr Rahman.",
+          "meaning": {
+            "en": "It is 3 p.m. You greet Mr Rahman.",
+            "ja": "こんにちは、ラーマンさん。（午後3時）",
+            "ms": "Selamat petang, Encik Rahman."
+          }
+        },
+        {
+          "text": "Good evening, Ms Devi.",
+          "meaning": {
+            "en": "It is 8 p.m. You arrive at dinner and greet Ms Devi.",
+            "ja": "こんばんは、デヴィさん。（夜8時、食事会に着いて）",
+            "ms": "Selamat malam, Cik Devi. (baru tiba)"
+          }
+        },
+        {
+          "text": "Good night, Mr Tan. See you tomorrow!",
+          "meaning": {
+            "en": "It is 10 p.m. You leave Mr Tan and will meet him the next day.",
+            "ja": "おやすみなさい、タンさん。また明日！",
+            "ms": "Selamat malam, Encik Tan. Jumpa esok! (berpisah)"
+          }
+        },
+        {
+          "text": "Good morning, Mr Kumar. Welcome!",
+          "meaning": {
+            "en": "It is 10 a.m. Mr Kumar arrives at your office.",
+            "ja": "おはようございます、クマールさん。ようこそ！",
+            "ms": "Selamat pagi, Encik Kumar. Selamat datang!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f02",
+      "pattern": "How are you ___, (Mr / Ms) ___?",
+      "sentences": [
+        {
+          "text": "How are you today, Mr Rahman?",
+          "meaning": {
+            "en": "You ask Mr Rahman if he is well this day.",
+            "ja": "今日はお元気ですか、ラーマンさん。",
+            "ms": "Apa khabar hari ini, Encik Rahman?"
+          }
+        },
+        {
+          "text": "Hello, Ms Lim. How are you?",
+          "meaning": {
+            "en": "You greet Ms Lim and ask if she is well.",
+            "ja": "こんにちは、リムさん。お元気ですか。",
+            "ms": "Helo, Cik Lim. Apa khabar?"
+          }
+        },
+        {
+          "text": "Hi! How are you today?",
+          "meaning": {
+            "en": "You greet a friend casually and ask if they are well.",
+            "ja": "やあ！今日は元気？",
+            "ms": "Hai! Apa khabar hari ini?"
+          }
+        },
+        {
+          "text": "Good morning, Ms Devi. How are you?",
+          "meaning": {
+            "en": "It is 9 a.m. You greet Ms Devi and ask if she is well.",
+            "ja": "おはようございます、デヴィさん。お元気ですか。",
+            "ms": "Selamat pagi, Cik Devi. Apa khabar?"
+          }
+        },
+        {
+          "text": "Oh, hello! How are you, Mr Tan?",
+          "meaning": {
+            "en": "You are surprised to see Mr Tan. You greet him and ask if he is well.",
+            "ja": "あ、こんにちは！お元気ですか、タンさん。",
+            "ms": "Oh, helo! Apa khabar, Encik Tan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f03",
+      "pattern": "I'm ___, thank you. And you?",
+      "sentences": [
+        {
+          "text": "I'm fine, thank you. And you?",
+          "meaning": {
+            "en": "You are well. You say thanks and ask back.",
+            "ja": "元気です、ありがとうございます。あなたは？",
+            "ms": "Khabar baik, terima kasih. Anda pula?"
+          }
+        },
+        {
+          "text": "I'm very well, thank you. And you?",
+          "meaning": {
+            "en": "You feel great. You say thanks and ask back.",
+            "ja": "とても元気です、ありがとうございます。あなたは？",
+            "ms": "Saya sangat sihat, terima kasih. Anda pula?"
+          }
+        },
+        {
+          "text": "I'm a bit tired today. And you?",
+          "meaning": {
+            "en": "You did not sleep much. You say so and ask back.",
+            "ja": "今日は少し疲れています。あなたは？",
+            "ms": "Saya penat sedikit hari ini. Anda pula?"
+          }
+        },
+        {
+          "text": "Not bad, thanks. And you, Ms Aini?",
+          "meaning": {
+            "en": "A casual, cheerful answer. You ask Ms Aini back.",
+            "ja": "まあまあ元気です、ありがとう。アイニさんは？",
+            "ms": "Boleh tahan, terima kasih. Cik Aini pula?"
+          }
+        },
+        {
+          "text": "I'm fine, too. Thanks, Mr Kumar.",
+          "meaning": {
+            "en": "Mr Kumar is well, and so are you. You thank him.",
+            "ja": "私も元気です。ありがとう、クマールさん。",
+            "ms": "Saya pun baik. Terima kasih, Encik Kumar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f04",
+      "pattern": "Nice to meet you, (Mr / Ms) ___.",
+      "sentences": [
+        {
+          "text": "Nice to meet you, Ms Devi.",
+          "meaning": {
+            "en": "You meet Ms Devi for the first time.",
+            "ja": "はじめまして、デヴィさん。",
+            "ms": "Selamat berkenalan, Cik Devi."
+          }
+        },
+        {
+          "text": "Nice to meet you, too, Mr Tan.",
+          "meaning": {
+            "en": "Mr Tan says he is happy to meet you. You say the same.",
+            "ja": "こちらこそ、はじめまして、タンさん。",
+            "ms": "Selamat berkenalan juga, Encik Tan."
+          }
+        },
+        {
+          "text": "Welcome, Ms Lim. Nice to meet you.",
+          "meaning": {
+            "en": "Ms Lim arrives. You meet her for the first time.",
+            "ja": "ようこそ、リムさん。はじめまして。",
+            "ms": "Selamat datang, Cik Lim. Selamat berkenalan."
+          }
+        },
+        {
+          "text": "Good afternoon. Nice to meet you, Mr Rahman.",
+          "meaning": {
+            "en": "It is 2 p.m. You meet Mr Rahman for the first time.",
+            "ja": "こんにちは。はじめまして、ラーマンさん。",
+            "ms": "Selamat petang. Selamat berkenalan, Encik Rahman."
+          }
+        },
+        {
+          "text": "Hello, Mr Kumar. Nice to meet you.",
+          "meaning": {
+            "en": "You greet Mr Kumar and meet him for the first time.",
+            "ja": "こんにちは、クマールさん。はじめまして。",
+            "ms": "Helo, Encik Kumar. Selamat berkenalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f05",
+      "pattern": "Nice to see you again, (Mr / Ms) ___.",
+      "sentences": [
+        {
+          "text": "Nice to see you again, Mr Tan.",
+          "meaning": {
+            "en": "You met Mr Tan last year. Now you meet him a second time.",
+            "ja": "またお会いできてうれしいです、タンさん。",
+            "ms": "Gembira berjumpa Encik Tan lagi."
+          }
+        },
+        {
+          "text": "Good morning! Nice to see you again.",
+          "meaning": {
+            "en": "It is 10 a.m. You meet a customer you already know.",
+            "ja": "おはようございます！またお会いできてうれしいです。",
+            "ms": "Selamat pagi! Gembira berjumpa anda lagi."
+          }
+        },
+        {
+          "text": "Hi, Ms Aini. Nice to see you.",
+          "meaning": {
+            "en": "A casual hello to Ms Aini, a friend. You are happy to meet her.",
+            "ja": "やあ、アイニさん。会えてうれしいです。",
+            "ms": "Hai, Cik Aini. Gembira berjumpa anda."
+          }
+        },
+        {
+          "text": "Welcome, Ms Devi. Nice to see you again.",
+          "meaning": {
+            "en": "Ms Devi comes back to your office.",
+            "ja": "ようこそ、デヴィさん。またお会いできてうれしいです。",
+            "ms": "Selamat datang, Cik Devi. Gembira berjumpa anda lagi."
+          }
+        },
+        {
+          "text": "Nice to see you, too, Mr Kumar.",
+          "meaning": {
+            "en": "Mr Kumar, an old friend, is happy to see you. You say the same.",
+            "ja": "私も会えてうれしいです、クマールさん。",
+            "ms": "Saya pun gembira berjumpa Encik Kumar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f06",
+      "pattern": "Excuse me, are you ___?",
+      "sentences": [
+        {
+          "text": "Excuse me, are you Mr Tanaka?",
+          "meaning": {
+            "en": "You look for Mr Tanaka and politely ask a man.",
+            "ja": "すみません、田中さんですか。",
+            "ms": "Maaf, adakah anda Encik Tanaka?"
+          }
+        },
+        {
+          "text": "Excuse me, are you Ms Lim?",
+          "meaning": {
+            "en": "You look for Ms Lim and politely ask a woman.",
+            "ja": "すみません、リムさんですか。",
+            "ms": "Maaf, adakah anda Cik Lim?"
+          }
+        },
+        {
+          "text": "Excuse me, Ms Aini. Are you busy now?",
+          "meaning": {
+            "en": "You want to talk to Ms Aini and ask if she has time.",
+            "ja": "すみません、アイニさん。今、お忙しいですか。",
+            "ms": "Maaf, Cik Aini. Adakah anda sibuk sekarang?"
+          }
+        },
+        {
+          "text": "Sorry, Mr Rahman. Are you busy today?",
+          "meaning": {
+            "en": "You are sorry to trouble Mr Rahman. You ask about this day.",
+            "ja": "すみません、ラーマンさん。今日はお忙しいですか。",
+            "ms": "Maaf, Encik Rahman. Adakah anda sibuk hari ini?"
+          }
+        },
+        {
+          "text": "Hi, Mr Kumar. Are you tired?",
+          "meaning": {
+            "en": "You greet Mr Kumar. He looks sleepy, so you ask.",
+            "ja": "やあ、クマールさん。疲れていますか。",
+            "ms": "Hai, Encik Kumar. Adakah anda penat?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f07",
+      "pattern": "Sorry, I have to go now. See you ___!",
+      "sentences": [
+        {
+          "text": "Sorry, I have to go now. See you tomorrow!",
+          "meaning": {
+            "en": "You must leave. You will meet again the next day.",
+            "ja": "すみません、もう行かなければなりません。また明日！",
+            "ms": "Maaf, saya minta diri dahulu. Jumpa esok!"
+          }
+        },
+        {
+          "text": "Oh, sorry! I have to go. See you later!",
+          "meaning": {
+            "en": "You see the time and must leave. You will meet again today.",
+            "ja": "あ、すみません！もう行かないと。また後で！",
+            "ms": "Oh, maaf! Saya perlu pergi. Jumpa nanti!"
+          }
+        },
+        {
+          "text": "I have to go now, Mr Tan. See you next week!",
+          "meaning": {
+            "en": "You tell Mr Tan you must leave. You will meet in seven days or so.",
+            "ja": "もう失礼します、タンさん。また来週！",
+            "ms": "Saya minta diri dahulu, Encik Tan. Jumpa minggu depan!"
+          }
+        },
+        {
+          "text": "Thank you, Ms Lim. See you again soon!",
+          "meaning": {
+            "en": "You thank Ms Lim. You hope to meet in a short time.",
+            "ja": "ありがとうございます、リムさん。近いうちにまた会いましょう！",
+            "ms": "Terima kasih, Cik Lim. Jumpa lagi tidak lama lagi!"
+          }
+        },
+        {
+          "text": "OK, bye! See you tomorrow. Take care!",
+          "meaning": {
+            "en": "A casual goodbye to a friend you meet every day.",
+            "ja": "わかりました、じゃあね！また明日。気をつけて！",
+            "ms": "Okey, jumpa esok! Jaga diri!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c01-f08",
+      "pattern": "Have a good ___!",
+      "sentences": [
+        {
+          "text": "Goodbye, Ms Aini. Have a good weekend!",
+          "meaning": {
+            "en": "It is Friday. You say goodbye to Ms Aini.",
+            "ja": "さようなら、アイニさん。良い週末を！",
+            "ms": "Selamat tinggal, Cik Aini. Selamat berhujung minggu!"
+          }
+        },
+        {
+          "text": "Thank you. Have a good day, Mr Rahman!",
+          "meaning": {
+            "en": "You thank Mr Rahman in the morning, and he leaves.",
+            "ja": "ありがとうございます。良い一日を、ラーマンさん！",
+            "ms": "Terima kasih. Semoga hari Encik Rahman menyenangkan!"
+          }
+        },
+        {
+          "text": "Bye, Mr Kumar! Have a good evening.",
+          "meaning": {
+            "en": "It is 6 p.m. A casual goodbye to Mr Kumar.",
+            "ja": "じゃあね、クマールさん！良い夜を。",
+            "ms": "Selamat tinggal, Encik Kumar! Semoga malam anda menyenangkan."
+          }
+        },
+        {
+          "text": "I have to go now. Have a nice day!",
+          "meaning": {
+            "en": "You must leave. You say something kind, with “nice”.",
+            "ja": "もう行かなければなりません。良い一日を！",
+            "ms": "Saya perlu pergi sekarang. Semoga hari anda menyenangkan!"
+          }
+        },
+        {
+          "text": "Thanks, Ms Lim. Have a nice weekend, too!",
+          "meaning": {
+            "en": "Ms Lim says something kind about Saturday and Sunday. You thank her and say it back, with “nice”.",
+            "ja": "ありがとう、リムさん。リムさんも良い週末を！",
+            "ms": "Terima kasih, Cik Lim. Selamat berhujung minggu juga!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "First morning at the office",
+      "ja": "会社での最初の朝",
+      "ms": "Pagi pertama di pejabat"
+    },
+    "lines": [
+      {
+        "id": "en-c01-s01",
+        "speaker": "Ms Aini",
+        "text": "Good morning! Welcome.",
+        "meaning": {
+          "ja": "おはようございます！ようこそ。",
+          "ms": "Selamat pagi! Selamat datang."
+        }
+      },
+      {
+        "id": "en-c01-s02",
+        "speaker": "Mr Tanaka",
+        "text": "Good morning. Excuse me, are you Ms Aini?",
+        "meaning": {
+          "ja": "おはようございます。すみません、アイニさんですか。",
+          "ms": "Selamat pagi. Maaf, adakah anda Cik Aini?"
+        },
+        "wrong": [
+          {
+            "text": "Good night. See you tomorrow!",
+            "why": {
+              "en": "“Good night” is for leaving at night. This is the morning, and he has just arrived.",
+              "ja": "“Good night” は夜の別れのことばです。今は朝で、着いたばかりです。",
+              "ms": "“Good night” untuk berpisah pada waktu malam. Sekarang pagi dan dia baru tiba."
+            }
+          },
+          {
+            "text": "You're welcome.",
+            "why": {
+              "en": "“You're welcome” answers “Thank you”, not “Welcome”.",
+              "ja": "“You're welcome” は “Thank you” への返事です。“Welcome” への返事ではありません。",
+              "ms": "“You're welcome” menjawab “Thank you”, bukan “Welcome”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s03",
+        "speaker": "Ms Aini",
+        "text": "Yes. Nice to meet you, Mr Tanaka.",
+        "meaning": {
+          "ja": "はい。はじめまして、田中さん。",
+          "ms": "Ya. Selamat berkenalan, Encik Tanaka."
+        },
+        "wrong": [
+          {
+            "text": "Yes. See you again, Mr Tanaka.",
+            "why": {
+              "en": "“See you again” ends a talk. They have only just met.",
+              "ja": "“See you again” は別れのことばです。二人は会ったばかりです。",
+              "ms": "“See you again” menamatkan perbualan. Mereka baru sahaja berjumpa."
+            }
+          },
+          {
+            "text": "No, thank you, Mr Tanaka.",
+            "why": {
+              "en": "He asks if she is Ms Aini, and she is. He offers nothing, so “No, thank you” does not fit.",
+              "ja": "アイニさんかどうかを聞かれています。何かをすすめられたわけではないので “No, thank you” は合いません。",
+              "ms": "Dia bertanya sama ada dia Cik Aini. Dia tidak menawarkan apa-apa, jadi “No, thank you” tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s04",
+        "speaker": "Mr Tanaka",
+        "text": "Nice to meet you, too.",
+        "meaning": {
+          "ja": "こちらこそ、はじめまして。",
+          "ms": "Selamat berkenalan juga."
+        },
+        "wrong": [
+          {
+            "text": "Nice to see you again.",
+            "why": {
+              "en": "This is the first time they meet, so not “again”.",
+              "ja": "初対面なので “again”（また）は使えません。",
+              "ms": "Ini kali pertama mereka berjumpa, jadi bukan “again”."
+            }
+          },
+          {
+            "text": "I'm fine, too.",
+            "why": {
+              "en": "She did not ask how he is yet.",
+              "ja": "まだ調子は聞かれていません。",
+              "ms": "Dia belum ditanya khabar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s05",
+        "speaker": "Ms Aini",
+        "text": "How are you today?",
+        "meaning": {
+          "ja": "今日はお元気ですか。",
+          "ms": "Apa khabar hari ini?"
+        },
+        "wrong": [
+          {
+            "text": "How are you tomorrow?",
+            "why": {
+              "en": "We ask how a person is now, not on a later day.",
+              "ja": "今の調子を聞く質問です。“tomorrow”（明日）は合いません。",
+              "ms": "Kita bertanya khabar sekarang, bukan esok."
+            }
+          },
+          {
+            "text": "Have a good weekend!",
+            "why": {
+              "en": "That is a goodbye, and they are still talking.",
+              "ja": "それは別れのことばです。会話はまだ続いています。",
+              "ms": "Itu ucapan berpisah, sedangkan mereka masih berbual."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s06",
+        "speaker": "Mr Tanaka",
+        "text": "Not bad, thanks. I'm a bit tired today. And you?",
+        "meaning": {
+          "ja": "まあまあです、ありがとうございます。今日は少し疲れています。アイニさんは？",
+          "ms": "Boleh tahan, terima kasih. Saya penat sedikit hari ini. Anda pula?"
+        },
+        "wrong": [
+          {
+            "text": "Yes, please. And you?",
+            "why": {
+              "en": "“How are you?” is not a yes / no question.",
+              "ja": "“How are you?” は「はい・いいえ」で答える質問ではありません。",
+              "ms": "“How are you?” bukan soalan ya / tidak."
+            }
+          },
+          {
+            "text": "I'm Mr Tanaka. And you?",
+            "why": {
+              "en": "That gives a name. She asks how he is, and we never use “Mr” for ourselves.",
+              "ja": "名前ではなく調子を聞かれています。それに、自分に “Mr” は付けません。",
+              "ms": "Itu nama. Dia bertanya khabar, dan kita tidak menggunakan “Mr” untuk diri sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s07",
+        "speaker": "Ms Aini",
+        "text": "I'm very well, thank you. Oh, sorry, I have to go now.",
+        "meaning": {
+          "ja": "とても元気です、ありがとうございます。あ、すみません、もう行かないと。",
+          "ms": "Saya sangat sihat, terima kasih. Oh, maaf, saya perlu pergi sekarang."
+        },
+        "wrong": [
+          {
+            "text": "I'm very well, sorry. Oh, thank you, I have to go now.",
+            "why": {
+              "en": "“Sorry” and “thank you” are in the wrong places.",
+              "ja": "“Sorry” と “thank you” が逆です。お礼は “thank you”、先に行くおわびは “sorry” です。",
+              "ms": "“Sorry” dan “thank you” tertukar tempat."
+            }
+          },
+          {
+            "text": "You're very well, thank you.",
+            "why": {
+              "en": "He asks about her, so she answers with “I'm”.",
+              "ja": "アイニさん自身のことなので “I'm” で答えます。",
+              "ms": "Dia ditanya tentang dirinya, jadi jawab dengan “I'm”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s08",
+        "speaker": "Mr Tanaka",
+        "text": "OK. See you later, Ms Aini.",
+        "meaning": {
+          "ja": "わかりました。また後で、アイニさん。",
+          "ms": "Okey. Jumpa nanti, Cik Aini."
+        },
+        "wrong": [
+          {
+            "text": "OK. Good evening, Ms Aini.",
+            "why": {
+              "en": "“Good evening” is a greeting, and it is morning.",
+              "ja": "“Good evening” は会ったときのあいさつで、今は朝です。",
+              "ms": "“Good evening” ialah ucapan semasa berjumpa, dan sekarang waktu pagi."
+            }
+          },
+          {
+            "text": "OK. Nice to meet you again, Ms Aini.",
+            "why": {
+              "en": "You say “meet you” only once, the first time.",
+              "ja": "“meet you” は初対面のときに一度だけ使います。",
+              "ms": "“meet you” hanya untuk kali pertama."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c01-s09",
+        "speaker": "Ms Aini",
+        "text": "See you later. Have a good day!",
+        "meaning": {
+          "ja": "また後で。良い一日を！",
+          "ms": "Jumpa nanti. Semoga hari anda menyenangkan!"
+        },
+        "wrong": [
+          {
+            "text": "See you later. Welcome!",
+            "why": {
+              "en": "“Welcome” is for someone who arrives, not when you leave.",
+              "ja": "“Welcome” は来た人に言うことばです。別れるときには使いません。",
+              "ms": "“Welcome” untuk orang yang baru tiba, bukan semasa berpisah."
+            }
+          },
+          {
+            "text": "Yes, I'm later.",
+            "why": {
+              "en": "“Later” tells when. We do not use it with “I'm”.",
+              "ja": "“later” は「後で」です。“I'm” とは使いません。",
+              "ms": "“Later” menunjukkan masa. Ia tidak digunakan dengan “I'm”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c01-001",
+      "en-c01-003",
+      "en-c01-004",
+      "en-c01-005",
+      "en-c01-006",
+      "en-c01-008",
+      "en-c01-009",
+      "en-c01-010",
+      "en-c01-011",
+      "en-c01-013",
+      "en-c01-014",
+      "en-c01-015",
+      "en-c01-016",
+      "en-c01-017",
+      "en-c01-020",
+      "en-c01-021",
+      "en-c01-028",
+      "en-c01-030",
+      "en-c01-031",
+      "en-c01-032",
+      "en-c01-033",
+      "en-c01-034",
+      "en-c01-035",
+      "en-c01-036",
+      "en-c01-039",
+      "en-c01-040",
+      "en-c01-041",
+      "en-c01-043",
+      "en-c01-044",
+      "en-c01-045",
+      "en-c01-046",
+      "en-c01-050",
+      "en-c01-051",
+      "en-c01-052",
+      "en-c01-057"
+    ],
+    "patterns": [
+      "en-c01-f01",
+      "en-c01-f02"
+    ]
+  }
+}
