@@ -40,6 +40,7 @@ jobs:
       LESSON_SHOT_DIR: e2e-shots/lesson
       SEMAK_SHOT_DIR: e2e-shots/semak
       TAHAP3_SHOT_DIR: e2e-shots/tahap3
+      UJIAN_SHOT_DIR: e2e-shots/ujian
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -65,7 +66,7 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut silap lesson semak tahap3; do
+          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut silap lesson semak tahap3 ujian; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi

@@ -117,6 +117,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.lanjut', 'lanjut', '🧩'),
         tile('mode.tahap3', 'tahap3', '🎓'),
         tile('mode.silap', 'silap/ms', '🛟'),
+        tile('mode.ujian', 'ujian', '⏱️'),
         tile('mode.tanya', 'tanya', '🙋'),
         tile('mode.jaring', 'jaring', '🕸️'),
         tile('mode.rekod', 'rekod', '📒'),
