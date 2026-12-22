@@ -74,7 +74,8 @@ export class WordGate {
 /** A regular ending on a word: study → studies, make → making, stop → stopped, big → bigger. */
 export function withEnding(w, end) {
   const consonantY = /[^aeiou]y$/.test(w);
-  if (end === 's') return [consonantY ? w.slice(0, -1) + 'ies' : /(?:s|x|z|ch|sh|[^aeiou]o)$/.test(w) ? w + 'es' : w + 's'];
+  if (end === 's' && /[^aeiou]o$/.test(w)) return [w + 's', w + 'es']; // kilos, goes
+  if (end === 's') return [consonantY ? w.slice(0, -1) + 'ies' : /(?:s|x|z|ch|sh)$/.test(w) ? w + 'es' : w + 's'];
   const base = consonantY && end !== 'ing' ? w.slice(0, -1) + 'i' : /[^aeiouy]e$|ue$|se$|ve$/.test(w) ? w.slice(0, -1) : w;
   const doubled = /^[^aeiou]*[aeiou][bdgklmnprt]$/.test(w) ? [w + w.at(-1) + end] : [];
   return [base + end, ...doubled];

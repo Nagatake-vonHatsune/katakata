@@ -133,7 +133,7 @@ function resolveSense(byId, id) {
  *   senses: sense ID → {en, ja: the shared gloss; words: {en: [...], ja: [...]}, the English and Japanese words that share it
  *           (sense link «exact» on both sides)}.
  * Only senses of live Kata-Kata cards are kept, so the bundle stays small. A word that only a Kata-Kata course teaches (an English row
- * with English course cards and no Hanashishou pack) is left out of `words`: those are the beginner words the gloss already says.
+ * whose Origin is the English course) is left out of `words`: those are the beginner words the gloss already says.
  */
 export function sharedMeanings(tabs, liveCardIds) {
   const senses = new Map(tabs.senses.rows.map((s) => [s.ID, s]));
@@ -148,7 +148,7 @@ export function sharedMeanings(tabs, liveCardIds) {
     const list = of.get(l['From ID']) ?? [];
     if (!list.some((x) => x.s === s.ID)) list.push({ s: s.ID, exact: l['Fit / subtype'] === 'exact' });
     of.set(l['From ID'], list);
-    if (l['Fit / subtype'] === 'exact' && !(l['From ID'][0] === 'E' && w['Kata-Kata (card IDs)'].trim() && !w['Hanashishou (pack · band)'].trim())) {
+    if (l['Fit / subtype'] === 'exact' && !(l['From ID'][0] === 'E' && w.Origin.startsWith('Kata-Kata English course'))) {
       const e = exactWords.get(s.ID) ?? { L: [], E: [], J: [] };
       const form = w[wordForm[l['From ID'][0]]].trim();
       if (!e[l['From ID'][0]].includes(form)) e[l['From ID'][0]].push(form);
