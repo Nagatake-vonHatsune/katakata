@@ -262,6 +262,15 @@ export interface ConceptReview {
   misses: number;
   /** ISO time of the last miss. */
   last: string;
+  /**
+   * Spaced review (Sam, 22 Dec 2026: «what students missed comes back days later»): once the concept is fixed (`need` right
+   * answers on other questions), it is checked again on expanding days (SPACING_DAYS). `step` is how many spaced checks are
+   * scheduled or passed (absent while it is being fixed), `due` the ISO time the next check opens, `at` the time of the last
+   * change (for savefile merges).
+   */
+  step?: number;
+  due?: string;
+  at?: string;
 }
 
 export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
