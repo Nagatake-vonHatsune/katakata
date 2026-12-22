@@ -141,7 +141,9 @@ describe('word lists', () => {
     // tadi: Ch9 (the plan puts it at Level 2); kekerapan, kala, sering: no row.
     // telah: L-2048 since 12 Dec 2026 (Sam: «Add them to the sheet»), taught from Kelas c17 (ms-c17-026, formal register), so later than Level 1.
     expect(forms('tadi').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([9]);
-    for (const w of ['kekerapan', 'kala', 'sering']) expect(forms(w), w).toEqual([]);
+    for (const w of ['kekerapan', 'kala']) expect(forms(w), w).toEqual([]);
+    // sering: L-2346 since 22 Dec 2026 (Hanashishou Level Check word, Sam: «develop everything»), not placed in Kata-Kata.
+    expect(forms('sering').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([null]);
     expect(forms('telah').map((r) => [r.ID, r['Kata-Kata place']])).toEqual([['L-2048', 'Ch17']]);
     // kerap was a «Ch4 (extension)» row (the ⚡ 4 word); since 10 Dec 2026 (Sam, Journal 343 to 345) it is core Ch4 with a Kelas card (ms-c04-076).
     expect(forms('kerap').map((r) => [r.ID, r['Kata-Kata place'], corePlaced(r.ID)])).toEqual([['L-1498', 'Ch4', 4]]);
