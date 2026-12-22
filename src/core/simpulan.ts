@@ -9,6 +9,10 @@
 // DBP's Tesaurus. Idioms whose meaning differs by source («ambil hati», «kepala angin», «ringan tangan», «berat tangan») and
 // ones DBP does not list («pasang telinga») are left out. The ledger row's KD4 check and reference columns say which source.
 //
+// 22 Dec 2026 (Sam: «I prefer to focus on the common ones as a priority so if there are other common idioms please add them in»):
+// nine more, each checked in PRPM: kaki judi, kaki botol, mata air (KD4 bp), gelap mata, buah mulut, berat kepala, kepala udang,
+// tangan besi (KD4), makan hati (Kamus Pelajar). Every set now has six or more.
+//
 // The Japanese is a draft until native review (ja_review: pending). Practice only: nothing is written.
 
 export type SimpulanSet = 'hati' | 'tangan' | 'kaki' | 'mata' | 'mulut' | 'kepala' | 'lain';
@@ -65,6 +69,9 @@ export const IDIOMS: Idiom[] = [
     { en: '«hati» is also the liver: «sakit hati» can be literal at the clinic, so the sentence tells you which.', ja: '«hati» は肝臓でもあるので、病院では文字どおりの意味のこともあります。文で判断します。' }),
   I('L-0958', 'buah hati', 'hati', 'hati', 'dear', { en: 'darling, sweetheart (often your child)', ja: '最愛の人・いとしい子' }, { en: 'a heart-shaped fruit', ja: 'ハートの形の果物' },
     { ms: 'Anak itu buah hati ibu dan bapa.', en: 'That child is the apple of his parents’ eye.', ja: 'その子は両親の最愛の子です。' }),
+  I('L-2424', 'makan hati', 'hati', 'hati', 'sad', { en: 'deeply sad, suffering inside', ja: 'ひどく心を痛める・悩み苦しむ' }, { en: 'to eat liver', ja: 'レバーを食べる' },
+    { ms: 'Ibu makan hati kerana anak dia tidak pernah telefon.', en: 'Mum is quietly heartbroken because her son never phones.', ja: '息子が一度も電話してこないので、母はひどく心を痛めています。' },
+    { en: 'A sadness that goes on for a long time, often kept inside. Kamus Pelajar lists it.', ja: '長く続き、胸にしまい込む悲しみです（Kamus Pelajar に掲載）。' }),
   // ✋ tangan
   I('L-0957', 'panjang tangan', 'tangan', 'tangan', 'steal', { en: 'light-fingered, likely to steal', ja: '手癖が悪い' }, { en: 'having long arms', ja: '腕が長い' },
     { ms: 'Hati-hati dengan beg anda. Ada orang panjang tangan di pasar ini.', en: 'Mind your bag. There are thieves at this market.', ja: 'かばんに気をつけて。この市場には手癖の悪い人がいます。' },
@@ -85,6 +92,9 @@ export const IDIOMS: Idiom[] = [
     { en: 'In class it is also just «raise your hand»; with a problem it means «I give up».', ja: '教室では文字どおり「手を挙げる」。難題の前では「お手上げ」。' }),
   I('L-0966', 'tangan kosong', 'tangan', 'tangan', 'empty', { en: 'empty-handed', ja: '手ぶら' }, { en: 'an empty glove', ja: '空っぽの手袋' },
     { ms: 'Jangan datang dengan tangan kosong.', en: 'Don’t come empty-handed.', ja: '手ぶらで来ないでね。' }),
+  I('L-2425', 'tangan besi', 'tangan', 'tangan', 'harsh', { en: 'dengan tangan besi = with an iron fist (harsh rule)', ja: 'dengan tangan besi＝強権的に・容赦なく' }, { en: 'a hand made of iron (a robot hand)', ja: '鉄でできた手（ロボットの手）' },
+    { ms: 'Dia uruskan syarikat itu dengan tangan besi. Semua staf takut.', en: 'He runs the company with an iron fist. All the staff are afraid.', ja: '彼は会社を強権的に動かしていて、社員はみな怖がっています。' },
+    { en: 'English «an iron fist» is the same picture. Usually «dengan tangan besi».', ja: '英語の an iron fist と同じ発想です。ふつう «dengan tangan besi» の形で使います。' }),
   // 🦶 kaki
   I('L-0961', 'kaki bangku', 'kaki', 'kaki', 'badsport', { en: 'hopeless at football (or sport)', ja: 'サッカーが下手な人・運動音痴' }, { en: 'the leg of a stool', ja: '腰掛けの脚' },
     { ms: 'Saya kaki bangku. Saya tidak pandai main bola.', en: 'I’m hopeless at football. I can’t play well.', ja: '私は運動音痴です。サッカーが下手です。' }),
@@ -98,6 +108,11 @@ export const IDIOMS: Idiom[] = [
   I('L-2082', 'kaki bola', 'kaki', 'kaki', 'fan', { en: 'football fan', ja: 'サッカー好き（kaki＝〜好き）' }, { en: 'a footballer’s leg', ja: 'サッカー選手の脚' },
     { ms: 'Ayah saya kaki bola. Dia tengok bola setiap malam.', en: 'My father is a football fan. He watches football every night.', ja: '父はサッカー好きで、毎晩サッカーを見ます。' },
     { en: '«kaki» + a hobby = a fan of it. Careful: «kaki bangku» is the opposite, someone hopeless at football.', ja: '«kaki»＋趣味＝それが好きな人。«kaki bangku» は逆で、サッカーが下手な人です。' }),
+  I('L-2417', 'kaki judi', 'kaki', 'kaki', 'gamble', { en: 'a gambler (fond of gambling)', ja: 'ギャンブル好き（の人）' }, { en: 'the leg of a gambling table', ja: '賭博台の脚' },
+    { ms: 'Dia kaki judi. Semua gaji dia habis setiap bulan.', en: 'He’s a gambler. His whole salary is gone every month.', ja: '彼はギャンブル好きで、毎月給料が全部なくなります。' },
+    { en: 'Like «kaki bola»: «kaki» + a pastime = someone fond of it. With a vice it is a criticism.', ja: '«kaki bola» と同じく «kaki»＋趣味＝それが好きな人。悪い習慣なら非難の言葉になります。' }),
+  I('L-2418', 'kaki botol', 'kaki', 'kaki', 'drink', { en: 'a heavy drinker (of alcohol)', ja: '大酒飲み・酒好き' }, { en: 'the bottom of a bottle', ja: '瓶の底' },
+    { ms: 'Dulu dia kaki botol, tetapi sekarang dia minum air sahaja.', en: 'He used to be a heavy drinker, but now he only drinks water.', ja: '昔は大酒飲みでしたが、今は水しか飲みません。' }),
   // 👁️ mata
   I('L-0962', 'mata duitan', 'mata', 'mata', 'money', { en: 'money-minded, greedy for money', ja: '金に目がない' }, { en: 'eyes shaped like coins', ja: 'お金の形の目' },
     { ms: 'Orang itu mata duitan. Dia hanya fikir tentang duit.', en: 'That person is greedy for money. He only thinks about money.', ja: 'あの人は金に目がない。お金のことしか考えていません。' }),
@@ -109,6 +124,12 @@ export const IDIOMS: Idiom[] = [
     { en: 'Kamus Dewan’s first sense is «mata keranjang» (a womaniser), so use it for shopping and food, not about people.', ja: 'Kamus Dewan の第一義は «mata keranjang»（浮気っぽい）なので、買い物や食べ物について使い、人には使わないほうが無難です。' }),
   I('L-2085', 'putih mata', 'mata', 'mata', 'miss', { en: 'left with nothing, missing out (and feeling ashamed)', ja: '機会を逃して何も得られない・恥をかく' }, { en: 'the white of the eye', ja: '白目' },
     { ms: 'Kalau kita lambat, kita akan putih mata. Tiket sudah habis.', en: 'If we’re late we’ll miss out. The tickets will be gone.', ja: '遅れたら何も手に入りません。チケットは売り切れです。' }),
+  I('L-2419', 'mata air', 'mata', 'mata', 'dear', { en: 'sweetheart (casual speech)', ja: '恋人（くだけた言い方）' }, { en: 'water from your eyes (tears)', ja: '目から出る水（涙）' },
+    { ms: 'Siapa perempuan itu? Dia mata air awak, ya?', en: 'Who’s that girl? Is she your sweetheart?', ja: 'あの女の人は誰？あなたの恋人でしょ？' },
+    { en: 'Casual speech (Kamus Dewan marks it bp). Its first meaning is a spring, where water comes out of the ground. Tears are «air mata», the other way round.', ja: 'くだけた言い方です（Kamus Dewan では bp）。第一義は「泉」。涙は語順が逆の «air mata» です。' }),
+  I('L-2420', 'gelap mata', 'mata', 'mata', 'angry', { en: 'blind with rage, losing control', ja: '（怒りなどで）理性を失う・かっとなる' }, { en: 'dark eyes (the colour)', ja: '黒い目（目の色）' },
+    { ms: 'Dia gelap mata sampai pukul pintu kereta itu.', en: 'He was so angry he lost control and hit the car door.', ja: '彼はかっとなって、車のドアをたたいてしまいました。' },
+    { en: 'Kamus Dewan also gives it for feeling faint; the sentence tells you which.', ja: 'Kamus Dewan には「めまいがする」の意味もあります。文で判断します。' }),
   // 👄 mulut
   I('L-0960', 'mulut murai', 'mulut', 'mulut', 'talk', { en: 'chatterbox', ja: 'おしゃべりな人' }, { en: 'a magpie-robin’s beak', ja: 'シキチョウのくちばし' },
     { ms: 'Adik saya mulut murai. Dia bercakap dari pagi sampai malam.', en: 'My little sister is a chatterbox. She talks from morning till night.', ja: '妹はおしゃべりです。朝から晩まで話しています。' }),
@@ -123,6 +144,9 @@ export const IDIOMS: Idiom[] = [
   I('L-2089', 'mulut tempayan', 'mulut', 'mulut', 'secret', { en: 'can\'t keep a secret', ja: '口が軽い・秘密を守れない' }, { en: 'the wide mouth of a water jar', ja: '水がめの広い口' },
     { ms: 'Jangan beritahu dia. Dia mulut tempayan.', en: 'Don’t tell her. She can’t keep a secret.', ja: '彼女には言わないで。口が軽いから。' },
     { en: 'A «tempayan» is a big water jar with a wide mouth: whatever goes in comes out.', ja: '«tempayan» は口の広い大きな水がめ。入れたものがすぐ出てしまう、という絵です。' }),
+  I('L-2421', 'buah mulut', 'mulut', 'mulut', 'gossip', { en: 'the talk of the town (what everyone is talking about)', ja: 'うわさの種・評判の的' }, { en: 'fruit in your mouth', ja: '口の中の果物' },
+    { ms: 'Cerita itu menjadi buah mulut orang kampung.', en: 'That story became the talk of the village.', ja: 'その話は村じゅうのうわさになりました。' },
+    { en: 'Usually «menjadi buah mulut (orang)». Kamus Dewan gives «buah bibir» as the same.', ja: 'ふつう «menjadi buah mulut (orang)» の形。Kamus Dewan では «buah bibir» と同じ意味です。' }),
   // 🧠 kepala
   I('L-0954', 'kepala batu', 'kepala', 'kepala', 'stubborn', { en: 'stubborn (person)', ja: '頑固（な人）' }, { en: 'a head made of stone', ja: '石でできた頭' },
     { ms: 'Abang kepala batu. Dia tidak mahu dengar cakap ibu.', en: 'My older brother is stubborn. He won’t listen to Mum.', ja: '兄は頑固で、母の言うことを聞きません。' }),
@@ -133,6 +157,12 @@ export const IDIOMS: Idiom[] = [
   I('L-2091', 'ringan kepala', 'kepala', 'kepala', 'quick', { en: 'quick to understand what is taught', ja: '飲み込みが早い' }, { en: 'a light head (dizzy)', ja: '頭がふらふらする' },
     { ms: 'Pelajar itu ringan kepala. Dia cepat faham.', en: 'That student is a quick learner. He understands fast.', ja: 'あの学生は飲み込みが早く、すぐ理解します。' },
     { en: 'Not English «light-headed» (dizzy): «ringan kepala» is praise.', ja: '英語の light-headed（めまい）とは違い、ほめ言葉です。' }),
+  I('L-2422', 'berat kepala', 'kepala', 'kepala', 'slow', { en: 'slow to understand', ja: '飲み込みが遅い・物分かりが悪い' }, { en: 'a head that weighs a lot', ja: '重量のある頭' },
+    { ms: 'Saya berat kepala. Saya perlu belajar lebih lama daripada kawan-kawan.', en: 'I’m a slow learner. I need to study longer than my friends.', ja: '私は飲み込みが遅いので、友達より長く勉強しなければなりません。' },
+    { en: 'The opposite of «ringan kepala». Kamus Dewan also lists worried and a headache, so the sentence decides.', ja: '«ringan kepala» の反対。Kamus Dewan には「悩んでいる」「頭痛」の意味もあるので、文で判断します。' }),
+  I('L-2423', 'kepala udang', 'kepala', 'kepala', 'slow', { en: 'very foolish (an insult)', ja: 'とても愚かな（悪口）' }, { en: 'a prawn’s head', ja: 'エビの頭' },
+    { ms: 'Jangan panggil adik kepala udang. Itu tidak baik.', en: 'Don’t call your little brother an idiot. That’s not nice.', ja: '弟を「ばか」と呼ばないで。よくないよ。' },
+    { en: 'Rude: learn to recognise it, and don’t say it to anyone.', ja: '失礼な言葉です。聞いてわかれば十分で、人には使わないでください。' }),
   // 🦴 tulang · darah · muka
   I('L-0956', 'ringan tulang', 'lain', 'tulang', 'help', { en: 'hard-working, always ready to help', ja: '働き者・まめな' }, { en: 'having light bones', ja: '骨が軽い' },
     { ms: 'Adik ringan tulang. Dia selalu menolong ibu di dapur.', en: 'My little sister is hard-working. She always helps Mum in the kitchen.', ja: '妹は働き者で、いつも台所で母を手伝います。' }),

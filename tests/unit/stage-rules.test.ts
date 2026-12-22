@@ -58,8 +58,8 @@ describe('rule data against the ledger (ported from Cikgu Sensai, test_whole_wor
   const { rules } = loadRules();
   const roots = JSON.parse(readFileSync(join(rulesDir, 'malay-roots.json'), 'utf8')).roots;
   const ledger = loadLedger();
-  it('is consistent with the current ledger snapshot (L-0001 to L-2416)', () => {
-    expect(ledger.at(-1)!.ID).toBe('L-2416');
+  it('is consistent with the current ledger snapshot (L-0001 to L-2425)', () => {
+    expect(ledger.at(-1)!.ID).toBe('L-2425');
     expect(ruleProblems({ rules, roots, ledger })).toEqual([]);
   });
   it('every whole word is the first ledger row of its form, at the chapter the rule says', () => {
