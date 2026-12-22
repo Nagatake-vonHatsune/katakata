@@ -425,7 +425,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): vo
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
       recordAnswer(ok, { id: nomborItem(q), game: 'nombor', answer: answer ?? null, right: q.dir === 'pick' ? shownLabel(q.options[q.answer]) : q.reading.text });
-      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => x.dir, key: `nombor:${part}:${level}` });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `nombor:${part}:${level}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),

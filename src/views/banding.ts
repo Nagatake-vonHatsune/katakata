@@ -386,7 +386,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
       recordAnswer(ok, { id: l2 ? bandingItem2(q as BandingQuestion2) : bandingItem(q as BandingQuestion), game: 'banding', answer: answer ?? null, right: q.reading.text });
-      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => x.dir, key: `banding:${part}:${l2 ? 2 : 1}` });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `banding:${part}:${l2 ? 2 : 1}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),

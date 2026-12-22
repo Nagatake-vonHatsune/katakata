@@ -129,7 +129,7 @@ export function isFollowUp(q: unknown): boolean {
 export interface FollowUpOptions<Q> {
   /** The question's identity for «a different question»: its sentence, or its idiom / word for the Lanjutan trainers. */
   idOf: (q: Q) => string;
-  /** The kind of question (pick, build, reply …): the follow-up is the same kind, and takes the place of one. */
+  /** The kind of question (pick, build, reply …, with its chapter where a round mixes chapters): the follow-up is the same kind, and takes the place of one. */
   kindOf?: (q: Q) => string;
   /** The drill's fresh-rounds key: the follow-up also avoids the drill's last runs, and is noted in the current run. */
   key?: string;
@@ -139,7 +139,7 @@ export interface FollowUpOptions<Q> {
 
 /**
  * After a miss at `index`: a different question of the same concept a few places later in the round (in place). The new
- * question comes from `make` (a fresh round of the same part and level), is the same kind of question where it can be, and
+ * question comes from `make` (a fresh round of the same part and level), is the same kind of question (when `kindOf` is given), and
  * is neither the missed one nor any other in the round (nor, with `key`, one of the drill's last runs). It takes the place of
  * a later question of the same kind (FOLLOW_UP_GAP places on, or the nearest after), so a round keeps its length and its mix
  * of kinds. Returns it, or null when the miss was the last question, was itself a follow-up, the round already has
@@ -159,16 +159,18 @@ export function followUp<Q extends object>(qs: Q[], index: number, make: () => Q
   const kind = o.kindOf?.(missed);
   const sameKind = kind === undefined ? pool : pool.filter((q) => o.kindOf!(q) === kind);
   const fresh = (list: Q[]) => list.filter((q) => !recent.has(runId(q)));
-  const choice = [fresh(sameKind), sameKind, fresh(pool), pool].find((l) => l.length)!;
+  // With kinds, only a question of the same kind will do (a round's mix of kinds and chapters stays as it was drawn).
+  const choice = [fresh(sameKind), sameKind].find((l) => l.length);
+  if (!choice) return null;
   const pick = choice[Math.floor(Math.random() * choice.length)];
   // The place: a later question of the follow-up's kind, FOLLOW_UP_GAP on or the nearest after (or before) that.
   const target = Math.min(index + 1 + FOLLOW_UP_GAP, qs.length - 1);
   const later = qs.map((_, k) => k).filter((k) => k > index && !followUps.has(qs[k]));
   if (!later.length) return null;
   const pickKind = o.kindOf?.(pick);
-  const same = pickKind === undefined ? [] : later.filter((k) => o.kindOf!(qs[k]) === pickKind);
-  const byDistance = (ks: number[]) => ks.slice().sort((a, b) => Math.abs(a - target) - Math.abs(b - target) || b - a)[0];
-  const slot = same.length ? byDistance(same) : byDistance(later);
+  const slots = pickKind === undefined ? later : later.filter((k) => o.kindOf!(qs[k]) === pickKind);
+  if (!slots.length) return null;
+  const slot = slots.slice().sort((a, b) => Math.abs(a - target) - Math.abs(b - target) || b - a)[0];
   followUps.add(pick);
   qs[slot] = pick;
   if (o.key) replaceLatestRun(o.key, qs.map(runId));

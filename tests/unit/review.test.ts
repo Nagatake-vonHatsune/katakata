@@ -5,6 +5,7 @@ import { forgetRecent, freshRound, recentRuns } from '../../src/core/fresh';
 import { conceptOf, followUp, isConceptItem, isFollowUp, mergeReview, noteMiss, noteRight, REVIEW_NEEDED } from '../../src/core/review';
 import { conceptLabel, conceptRoute } from '../../src/views/semak';
 import { round as kalaRound, kalaItem } from '../../src/core/kala';
+import { round2 as sifatRound2 } from '../../src/core/sifat';
 import { mergeStates } from '../../src/core/savefile';
 
 describe('concept review: concepts', () => {
@@ -106,6 +107,17 @@ describe('concept review: the follow-up question', () => {
       expect(recentRuns('t:kala')[0]).toContain(f.reading.text);
       // a missed follow-up is not followed up again
       expect(followUp(qs, qs.indexOf(f), make, { idOf: (q) => q.reading.text })).toBeNull();
+    }
+  });
+
+  it('keeps a Level 2 round\'s mix of chapters when the kind names the chapter', () => {
+    const kindOf = (q: { dir: string; ch?: number }) => `${q.dir}:${q.ch ?? ''}`;
+    for (let n = 0; n < 40; n++) {
+      const make = () => sifatRound2('warna', Math.random, 8, 15);
+      const qs = make();
+      const mix = qs.map((q) => q.ch).sort().join();
+      for (let k = 0; k < qs.length - 1; k++) followUp(qs, k, make, { idOf: (q) => q.reading.text, kindOf });
+      expect(qs.map((q) => q.ch).sort().join()).toBe(mix);
     }
   });
 

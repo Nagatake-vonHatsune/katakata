@@ -641,7 +641,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, 
       answered = true;
       if (ok) right++;
       recordAnswer(ok, { id: sifatItem(q), game: 'sifat', answer: answer ?? null, right: q.reading.text });
-      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => x.dir, key: `sifat:${part}:${level}` });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => `${x.dir}:${(x as { ch?: number }).ch ?? ''}`, key: `sifat:${part}:${level}` });
       const pic = feedbackPicture(q);
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
