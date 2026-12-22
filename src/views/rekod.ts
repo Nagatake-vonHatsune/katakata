@@ -10,7 +10,7 @@ import { button, confirmDialog, h, mount, progressBar, toast } from '../core/ui'
 import { stampEl } from './stamps';
 import { topBar } from './widgets';
 import { semakList } from './semak';
-import { dueConcepts } from '../core/review';
+import { dueConcepts, upcomingConcepts } from '../core/review';
 import { flamesLine, flamesText } from './stretch';
 
 export function applyTheme(): void {
@@ -81,7 +81,7 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
         ),
         h('p', { class: 'muted small center' }, t('home.streak_rest')),
         scoreRecords(),
-        dueConcepts().length ? h('section', { class: 'card-box semak-box' }, h('h2', null, '🔁 ' + t('rekod.semak')), semakList(go)) : null,
+        dueConcepts().length || upcomingConcepts().length ? h('section', { class: 'card-box semak-box' }, h('h2', null, '🔁 ' + t('rekod.semak')), semakList(go)) : null,
         h('section', { class: 'card-box' }, h('h2', null, t('rekod.stamps')), stamps.length ? h('div', { class: 'stamp-grid' }, stamps.map(stampEl)) : h('p', { class: 'muted' }, t('rekod.no_stamps'))),
         h(
           'section',
