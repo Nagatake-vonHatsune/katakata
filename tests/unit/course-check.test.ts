@@ -1,0 +1,91 @@
+// The checks for a course in another language (tools/course-check.mjs, content/rules/en.json): every fixture, the words gate, and that a
+// pack with a deliberate mistake fails with a message that names it. The English course on disk must pass.
+import { describe, expect, it } from 'vitest';
+import { courseProblems, courseRowProblems, courses, loadCourse, readingTexts, ruleHits, withEnding, WordGate } from '../../tools/course-check.mjs';
+import { cardGlossProblems, loadTabs } from '../../tools/ledger/multilingual.mjs';
+import fixtures from '../../content/rules/en-fixtures.json';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Any = any;
+const en: Any = loadCourse('en');
+const copy = (): Any => structuredClone(en);
+
+describe('the English rules', () => {
+  it('leave right English alone at its chapter', () => {
+    for (const [ch, text] of fixtures.clean as Array<[number, string]>) expect(ruleHits(en.rules, text, ch), `${ch}: ${text}`).toEqual([]);
+  });
+
+  it('catch each slip and each pattern used too early', () => {
+    for (const [ch, text, rule] of fixtures.caught as Array<[number, string, string]>) expect(ruleHits(en.rules, text, ch).map((h: Any) => h.id), `${ch}: ${text}`).toContain(rule);
+  });
+
+  it('have a fixture for every rule', () => {
+    const covered = new Set(fixtures.caught.map((x) => x[2]));
+    for (const r of [...en.rules.structures, ...en.rules.never]) expect(covered.has(r.id), r.id).toBe(true);
+  });
+
+  it('know the words of the chapter and no others', () => {
+    const gate = new WordGate(en.rules, en.packs);
+    for (const w of fixtures.words) expect(gate.unknown(w.text, w.chapter)).toEqual(w.unknown);
+  });
+
+  it('open the regular forms of a word', () => {
+    expect(withEnding('study', 's')).toContain('studies');
+    expect(withEnding('watch', 's')).toContain('watches');
+    expect(withEnding('go', 's')).toContain('goes');
+    expect(withEnding('make', 'ing')).toContain('making');
+    expect(withEnding('stop', 'ed')).toContain('stopped');
+    expect(withEnding('big', 'er')).toContain('bigger');
+    expect(withEnding('busy', 'est')).toContain('busiest');
+    const pack = (chapter: number, text: string, pos: string) => ({ chapter, cards: [{ text, pos }] });
+    const gate = new WordGate(en.rules, [pack(1, 'go', 'verb'), pack(2, 'book', 'noun')]);
+    expect([gate.known('went', 8), gate.known('went', 9), gate.known('books', 1), gate.known('books', 2), gate.known('going', 3), gate.known('going', 4)]).toEqual([false, true, false, true, false, true]);
+  });
+});
+
+describe('the English course on disk', () => {
+  it('is the one course beside Malay, and passes', () => {
+    expect(courses()).toContain('en');
+    expect(courseProblems(en)).toEqual([]);
+  });
+
+  it('stands on the English tab of the shared word sheet, word and meaning', () => {
+    const tabs: Any = loadTabs();
+    expect(courseRowProblems(en, tabs.english.rows, 'English')).toEqual([]);
+    const cards = en.packs.flatMap((p: Any) => p.cards.map((c: Any) => ({ id: c.id, gloss_en: c.meaning.en, gloss_ja: c.meaning.ja })));
+    expect(cardGlossProblems(tabs, cards, 'english')).toEqual([]);
+  });
+});
+
+describe('a pack with a mistake fails', () => {
+  const cases: Array<[string, (c: Any) => void, RegExp]> = [
+    ['a word not taught yet', (c) => (c.packs[0].patterns[0].sentences[1].text = 'Good morning, passenger.'), /«passenger», not taught by chapter 1/],
+    ['a pattern from a later chapter', (c) => (c.packs[0].dialogue.lines[2].wrong[0].text = "I'll see you later."), /future, will, going to starts in chapter 9/],
+    ['an English meaning that is the sentence', (c) => (c.packs[0].patterns[0].sentences[0].meaning.en = c.packs[0].patterns[0].sentences[0].text), /its en meaning is the sentence itself/],
+    ['the same sentence twice', (c) => (c.packs[0].patterns[1].sentences[1].text = c.packs[0].patterns[0].sentences[1].text), /is in en-c01-f01 and en-c01-f02/],
+    ['a reply step with no wrong replies', (c) => delete c.packs[0].dialogue.lines[3].wrong, /en-c01-s04 has no wrong replies/],
+    ['Japanese missing', (c) => (c.packs[0].cards[4].meaning.ja = 'afternoon'), /«afternoon» is not Japanese/],
+    ['a missing language', (c) => delete c.packs[0].cards[4].meaning.ms, /must have required property 'ms'/],
+    ['the same word twice', (c) => (c.packs[0].cards[4].text = c.packs[0].cards[3].text), /is already en-c01-004/],
+    ['a word in the reading not taught yet', (c) => (c.readings[0].lines[0].text = 'Good morning, passenger.'), /reading «Good morning, passenger.» uses «passenger»/],
+    ['no reading', (c) => (c.readings = []), /chapter 1 has no reading/],
+  ];
+  for (const [name, spoil, want] of cases)
+    it(name, () => {
+      const c = copy();
+      spoil(c);
+      expect(courseProblems(c).join('\n')).toMatch(want);
+    });
+
+  it('a card with no row, and a row with another word', () => {
+    const rows = [{ ID: 'E-0001', English: 'hello', 'Kata-Kata (card IDs)': 'en-c01-002' }];
+    const c = { lang: 'en', packs: [{ cards: [{ id: 'en-c01-001', text: 'hello' }, { id: 'en-c01-002', text: 'hi' }] }] };
+    expect(courseRowProblems(c, rows, 'English')).toEqual(['en-c01-002 «hi» stands on E-0001 «hello»', 'en-c01-001 «hello» is on no row of the shared word sheet']);
+  });
+
+  it('a reading is checked with every value of its pools', () => {
+    const texts = readingTexts(en.readings[0]);
+    expect(texts.some((t: string) => t.includes('{'))).toBe(false);
+    for (const v of en.readings[0].pools.greet) expect(texts.some((t: string) => t.includes(v.text))).toBe(true);
+  });
+});
