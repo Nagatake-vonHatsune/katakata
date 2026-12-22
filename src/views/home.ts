@@ -13,6 +13,7 @@ import { checkpointBar, flamesLine } from './stretch';
 import { teacher } from '../core/teacher';
 import { launcher, teacherMenu, type TeacherNav } from './teacher';
 import { activeSlot, ME } from '../core/slots';
+import { dueConcepts } from '../core/review';
 
 export interface Nav extends TeacherNav {
   go(route: string): void;
@@ -96,6 +97,10 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
             checkpointBar(ch),
             h('span', { class: 'small cp-status' }, flamesLine(ch)),
           )
+        : null,
+      // Concept review: only when an idea waits, so a learner with none sees Home as before.
+      dueConcepts().length
+        ? h('button', { class: 'semak-cta', type: 'button', onclick: () => nav.go('semak') }, '🔁 ' + t('home.semak', { n: dueConcepts().length }))
         : null,
       h(
         'nav',

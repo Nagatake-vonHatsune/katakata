@@ -5,8 +5,8 @@
 // Level 2 (#/kala/ms/<part>/2, A2): the affixed verbs and time words of chapters 9 to 11 («di-» and «pagi tadi» from chapter 9,
 // ber- verbs and «Setiap pagi … pukul …» from 10, meN- verbs from 11); a learner before chapter 9 never sees it. Level 2 rounds
 // have their own records (state.kala2) and mistake IDs (kala:ms2:…).
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
 import {
   activitiesFor, activity, AKAN_WHEN, approxSentence, buildMatches, DAILY, hsEpisodes2, hsEpisodeUrl, hsEpisodeUrl2, HS_EPISODES, KALA_PART_ICON, KALA_PART_MS, KALA_PARTS, kalaItem,
   kalaLevel2, kerapSentence, L2_PART_CHAPTER, L2_PARTS, l2Open, PART_FORMS, PART_FORMS2, round, sentence, sentenceChapter, subjectsFor, SUBJECTS, THINGS,
@@ -15,7 +15,6 @@ import {
 import { currentChapter } from '../core/progress';
 import { isTeacherMode } from '../core/teacher';
 import { HANASHISHOU_URL } from '../core/bridge';
-import { logMistake } from '../core/mistakes';
 import { update } from '../core/state';
 import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
@@ -360,7 +359,9 @@ function promptFor(q: KalaQuestion): string {
 
 function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, level?: KalaLevel2): void {
   const l2 = level !== undefined;
-  const qs = freshRound(`kala:ms:${part}:${level ?? 1}`, () => round(part, Math.random, 8, level), (q) => q.reading.text);
+  const make = () => round(part, Math.random, 8, level);
+  const idOf = (q: KalaQuestion) => q.reading.text;
+  const qs = reviewRound(`kala:ms:${part}:${level ?? 1}`, make, idOf, kalaItem);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -372,7 +373,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, l
     const body = h('div', { class: 'stack' });
     const finish = (ok: boolean, answer?: string | null) => {
       if (ok) right++;
-      else logMistake({ id: kalaItem(q), game: 'kala', answer: answer ?? null, right: q.reading.text });
+      recordAnswer(ok, { id: kalaItem(q), game: 'kala', answer: answer ?? null, right: q.reading.text });
+      if (!ok) followUp(qs, i, make, { idOf, kindOf: (x) => x.dir, key: `kala:ms:${part}:${level ?? 1}` });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
         readingBox(q.reading),

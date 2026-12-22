@@ -26,16 +26,23 @@ export function noteRun(key: string, ids: string[]): void {
   memory.set(key, [ids, ...recentRuns(key)].slice(0, FRESH_KEEP));
 }
 
+/** Replace the newest noted run of a drill (a round changed after it was drawn: a concept-review follow-up). */
+export function replaceLatestRun(key: string, ids: string[]): void {
+  const runs = recentRuns(key);
+  memory.set(key, [ids, ...runs.slice(1)].slice(0, FRESH_KEEP));
+}
+
 /**
  * A round of a drill that repeats as little as it can of the drill's last runs: `make` draws a round, `idOf` names an item
  * (its Malay sentence, usually). The first round with no repeat is taken; otherwise the one with the fewest, from `tries` (a repeat of the last run counts
  * double).
  */
-export function freshRound<Q>(key: string, make: () => Q[], idOf: (q: Q) => string, tries = FRESH_TRIES): Q[] {
-  // A repeat of the last run weighs more than one of the run before it.
+export function freshRound<Q>(key: string, make: () => Q[], idOf: (q: Q) => string, tries = FRESH_TRIES, penalty?: (q: Q) => number): Q[] {
+  // A repeat of the last run weighs more than one of the run before it. `penalty` adds weight of its own (concept review: a
+  // question the learner missed weighs more than any repeat, so a review asks other questions on the same idea).
   const weight = new Map<string, number>();
   recentRuns(key).forEach((run, age) => run.forEach((id) => weight.set(id, Math.max(weight.get(id) ?? 0, FRESH_KEEP - age))));
-  const repeats = (r: Q[]) => r.reduce((n, q) => n + (weight.get(idOf(q)) ?? 0), 0);
+  const repeats = (r: Q[]) => r.reduce((n, q) => n + (weight.get(idOf(q)) ?? 0) + (penalty?.(q) ?? 0), 0);
   let best = make();
   let score = repeats(best);
   for (let i = 1; i < tries && score > 0; i++) {
