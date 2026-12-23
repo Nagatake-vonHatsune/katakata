@@ -97,7 +97,7 @@ describe('the English course', () => {
     for (const id of english.cards.keys()) expect(malay.cards.has(id), id).toBe(false);
     for (const id of [...english.frames.keys(), ...english.lines.keys()]) expect(id.startsWith('en-'), id).toBe(true);
     expect([...malay.cards.keys()].every((id) => id.startsWith('ms-'))).toBe(true);
-    expect(packs.length).toBe(malay.chapters.length + malay.scenes.length + malay.stretch.length + english.chapters.length);
+    expect(packs.length).toBe(malay.chapters.length + malay.scenes.length + malay.stretch.length + english.chapters.length + contentFor('ja').chapters.length);
   });
 
   it('builds class prep, today, the dialogue and the class activities', () => {
@@ -250,6 +250,8 @@ describe('strings that name the language being learnt', () => {
       setCourse('en');
       expect(t('app.subtitle')).toBe(dicts[l]['app.subtitle@en']);
       expect([t('bacaan.true'), t('bacaan.false')]).toEqual(['True', 'False']);
+      setCourse('ja');
+      expect(t('app.subtitle')).toBe(dicts[l]['app.subtitle@ja']);
       setCourse('ms');
     }
     setLang('en');

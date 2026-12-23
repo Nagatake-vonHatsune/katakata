@@ -2,6 +2,7 @@
 import { content, support } from '../../core/content';
 import { course } from '../../core/course';
 import { getLang, t } from '../../core/i18n';
+import { isJapanese, jaBuilt, jaTiles } from '../../core/ja';
 import type { Step } from '../../core/session';
 import { speak } from '../../core/tts';
 import { add, button, h, shuffle } from '../../core/ui';
@@ -14,7 +15,7 @@ import { actionLine } from '../../views/action';
 type SusunStep = Extract<Step, { kind: 'susun' }>;
 
 export function tiles(sentence: string): string[] {
-  return sentence.split(/\s+/).filter(Boolean);
+  return isJapanese(sentence) ? jaTiles(sentence) : sentence.split(/\s+/).filter(Boolean);
 }
 
 /** Shuffle, but never hand back the sentence already in order. */
@@ -40,7 +41,7 @@ export function bankTiles(example: string, decoys: string[] = []): string[] {
 
 /** Right when the built tiles are the sentence: a decoy left in, or a tile left out, is not. */
 export function isBuilt(built: string[], example: string): boolean {
-  return built.join(' ') === tiles(example).join(' ');
+  return isJapanese(example) ? jaBuilt(built, example) : built.join(' ') === tiles(example).join(' ');
 }
 
 function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {

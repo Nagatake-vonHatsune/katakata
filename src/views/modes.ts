@@ -3,6 +3,7 @@ import { firstStepsUrl } from '../core/bridge';
 import { content, frameMeaning, gloss, srsKey, support } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
+import { kanaOf, plain } from '../core/ja';
 import { passageFor } from '../core/bacaan';
 import { drillPack } from '../core/latihan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
@@ -116,7 +117,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
 /** Another course's drills for a chapter: one button to its pack. */
 function courseDrills(chapter: number, nav: ModeNav): Array<HTMLElement | null> {
   const p = drillPack(chapter);
-  const more = course === 'en' ? firstStepsUrl(chapter) : null;
+  const more = course === 'ms' ? null : firstStepsUrl(chapter, course);
   return [
     p ? button(`🎯 ${t('mode.latihan')} · ${p.title.text}`, () => nav.go(`latihan/${p.id}`), 'btn btn-wide latihan-btn') : null,
     // The same subject by phrase, in Hanashishou's «First steps» (its return button comes back here).
@@ -269,7 +270,7 @@ export function renderJaring(root: HTMLElement, nav: ModeNav): void {
     list.replaceChildren(
       ...groups
         .map((g) => {
-          const cards = g.cards.filter((c) => state.srs[srsKey(c.id)] && (!q || c.term.toLowerCase().includes(q) || gloss(c, lang).toLowerCase().includes(q) || c.gloss_en.toLowerCase().includes(q)));
+          const cards = g.cards.filter((c) => state.srs[srsKey(c.id)] && (!q || (plain(c.term) + ' ' + kanaOf(c.term)).toLowerCase().includes(q) || gloss(c, lang).toLowerCase().includes(q) || c.gloss_en.toLowerCase().includes(q)));
           if (!cards.length) return null;
           return h(
             'section',

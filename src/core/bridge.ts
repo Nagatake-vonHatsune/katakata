@@ -3,6 +3,7 @@
 // Card state is SM-2 in both apps, so progress carries over as-is.
 import hanashishou from '../../content/bridge/hanashishou-ms.json';
 import { content, srsKey } from './content';
+import type { Course } from './course';
 import type { AppState, SrsState } from './types';
 
 export const HANASHISHOU_URL = 'https://hanashishou.vonhatsune.workers.dev/';
@@ -11,10 +12,12 @@ export const hanashishouImportUrl = (lang: string) => `${HANASHISHOU_URL}#/katak
 /** Hanashishou's «First steps» chapter (content/primer/en, English for beginners by phrase) that goes with a chapter of the English
  *  course, where there is one: chapter 6 (comparing) has none. */
 export const FIRST_STEPS: Record<number, string> = { 1: 'hello', 2: 'me', 3: 'numbers', 4: 'time', 5: 'food', 7: 'around', 8: 'shop', 9: 'health' };
+/** The same for the Japanese course (content/primer/ja, whose chapter IDs start with «ja-»). */
+export const FIRST_STEPS_JA: Record<number, string> = Object.fromEntries(Object.entries(FIRST_STEPS).map(([n, id]) => [n, `ja-${id}`]));
 /** The link to it, with the way back to the chapter (Hanashishou SPEC 8.2), or null. */
-export function firstStepsUrl(chapter: number): string | null {
-  const id = FIRST_STEPS[chapter];
-  return id ? `${HANASHISHOU_URL}#/primer/${id}?target=en&from=katakata&back=${encodeURIComponent(`#/en/sedia/${chapter}`)}` : null;
+export function firstStepsUrl(chapter: number, c: Course = 'en'): string | null {
+  const id = c === 'en' ? FIRST_STEPS[chapter] : c === 'ja' ? FIRST_STEPS_JA[chapter] : undefined;
+  return id ? `${HANASHISHOU_URL}#/primer/${id}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
 export const WORD_LIBRARY_KIND = 'katakata-word-library';
 

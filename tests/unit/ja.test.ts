@@ -1,0 +1,138 @@
+// Japanese as a language to learn (src/core/ja.ts, content/ja): the reading marks and tile cuts, the word orders that are as right as the
+// model, romaji, the voice's text; and the Japanese course's sessions, drills, reading, teacher page and timed test.
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../../src/core/bacaan';
+import { firstStepsUrl } from '../../src/core/bridge';
+import { activities, buildSlides } from '../../src/core/classroom';
+import { content, contentFor, setCourse } from '../../src/core/content';
+import { courseAvailable, courseInfo, readRoute, routeIn } from '../../src/core/course';
+import { hasCourseGuru, loadCourseGuru } from '../../src/core/course-guru';
+import { CUT, hasMarks, jaBuilt, jaOrders, jaSpeech, jaTiles, kanaOf, plain, romaji, rubyParts, squash } from '../../src/core/ja';
+import { drillPacks, drillSteps } from '../../src/core/latihan';
+import { buildDialogue, buildSedia, buildToday, replyOptions } from '../../src/core/session';
+import { buildMatches, itemId, silapPool, silapQuestion, silapRound, tilesOf } from '../../src/core/silap';
+import { defaultState, replaceState } from '../../src/core/state';
+
+const S = '{私|わたし}‿は {学生|がくせい}‿です。';
+const japanese = contentFor('ja');
+const rng = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+
+beforeEach(async () => {
+  setCourse('ms');
+  await replaceState(defaultState());
+});
+afterEach(() => setCourse('ms'));
+
+describe('marked Japanese text', () => {
+  it('reads plain, in kana, and in pieces; other text is left alone', () => {
+    expect(plain(S)).toBe('私は 学生です。');
+    expect(kanaOf(S)).toBe('わたしは がくせいです。');
+    expect(squash(S)).toBe('私は学生です');
+    expect(rubyParts(S)).toEqual([{ base: '私', kana: 'わたし' }, 'は ', { base: '学生', kana: 'がくせい' }, 'です。']);
+    expect(hasMarks('Saya {name} pelajar.')).toBe(false);
+    for (const x of ['Selamat pagi!', 'I’m {name}.', 'おはよう']) expect(plain(x)).toBe(x);
+  });
+
+  it('cuts into tiles at spaces, at the marks, and after a comma or full stop', () => {
+    expect(jaTiles(S)).toEqual(['{私|わたし}', 'は', '{学生|がくせい}', 'です。']);
+    expect(jaTiles('はい、そうです。また {明日|あした}。')).toEqual(['はい、', 'そうです。', 'また', '{明日|あした}。']);
+  });
+
+  it('takes phrases in another right order, but never the predicate first, a topic after its object, or a broken phrase', () => {
+    const s = `{私|わたし}${CUT}は {明日|あした} {大阪|おおさか}${CUT}へ {行|い}きます。`;
+    const orders = jaOrders(s).map(squash);
+    expect(orders).toContain('私は明日大阪へ行きます');
+    expect(orders).toContain('明日私は大阪へ行きます');
+    expect(orders.every((o) => o.endsWith('行きます'))).toBe(true);
+    const shop = `{私|わたし}${CUT}は {大|おお}きい {店|みせ}${CUT}で {本|ほん}${CUT}を {買|か}います。`;
+    expect(jaBuilt(['本', 'を', '大きい', '店', 'で', '買います'], shop)).toBe(false);
+    expect(jaBuilt(['私', 'は', '本', 'を', '大きい', '店', 'で', '買います'], shop)).toBe(true);
+    expect(jaBuilt(['本', 'を', '私', 'は', '大きい', '店', 'で', '買います'], shop)).toBe(false);
+    expect(jaBuilt(['私', 'は', '店', 'で', '大きい', '本', 'を', '買います'], shop)).toBe(false);
+  });
+
+  it('gives romaji with long vowels, and は as wa where it is the particle', () => {
+    expect(romaji(`{水|みず}${CUT}を`)).toBe('mizu o');
+    expect(romaji('こんにちは')).toBe('konnichiwa');
+    expect(romaji('{東京|とうきょう}')).toBe('tōkyō');
+    expect(romaji('コーヒー')).toBe('kōhī');
+    expect(romaji('{切符|きっぷ}')).toBe('kippu');
+    expect(romaji('{金曜日|きんようび}')).toBe("kin'yōbi");
+    expect(romaji(S)).toBe('watashi wa gakusei desu.');
+  });
+
+  it('speaks from the kanji without spaces, and from kana where a voice may misread', () => {
+    expect(jaSpeech(S)).toBe('わたしは学生です。');
+    expect(jaSpeech('Selamat pagi')).toBe('Selamat pagi');
+  });
+});
+
+describe('the Japanese course', () => {
+  it('is behind teacher mode, with its own addresses and its own progress', () => {
+    expect(courseInfo('ja').open).toBe(false);
+    expect([courseAvailable('ja', false), courseAvailable('ja', true)]).toEqual([false, true]);
+    expect(readRoute('ja/latihan/c01/a', 'ms')).toEqual({ course: 'ja', route: 'latihan/c01/a', keep: false });
+    expect(routeIn('ja', 'guru/1')).toBe('ja/guru/1');
+    for (const id of [...japanese.cards.keys(), ...japanese.frames.keys(), ...japanese.lines.keys()]) expect(id.startsWith('ja-'), id).toBe(true);
+  });
+
+  it('explains every word, sentence and line in English and Malay', () => {
+    for (const c of japanese.cards.values()) expect([c.gloss_en, c.gloss_my].every((x) => x && !/[\u3040-\u30ff\u4e00-\u9fff]/.test(x)), c.id).toBe(true);
+    for (const ch of japanese.chapters) for (const l of ch.scenario.lines) expect(Boolean(l.en && l.my), l.id).toBe(true);
+  });
+
+  it('builds class prep, today, the dialogue and the class activities, with reasons for each wrong reply', () => {
+    setCourse('ja');
+    for (const ch of content.chapters) {
+      expect(buildSedia(ch.chapter).steps.length).toBeGreaterThan(10);
+      expect(buildToday().steps.length).toBeGreaterThan(5);
+      expect(buildDialogue(ch.chapter).steps.length).toBe(ch.scenario.lines.length - 1);
+      for (const a of activities({ kind: 'chapter', chapter: ch.chapter })) if (a.count) expect(buildSlides({ kind: 'chapter', chapter: ch.chapter }, a.id).length, a.id).toBeGreaterThan(0);
+      for (const l of ch.scenario.lines.slice(1)) {
+        const o = replyOptions(l.id);
+        expect(o.options.length, l.id).toBe(3);
+        for (const w of o.options.filter((x) => x.why)) expect([w.en, w.my].every(Boolean), l.id).toBe(true);
+      }
+    }
+  });
+
+  it('has a reading, a drill pack and a teacher page for each chapter', async () => {
+    expect(COURSE_PASSAGES.flatMap(shapeProblems)).toEqual([]);
+    expect(drillPacks('ja').map((p) => p.chapter)).toEqual(japanese.chapters.map((c) => c.chapter));
+    for (const ch of japanese.chapters) {
+      const p = passageFor(ch.chapter, 'ja')!;
+      for (let seed = 1; seed <= 20; seed++) {
+        const v = build(p, seeded(seed));
+        // A value drawn into a line leaves no slot behind; the reading marks are drawn, so they may stay.
+        for (const l of v.lines) for (const x of [l.ms, l.en, l.my]) expect(plain(x!), x).not.toMatch(/[{}‿]/);
+        for (const q of v.questions) expect(q.kind === 'truefalse' || q.answer < q.options.length).toBe(true);
+      }
+      expect(hasCourseGuru(ch.chapter, 'ja')).toBe(true);
+      expect((await loadCourseGuru(ch.chapter, 'ja'))!.chapter).toBe(ch.chapter);
+    }
+  });
+
+  it('its drills give different questions with one right answer, and tiles that build the sentence', () => {
+    for (const s of drillPacks('ja').flatMap(drillSteps)) {
+      const r = silapRound(s, rng(11)).map((q) => itemId(q.item));
+      expect(new Set(r).size).toBe(r.length);
+      for (const it of silapPool(s)) {
+        const q = silapQuestion(s, 'build', rng(3), it);
+        expect(buildMatches(q, tilesOf(it.ms)), it.ms).toBe(true);
+        expect(q.tiles!.length, it.ms).toBe(tilesOf(it.ms).length + 1);
+        for (const dir of ['gap', 'fix'] as const) {
+          const g = silapQuestion(s, dir, rng(2), it);
+          expect(g.options.length, it.ms).toBe(3);
+          expect(new Set(g.options.map((o) => plain(o.w ?? JSON.stringify(o)))).size, it.ms).toBe(3);
+        }
+      }
+    }
+  });
+
+  it('leads to the same chapter’s Japanese First steps in Hanashishou, with the way back', () => {
+    const url = firstStepsUrl(1, 'ja')!;
+    const q = new URLSearchParams(url.split('?')[1]);
+    expect(q.get('target')).toBe('ja');
+    expect(q.get('back')).toBe('#/ja/sedia/1');
+  });
+});

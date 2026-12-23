@@ -1,0 +1,376 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 1,
+  "title": {
+    "text": "また {明日|あした}",
+    "meaning": {
+      "en": "See you tomorrow",
+      "ms": "Jumpa esok"
+    }
+  },
+  "setting": {
+    "en": "Mei meets a colleague at the lift. They have not met for a while.",
+    "ja": "メイさんがエレベーターの前で、久しぶりに同僚に会います。",
+    "ms": "Mei bertemu rakan sekerja di hadapan lif. Sudah lama mereka tidak berjumpa."
+  },
+  "patterns": [
+    "ja-c01-f01",
+    "ja-c01-f02",
+    "ja-c01-f03",
+    "ja-c01-f06"
+  ],
+  "pools": {
+    "greet": [
+      {
+        "text": "おはようございます",
+        "meaning": {
+          "en": "good morning",
+          "ja": "おはようございます",
+          "ms": "selamat pagi"
+        }
+      },
+      {
+        "text": "こんにちは",
+        "meaning": {
+          "en": "hello",
+          "ja": "こんにちは",
+          "ms": "selamat tengah hari"
+        }
+      },
+      {
+        "text": "こんばんは",
+        "meaning": {
+          "en": "good evening",
+          "ja": "こんばんは",
+          "ms": "selamat malam (ketika bertemu)"
+        }
+      }
+    ],
+    "person": [
+      {
+        "text": "{田中|たなか}さん",
+        "meaning": {
+          "en": "Tanaka-san",
+          "ja": "田中さん",
+          "ms": "Tanaka-san"
+        }
+      },
+      {
+        "text": "{木村|きむら}さん",
+        "meaning": {
+          "en": "Kimura-san",
+          "ja": "木村さん",
+          "ms": "Kimura-san"
+        }
+      },
+      {
+        "text": "{佐藤|さとう}さん",
+        "meaning": {
+          "en": "Sato-san",
+          "ja": "佐藤さん",
+          "ms": "Sato-san"
+        }
+      },
+      {
+        "text": "{鈴木|すずき}さん",
+        "meaning": {
+          "en": "Suzuki-san",
+          "ja": "鈴木さん",
+          "ms": "Suzuki-san"
+        }
+      },
+      {
+        "text": "{山田|やまだ}{先生|せんせい}",
+        "meaning": {
+          "en": "Yamada-sensei",
+          "ja": "山田先生",
+          "ms": "Cikgu Yamada"
+        }
+      }
+    ],
+    "other": [
+      {
+        "text": "アミンさん",
+        "meaning": {
+          "en": "Amin-san",
+          "ja": "アミンさん",
+          "ms": "Amin-san"
+        }
+      },
+      {
+        "text": "ラジさん",
+        "meaning": {
+          "en": "Raj-san",
+          "ja": "ラジさん",
+          "ms": "Raj-san"
+        }
+      },
+      {
+        "text": "ファラさん",
+        "meaning": {
+          "en": "Farah-san",
+          "ja": "ファラさん",
+          "ms": "Farah-san"
+        }
+      },
+      {
+        "text": "アイナさん",
+        "meaning": {
+          "en": "Aina-san",
+          "ja": "アイナさん",
+          "ms": "Aina-san"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "{明日|あした}",
+        "meaning": {
+          "en": "tomorrow",
+          "ja": "明日",
+          "ms": "esok"
+        }
+      },
+      {
+        "text": "{来週|らいしゅう}",
+        "meaning": {
+          "en": "next week",
+          "ja": "来週",
+          "ms": "minggu depan"
+        }
+      },
+      {
+        "text": "{後|あと}で",
+        "meaning": {
+          "en": "later",
+          "ja": "後で",
+          "ms": "nanti"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "メイ",
+      "text": "{person}、{greet}。お{久|ひさ}しぶりです。",
+      "meaning": {
+        "en": "{person}, {greet}. Long time no see.",
+        "ms": "{person}, {greet}. Lama tidak berjumpa."
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "あ、メイさん。{greet}。お{元気|げんき}ですか。",
+      "meaning": {
+        "en": "Oh, Mei-san, {greet}. How have you been?",
+        "ms": "Oh, Mei-san, {greet}. Apa khabar?"
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "はい、{元気|げんき}‿です。ありがとうございます。{person}‿は？",
+      "meaning": {
+        "en": "Yes, I'm well, thank you. And you, {person}?",
+        "ms": "Ya, saya sihat, terima kasih. {person} pula?"
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "おかげさまで、{元気|げんき}‿です。{other}‿は お{元気|げんき}ですか。",
+      "meaning": {
+        "en": "I'm well too, thankfully. How is {other}?",
+        "ms": "Saya sihat juga, syukurlah. {other} apa khabar?"
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "はい、{other}‿は {元気|げんき}‿です。",
+      "meaning": {
+        "en": "Yes, {other} is well.",
+        "ms": "Ya, {other} sihat."
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "そうです‿か。じゃあ、すみません、お{先|さき}に{失礼|しつれい}します。",
+      "meaning": {
+        "en": "I see. Well then, sorry, I'm leaving before you.",
+        "ms": "Begitu. Kalau begitu, maaf, saya minta diri dahulu."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "はい、また {when}。お{疲|つか}れさまです。",
+      "meaning": {
+        "en": "Yes, see you {when}. Thanks for your work.",
+        "ms": "Ya, jumpa {when}. Terima kasih atas usaha anda."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "greet",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which greeting do they use?",
+          "ja": "二人はどのあいさつを使いますか。",
+          "ms": "Apakah sapaan yang mereka gunakan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "person",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does Mei meet?",
+          "ja": "メイさんはだれに会いますか。",
+          "ms": "Siapakah yang Mei jumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "other",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who do they also talk about?",
+          "ja": "二人はほかにだれの話をしますか。",
+          "ms": "Tentang siapa lagi mereka berbual?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will they meet again?",
+          "ja": "次はいつ会いますか。",
+          "ms": "Bilakah mereka akan berjumpa lagi?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "person",
+      "q": {
+        "text": "メイ「{person}、お{久|ひさ}しぶりです。」",
+        "meaning": {
+          "en": "Mei talks to {person}.",
+          "ja": "メイさんは{person}と話します。",
+          "ms": "Mei bercakap dengan {person}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "other",
+      "q": {
+        "text": "{other}‿は {元気|げんき}‿です。",
+        "meaning": {
+          "en": "{other} is well.",
+          "ja": "{other}は元気です。",
+          "ms": "{other} sihat."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "when",
+      "q": {
+        "text": "メイ「また {when}。」",
+        "meaning": {
+          "en": "They will meet {when}.",
+          "ja": "二人は{when}また会います。",
+          "ms": "Mereka akan berjumpa {when}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Do Mei and the colleague meet for the first time? Which words show it?",
+          "ja": "二人は初対面ですか。どのことばでわかりますか。",
+          "ms": "Adakah ini pertemuan pertama mereka? Perkataan manakah yang menunjukkannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "はじめまして。",
+          "meaning": {
+            "en": "Yes: “はじめまして”.",
+            "ja": "はい。「はじめまして」と言っています。",
+            "ms": "Ya: “はじめまして”."
+          }
+        },
+        {
+          "text": "お{久|ひさ}しぶりです。",
+          "meaning": {
+            "en": "No: “お久しぶりです”.",
+            "ja": "いいえ。「お久しぶりです」と言っています。",
+            "ms": "Tidak: “お久しぶりです”."
+          }
+        },
+        {
+          "text": "ようこそ。",
+          "meaning": {
+            "en": "Yes: “ようこそ”.",
+            "ja": "はい。「ようこそ」と言っています。",
+            "ms": "Ya: “ようこそ”."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the talk end?",
+          "ja": "会話はどう終わりますか。",
+          "ms": "Bagaimanakah perbualan itu tamat?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{先|さき}に{失礼|しつれい}します。",
+          "meaning": {
+            "en": "The colleague leaves first.",
+            "ja": "同僚が先に帰ります。",
+            "ms": "Rakan sekerja itu pergi dahulu."
+          }
+        },
+        {
+          "text": "おやすみなさい。",
+          "meaning": {
+            "en": "They both go to bed.",
+            "ja": "二人とも寝ます。",
+            "ms": "Kedua-duanya pergi tidur."
+          }
+        },
+        {
+          "text": "お{大事|だいじ}に。",
+          "meaning": {
+            "en": "Mei is ill.",
+            "ja": "メイさんは病気です。",
+            "ms": "Mei sakit."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
