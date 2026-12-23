@@ -200,6 +200,33 @@ async function fits(page, what) {
     await fits(page, 'the reading');
     await shot(page, 'reading-ms');
 
+    // Chapters 2 to 9: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
+    await seed(page, 'ja', TEACHER);
+    for (let n = 2; n <= 9; n++) {
+      const id = 'c' + String(n).padStart(2, '0');
+      const p = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas', `${id}.json`), 'utf8'));
+      await page.goto(BASE + `#/en/sedia/${n}`);
+      await page.waitForFunction((x) => document.querySelector('.chapter-can') && document.querySelector('.screen').textContent.includes(x), p.title.text);
+      assert((await page.textContent('.screen')).includes(p.can.ja), `chapter ${n} opens: ${p.title.text}`);
+      await fits(page, `chapter ${n}`);
+      await page.click('.dialogue-box .btn');
+      const steps = p.dialogue.lines.filter((l) => l.wrong).length;
+      for (let i = 0; i < steps; i++) {
+        await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
+        await fits(page, `chapter ${n}, reply ${i + 1}`);
+        await page.locator('.btn-next').click();
+      }
+      await page.waitForSelector('.summary .dialogue-result.passed');
+      await page.click('.summary .btn-primary');
+      await page.waitForSelector('.home');
+      await page.goto(BASE + `#/en/bacaan/${n}`);
+      await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"] .bacaan-q`);
+      const asked = await page.locator('.bacaan-q').count();
+      assert(asked >= 5, `chapter ${n}: the reading asks ${asked} questions`);
+      await fits(page, `chapter ${n}, the reading`);
+    }
+    await seed(page, 'ms', TEACHER);
+
     // A class run of the English chapter saves nothing.
     await page.goto(BASE + '#/en');
     await page.waitForSelector('.launcher');
