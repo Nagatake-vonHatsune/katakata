@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "katakata.guru-course/1",
+  "description": "A teacher page of a course other than Malay: content/<lang>/guru/cNN.json. Texts for the teacher are in en, ja and ms; «…» in them is the language being learnt, ‹…› a slip or a word named.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "lang", "id", "chapter", "status", "ja_review", "ms_review", "aims", "grammar", "sounds", "conversation", "roleplay", "writing", "culture", "test"],
+  "definitions": {
+    "s": { "type": "string", "minLength": 1 },
+    "l": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "review": { "enum": ["pending", "done"] }
+  },
+  "properties": {
+    "schema": { "const": "katakata.guru-course/1" },
+    "lang": { "type": "string", "pattern": "^[a-z]{2}$" },
+    "id": { "type": "string", "pattern": "^g\\d\\d$" },
+    "chapter": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["live", "draft"] },
+    "ja_review": { "$ref": "#/definitions/review" },
+    "ms_review": { "$ref": "#/definitions/review" },
+    "aims": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "$ref": "#/definitions/l" } },
+    "grammar": {
+      "type": "array", "minItems": 3, "maxItems": 6,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "title", "patterns", "qa", "note", "watch"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-f]$" },
+          "title": { "$ref": "#/definitions/s" },
+          "patterns": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^f\\d\\d$" } },
+          "qa": { "type": "array", "minItems": 3, "items": { "type": "object", "additionalProperties": false, "required": ["a", "b"], "properties": { "a": { "$ref": "#/definitions/s" }, "b": { "$ref": "#/definitions/s" } } } },
+          "note": { "$ref": "#/definitions/l" },
+          "watch": { "description": "The slip to expect from a Japanese speaker.", "$ref": "#/definitions/l" },
+          "drill": { "type": "string", "pattern": "^[a-e]$" }
+        }
+      }
+    },
+    "sounds": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["focus", "lines", "note"], "properties": { "focus": { "$ref": "#/definitions/s" }, "lines": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/s" } }, "note": { "$ref": "#/definitions/l" } } } },
+    "conversation": {
+      "type": "object", "additionalProperties": false, "required": ["setting", "lines", "change"],
+      "properties": {
+        "setting": { "$ref": "#/definitions/l" },
+        "lines": { "description": "[[…]] is a gap on the learner's copy.", "type": "array", "minItems": 6, "items": { "type": "object", "additionalProperties": false, "required": ["who", "text"], "properties": { "who": { "$ref": "#/definitions/s" }, "text": { "$ref": "#/definitions/s" } } } },
+        "change": { "$ref": "#/definitions/l" }
+      }
+    },
+    "roleplay": { "type": "object", "additionalProperties": false, "required": ["a", "b", "after"], "properties": { "a": { "$ref": "#/definitions/l" }, "b": { "$ref": "#/definitions/l" }, "after": { "$ref": "#/definitions/l" } } },
+    "writing": { "type": "object", "additionalProperties": false, "required": ["task", "model"], "properties": { "task": { "$ref": "#/definitions/l" }, "model": { "$ref": "#/definitions/s" } } },
+    "culture": { "$ref": "#/definitions/l" },
+    "test": { "type": "array", "minItems": 8, "items": { "type": "object", "additionalProperties": false, "required": ["prompt", "answer"], "properties": { "prompt": { "$ref": "#/definitions/s" }, "answer": { "$ref": "#/definitions/s" }, "cue": { "$ref": "#/definitions/l" } } } }
+  }
+}

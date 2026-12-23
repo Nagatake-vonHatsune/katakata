@@ -4043,3 +4043,10 @@ body[data-class-run] .lesson-chip { display: none; }
 .flag-fab:hover, .flag-fab:focus-visible { opacity: 1; }
 .flag-fab:focus-visible { outline: 3px solid var(--neutral); outline-offset: 2px; }
 @media print { .flag-fab { display: none; } }
+/* Teacher pages of another course (src/views/course-guru.ts). */
+.cguru-row { flex-wrap: wrap; gap: 8px; }
+.cg-gap { min-width: 5em; }
+.cg-filled { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cg-listen { margin-inline-start: 6px; padding: 2px 8px; }
+.cg-test li { margin-block: 8px; }
+.cg-bank { border: 1px dashed currentColor; border-radius: 8px; padding: 6px 10px; }

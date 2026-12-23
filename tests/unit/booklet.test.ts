@@ -67,7 +67,7 @@ describe('the English course: class lessons and booklets', () => {
         const id = `c0${c.chapter}`;
         const routes = (stage: string) => l.stages.find((s) => s.id === stage)!.steps.flatMap((s) => (s.kind === 'route' ? [s.route] : []));
         const steps = drillSteps(drillPack(c.chapter)!).map((s) => `latihan/${id}/${s.id}`);
-        expect(routes('grammar')).toEqual(steps.slice(0, 1));
+        expect(routes('grammar')).toEqual([`guru/${c.chapter}/grammar`, ...steps.slice(0, 1)]);
         expect([...routes('drill'), ...routes('stretch')]).toEqual(steps);
         for (const s of l.stages) for (const step of s.steps) expect(stepCount(step), `chapter ${c.chapter} ${s.id}`).toBeGreaterThan(0);
       }

@@ -170,10 +170,12 @@ describe('addresses', () => {
     expect(readRoute('sedia/1', 'en')).toEqual({ course: 'ms', route: 'sedia/1', keep: false });
     // The timed test is one per course since the English course has its own (23 Dec 2026).
     expect(readRoute('ujian/20', 'en')).toEqual({ course: 'ms', route: 'ujian/20', keep: false });
+    expect(readRoute('en/guru/3/grammar', 'ms')).toEqual({ course: 'en', route: 'guru/3/grammar', keep: false });
+    expect(routeIn('en', 'guru/3')).toBe('en/guru/3');
     expect(readRoute('en/ujian/20', 'ms')).toEqual({ course: 'en', route: 'ujian/20', keep: false });
     expect(readRoute('', 'en')).toEqual({ course: 'en', route: '', keep: true });
     expect(readRoute('settings', 'en')).toEqual({ course: 'en', route: 'settings', keep: true });
-    for (const r of ['kala/en/now', 'banding/ms', 'silap/ms', 'guru/3/grammar', 'jambatan']) expect(readRoute(r, 'en')).toEqual({ course: 'ms', route: r, keep: true });
+    for (const r of ['kala/en/now', 'banding/ms', 'silap/ms', 'jambatan']) expect(readRoute(r, 'en')).toEqual({ course: 'ms', route: r, keep: true });
   });
 
   it('are written for the course on screen', () => {
