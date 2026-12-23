@@ -13,6 +13,8 @@ the reference for audit and development of Malay vocabulary in both Kata-Kata an
 
 ## Tools
 
+- `tools/ledger/hs_usage.py ../hanashishou <ledger csv> [out.json]` works out columns L (where Hanashishou uses the row: its word card's
+  pack and band, else «<pack> · scenes», «Focus · lessons» or «Exam practice · questions») and M (In both); last run 23 Dec 2026.
 - `tools/ledger/sheet_to_snapshot.py <values.json>` turns a read of the sheet's Ledger tab (A1:T last row) into
   `malay-ledger.csv` (CRLF, 20 columns), so a diff shows exactly the changed rows. The snapshot is at L-1309 (14 Nov 2026).
 - `tools/ledger/join_reads.py` joins the two reads of the tab (A1:T600 and A601:T1400); `tools/ledger/wbcalls.py` turns a plan into

@@ -122,6 +122,7 @@ async function answer(page, wrong = false) {
   await seed(page, freshState('en'));
   await page.goto(BASE + '#/');
   const tile = page.locator('button.mode', { hasText: 'Jangan Silap!' });
+  await tile.first().waitFor(); // Home draws a moment after the address changes
   assert((await tile.count()) === 1, 'Home has the 🛟 Jangan Silap! tile');
   await tile.click();
   await page.waitForSelector('.silap-pack-item');

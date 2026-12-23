@@ -1,0 +1,261 @@
+{
+  "chapter": 1,
+  "part": 2,
+  "title": {
+    "ms": "Selamat datang!",
+    "en": "Welcome!",
+    "ja": "いらっしゃい！"
+  },
+  "setting": {
+    "en": "Yuki visits a neighbour for the first time, then says goodbye at the door.",
+    "ja": "ユキさんが初めて近所の人の家をたずね、最後に玄関であいさつします。"
+  },
+  "frames": [
+    "ms-c01-f01",
+    "ms-c01-f02",
+    "ms-c01-f03",
+    "ms-c01-f05"
+  ],
+  "pools": {
+    "greet": [
+      {
+        "ms": "Selamat pagi",
+        "en": "Good morning",
+        "ja": "おはようございます"
+      },
+      {
+        "ms": "Selamat tengah hari",
+        "en": "Good afternoon",
+        "ja": "こんにちは"
+      },
+      {
+        "ms": "Selamat petang",
+        "en": "Good afternoon",
+        "ja": "こんにちは"
+      },
+      {
+        "ms": "Selamat malam",
+        "en": "Good evening",
+        "ja": "こんばんは"
+      }
+    ],
+    "host": [
+      {
+        "ms": "Puan Aini",
+        "en": "Mrs Aini",
+        "ja": "アイニさん"
+      },
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Encik Lim",
+        "en": "Mr Lim",
+        "ja": "リムさん"
+      }
+    ],
+    "when": [
+      {
+        "ms": "esok",
+        "en": "tomorrow",
+        "ja": "明日"
+      },
+      {
+        "ms": "nanti",
+        "en": "later",
+        "ja": "あとで"
+      },
+      {
+        "ms": "lagi",
+        "en": "again",
+        "ja": "また"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{host}",
+      "ms": "{greet}, Yuki. Selamat datang!",
+      "en": "{greet}, Yuki. Welcome!",
+      "ja": "{greet}、ユキさん。いらっしゃい！"
+    },
+    {
+      "who": "Yuki",
+      "ms": "{greet}, {host}. Selamat berkenalan.",
+      "en": "{greet}, {host}. Nice to meet you.",
+      "ja": "{greet}、{host}。はじめまして。"
+    },
+    {
+      "who": "{host}",
+      "ms": "Apa khabar?",
+      "en": "How are you?",
+      "ja": "お元気ですか。"
+    },
+    {
+      "who": "Yuki",
+      "ms": "Khabar baik, terima kasih. {host} pula?",
+      "en": "I'm well, thank you. And you, {host}?",
+      "ja": "元気です。ありがとうございます。{host}は？"
+    },
+    {
+      "who": "{host}",
+      "ms": "Saya pun baik.",
+      "en": "I'm well too.",
+      "ja": "私も元気です。"
+    },
+    {
+      "who": "Yuki",
+      "ms": "Maaf, saya minta diri dulu. Terima kasih!",
+      "en": "Sorry, I have to go now. Thank you!",
+      "ja": "すみません、そろそろ失礼します。ありがとうございました！"
+    },
+    {
+      "who": "{host}",
+      "ms": "Sama-sama. Selamat jalan! Jumpa {when}!",
+      "en": "You're welcome. Goodbye, safe journey! See you {when}!",
+      "ja": "どういたしまして。お気をつけて！{when}会いましょう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "Who does Yuki visit?",
+        "ja": "ユキさんはだれの家をたずねましたか。"
+      },
+      "slot": "host"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "How do they greet each other?",
+        "ja": "二人はどうあいさつしましたか。"
+      },
+      "slot": "greet"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "",
+        "en": "How does the host say when they'll meet: «Jumpa ___!»",
+        "ja": "「Jumpa ___!」――何と言いましたか。"
+      },
+      "slot": "when"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "Yuki is going home. What does the host say to the one who leaves?",
+        "ja": "ユキさんが帰ります。見送る人は何と言いますか。"
+      },
+      "options": [
+        {
+          "ms": "Selamat jalan",
+          "en": "Goodbye (to the one leaving)",
+          "ja": "さようなら（行く人へ）"
+        },
+        {
+          "ms": "Selamat tinggal",
+          "en": "Goodbye (to the one staying)",
+          "ja": "さようなら（残る人へ）"
+        },
+        {
+          "ms": "Selamat datang",
+          "en": "Welcome",
+          "ja": "ようこそ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "And what can Yuki, who is leaving, say to the host?",
+        "ja": "では、帰るユキさんは何と言えますか。"
+      },
+      "options": [
+        {
+          "ms": "Selamat tinggal",
+          "en": "Goodbye (to the one staying)",
+          "ja": "さようなら（残る人へ）"
+        },
+        {
+          "ms": "Selamat jalan",
+          "en": "Goodbye (to the one leaving)",
+          "ja": "さようなら（行く人へ）"
+        },
+        {
+          "ms": "Selamat berkenalan",
+          "en": "Nice to meet you",
+          "ja": "はじめまして"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "Yuki says «Terima kasih!» What is the reply?",
+        "ja": "「Terima kasih!」への返事は？"
+      },
+      "options": [
+        {
+          "ms": "Sama-sama",
+          "en": "You're welcome",
+          "ja": "どういたしまして"
+        },
+        {
+          "ms": "Khabar baik",
+          "en": "I'm well",
+          "ja": "元気です"
+        },
+        {
+          "ms": "Tumpang tanya",
+          "en": "Excuse me, may I ask",
+          "ja": "ちょっとおたずねします"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "It's their first meeting. Which words show it?",
+        "ja": "初めて会ったことがわかる言葉は？"
+      },
+      "options": [
+        {
+          "ms": "Selamat berkenalan",
+          "en": "Nice to meet you",
+          "ja": "はじめまして"
+        },
+        {
+          "ms": "Jumpa lagi",
+          "en": "See you again",
+          "ja": "また会いましょう"
+        },
+        {
+          "ms": "Jaga diri",
+          "en": "Take care",
+          "ja": "お元気で"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

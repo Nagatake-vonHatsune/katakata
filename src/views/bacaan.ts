@@ -22,8 +22,10 @@ interface View {
   p: BPassage;
   back: string;
   key: string;
-  /** The Kelas chapter whose reading picture to show (none for a Tahap 3 passage). */
+  /** The Kelas chapter whose reading picture to show (none for a Tahap 3 passage or a chapter's second text). */
   chapter?: number;
+  /** The chapter's texts, when it has more than one: a button for each. */
+  texts?: Array<{ route: string; on: boolean }>;
   /** The passage's questions this visit asks, in order. */
   asked: number[];
   seed: number;
@@ -47,19 +49,23 @@ function meaning(l: ShownLine): string {
 /** A line as one string for the voice, with the speaker's name first. */
 const spoken = (l: ShownLine): string => (l.who ? `${l.who}: ${l.ms}` : l.ms);
 
-export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: string): void {
+/** #/bacaan/<chapter> (the chapter's first text) and #/bacaan/<chapter>/2 (its second). */
+export function renderBacaan(root: HTMLElement, go: (r: string) => void, arg?: string, sub?: string): void {
   stopSpeech();
   const chapter = Number(arg);
-  const p = passageFor(chapter);
+  const second = passageFor(chapter, course, 2);
+  const part = sub === '2' && second ? 2 : 1;
+  const p = part === 2 ? second : passageFor(chapter);
   if (!p) return go('sedia');
-  renderPassage(root, go, p, `sedia/${chapter}`, `${coursePrefix()}bacaan:${chapter}`, chapter);
+  const texts = second ? [1, 2].map((n) => ({ route: n === 1 ? `bacaan/${chapter}` : `bacaan/${chapter}/2`, on: n === part })) : undefined;
+  renderPassage(root, go, p, `sedia/${chapter}`, `${coursePrefix()}bacaan:${chapter}${part === 2 ? ':2' : ''}`, part === 1 ? chapter : undefined, texts);
 }
 
 /** A passage screen for any passage in the Bacaan format (Tahap 3 uses it too): `back` is the route of the back arrow, `key`
  *  the memory key that keeps a repeat visit's questions fresh, `chapter` the Kelas chapter whose reading picture shows. */
-export function renderPassage(root: HTMLElement, go: (r: string) => void, p: BPassage, back: string, key: string, chapter?: number): void {
+export function renderPassage(root: HTMLElement, go: (r: string) => void, p: BPassage, back: string, key: string, chapter?: number, texts?: View['texts']): void {
   stopSpeech();
-  const v: View = { p, back, key, chapter, seed: newSeed(), asked: newAsked(p, key), mode: 'read', meanings: false, textShown: false, picked: [] };
+  const v: View = { p, back, key, chapter, texts, seed: newSeed(), asked: newAsked(p, key), mode: 'read', meanings: false, textShown: false, picked: [] };
   draw(root, go, v);
 }
 
@@ -81,8 +87,17 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
     root,
     h(
       'div',
-      { class: 'screen bacaan', 'data-chapter': String(p.chapter), 'data-mode': v.mode },
+      { class: 'screen bacaan', 'data-chapter': String(p.chapter), 'data-part': String(p.part ?? 1), 'data-mode': v.mode },
       topBar('📖 ' + t('bacaan.title'), () => (stopSpeech(), go(v.back))),
+      v.texts
+        ? h(
+            'div',
+            { class: 'row bacaan-texts', role: 'group', 'aria-label': t('bacaan.texts') },
+            v.texts.map((x, i) =>
+              h('button', { class: 'btn btn-small bacaan-text' + (x.on ? ' btn-primary' : ' btn-ghost'), type: 'button', 'aria-pressed': String(x.on), 'data-text': String(i + 1), onclick: () => (stopSpeech(), go(x.route)) }, t('bacaan.text_n', { n: i + 1 })),
+            ),
+          )
+        : null,
       h('h2', { lang: course }, shown.title.ms),
       meaning(shown.title) ? h('p', { class: 'muted' }, meaning(shown.title)) : null,
       h('p', { class: 'muted small' }, support(shown.setting, ui)),
