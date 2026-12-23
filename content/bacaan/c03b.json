@@ -1,0 +1,260 @@
+{
+  "chapter": 3,
+  "part": 2,
+  "title": {
+    "ms": "Tunai sahaja",
+    "en": "Cash only",
+    "ja": "現金だけです"
+  },
+  "setting": {
+    "en": "Kenji buys fruit from an old man at the market.",
+    "ja": "ケンジさんが市場でおじさんから果物を買います。"
+  },
+  "frames": [
+    "ms-c03-f01",
+    "ms-c03-f02",
+    "ms-c03-f04"
+  ],
+  "pools": {
+    "apple": [
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      },
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12"
+      }
+    ],
+    "banana": [
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      }
+    ],
+    "note": [
+      {
+        "ms": "dua puluh",
+        "en": "twenty",
+        "ja": "20"
+      },
+      {
+        "ms": "lima puluh",
+        "en": "fifty",
+        "ja": "50"
+      },
+      {
+        "ms": "seratus",
+        "en": "one hundred",
+        "ja": "100"
+      }
+    ],
+    "nth": [
+      {
+        "ms": "pertama",
+        "en": "first",
+        "ja": "初めて"
+      },
+      {
+        "ms": "kedua",
+        "en": "second",
+        "ja": "2回目"
+      },
+      {
+        "ms": "ketiga",
+        "en": "third",
+        "ja": "3回目"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Kenji",
+      "ms": "Pak cik, berapa harga epal ini?",
+      "en": "How much are these apples?",
+      "ja": "おじさん、このりんごはいくらですか。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Satu kilo {apple} ringgit. Pisang {banana} ringgit sahaja.",
+      "en": "{apple} ringgit a kilo. The bananas are only {banana} ringgit.",
+      "ja": "1キロ{apple}リンギットです。バナナは{banana}リンギットだけですよ。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Murah! Saya beli dua kilo pisang. Boleh bayar dengan kad?",
+      "en": "That's cheap! I'll buy two kilos of bananas. Can I pay by card?",
+      "ja": "安い！バナナを2キロ買います。カードで払えますか。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Maaf, tunai sahaja.",
+      "en": "Sorry, cash only.",
+      "ja": "すみません、現金だけです。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Baik. Ini {note} ringgit.",
+      "en": "All right. Here is {note} ringgit.",
+      "ja": "わかりました。{note}リンギットです。"
+    },
+    {
+      "who": "Pak cik",
+      "ms": "Terima kasih. Ini baki awak.",
+      "en": "Thank you. Here is your change.",
+      "ja": "ありがとう。おつりです。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Ini kali {nth} saya beli pisang di Malaysia!",
+      "en": "This is the {nth} time I've bought bananas in Malaysia!",
+      "ja": "マレーシアでバナナを買うのは{nth}です！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa harga satu kilo epal?",
+        "en": "How much is a kilo of apples?",
+        "ja": "りんごは1キロいくらですか。"
+      },
+      "slot": "apple"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa harga satu kilo pisang?",
+        "en": "How much is a kilo of bananas?",
+        "ja": "バナナは1キロいくらですか。"
+      },
+      "slot": "banana"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Ini kali {nth} Kenji beli pisang di Malaysia.",
+        "en": "This is the {nth} time Kenji has bought bananas in Malaysia.",
+        "ja": "ケンジさんがマレーシアでバナナを買うのは{nth}です。"
+      },
+      "slot": "nth"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenji bayar dengan duit berapa ringgit?",
+        "en": "What note does Kenji pay with?",
+        "ja": "ケンジさんはいくら出しましたか。"
+      },
+      "slot": "note"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenji beli apa?",
+        "en": "What does Kenji buy?",
+        "ja": "ケンジさんは何を買いましたか。"
+      },
+      "options": [
+        {
+          "ms": "Dua kilo pisang",
+          "en": "Two kilos of bananas",
+          "ja": "バナナ2キロ"
+        },
+        {
+          "ms": "Dua kilo epal",
+          "en": "Two kilos of apples",
+          "ja": "りんご2キロ"
+        },
+        {
+          "ms": "Satu kilo pisang",
+          "en": "One kilo of bananas",
+          "ja": "バナナ1キロ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bolehkah Kenji bayar dengan kad?",
+        "en": "Can Kenji pay by card?",
+        "ja": "ケンジさんはカードで払えますか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak, tunai sahaja",
+          "en": "No, cash only",
+          "ja": "いいえ、現金だけです"
+        },
+        {
+          "ms": "Ya, boleh",
+          "en": "Yes, he can",
+          "ja": "はい、払えます"
+        },
+        {
+          "ms": "Ya, dengan diskaun",
+          "en": "Yes, with a discount",
+          "ja": "はい、割引もあります"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "Which fruit costs less?",
+        "ja": "どちらの果物が安いですか。"
+      },
+      "options": [
+        {
+          "ms": "Pisang",
+          "en": "Bananas",
+          "ja": "バナナ"
+        },
+        {
+          "ms": "Epal",
+          "en": "Apples",
+          "ja": "りんご"
+        },
+        {
+          "ms": "Mangga",
+          "en": "Mangoes",
+          "ja": "マンゴー"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

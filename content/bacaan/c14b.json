@@ -1,0 +1,261 @@
+{
+  "chapter": 14,
+  "part": 2,
+  "title": {
+    "ms": "Pengumuman: perubahan tarikh",
+    "en": "Announcement: a change of date",
+    "ja": "お知らせ：日にちの変更"
+  },
+  "setting": {
+    "en": "A message to everyone in the company about Sports Day.",
+    "ja": "会社のスポーツ大会について、全員へのお知らせです。"
+  },
+  "frames": [
+    "ms-c14-f01",
+    "ms-c14-f02",
+    "ms-c14-f03",
+    "ms-c14-f04",
+    "ms-c14-f06"
+  ],
+  "pools": {
+    "why": [
+      {
+        "ms": "hujan",
+        "en": "of rain",
+        "ja": "雨が降る"
+      },
+      {
+        "ms": "jalan ditutup",
+        "en": "the road is closed",
+        "ja": "道が通れない"
+      },
+      {
+        "ms": "ramai yang sakit",
+        "en": "many people are ill",
+        "ja": "病気の人が多い"
+      }
+    ],
+    "new": [
+      {
+        "ms": "Ahad",
+        "en": "Sunday",
+        "ja": "日曜日"
+      },
+      {
+        "ms": "Sabtu depan",
+        "en": "next Saturday",
+        "ja": "来週の土曜日"
+      },
+      {
+        "ms": "Jumaat",
+        "en": "Friday",
+        "ja": "金曜日"
+      }
+    ],
+    "t": [
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      },
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9時"
+      },
+      {
+        "ms": "lapan setengah",
+        "en": "half past eight",
+        "ja": "8時半"
+      }
+    ],
+    "boss": [
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Encik Kumar",
+        "en": "Mr Kumar",
+        "ja": "クマールさん"
+      },
+      {
+        "ms": "Farah",
+        "en": "Farah",
+        "ja": "ファラさん"
+      }
+    ],
+    "place": [
+      {
+        "ms": "taman",
+        "en": "the park",
+        "ja": "公園"
+      },
+      {
+        "ms": "sekolah",
+        "en": "the school",
+        "ja": "学校"
+      },
+      {
+        "ms": "universiti",
+        "en": "the university",
+        "ja": "大学"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Perhatian! Hari Sukan ditangguhkan kerana {why}.",
+      "en": "Attention! Sports Day is put off because {why}.",
+      "ja": "お知らせ：{why}ため、スポーツ大会は延期になりました。"
+    },
+    {
+      "ms": "Oleh itu, kita akan berkumpul pada hari {new}, pukul {t} pagi.",
+      "en": "So we will meet on {new} at {t} in the morning.",
+      "ja": "そのため、{new}の午前{t}に集まります。"
+    },
+    {
+      "ms": "Walaupun tarikhnya lain, tempatnya masih sama: {place}.",
+      "en": "Although the date is different, the place is still the same: {place}.",
+      "ja": "日にちは変わりますが、場所は同じ{place}です。"
+    },
+    {
+      "ms": "Jika anda tidak boleh datang, beritahu {boss} dua hari sebelum itu supaya kita tidak membeli terlalu banyak makanan.",
+      "en": "If you can't come, tell {boss} two days before, so that we don't buy too much food.",
+      "ja": "来られない人は、食べ物を買いすぎないように、2日前までに{boss}に知らせてください。"
+    },
+    {
+      "ms": "Mula-mula kita bersenam, kemudian kita bermain, akhirnya kita semua makan. Jumpa nanti!",
+      "en": "First we'll warm up, then we'll play, and at last we'll eat together. See you!",
+      "ja": "まず体操をして、それから試合をして、最後にいっしょに食べましょう。では、当日に！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenapa Hari Sukan ditangguhkan? Kerana ...",
+        "en": "Why is Sports Day put off?",
+        "ja": "スポーツ大会はなぜ延期になりましたか。"
+      },
+      "slot": "why"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hari Sukan akan bermula pada hari apa?",
+        "en": "On what day will Sports Day be?",
+        "ja": "スポーツ大会は何曜日になりましたか。"
+      },
+      "slot": "new"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mereka akan berkumpul pukul {t} pagi.",
+        "en": "They will meet at {t} in the morning.",
+        "ja": "午前{t}に集まります。"
+      },
+      "slot": "t"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kalau tidak boleh datang, beritahu siapa?",
+        "en": "If you can't come, who do you tell?",
+        "ja": "来られない人は、だれに知らせますか。"
+      },
+      "slot": "boss"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Di mana mereka akan bermain?",
+        "en": "Where will they play?",
+        "ja": "どこで試合をしますか。"
+      },
+      "slot": "place"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apakah yang sama?",
+        "en": "What stays the same?",
+        "ja": "変わらないのは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Tempat",
+          "en": "The place",
+          "ja": "場所"
+        },
+        {
+          "ms": "Tarikh",
+          "en": "The date",
+          "ja": "日にち"
+        },
+        {
+          "ms": "Tarikh dan tempat",
+          "en": "The date and the place",
+          "ja": "日にちと場所"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa mereka mahu tahu siapa yang tidak datang?",
+        "en": "Why do they want to know who isn't coming?",
+        "ja": "来ない人を知りたいのはなぜですか。"
+      },
+      "options": [
+        {
+          "ms": "Supaya makanan tidak terlalu banyak",
+          "en": "So that there isn't too much food",
+          "ja": "食べ物が多くなりすぎないように"
+        },
+        {
+          "ms": "Supaya mereka boleh batalkan Hari Sukan",
+          "en": "So that they can cancel Sports Day",
+          "ja": "スポーツ大会を中止できるように"
+        },
+        {
+          "ms": "Supaya semua orang datang awal",
+          "en": "So that everyone comes early",
+          "ja": "みんなが早く来るように"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apa yang mereka buat selepas bermain?",
+        "en": "What do they do after playing?",
+        "ja": "試合の後、何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Mereka semua makan",
+          "en": "They all eat",
+          "ja": "みんなで食べる"
+        },
+        {
+          "ms": "Bersenam",
+          "en": "They warm up",
+          "ja": "体操する"
+        },
+        {
+          "ms": "Balik pada pukul lapan",
+          "en": "They go home at eight",
+          "ja": "8時に帰る"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

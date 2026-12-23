@@ -1,0 +1,270 @@
+{
+  "chapter": 12,
+  "part": 2,
+  "title": {
+    "ms": "Notis paip air",
+    "en": "Notice: water pipes",
+    "ja": "水道管のお知らせ"
+  },
+  "setting": {
+    "en": "A notice in the lift of a condominium.",
+    "ja": "コンドミニアムのエレベーターにはられたお知らせです。"
+  },
+  "frames": [
+    "ms-c12-f02",
+    "ms-c12-f04",
+    "ms-c12-f05",
+    "ms-c12-f06"
+  ],
+  "pools": {
+    "day": [
+      {
+        "ms": "Isnin",
+        "en": "Monday",
+        "ja": "月曜日"
+      },
+      {
+        "ms": "Selasa",
+        "en": "Tuesday",
+        "ja": "火曜日"
+      },
+      {
+        "ms": "Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      }
+    ],
+    "where": [
+      {
+        "ms": "Blok A",
+        "en": "Block A",
+        "ja": "A棟"
+      },
+      {
+        "ms": "Blok B",
+        "en": "Block B",
+        "ja": "B棟"
+      },
+      {
+        "ms": "tingkat lima",
+        "en": "the fifth floor",
+        "ja": "5階"
+      },
+      {
+        "ms": "tingkat dua",
+        "en": "the second floor",
+        "ja": "2階"
+      }
+    ],
+    "start": [
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      }
+    ],
+    "end": [
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      }
+    ],
+    "n": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Pada hari {day}, juruteknik akan membaiki paip air di {where}.",
+      "en": "On {day}, a technician will repair the water pipes at {where}.",
+      "ja": "{day}に、技術者が{where}の水道管を修理します。"
+    },
+    {
+      "ms": "Kerja bermula pukul {start} pagi dan siap pada pukul {end} petang.",
+      "en": "The work starts at {start} in the morning and finishes at {end} in the afternoon.",
+      "ja": "作業は午前{start}時に始まり、午後{end}時に終わります。"
+    },
+    {
+      "ms": "Tolong simpan {n} botol air sebelum hari itu, dan pastikan semua paip ditutup.",
+      "en": "Please keep {n} bottles of water before that day, and make sure all the taps are closed.",
+      "ja": "前日までに水を{n}本用意し、じゃ口が全部閉まっているか確かめてください。"
+    },
+    {
+      "ms": "Kalau ada kebocoran di unit anda, hubungi pondok pengawal. Jangan baiki paip itu.",
+      "en": "If there is a leak in your unit, contact the guardhouse. Don't repair the pipe.",
+      "ja": "お部屋で水もれがあれば、警備室にご連絡ください。ご自分で直さないでください。"
+    },
+    {
+      "ms": "Bungkusan yang sampai pada hari itu disimpan di lobi.",
+      "en": "Parcels that arrive that day are kept in the lobby.",
+      "ja": "その日に届いた荷物は、ロビーで保管します。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Juruteknik akan datang pada hari apa?",
+        "en": "What day will the technician come?",
+        "ja": "技術者は何曜日に来ますか。"
+      },
+      "slot": "day"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Di mana paip akan dibaiki?",
+        "en": "Where will the pipes be repaired?",
+        "ja": "どこの水道管が修理されますか。"
+      },
+      "slot": "where"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kerja itu siap pada pukul berapa?",
+        "en": "What time does the work finish?",
+        "ja": "作業は何時に終わりますか。"
+      },
+      "slot": "end"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kerja bermula pukul {start} pagi.",
+        "en": "The work starts at {start} in the morning.",
+        "ja": "作業は午前{start}時に始まります。"
+      },
+      "slot": "start"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Simpan berapa botol air?",
+        "en": "How many bottles of water should people keep?",
+        "ja": "水は何本用意しますか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa kita simpan air?",
+        "en": "Why should we keep some water?",
+        "ja": "なぜ水を用意しておくのですか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana tidak ada air pada hari itu",
+          "en": "Because there is no water that day",
+          "ja": "その日は水が出ないから"
+        },
+        {
+          "ms": "Kerana air di kedai mahal",
+          "en": "Because water is expensive in the shops",
+          "ja": "店の水は高いから"
+        },
+        {
+          "ms": "Kerana lobi sedang dicuci",
+          "en": "Because the lobby is being cleaned",
+          "ja": "ロビーを掃除しているから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Ada air di siling bilik anda. Anda buat apa?",
+        "en": "There is water on your ceiling. What do you do?",
+        "ja": "部屋の天井から水がもれています。どうしますか。"
+      },
+      "options": [
+        {
+          "ms": "Hubungi pondok pengawal",
+          "en": "Contact the guardhouse",
+          "ja": "警備室に連絡する"
+        },
+        {
+          "ms": "Baiki paip itu",
+          "en": "Repair the pipe yourself",
+          "ja": "自分で直す"
+        },
+        {
+          "ms": "Tunggu di lobi",
+          "en": "Wait in the lobby",
+          "ja": "ロビーで待つ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bungkusan anda sampai pada hari itu. Anda ambil di mana?",
+        "en": "Your parcel arrives that day. Where do you get it?",
+        "ja": "その日に荷物が届きました。どこで受け取りますか。"
+      },
+      "options": [
+        {
+          "ms": "Di lobi",
+          "en": "In the lobby",
+          "ja": "ロビーで"
+        },
+        {
+          "ms": "Di pondok pengawal",
+          "en": "At the guardhouse",
+          "ja": "警備室で"
+        },
+        {
+          "ms": "Di pejabat pos",
+          "en": "At the post office",
+          "ja": "郵便局で"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

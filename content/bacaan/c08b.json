@@ -1,0 +1,270 @@
+{
+  "chapter": 8,
+  "part": 2,
+  "title": {
+    "ms": "Tolong beli, ya!",
+    "en": "Please buy these!",
+    "ja": "買ってきてね！"
+  },
+  "setting": {
+    "en": "Rina leaves a shopping note for her husband.",
+    "ja": "リナさんがご主人に買い物メモを残しました。"
+  },
+  "frames": [
+    "ms-c08-f01",
+    "ms-c08-f02",
+    "ms-c08-f03",
+    "ms-c08-f04"
+  ],
+  "pools": {
+    "eggs": [
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      },
+      {
+        "ms": "tiga puluh",
+        "en": "thirty",
+        "ja": "30"
+      }
+    ],
+    "fish": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      }
+    ],
+    "paper": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "dua puluh",
+        "en": "twenty",
+        "ja": "20"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      }
+    ],
+    "cash": [
+      {
+        "ms": "lima puluh",
+        "en": "fifty",
+        "ja": "50"
+      },
+      {
+        "ms": "enam puluh",
+        "en": "sixty",
+        "ja": "60"
+      },
+      {
+        "ms": "seratus",
+        "en": "one hundred",
+        "ja": "100"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Tolong beli {eggs} biji telur dan {fish} ekor ikan.",
+      "en": "Please buy {eggs} eggs and {fish} fish.",
+      "ja": "卵を{eggs}個と魚を{fish}匹買ってきてください。"
+    },
+    {
+      "ms": "Beli juga {paper} helai kertas putih. Ali mahu kertas itu untuk gambar di sekolah.",
+      "en": "Buy {paper} sheets of white paper too. Ali wants it for a picture at school.",
+      "ja": "白い紙も{paper}枚お願いします。アリが学校で絵をかくので。"
+    },
+    {
+      "ms": "Kalau ada roti, beli sebungkus sahaja.",
+      "en": "If there's bread, buy just one packet.",
+      "ja": "パンがあったら、1袋だけ買ってください。"
+    },
+    {
+      "ms": "Jangan beli bunga! Semalam saya sudah beli tiga kuntum.",
+      "en": "Don't buy flowers! I bought three yesterday.",
+      "ja": "花は買わないでね！昨日3本買ったから。"
+    },
+    {
+      "ms": "Ada {cash} ringgit di atas meja. Cukup untuk semua.",
+      "en": "There's {cash} ringgit on the table. It's enough for everything.",
+      "ja": "テーブルの上に{cash}リンギットあります。それで足ります。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa biji telur?",
+        "en": "How many eggs?",
+        "ja": "卵は何個ですか。"
+      },
+      "slot": "eggs"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Rina mahu {fish} ekor ikan.",
+        "en": "Rina wants {fish} fish.",
+        "ja": "リナさんは魚が{fish}匹ほしいです。"
+      },
+      "slot": "fish"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa helai kertas untuk Ali?",
+        "en": "How many sheets of paper for Ali?",
+        "ja": "アリくんの紙は何枚ですか。"
+      },
+      "slot": "paper"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa ringgit di atas meja?",
+        "en": "How much money is on the table?",
+        "ja": "テーブルの上にいくらありますか。"
+      },
+      "slot": "cash"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa jangan beli bunga?",
+        "en": "Why not buy flowers?",
+        "ja": "なぜ花を買わなくていいのですか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab sudah ada bunga di rumah",
+          "en": "Because there are flowers at home already",
+          "ja": "もう家に花があるから"
+        },
+        {
+          "ms": "Sebab bunga itu mahal",
+          "en": "Because the flowers are expensive",
+          "ja": "花が高いから"
+        },
+        {
+          "ms": "Sebab Ali tidak suka bunga",
+          "en": "Because Ali doesn't like flowers",
+          "ja": "アリくんは花が好きではないから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kertas itu untuk apa?",
+        "en": "What is the paper for?",
+        "ja": "紙は何に使いますか。"
+      },
+      "options": [
+        {
+          "ms": "Untuk gambar Ali",
+          "en": "For Ali's picture",
+          "ja": "アリくんの絵"
+        },
+        {
+          "ms": "Untuk surat Rina",
+          "en": "For Rina's letter",
+          "ja": "リナさんの手紙"
+        },
+        {
+          "ms": "Untuk bungkus ikan",
+          "en": "For wrapping the fish",
+          "ja": "魚を包む"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "Which counting word goes with fish?",
+        "ja": "魚を数えるときの言葉は？"
+      },
+      "options": [
+        {
+          "ms": "ekor",
+          "en": "(for animals)",
+          "ja": "（動物を数える）"
+        },
+        {
+          "ms": "helai",
+          "en": "(for thin, soft things)",
+          "ja": "（うすいものを数える）"
+        },
+        {
+          "ms": "biji",
+          "en": "(for small, round things)",
+          "ja": "（小さくて丸いものを数える）"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "And which one goes with bread in a packet?",
+        "ja": "袋に入ったパンは？"
+      },
+      "options": [
+        {
+          "ms": "sebungkus",
+          "en": "one packet",
+          "ja": "1袋"
+        },
+        {
+          "ms": "sekuntum",
+          "en": "one (flower)",
+          "ja": "1本（花）"
+        },
+        {
+          "ms": "seekor",
+          "en": "one (animal)",
+          "ja": "1匹"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

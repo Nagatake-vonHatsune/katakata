@@ -1,0 +1,265 @@
+{
+  "chapter": 9,
+  "part": 2,
+  "title": {
+    "ms": "Papan tanda di kedai kek",
+    "en": "The sign at the cake shop",
+    "ja": "ケーキ屋の看板"
+  },
+  "setting": {
+    "en": "A sign on the door of a cake shop.",
+    "ja": "ケーキ屋のドアの看板です。"
+  },
+  "frames": [
+    "ms-c09-f01",
+    "ms-c09-f03",
+    "ms-c09-f04",
+    "ms-c09-f05"
+  ],
+  "pools": {
+    "day": [
+      {
+        "ms": "Isnin",
+        "en": "Monday",
+        "ja": "月曜日"
+      },
+      {
+        "ms": "Selasa",
+        "en": "Tuesday",
+        "ja": "火曜日"
+      },
+      {
+        "ms": "Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      }
+    ],
+    "open": [
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      }
+    ],
+    "close": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      },
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9"
+      }
+    ],
+    "ban": [
+      {
+        "ms": "merokok",
+        "en": "smoking",
+        "ja": "たばこ"
+      },
+      {
+        "ms": "makan dan minum",
+        "en": "eating and drinking",
+        "ja": "飲食"
+      },
+      {
+        "ms": "tidur",
+        "en": "sleeping",
+        "ja": "寝ること"
+      }
+    ],
+    "days": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Perhatian! Kedai ini ditutup pada hari {day}.",
+      "en": "Attention! This shop is closed on {day}.",
+      "ja": "お知らせ：{day}は休みです。"
+    },
+    {
+      "ms": "Kedai dibuka pada pukul {open} pagi hingga {close} malam.",
+      "en": "The shop is open from {open} in the morning until {close} at night.",
+      "ja": "営業時間は午前{open}時から午後{close}時までです。"
+    },
+    {
+      "ms": "Semua roti dan kek dibuat di sini setiap pagi. Kek semalam tidak dijual!",
+      "en": "All our bread and cakes are made here every morning. Yesterday's cakes are not sold!",
+      "ja": "パンとケーキは毎朝ここで作っています。昨日のケーキは売りません！"
+    },
+    {
+      "ms": "Kek untuk pesta siap dalam masa {days} hari. Sila bayar dulu.",
+      "en": "Party cakes are ready in {days} days. Please pay first.",
+      "ja": "パーティー用のケーキは{days}日でできます。先にお支払いください。"
+    },
+    {
+      "ms": "Dilarang {ban} di dalam kedai. Terima kasih!",
+      "en": "No {ban} in the shop. Thank you!",
+      "ja": "店内では{ban}は禁止です。ありがとうございます！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kedai ini ditutup pada hari apa?",
+        "en": "What day is the shop closed?",
+        "ja": "この店は何曜日が休みですか。"
+      },
+      "slot": "day"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kedai dibuka pada pukul berapa?",
+        "en": "What time does the shop open?",
+        "ja": "店は何時に開きますか。"
+      },
+      "slot": "open"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kedai ditutup pada pukul berapa?",
+        "en": "What time does the shop close?",
+        "ja": "店は何時に閉まりますか。"
+      },
+      "slot": "close"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Dilarang {ban} di dalam kedai ini.",
+        "en": "{ban} is not allowed in this shop.",
+        "ja": "この店の中では{ban}は禁止です。"
+      },
+      "slot": "ban"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kek untuk pesta siap dalam masa berapa hari?",
+        "en": "In how many days is a party cake ready?",
+        "ja": "パーティー用のケーキは何日でできますか。"
+      },
+      "slot": "days"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bila kek di kedai ini dibuat?",
+        "en": "When are the cakes in this shop made?",
+        "ja": "この店のケーキはいつ作られますか。"
+      },
+      "options": [
+        {
+          "ms": "Setiap pagi",
+          "en": "Every morning",
+          "ja": "毎朝"
+        },
+        {
+          "ms": "Setiap malam",
+          "en": "Every night",
+          "ja": "毎晩"
+        },
+        {
+          "ms": "Semalam",
+          "en": "Yesterday",
+          "ja": "昨日"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Saya mahu kek untuk pesta. Saya buat apa dulu?",
+        "en": "I want a cake for a party. What do I do first?",
+        "ja": "パーティー用のケーキがほしいです。まず何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Bayar",
+          "en": "Pay",
+          "ja": "お金を払う"
+        },
+        {
+          "ms": "Buat kek di rumah",
+          "en": "Make the cake at home",
+          "ja": "家でケーキを作る"
+        },
+        {
+          "ms": "Tunggu di luar kedai",
+          "en": "Wait outside the shop",
+          "ja": "店の外で待つ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Papan tanda ini ditulis oleh siapa?",
+        "en": "Who wrote this sign?",
+        "ja": "この看板を書いたのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Orang di kedai kek",
+          "en": "People at the cake shop",
+          "ja": "ケーキ屋の人"
+        },
+        {
+          "ms": "Tuan rumah pesta",
+          "en": "The host of a party",
+          "ja": "パーティーを開く人"
+        },
+        {
+          "ms": "Guru di sekolah",
+          "en": "A teacher at a school",
+          "ja": "学校の先生"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

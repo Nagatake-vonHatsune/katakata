@@ -77,7 +77,7 @@ export interface Booklet {
   sections: BookletSection[];
 }
 
-function blocksFor(step: LessonStep, chapter: number, rng: () => number): BookletBlock[] {
+function blocksFor(step: LessonStep, chapter: number, version: BookletVersion, rng: () => number): BookletBlock[] {
   if (step.kind === 'class') {
     let slides = buildSlides(step.src, step.activity).filter(onPaper);
     if (step.activity === 'cari' || step.activity === 'xcari') slides = slides.slice(0, PAPER_CARI);
@@ -86,7 +86,8 @@ function blocksFor(step: LessonStep, chapter: number, rng: () => number): Bookle
   }
   const [route, a, b, c] = step.route.split('/');
   if (route === 'bacaan') {
-    const p = passageFor(Number(a));
+    // Version B prints the chapter's second text, so two groups in a class (or two weeks) read different ones.
+    const p = (version === 'B' ? passageFor(Number(a), undefined, 2) : undefined) ?? passageFor(Number(a));
     return p ? [{ kind: 'bacaan', passage: buildPassage(p, rng) }] : [];
   }
   if (route === 'guru') return [{ kind: 'guru', chapter }];
@@ -103,7 +104,7 @@ export function bookletFor(lesson: Lesson, version: BookletVersion): Booklet {
   const seed = bookletSeed(lesson.chapter, version);
   const rng = seeded(seed + 1);
   const sections = withSeed(seed, () =>
-    lesson.stages.map((s) => ({ id: s.id, minutes: s.minutes, blocks: s.steps.flatMap((st) => blocksFor(st, lesson.chapter, rng)) })),
+    lesson.stages.map((s) => ({ id: s.id, minutes: s.minutes, blocks: s.steps.flatMap((st) => blocksFor(st, lesson.chapter, version, rng)) })),
   );
   return { chapter: lesson.chapter, version, sections: sections.filter((s) => s.blocks.length > 0) };
 }

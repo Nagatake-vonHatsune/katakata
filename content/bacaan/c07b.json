@@ -1,0 +1,259 @@
+{
+  "chapter": 7,
+  "part": 2,
+  "title": {
+    "ms": "Datang ke rumah saya",
+    "en": "Come to my place",
+    "ja": "私の家に来てください"
+  },
+  "setting": {
+    "en": "Farah sends Emi the way to her flat.",
+    "ja": "ファラさんがエミさんに、家までの行き方を送りました。"
+  },
+  "frames": [
+    "ms-c07-f01",
+    "ms-c07-f02",
+    "ms-c07-f04",
+    "ms-c07-f05"
+  ],
+  "pools": {
+    "station": [
+      {
+        "ms": "Bangsar",
+        "en": "Bangsar",
+        "ja": "バンサー"
+      },
+      {
+        "ms": "Subang Jaya",
+        "en": "Subang Jaya",
+        "ja": "スバンジャヤ"
+      },
+      {
+        "ms": "Shah Alam",
+        "en": "Shah Alam",
+        "ja": "シャーアラム"
+      },
+      {
+        "ms": "Petaling Jaya",
+        "en": "Petaling Jaya",
+        "ja": "プタリンジャヤ"
+      }
+    ],
+    "exit": [
+      {
+        "ms": "utara",
+        "en": "north",
+        "ja": "北"
+      },
+      {
+        "ms": "selatan",
+        "en": "south",
+        "ja": "南"
+      },
+      {
+        "ms": "timur",
+        "en": "east",
+        "ja": "東"
+      },
+      {
+        "ms": "barat",
+        "en": "west",
+        "ja": "西"
+      }
+    ],
+    "min": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      },
+      {
+        "ms": "dua belas",
+        "en": "twelve",
+        "ja": "12"
+      }
+    ],
+    "floor": [
+      {
+        "ms": "lima belas",
+        "en": "fifteenth",
+        "ja": "15"
+      },
+      {
+        "ms": "dua puluh",
+        "en": "twentieth",
+        "ja": "20"
+      },
+      {
+        "ms": "sebelas",
+        "en": "eleventh",
+        "ja": "11"
+      },
+      {
+        "ms": "lapan belas",
+        "en": "eighteenth",
+        "ja": "18"
+      }
+    ],
+    "mark": [
+      {
+        "ms": "bank",
+        "en": "a bank",
+        "ja": "銀行"
+      },
+      {
+        "ms": "masjid",
+        "en": "a mosque",
+        "ja": "モスク"
+      },
+      {
+        "ms": "hospital",
+        "en": "a hospital",
+        "ja": "病院"
+      },
+      {
+        "ms": "kedai kopi",
+        "en": "a coffee shop",
+        "ja": "喫茶店"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Naik kereta api ke stesen {station}. Keluar dari pintu {exit}.",
+      "en": "Take the train to {station} station. Go out by the {exit} exit.",
+      "ja": "{station}駅まで電車に乗ってください。{exit}口から出てください。"
+    },
+    {
+      "ms": "Jalan terus lebih kurang {min} minit. Ada {mark} di sebelah kiri.",
+      "en": "Go straight for about {min} minutes. There is {mark} on the left.",
+      "ja": "まっすぐ{min}分ぐらい歩いてください。左に{mark}があります。"
+    },
+    {
+      "ms": "Kondo saya di seberang {mark} itu.",
+      "en": "My condo is opposite {mark}.",
+      "ja": "私のコンドミニアムは{mark}の向かいです。"
+    },
+    {
+      "ms": "Naik lif ke tingkat {floor}. Jangan naik tangga, terlalu tinggi!",
+      "en": "Take the lift to the {floor} floor. Don't take the stairs, it's too high!",
+      "ja": "エレベーターで{floor}階まで来てください。階段はやめてね、高すぎるから！"
+    },
+    {
+      "ms": "Kalau penat, naik teksi dari stesen. Tiga minit sahaja.",
+      "en": "If you're tired, take a taxi from the station. It's only three minutes.",
+      "ja": "つかれていたら、駅からタクシーに乗ってください。3分だけです。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi naik kereta api ke mana?",
+        "en": "Where does Emi take the train to?",
+        "ja": "エミさんは電車でどの駅まで行きますか。"
+      },
+      "slot": "station"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Yang mana satu pintu keluar?",
+        "en": "Which exit does she take?",
+        "ja": "どの出口から出ますか。"
+      },
+      "slot": "exit"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Rumah Farah di tingkat berapa?",
+        "en": "Which floor is Farah's home on?",
+        "ja": "ファラさんの家は何階ですか。"
+      },
+      "slot": "floor"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kondo Farah di seberang {mark}.",
+        "en": "Farah's condo is opposite {mark}.",
+        "ja": "ファラさんのコンドミニアムは{mark}の向かいです。"
+      },
+      "slot": "mark"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa minit jalan kaki dari stesen?",
+        "en": "How many minutes is it on foot from the station?",
+        "ja": "駅から歩いて何分ですか。"
+      },
+      "slot": "min"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa jangan naik tangga?",
+        "en": "Why not take the stairs?",
+        "ja": "なぜ階段を使わないほうがいいのですか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab rumah itu tinggi di atas",
+          "en": "Because the flat is high up",
+          "ja": "家が高い階にあるから"
+        },
+        {
+          "ms": "Sebab tangga itu di luar",
+          "en": "Because the stairs are outside",
+          "ja": "階段が外にあるから"
+        },
+        {
+          "ms": "Sebab tangga itu kotor",
+          "en": "Because the stairs are dirty",
+          "ja": "階段がきたないから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Emi penat. Bagaimana dia pergi ke rumah Farah dari stesen?",
+        "en": "Emi is tired. How can she get to Farah's from the station?",
+        "ja": "エミさんはつかれています。駅からファラさんの家までどう行けますか。"
+      },
+      "options": [
+        {
+          "ms": "Naik teksi",
+          "en": "By taxi",
+          "ja": "タクシーで"
+        },
+        {
+          "ms": "Naik tangga",
+          "en": "Up the stairs",
+          "ja": "階段で"
+        },
+        {
+          "ms": "Naik kereta api",
+          "en": "By train",
+          "ja": "電車で"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

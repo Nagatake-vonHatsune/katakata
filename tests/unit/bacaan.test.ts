@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import Ajv from 'ajv';
 import { Checker } from '../../tools/stage-rules.mjs';
 import schema from '../../content/schema/bacaan.schema.json';
-import { allMalay, askCount, build, PASSAGES, refs, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
+import { allMalay, askCount, build, PASSAGES, passageFor, refs, SECOND_PASSAGES, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
 import { forgetRecent, freshPick } from '../../src/core/fresh';
 
 /** Words Sam has dropped or ruled out (11 Dec 2026): «set», «lupakan», «fon»; no Arabic greeting in class material. */
@@ -21,31 +21,44 @@ function findings(p: BPassage): string[] {
   ];
 }
 
+/** Both texts of every chapter. */
+const ALL = [...PASSAGES, ...SECOND_PASSAGES];
+
 describe('bacaan passages', () => {
   it('has one passage for every Kelas chapter, 1 to 18', () => {
     expect(PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 18 }, (_, i) => i + 1));
   });
 
+  it('has a second text for every chapter, of its own, with questions that go past the facts', () => {
+    expect(SECOND_PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 18 }, (_, i) => i + 1));
+    for (const p of SECOND_PASSAGES) {
+      expect(passageFor(p.chapter, 'ms', 2)).toBe(p);
+      expect(passageFor(p.chapter, 'ms')?.title.ms).not.toBe(p.title.ms);
+      expect(p.questions.filter((q) => q.kind === 'choice').length, `c${p.chapter}b`).toBeGreaterThanOrEqual(2);
+      expect(p.questions.length, `c${p.chapter}b`).toBeGreaterThanOrEqual(7);
+    }
+  });
+
   it('every file matches the schema', () => {
     const validate = new Ajv({ allErrors: true }).compile(schema);
-    for (const p of PASSAGES) expect(validate(p) ? [] : validate.errors, `c${p.chapter}`).toEqual([]);
+    for (const p of ALL) expect(validate(p) ? [] : validate.errors, `c${p.chapter}`).toEqual([]);
   });
 
   it('every passage is well formed', () => {
-    expect(PASSAGES.flatMap(shapeProblems)).toEqual([]);
+    expect(ALL.flatMap(shapeProblems)).toEqual([]);
   });
 
-  for (const p of PASSAGES)
-    it(`chapter ${p.chapter}: every Malay string passes the stage checker at chapter ${p.chapter}`, () => {
+  for (const p of ALL)
+    it(`chapter ${p.chapter}${p.part === 2 ? ' (second text)' : ''}: every Malay string passes the stage checker at chapter ${p.chapter}`, () => {
       expect(findings(p)).toEqual([]);
     });
 
   it('uses none of the dropped words', () => {
-    for (const p of PASSAGES) for (const s of allMalay(p)) for (const re of BANNED) expect(re.test(s), `c${p.chapter}: «${s}»`).toBe(false);
+    for (const p of ALL) for (const s of allMalay(p)) for (const re of BANNED) expect(re.test(s), `c${p.chapter}: «${s}»`).toBe(false);
   });
 
   it('has at least three questions and a text of at least three lines', () => {
-    for (const p of PASSAGES) {
+    for (const p of ALL) {
       expect(p.lines.length, `c${p.chapter}`).toBeGreaterThanOrEqual(3);
       expect(p.questions.length, `c${p.chapter}`).toBeGreaterThanOrEqual(3);
     }
@@ -54,7 +67,7 @@ describe('bacaan passages', () => {
 
 describe('bacaan build', () => {
   it('fills every reference, in every language', () => {
-    for (const p of PASSAGES)
+    for (const p of ALL)
       for (let seed = 1; seed <= 20; seed++) {
         const v = build(p, seeded(seed));
         for (const l of [...v.lines, ...v.questions.map((q) => q.q), ...v.questions.flatMap((q) => q.options)])
@@ -64,7 +77,7 @@ describe('bacaan build', () => {
   });
 
   it('a pick question shows the value the text drew, once, among its options', () => {
-    for (const p of PASSAGES)
+    for (const p of ALL)
       for (let seed = 1; seed <= 20; seed++) {
         const v = build(p, seeded(seed));
         const text = v.lines.map((l) => `${l.who ?? ''} ${l.ms}`).join(' ');
@@ -78,7 +91,7 @@ describe('bacaan build', () => {
   });
 
   it('a false statement differs from the text, a true one does not', () => {
-    for (const p of PASSAGES) {
+    for (const p of ALL) {
       const seen = new Set<number>();
       for (let seed = 1; seed <= 40; seed++) {
         const v = build(p, seeded(seed));
@@ -94,7 +107,7 @@ describe('bacaan build', () => {
   });
 
   it('repeat visits differ, and the same seed gives the same visit', () => {
-    for (const p of PASSAGES) {
+    for (const p of ALL) {
       const texts = new Set(Array.from({ length: 8 }, (_, i) => build(p, seeded(i + 1)).lines.map((l) => l.ms).join(' ')));
       expect(texts.size, `c${p.chapter}`).toBeGreaterThan(1);
       expect(build(p, seeded(5))).toEqual(build(p, seeded(5)));
@@ -102,7 +115,7 @@ describe('bacaan build', () => {
   });
 
   it('asks askCount questions, each once, in an order that changes between visits', () => {
-    for (const p of PASSAGES) {
+    for (const p of ALL) {
       const orders = new Set<string>();
       for (let seed = 1; seed <= 30; seed++) {
         const v = build(p, seeded(seed));
@@ -123,9 +136,9 @@ describe('bacaan build', () => {
 
   it('with a bank longer than ask, back-to-back visits ask different questions where they can', () => {
     forgetRecent();
-    for (const p of PASSAGES.filter((x) => askCount(x) < x.questions.length)) {
-      const first = freshPick(`t:${p.chapter}`, p.questions.length, askCount(p));
-      const second = freshPick(`t:${p.chapter}`, p.questions.length, askCount(p));
+    for (const p of ALL.filter((x) => askCount(x) < x.questions.length)) {
+      const first = freshPick(`t:${p.chapter}:${p.part ?? 1}`, p.questions.length, askCount(p));
+      const second = freshPick(`t:${p.chapter}:${p.part ?? 1}`, p.questions.length, askCount(p));
       const left = p.questions.length - askCount(p);
       expect(second.filter((i) => first.includes(i)).length, `c${p.chapter}`).toBe(Math.max(0, askCount(p) - left));
     }
