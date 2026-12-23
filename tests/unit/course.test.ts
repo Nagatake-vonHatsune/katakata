@@ -156,6 +156,11 @@ describe('the English course', () => {
     expect(passageFor(1, 'ms')!.lang).toBeUndefined();
   });
 
+  it('has Malay for every label of the class lessons, booklets and «Practise again», for a teacher with a Malay screen', () => {
+    const shared = Object.keys(en).filter((k) => /^(lesson|booklet|semak|teach|ujian|latihan)\./.test(k));
+    expect(shared.filter((k) => !(k in ms))).toEqual([]);
+  });
+
   it('has a second reading for each chapter, of its own, with questions that need the whole text', () => {
     for (const ch of english.chapters) {
       const p = passageFor(ch.chapter, 'en', 2)!;
