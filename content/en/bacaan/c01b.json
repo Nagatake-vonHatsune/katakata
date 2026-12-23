@@ -1,0 +1,317 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 1,
+  "part": 2,
+  "title": {
+    "text": "Good night, Emi!",
+    "meaning": {
+      "ja": "エミさん、おやすみなさい！",
+      "ms": "Selamat malam, Emi!"
+    }
+  },
+  "setting": {
+    "en": "Emi and a friend send each other messages in the evening.",
+    "ja": "エミさんと友だちが、夜にメッセージを送り合っています。",
+    "ms": "Emi dan seorang kawan berbalas mesej pada waktu malam."
+  },
+  "patterns": [
+    "en-c01-f02",
+    "en-c01-f03",
+    "en-c01-f06",
+    "en-c01-f07",
+    "en-c01-f08"
+  ],
+  "pools": {
+    "person": [
+      {
+        "text": "Yuki",
+        "meaning": {
+          "ja": "ユキさん",
+          "ms": "Yuki"
+        }
+      },
+      {
+        "text": "Kenji",
+        "meaning": {
+          "ja": "ケンジさん",
+          "ms": "Kenji"
+        }
+      },
+      {
+        "text": "Farah",
+        "meaning": {
+          "ja": "ファラさん",
+          "ms": "Farah"
+        }
+      },
+      {
+        "text": "Hafiz",
+        "meaning": {
+          "ja": "ハフィズさん",
+          "ms": "Hafiz"
+        }
+      }
+    ],
+    "state": [
+      {
+        "text": "fine",
+        "meaning": {
+          "ja": "元気",
+          "ms": "sihat"
+        }
+      },
+      {
+        "text": "very well",
+        "meaning": {
+          "ja": "とても元気",
+          "ms": "sangat sihat"
+        }
+      },
+      {
+        "text": "a bit busy",
+        "meaning": {
+          "ja": "少し忙しい",
+          "ms": "sibuk sedikit"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "later",
+        "meaning": {
+          "ja": "あとで",
+          "ms": "nanti"
+        }
+      },
+      {
+        "text": "soon",
+        "meaning": {
+          "ja": "近いうちに",
+          "ms": "tidak lama lagi"
+        }
+      },
+      {
+        "text": "next week",
+        "meaning": {
+          "ja": "来週",
+          "ms": "minggu depan"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "night",
+        "meaning": {
+          "ja": "夜",
+          "ms": "malam"
+        }
+      },
+      {
+        "text": "evening",
+        "meaning": {
+          "ja": "晩",
+          "ms": "petang"
+        }
+      },
+      {
+        "text": "weekend",
+        "meaning": {
+          "ja": "週末",
+          "ms": "hujung minggu"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Emi",
+      "text": "Hi, {person}! How are you?",
+      "meaning": {
+        "ja": "{person}、こんばんは！元気ですか。",
+        "ms": "Hai, {person}! Apa khabar?"
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "Hi, Emi! I'm {state}, thanks. And you?",
+      "meaning": {
+        "ja": "こんばんは、エミさん！{state}です、ありがとう。エミさんは？",
+        "ms": "Hai, Emi! Saya {state}, terima kasih. Awak pula?"
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "I'm a bit tired today.",
+      "meaning": {
+        "ja": "今日は少し疲れています。",
+        "ms": "Saya penat sedikit hari ini."
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "Oh, sorry! Are you busy tomorrow?",
+      "meaning": {
+        "ja": "あら、大変ですね。明日は忙しいですか。",
+        "ms": "Oh, kasihannya! Awak sibuk esok?"
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "Yes, very busy. See you {when}!",
+      "meaning": {
+        "ja": "はい、とても忙しいです。また{when}！",
+        "ms": "Ya, sangat sibuk. Jumpa {when}!"
+      }
+    },
+    {
+      "who": "{person}",
+      "text": "OK. Have a good {day}, Emi! Take care.",
+      "meaning": {
+        "ja": "わかりました。エミさん、よい{day}を！お大事に。",
+        "ms": "Okey. Selamat {day}, Emi! Jaga diri."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "person",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does Emi write to?",
+          "ja": "エミさんはだれに書いていますか。",
+          "ms": "Emi menulis kepada siapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "state",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How is the friend today?",
+          "ja": "友だちは今日、どんな調子ですか。",
+          "ms": "Apa khabar kawan Emi hari ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will they see each other?",
+          "ja": "二人はいつ会いますか。",
+          "ms": "Bilakah mereka akan berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "Have a good {day}, Emi!",
+        "meaning": {
+          "en": "The friend says “Have a good {day}”.",
+          "ja": "友だちは「よい{day}を」と言います。",
+          "ms": "Kawannya berkata “Selamat {day}”."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "person",
+      "q": {
+        "text": "Emi: “Hi, {person}!”",
+        "meaning": {
+          "en": "Emi says hi to {person}.",
+          "ja": "エミさんは{person}にあいさつします。",
+          "ms": "Emi menyapa {person}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How is Emi today?",
+          "ja": "エミさんは今日、どんな調子ですか。",
+          "ms": "Bagaimanakah keadaan Emi hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm very well.",
+          "meaning": {
+            "en": "She feels great.",
+            "ja": "とても元気です。",
+            "ms": "Sangat sihat."
+          }
+        },
+        {
+          "text": "I'm a bit tired.",
+          "meaning": {
+            "en": "She wants to rest.",
+            "ja": "少し疲れています。",
+            "ms": "Penat sedikit."
+          }
+        },
+        {
+          "text": "I'm a bit busy.",
+          "meaning": {
+            "en": "She has a lot to do now.",
+            "ja": "少し忙しいです。",
+            "ms": "Sibuk sedikit."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why don't they meet tomorrow?",
+          "ja": "なぜ明日会わないのですか。",
+          "ms": "Mengapakah mereka tidak berjumpa esok?"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm very busy tomorrow.",
+          "meaning": {
+            "en": "Emi has a lot to do.",
+            "ja": "エミさんが明日とても忙しいから。",
+            "ms": "Emi sangat sibuk esok."
+          }
+        },
+        {
+          "text": "I'm not well.",
+          "meaning": {
+            "en": "Emi is not feeling well.",
+            "ja": "エミさんの具合が悪いから。",
+            "ms": "Emi tidak sihat."
+          }
+        },
+        {
+          "text": "Goodbye!",
+          "meaning": {
+            "en": "The friend does not want to meet.",
+            "ja": "友だちが会いたくないから。",
+            "ms": "Kawannya tidak mahu berjumpa."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

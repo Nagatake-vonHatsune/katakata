@@ -293,13 +293,13 @@ export function courseProblems({ lang, rules, packs, readings, drills = [], page
       continue;
     }
     const pack = good.find((p) => p.chapter === r.chapter);
-    if (!pack || r.lang !== lang || !f.endsWith(`/c${pad(r.chapter)}.json`)) out.push(`${f}: no chapter ${r.chapter} pack, or its lang or file name does not agree`);
+    if (!pack || r.lang !== lang || !f.endsWith(`/c${pad(r.chapter)}${r.part === 2 ? 'b' : ''}.json`)) out.push(`${f}: no chapter ${r.chapter} pack, or its lang, part or file name does not agree`);
     for (const x of r.patterns) if (!pack?.patterns.some((y) => y.id === x)) out.push(`${f}: pattern ${x} missing`);
     for (const t of readingTexts(r)) check(f, r.chapter, 'reading', t);
   }
   out.push(...drillProblems(lang, drills, gate, check, root));
   out.push(...pageProblems(lang, pages, good, drills, check, root));
-  for (const p of good) if (!readings.some((r) => r.chapter === p.chapter)) out.push(`${p._file}: chapter ${p.chapter} has no reading`);
+  for (const p of good) if (!readings.some((r) => r.chapter === p.chapter && r.part !== 2)) out.push(`${p._file}: chapter ${p.chapter} has no reading`);
   return out;
 }
 

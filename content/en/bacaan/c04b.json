@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 4,
+  "part": 2,
+  "title": {
+    "text": "Dinner this week?",
+    "meaning": {
+      "ja": "今週、夕食はどう？",
+      "ms": "Makan malam minggu ini?"
+    }
+  },
+  "setting": {
+    "en": "Hiro and Farah send messages. They want to have dinner together.",
+    "ja": "ヒロさんとファラさんがメッセージで夕食の約束をしています。",
+    "ms": "Hiro dan Farah berbalas mesej. Mereka mahu makan malam bersama."
+  },
+  "patterns": [
+    "en-c04-f01",
+    "en-c04-f02",
+    "en-c04-f04",
+    "en-c04-f06"
+  ],
+  "pools": {
+    "day": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "Tuesday",
+        "meaning": {
+          "ja": "火曜日",
+          "ms": "Selasa"
+        }
+      },
+      {
+        "text": "Thursday",
+        "meaning": {
+          "ja": "木曜日",
+          "ms": "Khamis"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "Sabtu"
+        }
+      }
+    ],
+    "busy": [
+      {
+        "text": "have a class",
+        "meaning": {
+          "ja": "授業がある",
+          "ms": "ada kelas"
+        }
+      },
+      {
+        "text": "play badminton",
+        "meaning": {
+          "ja": "バドミントンをする",
+          "ms": "main badminton"
+        }
+      },
+      {
+        "text": "study English",
+        "meaning": {
+          "ja": "英語を勉強する",
+          "ms": "belajar bahasa Inggeris"
+        }
+      }
+    ],
+    "end": [
+      {
+        "text": "five o'clock",
+        "meaning": {
+          "ja": "5時",
+          "ms": "pukul lima"
+        }
+      },
+      {
+        "text": "half past five",
+        "meaning": {
+          "ja": "5時半",
+          "ms": "pukul lima setengah"
+        }
+      },
+      {
+        "text": "quarter to six",
+        "meaning": {
+          "ja": "5時45分",
+          "ms": "pukul lima empat puluh lima"
+        }
+      }
+    ],
+    "eat": [
+      {
+        "text": "seven o'clock",
+        "meaning": {
+          "ja": "7時",
+          "ms": "pukul tujuh"
+        }
+      },
+      {
+        "text": "quarter past seven",
+        "meaning": {
+          "ja": "7時15分",
+          "ms": "pukul tujuh lima belas"
+        }
+      },
+      {
+        "text": "half past seven",
+        "meaning": {
+          "ja": "7時半",
+          "ms": "pukul tujuh setengah"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Hiro",
+      "text": "Hi, Farah! Are you free for dinner on {day.0}?",
+      "meaning": {
+        "ja": "ファラさん、こんにちは！{day.0}、夕食に行けますか。",
+        "ms": "Hai, Farah! Awak lapang untuk makan malam pada hari {day.0}?"
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "Sorry, I always {busy} on {day.0}. Are you free on {day.1}?",
+      "meaning": {
+        "ja": "ごめんなさい、{day.0}はいつも{busy}んです。{day.1}は空いていますか。",
+        "ms": "Maaf, saya selalu {busy} pada hari {day.0}. Awak lapang pada hari {day.1}?"
+      }
+    },
+    {
+      "who": "Hiro",
+      "text": "Yes! I finish work at {end}, and then I go home.",
+      "meaning": {
+        "ja": "はい！仕事は{end}に終わって、それから家に帰ります。",
+        "ms": "Ya! Saya habis kerja {end}, kemudian saya balik ke rumah."
+      }
+    },
+    {
+      "who": "Farah",
+      "text": "OK. Dinner at {eat}, then. Do you eat Malaysian food?",
+      "meaning": {
+        "ja": "じゃあ、夕食は{eat}に。マレーシア料理は食べますか。",
+        "ms": "Okey, kita makan malam {eat}. Awak makan makanan Malaysia?"
+      }
+    },
+    {
+      "who": "Hiro",
+      "text": "Yes, I eat it every day! See you on {day.1}.",
+      "meaning": {
+        "ja": "はい、毎日食べています！では{day.1}に。",
+        "ms": "Ya, saya makan setiap hari! Jumpa hari {day.1}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "day.1",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When do they have dinner?",
+          "ja": "二人はいつ夕食を食べますか。",
+          "ms": "Hari apakah mereka makan malam?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "busy",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Farah do every week?",
+          "ja": "ファラさんは毎週何をしますか。",
+          "ms": "Apakah yang Farah buat setiap minggu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "end",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does Hiro finish work?",
+          "ja": "ヒロさんの仕事は何時に終わりますか。",
+          "ms": "Pukul berapakah Hiro habis kerja?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "eat",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time is dinner?",
+          "ja": "夕食は何時ですか。",
+          "ms": "Pukul berapakah makan malam itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "eat",
+      "q": {
+        "text": "Dinner is at {eat}.",
+        "meaning": {
+          "en": "Dinner is at {eat}.",
+          "ja": "夕食は{eat}です。",
+          "ms": "Makan malam {eat}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "end",
+      "q": {
+        "text": "Hiro finishes work at {end}.",
+        "meaning": {
+          "en": "Hiro finishes work at {end}.",
+          "ja": "ヒロさんの仕事は{end}に終わります。",
+          "ms": "Hiro habis kerja {end}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Hiro do just before the dinner?",
+          "ja": "夕食の前に、ヒロさんは何をしますか。",
+          "ms": "Apakah yang Hiro buat sebelum makan malam itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "He plays badminton.",
+          "meaning": {
+            "en": "Sport.",
+            "ja": "バドミントンをする。",
+            "ms": "Main badminton."
+          }
+        },
+        {
+          "text": "He starts work.",
+          "meaning": {
+            "en": "The start of his day.",
+            "ja": "仕事を始める。",
+            "ms": "Mula kerja."
+          }
+        },
+        {
+          "text": "He goes home.",
+          "meaning": {
+            "en": "He is at his house for a while.",
+            "ja": "家に帰る。",
+            "ms": "Balik ke rumah."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Does Hiro like Malaysian food? How do you know?",
+          "ja": "ヒロさんはマレーシア料理が好きですか。なぜわかりますか。",
+          "ms": "Adakah Hiro suka makanan Malaysia? Bagaimana anda tahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Yes. He eats it every day.",
+          "meaning": {
+            "en": "He has it seven days a week.",
+            "ja": "はい。毎日食べているから。",
+            "ms": "Ya. Dia makan setiap hari."
+          }
+        },
+        {
+          "text": "No. He never eats it.",
+          "meaning": {
+            "en": "He does not want it.",
+            "ja": "いいえ。食べないから。",
+            "ms": "Tidak. Dia tidak pernah makan."
+          }
+        },
+        {
+          "text": "No. He sometimes cooks.",
+          "meaning": {
+            "en": "He likes his own food.",
+            "ja": "いいえ。ときどき自分で料理するから。",
+            "ms": "Tidak. Dia kadang-kadang masak."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,346 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 2,
+  "part": 2,
+  "title": {
+    "text": "Hello from Nora",
+    "meaning": {
+      "ja": "ノラのあいさつ",
+      "ms": "Salam daripada Nora"
+    }
+  },
+  "setting": {
+    "en": "Nora writes about herself for a page where people find new friends.",
+    "ja": "ノラさんが、友だちを探すページに自己紹介を書いています。",
+    "ms": "Nora menulis tentang dirinya di laman untuk mencari kawan baharu."
+  },
+  "patterns": [
+    "en-c02-f01",
+    "en-c02-f02",
+    "en-c02-f03",
+    "en-c02-f05",
+    "en-c02-f06",
+    "en-c02-f07",
+    "en-c02-f08"
+  ],
+  "pools": {
+    "town": [
+      {
+        "text": "Ipoh",
+        "meaning": {
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "Penang",
+        "meaning": {
+          "ja": "ペナン",
+          "ms": "Penang"
+        }
+      },
+      {
+        "text": "Melaka",
+        "meaning": {
+          "ja": "マラッカ",
+          "ms": "Melaka"
+        }
+      },
+      {
+        "text": "Johor Bahru",
+        "meaning": {
+          "ja": "ジョホールバル",
+          "ms": "Johor Bahru"
+        }
+      }
+    ],
+    "hobby": [
+      {
+        "text": "music",
+        "meaning": {
+          "ja": "音楽",
+          "ms": "muzik"
+        }
+      },
+      {
+        "text": "badminton",
+        "meaning": {
+          "ja": "バドミントン",
+          "ms": "badminton"
+        }
+      },
+      {
+        "text": "cooking",
+        "meaning": {
+          "ja": "料理",
+          "ms": "memasak"
+        }
+      },
+      {
+        "text": "reading",
+        "meaning": {
+          "ja": "読書",
+          "ms": "membaca"
+        }
+      },
+      {
+        "text": "films",
+        "meaning": {
+          "ja": "映画",
+          "ms": "filem"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "a nurse at a hospital",
+        "meaning": {
+          "ja": "病院の看護師",
+          "ms": "jururawat di hospital"
+        }
+      },
+      {
+        "text": "a teacher at a school",
+        "meaning": {
+          "ja": "学校の先生",
+          "ms": "guru di sekolah"
+        }
+      },
+      {
+        "text": "an engineer at a factory",
+        "meaning": {
+          "ja": "工場のエンジニア",
+          "ms": "jurutera di kilang"
+        }
+      },
+      {
+        "text": "a manager at a bank",
+        "meaning": {
+          "ja": "銀行の部長",
+          "ms": "pengurus di bank"
+        }
+      }
+    ],
+    "no": [
+      {
+        "text": "coffee",
+        "meaning": {
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      },
+      {
+        "text": "tea",
+        "meaning": {
+          "ja": "お茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "sport",
+        "meaning": {
+          "ja": "スポーツ",
+          "ms": "sukan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Hello! My name is Nora. I'm Malaysian, and I live in {town}.",
+      "meaning": {
+        "ja": "こんにちは！ノラといいます。マレーシア人で、{town}に住んでいます。",
+        "ms": "Helo! Nama saya Nora. Saya orang Malaysia dan tinggal di {town}."
+      }
+    },
+    {
+      "text": "I'm a student. I like {hobby.0} and {hobby.1}.",
+      "meaning": {
+        "ja": "学生です。{hobby.0}と{hobby.1}が好きです。",
+        "ms": "Saya pelajar. Saya suka {hobby.0} dan {hobby.1}."
+      }
+    },
+    {
+      "text": "This is my friend, Farah. She's {job}.",
+      "meaning": {
+        "ja": "こちらは友だちのファラです。{job}です。",
+        "ms": "Ini kawan saya, Farah. Dia {job}."
+      }
+    },
+    {
+      "text": "We like Japanese food very much. I don't like {no}.",
+      "meaning": {
+        "ja": "私たちは日本の料理が大好きです。私は{no}は好きではありません。",
+        "ms": "Kami sangat suka makanan Jepun. Saya tidak suka {no}."
+      }
+    },
+    {
+      "text": "We speak English, and a little Japanese, too.",
+      "meaning": {
+        "ja": "英語を話します。日本語も少し話します。",
+        "ms": "Kami bercakap bahasa Inggeris, dan sedikit bahasa Jepun juga."
+      }
+    },
+    {
+      "text": "Do you like {hobby.0}? What is your hobby?",
+      "meaning": {
+        "ja": "{hobby.0}は好きですか。あなたの趣味は何ですか。",
+        "ms": "Adakah anda suka {hobby.0}? Apakah hobi anda?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "town",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does Nora live?",
+          "ja": "ノラさんはどこに住んでいますか。",
+          "ms": "Di manakah Nora tinggal?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Farah?",
+          "ja": "ファラさんの仕事は何ですか。",
+          "ms": "Apakah pekerjaan Farah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "no",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What doesn't Nora like?",
+          "ja": "ノラさんが好きではないものは何ですか。",
+          "ms": "Apakah yang Nora tidak suka?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "town",
+      "q": {
+        "text": "I live in {town}.",
+        "meaning": {
+          "en": "Nora lives in {town}.",
+          "ja": "ノラさんは{town}に住んでいます。",
+          "ms": "Nora tinggal di {town}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "hobby.1",
+      "q": {
+        "text": "I like {hobby.1}.",
+        "meaning": {
+          "en": "Nora likes {hobby.1}.",
+          "ja": "ノラさんは{hobby.1}が好きです。",
+          "ms": "Nora suka {hobby.1}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "job",
+      "q": {
+        "text": "Farah is {job}.",
+        "meaning": {
+          "en": "Farah is {job}.",
+          "ja": "ファラさんは{job}です。",
+          "ms": "Farah {job}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Nora?",
+          "ja": "ノラさんは何をしている人ですか。",
+          "ms": "Siapakah Nora?"
+        }
+      },
+      "options": [
+        {
+          "text": "A student.",
+          "meaning": {
+            "en": "She studies.",
+            "ja": "学生。",
+            "ms": "Pelajar."
+          }
+        },
+        {
+          "text": "A nurse.",
+          "meaning": {
+            "en": "She works at a hospital.",
+            "ja": "看護師。",
+            "ms": "Jururawat."
+          }
+        },
+        {
+          "text": "A teacher.",
+          "meaning": {
+            "en": "She works at a school.",
+            "ja": "先生。",
+            "ms": "Guru."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Nora write this?",
+          "ja": "ノラさんはなぜこれを書いていますか。",
+          "ms": "Mengapakah Nora menulis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "I like my job very much.",
+          "meaning": {
+            "en": "She writes about her work.",
+            "ja": "仕事が大好きだから。",
+            "ms": "Dia sangat suka kerjanya."
+          }
+        },
+        {
+          "text": "Farah is new here.",
+          "meaning": {
+            "en": "She is helping Farah.",
+            "ja": "ファラさんがここに来たばかりだから。",
+            "ms": "Farah orang baharu di sini."
+          }
+        },
+        {
+          "text": "What is your hobby?",
+          "meaning": {
+            "en": "She wants to know other people.",
+            "ja": "ほかの人のことを知りたいから。",
+            "ms": "Dia mahu mengenali orang lain."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

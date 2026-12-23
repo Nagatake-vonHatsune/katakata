@@ -1,0 +1,352 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 8,
+  "part": 2,
+  "title": {
+    "text": "Not my size",
+    "meaning": {
+      "ja": "サイズが合わない",
+      "ms": "Saiz tidak kena"
+    }
+  },
+  "setting": {
+    "en": "Emi writes to an online shop. A person from the shop answers.",
+    "ja": "エミさんがネットショップに書き、店の人が答えています。",
+    "ms": "Emi menulis kepada kedai dalam talian. Pekerja kedai menjawab."
+  },
+  "patterns": [
+    "en-c08-f01",
+    "en-c08-f03",
+    "en-c08-f05",
+    "en-c08-f06",
+    "en-c08-f07"
+  ],
+  "pools": {
+    "item": [
+      {
+        "text": "shirts",
+        "meaning": {
+          "ja": "シャツ",
+          "ms": "kemeja"
+        }
+      },
+      {
+        "text": "hats",
+        "meaning": {
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      },
+      {
+        "text": "jackets",
+        "meaning": {
+          "ja": "上着",
+          "ms": "jaket"
+        }
+      }
+    ],
+    "size": [
+      {
+        "text": "small",
+        "meaning": {
+          "ja": "S",
+          "ms": "kecil"
+        }
+      },
+      {
+        "text": "medium",
+        "meaning": {
+          "ja": "M",
+          "ms": "sederhana"
+        }
+      },
+      {
+        "text": "large",
+        "meaning": {
+          "ja": "L",
+          "ms": "besar"
+        }
+      }
+    ],
+    "col": [
+      {
+        "text": "yellow",
+        "meaning": {
+          "ja": "黄色",
+          "ms": "kuning"
+        }
+      },
+      {
+        "text": "black",
+        "meaning": {
+          "ja": "黒",
+          "ms": "hitam"
+        }
+      },
+      {
+        "text": "white",
+        "meaning": {
+          "ja": "白",
+          "ms": "putih"
+        }
+      },
+      {
+        "text": "blue",
+        "meaning": {
+          "ja": "青",
+          "ms": "biru"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "Ahad"
+        }
+      },
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      }
+    ],
+    "n": [
+      {
+        "text": "two",
+        "meaning": {
+          "ja": "2",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4",
+          "ms": "empat"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Emi",
+      "text": "Hello. I have two {item} from your shop, but they are not my size.",
+      "meaning": {
+        "ja": "こんにちは。お店の{item}が二つありますが、サイズが合いません。",
+        "ms": "Helo. Saya ada dua {item} dari kedai anda, tetapi saiznya tidak kena."
+      }
+    },
+    {
+      "who": "Shop",
+      "text": "Sorry! What size do you need?",
+      "meaning": {
+        "ja": "申し訳ありません！どのサイズが必要ですか。",
+        "ms": "Maaf! Saiz apakah yang cik perlukan?"
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "I need {size}, please. Do you have any {col} ones?",
+      "meaning": {
+        "ja": "{size}サイズをお願いします。{col}のはありますか。",
+        "ms": "Saya perlukan saiz {size}. Ada warna {col}?"
+      }
+    },
+    {
+      "who": "Shop",
+      "text": "Yes, but not many. We have only {n}. You can exchange your {item} at our shop.",
+      "meaning": {
+        "ja": "はい、ただ少ししかありません。{n}点だけです。{item}は店で交換できます。",
+        "ms": "Ada, tetapi tidak banyak, tinggal {n} sahaja. Cik boleh tukar {item} itu di kedai kami."
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "Do I need the box?",
+      "meaning": {
+        "ja": "箱は要りますか。",
+        "ms": "Perlukah saya bawa kotaknya?"
+      }
+    },
+    {
+      "who": "Shop",
+      "text": "No, only the receipt. And we're not open on {day}. See you soon!",
+      "meaning": {
+        "ja": "いいえ、レシートだけで結構です。{day}は休みです。お待ちしています！",
+        "ms": "Tidak, resit sahaja. Kami tutup pada hari {day}. Jumpa nanti!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "item",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Emi want to change?",
+          "ja": "エミさんは何を交換したいのですか。",
+          "ms": "Apakah yang Emi mahu tukar?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "size",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What size does she need?",
+          "ja": "どのサイズが必要ですか。",
+          "ms": "Saiz apakah yang dia perlukan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "col",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What colour does she ask for?",
+          "ja": "何色を頼みましたか。",
+          "ms": "Warna apakah yang dia minta?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is the shop closed?",
+          "ja": "店が休みなのはいつですか。",
+          "ms": "Hari apakah kedai itu tutup?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "n",
+      "q": {
+        "text": "We have only {n}.",
+        "meaning": {
+          "en": "The shop has only {n}.",
+          "ja": "店には{n}点だけあります。",
+          "ms": "Kedai itu ada {n} sahaja."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "We're closed on {day}.",
+        "meaning": {
+          "en": "The shop is closed on {day}.",
+          "ja": "{day}は休みです。",
+          "ms": "Kedai itu tutup pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must Emi have with her at the shop?",
+          "ja": "店に何を持っていかなければなりませんか。",
+          "ms": "Apakah yang mesti Emi bawa ke kedai?"
+        }
+      },
+      "options": [
+        {
+          "text": "The box.",
+          "meaning": {
+            "en": "What it came in.",
+            "ja": "箱。",
+            "ms": "Kotak."
+          }
+        },
+        {
+          "text": "The receipt.",
+          "meaning": {
+            "en": "The paper with the price.",
+            "ja": "レシート。",
+            "ms": "Resit."
+          }
+        },
+        {
+          "text": "A plastic bag.",
+          "meaning": {
+            "en": "To carry it in.",
+            "ja": "ビニール袋。",
+            "ms": "Beg plastik."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is it a good idea to go soon?",
+          "ja": "なぜ早めに行くほうがいいのですか。",
+          "ms": "Mengapakah elok pergi cepat?"
+        }
+      },
+      "options": [
+        {
+          "text": "They're cheap this week.",
+          "meaning": {
+            "en": "The price goes up later.",
+            "ja": "今週は安いから。",
+            "ms": "Harganya murah minggu ini."
+          }
+        },
+        {
+          "text": "The shop is far.",
+          "meaning": {
+            "en": "It takes a long time.",
+            "ja": "店が遠いから。",
+            "ms": "Kedainya jauh."
+          }
+        },
+        {
+          "text": "They don't have many.",
+          "meaning": {
+            "en": "They may be sold out.",
+            "ja": "数が少ないから。",
+            "ms": "Tidak banyak yang ada."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
