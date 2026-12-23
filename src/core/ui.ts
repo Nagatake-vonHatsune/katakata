@@ -1,5 +1,7 @@
 // Tiny DOM helpers. No framework: the app is small and must load fast on a train.
 
+import { hasMarks, plain, rubyParts } from './ja';
+
 type Child = Node | string | number | null | undefined | false | Child[];
 type Attrs = Record<string, unknown> & {
   class?: string;
@@ -16,17 +18,27 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Attrs | 
       else if (k === 'class') el.className = String(v);
       else if (k === 'html') el.innerHTML = String(v);
       else if (k in el && typeof v !== 'string') (el as unknown as Record<string, unknown>)[k] = v;
-      else el.setAttribute(k, v === true ? '' : String(v));
+      else el.setAttribute(k, v === true ? '' : plain(String(v)));
     }
   }
   append(el, children);
   return el;
 }
 
-function append(el: Node, children: Child[]): void {
+/** Kanji with their reading in small kana above (the Japanese course). */
+function ruby(base: string, kana: string): HTMLElement {
+  const r = document.createElement('ruby');
+  const rt = document.createElement('rt');
+  rt.textContent = kana;
+  r.append(base, rt);
+  return r;
+}
+
+function append(el: Element, children: Child[]): void {
   for (const c of children) {
     if (c === null || c === undefined || c === false) continue;
     if (Array.isArray(c)) append(el, c);
+    else if (typeof c === 'string' && hasMarks(c)) el.append(...rubyParts(c).map((p) => (typeof p === 'string' ? p : ruby(p.base, p.kana))));
     else el.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
   }
 }

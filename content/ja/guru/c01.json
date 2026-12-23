@@ -1,0 +1,294 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g01",
+ "chapter": 1,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can greet people at the right time of day.",
+   "ja": "時間に合ったあいさつができる。",
+   "ms": "Saya boleh menyapa orang mengikut masa."
+  },
+  {
+   "en": "I can meet someone for the first time and say my name.",
+   "ja": "はじめての人に自分の名前を言える。",
+   "ms": "Saya boleh berkenalan dan menyebut nama saya."
+  },
+  {
+   "en": "I can leave politely, at work and with friends.",
+   "ja": "職場でも友だちとでも、ていねいに別れることができる。",
+   "ms": "Saya boleh meminta diri dengan sopan, di tempat kerja dan dengan kawan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{田中|たなか}さん、おはようございます。",
+   "patterns": [
+    "f01",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "{田中|たなか}さん、おはようございます。",
+     "b": "おはようございます、アミンさん。"
+    },
+    {
+     "a": "こんばんは、{佐藤|さとう}さん。",
+     "b": "あ、ラジさん、こんばんは。"
+    },
+    {
+     "a": "じゃあ、また {明日|あした}。",
+     "b": "はい、おやすみなさい。"
+    }
+   ],
+   "note": {
+    "en": "«おはようございます» in the morning, «こんにちは» in the daytime, «こんばんは» after dark. «おやすみなさい» is a goodbye at night.",
+    "ja": "朝は「おはようございます」、昼は「こんにちは」、暗くなったら「こんばんは」。「おやすみなさい」は夜の別れのあいさつです。",
+    "ms": "«おはようございます» pada waktu pagi, «こんにちは» pada waktu siang, «こんばんは» selepas gelap. «おやすみなさい» untuk berpisah pada waktu malam."
+   },
+   "watch": {
+    "en": "Malay “selamat malam” works both ways, so learners greet people with ‹おやすみなさい›. Draw a clock and call out times.",
+    "ja": "マレー語の selamat malam は会うときにも別れるときにも使うので、会ったときに‹おやすみなさい›と言いがちです。時計をかいて練習します。",
+    "ms": "“Selamat malam” boleh digunakan ketika bertemu dan berpisah, jadi pelajar menyapa orang dengan ‹おやすみなさい›. Lukis jam dan sebut pelbagai waktu."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "アミン‿です。{田中|たなか}さん‿ですか。",
+   "patterns": [
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "すみません、{田中|たなか}さん‿ですか。",
+     "b": "はい、そうです。"
+    },
+    {
+     "a": "はじめまして。メイ‿です。",
+     "b": "はじめまして。{木村|きむら}‿です。よろしくお{願|ねが}いします。"
+    },
+    {
+     "a": "{山田|やまだ}{先生|せんせい}‿ですか。",
+     "b": "いいえ、{鈴木|すずき}‿です。"
+    }
+   ],
+   "note": {
+    "en": "«です» closes the sentence and makes it polite; there is no word for “I am”. «か» at the end makes a question.",
+    "ja": "「です」で文をていねいに終えます。「わたしは」は言わなくてもわかります。さいごに「か」を付けると質問になります。",
+    "ms": "«です» menutup ayat dan menjadikannya sopan; “saya” tidak perlu disebut. «か» di hujung menjadikan ayat soalan."
+   },
+   "watch": {
+    "en": "Learners put さん on their own name: ‹アミンさんです›. Ask three learners to say their names in a row.",
+    "ja": "自分の名前に「さん」を付ける‹アミンさんです›がよく出ます。三人続けて名前を言ってもらいます。",
+    "ms": "Pelajar meletakkan さん pada nama sendiri: ‹アミンさんです›. Minta tiga pelajar menyebut nama mereka berturut-turut."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "お{元気|げんき}ですか。はい、{元気|げんき}‿です。",
+   "patterns": [
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "お{久|ひさ}しぶりです。お{元気|げんき}ですか。",
+     "b": "はい、{元気|げんき}‿です。{木村|きむら}さん‿は？"
+    },
+    {
+     "a": "{先生|せんせい}‿は お{元気|げんき}ですか。",
+     "b": "はい、おかげさまで、{元気|げんき}‿です。"
+    },
+    {
+     "a": "お{先|さき}に{失礼|しつれい}します。",
+     "b": "お{疲|つか}れさまです。"
+    }
+   ],
+   "note": {
+    "en": "«お{元気|げんき}ですか» is for someone you have not seen for some time. Between colleagues who meet daily, «お{疲|つか}れさまです» does that job.",
+    "ja": "「お元気ですか」はしばらく会っていない人に使います。毎日会う同僚には「お疲れさまです」です。",
+    "ms": "«お{元気|げんき}ですか» untuk orang yang sudah lama tidak ditemui. Antara rakan sekerja yang bertemu setiap hari, gunakan «お{疲|つか}れさまです»."
+   },
+   "watch": {
+    "en": "The answer drops お: {元気|げんき}です, not ‹お{元気|げんき}です›. お is for the other person.",
+    "ja": "自分のことには「お」を付けません。‹お元気です›ではなく「元気です」です。",
+    "ms": "Jawapan tidak menggunakan お: {元気|げんき}です, bukan ‹お{元気|げんき}です›. お untuk orang lain."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "です",
+   "lines": [
+    "アミン‿です。",
+    "{元気|げんき}‿です。"
+   ],
+   "note": {
+    "en": "The u is almost silent: “dess”. ‹desu› with a strong u sounds slow.",
+    "ja": "「す」の母音はほとんど聞こえません。",
+    "ms": "Bunyi u hampir hilang: “dess”."
+   }
+  },
+  {
+   "focus": "う, お (long)",
+   "lines": [
+    "おはようございます。",
+    "ありがとうございます。"
+   ],
+   "note": {
+    "en": "Hold the long vowels for two beats: o-ha-yo-u. Clap once for each kana.",
+    "ja": "長い音は2拍です。かな一つごとに手をたたきます。",
+    "ms": "Tahan vokal panjang selama dua ketukan: o-ha-yo-u. Tepuk sekali bagi setiap kana."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Farah comes to an office for the first time. She looks for Sato-san.",
+   "ja": "ファラさんがはじめて会社に来て、佐藤さんをさがします。",
+   "ms": "Farah datang ke pejabat buat kali pertama dan mencari Sato-san."
+  },
+  "lines": [
+   {
+    "who": "ファラ",
+    "text": "[[すみません]]、{佐藤|さとう}さん‿ですか。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "いいえ、{木村|きむら}‿です。{佐藤|さとう}さん、どうぞ。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "はい、{佐藤|さとう}‿です。[[はじめまして]]。"
+   },
+   {
+    "who": "ファラ",
+    "text": "はじめまして。ファラ‿[[です]]。よろしくお{願|ねが}いします。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "[[こちらこそ]]、よろしくお{願|ねが}いします。ようこそ。"
+   },
+   {
+    "who": "ファラ",
+    "text": "[[ありがとうございます]]。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "じゃあ、[[また]]{後|あと}で。"
+   }
+  ],
+  "change": {
+   "en": "Change it: they met last year, and it is evening.",
+   "ja": "条件を変える：去年会ったことがあり、今は夜です。",
+   "ms": "Ubah: mereka pernah bertemu tahun lepas, dan sekarang waktu malam."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are new in the office. Find the right person, say your name and be polite.",
+   "ja": "あなたは新しい社員。相手の名前を確かめ、自分の名前を言ってあいさつする。",
+   "ms": "Anda pekerja baharu. Cari orang yang betul, sebut nama anda dan bersopan."
+  },
+  "b": {
+   "en": "You work here. Welcome the new person, then leave first.",
+   "ja": "あなたは前からいる社員。新しい人をむかえ、先に帰る。",
+   "ms": "Anda sudah lama bekerja di sini. Sambut orang baharu itu, kemudian minta diri dahulu."
+  },
+  "after": {
+   "en": "Swap roles and change the time of day.",
+   "ja": "役を交代し、時間を変えてもう一度。",
+   "ms": "Tukar watak dan ubah waktu."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a short message to a new colleague: greet, say your name, close politely (three sentences).",
+   "ja": "新しい同僚に短いメッセージを書く：あいさつ、名前、終わりのことば（3文）。",
+   "ms": "Tulis mesej ringkas kepada rakan sekerja baharu: sapaan, nama, penutup yang sopan (tiga ayat)."
+  },
+  "model": "{田中|たなか}さん、はじめまして。アミン‿です。よろしくお{願|ねが}いします。"
+ },
+ "test": [
+  {
+   "prompt": "{田中|たなか}さん、___ございます。",
+   "answer": "おはよう",
+   "cue": {
+    "en": "8 a.m.",
+    "ja": "午前8時",
+    "ms": "Pukul 8 pagi"
+   }
+  },
+  {
+   "prompt": "{佐藤|さとう}さん、___。",
+   "answer": "こんばんは",
+   "cue": {
+    "en": "You meet at 8 p.m.",
+    "ja": "夜8時に会いました。",
+    "ms": "Anda bertemu pada pukul 8 malam."
+   }
+  },
+  {
+   "prompt": "___。アミン‿です。",
+   "answer": "はじめまして",
+   "cue": {
+    "en": "The first time you meet",
+    "ja": "はじめて会いました。",
+    "ms": "Pertemuan pertama"
+   }
+  },
+  {
+   "prompt": "すみません、{田中|たなか}さん‿___。",
+   "answer": "ですか",
+   "cue": {
+    "en": "Ask for his name.",
+    "ja": "名前を確かめます。",
+    "ms": "Tanya namanya."
+   }
+  },
+  {
+   "prompt": "はい、___。{木村|きむら}さん‿は？",
+   "answer": "{元気|げんき}‿です",
+   "cue": {
+    "en": "お{元気|げんき}ですか。",
+    "ja": "お元気ですか。",
+    "ms": "お{元気|げんき}ですか。"
+   }
+  },
+  {
+   "prompt": "じゃあ、___{明日|あした}。",
+   "answer": "また"
+  },
+  {
+   "prompt": "お{先|さき}に___。",
+   "answer": "{失礼|しつれい}します",
+   "cue": {
+    "en": "You leave the office first.",
+    "ja": "先に会社を出ます。",
+    "ms": "Anda keluar dari pejabat dahulu."
+   }
+  },
+  {
+   "prompt": "いいえ、___。",
+   "answer": "どういたしまして",
+   "cue": {
+    "en": "ありがとうございます。",
+    "ja": "ありがとうございます。",
+    "ms": "ありがとうございます。"
+   }
+  }
+ ],
+ "culture": {
+  "en": "People in Japan usually bow a little when they greet; a nod is enough between colleagues. Business cards are given and taken with both hands.",
+  "ja": "日本ではあいさつのときに軽くおじぎをします。同僚どうしなら会釈で十分です。名刺は両手でわたし、両手で受け取ります。",
+  "ms": "Orang Jepun biasanya tunduk sedikit apabila menyapa; anggukan sudah memadai antara rakan sekerja. Kad nama diberi dan diterima dengan kedua-dua belah tangan."
+ }
+}

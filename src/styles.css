@@ -4028,6 +4028,13 @@ body[data-class-run] .lesson-chip { display: none; }
 .course-switch .seg-btn { min-height: 44px; }
 .course-preview { font-size: 0.85em; opacity: 0.85; }
 .course-closed .btn { margin-top: 12px; }
+
+/* The Japanese course: small kana over kanji (src/core/ui.ts), and lines that break at the spaces between phrases. */
+ruby { ruby-position: over; }
+rt { font-size: 0.55em; line-height: 1.1; font-weight: 500; letter-spacing: 0; user-select: none; }
+html[data-course='ja'] [lang='ja']:not(html) { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.9; }
+html[data-course='ja'] .tile { line-height: 1.7; }
+.romaji { letter-spacing: 0.02em; }
 .chapter-can { margin: 0; }
 .reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }
 

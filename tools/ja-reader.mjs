@@ -1,0 +1,161 @@
+// Reading Japanese for the course checks (tools/course-check.mjs). Japanese has no spaces between words and its own endings, so the
+// words gate of a Japanese course reads each phrase (the content writes a space between phrases) piece by piece: words the course has
+// taught (cards, their forms, the endings of content/rules/ja.json), names, figures, then particles and です. A phrase that can't be
+// read that way holds something the learner has not met.
+// Marks in the content: {漢字|かんじ} a reading, ‿ a tile cut (src/core/ja.ts). A word counts as known only with its own reading.
+const RUBY = /\{([^{}|]+)\|([^{}|]+)\}/g;
+export const CUT = '‿';
+export const plainJa = (s) => s.replace(RUBY, '$1').replaceAll(CUT, '');
+export const kanaJa = (s) => s.replace(RUBY, '$2').replaceAll(CUT, '');
+/** As a rule reads it: no readings, cuts or spaces. */
+export const bareJa = (s) => plainJa(s).replace(/\s+/g, '');
+/** Kanji written with no reading. */
+export const bareKanji = (s) => (s.replace(RUBY, '').match(/\p{Script=Han}/gu) ?? []).filter((c) => c !== '々');
+
+const PUNCT = /^[。、？！「」（）〜…：]$/;
+const REF = /^\{[a-z]+(?:\.\d+)?\}$/;
+
+const DIGIT = ['ゼロ', 'いち', 'に', 'さん', 'よん', 'ご', 'ろく', 'なな', 'はち', 'きゅう'];
+/** A number in kana, 0 to 99,999. */
+export function numberKana(n) {
+  if (n < 10) return DIGIT[n];
+  const part = (d, unit, odd = {}) => (d ? odd[d] ?? (d === 1 ? '' : DIGIT[d]) + unit : '');
+  const man = Math.floor(n / 10000);
+  return (
+    (man ? numberKana(man) + 'まん' : '') +
+    part(Math.floor(n / 1000) % 10, 'せん', { 3: 'さんぜん', 8: 'はっせん' }) +
+    part(Math.floor(n / 100) % 10, 'ひゃく', { 3: 'さんびゃく', 6: 'ろっぴゃく', 8: 'はっぴゃく' }) +
+    part(Math.floor(n / 10) % 10, 'じゅう') +
+    (n % 10 ? DIGIT[n % 10] : '')
+  );
+}
+/** A number with a counter in kana: 3分 さんぷん, 20歳 はたち, 14時 じゅうよじ. */
+export function counterKana(n, c) {
+  if (c.odd[n]) return c.odd[n];
+  const last = n % 10;
+  if (last && c.odd[last] && n > 10 && !(c.kana === 'にん' && last < 3)) return numberKana(n - last) + c.odd[last];
+  if (!last && c.odd[10] && n % 100) return numberKana(n).replace(/じゅう$/, c.odd[10]);
+  return numberKana(n) + c.kana;
+}
+/** [[ and ]] (a gap on paper), an old cut and the seam between two parts of a drill sentence: read over, kept in place. */
+const SEAM = '\u0001';
+const units = (s) => s.match(/\{[^{}|]+\|[^{}|]+\}|\{[a-z]+(?:\.\d+)?\}|\[\[|\]\]|[\s\S]/g) ?? [];
+const through = (u) => u === '[[' || u === ']]' || u === CUT || u === SEAM;
+
+/** The forms of a card's word: the card's text, the forms on the card, the endings its word class takes. Each with its first chapter. */
+export function cardForms(c, chapter, rules) {
+  const out = [];
+  const add = (f, from) => out.push([f, Math.max(chapter, from)]);
+  const word = c.text.replace(/〜/g, '').trim();
+  for (const w of [word, ...(c.forms ?? [])]) add(w, chapter);
+  for (const e of rules.endings) if (e.pos.includes(c.pos) && word.endsWith(e.off) && !(e.not ?? []).includes(word)) for (const a of e.add) add(word.slice(0, word.length - e.off.length) + a, e.from);
+  for (const i of rules.irregular) for (const f of i.forms[word] ?? []) add(f, i.from);
+  return out;
+}
+
+export class JaGate {
+  constructor(rules, packs) {
+    this.rules = rules;
+    /** piece → {from, tail}: tail pieces (particles, です) follow a word; add-ons (さん, 円, 時) join it. */
+    this.pieces = new Map();
+    const put = (f, from, kind) => {
+      const k = `${kind}|${f}`;
+      if (!(this.pieces.get(k)?.from <= from)) this.pieces.set(k, { f: units(f), from, kind });
+    };
+    for (const n of rules.names) put(n, 1, 'word');
+    for (const p of packs)
+      for (const c of p.cards) {
+        const kind = rules.tails.includes(c.pos) ? 'tail' : rules.addons.includes(c.pos) ? 'addon' : rules.prefixes.includes(c.pos) ? 'prefix' : 'word';
+        for (const [f, from] of cardForms(c, p.chapter, rules)) for (const part of f.split(/\s+/)) put(part, from, kind);
+      }
+    this.list = [...this.pieces.values()].sort((a, b) => b.f.length - a.f.length);
+  }
+  key(w) {
+    return w;
+  }
+  /** A figure with its reading: {20|にじゅう}, {7時|しちじ}, or a telephone number read figure by figure. Its first chapter, or null. */
+  figure(u) {
+    const m = /^\{([0-9][0-9,-]*)([^|0-9]*)\|([^{}]+)\}$/.exec(u);
+    if (!m) return null;
+    const n = Number(m[1].replace(/[,-]/g, ''));
+    if (!m[2]) return m[3] === numberKana(n) || m[3].replace(/[ の]/g, '') === [...m[1]].map((d) => DIGIT[d] ?? '').join('') ? 3 : null;
+    const c = this.rules.counters[m[2]];
+    return c && m[3] === counterKana(n, c) ? c.from : null;
+  }
+  tokens(text) {
+    return this.read(text, 99).flatMap((p) => p.pieces.map((x) => x.text));
+  }
+  known(w, chapter) {
+    return this.unknown(w, chapter).length === 0;
+  }
+  /** Each phrase of a text: its units, and the pieces it reads as (null when it can't be read). */
+  read(text, chapter) {
+    const all = units(text);
+    const phrases = [];
+    let now = [];
+    const end = () => {
+      if (now.length) phrases.push(now);
+      now = [];
+    };
+    all.forEach((u, i) => {
+      if (/^\s$/.test(u)) end();
+      else if (PUNCT.test(u)) end();
+      else if (!through(u)) now.push({ u, i });
+    });
+    end();
+    return phrases.map((ph) => ({ text: ph.map((x) => x.u).join(''), at: ph.map((x) => x.i), pieces: this.parse(ph.map((x) => x.u), chapter) ?? [] }));
+  }
+  /** The fewest pieces that make a phrase: (prefix) word (add-ons) … then tails. */
+  parse(us, chapter) {
+    const memo = new Map();
+    const go = (at, state) => {
+      if (at === us.length) return state === 'open' ? null : [];
+      const k = at + state;
+      if (memo.has(k)) return memo.get(k);
+      let best = null;
+      const take = (len, kind) => {
+        const next = kind === 'prefix' ? 'open' : kind === 'tail' ? 'tail' : 'word';
+        const rest = go(at + len, next);
+        if (rest && (!best || rest.length + 1 < best.length)) best = [{ text: us.slice(at, at + len).join(''), kind, at }, ...rest];
+      };
+      if (state !== 'tail' && (REF.test(us[at]) || (this.figure(us[at]) ?? 99) <= Math.min(chapter, 98))) take(1, 'word');
+      for (const p of this.list) {
+        if (p.from > chapter || (p.kind === 'tail' && state === 'open') || (p.kind === 'addon' && state !== 'word' && state !== 'start') || (state === 'tail' && p.kind !== 'tail')) continue;
+        if (p.f.every((x, j) => us[at + j] === x)) take(p.f.length, p.kind);
+      }
+      memo.set(k, best);
+      return best;
+    };
+    // A phrase may be a particle on its own only when it is named («は», in a drill's gap or a note).
+    return go(0, 'start') ?? null;
+  }
+  unknown(text, chapter) {
+    return this.read(text, chapter)
+      .filter((p) => !p.pieces.length)
+      .map((p) => p.text);
+  }
+  /** The text with a tile cut before the first particle or です of every phrase (and no other cut). */
+  cut(text) {
+    const all = units(text);
+    const before = new Set();
+    for (const p of this.read(text, 99)) {
+      const t = p.pieces.find((x) => x.kind === 'tail');
+      if (t && t.at > 0) before.add(p.at[t.at]);
+    }
+    let out = '';
+    all.forEach((u, i) => {
+      if (u === CUT) return;
+      if (before.has(i)) {
+        // The cut goes before any gap bracket or seam that opens here.
+        const open = /(?:\[\[|\u0001)+$/.exec(out);
+        out = open ? out.slice(0, open.index) + CUT + open[0] : out + CUT;
+      }
+      out += u;
+    });
+    return out;
+  }
+  /** The same for a sentence in parts (a drill's [before, answer, after]). */
+  cutParts(parts) {
+    return this.cut(parts.join(SEAM)).split(SEAM);
+  }
+}

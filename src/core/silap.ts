@@ -19,6 +19,8 @@
 // Route #/silap/ms[/<pack>[/<step>]]. Japanese is a draft (`ja_review: pending`).
 // The question engine below also runs another course's drills (src/core/latihan.ts), whose steps come from content files.
 
+import { isJapanese, jaOrders, jaTiles, squash } from './ja';
+
 export type Rng = () => number;
 export const SILAP_JA_REVIEW = 'pending';
 
@@ -83,7 +85,7 @@ export interface SilapStep {
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
 const low = (s: string) => (/^(Encik|Puan|Cik|Pak cik|Mak cik|Cikgu|Ali|Siti|Farah|Hafiz|Kenji|Yuki|Tanaka|Rahman|Lim|Kumar|Devi|KL|PJ|Osaka|Shah Alam|I|Mr|Mrs|Ms|Mei Ling|Nora|Aini|Japan|Malaysia|English|Japanese|Malaysian|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/.test(s) ? s : s ? s[0].toLowerCase() + s.slice(1) : s);
 /** Join the parts of a sentence (an empty part leaves no double space). */
-export const join = (...parts: string[]) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
+export const join = (...parts: string[]) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!。、？！])/g, '$1').trim();
 /** A gap: the sentence before the gap, the right word, the sentence after it. */
 function gapItem(pre: string, answer: string, post: string, wrong: SilapWrong[], rest: Omit<SilapItem, 'ms' | 'gap'>): SilapItem {
   return { ms: join(pre, answer, post), gap: { pre, answer, post, wrong }, ...rest };
@@ -1567,9 +1569,10 @@ export function shuffled<T>(rng: Rng, arr: readonly T[]): T[] {
   return a;
 }
 const pick = <T,>(rng: Rng, arr: readonly T[]): T => arr[Math.floor(rng() * arr.length)];
-export const normal = (text: string) => text.replace(/[.?!,]/g, ' ').toLowerCase().split(/\s+/).filter(Boolean).join(' ');
+export const normal = (text: string) => (isJapanese(text) ? squash(text) : text.replace(/[.?!,]/g, ' ').toLowerCase().split(/\s+/).filter(Boolean).join(' '));
 /** The words of a sentence as tiles (punctuation off; the first word lower-case unless it is a name or a title). */
 export const tilesOf = (ms: string): string[] => {
+  if (isJapanese(ms)) return jaTiles(ms.replace(/[。、？！]/g, ' '));
   const ws = ms.replace(/[.?!,]/g, ' ').split(/\s+/).filter(Boolean);
   return ws.map((w, i) => (i === 0 ? low(w) : w));
 };
@@ -1602,9 +1605,10 @@ export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.ra
   // build: the sentence's words and one decoy (a wrong word of the gap if it is not already in the sentence, or one of the step's).
   const words = tilesOf(it.ms);
   const have = new Set(words.map((w) => w.toLowerCase()));
-  const candidates = [...it.gap.wrong.flatMap((w) => w.w.split(/\s+/)), ...step.decoys].map((w) => (step.lang ? low(w) : w.toLowerCase())).filter((w) => w && !have.has(w.toLowerCase()));
+  const candidates = [...it.gap.wrong.flatMap((w) => w.w.split(/[\s‿]+/)), ...step.decoys].map((w) => (step.lang ? low(w) : w.toLowerCase())).filter((w) => w && !have.has(w.toLowerCase()));
   const decoy = candidates.length ? pick(rng, candidates) : null;
-  const accept = [...new Set([it.ms, ...(it.alts ?? [])].map(normal))];
+  // Japanese phrases change places freely before the verb: every such order is right.
+  const accept = [...new Set([it.ms, ...(it.alts ?? [])].flatMap((x) => (step.lang === 'ja' ? jaOrders(x) : [x])).map(normal))];
   return { step, dir, item: it, options: [], answer: -1, tiles: shuffled(rng, decoy ? [...words, decoy] : words), accept };
 }
 

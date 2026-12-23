@@ -1,0 +1,1147 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c01",
+ "chapter": 1,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "👋",
+ "title": {
+  "text": "{田中|たなか}さん、おはようございます。",
+  "meaning": {
+   "en": "Greetings by the clock, names with さん, and quick replies",
+   "ja": "時間に合ったあいさつ、「さん」、すぐに返すことば",
+   "ms": "Sapaan mengikut masa, nama dengan さん, dan jawapan ringkas"
+  }
+ },
+ "slips": {
+  "time": {
+   "en": "«{w}» is for another time of day.",
+   "ja": "「{w}」は別の時間のあいさつです。",
+   "ms": "«{w}» untuk waktu lain."
+  },
+  "bye": {
+   "en": "«{w}» is for parting, not for meeting.",
+   "ja": "「{w}」は別れるときのことばです。会ったときには使いません。",
+   "ms": "«{w}» untuk berpisah, bukan untuk bertemu."
+  },
+  "self": {
+   "en": "さん is for other people. Say your own name without it.",
+   "ja": "自分の名前に「さん」は付けません。",
+   "ms": "さん untuk orang lain. Sebut nama sendiri tanpa さん."
+  },
+  "need_san": {
+   "en": "Another person's name needs さん here.",
+   "ja": "ほかの人の名前には「さん」を付けます。",
+   "ms": "Nama orang lain memerlukan さん di sini."
+  },
+  "double": {
+   "en": "{先生|せんせい} is already a title, so no さん after it.",
+   "ja": "「先生」のあとに「さん」は付けません。",
+   "ms": "{先生|せんせい} sudah menjadi gelaran, jadi tiada さん selepasnya."
+  },
+  "after": {
+   "en": "The title comes after the name: {田中|たなか}さん, {木村|きむら}{先生|せんせい}.",
+   "ja": "「さん」や「先生」は名前のあとに付けます。",
+   "ms": "Gelaran diletakkan selepas nama: {田中|たなか}さん, {木村|きむら}{先生|せんせい}."
+  },
+  "no_reply": {
+   "en": "«{w}» does not answer this.",
+   "ja": "「{w}」はこのことばへの返事になりません。",
+   "ms": "«{w}» bukan jawapan kepada ayat ini."
+  },
+  "first": {
+   "en": "はじめまして is only for the first time you meet.",
+   "ja": "「はじめまして」は、はじめて会ったときだけ使います。",
+   "ms": "はじめまして hanya untuk pertemuan pertama."
+  },
+  "ill": {
+   "en": "お{大事|だいじ}に is for someone who is ill.",
+   "ja": "「お大事に」は病気の人に言うことばです。",
+   "ms": "お{大事|だいじ}に untuk orang yang sakit."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "おはようございます。・こんばんは。",
+   "about": {
+    "en": "Pick the greeting that fits the time",
+    "ja": "時間に合うあいさつを選ぶ",
+    "ms": "Pilih sapaan yang sesuai dengan masa"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{朝|あさ} おはようございます ・ {昼|ひる} こんにちは ・ {夜|よる} こんばんは ・ {別|わか}れるとき おやすみなさい",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Until about ten or eleven, say おはようございます. In the daytime, こんにちは. When it gets dark, こんばんは.",
+     "ja": "朝10時か11時ごろまでは「おはようございます」、昼は「こんにちは」、暗くなったら「こんばんは」です。",
+     "ms": "Hingga kira-kira pukul sepuluh atau sebelas, sebut おはようございます. Pada waktu siang, こんにちは. Apabila hari gelap, こんばんは."
+    },
+    {
+     "en": "おやすみなさい is a goodbye at night. Malay uses “selamat malam” for both, so take care.",
+     "ja": "「おやすみなさい」は夜の別れのあいさつです。会ったときには使いません。",
+     "ms": "おやすみなさい untuk berpisah pada waktu malam. “Selamat malam” dalam bahasa Melayu merangkumi kedua-duanya, jadi berhati-hati."
+    }
+   ],
+   "decoys": [
+    "さようなら",
+    "また"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{田中|たなか}さん、",
+      "おはようございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good morning, Tanaka-san.",
+      "ja": "朝8時に田中さんに会いました",
+      "ms": "Selamat pagi, Tanaka-san."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おやすみなさい",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "8:00 in the morning, at the office",
+      "ja": "朝8時、会社で",
+      "ms": "Pukul 8 pagi, di pejabat"
+     }
+    },
+    {
+     "gap": [
+      "{木村|きむら}{先生|せんせい}、",
+      "おはようございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good morning, Kimura-sensei.",
+      "ja": "朝9時に木村先生に会いました",
+      "ms": "Selamat pagi, Cikgu Kimura."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "さようなら",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "9:00 in the morning",
+      "ja": "朝9時",
+      "ms": "Pukul 9 pagi"
+     }
+    },
+    {
+     "gap": [
+      "みなさん、",
+      "おはようございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good morning, everyone.",
+      "ja": "朝、たくさんの人にあいさつします",
+      "ms": "Selamat pagi semua."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おやすみなさい",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "8:30 in the morning",
+      "ja": "朝8時半",
+      "ms": "Pukul 8:30 pagi"
+     }
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん、",
+      "こんにちは",
+      "。"
+     ],
+     "meaning": {
+      "en": "Hello, Tanaka-san. (2 p.m.)",
+      "ja": "午後2時に田中さんに会いました",
+      "ms": "Helo, Tanaka-san. (2 petang)"
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おやすみなさい",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "2:00 in the afternoon, in the street",
+      "ja": "午後2時、道で",
+      "ms": "Pukul 2 petang, di jalan"
+     }
+    },
+    {
+     "gap": [
+      "アイナさん、",
+      "こんにちは",
+      "。ようこそ。"
+     ],
+     "meaning": {
+      "en": "Hello, Aina-san. Welcome.",
+      "ja": "午後1時にアイナさんが来ました",
+      "ms": "Helo, Aina-san. Selamat datang."
+     },
+     "wrong": [
+      [
+       "おはようございます",
+       "time"
+      ],
+      [
+       "さようなら",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "1:00 in the afternoon, a visitor arrives",
+      "ja": "午後1時、お客さまが来ました",
+      "ms": "Pukul 1 petang, tetamu tiba"
+     }
+    },
+    {
+     "gap": [
+      "みなさん、",
+      "こんにちは",
+      "。"
+     ],
+     "meaning": {
+      "en": "Hello, everyone.",
+      "ja": "昼、たくさんの人にあいさつします",
+      "ms": "Helo semua."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おやすみなさい",
+       "bye"
+      ]
+     ],
+     "ctx": {
+      "en": "12:30, at lunch",
+      "ja": "12時半、昼休み",
+      "ms": "Pukul 12:30, waktu makan tengah hari"
+     }
+    },
+    {
+     "gap": [
+      "{佐藤|さとう}さん、",
+      "こんばんは",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good evening, Sato-san.",
+      "ja": "夜7時に佐藤さんに会いました",
+      "ms": "Selamat malam, Sato-san. (ketika bertemu)"
+     },
+     "wrong": [
+      [
+       "おやすみなさい",
+       "bye"
+      ],
+      [
+       "おはようございます",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "7:00 in the evening. You meet at a restaurant.",
+      "ja": "夜7時、レストランで会いました",
+      "ms": "Pukul 7 malam. Anda bertemu di restoran."
+     }
+    },
+    {
+     "gap": [
+      "ラジさん、",
+      "こんばんは",
+      "。お{久|ひさ}しぶりです。"
+     ],
+     "meaning": {
+      "en": "Good evening, Raj-san. Long time no see.",
+      "ja": "夜8時に、久しぶりにラジさんに会いました",
+      "ms": "Selamat malam, Raj-san. Lama tidak berjumpa."
+     },
+     "wrong": [
+      [
+       "おやすみなさい",
+       "bye"
+      ],
+      [
+       "おはようございます",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "8:00 in the evening. You meet at a party.",
+      "ja": "夜8時、パーティーで会いました",
+      "ms": "Pukul 8 malam. Anda bertemu di majlis."
+     }
+    },
+    {
+     "gap": [
+      "{先生|せんせい}、",
+      "こんばんは",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good evening, Teacher.",
+      "ja": "夜のクラスで先生に会いました",
+      "ms": "Selamat malam, cikgu. (ketika bertemu)"
+     },
+     "wrong": [
+      [
+       "さようなら",
+       "bye"
+      ],
+      [
+       "おはようございます",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "7:30 in the evening. The class starts.",
+      "ja": "夜7時半、クラスが始まります",
+      "ms": "Pukul 7:30 malam. Kelas bermula."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "おやすみなさい",
+      "。また {明日|あした}。"
+     ],
+     "meaning": {
+      "en": "Good night. See you tomorrow.",
+      "ja": "夜11時に友だちと別れます",
+      "ms": "Selamat malam. Jumpa esok."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おはようございます",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "11:00 at night. You part.",
+      "ja": "夜11時、別れます",
+      "ms": "Pukul 11 malam. Anda berpisah."
+     },
+     "alts": [
+      "また {明日|あした}。おやすみなさい。"
+     ]
+    },
+    {
+     "gap": [
+      "メイさん、",
+      "おやすみなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good night, Mei-san.",
+      "ja": "夜おそく、メイさんは寝ます",
+      "ms": "Selamat malam, Mei-san. (ketika berpisah)"
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "こんにちは",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "Late at night. Mei goes to bed.",
+      "ja": "夜おそく、メイさんは寝ます",
+      "ms": "Lewat malam. Mei hendak tidur."
+     }
+    },
+    {
+     "gap": [
+      "みなさん、",
+      "おやすみなさい",
+      "。また {来週|らいしゅう}。"
+     ],
+     "meaning": {
+      "en": "Good night, everyone. See you next week.",
+      "ja": "夜、みんなと別れます",
+      "ms": "Selamat malam semua. Jumpa minggu depan."
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "おはようございます",
+       "time"
+      ]
+     ],
+     "ctx": {
+      "en": "10:30 at night. Everybody goes home.",
+      "ja": "夜10時半、みんな帰ります",
+      "ms": "Pukul 10:30 malam. Semua orang balik."
+     },
+     "alts": [
+      "みなさん、また {来週|らいしゅう}。おやすみなさい。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "アミンです。{田中|たなか}さんですか。",
+   "about": {
+    "en": "さん for others, never for yourself",
+    "ja": "「さん」はほかの人に、自分には付けない",
+    "ms": "さん untuk orang lain, bukan untuk diri sendiri"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "({自分|じぶん}) {名前|なまえ}です ・ (ほかの{人|ひと}) {名前|なまえ}さんです ・ {名前|なまえ}{先生|せんせい}です",
+   "example": 0,
+   "notes": [
+    {
+     "en": "さん goes after any adult's name, with a family name or a first name: {田中|たなか}さん, アイナさん.",
+     "ja": "「さん」は名字にも下の名前にも付けます：田中さん、アイナさん。",
+     "ms": "さん diletakkan selepas nama orang dewasa, sama ada nama keluarga atau nama sendiri: {田中|たなか}さん, アイナさん."
+    },
+    {
+     "en": "When you give your own name, stop at です: アミンです.",
+     "ja": "自分の名前を言うときは「アミンです」だけです。",
+     "ms": "Apabila menyebut nama sendiri, cukup dengan です: アミンです."
+    },
+    {
+     "en": "{先生|せんせい} takes the place of さん: {木村|きむら}{先生|せんせい}.",
+     "ja": "「先生」は「さん」の代わりになります：木村先生。",
+     "ms": "{先生|せんせい} menggantikan さん: {木村|きむら}{先生|せんせい}."
+    }
+   ],
+   "decoys": [
+    "さん",
+    "か"
+   ],
+   "items": [
+    {
+     "gap": [
+      "はじめまして。",
+      "アミン‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Nice to meet you. I'm Amin.",
+      "ja": "はじめての人に、アミンという名前を言います",
+      "ms": "Selamat berkenalan. Saya Amin."
+     },
+     "wrong": [
+      [
+       "アミンさん",
+       "self"
+      ],
+      [
+       "アミン{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Amin.",
+      "ja": "あなたはアミンさんです",
+      "ms": "Anda Amin."
+     }
+    },
+    {
+     "gap": [
+      "おはようございます。",
+      "メイ‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Good morning. I'm Mei.",
+      "ja": "朝、メイという名前を言います",
+      "ms": "Selamat pagi. Saya Mei."
+     },
+     "wrong": [
+      [
+       "メイさん",
+       "self"
+      ],
+      [
+       "メイ{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Mei.",
+      "ja": "あなたはメイさんです",
+      "ms": "Anda Mei."
+     }
+    },
+    {
+     "gap": [
+      "みなさん、はじめまして。",
+      "ラジ‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Nice to meet you, everyone. I'm Raj.",
+      "ja": "みんなに、ラジという名前を言います",
+      "ms": "Selamat berkenalan semua. Saya Raj."
+     },
+     "wrong": [
+      [
+       "ラジさん",
+       "self"
+      ],
+      [
+       "ラジ{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Raj.",
+      "ja": "あなたはラジさんです",
+      "ms": "Anda Raj."
+     }
+    },
+    {
+     "gap": [
+      "はい、",
+      "{田中|たなか}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm Tanaka.",
+      "ja": "田中かどうか聞かれて、自分のことを答えます",
+      "ms": "Ya, saya Tanaka."
+     },
+     "wrong": [
+      [
+       "{田中|たなか}さん",
+       "self"
+      ],
+      [
+       "{田中|たなか}{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Tanaka.",
+      "ja": "あなたは田中さんです",
+      "ms": "Anda Tanaka."
+     }
+    },
+    {
+     "gap": [
+      "いいえ、",
+      "{木村|きむら}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "No, I'm Kimura.",
+      "ja": "ほかの名前で呼ばれて、木村だと答えます",
+      "ms": "Bukan, saya Kimura."
+     },
+     "wrong": [
+      [
+       "{木村|きむら}さん",
+       "self"
+      ],
+      [
+       "{木村|きむら}{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Kimura.",
+      "ja": "あなたは木村さんです",
+      "ms": "Anda Kimura."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "ファラ‿",
+      "です。よろしくお{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "I'm Farah. I look forward to working with you.",
+      "ja": "ファラという名前を言って、あいさつします",
+      "ms": "Saya Farah. Harap dapat bekerjasama."
+     },
+     "wrong": [
+      [
+       "ファラさん",
+       "self"
+      ],
+      [
+       "ファラ{先生|せんせい}",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "You are Farah.",
+      "ja": "あなたはファラさんです",
+      "ms": "Anda Farah."
+     }
+    },
+    {
+     "gap": [
+      "すみません、",
+      "{田中|たなか}さん‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Excuse me, are you Tanaka-san?",
+      "ja": "知らない人に、田中さんかどうか聞きます",
+      "ms": "Maaf, adakah anda Tanaka-san?"
+     },
+     "wrong": [
+      [
+       "{田中|たなか}",
+       "need_san"
+      ],
+      [
+       "さん{田中|たなか}",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "You look for a colleague called Tanaka.",
+      "ja": "田中さんという同僚をさがしています",
+      "ms": "Anda mencari rakan sekerja bernama Tanaka."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "アイナさん‿",
+      "は お{元気|げんき}ですか。"
+     ],
+     "meaning": {
+      "en": "How is Aina-san?",
+      "ja": "アイナさんの調子を、ほかの人に聞きます",
+      "ms": "Aina-san apa khabar?"
+     },
+     "wrong": [
+      [
+       "アイナ",
+       "need_san"
+      ],
+      [
+       "さんアイナ",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "You ask about a colleague called Aina.",
+      "ja": "アイナさんという同僚のことを聞きます",
+      "ms": "Anda bertanya tentang rakan sekerja bernama Aina."
+     }
+    },
+    {
+     "gap": [
+      "はい、",
+      "{佐藤|さとう}さん‿",
+      "は {元気|げんき}‿です。"
+     ],
+     "meaning": {
+      "en": "Yes, Sato-san is well.",
+      "ja": "佐藤さんの調子を答えます",
+      "ms": "Ya, Sato-san sihat."
+     },
+     "wrong": [
+      [
+       "{佐藤|さとう}",
+       "need_san"
+      ],
+      [
+       "さん{佐藤|さとう}",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "You talk about a colleague called Sato.",
+      "ja": "佐藤さんという同僚の話をします",
+      "ms": "Anda bercakap tentang rakan sekerja bernama Sato."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{鈴木|すずき}さん",
+      "、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you, Suzuki-san.",
+      "ja": "鈴木さんにお礼を言います",
+      "ms": "Terima kasih, Suzuki-san."
+     },
+     "wrong": [
+      [
+       "{鈴木|すずき}",
+       "need_san"
+      ],
+      [
+       "さん{鈴木|すずき}",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague called Suzuki helps you.",
+      "ja": "同僚の鈴木さんが手伝ってくれました",
+      "ms": "Rakan sekerja bernama Suzuki membantu anda."
+     },
+     "alts": [
+      "ありがとうございます、{鈴木|すずき}さん。"
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{木村|きむら}{先生|せんせい}",
+      "、おはようございます。"
+     ],
+     "meaning": {
+      "en": "Good morning, Kimura-sensei.",
+      "ja": "朝、先生の木村さんにあいさつします",
+      "ms": "Selamat pagi, Cikgu Kimura."
+     },
+     "wrong": [
+      [
+       "{木村|きむら}{先生|せんせい}さん",
+       "double"
+      ],
+      [
+       "{先生|せんせい}{木村|きむら}",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "Kimura is your teacher.",
+      "ja": "木村さんは先生です",
+      "ms": "Kimura ialah guru anda."
+     },
+     "alts": [
+      "おはようございます、{木村|きむら}{先生|せんせい}。"
+     ]
+    },
+    {
+     "gap": [
+      "すみません、",
+      "{山田|やまだ}{先生|せんせい}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Excuse me, are you Yamada-sensei?",
+      "ja": "知らない人に、先生の山田さんかどうか聞きます",
+      "ms": "Maaf, adakah anda Cikgu Yamada?"
+     },
+     "wrong": [
+      [
+       "{山田|やまだ}{先生|せんせい}さん",
+       "double"
+      ],
+      [
+       "{先生|せんせい}{山田|やまだ}",
+       "after"
+      ]
+     ],
+     "ctx": {
+      "en": "You look for a teacher called Yamada.",
+      "ja": "山田という先生をさがしています",
+      "ms": "Anda mencari guru bernama Yamada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "お{疲|つか}れさまです。・どういたしまして。",
+   "about": {
+    "en": "Answer quickly with the right words",
+    "ja": "すぐに合うことばを返す",
+    "ms": "Balas dengan cepat menggunakan ungkapan yang betul"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "ありがとうございます → どういたしまして ・ よろしくお{願|ねが}いします → こちらこそ ・ {行|い}ってきます → {行|い}ってらっしゃい",
+   "example": 0,
+   "notes": [
+    {
+     "en": "These come in pairs. Learn the call and the answer together.",
+     "ja": "あいさつは、言うことばと返すことばをいっしょに覚えます。",
+     "ms": "Ungkapan ini berpasangan. Hafal sapaan dan jawapannya bersama-sama."
+    },
+    {
+     "en": "お{疲|つか}れさまです is answered with the same words.",
+     "ja": "「お疲れさまです」には同じことばで答えます。",
+     "ms": "お{疲|つか}れさまです dijawab dengan ungkapan yang sama."
+    }
+   ],
+   "decoys": [
+    "さようなら",
+    "はじめまして"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "どういたしまして",
+      "。"
+     ],
+     "meaning": {
+      "en": "You're welcome.",
+      "ja": "お礼に答えます",
+      "ms": "Sama-sama."
+     },
+     "wrong": [
+      [
+       "はじめまして",
+       "first"
+      ],
+      [
+       "お{大事|だいじ}に",
+       "ill"
+      ]
+     ],
+     "ask": "ありがとうございます。"
+    },
+    {
+     "gap": [
+      "いいえ、",
+      "どういたしまして",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, no, you're welcome.",
+      "ja": "ていねいなお礼に答えます",
+      "ms": "Tidak mengapa, sama-sama."
+     },
+     "wrong": [
+      [
+       "{行|い}ってらっしゃい",
+       "no_reply"
+      ],
+      [
+       "はじめまして",
+       "first"
+      ]
+     ],
+     "ask": "{今日|きょう}‿は ありがとうございます。"
+    },
+    {
+     "gap": [
+      "",
+      "こちらこそ",
+      "、よろしくお{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "I look forward to working with you too.",
+      "ja": "相手のあいさつに、同じ気持ちだと答えます",
+      "ms": "Saya juga harap dapat bekerjasama."
+     },
+     "wrong": [
+      [
+       "どういたしまして",
+       "no_reply"
+      ],
+      [
+       "おやすみなさい",
+       "bye"
+      ]
+     ],
+     "ask": "はじめまして。よろしくお{願|ねが}いします。"
+    },
+    {
+     "gap": [
+      "",
+      "{行|い}ってらっしゃい",
+      "。"
+     ],
+     "meaning": {
+      "en": "See you later. (to someone going out)",
+      "ja": "出かける人に答えます",
+      "ms": "Selamat jalan."
+     },
+     "wrong": [
+      [
+       "ようこそ",
+       "no_reply"
+      ],
+      [
+       "お{大事|だいじ}に",
+       "ill"
+      ]
+     ],
+     "ask": "{行|い}ってきます。"
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん、",
+      "{行|い}ってらっしゃい",
+      "。"
+     ],
+     "meaning": {
+      "en": "See you later, Tanaka-san.",
+      "ja": "出かける田中さんに答えます",
+      "ms": "Selamat jalan, Tanaka-san."
+     },
+     "wrong": [
+      [
+       "どういたしまして",
+       "no_reply"
+      ],
+      [
+       "はじめまして",
+       "first"
+      ]
+     ],
+     "ask": "じゃあ、{行|い}ってきます。",
+     "alts": [
+      "{行|い}ってらっしゃい、{田中|たなか}さん。"
+     ]
+    },
+    {
+     "gap": [
+      "はい、",
+      "{元気|げんき}‿です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm well.",
+      "ja": "調子を聞かれて答えます",
+      "ms": "Ya, saya sihat."
+     },
+     "wrong": [
+      [
+       "どういたしまして",
+       "no_reply"
+      ],
+      [
+       "さようなら",
+       "bye"
+      ]
+     ],
+     "ask": "お{元気|げんき}ですか。"
+    },
+    {
+     "gap": [
+      "おかげさまで、",
+      "{元気|げんき}‿です",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm well, thankfully.",
+      "ja": "久しぶりに会った人に、調子を答えます",
+      "ms": "Saya sihat, syukurlah."
+     },
+     "wrong": [
+      [
+       "はじめまして",
+       "first"
+      ],
+      [
+       "ようこそ",
+       "no_reply"
+      ]
+     ],
+     "ask": "お{久|ひさ}しぶりです。お{元気|げんき}ですか。"
+    },
+    {
+     "gap": [
+      "はい、",
+      "そうです",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, that's right.",
+      "ja": "名前を確かめられて答えます",
+      "ms": "Ya, betul."
+     },
+     "wrong": [
+      [
+       "こちらこそ",
+       "no_reply"
+      ],
+      [
+       "お{大事|だいじ}に",
+       "ill"
+      ]
+     ],
+     "ask": "アミンさん‿ですか。"
+    },
+    {
+     "gap": [
+      "",
+      "お{疲|つか}れさまです",
+      "。"
+     ],
+     "meaning": {
+      "en": "Thanks for your work.",
+      "ja": "先に帰る人に答えます",
+      "ms": "Terima kasih atas usaha anda."
+     },
+     "wrong": [
+      [
+       "どういたしまして",
+       "no_reply"
+      ],
+      [
+       "ようこそ",
+       "no_reply"
+      ]
+     ],
+     "ask": "お{先|さき}に{失礼|しつれい}します。"
+    },
+    {
+     "gap": [
+      "はい、",
+      "また {明日|あした}",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, see you tomorrow.",
+      "ja": "別れのあいさつに答えます",
+      "ms": "Ya, jumpa esok."
+     },
+     "wrong": [
+      [
+       "はじめまして",
+       "first"
+      ],
+      [
+       "こんにちは",
+       "time"
+      ]
+     ],
+     "ask": "じゃあ、また {明日|あした}。"
+    },
+    {
+     "gap": [
+      "",
+      "おやすみなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Good night.",
+      "ja": "寝る前のあいさつに答えます",
+      "ms": "Selamat malam. (ketika berpisah)"
+     },
+     "wrong": [
+      [
+       "こんばんは",
+       "time"
+      ],
+      [
+       "ようこそ",
+       "no_reply"
+      ]
+     ],
+     "ask": "おやすみなさい。"
+    },
+    {
+     "gap": [
+      "",
+      "ありがとうございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Thank you.",
+      "ja": "むかえてくれた人に答えます",
+      "ms": "Terima kasih."
+     },
+     "wrong": [
+      [
+       "{行|い}ってらっしゃい",
+       "no_reply"
+      ],
+      [
+       "お{大事|だいじ}に",
+       "ill"
+      ]
+     ],
+     "ask": "メイさん、ようこそ。"
+    },
+    {
+     "gap": [
+      "",
+      "お{大事|だいじ}に",
+      "。"
+     ],
+     "meaning": {
+      "en": "Take care and get well soon.",
+      "ja": "病気で早く帰る人に言います",
+      "ms": "Jaga diri, semoga cepat sembuh."
+     },
+     "wrong": [
+      [
+       "どういたしまして",
+       "no_reply"
+      ],
+      [
+       "はじめまして",
+       "first"
+      ]
+     ],
+     "ctx": {
+      "en": "Your colleague is ill and goes home.",
+      "ja": "同僚は病気で、早く帰ります",
+      "ms": "Rakan sekerja anda sakit dan balik awal."
+     },
+     "ask": "すみません、お{先|さき}に{失礼|しつれい}します。"
+    }
+   ]
+  }
+ ]
+}

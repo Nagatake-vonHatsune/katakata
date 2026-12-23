@@ -1,0 +1,320 @@
+{
+  "lang": "ja",
+  "status": "draft",
+  "reader": "ja",
+  "note": "The Japanese course's chapter rules (content/ja), drafted 23 Dec 2026 under Sam's «Proceed to address the gaps» and listed for him to change. tools/course-check.mjs applies them to every Japanese string of a chapter; tools/ja-reader.mjs reads the phrases. A rule change needs Sam's approval and a fixture in ja-fixtures.json; never edit a rule to make content pass.",
+  "standard": "Everyday polite Japanese (です, ます). Every kanji with its reading: {漢字|かんじ}. A space between phrases.",
+  "names": [
+    "{田中|たなか}",
+    "{木村|きむら}",
+    "{山田|やまだ}",
+    "{佐藤|さとう}",
+    "{鈴木|すずき}",
+    "アミン",
+    "メイ",
+    "ラジ",
+    "アイナ",
+    "リー",
+    "タン",
+    "ファラ",
+    "{東京|とうきょう}",
+    "{大阪|おおさか}",
+    "{京都|きょうと}",
+    "{札幌|さっぽろ}",
+    "{福岡|ふくおか}",
+    "クアラルンプール",
+    "ペナン",
+    "イポー",
+    "ジョホール",
+    "マラッカ",
+    "さくら"
+  ],
+  "tails": [
+    "particle",
+    "copula"
+  ],
+  "addons": [
+    "suffix",
+    "counter"
+  ],
+  "prefixes": [
+    "prefix"
+  ],
+  "endings": [
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "ません"
+      ],
+      "from": 4,
+      "what": "the polite negative"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "ましょう"
+      ],
+      "from": 7,
+      "what": "let's"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "ました",
+        "ませんでした"
+      ],
+      "from": 9,
+      "what": "the polite past"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "たい"
+      ],
+      "from": 9,
+      "what": "want to"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "くない"
+      ],
+      "from": 5,
+      "not": [
+        "いい"
+      ],
+      "what": "the negative of an い word"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "かった",
+        "くなかった"
+      ],
+      "from": 9,
+      "not": [
+        "いい"
+      ],
+      "what": "the past of an い word"
+    }
+  ],
+  "irregular": [
+    {
+      "from": 5,
+      "what": "いい, not",
+      "forms": {
+        "いい": [
+          "よくない"
+        ]
+      }
+    },
+    {
+      "from": 9,
+      "what": "いい, the past",
+      "forms": {
+        "いい": [
+          "よかった",
+          "よくなかった"
+        ]
+      }
+    }
+  ],
+  "counters": {
+    "円": {
+      "from": 3,
+      "kana": "えん",
+      "odd": {
+        "4": "よえん"
+      }
+    },
+    "歳": {
+      "from": 3,
+      "kana": "さい",
+      "odd": {
+        "1": "いっさい",
+        "8": "はっさい",
+        "10": "じゅっさい",
+        "20": "はたち"
+      }
+    },
+    "時": {
+      "from": 4,
+      "kana": "じ",
+      "odd": {
+        "4": "よじ",
+        "7": "しちじ",
+        "9": "くじ"
+      }
+    },
+    "分": {
+      "from": 4,
+      "kana": "ふん",
+      "odd": {
+        "1": "いっぷん",
+        "3": "さんぷん",
+        "4": "よんぷん",
+        "6": "ろっぷん",
+        "8": "はっぷん",
+        "10": "じゅっぷん"
+      }
+    },
+    "時間": {
+      "from": 4,
+      "kana": "じかん",
+      "odd": {
+        "4": "よじかん",
+        "7": "しちじかん",
+        "9": "くじかん"
+      }
+    },
+    "人": {
+      "from": 8,
+      "kana": "にん",
+      "odd": {
+        "1": "ひとり",
+        "2": "ふたり",
+        "4": "よにん",
+        "7": "しちにん"
+      }
+    },
+    "枚": {
+      "from": 8,
+      "kana": "まい",
+      "odd": {}
+    },
+    "本": {
+      "from": 8,
+      "kana": "ほん",
+      "odd": {
+        "1": "いっぽん",
+        "3": "さんぼん",
+        "6": "ろっぽん",
+        "8": "はっぽん",
+        "10": "じゅっぽん"
+      }
+    },
+    "個": {
+      "from": 8,
+      "kana": "こ",
+      "odd": {
+        "1": "いっこ",
+        "6": "ろっこ",
+        "8": "はっこ",
+        "10": "じゅっこ"
+      }
+    },
+    "階": {
+      "from": 7,
+      "kana": "かい",
+      "odd": {
+        "1": "いっかい",
+        "3": "さんがい",
+        "6": "ろっかい",
+        "8": "はっかい",
+        "10": "じゅっかい"
+      }
+    }
+  },
+  "structures": [
+    {
+      "id": "compare",
+      "from": 6,
+      "pattern": "より|の(?:方|ほう)が|いちばん|一番|どちらが",
+      "what": "comparing"
+    },
+    {
+      "id": "exist",
+      "from": 7,
+      "pattern": "(?:に|が|は)(?:あります|います|ありません|いません)",
+      "what": "あります and います (there is)"
+    },
+    {
+      "id": "please-do",
+      "from": 7,
+      "pattern": "[てで]ください",
+      "what": "〜てください"
+    },
+    {
+      "id": "past",
+      "from": 9,
+      "pattern": "(?<!ら来)(?<!らき)(?<!わかり)ました|ませんでした|でした|かったです",
+      "what": "the past"
+    },
+    {
+      "id": "want-to",
+      "from": 9,
+      "pattern": "[きしちにびみりいぎ食見べえ]たいです",
+      "what": "〜たいです"
+    }
+  ],
+  "never": [
+    {
+      "id": "self-san",
+      "pattern": "私は[^。、はの]{1,8}さんです",
+      "why": "さん is for other people, never for yourself"
+    },
+    {
+      "id": "i-na",
+      "pattern": "(?:大き|小さ|高|安|新し|古|おいし|辛|甘|暑|寒|熱|冷た|忙し|近|遠|いそがし|広|長|短|重|軽|早|赤|青|白|黒)いな(?!ど)",
+      "why": "a word in い stands straight before the thing: 大きい店"
+    },
+    {
+      "id": "i-no",
+      "pattern": "(?:大き|小さ|高|安|新し|古|おいし|辛|甘|冷た|赤|青|白|黒)いの(?:店|人|本|車|かばん|部屋|お?水|コーヒー|会社|町|傘|シャツ)",
+      "why": "no の after a word in い: 大きい店"
+    },
+    {
+      "id": "i-ja",
+      "pattern": "(?:大き|小さ|高|安|新し|古|おいし|辛|甘|暑|寒|忙し|近|遠|い)いじゃありません",
+      "why": "a word in い changes its own ending: 高くないです"
+    },
+    {
+      "id": "na-kunai",
+      "pattern": "(?:きれい?|静か|元気|便利|にぎやか|好き|暇)く(?:ない|なかった)",
+      "why": "a な word takes じゃありません: 静かじゃありません"
+    },
+    {
+      "id": "i-deshita",
+      "pattern": "(?<!らい)(?:大き|高|安|新し|おいし|辛|甘|暑|寒|忙し|楽し|近|遠)いでした",
+      "why": "a word in い shows the past itself: 高かったです"
+    },
+    {
+      "id": "masu-desu",
+      "pattern": "ます(?:です)",
+      "why": "ます and です do not go together"
+    },
+    {
+      "id": "time-ni",
+      "pattern": "(?:今日|明日|昨日|毎日|毎朝|毎晩|来週|先週|今週|今|来月|先月)に(?:行|来|帰|起|寝|働|食|飲|勉|買|見|会|私|、|し)",
+      "why": "no に after 今日, 明日, 毎日, 来週"
+    },
+    {
+      "id": "wo-suki",
+      "pattern": "を(?:好き|あります|います|わかります|ほしい)",
+      "why": "these take が: コーヒーが好きです"
+    },
+    {
+      "id": "ni-de-work",
+      "pattern": "に(?:働きます|勉強します|食べます|買います)",
+      "why": "where something is done takes で"
+    }
+  ]
+}

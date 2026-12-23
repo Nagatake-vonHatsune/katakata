@@ -1,7 +1,7 @@
 name: e2e
 
 # The screen tests (tests/e2e/*.cjs, Playwright + headless Chromium) on every pull request and every push to main,
-# the same twenty-three scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
+# the same twenty-four scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
 # served on 4179) and shots-final-polish.cjs (screenshots only) are left out, as in HANDOFF.
 on:
   pull_request:
@@ -44,6 +44,7 @@ jobs:
       UJIAN_SHOT_DIR: e2e-shots/ujian
       NUDGE_SHOT_DIR: e2e-shots/nudge
       ENGLISH_SHOT_DIR: e2e-shots/english
+      JAPANESE_SHOT_DIR: e2e-shots/japanese
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -69,7 +70,7 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english flag; do
+          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english japanese flag; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi

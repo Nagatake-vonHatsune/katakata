@@ -14,7 +14,7 @@ for (const lang of courses()) {
   const c = loadCourse(lang);
   const [tab, form] = TAB[lang];
   problems.push(...courseRowProblems(c, tabs[tab].rows, form));
-  problems.push(...cardGlossProblems(tabs, c.packs.flatMap((p) => p.cards.map((x) => ({ id: x.id, gloss_en: x.meaning.en, gloss_ja: x.meaning.ja }))), tab));
+  problems.push(...cardGlossProblems(tabs, c.packs.flatMap((p) => p.cards.map((x) => ({ id: x.id, gloss_en: x.meaning.en, gloss_ja: x.meaning.ja, gloss_ms: x.meaning.ms }))), tab));
 }
 const want = sharedJson(sharedMeanings(tabs, new Set(liveCards().map((c) => c.id))));
 if (process.argv.includes('--write')) {

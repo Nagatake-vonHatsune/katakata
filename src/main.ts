@@ -138,6 +138,7 @@ function renderRoute(): void {
     return renderCourseClosed(root, go, at.course);
   }
   setCourse(at.course);
+  document.documentElement.dataset.course = at.course;
   nameTab();
   if (!at.keep && savedCourse(state) !== at.course)
     update((s) => {

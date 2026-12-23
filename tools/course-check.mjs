@@ -14,6 +14,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
+import { bareJa, bareKanji, JaGate, kanaJa, plainJa } from './ja-reader.mjs';
 
 export const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -83,8 +84,12 @@ export function withEnding(w, end) {
   return [base + end, ...doubled];
 }
 
+/** The words gate of a course: by spaces, or Japanese read piece by piece (tools/ja-reader.mjs). */
+export const gateFor = (rules, packs) => (rules.reader === 'ja' ? new JaGate(rules, packs) : new WordGate(rules, packs));
+
 /** The structure rules a text breaks at a chapter. */
-export function ruleHits(rules, text, chapter) {
+export function ruleHits(rules, raw, chapter) {
+  const text = rules.reader === 'ja' ? bareJa(raw) : raw;
   const hits = (list) => list.filter((r) => new RegExp(r.pattern, r.flags ?? '').test(text));
   return [
     ...hits(rules.structures.filter((r) => chapter < r.from)).map((r) => ({ id: r.id, why: `${r.what} starts in chapter ${r.from}` })),
@@ -118,16 +123,16 @@ export function packTexts(p) {
 
 // Japanese has kana or kanji; a plain figure («15») reads the same in every language.
 const JA = /[\u3040-\u30ff\u4e00-\u9fff]|^[0-9,]+$/;
-/** Every {en, ja, ms} in a value, with its path. */
+/** Every {en, ja, ms} in a value, with its path. (A line of the Japanese course has no Japanese meaning.) */
 function* meanings(x, path = '') {
   if (!x || typeof x !== 'object') return;
   if (typeof x.ja === 'string' && typeof x.ms === 'string') yield { path, m: x };
   for (const [k, v] of Object.entries(x)) yield* meanings(v, path ? `${path}.${k}` : k);
 }
-const flat = (s) => s.toLowerCase().replace(/[^a-z0-9' ]+/g, '').trim();
+const flat = (s) => (/[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? plainJa(s).replace(/[^\p{L}\p{N}]+/gu, '') : s.toLowerCase().replace(/[^a-z0-9' ]+/g, '').trim());
 
 /** A drill item's sentence, and the sentence with another word in its gap. */
-const joinText = (...parts) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
+const joinText = (...parts) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!。、？！])/g, '$1').trim();
 export const drillText = (it) => joinText(...it.gap);
 export const drillFill = (it, w) => joinText(it.gap[0], it.gap[0].trim() || !w ? w : w[0].toUpperCase() + w.slice(1), it.gap[2]);
 
@@ -247,9 +252,15 @@ export function courseProblems({ lang, rules, packs, readings, drills = [], page
   good.forEach((p, i) => {
     if (p.chapter !== i + 1) out.push(`${p._file}: chapter ${p.chapter} has no chapter ${i + 1} before it`);
   });
-  const gate = new WordGate(rules, good);
+  const gate = gateFor(rules, good);
   const homes = new Map(); // word → the card that teaches it
   const check = (file, chapter, at, text, words = true) => {
+    // Japanese: every kanji has its reading, and the tile cuts are where the reader puts them (`node tools/ja-cuts.mjs` writes them).
+    if (rules.reader === 'ja') {
+      const bare = bareKanji(text);
+      if (bare.length) out.push(`${file}: ${at} «${text}»: ${bare.join('')} has no reading`);
+      else if (gate.cut(text) !== text) out.push(`${file}: ${at} «${text}»: the tiles are cut as «${gate.cut(text)}»`);
+    }
     for (const h of ruleHits(rules, text, chapter)) out.push(`${file}: ${at} «${text}»: ${h.id}, ${h.why}`);
     if (!words) return;
     const miss = [...new Set(gate.unknown(text, chapter))];
@@ -312,6 +323,10 @@ export function courseRowProblems({ lang, packs }, rows, form) {
     for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter((x) => x.startsWith(`${lang}-c`))) {
       const c = cards.get(id);
       if (!c) out.push(`${r.ID} «${r[form]}» names ${id}, which is no card`);
+      else if (lang === 'ja') {
+        // The Japanese tab has the word and its reading apart.
+        if (r[form] !== plainJa(c.text) || r.Reading !== kanaJa(c.text)) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}» (${r.Reading})`);
+      }
       else if (![r[form], ...r[form].split('/')].some((w) => w.trim().toLowerCase() === c.text.toLowerCase())) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}»`);
       on.set(id, r.ID);
     }
