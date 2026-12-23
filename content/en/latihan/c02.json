@@ -19,7 +19,8 @@
     "do_verb": {"en": "With like, live, work, speak, start the question with «Do».", "ja": "like、live、work、speak などの動詞の質問は Do で始めます。", "ms": "Dengan like, live, work, speak, mulakan soalan dengan «Do»."},
     "be_are": {"en": "There is no other verb here, so ask with «Are you …?»", "ja": "ほかに動詞がないので、Are you …? で聞きます。", "ms": "Tiada kata kerja lain di sini, jadi tanya dengan «Are you …?»"},
     "is_you": {"en": "«you» goes with «are», not «is».", "ja": "you には is ではなく are を使います。", "ms": "«you» dengan «are», bukan «is»."},
-    "is_she": {"en": "«she» and «he» go with «is».", "ja": "she と he には is を使います。", "ms": "«she» dan «he» dengan «is»."}
+    "is_she": {"en": "«she» and «he» go with «is».", "ja": "she と he には is を使います。", "ms": "«she» dan «he» dengan «is»."},
+    "is_thing": {"en": "«your office» is one thing, so ask with «Is».", "ja": "your office は一つのものなので、Is で聞きます。", "ms": "«your office» ialah satu benda, jadi tanya dengan «Is»."}
   },
   "steps": [
     {
@@ -99,7 +100,7 @@
         {"gap": ["", "Are", " you new here?"], "meaning": {"en": "Ask: first week here?", "ja": "ここは初めてですか。", "ms": "Adakah anda baru di sini?"}, "wrong": [["Do", "be_are"], ["Is", "is_you"]]},
         {"gap": ["", "Is", " she your wife?"], "meaning": {"en": "Ask about the woman with your friend", "ja": "彼女は奥さんですか。", "ms": "Adakah dia isteri anda?"}, "wrong": [["Are", "is_she"], ["Do", "is_she"]]},
         {"gap": ["", "Is", " he a teacher?"], "meaning": {"en": "Ask about his job: teacher?", "ja": "彼は教師ですか。", "ms": "Adakah dia seorang guru?"}, "wrong": [["Are", "is_she"], ["Do", "is_she"]]},
-        {"gap": ["", "Is", " your office near here?"], "meaning": {"en": "Ask about your friend's office", "ja": "会社はこの近くですか。", "ms": "Adakah pejabat anda berdekatan?"}, "wrong": [["Are", "is_she"], ["Do", "is_she"]]}
+        {"gap": ["", "Is", " your office near here?"], "meaning": {"en": "Ask about your friend's office", "ja": "会社はこの近くですか。", "ms": "Adakah pejabat anda berdekatan?"}, "wrong": [["Are", "is_thing"], ["Do", "is_thing"]]}
       ]
     }
   ]

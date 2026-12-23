@@ -69,8 +69,8 @@ const SAY = {
   ms: { gap: 'belum ada', unverified: 'tahap belum disahkan', chapter4: 'Bab 4', ms: 'Bahasa Melayu', enName: 'Bahasa Inggeris', draft: false },
 };
 const NAMES = {
-  'tense-aspect': { en: 'Tense and aspect', ja: '時制とアスペクト', ms: 'Tense and aspect' },
-  frequency: { en: 'Frequency and routine', ja: '頻度と習慣', ms: 'Frequency and routine' },
+  'tense-aspect': { en: 'Tense and aspect', ja: '時制とアスペクト', ms: 'Kala dan aspek' },
+  frequency: { en: 'Frequency and routine', ja: '頻度と習慣', ms: 'Kekerapan dan rutin' },
 };
 
 (async () => {

@@ -7,7 +7,7 @@ import { loadKataKata } from '../../tools/concepts-check.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
 import { parsePointer, resolvePointer } from '../../src/core/pointers.mjs';
 import { IMB_PARTS } from '../../src/core/imbuhan';
-import { BACK_KONSEP, CONCEPTS, conceptById, conceptIndex, conceptName, conceptView, HUB_FALLBACK, HUB_ROUTE, hsLink, hubConcepts, konsepBack, LEVEL_LIST, type Hub } from '../../src/core/konsep';
+import { BACK_KONSEP, CONCEPTS, conceptById, conceptIndex, conceptName, conceptView, HUB_FALLBACK, HUB_ROUTE, hsLink, hubConcepts, konsepBack, LEVEL_LIST, NAME_MS, type Hub } from '../../src/core/konsep';
 import type { Lang } from '../../src/core/i18n';
 import en from '../../i18n/en.json';
 import ja from '../../i18n/ja.json';
@@ -212,7 +212,8 @@ describe('every concept renders, in every interface language', () => {
         expect(i.total).toBe(i.langs.length * 5);
       }
     }
-    expect(conceptIndex('ms')[0].name).toBe(CONCEPTS[0].name.en);
+    expect(Object.keys(NAME_MS).sort()).toEqual(CONCEPTS.map((c) => c.id).sort());
+    expect(conceptIndex('ms')[0].name).toBe('Kala dan aspek');
     expect(conceptIndex('ja')[0].name).toBe(CONCEPTS[0].name.ja);
   });
   it('builds a block per language with rungs A1 to C1, a line per pointer, GAP as «not yet», English rungs with their level check', () => {
