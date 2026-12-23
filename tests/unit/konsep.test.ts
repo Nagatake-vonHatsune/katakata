@@ -79,6 +79,13 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/lanjut/imbuhan/di/more')).toBe(true);
     expect(bad('#/lanjut/other')).toBe(true);
     expect(bad('#/lanjut/imbuhan/di', 'en')).toBe(true);
+    // Kata Majmuk (23 Dec 2026): the trainer or one of its sets, Malay rungs only
+    expect(bad('#/lanjut/majmuk')).toBe(false);
+    expect(bad('#/lanjut/majmuk/eja')).toBe(false);
+    expect(bad('#/lanjut/majmuk/rumah')).toBe(false);
+    expect(bad('#/lanjut/majmuk/people')).toBe(true);
+    expect(bad('#/lanjut/majmuk/eja/more')).toBe(true);
+    expect(bad('#/lanjut/majmuk/eja', 'en')).toBe(true);
     // Tahap 3 (Sam, 22 Dec 2026, «Add to ladders»): the stage, a unit, or a unit's part, Malay rungs only
     expect(bad('#/tahap3')).toBe(false);
     expect(bad('#/tahap3/2')).toBe(false);
@@ -241,6 +248,8 @@ describe('every concept renders, in every interface language', () => {
     expect(line('describing', 'ms', 'B1', '#/lanjut/simpulan')).toMatchObject({ app: 'lanjut/simpulan', label: '🧩 Lanjutan · Simpulan Bahasa (idioms)' });
     expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di')).toMatchObject({ app: 'lanjut/imbuhan/di', label: expect.stringMatching(/^🧩 Lanjutan · Imbuhan \(affixes\) · The passive/) });
     expect(line('passive', 'ms', 'B1', '#/lanjut/imbuhan/di', 'ja').label).toMatch(/^🧩 発展（Lanjutan） · Imbuhan（接辞） · 受け身/);
+    expect(line('ms-affixes', 'ms', 'B1', '#/lanjut/majmuk/eja')).toMatchObject({ app: 'lanjut/majmuk/eja', label: '🧩 Lanjutan · Kata Majmuk (compound words) · Ejaan kata majmuk' });
+    expect(line('greetings-self', 'ms', 'B1', '#/lanjut/majmuk/orang', 'ja').label).toBe('🧩 発展（Lanjutan） · Kata Majmuk（複合語） · Orang dan keluarga');
     expect(line('register', 'ms', 'B1', '#/tahap3/2/laras')).toMatchObject({ app: 'tahap3/2/laras', label: '🎓 Tahap 3 · Bab 2 · Emel dan surat rasmi · Laras bahasa' });
     expect(line('linking', 'ms', 'B1', '#/tahap3/6')).toMatchObject({ app: 'tahap3/6', label: '🎓 Tahap 3 · Bab 6 · Pendapat dan perbincangan' });
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
@@ -310,7 +319,10 @@ describe('«See the whole ladder» on the drill hubs', () => {
     expect(ids('simpulan')).toEqual(['describing']);
     expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes']);
     const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1;
-    expect(b1('ms-affixes')).toEqual(IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`));
+    expect(b1('ms-affixes')).toEqual([...IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`), '#/lanjut/majmuk/eja', '#/lanjut/majmuk/rapat']);
+    // Kata Majmuk at B1 (23 Dec 2026, Sam left the call to Claude): spelling sets on the affix ladder, places on place-direction, family on greetings-self
+    expect(b1('place-direction')).toEqual(['lf:precise_landmark', '#/lanjut/majmuk/bandar', '#/lanjut/majmuk/rumah']);
+    expect(b1('greetings-self')).toEqual(['ep:office/new_joiner', '#/lanjut/majmuk/orang']);
     expect(b1('comparison')).toEqual(['#/lanjut/imbuhan/ter']);
     expect(b1('passive')[0]).toBe('#/lanjut/imbuhan/di');
     expect(b1('mishaps-apology')[0]).toBe('#/lanjut/imbuhan/ter');

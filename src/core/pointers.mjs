@@ -71,7 +71,7 @@ export function parsePointer(ptr) {
 
 /**
  * One pointer on a rung of language `lang`; returns a list of problems (empty when it resolves).
- * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, tahap3Units, chapters; see `loadKataKata`
+ * `kk` is what Kata-Kata has live (frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters; see `loadKataKata`
  * in tools/concepts-check.mjs); `hs` is the pinned Hanashishou index (content/concepts/hanashishou-index.json).
  */
 export function resolvePointer(ptr, lang, kk, hs) {
@@ -108,8 +108,9 @@ export function resolvePointer(ptr, lang, kk, hs) {
       if (route === 'sifat' && !(arg === 'ms' && (!sub || kk.sifatParts?.has(sub) || (sub === 'abc' && !level2)))) return bad(`Warna & Saiz has no page "${[arg, sub].filter(Boolean).join('/')}" (sifat/ms, sifat/ms/<part> or sifat/ms/abc)`);
       // Jangan Silap! (silap/ms[/<pack>]): the Malay trouble-spot trainers, one pack per slip.
       if (route === 'silap' && !(arg === 'ms' && (!sub || kk.silapPacks?.has(sub)) && !p.extra)) return bad(`Jangan Silap! has no page "${[arg, sub].filter(Boolean).join('/')}" (silap/ms or silap/ms/<pack>)`);
-      // Lanjutan (lanjut/simpulan[/<set>], lanjut/imbuhan[/<part>]): the advanced trainers; Malay only, like every route but kala/en.
-      if (route === 'lanjut' && !(((arg === 'simpulan' && (!sub || kk.simpulanSets?.has(sub))) || (arg === 'imbuhan' && (!sub || kk.imbuhanParts?.has(sub)))) && !p.extra)) return bad(`Lanjutan has no page "${[arg, sub].filter(Boolean).join('/')}" (lanjut/simpulan[/<set>] or lanjut/imbuhan[/<part>])`);
+      // Lanjutan (lanjut/simpulan[/<set>], lanjut/imbuhan[/<part>], lanjut/majmuk[/<set>]): the advanced trainers; Malay only, like every route but kala/en.
+      // Kata Majmuk added to the ladders on 23 Dec 2026 (Sam left the call to Claude: «2 is your call»).
+      if (route === 'lanjut' && !(((arg === 'simpulan' && (!sub || kk.simpulanSets?.has(sub))) || (arg === 'imbuhan' && (!sub || kk.imbuhanParts?.has(sub))) || (arg === 'majmuk' && (!sub || kk.majmukSets?.has(sub)))) && !p.extra)) return bad(`Lanjutan has no page "${[arg, sub].filter(Boolean).join('/')}" (lanjut/simpulan[/<set>], lanjut/imbuhan[/<part>] or lanjut/majmuk[/<set>])`);
       // Tahap 3 (tahap3[/<unit>[/kata|bacaan|laras]]): the Stage 3 units after Lanjutan; Malay only, added with Sam's OK on 22 Dec 2026.
       if (route === 'tahap3' && !((!arg || kk.tahap3Units?.has(arg)) && (!sub || (arg && TAHAP3_PARTS.includes(sub))) && !p.extra)) return bad(`Tahap 3 has no page "${[arg, sub].filter(Boolean).join('/')}" (tahap3, tahap3/<unit> or tahap3/<unit>/${TAHAP3_PARTS.join('|')})`);
       return [];
