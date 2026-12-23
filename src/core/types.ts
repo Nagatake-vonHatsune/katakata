@@ -301,11 +301,12 @@ export interface ConceptReview {
   at?: string;
 }
 
-export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat';
+export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'latihan';
 
 export interface MistakeEntry {
   /** The item: a card ID, a frame ID, a dialogue line ID, or "nombor:<part>:<right answer>",
-   *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"), or the same with "banding:ms:", "sambung:ms:" or "sifat:ms:" (Level 2: "sifat:ms2:", "kala:ms2:", "sambung:ms2:", "banding:ms2:"). */
+   *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"), or the same with "banding:ms:", "sambung:ms:" or "sifat:ms:" (Level 2: "sifat:ms2:", "kala:ms2:", "sambung:ms2:", "banding:ms2:").
+   *  A course drill: "latihan:en:c03a:<sentence>" (chapter 3, step a). */
   id: string;
   game: MistakeGame;
   /** What the learner answered; null = «わからない» or not recalled. */

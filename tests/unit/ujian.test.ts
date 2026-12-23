@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { writeFileSync } from 'node:fs';
-import { buildUjian, byConcept, toUjian, ujianScore, ujianSources, UJIAN_SIZES, type UjianLevels } from '../../src/core/ujian';
+import { conceptDrill, drillPacks, drillSteps } from '../../src/core/latihan';
+import { conceptCourse, conceptOf, noteMiss, noteRight } from '../../src/core/review';
+import { silapPool, fillGap } from '../../src/core/silap';
+import type { AppState } from '../../src/core/types';
+import { buildUjian, byConcept, courseSources, toUjian, ujianScore, ujianSources, UJIAN_SIZES, type UjianLevels } from '../../src/core/ujian';
 
 function seeded(seed: number): () => number {
   let s = seed >>> 0 || 1;
@@ -101,5 +105,64 @@ describe('Nombor & Masa rounds at every level', () => {
       for (const p of NOMBOR_PARTS) for (let i = 0; i < 300; i++) expect(() => nomborRound(p, seeded(5000 + i), lv.id)).not.toThrow();
     // The value that used to fail: whole part = digits after the point.
     expect(() => nomborRound('pecahan', seeded(1), 'n19')).not.toThrow();
+  });
+});
+
+describe('Ujian for the English course: its drills in test form', () => {
+  it('has a source for every drill step up to the chapter, and every question has one right answer', () => {
+    expect(courseSources('en', 99)).toHaveLength(drillPacks('en').flatMap(drillSteps).length);
+    expect(courseSources('en', 1).map((s) => s.concept)).toEqual(['latihan:en:c01a', 'latihan:en:c01b', 'latihan:en:c01c']);
+    expect(courseSources('en', 0)).toEqual([]);
+    for (const s of courseSources('en', 99)) {
+      const kinds = new Set<string>();
+      const seen = new Set<string>();
+      const pool = silapPool(drillPacks('en').flatMap(drillSteps).find((x) => conceptDrill(s.concept)!.step.id === x.id && x.pack.endsWith(conceptDrill(s.concept)!.pack.id))!);
+      for (let i = 0; i < 20; i++)
+        for (const q of s.make(seeded(200 + i))) {
+          kinds.add(q.kind);
+          seen.add(q.item);
+          expect(q.concept).toBe(s.concept);
+          expect(new Set(q.options).size).toBe(q.options.length);
+          expect(q.options.length).toBeGreaterThanOrEqual(2);
+          expect((q.whole ?? q.options)[q.answer], q.item).toBe(q.right);
+          // No wrong option is itself a right sentence of the item.
+          const it = pool.find((x) => q.item.endsWith(x.ask ? `${x.ask} ${x.ms}` : x.ms))!;
+          const right = new Set([it.ms, ...(it.alts ?? [])]);
+          (q.whole ?? q.options).forEach((o, k) => expect(right.has(o), `${q.item}: ${o}`).toBe(k === q.answer));
+          for (const m of [q.prompt.en, q.prompt.ja, q.prompt.my]) expect(m).toBeTruthy();
+          // The cue never gives the sentence away.
+          expect(q.prompt.en).not.toBe(q.right);
+        }
+      expect([...kinds].sort(), s.concept).toEqual(['gap', 'meaning']);
+      expect(seen.size, s.concept).toBeGreaterThanOrEqual(8);
+    }
+  });
+
+  it('builds a full test of 20 and 40, and one of 20 from chapter 1 alone, with no question twice', () => {
+    for (const [ch, size] of [[99, 20], [99, 40], [1, 20]] as const) {
+      const qs = buildUjian(courseSources('en', ch), size, seeded(ch + size));
+      expect(qs).toHaveLength(size);
+      expect(new Set(qs.map((q) => q.item)).size).toBe(size);
+    }
+  });
+
+  it('a miss is noted as an idea of the English course, cleared by other sentences', () => {
+    const s = {} as AppState;
+    const step = drillSteps(drillPacks('en')[2])[0];
+    const id = (k: number) => `latihan:en:c03a:${silapPool(step)[k].ms}`;
+    noteMiss(s, id(0), 'latihan');
+    expect(Object.keys(s.review!)).toEqual(['latihan:en:c03a']);
+    expect(conceptOf(id(0))).toBe('latihan:en:c03a');
+    expect(conceptCourse('latihan:en:c03a')).toBe('en');
+    expect(conceptCourse('kala:en:past')).toBe('ms');
+    expect(conceptDrill('latihan:en:c03a')!.pack.chapter).toBe(3);
+    expect(conceptDrill('latihan:en:c03z')).toBeNull();
+    expect(conceptDrill('kala:ms:sudah')).toBeNull();
+    noteRight(s, id(0));
+    expect(s.review!['latihan:en:c03a'].need).toBe(2);
+    noteRight(s, id(1));
+    noteRight(s, id(2));
+    expect(s.review!['latihan:en:c03a'].step).toBe(1);
+    expect(fillGap(silapPool(step)[0], silapPool(step)[0].gap.answer)).toBe(silapPool(step)[0].ms);
   });
 });

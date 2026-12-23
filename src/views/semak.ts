@@ -7,7 +7,8 @@ import { BANDING_PART_MS2 } from '../core/banding2';
 import { t } from '../core/i18n';
 import { EN_PART_TITLE } from '../core/kala-en';
 import { KALA_PART_MS } from '../core/kala';
-import { daysUntil, dueConcepts, SPACING_DAYS, upcomingConcepts } from '../core/review';
+import { conceptDrill } from '../core/latihan';
+import { daysUntil, dueConcepts, inCourse, SPACING_DAYS, upcomingConcepts } from '../core/review';
 import { SAMBUNG_PART_MS } from '../core/sambung';
 import { SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { SIFAT_PART_MS } from '../core/sifat';
@@ -20,6 +21,10 @@ const ICON: Record<string, string> = { kala: '⏳', banding: '⚖️', sambung: 
 /** The route of a concept's trainer part, or null for an ID this screen does not know. */
 export function conceptRoute(concept: string): string | null {
   const [game, lvl, part] = concept.split(':');
+  if (game === 'latihan') {
+    const d = conceptDrill(concept);
+    return d ? `${lvl}/latihan/${d.pack.id}/${d.step.id}` : null;
+  }
   if (game === 'nombor') return lvl ? `nombor/${lvl}` : null;
   if (!part || !ICON[game]) return null;
   if (game === 'kala' && lvl === 'en') return `kala/en/${part}`;
@@ -31,6 +36,8 @@ export function conceptRoute(concept: string): string | null {
 /** A concept's name: the trainer, its part and, for Level 2, the level. */
 export function conceptLabel(concept: string): string {
   const [game, lvl, part] = concept.split(':');
+  const d = conceptDrill(concept);
+  if (d) return `${d.pack.icon} ${d.pack.title.text} · ${d.step.text}`;
   const l2 = lvl === 'ms2';
   const name = (rec: Record<string, string>, key: string | undefined) => (key && rec[key]) || key || '';
   let drill = t('mode.' + game);
@@ -46,8 +53,8 @@ export function conceptLabel(concept: string): string {
 
 /** The list itself (also used on the Records screen). */
 export function semakList(go: (r: string) => void): HTMLElement {
-  const due = dueConcepts().filter((c) => conceptRoute(c.concept));
-  const later = upcomingConcepts().filter((c) => conceptRoute(c.concept));
+  const due = dueConcepts().filter((c) => inCourse(c) && conceptRoute(c.concept));
+  const later = upcomingConcepts().filter((c) => inCourse(c) && conceptRoute(c.concept));
   if (!due.length && !later.length) return h('p', { class: 'muted semak-none' }, t('semak.none'));
   return h(
     'div',
