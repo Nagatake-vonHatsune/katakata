@@ -27,8 +27,28 @@ export const LEVEL_LIST = LEVELS as Level[];
 export const CONCEPTS: Concept[] = (conceptsJson as unknown as { concepts: Concept[] }).concepts;
 export const conceptById = (id: string | undefined): Concept | undefined => CONCEPTS.find((c) => c.id === id);
 
-/** The concept's name in the interface language. Only en and ja exist; the Malay interface shows the English name. */
-export const conceptName = (c: Concept, ui: Lang): string => (ui === 'ja' ? c.name.ja : c.name.en);
+/** The names on a Malay screen. Interface wording, not part of the concept list Kata-Kata shares with Hanashishou (which has en and ja). */
+export const NAME_MS: Record<string, string> = {
+  'tense-aspect': 'Kala dan aspek',
+  frequency: 'Kekerapan dan rutin',
+  'time-dates': 'Masa dan tarikh',
+  'numbers-quantity': 'Nombor, wang dan kuantiti',
+  comparison: 'Perbandingan',
+  'place-direction': 'Tempat dan arah',
+  describing: 'Menerangkan orang dan benda',
+  questions: 'Bertanya soalan',
+  'requests-politeness': 'Permintaan dan kesopanan',
+  linking: 'Kata hubung: sebab, syarat, pertentangan, tujuan, urutan',
+  modality: 'Kebenaran, keperluan dan kewajipan',
+  passive: 'Ayat pasif',
+  'mishaps-apology': 'Kemalangan kecil dan meminta maaf',
+  invitations: 'Mengajak, menerima, menolak',
+  register: 'Laras bahasa: lisan dan baku, santai dan formal',
+  'greetings-self': 'Memberi salam dan memperkenalkan diri',
+  'ms-affixes': 'Imbuhan (ber-, meN-, di-, -kan, -i, ter-)',
+};
+/** The concept's name in the interface language. */
+export const conceptName = (c: Concept, ui: Lang): string => (ui === 'ja' ? c.name.ja : (ui === 'ms' && NAME_MS[c.id]) || c.name.en);
 /** A Japanese name is a draft until a native speaker has reviewed it. */
 export const isDraftName = (c: Concept, ui: Lang): boolean => ui === 'ja' && c.ja_review === 'pending';
 
