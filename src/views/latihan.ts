@@ -14,7 +14,8 @@ import { topBar } from './widgets';
 const tell = (x: LText): string => x[getLang()];
 const byPack = (key: string): LPack => drillPacks().find((p) => `${p.lang}-${p.id}` === key)!;
 
-const trainer = (): SilapTrainer => ({
+/** The drills as the round, card and booklet screens want them. */
+export const trainer = (): SilapTrainer => ({
   lang: course,
   base: 'latihan',
   key: 'latihan',

@@ -285,6 +285,57 @@ async function fits(page, what) {
     const rest = (s) => JSON.stringify({ ...s, review: undefined, mistakes: undefined });
     assert(rest(afterDrills) === rest(JSON.parse(beforeDrills)), 'the drills save nothing else');
 
+    // Class lessons: nine parts for a chapter; a drill opened from one writes nothing, and the chip comes back.
+    await page.goto(BASE + '#/en');
+    await page.click('.teacher-lessons');
+    await hashIs(page, '#/en/pelajaran');
+    await page.waitForSelector('.lesson-item');
+    assert((await page.locator('.lesson-item').count()) === 9, 'a class lesson for each of the nine chapters');
+    await fits(page, 'the lesson list');
+    await page.click('.lesson-item[data-chapter="3"]');
+    await page.waitForSelector('.lesson-run');
+    assert((await page.locator('.lesson-stage-btn').count()) === 9, 'the lesson has nine parts');
+    const beforeLesson = JSON.stringify(await readState(page));
+    await page.click('.lesson-stage-btn[data-stage="drill"]');
+    await page.waitForSelector('.lesson-stage[data-stage="drill"]');
+    await fits(page, 'the drill part of a lesson');
+    await shot(page, 'lesson-drill-ja');
+    await page.locator('.lesson-step').nth(1).click();
+    await hashIs(page, '#/en/latihan/c03/b');
+    await page.click('.silap-play');
+    await page.waitForSelector('.silap-opt[data-right="false"]');
+    await page.locator('.silap-opt[data-right="false"]').first().click();
+    await page.waitForSelector('.nm-feedback .feedback.neutral');
+    await page.waitForTimeout(500);
+    assert(JSON.stringify(await readState(page)) === beforeLesson, 'a wrong answer in a class lesson saves nothing');
+    await page.click('#lesson-chip');
+    await hashIs(page, '#/en/pelajaran/3');
+    // The words part is a class run in English; ✕ comes back to the lesson.
+    await page.click('.lesson-stage-btn[data-stage="words"]');
+    await page.locator('.lesson-stage[data-stage="words"] .lesson-step').first().click();
+    await page.waitForSelector('.class-run');
+    await page.click('.cl-exit');
+    await hashIs(page, '#/en/pelajaran/3');
+    // The prints: the plan, and both booklets of every chapter, with nothing missing and no Malay label.
+    await page.click('.lesson-print-btn');
+    await hashIs(page, '#/en/pelajaran/3/print');
+    await page.waitForSelector('.bk-plan');
+    for (let n = 1; n <= 9; n++)
+      for (const kind of ['student', 'teacher']) {
+        await page.goto(BASE + `#/en/pelajaran/${n}/print/${kind}`);
+        await page.waitForSelector(`.lesson-print-doc[data-chapter="${n}"][data-kind="${kind}"] .bk-section[data-stage="check"]`);
+        const paper = page.locator('.lesson-print-doc');
+        assert((await paper.locator('.bk-section').count()) === 9, `booklet ${n} ${kind}: nine parts`);
+        assert((await paper.locator('.bk-right').count()) > 0 === (kind === 'teacher'), `booklet ${n} ${kind}: answers on the teacher copy only`);
+        const words = await paper.innerText();
+        assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*|マレー語の単語を書|マレー語を見せ/.test(words), `booklet ${n} ${kind}: every label is there and none is Malay's`);
+      }
+    // Finish the lesson, so the drills count for the learner again.
+    await page.goto(BASE + '#/en/pelajaran/3');
+    await page.click('.lesson-stage-btn[data-stage="check"]');
+    await page.click('.lesson-finish');
+    await hashIs(page, '#/en/pelajaran');
+
     // The timed test: English sentences from the drills, scored by idea; a miss joins «Practise again», which leads to its drill.
     await page.goto(BASE + '#/en');
     await page.locator('.modes .mode', { hasText: '模擬テスト' }).click();

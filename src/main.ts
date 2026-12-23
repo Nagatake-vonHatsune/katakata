@@ -189,8 +189,6 @@ function renderRoute(): void {
     case 'guru':
       return renderGuru(root, nav, arg, sub, extra);
     case 'pelajaran':
-      // Class lessons are the Malay course's for now.
-      if (course !== DEFAULT_COURSE) return renderHome(root, nav);
       return renderLesson(root, nav, arg, sub, extra);
     default:
       return renderHome(root, nav);
