@@ -14,7 +14,7 @@ function walk(dir: string): string[] {
 }
 
 /**
- * virtual:katakata-content — every *live* pack of every course (content/ms, content/en), bundled into
+ * virtual:katakata-content — every *live* pack of every course (content/ms, content/en, content/ja: every two-letter folder), bundled into
  * the app so it works offline. Draft packs stay in the repo but never ship.
  * Also lists recorded audio clips in public/audio (plan B for phones with no
  * Malay voice).
@@ -29,8 +29,8 @@ function contentPlugin(): Plugin {
     },
     load(source) {
       if (source !== resolved) return null;
-      // content/<lang>/bacaan holds passages and latihan drills, not packs, and content/en/guru teacher pages (src/core/bacaan.ts, latihan.ts and course-guru.ts load those).
-      const files = ['ms', 'en'].flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/](?:bacaan|latihan|guru)[\\/]c\d\d\.json$/.test(f)).sort());
+      // content/<lang>/bacaan holds passages and latihan drills, not packs, and guru teacher pages (src/core/bacaan.ts, latihan.ts and course-guru.ts load those).
+      const files = readdirSync(join(root, 'content')).filter((l) => /^[a-z]{2}$/.test(l)).sort().flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/](?:bacaan|latihan|guru)[\\/]c\d\d\.json$/.test(f)).sort());
       const packs = [];
       for (const f of files) {
         this.addWatchFile(f);

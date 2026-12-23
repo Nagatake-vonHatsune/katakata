@@ -6,6 +6,7 @@ import { langButton } from './langswitch';
 import { cardNote, content, gloss } from '../core/content';
 import { uid } from '../core/dates';
 import { getLang, t } from '../core/i18n';
+import { romaji } from '../core/ja';
 import { pronTips, toKana } from '../core/kana';
 import { state, update } from '../core/state';
 import { speak } from '../core/tts';
@@ -24,8 +25,9 @@ export function audioButtons(text: string, cardId?: string): HTMLElement {
   );
 }
 
-/** Katakana hint, fading over the first few appearances (then gone). */
+/** Katakana hint, fading over the first few appearances (then gone). A Japanese word has romaji instead, for as long as the setting is on. */
 export function kanaHint(card: Card): HTMLElement | null {
+  if (courseInfo().romaji) return state.settings.kanaHints ? h('div', { class: 'kana romaji', lang: 'ja-Latn' }, romaji(card.term)) : null;
   if (!state.settings.kanaHints || getLang() !== 'ja' || !courseInfo().kana) return null;
   const seen = state.kanaSeen[card.id] ?? 0;
   if (seen >= KANA_SHOWS) return null;
@@ -57,7 +59,7 @@ export function chips(card: Card): HTMLElement {
     chip.addEventListener('click', () => {
       const open = chip.classList.toggle('open');
       box.querySelectorAll('.chip.open').forEach((c) => c !== chip && c.classList.remove('open'));
-      detail.textContent = open && text ? text : '';
+      detail.replaceChildren(h('span', null, open && text ? text : ''));
     });
     box.appendChild(chip);
   };

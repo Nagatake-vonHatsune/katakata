@@ -5,6 +5,7 @@
 // Every function takes the learner state as an argument, so a student slot's report is made without switching to it.
 import { content } from './content';
 import { tIn, type Lang } from './i18n';
+import { plain } from './ja';
 import { groupMistakes, type MistakeItem } from './mistakes';
 import { PARTS } from './nombor';
 import { KALA_PART_MS, KALA_PARTS } from './kala';
@@ -103,7 +104,7 @@ export function reportHtmlFilename(safeStudent: string, now = new Date()): strin
   return `katakata-report_${safeStudent}_${d}.html`;
 }
 
-const esc = (x: unknown) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const esc = (x: unknown) => plain(String(x ?? '')).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 const ms = (x: string) => `<span lang="ms" class="ms">${esc(x)}</span>`;
 
 /** JSON safe inside a <script> element: no "</script>", no HTML comment openers. */

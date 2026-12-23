@@ -19,7 +19,7 @@ export const HEADERS = {
   ledger: ['ID', 'Malay', 'Meaning (EN)', 'Meaning (JA)', 'POS', 'Affix tag', 'Root (KD4)', 'KD4 check', 'KD4 ref (PDF page)', 'Kata-Kata (card IDs)', 'Kata-Kata place', 'Hanashishou (pack · band)', 'In both', 'Hanashishou meaning (if different)', 'Origin', 'Review status', 'Action (open)', "Sam's notes", 'Last changed', 'Changed by'],
   senses: ['ID', 'Gloss (EN)', 'Gloss (JA)', 'Word class', 'Concepts', 'Domain', 'Distinction', 'JA review', 'Status', 'Merged into', 'Origin', "Sam's notes", 'Last changed', 'Changed by'],
   english: ['ID', 'English', 'POS', 'Guideword', 'Meaning (EN)', 'Meaning (JA)', 'Variety', 'EVP level', 'TSL', 'TOEIC topic', 'EVP checked', 'Hanashishou (pack · band)', 'Kata-Kata (card IDs)', 'Kata-Kata place', 'Origin', 'Review status', 'Action (open)', "Sam's notes", 'Last changed', 'Changed by'],
-  japanese: ['ID', 'Japanese', 'Reading', 'POS', 'Register', 'Loan', 'Level (approx)', 'Level source', 'Hanashishou (pack · band)', 'Origin', 'ja_review', 'Status', 'Action (open)', "Sam's notes", 'Last changed', 'Changed by'],
+  japanese: ['ID', 'Japanese', 'Reading', 'POS', 'Register', 'Loan', 'Level (approx)', 'Level source', 'Hanashishou (pack · band)', 'Origin', 'ja_review', 'Status', 'Action (open)', "Sam's notes", 'Last changed', 'Changed by', 'Meaning (EN)', 'Meaning (MS)', 'Kata-Kata (card IDs)', 'Kata-Kata place'],
   links: ['ID', 'From ID', 'From form', 'Type', 'Fit / subtype', 'To ID', 'To form', 'Trap form', 'Correct ID', 'Note (EN)', 'Note (JA)', 'Evidence', 'Status', 'JA review', 'Last changed', 'Changed by'],
   languages: ['Code', 'Tab', 'ID prefix', 'Standard', 'Level source', 'Dictionary of record', 'Reviewer', 'Snapshot file'],
 };
@@ -132,8 +132,8 @@ function resolveSense(byId, id) {
  *   cards:  card ID → the senses of its ledger row(s), in link order;
  *   senses: sense ID → {en, ja: the shared gloss; words: {en: [...], ja: [...]}, the English and Japanese words that share it
  *           (sense link «exact» on both sides)}.
- * Only senses of live Kata-Kata cards are kept, so the bundle stays small. A word that only a Kata-Kata course teaches (an English row
- * whose Origin is the English course) is left out of `words`: those are the beginner words the gloss already says.
+ * Only senses of live Kata-Kata cards are kept, so the bundle stays small. A word that only a Kata-Kata course teaches (an English
+ * or Japanese row whose Origin is that course) is left out of `words`: those are the beginner words the gloss already says.
  */
 export function sharedMeanings(tabs, liveCardIds) {
   const senses = new Map(tabs.senses.rows.map((s) => [s.ID, s]));
@@ -148,7 +148,7 @@ export function sharedMeanings(tabs, liveCardIds) {
     const list = of.get(l['From ID']) ?? [];
     if (!list.some((x) => x.s === s.ID)) list.push({ s: s.ID, exact: l['Fit / subtype'] === 'exact' });
     of.set(l['From ID'], list);
-    if (l['Fit / subtype'] === 'exact' && !(l['From ID'][0] === 'E' && w.Origin.startsWith('Kata-Kata English course'))) {
+    if (l['Fit / subtype'] === 'exact' && !/^Kata-Kata (?:English|Japanese) course/.test(w.Origin)) {
       const e = exactWords.get(s.ID) ?? { L: [], E: [], J: [] };
       const form = w[wordForm[l['From ID'][0]]].trim();
       if (!e[l['From ID'][0]].includes(form)) e[l['From ID'][0]].push(form);
@@ -212,10 +212,11 @@ export function cardGlossProblems(tabs, cards, tab = 'ledger') {
   }
   const rowsOf = new Map(); // card ID → its rows on the tab (the Malay ledger, or the tab of another course's language)
   for (const r of tabs[tab].rows) {
-    if (!live(r['Review status'])) continue;
+    if (!live(r[tab === 'japanese' ? 'Status' : 'Review status'])) continue;
     for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter(Boolean)) rowsOf.set(id, [...(rowsOf.get(id) ?? []), r]);
   }
   const allowed = (r, lang) => {
+    if (lang === 'ms') return new Set([r['Meaning (MS)'].trim(), ...r['Meaning (MS)'].split(/;\s+/).map((x) => x.trim())]);
     const whole = r[lang === 'en' ? 'Meaning (EN)' : 'Meaning (JA)'].trim();
     const parts = whole.split(lang === 'en' ? /;\s+/ : /；/).map((x) => x.trim());
     const glosses = (senseOf.get(r.ID) ?? []).map((s) => s[lang === 'en' ? 'Gloss (EN)' : 'Gloss (JA)'].trim());
@@ -225,7 +226,8 @@ export function cardGlossProblems(tabs, cards, tab = 'ledger') {
   for (const c of cards) {
     const rows = rowsOf.get(c.id);
     if (!rows) continue;
-    for (const lang of ['en', 'ja']) {
+    // The Japanese tab says what a word means in English and in Malay; a Japanese card's own Japanese is a cue, not a meaning.
+    for (const lang of tab === 'japanese' ? ['en', 'ms'] : ['en', 'ja']) {
       const g = (c[`gloss_${lang}`] ?? '').trim();
       if (!rows.some((r) => allowed(r, lang).has(g)))
         out.push(`${c.id} gloss_${lang} «${g}» is not in its ledger row (${rows.map((r) => `${r.ID} «${r[lang === 'en' ? 'Meaning (EN)' : 'Meaning (JA)']}»`).join(', ')})`);

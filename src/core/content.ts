@@ -1,6 +1,7 @@
 import { packs as livePacks } from 'virtual:katakata-content';
 import { course, DEFAULT_COURSE, setCourseId, type Course } from './course';
 import type { Lang } from './i18n';
+import { plain } from './ja';
 import { readPack, type PackFile } from './packs';
 import type { Card, DuniaPack, Frame, KelasPack, Pack, ScenarioLine, StretchPack } from './types';
 
@@ -31,7 +32,7 @@ export interface Content {
 }
 
 export function norm(term: string): string {
-  return term.toLowerCase().replace(/[.!?,]/g, '').trim();
+  return plain(term).toLowerCase().replace(/[.!?,]/g, '').trim();
 }
 
 export function buildContent(packs: Pack[]): Content {
@@ -147,7 +148,8 @@ export function srsKey(cardId: string): string {
 /** A dialogue line's (or reply's) meaning in the UI language; English where the Japanese is missing. An English course line has a
  *  Malay meaning (`my`) and no English one: the line itself is English. */
 export function lineMeaning(l: { en: string; ja?: string; my?: string }, lang: string): string {
-  return (lang === 'ja' && l.ja) || (lang === 'ms' && l.my) || l.en;
+  // A Japanese course line has an empty Japanese meaning: nothing to show on a Japanese screen.
+  return lang === 'ja' && l.ja != null ? l.ja : (lang === 'ms' && l.my) || l.en;
 }
 
 /** A title or meaning in the UI language, from fields in Japanese, English and (English course) Malay. */

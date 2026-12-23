@@ -5,9 +5,10 @@
 import type { Course } from './course';
 import type { Card, Frame, KelasPack, Pack, ScenarioLine } from './types';
 
+/** Left out: the language being learnt (an English line has no English meaning, a Japanese line no Japanese one). */
 export interface Meaning {
   en?: string;
-  ja: string;
+  ja?: string;
   ms: string;
 }
 
@@ -88,7 +89,7 @@ function readCoursePack(p: CoursePack): KelasPack {
       speaker: l.speaker,
       ms: l.text,
       en: l.meaning.en ?? '',
-      ja: l.meaning.ja,
+      ja: l.meaning.ja ?? '',
       my: l.meaning.ms,
       ...(l.wrong
         ? { choices: l.wrong.map((w) => w.text), choices_en: l.wrong.map((w) => w.why.en), choices_ja: l.wrong.map((w) => w.why.ja), choices_my: l.wrong.map((w) => w.why.ms), choices_why: true }

@@ -7,12 +7,12 @@
   "required": ["schema", "lang", "chapter", "title", "setting", "patterns", "pools", "lines", "questions", "ja_review", "ms_review"],
   "definitions": {
     "s": { "type": "string", "minLength": 1 },
-    "meaning": { "type": "object", "additionalProperties": false, "required": ["ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "meaning": { "type": "object", "additionalProperties": false, "required": ["ms"], "anyOf": [{ "required": ["ja"] }, { "required": ["en"] }], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
     "text": { "type": "object", "additionalProperties": false, "required": ["text", "meaning"], "properties": { "text": { "type": "string" }, "meaning": { "$ref": "#/definitions/meaning" } } }
   },
   "properties": {
     "schema": { "const": "katakata.bacaan/2" },
-    "lang": { "enum": ["en"] },
+    "lang": { "enum": ["en", "ja"] },
     "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
     "title": { "$ref": "#/definitions/text" },
     "setting": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },

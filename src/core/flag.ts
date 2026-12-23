@@ -7,6 +7,7 @@
 // up (FORM below is null until then), and go out the next time the app is online.
 
 import formJson from '../../content/feedback-form.json';
+import { plain } from './ja';
 
 export const REPORT_FIELDS = ['who', 'app', 'where', 'screen', 'typed', 'note'] as const;
 export type ReportField = (typeof REPORT_FIELDS)[number];
@@ -42,7 +43,7 @@ export function clip(s: string, max: number): string {
 
 export function cleanReport(r: Report): Report {
   const out = {} as Report;
-  for (const k of REPORT_FIELDS) out[k] = clip(r[k] ?? '', LIMITS[k]);
+  for (const k of REPORT_FIELDS) out[k] = clip(plain(r[k] ?? ''), LIMITS[k]);
   return out;
 }
 

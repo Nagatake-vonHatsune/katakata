@@ -132,6 +132,7 @@ function renderRoute(): void {
     return renderCourseClosed(root, go, at.course);
   }
   setCourse(at.course);
+  document.documentElement.dataset.course = at.course;
   if (!at.keep && savedCourse(state) !== at.course)
     update((s) => {
       if (at.course === DEFAULT_COURSE) delete s.profile.course;

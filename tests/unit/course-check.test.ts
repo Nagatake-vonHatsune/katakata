@@ -1,14 +1,17 @@
-// The checks for a course in another language (tools/course-check.mjs, content/rules/en.json): every fixture, the words gate, and that a
-// pack with a deliberate mistake fails with a message that names it. The English course on disk must pass.
+// The checks for a course in another language (tools/course-check.mjs, content/rules/en.json and ja.json): every fixture, the words gate,
+// and that a pack with a deliberate mistake fails with a message that names it. The English and Japanese courses on disk must pass.
 import { describe, expect, it } from 'vitest';
 import { courseProblems, courseRowProblems, courses, loadCourse, readingTexts, ruleHits, withEnding, WordGate } from '../../tools/course-check.mjs';
 import { cardGlossProblems, loadTabs } from '../../tools/ledger/multilingual.mjs';
+import { JaGate } from '../../tools/ja-reader.mjs';
 import fixtures from '../../content/rules/en-fixtures.json';
+import jaFixtures from '../../content/rules/ja-fixtures.json';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Any = any;
 const en: Any = loadCourse('en');
 const copy = (): Any => structuredClone(en);
+const ja: Any = loadCourse('ja');
 
 describe('the English rules', () => {
   it('leave right English alone at its chapter', () => {
@@ -99,4 +102,51 @@ describe('a pack with a mistake fails', () => {
     expect(texts.some((t: string) => t.includes('{'))).toBe(false);
     for (const v of en.readings[0].pools.greet) expect(texts.some((t: string) => t.includes(v.text))).toBe(true);
   });
+});
+
+describe('the Japanese rules', () => {
+  it('leave right Japanese alone at its chapter', () => {
+    for (const [ch, text] of jaFixtures.clean as Array<[number, string]>) expect(ruleHits(ja.rules, text, ch), `${ch}: ${text}`).toEqual([]);
+  });
+
+  it('catch each slip and each pattern used too early, and have a fixture for every rule', () => {
+    for (const [ch, text, rule] of jaFixtures.caught as Array<[number, string, string]>) expect(ruleHits(ja.rules, text, ch).map((h: Any) => h.id), `${ch}: ${text}`).toContain(rule);
+    const covered = new Set(jaFixtures.caught.map((x) => x[2]));
+    for (const r of [...ja.rules.structures, ...ja.rules.never]) expect(covered.has(r.id), r.id).toBe(true);
+  });
+
+  it('know the words of the chapter and no others, however they end', () => {
+    const gate = new JaGate(ja.rules, ja.packs);
+    for (const w of jaFixtures.words) expect(gate.unknown(w.text, w.chapter)).toEqual(w.unknown);
+    const pack = (chapter: number, text: string, pos: string) => ({ chapter, cards: [{ text, pos }] });
+    const g = new JaGate(ja.rules, [pack(1, 'は', 'particle'), pack(4, '{食|た}べます', 'verb'), pack(5, '{高|たか}い', 'i-adjective')]);
+    const ok = (t: string, ch: number) => g.unknown(t, ch).length === 0;
+    expect([ok('{食|た}べます', 3), ok('{食|た}べます', 4), ok('{食|た}べません', 4), ok('{食|た}べました', 8), ok('{食|た}べました', 9), ok('{高|たか}くない', 5), ok('{高|たか}かった', 5)]).toEqual([false, true, true, false, true, true, false]);
+  });
+});
+
+describe('the Japanese course on disk', () => {
+  it('passes, and stands on the Japanese tab of the shared word sheet with its reading and both meanings', () => {
+    expect(courses()).toContain('ja');
+    expect(courseProblems(ja)).toEqual([]);
+    const tabs: Any = loadTabs();
+    expect(courseRowProblems(ja, tabs.japanese.rows, 'Japanese')).toEqual([]);
+    const cards = ja.packs.flatMap((p: Any) => p.cards.map((c: Any) => ({ id: c.id, gloss_en: c.meaning.en, gloss_ms: c.meaning.ms })));
+    expect(cardGlossProblems(tabs, cards, 'japanese')).toEqual([]);
+    expect(cardGlossProblems(tabs, [{ ...cards[0], gloss_ms: 'selamat jalan' }], 'japanese').join()).toMatch(/gloss_ms «selamat jalan» is not in its ledger row/);
+  });
+
+  const cases: Array<[string, (c: Any) => void, RegExp]> = [
+    ['a word not taught yet', (c) => (c.packs[0].patterns[0].sentences[1].text = '{電車|でんしゃ}‿です。'), /not taught by chapter 1/],
+    ['kanji with no reading', (c) => (c.packs[0].patterns[0].sentences[1].text = '先生、おはようございます。'), /先生/],
+    ['さん after your own name', (c) => (c.packs[0].dialogue.lines[2].wrong[0].text = '{私|わたし}‿は {田中|たなか}‿さん‿です。'), /さん is for other people/],
+    ['a Japanese cue that is the sentence', (c) => (c.packs[0].patterns[0].sentences[0].meaning.ja = c.packs[0].patterns[0].sentences[0].text), /its ja meaning is the sentence itself/],
+    ['a drill slip that is right', (c) => (c.drills[0].steps[0].items[0].wrong[0][0] = c.drills[0].steps[0].items[0].gap[1]), /is offered as wrong and is right/],
+  ];
+  for (const [name, spoil, want] of cases)
+    it(`${name} fails`, () => {
+      const c: Any = structuredClone(ja);
+      spoil(c);
+      expect(courseProblems(c).join('\n')).toMatch(want);
+    });
 });

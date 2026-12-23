@@ -8,12 +8,12 @@
   "definitions": {
     "s": { "type": "string", "minLength": 1 },
     "full": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
-    "support": { "type": "object", "additionalProperties": false, "required": ["ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
+    "support": { "description": "Without the language being learnt: ja and ms for English, en and ms for Japanese.", "type": "object", "additionalProperties": false, "required": ["ms"], "anyOf": [{ "required": ["ja"] }, { "required": ["en"] }], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },
     "review": { "enum": ["pending", "reviewed"] }
   },
   "properties": {
     "schema": { "const": "katakata.pack/2" },
-    "lang": { "enum": ["en"] },
+    "lang": { "enum": ["en", "ja"] },
     "kind": { "const": "kelas" },
     "id": { "type": "string", "pattern": "^c\\d{2}$" },
     "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },

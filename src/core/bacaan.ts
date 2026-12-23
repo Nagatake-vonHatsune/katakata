@@ -213,7 +213,7 @@ export function shapeProblems(p: BPassage): string[] {
     const base = t.ms ? 'ms' : 'en';
     const ms = refs(t[base]).sort().join(' ');
     for (const lang of ['en', 'ja', ...(p.lang ? (['my'] as const) : [])] as const)
-      if (!(p.lang === 'en' && lang === 'en' && !t.en) && refs(t[lang] ?? '').sort().join(' ') !== ms) out.push(`${where} ${at}: ${lang} references differ from ${base}`);
+      if (!(p.lang === lang && !t[lang]) && refs(t[lang] ?? '').sort().join(' ') !== ms) out.push(`${where} ${at}: ${lang} references differ from ${base}`);
     for (const r of refs(t[base])) {
       const [pool, i] = parseRef(r);
       if (!p.pools[pool]) out.push(`${where} ${at}: no pool «${pool}»`);
@@ -278,7 +278,7 @@ export const SECOND_PASSAGES: BPassage[] = inOrder.filter((p) => p.part === 2);
 
 interface CourseText {
   text: string;
-  meaning: { en?: string; ja: string; ms: string };
+  meaning: { en?: string; ja?: string; ms: string };
 }
 export interface CoursePassage {
   schema: 'katakata.bacaan/2';
@@ -294,9 +294,9 @@ export interface CoursePassage {
   ja_review: 'pending' | 'done';
 }
 
-/** A passage of another course in the shape above. A pool value with no English meaning is its own (it fills English questions). */
+/** A passage of another course in the shape above. A line has no meaning in its own language; a pool value with none is its own (it fills the questions asked in that language). */
 export function readPassage(f: CoursePassage): BPassage {
-  const one = (x: CourseText, own = false): BText => ({ ms: x.text, en: x.meaning.en ?? (own ? x.text : ''), ja: x.meaning.ja, my: x.meaning.ms });
+  const one = (x: CourseText, own = false): BText => ({ ms: x.text, en: x.meaning.en ?? (own ? x.text : ''), ja: x.meaning.ja ?? (own ? x.text : ''), my: x.meaning.ms });
   return {
     chapter: f.chapter,
     lang: f.lang,

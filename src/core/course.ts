@@ -7,7 +7,7 @@
 import { isTeacherMode } from './teacher';
 import type { AppState } from './types';
 
-export type Course = 'ms' | 'en';
+export type Course = 'ms' | 'en' | 'ja';
 
 export interface CourseInfo {
   id: Course;
@@ -18,11 +18,14 @@ export interface CourseInfo {
   open: boolean;
   /** Katakana hints and Malay sound tips under a word. English has none: katakana teaches a wrong sound there. */
   kana: boolean;
+  /** Romaji under a new word, for learners who are still learning kana (the Japanese course). */
+  romaji?: boolean;
 }
 
 export const COURSES: CourseInfo[] = [
   { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, kana: true },
   { id: 'en', label: 'English', flag: '🇬🇧', open: false, kana: false },
+  { id: 'ja', label: '日本語', flag: '🇯🇵', open: false, kana: false, romaji: true },
 ];
 
 export const DEFAULT_COURSE: Course = 'ms';

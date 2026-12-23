@@ -5,6 +5,7 @@
 import { followUp, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
+import type { Course } from '../core/course';
 import { currentChapter } from '../core/progress';
 import {
   SILAP_PACK_ICON, SILAP_PACK_MS, SILAP_PACKS, buildMatches, exampleItem, fillGap, itemId, packChapter, packSteps, silapRound, silapStep,
@@ -20,7 +21,7 @@ import { actionFor, actionLine } from './action';
 /** What the screens need to know about a set of packs: Jangan Silap! (Malay) below, a course's own drills in src/views/latihan.ts. */
 export interface SilapTrainer {
   /** The language of the sentences (their `lang` attribute; the voice follows the course on screen). */
-  lang: 'ms' | 'en';
+  lang: Course;
   /** The address of the hub; a pack is `<base>/<pack>`, a step `<base>/<pack>/<step>`. */
   base: string;
   /** The follow-up memory's prefix. */
