@@ -23,7 +23,8 @@
     "sambung:review": "SAMBUNG_REVIEW_WRITE=1 vitest run tests/unit/sambung.test.ts",
     "sifat:review": "SIFAT_REVIEW_WRITE=1 vitest run tests/unit/sifat.test.ts",
     "concepts:doc": "node tools/concepts-doc.mjs",
-    "variety:doc": "VARIETY_WRITE=1 vitest run tests/unit/variety.test.ts"
+    "variety:doc": "VARIETY_WRITE=1 vitest run tests/unit/variety.test.ts",
+    "flag:form": "node tools/flag-form.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

@@ -69,14 +69,14 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english; do
+          for s in smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english flag; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
-          echo "All twenty-three e2e scripts passed."
+          echo "All the e2e scripts passed."
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
