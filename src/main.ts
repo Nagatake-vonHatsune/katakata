@@ -44,6 +44,7 @@ import { renderBacaan } from './views/bacaan';
 import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
+import { installFlag } from './views/flag';
 import { watchForPauses } from './views/action';
 
 const root = document.getElementById('app')!;
@@ -235,6 +236,7 @@ async function start(): Promise<void> {
   applyTheme();
   applyTeacher();
   watchForPauses();
+  installFlag();
   if (!content.chapters.length) console.warn('No live content packs found.');
   render();
   if ('serviceWorker' in navigator && import.meta.env.PROD) {

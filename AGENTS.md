@@ -21,6 +21,10 @@
 8. **Before you push:** `npm run check`, then the e2e scripts listed in HANDOFF.md ("Checks") against `npx vite preview --port 4173`.
    Do not commit regenerated screenshots unless the screen they show changed.
 9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area never read or write learner data.
+   One exception (Sam, 22 Dec 2026): the ⚑ flag posts a report to the teacher's Google Form, only when someone presses
+   Send, with the six fields in [docs/FEEDBACK-LEDGER.md](docs/FEEDBACK-LEDGER.md) and nothing else (names redacted).
+   Keep it that way: no other address, no automatic sending, no learner record. Fixes from that sheet are made only when
+   Sam says "review the ledger".
 10. **Changes to `content/concepts/` need Sam's agreement and a Journal row, like rule 5 for `content/rules/`.** That is the concept
    list and its ladders (`concepts.json`), shared with Hanashishou. Adding, removing or moving a concept, rung or pointer is Sam's
    call, written down in HANDOFF.md; Claude keeps the Journal (list each change in your report, one row each). Run
