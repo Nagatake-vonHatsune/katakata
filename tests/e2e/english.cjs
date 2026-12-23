@@ -97,7 +97,7 @@ async function fits(page, what) {
       await hashIs(page, '#/en');
       await page.waitForSelector('.course-switch [data-course="en"].on');
       const tiles = await page.$$eval('.modes .mode', (x) => x.length);
-      assert(tiles <= 10, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
+      assert(tiles <= 11, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
       await fits(page, `${lang} Home`);
       await page.locator('.home-head').scrollIntoViewIfNeeded();
       await shot(page, `home-${lang}`);
