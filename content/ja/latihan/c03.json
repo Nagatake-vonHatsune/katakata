@@ -1,0 +1,1011 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c03",
+ "chapter": 3,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "💴",
+ "title": {
+  "text": "{全部|ぜんぶ}で いくらですか。",
+  "meaning": {
+   "en": "Numbers you hear, prices, asking for things and ages",
+   "ja": "聞いてわかる数、値段、頼み方、年齢",
+   "ms": "Nombor yang didengar, harga, meminta barang dan umur"
+  }
+ },
+ "slips": {
+  "teen": {
+   "en": "{十|じゅう}{三|さん} is 13, {三|さん}{十|じゅう} is 30. A number before {十|じゅう} multiplies it.",
+   "ja": "「十三」は13、「三十」は30です。前の数はかけ算になります。",
+   "ms": "{十|じゅう}{三|さん} ialah 13, {三|さん}{十|じゅう} ialah 30. Nombor sebelum {十|じゅう} didarab."
+  },
+  "zeros": {
+   "en": "{百|ひゃく} is 100, {千|せん} is 1,000, {万|まん} is 10,000. Count the zeros.",
+   "ja": "「百」は100、「千」は1,000、「万」は10,000です。",
+   "ms": "{百|ひゃく} ialah 100, {千|せん} ialah 1,000, {万|まん} ialah 10,000. Kira sifarnya."
+  },
+  "alike": {
+   "en": "These two numbers sound alike. Listen to the first sound.",
+   "ja": "音が似ている数です。はじめの音に気をつけます。",
+   "ms": "Bunyi dua nombor ini hampir sama. Dengar bunyi pertamanya."
+  },
+  "kudasai": {
+   "en": "What you want to have takes を before ください.",
+   "ja": "ほしい物には「を」を付けて「ください」と言います。",
+   "ms": "Benda yang anda mahu diikuti を sebelum ください."
+  },
+  "de": {
+   "en": "How you pay takes で: カードで.",
+   "ja": "はらい方には「で」を付けます：カードで。",
+   "ms": "Cara membayar diikuti で: カードで."
+  },
+  "total": {
+   "en": "For a total, {全部|ぜんぶ}で.",
+   "ja": "合計は「全部で」です。",
+   "ms": "Untuk jumlah, {全部|ぜんぶ}で."
+  },
+  "price": {
+   "en": "For a price, ask いくら.",
+   "ja": "値段は「いくら」で聞きます。",
+   "ms": "Untuk harga, tanya いくら."
+  },
+  "age": {
+   "en": "For age, ask {何歳|なんさい} and answer with {歳|さい}.",
+   "ja": "年齢は「何歳」で聞き、「歳」で答えます。",
+   "ms": "Untuk umur, tanya {何歳|なんさい} dan jawab dengan {歳|さい}."
+  },
+  "money": {
+   "en": "{円|えん} counts money, {歳|さい} counts age.",
+   "ja": "「円」はお金、「歳」は年齢です。",
+   "ms": "{円|えん} untuk wang, {歳|さい} untuk umur."
+  },
+  "near_me": {
+   "en": "これ is near me, それ near you, あれ far from both of us.",
+   "ja": "「これ」は自分の近く、「それ」は相手の近く、「あれ」は二人から遠い物です。",
+   "ms": "これ dekat saya, それ dekat anda, あれ jauh daripada kita berdua."
+  },
+  "person": {
+   "en": "だれ asks about a person.",
+   "ja": "「だれ」は人を聞きます。",
+   "ms": "だれ bertanya tentang orang."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{13円|じゅうさんえん}・{30円|さんじゅうえん}",
+   "about": {
+    "en": "Hear the number: 13 or 30, 300 or 3,000?",
+    "ja": "数を聞き分ける",
+    "ms": "Dengar nombornya: 13 atau 30, 300 atau 3,000?"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{十|じゅう}{三|さん} {13|じゅうさん} ・ {三|さん}{十|じゅう} {30|さんじゅう} ・ {三百|さんびゃく} {300|さんびゃく} ・ {三千|さんぜん} {3,000|さんぜん} ・ {三|さん}{万|まん} {30,000|さんまん}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Build numbers left to right: {二|に}{千|せん}{五|ご}{百|ひゃく} is two thousands and five hundreds.",
+     "ja": "左から順に作ります：二千五百は2,500です。",
+     "ms": "Bina nombor dari kiri ke kanan: {二|に}{千|せん}{五|ご}{百|ひゃく} ialah dua ribu lima ratus."
+    },
+    {
+     "en": "Some sounds change: さんびゃく 300, ろっぴゃく 600, はっぴゃく 800, さんぜん 3,000.",
+     "ja": "音が変わる数があります：300、600、800、3,000。",
+     "ms": "Ada bunyi yang berubah: さんびゃく 300, ろっぴゃく 600, はっぴゃく 800, さんぜん 3,000."
+    }
+   ],
+   "decoys": [
+    "{百|ひゃく}{円|えん}",
+    "{歳|さい}"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{水|みず}‿は ",
+      "{130円|ひゃくさんじゅうえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The water is 130 yen.",
+      "ja": "飲み物は130円",
+      "ms": "Air itu 130 yen."
+     },
+     "wrong": [
+      [
+       "{1,030円|せんさんじゅうえん}",
+       "zeros"
+      ],
+      [
+       "{103円|ひゃくさんえん}",
+       "teen"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本|ほん}‿は ",
+      "{1,500円|せんごひゃくえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The book is 1,500 yen.",
+      "ja": "読む物は1,500円",
+      "ms": "Buku itu 1,500 yen."
+     },
+     "wrong": [
+      [
+       "{150円|ひゃくごじゅうえん}",
+       "zeros"
+      ],
+      [
+       "{15,000円|いちまんごせんえん}",
+       "zeros"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿は ",
+      "{13|じゅうさん}リンギット‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The ticket is 13 ringgit.",
+      "ja": "電車は13リンギット",
+      "ms": "Tiket itu 13 ringgit."
+     },
+     "wrong": [
+      [
+       "{30|さんじゅう}リンギット",
+       "teen"
+      ],
+      [
+       "{33|さんじゅうさん}リンギット",
+       "teen"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "かばん‿は ",
+      "{30|さんじゅう}リンギット‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The bag is 30 ringgit.",
+      "ja": "かばんは30リンギット",
+      "ms": "Beg itu 30 ringgit."
+     },
+     "wrong": [
+      [
+       "{13|じゅうさん}リンギット",
+       "teen"
+      ],
+      [
+       "{33|さんじゅうさん}リンギット",
+       "teen"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{全部|ぜんぶ}‿で ",
+      "{3,000円|さんぜんえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's 3,000 yen altogether.",
+      "ja": "合計は3,000円",
+      "ms": "Semuanya 3,000 yen."
+     },
+     "wrong": [
+      [
+       "{300円|さんびゃくえん}",
+       "zeros"
+      ],
+      [
+       "{30,000円|さんまんえん}",
+       "zeros"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "おつり‿は ",
+      "{600円|ろっぴゃくえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The change is 600 yen.",
+      "ja": "返ってくるお金は600円",
+      "ms": "Bakinya 600 yen."
+     },
+     "wrong": [
+      [
+       "{100円|ひゃくえん}",
+       "alike"
+      ],
+      [
+       "{800円|はっぴゃくえん}",
+       "alike"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は ",
+      "{8,000円|はっせんえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This is 8,000 yen.",
+      "ja": "近くの物は8,000円",
+      "ms": "Ini 8,000 yen."
+     },
+     "wrong": [
+      [
+       "{1,000円|せんえん}",
+       "alike"
+      ],
+      [
+       "{800円|はっぴゃくえん}",
+       "zeros"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{父|ちち}‿は ",
+      "{70歳|ななじゅっさい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My father is 70.",
+      "ja": "男の親は70",
+      "ms": "Ayah saya 70 tahun."
+     },
+     "wrong": [
+      [
+       "{17歳|じゅうななさい}",
+       "teen"
+      ],
+      [
+       "{77歳|ななじゅうななさい}",
+       "teen"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{娘|むすめ}‿は ",
+      "{14歳|じゅうよんさい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My daughter is 14.",
+      "ja": "女の子どもは14",
+      "ms": "Anak perempuan saya 14 tahun."
+     },
+     "wrong": [
+      [
+       "{40歳|よんじゅっさい}",
+       "teen"
+      ],
+      [
+       "{44歳|よんじゅうよんさい}",
+       "teen"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ペン‿は ",
+      "{200円|にひゃくえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The pen is 200 yen.",
+      "ja": "字を書く物は200円",
+      "ms": "Pen itu 200 yen."
+     },
+     "wrong": [
+      [
+       "{2,000円|にせんえん}",
+       "zeros"
+      ],
+      [
+       "{20円|にじゅうえん}",
+       "zeros"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "コーヒー‿は ",
+      "{7|なな}リンギット‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The coffee is 7 ringgit.",
+      "ja": "飲み物は7リンギット",
+      "ms": "Kopi itu 7 ringgit."
+     },
+     "wrong": [
+      [
+       "{1|いち}リンギット",
+       "alike"
+      ],
+      [
+       "{8|はち}リンギット",
+       "alike"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {本|ほん}‿は ",
+      "{10,000円|いちまんえん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "That book is 10,000 yen.",
+      "ja": "高い本は一万円",
+      "ms": "Buku itu 10,000 yen."
+     },
+     "wrong": [
+      [
+       "{1,000円|せんえん}",
+       "zeros"
+      ],
+      [
+       "{100円|ひゃくえん}",
+       "zeros"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{水|みず}を ください。カードで お{願|ねが}いします。",
+   "about": {
+    "en": "を ください, で お{願|ねが}いします, {全部|ぜんぶ}で",
+    "ja": "店で頼む",
+    "ms": "Meminta barang di kedai"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{物|もの}を ください ・ カードで お{願|ねが}いします ・ {全部|ぜんぶ}で いくらですか",
+   "example": 0,
+   "notes": [
+    {
+     "en": "を marks the thing you want; で marks the means.",
+     "ja": "「を」はほしい物、「で」ははらい方です。",
+     "ms": "を menandakan benda yang dikehendaki; で menandakan caranya."
+    },
+    {
+     "en": "ください asks for a thing. お{願|ねが}いします is softer and also asks for a service.",
+     "ja": "「ください」は物を頼みます。「お願いします」はもっとやわらかい言い方です。",
+     "ms": "ください meminta benda. お{願|ねが}いします lebih lembut dan juga untuk meminta perkhidmatan."
+    }
+   ],
+   "decoys": [
+    "は",
+    "の"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{水|みず}‿",
+      "を",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Water, please.",
+      "ja": "飲み物を買います",
+      "ms": "Tolong beri saya air."
+     },
+     "wrong": [
+      [
+       "が",
+       "kudasai"
+      ],
+      [
+       "で",
+       "kudasai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "カード‿",
+      "で",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "By card, please.",
+      "ja": "カードではらいます",
+      "ms": "Dengan kad ya."
+     },
+     "wrong": [
+      [
+       "に",
+       "de"
+      ],
+      [
+       "が",
+       "de"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{全部|ぜんぶ}‿",
+      "で",
+      " いくら‿ですか。"
+     ],
+     "meaning": {
+      "en": "How much is it altogether?",
+      "ja": "合計を聞きます",
+      "ms": "Berapakah jumlah semuanya?"
+     },
+     "wrong": [
+      [
+       "に",
+       "total"
+      ],
+      [
+       "を",
+       "total"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿と それ‿",
+      "を",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "This and that, please.",
+      "ja": "二つ買います",
+      "ms": "Tolong beri saya ini dan itu."
+     },
+     "wrong": [
+      [
+       "は",
+       "kudasai"
+      ],
+      [
+       "で",
+       "kudasai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{現金|げんきん}‿",
+      "で",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "In cash, please.",
+      "ja": "現金ではらいます",
+      "ms": "Tunai ya."
+     },
+     "wrong": [
+      [
+       "を",
+       "de"
+      ],
+      [
+       "から",
+       "de"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "レシート‿",
+      "を",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "The receipt, please.",
+      "ja": "買い物の紙がほしいです",
+      "ms": "Tolong beri resit."
+     },
+     "wrong": [
+      [
+       "に",
+       "kudasai"
+      ],
+      [
+       "で",
+       "kudasai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{全部|ぜんぶ}‿",
+      "で",
+      " {1,800円|せんはっぴゃくえん}‿です。"
+     ],
+     "meaning": {
+      "en": "It's 1,800 yen altogether.",
+      "ja": "合計を言います",
+      "ms": "Semuanya 1,800 yen."
+     },
+     "wrong": [
+      [
+       "が",
+       "total"
+      ],
+      [
+       "に",
+       "total"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その かばん‿",
+      "を",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "That bag, please.",
+      "ja": "店員の近くのかばんを買います",
+      "ms": "Tolong beri beg itu."
+     },
+     "wrong": [
+      [
+       "が",
+       "kudasai"
+      ],
+      [
+       "に",
+       "kudasai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿は ",
+      "いくら‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How much is the ticket?",
+      "ja": "電車の値段を聞きます",
+      "ms": "Berapakah harga tiket?"
+     },
+     "wrong": [
+      [
+       "{何歳|なんさい}",
+       "price"
+      ],
+      [
+       "だれ",
+       "person"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {本|ほん}‿は ",
+      "いくら‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How much is this book?",
+      "ja": "読む物の値段を聞きます",
+      "ms": "Berapakah harga buku ini?"
+     },
+     "wrong": [
+      [
+       "{何歳|なんさい}",
+       "price"
+      ],
+      [
+       "だれ",
+       "person"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{名前|なまえ}‿と {番号|ばんごう}‿",
+      "を",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Your name and number, please.",
+      "ja": "客の名前と数字を聞きます",
+      "ms": "Nama dan nombor anda, ya."
+     },
+     "wrong": [
+      [
+       "で",
+       "kudasai"
+      ],
+      [
+       "に",
+       "kudasai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{水|みず}‿と {本|ほん}‿で ",
+      "いくら‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How much is it for the water and the book?",
+      "ja": "二つの合計を聞きます",
+      "ms": "Berapakah harga air dan buku?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "person"
+      ],
+      [
+       "{何歳|なんさい}",
+       "price"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "それは いくらですか。",
+   "about": {
+    "en": "これ, それ, あれ; prices and ages",
+    "ja": "近さと数え方",
+    "ms": "これ, それ, あれ; harga dan umur"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "これ (わたしの {物|もの}) ・ それ ({田中|たなか}さんの {物|もの}) ・ {何歳|なんさい}ですか → {五|ご}{歳|さい}です ・ いくらですか → {五|ご}{円|えん}です",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Ask with それ, and the assistant holding it answers with これ.",
+     "ja": "「それ」と聞かれたら、持っている人は「これ」で答えます。",
+     "ms": "Tanya dengan それ, dan pekerja kedai yang memegangnya menjawab dengan これ."
+    },
+    {
+     "en": "{円|えん} for money, {歳|さい} for age.",
+     "ja": "お金は「円」、年齢は「歳」です。",
+     "ms": "{円|えん} untuk wang, {歳|さい} untuk umur."
+    }
+   ],
+   "decoys": [
+    "だれ",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "それ‿",
+      "は いくら‿ですか。"
+     ],
+     "meaning": {
+      "en": "How much is that? (near the assistant)",
+      "ja": "店員が持っている物の値段を聞きます",
+      "ms": "Berapakah harga itu? (dekat pekerja kedai)"
+     },
+     "wrong": [
+      [
+       "これ",
+       "near_me"
+      ],
+      [
+       "あれ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "The assistant is holding it.",
+      "ja": "店員が持っています",
+      "ms": "Pekerja kedai memegangnya."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "これ‿",
+      "は いくら‿ですか。"
+     ],
+     "meaning": {
+      "en": "How much is this?",
+      "ja": "自分が持っている物の値段を聞きます",
+      "ms": "Berapakah harga ini?"
+     },
+     "wrong": [
+      [
+       "それ",
+       "near_me"
+      ],
+      [
+       "あれ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "You are holding it.",
+      "ja": "あなたが持っています",
+      "ms": "Anda memegangnya."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "あれ‿",
+      "は いくら‿ですか。"
+     ],
+     "meaning": {
+      "en": "How much is that over there?",
+      "ja": "遠くにある物の値段を聞きます",
+      "ms": "Berapakah harga yang di sana itu?"
+     },
+     "wrong": [
+      [
+       "これ",
+       "near_me"
+      ],
+      [
+       "それ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "It is far from you both.",
+      "ja": "二人から遠い所にあります",
+      "ms": "Benda itu jauh daripada kedua-duanya."
+     }
+    },
+    {
+     "gap": [
+      "はい、",
+      "これ‿",
+      "は {500円|ごひゃくえん}‿です。"
+     ],
+     "meaning": {
+      "en": "Yes, this is 500 yen.",
+      "ja": "自分が持っている物の値段を答えます",
+      "ms": "Ya, ini 500 yen."
+     },
+     "wrong": [
+      [
+       "あれ",
+       "near_me"
+      ],
+      [
+       "それ",
+       "near_me"
+      ]
+     ],
+     "ask": "それ‿は いくら‿ですか。"
+    },
+    {
+     "gap": [
+      "{息子|むすこ}‿は {6|ろく}",
+      "{歳|さい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My son is six.",
+      "ja": "男の子どもの年齢を答えます",
+      "ms": "Anak lelaki saya enam tahun."
+     },
+     "wrong": [
+      [
+       "{円|えん}",
+       "money"
+      ],
+      [
+       "{番号|ばんごう}",
+       "money"
+      ]
+     ],
+     "ask": "{息子|むすこ}さん‿は {何歳|なんさい}‿ですか。"
+    },
+    {
+     "gap": [
+      "{水|みず}‿は {120|ひゃくにじゅう}",
+      "{円|えん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The water is 120 yen.",
+      "ja": "飲み物の値段を答えます",
+      "ms": "Air itu 120 yen."
+     },
+     "wrong": [
+      [
+       "{歳|さい}",
+       "money"
+      ],
+      [
+       "{番号|ばんごう}",
+       "money"
+      ]
+     ],
+     "ask": "{水|みず}‿は いくら‿ですか。"
+    },
+    {
+     "gap": [
+      "お{子|こ}さん‿は ",
+      "{何歳|なんさい}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How old is your child?",
+      "ja": "相手の子どもの年齢を聞きます",
+      "ms": "Berapakah umur anak anda?"
+     },
+     "wrong": [
+      [
+       "いくら",
+       "age"
+      ],
+      [
+       "だれ",
+       "person"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿の {切符|きっぷ}‿は ",
+      "いくら‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How much is a ticket in Japan?",
+      "ja": "日本の電車の値段を聞きます",
+      "ms": "Berapakah harga tiket di Jepun?"
+     },
+     "wrong": [
+      [
+       "{何歳|なんさい}",
+       "price"
+      ],
+      [
+       "だれ",
+       "person"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "それ‿",
+      "を ください。"
+     ],
+     "meaning": {
+      "en": "That one, please.",
+      "ja": "店員の近くの物を買います",
+      "ms": "Tolong beri yang itu."
+     },
+     "wrong": [
+      [
+       "あれ",
+       "near_me"
+      ],
+      [
+       "これ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "It is next to the assistant.",
+      "ja": "店員のとなりにあります",
+      "ms": "Benda itu di sebelah pekerja kedai."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "あれ‿",
+      "は {何|なん}‿ですか。"
+     ],
+     "meaning": {
+      "en": "What's that over there?",
+      "ja": "遠くに見える物を聞きます",
+      "ms": "Apakah yang di sana itu?"
+     },
+     "wrong": [
+      [
+       "これ",
+       "near_me"
+      ],
+      [
+       "それ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "You both look at it across the street.",
+      "ja": "二人で道の向こうを見ています",
+      "ms": "Anda berdua memandangnya di seberang jalan."
+     }
+    },
+    {
+     "gap": [
+      "{母|はは}‿は {60|ろくじゅう}",
+      "{歳|さい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My mother is 60.",
+      "ja": "女の親の年齢を答えます",
+      "ms": "Ibu saya 60 tahun."
+     },
+     "wrong": [
+      [
+       "{円|えん}",
+       "money"
+      ],
+      [
+       "{番号|ばんごう}",
+       "money"
+      ]
+     ],
+     "ask": "{何歳|なんさい}‿ですか。"
+    },
+    {
+     "gap": [
+      "",
+      "これ‿",
+      "は わたし‿の {本|ほん}‿です。"
+     ],
+     "meaning": {
+      "en": "This is my book.",
+      "ja": "手に持っている、自分の本について言います",
+      "ms": "Ini buku saya."
+     },
+     "wrong": [
+      [
+       "それ",
+       "near_me"
+      ],
+      [
+       "あれ",
+       "near_me"
+      ]
+     ],
+     "ctx": {
+      "en": "It is in your hand.",
+      "ja": "手に持っています",
+      "ms": "Benda itu di tangan anda."
+     }
+    }
+   ]
+  }
+ ]
+}

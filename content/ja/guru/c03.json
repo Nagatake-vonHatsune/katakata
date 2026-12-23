@@ -1,0 +1,277 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g03",
+ "chapter": 3,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can understand and say prices up to 10,000.",
+   "ja": "一万までの値段を聞いて、言える。",
+   "ms": "Saya boleh memahami dan menyebut harga hingga 10,000."
+  },
+  {
+   "en": "I can buy something and say how I pay.",
+   "ja": "買い物をして、はらい方を言える。",
+   "ms": "Saya boleh membeli barang dan menyebut cara membayar."
+  },
+  {
+   "en": "I can say how old someone is and give a number.",
+   "ja": "年齢と番号を言える。",
+   "ms": "Saya boleh menyebut umur dan nombor."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "いくら‿ですか。{300円|さんびゃくえん}‿です。",
+   "patterns": [
+    "f02",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "いくら‿ですか。",
+     "b": "{300円|さんびゃくえん}‿です。"
+    },
+    {
+     "a": "{3,000円|さんぜんえん}‿ですか。",
+     "b": "いいえ、{300円|さんびゃくえん}‿です。{安|やす}い‿です。"
+    },
+    {
+     "a": "{番号|ばんごう}‿は {何番|なんばん}‿ですか。",
+     "b": "{七|なな}、{一|いち}、{八|はち}‿です。"
+    }
+   ],
+   "note": {
+    "en": "Numbers are built left to right with no word for “and”: «{二|に}{千|せん}{五|ご}{百|ひゃく}». From 10,000, count in «{万|まん}».",
+    "ja": "数は左から順に作ります：「二千五百」。10,000からは「万」で数えます。",
+    "ms": "Nombor dibina dari kiri ke kanan tanpa perkataan “dan”: «{二|に}{千|せん}{五|ご}{百|ひゃく}». Mulai 10,000, kira dengan «{万|まん}»."
+   },
+   "watch": {
+    "en": "‹{一|いち}{百|ひゃく}› and ‹{十|じゅう}{千|せん}› come from Malay and English. It is {百|ひゃく} and {一|いち}{万|まん}. Dictate ten prices.",
+    "ja": "‹一百›、‹十千›と言いがちです。「百」「一万」です。値段を十個読んで書き取らせます。",
+    "ms": "‹{一|いち}{百|ひゃく}› dan ‹{十|じゅう}{千|せん}› terbit daripada bahasa Melayu dan Inggeris. Yang betul {百|ひゃく} dan {一|いち}{万|まん}. Bacakan sepuluh harga untuk ditulis."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "これ‿を ください。カード‿で お{願|ねが}いします。",
+   "patterns": [
+    "f03",
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "いくら‿ですか。",
+     "b": "{全部|ぜんぶ}‿で {2,400円|にせんよんひゃくえん}‿です。"
+    },
+    {
+     "a": "カード‿ですか。",
+     "b": "いいえ、{現金|げんきん}‿で お{願|ねが}いします。"
+    },
+    {
+     "a": "{水|みず}‿を ください。",
+     "b": "はい、どうぞ。"
+    }
+   ],
+   "note": {
+    "en": "«を» goes on the thing you want, «で» on how you pay and on the total: «{全部|ぜんぶ}‿で».",
+    "ja": "「を」はほしい物、「で」ははらい方と合計（「全部で」）に付けます。",
+    "ms": "«を» pada benda yang dikehendaki, «で» pada cara membayar dan jumlah: «{全部|ぜんぶ}‿で»."
+   },
+   "watch": {
+    "en": "Pointing and saying ‹これ ください› is common in speech. Accept it, but model を.",
+    "ja": "話すときは‹これください›もよく聞きます。まちがいではありませんが、「を」を付けて見せます。",
+    "ms": "‹これ ください› biasa didengar dalam pertuturan. Terima, tetapi tunjukkan bentuk dengan を."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "それ‿は いくら‿ですか。{何歳|なんさい}‿ですか。",
+   "patterns": [
+    "f01",
+    "f05",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "それ‿は いくら‿ですか。",
+     "b": "これ‿ですか。{800円|はっぴゃくえん}‿です。"
+    },
+    {
+     "a": "お{子|こ}さん‿は {何歳|なんさい}‿ですか。",
+     "b": "{7歳|ななさい}‿です。"
+    },
+    {
+     "a": "あれ‿は {高|たか}い‿ですか。",
+     "b": "いいえ、{安|やす}い‿です。"
+    }
+   ],
+   "note": {
+    "en": "«これ» near me, «それ» near you, «あれ» far from both. Before a noun they become この, その, あの.",
+    "ja": "「これ」は自分の近く、「それ」は相手の近く、「あれ」は遠い物です。名前の前では「この、その、あの」になります。",
+    "ms": "«これ» dekat saya, «それ» dekat anda, «あれ» jauh daripada kedua-duanya. Sebelum kata nama, ia menjadi この, その, あの."
+   },
+   "watch": {
+    "en": "Malay has only ini and itu, so あれ is forgotten. Put three objects at three distances.",
+    "ja": "マレー語は ini と itu の二つなので「あれ」を忘れます。物を三つの距離に置いて練習します。",
+    "ms": "Bahasa Melayu hanya ada ini dan itu, jadi あれ sering dilupakan. Letakkan tiga benda pada tiga jarak."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "ひゃく, びゃく, ぴゃく",
+   "lines": [
+    "{300円|さんびゃくえん}‿です。",
+    "{600円|ろっぴゃくえん}‿です。",
+    "{800円|はっぴゃくえん}‿です。"
+   ],
+   "note": {
+    "en": "The h of ひゃく changes after 3, 6 and 8. Say the row from 100 to 900 together.",
+    "ja": "3、6、8のあとで音が変わります。100から900まで声をそろえて言います。",
+    "ms": "Bunyi h pada ひゃく berubah selepas 3, 6 dan 8. Sebut bersama dari 100 hingga 900."
+   }
+  },
+  {
+   "focus": "いち, しち, はち",
+   "lines": [
+    "{一|いち}‿です。",
+    "{八|はち}‿です。"
+   ],
+   "note": {
+    "en": "Say なな for 7 when a listener may hear いち.",
+    "ja": "聞きまちがえやすいので、7は「なな」と言います。",
+    "ms": "Sebut なな untuk 7 supaya tidak disalah dengar sebagai いち."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Mei buys a pen and a book.",
+   "ja": "メイさんがペンと本を買います。",
+   "ms": "Mei membeli pen dan buku."
+  },
+  "lines": [
+   {
+    "who": "メイ",
+    "text": "すみません、この ペン‿は [[いくら]]‿ですか。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "{300|さんびゃく}[[{円|えん}]]‿です。"
+   },
+   {
+    "who": "メイ",
+    "text": "じゃあ、これ‿[[を]] ください。その {本|ほん}‿も お{願|ねが}いします。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "はい。[[{全部|ぜんぶ}]]‿で {1,500円|せんごひゃくえん}‿です。"
+   },
+   {
+    "who": "メイ",
+    "text": "カード‿[[で]] お{願|ねが}いします。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "ありがとうございます。[[レシート]]‿です。"
+   }
+  ],
+  "change": {
+   "en": "Change it: Mei pays in cash and gets change.",
+   "ja": "条件を変える：メイさんは現金ではらい、おつりをもらいます。",
+   "ms": "Ubah: Mei membayar tunai dan menerima baki."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a customer with 5,000 yen. Ask three prices and buy two things.",
+   "ja": "あなたは客で5,000円持っている。三つの値段を聞いて、二つ買う。",
+   "ms": "Anda pelanggan dengan 5,000 yen. Tanya tiga harga dan beli dua barang."
+  },
+  "b": {
+   "en": "You are the shop assistant. Give the prices, the total and the change.",
+   "ja": "あなたは店員。値段、合計、おつりを言う。",
+   "ms": "Anda pekerja kedai. Sebut harga, jumlah dan baki."
+  },
+  "after": {
+   "en": "Swap roles and use ringgit.",
+   "ja": "役を交代し、リンギットで。",
+   "ms": "Tukar watak dan gunakan ringgit."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a price list for a small shop: five things and their prices, one line each.",
+   "ja": "小さい店の値段表を書く：五つの物と値段を一行ずつ。",
+   "ms": "Tulis senarai harga kedai kecil: lima barang dan harganya, sebaris setiap satu."
+  },
+  "model": "{水|みず}‿は {120円|ひゃくにじゅうえん}‿です。お{茶|ちゃ}‿は {150円|ひゃくごじゅうえん}‿です。ペン‿は {200円|にひゃくえん}‿です。{本|ほん}‿は {1,400円|せんよんひゃくえん}‿です。かばん‿は {3,000円|さんぜんえん}‿です。"
+ },
+ "test": [
+  {
+   "prompt": "すみません、これ‿は ___ですか。",
+   "answer": "いくら‿",
+   "cue": {
+    "en": "{400円|よんひゃくえん}です。",
+    "ja": "400円です。",
+    "ms": "{400円|よんひゃくえん}です。"
+   }
+  },
+  {
+   "prompt": "{水|みず}‿___ ください。",
+   "answer": "を"
+  },
+  {
+   "prompt": "カード‿___ お{願|ねが}いします。",
+   "answer": "で"
+  },
+  {
+   "prompt": "{全部|ぜんぶ}‿___ {2,000円|にせんえん}‿です。",
+   "answer": "で"
+  },
+  {
+   "prompt": "{娘|むすめ}‿は {10|じゅう}___です。",
+   "answer": "{歳|さい}‿",
+   "cue": {
+    "en": "Her age",
+    "ja": "年齢",
+    "ms": "Umurnya"
+   }
+  },
+  {
+   "prompt": "お{子|こ}さん‿は ___ですか。",
+   "answer": "{何歳|なんさい}‿",
+   "cue": {
+    "en": "{7歳|ななさい}です。",
+    "ja": "7歳です。",
+    "ms": "{7歳|ななさい}です。"
+   }
+  },
+  {
+   "prompt": "はい、___です。{400円|よんひゃくえん}‿です。",
+   "answer": "おつり‿",
+   "cue": {
+    "en": "You paid too much.",
+    "ja": "多くはらいました。",
+    "ms": "Anda membayar lebih."
+   }
+  },
+  {
+   "prompt": "この かばん‿は {50,000円|ごまんえん}‿です。とても ___です。",
+   "answer": "{高|たか}い‿"
+  }
+ ],
+ "culture": {
+  "en": "Shops in Japan often have a small tray by the till: put your money there, not in the assistant's hand. Prices usually show the total with tax. Tips are not given.",
+  "ja": "日本の店ではレジに小さいトレーがあり、お金はそこに置きます。値段はふつう税込みで書いてあります。チップはありません。",
+  "ms": "Kedai di Jepun sering menyediakan dulang kecil di kaunter: letakkan wang di situ, bukan di tangan pekerja. Harga biasanya sudah termasuk cukai. Tip tidak diberikan."
+ }
+}

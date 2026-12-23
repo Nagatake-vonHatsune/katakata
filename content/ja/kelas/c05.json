@@ -1,0 +1,1241 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c05",
+  "chapter": 5,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "おいしい‿ですね",
+    "ja": "食べ物と、物の様子",
+    "ms": "Makanan dan rupa benda"
+  },
+  "can": {
+    "en": "Order food and drink, say what it is like, and give a reason.",
+    "ja": "食べ物や飲み物を注文し、味や様子を言い、理由も言うことができます。",
+    "ms": "Memesan makanan dan minuman, menyatakan rasanya, dan memberi sebab."
+  },
+  "cards": [
+    {
+      "id": "ja-c05-001",
+      "text": "な",
+      "pos": "particle",
+      "meaning": {
+        "en": "(joins a describing word to a noun)",
+        "ja": "「きれい」などと名前をつなぎます",
+        "ms": "(menyambung kata sifat dengan kata nama)"
+      },
+      "note": {
+        "en": "Only な words need it. い words stand straight before the noun: {大|おお}きい {店|みせ}.",
+        "ja": "「きれい」「静か」などに付けます。「大きい」には付けません。",
+        "ms": "Hanya untuk perkataan な. Perkataan い terus diikuti kata nama: {大|おお}きい {店|みせ}."
+      }
+    },
+    {
+      "id": "ja-c05-002",
+      "text": "{大|おお}きい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "big",
+        "ja": "サイズが上のほうであるようす",
+        "ms": "besar"
+      },
+      "near": [
+        "{小|ちい}さい"
+      ]
+    },
+    {
+      "id": "ja-c05-003",
+      "text": "{小|ちい}さい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "small",
+        "ja": "サイズが下のほうであるようす",
+        "ms": "kecil"
+      },
+      "near": [
+        "{大|おお}きい"
+      ]
+    },
+    {
+      "id": "ja-c05-004",
+      "text": "{新|あたら}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "new, fresh",
+        "ja": "できてから長くないようす",
+        "ms": "baharu, segar"
+      },
+      "near": [
+        "{古|ふる}い"
+      ]
+    },
+    {
+      "id": "ja-c05-005",
+      "text": "{古|ふる}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "old (of things)",
+        "ja": "できてから長いようす",
+        "ms": "lama (benda)"
+      },
+      "note": {
+        "en": "For things only. Never for people.",
+        "ja": "物に使います。人には使いません。",
+        "ms": "Untuk benda sahaja, bukan untuk orang."
+      },
+      "near": [
+        "{新|あたら}しい"
+      ]
+    },
+    {
+      "id": "ja-c05-006",
+      "text": "おいしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "delicious, tasty",
+        "ja": "食べて「いい味だ」と思うようす",
+        "ms": "sedap"
+      }
+    },
+    {
+      "id": "ja-c05-007",
+      "text": "{辛|から}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "spicy, hot",
+        "ja": "とうがらしのような味",
+        "ms": "pedas"
+      },
+      "near": [
+        "{甘|あま}い"
+      ]
+    },
+    {
+      "id": "ja-c05-008",
+      "text": "{甘|あま}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sweet",
+        "ja": "さとうのような味",
+        "ms": "manis"
+      },
+      "near": [
+        "{辛|から}い"
+      ]
+    },
+    {
+      "id": "ja-c05-009",
+      "text": "{熱|あつ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hot (to touch)",
+        "ja": "湯やお茶の温度が高いようす",
+        "ms": "panas (apabila disentuh)"
+      },
+      "note": {
+        "en": "For things you touch or eat. For hot weather the kanji is {暑|あつ}い.",
+        "ja": "物に使います。天気は「暑い」です。",
+        "ms": "Untuk benda yang disentuh atau dimakan. Untuk cuaca, {暑|あつ}い."
+      },
+      "near": [
+        "{冷|つめ}たい"
+      ]
+    },
+    {
+      "id": "ja-c05-010",
+      "text": "{冷|つめ}たい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cold (to touch)",
+        "ja": "氷や冷蔵庫の水のようす",
+        "ms": "sejuk (apabila disentuh)"
+      },
+      "note": {
+        "en": "For things. For cold weather, {寒|さむ}い.",
+        "ja": "物に使います。天気は「寒い」です。",
+        "ms": "Untuk benda. Untuk cuaca sejuk, {寒|さむ}い."
+      },
+      "near": [
+        "{熱|あつ}い"
+      ]
+    },
+    {
+      "id": "ja-c05-011",
+      "text": "いい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "good",
+        "ja": "悪くないようす",
+        "ms": "baik, bagus"
+      },
+      "note": {
+        "en": "It changes to よ: よくない.",
+        "ja": "否定は「よくない」です。",
+        "ms": "Ia berubah menjadi よ: よくない."
+      }
+    },
+    {
+      "id": "ja-c05-012",
+      "text": "{忙|いそが}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "busy",
+        "ja": "することが多いようす",
+        "ms": "sibuk"
+      }
+    },
+    {
+      "id": "ja-c05-013",
+      "text": "{静|しず}か",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "quiet",
+        "ja": "音がないようす",
+        "ms": "senyap, tenang"
+      },
+      "near": [
+        "にぎやか"
+      ]
+    },
+    {
+      "id": "ja-c05-014",
+      "text": "にぎやか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "lively, busy (of a place)",
+        "ja": "人が多くて楽しいようす",
+        "ms": "meriah, riuh"
+      },
+      "near": [
+        "{静|しず}か"
+      ]
+    },
+    {
+      "id": "ja-c05-015",
+      "text": "きれい",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "clean; beautiful",
+        "ja": "よごれていない。また、美しい",
+        "ms": "bersih; cantik"
+      },
+      "note": {
+        "en": "It ends in い but is a な word: きれいな {店|みせ}, きれいじゃありません.",
+        "ja": "「い」で終わりますが、「な」を使います：きれいな店。",
+        "ms": "Berakhir dengan い tetapi perkataan な: きれいな {店|みせ}."
+      },
+      "near": [
+        "{静|しず}か"
+      ]
+    },
+    {
+      "id": "ja-c05-016",
+      "text": "{大好|だいす}き",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "liked very much",
+        "ja": "とても好き",
+        "ms": "sangat suka"
+      }
+    },
+    {
+      "id": "ja-c05-017",
+      "text": "きらい",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "disliked",
+        "ja": "好きではないようす",
+        "ms": "tidak suka"
+      },
+      "note": {
+        "en": "It is strong. あまり {好|す}きじゃありません is softer.",
+        "ja": "強い言い方です。「あまり好きじゃありません」がやわらかいです。",
+        "ms": "Agak keras. あまり {好|す}きじゃありません lebih lembut."
+      }
+    },
+    {
+      "id": "ja-c05-018",
+      "text": "あまり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "not very (with a negative)",
+        "ja": "「少しだけ」の意味で、「ない」と使います",
+        "ms": "tidak berapa (dengan ayat nafi)"
+      },
+      "note": {
+        "en": "It needs a negative after it: あまり {辛|から}くないです.",
+        "ja": "あとは必ず否定です：あまり辛くないです。",
+        "ms": "Mesti diikuti bentuk nafi: あまり {辛|から}くないです."
+      }
+    },
+    {
+      "id": "ja-c05-019",
+      "text": "でも",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "but",
+        "ja": "前とちがうことを言うときのことば",
+        "ms": "tetapi"
+      },
+      "note": {
+        "en": "It starts a new sentence. To join two halves, use が.",
+        "ja": "新しい文のはじめに使います。",
+        "ms": "Untuk memulakan ayat baharu."
+      }
+    },
+    {
+      "id": "ja-c05-020",
+      "text": "だから",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "so, that's why",
+        "ja": "前の文が理由のときのことば",
+        "ms": "jadi, sebab itu"
+      }
+    },
+    {
+      "id": "ja-c05-021",
+      "text": "どうして",
+      "pos": "question word",
+      "meaning": {
+        "en": "why",
+        "ja": "理由を聞くことば",
+        "ms": "kenapa"
+      }
+    },
+    {
+      "id": "ja-c05-022",
+      "text": "{肉|にく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "meat",
+        "ja": "牛やぶたなどの食べる所",
+        "ms": "daging"
+      }
+    },
+    {
+      "id": "ja-c05-023",
+      "text": "{鶏肉|とりにく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chicken (meat)",
+        "ja": "にわとりの肉",
+        "ms": "daging ayam"
+      }
+    },
+    {
+      "id": "ja-c05-024",
+      "text": "{魚|さかな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fish",
+        "ja": "海や川にいる生き物",
+        "ms": "ikan"
+      }
+    },
+    {
+      "id": "ja-c05-025",
+      "text": "{卵|たまご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "egg",
+        "ja": "にわとりが生む丸い食べ物",
+        "ms": "telur"
+      }
+    },
+    {
+      "id": "ja-c05-026",
+      "text": "{野菜|やさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vegetables",
+        "ja": "にんじんやキャベツなど",
+        "ms": "sayur"
+      }
+    },
+    {
+      "id": "ja-c05-027",
+      "text": "{果物|くだもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fruit",
+        "ja": "りんごやバナナなど",
+        "ms": "buah-buahan"
+      }
+    },
+    {
+      "id": "ja-c05-028",
+      "text": "ご{飯|はん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice (cooked); a meal",
+        "ja": "米をたいた食べ物",
+        "ms": "nasi; makanan"
+      }
+    },
+    {
+      "id": "ja-c05-029",
+      "text": "ラーメン",
+      "pos": "noun",
+      "meaning": {
+        "en": "ramen (noodle soup)",
+        "ja": "スープに入った中国風のめん",
+        "ms": "ramen (mi sup)"
+      }
+    },
+    {
+      "id": "ja-c05-030",
+      "text": "カレー",
+      "pos": "noun",
+      "meaning": {
+        "en": "curry",
+        "ja": "スパイスの入った辛い料理",
+        "ms": "kari"
+      }
+    },
+    {
+      "id": "ja-c05-031",
+      "text": "パン",
+      "pos": "noun",
+      "meaning": {
+        "en": "bread",
+        "ja": "小麦で作る、朝によく食べる物",
+        "ms": "roti"
+      }
+    },
+    {
+      "id": "ja-c05-032",
+      "text": "スープ",
+      "pos": "noun",
+      "meaning": {
+        "en": "soup",
+        "ja": "温かい飲む料理",
+        "ms": "sup"
+      }
+    },
+    {
+      "id": "ja-c05-033",
+      "text": "デザート",
+      "pos": "noun",
+      "meaning": {
+        "en": "dessert",
+        "ja": "食事のあとの甘い物",
+        "ms": "pencuci mulut"
+      }
+    },
+    {
+      "id": "ja-c05-034",
+      "text": "ジュース",
+      "pos": "noun",
+      "meaning": {
+        "en": "juice",
+        "ja": "果物の甘い飲み物",
+        "ms": "jus"
+      }
+    },
+    {
+      "id": "ja-c05-035",
+      "text": "{牛乳|ぎゅうにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "milk",
+        "ja": "牛からとる白い飲み物",
+        "ms": "susu"
+      }
+    },
+    {
+      "id": "ja-c05-036",
+      "text": "{氷|こおり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ice",
+        "ja": "水が冷えてかたくなった物",
+        "ms": "ais"
+      }
+    },
+    {
+      "id": "ja-c05-037",
+      "text": "{砂糖|さとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sugar",
+        "ja": "白くて甘い粉",
+        "ms": "gula"
+      }
+    },
+    {
+      "id": "ja-c05-038",
+      "text": "{塩|しお}",
+      "pos": "noun",
+      "meaning": {
+        "en": "salt",
+        "ja": "白くてしょっぱい粉",
+        "ms": "garam"
+      }
+    },
+    {
+      "id": "ja-c05-039",
+      "text": "メニュー",
+      "pos": "noun",
+      "meaning": {
+        "en": "menu",
+        "ja": "店の料理の名前が書いてある物",
+        "ms": "menu"
+      }
+    },
+    {
+      "id": "ja-c05-040",
+      "text": "レストラン",
+      "pos": "noun",
+      "meaning": {
+        "en": "restaurant",
+        "ja": "食事をする店",
+        "ms": "restoran"
+      }
+    },
+    {
+      "id": "ja-c05-041",
+      "text": "お{会計|かいけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the bill",
+        "ja": "食事のあとではらうお金",
+        "ms": "bil (di restoran)"
+      }
+    },
+    {
+      "id": "ja-c05-042",
+      "text": "{席|せき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seat, table (in a restaurant)",
+        "ja": "すわる所",
+        "ms": "tempat duduk, meja (di restoran)"
+      }
+    },
+    {
+      "id": "ja-c05-043",
+      "text": "{色|いろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "colour",
+        "ja": "赤や青など",
+        "ms": "warna"
+      }
+    },
+    {
+      "id": "ja-c05-044",
+      "text": "{赤|あか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "red",
+        "ja": "りんごの色",
+        "ms": "merah"
+      }
+    },
+    {
+      "id": "ja-c05-045",
+      "text": "{青|あお}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "blue",
+        "ja": "空の色",
+        "ms": "biru"
+      }
+    },
+    {
+      "id": "ja-c05-046",
+      "text": "{白|しろ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "white",
+        "ja": "雪の色",
+        "ms": "putih"
+      },
+      "near": [
+        "{黒|くろ}い"
+      ]
+    },
+    {
+      "id": "ja-c05-047",
+      "text": "{黒|くろ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "black",
+        "ja": "夜の色",
+        "ms": "hitam"
+      },
+      "near": [
+        "{白|しろ}い"
+      ]
+    },
+    {
+      "id": "ja-c05-048",
+      "text": "どんな",
+      "pos": "determiner",
+      "meaning": {
+        "en": "what kind of",
+        "ja": "ようすや種類を聞くことば",
+        "ms": "yang bagaimana, jenis apa"
+      }
+    },
+    {
+      "id": "ja-c05-049",
+      "text": "{何|なに}か",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "something",
+        "ja": "はっきり決まっていない物",
+        "ms": "sesuatu"
+      }
+    },
+    {
+      "id": "ja-c05-050",
+      "text": "{食|た}べ{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food",
+        "ja": "食べる物",
+        "ms": "makanan"
+      },
+      "near": [
+        "{飲|の}み{物|もの}"
+      ]
+    },
+    {
+      "id": "ja-c05-051",
+      "text": "{飲|の}み{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drink",
+        "ja": "飲む物",
+        "ms": "minuman"
+      },
+      "near": [
+        "{食|た}べ{物|もの}"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c05-f01",
+      "pattern": "___は ___いです。",
+      "sentences": [
+        {
+          "text": "この ラーメン‿は おいしい‿です。",
+          "meaning": {
+            "en": "This ramen is delicious.",
+            "ja": "食べた物の味をほめます",
+            "ms": "Ramen ini sedap."
+          }
+        },
+        {
+          "text": "スープ‿は とても {熱|あつ}い‿です。",
+          "meaning": {
+            "en": "The soup is very hot.",
+            "ja": "気をつけてほしい料理について言います",
+            "ms": "Sup ini sangat panas."
+          }
+        },
+        {
+          "text": "この カレー‿は {少|すこ}し {辛|から}い‿です。",
+          "meaning": {
+            "en": "This curry is a little spicy.",
+            "ja": "とうがらしの味がちょっとします",
+            "ms": "Kari ini pedas sedikit."
+          }
+        },
+        {
+          "text": "デザート‿は {甘|あま}い‿ですか。",
+          "meaning": {
+            "en": "Is the dessert sweet?",
+            "ja": "食事のあとの物の味を聞きます",
+            "ms": "Adakah pencuci mulut itu manis?"
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {忙|いそが}しい‿です。{昼|ひる}ごはん‿は パン‿です。",
+          "meaning": {
+            "en": "I'm busy today. Lunch is bread.",
+            "ja": "時間がないので、かんたんに食べます",
+            "ms": "Hari ini saya sibuk. Makan tengah hari cuma roti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f02",
+      "pattern": "___い ___ / ___な ___",
+      "sentences": [
+        {
+          "text": "{大|おお}きい {魚|さかな}‿ですね。",
+          "meaning": {
+            "en": "That's a big fish, isn't it?",
+            "ja": "店で魚を見て、びっくりします",
+            "ms": "Besarnya ikan itu."
+          }
+        },
+        {
+          "text": "{冷|つめ}たい {水|みず}‿を ください。",
+          "meaning": {
+            "en": "Cold water, please.",
+            "ja": "氷の入った飲み物を頼みます",
+            "ms": "Tolong beri air sejuk."
+          }
+        },
+        {
+          "text": "{静|しず}か‿な レストラン‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "I like quiet restaurants.",
+            "ja": "音がない店がいいと思います",
+            "ms": "Saya suka restoran yang tenang."
+          }
+        },
+        {
+          "text": "きれい‿な {店|みせ}‿ですね。",
+          "meaning": {
+            "en": "It's a beautiful shop, isn't it?",
+            "ja": "新しくて美しい店をほめます",
+            "ms": "Cantiknya kedai ini."
+          }
+        },
+        {
+          "text": "{辛|から}い {食|た}べ{物|もの}‿が {大好|だいす}き‿です。",
+          "meaning": {
+            "en": "I love spicy food.",
+            "ja": "とうがらしの味がとても好きです",
+            "ms": "Saya sangat suka makanan pedas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f03",
+      "pattern": "___くないです。/ ___じゃありません。",
+      "sentences": [
+        {
+          "text": "この スープ‿は {辛|から}くない‿です。",
+          "meaning": {
+            "en": "This soup isn't spicy.",
+            "ja": "辛い物がきらいな人に教えます",
+            "ms": "Sup ini tidak pedas."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は {高|たか}くない‿です。",
+          "meaning": {
+            "en": "This restaurant isn't expensive.",
+            "ja": "値段について友だちに教えます",
+            "ms": "Restoran ini tidak mahal."
+          }
+        },
+        {
+          "text": "あまり {甘|あま}くない‿です。",
+          "meaning": {
+            "en": "It isn't very sweet.",
+            "ja": "砂糖が少ないデザートについて言います",
+            "ms": "Tidak berapa manis."
+          }
+        },
+        {
+          "text": "レストラン‿は {静|しず}か‿じゃありません。",
+          "meaning": {
+            "en": "The restaurant isn't quiet.",
+            "ja": "人が多くて、音が大きい店です",
+            "ms": "Restoran itu tidak senyap."
+          }
+        },
+        {
+          "text": "{肉|にく}‿は あまり {好|す}き‿じゃありません。",
+          "meaning": {
+            "en": "I don't like meat very much.",
+            "ja": "食べない理由をやわらかく言います",
+            "ms": "Saya tidak berapa suka daging."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f04",
+      "pattern": "___と ___を お{願|ねが}いします。",
+      "sentences": [
+        {
+          "text": "すみません、メニュー‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "Excuse me, the menu, please.",
+            "ja": "店に入って、料理の名前を見たいです",
+            "ms": "Maaf, tolong beri menu."
+          }
+        },
+        {
+          "text": "カレー‿と ご{飯|はん}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "Curry and rice, please.",
+            "ja": "辛い料理と白い食べ物を注文します",
+            "ms": "Tolong beri kari dan nasi."
+          }
+        },
+        {
+          "text": "わたし‿は {魚|さかな}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "The fish for me, please.",
+            "ja": "肉ではない料理を注文します",
+            "ms": "Untuk saya, ikan ya."
+          }
+        },
+        {
+          "text": "{氷|こおり}‿と {砂糖|さとう}‿は いい‿です。",
+          "meaning": {
+            "en": "No ice or sugar, thank you.",
+            "ja": "飲み物に入れなくてもいい物を言います",
+            "ms": "Tak perlu ais dan gula, terima kasih."
+          }
+        },
+        {
+          "text": "すみません、お{会計|かいけい}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "Excuse me, the bill, please.",
+            "ja": "食事が終わって、お金をはらいます",
+            "ms": "Maaf, tolong kira."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f05",
+      "pattern": "___から、___。",
+      "sentences": [
+        {
+          "text": "{辛|から}い‿ですから、{水|みず}‿を ください。",
+          "meaning": {
+            "en": "It's spicy, so water, please.",
+            "ja": "理由を言って、飲み物を頼みます",
+            "ms": "Makanan ini pedas, jadi tolong beri air."
+          }
+        },
+        {
+          "text": "{忙|いそが}しい‿ですから、パン‿を {食|た}べます。",
+          "meaning": {
+            "en": "I'm busy, so I eat bread.",
+            "ja": "時間がない理由と、食べる物を言います",
+            "ms": "Saya sibuk, jadi saya makan roti."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿が {好|す}き‿ですから、{日本|にほん}‿の レストラン‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I like fish, so I go to Japanese restaurants.",
+            "ja": "海の食べ物が好きで、店を選びます",
+            "ms": "Saya suka ikan, jadi saya pergi ke restoran Jepun."
+          }
+        },
+        {
+          "text": "どうして {食|た}べません‿か。{熱|あつ}い‿ですから。",
+          "meaning": {
+            "en": "Why aren't you eating? Because it's hot.",
+            "ja": "待っている理由を聞いて、答えます",
+            "ms": "Kenapa tidak makan? Sebab panas."
+          }
+        },
+        {
+          "text": "{安|やす}い‿ですから、いつも この {店|みせ}‿で {食|た}べます。",
+          "meaning": {
+            "en": "It's cheap, so I always eat here.",
+            "ja": "毎日同じ店に行く理由を言います",
+            "ms": "Murah, jadi saya selalu makan di sini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f06",
+      "pattern": "___ですが、___。/ でも、___。",
+      "sentences": [
+        {
+          "text": "この {店|みせ}‿は {高|たか}い‿ですが、おいしい‿です。",
+          "meaning": {
+            "en": "This place is expensive, but the food is good.",
+            "ja": "値段と味について言います",
+            "ms": "Kedai ini mahal, tetapi sedap."
+          }
+        },
+        {
+          "text": "{果物|くだもの}‿は {好|す}き‿ですが、{野菜|やさい}‿は {好|す}き‿じゃありません。",
+          "meaning": {
+            "en": "I like fruit, but I don't like vegetables.",
+            "ja": "好きな物ときらいな物を言います",
+            "ms": "Saya suka buah, tetapi tidak suka sayur."
+          }
+        },
+        {
+          "text": "レストラン‿は {小|ちい}さい‿です。でも、きれい‿です。",
+          "meaning": {
+            "en": "The restaurant is small. But it's clean.",
+            "ja": "店のサイズとようすを言います",
+            "ms": "Restoran itu kecil. Tetapi bersih."
+          }
+        },
+        {
+          "text": "カレー‿は {辛|から}い‿ですが、{大好|だいす}き‿です。",
+          "meaning": {
+            "en": "Curry is spicy, but I love it.",
+            "ja": "とうがらしの味でも食べたいです",
+            "ms": "Kari pedas, tetapi saya sangat suka."
+          }
+        },
+        {
+          "text": "{古|ふる}い {店|みせ}‿です。でも、いつも にぎやか‿です。",
+          "meaning": {
+            "en": "It's an old shop. But it's always lively.",
+            "ja": "長く続いている、人が多い店です",
+            "ms": "Kedai itu lama. Tetapi sentiasa meriah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f07",
+      "pattern": "どんな ___が {好|す}きですか。",
+      "sentences": [
+        {
+          "text": "どんな {食|た}べ{物|もの}‿が {好|す}き‿ですか。",
+          "meaning": {
+            "en": "What kind of food do you like?",
+            "ja": "相手の好きな料理を聞きます",
+            "ms": "Makanan jenis apa yang anda suka?"
+          }
+        },
+        {
+          "text": "どんな {店|みせ}‿ですか。{静|しず}か‿な {店|みせ}‿です。",
+          "meaning": {
+            "en": "What's the place like? It's quiet.",
+            "ja": "友だちが行く店のようすを聞きます",
+            "ms": "Kedai itu bagaimana? Tenang."
+          }
+        },
+        {
+          "text": "{何|なに}か {冷|つめ}たい {飲|の}み{物|もの}‿を ください。",
+          "meaning": {
+            "en": "Something cold to drink, please.",
+            "ja": "種類は決まっていませんが、飲みたいです",
+            "ms": "Tolong beri minuman sejuk."
+          }
+        },
+        {
+          "text": "{何|なに}か {食|た}べません‿か。",
+          "meaning": {
+            "en": "Would you like something to eat?",
+            "ja": "おなかがすいている人をさそいます",
+            "ms": "Mahu makan apa-apa?"
+          }
+        },
+        {
+          "text": "どんな {色|いろ}‿が {好|す}き‿ですか。{赤|あか}い {色|いろ}‿です。",
+          "meaning": {
+            "en": "What colour do you like? Red.",
+            "ja": "りんごの色が好きだと答えます",
+            "ms": "Warna apa yang anda suka? Merah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c05-f08",
+      "pattern": "___が いいです。",
+      "sentences": [
+        {
+          "text": "わたし‿は {鶏肉|とりにく}‿が いい‿です。",
+          "meaning": {
+            "en": "I'd like the chicken.",
+            "ja": "メニューを見て、にわとりの料理を選びます",
+            "ms": "Saya mahu ayam."
+          }
+        },
+        {
+          "text": "{飲|の}み{物|もの}‿は {何|なに}‿が いい‿ですか。",
+          "meaning": {
+            "en": "What would you like to drink?",
+            "ja": "店員がお客さんに聞きます",
+            "ms": "Anda mahu minum apa?"
+          }
+        },
+        {
+          "text": "{白|しろ}い ご{飯|はん}‿が いい‿です。",
+          "meaning": {
+            "en": "I'd like plain rice.",
+            "ja": "パンではなく、米の食べ物を選びます",
+            "ms": "Saya mahu nasi putih."
+          }
+        },
+        {
+          "text": "この {席|せき}‿が いい‿です。{静|しず}か‿ですから。",
+          "meaning": {
+            "en": "I'd like this table, because it's quiet.",
+            "ja": "すわる所を選んで、理由を言います",
+            "ms": "Saya mahu meja ini, sebab tenang."
+          }
+        },
+        {
+          "text": "{牛乳|ぎゅうにゅう}‿は いい‿です。お{茶|ちゃ}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "No milk, thank you. Tea, please.",
+            "ja": "白い飲み物をことわって、ほかの物を頼みます",
+            "ms": "Tak perlu susu, terima kasih. Teh ya."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Dinner at a small Japanese restaurant",
+      "ja": "小さい日本料理の店で晩ごはん",
+      "ms": "Makan malam di restoran Jepun yang kecil"
+    },
+    "lines": [
+      {
+        "id": "ja-c05-s01",
+        "speaker": "{佐藤|さとう}",
+        "text": "きれい‿な {店|みせ}‿ですね。ファラさん、どんな {食|た}べ{物|もの}‿が {好|す}き‿ですか。",
+        "meaning": {
+          "en": "It's a lovely place. Farah-san, what kind of food do you like?",
+          "ms": "Cantiknya kedai ini. Farah-san suka makanan jenis apa?"
+        }
+      },
+      {
+        "id": "ja-c05-s02",
+        "speaker": "ファラ",
+        "text": "{魚|さかな}‿が {大好|だいす}き‿です。{肉|にく}‿は あまり {食|た}べません。",
+        "meaning": {
+          "en": "I love fish. I don't eat much meat.",
+          "ms": "Saya sangat suka ikan. Daging jarang saya makan."
+        },
+        "wrong": [
+          {
+            "text": "{魚|さかな}‿は きれい‿です。お{会計|かいけい}‿を お{願|ねが}いします。",
+            "why": {
+              "en": "They have not eaten yet, so it is too early for the bill.",
+              "ja": "まだ食べていないので、お会計は早いです。",
+              "ms": "Mereka belum makan, jadi terlalu awal untuk meminta bil."
+            }
+          },
+          {
+            "text": "わたし‿は {静|しず}か‿な {食|た}べ{物|もの}‿です。",
+            "why": {
+              "en": "That says “I am a quiet food”.",
+              "ja": "「わたしは食べ物だ」という意味になります。",
+              "ms": "Itu bermaksud “Saya makanan yang senyap”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s03",
+        "speaker": "{佐藤|さとう}",
+        "text": "そうです‿か。この {店|みせ}‿は {魚|さかな}‿が とても おいしい‿です。",
+        "meaning": {
+          "en": "I see. The fish here is very good.",
+          "ms": "Begitu. Ikan di sini sangat sedap."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。じゃあ、{肉|にく}‿が いい‿ですね。",
+            "why": {
+              "en": "She has just said she does not eat much meat.",
+              "ja": "肉はあまり食べないと言ったばかりです。",
+              "ms": "Dia baru sahaja berkata dia jarang makan daging."
+            }
+          },
+          {
+            "text": "そうです‿か。どうして {魚|さかな}‿を {話|はな}します‿か。",
+            "why": {
+              "en": "{話|はな}します is for speaking a language.",
+              "ja": "「話します」はことばを使うことです。魚には使いません。",
+              "ms": "{話|はな}します untuk bertutur bahasa, bukan untuk ikan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s04",
+        "speaker": "ファラ",
+        "text": "いい‿ですね。この スープ‿は {辛|から}い‿ですか。",
+        "meaning": {
+          "en": "Great. Is this soup spicy?",
+          "ms": "Bagus. Sup ini pedas tak?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。この スープ‿は {忙|いそが}しい‿ですか。",
+            "why": {
+              "en": "{忙|いそが}しい is for people with a lot to do.",
+              "ja": "「忙しい」は人や仕事のようすです。",
+              "ms": "{忙|いそが}しい untuk orang yang banyak kerja."
+            }
+          },
+          {
+            "text": "いい‿ですね。この スープ‿は {何時|なんじ}‿ですか。",
+            "why": {
+              "en": "{何時|なんじ} asks for a clock time.",
+              "ja": "「何時」は時計の時間を聞きます。",
+              "ms": "{何時|なんじ} bertanya waktu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s05",
+        "speaker": "{佐藤|さとう}",
+        "text": "いいえ、{辛|から}くない‿です。でも、とても {熱|あつ}い‿です。",
+        "meaning": {
+          "en": "No, it isn't spicy. But it's very hot.",
+          "ms": "Tidak, tidak pedas. Tetapi sangat panas."
+        },
+        "wrong": [
+          {
+            "text": "いいえ、{辛|から}い‿です。でも、とても {熱|あつ}い‿です。",
+            "why": {
+              "en": "“No” and “it is spicy” do not go together.",
+              "ja": "「いいえ」と「辛い」は合いません。",
+              "ms": "“Tidak” dan “pedas” tidak sepadan."
+            }
+          },
+          {
+            "text": "はい、{静|しず}か‿です。でも、とても {熱|あつ}い‿です。",
+            "why": {
+              "en": "A soup cannot be quiet.",
+              "ja": "スープに「静か」は使いません。",
+              "ms": "Sup tidak boleh “senyap”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s06",
+        "speaker": "ファラ",
+        "text": "じゃあ、{魚|さかな}‿と スープ‿を お{願|ねが}いします。{飲|の}み{物|もの}‿は {冷|つめ}たい お{茶|ちゃ}‿が いい‿です。",
+        "meaning": {
+          "en": "Then the fish and the soup, please. And cold tea to drink.",
+          "ms": "Kalau begitu, ikan dan sup ya. Minuman, teh sejuk."
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、{魚|さかな}‿と スープ‿を {帰|かえ}ります。",
+            "why": {
+              "en": "を {帰|かえ}ります has no sense: {帰|かえ}ります is “go home”.",
+              "ja": "「帰ります」は「うちにもどる」です。注文には使いません。",
+              "ms": "{帰|かえ}ります bermaksud “balik”, bukan untuk memesan."
+            }
+          },
+          {
+            "text": "じゃあ、{魚|さかな}‿と スープ‿は いい‿です。{冷|つめ}たい お{茶|ちゃ}‿も いい‿です。",
+            "why": {
+              "en": "は いいです means “no, thank you”.",
+              "ja": "「〜はいいです」は「いりません」の意味になります。",
+              "ms": "は いいです bermaksud “tak perlu”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s07",
+        "speaker": "{佐藤|さとう}",
+        "text": "わたし‿も {魚|さかな}‿が いい‿です。すみません、お{願|ねが}いします。",
+        "meaning": {
+          "en": "I'd like the fish too. Excuse me! We're ready to order.",
+          "ms": "Saya juga mahu ikan. Maaf, kami mahu pesan."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿も {魚|さかな}‿です。すみません、ようこそ。",
+            "why": {
+              "en": "The staff say “welcome”, not the guests.",
+              "ja": "「ようこそ」は店の人が言います。",
+              "ms": "Pekerja yang berkata “selamat datang”, bukan pelanggan."
+            }
+          },
+          {
+            "text": "わたし‿も {魚|さかな}‿が きらい‿です。すみません。",
+            "why": {
+              "en": "も needs the same feeling. Farah loves fish.",
+              "ja": "「も」は同じ気持ちのときに使います。ファラさんは魚が大好きです。",
+              "ms": "も memerlukan perasaan yang sama. Farah sangat suka ikan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c05-s08",
+        "speaker": "ファラ",
+        "text": "おいしい‿ですね。この {店|みせ}‿が {大好|だいす}き‿です。",
+        "meaning": {
+          "en": "It's delicious. I love this place.",
+          "ms": "Sedapnya. Saya sangat suka kedai ini."
+        },
+        "wrong": [
+          {
+            "text": "おいしくない‿ですね。この {店|みせ}‿が {大好|だいす}き‿です。",
+            "why": {
+              "en": "“It isn't good” does not fit “I love this place”.",
+              "ja": "「おいしくない」と「大好き」は合いません。",
+              "ms": "“Tidak sedap” tidak sepadan dengan “sangat suka”."
+            }
+          },
+          {
+            "text": "おいしい‿ですね。この {店|みせ}‿は きらい‿です。",
+            "why": {
+              "en": "“きらい” means she dislikes it, which does not fit “delicious”.",
+              "ja": "「きらい」は好きではない意味なので、「おいしい」と合いません。",
+              "ms": "“きらい” bermaksud dia tidak suka, tidak sepadan dengan “sedap”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c05-001",
+      "ja-c05-002",
+      "ja-c05-003",
+      "ja-c05-004",
+      "ja-c05-006",
+      "ja-c05-007",
+      "ja-c05-008",
+      "ja-c05-009",
+      "ja-c05-010",
+      "ja-c05-011",
+      "ja-c05-012",
+      "ja-c05-013",
+      "ja-c05-015",
+      "ja-c05-016",
+      "ja-c05-018",
+      "ja-c05-019",
+      "ja-c05-020",
+      "ja-c05-023",
+      "ja-c05-024",
+      "ja-c05-026",
+      "ja-c05-028",
+      "ja-c05-029",
+      "ja-c05-039",
+      "ja-c05-040",
+      "ja-c05-044",
+      "ja-c05-048",
+      "ja-c05-049",
+      "ja-c05-050",
+      "ja-c05-051"
+    ],
+    "patterns": [
+      "ja-c05-f01",
+      "ja-c05-f02",
+      "ja-c05-f03",
+      "ja-c05-f04",
+      "ja-c05-f05",
+      "ja-c05-f06"
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g05",
+ "chapter": 5,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can order a meal and ask what a dish is like.",
+   "ja": "食事を注文し、料理のようすを聞ける。",
+   "ms": "Saya boleh memesan makanan dan bertanya tentang hidangan."
+  },
+  {
+   "en": "I can describe things with い words and な words.",
+   "ja": "い形容詞とな形容詞で物の様子を言える。",
+   "ms": "Saya boleh menerangkan benda dengan perkataan い dan な."
+  },
+  {
+   "en": "I can give a reason and make a contrast.",
+   "ja": "理由と反対のことを言える。",
+   "ms": "Saya boleh memberi sebab dan menyatakan perbezaan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{大|おお}きい {店|みせ}‿です。きれい‿な {店|みせ}‿です。",
+   "patterns": [
+    "f01",
+    "f02"
+   ],
+   "qa": [
+    {
+     "a": "どんな {店|みせ}‿ですか。",
+     "b": "きれい‿な {店|みせ}‿です。"
+    },
+    {
+     "a": "この スープ‿は {辛|から}い‿ですか。",
+     "b": "はい、{少|すこ}し {辛|から}い‿です。"
+    },
+    {
+     "a": "{静|しず}か‿な {席|せき}‿を お{願|ねが}いします。",
+     "b": "はい、どうぞ。"
+    }
+   ],
+   "note": {
+    "en": "«{大|おお}きい» goes straight before the noun; «きれい» needs «な». At the end of a sentence, «きれい‿です».",
+    "ja": "「大きい」はそのまま、「きれい」は「な」を付けて名前の前に置きます。文のさいごは「きれいです」です。",
+    "ms": "«{大|おお}きい» terus sebelum kata nama; «きれい» memerlukan «な». Di hujung ayat, «きれい‿です»."
+   },
+   "watch": {
+    "en": "‹{大|おお}きいな› and ‹きれい{店|みせ}› both turn up. Make two columns on the board and let learners sort word cards.",
+    "ja": "‹大きいな›、‹きれい店›がよく出ます。黒板に二つの列を作り、カードを分けさせます。",
+    "ms": "‹{大|おお}きいな› dan ‹きれい{店|みせ}› sering berlaku. Buat dua lajur di papan dan minta pelajar mengasingkan kad."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{辛|から}くない‿です。{静|しず}か‿じゃありません。",
+   "patterns": [
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "{辛|から}い‿ですか。",
+     "b": "いいえ、{辛|から}くない‿です。"
+    },
+    {
+     "a": "この {店|みせ}‿は {高|たか}い‿ですか。",
+     "b": "いいえ、あまり {高|たか}くない‿です。"
+    },
+    {
+     "a": "にぎやか‿ですか。",
+     "b": "いいえ、にぎやか‿じゃありません。{静|しず}か‿です。"
+    }
+   ],
+   "note": {
+    "en": "い words change their own ending: «{高|たか}くない‿です». な words take «じゃありません». «いい» becomes «よくない‿です».",
+    "ja": "い形容詞は自分の形が変わります：「高くないです」。な形容詞は「じゃありません」、「いい」は「よくないです」です。",
+    "ms": "Perkataan い mengubah akhirannya sendiri: «{高|たか}くない‿です». Perkataan な menggunakan «じゃありません». «いい» menjadi «よくない‿です»."
+   },
+   "watch": {
+    "en": "‹{高|たか}いじゃありません› is the usual slip. Drill in pairs: one says {高|たか}い, the other answers {高|たか}くない.",
+    "ja": "‹高いじゃありません›がよく出ます。一人が「高い」、もう一人が「高くない」と言う練習をします。",
+    "ms": "‹{高|たか}いじゃありません› kesilapan biasa. Latih berpasangan: seorang menyebut {高|たか}い, seorang lagi {高|たか}くない."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{辛|から}い‿ですから、{水|みず}‿を ください。",
+   "patterns": [
+    "f05",
+    "f06",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "どうして この {店|みせ}‿が {好|す}き‿ですか。",
+     "b": "{安|やす}い‿ですから。"
+    },
+    {
+     "a": "{飲|の}み{物|もの}‿は {何|なに}‿が いい‿ですか。",
+     "b": "{冷|つめ}たい お{茶|ちゃ}‿が いい‿です。"
+    },
+    {
+     "a": "{高|たか}い‿ですか。",
+     "b": "はい、{高|たか}い‿ですが、おいしい‿です。"
+    }
+   ],
+   "note": {
+    "en": "«から» follows the reason, and the reason comes first. «が» between two halves means “but”; a new sentence starts with «でも».",
+    "ja": "「から」は理由のあとに付け、理由を先に言います。文の間の「が」は反対を表し、新しい文は「でも」で始めます。",
+    "ms": "«から» mengikuti sebab, dan sebab disebut dahulu. «が» di antara dua bahagian bermaksud “tetapi”; ayat baharu bermula dengan «でも»."
+   },
+   "watch": {
+    "en": "Malay order gives ‹から {辛|から}いです›. Ask “why?” and let learners answer with one short から sentence.",
+    "ja": "マレー語の順番で‹から辛いです›となりがちです。「どうして」と聞き、短い「〜から」で答えさせます。",
+    "ms": "Susunan bahasa Melayu menghasilkan ‹から {辛|から}いです›. Tanya “kenapa?” dan minta jawapan ringkas dengan から."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "おいしい, おおきい",
+   "lines": [
+    "おいしい‿です。",
+    "{大|おお}きい‿です。"
+   ],
+   "note": {
+    "en": "Hold the last い: おいし-い. The first お of {大|おお}きい is long too.",
+    "ja": "さいごの「い」を伸ばします。「大きい」の「お」も長いです。",
+    "ms": "Tahan い di hujung: おいし-い. Bunyi お pada {大|おお}きい juga panjang."
+   }
+  },
+  {
+   "focus": "つ",
+   "lines": [
+    "{熱|あつ}い‿です。",
+    "{冷|つめ}たい‿です。"
+   ],
+   "note": {
+    "en": "つ is one sound, tsu, as at the end of “cats”. Not su, not chu.",
+    "ja": "「つ」は一つの音です。「す」や「ちゅ」になりやすいです。",
+    "ms": "つ satu bunyi, tsu. Bukan su, bukan chu."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Two colleagues choose lunch in a food court.",
+   "ja": "同僚二人がフードコートで昼ごはんを選びます。",
+   "ms": "Dua rakan sekerja memilih makan tengah hari di medan selera."
+  },
+  "lines": [
+   {
+    "who": "タン",
+    "text": "{鈴木|すずき}さん、[[どんな]] {食|た}べ{物|もの}‿が {好|す}き‿ですか。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "カレー‿が {好|す}き‿です。でも、{辛|から}い カレー‿は [[あまり]] {好|す}き‿じゃありません。"
+   },
+   {
+    "who": "タン",
+    "text": "じゃあ、この {店|みせ}‿は？ {辛|から}[[くない]]‿です。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "いい‿ですね。わたし‿は カレー‿と ご{飯|はん}‿を [[お{願|ねが}いします]]。"
+   },
+   {
+    "who": "タン",
+    "text": "わたし‿は {忙|いそが}しい‿です[[から]]、パン‿を {食|た}べます。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "そうです‿か。[[{飲|の}み{物|もの}]]‿は？"
+   },
+   {
+    "who": "タン",
+    "text": "{冷|つめ}たい お{茶|ちゃ}‿が [[いい]]‿です。"
+   }
+  ],
+  "change": {
+   "en": "Change it: one of them does not eat meat, and they are not in a hurry.",
+   "ja": "条件を変える：一人は肉を食べません。時間はあります。",
+   "ms": "Ubah: seorang tidak makan daging, dan mereka tidak tergesa-gesa."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a guest. Ask what two dishes are like, then order food and a drink.",
+   "ja": "あなたは客。二つの料理のようすを聞いて、食べ物と飲み物を注文する。",
+   "ms": "Anda pelanggan. Tanya tentang dua hidangan, kemudian pesan makanan dan minuman."
+  },
+  "b": {
+   "en": "You are the waiter. Describe the dishes and repeat the order.",
+   "ja": "あなたは店員。料理のようすを言い、注文をくり返す。",
+   "ms": "Anda pelayan. Terangkan hidangan dan ulang pesanan."
+  },
+  "after": {
+   "en": "Say why you chose your dish, with から.",
+   "ja": "「から」で、その料理を選んだ理由を言う。",
+   "ms": "Nyatakan sebab anda memilih hidangan itu dengan から."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write about your favourite place to eat: what it is like, what you eat, the price, and why you like it.",
+   "ja": "好きな店について書く：ようす、食べる物、値段、好きな理由。",
+   "ms": "Tulis tentang kedai kegemaran anda: keadaannya, makanan, harga dan sebab anda suka."
+  },
+  "model": "わたし‿の {好|す}き‿な {店|みせ}‿は {小|ちい}さい レストラン‿です。いつも カレー‿を {食|た}べます。{12|じゅうに}リンギット‿ですから、{高|たか}くない‿です。{少|すこ}し {辛|から}い‿ですが、とても おいしい‿です。"
+ },
+ "test": [
+  {
+   "prompt": "きれい‿___ {店|みせ}‿ですね。",
+   "answer": "な"
+  },
+  {
+   "prompt": "この カレー‿は {辛|から}___です。",
+   "answer": "くない‿",
+   "cue": {
+    "en": "It is mild.",
+    "ja": "辛い味がしません。",
+    "ms": "Rasanya tidak pedas."
+   }
+  },
+  {
+   "prompt": "レストラン‿は {静|しず}か‿___。",
+   "answer": "じゃありません",
+   "cue": {
+    "en": "It is noisy.",
+    "ja": "うるさいです。",
+    "ms": "Tempatnya bising."
+   }
+  },
+  {
+   "prompt": "{辛|から}い‿です___、{水|みず}‿を ください。",
+   "answer": "から"
+  },
+  {
+   "prompt": "{高|たか}い‿です___、おいしい‿です。",
+   "answer": "が"
+  },
+  {
+   "prompt": "___ {食|た}べ{物|もの}‿が {好|す}き‿ですか。",
+   "answer": "どんな",
+   "cue": {
+    "en": "{魚|さかな}が {好|す}きです。",
+    "ja": "魚が 好きです。",
+    "ms": "{魚|さかな}が {好|す}きです。"
+   }
+  },
+  {
+   "prompt": "すみません、___を お{願|ねが}いします。",
+   "answer": "お{会計|かいけい}‿",
+   "cue": {
+    "en": "You have finished your meal.",
+    "ja": "食事が終わりました。",
+    "ms": "Anda sudah selesai makan."
+   }
+  },
+  {
+   "prompt": "{肉|にく}‿は ___ {好|す}き‿じゃありません。",
+   "answer": "あまり"
+  }
+ ],
+ "culture": {
+  "en": "Before eating, people say “itadakimasu”, and after it “gochisousama deshita”. Restaurants bring water and a wet towel for free. If you do not eat pork or drink alcohol, say so when you order; it is a normal thing to ask.",
+  "ja": "食べる前に「いただきます」、食べたあとに「ごちそうさまでした」と言います。水とおしぼりは無料です。豚肉やお酒がだめなときは、注文のときに言えば大丈夫です。",
+  "ms": "Sebelum makan, orang menyebut “itadakimasu”, dan selepasnya “gochisousama deshita”. Restoran memberi air dan tuala basah secara percuma. Jika anda tidak makan daging babi atau minum arak, beritahu ketika memesan; itu perkara biasa."
+ }
+}

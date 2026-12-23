@@ -1,0 +1,1248 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c06",
+  "chapter": 6,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "どちら‿が いい‿ですか",
+    "ja": "くらべて選ぶ",
+    "ms": "Membanding dan memilih"
+  },
+  "can": {
+    "en": "Compare two or more things, choose one, and say what you think.",
+    "ja": "二つ以上の物をくらべて選び、自分の考えを言うことができます。",
+    "ms": "Membandingkan dua benda atau lebih, memilih satu, dan menyatakan pendapat."
+  },
+  "cards": [
+    {
+      "id": "ja-c06-001",
+      "text": "より",
+      "pos": "particle",
+      "meaning": {
+        "en": "than",
+        "ja": "くらべる相手のあとに付けます",
+        "ms": "daripada (perbandingan)"
+      },
+      "note": {
+        "en": "It follows the thing you compare with: {車|くるま}より {速|はや}いです.",
+        "ja": "くらべる相手のあとに付けます：車より速いです。",
+        "ms": "Diletakkan selepas benda yang dibandingkan: {車|くるま}より {速|はや}いです."
+      }
+    },
+    {
+      "id": "ja-c06-002",
+      "text": "ほう",
+      "pos": "noun",
+      "meaning": {
+        "en": "(the one of two that wins)",
+        "ja": "二つのうち、選ぶ物に付けます",
+        "ms": "(yang lebih antara dua)"
+      },
+      "note": {
+        "en": "Noun + の ほうが. Malay says “lebih” instead.",
+        "ja": "「名前＋のほうが」の形で使います。",
+        "ms": "Kata nama + の ほうが."
+      }
+    },
+    {
+      "id": "ja-c06-003",
+      "text": "どちら",
+      "pos": "question word",
+      "meaning": {
+        "en": "which one (of two)",
+        "ja": "二つから選ぶときの聞き方",
+        "ms": "yang mana (antara dua)"
+      },
+      "near": [
+        "どれ"
+      ]
+    },
+    {
+      "id": "ja-c06-004",
+      "text": "どれ",
+      "pos": "question word",
+      "meaning": {
+        "en": "which one (of three or more)",
+        "ja": "三つ以上から選ぶときの聞き方",
+        "ms": "yang mana (antara tiga atau lebih)"
+      },
+      "near": [
+        "どちら"
+      ]
+    },
+    {
+      "id": "ja-c06-005",
+      "text": "いちばん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "the most, number one",
+        "ja": "ほかの全部より上",
+        "ms": "paling"
+      },
+      "note": {
+        "en": "It goes before the word: いちばん {安|やす}いです. There is no change in the word itself.",
+        "ja": "言葉の前に置きます：いちばん安いです。",
+        "ms": "Diletakkan sebelum perkataan: いちばん {安|やす}いです. Perkataan itu sendiri tidak berubah."
+      }
+    },
+    {
+      "id": "ja-c06-006",
+      "text": "{中|なか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "among; inside",
+        "ja": "たくさんの物の間。また、箱などの内側",
+        "ms": "antara, dalam"
+      }
+    },
+    {
+      "id": "ja-c06-007",
+      "text": "もっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "more",
+        "ja": "今よりも上に",
+        "ms": "lagi, lebih"
+      },
+      "note": {
+        "en": "もっと {安|やす}い is “cheaper”, with no より needed.",
+        "ja": "「もっと安い」だけで「今より安い」の意味です。",
+        "ms": "もっと {安|やす}い bermaksud “lebih murah” tanpa より."
+      }
+    },
+    {
+      "id": "ja-c06-008",
+      "text": "ずっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "much, far (more)",
+        "ja": "差がとても大きいようす",
+        "ms": "jauh (lebih)"
+      }
+    },
+    {
+      "id": "ja-c06-009",
+      "text": "{同|おな}じ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "the same",
+        "ja": "ちがわないようす",
+        "ms": "sama"
+      },
+      "note": {
+        "en": "No な before a noun: {同|おな}じ {店|みせ}.",
+        "ja": "名前の前でも「な」を付けません：同じ店。",
+        "ms": "Tiada な sebelum kata nama: {同|おな}じ {店|みせ}."
+      }
+    },
+    {
+      "id": "ja-c06-010",
+      "text": "ちがいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "is different; that's wrong",
+        "ja": "同じではないこと。また、「いいえ」の意味",
+        "ms": "berbeza; bukan begitu"
+      }
+    },
+    {
+      "id": "ja-c06-011",
+      "text": "{速|はや}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "fast",
+        "ja": "短い時間で進むようす",
+        "ms": "laju, cepat"
+      },
+      "near": [
+        "{遅|おそ}い"
+      ]
+    },
+    {
+      "id": "ja-c06-012",
+      "text": "{遅|おそ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "slow; late",
+        "ja": "時間がかかるようす",
+        "ms": "lambat; lewat"
+      },
+      "near": [
+        "{速|はや}い"
+      ]
+    },
+    {
+      "id": "ja-c06-013",
+      "text": "{近|ちか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "near",
+        "ja": "行くのに時間がかからないようす",
+        "ms": "dekat"
+      },
+      "near": [
+        "{遠|とお}い"
+      ]
+    },
+    {
+      "id": "ja-c06-014",
+      "text": "{遠|とお}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "far",
+        "ja": "行くのに時間がかかるようす",
+        "ms": "jauh"
+      },
+      "near": [
+        "{近|ちか}い"
+      ]
+    },
+    {
+      "id": "ja-c06-015",
+      "text": "{長|なが}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "long",
+        "ja": "はしからはしまでが大きいようす",
+        "ms": "panjang"
+      },
+      "near": [
+        "{短|みじか}い"
+      ]
+    },
+    {
+      "id": "ja-c06-016",
+      "text": "{短|みじか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "short (not long)",
+        "ja": "長くないようす",
+        "ms": "pendek"
+      },
+      "near": [
+        "{長|なが}い"
+      ]
+    },
+    {
+      "id": "ja-c06-017",
+      "text": "{重|おも}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "heavy",
+        "ja": "持つのが大変なようす",
+        "ms": "berat"
+      },
+      "near": [
+        "{軽|かる}い"
+      ]
+    },
+    {
+      "id": "ja-c06-018",
+      "text": "{軽|かる}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "light (not heavy)",
+        "ja": "持つのが楽なようす",
+        "ms": "ringan"
+      },
+      "near": [
+        "{重|おも}い"
+      ]
+    },
+    {
+      "id": "ja-c06-019",
+      "text": "{難|むずか}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "difficult",
+        "ja": "よくわからなくて大変なようす",
+        "ms": "susah, sukar"
+      },
+      "near": [
+        "{簡単|かんたん}"
+      ]
+    },
+    {
+      "id": "ja-c06-020",
+      "text": "{簡単|かんたん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "easy, simple",
+        "ja": "すぐにできるようす",
+        "ms": "mudah, senang"
+      },
+      "near": [
+        "{難|むずか}しい"
+      ]
+    },
+    {
+      "id": "ja-c06-021",
+      "text": "{便利|べんり}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "convenient, handy",
+        "ja": "使いやすくて助かるようす",
+        "ms": "mudah digunakan, senang"
+      }
+    },
+    {
+      "id": "ja-c06-022",
+      "text": "{有名|ゆうめい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "famous",
+        "ja": "みんなが知っているようす",
+        "ms": "terkenal"
+      }
+    },
+    {
+      "id": "ja-c06-023",
+      "text": "{面白|おもしろ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "interesting, fun",
+        "ja": "もっと見たい、聞きたいと思うようす",
+        "ms": "menarik, seronok"
+      }
+    },
+    {
+      "id": "ja-c06-024",
+      "text": "{若|わか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "young",
+        "ja": "年が少ないようす",
+        "ms": "muda"
+      }
+    },
+    {
+      "id": "ja-c06-025",
+      "text": "{多|おお}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "many, a lot",
+        "ja": "数が大きいようす",
+        "ms": "banyak, ramai"
+      },
+      "note": {
+        "en": "It goes at the end: {人|ひと}が {多|おお}いです.",
+        "ja": "文のさいごに使います：人が多いです。",
+        "ms": "Digunakan di hujung ayat: {人|ひと}が {多|おお}いです."
+      },
+      "near": [
+        "{少|すく}ない"
+      ]
+    },
+    {
+      "id": "ja-c06-026",
+      "text": "{少|すく}ない",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "few, little",
+        "ja": "数が小さいようす",
+        "ms": "sedikit, tidak banyak"
+      },
+      "near": [
+        "{多|おお}い"
+      ]
+    },
+    {
+      "id": "ja-c06-027",
+      "text": "{暑|あつ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hot (weather)",
+        "ja": "気温が高いようす",
+        "ms": "panas (cuaca)"
+      },
+      "near": [
+        "{寒|さむ}い"
+      ]
+    },
+    {
+      "id": "ja-c06-028",
+      "text": "{寒|さむ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cold (weather)",
+        "ja": "気温が低いようす",
+        "ms": "sejuk (cuaca)"
+      },
+      "near": [
+        "{暑|あつ}い"
+      ]
+    },
+    {
+      "id": "ja-c06-029",
+      "text": "{暖|あたた}かい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "warm",
+        "ja": "寒くなくて気持ちがいいようす",
+        "ms": "hangat, nyaman"
+      }
+    },
+    {
+      "id": "ja-c06-030",
+      "text": "{天気|てんき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weather",
+        "ja": "晴れや雨など、空のようす",
+        "ms": "cuaca"
+      }
+    },
+    {
+      "id": "ja-c06-031",
+      "text": "{電車|でんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "train",
+        "ja": "レールの上を走る乗り物",
+        "ms": "kereta api, tren"
+      }
+    },
+    {
+      "id": "ja-c06-032",
+      "text": "バス",
+      "pos": "noun",
+      "meaning": {
+        "en": "bus",
+        "ja": "たくさんの人が乗る大きい車",
+        "ms": "bas"
+      }
+    },
+    {
+      "id": "ja-c06-033",
+      "text": "{車|くるま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "car",
+        "ja": "自分で運転する乗り物",
+        "ms": "kereta"
+      }
+    },
+    {
+      "id": "ja-c06-034",
+      "text": "タクシー",
+      "pos": "noun",
+      "meaning": {
+        "en": "taxi",
+        "ja": "お金をはらって行き先まで乗る車",
+        "ms": "teksi"
+      }
+    },
+    {
+      "id": "ja-c06-035",
+      "text": "{飛行機|ひこうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plane",
+        "ja": "空を飛ぶ乗り物",
+        "ms": "kapal terbang"
+      }
+    },
+    {
+      "id": "ja-c06-036",
+      "text": "{自転車|じてんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bicycle",
+        "ja": "足でこぐ乗り物",
+        "ms": "basikal"
+      }
+    },
+    {
+      "id": "ja-c06-037",
+      "text": "{町|まち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "town, city",
+        "ja": "家や店が多い所",
+        "ms": "bandar, pekan"
+      }
+    },
+    {
+      "id": "ja-c06-038",
+      "text": "ホテル",
+      "pos": "noun",
+      "meaning": {
+        "en": "hotel",
+        "ja": "旅行のときに泊まる所",
+        "ms": "hotel"
+      }
+    },
+    {
+      "id": "ja-c06-039",
+      "text": "{部屋|へや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "room",
+        "ja": "うちやホテルの中の一つの場所",
+        "ms": "bilik"
+      }
+    },
+    {
+      "id": "ja-c06-040",
+      "text": "{人|ひと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person, people",
+        "ja": "わたしやあなたなど",
+        "ms": "orang"
+      }
+    },
+    {
+      "id": "ja-c06-041",
+      "text": "パソコン",
+      "pos": "noun",
+      "meaning": {
+        "en": "computer",
+        "ja": "仕事や勉強に使う機械",
+        "ms": "komputer"
+      }
+    },
+    {
+      "id": "ja-c06-042",
+      "text": "{漢字|かんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kanji (Chinese characters)",
+        "ja": "「日」「本」のような字",
+        "ms": "kanji (tulisan Cina)"
+      }
+    },
+    {
+      "id": "ja-c06-043",
+      "text": "ひらがな",
+      "pos": "noun",
+      "meaning": {
+        "en": "hiragana (the first Japanese letters)",
+        "ja": "「あ」「い」のような字",
+        "ms": "hiragana (huruf asas Jepun)"
+      }
+    },
+    {
+      "id": "ja-c06-044",
+      "text": "{夏|なつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "summer",
+        "ja": "一年でいちばん暑いころ",
+        "ms": "musim panas"
+      },
+      "near": [
+        "{冬|ふゆ}"
+      ]
+    },
+    {
+      "id": "ja-c06-045",
+      "text": "{冬|ふゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "winter",
+        "ja": "一年でいちばん寒いころ",
+        "ms": "musim sejuk"
+      },
+      "near": [
+        "{夏|なつ}"
+      ]
+    },
+    {
+      "id": "ja-c06-046",
+      "text": "{時間|じかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time; hours",
+        "ja": "何かをする長さ",
+        "ms": "masa; jam"
+      }
+    },
+    {
+      "id": "ja-c06-047",
+      "text": "どう",
+      "pos": "question word",
+      "meaning": {
+        "en": "how, how about",
+        "ja": "ようすや意見を聞くことば",
+        "ms": "bagaimana, macam mana"
+      }
+    },
+    {
+      "id": "ja-c06-048",
+      "text": "そう",
+      "pos": "adverb",
+      "meaning": {
+        "en": "so, that way",
+        "ja": "相手が言ったとおりに",
+        "ms": "begitu"
+      }
+    },
+    {
+      "id": "ja-c06-049",
+      "text": "{思|おも}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "think",
+        "ja": "自分の考えを言うことば",
+        "ms": "fikir, rasa"
+      },
+      "note": {
+        "en": "Put と before it: いいと {思|おも}います.",
+        "ja": "前に「と」を付けます：いいと思います。",
+        "ms": "Letakkan と sebelumnya: いいと {思|おも}います."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c06-f01",
+      "pattern": "___は ___より ___です。",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿は バス‿より {速|はや}い‿です。",
+          "meaning": {
+            "en": "The train is faster than the bus.",
+            "ja": "二つの乗り物の時間をくらべます",
+            "ms": "Kereta api lebih laju daripada bas."
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿は {大阪|おおさか}‿より {大|おお}きい‿です。",
+          "meaning": {
+            "en": "Tokyo is bigger than Osaka.",
+            "ja": "二つの町のサイズをくらべます",
+            "ms": "Tokyo lebih besar daripada Osaka."
+          }
+        },
+        {
+          "text": "{福岡|ふくおか}‿は {札幌|さっぽろ}‿より {暖|あたた}かい‿です。",
+          "meaning": {
+            "en": "Fukuoka is warmer than Sapporo.",
+            "ja": "二つの町の天気をくらべます",
+            "ms": "Fukuoka lebih hangat daripada Sapporo."
+          }
+        },
+        {
+          "text": "この かばん‿は その かばん‿より {軽|かる}い‿です。",
+          "meaning": {
+            "en": "This bag is lighter than that one.",
+            "ja": "二つのかばんを持って、くらべます",
+            "ms": "Beg ini lebih ringan daripada beg itu."
+          }
+        },
+        {
+          "text": "{漢字|かんじ}‿は ひらがな‿より {難|むずか}しい‿です。",
+          "meaning": {
+            "en": "Kanji are harder than hiragana.",
+            "ja": "二つの字の勉強についてくらべます",
+            "ms": "Kanji lebih susah daripada hiragana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f02",
+      "pattern": "___の ほうが ___です。",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿の ほう‿が {安|やす}い‿です。",
+          "meaning": {
+            "en": "The train is cheaper.",
+            "ja": "タクシーか電車かを、値段で決めます",
+            "ms": "Kereta api lebih murah."
+          }
+        },
+        {
+          "text": "この {部屋|へや}‿の ほう‿が {静|しず}か‿です。",
+          "meaning": {
+            "en": "This room is quieter.",
+            "ja": "二つの部屋を見て、音のことを言います",
+            "ms": "Bilik ini lebih senyap."
+          }
+        },
+        {
+          "text": "{飛行機|ひこうき}‿の ほう‿が ずっと {速|はや}い‿です。",
+          "meaning": {
+            "en": "The plane is much faster.",
+            "ja": "車と空の乗り物では、差が大きいです",
+            "ms": "Kapal terbang jauh lebih laju."
+          }
+        },
+        {
+          "text": "バス‿より {車|くるま}‿の ほう‿が {便利|べんり}‿です。",
+          "meaning": {
+            "en": "A car is handier than a bus.",
+            "ja": "店が遠い町に住む人が言います",
+            "ms": "Kereta lebih mudah daripada bas."
+          }
+        },
+        {
+          "text": "わたし‿は {魚|さかな}‿の ほう‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "I like fish better.",
+            "ja": "肉と魚から選びます",
+            "ms": "Saya lebih suka ikan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f03",
+      "pattern": "___と ___と、どちらが ___ですか。",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿と バス‿と、どちら‿が {速|はや}い‿ですか。",
+          "meaning": {
+            "en": "Which is faster, the train or the bus?",
+            "ja": "二つの乗り物の時間を聞きます",
+            "ms": "Yang mana lebih laju, kereta api atau bas?"
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿と {日曜日|にちようび}‿と、どちら‿が いい‿ですか。",
+          "meaning": {
+            "en": "Which is better, Saturday or Sunday?",
+            "ja": "会う日を二つから決めます",
+            "ms": "Yang mana lebih baik, Sabtu atau Ahad?"
+          }
+        },
+        {
+          "text": "コーヒー‿と お{茶|ちゃ}‿と、どちら‿が {好|す}き‿ですか。",
+          "meaning": {
+            "en": "Which do you like better, coffee or tea?",
+            "ja": "相手の好きな飲み物を二つから聞きます",
+            "ms": "Yang mana anda lebih suka, kopi atau teh?"
+          }
+        },
+        {
+          "text": "この ホテル‿と その ホテル‿と、どちら‿が {近|ちか}い‿ですか。",
+          "meaning": {
+            "en": "Which is nearer, this hotel or that one?",
+            "ja": "泊まる所の場所をくらべます",
+            "ms": "Yang mana lebih dekat, hotel ini atau hotel itu?"
+          }
+        },
+        {
+          "text": "{夏|なつ}‿と {冬|ふゆ}‿と、どちら‿が {好|す}き‿ですか。",
+          "meaning": {
+            "en": "Which do you like better, summer or winter?",
+            "ja": "暑い時と寒い時から選んでもらいます",
+            "ms": "Yang mana anda lebih suka, musim panas atau musim sejuk?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f04",
+      "pattern": "___の {中|なか}で、___が いちばん ___です。",
+      "sentences": [
+        {
+          "text": "{家族|かぞく}‿の {中|なか}‿で、{娘|むすめ}‿が いちばん {忙|いそが}しい‿です。",
+          "meaning": {
+            "en": "My daughter is the busiest in the family.",
+            "ja": "うちでいちばん時間がない人を言います",
+            "ms": "Anak perempuan saya paling sibuk dalam keluarga."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {食|た}べ{物|もの}‿の {中|なか}‿で、ラーメン‿が いちばん {好|す}き‿です。",
+          "meaning": {
+            "en": "Of all Japanese food, I like ramen best.",
+            "ja": "たくさんの料理から一つ選びます",
+            "ms": "Antara semua makanan Jepun, saya paling suka ramen."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿の {中|なか}‿で、これ‿が いちばん {安|やす}い‿です。",
+          "meaning": {
+            "en": "This is the cheapest in the shop.",
+            "ja": "店の物を全部くらべました",
+            "ms": "Ini yang paling murah di kedai ini."
+          }
+        },
+        {
+          "text": "マレーシア‿で どこ‿が いちばん {有名|ゆうめい}‿ですか。",
+          "meaning": {
+            "en": "Which place in Malaysia is the most famous?",
+            "ja": "旅行の前に、みんなが知っている所を聞きます",
+            "ms": "Tempat manakah yang paling terkenal di Malaysia?"
+          }
+        },
+        {
+          "text": "{飛行機|ひこうき}‿が いちばん {速|はや}い‿です。",
+          "meaning": {
+            "en": "The plane is the fastest.",
+            "ja": "全部の乗り物をくらべます",
+            "ms": "Kapal terbang yang paling laju."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f05",
+      "pattern": "___と {同|おな}じです。/ ちがいます。",
+      "sentences": [
+        {
+          "text": "わたし‿の {仕事|しごと}‿は {木村|きむら}さん‿と {同|おな}じ‿です。",
+          "meaning": {
+            "en": "My job is the same as Kimura-san's.",
+            "ja": "二人とも会社員です",
+            "ms": "Kerja saya sama dengan Kimura-san."
+          }
+        },
+        {
+          "text": "{同|おな}じ {電車|でんしゃ}‿で {帰|かえ}ります。",
+          "meaning": {
+            "en": "We go home on the same train.",
+            "ja": "友だちと同じ乗り物に乗ります",
+            "ms": "Kami balik dengan kereta api yang sama."
+          }
+        },
+        {
+          "text": "{値段|ねだん}‿は {同|おな}じ‿ですが、{色|いろ}‿が ちがいます。",
+          "meaning": {
+            "en": "The price is the same, but the colour is different.",
+            "ja": "二つのかばんをくらべます",
+            "ms": "Harganya sama, tetapi warnanya berbeza."
+          }
+        },
+        {
+          "text": "この {本|ほん}‿は その {本|ほん}‿と ちがいます。",
+          "meaning": {
+            "en": "This book is different from that one.",
+            "ja": "二つの本は同じではありません",
+            "ms": "Buku ini berbeza daripada buku itu."
+          }
+        },
+        {
+          "text": "すみません、ちがいます。{田中|たなか}‿じゃありません。",
+          "meaning": {
+            "en": "Sorry, that's wrong. I'm not Tanaka.",
+            "ja": "ほかの人とまちがえられました",
+            "ms": "Maaf, bukan. Saya bukan Tanaka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f06",
+      "pattern": "もっと ___ ___",
+      "sentences": [
+        {
+          "text": "もっと {安|やす}い {部屋|へや}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "A cheaper room, please.",
+            "ja": "ホテルの値段が高いので、ほかを頼みます",
+            "ms": "Tolong beri bilik yang lebih murah."
+          }
+        },
+        {
+          "text": "もっと {大|おお}きい かばん‿が いい‿です。",
+          "meaning": {
+            "en": "I'd like a bigger bag.",
+            "ja": "物がたくさん入る物がほしいです",
+            "ms": "Saya mahu beg yang lebih besar."
+          }
+        },
+        {
+          "text": "もっと {簡単|かんたん}‿な {本|ほん}‿は どれ‿ですか。",
+          "meaning": {
+            "en": "Which book is easier?",
+            "ja": "今の本は難しいので、店で聞きます",
+            "ms": "Buku manakah yang lebih mudah?"
+          }
+        },
+        {
+          "text": "{明日|あした}‿は もっと {寒|さむ}い‿ですか。",
+          "meaning": {
+            "en": "Will it be colder tomorrow?",
+            "ja": "次の日の天気を心配します",
+            "ms": "Esok lebih sejuk?"
+          }
+        },
+        {
+          "text": "もっと {近|ちか}い {店|みせ}‿へ {行|い}きません‿か。",
+          "meaning": {
+            "en": "Shall we go to a nearer shop?",
+            "ja": "遠い所に行きたくないです",
+            "ms": "Mahu pergi ke kedai yang lebih dekat?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f07",
+      "pattern": "___は どうですか。",
+      "sentences": [
+        {
+          "text": "この ホテル‿は どう‿ですか。",
+          "meaning": {
+            "en": "How about this hotel?",
+            "ja": "泊まる所を一つすすめます",
+            "ms": "Bagaimana dengan hotel ini?"
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {天気|てんき}‿は どう‿ですか。{寒|さむ}い‿です。",
+          "meaning": {
+            "en": "How's the weather in Japan? It's cold.",
+            "ja": "日本にいる友だちに、気温を聞きます",
+            "ms": "Bagaimana cuaca di Jepun? Sejuk."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿は どう‿ですか。",
+          "meaning": {
+            "en": "How about Sunday?",
+            "ja": "会う日をほかの日にします",
+            "ms": "Bagaimana kalau hari Ahad?"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {仕事|しごと}‿は どう‿ですか。{忙|いそが}しい‿ですが、{面白|おもしろ}い‿です。",
+          "meaning": {
+            "en": "How's the new job? Busy, but interesting.",
+            "ja": "会社をかわった友だちに聞きます",
+            "ms": "Bagaimana kerja baharu? Sibuk, tetapi menarik."
+          }
+        },
+        {
+          "text": "タクシー‿は どう‿ですか。{高|たか}い‿ですが、{速|はや}い‿です。",
+          "meaning": {
+            "en": "How about a taxi? It's expensive but fast.",
+            "ja": "急いでいるとき、乗り物をすすめます",
+            "ms": "Bagaimana kalau teksi? Mahal, tetapi cepat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c06-f08",
+      "pattern": "___と {思|おも}います。",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿の ほう‿が いい‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think the train is better.",
+            "ja": "乗り物について自分の考えを言います",
+            "ms": "Saya rasa kereta api lebih baik."
+          }
+        },
+        {
+          "text": "わたし‿も そう {思|おも}います。",
+          "meaning": {
+            "en": "I think so too.",
+            "ja": "相手の考えに賛成します",
+            "ms": "Saya pun rasa begitu."
+          }
+        },
+        {
+          "text": "この {町|まち}‿は とても {面白|おもしろ}い‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think this town is very interesting.",
+            "ja": "旅行した所について考えを言います",
+            "ms": "Saya rasa bandar ini sangat menarik."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿は {難|むずか}しくない‿と {思|おも}います。",
+          "meaning": {
+            "en": "I don't think Japanese is difficult.",
+            "ja": "勉強を始める友だちを元気づけます",
+            "ms": "Saya rasa bahasa Jepun tidak susah."
+          }
+        },
+        {
+          "text": "どう {思|おも}います‿か。",
+          "meaning": {
+            "en": "What do you think?",
+            "ja": "相手の考えを聞きます",
+            "ms": "Apa pendapat anda?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Train or plane?",
+      "ja": "電車か、飛行機か",
+      "ms": "Kereta api atau kapal terbang?"
+    },
+    "lines": [
+      {
+        "id": "ja-c06-s01",
+        "speaker": "リー",
+        "text": "{木村|きむら}さん、{東京|とうきょう}‿から {大阪|おおさか}‿まで、{電車|でんしゃ}‿と {飛行機|ひこうき}‿と、どちら‿が いい‿ですか。",
+        "meaning": {
+          "en": "Kimura-san, from Tokyo to Osaka, which is better, the train or the plane?",
+          "ms": "Kimura-san, dari Tokyo ke Osaka, yang mana lebih baik, kereta api atau kapal terbang?"
+        }
+      },
+      {
+        "id": "ja-c06-s02",
+        "speaker": "{木村|きむら}",
+        "text": "わたし‿は {電車|でんしゃ}‿の ほう‿が いい‿と {思|おも}います。",
+        "meaning": {
+          "en": "I think the train is better.",
+          "ms": "Saya rasa kereta api lebih baik."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿は {電車|でんしゃ}‿に {住|す}んでいます。",
+            "why": {
+              "en": "That says “I live in a train”.",
+              "ja": "「電車に家があります」という意味になります。",
+              "ms": "Itu bermaksud “Saya tinggal di dalam kereta api”."
+            }
+          },
+          {
+            "text": "はい、いい‿と {思|おも}います。",
+            "why": {
+              "en": "“Yes” does not choose between two things.",
+              "ja": "二つから選ぶ質問に「はい」では答えになりません。",
+              "ms": "“Ya” tidak memilih antara dua benda."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s03",
+        "speaker": "リー",
+        "text": "そうです‿か。{飛行機|ひこうき}‿の ほう‿が {速|はや}い‿と {思|おも}います‿が。",
+        "meaning": {
+          "en": "Really? I think the plane is faster.",
+          "ms": "Betulkah? Saya rasa kapal terbang lebih laju."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。{飛行機|ひこうき}‿の ほう‿が {甘|あま}い‿と {思|おも}います‿が。",
+            "why": {
+              "en": "{甘|あま}い is a taste.",
+              "ja": "「甘い」は味のことばです。",
+              "ms": "{甘|あま}い ialah rasa."
+            }
+          },
+          {
+            "text": "そうです‿か。{飛行機|ひこうき}‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age.",
+              "ja": "「何歳」は年齢を聞くことばです。",
+              "ms": "{何歳|なんさい} bertanya umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s04",
+        "speaker": "{木村|きむら}",
+        "text": "はい、{飛行機|ひこうき}‿は {速|はや}い‿です。でも、{町|まち}‿から {遠|とお}い‿ですから、{電車|でんしゃ}‿の ほう‿が {便利|べんり}‿です。",
+        "meaning": {
+          "en": "Yes, the plane is fast. But it's far from the city, so the train is handier.",
+          "ms": "Ya, kapal terbang laju. Tetapi jauh dari bandar, jadi kereta api lebih mudah."
+        },
+        "wrong": [
+          {
+            "text": "はい、{飛行機|ひこうき}‿は {速|はや}い‿です。だから、{電車|でんしゃ}‿の ほう‿が {速|はや}い‿です。",
+            "why": {
+              "en": "The two halves say opposite things.",
+              "ja": "前と後が反対で、「だから」ではつながりません。",
+              "ms": "Dua bahagian itu bercanggah."
+            }
+          },
+          {
+            "text": "はい、{飛行機|ひこうき}‿は {速|はや}い‿です。でも、{町|まち}‿から {近|ちか}い‿ですから、{電車|でんしゃ}‿の ほう‿が {便利|べんり}‿です。",
+            "why": {
+              "en": "Near the city would be a reason to fly.",
+              "ja": "町から近いなら、飛行機のほうが便利なはずです。",
+              "ms": "Dekat dengan bandar ialah sebab untuk naik kapal terbang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s05",
+        "speaker": "リー",
+        "text": "{値段|ねだん}‿は どう‿ですか。",
+        "meaning": {
+          "en": "How about the price?",
+          "ms": "Bagaimana dengan harganya?"
+        },
+        "wrong": [
+          {
+            "text": "{値段|ねだん}‿は だれ‿ですか。",
+            "why": {
+              "en": "だれ asks about a person.",
+              "ja": "「だれ」は人を聞くことばです。",
+              "ms": "だれ bertanya tentang orang."
+            }
+          },
+          {
+            "text": "{値段|ねだん}‿は {何時|なんじ}‿ですか。",
+            "why": {
+              "en": "{何時|なんじ} asks for a clock time.",
+              "ja": "「何時」は時計の時間を聞きます。",
+              "ms": "{何時|なんじ} bertanya waktu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s06",
+        "speaker": "{木村|きむら}",
+        "text": "{同|おな}じ‿です。でも、バス‿が いちばん {安|やす}い‿です。",
+        "meaning": {
+          "en": "The same. But the bus is the cheapest.",
+          "ms": "Sama. Tetapi bas yang paling murah."
+        },
+        "wrong": [
+          {
+            "text": "{同|おな}じ‿です。{飛行機|ひこうき}‿の ほう‿が ずっと {高|たか}い‿です。",
+            "why": {
+              "en": "“The same” and “much dearer” do not fit.",
+              "ja": "「同じ」と「ずっと高い」は合いません。",
+              "ms": "“Sama” dan “jauh lebih mahal” tidak sepadan."
+            }
+          },
+          {
+            "text": "とても {静|しず}か‿です。",
+            "why": {
+              "en": "She asked about the price, not the noise.",
+              "ja": "値段を聞かれています。音ではありません。",
+              "ms": "Dia bertanya harga, bukan bunyi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s07",
+        "speaker": "リー",
+        "text": "バス‿は {遅|おそ}い‿ですね。{夜|よる}‿の バス‿ですか。",
+        "meaning": {
+          "en": "The bus is slow, isn't it? Is it a night bus?",
+          "ms": "Bas lambat, ya. Bas malamkah?"
+        },
+        "wrong": [
+          {
+            "text": "バス‿は {遅|おそ}い‿ですね。もっと {遅|おそ}い バス‿を ください。",
+            "why": {
+              "en": "Nobody wants an even slower bus.",
+              "ja": "もっと遅いバスを頼む人はいません。",
+              "ms": "Tiada sesiapa mahu bas yang lebih lambat."
+            }
+          },
+          {
+            "text": "バス‿は おいしい‿ですね。",
+            "why": {
+              "en": "おいしい is for food.",
+              "ja": "「おいしい」は食べ物に使います。",
+              "ms": "おいしい untuk makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s08",
+        "speaker": "{木村|きむら}",
+        "text": "はい。{電車|でんしゃ}‿より ずっと {遅|おそ}い‿ですが、バス‿で {寝|ね}ます。",
+        "meaning": {
+          "en": "Yes. It's much slower than the train, but you sleep on the bus.",
+          "ms": "Ya. Jauh lebih lambat daripada kereta api, tetapi kita tidur di dalam bas."
+        },
+        "wrong": [
+          {
+            "text": "はい。{電車|でんしゃ}‿より {速|はや}い‿ですから、いちばん {遅|おそ}い‿です。",
+            "why": {
+              "en": "Faster than the train and the slowest cannot both be true.",
+              "ja": "電車より速いのに、いちばん遅いのはおかしいです。",
+              "ms": "Lebih laju daripada kereta api dan paling lambat tidak mungkin serentak."
+            }
+          },
+          {
+            "text": "はい、{昼|ひる}‿の バス‿です。",
+            "why": {
+              "en": "“Yes” to a night bus and then “a day bus” do not match.",
+              "ja": "「夜のバスですか」に「はい」と言って「昼」はおかしいです。",
+              "ms": "“Ya” kepada bas malam, kemudian “bas siang”, tidak sepadan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c06-s09",
+        "speaker": "リー",
+        "text": "そうです‿か。{面白|おもしろ}い‿ですね。じゃあ、わたし‿は バス‿で {行|い}きます。",
+        "meaning": {
+          "en": "I see. That's interesting. Then I'll go by bus.",
+          "ms": "Begitu. Menarik. Kalau begitu, saya naik bas."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。じゃあ、わたし‿は バス‿で {起|お}きます。",
+            "why": {
+              "en": "{起|お}きます is “get up”, not “go”.",
+              "ja": "「起きます」は朝ベッドを出ることです。",
+              "ms": "{起|お}きます bermaksud “bangun”, bukan “pergi”."
+            }
+          },
+          {
+            "text": "そうです‿か。じゃあ、バス‿は だれ‿と {同|おな}じ‿ですか。",
+            "why": {
+              "en": "だれ is a person, so it cannot be the same as a bus.",
+              "ja": "「だれ」は人なので、バスと同じにはなりません。",
+              "ms": "だれ ialah orang, jadi tidak boleh sama dengan bas."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c06-001",
+      "ja-c06-002",
+      "ja-c06-003",
+      "ja-c06-005",
+      "ja-c06-006",
+      "ja-c06-007",
+      "ja-c06-009",
+      "ja-c06-010",
+      "ja-c06-011",
+      "ja-c06-013",
+      "ja-c06-014",
+      "ja-c06-018",
+      "ja-c06-019",
+      "ja-c06-020",
+      "ja-c06-021",
+      "ja-c06-023",
+      "ja-c06-027",
+      "ja-c06-028",
+      "ja-c06-030",
+      "ja-c06-031",
+      "ja-c06-032",
+      "ja-c06-033",
+      "ja-c06-035",
+      "ja-c06-037",
+      "ja-c06-039",
+      "ja-c06-040",
+      "ja-c06-046",
+      "ja-c06-047",
+      "ja-c06-048",
+      "ja-c06-049"
+    ],
+    "patterns": [
+      "ja-c06-f01",
+      "ja-c06-f02",
+      "ja-c06-f03",
+      "ja-c06-f04",
+      "ja-c06-f05",
+      "ja-c06-f06"
+    ]
+  }
+}

@@ -173,7 +173,8 @@ function drillProblems(lang, drills, gate, check, root) {
         const mine = new Set([text, ...(it.alts ?? [])].map(flat));
         for (const w of [...it.wrong.map(([x]) => drillFill(it, x)), ...slips.map(([x]) => x)]) {
           if (mine.has(flat(w))) out.push(`${f}: ${where}: «${w}» is offered as wrong and is right`);
-          const miss = gate.unknown(w, d.chapter).filter((x) => !(d.slip_words ?? []).includes(x));
+          // A slip word is a whole word; in Japanese it is the wrong piece inside a phrase (高いじゃない).
+          const miss = gate.unknown(w, d.chapter).filter((x) => !(d.slip_words ?? []).some((y) => (lang === 'ja' ? x.includes(y) : x === y)));
           if (miss.length) out.push(`${f}: ${where}: the wrong «${w}» uses ${miss.join(', ')}, not taught by chapter ${d.chapter}`);
         }
         if (new Set(it.wrong.map(([w]) => flat(w))).size !== it.wrong.length || new Set(slips.map(([w]) => flat(w))).size !== slips.length) out.push(`${f}: ${where} has the same wrong answer twice`);
@@ -324,8 +325,9 @@ export function courseRowProblems({ lang, packs }, rows, form) {
       const c = cards.get(id);
       if (!c) out.push(`${r.ID} «${r[form]}» names ${id}, which is no card`);
       else if (lang === 'ja') {
-        // The Japanese tab has the word and its reading apart.
-        if (r[form] !== plainJa(c.text) || r.Reading !== kanaJa(c.text)) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}» (${r.Reading})`);
+        // The Japanese tab has the word and its reading apart, the reading in hiragana also for a katakana word.
+        const hira = (t) => t.replace(/[ァ-ヶ]/g, (k) => String.fromCharCode(k.charCodeAt(0) - 0x60));
+        if (r[form] !== plainJa(c.text) || r.Reading !== hira(kanaJa(c.text))) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}» (${r.Reading})`);
       }
       else if (![r[form], ...r[form].split('/')].some((w) => w.trim().toLowerCase() === c.text.toLowerCase())) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}»`);
       on.set(id, r.ID);

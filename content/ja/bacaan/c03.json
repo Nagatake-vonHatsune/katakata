@@ -1,0 +1,341 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 3,
+  "title": {
+    "text": "{切符|きっぷ}‿を ください",
+    "meaning": {
+      "en": "Tickets, please",
+      "ms": "Tiket, tolong"
+    }
+  },
+  "setting": {
+    "en": "A family buys tickets for a museum and something to drink.",
+    "ja": "家族が美術館の切符と飲み物を買います。",
+    "ms": "Sebuah keluarga membeli tiket muzium dan minuman."
+  },
+  "patterns": [
+    "ja-c03-f01",
+    "ja-c03-f02",
+    "ja-c03-f03",
+    "ja-c03-f04",
+    "ja-c03-f05"
+  ],
+  "pools": {
+    "adult": [
+      {
+        "text": "{800円|はっぴゃくえん}",
+        "meaning": {
+          "en": "800 yen",
+          "ja": "800円",
+          "ms": "800 yen"
+        }
+      },
+      {
+        "text": "{1,200円|せんにひゃくえん}",
+        "meaning": {
+          "en": "1,200 yen",
+          "ja": "1,200円",
+          "ms": "1,200 yen"
+        }
+      },
+      {
+        "text": "{1,600円|せんろっぴゃくえん}",
+        "meaning": {
+          "en": "1,600 yen",
+          "ja": "1,600円",
+          "ms": "1,600 yen"
+        }
+      },
+      {
+        "text": "{2,000円|にせんえん}",
+        "meaning": {
+          "en": "2,000 yen",
+          "ja": "2,000円",
+          "ms": "2,000 yen"
+        }
+      }
+    ],
+    "child": [
+      {
+        "text": "{300円|さんびゃくえん}",
+        "meaning": {
+          "en": "300 yen",
+          "ja": "300円",
+          "ms": "300 yen"
+        }
+      },
+      {
+        "text": "{400円|よんひゃくえん}",
+        "meaning": {
+          "en": "400 yen",
+          "ja": "400円",
+          "ms": "400 yen"
+        }
+      },
+      {
+        "text": "{600円|ろっぴゃくえん}",
+        "meaning": {
+          "en": "600 yen",
+          "ja": "600円",
+          "ms": "600 yen"
+        }
+      }
+    ],
+    "age": [
+      {
+        "text": "{6歳|ろくさい}",
+        "meaning": {
+          "en": "six",
+          "ja": "6歳",
+          "ms": "enam tahun"
+        }
+      },
+      {
+        "text": "{8歳|はっさい}",
+        "meaning": {
+          "en": "eight",
+          "ja": "8歳",
+          "ms": "lapan tahun"
+        }
+      },
+      {
+        "text": "{11歳|じゅういっさい}",
+        "meaning": {
+          "en": "eleven",
+          "ja": "11歳",
+          "ms": "sebelas tahun"
+        }
+      }
+    ],
+    "buy": [
+      {
+        "text": "{水|みず}",
+        "meaning": {
+          "en": "water",
+          "ja": "水",
+          "ms": "air"
+        }
+      },
+      {
+        "text": "お{茶|ちゃ}",
+        "meaning": {
+          "en": "green tea",
+          "ja": "お茶",
+          "ms": "teh hijau"
+        }
+      },
+      {
+        "text": "コーヒー",
+        "meaning": {
+          "en": "coffee",
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "ファラ",
+      "text": "すみません、{切符|きっぷ}‿は いくら‿ですか。",
+      "meaning": {
+        "en": "Excuse me, how much are the tickets?",
+        "ms": "Maaf, berapakah harga tiket?"
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "{大人|おとな}‿は {adult}‿です。{子|こ}ども‿は {child}‿です。お{子|こ}さん‿は {何歳|なんさい}‿ですか。",
+      "meaning": {
+        "en": "For adults, {adult}. For children, {child}. How old is your child?",
+        "ms": "Orang dewasa {adult}. Kanak-kanak {child}. Berapakah umur anak anda?"
+      }
+    },
+    {
+      "who": "ファラ",
+      "text": "{娘|むすめ}‿は {age}‿です。{大人|おとな}‿と {子|こ}ども‿を お{願|ねが}いします。",
+      "meaning": {
+        "en": "My daughter is {age}. One adult and one child, please.",
+        "ms": "Anak perempuan saya {age}. Seorang dewasa dan seorang kanak-kanak, ya."
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "はい、どうぞ。",
+      "meaning": {
+        "en": "Here you are.",
+        "ms": "Silakan."
+      }
+    },
+    {
+      "who": "ファラ",
+      "text": "{buy}‿も ください。カード‿で お{願|ねが}いします。",
+      "meaning": {
+        "en": "{buy} too, please. By card.",
+        "ms": "{buy} juga ya. Dengan kad."
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "ありがとうございます。レシート‿です。",
+      "meaning": {
+        "en": "Thank you. Here's your receipt.",
+        "ms": "Terima kasih. Ini resitnya."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "adult",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a ticket for an adult?",
+          "ja": "大人の切符はいくらですか。",
+          "ms": "Berapakah harga tiket orang dewasa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "child",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a ticket for a child?",
+          "ja": "子どもの切符はいくらですか。",
+          "ms": "Berapakah harga tiket kanak-kanak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "age",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How old is the daughter?",
+          "ja": "娘さんは何歳ですか。",
+          "ms": "Berapakah umur anak perempuan itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "buy",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they buy to drink?",
+          "ja": "飲み物は何を買いますか。",
+          "ms": "Minuman apakah yang dibeli?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "adult",
+      "q": {
+        "text": "{大人|おとな}‿は {adult}‿です。",
+        "meaning": {
+          "en": "An adult pays {adult}.",
+          "ja": "大人は{adult}です。",
+          "ms": "Orang dewasa membayar {adult}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "age",
+      "q": {
+        "text": "{娘|むすめ}‿は {age}‿です。",
+        "meaning": {
+          "en": "The daughter is {age}.",
+          "ja": "娘さんは{age}です。",
+          "ms": "Anak perempuan itu {age}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is Farah with?",
+          "ja": "ファラさんはだれといっしょですか。",
+          "ms": "Dengan siapakah Farah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{娘|むすめ}‿です。",
+          "meaning": {
+            "en": "Her daughter.",
+            "ja": "女の子どもです。",
+            "ms": "Anak perempuannya."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿です。",
+          "meaning": {
+            "en": "A friend.",
+            "ja": "友だちです。",
+            "ms": "Kawannya."
+          }
+        },
+        {
+          "text": "{父|ちち}‿と {母|はは}‿です。",
+          "meaning": {
+            "en": "Her father and mother.",
+            "ja": "両親です。",
+            "ms": "Ayah dan ibunya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the assistant give her at the end?",
+          "ja": "店員はさいごに何をわたしますか。",
+          "ms": "Apakah yang diberi oleh pekerja kedai pada akhirnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "おつり‿と {本|ほん}‿です。",
+          "meaning": {
+            "en": "Change and a book.",
+            "ja": "おつりと本です。",
+            "ms": "Baki dan buku."
+          }
+        },
+        {
+          "text": "レシート‿です。",
+          "meaning": {
+            "en": "The receipt.",
+            "ja": "買い物の紙です。",
+            "ms": "Resit."
+          }
+        },
+        {
+          "text": "かばん‿です。",
+          "meaning": {
+            "en": "A bag.",
+            "ja": "かばんです。",
+            "ms": "Beg."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

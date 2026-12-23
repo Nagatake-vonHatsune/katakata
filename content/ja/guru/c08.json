@@ -1,0 +1,292 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g08",
+ "chapter": 8,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can say how many I want.",
+   "ja": "ほしい数を言える。",
+   "ms": "Saya boleh menyatakan bilangan yang saya mahu."
+  },
+  {
+   "en": "I can ask for a different size or colour.",
+   "ja": "ほかのサイズや色を聞ける。",
+   "ms": "Saya boleh bertanya saiz atau warna lain."
+  },
+  {
+   "en": "I can ask if I may try something on or use something.",
+   "ja": "試着や使用の許可を聞ける。",
+   "ms": "Saya boleh meminta izin untuk mencuba atau menggunakan sesuatu."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "りんご‿を {三|みっ}つ ください。",
+   "patterns": [
+    "f01",
+    "f02",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "いくつ いります‿か。",
+     "b": "{二|ふた}つ お{願|ねが}いします。"
+    },
+    {
+     "a": "{切符|きっぷ}‿は {何枚|なんまい} いります‿か。",
+     "b": "{大人|おとな} {2枚|にまい}、{子|こ}ども {1枚|いちまい} お{願|ねが}いします。"
+    },
+    {
+     "a": "{袋|ふくろ}‿は いります‿か。",
+     "b": "いいえ、いりません。"
+    }
+   ],
+   "note": {
+    "en": "Start with «{一|ひと}つ», «{二|ふた}つ», «{三|みっ}つ»: they work for nearly everything. Then add «{枚|まい}» with shirts and «{本|ほん}» with bottles, two real things of each on the table.",
+    "ja": "まず「一つ、二つ、三つ」。次に、シャツで「枚」、びんで「本」を、実物を二つずつ置いて練習します。",
+    "ms": "Mulakan dengan «{一|ひと}つ», «{二|ふた}つ», «{三|みっ}つ»: sesuai untuk hampir semua benda. Kemudian tambah «{枚|まい}» dengan baju dan «{本|ほん}» dengan botol, dua benda sebenar setiap satu di atas meja."
+   },
+   "watch": {
+    "en": "‹{三|みっ}つの りんご ください› and ‹{三|みっ}つ りんごを› come from English and Malay order. Put the number card after the を card.",
+    "ja": "英語やマレー語の順番で‹三つ りんごを›となりがちです。「を」のカードのあとに数のカードを置きます。",
+    "ms": "‹{三|みっ}つの りんご ください› dan ‹{三|みっ}つ りんごを› datang daripada susunan Inggeris dan Melayu. Letakkan kad nombor selepas kad を."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{白|しろ}い シャツ‿を {探|さが}して います。",
+   "patterns": [
+    "f03",
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "{何|なに}‿を {探|さが}して います‿か。",
+     "b": "{黒|くろ}い {靴|くつ}‿を {探|さが}して います。"
+    },
+    {
+     "a": "もう{少|すこ}し {大|おお}きい‿のは あります‿か。",
+     "b": "はい、あります。どうぞ。"
+    },
+    {
+     "a": "{誕生日|たんじょうび}‿に {何|なに}‿が ほしい‿ですか。",
+     "b": "{新|あたら}しい かばん‿が ほしい‿です。"
+    }
+   ],
+   "note": {
+    "en": "«ほしい» wants a thing, with «が». «いります» needs it, with «が» too. Wanting to do something comes in chapter 9.",
+    "ja": "「ほしい」は物に使い、「が」を付けます。「いります」も「が」です。「〜たい」は第9課です。",
+    "ms": "«ほしい» untuk benda, dengan «が». «いります» juga dengan «が». Mahu membuat sesuatu ada dalam bab 9."
+   },
+   "watch": {
+    "en": "‹{靴|くつ}を ほしいです› is the usual slip. Ask everyone {何|なに}が ほしいですか and let them hear が each time.",
+    "ja": "‹靴を ほしいです›がよくあります。「何がほしいですか」と全員に聞きます。",
+    "ms": "‹{靴|くつ}を ほしいです› ialah kesilapan biasa. Tanya semua orang {何|なに}が ほしいですか supaya mereka mendengar が setiap kali."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{試着|しちゃく}して‿も いい‿ですか。",
+   "patterns": [
+    "f06",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "これ‿を {見|み}て‿も いい‿ですか。",
+     "b": "はい、どうぞ。"
+    },
+    {
+     "a": "カード‿を {使|つか}って‿も いい‿ですか。",
+     "b": "すみません、{現金|げんきん}‿だけです。"
+    },
+    {
+     "a": "{店|みせ}‿は {何時|なんじ}‿に {閉|し}まります‿か。",
+     "b": "{8時|はちじ}‿に {閉|し}まります。"
+    }
+   ],
+   "note": {
+    "en": "The て form from chapter 7 plus «も いい‿ですか». A shop answers «はい、どうぞ» or «すみません» and a reason.",
+    "ja": "第7課の「て」の形に「もいいですか」を付けます。答えは「はい、どうぞ」か「すみません」と理由です。",
+    "ms": "Bentuk て dari bab 7 ditambah «も いい‿ですか». Jawapannya «はい、どうぞ» atau «すみません» dan sebabnya."
+   },
+   "watch": {
+    "en": "‹{着|き}ます› for trousers and shoes. Point at top and bottom: {着|き}ます, はきます.",
+    "ja": "ズボンや靴に‹着ます›を使いがちです。上と下を指して「着ます、はきます」と言います。",
+    "ms": "‹{着|き}ます› untuk seluar dan kasut. Tunjuk bahagian atas dan bawah: {着|き}ます, はきます."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "っ, ん",
+   "lines": [
+    "{水|みず}‿を {1本|いっぽん} ください。",
+    "ペン‿を {3本|さんぼん} ください。"
+   ],
+   "note": {
+    "en": "いっぽん, さんぼん: the h of ほん turns into p or b. Say the three in a row: いっぽん, にほん, さんぼん.",
+    "ja": "「いっぽん、にほん、さんぼん」と続けて言います。",
+    "ms": "いっぽん, さんぼん: bunyi h pada ほん bertukar menjadi p atau b. Sebut berturut-turut: いっぽん, にほん, さんぼん."
+   }
+  },
+  {
+   "focus": "shi, tsu",
+   "lines": [
+    "{靴下|くつした}‿を {二|ふた}つ ください。"
+   ],
+   "note": {
+    "en": "し and つ are often nearly whispered after k: ku-tsu-sh'ta.",
+    "ja": "「くつした」の「し」は声が小さくなります。",
+    "ms": "Bunyi し dan つ sering hampir dibisikkan: ku-tsu-sh'ta."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A customer buys a present at a small shop.",
+   "ja": "お客さんが小さい店でプレゼントを買います。",
+   "ms": "Pelanggan membeli hadiah di kedai kecil."
+  },
+  "lines": [
+   {
+    "who": "{店員|てんいん}",
+    "text": "いらっしゃいませ。"
+   },
+   {
+    "who": "アミン",
+    "text": "{母|はは}‿の プレゼント‿を [[{探|さが}して]] います。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "この {帽子|ぼうし}‿は どう‿ですか。"
+   },
+   {
+    "who": "アミン",
+    "text": "いい‿ですね。もう{少|すこ}し {小|ちい}さい‿[[の]]は あります‿か。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "はい、あります。"
+   },
+   {
+    "who": "アミン",
+    "text": "[[{見|み}て‿も]] いい‿ですか。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "はい、どうぞ。"
+   },
+   {
+    "who": "アミン",
+    "text": "じゃあ、これ‿を [[{一|ひと}つ]] ください。いくら‿ですか。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "{2,500円|にせんごひゃくえん}‿です。{袋|ふくろ}‿は [[いります‿か]]。"
+   },
+   {
+    "who": "アミン",
+    "text": "はい、お{願|ねが}いします。"
+   }
+  ],
+  "change": {
+   "en": "Change it: the shop has the right colour but not the right size.",
+   "ja": "条件を変える：色はあるが、サイズがない。",
+   "ms": "Ubah: kedai ada warna yang betul tetapi tiada saiz yang betul."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are the shop assistant. You have five things to sell; each has a price and one size only.",
+   "ja": "あなたは店員。売る物が五つあり、値段とサイズは一つずつ。",
+   "ms": "Anda pekedai. Anda ada lima barang untuk dijual; setiap satu ada harga dan satu saiz sahaja."
+  },
+  "b": {
+   "en": "You have 10,000 yen. Buy presents for two people.",
+   "ja": "あなたは1万円を持っている。二人にプレゼントを買う。",
+   "ms": "Anda ada 10,000 yen. Beli hadiah untuk dua orang."
+  },
+  "after": {
+   "en": "Tell the class what you bought, how many and for whom.",
+   "ja": "何を、いくつ、だれに買ったかをクラスに話す。",
+   "ms": "Beritahu kelas apa yang dibeli, berapa, dan untuk siapa."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a shopping list as a message to someone at home (five sentences).",
+   "ja": "うちの人に、買い物のメッセージを書く（5文）。",
+   "ms": "Tulis senarai beli-belah sebagai mesej kepada orang di rumah (lima ayat)."
+  },
+  "model": "スーパー‿で りんご‿を {四|よっ}つ {買|か}って ください。{牛乳|ぎゅうにゅう}‿は {2本|にほん} いります。チーズ‿は いりません。{白|しろ}い {袋|ふくろ}‿が ほしい‿です。スーパー‿は {9時|くじ}‿に {閉|し}まります。"
+ },
+ "test": [
+  {
+   "prompt": "シャツ‿を {2|に}___ ください。",
+   "answer": "{枚|まい}"
+  },
+  {
+   "prompt": "りんご‿は ___ いります‿か。",
+   "answer": "いくつ",
+   "cue": {
+    "en": "{三|みっ}つ お{願|ねが}いします。",
+    "ja": "三つ お願いします。",
+    "ms": "{三|みっ}つ お{願|ねが}いします。"
+   }
+  },
+  {
+   "prompt": "{新|あたら}しい {靴|くつ}‿___ ほしい‿です。",
+   "answer": "が"
+  },
+  {
+   "prompt": "{白|しろ}い {帽子|ぼうし}‿を ___ います。",
+   "answer": "{探|さが}して",
+   "cue": {
+    "en": "You are in a shop. Say what you came for.",
+    "ja": "店で、ほしい物を伝えます。",
+    "ms": "Anda di kedai. Nyatakan apa yang anda cari."
+   }
+  },
+  {
+   "prompt": "もう{少|すこ}し {大|おお}きい‿___は あります‿か。",
+   "answer": "の"
+  },
+  {
+   "prompt": "この ズボン‿を ___ いい‿ですか。",
+   "answer": "{試着|しちゃく}して‿も"
+  },
+  {
+   "prompt": "{靴|くつ}‿を ___。",
+   "answer": "はきます",
+   "cue": {
+    "en": "You put them on your feet.",
+    "ja": "足に付けます。",
+    "ms": "Anda memakainya di kaki."
+   }
+  },
+  {
+   "prompt": "{袋|ふくろ}‿は ___。",
+   "answer": "いりません",
+   "cue": {
+    "en": "You have your own bag.",
+    "ja": "自分のかばんがあります。",
+    "ms": "Anda ada beg sendiri."
+   }
+  }
+ ],
+ "culture": {
+  "en": "Shop staff in Japan greet every customer with いらっしゃいませ, and a smile or a nod is enough. Most shops charge a few yen for a bag, so they ask if you need one.",
+  "ja": "店の人は「いらっしゃいませ」とあいさつします。お客さんは軽く頭を下げるだけでいいです。袋はほとんどの店で有料です。",
+  "ms": "Pekedai di Jepun menyapa setiap pelanggan dengan いらっしゃいませ; senyum atau angguk sudah cukup. Kebanyakan kedai mengenakan bayaran kecil untuk beg, jadi mereka akan bertanya."
+ }
+}
