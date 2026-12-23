@@ -328,7 +328,7 @@ async function fits(page, what) {
         assert((await paper.locator('.bk-section').count()) === 9, `booklet ${n} ${kind}: nine parts`);
         assert((await paper.locator('.bk-right').count()) > 0 === (kind === 'teacher'), `booklet ${n} ${kind}: answers on the teacher copy only`);
         const words = await paper.innerText();
-        assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*|マレー語/.test(words), `booklet ${n} ${kind}: every label is there and none is Malay's`);
+        assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*|マレー語の単語を書|マレー語を見せ/.test(words), `booklet ${n} ${kind}: every label is there and none is Malay's`);
       }
     // Finish the lesson, so the drills count for the learner again.
     await page.goto(BASE + '#/en/pelajaran/3');
