@@ -1,0 +1,256 @@
+{
+  "chapter": 13,
+  "part": 2,
+  "title": {
+    "ms": "Nasihat ahli farmasi",
+    "en": "The pharmacist's advice",
+    "ja": "薬剤師のアドバイス"
+  },
+  "setting": {
+    "en": "Kenji asks for medicine at a pharmacy.",
+    "ja": "ケンジさんが薬局で薬について相談します。"
+  },
+  "frames": [
+    "ms-c13-f01",
+    "ms-c13-f02",
+    "ms-c13-f03",
+    "ms-c13-f04"
+  ],
+  "pools": {
+    "sym": [
+      {
+        "ms": "sakit tekak",
+        "en": "a sore throat",
+        "ja": "のどが痛い"
+      },
+      {
+        "ms": "demam",
+        "en": "a fever",
+        "ja": "熱がある"
+      },
+      {
+        "ms": "sakit kepala",
+        "en": "a headache",
+        "ja": "頭が痛い"
+      },
+      {
+        "ms": "sakit perut",
+        "en": "a stomach ache",
+        "ja": "おなかが痛い"
+      }
+    ],
+    "all": [
+      {
+        "ms": "telur",
+        "en": "eggs",
+        "ja": "卵"
+      },
+      {
+        "ms": "ikan",
+        "en": "fish",
+        "ja": "魚"
+      },
+      {
+        "ms": "ayam",
+        "en": "chicken",
+        "ja": "鶏肉"
+      }
+    ],
+    "dose": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      }
+    ],
+    "d": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Kenji",
+      "ms": "Saya {sym} dan tidak boleh tidur semalam.",
+      "en": "I have {sym} and couldn't sleep last night.",
+      "ja": "{sym}んです。昨日の夜は眠れませんでした。"
+    },
+    {
+      "who": "Ahli farmasi",
+      "ms": "Ada alahan?",
+      "en": "Do you have any allergies?",
+      "ja": "アレルギーはありますか。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Ya, saya ada alahan {all}.",
+      "en": "Yes, I'm allergic to {all}.",
+      "ja": "はい、{all}のアレルギーがあります。"
+    },
+    {
+      "who": "Ahli farmasi",
+      "ms": "Baik, ubat ini sesuai. Makan selepas makan, {dose} kali sehari.",
+      "en": "All right, this medicine is suitable. Take it after meals, {dose} times a day.",
+      "ja": "では、この薬なら大丈夫です。食後に、1日{dose}回飲んでください。"
+    },
+    {
+      "who": "Kenji",
+      "ms": "Bolehkah saya minum kopi?",
+      "en": "Can I drink coffee?",
+      "ja": "コーヒーを飲んでもいいですか。"
+    },
+    {
+      "who": "Ahli farmasi",
+      "ms": "Elakkan kopi. Awak perlu minum air kosong dan berehat.",
+      "en": "Avoid coffee. You need to drink plain water and rest.",
+      "ja": "コーヒーは控えてください。水を飲んで、休んでください。"
+    },
+    {
+      "who": "Ahli farmasi",
+      "ms": "Kalau masih sakit selepas {d} hari, awak mesti berjumpa doktor.",
+      "en": "If you are still unwell after {d} days, you must see a doctor.",
+      "ja": "{d}日たっても治らなければ、必ず医者にみてもらってください。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenapa Kenji pergi ke farmasi? Dia ...",
+        "en": "Why does Kenji go to the pharmacy? He has ...",
+        "ja": "ケンジさんはなぜ薬局に行きましたか。"
+      },
+      "slot": "sym"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenji ada alahan apa?",
+        "en": "What is Kenji allergic to?",
+        "ja": "ケンジさんは何のアレルギーがありますか。"
+      },
+      "slot": "all"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Ubat itu dimakan berapa kali sehari?",
+        "en": "How many times a day is the medicine taken?",
+        "ja": "薬は1日何回飲みますか。"
+      },
+      "slot": "dose"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kalau masih sakit selepas {d} hari, Kenji mesti berjumpa doktor.",
+        "en": "If he is still unwell after {d} days, Kenji must see a doctor.",
+        "ja": "{d}日たっても治らなければ、ケンジさんは医者にみてもらわなければなりません。"
+      },
+      "slot": "d"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bila ubat itu dimakan?",
+        "en": "When is the medicine taken?",
+        "ja": "薬はいつ飲みますか。"
+      },
+      "options": [
+        {
+          "ms": "Selepas makan",
+          "en": "After meals",
+          "ja": "食後"
+        },
+        {
+          "ms": "Sebelum makan",
+          "en": "Before meals",
+          "ja": "食前"
+        },
+        {
+          "ms": "Sebelum tidur sahaja",
+          "en": "Only before bed",
+          "ja": "寝る前だけ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenji patut minum apa?",
+        "en": "What should Kenji drink?",
+        "ja": "ケンジさんは何を飲んだほうがいいですか。"
+      },
+      "options": [
+        {
+          "ms": "Air kosong",
+          "en": "Plain water",
+          "ja": "水"
+        },
+        {
+          "ms": "Kopi panas",
+          "en": "Hot coffee",
+          "ja": "ホットコーヒー"
+        },
+        {
+          "ms": "Teh ais",
+          "en": "Iced tea",
+          "ja": "アイスティー"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa ahli farmasi mahu tahu alahan Kenji?",
+        "en": "Why does the pharmacist want to know Kenji's allergies?",
+        "ja": "薬剤師はなぜアレルギーについて知りたいのですか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana ubat itu mesti sesuai untuk dia",
+          "en": "Because the medicine must suit him",
+          "ja": "合う薬を選ぶため"
+        },
+        {
+          "ms": "Kerana Kenji mahu cuti sakit",
+          "en": "Because Kenji wants sick leave",
+          "ja": "病気休暇がほしいから"
+        },
+        {
+          "ms": "Kerana farmasi akan ditutup",
+          "en": "Because the pharmacy is about to close",
+          "ja": "薬局がもうすぐ閉まるから"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

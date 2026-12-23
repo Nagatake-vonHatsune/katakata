@@ -139,6 +139,34 @@ const SAY = {
   }
   assert(true, 'chapters 1 to 18: the button is there and each passage opens');
 
+  // the second text of a chapter: its button, its own lines and questions, the picture only on the first, and back again
+  for (const lang of ['en', 'ja', 'ms']) {
+    await seed(page, freshState(lang));
+    await page.waitForSelector('.today');
+    await page.goto(BASE + '#/bacaan/7');
+    await page.waitForSelector('.screen.bacaan[data-part="1"] .bacaan-line');
+    const first = await page.locator('.bacaan h2').innerText();
+    await page.locator('.bacaan-text[data-text="2"]').click();
+    await page.waitForSelector('.screen.bacaan[data-part="2"] .bacaan-line');
+    assert(page.url().endsWith('#/bacaan/7/2'), `chapter 7 (${lang}): «Text 2» opens #/bacaan/7/2`);
+    assert((await page.locator('.bacaan h2').innerText()) !== first, `chapter 7 (${lang}): with another text`);
+    assert((await page.locator('.bacaan-picture').count()) === 0, `chapter 7 (${lang}): the picture belongs to the first text`);
+    const n = await page.locator('.bacaan-q').count();
+    assert(n === 5, `chapter 7 (${lang}): five questions`);
+    for (let i = 0; i < n; i++) await page.locator('.bacaan-q').nth(i).locator(`.bacaan-option[data-i="${await page.locator('.bacaan-q').nth(i).getAttribute('data-answer')}"]`).click();
+    await page.waitForSelector('.bacaan-score');
+    if (lang === 'ja') await shot('second-c07-ja', { fullPage: true });
+    await page.locator('.bacaan-text[data-text="1"]').click();
+    await page.waitForSelector('.screen.bacaan[data-part="1"]');
+  }
+  await seed(page, freshState('en'));
+  await page.waitForSelector('.today');
+  for (let c = 1; c <= 18; c++) {
+    await page.goto(BASE + `#/bacaan/${c}/2`);
+    await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"][data-part="2"] .bacaan-line`);
+    assert(!/[{}]/.test(await page.locator('.screen.bacaan').innerText()), `chapter ${c}: the second text opens with every slot filled`);
+  }
+
   // reading pictures (content/visuals/bacaan.json): a ready chapter shows its picture, loaded, with alt text; others show none
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'visuals', 'bacaan.json'), 'utf8')).chapters;
   for (let c = 1; c <= 18; c++) {
