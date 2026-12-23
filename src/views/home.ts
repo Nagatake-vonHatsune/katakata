@@ -1,6 +1,7 @@
 import { content, support } from '../core/content';
 import { course } from '../core/course';
 import { courseSwitch } from './course';
+import { drillPacks } from '../core/latihan';
 import { daysBetween, dayKey } from '../core/dates';
 import { getLang, t } from '../core/i18n';
 import { inIOSBrowserTab } from '../core/platform';
@@ -112,8 +113,8 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.ulang', 'ulang', '🔁'),
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),
-        // The trainers below are Malay drills: another course gets its own (or none yet).
-        ...(course !== 'ms' ? [] : [
+        // The trainers below are Malay drills: another course gets its own (src/core/latihan.ts).
+        ...(course !== 'ms' ? (drillPacks().length ? [tile('mode.latihan', 'latihan', '🎯')] : []) : [
         tile('mode.nombor', 'nombor', '🔢'),
         tile('mode.kala', 'kala/ms', '⏳'),
         tile('mode.banding', 'banding/ms', '⚖️'),

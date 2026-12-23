@@ -7,8 +7,8 @@
 //      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts, the Lebih & Paling parts in src/core/banding.ts, the Sebab & Kalau parts in src/core/sambung.ts, the Warna & Saiz parts in src/core/sifat.ts). `..` ranges resolve member by member.
 //      (the resolver itself is src/core/pointers.mjs, shared with the #/konsep screens).
 //    - Hanashishou: against content/concepts/hanashishou-index.json, pinned to one Hanashishou commit (tools/hanashishou-index.mjs).
-// 3. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs; every English rung has a level_check.
-import { readFileSync, readdirSync } from 'node:fs';
+// 3. Kata-Kata pointers sit on ms rungs only, but for Tenses & Frequency (kala/en) and the English course (en/…); focus, lesson, talk and email only on en rungs; every English rung has a level_check.
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
@@ -52,6 +52,13 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaEnSrc = readFileSync(join(root, 'src', 'core', 'kala-en.ts'), 'utf8').match(/export const EN_PARTS: EnPart\[\] = \[([^\]]*)\]/);
   const kalaEnParts = new Set(kalaEnSrc ? [...kalaEnSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const chapters = new Set(packs.filter((p) => p.kind === 'kelas' && p.status === 'live').map((p) => p.chapter));
+  // The English course (en/sedia/<chapter>, en/latihan/<cNN>[/<step>]): its live chapters and the steps of its live drills.
+  const enOf = (dir) => {
+    const at = join(root, 'content', 'en', dir);
+    return existsSync(at) ? readdirSync(at).filter((n) => /^c\d\d\.json$/.test(n)).map((n) => readJson(join(at, n))).filter((x) => x.status === 'live') : [];
+  };
+  const enChapters = new Set(enOf('kelas').map((x) => x.chapter));
+  const enDrills = new Map(enOf('latihan').map((x) => [x.id, new Set(x.steps.map((s) => s.id))]));
   const bandingSrc = readFileSync(join(root, 'src', 'core', 'banding.ts'), 'utf8').match(/export const BANDING_PARTS: BandingPart\[\] = \[([^\]]*)\]/);
   const bandingParts = new Set(bandingSrc ? [...bandingSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const sambungSrc = readFileSync(join(root, 'src', 'core', 'sambung.ts'), 'utf8').match(/export const SAMBUNG_PARTS: SambungPart\[\] = \[([^\]]*)\]/);
@@ -82,7 +89,7 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaL2Parts = l2Of('kala.ts');
   const sambungL2Parts = l2Of('sambung2.ts');
   const bandingL2Parts = l2Of('banding2.ts');
-  return { frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters };
+  return { enChapters, enDrills, frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */

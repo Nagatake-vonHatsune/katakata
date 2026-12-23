@@ -69,6 +69,15 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('focus:tenses/pp_ps@2', 'en')).toBe(false);
     expect(bad('focus:tenses/pp_ps@2', 'ms')).toBe(true);
     expect(bad('nonsense')).toBe(true);
+    // The English course (Sam, 23 Dec 2026): its chapters and drills, English rungs only
+    expect(bad('#/en/sedia/9', 'en')).toBe(false);
+    expect(bad('#/en/latihan/c03', 'en')).toBe(false);
+    expect(bad('#/en/latihan/c03/a', 'en')).toBe(false);
+    expect(bad('#/en/sedia/9')).toBe(true);
+    expect(bad('#/en/sedia/10', 'en')).toBe(true);
+    expect(bad('#/en/latihan/c03/z', 'en')).toBe(true);
+    expect(bad('#/en/latihan/c03/a/b', 'en')).toBe(true);
+    expect(bad('#/en/bacaan/1', 'en')).toBe(true);
     // Lanjutan (Sam, 12 Dec 2026, «Add the links»): the two trainers, a set or a part, Malay rungs only
     expect(bad('#/lanjut/simpulan')).toBe(false);
     expect(bad('#/lanjut/simpulan/hati')).toBe(false);
@@ -209,7 +218,7 @@ describe('every concept renders, in every interface language', () => {
   it('builds a block per language with rungs A1 to C1, a line per pointer, GAP as «not yet», English rungs with their level check', () => {
     for (const ui of UI) {
       for (const c of CONCEPTS) {
-        const v = conceptView(c, ui, BASE);
+        const v = conceptView(c, ui, BASE, true);
         expect(v.blocks.map((b) => b.lang), c.id).toEqual(c.langs);
         for (const b of v.blocks) {
           expect(b.rungs.map((r) => r.level)).toEqual(LEVEL_LIST);
@@ -232,8 +241,20 @@ describe('every concept renders, in every interface language', () => {
       }
     }
   });
+  it('shows the English course on the ladders only while it is open to the learner (Sam, 23 Dec 2026: «Yes, link them»)', () => {
+    const a1 = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, open).blocks.find((b) => b.lang === 'en')!.rungs[0];
+    expect(a1('greetings-self', true).lines.map((l) => l.label)).toContain('🇬🇧 English · Chapter 1 · Hello and goodbye');
+    expect(a1('greetings-self', true, 'ja').lines.find((l) => l.ptr === '#/en/latihan/c01/b')).toMatchObject({ app: 'en/latihan/c01/b', label: '🇬🇧 English · 第1課 · 🎯 ドリル · Mr Tanaka, Ms Kimura' });
+    expect(a1('greetings-self', false)).toMatchObject({ gap: true, lines: [] });
+    expect(a1('tense-aspect', false).lines.map((l) => l.ptr)).toEqual(['#/kala/en/past', '#/kala/en/now']);
+    const n = (open: boolean) => conceptIndex('en', open).find((c) => c.id === 'greetings-self')!.practised;
+    expect(n(true)).toBe(n(false) + 1);
+    // Every chapter is on a ladder, by its own page or a drill.
+    const all = CONCEPTS.flatMap((c) => Object.values(c.rungs.en ?? {}).flat()).filter((x) => x.startsWith('#/en/'));
+    for (let ch = 1; ch <= 9; ch++) expect(all.some((x) => x === `#/en/sedia/${ch}`), `chapter ${ch}`).toBe(true);
+  });
   it('shows each kind of pointer as the brief says (one example each)', () => {
-    const view = (id: string, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE);
+    const view = (id: string, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, true);
     const line = (id: string, lang: 'ms' | 'en', level: string, ptr: string, ui: Lang = 'en') => view(id, ui).blocks.find((b) => b.lang === lang)!.rungs.find((r) => r.level === level)!.lines.find((l) => l.ptr === ptr)!;
     // Kata-Kata route, in the app
     expect(line('tense-aspect', 'ms', 'A1', '#/kala/ms/sudah')).toMatchObject({ app: 'kala/ms/sudah', label: expect.stringContaining('Sudah & Selalu') });

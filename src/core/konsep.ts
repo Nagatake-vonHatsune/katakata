@@ -3,7 +3,10 @@
 // src/core/pointers.mjs, the module tools/concepts-check.mjs resolves them with, so what the screen links to is what the check proved exists.
 // Nothing here reads or writes learner data.
 import conceptsJson from '../../content/concepts/concepts.json';
+import { contentFor } from './content';
+import { courseAvailable, courseInfo } from './course';
 import { tIn, type Lang } from './i18n';
+import { drillPack } from './latihan';
 import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
 import { unitOf } from './tahap3';
 import { SET_MS, type MajmukSet } from './majmuk';
@@ -162,6 +165,16 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
         const u = p.arg ? unitOf(Number(p.arg)) : undefined;
         return { ptr, app, label: [`🎓 ${tt('tahap3.title')}`, u ? `Bab ${u.unit} · ${u.title.ms}` : null, p.sub ? TAHAP3_PART_MS[p.sub] ?? p.sub : null].filter(Boolean).join(' · ') };
       }
+      // The English course: a chapter by its title, or a drill step under its chapter.
+      if (p.route === 'en') {
+        const { flag, label } = courseInfo('en');
+        const step = (p as { rest?: string[] }).rest?.[0];
+        const pack = p.arg === 'latihan' ? drillPack(p.sub ?? '', 'en') : undefined;
+        const n = pack ? pack.chapter : Number(p.sub);
+        const title = contentFor('en').chapters.find((x) => x.chapter === n)?.title.ms;
+        const what = pack ? ['🎯 ' + tt('mode.latihan'), step ? pack.steps.find((s) => s.id === step)?.text : pack.title.text] : [title];
+        return { ptr, app, label: [`${flag} ${label}`, chapter(n), ...what].filter(Boolean).join(' · ') };
+      }
       if (drill) {
         const part = drill.part(p.arg, p.sub);
         // Warna & Saiz Level 2 (`#/sifat/ms/<part>/2`) says so in its label.
@@ -191,12 +204,18 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
   }
 }
 
+/** A rung's pointers a learner can open: the English course's screens show only while that course is open to them (teacher mode, for now). */
+export function openPointers(ptrs: string[], english = courseAvailable('en')): string[] {
+  const out = english ? ptrs : ptrs.filter((x) => !x.startsWith('#/en/'));
+  return out.length ? out : ['GAP'];
+}
+
 /** The whole ladder of one concept for the interface language `ui`. `hsBase` is Hanashishou's address (HANASHISHOU_URL). */
-export function conceptView(c: Concept, ui: Lang, hsBase: string): ConceptView {
+export function conceptView(c: Concept, ui: Lang, hsBase: string, english = courseAvailable('en')): ConceptView {
   const blocks: BlockView[] = c.langs.map((lang) => ({
     lang,
     rungs: LEVEL_LIST.map((level) => {
-      const ptrs = c.rungs[lang]?.[level] ?? ['GAP'];
+      const ptrs = openPointers(c.rungs[lang]?.[level] ?? ['GAP'], english);
       const gap = ptrs.length === 1 && ptrs[0] === 'GAP';
       return {
         level,
@@ -220,9 +239,9 @@ export interface IndexItem {
 }
 
 /** The list on #/konsep. */
-export function conceptIndex(ui: Lang): IndexItem[] {
+export function conceptIndex(ui: Lang, english = courseAvailable('en')): IndexItem[] {
   return CONCEPTS.map((c) => {
-    const rungs = c.langs.flatMap((lang) => LEVEL_LIST.map((lv) => c.rungs[lang]?.[lv] ?? ['GAP']));
+    const rungs = c.langs.flatMap((lang) => LEVEL_LIST.map((lv) => openPointers(c.rungs[lang]?.[lv] ?? ['GAP'], english)));
     return {
       id: c.id,
       name: conceptName(c, ui),

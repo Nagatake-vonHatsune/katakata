@@ -29,8 +29,8 @@ function contentPlugin(): Plugin {
     },
     load(source) {
       if (source !== resolved) return null;
-      // content/<lang>/bacaan holds passages, not packs (src/core/bacaan.ts loads those).
-      const files = ['ms', 'en'].flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/]bacaan[\\/]/.test(f)).sort());
+      // content/<lang>/bacaan holds passages and latihan drills, not packs (src/core/bacaan.ts and latihan.ts load those).
+      const files = ['ms', 'en'].flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/](?:bacaan|latihan)[\\/]c\d\d\.json$/.test(f)).sort());
       const packs = [];
       for (const f of files) {
         this.addWatchFile(f);

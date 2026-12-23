@@ -10,22 +10,22 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 
 | Concept | ms pointers / GAP | en pointers / GAP |
 |---|---|---|
-| [tense-aspect](#tense-aspect) | 24 / 2 | 12 / 0 |
-| [frequency](#frequency) | 9 / 3 | 1 / 4 |
-| [time-dates](#time-dates) | 23 / 0 | 5 / 1 |
-| [numbers-quantity](#numbers-quantity) | 12 / 3 | 3 / 2 |
-| [comparison](#comparison) | 14 / 2 | 2 / 3 |
-| [place-direction](#place-direction) | 14 / 1 | 4 / 2 |
-| [describing](#describing) | 26 / 1 | 4 / 2 |
-| [questions](#questions) | 19 / 1 | 6 / 2 |
-| [requests-politeness](#requests-politeness) | 20 / 0 | 12 / 1 |
-| [linking](#linking) | 18 / 1 | 7 / 1 |
-| [modality](#modality) | 7 / 2 | 3 / 3 |
+| [tense-aspect](#tense-aspect) | 24 / 2 | 18 / 0 |
+| [frequency](#frequency) | 9 / 3 | 2 / 4 |
+| [time-dates](#time-dates) | 23 / 0 | 7 / 0 |
+| [numbers-quantity](#numbers-quantity) | 12 / 3 | 12 / 0 |
+| [comparison](#comparison) | 14 / 2 | 6 / 2 |
+| [place-direction](#place-direction) | 14 / 1 | 8 / 1 |
+| [describing](#describing) | 26 / 1 | 6 / 1 |
+| [questions](#questions) | 19 / 1 | 9 / 1 |
+| [requests-politeness](#requests-politeness) | 20 / 0 | 14 / 0 |
+| [linking](#linking) | 18 / 1 | 8 / 0 |
+| [modality](#modality) | 7 / 2 | 4 / 2 |
 | [passive](#passive) | 12 / 1 | 0 / 5 |
 | [mishaps-apology](#mishaps-apology) | 8 / 1 | 5 / 1 |
-| [invitations](#invitations) | 7 / 2 | 5 / 2 |
+| [invitations](#invitations) | 7 / 2 | 6 / 1 |
 | [register](#register) | 10 / 2 | 3 / 2 |
-| [greetings-self](#greetings-self) | 7 / 2 | 3 / 3 |
+| [greetings-self](#greetings-self) | 7 / 2 | 10 / 2 |
 | [ms-affixes](#ms-affixes) | 25 / 0 | n/a |
 
 ## tense-aspect
@@ -35,11 +35,12 @@ Tense and aspect · 時制とアスペクト (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/kala/ms/sudah` `#/kala/ms/sedang` `#/kala/ms/akan` `#/kala/ms/pernah` `g:c04-g06` `g:c04-g07` `f:c04-f03..f06` `x04` | `#/kala/ms/sudah/2` `#/kala/ms/sedang/2` `#/kala/ms/akan/2` `#/kala/ms/pernah/2` `g:c09-g04` `g:c10-g07` `g:c11-g05` `g:c13-g02` `g:c14-g06` `f:c10-f06` `f:c11-f05` `f:c12-f04` `f:c18-f03` `x18` | `ep:office/standup_update` `fw:present_past_future` | **GAP** | **GAP** |
-| en † | `#/kala/en/past` `#/kala/en/now` | `#/kala/en/future` `#/kala/en/perfect` | `focus:tenses/pp_ps@2` `focus:tenses/plans@2` `focus:tenses/report@2` `lesson:tenses-lesson` `talk:intro-company` | `focus:tenses@3` `talk:project-update` | `focus:tenses/future@4` |
+| en † | `#/kala/en/past` `#/kala/en/now` `#/en/latihan/c04/c` `#/en/sedia/9` `#/en/latihan/c09/a` `#/en/latihan/c09/b` `#/en/latihan/c09/c` | `#/kala/en/future` `#/kala/en/perfect` `#/en/latihan/c09/d` | `focus:tenses/pp_ps@2` `focus:tenses/plans@2` `focus:tenses/report@2` `lesson:tenses-lesson` `talk:intro-company` | `focus:tenses@3` `talk:project-update` | `focus:tenses/future@4` |
 
 - ms A2: g:c14-g06 (semasa, sejak)
 - ms B1: ep:office/standup_update (ch15, fw:present_past_future). GAP: «telah» (formal perfective) has no ledger row
-- en A2: Kata-Kata Tenses & Frequency (Sam, 11 Dec 2026); no Hanashishou drill (HS band 1 episode lines only)
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): chapters 4 and 9
+- en A2: Kata-Kata Tenses & Frequency (Sam, 11 Dec 2026); no Hanashishou drill (HS band 1 episode lines only). English course (Sam, 23 Dec 2026: «Yes, link them»): going to
 - en C1: labelled "C1 stretch"; see flag 6
 
 ## frequency
@@ -49,11 +50,12 @@ Frequency and routine · 頻度と習慣 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/kala/ms/kali` `g:c04-g04` `f:c04-f02` `x04` | `#/kala/ms/kali/2` `g:c10-g03` `f:c10-f01` `x10` `x11` | **GAP** | **GAP** | **GAP** |
-| en † | `#/kala/en/often` | **GAP** | **GAP** | **GAP** | **GAP** |
+| en † | `#/kala/en/often` `#/en/latihan/c04/c` | **GAP** | **GAP** | **GAP** | **GAP** |
 
 - ms A1: c04 dialogue; x04 («kerap», «sekali»)
 - ms A2: x10, x11 «setiap pagi» frames (checked: x11 has the «setiap pagi» frame; x10's frame is «setiap hari»)
 - ms B1: («sering», «sesekali», «acap kali» have no ledger row)
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): now or every day
 - en B1: (only incidental in talk:small-talk)
 - en B2: (used to, would, tend to)
 
@@ -64,12 +66,12 @@ Telling the time and dates · 時刻と日付 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/nombor/hari` `#/nombor/bulan` `#/nombor/masa` `#/kala/ms/bila` `g:c04-g02` `g:c04-g03` `g:c04-g05` `f:c04-f01` `f:c04-f07` `g:c09-g05` | `#/kala/ms/bila/2` `f:c10-f02` `f:c17-f04` | `lf:specifies_time` `lf:deadline` `lf:duration` `#/tahap3/1` | `lf:specifies_time@3` `lf:deadline@3` `lf:duration@3` | `lf:specifies_time@4` `lf:deadline@4` `lf:duration@4` |
-| en † | **GAP** | `#/kala/en/when` `lf:specifies_time@1` | `focus:prepositions/time@2` | `focus:prepositions/time@3` | `focus:prepositions/time@4` |
+| en † | `#/en/sedia/4` `#/en/latihan/c04/a` | `#/kala/en/when` `lf:specifies_time@1` | `focus:prepositions/time@2` | `focus:prepositions/time@3` | `focus:prepositions/time@4` |
 
 - ms B1: Tahap 3 Bab 1 Di pejabat (ch17): a week of office times and dates (pukul, tarikh, Isnin to Sabtu), added with Sam's OK on 22 Dec 2026; HS ms ladders
 - ms B2: same, bands 3 to 4
 - ms C1: same
-- en A1: (no English Nombor & Masa)
+- en A1: (no English Nombor & Masa). English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 4
 - en A2: HS band 1 ladders
 - en C1: (1 item)
 
@@ -80,10 +82,12 @@ Numbers, money and quantity · 数・お金・量 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/nombor/nombor` `#/nombor/pecahan` `#/nombor/wang` `#/silap/ms/bilangan` `#/silap/ms/ganda` `g:c03-g02..g08` `f:c03-f01..f07` `g:c08-g02..g06` `f:c08-f01..f05` `x03` `x08` | `ep:daily-life/price_haggle` | **GAP** | **GAP** | **GAP** |
-| en † | **GAP** | **GAP** | `lesson:biz-numbers@2` | `lesson:biz-numbers@3` | `lesson:biz-numbers@4` |
+| en † | `#/en/sedia/3` `#/en/latihan/c03/a` `#/en/latihan/c03/b` `#/en/latihan/c03/c` | `#/en/sedia/8` `#/en/latihan/c08/a` `#/en/latihan/c08/b` `#/en/latihan/c08/c` `#/en/latihan/c08/d` | `lesson:biz-numbers@2` | `lesson:biz-numbers@3` | `lesson:biz-numbers@4` |
 
 - ms A1: ch8 counters
 - ms A2: GAP (no new quantity work in ch10 to 18)
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 3
+- en A2: English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 8
 - en B1: (plurals and countables error type)
 
 ## comparison
@@ -93,11 +97,12 @@ Comparison · 比較 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` `#/sifat/ms/abc` | `g:c16-g06` `f:c16-f05` `x18` `#/banding/ms/lebih/2` `#/banding/ms/sama/2` `#/banding/ms/paling/2` `#/banding/ms/mana/2` `#/banding/ms/ter/2` | `#/lanjut/imbuhan/ter` | **GAP** | **GAP** |
-| en † | **GAP** | **GAP** | `lesson:biz-numbers` | `lesson:biz-numbers` | **GAP** |
+| en † | **GAP** | `#/en/sedia/6` `#/en/latihan/c06/a` `#/en/latihan/c06/b` `#/en/latihan/c06/c` | `lesson:biz-numbers` | `lesson:biz-numbers` | **GAP** |
 
 - ms A1: x06 («dua kali ganda», «sebaik»); x07 («secepat»)
 - ms A2: g:c16-g06 (two ter-); x18 «lebih … daripada» frame
 - ms B1: Lanjutan Imbuhan ter- (ch17): «the most» sorted from «by accident»
+- en A2: English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 6
 - en B1: (comparing periods)
 - en B2: same
 
@@ -108,12 +113,13 @@ Place and direction · 場所と方向 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/silap/ms/di` `g:c02-g08` `g:c07-g02..g06` `f:c07-f01..f05` `x07` | `f:c12-f06` `f:c16-f01` `ep:daily-life/ask_directions` `fw:location_landmark_time` `ep:home-condo/visitor_parking` | `lf:precise_landmark` `#/lanjut/majmuk/bandar` `#/lanjut/majmuk/rumah` | `lf:precise_landmark@3` | **GAP** |
-| en † | **GAP** | `ep:daily-life/ask_directions` | `focus:prepositions/place@2` `lesson:prepositions-lesson` | `lesson:prepositions-lesson@3` | **GAP** |
+| en † | `#/en/sedia/7` `#/en/latihan/c07/a` `#/en/latihan/c07/b` | `ep:daily-life/ask_directions` `#/en/latihan/c07/c` | `focus:prepositions/place@2` `lesson:prepositions-lesson` | `lesson:prepositions-lesson@3` | **GAP** |
 
 - ms A2: ep:daily-life/ask_directions (ch14, fw:location_landmark_time); ep:home-condo/visitor_parking (ch14)
 - ms B1: Lanjutan Kata Majmuk (ch17): compound names of places in town and rooms at home (balai polis, lampu isyarat, kaki lima, bilik tidur), added on 23 Dec 2026 (Sam left the call to Claude)
 - ms B2: same
-- en A2: band 1
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 7
+- en A2: band 1. English course (Sam, 23 Dec 2026: «Yes, link them»): giving directions
 
 ## describing
 
@@ -122,10 +128,11 @@ Describing people and things · 人や物の描写 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `#/lanjut/simpulan` `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` | `lf:*@3` | **GAP** |
-| en † | **GAP** | `ep:daily-life/lost_wallet` | `talk:report-problem@2` `fw:problem_place_time` | `talk:describe-process@3` | **GAP** |
+| en † | `#/en/sedia/5` `#/en/latihan/c05/a` | `ep:daily-life/lost_wallet` | `talk:report-problem@2` `fw:problem_place_time` | `talk:describe-process@3` | **GAP** |
 
 - ms B1: Lanjutan Simpulan Bahasa (ch17): body-word idioms that describe people (baik hati, keras kepala); ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail)
 - ms B2: ms ladders band 3
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): chapter 5
 - en A2: band 1
 
 ## questions
@@ -135,10 +142,11 @@ Asking questions · 質問のしかた (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c02-g04` `g:c02-g12` `g:c03-g04` `g:c04-g05` `g:c05-g05` `g:c06-g06` `g:c07-g02` | `g:c11-g04` `f:c11-f03` `f:c11-f05` `f:c15-f05` | `lf:possibility_question` `lf:asks_back` `lf:tag_check` `fw:pause_ask_check` | `lf:possibility_question@3` `lf:asks_back@3` `lf:tag_check@3` `fw:pause_ask_check` | **GAP** |
-| en † | **GAP** | `lf:*@1` | `lesson:biz-calls@2` `email:ask-info` `fw:answer_detail_askback` | `lf:indirect_request` `lesson:biz-calls@3` | **GAP** |
+| en † | `#/en/latihan/c02/c` `#/en/latihan/c04/b` `#/en/latihan/c08/a` | `lf:*@1` | `lesson:biz-calls@2` `email:ask-info` `fw:answer_detail_askback` | `lf:indirect_request` `lesson:biz-calls@3` | **GAP** |
 
 - ms A1: g:c03 «berapa» (plan wrote g:c03 with no point number; g:c03-g04 is the point that teaches «berapa harga»)
 - ms B2: same, band 3
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): Do you / Are you, does, how many and how much
 - en A2: HS band 1 ladders
 
 ## requests-politeness
@@ -148,13 +156,14 @@ Requests and politeness · 依頼と丁寧さ (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c01-g03` `g:c01-g05` `f:c01-f04` `g:c08-g06` `f:c08-f05` `g:c09-g06` | `g:c11-g06` `g:c12-g02..g05` `f:c12-f01` `f:c12-f02` `f:c12-f05` `g:c13-g03` `f:c16-f06` | `ep:office/report_deadline` `fw:request_reason_deadline` `lf:polite_request` `lf:indirect_request` `#/tahap3/2` | `lf:*@3` | `lf:*@4` |
-| en † | **GAP** | `lf:basic_request@1` | `focus:softening/requests@2` `focus:softening/modals@2` `lesson:softening-lesson` `email:ask-info` `email:reschedule` | `focus:softening@3` `email:chase` `email:decline` | `focus:softening/advanced@4` `email:complaint` `email:apologise` |
+| en † | `#/en/latihan/c05/c` `#/en/sedia/8` | `lf:basic_request@1` | `focus:softening/requests@2` `focus:softening/modals@2` `lesson:softening-lesson` `email:ask-info` `email:reschedule` | `focus:softening@3` `email:chase` `email:decline` | `focus:softening/advanced@4` `email:complaint` `email:apologise` |
 
 - ms A1: g:c09-g06 («Sila»)
 - ms A2: Stage 2 compulsory request card (ch12)
 - ms B1: Tahap 3 Bab 2 Emel dan surat rasmi (ch17): formal emails and letters (dengan hormatnya, sukacita, sekian), added with Sam's OK on 22 Dec 2026; ep:office/report_deadline (fw:request_reason_deadline)
 - ms B2: ms ladders band 3. GAP: «mohon» has no ledger row
 - ms C1: ms ladders band 4
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): I'd like …, please; Can I …, please? (chapter 8)
 
 ## linking
 
@@ -163,12 +172,13 @@ Linking: reason, condition, contrast, purpose, sequence · つなぎ言葉（理
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c04-g08` `g:c05-g03` `g:c05-g05` `g:c07-g04` `g:c07-g05` | `g:c14-g02..g08` `f:c14-f01..f06` `x14` `f:c18-f04` | `lf:linked_clauses` `lf:reason_phrase` `lf:condition_clause` `lf:contrast` `#/tahap3/6` | `lf:linked_clauses@3` `lf:reason_phrase@3` `lf:condition_clause@3` `lf:contrast@3` | **GAP** |
-| en † | **GAP** | `lf:gives_reason@1` | `focus:softening/conditionals@2` `talk:opinion-proposal` `fw:point_reason_example_point` | `focus:softening/conditionals@3` `lesson:biz-negotiating` | `focus:softening/advanced@4` |
+| en † | `#/en/latihan/c05/b` | `lf:gives_reason@1` | `focus:softening/conditionals@2` `talk:opinion-proposal` `fw:point_reason_example_point` | `focus:softening/conditionals@3` `lesson:biz-negotiating` | `focus:softening/advanced@4` |
 
 - ms A1: g:c04-g08 (sebelum, selepas); g:c05-g03 (tetapi), g:c05-g05 (sebab, kerana); g:c07-g04 (kemudian), g:c07-g05 (kalau)
 - ms A2: f:c18-f04 (jadi)
 - ms B1: Tahap 3 Bab 6 Pendapat dan perbincangan (ch17): selain itu, kesimpulannya, pada pendapat saya, added with Sam's OK on 22 Dec 2026; (ms ladders)
 - ms B2: same, band 3
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): because, so, but
 - en C1: GAP: although, however, so that as a taught set
 
 ## modality
@@ -178,10 +188,11 @@ Permission, need and obligation · 許可・必要・義務 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c02-g12` | `g:c13-g03..g07` `f:c13-f02..f06` `x13` | `ep:health/clinic_registration` `ep:health/clinic_visit` `ep:health/pharmacy_advice` | **GAP** | **GAP** |
-| en † | **GAP** | **GAP** | `focus:softening/modals@2` `lesson:daily-health` | `focus:softening/modals@3` | **GAP** |
+| en † | `#/en/sedia/3` | **GAP** | `focus:softening/modals@2` `lesson:daily-health` | `focus:softening/modals@3` | **GAP** |
 
 - ms A1: g:c02-g12 («bolehkah»)
 - ms B1: ep:health/* (ch13 planned)
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): «Can I pay by …?» (chapter 3)
 
 ## passive
 
@@ -217,10 +228,11 @@ Inviting, accepting, declining · 誘う・受ける・断る (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | **GAP** | `g:c17-g02..g04` `f:c17-f01..f05` `x17` | `ep:social/weekend_plans` `ep:social/wedding_invite` `ep:office/team_dinner` | `lf:*@3` | **GAP** |
-| en † | **GAP** | `lf:*@1` | `lesson:daily-social@2` `fw:acknowledge_reason_alternative` | `lesson:daily-social@3` `email:decline` | **GAP** |
+| en † | `#/en/sedia/4` | `lf:*@1` | `lesson:daily-social@2` `fw:acknowledge_reason_alternative` | `lesson:daily-social@3` `email:decline` | **GAP** |
 
 - ms B1: (ch17)
 - ms B2: ms ladders band 3
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): «Are you free on …?» and the dialogue of chapter 4
 - en A2: HS band 1 ladders
 
 ## register
@@ -247,11 +259,12 @@ Greetings and introducing yourself · あいさつと自己紹介 (draft)
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
 | ms | `g:c01-g02..g06` `g:c02-g02..g14` `x01` `x02` | `g:c10-g06` | `ep:office/new_joiner` `#/lanjut/majmuk/orang` | **GAP** | **GAP** |
-| en † | **GAP** | `ep:tutorial/how_to_play` `ep:office/new_joiner` | `talk:intro-company@2` | **GAP** | **GAP** |
+| en † | `#/en/sedia/1` `#/en/latihan/c01/a` `#/en/latihan/c01/b` `#/en/latihan/c01/c` `#/en/sedia/2` `#/en/latihan/c02/a` `#/en/latihan/c02/b` | `ep:tutorial/how_to_play` `ep:office/new_joiner` | `talk:intro-company@2` | **GAP** | **GAP** |
 
 - ms A1: ch1, ch2
 - ms A2: g:c10-g06 (berasal, bekerja, bernama)
 - ms B1: Lanjutan Kata Majmuk (ch17): compound words for family and the people around you (ibu bapa, suami isteri, rakan sekerja), added on 23 Dec 2026 (Sam left the call to Claude)
+- en A1: English course (Sam, 23 Dec 2026: «Yes, link them»): chapters 1 and 2
 - en A2: band 1
 
 ## ms-affixes

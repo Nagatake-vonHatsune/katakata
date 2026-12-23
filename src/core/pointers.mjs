@@ -86,6 +86,14 @@ export function resolvePointer(ptr, lang, kk, hs) {
       return [];
     case 'route': {
       const { route, arg, sub } = p;
+      // A screen of the English course (`en/sedia/<chapter>`, `en/latihan/<pack>[/<step>]`), on en rungs (Sam, 23 Dec 2026: «Yes, link them»).
+      if (route === 'en') {
+        if (lang !== 'en') return bad('the English course belongs on en rungs');
+        const step = p.rest?.[0];
+        if (arg === 'sedia' && sub && kk.enChapters?.has(Number(sub)) && !p.extra) return [];
+        if (arg === 'latihan' && kk.enDrills?.has(sub) && p.extra <= 1 && (!step || kk.enDrills.get(sub).has(step))) return [];
+        return bad(`the English course has no page "${[arg, sub, ...(p.rest ?? [])].filter(Boolean).join('/')}" (en/sedia/<chapter> or en/latihan/<cNN>[/<step>])`);
+      }
       // Tenses & Frequency (`kala/en`, the English side of Sudah & Selalu) belongs on en rungs; every other Kata-Kata route on ms rungs.
       const english = route === 'kala' && arg === 'en';
       const wrong = english ? (lang === 'en' ? [] : bad('Tenses & Frequency pointers (kala/en) belong on en rungs')) : onlyMs();

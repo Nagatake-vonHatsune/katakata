@@ -102,8 +102,8 @@ describe('concept ladders (content/concepts/)', () => {
   });
   it('counts pointers and GAPs per language', () => {
     const t = conceptStats(doc).find((s: any) => s.id === 'frequency');
-    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026)
-    expect(t.langs.en).toEqual({ pointers: 1, gaps: 4 });
+    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026) and the English course's «now or every day» (23 Dec)
+    expect(t.langs.en).toEqual({ pointers: 2, gaps: 4 });
     expect(t.langs.ms.gaps).toBe(3);
   });
 });

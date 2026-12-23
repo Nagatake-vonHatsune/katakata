@@ -17,6 +17,7 @@
 // Words: core ledger rows only, each placed no later than its step's chapter (tests/unit/silap.test.ts runs the stage checker on
 // every right sentence, and checks that the slips use only words placed by then). Practice only: no record, nothing written.
 // Route #/silap/ms[/<pack>[/<step>]]. Japanese is a draft (`ja_review: pending`).
+// The question engine below also runs another course's drills (src/core/latihan.ts), whose steps come from content files.
 
 export type Rng = () => number;
 export const SILAP_JA_REVIEW = 'pending';
@@ -27,16 +28,19 @@ export const SILAP_PACKS: SilapPackId[] = ['salam', 'ganti', 'susunan', 'tidak',
 export const SILAP_PACK_MS: Record<SilapPackId, string> = { salam: 'Salam & Sapaan', modal: 'Boleh, Perlu, Patut', cakap: 'Cakap & Tulis', ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah', bilangan: 'Penjodoh Bilangan', di: 'Di & di-', ganda: 'Kata Ganda' };
 export const SILAP_PACK_ICON: Record<SilapPackId, string> = { salam: '👋', modal: '💊', cakap: '💬', ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰', bilangan: '🧮', di: '📍', ganda: '🔁' };
 
-export type SilapDir = 'read' | 'gap' | 'build' | 'fix';
+/** hear: read with the text hidden and spoken (a course drill's: thirteen or thirty). */
+export type SilapDir = 'read' | 'gap' | 'build' | 'fix' | 'hear';
 /** A wrong choice and the slip note that explains it (an i18n key under silap.slip., given {w}: the wrong word or sentence). */
 export interface SilapWrong { w: string; note: string }
-export interface Meaning { en: string; ja: string }
+/** `my`: the meaning in Malay, where Malay is a support language (another course's drills). */
+export interface Meaning { en: string; ja: string; my?: string }
 export interface SilapItem {
   /** The right Malay sentence. */
   ms: string;
   /** Its meaning. */
   en: string;
   ja: string;
+  my?: string;
   /** The situation, when the right choice depends on it (who you are talking to, everyday speech or formal writing). */
   ctx?: Meaning;
   /** A Malay line said first (the question a short answer replies to). */
@@ -52,7 +56,7 @@ export interface SilapItem {
 }
 
 export interface SilapStep {
-  pack: SilapPackId;
+  pack: string;
   id: string;
   /** The Malay headline. */
   ms: string;
@@ -70,12 +74,14 @@ export interface SilapStep {
   link?: string;
   linkLabel?: string;
   items: () => SilapItem[];
+  /** Another course's drill: the language its sentences are in (absent: Malay). */
+  lang?: string;
 }
 
 // ---------------------------------------------------------------- helpers
 
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
-const low = (s: string) => (/^(Encik|Puan|Cik|Pak cik|Mak cik|Cikgu|Ali|Siti|Farah|Hafiz|Kenji|Yuki|Tanaka|Rahman|Lim|Kumar|Devi|KL|PJ|Osaka|Shah Alam)\b/.test(s) ? s : s ? s[0].toLowerCase() + s.slice(1) : s);
+const low = (s: string) => (/^(Encik|Puan|Cik|Pak cik|Mak cik|Cikgu|Ali|Siti|Farah|Hafiz|Kenji|Yuki|Tanaka|Rahman|Lim|Kumar|Devi|KL|PJ|Osaka|Shah Alam|I|Mr|Mrs|Ms|Mei Ling|Nora|Aini|Japan|Malaysia|English|Japanese|Malaysian|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/.test(s) ? s : s ? s[0].toLowerCase() + s.slice(1) : s);
 /** Join the parts of a sentence (an empty part leaves no double space). */
 export const join = (...parts: string[]) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
 /** A gap: the sentence before the gap, the right word, the sentence after it. */
@@ -1572,16 +1578,17 @@ export const tilesOf = (ms: string): string[] => {
 export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.random, item?: SilapItem): SilapQuestion {
   const pool = silapPool(step);
   const it = item ?? pick(rng, pool);
-  if (dir === 'read') {
+  if (dir === 'read' || dir === 'hear') {
+    const mean = (o: SilapItem): Meaning => ({ en: o.en, ja: o.ja, ...(o.my ? { my: o.my } : {}) });
     const seen = new Set([it.en]);
     const wrong: Meaning[] = [];
-    for (const m of [...shuffled(rng, it.readWrong ?? []), ...shuffled(rng, pool).map((o) => ({ en: o.en, ja: o.ja }))]) {
+    for (const m of [...shuffled(rng, it.readWrong ?? []), ...shuffled(rng, pool).map(mean)]) {
       if (wrong.length >= 2) break;
       if (seen.has(m.en)) continue;
       seen.add(m.en);
       wrong.push(m);
     }
-    const options = shuffled(rng, [{ meaning: { en: it.en, ja: it.ja } }, ...wrong.map((m) => ({ meaning: m }))]);
+    const options = shuffled(rng, [{ meaning: mean(it) }, ...wrong.map((m) => ({ meaning: m }))]);
     return { step, dir, item: it, options, answer: options.findIndex((o) => o.meaning!.en === it.en) };
   }
   if (dir === 'gap') {
@@ -1595,7 +1602,7 @@ export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.ra
   // build: the sentence's words and one decoy (a wrong word of the gap if it is not already in the sentence, or one of the step's).
   const words = tilesOf(it.ms);
   const have = new Set(words.map((w) => w.toLowerCase()));
-  const candidates = [...it.gap.wrong.flatMap((w) => w.w.split(/\s+/)), ...step.decoys].map((w) => w.toLowerCase()).filter((w) => w && !have.has(w));
+  const candidates = [...it.gap.wrong.flatMap((w) => w.w.split(/\s+/)), ...step.decoys].map((w) => (step.lang ? low(w) : w.toLowerCase())).filter((w) => w && !have.has(w.toLowerCase()));
   const decoy = candidates.length ? pick(rng, candidates) : null;
   const accept = [...new Set([it.ms, ...(it.alts ?? [])].map(normal))];
   return { step, dir, item: it, options: [], answer: -1, tiles: shuffled(rng, decoy ? [...words, decoy] : words), accept };
