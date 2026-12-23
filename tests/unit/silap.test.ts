@@ -136,12 +136,16 @@ describe('questions and rounds', () => {
       }
   });
   it('a repeat run of a step shares no sentence with the run before it', () => {
-    forgetRecent();
-    for (const step of SILAP_STEPS) {
-      const a = freshRound(`t:${step.pack}:${step.id}`, () => silapRound(step), (q) => itemId(q.item));
-      const b = freshRound(`t:${step.pack}:${step.id}`, () => silapRound(step), (q) => itemId(q.item));
-      const ids = new Set(a.map((q) => itemId(q.item)));
-      expect(b.filter((q) => ids.has(itemId(q.item))).length, name(step)).toBe(0);
+    // Seeded, so the same rounds are drawn every time the test runs: a chance repeat can't fail it now and then.
+    for (let seed = 1; seed <= 5; seed++) {
+      forgetRecent();
+      const rng = seeded(seed);
+      for (const step of SILAP_STEPS) {
+        const a = freshRound(`t:${step.pack}:${step.id}`, () => silapRound(step, rng), (q) => itemId(q.item));
+        const b = freshRound(`t:${step.pack}:${step.id}`, () => silapRound(step, rng), (q) => itemId(q.item));
+        const ids = new Set(a.map((q) => itemId(q.item)));
+        expect(b.filter((q) => ids.has(itemId(q.item))).length, `${name(step)}, seed ${seed}`).toBe(0);
+      }
     }
   });
 });

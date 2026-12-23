@@ -1,0 +1,269 @@
+{
+  "chapter": 18,
+  "part": 2,
+  "title": {
+    "ms": "Surat Emi",
+    "en": "Emi's letter",
+    "ja": "エミさんの手紙"
+  },
+  "setting": {
+    "en": "Emi writes to a friend about her life in Malaysia.",
+    "ja": "エミさんが友だちに、マレーシアでの生活について書きました。"
+  },
+  "frames": [
+    "ms-c18-f01",
+    "ms-c18-f03",
+    "ms-c18-f05"
+  ],
+  "pools": {
+    "n": [
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      },
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      }
+    ],
+    "lost": [
+      {
+        "ms": "dompet",
+        "en": "wallet",
+        "ja": "財布"
+      },
+      {
+        "ms": "payung",
+        "en": "umbrella",
+        "ja": "傘"
+      },
+      {
+        "ms": "telefon",
+        "en": "phone",
+        "ja": "電話"
+      }
+    ],
+    "where": [
+      {
+        "ms": "kafe",
+        "en": "at a café",
+        "ja": "カフェ"
+      },
+      {
+        "ms": "bas",
+        "en": "on the bus",
+        "ja": "バス"
+      },
+      {
+        "ms": "klinik",
+        "en": "at the clinic",
+        "ja": "クリニック"
+      }
+    ],
+    "goal": [
+      {
+        "ms": "berbual dengan jiran",
+        "en": "chat with the neighbours",
+        "ja": "近所の人と話せる"
+      },
+      {
+        "ms": "membaca surat khabar",
+        "en": "read the newspaper",
+        "ja": "新聞が読める"
+      },
+      {
+        "ms": "bekerja dengan lebih mudah",
+        "en": "work more easily",
+        "ja": "仕事がもっと楽にできる"
+      }
+    ],
+    "ev": [
+      {
+        "ms": "jamuan makan malam",
+        "en": "a dinner",
+        "ja": "夕食会"
+      },
+      {
+        "ms": "pesta",
+        "en": "a party",
+        "ja": "パーティー"
+      },
+      {
+        "ms": "rumah terbuka",
+        "en": "an open house",
+        "ja": "オープンハウス"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Apa khabar? Sudah {n} bulan saya bekerja di Kuala Lumpur.",
+      "en": "How are you? I've been working in Kuala Lumpur for {n} months.",
+      "ja": "お元気ですか。クアラルンプールで働いて{n}か月になります。"
+    },
+    {
+      "ms": "Mula-mula saya takut bercakap bahasa Melayu, tetapi sekarang saya tidak segan lagi.",
+      "en": "At first I was afraid to speak Malay, but now I'm not shy any more.",
+      "ja": "初めはマレー語を話すのがこわかったですが、今はもうはずかしくありません。"
+    },
+    {
+      "ms": "Saya belajar setiap malam supaya saya boleh {goal}.",
+      "en": "I study every night so that I can {goal}.",
+      "ja": "{goal}ように、毎晩勉強しています。"
+    },
+    {
+      "ms": "Minggu lepas saya tertinggal {lost} di {where}. Lelaki yang jumpa {lost} itu menelefon saya. Dia sangat baik!",
+      "en": "Last week I left my {lost} {where}. The man who found the {lost} phoned me. He is very kind!",
+      "ja": "先週、{where}に{lost}を忘れてしまいました。{lost}を見つけた人が電話をくれました。本当に親切です！"
+    },
+    {
+      "ms": "Saya dijemput oleh jiran saya ke {ev} pada hujung minggu ini. Saya akan membuat kek dan membawa kek itu.",
+      "en": "My neighbour has invited me to {ev} this weekend. I'll make a cake and take it.",
+      "ja": "今週末、近所の人が{ev}に招待してくれました。ケーキを作って持って行きます。"
+    },
+    {
+      "ms": "Sudikah awak datang ke sini tahun depan? Kalau awak datang, saya akan tunjukkan tempat yang paling cantik!",
+      "en": "Would you like to come here next year? If you come, I'll show you the most beautiful places!",
+      "ja": "来年、こちらに来ませんか。来てくれたら、一番きれいな所を案内します！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Sudah berapa bulan Emi bekerja di Kuala Lumpur?",
+        "en": "How many months has Emi worked in Kuala Lumpur?",
+        "ja": "エミさんはクアラルンプールで何か月働いていますか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apa yang tertinggal?",
+        "en": "What was left behind?",
+        "ja": "何を忘れましたか。"
+      },
+      "slot": "lost"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Emi tertinggal {lost} di {where}.",
+        "en": "Emi left her {lost} {where}.",
+        "ja": "エミさんは{where}に{lost}を忘れました。"
+      },
+      "slot": "where"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Emi belajar setiap malam supaya dia boleh ...",
+        "en": "Emi studies every night so that she can ...",
+        "ja": "エミさんは何のために毎晩勉強していますか。"
+      },
+      "slot": "goal"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hujung minggu ini Emi pergi ke mana?",
+        "en": "Where is Emi going this weekend?",
+        "ja": "エミさんは今週末どこへ行きますか。"
+      },
+      "slot": "ev"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Sekarang bagaimana Emi rasa apabila bercakap bahasa Melayu?",
+        "en": "How does Emi feel now when she speaks Malay?",
+        "ja": "今、マレー語を話すとき、エミさんはどう感じますか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak segan lagi",
+          "en": "Not shy any more",
+          "ja": "もうはずかしくない"
+        },
+        {
+          "ms": "Masih takut",
+          "en": "Still afraid",
+          "ja": "まだこわい"
+        },
+        {
+          "ms": "Bosan",
+          "en": "Bored",
+          "ja": "退屈"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapa yang membuat kek itu?",
+        "en": "Who makes the cake?",
+        "ja": "ケーキを作るのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Emi",
+          "en": "Emi",
+          "ja": "エミさん"
+        },
+        {
+          "ms": "Jiran Emi",
+          "en": "Emi's neighbour",
+          "ja": "近所の人"
+        },
+        {
+          "ms": "Lelaki di kedai",
+          "en": "A man in a shop",
+          "ja": "店の人"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apa yang Emi mahu kawannya buat?",
+        "en": "What does Emi want her friend to do?",
+        "ja": "エミさんは友だちに何をしてほしいですか。"
+      },
+      "options": [
+        {
+          "ms": "Datang ke Malaysia",
+          "en": "Come to Malaysia",
+          "ja": "マレーシアに来る"
+        },
+        {
+          "ms": "Belajar bahasa Melayu",
+          "en": "Study Malay",
+          "ja": "マレー語を勉強する"
+        },
+        {
+          "ms": "Menghantar kek",
+          "en": "Send a cake",
+          "ja": "ケーキを送る"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

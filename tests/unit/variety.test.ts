@@ -90,8 +90,8 @@ function rows(): Row[] {
   }
   // Bacaan: each passage's question bank.
   for (const f of readdirSync('content/bacaan').filter((x) => x.endsWith('.json')).sort()) {
-    const p = JSON.parse(readFileSync(`content/bacaan/${f}`, 'utf8')) as { chapter: number; questions: unknown[] };
-    add('Bacaan', `bacaan:${p.chapter}`, p.questions.length, BACAAN_MIN);
+    const p = JSON.parse(readFileSync(`content/bacaan/${f}`, 'utf8')) as { chapter: number; part?: number; questions: unknown[] };
+    add('Bacaan', `bacaan:${p.chapter}${p.part === 2 ? ':2' : ''}`, p.questions.length, BACAAN_MIN);
   }
   return out;
 }

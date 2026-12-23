@@ -1,0 +1,261 @@
+{
+  "chapter": 15,
+  "part": 2,
+  "title": {
+    "ms": "Yang mana satu adik Rina?",
+    "en": "Which one is Rina's brother?",
+    "ja": "リナさんの弟はどの人？"
+  },
+  "setting": {
+    "en": "Ken is at the station to meet Rina's younger brother. He phones Rina.",
+    "ja": "ケンさんが駅でリナさんの弟を待っています。リナさんに電話します。"
+  },
+  "frames": [
+    "ms-c15-f01",
+    "ms-c15-f03",
+    "ms-c15-f04",
+    "ms-c15-f05"
+  ],
+  "pools": {
+    "hair": [
+      {
+        "ms": "pendek",
+        "en": "short",
+        "ja": "短い"
+      },
+      {
+        "ms": "panjang",
+        "en": "long",
+        "ja": "長い"
+      },
+      {
+        "ms": "hitam",
+        "en": "black",
+        "ja": "黒い"
+      },
+      {
+        "ms": "kelabu",
+        "en": "grey",
+        "ja": "グレーの"
+      }
+    ],
+    "shirt": [
+      {
+        "ms": "biru",
+        "en": "blue",
+        "ja": "青い"
+      },
+      {
+        "ms": "putih",
+        "en": "white",
+        "ja": "白い"
+      },
+      {
+        "ms": "hijau",
+        "en": "green",
+        "ja": "緑の"
+      },
+      {
+        "ms": "merah",
+        "en": "red",
+        "ja": "赤い"
+      }
+    ],
+    "bag": [
+      {
+        "ms": "coklat",
+        "en": "brown",
+        "ja": "茶色"
+      },
+      {
+        "ms": "hitam",
+        "en": "black",
+        "ja": "黒"
+      },
+      {
+        "ms": "kuning",
+        "en": "yellow",
+        "ja": "黄色"
+      }
+    ],
+    "feat": [
+      {
+        "ms": "zip yang besar",
+        "en": "a big zip",
+        "ja": "大きいファスナー"
+      },
+      {
+        "ms": "tali yang panjang",
+        "en": "a long strap",
+        "ja": "長いひも"
+      },
+      {
+        "ms": "poket yang banyak",
+        "en": "a lot of pockets",
+        "ja": "たくさんのポケット"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Ken",
+      "ms": "Rina, stesen ini ramai orang! Adik awak yang bagaimana?",
+      "en": "Rina, this station is full of people! What does your brother look like?",
+      "ja": "リナさん、駅は人がいっぱいです！弟さんはどんな人ですか。"
+    },
+    {
+      "who": "Rina",
+      "ms": "Dia kurus dan tinggi. Rambutnya {hair}, dan dia memakai baju {shirt}.",
+      "en": "He's thin and tall. He has {hair} hair and he's wearing a {shirt} shirt.",
+      "ja": "やせていて、背が高いです。{hair}髪で、{shirt}シャツを着ています。"
+    },
+    {
+      "who": "Ken",
+      "ms": "Lelaki yang memakai topi itu?",
+      "en": "The man in the hat?",
+      "ja": "帽子をかぶっている人ですか。"
+    },
+    {
+      "who": "Rina",
+      "ms": "Bukan! Adik saya tidak suka topi. Dia memakai cermin mata yang bulat.",
+      "en": "No! My brother doesn't like hats. He wears round glasses.",
+      "ja": "いいえ！弟は帽子が好きじゃないんです。丸い眼鏡をかけています。"
+    },
+    {
+      "who": "Ken",
+      "ms": "Baik. Dia ada beg?",
+      "en": "OK. Does he have a bag?",
+      "ja": "わかりました。かばんは持っていますか。"
+    },
+    {
+      "who": "Rina",
+      "ms": "Ya, beg yang berwarna {bag} dan ada {feat}.",
+      "en": "Yes, a {bag} bag with {feat}.",
+      "ja": "はい、{bag}で、{feat}があるかばんです。"
+    },
+    {
+      "who": "Ken",
+      "ms": "Oh, itu dia! Dia sedang tidur di atas beg itu.",
+      "en": "Ah, that's him! He's sleeping on it.",
+      "ja": "ああ、いました！そのかばんの上で寝ています。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Rambut adik Rina bagaimana?",
+        "en": "What is Rina's brother's hair like?",
+        "ja": "リナさんの弟の髪はどうですか。"
+      },
+      "slot": "hair"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dia memakai baju berwarna apa?",
+        "en": "What colour is his shirt?",
+        "ja": "何色のシャツを着ていますか。"
+      },
+      "slot": "shirt"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Beg dia berwarna {bag}.",
+        "en": "His bag is {bag}.",
+        "ja": "かばんの色は{bag}です。"
+      },
+      "slot": "bag"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Beg itu ada apa?",
+        "en": "What does the bag have?",
+        "ja": "そのかばんには何がありますか。"
+      },
+      "slot": "feat"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapakah lelaki yang memakai topi itu?",
+        "en": "Who is the man in the hat?",
+        "ja": "帽子の人はだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Orang lain",
+          "en": "Someone else",
+          "ja": "別の人"
+        },
+        {
+          "ms": "Adik Rina",
+          "en": "Rina's brother",
+          "ja": "リナさんの弟"
+        },
+        {
+          "ms": "Kawan Rina",
+          "en": "Rina's friend",
+          "ja": "リナさんの友だち"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Cermin mata adik Rina bagaimana?",
+        "en": "What are his glasses like?",
+        "ja": "弟さんの眼鏡はどんな形ですか。"
+      },
+      "options": [
+        {
+          "ms": "Bulat",
+          "en": "Round",
+          "ja": "丸い"
+        },
+        {
+          "ms": "Segi empat",
+          "en": "Square",
+          "ja": "四角い"
+        },
+        {
+          "ms": "Dia tidak memakai cermin mata",
+          "en": "He doesn't wear glasses",
+          "ja": "眼鏡はかけていない"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Adik Rina sedang buat apa?",
+        "en": "What is Rina's brother doing?",
+        "ja": "リナさんの弟は何をしていますか。"
+      },
+      "options": [
+        {
+          "ms": "Tidur",
+          "en": "Sleeping",
+          "ja": "寝ている"
+        },
+        {
+          "ms": "Mencari Ken",
+          "en": "Looking for Ken",
+          "ja": "ケンさんを探している"
+        },
+        {
+          "ms": "Menelefon Rina",
+          "en": "Phoning Rina",
+          "ja": "リナさんに電話している"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}
