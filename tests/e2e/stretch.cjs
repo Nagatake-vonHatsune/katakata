@@ -218,6 +218,7 @@ async function play(page, hooks = {}) {
   // 3. The chapter 2 dialogue (10 reply steps, 6 needed): 40 % leaves its 🔥 out, 60 % lights it (1 -> 2 flames).
   const n2 = replyIds(2).length;
   const need2 = Math.ceil((n2 * 3) / 5);
+  let plays = 0;
   const playDialogue2 = async (right) => {
     await page.goto(BASE + '#/sedia/2');
     await page.reload();
@@ -226,6 +227,9 @@ async function play(page, hooks = {}) {
     assert(r.firstTries === n2, `chapter 2 dialogue: ${n2} first tries (got ${r.firstTries})`);
     const score = (await page.locator('.summary .dialogue-result .dialogue-score').innerText()).trim();
     assert(score === `${right}/${n2}・合格に${need2}問`, `the summary shows the score and how many were needed: «${score}»`);
+    // The score is written to the device just after the summary appears; a reload in that instant would lose it.
+    plays++;
+    for (let i = 0; i < 50 && (await readState(page)).dialogues.c02?.plays !== plays; i++) await page.waitForTimeout(100);
     await page.goto(BASE + '#/sedia');
     await page.reload(); // leave the summary (hash changes are ignored until the session is closed)
     await page.waitForSelector('.sedia-row');
