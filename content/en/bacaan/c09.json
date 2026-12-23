@@ -1,0 +1,329 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 9,
+  "title": {
+    "text": "Hello from the island",
+    "meaning": {
+      "ja": "島からこんにちは",
+      "ms": "Salam dari pulau"
+    }
+  },
+  "setting": {
+    "en": "Yuki writes to her colleague, Ms Aini, from her holiday.",
+    "ja": "ユキさんが休暇先から、同僚のアイニさんに書いています。",
+    "ms": "Yuki menulis kepada rakan sekerjanya, Cik Aini, semasa bercuti."
+  },
+  "patterns": [
+    "en-c09-f01",
+    "en-c09-f02",
+    "en-c09-f03",
+    "en-c09-f05",
+    "en-c09-f07"
+  ],
+  "pools": {
+    "when": [
+      {
+        "text": "on Friday evening",
+        "meaning": {
+          "ja": "金曜日の夜",
+          "ms": "pada malam Jumaat"
+        }
+      },
+      {
+        "text": "last night",
+        "meaning": {
+          "ja": "昨夜",
+          "ms": "malam tadi"
+        }
+      },
+      {
+        "text": "two days ago",
+        "meaning": {
+          "ja": "2日前",
+          "ms": "dua hari lalu"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "my parents",
+        "meaning": {
+          "ja": "両親",
+          "ms": "ibu bapa saya"
+        }
+      },
+      {
+        "text": "my sister",
+        "meaning": {
+          "ja": "姉",
+          "ms": "kakak saya"
+        }
+      },
+      {
+        "text": "two friends",
+        "meaning": {
+          "ja": "友達二人",
+          "ms": "dua orang kawan"
+        }
+      }
+    ],
+    "ate": [
+      {
+        "text": "fresh fish",
+        "meaning": {
+          "ja": "新鮮な魚",
+          "ms": "ikan segar"
+        }
+      },
+      {
+        "text": "spicy noodles",
+        "meaning": {
+          "ja": "辛い麺",
+          "ms": "mi pedas"
+        }
+      },
+      {
+        "text": "chicken rice",
+        "meaning": {
+          "ja": "チキンライス",
+          "ms": "nasi ayam"
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "visit a market",
+        "meaning": {
+          "ja": "市場に行く",
+          "ms": "melawat pasar"
+        }
+      },
+      {
+        "text": "walk to the beach",
+        "meaning": {
+          "ja": "ビーチまで歩く",
+          "ms": "berjalan kaki ke pantai"
+        }
+      },
+      {
+        "text": "buy some gifts",
+        "meaning": {
+          "ja": "お土産を買う",
+          "ms": "membeli hadiah"
+        }
+      },
+      {
+        "text": "take a lot of photos",
+        "meaning": {
+          "ja": "写真をたくさん撮る",
+          "ms": "mengambil banyak gambar"
+        }
+      }
+    ],
+    "back": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "hari Isnin"
+        }
+      },
+      {
+        "text": "Tuesday",
+        "meaning": {
+          "ja": "火曜日",
+          "ms": "hari Selasa"
+        }
+      },
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Yuki",
+      "text": "Hi, Aini! I'm on holiday with {who}. We arrived {when}.",
+      "meaning": {
+        "ja": "アイニさん、こんにちは！{who}と休暇中です。{when}に着きました。",
+        "ms": "Hai, Aini! Saya bercuti dengan {who}. Kami tiba {when}."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "It was too late for dinner, so we didn't go out.",
+      "meaning": {
+        "ja": "夕食には遅すぎたので、出かけませんでした。",
+        "ms": "Sudah terlalu lewat untuk makan malam, jadi kami tidak keluar."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "But today was great! We swam in the sea and ate {ate}.",
+      "meaning": {
+        "ja": "でも今日は最高でした！海で泳いで、{ate}を食べました。",
+        "ms": "Tetapi hari ini seronok! Kami berenang di laut dan makan {ate}."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "Tomorrow we're going to {plan}, but maybe it'll rain.",
+      "meaning": {
+        "ja": "明日は{plan}予定ですが、雨が降るかもしれません。",
+        "ms": "Esok kami akan {plan}, tetapi mungkin hujan."
+      }
+    },
+    {
+      "who": "Yuki",
+      "text": "I'll see you at work on {back}!",
+      "meaning": {
+        "ja": "{back}に会社で会いましょう！",
+        "ms": "Jumpa di tempat kerja pada {back}!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did Yuki arrive?",
+          "ja": "ユキさんはいつ着きましたか。",
+          "ms": "Bilakah Yuki tiba?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is with her?",
+          "ja": "だれと一緒ですか。",
+          "ms": "Dengan siapakah dia bercuti?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "ate",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did they eat today?",
+          "ja": "今日、何を食べましたか。",
+          "ms": "Apakah yang mereka makan hari ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "plan",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the plan for tomorrow?",
+          "ja": "明日の予定は何ですか。",
+          "ms": "Apakah rancangan esok?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "back",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does she start work again?",
+          "ja": "いつ仕事に戻りますか。",
+          "ms": "Bilakah dia kembali bekerja?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "when",
+      "q": {
+        "text": "We arrived {when}.",
+        "meaning": {
+          "en": "They arrived {when}.",
+          "ja": "{when}に着きました。",
+          "ms": "Mereka tiba {when}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "plan",
+      "q": {
+        "text": "Tomorrow we're going to {plan}.",
+        "meaning": {
+          "en": "They are going to {plan}.",
+          "ja": "明日は{plan}予定です。",
+          "ms": "Mereka akan {plan}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "ate",
+      "q": {
+        "text": "We ate {ate}.",
+        "meaning": {
+          "en": "They ate {ate}.",
+          "ja": "{ate}を食べました。",
+          "ms": "Mereka makan {ate}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why didn't they go out on the first evening?",
+          "ja": "最初の夜、出かけなかったのはなぜですか。",
+          "ms": "Mengapakah mereka tidak keluar pada malam pertama?"
+        }
+      },
+      "options": [
+        {
+          "text": "It rained a lot.",
+          "meaning": {
+            "en": "The weather was bad.",
+            "ja": "雨がたくさん降ったから。",
+            "ms": "Hujan lebat."
+          }
+        },
+        {
+          "text": "It was too late.",
+          "meaning": {
+            "en": "The time was wrong for dinner.",
+            "ja": "遅すぎたから。",
+            "ms": "Sudah terlalu lewat."
+          }
+        },
+        {
+          "text": "They were sick.",
+          "meaning": {
+            "en": "They needed a doctor.",
+            "ja": "具合が悪かったから。",
+            "ms": "Mereka sakit."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,1284 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c09",
+  "chapter": 9,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Yesterday and tomorrow",
+    "ja": "昨日と明日",
+    "ms": "Semalam dan esok"
+  },
+  "can": {
+    "en": "Say what you did, ask about someone's weekend, and talk about your plans.",
+    "ja": "したことを言い、週末のことをたずね、これからの予定を話すことができます。",
+    "ms": "Menceritakan perkara yang telah dibuat, bertanya tentang hujung minggu seseorang, dan bercakap tentang rancangan anda."
+  },
+  "cards": [
+    {
+      "id": "en-c09-001",
+      "text": "yesterday",
+      "pos": "adverb",
+      "meaning": {
+        "en": "The day before today.",
+        "ja": "昨日",
+        "ms": "semalam"
+      }
+    },
+    {
+      "id": "en-c09-002",
+      "text": "last night",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The night before today.",
+        "ja": "昨夜",
+        "ms": "malam tadi"
+      },
+      "note": {
+        "en": "“Last night”, not “yesterday night”. But “yesterday morning”.",
+        "ja": "「昨日の夜」は last night です。yesterday night とは言いません。「昨日の朝」は yesterday morning です。",
+        "ms": "“Last night”, bukan “yesterday night”. Tetapi “yesterday morning” betul."
+      }
+    },
+    {
+      "id": "en-c09-003",
+      "text": "last week",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The week before this one.",
+        "ja": "先週",
+        "ms": "minggu lepas"
+      },
+      "note": {
+        "en": "No “in” or “on”: “I came last week”. The same for last month and last year.",
+        "ja": "in や on は付けません。last month、last year も同じです。",
+        "ms": "Tanpa “in” atau “on”. Sama dengan last month dan last year."
+      },
+      "near": [
+        "last"
+      ]
+    },
+    {
+      "id": "en-c09-004",
+      "text": "last",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The one before now: last Friday.",
+        "ja": "この前の・先〜",
+        "ms": "lepas (yang sebelum ini)"
+      },
+      "near": [
+        "last week"
+      ]
+    },
+    {
+      "id": "en-c09-005",
+      "text": "ago",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before now: two days ago.",
+        "ja": "〜前",
+        "ms": "yang lalu"
+      },
+      "note": {
+        "en": "The time comes first: “three days ago”.",
+        "ja": "期間が先です。three days ago（3日前）",
+        "ms": "Tempoh disebut dahulu: “three days ago”."
+      }
+    },
+    {
+      "id": "en-c09-006",
+      "text": "month",
+      "pos": "noun",
+      "meaning": {
+        "en": "January, February and so on; about 30 days.",
+        "ja": "月",
+        "ms": "bulan"
+      }
+    },
+    {
+      "id": "en-c09-007",
+      "text": "year",
+      "pos": "noun",
+      "meaning": {
+        "en": "Twelve months.",
+        "ja": "年",
+        "ms": "tahun"
+      }
+    },
+    {
+      "id": "en-c09-008",
+      "text": "next",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The one after now: next month.",
+        "ja": "次の・来〜",
+        "ms": "depan, akan datang"
+      }
+    },
+    {
+      "id": "en-c09-009",
+      "text": "tonight",
+      "pos": "adverb",
+      "meaning": {
+        "en": "The evening or night of today.",
+        "ja": "今夜",
+        "ms": "malam ini"
+      }
+    },
+    {
+      "id": "en-c09-010",
+      "text": "was",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Is” and “am”, before now.",
+        "ja": "〜だった・いた（am / is の過去）",
+        "ms": "(dahulu, untuk am / is)"
+      },
+      "note": {
+        "en": "I was, he was, she was; you were, we were, they were.",
+        "ja": "I / he / she / it は was、you / we / they は were です。",
+        "ms": "I / he / she / it → was; you / we / they → were."
+      },
+      "forms": [
+        "wasn't"
+      ],
+      "near": [
+        "were"
+      ]
+    },
+    {
+      "id": "en-c09-011",
+      "text": "were",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Are”, before now.",
+        "ja": "〜だった・いた（are の過去）",
+        "ms": "(dahulu, untuk are)"
+      },
+      "forms": [
+        "weren't"
+      ],
+      "near": [
+        "was"
+      ]
+    },
+    {
+      "id": "en-c09-012",
+      "text": "did",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Do” and “does”, before now. It makes a question.",
+        "ja": "〜しましたか（do / does の過去）",
+        "ms": "adakah (untuk perkara lepas)"
+      },
+      "note": {
+        "en": "After “did”, use the simple verb: “Did you go?”, not “Did you went?”",
+        "ja": "did の後の動詞は元の形です。Did you go? / I didn't go.",
+        "ms": "Selepas “did”, guna kata kerja asal: “Did you go?”"
+      },
+      "near": [
+        "didn't"
+      ]
+    },
+    {
+      "id": "en-c09-013",
+      "text": "didn't",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Don't” and “doesn't”, before now.",
+        "ja": "〜しませんでした",
+        "ms": "tidak (untuk perkara lepas)"
+      },
+      "near": [
+        "did"
+      ]
+    },
+    {
+      "id": "en-c09-014",
+      "text": "went",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Go”, before now.",
+        "ja": "行った",
+        "ms": "pergi (telah)"
+      },
+      "note": {
+        "en": "The most useful ones change their form: go – went, see – saw, eat – ate, have – had, buy – bought.",
+        "ja": "よく使う動詞ほど形が変わります。go – went、see – saw、eat – ate、have – had、buy – bought",
+        "ms": "Kata kerja biasa sering berubah: go – went, see – saw, eat – ate, have – had, buy – bought."
+      }
+    },
+    {
+      "id": "en-c09-015",
+      "text": "will",
+      "pos": "verb",
+      "meaning": {
+        "en": "It says what comes later; you decide now.",
+        "ja": "〜します・〜でしょう",
+        "ms": "akan"
+      },
+      "note": {
+        "en": "“I'll” is for a new idea: “I'll help you!” For a plan, say “I'm going to”.",
+        "ja": "その場で決めたことは I'll、前からの予定は I'm going to です。",
+        "ms": "“I'll” untuk keputusan serta-merta; “I'm going to” untuk rancangan."
+      },
+      "forms": [
+        "I'll",
+        "it'll",
+        "we'll"
+      ],
+      "near": [
+        "going to"
+      ]
+    },
+    {
+      "id": "en-c09-016",
+      "text": "going to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "It says your plan.",
+        "ja": "〜するつもり・予定だ",
+        "ms": "akan, hendak (rancangan)"
+      },
+      "near": [
+        "will"
+      ]
+    },
+    {
+      "id": "en-c09-017",
+      "text": "plan",
+      "pos": "noun",
+      "meaning": {
+        "en": "An idea or arrangement for what to do.",
+        "ja": "計画、予定",
+        "ms": "rancangan"
+      }
+    },
+    {
+      "id": "en-c09-018",
+      "text": "visit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go and see a person or a place.",
+        "ja": "訪ねる・訪れる",
+        "ms": "melawat, mengunjungi"
+      }
+    },
+    {
+      "id": "en-c09-019",
+      "text": "holiday",
+      "pos": "noun",
+      "meaning": {
+        "en": "Days with no work, or a trip in that time.",
+        "ja": "休暇・旅行",
+        "ms": "cuti, percutian"
+      },
+      "note": {
+        "en": "Americans say “vacation”.",
+        "ja": "アメリカ英語では vacation と言います。",
+        "ms": "Orang Amerika menyebut “vacation”."
+      },
+      "near": [
+        "trip"
+      ]
+    },
+    {
+      "id": "en-c09-020",
+      "text": "trip",
+      "pos": "noun",
+      "meaning": {
+        "en": "You go somewhere and come back.",
+        "ja": "旅行・外出",
+        "ms": "perjalanan, lawatan"
+      },
+      "near": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "en-c09-021",
+      "text": "island",
+      "pos": "noun",
+      "meaning": {
+        "en": "Land with sea on every side.",
+        "ja": "島",
+        "ms": "pulau"
+      }
+    },
+    {
+      "id": "en-c09-022",
+      "text": "beach",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where the sand meets the sea.",
+        "ja": "海辺・ビーチ",
+        "ms": "pantai"
+      },
+      "near": [
+        "sea"
+      ]
+    },
+    {
+      "id": "en-c09-023",
+      "text": "sea",
+      "pos": "noun",
+      "meaning": {
+        "en": "The big blue water.",
+        "ja": "海",
+        "ms": "laut"
+      },
+      "near": [
+        "beach"
+      ]
+    },
+    {
+      "id": "en-c09-024",
+      "text": "swim",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move in water with your arms and legs.",
+        "ja": "泳ぐ",
+        "ms": "berenang"
+      }
+    },
+    {
+      "id": "en-c09-025",
+      "text": "photo",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture from your phone.",
+        "ja": "写真",
+        "ms": "gambar"
+      },
+      "note": {
+        "en": "“Take a photo”, not “make a photo”.",
+        "ja": "写真を撮るは take a photo です。",
+        "ms": "“Take a photo” = ambil gambar."
+      }
+    },
+    {
+      "id": "en-c09-026",
+      "text": "rain",
+      "pos": "verb",
+      "meaning": {
+        "en": "Water comes down from the sky.",
+        "ja": "雨が降る",
+        "ms": "hujan (turun)"
+      }
+    },
+    {
+      "id": "en-c09-027",
+      "text": "sunny",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of sun.",
+        "ja": "晴れた",
+        "ms": "cerah"
+      }
+    },
+    {
+      "id": "en-c09-028",
+      "text": "stay",
+      "pos": "verb",
+      "meaning": {
+        "en": "To sleep at a place on a trip; not to go out.",
+        "ja": "泊まる・（家に）いる",
+        "ms": "menginap, tinggal"
+      }
+    },
+    {
+      "id": "en-c09-029",
+      "text": "arrive",
+      "pos": "verb",
+      "meaning": {
+        "en": "To reach a place.",
+        "ja": "着く",
+        "ms": "tiba, sampai"
+      }
+    },
+    {
+      "id": "en-c09-030",
+      "text": "leave",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go away from a place.",
+        "ja": "出発する・出る",
+        "ms": "bertolak, meninggalkan"
+      }
+    },
+    {
+      "id": "en-c09-031",
+      "text": "wait",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay in a place until someone comes or something happens.",
+        "ja": "待つ",
+        "ms": "menunggu"
+      }
+    },
+    {
+      "id": "en-c09-032",
+      "text": "bring",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take something with you to this place.",
+        "ja": "持ってくる",
+        "ms": "membawa"
+      }
+    },
+    {
+      "id": "en-c09-033",
+      "text": "send",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a letter, photo or message go to someone.",
+        "ja": "送る",
+        "ms": "menghantar"
+      }
+    },
+    {
+      "id": "en-c09-034",
+      "text": "forget",
+      "pos": "verb",
+      "meaning": {
+        "en": "Not to have it in your head any more.",
+        "ja": "忘れる",
+        "ms": "lupa"
+      }
+    },
+    {
+      "id": "en-c09-035",
+      "text": "remember",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have it in your head; not to forget.",
+        "ja": "覚えている・思い出す",
+        "ms": "ingat"
+      }
+    },
+    {
+      "id": "en-c09-036",
+      "text": "happy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You feel good and want to smile.",
+        "ja": "うれしい・幸せな",
+        "ms": "gembira"
+      },
+      "near": [
+        "great"
+      ]
+    },
+    {
+      "id": "en-c09-037",
+      "text": "sad",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You feel bad and want to cry.",
+        "ja": "悲しい",
+        "ms": "sedih"
+      }
+    },
+    {
+      "id": "en-c09-038",
+      "text": "great",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very good.",
+        "ja": "すばらしい・とても良い",
+        "ms": "hebat, sangat bagus"
+      },
+      "near": [
+        "happy"
+      ]
+    },
+    {
+      "id": "en-c09-039",
+      "text": "fun",
+      "pos": "noun",
+      "meaning": {
+        "en": "You enjoy it: a party, a game.",
+        "ja": "楽しいこと",
+        "ms": "menyeronokkan"
+      },
+      "note": {
+        "en": "“It was fun”, not “I was fun”. “Fun” is nice; “funny” makes you laugh.",
+        "ja": "「楽しかった」は It was fun. です。I was fun. とは言いません。",
+        "ms": "“It was fun”, bukan “I was fun”."
+      }
+    },
+    {
+      "id": "en-c09-040",
+      "text": "sick",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not well; you need a doctor.",
+        "ja": "病気の・気分が悪い",
+        "ms": "sakit"
+      }
+    },
+    {
+      "id": "en-c09-041",
+      "text": "doctor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who helps sick people.",
+        "ja": "医者",
+        "ms": "doktor"
+      },
+      "near": [
+        "clinic"
+      ]
+    },
+    {
+      "id": "en-c09-042",
+      "text": "clinic",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small place to see a doctor.",
+        "ja": "クリニック・診療所",
+        "ms": "klinik"
+      },
+      "near": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "en-c09-043",
+      "text": "medicine",
+      "pos": "noun",
+      "meaning": {
+        "en": "You take it to get well.",
+        "ja": "薬",
+        "ms": "ubat"
+      },
+      "note": {
+        "en": "“Take medicine”, not “drink medicine”.",
+        "ja": "薬は drink ではなく take を使います。take medicine",
+        "ms": "“Take medicine”, bukan “drink medicine”."
+      }
+    },
+    {
+      "id": "en-c09-044",
+      "text": "mother",
+      "pos": "noun",
+      "meaning": {
+        "en": "The woman who has you as a child.",
+        "ja": "お母さん・母",
+        "ms": "ibu, emak"
+      },
+      "near": [
+        "parents",
+        "father"
+      ]
+    },
+    {
+      "id": "en-c09-045",
+      "text": "father",
+      "pos": "noun",
+      "meaning": {
+        "en": "The man who has you as a child.",
+        "ja": "お父さん・父",
+        "ms": "bapa, ayah"
+      },
+      "near": [
+        "mother",
+        "parents"
+      ]
+    },
+    {
+      "id": "en-c09-046",
+      "text": "parents",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your mother and father.",
+        "ja": "両親",
+        "ms": "ibu bapa"
+      },
+      "near": [
+        "mother",
+        "father"
+      ]
+    },
+    {
+      "id": "en-c09-047",
+      "text": "party",
+      "pos": "noun",
+      "meaning": {
+        "en": "People eat, drink and talk together for fun.",
+        "ja": "パーティー",
+        "ms": "parti, majlis"
+      }
+    },
+    {
+      "id": "en-c09-048",
+      "text": "together",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With other people, not alone.",
+        "ja": "一緒に",
+        "ms": "bersama"
+      }
+    },
+    {
+      "id": "en-c09-049",
+      "text": "maybe",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It is possible, but you do not know.",
+        "ja": "たぶん・もしかすると",
+        "ms": "mungkin"
+      },
+      "note": {
+        "en": "It is about 50%. “Maybe” can sound like a soft “no”.",
+        "ja": "50%くらいの感じです。日本語の「たぶん」より可能性が低く聞こえます。",
+        "ms": "Kira-kira 50%. Boleh kedengaran seperti “tidak” yang lembut."
+      }
+    },
+    {
+      "id": "en-c09-050",
+      "text": "sure",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You know it is true or OK.",
+        "ja": "確かな・（返事で）もちろん",
+        "ms": "pasti; (jawapan) boleh"
+      }
+    },
+    {
+      "id": "en-c09-051",
+      "text": "news",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something new that you tell people.",
+        "ja": "ニュース・知らせ",
+        "ms": "berita"
+      },
+      "note": {
+        "en": "“The news is good”: always with “is”.",
+        "ja": "単数扱いです。The news is good.",
+        "ms": "Sentiasa dengan “is”: “The news is good”."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c09-f01",
+      "pattern": "I ___ed / went / saw ___ yesterday.",
+      "sentences": [
+        {
+          "text": "I visited my parents yesterday.",
+          "meaning": {
+            "en": "The day before today, you went to see your mother and father.",
+            "ja": "昨日、両親を訪ねました。",
+            "ms": "Semalam saya melawat ibu bapa saya."
+          }
+        },
+        {
+          "text": "We went to the beach last weekend.",
+          "meaning": {
+            "en": "You talk about Saturday and Sunday: sand and sea with your family.",
+            "ja": "先週末、海に行きました。",
+            "ms": "Hujung minggu lepas kami pergi ke pantai."
+          }
+        },
+        {
+          "text": "I saw a great film last night.",
+          "meaning": {
+            "en": "You were at the cinema the evening before. You loved it.",
+            "ja": "昨夜、すばらしい映画を見ました。",
+            "ms": "Malam tadi saya menonton filem yang hebat."
+          }
+        },
+        {
+          "text": "She bought a new phone two days ago.",
+          "meaning": {
+            "en": "It is Wednesday. On Monday, a woman paid for something new.",
+            "ja": "彼女は2日前に新しい電話を買いました。",
+            "ms": "Dia membeli telefon baharu dua hari lalu."
+          }
+        },
+        {
+          "text": "I ate too much cake at the party.",
+          "meaning": {
+            "en": "People were happy together, and you had five pieces of something sweet.",
+            "ja": "パーティーでケーキを食べすぎました。",
+            "ms": "Saya makan terlalu banyak kek di parti itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f02",
+      "pattern": "It was ___. / We were ___.",
+      "sentences": [
+        {
+          "text": "The food was delicious.",
+          "meaning": {
+            "en": "You tell a friend about the restaurant last night. You loved what you had.",
+            "ja": "料理はおいしかったです。",
+            "ms": "Makanannya sedap."
+          }
+        },
+        {
+          "text": "I was sick on Monday.",
+          "meaning": {
+            "en": "You did not come to work that day. You say why.",
+            "ja": "月曜日は具合が悪かったです。",
+            "ms": "Saya sakit pada hari Isnin."
+          }
+        },
+        {
+          "text": "The children were tired, but happy.",
+          "meaning": {
+            "en": "You talk about the evening after the beach. They wanted to sleep, with a smile.",
+            "ja": "子どもたちは疲れていましたが、うれしそうでした。",
+            "ms": "Kanak-kanak itu penat tetapi gembira."
+          }
+        },
+        {
+          "text": "Was it sunny in Penang?",
+          "meaning": {
+            "en": "A colleague is back from a trip. You ask about the weather.",
+            "ja": "ペナンは晴れていましたか。",
+            "ms": "Adakah cuaca di Pulau Pinang cerah?"
+          }
+        },
+        {
+          "text": "Sorry, I wasn't at home last night.",
+          "meaning": {
+            "en": "A friend came to your door, but you were out.",
+            "ja": "すみません、昨夜は家にいませんでした。",
+            "ms": "Maaf, saya tiada di rumah malam tadi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f03",
+      "pattern": "I didn't ___.",
+      "sentences": [
+        {
+          "text": "I didn't sleep well last night.",
+          "meaning": {
+            "en": "You are very tired this morning, and you say why.",
+            "ja": "昨夜はよく眠れませんでした。",
+            "ms": "Saya tidak tidur dengan nyenyak malam tadi."
+          }
+        },
+        {
+          "text": "He didn't come to the meeting.",
+          "meaning": {
+            "en": "People waited for a man at ten o'clock, but his chair was empty.",
+            "ja": "彼は会議に来ませんでした。",
+            "ms": "Dia tidak datang ke mesyuarat itu."
+          }
+        },
+        {
+          "text": "We didn't have a holiday last year.",
+          "meaning": {
+            "en": "For twelve months, your family had no trip. You were too busy.",
+            "ja": "去年は休暇がありませんでした。",
+            "ms": "Tahun lepas kami tidak bercuti."
+          }
+        },
+        {
+          "text": "It didn't rain yesterday.",
+          "meaning": {
+            "en": "The day before today was dry. You did not need your umbrella.",
+            "ja": "昨日は雨が降りませんでした。",
+            "ms": "Semalam tidak hujan."
+          }
+        },
+        {
+          "text": "Oh no! I forgot my umbrella.",
+          "meaning": {
+            "en": "You leave the office. It rains, and you have nothing for it.",
+            "ja": "しまった！傘を忘れました。",
+            "ms": "Alamak! Saya terlupa payung saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f04",
+      "pattern": "Did you ___? / What did you do ___?",
+      "sentences": [
+        {
+          "text": "Did you have a good weekend?",
+          "meaning": {
+            "en": "It is Monday morning. You ask a colleague about Saturday and Sunday.",
+            "ja": "良い週末でしたか。",
+            "ms": "Adakah hujung minggu anda menyenangkan?"
+          }
+        },
+        {
+          "text": "What did you do last weekend?",
+          "meaning": {
+            "en": "You want to hear more from a friend: beach? cinema? home?",
+            "ja": "先週末は何をしましたか。",
+            "ms": "Apa yang anda buat hujung minggu lepas?"
+          }
+        },
+        {
+          "text": "Where did you stay?",
+          "meaning": {
+            "en": "A friend was in Penang for two nights. You ask about the hotel.",
+            "ja": "どこに泊まりましたか。",
+            "ms": "Anda menginap di mana?"
+          }
+        },
+        {
+          "text": "Did you take any photos?",
+          "meaning": {
+            "en": "A friend was on a beautiful island. You want to see it on the phone.",
+            "ja": "写真を撮りましたか。",
+            "ms": "Ada ambil gambar?"
+          }
+        },
+        {
+          "text": "Yes, I did. It was fun!",
+          "meaning": {
+            "en": "A colleague asks if you went to the party. You enjoyed it.",
+            "ja": "はい、行きました。楽しかったです！",
+            "ms": "Ya. Seronok!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f05",
+      "pattern": "I'm going to ___.",
+      "sentences": [
+        {
+          "text": "I'm going to visit Japan next month.",
+          "meaning": {
+            "en": "You have your plane ticket. The trip is in about four weeks.",
+            "ja": "来月、日本に行く予定です。",
+            "ms": "Saya akan melawat Jepun bulan depan."
+          }
+        },
+        {
+          "text": "What are you going to do tomorrow?",
+          "meaning": {
+            "en": "You ask a friend about their plan for the day after today.",
+            "ja": "明日は何をするつもりですか。",
+            "ms": "Apa yang anda akan buat esok?"
+          }
+        },
+        {
+          "text": "We're going to have a party on Friday.",
+          "meaning": {
+            "en": "It is your manager's last week. You and your colleagues want to eat together.",
+            "ja": "金曜日にパーティーをする予定です。",
+            "ms": "Kami akan mengadakan parti pada hari Jumaat."
+          }
+        },
+        {
+          "text": "I'm not going to work tonight.",
+          "meaning": {
+            "en": "It is six o'clock. Your computer is closed. You want to stay home and rest.",
+            "ja": "今夜は仕事をしないつもりです。",
+            "ms": "Saya tidak akan bekerja malam ini."
+          }
+        },
+        {
+          "text": "Are you going to stay with your parents?",
+          "meaning": {
+            "en": "A friend goes back to Osaka. You ask about the place to sleep.",
+            "ja": "ご両親の家に泊まる予定ですか。",
+            "ms": "Adakah anda akan tinggal bersama ibu bapa anda?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f06",
+      "pattern": "I'll ___. / It'll ___.",
+      "sentences": [
+        {
+          "text": "I'll help you with that bag.",
+          "meaning": {
+            "en": "You see a colleague with something heavy. You decide now.",
+            "ja": "そのかばん、手伝いますよ。",
+            "ms": "Saya tolong bawakan beg itu."
+          }
+        },
+        {
+          "text": "I'll call you later.",
+          "meaning": {
+            "en": "You are busy at this moment. You tell a friend that you will phone.",
+            "ja": "後で電話しますね。",
+            "ms": "Saya telefon anda nanti."
+          }
+        },
+        {
+          "text": "I think it'll rain this afternoon.",
+          "meaning": {
+            "en": "You look up: it is very black. You need an umbrella after lunch.",
+            "ja": "今日の午後は雨が降ると思います。",
+            "ms": "Saya rasa petang ini akan hujan."
+          }
+        },
+        {
+          "text": "I'll wait for you at the station.",
+          "meaning": {
+            "en": "Your friend's train is late. You say you will not go away.",
+            "ja": "駅で待っていますね。",
+            "ms": "Saya akan tunggu anda di stesen."
+          }
+        },
+        {
+          "text": "Maybe I'll stay home tonight.",
+          "meaning": {
+            "en": "A friend asks about dinner outside. You are not sure, but you are tired.",
+            "ja": "今夜は家にいるかもしれません。",
+            "ms": "Mungkin saya duduk di rumah malam ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c09-f07",
+      "pattern": "See you next ___! / Have a ___ trip!",
+      "sentences": [
+        {
+          "text": "See you next month! Have a great trip!",
+          "meaning": {
+            "en": "Your colleague leaves for four weeks in Europe. You are happy for her.",
+            "ja": "また来月！楽しい旅行を！",
+            "ms": "Jumpa bulan depan! Selamat bercuti!"
+          }
+        },
+        {
+          "text": "Thanks. I'll take a lot of photos for you!",
+          "meaning": {
+            "en": "A friend says goodbye before your holiday. She wants to see the island on your phone.",
+            "ja": "ありがとう。写真をたくさん撮ってきますね！",
+            "ms": "Terima kasih. Saya akan ambil banyak gambar untuk anda!"
+          }
+        },
+        {
+          "text": "What time does your plane leave tomorrow?",
+          "meaning": {
+            "en": "A colleague goes on a trip. You ask about the airport and the clock.",
+            "ja": "明日、飛行機は何時に出ますか。",
+            "ms": "Pukul berapa kapal terbang anda bertolak esok?"
+          }
+        },
+        {
+          "text": "Remember to take your medicine, and see you next week!",
+          "meaning": {
+            "en": "You are at the clinic. The doctor says goodbye to you.",
+            "ja": "薬を忘れずに飲んでくださいね。また来週！",
+            "ms": "Ingat makan ubat. Jumpa minggu depan!"
+          }
+        },
+        {
+          "text": "It was great to see you again. Goodbye!",
+          "meaning": {
+            "en": "You had dinner with an old friend. Now she must go.",
+            "ja": "また会えて本当によかったです。さようなら！",
+            "ms": "Gembira dapat berjumpa anda lagi. Selamat tinggal!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "How was your weekend?",
+      "ja": "週末はどうでしたか",
+      "ms": "Bagaimana hujung minggu awak?"
+    },
+    "lines": [
+      {
+        "id": "en-c09-s01",
+        "speaker": "Mr Kumar",
+        "text": "Good morning, Emi. Did you have a good weekend?",
+        "meaning": {
+          "ja": "おはようございます、エミさん。良い週末でしたか。",
+          "ms": "Selamat pagi, Emi. Adakah hujung minggu awak menyenangkan?"
+        }
+      },
+      {
+        "id": "en-c09-s02",
+        "speaker": "Emi",
+        "text": "Yes, it was great! We went to an island.",
+        "meaning": {
+          "ja": "はい、最高でした！島に行ったんです。",
+          "ms": "Ya, seronok sangat! Kami pergi ke sebuah pulau."
+        },
+        "wrong": [
+          {
+            "text": "Yes, it is great! We're going to an island.",
+            "why": {
+              "en": "He asks about the weekend. It is over now, so “was” and “went”.",
+              "ja": "もう終わった週末の話なので was と went を使います。",
+              "ms": "Hujung minggu sudah lepas, jadi gunakan “was” dan “went”."
+            }
+          },
+          {
+            "text": "No, it was great! We went to an island.",
+            "why": {
+              "en": "If it was great, the answer is “Yes”.",
+              "ja": "楽しかったなら Yes です。",
+              "ms": "Jika seronok, jawab “Yes”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s03",
+        "speaker": "Mr Kumar",
+        "text": "An island! Which one?",
+        "meaning": {
+          "ja": "島ですか！どの島ですか。",
+          "ms": "Pulau! Yang mana?"
+        },
+        "wrong": [
+          {
+            "text": "An island! Which day?",
+            "why": {
+              "en": "He knows the day: the weekend. He wants the name of the island.",
+              "ja": "日は分かっています。知りたいのは島の名前です。",
+              "ms": "Dia sudah tahu harinya. Dia mahu nama pulau itu."
+            }
+          },
+          {
+            "text": "An island! How old?",
+            "why": {
+              "en": "We do not ask the age of an island.",
+              "ja": "島の年齢は聞きません。",
+              "ms": "Kita tidak bertanya umur pulau."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s04",
+        "speaker": "Emi",
+        "text": "Penang. My parents came from Japan, and we stayed for two nights.",
+        "meaning": {
+          "ja": "ペナンです。両親が日本から来て、二泊しました。",
+          "ms": "Pulau Pinang. Ibu bapa saya datang dari Jepun dan kami menginap dua malam."
+        },
+        "wrong": [
+          {
+            "text": "Penang. My parents came from Japan, and we stay for two nights tomorrow.",
+            "why": {
+              "en": "She talks about last weekend, not tomorrow.",
+              "ja": "先週末の話です。明日のことではありません。",
+              "ms": "Dia bercakap tentang hujung minggu lepas, bukan esok."
+            }
+          },
+          {
+            "text": "Penang. My parents are Japanese food, and we stayed for two nights.",
+            "why": {
+              "en": "Her parents are people, not food!",
+              "ja": "両親は食べ物ではありません！",
+              "ms": "Ibu bapanya orang, bukan makanan!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s05",
+        "speaker": "Mr Kumar",
+        "text": "Nice! How was the weather?",
+        "meaning": {
+          "ja": "いいですね！天気はどうでしたか。",
+          "ms": "Bagusnya! Bagaimana cuacanya?"
+        },
+        "wrong": [
+          {
+            "text": "Nice! How is the weather tomorrow?",
+            "why": {
+              "en": "They talk about the trip last weekend.",
+              "ja": "先週末の旅行の話をしています。",
+              "ms": "Mereka bercakap tentang percutian yang lepas."
+            }
+          },
+          {
+            "text": "I'm sorry! How was the weather?",
+            "why": {
+              "en": "She had a good time. There is no bad news.",
+              "ja": "楽しい話なので “I'm sorry!” は合いません。",
+              "ms": "Ceritanya gembira, jadi “I'm sorry!” tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s06",
+        "speaker": "Emi",
+        "text": "It was sunny on Saturday, but it rained on Sunday.",
+        "meaning": {
+          "ja": "土曜は晴れでしたが、日曜は雨でした。",
+          "ms": "Hari Sabtu cerah, tetapi hari Ahad hujan."
+        },
+        "wrong": [
+          {
+            "text": "It was sunny on Saturday, because it rained on Sunday.",
+            "why": {
+              "en": "Sun and rain are different, so “but”.",
+              "ja": "晴れと雨は反対の内容なので but です。",
+              "ms": "Cerah dan hujan berlawanan, jadi “but”."
+            }
+          },
+          {
+            "text": "It was spicy on Saturday, but it rained on Sunday.",
+            "why": {
+              "en": "Food is spicy. Weather is sunny, hot or cold.",
+              "ja": "spicy は食べ物に使います。天気には使いません。",
+              "ms": "“Spicy” untuk makanan, bukan cuaca."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s07",
+        "speaker": "Mr Kumar",
+        "text": "What did you do on Sunday?",
+        "meaning": {
+          "ja": "日曜日は何をしましたか。",
+          "ms": "Apa yang awak buat pada hari Ahad?"
+        },
+        "wrong": [
+          {
+            "text": "What do you do every Sunday?",
+            "why": {
+              "en": "He asks about one day last weekend, not about every week.",
+              "ja": "先週末の一日の話です。毎週のことではありません。",
+              "ms": "Dia bertanya tentang satu hari yang lepas, bukan setiap minggu."
+            }
+          },
+          {
+            "text": "What did you go on Sunday?",
+            "why": {
+              "en": "“What” goes with “do”. With “go”, ask “Where”.",
+              "ja": "go なら Where で聞きます。What なら do です。",
+              "ms": "Dengan “go”, gunakan “Where”. “What” dengan “do”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s08",
+        "speaker": "Emi",
+        "text": "We didn't go out. We ate a lot of noodles! And you?",
+        "meaning": {
+          "ja": "出かけませんでした。麺をたくさん食べました！クマールさんは？",
+          "ms": "Kami tidak keluar. Kami makan banyak mi! Encik Kumar pula?"
+        },
+        "wrong": [
+          {
+            "text": "We didn't go out. We swam in the sea! And you?",
+            "why": {
+              "en": "If they swam in the sea, they went out.",
+              "ja": "海で泳いだなら、出かけています。",
+              "ms": "Jika mereka berenang di laut, mereka keluar."
+            }
+          },
+          {
+            "text": "We'll go out. We ate a lot of noodles! And you?",
+            "why": {
+              "en": "“We'll” is for later. He asks about last Sunday.",
+              "ja": "We'll はこれからのことです。先週の日曜を聞かれています。",
+              "ms": "“We'll” untuk akan datang. Dia bertanya tentang Ahad lepas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s09",
+        "speaker": "Mr Kumar",
+        "text": "I was sick, so I stayed home. But I'm going to visit Penang next month!",
+        "meaning": {
+          "ja": "具合が悪くて家にいました。でも来月、ペナンに行く予定です！",
+          "ms": "Saya sakit, jadi saya duduk di rumah. Tetapi saya akan ke Pulau Pinang bulan depan!"
+        },
+        "wrong": [
+          {
+            "text": "I was sick, so I went to a party. But I'm going to visit Penang next month!",
+            "why": {
+              "en": "A sick person stays home. A party does not go with “so”.",
+              "ja": "具合が悪いならパーティーには行きません。",
+              "ms": "Orang sakit tidak pergi ke parti."
+            }
+          },
+          {
+            "text": "I was sick, so I stayed home. But I visited Penang next month!",
+            "why": {
+              "en": "“Next month” is later, so “I'm going to visit”.",
+              "ja": "next month はこれからなので I'm going to visit です。",
+              "ms": "“Next month” belum berlaku, jadi “I'm going to visit”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c09-s10",
+        "speaker": "Emi",
+        "text": "Oh, I'm sorry. I'll send you my photos. Have a great trip!",
+        "meaning": {
+          "ja": "そうでしたか、お大事に。写真を送りますね。楽しい旅行を！",
+          "ms": "Oh, simpati. Saya akan hantar gambar saya. Selamat bercuti!"
+        },
+        "wrong": [
+          {
+            "text": "Oh, great! I'll send you my photos. Get well!",
+            "why": {
+              "en": "He was sick. That is not great news.",
+              "ja": "具合が悪かったと聞いて “great!” は失礼です。",
+              "ms": "Dia sakit. Itu bukan berita baik."
+            }
+          },
+          {
+            "text": "Oh, I'm sorry. I sent you my photos tomorrow. Have a great trip!",
+            "why": {
+              "en": "“Tomorrow” is later, so “I'll send”.",
+              "ja": "tomorrow はこれからなので I'll send です。",
+              "ms": "“Tomorrow” belum berlaku, jadi “I'll send”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c09-001",
+      "en-c09-002",
+      "en-c09-003",
+      "en-c09-005",
+      "en-c09-008",
+      "en-c09-010",
+      "en-c09-011",
+      "en-c09-012",
+      "en-c09-013",
+      "en-c09-014",
+      "en-c09-015",
+      "en-c09-016",
+      "en-c09-018",
+      "en-c09-019",
+      "en-c09-022",
+      "en-c09-026",
+      "en-c09-028",
+      "en-c09-036",
+      "en-c09-038",
+      "en-c09-040"
+    ],
+    "patterns": [
+      "en-c09-f01",
+      "en-c09-f02",
+      "en-c09-f04",
+      "en-c09-f05"
+    ]
+  }
+}
