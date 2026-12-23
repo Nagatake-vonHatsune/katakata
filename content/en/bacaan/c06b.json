@@ -1,0 +1,333 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 6,
+  "part": 2,
+  "title": {
+    "text": "Train or bus?",
+    "meaning": {
+      "ja": "電車？それともバス？",
+      "ms": "Kereta api atau bas?"
+    }
+  },
+  "setting": {
+    "en": "A page for people who want to travel gives some advice.",
+    "ja": "旅行をしたい人のためのページが、行き方を比べています。",
+    "ms": "Sebuah laman untuk pelancong membandingkan cara pergi."
+  },
+  "patterns": [
+    "en-c06-f01",
+    "en-c06-f02",
+    "en-c06-f03",
+    "en-c06-f05",
+    "en-c06-f06",
+    "en-c06-f07"
+  ],
+  "pools": {
+    "city": [
+      {
+        "text": "Ipoh",
+        "meaning": {
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "Penang",
+        "meaning": {
+          "ja": "ペナン",
+          "ms": "Penang"
+        }
+      },
+      {
+        "text": "Johor Bahru",
+        "meaning": {
+          "ja": "ジョホールバル",
+          "ms": "Johor Bahru"
+        }
+      }
+    ],
+    "bus": [
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      },
+      {
+        "text": "thirty",
+        "meaning": {
+          "ja": "30",
+          "ms": "tiga puluh"
+        }
+      },
+      {
+        "text": "forty",
+        "meaning": {
+          "ja": "40",
+          "ms": "empat puluh"
+        }
+      }
+    ],
+    "cmp": [
+      {
+        "text": "faster",
+        "meaning": {
+          "ja": "速い",
+          "ms": "lebih laju"
+        }
+      },
+      {
+        "text": "more comfortable",
+        "meaning": {
+          "ja": "快適",
+          "ms": "lebih selesa"
+        }
+      },
+      {
+        "text": "more convenient",
+        "meaning": {
+          "ja": "便利",
+          "ms": "lebih mudah"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "Sabtu"
+        }
+      },
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "Ahad"
+        }
+      }
+    ],
+    "h": [
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4",
+          "ms": "empat"
+        }
+      },
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "5",
+          "ms": "lima"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Which is better for {city}: the train, the bus or a car?",
+      "meaning": {
+        "ja": "{city}へは、電車、バス、車、どれがいいでしょうか。",
+        "ms": "Untuk ke {city}, yang mana lebih baik: kereta api, bas atau kereta?"
+      }
+    },
+    {
+      "text": "The bus is the cheapest. A ticket is only {bus} ringgit.",
+      "meaning": {
+        "ja": "一番安いのはバスです。チケットは{bus}リンギットだけです。",
+        "ms": "Bas paling murah. Tiketnya {bus} ringgit sahaja."
+      }
+    },
+    {
+      "text": "The train is much {cmp} than the bus, but it's more expensive, too.",
+      "meaning": {
+        "ja": "電車はバスよりずっと{cmp}ですが、値段も高くなります。",
+        "ms": "Kereta api jauh {cmp} daripada bas, tetapi lebih mahal juga."
+      }
+    },
+    {
+      "text": "A car is slow on {day}, because more people go home then.",
+      "meaning": {
+        "ja": "{day}は家に帰る人が多いので、車は時間がかかります。",
+        "ms": "Kereta perlahan pada hari {day}, kerana lebih ramai orang balik ke rumah."
+      }
+    },
+    {
+      "text": "It's about {h} hours by train. I think that is the best one for you and your family!",
+      "meaning": {
+        "ja": "電車で約{h}時間です。家族で行くなら、電車が一番だと思います！",
+        "ms": "Kira-kira {h} jam dengan kereta api. Saya rasa itu yang terbaik untuk anda sekeluarga!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which city is it about?",
+          "ja": "どの町の話ですか。",
+          "ms": "Tentang bandar manakah laman ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bus",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a bus ticket?",
+          "ja": "バスのチケットはいくらですか。",
+          "ms": "Berapakah harga tiket bas?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "cmp",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is good about the train?",
+          "ja": "電車のいいところは何ですか。",
+          "ms": "Apakah kelebihan kereta api?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "h",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many hours is it by train?",
+          "ja": "電車で何時間かかりますか。",
+          "ms": "Berapa jamkah dengan kereta api?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "A car is slow on {day}.",
+        "meaning": {
+          "en": "Going by car takes longer on {day}.",
+          "ja": "{day}は、車だと時間がかかります。",
+          "ms": "Kereta perlahan pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "bus",
+      "q": {
+        "text": "The bus is {bus} ringgit.",
+        "meaning": {
+          "en": "The bus is {bus} ringgit.",
+          "ja": "バスは{bus}リンギットです。",
+          "ms": "Bas {bus} ringgit."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You don't have much money. Which is best for you?",
+          "ja": "お金があまりありません。どれが一番いいですか。",
+          "ms": "Anda tidak banyak wang. Yang mana paling sesuai?"
+        }
+      },
+      "options": [
+        {
+          "text": "The train.",
+          "meaning": {
+            "en": "It costs more.",
+            "ja": "電車。",
+            "ms": "Kereta api."
+          }
+        },
+        {
+          "text": "The bus.",
+          "meaning": {
+            "en": "It has the lowest price.",
+            "ja": "バス。",
+            "ms": "Bas."
+          }
+        },
+        {
+          "text": "A taxi.",
+          "meaning": {
+            "en": "Nobody writes about it here.",
+            "ja": "タクシー。",
+            "ms": "Teksi."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which one does the writer like best?",
+          "ja": "書いた人が一番いいと思うのはどれですか。",
+          "ms": "Yang manakah paling disukai penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "The bus, because it's cheap.",
+          "meaning": {
+            "en": "For its price.",
+            "ja": "安いのでバス。",
+            "ms": "Bas, kerana murah."
+          }
+        },
+        {
+          "text": "A car, because it's the fastest.",
+          "meaning": {
+            "en": "For its speed.",
+            "ja": "一番速いので車。",
+            "ms": "Kereta, kerana paling laju."
+          }
+        },
+        {
+          "text": "The train.",
+          "meaning": {
+            "en": "It is best for a family.",
+            "ja": "電車。",
+            "ms": "Kereta api."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
