@@ -156,6 +156,14 @@ describe('the English course', () => {
     expect(passageFor(1, 'ms')!.lang).toBeUndefined();
   });
 
+  it('a sentence that opens with a drawn value opens with a capital, inside a line too', () => {
+    const p = passageFor(3, 'en')!;
+    for (let seed = 1; seed <= 20; seed++) {
+      const texts = build(p, seeded(seed)).lines.map((l) => l.ms);
+      expect(texts.some((x) => /^Good evening\. [A-Z][a-z]+ tickets, please\.$/.test(x)), texts.join(' / ')).toBe(true);
+    }
+  });
+
   it('withCourse gives the course back after it', () => {
     expect(withCourse('en', () => chapterProgress(1).total)).toBe(english.chapters[0].cards.length);
     expect(course).toBe('ms');

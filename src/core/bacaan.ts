@@ -110,12 +110,13 @@ export function valueOf(p: BPassage, d: Draw, ref: string): BText {
 
 /** A text with its references filled, in one language. `over` replaces one reference's value (a false statement). */
 export function fill(p: BPassage, d: Draw, text: BText, lang: keyof BText, over?: { ref: string; value: BText }): string {
-  const out = (text[lang] ?? '').replace(REF, (_m, pool: string, i?: string) => {
+  const src = text[lang] ?? '';
+  return src.replace(REF, (_m, pool: string, i: string | undefined, at: number) => {
     const ref = `${pool}.${i ?? 0}`;
-    return (over && over.ref === ref ? over.value : valueOf(p, d, ref))[lang] ?? '';
+    const v = (over && over.ref === ref ? over.value : valueOf(p, d, ref))[lang] ?? '';
+    // A sentence that opens with a value («{dish} dimasak …», «Good evening. {n} tickets …») opens with a capital.
+    return at === 0 || /[.?!]\s+$/.test(src.slice(0, at)) ? v.charAt(0).toUpperCase() + v.slice(1) : v;
   });
-  // A sentence that opens with a value («{dish} dimasak …») opens with a capital («Rendang dimasak …»).
-  return text[lang]?.startsWith('{') ? out.charAt(0).toUpperCase() + out.slice(1) : out;
 }
 
 export interface ShownLine {
