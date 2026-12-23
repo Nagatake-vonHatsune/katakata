@@ -3,6 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>
+      // A file asked for in the seconds an update goes out can come back «not found», and a browser may keep that answer. When a
+      // script or style of the page fails, fetch them all afresh and open the page again (four tries, a little longer each time).
+      addEventListener('error', function (e) {
+        var el = e.target, n = 0;
+        if (!el || window.kkRetry || !(el.tagName === 'SCRIPT' || (el.tagName === 'LINK' && /preload|stylesheet/.test(el.rel)))) return;
+        window.kkRetry = true;
+        try {
+          n = +(sessionStorage.getItem('kk-retry') || 0);
+          if (n >= 4) return;
+          sessionStorage.setItem('kk-retry', n + 1);
+        } catch (_) { return; }
+        setTimeout(function () {
+          var urls = [].map.call(document.querySelectorAll('script[src], link[rel~="modulepreload"], link[rel~="stylesheet"]'), function (x) { return x.src || x.href; });
+          Promise.all(urls.map(function (u) { return fetch(u, { cache: 'reload' }).catch(function () {}); })).then(function () { location.reload(); });
+        }, n * 2000);
+      }, true);
+    </script>
     <title>Kata-Kata Teacher Desk</title>
     <meta name="description" content="Merge Kata-Kata student files, see class questions and weak words, print a class agenda. Everything stays on this device." />
     <meta name="robots" content="noindex" />
