@@ -1,0 +1,248 @@
+{
+  "chapter": 11,
+  "part": 2,
+  "title": {
+    "ms": "E-mel daripada pengurus",
+    "en": "An email from the manager",
+    "ja": "マネージャーからのメール"
+  },
+  "setting": {
+    "en": "Farah writes to Hafiz about his plan for the client.",
+    "ja": "ファラさんがハフィズさんに、お客さん向けの計画について書きました。"
+  },
+  "frames": [
+    "ms-c11-f01",
+    "ms-c11-f04",
+    "ms-c11-f06"
+  ],
+  "pools": {
+    "part": [
+      {
+        "ms": "tarikh akhir",
+        "en": "the deadline",
+        "ja": "締め切り"
+      },
+      {
+        "ms": "slaid pertama",
+        "en": "the first slide",
+        "ja": "1枚目のスライド"
+      },
+      {
+        "ms": "harga bilik",
+        "en": "the room price",
+        "ja": "部屋の値段"
+      },
+      {
+        "ms": "jumlah orang",
+        "en": "the number of people",
+        "ja": "人数"
+      }
+    ],
+    "client": [
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Encik Lim",
+        "en": "Mr Lim",
+        "ja": "リムさん"
+      },
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Suzuki",
+        "en": "Mrs Suzuki",
+        "ja": "鈴木さん"
+      }
+    ],
+    "day": [
+      {
+        "ms": "Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      },
+      {
+        "ms": "Jumaat",
+        "en": "Friday",
+        "ja": "金曜日"
+      },
+      {
+        "ms": "Selasa",
+        "en": "Tuesday",
+        "ja": "火曜日"
+      }
+    ],
+    "book": [
+      {
+        "ms": "bilik mesyuarat",
+        "en": "a meeting room",
+        "ja": "会議室"
+      },
+      {
+        "ms": "teksi",
+        "en": "a taxi",
+        "ja": "タクシー"
+      },
+      {
+        "ms": "hotel",
+        "en": "a hotel",
+        "ja": "ホテル"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Selamat pagi, Hafiz. Semalam saya membaca rancangan awak. Bagus!",
+      "en": "Good morning, Hafiz. Yesterday I read your plan. It's good!",
+      "ja": "おはようございます、ハフィズさん。昨日、計画書を読みました。よくできています！"
+    },
+    {
+      "ms": "Tolong tukar {part}, kemudian semak semua sekali lagi.",
+      "en": "Please change {part}, then check everything once more.",
+      "ja": "{part}を変えてから、全体をもう一度確認してください。"
+    },
+    {
+      "ms": "Hantar fail itu kepada saya hari ini. {client} mahu membaca rancangan ini pada hari {day}.",
+      "en": "Send me the file today. {client} wants to read the plan on {day}.",
+      "ja": "今日中にファイルを送ってください。{client}が{day}に読みたいそうです。"
+    },
+    {
+      "ms": "Sudah menempah {book}? Kalau belum, tolong buat pagi ini.",
+      "en": "Have you booked {book}? If not, please do it this morning.",
+      "ja": "{book}は予約しましたか。まだなら、今朝のうちにお願いします。"
+    },
+    {
+      "ms": "Saya ada mesyuarat sampai tengah hari dan tidak boleh menjawab telefon. Hantar mesej, ya.",
+      "en": "I'm in a meeting until noon and can't answer the phone. Send me a message.",
+      "ja": "昼まで会議で、電話に出られません。メッセージを送ってくださいね。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hafiz tukar apa?",
+        "en": "What does Hafiz change?",
+        "ja": "ハフィズさんは何を変えますか。"
+      },
+      "slot": "part"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siapa yang mahu membaca rancangan itu?",
+        "en": "Who wants to read the plan?",
+        "ja": "計画書を読みたいのはだれですか。"
+      },
+      "slot": "client"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "{client} mahu membaca rancangan itu pada hari {day}.",
+        "en": "{client} wants to read the plan on {day}.",
+        "ja": "{client}は{day}に計画書を読みたいです。"
+      },
+      "slot": "day"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hafiz menempah apa pagi ini, kalau belum?",
+        "en": "What does Hafiz book this morning, if he hasn't yet?",
+        "ja": "まだなら、ハフィズさんは今朝、何を予約しますか。"
+      },
+      "slot": "book"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Rancangan Hafiz bagaimana?",
+        "en": "How is Hafiz's plan?",
+        "ja": "ハフィズさんの計画書はどうですか。"
+      },
+      "options": [
+        {
+          "ms": "Bagus, tetapi belum siap",
+          "en": "Good, but not finished yet",
+          "ja": "いいが、まだ完成していない"
+        },
+        {
+          "ms": "Sudah siap dan sudah dihantar",
+          "en": "Finished and already sent",
+          "ja": "完成して、もう送った"
+        },
+        {
+          "ms": "Tidak bagus dan terlalu panjang",
+          "en": "Not good, and too long",
+          "ja": "よくないし、長すぎる"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Pukul sepuluh pagi, Hafiz ada soalan. Dia buat apa?",
+        "en": "At ten in the morning, Hafiz has a question. What does he do?",
+        "ja": "午前10時、ハフィズさんは質問があります。どうしますか。"
+      },
+      "options": [
+        {
+          "ms": "Menghantar mesej kepada Farah",
+          "en": "He sends Farah a message",
+          "ja": "ファラさんにメッセージを送る"
+        },
+        {
+          "ms": "Menelefon Farah",
+          "en": "He phones Farah",
+          "ja": "ファラさんに電話する"
+        },
+        {
+          "ms": "Menunggu sampai hari Jumaat",
+          "en": "He waits until Friday",
+          "ja": "金曜日まで待つ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapa yang membaca rancangan itu dulu?",
+        "en": "Who reads the plan first?",
+        "ja": "計画書を先に読むのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Farah",
+          "en": "Farah",
+          "ja": "ファラさん"
+        },
+        {
+          "ms": "Orang di hotel",
+          "en": "The people at the hotel",
+          "ja": "ホテルの人"
+        },
+        {
+          "ms": "Pemandu teksi",
+          "en": "The taxi driver",
+          "ja": "タクシーの運転手"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

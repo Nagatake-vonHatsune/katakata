@@ -1,0 +1,275 @@
+{
+  "chapter": 10,
+  "part": 2,
+  "title": {
+    "ms": "Cuti keluarga Kumar",
+    "en": "The Kumar family's holiday",
+    "ja": "クマールさんの家族旅行"
+  },
+  "setting": {
+    "en": "Kumar writes about his family's holiday.",
+    "ja": "クマールさんが家族旅行について書きました。"
+  },
+  "frames": [
+    "ms-c10-f01",
+    "ms-c10-f02",
+    "ms-c10-f03",
+    "ms-c10-f04"
+  ],
+  "pools": {
+    "place": [
+      {
+        "ms": "Penang",
+        "en": "Penang",
+        "ja": "ペナン"
+      },
+      {
+        "ms": "Ipoh",
+        "en": "Ipoh",
+        "ja": "イポー"
+      },
+      {
+        "ms": "Johor Bahru",
+        "en": "Johor Bahru",
+        "ja": "ジョホールバル"
+      }
+    ],
+    "leave": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5時"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6時"
+      },
+      {
+        "ms": "lima setengah",
+        "en": "half past five",
+        "ja": "5時半"
+      }
+    ],
+    "act": [
+      {
+        "ms": "berenang",
+        "en": "swimming",
+        "ja": "泳ぐの"
+      },
+      {
+        "ms": "berbasikal",
+        "en": "cycling",
+        "ja": "サイクリング"
+      },
+      {
+        "ms": "bermain badminton",
+        "en": "playing badminton",
+        "ja": "バドミントン"
+      },
+      {
+        "ms": "jalan-jalan",
+        "en": "going for walks",
+        "ja": "散歩"
+      }
+    ],
+    "from": [
+      {
+        "ms": "Jepun",
+        "en": "Japan",
+        "ja": "日本"
+      },
+      {
+        "ms": "Cyberjaya",
+        "en": "Cyberjaya",
+        "ja": "サイバージャヤ"
+      },
+      {
+        "ms": "Shah Alam",
+        "en": "Shah Alam",
+        "ja": "シャーアラム"
+      },
+      {
+        "ms": "Kuala Lumpur",
+        "en": "Kuala Lumpur",
+        "ja": "クアラルンプール"
+      }
+    ],
+    "n": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Minggu lepas saya bercuti di {place} dengan keluarga saya.",
+      "en": "Last week I had a holiday in {place} with my family.",
+      "ja": "先週、家族と{place}で休みを過ごしました。"
+    },
+    {
+      "ms": "Kami bertolak pukul {leave} pagi, kerana jalan selalu sesak selepas pukul lapan.",
+      "en": "We set off at {leave} in the morning, because the road is always jammed after eight.",
+      "ja": "8時を過ぎると道がいつも混むので、朝{leave}に出発しました。"
+    },
+    {
+      "ms": "Setiap pagi saya berlari, tetapi isteri saya suka berehat dan minum kopi.",
+      "en": "Every morning I went running, but my wife likes to rest and have coffee.",
+      "ja": "私は毎朝走りましたが、妻はゆっくり休んでコーヒーを飲むのが好きです。"
+    },
+    {
+      "ms": "Pada waktu petang kami suka {act}.",
+      "en": "In the afternoons we liked {act}.",
+      "ja": "夕方はみんなで{act}を楽しみました。"
+    },
+    {
+      "ms": "Kami berkenalan dengan sebuah keluarga dari {from}. Anak-anak kami bermain sampai malam.",
+      "en": "We got to know a family from {from}. Our children played until night.",
+      "ja": "{from}から来た家族と知り合いました。子どもたちは夜まで遊んでいました。"
+    },
+    {
+      "ms": "Kami bercuti {n} hari sahaja. Anak-anak saya bersedih, tetapi sekarang mereka sudah berkawan.",
+      "en": "We had only {n} days. My children were sad, but now they have new friends.",
+      "ja": "休みは{n}日だけでした。子どもたちは悲しみましたが、もう友だちです。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kumar bercuti di mana?",
+        "en": "Where did Kumar go on holiday?",
+        "ja": "クマールさんはどこで休みを過ごしましたか。"
+      },
+      "slot": "place"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Pukul berapa mereka bertolak?",
+        "en": "What time did they set off?",
+        "ja": "何時に出発しましたか。"
+      },
+      "slot": "leave"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Pada waktu petang mereka suka ...",
+        "en": "In the afternoons they liked ...",
+        "ja": "夕方は何を楽しみましたか。"
+      },
+      "slot": "act"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mereka berkenalan dengan keluarga dari {from}.",
+        "en": "They got to know a family from {from}.",
+        "ja": "{from}から来た家族と知り合いました。"
+      },
+      "slot": "from"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa hari mereka bercuti?",
+        "en": "How many days was the holiday?",
+        "ja": "休みは何日でしたか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa mereka bertolak awal?",
+        "en": "Why did they set off early?",
+        "ja": "なぜ早く出発しましたか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana jalan sesak selepas pukul lapan",
+          "en": "Because the road is jammed after eight",
+          "ja": "8時を過ぎると道が混むから"
+        },
+        {
+          "ms": "Kerana Kumar mahu berlari",
+          "en": "Because Kumar wanted to run",
+          "ja": "クマールさんが走りたかったから"
+        },
+        {
+          "ms": "Kerana kedai belum dibuka",
+          "en": "Because the shops weren't open yet",
+          "ja": "店がまだ開いていなかったから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapa yang suka berehat pada waktu pagi?",
+        "en": "Who likes to rest in the morning?",
+        "ja": "朝ゆっくり休むのが好きなのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Isteri Kumar",
+          "en": "Kumar's wife",
+          "ja": "クマールさんの奥さん"
+        },
+        {
+          "ms": "Kumar",
+          "en": "Kumar",
+          "ja": "クマールさん"
+        },
+        {
+          "ms": "Anak-anak Kumar",
+          "en": "Kumar's children",
+          "ja": "クマールさんの子どもたち"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa anak-anak Kumar bersedih?",
+        "en": "Why were Kumar's children sad?",
+        "ja": "クマールさんの子どもたちはなぜ悲しみましたか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana mereka sudah mahu balik",
+          "en": "Because it was time to go home",
+          "ja": "もう帰るときだったから"
+        },
+        {
+          "ms": "Kerana mereka tidak suka tempat itu",
+          "en": "Because they didn't like the place",
+          "ja": "そこが好きではなかったから"
+        },
+        {
+          "ms": "Kerana mereka tidak ada kawan",
+          "en": "Because they had no friends",
+          "ja": "友だちがいなかったから"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

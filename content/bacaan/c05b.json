@@ -1,0 +1,280 @@
+{
+  "chapter": 5,
+  "part": 2,
+  "title": {
+    "ms": "Kafe baharu",
+    "en": "The new café",
+    "ja": "新しいカフェ"
+  },
+  "setting": {
+    "en": "Rina writes about a café she tried yesterday.",
+    "ja": "リナさんが昨日行ったカフェについて書きました。"
+  },
+  "frames": [
+    "ms-c05-f01",
+    "ms-c05-f02",
+    "ms-c05-f04",
+    "ms-c05-f06"
+  ],
+  "pools": {
+    "friend": [
+      {
+        "ms": "Farah",
+        "en": "Farah",
+        "ja": "ファラさん"
+      },
+      {
+        "ms": "Mei Ling",
+        "en": "Mei Ling",
+        "ja": "メイリンさん"
+      },
+      {
+        "ms": "Siti",
+        "en": "Siti",
+        "ja": "シティさん"
+      },
+      {
+        "ms": "Yuki",
+        "en": "Yuki",
+        "ja": "ユキさん"
+      }
+    ],
+    "dish": [
+      {
+        "ms": "nasi",
+        "en": "rice",
+        "ja": "ごはん"
+      },
+      {
+        "ms": "mi",
+        "en": "noodles",
+        "ja": "麺"
+      },
+      {
+        "ms": "roti",
+        "en": "bread",
+        "ja": "パン"
+      },
+      {
+        "ms": "masakan Jepun",
+        "en": "Japanese food",
+        "ja": "日本料理"
+      }
+    ],
+    "flaw": [
+      {
+        "ms": "pedas",
+        "en": "spicy",
+        "ja": "辛い"
+      },
+      {
+        "ms": "masin",
+        "en": "salty",
+        "ja": "塩辛い"
+      },
+      {
+        "ms": "masam",
+        "en": "sour",
+        "ja": "すっぱい"
+      }
+    ],
+    "state": [
+      {
+        "ms": "kenyang",
+        "en": "full",
+        "ja": "おなかがふくれている"
+      },
+      {
+        "ms": "sakit",
+        "en": "ill",
+        "ja": "具合が悪い"
+      },
+      {
+        "ms": "penat",
+        "en": "tired",
+        "ja": "つかれている"
+      }
+    ],
+    "drink": [
+      {
+        "ms": "kopi panas",
+        "en": "hot coffee",
+        "ja": "ホットコーヒー"
+      },
+      {
+        "ms": "air kosong",
+        "en": "plain water",
+        "ja": "水"
+      },
+      {
+        "ms": "teh ais",
+        "en": "iced tea",
+        "ja": "アイスティー"
+      },
+      {
+        "ms": "teh panas",
+        "en": "hot tea",
+        "ja": "温かいお茶"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Semalam saya makan di kafe baharu dengan {friend}.",
+      "en": "Yesterday I ate at a new café with {friend}.",
+      "ja": "昨日、{friend}と新しいカフェで食べました。"
+    },
+    {
+      "ms": "Kafe itu kecil, tetapi harganya murah.",
+      "en": "The café is small, but the prices are low.",
+      "ja": "小さい店ですが、値段は安いです。"
+    },
+    {
+      "ms": "Saya lapar, sebab saya belum makan sarapan. Saya makan {dish}.",
+      "en": "I was hungry because I hadn't had breakfast. I had {dish}.",
+      "ja": "朝ごはんを食べていなかったので、おなかがすいていました。{dish}を食べました。"
+    },
+    {
+      "ms": "Rasanya sedap, tetapi {flaw}!",
+      "en": "It tasted good, but it was {flaw}!",
+      "ja": "おいしかったですが、{flaw}味でした！"
+    },
+    {
+      "ms": "{friend} tidak makan, kerana dia {state}. Dia minum {drink} sahaja.",
+      "en": "{friend} didn't eat, because she was {state}. She only had {drink}.",
+      "ja": "{friend}は、{state}ので食べませんでした。{drink}だけ飲みました。"
+    },
+    {
+      "ms": "Saya mahu makan di kafe itu lagi minggu depan!",
+      "en": "I want to eat there again next week!",
+      "ja": "来週もまたあのカフェで食べたいです！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siapa kawan Rina di kafe itu?",
+        "en": "Who was with Rina at the café?",
+        "ja": "カフェでリナさんといっしょにいたのはだれですか。"
+      },
+      "slot": "friend"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Rina makan apa?",
+        "en": "What did Rina eat?",
+        "ja": "リナさんは何を食べましたか。"
+      },
+      "slot": "dish"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Makanan itu {flaw}.",
+        "en": "The food was {flaw}.",
+        "ja": "料理は{flaw}味でした。"
+      },
+      "slot": "flaw"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenapa {friend} tidak makan? Sebab dia ...",
+        "en": "Why didn't {friend} eat? Because she was ...",
+        "ja": "{friend}はどうして食べなかったのですか。"
+      },
+      "slot": "state"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "{friend} minum apa?",
+        "en": "What did {friend} drink?",
+        "ja": "{friend}は何を飲みましたか。"
+      },
+      "slot": "drink"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kafe itu bagaimana?",
+        "en": "What is the café like?",
+        "ja": "どんなカフェですか。"
+      },
+      "options": [
+        {
+          "ms": "Kecil dan murah",
+          "en": "Small and cheap",
+          "ja": "小さくて安い"
+        },
+        {
+          "ms": "Besar dan mahal",
+          "en": "Big and expensive",
+          "ja": "大きくて高い"
+        },
+        {
+          "ms": "Kecil tetapi mahal",
+          "en": "Small but expensive",
+          "ja": "小さいが高い"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa Rina lapar?",
+        "en": "Why was Rina hungry?",
+        "ja": "リナさんはなぜおなかがすいていましたか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab dia belum makan sarapan",
+          "en": "Because she hadn't had breakfast",
+          "ja": "朝ごはんを食べていなかったから"
+        },
+        {
+          "ms": "Sebab dia bangun awal",
+          "en": "Because she got up early",
+          "ja": "早く起きたから"
+        },
+        {
+          "ms": "Sebab makanan itu sedap",
+          "en": "Because the food was good",
+          "ja": "料理がおいしかったから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Rina suka kafe itu?",
+        "en": "Did Rina like the café?",
+        "ja": "リナさんはそのカフェが気に入りましたか。"
+      },
+      "options": [
+        {
+          "ms": "Ya, dia mahu makan di kafe itu lagi",
+          "en": "Yes, she wants to eat there again",
+          "ja": "はい、また食べたいと思っています"
+        },
+        {
+          "ms": "Tidak, sebab harganya mahal",
+          "en": "No, because it's expensive",
+          "ja": "いいえ、高いからです"
+        },
+        {
+          "ms": "Tidak, sebab makanannya tidak sedap",
+          "en": "No, because the food isn't good",
+          "ja": "いいえ、おいしくないからです"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

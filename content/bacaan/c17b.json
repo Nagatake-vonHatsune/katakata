@@ -1,0 +1,287 @@
+{
+  "chapter": 17,
+  "part": 2,
+  "title": {
+    "ms": "Saya belanja!",
+    "en": "It's my treat!",
+    "ja": "ごちそうします！"
+  },
+  "setting": {
+    "en": "Hafiz and Mei Ling arrange a meal.",
+    "ja": "ハフィズさんとメイリンさんが食事の約束をします。"
+  },
+  "frames": [
+    "ms-c17-f02",
+    "ms-c17-f03",
+    "ms-c17-f04",
+    "ms-c17-f05"
+  ],
+  "pools": {
+    "food": [
+      {
+        "ms": "nasi lemak",
+        "en": "nasi lemak",
+        "ja": "ナシレマ"
+      },
+      {
+        "ms": "roti",
+        "en": "bread",
+        "ja": "パン"
+      },
+      {
+        "ms": "masakan Jepun",
+        "en": "Japanese food",
+        "ja": "日本料理"
+      },
+      {
+        "ms": "pisang goreng",
+        "en": "banana fritters",
+        "ja": "揚げバナナ"
+      }
+    ],
+    "why": [
+      {
+        "ms": "sakit",
+        "en": "I'm ill",
+        "ja": "具合が悪い"
+      },
+      {
+        "ms": "ada kelas",
+        "en": "I have a class",
+        "ja": "授業がある"
+      },
+      {
+        "ms": "ada mesyuarat",
+        "en": "I have a meeting",
+        "ja": "会議がある"
+      }
+    ],
+    "day": [
+      {
+        "ms": "Jumaat",
+        "en": "Friday",
+        "ja": "金曜日"
+      },
+      {
+        "ms": "Sabtu",
+        "en": "Saturday",
+        "ja": "土曜日"
+      },
+      {
+        "ms": "Ahad",
+        "en": "Sunday",
+        "ja": "日曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      }
+    ],
+    "t": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      },
+      {
+        "ms": "tujuh setengah",
+        "en": "half past seven",
+        "ja": "7時半"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Hafiz",
+      "ms": "Jom makan {food} malam ini! Ada kedai baharu di Bangsar.",
+      "en": "Let's have {food} tonight! There's a new shop in Bangsar.",
+      "ja": "今夜、{food}を食べに行こうよ！バンサーに新しい店ができたんだ。"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Sayangnya saya tidak boleh datang malam ini, sebab saya {why}. Lain kali, ya?",
+      "en": "It's a pity I can't come tonight, because {why}. Another time, OK?",
+      "ja": "残念だけど、今夜は{why}から行けないの。また今度ね。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Tidak mengapa. Bagaimana kalau hari {day}?",
+      "en": "Never mind. How about {day}?",
+      "ja": "気にしないで。{day}はどう？"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Setuju! Hari {day}, pukul {t}. Boleh saya ajak Emi?",
+      "en": "Great! {day}, at {t}. Can I ask Emi too?",
+      "ja": "賛成！{day}の{t}ね。エミも誘っていい？"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Boleh! Kali ini saya belanja.",
+      "en": "Sure! It's my treat this time.",
+      "ja": "もちろん！今回はぼくのおごりだよ。"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Segan lah! Minggu lepas pun awak yang bayar.",
+      "en": "Oh, I feel bad! You paid last week too.",
+      "ja": "悪いよ！先週もおごってもらったのに。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Tidak mengapa. Lain kali awak belanja, ya!",
+      "en": "It's fine. You can treat me next time!",
+      "ja": "いいって。次はおごってね！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Hafiz mahu makan apa?",
+        "en": "What does Hafiz want to eat?",
+        "ja": "ハフィズさんは何が食べたいですか。"
+      },
+      "slot": "food"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kenapa Mei Ling tidak boleh datang malam ini? Dia ...",
+        "en": "Why can't Mei Ling come tonight?",
+        "ja": "メイリンさんはなぜ今夜行けませんか。"
+      },
+      "slot": "why"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Mereka akan makan pada hari {day}.",
+        "en": "They will eat on {day}.",
+        "ja": "{day}に食べに行きます。"
+      },
+      "slot": "day"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mereka akan berjumpa pukul berapa?",
+        "en": "What time will they meet?",
+        "ja": "何時に会いますか。"
+      },
+      "slot": "t"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapa yang akan bayar kali ini?",
+        "en": "Who will pay this time?",
+        "ja": "今回はだれが払いますか。"
+      },
+      "options": [
+        {
+          "ms": "Hafiz",
+          "en": "Hafiz",
+          "ja": "ハフィズさん"
+        },
+        {
+          "ms": "Mei Ling",
+          "en": "Mei Ling",
+          "ja": "メイリンさん"
+        },
+        {
+          "ms": "Emi",
+          "en": "Emi",
+          "ja": "エミさん"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mei Ling kata «segan lah». Kenapa?",
+        "en": "Mei Ling says «segan lah». Why?",
+        "ja": "メイリンさんが「segan lah」と言ったのはなぜですか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana Hafiz sudah bayar minggu lepas",
+          "en": "Because Hafiz already paid last week",
+          "ja": "先週もハフィズさんが払ったから"
+        },
+        {
+          "ms": "Kerana dia tidak suka kedai itu",
+          "en": "Because she doesn't like the shop",
+          "ja": "その店が好きではないから"
+        },
+        {
+          "ms": "Kerana harganya mahal",
+          "en": "Because it's expensive",
+          "ja": "値段が高いから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Berapa orang akan makan nanti?",
+        "en": "How many people will eat?",
+        "ja": "何人で食べますか。"
+      },
+      "options": [
+        {
+          "ms": "Tiga orang",
+          "en": "Three",
+          "ja": "3人"
+        },
+        {
+          "ms": "Dua orang",
+          "en": "Two",
+          "ja": "2人"
+        },
+        {
+          "ms": "Empat orang",
+          "en": "Four",
+          "ja": "4人"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "",
+        "en": "Mei Ling can't come tonight. Which words turn the invitation down politely?",
+        "ja": "メイリンさんは今夜行けません。ていねいに断っている言葉はどれですか。"
+      },
+      "options": [
+        {
+          "ms": "Sayangnya ... Lain kali, ya?",
+          "en": "It's a pity ... Another time, OK?",
+          "ja": "残念ですが…また今度ね。"
+        },
+        {
+          "ms": "Setuju!",
+          "en": "Agreed!",
+          "ja": "賛成！"
+        },
+        {
+          "ms": "Bagaimana kalau ...?",
+          "en": "How about ...?",
+          "ja": "…はどうですか。"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

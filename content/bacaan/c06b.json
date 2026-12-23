@@ -1,0 +1,205 @@
+{
+  "chapter": 6,
+  "part": 2,
+  "title": {
+    "ms": "Kafe yang mana?",
+    "en": "Which café?",
+    "ja": "どのカフェ？"
+  },
+  "setting": {
+    "en": "Mei Ling and Hafiz want a café where they can study.",
+    "ja": "メイリンさんとハフィズさんが、勉強できるカフェを探しています。"
+  },
+  "frames": [
+    "ms-c06-f01",
+    "ms-c06-f03",
+    "ms-c06-f04",
+    "ms-c06-f05",
+    "ms-c06-f07"
+  ],
+  "pools": {
+    "place": [
+      {
+        "ms": "Bangsar",
+        "en": "Bangsar",
+        "ja": "バンサー"
+      },
+      {
+        "ms": "Subang Jaya",
+        "en": "Subang Jaya",
+        "ja": "スバンジャヤ"
+      },
+      {
+        "ms": "Mont Kiara",
+        "en": "Mont Kiara",
+        "ja": "モントキアラ"
+      },
+      {
+        "ms": "Shah Alam",
+        "en": "Shah Alam",
+        "ja": "シャーアラム"
+      },
+      {
+        "ms": "Cyberjaya",
+        "en": "Cyberjaya",
+        "ja": "サイバージャヤ"
+      }
+    ],
+    "n": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "4"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Mei Ling",
+      "ms": "Hari Sabtu kita belajar {n} jam di kafe. Kafe yang mana lebih baik?",
+      "en": "On Saturday we'll study for {n} hours at a café. Which café is better?",
+      "ja": "土曜日はカフェで{n}時間勉強しよう。どのカフェがいいかな。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Kopi di {place.0} paling sedap, tetapi kafe itu terlalu ramai.",
+      "en": "The coffee in {place.0} is the nicest, but that café is too crowded.",
+      "ja": "{place.0}はコーヒーが一番おいしいけど、混みすぎだよ。"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Kafe di {place.1} bagaimana?",
+      "en": "What about the café in {place.1}?",
+      "ja": "{place.1}のカフェは？"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Lebih sunyi, dan sama murah dengan kafe di {place.0}.",
+      "en": "It's quieter, and as cheap as the one in {place.0}.",
+      "ja": "もっと静かで、{place.0}と同じくらい安いよ。"
+    },
+    {
+      "who": "Mei Ling",
+      "ms": "Kafe di {place.2} pun sunyi, tetapi paling mahal.",
+      "en": "The café in {place.2} is quiet too, but it's the most expensive.",
+      "ja": "{place.2}のカフェも静かだけど、一番高い。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Baik, kita pilih kafe di {place.1}!",
+      "en": "OK, let's choose the one in {place.1}!",
+      "ja": "じゃあ、{place.1}のカフェにしよう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mereka pilih kafe yang mana?",
+        "en": "Which café do they choose?",
+        "ja": "二人はどこのカフェを選びましたか。"
+      },
+      "slot": "place.1"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kopi di mana paling sedap?",
+        "en": "Where is the coffee nicest?",
+        "ja": "コーヒーが一番おいしいのはどこですか。"
+      },
+      "slot": "place.0"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kafe yang mana paling mahal?",
+        "en": "Which café is the most expensive?",
+        "ja": "一番高いのはどこのカフェですか。"
+      },
+      "slot": "place.2"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa jam mereka mahu belajar?",
+        "en": "How many hours do they want to study?",
+        "ja": "二人は何時間勉強しますか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Kafe di {place.0} terlalu ramai.",
+        "en": "The café in {place.0} is too crowded.",
+        "ja": "{place.0}のカフェは混みすぎています。"
+      },
+      "slot": "place.0"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa mereka pilih kafe itu?",
+        "en": "Why do they choose that café?",
+        "ja": "なぜそのカフェを選びましたか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab sunyi dan murah",
+          "en": "Because it's quiet and cheap",
+          "ja": "静かで安いから"
+        },
+        {
+          "ms": "Sebab kopinya paling sedap",
+          "en": "Because its coffee is the nicest",
+          "ja": "コーヒーが一番おいしいから"
+        },
+        {
+          "ms": "Sebab kafe itu paling besar",
+          "en": "Because it's the biggest",
+          "ja": "一番大きいから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kafe yang ramai kurang baik untuk belajar. Kenapa?",
+        "en": "A crowded café is less good for studying. Why?",
+        "ja": "混んだカフェは勉強にはあまりよくありません。なぜですか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab terlalu bising",
+          "en": "Because it's too noisy",
+          "ja": "うるさすぎるから"
+        },
+        {
+          "ms": "Sebab terlalu murah",
+          "en": "Because it's too cheap",
+          "ja": "安すぎるから"
+        },
+        {
+          "ms": "Sebab terlalu bersih",
+          "en": "Because it's too clean",
+          "ja": "きれいすぎるから"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

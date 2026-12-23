@@ -1,0 +1,249 @@
+{
+  "chapter": 16,
+  "part": 2,
+  "title": {
+    "ms": "Surat kepada jiran",
+    "en": "A letter to a neighbour",
+    "ja": "近所の人への手紙"
+  },
+  "setting": {
+    "en": "Nora leaves a letter at her neighbour's door.",
+    "ja": "ノラさんが近所の人の家に手紙を置きました。"
+  },
+  "frames": [
+    "ms-c16-f01",
+    "ms-c16-f02",
+    "ms-c16-f04",
+    "ms-c16-f05"
+  ],
+  "pools": {
+    "nb": [
+      {
+        "ms": "Puan Lim",
+        "en": "Mrs Lim",
+        "ja": "リムさん"
+      },
+      {
+        "ms": "Encik Rahman",
+        "en": "Mr Rahman",
+        "ja": "ラーマンさん"
+      },
+      {
+        "ms": "Puan Devi",
+        "en": "Mrs Devi",
+        "ja": "デヴィさん"
+      },
+      {
+        "ms": "Encik Sato",
+        "en": "Mr Sato",
+        "ja": "佐藤さん"
+      }
+    ],
+    "obj": [
+      {
+        "ms": "kereta",
+        "en": "car",
+        "ja": "車"
+      },
+      {
+        "ms": "pokok bunga",
+        "en": "flowering plant",
+        "ja": "植木"
+      },
+      {
+        "ms": "pintu",
+        "en": "door",
+        "ja": "ドア"
+      },
+      {
+        "ms": "meja di luar",
+        "en": "table outside",
+        "ja": "外のテーブル"
+      }
+    ],
+    "gift": [
+      {
+        "ms": "kek",
+        "en": "a cake",
+        "ja": "ケーキ"
+      },
+      {
+        "ms": "kuih",
+        "en": "some kuih",
+        "ja": "クエ"
+      },
+      {
+        "ms": "pisang goreng",
+        "en": "some banana fritters",
+        "ja": "揚げバナナ"
+      }
+    ],
+    "t": [
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6"
+      },
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Kepada {nb},",
+      "en": "Dear {nb},",
+      "ja": "{nb}へ"
+    },
+    {
+      "ms": "Petang tadi anak saya bermain bola dan tidak sengaja terlanggar {obj} anda.",
+      "en": "This afternoon my child was playing ball and bumped into your {obj} by accident.",
+      "ja": "今日の夕方、子どもがボールで遊んでいて、うっかりお宅の{obj}にぶつかってしまいました。"
+    },
+    {
+      "ms": "Dia takut dan terlupa untuk minta maaf. Dia sangat sedih sekarang.",
+      "en": "He was scared and forgot to say sorry. He is very sad now.",
+      "ja": "こわくなって、謝るのを忘れてしまいました。今はとても悲しんでいます。"
+    },
+    {
+      "ms": "Tidak ada orang di rumah anda, jadi saya tinggalkan surat ini dan {gift} di depan pintu.",
+      "en": "Nobody was at your home, so I'm leaving this letter and {gift} at the door.",
+      "ja": "お留守だったので、この手紙と{gift}をドアの前に置いておきます。"
+    },
+    {
+      "ms": "Kalau ada kerosakan, beritahu saya. Saya ada di rumah selepas pukul {t} malam.",
+      "en": "If there is any damage, tell me. I'm at home after {t} in the evening.",
+      "ja": "何かこわれていたら、教えてください。夜{t}時からは家にいます。"
+    },
+    {
+      "ms": "Maaf sekali lagi! Nora, tingkat dua",
+      "en": "Sorry once again! Nora, second floor",
+      "ja": "本当にすみませんでした！2階のノラより"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Surat ini untuk siapa?",
+        "en": "Who is the letter for?",
+        "ja": "この手紙はだれへのものですか。"
+      },
+      "slot": "nb"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Anak Nora terlanggar apa?",
+        "en": "What did Nora's child bump into?",
+        "ja": "ノラさんの子どもは何にぶつかりましたか。"
+      },
+      "slot": "obj"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apa yang ada di depan pintu dengan surat itu?",
+        "en": "What is at the door with the letter?",
+        "ja": "手紙といっしょにドアの前にあるのは何ですか。"
+      },
+      "slot": "gift"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Nora ada di rumah selepas pukul {t} malam.",
+        "en": "Nora is at home after {t} in the evening.",
+        "ja": "ノラさんは夜{t}時から家にいます。"
+      },
+      "slot": "t"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa Nora menulis surat?",
+        "en": "Why did Nora write a letter?",
+        "ja": "ノラさんはなぜ手紙を書きましたか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana jirannya tidak ada di rumah",
+          "en": "Because her neighbour wasn't at home",
+          "ja": "近所の人が留守だったから"
+        },
+        {
+          "ms": "Kerana telefonnya hilang",
+          "en": "Because her phone is lost",
+          "ja": "電話をなくしたから"
+        },
+        {
+          "ms": "Kerana dia terkunci di luar",
+          "en": "Because she is locked out",
+          "ja": "外に閉め出されたから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bagaimana kemalangan itu berlaku?",
+        "en": "How did it happen?",
+        "ja": "どうしてそうなりましたか。"
+      },
+      "options": [
+        {
+          "ms": "Dia tidak sengaja semasa bermain bola",
+          "en": "By accident, while he was playing ball",
+          "ja": "ボールで遊んでいて、うっかり"
+        },
+        {
+          "ms": "Dia marah kepada jiran itu",
+          "en": "He was angry with the neighbour",
+          "ja": "近所の人におこっていて"
+        },
+        {
+          "ms": "Dia tergelincir di tangga",
+          "en": "He slipped on the stairs",
+          "ja": "階段ですべって"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Kenapa anak itu terlupa minta maaf?",
+        "en": "Why did the child forget to say sorry?",
+        "ja": "子どもはなぜ謝るのを忘れましたか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana dia takut",
+          "en": "Because he was scared",
+          "ja": "こわかったから"
+        },
+        {
+          "ms": "Kerana dia tertidur",
+          "en": "Because he fell asleep",
+          "ja": "寝てしまったから"
+        },
+        {
+          "ms": "Kerana dia sakit",
+          "en": "Because he was ill",
+          "ja": "具合が悪かったから"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

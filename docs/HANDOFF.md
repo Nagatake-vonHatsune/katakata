@@ -1,6 +1,6 @@
 # Kata-Kata hand-off
 
-Last updated 23 Dec 2026 (the English course, chapters 1 to 9 and their drills, in teacher mode at `#/en`, see The English course below; Kata Majmuk on the concept ladders, see Lanjutan below; 22 Dec: the same day: Kata Majmuk, Japanese support text, the action line and nudge, lesson booklets, Ujian and Tahap 3 on the ladders, each with its own section).
+Last updated 23 Dec 2026 (a second reading for every chapter, see Bacaan below; the English course, chapters 1 to 9 and their drills, in teacher mode at `#/en`, see The English course below; Kata Majmuk on the concept ladders, see Lanjutan below; 22 Dec: the same day: Kata Majmuk, Japanese support text, the action line and nudge, lesson booklets, Ujian and Tahap 3 on the ladders, each with its own section).
 Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-1.0.md).
 
 ## State
@@ -484,6 +484,7 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 ## Bacaan: a reading and listening passage per chapter (12 Dec 2026, a pull request)
 
 - Sam asked for a reading and comprehension passage in each chapter that doubles as listening: a few sentences that confirm word meanings and show the chapter's sentence structures, different on each visit.
+- **Second texts (23 Dec 2026).** `content/bacaan/cNNb.json` (`"part": 2`, same schema) at `#/bacaan/<chapter>/2`; Text 1 / Text 2 buttons on the screen; no picture on the second; booklet version B prints it. `SECOND_PASSAGES` and `passageFor(chapter, course, 2)`. Each has 7 or 8 questions, `ask` 5, with 2 or more `choice` questions that need the whole text. Malay course only; the English course's readings have one text each. Japanese drafts.
 - `#/bacaan/<chapter>`, opened from the «📖 Reading & listening» button on every Sedia Kelas chapter screen (1 to 18). 📖 Read: each line with its own 🔊, «Show meanings» (en/ja under each line; none with a Malay interface), «Hear it all» and «Slowly»; reading aloud and comparing is the speaking part. 🎧 Listen: the same passage with the text hidden until «Show text». Three to five questions below (pick the detail, true or not, either/or), with feedback and a score; «New passage» draws new details.
 - Practice only: nothing saved, no record in `AppState`, the review schedule is unchanged (e2e checks IndexedDB before and after). Voice is the device's text-to-speech (`speak`), no audio files.
 - Content: `content/bacaan/cNN.json`, schema `content/schema/bacaan.schema.json`, loader and builder `src/core/bacaan.ts`. A passage has lines and questions in ms/en/ja with slots `{pool}` / `{pool.N}` filled from pools (who, day, colour …), distinct values per visit; pick options come from the same pool, true-or-not swaps in an unused value. Some questions in chapters 1 and 2 ask in the interface language only (no Malay question words yet). Kept outside `content/ms/` so the card packs and `content:check` are untouched; extensible for longer SKBMW-style reading later (more lines, more question kinds).

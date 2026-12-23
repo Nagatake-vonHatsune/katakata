@@ -183,7 +183,7 @@ function renderRoute(): void {
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'bacaan':
-      return renderBacaan(root, go, arg);
+      return renderBacaan(root, go, arg, sub);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':

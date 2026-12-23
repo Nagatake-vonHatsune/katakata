@@ -1,0 +1,261 @@
+{
+  "chapter": 4,
+  "part": 2,
+  "title": {
+    "ms": "Awak selalu lambat!",
+    "en": "You're always late!",
+    "ja": "いつも遅い！"
+  },
+  "setting": {
+    "en": "Nora and Hafiz send messages about tonight and next week's class.",
+    "ja": "ノラさんとハフィズさんが、今夜と来週のクラスについてメッセージを送り合います。"
+  },
+  "frames": [
+    "ms-c04-f04",
+    "ms-c04-f05",
+    "ms-c04-f06",
+    "ms-c04-f07"
+  ],
+  "pools": {
+    "end": [
+      {
+        "ms": "tujuh",
+        "en": "seven",
+        "ja": "7時"
+      },
+      {
+        "ms": "tujuh setengah",
+        "en": "half past seven",
+        "ja": "7時半"
+      },
+      {
+        "ms": "lapan",
+        "en": "eight",
+        "ja": "8時"
+      }
+    ],
+    "usual": [
+      {
+        "ms": "lima",
+        "en": "five",
+        "ja": "5時"
+      },
+      {
+        "ms": "enam",
+        "en": "six",
+        "ja": "6時"
+      },
+      {
+        "ms": "lima setengah",
+        "en": "half past five",
+        "ja": "5時半"
+      }
+    ],
+    "day": [
+      {
+        "ms": "Isnin",
+        "en": "Monday",
+        "ja": "月曜日"
+      },
+      {
+        "ms": "Selasa",
+        "en": "Tuesday",
+        "ja": "火曜日"
+      },
+      {
+        "ms": "Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      },
+      {
+        "ms": "Khamis",
+        "en": "Thursday",
+        "ja": "木曜日"
+      },
+      {
+        "ms": "Sabtu",
+        "en": "Saturday",
+        "ja": "土曜日"
+      }
+    ],
+    "start": [
+      {
+        "ms": "sembilan",
+        "en": "nine",
+        "ja": "9時"
+      },
+      {
+        "ms": "sembilan suku",
+        "en": "a quarter past nine",
+        "ja": "9時15分"
+      },
+      {
+        "ms": "sembilan setengah",
+        "en": "half past nine",
+        "ja": "9時半"
+      }
+    ],
+    "came": [
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10時"
+      },
+      {
+        "ms": "sepuluh suku",
+        "en": "a quarter past ten",
+        "ja": "10時15分"
+      },
+      {
+        "ms": "sepuluh setengah",
+        "en": "half past ten",
+        "ja": "10時半"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Nora",
+      "ms": "Sudah makan?",
+      "en": "Have you eaten?",
+      "ja": "もう食べた？"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Belum. Saya masih di pejabat. Mesyuarat akan habis pukul {end}.",
+      "en": "Not yet. I'm still at the office. The meeting will finish at {end}.",
+      "ja": "まだ。まだ会社にいるよ。会議は{end}に終わる。"
+    },
+    {
+      "who": "Nora",
+      "ms": "Lewat! Biasanya awak balik pukul {usual}.",
+      "en": "That's late! You usually go home at {usual}.",
+      "ja": "遅いね！いつもは{usual}に帰るのに。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Ya. Minggu depan ada kelas bahasa Melayu?",
+      "en": "Yes. Is there Malay class next week?",
+      "ja": "うん。来週、マレー語のクラスはある？"
+    },
+    {
+      "who": "Nora",
+      "ms": "Ada. Kelas mula pukul {start} hari {day}.",
+      "en": "Yes. The class starts at {start} on {day}.",
+      "ja": "あるよ。{day}の{start}に始まる。"
+    },
+    {
+      "who": "Hafiz",
+      "ms": "Baik. Saya tidak pernah lambat!",
+      "en": "OK. I'm never late!",
+      "ja": "了解。ぼくは一度も遅れたことがないよ！"
+    },
+    {
+      "who": "Nora",
+      "ms": "Betul? Minggu lepas awak datang pukul {came}!",
+      "en": "Really? Last week you came at {came}!",
+      "ja": "本当？先週は{came}に来たでしょう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mesyuarat Hafiz habis pukul berapa?",
+        "en": "What time does Hafiz's meeting finish?",
+        "ja": "ハフィズさんの会議は何時に終わりますか。"
+      },
+      "slot": "end"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Biasanya Hafiz balik pukul berapa?",
+        "en": "What time does Hafiz usually go home?",
+        "ja": "ハフィズさんはいつも何時に帰りますか。"
+      },
+      "slot": "usual"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Minggu depan kelas itu hari {day}.",
+        "en": "Next week the class is on {day}.",
+        "ja": "来週のクラスは{day}です。"
+      },
+      "slot": "day"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Kelas mula pukul berapa?",
+        "en": "What time does the class start?",
+        "ja": "クラスは何時に始まりますか。"
+      },
+      "slot": "start"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Minggu lepas Hafiz datang pukul berapa?",
+        "en": "What time did Hafiz come last week?",
+        "ja": "ハフィズさんは先週、何時に来ましたか。"
+      },
+      "slot": "came"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Hafiz sudah makan malam?",
+        "en": "Has Hafiz had dinner?",
+        "ja": "ハフィズさんは夕食を食べましたか。"
+      },
+      "options": [
+        {
+          "ms": "Belum",
+          "en": "Not yet",
+          "ja": "まだです"
+        },
+        {
+          "ms": "Sudah",
+          "en": "Yes, already",
+          "ja": "もう食べました"
+        },
+        {
+          "ms": "Dia sedang makan",
+          "en": "He is eating now",
+          "ja": "今食べています"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Betulkah Hafiz tidak pernah lambat?",
+        "en": "Is it true that Hafiz is never late?",
+        "ja": "ハフィズさんが一度も遅れたことがないというのは本当ですか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak, minggu lepas dia lambat",
+          "en": "No, he was late last week",
+          "ja": "いいえ、先週遅れました"
+        },
+        {
+          "ms": "Ya, dia selalu awal",
+          "en": "Yes, he is always early",
+          "ja": "はい、いつも早いです"
+        },
+        {
+          "ms": "Ya, dia datang semalam",
+          "en": "Yes, he came yesterday",
+          "ja": "はい、昨日来ました"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

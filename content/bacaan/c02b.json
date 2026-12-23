@@ -1,0 +1,259 @@
+{
+  "chapter": 2,
+  "part": 2,
+  "title": {
+    "ms": "Kawan saya, Siti",
+    "en": "My friend Siti",
+    "ja": "友だちのシティ"
+  },
+  "setting": {
+    "en": "Ken writes about a friend from his Malay class.",
+    "ja": "ケンさんがマレー語のクラスの友だちを紹介します。"
+  },
+  "frames": [
+    "ms-c02-f03",
+    "ms-c02-f04",
+    "ms-c02-f06",
+    "ms-c02-f07"
+  ],
+  "pools": {
+    "job": [
+      {
+        "ms": "guru",
+        "en": "a teacher",
+        "ja": "先生"
+      },
+      {
+        "ms": "jurutera",
+        "en": "an engineer",
+        "ja": "エンジニア"
+      },
+      {
+        "ms": "pemandu",
+        "en": "a driver",
+        "ja": "運転手"
+      },
+      {
+        "ms": "pelajar universiti",
+        "en": "a university student",
+        "ja": "大学生"
+      },
+      {
+        "ms": "pengurus",
+        "en": "a manager",
+        "ja": "マネージャー"
+      }
+    ],
+    "home": [
+      {
+        "ms": "Ipoh",
+        "en": "Ipoh",
+        "ja": "イポー"
+      },
+      {
+        "ms": "Penang",
+        "en": "Penang",
+        "ja": "ペナン"
+      },
+      {
+        "ms": "Johor Bahru",
+        "en": "Johor Bahru",
+        "ja": "ジョホールバル"
+      },
+      {
+        "ms": "Shah Alam",
+        "en": "Shah Alam",
+        "ja": "シャーアラム"
+      }
+    ],
+    "with": [
+      {
+        "ms": "keluarga dia",
+        "en": "her family",
+        "ja": "家族"
+      },
+      {
+        "ms": "kawan dia",
+        "en": "her friend",
+        "ja": "友だち"
+      },
+      {
+        "ms": "suami dia",
+        "en": "her husband",
+        "ja": "ご主人"
+      },
+      {
+        "ms": "anak dia",
+        "en": "her child",
+        "ja": "子ども"
+      }
+    ],
+    "hobby": [
+      {
+        "ms": "badminton",
+        "en": "badminton",
+        "ja": "バドミントン"
+      },
+      {
+        "ms": "karaoke",
+        "en": "karaoke",
+        "ja": "カラオケ"
+      },
+      {
+        "ms": "golf",
+        "en": "golf",
+        "ja": "ゴルフ"
+      },
+      {
+        "ms": "hiking",
+        "en": "hiking",
+        "ja": "ハイキング"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Ini kawan saya, Siti. Dia {job}.",
+      "en": "This is my friend, Siti. She is {job}.",
+      "ja": "こちらは友だちのシティさんです。{job}です。"
+    },
+    {
+      "ms": "Asal dia dari {home}, dan dia tinggal di Kuala Lumpur dengan {with}.",
+      "en": "She comes from {home}, and she lives in Kuala Lumpur with {with}.",
+      "ja": "{home}の出身で、クアラルンプールに{with}と住んでいます。"
+    },
+    {
+      "ms": "Dia suka {hobby}. Saya juga suka {hobby}!",
+      "en": "She likes {hobby}. I like {hobby} too!",
+      "ja": "{hobby}が好きです。私も{hobby}が好きです！"
+    },
+    {
+      "ms": "Dia cakap bahasa Melayu dan bahasa Inggeris. Dia boleh cakap bahasa Jepun sedikit.",
+      "en": "She speaks Malay and English. She can speak a little Japanese.",
+      "ja": "マレー語と英語を話します。日本語も少し話せます。"
+    },
+    {
+      "ms": "Kami belajar di kelas ini. Jom belajar dengan kami!",
+      "en": "We study in this class. Come and study with us!",
+      "ja": "私たちはこのクラスで勉強しています。いっしょに勉強しましょう！"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siti kerja apa?",
+        "en": "What does Siti do?",
+        "ja": "シティさんの仕事は何ですか。"
+      },
+      "slot": "job"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Di manakah kampung Siti?",
+        "en": "Where is Siti's home town?",
+        "ja": "シティさんの出身はどこですか。"
+      },
+      "slot": "home"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Siti tinggal dengan {with}.",
+        "en": "Siti lives with {with}.",
+        "ja": "シティさんは{with}と住んでいます。"
+      },
+      "slot": "with"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Siti suka apa?",
+        "en": "What does Siti like?",
+        "ja": "シティさんは何が好きですか。"
+      },
+      "slot": "hobby"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siti boleh cakap bahasa Jepun?",
+        "en": "Can Siti speak Japanese?",
+        "ja": "シティさんは日本語が話せますか。"
+      },
+      "options": [
+        {
+          "ms": "Ya, sedikit",
+          "en": "Yes, a little",
+          "ja": "はい、少し"
+        },
+        {
+          "ms": "Tidak boleh",
+          "en": "No, she can't",
+          "ja": "いいえ、話せません"
+        },
+        {
+          "ms": "Ya, dia orang Jepun",
+          "en": "Yes, she is Japanese",
+          "ja": "はい、日本人です"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Siapa suka hobi ini?",
+        "en": "Who likes this hobby?",
+        "ja": "この趣味が好きなのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Siti dan Ken",
+          "en": "Siti and Ken",
+          "ja": "シティさんとケンさん"
+        },
+        {
+          "ms": "Guru Siti",
+          "en": "Siti's teacher",
+          "ja": "シティさんの先生"
+        },
+        {
+          "ms": "Kawan Ken di Jepun",
+          "en": "Ken's friend in Japan",
+          "ja": "日本にいるケンさんの友だち"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Di manakah Ken dan Siti belajar bahasa Melayu?",
+        "en": "Where do Ken and Siti learn Malay?",
+        "ja": "ケンさんとシティさんはどこでマレー語を勉強していますか。"
+      },
+      "options": [
+        {
+          "ms": "Di kelas",
+          "en": "In a class",
+          "ja": "クラスで"
+        },
+        {
+          "ms": "Di rumah Siti",
+          "en": "At Siti's home",
+          "ja": "シティさんの家で"
+        },
+        {
+          "ms": "Di pejabat Ken",
+          "en": "At Ken's office",
+          "ja": "ケンさんの会社で"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}
