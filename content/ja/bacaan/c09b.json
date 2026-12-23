@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 9,
+  "part": 2,
+  "title": {
+    "text": "{昨日|きのう}‿は {楽|たの}しかった‿です",
+    "meaning": {
+      "en": "Yesterday was fun",
+      "ms": "Semalam seronok"
+    }
+  },
+  "setting": {
+    "en": "A page from Tan's diary.",
+    "ja": "タンさんの日記の一ページです。",
+    "ms": "Satu halaman daripada diari Tan."
+  },
+  "patterns": [
+    "ja-c09-f01",
+    "ja-c09-f02",
+    "ja-c09-f03",
+    "ja-c09-f05"
+  ],
+  "pools": {
+    "place": [
+      {
+        "text": "{海|うみ}",
+        "meaning": {
+          "en": "the sea",
+          "ja": "海",
+          "ms": "laut"
+        }
+      },
+      {
+        "text": "{山|やま}",
+        "meaning": {
+          "en": "the mountains",
+          "ja": "山",
+          "ms": "gunung"
+        }
+      },
+      {
+        "text": "{温泉|おんせん}",
+        "meaning": {
+          "en": "a hot spring",
+          "ja": "温泉",
+          "ms": "kolam air panas"
+        }
+      }
+    ],
+    "long": [
+      {
+        "text": "{1時間|いちじかん}",
+        "meaning": {
+          "en": "one hour",
+          "ja": "1時間",
+          "ms": "sejam"
+        }
+      },
+      {
+        "text": "{2時間|にじかん}",
+        "meaning": {
+          "en": "two hours",
+          "ja": "2時間",
+          "ms": "dua jam"
+        }
+      },
+      {
+        "text": "{3時間|さんじかん}",
+        "meaning": {
+          "en": "three hours",
+          "ja": "3時間",
+          "ms": "tiga jam"
+        }
+      }
+    ],
+    "lunch": [
+      {
+        "text": "カレー",
+        "meaning": {
+          "en": "curry",
+          "ja": "カレー",
+          "ms": "kari"
+        }
+      },
+      {
+        "text": "ラーメン",
+        "meaning": {
+          "en": "ramen",
+          "ja": "ラーメン",
+          "ms": "ramen"
+        }
+      },
+      {
+        "text": "{魚|さかな}",
+        "meaning": {
+          "en": "fish",
+          "ja": "魚",
+          "ms": "ikan"
+        }
+      }
+    ],
+    "lost": [
+      {
+        "text": "{傘|かさ}",
+        "meaning": {
+          "en": "umbrella",
+          "ja": "傘",
+          "ms": "payung"
+        }
+      },
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      },
+      {
+        "text": "かばん",
+        "meaning": {
+          "en": "bag",
+          "ja": "かばん",
+          "ms": "beg"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{昨日|きのう} {友|とも}だち‿と {place}‿へ {行|い}きました。{朝|あさ} {7時|しちじ}‿に うち‿を {出|で}ました。",
+      "meaning": {
+        "en": "Yesterday I went to {place} with a friend. We left home at seven in the morning.",
+        "ms": "Semalam saya pergi ke {place} dengan kawan. Kami keluar rumah pukul 7 pagi."
+      }
+    },
+    {
+      "text": "{電車|でんしゃ}‿で {long} かかりました。{天気|てんき}‿は とても よかった‿です。",
+      "meaning": {
+        "en": "It took {long} by train. The weather was very good.",
+        "ms": "Mengambil masa {long} dengan kereta api. Cuacanya sangat baik."
+      }
+    },
+    {
+      "text": "{昼|ひる}ごはん‿は {lunch}‿を {食|た}べました。おいしかった‿ですが、{高|たか}かった‿です。",
+      "meaning": {
+        "en": "For lunch we had {lunch}. It was good, but it was expensive.",
+        "ms": "Untuk makan tengah hari, kami makan {lunch}. Sedap, tetapi mahal."
+      }
+    },
+    {
+      "text": "{写真|しゃしん}‿を たくさん {撮|と}りました。でも、{電車|でんしゃ}‿に {lost}‿を {忘|わす}れました。",
+      "meaning": {
+        "en": "I took a lot of photos. But I left my {lost} on the train.",
+        "ms": "Saya ambil banyak gambar. Tetapi {lost} saya tertinggal di dalam kereta api."
+      }
+    },
+    {
+      "text": "{疲|つか}れました‿が、{楽|たの}しかった‿です。{来月|らいげつ}‿も {行|い}きたい‿です。",
+      "meaning": {
+        "en": "I'm tired, but it was fun. I want to go next month too.",
+        "ms": "Saya penat, tetapi seronok. Bulan depan pun saya mahu pergi."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where did Tan go?",
+          "ja": "タンさんはどこへ行きましたか。",
+          "ms": "Ke manakah Tan pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "long",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long did the train take?",
+          "ja": "電車でどのぐらいかかりましたか。",
+          "ms": "Berapa lamakah perjalanan dengan kereta api?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "lunch",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did they have for lunch?",
+          "ja": "昼ごはんに何を食べましたか。",
+          "ms": "Apakah yang mereka makan tengah hari?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "lost",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Tan leave on the train?",
+          "ja": "電車に何を忘れましたか。",
+          "ms": "Apakah yang tertinggal di dalam kereta api?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "{place}‿へ {行|い}きました。",
+        "meaning": {
+          "en": "Tan went to {place}.",
+          "ja": "{place}へ行きました。",
+          "ms": "Tan pergi ke {place}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "lost",
+      "q": {
+        "text": "{lost}‿を {忘|わす}れました。",
+        "meaning": {
+          "en": "Tan forgot a {lost}.",
+          "ja": "{lost}を忘れました。",
+          "ms": "Tan tertinggal {lost}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How was lunch?",
+          "ja": "昼ごはんはどうでしたか。",
+          "ms": "Bagaimanakah makan tengah hari itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{安|やす}かった‿です。",
+          "meaning": {
+            "en": "It was cheap.",
+            "ja": "安かったです。",
+            "ms": "Murah."
+          }
+        },
+        {
+          "text": "おいしくなかった‿です。",
+          "meaning": {
+            "en": "It wasn't good.",
+            "ja": "おいしくなかったです。",
+            "ms": "Tidak sedap."
+          }
+        },
+        {
+          "text": "おいしかった‿です。",
+          "meaning": {
+            "en": "It was good.",
+            "ja": "おいしかったです。",
+            "ms": "Sedap."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Tan want to do next month?",
+          "ja": "来月、何をしたいですか。",
+          "ms": "Apakah yang Tan mahu buat bulan depan?"
+        }
+      },
+      "options": [
+        {
+          "text": "また {行|い}きたい‿です。",
+          "meaning": {
+            "en": "To go again.",
+            "ja": "また行きたいです。",
+            "ms": "Pergi lagi."
+          }
+        },
+        {
+          "text": "うち‿で {休|やす}みたい‿です。",
+          "meaning": {
+            "en": "To rest at home.",
+            "ja": "うちで休みたいです。",
+            "ms": "Berehat di rumah."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {靴|くつ}‿を {買|か}いたい‿です。",
+          "meaning": {
+            "en": "To buy new shoes.",
+            "ja": "新しい靴を買いたいです。",
+            "ms": "Membeli kasut baharu."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

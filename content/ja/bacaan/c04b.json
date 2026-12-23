@@ -1,0 +1,333 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 4,
+  "part": 2,
+  "title": {
+    "text": "{今|いま} ひま‿ですか",
+    "meaning": {
+      "en": "Are you free now?",
+      "ms": "Lapang sekarang?"
+    }
+  },
+  "setting": {
+    "en": "Tan and Suzuki-san send each other messages on a working day.",
+    "ja": "仕事の日に、タンさんと鈴木さんがメッセージを送ります。",
+    "ms": "Tan dan Suzuki-san berbalas mesej pada hari bekerja."
+  },
+  "patterns": [
+    "ja-c04-f01",
+    "ja-c04-f02",
+    "ja-c04-f03",
+    "ja-c04-f05"
+  ],
+  "pools": {
+    "end": [
+      {
+        "text": "{4時|よじ}",
+        "meaning": {
+          "en": "four o'clock",
+          "ja": "4時",
+          "ms": "pukul 4"
+        }
+      },
+      {
+        "text": "{5時|ごじ}",
+        "meaning": {
+          "en": "five o'clock",
+          "ja": "5時",
+          "ms": "pukul 5"
+        }
+      },
+      {
+        "text": "{6時|ろくじ}",
+        "meaning": {
+          "en": "six o'clock",
+          "ja": "6時",
+          "ms": "pukul 6"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "{金曜日|きんようび}",
+        "meaning": {
+          "en": "Friday",
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      },
+      {
+        "text": "{土曜日|どようび}",
+        "meaning": {
+          "en": "Saturday",
+          "ja": "土曜日",
+          "ms": "Sabtu"
+        }
+      },
+      {
+        "text": "{日曜日|にちようび}",
+        "meaning": {
+          "en": "Sunday",
+          "ja": "日曜日",
+          "ms": "Ahad"
+        }
+      }
+    ],
+    "act": [
+      {
+        "text": "{映画|えいが}‿を {見|み}ません‿か",
+        "meaning": {
+          "en": "watch a film",
+          "ja": "映画を見ませんか",
+          "ms": "menonton filem"
+        }
+      },
+      {
+        "text": "{昼|ひる}ごはん‿を {食|た}べません‿か",
+        "meaning": {
+          "en": "have lunch",
+          "ja": "昼ごはんを食べませんか",
+          "ms": "makan tengah hari"
+        }
+      },
+      {
+        "text": "バドミントン‿を しません‿か",
+        "meaning": {
+          "en": "play badminton",
+          "ja": "バドミントンをしませんか",
+          "ms": "bermain badminton"
+        }
+      }
+    ],
+    "start": [
+      {
+        "text": "{10時|じゅうじ}{半|はん}",
+        "meaning": {
+          "en": "half past ten",
+          "ja": "10時半",
+          "ms": "pukul 10.30"
+        }
+      },
+      {
+        "text": "{11時|じゅういちじ}",
+        "meaning": {
+          "en": "eleven",
+          "ja": "11時",
+          "ms": "pukul 11"
+        }
+      },
+      {
+        "text": "{12時|じゅうにじ}",
+        "meaning": {
+          "en": "twelve",
+          "ja": "12時",
+          "ms": "pukul 12"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "タン",
+      "text": "{鈴木|すずき}さん、{今|いま} ひま‿ですか。",
+      "meaning": {
+        "en": "Suzuki-san, are you free now?",
+        "ms": "Suzuki-san, lapang sekarang?"
+      }
+    },
+    {
+      "who": "{鈴木|すずき}",
+      "text": "すみません、{今|いま} {会議|かいぎ}‿です。{end}‿に {終|お}わります。",
+      "meaning": {
+        "en": "Sorry, I'm in a meeting. It finishes at {end}.",
+        "ms": "Maaf, saya dalam mesyuarat. Habis {end}."
+      }
+    },
+    {
+      "who": "タン",
+      "text": "そうです‿か。{day}‿に いっしょに {act}。",
+      "meaning": {
+        "en": "I see. Would you like to {act} together on {day}?",
+        "ms": "Begitu. Jom {act} bersama-sama pada hari {day}?"
+      }
+    },
+    {
+      "who": "{鈴木|すずき}",
+      "text": "はい、お{願|ねが}いします。{何時|なんじ}‿に {会|あ}います‿か。",
+      "meaning": {
+        "en": "Yes, please. What time shall we meet?",
+        "ms": "Boleh. Pukul berapa kita jumpa?"
+      }
+    },
+    {
+      "who": "タン",
+      "text": "{start}‿に {銀行|ぎんこう}‿で {会|あ}いません‿か。",
+      "meaning": {
+        "en": "Shall we meet at the bank at {start}?",
+        "ms": "Kita jumpa di bank {start}, boleh?"
+      }
+    },
+    {
+      "who": "{鈴木|すずき}",
+      "text": "はい、じゃあ、{day}‿に。お{疲|つか}れさまです。",
+      "meaning": {
+        "en": "Yes. See you on {day}, then. Thanks for your hard work.",
+        "ms": "Boleh. Jumpa hari {day}. Selamat bekerja."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "end",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the meeting finish?",
+          "ja": "会議は何時に終わりますか。",
+          "ms": "Pukul berapakah mesyuarat itu habis?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day will they meet?",
+          "ja": "何曜日に会いますか。",
+          "ms": "Hari apakah mereka berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "act",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will they do together?",
+          "ja": "いっしょに何をしますか。",
+          "ms": "Apakah yang mereka akan buat bersama-sama?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "start",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time will they meet?",
+          "ja": "何時に会いますか。",
+          "ms": "Pukul berapakah mereka berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "タンさん‿は {day}‿に {会|あ}います。",
+        "meaning": {
+          "en": "Tan will meet Suzuki-san on {day}.",
+          "ja": "二人は{day}に会います。",
+          "ms": "Mereka berjumpa pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "end",
+      "q": {
+        "text": "{会議|かいぎ}‿は {end}‿に {終|お}わります。",
+        "meaning": {
+          "en": "The meeting finishes at {end}.",
+          "ja": "会議は{end}に終わります。",
+          "ms": "Mesyuarat itu habis {end}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why can't Suzuki-san talk now?",
+          "ja": "鈴木さんはなぜ今話せませんか。",
+          "ms": "Mengapakah Suzuki-san tidak dapat berbual sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{今|いま} {昼|ひる}ごはん‿です。",
+          "meaning": {
+            "en": "It's lunchtime.",
+            "ja": "今、昼ごはんです。",
+            "ms": "Sekarang waktu makan tengah hari."
+          }
+        },
+        {
+          "text": "{今|いま} {会議|かいぎ}‿です。",
+          "meaning": {
+            "en": "There's a meeting now.",
+            "ja": "今、会議です。",
+            "ms": "Ada mesyuarat sekarang."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {休|やす}み‿です。",
+          "meaning": {
+            "en": "It's a day off.",
+            "ja": "今日は休みです。",
+            "ms": "Hari ini cuti."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where will they meet?",
+          "ja": "どこで会いますか。",
+          "ms": "Di manakah mereka berjumpa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{会社|かいしゃ}‿です。",
+          "meaning": {
+            "en": "At the office.",
+            "ja": "会社です。",
+            "ms": "Di pejabat."
+          }
+        },
+        {
+          "text": "{学校|がっこう}‿です。",
+          "meaning": {
+            "en": "At the school.",
+            "ja": "学校です。",
+            "ms": "Di sekolah."
+          }
+        },
+        {
+          "text": "{銀行|ぎんこう}‿です。",
+          "meaning": {
+            "en": "At the bank.",
+            "ja": "銀行です。",
+            "ms": "Di bank."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

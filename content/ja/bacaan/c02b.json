@@ -1,0 +1,328 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 2,
+  "part": 2,
+  "title": {
+    "text": "はじめまして、アイナ‿です",
+    "meaning": {
+      "en": "Hello, I'm Aina",
+      "ms": "Salam perkenalan, saya Aina"
+    }
+  },
+  "setting": {
+    "en": "Aina writes about herself on a page for finding friends who learn languages.",
+    "ja": "アイナさんが、ことばを勉強する友だちを探すページに自己紹介を書きます。",
+    "ms": "Aina menulis tentang dirinya di laman mencari kawan belajar bahasa."
+  },
+  "patterns": [
+    "ja-c02-f01",
+    "ja-c02-f02",
+    "ja-c02-f03",
+    "ja-c02-f05"
+  ],
+  "pools": {
+    "town": [
+      {
+        "text": "ペナン",
+        "meaning": {
+          "en": "Penang",
+          "ja": "ペナン",
+          "ms": "Pulau Pinang"
+        }
+      },
+      {
+        "text": "イポー",
+        "meaning": {
+          "en": "Ipoh",
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "マラッカ",
+        "meaning": {
+          "en": "Melaka",
+          "ja": "マラッカ",
+          "ms": "Melaka"
+        }
+      },
+      {
+        "text": "ジョホール",
+        "meaning": {
+          "en": "Johor",
+          "ja": "ジョホール",
+          "ms": "Johor"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "{会社員|かいしゃいん}",
+        "meaning": {
+          "en": "an office worker",
+          "ja": "会社員",
+          "ms": "pekerja syarikat"
+        }
+      },
+      {
+        "text": "エンジニア",
+        "meaning": {
+          "en": "an engineer",
+          "ja": "エンジニア",
+          "ms": "jurutera"
+        }
+      },
+      {
+        "text": "{看護師|かんごし}",
+        "meaning": {
+          "en": "a nurse",
+          "ja": "看護師",
+          "ms": "jururawat"
+        }
+      }
+    ],
+    "hobby": [
+      {
+        "text": "{音楽|おんがく}",
+        "meaning": {
+          "en": "music",
+          "ja": "音楽",
+          "ms": "muzik"
+        }
+      },
+      {
+        "text": "{映画|えいが}",
+        "meaning": {
+          "en": "films",
+          "ja": "映画",
+          "ms": "filem"
+        }
+      },
+      {
+        "text": "{料理|りょうり}",
+        "meaning": {
+          "en": "food",
+          "ja": "料理",
+          "ms": "masakan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "みなさん、はじめまして。アイナ‿です。マレーシア‿の {town}‿から {来|き}ました。",
+      "meaning": {
+        "en": "Hello, everyone. I'm Aina. I'm from {town} in Malaysia.",
+        "ms": "Salam perkenalan, semua. Saya Aina. Saya dari {town}, Malaysia."
+      }
+    },
+    {
+      "text": "{仕事|しごと}‿は {job}‿です。{東京|とうきょう}‿に {住|す}んでいます。",
+      "meaning": {
+        "en": "I'm {job}. I live in Tokyo.",
+        "ms": "Saya {job}. Saya tinggal di Tokyo."
+      }
+    },
+    {
+      "text": "マレー{語|ご}‿と {英語|えいご}‿を {話|はな}します。{日本|にほん}{語|ご}‿も {少|すこ}し {話|はな}します。",
+      "meaning": {
+        "en": "I speak Malay and English. I speak a little Japanese too.",
+        "ms": "Saya bercakap bahasa Melayu dan bahasa Inggeris. Saya juga bercakap sedikit bahasa Jepun."
+      }
+    },
+    {
+      "text": "{日本|にほん}‿の {hobby}‿が とても {好|す}き‿です。{趣味|しゅみ}‿は バドミントン‿です。",
+      "meaning": {
+        "en": "I like Japanese {hobby} very much. My hobby is badminton.",
+        "ms": "Saya sangat suka {hobby} Jepun. Hobi saya badminton."
+      }
+    },
+    {
+      "text": "みなさん‿の {趣味|しゅみ}‿は {何|なん}‿ですか。よろしくお{願|ねが}いします。",
+      "meaning": {
+        "en": "What are your hobbies? I look forward to hearing from you.",
+        "ms": "Apakah hobi anda? Harap dapat berkenalan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "town",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where in Malaysia does Aina come from?",
+          "ja": "アイナさんはマレーシアのどこから来ましたか。",
+          "ms": "Aina berasal dari mana di Malaysia?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is her job?",
+          "ja": "仕事は何ですか。",
+          "ms": "Apakah pekerjaannya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "hobby",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she like about Japan?",
+          "ja": "日本の何が好きですか。",
+          "ms": "Apakah yang dia suka tentang Jepun?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "town",
+      "q": {
+        "text": "アイナさん‿は {town}‿から {来|き}ました。",
+        "meaning": {
+          "en": "Aina is from {town}.",
+          "ja": "アイナさんは{town}から来ました。",
+          "ms": "Aina berasal dari {town}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "job",
+      "q": {
+        "text": "アイナさん‿は {job}‿です。",
+        "meaning": {
+          "en": "Aina is {job}.",
+          "ja": "アイナさんは{job}です。",
+          "ms": "Aina {job}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does she live now?",
+          "ja": "どこに住んでいますか。",
+          "ms": "Di manakah dia tinggal sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "マレーシア‿です。",
+          "meaning": {
+            "en": "In Malaysia.",
+            "ja": "マレーシアです。",
+            "ms": "Di Malaysia."
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿です。",
+          "meaning": {
+            "en": "In Tokyo.",
+            "ja": "東京です。",
+            "ms": "Di Tokyo."
+          }
+        },
+        {
+          "text": "{大阪|おおさか}‿です。",
+          "meaning": {
+            "en": "In Osaka.",
+            "ja": "大阪です。",
+            "ms": "Di Osaka."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which language does she speak only a little?",
+          "ja": "少しだけ話すことばは何ですか。",
+          "ms": "Bahasa apakah yang dia tuturkan sedikit sahaja?"
+        }
+      },
+      "options": [
+        {
+          "text": "{英語|えいご}‿です。",
+          "meaning": {
+            "en": "English.",
+            "ja": "英語です。",
+            "ms": "Bahasa Inggeris."
+          }
+        },
+        {
+          "text": "マレー{語|ご}‿です。",
+          "meaning": {
+            "en": "Malay.",
+            "ja": "マレー語です。",
+            "ms": "Bahasa Melayu."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿です。",
+          "meaning": {
+            "en": "Japanese.",
+            "ja": "日本語です。",
+            "ms": "Bahasa Jepun."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she ask the readers?",
+          "ja": "読む人に何を聞きますか。",
+          "ms": "Apakah yang dia tanya kepada pembaca?"
+        }
+      },
+      "options": [
+        {
+          "text": "{趣味|しゅみ}‿は {何|なん}‿ですか。",
+          "meaning": {
+            "en": "What their hobbies are.",
+            "ja": "趣味は何か。",
+            "ms": "Apakah hobi mereka."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿は {何|なん}‿ですか。",
+          "meaning": {
+            "en": "What their jobs are.",
+            "ja": "仕事は何か。",
+            "ms": "Apakah pekerjaan mereka."
+          }
+        },
+        {
+          "text": "どこ‿に {住|す}んでいます‿か。",
+          "meaning": {
+            "en": "Where they live.",
+            "ja": "どこに住んでいるか。",
+            "ms": "Di mana mereka tinggal."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

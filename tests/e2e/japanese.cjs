@@ -202,6 +202,10 @@ const said = (loc) =>
       }
       await clean(page, `chapter ${n}, the reading`);
       await page.screenshot({ path: path.join(OUT, `reading-${n}.png`), fullPage: true });
+      await page.locator('.bacaan-text[data-text="2"]').click();
+      await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"][data-part="2"] .bacaan-q`);
+      assert(page.url().endsWith(`#/ja/bacaan/${n}/2`), `chapter ${n}: Text 2 has its own address`);
+      await clean(page, `chapter ${n}, the second reading`);
     }
     const s = await readState(page);
     assert(s.dialogues['ja:c01'] && !s.dialogues.c01 && !s.dialogues['en:c01'], 'the dialogue score is kept for the Japanese chapter 1 only');
