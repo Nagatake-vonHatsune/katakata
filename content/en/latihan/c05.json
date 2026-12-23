@@ -1,0 +1,98 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "en",
+  "id": "c05",
+  "chapter": 5,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "🍜",
+  "title": {"text": "a big table", "meaning": {"en": "Describe things, give a reason, and order politely", "ja": "物の様子を言う、理由を言う、ていねいに注文する", "ms": "Menerangkan benda, memberi sebab, dan memesan dengan sopan"}},
+  "slips": {
+    "before": {"en": "The describing word comes before the thing: a big table.", "ja": "様子を表す言葉は物の前に来ます：a big table。", "ms": "Kata sifat diletakkan sebelum benda: a big table (meja besar)."},
+    "need_a": {"en": "One thing needs «a» or «an»: a big table.", "ja": "一つの物には a か an が必要です：a big table。", "ms": "Satu benda memerlukan «a» atau «an»: a big table."},
+    "a_first": {"en": "«a» comes first: a big table.", "ja": "a はいちばん前です：a big table。", "ms": "«a» diletakkan di hadapan sekali: a big table."},
+    "because": {"en": "The reason comes after «because».", "ja": "理由は because のあとに言います。", "ms": "Sebab disebut selepas «because»."},
+    "so": {"en": "The result comes after «so».", "ja": "結果は so のあとに言います。", "ms": "Akibat disebut selepas «so»."},
+    "but": {"en": "The two parts do not go together as you expect, so use «but».", "ja": "予想と反対のことを言うときは but を使います。", "ms": "Dua bahagian itu berlawanan, jadi guna «but»."},
+    "order": {"en": "You want it now, so say «I'd like». «I like» only says what you enjoy.", "ja": "今ほしい物を頼むときは I'd like です。I like は「好き」という意味です。", "ms": "Anda mahukannya sekarang, jadi katakan «I'd like». «I like» hanya bermaksud suka."},
+    "taste": {"en": "This is about what you enjoy always, so say «I like».", "ja": "いつも好きな物の話なので I like です。", "ms": "Ini tentang apa yang anda suka selalu, jadi katakan «I like»."},
+    "be_like": {"en": "Do not use am with like.", "ja": "like と am は一緒に使いません。", "ms": "Jangan guna am dengan like."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "a big table",
+      "about": {"en": "Put the describing word before the thing", "ja": "様子の言葉を物の前に置く", "ms": "Letakkan kata sifat sebelum benda"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "a / an + [describing word] + [thing]",
+      "example": 0,
+      "notes": [{"en": "The order is the same as in Japanese: 大きいテーブル, a big table. But English also needs «a».", "ja": "語順は日本語と同じです(大きいテーブル = a big table)。ただし、英語では a も必要です。", "ms": "Susunan ini terbalik daripada bahasa Melayu: meja besar, a big table."}, {"en": "After is or are the describing word stands alone: «The table is big».", "ja": "is や are のあとでは、様子の言葉だけを言います：The table is big.", "ms": "Selepas is atau are, kata sifat berdiri sendiri: «The table is big»."}],
+      "decoys": ["are", "an"],
+      "items": [
+        {"gap": ["This is ", "a big table", "."], "meaning": {"en": "The table: not small", "ja": "これは大きいテーブルです。", "ms": "Ini meja besar."}, "wrong": [["a table big", "before"], ["big table", "need_a"], ["big a table", "a_first"]]},
+        {"gap": ["This is ", "a small restaurant", "."], "meaning": {"en": "The restaurant: only four tables", "ja": "これは小さいレストランです。", "ms": "Ini restoran kecil."}, "wrong": [["a restaurant small", "before"], ["small restaurant", "need_a"], ["small a restaurant", "a_first"]]},
+        {"gap": ["I'd like ", "a cold juice", ", please."], "meaning": {"en": "Order juice with ice", "ja": "冷たいジュースをください。", "ms": "Saya mahu jus sejuk."}, "wrong": [["a juice cold", "before"], ["cold juice", "need_a"], ["cold a juice", "a_first"]]},
+        {"gap": ["I'd like ", "a hot coffee", ", please."], "meaning": {"en": "Order coffee, no ice", "ja": "温かいコーヒーをください。", "ms": "Saya mahu kopi panas."}, "wrong": [["a coffee hot", "before"], ["hot coffee", "need_a"], ["hot a coffee", "a_first"]]},
+        {"gap": ["It's ", "a quiet restaurant", "."], "meaning": {"en": "The restaurant: not noisy", "ja": "静かなレストランです。", "ms": "Ia restoran yang tenang."}, "wrong": [["a restaurant quiet", "before"], ["quiet restaurant", "need_a"], ["quiet a restaurant", "a_first"]]},
+        {"gap": ["I have ", "a red bag", "."], "meaning": {"en": "Your bag's colour: red", "ja": "赤いかばんを持っています。", "ms": "Saya ada beg merah."}, "wrong": [["a bag red", "before"], ["red bag", "need_a"], ["red a bag", "a_first"]]},
+        {"gap": ["We want ", "a clean table", ", please."], "meaning": {"en": "Your table is dirty", "ja": "きれいなテーブルをお願いします。", "ms": "Kami mahu meja yang bersih."}, "wrong": [["a table clean", "before"], ["clean table", "need_a"], ["clean a table", "a_first"]]},
+        {"gap": ["This is ", "a cheap menu", "."], "meaning": {"en": "The menu: small prices", "ja": "安いメニューです。", "ms": "Ini menu yang murah."}, "wrong": [["a menu cheap", "before"], ["cheap menu", "need_a"], ["cheap a menu", "a_first"]]},
+        {"gap": ["He has ", "a new phone", "."], "meaning": {"en": "His phone: from this week", "ja": "彼は新しい電話を持っています。", "ms": "Dia ada telefon baharu."}, "wrong": [["a phone new", "before"], ["new phone", "need_a"], ["new a phone", "a_first"]]},
+        {"gap": ["She works in ", "a noisy office", "."], "meaning": {"en": "Her office: not quiet", "ja": "彼女はうるさい事務所で働いています。", "ms": "Dia bekerja di pejabat yang bising."}, "wrong": [["a office noisy", "before"], ["noisy office", "need_a"], ["noisy a office", "a_first"]]},
+        {"gap": ["It's ", "a delicious soup", "."], "meaning": {"en": "The soup: very good", "ja": "おいしいスープです。", "ms": "Ia sup yang sedap."}, "wrong": [["a soup delicious", "before"], ["delicious soup", "need_a"], ["delicious a soup", "a_first"]]},
+        {"gap": ["I want ", "a blue card", "."], "meaning": {"en": "The card's colour: blue", "ja": "青いカードがほしいです。", "ms": "Saya mahu kad biru."}, "wrong": [["a card blue", "before"], ["blue card", "need_a"], ["blue a card", "a_first"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "because · so · but",
+      "about": {"en": "Join two ideas", "ja": "二つのことをつなぐ", "ms": "Sambungkan dua idea"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "[result] because [reason] · [reason], so [result] · [one thing], but [the other]",
+      "example": 0,
+      "notes": [{"en": "Japanese puts the reason first (〜から). In English «because» goes in the middle, before the reason.", "ja": "日本語では理由を先に言います(〜から)。英語では because を真ん中に置き、そのあとに理由を言います。", "ms": "«because» sama seperti «sebab»: sebutkan sebab selepasnya."}, {"en": "Use only one: «I'm tired, so I sleep early», not «Because I'm tired, so …».", "ja": "一つだけ使います：I'm tired, so I sleep early. because と so を一緒に使いません。", "ms": "Guna satu sahaja: «I'm tired, so I sleep early», bukan because dan so bersama."}],
+      "decoys": ["because", "but"],
+      "items": [
+        {"gap": ["I like this restaurant ", "because", " it's quiet."], "meaning": {"en": "You like it. Why? No noise.", "ja": "静かなので、このレストランが好きです。", "ms": "Saya suka restoran ini sebab ia tenang."}, "wrong": [["so", "because"], ["but", "because"]], "alts": ["Because it's quiet, I like this restaurant."]},
+        {"gap": ["I'm tired ", "because", " I work every day."], "meaning": {"en": "You want to rest. Why? Work every day.", "ja": "毎日働いているので疲れています。", "ms": "Saya letih sebab saya bekerja setiap hari."}, "wrong": [["so", "because"], ["but", "because"]], "alts": ["Because I work every day, I'm tired."]},
+        {"gap": ["I don't eat this soup ", "because", " it's too salty."], "meaning": {"en": "No soup for you. Why? The salt.", "ja": "塩辛すぎるので、このスープは食べません。", "ms": "Saya tidak makan sup ini sebab ia terlalu masin."}, "wrong": [["so", "because"], ["but", "because"]], "alts": ["Because it's too salty, I don't eat this soup."]},
+        {"gap": ["She drinks water ", "because", " she is thirsty."], "meaning": {"en": "Water for her. Why? Thirsty.", "ja": "彼女はのどが渇いているので水を飲みます。", "ms": "Dia minum air sebab dia dahaga."}, "wrong": [["so", "because"], ["but", "because"]], "alts": ["Because she is thirsty, she drinks water."]},
+        {"gap": ["We eat here ", "because", " the food is cheap."], "meaning": {"en": "You eat here. Why? The price.", "ja": "料理が安いので、ここで食べます。", "ms": "Kami makan di sini sebab makanannya murah."}, "wrong": [["so", "because"], ["but", "because"]], "alts": ["Because the food is cheap, we eat here."]},
+        {"gap": ["I'm hungry, ", "so", " I want lunch now."], "meaning": {"en": "You're hungry. The result: lunch now.", "ja": "おなかがすいたので、今、昼食が食べたいです。", "ms": "Saya lapar, jadi saya mahu makan tengah hari sekarang."}, "wrong": [["because", "so"], ["but", "so"]]},
+        {"gap": ["The table is dirty, ", "so", " we want a new table."], "meaning": {"en": "The table is dirty. The result: a new one.", "ja": "テーブルが汚いので、新しいテーブルをお願いします。", "ms": "Meja itu kotor, jadi kami mahu meja baharu."}, "wrong": [["because", "so"], ["but", "so"]]},
+        {"gap": ["I start work early, ", "so", " I get up at five."], "meaning": {"en": "Early work. The result: up at 5:00.", "ja": "仕事が早いので、5時に起きます。", "ms": "Saya mula kerja awal, jadi saya bangun pukul 5."}, "wrong": [["because", "so"], ["but", "so"]]},
+        {"gap": ["I'm full, ", "so", " I don't want fruit."], "meaning": {"en": "You're full. The result: no fruit.", "ja": "おなかがいっぱいなので、果物はいりません。", "ms": "Saya kenyang, jadi saya tidak mahu buah."}, "wrong": [["because", "so"], ["but", "so"]]},
+        {"gap": ["The food is good, ", "but", " it's expensive."], "meaning": {"en": "Good food. The bad thing: the price.", "ja": "料理はおいしいですが、高いです。", "ms": "Makanannya sedap, tetapi mahal."}, "wrong": [["because", "but"], ["so", "but"]]},
+        {"gap": ["I like coffee, ", "but", " I don't like milk."], "meaning": {"en": "Coffee yes, milk no.", "ja": "コーヒーは好きですが、牛乳は好きではありません。", "ms": "Saya suka kopi, tetapi saya tidak suka susu."}, "wrong": [["because", "but"], ["so", "but"]]},
+        {"gap": ["The restaurant is small, ", "but", " it's always full."], "meaning": {"en": "A small place, and many people every day.", "ja": "小さいレストランですが、いつもいっぱいです。", "ms": "Restoran itu kecil, tetapi selalu penuh."}, "wrong": [["because", "but"], ["so", "but"]]},
+        {"gap": ["This fish is fresh, ", "but", " it's not cheap."], "meaning": {"en": "Fresh fish. The bad thing: the price.", "ja": "この魚は新鮮ですが、安くはありません。", "ms": "Ikan ini segar, tetapi tidak murah."}, "wrong": [["because", "but"], ["so", "but"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "I'd like … / I like …",
+      "about": {"en": "Order something, or say what you enjoy", "ja": "注文するか、好きな物を言うか", "ms": "Memesan sesuatu, atau menyebut apa yang disukai"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "I'd like + [order], please. · I like + [what you enjoy].",
+      "example": 0,
+      "notes": [{"en": "«I'd like» is a polite «I want». It is short for «I would like».", "ja": "I'd like は I want のていねいな言い方で、I would like の短い形です。", "ms": "«I'd like» ialah cara sopan untuk «I want». Ia singkatan «I would like»."}, {"en": "Add «please» at the end when you order.", "ja": "注文するときは、最後に please をつけます。", "ms": "Tambah «please» di hujung apabila memesan."}],
+      "decoys": ["like", "want"],
+      "items": [
+        {"gap": ["", "I'd like", " a coffee, please."], "meaning": {"en": "Order: coffee", "ja": "コーヒーをください。", "ms": "Saya mahu kopi."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " the menu, please."], "meaning": {"en": "You need the menu", "ja": "メニューをください。", "ms": "Saya mahu menu."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " chicken rice, please."], "meaning": {"en": "Order: rice with chicken", "ja": "チキンライスをください。", "ms": "Saya mahu nasi ayam."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " tea without sugar, please."], "meaning": {"en": "Order: tea, no sugar", "ja": "砂糖なしの紅茶をください。", "ms": "Saya mahu teh tanpa gula."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " the bill, please."], "meaning": {"en": "You want to pay", "ja": "お会計をお願いします。", "ms": "Saya mahu bil."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " two eggs, please."], "meaning": {"en": "Order: eggs, 2", "ja": "卵を二つください。", "ms": "Saya mahu dua biji telur."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I'd like", " a table for four, please."], "meaning": {"en": "Four people, one table", "ja": "4人のテーブルをお願いします。", "ms": "Saya mahu meja untuk empat orang."}, "wrong": [["I like", "order"], ["I'm like", "be_like"]], "ctx": {"en": "At a restaurant, ordering", "ja": "レストランで注文しています", "ms": "Di restoran, membuat pesanan"}},
+        {"gap": ["", "I like", " spicy food."], "meaning": {"en": "Spicy food: yes, very much", "ja": "辛い食べ物が好きです。", "ms": "Saya suka makanan pedas."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
+        {"gap": ["", "I like", " fresh fruit."], "meaning": {"en": "Fruit: yes, very much", "ja": "新鮮な果物が好きです。", "ms": "Saya suka buah segar."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
+        {"gap": ["", "I like", " noodles very much."], "meaning": {"en": "Noodles: your favourite", "ja": "麺がとても好きです。", "ms": "Saya sangat suka mi."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
+        {"gap": ["", "I like", " this colour."], "meaning": {"en": "Blue: your favourite colour", "ja": "この色が好きです。", "ms": "Saya suka warna ini."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
+        {"gap": ["", "I like", " Japanese food."], "meaning": {"en": "Food from Japan: yes", "ja": "日本料理が好きです。", "ms": "Saya suka makanan Jepun."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
+        {"gap": ["", "I like", " quiet restaurants."], "meaning": {"en": "Restaurants: you enjoy a quiet one", "ja": "静かなレストランが好きです。", "ms": "Saya suka restoran yang tenang."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}}
+      ]
+    }
+  ]
+}

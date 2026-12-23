@@ -17,15 +17,42 @@ import { lanjutOpen } from './lanjut';
 import { topBar } from './widgets';
 import { actionFor, actionLine } from './action';
 
+/** What the screens need to know about a set of packs: Jangan Silap! (Malay) below, a course's own drills in src/views/latihan.ts. */
+export interface SilapTrainer {
+  /** The language of the sentences (their `lang` attribute; the voice follows the course on screen). */
+  lang: 'ms' | 'en';
+  /** The address of the hub; a pack is `<base>/<pack>`, a step `<base>/<pack>/<step>`. */
+  base: string;
+  /** The follow-up memory's prefix. */
+  key: string;
+  icon: (pack: string) => string;
+  packTitle: (pack: string) => string;
+  steps: (pack: string) => SilapStep[];
+  /** One line on what a step practises. */
+  about: (step: SilapStep) => string;
+  note: (step: SilapStep, n: number) => string;
+  slip: (step: SilapStep, note: string, w: string) => string;
+}
+const SILAP: SilapTrainer = {
+  lang: 'ms',
+  base: 'silap/ms',
+  key: 'silap',
+  icon: (p) => SILAP_PACK_ICON[p as SilapPackId],
+  packTitle: (p) => SILAP_PACK_MS[p as SilapPackId],
+  steps: (p) => packSteps(p as SilapPackId),
+  about: (s) => t(`silap.${s.pack}.${s.id}`),
+  note: (s, n) => t(`silap.${s.pack}.${s.id}.note.${n}`),
+  slip: (_s, note, w) => t('silap.slip.' + note, { w }),
+};
+
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
 const listen = (text: string): HTMLElement | null => (canSpeak() ? button(t('sess.listen'), () => void speak(text), 'btn btn-audio btn-small nm-listen') : null);
-const meaningOf = (m: Meaning) => (getLang() === 'ja' ? m.ja : m.en);
+const meaningOf = (m: Meaning) => (getLang() === 'ja' ? m.ja : (getLang() === 'ms' && m.my) || m.en);
 const meaningLine = (m: Meaning) => h('p', { class: 'small muted kala-meaning' }, '= ', meaningOf(m));
 const ctxLine = (it: SilapItem) => (it.ctx ? h('p', { class: 'silap-ctx' }, '📍 ', meaningOf(it.ctx)) : null);
-const askLine = (it: SilapItem) => (it.ask ? h('div', { class: 'nm-ms-prompt silap-ask' }, h('span', null, '💬 '), h('b', { lang: 'ms' }, it.ask), listen(it.ask)) : null);
-const slipNote = (note: string, w: string) => t('silap.slip.' + note, { w: w || t('silap.none') });
-const slipLine = (s: { w: string; note: string }, shown = s.w) =>
-  h('p', { class: 'small abc-slip silap-slip', 'data-slip': s.note }, h('span', { class: 'abc-x' }, '✗ '), h('s', { lang: 'ms' }, shown), ' → ', slipNote(s.note, s.w));
+const askLine = (tr: SilapTrainer, it: SilapItem) => (it.ask ? h('div', { class: 'nm-ms-prompt silap-ask' }, h('span', null, '💬 '), h('b', { lang: tr.lang }, it.ask), listen(it.ask)) : null);
+const slipLine = (tr: SilapTrainer, step: SilapStep, s: { w: string; note: string }, shown = s.w) =>
+  h('p', { class: 'small abc-slip silap-slip', 'data-slip': s.note }, h('span', { class: 'abc-x' }, '✗ '), h('s', { lang: tr.lang }, shown), ' → ', tr.slip(step, s.note, s.w || t('silap.none')));
 const stepTitle = (s: SilapStep) => `${s.id.toUpperCase()} · ${s.ms}`;
 
 /** The chapter this screen works at: the learner's, or everything on a teacher's device. */
@@ -37,7 +64,7 @@ export function renderSilap(root: HTMLElement, go: (r: string) => void, _lang?: 
   if (pack && (SILAP_PACKS as string[]).includes(pack)) {
     const p = pack as SilapPackId;
     const st = step ? silapStep(p, step) : undefined;
-    if (st && st.chapter <= ch) return renderStep(root, go, st);
+    if (st && st.chapter <= ch) return renderStep(root, go, st, SILAP);
     if (step) history.replaceState(null, '', `#/silap/ms/${p}`);
     if (packChapter(p) > ch) return void history.replaceState(null, '', '#/silap/ms'), renderSilap(root, go);
     return renderPack(root, go, p);
@@ -95,41 +122,41 @@ function renderPack(root: HTMLElement, go: (r: string) => void, p: SilapPackId):
 }
 
 /** A step's card: the pattern, the example (with its situation), the notes and the example's slips. */
-export function silapCard(step: SilapStep): HTMLElement {
+export function silapCard(step: SilapStep, tr: SilapTrainer = SILAP): HTMLElement {
   const ex = exampleItem(step);
   return h(
     'section',
     { class: 'card-box stack abc-card silap-card', 'data-pack': step.pack, 'data-step': step.id },
     h('h3', null, t('abc.card')),
-    h('p', { class: 'abc-pattern', lang: 'ms' }, h('code', null, step.pattern)),
+    h('p', { class: 'abc-pattern', lang: tr.lang }, h('code', null, step.pattern)),
     ctxLine(ex),
-    askLine(ex),
-    h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: 'ms' }, ex.ms), listen(ex.ms))),
+    askLine(tr, ex),
+    h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: tr.lang }, ex.ms), listen(ex.ms))),
     meaningLine(ex),
-    h('ul', { class: 'word-list abc-notes' }, Array.from({ length: step.notes }, (_, i) => h('li', null, t(`silap.${step.pack}.${step.id}.note.${i + 1}`)))),
-    h('div', { class: 'stack abc-slips' }, h('h4', null, t('abc.slips')), ex.slips.map((s) => slipLine(s))),
+    h('ul', { class: 'word-list abc-notes' }, Array.from({ length: step.notes }, (_, i) => h('li', null, tr.note(step, i + 1)))),
+    h('div', { class: 'stack abc-slips' }, h('h4', null, t('abc.slips')), ex.slips.map((s) => slipLine(tr, step, s))),
   );
 }
 
-function renderStep(root: HTMLElement, go: (r: string) => void, step: SilapStep): void {
+export function renderStep(root: HTMLElement, go: (r: string) => void, step: SilapStep, tr: SilapTrainer): void {
   mount(
     root,
     h(
       'div',
       { class: 'screen nm kala sifat silap', 'data-pack': step.pack, 'data-step': step.id },
-      topBar(`${SILAP_PACK_ICON[step.pack]} ${stepTitle(step)}`, () => go(`silap/ms/${step.pack}`)),
-      h('p', { class: 'muted' }, t(`silap.${step.pack}.${step.id}`)),
-      silapCard(step),
-      button(t('abc.play'), () => playRound(root, go, step), 'btn btn-primary btn-wide nm-play silap-play'),
+      topBar(`${tr.icon(step.pack)} ${stepTitle(step)}`, () => go(`${tr.base}/${step.pack}`)),
+      h('p', { class: 'muted' }, tr.about(step)),
+      silapCard(step, tr),
+      button(t('abc.play'), () => playRound(root, go, step, tr), 'btn btn-primary btn-wide nm-play silap-play'),
       // A link into Lanjutan (opens at chapter 17) shows only once Lanjutan is open, so it never leads to a locked page.
       step.link && (!step.link.startsWith('#/lanjut') || lanjutOpen()) ? h('p', { class: 'small' }, h('a', { href: step.link, class: 'silap-more' }, t(step.linkLabel ?? 'silap.more'))) : null,
     ),
   );
 }
 
-function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep): void {
+function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, tr: SilapTrainer): void {
   const make = () => silapRound(step);
-  const qs = freshRound(`silap:${step.pack}:${step.id}`, make, (q) => itemId(q.item));
+  const qs = freshRound(`${tr.key}:${step.pack}:${step.id}`, make, (q) => itemId(q.item));
   let i = 0;
   let right = 0;
   const next = () => {
@@ -141,16 +168,16 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
     const finish = (ok: boolean, chosen?: SilapOption) => {
       if (ok) right++;
       // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
-      else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key: `silap:${step.pack}:${step.id}` });
+      else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key: `${tr.key}:${step.pack}:${step.id}` });
       const notes: Array<{ w: string; note: string; shown: string }> = [];
       if (q.dir === 'fix') for (const o of q.options) if (o.note) notes.push({ w: o.w!, note: o.note, shown: o.ms! });
       if (q.dir === 'gap' && chosen?.note) notes.push({ w: chosen.w!, note: chosen.note, shown: fillGap(it, chosen.w!) });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
-        h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: 'ms' }, it.ms), listen(it.ms))),
+        h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: tr.lang }, it.ms), listen(it.ms))),
         meaningLine(it),
-        ...(it.alts?.length ? [h('p', { class: 'small muted silap-alts' }, t('silap.also'), ' ', it.alts.map((a, k) => [k ? ' · ' : '', h('span', { lang: 'ms' }, a)]))] : []),
-        ...(notes.length ? [h('div', { class: 'stack abc-fb-slips' }, notes.map((n) => slipLine(n, n.shown)))] : []),
+        ...(it.alts?.length ? [h('p', { class: 'small muted silap-alts' }, t('silap.also'), ' ', it.alts.map((a, k) => [k ? ' · ' : '', h('span', { lang: tr.lang }, a)]))] : []),
+        ...(notes.length ? [h('div', { class: 'stack abc-fb-slips' }, notes.map((n) => slipLine(tr, step, n, n.shown)))] : []),
         h('div', { class: 'row' }, button(t('nm.next') + ' ›', () => ((i += 1), next()), 'btn btn-primary btn-next nm-next')),
       );
       feedback.querySelector<HTMLButtonElement>('.nm-next')?.focus();
@@ -160,21 +187,24 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
       h(
         'div',
         { class: 'screen nm nm-round kala kala-round sifat silap silap-round', 'data-pack': step.pack, 'data-step': step.id, 'data-dir': q.dir },
-        topBar(`${SILAP_PACK_ICON[step.pack]} ${step.id.toUpperCase()} · ${i + 1} / ${qs.length}`, () => renderStep(root, go, step)),
-        actionLine(actionFor(q.dir, false, false), t('silap.q.' + q.dir)),
+        topBar(`${tr.icon(step.pack)} ${step.id.toUpperCase()} · ${i + 1} / ${qs.length}`, () => renderStep(root, go, step, tr)),
+        actionLine(actionFor(q.dir, false, false), t(q.dir === 'hear' ? 'latihan.q.hear' : 'silap.q.' + q.dir)),
         ctxLine(it),
-        askLine(it),
-        q.dir === 'read'
-          ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: 'ms' }, it.ms), listen(it.ms))
+        askLine(tr, it),
+        // hear: the sentence is spoken and its text comes with the answer; a device with no voice shows the text instead.
+        q.dir === 'hear' && canSpeak()
+          ? h('div', { class: 'nm-ms-prompt silap-hear' }, listen(it.ms))
+          : q.dir === 'read' || q.dir === 'hear'
+          ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: tr.lang }, it.ms), listen(it.ms))
           : h('p', { class: 'silap-meaning' }, h('b', null, meaningOf(it))),
-        q.dir === 'gap' ? h('p', { class: 'nm-ms-prompt silap-gap', lang: 'ms' }, it.gap.pre, h('span', { class: 'silap-blank' }, '＿＿＿'), it.gap.post) : null,
-        q.dir === 'build' ? builder(q, finish) : options(q, finish),
+        q.dir === 'gap' ? h('p', { class: 'nm-ms-prompt silap-gap', lang: tr.lang }, it.gap.pre, h('span', { class: 'silap-blank' }, '＿＿＿'), it.gap.post) : null,
+        q.dir === 'build' ? builder(q, finish, tr) : options(q, finish, tr),
         feedback,
       ),
     );
   };
   const summary = () => {
-    const steps = packSteps(step.pack);
+    const steps = tr.steps(step.pack);
     const nx = steps[steps.indexOf(step) + 1];
     mount(
       root,
@@ -186,9 +216,9 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, step), 'btn btn-primary btn-wide'),
-          nx && nx.chapter <= silapChapter() ? button(t('abc.next', { s: nx.id.toUpperCase() }), () => go(`silap/ms/${step.pack}/${nx.id}`), 'btn btn-ghost btn-wide silap-next-step') : null,
-          button(t('silap.back'), () => go(`silap/ms/${step.pack}`), 'btn btn-ghost btn-wide'),
+          button(t('nm.again'), () => playRound(root, go, step, tr), 'btn btn-primary btn-wide'),
+          nx && nx.chapter <= silapChapter() ? button(t('abc.next', { s: nx.id.toUpperCase() }), () => go(`${tr.base}/${step.pack}/${nx.id}`), 'btn btn-ghost btn-wide silap-next-step') : null,
+          button(t('silap.back'), () => go(`${tr.base}/${step.pack}`), 'btn btn-ghost btn-wide'),
         ),
       ),
     );
@@ -196,16 +226,16 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep):
   next();
 }
 
-function optionLabel(q: SilapQuestion, o: SilapOption): HTMLElement {
-  if (q.dir === 'read') return h('span', null, meaningOf(o.meaning!));
-  if (q.dir === 'gap') return o.w ? h('span', { lang: 'ms' }, q.item.gap.pre ? o.w : o.w[0].toUpperCase() + o.w.slice(1)) : h('span', { class: 'muted' }, t('silap.none'));
-  return h('span', { lang: 'ms' }, o.ms!);
+function optionLabel(q: SilapQuestion, o: SilapOption, tr: SilapTrainer): HTMLElement {
+  if (q.dir === 'read' || q.dir === 'hear') return h('span', null, meaningOf(o.meaning!));
+  if (q.dir === 'gap') return o.w ? h('span', { lang: tr.lang }, q.item.gap.pre ? o.w : o.w[0].toUpperCase() + o.w.slice(1)) : h('span', { class: 'muted' }, t('silap.none'));
+  return h('span', { lang: tr.lang }, o.ms!);
 }
 
-function options(q: SilapQuestion, finish: (ok: boolean, chosen?: SilapOption) => void): HTMLElement {
+function options(q: SilapQuestion, finish: (ok: boolean, chosen?: SilapOption) => void, tr: SilapTrainer): HTMLElement {
   const list = h('div', { class: 'options nm-options' });
   q.options.forEach((o, k) => {
-    const b = h('button', { class: 'opt nm-opt kala-opt silap-opt', type: 'button', 'data-right': String(k === q.answer) }, optionLabel(q, o)) as HTMLButtonElement;
+    const b = h('button', { class: 'opt nm-opt kala-opt silap-opt', type: 'button', 'data-right': String(k === q.answer) }, optionLabel(q, o, tr)) as HTMLButtonElement;
     b.addEventListener('click', () => {
       list.querySelectorAll('button').forEach((x) => ((x as HTMLButtonElement).disabled = true));
       const ok = k === q.answer;
@@ -219,15 +249,15 @@ function options(q: SilapQuestion, finish: (ok: boolean, chosen?: SilapOption) =
 }
 
 /** Build the sentence from tiles: tap a tile to place it, tap a placed tile to take it back. */
-function builder(q: SilapQuestion, finish: (ok: boolean) => void): HTMLElement {
+function builder(q: SilapQuestion, finish: (ok: boolean) => void, tr: SilapTrainer): HTMLElement {
   const bank = q.tiles!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
   const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
-    answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));
-    bankRow.replaceChildren(...bank.map((b) => h('button', { class: 'tile nm-tile', type: 'button', lang: 'ms', onclick: () => !done && (bank.splice(bank.indexOf(b), 1), built.push(b), draw()) }, b.w)));
+    answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: tr.lang, onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));
+    bankRow.replaceChildren(...bank.map((b) => h('button', { class: 'tile nm-tile', type: 'button', lang: tr.lang, onclick: () => !done && (bank.splice(bank.indexOf(b), 1), built.push(b), draw()) }, b.w)));
   };
   draw();
   const check = button(t('nm.check'), () => {

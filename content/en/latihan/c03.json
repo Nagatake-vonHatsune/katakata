@@ -1,0 +1,103 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "en",
+  "id": "c03",
+  "chapter": 3,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "🔢",
+  "title": {"text": "Thirteen or thirty?", "meaning": {"en": "Numbers by ear, ages, and one or more things", "ja": "数字の聞き取り、年齢、一つと二つ以上", "ms": "Nombor melalui pendengaran, umur, dan satu atau lebih benda"}},
+  "slips": {
+    "ty": {"en": "-ty is 30, 40, 50 …: the start is strong (THIR-ty).", "ja": "-ty は30、40、50…です。前を強く言います(THIR-ty)。", "ms": "-ty ialah 30, 40, 50 …: bahagian depan disebut kuat (THIR-ty)."},
+    "teen": {"en": "-teen is 13 to 19: the end is strong and long (thir-TEEN).", "ja": "-teen は13〜19です。後ろを強く長く言います(thir-TEEN)。", "ms": "-teen ialah 13 hingga 19: bahagian akhir disebut kuat dan panjang (thir-TEEN)."},
+    "digit": {"en": "«{w}» is one small number.", "ja": "「{w}」は一けたの数です。", "ms": "«{w}» ialah nombor satu angka."},
+    "have_age": {"en": "English uses am, is, are for age, not have.", "ja": "年齢には have ではなく am・is・are を使います。", "ms": "Bahasa Inggeris menggunakan am, is, are untuk umur, bukan have."},
+    "be_have": {"en": "You own it or it is your family, so use «have».", "ja": "持っている物や家族には have を使います。", "ms": "Anda memilikinya atau ia keluarga anda, jadi guna «have»."},
+    "agree": {"en": "«{w}» does not go with this person.", "ja": "「{w}」はこの人には使いません。", "ms": "«{w}» tidak sesuai dengan orang ini."},
+    "s_many": {"en": "More than one: add -s (two tickets).", "ja": "二つ以上なら -s をつけます(two tickets)。", "ms": "Lebih daripada satu: tambah -s (two tickets)."},
+    "one_no_s": {"en": "Only one: no -s.", "ja": "一つだけなら -s はつけません。", "ms": "Satu sahaja: tanpa -s."},
+    "a_num": {"en": "Use a number or «a», not both.", "ja": "数字と a は一緒に使いません。", "ms": "Guna nombor atau «a», bukan kedua-duanya."},
+    "children": {"en": "child has its own form: one child, two children.", "ja": "child は形が変わります：one child、two children。", "ms": "child ada bentuk sendiri: one child, two children."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "It's thirteen ringgit.",
+      "about": {"en": "Hear the difference between 13 and 30", "ja": "13と30を聞き分ける", "ms": "Dengar beza 13 dan 30"},
+      "round": ["hear", "gap", "hear", "fix", "hear"],
+      "pattern": "thir-TEEN = 13 · THIR-ty = 30",
+      "example": 0,
+      "notes": [{"en": "-teen has a long, strong end. -ty is short, and the start is strong.", "ja": "-teen は後ろが長く強いです。-ty は短く、前が強いです。", "ms": "-teen panjang dan kuat di hujung. -ty pendek, dan kuat di depan."}, {"en": "Not sure? Ask with the figures: «One three or three zero?»", "ja": "自信がないときは数字で確認しましょう：One three or three zero?", "ms": "Tidak pasti? Tanya dengan angka: «One three or three zero?»"}],
+      "decoys": ["fifty", "fifteen"],
+      "items": [
+        {"gap": ["It's ", "thirteen", " ringgit."], "meaning": {"en": "RM13", "ja": "13リンギット", "ms": "13 ringgit"}, "wrong": [["thirty", "ty"], ["three", "digit"]], "not": [{"en": "RM30", "ja": "30リンギット", "ms": "30 ringgit"}, {"en": "RM3", "ja": "3リンギット", "ms": "3 ringgit"}]},
+        {"gap": ["It's ", "thirty", " ringgit."], "meaning": {"en": "RM30", "ja": "30リンギット", "ms": "30 ringgit"}, "wrong": [["thirteen", "teen"], ["three", "digit"]], "not": [{"en": "RM13", "ja": "13リンギット", "ms": "13 ringgit"}, {"en": "RM3", "ja": "3リンギット", "ms": "3 ringgit"}]},
+        {"gap": ["It's ", "fourteen", " ringgit."], "meaning": {"en": "RM14", "ja": "14リンギット", "ms": "14 ringgit"}, "wrong": [["forty", "ty"], ["four", "digit"]], "not": [{"en": "RM40", "ja": "40リンギット", "ms": "40 ringgit"}, {"en": "RM4", "ja": "4リンギット", "ms": "4 ringgit"}]},
+        {"gap": ["It's ", "forty", " ringgit."], "meaning": {"en": "RM40", "ja": "40リンギット", "ms": "40 ringgit"}, "wrong": [["fourteen", "teen"], ["four", "digit"]], "not": [{"en": "RM14", "ja": "14リンギット", "ms": "14 ringgit"}, {"en": "RM4", "ja": "4リンギット", "ms": "4 ringgit"}]},
+        {"gap": ["It's ", "fifteen", " ringgit."], "meaning": {"en": "RM15", "ja": "15リンギット", "ms": "15 ringgit"}, "wrong": [["fifty", "ty"], ["five", "digit"]], "not": [{"en": "RM50", "ja": "50リンギット", "ms": "50 ringgit"}, {"en": "RM5", "ja": "5リンギット", "ms": "5 ringgit"}]},
+        {"gap": ["It's ", "fifty", " ringgit."], "meaning": {"en": "RM50", "ja": "50リンギット", "ms": "50 ringgit"}, "wrong": [["fifteen", "teen"], ["five", "digit"]], "not": [{"en": "RM15", "ja": "15リンギット", "ms": "15 ringgit"}, {"en": "RM5", "ja": "5リンギット", "ms": "5 ringgit"}]},
+        {"gap": ["It's ", "sixteen", " ringgit."], "meaning": {"en": "RM16", "ja": "16リンギット", "ms": "16 ringgit"}, "wrong": [["sixty", "ty"], ["six", "digit"]], "not": [{"en": "RM60", "ja": "60リンギット", "ms": "60 ringgit"}, {"en": "RM6", "ja": "6リンギット", "ms": "6 ringgit"}]},
+        {"gap": ["It's ", "sixty", " ringgit."], "meaning": {"en": "RM60", "ja": "60リンギット", "ms": "60 ringgit"}, "wrong": [["sixteen", "teen"], ["six", "digit"]], "not": [{"en": "RM16", "ja": "16リンギット", "ms": "16 ringgit"}, {"en": "RM6", "ja": "6リンギット", "ms": "6 ringgit"}]},
+        {"gap": ["It's ", "seventeen", " ringgit."], "meaning": {"en": "RM17", "ja": "17リンギット", "ms": "17 ringgit"}, "wrong": [["seventy", "ty"], ["seven", "digit"]], "not": [{"en": "RM70", "ja": "70リンギット", "ms": "70 ringgit"}, {"en": "RM7", "ja": "7リンギット", "ms": "7 ringgit"}]},
+        {"gap": ["It's ", "seventy", " ringgit."], "meaning": {"en": "RM70", "ja": "70リンギット", "ms": "70 ringgit"}, "wrong": [["seventeen", "teen"], ["seven", "digit"]], "not": [{"en": "RM17", "ja": "17リンギット", "ms": "17 ringgit"}, {"en": "RM7", "ja": "7リンギット", "ms": "7 ringgit"}]},
+        {"gap": ["It's ", "eighteen", " ringgit."], "meaning": {"en": "RM18", "ja": "18リンギット", "ms": "18 ringgit"}, "wrong": [["eighty", "ty"], ["eight", "digit"]], "not": [{"en": "RM80", "ja": "80リンギット", "ms": "80 ringgit"}, {"en": "RM8", "ja": "8リンギット", "ms": "8 ringgit"}]},
+        {"gap": ["It's ", "eighty", " ringgit."], "meaning": {"en": "RM80", "ja": "80リンギット", "ms": "80 ringgit"}, "wrong": [["eighteen", "teen"], ["eight", "digit"]], "not": [{"en": "RM18", "ja": "18リンギット", "ms": "18 ringgit"}, {"en": "RM8", "ja": "8リンギット", "ms": "8 ringgit"}]},
+        {"gap": ["It's ", "nineteen", " ringgit."], "meaning": {"en": "RM19", "ja": "19リンギット", "ms": "19 ringgit"}, "wrong": [["ninety", "ty"], ["nine", "digit"]], "not": [{"en": "RM90", "ja": "90リンギット", "ms": "90 ringgit"}, {"en": "RM9", "ja": "9リンギット", "ms": "9 ringgit"}]},
+        {"gap": ["It's ", "ninety", " ringgit."], "meaning": {"en": "RM90", "ja": "90リンギット", "ms": "90 ringgit"}, "wrong": [["nineteen", "teen"], ["nine", "digit"]], "not": [{"en": "RM19", "ja": "19リンギット", "ms": "19 ringgit"}, {"en": "RM9", "ja": "9リンギット", "ms": "9 ringgit"}]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "I am thirty years old.",
+      "about": {"en": "Say an age with am or is, and what you have with have", "ja": "年齢は am・is、持っている物や家族は have で言う", "ms": "Sebut umur dengan am atau is, dan apa yang ada dengan have"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "I am / My son is + [number] years old. · I have + [thing, family]",
+      "example": 0,
+      "notes": [{"en": "Age uses am, is or are: «She is six years old», or just «She is six».", "ja": "年齢は am・is・are で言います：She is six years old. または She is six.", "ms": "Umur menggunakan am, is atau are: «She is six years old», atau «She is six» sahaja."}, {"en": "Family and things use have: «I have two sisters».", "ja": "家族や物は have で言います：I have two sisters.", "ms": "Keluarga dan barang menggunakan have: «I have two sisters»."}],
+      "decoys": ["have", "is"],
+      "items": [
+        {"gap": ["I ", "am", " thirty years old."], "meaning": {"en": "Your age: 30", "ja": "私は30歳です。", "ms": "Umur saya 30 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["My son ", "is", " six years old."], "meaning": {"en": "Your son's age: 6", "ja": "息子は6歳です。", "ms": "Umur anak lelaki saya 6 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["My daughter ", "is", " twelve years old."], "meaning": {"en": "Your daughter's age: 12", "ja": "娘は12歳です。", "ms": "Umur anak perempuan saya 12 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["My wife ", "is", " forty years old."], "meaning": {"en": "Your wife's age: 40", "ja": "妻は40歳です。", "ms": "Umur isteri saya 40 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["My brother ", "is", " nineteen years old."], "meaning": {"en": "Your brother's age: 19", "ja": "兄弟は19歳です。", "ms": "Umur adik lelaki saya 19 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["Our company ", "is", " fifty years old."], "meaning": {"en": "Your company's age: 50", "ja": "私たちの会社は創立50年です。", "ms": "Syarikat kami berusia 50 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["Farah ", "is", " seventeen years old."], "meaning": {"en": "Farah's age: 17", "ja": "ファラさんは17歳です。", "ms": "Umur Farah 17 tahun."}, "wrong": [["have", "have_age"], ["are", "agree"]]},
+        {"gap": ["I ", "have", " two sisters."], "meaning": {"en": "Your family: 2 sisters", "ja": "姉妹が二人います。", "ms": "Saya ada dua orang adik-beradik perempuan."}, "wrong": [["am", "be_have"], ["is", "be_have"]]},
+        {"gap": ["I ", "have", " one brother."], "meaning": {"en": "Your family: 1 brother", "ja": "兄弟が一人います。", "ms": "Saya ada seorang adik-beradik lelaki."}, "wrong": [["am", "be_have"], ["is", "be_have"]]},
+        {"gap": ["We ", "have", " three children."], "meaning": {"en": "Your family: 3 children", "ja": "子どもが三人います。", "ms": "Kami ada tiga orang anak."}, "wrong": [["are", "be_have"], ["is", "be_have"]]},
+        {"gap": ["I ", "have", " a new phone."], "meaning": {"en": "Your phone is new", "ja": "新しい電話を持っています。", "ms": "Saya ada telefon baharu."}, "wrong": [["am", "be_have"], ["is", "be_have"]]},
+        {"gap": ["We ", "have", " two tickets."], "meaning": {"en": "You and Emi: 2 tickets", "ja": "私たちはチケットを二枚持っています。", "ms": "Kami ada dua tiket."}, "wrong": [["are", "be_have"], ["is", "be_have"]]},
+        {"gap": ["I ", "have", " only ten ringgit."], "meaning": {"en": "Your money now: RM10", "ja": "10リンギットしかありません。", "ms": "Saya hanya ada 10 ringgit."}, "wrong": [["am", "be_have"], ["is", "be_have"]]},
+        {"gap": ["I ", "have", " your receipt."], "meaning": {"en": "The receipt is in your bag", "ja": "あなたのレシートを持っています。", "ms": "Saya ada resit anda."}, "wrong": [["am", "be_have"], ["is", "be_have"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "one ticket, two tickets",
+      "about": {"en": "Add -s when there is more than one", "ja": "二つ以上なら -s をつける", "ms": "Tambah -s apabila lebih daripada satu"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "one ticket · two tickets",
+      "example": 0,
+      "notes": [{"en": "Japanese and Malay keep the word the same after a number. English adds -s: three bags.", "ja": "日本語では数が変わっても言葉は同じですが、英語では -s をつけます：three bags。", "ms": "Bahasa Melayu kekalkan perkataan selepas nombor. Bahasa Inggeris tambah -s: three bags."}, {"en": "Ringgit and sen never take -s: ten ringgit, fifty sen.", "ja": "ringgit と sen には -s をつけません：ten ringgit、fifty sen。", "ms": "Ringgit dan sen tidak ditambah -s: ten ringgit, fifty sen."}],
+      "decoys": ["ticket", "bag"],
+      "items": [
+        {"gap": ["two ", "tickets", ", please."], "meaning": {"en": "At the cinema with Emi: 2", "ja": "チケットを二枚ください。", "ms": "Dua tiket, tolong."}, "wrong": [["ticket", "s_many"], ["a ticket", "a_num"]]},
+        {"gap": ["one ", "ticket", ", please."], "meaning": {"en": "At the cinema alone: 1", "ja": "チケットを一枚ください。", "ms": "Satu tiket, tolong."}, "wrong": [["tickets", "one_no_s"], ["a ticket", "a_num"]]},
+        {"gap": ["I have three ", "bags", "."], "meaning": {"en": "Your bags: 3", "ja": "かばんが三つあります。", "ms": "Saya ada tiga beg."}, "wrong": [["bag", "s_many"], ["a bag", "a_num"]]},
+        {"gap": ["I have one ", "bag", "."], "meaning": {"en": "Your bags: 1", "ja": "かばんが一つあります。", "ms": "Saya ada satu beg."}, "wrong": [["bags", "one_no_s"], ["a bag", "a_num"]]},
+        {"gap": ["I have two ", "brothers", "."], "meaning": {"en": "Your brothers: 2", "ja": "兄弟が二人います。", "ms": "Saya ada dua orang adik-beradik lelaki."}, "wrong": [["brother", "s_many"], ["a brother", "a_num"]]},
+        {"gap": ["I have one ", "sister", "."], "meaning": {"en": "Your sisters: 1", "ja": "姉妹が一人います。", "ms": "Saya ada seorang adik-beradik perempuan."}, "wrong": [["sisters", "one_no_s"], ["a sister", "a_num"]]},
+        {"gap": ["We have two ", "children", "."], "meaning": {"en": "Your children: 2", "ja": "子どもが二人います。", "ms": "Kami ada dua orang anak."}, "wrong": [["child", "children"], ["a child", "a_num"]]},
+        {"gap": ["We have four ", "children", "."], "meaning": {"en": "Your children: 4", "ja": "子どもが四人います。", "ms": "Kami ada empat orang anak."}, "wrong": [["child", "children"], ["a child", "a_num"]]},
+        {"gap": ["I have two ", "cards", "."], "meaning": {"en": "Your bank cards: 2", "ja": "カードを二枚持っています。", "ms": "Saya ada dua kad."}, "wrong": [["card", "s_many"], ["a card", "a_num"]]},
+        {"gap": ["I have one ", "son", "."], "meaning": {"en": "Your sons: 1", "ja": "息子が一人います。", "ms": "Saya ada seorang anak lelaki."}, "wrong": [["sons", "one_no_s"], ["a son", "a_num"]]},
+        {"gap": ["We have five ", "offices", " in Malaysia."], "meaning": {"en": "Your company in Malaysia: 5 places", "ja": "マレーシアに事務所が五つあります。", "ms": "Kami ada lima pejabat di Malaysia."}, "wrong": [["office", "s_many"], ["a office", "a_num"]]},
+        {"gap": ["I have ten ", "colleagues", "."], "meaning": {"en": "People you work with: 10", "ja": "同僚が十人います。", "ms": "Saya ada sepuluh orang rakan sekerja."}, "wrong": [["colleague", "s_many"], ["a colleague", "a_num"]]},
+        {"gap": ["I have two ", "sons", "."], "meaning": {"en": "Your sons: 2", "ja": "息子が二人います。", "ms": "Saya ada dua orang anak lelaki."}, "wrong": [["son", "s_many"], ["a son", "a_num"]]},
+        {"gap": ["I have three ", "daughters", "."], "meaning": {"en": "Your daughters: 3", "ja": "娘が三人います。", "ms": "Saya ada tiga orang anak perempuan."}, "wrong": [["daughter", "s_many"], ["a daughter", "a_num"]]}
+      ]
+    }
+  ]
+}
