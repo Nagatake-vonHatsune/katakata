@@ -23,7 +23,7 @@ const target = (s: string, cls = 'gm') => h('span', { lang: course, class: cls }
 /** A note: «…» round the language being learnt, ‹…› round a slip or a word named. */
 function prose(x: LText, tag: 'p' | 'span' | 'li' = 'p', cls = ''): HTMLElement {
   const parts = x[getLang()].split(/(«[^«»]+»|‹[^‹›]+›)/).filter(Boolean);
-  return h(tag, cls ? { class: cls } : null, parts.map((p) => (p[0] === '«' ? target(p.slice(1, -1)) : p[0] === '‹' ? h('i', { lang: course, class: 'gm-mention' }, p.slice(1, -1)) : p)));
+  return h(tag, cls ? { class: cls } : null, parts.map((p) => (p[0] === '«' ? target(p.slice(1, -1)) : p[0] === '‹' ? h('i', { lang: course, class: 'gm-mention' }, `“${p.slice(1, -1)}”`) : p)));
 }
 const listen = (text: string) =>
   typeof speechSynthesis === 'undefined' ? null : h('button', { class: 'btn btn-audio btn-small cg-listen', type: 'button', 'aria-label': `${t('sess.listen')}: ${text}`, onclick: () => void speak(text) }, '🔊');
@@ -83,7 +83,7 @@ function sections(g: CourseGuru, look: Look): HTMLElement[] {
       ),
       // The learner fills the gaps from this box; the order is by letter, so it gives nothing away.
       look.answers ? null : h('p', { class: 'cg-bank' }, t('cguru.bank'), ' ', target([...new Set(key)].sort((a, b) => a.localeCompare(b)).join(' · '))),
-      h('p', { class: 'guru-then' }, h('b', null, t('guru.changed'), ': '), prose(g.conversation.change, 'span')),
+      h('p', { class: 'guru-then' }, '🔁 ', prose(g.conversation.change, 'span')),
     ),
     card('roleplay', t('cguru.roleplay'), h('p', null, h('b', null, 'A '), prose(g.roleplay.a, 'span')), h('p', null, h('b', null, 'B '), prose(g.roleplay.b, 'span')), h('p', { class: 'guru-then' }, prose(g.roleplay.after, 'span'))),
     card(

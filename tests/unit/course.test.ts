@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { packs } from 'virtual:katakata-content';
 import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../../src/core/bacaan';
 import { activities, buildSlides } from '../../src/core/classroom';
+import { firstStepsUrl } from '../../src/core/bridge';
 import { content, contentFor, setCourse, withCourse } from '../../src/core/content';
 import { course, COURSES, courseAvailable, readRoute, routeIn, savedCourse, stampCourse } from '../../src/core/course';
 import { setLang, t } from '../../src/core/i18n';
@@ -155,6 +156,14 @@ describe('the English course', () => {
     expect(passageFor(1, 'ms')!.lang).toBeUndefined();
   });
 
+  it('a sentence that opens with a drawn value opens with a capital, inside a line too', () => {
+    const p = passageFor(3, 'en')!;
+    for (let seed = 1; seed <= 20; seed++) {
+      const texts = build(p, seeded(seed)).lines.map((l) => l.ms);
+      expect(texts.some((x) => /^Good evening\. [A-Z][a-z]+ tickets, please\.$/.test(x)), texts.join(' / ')).toBe(true);
+    }
+  });
+
   it('withCourse gives the course back after it', () => {
     expect(withCourse('en', () => chapterProgress(1).total)).toBe(english.chapters[0].cards.length);
     expect(course).toBe('ms');
@@ -220,5 +229,16 @@ describe('strings that name the language being learnt', () => {
       setCourse('ms');
     }
     setLang('en');
+  });
+});
+
+describe('links from the English course to Hanashishou', () => {
+  it('every chapter but comparing has a First steps chapter, and the way back is that chapter', () => {
+    for (let n = 1; n <= 9; n++) {
+      const url = firstStepsUrl(n);
+      if (n === 6) expect(url).toBeNull();
+      else expect(new URLSearchParams(url!.split('?')[1]).get('back')).toBe(`#/en/sedia/${n}`);
+    }
+    expect(firstStepsUrl(10)).toBeNull();
   });
 });
