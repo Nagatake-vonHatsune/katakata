@@ -1,0 +1,1290 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c03",
+  "chapter": 3,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "いくら‿ですか",
+    "ja": "数とお金",
+    "ms": "Nombor dan wang"
+  },
+  "can": {
+    "en": "Count, ask and understand prices, buy one or two things, and talk about age and phone numbers.",
+    "ja": "数を言い、値段を聞いて買い物をし、年齢や電話番号を言うことができます。",
+    "ms": "Menyebut nombor, bertanya dan memahami harga, membeli barang, serta menyebut umur dan nombor telefon."
+  },
+  "cards": [
+    {
+      "id": "ja-c03-001",
+      "text": "ゼロ",
+      "pos": "number",
+      "meaning": {
+        "en": "zero",
+        "ja": "0",
+        "ms": "sifar"
+      },
+      "near": [
+        "{一|いち}"
+      ]
+    },
+    {
+      "id": "ja-c03-002",
+      "text": "{一|いち}",
+      "pos": "number",
+      "meaning": {
+        "en": "one",
+        "ja": "1",
+        "ms": "satu"
+      }
+    },
+    {
+      "id": "ja-c03-003",
+      "text": "{二|に}",
+      "pos": "number",
+      "meaning": {
+        "en": "two",
+        "ja": "2",
+        "ms": "dua"
+      }
+    },
+    {
+      "id": "ja-c03-004",
+      "text": "{三|さん}",
+      "pos": "number",
+      "meaning": {
+        "en": "three",
+        "ja": "3",
+        "ms": "tiga"
+      }
+    },
+    {
+      "id": "ja-c03-005",
+      "text": "{四|よん}",
+      "pos": "number",
+      "meaning": {
+        "en": "four",
+        "ja": "4",
+        "ms": "empat"
+      },
+      "note": {
+        "en": "Usually よん. Before {円|えん} and {時|じ} it is よ, and it can also be said し.",
+        "ja": "ふつうは「よん」。「円」「時」の前では「よ」です。「し」とも言います。",
+        "ms": "Biasanya よん. Sebelum {円|えん} dan {時|じ} ia menjadi よ, dan boleh juga disebut し."
+      }
+    },
+    {
+      "id": "ja-c03-006",
+      "text": "{五|ご}",
+      "pos": "number",
+      "meaning": {
+        "en": "five",
+        "ja": "5",
+        "ms": "lima"
+      }
+    },
+    {
+      "id": "ja-c03-007",
+      "text": "{六|ろく}",
+      "pos": "number",
+      "meaning": {
+        "en": "six",
+        "ja": "6",
+        "ms": "enam"
+      }
+    },
+    {
+      "id": "ja-c03-008",
+      "text": "{七|なな}",
+      "pos": "number",
+      "meaning": {
+        "en": "seven",
+        "ja": "7",
+        "ms": "tujuh"
+      },
+      "note": {
+        "en": "Also said しち, as in {七時|しちじ}.",
+        "ja": "「七時」のように「しち」とも読みます。",
+        "ms": "Juga disebut しち, seperti dalam {七時|しちじ}."
+      }
+    },
+    {
+      "id": "ja-c03-009",
+      "text": "{八|はち}",
+      "pos": "number",
+      "meaning": {
+        "en": "eight",
+        "ja": "8",
+        "ms": "lapan"
+      }
+    },
+    {
+      "id": "ja-c03-010",
+      "text": "{九|きゅう}",
+      "pos": "number",
+      "meaning": {
+        "en": "nine",
+        "ja": "9",
+        "ms": "sembilan"
+      },
+      "note": {
+        "en": "Also said く, as in {九時|くじ}.",
+        "ja": "「九時」のように「く」とも読みます。",
+        "ms": "Juga disebut く, seperti dalam {九時|くじ}."
+      }
+    },
+    {
+      "id": "ja-c03-011",
+      "text": "{十|じゅう}",
+      "pos": "number",
+      "meaning": {
+        "en": "ten",
+        "ja": "10",
+        "ms": "sepuluh"
+      },
+      "note": {
+        "en": "{十|じゅう}{三|さん} is 13; {三|さん}{十|じゅう} is 30. A number before {十|じゅう} multiplies it, a number after it is added.",
+        "ja": "「十三」は13、「三十」は30です。",
+        "ms": "{十|じゅう}{三|さん} ialah 13; {三|さん}{十|じゅう} ialah 30. Nombor sebelum {十|じゅう} didarab, nombor selepasnya ditambah."
+      }
+    },
+    {
+      "id": "ja-c03-012",
+      "text": "{百|ひゃく}",
+      "pos": "number",
+      "meaning": {
+        "en": "hundred",
+        "ja": "100",
+        "ms": "ratus"
+      },
+      "note": {
+        "en": "Watch the sound: {三百|さんびゃく} さんびゃく, {六百|ろっぴゃく} ろっぴゃく, {八百|はっぴゃく} はっぴゃく.",
+        "ja": "三百、六百、八百は音が変わります。",
+        "ms": "Bunyinya berubah: {三百|さんびゃく} さんびゃく, {六百|ろっぴゃく} ろっぴゃく, {八百|はっぴゃく} はっぴゃく."
+      }
+    },
+    {
+      "id": "ja-c03-013",
+      "text": "{千|せん}",
+      "pos": "number",
+      "meaning": {
+        "en": "thousand",
+        "ja": "1,000",
+        "ms": "ribu"
+      },
+      "note": {
+        "en": "{三千|さんぜん} is さんぜん, {八千|はっせん} is はっせん.",
+        "ja": "三千は「さんぜん」、八千は「はっせん」です。",
+        "ms": "{三千|さんぜん} disebut さんぜん, {八千|はっせん} disebut はっせん."
+      }
+    },
+    {
+      "id": "ja-c03-014",
+      "text": "{万|まん}",
+      "pos": "number",
+      "meaning": {
+        "en": "ten thousand",
+        "ja": "10,000",
+        "ms": "puluh ribu"
+      },
+      "note": {
+        "en": "Japanese counts big numbers in {万|まん}: {一|いち}{万|まん} is 10,000, {十|じゅう}{万|まん} is 100,000.",
+        "ja": "大きい数は「万」で数えます。",
+        "ms": "Nombor besar dikira dengan {万|まん}: {一|いち}{万|まん} ialah 10,000, {十|じゅう}{万|まん} ialah 100,000."
+      }
+    },
+    {
+      "id": "ja-c03-015",
+      "text": "いくら",
+      "pos": "question word",
+      "meaning": {
+        "en": "how much",
+        "ja": "値段を聞くことば",
+        "ms": "berapa (harga)"
+      }
+    },
+    {
+      "id": "ja-c03-016",
+      "text": "{円|えん}",
+      "pos": "counter",
+      "meaning": {
+        "en": "yen",
+        "ja": "日本のお金",
+        "ms": "yen"
+      }
+    },
+    {
+      "id": "ja-c03-017",
+      "text": "リンギット",
+      "pos": "noun",
+      "meaning": {
+        "en": "ringgit",
+        "ja": "マレーシアのお金",
+        "ms": "ringgit"
+      }
+    },
+    {
+      "id": "ja-c03-018",
+      "text": "セン",
+      "pos": "noun",
+      "meaning": {
+        "en": "sen (a hundredth of a ringgit)",
+        "ja": "1リンギットの百分の一",
+        "ms": "sen"
+      }
+    },
+    {
+      "id": "ja-c03-019",
+      "text": "お{金|かね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "money",
+        "ja": "買い物のときにはらうもの",
+        "ms": "wang"
+      }
+    },
+    {
+      "id": "ja-c03-020",
+      "text": "{値段|ねだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "price",
+        "ja": "いくらかを示す数",
+        "ms": "harga"
+      }
+    },
+    {
+      "id": "ja-c03-021",
+      "text": "{安|やす}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cheap",
+        "ja": "値段が低いようす",
+        "ms": "murah"
+      },
+      "near": [
+        "{高|たか}い"
+      ]
+    },
+    {
+      "id": "ja-c03-022",
+      "text": "{高|たか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "expensive",
+        "ja": "値段が上のほうであるようす",
+        "ms": "mahal"
+      },
+      "note": {
+        "en": "It also means “high, tall”.",
+        "ja": "山や建物にも使います。",
+        "ms": "Juga bermaksud “tinggi”."
+      },
+      "near": [
+        "{安|やす}い"
+      ]
+    },
+    {
+      "id": "ja-c03-023",
+      "text": "ください",
+      "pos": "phrase",
+      "meaning": {
+        "en": "please give me",
+        "ja": "物がほしいときに言うことば",
+        "ms": "tolong beri saya"
+      },
+      "note": {
+        "en": "Thing + を + ください.",
+        "ja": "物の名前に「を」を付けて言います。",
+        "ms": "Benda + を + ください."
+      }
+    },
+    {
+      "id": "ja-c03-024",
+      "text": "お{願|ねが}いします",
+      "pos": "phrase",
+      "meaning": {
+        "en": "please (I ask you to do it)",
+        "ja": "人に何かを頼むことば",
+        "ms": "tolong ya"
+      }
+    },
+    {
+      "id": "ja-c03-025",
+      "text": "それ",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "that (thing near you)",
+        "ja": "相手の近くにある物",
+        "ms": "itu (benda dekat anda)"
+      },
+      "near": [
+        "あれ"
+      ]
+    },
+    {
+      "id": "ja-c03-026",
+      "text": "あれ",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "that over there",
+        "ja": "二人から遠い所にある物",
+        "ms": "itu (benda di sana)"
+      },
+      "near": [
+        "それ"
+      ]
+    },
+    {
+      "id": "ja-c03-027",
+      "text": "この",
+      "pos": "determiner",
+      "meaning": {
+        "en": "this … (before a noun)",
+        "ja": "物の名前の前に付けて、近くの物を言います",
+        "ms": "… ini (sebelum kata nama)"
+      },
+      "note": {
+        "en": "これ stands alone; この needs a noun: この {本|ほん}.",
+        "ja": "「これ」は一つで使い、「この」は名前の前に付けます。",
+        "ms": "これ berdiri sendiri; この memerlukan kata nama: この {本|ほん}."
+      },
+      "near": [
+        "その"
+      ]
+    },
+    {
+      "id": "ja-c03-028",
+      "text": "その",
+      "pos": "determiner",
+      "meaning": {
+        "en": "that … (near you, before a noun)",
+        "ja": "物の名前の前に付けて、相手の近くの物を言います",
+        "ms": "… itu (dekat anda, sebelum kata nama)"
+      },
+      "near": [
+        "この"
+      ]
+    },
+    {
+      "id": "ja-c03-029",
+      "text": "{全部|ぜんぶ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "everything, all",
+        "ja": "残さずみんな",
+        "ms": "semua, kesemuanya"
+      },
+      "note": {
+        "en": "For a total, {全部|ぜんぶ}で: {全部|ぜんぶ}で {三千|さんぜん}{円|えん}です.",
+        "ja": "合計は「全部で」と言います。",
+        "ms": "Untuk jumlah, guna {全部|ぜんぶ}で."
+      }
+    },
+    {
+      "id": "ja-c03-030",
+      "text": "{現金|げんきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cash",
+        "ja": "カードではないお金",
+        "ms": "wang tunai"
+      }
+    },
+    {
+      "id": "ja-c03-031",
+      "text": "カード",
+      "pos": "noun",
+      "meaning": {
+        "en": "card",
+        "ja": "お金の代わりに使う小さいもの",
+        "ms": "kad"
+      }
+    },
+    {
+      "id": "ja-c03-032",
+      "text": "おつり",
+      "pos": "noun",
+      "meaning": {
+        "en": "change (money back)",
+        "ja": "多くはらったとき、返ってくるお金",
+        "ms": "baki wang"
+      }
+    },
+    {
+      "id": "ja-c03-033",
+      "text": "レシート",
+      "pos": "noun",
+      "meaning": {
+        "en": "receipt",
+        "ja": "買い物のあとにもらう紙",
+        "ms": "resit"
+      }
+    },
+    {
+      "id": "ja-c03-034",
+      "text": "{店|みせ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shop",
+        "ja": "物を売る所",
+        "ms": "kedai"
+      }
+    },
+    {
+      "id": "ja-c03-035",
+      "text": "ね",
+      "pos": "particle",
+      "meaning": {
+        "en": "isn't it?, right?",
+        "ja": "相手も同じ気持ちだと思って、文のさいごに付けます",
+        "ms": "kan, ya (di hujung ayat)"
+      }
+    },
+    {
+      "id": "ja-c03-036",
+      "text": "{店員|てんいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shop assistant",
+        "ja": "店で働く人",
+        "ms": "pekerja kedai"
+      }
+    },
+    {
+      "id": "ja-c03-037",
+      "text": "{水|みず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water",
+        "ja": "色も味もない飲み物",
+        "ms": "air"
+      }
+    },
+    {
+      "id": "ja-c03-038",
+      "text": "{本|ほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "book",
+        "ja": "読むもの",
+        "ms": "buku"
+      }
+    },
+    {
+      "id": "ja-c03-039",
+      "text": "ペン",
+      "pos": "noun",
+      "meaning": {
+        "en": "pen",
+        "ja": "字を書く物",
+        "ms": "pen"
+      }
+    },
+    {
+      "id": "ja-c03-040",
+      "text": "かばん",
+      "pos": "noun",
+      "meaning": {
+        "en": "bag",
+        "ja": "物を入れて持って行く物",
+        "ms": "beg"
+      }
+    },
+    {
+      "id": "ja-c03-041",
+      "text": "{切符|きっぷ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ticket (for a train or bus)",
+        "ja": "電車に乗るときに買う紙",
+        "ms": "tiket (kereta api atau bas)"
+      }
+    },
+    {
+      "id": "ja-c03-042",
+      "text": "{大人|おとな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adult",
+        "ja": "子どもではない人",
+        "ms": "orang dewasa"
+      }
+    },
+    {
+      "id": "ja-c03-043",
+      "text": "{子|こ}ども",
+      "pos": "noun",
+      "meaning": {
+        "en": "child, children",
+        "ja": "大人ではない人",
+        "ms": "anak, kanak-kanak"
+      },
+      "near": [
+        "{大人|おとな}"
+      ]
+    },
+    {
+      "id": "ja-c03-044",
+      "text": "お{子|こ}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "your child (polite)",
+        "ja": "相手の子どものていねいな言い方",
+        "ms": "anak anda (sopan)"
+      },
+      "near": [
+        "{子|こ}ども"
+      ]
+    },
+    {
+      "id": "ja-c03-045",
+      "text": "{電話|でんわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "phone",
+        "ja": "遠くの人と話す物",
+        "ms": "telefon"
+      }
+    },
+    {
+      "id": "ja-c03-046",
+      "text": "{番号|ばんごう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "number (of a phone, a room)",
+        "ja": "電話や部屋の数字",
+        "ms": "nombor (telefon, bilik)"
+      }
+    },
+    {
+      "id": "ja-c03-047",
+      "text": "{何番|なんばん}",
+      "pos": "question word",
+      "meaning": {
+        "en": "what number",
+        "ja": "数字を聞くことば",
+        "ms": "nombor berapa"
+      }
+    },
+    {
+      "id": "ja-c03-048",
+      "text": "{電話番号|でんわばんごう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "phone number",
+        "ja": "電話をかけるときの数字",
+        "ms": "nombor telefon"
+      },
+      "note": {
+        "en": "Say the digits one by one, with の between the groups.",
+        "ja": "数字を一つずつ読み、間に「の」を入れます。",
+        "ms": "Sebut angka satu demi satu, dengan の antara kumpulan."
+      }
+    },
+    {
+      "id": "ja-c03-049",
+      "text": "{歳|さい}",
+      "pos": "counter",
+      "meaning": {
+        "en": "years old",
+        "ja": "年齢を数えることば",
+        "ms": "tahun (umur)"
+      },
+      "note": {
+        "en": "Twenty is special: {二十歳|はたち} is はたち.",
+        "ja": "二十歳は「はたち」と読みます。",
+        "ms": "Dua puluh tahun istimewa: {二十歳|はたち} disebut はたち."
+      }
+    },
+    {
+      "id": "ja-c03-050",
+      "text": "{何歳|なんさい}",
+      "pos": "question word",
+      "meaning": {
+        "en": "how old",
+        "ja": "年齢を聞くことば",
+        "ms": "berapa umur"
+      }
+    },
+    {
+      "id": "ja-c03-051",
+      "text": "{父|ちち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "my father",
+        "ja": "自分の家族の男の親",
+        "ms": "ayah saya"
+      }
+    },
+    {
+      "id": "ja-c03-052",
+      "text": "{母|はは}",
+      "pos": "noun",
+      "meaning": {
+        "en": "my mother",
+        "ja": "自分の家族の女の親",
+        "ms": "ibu saya"
+      }
+    },
+    {
+      "id": "ja-c03-053",
+      "text": "{息子|むすこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "my son",
+        "ja": "自分の男の子ども",
+        "ms": "anak lelaki saya"
+      }
+    },
+    {
+      "id": "ja-c03-054",
+      "text": "{娘|むすめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "my daughter",
+        "ja": "自分の女の子ども",
+        "ms": "anak perempuan saya"
+      }
+    },
+    {
+      "id": "ja-c03-055",
+      "text": "{兄弟|きょうだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brothers and sisters",
+        "ja": "同じ親の子ども",
+        "ms": "adik-beradik"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c03-f01",
+      "pattern": "___は いくらですか。",
+      "sentences": [
+        {
+          "text": "これ‿は いくら‿ですか。",
+          "meaning": {
+            "en": "How much is this?",
+            "ja": "近くにある物の値段を聞きます",
+            "ms": "Berapakah harga ini?"
+          }
+        },
+        {
+          "text": "すみません、その かばん‿は いくら‿ですか。",
+          "meaning": {
+            "en": "Excuse me, how much is that bag?",
+            "ja": "店員の近くのかばんの値段を聞きます",
+            "ms": "Maaf, berapakah harga beg itu?"
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿は いくら‿ですか。",
+          "meaning": {
+            "en": "How much is the ticket?",
+            "ja": "電車に乗る前に聞きます",
+            "ms": "Berapakah harga tiket?"
+          }
+        },
+        {
+          "text": "{全部|ぜんぶ}‿で いくら‿ですか。",
+          "meaning": {
+            "en": "How much is it altogether?",
+            "ja": "買い物の合計を聞きます",
+            "ms": "Berapakah jumlah semuanya?"
+          }
+        },
+        {
+          "text": "{大人|おとな}‿は いくら‿ですか。",
+          "meaning": {
+            "en": "How much is it for an adult?",
+            "ja": "子どもではない人の値段を聞きます",
+            "ms": "Berapakah harga untuk orang dewasa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f02",
+      "pattern": "___{円|えん}です。/ ___リンギットです。",
+      "sentences": [
+        {
+          "text": "{500円|ごひゃくえん}‿です。",
+          "meaning": {
+            "en": "It's 500 yen.",
+            "ja": "値段を答えます（日本のお金、五百）",
+            "ms": "Harganya 500 yen."
+          }
+        },
+        {
+          "text": "この {本|ほん}‿は {1,300円|せんさんびゃくえん}‿です。",
+          "meaning": {
+            "en": "This book is 1,300 yen.",
+            "ja": "本の値段を言います（日本のお金、千三百）",
+            "ms": "Buku ini 1,300 yen."
+          }
+        },
+        {
+          "text": "{水|みず}‿は {2|に}リンギット‿です。",
+          "meaning": {
+            "en": "The water is 2 ringgit.",
+            "ja": "飲み物の値段を言います（マレーシアのお金）",
+            "ms": "Air ini 2 ringgit."
+          }
+        },
+        {
+          "text": "{全部|ぜんぶ}‿で {3,600円|さんぜんろっぴゃくえん}‿です。",
+          "meaning": {
+            "en": "It's 3,600 yen altogether.",
+            "ja": "買い物の合計を言います（日本のお金）",
+            "ms": "Semuanya 3,600 yen."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿は {15|じゅうご}リンギット‿です。",
+          "meaning": {
+            "en": "For a child it's 15 ringgit.",
+            "ja": "小さい人の値段を言います",
+            "ms": "Untuk kanak-kanak, 15 ringgit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f03",
+      "pattern": "___を ください。",
+      "sentences": [
+        {
+          "text": "{水|みず}‿を ください。",
+          "meaning": {
+            "en": "Water, please.",
+            "ja": "飲み物を買います",
+            "ms": "Tolong beri saya air."
+          }
+        },
+        {
+          "text": "これ‿と それ‿を ください。",
+          "meaning": {
+            "en": "This and that, please.",
+            "ja": "二つの物を買います",
+            "ms": "Tolong beri saya ini dan itu."
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿を ください。{大人|おとな}‿と {子|こ}ども‿です。",
+          "meaning": {
+            "en": "Tickets, please. One adult and one child.",
+            "ja": "親と子で電車に乗ります",
+            "ms": "Tolong beri tiket. Seorang dewasa dan seorang kanak-kanak."
+          }
+        },
+        {
+          "text": "すみません、レシート‿を ください。",
+          "meaning": {
+            "en": "Excuse me, may I have the receipt?",
+            "ja": "買い物の紙がほしいです",
+            "ms": "Maaf, tolong beri resit."
+          }
+        },
+        {
+          "text": "その ペン‿を ください。",
+          "meaning": {
+            "en": "That pen, please.",
+            "ja": "店員の近くにある、字を書く物を買います",
+            "ms": "Tolong beri pen itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f04",
+      "pattern": "___で お{願|ねが}いします。",
+      "sentences": [
+        {
+          "text": "カード‿で お{願|ねが}いします。",
+          "meaning": {
+            "en": "By card, please.",
+            "ja": "現金を使わないではらいます",
+            "ms": "Dengan kad ya."
+          }
+        },
+        {
+          "text": "{現金|げんきん}‿で お{願|ねが}いします。",
+          "meaning": {
+            "en": "In cash, please.",
+            "ja": "カードを使わないではらいます",
+            "ms": "Tunai ya."
+          }
+        },
+        {
+          "text": "レシート‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "The receipt, please.",
+            "ja": "買い物の紙を頼みます",
+            "ms": "Resit ya."
+          }
+        },
+        {
+          "text": "{全部|ぜんぶ} カード‿で お{願|ねが}いします。",
+          "meaning": {
+            "en": "Everything by card, please.",
+            "ja": "買い物をみんなカードではらいます",
+            "ms": "Semuanya dengan kad ya."
+          }
+        },
+        {
+          "text": "お{名前|なまえ}‿と {電話番号|でんわばんごう}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "Your name and phone number, please.",
+            "ja": "店員がお客さんの連絡先を聞きます",
+            "ms": "Nama dan nombor telefon anda, ya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f05",
+      "pattern": "___は {何歳|なんさい}ですか。___{歳|さい}です。",
+      "sentences": [
+        {
+          "text": "お{子|こ}さん‿は {何歳|なんさい}‿ですか。{五|ご}{歳|さい}‿です。",
+          "meaning": {
+            "en": "How old is your child? Five.",
+            "ja": "相手の子どもの年齢を聞いて、答えます",
+            "ms": "Berapakah umur anak anda? Lima tahun."
+          }
+        },
+        {
+          "text": "{息子|むすこ}‿は {8歳|はっさい}‿です。",
+          "meaning": {
+            "en": "My son is eight.",
+            "ja": "男の子どもの年齢を言います",
+            "ms": "Anak lelaki saya lapan tahun."
+          }
+        },
+        {
+          "text": "{娘|むすめ}‿は {20歳|はたち}‿です。{学生|がくせい}‿です。",
+          "meaning": {
+            "en": "My daughter is twenty. She's a student.",
+            "ja": "女の子どもの年齢と、していることを言います",
+            "ms": "Anak perempuan saya dua puluh tahun. Dia pelajar."
+          }
+        },
+        {
+          "text": "わたし‿の {父|ちち}‿は {61歳|ろくじゅういっさい}‿です。",
+          "meaning": {
+            "en": "My father is 61.",
+            "ja": "男の親の年齢を言います",
+            "ms": "Ayah saya 61 tahun."
+          }
+        },
+        {
+          "text": "{母|はは}‿も {58歳|ごじゅうはっさい}‿です。",
+          "meaning": {
+            "en": "My mother is 58 too.",
+            "ja": "女の親も同じ年齢です",
+            "ms": "Ibu saya juga 58 tahun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f06",
+      "pattern": "{電話番号|でんわばんごう}は {何番|なんばん}ですか。",
+      "sentences": [
+        {
+          "text": "{電話番号|でんわばんごう}‿は {何番|なんばん}‿ですか。",
+          "meaning": {
+            "en": "What's your phone number?",
+            "ja": "電話をかけるために聞きます",
+            "ms": "Berapakah nombor telefon anda?"
+          }
+        },
+        {
+          "text": "{番号|ばんごう}‿は {八|はち}、{三|さん}、{二|に}‿です。",
+          "meaning": {
+            "en": "The number is eight, three, two.",
+            "ja": "部屋の数字を一つずつ言います",
+            "ms": "Nombornya lapan, tiga, dua."
+          }
+        },
+        {
+          "text": "わたし‿の {番号|ばんごう}‿は {四|よん}、{七|なな}、{九|きゅう}‿です。",
+          "meaning": {
+            "en": "My number is four, seven, nine.",
+            "ja": "自分の順番の数字を言います",
+            "ms": "Nombor saya empat, tujuh, sembilan."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿の {番号|ばんごう}‿は ゼロ、{三|さん}、{六|ろく}、{一|いち}‿です。",
+          "meaning": {
+            "en": "The company's number is zero, three, six, one.",
+            "ja": "仕事の場所の数字を言います",
+            "ms": "Nombor syarikat sifar, tiga, enam, satu."
+          }
+        },
+        {
+          "text": "すみません、{番号|ばんごう}‿を お{願|ねが}いします。",
+          "meaning": {
+            "en": "Excuse me, your number, please.",
+            "ja": "受付の人が、客の数字を聞きます",
+            "ms": "Maaf, nombor anda ya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f07",
+      "pattern": "___は {高|たか}いです。/ {安|やす}いです。",
+      "sentences": [
+        {
+          "text": "この かばん‿は {高|たか}い‿です。",
+          "meaning": {
+            "en": "This bag is expensive.",
+            "ja": "かばんに一万円以上はらいます",
+            "ms": "Beg ini mahal."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は {安|やす}い‿です。",
+          "meaning": {
+            "en": "This shop is cheap.",
+            "ja": "値段の低い店について言います",
+            "ms": "Kedai ini murah."
+          }
+        },
+        {
+          "text": "{2|に}リンギット‿ですか。{安|やす}い‿です。",
+          "meaning": {
+            "en": "2 ringgit? That's cheap.",
+            "ja": "値段を聞いて、うれしいです",
+            "ms": "2 ringgit? Murahnya."
+          }
+        },
+        {
+          "text": "{10,000円|いちまんえん}‿ですか。{高|たか}い‿ですね。",
+          "meaning": {
+            "en": "10,000 yen? That's expensive, isn't it?",
+            "ja": "値段を聞いて、びっくりします",
+            "ms": "10,000 yen? Mahal, ya."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {本|ほん}‿は とても {高|たか}い‿です。",
+          "meaning": {
+            "en": "Japanese books are very expensive.",
+            "ja": "マレーシアで日本の物を買います",
+            "ms": "Buku Jepun sangat mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c03-f08",
+      "pattern": "はい、___です。おつりです。",
+      "sentences": [
+        {
+          "text": "はい、おつり‿です。{400円|よんひゃくえん}‿です。",
+          "meaning": {
+            "en": "Here's your change: 400 yen.",
+            "ja": "多くはらったお客さんに、お金を返します",
+            "ms": "Ini baki anda: 400 yen."
+          }
+        },
+        {
+          "text": "はい、レシート‿です。ありがとうございます。",
+          "meaning": {
+            "en": "Here's your receipt. Thank you.",
+            "ja": "店員がお客さんに紙をわたします",
+            "ms": "Ini resit anda. Terima kasih."
+          }
+        },
+        {
+          "text": "はい、{水|みず}‿と {本|ほん}‿です。どうぞ。",
+          "meaning": {
+            "en": "Here you are, water and a book.",
+            "ja": "店員が買った物をわたします",
+            "ms": "Silakan, air dan buku."
+          }
+        },
+        {
+          "text": "おつり‿は {5|ご}リンギット‿です。",
+          "meaning": {
+            "en": "The change is 5 ringgit.",
+            "ja": "返ってくるお金を言います",
+            "ms": "Bakinya 5 ringgit."
+          }
+        },
+        {
+          "text": "はい、{100円|ひゃくえん}‿です。どうも。",
+          "meaning": {
+            "en": "Here's 100 yen. Thanks.",
+            "ja": "小さい買い物でお金をわたします",
+            "ms": "Ini 100 yen. Terima kasih."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Buying a bag at the station",
+      "ja": "駅の店でかばんを買う",
+      "ms": "Membeli beg di stesen"
+    },
+    "lines": [
+      {
+        "id": "ja-c03-s01",
+        "speaker": "ラジ",
+        "text": "すみません、その かばん‿は いくら‿ですか。",
+        "meaning": {
+          "en": "Excuse me, how much is that bag?",
+          "ms": "Maaf, berapakah harga beg itu?"
+        }
+      },
+      {
+        "id": "ja-c03-s02",
+        "speaker": "{店員|てんいん}",
+        "text": "これ‿ですか。{4,800円|よんせんはっぴゃくえん}‿です。",
+        "meaning": {
+          "en": "This one? It's 4,800 yen.",
+          "ms": "Yang ini? 4,800 yen."
+        },
+        "wrong": [
+          {
+            "text": "これ‿ですか。{48歳|よんじゅうはっさい}‿です。",
+            "why": {
+              "en": "{歳|さい} counts age, not money.",
+              "ja": "「歳」は年齢を数えます。値段ではありません。",
+              "ms": "{歳|さい} untuk umur, bukan wang."
+            }
+          },
+          {
+            "text": "いいえ、{店員|てんいん}‿です。",
+            "why": {
+              "en": "He asked the price, not who you are.",
+              "ja": "値段を聞かれています。仕事ではありません。",
+              "ms": "Dia bertanya harga, bukan pekerjaan anda."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s03",
+        "speaker": "ラジ",
+        "text": "そうです‿か。あれ‿は いくら‿ですか。",
+        "meaning": {
+          "en": "I see. How much is that one over there?",
+          "ms": "Begitu. Yang di sana itu berapa?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。あれ‿は だれ‿ですか。",
+            "why": {
+              "en": "“だれ” asks about a person.",
+              "ja": "「だれ」は人を聞くことばです。",
+              "ms": "“だれ” bertanya tentang orang."
+            }
+          },
+          {
+            "text": "そうです‿か。あれ‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "“{何歳|なんさい}” asks for age. For a price, use いくら.",
+              "ja": "「何歳」は年齢です。値段は「いくら」です。",
+              "ms": "“{何歳|なんさい}” bertanya umur. Untuk harga, guna いくら."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s04",
+        "speaker": "{店員|てんいん}",
+        "text": "あれ‿は {2,500円|にせんごひゃくえん}‿です。とても {安|やす}い‿です。",
+        "meaning": {
+          "en": "That one is 2,500 yen. It's very cheap.",
+          "ms": "Yang itu 2,500 yen. Sangat murah."
+        },
+        "wrong": [
+          {
+            "text": "あれ‿は {25,000円|にまんごせんえん}‿です。とても {安|やす}い‿です。",
+            "why": {
+              "en": "25,000 yen is far dearer than the first bag.",
+              "ja": "25,000円は、はじめのかばんよりずっと高いです。",
+              "ms": "25,000 yen jauh lebih mahal daripada beg pertama."
+            }
+          },
+          {
+            "text": "あれ‿は わたし‿の かばん‿です。どうぞ。",
+            "why": {
+              "en": "A shop assistant would not give away his own bag.",
+              "ja": "自分のかばんを客にわたすのはおかしいです。",
+              "ms": "Pekerja kedai tidak akan memberikan begnya sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s05",
+        "speaker": "ラジ",
+        "text": "じゃあ、あれ‿を ください。{水|みず}‿も お{願|ねが}いします。",
+        "meaning": {
+          "en": "Then that one, please. And some water.",
+          "ms": "Kalau begitu, yang itu ya. Air juga, tolong."
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、あれ‿が {好|す}き‿じゃありません。{水|みず}‿も。",
+            "why": {
+              "en": "He is about to buy it, so he does like it.",
+              "ja": "買うところなので、「好きじゃない」は合いません。",
+              "ms": "Dia mahu membelinya, jadi “tidak suka” tidak sesuai."
+            }
+          },
+          {
+            "text": "じゃあ、おやすみなさい。",
+            "why": {
+              "en": "He has not bought anything yet.",
+              "ja": "まだ何も買っていません。",
+              "ms": "Dia belum membeli apa-apa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s06",
+        "speaker": "{店員|てんいん}",
+        "text": "はい。{全部|ぜんぶ}‿で {2,600円|にせんろっぴゃくえん}‿です。カード‿ですか。",
+        "meaning": {
+          "en": "Certainly. It's 2,600 yen altogether. By card?",
+          "ms": "Baik. Semuanya 2,600 yen. Dengan kad?"
+        },
+        "wrong": [
+          {
+            "text": "はい。{電話番号|でんわばんごう}‿は {2,600|にせんろっぴゃく}‿です。",
+            "why": {
+              "en": "He needs the total, not a phone number.",
+              "ja": "合計を言うところです。電話番号ではありません。",
+              "ms": "Dia perlu menyebut jumlah, bukan nombor telefon."
+            }
+          },
+          {
+            "text": "はい。{水|みず}‿は マレーシア‿から {来|き}ました。",
+            "why": {
+              "en": "Nobody asked where the water is from.",
+              "ja": "水がどこのものかは聞かれていません。",
+              "ms": "Tiada sesiapa bertanya asal air itu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s07",
+        "speaker": "ラジ",
+        "text": "いいえ、{現金|げんきん}‿で お{願|ねが}いします。はい、{3,000円|さんぜんえん}‿です。",
+        "meaning": {
+          "en": "No, cash, please. Here's 3,000 yen.",
+          "ms": "Tidak, tunai. Ini 3,000 yen."
+        },
+        "wrong": [
+          {
+            "text": "はい、カード‿じゃありません。{3,000円|さんぜんえん}‿を ください。",
+            "why": {
+              "en": "That asks the assistant to give him 3,000 yen.",
+              "ja": "店員に3,000円をくださいと頼むことになります。",
+              "ms": "Itu meminta pekerja kedai memberinya 3,000 yen."
+            }
+          },
+          {
+            "text": "いいえ、{現金|げんきん}‿に {住|す}んでいます。",
+            "why": {
+              "en": "That says “I live in cash”.",
+              "ja": "「現金に家があります」という意味になります。",
+              "ms": "Itu bermaksud “Saya tinggal di dalam wang tunai”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c03-s08",
+        "speaker": "{店員|てんいん}",
+        "text": "ありがとうございます。おつり‿は {400円|よんひゃくえん}‿です。レシート‿も どうぞ。",
+        "meaning": {
+          "en": "Thank you. Your change is 400 yen. Here's your receipt too.",
+          "ms": "Terima kasih. Bakinya 400 yen. Ini resitnya juga."
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。おつり‿は {4,000円|よんせんえん}‿です。",
+            "why": {
+              "en": "He gave 3,000 yen, so the change cannot be 4,000.",
+              "ja": "3,000円を出したので、おつりが4,000円になることはありません。",
+              "ms": "Dia memberi 3,000 yen, jadi bakinya tidak mungkin 4,000."
+            }
+          },
+          {
+            "text": "はじめまして。レシート‿です。",
+            "why": {
+              "en": "“はじめまして” is for telling people your name.",
+              "ja": "名前を言うときのあいさつです。",
+              "ms": "“はじめまして” digunakan apabila berkenalan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c03-002",
+      "ja-c03-003",
+      "ja-c03-004",
+      "ja-c03-005",
+      "ja-c03-006",
+      "ja-c03-007",
+      "ja-c03-008",
+      "ja-c03-009",
+      "ja-c03-010",
+      "ja-c03-011",
+      "ja-c03-012",
+      "ja-c03-013",
+      "ja-c03-014",
+      "ja-c03-015",
+      "ja-c03-016",
+      "ja-c03-017",
+      "ja-c03-019",
+      "ja-c03-021",
+      "ja-c03-022",
+      "ja-c03-023",
+      "ja-c03-024",
+      "ja-c03-025",
+      "ja-c03-027",
+      "ja-c03-028",
+      "ja-c03-030",
+      "ja-c03-031",
+      "ja-c03-034",
+      "ja-c03-035",
+      "ja-c03-037",
+      "ja-c03-038",
+      "ja-c03-040",
+      "ja-c03-041",
+      "ja-c03-043",
+      "ja-c03-045",
+      "ja-c03-046",
+      "ja-c03-049",
+      "ja-c03-050"
+    ],
+    "patterns": [
+      "ja-c03-f01",
+      "ja-c03-f02",
+      "ja-c03-f03",
+      "ja-c03-f04",
+      "ja-c03-f05"
+    ]
+  }
+}

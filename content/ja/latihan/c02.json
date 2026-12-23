@@ -1,0 +1,1056 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c02",
+ "chapter": 2,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🙋",
+ "title": {
+  "text": "わたしは {学生|がくせい}です。",
+  "meaning": {
+   "en": "は, の, も and the small words of a self-introduction",
+   "ja": "自己紹介の「は」「の」「も」など",
+   "ms": "は, の, も dan partikel lain untuk memperkenalkan diri"
+  }
+ },
+ "slips": {
+  "wa": {
+   "en": "The topic of the sentence takes は.",
+   "ja": "話題には「は」を付けます。",
+   "ms": "Topik ayat diikuti は."
+  },
+  "mo": {
+   "en": "も means “too”. Here nothing is the same yet.",
+   "ja": "「も」は「同じです」の意味です。ここでは同じものがありません。",
+   "ms": "も bermaksud “juga”. Di sini belum ada persamaan."
+  },
+  "same": {
+   "en": "The same thing is said a second time, so “too” is も.",
+   "ja": "同じことを二回目に言うので「も」です。",
+   "ms": "Perkara yang sama disebut kali kedua, jadi guna も."
+  },
+  "no_no": {
+   "en": "Two nouns need の between them.",
+   "ja": "名前と名前の間には「の」が必要です。",
+   "ms": "Dua kata nama perlu disambung dengan の."
+  },
+  "like": {
+   "en": "What you like takes が: コーヒーが {好|す}きです.",
+   "ja": "好きなものには「が」を付けます。",
+   "ms": "Benda yang disukai diikuti が: コーヒーが {好|す}きです."
+  },
+  "live": {
+   "en": "{住|す}んでいます takes に.",
+   "ja": "「住んでいます」は「に」です。",
+   "ms": "{住|す}んでいます menggunakan に."
+  },
+  "work": {
+   "en": "{働|はたら}いています takes で.",
+   "ja": "「働いています」は「で」です。",
+   "ms": "{働|はたら}いています menggunakan で."
+  },
+  "from": {
+   "en": "Where you come from takes から.",
+   "ja": "出身には「から」を付けます。",
+   "ms": "Tempat asal diikuti から."
+  },
+  "wo": {
+   "en": "What you speak takes を.",
+   "ja": "話すことばには「を」を付けます。",
+   "ms": "Bahasa yang dituturkan diikuti を."
+  },
+  "who": {
+   "en": "だれ asks for a person.",
+   "ja": "「だれ」は人を聞きます。",
+   "ms": "だれ bertanya tentang orang."
+  },
+  "where": {
+   "en": "どこ asks for a place.",
+   "ja": "「どこ」は場所を聞きます。",
+   "ms": "どこ bertanya tentang tempat."
+  },
+  "what": {
+   "en": "{何|なに} asks for a thing, a name or a job.",
+   "ja": "「何」は物、名前、仕事を聞きます。",
+   "ms": "{何|なに} bertanya tentang benda, nama atau pekerjaan."
+  },
+  "not": {
+   "en": "This needs “not”: じゃありません.",
+   "ja": "ここは「ちがいます」の意味なので「じゃありません」です。",
+   "ms": "Di sini perlu “bukan”: じゃありません."
+  },
+  "yes": {
+   "en": "This one is true, so です.",
+   "ja": "正しいことなので「です」です。",
+   "ms": "Ini benar, jadi guna です."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "わたしは {学生|がくせい}です。わたしも {学生|がくせい}です。",
+   "about": {
+    "en": "は, の and も",
+    "ja": "「は」「の」「も」",
+    "ms": "は, の dan も"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "わたしは {学生|がくせい}です ・ わたしの {会社|かいしゃ} ・ わたしも {学生|がくせい}です",
+   "example": 0,
+   "notes": [
+    {
+     "en": "は marks what you talk about. の joins two nouns, the owner first. も takes the place of は and means “too”.",
+     "ja": "「は」は話題、「の」は持ち主、「も」は「同じ」の意味です。「も」は「は」の代わりに使います。",
+     "ms": "は menandakan topik. の menyambung dua kata nama, pemilik dahulu. も menggantikan は dan bermaksud “juga”."
+    }
+   ],
+   "decoys": [
+    "に",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "わたし‿",
+      "は",
+      " {会社員|かいしゃいん}‿です。"
+     ],
+     "meaning": {
+      "en": "I'm an office worker.",
+      "ja": "自分の仕事を言います（会社）",
+      "ms": "Saya pekerja syarikat."
+     },
+     "wrong": [
+      [
+       "の",
+       "wa"
+      ],
+      [
+       "に",
+       "wa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿",
+      "の",
+      " {会社|かいしゃ}‿は {東京|とうきょう}‿です。"
+     ],
+     "meaning": {
+      "en": "My company is in Tokyo.",
+      "ja": "自分の仕事の場所を言います",
+      "ms": "Syarikat saya di Tokyo."
+     },
+     "wrong": [
+      [
+       "は",
+       "no_no"
+      ],
+      [
+       "も",
+       "no_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿",
+      "も",
+      " {看護師|かんごし}‿です。"
+     ],
+     "meaning": {
+      "en": "I'm a nurse too.",
+      "ja": "相手と同じ仕事だと言います（病院）",
+      "ms": "Saya juga jururawat."
+     },
+     "wrong": [
+      [
+       "の",
+       "same"
+      ],
+      [
+       "に",
+       "same"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend says: I'm a nurse.",
+      "ja": "友だちが「看護師です」と言いました",
+      "ms": "Kawan anda berkata: Saya jururawat."
+     }
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん‿",
+      "の",
+      " {趣味|しゅみ}‿は {音楽|おんがく}‿です。"
+     ],
+     "meaning": {
+      "en": "Tanaka-san's hobby is music.",
+      "ja": "田中さんの楽しみを言います",
+      "ms": "Hobi Tanaka-san ialah muzik."
+     },
+     "wrong": [
+      [
+       "は",
+       "no_no"
+      ],
+      [
+       "も",
+       "no_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こちら‿",
+      "は",
+      " {友|とも}だち‿の リーさん‿です。"
+     ],
+     "meaning": {
+      "en": "This is my friend Lee.",
+      "ja": "友だちを紹介します",
+      "ms": "Ini kawan saya, Lee-san."
+     },
+     "wrong": [
+      [
+       "の",
+       "wa"
+      ],
+      [
+       "に",
+       "wa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿",
+      "の",
+      " {先生|せんせい}‿は {山田|やまだ}さん‿です。"
+     ],
+     "meaning": {
+      "en": "The Japanese teacher is Yamada-san.",
+      "ja": "日本語を教える人を言います",
+      "ms": "Guru bahasa Jepun ialah Yamada-san."
+     },
+     "wrong": [
+      [
+       "は",
+       "no_no"
+      ],
+      [
+       "が",
+       "no_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん‿",
+      "も",
+      " {大阪|おおさか}‿から {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "Kimura-san is from Osaka too.",
+      "ja": "ほかの人と同じ町から来ました",
+      "ms": "Kimura-san juga dari Osaka."
+     },
+     "wrong": [
+      [
+       "の",
+       "same"
+      ],
+      [
+       "に",
+       "same"
+      ]
+     ],
+     "ctx": {
+      "en": "Tanaka-san is from Osaka.",
+      "ja": "田中さんは大阪から来ました",
+      "ms": "Tanaka-san dari Osaka."
+     }
+    },
+    {
+     "gap": [
+      "これ‿は だれ‿",
+      "の",
+      " コーヒー‿ですか。"
+     ],
+     "meaning": {
+      "en": "Whose coffee is this?",
+      "ja": "飲み物の持ち主を聞きます",
+      "ms": "Kopi siapakah ini?"
+     },
+     "wrong": [
+      [
+       "は",
+       "no_no"
+      ],
+      [
+       "も",
+       "no_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{国|くに}‿",
+      "は",
+      " どこ‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which country are you from?",
+      "ja": "相手の国を聞きます",
+      "ms": "Anda berasal dari negara mana?"
+     },
+     "wrong": [
+      [
+       "の",
+       "wa"
+      ],
+      [
+       "も",
+       "mo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿の {家族|かぞく}‿",
+      "も",
+      " ペナン‿に {住|す}んでいます。"
+     ],
+     "meaning": {
+      "en": "My family lives in Penang too.",
+      "ja": "家族も同じ町にいます",
+      "ms": "Keluarga saya juga tinggal di Pulau Pinang."
+     },
+     "wrong": [
+      [
+       "の",
+       "same"
+      ],
+      [
+       "で",
+       "same"
+      ]
+     ],
+     "ctx": {
+      "en": "You live in Penang.",
+      "ja": "あなたはペナンに住んでいます",
+      "ms": "Anda tinggal di Pulau Pinang."
+     }
+    },
+    {
+     "gap": [
+      "リーさん‿",
+      "は",
+      " {学生|がくせい}‿ですか。"
+     ],
+     "meaning": {
+      "en": "Is Lee-san a student?",
+      "ja": "リーさんが学校で勉強しているか聞きます",
+      "ms": "Adakah Lee-san seorang pelajar?"
+     },
+     "wrong": [
+      [
+       "の",
+       "wa"
+      ],
+      [
+       "に",
+       "wa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿",
+      "の",
+      " {名前|なまえ}‿は アミン‿です。"
+     ],
+     "meaning": {
+      "en": "My friend's name is Amin.",
+      "ja": "友だちを何と呼ぶか言います",
+      "ms": "Nama kawan saya Amin."
+     },
+     "wrong": [
+      [
+       "は",
+       "no_no"
+      ],
+      [
+       "も",
+       "no_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿",
+      "も",
+      " {映画|えいが}‿が {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like films too.",
+      "ja": "相手と同じものが好きです（映画）",
+      "ms": "Saya juga suka filem."
+     },
+     "wrong": [
+      [
+       "の",
+       "same"
+      ],
+      [
+       "から",
+       "same"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend likes films.",
+      "ja": "友だちは映画が好きです",
+      "ms": "Kawan anda suka filem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "ペナンに {住|す}んでいます。{銀行|ぎんこう}で {働|はたら}いています。",
+   "about": {
+    "en": "に, で, から, が, を",
+    "ja": "場所や好きなものに付くことば",
+    "ms": "Partikel tempat dan benda"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{日本|にほん}から {来|き}ました ・ {東京|とうきょう}に {住|す}んでいます ・ {会社|かいしゃ}で {働|はたら}いています ・ お{茶|ちゃ}が {好|す}きです ・ {英語|えいご}を {話|はな}します",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Learn each word with its small word, as one block: に {住|す}んでいます, で {働|はたら}いています.",
+     "ja": "「に住んでいます」「で働いています」のように、いっしょに覚えます。",
+     "ms": "Hafal sekali dengan partikelnya: に {住|す}んでいます, で {働|はたら}いています."
+    },
+    {
+     "en": "Malay “di” covers both に and で here, so listen for the verb.",
+     "ja": "どちらもマレー語では di なので、動詞で決めます。",
+     "ms": "“Di” merangkumi に dan で, jadi lihat kata kerjanya."
+    }
+   ],
+   "decoys": [
+    "の",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "イポー‿",
+      "に",
+      " {住|す}んでいます。"
+     ],
+     "meaning": {
+      "en": "I live in Ipoh.",
+      "ja": "家がある町を言います（イポー）",
+      "ms": "Saya tinggal di Ipoh."
+     },
+     "wrong": [
+      [
+       "で",
+       "live"
+      ],
+      [
+       "を",
+       "live"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{病院|びょういん}‿",
+      "で",
+      " {働|はたら}いています。"
+     ],
+     "meaning": {
+      "en": "I work at a hospital.",
+      "ja": "仕事の場所を言います（病院）",
+      "ms": "Saya bekerja di hospital."
+     },
+     "wrong": [
+      [
+       "に",
+       "work"
+      ],
+      [
+       "を",
+       "work"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "マラッカ‿",
+      "から",
+      " {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "I'm from Malacca.",
+      "ja": "自分の町を言います（マラッカ）",
+      "ms": "Saya dari Melaka."
+     },
+     "wrong": [
+      [
+       "で",
+       "from"
+      ],
+      [
+       "を",
+       "from"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{茶|ちゃ}‿",
+      "が",
+      " {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like green tea.",
+      "ja": "好きな飲み物を言います（お茶）",
+      "ms": "Saya suka teh hijau."
+     },
+     "wrong": [
+      [
+       "を",
+       "like"
+      ],
+      [
+       "で",
+       "like"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{英語|えいご}‿",
+      "を",
+      " {話|はな}します。"
+     ],
+     "meaning": {
+      "en": "I speak English.",
+      "ja": "使うことばを言います（英語）",
+      "ms": "Saya bercakap bahasa Inggeris."
+     },
+     "wrong": [
+      [
+       "に",
+       "wo"
+      ],
+      [
+       "で",
+       "wo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿は {京都|きょうと}‿",
+      "に",
+      " {住|す}んでいます。"
+     ],
+     "meaning": {
+      "en": "My friend lives in Kyoto.",
+      "ja": "友だちの家がある町を言います",
+      "ms": "Kawan saya tinggal di Kyoto."
+     },
+     "wrong": [
+      [
+       "で",
+       "live"
+      ],
+      [
+       "から",
+       "live"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大学|だいがく}‿",
+      "で",
+      " {働|はたら}いています。"
+     ],
+     "meaning": {
+      "en": "I work at a university.",
+      "ja": "仕事の場所を言います（大学）",
+      "ms": "Saya bekerja di universiti."
+     },
+     "wrong": [
+      [
+       "に",
+       "work"
+      ],
+      [
+       "が",
+       "work"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "スポーツ‿",
+      "が",
+      " とても {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like sport very much.",
+      "ja": "サッカーやテニスがとてもいいと思います",
+      "ms": "Saya sangat suka sukan."
+     },
+     "wrong": [
+      [
+       "を",
+       "like"
+      ],
+      [
+       "に",
+       "like"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "マレー{語|ご}‿",
+      "を",
+      " {少|すこ}し {話|はな}します。"
+     ],
+     "meaning": {
+      "en": "I speak a little Malay.",
+      "ja": "マレーシアのことばがちょっとできます",
+      "ms": "Saya bercakap bahasa Melayu sedikit."
+     },
+     "wrong": [
+      [
+       "に",
+       "wo"
+      ],
+      [
+       "が",
+       "wo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{東京|とうきょう}‿",
+      "から",
+      " {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "I'm from Tokyo.",
+      "ja": "自分の町を言います（東京）",
+      "ms": "Saya dari Tokyo."
+     },
+     "wrong": [
+      [
+       "に",
+       "from"
+      ],
+      [
+       "が",
+       "from"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{学校|がっこう}‿",
+      "で",
+      " {働|はたら}いています。"
+     ],
+     "meaning": {
+      "en": "I work at a school.",
+      "ja": "仕事の場所を言います（学校）",
+      "ms": "Saya bekerja di sekolah."
+     },
+     "wrong": [
+      [
+       "に",
+       "work"
+      ],
+      [
+       "から",
+       "work"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿の {音楽|おんがく}‿",
+      "が",
+      " {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like Japanese music.",
+      "ja": "日本の歌がいいと思います",
+      "ms": "Saya suka muzik Jepun."
+     },
+     "wrong": [
+      [
+       "を",
+       "like"
+      ],
+      [
+       "で",
+       "like"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "どこ‿",
+      "に",
+      " {住|す}んでいます‿か。"
+     ],
+     "meaning": {
+      "en": "Where do you live?",
+      "ja": "相手の家の町を聞きます",
+      "ms": "Anda tinggal di mana?"
+     },
+     "wrong": [
+      [
+       "で",
+       "live"
+      ],
+      [
+       "を",
+       "live"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "お{仕事|しごと}は {何|なん}ですか。",
+   "about": {
+    "en": "Ask and answer: {何|なに}, だれ, どこ, じゃありません",
+    "ja": "聞いて答える",
+    "ms": "Bertanya dan menjawab"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "お{名前|なまえ}は {何|なん}ですか ・ こちらは だれですか ・ お{国|くに}は どこですか ・ {学生|がくせい}じゃありません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{何|なに} for things, names and jobs; だれ for people; どこ for places.",
+     "ja": "物、名前、仕事は「何」、人は「だれ」、場所は「どこ」です。",
+     "ms": "{何|なに} untuk benda, nama dan pekerjaan; だれ untuk orang; どこ untuk tempat."
+    },
+    {
+     "en": "To say “not”, change です to じゃありません.",
+     "ja": "「ちがう」と言うときは「です」を「じゃありません」にします。",
+     "ms": "Untuk “bukan”, tukar です kepada じゃありません."
+    }
+   ],
+   "decoys": [
+    "も",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "お{仕事|しごと}‿は ",
+      "{何|なに}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "What do you do?",
+      "ja": "相手の仕事を聞きます",
+      "ms": "Apakah pekerjaan anda?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "who"
+      ],
+      [
+       "どこ",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こちら‿は ",
+      "だれ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Who is this?",
+      "ja": "知らない人について聞きます",
+      "ms": "Siapakah ini?"
+     },
+     "wrong": [
+      [
+       "{何|なに}",
+       "what"
+      ],
+      [
+       "どこ",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{国|くに}‿は ",
+      "どこ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Which country are you from?",
+      "ja": "相手の国を聞きます",
+      "ms": "Anda berasal dari negara mana?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "who"
+      ],
+      [
+       "{何|なに}",
+       "what"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{趣味|しゅみ}‿は ",
+      "{何|なに}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "What's your hobby?",
+      "ja": "相手の楽しみを聞きます",
+      "ms": "Apakah hobi anda?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "who"
+      ],
+      [
+       "どこ",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん‿の {会社|かいしゃ}‿は ",
+      "どこ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Where is Tanaka-san's company?",
+      "ja": "田中さんの仕事の場所を聞きます",
+      "ms": "Di manakah syarikat Tanaka-san?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "who"
+      ],
+      [
+       "{何|なに}",
+       "what"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿の {先生|せんせい}‿は ",
+      "だれ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Who is the Japanese teacher?",
+      "ja": "日本語を教える人を聞きます",
+      "ms": "Siapakah guru bahasa Jepun?"
+     },
+     "wrong": [
+      [
+       "どこ",
+       "where"
+      ],
+      [
+       "{何|なに}",
+       "what"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いいえ、{学生|がくせい}‿",
+      "じゃありません",
+      "。{会社員|かいしゃいん}‿です。"
+     ],
+     "meaning": {
+      "en": "No, I'm not a student. I'm an office worker.",
+      "ja": "「学生ですか」と聞かれて、ちがうと答えます",
+      "ms": "Bukan, saya bukan pelajar. Saya pekerja syarikat."
+     },
+     "wrong": [
+      [
+       "です",
+       "not"
+      ],
+      [
+       "ですか",
+       "not"
+      ]
+     ],
+     "ask": "{学生|がくせい}‿ですか。"
+    },
+    {
+     "gap": [
+      "はい、マレーシア{人|じん}‿",
+      "です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm Malaysian.",
+      "ja": "国を聞かれて「はい」と答えます",
+      "ms": "Ya, saya orang Malaysia."
+     },
+     "wrong": [
+      [
+       "じゃありません",
+       "yes"
+      ],
+      [
+       "ですか",
+       "yes"
+      ]
+     ],
+     "ask": "マレーシア{人|じん}‿ですか。"
+    },
+    {
+     "gap": [
+      "いいえ、{日本|にほん}{人|じん}‿",
+      "じゃありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I'm not Japanese.",
+      "ja": "国を聞かれて「いいえ」と答えます",
+      "ms": "Tidak, saya bukan orang Jepun."
+     },
+     "wrong": [
+      [
+       "です",
+       "not"
+      ],
+      [
+       "ですか",
+       "not"
+      ]
+     ],
+     "ask": "{日本|にほん}{人|じん}‿ですか。"
+    },
+    {
+     "gap": [
+      "いいえ、これ‿は お{茶|ちゃ}‿",
+      "じゃありません",
+      "。コーヒー‿です。"
+     ],
+     "meaning": {
+      "en": "No, this isn't tea. It's coffee.",
+      "ja": "ちがう飲み物だと答えます",
+      "ms": "Bukan, ini bukan teh. Ini kopi."
+     },
+     "wrong": [
+      [
+       "です",
+       "not"
+      ],
+      [
+       "ですか",
+       "not"
+      ]
+     ],
+     "ask": "これ‿は お{茶|ちゃ}‿ですか。"
+    },
+    {
+     "gap": [
+      "はい、エンジニア‿",
+      "です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm an engineer.",
+      "ja": "仕事を聞かれて「はい」と答えます",
+      "ms": "Ya, saya jurutera."
+     },
+     "wrong": [
+      [
+       "じゃありません",
+       "yes"
+      ],
+      [
+       "ですか",
+       "yes"
+      ]
+     ],
+     "ask": "エンジニア‿ですか。"
+    },
+    {
+     "gap": [
+      "お{名前|なまえ}‿は ",
+      "{何|なに}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "What's your name?",
+      "ja": "はじめての人に聞きます",
+      "ms": "Siapakah nama anda?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "who"
+      ],
+      [
+       "どこ",
+       "where"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

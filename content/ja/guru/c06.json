@@ -1,0 +1,281 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g06",
+ "chapter": 6,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can compare two things and say which I prefer.",
+   "ja": "二つの物をくらべて、どちらがいいか言える。",
+   "ms": "Saya boleh membandingkan dua benda dan menyatakan pilihan."
+  },
+  {
+   "en": "I can say what is best in a group.",
+   "ja": "グループの中でいちばんの物を言える。",
+   "ms": "Saya boleh menyatakan yang terbaik dalam satu kumpulan."
+  },
+  {
+   "en": "I can give and ask for an opinion.",
+   "ja": "意見を言ったり、聞いたりできる。",
+   "ms": "Saya boleh memberi dan meminta pendapat."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{電車|でんしゃ}‿は バス‿より {速|はや}い‿です。",
+   "patterns": [
+    "f01",
+    "f02"
+   ],
+   "qa": [
+    {
+     "a": "{電車|でんしゃ}‿は {速|はや}い‿ですか。",
+     "b": "はい、バス‿より {速|はや}い‿です。"
+    },
+    {
+     "a": "{肉|にく}‿と {魚|さかな}‿と、どちら‿が {好|す}き‿ですか。",
+     "b": "{魚|さかな}‿の ほう‿が {好|す}き‿です。"
+    },
+    {
+     "a": "{夏|なつ}‿の ほう‿が いい‿ですか。",
+     "b": "いいえ、わたし‿は {冬|ふゆ}‿の ほう‿が {好|す}き‿です。"
+    }
+   ],
+   "note": {
+    "en": "«より» sits after the thing that loses, «の ほう‿が» after the thing that wins. The describing word never changes.",
+    "ja": "「より」は負けるほう、「のほうが」は勝つほうのあとに付けます。形容詞の形は変わりません。",
+    "ms": "«より» selepas benda yang kalah, «の ほう‿が» selepas benda yang menang. Kata adjektif tidak berubah."
+   },
+   "watch": {
+    "en": "From daripada, learners put より first: ‹より バス›. Use two pictures and ask only “what is slower?” before the full sentence.",
+    "ja": "daripada の順番で‹よりバス›となりがちです。絵を二枚見せ、まず「遅いのはどちら」と聞きます。",
+    "ms": "Terikut daripada, pelajar meletakkan より di hadapan: ‹より バス›. Guna dua gambar dan tanya “yang mana lebih lambat?” dahulu."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "どちら‿が いい‿ですか。これ‿が いちばん いい‿です。",
+   "patterns": [
+    "f03",
+    "f04",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "{今日|きょう}‿と {明日|あした}‿と、どちら‿が いい‿ですか。",
+     "b": "{明日|あした}‿の ほう‿が いい‿です。"
+    },
+    {
+     "a": "{日本|にほん}‿の {食|た}べ{物|もの}‿の {中|なか}‿で、{何|なに}‿が いちばん {好|す}き‿ですか。",
+     "b": "ラーメン‿が いちばん {好|す}き‿です。"
+    },
+    {
+     "a": "この かばん‿は どう‿ですか。",
+     "b": "{少|すこ}し {高|たか}い‿です。もっと {安|やす}い かばん‿を お{願|ねが}いします。"
+    }
+   ],
+   "note": {
+    "en": "Two things take «どちら», three or more «どれ». «いちばん» means “the most”, «もっと» “more than now”.",
+    "ja": "二つは「どちら」、三つ以上は「どれ」です。「いちばん」は最上、「もっと」は「今より」です。",
+    "ms": "Dua benda guna «どちら», tiga atau lebih «どれ». «いちばん» bermaksud “paling”, «もっと» “lebih daripada sekarang”."
+   },
+   "watch": {
+    "en": "‹もっと バスより› mixes two patterns. Remind learners: もっと needs no second thing.",
+    "ja": "‹もっとバスより›は二つの形が混ざっています。「もっと」にはくらべる物がいりません。",
+    "ms": "‹もっと バスより› mencampurkan dua pola. Ingatkan: もっと tidak memerlukan benda kedua."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "いい‿と {思|おも}います。{同|おな}じ‿です。",
+   "patterns": [
+    "f05",
+    "f07",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "どう {思|おも}います‿か。",
+     "b": "いい‿と {思|おも}います。"
+    },
+    {
+     "a": "この ペン‿は その ペン‿と {同|おな}じ‿ですか。",
+     "b": "いいえ、{色|いろ}‿が ちがいます。"
+    },
+    {
+     "a": "バス‿は {遅|おそ}い‿ですね。",
+     "b": "はい、わたし‿も そう {思|おも}います。"
+    }
+   ],
+   "note": {
+    "en": "Before «と {思|おも}います», い words drop «です»: «{高|たか}い‿と {思|おも}います». «{同|おな}じ» takes «と» for the partner.",
+    "ja": "「と思います」の前では「です」を付けません：「高いと思います」。「同じ」の相手には「と」を付けます。",
+    "ms": "Sebelum «と {思|おも}います», perkataan い tidak memerlukan «です»: «{高|たか}い‿と {思|おも}います». «{同|おな}じ» menggunakan «と» untuk pasangannya."
+   },
+   "watch": {
+    "en": "‹{高|たか}いですと {思|おも}います› is common. For nouns and な words you need だ before と; leave it for later.",
+    "ja": "‹高いですと思います›がよく出ます。名詞とな形容詞には「だ」が必要ですが、今は教えません。",
+    "ms": "‹{高|たか}いですと {思|おも}います› sering berlaku. Kata nama dan perkataan な memerlukan だ; tinggalkan dahulu."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "ちばん, ちら",
+   "lines": [
+    "これ‿が いちばん いい‿です。",
+    "どちら‿ですか。"
+   ],
+   "note": {
+    "en": "ち is “chi” with a light voice. いちばん has four beats.",
+    "ja": "「ち」は軽く言います。「いちばん」は4拍です。",
+    "ms": "ち disebut “chi” dengan ringan. いちばん ada empat ketukan."
+   }
+  },
+  {
+   "focus": "ひこうき, じてんしゃ",
+   "lines": [
+    "{飛行機|ひこうき}‿です。",
+    "{自転車|じてんしゃ}‿です。"
+   ],
+   "note": {
+    "en": "Whisper the i of ひ before こ. しゃ is one beat.",
+    "ja": "「ひこうき」の「ひ」は息だけで言います。「しゃ」は1拍です。",
+    "ms": "Bisikkan bunyi i pada ひ sebelum こ. しゃ satu ketukan."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Two friends choose a hotel for a trip to Penang.",
+   "ja": "友だち二人が、ペナン旅行のホテルを選びます。",
+   "ms": "Dua kawan memilih hotel untuk perjalanan ke Pulau Pinang."
+  },
+  "lines": [
+   {
+    "who": "アイナ",
+    "text": "この ホテル‿と その ホテル‿と、[[どちら]]‿が いい‿ですか。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "この ホテル‿の [[ほう]]‿が {安|やす}い‿ですね。"
+   },
+   {
+    "who": "アイナ",
+    "text": "でも、その ホテル‿[[より]] {小|ちい}さい‿です。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "そうです‿ね。{町|まち}‿から {遠|とお}い‿ですか。"
+   },
+   {
+    "who": "アイナ",
+    "text": "いいえ、とても {近|ちか}い‿です。だから、[[{便利|べんり}]]‿です。"
+   },
+   {
+    "who": "{鈴木|すずき}",
+    "text": "じゃあ、この ホテル‿が [[いちばん]] いい‿と [[{思|おも}います]]。"
+   },
+   {
+    "who": "アイナ",
+    "text": "はい、わたし‿も [[そう]] {思|おも}います。"
+   }
+  ],
+  "change": {
+   "en": "Change it: they compare two restaurants for a birthday dinner.",
+   "ja": "条件を変える：誕生日の晩ごはんの店を二つくらべます。",
+   "ms": "Ubah: mereka membandingkan dua restoran untuk makan malam hari jadi."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You want something cheap and near. Compare two hotels with your partner.",
+   "ja": "安くて近い所がいい。相手と二つのホテルをくらべる。",
+   "ms": "Anda mahu yang murah dan dekat. Bandingkan dua hotel dengan rakan."
+  },
+  "b": {
+   "en": "You want something quiet and big. Agree on one hotel and say why.",
+   "ja": "静かで大きい所がいい。一つに決めて、理由を言う。",
+   "ms": "Anda mahu yang tenang dan besar. Setuju dengan satu hotel dan beri sebab."
+  },
+  "after": {
+   "en": "Tell the class which hotel you chose, with より and から.",
+   "ja": "「より」と「から」を使って、選んだホテルをクラスに言う。",
+   "ms": "Beritahu kelas hotel pilihan anda dengan より dan から."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Compare two towns you know: size, weather, food, and which you like better (five sentences).",
+   "ja": "知っている町を二つくらべて書く：大きさ、天気、食べ物、どちらが好きか（5文）。",
+   "ms": "Bandingkan dua bandar yang anda tahu: saiz, cuaca, makanan dan yang mana anda lebih suka (lima ayat)."
+  },
+  "model": "{東京|とうきょう}‿は ペナン‿より {大|おお}きい‿です。ペナン‿の ほう‿が {暑|あつ}い‿です。{食|た}べ{物|もの}‿は どちら‿も おいしい‿です。{東京|とうきょう}‿の ほう‿が {便利|べんり}‿ですが、ペナン‿の ほう‿が {静|しず}か‿です。わたし‿は ペナン‿の ほう‿が {好|す}き‿です。"
+ },
+ "test": [
+  {
+   "prompt": "{電車|でんしゃ}‿は バス‿___ {速|はや}い‿です。",
+   "answer": "より"
+  },
+  {
+   "prompt": "{電車|でんしゃ}‿の ___が {便利|べんり}‿です。",
+   "answer": "ほう‿"
+  },
+  {
+   "prompt": "{肉|にく}‿と {魚|さかな}‿と、___が {好|す}き‿ですか。",
+   "answer": "どちら‿"
+  },
+  {
+   "prompt": "この {店|みせ}‿の {中|なか}‿で、これ‿が ___ {安|やす}い‿です。",
+   "answer": "いちばん",
+   "cue": {
+    "en": "No other one is cheaper.",
+    "ja": "これより安い物はありません。",
+    "ms": "Tiada yang lebih murah."
+   }
+  },
+  {
+   "prompt": "___ {大|おお}きい かばん‿を お{願|ねが}いします。",
+   "answer": "もっと",
+   "cue": {
+    "en": "This one is too small.",
+    "ja": "今のは小さいです。",
+    "ms": "Yang ini terlalu kecil."
+   }
+  },
+  {
+   "prompt": "いい‿___ {思|おも}います。",
+   "answer": "と"
+  },
+  {
+   "prompt": "わたし‿の {仕事|しごと}‿は {田中|たなか}さん‿と ___です。",
+   "answer": "{同|おな}じ‿",
+   "cue": {
+    "en": "We are both engineers.",
+    "ja": "二人ともエンジニアです。",
+    "ms": "Kami berdua jurutera."
+   }
+  },
+  {
+   "prompt": "{日本|にほん}‿の {天気|てんき}‿は ___ですか。",
+   "answer": "どう‿",
+   "cue": {
+    "en": "とても {寒|さむ}いです。",
+    "ja": "とても 寒いです。",
+    "ms": "とても {寒|さむ}いです。"
+   }
+  }
+ ],
+ "culture": {
+  "en": "When someone in Japan asks どちらが いいですか, a soft answer such as “either is fine” is polite, but it can leave the host without help. Name one and add でも, どちらも いいですね.",
+  "ja": "「どちらがいいですか」に「どちらでもいいです」と答えるのは丁寧ですが、相手が困ることもあります。一つ選んで「でも、どちらもいいですね」と言うといいです。",
+  "ms": "Apabila ditanya どちらが いいですか, jawapan “mana-mana pun boleh” memang sopan, tetapi boleh menyusahkan tuan rumah. Sebut satu pilihan dan tambah でも, どちらも いいですね."
+ }
+}

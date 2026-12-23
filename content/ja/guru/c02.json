@@ -1,0 +1,270 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g02",
+ "chapter": 2,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can say my country, my job and what I like.",
+   "ja": "自分の国、仕事、好きなことを言える。",
+   "ms": "Saya boleh menyebut negara, pekerjaan dan minat saya."
+  },
+  {
+   "en": "I can ask someone's name, country and job politely.",
+   "ja": "相手の名前、国、仕事をていねいに聞ける。",
+   "ms": "Saya boleh bertanya nama, negara dan pekerjaan orang dengan sopan."
+  },
+  {
+   "en": "I can say “not” and correct a mistake.",
+   "ja": "「〜じゃありません」と言って、まちがいを直せる。",
+   "ms": "Saya boleh berkata “bukan” dan membetulkan kesilapan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "わたし‿は {学生|がくせい}‿です。",
+   "patterns": [
+    "f01",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "リーさん‿は {学生|がくせい}‿ですか。",
+     "b": "はい、わたし‿は {学生|がくせい}‿です。"
+    },
+    {
+     "a": "わたし‿は {会社員|かいしゃいん}‿です。",
+     "b": "そうです‿か。わたし‿も {会社員|かいしゃいん}‿です。"
+    },
+    {
+     "a": "これ‿は だれ‿の コーヒー‿ですか。",
+     "b": "{田中|たなか}さん‿の コーヒー‿です。"
+    }
+   ],
+   "note": {
+    "en": "«は» marks the topic, «の» joins owner and thing, «も» means “too”. There is no a, an or the, and no plural.",
+    "ja": "「は」は話題、「の」は持ち主、「も」は「同じ」の意味です。冠詞も複数形もありません。",
+    "ms": "«は» menandakan topik, «の» menyambung pemilik dengan benda, «も» bermaksud “juga”. Tiada bentuk jamak."
+   },
+   "watch": {
+    "en": "Malay speakers put the owner last: ‹{会社|かいしゃ} {田中|たなか}さん›. Put name cards on objects and read them aloud.",
+    "ja": "マレー語では持ち主があとなので‹会社 田中さん›と言いがちです。物に名札を付けて読ませます。",
+    "ms": "Penutur bahasa Melayu meletakkan pemilik di belakang: ‹{会社|かいしゃ} {田中|たなか}さん›. Letakkan nama pada barang dan baca kuat-kuat."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{日本|にほん}‿から {来|き}ました。{東京|とうきょう}‿に {住|す}んでいます。",
+   "patterns": [
+    "f02",
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "どこ‿から {来|き}ました‿か。",
+     "b": "ペナン‿から {来|き}ました。"
+    },
+    {
+     "a": "どこ‿に {住|す}んでいます‿か。",
+     "b": "クアラルンプール‿に {住|す}んでいます。"
+    },
+    {
+     "a": "コーヒー‿が {好|す}き‿ですか。",
+     "b": "はい、とても {好|す}き‿です。"
+    }
+   ],
+   "note": {
+    "en": "The small word goes after the noun: «ペナン‿から», «{会社|かいしゃ}‿で», «お{茶|ちゃ}‿が». Learn it together with the verb.",
+    "ja": "助詞は名詞のあとに来ます：「ペナンから」「会社で」「お茶が」。動詞といっしょに覚えます。",
+    "ms": "Partikel diletakkan selepas kata nama: «ペナン‿から», «{会社|かいしゃ}‿で», «お{茶|ちゃ}‿が». Hafal bersama kata kerjanya."
+   },
+   "watch": {
+    "en": "‹{会社|かいしゃ}に {働|はたら}いています› and ‹コーヒーを {好|す}きです› are the two slips to expect.",
+    "ja": "‹会社に働いています›と‹コーヒーを好きです›の二つがよく出ます。",
+    "ms": "Dua kesilapan biasa: ‹{会社|かいしゃ}に {働|はたら}いています› dan ‹コーヒーを {好|す}きです›."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{何|なん}‿ですか。だれ‿ですか。どこ‿ですか。",
+   "patterns": [
+    "f03",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "お{仕事|しごと}‿は {何|なん}‿ですか。",
+     "b": "エンジニア‿です。"
+    },
+    {
+     "a": "こちら‿は だれ‿ですか。",
+     "b": "{友|とも}だち‿の ファラさん‿です。"
+    },
+    {
+     "a": "{先生|せんせい}‿ですか。",
+     "b": "いいえ、{先生|せんせい}‿じゃありません。{学生|がくせい}‿です。"
+    }
+   ],
+   "note": {
+    "en": "The question word stays where the answer will be, and «か» closes the sentence. For “not”, use «じゃありません».",
+    "ja": "疑問詞は答えと同じ場所に置き、さいごに「か」を付けます。否定は「じゃありません」です。",
+    "ms": "Kata tanya berada di tempat jawapannya, dan «か» menutup ayat. Untuk “bukan”, guna «じゃありません»."
+   },
+   "watch": {
+    "en": "Learners reach for ‹あなた›. Show that the name with さん does the job: {田中|たなか}さんの お{仕事|しごと}は？",
+    "ja": "‹あなた›を使いたがります。名前と「さん」で聞く形を見せます：田中さんのお仕事は？",
+    "ms": "Pelajar suka menggunakan ‹あなた›. Tunjukkan bahawa nama dengan さん sudah memadai: {田中|たなか}さんの お{仕事|しごと}は？"
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "がっこう, かいしゃいん",
+   "lines": [
+    "{学校|がっこう}‿です。",
+    "{会社員|かいしゃいん}‿です。"
+   ],
+   "note": {
+    "en": "Hold the small っ for one silent beat: ga-(stop)-ko-u.",
+    "ja": "小さい「っ」は一拍止めます。",
+    "ms": "Tahan っ kecil selama satu ketukan senyap: ga-(henti)-ko-u."
+   }
+  },
+  {
+   "focus": "りょ, しゅ",
+   "lines": [
+    "{料理|りょうり}‿です。",
+    "{趣味|しゅみ}‿です。"
+   ],
+   "note": {
+    "en": "りょ and しゅ are one beat each, not ri-yo and shi-yu.",
+    "ja": "「りょ」「しゅ」は一拍です。",
+    "ms": "りょ dan しゅ masing-masing satu ketukan, bukan ri-yo dan shi-yu."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Raj meets Kimura-san at a badminton court.",
+   "ja": "ラジさんがバドミントンのコートで木村さんに会います。",
+   "ms": "Raj bertemu Kimura-san di gelanggang badminton."
+  },
+  "lines": [
+   {
+    "who": "{木村|きむら}",
+    "text": "はじめまして。{木村|きむら}‿です。お{名前|なまえ}‿[[は]]？"
+   },
+   {
+    "who": "ラジ",
+    "text": "ラジ‿です。イポー‿[[から]] {来|き}ました。{木村|きむら}さん‿は？"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "{福岡|ふくおか}‿です。クアラルンプール‿[[に]] {住|す}んでいます。ラジさん‿の お{仕事|しごと}‿は [[{何|なん}]]‿ですか。"
+   },
+   {
+    "who": "ラジ",
+    "text": "{会社員|かいしゃいん}‿です。{銀行|ぎんこう}‿[[で]] {働|はたら}いています。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "そうです‿か。わたし‿[[も]] {会社員|かいしゃいん}‿です。"
+   },
+   {
+    "who": "ラジ",
+    "text": "{木村|きむら}さん、バドミントン‿[[が]] {好|す}き‿ですか。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "はい、とても {好|す}き‿です。"
+   }
+  ],
+  "change": {
+   "en": "Change it: one of them is a student, and they meet at a cooking class.",
+   "ja": "条件を変える：一人は学生で、料理教室で会います。",
+   "ms": "Ubah: seorang daripada mereka pelajar, dan mereka bertemu di kelas memasak."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are at a welcome party. Find out your partner's name, country, job and hobby.",
+   "ja": "歓迎会で、相手の名前、国、仕事、趣味を聞く。",
+   "ms": "Anda di majlis alu-aluan. Cari tahu nama, negara, pekerjaan dan hobi rakan anda."
+  },
+  "b": {
+   "en": "Answer, then ask the same things back with も where something is the same.",
+   "ja": "答えてから聞き返す。同じことがあれば「も」を使う。",
+   "ms": "Jawab, kemudian tanya balik. Guna も jika ada persamaan."
+  },
+  "after": {
+   "en": "Introduce your partner to the class with こちらは.",
+   "ja": "「こちらは」で相手をクラスに紹介する。",
+   "ms": "Perkenalkan rakan anda kepada kelas dengan こちらは."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write five sentences about yourself for a club's page: name, from where, where you live, work, what you like.",
+   "ja": "サークルのページに自己紹介を書く：名前、出身、住んでいる所、仕事、好きなこと（5文）。",
+   "ms": "Tulis lima ayat tentang diri anda untuk laman kelab: nama, asal, tempat tinggal, kerja, minat."
+  },
+  "model": "はじめまして。メイ‿です。ペナン‿から {来|き}ました。クアラルンプール‿に {住|す}んでいます。{会社|かいしゃ}‿で {働|はたら}いています。{音楽|おんがく}‿が {好|す}き‿です。"
+ },
+ "test": [
+  {
+   "prompt": "わたし‿___ {学生|がくせい}‿です。",
+   "answer": "は"
+  },
+  {
+   "prompt": "{日本|にほん}‿___ {来|き}ました。",
+   "answer": "から"
+  },
+  {
+   "prompt": "{銀行|ぎんこう}‿___ {働|はたら}いています。",
+   "answer": "で"
+  },
+  {
+   "prompt": "イポー‿___ {住|す}んでいます。",
+   "answer": "に"
+  },
+  {
+   "prompt": "お{茶|ちゃ}‿___ {好|す}き‿です。",
+   "answer": "が"
+  },
+  {
+   "prompt": "お{仕事|しごと}‿は ___ですか。",
+   "answer": "{何|なに}‿",
+   "cue": {
+    "en": "エンジニアです。",
+    "ja": "エンジニアです。",
+    "ms": "エンジニアです。"
+   }
+  },
+  {
+   "prompt": "いいえ、{先生|せんせい}‿___。{学生|がくせい}‿です。",
+   "answer": "じゃありません"
+  },
+  {
+   "prompt": "わたし‿___ {会社員|かいしゃいん}‿です。",
+   "answer": "も",
+   "cue": {
+    "en": "The other person is an office worker too.",
+    "ja": "相手も会社員です。",
+    "ms": "Orang itu juga pekerja syarikat."
+   }
+  }
+ ],
+ "culture": {
+  "en": "In Japan, people often say the company first and then the name: “ABC no Tanaka desu”. Asking a new person's age, pay or religion is avoided; hobbies and home towns are safe.",
+  "ja": "日本では「ABCの田中です」のように、会社の名前を先に言うことがよくあります。年齢、給料、宗教は初対面では聞きません。趣味や出身地は話しやすい話題です。",
+  "ms": "Di Jepun, orang sering menyebut nama syarikat dahulu, kemudian nama sendiri: “ABC no Tanaka desu”. Umur, gaji dan agama tidak ditanya pada pertemuan pertama; hobi dan kampung halaman topik yang selamat."
+ }
+}

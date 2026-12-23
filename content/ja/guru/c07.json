@@ -1,0 +1,279 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g07",
+ "chapter": 7,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can ask where something is and understand the answer.",
+   "ja": "場所を聞いて、答えがわかる。",
+   "ms": "Saya boleh bertanya lokasi dan memahami jawapannya."
+  },
+  {
+   "en": "I can give simple directions.",
+   "ja": "かんたんな道案内ができる。",
+   "ms": "Saya boleh memberi arah jalan yang mudah."
+  },
+  {
+   "en": "I can say how long a journey takes.",
+   "ja": "かかる時間を言える。",
+   "ms": "Saya boleh menyatakan tempoh perjalanan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{駅|えき}‿の {前|まえ}‿に {銀行|ぎんこう}‿が あります。",
+   "patterns": [
+    "f01",
+    "f02",
+    "f03",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{近|ちか}く‿に スーパー‿が あります‿か。",
+     "b": "はい、{駅|えき}‿の となり‿に あります。"
+    },
+    {
+     "a": "トイレ‿は どこ‿ですか。",
+     "b": "{2階|にかい}‿に あります。"
+    },
+    {
+     "a": "{田中|たなか}さん‿は どこ‿に います‿か。",
+     "b": "{会議|かいぎ}‿の {部屋|へや}‿に います。"
+    }
+   ],
+   "note": {
+    "en": "«あります» for things, «います» for people and animals. New information takes «が»; when you both know the thing, «は»: {銀行|ぎんこう}は どこですか.",
+    "ja": "物は「あります」、人や動物は「います」です。新しい情報は「が」、二人とも知っている物は「は」です。",
+    "ms": "«あります» untuk benda, «います» untuk orang dan haiwan. Maklumat baharu menggunakan «が»; benda yang sudah diketahui, «は»."
+   },
+   "watch": {
+    "en": "Malay order gives ‹{前|まえ} {駅|えき}›. Walk round the room with a cat picture and ask どこに いますか.",
+    "ja": "マレー語の順番で‹前 駅›となりがちです。猫の絵を動かして「どこにいますか」と聞きます。",
+    "ms": "Susunan bahasa Melayu menghasilkan ‹{前|まえ} {駅|えき}›. Alihkan gambar kucing di dalam kelas dan tanya どこに いますか."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{右|みぎ}‿に {曲|ま}がって ください。",
+   "patterns": [
+    "f04",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "すみません、{道|みち}‿を {教|おし}えて ください。",
+     "b": "はい。この {道|みち}‿を まっすぐ {行|い}って ください。"
+    },
+    {
+     "a": "{右|みぎ}‿ですか、{左|ひだり}‿ですか。",
+     "b": "その {角|かど}‿を {左|ひだり}‿に {曲|ま}がって ください。"
+    },
+    {
+     "a": "タクシー‿で {行|い}きます‿か。",
+     "b": "いいえ、バス‿で {行|い}きましょう。"
+    }
+   ],
+   "note": {
+    "en": "«{行|い}って ください» asks someone to do it; «{行|い}きましょう» includes you. The て form is learnt word by word here; the rule comes later.",
+    "ja": "「行ってください」は相手に頼み、「行きましょう」はいっしょにします。「て」の形はここではことばごとに覚えます。",
+    "ms": "«{行|い}って ください» meminta orang melakukannya; «{行|い}きましょう» termasuk anda. Bentuk て dihafal satu demi satu dahulu."
+   },
+   "watch": {
+    "en": "‹{行|い}きて› and ‹{待|ま}ちて› are natural guesses. Give five cards with ます on one side and て on the other.",
+    "ja": "‹行きて›、‹待ちて›と言いがちです。表が「ます」、裏が「て」のカードを五枚わたします。",
+    "ms": "‹{行|い}きて› dan ‹{待|ま}ちて› tekaan yang biasa. Beri lima kad: ます di satu sisi, て di sisi lain."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "どのぐらい かかります‿か。",
+   "patterns": [
+    "f05",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "{駅|えき}‿まで どのぐらい‿ですか。",
+     "b": "{歩|ある}いて {10分|じゅっぷん}‿です。"
+    },
+    {
+     "a": "{空港|くうこう}‿まで どのぐらい かかります‿か。",
+     "b": "{電車|でんしゃ}‿で {1時間|いちじかん} かかります。"
+    },
+    {
+     "a": "レストラン‿は {何階|なんがい}‿ですか。",
+     "b": "{4階|よんかい}‿です。"
+    }
+   ],
+   "note": {
+    "en": "How you travel takes «で», but on foot is «{歩|ある}いて». The time goes straight before «かかります», with no particle.",
+    "ja": "乗り物には「で」を付けますが、「歩いて」はそのままです。時間には何も付けません。",
+    "ms": "Cara perjalanan diikuti «で», tetapi berjalan kaki ialah «{歩|ある}いて». Tempoh terus sebelum «かかります», tanpa partikel."
+   },
+   "watch": {
+    "en": "Learners mix {10分|じゅっぷん} and {10時|じゅうじ}. Ask one after the other: {何時|なんじ}ですか, どのぐらいですか.",
+    "ja": "「10分」と「10時」を混ぜます。「何時ですか」「どのぐらいですか」を続けて聞きます。",
+    "ms": "Pelajar mencampurkan {10分|じゅっぷん} dan {10時|じゅうじ}. Tanya berselang-seli: {何時|なんじ}ですか, どのぐらいですか."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "っ",
+   "lines": [
+    "{待|ま}って ください。",
+    "まっすぐ {行|い}って ください。"
+   ],
+   "note": {
+    "en": "Stop for one beat at っ: ma-(stop)-te. Clap it.",
+    "ja": "「っ」で一拍止めます。手をたたいて練習します。",
+    "ms": "Berhenti satu ketukan pada っ: ma-(henti)-te. Tepuk tangan."
+   }
+  },
+  {
+   "focus": "ぎ, が",
+   "lines": [
+    "{右|みぎ}‿に {曲|ま}がって ください。"
+   ],
+   "note": {
+    "en": "Many speakers soften the g inside a word, almost “ng”. Both are fine.",
+    "ja": "語中の「が、ぎ」は鼻にかかることもあります。どちらでもいいです。",
+    "ms": "Ramai penutur melembutkan bunyi g di tengah perkataan, hampir “ng”. Kedua-duanya betul."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A visitor asks the way at an information desk.",
+   "ja": "お客さんが案内所で道を聞きます。",
+   "ms": "Pelawat bertanya jalan di kaunter pertanyaan."
+  },
+  "lines": [
+   {
+    "who": "ファラ",
+    "text": "すみません、この {近|ちか}く‿に {郵便局|ゆうびんきょく}‿が [[あります]]‿か。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "はい。この {道|みち}‿を まっすぐ [[{行|い}って]] ください。"
+   },
+   {
+    "who": "ファラ",
+    "text": "はい。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "{信号|しんごう}‿を {左|ひだり}‿[[に]] {曲|ま}がって ください。{右|みぎ}‿に コンビニ‿が あります。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{郵便局|ゆうびんきょく}‿は コンビニ‿の [[となり]]‿ですか。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "はい、そうです。"
+   },
+   {
+    "who": "ファラ",
+    "text": "ここ‿から [[どのぐらい]] かかります‿か。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "{歩|ある}いて {6|ろく}[[{分|ふん}]]‿です。"
+   }
+  ],
+  "change": {
+   "en": "Change it: the visitor looks for a pharmacy inside a big building.",
+   "ja": "条件を変える：大きい建物の中で薬局をさがします。",
+   "ms": "Ubah: pelawat mencari farmasi di dalam bangunan besar."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are at the station. Ask the way to two places and how long it takes.",
+   "ja": "あなたは駅にいる。二つの場所への道と、かかる時間を聞く。",
+   "ms": "Anda di stesen. Tanya jalan ke dua tempat dan berapa lama."
+  },
+  "b": {
+   "en": "Draw a small map first. Give directions from it.",
+   "ja": "先に小さい地図をかいて、それを見て道を教える。",
+   "ms": "Lukis peta kecil dahulu. Beri arah berdasarkan peta itu."
+  },
+  "after": {
+   "en": "Follow each other's directions on the map with a finger.",
+   "ja": "相手の案内を聞いて、地図の上を指でたどる。",
+   "ms": "Ikut arah rakan anda di atas peta dengan jari."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a message to a friend: how to get from the station to your home (five sentences).",
+   "ja": "友だちへのメッセージを書く：駅からうちまでの行き方（5文）。",
+   "ms": "Tulis mesej kepada kawan: cara pergi dari stesen ke rumah anda (lima ayat)."
+  },
+  "model": "{駅|えき}‿の {前|まえ}‿で バス‿に {乗|の}って ください。{20分|にじゅっぷん} かかります。{公園|こうえん}‿の {前|まえ}‿で {降|お}りて ください。その {角|かど}‿を {右|みぎ}‿に {曲|ま}がって ください。わたし‿の うち‿は コンビニ‿の となり‿です。"
+ },
+ "test": [
+  {
+   "prompt": "{駅|えき}‿の {前|まえ}‿に {銀行|ぎんこう}‿が ___。",
+   "answer": "あります"
+  },
+  {
+   "prompt": "{公園|こうえん}‿に {子|こ}ども‿が ___。",
+   "answer": "います"
+  },
+  {
+   "prompt": "すみません、トイレ‿は ___ですか。",
+   "answer": "どこ‿",
+   "cue": {
+    "en": "あそこです。",
+    "ja": "あそこです。",
+    "ms": "あそこです。"
+   }
+  },
+  {
+   "prompt": "まっすぐ ___ ください。",
+   "answer": "{行|い}って"
+  },
+  {
+   "prompt": "その {角|かど}‿を {右|みぎ}‿___ {曲|ま}がって ください。",
+   "answer": "に"
+  },
+  {
+   "prompt": "{空港|くうこう}‿まで バス‿___ {40分|よんじゅっぷん} かかります。",
+   "answer": "で"
+  },
+  {
+   "prompt": "{駅|えき}‿から ___ かかります‿か。",
+   "answer": "どのぐらい",
+   "cue": {
+    "en": "{10分|じゅっぷん}です。",
+    "ja": "10分です。",
+    "ms": "{10分|じゅっぷん}です。"
+   }
+  },
+  {
+   "prompt": "{遠|とお}い‿ですから、タクシー‿で ___。",
+   "answer": "{行|い}きましょう",
+   "cue": {
+    "en": "Suggest it to your friend.",
+    "ja": "友だちにすすめます。",
+    "ms": "Cadangkan kepada kawan anda."
+   }
+  }
+ ],
+ "culture": {
+  "en": "Streets in Japan often have no names; people give directions by station exits, convenience stores and traffic lights. The first floor, {1階|いっかい}, is the one at street level.",
+  "ja": "日本の道には名前がないことが多く、駅の出口、コンビニ、信号を目印にして教えます。1階は地面と同じ高さの階です。",
+  "ms": "Jalan di Jepun sering tidak bernama; orang memberi arah berdasarkan pintu keluar stesen, kedai serbaneka dan lampu isyarat. {1階|いっかい} ialah tingkat yang separas dengan jalan."
+ }
+}

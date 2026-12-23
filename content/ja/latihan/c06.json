@@ -1,0 +1,996 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c06",
+ "chapter": 6,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "⚖️",
+ "title": {
+  "text": "{電車|でんしゃ}の ほうが {速|はや}いです。",
+  "meaning": {
+   "en": "より, ほう, どちら, いちばん and saying what you think",
+   "ja": "「より」「ほう」「どちら」「いちばん」と自分の考え",
+   "ms": "より, ほう, どちら, いちばん dan menyatakan pendapat"
+  }
+ },
+ "slips": {
+  "yori": {
+   "en": "より follows the loser of the comparison.",
+   "ja": "「より」は負けるほうに付けます。",
+   "ms": "より mengikuti benda yang kalah dalam perbandingan."
+  },
+  "hou": {
+   "en": "の ほうが follows the winner.",
+   "ja": "「のほうが」は勝つほうに付けます。",
+   "ms": "の ほうが mengikuti benda yang menang."
+  },
+  "two": {
+   "en": "With two things, ask どちら.",
+   "ja": "二つのときは「どちら」です。",
+   "ms": "Untuk dua benda, tanya どちら."
+  },
+  "best": {
+   "en": "Out of many, use いちばん.",
+   "ja": "たくさんの中では「いちばん」です。",
+   "ms": "Antara banyak benda, guna いちばん."
+  },
+  "more": {
+   "en": "もっと means “more than now”, with no second thing named.",
+   "ja": "「もっと」は「今より」の意味で、くらべる物を言いません。",
+   "ms": "もっと bermaksud “lebih daripada sekarang”, tanpa menyebut benda kedua."
+  },
+  "among": {
+   "en": "Out of a group takes の {中|なか}で.",
+   "ja": "グループから選ぶときは「の中で」です。",
+   "ms": "Daripada satu kumpulan, guna の {中|なか}で."
+  },
+  "same": {
+   "en": "“The same as” takes と.",
+   "ja": "「〜と同じ」です。",
+   "ms": "“Sama dengan” menggunakan と."
+  },
+  "think": {
+   "en": "What you think takes と before {思|おも}います.",
+   "ja": "考えの内容には「と」を付けます。",
+   "ms": "Isi pendapat diikuti と sebelum {思|おも}います."
+  },
+  "howabout": {
+   "en": "To ask for an opinion or make a suggestion, どう.",
+   "ja": "意見を聞いたり、すすめたりするときは「どう」です。",
+   "ms": "Untuk bertanya pendapat atau mencadangkan sesuatu, guna どう."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "バスより {速|はや}いです。{電車|でんしゃ}の ほうが {速|はや}いです。",
+   "about": {
+    "en": "Which one wins?",
+    "ja": "どちらが上ですか",
+    "ms": "Yang mana lebih?"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{電車|でんしゃ}は バスより {速|はや}いです ＝ バスより {電車|でんしゃ}の ほうが {速|はや}いです",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The word for “fast” does not change. より and ほう do all the work.",
+     "ja": "「速い」の形は変わりません。「より」と「ほう」で表します。",
+     "ms": "Perkataan “laju” tidak berubah. より dan ほう yang menunjukkan perbandingan."
+    },
+    {
+     "en": "In Malay daripada stands before the loser; より stands after it.",
+     "ja": "マレー語の daripada は前、「より」は後ろです。",
+     "ms": "Daripada diletakkan sebelum benda yang kalah; より selepasnya."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{電車|でんしゃ}‿は バス‿",
+      "より",
+      " {速|はや}い‿です。"
+     ],
+     "meaning": {
+      "en": "The train is faster than the bus.",
+      "ja": "電車のほうが時間がかかりません",
+      "ms": "Kereta api lebih laju daripada bas."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "まで",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿は {電車|でんしゃ}‿",
+      "より",
+      " {安|やす}い‿です。"
+     ],
+     "meaning": {
+      "en": "The bus is cheaper than the train.",
+      "ja": "バスのほうがお金がかかりません",
+      "ms": "Bas lebih murah daripada kereta api."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "まで",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿の ",
+      "ほう‿",
+      "が {安|やす}い‿です。"
+     ],
+     "meaning": {
+      "en": "The bus is the cheaper one.",
+      "ja": "二つの乗り物から、値段で決めます",
+      "ms": "Bas yang lebih murah."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "いちばん",
+       "hou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{飛行機|ひこうき}‿の ",
+      "ほう‿",
+      "が {高|たか}い‿です。"
+     ],
+     "meaning": {
+      "en": "The plane is the dearer one.",
+      "ja": "お金がたくさんかかるのは空の乗り物です",
+      "ms": "Kapal terbang yang lebih mahal."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "もっと",
+       "hou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大阪|おおさか}‿は {京都|きょうと}‿",
+      "より",
+      " {大|おお}きい‿です。"
+     ],
+     "meaning": {
+      "en": "Osaka is bigger than Kyoto.",
+      "ja": "京都のほうが小さいです",
+      "ms": "Osaka lebih besar daripada Kyoto."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "と",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{京都|きょうと}‿の ",
+      "ほう‿",
+      "が {静|しず}か‿です。"
+     ],
+     "meaning": {
+      "en": "Kyoto is the quieter one.",
+      "ja": "二つの町から、音がない所を選びます",
+      "ms": "Kyoto yang lebih tenang."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "どちら",
+       "hou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {部屋|へや}‿は その {部屋|へや}‿",
+      "より",
+      " {小|ちい}さい‿です。"
+     ],
+     "meaning": {
+      "en": "This room is smaller than that one.",
+      "ja": "せまいほうの部屋にいます",
+      "ms": "Bilik ini lebih kecil daripada bilik itu."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "まで",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{漢字|かんじ}‿の ",
+      "ほう‿",
+      "が {難|むずか}しい‿です。"
+     ],
+     "meaning": {
+      "en": "Kanji are the harder ones.",
+      "ja": "二つの字から、大変なほうを言います",
+      "ms": "Kanji yang lebih susah."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "いちばん",
+       "hou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{札幌|さっぽろ}‿は {東京|とうきょう}‿",
+      "より",
+      " {寒|さむ}い‿です。"
+     ],
+     "meaning": {
+      "en": "Sapporo is colder than Tokyo.",
+      "ja": "東京のほうが暖かいです",
+      "ms": "Sapporo lebih sejuk daripada Tokyo."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "と",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿は お{茶|ちゃ}‿の ",
+      "ほう‿",
+      "が {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like tea better.",
+      "ja": "二つの飲み物から選びます",
+      "ms": "Saya lebih suka teh."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "もっと",
+       "hou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は {月曜日|げつようび}‿",
+      "より",
+      " {忙|いそが}しい‿です。"
+     ],
+     "meaning": {
+      "en": "Today is busier than Monday.",
+      "ja": "月曜日はもう少しひまです",
+      "ms": "Hari ini lebih sibuk daripada hari Isnin."
+     },
+     "wrong": [
+      [
+       "から",
+       "yori"
+      ],
+      [
+       "に",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{車|くるま}‿の ",
+      "ほう‿",
+      "が {便利|べんり}‿です。"
+     ],
+     "meaning": {
+      "en": "A car is the handier one.",
+      "ja": "バスは少ないです",
+      "ms": "Kereta yang lebih mudah."
+     },
+     "wrong": [
+      [
+       "より",
+       "hou"
+      ],
+      [
+       "どちら",
+       "hou"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "どちらが いちばん…",
+   "about": {
+    "en": "どちら, いちばん, もっと, の {中|なか}で",
+    "ja": "選ぶことば",
+    "ms": "Perkataan untuk memilih"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "AとBと、どちらが いいですか ・ この {中|なか}で いちばん {安|やす}いです ・ もっと {大|おお}きい かばん",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Two things: どちら. Three or more: どれ, with いちばん.",
+     "ja": "二つは「どちら」、三つ以上は「どれがいちばん」です。",
+     "ms": "Dua benda: どちら. Tiga atau lebih: どれ dengan いちばん."
+    },
+    {
+     "en": "もっと goes before the word and names no second thing.",
+     "ja": "「もっと」は言葉の前に置き、くらべる物を言いません。",
+     "ms": "もっと diletakkan sebelum perkataan dan tidak menyebut benda kedua."
+    }
+   ],
+   "decoys": [
+    "より",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{肉|にく}‿と {魚|さかな}‿と、",
+      "どちら‿",
+      "が {好|す}き‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which do you like better, meat or fish?",
+      "ja": "二つの食べ物から選んでもらいます",
+      "ms": "Yang mana anda lebih suka, daging atau ikan?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "two"
+      ],
+      [
+       "いつ",
+       "two"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {中|なか}‿で、これ‿が ",
+      "いちばん",
+      " {安|やす}い‿です。"
+     ],
+     "meaning": {
+      "en": "This is the cheapest of these.",
+      "ja": "全部の値段をくらべました",
+      "ms": "Ini yang paling murah antara semua ini."
+     },
+     "wrong": [
+      [
+       "もっと",
+       "best"
+      ],
+      [
+       "より",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "もっと",
+      " {大|おお}きい {部屋|へや}‿を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "A bigger room, please.",
+      "ja": "今の部屋はせまいです",
+      "ms": "Tolong beri bilik yang lebih besar."
+     },
+     "wrong": [
+      [
+       "いちばん",
+       "more"
+      ],
+      [
+       "より",
+       "more"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿の {町|まち}‿の ",
+      "{中|なか}‿で",
+      "、どこ‿が {好|す}き‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which town in Japan do you like?",
+      "ja": "たくさんの町から選んでもらいます",
+      "ms": "Antara bandar di Jepun, yang mana anda suka?"
+     },
+     "wrong": [
+      [
+       "より",
+       "among"
+      ],
+      [
+       "ほう‿が",
+       "among"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿と {明日|あした}‿と、",
+      "どちら‿",
+      "が ひま‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which day are you free, today or tomorrow?",
+      "ja": "二つの日から決めてもらいます",
+      "ms": "Bila anda lapang, hari ini atau esok?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "two"
+      ],
+      [
+       "{何時|なんじ}",
+       "two"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{飛行機|ひこうき}‿が ",
+      "いちばん",
+      " {速|はや}い‿です。"
+     ],
+     "meaning": {
+      "en": "The plane is the fastest.",
+      "ja": "全部の乗り物をくらべます",
+      "ms": "Kapal terbang yang paling laju."
+     },
+     "wrong": [
+      [
+       "もっと",
+       "best"
+      ],
+      [
+       "より",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "もっと",
+      " {簡単|かんたん}‿な {本|ほん}‿を ください。"
+     ],
+     "meaning": {
+      "en": "An easier book, please.",
+      "ja": "今の本は難しいです",
+      "ms": "Tolong beri buku yang lebih mudah."
+     },
+     "wrong": [
+      [
+       "いちばん",
+       "more"
+      ],
+      [
+       "より",
+       "more"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿の ",
+      "{中|なか}‿で",
+      "、{母|はは}‿が いちばん {忙|いそが}しい‿です。"
+     ],
+     "meaning": {
+      "en": "My mother is the busiest in the family.",
+      "ja": "うちの人をくらべます",
+      "ms": "Ibu saya paling sibuk dalam keluarga."
+     },
+     "wrong": [
+      [
+       "より",
+       "among"
+      ],
+      [
+       "ほう‿が",
+       "among"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿と タクシー‿と、",
+      "どちら‿",
+      "が {高|たか}い‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which is dearer, the bus or a taxi?",
+      "ja": "二つの乗り物の値段を聞きます",
+      "ms": "Yang mana lebih mahal, bas atau teksi?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "two"
+      ],
+      [
+       "いつ",
+       "two"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {店|みせ}‿の ラーメン‿が ",
+      "いちばん",
+      " おいしい‿です。"
+     ],
+     "meaning": {
+      "en": "The ramen here is the best.",
+      "ja": "町の店を全部くらべました",
+      "ms": "Ramen kedai ini paling sedap."
+     },
+     "wrong": [
+      [
+       "もっと",
+       "best"
+      ],
+      [
+       "より",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "もっと",
+      " {軽|かる}い かばん‿が いい‿です。"
+     ],
+     "meaning": {
+      "en": "I'd like a lighter bag.",
+      "ja": "今のかばんは重いです",
+      "ms": "Saya mahu beg yang lebih ringan."
+     },
+     "wrong": [
+      [
+       "いちばん",
+       "more"
+      ],
+      [
+       "より",
+       "more"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{果物|くだもの}‿の ",
+      "{中|なか}‿で",
+      "、{何|なに}‿が {好|す}き‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which fruit do you like?",
+      "ja": "甘い食べ物の好みを聞きます",
+      "ms": "Antara buah-buahan, apa yang anda suka?"
+     },
+     "wrong": [
+      [
+       "より",
+       "among"
+      ],
+      [
+       "ほう‿が",
+       "among"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{同|おな}じです。いいと {思|おも}います。",
+   "about": {
+    "en": "と {同|おな}じ, と {思|おも}います, どうですか",
+    "ja": "考えを言う",
+    "ms": "Menyatakan pendapat"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{木村|きむら}さんと {同|おな}じです ・ いいと {思|おも}います ・ どうですか ・ わたしも そう {思|おも}います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The plain word goes before と: いいと {思|おも}います, not いいですと.",
+     "ja": "「と」の前は「です」なしで言います：いいと思います。",
+     "ms": "Perkataan biasa sebelum と: いいと {思|おも}います, bukan いいですと."
+    },
+    {
+     "en": "To agree, say わたしも そう {思|おも}います.",
+     "ja": "賛成するときは「わたしもそう思います」です。",
+     "ms": "Untuk bersetuju, sebut わたしも そう {思|おも}います."
+    }
+   ],
+   "decoys": [
+    "より",
+    "が"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{電車|でんしゃ}‿の ほう‿が いい‿",
+      "と",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I think the train is better.",
+      "ja": "乗り物について考えを言います",
+      "ms": "Saya rasa kereta api lebih baik."
+     },
+     "wrong": [
+      [
+       "を",
+       "think"
+      ],
+      [
+       "が",
+       "think"
+      ]
+     ],
+     "ask": "どちら‿が いい‿ですか。"
+    },
+    {
+     "gap": [
+      "わたし‿の {仕事|しごと}‿は {田中|たなか}さん‿",
+      "と",
+      " {同|おな}じ‿です。"
+     ],
+     "meaning": {
+      "en": "My job is the same as Tanaka-san's.",
+      "ja": "二人とも同じ仕事です",
+      "ms": "Kerja saya sama dengan Tanaka-san."
+     },
+     "wrong": [
+      [
+       "より",
+       "same"
+      ],
+      [
+       "から",
+       "same"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿も ",
+      "そう",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I think so too.",
+      "ja": "相手の考えに賛成します",
+      "ms": "Saya pun rasa begitu."
+     },
+     "wrong": [
+      [
+       "どう",
+       "howabout"
+      ],
+      [
+       "もっと",
+       "think"
+      ]
+     ],
+     "ask": "この {店|みせ}‿が いちばん いい‿ですね。"
+    },
+    {
+     "gap": [
+      "この {部屋|へや}‿は ",
+      "どう‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How about this room?",
+      "ja": "部屋を一つすすめます",
+      "ms": "Bagaimana dengan bilik ini?"
+     },
+     "wrong": [
+      [
+       "いつ",
+       "howabout"
+      ],
+      [
+       "だれ",
+       "howabout"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿は {面白|おもしろ}い‿",
+      "と",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I think Japanese is interesting.",
+      "ja": "勉強について考えを言います",
+      "ms": "Saya rasa bahasa Jepun menarik."
+     },
+     "wrong": [
+      [
+       "を",
+       "think"
+      ],
+      [
+       "に",
+       "think"
+      ]
+     ],
+     "ask": "{日本|にほん}{語|ご}‿は どう‿ですか。"
+    },
+    {
+     "gap": [
+      "この かばん‿は メイさん‿の かばん‿",
+      "と",
+      " {同|おな}じ‿です。"
+     ],
+     "meaning": {
+      "en": "This bag is the same as Mei-san's.",
+      "ja": "二つのかばんはちがいません",
+      "ms": "Beg ini sama dengan beg Mei-san."
+     },
+     "wrong": [
+      [
+       "より",
+       "same"
+      ],
+      [
+       "に",
+       "same"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "どう",
+      " {思|おも}います‿か。"
+     ],
+     "meaning": {
+      "en": "What do you think?",
+      "ja": "相手の考えを聞きます",
+      "ms": "Apa pendapat anda?"
+     },
+     "wrong": [
+      [
+       "そう",
+       "howabout"
+      ],
+      [
+       "だれ",
+       "howabout"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {町|まち}‿は {少|すこ}し {寒|さむ}い‿",
+      "と",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I think this town is a little cold.",
+      "ja": "天気について考えを言います",
+      "ms": "Saya rasa bandar ini agak sejuk."
+     },
+     "wrong": [
+      [
+       "を",
+       "think"
+      ],
+      [
+       "が",
+       "think"
+      ]
+     ],
+     "ask": "この {町|まち}‿は どう‿ですか。"
+    },
+    {
+     "gap": [
+      "{土曜日|どようび}‿は ",
+      "どう‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How about Saturday?",
+      "ja": "会う日をすすめます",
+      "ms": "Bagaimana kalau hari Sabtu?"
+     },
+     "wrong": [
+      [
+       "{何|なに}",
+       "howabout"
+      ],
+      [
+       "どこ",
+       "howabout"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{値段|ねだん}‿は その ホテル‿",
+      "と",
+      " {同|おな}じ‿です。"
+     ],
+     "meaning": {
+      "en": "The price is the same as that hotel.",
+      "ja": "二つのホテルのお金はちがいません",
+      "ms": "Harganya sama dengan hotel itu."
+     },
+     "wrong": [
+      [
+       "より",
+       "same"
+      ],
+      [
+       "から",
+       "same"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {店|みせ}‿は {高|たか}くない‿",
+      "と",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I don't think that shop is expensive.",
+      "ja": "値段について考えを言います",
+      "ms": "Saya rasa kedai itu tidak mahal."
+     },
+     "wrong": [
+      [
+       "を",
+       "think"
+      ],
+      [
+       "に",
+       "think"
+      ]
+     ],
+     "ask": "その {店|みせ}‿は {高|たか}い‿ですか。"
+    },
+    {
+     "gap": [
+      "はい、わたし‿も ",
+      "そう",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "Yes, I think so too.",
+      "ja": "二人の考えは同じです",
+      "ms": "Ya, saya pun rasa begitu."
+     },
+     "wrong": [
+      [
+       "もっと",
+       "think"
+      ],
+      [
+       "どう",
+       "howabout"
+      ]
+     ],
+     "ask": "ペナン‿の ほう‿が {暑|あつ}い‿ですね。"
+    },
+    {
+     "gap": [
+      "どちら‿も おいしい‿",
+      "と",
+      " {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I think both are good.",
+      "ja": "二つの料理をほめます",
+      "ms": "Saya rasa kedua-duanya sedap."
+     },
+     "wrong": [
+      [
+       "が",
+       "think"
+      ],
+      [
+       "を",
+       "think"
+      ]
+     ],
+     "ask": "どちら‿が おいしい‿ですか。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1256 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c04",
+  "chapter": 4,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{今|いま}、{何時|なんじ}‿ですか",
+    "ja": "時間とわたしの一日",
+    "ms": "Masa dan hari saya"
+  },
+  "can": {
+    "en": "Tell the time and the day of the week, talk about your daily routine, and find a time when you are both free.",
+    "ja": "時間と曜日を言い、毎日することを話し、二人ともひまな時間を見つけることができます。",
+    "ms": "Menyebut waktu dan hari, bercakap tentang rutin harian, serta mencari masa lapang bersama."
+  },
+  "cards": [
+    {
+      "id": "ja-c04-001",
+      "text": "{今|いま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "now",
+        "ja": "この時",
+        "ms": "sekarang"
+      }
+    },
+    {
+      "id": "ja-c04-002",
+      "text": "{何時|なんじ}",
+      "pos": "question word",
+      "meaning": {
+        "en": "what time",
+        "ja": "時計の数字を聞くことば",
+        "ms": "pukul berapa"
+      }
+    },
+    {
+      "id": "ja-c04-003",
+      "text": "{時|じ}",
+      "pos": "counter",
+      "meaning": {
+        "en": "o'clock",
+        "ja": "時計の大きい数字に付けます",
+        "ms": "pukul"
+      },
+      "note": {
+        "en": "Three sounds change: {四時|よじ} よじ, {七時|しちじ} しちじ, {九時|くじ} くじ.",
+        "ja": "四時は「よじ」、七時は「しちじ」、九時は「くじ」です。",
+        "ms": "Tiga bunyi berubah: {四時|よじ} よじ, {七時|しちじ} しちじ, {九時|くじ} くじ."
+      }
+    },
+    {
+      "id": "ja-c04-004",
+      "text": "{分|ふん}",
+      "pos": "counter",
+      "meaning": {
+        "en": "minute",
+        "ja": "一時間を六十に分けた一つ",
+        "ms": "minit"
+      },
+      "note": {
+        "en": "It is ふん or ぷん: {五分|ごふん} ごふん, {十分|じゅっぷん} じゅっぷん.",
+        "ja": "五分は「ごふん」、十分は「じゅっぷん」です。",
+        "ms": "Sebutannya ふん atau ぷん: {五分|ごふん} ごふん, {十分|じゅっぷん} じゅっぷん."
+      }
+    },
+    {
+      "id": "ja-c04-005",
+      "text": "{半|はん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "half past",
+        "ja": "三十分のこと",
+        "ms": "setengah (pukul … setengah)"
+      },
+      "note": {
+        "en": "It goes after {時|じ}: {七時|しちじ}{半|はん}.",
+        "ja": "「時」のあとに付けます：七時半。",
+        "ms": "Diletakkan selepas {時|じ}: {七時|しちじ}{半|はん}."
+      }
+    },
+    {
+      "id": "ja-c04-006",
+      "text": "ごろ",
+      "pos": "suffix",
+      "meaning": {
+        "en": "about (a time)",
+        "ja": "だいたいその時間",
+        "ms": "lebih kurang (waktu)"
+      }
+    },
+    {
+      "id": "ja-c04-007",
+      "text": "{午前|ごぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a.m., in the morning",
+        "ja": "夜の十二時から昼の十二時まで",
+        "ms": "pagi (sebelum tengah hari)"
+      },
+      "note": {
+        "en": "It goes before the time: {午前|ごぜん}{九時|くじ}.",
+        "ja": "時間の前に付けます：午前九時。",
+        "ms": "Diletakkan sebelum waktu: {午前|ごぜん}{九時|くじ}."
+      },
+      "near": [
+        "{午後|ごご}"
+      ]
+    },
+    {
+      "id": "ja-c04-008",
+      "text": "{午後|ごご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "p.m., afternoon",
+        "ja": "昼の十二時から夜の十二時まで",
+        "ms": "petang (selepas tengah hari)"
+      },
+      "near": [
+        "{午前|ごぜん}"
+      ]
+    },
+    {
+      "id": "ja-c04-009",
+      "text": "{月曜日|げつようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Monday",
+        "ja": "日曜日の次の日",
+        "ms": "Isnin"
+      }
+    },
+    {
+      "id": "ja-c04-010",
+      "text": "{火曜日|かようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Tuesday",
+        "ja": "月曜日の次の日",
+        "ms": "Selasa"
+      }
+    },
+    {
+      "id": "ja-c04-011",
+      "text": "{水曜日|すいようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Wednesday",
+        "ja": "火曜日の次の日",
+        "ms": "Rabu"
+      }
+    },
+    {
+      "id": "ja-c04-012",
+      "text": "{木曜日|もくようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Thursday",
+        "ja": "水曜日の次の日",
+        "ms": "Khamis"
+      }
+    },
+    {
+      "id": "ja-c04-013",
+      "text": "{金曜日|きんようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Friday",
+        "ja": "木曜日の次の日",
+        "ms": "Jumaat"
+      }
+    },
+    {
+      "id": "ja-c04-014",
+      "text": "{土曜日|どようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Saturday",
+        "ja": "金曜日の次の日",
+        "ms": "Sabtu"
+      }
+    },
+    {
+      "id": "ja-c04-015",
+      "text": "{日曜日|にちようび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Sunday",
+        "ja": "土曜日の次の日",
+        "ms": "Ahad"
+      }
+    },
+    {
+      "id": "ja-c04-016",
+      "text": "{何曜日|なんようび}",
+      "pos": "question word",
+      "meaning": {
+        "en": "what day (of the week)",
+        "ja": "月曜日か火曜日かなどを聞くことば",
+        "ms": "hari apa"
+      }
+    },
+    {
+      "id": "ja-c04-017",
+      "text": "{毎日|まいにち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "every day",
+        "ja": "どの日も全部",
+        "ms": "setiap hari"
+      },
+      "note": {
+        "en": "No に after it: {毎日|まいにち} {働|はたら}きます.",
+        "ja": "「に」は付けません：毎日働きます。",
+        "ms": "Tanpa に: {毎日|まいにち} {働|はたら}きます."
+      }
+    },
+    {
+      "id": "ja-c04-018",
+      "text": "{週末|しゅうまつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weekend",
+        "ja": "土曜日と日曜日",
+        "ms": "hujung minggu"
+      }
+    },
+    {
+      "id": "ja-c04-019",
+      "text": "いつ",
+      "pos": "question word",
+      "meaning": {
+        "en": "when",
+        "ja": "時を聞くことば",
+        "ms": "bila"
+      }
+    },
+    {
+      "id": "ja-c04-020",
+      "text": "まで",
+      "pos": "particle",
+      "meaning": {
+        "en": "until, to",
+        "ja": "終わりの時や場所を示します",
+        "ms": "hingga, sampai"
+      }
+    },
+    {
+      "id": "ja-c04-021",
+      "text": "へ",
+      "pos": "particle",
+      "meaning": {
+        "en": "to (a place)",
+        "ja": "行く所を示します",
+        "ms": "ke"
+      },
+      "note": {
+        "en": "Written へ, said “e”. に works here too.",
+        "ja": "「へ」と書いて「え」と読みます。「に」も使えます。",
+        "ms": "Ditulis へ, disebut “e”. に juga boleh digunakan."
+      }
+    },
+    {
+      "id": "ja-c04-022",
+      "text": "{起|お}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get up",
+        "ja": "朝、ベッドを出ること",
+        "ms": "bangun tidur"
+      },
+      "forms": [
+        "{起|お}きて"
+      ],
+      "near": [
+        "{寝|ね}ます"
+      ]
+    },
+    {
+      "id": "ja-c04-023",
+      "text": "{寝|ね}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go to bed, sleep",
+        "ja": "夜、ベッドに入ること",
+        "ms": "tidur"
+      },
+      "forms": [
+        "{寝|ね}て"
+      ],
+      "near": [
+        "{起|お}きます"
+      ]
+    },
+    {
+      "id": "ja-c04-024",
+      "text": "{食|た}べます",
+      "pos": "verb",
+      "meaning": {
+        "en": "eat",
+        "ja": "口に食べ物を入れること",
+        "ms": "makan"
+      },
+      "forms": [
+        "{食|た}べて"
+      ]
+    },
+    {
+      "id": "ja-c04-025",
+      "text": "{飲|の}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "drink",
+        "ja": "水やお茶を口に入れること",
+        "ms": "minum"
+      },
+      "forms": [
+        "{飲|の}んで"
+      ]
+    },
+    {
+      "id": "ja-c04-026",
+      "text": "{行|い}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go",
+        "ja": "ここからほかの所へ動くこと",
+        "ms": "pergi"
+      },
+      "forms": [
+        "{行|い}って"
+      ],
+      "near": [
+        "{帰|かえ}ります"
+      ]
+    },
+    {
+      "id": "ja-c04-027",
+      "text": "{帰|かえ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go home, go back",
+        "ja": "自分の家や国にもどること",
+        "ms": "balik, pulang"
+      },
+      "near": [
+        "{行|い}きます"
+      ]
+    },
+    {
+      "id": "ja-c04-028",
+      "text": "{働|はたら}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "work",
+        "ja": "仕事をすること",
+        "ms": "bekerja"
+      }
+    },
+    {
+      "id": "ja-c04-029",
+      "text": "{勉強|べんきょう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "study",
+        "ja": "本を読んだりして習うこと",
+        "ms": "belajar"
+      }
+    },
+    {
+      "id": "ja-c04-030",
+      "text": "{見|み}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "watch, look at",
+        "ja": "目を使うこと",
+        "ms": "tengok, menonton"
+      },
+      "forms": [
+        "{見|み}て"
+      ]
+    },
+    {
+      "id": "ja-c04-031",
+      "text": "{聞|き}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "listen to",
+        "ja": "耳を使うこと",
+        "ms": "dengar"
+      },
+      "forms": [
+        "{聞|き}いて"
+      ]
+    },
+    {
+      "id": "ja-c04-032",
+      "text": "{読|よ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "read",
+        "ja": "本や紙の字を目で追うこと",
+        "ms": "baca"
+      },
+      "forms": [
+        "{読|よ}んで"
+      ]
+    },
+    {
+      "id": "ja-c04-033",
+      "text": "します",
+      "pos": "verb",
+      "meaning": {
+        "en": "do, play (a sport)",
+        "ja": "何かをすること",
+        "ms": "buat, bermain (sukan)"
+      },
+      "forms": [
+        "して"
+      ]
+    },
+    {
+      "id": "ja-c04-034",
+      "text": "{会|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "meet",
+        "ja": "人と顔を合わせること",
+        "ms": "jumpa, bertemu"
+      },
+      "note": {
+        "en": "The person takes と or に.",
+        "ja": "人には「と」か「に」を付けます。",
+        "ms": "Orang yang ditemui diikuti と atau に."
+      }
+    },
+    {
+      "id": "ja-c04-035",
+      "text": "{始|はじ}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "start",
+        "ja": "最初の時になること",
+        "ms": "bermula"
+      },
+      "near": [
+        "{終|お}わります"
+      ]
+    },
+    {
+      "id": "ja-c04-036",
+      "text": "{終|お}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "finish, end",
+        "ja": "さいごの時になること",
+        "ms": "habis, tamat"
+      },
+      "near": [
+        "{始|はじ}まります"
+      ]
+    },
+    {
+      "id": "ja-c04-037",
+      "text": "{朝|あさ}ごはん",
+      "pos": "noun",
+      "meaning": {
+        "en": "breakfast",
+        "ja": "朝に食べる食事",
+        "ms": "sarapan"
+      }
+    },
+    {
+      "id": "ja-c04-038",
+      "text": "{昼|ひる}ごはん",
+      "pos": "noun",
+      "meaning": {
+        "en": "lunch",
+        "ja": "昼に食べる食事",
+        "ms": "makan tengah hari"
+      }
+    },
+    {
+      "id": "ja-c04-039",
+      "text": "{晩|ばん}ごはん",
+      "pos": "noun",
+      "meaning": {
+        "en": "dinner",
+        "ja": "夜に食べる食事",
+        "ms": "makan malam"
+      }
+    },
+    {
+      "id": "ja-c04-040",
+      "text": "テレビ",
+      "pos": "noun",
+      "meaning": {
+        "en": "TV",
+        "ja": "ニュースやドラマを見る物",
+        "ms": "TV"
+      }
+    },
+    {
+      "id": "ja-c04-041",
+      "text": "シャワー",
+      "pos": "noun",
+      "meaning": {
+        "en": "shower",
+        "ja": "お湯で体を洗うこと",
+        "ms": "pancuran mandi"
+      }
+    },
+    {
+      "id": "ja-c04-042",
+      "text": "{浴|あ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (a shower)",
+        "ja": "お湯や水を体にかけること",
+        "ms": "mandi (dengan pancuran)"
+      }
+    },
+    {
+      "id": "ja-c04-043",
+      "text": "うち",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) home",
+        "ja": "自分が住んでいる所",
+        "ms": "rumah (saya)"
+      }
+    },
+    {
+      "id": "ja-c04-044",
+      "text": "{会議|かいぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "meeting",
+        "ja": "会社でみんなで話すこと",
+        "ms": "mesyuarat"
+      }
+    },
+    {
+      "id": "ja-c04-045",
+      "text": "{授業|じゅぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "class, lesson",
+        "ja": "先生が教える時間",
+        "ms": "kelas"
+      }
+    },
+    {
+      "id": "ja-c04-046",
+      "text": "{休|やす}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "day off, break",
+        "ja": "仕事や学校がない時",
+        "ms": "cuti, rehat"
+      }
+    },
+    {
+      "id": "ja-c04-047",
+      "text": "ひま",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "free (not busy)",
+        "ja": "することがないようす",
+        "ms": "lapang (tidak sibuk)"
+      }
+    },
+    {
+      "id": "ja-c04-048",
+      "text": "いっしょに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "together",
+        "ja": "ほかの人と同じ時に",
+        "ms": "bersama-sama"
+      }
+    },
+    {
+      "id": "ja-c04-049",
+      "text": "いつも",
+      "pos": "adverb",
+      "meaning": {
+        "en": "always",
+        "ja": "どんなときも",
+        "ms": "selalu"
+      }
+    },
+    {
+      "id": "ja-c04-050",
+      "text": "たいてい",
+      "pos": "adverb",
+      "meaning": {
+        "en": "usually",
+        "ja": "ほとんどいつも",
+        "ms": "biasanya"
+      }
+    },
+    {
+      "id": "ja-c04-051",
+      "text": "ときどき",
+      "pos": "adverb",
+      "meaning": {
+        "en": "sometimes",
+        "ja": "いつもではないが、ある",
+        "ms": "kadang-kadang"
+      }
+    },
+    {
+      "id": "ja-c04-052",
+      "text": "それから",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "and then, after that",
+        "ja": "次にすることを言うときのことば",
+        "ms": "selepas itu"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c04-f01",
+      "pattern": "{今|いま}、{何時|なんじ}ですか。___{時|じ}です。",
+      "sentences": [
+        {
+          "text": "{今|いま}、{何時|なんじ}‿ですか。{3時|さんじ}‿です。",
+          "meaning": {
+            "en": "What time is it now? It's three o'clock.",
+            "ja": "時計を見て、答えます（3）",
+            "ms": "Sekarang pukul berapa? Pukul tiga."
+          }
+        },
+        {
+          "text": "{今|いま}、{7時|しちじ}{半|はん}‿です。",
+          "meaning": {
+            "en": "It's half past seven now.",
+            "ja": "時計は7と6をさしています",
+            "ms": "Sekarang pukul tujuh setengah."
+          }
+        },
+        {
+          "text": "{午前|ごぜん}{9時|くじ}{15分|じゅうごふん}‿です。",
+          "meaning": {
+            "en": "It's 9:15 a.m.",
+            "ja": "仕事が始まるころの時間です",
+            "ms": "Pukul 9:15 pagi."
+          }
+        },
+        {
+          "text": "マレーシア‿は {今|いま}、{午後|ごご}{4時|よじ}‿です。",
+          "meaning": {
+            "en": "It's 4 p.m. now in Malaysia.",
+            "ja": "日本と時間がちがいます",
+            "ms": "Sekarang pukul 4 petang di Malaysia."
+          }
+        },
+        {
+          "text": "すみません、{会議|かいぎ}‿は {何時|なんじ}‿ですか。",
+          "meaning": {
+            "en": "Excuse me, what time is the meeting?",
+            "ja": "会社でみんなで話す時間を聞きます",
+            "ms": "Maaf, mesyuarat pukul berapa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f02",
+      "pattern": "___{時|じ}に ___ます。",
+      "sentences": [
+        {
+          "text": "{毎日|まいにち} {6時|ろくじ}‿に {起|お}きます。",
+          "meaning": {
+            "en": "I get up at six every day.",
+            "ja": "朝、ベッドを出る時間を言います",
+            "ms": "Saya bangun pukul enam setiap hari."
+          }
+        },
+        {
+          "text": "{11時|じゅういちじ}ごろ‿に {寝|ね}ます。",
+          "meaning": {
+            "en": "I go to bed at about eleven.",
+            "ja": "夜、ベッドに入る時間を言います",
+            "ms": "Saya tidur lebih kurang pukul sebelas."
+          }
+        },
+        {
+          "text": "{授業|じゅぎょう}‿は {10時|じゅうじ}‿に {始|はじ}まります。",
+          "meaning": {
+            "en": "The class starts at ten.",
+            "ja": "先生が教える時間の最初を言います",
+            "ms": "Kelas bermula pukul sepuluh."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿は {何時|なんじ}‿に {終|お}わります‿か。",
+          "meaning": {
+            "en": "What time does the meeting finish?",
+            "ja": "会社の話のさいごの時間を聞きます",
+            "ms": "Mesyuarat habis pukul berapa?"
+          }
+        },
+        {
+          "text": "{12時|じゅうにじ}{半|はん}‿に {昼|ひる}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "I have lunch at half past twelve.",
+            "ja": "昼の食事の時間を言います",
+            "ms": "Saya makan tengah hari pukul 12:30."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f03",
+      "pattern": "___から ___まで",
+      "sentences": [
+        {
+          "text": "{9時|くじ}‿から {5時|ごじ}‿まで {働|はたら}きます。",
+          "meaning": {
+            "en": "I work from nine to five.",
+            "ja": "仕事の始まりと終わりの時間を言います",
+            "ms": "Saya bekerja dari pukul 9 hingga 5."
+          }
+        },
+        {
+          "text": "{月曜日|げつようび}‿から {金曜日|きんようび}‿まで {働|はたら}きます。",
+          "meaning": {
+            "en": "I work from Monday to Friday.",
+            "ja": "仕事がある曜日を言います",
+            "ms": "Saya bekerja dari Isnin hingga Jumaat."
+          }
+        },
+        {
+          "text": "{銀行|ぎんこう}‿は {何時|なんじ}‿までですか。",
+          "meaning": {
+            "en": "Until what time is the bank open?",
+            "ja": "お金を預ける所が終わる時間を聞きます",
+            "ms": "Bank buka hingga pukul berapa?"
+          }
+        },
+        {
+          "text": "{休|やす}み‿は {土曜日|どようび}‿から {火曜日|かようび}‿までです。",
+          "meaning": {
+            "en": "My days off are from Saturday to Tuesday.",
+            "ja": "仕事がない曜日を言います",
+            "ms": "Cuti saya dari Sabtu hingga Selasa."
+          }
+        },
+        {
+          "text": "{7時|しちじ}‿から {9時|くじ}‿まで {日本|にほん}{語|ご}‿を {勉強|べんきょう}します。",
+          "meaning": {
+            "en": "I study Japanese from seven to nine.",
+            "ja": "夜、二時間習います",
+            "ms": "Saya belajar bahasa Jepun dari pukul 7 hingga 9."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f04",
+      "pattern": "___へ {行|い}きます。/ うちへ {帰|かえ}ります。",
+      "sentences": [
+        {
+          "text": "{8時|はちじ}‿に {会社|かいしゃ}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I go to the office at eight.",
+            "ja": "朝、仕事の場所に向かいます",
+            "ms": "Saya pergi ke pejabat pukul lapan."
+          }
+        },
+        {
+          "text": "{6時|ろくじ}{半|はん}‿に うち‿へ {帰|かえ}ります。",
+          "meaning": {
+            "en": "I go home at half past six.",
+            "ja": "夕方、仕事のあとの動きを言います",
+            "ms": "Saya balik ke rumah pukul 6:30."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿に どこ‿へ {行|い}きます‿か。",
+          "meaning": {
+            "en": "Where do you go on Sundays?",
+            "ja": "休みの日に行く場所を聞きます",
+            "ms": "Pada hari Ahad anda pergi ke mana?"
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿に {学校|がっこう}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I go to school on Saturdays.",
+            "ja": "週末に勉強しに行きます",
+            "ms": "Saya pergi ke sekolah pada hari Sabtu."
+          }
+        },
+        {
+          "text": "{来週|らいしゅう} {日本|にほん}‿へ {帰|かえ}ります。",
+          "meaning": {
+            "en": "I'm going back to Japan next week.",
+            "ja": "自分の国にもどります",
+            "ms": "Minggu depan saya balik ke Jepun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f05",
+      "pattern": "___ません。",
+      "sentences": [
+        {
+          "text": "{日曜日|にちようび}‿は {働|はたら}きません。",
+          "meaning": {
+            "en": "I don't work on Sundays.",
+            "ja": "仕事がない曜日について言います",
+            "ms": "Saya tidak bekerja pada hari Ahad."
+          }
+        },
+        {
+          "text": "わたし‿は コーヒー‿を {飲|の}みません。",
+          "meaning": {
+            "en": "I don't drink coffee.",
+            "ja": "黒くて苦い飲み物はきらいです",
+            "ms": "Saya tidak minum kopi."
+          }
+        },
+        {
+          "text": "{朝|あさ}ごはん‿を {食|た}べません‿か。",
+          "meaning": {
+            "en": "Don't you eat breakfast?",
+            "ja": "朝、何も食べない人に聞きます",
+            "ms": "Anda tidak makan sarapan?"
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {会社|かいしゃ}‿へ {行|い}きません。{休|やす}み‿です。",
+          "meaning": {
+            "en": "I'm not going to the office today. It's my day off.",
+            "ja": "今日は仕事がありません",
+            "ms": "Hari ini saya tidak pergi ke pejabat. Saya cuti."
+          }
+        },
+        {
+          "text": "テレビ‿は {見|み}ません。{本|ほん}‿を {読|よ}みます。",
+          "meaning": {
+            "en": "I don't watch TV. I read books.",
+            "ja": "夜、うちですることを言います",
+            "ms": "Saya tidak menonton TV. Saya membaca buku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f06",
+      "pattern": "{土曜日|どようび}、ひまですか。",
+      "sentences": [
+        {
+          "text": "{土曜日|どようび}、ひま‿ですか。",
+          "meaning": {
+            "en": "Are you free on Saturday?",
+            "ja": "週末の予定を聞きます",
+            "ms": "Adakah anda lapang pada hari Sabtu?"
+          }
+        },
+        {
+          "text": "はい、{午後|ごご}‿は ひま‿です。",
+          "meaning": {
+            "en": "Yes, I'm free in the afternoon.",
+            "ja": "昼からなら時間があると答えます",
+            "ms": "Ya, saya lapang pada waktu petang."
+          }
+        },
+        {
+          "text": "すみません、{金曜日|きんようび}‿は {会議|かいぎ}‿です。",
+          "meaning": {
+            "en": "Sorry, I have a meeting on Friday.",
+            "ja": "さそわれて、時間がないと答えます",
+            "ms": "Maaf, hari Jumaat saya ada mesyuarat."
+          }
+        },
+        {
+          "text": "じゃあ、{2時|にじ}‿に {会|あ}います。",
+          "meaning": {
+            "en": "Well then, let's meet at two.",
+            "ja": "会う時間を決めます",
+            "ms": "Kalau begitu, kita jumpa pukul dua."
+          }
+        },
+        {
+          "text": "いっしょに {昼|ひる}ごはん‿を {食|た}べません‿か。",
+          "meaning": {
+            "en": "Would you like to have lunch together?",
+            "ja": "昼の食事にさそいます",
+            "ms": "Mahu makan tengah hari bersama-sama?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f07",
+      "pattern": "いつ・{何曜日|なんようび} → {休|やす}みは いつですか。",
+      "sentences": [
+        {
+          "text": "{休|やす}み‿は いつ‿ですか。",
+          "meaning": {
+            "en": "When is your day off?",
+            "ja": "仕事がない日を聞きます",
+            "ms": "Bilakah cuti anda?"
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {何曜日|なんようび}‿ですか。{水曜日|すいようび}‿です。",
+          "meaning": {
+            "en": "What day is it today? It's Wednesday.",
+            "ja": "曜日を聞いて、答えます",
+            "ms": "Hari ini hari apa? Hari Rabu."
+          }
+        },
+        {
+          "text": "{授業|じゅぎょう}‿は {何曜日|なんようび}‿ですか。",
+          "meaning": {
+            "en": "What day is the class?",
+            "ja": "先生が教える曜日を聞きます",
+            "ms": "Kelas pada hari apa?"
+          }
+        },
+        {
+          "text": "いつ {日本|にほん}‿へ {行|い}きます‿か。",
+          "meaning": {
+            "en": "When are you going to Japan?",
+            "ja": "友だちの旅行の時を聞きます",
+            "ms": "Bilakah anda pergi ke Jepun?"
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿は {木曜日|もくようび}‿の {午後|ごご}‿です。",
+          "meaning": {
+            "en": "The meeting is on Thursday afternoon.",
+            "ja": "会社の話の曜日と時間を言います",
+            "ms": "Mesyuarat pada petang Khamis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c04-f08",
+      "pattern": "いつも・たいてい・ときどき・それから",
+      "sentences": [
+        {
+          "text": "いつも {7時|しちじ}‿に シャワー‿を {浴|あ}びます。",
+          "meaning": {
+            "en": "I always shower at seven.",
+            "ja": "毎日同じ時間に体を洗います",
+            "ms": "Saya selalu mandi pukul tujuh."
+          }
+        },
+        {
+          "text": "たいてい うち‿で {晩|ばん}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "I usually have dinner at home.",
+            "ja": "夜の食事の場所を言います",
+            "ms": "Biasanya saya makan malam di rumah."
+          }
+        },
+        {
+          "text": "{週末|しゅうまつ}‿は ときどき {映画|えいが}‿を {見|み}ます。",
+          "meaning": {
+            "en": "At weekends I sometimes watch films.",
+            "ja": "土曜日や日曜日にすることを言います",
+            "ms": "Pada hujung minggu, kadang-kadang saya menonton filem."
+          }
+        },
+        {
+          "text": "{6時|ろくじ}‿に {起|お}きます。それから {朝|あさ}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "I get up at six. Then I have breakfast.",
+            "ja": "朝することを順番に言います",
+            "ms": "Saya bangun pukul enam. Selepas itu saya bersarapan."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿と バドミントン‿を します。それから お{茶|ちゃ}‿を {飲|の}みます。",
+          "meaning": {
+            "en": "I play badminton with friends. Then we drink tea.",
+            "ja": "スポーツのあとにすることを言います",
+            "ms": "Saya bermain badminton dengan kawan. Selepas itu kami minum teh."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Finding a time for lunch",
+      "ja": "昼ごはんの約束をする",
+      "ms": "Mencari masa untuk makan tengah hari"
+    },
+    "lines": [
+      {
+        "id": "ja-c04-s01",
+        "speaker": "メイ",
+        "text": "{木村|きむら}さん、{日曜日|にちようび}‿は {何|なに}‿を します‿か。",
+        "meaning": {
+          "en": "Kimura-san, what do you do on Sundays?",
+          "ms": "Kimura-san, apa yang anda buat pada hari Ahad?"
+        }
+      },
+      {
+        "id": "ja-c04-s02",
+        "speaker": "{木村|きむら}",
+        "text": "たいてい うち‿で {本|ほん}‿を {読|よ}みます。メイさん‿は？",
+        "meaning": {
+          "en": "I usually read at home. And you, Mei-san?",
+          "ms": "Biasanya saya membaca di rumah. Mei-san pula?"
+        },
+        "wrong": [
+          {
+            "text": "{日曜日|にちようび}‿じゃありません。{月曜日|げつようび}‿です。",
+            "why": {
+              "en": "She did not ask what day it is.",
+              "ja": "今日の曜日を聞かれたのではありません。",
+              "ms": "Dia tidak bertanya hari ini hari apa."
+            }
+          },
+          {
+            "text": "たいてい {9時|くじ}{半|はん}‿です。メイさん‿は？",
+            "why": {
+              "en": "That is a time, not something you do.",
+              "ja": "時間を言っています。することを聞かれています。",
+              "ms": "Itu waktu, bukan sesuatu yang dibuat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s03",
+        "speaker": "メイ",
+        "text": "わたし‿は {友|とも}だち‿と バドミントン‿を します。{午前|ごぜん}{8時|はちじ}‿から {10時|じゅうじ}‿までです。",
+        "meaning": {
+          "en": "I play badminton with friends, from 8 to 10 in the morning.",
+          "ms": "Saya bermain badminton dengan kawan, dari pukul 8 hingga 10 pagi."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿は {友|とも}だち‿を バドミントン‿に {住|す}んでいます。",
+            "why": {
+              "en": "That says you live in badminton.",
+              "ja": "「バドミントンに家がある」という意味になります。",
+              "ms": "Itu bermaksud anda tinggal di dalam badminton."
+            }
+          },
+          {
+            "text": "わたし‿は {日曜日|にちようび}‿から {来|き}ました。",
+            "why": {
+              "en": "から {来|き}ました tells where you are from, not what you do.",
+              "ja": "「から来ました」は出身を言います。することではありません。",
+              "ms": "から {来|き}ました menyebut tempat asal, bukan aktiviti."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s04",
+        "speaker": "{木村|きむら}",
+        "text": "そうです‿か。いいえ、わたし‿は スポーツ‿を しません。{土曜日|どようび}、ひま‿ですか。",
+        "meaning": {
+          "en": "I see. I don't do any sport. Are you free on Saturday?",
+          "ms": "Begitu. Saya tidak bersukan. Adakah anda lapang pada hari Sabtu?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。{土曜日|どようび}‿は いくら‿ですか。",
+            "why": {
+              "en": "いくら asks for a price.",
+              "ja": "「いくら」は値段を聞くことばです。",
+              "ms": "いくら bertanya harga."
+            }
+          },
+          {
+            "text": "そうです‿か。{土曜日|どようび}‿は だれ‿ですか。",
+            "why": {
+              "en": "だれ asks about a person.",
+              "ja": "「だれ」は人を聞くことばです。",
+              "ms": "だれ bertanya tentang orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s05",
+        "speaker": "メイ",
+        "text": "{土曜日|どようび}‿は {仕事|しごと}‿です。{1時|いちじ}‿に {終|お}わります。それから ひま‿です。",
+        "meaning": {
+          "en": "I work on Saturday. I finish at one. After that I'm free.",
+          "ms": "Hari Sabtu saya bekerja. Habis pukul satu. Selepas itu saya lapang."
+        },
+        "wrong": [
+          {
+            "text": "{土曜日|どようび}‿は {仕事|しごと}‿です。{1時|いちじ}‿に {始|はじ}まります。それから ひま‿です。",
+            "why": {
+              "en": "If work starts at one, she is not free after that.",
+              "ja": "1時に始まるなら、そのあとはひまではありません。",
+              "ms": "Jika kerja bermula pukul satu, dia tidak lapang selepas itu."
+            }
+          },
+          {
+            "text": "{土曜日|どようび}‿は {9時|くじ}‿に {寝|ね}ます。はい、ひま‿です。",
+            "why": {
+              "en": "Going to bed at nine does not say when she is free.",
+              "ja": "寝る時間は、いつひまかの答えになりません。",
+              "ms": "Waktu tidur tidak menjawab bila dia lapang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s06",
+        "speaker": "{木村|きむら}",
+        "text": "じゃあ、いっしょに {昼|ひる}ごはん‿を {食|た}べません‿か。",
+        "meaning": {
+          "en": "Then would you like to have lunch together?",
+          "ms": "Kalau begitu, mahu makan tengah hari bersama-sama?"
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、いっしょに {昼|ひる}ごはん‿を {食|た}べません。",
+            "why": {
+              "en": "Without か it means “we do not eat lunch together”.",
+              "ja": "「か」がないと「食べない」という意味になります。",
+              "ms": "Tanpa か, maksudnya “kita tidak makan bersama”."
+            }
+          },
+          {
+            "text": "じゃあ、いっしょに うち‿へ {起|お}きます。",
+            "why": {
+              "en": "へ goes with {行|い}きます or {帰|かえ}ります, not {起|お}きます.",
+              "ja": "「へ」は「行きます」「帰ります」と使います。",
+              "ms": "へ digunakan dengan {行|い}きます atau {帰|かえ}ります, bukan {起|お}きます."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s07",
+        "speaker": "メイ",
+        "text": "はい、お{願|ねが}いします。{何時|なんじ}‿に {会|あ}います‿か。",
+        "meaning": {
+          "en": "Yes, please. What time shall we meet?",
+          "ms": "Ya, boleh. Pukul berapa kita jumpa?"
+        },
+        "wrong": [
+          {
+            "text": "いいえ、{食|た}べます。{何時|なんじ}‿ですか。",
+            "why": {
+              "en": "No and “I eat” do not go together.",
+              "ja": "「いいえ」と「食べます」は合いません。",
+              "ms": "“Tidak” dan “saya makan” tidak sepadan."
+            }
+          },
+          {
+            "text": "はい、お{願|ねが}いします。{何歳|なんさい}‿に {会|あ}います‿か。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age. For a time, use {何時|なんじ}.",
+              "ja": "「何歳」は年齢です。時間は「何時」です。",
+              "ms": "{何歳|なんさい} bertanya umur. Untuk waktu, guna {何時|なんじ}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c04-s08",
+        "speaker": "{木村|きむら}",
+        "text": "じゃあ、{1時|いちじ}{半|はん}‿に メイさん‿の {会社|かいしゃ}‿へ {行|い}きます。",
+        "meaning": {
+          "en": "Then I'll come to your office at half past one.",
+          "ms": "Kalau begitu, pukul 1:30 saya pergi ke pejabat anda."
+        },
+        "wrong": [
+          {
+            "text": "{12時|じゅうにじ}‿に {会社|かいしゃ}‿へ {行|い}きます。",
+            "why": {
+              "en": "At twelve she is still working.",
+              "ja": "12時はまだ仕事中です。",
+              "ms": "Pada pukul 12 dia masih bekerja."
+            }
+          },
+          {
+            "text": "{1時|いちじ}{半|はん}‿に うち‿へ {帰|かえ}ります。",
+            "why": {
+              "en": "Then you would not meet her.",
+              "ja": "うちに帰ると、会えません。",
+              "ms": "Kalau begitu, anda tidak akan bertemu dia."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c04-001",
+      "ja-c04-002",
+      "ja-c04-003",
+      "ja-c04-004",
+      "ja-c04-005",
+      "ja-c04-007",
+      "ja-c04-008",
+      "ja-c04-009",
+      "ja-c04-013",
+      "ja-c04-014",
+      "ja-c04-015",
+      "ja-c04-016",
+      "ja-c04-017",
+      "ja-c04-019",
+      "ja-c04-020",
+      "ja-c04-021",
+      "ja-c04-022",
+      "ja-c04-023",
+      "ja-c04-024",
+      "ja-c04-025",
+      "ja-c04-026",
+      "ja-c04-027",
+      "ja-c04-028",
+      "ja-c04-029",
+      "ja-c04-030",
+      "ja-c04-032",
+      "ja-c04-033",
+      "ja-c04-035",
+      "ja-c04-036",
+      "ja-c04-038",
+      "ja-c04-043",
+      "ja-c04-044",
+      "ja-c04-046",
+      "ja-c04-047",
+      "ja-c04-048",
+      "ja-c04-049",
+      "ja-c04-051",
+      "ja-c04-052"
+    ],
+    "patterns": [
+      "ja-c04-f01",
+      "ja-c04-f02",
+      "ja-c04-f03",
+      "ja-c04-f04",
+      "ja-c04-f05",
+      "ja-c04-f06"
+    ]
+  }
+}

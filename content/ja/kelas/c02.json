@@ -1,0 +1,1317 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c02",
+  "chapter": 2,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "お{国|くに}‿は どこ‿ですか",
+    "ja": "自分の国、仕事、好きなこと",
+    "ms": "Tentang saya"
+  },
+  "can": {
+    "en": "Say who you are, where you come from, what you do and what you like, and ask others the same.",
+    "ja": "自分の名前、国、仕事、好きなことを言い、相手にも聞くことができます。",
+    "ms": "Menyebut nama, negara asal, pekerjaan dan minat, serta bertanya hal yang sama kepada orang lain."
+  },
+  "cards": [
+    {
+      "id": "ja-c02-001",
+      "text": "わたし",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "I, me",
+        "ja": "自分のこと",
+        "ms": "saya"
+      },
+      "note": {
+        "en": "Leave it out when it is clear who you mean. For “you”, use the person's name with さん, not a word for “you”.",
+        "ja": "だれのことかわかるときは言いません。相手のことは名前と「さん」で言います。",
+        "ms": "Tinggalkan jika sudah jelas. Untuk “anda”, gunakan nama orang itu dengan さん."
+      }
+    },
+    {
+      "id": "ja-c02-002",
+      "text": "{名前|なまえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "name",
+        "ja": "人や物を呼ぶことば",
+        "ms": "nama"
+      },
+      "note": {
+        "en": "For another person's name, add お: お{名前|なまえ}.",
+        "ja": "相手の名前は「お名前」と言います。",
+        "ms": "Untuk nama orang lain, tambah お: お{名前|なまえ}."
+      }
+    },
+    {
+      "id": "ja-c02-003",
+      "text": "お{名前|なまえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "your name (polite)",
+        "ja": "相手の名前のていねいな言い方",
+        "ms": "nama anda (sopan)"
+      },
+      "near": [
+        "{名前|なまえ}"
+      ]
+    },
+    {
+      "id": "ja-c02-004",
+      "text": "{何|なに}",
+      "pos": "question word",
+      "meaning": {
+        "en": "what",
+        "ja": "物や事を聞くことば",
+        "ms": "apa"
+      },
+      "note": {
+        "en": "Read なに before を and が, but なん before です: {何|なん}ですか.",
+        "ja": "「を」「が」の前は「なに」、「です」の前は「なん」と読みます：何ですか。",
+        "ms": "Dibaca なに sebelum を dan が, tetapi なん sebelum です: {何|なん}ですか."
+      },
+      "forms": [
+        "{何|なん}"
+      ]
+    },
+    {
+      "id": "ja-c02-005",
+      "text": "だれ",
+      "pos": "question word",
+      "meaning": {
+        "en": "who",
+        "ja": "人を聞くことば",
+        "ms": "siapa"
+      }
+    },
+    {
+      "id": "ja-c02-006",
+      "text": "どこ",
+      "pos": "question word",
+      "meaning": {
+        "en": "where",
+        "ja": "場所を聞くことば",
+        "ms": "di mana"
+      }
+    },
+    {
+      "id": "ja-c02-007",
+      "text": "の",
+      "pos": "particle",
+      "meaning": {
+        "en": "'s, of (links two nouns)",
+        "ja": "名前と名前をつなぎます",
+        "ms": "punya, milik (menghubungkan dua kata nama)"
+      },
+      "note": {
+        "en": "The owner comes first: {田中|たなか}さんの {会社|かいしゃ}. Malay puts the owner last.",
+        "ja": "持っている人が先です：田中さんの会社。",
+        "ms": "Pemilik disebut dahulu: {田中|たなか}さんの {会社|かいしゃ} (syarikat Tanaka-san)."
+      }
+    },
+    {
+      "id": "ja-c02-008",
+      "text": "も",
+      "pos": "particle",
+      "meaning": {
+        "en": "too, also",
+        "ja": "「同じです」の意味をつけます",
+        "ms": "juga, pun"
+      },
+      "note": {
+        "en": "It takes the place of は: わたしも {学生|がくせい}です.",
+        "ja": "「は」の代わりに使います：わたしも学生です。",
+        "ms": "Menggantikan は: わたしも {学生|がくせい}です."
+      }
+    },
+    {
+      "id": "ja-c02-009",
+      "text": "が",
+      "pos": "particle",
+      "meaning": {
+        "en": "(marks what you like, or who does it)",
+        "ja": "「好き」の前などに使います",
+        "ms": "(menandakan apa yang disukai, atau siapa yang membuatnya)"
+      }
+    },
+    {
+      "id": "ja-c02-010",
+      "text": "で",
+      "pos": "particle",
+      "meaning": {
+        "en": "at, in (where you do something)",
+        "ja": "何かをする場所を示します",
+        "ms": "di (tempat melakukan sesuatu)"
+      },
+      "near": [
+        "に"
+      ]
+    },
+    {
+      "id": "ja-c02-011",
+      "text": "に",
+      "pos": "particle",
+      "meaning": {
+        "en": "in (where you live)",
+        "ja": "住んでいる場所を示します",
+        "ms": "di (tempat tinggal)"
+      },
+      "note": {
+        "en": "{住|す}んでいます takes に; {働|はたら}いています takes で.",
+        "ja": "「住んでいます」は「に」、「働いています」は「で」です。",
+        "ms": "{住|す}んでいます menggunakan に; {働|はたら}いています menggunakan で."
+      },
+      "near": [
+        "で"
+      ]
+    },
+    {
+      "id": "ja-c02-012",
+      "text": "を",
+      "pos": "particle",
+      "meaning": {
+        "en": "(marks what you speak, eat, buy …)",
+        "ja": "話すことばや買う物などに付けます",
+        "ms": "(menandakan apa yang dituturkan, dimakan, dibeli …)"
+      },
+      "note": {
+        "en": "Written を, said “o”.",
+        "ja": "「を」と書いて「お」と読みます。",
+        "ms": "Ditulis を, disebut “o”."
+      }
+    },
+    {
+      "id": "ja-c02-013",
+      "text": "から",
+      "pos": "particle",
+      "meaning": {
+        "en": "from",
+        "ja": "始まりの場所を示します",
+        "ms": "dari"
+      }
+    },
+    {
+      "id": "ja-c02-014",
+      "text": "と",
+      "pos": "particle",
+      "meaning": {
+        "en": "and (between two things)",
+        "ja": "二つの名前をつなぎます",
+        "ms": "dan (antara dua benda)"
+      },
+      "note": {
+        "en": "It joins nouns only, not sentences.",
+        "ja": "名前と名前だけをつなぎます。",
+        "ms": "Hanya menyambung kata nama, bukan ayat."
+      }
+    },
+    {
+      "id": "ja-c02-015",
+      "text": "じゃありません",
+      "pos": "copula",
+      "meaning": {
+        "en": "am not, is not, are not",
+        "ja": "「です」の反対",
+        "ms": "bukan"
+      }
+    },
+    {
+      "id": "ja-c02-016",
+      "text": "{来|き}ました",
+      "pos": "phrase",
+      "meaning": {
+        "en": "came (I'm from …)",
+        "ja": "国や町を言うときに使います",
+        "ms": "datang (saya dari …)"
+      },
+      "note": {
+        "en": "Use it here as a set phrase for where you are from.",
+        "ja": "出身を言う決まった言い方として覚えます。",
+        "ms": "Hafal sebagai ungkapan untuk menyebut tempat asal."
+      }
+    },
+    {
+      "id": "ja-c02-017",
+      "text": "{住|す}んでいます",
+      "pos": "phrase",
+      "meaning": {
+        "en": "live",
+        "ja": "そこに家があります",
+        "ms": "tinggal"
+      }
+    },
+    {
+      "id": "ja-c02-018",
+      "text": "{働|はたら}いています",
+      "pos": "phrase",
+      "meaning": {
+        "en": "work (at a place)",
+        "ja": "そこで仕事をします",
+        "ms": "bekerja (di sesuatu tempat)"
+      }
+    },
+    {
+      "id": "ja-c02-019",
+      "text": "{話|はな}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "speak",
+        "ja": "ことばを使います",
+        "ms": "bercakap"
+      }
+    },
+    {
+      "id": "ja-c02-020",
+      "text": "{好|す}き",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "liked (I like …)",
+        "ja": "「いい」と思う気持ち",
+        "ms": "suka (saya suka …)"
+      },
+      "note": {
+        "en": "What you like takes が, not を.",
+        "ja": "好きなものには「が」を付けます。",
+        "ms": "Benda yang disukai diikuti が, bukan を."
+      }
+    },
+    {
+      "id": "ja-c02-021",
+      "text": "{日本|にほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japan",
+        "ja": "東京や大阪がある国",
+        "ms": "Jepun"
+      }
+    },
+    {
+      "id": "ja-c02-022",
+      "text": "マレーシア",
+      "pos": "noun",
+      "meaning": {
+        "en": "Malaysia",
+        "ja": "クアラルンプールやペナンがある国",
+        "ms": "Malaysia"
+      }
+    },
+    {
+      "id": "ja-c02-023",
+      "text": "{国|くに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "country",
+        "ja": "日本やマレーシアなど",
+        "ms": "negara"
+      }
+    },
+    {
+      "id": "ja-c02-024",
+      "text": "お{国|くに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "your country (polite)",
+        "ja": "相手の国のていねいな言い方",
+        "ms": "negara anda (sopan)"
+      },
+      "near": [
+        "{国|くに}"
+      ]
+    },
+    {
+      "id": "ja-c02-025",
+      "text": "{人|じん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(person of a country)",
+        "ja": "国の名前のあとに付けます",
+        "ms": "(orang sesebuah negara)"
+      },
+      "note": {
+        "en": "Country + {人|ひと}: マレーシア{人|じん}.",
+        "ja": "国の名前のあとに付けます：マレーシア人。",
+        "ms": "Negara + {人|ひと}: マレーシア{人|じん}."
+      }
+    },
+    {
+      "id": "ja-c02-026",
+      "text": "{語|ご}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(language of a country)",
+        "ja": "ことばの名前を作ります",
+        "ms": "(bahasa sesebuah negara)"
+      },
+      "note": {
+        "en": "{日本|にほん}{語|ご}, マレー{語|ご}. English is {英語|えいご}.",
+        "ja": "日本語、マレー語。English は「英語」です。",
+        "ms": "{日本|にほん}{語|ご}, マレー{語|ご}. Bahasa Inggeris ialah {英語|えいご}."
+      }
+    },
+    {
+      "id": "ja-c02-027",
+      "text": "{英語|えいご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "English",
+        "ja": "イギリスやアメリカのことば",
+        "ms": "bahasa Inggeris"
+      }
+    },
+    {
+      "id": "ja-c02-028",
+      "text": "マレー{語|ご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Malay",
+        "ja": "マレーシアのことば",
+        "ms": "bahasa Melayu"
+      }
+    },
+    {
+      "id": "ja-c02-029",
+      "text": "{中国語|ちゅうごくご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Chinese",
+        "ja": "中国のことば",
+        "ms": "bahasa Cina"
+      }
+    },
+    {
+      "id": "ja-c02-030",
+      "text": "{仕事|しごと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "job, work",
+        "ja": "お金をもらって毎日すること",
+        "ms": "kerja, pekerjaan"
+      }
+    },
+    {
+      "id": "ja-c02-031",
+      "text": "お{仕事|しごと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "your job (polite)",
+        "ja": "相手の仕事のていねいな言い方",
+        "ms": "pekerjaan anda (sopan)"
+      },
+      "near": [
+        "{仕事|しごと}"
+      ]
+    },
+    {
+      "id": "ja-c02-032",
+      "text": "{学生|がくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "student",
+        "ja": "学校や大学で勉強する人",
+        "ms": "pelajar"
+      }
+    },
+    {
+      "id": "ja-c02-033",
+      "text": "{会社員|かいしゃいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "office worker",
+        "ja": "会社で働く人",
+        "ms": "pekerja syarikat"
+      }
+    },
+    {
+      "id": "ja-c02-034",
+      "text": "エンジニア",
+      "pos": "noun",
+      "meaning": {
+        "en": "engineer",
+        "ja": "機械やコンピューターを作る仕事の人",
+        "ms": "jurutera"
+      }
+    },
+    {
+      "id": "ja-c02-035",
+      "text": "{看護師|かんごし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nurse",
+        "ja": "病院で病気の人を助ける人",
+        "ms": "jururawat"
+      }
+    },
+    {
+      "id": "ja-c02-036",
+      "text": "{会社|かいしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "company",
+        "ja": "仕事をする所",
+        "ms": "syarikat"
+      }
+    },
+    {
+      "id": "ja-c02-037",
+      "text": "{銀行|ぎんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bank",
+        "ja": "お金を預ける所",
+        "ms": "bank"
+      }
+    },
+    {
+      "id": "ja-c02-038",
+      "text": "{病院|びょういん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hospital",
+        "ja": "病気のときに行く所",
+        "ms": "hospital"
+      }
+    },
+    {
+      "id": "ja-c02-039",
+      "text": "{学校|がっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school",
+        "ja": "先生と学生がいる所",
+        "ms": "sekolah"
+      }
+    },
+    {
+      "id": "ja-c02-040",
+      "text": "{大学|だいがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "university",
+        "ja": "高校のあとに行く学校",
+        "ms": "universiti"
+      }
+    },
+    {
+      "id": "ja-c02-041",
+      "text": "{友|とも}だち",
+      "pos": "noun",
+      "meaning": {
+        "en": "friend",
+        "ja": "仲がいい人",
+        "ms": "kawan"
+      }
+    },
+    {
+      "id": "ja-c02-042",
+      "text": "{同僚|どうりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "colleague",
+        "ja": "同じ会社で働く人",
+        "ms": "rakan sekerja"
+      }
+    },
+    {
+      "id": "ja-c02-043",
+      "text": "{家族|かぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "family",
+        "ja": "父、母、子どもなど",
+        "ms": "keluarga"
+      }
+    },
+    {
+      "id": "ja-c02-044",
+      "text": "こちら",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "this person (polite)",
+        "ja": "近くにいる人を紹介することば",
+        "ms": "orang ini (sopan)"
+      },
+      "note": {
+        "en": "To introduce someone. For things, これ.",
+        "ja": "人を紹介するときに使います。物は「これ」です。",
+        "ms": "Untuk memperkenalkan orang. Untuk benda, これ."
+      }
+    },
+    {
+      "id": "ja-c02-045",
+      "text": "これ",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "this (thing near me)",
+        "ja": "自分の近くにある物",
+        "ms": "ini (benda dekat saya)"
+      }
+    },
+    {
+      "id": "ja-c02-046",
+      "text": "{趣味|しゅみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hobby",
+        "ja": "休みの日に楽しむこと",
+        "ms": "hobi"
+      }
+    },
+    {
+      "id": "ja-c02-047",
+      "text": "{音楽|おんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "music",
+        "ja": "歌やピアノなど",
+        "ms": "muzik"
+      }
+    },
+    {
+      "id": "ja-c02-048",
+      "text": "{映画|えいが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "film",
+        "ja": "大きいスクリーンで見る物語",
+        "ms": "filem"
+      }
+    },
+    {
+      "id": "ja-c02-049",
+      "text": "{料理|りょうり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cooking, food",
+        "ja": "食べ物を作ること",
+        "ms": "masakan, memasak"
+      }
+    },
+    {
+      "id": "ja-c02-050",
+      "text": "{読書|どくしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reading",
+        "ja": "本を読むこと",
+        "ms": "membaca"
+      }
+    },
+    {
+      "id": "ja-c02-051",
+      "text": "スポーツ",
+      "pos": "noun",
+      "meaning": {
+        "en": "sport",
+        "ja": "サッカーやテニスなど",
+        "ms": "sukan"
+      }
+    },
+    {
+      "id": "ja-c02-052",
+      "text": "バドミントン",
+      "pos": "noun",
+      "meaning": {
+        "en": "badminton",
+        "ja": "羽根を打つスポーツ",
+        "ms": "badminton"
+      }
+    },
+    {
+      "id": "ja-c02-053",
+      "text": "コーヒー",
+      "pos": "noun",
+      "meaning": {
+        "en": "coffee",
+        "ja": "黒くて苦い飲み物",
+        "ms": "kopi"
+      }
+    },
+    {
+      "id": "ja-c02-054",
+      "text": "お{茶|ちゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "green tea, tea",
+        "ja": "日本でよく飲む飲み物",
+        "ms": "teh hijau, teh"
+      }
+    },
+    {
+      "id": "ja-c02-055",
+      "text": "{少|すこ}し",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a little",
+        "ja": "ちょっとだけ",
+        "ms": "sedikit"
+      }
+    },
+    {
+      "id": "ja-c02-056",
+      "text": "とても",
+      "pos": "adverb",
+      "meaning": {
+        "en": "very (much)",
+        "ja": "「少し」の反対",
+        "ms": "sangat"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c02-f01",
+      "pattern": "わたしは ___です。",
+      "sentences": [
+        {
+          "text": "わたし‿は {学生|がくせい}‿です。",
+          "meaning": {
+            "en": "I'm a student.",
+            "ja": "自分の仕事や立場を言います（学校で勉強しています）",
+            "ms": "Saya pelajar."
+          }
+        },
+        {
+          "text": "わたし‿は マレーシア{人|じん}‿です。",
+          "meaning": {
+            "en": "I'm Malaysian.",
+            "ja": "自分の国の人だと言います（マレーシア）",
+            "ms": "Saya orang Malaysia."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿は エンジニア‿です。",
+          "meaning": {
+            "en": "Tanaka-san is an engineer.",
+            "ja": "田中さんの仕事を言います",
+            "ms": "Tanaka-san seorang jurutera."
+          }
+        },
+        {
+          "text": "こちら‿は {同僚|どうりょう}‿の アイナさん‿です。",
+          "meaning": {
+            "en": "This is my colleague Aina.",
+            "ja": "会社の人をほかの人に紹介します",
+            "ms": "Ini rakan sekerja saya, Aina-san."
+          }
+        },
+        {
+          "text": "わたし‿も {会社員|かいしゃいん}‿です。",
+          "meaning": {
+            "en": "I'm an office worker too.",
+            "ja": "相手と同じ仕事だと言います",
+            "ms": "Saya juga pekerja syarikat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f02",
+      "pattern": "___から {来|き}ました。",
+      "sentences": [
+        {
+          "text": "{日本|にほん}‿から {来|き}ました。",
+          "meaning": {
+            "en": "I'm from Japan.",
+            "ja": "自分の国を言います（日本）",
+            "ms": "Saya dari Jepun."
+          }
+        },
+        {
+          "text": "ペナン‿から {来|き}ました。",
+          "meaning": {
+            "en": "I'm from Penang.",
+            "ja": "自分の町を言います（ペナン）",
+            "ms": "Saya dari Pulau Pinang."
+          }
+        },
+        {
+          "text": "お{国|くに}‿は どこ‿ですか。マレーシア‿です。",
+          "meaning": {
+            "en": "Which country are you from? Malaysia.",
+            "ja": "国を聞いて、答えます",
+            "ms": "Anda berasal dari negara mana? Malaysia."
+          }
+        },
+        {
+          "text": "リーさん‿は どこ‿から {来|き}ました‿か。",
+          "meaning": {
+            "en": "Where is Lee-san from?",
+            "ja": "リーさんの国や町を聞きます",
+            "ms": "Lee-san berasal dari mana?"
+          }
+        },
+        {
+          "text": "わたし‿も {大阪|おおさか}‿から {来|き}ました。",
+          "meaning": {
+            "en": "I'm from Osaka too.",
+            "ja": "相手と同じ町から来たと言います",
+            "ms": "Saya juga dari Osaka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f03",
+      "pattern": "お{仕事|しごと}は {何|なん}ですか。",
+      "sentences": [
+        {
+          "text": "お{仕事|しごと}‿は {何|なん}‿ですか。{看護師|かんごし}‿です。",
+          "meaning": {
+            "en": "What do you do? I'm a nurse.",
+            "ja": "仕事を聞いて、病院の仕事だと答えます",
+            "ms": "Apakah pekerjaan anda? Jururawat."
+          }
+        },
+        {
+          "text": "お{名前|なまえ}‿は {何|なん}‿ですか。",
+          "meaning": {
+            "en": "What's your name?",
+            "ja": "はじめての人の名前を聞きます",
+            "ms": "Siapakah nama anda?"
+          }
+        },
+        {
+          "text": "{趣味|しゅみ}‿は {何|なん}‿ですか。{映画|えいが}‿です。",
+          "meaning": {
+            "en": "What's your hobby? Films.",
+            "ja": "休みの日に楽しむことを聞いて、答えます",
+            "ms": "Apakah hobi anda? Filem."
+          }
+        },
+        {
+          "text": "これ‿は {何|なん}‿ですか。お{茶|ちゃ}‿です。",
+          "meaning": {
+            "en": "What's this? It's green tea.",
+            "ja": "近くにある飲み物について聞きます",
+            "ms": "Apakah ini? Teh hijau."
+          }
+        },
+        {
+          "text": "こちら‿は だれ‿ですか。{友|とも}だち‿の メイさん‿です。",
+          "meaning": {
+            "en": "Who is this? My friend Mei.",
+            "ja": "知らない人について聞きます",
+            "ms": "Siapakah ini? Kawan saya, Mei-san."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f04",
+      "pattern": "___で {働|はたら}いています。/ ___に {住|す}んでいます。",
+      "sentences": [
+        {
+          "text": "{銀行|ぎんこう}‿で {働|はたら}いています。",
+          "meaning": {
+            "en": "I work at a bank.",
+            "ja": "仕事の場所を言います（お金を預ける所）",
+            "ms": "Saya bekerja di bank."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {会社|かいしゃ}‿で {働|はたら}いています。",
+          "meaning": {
+            "en": "I work at a Japanese company.",
+            "ja": "日本の会社が仕事の場所です",
+            "ms": "Saya bekerja di syarikat Jepun."
+          }
+        },
+        {
+          "text": "クアラルンプール‿に {住|す}んでいます。",
+          "meaning": {
+            "en": "I live in Kuala Lumpur.",
+            "ja": "家がある町を言います",
+            "ms": "Saya tinggal di Kuala Lumpur."
+          }
+        },
+        {
+          "text": "どこ‿に {住|す}んでいます‿か。",
+          "meaning": {
+            "en": "Where do you live?",
+            "ja": "相手の家がある町を聞きます",
+            "ms": "Anda tinggal di mana?"
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿は {福岡|ふくおか}‿に {住|す}んでいます。",
+          "meaning": {
+            "en": "My family lives in Fukuoka.",
+            "ja": "家族の家がある町を言います",
+            "ms": "Keluarga saya tinggal di Fukuoka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f05",
+      "pattern": "___が {好|す}きです。",
+      "sentences": [
+        {
+          "text": "コーヒー‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "I like coffee.",
+            "ja": "好きな飲み物を言います",
+            "ms": "Saya suka kopi."
+          }
+        },
+        {
+          "text": "わたし‿は {音楽|おんがく}‿が とても {好|す}き‿です。",
+          "meaning": {
+            "en": "I like music very much.",
+            "ja": "歌やピアノがとてもいいと思います",
+            "ms": "Saya sangat suka muzik."
+          }
+        },
+        {
+          "text": "バドミントン‿が {好|す}き‿ですか。",
+          "meaning": {
+            "en": "Do you like badminton?",
+            "ja": "羽根を打つスポーツが好きか聞きます",
+            "ms": "Adakah anda suka badminton?"
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {料理|りょうり}‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "I like Japanese food.",
+            "ja": "日本の食べ物がいいと思います",
+            "ms": "Saya suka masakan Jepun."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿も {映画|えいが}‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "My friend likes films too.",
+            "ja": "友だちも同じものが好きです",
+            "ms": "Kawan saya juga suka filem."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f06",
+      "pattern": "___じゃありません。",
+      "sentences": [
+        {
+          "text": "わたし‿は {先生|せんせい}‿じゃありません。{学生|がくせい}‿です。",
+          "meaning": {
+            "en": "I'm not a teacher. I'm a student.",
+            "ja": "「先生ですか」と聞かれて、ちがうと答えます",
+            "ms": "Saya bukan guru. Saya pelajar."
+          }
+        },
+        {
+          "text": "{日本|にほん}{人|じん}‿じゃありません。マレーシア{人|じん}‿です。",
+          "meaning": {
+            "en": "I'm not Japanese. I'm Malaysian.",
+            "ja": "国をまちがえられて、正しく答えます",
+            "ms": "Saya bukan orang Jepun. Saya orang Malaysia."
+          }
+        },
+        {
+          "text": "これ‿は コーヒー‿じゃありません。",
+          "meaning": {
+            "en": "This isn't coffee.",
+            "ja": "ちがう飲み物だと言います",
+            "ms": "Ini bukan kopi."
+          }
+        },
+        {
+          "text": "ラジさん‿は {会社員|かいしゃいん}‿じゃありません。",
+          "meaning": {
+            "en": "Raj-san isn't an office worker.",
+            "ja": "ラジさんの仕事はちがうと言います",
+            "ms": "Raj-san bukan pekerja syarikat."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿の {会社|かいしゃ}‿じゃありません。",
+          "meaning": {
+            "en": "It isn't Kimura-san's company.",
+            "ja": "だれの会社かをまちがえた人に言います",
+            "ms": "Itu bukan syarikat Kimura-san."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f07",
+      "pattern": "___の ___",
+      "sentences": [
+        {
+          "text": "わたし‿の {趣味|しゅみ}‿は {読書|どくしょ}‿です。",
+          "meaning": {
+            "en": "My hobby is reading.",
+            "ja": "本を読むのが楽しみです",
+            "ms": "Hobi saya membaca."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿の {会社|かいしゃ}‿は {大阪|おおさか}‿です。",
+          "meaning": {
+            "en": "Tanaka-san's company is in Osaka.",
+            "ja": "田中さんの仕事の場所を言います",
+            "ms": "Syarikat Tanaka-san di Osaka."
+          }
+        },
+        {
+          "text": "これ‿は だれ‿の コーヒー‿ですか。",
+          "meaning": {
+            "en": "Whose coffee is this?",
+            "ja": "飲み物の持ち主をさがします",
+            "ms": "Kopi siapakah ini?"
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿の {先生|せんせい}‿は {鈴木|すずき}さん‿です。",
+          "meaning": {
+            "en": "The Japanese teacher is Suzuki-san.",
+            "ja": "日本語を教える人を言います",
+            "ms": "Guru bahasa Jepun ialah Suzuki-san."
+          }
+        },
+        {
+          "text": "わたし‿の {家族|かぞく}‿は {東京|とうきょう}‿です。",
+          "meaning": {
+            "en": "My family is in Tokyo.",
+            "ja": "家族がいる町を言います",
+            "ms": "Keluarga saya di Tokyo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c02-f08",
+      "pattern": "___を {話|はな}します → {日本|にほん}{語|ご}を {少|すこ}し {話|はな}します。",
+      "sentences": [
+        {
+          "text": "{英語|えいご}‿と マレー{語|ご}‿を {話|はな}します。",
+          "meaning": {
+            "en": "I speak English and Malay.",
+            "ja": "使うことばを二つ言います",
+            "ms": "Saya bercakap bahasa Inggeris dan bahasa Melayu."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿を {少|すこ}し {話|はな}します。",
+          "meaning": {
+            "en": "I speak a little Japanese.",
+            "ja": "日本のことばがちょっとだけできます",
+            "ms": "Saya bercakap bahasa Jepun sedikit."
+          }
+        },
+        {
+          "text": "リーさん‿も {中国語|ちゅうごくご}‿を {話|はな}します。",
+          "meaning": {
+            "en": "Lee-san speaks Chinese too.",
+            "ja": "リーさんもできることばを言います",
+            "ms": "Lee-san juga bercakap bahasa Cina."
+          }
+        },
+        {
+          "text": "すみません、{英語|えいご}‿を {話|はな}します‿か。",
+          "meaning": {
+            "en": "Excuse me, do you speak English?",
+            "ja": "知らない人に、使えることばを聞きます",
+            "ms": "Maaf, adakah anda bercakap bahasa Inggeris?"
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿と {日本|にほん}{語|ご}‿を {話|はな}します。",
+          "meaning": {
+            "en": "I speak Japanese with my family.",
+            "ja": "家族と使うことばを言います",
+            "ms": "Saya bercakap bahasa Jepun dengan keluarga."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Meeting people at a welcome dinner",
+      "ja": "歓迎会で知り合う",
+      "ms": "Berkenalan pada majlis makan malam alu-aluan"
+    },
+    "lines": [
+      {
+        "id": "ja-c02-s01",
+        "speaker": "{佐藤|さとう}",
+        "text": "こんばんは。はじめまして。{佐藤|さとう}‿です。お{名前|なまえ}‿は？",
+        "meaning": {
+          "en": "Good evening. Nice to meet you. I'm Sato. What's your name?",
+          "ms": "Selamat malam. Selamat berkenalan. Saya Sato. Nama anda?"
+        }
+      },
+      {
+        "id": "ja-c02-s02",
+        "speaker": "アイナ",
+        "text": "はじめまして。アイナ‿です。よろしくお{願|ねが}いします。",
+        "meaning": {
+          "en": "Nice to meet you. I'm Aina. I look forward to working with you.",
+          "ms": "Selamat berkenalan. Saya Aina. Harap dapat bekerjasama."
+        },
+        "wrong": [
+          {
+            "text": "はい、{元気|げんき}‿です。{佐藤|さとう}さん‿は？",
+            "why": {
+              "en": "He asked for her name, not how she is.",
+              "ja": "名前を聞かれました。調子を聞かれたのではありません。",
+              "ms": "Dia bertanya nama, bukan khabar."
+            }
+          },
+          {
+            "text": "はじめまして。アイナさん‿です。",
+            "why": {
+              "en": "さん is for other people, never for yourself.",
+              "ja": "自分の名前に「さん」は付けません。",
+              "ms": "さん untuk orang lain, bukan diri sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s03",
+        "speaker": "{佐藤|さとう}",
+        "text": "アイナさん、お{国|くに}‿は どこ‿ですか。",
+        "meaning": {
+          "en": "Which country are you from, Aina-san?",
+          "ms": "Aina-san berasal dari negara mana?"
+        },
+        "wrong": [
+          {
+            "text": "アイナさん、お{仕事|しごと}‿は だれ‿ですか。",
+            "why": {
+              "en": "“だれ” asks for a person. For a job, use {何|なに}.",
+              "ja": "「だれ」は人を聞くことばです。仕事は「何」で聞きます。",
+              "ms": "“だれ” bertanya tentang orang. Untuk pekerjaan, guna {何|なに}."
+            }
+          },
+          {
+            "text": "アイナさん、おやすみなさい。",
+            "why": {
+              "en": "“おやすみなさい” ends the talk, and they have only just met.",
+              "ja": "別れるときのことばです。まだ会ったばかりです。",
+              "ms": "Itu ucapan berpisah, sedangkan mereka baru bertemu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s04",
+        "speaker": "アイナ",
+        "text": "マレーシア‿から {来|き}ました。イポー‿です。{佐藤|さとう}さん‿は？",
+        "meaning": {
+          "en": "I'm from Malaysia. Ipoh. And you, Sato-san?",
+          "ms": "Saya dari Malaysia, Ipoh. Sato-san pula?"
+        },
+        "wrong": [
+          {
+            "text": "マレーシア‿が {好|す}き‿です。{佐藤|さとう}さん‿は？",
+            "why": {
+              "en": "“I like Malaysia” does not tell where you are from.",
+              "ja": "「マレーシアが好き」では、出身の答えになりません。",
+              "ms": "“Saya suka Malaysia” tidak menjawab dari mana anda berasal."
+            }
+          },
+          {
+            "text": "マレーシア{語|ご}‿です。{佐藤|さとう}さん‿は？",
+            "why": {
+              "en": "He asked for a country, not a language. The language is マレー{語|ご}.",
+              "ja": "国を聞かれました。ことばの名前は「マレー語」です。",
+              "ms": "Dia bertanya negara, bukan bahasa. Bahasanya ialah マレー{語|ご}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s05",
+        "speaker": "{佐藤|さとう}",
+        "text": "{札幌|さっぽろ}‿です。{銀行|ぎんこう}‿で {働|はたら}いています。アイナさん‿の お{仕事|しごと}‿は？",
+        "meaning": {
+          "en": "Sapporo. I work at a bank. What's your job, Aina-san?",
+          "ms": "Sapporo. Saya bekerja di bank. Pekerjaan Aina-san?"
+        },
+        "wrong": [
+          {
+            "text": "{札幌|さっぽろ}‿です。{銀行|ぎんこう}‿に {住|す}んでいます。",
+            "why": {
+              "en": "That says he lives in the bank.",
+              "ja": "「銀行に家があります」という意味になります。",
+              "ms": "Itu bermaksud dia tinggal di dalam bank."
+            }
+          },
+          {
+            "text": "{札幌|さっぽろ}‿じゃありません。お{仕事|しごと}‿は？",
+            "why": {
+              "en": "Nobody said Sapporo, so there is nothing to deny.",
+              "ja": "だれも「札幌」と言っていないので、否定するとおかしいです。",
+              "ms": "Tiada sesiapa menyebut Sapporo, jadi tiada apa yang perlu dinafikan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s06",
+        "speaker": "アイナ",
+        "text": "エンジニア‿です。{日本|にほん}‿の {会社|かいしゃ}‿で {働|はたら}いています。",
+        "meaning": {
+          "en": "I'm an engineer. I work at a Japanese company.",
+          "ms": "Saya jurutera. Saya bekerja di syarikat Jepun."
+        },
+        "wrong": [
+          {
+            "text": "{趣味|しゅみ}‿は {映画|えいが}‿です。",
+            "why": {
+              "en": "He asked about work, not hobbies.",
+              "ja": "仕事を聞かれました。趣味ではありません。",
+              "ms": "Dia bertanya tentang kerja, bukan hobi."
+            }
+          },
+          {
+            "text": "エンジニア‿が {好|す}き‿です。",
+            "why": {
+              "en": "That says she likes engineers.",
+              "ja": "「エンジニアという人が好き」という意味になります。",
+              "ms": "Itu bermaksud dia suka akan jurutera."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s07",
+        "speaker": "{佐藤|さとう}",
+        "text": "そうです‿か。わたし‿も エンジニア‿の {友|とも}だち‿が {好|す}き‿です。{趣味|しゅみ}‿は {何|なん}‿ですか。",
+        "meaning": {
+          "en": "I see. I like my engineer friends too. What's your hobby?",
+          "ms": "Begitu. Saya juga suka kawan-kawan jurutera saya. Apakah hobi anda?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。わたし‿は エンジニア‿も です。",
+            "why": {
+              "en": "も goes straight after わたし: わたしも.",
+              "ja": "「も」は「わたし」のすぐあとに付けます。",
+              "ms": "も diletakkan terus selepas わたし."
+            }
+          },
+          {
+            "text": "いいえ、どういたしまして。{趣味|しゅみ}‿は？",
+            "why": {
+              "en": "She has not thanked him.",
+              "ja": "お礼を言われていません。",
+              "ms": "Aina tidak mengucapkan terima kasih."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s08",
+        "speaker": "アイナ",
+        "text": "バドミントン‿です。{日本|にほん}‿の {音楽|おんがく}‿も {好|す}き‿です。",
+        "meaning": {
+          "en": "Badminton. I like Japanese music too.",
+          "ms": "Badminton. Saya juga suka muzik Jepun."
+        },
+        "wrong": [
+          {
+            "text": "バドミントン‿じゃありません。",
+            "why": {
+              "en": "“It's not badminton” does not answer the question.",
+              "ja": "質問の答えになっていません。",
+              "ms": "“Bukan badminton” tidak menjawab soalan."
+            }
+          },
+          {
+            "text": "クアラルンプール‿に {住|す}んでいます。",
+            "why": {
+              "en": "That tells where she lives, not what she likes.",
+              "ja": "住んでいる所ではなく、趣味を聞かれています。",
+              "ms": "Itu tempat tinggal, bukan hobi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c02-s09",
+        "speaker": "{佐藤|さとう}",
+        "text": "わたし‿も バドミントン‿が とても {好|す}き‿です。よろしくお{願|ねが}いします。",
+        "meaning": {
+          "en": "I like badminton very much too. I look forward to knowing you.",
+          "ms": "Saya juga sangat suka badminton. Harap kita dapat berkenalan lebih lanjut."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿は バドミントン‿に {住|す}んでいます。",
+            "why": {
+              "en": "That says “I live in badminton”.",
+              "ja": "「バドミントンに家がある」という意味になります。",
+              "ms": "Itu bermaksud “Saya tinggal di dalam badminton”."
+            }
+          },
+          {
+            "text": "わたし‿は バドミントン‿じゃありません。",
+            "why": {
+              "en": "That says “I am not badminton”.",
+              "ja": "「わたしはバドミントンという物ではない」という意味になります。",
+              "ms": "Itu bermaksud “Saya bukan badminton”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c02-001",
+      "ja-c02-002",
+      "ja-c02-004",
+      "ja-c02-005",
+      "ja-c02-006",
+      "ja-c02-007",
+      "ja-c02-008",
+      "ja-c02-009",
+      "ja-c02-010",
+      "ja-c02-011",
+      "ja-c02-012",
+      "ja-c02-013",
+      "ja-c02-015",
+      "ja-c02-016",
+      "ja-c02-017",
+      "ja-c02-018",
+      "ja-c02-019",
+      "ja-c02-020",
+      "ja-c02-021",
+      "ja-c02-022",
+      "ja-c02-025",
+      "ja-c02-026",
+      "ja-c02-030",
+      "ja-c02-032",
+      "ja-c02-033",
+      "ja-c02-034",
+      "ja-c02-036",
+      "ja-c02-039",
+      "ja-c02-041",
+      "ja-c02-043",
+      "ja-c02-044",
+      "ja-c02-045",
+      "ja-c02-046",
+      "ja-c02-048",
+      "ja-c02-053"
+    ],
+    "patterns": [
+      "ja-c02-f01",
+      "ja-c02-f02",
+      "ja-c02-f03",
+      "ja-c02-f04",
+      "ja-c02-f05",
+      "ja-c02-f06"
+    ]
+  }
+}

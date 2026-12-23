@@ -1,0 +1,989 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c09",
+ "chapter": 9,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "⏳",
+ "title": {
+  "text": "{昨日|きのう} {何|なに}を しましたか。",
+  "meaning": {
+   "en": "What you did, how it was, what you want to do, already and not yet",
+   "ja": "したこと、感想、したいこと、「もう・まだ」",
+   "ms": "Perkara yang dibuat, pendapat, kemahuan, sudah dan belum"
+  }
+ },
+ "slips": {
+  "past": {
+   "en": "Yesterday, last week and last year take ました.",
+   "ja": "昨日、先週、去年は「ました」です。",
+   "ms": "Semalam, minggu lepas dan tahun lepas menggunakan ました."
+  },
+  "future": {
+   "en": "Tomorrow, next month and next year take ます.",
+   "ja": "明日、来月、来年は「ます」です。",
+   "ms": "Esok, bulan depan dan tahun depan menggunakan ます."
+  },
+  "neg_past": {
+   "en": "“Didn't” is ませんでした.",
+   "ja": "しなかったことは「ませんでした」です。",
+   "ms": "“Tidak” untuk masa lalu ialah ませんでした."
+  },
+  "i_past": {
+   "en": "An い word drops い and takes かった.",
+   "ja": "「い」のことばは「い」を取って「かった」です。",
+   "ms": "Kata い membuang い dan mengambil かった."
+  },
+  "yokatta": {
+   "en": "The past of いい is よかった.",
+   "ja": "「いい」は「よかった」になります。",
+   "ms": "Bentuk lampau いい ialah よかった."
+  },
+  "na_past": {
+   "en": "Nouns and な words take でした.",
+   "ja": "名詞と「な」のことばは「でした」です。",
+   "ms": "Kata nama dan kata な mengambil でした."
+  },
+  "tai": {
+   "en": "To say what you want to do, ます becomes たい.",
+   "ja": "したいことは「ます」を「たい」にします。",
+   "ms": "Untuk menyatakan kemahuan, ます menjadi たい."
+  },
+  "hoshii": {
+   "en": "ほしい is for things. For doing something, 〜たい.",
+   "ja": "「ほしい」は物、することは「〜たい」です。",
+   "ms": "ほしい untuk benda. Untuk perbuatan, 〜たい."
+  },
+  "already": {
+   "en": "もう goes with something finished.",
+   "ja": "「もう」は終わったことに使います。",
+   "ms": "もう untuk perkara yang sudah selesai."
+  },
+  "notyet": {
+   "en": "“Not yet” is まだです.",
+   "ja": "終わっていないときは「まだです」です。",
+   "ms": "“Belum” ialah まだです."
+  },
+  "offer": {
+   "en": "To offer help, 〜ましょうか.",
+   "ja": "手伝いを申し出るときは「〜ましょうか」です。",
+   "ms": "Untuk menawarkan bantuan, guna 〜ましょうか."
+  },
+  "person": {
+   "en": "The person you give to takes に.",
+   "ja": "あげる相手には「に」を付けます。",
+   "ms": "Penerima diikuti に."
+  },
+  "hurt": {
+   "en": "The part that hurts takes が.",
+   "ja": "痛い所には「が」を付けます。",
+   "ms": "Bahagian yang sakit diikuti が."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{昨日|きのう} {海|うみ}へ {行|い}きました。",
+   "about": {
+    "en": "ました, ませんでした and when",
+    "ja": "したことと、時のことば",
+    "ms": "ました, ませんでした dan masa"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{昨日|きのう} {行|い}きました ・ {昨日|きのう} {行|い}きませんでした ・ {明日|あした} {行|い}きます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Look at the time word first. {昨日|きのう}, {先週|せんしゅう}, {去年|きょねん} are over: ました. {明日|あした}, {来月|らいげつ}, {来年|らいねん} are to come: ます.",
+     "ja": "まず時のことばを見ます。「昨日、先週、去年」は「ました」、「明日、来月、来年」は「ます」です。",
+     "ms": "Lihat kata masa dahulu. {昨日|きのう}, {先週|せんしゅう}, {去年|きょねん} sudah berlalu: ました. {明日|あした}, {来月|らいげつ}, {来年|らいねん} akan datang: ます."
+    },
+    {
+     "en": "Malay adds “sudah” or “akan”. In Japanese the end of the verb does that work.",
+     "ja": "マレー語は「sudah」「akan」で言いますが、日本語は動詞の終わりが変わります。",
+     "ms": "Bahasa Melayu menggunakan “sudah” atau “akan”. Dalam bahasa Jepun, hujung kata kerja yang berubah."
+    }
+   ],
+   "decoys": [
+    "で",
+    "を"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{昨日|きのう} {映画|えいが}‿を ",
+      "{見|み}ました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I watched a film yesterday.",
+      "ja": "前の日にしたことです",
+      "ms": "Semalam saya menonton filem."
+     },
+     "wrong": [
+      [
+       "{見|み}ます",
+       "past"
+      ],
+      [
+       "{見|み}たい",
+       "past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{来月|らいげつ} {旅行|りょこう}",
+      "します",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm taking a trip next month.",
+      "ja": "これからの話です",
+      "ms": "Bulan depan saya melancong."
+     },
+     "wrong": [
+      [
+       "しました",
+       "future"
+      ],
+      [
+       "しませんでした",
+       "future"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先週|せんしゅう} {会社|かいしゃ}‿を ",
+      "{休|やす}みました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I took time off work last week.",
+      "ja": "前の週のことです",
+      "ms": "Minggu lepas saya bercuti."
+     },
+     "wrong": [
+      [
+       "{休|やす}みます",
+       "past"
+      ],
+      [
+       "{休|やす}みましょう",
+       "past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿は {薬|くすり}‿を ",
+      "{飲|の}みませんでした",
+      "。"
+     ],
+     "meaning": {
+      "en": "I didn't take my medicine yesterday.",
+      "ja": "前の日にしなかったことです",
+      "ms": "Semalam saya tidak makan ubat."
+     },
+     "wrong": [
+      [
+       "{飲|の}みません",
+       "neg_past"
+      ],
+      [
+       "{飲|の}みたい‿です",
+       "neg_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした} {両親|りょうしん}‿に ",
+      "{会|あ}います",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm meeting my parents tomorrow.",
+      "ja": "次の日の予定です",
+      "ms": "Esok saya berjumpa ibu bapa saya."
+     },
+     "wrong": [
+      [
+       "{会|あ}いました",
+       "future"
+      ],
+      [
+       "{会|あ}いませんでした",
+       "future"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{去年|きょねん} {日本|にほん}‿へ ",
+      "{行|い}きました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I went to Japan last year.",
+      "ja": "前の年の旅行です",
+      "ms": "Tahun lepas saya pergi ke Jepun."
+     },
+     "wrong": [
+      [
+       "{行|い}きます",
+       "past"
+      ],
+      [
+       "{行|い}きたい‿です",
+       "past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿",
+      "に",
+      " お{土産|みやげ}‿を あげました。"
+     ],
+     "meaning": {
+      "en": "I gave my mother a souvenir.",
+      "ja": "家族に渡した物の話です",
+      "ms": "Saya memberi ibu cenderamata."
+     },
+     "wrong": [
+      [
+       "を",
+       "person"
+      ],
+      [
+       "で",
+       "person"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{先週|せんしゅう}",
+      " {山|やま}‿へ {行|い}きました。"
+     ],
+     "meaning": {
+      "en": "I went to the mountains last week.",
+      "ja": "高い所へ行ったのは前のことです",
+      "ms": "Minggu lepas saya pergi ke gunung."
+     },
+     "wrong": [
+      [
+       "{来週|らいしゅう}",
+       "past"
+      ],
+      [
+       "{明日|あした}",
+       "past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{来年|らいねん}",
+      " {日本|にほん}‿で {働|はたら}きます。"
+     ],
+     "meaning": {
+      "en": "I'll work in Japan next year.",
+      "ja": "これからの仕事の話です",
+      "ms": "Tahun depan saya bekerja di Jepun."
+     },
+     "wrong": [
+      [
+       "{去年|きょねん}",
+       "future"
+      ],
+      [
+       "{昨日|きのう}",
+       "future"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿でしたから、",
+      "{泳|およ}ぎませんでした",
+      "。"
+     ],
+     "meaning": {
+      "en": "It rained, so I didn't swim.",
+      "ja": "天気が悪かった日の話です",
+      "ms": "Hujan, jadi saya tidak berenang."
+     },
+     "wrong": [
+      [
+       "{泳|およ}ぎません",
+       "neg_past"
+      ],
+      [
+       "{泳|およ}ぎましょう",
+       "neg_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{写真|しゃしん}‿を たくさん ",
+      "{撮|と}りました",
+      "。{昨日|きのう}‿です。"
+     ],
+     "meaning": {
+      "en": "I took a lot of photos. That was yesterday.",
+      "ja": "前の日にカメラを使いました",
+      "ms": "Saya ambil banyak gambar. Itu semalam."
+     },
+     "wrong": [
+      [
+       "{撮|と}ります",
+       "past"
+      ],
+      [
+       "{撮|と}りたい‿です",
+       "past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう} メール‿を ",
+      "{送|おく}りました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I sent the email yesterday.",
+      "ja": "もう届いているはずです",
+      "ms": "Semalam saya menghantar e-mel."
+     },
+     "wrong": [
+      [
+       "{送|おく}ります",
+       "past"
+      ],
+      [
+       "{送|おく}りましょう",
+       "past"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{楽|たの}しかったです。",
+   "about": {
+    "en": "How it was: かった and でした",
+    "ja": "感想を言う",
+    "ms": "Pendapat tentang masa lalu"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{楽|たの}しい → {楽|たの}しかったです ・ いい → よかったです ・ {静|しず}か → {静|しず}かでした",
+   "example": 0,
+   "notes": [
+    {
+     "en": "い words change themselves: {楽|たの}しい, {楽|たの}しかった. Nouns and な words keep still and take でした.",
+     "ja": "「い」のことばは自分が変わります。名詞と「な」のことばは「でした」を付けます。",
+     "ms": "Kata い berubah sendiri: {楽|たの}しい, {楽|たの}しかった. Kata nama dan kata な kekal dan mengambil でした."
+    },
+    {
+     "en": "The one odd word is いい: よかったです.",
+     "ja": "「いい」だけ特別で「よかったです」です。",
+     "ms": "Satu yang luar biasa ialah いい: よかったです."
+    }
+   ],
+   "decoys": [
+    "が",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{旅行|りょこう}‿は とても ",
+      "{楽|たの}しかった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The trip was great fun.",
+      "ja": "遊びに行った感想です",
+      "ms": "Perjalanan itu sangat seronok."
+     },
+     "wrong": [
+      [
+       "{静|しず}か",
+       "i_past"
+      ],
+      [
+       "{楽|たの}しくない",
+       "i_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿は {雨|あめ}‿",
+      "でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "It was rainy yesterday.",
+      "ja": "前の日の天気です",
+      "ms": "Semalam hujan."
+     },
+     "wrong": [
+      [
+       "です",
+       "na_past"
+      ],
+      [
+       "じゃありません",
+       "na_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{天気|てんき}‿は ",
+      "よかった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The weather was good.",
+      "ja": "空がきれいだった日のことです",
+      "ms": "Cuacanya baik."
+     },
+     "wrong": [
+      [
+       "いい",
+       "yokatta"
+      ],
+      [
+       "よくない",
+       "yokatta"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ホテル‿は とても {静|しず}か‿",
+      "でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "The hotel was very quiet.",
+      "ja": "先週泊まった所の話です",
+      "ms": "Hotel itu sangat senyap."
+     },
+     "wrong": [
+      [
+       "です",
+       "na_past"
+      ],
+      [
+       "じゃありません",
+       "na_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿の {料理|りょうり}‿は ",
+      "おいしかった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Yesterday's food was delicious.",
+      "ja": "食事の感想です",
+      "ms": "Makanan semalam sedap."
+     },
+     "wrong": [
+      [
+       "おいしい",
+       "i_past"
+      ],
+      [
+       "おいしくない",
+       "i_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先週|せんしゅう}‿は とても ",
+      "{忙|いそが}しかった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I was very busy last week.",
+      "ja": "仕事がたくさんあった週です",
+      "ms": "Minggu lepas saya sangat sibuk."
+     },
+     "wrong": [
+      [
+       "{忙|いそが}しい",
+       "i_past"
+      ],
+      [
+       "{忙|いそが}しくない",
+       "i_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{頭|あたま}‿",
+      "が",
+      " {痛|いた}かった‿です。"
+     ],
+     "meaning": {
+      "en": "I had a headache.",
+      "ja": "体の上のほうがつらかったです",
+      "ms": "Saya sakit kepala."
+     },
+     "wrong": [
+      [
+       "を",
+       "hurt"
+      ],
+      [
+       "に",
+       "hurt"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿の {会議|かいぎ}‿は ",
+      "{長|なが}かった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Yesterday's meeting was long.",
+      "ja": "三時間も話しました",
+      "ms": "Mesyuarat semalam lama."
+     },
+     "wrong": [
+      [
+       "{長|なが}い",
+       "i_past"
+      ],
+      [
+       "{長|なが}くない",
+       "i_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{去年|きょねん}‿の {冬|ふゆ}‿は ",
+      "{寒|さむ}かった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Last winter was cold.",
+      "ja": "前の年の天気です",
+      "ms": "Musim sejuk tahun lepas sejuk."
+     },
+     "wrong": [
+      [
+       "{寒|さむ}い",
+       "i_past"
+      ],
+      [
+       "{寒|さむ}くない",
+       "i_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先週|せんしゅう}‿は {病気|びょうき}‿",
+      "でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "I was sick last week.",
+      "ja": "会社を休んだ理由です",
+      "ms": "Minggu lepas saya sakit."
+     },
+     "wrong": [
+      [
+       "です",
+       "na_past"
+      ],
+      [
+       "じゃありません",
+       "na_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{町|まち}‿は とても きれい‿",
+      "でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "The town was very pretty.",
+      "ja": "旅行で見た所の感想です",
+      "ms": "Bandar itu sangat cantik."
+     },
+     "wrong": [
+      [
+       "です",
+       "na_past"
+      ],
+      [
+       "じゃありません",
+       "na_past"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿は ",
+      "{高|たか}かった‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The ticket was expensive.",
+      "ja": "もう買った物の値段の話です",
+      "ms": "Tiketnya mahal."
+     },
+     "wrong": [
+      [
+       "{高|たか}い",
+       "i_past"
+      ],
+      [
+       "{高|たか}くない",
+       "i_past"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{行|い}きたいです。もう {食|た}べました。",
+   "about": {
+    "en": "Wanting, already and not yet, offering",
+    "ja": "したいこと、もう・まだ、手伝い",
+    "ms": "Kemahuan, sudah dan belum, menawarkan bantuan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{海|うみ}へ {行|い}きたいです ・ もう {食|た}べましたか → いいえ、まだです ・ {手伝|てつだ}いましょうか",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{行|い}きます → {行|い}きたいです. For a thing you want, it is still ほしいです: {傘|かさ}が ほしいです.",
+     "ja": "「行きます」を「行きたいです」にします。物は「ほしいです」です。",
+     "ms": "{行|い}きます → {行|い}きたいです. Untuk benda, tetap ほしいです: {傘|かさ}が ほしいです."
+    },
+    {
+     "en": "たい is about you. To ask someone politely what they want, {何|なに}が いいですか is safer.",
+     "ja": "「たい」は自分の気持ちです。相手には「何がいいですか」のほうがていねいです。",
+     "ms": "たい tentang diri sendiri. Untuk bertanya dengan sopan, {何|なに}が いいですか lebih selamat."
+    }
+   ],
+   "decoys": [
+    "より",
+    "だれ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{来月|らいげつ} {温泉|おんせん}‿へ ",
+      "{行|い}きたい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want to go to a hot spring next month.",
+      "ja": "旅行の希望です",
+      "ms": "Bulan depan saya mahu pergi ke kolam air panas."
+     },
+     "wrong": [
+      [
+       "ほしい",
+       "hoshii"
+      ],
+      [
+       "{行|い}きました",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いいえ、",
+      "まだ‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "No, not yet.",
+      "ja": "終わっていないと答えます",
+      "ms": "Belum lagi."
+     },
+     "wrong": [
+      [
+       "もう",
+       "notyet"
+      ],
+      [
+       "とても",
+       "notyet"
+      ]
+     ],
+     "ask": "もう {昼|ひる}ごはん‿を {食|た}べました‿か。"
+    },
+    {
+     "gap": [
+      "はい、",
+      "もう",
+      " {飲|の}みました。"
+     ],
+     "meaning": {
+      "en": "Yes, I've already taken it.",
+      "ja": "終わったと答えます",
+      "ms": "Ya, saya sudah makan."
+     },
+     "wrong": [
+      [
+       "まだ",
+       "already"
+      ],
+      [
+       "いつ",
+       "already"
+      ]
+     ],
+     "ask": "{薬|くすり}‿は もう {飲|の}みました‿か。"
+    },
+    {
+     "gap": [
+      "{重|おも}い‿ですね。",
+      "{手伝|てつだ}いましょう‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "It's heavy, isn't it? Shall I help?",
+      "ja": "助けることをすすめます",
+      "ms": "Berat, kan? Boleh saya tolong?"
+     },
+     "wrong": [
+      [
+       "{手伝|てつだ}いました‿か",
+       "offer"
+      ],
+      [
+       "{手伝|てつだ}いません‿か",
+       "offer"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい パソコン‿が ",
+      "ほしい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want a new computer.",
+      "ja": "物の希望です",
+      "ms": "Saya mahu komputer baharu."
+     },
+     "wrong": [
+      [
+       "{買|か}いました",
+       "hoshii"
+      ],
+      [
+       "{行|い}きたい",
+       "hoshii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿を もっと ",
+      "{話|はな}したい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want to speak Japanese more.",
+      "ja": "勉強の希望です",
+      "ms": "Saya mahu bercakap bahasa Jepun lebih banyak."
+     },
+     "wrong": [
+      [
+       "ほしい",
+       "hoshii"
+      ],
+      [
+       "{話|はな}しました",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "もう",
+      " {五|ご}{時|じ}‿ですね。{帰|かえ}りましょう。"
+     ],
+     "meaning": {
+      "en": "It's already five. Let's go home.",
+      "ja": "仕事が終わる時間になりました",
+      "ms": "Sudah pukul lima. Mari balik."
+     },
+     "wrong": [
+      [
+       "まだ",
+       "already"
+      ],
+      [
+       "いくつ",
+       "already"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{写真|しゃしん}‿を ",
+      "{撮|と}りましょう‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Shall I take a photo for you?",
+      "ja": "旅行をしている人たちに言います",
+      "ms": "Boleh saya ambilkan gambar?"
+     },
+     "wrong": [
+      [
+       "{撮|と}りました‿か",
+       "offer"
+      ],
+      [
+       "{撮|と}りたい‿ですか",
+       "offer"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は うち‿で ",
+      "{休|やす}みたい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want to rest at home today.",
+      "ja": "体がつらいです",
+      "ms": "Hari ini saya mahu berehat di rumah."
+     },
+     "wrong": [
+      [
+       "ほしい",
+       "hoshii"
+      ],
+      [
+       "{休|やす}みました",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿は ",
+      "まだ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Isn't the bus here yet?",
+      "ja": "長い時間待っています",
+      "ms": "Bas belum sampai?"
+     },
+     "wrong": [
+      [
+       "もう",
+       "notyet"
+      ],
+      [
+       "たぶん",
+       "notyet"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{何|なに}‿が ",
+      "{飲|の}みたい‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "What do you want to drink?",
+      "ja": "友だちに飲み物を聞きます",
+      "ms": "Apa yang anda mahu minum?"
+     },
+     "wrong": [
+      [
+       "{飲|の}みました",
+       "tai"
+      ],
+      [
+       "{飲|の}みません",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿まで いっしょに ",
+      "{行|い}きましょう‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Shall I go to the station with you?",
+      "ja": "道がわからない人に言います",
+      "ms": "Boleh saya temankan ke stesen?"
+     },
+     "wrong": [
+      [
+       "{行|い}きました‿か",
+       "offer"
+      ],
+      [
+       "{行|い}きたい‿ですか",
+       "offer"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

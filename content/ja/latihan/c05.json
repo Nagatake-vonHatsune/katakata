@@ -1,0 +1,979 @@
+{
+ "slip_words": [
+  "じゃない",
+  "いく",
+  "くない",
+  "くありません",
+  "だから"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c05",
+ "chapter": 5,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🍜",
+ "title": {
+  "text": "この {店|みせ}は おいしいです。",
+  "meaning": {
+   "en": "い words and な words, not very, because and but",
+   "ja": "い形容詞、な形容詞、「あまり」「から」「が」",
+   "ms": "Perkataan い dan な, “tidak berapa”, sebab dan tetapi"
+  }
+ },
+ "slips": {
+  "no_na": {
+   "en": "い words stand straight before the noun, with no な or の.",
+   "ja": "「い」の言葉には「な」も「の」も付けません。",
+   "ms": "Perkataan い terus diikuti kata nama, tanpa な atau の."
+  },
+  "need_na": {
+   "en": "な words need な before a noun: きれいな {店|みせ}.",
+   "ja": "名前の前では「な」が必要です：きれいな店。",
+   "ms": "Perkataan な memerlukan な sebelum kata nama: きれいな {店|みせ}."
+  },
+  "kunai": {
+   "en": "い words change to くない: {辛|から}くないです.",
+   "ja": "「い」が「くない」になります：辛くないです。",
+   "ms": "Perkataan い menjadi くない: {辛|から}くないです."
+  },
+  "ja": {
+   "en": "な words take じゃありません: {静|しず}かじゃありません.",
+   "ja": "な形容詞は「じゃありません」です：静かじゃありません。",
+   "ms": "Perkataan な menggunakan じゃありません: {静|しず}かじゃありません."
+  },
+  "yoku": {
+   "en": "いい changes to よくない.",
+   "ja": "「いい」は「よくない」になります。",
+   "ms": "いい menjadi よくない."
+  },
+  "amari": {
+   "en": "あまり needs a negative after it.",
+   "ja": "「あまり」のあとは否定です。",
+   "ms": "あまり mesti diikuti bentuk nafi."
+  },
+  "because": {
+   "en": "The first part is the reason, so から.",
+   "ja": "前の文が理由なので「から」です。",
+   "ms": "Bahagian pertama ialah sebab, jadi guna から."
+  },
+  "but": {
+   "en": "The two parts go against each other, so が.",
+   "ja": "前と後が反対なので「が」です。",
+   "ms": "Dua bahagian itu berlawanan, jadi guna が."
+  },
+  "start": {
+   "en": "At the start of a new sentence, but is でも and so is だから.",
+   "ja": "新しい文のはじめは「でも」「だから」です。",
+   "ms": "Pada permulaan ayat baharu, tetapi ialah でも dan jadi ialah だから."
+  },
+  "join": {
+   "en": "To join two things you order, と.",
+   "ja": "注文する物をつなぐときは「と」です。",
+   "ms": "Untuk menyambung dua pesanan, guna と."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{大|おお}きい {店|みせ}・きれいな {店|みせ}",
+   "about": {
+    "en": "い or な before a noun",
+    "ja": "名前の前の「い」と「な」",
+    "ms": "い atau な sebelum kata nama"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{大|おお}きい {店|みせ} ・ おいしい {魚|さかな} ・ きれいな {店|みせ} ・ {静|しず}かな {席|せき}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Two families: い words ({大|おお}きい, {辛|から}い) and な words ({静|しず}か, にぎやか).",
+     "ja": "「大きい」「辛い」のグループと、「静か」「にぎやか」のグループがあります。",
+     "ms": "Dua kumpulan: perkataan い ({大|おお}きい, {辛|から}い) dan perkataan な ({静|しず}か, にぎやか)."
+    },
+    {
+     "en": "きれい and きらい look like い words but belong to the な family.",
+     "ja": "「きれい」「きらい」は「い」で終わりますが、な形容詞です。",
+     "ms": "きれい dan きらい kelihatan seperti perkataan い tetapi tergolong dalam kumpulan な."
+    }
+   ],
+   "decoys": [
+    "の",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "{大|おお}きい",
+      " レストラン‿です。"
+     ],
+     "meaning": {
+      "en": "It's a big restaurant.",
+      "ja": "食事をする所のサイズを言います",
+      "ms": "Restoran itu besar."
+     },
+     "wrong": [
+      [
+       "{大|おお}きい‿な",
+       "no_na"
+      ],
+      [
+       "{大|おお}きい‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "きれい‿な",
+      " レストラン‿です。"
+     ],
+     "meaning": {
+      "en": "It's a clean restaurant.",
+      "ja": "よごれていない店です",
+      "ms": "Restoran itu bersih."
+     },
+     "wrong": [
+      [
+       "きれい",
+       "need_na"
+      ],
+      [
+       "きれい‿の",
+       "need_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{辛|から}い",
+      " {食|た}べ{物|もの}‿が {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like spicy food.",
+      "ja": "とうがらしの味がいいと思います",
+      "ms": "Saya suka makanan pedas."
+     },
+     "wrong": [
+      [
+       "{辛|から}い‿な",
+       "no_na"
+      ],
+      [
+       "{辛|から}い‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{静|しず}か‿な",
+      " {席|せき}‿を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "A quiet table, please.",
+      "ja": "音がない所にすわりたいです",
+      "ms": "Tolong beri meja yang tenang."
+     },
+     "wrong": [
+      [
+       "{静|しず}か",
+       "need_na"
+      ],
+      [
+       "{静|しず}か‿の",
+       "need_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{冷|つめ}たい",
+      " お{茶|ちゃ}‿を {飲|の}みます。"
+     ],
+     "meaning": {
+      "en": "I drink cold tea.",
+      "ja": "氷の入った飲み物です",
+      "ms": "Saya minum teh sejuk."
+     },
+     "wrong": [
+      [
+       "{冷|つめ}たい‿な",
+       "no_na"
+      ],
+      [
+       "{冷|つめ}たい‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "にぎやか‿な",
+      " {店|みせ}‿ですね。"
+     ],
+     "meaning": {
+      "en": "It's a lively place, isn't it?",
+      "ja": "人が多くて楽しいです",
+      "ms": "Meriahnya kedai ini."
+     },
+     "wrong": [
+      [
+       "にぎやか",
+       "need_na"
+      ],
+      [
+       "にぎやか‿の",
+       "need_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{新|あたら}しい",
+      " メニュー‿です。"
+     ],
+     "meaning": {
+      "en": "It's a new menu.",
+      "ja": "料理の名前が変わりました",
+      "ms": "Ini menu baharu."
+     },
+     "wrong": [
+      [
+       "{新|あたら}しい‿な",
+       "no_na"
+      ],
+      [
+       "{新|あたら}しい‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{好|す}き‿な",
+      " デザート‿は {何|なん}‿ですか。"
+     ],
+     "meaning": {
+      "en": "What dessert do you like?",
+      "ja": "食事のあとの甘い物について聞きます",
+      "ms": "Apakah pencuci mulut kegemaran anda?"
+     },
+     "wrong": [
+      [
+       "{好|す}き",
+       "need_na"
+      ],
+      [
+       "{好|す}き‿の",
+       "need_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{古|ふる}い",
+      " {本|ほん}‿を {読|よ}みます。"
+     ],
+     "meaning": {
+      "en": "I read old books.",
+      "ja": "できてから長い物が好きです",
+      "ms": "Saya membaca buku lama."
+     },
+     "wrong": [
+      [
+       "{古|ふる}い‿な",
+       "no_na"
+      ],
+      [
+       "{古|ふる}い‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{黒|くろ}い",
+      " かばん‿を ください。"
+     ],
+     "meaning": {
+      "en": "The black bag, please.",
+      "ja": "夜の色の物を買います",
+      "ms": "Tolong beri beg hitam itu."
+     },
+     "wrong": [
+      [
+       "{黒|くろ}い‿な",
+       "no_na"
+      ],
+      [
+       "{黒|くろ}い‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{甘|あま}い",
+      " {果物|くだもの}‿が {好|す}き‿です。"
+     ],
+     "meaning": {
+      "en": "I like sweet fruit.",
+      "ja": "砂糖のような味がいいです",
+      "ms": "Saya suka buah yang manis."
+     },
+     "wrong": [
+      [
+       "{甘|あま}い‿な",
+       "no_na"
+      ],
+      [
+       "{甘|あま}い‿の",
+       "no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "ひま‿な",
+      " {日曜日|にちようび}‿は {映画|えいが}‿を {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "On free Sundays I watch films.",
+      "ja": "休みですることがないときの話です",
+      "ms": "Pada hari Ahad yang lapang, saya menonton filem."
+     },
+     "wrong": [
+      [
+       "ひま",
+       "need_na"
+      ],
+      [
+       "ひま‿の",
+       "need_na"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{辛|から}くないです。{静|しず}かじゃありません。",
+   "about": {
+    "en": "Not: くないです or じゃありません",
+    "ja": "否定の形",
+    "ms": "Bentuk nafi"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{辛|から}い → {辛|から}くないです ・ いい → よくないです ・ {静|しず}か → {静|しず}かじゃありません ・ あまり {高|たか}くないです",
+   "example": 0,
+   "notes": [
+    {
+     "en": "い drops and くない comes in. な words behave like nouns.",
+     "ja": "「い」を取って「くない」を付けます。な形容詞は名詞と同じです。",
+     "ms": "い digugurkan dan くない ditambah. Perkataan な seperti kata nama."
+    },
+    {
+     "en": "あまり + negative = not very. とても + positive = very.",
+     "ja": "「あまり＋否定」「とても＋肯定」です。",
+     "ms": "あまり + nafi = tidak berapa. とても + positif = sangat."
+    }
+   ],
+   "decoys": [
+    "は",
+    "な"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この カレー‿は ",
+      "{辛|から}くない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This curry isn't spicy.",
+      "ja": "とうがらしの味がしません",
+      "ms": "Kari ini tidak pedas."
+     },
+     "wrong": [
+      [
+       "{辛|から}いじゃない",
+       "kunai"
+      ],
+      [
+       "{辛|から}いく",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {店|みせ}‿は ",
+      "{高|たか}くない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This shop isn't expensive.",
+      "ja": "値段は心配いりません",
+      "ms": "Kedai ini tidak mahal."
+     },
+     "wrong": [
+      [
+       "{高|たか}いじゃない",
+       "kunai"
+      ],
+      [
+       "{高|たか}いく",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿は ",
+      "{静|しず}か‿じゃありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "The place isn't quiet.",
+      "ja": "人の声が大きいです",
+      "ms": "Kedai itu tidak senyap."
+     },
+     "wrong": [
+      [
+       "{静|しず}かくないです",
+       "ja"
+      ],
+      [
+       "{静|しず}かくありません",
+       "ja"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{魚|さかな}‿は あまり ",
+      "{新|あたら}しくない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The fish isn't very fresh.",
+      "ja": "店で魚を見て、少し心配です",
+      "ms": "Ikan itu tidak berapa segar."
+     },
+     "wrong": [
+      [
+       "{新|あたら}しい",
+       "amari"
+      ],
+      [
+       "{新|あたら}しいじゃない",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {席|せき}‿は ",
+      "よくない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This table isn't good.",
+      "ja": "ほかの所にすわりたいです",
+      "ms": "Meja ini tidak bagus."
+     },
+     "wrong": [
+      [
+       "いくない",
+       "yoku"
+      ],
+      [
+       "いいじゃない",
+       "yoku"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{肉|にく}‿は あまり ",
+      "{好|す}き‿じゃありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I don't like meat very much.",
+      "ja": "食べ物の好みをやわらかく言います",
+      "ms": "Saya tidak berapa suka daging."
+     },
+     "wrong": [
+      [
+       "{好|す}き‿です",
+       "amari"
+      ],
+      [
+       "{好|す}きくないです",
+       "ja"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "スープ‿は ",
+      "{熱|あつ}くない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The soup isn't hot.",
+      "ja": "すぐに飲めます",
+      "ms": "Sup itu tidak panas."
+     },
+     "wrong": [
+      [
+       "{熱|あつ}いじゃない",
+       "kunai"
+      ],
+      [
+       "{熱|あつ}いく",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "レストラン‿は あまり ",
+      "きれい‿じゃありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "The restaurant isn't very clean.",
+      "ja": "少しよごれています",
+      "ms": "Restoran itu tidak berapa bersih."
+     },
+     "wrong": [
+      [
+       "きれくないです",
+       "ja"
+      ],
+      [
+       "きれい‿です",
+       "amari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は ",
+      "{忙|いそが}しくない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I'm not busy today.",
+      "ja": "時間があります",
+      "ms": "Hari ini saya tidak sibuk."
+     },
+     "wrong": [
+      [
+       "{忙|いそが}しいじゃない",
+       "kunai"
+      ],
+      [
+       "{忙|いそが}しいく",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "デザート‿は あまり ",
+      "{甘|あま}くない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The dessert isn't very sweet.",
+      "ja": "砂糖が少ないです",
+      "ms": "Pencuci mulut itu tidak berapa manis."
+     },
+     "wrong": [
+      [
+       "{甘|あま}い",
+       "amari"
+      ],
+      [
+       "{甘|あま}いじゃない",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿の うち‿は ",
+      "{大|おお}きくない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My house isn't big.",
+      "ja": "家のサイズを言います",
+      "ms": "Rumah saya tidak besar."
+     },
+     "wrong": [
+      [
+       "{大|おお}きいじゃない",
+       "kunai"
+      ],
+      [
+       "{大|おお}きいく",
+       "kunai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日曜日|にちようび}‿は ",
+      "ひま‿じゃありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm not free on Sunday.",
+      "ja": "休みの日も予定が多いです",
+      "ms": "Saya tidak lapang pada hari Ahad."
+     },
+     "wrong": [
+      [
+       "ひまくないです",
+       "ja"
+      ],
+      [
+       "ひまくありません",
+       "ja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "おいしいですから。{高|たか}いですが、…",
+   "about": {
+    "en": "から, が, でも, だから, と",
+    "ja": "文をつなぐ",
+    "ms": "Menyambung ayat"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{辛|から}いですから、{水|みず}を ください ・ {高|たか}いですが、おいしいです ・ でも、… ・ だから、…",
+   "example": 0,
+   "notes": [
+    {
+     "en": "から comes after the reason. In Malay “sebab” comes before it.",
+     "ja": "「から」は理由のあとに付けます。",
+     "ms": "から diletakkan selepas sebab. Dalam bahasa Melayu, “sebab” di hadapan."
+    },
+    {
+     "en": "が in the middle of a sentence means “but”.",
+     "ja": "文の中の「が」は「でも」と同じ意味です。",
+     "ms": "が di tengah ayat bermaksud “tetapi”."
+    }
+   ],
+   "decoys": [
+    "も",
+    "に"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{熱|あつ}い‿です",
+      "から",
+      "、{水|みず}‿を ください。"
+     ],
+     "meaning": {
+      "en": "It's hot, so water, please.",
+      "ja": "冷たい飲み物がほしい理由を言います",
+      "ms": "Panas, jadi tolong beri air."
+     },
+     "wrong": [
+      [
+       "が",
+       "because"
+      ],
+      [
+       "でも",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{高|たか}い‿です",
+      "が",
+      "、おいしい‿です。"
+     ],
+     "meaning": {
+      "en": "It's expensive, but it's good.",
+      "ja": "値段はよくないですが、味はいいです",
+      "ms": "Mahal, tetapi sedap."
+     },
+     "wrong": [
+      [
+       "から",
+       "but"
+      ],
+      [
+       "だから",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{小|ちい}さい {店|みせ}‿です。",
+      "でも",
+      "、きれい‿です。"
+     ],
+     "meaning": {
+      "en": "It's a small place. But it's clean.",
+      "ja": "サイズとようすを二つの文で言います",
+      "ms": "Kedainya kecil. Tetapi bersih."
+     },
+     "wrong": [
+      [
+       "だから",
+       "but"
+      ],
+      [
+       "から",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{肉|にく}‿は {食|た}べません。",
+      "だから",
+      "、{魚|さかな}‿を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "I don't eat meat. So the fish, please.",
+      "ja": "注文の理由を先に言います",
+      "ms": "Saya tidak makan daging. Jadi, ikan ya."
+     },
+     "wrong": [
+      [
+       "でも",
+       "because"
+      ],
+      [
+       "が",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{忙|いそが}しい‿です",
+      "から",
+      "、{映画|えいが}‿は {見|み}ません。"
+     ],
+     "meaning": {
+      "en": "I'm busy, so I don't watch films.",
+      "ja": "時間がない理由を言います",
+      "ms": "Saya sibuk, jadi saya tidak menonton filem."
+     },
+     "wrong": [
+      [
+       "が",
+       "because"
+      ],
+      [
+       "と",
+       "join"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{辛|から}い‿です",
+      "が",
+      "、{大好|だいす}き‿です。"
+     ],
+     "meaning": {
+      "en": "It's spicy, but I love it.",
+      "ja": "とうがらしの味でも食べます",
+      "ms": "Pedas, tetapi saya sangat suka."
+     },
+     "wrong": [
+      [
+       "から",
+       "but"
+      ],
+      [
+       "と",
+       "join"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "カレー‿",
+      "と",
+      " ご{飯|はん}‿を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Curry and rice, please.",
+      "ja": "二つの物を注文します",
+      "ms": "Tolong beri kari dan nasi."
+     },
+     "wrong": [
+      [
+       "が",
+       "join"
+      ],
+      [
+       "から",
+       "join"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安|やす}い‿です",
+      "から",
+      "、{毎日|まいにち} {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "It's cheap, so I eat it every day.",
+      "ja": "毎日同じ物を食べる理由を言います",
+      "ms": "Murah, jadi saya makan setiap hari."
+     },
+     "wrong": [
+      [
+       "が",
+       "because"
+      ],
+      [
+       "でも",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{古|ふる}い レストラン‿です。",
+      "でも",
+      "、とても にぎやか‿です。"
+     ],
+     "meaning": {
+      "en": "It's an old restaurant. But it's very lively.",
+      "ja": "長く続いていて、人が多いです",
+      "ms": "Restoran itu lama. Tetapi sangat meriah."
+     },
+     "wrong": [
+      [
+       "だから",
+       "but"
+      ],
+      [
+       "が",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{果物|くだもの}‿は {好|す}き‿です",
+      "が",
+      "、{野菜|やさい}‿は {好|す}き‿じゃありません。"
+     ],
+     "meaning": {
+      "en": "I like fruit, but I don't like vegetables.",
+      "ja": "好きな物ときらいな物を言います",
+      "ms": "Saya suka buah, tetapi tidak suka sayur."
+     },
+     "wrong": [
+      [
+       "から",
+       "but"
+      ],
+      [
+       "と",
+       "join"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした}‿は {休|やす}み‿です。",
+      "だから",
+      "、{今日|きょう}‿は ラーメン‿を {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "Tomorrow is a day off. So today I'll have ramen.",
+      "ja": "好きな物を食べる理由を先に言います",
+      "ms": "Esok cuti. Jadi, hari ini saya makan ramen."
+     },
+     "wrong": [
+      [
+       "でも",
+       "because"
+      ],
+      [
+       "から",
+       "start"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{静|しず}か‿です",
+      "から",
+      "、この {席|せき}‿が いい‿です。"
+     ],
+     "meaning": {
+      "en": "It's quiet, so I'd like this table.",
+      "ja": "すわる所を選ぶ理由を言います",
+      "ms": "Tenang, jadi saya mahu meja ini."
+     },
+     "wrong": [
+      [
+       "が",
+       "because"
+      ],
+      [
+       "だから",
+       "start"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

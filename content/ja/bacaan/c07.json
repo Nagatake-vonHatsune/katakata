@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 7,
+  "title": {
+    "text": "わたし‿の うち‿へ どうぞ",
+    "meaning": {
+      "en": "Come to my place",
+      "ms": "Jemput ke rumah saya"
+    }
+  },
+  "setting": {
+    "en": "A message with directions for a friend who is coming to visit.",
+    "ja": "遊びに来る友だちへの、道を教えるメッセージです。",
+    "ms": "Mesej arah jalan untuk kawan yang akan berkunjung."
+  },
+  "patterns": [
+    "ja-c07-f01",
+    "ja-c07-f02",
+    "ja-c07-f04",
+    "ja-c07-f05",
+    "ja-c07-f07"
+  ],
+  "pools": {
+    "ride": [
+      {
+        "text": "{電車|でんしゃ}",
+        "meaning": {
+          "en": "train",
+          "ja": "電車",
+          "ms": "kereta api"
+        }
+      },
+      {
+        "text": "バス",
+        "meaning": {
+          "en": "bus",
+          "ja": "バス",
+          "ms": "bas"
+        }
+      },
+      {
+        "text": "タクシー",
+        "meaning": {
+          "en": "taxi",
+          "ja": "タクシー",
+          "ms": "teksi"
+        }
+      }
+    ],
+    "min": [
+      {
+        "text": "{15分|じゅうごふん}",
+        "meaning": {
+          "en": "fifteen minutes",
+          "ja": "15分",
+          "ms": "15 minit"
+        }
+      },
+      {
+        "text": "{25分|にじゅうごふん}",
+        "meaning": {
+          "en": "twenty-five minutes",
+          "ja": "25分",
+          "ms": "25 minit"
+        }
+      },
+      {
+        "text": "{40分|よんじゅっぷん}",
+        "meaning": {
+          "en": "forty minutes",
+          "ja": "40分",
+          "ms": "40 minit"
+        }
+      }
+    ],
+    "mark": [
+      {
+        "text": "コンビニ",
+        "meaning": {
+          "en": "the convenience store",
+          "ja": "コンビニ",
+          "ms": "kedai serbaneka"
+        }
+      },
+      {
+        "text": "{薬局|やっきょく}",
+        "meaning": {
+          "en": "the pharmacy",
+          "ja": "薬局",
+          "ms": "farmasi"
+        }
+      },
+      {
+        "text": "{公園|こうえん}",
+        "meaning": {
+          "en": "the park",
+          "ja": "公園",
+          "ms": "taman"
+        }
+      }
+    ],
+    "floor": [
+      {
+        "text": "{2階|にかい}",
+        "meaning": {
+          "en": "second floor",
+          "ja": "2階",
+          "ms": "tingkat 2"
+        }
+      },
+      {
+        "text": "{4階|よんかい}",
+        "meaning": {
+          "en": "fourth floor",
+          "ja": "4階",
+          "ms": "tingkat 4"
+        }
+      },
+      {
+        "text": "{6階|ろっかい}",
+        "meaning": {
+          "en": "sixth floor",
+          "ja": "6階",
+          "ms": "tingkat 6"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{駅|えき}‿から {ride}‿で {min} かかります。さくら{銀行|ぎんこう}‿の {前|まえ}‿で {降|お}りて ください。",
+      "meaning": {
+        "en": "From the station it takes {min} by {ride}. Get off in front of Sakura Bank.",
+        "ms": "Dari stesen, {min} dengan {ride}. Turun di hadapan Bank Sakura."
+      }
+    },
+    {
+      "text": "{銀行|ぎんこう}‿の {角|かど}‿を {左|ひだり}‿に {曲|ま}がって ください。それから まっすぐ {行|い}って ください。",
+      "meaning": {
+        "en": "Turn left at the bank. Then go straight on.",
+        "ms": "Belok kiri di selekoh bank itu. Selepas itu jalan terus."
+      }
+    },
+    {
+      "text": "{右|みぎ}‿に {mark}‿が あります。わたし‿の うち‿は、{mark}‿の となり‿の {建物|たてもの}‿です。",
+      "meaning": {
+        "en": "On the right you will see {mark}. My home is in the building next to {mark}.",
+        "ms": "Di sebelah kanan ada {mark}. Rumah saya di bangunan sebelah {mark}."
+      }
+    },
+    {
+      "text": "{部屋|へや}‿は {floor}‿です。エレベーター‿が あります。{階段|かいだん}‿も あります。",
+      "meaning": {
+        "en": "The flat is on the {floor}. There's a lift. There are stairs too.",
+        "ms": "Rumah saya di {floor}. Ada lif. Ada tangga juga."
+      }
+    },
+    {
+      "text": "うち‿に {猫|ねこ}‿が います。いっしょに {晩|ばん}ごはん‿を {食|た}べましょう。",
+      "meaning": {
+        "en": "There's a cat at home. Let's have dinner together.",
+        "ms": "Ada kucing di rumah. Mari makan malam bersama-sama."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "ride",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How should the friend come from the station?",
+          "ja": "駅から何で行きますか。",
+          "ms": "Bagaimanakah kawan itu datang dari stesen?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "min",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long does it take?",
+          "ja": "どのぐらいかかりますか。",
+          "ms": "Berapa lama perjalanannya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "mark",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is next to the building?",
+          "ja": "建物のとなりに何がありますか。",
+          "ms": "Apakah yang ada di sebelah bangunan itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "floor",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which floor is the flat on?",
+          "ja": "部屋は何階ですか。",
+          "ms": "Rumah itu di tingkat berapa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "min",
+      "q": {
+        "text": "{min} かかります。",
+        "meaning": {
+          "en": "It takes {min}.",
+          "ja": "{min}かかります。",
+          "ms": "Mengambil masa {min}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "floor",
+      "q": {
+        "text": "{部屋|へや}‿は {floor}‿です。",
+        "meaning": {
+          "en": "The flat is on the {floor}.",
+          "ja": "部屋は{floor}です。",
+          "ms": "Rumah itu di {floor}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does the friend get off?",
+          "ja": "友だちはどこで降りますか。",
+          "ms": "Di manakah kawan itu turun?"
+        }
+      },
+      "options": [
+        {
+          "text": "{駅|えき}‿の {前|まえ}‿です。",
+          "meaning": {
+            "en": "In front of the station.",
+            "ja": "駅の前です。",
+            "ms": "Di hadapan stesen."
+          }
+        },
+        {
+          "text": "{銀行|ぎんこう}‿の {前|まえ}‿です。",
+          "meaning": {
+            "en": "In front of the bank.",
+            "ja": "銀行の前です。",
+            "ms": "Di hadapan bank."
+          }
+        },
+        {
+          "text": "{公園|こうえん}‿の {中|なか}‿です。",
+          "meaning": {
+            "en": "Inside the park.",
+            "ja": "公園の中です。",
+            "ms": "Di dalam taman."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who or what is at home?",
+          "ja": "うちに何がいますか。",
+          "ms": "Apakah yang ada di rumah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{猫|ねこ}‿です。",
+          "meaning": {
+            "en": "A cat.",
+            "ja": "猫です。",
+            "ms": "Kucing."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿です。",
+          "meaning": {
+            "en": "A child.",
+            "ja": "子どもです。",
+            "ms": "Kanak-kanak."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿です。",
+          "meaning": {
+            "en": "A teacher.",
+            "ja": "先生です。",
+            "ms": "Guru."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
