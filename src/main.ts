@@ -22,7 +22,9 @@ import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
 import { renderSemak } from './views/semak';
 import { renderUjian } from './views/ujian';
+import { drillPacks } from './core/latihan';
 import { renderSilap } from './views/silap';
+import { renderLatihan } from './views/latihan';
 import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { renderTahap3 } from './views/tahap3';
@@ -175,6 +177,9 @@ function renderRoute(): void {
       return renderTahap3(root, go, arg, sub);
     case 'silap':
       return renderSilap(root, go, arg, sub, extra);
+    case 'latihan':
+      // A course's own drills (the Malay ones are the trainers above).
+      return drillPacks().length ? renderLatihan(root, go, arg, sub) : renderHome(root, nav);
     case 'konsep':
       return renderKonsep(root, go, arg);
     case 'bacaan':

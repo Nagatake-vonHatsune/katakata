@@ -69,6 +69,11 @@ describe('a pack with a mistake fails', () => {
     ['the same word twice', (c) => (c.packs[0].cards[4].text = c.packs[0].cards[3].text), /is already en-c01-004/],
     ['a word in the reading not taught yet', (c) => (c.readings[0].lines[0].text = 'Good morning, passenger.'), /reading «Good morning, passenger.» uses «passenger»/],
     ['no reading', (c) => (c.readings = []), /chapter 1 has no reading/],
+    ['a drill word not taught yet', (c) => (c.drills[0].steps[0].items[0].gap[2] = ', passenger.'), /step a «Good morning, passenger.» uses «passenger»/],
+    ['a drill slip that is right', (c) => (c.drills[0].steps[0].items[0].wrong[0][0] = 'Good morning'), /is offered as wrong and is right/],
+    ['a drill slip with no reason', (c) => delete c.drills[1].slips.am_i, /slip «am_i» for «am» has no words/],
+    ['two drill items with one meaning', (c) => (c.drills[4].steps[0].items[1].meaning.ms = c.drills[4].steps[0].items[0].meaning.ms), /have the same ms meaning/],
+    ['an English drill cue that is the sentence', (c) => (c.drills[1].steps[0].items[0].meaning.en = 'I am from Osaka.'), /its en meaning is the sentence itself/],
   ];
   for (const [name, spoil, want] of cases)
     it(name, () => {

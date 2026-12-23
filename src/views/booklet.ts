@@ -17,7 +17,7 @@ import type { Shown } from '../core/nombor';
 import { loadChapter } from '../core/guru';
 import type { SambungShown } from '../core/sambung';
 import type { SifatShown } from '../core/sifat';
-import { SILAP_PACK_ICON, SILAP_PACK_MS, type SilapQuestion } from '../core/silap';
+import { SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId, type SilapQuestion } from '../core/silap';
 import { h } from '../core/ui';
 import { promptKey as bandingPrompt } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
@@ -351,7 +351,7 @@ function blockEls(p: Paper, b: BookletBlock): HTMLElement[] {
     case 'bacaan':
       return passage(p, b.passage);
     case 'silap':
-      return silapItems(p, `${SILAP_PACK_ICON[b.step.pack]} ${SILAP_PACK_MS[b.step.pack]} · ${b.step.id.toUpperCase()} · ${b.step.ms}`, b.questions);
+      return silapItems(p, `${SILAP_PACK_ICON[b.step.pack as SilapPackId]} ${SILAP_PACK_MS[b.step.pack as SilapPackId]} · ${b.step.id.toUpperCase()} · ${b.step.ms}`, b.questions);
     case 'imbuhan':
       return imbuhanItems(p, IMB_PART_MS[b.part] ?? b.part, b.questions);
     case 'guru': {
