@@ -53,6 +53,7 @@ async function seed(page, state) {
   page.on('pageerror', (e) => errors.push(e.message));
   const posts = [];
   let offline = false;
+  page.on('requestfailed', (r) => console.log('request failed:', r.url(), r.failure()?.errorText));
   await ctx.route('https://docs.google.com/**', (route) => {
     if (offline) return route.abort('internetdisconnected');
     posts.push({ url: route.request().url(), body: new URLSearchParams(route.request().postData() || '') });
@@ -78,7 +79,9 @@ async function seed(page, state) {
     await shot('02-sheet');
     await page.getByTestId('flag-send').click();
     await page.waitForFunction(() => document.querySelector('[data-testid=flag-status]')?.textContent);
-    assert(posts.length === 1, 'Send posts one report');
+    const status1 = await page.getByTestId('flag-status').textContent();
+    const box1 = await page.evaluate(() => localStorage.getItem('katakata-flag-outbox'));
+    assert(posts.length === 1, `Send posts one report (posts ${posts.length}, status «${status1}», outbox ${box1})`);
     const b = posts[0].body;
     assert(posts[0].url === form.action, "it goes to the teacher's form only");
     assert(b.get(E.who) === 'Teacher', 'Who: Teacher');
