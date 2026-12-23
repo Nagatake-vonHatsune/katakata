@@ -3,6 +3,7 @@ import { content, frameMeaning, gloss, srsKey, support } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { passageFor } from '../core/bacaan';
+import { drillPack } from '../core/latihan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
 import { buildCari, buildDialogue, buildKad, buildSedia, buildSusun, cariCards, type Session } from '../core/session';
 import { isKnown } from '../core/srs';
@@ -83,7 +84,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       dialogueSection(chapter, nav),
       // Every chapter has a short reading passage that doubles as listening and reading aloud (Sam, 12 Dec 2026).
       passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
-      course === 'ms' ? malayDrills(chapter, nav) : null,
+      course === 'ms' ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
         ? h(
@@ -109,6 +110,12 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       ),
     ),
   );
+}
+
+/** Another course's drills for a chapter: one button to its pack. */
+function courseDrills(chapter: number, nav: ModeNav): HTMLElement | null {
+  const p = drillPack(chapter);
+  return p ? button(`🎯 ${t('mode.latihan')} · ${p.title.text}`, () => nav.go(`latihan/${p.id}`), 'btn btn-wide latihan-btn') : null;
 }
 
 /** The Malay course's drills, each on the chapter that teaches its words. */

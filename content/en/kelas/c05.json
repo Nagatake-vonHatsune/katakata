@@ -1,0 +1,1207 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c05",
+  "chapter": 5,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Food and drinks",
+    "ja": "食べ物と飲み物",
+    "ms": "Makanan dan minuman"
+  },
+  "can": {
+    "en": "Order food and drinks, say what things are like, and give a reason.",
+    "ja": "食べ物や飲み物を注文し、物の様子や理由を言うことができます。",
+    "ms": "Memesan makanan dan minuman, menerangkan sifat sesuatu, dan memberikan sebab."
+  },
+  "cards": [
+    {
+      "id": "en-c05-001",
+      "text": "rice",
+      "pos": "noun",
+      "meaning": {
+        "en": "Small white food that people in Malaysia and Japan eat every day.",
+        "ja": "ご飯・米",
+        "ms": "nasi, beras"
+      }
+    },
+    {
+      "id": "en-c05-002",
+      "text": "noodles",
+      "pos": "noun",
+      "meaning": {
+        "en": "Long, thin food in soup or on a plate.",
+        "ja": "麺",
+        "ms": "mi"
+      }
+    },
+    {
+      "id": "en-c05-003",
+      "text": "chicken",
+      "pos": "noun",
+      "meaning": {
+        "en": "A farm bird, and its meat.",
+        "ja": "鶏肉・鶏",
+        "ms": "ayam"
+      },
+      "near": [
+        "meat"
+      ]
+    },
+    {
+      "id": "en-c05-004",
+      "text": "fish",
+      "pos": "noun",
+      "meaning": {
+        "en": "An animal from the sea or a river; we eat it.",
+        "ja": "魚",
+        "ms": "ikan"
+      }
+    },
+    {
+      "id": "en-c05-005",
+      "text": "egg",
+      "pos": "noun",
+      "meaning": {
+        "en": "A hen makes it. We cook it for breakfast.",
+        "ja": "卵",
+        "ms": "telur"
+      }
+    },
+    {
+      "id": "en-c05-006",
+      "text": "vegetables",
+      "pos": "noun",
+      "meaning": {
+        "en": "Plants we eat, like carrots.",
+        "ja": "野菜",
+        "ms": "sayur-sayuran"
+      }
+    },
+    {
+      "id": "en-c05-007",
+      "text": "fruit",
+      "pos": "noun",
+      "meaning": {
+        "en": "Sweet food from trees, like a mango.",
+        "ja": "果物",
+        "ms": "buah-buahan"
+      }
+    },
+    {
+      "id": "en-c05-008",
+      "text": "bread",
+      "pos": "noun",
+      "meaning": {
+        "en": "You make it from flour, and eat it with butter.",
+        "ja": "パン",
+        "ms": "roti"
+      }
+    },
+    {
+      "id": "en-c05-009",
+      "text": "soup",
+      "pos": "noun",
+      "meaning": {
+        "en": "Hot food in a bowl. You use a spoon.",
+        "ja": "スープ",
+        "ms": "sup"
+      }
+    },
+    {
+      "id": "en-c05-010",
+      "text": "water",
+      "pos": "noun",
+      "meaning": {
+        "en": "A clear drink, with no colour.",
+        "ja": "水",
+        "ms": "air"
+      },
+      "near": [
+        "ice"
+      ]
+    },
+    {
+      "id": "en-c05-011",
+      "text": "juice",
+      "pos": "noun",
+      "meaning": {
+        "en": "A drink from fruit.",
+        "ja": "ジュース（果汁）",
+        "ms": "jus"
+      }
+    },
+    {
+      "id": "en-c05-012",
+      "text": "ice",
+      "pos": "noun",
+      "meaning": {
+        "en": "Cold, hard water.",
+        "ja": "氷",
+        "ms": "ais"
+      },
+      "near": [
+        "water"
+      ]
+    },
+    {
+      "id": "en-c05-013",
+      "text": "sugar",
+      "pos": "noun",
+      "meaning": {
+        "en": "It makes coffee sweet.",
+        "ja": "砂糖",
+        "ms": "gula"
+      }
+    },
+    {
+      "id": "en-c05-014",
+      "text": "milk",
+      "pos": "noun",
+      "meaning": {
+        "en": "A white drink from cows.",
+        "ja": "牛乳・ミルク",
+        "ms": "susu"
+      }
+    },
+    {
+      "id": "en-c05-015",
+      "text": "menu",
+      "pos": "noun",
+      "meaning": {
+        "en": "The list of food in a restaurant.",
+        "ja": "メニュー",
+        "ms": "menu"
+      }
+    },
+    {
+      "id": "en-c05-016",
+      "text": "restaurant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you pay for a meal.",
+        "ja": "レストラン",
+        "ms": "restoran"
+      }
+    },
+    {
+      "id": "en-c05-017",
+      "text": "table",
+      "pos": "noun",
+      "meaning": {
+        "en": "You sit at it to eat.",
+        "ja": "テーブル",
+        "ms": "meja"
+      }
+    },
+    {
+      "id": "en-c05-018",
+      "text": "bill",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper or screen showing how much you have to pay.",
+        "ja": "会計、伝票",
+        "ms": "bil"
+      },
+      "note": {
+        "en": "In Malaysia and the UK, “the bill, please”. Americans say “check”.",
+        "ja": "マレーシアやイギリスでは bill、アメリカでは check と言います。",
+        "ms": "Di Malaysia dan UK, “the bill”. Orang Amerika menyebut “check”."
+      }
+    },
+    {
+      "id": "en-c05-019",
+      "text": "I'd like",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A polite way to say “I want”.",
+        "ja": "〜をいただきたいのですが",
+        "ms": "Saya mahu (sopan)"
+      },
+      "note": {
+        "en": "“I'd” is short for “I would”. In a restaurant it is better than “I want”.",
+        "ja": "I'd は I would の短い形です。店では I want より I'd like がていねいです。",
+        "ms": "“I'd” ialah bentuk pendek “I would”. Lebih sopan daripada “I want”."
+      },
+      "forms": [
+        "would",
+        "like"
+      ],
+      "near": [
+        "want"
+      ]
+    },
+    {
+      "id": "en-c05-020",
+      "text": "want",
+      "pos": "verb",
+      "meaning": {
+        "en": "You feel you need something, or you would like it.",
+        "ja": "ほしい・〜したい",
+        "ms": "mahu, hendak"
+      },
+      "near": [
+        "I'd like"
+      ]
+    },
+    {
+      "id": "en-c05-021",
+      "text": "without",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Not having it: tea without sugar.",
+        "ja": "〜なしの・〜抜きの",
+        "ms": "tanpa"
+      }
+    },
+    {
+      "id": "en-c05-022",
+      "text": "sweet",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It tastes of sugar.",
+        "ja": "甘い",
+        "ms": "manis"
+      }
+    },
+    {
+      "id": "en-c05-023",
+      "text": "salty",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It tastes of salt, like the sea.",
+        "ja": "しょっぱい",
+        "ms": "masin"
+      }
+    },
+    {
+      "id": "en-c05-024",
+      "text": "sour",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It tastes like a lemon.",
+        "ja": "酸っぱい",
+        "ms": "masam"
+      }
+    },
+    {
+      "id": "en-c05-025",
+      "text": "spicy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Hot in taste, with chilli.",
+        "ja": "辛い",
+        "ms": "pedas"
+      }
+    },
+    {
+      "id": "en-c05-026",
+      "text": "hot",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It can burn you; the weather in Malaysia.",
+        "ja": "熱い・暑い",
+        "ms": "panas"
+      },
+      "note": {
+        "en": "“Hot” is for both 熱い and 暑い. For chilli, “spicy” is clearer.",
+        "ja": "熱い・暑いの両方に使えます。辛いときは spicy の方がはっきりします。",
+        "ms": "“Hot” untuk suhu. Untuk rasa cili, “spicy” lebih jelas."
+      }
+    },
+    {
+      "id": "en-c05-027",
+      "text": "cold",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Like ice; not hot.",
+        "ja": "冷たい・寒い",
+        "ms": "sejuk"
+      }
+    },
+    {
+      "id": "en-c05-028",
+      "text": "delicious",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It tastes very good.",
+        "ja": "おいしい",
+        "ms": "sedap"
+      },
+      "note": {
+        "en": "It is already strong: “It's delicious!”, no “very”.",
+        "ja": "それだけで「とてもおいしい」という意味です。very は付けません。",
+        "ms": "Sudah bermaksud “sangat sedap”. Jangan tambah “very”."
+      },
+      "near": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "en-c05-029",
+      "text": "fresh",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Just picked, caught or made.",
+        "ja": "新鮮な",
+        "ms": "segar"
+      },
+      "near": [
+        "delicious"
+      ]
+    },
+    {
+      "id": "en-c05-030",
+      "text": "big",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A lot of size: an elephant.",
+        "ja": "大きい",
+        "ms": "besar"
+      }
+    },
+    {
+      "id": "en-c05-031",
+      "text": "small",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not much size: a mouse.",
+        "ja": "小さい",
+        "ms": "kecil"
+      }
+    },
+    {
+      "id": "en-c05-032",
+      "text": "old",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not new; many years in use.",
+        "ja": "古い",
+        "ms": "lama"
+      },
+      "note": {
+        "en": "For people it means many years of age: an old man.",
+        "ja": "人に使うと「年をとった」という意味です。",
+        "ms": "Untuk orang, maksudnya tua: an old man."
+      },
+      "near": [
+        "dirty"
+      ]
+    },
+    {
+      "id": "en-c05-033",
+      "text": "colour",
+      "pos": "noun",
+      "meaning": {
+        "en": "Red, blue, green and so on.",
+        "ja": "色",
+        "ms": "warna"
+      }
+    },
+    {
+      "id": "en-c05-034",
+      "text": "red",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of a ripe tomato.",
+        "ja": "赤い",
+        "ms": "merah"
+      }
+    },
+    {
+      "id": "en-c05-035",
+      "text": "blue",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of the sky on a clear day.",
+        "ja": "青い",
+        "ms": "biru"
+      }
+    },
+    {
+      "id": "en-c05-036",
+      "text": "green",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of leaves.",
+        "ja": "緑の",
+        "ms": "hijau"
+      }
+    },
+    {
+      "id": "en-c05-037",
+      "text": "white",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of milk.",
+        "ja": "白い",
+        "ms": "putih"
+      }
+    },
+    {
+      "id": "en-c05-038",
+      "text": "black",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of the sky at night.",
+        "ja": "黒い",
+        "ms": "hitam"
+      }
+    },
+    {
+      "id": "en-c05-039",
+      "text": "clean",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Washed; with no dirt.",
+        "ja": "清潔な・きれいな",
+        "ms": "bersih"
+      }
+    },
+    {
+      "id": "en-c05-040",
+      "text": "dirty",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not clean.",
+        "ja": "汚い",
+        "ms": "kotor"
+      },
+      "near": [
+        "old"
+      ]
+    },
+    {
+      "id": "en-c05-041",
+      "text": "quiet",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Making little or no noise; not talking.",
+        "ja": "静か",
+        "ms": "senyap, sunyi"
+      }
+    },
+    {
+      "id": "en-c05-042",
+      "text": "noisy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of loud sound.",
+        "ja": "うるさい",
+        "ms": "bising"
+      }
+    },
+    {
+      "id": "en-c05-043",
+      "text": "too",
+      "pos": "degree adverb",
+      "meaning": {
+        "en": "More than is good: too hot to drink.",
+        "ja": "〜すぎる",
+        "ms": "terlalu"
+      },
+      "note": {
+        "en": "“Too” is a problem: “too spicy” = you cannot eat it. “Very spicy” can be good.",
+        "ja": "too は「〜すぎて困る」、very は「とても」です。",
+        "ms": "“Too” bermaksud ada masalah; “very” hanya menguatkan sifat."
+      }
+    },
+    {
+      "id": "en-c05-044",
+      "text": "but",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It joins two different ideas.",
+        "ja": "でも・〜が",
+        "ms": "tetapi"
+      }
+    },
+    {
+      "id": "en-c05-045",
+      "text": "because",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It gives the reason.",
+        "ja": "〜から・なぜなら",
+        "ms": "kerana, sebab"
+      },
+      "note": {
+        "en": "The reason comes after it: “I'm tired because I work late”.",
+        "ja": "理由は because の後に来ます。日本語の「〜から」とは順番が逆です。",
+        "ms": "Sebab datang selepas “because”."
+      }
+    },
+    {
+      "id": "en-c05-046",
+      "text": "why",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks for the reason.",
+        "ja": "なぜ・どうして",
+        "ms": "mengapa"
+      }
+    },
+    {
+      "id": "en-c05-047",
+      "text": "hungry",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You need food.",
+        "ja": "お腹がすいた",
+        "ms": "lapar"
+      }
+    },
+    {
+      "id": "en-c05-048",
+      "text": "thirsty",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You need a drink.",
+        "ja": "のどが渇いた",
+        "ms": "dahaga"
+      }
+    },
+    {
+      "id": "en-c05-049",
+      "text": "full",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You cannot eat any more.",
+        "ja": "お腹がいっぱいの",
+        "ms": "kenyang"
+      }
+    },
+    {
+      "id": "en-c05-050",
+      "text": "favourite",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The one you like best.",
+        "ja": "いちばん好きな。",
+        "ms": "kegemaran"
+      },
+      "note": {
+        "en": "“My favourite food is …”: no “most” before it.",
+        "ja": "favourite だけで「いちばん好き」です。most は付けません。",
+        "ms": "“Favourite” sudah bermaksud paling suka. Jangan tambah “most”."
+      }
+    },
+    {
+      "id": "en-c05-051",
+      "text": "order",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask for food, drinks or things you want to buy.",
+        "ja": "注文する",
+        "ms": "memesan"
+      }
+    },
+    {
+      "id": "en-c05-052",
+      "text": "so",
+      "pos": "adverb",
+      "meaning": {
+        "en": "For that reason.",
+        "ja": "だから・それで",
+        "ms": "jadi, oleh itu"
+      }
+    },
+    {
+      "id": "en-c05-053",
+      "text": "meat",
+      "pos": "noun",
+      "meaning": {
+        "en": "Beef, lamb or chicken.",
+        "ja": "肉",
+        "ms": "daging"
+      },
+      "near": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "en-c05-054",
+      "text": "taste",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have a flavour: it tastes good.",
+        "ja": "〜な味がする",
+        "ms": "rasanya"
+      },
+      "note": {
+        "en": "“It tastes sweet”: no “is” with it.",
+        "ja": "It tastes sweet. と言います。is は要りません。",
+        "ms": "“It tastes sweet”, tanpa “is”."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c05-f01",
+      "pattern": "I'd like ___, please.",
+      "sentences": [
+        {
+          "text": "I'd like chicken rice, please.",
+          "meaning": {
+            "en": "You order your lunch politely: a bird and something white.",
+            "ja": "チキンライスをお願いします。",
+            "ms": "Saya mahu nasi ayam."
+          }
+        },
+        {
+          "text": "I'd like a cold tea without sugar, please.",
+          "meaning": {
+            "en": "You want something from leaves, with ice and not sweet.",
+            "ja": "砂糖なしの冷たい紅茶をお願いします。",
+            "ms": "Saya mahu teh sejuk tanpa gula."
+          }
+        },
+        {
+          "text": "I'd like a table for four, please.",
+          "meaning": {
+            "en": "You come to a restaurant with your family: you are four people.",
+            "ja": "四人のテーブルをお願いします。",
+            "ms": "Saya mahu meja untuk empat orang."
+          }
+        },
+        {
+          "text": "Can I have the menu, please?",
+          "meaning": {
+            "en": "You sit down in a restaurant. You want to see the list of food.",
+            "ja": "メニューをいただけますか。",
+            "ms": "Boleh saya lihat menu?"
+          }
+        },
+        {
+          "text": "Can we have the bill, please?",
+          "meaning": {
+            "en": "You and your friends finish your meal and want to pay.",
+            "ja": "お会計をお願いします。",
+            "ms": "Boleh kami dapatkan bil?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f02",
+      "pattern": "This is a ___ (noun).",
+      "sentences": [
+        {
+          "text": "This is a clean restaurant.",
+          "meaning": {
+            "en": "You like this place to eat. There is no dirt.",
+            "ja": "ここは清潔なレストランです。",
+            "ms": "Ini restoran yang bersih."
+          }
+        },
+        {
+          "text": "I have a small red bag.",
+          "meaning": {
+            "en": "You carry your things in it. You say the size, then the colour.",
+            "ja": "私は小さくて赤いかばんを持っています。",
+            "ms": "Saya ada beg kecil berwarna merah."
+          }
+        },
+        {
+          "text": "She has a new blue bag.",
+          "meaning": {
+            "en": "A woman carries her things in it. It is not old, and it is the colour of the sky.",
+            "ja": "彼女は新しい青いかばんを持っています。",
+            "ms": "Dia ada beg baharu berwarna biru."
+          }
+        },
+        {
+          "text": "I don't like cold coffee.",
+          "meaning": {
+            "en": "You enjoy the black drink only when it is hot.",
+            "ja": "冷たいコーヒーは好きではありません。",
+            "ms": "Saya tidak suka kopi sejuk."
+          }
+        },
+        {
+          "text": "That's an old school.",
+          "meaning": {
+            "en": "You talk about a building with many years. Children learn there.",
+            "ja": "あれは古い学校です。",
+            "ms": "Itu sekolah lama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f03",
+      "pattern": "It's (not) ___.",
+      "sentences": [
+        {
+          "text": "This soup is very hot.",
+          "meaning": {
+            "en": "You have a bowl in front of you. It can burn you.",
+            "ja": "このスープはとても熱いです。",
+            "ms": "Sup ini sangat panas."
+          }
+        },
+        {
+          "text": "The fish isn't fresh.",
+          "meaning": {
+            "en": "You do not want what they caught in the sea. It is from last week.",
+            "ja": "この魚は新鮮ではありません。",
+            "ms": "Ikan ini tidak segar."
+          }
+        },
+        {
+          "text": "It tastes sweet, but it's not juice.",
+          "meaning": {
+            "en": "You drink something and think of sugar, but it is not from fruit.",
+            "ja": "甘い味がしますが、ジュースではありません。",
+            "ms": "Rasanya manis, tetapi bukan jus."
+          }
+        },
+        {
+          "text": "Is this chicken spicy?",
+          "meaning": {
+            "en": "You do not like chilli. You ask about the meat before you order.",
+            "ja": "この鶏肉は辛いですか。",
+            "ms": "Adakah ayam ini pedas?"
+          }
+        },
+        {
+          "text": "What colour is your bag?",
+          "meaning": {
+            "en": "You look for a friend's bag. You ask: red, blue, black?",
+            "ja": "かばんは何色ですか。",
+            "ms": "Apakah warna beg anda?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f04",
+      "pattern": "It's too ___.",
+      "sentences": [
+        {
+          "text": "It's too spicy for me.",
+          "meaning": {
+            "en": "You cannot eat the food because of the chilli.",
+            "ja": "私には辛すぎます。",
+            "ms": "Ini terlalu pedas untuk saya."
+          }
+        },
+        {
+          "text": "This coffee is too hot for me now.",
+          "meaning": {
+            "en": "The black drink burns you. You need to wait.",
+            "ja": "このコーヒーは、今の私には熱すぎます。",
+            "ms": "Kopi ini terlalu panas untuk saya sekarang."
+          }
+        },
+        {
+          "text": "The restaurant is too noisy.",
+          "meaning": {
+            "en": "You cannot hear your friends because of the loud sound.",
+            "ja": "レストランがうるさすぎます。",
+            "ms": "Restoran itu terlalu bising."
+          }
+        },
+        {
+          "text": "That bag is too expensive, so I don't want it.",
+          "meaning": {
+            "en": "The price is RM900. You leave it in the shop.",
+            "ja": "あのかばんは高すぎるので、いりません。",
+            "ms": "Beg itu terlalu mahal, jadi saya tidak mahu."
+          }
+        },
+        {
+          "text": "Is it too sweet for you?",
+          "meaning": {
+            "en": "You make tea for a guest and worry about the sugar.",
+            "ja": "甘すぎますか。",
+            "ms": "Adakah ini terlalu manis untuk anda?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f05",
+      "pattern": "It's ___, but ___.",
+      "sentences": [
+        {
+          "text": "It's delicious, but a bit salty.",
+          "meaning": {
+            "en": "The food is very good. One small problem: it tastes of the sea.",
+            "ja": "おいしいですが、少ししょっぱいです。",
+            "ms": "Sedap, tetapi masin sedikit."
+          }
+        },
+        {
+          "text": "The office is small, but it's quiet.",
+          "meaning": {
+            "en": "The rooms are not big. The good point: no loud sound.",
+            "ja": "オフィスは小さいですが、静かです。",
+            "ms": "Pejabat itu kecil, tetapi senyap."
+          }
+        },
+        {
+          "text": "This tea is cold, but it tastes good.",
+          "meaning": {
+            "en": "Your drink from leaves is not hot any more. You still like it.",
+            "ja": "この紅茶は冷めていますが、おいしいです。",
+            "ms": "Teh ini sudah sejuk, tetapi rasanya sedap."
+          }
+        },
+        {
+          "text": "I like fruit, but I don't like vegetables.",
+          "meaning": {
+            "en": "You enjoy a mango. You do not enjoy carrots.",
+            "ja": "果物は好きですが、野菜は好きではありません。",
+            "ms": "Saya suka buah-buahan, tetapi saya tidak suka sayur-sayuran."
+          }
+        },
+        {
+          "text": "I'm thirsty, but this water is dirty.",
+          "meaning": {
+            "en": "You need a drink. You see dirt in the glass.",
+            "ja": "のどが渇いていますが、この水は汚れています。",
+            "ms": "Saya dahaga, tetapi air ini kotor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f06",
+      "pattern": "Why ___? Because ___.",
+      "sentences": [
+        {
+          "text": "Why do you like this restaurant?",
+          "meaning": {
+            "en": "A friend always eats at one place. You ask for the reason.",
+            "ja": "どうしてこのレストランが好きなのですか。",
+            "ms": "Mengapa anda suka restoran ini?"
+          }
+        },
+        {
+          "text": "Because the food is fresh and cheap.",
+          "meaning": {
+            "en": "Someone asks why you like a place. The fish is from this morning, and the price is good.",
+            "ja": "食べ物が新鮮で安いからです。",
+            "ms": "Kerana makanannya segar dan murah."
+          }
+        },
+        {
+          "text": "I'm hungry because I never eat breakfast.",
+          "meaning": {
+            "en": "It is 11 a.m. You need food. You say the reason: nothing in the morning.",
+            "ja": "朝ごはんを食べないので、お腹がすいています。",
+            "ms": "Saya lapar kerana saya tidak pernah bersarapan."
+          }
+        },
+        {
+          "text": "Why isn't she eating?",
+          "meaning": {
+            "en": "A woman sits at the table with her food. You ask for the reason.",
+            "ja": "彼女はどうして食べていないのですか。",
+            "ms": "Mengapa dia tidak makan?"
+          }
+        },
+        {
+          "text": "I don't eat meat, so I'd like the fish.",
+          "meaning": {
+            "en": "You say why you do not order chicken, and what you want.",
+            "ja": "肉は食べないので、魚をお願いします。",
+            "ms": "Saya tidak makan daging, jadi saya mahu ikan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c05-f07",
+      "pattern": "My favourite ___ is ___.",
+      "sentences": [
+        {
+          "text": "My favourite colour is green.",
+          "meaning": {
+            "en": "The one you like best is the colour of leaves.",
+            "ja": "いちばん好きな色は緑です。",
+            "ms": "Warna kegemaran saya hijau."
+          }
+        },
+        {
+          "text": "What's your favourite Malaysian food?",
+          "meaning": {
+            "en": "You ask a friend about the thing they like best to eat in KL.",
+            "ja": "いちばん好きなマレーシア料理は何ですか。",
+            "ms": "Apakah makanan Malaysia kegemaran anda?"
+          }
+        },
+        {
+          "text": "Her favourite drink is cold milk.",
+          "meaning": {
+            "en": "A woman likes one white drink best. It is not hot.",
+            "ja": "彼女のいちばん好きな飲み物は冷たい牛乳です。",
+            "ms": "Minuman kegemarannya ialah susu sejuk."
+          }
+        },
+        {
+          "text": "My son's favourite food is fish soup.",
+          "meaning": {
+            "en": "Your boy likes something hot in a bowl, from the sea.",
+            "ja": "息子のいちばん好きな食べ物は魚のスープです。",
+            "ms": "Makanan kegemaran anak lelaki saya ialah sup ikan."
+          }
+        },
+        {
+          "text": "Is spicy food your favourite?",
+          "meaning": {
+            "en": "You see a friend eat a lot of chilli. You ask.",
+            "ja": "辛い食べ物がいちばん好きですか。",
+            "ms": "Adakah makanan pedas kegemaran anda?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Lunch at a restaurant",
+      "ja": "レストランで昼ごはん",
+      "ms": "Makan tengah hari di restoran"
+    },
+    "lines": [
+      {
+        "id": "en-c05-s01",
+        "speaker": "Waiter",
+        "text": "Good afternoon. Here's the menu.",
+        "meaning": {
+          "ja": "こんにちは。メニューです。",
+          "ms": "Selamat tengah hari. Ini menunya."
+        }
+      },
+      {
+        "id": "en-c05-s02",
+        "speaker": "Ms Suzuki",
+        "text": "Thank you. Is the chicken soup spicy?",
+        "meaning": {
+          "ja": "ありがとうございます。チキンスープは辛いですか。",
+          "ms": "Terima kasih. Adakah sup ayam ini pedas?"
+        },
+        "wrong": [
+          {
+            "text": "Thank you. Is the chicken soup thirsty?",
+            "why": {
+              "en": "People are thirsty. Soup is hot, salty or spicy.",
+              "ja": "のどが渇くのは人です。スープには使いません。",
+              "ms": "Orang yang dahaga, bukan sup."
+            }
+          },
+          {
+            "text": "Thank you. Can I have the bill, please?",
+            "why": {
+              "en": "You ask for the bill after the meal. She has only just sat down.",
+              "ja": "お会計は食事の後です。まだ座ったばかりです。",
+              "ms": "Bil diminta selepas makan. Dia baru duduk."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s03",
+        "speaker": "Waiter",
+        "text": "Yes, a bit. But the fish soup isn't spicy.",
+        "meaning": {
+          "ja": "はい、少し。でも魚のスープは辛くありません。",
+          "ms": "Ya, sedikit. Tetapi sup ikan tidak pedas."
+        },
+        "wrong": [
+          {
+            "text": "Yes, a bit. Because the fish soup isn't spicy.",
+            "why": {
+              "en": "The second idea is different, so “but”, not “because”.",
+              "ja": "後の文は反対の内容なので but です。理由ではありません。",
+              "ms": "Idea kedua berlawanan, jadi “but”, bukan “because”."
+            }
+          },
+          {
+            "text": "No, it's not. But the fish soup isn't spicy.",
+            "why": {
+              "en": "If neither is spicy, “but” does not fit.",
+              "ja": "どちらも辛くないなら but は合いません。",
+              "ms": "Jika kedua-duanya tidak pedas, “but” tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s04",
+        "speaker": "Ms Suzuki",
+        "text": "Good. I'd like the fish soup with rice, please.",
+        "meaning": {
+          "ja": "よかった。魚のスープとご飯をお願いします。",
+          "ms": "Bagus. Saya mahu sup ikan dengan nasi."
+        },
+        "wrong": [
+          {
+            "text": "Good. I like the fish soup with rice, please.",
+            "why": {
+              "en": "“I like” says you enjoy it. To order, say “I'd like”.",
+              "ja": "I like は「好きです」です。注文は I'd like と言います。",
+              "ms": "“I like” bermaksud suka. Untuk memesan, sebut “I'd like”."
+            }
+          },
+          {
+            "text": "Good. I'm the fish soup with rice, please.",
+            "why": {
+              "en": "“I'm” says who you are. She is not a soup!",
+              "ja": "「私はスープです」と、人の紹介になってしまいます。日本語の「私は魚のスープです」に引かれないようにしましょう。",
+              "ms": "“I'm” bermaksud “saya ialah”. Dia bukan sup!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s05",
+        "speaker": "Waiter",
+        "text": "OK. What would you like to drink?",
+        "meaning": {
+          "ja": "かしこまりました。お飲み物は何になさいますか。",
+          "ms": "Okey. Minuman apa yang puan mahu?"
+        },
+        "wrong": [
+          {
+            "text": "OK. Why would you like to drink?",
+            "why": {
+              "en": "He asks which drink, so “What”.",
+              "ja": "飲み物の種類を聞くので What です。",
+              "ms": "Dia bertanya minuman apa, jadi “What”."
+            }
+          },
+          {
+            "text": "OK. What are you drinking now?",
+            "why": {
+              "en": "She has no drink yet.",
+              "ja": "まだ飲み物はありません。",
+              "ms": "Dia belum ada minuman."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s06",
+        "speaker": "Ms Suzuki",
+        "text": "Cold tea, please. No sugar, because I don't like sweet drinks.",
+        "meaning": {
+          "ja": "冷たい紅茶をお願いします。甘い飲み物は好きではないので、砂糖なしで。",
+          "ms": "Teh sejuk. Tanpa gula, kerana saya tidak suka minuman manis."
+        },
+        "wrong": [
+          {
+            "text": "Cold tea, please. No sugar, because I like sweet drinks.",
+            "why": {
+              "en": "If she likes sweet drinks, she wants sugar.",
+              "ja": "甘い飲み物が好きなら、砂糖を入れるはずです。",
+              "ms": "Jika dia suka minuman manis, dia mahu gula."
+            }
+          },
+          {
+            "text": "Cold tea, please. No sugar, but I don't like sweet drinks.",
+            "why": {
+              "en": "This is the reason, so “because”.",
+              "ja": "理由を言っているので because です。",
+              "ms": "Ini sebabnya, jadi “because”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s07",
+        "speaker": "Waiter",
+        "text": "Here you are. Is the food OK?",
+        "meaning": {
+          "ja": "どうぞ。お味はいかがですか。",
+          "ms": "Silakan. Makanannya okey?"
+        },
+        "wrong": [
+          {
+            "text": "Here you are. Is he busy?",
+            "why": {
+              "en": "They talk about her food, not about a man.",
+              "ja": "料理の話です。男性の話はしていません。",
+              "ms": "Mereka bercakap tentang makanannya."
+            }
+          },
+          {
+            "text": "Goodbye. Is the food OK?",
+            "why": {
+              "en": "He brings the food. It is not time to say goodbye.",
+              "ja": "料理を持ってきたところです。別れる場面ではありません。",
+              "ms": "Dia membawa makanan. Bukan masa untuk berpisah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c05-s08",
+        "speaker": "Ms Suzuki",
+        "text": "Yes, it's delicious, but too hot for me now!",
+        "meaning": {
+          "ja": "はい、おいしいです。でも今は熱すぎます！",
+          "ms": "Ya, sedap, tetapi terlalu panas sekarang!"
+        },
+        "wrong": [
+          {
+            "text": "Yes, it's dirty, but too hot for me now!",
+            "why": {
+              "en": "Dirty food is a problem. “Yes” does not fit.",
+              "ja": "汚い（dirty）なら “Yes” とは答えません。",
+              "ms": "Makanan yang kotor ialah masalah, jadi “Yes” tidak sesuai."
+            }
+          },
+          {
+            "text": "Yes, it's delicious, so too hot for me now!",
+            "why": {
+              "en": "The two ideas are different, so “but”.",
+              "ja": "「おいしい」と「熱すぎる」は反対の内容なので but です。",
+              "ms": "Dua idea itu berlawanan, jadi “but”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c05-001",
+      "en-c05-002",
+      "en-c05-003",
+      "en-c05-004",
+      "en-c05-010",
+      "en-c05-012",
+      "en-c05-013",
+      "en-c05-019",
+      "en-c05-020",
+      "en-c05-021",
+      "en-c05-022",
+      "en-c05-025",
+      "en-c05-026",
+      "en-c05-027",
+      "en-c05-028",
+      "en-c05-030",
+      "en-c05-031",
+      "en-c05-034",
+      "en-c05-043",
+      "en-c05-044",
+      "en-c05-045",
+      "en-c05-046",
+      "en-c05-047"
+    ],
+    "patterns": [
+      "en-c05-f01",
+      "en-c05-f02",
+      "en-c05-f04",
+      "en-c05-f05",
+      "en-c05-f06"
+    ]
+  }
+}

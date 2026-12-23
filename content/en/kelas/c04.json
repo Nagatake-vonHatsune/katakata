@@ -1,0 +1,1304 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c04",
+  "chapter": 4,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Time and my day",
+    "ja": "時間と一日の生活",
+    "ms": "Masa dan hari saya"
+  },
+  "can": {
+    "en": "Tell the time, name the days, say what you do every day and what you're doing now, and ask if someone is free.",
+    "ja": "時刻や曜日を言い、毎日すること、今していることを話し、相手の都合を聞くことができます。",
+    "ms": "Menyebut masa dan hari, menceritakan rutin harian serta perkara yang sedang dibuat, dan bertanya sama ada seseorang lapang."
+  },
+  "cards": [
+    {
+      "id": "en-c04-001",
+      "text": "time",
+      "pos": "noun",
+      "meaning": {
+        "en": "Hours and minutes; what a clock shows.",
+        "ja": "時間・時刻",
+        "ms": "masa"
+      },
+      "near": [
+        "what time",
+        "when"
+      ]
+    },
+    {
+      "id": "en-c04-002",
+      "text": "what time",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about the clock.",
+        "ja": "何時",
+        "ms": "pukul berapa"
+      },
+      "near": [
+        "time",
+        "when"
+      ]
+    },
+    {
+      "id": "en-c04-003",
+      "text": "o'clock",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It says a full hour: 7:00.",
+        "ja": "〜時（ちょうど）",
+        "ms": "pukul (tepat)"
+      },
+      "note": {
+        "en": "Only for a full hour. For 7:30, say “half past seven” or “seven thirty”.",
+        "ja": "ちょうどの時刻だけに使います。7時30分は half past seven / seven thirty です。",
+        "ms": "Hanya untuk jam tepat. 7:30 = “half past seven” atau “seven thirty”."
+      }
+    },
+    {
+      "id": "en-c04-004",
+      "text": "half past",
+      "pos": "phrase",
+      "meaning": {
+        "en": "30 minutes after the hour.",
+        "ja": "〜時半",
+        "ms": "setengah (selepas jam)"
+      },
+      "note": {
+        "en": "“Half past seven” is 7:30. The hour comes last.",
+        "ja": "half past seven は7時半です。時（じ）の数字が後に来ます。",
+        "ms": "“Half past seven” = 7:30, sama seperti “pukul tujuh setengah”."
+      }
+    },
+    {
+      "id": "en-c04-005",
+      "text": "quarter past",
+      "pos": "phrase",
+      "meaning": {
+        "en": "15 minutes after the hour.",
+        "ja": "〜時15分",
+        "ms": "suku (selepas jam)"
+      }
+    },
+    {
+      "id": "en-c04-006",
+      "text": "quarter to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "15 minutes before the hour.",
+        "ja": "〜時15分前",
+        "ms": "lagi suku (sebelum jam)"
+      },
+      "note": {
+        "en": "“Quarter to eight” is 7:45, not 8:15.",
+        "ja": "quarter to eight は7時45分です。8時15分ではありません。",
+        "ms": "“Quarter to eight” = 7:45, bukan 8:15."
+      }
+    },
+    {
+      "id": "en-c04-007",
+      "text": "on",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Before a day: on Monday.",
+        "ja": "〜曜日に",
+        "ms": "pada (hari)"
+      },
+      "note": {
+        "en": "At a time, on a day, in a month: at nine, on Friday, in the morning.",
+        "ja": "時刻は at、曜日は on、朝・月は in です。",
+        "ms": "Pukul → at, hari → on, pagi/bulan → in."
+      }
+    },
+    {
+      "id": "en-c04-008",
+      "text": "Monday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Sunday.",
+        "ja": "月曜日",
+        "ms": "Isnin"
+      }
+    },
+    {
+      "id": "en-c04-009",
+      "text": "Tuesday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Monday.",
+        "ja": "火曜日",
+        "ms": "Selasa"
+      }
+    },
+    {
+      "id": "en-c04-010",
+      "text": "Wednesday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Tuesday.",
+        "ja": "水曜日",
+        "ms": "Rabu"
+      },
+      "note": {
+        "en": "Say WENZ-day: the first “d” is silent.",
+        "ja": "最初の d は読みません（ウェンズデイ）。",
+        "ms": "Sebut WENZ-day; huruf “d” pertama tidak disebut."
+      }
+    },
+    {
+      "id": "en-c04-011",
+      "text": "Thursday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Wednesday.",
+        "ja": "木曜日",
+        "ms": "Khamis"
+      }
+    },
+    {
+      "id": "en-c04-012",
+      "text": "Friday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Thursday.",
+        "ja": "金曜日",
+        "ms": "Jumaat"
+      }
+    },
+    {
+      "id": "en-c04-013",
+      "text": "Saturday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Friday.",
+        "ja": "土曜日",
+        "ms": "Sabtu"
+      }
+    },
+    {
+      "id": "en-c04-014",
+      "text": "Sunday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day after Saturday.",
+        "ja": "日曜日",
+        "ms": "Ahad"
+      }
+    },
+    {
+      "id": "en-c04-015",
+      "text": "week",
+      "pos": "noun",
+      "meaning": {
+        "en": "Seven days.",
+        "ja": "週",
+        "ms": "minggu"
+      }
+    },
+    {
+      "id": "en-c04-016",
+      "text": "every",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Each one: every morning, every Friday.",
+        "ja": "毎〜",
+        "ms": "setiap"
+      },
+      "near": [
+        "every day"
+      ]
+    },
+    {
+      "id": "en-c04-017",
+      "text": "every day",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Monday to Sunday, with no day off.",
+        "ja": "毎日",
+        "ms": "setiap hari"
+      },
+      "near": [
+        "every"
+      ]
+    },
+    {
+      "id": "en-c04-018",
+      "text": "always",
+      "pos": "adverb",
+      "meaning": {
+        "en": "All the time: 100%.",
+        "ja": "いつも・必ず",
+        "ms": "sentiasa, selalu"
+      },
+      "note": {
+        "en": "It comes before the verb: “I always read”. With “am, is, are”, it comes after: “He's always busy”.",
+        "ja": "動詞の前に置きます（I always read）。be 動詞なら後ろです（He's always busy）。",
+        "ms": "Sebelum kata kerja: “I always read”. Selepas am/is/are: “He's always busy”."
+      },
+      "near": [
+        "usually"
+      ]
+    },
+    {
+      "id": "en-c04-019",
+      "text": "usually",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Most of the time.",
+        "ja": "普段は・たいてい",
+        "ms": "biasanya"
+      },
+      "near": [
+        "always"
+      ]
+    },
+    {
+      "id": "en-c04-020",
+      "text": "sometimes",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Now and again, not always.",
+        "ja": "時々",
+        "ms": "kadang-kadang"
+      }
+    },
+    {
+      "id": "en-c04-021",
+      "text": "never",
+      "pos": "adverb",
+      "meaning": {
+        "en": "At no time: 0%.",
+        "ja": "一度も〜ない・決して〜ない",
+        "ms": "tidak pernah"
+      },
+      "note": {
+        "en": "“Never” is already “not”: “I never drink coffee”, no “don't”.",
+        "ja": "never だけで否定になります。don't は要りません。",
+        "ms": "“Never” sudah bermaksud tidak. Jangan tambah “don't”."
+      }
+    },
+    {
+      "id": "en-c04-022",
+      "text": "get up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave your bed in the morning.",
+        "ja": "起きる（床を出る）",
+        "ms": "bangun"
+      },
+      "near": [
+        "go to bed"
+      ]
+    },
+    {
+      "id": "en-c04-023",
+      "text": "breakfast",
+      "pos": "noun",
+      "meaning": {
+        "en": "The meal you eat in the morning.",
+        "ja": "朝ごはん",
+        "ms": "sarapan"
+      },
+      "note": {
+        "en": "“Have breakfast”, with no “a” or “the”.",
+        "ja": "have breakfast と言い、a や the は付けません。",
+        "ms": "“Have breakfast”, tanpa “a” atau “the”."
+      }
+    },
+    {
+      "id": "en-c04-024",
+      "text": "lunch",
+      "pos": "noun",
+      "meaning": {
+        "en": "The meal you eat in the middle of the day.",
+        "ja": "昼ごはん",
+        "ms": "makan tengah hari"
+      }
+    },
+    {
+      "id": "en-c04-025",
+      "text": "dinner",
+      "pos": "noun",
+      "meaning": {
+        "en": "The big meal in the evening.",
+        "ja": "晩ごはん",
+        "ms": "makan malam"
+      }
+    },
+    {
+      "id": "en-c04-026",
+      "text": "have a shower",
+      "pos": "verb",
+      "meaning": {
+        "en": "To wash your body under water.",
+        "ja": "シャワーを浴びる",
+        "ms": "mandi"
+      }
+    },
+    {
+      "id": "en-c04-027",
+      "text": "start",
+      "pos": "verb",
+      "meaning": {
+        "en": "To begin.",
+        "ja": "始まる・始める",
+        "ms": "bermula, mula"
+      }
+    },
+    {
+      "id": "en-c04-028",
+      "text": "finish",
+      "pos": "verb",
+      "meaning": {
+        "en": "To come to the end.",
+        "ja": "終わる・終える",
+        "ms": "tamat, habis"
+      }
+    },
+    {
+      "id": "en-c04-029",
+      "text": "go home",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave work or school for your house.",
+        "ja": "家に帰る",
+        "ms": "balik rumah"
+      },
+      "note": {
+        "en": "“Go home”, never “go to home”.",
+        "ja": "go home と言い、to は入れません。",
+        "ms": "“Go home”, bukan “go to home”."
+      }
+    },
+    {
+      "id": "en-c04-030",
+      "text": "go to bed",
+      "pos": "verb",
+      "meaning": {
+        "en": "To lie down for the night.",
+        "ja": "寝る（床に入る）",
+        "ms": "masuk tidur"
+      },
+      "near": [
+        "get up",
+        "sleep"
+      ]
+    },
+    {
+      "id": "en-c04-031",
+      "text": "sleep",
+      "pos": "verb",
+      "meaning": {
+        "en": "To rest with your eyes closed, at night.",
+        "ja": "眠る",
+        "ms": "tidur"
+      },
+      "near": [
+        "go to bed"
+      ]
+    },
+    {
+      "id": "en-c04-032",
+      "text": "eat",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put food in your mouth.",
+        "ja": "食べる",
+        "ms": "makan"
+      }
+    },
+    {
+      "id": "en-c04-033",
+      "text": "drink",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take in tea, coffee or water.",
+        "ja": "飲む",
+        "ms": "minum"
+      }
+    },
+    {
+      "id": "en-c04-034",
+      "text": "read",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at a book and understand it.",
+        "ja": "読む",
+        "ms": "membaca"
+      },
+      "near": [
+        "study"
+      ]
+    },
+    {
+      "id": "en-c04-035",
+      "text": "book",
+      "pos": "noun",
+      "meaning": {
+        "en": "You read it. It has many pages.",
+        "ja": "本",
+        "ms": "buku"
+      }
+    },
+    {
+      "id": "en-c04-036",
+      "text": "cook",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make food.",
+        "ja": "料理する",
+        "ms": "memasak"
+      }
+    },
+    {
+      "id": "en-c04-037",
+      "text": "study",
+      "pos": "verb",
+      "meaning": {
+        "en": "To learn about something, at a desk or in class.",
+        "ja": "勉強する",
+        "ms": "belajar"
+      },
+      "near": [
+        "read"
+      ]
+    },
+    {
+      "id": "en-c04-038",
+      "text": "watch",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at a film or a game for some time.",
+        "ja": "（番組・映画を）見る",
+        "ms": "menonton"
+      }
+    },
+    {
+      "id": "en-c04-039",
+      "text": "TV",
+      "pos": "noun",
+      "meaning": {
+        "en": "A screen at home for news, films and games.",
+        "ja": "テレビ",
+        "ms": "televisyen"
+      }
+    },
+    {
+      "id": "en-c04-040",
+      "text": "play",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do a sport or a game.",
+        "ja": "（スポーツ・ゲームを）する",
+        "ms": "bermain"
+      },
+      "note": {
+        "en": "“Play badminton”, with no “the”.",
+        "ja": "play badminton と言い、the は付けません。",
+        "ms": "“Play badminton”, tanpa “the”."
+      }
+    },
+    {
+      "id": "en-c04-041",
+      "text": "meeting",
+      "pos": "noun",
+      "meaning": {
+        "en": "A planned time when people come together to talk.",
+        "ja": "会議",
+        "ms": "mesyuarat"
+      }
+    },
+    {
+      "id": "en-c04-042",
+      "text": "class",
+      "pos": "noun",
+      "meaning": {
+        "en": "A lesson at a school.",
+        "ja": "授業・クラス",
+        "ms": "kelas"
+      }
+    },
+    {
+      "id": "en-c04-043",
+      "text": "free",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not busy",
+        "ja": "手が空いている、暇な",
+        "ms": "lapang"
+      }
+    },
+    {
+      "id": "en-c04-044",
+      "text": "when",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about a day or a time.",
+        "ja": "いつ",
+        "ms": "bila"
+      },
+      "near": [
+        "time",
+        "what time"
+      ]
+    },
+    {
+      "id": "en-c04-045",
+      "text": "before",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Earlier than.",
+        "ja": "〜の前に",
+        "ms": "sebelum"
+      },
+      "near": [
+        "early"
+      ]
+    },
+    {
+      "id": "en-c04-046",
+      "text": "after",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Later than.",
+        "ja": "〜の後に",
+        "ms": "selepas"
+      },
+      "near": [
+        "late"
+      ]
+    },
+    {
+      "id": "en-c04-047",
+      "text": "until",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Up to that time, and then it stops.",
+        "ja": "〜まで（ずっと）",
+        "ms": "sehingga, sampai"
+      },
+      "note": {
+        "en": "“I work until six”: you stop at six. “By six” is different.",
+        "ja": "「6時までずっと」は until six です。「6時までに」とは別の言い方です。",
+        "ms": "“Until six” = berterusan sehingga pukul enam."
+      }
+    },
+    {
+      "id": "en-c04-048",
+      "text": "to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "It says where you go, or when something ends.",
+        "ja": "〜へ・〜まで",
+        "ms": "ke; hingga"
+      }
+    },
+    {
+      "id": "en-c04-049",
+      "text": "early",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before the usual time.",
+        "ja": "早く",
+        "ms": "awal"
+      },
+      "near": [
+        "before"
+      ]
+    },
+    {
+      "id": "en-c04-050",
+      "text": "late",
+      "pos": "adverb",
+      "meaning": {
+        "en": "After the usual or right time.",
+        "ja": "遅く・遅れて",
+        "ms": "lewat"
+      },
+      "near": [
+        "after"
+      ]
+    },
+    {
+      "id": "en-c04-051",
+      "text": "then",
+      "pos": "adverb",
+      "meaning": {
+        "en": "After that.",
+        "ja": "それから",
+        "ms": "kemudian"
+      }
+    },
+    {
+      "id": "en-c04-052",
+      "text": "with",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Together; in the company of.",
+        "ja": "〜と一緒に",
+        "ms": "dengan, bersama"
+      }
+    },
+    {
+      "id": "en-c04-053",
+      "text": "they",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "Two or more other people.",
+        "ja": "彼ら・彼女たち",
+        "ms": "mereka"
+      },
+      "forms": [
+        "they're"
+      ]
+    },
+    {
+      "id": "en-c04-054",
+      "text": "his",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Of him: a man's.",
+        "ja": "彼の",
+        "ms": "-nya, dia (lelaki)"
+      }
+    },
+    {
+      "id": "en-c04-055",
+      "text": "her",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Of her: a woman's.",
+        "ja": "彼女の",
+        "ms": "-nya, dia (perempuan)"
+      }
+    },
+    {
+      "id": "en-c04-056",
+      "text": "does",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Do” for he, she and it, in a question.",
+        "ja": "〜しますか（he・she・it）",
+        "ms": "adakah (untuk he, she, it)"
+      },
+      "note": {
+        "en": "After “does”, the verb has no -s: “Does she work here?”",
+        "ja": "does の後の動詞に -s は付きません。Does she work here?",
+        "ms": "Selepas “does”, kata kerja tiada -s: “Does she work here?”"
+      }
+    },
+    {
+      "id": "en-c04-057",
+      "text": "doesn't",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Don't” for he, she and it.",
+        "ja": "〜しません（he・she・it）",
+        "ms": "tidak (untuk he, she, it)"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c04-f01",
+      "pattern": "It's ___ (o'clock / half past / quarter).",
+      "sentences": [
+        {
+          "text": "What time is it now?",
+          "meaning": {
+            "en": "You have no clock. You ask someone.",
+            "ja": "今、何時ですか。",
+            "ms": "Sekarang pukul berapa?"
+          }
+        },
+        {
+          "text": "It's seven o'clock in the morning.",
+          "meaning": {
+            "en": "7:00 a.m.",
+            "ja": "朝の7時です。",
+            "ms": "Pukul tujuh pagi."
+          }
+        },
+        {
+          "text": "It's half past six.",
+          "meaning": {
+            "en": "6:30",
+            "ja": "6時半です。",
+            "ms": "Pukul enam setengah."
+          }
+        },
+        {
+          "text": "It's quarter to nine. I'm late!",
+          "meaning": {
+            "en": "8:45. Your class starts soon.",
+            "ja": "9時15分前です。遅刻です！",
+            "ms": "Lagi suku pukul sembilan. Saya lewat!"
+          }
+        },
+        {
+          "text": "It's quarter past one in the afternoon.",
+          "meaning": {
+            "en": "1:15 p.m.",
+            "ja": "午後1時15分です。",
+            "ms": "Pukul satu suku petang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f02",
+      "pattern": "I ___ at ___.",
+      "sentences": [
+        {
+          "text": "I get up at six o'clock.",
+          "meaning": {
+            "en": "You leave your bed at 6:00.",
+            "ja": "私は6時に起きます。",
+            "ms": "Saya bangun pukul enam."
+          }
+        },
+        {
+          "text": "I have breakfast at half past seven.",
+          "meaning": {
+            "en": "Your morning meal is at 7:30.",
+            "ja": "7時半に朝ごはんを食べます。",
+            "ms": "Saya bersarapan pukul tujuh setengah."
+          }
+        },
+        {
+          "text": "I finish work at six and go home.",
+          "meaning": {
+            "en": "At 6:00 you stop working and leave the office.",
+            "ja": "6時に仕事を終えて、家に帰ります。",
+            "ms": "Saya habis kerja pukul enam lalu balik ke rumah."
+          }
+        },
+        {
+          "text": "I usually go to bed at eleven.",
+          "meaning": {
+            "en": "Most nights you lie down at 11:00.",
+            "ja": "普段は11時に寝ます。",
+            "ms": "Biasanya saya masuk tidur pukul sebelas."
+          }
+        },
+        {
+          "text": "What time do you start work?",
+          "meaning": {
+            "en": "You ask a colleague about the beginning of the day.",
+            "ja": "仕事は何時に始まりますか。",
+            "ms": "Pukul berapa anda mula bekerja?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f03",
+      "pattern": "She / He ___s every ___.",
+      "sentences": [
+        {
+          "text": "She reads every evening.",
+          "meaning": {
+            "en": "A woman and her books: Monday to Sunday, after dinner.",
+            "ja": "彼女は毎晩、本を読みます。",
+            "ms": "Dia membaca setiap malam."
+          }
+        },
+        {
+          "text": "He plays badminton every Saturday.",
+          "meaning": {
+            "en": "A man does a sport on the day after Friday, each week.",
+            "ja": "彼は毎週土曜日にバドミントンをします。",
+            "ms": "Dia bermain badminton setiap hari Sabtu."
+          }
+        },
+        {
+          "text": "My husband cooks dinner every Sunday.",
+          "meaning": {
+            "en": "The man you are married to makes the evening meal once a week.",
+            "ja": "夫は毎週日曜日に晩ごはんを作ります。",
+            "ms": "Suami saya memasak makan malam setiap hari Ahad."
+          }
+        },
+        {
+          "text": "Does she work every day?",
+          "meaning": {
+            "en": "You ask about a woman: does she have a day off?",
+            "ja": "彼女は毎日働いていますか。",
+            "ms": "Adakah dia bekerja setiap hari?"
+          }
+        },
+        {
+          "text": "He doesn't eat breakfast.",
+          "meaning": {
+            "en": "A man has only coffee in the morning, no food.",
+            "ja": "彼は朝ごはんを食べません。",
+            "ms": "Dia tidak bersarapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f04",
+      "pattern": "I always / usually / sometimes / never ___.",
+      "sentences": [
+        {
+          "text": "I always have lunch at one o'clock.",
+          "meaning": {
+            "en": "100%: your meal in the middle of the day is at 1:00.",
+            "ja": "私はいつも1時に昼ごはんを食べます。",
+            "ms": "Saya sentiasa makan tengah hari pukul satu."
+          }
+        },
+        {
+          "text": "She usually drinks tea in the morning.",
+          "meaning": {
+            "en": "Most mornings, a woman takes the drink from leaves.",
+            "ja": "彼女はたいてい朝に紅茶を飲みます。",
+            "ms": "Biasanya dia minum teh pada waktu pagi."
+          }
+        },
+        {
+          "text": "We sometimes watch a film at home.",
+          "meaning": {
+            "en": "Not every week, but now and again, you and your family enjoy a story on TV.",
+            "ja": "私たちは時々、家で映画を見ます。",
+            "ms": "Kadang-kadang kami menonton filem di rumah."
+          }
+        },
+        {
+          "text": "He never drinks coffee after dinner.",
+          "meaning": {
+            "en": "0%: a man does not take the black drink at night.",
+            "ja": "彼は晩ごはんの後には決してコーヒーを飲みません。",
+            "ms": "Dia tidak pernah minum kopi selepas makan malam."
+          }
+        },
+        {
+          "text": "My manager is always busy on Monday.",
+          "meaning": {
+            "en": "Your boss has a lot to do on the first day of the week, 100%.",
+            "ja": "上司は月曜日はいつも忙しいです。",
+            "ms": "Pengurus saya sentiasa sibuk pada hari Isnin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f05",
+      "pattern": "I'm ___ing now.",
+      "sentences": [
+        {
+          "text": "I'm having lunch now. See you later!",
+          "meaning": {
+            "en": "A colleague comes to your table. You are in the middle of your meal.",
+            "ja": "今、昼ごはんを食べています。また後で！",
+            "ms": "Saya sedang makan tengah hari sekarang. Jumpa nanti!"
+          }
+        },
+        {
+          "text": "She's cooking dinner now.",
+          "meaning": {
+            "en": "You look in the kitchen: a woman makes the evening meal at this moment.",
+            "ja": "彼女は今、晩ごはんを作っています。",
+            "ms": "Dia sedang memasak makan malam sekarang."
+          }
+        },
+        {
+          "text": "What are you doing?",
+          "meaning": {
+            "en": "You see someone at a desk. You ask about this moment.",
+            "ja": "何をしていますか。",
+            "ms": "Anda sedang buat apa?"
+          }
+        },
+        {
+          "text": "They're watching TV.",
+          "meaning": {
+            "en": "Your children sit in front of a screen at this moment.",
+            "ja": "彼らはテレビを見ています。",
+            "ms": "Mereka sedang menonton televisyen."
+          }
+        },
+        {
+          "text": "Mr Tan isn't working today. He's at home.",
+          "meaning": {
+            "en": "Someone looks for Mr Tan. He has a day off.",
+            "ja": "タンさんは今日は仕事をしていません。家にいます。",
+            "ms": "Encik Tan tidak bekerja hari ini. Beliau di rumah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f06",
+      "pattern": "Are you free on ___?",
+      "sentences": [
+        {
+          "text": "Are you free on Friday evening?",
+          "meaning": {
+            "en": "You want to have dinner with a friend after work, before the weekend.",
+            "ja": "金曜日の夜は空いていますか。",
+            "ms": "Adakah anda lapang pada malam Jumaat?"
+          }
+        },
+        {
+          "text": "Are you free after lunch?",
+          "meaning": {
+            "en": "You want to talk to a colleague at about 2 p.m.",
+            "ja": "昼ごはんの後は空いていますか。",
+            "ms": "Adakah anda lapang selepas makan tengah hari?"
+          }
+        },
+        {
+          "text": "Sorry, I'm not free on Tuesday.",
+          "meaning": {
+            "en": "Someone asks about the day after Monday. You have a lot to do.",
+            "ja": "すみません、火曜日は空いていません。",
+            "ms": "Maaf, saya tidak lapang pada hari Selasa."
+          }
+        },
+        {
+          "text": "Is Ms Aini free now?",
+          "meaning": {
+            "en": "You want to see Ms Aini. You ask her colleague.",
+            "ja": "アイニさんは今、手が空いていますか。",
+            "ms": "Adakah Cik Aini lapang sekarang?"
+          }
+        },
+        {
+          "text": "When are you free?",
+          "meaning": {
+            "en": "You want to meet, but you do not know the other person's days.",
+            "ja": "いつ空いていますか。",
+            "ms": "Bila anda lapang?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c04-f07",
+      "pattern": "___ starts at ___ and finishes at ___.",
+      "sentences": [
+        {
+          "text": "The meeting starts at ten and finishes at eleven.",
+          "meaning": {
+            "en": "People at work talk from 10:00 to 11:00.",
+            "ja": "会議は10時に始まり、11時に終わります。",
+            "ms": "Mesyuarat bermula pukul sepuluh dan tamat pukul sebelas."
+          }
+        },
+        {
+          "text": "When does the class start?",
+          "meaning": {
+            "en": "You study at a school. You ask about the beginning.",
+            "ja": "授業はいつ始まりますか。",
+            "ms": "Bila kelas bermula?"
+          }
+        },
+        {
+          "text": "My English class is on Wednesday, from seven to nine.",
+          "meaning": {
+            "en": "Once a week, two hours in the evening, you study a language.",
+            "ja": "英語の授業は水曜日の7時から9時までです。",
+            "ms": "Kelas bahasa Inggeris saya pada hari Rabu, dari pukul tujuh hingga sembilan."
+          }
+        },
+        {
+          "text": "I work from Monday to Friday.",
+          "meaning": {
+            "en": "You have the weekend off.",
+            "ja": "月曜日から金曜日まで働いています。",
+            "ms": "Saya bekerja dari hari Isnin hingga Jumaat."
+          }
+        },
+        {
+          "text": "The office is busy until six.",
+          "meaning": {
+            "en": "People stop working at 6:00. Before that, there is a lot to do.",
+            "ja": "オフィスは6時まで忙しいです。",
+            "ms": "Pejabat sibuk sehingga pukul enam."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "When can we meet?",
+      "ja": "いつ会えますか",
+      "ms": "Bila kita boleh berjumpa?"
+    },
+    "lines": [
+      {
+        "id": "en-c04-s01",
+        "speaker": "Ms Lim",
+        "text": "Good morning, Ken. What are you doing?",
+        "meaning": {
+          "ja": "おはようございます、ケンさん。何をしていますか。",
+          "ms": "Selamat pagi, Ken. Awak sedang buat apa?"
+        }
+      },
+      {
+        "id": "en-c04-s02",
+        "speaker": "Ken",
+        "text": "I'm reading. My meeting starts at ten.",
+        "meaning": {
+          "ja": "読み物をしています。会議は10時からです。",
+          "ms": "Saya sedang membaca. Mesyuarat saya bermula pukul sepuluh."
+        },
+        "wrong": [
+          {
+            "text": "I read every evening. My meeting starts at ten.",
+            "why": {
+              "en": "She asks about now, so “I'm …ing”. “I read every evening” is a habit.",
+              "ja": "「今」のことを聞かれているので I'm …ing を使います。I read every evening は習慣です。",
+              "ms": "Dia bertanya tentang sekarang, jadi “I'm …ing”. “I read every evening” ialah kebiasaan."
+            }
+          },
+          {
+            "text": "I'm an engineer. My meeting starts at ten.",
+            "why": {
+              "en": "That is his job. She asks what he is doing now.",
+              "ja": "それは職業です。今していることを聞かれています。",
+              "ms": "Itu pekerjaannya. Dia bertanya apa yang sedang dibuat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s03",
+        "speaker": "Ms Lim",
+        "text": "What time does it finish?",
+        "meaning": {
+          "ja": "何時に終わりますか。",
+          "ms": "Pukul berapa mesyuarat itu tamat?"
+        },
+        "wrong": [
+          {
+            "text": "What time does he get up?",
+            "why": {
+              "en": "They are talking about the meeting, not a person's morning.",
+              "ja": "会議の話をしています。人の朝の話ではありません。",
+              "ms": "Mereka bercakap tentang mesyuarat."
+            }
+          },
+          {
+            "text": "How old is it?",
+            "why": {
+              "en": "She wants to know when he is free, not an age.",
+              "ja": "知りたいのは空く時間です。年数ではありません。",
+              "ms": "Dia mahu tahu masa, bukan umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s04",
+        "speaker": "Ken",
+        "text": "Usually at twelve. Then I have lunch.",
+        "meaning": {
+          "ja": "たいてい12時です。その後、昼ごはんを食べます。",
+          "ms": "Biasanya pukul dua belas. Kemudian saya makan tengah hari."
+        },
+        "wrong": [
+          {
+            "text": "Usually at bed. Then I have lunch.",
+            "why": {
+              "en": "“At” needs a time here.",
+              "ja": "ここの at の後には時刻が必要です。",
+              "ms": "Selepas “at” di sini mesti ada masa."
+            }
+          },
+          {
+            "text": "Usually twelve ringgit. Then I have lunch.",
+            "why": {
+              "en": "That is a price, not a time.",
+              "ja": "それは値段です。時刻ではありません。",
+              "ms": "Itu harga, bukan masa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s05",
+        "speaker": "Ms Lim",
+        "text": "Are you free after lunch?",
+        "meaning": {
+          "ja": "昼ごはんの後は空いていますか。",
+          "ms": "Awak lapang selepas makan tengah hari?"
+        },
+        "wrong": [
+          {
+            "text": "Are you free before breakfast?",
+            "why": {
+              "en": "It is morning at the office. Breakfast is already over.",
+              "ja": "もう会社にいる朝です。朝食の前では時間が合いません。",
+              "ms": "Sekarang sudah pagi di pejabat. Sarapan sudah lepas."
+            }
+          },
+          {
+            "text": "Is he free after lunch?",
+            "why": {
+              "en": "She is talking to Ken, so “you”.",
+              "ja": "ケンさん本人に聞いているので you です。",
+              "ms": "Dia bercakap dengan Ken, jadi “you”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s06",
+        "speaker": "Ken",
+        "text": "Sorry, I'm not. I'm always busy on Monday afternoon.",
+        "meaning": {
+          "ja": "すみません、空いていません。月曜の午後はいつも忙しいんです。",
+          "ms": "Maaf, tidak. Saya sentiasa sibuk pada petang Isnin."
+        },
+        "wrong": [
+          {
+            "text": "Sorry, I'm not. I'm never busy on Monday afternoon.",
+            "why": {
+              "en": "“Never busy” means free, so it does not go with “I'm not”.",
+              "ja": "never busy は「全然忙しくない」なので、“I'm not” と合いません。",
+              "ms": "“Never busy” bermaksud lapang, jadi tidak sepadan dengan “I'm not”."
+            }
+          },
+          {
+            "text": "Yes, I am. I'm always busy on Monday afternoon.",
+            "why": {
+              "en": "“Yes, I am” says he is free. Then he says he is busy.",
+              "ja": "Yes, I am は「空いています」の意味になり、後の文と合いません。",
+              "ms": "“Yes, I am” bermaksud dia lapang, tetapi kemudian dia kata sibuk."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s07",
+        "speaker": "Ms Lim",
+        "text": "OK. When are you free this week?",
+        "meaning": {
+          "ja": "わかりました。今週はいつ空いていますか。",
+          "ms": "Okey. Bila awak lapang minggu ini?"
+        },
+        "wrong": [
+          {
+            "text": "OK. Where are you free this week?",
+            "why": {
+              "en": "She wants a day, so “When”.",
+              "ja": "曜日を聞きたいので When です。",
+              "ms": "Dia mahu tahu hari, jadi “When”."
+            }
+          },
+          {
+            "text": "OK. What are you free this week?",
+            "why": {
+              "en": "“What” asks about a thing. A day needs “When”.",
+              "ja": "What は物を聞く語です。日時は When で聞きます。",
+              "ms": "“What” untuk benda. Untuk masa, gunakan “When”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s08",
+        "speaker": "Ken",
+        "text": "I'm free on Wednesday morning, from nine to eleven.",
+        "meaning": {
+          "ja": "水曜の午前、9時から11時なら空いています。",
+          "ms": "Saya lapang pada pagi Rabu, dari pukul sembilan hingga sebelas."
+        },
+        "wrong": [
+          {
+            "text": "I'm free in Wednesday morning, from nine to eleven.",
+            "why": {
+              "en": "With a day, use “on”: on Wednesday morning.",
+              "ja": "曜日が付くときは on です。on Wednesday morning",
+              "ms": "Dengan hari, gunakan “on”: on Wednesday morning."
+            }
+          },
+          {
+            "text": "I'm free on Wednesday morning, from eleven to nine.",
+            "why": {
+              "en": "Nine comes before eleven in the morning.",
+              "ja": "午前なら9時が先で11時が後です。",
+              "ms": "Pukul sembilan datang sebelum sebelas pada waktu pagi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c04-s09",
+        "speaker": "Ms Lim",
+        "text": "Good. See you on Wednesday at half past nine!",
+        "meaning": {
+          "ja": "いいですね。では水曜日の9時半に！",
+          "ms": "Bagus. Jumpa pada hari Rabu pukul sembilan setengah!"
+        },
+        "wrong": [
+          {
+            "text": "Good. See you on Wednesday at half past eight!",
+            "why": {
+              "en": "Ken is free from nine. 8:30 is too early for him.",
+              "ja": "ケンさんが空いているのは9時からです。8時半では早すぎます。",
+              "ms": "Ken lapang dari pukul sembilan. Pukul lapan setengah terlalu awal."
+            }
+          },
+          {
+            "text": "Good. See you on Thursday at half past nine!",
+            "why": {
+              "en": "Ken says Wednesday, not Thursday.",
+              "ja": "ケンさんが言ったのは水曜日です。",
+              "ms": "Ken kata hari Rabu, bukan Khamis."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c04-001",
+      "en-c04-002",
+      "en-c04-003",
+      "en-c04-004",
+      "en-c04-007",
+      "en-c04-008",
+      "en-c04-012",
+      "en-c04-013",
+      "en-c04-016",
+      "en-c04-017",
+      "en-c04-018",
+      "en-c04-019",
+      "en-c04-020",
+      "en-c04-021",
+      "en-c04-022",
+      "en-c04-023",
+      "en-c04-024",
+      "en-c04-025",
+      "en-c04-027",
+      "en-c04-028",
+      "en-c04-029",
+      "en-c04-032",
+      "en-c04-033",
+      "en-c04-041",
+      "en-c04-043",
+      "en-c04-044",
+      "en-c04-048",
+      "en-c04-056"
+    ],
+    "patterns": [
+      "en-c04-f01",
+      "en-c04-f02",
+      "en-c04-f03",
+      "en-c04-f05"
+    ]
+  }
+}

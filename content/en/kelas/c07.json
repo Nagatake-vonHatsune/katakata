@@ -1,0 +1,1290 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c07",
+  "chapter": 7,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Where is it?",
+    "ja": "どこにありますか（場所と道案内）",
+    "ms": "Di mana? (tempat dan arah)"
+  },
+  "can": {
+    "en": "Say where things are, ask the way, and give simple directions.",
+    "ja": "物や場所の位置を言い、道をたずね、簡単な道案内ができます。",
+    "ms": "Menyatakan kedudukan sesuatu, bertanya arah, dan memberikan arah yang mudah."
+  },
+  "cards": [
+    {
+      "id": "en-c07-001",
+      "text": "there is",
+      "pos": "phrase",
+      "meaning": {
+        "en": "One thing is in a place.",
+        "ja": "〜がある・〜がいる（一つ）",
+        "ms": "ada (satu)"
+      },
+      "note": {
+        "en": "One thing: there is. Two or more: there are.",
+        "ja": "一つなら there is、二つ以上なら there are です。",
+        "ms": "Satu: there is. Dua atau lebih: there are."
+      },
+      "forms": [
+        "there's"
+      ],
+      "near": [
+        "there are"
+      ]
+    },
+    {
+      "id": "en-c07-002",
+      "text": "there are",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Two or more things are in a place.",
+        "ja": "〜がある・〜がいる（二つ以上）",
+        "ms": "ada (dua atau lebih)"
+      },
+      "near": [
+        "there is"
+      ]
+    },
+    {
+      "id": "en-c07-003",
+      "text": "over there",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In that place, a little far from us.",
+        "ja": "あそこに",
+        "ms": "di sana"
+      }
+    },
+    {
+      "id": "en-c07-004",
+      "text": "next to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "At the side of.",
+        "ja": "〜の隣に",
+        "ms": "di sebelah"
+      }
+    },
+    {
+      "id": "en-c07-005",
+      "text": "opposite",
+      "pos": "preposition",
+      "meaning": {
+        "en": "On the other side of the road, face to face.",
+        "ja": "〜の向かいに",
+        "ms": "bertentangan dengan, di seberang"
+      },
+      "near": [
+        "in front of"
+      ]
+    },
+    {
+      "id": "en-c07-006",
+      "text": "between",
+      "pos": "preposition",
+      "meaning": {
+        "en": "With one thing on the left and one on the right.",
+        "ja": "〜と〜の間に",
+        "ms": "di antara"
+      },
+      "note": {
+        "en": "“Between A and B”: the bank is between the school and the hotel.",
+        "ja": "between A and B の形で使います。",
+        "ms": "“Between A and B” = di antara A dengan B."
+      }
+    },
+    {
+      "id": "en-c07-007",
+      "text": "behind",
+      "pos": "preposition",
+      "meaning": {
+        "en": "At the back of.",
+        "ja": "〜の後ろに",
+        "ms": "di belakang"
+      }
+    },
+    {
+      "id": "en-c07-008",
+      "text": "in front of",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Before the front door of.",
+        "ja": "〜の前に（場所）",
+        "ms": "di hadapan"
+      },
+      "note": {
+        "en": "“In front of” is close to the door. “Opposite” is across the road.",
+        "ja": "in front of はすぐ前、opposite は道の向かい側です。",
+        "ms": "“In front of” = di hadapan. “Opposite” = di seberang jalan."
+      },
+      "near": [
+        "opposite"
+      ]
+    },
+    {
+      "id": "en-c07-009",
+      "text": "under",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Lower than: your bag is under the table.",
+        "ja": "〜の下に",
+        "ms": "di bawah"
+      }
+    },
+    {
+      "id": "en-c07-010",
+      "text": "left",
+      "pos": "noun",
+      "meaning": {
+        "en": "The side where most people do not write.",
+        "ja": "左",
+        "ms": "kiri"
+      }
+    },
+    {
+      "id": "en-c07-011",
+      "text": "right",
+      "pos": "noun",
+      "meaning": {
+        "en": "The side where most people hold a pen.",
+        "ja": "右",
+        "ms": "kanan"
+      }
+    },
+    {
+      "id": "en-c07-012",
+      "text": "turn",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change direction (turn left, turn right).",
+        "ja": "曲がる",
+        "ms": "belok"
+      }
+    },
+    {
+      "id": "en-c07-013",
+      "text": "go straight",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go on, with no left and no right.",
+        "ja": "まっすぐ行く",
+        "ms": "jalan terus"
+      }
+    },
+    {
+      "id": "en-c07-014",
+      "text": "cross",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go to the other side of the road.",
+        "ja": "渡る",
+        "ms": "melintas"
+      }
+    },
+    {
+      "id": "en-c07-015",
+      "text": "corner",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where two roads meet.",
+        "ja": "角（かど）",
+        "ms": "simpang, selekoh"
+      }
+    },
+    {
+      "id": "en-c07-016",
+      "text": "road",
+      "pos": "noun",
+      "meaning": {
+        "en": "Cars drive on it.",
+        "ja": "道・道路",
+        "ms": "jalan raya"
+      },
+      "near": [
+        "street"
+      ]
+    },
+    {
+      "id": "en-c07-017",
+      "text": "street",
+      "pos": "noun",
+      "meaning": {
+        "en": "A road in a town, with shops and houses.",
+        "ja": "通り",
+        "ms": "jalan"
+      },
+      "near": [
+        "road"
+      ]
+    },
+    {
+      "id": "en-c07-018",
+      "text": "traffic lights",
+      "pos": "noun",
+      "meaning": {
+        "en": "Red, yellow, green: they say stop or go.",
+        "ja": "信号",
+        "ms": "lampu isyarat"
+      }
+    },
+    {
+      "id": "en-c07-019",
+      "text": "station",
+      "pos": "noun",
+      "meaning": {
+        "en": "Trains stop here.",
+        "ja": "駅",
+        "ms": "stesen"
+      },
+      "near": [
+        "bus stop"
+      ]
+    },
+    {
+      "id": "en-c07-020",
+      "text": "bus stop",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wait here for a bus.",
+        "ja": "バス停",
+        "ms": "perhentian bas"
+      },
+      "near": [
+        "station"
+      ]
+    },
+    {
+      "id": "en-c07-021",
+      "text": "airport",
+      "pos": "noun",
+      "meaning": {
+        "en": "Planes leave from here.",
+        "ja": "空港",
+        "ms": "lapangan terbang"
+      }
+    },
+    {
+      "id": "en-c07-022",
+      "text": "post office",
+      "pos": "noun",
+      "meaning": {
+        "en": "You send letters and boxes here.",
+        "ja": "郵便局",
+        "ms": "pejabat pos"
+      }
+    },
+    {
+      "id": "en-c07-023",
+      "text": "pharmacy",
+      "pos": "noun",
+      "meaning": {
+        "en": "A shop for medicine.",
+        "ja": "薬局",
+        "ms": "farmasi"
+      }
+    },
+    {
+      "id": "en-c07-024",
+      "text": "supermarket",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big shop for food and things for the home.",
+        "ja": "スーパー",
+        "ms": "pasar raya"
+      },
+      "near": [
+        "market",
+        "shop"
+      ]
+    },
+    {
+      "id": "en-c07-025",
+      "text": "market",
+      "pos": "noun",
+      "meaning": {
+        "en": "People sell fresh food here, often outside.",
+        "ja": "市場",
+        "ms": "pasar"
+      },
+      "near": [
+        "supermarket",
+        "shop"
+      ]
+    },
+    {
+      "id": "en-c07-026",
+      "text": "shop",
+      "pos": "noun",
+      "meaning": {
+        "en": "You buy things here.",
+        "ja": "店",
+        "ms": "kedai"
+      },
+      "near": [
+        "supermarket",
+        "market"
+      ]
+    },
+    {
+      "id": "en-c07-027",
+      "text": "cinema",
+      "pos": "noun",
+      "meaning": {
+        "en": "You watch films here on a big screen.",
+        "ja": "映画館",
+        "ms": "pawagam"
+      }
+    },
+    {
+      "id": "en-c07-028",
+      "text": "park",
+      "pos": "noun",
+      "meaning": {
+        "en": "A green place with trees, for walking.",
+        "ja": "公園",
+        "ms": "taman"
+      }
+    },
+    {
+      "id": "en-c07-029",
+      "text": "car park",
+      "pos": "noun",
+      "meaning": {
+        "en": "You leave your car here.",
+        "ja": "駐車場",
+        "ms": "tempat letak kereta"
+      },
+      "note": {
+        "en": "Americans say “parking lot”.",
+        "ja": "アメリカ英語では parking lot と言います。",
+        "ms": "Orang Amerika menyebut “parking lot”."
+      }
+    },
+    {
+      "id": "en-c07-030",
+      "text": "petrol station",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you buy fuel for a car.",
+        "ja": "ガソリンスタンド",
+        "ms": "stesen minyak"
+      },
+      "note": {
+        "en": "“Gasoline stand” is not English.",
+        "ja": "「ガソリンスタンド」は和製英語です。",
+        "ms": "Orang Amerika menyebut “gas station”."
+      }
+    },
+    {
+      "id": "en-c07-031",
+      "text": "building",
+      "pos": "noun",
+      "meaning": {
+        "en": "A house, an office, a school: it has walls.",
+        "ja": "建物",
+        "ms": "bangunan"
+      }
+    },
+    {
+      "id": "en-c07-032",
+      "text": "lift",
+      "pos": "noun",
+      "meaning": {
+        "en": "It takes you up and down in a building.",
+        "ja": "エレベーター",
+        "ms": "lif"
+      },
+      "note": {
+        "en": "Americans say “elevator”.",
+        "ja": "アメリカ英語では elevator と言います。",
+        "ms": "Orang Amerika menyebut “elevator”."
+      }
+    },
+    {
+      "id": "en-c07-033",
+      "text": "stairs",
+      "pos": "noun",
+      "meaning": {
+        "en": "You walk up and down on them.",
+        "ja": "階段",
+        "ms": "tangga"
+      }
+    },
+    {
+      "id": "en-c07-034",
+      "text": "toilet",
+      "pos": "noun",
+      "meaning": {
+        "en": "The small room you need after a lot of water.",
+        "ja": "トイレ",
+        "ms": "tandas"
+      },
+      "note": {
+        "en": "“Where's the toilet?” is fine in Malaysia.",
+        "ja": "マレーシアやイギリスでは toilet で失礼になりません。",
+        "ms": "Di Malaysia, “toilet” biasa digunakan dan tidak kasar."
+      }
+    },
+    {
+      "id": "en-c07-035",
+      "text": "floor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A level of a building: the second floor.",
+        "ja": "階",
+        "ms": "tingkat"
+      },
+      "note": {
+        "en": "In Malaysia the ground floor comes before the first floor, so 1F in Japan is G here.",
+        "ja": "マレーシアでは地上階が G、その上が1階です。日本の2階が first floor に当たります。",
+        "ms": "Tingkat bawah (G) datang sebelum tingkat satu."
+      }
+    },
+    {
+      "id": "en-c07-036",
+      "text": "first",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Number one in order: 1st.",
+        "ja": "一番目の・最初の",
+        "ms": "pertama"
+      }
+    },
+    {
+      "id": "en-c07-037",
+      "text": "second",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Number two in order: 2nd.",
+        "ja": "二番目の",
+        "ms": "kedua"
+      }
+    },
+    {
+      "id": "en-c07-038",
+      "text": "third",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Number three in order: 3rd.",
+        "ja": "三番目の",
+        "ms": "ketiga"
+      }
+    },
+    {
+      "id": "en-c07-039",
+      "text": "exit",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way out.",
+        "ja": "出口",
+        "ms": "pintu keluar"
+      }
+    },
+    {
+      "id": "en-c07-040",
+      "text": "door",
+      "pos": "noun",
+      "meaning": {
+        "en": "You open it to go into a room.",
+        "ja": "ドア",
+        "ms": "pintu"
+      }
+    },
+    {
+      "id": "en-c07-041",
+      "text": "how far",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about the way: 1 km or 10 km?",
+        "ja": "どのくらいの距離",
+        "ms": "berapa jauh"
+      },
+      "near": [
+        "how long"
+      ]
+    },
+    {
+      "id": "en-c07-042",
+      "text": "how long",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about time: ten minutes or an hour?",
+        "ja": "どのくらいの時間",
+        "ms": "berapa lama"
+      },
+      "near": [
+        "how far"
+      ]
+    },
+    {
+      "id": "en-c07-043",
+      "text": "take",
+      "pos": "verb",
+      "meaning": {
+        "en": "To use a bus or train; to need time.",
+        "ja": "（乗り物に）乗る・（時間が）かかる",
+        "ms": "naik; mengambil masa"
+      },
+      "note": {
+        "en": "“It takes ten minutes.” “Take the train.”",
+        "ja": "It takes ten minutes.（10分かかる） Take the train.（電車に乗る）",
+        "ms": "“It takes ten minutes” = mengambil masa. “Take the train” = naik tren."
+      }
+    },
+    {
+      "id": "en-c07-044",
+      "text": "walk",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go on your feet.",
+        "ja": "歩く",
+        "ms": "berjalan kaki"
+      },
+      "near": [
+        "on foot"
+      ]
+    },
+    {
+      "id": "en-c07-045",
+      "text": "on foot",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Walking, not by car or bus.",
+        "ja": "歩いて",
+        "ms": "berjalan kaki"
+      },
+      "note": {
+        "en": "By car, by bus, by train, but on foot.",
+        "ja": "by car、by train ですが、徒歩だけは on foot です。",
+        "ms": "By car, by train, tetapi “on foot”."
+      },
+      "near": [
+        "walk"
+      ]
+    },
+    {
+      "id": "en-c07-046",
+      "text": "get off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave a bus or train.",
+        "ja": "降りる",
+        "ms": "turun"
+      }
+    },
+    {
+      "id": "en-c07-047",
+      "text": "stop",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go no more.",
+        "ja": "止まる",
+        "ms": "berhenti"
+      }
+    },
+    {
+      "id": "en-c07-048",
+      "text": "map",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture that shows you the way.",
+        "ja": "地図",
+        "ms": "peta"
+      }
+    },
+    {
+      "id": "en-c07-049",
+      "text": "lost",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You do not know where you are.",
+        "ja": "道に迷った",
+        "ms": "sesat"
+      }
+    },
+    {
+      "id": "en-c07-050",
+      "text": "find",
+      "pos": "verb",
+      "meaning": {
+        "en": "To see the thing you look for.",
+        "ja": "見つける",
+        "ms": "menjumpai, cari"
+      }
+    },
+    {
+      "id": "en-c07-051",
+      "text": "of course",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A friendly, strong “yes”.",
+        "ja": "もちろん",
+        "ms": "tentu, sudah tentu"
+      }
+    },
+    {
+      "id": "en-c07-052",
+      "text": "come",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move to the place where I am.",
+        "ja": "来る",
+        "ms": "datang"
+      }
+    },
+    {
+      "id": "en-c07-053",
+      "text": "call",
+      "pos": "verb",
+      "meaning": {
+        "en": "To phone someone.",
+        "ja": "電話をかける",
+        "ms": "menelefon"
+      },
+      "note": {
+        "en": "“Call me”, not “call to me”.",
+        "ja": "call me と言い、to は入れません。",
+        "ms": "“Call me”, bukan “call to me”."
+      }
+    },
+    {
+      "id": "en-c07-054",
+      "text": "help",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something good for a person who needs it.",
+        "ja": "手伝う・助ける",
+        "ms": "membantu, tolong"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c07-f01",
+      "pattern": "There is a ___. / There are ___.",
+      "sentences": [
+        {
+          "text": "There is a pharmacy near the station.",
+          "meaning": {
+            "en": "Someone needs medicine. You know one, not far from the trains.",
+            "ja": "駅の近くに薬局があります。",
+            "ms": "Ada sebuah farmasi berdekatan stesen."
+          }
+        },
+        {
+          "text": "There are two lifts in this building.",
+          "meaning": {
+            "en": "You talk about the ways to go up. You count: one, two.",
+            "ja": "この建物にはエレベーターが二台あります。",
+            "ms": "Ada dua lif di bangunan ini."
+          }
+        },
+        {
+          "text": "Is there a toilet here?",
+          "meaning": {
+            "en": "You are in a shop and drank a lot of water.",
+            "ja": "ここにトイレはありますか。",
+            "ms": "Ada tandas di sini?"
+          }
+        },
+        {
+          "text": "There isn't a cinema near my home.",
+          "meaning": {
+            "en": "You want to see a film, but you must take a bus into the city.",
+            "ja": "家の近くには映画館がありません。",
+            "ms": "Tiada pawagam berdekatan rumah saya."
+          }
+        },
+        {
+          "text": "There are three shops on this street.",
+          "meaning": {
+            "en": "You show a friend where you live. You count the places for bread, bags and books.",
+            "ja": "この通りには店が三軒あります。",
+            "ms": "Ada tiga buah kedai di jalan ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f02",
+      "pattern": "It's next to / opposite / behind ___.",
+      "sentences": [
+        {
+          "text": "The bank is next to the post office.",
+          "meaning": {
+            "en": "Two buildings, side by side: one for money, one for letters.",
+            "ja": "銀行は郵便局の隣にあります。",
+            "ms": "Bank terletak di sebelah pejabat pos."
+          }
+        },
+        {
+          "text": "The car park is behind the hotel.",
+          "meaning": {
+            "en": "You drive to a place to sleep. You leave your car at the back.",
+            "ja": "駐車場はホテルの後ろにあります。",
+            "ms": "Tempat letak kereta di belakang hotel."
+          }
+        },
+        {
+          "text": "My office is opposite the park.",
+          "meaning": {
+            "en": "You work on one side of the road. The trees are on the other side.",
+            "ja": "私のオフィスは公園の向かいです。",
+            "ms": "Pejabat saya bertentangan dengan taman."
+          }
+        },
+        {
+          "text": "The shop is between the school and the market.",
+          "meaning": {
+            "en": "On its left, children learn. On its right, people sell fish.",
+            "ja": "その店は学校と市場の間にあります。",
+            "ms": "Kedai itu di antara sekolah dengan pasar."
+          }
+        },
+        {
+          "text": "Your bag is under the table!",
+          "meaning": {
+            "en": "A friend looks for something red. You see it on the floor.",
+            "ja": "かばんはテーブルの下ですよ！",
+            "ms": "Beg anda di bawah meja!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f03",
+      "pattern": "Excuse me, where is ___?",
+      "sentences": [
+        {
+          "text": "Excuse me, where's the toilet?",
+          "meaning": {
+            "en": "You are in a big shop. You need a small room.",
+            "ja": "すみません、トイレはどこですか。",
+            "ms": "Maaf, tandas di mana?"
+          }
+        },
+        {
+          "text": "Excuse me, where's the nearest bus stop?",
+          "meaning": {
+            "en": "You want to take a bus. You ask a person on the street.",
+            "ja": "すみません、いちばん近いバス停はどこですか。",
+            "ms": "Maaf, perhentian bas yang paling dekat di mana?"
+          }
+        },
+        {
+          "text": "Where can I find a taxi?",
+          "meaning": {
+            "en": "You have a heavy bag and do not want to walk.",
+            "ja": "タクシーはどこで拾えますか。",
+            "ms": "Di mana saya boleh dapatkan teksi?"
+          }
+        },
+        {
+          "text": "Can you help me? I'm lost.",
+          "meaning": {
+            "en": "You do not know where you are. You ask a kind person.",
+            "ja": "助けていただけますか。道に迷いました。",
+            "ms": "Boleh tolong saya? Saya sesat."
+          }
+        },
+        {
+          "text": "Excuse me, is there a map here?",
+          "meaning": {
+            "en": "You are at the station and do not know the way. You want a picture of the streets.",
+            "ja": "すみません、ここに地図はありますか。",
+            "ms": "Maaf, ada peta di sini?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f04",
+      "pattern": "Go straight and turn ___ at ___.",
+      "sentences": [
+        {
+          "text": "Go straight and turn left at the traffic lights.",
+          "meaning": {
+            "en": "A driver asks the way. Not right: at the red, yellow and green lights.",
+            "ja": "まっすぐ行って、信号で左に曲がってください。",
+            "ms": "Jalan terus dan belok kiri di lampu isyarat."
+          }
+        },
+        {
+          "text": "Turn right at the second corner.",
+          "meaning": {
+            "en": "Not the first place where two roads meet. Go on to the next.",
+            "ja": "二つ目の角を右に曲がってください。",
+            "ms": "Belok kanan di simpang kedua."
+          }
+        },
+        {
+          "text": "Cross the road. The bank is on your left.",
+          "meaning": {
+            "en": "The person is on the wrong side of the street. After that, they see it.",
+            "ja": "道を渡ってください。銀行は左側にあります。",
+            "ms": "Lintas jalan. Bank di sebelah kiri anda."
+          }
+        },
+        {
+          "text": "Take the lift to the third floor.",
+          "meaning": {
+            "en": "A guest is on the ground floor. Your office is higher.",
+            "ja": "エレベーターで3階に上がってください。",
+            "ms": "Naik lif ke tingkat tiga."
+          }
+        },
+        {
+          "text": "Please stop here, in front of the hotel.",
+          "meaning": {
+            "en": "You are in a taxi. You see the door of the place where you sleep.",
+            "ja": "ここ、ホテルの前で止まってください。",
+            "ms": "Tolong berhenti di sini, di hadapan hotel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f05",
+      "pattern": "How far is ___? / How long does it take?",
+      "sentences": [
+        {
+          "text": "How far is the station from here?",
+          "meaning": {
+            "en": "You have a train at ten. You ask about the way: 200 metres? 2 kilometres?",
+            "ja": "ここから駅までどのくらいの距離ですか。",
+            "ms": "Berapa jauh stesen dari sini?"
+          }
+        },
+        {
+          "text": "How long does it take on foot?",
+          "meaning": {
+            "en": "You want to walk. Ten minutes? An hour?",
+            "ja": "歩いてどのくらいかかりますか。",
+            "ms": "Berapa lama jika berjalan kaki?"
+          }
+        },
+        {
+          "text": "Is it far from here?",
+          "meaning": {
+            "en": "You want to walk, but you are tired. You ask yes or no.",
+            "ja": "ここから遠いですか。",
+            "ms": "Jauhkah dari sini?"
+          }
+        },
+        {
+          "text": "How long does it take to the airport by taxi?",
+          "meaning": {
+            "en": "You have a plane at six. You go by car with a driver.",
+            "ja": "タクシーで空港までどのくらいかかりますか。",
+            "ms": "Berapa lama ke lapangan terbang dengan teksi?"
+          }
+        },
+        {
+          "text": "How do you go to work?",
+          "meaning": {
+            "en": "You ask a colleague: by car, by train or on foot?",
+            "ja": "どうやって通勤していますか。",
+            "ms": "Bagaimana anda pergi kerja?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f06",
+      "pattern": "It takes ___ by ___ / on foot.",
+      "sentences": [
+        {
+          "text": "It takes ten minutes on foot.",
+          "meaning": {
+            "en": "The shop is near. You can walk there before your coffee is cold.",
+            "ja": "歩いて10分かかります。",
+            "ms": "Mengambil masa sepuluh minit berjalan kaki."
+          }
+        },
+        {
+          "text": "It takes an hour by train.",
+          "meaning": {
+            "en": "You sit in a train from nine to ten.",
+            "ja": "電車で1時間かかります。",
+            "ms": "Mengambil masa sejam dengan tren."
+          }
+        },
+        {
+          "text": "It's not far. You can walk.",
+          "meaning": {
+            "en": "Someone asks about the bank. It is only 200 metres.",
+            "ja": "遠くありません。歩けますよ。",
+            "ms": "Tidak jauh. Anda boleh berjalan kaki."
+          }
+        },
+        {
+          "text": "I usually go to work by car, but today I'm walking.",
+          "meaning": {
+            "en": "Most days you drive. Now you are on your feet.",
+            "ja": "普段は車で通勤していますが、今日は歩いています。",
+            "ms": "Biasanya saya pergi kerja dengan kereta, tetapi hari ini saya berjalan kaki."
+          }
+        },
+        {
+          "text": "Take the bus and get off at the third stop.",
+          "meaning": {
+            "en": "The person counts: one, two, three. Then they leave the bus.",
+            "ja": "バスに乗って、三つ目で降りてください。",
+            "ms": "Naik bas dan turun di perhentian ketiga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c07-f07",
+      "pattern": "The ___ is on the ___ floor.",
+      "sentences": [
+        {
+          "text": "My room is on the second floor.",
+          "meaning": {
+            "en": "You are in a hotel. You go up from the ground: one, two.",
+            "ja": "私の部屋は2階（日本の3階）です。",
+            "ms": "Bilik saya di tingkat dua."
+          }
+        },
+        {
+          "text": "The meeting room is on the third floor, next to the stairs.",
+          "meaning": {
+            "en": "A guest asks where people talk today. You say how high, and what is at its side.",
+            "ja": "会議室は3階（日本の4階）、階段の隣です。",
+            "ms": "Bilik mesyuarat di tingkat tiga, di sebelah tangga."
+          }
+        },
+        {
+          "text": "Which floor is your office on?",
+          "meaning": {
+            "en": "You go to see a friend at work. The building is very tall.",
+            "ja": "オフィスは何階ですか。",
+            "ms": "Pejabat anda di tingkat berapa?"
+          }
+        },
+        {
+          "text": "There's a restaurant on the first floor.",
+          "meaning": {
+            "en": "Someone in your building is hungry. You help.",
+            "ja": "1階（日本の2階）にレストランがあります。",
+            "ms": "Ada restoran di tingkat satu."
+          }
+        },
+        {
+          "text": "The exit is over there, behind the stairs.",
+          "meaning": {
+            "en": "Someone wants to leave the building. You show them with your hand.",
+            "ja": "出口はあそこ、階段の後ろです。",
+            "ms": "Pintu keluar di sana, di belakang tangga."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Lost in Ipoh",
+      "ja": "イポーで道に迷って",
+      "ms": "Sesat di Ipoh"
+    },
+    "lines": [
+      {
+        "id": "en-c07-s01",
+        "speaker": "Mr Yamada",
+        "text": "Excuse me. Can you help me? I'm lost.",
+        "meaning": {
+          "ja": "すみません。助けていただけますか。道に迷いました。",
+          "ms": "Maaf. Boleh tolong saya? Saya sesat."
+        }
+      },
+      {
+        "id": "en-c07-s02",
+        "speaker": "Ms Siti",
+        "text": "Yes, of course. Where do you want to go?",
+        "meaning": {
+          "ja": "はい、もちろん。どちらに行きたいのですか。",
+          "ms": "Ya, tentu. Anda mahu pergi ke mana?"
+        },
+        "wrong": [
+          {
+            "text": "You're welcome. Where do you want to go?",
+            "why": {
+              "en": "He has not said “Thank you” yet.",
+              "ja": "まだお礼は言われていません。",
+              "ms": "Dia belum mengucapkan terima kasih."
+            }
+          },
+          {
+            "text": "No, thank you. Where do you want to go?",
+            "why": {
+              "en": "He asks for help. She is not offered anything.",
+              "ja": "助けを頼まれています。何かをすすめられたのではありません。",
+              "ms": "Dia meminta bantuan, bukan menawarkan sesuatu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s03",
+        "speaker": "Mr Yamada",
+        "text": "The Station Hotel. Is it far from here?",
+        "meaning": {
+          "ja": "ステーションホテルです。ここから遠いですか。",
+          "ms": "Hotel Station. Jauhkah dari sini?"
+        },
+        "wrong": [
+          {
+            "text": "The Station Hotel. Is it hungry from here?",
+            "why": {
+              "en": "He asks about the way. “Hungry” is for people.",
+              "ja": "距離を聞いています。hungry は人に使う語です。",
+              "ms": "Dia bertanya jarak. “Hungry” untuk orang."
+            }
+          },
+          {
+            "text": "Room twelve. Is it far from here?",
+            "why": {
+              "en": "She asks which place. A room number does not help.",
+              "ja": "行き先を聞かれています。部屋番号では分かりません。",
+              "ms": "Dia bertanya tempat mana. Nombor bilik tidak membantu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s04",
+        "speaker": "Ms Siti",
+        "text": "No, it's near. It takes five minutes on foot.",
+        "meaning": {
+          "ja": "いいえ、近いですよ。歩いて5分です。",
+          "ms": "Tidak, dekat sahaja. Lima minit berjalan kaki."
+        },
+        "wrong": [
+          {
+            "text": "No, it's near. It takes five hours on foot.",
+            "why": {
+              "en": "Five hours is very far.",
+              "ja": "5時間なら、とても遠いです。",
+              "ms": "Lima jam bermaksud sangat jauh."
+            }
+          },
+          {
+            "text": "Yes, it's near. It takes five minutes on foot.",
+            "why": {
+              "en": "The question is “Is it far?”, so near means “No”.",
+              "ja": "「遠いですか」への答えなので、近いなら No です。",
+              "ms": "Soalannya “Jauhkah?”, jadi jika dekat, jawab “No”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s05",
+        "speaker": "Mr Yamada",
+        "text": "Good! How do I go there?",
+        "meaning": {
+          "ja": "よかった！どう行けばいいですか。",
+          "ms": "Bagus! Bagaimana saya hendak ke sana?"
+        },
+        "wrong": [
+          {
+            "text": "Good! Why do I go there?",
+            "why": {
+              "en": "He knows the reason. He asks the way, so “How”.",
+              "ja": "理由ではなく行き方を聞くので How です。",
+              "ms": "Dia bertanya cara, jadi “How”, bukan “Why”."
+            }
+          },
+          {
+            "text": "Good! How old is it?",
+            "why": {
+              "en": "He needs the way, not the age of the hotel.",
+              "ja": "必要なのは行き方です。ホテルの築年数ではありません。",
+              "ms": "Dia perlukan arah, bukan umur hotel."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s06",
+        "speaker": "Ms Siti",
+        "text": "Go straight, and turn right at the traffic lights.",
+        "meaning": {
+          "ja": "まっすぐ行って、信号を右に曲がってください。",
+          "ms": "Jalan terus dan belok kanan di lampu isyarat."
+        },
+        "wrong": [
+          {
+            "text": "Go straight, and turn right at half past two.",
+            "why": {
+              "en": "He needs a place to turn, not a time.",
+              "ja": "曲がる場所が必要です。時刻ではありません。",
+              "ms": "Dia perlukan tempat, bukan masa."
+            }
+          },
+          {
+            "text": "Go straight, and sleep right at the traffic lights.",
+            "why": {
+              "en": "He walks and turns. He does not sleep on the road!",
+              "ja": "道では曲がります。信号で寝てはいけません！",
+              "ms": "Dia perlu belok, bukan tidur di jalan!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s07",
+        "speaker": "Mr Yamada",
+        "text": "Right at the traffic lights. And then?",
+        "meaning": {
+          "ja": "信号を右ですね。それから？",
+          "ms": "Kanan di lampu isyarat. Kemudian?"
+        },
+        "wrong": [
+          {
+            "text": "Left at the traffic lights. And then?",
+            "why": {
+              "en": "She says right, not left.",
+              "ja": "シティさんは右と言いました。",
+              "ms": "Siti kata kanan, bukan kiri."
+            }
+          },
+          {
+            "text": "Right at the bus stop. And then?",
+            "why": {
+              "en": "She says the traffic lights, not the bus stop.",
+              "ja": "バス停ではなく信号と言いました。",
+              "ms": "Siti kata lampu isyarat, bukan perhentian bas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s08",
+        "speaker": "Ms Siti",
+        "text": "The hotel is on your left, next to a big pharmacy.",
+        "meaning": {
+          "ja": "ホテルは左側、大きな薬局の隣です。",
+          "ms": "Hotel itu di sebelah kiri, bersebelahan sebuah farmasi besar."
+        },
+        "wrong": [
+          {
+            "text": "The hotel is in your left, next to a big pharmacy.",
+            "why": {
+              "en": "It is “on your left”, not “in”.",
+              "ja": "on your left と言います。in ではありません。",
+              "ms": "Sebut “on your left”, bukan “in”."
+            }
+          },
+          {
+            "text": "The hotel is on your phone, next to a big pharmacy.",
+            "why": {
+              "en": "A building cannot be on a phone. He needs left or right.",
+              "ja": "必要なのは左か右かです。",
+              "ms": "Dia perlu tahu kiri atau kanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s09",
+        "speaker": "Mr Yamada",
+        "text": "I see. Thank you for your help!",
+        "meaning": {
+          "ja": "分かりました。助かりました、ありがとうございます！",
+          "ms": "Faham. Terima kasih atas bantuan anda!"
+        },
+        "wrong": [
+          {
+            "text": "I see. Excuse me for your help!",
+            "why": {
+              "en": "For something kind, say “Thank you”.",
+              "ja": "親切にしてもらったときは Thank you です。「すみません」につられないようにしましょう。",
+              "ms": "Untuk kebaikan orang, sebut “Thank you”."
+            }
+          },
+          {
+            "text": "I'm lost. Thank you for your help!",
+            "why": {
+              "en": "Now he knows the way.",
+              "ja": "もう道は分かりました。",
+              "ms": "Sekarang dia sudah tahu jalannya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c07-s10",
+        "speaker": "Ms Siti",
+        "text": "You're welcome. Have a nice day in Ipoh!",
+        "meaning": {
+          "ja": "どういたしまして。イポーで良い一日を！",
+          "ms": "Sama-sama. Semoga hari anda di Ipoh menyenangkan!"
+        },
+        "wrong": [
+          {
+            "text": "Welcome. Have a nice day in Ipoh!",
+            "why": {
+              "en": "“Welcome” is for a person who arrives. After “Thank you”, say “You're welcome”.",
+              "ja": "Welcome は迎えることばです。お礼には You're welcome と返します。",
+              "ms": "“Welcome” untuk menyambut orang. Selepas “Thank you”, sebut “You're welcome”."
+            }
+          },
+          {
+            "text": "You're welcome. Good night in Ipoh!",
+            "why": {
+              "en": "He still has his day in front of him.",
+              "ja": "まだ昼間です。夜の別れのことばは合いません。",
+              "ms": "Hari masih siang."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c07-001",
+      "en-c07-002",
+      "en-c07-003",
+      "en-c07-004",
+      "en-c07-005",
+      "en-c07-006",
+      "en-c07-007",
+      "en-c07-008",
+      "en-c07-010",
+      "en-c07-011",
+      "en-c07-012",
+      "en-c07-013",
+      "en-c07-016",
+      "en-c07-018",
+      "en-c07-019",
+      "en-c07-023",
+      "en-c07-026",
+      "en-c07-034",
+      "en-c07-036",
+      "en-c07-041",
+      "en-c07-042",
+      "en-c07-043",
+      "en-c07-044",
+      "en-c07-049",
+      "en-c07-054"
+    ],
+    "patterns": [
+      "en-c07-f01",
+      "en-c07-f02",
+      "en-c07-f03",
+      "en-c07-f04",
+      "en-c07-f06"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "en",
+  "id": "c06",
+  "chapter": 6,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "⚖️",
+  "title": {"text": "bigger, the best, as good as", "meaning": {"en": "Compare two things, pick the top one, and say two are equal", "ja": "二つを比べる、いちばんを選ぶ、同じだと言う", "ms": "Bandingkan dua benda, pilih yang paling, dan katakan dua benda sama"}},
+  "slips": {
+    "er_short": {"en": "A short word takes -er, not more: faster.", "ja": "短い言葉には more ではなく -er をつけます：faster。", "ms": "Perkataan pendek ditambah -er, bukan more: faster."},
+    "need_er": {"en": "Before «than» the word needs -er or more.", "ja": "than の前では -er か more が必要です。", "ms": "Sebelum «than», perkataan itu memerlukan -er atau more."},
+    "double": {"en": "Use -er or more, not both.", "ja": "-er と more は一緒に使いません。", "ms": "Guna -er atau more, bukan kedua-duanya."},
+    "most_two": {"en": "«most» is for the top one of three or more. For two, use «more».", "ja": "most は三つ以上の中のいちばんです。二つを比べるときは more です。", "ms": "«most» untuk yang paling antara tiga atau lebih. Untuk dua, guna «more»."},
+    "good": {"en": "good changes: good, better, best.", "ja": "good は形が変わります：good、better、best。", "ms": "good berubah: good, better, best."},
+    "need_the": {"en": "The top one needs «the»: the cheapest.", "ja": "「いちばん」には the が必要です：the cheapest。", "ms": "Yang paling memerlukan «the»: the cheapest."},
+    "er_top": {"en": "-er compares two. For the top one, use the …est or the most ….", "ja": "-er は二つを比べるときです。「いちばん」は the …est か the most … です。", "ms": "-er membandingkan dua. Untuk yang paling, guna the …est atau the most …."},
+    "most_long": {"en": "A long word takes «the most».", "ja": "長い言葉には the most を使います。", "ms": "Perkataan panjang menggunakan «the most»."},
+    "est_short": {"en": "A short word takes -est, not «the most».", "ja": "短い言葉には the most ではなく -est をつけます。", "ms": "Perkataan pendek ditambah -est, bukan «the most»."},
+    "as_as": {"en": "Equal: as … as, with the plain word.", "ja": "同じときは as … as です。間の言葉は元の形です。", "ms": "Sama: as … as, dengan perkataan biasa."},
+    "than": {"en": "After -er or more, use «than».", "ja": "-er や more のあとは than です。", "ms": "Selepas -er atau more, guna «than»."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "faster than, more convenient than",
+      "about": {"en": "Compare two things", "ja": "二つを比べる", "ms": "Bandingkan dua benda"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "short word + -er than · more + long word + than",
+      "example": 0,
+      "notes": [{"en": "One or two short beats: -er (faster, easier). Long words: more (more expensive).", "ja": "短い言葉は -er (faster、easier)、長い言葉は more (more expensive)です。", "ms": "Perkataan pendek: -er (faster, easier). Perkataan panjang: more (more expensive)."}, {"en": "Japanese 「A は B より速い」 is «A is faster than B»: than comes just before B.", "ja": "「A は B より速い」は A is faster than B です。than は B のすぐ前に来ます。", "ms": "«A lebih laju daripada B» ialah «A is faster than B»: than sebelum B."}, {"en": "good → better, bad → worse, far → further.", "ja": "good → better、bad → worse、far → further と形が変わります。", "ms": "good → better, bad → worse, far → further."}],
+      "decoys": ["more", "than"],
+      "items": [
+        {"gap": ["The train is ", "faster", " than the bus."], "meaning": {"en": "Train 40 minutes, bus 90 minutes", "ja": "電車はバスより速いです。", "ms": "Tren lebih laju daripada bas."}, "wrong": [["more fast", "er_short"], ["fast", "need_er"], ["more faster", "double"]]},
+        {"gap": ["This hotel is ", "cheaper", " than that one."], "meaning": {"en": "This: RM120. That: RM300.", "ja": "このホテルはあのホテルより安いです。", "ms": "Hotel ini lebih murah daripada yang itu."}, "wrong": [["more cheap", "er_short"], ["cheap", "need_er"], ["more cheaper", "double"]]},
+        {"gap": ["My room is ", "smaller", " than your room."], "meaning": {"en": "Your friend's room is big, not yours", "ja": "私の部屋はあなたの部屋より小さいです。", "ms": "Bilik saya lebih kecil daripada bilik anda."}, "wrong": [["more small", "er_short"], ["small", "need_er"], ["more smaller", "double"]]},
+        {"gap": ["English is ", "easier", " than Japanese."], "meaning": {"en": "Easy or difficult: English and Japanese", "ja": "英語は日本語より簡単です。", "ms": "Bahasa Inggeris lebih mudah daripada bahasa Jepun."}, "wrong": [["more easy", "er_short"], ["easy", "need_er"], ["more easier", "double"]]},
+        {"gap": ["Kenji is ", "taller", " than Emi."], "meaning": {"en": "Kenji 180, Emi 160", "ja": "ケンジさんはエミさんより背が高いです。", "ms": "Kenji lebih tinggi daripada Emi."}, "wrong": [["more tall", "er_short"], ["tall", "need_er"], ["more taller", "double"]]},
+        {"gap": ["My bag is ", "heavier", " than your bag."], "meaning": {"en": "Your bag: ten books. Your friend's: one.", "ja": "私のかばんはあなたのかばんより重いです。", "ms": "Beg saya lebih berat daripada beg anda."}, "wrong": [["more heavy", "er_short"], ["heavy", "need_er"], ["more heavier", "double"]]},
+        {"gap": ["KL is ", "hotter", " than Sapporo."], "meaning": {"en": "Weather: KL 33, Sapporo 5", "ja": "KLは札幌より暑いです。", "ms": "KL lebih panas daripada Sapporo."}, "wrong": [["more hot", "er_short"], ["hot", "need_er"], ["more hotter", "double"]]},
+        {"gap": ["My wife is ", "younger", " than my brother."], "meaning": {"en": "Your wife 30, your brother 40", "ja": "妻は私の兄弟より若いです。", "ms": "Isteri saya lebih muda daripada adik-beradik lelaki saya."}, "wrong": [["more young", "er_short"], ["young", "need_er"], ["more younger", "double"]]},
+        {"gap": ["This phone is ", "better", " than my old phone."], "meaning": {"en": "The new phone is good, the old one is slow", "ja": "この電話は前の電話よりいいです。", "ms": "Telefon ini lebih baik daripada telefon lama saya."}, "wrong": [["more good", "good"], ["good", "good"], ["more better", "double"]]},
+        {"gap": ["This soup is ", "better", " than that one."], "meaning": {"en": "You like this soup more", "ja": "このスープはあのスープよりおいしいです。", "ms": "Sup ini lebih sedap daripada yang itu."}, "wrong": [["more good", "good"], ["best", "good"], ["more better", "double"]]},
+        {"gap": ["The car is ", "more comfortable", " than the bus."], "meaning": {"en": "Three hours in a car or a bus? The car is nice.", "ja": "車はバスより快適です。", "ms": "Kereta lebih selesa daripada bas."}, "wrong": [["comfortable", "need_er"], ["most comfortable", "most_two"]]},
+        {"gap": ["A taxi is ", "more expensive", " than the train."], "meaning": {"en": "Taxi RM60, train RM5", "ja": "タクシーは電車より高いです。", "ms": "Teksi lebih mahal daripada tren."}, "wrong": [["expensive", "need_er"], ["most expensive", "most_two"]]},
+        {"gap": ["This room is ", "more convenient", " than my old room."], "meaning": {"en": "This room is near the train", "ja": "この部屋は前の部屋より便利です。", "ms": "Bilik ini lebih mudah untuk ke sana sini daripada bilik lama saya."}, "wrong": [["convenient", "need_er"], ["most convenient", "most_two"]]},
+        {"gap": ["This book is ", "more interesting", " than that film."], "meaning": {"en": "You like the book more than the film", "ja": "この本はあの映画よりおもしろいです。", "ms": "Buku ini lebih menarik daripada filem itu."}, "wrong": [["interesting", "need_er"], ["most interesting", "most_two"]]},
+        {"gap": ["Badminton is ", "more popular", " than that sport."], "meaning": {"en": "Many people here play badminton", "ja": "バドミントンはあのスポーツより人気があります。", "ms": "Badminton lebih popular daripada sukan itu."}, "wrong": [["popular", "need_er"], ["most popular", "most_two"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "the cheapest, the most popular",
+      "about": {"en": "Name the top one", "ja": "いちばんの物を言う", "ms": "Sebut yang paling"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "the + short word + -est · the most + long word",
+      "example": 0,
+      "notes": [{"en": "Three or more things, and one is the top: the cheapest, the most popular.", "ja": "三つ以上の中の「いちばん」です：the cheapest、the most popular。", "ms": "Tiga atau lebih, dan satu yang paling: the cheapest, the most popular."}, {"en": "Do not forget «the».", "ja": "the を忘れないでください。", "ms": "Jangan lupa «the»."}, {"en": "good → the best, bad → the worst.", "ja": "good → the best、bad → the worst です。", "ms": "good → the best, bad → the worst."}],
+      "decoys": ["most", "more"],
+      "items": [
+        {"gap": ["This is ", "the cheapest", " hotel here."], "meaning": {"en": "The hotels: RM90, RM150, RM300. This: RM90.", "ja": "ここでいちばん安いホテルです。", "ms": "Ini hotel paling murah di sini."}, "wrong": [["the cheaper", "er_top"], ["cheapest", "need_the"], ["the most cheap", "est_short"]]},
+        {"gap": ["This is ", "the fastest", " train."], "meaning": {"en": "The trains: this one is number one", "ja": "いちばん速い電車です。", "ms": "Ini tren paling laju."}, "wrong": [["the faster", "er_top"], ["fastest", "need_the"], ["the most fast", "est_short"]]},
+        {"gap": ["Hiro is ", "the tallest", " in our office."], "meaning": {"en": "Your office: Hiro is number one, 190", "ja": "ヒロさんは会社でいちばん背が高いです。", "ms": "Hiro paling tinggi di pejabat kami."}, "wrong": [["the taller", "er_top"], ["tallest", "need_the"], ["the most tall", "est_short"]]},
+        {"gap": ["Which room is ", "the biggest", " one?"], "meaning": {"en": "Ask about the rooms: a big one, please", "ja": "いちばん大きい部屋はどれですか。", "ms": "Bilik mana yang paling besar?"}, "wrong": [["the bigger", "er_top"], ["biggest", "need_the"], ["the most big", "est_short"]]},
+        {"gap": ["Sunday is ", "the busiest", " day."], "meaning": {"en": "Many people come: Sunday is number one", "ja": "日曜日がいちばん忙しい日です。", "ms": "Ahad ialah hari paling sibuk."}, "wrong": [["the busier", "er_top"], ["busiest", "need_the"], ["the most busy", "est_short"]]},
+        {"gap": ["This is ", "the oldest", " restaurant here."], "meaning": {"en": "The restaurant: 80 years old, number one", "ja": "ここでいちばん古いレストランです。", "ms": "Ini restoran paling lama di sini."}, "wrong": [["the older", "er_top"], ["oldest", "need_the"], ["the most old", "est_short"]]},
+        {"gap": ["This is ", "the best", " coffee here."], "meaning": {"en": "You like this coffee: number one", "ja": "ここでいちばんおいしいコーヒーです。", "ms": "Ini kopi paling sedap di sini."}, "wrong": [["the better", "er_top"], ["best", "need_the"], ["the most good", "good"]]},
+        {"gap": ["Badminton is ", "the best", " sport."], "meaning": {"en": "Your favourite sport", "ja": "バドミントンはいちばんいいスポーツです。", "ms": "Badminton sukan yang terbaik."}, "wrong": [["the better", "er_top"], ["best", "need_the"], ["the most good", "good"]]},
+        {"gap": ["This is ", "the most expensive", " menu."], "meaning": {"en": "The prices: RM500 for one person", "ja": "いちばん高いメニューです。", "ms": "Ini menu paling mahal."}, "wrong": [["the more expensive", "er_top"], ["most expensive", "need_the"], ["the expensivest", "most_long"]]},
+        {"gap": ["This is ", "the most popular", " city."], "meaning": {"en": "Many people like this city: number one", "ja": "いちばん人気のある街です。", "ms": "Ini bandar paling popular."}, "wrong": [["the more popular", "er_top"], ["most popular", "need_the"], ["the popularest", "most_long"]]},
+        {"gap": ["English is ", "the most important", " class for me."], "meaning": {"en": "Your classes: English is number one", "ja": "英語は私にとっていちばん大切な授業です。", "ms": "Bahasa Inggeris kelas paling penting untuk saya."}, "wrong": [["the more important", "er_top"], ["most important", "need_the"], ["the importantest", "most_long"]]},
+        {"gap": ["This is ", "the most comfortable", " room."], "meaning": {"en": "You sleep very well here", "ja": "いちばん快適な部屋です。", "ms": "Ini bilik paling selesa."}, "wrong": [["the more comfortable", "er_top"], ["most comfortable", "need_the"], ["the comfortablest", "most_long"]]},
+        {"gap": ["That is ", "the most difficult", " book."], "meaning": {"en": "Not an easy book: number one", "ja": "あれがいちばん難しい本です。", "ms": "Itu buku paling sukar."}, "wrong": [["the more difficult", "er_top"], ["most difficult", "need_the"], ["the difficultest", "most_long"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "as fast as / faster than",
+      "about": {"en": "Equal, or more?", "ja": "同じか、もっとか", "ms": "Sama, atau lebih?"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "equal: as + word + as · more: -er / more … + than",
+      "example": 0,
+      "notes": [{"en": "as … as means the two are equal: «My room is as big as your room».", "ja": "as … as は「同じくらい」です：My room is as big as your room.", "ms": "as … as bermaksud dua benda itu sama: «My room is as big as your room»."}, {"en": "Also: the same as, and different from.", "ja": "ほかに the same as (同じ)、different from (違う)も使います。", "ms": "Juga: the same as (sama dengan), dan different from (berbeza daripada)."}],
+      "decoys": ["than", "as"],
+      "items": [
+        {"gap": ["My room is ", "as big as", " your room."], "meaning": {"en": "Two rooms, one size", "ja": "私の部屋はあなたの部屋と同じくらい大きいです。", "ms": "Bilik saya sebesar bilik anda."}, "wrong": [["bigger as", "as_as"], ["big than", "as_as"], ["as bigger as", "as_as"]], "alts": ["Your room is as big as my room."]},
+        {"gap": ["The bus is ", "as fast as", " the train today."], "meaning": {"en": "Bus 30 minutes, train 30 minutes", "ja": "今日、バスは電車と同じくらい速いです。", "ms": "Hari ini bas selaju tren."}, "wrong": [["faster as", "as_as"], ["fast than", "as_as"], ["as faster as", "as_as"]], "alts": ["Today, the bus is as fast as the train."]},
+        {"gap": ["Emi is ", "as tall as", " Yuki."], "meaning": {"en": "Emi 160, Yuki 160", "ja": "エミさんはユキさんと同じくらいの背の高さです。", "ms": "Emi setinggi Yuki."}, "wrong": [["taller as", "as_as"], ["tall than", "as_as"], ["as taller as", "as_as"]], "alts": ["Yuki is as tall as Emi."]},
+        {"gap": ["This hotel is ", "as cheap as", " that one."], "meaning": {"en": "This: RM120. That: RM120.", "ja": "このホテルはあのホテルと同じくらい安いです。", "ms": "Hotel ini semurah yang itu."}, "wrong": [["cheaper as", "as_as"], ["cheap than", "as_as"], ["as cheaper as", "as_as"]], "alts": ["That one is as cheap as this hotel."]},
+        {"gap": ["My phone is ", "as old as", " your phone."], "meaning": {"en": "Two phones: five years old", "ja": "私の電話はあなたの電話と同じくらい古いです。", "ms": "Telefon saya sama lama dengan telefon anda."}, "wrong": [["older as", "as_as"], ["old than", "as_as"], ["as older as", "as_as"]], "alts": ["Your phone is as old as my phone."]},
+        {"gap": ["Today is ", "as hot as", " Sunday."], "meaning": {"en": "Weather: Sunday 33, today 33", "ja": "今日は日曜日と同じくらい暑いです。", "ms": "Hari ini sepanas hari Ahad."}, "wrong": [["hotter as", "as_as"], ["hot than", "as_as"], ["as hotter as", "as_as"]]},
+        {"gap": ["This bag is heavier ", "than", " that one."], "meaning": {"en": "This bag: ten books. That one: two.", "ja": "このかばんはあれより重いです。", "ms": "Beg ini lebih berat daripada yang itu."}, "wrong": [["as", "than"], ["from", "than"]]},
+        {"gap": ["The train is more convenient ", "than", " the bus."], "meaning": {"en": "The train comes to your office", "ja": "電車はバスより便利です。", "ms": "Tren lebih mudah daripada bas."}, "wrong": [["as", "than"], ["from", "than"]]},
+        {"gap": ["My brother is older ", "than", " my sister."], "meaning": {"en": "Your brother 40, your sister 30", "ja": "兄は姉妹より年上です。", "ms": "Abang saya lebih tua daripada adik-beradik perempuan saya."}, "wrong": [["as", "than"], ["from", "than"]]},
+        {"gap": ["This coffee is better ", "than", " that one."], "meaning": {"en": "You like this coffee more", "ja": "このコーヒーはあれよりおいしいです。", "ms": "Kopi ini lebih sedap daripada yang itu."}, "wrong": [["as", "than"], ["from", "than"]]},
+        {"gap": ["KL is bigger ", "than", " Ipoh."], "meaning": {"en": "Two cities: KL has more people", "ja": "KLはイポーより大きいです。", "ms": "KL lebih besar daripada Ipoh."}, "wrong": [["as", "than"], ["from", "than"]]},
+        {"gap": ["Osaka is warmer ", "than", " Sapporo."], "meaning": {"en": "Weather: Osaka 15, Sapporo 5", "ja": "大阪は札幌より暖かいです。", "ms": "Osaka lebih panas daripada Sapporo."}, "wrong": [["as", "than"], ["from", "than"]]}
+      ]
+    }
+  ]
+}

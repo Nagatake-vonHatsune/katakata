@@ -1,0 +1,1266 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c06",
+  "chapter": 6,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Which one is better?",
+    "ja": "どちらがいいですか（比べる）",
+    "ms": "Yang mana lebih baik? (perbandingan)"
+  },
+  "can": {
+    "en": "Compare two or more things, ask which one, and say what you think.",
+    "ja": "二つ以上の物を比べ、どれがいいかをたずね、自分の考えを言うことができます。",
+    "ms": "Membandingkan dua atau lebih benda, bertanya yang mana satu, dan menyatakan pendapat."
+  },
+  "cards": [
+    {
+      "id": "en-c06-001",
+      "text": "than",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It joins the two things you compare.",
+        "ja": "〜より",
+        "ms": "daripada"
+      },
+      "note": {
+        "en": "“Bigger than”, never “bigger from”.",
+        "ja": "〜er than の形で使います。「から」の from ではありません。",
+        "ms": "“Bigger than”, bukan “bigger from”."
+      }
+    },
+    {
+      "id": "en-c06-002",
+      "text": "more",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before a long adjective: more expensive.",
+        "ja": "もっと・より〜",
+        "ms": "lebih"
+      },
+      "note": {
+        "en": "Short words take -er: cheaper. Long words take “more”: more expensive. Never both.",
+        "ja": "短い語は -er（cheaper）、長い語は more（more expensive）です。両方は付けません。",
+        "ms": "Perkataan pendek + -er: cheaper. Perkataan panjang: more expensive. Jangan guna kedua-duanya."
+      },
+      "near": [
+        "much"
+      ]
+    },
+    {
+      "id": "en-c06-003",
+      "text": "most",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Number one of all: the most expensive.",
+        "ja": "いちばん〜",
+        "ms": "paling"
+      },
+      "note": {
+        "en": "Put “the” in front: the most popular, the cheapest.",
+        "ja": "前に the が必要です。the most popular / the cheapest",
+        "ms": "Letakkan “the” di depan: the most popular, the cheapest."
+      }
+    },
+    {
+      "id": "en-c06-004",
+      "text": "better",
+      "pos": "adjective",
+      "meaning": {
+        "en": "More good.",
+        "ja": "より良い",
+        "ms": "lebih baik"
+      },
+      "note": {
+        "en": "good, better, best. Never “gooder” or “more good”.",
+        "ja": "good – better – best と変わります。",
+        "ms": "good, better, best. Bukan “more good”."
+      },
+      "near": [
+        "best"
+      ]
+    },
+    {
+      "id": "en-c06-005",
+      "text": "best",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Number one: more good than all the others.",
+        "ja": "いちばん良い",
+        "ms": "terbaik"
+      },
+      "near": [
+        "better",
+        "beautiful"
+      ]
+    },
+    {
+      "id": "en-c06-006",
+      "text": "which",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks you to choose.",
+        "ja": "どの・どちらの",
+        "ms": "yang mana"
+      }
+    },
+    {
+      "id": "en-c06-007",
+      "text": "one",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "A thing we already know about: this one, the red one.",
+        "ja": "〜の方・〜の（物）",
+        "ms": "yang (satu itu)"
+      },
+      "note": {
+        "en": "It saves words: “this bag or that one?”",
+        "ja": "同じ名詞の繰り返しを避けます。this bag or that one?",
+        "ms": "Untuk mengelakkan ulangan: “this bag or that one?”"
+      },
+      "forms": [
+        "ones"
+      ]
+    },
+    {
+      "id": "en-c06-008",
+      "text": "or",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It joins two choices.",
+        "ja": "または・それとも",
+        "ms": "atau"
+      }
+    },
+    {
+      "id": "en-c06-009",
+      "text": "as",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as … as: the same.",
+        "ja": "同じくらい〜",
+        "ms": "se- (sama)"
+      },
+      "note": {
+        "en": "“As big as” = the same size. “Not as big as” = smaller.",
+        "ja": "as big as は「同じくらい大きい」、not as big as は「〜ほど大きくない」です。",
+        "ms": "“As big as” = sebesar. “Not as big as” = tidak sebesar."
+      },
+      "near": [
+        "same"
+      ]
+    },
+    {
+      "id": "en-c06-010",
+      "text": "same",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not different.",
+        "ja": "同じ",
+        "ms": "sama"
+      },
+      "note": {
+        "en": "Always “the same”.",
+        "ja": "いつも the same と、the を付けます。",
+        "ms": "Sentiasa “the same”."
+      },
+      "near": [
+        "as"
+      ]
+    },
+    {
+      "id": "en-c06-011",
+      "text": "different",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not the same.",
+        "ja": "同じではない。違う。",
+        "ms": "berbeza, lain"
+      }
+    },
+    {
+      "id": "en-c06-012",
+      "text": "fast",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It takes little time.",
+        "ja": "速い",
+        "ms": "laju, cepat"
+      },
+      "near": [
+        "short"
+      ]
+    },
+    {
+      "id": "en-c06-013",
+      "text": "slow",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not fast.",
+        "ja": "遅い（速さ）",
+        "ms": "perlahan"
+      }
+    },
+    {
+      "id": "en-c06-014",
+      "text": "easy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can do it with no problem.",
+        "ja": "簡単な",
+        "ms": "mudah, senang"
+      },
+      "near": [
+        "convenient"
+      ]
+    },
+    {
+      "id": "en-c06-015",
+      "text": "difficult",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not easy.",
+        "ja": "難しい",
+        "ms": "susah, sukar"
+      }
+    },
+    {
+      "id": "en-c06-016",
+      "text": "far",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A long way away.",
+        "ja": "遠い",
+        "ms": "jauh"
+      }
+    },
+    {
+      "id": "en-c06-017",
+      "text": "long",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A lot of time, or many centimetres.",
+        "ja": "長い",
+        "ms": "panjang; lama"
+      },
+      "near": [
+        "tall"
+      ]
+    },
+    {
+      "id": "en-c06-018",
+      "text": "short",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not long; not tall.",
+        "ja": "短い・背が低い",
+        "ms": "pendek, rendah"
+      },
+      "near": [
+        "fast"
+      ]
+    },
+    {
+      "id": "en-c06-019",
+      "text": "tall",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For people, trees and buildings: a lot of metres.",
+        "ja": "（背や建物が）高い",
+        "ms": "tinggi"
+      },
+      "note": {
+        "en": "A tall man, a tall building. For a price, say “high” or “expensive”.",
+        "ja": "人や建物の高さに使います。値段には使いません。",
+        "ms": "Untuk orang dan bangunan, bukan harga."
+      },
+      "near": [
+        "long"
+      ]
+    },
+    {
+      "id": "en-c06-020",
+      "text": "heavy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Difficult to carry.",
+        "ja": "重い",
+        "ms": "berat"
+      }
+    },
+    {
+      "id": "en-c06-021",
+      "text": "light",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easy to carry.",
+        "ja": "軽い",
+        "ms": "ringan"
+      }
+    },
+    {
+      "id": "en-c06-022",
+      "text": "strong",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Like an elephant; not weak.",
+        "ja": "強い",
+        "ms": "kuat"
+      }
+    },
+    {
+      "id": "en-c06-023",
+      "text": "comfortable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nice to sit in, sleep in or wear.",
+        "ja": "快適な・楽な",
+        "ms": "selesa"
+      }
+    },
+    {
+      "id": "en-c06-024",
+      "text": "convenient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It makes your life easy.",
+        "ja": "便利な",
+        "ms": "mudah, memudahkan"
+      },
+      "note": {
+        "en": "Things and places are convenient, not people: “Is Friday convenient for you?”",
+        "ja": "人には使いません。「都合がいいですか」は Is Friday convenient for you? と言います。",
+        "ms": "Untuk benda, tempat dan masa, bukan orang."
+      },
+      "near": [
+        "easy"
+      ]
+    },
+    {
+      "id": "en-c06-025",
+      "text": "popular",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Many people like it.",
+        "ja": "人気のある",
+        "ms": "popular"
+      }
+    },
+    {
+      "id": "en-c06-026",
+      "text": "important",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It means a lot; you must think about it.",
+        "ja": "大切な・重要な",
+        "ms": "penting"
+      }
+    },
+    {
+      "id": "en-c06-027",
+      "text": "interesting",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You want to know more about it.",
+        "ja": "面白い・興味深い",
+        "ms": "menarik"
+      },
+      "note": {
+        "en": "“Interesting” makes you think. “Funny” makes you laugh.",
+        "ja": "興味深いという意味の「面白い」です。笑える「おかしい」は funny です。",
+        "ms": "“Interesting” = menarik. “Funny” = lucu."
+      }
+    },
+    {
+      "id": "en-c06-028",
+      "text": "beautiful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very nice to look at.",
+        "ja": "美しい・きれいな",
+        "ms": "cantik, indah"
+      },
+      "near": [
+        "best"
+      ]
+    },
+    {
+      "id": "en-c06-029",
+      "text": "young",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not many years old.",
+        "ja": "若い",
+        "ms": "muda"
+      }
+    },
+    {
+      "id": "en-c06-030",
+      "text": "warm",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A little hot, in a nice way.",
+        "ja": "暖かい・温かい",
+        "ms": "hangat, suam"
+      }
+    },
+    {
+      "id": "en-c06-031",
+      "text": "weather",
+      "pos": "noun",
+      "meaning": {
+        "en": "Sun, rain and wind.",
+        "ja": "天気",
+        "ms": "cuaca"
+      }
+    },
+    {
+      "id": "en-c06-032",
+      "text": "train",
+      "pos": "noun",
+      "meaning": {
+        "en": "It runs from station to station.",
+        "ja": "電車",
+        "ms": "kereta api, tren"
+      },
+      "near": [
+        "bus",
+        "taxi",
+        "car"
+      ]
+    },
+    {
+      "id": "en-c06-033",
+      "text": "bus",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big car for many people.",
+        "ja": "バス",
+        "ms": "bas"
+      },
+      "near": [
+        "train",
+        "taxi",
+        "car"
+      ]
+    },
+    {
+      "id": "en-c06-034",
+      "text": "car",
+      "pos": "noun",
+      "meaning": {
+        "en": "It has four wheels; a family drives in it.",
+        "ja": "車",
+        "ms": "kereta"
+      },
+      "near": [
+        "bus",
+        "train",
+        "taxi"
+      ]
+    },
+    {
+      "id": "en-c06-035",
+      "text": "taxi",
+      "pos": "noun",
+      "meaning": {
+        "en": "You pay the driver to take you.",
+        "ja": "タクシー",
+        "ms": "teksi"
+      },
+      "near": [
+        "bus",
+        "train",
+        "car"
+      ]
+    },
+    {
+      "id": "en-c06-036",
+      "text": "plane",
+      "pos": "noun",
+      "meaning": {
+        "en": "It flies from KL to Tokyo.",
+        "ja": "飛行機",
+        "ms": "kapal terbang"
+      }
+    },
+    {
+      "id": "en-c06-037",
+      "text": "city",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very big town.",
+        "ja": "都市・街",
+        "ms": "bandar raya, bandar"
+      }
+    },
+    {
+      "id": "en-c06-038",
+      "text": "hotel",
+      "pos": "noun",
+      "meaning": {
+        "en": "You pay to sleep there on a trip.",
+        "ja": "ホテル",
+        "ms": "hotel"
+      }
+    },
+    {
+      "id": "en-c06-039",
+      "text": "room",
+      "pos": "noun",
+      "meaning": {
+        "en": "A part of a house or hotel, with a door.",
+        "ja": "部屋",
+        "ms": "bilik"
+      }
+    },
+    {
+      "id": "en-c06-040",
+      "text": "place",
+      "pos": "noun",
+      "meaning": {
+        "en": "Where something is: a town, a shop, a park.",
+        "ja": "場所",
+        "ms": "tempat"
+      }
+    },
+    {
+      "id": "en-c06-041",
+      "text": "phone",
+      "pos": "noun",
+      "meaning": {
+        "en": "You call people with it.",
+        "ja": "電話・スマートフォン",
+        "ms": "telefon"
+      }
+    },
+    {
+      "id": "en-c06-042",
+      "text": "computer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine for work, with a screen and keys.",
+        "ja": "パソコン",
+        "ms": "komputer"
+      }
+    },
+    {
+      "id": "en-c06-043",
+      "text": "people",
+      "pos": "noun",
+      "meaning": {
+        "en": "More than one person.",
+        "ja": "人々",
+        "ms": "orang (ramai)"
+      }
+    },
+    {
+      "id": "en-c06-044",
+      "text": "hour",
+      "pos": "noun",
+      "meaning": {
+        "en": "60 minutes.",
+        "ja": "1時間",
+        "ms": "jam"
+      }
+    },
+    {
+      "id": "en-c06-045",
+      "text": "minute",
+      "pos": "noun",
+      "meaning": {
+        "en": "60 seconds.",
+        "ja": "分",
+        "ms": "minit"
+      }
+    },
+    {
+      "id": "en-c06-046",
+      "text": "much",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A lot, before -er or “more”: much cheaper.",
+        "ja": "ずっと（比べるとき）",
+        "ms": "jauh lebih"
+      },
+      "note": {
+        "en": "“Much cheaper”, not “very cheaper”.",
+        "ja": "比べるときは very ではなく much です。much cheaper",
+        "ms": "“Much cheaper”, bukan “very cheaper”."
+      },
+      "near": [
+        "more"
+      ]
+    },
+    {
+      "id": "en-c06-047",
+      "text": "know",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have something in your head: a name, a fact.",
+        "ja": "知っている",
+        "ms": "tahu, kenal"
+      },
+      "note": {
+        "en": "“I know”, not “I'm knowing”.",
+        "ja": "状態を表すので I'm knowing とは言いません。",
+        "ms": "Sebut “I know”, bukan “I'm knowing”."
+      }
+    },
+    {
+      "id": "en-c06-048",
+      "text": "look",
+      "pos": "verb",
+      "meaning": {
+        "en": "To turn your eyes to something.",
+        "ja": "見る・見て",
+        "ms": "tengok, lihat"
+      }
+    },
+    {
+      "id": "en-c06-049",
+      "text": "other",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Not this one; the second of two.",
+        "ja": "もう一つの・ほかの",
+        "ms": "lain, yang satu lagi"
+      }
+    },
+    {
+      "id": "en-c06-050",
+      "text": "us",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "“We”, after a verb or “for, with”.",
+        "ja": "私たちに・私たちを",
+        "ms": "kami, kita"
+      }
+    },
+    {
+      "id": "en-c06-051",
+      "text": "Malay",
+      "pos": "noun",
+      "meaning": {
+        "en": "The language of Malaysia.",
+        "ja": "マレー語",
+        "ms": "bahasa Melayu"
+      }
+    },
+    {
+      "id": "en-c06-052",
+      "text": "think",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have an idea in your head.",
+        "ja": "思う・考える",
+        "ms": "fikir, rasa"
+      }
+    },
+    {
+      "id": "en-c06-053",
+      "text": "I think so, too",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You have the same idea.",
+        "ja": "私もそう思います",
+        "ms": "Saya pun fikir begitu"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c06-f01",
+      "pattern": "A is ___er than B.",
+      "sentences": [
+        {
+          "text": "The train is faster than the bus.",
+          "meaning": {
+            "en": "Two ways to go to work. One takes 20 minutes, the other takes 40.",
+            "ja": "電車はバスより速いです。",
+            "ms": "Tren lebih laju daripada bas."
+          }
+        },
+        {
+          "text": "My room is smaller than your room.",
+          "meaning": {
+            "en": "You compare the size. You have only one window; your friend has four.",
+            "ja": "私の部屋はあなたの部屋より小さいです。",
+            "ms": "Bilik saya lebih kecil daripada bilik anda."
+          }
+        },
+        {
+          "text": "Today is hotter than Monday.",
+          "meaning": {
+            "en": "The weather is 35 degrees now. At the start of the week it was 30.",
+            "ja": "今日は月曜日より暑いです。",
+            "ms": "Hari ini lebih panas daripada hari Isnin."
+          }
+        },
+        {
+          "text": "My brother is taller than my husband.",
+          "meaning": {
+            "en": "You compare two men: one is 180 cm, the other is 170 cm.",
+            "ja": "兄は夫より背が高いです。",
+            "ms": "Abang saya lebih tinggi daripada suami saya."
+          }
+        },
+        {
+          "text": "Is Ipoh nearer than Penang?",
+          "meaning": {
+            "en": "You live in KL. You ask which of two places is not so far: the first or the second?",
+            "ja": "イポーはペナンより近いですか。",
+            "ms": "Adakah Ipoh lebih dekat daripada Pulau Pinang?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f02",
+      "pattern": "A is more ___ than B.",
+      "sentences": [
+        {
+          "text": "A taxi is more expensive than a bus.",
+          "meaning": {
+            "en": "You compare the price: 25 ringgit and 2 ringgit.",
+            "ja": "タクシーはバスより高いです。",
+            "ms": "Teksi lebih mahal daripada bas."
+          }
+        },
+        {
+          "text": "This hotel is more comfortable than that one.",
+          "meaning": {
+            "en": "You compare two places to sleep. The first has a nicer bed.",
+            "ja": "このホテルはあのホテルより快適です。",
+            "ms": "Hotel ini lebih selesa daripada hotel itu."
+          }
+        },
+        {
+          "text": "I think English is more difficult than Malay.",
+          "meaning": {
+            "en": "You study two languages. For you, one is not easy.",
+            "ja": "英語はマレー語より難しいと思います。",
+            "ms": "Saya rasa bahasa Inggeris lebih susah daripada bahasa Melayu."
+          }
+        },
+        {
+          "text": "Is badminton more popular than music here?",
+          "meaning": {
+            "en": "You are new in Malaysia. You ask what people like: a sport, or songs?",
+            "ja": "ここではバドミントンの方が音楽より人気がありますか。",
+            "ms": "Adakah badminton lebih popular daripada muzik di sini?"
+          }
+        },
+        {
+          "text": "My new job is more interesting than my old one.",
+          "meaning": {
+            "en": "You compare your work now and your work last year. You want to know more every day.",
+            "ja": "新しい仕事は前の仕事より面白いです。",
+            "ms": "Pekerjaan baharu saya lebih menarik daripada yang lama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f03",
+      "pattern": "the ___est / the most ___",
+      "sentences": [
+        {
+          "text": "Which phone is the cheapest?",
+          "meaning": {
+            "en": "You see six phones in a shop. You want the lowest price.",
+            "ja": "どの電話がいちばん安いですか。",
+            "ms": "Telefon yang mana paling murah?"
+          }
+        },
+        {
+          "text": "My daughter is the youngest in her class.",
+          "meaning": {
+            "en": "The other children are eight. Your girl is seven.",
+            "ja": "娘はクラスでいちばん年下です。",
+            "ms": "Anak perempuan saya paling muda di kelasnya."
+          }
+        },
+        {
+          "text": "It's the most popular restaurant in Ipoh.",
+          "meaning": {
+            "en": "Many people eat there, more than in all the other places in town.",
+            "ja": "イポーでいちばん人気のあるレストランです。",
+            "ms": "Ini restoran paling popular di Ipoh."
+          }
+        },
+        {
+          "text": "The best time to go is early in the morning.",
+          "meaning": {
+            "en": "A friend asks when to visit the market. You say: 7 a.m., when it is quiet.",
+            "ja": "行くのにいちばんいい時間は朝早くです。",
+            "ms": "Masa terbaik untuk pergi ialah awal pagi."
+          }
+        },
+        {
+          "text": "This is the most important meeting this week.",
+          "meaning": {
+            "en": "You have five meetings from Monday to Friday. You must not miss one of them.",
+            "ja": "これは今週いちばん大切な会議です。",
+            "ms": "Ini mesyuarat paling penting minggu ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f04",
+      "pattern": "as ___ as / not as ___ as",
+      "sentences": [
+        {
+          "text": "My son is as tall as my wife.",
+          "meaning": {
+            "en": "A boy and his mother are the same: 165 cm.",
+            "ja": "息子は妻と同じくらいの背の高さです。",
+            "ms": "Anak lelaki saya setinggi isteri saya."
+          }
+        },
+        {
+          "text": "The bus is as fast as a taxi in the evening.",
+          "meaning": {
+            "en": "At 6 p.m. there are too many cars. Two ways home take the same time.",
+            "ja": "夕方は、バスはタクシーと同じくらいの速さです。",
+            "ms": "Pada waktu petang, bas secepat teksi."
+          }
+        },
+        {
+          "text": "This bag isn't as heavy as that one.",
+          "meaning": {
+            "en": "You carry two things. The first is lighter.",
+            "ja": "このかばんはあのかばんほど重くありません。",
+            "ms": "Beg ini tidak seberat beg itu."
+          }
+        },
+        {
+          "text": "Your phone is the same as my phone!",
+          "meaning": {
+            "en": "You see a friend's phone. You have it, too: one colour, one size.",
+            "ja": "あなたの電話は私のと同じですね！",
+            "ms": "Telefon anda sama dengan telefon saya!"
+          }
+        },
+        {
+          "text": "KL isn't as cold as Tokyo.",
+          "meaning": {
+            "en": "You talk about the weather in two cities. In one, you need warm clothes.",
+            "ja": "クアラルンプールは東京ほど寒くありません。",
+            "ms": "Kuala Lumpur tidak sesejuk Tokyo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f05",
+      "pattern": "Which ___ is ___er, A or B?",
+      "sentences": [
+        {
+          "text": "Which one is cheaper, the red bag or the blue bag?",
+          "meaning": {
+            "en": "In a shop, you ask about two prices and two colours.",
+            "ja": "赤いかばんと青いかばん、どちらが安いですか。",
+            "ms": "Yang mana lebih murah, beg merah atau beg biru?"
+          }
+        },
+        {
+          "text": "Which is faster, the train or the bus?",
+          "meaning": {
+            "en": "You are late for work. You ask about two ways to go.",
+            "ja": "電車とバス、どちらが速いですか。",
+            "ms": "Yang mana lebih laju, tren atau bas?"
+          }
+        },
+        {
+          "text": "Which city do you like best?",
+          "meaning": {
+            "en": "KL, Penang, Ipoh. You ask a friend about their number one.",
+            "ja": "どの街がいちばん好きですか。",
+            "ms": "Bandar yang mana paling anda suka?"
+          }
+        },
+        {
+          "text": "Which day is better for you, Tuesday or Friday?",
+          "meaning": {
+            "en": "You want to meet. You give a colleague two days.",
+            "ja": "火曜日と金曜日、どちらの日がいいですか。",
+            "ms": "Hari mana lebih baik untuk anda, Selasa atau Jumaat?"
+          }
+        },
+        {
+          "text": "I'd like this one, not that one.",
+          "meaning": {
+            "en": "A shop worker shows you two bags. You choose the one near you.",
+            "ja": "あれではなく、これをお願いします。",
+            "ms": "Saya mahu yang ini, bukan yang itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f06",
+      "pattern": "It's much ___er / much more ___.",
+      "sentences": [
+        {
+          "text": "It's much cheaper by train.",
+          "meaning": {
+            "en": "You talk about going to Penang: 60 ringgit on the train, 300 on a plane.",
+            "ja": "電車の方がずっと安いです。",
+            "ms": "Jauh lebih murah dengan tren."
+          }
+        },
+        {
+          "text": "My new office is much nearer to my home.",
+          "meaning": {
+            "en": "You compare two workplaces. Now you walk for five minutes; before, you were far away.",
+            "ja": "新しいオフィスは家からずっと近いです。",
+            "ms": "Pejabat baharu saya jauh lebih dekat dengan rumah."
+          }
+        },
+        {
+          "text": "This computer is much slower than my phone.",
+          "meaning": {
+            "en": "You work on two machines. The big one needs five minutes to start.",
+            "ja": "このパソコンは私の電話よりずっと遅いです。",
+            "ms": "Komputer ini jauh lebih perlahan daripada telefon saya."
+          }
+        },
+        {
+          "text": "The weather in Japan is much colder now.",
+          "meaning": {
+            "en": "It's December. You talk to a friend in KL about your country.",
+            "ja": "日本の天気は、今はずっと寒いです。",
+            "ms": "Cuaca di Jepun sekarang jauh lebih sejuk."
+          }
+        },
+        {
+          "text": "This room is a bit bigger, but much more expensive.",
+          "meaning": {
+            "en": "Two hotel rooms: 20 and 22 square metres, 150 and 400 ringgit.",
+            "ja": "この部屋は少し広いですが、ずっと高いです。",
+            "ms": "Bilik ini besar sedikit, tetapi jauh lebih mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c06-f07",
+      "pattern": "I think ___.",
+      "sentences": [
+        {
+          "text": "I think this one is better.",
+          "meaning": {
+            "en": "Someone shows you two phones and asks for your idea. You choose the one near you.",
+            "ja": "こちらの方がいいと思います。",
+            "ms": "Saya rasa yang ini lebih baik."
+          }
+        },
+        {
+          "text": "What do you think?",
+          "meaning": {
+            "en": "You say your idea and want to hear your colleague's idea.",
+            "ja": "どう思いますか。",
+            "ms": "Apa pendapat anda?"
+          }
+        },
+        {
+          "text": "I don't think it's difficult.",
+          "meaning": {
+            "en": "A friend says that the new computer is not easy. You have a different idea.",
+            "ja": "難しくないと思います。",
+            "ms": "Saya rasa ia tidak susah."
+          }
+        },
+        {
+          "text": "I think so, too. It's a beautiful place.",
+          "meaning": {
+            "en": "A friend loves the park. You have the same idea and say why.",
+            "ja": "私もそう思います。きれいな場所です。",
+            "ms": "Saya pun fikir begitu. Tempatnya cantik."
+          }
+        },
+        {
+          "text": "I think the food here is the best in KL!",
+          "meaning": {
+            "en": "You love this restaurant more than all the others in the city.",
+            "ja": "ここの料理はクアラルンプールでいちばんだと思います！",
+            "ms": "Saya rasa makanan di sini paling sedap di KL!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Which hotel?",
+      "ja": "どのホテルにする？",
+      "ms": "Hotel yang mana?"
+    },
+    "lines": [
+      {
+        "id": "en-c06-s01",
+        "speaker": "Ms Aini",
+        "text": "Look, two hotels in Penang. Which one do you like?",
+        "meaning": {
+          "ja": "見て、ペナンのホテルが二つ。どちらが好きですか。",
+          "ms": "Tengok, dua hotel di Pulau Pinang. Yang mana anda suka?"
+        }
+      },
+      {
+        "id": "en-c06-s02",
+        "speaker": "Ms Kimura",
+        "text": "This one is cheaper. It's only one hundred ringgit.",
+        "meaning": {
+          "ja": "こちらの方が安いです。100リンギットだけです。",
+          "ms": "Yang ini lebih murah. Seratus ringgit sahaja."
+        },
+        "wrong": [
+          {
+            "text": "This one is expensive. It's only one hundred ringgit.",
+            "why": {
+              "en": "“Only” says the price is good, so “expensive” does not fit.",
+              "ja": "only（〜だけ）と言っているので、「高い」では合いません。",
+              "ms": "“Only” menunjukkan harganya baik, jadi “expensive” tidak sesuai."
+            }
+          },
+          {
+            "text": "This one is cheaper. It's nine hundred ringgit.",
+            "why": {
+              "en": "Nine hundred ringgit for a room is a lot, not cheap.",
+              "ja": "一部屋900リンギットは安くありません。",
+              "ms": "Sembilan ratus ringgit bukan murah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s03",
+        "speaker": "Ms Aini",
+        "text": "Yes, but it's far from the city. That's not convenient.",
+        "meaning": {
+          "ja": "ええ、でも街から遠いです。不便ですね。",
+          "ms": "Ya, tetapi jauh dari bandar. Itu tidak memudahkan."
+        },
+        "wrong": [
+          {
+            "text": "Yes, but it's near the city. That's not convenient.",
+            "why": {
+              "en": "A hotel near the city is convenient.",
+              "ja": "街に近いなら便利なはずです。",
+              "ms": "Jika dekat dengan bandar, itu memudahkan."
+            }
+          },
+          {
+            "text": "Yes, because it's far from the city. That's convenient.",
+            "why": {
+              "en": "Far away is a problem, so “but … not convenient”.",
+              "ja": "遠いのは困る点なので “but … not convenient” です。",
+              "ms": "Jauh ialah masalah, jadi “but … not convenient”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s04",
+        "speaker": "Ms Kimura",
+        "text": "How far is it?",
+        "meaning": {
+          "ja": "どのくらい遠いですか。",
+          "ms": "Berapa jauh?"
+        },
+        "wrong": [
+          {
+            "text": "How old is it?",
+            "why": {
+              "en": "They are talking about how far the hotel is.",
+              "ja": "ホテルまでの距離の話をしています。",
+              "ms": "Mereka bercakap tentang jarak."
+            }
+          },
+          {
+            "text": "How much is it?",
+            "why": {
+              "en": "She already knows the price: one hundred ringgit.",
+              "ja": "値段はもう分かっています。",
+              "ms": "Dia sudah tahu harganya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s05",
+        "speaker": "Ms Aini",
+        "text": "About an hour by bus. The other one is only ten minutes by train.",
+        "meaning": {
+          "ja": "バスで1時間くらいです。もう一つは電車で10分だけです。",
+          "ms": "Kira-kira sejam dengan bas. Yang satu lagi hanya sepuluh minit dengan tren."
+        },
+        "wrong": [
+          {
+            "text": "About an hour by bus. The other one is ten hours by train.",
+            "why": {
+              "en": "She wants to say the second hotel is nearer, so not ten hours.",
+              "ja": "もう一つの方が近いと言いたいので、10時間では合いません。",
+              "ms": "Dia mahu kata hotel kedua lebih dekat, jadi bukan sepuluh jam."
+            }
+          },
+          {
+            "text": "About one hundred ringgit. The other one is only ten minutes by train.",
+            "why": {
+              "en": "That is a price. The question is how far.",
+              "ja": "それは値段です。聞かれているのは距離です。",
+              "ms": "Itu harga. Soalannya tentang jarak."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s06",
+        "speaker": "Ms Kimura",
+        "text": "That's much better! Is it more comfortable, too?",
+        "meaning": {
+          "ja": "そちらの方がずっといいですね！部屋も快適ですか。",
+          "ms": "Itu jauh lebih baik! Adakah ia lebih selesa juga?"
+        },
+        "wrong": [
+          {
+            "text": "That's very better! Is it more comfortable, too?",
+            "why": {
+              "en": "Before “better”, say “much”, not “very”.",
+              "ja": "better の前は very ではなく much です。",
+              "ms": "Sebelum “better”, gunakan “much”, bukan “very”."
+            }
+          },
+          {
+            "text": "That's much slower! Is it more comfortable, too?",
+            "why": {
+              "en": "Ten minutes is faster than an hour.",
+              "ja": "10分は1時間より速いです。",
+              "ms": "Sepuluh minit lebih cepat daripada sejam."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s07",
+        "speaker": "Ms Aini",
+        "text": "Yes, and the rooms are as big as my office!",
+        "meaning": {
+          "ja": "ええ、それに部屋は私のオフィスと同じくらい広いんです！",
+          "ms": "Ya, dan biliknya sebesar pejabat saya!"
+        },
+        "wrong": [
+          {
+            "text": "Yes, and the rooms are as big than my office!",
+            "why": {
+              "en": "It is “as … as”. “Than” goes with -er: bigger than.",
+              "ja": "as … as の形です。than は bigger than のように使います。",
+              "ms": "Bentuknya “as … as”. “Than” digunakan dengan -er: bigger than."
+            }
+          },
+          {
+            "text": "Yes, but the rooms are more dirty than my office!",
+            "why": {
+              "en": "A dirty room is not comfortable.",
+              "ja": "汚い部屋は快適ではありません。",
+              "ms": "Bilik yang kotor tidak selesa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s08",
+        "speaker": "Ms Kimura",
+        "text": "I think that one is the best, then.",
+        "meaning": {
+          "ja": "じゃあ、そちらがいちばんいいと思います。",
+          "ms": "Kalau begitu, saya rasa yang itu paling baik."
+        },
+        "wrong": [
+          {
+            "text": "I think this one is the most far, then.",
+            "why": {
+              "en": "She likes the second hotel because it is near.",
+              "ja": "近いから二つ目が気に入ったのです。",
+              "ms": "Dia suka hotel kedua kerana dekat."
+            }
+          },
+          {
+            "text": "I think I'm the best, then.",
+            "why": {
+              "en": "They are choosing a hotel, not a person.",
+              "ja": "選んでいるのはホテルです。人ではありません。",
+              "ms": "Mereka memilih hotel, bukan orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c06-s09",
+        "speaker": "Ms Aini",
+        "text": "I think so, too. It's more expensive, but it's better for us.",
+        "meaning": {
+          "ja": "私もそう思います。少し高いですが、私たちにはこちらの方がいいです。",
+          "ms": "Saya pun fikir begitu. Lebih mahal, tetapi lebih baik untuk kita."
+        },
+        "wrong": [
+          {
+            "text": "I think so, too. It's cheaper, but it's better for us.",
+            "why": {
+              "en": "The first hotel is the cheap one.",
+              "ja": "安いのは一つ目のホテルです。",
+              "ms": "Yang murah ialah hotel pertama."
+            }
+          },
+          {
+            "text": "I don't think so. It's better for us.",
+            "why": {
+              "en": "“I don't think so” says no, but then she says it is good.",
+              "ja": "I don't think so は反対の意味です。後の文と合いません。",
+              "ms": "“I don't think so” bermaksud tidak setuju, tetapi ayat kedua setuju."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c06-001",
+      "en-c06-002",
+      "en-c06-003",
+      "en-c06-004",
+      "en-c06-005",
+      "en-c06-006",
+      "en-c06-007",
+      "en-c06-008",
+      "en-c06-009",
+      "en-c06-010",
+      "en-c06-012",
+      "en-c06-014",
+      "en-c06-015",
+      "en-c06-016",
+      "en-c06-023",
+      "en-c06-025",
+      "en-c06-027",
+      "en-c06-032",
+      "en-c06-033",
+      "en-c06-034",
+      "en-c06-046",
+      "en-c06-052"
+    ],
+    "patterns": [
+      "en-c06-f01",
+      "en-c06-f02",
+      "en-c06-f03",
+      "en-c06-f05"
+    ]
+  }
+}

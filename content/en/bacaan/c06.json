@@ -1,0 +1,347 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 6,
+  "title": {
+    "text": "Two phones",
+    "meaning": {
+      "ja": "二台の電話",
+      "ms": "Dua telefon"
+    }
+  },
+  "setting": {
+    "en": "Hafiz wants a new phone. He asks his sister.",
+    "ja": "ハフィズさんは新しい電話がほしいので、お姉さんに相談します。",
+    "ms": "Hafiz mahu telefon baharu. Dia bertanya kepada kakaknya."
+  },
+  "patterns": [
+    "en-c06-f01",
+    "en-c06-f02",
+    "en-c06-f03",
+    "en-c06-f04",
+    "en-c06-f05",
+    "en-c06-f07"
+  ],
+  "pools": {
+    "price": [
+      {
+        "text": "five hundred",
+        "meaning": {
+          "ja": "500",
+          "ms": "lima ratus"
+        }
+      },
+      {
+        "text": "six hundred",
+        "meaning": {
+          "ja": "600",
+          "ms": "enam ratus"
+        }
+      },
+      {
+        "text": "eight hundred",
+        "meaning": {
+          "ja": "800",
+          "ms": "lapan ratus"
+        }
+      },
+      {
+        "text": "nine hundred",
+        "meaning": {
+          "ja": "900",
+          "ms": "sembilan ratus"
+        }
+      }
+    ],
+    "good": [
+      {
+        "text": "faster",
+        "meaning": {
+          "ja": "速い",
+          "ms": "lebih laju"
+        }
+      },
+      {
+        "text": "lighter",
+        "meaning": {
+          "ja": "軽い",
+          "ms": "lebih ringan"
+        }
+      },
+      {
+        "text": "more popular",
+        "meaning": {
+          "ja": "人気がある",
+          "ms": "lebih popular"
+        }
+      },
+      {
+        "text": "newer",
+        "meaning": {
+          "ja": "新しい",
+          "ms": "lebih baharu"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "hari Jumaat"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "hari Sabtu"
+        }
+      },
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "hari Ahad"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Hafiz",
+      "text": "I want a new phone. Which one is better, the red one or the blue one?",
+      "meaning": {
+        "ja": "新しい電話がほしいんだ。赤い方と青い方、どちらがいい？",
+        "ms": "Saya mahu telefon baharu. Yang mana lebih baik, yang merah atau yang biru?"
+      }
+    },
+    {
+      "who": "Nora",
+      "text": "The red one is {price} ringgit. The blue one is one thousand ringgit!",
+      "meaning": {
+        "ja": "赤い方は{price}リンギット。青い方は1000リンギットよ！",
+        "ms": "Yang merah {price} ringgit. Yang biru seribu ringgit!"
+      }
+    },
+    {
+      "who": "Hafiz",
+      "text": "I know, but the blue one is much {good}.",
+      "meaning": {
+        "ja": "知ってる。でも青い方がずっと{good}んだ。",
+        "ms": "Saya tahu, tetapi yang biru jauh {good}."
+      }
+    },
+    {
+      "who": "Nora",
+      "text": "Is your old phone very slow?",
+      "meaning": {
+        "ja": "今の電話はとても遅いの？",
+        "ms": "Adakah telefon lama awak sangat perlahan?"
+      }
+    },
+    {
+      "who": "Hafiz",
+      "text": "No. It's as fast as your phone.",
+      "meaning": {
+        "ja": "ううん。姉さんの電話と同じくらい速いよ。",
+        "ms": "Tidak. Ia selaju telefon kakak."
+      }
+    },
+    {
+      "who": "Nora",
+      "text": "Then I think your old phone is the best one. It's free!",
+      "meaning": {
+        "ja": "じゃあ、今の電話がいちばんいいと思うわ。ただだもの！",
+        "ms": "Kalau begitu, saya rasa telefon lama awak paling baik. Percuma!"
+      }
+    },
+    {
+      "who": "Hafiz",
+      "text": "OK, I can think about it until {when}.",
+      "meaning": {
+        "ja": "わかった、{when}まで考えてみるよ。",
+        "ms": "Okey, saya fikirkan sampai {when}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many ringgit is the red phone?",
+          "ja": "赤い電話は何リンギットですか。",
+          "ms": "Berapa ringgitkah telefon merah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "good",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Hafiz like the blue one? It's much …",
+          "ja": "ハフィズさんが青い方を好きなのはなぜですか。ずっと……",
+          "ms": "Mengapakah Hafiz suka yang biru? Jauh …"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long can he think about it? Until …",
+          "ja": "いつまで考えますか。",
+          "ms": "Sampai bilakah dia akan memikirkannya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "price",
+      "q": {
+        "text": "The red one is {price} ringgit.",
+        "meaning": {
+          "en": "The red phone is {price} ringgit.",
+          "ja": "赤い電話は{price}リンギットです。",
+          "ms": "Telefon merah {price} ringgit."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "good",
+      "q": {
+        "text": "The blue one is much {good}.",
+        "meaning": {
+          "en": "The blue phone is much {good} than the red one.",
+          "ja": "青い電話の方がずっと{good}です。",
+          "ms": "Telefon biru jauh {good} daripada yang merah."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which phone is cheaper?",
+          "ja": "安いのはどちらですか。",
+          "ms": "Telefon yang manakah lebih murah?"
+        }
+      },
+      "options": [
+        {
+          "text": "The red one.",
+          "meaning": {
+            "en": "It is under one thousand ringgit.",
+            "ja": "赤い方。",
+            "ms": "Yang merah."
+          }
+        },
+        {
+          "text": "The blue one.",
+          "meaning": {
+            "en": "It is one thousand ringgit.",
+            "ja": "青い方。",
+            "ms": "Yang biru."
+          }
+        },
+        {
+          "text": "They are the same.",
+          "meaning": {
+            "en": "One price for two phones.",
+            "ja": "同じ。",
+            "ms": "Sama sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How fast is his old phone?",
+          "ja": "今の電話の速さはどうですか。",
+          "ms": "Bagaimanakah kelajuan telefon lamanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "It's very slow.",
+          "meaning": {
+            "en": "A lot of waiting.",
+            "ja": "とても遅い。",
+            "ms": "Sangat perlahan."
+          }
+        },
+        {
+          "text": "It's faster than Nora's phone.",
+          "meaning": {
+            "en": "Number one of the two.",
+            "ja": "ノラさんの電話より速い。",
+            "ms": "Lebih laju daripada telefon Nora."
+          }
+        },
+        {
+          "text": "It's as fast as Nora's phone.",
+          "meaning": {
+            "en": "The same.",
+            "ja": "ノラさんの電話と同じくらい。",
+            "ms": "Selaju telefon Nora."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Nora think?",
+          "ja": "ノラさんの考えは何ですか。",
+          "ms": "Apakah pendapat Nora?"
+        }
+      },
+      "options": [
+        {
+          "text": "The blue one is the best.",
+          "meaning": {
+            "en": "He can pay more for a better phone.",
+            "ja": "青い方がいちばんいい。",
+            "ms": "Yang biru paling baik."
+          }
+        },
+        {
+          "text": "His old phone is the best.",
+          "meaning": {
+            "en": "He does not need a new one.",
+            "ja": "今の電話がいちばんいい。",
+            "ms": "Telefon lamanya paling baik."
+          }
+        },
+        {
+          "text": "The red one is the best.",
+          "meaning": {
+            "en": "The cheap one is OK.",
+            "ja": "赤い方がいちばんいい。",
+            "ms": "Yang merah paling baik."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -6,6 +6,7 @@
 //     or an earlier one (or a form its rules open by then, or a name);
 //   - the structures: a pattern is not used before the chapter that teaches it, and forms that are never right are caught;
 //   - every reply step has two wrong replies with reasons; a meaning in the language being learnt never gives the sentence away;
+//   - every drill sentence passes the same gate, its wrong answers are explained and never right (content/<lang>/latihan);
 //   - every card stands on a row of the shared word sheet's tab for the language (tools/ledger/multilingual.mjs checks the meanings).
 // `node tools/course-check.mjs [--words]` runs it alone; --words lists the words each chapter adds.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -27,7 +28,7 @@ export function loadCourse(lang, root = ROOT) {
     const d = join(root, 'content', lang, dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((f) => ({ ...json(join(d, f)), _file: `content/${lang}/${dir}/${f}` })) : [];
   };
-  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), readings: read('bacaan') };
+  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), readings: read('bacaan'), drills: read('latihan') };
 }
 
 /** The word forms a learner may meet in a chapter. */
@@ -124,7 +125,69 @@ function* meanings(x, path = '') {
 }
 const flat = (s) => s.toLowerCase().replace(/[^a-z0-9' ]+/g, '').trim();
 
-export function courseProblems({ lang, rules, packs, readings }, root = ROOT) {
+/** A drill item's sentence, and the sentence with another word in its gap. */
+const joinText = (...parts) => parts.join('').replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
+export const drillText = (it) => joinText(...it.gap);
+export const drillFill = (it, w) => joinText(it.gap[0], it.gap[0].trim() || !w ? w : w[0].toUpperCase() + w.slice(1), it.gap[2]);
+
+/** The problems of a course's drills (content/<lang>/latihan): the right sentences pass the chapter's checks, the wrong ones are wrong
+ *  on purpose but use only known words, every slip is explained, and no question can have two right answers. */
+function drillProblems(lang, drills, gate, check, root) {
+  const out = [];
+  const okDrill = new Ajv({ allErrors: true }).compile(json(join(root, 'content', 'schema', 'latihan.schema.json')));
+  for (const { _file: f, ...d } of drills) {
+    if (!okDrill(d)) {
+      out.push(...okDrill.errors.map((e) => `${f}: schema ${e.instancePath || '/'} ${e.message}`));
+      continue;
+    }
+    if (d.lang !== lang || d.id !== `c${pad(d.chapter)}` || !f.endsWith(`/${d.id}.json`)) out.push(`${f}: lang, id, chapter and file name do not agree`);
+    const used = new Set();
+    d.steps.forEach((s, i) => {
+      const at = `step ${s.id}`;
+      if (s.id !== 'abcde'[i]) out.push(`${f}: step ${i + 1} is ${s.id}`);
+      if (!s.items[s.example]) out.push(`${f}: ${at} has no item ${s.example} for its card`);
+      if (new Set(s.items.map((it) => it.gap[1])).size < 2 && !s.round.includes('hear')) out.push(`${f}: ${at} always has the same word in the gap`);
+      const texts = new Map();
+      const cues = { en: new Map(), ja: new Map(), ms: new Map() };
+      for (const it of s.items) {
+        const text = drillText(it);
+        const where = `${at} «${text}»`;
+        check(f, d.chapter, at, text);
+        if (it.ask) check(f, d.chapter, `${at} question`, it.ask);
+        for (const a of it.alts ?? []) check(f, d.chapter, `${at} other wording`, a);
+        const k = flat(`${it.ask ?? ''}|${text}`);
+        if (texts.has(k)) out.push(`${f}: ${where} is there twice`);
+        texts.set(k, it);
+        if (flat(it.meaning[lang]) === flat(text)) out.push(`${f}: ${where}: its ${lang} meaning is the sentence itself; give the situation`);
+        const slips = it.slips ?? it.wrong.map(([w, n]) => [drillFill(it, w), n]);
+        for (const [w, n] of [...it.wrong, ...slips]) {
+          used.add(n);
+          if (!d.slips[n]) out.push(`${f}: ${where}: slip «${n}» for «${w}» has no words`);
+        }
+        const mine = new Set([text, ...(it.alts ?? [])].map(flat));
+        for (const w of [...it.wrong.map(([x]) => drillFill(it, x)), ...slips.map(([x]) => x)]) {
+          if (mine.has(flat(w))) out.push(`${f}: ${where}: «${w}» is offered as wrong and is right`);
+          const miss = gate.unknown(w, d.chapter).filter((x) => !(d.slip_words ?? []).includes(x));
+          if (miss.length) out.push(`${f}: ${where}: the wrong «${w}» uses ${miss.join(', ')}, not taught by chapter ${d.chapter}`);
+        }
+        if (new Set(it.wrong.map(([w]) => flat(w))).size !== it.wrong.length || new Set(slips.map(([w]) => flat(w))).size !== slips.length) out.push(`${f}: ${where} has the same wrong answer twice`);
+        // A read or listening question offers other items' meanings: two items with one meaning would both be right.
+        for (const l of ['en', 'ja', 'ms']) {
+          const c = `${it.meaning[l]}`;
+          const was = cues[l].get(c);
+          if (was && s.round.some((x) => x === 'read' || x === 'hear')) out.push(`${f}: ${where} and «${drillText(was)}» have the same ${l} meaning`);
+          cues[l].set(c, it);
+          for (const n of it.not ?? []) if (n[l] === c) out.push(`${f}: ${where}: a wrong ${l} meaning is its own`);
+        }
+      }
+    });
+    for (const k of Object.keys(d.slips)) if (!used.has(k)) out.push(`${f}: slip «${k}» is never used`);
+    for (const { path, m } of meanings(d)) if (!JA.test(m.ja)) out.push(`${f}: ${path}.ja «${m.ja}» is not Japanese`);
+  }
+  return out;
+}
+
+export function courseProblems({ lang, rules, packs, readings, drills = [] }, root = ROOT) {
   const out = [];
   const ajv = new Ajv({ allErrors: true });
   const okPack = ajv.compile(json(join(root, 'content', 'schema', 'course-pack.schema.json')));
@@ -189,6 +252,7 @@ export function courseProblems({ lang, rules, packs, readings }, root = ROOT) {
     for (const x of r.patterns) if (!pack?.patterns.some((y) => y.id === x)) out.push(`${f}: pattern ${x} missing`);
     for (const t of readingTexts(r)) check(f, r.chapter, 'reading', t);
   }
+  out.push(...drillProblems(lang, drills, gate, check, root));
   for (const p of good) if (!readings.some((r) => r.chapter === p.chapter)) out.push(`${p._file}: chapter ${p.chapter} has no reading`);
   return out;
 }
@@ -215,7 +279,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const c = loadCourse(lang);
     const problems = courseProblems(c);
     bad += problems.length;
-    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${problems.length} problem(s)`);
+    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.drills.reduce((n, d) => n + d.steps.reduce((m, x) => m + x.items.length, 0), 0)} drill sentences, ${problems.length} problem(s)`);
     for (const p of problems) console.log(`  ✗ ${p}`);
     if (process.argv.includes('--words')) for (const p of c.packs) console.log(`  ${p.chapter}: ${p.cards.map((x) => x.text).join(' · ')}`);
   }

@@ -200,6 +200,100 @@ async function fits(page, what) {
     await fits(page, 'the reading');
     await shot(page, 'reading-ms');
 
+    // Chapters 2 to 9: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
+    await seed(page, 'ja', TEACHER);
+    for (let n = 2; n <= 9; n++) {
+      const id = 'c' + String(n).padStart(2, '0');
+      const p = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas', `${id}.json`), 'utf8'));
+      await page.goto(BASE + `#/en/sedia/${n}`);
+      await page.waitForFunction((x) => document.querySelector('.chapter-can') && document.querySelector('.screen').textContent.includes(x), p.title.text);
+      assert((await page.textContent('.screen')).includes(p.can.ja), `chapter ${n} opens: ${p.title.text}`);
+      await fits(page, `chapter ${n}`);
+      await page.click('.dialogue-box .btn');
+      const steps = p.dialogue.lines.filter((l) => l.wrong).length;
+      for (let i = 0; i < steps; i++) {
+        await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
+        await fits(page, `chapter ${n}, reply ${i + 1}`);
+        await page.locator('.btn-next').click();
+      }
+      await page.waitForSelector('.summary .dialogue-result.passed');
+      await page.click('.summary .btn-primary');
+      await page.waitForSelector('.home');
+      await page.goto(BASE + `#/en/bacaan/${n}`);
+      await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"] .bacaan-q`);
+      const asked = await page.locator('.bacaan-q').count();
+      assert(asked >= 5, `chapter ${n}: the reading asks ${asked} questions`);
+      await fits(page, `chapter ${n}, the reading`);
+    }
+    await seed(page, 'ms', TEACHER);
+
+    // The drills: a pack for every chapter, every step played once on right answers (one wrong answer shows why), and nothing saved.
+    await seed(page, 'ja', TEACHER);
+    await page.goto(BASE + '#/en');
+    await page.waitForSelector('.course-switch [data-course="en"].on');
+    await page.locator('.modes .mode', { hasText: 'ドリル' }).click();
+    await page.waitForSelector('.latihan .silap-pack-item');
+    await hashIs(page, '#/en/latihan');
+    assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 9, 'the drills have a pack for each of the nine chapters');
+    await fits(page, 'the drill list');
+    await shot(page, 'drills-ja');
+    await page.waitForTimeout(500);
+    const beforeDrills = JSON.stringify(await readState(page));
+    const shots = new Set();
+    for (let n = 1; n <= 9; n++) {
+      const id = 'c' + String(n).padStart(2, '0');
+      const d = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'latihan', `${id}.json`), 'utf8'));
+      for (const st of d.steps) {
+        await page.goto(BASE + `#/en/latihan/${id}/${st.id}`);
+        await page.waitForSelector(`.silap[data-step="${st.id}"][data-pack="en-${id}"] .silap-card`);
+        assert((await page.locator('.abc-notes li').first().innerText()) === st.notes[0].ja, `drill ${n}${st.id}: the card's notes are in Japanese`);
+        await fits(page, `drill ${n}${st.id}, the card`);
+        if (n === 5 && st.id === 'a') await shot(page, 'drill-card-ja');
+        await page.click('.silap-play');
+        for (let i = 0; i < st.round.length; i++) {
+          await page.waitForSelector('.silap-round');
+          const dir = await page.locator('.silap-round').getAttribute('data-dir');
+          if (!shots.has(dir)) {
+            shots.add(dir);
+            await shot(page, `drill-${dir}-ja`);
+          }
+          await fits(page, `drill ${n}${st.id}, a ${dir} question`);
+          const wrong = n === 1 && st.id === 'a' && i === 0;
+          if (dir === 'build') {
+            for (const w of (await page.locator('.nm-builder').getAttribute('data-answer')).split(' ')) {
+              const tiles = await page.locator('.nm-bank .tile').allInnerTexts();
+              const k = tiles.findIndex((x) => x.toLowerCase() === w);
+              if (k < 0) throw new Error(`no tile «${w}»`);
+              await page.locator('.nm-bank .tile').nth(k).click();
+            }
+            await page.click('.nm-check');
+          } else await page.locator(`.silap-opt[data-right="${!wrong}"]`).first().click();
+          await page.waitForSelector(wrong ? '.nm-feedback .feedback.neutral' : '.nm-feedback .feedback.ok');
+          if (wrong) assert((await page.locator('.abc-fb-slips .silap-slip').count()) >= 1, 'a wrong answer in a drill says why');
+          await page.click('.nm-next');
+        }
+        await page.waitForSelector('.summary');
+      }
+      console.log(`ok: drill ${n}: ${d.steps.length} steps played`);
+    }
+    await page.waitForTimeout(500);
+    assert(JSON.stringify(await readState(page)) === beforeDrills, 'the drills save nothing');
+    await page.goto(BASE + '#/en/sedia/3');
+    await page.click('.latihan-btn');
+    await hashIs(page, '#/en/latihan/c03');
+
+    // The concept ladders show the English course in teacher mode, and not to a student.
+    await page.goto(BASE + '#/konsep/greetings-self');
+    await page.waitForSelector('.konsep-block[data-lang="en"] a[href="#/en/sedia/1"]');
+    await fits(page, 'a concept ladder with the English course');
+    await seed(page, 'ja', STUDENT);
+    await page.goto(BASE + '#/konsep/greetings-self');
+    await page.waitForSelector('.konsep-block[data-lang="en"]');
+    assert((await page.locator('a[href^="#/en/"]').count()) === 0, 'teacher mode off: the ladders do not lead to the English course');
+    await seed(page, 'ms', TEACHER);
+    await page.goto(BASE + '#/en');
+    await page.waitForSelector('.course-switch [data-course="en"].on');
+
     // A class run of the English chapter saves nothing.
     await page.goto(BASE + '#/en');
     await page.waitForSelector('.launcher');
