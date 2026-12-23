@@ -196,7 +196,12 @@ describe('addresses', () => {
     for (const r of ['', 'sedia/1', 'rekod', 'settings']) expect(readRoute(routeIn('en', r), 'en').course).toBe('en');
   });
 
-  it('the English course is behind teacher mode until it opens', () => {
+  it('the English course is open to every learner, and Malay stays the course a new learner starts on', () => {
+    expect(COURSES.find((c) => c.id === 'en')!.open).toBe(true); // Sam, 23 Dec 2026: «Open it to students»
+    expect(savedCourse(defaultState(), false)).toBe('ms');
+  });
+
+  it('a course that is not open yet shows in teacher mode only', () => {
     const s = defaultState();
     s.profile.course = 'en';
     const open = COURSES.find((c) => c.id === 'en')!.open;

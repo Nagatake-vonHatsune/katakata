@@ -80,16 +80,30 @@ async function fits(page, what) {
       throw e;
     });
 
-    // Teacher mode off: nothing new, and the link says how to open the course.
+    // A student (teacher mode off): Malay first, English on the switch, its practice open and its teacher pages closed.
     await seed(page, 'ja', STUDENT);
-    assert((await page.$$('.course-switch')).length === 0, 'teacher mode off: Home has no course switch');
-    await page.goto(BASE + '#/en');
-    await page.waitForSelector('.course-turn-on');
-    await fits(page, 'the closed course');
-    await shot(page, 'closed-ja');
-    await page.click('.course-turn-on');
+    await page.waitForSelector('.course-switch [data-course="ms"].on');
+    assert((await page.locator('.course-preview').count()) === 0, 'a student sees the course switch, with nothing marked as a preview');
+    await page.click('.course-switch [data-course="en"]');
     await page.waitForSelector('.course-switch [data-course="en"].on');
-    assert(true, '#/en turns teacher mode on and opens the English course');
+    await hashIs(page, '#/en');
+    assert((await page.locator('.launcher, .teacher-lessons, .teacher-guru').count()) === 0, 'a student has no class launcher or teacher menu');
+    await fits(page, 'the English Home of a student');
+    await shot(page, 'student-ja');
+    for (const [route, sel] of [['sedia/1', '.first-steps-link'], ['bacaan/1', '.screen'], ['latihan/c01', '.screen'], ['ujian', '.screen']]) {
+      await page.goto(BASE + '#/en/' + route);
+      await page.waitForSelector(sel);
+      await hashIs(page, '#/en/' + route);
+    }
+    for (const route of ['guru', 'guru/1', 'guru/1/print/teacher']) {
+      await page.goto(BASE + '#/en/' + route);
+      await hashIs(page, '#/en');
+    }
+    for (const route of ['pelajaran', 'pelajaran/1', 'pelajaran/1/print/teacher']) {
+      await page.goto(BASE + '#/en/' + route);
+      await page.waitForSelector('.lesson-turn-on');
+      assert((await page.locator('.lesson-timeline, .bk-q').count()) === 0, `a student does not see #/en/${route}`);
+    }
 
     for (const lang of ['ja', 'ms', 'en']) {
       await seed(page, lang, TEACHER);
@@ -400,14 +414,13 @@ async function fits(page, what) {
     await page.click('.latihan-btn');
     await hashIs(page, '#/en/latihan/c03');
 
-    // The concept ladders show the English course in teacher mode, and not to a student.
+    // The concept ladders show the English course, to a teacher and to a student.
     await page.goto(BASE + '#/konsep/greetings-self');
     await page.waitForSelector('.konsep-block[data-lang="en"] a[href="#/en/sedia/1"]');
     await fits(page, 'a concept ladder with the English course');
     await seed(page, 'ja', STUDENT);
     await page.goto(BASE + '#/konsep/greetings-self');
-    await page.waitForSelector('.konsep-block[data-lang="en"]');
-    assert((await page.locator('a[href^="#/en/"]').count()) === 0, 'teacher mode off: the ladders do not lead to the English course');
+    await page.waitForSelector('.konsep-block[data-lang="en"] a[href="#/en/sedia/1"]');
     await seed(page, 'ms', TEACHER);
     await page.goto(BASE + '#/en');
     await page.waitForSelector('.course-switch [data-course="en"].on');
