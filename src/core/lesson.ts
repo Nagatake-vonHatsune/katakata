@@ -8,6 +8,7 @@
 import { activities, type ClassActivity, type ClassSource } from './classroom';
 import { content } from './content';
 import { course } from './course';
+import { hasCourseGuru } from './course-guru';
 import { drillPack, drillSteps } from './latihan';
 import type { KalaPart } from './kala';
 import type { BandingPart2 } from './banding2';
@@ -89,13 +90,16 @@ export const DRILLS: Record<number, LessonStep[]> = {
 
 /**
  * Another course's grammar, drill and stretch stages, from its drill pack of the chapter (src/core/latihan.ts): the grammar stage
- * reads the first step's card together, the drill stage plays every step but the last, and the last step is the stretch.
+ * opens the teacher page (src/core/course-guru.ts) and then the first step's card, the drill stage plays every step but the last, and the last step is the stretch.
  */
 export function courseDrillSteps(n: number): { grammar: LessonStep[]; drill: LessonStep[]; stretch: LessonStep[] } {
   const pack = course === 'ms' ? undefined : drillPack(n);
   const steps: LessonStep[] = pack ? drillSteps(pack).map((s) => ({ kind: 'route', route: `latihan/${pack.id}/${s.id}`, label: 'latihan' })) : [];
   return {
-    grammar: steps.slice(0, 1).map((s) => ({ ...s, label: 'card' }) as LessonStep),
+    grammar: [
+      ...(course !== 'ms' && hasCourseGuru(n) ? [{ kind: 'route' as const, route: `guru/${n}/grammar`, label: 'guru' }] : []),
+      ...steps.slice(0, 1).map((s) => ({ ...s, label: 'card' }) as LessonStep),
+    ],
     drill: steps.slice(0, -1),
     stretch: steps.slice(-1),
   };
@@ -121,7 +125,7 @@ export function lessonPlan(n: number): Lesson | null {
     bacaan: [{ kind: 'route', route: `bacaan/${n}`, label: 'bacaan' }],
     words: live([cls(n, 'words')]),
     // The Guru grammar section (the review chapter has none: its Guru page leads to the Stage 2 review).
-    // The English course has no teacher pages yet: its grammar stage is the card of the chapter's first drill.
+    // Another course: its own teacher page, then the card of the chapter's first drill.
     grammar: course === 'ms' ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : own.grammar,
     frames: live([cls(n, 'frames')]),
     drill: live(course === 'ms' ? DRILLS[n] ?? [] : own.drill),

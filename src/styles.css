@@ -4030,3 +4030,11 @@ body[data-class-run] .lesson-chip { display: none; }
 .course-closed .btn { margin-top: 12px; }
 .chapter-can { margin: 0; }
 .reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }
+
+/* Teacher pages of another course (src/views/course-guru.ts). */
+.cguru-row { flex-wrap: wrap; gap: 8px; }
+.cg-gap { min-width: 5em; }
+.cg-filled { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cg-listen { margin-inline-start: 6px; padding: 2px 8px; }
+.cg-test li { margin-block: 8px; }
+.cg-bank { border: 1px dashed currentColor; border-radius: 8px; padding: 6px 10px; }

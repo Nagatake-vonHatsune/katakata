@@ -327,6 +327,7 @@ async function fits(page, what) {
         const paper = page.locator('.lesson-print-doc');
         assert((await paper.locator('.bk-section').count()) === 9, `booklet ${n} ${kind}: nine parts`);
         assert((await paper.locator('.bk-right').count()) > 0 === (kind === 'teacher'), `booklet ${n} ${kind}: answers on the teacher copy only`);
+        await page.waitForSelector('.bk-guru .guru-qa');
         const words = await paper.innerText();
         assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*|マレー語の単語を書|マレー語を見せ/.test(words), `booklet ${n} ${kind}: every label is there and none is Malay's`);
       }
@@ -335,6 +336,30 @@ async function fits(page, what) {
     await page.click('.lesson-stage-btn[data-stage="check"]');
     await page.click('.lesson-finish');
     await hashIs(page, '#/en/pelajaran');
+
+    // Teacher pages: one a chapter, answers behind the key, and both prints.
+    await page.goto(BASE + '#/en');
+    await page.click('.teacher-guru');
+    await hashIs(page, '#/en/guru');
+    await page.waitForSelector('.cguru-item');
+    assert((await page.locator('.cguru-item').count()) === 9, 'a teacher page for each of the nine chapters');
+    for (let n = 1; n <= 9; n++) {
+      await page.goto(BASE + `#/en/guru/${n}`);
+      await page.waitForSelector(`.cguru[data-chapter="${n}"] #cg-test`);
+      await fits(page, `teacher page ${n}`);
+      if (n === 4) await shot(page, 'teacher-page-ja');
+      assert((await page.locator('.cg-gap').count()) >= 13, `teacher page ${n}: the answers are hidden at first`);
+      await page.click('.cguru-answers');
+      await page.waitForSelector('.cg-filled');
+      assert((await page.locator('.cg-gap').count()) === 0, `teacher page ${n}: the answers show`);
+      for (const kind of ['student', 'teacher']) {
+        await page.goto(BASE + `#/en/guru/${n}/print/${kind}`);
+        await page.waitForSelector(`.cguru-print-doc[data-chapter="${n}"][data-kind="${kind}"]`);
+        const doc = page.locator('.cguru-print-doc');
+        assert((await doc.locator('.cg-filled').count()) > 0 === (kind === 'teacher'), `teacher page ${n}, ${kind} copy: answers on the teacher copy only`);
+        assert(!/undefined|\[object|c?guru\.[a-z_]+/.test(await doc.innerText()), `teacher page ${n}, ${kind} copy: every label is there`);
+      }
+    }
 
     // The timed test: English sentences from the drills, scored by idea; a miss joins «Practise again», which leads to its drill.
     await page.goto(BASE + '#/en');
