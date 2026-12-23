@@ -51,14 +51,22 @@ async function seed(page, state) {
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  const posts = [];
-  let offline = false;
-  page.on('requestfailed', (r) => console.log('request failed:', r.url(), r.failure()?.errorText));
-  await ctx.route('https://docs.google.com/**', (route) => {
-    if (offline) return route.abort('internetdisconnected');
-    posts.push({ url: route.request().url(), body: new URLSearchParams(route.request().postData() || '') });
-    return route.fulfill({ status: 200, body: '' });
+  // The form's address is answered inside the page (Playwright's routing does not see a no-cors POST): each post is
+  // recorded in window.__flagPosts; window.__flagOffline makes it fail as an offline fetch does.
+  await ctx.addInitScript(() => {
+    const real = window.fetch.bind(window);
+    window.__flagPosts = [];
+    window.__flagOffline = false;
+    window.fetch = (input, init) => {
+      const url = String(input && input.url ? input.url : input);
+      if (!url.startsWith('https://docs.google.com/')) return real(input, init);
+      if (window.__flagOffline) return Promise.reject(new TypeError('Failed to fetch'));
+      window.__flagPosts.push({ url, body: String(init && init.body), mode: init && init.mode });
+      return Promise.resolve(new Response(null, { status: 200 }));
+    };
   });
+  const readPosts = async () => (await page.evaluate(() => window.__flagPosts || [])).map((x) => ({ ...x, body: new URLSearchParams(x.body) }));
+  const setOffline = (v) => page.evaluate((v) => (window.__flagOffline = v), v);
   const shot = (name) => page.screenshot({ path: path.join(OUT, `${name}.png`) });
   const closeSheet = () => page.locator('.sheet-backdrop').click({ position: { x: 5, y: 5 } }).catch(() => {});
   try {
@@ -79,9 +87,9 @@ async function seed(page, state) {
     await shot('02-sheet');
     await page.getByTestId('flag-send').click();
     await page.waitForFunction(() => document.querySelector('[data-testid=flag-status]')?.textContent);
-    const status1 = await page.getByTestId('flag-status').textContent();
-    const box1 = await page.evaluate(() => localStorage.getItem('katakata-flag-outbox'));
-    assert(posts.length === 1, `Send posts one report (posts ${posts.length}, status «${status1}», outbox ${box1})`);
+    let posts = await readPosts();
+    assert(posts.length === 1, `Send posts one report (status «${await page.getByTestId('flag-status').textContent()}»)`);
+    assert(posts[0].mode === 'no-cors', 'as a no-cors form post');
     const b = posts[0].body;
     assert(posts[0].url === form.action, "it goes to the teacher's form only");
     assert(b.get(E.who) === 'Teacher', 'Who: Teacher');
@@ -94,16 +102,17 @@ async function seed(page, state) {
     assert([...b.keys()].length === 6, 'nothing else is sent');
     await page.waitForSelector('.sheet', { state: 'detached' });
 
-    offline = true;
+    await setOffline(true);
     await flag.click();
     await sheet.waitFor();
     assert((await page.getByTestId('flag-who-Teacher').getAttribute('aria-checked')) === 'true', 'the device remembers Teacher');
     await page.getByTestId('flag-send').click();
     await page.waitForFunction(() => /online/.test(document.querySelector('[data-testid=flag-status]')?.textContent || ''));
     assert((await page.evaluate(() => JSON.parse(localStorage.getItem('katakata-flag-outbox') || '[]').length)) === 1, 'offline, one report waits on the device');
-    offline = false;
+    await setOffline(false);
     await page.evaluate(() => window.dispatchEvent(new Event('online')));
     await page.waitForFunction(() => !localStorage.getItem('katakata-flag-outbox'), null, { timeout: 5000 });
+    posts = await readPosts();
     assert(posts.length === 2, 'back online, the waiting report goes out');
     await page.waitForSelector('.sheet', { state: 'detached' });
 
@@ -122,6 +131,7 @@ async function seed(page, state) {
     await shot('03-session-report');
     await page.getByTestId('flag-send').click();
     await page.waitForSelector('.sheet', { state: 'detached' });
+    posts = await readPosts();
     assert(/·(card|frame|line):/.test(posts.at(-1).body.get(E.where)), '⚑ Report in a session names the item');
     assert(await flag.isVisible(), 'the flag stays on screen during a session');
 
