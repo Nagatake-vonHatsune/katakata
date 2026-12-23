@@ -1,0 +1,999 @@
+{
+ "slip_words": [
+  "{行|い}き",
+  "{待|ま}ち",
+  "{教|おし}え",
+  "{降|お}り"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c07",
+ "chapter": 7,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🗺️",
+ "title": {
+  "text": "{駅|えき}は どこですか。",
+  "meaning": {
+   "en": "There is, where things are, directions and how long it takes",
+   "ja": "「あります・います」、場所、道案内、時間",
+   "ms": "Ada, lokasi, arah jalan dan tempoh masa"
+  }
+ },
+ "slips": {
+  "thing": {
+   "en": "Things and buildings take あります.",
+   "ja": "物や建物は「あります」です。",
+   "ms": "Benda dan bangunan menggunakan あります."
+  },
+  "living": {
+   "en": "People and animals take います.",
+   "ja": "人や動物は「います」です。",
+   "ms": "Orang dan haiwan menggunakan います."
+  },
+  "at": {
+   "en": "Where something is takes に.",
+   "ja": "物がある場所には「に」を付けます。",
+   "ms": "Lokasi sesuatu diikuti に."
+  },
+  "exist_ga": {
+   "en": "What there is takes が.",
+   "ja": "そこにある物には「が」を付けます。",
+   "ms": "Benda yang ada diikuti が."
+  },
+  "of": {
+   "en": "The place word follows の: {駅|えき}の {前|まえ}.",
+   "ja": "場所のことばは「の」のあとです：駅の前。",
+   "ms": "Perkataan tempat selepas の: {駅|えき}の {前|まえ}."
+  },
+  "te": {
+   "en": "Before ください you need the て form: {行|い}って, {曲|ま}がって, {待|ま}って.",
+   "ja": "「ください」の前は「て」の形です：行って、曲がって、待って。",
+   "ms": "Sebelum ください perlu bentuk て: {行|い}って, {曲|ま}がって, {待|ま}って."
+  },
+  "through": {
+   "en": "The road or corner you pass takes を.",
+   "ja": "通る道や角には「を」を付けます。",
+   "ms": "Jalan atau selekoh yang dilalui diikuti を."
+  },
+  "toward": {
+   "en": "The direction takes に: {右|みぎ}に.",
+   "ja": "向きには「に」を付けます：右に。",
+   "ms": "Arah diikuti に: {右|みぎ}に."
+  },
+  "by": {
+   "en": "How you travel takes で: バスで.",
+   "ja": "乗り物には「で」を付けます：バスで。",
+   "ms": "Cara perjalanan diikuti で: バスで."
+  },
+  "long": {
+   "en": "How long is どのぐらい.",
+   "ja": "長さは「どのぐらい」で聞きます。",
+   "ms": "Tempoh masa ditanya dengan どのぐらい."
+  },
+  "clock": {
+   "en": "{時|じ} is a clock time. How long is {分|ふん} or {時間|じかん}.",
+   "ja": "「時」は時計の時間、長さは「分」「時間」です。",
+   "ms": "{時|じ} ialah waktu jam. Tempoh ialah {分|ふん} atau {時間|じかん}."
+  },
+  "where": {
+   "en": "どこ asks for a place.",
+   "ja": "「どこ」は場所を聞きます。",
+   "ms": "どこ bertanya tempat."
+  },
+  "lets": {
+   "en": "To suggest doing something together, 〜ましょう.",
+   "ja": "いっしょにすることをすすめるときは「ましょう」です。",
+   "ms": "Untuk mengajak buat bersama, guna 〜ましょう."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{駅|えき}の {前|まえ}に {銀行|ぎんこう}が あります。",
+   "about": {
+    "en": "あります or います; に, が and の",
+    "ja": "「あります」か「います」か",
+    "ms": "あります atau います"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{駅|えき}の {前|まえ}に {銀行|ぎんこう}が あります ・ {公園|こうえん}に {子|こ}どもが います ・ {銀行|ぎんこう}は {駅|えき}の {前|まえ}に あります",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Things: あります. People and animals: います. Malay “ada” covers both.",
+     "ja": "物は「あります」、人や動物は「います」です。",
+     "ms": "Benda: あります. Orang dan haiwan: います. “Ada” merangkumi kedua-duanya."
+    },
+    {
+     "en": "The place comes first with に, then the thing with が.",
+     "ja": "場所に「に」、物に「が」を付けます。",
+     "ms": "Tempat dahulu dengan に, kemudian benda dengan が."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{駅|えき}‿の {前|まえ}‿に {銀行|ぎんこう}‿が ",
+      "あります",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's a bank in front of the station.",
+      "ja": "お金を預ける所の場所です",
+      "ms": "Ada bank di hadapan stesen."
+     },
+     "wrong": [
+      [
+       "います",
+       "thing"
+      ],
+      [
+       "{行|い}きます",
+       "thing"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{公園|こうえん}‿に {猫|ねこ}‿が ",
+      "います",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's a cat in the park.",
+      "ja": "動物が散歩しています",
+      "ms": "Ada kucing di taman."
+     },
+     "wrong": [
+      [
+       "あります",
+       "living"
+      ],
+      [
+       "かかります",
+       "living"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "スーパー‿は {駅|えき}‿",
+      "の",
+      " となり‿です。"
+     ],
+     "meaning": {
+      "en": "The supermarket is next to the station.",
+      "ja": "大きい店の場所を言います",
+      "ms": "Pasar raya di sebelah stesen."
+     },
+     "wrong": [
+      [
+       "に",
+       "of"
+      ],
+      [
+       "が",
+       "of"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {近|ちか}く‿に トイレ‿",
+      "が",
+      " あります‿か。"
+     ],
+     "meaning": {
+      "en": "Is there a toilet near here?",
+      "ja": "手を洗う所をさがします",
+      "ms": "Ada tandas berdekatan sini?"
+     },
+     "wrong": [
+      [
+       "を",
+       "exist_ga"
+      ],
+      [
+       "に",
+       "exist_ga"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会社|かいしゃ}‿に {山田|やまだ}さん‿が ",
+      "います",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yamada-san is at the office.",
+      "ja": "仕事の場所にいる人を言います",
+      "ms": "Yamada-san ada di pejabat."
+     },
+     "wrong": [
+      [
+       "あります",
+       "living"
+      ],
+      [
+       "かかります",
+       "living"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "かばん‿は {机|つくえ}‿の {上|うえ}‿",
+      "に",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "The bag is on the desk.",
+      "ja": "かばんの場所を言います",
+      "ms": "Beg ada di atas meja."
+     },
+     "wrong": [
+      [
+       "で",
+       "at"
+      ],
+      [
+       "を",
+       "at"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{映画館|えいがかん}‿の {後|うし}ろ‿に {駐車場|ちゅうしゃじょう}‿が ",
+      "あります",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's a car park behind the cinema.",
+      "ja": "車を止める所です",
+      "ms": "Ada tempat letak kereta di belakang pawagam."
+     },
+     "wrong": [
+      [
+       "います",
+       "thing"
+      ],
+      [
+       "{行|い}きます",
+       "thing"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "コンビニ‿は {銀行|ぎんこう}‿",
+      "の",
+      " {前|まえ}‿です。"
+     ],
+     "meaning": {
+      "en": "The convenience store is in front of the bank.",
+      "ja": "小さい店の場所を言います",
+      "ms": "Kedai serbaneka di hadapan bank."
+     },
+     "wrong": [
+      [
+       "が",
+       "of"
+      ],
+      [
+       "を",
+       "of"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部屋|へや}‿に {子|こ}ども‿",
+      "が",
+      " います。"
+     ],
+     "meaning": {
+      "en": "There's a child in the room.",
+      "ja": "小さい人が中にいます",
+      "ms": "Ada kanak-kanak di dalam bilik."
+     },
+     "wrong": [
+      [
+       "を",
+       "exist_ga"
+      ],
+      [
+       "で",
+       "exist_ga"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{薬局|やっきょく}‿は あそこ‿",
+      "に",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "The pharmacy is over there.",
+      "ja": "薬を売る店を教えます",
+      "ms": "Farmasi di sana."
+     },
+     "wrong": [
+      [
+       "で",
+       "at"
+      ],
+      [
+       "が",
+       "at"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うち‿に {猫|ねこ}‿は ",
+      "いません",
+      "。"
+     ],
+     "meaning": {
+      "en": "We have no cat at home.",
+      "ja": "動物について答えます",
+      "ms": "Tiada kucing di rumah kami."
+     },
+     "wrong": [
+      [
+       "ありません",
+       "living"
+      ],
+      [
+       "{行|い}きません",
+       "living"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {建物|たてもの}‿に エレベーター‿は ",
+      "ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's no lift in this building.",
+      "ja": "階段で行くしかありません",
+      "ms": "Tiada lif di bangunan ini."
+     },
+     "wrong": [
+      [
+       "いません",
+       "thing"
+      ],
+      [
+       "{行|い}きません",
+       "thing"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{右|みぎ}に {曲|ま}がって ください。",
+   "about": {
+    "en": "て ください and the way",
+    "ja": "道案内",
+    "ms": "Arah jalan"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "まっすぐ {行|い}って ください ・ {角|かど}を {右|みぎ}に {曲|ま}がって ください ・ バスで {行|い}きましょう",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{行|い}きます → {行|い}って, {曲|ま}がります → {曲|ま}がって, {待|ま}ちます → {待|ま}って, {見|み}ます → {見|み}て, {教|おし}えます → {教|おし}えて. Learn them as set pieces.",
+     "ja": "「行って、曲がって、待って、見て、教えて」はそのまま覚えます。",
+     "ms": "Hafal terus: {行|い}って, {曲|ま}がって, {待|ま}って, {見|み}て, {教|おし}えて."
+    },
+    {
+     "en": "を for the road or corner, に for the direction, で for the vehicle.",
+     "ja": "道や角は「を」、向きは「に」、乗り物は「で」です。",
+     "ms": "を untuk jalan atau selekoh, に untuk arah, で untuk kenderaan."
+    }
+   ],
+   "decoys": [
+    "が",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "まっすぐ ",
+      "{行|い}って",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Go straight on, please.",
+      "ja": "曲がらない道を教えます",
+      "ms": "Tolong jalan terus."
+     },
+     "wrong": [
+      [
+       "{行|い}きます",
+       "te"
+      ],
+      [
+       "{行|い}き",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {角|かど}‿を {左|ひだり}‿",
+      "に",
+      " {曲|ま}がって ください。"
+     ],
+     "meaning": {
+      "en": "Turn left at that corner, please.",
+      "ja": "向きを変える所を教えます",
+      "ms": "Tolong belok kiri di selekoh itu."
+     },
+     "wrong": [
+      [
+       "を",
+       "toward"
+      ],
+      [
+       "が",
+       "toward"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ここ‿で ",
+      "{待|ま}って",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please wait here.",
+      "ja": "少しいてもらいます",
+      "ms": "Tolong tunggu di sini."
+     },
+     "wrong": [
+      [
+       "{待|ま}ちます",
+       "te"
+      ],
+      [
+       "{待|ま}ち",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿",
+      "で",
+      " {行|い}きましょう。"
+     ],
+     "meaning": {
+      "en": "Let's go by bus.",
+      "ja": "乗り物をすすめます",
+      "ms": "Mari pergi dengan bas."
+     },
+     "wrong": [
+      [
+       "を",
+       "by"
+      ],
+      [
+       "が",
+       "by"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{信号|しんごう}‿",
+      "を",
+      " {右|みぎ}‿に {曲|ま}がって ください。"
+     ],
+     "meaning": {
+      "en": "Turn right at the traffic lights, please.",
+      "ja": "赤や青が見える所で向きを変えます",
+      "ms": "Tolong belok kanan di lampu isyarat."
+     },
+     "wrong": [
+      [
+       "が",
+       "through"
+      ],
+      [
+       "から",
+       "through"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{道|みち}‿を ",
+      "{教|おし}えて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please tell me the way.",
+      "ja": "場所がわかりません",
+      "ms": "Tolong tunjukkan jalan."
+     },
+     "wrong": [
+      [
+       "{教|おし}えます",
+       "te"
+      ],
+      [
+       "{教|おし}え",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿の {前|まえ}‿で ",
+      "{会|あ}いましょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "Let's meet in front of the station.",
+      "ja": "会う場所をすすめます",
+      "ms": "Mari jumpa di hadapan stesen."
+     },
+     "wrong": [
+      [
+       "{会|あ}います",
+       "lets"
+      ],
+      [
+       "{会|あ}いません",
+       "lets"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{地図|ちず}‿を ",
+      "{見|み}て",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please look at the map.",
+      "ja": "場所を絵で教えます",
+      "ms": "Tolong lihat peta."
+     },
+     "wrong": [
+      [
+       "{見|み}ます",
+       "te"
+      ],
+      [
+       "{見|み}ません",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {道|みち}‿",
+      "を",
+      " まっすぐ {行|い}って ください。"
+     ],
+     "meaning": {
+      "en": "Go straight along this road, please.",
+      "ja": "通る道を教えます",
+      "ms": "Tolong jalan terus di jalan ini."
+     },
+     "wrong": [
+      [
+       "が",
+       "through"
+      ],
+      [
+       "から",
+       "through"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{銀行|ぎんこう}‿の {前|まえ}‿で ",
+      "{降|お}りて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Get off in front of the bank, please.",
+      "ja": "バスを出る所を教えます",
+      "ms": "Tolong turun di hadapan bank."
+     },
+     "wrong": [
+      [
+       "{降|お}ります",
+       "te"
+      ],
+      [
+       "{降|お}り",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{空港|くうこう}‿まで タクシー‿",
+      "で",
+      " {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the airport by taxi.",
+      "ja": "飛行機に乗る前の話です",
+      "ms": "Saya pergi ke lapangan terbang dengan teksi."
+     },
+     "wrong": [
+      [
+       "に",
+       "by"
+      ],
+      [
+       "を",
+       "by"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ここ‿で {昼|ひる}ごはん‿を ",
+      "{食|た}べましょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "Let's have lunch here.",
+      "ja": "店に入るのをすすめます",
+      "ms": "Mari makan tengah hari di sini."
+     },
+     "wrong": [
+      [
+       "{食|た}べます",
+       "lets"
+      ],
+      [
+       "{食|た}べません",
+       "lets"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "どこですか。どのぐらい かかりますか。",
+   "about": {
+    "en": "Where, which floor, how long",
+    "ja": "場所と時間を聞いて答える",
+    "ms": "Di mana, tingkat berapa, berapa lama"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "どこに ありますか → {2階|にかい}に あります ・ どのぐらい かかりますか → {10分|じゅっぷん} かかります",
+   "example": 0,
+   "notes": [
+    {
+     "en": "かかります is for time and money.",
+     "ja": "「かかります」は時間とお金に使います。",
+     "ms": "かかります untuk masa dan wang."
+    },
+    {
+     "en": "{10分|じゅっぷん} is ten minutes, {10時|じゅうじ} is ten o'clock, {10時間|じゅうじかん} is ten hours.",
+     "ja": "「10分」「10時」「10時間」をくらべます。",
+     "ms": "{10分|じゅっぷん} ialah sepuluh minit, {10時|じゅうじ} pukul sepuluh, {10時間|じゅうじかん} sepuluh jam."
+    }
+   ],
+   "decoys": [
+    "だれ",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "すみません、{駅|えき}‿は ",
+      "どこ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Excuse me, where is the station?",
+      "ja": "電車に乗る所をさがします",
+      "ms": "Maaf, stesen di mana?"
+     },
+     "wrong": [
+      [
+       "{何時|なんじ}",
+       "where"
+      ],
+      [
+       "だれ",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{空港|くうこう}‿まで ",
+      "どのぐらい",
+      " かかります‿か。"
+     ],
+     "meaning": {
+      "en": "How long does it take to the airport?",
+      "ja": "かかる時間を聞きます",
+      "ms": "Berapa lama ke lapangan terbang?"
+     },
+     "wrong": [
+      [
+       "どこ",
+       "long"
+      ],
+      [
+       "だれ",
+       "long"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{歩|ある}いて ",
+      "{10分|じゅっぷん}",
+      " かかります。"
+     ],
+     "meaning": {
+      "en": "It takes ten minutes on foot.",
+      "ja": "かかる時間を答えます",
+      "ms": "Mengambil masa sepuluh minit berjalan kaki."
+     },
+     "wrong": [
+      [
+       "{10時|じゅうじ}",
+       "clock"
+      ],
+      [
+       "{10階|じゅっかい}",
+       "clock"
+      ]
+     ],
+     "ask": "{駅|えき}‿から どのぐらい かかります‿か。"
+    },
+    {
+     "gap": [
+      "レストラン‿は ",
+      "{5階|ごかい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The restaurant is on the fifth floor.",
+      "ja": "食事の店の高さを答えます",
+      "ms": "Restoran di tingkat lima."
+     },
+     "wrong": [
+      [
+       "{5時|ごじ}",
+       "where"
+      ],
+      [
+       "{5分|ごふん}",
+       "where"
+      ]
+     ],
+     "ask": "レストラン‿は {何階|なんがい}‿ですか。"
+    },
+    {
+     "gap": [
+      "トイレ‿は ",
+      "どこ‿",
+      "に あります‿か。"
+     ],
+     "meaning": {
+      "en": "Where is the toilet?",
+      "ja": "手を洗う所を聞きます",
+      "ms": "Tandas di mana?"
+     },
+     "wrong": [
+      [
+       "いつ",
+       "where"
+      ],
+      [
+       "だれ",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿で ",
+      "{2時間|にじかん}",
+      " かかります。"
+     ],
+     "meaning": {
+      "en": "It takes two hours by train.",
+      "ja": "かかる時間を答えます",
+      "ms": "Mengambil masa dua jam dengan kereta api."
+     },
+     "wrong": [
+      [
+       "{2時|にじ}",
+       "clock"
+      ],
+      [
+       "{2階|にかい}",
+       "clock"
+      ]
+     ],
+     "ask": "どのぐらい かかります‿か。"
+    },
+    {
+     "gap": [
+      "{映画館|えいがかん}‿は ",
+      "{何階|なんがい}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Which floor is the cinema on?",
+      "ja": "建物の高さを聞きます",
+      "ms": "Pawagam di tingkat berapa?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "where"
+      ],
+      [
+       "{何時|なんじ}",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うち‿から {会社|かいしゃ}‿まで ",
+      "どのぐらい‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How long is it from home to the office?",
+      "ja": "毎日かかる時間を聞きます",
+      "ms": "Berapa lama dari rumah ke pejabat?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "long"
+      ],
+      [
+       "どこ",
+       "long"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿で ",
+      "{30分|さんじゅっぷん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's thirty minutes by bus.",
+      "ja": "かかる時間を答えます",
+      "ms": "30 minit dengan bas."
+     },
+     "wrong": [
+      [
+       "{30階|さんじゅっかい}",
+       "clock"
+      ],
+      [
+       "{3時|さんじ}",
+       "clock"
+      ]
+     ],
+     "ask": "バス‿で どのぐらい‿ですか。"
+    },
+    {
+     "gap": [
+      "{出口|でぐち}‿は ",
+      "どこ‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "Where is the exit?",
+      "ja": "外に出る所を聞きます",
+      "ms": "Pintu keluar di mana?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "where"
+      ],
+      [
+       "{何歳|なんさい}",
+       "where"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿の {部屋|へや}‿は ",
+      "{3階|さんがい}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The meeting room is on the third floor.",
+      "ja": "部屋の高さを答えます",
+      "ms": "Bilik mesyuarat di tingkat tiga."
+     },
+     "wrong": [
+      [
+       "{3時|さんじ}",
+       "where"
+      ],
+      [
+       "{3分|さんぷん}",
+       "where"
+      ]
+     ],
+     "ask": "{会議|かいぎ}‿の {部屋|へや}‿は どこ‿ですか。"
+    },
+    {
+     "gap": [
+      "タクシー‿で ",
+      "{15分|じゅうごふん}",
+      " かかります。"
+     ],
+     "meaning": {
+      "en": "It takes fifteen minutes by taxi.",
+      "ja": "車でかかる時間を答えます",
+      "ms": "Mengambil masa 15 minit dengan teksi."
+     },
+     "wrong": [
+      [
+       "{15階|じゅうごかい}",
+       "clock"
+      ],
+      [
+       "{5時|ごじ}",
+       "clock"
+      ]
+     ],
+     "ask": "タクシー‿で どのぐらい かかります‿か。"
+    }
+   ]
+  }
+ ]
+}

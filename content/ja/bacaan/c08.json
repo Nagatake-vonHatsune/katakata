@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 8,
+  "title": {
+    "text": "{今日|きょう} {買|か}います",
+    "meaning": {
+      "en": "To buy today",
+      "ms": "Untuk dibeli hari ini"
+    }
+  },
+  "setting": {
+    "en": "A note on the kitchen table, for the person who does the shopping today.",
+    "ja": "台所のテーブルにあるメモです。今日買い物をする人へ。",
+    "ms": "Nota di atas meja dapur, untuk orang yang membeli-belah hari ini."
+  },
+  "patterns": [
+    "ja-c08-f01",
+    "ja-c08-f03",
+    "ja-c08-f07",
+    "ja-c08-f08"
+  ],
+  "pools": {
+    "fruit": [
+      {
+        "text": "りんご",
+        "meaning": {
+          "en": "apples",
+          "ja": "りんご",
+          "ms": "epal"
+        }
+      },
+      {
+        "text": "バナナ",
+        "meaning": {
+          "en": "bananas",
+          "ja": "バナナ",
+          "ms": "pisang"
+        }
+      },
+      {
+        "text": "{玉|たま}ねぎ",
+        "meaning": {
+          "en": "onions",
+          "ja": "玉ねぎ",
+          "ms": "bawang besar"
+        }
+      }
+    ],
+    "num": [
+      {
+        "text": "{三|みっ}つ",
+        "meaning": {
+          "en": "three",
+          "ja": "三つ",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "{四|よっ}つ",
+        "meaning": {
+          "en": "four",
+          "ja": "四つ",
+          "ms": "empat"
+        }
+      },
+      {
+        "text": "{五|いつ}つ",
+        "meaning": {
+          "en": "five",
+          "ja": "五つ",
+          "ms": "lima"
+        }
+      }
+    ],
+    "close": [
+      {
+        "text": "{7時|しちじ}",
+        "meaning": {
+          "en": "seven",
+          "ja": "7時",
+          "ms": "pukul tujuh"
+        }
+      },
+      {
+        "text": "{8時|はちじ}",
+        "meaning": {
+          "en": "eight",
+          "ja": "8時",
+          "ms": "pukul lapan"
+        }
+      },
+      {
+        "text": "{9時|くじ}",
+        "meaning": {
+          "en": "nine",
+          "ja": "9時",
+          "ms": "pukul sembilan"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "{傘|かさ}",
+        "meaning": {
+          "en": "umbrella",
+          "ja": "傘",
+          "ms": "payung"
+        }
+      },
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      },
+      {
+        "text": "{靴下|くつした}",
+        "meaning": {
+          "en": "socks",
+          "ja": "靴下",
+          "ms": "stoking"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{今日|きょう}‿は メイさん‿の {誕生日|たんじょうび}‿です。いっしょに ケーキ‿を {作|つく}りましょう。",
+      "meaning": {
+        "en": "Today is Mei's birthday. Let's make a cake together.",
+        "ms": "Hari ini hari lahir Mei. Mari buat kek bersama-sama."
+      }
+    },
+    {
+      "text": "スーパー‿で {fruit}‿を {num}‿と、{卵|たまご}‿を {10個|じゅっこ} {買|か}って ください。",
+      "meaning": {
+        "en": "At the supermarket, please buy {num} {fruit} and ten eggs.",
+        "ms": "Di pasar raya, tolong beli {num} {fruit} dan sepuluh biji telur."
+      }
+    },
+    {
+      "text": "{牛乳|ぎゅうにゅう}‿は {1本|いっぽん}‿だけ いります。チーズ‿は いりません。",
+      "meaning": {
+        "en": "We only need one bottle of milk. We don't need cheese.",
+        "ms": "Kita perlu sebotol susu sahaja. Keju tak perlu."
+      }
+    },
+    {
+      "text": "デパート‿で プレゼント‿を {買|か}います。{黄色|きいろ}い {gift}‿が いい‿と {思|おも}います。",
+      "meaning": {
+        "en": "We'll buy the present at the department store. I think yellow {gift} would be good.",
+        "ms": "Kita beli hadiah di gedung beli-belah. Saya rasa {gift} berwarna kuning bagus."
+      }
+    },
+    {
+      "text": "スーパー‿は {close}‿に {閉|し}まります。お{願|ねが}いします。",
+      "meaning": {
+        "en": "The supermarket closes at {close}. Thank you.",
+        "ms": "Pasar raya ditutup {close}. Terima kasih."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "fruit",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should the person buy at the supermarket?",
+          "ja": "スーパーで何を買いますか。",
+          "ms": "Apakah yang perlu dibeli di pasar raya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "num",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many?",
+          "ja": "いくつ買いますか。",
+          "ms": "Berapa biji?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What present does the note talk about?",
+          "ja": "プレゼントは何ですか。",
+          "ms": "Apakah hadiahnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "close",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does the supermarket close?",
+          "ja": "スーパーは何時に閉まりますか。",
+          "ms": "Pasar raya ditutup pukul berapa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "close",
+      "q": {
+        "text": "スーパー‿は {close}‿に {閉|し}まります。",
+        "meaning": {
+          "en": "The supermarket closes at {close}.",
+          "ja": "スーパーは{close}に閉まります。",
+          "ms": "Pasar raya ditutup {close}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "fruit",
+      "q": {
+        "text": "{fruit}‿が いります。",
+        "meaning": {
+          "en": "They need {fruit}.",
+          "ja": "{fruit}がいります。",
+          "ms": "Mereka perlukan {fruit}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will they make?",
+          "ja": "何を作りますか。",
+          "ms": "Apakah yang akan dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "ケーキ‿です。",
+          "meaning": {
+            "en": "A cake.",
+            "ja": "ケーキです。",
+            "ms": "Kek."
+          }
+        },
+        {
+          "text": "カレー‿です。",
+          "meaning": {
+            "en": "A curry.",
+            "ja": "カレーです。",
+            "ms": "Kari."
+          }
+        },
+        {
+          "text": "ジュース‿です。",
+          "meaning": {
+            "en": "Juice.",
+            "ja": "ジュースです。",
+            "ms": "Jus."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they not need?",
+          "ja": "何がいりませんか。",
+          "ms": "Apakah yang tidak diperlukan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{卵|たまご}‿です。",
+          "meaning": {
+            "en": "Eggs.",
+            "ja": "卵です。",
+            "ms": "Telur."
+          }
+        },
+        {
+          "text": "{牛乳|ぎゅうにゅう}‿です。",
+          "meaning": {
+            "en": "Milk.",
+            "ja": "牛乳です。",
+            "ms": "Susu."
+          }
+        },
+        {
+          "text": "チーズ‿です。",
+          "meaning": {
+            "en": "Cheese.",
+            "ja": "チーズです。",
+            "ms": "Keju."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

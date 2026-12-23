@@ -1,0 +1,1016 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c04",
+ "chapter": 4,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "⏰",
+ "title": {
+  "text": "{毎日|まいにち} {6時|ろくじ}に {起|お}きます。",
+  "meaning": {
+   "en": "Times you hear, small words of time and place, yes and no with ます",
+   "ja": "時間を聞く、時間と場所の助詞、「ます」と「ません」",
+   "ms": "Waktu yang didengar, partikel masa dan tempat, serta ます dan ません"
+  }
+ },
+ "slips": {
+  "clock": {
+   "en": "Listen to the number before {時|じ}. {四時|よじ} is よじ, {七時|しちじ} しちじ, {九時|くじ} くじ.",
+   "ja": "「時」の前の数を聞きます。四時「よじ」、七時「しちじ」、九時「くじ」。",
+   "ms": "Dengar nombor sebelum {時|じ}. {四時|よじ} よじ, {七時|しちじ} しちじ, {九時|くじ} くじ."
+  },
+  "half": {
+   "en": "{半|はん} is half past, thirty minutes.",
+   "ja": "「半」は30分のことです。",
+   "ms": "{半|はん} bermaksud setengah, tiga puluh minit."
+  },
+  "at": {
+   "en": "A clock time takes に: {6時|ろくじ}に.",
+   "ja": "時計の時間には「に」を付けます：6時に。",
+   "ms": "Waktu jam diikuti に: {6時|ろくじ}に."
+  },
+  "to": {
+   "en": "Where you go takes へ or に.",
+   "ja": "行く所には「へ」か「に」を付けます。",
+   "ms": "Tempat yang dituju diikuti へ atau に."
+  },
+  "obj": {
+   "en": "What you eat, read or do takes を.",
+   "ja": "食べる物、読む物、することには「を」を付けます。",
+   "ms": "Benda yang dimakan, dibaca atau dibuat diikuti を."
+  },
+  "place": {
+   "en": "Where you do something takes で.",
+   "ja": "何かをする場所には「で」を付けます。",
+   "ms": "Tempat melakukan sesuatu diikuti で."
+  },
+  "fromto": {
+   "en": "から is the start, まで is the end.",
+   "ja": "「から」は始まり、「まで」は終わりです。",
+   "ms": "から ialah permulaan, まで ialah penamat."
+  },
+  "neg": {
+   "en": "The answer is “no”, so ません.",
+   "ja": "「いいえ」なので「ません」です。",
+   "ms": "Jawapannya “tidak”, jadi guna ません."
+  },
+  "aff": {
+   "en": "The answer is “yes”, so ます.",
+   "ja": "「はい」なので「ます」です。",
+   "ms": "Jawapannya “ya”, jadi guna ます."
+  },
+  "ask_time": {
+   "en": "{何時|なんじ} asks for the hour.",
+   "ja": "「何時」は時計の時間を聞きます。",
+   "ms": "{何時|なんじ} bertanya pukul berapa."
+  },
+  "ask_day": {
+   "en": "{何曜日|なんようび} asks for the day of the week.",
+   "ja": "「何曜日」は曜日を聞きます。",
+   "ms": "{何曜日|なんようび} bertanya hari apa."
+  },
+  "ask_place": {
+   "en": "どこ asks for a place.",
+   "ja": "「どこ」は場所を聞きます。",
+   "ms": "どこ bertanya tentang tempat."
+  },
+  "ask_what": {
+   "en": "{何|なに} asks what you do.",
+   "ja": "「何」はすることや物を聞きます。",
+   "ms": "{何|なに} bertanya apa."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{7時|しちじ}・{1時|いちじ}・{9時|くじ}{半|はん}",
+   "about": {
+    "en": "Hear the time",
+    "ja": "時間を聞き取る",
+    "ms": "Dengar waktunya"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{四時|よじ} よじ ・ {七時|しちじ} しちじ ・ {九時|くじ} くじ ・ {七時|しちじ}{半|はん} {7|なな}:{30|さんじゅう}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{時|じ} is said じ. Learn the three odd ones first: よじ, しちじ, くじ.",
+     "ja": "「時」は「じ」です。「よじ、しちじ、くじ」を先に覚えます。",
+     "ms": "{時|じ} disebut じ. Hafal tiga yang luar biasa dahulu: よじ, しちじ, くじ."
+    },
+    {
+     "en": "{午前|ごぜん} is before noon, {午後|ごご} after noon.",
+     "ja": "「午前」は昼の前、「午後」は昼のあとです。",
+     "ms": "{午前|ごぜん} sebelum tengah hari, {午後|ごご} selepas tengah hari."
+    }
+   ],
+   "decoys": [
+    "{半|はん}",
+    "に"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{今|いま}、",
+      "{7時|しちじ}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's seven o'clock now.",
+      "ja": "時計は7",
+      "ms": "Sekarang pukul 7."
+     },
+     "wrong": [
+      [
+       "{1時|いちじ}",
+       "clock"
+      ],
+      [
+       "{8時|はちじ}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}、",
+      "{4時|よじ}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's four o'clock now.",
+      "ja": "時計は4",
+      "ms": "Sekarang pukul 4."
+     },
+     "wrong": [
+      [
+       "{2時|にじ}",
+       "clock"
+      ],
+      [
+       "{9時|くじ}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は ",
+      "{9時|くじ}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The meeting is at nine.",
+      "ja": "会社の話は9",
+      "ms": "Mesyuarat pukul 9."
+     },
+     "wrong": [
+      [
+       "{6時|ろくじ}",
+       "clock"
+      ],
+      [
+       "{10時|じゅうじ}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は ",
+      "{10時|じゅうじ}{半|はん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The meeting is at half past ten.",
+      "ja": "会社の話は10と30分",
+      "ms": "Mesyuarat pukul 10:30."
+     },
+     "wrong": [
+      [
+       "{10時|じゅうじ}",
+       "half"
+      ],
+      [
+       "{2時|にじ}{半|はん}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿は ",
+      "{2時|にじ}‿",
+      "に {始|はじ}まります。"
+     ],
+     "meaning": {
+      "en": "The class starts at two.",
+      "ja": "先生は2から教えます",
+      "ms": "Kelas bermula pukul 2."
+     },
+     "wrong": [
+      [
+       "{2時|にじ}{半|はん}",
+       "half"
+      ],
+      [
+       "{4時|よじ}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} ",
+      "{6時|ろくじ}{半|はん}‿",
+      "に {起|お}きます。"
+     ],
+     "meaning": {
+      "en": "I get up at half past six every day.",
+      "ja": "朝は6と30分",
+      "ms": "Setiap hari saya bangun pukul 6:30."
+     },
+     "wrong": [
+      [
+       "{6時|ろくじ}",
+       "half"
+      ],
+      [
+       "{9時|くじ}{半|はん}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{11時|じゅういちじ}‿",
+      "に {寝|ね}ます。"
+     ],
+     "meaning": {
+      "en": "I go to bed at eleven.",
+      "ja": "夜は11",
+      "ms": "Saya tidur pukul 11."
+     },
+     "wrong": [
+      [
+       "{1時|いちじ}",
+       "clock"
+      ],
+      [
+       "{11時|じゅういちじ}{半|はん}",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}、{午後|ごご} ",
+      "{3時|さんじ}{10分|じゅっぷん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's ten past three in the afternoon.",
+      "ja": "昼のあと、3と10分",
+      "ms": "Sekarang pukul 3:10 petang."
+     },
+     "wrong": [
+      [
+       "{3時|さんじ}{40分|よんじゅっぷん}",
+       "clock"
+      ],
+      [
+       "{10時|じゅうじ}{3分|さんぷん}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{銀行|ぎんこう}‿は ",
+      "{5時|ごじ}‿",
+      "までです。"
+     ],
+     "meaning": {
+      "en": "The bank is open until five.",
+      "ja": "お金の所は5で終わり",
+      "ms": "Bank buka hingga pukul 5."
+     },
+     "wrong": [
+      [
+       "{9時|くじ}",
+       "clock"
+      ],
+      [
+       "{5時|ごじ}{半|はん}",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{12時|じゅうにじ}‿",
+      "に {昼|ひる}ごはん‿を {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I have lunch at twelve.",
+      "ja": "昼の食事は12",
+      "ms": "Saya makan tengah hari pukul 12."
+     },
+     "wrong": [
+      [
+       "{2時|にじ}",
+       "clock"
+      ],
+      [
+       "{12時|じゅうにじ}{半|はん}",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{8時|はちじ}‿",
+      "に {会社|かいしゃ}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the office at eight.",
+      "ja": "朝の仕事に向かうのは8",
+      "ms": "Saya pergi ke pejabat pukul 8."
+     },
+     "wrong": [
+      [
+       "{7時|しちじ}",
+       "clock"
+      ],
+      [
+       "{1時|いちじ}",
+       "clock"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}、",
+      "{1時|いちじ}{20分|にじゅっぷん}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "It's twenty past one now.",
+      "ja": "時計は1と20分",
+      "ms": "Sekarang pukul 1:20."
+     },
+     "wrong": [
+      [
+       "{7時|しちじ}{20分|にじゅっぷん}",
+       "clock"
+      ],
+      [
+       "{1時|いちじ}{10分|じゅっぷん}",
+       "clock"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{7時|しちじ}に {会社|かいしゃ}へ {行|い}きます。",
+   "about": {
+    "en": "に, へ, で, を, から, まで",
+    "ja": "時間と場所の助詞",
+    "ms": "Partikel masa dan tempat"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{6時|ろくじ}に {起|お}きます ・ {会社|かいしゃ}へ {行|い}きます ・ うちで {食|た}べます ・ {本|ほん}を {読|よ}みます ・ {9時|くじ}から {5時|ごじ}まで",
+   "example": 0,
+   "notes": [
+    {
+     "en": "A clock time or a weekday takes に. {今日|きょう}, {明日|あした} and {毎日|まいにち} take nothing.",
+     "ja": "時計の時間と曜日には「に」を付けます。「今日」「明日」「毎日」には付けません。",
+     "ms": "Waktu jam dan hari diikuti に. {今日|きょう}, {明日|あした} dan {毎日|まいにち} tanpa partikel."
+    },
+    {
+     "en": "The verb always comes last.",
+     "ja": "動詞はいつもさいごです。",
+     "ms": "Kata kerja sentiasa di hujung."
+    }
+   ],
+   "decoys": [
+    "の",
+    "が"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{毎日|まいにち} {6時|ろくじ}‿",
+      "に",
+      " {起|お}きます。"
+     ],
+     "meaning": {
+      "en": "I get up at six every day.",
+      "ja": "朝の時間を言います",
+      "ms": "Setiap hari saya bangun pukul enam."
+     },
+     "wrong": [
+      [
+       "で",
+       "at"
+      ],
+      [
+       "を",
+       "at"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{土曜日|どようび}‿に {学校|がっこう}‿",
+      "へ",
+      " {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to school on Saturdays.",
+      "ja": "週末に行く所を言います",
+      "ms": "Saya pergi ke sekolah pada hari Sabtu."
+     },
+     "wrong": [
+      [
+       "を",
+       "to"
+      ],
+      [
+       "で",
+       "to"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うち‿",
+      "で",
+      " {晩|ばん}ごはん‿を {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I have dinner at home.",
+      "ja": "夜の食事の場所を言います",
+      "ms": "Saya makan malam di rumah."
+     },
+     "wrong": [
+      [
+       "へ",
+       "place"
+      ],
+      [
+       "を",
+       "place"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{夜|よる}、{本|ほん}‿",
+      "を",
+      " {読|よ}みます。"
+     ],
+     "meaning": {
+      "en": "I read a book in the evening.",
+      "ja": "夜することを言います",
+      "ms": "Pada waktu malam saya membaca buku."
+     },
+     "wrong": [
+      [
+       "に",
+       "obj"
+      ],
+      [
+       "で",
+       "obj"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{9時|くじ}‿",
+      "から",
+      " {5時|ごじ}‿まで {働|はたら}きます。"
+     ],
+     "meaning": {
+      "en": "I work from nine to five.",
+      "ja": "仕事の始まりと終わりを言います",
+      "ms": "Saya bekerja dari pukul 9 hingga 5."
+     },
+     "wrong": [
+      [
+       "に",
+       "fromto"
+      ],
+      [
+       "まで",
+       "fromto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{月曜日|げつようび}‿から {木曜日|もくようび}‿",
+      "まで",
+      " {働|はたら}きます。"
+     ],
+     "meaning": {
+      "en": "I work from Monday to Thursday.",
+      "ja": "仕事の曜日を言います",
+      "ms": "Saya bekerja dari Isnin hingga Khamis."
+     },
+     "wrong": [
+      [
+       "から",
+       "fromto"
+      ],
+      [
+       "に",
+       "fromto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{6時|ろくじ}‿に うち‿",
+      "へ",
+      " {帰|かえ}ります。"
+     ],
+     "meaning": {
+      "en": "I go home at six.",
+      "ja": "仕事のあとの動きを言います",
+      "ms": "Saya balik ke rumah pukul enam."
+     },
+     "wrong": [
+      [
+       "で",
+       "to"
+      ],
+      [
+       "を",
+       "to"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿は {10時|じゅうじ}‿",
+      "に",
+      " {終|お}わります。"
+     ],
+     "meaning": {
+      "en": "The class finishes at ten.",
+      "ja": "勉強のさいごの時間を言います",
+      "ms": "Kelas habis pukul sepuluh."
+     },
+     "wrong": [
+      [
+       "を",
+       "at"
+      ],
+      [
+       "で",
+       "at"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} コーヒー‿",
+      "を",
+      " {飲|の}みます。"
+     ],
+     "meaning": {
+      "en": "I drink coffee every day.",
+      "ja": "好きな飲み物のことを言います",
+      "ms": "Setiap hari saya minum kopi."
+     },
+     "wrong": [
+      [
+       "に",
+       "obj"
+      ],
+      [
+       "へ",
+       "obj"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大学|だいがく}‿",
+      "で",
+      " {日本|にほん}{語|ご}‿を {勉強|べんきょう}します。"
+     ],
+     "meaning": {
+      "en": "I study Japanese at university.",
+      "ja": "習う場所を言います",
+      "ms": "Saya belajar bahasa Jepun di universiti."
+     },
+     "wrong": [
+      [
+       "へ",
+       "place"
+      ],
+      [
+       "を",
+       "place"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週末|しゅうまつ}‿は テレビ‿",
+      "を",
+      " {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "At weekends I watch TV.",
+      "ja": "休みの日にすることを言います",
+      "ms": "Pada hujung minggu saya menonton TV."
+     },
+     "wrong": [
+      [
+       "で",
+       "obj"
+      ],
+      [
+       "に",
+       "obj"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日曜日|にちようび}‿",
+      "に",
+      " {友|とも}だち‿と {会|あ}います。"
+     ],
+     "meaning": {
+      "en": "I meet a friend on Sunday.",
+      "ja": "人と会う曜日を言います",
+      "ms": "Saya berjumpa kawan pada hari Ahad."
+     },
+     "wrong": [
+      [
+       "を",
+       "at"
+      ],
+      [
+       "へ",
+       "at"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{休|やす}み‿は {金曜日|きんようび}‿",
+      "から",
+      " {日曜日|にちようび}‿までです。"
+     ],
+     "meaning": {
+      "en": "My days off are from Friday to Sunday.",
+      "ja": "仕事がない曜日を言います",
+      "ms": "Cuti saya dari Jumaat hingga Ahad."
+     },
+     "wrong": [
+      [
+       "に",
+       "fromto"
+      ],
+      [
+       "へ",
+       "fromto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "はい、{行|い}きます。いいえ、{行|い}きません。",
+   "about": {
+    "en": "ます or ません, and the right question word",
+    "ja": "「ます」か「ません」か",
+    "ms": "ます atau ません"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{食|た}べますか → はい、{食|た}べます ・ いいえ、{食|た}べません ・ {何時|なんじ}に ・ {何曜日|なんようび}に ・ どこへ ・ {何|なに}を",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Answer with the verb, not with はい alone.",
+     "ja": "「はい」だけでなく、動詞で答えます。",
+     "ms": "Jawab dengan kata kerjanya, bukan はい sahaja."
+    },
+    {
+     "en": "～ませんか can also be an invitation: いっしょに {食|た}べませんか.",
+     "ja": "「〜ませんか」はさそうときにも使います。",
+     "ms": "～ませんか juga boleh menjadi pelawaan: いっしょに {食|た}べませんか."
+    }
+   ],
+   "decoys": [
+    "です",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "いいえ、",
+      "{飲|の}みません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I don't drink it.",
+      "ja": "コーヒーはいらないと答えます",
+      "ms": "Tidak, saya tidak minum."
+     },
+     "wrong": [
+      [
+       "{飲|の}みます",
+       "neg"
+      ],
+      [
+       "{飲|の}みます‿か",
+       "neg"
+      ]
+     ],
+     "ask": "コーヒー‿を {飲|の}みます‿か。"
+    },
+    {
+     "gap": [
+      "はい、{毎日|まいにち} ",
+      "{勉強|べんきょう}します",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I study every day.",
+      "ja": "日本語の練習について答えます",
+      "ms": "Ya, saya belajar setiap hari."
+     },
+     "wrong": [
+      [
+       "{勉強|べんきょう}しません",
+       "aff"
+      ],
+      [
+       "{勉強|べんきょう}します‿か",
+       "aff"
+      ]
+     ],
+     "ask": "{日本|にほん}{語|ご}‿を {勉強|べんきょう}します‿か。"
+    },
+    {
+     "gap": [
+      "いいえ、{日曜日|にちようび}‿は ",
+      "{働|はたら}きません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I don't work on Sundays.",
+      "ja": "休みの日について答えます",
+      "ms": "Tidak, saya tidak bekerja pada hari Ahad."
+     },
+     "wrong": [
+      [
+       "{働|はたら}きます",
+       "neg"
+      ],
+      [
+       "{働|はたら}きます‿か",
+       "neg"
+      ]
+     ],
+     "ask": "{日曜日|にちようび}‿も {働|はたら}きます‿か。"
+    },
+    {
+     "gap": [
+      "はい、{8時|はちじ}‿に ",
+      "{行|い}きます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm going at eight.",
+      "ja": "会社に向かう時間を答えます",
+      "ms": "Ya, saya pergi pukul lapan."
+     },
+     "wrong": [
+      [
+       "{行|い}きません",
+       "aff"
+      ],
+      [
+       "{行|い}きます‿か",
+       "aff"
+      ]
+     ],
+     "ask": "{会社|かいしゃ}‿へ {行|い}きます‿か。"
+    },
+    {
+     "gap": [
+      "いいえ、テレビ‿は ",
+      "{見|み}ません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I don't watch TV.",
+      "ja": "夜することを聞かれて答えます",
+      "ms": "Tidak, saya tidak menonton TV."
+     },
+     "wrong": [
+      [
+       "{見|み}ます",
+       "neg"
+      ],
+      [
+       "{見|み}ます‿か",
+       "neg"
+      ]
+     ],
+     "ask": "テレビ‿を {見|み}ます‿か。"
+    },
+    {
+     "gap": [
+      "",
+      "{何時|なんじ}‿",
+      "に {起|お}きます‿か。"
+     ],
+     "meaning": {
+      "en": "What time do you get up?",
+      "ja": "朝の時間を聞きます",
+      "ms": "Pukul berapa anda bangun?"
+     },
+     "wrong": [
+      [
+       "どこ",
+       "ask_time"
+      ],
+      [
+       "だれ",
+       "ask_time"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿は ",
+      "{何曜日|なんようび}‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "What day is the class?",
+      "ja": "勉強の曜日を聞きます",
+      "ms": "Kelas pada hari apa?"
+     },
+     "wrong": [
+      [
+       "どこ",
+       "ask_day"
+      ],
+      [
+       "だれ",
+       "ask_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日曜日|にちようび}‿に ",
+      "どこ‿",
+      "へ {行|い}きます‿か。"
+     ],
+     "meaning": {
+      "en": "Where do you go on Sundays?",
+      "ja": "休みの日の場所を聞きます",
+      "ms": "Anda pergi ke mana pada hari Ahad?"
+     },
+     "wrong": [
+      [
+       "{何時|なんじ}",
+       "ask_place"
+      ],
+      [
+       "いつ",
+       "ask_place"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週末|しゅうまつ}‿は ",
+      "{何|なに}‿",
+      "を します‿か。"
+     ],
+     "meaning": {
+      "en": "What do you do at weekends?",
+      "ja": "休みの日にすることを聞きます",
+      "ms": "Apakah yang anda buat pada hujung minggu?"
+     },
+     "wrong": [
+      [
+       "いつ",
+       "ask_what"
+      ],
+      [
+       "どこ",
+       "ask_what"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は ",
+      "{何時|なんじ}‿",
+      "に {終|お}わります‿か。"
+     ],
+     "meaning": {
+      "en": "What time does the meeting finish?",
+      "ja": "会社の話が終わる時間を聞きます",
+      "ms": "Mesyuarat habis pukul berapa?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "ask_time"
+      ],
+      [
+       "どこ",
+       "ask_time"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いいえ、{朝|あさ}ごはん‿は ",
+      "{食|た}べません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I don't eat breakfast.",
+      "ja": "朝の食事について答えます",
+      "ms": "Tidak, saya tidak makan sarapan."
+     },
+     "wrong": [
+      [
+       "{食|た}べます",
+       "neg"
+      ],
+      [
+       "{食|た}べます‿か",
+       "neg"
+      ]
+     ],
+     "ask": "{朝|あさ}ごはん‿を {食|た}べます‿か。"
+    },
+    {
+     "gap": [
+      "はい、ときどき ",
+      "{読|よ}みます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yes, I read sometimes.",
+      "ja": "本について答えます",
+      "ms": "Ya, kadang-kadang saya membaca."
+     },
+     "wrong": [
+      [
+       "{読|よ}みません",
+       "aff"
+      ],
+      [
+       "{読|よ}みます‿か",
+       "aff"
+      ]
+     ],
+     "ask": "{本|ほん}‿を {読|よ}みます‿か。"
+    }
+   ]
+  }
+ ]
+}

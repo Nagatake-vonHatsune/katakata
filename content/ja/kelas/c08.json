@@ -1,0 +1,1305 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c08",
+  "chapter": 8,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "シャツ‿を {2枚|にまい} ください",
+    "ja": "買い物（数とサイズ）",
+    "ms": "Membeli-belah (bilangan dan saiz)"
+  },
+  "can": {
+    "en": "Say how many you want, ask for your size, try things on, and buy things in a shop.",
+    "ja": "数を言い、サイズを聞き、試着をして、店で買い物ができます。",
+    "ms": "Menyatakan bilangan, bertanya saiz, mencuba pakaian, dan membeli barang di kedai."
+  },
+  "cards": [
+    {
+      "id": "ja-c08-001",
+      "text": "{一|ひと}つ",
+      "pos": "noun",
+      "meaning": {
+        "en": "one (thing)",
+        "ja": "物が1だけあること",
+        "ms": "satu (benda)"
+      },
+      "note": {
+        "en": "The つ numbers count things with no counter of their own. They go after を: りんごを {一|ひと}つ ください.",
+        "ja": "「つ」は、いろいろな物を数えます。「を」のあとです：りんごを一つください。",
+        "ms": "Nombor つ untuk mengira pelbagai benda. Selepas を: りんごを {一|ひと}つ ください."
+      },
+      "near": [
+        "{二|ふた}つ"
+      ]
+    },
+    {
+      "id": "ja-c08-002",
+      "text": "{二|ふた}つ",
+      "pos": "noun",
+      "meaning": {
+        "en": "two (things)",
+        "ja": "物が2あること",
+        "ms": "dua (benda)"
+      },
+      "near": [
+        "{一|ひと}つ"
+      ]
+    },
+    {
+      "id": "ja-c08-003",
+      "text": "{三|みっ}つ",
+      "pos": "noun",
+      "meaning": {
+        "en": "three (things)",
+        "ja": "物が3あること",
+        "ms": "tiga (benda)"
+      }
+    },
+    {
+      "id": "ja-c08-004",
+      "text": "{四|よっ}つ",
+      "pos": "noun",
+      "meaning": {
+        "en": "four (things)",
+        "ja": "物が4あること",
+        "ms": "empat (benda)"
+      }
+    },
+    {
+      "id": "ja-c08-005",
+      "text": "{五|いつ}つ",
+      "pos": "noun",
+      "meaning": {
+        "en": "five (things)",
+        "ja": "物が5あること",
+        "ms": "lima (benda)"
+      }
+    },
+    {
+      "id": "ja-c08-006",
+      "text": "いくつ",
+      "pos": "question word",
+      "meaning": {
+        "en": "how many",
+        "ja": "物の数を聞くことば",
+        "ms": "berapa (biji, buah)"
+      },
+      "near": [
+        "{何枚|なんまい}"
+      ]
+    },
+    {
+      "id": "ja-c08-007",
+      "text": "{一人|ひとり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one person; alone",
+        "ja": "人が1だけいること",
+        "ms": "seorang; seorang diri"
+      },
+      "near": [
+        "{二人|ふたり}"
+      ]
+    },
+    {
+      "id": "ja-c08-008",
+      "text": "{二人|ふたり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "two people",
+        "ja": "人が2いること",
+        "ms": "dua orang"
+      },
+      "near": [
+        "{一人|ひとり}"
+      ]
+    },
+    {
+      "id": "ja-c08-009",
+      "text": "{枚|まい}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(counter for flat things)",
+        "ja": "うすい物を数えることば",
+        "ms": "helai, keping"
+      },
+      "note": {
+        "en": "Shirts, paper, tickets, plates. The number never changes its sound: {1枚|いちまい}, {2枚|にまい}, {3枚|さんまい}.",
+        "ja": "シャツ、紙、切符、皿などに使います。",
+        "ms": "Baju, kertas, tiket, pinggan. Sebutan nombor tidak berubah: {1枚|いちまい}, {2枚|にまい}, {3枚|さんまい}."
+      },
+      "near": [
+        "{本|ほん}"
+      ]
+    },
+    {
+      "id": "ja-c08-010",
+      "text": "{本|ほん}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(counter for long things)",
+        "ja": "長い物を数えることば",
+        "ms": "batang, botol"
+      },
+      "note": {
+        "en": "Pens, umbrellas, bottles, bananas. The sound changes: {1本|いっぽん} いっぽん, {3本|さんぼん} さんぼん.",
+        "ja": "ペン、傘、びん、バナナなどに使います。「いっぽん、さんぼん」に注意。",
+        "ms": "Pen, payung, botol, pisang. Sebutan berubah: {1本|いっぽん} いっぽん, {3本|さんぼん} さんぼん."
+      },
+      "near": [
+        "{枚|まい}"
+      ]
+    },
+    {
+      "id": "ja-c08-011",
+      "text": "{個|こ}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(counter for small things)",
+        "ja": "小さい物を数えることば",
+        "ms": "biji"
+      },
+      "note": {
+        "en": "You can count small round things with either: {3個|さんこ} or {三|みっ}つ.",
+        "ja": "「3個」でも「三つ」でもいいです。",
+        "ms": "Boleh guna kedua-duanya: {3個|さんこ} atau {三|みっ}つ."
+      },
+      "near": [
+        "{一|ひと}つ"
+      ]
+    },
+    {
+      "id": "ja-c08-012",
+      "text": "{杯|はい}",
+      "pos": "counter",
+      "meaning": {
+        "en": "cup of, glass of",
+        "ja": "飲み物を数えることば",
+        "ms": "cawan, gelas"
+      },
+      "note": {
+        "en": "The sound changes: {1杯|いっぱい} いっぱい, {3杯|さんばい} さんばい.",
+        "ja": "「いっぱい、さんばい」に注意。",
+        "ms": "Sebutan berubah: {1杯|いっぱい} いっぱい, {3杯|さんばい} さんばい."
+      }
+    },
+    {
+      "id": "ja-c08-013",
+      "text": "{何枚|なんまい}",
+      "pos": "question word",
+      "meaning": {
+        "en": "how many (flat things)",
+        "ja": "シャツや切符の数を聞くことば",
+        "ms": "berapa helai"
+      },
+      "near": [
+        "いくつ"
+      ]
+    },
+    {
+      "id": "ja-c08-014",
+      "text": "{買|か}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "buy",
+        "ja": "お金を出して自分の物にすること",
+        "ms": "beli"
+      },
+      "forms": [
+        "{買|か}って"
+      ],
+      "near": [
+        "{売|う}ります"
+      ]
+    },
+    {
+      "id": "ja-c08-015",
+      "text": "{売|う}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "sell",
+        "ja": "品物を渡して、お金をもらうこと",
+        "ms": "jual"
+      },
+      "forms": [
+        "{売|う}って"
+      ],
+      "near": [
+        "{買|か}います"
+      ]
+    },
+    {
+      "id": "ja-c08-016",
+      "text": "いります",
+      "pos": "verb",
+      "meaning": {
+        "en": "need",
+        "ja": "ないと困ること",
+        "ms": "perlu"
+      },
+      "note": {
+        "en": "It takes が: {袋|ふくろ}が いりますか.",
+        "ja": "「が」を付けます：袋がいりますか。",
+        "ms": "Menggunakan が: {袋|ふくろ}が いりますか."
+      }
+    },
+    {
+      "id": "ja-c08-017",
+      "text": "{作|つく}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "make",
+        "ja": "自分の手で新しい物にすること",
+        "ms": "buat"
+      },
+      "forms": [
+        "{作|つく}って"
+      ]
+    },
+    {
+      "id": "ja-c08-018",
+      "text": "{探|さが}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "look for",
+        "ja": "ほしい物がどこにあるか見ること",
+        "ms": "cari"
+      },
+      "note": {
+        "en": "{探|さが}して います is “I'm looking for”.",
+        "ja": "店で「シャツを探しています」と言います。",
+        "ms": "{探|さが}して います bermaksud “saya sedang mencari”."
+      },
+      "forms": [
+        "{探|さが}して"
+      ]
+    },
+    {
+      "id": "ja-c08-019",
+      "text": "{使|つか}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "use",
+        "ja": "道具などを役に立てること",
+        "ms": "guna"
+      },
+      "forms": [
+        "{使|つか}って"
+      ]
+    },
+    {
+      "id": "ja-c08-020",
+      "text": "{着|き}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "wear, put on (top half)",
+        "ja": "シャツなどを体に付けること",
+        "ms": "pakai (baju)"
+      },
+      "forms": [
+        "{着|き}て"
+      ],
+      "near": [
+        "はきます"
+      ]
+    },
+    {
+      "id": "ja-c08-021",
+      "text": "はきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "wear, put on (lower half)",
+        "ja": "ズボンや靴を足に付けること",
+        "ms": "pakai (seluar, kasut)"
+      },
+      "note": {
+        "en": "Shirts and jackets: {着|き}ます. Trousers, socks and shoes: はきます.",
+        "ja": "シャツや上着は「着ます」、ズボンや靴は「はきます」です。",
+        "ms": "Baju dan jaket: {着|き}ます. Seluar, stoking dan kasut: はきます."
+      },
+      "forms": [
+        "はいて"
+      ],
+      "near": [
+        "{着|き}ます"
+      ]
+    },
+    {
+      "id": "ja-c08-022",
+      "text": "{試着|しちゃく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "try on",
+        "ja": "買う前に着てみること",
+        "ms": "cuba (pakaian)"
+      },
+      "forms": [
+        "{試着|しちゃく}して"
+      ]
+    },
+    {
+      "id": "ja-c08-023",
+      "text": "{試着室|しちゃくしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fitting room",
+        "ja": "買う前に服を着る小さい部屋",
+        "ms": "bilik persalinan"
+      }
+    },
+    {
+      "id": "ja-c08-024",
+      "text": "{開|あ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "open",
+        "ja": "店などが始まること",
+        "ms": "buka"
+      },
+      "forms": [
+        "{開|あ}いて"
+      ],
+      "near": [
+        "{閉|し}まります"
+      ]
+    },
+    {
+      "id": "ja-c08-025",
+      "text": "{閉|し}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "close",
+        "ja": "店などが終わること",
+        "ms": "tutup"
+      },
+      "forms": [
+        "{閉|し}まって"
+      ],
+      "near": [
+        "{開|あ}きます"
+      ]
+    },
+    {
+      "id": "ja-c08-026",
+      "text": "ほしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "want (a thing)",
+        "ja": "自分の物にしたい気持ち",
+        "ms": "mahu (benda)"
+      },
+      "note": {
+        "en": "It takes が, and it is about you: わたしは {傘|かさ}が ほしいです.",
+        "ja": "「が」を付けて、自分の気持ちを言います。",
+        "ms": "Menggunakan が, dan tentang diri sendiri: わたしは {傘|かさ}が ほしいです."
+      }
+    },
+    {
+      "id": "ja-c08-027",
+      "text": "サイズ",
+      "pos": "noun",
+      "meaning": {
+        "en": "size",
+        "ja": "服や靴の大きさ",
+        "ms": "saiz"
+      }
+    },
+    {
+      "id": "ja-c08-028",
+      "text": "もう{少|すこ}し",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a little more",
+        "ja": "今よりちょっと多く",
+        "ms": "lebih sedikit"
+      }
+    },
+    {
+      "id": "ja-c08-029",
+      "text": "ほか",
+      "pos": "noun",
+      "meaning": {
+        "en": "other, another",
+        "ja": "これではない物",
+        "ms": "yang lain"
+      }
+    },
+    {
+      "id": "ja-c08-030",
+      "text": "だけ",
+      "pos": "particle",
+      "meaning": {
+        "en": "only, just",
+        "ja": "それで全部だという意味",
+        "ms": "sahaja"
+      }
+    },
+    {
+      "id": "ja-c08-031",
+      "text": "たくさん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a lot",
+        "ja": "数や量が多いようす",
+        "ms": "banyak"
+      },
+      "note": {
+        "en": "Before the verb, with no particle: たくさん {買|か}います.",
+        "ja": "動詞の前に置きます：たくさん買います。",
+        "ms": "Sebelum kata kerja, tanpa partikel: たくさん {買|か}います."
+      }
+    },
+    {
+      "id": "ja-c08-032",
+      "text": "{売|う}り{切|き}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "sold out",
+        "ja": "店にもう残っていないこと",
+        "ms": "habis dijual"
+      }
+    },
+    {
+      "id": "ja-c08-033",
+      "text": "いらっしゃいませ",
+      "pos": "expression",
+      "meaning": {
+        "en": "welcome (in a shop)",
+        "ja": "店の人が客にするあいさつ",
+        "ms": "selamat datang (di kedai)"
+      },
+      "note": {
+        "en": "Shop staff say it to everyone. You don't have to answer.",
+        "ja": "店の人が言います。答えなくてもいいです。",
+        "ms": "Pekedai mengucapkannya kepada semua orang. Anda tak perlu menjawab."
+      }
+    },
+    {
+      "id": "ja-c08-034",
+      "text": "シャツ",
+      "pos": "noun",
+      "meaning": {
+        "en": "shirt",
+        "ja": "体の上のほうに着る物",
+        "ms": "baju, kemeja"
+      }
+    },
+    {
+      "id": "ja-c08-035",
+      "text": "ズボン",
+      "pos": "noun",
+      "meaning": {
+        "en": "trousers",
+        "ja": "足を一本ずつ入れてはく物",
+        "ms": "seluar"
+      }
+    },
+    {
+      "id": "ja-c08-036",
+      "text": "{靴|くつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shoes",
+        "ja": "外を歩くとき、足にはく物",
+        "ms": "kasut"
+      }
+    },
+    {
+      "id": "ja-c08-037",
+      "text": "{靴下|くつした}",
+      "pos": "noun",
+      "meaning": {
+        "en": "socks",
+        "ja": "足を包む、やわらかい物",
+        "ms": "stoking"
+      }
+    },
+    {
+      "id": "ja-c08-038",
+      "text": "{上着|うわぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "jacket",
+        "ja": "シャツの上に着る物",
+        "ms": "jaket"
+      }
+    },
+    {
+      "id": "ja-c08-039",
+      "text": "{帽子|ぼうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hat, cap",
+        "ja": "頭にかぶる物",
+        "ms": "topi"
+      }
+    },
+    {
+      "id": "ja-c08-040",
+      "text": "{傘|かさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "umbrella",
+        "ja": "雨の日に使う物",
+        "ms": "payung"
+      }
+    },
+    {
+      "id": "ja-c08-041",
+      "text": "{黄色|きいろ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "yellow",
+        "ja": "バナナの色",
+        "ms": "kuning"
+      }
+    },
+    {
+      "id": "ja-c08-042",
+      "text": "りんご",
+      "pos": "noun",
+      "meaning": {
+        "en": "apple",
+        "ja": "赤くて丸い果物",
+        "ms": "epal"
+      }
+    },
+    {
+      "id": "ja-c08-043",
+      "text": "バナナ",
+      "pos": "noun",
+      "meaning": {
+        "en": "banana",
+        "ja": "黄色くて長い果物",
+        "ms": "pisang"
+      }
+    },
+    {
+      "id": "ja-c08-044",
+      "text": "{玉|たま}ねぎ",
+      "pos": "noun",
+      "meaning": {
+        "en": "onion",
+        "ja": "切ると目が痛くなる野菜",
+        "ms": "bawang besar"
+      }
+    },
+    {
+      "id": "ja-c08-045",
+      "text": "チーズ",
+      "pos": "noun",
+      "meaning": {
+        "en": "cheese",
+        "ja": "牛乳から作る食べ物",
+        "ms": "keju"
+      }
+    },
+    {
+      "id": "ja-c08-046",
+      "text": "ケーキ",
+      "pos": "noun",
+      "meaning": {
+        "en": "cake",
+        "ja": "誕生日に食べる甘い物",
+        "ms": "kek"
+      }
+    },
+    {
+      "id": "ja-c08-047",
+      "text": "{箱|はこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "box",
+        "ja": "物を入れる四角い入れ物",
+        "ms": "kotak"
+      }
+    },
+    {
+      "id": "ja-c08-048",
+      "text": "{袋|ふくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bag (paper or plastic)",
+        "ja": "買った物を入れてもらう物",
+        "ms": "beg (kertas atau plastik)"
+      }
+    },
+    {
+      "id": "ja-c08-049",
+      "text": "{誕生日|たんじょうび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "birthday",
+        "ja": "生まれた日",
+        "ms": "hari lahir"
+      }
+    },
+    {
+      "id": "ja-c08-050",
+      "text": "プレゼント",
+      "pos": "noun",
+      "meaning": {
+        "en": "present, gift",
+        "ja": "お祝いの日に人にあげる物",
+        "ms": "hadiah"
+      }
+    },
+    {
+      "id": "ja-c08-051",
+      "text": "デパート",
+      "pos": "noun",
+      "meaning": {
+        "en": "department store",
+        "ja": "いろいろな売り場がある、大きい店",
+        "ms": "gedung beli-belah"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c08-f01",
+      "pattern": "___を 〇つ ください。",
+      "sentences": [
+        {
+          "text": "りんご‿を {三|みっ}つ ください。",
+          "meaning": {
+            "en": "Three apples, please.",
+            "ja": "赤い果物を買います",
+            "ms": "Tolong beri tiga biji epal."
+          }
+        },
+        {
+          "text": "シャツ‿を {2枚|にまい} ください。",
+          "meaning": {
+            "en": "Two shirts, please.",
+            "ja": "着る物を買います",
+            "ms": "Tolong beri dua helai baju."
+          }
+        },
+        {
+          "text": "{水|みず}‿を {3本|さんぼん} お{願|ねが}いします。",
+          "meaning": {
+            "en": "Three bottles of water, please.",
+            "ja": "友だちの分も飲み物を頼みます",
+            "ms": "Minta tiga botol air."
+          }
+        },
+        {
+          "text": "コーヒー‿を {二|ふた}つ ください。",
+          "meaning": {
+            "en": "Two coffees, please.",
+            "ja": "店で、二人分の飲み物を頼みます",
+            "ms": "Tolong beri dua kopi."
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿を {大人|おとな} {2枚|にまい}、{子|こ}ども {1枚|いちまい} ください。",
+          "meaning": {
+            "en": "Two adult tickets and one child ticket, please.",
+            "ja": "家族で電車に乗ります",
+            "ms": "Tolong beri dua tiket dewasa dan satu tiket kanak-kanak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f02",
+      "pattern": "いくつ ___か。",
+      "sentences": [
+        {
+          "text": "りんご‿は いくつ いります‿か。",
+          "meaning": {
+            "en": "How many apples do you need?",
+            "ja": "果物の数を聞きます",
+            "ms": "Berapa biji epal yang diperlukan?"
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿は {何枚|なんまい} いります‿か。",
+          "meaning": {
+            "en": "How many tickets do you need?",
+            "ja": "電車に乗る前に、数を聞きます",
+            "ms": "Berapa helai tiket yang diperlukan?"
+          }
+        },
+        {
+          "text": "ケーキ‿は いくつ あります‿か。",
+          "meaning": {
+            "en": "How many cakes are there?",
+            "ja": "甘い物の数を聞きます",
+            "ms": "Ada berapa biji kek?"
+          }
+        },
+        {
+          "text": "{卵|たまご}‿は いくつ {使|つか}います‿か。",
+          "meaning": {
+            "en": "How many eggs do you use?",
+            "ja": "料理をする人に数を聞きます",
+            "ms": "Berapa biji telur yang digunakan?"
+          }
+        },
+        {
+          "text": "{五|いつ}つ お{願|ねが}いします。",
+          "meaning": {
+            "en": "Five, please.",
+            "ja": "数を聞かれて答えます",
+            "ms": "Minta lima biji."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f03",
+      "pattern": "___が ほしいです。",
+      "sentences": [
+        {
+          "text": "{新|あたら}しい {靴|くつ}‿が ほしい‿です。",
+          "meaning": {
+            "en": "I want new shoes.",
+            "ja": "足にはく物が古くなりました",
+            "ms": "Saya mahu kasut baharu."
+          }
+        },
+        {
+          "text": "{誕生日|たんじょうび}‿に {何|なに}‿が ほしい‿ですか。",
+          "meaning": {
+            "en": "What do you want for your birthday?",
+            "ja": "お祝いの前に、友だちに聞きます",
+            "ms": "Apa yang anda mahu untuk hari lahir?"
+          }
+        },
+        {
+          "text": "{黄色|きいろ}い {傘|かさ}‿が ほしい‿です。",
+          "meaning": {
+            "en": "I want a yellow umbrella.",
+            "ja": "雨の日に使う物の話です",
+            "ms": "Saya mahu payung kuning."
+          }
+        },
+        {
+          "text": "{帽子|ぼうし}‿は ほしくない‿です。",
+          "meaning": {
+            "en": "I don't want a hat.",
+            "ja": "頭にかぶる物はいりません",
+            "ms": "Saya tidak mahu topi."
+          }
+        },
+        {
+          "text": "わたし‿は {休|やす}み‿が ほしい‿です。",
+          "meaning": {
+            "en": "I want a day off.",
+            "ja": "毎日仕事で忙しいです",
+            "ms": "Saya mahu cuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f04",
+      "pattern": "___を {探|さが}して います。",
+      "sentences": [
+        {
+          "text": "{白|しろ}い シャツ‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for a white shirt.",
+            "ja": "店の人に、ほしい物を伝えます",
+            "ms": "Saya sedang mencari baju putih."
+          }
+        },
+        {
+          "text": "{父|ちち}‿の プレゼント‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for a present for my father.",
+            "ja": "お祝いの物を見に来ました",
+            "ms": "Saya sedang mencari hadiah untuk ayah."
+          }
+        },
+        {
+          "text": "{試着室|しちゃくしつ}‿を {探|さが}して います。どこ‿ですか。",
+          "meaning": {
+            "en": "I'm looking for the fitting room. Where is it?",
+            "ja": "買う前に服を着る所を聞きます",
+            "ms": "Saya sedang mencari bilik persalinan. Di mana?"
+          }
+        },
+        {
+          "text": "{何|なに}‿を {探|さが}して います‿か。",
+          "meaning": {
+            "en": "What are you looking for?",
+            "ja": "困っている人に聞きます",
+            "ms": "Anda sedang mencari apa?"
+          }
+        },
+        {
+          "text": "{安|やす}い {上着|うわぎ}‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for a cheap jacket.",
+            "ja": "寒いので、着る物を見ています",
+            "ms": "Saya sedang mencari jaket murah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f05",
+      "pattern": "もう{少|すこ}し ___のは ありますか。",
+      "sentences": [
+        {
+          "text": "もう{少|すこ}し {大|おお}きい‿のは あります‿か。",
+          "meaning": {
+            "en": "Do you have a slightly bigger one?",
+            "ja": "服が小さかったです",
+            "ms": "Ada yang besar sedikit?"
+          }
+        },
+        {
+          "text": "もう{少|すこ}し {安|やす}い‿のは あります‿か。",
+          "meaning": {
+            "en": "Do you have a slightly cheaper one?",
+            "ja": "値段が高すぎます",
+            "ms": "Ada yang murah sedikit?"
+          }
+        },
+        {
+          "text": "{小|ちい}さい サイズ‿は あります‿か。",
+          "meaning": {
+            "en": "Do you have a small size?",
+            "ja": "服が大きすぎます",
+            "ms": "Ada saiz kecil?"
+          }
+        },
+        {
+          "text": "ほか‿の {色|いろ}‿は あります‿か。",
+          "meaning": {
+            "en": "Do you have another colour?",
+            "ja": "形はいいですが、赤はきらいです",
+            "ms": "Ada warna lain?"
+          }
+        },
+        {
+          "text": "すみません、この サイズ‿は {売|う}り{切|き}れ‿です。",
+          "meaning": {
+            "en": "I'm sorry, this size is sold out.",
+            "ja": "店の人が、もうないと答えます",
+            "ms": "Maaf, saiz ini sudah habis dijual."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f06",
+      "pattern": "___ても いいですか。",
+      "sentences": [
+        {
+          "text": "この ズボン‿を {試着|しちゃく}して‿も いい‿ですか。",
+          "meaning": {
+            "en": "Can I try on these trousers?",
+            "ja": "買う前に、店の人に聞きます",
+            "ms": "Boleh saya cuba seluar ini?"
+          }
+        },
+        {
+          "text": "これ‿を {見|み}て‿も いい‿ですか。",
+          "meaning": {
+            "en": "Can I look at this?",
+            "ja": "箱の中の物が気になります",
+            "ms": "Boleh saya tengok ini?"
+          }
+        },
+        {
+          "text": "{靴|くつ}‿を はいて‿も いい‿ですか。",
+          "meaning": {
+            "en": "Can I put the shoes on?",
+            "ja": "足に合うか知りたいです",
+            "ms": "Boleh saya pakai kasut ini?"
+          }
+        },
+        {
+          "text": "カード‿を {使|つか}って‿も いい‿ですか。",
+          "meaning": {
+            "en": "Can I use a card?",
+            "ja": "現金がありません",
+            "ms": "Boleh saya guna kad?"
+          }
+        },
+        {
+          "text": "はい、どうぞ。{試着室|しちゃくしつ}‿は あそこ‿です。",
+          "meaning": {
+            "en": "Yes, please. The fitting room is over there.",
+            "ja": "店の人が、着てもいいと答えます",
+            "ms": "Ya, silakan. Bilik persalinan di sana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f07",
+      "pattern": "___だけ / ___は いりません。",
+      "sentences": [
+        {
+          "text": "{袋|ふくろ}‿は いりません。",
+          "meaning": {
+            "en": "I don't need a bag.",
+            "ja": "自分のかばんに入れます",
+            "ms": "Saya tak perlu beg."
+          }
+        },
+        {
+          "text": "{一|ひと}つ‿だけ ください。",
+          "meaning": {
+            "en": "Just one, please.",
+            "ja": "たくさんはいりません",
+            "ms": "Tolong beri satu sahaja."
+          }
+        },
+        {
+          "text": "{水|みず}‿だけ お{願|ねが}いします。",
+          "meaning": {
+            "en": "Just water, please.",
+            "ja": "レストランで、飲み物はほかにいりません",
+            "ms": "Minta air sahaja."
+          }
+        },
+        {
+          "text": "{箱|はこ}‿は いります‿か。",
+          "meaning": {
+            "en": "Do you need a box?",
+            "ja": "店の人が、プレゼントを入れる物について聞きます",
+            "ms": "Perlukah kotak?"
+          }
+        },
+        {
+          "text": "バナナ‿だけ {買|か}います。",
+          "meaning": {
+            "en": "I'll only buy bananas.",
+            "ja": "黄色い果物のほかは買いません",
+            "ms": "Saya beli pisang sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f08",
+      "pattern": "{店|みせ}は ___{時|じ}に {開|あ}きます。",
+      "sentences": [
+        {
+          "text": "デパート‿は {10時|じゅうじ}‿に {開|あ}きます。",
+          "meaning": {
+            "en": "The department store opens at ten.",
+            "ja": "朝、大きい店が始まる時間です",
+            "ms": "Gedung beli-belah itu dibuka pukul sepuluh."
+          }
+        },
+        {
+          "text": "スーパー‿は {何時|なんじ}‿に {閉|し}まります‿か。",
+          "meaning": {
+            "en": "What time does the supermarket close?",
+            "ja": "夜の買い物の前に聞きます",
+            "ms": "Pasar raya ditutup pukul berapa?"
+          }
+        },
+        {
+          "text": "ケーキ‿を {作|つく}ります‿から、{卵|たまご}‿を {買|か}います。",
+          "meaning": {
+            "en": "I'm making a cake, so I'll buy eggs.",
+            "ja": "料理の前に買い物をします",
+            "ms": "Saya hendak buat kek, jadi saya beli telur."
+          }
+        },
+        {
+          "text": "あ‿の {店|みせ}‿で チーズ‿を {売|う}って います。",
+          "meaning": {
+            "en": "They sell cheese at that shop.",
+            "ja": "牛乳から作る物がある店を教えます",
+            "ms": "Kedai itu menjual keju."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿に {果物|くだもの}‿を たくさん {買|か}います。",
+          "meaning": {
+            "en": "I buy a lot of fruit on Saturdays.",
+            "ja": "週末の買い物の話です",
+            "ms": "Pada hari Sabtu saya beli banyak buah."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Looking for a shirt at a department store",
+      "ja": "デパートでシャツを探す",
+      "ms": "Mencari baju di gedung beli-belah"
+    },
+    "lines": [
+      {
+        "id": "ja-c08-s01",
+        "speaker": "{店員|てんいん}",
+        "text": "いらっしゃいませ。{何|なに}‿を {探|さが}して います‿か。",
+        "meaning": {
+          "en": "Welcome. What are you looking for?",
+          "ms": "Selamat datang. Cari apa?"
+        }
+      },
+      {
+        "id": "ja-c08-s02",
+        "speaker": "メイ",
+        "text": "{白|しろ}い シャツ‿を {探|さが}して います。",
+        "meaning": {
+          "en": "I'm looking for a white shirt.",
+          "ms": "Saya sedang mencari baju putih."
+        },
+        "wrong": [
+          {
+            "text": "{白|しろ}い シャツ‿を {食|た}べて います。",
+            "why": {
+              "en": "{食|た}べて is “eat”.",
+              "ja": "「食べて」は食事のことです。",
+              "ms": "{食|た}べて bermaksud “makan”."
+            }
+          },
+          {
+            "text": "いらっしゃいませ。どうぞ。",
+            "why": {
+              "en": "Only shop staff say いらっしゃいませ.",
+              "ja": "「いらっしゃいませ」は店の人のことばです。",
+              "ms": "Hanya pekedai yang mengucapkan いらっしゃいませ."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s03",
+        "speaker": "{店員|てんいん}",
+        "text": "これ‿は どう‿ですか。",
+        "meaning": {
+          "en": "How about this one?",
+          "ms": "Yang ini bagaimana?"
+        },
+        "wrong": [
+          {
+            "text": "これ‿は だれ‿ですか。",
+            "why": {
+              "en": "だれ is for people.",
+              "ja": "「だれ」は人に使います。",
+              "ms": "だれ untuk orang."
+            }
+          },
+          {
+            "text": "シャツ‿は ありません。では、また {来週|らいしゅう}。",
+            "why": {
+              "en": "The shop has shirts, and the customer is still here.",
+              "ja": "シャツはあります。お客さんもまだいます。",
+              "ms": "Kedai ada baju, dan pelanggan masih di sini."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s04",
+        "speaker": "メイ",
+        "text": "きれい‿ですね。もう{少|すこ}し {大|おお}きい‿のは あります‿か。",
+        "meaning": {
+          "en": "It's nice. Do you have a slightly bigger one?",
+          "ms": "Cantik. Ada yang besar sedikit?"
+        },
+        "wrong": [
+          {
+            "text": "きれい‿ですね。もう{少|すこ}し {静|しず}か‿なのは あります‿か。",
+            "why": {
+              "en": "{静|しず}か is quiet. She wants a bigger size.",
+              "ja": "「静か」は音のことです。ほしいのは大きいサイズです。",
+              "ms": "{静|しず}か bermaksud sunyi. Dia mahu saiz yang lebih besar."
+            }
+          },
+          {
+            "text": "きれい‿ですね。もう{少|すこ}し {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age.",
+              "ja": "「何歳」は年齢を聞くことばです。",
+              "ms": "{何歳|なんさい} bertanya umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s05",
+        "speaker": "{店員|てんいん}",
+        "text": "はい、あります。どうぞ。",
+        "meaning": {
+          "en": "Yes, we do. Here you are.",
+          "ms": "Ya, ada. Silakan."
+        },
+        "wrong": [
+          {
+            "text": "はい、います。どうぞ。",
+            "why": {
+              "en": "A shirt is a thing, so あります.",
+              "ja": "シャツは物なので「あります」です。",
+              "ms": "Baju ialah benda, jadi あります."
+            }
+          },
+          {
+            "text": "いいえ、{大|おお}きい‿です。",
+            "why": {
+              "en": "That does not answer “do you have”.",
+              "ja": "「ありますか」の答えになっていません。",
+              "ms": "Itu tidak menjawab “ada atau tidak”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s06",
+        "speaker": "メイ",
+        "text": "{試着|しちゃく}して‿も いい‿ですか。",
+        "meaning": {
+          "en": "Can I try it on?",
+          "ms": "Boleh saya cuba?"
+        },
+        "wrong": [
+          {
+            "text": "{試着|しちゃく}して ください。",
+            "why": {
+              "en": "That tells the shop assistant to try it on.",
+              "ja": "店員に着てもらう言い方になります。",
+              "ms": "Itu menyuruh pekedai mencubanya."
+            }
+          },
+          {
+            "text": "これ‿は どこ‿の {国|くに}‿ですか。",
+            "why": {
+              "en": "That asks about a country.",
+              "ja": "国を聞く言い方です。",
+              "ms": "Itu bertanya tentang negara."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s07",
+        "speaker": "{店員|てんいん}",
+        "text": "はい。{試着室|しちゃくしつ}‿は あそこ‿です。",
+        "meaning": {
+          "en": "Yes. The fitting room is over there.",
+          "ms": "Boleh. Bilik persalinan di sana."
+        },
+        "wrong": [
+          {
+            "text": "はい。トイレ‿は あそこ‿です。",
+            "why": {
+              "en": "She wants to try on a shirt.",
+              "ja": "お客さんはシャツを着てみたいです。",
+              "ms": "Dia mahu mencuba baju."
+            }
+          },
+          {
+            "text": "はい。とても おいしい‿です。",
+            "why": {
+              "en": "おいしい is about food.",
+              "ja": "「おいしい」は食べ物に使います。",
+              "ms": "おいしい untuk makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s08",
+        "speaker": "メイ",
+        "text": "これ‿を {2枚|にまい} ください。{袋|ふくろ}‿は いりません。",
+        "meaning": {
+          "en": "Two of these, please. I don't need a bag.",
+          "ms": "Tolong beri dua helai. Saya tak perlu beg."
+        },
+        "wrong": [
+          {
+            "text": "これ‿を {2本|にほん} ください。",
+            "why": {
+              "en": "{本|ほん} is for long things. Shirts take {枚|まい}.",
+              "ja": "「本」は長い物です。シャツは「枚」です。",
+              "ms": "{本|ほん} untuk benda panjang. Baju menggunakan {枚|まい}."
+            }
+          },
+          {
+            "text": "これ‿を {2人|ふたり} ください。",
+            "why": {
+              "en": "{人|にん} counts people. Shirts take {枚|まい}.",
+              "ja": "「人」は人を数えます。シャツは「枚」です。",
+              "ms": "{人|にん} untuk orang. Baju menggunakan {枚|まい}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c08-s09",
+        "speaker": "{店員|てんいん}",
+        "text": "ありがとうございます。{全部|ぜんぶ}‿で {5,800円|ごせんはっぴゃくえん}‿です。",
+        "meaning": {
+          "en": "Thank you. That's 5,800 yen in total.",
+          "ms": "Terima kasih. Semuanya 5,800 yen."
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。{5時|ごじ}‿です。",
+            "why": {
+              "en": "She needs the price, not the time.",
+              "ja": "必要なのは値段です。時間ではありません。",
+              "ms": "Dia perlukan harga, bukan masa."
+            }
+          },
+          {
+            "text": "ごめんなさい。{売|う}り{切|き}れ‿です。",
+            "why": {
+              "en": "She already has the two shirts in her hand.",
+              "ja": "シャツはもう二枚あります。",
+              "ms": "Dia sudah memegang dua helai baju itu."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c08-001",
+      "ja-c08-002",
+      "ja-c08-003",
+      "ja-c08-006",
+      "ja-c08-009",
+      "ja-c08-010",
+      "ja-c08-014",
+      "ja-c08-016",
+      "ja-c08-018",
+      "ja-c08-020",
+      "ja-c08-022",
+      "ja-c08-026",
+      "ja-c08-027",
+      "ja-c08-028",
+      "ja-c08-029",
+      "ja-c08-030",
+      "ja-c08-031",
+      "ja-c08-034",
+      "ja-c08-035",
+      "ja-c08-036",
+      "ja-c08-040",
+      "ja-c08-042",
+      "ja-c08-046",
+      "ja-c08-048",
+      "ja-c08-049",
+      "ja-c08-050"
+    ],
+    "patterns": [
+      "ja-c08-f01",
+      "ja-c08-f02",
+      "ja-c08-f03",
+      "ja-c08-f04",
+      "ja-c08-f05",
+      "ja-c08-f06"
+    ]
+  }
+}

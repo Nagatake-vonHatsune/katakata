@@ -1,0 +1,1012 @@
+{
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c08",
+ "chapter": 8,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🛍️",
+ "title": {
+  "text": "シャツを {2枚|にまい} ください。",
+  "meaning": {
+   "en": "Counting things, wanting and looking for things, asking if you may",
+   "ja": "物の数、ほしい物、「てもいいですか」",
+   "ms": "Mengira benda, menyatakan kemahuan, meminta izin"
+  }
+ },
+ "slips": {
+  "flat": {
+   "en": "Shirts, tickets and paper take {枚|まい}.",
+   "ja": "シャツや切符は「枚」で数えます。",
+   "ms": "Baju, tiket dan kertas menggunakan {枚|まい}."
+  },
+  "longt": {
+   "en": "Pens, umbrellas and bottles take {本|ほん}.",
+   "ja": "ペン、傘、びんは「本」で数えます。",
+   "ms": "Pen, payung dan botol menggunakan {本|ほん}."
+  },
+  "round": {
+   "en": "Things with no counter of their own take {一|ひと}つ, {二|ふた}つ, {三|みっ}つ.",
+   "ja": "いろいろな物は「一つ、二つ、三つ」で数えます。",
+   "ms": "Benda lain dikira dengan {一|ひと}つ, {二|ふた}つ, {三|みっ}つ."
+  },
+  "people": {
+   "en": "One person is {一人|ひとり}, two are {二人|ふたり}.",
+   "ja": "人は「一人、二人」と数えます。",
+   "ms": "Orang dikira {一人|ひとり}, {二人|ふたり}."
+  },
+  "cup": {
+   "en": "Drinks in a cup or glass take {杯|はい}.",
+   "ja": "カップの飲み物は「杯」です。",
+   "ms": "Minuman dalam cawan atau gelas menggunakan {杯|はい}."
+  },
+  "order": {
+   "en": "The number goes after を, with no の.",
+   "ja": "数は「を」のあとで、「の」は付けません。",
+   "ms": "Bilangan selepas を, tanpa の."
+  },
+  "want_ga": {
+   "en": "ほしい and いります take が.",
+   "ja": "「ほしい」「いります」は「が」です。",
+   "ms": "ほしい dan いります menggunakan が."
+  },
+  "want_neg": {
+   "en": "The negative of ほしい is ほしくない.",
+   "ja": "「ほしい」の否定は「ほしくない」です。",
+   "ms": "Bentuk nafi ほしい ialah ほしくない."
+  },
+  "te": {
+   "en": "“I'm looking for” is {探|さが}して います.",
+   "ja": "「探しています」と言います。",
+   "ms": "“Saya sedang mencari” ialah {探|さが}して います."
+  },
+  "may": {
+   "en": "To ask if you may, use the て form and も いいですか.",
+   "ja": "許可を聞くときは「て」の形と「もいいですか」です。",
+   "ms": "Untuk meminta izin, guna bentuk て dan も いいですか."
+  },
+  "top": {
+   "en": "Shirts and jackets are {着|き}ます.",
+   "ja": "シャツや上着は「着ます」です。",
+   "ms": "Baju dan jaket: {着|き}ます."
+  },
+  "low": {
+   "en": "Trousers, socks and shoes are はきます.",
+   "ja": "ズボン、靴下、靴は「はきます」です。",
+   "ms": "Seluar, stoking dan kasut: はきます."
+  },
+  "one": {
+   "en": "“A bigger one” is {大|おお}きいの.",
+   "ja": "「大きいの」で物を言います。",
+   "ms": "“Yang besar” ialah {大|おお}きいの."
+  },
+  "seek": {
+   "en": "What you look for takes を.",
+   "ja": "探す物には「を」を付けます。",
+   "ms": "Benda yang dicari diikuti を."
+  },
+  "need": {
+   "en": "いりません is “don't need”. いません is “not there”, for people and animals.",
+   "ja": "「いりません」は必要ないこと、「いません」は人や動物がいないことです。",
+   "ms": "いりません bermaksud “tak perlu”. いません bermaksud “tiada”, untuk orang dan haiwan."
+  },
+  "cheap": {
+   "en": "You want a lower price, so {安|やす}い.",
+   "ja": "値段を下げたいので「安い」です。",
+   "ms": "Anda mahu harga lebih rendah, jadi {安|やす}い."
+  },
+  "ask": {
+   "en": "いくつ asks how many, いくら asks the price.",
+   "ja": "「いくつ」は数、「いくら」は値段です。",
+   "ms": "いくつ bertanya bilangan, いくら bertanya harga."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "シャツを {2枚|にまい} ください。",
+   "about": {
+    "en": "Counting: つ, {枚|まい}, {本|ほん}, {杯|はい}, {人|にん}",
+    "ja": "物の数え方",
+    "ms": "Mengira benda"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "りんごを {三|みっ}つ ください ・ シャツを {2枚|にまい} ください ・ {水|みず}を {1本|いっぽん} お{願|ねが}いします",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Flat things {枚|まい}, long things {本|ほん}, drinks {杯|はい}, people {人|にん}. For the rest, {一|ひと}つ, {二|ふた}つ, {三|みっ}つ always works.",
+     "ja": "うすい物は「枚」、長い物は「本」、飲み物は「杯」、人は「人」。ほかは「一つ、二つ」でいいです。",
+     "ms": "Benda nipis {枚|まい}, benda panjang {本|ほん}, minuman {杯|はい}, orang {人|にん}. Yang lain, {一|ひと}つ, {二|ふた}つ, {三|みっ}つ sentiasa boleh."
+    },
+    {
+     "en": "Thing + を + number + verb. No の, no と.",
+     "ja": "物＋を＋数＋動詞の順番です。",
+     "ms": "Benda + を + bilangan + kata kerja."
+    }
+   ],
+   "decoys": [
+    "に",
+    "の"
+   ],
+   "items": [
+    {
+     "gap": [
+      "シャツ‿を ",
+      "{2枚|にまい}",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Two shirts, please.",
+      "ja": "着る物を買います",
+      "ms": "Tolong beri dua helai baju."
+     },
+     "wrong": [
+      [
+       "{2本|にほん}",
+       "flat"
+      ],
+      [
+       "{2杯|にはい}",
+       "flat"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{傘|かさ}‿が ",
+      "{3本|さんぼん}",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There are three umbrellas.",
+      "ja": "雨の日に使う物を数えます",
+      "ms": "Ada tiga batang payung."
+     },
+     "wrong": [
+      [
+       "{3枚|さんまい}",
+       "longt"
+      ],
+      [
+       "{3杯|さんばい}",
+       "longt"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "りんご‿を ",
+      "{三|みっ}つ",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Three apples, please.",
+      "ja": "赤い果物を買います",
+      "ms": "Tolong beri tiga biji epal."
+     },
+     "wrong": [
+      [
+       "{3枚|さんまい}",
+       "round"
+      ],
+      [
+       "{3人|さんにん}",
+       "round"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部屋|へや}‿に {子|こ}ども‿が ",
+      "{二人|ふたり}",
+      " います。"
+     ],
+     "meaning": {
+      "en": "There are two children in the room.",
+      "ja": "小さい人を数えます",
+      "ms": "Ada dua orang kanak-kanak di dalam bilik."
+     },
+     "wrong": [
+      [
+       "{二|ふた}つ",
+       "people"
+      ],
+      [
+       "{2枚|にまい}",
+       "people"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{茶|ちゃ}‿を ",
+      "{2杯|にはい}",
+      " {飲|の}みます。"
+     ],
+     "meaning": {
+      "en": "I drink two cups of tea.",
+      "ja": "温かい飲み物を数えます",
+      "ms": "Saya minum dua cawan teh."
+     },
+     "wrong": [
+      [
+       "{2枚|にまい}",
+       "cup"
+      ],
+      [
+       "{2本|にほん}",
+       "cup"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{水|みず}‿",
+      "を",
+      " {1本|いっぽん} ください。"
+     ],
+     "meaning": {
+      "en": "One bottle of water, please.",
+      "ja": "飲み物を買います",
+      "ms": "Tolong beri sebotol air."
+     },
+     "wrong": [
+      [
+       "が",
+       "order"
+      ],
+      [
+       "の",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿は ",
+      "{何枚|なんまい}",
+      " いります‿か。"
+     ],
+     "meaning": {
+      "en": "How many tickets do you need?",
+      "ja": "電車に乗る前に数を聞きます",
+      "ms": "Berapa helai tiket yang diperlukan?"
+     },
+     "wrong": [
+      [
+       "いくら",
+       "ask"
+      ],
+      [
+       "{何時|なんじ}",
+       "ask"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ペン‿が ",
+      "{1本|いっぽん}",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's one pen.",
+      "ja": "字を書く物を数えます",
+      "ms": "Ada sebatang pen."
+     },
+     "wrong": [
+      [
+       "{1枚|いちまい}",
+       "longt"
+      ],
+      [
+       "{1杯|いっぱい}",
+       "longt"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ケーキ‿は ",
+      "いくつ",
+      " あります‿か。"
+     ],
+     "meaning": {
+      "en": "How many cakes are there?",
+      "ja": "甘い物の数を聞きます",
+      "ms": "Ada berapa biji kek?"
+     },
+     "wrong": [
+      [
+       "いくら",
+       "ask"
+      ],
+      [
+       "{何歳|なんさい}",
+       "ask"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大人|おとな} ",
+      "{一人|ひとり}",
+      "、お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "One adult, please.",
+      "ja": "切符を売る人に人数を言います",
+      "ms": "Seorang dewasa, ya."
+     },
+     "wrong": [
+      [
+       "{一|ひと}つ",
+       "people"
+      ],
+      [
+       "{1枚|いちまい}",
+       "people"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バナナ‿",
+      "を",
+      " {五|いつ}つ {買|か}います。"
+     ],
+     "meaning": {
+      "en": "I buy five bananas.",
+      "ja": "黄色い果物を買います",
+      "ms": "Saya beli lima biji pisang."
+     },
+     "wrong": [
+      [
+       "が",
+       "order"
+      ],
+      [
+       "の",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "コーヒー‿を ",
+      "{二|ふた}つ",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Two coffees, please.",
+      "ja": "店で飲み物を頼みます",
+      "ms": "Minta dua kopi."
+     },
+     "wrong": [
+      [
+       "{2枚|にまい}",
+       "round"
+      ],
+      [
+       "{二人|ふたり}",
+       "round"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{靴|くつ}が ほしいです。",
+   "about": {
+    "en": "Wanting, needing, looking for",
+    "ja": "ほしい・いります・探しています",
+    "ms": "Mahu, perlu, mencari"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{新|あたら}しい {靴|くつ}が ほしいです ・ {袋|ふくろ}は いりません ・ シャツを {探|さが}して います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ほしい is an i-adjective, so the thing takes が and the negative is ほしくないです.",
+     "ja": "「ほしい」はい形容詞です。「が」を付け、否定は「ほしくないです」です。",
+     "ms": "ほしい ialah kata sifat い, jadi benda diikuti が dan bentuk nafi ialah ほしくないです."
+    },
+    {
+     "en": "Ask a friend what they want. With people you should be polite to, ask {何|なに}が いいですか.",
+     "ja": "友だちには「ほしいですか」。ていねいに聞くときは「何がいいですか」です。",
+     "ms": "Tanya kawan dengan ほしいですか. Dengan orang yang perlu dihormati, guna {何|なに}が いいですか."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{新|あたら}しい {傘|かさ}‿",
+      "が",
+      " ほしい‿です。"
+     ],
+     "meaning": {
+      "en": "I want a new umbrella.",
+      "ja": "雨の日に使う物の話です",
+      "ms": "Saya mahu payung baharu."
+     },
+     "wrong": [
+      [
+       "を",
+       "want_ga"
+      ],
+      [
+       "に",
+       "want_ga"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{白|しろ}い {帽子|ぼうし}‿を ",
+      "{探|さが}して",
+      " います。"
+     ],
+     "meaning": {
+      "en": "I'm looking for a white hat.",
+      "ja": "頭にかぶる物を見に来ました",
+      "ms": "Saya sedang mencari topi putih."
+     },
+     "wrong": [
+      [
+       "{探|さが}します",
+       "te"
+      ],
+      [
+       "{探|さが}しません",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "すみません、{袋|ふくろ}‿",
+      "が",
+      " いります‿か。"
+     ],
+     "meaning": {
+      "en": "Excuse me, do you need a bag?",
+      "ja": "買った物を入れる物について聞きます",
+      "ms": "Maaf, perlukah beg?"
+     },
+     "wrong": [
+      [
+       "を",
+       "want_ga"
+      ],
+      [
+       "で",
+       "want_ga"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し {小|ちい}さい‿",
+      "の",
+      "は あります‿か。"
+     ],
+     "meaning": {
+      "en": "Do you have a slightly smaller one?",
+      "ja": "服が大きすぎます",
+      "ms": "Ada yang kecil sedikit?"
+     },
+     "wrong": [
+      [
+       "な",
+       "one"
+      ],
+      [
+       "を",
+       "one"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ケーキ‿は ",
+      "ほしくない‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I don't want cake.",
+      "ja": "甘い物はいりません",
+      "ms": "Saya tidak mahu kek."
+     },
+     "wrong": [
+      [
+       "ほしい",
+       "want_neg"
+      ],
+      [
+       "{忙|いそが}しい",
+       "want_neg"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "シャツ‿を ",
+      "{着|き}ます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I put on a shirt.",
+      "ja": "朝、上に付ける物です",
+      "ms": "Saya pakai baju."
+     },
+     "wrong": [
+      [
+       "はきます",
+       "top"
+      ],
+      [
+       "{飲|の}みます",
+       "top"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{黒|くろ}い {靴|くつ}‿を ",
+      "はきます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I wear black shoes.",
+      "ja": "会社へ行く日の足の物です",
+      "ms": "Saya pakai kasut hitam."
+     },
+     "wrong": [
+      [
+       "{着|き}ます",
+       "low"
+      ],
+      [
+       "{飲|の}みます",
+       "low"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安|やす}い かばん‿",
+      "を",
+      " {探|さが}して います。"
+     ],
+     "meaning": {
+      "en": "I'm looking for a cheap bag.",
+      "ja": "物を入れて持つ物を見ています",
+      "ms": "Saya sedang mencari beg murah."
+     },
+     "wrong": [
+      [
+       "が",
+       "seek"
+      ],
+      [
+       "に",
+       "seek"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{誕生日|たんじょうび}‿に {何|なに}‿",
+      "が",
+      " ほしい‿ですか。"
+     ],
+     "meaning": {
+      "en": "What do you want for your birthday?",
+      "ja": "お祝いの前に聞きます",
+      "ms": "Apa yang anda mahu untuk hari lahir?"
+     },
+     "wrong": [
+      [
+       "を",
+       "want_ga"
+      ],
+      [
+       "で",
+       "want_ga"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{青|あお}い ズボン‿を ",
+      "はきます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I wear blue trousers.",
+      "ja": "足に付ける物の話です",
+      "ms": "Saya pakai seluar biru."
+     },
+     "wrong": [
+      [
+       "{着|き}ます",
+       "low"
+      ],
+      [
+       "{読|よ}みます",
+       "low"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し ",
+      "{安|やす}い‿",
+      "のは あります‿か。"
+     ],
+     "meaning": {
+      "en": "Do you have a slightly cheaper one?",
+      "ja": "値段が高いです",
+      "ms": "Ada yang murah sedikit?"
+     },
+     "wrong": [
+      [
+       "{安|やす}くない",
+       "cheap"
+      ],
+      [
+       "{高|たか}い",
+       "cheap"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿の プレゼント‿を ",
+      "{探|さが}して",
+      " います。"
+     ],
+     "meaning": {
+      "en": "I'm looking for a present for my mother.",
+      "ja": "お祝いの物を見に来ました",
+      "ms": "Saya sedang mencari hadiah untuk ibu."
+     },
+     "wrong": [
+      [
+       "{探|さが}します",
+       "te"
+      ],
+      [
+       "{探|さが}しません",
+       "te"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{試着|しちゃく}しても いいですか。",
+   "about": {
+    "en": "In the shop: may I, how many, how much",
+    "ja": "店での質問と答え",
+    "ms": "Di kedai: meminta izin, bilangan, harga"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{試着|しちゃく}しても いいですか → はい、どうぞ ・ いくつ いりますか → {三|みっ}つ お{願|ねが}いします",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{見|み}ます → {見|み}ても, {使|つか}います → {使|つか}っても, {試着|しちゃく}します → {試着|しちゃく}しても. The answer is はい、どうぞ.",
+     "ja": "答えは「はい、どうぞ」です。",
+     "ms": "Jawapannya はい、どうぞ."
+    },
+    {
+     "en": "いくつ and いくら sound close. いくつ is the number, いくら the money.",
+     "ja": "「いくつ」は数、「いくら」はお金です。",
+     "ms": "いくつ dan いくら hampir sama. いくつ bilangan, いくら wang."
+    }
+   ],
+   "decoys": [
+    "だれ",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この {靴|くつ}‿を ",
+      "はいて‿も",
+      " いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Can I put these shoes on?",
+      "ja": "足に合うか知りたいです",
+      "ms": "Boleh saya pakai kasut ini?"
+     },
+     "wrong": [
+      [
+       "はきます",
+       "may"
+      ],
+      [
+       "はきません",
+       "may"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "カード‿を ",
+      "{使|つか}って‿も",
+      " いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Can I use a card?",
+      "ja": "現金がありません",
+      "ms": "Boleh saya guna kad?"
+     },
+     "wrong": [
+      [
+       "{使|つか}います",
+       "may"
+      ],
+      [
+       "{使|つか}いません",
+       "may"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "りんご‿は ",
+      "いくつ",
+      " いります‿か。"
+     ],
+     "meaning": {
+      "en": "How many apples do you need?",
+      "ja": "果物の数を聞きます",
+      "ms": "Berapa biji epal yang diperlukan?"
+     },
+     "wrong": [
+      [
+       "いくら",
+       "ask"
+      ],
+      [
+       "{何歳|なんさい}",
+       "ask"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{三|みっ}つ",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Three, please.",
+      "ja": "数を答えます",
+      "ms": "Minta tiga biji."
+     },
+     "wrong": [
+      [
+       "{3時|さんじ}",
+       "round"
+      ],
+      [
+       "{二人|ふたり}",
+       "round"
+      ]
+     ],
+     "ask": "ケーキ‿は いくつ いります‿か。"
+    },
+    {
+     "gap": [
+      "この シャツ‿を ",
+      "{試着|しちゃく}して‿も",
+      " いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Can I try on this shirt?",
+      "ja": "買う前に聞きます",
+      "ms": "Boleh saya cuba baju ini?"
+     },
+     "wrong": [
+      [
+       "{試着|しちゃく}します",
+       "may"
+      ],
+      [
+       "{試着|しちゃく}しません",
+       "may"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は ",
+      "いくら‿",
+      "ですか。"
+     ],
+     "meaning": {
+      "en": "How much is this?",
+      "ja": "値段を聞きます",
+      "ms": "Berapakah harganya?"
+     },
+     "wrong": [
+      [
+       "いくつ",
+       "ask"
+      ],
+      [
+       "{何時|なんじ}",
+       "ask"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{4枚|よんまい}",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Four, please.",
+      "ja": "数を答えます",
+      "ms": "Minta empat helai."
+     },
+     "wrong": [
+      [
+       "{4本|よんほん}",
+       "flat"
+      ],
+      [
+       "{4時|よじ}",
+       "flat"
+      ]
+     ],
+     "ask": "{切符|きっぷ}‿は {何枚|なんまい} いります‿か。"
+    },
+    {
+     "gap": [
+      "この {箱|はこ}‿を ",
+      "{見|み}て‿も",
+      " いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Can I look at this box?",
+      "ja": "中の物が気になります",
+      "ms": "Boleh saya tengok kotak ini?"
+     },
+     "wrong": [
+      [
+       "{見|み}ます",
+       "may"
+      ],
+      [
+       "{見|み}ません",
+       "may"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "はい、{大|おお}きい‿の",
+      "が",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "Yes, there's a big one.",
+      "ja": "店の人が答えます",
+      "ms": "Ya, ada yang besar."
+     },
+     "wrong": [
+      [
+       "を",
+       "want_ga"
+      ],
+      [
+       "で",
+       "want_ga"
+      ]
+     ],
+     "ask": "もう{少|すこ}し {大|おお}きい‿のは あります‿か。"
+    },
+    {
+     "gap": [
+      "この {地図|ちず}‿を ",
+      "{使|つか}って‿も",
+      " いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Can I use this map?",
+      "ja": "道がわかりません",
+      "ms": "Boleh saya guna peta ini?"
+     },
+     "wrong": [
+      [
+       "{使|つか}います",
+       "may"
+      ],
+      [
+       "{使|つか}いません",
+       "may"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{2本|にほん}",
+      " お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Two bottles, please.",
+      "ja": "飲み物の数を答えます",
+      "ms": "Minta dua botol."
+     },
+     "wrong": [
+      [
+       "{2枚|にまい}",
+       "longt"
+      ],
+      [
+       "{二人|ふたり}",
+       "longt"
+      ]
+     ],
+     "ask": "{水|みず}‿は いくつ いります‿か。"
+    },
+    {
+     "gap": [
+      "いいえ、{袋|ふくろ}‿は ",
+      "いりません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, I don't need a bag.",
+      "ja": "自分のかばんに入れます",
+      "ms": "Tidak, saya tak perlu beg."
+     },
+     "wrong": [
+      [
+       "いません",
+       "need"
+      ],
+      [
+       "{行|い}きません",
+       "need"
+      ]
+     ],
+     "ask": "{袋|ふくろ}‿は いります‿か。"
+    }
+   ]
+  }
+ ]
+}

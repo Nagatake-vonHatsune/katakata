@@ -1,0 +1,346 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 6,
+  "title": {
+    "text": "どちら‿の {町|まち}‿が {好|す}き‿ですか",
+    "meaning": {
+      "en": "Which town do you like?",
+      "ms": "Bandar mana yang anda suka?"
+    }
+  },
+  "setting": {
+    "en": "Someone has lived in two towns and compares them.",
+    "ja": "二つの町に住んだことがある人が、町をくらべます。",
+    "ms": "Seseorang yang pernah tinggal di dua bandar membandingkannya."
+  },
+  "patterns": [
+    "ja-c06-f01",
+    "ja-c06-f02",
+    "ja-c06-f04",
+    "ja-c06-f05",
+    "ja-c06-f08"
+  ],
+  "pools": {
+    "a": [
+      {
+        "text": "ペナン",
+        "meaning": {
+          "en": "Penang",
+          "ja": "ペナン",
+          "ms": "Pulau Pinang"
+        }
+      },
+      {
+        "text": "イポー",
+        "meaning": {
+          "en": "Ipoh",
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "マラッカ",
+        "meaning": {
+          "en": "Malacca",
+          "ja": "マラッカ",
+          "ms": "Melaka"
+        }
+      }
+    ],
+    "b": [
+      {
+        "text": "{東京|とうきょう}",
+        "meaning": {
+          "en": "Tokyo",
+          "ja": "東京",
+          "ms": "Tokyo"
+        }
+      },
+      {
+        "text": "{大阪|おおさか}",
+        "meaning": {
+          "en": "Osaka",
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      },
+      {
+        "text": "{福岡|ふくおか}",
+        "meaning": {
+          "en": "Fukuoka",
+          "ja": "福岡",
+          "ms": "Fukuoka"
+        }
+      }
+    ],
+    "good": [
+      {
+        "text": "{安|やす}い",
+        "meaning": {
+          "en": "cheap",
+          "ja": "安い",
+          "ms": "murah"
+        }
+      },
+      {
+        "text": "{静|しず}か‿な",
+        "meaning": {
+          "en": "quiet",
+          "ja": "静かな",
+          "ms": "tenang"
+        }
+      },
+      {
+        "text": "{暖|あたた}かい",
+        "meaning": {
+          "en": "warm",
+          "ja": "暖かい",
+          "ms": "hangat"
+        }
+      }
+    ],
+    "ride": [
+      {
+        "text": "{電車|でんしゃ}",
+        "meaning": {
+          "en": "the train",
+          "ja": "電車",
+          "ms": "kereta api"
+        }
+      },
+      {
+        "text": "バス",
+        "meaning": {
+          "en": "the bus",
+          "ja": "バス",
+          "ms": "bas"
+        }
+      },
+      {
+        "text": "{自転車|じてんしゃ}",
+        "meaning": {
+          "en": "the bicycle",
+          "ja": "自転車",
+          "ms": "basikal"
+        }
+      }
+    ],
+    "food": [
+      {
+        "text": "{魚|さかな}",
+        "meaning": {
+          "en": "fish",
+          "ja": "魚",
+          "ms": "ikan"
+        }
+      },
+      {
+        "text": "ラーメン",
+        "meaning": {
+          "en": "ramen",
+          "ja": "ラーメン",
+          "ms": "ramen"
+        }
+      },
+      {
+        "text": "{果物|くだもの}",
+        "meaning": {
+          "en": "fruit",
+          "ja": "果物",
+          "ms": "buah"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "わたし‿は {a}‿から {来|き}ました。{今|いま}‿は {b}‿に {住|す}んでいます。{b}‿は {a}‿より ずっと {大|おお}きい‿です。",
+      "meaning": {
+        "en": "I'm from {a}. Now I live in {b}. {b} is much bigger than {a}.",
+        "ms": "Saya dari {a}. Sekarang saya tinggal di {b}. {b} jauh lebih besar daripada {a}."
+      }
+    },
+    {
+      "text": "{a}‿は {good} {町|まち}‿です。{b}‿の ほう‿が にぎやか‿ですが、{少|すこ}し {忙|いそが}しい‿と {思|おも}います。",
+      "meaning": {
+        "en": "{a} is a {good} town. {b} is livelier, but I think it's a little busy.",
+        "ms": "{a} bandar yang {good}. {b} lebih meriah, tetapi saya rasa agak sibuk."
+      }
+    },
+    {
+      "text": "{b}‿では、{ride}‿が いちばん {便利|べんり}‿です。{車|くるま}‿は あまり {便利|べんり}‿じゃありません。",
+      "meaning": {
+        "en": "In {b}, {ride} is the handiest. A car is not very handy.",
+        "ms": "Di {b}, {ride} paling mudah. Kereta tidak berapa mudah."
+      }
+    },
+    {
+      "text": "{食|た}べ{物|もの}‿は、{b}‿の {food}‿の ほう‿が {好|す}き‿です。でも、カレー‿は {a}‿が いちばん おいしい‿です。",
+      "meaning": {
+        "en": "For food, I like the {food} in {b} better. But the best curry is in {a}.",
+        "ms": "Dari segi makanan, saya lebih suka {food} di {b}. Tetapi kari paling sedap di {a}."
+      }
+    },
+    {
+      "text": "{冬|ふゆ}‿は {a}‿の ほう‿が ずっと いい‿です。{寒|さむ}くない‿ですから。",
+      "meaning": {
+        "en": "In winter {a} is much better, because it isn't cold.",
+        "ms": "Pada musim sejuk {a} jauh lebih baik, sebab tidak sejuk."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "a",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the writer from?",
+          "ja": "書いた人はどこから来ましたか。",
+          "ms": "Penulis berasal dari mana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "b",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does the writer live now?",
+          "ja": "今どこに住んでいますか。",
+          "ms": "Di manakah penulis tinggal sekarang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "ride",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the handiest way to get around?",
+          "ja": "いちばん便利な乗り物は何ですか。",
+          "ms": "Apakah pengangkutan yang paling mudah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "food",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What tastes better in the new town?",
+          "ja": "今の町のほうがおいしい食べ物は何ですか。",
+          "ms": "Makanan apakah yang lebih disukai di bandar baharu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "a",
+      "q": {
+        "text": "{a}‿の ほう‿が {小|ちい}さい‿です。",
+        "meaning": {
+          "en": "{a} is the smaller town.",
+          "ja": "小さいのは{a}です。",
+          "ms": "{a} lebih kecil."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "b",
+      "q": {
+        "text": "{b}‿の ほう‿が にぎやか‿です。",
+        "meaning": {
+          "en": "{b} is livelier.",
+          "ja": "にぎやかなのは{b}です。",
+          "ms": "{b} lebih meriah."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which town is better in winter, and why?",
+          "ja": "冬はどちらがいいですか。どうしてですか。",
+          "ms": "Bandar mana lebih baik pada musim sejuk, dan kenapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{小|ちい}さい {町|まち}‿です。{寒|さむ}くない‿ですから。",
+          "meaning": {
+            "en": "The small one, because it isn't cold.",
+            "ja": "小さい町です。寒くないからです。",
+            "ms": "Yang kecil, sebab tidak sejuk."
+          }
+        },
+        {
+          "text": "{大|おお}きい {町|まち}‿です。{便利|べんり}‿ですから。",
+          "meaning": {
+            "en": "The big one, because it's handy.",
+            "ja": "大きい町です。便利だからです。",
+            "ms": "Yang besar, sebab mudah."
+          }
+        },
+        {
+          "text": "{同|おな}じ‿です。",
+          "meaning": {
+            "en": "They are the same.",
+            "ja": "同じです。",
+            "ms": "Sama sahaja."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What about the curry?",
+          "ja": "カレーはどうですか。",
+          "ms": "Bagaimana dengan karinya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{今|いま}‿の {町|まち}‿の ほう‿が おいしい‿です。",
+          "meaning": {
+            "en": "It is better in the new town.",
+            "ja": "今の町のほうがおいしいです。",
+            "ms": "Lebih sedap di bandar baharu."
+          }
+        },
+        {
+          "text": "わたし‿の {町|まち}‿が いちばん おいしい‿です。",
+          "meaning": {
+            "en": "It is best in the home town.",
+            "ja": "出身の町がいちばんです。",
+            "ms": "Paling sedap di kampung halaman."
+          }
+        },
+        {
+          "text": "カレー‿は {好|す}き‿じゃありません。",
+          "meaning": {
+            "en": "The writer does not like curry.",
+            "ja": "カレーは好きではありません。",
+            "ms": "Penulis tidak suka kari."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

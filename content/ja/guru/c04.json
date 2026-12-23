@@ -1,0 +1,272 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g04",
+ "chapter": 4,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can say and understand clock times and weekdays.",
+   "ja": "時計の時間と曜日を言って、聞き取れる。",
+   "ms": "Saya boleh menyebut dan memahami waktu serta hari."
+  },
+  {
+   "en": "I can talk about my day in order.",
+   "ja": "一日にすることを順番に話せる。",
+   "ms": "Saya boleh bercerita tentang hari saya mengikut urutan."
+  },
+  {
+   "en": "I can ask if someone is free and fix a time.",
+   "ja": "相手がひまか聞いて、時間を決められる。",
+   "ms": "Saya boleh bertanya sama ada seseorang lapang dan menetapkan masa."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{今|いま}、{何時|なんじ}‿ですか。",
+   "patterns": [
+    "f01",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "{今|いま}、{何時|なんじ}‿ですか。",
+     "b": "{9時|くじ}{半|はん}‿です。"
+    },
+    {
+     "a": "{会議|かいぎ}‿は {何時|なんじ}‿ですか。",
+     "b": "{午後|ごご}{2時|にじ}‿です。"
+    },
+    {
+     "a": "{今日|きょう}‿は {何曜日|なんようび}‿ですか。",
+     "b": "{木曜日|もくようび}‿です。"
+    }
+   ],
+   "note": {
+    "en": "Say the big number with “{時|じ}”, then minutes with “{分|ふん}”. For thirty, “{半|はん}” is shorter. “{午前|ごぜん}” and “{午後|ごご}” come first.",
+    "ja": "大きい数字に「時」、次に「分」。30分は「半」と言います。「午前」「午後」は前に置きます。",
+    "ms": "Sebut nombor jam dengan “{時|じ}”, kemudian minit dengan “{分|ふん}”. Untuk tiga puluh, “{半|はん}” lebih ringkas. “{午前|ごぜん}” dan “{午後|ごご}” di hadapan."
+   },
+   "watch": {
+    "en": "‹よんじ› and ‹きゅうじ› are the usual slips. Point at a clock and go round the class.",
+    "ja": "‹よんじ›、‹きゅうじ›がよく出ます。時計をさして、順番に言わせます。",
+    "ms": "‹よんじ› dan ‹きゅうじ› kesilapan biasa. Tunjuk jam dan minta pelajar menyebut bergilir-gilir."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{6時|ろくじ}‿に {起|お}きます。{会社|かいしゃ}‿へ {行|い}きます。",
+   "patterns": [
+    "f02",
+    "f03",
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "{何時|なんじ}‿に {起|お}きます‿か。",
+     "b": "たいてい {6時|ろくじ}‿に {起|お}きます。"
+    },
+    {
+     "a": "{何時|なんじ}‿から {何時|なんじ}‿まで {働|はたら}きます‿か。",
+     "b": "{9時|くじ}‿から {6時|ろくじ}‿まで {働|はたら}きます。"
+    },
+    {
+     "a": "{日曜日|にちようび}‿に どこ‿へ {行|い}きます‿か。",
+     "b": "どこ‿へも {行|い}きません。うち‿で {本|ほん}‿を {読|よ}みます。"
+    }
+   ],
+   "note": {
+    "en": "The verb is last and does not change for I, you or they. “ます” covers habits and plans: {明日|あした} {行|い}きます.",
+    "ja": "動詞はさいごで、だれがしても形は同じです。「ます」は習慣にも予定にも使います。",
+    "ms": "Kata kerja di hujung dan tidak berubah mengikut orang. “ます” untuk tabiat dan juga rancangan."
+   },
+   "watch": {
+    "en": "Learners add に everywhere: ‹{毎日|まいにち}に›, ‹{明日|あした}に›. Rule of thumb: a number or a weekday takes に.",
+    "ja": "どこにでも「に」を付けて‹毎日に›、‹明日に›となります。数字と曜日には「に」と教えます。",
+    "ms": "Pelajar menambah に di mana-mana: ‹{毎日|まいにち}に›, ‹{明日|あした}に›. Panduan: nombor atau nama hari diikuti に."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "ひま‿ですか。{食|た}べません‿か。",
+   "patterns": [
+    "f05",
+    "f06",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{土曜日|どようび}、ひま‿ですか。",
+     "b": "すみません、{土曜日|どようび}‿は {仕事|しごと}‿です。"
+    },
+    {
+     "a": "コーヒー‿を {飲|の}みます‿か。",
+     "b": "いいえ、{飲|の}みません。お{茶|ちゃ}‿を お{願|ねが}いします。"
+    },
+    {
+     "a": "いっしょに {映画|えいが}‿を {見|み}ません‿か。",
+     "b": "はい、{何時|なんじ}‿に {会|あ}います‿か。"
+    }
+   ],
+   "note": {
+    "en": "Change “ます” to “ません” for “not”. With “か” and a rising voice, it can be a friendly invitation.",
+    "ja": "「ます」を「ません」にすると否定です。「か」を付けて上げて言うと、さそいになります。",
+    "ms": "Tukar “ます” kepada “ません” untuk “tidak”. Dengan “か” dan nada naik, ia menjadi pelawaan mesra."
+   },
+   "watch": {
+    "en": "A flat ‹{行|い}きません› to an invitation sounds cold. Teach すみません first, then the reason.",
+    "ja": "さそいに‹行きません›だけでは冷たく聞こえます。「すみません」と理由を先に言わせます。",
+    "ms": "Menjawab pelawaan dengan ‹{行|い}きません› sahaja kedengaran dingin. Ajar すみません dahulu, kemudian sebabnya."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "じ, じゅ",
+   "lines": [
+    "{7時|しちじ}‿です。",
+    "{10時|じゅうじ}‿です。"
+   ],
+   "note": {
+    "en": "{7時|しちじ} has three beats, し-ち-じ. {10時|じゅうじ} has a long じゅう.",
+    "ja": "7時は「し・ち・じ」の3拍、10時は「じゅう」が長いです。",
+    "ms": "{7時|しちじ} ada tiga ketukan, し-ち-じ. {10時|じゅうじ} ada じゅう yang panjang."
+   }
+  },
+  {
+   "focus": "ます",
+   "lines": [
+    "{起|お}きます。",
+    "{寝|ね}ます。"
+   ],
+   "note": {
+    "en": "The last u is silent: “mass”. In ません hold the final n.",
+    "ja": "さいごの「う」はほとんど聞こえません。「ません」は「ん」を最後まで言います。",
+    "ms": "Bunyi u terakhir senyap: “mass”. Dalam ません, tahan n di hujung."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Lee and Sato look for an evening to study together.",
+   "ja": "リーさんと佐藤さんがいっしょに勉強する日を決めます。",
+   "ms": "Lee dan Sato mencari satu malam untuk belajar bersama."
+  },
+  "lines": [
+   {
+    "who": "リー",
+    "text": "{佐藤|さとう}さん、いっしょに {日本|にほん}{語|ご}‿を [[{勉強|べんきょう}しません‿か]]。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "はい。[[{何曜日|なんようび}]]‿ですか。"
+   },
+   {
+    "who": "リー",
+    "text": "{水曜日|すいようび}‿は [[ひま]]‿ですか。"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "すみません、{水曜日|すいようび}‿は {会議|かいぎ}‿です。{7時|しちじ}‿[[まで]] {働|はたら}きます。{木曜日|もくようび}‿は？"
+   },
+   {
+    "who": "リー",
+    "text": "はい、{木曜日|もくようび}‿の {夜|よる}‿は うち‿[[に]] {帰|かえ}りません。{6時|ろくじ}{半|はん}‿は？"
+   },
+   {
+    "who": "{佐藤|さとう}",
+    "text": "はい。じゃあ、{6時|ろくじ}{半|はん}‿[[に]] {会|あ}います。"
+   }
+  ],
+  "change": {
+   "en": "Change it: they want to play badminton at the weekend.",
+   "ja": "条件を変える：週末にバドミントンをします。",
+   "ms": "Ubah: mereka mahu bermain badminton pada hujung minggu."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You want to have dinner with your partner this week. Your free evenings are Tuesday and Friday.",
+   "ja": "今週いっしょに晩ごはんを食べたい。ひまな夜は火曜日と金曜日。",
+   "ms": "Anda mahu makan malam dengan rakan minggu ini. Malam lapang anda Selasa dan Jumaat."
+  },
+  "b": {
+   "en": "You work until eight on Tuesday and Thursday. Agree on a day and a time.",
+   "ja": "火曜日と木曜日は8時まで仕事。曜日と時間を決める。",
+   "ms": "Anda bekerja hingga pukul lapan pada hari Selasa dan Khamis. Tetapkan hari dan masa."
+  },
+  "after": {
+   "en": "Tell the class: when, what time, what you will do.",
+   "ja": "いつ、何時に、何をするかクラスに言う。",
+   "ms": "Beritahu kelas: bila, pukul berapa, apa yang akan dibuat."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write about a normal day in six sentences: get up, breakfast, work, lunch, home, bed.",
+   "ja": "ふつうの一日を6文で書く：起きる、朝ごはん、仕事、昼ごはん、帰る、寝る。",
+   "ms": "Tulis tentang hari biasa dalam enam ayat: bangun, sarapan, kerja, makan tengah hari, balik, tidur."
+  },
+  "model": "{毎日|まいにち} {6時|ろくじ}{半|はん}‿に {起|お}きます。{朝|あさ}ごはん‿を {食|た}べます。それから {会社|かいしゃ}‿へ {行|い}きます。{12時|じゅうにじ}‿に {昼|ひる}ごはん‿を {食|た}べます。{6時|ろくじ}‿に うち‿へ {帰|かえ}ります。{11時|じゅういちじ}‿に {寝|ね}ます。"
+ },
+ "test": [
+  {
+   "prompt": "{今|いま}、___ですか。",
+   "answer": "{何時|なんじ}‿",
+   "cue": {
+    "en": "{3時|さんじ}です。",
+    "ja": "3時です。",
+    "ms": "{3時|さんじ}です。"
+   }
+  },
+  {
+   "prompt": "{毎日|まいにち} {6時|ろくじ}‿___ {起|お}きます。",
+   "answer": "に"
+  },
+  {
+   "prompt": "{会社|かいしゃ}‿___ {行|い}きます。",
+   "answer": "へ"
+  },
+  {
+   "prompt": "{9時|くじ}‿から {5時|ごじ}‿___ {働|はたら}きます。",
+   "answer": "まで"
+  },
+  {
+   "prompt": "うち‿___ {晩|ばん}ごはん‿を {食|た}べます。",
+   "answer": "で"
+  },
+  {
+   "prompt": "いいえ、コーヒー‿は ___。",
+   "answer": "{飲|の}みません",
+   "cue": {
+    "en": "コーヒーを {飲|の}みますか。",
+    "ja": "コーヒーを 飲みますか。",
+    "ms": "コーヒーを {飲|の}みますか。"
+   }
+  },
+  {
+   "prompt": "{土曜日|どようび}、___ですか。",
+   "answer": "ひま‿",
+   "cue": {
+    "en": "はい、{土曜日|どようび}は {休|やす}みです。",
+    "ja": "はい、土曜日は 休みです。",
+    "ms": "はい、{土曜日|どようび}は {休|やす}みです。"
+   }
+  },
+  {
+   "prompt": "{6時|ろくじ}‿に {起|お}きます。___ {朝|あさ}ごはん‿を {食|た}べます。",
+   "answer": "それから"
+  }
+ ],
+ "culture": {
+  "en": "Trains and meetings in Japan start on the minute, so people arrive five or ten minutes early. If you are going to be late, send a message before the time, not after it.",
+  "ja": "日本では電車も会議も時間どおりに始まるので、5分か10分前に着くようにします。遅れるときは、時間の前に連絡します。",
+  "ms": "Kereta api dan mesyuarat di Jepun bermula tepat pada masanya, jadi orang tiba lima atau sepuluh minit awal. Jika akan lewat, hantar mesej sebelum waktunya."
+ }
+}

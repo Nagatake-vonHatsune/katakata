@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 9,
+  "title": {
+    "text": "{旅行|りょこう}‿の メール",
+    "meaning": {
+      "en": "A message about a trip",
+      "ms": "Mesej tentang perjalanan"
+    }
+  },
+  "setting": {
+    "en": "An email to a friend, written after a trip.",
+    "ja": "旅行のあとで、友だちに書いたメールです。",
+    "ms": "E-mel kepada kawan, ditulis selepas melancong."
+  },
+  "patterns": [
+    "ja-c09-f01",
+    "ja-c09-f02",
+    "ja-c09-f03",
+    "ja-c09-f05"
+  ],
+  "pools": {
+    "city": [
+      {
+        "text": "{京都|きょうと}",
+        "meaning": {
+          "en": "Kyoto",
+          "ja": "京都",
+          "ms": "Kyoto"
+        }
+      },
+      {
+        "text": "{札幌|さっぽろ}",
+        "meaning": {
+          "en": "Sapporo",
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      },
+      {
+        "text": "{福岡|ふくおか}",
+        "meaning": {
+          "en": "Fukuoka",
+          "ja": "福岡",
+          "ms": "Fukuoka"
+        }
+      }
+    ],
+    "sky": [
+      {
+        "text": "{雨|あめ}",
+        "meaning": {
+          "en": "rainy",
+          "ja": "雨",
+          "ms": "hujan"
+        }
+      },
+      {
+        "text": "{晴|は}れ",
+        "meaning": {
+          "en": "sunny",
+          "ja": "晴れ",
+          "ms": "cerah"
+        }
+      },
+      {
+        "text": "{雪|ゆき}",
+        "meaning": {
+          "en": "snowy",
+          "ja": "雪",
+          "ms": "bersalji"
+        }
+      }
+    ],
+    "way": [
+      {
+        "text": "{電車|でんしゃ}",
+        "meaning": {
+          "en": "train",
+          "ja": "電車",
+          "ms": "kereta api"
+        }
+      },
+      {
+        "text": "{飛行機|ひこうき}",
+        "meaning": {
+          "en": "plane",
+          "ja": "飛行機",
+          "ms": "kapal terbang"
+        }
+      },
+      {
+        "text": "バス",
+        "meaning": {
+          "en": "bus",
+          "ja": "バス",
+          "ms": "bas"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "お{茶|ちゃ}",
+        "meaning": {
+          "en": "tea",
+          "ja": "お茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "{本|ほん}",
+        "meaning": {
+          "en": "a book",
+          "ja": "本",
+          "ms": "buku"
+        }
+      },
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "a hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{先週|せんしゅう}、{友|とも}だち‿と {city}‿へ {旅行|りょこう}しました。{東京|とうきょう}‿から {way}‿で {行|い}きました。",
+      "meaning": {
+        "en": "Last week I took a trip to {city} with a friend. We went from Tokyo by {way}.",
+        "ms": "Minggu lepas saya melancong ke {city} dengan kawan. Kami pergi dari Tokyo dengan {way}."
+      }
+    },
+    {
+      "text": "{天気|てんき}‿は {sky}‿でしたが、とても {楽|たの}しかった‿です。",
+      "meaning": {
+        "en": "The weather was {sky}, but it was great fun.",
+        "ms": "Cuaca {sky}, tetapi sangat seronok."
+      }
+    },
+    {
+      "text": "{魚|さかな}‿を {食|た}べました。おいしかった‿です。{温泉|おんせん}‿には {行|い}きませんでした。",
+      "meaning": {
+        "en": "We ate fish. It was delicious. We didn't go to a hot spring.",
+        "ms": "Kami makan ikan. Sedap. Kami tidak pergi ke kolam air panas."
+      }
+    },
+    {
+      "text": "お{土産|みやげ}‿を {買|か}いました。{gift}‿です。{明日|あした} あげます。",
+      "meaning": {
+        "en": "I bought you a souvenir. It's {gift}. I'll give it to you tomorrow.",
+        "ms": "Saya membeli cenderamata untuk anda. {gift}. Esok saya beri."
+      }
+    },
+    {
+      "text": "{来年|らいねん}‿は いっしょに {行|い}きたい‿です。どう‿ですか。",
+      "meaning": {
+        "en": "I'd like to go together next year. What do you think?",
+        "ms": "Tahun depan saya mahu pergi bersama-sama. Bagaimana?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where did the writer go?",
+          "ja": "どこへ行きましたか。",
+          "ms": "Ke manakah penulis pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "sky",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the weather like?",
+          "ja": "天気はどうでしたか。",
+          "ms": "Bagaimanakah cuacanya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "way",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did they travel?",
+          "ja": "何で行きましたか。",
+          "ms": "Mereka pergi dengan apa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the souvenir?",
+          "ja": "お土産は何ですか。",
+          "ms": "Apakah cenderamatanya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "city",
+      "q": {
+        "text": "{city}‿へ {行|い}きました。",
+        "meaning": {
+          "en": "They went to {city}.",
+          "ja": "{city}へ行きました。",
+          "ms": "Mereka pergi ke {city}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "sky",
+      "q": {
+        "text": "{天気|てんき}‿は {sky}‿でした。",
+        "meaning": {
+          "en": "The weather was {sky}.",
+          "ja": "天気は{sky}でした。",
+          "ms": "Cuaca {sky}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What didn't they do?",
+          "ja": "何をしませんでしたか。",
+          "ms": "Apakah yang mereka tidak buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{魚|さかな}‿を {食|た}べませんでした。",
+          "meaning": {
+            "en": "They didn't eat fish.",
+            "ja": "魚を食べませんでした。",
+            "ms": "Mereka tidak makan ikan."
+          }
+        },
+        {
+          "text": "{温泉|おんせん}‿に {行|い}きませんでした。",
+          "meaning": {
+            "en": "They didn't go to a hot spring.",
+            "ja": "温泉に行きませんでした。",
+            "ms": "Mereka tidak pergi ke kolam air panas."
+          }
+        },
+        {
+          "text": "お{土産|みやげ}‿を {買|か}いませんでした。",
+          "meaning": {
+            "en": "They didn't buy a souvenir.",
+            "ja": "お土産を買いませんでした。",
+            "ms": "Mereka tidak membeli cenderamata."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer want to do next year?",
+          "ja": "来年、何をしたいですか。",
+          "ms": "Apakah yang penulis mahu buat tahun depan?"
+        }
+      },
+      "options": [
+        {
+          "text": "いっしょに {旅行|りょこう}したい‿です。",
+          "meaning": {
+            "en": "To travel together.",
+            "ja": "いっしょに旅行したいです。",
+            "ms": "Melancong bersama-sama."
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿で {働|はたら}きたい‿です。",
+          "meaning": {
+            "en": "To work in Tokyo.",
+            "ja": "東京で働きたいです。",
+            "ms": "Bekerja di Tokyo."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿を {売|う}りたい‿です。",
+          "meaning": {
+            "en": "To sell fish.",
+            "ja": "魚を売りたいです。",
+            "ms": "Menjual ikan."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

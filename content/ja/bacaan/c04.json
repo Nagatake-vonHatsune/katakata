@@ -1,0 +1,359 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 4,
+  "title": {
+    "text": "わたし‿の {毎日|まいにち}",
+    "meaning": {
+      "en": "My days",
+      "ms": "Hari-hari saya"
+    }
+  },
+  "setting": {
+    "en": "Someone writes a short post about a normal week.",
+    "ja": "ある人が、ふつうの一週間について短く書きました。",
+    "ms": "Seseorang menulis catatan ringkas tentang minggu biasanya."
+  },
+  "patterns": [
+    "ja-c04-f02",
+    "ja-c04-f03",
+    "ja-c04-f04",
+    "ja-c04-f05",
+    "ja-c04-f08"
+  ],
+  "pools": {
+    "up": [
+      {
+        "text": "{5時|ごじ}{半|はん}",
+        "meaning": {
+          "en": "half past five",
+          "ja": "5時半",
+          "ms": "5:30"
+        }
+      },
+      {
+        "text": "{6時|ろくじ}",
+        "meaning": {
+          "en": "six o'clock",
+          "ja": "6時",
+          "ms": "pukul 6"
+        }
+      },
+      {
+        "text": "{6時|ろくじ}{半|はん}",
+        "meaning": {
+          "en": "half past six",
+          "ja": "6時半",
+          "ms": "6:30"
+        }
+      },
+      {
+        "text": "{7時|しちじ}",
+        "meaning": {
+          "en": "seven o'clock",
+          "ja": "7時",
+          "ms": "pukul 7"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "{銀行|ぎんこう}",
+        "meaning": {
+          "en": "a bank",
+          "ja": "銀行",
+          "ms": "bank"
+        }
+      },
+      {
+        "text": "{病院|びょういん}",
+        "meaning": {
+          "en": "a hospital",
+          "ja": "病院",
+          "ms": "hospital"
+        }
+      },
+      {
+        "text": "{学校|がっこう}",
+        "meaning": {
+          "en": "a school",
+          "ja": "学校",
+          "ms": "sekolah"
+        }
+      }
+    ],
+    "end": [
+      {
+        "text": "{4時|よじ}",
+        "meaning": {
+          "en": "four",
+          "ja": "4時",
+          "ms": "4"
+        }
+      },
+      {
+        "text": "{5時|ごじ}{半|はん}",
+        "meaning": {
+          "en": "half past five",
+          "ja": "5時半",
+          "ms": "5:30"
+        }
+      },
+      {
+        "text": "{6時|ろくじ}",
+        "meaning": {
+          "en": "six",
+          "ja": "6時",
+          "ms": "6"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "{月曜日|げつようび}",
+        "meaning": {
+          "en": "Monday",
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "{水曜日|すいようび}",
+        "meaning": {
+          "en": "Wednesday",
+          "ja": "水曜日",
+          "ms": "Rabu"
+        }
+      },
+      {
+        "text": "{木曜日|もくようび}",
+        "meaning": {
+          "en": "Thursday",
+          "ja": "木曜日",
+          "ms": "Khamis"
+        }
+      }
+    ],
+    "fun": [
+      {
+        "text": "バドミントン‿を します",
+        "meaning": {
+          "en": "play badminton",
+          "ja": "バドミントンをします",
+          "ms": "bermain badminton"
+        }
+      },
+      {
+        "text": "{映画|えいが}‿を {見|み}ます",
+        "meaning": {
+          "en": "watch a film",
+          "ja": "映画を見ます",
+          "ms": "menonton filem"
+        }
+      },
+      {
+        "text": "{友|とも}だち‿と {会|あ}います",
+        "meaning": {
+          "en": "meet friends",
+          "ja": "友だちと会います",
+          "ms": "berjumpa kawan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{毎日|まいにち} {up}‿に {起|お}きます。コーヒー‿を {飲|の}みます。{朝|あさ}ごはん‿は {食|た}べません。",
+      "meaning": {
+        "en": "I get up at {up} every day. I drink coffee. I don't eat breakfast.",
+        "ms": "Setiap hari saya bangun pada pukul {up}. Saya minum kopi. Saya tidak bersarapan."
+      }
+    },
+    {
+      "text": "{月曜日|げつようび}‿から {金曜日|きんようび}‿まで {place}‿で {働|はたら}きます。{9時|くじ}‿に {始|はじ}まります。{end}‿に {終|お}わります。",
+      "meaning": {
+        "en": "From Monday to Friday I work at {place}. It starts at nine and finishes at {end}.",
+        "ms": "Dari Isnin hingga Jumaat saya bekerja di {place}. Bermula pukul sembilan dan habis pada pukul {end}."
+      }
+    },
+    {
+      "text": "{day}‿の {夜|よる}‿は {日本|にほん}{語|ご}‿を {勉強|べんきょう}します。{先生|せんせい}‿は {山田|やまだ}さん‿です。",
+      "meaning": {
+        "en": "On {day} evenings I study Japanese. The teacher is Yamada-san.",
+        "ms": "Pada malam {day} saya belajar bahasa Jepun. Gurunya Yamada-san."
+      }
+    },
+    {
+      "text": "{週末|しゅうまつ}‿は {休|やす}み‿です。{土曜日|どようび}‿は たいてい {fun}。{日曜日|にちようび}‿は うち‿で {昼|ひる}ごはん‿を {食|た}べます。",
+      "meaning": {
+        "en": "At the weekend I'm off. On Saturdays I usually {fun}. On Sundays I have lunch at home.",
+        "ms": "Hujung minggu saya cuti. Pada hari Sabtu biasanya saya {fun}. Pada hari Ahad saya makan tengah hari di rumah."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "up",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does the writer get up?",
+          "ja": "何時に起きますか。",
+          "ms": "Pukul berapa penulis bangun?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does the writer work?",
+          "ja": "どこで働きますか。",
+          "ms": "Di manakah penulis bekerja?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "end",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does work finish?",
+          "ja": "仕事は何時に終わりますか。",
+          "ms": "Pukul berapa kerja habis?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is the Japanese class?",
+          "ja": "日本語の勉強は何曜日ですか。",
+          "ms": "Hari apakah kelas bahasa Jepun?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "fun",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer usually do on Saturdays?",
+          "ja": "土曜日はたいてい何をしますか。",
+          "ms": "Apakah yang biasanya dibuat pada hari Sabtu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "up",
+      "q": {
+        "text": "{毎日|まいにち} {up}‿に {起|お}きます。",
+        "meaning": {
+          "en": "The writer gets up at {up}.",
+          "ja": "{up}に起きます。",
+          "ms": "Penulis bangun pada pukul {up}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "{day}‿に {日本|にほん}{語|ご}‿を {勉強|べんきょう}します。",
+        "meaning": {
+          "en": "The writer studies Japanese on {day}.",
+          "ja": "{day}に日本語を勉強します。",
+          "ms": "Penulis belajar bahasa Jepun pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer have in the morning?",
+          "ja": "朝、何を食べたり飲んだりしますか。",
+          "ms": "Apakah yang diambil oleh penulis pada waktu pagi?"
+        }
+      },
+      "options": [
+        {
+          "text": "{朝|あさ}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "Breakfast.",
+            "ja": "食事をします。",
+            "ms": "Sarapan."
+          }
+        },
+        {
+          "text": "コーヒー‿を {飲|の}みます。",
+          "meaning": {
+            "en": "Only coffee.",
+            "ja": "コーヒーだけです。",
+            "ms": "Kopi sahaja."
+          }
+        },
+        {
+          "text": "{水|みず}‿を {飲|の}みます。",
+          "meaning": {
+            "en": "Water.",
+            "ja": "水です。",
+            "ms": "Air."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Does the writer work on Sundays?",
+          "ja": "日曜日に働きますか。",
+          "ms": "Adakah penulis bekerja pada hari Ahad?"
+        }
+      },
+      "options": [
+        {
+          "text": "はい、{働|はたら}きます。",
+          "meaning": {
+            "en": "Yes.",
+            "ja": "はい。",
+            "ms": "Ya."
+          }
+        },
+        {
+          "text": "いいえ、{休|やす}み‿です。",
+          "meaning": {
+            "en": "No, it's a day off.",
+            "ja": "いいえ、仕事はありません。",
+            "ms": "Tidak, cuti."
+          }
+        },
+        {
+          "text": "はい、{午後|ごご} {働|はたら}きます。",
+          "meaning": {
+            "en": "Yes, in the afternoon.",
+            "ja": "はい、昼から働きます。",
+            "ms": "Ya, pada waktu petang."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

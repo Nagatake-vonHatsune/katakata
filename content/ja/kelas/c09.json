@@ -1,0 +1,1347 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c09",
+  "chapter": 9,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{昨日|きのう} {何|なに}‿を しました‿か",
+    "ja": "昨日と来月（したこと、したいこと）",
+    "ms": "Semalam dan bulan depan"
+  },
+  "can": {
+    "en": "Say what you did and how it was, say what you want to do, and offer to help.",
+    "ja": "したことと感想を言い、したいことや予定を話し、手伝いを申し出ることができます。",
+    "ms": "Menceritakan perkara yang telah dibuat, menyatakan perkara yang ingin dibuat, dan menawarkan bantuan."
+  },
+  "cards": [
+    {
+      "id": "ja-c09-001",
+      "text": "{昨日|きのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "yesterday",
+        "ja": "今日の前の日",
+        "ms": "semalam"
+      },
+      "note": {
+        "en": "No に after it: {昨日|きのう} {行|い}きました.",
+        "ja": "「に」は付けません：昨日行きました。",
+        "ms": "Tanpa に: {昨日|きのう} {行|い}きました."
+      }
+    },
+    {
+      "id": "ja-c09-002",
+      "text": "{今晩|こんばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tonight",
+        "ja": "今日の夜",
+        "ms": "malam ini"
+      }
+    },
+    {
+      "id": "ja-c09-003",
+      "text": "{今週|こんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "this week",
+        "ja": "今の週",
+        "ms": "minggu ini"
+      },
+      "near": [
+        "{先週|せんしゅう}"
+      ]
+    },
+    {
+      "id": "ja-c09-004",
+      "text": "{先週|せんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last week",
+        "ja": "今週の前の週",
+        "ms": "minggu lepas"
+      },
+      "near": [
+        "{今週|こんしゅう}"
+      ]
+    },
+    {
+      "id": "ja-c09-005",
+      "text": "{今月|こんげつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "this month",
+        "ja": "今の月",
+        "ms": "bulan ini"
+      },
+      "near": [
+        "{来月|らいげつ}"
+      ]
+    },
+    {
+      "id": "ja-c09-006",
+      "text": "{来月|らいげつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next month",
+        "ja": "今月の次の月",
+        "ms": "bulan depan"
+      },
+      "near": [
+        "{今月|こんげつ}"
+      ]
+    },
+    {
+      "id": "ja-c09-007",
+      "text": "{去年|きょねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last year",
+        "ja": "今年の前の年",
+        "ms": "tahun lepas"
+      },
+      "near": [
+        "{来年|らいねん}"
+      ]
+    },
+    {
+      "id": "ja-c09-008",
+      "text": "{来年|らいねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next year",
+        "ja": "今年の次の年",
+        "ms": "tahun depan"
+      },
+      "near": [
+        "{去年|きょねん}"
+      ]
+    },
+    {
+      "id": "ja-c09-009",
+      "text": "{月|がつ}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(names the month)",
+        "ja": "1から12までの月の名前を言うことば",
+        "ms": "(nama bulan)"
+      },
+      "note": {
+        "en": "April is しがつ, July しちがつ, September くがつ.",
+        "ja": "4月は「しがつ」、7月は「しちがつ」、9月は「くがつ」です。",
+        "ms": "April しがつ, Julai しちがつ, September くがつ."
+      }
+    },
+    {
+      "id": "ja-c09-010",
+      "text": "でした",
+      "pos": "copula",
+      "meaning": {
+        "en": "was, were (polite)",
+        "ja": "「です」の前のこと",
+        "ms": "ialah, adalah (dahulu)"
+      },
+      "note": {
+        "en": "After a noun or a な word: {雨|あめ}でした, {静|しず}かでした. An い word changes itself: {楽|たの}しかったです.",
+        "ja": "名詞と「な」のことばに付けます。「い」のことばは「楽しかったです」です。",
+        "ms": "Selepas kata nama atau kata な: {雨|あめ}でした. Kata い berubah sendiri: {楽|たの}しかったです."
+      }
+    },
+    {
+      "id": "ja-c09-011",
+      "text": "もう",
+      "pos": "adverb",
+      "meaning": {
+        "en": "already",
+        "ja": "終わっているという気持ち",
+        "ms": "sudah"
+      },
+      "note": {
+        "en": "もう {食|た}べましたか: “Have you eaten yet?”",
+        "ja": "「もう食べましたか」と聞きます。",
+        "ms": "もう {食|た}べましたか: “Sudah makan?”"
+      },
+      "near": [
+        "まだ"
+      ]
+    },
+    {
+      "id": "ja-c09-012",
+      "text": "まだ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "not yet; still",
+        "ja": "終わっていないという気持ち",
+        "ms": "belum; masih"
+      },
+      "note": {
+        "en": "The short answer is いいえ、まだです.",
+        "ja": "短い答えは「いいえ、まだです」です。",
+        "ms": "Jawapan pendek: いいえ、まだです."
+      },
+      "near": [
+        "もう"
+      ]
+    },
+    {
+      "id": "ja-c09-013",
+      "text": "{来|き}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "come",
+        "ja": "こちらへ近くなること",
+        "ms": "datang"
+      },
+      "forms": [
+        "{来|き}て"
+      ]
+    },
+    {
+      "id": "ja-c09-014",
+      "text": "{出|で}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave, go out",
+        "ja": "中から外へ行くこと",
+        "ms": "keluar, bertolak"
+      },
+      "forms": [
+        "{出|で}て"
+      ],
+      "near": [
+        "{着|つ}きます"
+      ]
+    },
+    {
+      "id": "ja-c09-015",
+      "text": "{着|つ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "arrive",
+        "ja": "行く所に入ること",
+        "ms": "tiba"
+      },
+      "note": {
+        "en": "It takes に: {駅|えき}に {着|つ}きます.",
+        "ja": "「に」を付けます：駅に着きます。",
+        "ms": "Menggunakan に: {駅|えき}に {着|つ}きます."
+      },
+      "forms": [
+        "{着|つ}いて"
+      ],
+      "near": [
+        "{出|で}ます"
+      ]
+    },
+    {
+      "id": "ja-c09-016",
+      "text": "{泊|と}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "stay (overnight)",
+        "ja": "ホテルなどで寝ること",
+        "ms": "bermalam"
+      },
+      "note": {
+        "en": "It takes に: ホテルに {泊|と}まります.",
+        "ja": "「に」を付けます：ホテルに泊まります。",
+        "ms": "Menggunakan に: ホテルに {泊|と}まります."
+      },
+      "forms": [
+        "{泊|と}まって"
+      ]
+    },
+    {
+      "id": "ja-c09-017",
+      "text": "{泳|およ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "swim",
+        "ja": "水の中を進むこと",
+        "ms": "berenang"
+      },
+      "forms": [
+        "{泳|およ}いで"
+      ]
+    },
+    {
+      "id": "ja-c09-018",
+      "text": "{撮|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (a photo)",
+        "ja": "カメラで残すこと",
+        "ms": "ambil (gambar)"
+      },
+      "forms": [
+        "{撮|と}って"
+      ]
+    },
+    {
+      "id": "ja-c09-019",
+      "text": "{送|おく}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "send",
+        "ja": "物やメールを相手に届けること",
+        "ms": "hantar"
+      },
+      "forms": [
+        "{送|おく}って"
+      ]
+    },
+    {
+      "id": "ja-c09-020",
+      "text": "{忘|わす}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "forget",
+        "ja": "頭に残っていないこと",
+        "ms": "lupa"
+      },
+      "forms": [
+        "{忘|わす}れて"
+      ]
+    },
+    {
+      "id": "ja-c09-021",
+      "text": "あげます",
+      "pos": "verb",
+      "meaning": {
+        "en": "give",
+        "ja": "自分の物を人に渡すこと",
+        "ms": "beri"
+      },
+      "note": {
+        "en": "The person takes に: {母|はは}に あげます.",
+        "ja": "相手には「に」を付けます：母にあげます。",
+        "ms": "Penerima diikuti に: {母|はは}に あげます."
+      },
+      "forms": [
+        "あげて"
+      ],
+      "near": [
+        "もらいます"
+      ]
+    },
+    {
+      "id": "ja-c09-022",
+      "text": "もらいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "receive, get",
+        "ja": "人から物を受け取ること",
+        "ms": "terima, dapat"
+      },
+      "forms": [
+        "もらって"
+      ],
+      "near": [
+        "あげます"
+      ]
+    },
+    {
+      "id": "ja-c09-023",
+      "text": "{手伝|てつだ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "help (with a task)",
+        "ja": "人の仕事をいっしょにすること",
+        "ms": "tolong, bantu"
+      },
+      "note": {
+        "en": "{手伝|てつだ}いましょうか is “Shall I help you?”",
+        "ja": "「手伝いましょうか」は助ける前に聞く言い方です。",
+        "ms": "{手伝|てつだ}いましょうか bermaksud “Boleh saya tolong?”"
+      },
+      "forms": [
+        "{手伝|てつだ}って"
+      ]
+    },
+    {
+      "id": "ja-c09-024",
+      "text": "{休|やす}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "rest, take time off",
+        "ja": "仕事や勉強をしないこと",
+        "ms": "berehat, bercuti"
+      },
+      "forms": [
+        "{休|やす}んで"
+      ]
+    },
+    {
+      "id": "ja-c09-025",
+      "text": "{旅行|りょこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trip, travel",
+        "ja": "遠い所へ遊びに行くこと",
+        "ms": "perjalanan, lawatan"
+      },
+      "note": {
+        "en": "Add します: {旅行|りょこう}します.",
+        "ja": "「旅行します」と使います。",
+        "ms": "Tambah します: {旅行|りょこう}します."
+      }
+    },
+    {
+      "id": "ja-c09-026",
+      "text": "{海|うみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sea, beach",
+        "ja": "塩の味がする、広い水",
+        "ms": "laut, pantai"
+      },
+      "near": [
+        "{山|やま}"
+      ]
+    },
+    {
+      "id": "ja-c09-027",
+      "text": "{山|やま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mountain",
+        "ja": "高い所。富士など",
+        "ms": "gunung"
+      },
+      "near": [
+        "{海|うみ}"
+      ]
+    },
+    {
+      "id": "ja-c09-028",
+      "text": "{温泉|おんせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hot spring",
+        "ja": "地面から出る熱い湯に入る所",
+        "ms": "kolam air panas"
+      }
+    },
+    {
+      "id": "ja-c09-029",
+      "text": "{写真|しゃしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "photo",
+        "ja": "カメラで残した絵",
+        "ms": "gambar, foto"
+      }
+    },
+    {
+      "id": "ja-c09-030",
+      "text": "お{土産|みやげ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "souvenir, gift from a trip",
+        "ja": "旅行に行って、人に買ってくる物",
+        "ms": "cenderamata, buah tangan"
+      },
+      "note": {
+        "en": "People often bring small boxes of sweets for the whole office.",
+        "ja": "会社のみんなに、お菓子の箱を買う人が多いです。",
+        "ms": "Ramai orang membawa sekotak manisan kecil untuk seluruh pejabat."
+      }
+    },
+    {
+      "id": "ja-c09-031",
+      "text": "{予定|よてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plan",
+        "ja": "前から決めてあること",
+        "ms": "rancangan"
+      }
+    },
+    {
+      "id": "ja-c09-032",
+      "text": "{雨|あめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rain",
+        "ja": "空から落ちる水",
+        "ms": "hujan"
+      },
+      "near": [
+        "{晴|は}れ"
+      ]
+    },
+    {
+      "id": "ja-c09-033",
+      "text": "{晴|は}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "sunny weather",
+        "ja": "空に雲がない天気",
+        "ms": "cuaca cerah"
+      },
+      "near": [
+        "{雨|あめ}"
+      ]
+    },
+    {
+      "id": "ja-c09-034",
+      "text": "{雪|ゆき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "snow",
+        "ja": "冬に降る、白くて冷たい物",
+        "ms": "salji"
+      },
+      "near": [
+        "{雨|あめ}"
+      ]
+    },
+    {
+      "id": "ja-c09-035",
+      "text": "{楽|たの}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "fun, enjoyable",
+        "ja": "気持ちが明るくなるようす",
+        "ms": "seronok"
+      }
+    },
+    {
+      "id": "ja-c09-036",
+      "text": "うれしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "happy, glad",
+        "ja": "いいことがあったときの気持ち",
+        "ms": "gembira"
+      },
+      "near": [
+        "{悲|かな}しい"
+      ]
+    },
+    {
+      "id": "ja-c09-037",
+      "text": "{悲|かな}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sad",
+        "ja": "泣きたいような気持ち",
+        "ms": "sedih"
+      },
+      "near": [
+        "うれしい"
+      ]
+    },
+    {
+      "id": "ja-c09-038",
+      "text": "{疲|つか}れました",
+      "pos": "phrase",
+      "meaning": {
+        "en": "I'm tired",
+        "ja": "たくさん働いて、休みたいです",
+        "ms": "saya penat"
+      }
+    },
+    {
+      "id": "ja-c09-039",
+      "text": "{頭|あたま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "head",
+        "ja": "体のいちばん上にある所",
+        "ms": "kepala"
+      }
+    },
+    {
+      "id": "ja-c09-040",
+      "text": "{痛|いた}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "painful, sore",
+        "ja": "けがや病気でつらいようす",
+        "ms": "sakit (rasa sakit)"
+      },
+      "note": {
+        "en": "The part takes が: {頭|あたま}が {痛|いた}いです.",
+        "ja": "「が」を付けます：頭が痛いです。",
+        "ms": "Bahagian badan diikuti が: {頭|あたま}が {痛|いた}いです."
+      }
+    },
+    {
+      "id": "ja-c09-041",
+      "text": "{熱|ねつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fever",
+        "ja": "体がとても熱くなること",
+        "ms": "demam"
+      }
+    },
+    {
+      "id": "ja-c09-042",
+      "text": "{病気|びょうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sick, illness",
+        "ja": "体の具合が悪いこと",
+        "ms": "sakit, penyakit"
+      }
+    },
+    {
+      "id": "ja-c09-043",
+      "text": "{医者|いしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "doctor",
+        "ja": "病気の人をみる人",
+        "ms": "doktor"
+      },
+      "note": {
+        "en": "To the doctor, say {先生|せんせい}.",
+        "ja": "呼ぶときは「先生」と言います。",
+        "ms": "Panggil doktor dengan {先生|せんせい}."
+      }
+    },
+    {
+      "id": "ja-c09-044",
+      "text": "{薬|くすり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "medicine",
+        "ja": "病気を治すために飲む物",
+        "ms": "ubat"
+      },
+      "note": {
+        "en": "You “drink” it: {薬|くすり}を {飲|の}みます.",
+        "ja": "「薬を飲みます」と言います。",
+        "ms": "Dalam bahasa Jepun ubat “diminum”: {薬|くすり}を {飲|の}みます."
+      }
+    },
+    {
+      "id": "ja-c09-045",
+      "text": "{両親|りょうしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "parents",
+        "ja": "父と母",
+        "ms": "ibu bapa"
+      }
+    },
+    {
+      "id": "ja-c09-046",
+      "text": "パーティー",
+      "pos": "noun",
+      "meaning": {
+        "en": "party",
+        "ja": "みんなで食べたり話したりする会",
+        "ms": "parti, majlis"
+      }
+    },
+    {
+      "id": "ja-c09-047",
+      "text": "みんな",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "everyone",
+        "ja": "そこにいる人全部",
+        "ms": "semua orang"
+      }
+    },
+    {
+      "id": "ja-c09-048",
+      "text": "たぶん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "probably, maybe",
+        "ja": "はっきりわからないときに使うことば",
+        "ms": "mungkin"
+      }
+    },
+    {
+      "id": "ja-c09-049",
+      "text": "もちろん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "of course",
+        "ja": "言わなくてもわかる、という気持ち",
+        "ms": "sudah tentu"
+      }
+    },
+    {
+      "id": "ja-c09-050",
+      "text": "{大丈夫|だいじょうぶ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "all right, fine",
+        "ja": "心配がないようす",
+        "ms": "tak apa, okey"
+      }
+    },
+    {
+      "id": "ja-c09-051",
+      "text": "{初|はじ}めて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for the first time",
+        "ja": "前にしたことがないようす",
+        "ms": "buat kali pertama"
+      }
+    },
+    {
+      "id": "ja-c09-052",
+      "text": "メール",
+      "pos": "noun",
+      "meaning": {
+        "en": "email, message",
+        "ja": "電話やパソコンで送る手紙",
+        "ms": "e-mel, mesej"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c09-f01",
+      "pattern": "{昨日|きのう} ___ました。",
+      "sentences": [
+        {
+          "text": "{昨日|きのう} {両親|りょうしん}‿に {会|あ}いました。",
+          "meaning": {
+            "en": "I met my parents yesterday.",
+            "ja": "父と母といっしょにいた日のことです",
+            "ms": "Semalam saya berjumpa ibu bapa saya."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう} {新|あたら}しい {靴|くつ}‿を {買|か}いました。",
+          "meaning": {
+            "en": "I bought new shoes last week.",
+            "ja": "前の週の買い物を話します",
+            "ms": "Minggu lepas saya membeli kasut baharu."
+          }
+        },
+        {
+          "text": "{海|うみ}‿で {写真|しゃしん}‿を たくさん {撮|と}りました。",
+          "meaning": {
+            "en": "I took a lot of photos at the beach.",
+            "ja": "旅行でカメラを使いました",
+            "ms": "Saya mengambil banyak gambar di pantai."
+          }
+        },
+        {
+          "text": "{去年|きょねん} {初|はじ}めて {日本|にほん}‿へ {来|き}ました。",
+          "meaning": {
+            "en": "I came to Japan for the first time last year.",
+            "ja": "今、日本にいる人の話です",
+            "ms": "Tahun lepas saya datang ke Jepun buat kali pertama."
+          }
+        },
+        {
+          "text": "{母|はは}‿に お{土産|みやげ}‿を あげました。",
+          "meaning": {
+            "en": "I gave my mother a souvenir.",
+            "ja": "旅行から帰って、家族に渡しました",
+            "ms": "Saya memberi ibu cenderamata."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f02",
+      "pattern": "___ませんでした。",
+      "sentences": [
+        {
+          "text": "{昨日|きのう}‿の {夜|よる}‿は {寝|ね}ませんでした。",
+          "meaning": {
+            "en": "I didn't sleep last night.",
+            "ja": "今日はとてもつらいです",
+            "ms": "Malam semalam saya tidak tidur."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう}‿は {会社|かいしゃ}‿へ {行|い}きませんでした。",
+          "meaning": {
+            "en": "I didn't go to the office last week.",
+            "ja": "一週間、休みました",
+            "ms": "Minggu lepas saya tidak pergi ke pejabat."
+          }
+        },
+        {
+          "text": "{朝|あさ}ごはん‿を {食|た}べませんでした。",
+          "meaning": {
+            "en": "I didn't have breakfast.",
+            "ja": "朝、時間がありませんでした",
+            "ms": "Saya tidak makan sarapan."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿でしたから、{海|うみ}‿で {泳|およ}ぎませんでした。",
+          "meaning": {
+            "en": "It rained, so I didn't swim in the sea.",
+            "ja": "天気が悪くて、できませんでした",
+            "ms": "Hujan, jadi saya tidak berenang di laut."
+          }
+        },
+        {
+          "text": "すみません、メール‿を {見|み}ませんでした。",
+          "meaning": {
+            "en": "Sorry, I didn't see the message.",
+            "ja": "返事をしなかったので、あやまります",
+            "ms": "Maaf, saya tidak nampak mesej itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f03",
+      "pattern": "___でした。/ ___かったです。",
+      "sentences": [
+        {
+          "text": "{旅行|りょこう}‿は とても {楽|たの}しかった‿です。",
+          "meaning": {
+            "en": "The trip was great fun.",
+            "ja": "遊びに行った感想を言います",
+            "ms": "Perjalanan itu sangat seronok."
+          }
+        },
+        {
+          "text": "{天気|てんき}‿は よかった‿です。",
+          "meaning": {
+            "en": "The weather was good.",
+            "ja": "遊びに行った日の空の話です",
+            "ms": "Cuacanya baik."
+          }
+        },
+        {
+          "text": "{昨日|きのう}‿は {雨|あめ}‿でした。",
+          "meaning": {
+            "en": "It was rainy yesterday.",
+            "ja": "前の日の天気を言います",
+            "ms": "Semalam hujan."
+          }
+        },
+        {
+          "text": "ホテル‿は {静|しず}か‿でした。",
+          "meaning": {
+            "en": "The hotel was quiet.",
+            "ja": "泊まった所の感想を言います",
+            "ms": "Hotel itu senyap."
+          }
+        },
+        {
+          "text": "{料理|りょうり}‿は おいしかった‿ですが、{高|たか}かった‿です。",
+          "meaning": {
+            "en": "The food was good, but it was expensive.",
+            "ja": "レストランの感想を二つ言います",
+            "ms": "Makanannya sedap, tetapi mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f04",
+      "pattern": "{週末|しゅうまつ}は どうでしたか。",
+      "sentences": [
+        {
+          "text": "{週末|しゅうまつ}‿は どう‿でしたか。",
+          "meaning": {
+            "en": "How was your weekend?",
+            "ja": "月曜日に同僚に聞きます",
+            "ms": "Bagaimana hujung minggu anda?"
+          }
+        },
+        {
+          "text": "{週末|しゅうまつ} {何|なに}‿を しました‿か。",
+          "meaning": {
+            "en": "What did you do at the weekend?",
+            "ja": "休みの日のことを聞きます",
+            "ms": "Apa yang anda buat pada hujung minggu?"
+          }
+        },
+        {
+          "text": "{旅行|りょこう}‿は どう‿でしたか。{写真|しゃしん}‿を {見|み}たい‿です。",
+          "meaning": {
+            "en": "How was the trip? I want to see the photos.",
+            "ja": "遊びに行った友だちに聞きます",
+            "ms": "Bagaimana perjalanan itu? Saya mahu tengok gambarnya."
+          }
+        },
+        {
+          "text": "パーティー‿は {楽|たの}しかった‿ですか。",
+          "meaning": {
+            "en": "Was the party fun?",
+            "ja": "みんなで集まった日の感想を聞きます",
+            "ms": "Adakah parti itu seronok?"
+          }
+        },
+        {
+          "text": "うち‿で {休|やす}みました。{疲|つか}れました‿から。",
+          "meaning": {
+            "en": "I rested at home, because I was tired.",
+            "ja": "どこへも行かなかった週末の答えです",
+            "ms": "Saya berehat di rumah, sebab saya penat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f05",
+      "pattern": "___たいです。",
+      "sentences": [
+        {
+          "text": "{来月|らいげつ} {日本|にほん}‿へ {行|い}きたい‿です。",
+          "meaning": {
+            "en": "I want to go to Japan next month.",
+            "ja": "旅行の希望を言います",
+            "ms": "Bulan depan saya mahu pergi ke Jepun."
+          }
+        },
+        {
+          "text": "{温泉|おんせん}‿に {泊|と}まりたい‿です。",
+          "meaning": {
+            "en": "I want to stay at a hot spring.",
+            "ja": "熱い湯に入れる所で寝たいです",
+            "ms": "Saya mahu bermalam di kolam air panas."
+          }
+        },
+        {
+          "text": "{何|なに}‿が {食|た}べたい‿ですか。",
+          "meaning": {
+            "en": "What do you want to eat?",
+            "ja": "晩ごはんの前に、友だちに聞きます",
+            "ms": "Apa yang anda mahu makan?"
+          }
+        },
+        {
+          "text": "{海|うみ}‿で {泳|およ}ぎたい‿です。",
+          "meaning": {
+            "en": "I want to swim in the sea.",
+            "ja": "夏の休みにしたいことです",
+            "ms": "Saya mahu berenang di laut."
+          }
+        },
+        {
+          "text": "{来年|らいねん} {日本|にほん}{語|ご}‿を もっと {勉強|べんきょう}したい‿です。",
+          "meaning": {
+            "en": "I want to study Japanese more next year.",
+            "ja": "新しい年の希望を言います",
+            "ms": "Tahun depan saya mahu belajar bahasa Jepun lebih banyak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f06",
+      "pattern": "もう ___ましたか。まだです。",
+      "sentences": [
+        {
+          "text": "もう {昼|ひる}ごはん‿を {食|た}べました‿か。",
+          "meaning": {
+            "en": "Have you had lunch yet?",
+            "ja": "12時すぎに、同僚に聞きます",
+            "ms": "Sudah makan tengah hari?"
+          }
+        },
+        {
+          "text": "はい、もう {食|た}べました。",
+          "meaning": {
+            "en": "Yes, I've already eaten.",
+            "ja": "食事が終わったと答えます",
+            "ms": "Ya, saya sudah makan."
+          }
+        },
+        {
+          "text": "いいえ、まだ‿です。",
+          "meaning": {
+            "en": "No, not yet.",
+            "ja": "終わっていないと、短く答えます",
+            "ms": "Belum lagi."
+          }
+        },
+        {
+          "text": "バス‿は もう {来|き}ました‿か。",
+          "meaning": {
+            "en": "Has the bus come yet?",
+            "ja": "道で待っている人に聞きます",
+            "ms": "Bas sudah sampai?"
+          }
+        },
+        {
+          "text": "{薬|くすり}‿は もう {飲|の}みました‿か。",
+          "meaning": {
+            "en": "Have you taken your medicine yet?",
+            "ja": "具合が悪い人に聞きます",
+            "ms": "Sudah makan ubat?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f07",
+      "pattern": "___が {痛|いた}いです。/ {病気|びょうき}でした。",
+      "sentences": [
+        {
+          "text": "{頭|あたま}‿が {痛|いた}い‿です。",
+          "meaning": {
+            "en": "I have a headache.",
+            "ja": "体の上のほうがつらいです",
+            "ms": "Saya sakit kepala."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう}‿は {病気|びょうき}‿でした。",
+          "meaning": {
+            "en": "I was sick last week.",
+            "ja": "会社を休んだ理由を言います",
+            "ms": "Minggu lepas saya sakit."
+          }
+        },
+        {
+          "text": "{熱|ねつ}‿が あります‿から、{薬|くすり}‿を {飲|の}みます。",
+          "meaning": {
+            "en": "I have a fever, so I'll take some medicine.",
+            "ja": "体がとても熱いです",
+            "ms": "Saya demam, jadi saya hendak makan ubat."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {休|やす}みたい‿です。",
+          "meaning": {
+            "en": "I want to take today off.",
+            "ja": "具合が悪いので、会社に言います",
+            "ms": "Saya mahu bercuti hari ini."
+          }
+        },
+        {
+          "text": "{大丈夫|だいじょうぶ}‿ですか。{病院|びょういん}‿へ {行|い}きました‿か。",
+          "meaning": {
+            "en": "Are you all right? Did you go to the hospital?",
+            "ja": "病気だった人を心配して聞きます",
+            "ms": "Anda okey? Sudah pergi ke hospital?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c09-f08",
+      "pattern": "___ましょうか。",
+      "sentences": [
+        {
+          "text": "{手伝|てつだ}いましょう‿か。",
+          "meaning": {
+            "en": "Shall I help you?",
+            "ja": "重い物を持っている人に言います",
+            "ms": "Boleh saya tolong?"
+          }
+        },
+        {
+          "text": "{駅|えき}‿まで いっしょに {行|い}きましょう‿か。",
+          "meaning": {
+            "en": "Shall I go to the station with you?",
+            "ja": "道がわからない人に言います",
+            "ms": "Boleh saya temankan ke stesen?"
+          }
+        },
+        {
+          "text": "{写真|しゃしん}‿を {撮|と}りましょう‿か。",
+          "meaning": {
+            "en": "Shall I take a photo for you?",
+            "ja": "旅行をしている人たちに言います",
+            "ms": "Boleh saya ambilkan gambar?"
+          }
+        },
+        {
+          "text": "ありがとうございます。でも、{大丈夫|だいじょうぶ}‿です。",
+          "meaning": {
+            "en": "Thank you, but I'm fine.",
+            "ja": "助けはいらないと、ていねいに答えます",
+            "ms": "Terima kasih, tetapi tak apa."
+          }
+        },
+        {
+          "text": "{来月|らいげつ}‿の {予定|よてい}‿を メール‿で {送|おく}りましょう‿か。",
+          "meaning": {
+            "en": "Shall I email you next month's plan?",
+            "ja": "同僚に知らせる方法をすすめます",
+            "ms": "Boleh saya e-melkan rancangan bulan depan?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Monday morning at the office",
+      "ja": "月曜日の朝、会社で",
+      "ms": "Pagi Isnin di pejabat"
+    },
+    "lines": [
+      {
+        "id": "ja-c09-s01",
+        "speaker": "{木村|きむら}",
+        "text": "ラジさん、おはようございます。{週末|しゅうまつ}‿は どう‿でしたか。",
+        "meaning": {
+          "en": "Good morning, Raj-san. How was your weekend?",
+          "ms": "Selamat pagi, Raj-san. Bagaimana hujung minggu anda?"
+        }
+      },
+      {
+        "id": "ja-c09-s02",
+        "speaker": "ラジ",
+        "text": "とても {楽|たの}しかった‿です。{家族|かぞく}‿と {海|うみ}‿へ {行|い}きました。",
+        "meaning": {
+          "en": "It was great fun. I went to the sea with my family.",
+          "ms": "Sangat seronok. Saya pergi ke pantai dengan keluarga."
+        },
+        "wrong": [
+          {
+            "text": "とても {楽|たの}しい‿です。{来週|らいしゅう} {海|うみ}‿へ {行|い}きました。",
+            "why": {
+              "en": "{来週|らいしゅう} is next week. For the past, {週末|しゅうまつ} or {先週|せんしゅう}.",
+              "ja": "「来週」はこれからです。前のことは「先週」です。",
+              "ms": "{来週|らいしゅう} ialah minggu depan. Untuk masa lalu, guna {先週|せんしゅう}."
+            }
+          },
+          {
+            "text": "とても {便利|べんり}‿です。シャツ‿を {買|か}いたい‿です。",
+            "why": {
+              "en": "Kimura-san asked how the weekend was.",
+              "ja": "週末の感想を聞かれました。",
+              "ms": "Kimura-san bertanya tentang hujung minggu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s03",
+        "speaker": "{木村|きむら}",
+        "text": "いい‿ですね。{天気|てんき}‿は どう‿でしたか。",
+        "meaning": {
+          "en": "How nice. What was the weather like?",
+          "ms": "Bagusnya. Bagaimana cuacanya?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。{天気|てんき}‿は だれ‿でしたか。",
+            "why": {
+              "en": "だれ is for people.",
+              "ja": "「だれ」は人に使います。",
+              "ms": "だれ untuk orang."
+            }
+          },
+          {
+            "text": "いい‿ですね。{天気|てんき}‿を {食|た}べました‿か。",
+            "why": {
+              "en": "{食|た}べます is for food.",
+              "ja": "「食べます」は食べ物に使います。",
+              "ms": "{食|た}べます untuk makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s04",
+        "speaker": "ラジ",
+        "text": "{土曜日|どようび}‿は {雨|あめ}‿でしたが、{日曜日|にちようび}‿は {晴|は}れ‿でした。{写真|しゃしん}‿を たくさん {撮|と}りました。",
+        "meaning": {
+          "en": "It rained on Saturday, but Sunday was sunny. I took a lot of photos.",
+          "ms": "Sabtu hujan, tetapi Ahad cerah. Saya ambil banyak gambar."
+        },
+        "wrong": [
+          {
+            "text": "{土曜日|どようび}‿は {雨|あめ}‿ですが、{日曜日|にちようび}‿は {晴|は}れ‿です。{写真|しゃしん}‿を {食|た}べました。",
+            "why": {
+              "en": "The weekend is over, so でした, and photos are {撮|と}ります.",
+              "ja": "週末は終わったので「でした」、写真は「撮ります」です。",
+              "ms": "Hujung minggu sudah berlalu, jadi でした, dan gambar menggunakan {撮|と}ります."
+            }
+          },
+          {
+            "text": "{土曜日|どようび}‿は {円|えん}‿でした。{日曜日|にちようび}‿は {階|かい}‿でした。",
+            "why": {
+              "en": "Those count money and floors. The question is about the weather.",
+              "ja": "お金と建物のことばです。天気を聞かれました。",
+              "ms": "Itu untuk wang dan tingkat. Soalannya tentang cuaca."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s05",
+        "speaker": "{木村|きむら}",
+        "text": "わたし‿も {海|うみ}‿へ {行|い}きたい‿です。",
+        "meaning": {
+          "en": "I want to go to the sea too.",
+          "ms": "Saya pun mahu pergi ke pantai."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿も {海|うみ}‿を {飲|の}みたい‿です。",
+            "why": {
+              "en": "That says you want to drink the sea.",
+              "ja": "「海を飲む」という意味になります。",
+              "ms": "Itu bermaksud anda mahu minum laut."
+            }
+          },
+          {
+            "text": "わたし‿は {先生|せんせい}‿でした。",
+            "why": {
+              "en": "That changes the subject to a job.",
+              "ja": "仕事の話に変わってしまいます。",
+              "ms": "Itu menukar topik kepada pekerjaan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s06",
+        "speaker": "ラジ",
+        "text": "{木村|きむら}さん‿は {週末|しゅうまつ} {何|なに}‿を しました‿か。",
+        "meaning": {
+          "en": "What did you do at the weekend, Kimura-san?",
+          "ms": "Kimura-san buat apa pada hujung minggu?"
+        },
+        "wrong": [
+          {
+            "text": "{木村|きむら}さん‿は {週末|しゅうまつ} {何歳|なんさい}‿でしたか。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age.",
+              "ja": "「何歳」は年齢を聞きます。",
+              "ms": "{何歳|なんさい} bertanya umur."
+            }
+          },
+          {
+            "text": "{木村|きむら}さん‿は いくら‿でしたか。",
+            "why": {
+              "en": "いくら asks for a price.",
+              "ja": "「いくら」は値段を聞きます。",
+              "ms": "いくら bertanya harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{頭|あたま}‿が {痛|いた}かった‿ですから、うち‿で {休|やす}みました。",
+        "meaning": {
+          "en": "I had a headache, so I rested at home.",
+          "ms": "Saya sakit kepala, jadi saya berehat di rumah."
+        },
+        "wrong": [
+          {
+            "text": "{頭|あたま}‿が おいしかった‿ですから、うち‿で {休|やす}みました。",
+            "why": {
+              "en": "おいしい is about food.",
+              "ja": "「おいしい」は食べ物に使います。",
+              "ms": "おいしい untuk makanan."
+            }
+          },
+          {
+            "text": "もう {食|た}べました。ありがとうございます。",
+            "why": {
+              "en": "He asked about the whole weekend, not a meal.",
+              "ja": "週末全部のことを聞かれました。食事ではありません。",
+              "ms": "Dia bertanya tentang hujung minggu, bukan makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s08",
+        "speaker": "ラジ",
+        "text": "{大丈夫|だいじょうぶ}‿ですか。{会議|かいぎ}‿の {部屋|へや}‿へ {行|い}きます‿ね。その {箱|はこ}、{手伝|てつだ}いましょう‿か。",
+        "meaning": {
+          "en": "Are you all right? You're going to the meeting room, aren't you? Shall I help with that box?",
+          "ms": "Anda okey? Anda hendak ke bilik mesyuarat, kan? Boleh saya tolong dengan kotak itu?"
+        },
+        "wrong": [
+          {
+            "text": "よかった‿ですね。その {箱|はこ}、{手伝|てつだ}って ください。",
+            "why": {
+              "en": "Kimura-san was unwell, and ください asks them to help you.",
+              "ja": "木村さんは具合が悪かったです。「ください」は頼む言い方です。",
+              "ms": "Kimura-san tidak sihat, dan ください meminta dia yang menolong."
+            }
+          },
+          {
+            "text": "おいしかった‿ですね。その {箱|はこ}‿は {食|た}べました‿か。",
+            "why": {
+              "en": "There's no food here.",
+              "ja": "食べ物の話ではありません。",
+              "ms": "Ini bukan tentang makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c09-s09",
+        "speaker": "{木村|きむら}",
+        "text": "ありがとうございます。お{願|ねが}いします。",
+        "meaning": {
+          "en": "Thank you. Yes, please.",
+          "ms": "Terima kasih. Ya, tolong."
+        },
+        "wrong": [
+          {
+            "text": "どういたしまして。さようなら。",
+            "why": {
+              "en": "どういたしまして answers thanks. Here you accept the help.",
+              "ja": "「どういたしまして」はお礼への答えです。ここでは手伝いを受けます。",
+              "ms": "どういたしまして membalas ucapan terima kasih. Di sini anda menerima bantuan."
+            }
+          },
+          {
+            "text": "はい、{去年|きょねん}‿です。",
+            "why": {
+              "en": "Raj-san offered help. That gives a year.",
+              "ja": "手伝いの話です。年ではありません。",
+              "ms": "Raj-san menawarkan bantuan. Itu menyatakan tahun."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c09-001",
+      "ja-c09-004",
+      "ja-c09-006",
+      "ja-c09-008",
+      "ja-c09-010",
+      "ja-c09-011",
+      "ja-c09-012",
+      "ja-c09-013",
+      "ja-c09-015",
+      "ja-c09-018",
+      "ja-c09-021",
+      "ja-c09-023",
+      "ja-c09-025",
+      "ja-c09-026",
+      "ja-c09-029",
+      "ja-c09-030",
+      "ja-c09-032",
+      "ja-c09-035",
+      "ja-c09-036",
+      "ja-c09-040",
+      "ja-c09-042",
+      "ja-c09-044",
+      "ja-c09-045",
+      "ja-c09-047",
+      "ja-c09-048"
+    ],
+    "patterns": [
+      "ja-c09-f01",
+      "ja-c09-f02",
+      "ja-c09-f03",
+      "ja-c09-f04",
+      "ja-c09-f05",
+      "ja-c09-f06"
+    ]
+  }
+}
