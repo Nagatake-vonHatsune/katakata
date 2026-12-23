@@ -112,7 +112,7 @@ fs.mkdirSync(OUT, { recursive: true });
   await page.goto(BASE);
   await page.waitForSelector('.today');
   await page.getByRole('button', { name: '表示言語を変える' }).first().click();
-  await page.getByRole('radio', { name: 'English' }).click();
+  await page.locator('.seg-lang').getByRole('radio', { name: 'English' }).click(); // the course switch on Home has an English too
   await page.waitForSelector('text=Today\'s practice');
   await shot('11-home-en');
   // ...and mid-session: the next question switches.
@@ -121,7 +121,7 @@ fs.mkdirSync(OUT, { recursive: true });
   if (await got.count()) await got.first().click();
   await page.waitForSelector('.step-body');
   await page.getByRole('button', { name: 'Change language' }).click();
-  await page.getByRole('radio', { name: 'Bahasa Melayu' }).click();
+  await page.locator('.seg-lang').getByRole('radio', { name: 'Bahasa Melayu' }).click();
   console.log('language switched mid-session:', await page.evaluate(() => document.documentElement.lang));
   await page.waitForTimeout(500); // let the IndexedDB write finish before reloading
   await page.goto(BASE);

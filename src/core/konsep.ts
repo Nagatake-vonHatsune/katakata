@@ -224,7 +224,7 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
   }
 }
 
-/** A rung's pointers a learner can open: the English course's screens show only while that course is open to them (teacher mode, for now). */
+/** A rung's pointers a learner can open: the English course's screens show only while that course is open to them. */
 export function openPointers(ptrs: string[], english = courseAvailable('en')): string[] {
   const out = english ? ptrs : ptrs.filter((x) => !x.startsWith('#/en/'));
   return out.length ? out : ['GAP'];

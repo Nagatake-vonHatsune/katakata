@@ -24,7 +24,7 @@ export interface CourseInfo {
 
 export const COURSES: CourseInfo[] = [
   { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, kana: true },
-  { id: 'en', label: 'English', flag: '🇬🇧', open: false, kana: false },
+  { id: 'en', label: 'English', flag: '🇬🇧', open: true, kana: false },
   { id: 'ja', label: '日本語', flag: '🇯🇵', open: false, kana: false, romaji: true },
 ];
 

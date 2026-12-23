@@ -95,7 +95,7 @@ const said = (loc) =>
     });
 
     await seed(page, 'en', STUDENT);
-    assert((await page.$$('.course-switch')).length === 0, 'teacher mode off: Home has no course switch');
+    assert((await page.$$('.course-switch [data-course="ja"]')).length === 0, 'teacher mode off: the course switch does not show the Japanese course');
     await page.goto(BASE + '#/ja');
     await page.waitForSelector('.course-turn-on');
     await clean(page, 'the closed course');
