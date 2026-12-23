@@ -302,10 +302,12 @@ describe('every Kata-Kata link resolves to a real screen', () => {
   it('links to chapters, ⚡ stages and drill pages that exist, and a route the router knows', () => {
     expect(links.size).toBeGreaterThan(40);
     for (const app of links) {
-      const [route, a, sub] = app.split('/');
+      // «en/sedia/1» is a screen of the English course: the router reads the course first, then the route inside it.
+      const english = app.startsWith('en/');
+      const [route, a, sub] = (english ? app.slice(3) : app).split('/');
       expect(kk.top.has(route), `route ${route} in src/main.ts`).toBe(true);
-      expect(resolvePointer('#/' + app, app.startsWith('kala/en/') ? 'en' : 'ms', kk, hs), app).toEqual([]);
-      if (route === 'sedia') {
+      expect(resolvePointer('#/' + app, english || app.startsWith('kala/en/') ? 'en' : 'ms', kk, hs), app).toEqual([]);
+      if (route === 'sedia' && !english) {
         expect(kk.chapters.has(Number(a)), `Kelas chapter ${a}`).toBe(true);
         if (sub === 'x') expect(kk.stretch.has(`x${String(a).padStart(2, '0')}`), `⚡ stage ${a}`).toBe(true);
       }
