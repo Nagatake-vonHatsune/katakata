@@ -46,6 +46,13 @@ describe('⚑ report', () => {
 });
 
 describe('⚑ outbox', () => {
+
+  it('an empty flush at start-up does not hold back later sends', async () => {
+    expect(await flushOutbox(form, async () => {})).toBe(0);
+    const posts: string[] = [];
+    expect(await sendReport(report, form, async (u) => void posts.push(u))).toBe('sent');
+    expect(posts).toEqual([form.action]);
+  });
   it('sends at once, keeps reports while offline and sends them later in order', async () => {
     expect(await sendReport(report, form, async () => {})).toBe('sent');
     const fail = async () => { throw new TypeError('offline'); };

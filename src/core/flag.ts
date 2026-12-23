@@ -119,25 +119,25 @@ let flushing: Promise<number> | null = null;
 export function flushOutbox(form: FormConfig | null = FORM, send: Post = post): Promise<number> {
   if (!validForm(form)) return Promise.resolve(0);
   if (flushing) return flushing;
-  flushing = (async () => {
+  const run = async () => {
     let sent = 0;
-    try {
-      for (;;) {
-        const list = readOutbox();
-        if (!list.length) break;
-        try {
-          await send(form.action, formBody(cleanReport(list[0]), form));
-        } catch {
-          break; // offline: try again later
-        }
-        writeOutbox(readOutbox().slice(1));
-        sent++;
+    for (;;) {
+      const list = readOutbox();
+      if (!list.length) break;
+      try {
+        await send(form.action, formBody(cleanReport(list[0]), form));
+      } catch {
+        break; // offline: try again later
       }
-    } finally {
-      flushing = null;
+      writeOutbox(readOutbox().slice(1));
+      sent++;
     }
     return sent;
-  })();
+  };
+  // Cleared once the run has settled (never inside it: a run with nothing to send ends before this line).
+  flushing = run().finally(() => {
+    flushing = null;
+  });
   return flushing;
 }
 
