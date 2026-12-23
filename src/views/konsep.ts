@@ -46,7 +46,7 @@ export function renderKonsep(root: HTMLElement, go: (r: string) => void, id?: st
           h(
             'button',
             { class: 'list-item konsep-item', type: 'button', 'data-concept': c.id, onclick: () => go(`konsep/${c.id}`) },
-            h('span', { class: 'li-title' }, h('span', { lang: ui === 'ja' ? 'ja' : 'en' }, c.name), c.draft ? h('span', { class: 'kala-chip konsep-draft' }, t('konsep.draft')) : null),
+            h('span', { class: 'li-title' }, h('span', { lang: ui }, c.name), c.draft ? h('span', { class: 'kala-chip konsep-draft' }, t('konsep.draft')) : null),
             h(
               'span',
               { class: 'muted small konsep-meta' },
