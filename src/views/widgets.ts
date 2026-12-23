@@ -11,6 +11,7 @@ import { state, update } from '../core/state';
 import { speak } from '../core/tts';
 import type { Card, ItemContext, LinkType, QuestionType } from '../core/types';
 import { button, h, sheet, toast } from '../core/ui';
+import { openFlag } from './flag';
 
 const KANA_SHOWS = 3;
 
@@ -212,44 +213,9 @@ export async function askTeacher(ctx: ItemContext): Promise<boolean> {
   return saved === true;
 }
 
-/** ⚑ content feedback: report an error or suggest a better example. */
+/** ⚑ content feedback on the item in hand: the ⚑ sheet, which sends it to the teacher's sheet (views/flag.ts). */
 export async function reportContent(ctx: ItemContext): Promise<void> {
-  let kind: 'error' | 'better_example' = 'error';
-  const ta = h('textarea', { class: 'input', rows: 3, placeholder: t('report.text_ph'), maxlength: 1000 }) as HTMLTextAreaElement;
-  const seg = h(
-    'div',
-    { class: 'seg' },
-    (['error', 'better_example'] as const).map((k) => {
-      const b = h('button', { class: 'seg-btn' + (k === kind ? ' on' : ''), type: 'button' }, t(k === 'error' ? 'report.error' : 'report.example'));
-      b.addEventListener('click', () => {
-        kind = k;
-        seg.querySelectorAll('.seg-btn').forEach((x) => x.classList.toggle('on', x === b));
-      });
-      return b;
-    }),
-  );
-  const ok = await sheet((close) => [
-    h('h3', null, t('report.title')),
-    ctx.text ? h('p', { class: 'about' }, h('b', { lang: course }, ctx.text)) : null,
-    seg,
-    ta,
-    h(
-      'div',
-      { class: 'row' },
-      button(t('common.cancel'), () => close(false), 'btn btn-ghost'),
-      button(
-        t('common.save'),
-        () => {
-          const text = ta.value.trim();
-          if (!text) return ta.focus();
-          update((s) => s.reports.push({ id: uid('r'), createdAt: new Date().toISOString(), kind, text, context: ctx }));
-          close(true);
-        },
-        'btn btn-primary',
-      ),
-    ),
-  ]);
-  if (ok) toast(t('report.saved'));
+  await openFlag({ item: ctx });
 }
 
 /** やり方 card: one sentence plus a worked example. */
