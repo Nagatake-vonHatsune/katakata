@@ -2,10 +2,11 @@
 // content/<lang>/latihan/cNN.json (format content/schema/latihan.schema.json) holds one pack for a chapter, two to four steps, each
 // with a card (pattern, notes, the usual slips with why) and a bank of sentences. The questions, rounds and screens are the ones
 // of Jangan Silap! (silap.ts, src/views/silap.ts), so a drill here gets reading, listening, gaps, building and fixing for free, and
-// a new course needs content only. tools/course-check.mjs holds every sentence to its chapter's words. Practice only: no record.
+// a new course needs content only. tools/course-check.mjs holds every sentence to its chapter's words. A step is a concept of concept
+// review («latihan:en:c03a», review.ts): a miss comes back on «Practise again». Nothing else is recorded.
 // Route #/<lang>/latihan[/cNN[/<step>]].
 import { course, type Course } from './course';
-import { join, type Meaning, type SilapDir, type SilapItem, type SilapStep } from './silap';
+import { itemId, join, type Meaning, type SilapDir, type SilapItem, type SilapStep } from './silap';
 
 /** A text in the three support languages. In the course's own language it is a cue (the situation), never the sentence. */
 export interface LText { en: string; ja: string; ms: string }
@@ -112,4 +113,14 @@ export const drillStep = (p: LPack, id: string): SilapStep | undefined => drillS
 export function drillSource(step: SilapStep): { pack: LPack; step: LStep } {
   const pack = ALL.find((p) => `${p.lang}-${p.id}` === step.pack)!;
   return { pack, step: pack.steps.find((s) => s.id === step.id)! };
+}
+
+/** The mistake log's name for an item: «latihan:en:c03a:<sentence>». Its first three parts are the concept (review.ts). */
+export const drillItem = (step: SilapStep, it: SilapItem): string => `latihan:${step.pack.replace('-', ':')}${step.id}:${itemId(it)}`;
+/** The drill step behind a concept («latihan:en:c03a»), or null for any other concept. */
+export function conceptDrill(concept: string): { pack: LPack; step: LStep } | null {
+  const m = /^latihan:(\w+):(c\d\d)(\w+)/.exec(concept);
+  const pack = m && ALL.find((p) => p.lang === m[1] && p.id === m[2]);
+  const step = pack ? pack.steps.find((s) => s.id === m[3]) : undefined;
+  return pack && step ? { pack, step } : null;
 }

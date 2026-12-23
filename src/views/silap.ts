@@ -2,7 +2,7 @@
 // a screen per step (its card: the pattern, an example, notes and the common slips, then Play and a link to more practice), a
 // five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
 // Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). Practice only: nothing is written.
-import { followUp } from '../core/review';
+import { followUp, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { currentChapter } from '../core/progress';
@@ -32,6 +32,9 @@ export interface SilapTrainer {
   about: (step: SilapStep) => string;
   note: (step: SilapStep, n: number) => string;
   slip: (step: SilapStep, note: string, w: string) => string;
+  /** The mistake log's name for an item, where the trainer takes part in concept review; and one answer (said: what was chosen or built). */
+  itemOf?: (step: SilapStep, it: SilapItem) => string;
+  answered?: (step: SilapStep, it: SilapItem, ok: boolean, said: string) => void;
 }
 const SILAP: SilapTrainer = {
   lang: 'ms',
@@ -156,7 +159,10 @@ export function renderStep(root: HTMLElement, go: (r: string) => void, step: Sil
 
 function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, tr: SilapTrainer): void {
   const make = () => silapRound(step);
-  const qs = freshRound(`${tr.key}:${step.pack}:${step.id}`, make, (q) => itemId(q.item));
+  const key = `${tr.key}:${step.pack}:${step.id}`;
+  const idOf = (q: SilapQuestion) => itemId(q.item);
+  // With concept review, a round steers away from the sentences that were missed.
+  const qs = tr.itemOf ? reviewRound(key, make, idOf, (q) => tr.itemOf!(step, q.item)) : freshRound(key, make, idOf);
   let i = 0;
   let right = 0;
   const next = () => {
@@ -165,10 +171,11 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
     const q = qs[i];
     const it = q.item;
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
-    const finish = (ok: boolean, chosen?: SilapOption) => {
+    const finish = (ok: boolean, chosen?: SilapOption, built?: string) => {
+      tr.answered?.(step, it, ok, built ?? (q.dir === 'gap' ? fillGap(it, chosen!.w!) : chosen!.ms ?? meaningOf(chosen!.meaning!)));
       if (ok) right++;
-      // A miss brings a different question on the same idea a few questions later (concept review, practice only: nothing saved).
-      else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key: `${tr.key}:${step.pack}:${step.id}` });
+      // A miss brings a different question on the same idea a few questions later (Jangan Silap! saves nothing; a course drill notes the miss above).
+      else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key });
       const notes: Array<{ w: string; note: string; shown: string }> = [];
       if (q.dir === 'fix') for (const o of q.options) if (o.note) notes.push({ w: o.w!, note: o.note, shown: o.ms! });
       if (q.dir === 'gap' && chosen?.note) notes.push({ w: chosen.w!, note: chosen.note, shown: fillGap(it, chosen.w!) });
@@ -249,7 +256,7 @@ function options(q: SilapQuestion, finish: (ok: boolean, chosen?: SilapOption) =
 }
 
 /** Build the sentence from tiles: tap a tile to place it, tap a placed tile to take it back. */
-function builder(q: SilapQuestion, finish: (ok: boolean) => void, tr: SilapTrainer): HTMLElement {
+function builder(q: SilapQuestion, finish: (ok: boolean, chosen: undefined, built: string) => void, tr: SilapTrainer): HTMLElement {
   const bank = q.tiles!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
@@ -266,7 +273,7 @@ function builder(q: SilapQuestion, finish: (ok: boolean) => void, tr: SilapTrain
     check.disabled = true;
     const ok = buildMatches(q, built.map((b) => b.w));
     answer.classList.add(ok ? 'nm-built-ok' : 'nm-built-no');
-    finish(ok);
+    finish(ok, undefined, built.map((b) => b.w).join(' '));
   }, 'btn btn-primary btn-wide nm-check');
   return h('div', { class: 'stack nm-builder', 'data-answer': q.accept![0] }, answer, bankRow, h('div', { class: 'row' }, button(t('nm.clear'), () => !done && (bank.push(...built.splice(0)), draw()), 'btn btn-ghost'), check));
 }

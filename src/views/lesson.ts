@@ -230,6 +230,12 @@ function lessonScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
   draw();
 }
 
+/** True while a class lesson is under way in this tab: its practice screens are the class's, so they write nothing. */
+export function lessonOpen(): boolean {
+  const place = loadPlace();
+  return teacher.on && !!place && !!lessonPlan(place.chapter);
+}
+
 /** The floating chip on a practice-only screen opened from a lesson: one tap back to the lesson. */
 export function lessonChip(go: (r: string) => void): void {
   document.getElementById('lesson-chip')?.remove();

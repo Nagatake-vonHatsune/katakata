@@ -13,6 +13,9 @@ import { PARTS as NOMBOR_PARTS, round as nomborRound } from './nombor';
 import { SAMBUNG_PARTS, round as sambungRound, sambungItem } from './sambung';
 import { L2_PARTS as SAMBUNG_L2, l2Open as sambungL2Open, round2 as sambungRound2, sambungItem2 } from './sambung2';
 import { SIFAT_PARTS, round as sifatRound, round2 as sifatRound2, sifatItem, l2Open as sifatL2Open, type SifatLevel, type SifatLevel2 } from './sifat';
+import { drillItem, drillPacks, drillSteps } from './latihan';
+import { fillGap, silapPool, silapQuestion, type SilapItem, type SilapStep } from './silap';
+import type { Course } from './course';
 import type { MistakeGame } from './types';
 
 export type Rng = () => number;
@@ -40,11 +43,13 @@ export interface UjianQuestion {
   item: string;
   concept: string;
   game: MistakeGame;
-  /** meaning: «choose the Malay that says this»; reply: «choose the best reply». */
-  kind: 'meaning' | 'reply';
+  /** meaning: «choose the Malay that says this»; reply: «choose the best reply»; gap: «choose the word that fits» (a course drill). */
+  kind: 'meaning' | 'reply' | 'gap';
   /** meaning: the English and Japanese (or, for Nombor & Masa, the number or time as figures); reply: the Malay question. */
-  prompt: { ms?: string; en?: string; ja?: string; figure?: string };
+  prompt: { ms?: string; en?: string; ja?: string; my?: string; figure?: string; ctx?: { en: string; ja: string; my?: string }; ask?: string; gap?: [string, string] };
   options: string[];
+  /** gap: each option in its sentence, for the mistake log and the review. */
+  whole?: string[];
   answer: number;
   /** The right answer and its meaning, for the review. */
   right: string;
@@ -119,6 +124,39 @@ export function ujianSources(lv: UjianLevels): UjianSource[] {
   if (lv.sifat2) for (const p of SIFAT_PARTS.filter((x) => sifatL2Open(x, lv.sifat2!))) out.push({ concept: `sifat:ms2:${p}`, make: (r) => keep(sifatRound2(p, r, 8, lv.sifat2!).map((q) => toUjian(q, sifatItem(q), 'sifat', r))) });
   for (const p of NOMBOR_PARTS) out.push({ concept: `nombor:${p}`, make: (r) => keep(nomborRound(p, r, 'n999').map((q) => toUjian(q as unknown as TrainerQ, nomborItem(q), 'nombor', r, shownLabel(q.shown)))) });
   return out;
+}
+
+/** A course drill's item in test form: a gap to fill, or the right sentence among its slips; both with the meaning. */
+export function drillUjian(step: SilapStep, it: SilapItem, rng: Rng): UjianQuestion | null {
+  // A gap takes up to three of its wrong words («no word» cannot stand as an option on its own, so it is left out).
+  const wrong = [...new Set(it.gap.wrong.map((w) => w.w))].filter((w) => w && w !== it.gap.answer);
+  const gap = !!it.gap.answer && wrong.length > 0 && rng() < 0.5;
+  const words = gap ? shuffle([it.gap.answer, ...shuffle(wrong, rng).slice(0, 3)], rng) : [];
+  const q = gap ? null : silapQuestion(step, 'fix', rng, it);
+  const up = (w: string) => (it.gap.pre ? w : w[0].toUpperCase() + w.slice(1));
+  const options = q ? q.options.map((o) => o.ms!) : words.map(up);
+  if (options.length < 2 || new Set(options).size !== options.length) return null;
+  const item = drillItem(step, it);
+  return {
+    item,
+    concept: conceptOf(item),
+    game: 'latihan',
+    kind: gap ? 'gap' : 'meaning',
+    prompt: { en: it.en, ja: it.ja, my: it.my, ctx: it.ctx, ask: it.ask, ...(gap ? { gap: [it.gap.pre, it.gap.post] as [string, string] } : {}) },
+    options,
+    ...(gap ? { whole: words.map((w) => fillGap(it, w)) } : {}),
+    answer: q ? q.answer : words.indexOf(it.gap.answer),
+    right: it.ms,
+    meaning: { en: it.en, ja: it.ja },
+  };
+}
+
+/** The sources of another course: one per drill step of the chapters opened so far. */
+export function courseSources(c: Course, chapter: number): UjianSource[] {
+  return drillPacks(c)
+    .filter((p) => p.chapter <= chapter)
+    .flatMap(drillSteps)
+    .map((step) => ({ concept: conceptOf(drillItem(step, silapPool(step)[0])), make: (r: Rng) => keep(shuffle(silapPool(step), r).map((it) => drillUjian(step, it, r))) }));
 }
 
 /**

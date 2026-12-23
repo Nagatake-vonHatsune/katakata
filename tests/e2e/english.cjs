@@ -97,7 +97,7 @@ async function fits(page, what) {
       await hashIs(page, '#/en');
       await page.waitForSelector('.course-switch [data-course="en"].on');
       const tiles = await page.$$eval('.modes .mode', (x) => x.length);
-      assert(tiles <= 10, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
+      assert(tiles <= 11, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
       await fits(page, `${lang} Home`);
       await page.locator('.home-head').scrollIntoViewIfNeeded();
       await shot(page, `home-${lang}`);
@@ -227,7 +227,8 @@ async function fits(page, what) {
     }
     await seed(page, 'ms', TEACHER);
 
-    // The drills: a pack for every chapter, every step played once on right answers (one wrong answer shows why), and nothing saved.
+    // The drills: a pack for every chapter, every step played once on right answers (one wrong answer shows why), and only that miss is saved, for
+    // «Practise again».
     await seed(page, 'ja', TEACHER);
     await page.goto(BASE + '#/en');
     await page.waitForSelector('.course-switch [data-course="en"].on');
@@ -277,7 +278,47 @@ async function fits(page, what) {
       console.log(`ok: drill ${n}: ${d.steps.length} steps played`);
     }
     await page.waitForTimeout(500);
-    assert(JSON.stringify(await readState(page)) === beforeDrills, 'the drills save nothing');
+    const afterDrills = await readState(page);
+    const missed = afterDrills.review && afterDrills.review['latihan:en:c01a'];
+    assert(missed && missed.misses === 1 && Object.keys(afterDrills.review).length === 1, 'the one miss is waiting on «Practise again»');
+    assert(afterDrills.mistakes.log.filter((m) => m.game === 'latihan').length === 1, 'and it is in the mistake log once');
+    const rest = (s) => JSON.stringify({ ...s, review: undefined, mistakes: undefined });
+    assert(rest(afterDrills) === rest(JSON.parse(beforeDrills)), 'the drills save nothing else');
+
+    // The timed test: English sentences from the drills, scored by idea; a miss joins «Practise again», which leads to its drill.
+    await page.goto(BASE + '#/en');
+    await page.locator('.modes .mode', { hasText: '模擬テスト' }).click();
+    await page.waitForSelector('.ujian-size');
+    await hashIs(page, '#/en/ujian');
+    assert((await page.locator('.ujian-scope').innerText()).includes('第9課'), 'the test says it draws on chapters 1 to 9');
+    await page.locator('.ujian-size').first().click();
+    const testKinds = new Set();
+    let wrongIdea = '';
+    for (let i = 0; i < 20; i++) {
+      await page.waitForFunction((k) => (document.querySelector('.ujian-run') || document.body).innerText.includes(`${k} / 20`), i + 1);
+      const kind = await page.locator('.ujian-run').getAttribute('data-kind');
+      if (!testKinds.has(kind)) {
+        testKinds.add(kind);
+        await shot(page, `test-${kind}-ja`);
+      }
+      await fits(page, `test question ${i + 1}`);
+      assert((await page.locator('.ujian-opt[lang="en"]').count()) >= 2, `test question ${i + 1} offers English`);
+      if (i === 0) wrongIdea = await page.locator('.ujian-run').getAttribute('data-concept');
+      await page.locator(`.ujian-opt[data-right="${i !== 0}"]`).first().click();
+    }
+    await page.waitForSelector('.ujian-results');
+    assert((await page.locator('.ujian-score').innerText()).includes('19'), 'the test scores 19 of 20');
+    assert((await page.locator('.ujian-by-row').first().getAttribute('data-concept')) === wrongIdea, 'the weak idea comes first');
+    await fits(page, 'the test results');
+    await shot(page, 'test-results-ja');
+    await page.click('.ujian-semak');
+    await page.locator(`.semak-item[data-concept="${wrongIdea}"] .semak-go`).click();
+    const [, , idea] = wrongIdea.split(':');
+    await hashIs(page, `#/en/latihan/${idea.slice(0, 3)}/${idea.slice(3)}`);
+    // The Malay course does not list the English ideas.
+    await page.goto(BASE + '#/ms');
+    await page.waitForSelector('.course-switch [data-course="ms"].on');
+    assert((await page.locator('.semak-cta').count()) === 0, 'Malay Home has no idea to practise again');
     await page.goto(BASE + '#/en/sedia/3');
     await page.click('.latihan-btn');
     await hashIs(page, '#/en/latihan/c03');
