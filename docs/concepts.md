@@ -15,7 +15,7 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [time-dates](#time-dates) | 23 / 0 | 5 / 1 |
 | [numbers-quantity](#numbers-quantity) | 12 / 3 | 3 / 2 |
 | [comparison](#comparison) | 14 / 2 | 2 / 3 |
-| [place-direction](#place-direction) | 12 / 1 | 4 / 2 |
+| [place-direction](#place-direction) | 14 / 1 | 4 / 2 |
 | [describing](#describing) | 26 / 1 | 4 / 2 |
 | [questions](#questions) | 19 / 1 | 6 / 2 |
 | [requests-politeness](#requests-politeness) | 20 / 0 | 12 / 1 |
@@ -25,8 +25,8 @@ Seventeen concepts, each with a ladder from A1 to C1 in Malay and English: what 
 | [mishaps-apology](#mishaps-apology) | 8 / 1 | 5 / 1 |
 | [invitations](#invitations) | 7 / 2 | 5 / 2 |
 | [register](#register) | 10 / 2 | 3 / 2 |
-| [greetings-self](#greetings-self) | 6 / 2 | 3 / 3 |
-| [ms-affixes](#ms-affixes) | 23 / 0 | n/a |
+| [greetings-self](#greetings-self) | 7 / 2 | 3 / 3 |
+| [ms-affixes](#ms-affixes) | 25 / 0 | n/a |
 
 ## tense-aspect
 
@@ -107,10 +107,11 @@ Place and direction · 場所と方向 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `#/silap/ms/di` `g:c02-g08` `g:c07-g02..g06` `f:c07-f01..f05` `x07` | `f:c12-f06` `f:c16-f01` `ep:daily-life/ask_directions` `fw:location_landmark_time` `ep:home-condo/visitor_parking` | `lf:precise_landmark` | `lf:precise_landmark@3` | **GAP** |
+| ms | `#/silap/ms/di` `g:c02-g08` `g:c07-g02..g06` `f:c07-f01..f05` `x07` | `f:c12-f06` `f:c16-f01` `ep:daily-life/ask_directions` `fw:location_landmark_time` `ep:home-condo/visitor_parking` | `lf:precise_landmark` `#/lanjut/majmuk/bandar` `#/lanjut/majmuk/rumah` | `lf:precise_landmark@3` | **GAP** |
 | en † | **GAP** | `ep:daily-life/ask_directions` | `focus:prepositions/place@2` `lesson:prepositions-lesson` | `lesson:prepositions-lesson@3` | **GAP** |
 
 - ms A2: ep:daily-life/ask_directions (ch14, fw:location_landmark_time); ep:home-condo/visitor_parking (ch14)
+- ms B1: Lanjutan Kata Majmuk (ch17): compound names of places in town and rooms at home (balai polis, lampu isyarat, kaki lima, bilik tidur), added on 23 Dec 2026 (Sam left the call to Claude)
 - ms B2: same
 - en A2: band 1
 
@@ -245,11 +246,12 @@ Greetings and introducing yourself · あいさつと自己紹介 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c01-g02..g06` `g:c02-g02..g14` `x01` `x02` | `g:c10-g06` | `ep:office/new_joiner` | **GAP** | **GAP** |
+| ms | `g:c01-g02..g06` `g:c02-g02..g14` `x01` `x02` | `g:c10-g06` | `ep:office/new_joiner` `#/lanjut/majmuk/orang` | **GAP** | **GAP** |
 | en † | **GAP** | `ep:tutorial/how_to_play` `ep:office/new_joiner` | `talk:intro-company@2` | **GAP** | **GAP** |
 
 - ms A1: ch1, ch2
 - ms A2: g:c10-g06 (berasal, bekerja, bernama)
+- ms B1: Lanjutan Kata Majmuk (ch17): compound words for family and the people around you (ibu bapa, suami isteri, rakan sekerja), added on 23 Dec 2026 (Sam left the call to Claude)
 - en A2: band 1
 
 ## ms-affixes
@@ -258,10 +260,10 @@ Malay affixes (ber-, meN-, di-, -kan, -i, ter-) · マレー語の接辞 (draft)
 
 | | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|
-| ms | `g:c09-g02` `g:c08-g03` `g:c02-g10` `g:c02-g11` | `g:c10-g02` `g:c11-g02` `g:c12-g02` `g:c12-g04` `g:c16-g02` | `#/lanjut/imbuhan/ber` `#/lanjut/imbuhan/meN` `#/lanjut/imbuhan/di` `#/lanjut/imbuhan/ter` `#/lanjut/imbuhan/kan` `#/lanjut/imbuhan/i` `#/lanjut/imbuhan/peN` `#/lanjut/imbuhan/an` `#/lanjut/imbuhan/keAn` `#/lanjut/imbuhan/peNan` `#/lanjut/imbuhan/perAn` `#/lanjut/imbuhan/akar` | `lf:affixed_verbs@3` | `lf:affixed_verbs@4` |
+| ms | `g:c09-g02` `g:c08-g03` `g:c02-g10` `g:c02-g11` | `g:c10-g02` `g:c11-g02` `g:c12-g02` `g:c12-g04` `g:c16-g02` | `#/lanjut/imbuhan/ber` `#/lanjut/imbuhan/meN` `#/lanjut/imbuhan/di` `#/lanjut/imbuhan/ter` `#/lanjut/imbuhan/kan` `#/lanjut/imbuhan/i` `#/lanjut/imbuhan/peN` `#/lanjut/imbuhan/an` `#/lanjut/imbuhan/keAn` `#/lanjut/imbuhan/peNan` `#/lanjut/imbuhan/perAn` `#/lanjut/imbuhan/akar` `#/lanjut/majmuk/eja` `#/lanjut/majmuk/rapat` | `lf:affixed_verbs@3` | `lf:affixed_verbs@4` |
 
 - ms A1: di- (g:c09-g02); se- counters (g:c08-g03); pe-/-an nouns (g:c02-g10, g:c02-g11)
 - ms A2: ch10 ber-, ch11 meN-, ch12 -kan/-i, ch16 ter-
-- ms B1: Lanjutan Imbuhan (ch17, after Level 2): one trainer per main affix, added with Sam's OK on 12 Dec 2026. B2 to C1: HS ms bands 3 to 4 (lf:affixed_verbs, 359 uses); band 2 has no affixed verbs
+- ms B1: Lanjutan Imbuhan (ch17, after Level 2): one trainer per main affix, added with Sam's OK on 12 Dec 2026. B2 to C1: HS ms bands 3 to 4 (lf:affixed_verbs, 359 uses); band 2 has no affixed verbs; Lanjutan Kata Majmuk (ch17): affixes and doubling on compound words (mengambil alih, pengambilalihan, kapal-kapal terbang) and compounds written as one word (kerjasama, tandatangan), added on 23 Dec 2026 (Sam left the call to Claude)
 - ms B2: HS ms bands 3 to 4
 - ms C1: HS ms bands 3 to 4

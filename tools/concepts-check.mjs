@@ -41,7 +41,7 @@ export function loadKataKata(packs, root = ROOT) {
   // Routes: the cases of the router in src/main.ts; `nombor` also takes one of its parts, `sedia/N` a chapter with a Kelas pack,
   // `kala/ms` (Sudah & Selalu, Malay only) optionally one of its parts (src/core/kala.ts), `banding/ms` (Lebih & Paling,
   // Malay only) optionally one of its parts (src/core/banding.ts), `sambung/ms` (Sebab & Kalau, Malay only) optionally one
-  // of its parts (src/core/sambung.ts), `sifat/ms` (Warna & Saiz, Malay only) optionally one of its parts (src/core/sifat.ts), `silap/ms` (Jangan Silap!, Malay only) optionally one of its packs (src/core/silap.ts), and `lanjut/simpulan` or `lanjut/imbuhan` (Lanjutan, Malay only) optionally one of its sets or parts (src/core/simpulan.ts, src/core/imbuhan.ts).
+  // of its parts (src/core/sambung.ts), `sifat/ms` (Warna & Saiz, Malay only) optionally one of its parts (src/core/sifat.ts), `silap/ms` (Jangan Silap!, Malay only) optionally one of its packs (src/core/silap.ts), and `lanjut/simpulan`, `lanjut/imbuhan` or `lanjut/majmuk` (Lanjutan, Malay only) optionally one of its sets or parts (src/core/simpulan.ts, src/core/imbuhan.ts, src/core/majmuk.ts).
   const main = readFileSync(join(root, 'src', 'main.ts'), 'utf8');
   const top = new Set([...main.matchAll(/case '([a-z][a-z0-9]*)':/g)].map((m) => m[1]));
   const partsSrc = readFileSync(join(root, 'src', 'core', 'nombor.ts'), 'utf8').match(/export const PARTS: PartId\[\] = \[([^\]]*)\]/);
@@ -66,6 +66,9 @@ export function loadKataKata(packs, root = ROOT) {
   const simpulanSets = new Set(simpSrc ? [...simpSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const imbSrc = readFileSync(join(root, 'src', 'core', 'imbuhan.ts'), 'utf8').match(/export const IMB_PARTS: ImbPart\[\] = \[([^\]]*)\]/);
   const imbuhanParts = new Set(imbSrc ? [...imbSrc[1].matchAll(/'([A-Za-z]+)'/g)].map((m) => m[1]) : []);
+  // Kata Majmuk (lanjut/majmuk/<set>): MAJMUK_SETS of src/core/majmuk.ts.
+  const majSrc = readFileSync(join(root, 'src', 'core', 'majmuk.ts'), 'utf8').match(/export const MAJMUK_SETS: MajmukSet\[\] = \[([^\]]*)\]/);
+  const majmukSets = new Set(majSrc ? [...majSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   // Tahap 3 (tahap3/<unit>[/<part>]): the unit numbers of content/tahap3/b*.json.
   const t3Dir = join(root, 'content', 'tahap3');
   const tahap3Units = new Set(readdirSync(t3Dir).filter((n) => /^b\d\d\.json$/.test(n)).map((n) => String(readJson(join(t3Dir, n)).unit)));
@@ -79,7 +82,7 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaL2Parts = l2Of('kala.ts');
   const sambungL2Parts = l2Of('sambung2.ts');
   const bandingL2Parts = l2Of('banding2.ts');
-  return { frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, tahap3Units, chapters };
+  return { frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */
