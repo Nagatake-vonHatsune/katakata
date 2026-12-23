@@ -8,6 +8,7 @@
 import { activities, type ClassActivity, type ClassSource } from './classroom';
 import { content } from './content';
 import { course } from './course';
+import { drillPack, drillSteps } from './latihan';
 import type { KalaPart } from './kala';
 import type { BandingPart2 } from './banding2';
 import type { BandingPart } from './banding';
@@ -86,6 +87,20 @@ export const DRILLS: Record<number, LessonStep[]> = {
   18: [...trainer(kala('sudah', 2), 'kala', false), ...trainer(sambung('sebab', 2), 'sambung', false), ...trainer(banding('ter', 2), 'banding', false)],
 };
 
+/**
+ * Another course's grammar, drill and stretch stages, from its drill pack of the chapter (src/core/latihan.ts): the grammar stage
+ * reads the first step's card together, the drill stage plays every step but the last, and the last step is the stretch.
+ */
+export function courseDrillSteps(n: number): { grammar: LessonStep[]; drill: LessonStep[]; stretch: LessonStep[] } {
+  const pack = course === 'ms' ? undefined : drillPack(n);
+  const steps: LessonStep[] = pack ? drillSteps(pack).map((s) => ({ kind: 'route', route: `latihan/${pack.id}/${s.id}`, label: 'latihan' })) : [];
+  return {
+    grammar: steps.slice(0, 1).map((s) => ({ ...s, label: 'card' }) as LessonStep),
+    drill: steps.slice(0, -1),
+    stretch: steps.slice(-1),
+  };
+}
+
 /** How many slides a class step would have (0 = nothing to show). */
 export function stepCount(step: LessonStep): number {
   if (step.kind === 'route') return 1;
@@ -99,18 +114,19 @@ const cls = (n: number, activity: ClassActivity, limit?: number): LessonStep => 
 /** The lesson for chapter `n` (1 to 18), or null for a chapter Kata-Kata does not have. */
 export function lessonPlan(n: number): Lesson | null {
   if (!content.chapters.some((c) => c.chapter === n)) return null;
+  const own = courseDrillSteps(n);
   const steps: Record<StageId, LessonStep[]> = {
     // Warm-up: a quick Laju! on the chapter before; chapter 1 starts with its own picture board, or its words.
     warmup: n > 1 ? live([cls(n - 1, 'laju', WARMUP_SLIDES)]) : live([cls(1, 'cari', STRETCH_CARI)]).slice(0, 1),
     bacaan: [{ kind: 'route', route: `bacaan/${n}`, label: 'bacaan' }],
     words: live([cls(n, 'words')]),
     // The Guru grammar section (the review chapter has none: its Guru page leads to the Stage 2 review).
-    // The English course has no teacher pages yet, so its lesson has no grammar stage.
-    grammar: course === 'ms' ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : [],
+    // The English course has no teacher pages yet: its grammar stage is the card of the chapter's first drill.
+    grammar: course === 'ms' ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : own.grammar,
     frames: live([cls(n, 'frames')]),
-    drill: live(course === 'ms' ? DRILLS[n] ?? [] : []),
+    drill: live(course === 'ms' ? DRILLS[n] ?? [] : own.drill),
     dialogue: live([cls(n, 'dialogue')]),
-    stretch: live([cls(n, 'xframes', STRETCH_FRAMES), cls(n, 'cari', STRETCH_CARI)]),
+    stretch: live([cls(n, 'xframes', STRETCH_FRAMES), cls(n, 'cari', STRETCH_CARI), ...own.stretch]),
     check: live([cls(n, 'check')]),
   };
   if (!steps.warmup.length) steps.warmup = live([cls(n, 'words', 8)]);

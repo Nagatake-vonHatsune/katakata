@@ -12,6 +12,7 @@
 import { seeded, build as buildPassage, passageFor, type ShownPassage } from './bacaan';
 import { buildSlides, type Slide } from './classroom';
 import { imbRound, type ImbPart, type ImbQuestion } from './imbuhan';
+import { drillPack, drillStep } from './latihan';
 import type { Lesson, LessonStep, StageId } from './lesson';
 import { silapRound, silapStep, type SilapQuestion, type SilapStep } from './silap';
 
@@ -63,6 +64,8 @@ export type BookletBlock =
   | { kind: 'bacaan'; passage: ShownPassage }
   | { kind: 'guru'; chapter: number }
   | { kind: 'silap'; step: SilapStep; questions: SilapQuestion[] }
+  /** A course drill's card (pattern, notes, usual slips): the grammar stage of a course with no teacher pages. */
+  | { kind: 'card'; step: SilapStep }
   | { kind: 'imbuhan'; part: ImbPart; questions: ImbQuestion[] };
 
 export interface BookletSection {
@@ -93,6 +96,12 @@ function blocksFor(step: LessonStep, chapter: number, rng: () => number): Bookle
   if (route === 'silap') {
     const st = silapStep(b, c);
     return st ? [{ kind: 'silap', step: st, questions: silapRound(st, rng) }] : [];
+  }
+  if (route === 'latihan') {
+    const pack = drillPack(a);
+    const st = pack && drillStep(pack, b);
+    if (!st) return [];
+    return step.label === 'card' ? [{ kind: 'card', step: st }] : [{ kind: 'silap', step: st, questions: silapRound(st, rng) }];
   }
   if (route === 'lanjut' && a === 'imbuhan') return [{ kind: 'imbuhan', part: b as ImbPart, questions: imbRound(b as ImbPart, rng) }];
   return [];

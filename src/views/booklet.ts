@@ -17,21 +17,22 @@ import type { Shown } from '../core/nombor';
 import { loadChapter } from '../core/guru';
 import type { SambungShown } from '../core/sambung';
 import type { SifatShown } from '../core/sifat';
-import { SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId, type SilapQuestion } from '../core/silap';
+import { exampleItem, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId, type SilapQuestion, type SilapStep } from '../core/silap';
 import { h } from '../core/ui';
 import { promptKey as bandingPrompt } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
 import { blankLines, grammarForPaper } from './guru';
 import { shownPicture as kalaPicture } from './kala-charts';
 import { imbOptionText, imbPrompt } from './lanjut-imbuhan';
+import { trainer as drillTrainer } from './latihan';
 import { promptFor, shownEl } from './nombor';
 import { promptKey as sambungPrompt } from './sambung';
 import { shownPicture as sambungPicture } from './sambung-charts';
 import { promptKey as sifatPrompt } from './sifat';
 import { sifatPicture } from './sifat-pictures';
 
-type Meaning = { en: string; ja: string };
-const two = (m: Meaning | undefined): string => (m ? (getLang() === 'ja' ? m.ja || m.en : m.en) : '');
+type Meaning = { en: string; ja: string; my?: string };
+const two = (m: Meaning | undefined): string => (m ? (getLang() === 'ja' ? m.ja || m.en : (getLang() === 'ms' && m.my) || m.en) : '');
 const ms = (s: string, cls = 'bk-ms') => h('span', { lang: course, class: cls }, s);
 
 /** One numbered answer of the key. */
@@ -307,7 +308,7 @@ function silapItems(p: Paper, title: string, qs: SilapQuestion[]): HTMLElement[]
     const it = q.item;
     const n = p.next();
     const head = [
-      h('p', { class: 'bk-instr-q' }, t('silap.q.' + q.dir)),
+      h('p', { class: 'bk-instr-q' }, t(q.dir === 'hear' ? 'latihan.q.hear' : 'silap.q.' + q.dir)),
       it.ctx ? h('p', { class: 'bk-small' }, '📍 ', two(it.ctx)) : null,
       it.ask ? h('p', null, '💬 ', ms(it.ask)) : null,
     ];
@@ -315,12 +316,15 @@ function silapItems(p: Paper, title: string, qs: SilapQuestion[]): HTMLElement[]
       p.note(n, it.ms);
       return item(n, head, h('p', { class: 'bk-q' }, '“', two(it), '”'), tiles(q.tiles ?? []), writeOn(p, it.ms));
     }
+    // hear: the teacher reads the sentence out from the teacher copy; the student copy has the choices only.
+    const heard = q.dir === 'hear';
     const label = (o: SilapQuestion['options'][number]): Node | string =>
-      q.dir === 'read' ? two(o.meaning) : q.dir === 'gap' ? (o.w ? ms(it.gap.pre ? o.w : o.w[0].toUpperCase() + o.w.slice(1)) : t('silap.none')) : ms(o.ms ?? '');
+      q.dir === 'read' || heard ? two(o.meaning) : q.dir === 'gap' ? (o.w ? ms(it.gap.pre ? o.w : o.w[0].toUpperCase() + o.w.slice(1)) : t('silap.none')) : ms(o.ms ?? '');
     const right = q.options[q.answer];
-    p.note(n, `${letter(q.answer)} · ${q.dir === 'read' ? two(right?.meaning) : q.dir === 'gap' ? right?.w || t('silap.none') : right?.ms ?? ''}`);
-    const stem =
-      q.dir === 'read'
+    p.note(n, `${letter(q.answer)} · ${heard ? `🎧 ${it.ms} · ` : ''}${q.dir === 'read' || heard ? two(right?.meaning) : q.dir === 'gap' ? right?.w || t('silap.none') : right?.ms ?? ''}`);
+    const stem = heard
+      ? h('p', { class: 'bk-q' }, '🎧 ', p.answers ? ms(it.ms, 'bk-ms bk-big') : t('booklet.hear'))
+      : q.dir === 'read'
         ? h('p', { class: 'bk-q' }, ms(it.ms, 'bk-ms bk-big'))
         : q.dir === 'gap'
           ? h('p', { class: 'bk-q' }, '“', two(it), '”', h('br'), ms(it.gap.pre), h('span', { class: 'bk-gap' }), ms(it.gap.post))
@@ -343,6 +347,20 @@ function imbuhanItems(p: Paper, part: string, qs: ImbQuestion[]): HTMLElement[] 
   return [h('h4', { class: 'bk-block-title' }, `🔧 Imbuhan · ${part}`), h('ol', { class: 'bk-items' }, items)];
 }
 
+/** A course drill's card: the pattern, an example, the notes and the usual slips. */
+function cardEls(step: SilapStep): HTMLElement[] {
+  const tr = drillTrainer();
+  const ex = exampleItem(step);
+  return [
+    instr('booklet.do.card'),
+    h('h4', { class: 'bk-block-title' }, `${tr.icon(step.pack)} ${step.ms}`),
+    h('p', { class: 'bk-q' }, ms(step.pattern)),
+    h('p', null, '✓ ', ms(ex.ms), ' ', h('span', { class: 'bk-small' }, '= ', two(ex))),
+    h('ul', null, Array.from({ length: step.notes }, (_, i) => h('li', null, tr.note(step, i + 1)))),
+    h('ul', { class: 'bk-slips' }, ex.slips.map((s) => h('li', null, '✗ ', h('s', { lang: course }, s.w), ' → ', tr.slip(step, s.note, s.w)))),
+  ];
+}
+
 /** One block on paper. The Guru grammar notes arrive later (the chapter file loads), into the placeholder returned here. */
 function blockEls(p: Paper, b: BookletBlock): HTMLElement[] {
   switch (b.kind) {
@@ -351,7 +369,10 @@ function blockEls(p: Paper, b: BookletBlock): HTMLElement[] {
     case 'bacaan':
       return passage(p, b.passage);
     case 'silap':
+      if (b.step.lang) return silapItems(p, `${drillTrainer().icon(b.step.pack)} ${b.step.id.toUpperCase()} · ${b.step.ms}`, b.questions);
       return silapItems(p, `${SILAP_PACK_ICON[b.step.pack as SilapPackId]} ${SILAP_PACK_MS[b.step.pack as SilapPackId]} · ${b.step.id.toUpperCase()} · ${b.step.ms}`, b.questions);
+    case 'card':
+      return cardEls(b.step);
     case 'imbuhan':
       return imbuhanItems(p, IMB_PART_MS[b.part] ?? b.part, b.questions);
     case 'guru': {
