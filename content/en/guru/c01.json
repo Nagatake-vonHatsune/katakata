@@ -1,0 +1,270 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "en",
+ "id": "g01",
+ "chapter": 1,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can greet people at the right time of day.",
+   "ja": "時間帯に合ったあいさつができる。",
+   "ms": "Saya boleh memberi salam mengikut waktu."
+  },
+  {
+   "en": "I can ask how someone is and answer.",
+   "ja": "相手の調子をたずね、答えられる。",
+   "ms": "Saya boleh bertanya khabar dan menjawabnya."
+  },
+  {
+   "en": "I can say goodbye and give a reason to go.",
+   "ja": "用事があると伝えて、別れのあいさつができる。",
+   "ms": "Saya boleh meminta diri dan mengucapkan selamat tinggal."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "Good morning, Ms Aini.",
+   "patterns": [
+    "f01",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "Good morning, Mr Tan.",
+     "b": "Good morning, Ms Lim."
+    },
+    {
+     "a": "Good evening, Ms Devi.",
+     "b": "Good evening! Welcome."
+    },
+    {
+     "a": "Good night, Mr Kumar.",
+     "b": "Good night. See you tomorrow!"
+    }
+   ],
+   "note": {
+    "en": "«Good morning» until noon, «Good afternoon» until about six, then «Good evening». «Good night» is a goodbye, never a hello.",
+    "ja": "正午まで「Good morning」、夕方6時ごろまで「Good afternoon」、そのあとは「Good evening」。「Good night」は別れのあいさつで、会ったときには使いません。",
+    "ms": "«Good morning» hingga tengah hari, «Good afternoon» hingga kira-kira pukul enam, kemudian «Good evening». «Good night» ialah ucapan berpisah, bukan salam."
+   },
+   "watch": {
+    "en": "Learners meet someone at 8 p.m. and say ‹Good night›. Draw a clock on the board and call out times.",
+    "ja": "夜8時に会って‹Good night›と言う人が多いです。黒板に時計をかいて、時刻を言いながら練習します。",
+    "ms": "Ramai pelajar menyebut ‹Good night› apabila bertemu seseorang pada pukul 8 malam. Lukis jam di papan putih dan sebut pelbagai waktu."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "Mr Tanaka, Ms Kimura",
+   "patterns": [
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "Excuse me, are you Mr Tanaka?",
+     "b": "Yes. Nice to meet you."
+    },
+    {
+     "a": "Nice to meet you, Ms Kimura.",
+     "b": "Nice to meet you, too."
+    },
+    {
+     "a": "Hello, Mr Rahman. Nice to see you again.",
+     "b": "Nice to see you, too."
+    }
+   ],
+   "note": {
+    "en": "The title comes first: «Mr Tanaka», «Ms Kimura». «Ms» is safe for any woman. «Nice to meet you» is for the first time; after that it is «Nice to see you again».",
+    "ja": "敬称は名前の前：「Mr Tanaka」「Ms Kimura」。女性にはいつでも「Ms」が無難です。「Nice to meet you」は初対面だけ、二回目からは「Nice to see you again」。",
+    "ms": "Gelaran datang dahulu: «Mr Tanaka», «Ms Kimura». «Ms» selamat digunakan untuk mana-mana wanita. «Nice to meet you» untuk kali pertama; selepas itu «Nice to see you again»."
+   },
+   "watch": {
+    "en": "‹Tanaka-san› and ‹Mr Kenji› (title with a first name). In Malaysia learners will hear titles with given names, such as «Ms Aini», because many Malaysians have no family name.",
+    "ja": "‹Tanaka-san›や‹Mr Kenji›（下の名前に敬称）に注意。ただしマレーシアでは姓のない人が多いので、「Ms Aini」のように名前に敬称をつけます。",
+    "ms": "‹Tanaka-san› dan ‹Mr Kenji› (gelaran dengan nama pertama). Di Malaysia pelajar akan mendengar gelaran dengan nama sendiri, seperti «Ms Aini», kerana ramai orang Malaysia tiada nama keluarga."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "How are you? I'm fine, thank you.",
+   "patterns": [
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "How are you today?",
+     "b": "I'm fine, thank you. And you?"
+    },
+    {
+     "a": "Hi! How are you?",
+     "b": "Not bad, thanks. And you?"
+    },
+    {
+     "a": "How are you, Mr Kumar?",
+     "b": "I'm a bit tired today."
+    }
+   ],
+   "note": {
+    "en": "It is a greeting, not a health check: answer in one short line, then ask back with «And you?».",
+    "ja": "体調の質問ではなくあいさつです。短く答えて「And you?」と聞き返します。",
+    "ms": "Ini ucapan salam, bukan soalan tentang kesihatan: jawab dengan satu ayat pendek, kemudian tanya semula dengan «And you?»."
+   },
+   "watch": {
+    "en": "Stopping after «I'm fine». Do not go on until the learner asks back.",
+    "ja": "「I'm fine」で止まってしまうこと。聞き返すまで次に進まないようにします。",
+    "ms": "Berhenti selepas «I'm fine». Jangan teruskan sehingga pelajar bertanya semula."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "th",
+   "lines": [
+    "Thank you.",
+    "Thanks, Ms Lim."
+   ],
+   "note": {
+    "en": "Tongue between the teeth, then blow. ‹Sank you› is the usual slip.",
+    "ja": "舌先を歯の間に軽くはさんで息を出します。‹Sank you›になりがちです。",
+    "ms": "Hujung lidah di antara gigi, kemudian hembus. ‹Sank you› ialah kesilapan biasa."
+   }
+  },
+  {
+   "focus": "n, t, k",
+   "lines": [
+    "Good night.",
+    "See you next week."
+   ],
+   "note": {
+    "en": "Close the word on its last sound, with no vowel after it: not ‹gudo naito›.",
+    "ja": "最後の音で止め、母音をつけません。‹グッド ナイト›にならないように。",
+    "ms": "Tutup perkataan pada bunyi akhirnya tanpa vokal tambahan: bukan ‹gudo naito›."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Ms Kimura meets Mr Rahman in the lobby in the evening. They have met before.",
+   "ja": "夕方のロビー。木村さんがラーマンさんと会う。二人は前に会ったことがある。",
+   "ms": "Waktu petang di lobi. Ms Kimura bertemu Mr Rahman. Mereka pernah bertemu."
+  },
+  "lines": [
+   {
+    "who": "Ms Kimura",
+    "text": "Good [[evening]], Mr Rahman."
+   },
+   {
+    "who": "Mr Rahman",
+    "text": "Hello, Ms Kimura! Nice to [[see]] you again."
+   },
+   {
+    "who": "Ms Kimura",
+    "text": "Nice to see you, [[too]]. How are you?"
+   },
+   {
+    "who": "Mr Rahman",
+    "text": "[[Not bad]], thanks. A bit tired. And you?"
+   },
+   {
+    "who": "Ms Kimura",
+    "text": "I'm [[fine]], thank you. Oh, sorry, I [[have to go]] now."
+   },
+   {
+    "who": "Mr Rahman",
+    "text": "OK. See you next week. [[Have]] a good weekend!"
+   }
+  ],
+  "change": {
+   "en": "Change it: it is morning, and they meet for the first time.",
+   "ja": "条件を変える：朝で、二人は初対面。",
+   "ms": "Ubah: sekarang waktu pagi, dan ini kali pertama mereka bertemu."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a visitor. Greet the person at the desk, check the name and say why you must go.",
+   "ja": "あなたは来客。受付の人にあいさつし、名前を確かめ、用事を言って別れる。",
+   "ms": "Anda pelawat. Beri salam kepada orang di kaunter, pastikan namanya, kemudian minta diri."
+  },
+  "b": {
+   "en": "You work at the desk. Welcome the visitor and ask how they are.",
+   "ja": "あなたは受付。来客を迎え、調子をたずねる。",
+   "ms": "Anda bertugas di kaunter. Sambut pelawat itu dan tanya khabar."
+  },
+  "after": {
+   "en": "Swap roles and change the time of day.",
+   "ja": "役を交代し、時間帯を変えてもう一度。",
+   "ms": "Tukar watak dan ubah waktu."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a short goodbye message to a colleague on Friday afternoon (three sentences).",
+   "ja": "金曜の午後、同僚に送る短い別れのメッセージを書く（3文）。",
+   "ms": "Tulis mesej ringkas kepada rakan sekerja pada petang Jumaat (tiga ayat)."
+  },
+  "model": "Hi, Ms Aini. I have to go now. See you next week. Have a nice weekend!"
+ },
+ "culture": {
+  "en": "In Malaysian offices people often greet with a smile and a small nod; not everyone shakes hands. Let the other person offer a hand first.",
+  "ja": "マレーシアの職場では、笑顔と軽い会釈であいさつすることが多く、だれとでも握手するわけではありません。相手が手を出すのを待ちましょう。",
+  "ms": "Di pejabat di Malaysia orang selalunya memberi salam dengan senyuman dan anggukan kecil; tidak semua orang bersalam tangan. Biar orang itu menghulurkan tangan dahulu."
+ },
+ "test": [
+  {
+   "prompt": "Good ___, Mr Tan.",
+   "answer": "morning",
+   "cue": {
+    "en": "8 a.m.",
+    "ja": "午前8時",
+    "ms": "Pukul 8 pagi"
+   }
+  },
+  {
+   "prompt": "Good ___! See you tomorrow.",
+   "answer": "night",
+   "cue": {
+    "en": "You leave at 10 p.m.",
+    "ja": "夜10時に帰ります。",
+    "ms": "Anda balik pada pukul 10 malam."
+   }
+  },
+  {
+   "prompt": "___ to meet you, Ms Devi.",
+   "answer": "Nice"
+  },
+  {
+   "prompt": "How ___ you today?",
+   "answer": "are"
+  },
+  {
+   "prompt": "I'm fine, thank you. And ___?",
+   "answer": "you"
+  },
+  {
+   "prompt": "Sorry, I have to ___ now.",
+   "answer": "go"
+  },
+  {
+   "prompt": "Nice to see you ___, Mr Kumar.",
+   "answer": "again",
+   "cue": {
+    "en": "You met last week.",
+    "ja": "先週も会いました。",
+    "ms": "Anda bertemu minggu lepas."
+   }
+  },
+  {
+   "prompt": "___ a good weekend!",
+   "answer": "Have"
+  }
+ ]
+}

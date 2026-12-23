@@ -38,6 +38,7 @@ import { runClass } from './views/classroom';
 import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
 import { renderStudents } from './views/students';
+import { renderCourseGuru } from './views/course-guru';
 import { renderGuru } from './views/guru';
 import { renderBacaan } from './views/bacaan';
 import { lessonChip, renderLesson } from './views/lesson';
@@ -187,7 +188,7 @@ function renderRoute(): void {
     case 'students':
       return void renderStudents(root, go);
     case 'guru':
-      return renderGuru(root, nav, arg, sub, extra);
+      return course === DEFAULT_COURSE ? renderGuru(root, nav, arg, sub, extra) : renderCourseGuru(root, nav, arg, sub, extra);
     case 'pelajaran':
       return renderLesson(root, nav, arg, sub, extra);
     default:

@@ -310,7 +310,7 @@ export function teacherMenu(nav: TeacherNav): HTMLElement {
       { class: 'row' },
       // Class lessons and the Guru notes are the Malay course's.
       button('📋 ' + t('lesson.title'), () => nav.go('pelajaran'), 'btn btn-primary teacher-lessons'),
-      course === 'ms' ? button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru') : null,
+      button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru'),
       ...(teacherHooks.menu?.(nav) ?? []),
       h('a', { class: 'btn link-btn teacher-desk-link', href: './teacher/' }, '🗂️ ', t('teach.desk')),
       fullscreenSupported() ? button('⛶ ' + t('teach.fullscreen'), () => void toggleFullscreen(), 'btn') : null,

@@ -6,6 +6,7 @@
 //     or an earlier one (or a form its rules open by then, or a name);
 //   - the structures: a pattern is not used before the chapter that teaches it, and forms that are never right are caught;
 //   - every reply step has two wrong replies with reasons; a meaning in the language being learnt never gives the sentence away;
+//   - every sentence of a teacher page passes it too (content/<lang>/guru, course-guru.schema.json);
 //   - every drill sentence passes the same gate, its wrong answers are explained and never right (content/<lang>/latihan);
 //   - every card stands on a row of the shared word sheet's tab for the language (tools/ledger/multilingual.mjs checks the meanings).
 // `node tools/course-check.mjs [--words]` runs it alone; --words lists the words each chapter adds.
@@ -28,7 +29,7 @@ export function loadCourse(lang, root = ROOT) {
     const d = join(root, 'content', lang, dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((f) => ({ ...json(join(d, f)), _file: `content/${lang}/${dir}/${f}` })) : [];
   };
-  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), readings: read('bacaan'), drills: read('latihan') };
+  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), readings: read('bacaan'), drills: read('latihan'), pages: read('guru') };
 }
 
 /** The word forms a learner may meet in a chapter. */
@@ -187,7 +188,51 @@ function drillProblems(lang, drills, gate, check, root) {
   return out;
 }
 
-export function courseProblems({ lang, rules, packs, readings, drills = [] }, root = ROOT) {
+const SPAN = /«([^«»]+)»/g;
+/** The problems of a course's teacher pages (content/<lang>/guru): every sentence a learner reads or says passes the chapter's checks,
+ *  and so does every «…» in a note; ‹…› is a slip or a word named, so it is not checked. */
+function pageProblems(lang, pages, packs, drills, check, root) {
+  const out = [];
+  const okPage = new Ajv({ allErrors: true }).compile(json(join(root, 'content', 'schema', 'course-guru.schema.json')));
+  for (const { _file: f, ...d } of pages) {
+    if (!okPage(d)) {
+      out.push(...okPage.errors.map((e) => `${f}: schema ${e.instancePath || '/'} ${e.message}`));
+      continue;
+    }
+    const pack = packs.find((p) => p.chapter === d.chapter);
+    if (!pack || d.lang !== lang || d.id !== `g${pad(d.chapter)}` || !f.endsWith(`/c${pad(d.chapter)}.json`)) out.push(`${f}: no chapter ${d.chapter} pack, or its lang, id or file name does not agree`);
+    const drill = drills.find((x) => x.chapter === d.chapter);
+    d.grammar.forEach((g, i) => {
+      if (g.id !== 'abcdef'[i]) out.push(`${f}: grammar note ${i + 1} is ${g.id}`);
+      for (const p of g.patterns) {
+        if (!pack?.patterns.some((x) => x.id === `${lang}-c${pad(d.chapter)}-${p}`)) out.push(`${f}: note ${g.id} names pattern ${p}, which the chapter does not have`);
+      }
+      if (g.drill && !drill?.steps.some((s) => s.id === g.drill)) out.push(`${f}: note ${g.id} names drill ${g.drill}, which the chapter does not have`);
+      check(f, d.chapter, `note ${g.id} title`, g.title);
+      for (const q of g.qa) for (const x of [q.a, q.b]) check(f, d.chapter, `note ${g.id}`, x);
+    });
+    for (const s of d.sounds) for (const x of s.lines) check(f, d.chapter, 'sound', x);
+    const gaps = d.conversation.lines.flatMap((l) => l.text.match(/\[\[[^\]]+\]\]/g) ?? []);
+    if (gaps.length < 5) out.push(`${f}: the conversation has ${gaps.length} gaps, at least 5 wanted`);
+    for (const l of d.conversation.lines) check(f, d.chapter, 'conversation', l.text.replace(/\[\[|\]\]/g, ''));
+    check(f, d.chapter, 'writing model', d.writing.model);
+    for (const x of d.test) {
+      if (x.prompt.split('___').length !== 2) out.push(`${f}: test item «${x.prompt}» needs exactly one ___`);
+      check(f, d.chapter, 'test', x.prompt.replace('___', x.answer));
+    }
+    if (new Set(d.test.map((x) => x.prompt)).size !== d.test.length) out.push(`${f}: a test item is there twice`);
+    for (const { path, m } of meanings(d)) {
+      if (!JA.test(m.ja)) out.push(`${f}: ${path}.ja «${m.ja}» is not Japanese`);
+      for (const l of ['en', 'ja', 'ms']) for (const [, span] of m[l].matchAll(SPAN)) check(f, d.chapter, `${path}.${l}`, span);
+      // The note says the same thing in every language: the same English is quoted in each.
+      const quoted = (l) => [...m[l].matchAll(l === 'ja' ? /«([^«»]+)»|「([^「」]*[A-Za-z][^「」]*)」/g : SPAN)].length;
+      if (quoted('en') !== quoted('ms')) out.push(`${f}: ${path}: the Malay quotes ${quoted('ms')} pieces of English, the English ${quoted('en')}`);
+    }
+  }
+  return out;
+}
+
+export function courseProblems({ lang, rules, packs, readings, drills = [], pages = [] }, root = ROOT) {
   const out = [];
   const ajv = new Ajv({ allErrors: true });
   const okPack = ajv.compile(json(join(root, 'content', 'schema', 'course-pack.schema.json')));
@@ -253,6 +298,7 @@ export function courseProblems({ lang, rules, packs, readings, drills = [] }, ro
     for (const t of readingTexts(r)) check(f, r.chapter, 'reading', t);
   }
   out.push(...drillProblems(lang, drills, gate, check, root));
+  out.push(...pageProblems(lang, pages, good, drills, check, root));
   for (const p of good) if (!readings.some((r) => r.chapter === p.chapter)) out.push(`${p._file}: chapter ${p.chapter} has no reading`);
   return out;
 }
@@ -279,7 +325,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const c = loadCourse(lang);
     const problems = courseProblems(c);
     bad += problems.length;
-    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.drills.reduce((n, d) => n + d.steps.reduce((m, x) => m + x.items.length, 0), 0)} drill sentences, ${problems.length} problem(s)`);
+    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.drills.reduce((n, d) => n + d.steps.reduce((m, x) => m + x.items.length, 0), 0)} drill sentences, ${c.pages.length} teacher page(s), ${problems.length} problem(s)`);
     for (const p of problems) console.log(`  ✗ ${p}`);
     if (process.argv.includes('--words')) for (const p of c.packs) console.log(`  ${p.chapter}: ${p.cards.map((x) => x.text).join(' · ')}`);
   }

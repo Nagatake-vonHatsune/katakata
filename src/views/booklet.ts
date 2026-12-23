@@ -14,6 +14,7 @@ import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbQuestion } from '../core/imbuhan';
 import type { KalaShown } from '../core/kala';
 import type { Shown } from '../core/nombor';
+import { loadCourseGuru } from '../core/course-guru';
 import { loadChapter } from '../core/guru';
 import type { SambungShown } from '../core/sambung';
 import type { SifatShown } from '../core/sifat';
@@ -21,6 +22,7 @@ import { exampleItem, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId, type Sil
 import { h } from '../core/ui';
 import { promptKey as bandingPrompt } from './banding';
 import { shownPicture as bandingPicture } from './banding-charts';
+import { courseGrammarForPaper } from './course-guru';
 import { blankLines, grammarForPaper } from './guru';
 import { shownPicture as kalaPicture } from './kala-charts';
 import { imbOptionText, imbPrompt } from './lanjut-imbuhan';
@@ -377,9 +379,9 @@ function blockEls(p: Paper, b: BookletBlock): HTMLElement[] {
       return imbuhanItems(p, IMB_PART_MS[b.part] ?? b.part, b.questions);
     case 'guru': {
       const slot = h('div', { class: 'bk-guru', 'data-chapter': String(b.chapter) }, h('p', { class: 'bk-small' }, t('common.loading')));
-      void loadChapter(b.chapter)
-        .then((g) => {
-          const els = g ? grammarForPaper(g, p.answers) : [];
+      const notes = course === 'ms' ? loadChapter(b.chapter).then((g) => (g ? grammarForPaper(g, p.answers) : [])) : loadCourseGuru(b.chapter).then((g) => (g ? courseGrammarForPaper(g, p.answers) : []));
+      void notes
+        .then((els) => {
           slot.replaceChildren(...(els.length ? els : [h('p', { class: 'bk-small' }, t('booklet.no_grammar'))]));
         })
         .catch(() => slot.replaceChildren(h('p', { class: 'bk-small' }, t('booklet.no_grammar'))));
