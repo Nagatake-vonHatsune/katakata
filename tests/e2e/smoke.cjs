@@ -150,6 +150,16 @@ fs.mkdirSync(OUT, { recursive: true });
   console.log('malay ui ok:', await mpage.locator('.today, .step-body').first().count() > 0);
 
   console.log(errors.length ? 'PAGE ERRORS:\n' + errors.join('\n') : 'no page errors');
+  // A file that comes back «not found» while an update goes out: the page fetches it again and opens by itself.
+  const late = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+  const lp = await late.newPage();
+  let misses = 0;
+  await lp.route('**/assets/progressreport-*.js', (r) => (misses++ < 2 ? r.fulfill({ status: 404, body: 'not found' }) : r.continue()));
+  await lp.goto(BASE).catch(() => {});
+  await lp.getByRole('button', { name: '日本語' }).waitFor({ timeout: 15000 });
+  if (misses < 3) throw new Error(`the page opened without asking again (${misses} requests)`);
+  await late.close();
+
   await browser.close();
   if (errors.length) process.exit(1);
 })().catch((e) => {
