@@ -16,7 +16,7 @@ import { checkpointBar, flamesLine } from './stretch';
 import { teacher } from '../core/teacher';
 import { launcher, teacherMenu, type TeacherNav } from './teacher';
 import { activeSlot, ME } from '../core/slots';
-import { dueConcepts } from '../core/review';
+import { dueConcepts, inCourse } from '../core/review';
 
 export interface Nav extends TeacherNav {
   go(route: string): void;
@@ -103,8 +103,8 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
           )
         : null,
       // Concept review: only when an idea waits, so a learner with none sees Home as before.
-      dueConcepts().length
-        ? h('button', { class: 'semak-cta', type: 'button', onclick: () => nav.go('semak') }, '🔁 ' + t('home.semak', { n: dueConcepts().length }))
+      dueConcepts().some(inCourse)
+        ? h('button', { class: 'semak-cta', type: 'button', onclick: () => nav.go('semak') }, '🔁 ' + t('home.semak', { n: dueConcepts().filter(inCourse).length }))
         : null,
       h(
         'nav',
@@ -114,7 +114,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),
         // The trainers below are Malay drills: another course gets its own (src/core/latihan.ts).
-        ...(course !== 'ms' ? (drillPacks().length ? [tile('mode.latihan', 'latihan', '🎯')] : []) : [
+        ...(course !== 'ms' ? (drillPacks().length ? [tile('mode.latihan', 'latihan', '🎯'), tile('mode.ujian', 'ujian', '⏱️')] : []) : [
         tile('mode.nombor', 'nombor', '🔢'),
         tile('mode.kala', 'kala/ms', '⏳'),
         tile('mode.banding', 'banding/ms', '⚖️'),

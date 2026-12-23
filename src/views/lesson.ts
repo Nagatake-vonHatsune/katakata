@@ -10,6 +10,7 @@ import { content, gloss, support } from '../core/content';
 import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbPart } from '../core/imbuhan';
 import { BOOKLET_KINDS, BOOKLET_VERSIONS, bookletFor, bookletRoute, parseBookletArg } from '../core/booklet';
+import { conceptDrill } from '../core/latihan';
 import { goStage, lessonPlan, parsePlace, placeFor, stepCount, STAGES, type Lesson, type LessonPlace, type LessonStep } from '../core/lesson';
 import { silapStep, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId } from '../core/silap';
 import { teacher } from '../core/teacher';
@@ -54,6 +55,10 @@ export function stepLabel(step: LessonStep): string {
   if (route === 'silap') {
     const st = silapStep(b, c);
     return `${SILAP_PACK_ICON[b as SilapPackId]} ${SILAP_PACK_MS[b as SilapPackId]}${st ? ' · ' + st.ms : ''}`;
+  }
+  if (route === 'latihan') {
+    const d = conceptDrill(`latihan:${course}:${a}${b}`);
+    if (d) return `${step.label === 'card' ? '📇' : '🎯'} ${t(step.label === 'card' ? 'lesson.drill_card' : 'mode.latihan')} · ${d.step.text}`;
   }
   if (route === 'lanjut' && a === 'imbuhan') return `🧩 Imbuhan · ${IMB_PART_MS[b as ImbPart] ?? b}`;
   return step.route;
@@ -228,6 +233,12 @@ function lessonScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
     clock = setInterval(tick, 1000);
   };
   draw();
+}
+
+/** True while a class lesson is under way in this tab: its practice screens are the class's, so they write nothing. */
+export function lessonOpen(): boolean {
+  const place = loadPlace();
+  return teacher.on && !!place && !!lessonPlan(place.chapter);
 }
 
 /** The floating chip on a practice-only screen opened from a lesson: one tap back to the lesson. */

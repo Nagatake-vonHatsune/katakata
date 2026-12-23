@@ -4,19 +4,29 @@
 // other questions. Class runs play on a copy of the learner, so nothing reaches the learner from a class (AGENTS rule 9).
 import { getLang, t } from '../core/i18n';
 import { noteRun, recentRuns } from '../core/fresh';
-import { dueConcepts, missedItems, recordAnswer } from '../core/review';
+import { course } from '../core/course';
+import { drillPacks } from '../core/latihan';
+import { dueConcepts, inCourse, missedItems, recordAnswer } from '../core/review';
 import { button, h, mount } from '../core/ui';
-import { buildUjian, byConcept, ujianScore, ujianSources, UJIAN_SIZE_LIST, UJIAN_SIZES, type UjianLevels, type UjianQuestion, type UjianSize } from '../core/ujian';
+import { buildUjian, byConcept, courseSources, ujianScore, ujianSources, UJIAN_SIZE_LIST, UJIAN_SIZES, type UjianLevels, type UjianQuestion, type UjianSize } from '../core/ujian';
 import { drillLevel2 as bandingL2 } from './banding';
 import { drillLevel2 as kalaL2 } from './kala';
 import { drillLevel2 as sambungL2 } from './sambung';
 import { conceptLabel } from './semak';
 import { drillLevel as sifatL1, drillLevel2 as sifatL2 } from './sifat';
+import { silapChapter } from './silap';
 import { topBar } from './widgets';
 import { actionLine } from './action';
 
 /** The fresh-rounds key for the last test's items (memory only), so the next test asks others where it can. */
-const RECENT_KEY = 'ujian';
+const recentKey = () => (course === 'ms' ? 'ujian' : 'ujian:' + course);
+/** Where the questions come from: the Malay trainers at the learner's levels, or the course's drills up to the learner's chapter. */
+const sourcesHere = () => (course === 'ms' ? ujianSources(levelsHere()) : courseSources(course, silapChapter()));
+const scopeLine = () => {
+  const lv = levelsHere();
+  if (course !== 'ms') return t('ujian.scope_drills', { n: Math.max(...drillPacks().map((p) => p.chapter).filter((n) => n <= silapChapter()), 1) });
+  return t(lv.kala2 || lv.banding2 || lv.sambung2 || lv.sifat2 ? 'ujian.scope_l2' : 'ujian.scope_l1');
+};
 
 export function levelsHere(): UjianLevels {
   return { sifat: sifatL1(), kala2: kalaL2(), banding2: bandingL2(), sambung2: sambungL2(), sifat2: sifatL2() };
@@ -27,8 +37,6 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, s) % 60)
 export function renderUjian(root: HTMLElement, go: (r: string) => void, arg?: string): void {
   const size = Number(arg) as UjianSize;
   if (UJIAN_SIZE_LIST.includes(size)) return startTest(root, go, size);
-  const lv = levelsHere();
-  const l2 = !!(lv.kala2 || lv.banding2 || lv.sambung2 || lv.sifat2);
   mount(
     root,
     h(
@@ -36,7 +44,7 @@ export function renderUjian(root: HTMLElement, go: (r: string) => void, arg?: st
       { class: 'screen ujian' },
       topBar('⏱️ ' + t('ujian.title'), () => go('')),
       h('p', { class: 'lead' }, t('ujian.lead')),
-      h('p', { class: 'small muted ujian-scope' }, l2 ? t('ujian.scope_l2') : t('ujian.scope_l1')),
+      h('p', { class: 'small muted ujian-scope' }, scopeLine()),
       h(
         'div',
         { class: 'stack' },
@@ -49,7 +57,19 @@ export function renderUjian(root: HTMLElement, go: (r: string) => void, arg?: st
   );
 }
 
+/** A text in the interface language, where the question has it. */
+const tell = (m: { en?: string; ja?: string; my?: string }): string => (getLang() === 'ja' ? m.ja : (getLang() === 'ms' && m.my) || m.en) ?? '';
+
 function promptEl(q: UjianQuestion): HTMLElement {
+  if (q.game === 'latihan')
+    return h(
+      'div',
+      { class: 'stack ujian-prompt' },
+      q.prompt.ctx ? h('p', { class: 'silap-ctx' }, '📍 ', tell(q.prompt.ctx)) : null,
+      q.prompt.ask ? h('div', { class: 'nm-ms-prompt silap-ask' }, h('span', null, '💬 '), h('b', { lang: course }, q.prompt.ask)) : null,
+      h('p', { class: 'silap-meaning' }, h('b', null, tell(q.prompt))),
+      q.prompt.gap ? h('p', { class: 'nm-ms-prompt silap-gap', lang: course }, q.prompt.gap[0], h('span', { class: 'silap-blank' }, '＿＿＿'), q.prompt.gap[1]) : null,
+    );
   if (q.kind === 'reply') return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', { lang: 'ms' }, q.prompt.ms ?? ''));
   if (q.prompt.figure) return h('div', { class: 'nm-ms-prompt ujian-prompt ujian-figure' }, h('b', null, q.prompt.figure));
   const lang = getLang();
@@ -58,12 +78,12 @@ function promptEl(q: UjianQuestion): HTMLElement {
 
 function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize): void {
   const { questions, seconds } = UJIAN_SIZES[size];
-  const qs = buildUjian(ujianSources(levelsHere()), questions, Math.random, {
+  const qs = buildUjian(sourcesHere(), questions, Math.random, {
     due: new Set(dueConcepts().map((c) => c.concept)),
     missed: missedItems(),
-    recent: new Set(recentRuns(RECENT_KEY).flat()),
+    recent: new Set(recentRuns(recentKey()).flat()),
   });
-  noteRun(RECENT_KEY, qs.map((q) => q.item));
+  noteRun(recentKey(), qs.map((q) => q.item));
   const answers: Array<number | null> = qs.map(() => null);
   const started = Date.now();
   let i = 0;
@@ -94,12 +114,12 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
           {
             class: 'opt nm-opt ujian-opt',
             type: 'button',
-            lang: 'ms',
+            lang: course,
             'data-right': String(k === q.answer),
             onclick: () => {
               if (over) return;
               answers[i] = k;
-              recordAnswer(k === q.answer, { id: q.item, game: q.game, answer: o, right: q.right });
+              recordAnswer(k === q.answer, { id: q.item, game: q.game, answer: q.whole?.[k] ?? o, right: q.right });
               i += 1;
               next();
             },
@@ -114,7 +134,7 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
         'div',
         { class: 'screen nm ujian ujian-run', 'data-kind': q.kind, 'data-concept': q.concept },
         topBar(`⏱️ ${i + 1} / ${qs.length}`, () => (finish(false), undefined), clock),
-        actionLine(q.kind === 'reply' ? 'reply' : 'pick', t('ujian.q.' + q.kind)),
+        actionLine(q.kind === 'reply' ? 'reply' : q.kind === 'gap' ? 'gap' : 'pick', t('ujian.q.' + q.kind)),
         h('div', { class: 'nm-q-stage ujian-stage' }, promptEl(q)),
         list,
         h('div', { class: 'row' }, button(t('ujian.skip') + ' ›', () => ((i += 1), next()), 'btn btn-ghost ujian-skip')),
@@ -162,9 +182,9 @@ function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs
                 h(
                   'li',
                   { class: 'ujian-miss', 'data-concept': q.concept },
-                  h('div', { class: 'small muted' }, q.kind === 'reply' ? q.prompt.ms ?? '' : q.prompt.figure ?? (lang === 'ja' ? q.prompt.ja : q.prompt.en) ?? ''),
-                  a === null ? h('div', { class: 'small' }, t('ujian.no_answer')) : h('div', { class: 'small' }, h('s', { lang: 'ms' }, q.options[a])),
-                  h('div', null, '✓ ', h('b', { lang: 'ms' }, q.right), meaningOf(q) && q.kind === 'reply' ? h('span', { class: 'small muted' }, ' = ' + meaningOf(q)) : null),
+                  h('div', { class: 'small muted' }, q.kind === 'reply' ? q.prompt.ms ?? '' : q.prompt.figure ?? tell(q.prompt)),
+                  a === null ? h('div', { class: 'small' }, t('ujian.no_answer')) : h('div', { class: 'small' }, h('s', { lang: course }, q.whole?.[a] ?? q.options[a])),
+                  h('div', null, '✓ ', h('b', { lang: course }, q.right), meaningOf(q) && q.kind === 'reply' ? h('span', { class: 'small muted' }, ' = ' + meaningOf(q)) : null),
                 ),
               ),
             ),
@@ -173,7 +193,7 @@ function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs
       h(
         'div',
         { class: 'stack' },
-        dueConcepts().length ? button('🔁 ' + t('rekod.semak'), () => go('semak'), 'btn btn-primary btn-wide ujian-semak') : null,
+        dueConcepts().some(inCourse) ? button('🔁 ' + t('rekod.semak'), () => go('semak'), 'btn btn-primary btn-wide ujian-semak') : null,
         button(t('ujian.again'), () => startTest(root, go, size), 'btn btn-wide ujian-again'),
         button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide'),
       ),

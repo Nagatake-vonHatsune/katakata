@@ -15,6 +15,7 @@
 // Practice-only trainers (Jangan Silap!, Lanjutan, A·B·C, Bacaan) use followUp alone and save nothing.
 import { FRESH_KEEP, FRESH_TRIES, freshRound, recentRuns, replaceLatestRun } from './fresh';
 import { logMistake } from './mistakes';
+import { course, DEFAULT_COURSE, isCourse, type Course } from './course';
 import { state, update } from './state';
 import type { AppState, ConceptReview, MistakeEntry, MistakeGame } from './types';
 
@@ -37,7 +38,7 @@ export const FOLLOW_UP_MAX = 4;
 export const FOLLOW_UP_GAP = 3;
 
 /** The games whose questions are concept trainers (their item IDs start with the game). */
-export const CONCEPT_GAMES = ['kala', 'banding', 'sambung', 'sifat', 'nombor'] as const;
+export const CONCEPT_GAMES = ['kala', 'banding', 'sambung', 'sifat', 'nombor', 'latihan'] as const;
 
 /**
  * The concept of an item ID: the first three parts of a trainer ID ("kala:ms2:sudah"), the first two of a Nombor & Masa ID
@@ -55,6 +56,14 @@ export function conceptOf(itemId: string): string {
 export function isConceptItem(itemId: string): boolean {
   return conceptOf(itemId) !== itemId;
 }
+
+/** The course a concept belongs to: a course drill («latihan:en:c03a») its own, every trainer the Malay course. */
+export function conceptCourse(concept: string): Course {
+  const [game, c] = concept.split(':');
+  return game === 'latihan' && isCourse(c) ? c : DEFAULT_COURSE;
+}
+/** Keeps the concepts of the course on screen, so «Practise again» in English lists English ideas only. */
+export const inCourse = (r: { concept: string }): boolean => conceptCourse(r.concept) === course;
 
 /** Note a miss on a concept in a state (pure apart from the state it is given). */
 export function noteMiss(s: AppState, itemId: string, game: MistakeGame, date = new Date().toISOString()): void {

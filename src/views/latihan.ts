@@ -1,18 +1,21 @@
 // Latihan (src/core/latihan.ts): a course's own drills. A hub with a pack per chapter, a screen per pack, then the card, the round and
-// the summary of Jangan Silap! (src/views/silap.ts). Packs open by chapter (a teacher's device sees all). Practice only: nothing
-// is written. Route #/<course>/latihan[/cNN[/<step>]].
+// the summary of Jangan Silap! (src/views/silap.ts). Packs open by chapter (a teacher's device sees all). A miss goes to concept
+// review («Practise again»), as in the Malay trainers; while a class lesson is open nothing is written (AGENTS rule 9). Route #/<course>/latihan[/cNN[/<step>]].
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
-import { drillPack, drillPacks, drillSource, drillStep, drillSteps, type LPack, type LText } from '../core/latihan';
+import { drillItem, drillPack, drillPacks, drillSource, drillStep, drillSteps, type LPack, type LText } from '../core/latihan';
+import { recordAnswer } from '../core/review';
 import { stopSpeech } from '../core/tts';
 import { h, mount } from '../core/ui';
+import { lessonOpen } from './lesson';
 import { renderStep, silapChapter, type SilapTrainer } from './silap';
 import { topBar } from './widgets';
 
 const tell = (x: LText): string => x[getLang()];
 const byPack = (key: string): LPack => drillPacks().find((p) => `${p.lang}-${p.id}` === key)!;
 
-const trainer = (): SilapTrainer => ({
+/** The drills as the round, card and booklet screens want them. */
+export const trainer = (): SilapTrainer => ({
   lang: course,
   base: 'latihan',
   key: 'latihan',
@@ -22,6 +25,10 @@ const trainer = (): SilapTrainer => ({
   about: (s) => tell(drillSource(s).step.about),
   note: (s, n) => tell(drillSource(s).step.notes[n - 1]),
   slip: (s, note, w) => tell(drillSource(s).pack.slips[note]).replaceAll('{w}', w),
+  itemOf: drillItem,
+  answered: (s, it, ok, said) => {
+    if (!lessonOpen()) recordAnswer(ok, { id: drillItem(s, it), game: 'latihan', answer: said, right: it.ms });
+  },
 });
 
 const chapterChip = (n: number) => h('span', { class: 'kala-chip kala-chip-ch' }, '📘 ' + n);

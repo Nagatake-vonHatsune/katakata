@@ -3,8 +3,9 @@
 // screen-only goes on paper, and the class runs' random draws are left as they were.
 import { describe, expect, it } from 'vitest';
 import { bookletFor, bookletRoute, bookletSeed, BOOKLET_VERSIONS, onPaper, parseBookletArg, withSeed, type Booklet } from '../../src/core/booklet';
-import { content } from '../../src/core/content';
-import { lessonPlan } from '../../src/core/lesson';
+import { content, withCourse } from '../../src/core/content';
+import { drillPack, drillSteps } from '../../src/core/latihan';
+import { lessonPlan, STAGES, stepCount } from '../../src/core/lesson';
 
 const all = (b: Booklet) => JSON.stringify(b);
 
@@ -53,4 +54,34 @@ describe('lesson booklets', () => {
     expect(bookletRoute(4, 'teacher', 'A')).toBe('pelajaran/4/print/teacher');
     expect(bookletRoute(4, 'plan', 'C')).toBe('pelajaran/4/print/plan');
   });
+});
+
+describe('the English course: class lessons and booklets', () => {
+  it('every chapter has the nine parts in two hours, its drill split over grammar, drill and stretch', () =>
+    withCourse('en', () => {
+      expect(content.chapters).toHaveLength(9);
+      for (const c of content.chapters) {
+        const l = lessonPlan(c.chapter)!;
+        expect(l.stages.map((s) => s.id), `chapter ${c.chapter}`).toEqual(STAGES);
+        expect(l.minutes).toBe(120);
+        const id = `c0${c.chapter}`;
+        const routes = (stage: string) => l.stages.find((s) => s.id === stage)!.steps.flatMap((s) => (s.kind === 'route' ? [s.route] : []));
+        const steps = drillSteps(drillPack(c.chapter)!).map((s) => `latihan/${id}/${s.id}`);
+        expect(routes('grammar')).toEqual(steps.slice(0, 1));
+        expect([...routes('drill'), ...routes('stretch')]).toEqual(steps);
+        for (const s of l.stages) for (const step of s.steps) expect(stepCount(step), `chapter ${c.chapter} ${s.id}`).toBeGreaterThan(0);
+      }
+    }));
+  it('every booklet has all nine parts on paper, the drill card once, and is the same paper every time', () =>
+    withCourse('en', () => {
+      for (const c of content.chapters) {
+        const l = lessonPlan(c.chapter)!;
+        const b = bookletFor(l, 'A');
+        expect(b.sections.map((s) => s.id), `chapter ${c.chapter}`).toEqual(STAGES);
+        expect(b.sections.flatMap((s) => s.blocks).filter((x) => x.kind === 'card')).toHaveLength(1);
+        for (const x of b.sections.flatMap((s) => s.blocks)) if (x.kind === 'silap') expect(x.questions.length).toBeGreaterThanOrEqual(5);
+        expect(all(bookletFor(l, 'A'))).toBe(all(b));
+        expect(all(bookletFor(l, 'B'))).not.toBe(all(b));
+      }
+    }));
 });
