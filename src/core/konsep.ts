@@ -6,6 +6,7 @@ import conceptsJson from '../../content/concepts/concepts.json';
 import { tIn, type Lang } from './i18n';
 import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
 import { unitOf } from './tahap3';
+import { SET_MS, type MajmukSet } from './majmuk';
 
 export type RungLang = 'ms' | 'en';
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
@@ -123,7 +124,8 @@ const DRILL: Record<string, { title: string; icon: string; part: (arg: string | 
   sambung: { title: 'sambung.title', icon: '🔗', part: (_a, s) => (s ? `sambung.part.${s}` : null) },
   sifat: { title: 'sifat.title', icon: '🎨', part: (_a, s) => (s === 'abc' ? 'abc.title' : s ? `sifat.part.${s}` : null) },
   silap: { title: 'silap.title', icon: '🛟', part: (_a, s) => (s ? `silap.pack.${s}` : null) },
-  // Lanjutan (#/lanjut/simpulan, #/lanjut/imbuhan[/<part>]): the trainer, then an Imbuhan part's description.
+  // Lanjutan (#/lanjut/simpulan, #/lanjut/imbuhan[/<part>], #/lanjut/majmuk[/<set>]): the trainer, then an Imbuhan part's description
+  // (a Kata Majmuk set's Malay name is added in lineFor, as it is not a translated key).
   lanjut: { title: 'lanjut.title', icon: '🧩', part: (a, s) => (a ? [`lanjut.part.${a}`, ...(a === 'imbuhan' && s ? [`imb.part.${s}`] : [])] : null) },
 };
 
@@ -166,7 +168,9 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
         const level2 = p.route === 'sifat' && p.extra === 1 && (p as { rest?: string[] }).rest?.[0] === '2';
         // Tenses & Frequency (`#/kala/en/<part>`) is the English side of Sudah & Selalu, under its own name.
         const title = p.route === 'kala' && p.arg === 'en' ? 'kala.en.title' : drill.title;
-        return { ptr, app, label: [`${drill.icon} ${tt(title)}`, ...[part ?? []].flat().map((k) => tt(k)), level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
+        // A Kata Majmuk set (`#/lanjut/majmuk/<set>`) is named in Malay, as on its set list (src/views/lanjut-majmuk.ts).
+        const majmukSet = p.route === 'lanjut' && p.arg === 'majmuk' && p.sub ? SET_MS[p.sub as MajmukSet] ?? p.sub : null;
+        return { ptr, app, label: [`${drill.icon} ${tt(title)}`, ...[part ?? []].flat().map((k) => tt(k)), majmukSet, level2 ? tt('sifat.level2') : null].filter(Boolean).join(' · ') };
       }
       if (p.route === 'sedia' && p.arg) return { ptr, app, label: [chapter(Number(p.arg)), p.sub === 'x' ? tt('konsep.stage') : null].filter(Boolean).join(' · ') };
       return { ptr, app, label: ptr };
