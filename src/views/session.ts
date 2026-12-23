@@ -16,6 +16,7 @@ import { kadKata } from '../games/kad-kata';
 import { susunAyat } from '../games/susun-ayat';
 import { reply } from '../games/reply';
 import { askTeacher, howTo, reportContent } from './widgets';
+import { setFlagItem } from './flag';
 import { stampEl } from './stamps';
 import { langButton } from './langswitch';
 import { pointsBadge, scorePill, scoreStats } from './points';
@@ -69,6 +70,7 @@ function applyResult(step: Step, res: StepResult, learned: Set<string>, missed: 
 }
 
 export async function runSession(root: HTMLElement, session: Session, onExit: () => void): Promise<void> {
+  setFlagItem(null);
   let steps = session.steps.slice();
   if (!steps.length) {
     mount(root, h('div', { class: 'screen center' }, h('p', { class: 'lead' }, t('sess.empty')), button(t('sum.home'), onExit, 'btn btn-primary btn-wide')));
@@ -113,6 +115,7 @@ export async function runSession(root: HTMLElement, session: Session, onExit: ()
               quit = true;
               stopSpeech();
               tick();
+              setFlagItem(null);
               onExit();
             }
           },
@@ -145,8 +148,9 @@ export async function runSession(root: HTMLElement, session: Session, onExit: ()
       },
       body,
       dontKnow: (onClick) => button(t('sess.dont_know'), onClick, 'btn btn-ghost btn-dontknow'),
-      footer: (context: ItemContext, onNext: () => void, nextLabel?: string) =>
-        h(
+      footer: (context: ItemContext, onNext: () => void, nextLabel?: string) => {
+        setFlagItem(context);
+        return h(
           'div',
           { class: 'footer' },
           h(
@@ -156,7 +160,8 @@ export async function runSession(root: HTMLElement, session: Session, onExit: ()
             button(t('sess.report'), () => void reportContent(context), 'btn btn-small btn-ghost'),
           ),
           nextLabel === '' ? null : button(nextLabel ?? t('sess.next'), onNext, 'btn btn-primary btn-wide btn-next'),
-        ),
+        );
+      },
     };
     const res = await games[gameId].run(step, ctx);
     if (quit) return;
@@ -184,6 +189,7 @@ export async function runSession(root: HTMLElement, session: Session, onExit: ()
   update((s) => (beat = foldRecords(s.scores, scorer, 'session')));
   void saveNow();
   const points = showPoints && scorer.right > 0 ? scoreStats(scorer, beat) : null;
+  setFlagItem(null);
   showSummary(root, session, { learned, missed, reviewed, seconds: Math.round((Date.now() - started) / 1000), stamps, points, opened, dialogue }, onExit);
   if (opened.length) toast(t('stretch.open', { n: opened[0] }));
 }

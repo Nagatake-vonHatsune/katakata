@@ -87,7 +87,7 @@ export async function sendToTeacher(): Promise<void> {
   const weakest = weakestWords(10);
   // Minutes studied is opt-in (spec decision 13.4 pending: privacy-first default).
   const include: Record<Section, boolean> = { questions: openQs.length > 0, reports: state.reports.length > 0, progress: true, weakest: weakest.length > 0, minutes: false };
-  const name = h('input', { class: 'input', type: 'text', maxlength: 40, 'aria-label': t('send.name') }) as HTMLInputElement;
+  const name = h('input', { class: 'input', type: 'text', maxlength: 40, 'aria-label': t('send.name'), 'data-flag-skip': '' }) as HTMLInputElement;
   name.value = state.profile.name;
   const row = (key: Section, label: string, detail?: HTMLElement | null) => {
     const cb = h('input', { type: 'checkbox', checked: include[key] }) as HTMLInputElement;
