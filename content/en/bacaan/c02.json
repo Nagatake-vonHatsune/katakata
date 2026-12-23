@@ -1,0 +1,384 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 2,
+  "title": {
+    "text": "Our new colleague",
+    "meaning": {
+      "ja": "新しい同僚",
+      "ms": "Rakan sekerja baharu kami"
+    }
+  },
+  "setting": {
+    "en": "A new person talks to the team on the first day.",
+    "ja": "新しく来た人が、初日にチームのみんなに自己紹介します。",
+    "ms": "Seorang pekerja baharu memperkenalkan diri pada hari pertama."
+  },
+  "patterns": [
+    "en-c02-f01",
+    "en-c02-f02",
+    "en-c02-f03",
+    "en-c02-f04",
+    "en-c02-f05",
+    "en-c02-f06"
+  ],
+  "pools": {
+    "name": [
+      {
+        "text": "Kenji",
+        "meaning": {
+          "ja": "ケンジ",
+          "ms": "Kenji"
+        }
+      },
+      {
+        "text": "Hiro",
+        "meaning": {
+          "ja": "ヒロ",
+          "ms": "Hiro"
+        }
+      },
+      {
+        "text": "Ken",
+        "meaning": {
+          "ja": "ケン",
+          "ms": "Ken"
+        }
+      }
+    ],
+    "town": [
+      {
+        "text": "Osaka",
+        "meaning": {
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      },
+      {
+        "text": "Sapporo",
+        "meaning": {
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      },
+      {
+        "text": "Fukuoka",
+        "meaning": {
+          "ja": "福岡",
+          "ms": "Fukuoka"
+        }
+      },
+      {
+        "text": "Kyoto",
+        "meaning": {
+          "ja": "京都",
+          "ms": "Kyoto"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "a manager",
+        "meaning": {
+          "ja": "マネージャー",
+          "ms": "pengurus"
+        }
+      },
+      {
+        "text": "an engineer",
+        "meaning": {
+          "ja": "エンジニア",
+          "ms": "jurutera"
+        }
+      },
+      {
+        "text": "a nurse",
+        "meaning": {
+          "ja": "看護師",
+          "ms": "jururawat"
+        }
+      },
+      {
+        "text": "a teacher",
+        "meaning": {
+          "ja": "教師",
+          "ms": "guru"
+        }
+      }
+    ],
+    "home": [
+      {
+        "text": "Bangsar",
+        "meaning": {
+          "ja": "バンサー",
+          "ms": "Bangsar"
+        }
+      },
+      {
+        "text": "Petaling Jaya",
+        "meaning": {
+          "ja": "プタリンジャヤ",
+          "ms": "Petaling Jaya"
+        }
+      },
+      {
+        "text": "Mont Kiara",
+        "meaning": {
+          "ja": "モントキアラ",
+          "ms": "Mont Kiara"
+        }
+      },
+      {
+        "text": "Subang Jaya",
+        "meaning": {
+          "ja": "スバンジャヤ",
+          "ms": "Subang Jaya"
+        }
+      }
+    ],
+    "hobby": [
+      {
+        "text": "music",
+        "meaning": {
+          "ja": "音楽",
+          "ms": "muzik"
+        }
+      },
+      {
+        "text": "badminton",
+        "meaning": {
+          "ja": "バドミントン",
+          "ms": "badminton"
+        }
+      },
+      {
+        "text": "cooking",
+        "meaning": {
+          "ja": "料理",
+          "ms": "memasak"
+        }
+      },
+      {
+        "text": "reading",
+        "meaning": {
+          "ja": "読書",
+          "ms": "membaca"
+        }
+      },
+      {
+        "text": "films",
+        "meaning": {
+          "ja": "映画",
+          "ms": "filem"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "{name}",
+      "text": "Good morning. My name is {name}. I'm Japanese, and I'm from {town}.",
+      "meaning": {
+        "ja": "おはようございます。{name}と申します。日本人で、{town}出身です。",
+        "ms": "Selamat pagi. Nama saya {name}. Saya orang Jepun dan saya dari {town}."
+      }
+    },
+    {
+      "who": "{name}",
+      "text": "My wife is {job}. We live in {home}.",
+      "meaning": {
+        "ja": "妻は{job}です。{home}に住んでいます。",
+        "ms": "Isteri saya {job}. Kami tinggal di {home}."
+      }
+    },
+    {
+      "who": "{name}",
+      "text": "I like {hobby.0} and {hobby.1}. I speak a little English.",
+      "meaning": {
+        "ja": "{hobby.0}と{hobby.1}が好きです。英語は少し話します。",
+        "ms": "Saya suka {hobby.0} dan {hobby.1}. Saya bercakap sedikit bahasa Inggeris."
+      }
+    },
+    {
+      "who": "Ms Aini",
+      "text": "Welcome, {name}! Do you like Malaysian food?",
+      "meaning": {
+        "ja": "ようこそ、{name}さん！マレーシアの食べ物は好きですか。",
+        "ms": "Selamat datang, {name}! Adakah anda suka makanan Malaysia?"
+      }
+    },
+    {
+      "who": "{name}",
+      "text": "Yes, I do. Nice to meet you!",
+      "meaning": {
+        "ja": "はい、好きです。はじめまして！",
+        "ms": "Ya, saya suka. Selamat berkenalan!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "town",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the new person from?",
+          "ja": "新しく来た人の出身はどこですか。",
+          "ms": "Pekerja baharu itu berasal dari mana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does his wife do?",
+          "ja": "奥さんの仕事は何ですか。",
+          "ms": "Apakah pekerjaan isterinya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "home",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where do they live?",
+          "ja": "二人はどこに住んでいますか。",
+          "ms": "Di manakah mereka tinggal?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "hobby.1",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he like?",
+          "ja": "この人は何が好きですか。",
+          "ms": "Apakah yang dia suka?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "town",
+      "q": {
+        "text": "I'm from {town}.",
+        "meaning": {
+          "en": "He is from {town}.",
+          "ja": "この人は{town}出身です。",
+          "ms": "Dia berasal dari {town}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "job",
+      "q": {
+        "text": "My wife is {job}.",
+        "meaning": {
+          "en": "His wife is {job}.",
+          "ja": "奥さんは{job}です。",
+          "ms": "Isterinya {job}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "home",
+      "q": {
+        "text": "We live in {home}.",
+        "meaning": {
+          "en": "They live in {home}.",
+          "ja": "二人は{home}に住んでいます。",
+          "ms": "Mereka tinggal di {home}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much English does he speak?",
+          "ja": "英語はどのくらい話しますか。",
+          "ms": "Berapa banyakkah bahasa Inggeris yang dia tahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "No, I don't.",
+          "meaning": {
+            "en": "None at all.",
+            "ja": "まったく話しません。",
+            "ms": "Langsung tidak."
+          }
+        },
+        {
+          "text": "A little.",
+          "meaning": {
+            "en": "Not much, but some.",
+            "ja": "少しだけ話します。",
+            "ms": "Sedikit sahaja."
+          }
+        },
+        {
+          "text": "Very well.",
+          "meaning": {
+            "en": "He speaks it like a teacher.",
+            "ja": "とても上手に話します。",
+            "ms": "Sangat fasih."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Ms Aini ask about?",
+          "ja": "アイニさんは何についてたずねますか。",
+          "ms": "Apakah yang ditanya oleh Cik Aini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Do you like Malaysian food?",
+          "meaning": {
+            "en": "The food in Malaysia.",
+            "ja": "マレーシアの食べ物。",
+            "ms": "Makanan di Malaysia."
+          }
+        },
+        {
+          "text": "Where do you work?",
+          "meaning": {
+            "en": "His workplace.",
+            "ja": "職場。",
+            "ms": "Tempat kerjanya."
+          }
+        },
+        {
+          "text": "Do you like sport?",
+          "meaning": {
+            "en": "His sports.",
+            "ja": "スポーツ。",
+            "ms": "Sukan."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

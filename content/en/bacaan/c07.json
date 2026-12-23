@@ -1,0 +1,377 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 7,
+  "title": {
+    "text": "Come to my office",
+    "meaning": {
+      "ja": "オフィスへの道",
+      "ms": "Datang ke pejabat saya"
+    }
+  },
+  "setting": {
+    "en": "Ms Devi writes to Hiro. He has a meeting in her office.",
+    "ja": "デヴィさんからヒロさんへ。ヒロさんは彼女のオフィスで会議があります。",
+    "ms": "Cik Devi menulis kepada Hiro. Hiro ada mesyuarat di pejabatnya."
+  },
+  "patterns": [
+    "en-c07-f01",
+    "en-c07-f02",
+    "en-c07-f04",
+    "en-c07-f06",
+    "en-c07-f07"
+  ],
+  "pools": {
+    "road": [
+      {
+        "text": "left",
+        "meaning": {
+          "ja": "左",
+          "ms": "kiri"
+        }
+      },
+      {
+        "text": "right",
+        "meaning": {
+          "ja": "右",
+          "ms": "kanan"
+        }
+      },
+      {
+        "text": "right at the second corner",
+        "meaning": {
+          "ja": "二つ目の角で右",
+          "ms": "kanan di simpang kedua"
+        }
+      }
+    ],
+    "near": [
+      {
+        "text": "a bank",
+        "meaning": {
+          "ja": "銀行",
+          "ms": "bank"
+        }
+      },
+      {
+        "text": "a pharmacy",
+        "meaning": {
+          "ja": "薬局",
+          "ms": "farmasi"
+        }
+      },
+      {
+        "text": "a supermarket",
+        "meaning": {
+          "ja": "スーパー",
+          "ms": "pasar raya"
+        }
+      },
+      {
+        "text": "a post office",
+        "meaning": {
+          "ja": "郵便局",
+          "ms": "pejabat pos"
+        }
+      }
+    ],
+    "floor": [
+      {
+        "text": "first",
+        "meaning": {
+          "ja": "1",
+          "ms": "satu"
+        }
+      },
+      {
+        "text": "second",
+        "meaning": {
+          "ja": "2",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "third",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      }
+    ],
+    "min": [
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "5",
+          "ms": "lima"
+        }
+      },
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15",
+          "ms": "lima belas"
+        }
+      },
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "the car park",
+        "meaning": {
+          "ja": "駐車場",
+          "ms": "tempat letak kereta"
+        }
+      },
+      {
+        "text": "the market",
+        "meaning": {
+          "ja": "市場",
+          "ms": "pasar"
+        }
+      },
+      {
+        "text": "the park",
+        "meaning": {
+          "ja": "公園",
+          "ms": "taman"
+        }
+      },
+      {
+        "text": "the cinema",
+        "meaning": {
+          "ja": "映画館",
+          "ms": "pawagam"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Ms Devi",
+      "text": "Hi Hiro! Our office is near the station. It takes {min} minutes on foot.",
+      "meaning": {
+        "ja": "ヒロさん、こんにちは！オフィスは駅の近くです。歩いて{min}分かかります。",
+        "ms": "Hai Hiro! Pejabat kami dekat dengan stesen. {min} minit berjalan kaki."
+      }
+    },
+    {
+      "who": "Ms Devi",
+      "text": "From the exit, go straight and turn {road}.",
+      "meaning": {
+        "ja": "出口からまっすぐ行って、{road}に曲がってください。",
+        "ms": "Dari pintu keluar, jalan terus dan belok {road}."
+      }
+    },
+    {
+      "who": "Ms Devi",
+      "text": "The building is opposite {place}, next to {near}.",
+      "meaning": {
+        "ja": "建物は{place}の向かい、{near}の隣です。",
+        "ms": "Bangunan itu bertentangan dengan {place}, di sebelah {near}."
+      }
+    },
+    {
+      "who": "Ms Devi",
+      "text": "Take the lift. We are on the {floor} floor.",
+      "meaning": {
+        "ja": "エレベーターに乗ってください。{floor}階（マレーシア式）です。",
+        "ms": "Naik lif. Kami di tingkat {floor}."
+      }
+    },
+    {
+      "who": "Ms Devi",
+      "text": "There are two doors. Our door is the blue one.",
+      "meaning": {
+        "ja": "ドアが二つあります。私たちのドアは青い方です。",
+        "ms": "Ada dua pintu. Pintu kami yang biru."
+      }
+    },
+    {
+      "who": "Ms Devi",
+      "text": "Are you lost? Call me!",
+      "meaning": {
+        "ja": "道に迷ったら、電話してください！",
+        "ms": "Sesat? Telefon saya!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "min",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many minutes does it take on foot?",
+          "ja": "歩いて何分かかりますか。",
+          "ms": "Berapa minitkah berjalan kaki?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "road",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which way does Hiro turn?",
+          "ja": "ヒロさんはどちらに曲がりますか。",
+          "ms": "Ke arah manakah Hiro belok?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is on the other side of the road?",
+          "ja": "道の向かい側には何がありますか。",
+          "ms": "Apakah yang ada di seberang jalan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "near",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is next to the building?",
+          "ja": "建物の隣には何がありますか。",
+          "ms": "Apakah yang ada di sebelah bangunan itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "floor",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which floor is the office on?",
+          "ja": "オフィスは何階ですか。",
+          "ms": "Pejabat itu di tingkat berapa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "min",
+      "q": {
+        "text": "It takes {min} minutes on foot.",
+        "meaning": {
+          "en": "Hiro walks for {min} minutes.",
+          "ja": "ヒロさんは{min}分歩きます。",
+          "ms": "Hiro berjalan kaki {min} minit."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "floor",
+      "q": {
+        "text": "We are on the {floor} floor.",
+        "meaning": {
+          "en": "The office is on the {floor} floor.",
+          "ja": "オフィスは{floor}階です。",
+          "ms": "Pejabat itu di tingkat {floor}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which door does Hiro want?",
+          "ja": "ヒロさんが入るのはどのドアですか。",
+          "ms": "Pintu yang manakah untuk Hiro?"
+        }
+      },
+      "options": [
+        {
+          "text": "The blue door.",
+          "meaning": {
+            "en": "One of the two.",
+            "ja": "青いドア。",
+            "ms": "Pintu biru."
+          }
+        },
+        {
+          "text": "The red door.",
+          "meaning": {
+            "en": "The other colour.",
+            "ja": "赤いドア。",
+            "ms": "Pintu merah."
+          }
+        },
+        {
+          "text": "The first door.",
+          "meaning": {
+            "en": "Number one.",
+            "ja": "一つ目のドア。",
+            "ms": "Pintu pertama."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can Hiro do when he is lost?",
+          "ja": "道に迷ったらどうしますか。",
+          "ms": "Apakah yang boleh Hiro buat jika sesat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Take a taxi home.",
+          "meaning": {
+            "en": "Go back.",
+            "ja": "タクシーで帰る。",
+            "ms": "Balik dengan teksi."
+          }
+        },
+        {
+          "text": "Stop at the pharmacy.",
+          "meaning": {
+            "en": "Ask a shop worker.",
+            "ja": "薬局に寄る。",
+            "ms": "Berhenti di farmasi."
+          }
+        },
+        {
+          "text": "Call Ms Devi.",
+          "meaning": {
+            "en": "Use his phone.",
+            "ja": "デヴィさんに電話する。",
+            "ms": "Telefon Cik Devi."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,1222 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c08",
+  "chapter": 8,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "At the shops",
+    "ja": "買い物（数と量）",
+    "ms": "Membeli-belah (bilangan dan sukatan)"
+  },
+  "can": {
+    "en": "Ask for how many or how much you need, find your size, and buy things in a shop.",
+    "ja": "必要な数や量を伝え、サイズを探し、店で買い物ができます。",
+    "ms": "Menyatakan bilangan atau sukatan yang diperlukan, mencari saiz, dan membeli barang di kedai."
+  },
+  "cards": [
+    {
+      "id": "en-c08-001",
+      "text": "buy",
+      "pos": "verb",
+      "meaning": {
+        "en": "To pay for something and take it home.",
+        "ja": "買う",
+        "ms": "membeli"
+      }
+    },
+    {
+      "id": "en-c08-002",
+      "text": "sell",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give something to a person who pays.",
+        "ja": "売る",
+        "ms": "menjual"
+      }
+    },
+    {
+      "id": "en-c08-003",
+      "text": "need",
+      "pos": "verb",
+      "meaning": {
+        "en": "You must have it.",
+        "ja": "必要である・要る",
+        "ms": "memerlukan, perlu"
+      },
+      "near": [
+        "look for"
+      ]
+    },
+    {
+      "id": "en-c08-004",
+      "text": "make",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put things together: a cake, a coffee.",
+        "ja": "作る",
+        "ms": "membuat"
+      }
+    },
+    {
+      "id": "en-c08-005",
+      "text": "look for",
+      "pos": "verb",
+      "meaning": {
+        "en": "To try to find.",
+        "ja": "探す",
+        "ms": "mencari"
+      },
+      "note": {
+        "en": "In a shop: “I'm looking for a shirt.”",
+        "ja": "店で「〜を探しています」は I'm looking for … です。",
+        "ms": "Di kedai: “I'm looking for a shirt.”"
+      },
+      "near": [
+        "need"
+      ]
+    },
+    {
+      "id": "en-c08-006",
+      "text": "some",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Not zero, but we do not say how many.",
+        "ja": "いくつかの・いくらかの",
+        "ms": "sedikit, beberapa"
+      },
+      "note": {
+        "en": "Some in “yes” sentences and offers; “any” in questions and “not” sentences.",
+        "ja": "肯定文は some、疑問文と否定文は any が基本です。",
+        "ms": "“Some” dalam ayat positif; “any” dalam soalan dan ayat “not”."
+      },
+      "near": [
+        "any"
+      ]
+    },
+    {
+      "id": "en-c08-007",
+      "text": "any",
+      "pos": "determiner",
+      "meaning": {
+        "en": "One or more, in a question; zero, with “not”.",
+        "ja": "（疑問文で）いくつか・（否定文で）全然",
+        "ms": "apa-apa, sebarang"
+      },
+      "near": [
+        "some"
+      ]
+    },
+    {
+      "id": "en-c08-008",
+      "text": "many",
+      "pos": "determiner",
+      "meaning": {
+        "en": "A big number: many shops.",
+        "ja": "たくさんの（数えられる物）",
+        "ms": "banyak (boleh dikira)"
+      },
+      "near": [
+        "a lot of"
+      ]
+    },
+    {
+      "id": "en-c08-009",
+      "text": "how many",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks for a number.",
+        "ja": "いくつ",
+        "ms": "berapa banyak, berapa buah"
+      },
+      "note": {
+        "en": "“How many” + eggs, bags, tickets. “How much” + rice, water, money.",
+        "ja": "数えられる物は How many、数えられない物は How much です。",
+        "ms": "“How many” untuk benda yang boleh dikira; “how much” untuk beras, air, wang."
+      }
+    },
+    {
+      "id": "en-c08-010",
+      "text": "a lot of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A big number or a big amount.",
+        "ja": "たくさんの",
+        "ms": "banyak"
+      },
+      "note": {
+        "en": "It works for both: a lot of eggs, a lot of rice.",
+        "ja": "数えられる物にも数えられない物にも使えて便利です。",
+        "ms": "Boleh digunakan untuk kedua-duanya: a lot of eggs, a lot of rice."
+      },
+      "near": [
+        "many"
+      ]
+    },
+    {
+      "id": "en-c08-011",
+      "text": "enough",
+      "pos": "determiner",
+      "meaning": {
+        "en": "As much as you need.",
+        "ja": "十分な",
+        "ms": "cukup"
+      }
+    },
+    {
+      "id": "en-c08-012",
+      "text": "cup",
+      "pos": "noun",
+      "meaning": {
+        "en": "You drink hot tea from it.",
+        "ja": "カップ・湯のみ",
+        "ms": "cawan"
+      },
+      "note": {
+        "en": "“A cup of tea”, “two cups of tea”.",
+        "ja": "a cup of tea、two cups of tea と数えます。",
+        "ms": "“A cup of tea”, “two cups of tea”."
+      },
+      "near": [
+        "glass"
+      ]
+    },
+    {
+      "id": "en-c08-013",
+      "text": "glass",
+      "pos": "noun",
+      "meaning": {
+        "en": "You drink cold water from it.",
+        "ja": "グラス・コップ",
+        "ms": "gelas"
+      },
+      "near": [
+        "cup"
+      ]
+    },
+    {
+      "id": "en-c08-014",
+      "text": "bottle",
+      "pos": "noun",
+      "meaning": {
+        "en": "Water or oil comes in it, with a top.",
+        "ja": "ボトル・びん",
+        "ms": "botol"
+      },
+      "note": {
+        "en": "“A bottle of water”, also when it is plastic (not “PET bottle”).",
+        "ja": "ペットボトルも a bottle です。「ペットボトル」は通じません。",
+        "ms": "“A bottle of water”, walaupun botol plastik."
+      }
+    },
+    {
+      "id": "en-c08-015",
+      "text": "packet",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small paper or plastic bag with food in it, closed in the shop.",
+        "ja": "袋・小さい包み",
+        "ms": "paket, bungkus"
+      },
+      "near": [
+        "box"
+      ]
+    },
+    {
+      "id": "en-c08-016",
+      "text": "box",
+      "pos": "noun",
+      "meaning": {
+        "en": "A square thing with sides and a top; shoes come in it.",
+        "ja": "箱",
+        "ms": "kotak"
+      },
+      "near": [
+        "packet"
+      ]
+    },
+    {
+      "id": "en-c08-017",
+      "text": "piece",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a bigger thing: a piece of cake.",
+        "ja": "一切れ・一つ",
+        "ms": "keping, potong"
+      }
+    },
+    {
+      "id": "en-c08-018",
+      "text": "kilo",
+      "pos": "noun",
+      "meaning": {
+        "en": "1,000 grams.",
+        "ja": "キロ",
+        "ms": "kilo"
+      }
+    },
+    {
+      "id": "en-c08-019",
+      "text": "pair",
+      "pos": "noun",
+      "meaning": {
+        "en": "Two that go together: shoes.",
+        "ja": "一足・一組",
+        "ms": "pasang"
+      },
+      "note": {
+        "en": "“A pair of shoes”, and “a pair of trousers”, too.",
+        "ja": "ズボンも a pair of trousers と言います。",
+        "ms": "“A pair of shoes”, dan juga “a pair of trousers”."
+      }
+    },
+    {
+      "id": "en-c08-020",
+      "text": "apple",
+      "pos": "noun",
+      "meaning": {
+        "en": "A round red or green fruit.",
+        "ja": "りんご",
+        "ms": "epal"
+      }
+    },
+    {
+      "id": "en-c08-021",
+      "text": "banana",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long yellow fruit.",
+        "ja": "バナナ",
+        "ms": "pisang"
+      }
+    },
+    {
+      "id": "en-c08-022",
+      "text": "onion",
+      "pos": "noun",
+      "meaning": {
+        "en": "A vegetable that makes you cry.",
+        "ja": "玉ねぎ",
+        "ms": "bawang"
+      }
+    },
+    {
+      "id": "en-c08-023",
+      "text": "cheese",
+      "pos": "noun",
+      "meaning": {
+        "en": "Yellow or white food from milk.",
+        "ja": "チーズ",
+        "ms": "keju"
+      }
+    },
+    {
+      "id": "en-c08-024",
+      "text": "cake",
+      "pos": "noun",
+      "meaning": {
+        "en": "Sweet food for a birthday.",
+        "ja": "ケーキ",
+        "ms": "kek"
+      }
+    },
+    {
+      "id": "en-c08-025",
+      "text": "shirt",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear it with a tie at work.",
+        "ja": "シャツ・ワイシャツ",
+        "ms": "kemeja, baju"
+      },
+      "near": [
+        "jacket"
+      ]
+    },
+    {
+      "id": "en-c08-026",
+      "text": "trousers",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear them on your legs.",
+        "ja": "ズボン",
+        "ms": "seluar"
+      },
+      "note": {
+        "en": "Always plural: “these trousers are …”. Americans say “pants”.",
+        "ja": "いつも複数形です。「パンツ」はイギリス英語では下着の意味になります。",
+        "ms": "Sentiasa jamak: “these trousers are …”."
+      }
+    },
+    {
+      "id": "en-c08-027",
+      "text": "shoes",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear them on your feet.",
+        "ja": "靴",
+        "ms": "kasut"
+      }
+    },
+    {
+      "id": "en-c08-028",
+      "text": "socks",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear them in your shoes.",
+        "ja": "靴下",
+        "ms": "stoking"
+      }
+    },
+    {
+      "id": "en-c08-029",
+      "text": "jacket",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short coat for cold offices.",
+        "ja": "上着・ジャケット",
+        "ms": "jaket"
+      },
+      "near": [
+        "shirt"
+      ]
+    },
+    {
+      "id": "en-c08-030",
+      "text": "hat",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear it on your head.",
+        "ja": "帽子",
+        "ms": "topi"
+      }
+    },
+    {
+      "id": "en-c08-031",
+      "text": "umbrella",
+      "pos": "noun",
+      "meaning": {
+        "en": "It keeps you dry in the rain.",
+        "ja": "傘",
+        "ms": "payung"
+      }
+    },
+    {
+      "id": "en-c08-032",
+      "text": "yellow",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The colour of a banana.",
+        "ja": "黄色い",
+        "ms": "kuning"
+      }
+    },
+    {
+      "id": "en-c08-033",
+      "text": "wear",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have clothes on your body.",
+        "ja": "着ている・身に着ける",
+        "ms": "memakai"
+      },
+      "note": {
+        "en": "One word for 着る, はく and かぶる: wear a shirt, shoes, a hat.",
+        "ja": "着る・はく・かぶる、全部 wear です。",
+        "ms": "Satu perkataan untuk baju, kasut dan topi."
+      }
+    },
+    {
+      "id": "en-c08-034",
+      "text": "try on",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put on clothes to see if they fit.",
+        "ja": "試着する。",
+        "ms": "mencuba (pakaian)"
+      }
+    },
+    {
+      "id": "en-c08-035",
+      "text": "fitting room",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small room in a shop where you try on clothes.",
+        "ja": "試着室",
+        "ms": "bilik persalinan"
+      }
+    },
+    {
+      "id": "en-c08-036",
+      "text": "size",
+      "pos": "noun",
+      "meaning": {
+        "en": "How big something is (shoe size 42).",
+        "ja": "サイズ",
+        "ms": "saiz"
+      }
+    },
+    {
+      "id": "en-c08-037",
+      "text": "medium",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not small and not large: M.",
+        "ja": "Mサイズの・中くらいの",
+        "ms": "sederhana (saiz M)"
+      }
+    },
+    {
+      "id": "en-c08-038",
+      "text": "large",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Big: L.",
+        "ja": "Lサイズの・大きい",
+        "ms": "besar (saiz L)"
+      }
+    },
+    {
+      "id": "en-c08-039",
+      "text": "these",
+      "pos": "determiner",
+      "meaning": {
+        "en": "More than one “this”.",
+        "ja": "これらの・この（複数）",
+        "ms": "ini (lebih daripada satu)"
+      },
+      "note": {
+        "en": "this shoe, these shoes; that bag, those bags.",
+        "ja": "this → these、that → those と変わります。",
+        "ms": "this → these, that → those."
+      },
+      "near": [
+        "those"
+      ]
+    },
+    {
+      "id": "en-c08-040",
+      "text": "those",
+      "pos": "determiner",
+      "meaning": {
+        "en": "More than one “that”.",
+        "ja": "それらの・あの（複数）",
+        "ms": "itu (lebih daripada satu)"
+      },
+      "near": [
+        "these"
+      ]
+    },
+    {
+      "id": "en-c08-041",
+      "text": "another",
+      "pos": "determiner",
+      "meaning": {
+        "en": "One more; a different one.",
+        "ja": "もう一つの・別の",
+        "ms": "satu lagi, yang lain"
+      }
+    },
+    {
+      "id": "en-c08-042",
+      "text": "sold out",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The shop has no more.",
+        "ja": "売り切れの",
+        "ms": "habis dijual"
+      }
+    },
+    {
+      "id": "en-c08-043",
+      "text": "exchange",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give something back and get another one instead.",
+        "ja": "交換する、交換。",
+        "ms": "menukar"
+      }
+    },
+    {
+      "id": "en-c08-044",
+      "text": "open",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can go into the shop now.",
+        "ja": "営業中の・開いている",
+        "ms": "buka, dibuka"
+      }
+    },
+    {
+      "id": "en-c08-045",
+      "text": "closed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You cannot go into the shop now.",
+        "ja": "閉まっている",
+        "ms": "tutup"
+      }
+    },
+    {
+      "id": "en-c08-046",
+      "text": "plastic bag",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thin bag from a shop, often 20 sen.",
+        "ja": "レジ袋",
+        "ms": "beg plastik"
+      }
+    },
+    {
+      "id": "en-c08-047",
+      "text": "gift",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something you give to a person you like.",
+        "ja": "贈り物・プレゼント",
+        "ms": "hadiah"
+      }
+    },
+    {
+      "id": "en-c08-048",
+      "text": "birthday",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day of the year when you were a new baby.",
+        "ja": "誕生日",
+        "ms": "hari jadi"
+      }
+    },
+    {
+      "id": "en-c08-049",
+      "text": "customer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who buys in a shop.",
+        "ja": "お客さん",
+        "ms": "pelanggan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c08-f01",
+      "pattern": "I need some ___. / I don't need any ___.",
+      "sentences": [
+        {
+          "text": "I need some eggs and some rice.",
+          "meaning": {
+            "en": "You want to cook, but the kitchen has no food. You think of two things.",
+            "ja": "卵とお米が要ります。",
+            "ms": "Saya perlukan telur dan beras."
+          }
+        },
+        {
+          "text": "We don't need any milk.",
+          "meaning": {
+            "en": "You look at home: there are three boxes of the white drink.",
+            "ja": "牛乳は要りません。",
+            "ms": "Kita tidak perlukan susu."
+          }
+        },
+        {
+          "text": "Do we have any onions?",
+          "meaning": {
+            "en": "You want to make soup. You ask at home about the vegetable that makes you cry.",
+            "ja": "玉ねぎはある？",
+            "ms": "Kita ada bawang?"
+          }
+        },
+        {
+          "text": "There isn't any bread.",
+          "meaning": {
+            "en": "You want breakfast, but the box is empty.",
+            "ja": "パンが全然ありません。",
+            "ms": "Tiada roti langsung."
+          }
+        },
+        {
+          "text": "I'd like some water, please.",
+          "meaning": {
+            "en": "You are thirsty in a restaurant.",
+            "ja": "お水をください。",
+            "ms": "Saya mahu air."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f02",
+      "pattern": "a ___ of ___",
+      "sentences": [
+        {
+          "text": "Can I have a cup of tea, please?",
+          "meaning": {
+            "en": "You are at a friend's home. You want something hot from leaves.",
+            "ja": "紅茶を一杯いただけますか。",
+            "ms": "Boleh saya dapatkan secawan teh?"
+          }
+        },
+        {
+          "text": "Two bottles of water, please.",
+          "meaning": {
+            "en": "It is hot. You and a friend are thirsty, and you want to take the drink with you.",
+            "ja": "水を二本ください。",
+            "ms": "Minta dua botol air."
+          }
+        },
+        {
+          "text": "I want a kilo of chicken and a packet of noodles.",
+          "meaning": {
+            "en": "At the market, you buy 1,000 grams of meat and one small bag.",
+            "ja": "鶏肉1キロと麺を一袋ほしいです。",
+            "ms": "Saya mahu sekilo ayam dan sebungkus mi."
+          }
+        },
+        {
+          "text": "Would you like a piece of cake?",
+          "meaning": {
+            "en": "It is your birthday. You have something sweet for a colleague.",
+            "ja": "ケーキを一切れいかがですか。",
+            "ms": "Anda mahu sepotong kek?"
+          }
+        },
+        {
+          "text": "I drink eight glasses of water every day.",
+          "meaning": {
+            "en": "You think it is good for you: one, two, three … eight.",
+            "ja": "毎日、水をコップ8杯飲みます。",
+            "ms": "Saya minum lapan gelas air setiap hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f03",
+      "pattern": "How many ___? / How much ___?",
+      "sentences": [
+        {
+          "text": "How many bananas do you want?",
+          "meaning": {
+            "en": "You sell yellow fruit. A customer stands in front of you.",
+            "ja": "バナナは何本ほしいですか。",
+            "ms": "Berapa biji pisang yang anda mahu?"
+          }
+        },
+        {
+          "text": "How much rice do we need?",
+          "meaning": {
+            "en": "You cook for ten people. Two kilos? Three?",
+            "ja": "お米はどのくらい要りますか。",
+            "ms": "Berapa banyak beras yang kita perlukan?"
+          }
+        },
+        {
+          "text": "How many people are there?",
+          "meaning": {
+            "en": "You work in a restaurant. A family wants a table.",
+            "ja": "何名様ですか。",
+            "ms": "Berapa orang?"
+          }
+        },
+        {
+          "text": "There are a lot of customers today.",
+          "meaning": {
+            "en": "You work in a shop. It is Saturday, and you are very busy.",
+            "ja": "今日はお客さんがたくさんいます。",
+            "ms": "Hari ini ramai pelanggan."
+          }
+        },
+        {
+          "text": "We don't have enough money.",
+          "meaning": {
+            "en": "The price is 90 ringgit. You two have 80.",
+            "ja": "お金が足りません。",
+            "ms": "Wang kita tidak cukup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f04",
+      "pattern": "I'm looking for ___.",
+      "sentences": [
+        {
+          "text": "I'm looking for a white shirt.",
+          "meaning": {
+            "en": "You have a new job. You tell the shop worker what you want to wear.",
+            "ja": "白いシャツを探しています。",
+            "ms": "Saya mencari kemeja putih."
+          }
+        },
+        {
+          "text": "I'm looking for a gift for my wife.",
+          "meaning": {
+            "en": "It is her birthday on Friday. You want to buy something nice.",
+            "ja": "妻へのプレゼントを探しています。",
+            "ms": "Saya mencari hadiah untuk isteri saya."
+          }
+        },
+        {
+          "text": "What are you looking for?",
+          "meaning": {
+            "en": "You work in a shop. A customer walks up and down and does not find it.",
+            "ja": "何をお探しですか。",
+            "ms": "Anda mencari apa?"
+          }
+        },
+        {
+          "text": "Do you sell umbrellas?",
+          "meaning": {
+            "en": "It rains. You go into a shop and ask.",
+            "ja": "傘は売っていますか。",
+            "ms": "Anda ada jual payung?"
+          }
+        },
+        {
+          "text": "Sorry, those hats are sold out.",
+          "meaning": {
+            "en": "A customer wants something for her head. The shop has no more.",
+            "ja": "すみません、あの帽子は売り切れです。",
+            "ms": "Maaf, topi itu sudah habis dijual."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f05",
+      "pattern": "Do you have this in ___?",
+      "sentences": [
+        {
+          "text": "Do you have this in a large?",
+          "meaning": {
+            "en": "You like a shirt, but it is too small. You want the next size.",
+            "ja": "これのLサイズはありますか。",
+            "ms": "Ini ada saiz L?"
+          }
+        },
+        {
+          "text": "Do you have these shoes in black?",
+          "meaning": {
+            "en": "You like them, but they are white.",
+            "ja": "この靴の黒はありますか。",
+            "ms": "Kasut ini ada warna hitam?"
+          }
+        },
+        {
+          "text": "Do you have this jacket in medium?",
+          "meaning": {
+            "en": "The one in your hand is too big for you.",
+            "ja": "この上着のMサイズはありますか。",
+            "ms": "Jaket ini ada saiz M?"
+          }
+        },
+        {
+          "text": "What size are you?",
+          "meaning": {
+            "en": "You work in a shoe shop. You ask before you look for a box.",
+            "ja": "サイズはいくつですか。",
+            "ms": "Apakah saiz anda?"
+          }
+        },
+        {
+          "text": "Can I have another colour, please?",
+          "meaning": {
+            "en": "You do not like the yellow bag. You ask for a different one.",
+            "ja": "別の色をいただけますか。",
+            "ms": "Boleh saya dapatkan warna lain?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f06",
+      "pattern": "These / Those ___ are ___.",
+      "sentences": [
+        {
+          "text": "These trousers are too long.",
+          "meaning": {
+            "en": "You look at your legs. You need a shorter pair.",
+            "ja": "このズボンは長すぎます。",
+            "ms": "Seluar ini terlalu panjang."
+          }
+        },
+        {
+          "text": "Those apples are fresher than these.",
+          "meaning": {
+            "en": "Two boxes of red fruit. The ones far from you are from this morning.",
+            "ja": "あのりんごの方がこれより新鮮です。",
+            "ms": "Epal itu lebih segar daripada yang ini."
+          }
+        },
+        {
+          "text": "How much are these socks?",
+          "meaning": {
+            "en": "You hold two small things for your feet. You ask the price.",
+            "ja": "この靴下はいくらですか。",
+            "ms": "Berapa harga stoking ini?"
+          }
+        },
+        {
+          "text": "She's wearing those yellow shoes again!",
+          "meaning": {
+            "en": "You see a friend. Her feet are the colour of a banana, for the third time this week.",
+            "ja": "彼女、またあの黄色い靴を履いていますね！",
+            "ms": "Dia pakai kasut kuning itu lagi!"
+          }
+        },
+        {
+          "text": "I like those shoes. Are they expensive?",
+          "meaning": {
+            "en": "You see a nice pair in the window, a little far from you.",
+            "ja": "あの靴、いいですね。高いですか。",
+            "ms": "Saya suka kasut itu. Mahalkah?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c08-f07",
+      "pattern": "Can I ___, please?",
+      "sentences": [
+        {
+          "text": "Can I try these on?",
+          "meaning": {
+            "en": "You have a pair of trousers in your hand. You want to see if they are your size.",
+            "ja": "これを試着してもいいですか。",
+            "ms": "Boleh saya cuba ini?"
+          }
+        },
+        {
+          "text": "Can I exchange this, please?",
+          "meaning": {
+            "en": "The shirt from last week is too small. You want a bigger one.",
+            "ja": "これを交換できますか。",
+            "ms": "Boleh saya tukar ini?"
+          }
+        },
+        {
+          "text": "Is the shop open on Sunday?",
+          "meaning": {
+            "en": "You want to come at the weekend. You ask about the last day.",
+            "ja": "店は日曜日に開いていますか。",
+            "ms": "Kedai buka pada hari Ahad?"
+          }
+        },
+        {
+          "text": "Sorry, the fitting room is closed now.",
+          "meaning": {
+            "en": "A customer wants to try on a shirt, but you clean the small room.",
+            "ja": "すみません、試着室は今閉まっています。",
+            "ms": "Maaf, bilik persalinan ditutup sekarang."
+          }
+        },
+        {
+          "text": "I don't need a plastic bag, thanks.",
+          "meaning": {
+            "en": "You have your own bag. The shop worker gives you one for 20 sen.",
+            "ja": "レジ袋は要りません。ありがとう。",
+            "ms": "Saya tidak perlukan beg plastik, terima kasih."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A shirt for work",
+      "ja": "仕事用のシャツ",
+      "ms": "Kemeja untuk kerja"
+    },
+    "lines": [
+      {
+        "id": "en-c08-s01",
+        "speaker": "Shop assistant",
+        "text": "Hello. Can I help you?",
+        "meaning": {
+          "ja": "いらっしゃいませ。何かお探しですか。",
+          "ms": "Helo. Boleh saya bantu?"
+        }
+      },
+      {
+        "id": "en-c08-s02",
+        "speaker": "Mr Suzuki",
+        "text": "Yes, please. I'm looking for a shirt for work.",
+        "meaning": {
+          "ja": "はい。仕事用のシャツを探しています。",
+          "ms": "Ya. Saya mencari kemeja untuk bekerja."
+        },
+        "wrong": [
+          {
+            "text": "Yes, please. I'm looking at a shirt for work.",
+            "why": {
+              "en": "“Look at” is to see it. To try to find, say “look for”.",
+              "ja": "look at は「見る」、「探す」は look for です。",
+              "ms": "“Look at” = melihat. “Look for” = mencari."
+            }
+          },
+          {
+            "text": "No, thank you. I'm looking for a shirt for work.",
+            "why": {
+              "en": "He wants help, so not “No, thank you”.",
+              "ja": "手伝ってほしいので No, thank you では合いません。",
+              "ms": "Dia mahukan bantuan, jadi bukan “No, thank you”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s03",
+        "speaker": "Shop assistant",
+        "text": "What size do you need?",
+        "meaning": {
+          "ja": "サイズはいくつですか。",
+          "ms": "Saiz apa yang encik perlukan?"
+        },
+        "wrong": [
+          {
+            "text": "What time do you need?",
+            "why": {
+              "en": "She wants S, M or L, not the time.",
+              "ja": "聞きたいのはサイズです。時間ではありません。",
+              "ms": "Dia mahu tahu saiz, bukan masa."
+            }
+          },
+          {
+            "text": "How many ringgit do you need?",
+            "why": {
+              "en": "She asks about the shirt, not about his money.",
+              "ja": "シャツの話です。お金を貸す場面ではありません。",
+              "ms": "Dia bertanya tentang baju, bukan wang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s04",
+        "speaker": "Mr Suzuki",
+        "text": "Medium, I think. Do you have any white ones?",
+        "meaning": {
+          "ja": "Mだと思います。白いのはありますか。",
+          "ms": "Rasanya M. Ada yang putih?"
+        },
+        "wrong": [
+          {
+            "text": "Medium, I think. Do you have any white rice?",
+            "why": {
+              "en": "He wants a shirt, not food.",
+              "ja": "シャツを探しています。食べ物ではありません。",
+              "ms": "Dia mencari baju, bukan makanan."
+            }
+          },
+          {
+            "text": "Seven o'clock, I think. Do you have any white ones?",
+            "why": {
+              "en": "That is a time. She asks his size.",
+              "ja": "それは時刻です。サイズを聞かれています。",
+              "ms": "Itu masa. Dia bertanya saiz."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s05",
+        "speaker": "Shop assistant",
+        "text": "Yes, these are very popular. Would you like to try one on?",
+        "meaning": {
+          "ja": "はい、こちらはとても人気です。試着なさいますか。",
+          "ms": "Ya, yang ini sangat popular. Mahu cuba?"
+        },
+        "wrong": [
+          {
+            "text": "Yes, this are very popular. Would you like to try one on?",
+            "why": {
+              "en": "With “are”, say “these”.",
+              "ja": "are と一緒に使うのは these です。",
+              "ms": "Dengan “are”, gunakan “these”."
+            }
+          },
+          {
+            "text": "No, these are sold out. Would you like to try one on?",
+            "why": {
+              "en": "He cannot try on a shirt that the shop does not have.",
+              "ja": "売り切れのシャツは試着できません。",
+              "ms": "Baju yang habis dijual tidak boleh dicuba."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s06",
+        "speaker": "Mr Suzuki",
+        "text": "Thank you. Where is the fitting room?",
+        "meaning": {
+          "ja": "ありがとうございます。試着室はどこですか。",
+          "ms": "Terima kasih. Bilik persalinan di mana?"
+        },
+        "wrong": [
+          {
+            "text": "Thank you. Where is the petrol station?",
+            "why": {
+              "en": "He wants to try on the shirt here.",
+              "ja": "ここでシャツを試着したいのです。",
+              "ms": "Dia mahu mencuba baju di sini."
+            }
+          },
+          {
+            "text": "Thank you. When is the fitting room?",
+            "why": {
+              "en": "For a place, ask “Where”.",
+              "ja": "場所を聞くので Where です。",
+              "ms": "Untuk tempat, gunakan “Where”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s07",
+        "speaker": "Shop assistant",
+        "text": "It's over there, next to the shoes.",
+        "meaning": {
+          "ja": "あちら、靴の隣です。",
+          "ms": "Di sana, di sebelah kasut."
+        },
+        "wrong": [
+          {
+            "text": "It's over there, next to the evening.",
+            "why": {
+              "en": "“Evening” is a time. A place needs a thing next to it.",
+              "ja": "evening は時間です。場所の説明になりません。",
+              "ms": "“Evening” ialah masa, bukan tempat."
+            }
+          },
+          {
+            "text": "They're over there, next to the shoes.",
+            "why": {
+              "en": "One room, so “it”.",
+              "ja": "部屋は一つなので it です。",
+              "ms": "Satu bilik, jadi “it”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s08",
+        "speaker": "Mr Suzuki",
+        "text": "This one is too small. Do you have it in a large?",
+        "meaning": {
+          "ja": "これは小さすぎます。Lサイズはありますか。",
+          "ms": "Yang ini terlalu kecil. Ada saiz L?"
+        },
+        "wrong": [
+          {
+            "text": "This one is too big. Do you have it in a large?",
+            "why": {
+              "en": "If it is too big, he needs a smaller one.",
+              "ja": "大きすぎるなら、もっと小さいサイズが必要です。",
+              "ms": "Jika terlalu besar, dia perlukan yang lebih kecil."
+            }
+          },
+          {
+            "text": "This one is too small. Do you have it in a small?",
+            "why": {
+              "en": "He needs a bigger size, not S.",
+              "ja": "小さすぎるので、Sではなく大きいサイズが必要です。",
+              "ms": "Dia perlukan saiz yang lebih besar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s09",
+        "speaker": "Shop assistant",
+        "text": "Yes, here you are. How many do you want?",
+        "meaning": {
+          "ja": "はい、どうぞ。何枚ご入り用ですか。",
+          "ms": "Ya, silakan. Berapa helai yang encik mahu?"
+        },
+        "wrong": [
+          {
+            "text": "Yes, here you are. How much do you want?",
+            "why": {
+              "en": "We can count shirts, so “How many”.",
+              "ja": "シャツは数えられるので How many です。",
+              "ms": "Baju boleh dikira, jadi “How many”."
+            }
+          },
+          {
+            "text": "Sorry, here you are. How many do you want?",
+            "why": {
+              "en": "She has the shirt, so there is nothing to be sorry for.",
+              "ja": "シャツがあったので、謝る必要はありません。",
+              "ms": "Baju itu ada, jadi tidak perlu minta maaf."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c08-s10",
+        "speaker": "Mr Suzuki",
+        "text": "Two, please. And I don't need a bag.",
+        "meaning": {
+          "ja": "二枚お願いします。袋は要りません。",
+          "ms": "Dua. Dan saya tidak perlukan beg."
+        },
+        "wrong": [
+          {
+            "text": "Two kilos, please. And I don't need a bag.",
+            "why": {
+              "en": "We do not buy shirts by the kilo.",
+              "ja": "シャツはキロでは買いません。",
+              "ms": "Baju tidak dibeli mengikut kilo."
+            }
+          },
+          {
+            "text": "Two, please. And I don't need some bag.",
+            "why": {
+              "en": "With “don't”, say “a” or “any”, not “some”.",
+              "ja": "don't と一緒なら a か any です。some は使いません。",
+              "ms": "Dengan “don't”, gunakan “a” atau “any”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c08-001",
+      "en-c08-003",
+      "en-c08-005",
+      "en-c08-006",
+      "en-c08-007",
+      "en-c08-008",
+      "en-c08-009",
+      "en-c08-010",
+      "en-c08-012",
+      "en-c08-013",
+      "en-c08-014",
+      "en-c08-017",
+      "en-c08-018",
+      "en-c08-025",
+      "en-c08-026",
+      "en-c08-027",
+      "en-c08-034",
+      "en-c08-036",
+      "en-c08-038",
+      "en-c08-039",
+      "en-c08-040"
+    ],
+    "patterns": [
+      "en-c08-f01",
+      "en-c08-f02",
+      "en-c08-f03",
+      "en-c08-f05",
+      "en-c08-f07"
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 5,
+  "title": {
+    "text": "My favourite restaurant",
+    "meaning": {
+      "ja": "お気に入りのレストラン",
+      "ms": "Restoran kegemaran saya"
+    }
+  },
+  "setting": {
+    "en": "Kenji writes about a place near his office.",
+    "ja": "ケンジさんが会社の近くの店について書いています。",
+    "ms": "Kenji menulis tentang sebuah tempat makan dekat dengan pejabatnya."
+  },
+  "patterns": [
+    "en-c05-f02",
+    "en-c05-f03",
+    "en-c05-f04",
+    "en-c05-f05",
+    "en-c05-f06",
+    "en-c05-f07"
+  ],
+  "pools": {
+    "dish": [
+      {
+        "text": "chicken rice",
+        "meaning": {
+          "ja": "チキンライス",
+          "ms": "nasi ayam"
+        }
+      },
+      {
+        "text": "fish soup",
+        "meaning": {
+          "ja": "魚のスープ",
+          "ms": "sup ikan"
+        }
+      },
+      {
+        "text": "noodles with egg",
+        "meaning": {
+          "ja": "卵入りの麺",
+          "ms": "mi dengan telur"
+        }
+      },
+      {
+        "text": "rice with vegetables",
+        "meaning": {
+          "ja": "野菜とご飯",
+          "ms": "nasi dengan sayur"
+        }
+      }
+    ],
+    "table": [
+      {
+        "text": "red",
+        "meaning": {
+          "ja": "赤い",
+          "ms": "merah"
+        }
+      },
+      {
+        "text": "blue",
+        "meaning": {
+          "ja": "青い",
+          "ms": "biru"
+        }
+      },
+      {
+        "text": "green",
+        "meaning": {
+          "ja": "緑の",
+          "ms": "hijau"
+        }
+      },
+      {
+        "text": "white",
+        "meaning": {
+          "ja": "白い",
+          "ms": "putih"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "coffee",
+        "meaning": {
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      },
+      {
+        "text": "tea",
+        "meaning": {
+          "ja": "紅茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "juice",
+        "meaning": {
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      }
+    ],
+    "prob": [
+      {
+        "text": "noisy",
+        "meaning": {
+          "ja": "うるさすぎる",
+          "ms": "bising"
+        }
+      },
+      {
+        "text": "hot",
+        "meaning": {
+          "ja": "暑すぎる",
+          "ms": "panas"
+        }
+      },
+      {
+        "text": "busy",
+        "meaning": {
+          "ja": "混みすぎる",
+          "ms": "sibuk"
+        }
+      }
+    ],
+    "price": [
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8",
+          "ms": "lapan"
+        }
+      },
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15",
+          "ms": "lima belas"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Kenji",
+      "text": "My favourite restaurant is near my office. It's old, but it's very clean.",
+      "meaning": {
+        "ja": "お気に入りのレストランは会社の近くにあります。古いですが、とても清潔です。",
+        "ms": "Restoran kegemaran saya dekat dengan pejabat. Tempatnya lama, tetapi sangat bersih."
+      }
+    },
+    {
+      "who": "Kenji",
+      "text": "The tables are {table}, and the menu is small.",
+      "meaning": {
+        "ja": "テーブルは{table}色で、メニューは少しだけです。",
+        "ms": "Mejanya {table} dan menunya ringkas."
+      }
+    },
+    {
+      "who": "Kenji",
+      "text": "I always order {dish}, because it's delicious and it's only {price} ringgit.",
+      "meaning": {
+        "ja": "おいしくて{price}リンギットだけなので、いつも{dish}を注文します。",
+        "ms": "Saya sentiasa memesan {dish} kerana sedap dan harganya {price} ringgit sahaja."
+      }
+    },
+    {
+      "who": "Kenji",
+      "text": "I drink {drink} without sugar. The {drink} here is too sweet for me!",
+      "meaning": {
+        "ja": "{drink}は砂糖なしで飲みます。ここの{drink}は私には甘すぎるんです！",
+        "ms": "Saya minum {drink} tanpa gula. {drink} di sini terlalu manis untuk saya!"
+      }
+    },
+    {
+      "who": "Kenji",
+      "text": "At one o'clock it's too {prob}, so I have lunch at twelve.",
+      "meaning": {
+        "ja": "1時は{prob}ので、12時に食べます。",
+        "ms": "Pukul satu terlalu {prob}, jadi saya makan pukul dua belas."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "dish",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kenji always order?",
+          "ja": "ケンジさんはいつも何を注文しますか。",
+          "ms": "Apakah yang Kenji sentiasa pesan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "table",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What colour are the tables?",
+          "ja": "テーブルは何色ですか。",
+          "ms": "Apakah warna mejanya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many ringgit is it?",
+          "ja": "それは何リンギットですか。",
+          "ms": "Berapa ringgitkah harganya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "prob",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why doesn't he go at one o'clock? It's too …",
+          "ja": "1時に行かないのはなぜですか。……から。",
+          "ms": "Mengapakah dia tidak pergi pukul satu? Terlalu …"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "drink",
+      "q": {
+        "text": "I drink {drink} without sugar.",
+        "meaning": {
+          "en": "He drinks {drink} without sugar.",
+          "ja": "{drink}を砂糖なしで飲みます。",
+          "ms": "Dia minum {drink} tanpa gula."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "dish",
+      "q": {
+        "text": "I always order {dish}.",
+        "meaning": {
+          "en": "He always orders {dish}.",
+          "ja": "いつも{dish}を注文します。",
+          "ms": "Dia sentiasa memesan {dish}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "table",
+      "q": {
+        "text": "The tables are {table}.",
+        "meaning": {
+          "en": "The tables are {table}.",
+          "ja": "テーブルは{table}色です。",
+          "ms": "Mejanya {table}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he say about the place?",
+          "ja": "店についてどう言っていますか。",
+          "ms": "Apakah yang dia katakan tentang tempat itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "It's new and clean.",
+          "meaning": {
+            "en": "Not old.",
+            "ja": "新しくて清潔。",
+            "ms": "Baharu dan bersih."
+          }
+        },
+        {
+          "text": "It's old but clean.",
+          "meaning": {
+            "en": "Many years, but no dirt.",
+            "ja": "古いが清潔。",
+            "ms": "Lama tetapi bersih."
+          }
+        },
+        {
+          "text": "It's old and dirty.",
+          "meaning": {
+            "en": "Many years, and not clean.",
+            "ja": "古くて汚い。",
+            "ms": "Lama dan kotor."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does he have lunch?",
+          "ja": "昼ごはんは何時ですか。",
+          "ms": "Bilakah dia makan tengah hari?"
+        }
+      },
+      "options": [
+        {
+          "text": "At twelve.",
+          "meaning": {
+            "en": "12:00",
+            "ja": "12時",
+            "ms": "Pukul dua belas"
+          }
+        },
+        {
+          "text": "At one.",
+          "meaning": {
+            "en": "1:00",
+            "ja": "1時",
+            "ms": "Pukul satu"
+          }
+        },
+        {
+          "text": "Before work.",
+          "meaning": {
+            "en": "In the morning",
+            "ja": "仕事の前",
+            "ms": "Sebelum bekerja"
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
