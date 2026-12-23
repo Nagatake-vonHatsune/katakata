@@ -1,4 +1,5 @@
 // Sedia Kelas, Main (mini-games) and Jaring Kata screens.
+import { firstStepsUrl } from '../core/bridge';
 import { content, frameMeaning, gloss, srsKey, support } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
@@ -113,9 +114,14 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
 }
 
 /** Another course's drills for a chapter: one button to its pack. */
-function courseDrills(chapter: number, nav: ModeNav): HTMLElement | null {
+function courseDrills(chapter: number, nav: ModeNav): Array<HTMLElement | null> {
   const p = drillPack(chapter);
-  return p ? button(`🎯 ${t('mode.latihan')} · ${p.title.text}`, () => nav.go(`latihan/${p.id}`), 'btn btn-wide latihan-btn') : null;
+  const more = course === 'en' ? firstStepsUrl(chapter) : null;
+  return [
+    p ? button(`🎯 ${t('mode.latihan')} · ${p.title.text}`, () => nav.go(`latihan/${p.id}`), 'btn btn-wide latihan-btn') : null,
+    // The same subject by phrase, in Hanashishou's «First steps» (its return button comes back here).
+    more ? h('a', { class: 'btn btn-wide link-btn first-steps-link', href: more, target: '_blank', rel: 'noopener' }, '💬 ' + t('sedia.first_steps') + ' ↗') : null,
+  ];
 }
 
 /** The Malay course's drills, each on the chapter that teaches its words. */

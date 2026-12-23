@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { packs } from 'virtual:katakata-content';
 import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../../src/core/bacaan';
 import { activities, buildSlides } from '../../src/core/classroom';
+import { firstStepsUrl } from '../../src/core/bridge';
 import { content, contentFor, setCourse, withCourse } from '../../src/core/content';
 import { course, COURSES, courseAvailable, readRoute, routeIn, savedCourse, stampCourse } from '../../src/core/course';
 import { setLang, t } from '../../src/core/i18n';
@@ -220,5 +221,16 @@ describe('strings that name the language being learnt', () => {
       setCourse('ms');
     }
     setLang('en');
+  });
+});
+
+describe('links from the English course to Hanashishou', () => {
+  it('every chapter but comparing has a First steps chapter, and the way back is that chapter', () => {
+    for (let n = 1; n <= 9; n++) {
+      const url = firstStepsUrl(n);
+      if (n === 6) expect(url).toBeNull();
+      else expect(new URLSearchParams(url!.split('?')[1]).get('back')).toBe(`#/en/sedia/${n}`);
+    }
+    expect(firstStepsUrl(10)).toBeNull();
   });
 });

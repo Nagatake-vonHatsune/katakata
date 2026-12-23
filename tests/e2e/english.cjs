@@ -396,6 +396,7 @@ async function fits(page, what) {
     await page.waitForSelector('.course-switch [data-course="ms"].on');
     assert((await page.locator('.semak-cta').count()) === 0, 'Malay Home has no idea to practise again');
     await page.goto(BASE + '#/en/sedia/3');
+    assert((await page.locator('.first-steps-link').getAttribute('href')) === 'https://hanashishou.vonhatsune.workers.dev/#/primer/numbers?target=en&from=katakata&back=%23%2Fen%2Fsedia%2F3', 'chapter 3 leads to First steps in Hanashishou, with the way back');
     await page.click('.latihan-btn');
     await hashIs(page, '#/en/latihan/c03');
 
