@@ -238,6 +238,10 @@ async function fits(page, what) {
       const asked = await page.locator('.bacaan-q').count();
       assert(asked >= 5, `chapter ${n}: the reading asks ${asked} questions`);
       await fits(page, `chapter ${n}, the reading`);
+      await page.locator('.bacaan-text[data-text="2"]').click();
+      await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"][data-part="2"] .bacaan-q`);
+      assert(page.url().endsWith(`#/en/bacaan/${n}/2`) && !/[{}]/.test(await page.locator('.screen.bacaan').innerText()), `chapter ${n}: Text 2 opens with every slot filled`);
+      await fits(page, `chapter ${n}, the second reading`);
     }
     await seed(page, 'ms', TEACHER);
 

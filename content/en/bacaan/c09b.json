@@ -1,0 +1,369 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 9,
+  "part": 2,
+  "title": {
+    "text": "A day at home",
+    "meaning": {
+      "ja": "家で過ごした日",
+      "ms": "Sehari di rumah"
+    }
+  },
+  "setting": {
+    "en": "Kenji writes in his book at night about the last few days.",
+    "ja": "ケンジさんが夜、この数日のことを日記に書いています。",
+    "ms": "Kenji menulis diari pada waktu malam tentang beberapa hari yang lalu."
+  },
+  "patterns": [
+    "en-c09-f01",
+    "en-c09-f02",
+    "en-c09-f03",
+    "en-c09-f05",
+    "en-c09-f06"
+  ],
+  "pools": {
+    "day": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "Tuesday",
+        "meaning": {
+          "ja": "火曜日",
+          "ms": "Selasa"
+        }
+      },
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "Rabu"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "my wife",
+        "meaning": {
+          "ja": "妻",
+          "ms": "isteri saya"
+        }
+      },
+      {
+        "text": "my brother",
+        "meaning": {
+          "ja": "兄",
+          "ms": "abang saya"
+        }
+      },
+      {
+        "text": "a friend",
+        "meaning": {
+          "ja": "友だち",
+          "ms": "seorang kawan"
+        }
+      }
+    ],
+    "min": [
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      },
+      {
+        "text": "thirty",
+        "meaning": {
+          "ja": "30",
+          "ms": "tiga puluh"
+        }
+      },
+      {
+        "text": "fifty",
+        "meaning": {
+          "ja": "50",
+          "ms": "lima puluh"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "before breakfast",
+        "meaning": {
+          "ja": "朝食の前",
+          "ms": "sebelum sarapan"
+        }
+      },
+      {
+        "text": "after lunch",
+        "meaning": {
+          "ja": "昼食のあと",
+          "ms": "selepas makan tengah hari"
+        }
+      },
+      {
+        "text": "after dinner",
+        "meaning": {
+          "ja": "夕食のあと",
+          "ms": "selepas makan malam"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "fruit",
+        "meaning": {
+          "ja": "果物",
+          "ms": "buah"
+        }
+      },
+      {
+        "text": "soup",
+        "meaning": {
+          "ja": "スープ",
+          "ms": "sup"
+        }
+      },
+      {
+        "text": "bread",
+        "meaning": {
+          "ja": "パン",
+          "ms": "roti"
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "swim in the sea",
+        "meaning": {
+          "ja": "海で泳ぐ",
+          "ms": "berenang di laut"
+        }
+      },
+      {
+        "text": "visit my parents",
+        "meaning": {
+          "ja": "両親を訪ねる",
+          "ms": "melawat ibu bapa saya"
+        }
+      },
+      {
+        "text": "play badminton",
+        "meaning": {
+          "ja": "バドミントンをする",
+          "ms": "main badminton"
+        }
+      },
+      {
+        "text": "watch a film",
+        "meaning": {
+          "ja": "映画を見る",
+          "ms": "menonton filem"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "On {day} I was sick, so I didn't go to work.",
+      "meaning": {
+        "ja": "{day}は具合が悪くて、仕事に行きませんでした。",
+        "ms": "Pada hari {day} saya sakit, jadi saya tidak pergi kerja."
+      }
+    },
+    {
+      "text": "I went to the clinic with {who}. We waited for {min} minutes!",
+      "meaning": {
+        "ja": "{who}とクリニックに行きました。{min}分も待ちました！",
+        "ms": "Saya pergi ke klinik dengan {who}. Kami tunggu {min} minit!"
+      }
+    },
+    {
+      "text": "The doctor was nice. I take my medicine {when}.",
+      "meaning": {
+        "ja": "お医者さんは親切でした。薬は{when}に飲みます。",
+        "ms": "Doktornya baik. Saya makan ubat {when}."
+      }
+    },
+    {
+      "text": "Last night two colleagues visited. They had some {gift} for me. It was delicious!",
+      "meaning": {
+        "ja": "昨日の夜、同僚が二人来てくれました。{gift}を持ってきてくれました。おいしかったです！",
+        "ms": "Malam tadi dua orang rakan sekerja datang melawat. Mereka bawa {gift} untuk saya. Sedap!"
+      }
+    },
+    {
+      "text": "Today I'm much better. I'll go to work tomorrow.",
+      "meaning": {
+        "ja": "今日はずっとよくなりました。明日は仕事に行きます。",
+        "ms": "Hari ini saya jauh lebih sihat. Esok saya akan pergi kerja."
+      }
+    },
+    {
+      "text": "And next weekend I'm going to {plan}!",
+      "meaning": {
+        "ja": "そして来週末は{plan}つもりです！",
+        "ms": "Dan hujung minggu depan saya akan {plan}!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did Kenji stay at home?",
+          "ja": "ケンジさんが仕事を休んだのは何曜日ですか。",
+          "ms": "Hari apakah Kenji tidak pergi kerja?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who went to the clinic with him?",
+          "ja": "だれと一緒にクリニックに行きましたか。",
+          "ms": "Siapakah yang pergi ke klinik dengan dia?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does he take his medicine?",
+          "ja": "薬はいつ飲みますか。",
+          "ms": "Bilakah dia makan ubat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "plan",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is he going to do next weekend?",
+          "ja": "来週末は何をするつもりですか。",
+          "ms": "Apakah yang akan dia buat hujung minggu depan?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "min",
+      "q": {
+        "text": "We waited for {min} minutes.",
+        "meaning": {
+          "en": "They waited for {min} minutes.",
+          "ja": "二人は{min}分待ちました。",
+          "ms": "Mereka tunggu {min} minit."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "gift",
+      "q": {
+        "text": "I ate some {gift} last night.",
+        "meaning": {
+          "en": "He ate {gift} last night.",
+          "ja": "昨日の夜、{gift}を食べました。",
+          "ms": "Dia makan {gift} malam tadi."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why didn't he go to work?",
+          "ja": "なぜ仕事に行かなかったのですか。",
+          "ms": "Mengapakah dia tidak pergi kerja?"
+        }
+      },
+      "options": [
+        {
+          "text": "He was sick.",
+          "meaning": {
+            "en": "He needed a doctor.",
+            "ja": "具合が悪かったから。",
+            "ms": "Dia sakit."
+          }
+        },
+        {
+          "text": "He was on holiday.",
+          "meaning": {
+            "en": "He had free days.",
+            "ja": "休暇中だったから。",
+            "ms": "Dia bercuti."
+          }
+        },
+        {
+          "text": "It rained a lot.",
+          "meaning": {
+            "en": "The weather was bad.",
+            "ja": "雨がたくさん降ったから。",
+            "ms": "Hujan lebat."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How is Kenji now?",
+          "ja": "ケンジさんは今、どうですか。",
+          "ms": "Bagaimanakah Kenji sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "Sad and hungry.",
+          "meaning": {
+            "en": "He has no food at home.",
+            "ja": "悲しくて、おなかがすいている。",
+            "ms": "Sedih dan lapar."
+          }
+        },
+        {
+          "text": "Much better.",
+          "meaning": {
+            "en": "Ready to work again.",
+            "ja": "ずっとよくなった。",
+            "ms": "Jauh lebih sihat."
+          }
+        },
+        {
+          "text": "Sick again.",
+          "meaning": {
+            "en": "Back at the clinic.",
+            "ja": "また具合が悪い。",
+            "ms": "Sakit semula."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

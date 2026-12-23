@@ -93,6 +93,10 @@ function rows(): Row[] {
     const p = JSON.parse(readFileSync(`content/bacaan/${f}`, 'utf8')) as { chapter: number; part?: number; questions: unknown[] };
     add('Bacaan', `bacaan:${p.chapter}${p.part === 2 ? ':2' : ''}`, p.questions.length, BACAAN_MIN);
   }
+  for (const f of readdirSync('content/en/bacaan').filter((x) => x.endsWith('.json')).sort()) {
+    const p = JSON.parse(readFileSync(`content/en/bacaan/${f}`, 'utf8')) as { chapter: number; part?: number; questions: unknown[] };
+    add('Reading (English)', `en:bacaan:${p.chapter}${p.part === 2 ? ':2' : ''}`, p.questions.length, BACAAN_MIN);
+  }
   return out;
 }
 
