@@ -7,6 +7,7 @@
 import { getLang, t } from '../core/i18n';
 import { course, coursePrefix } from '../core/course';
 import { support } from '../core/content';
+import { squash } from '../core/ja';
 import { askCount, build, passageFor, seeded, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
 import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
@@ -166,11 +167,12 @@ function passageText(shown: ShownPassage, withMeaning: boolean): HTMLElement {
   );
 }
 
-/** A question or option label: the Malay, with its meaning in the interface language (Malay interface: Malay only). */
+/** A question or option label: the Malay, with its meaning in the interface language (Malay interface: Malay only; the same
+ *  sentence twice, as in the Japanese course on a Japanese screen, is shown once). */
 function label(l: ShownLine): HTMLElement {
   const m = meaning(l);
   if (!l.ms) return h('span', null, m || l.en);
-  return h('span', null, h('span', { lang: course }, l.ms), m && m !== l.ms ? h('span', { class: 'muted small' }, ' · ' + m) : null);
+  return h('span', null, h('span', { lang: course }, l.ms), m && squash(m) !== squash(l.ms) ? h('span', { class: 'muted small' }, ' · ' + m) : null);
 }
 
 function questionsSection(shown: ShownPassage, v: View, redraw: () => void): HTMLElement {

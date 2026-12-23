@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 5,
+  "part": 2,
+  "title": {
+    "text": "{小|ちい}さい {店|みせ}、おいしい {料理|りょうり}",
+    "meaning": {
+      "en": "A small place with good food",
+      "ms": "Kedai kecil, masakan sedap"
+    }
+  },
+  "setting": {
+    "en": "Somebody writes about a restaurant on the internet.",
+    "ja": "レストランの感想がインターネットに書いてあります。",
+    "ms": "Seseorang menulis tentang sebuah restoran di internet."
+  },
+  "patterns": [
+    "ja-c05-f01",
+    "ja-c05-f02",
+    "ja-c05-f03",
+    "ja-c05-f05"
+  ],
+  "pools": {
+    "dish": [
+      {
+        "text": "{魚|さかな}",
+        "meaning": {
+          "en": "fish",
+          "ja": "魚",
+          "ms": "ikan"
+        }
+      },
+      {
+        "text": "{鶏肉|とりにく}",
+        "meaning": {
+          "en": "chicken",
+          "ja": "鶏肉",
+          "ms": "ayam"
+        }
+      },
+      {
+        "text": "ラーメン",
+        "meaning": {
+          "en": "ramen",
+          "ja": "ラーメン",
+          "ms": "ramen"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "{辛|から}い",
+        "meaning": {
+          "en": "spicy",
+          "ja": "辛い",
+          "ms": "pedas"
+        }
+      },
+      {
+        "text": "{甘|あま}い",
+        "meaning": {
+          "en": "sweet",
+          "ja": "甘い",
+          "ms": "manis"
+        }
+      },
+      {
+        "text": "{冷|つめ}たい",
+        "meaning": {
+          "en": "cold",
+          "ja": "冷たい",
+          "ms": "sejuk"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "お{茶|ちゃ}",
+        "meaning": {
+          "en": "tea",
+          "ja": "お茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "ジュース",
+        "meaning": {
+          "en": "juice",
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      },
+      {
+        "text": "コーヒー",
+        "meaning": {
+          "en": "coffee",
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "{月曜日|げつようび}",
+        "meaning": {
+          "en": "Monday",
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "{火曜日|かようび}",
+        "meaning": {
+          "en": "Tuesday",
+          "ja": "火曜日",
+          "ms": "Selasa"
+        }
+      },
+      {
+        "text": "{水曜日|すいようび}",
+        "meaning": {
+          "en": "Wednesday",
+          "ja": "水曜日",
+          "ms": "Rabu"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "この {店|みせ}‿は {小|ちい}さい‿です。でも、とても きれい‿です。{静|しず}か‿です。",
+      "meaning": {
+        "en": "This place is small, but it's very clean and quiet.",
+        "ms": "Kedai ini kecil, tetapi sangat bersih dan tenang."
+      }
+    },
+    {
+      "text": "{dish}‿が とても おいしい‿です。{高|たか}くない‿です。",
+      "meaning": {
+        "en": "The {dish} is delicious, and it isn't expensive.",
+        "ms": "{dish} di sini sangat sedap dan tidak mahal."
+      }
+    },
+    {
+      "text": "スープ‿は {少|すこ}し {why}‿です。だから、わたし‿は あまり {好|す}き‿じゃありません。",
+      "meaning": {
+        "en": "The soup is a little {why}, so I don't like it much.",
+        "ms": "Supnya sedikit {why}, jadi saya tidak berapa suka."
+      }
+    },
+    {
+      "text": "{飲|の}み{物|もの}‿は {drink}‿が いい‿です。",
+      "meaning": {
+        "en": "For a drink, the {drink} is good.",
+        "ms": "Untuk minuman, {drink} bagus."
+      }
+    },
+    {
+      "text": "{day}‿は {休|やす}み‿です。{土曜日|どようび}‿の {夜|よる}‿は {忙|いそが}しい‿です。{電話|でんわ}‿を お{願|ねが}いします。",
+      "meaning": {
+        "en": "It's closed on {day}. Saturday nights are busy, so please phone first.",
+        "ms": "Kedai tutup pada hari {day}. Malam Sabtu sibuk, jadi tolong telefon dahulu."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "dish",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the best thing to eat there?",
+          "ja": "何がおいしいですか。",
+          "ms": "Apakah makanan yang paling sedap di situ?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is wrong with the soup?",
+          "ja": "スープはどうですか。",
+          "ms": "Apakah yang tidak kena dengan sup itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "drink",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which drink does the writer suggest?",
+          "ja": "どの飲み物がいいですか。",
+          "ms": "Minuman apakah yang dicadangkan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day is the place closed?",
+          "ja": "店は何曜日が休みですか。",
+          "ms": "Hari apakah kedai itu tutup?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "dish",
+      "q": {
+        "text": "{dish}‿が おいしい‿です。",
+        "meaning": {
+          "en": "The {dish} is good.",
+          "ja": "{dish}がおいしいです。",
+          "ms": "{dish} di situ sedap."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "{day}‿は {休|やす}み‿です。",
+        "meaning": {
+          "en": "It's closed on {day}.",
+          "ja": "{day}は休みです。",
+          "ms": "Kedai tutup pada hari {day}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the place like?",
+          "ja": "どんな店ですか。",
+          "ms": "Bagaimanakah kedai itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{大|おお}きい‿です。にぎやか‿です。",
+          "meaning": {
+            "en": "Big and lively.",
+            "ja": "大きくて、にぎやかです。",
+            "ms": "Besar dan meriah."
+          }
+        },
+        {
+          "text": "{小|ちい}さい‿です。{静|しず}か‿です。",
+          "meaning": {
+            "en": "Small and quiet.",
+            "ja": "小さくて、静かです。",
+            "ms": "Kecil dan tenang."
+          }
+        },
+        {
+          "text": "{古|ふる}い‿です。{高|たか}い‿です。",
+          "meaning": {
+            "en": "Old and expensive.",
+            "ja": "古くて、高いです。",
+            "ms": "Lama dan mahal."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why should you phone before you go on Saturday?",
+          "ja": "土曜日はなぜ先に電話をしますか。",
+          "ms": "Mengapakah perlu telefon dahulu pada hari Sabtu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{土曜日|どようび}‿は {休|やす}み‿です。",
+          "meaning": {
+            "en": "It's closed on Saturdays.",
+            "ja": "土曜日は休みです。",
+            "ms": "Kedai tutup pada hari Sabtu."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿は {高|たか}い‿です。",
+          "meaning": {
+            "en": "It's more expensive on Saturdays.",
+            "ja": "土曜日は高いです。",
+            "ms": "Harganya mahal pada hari Sabtu."
+          }
+        },
+        {
+          "text": "{夜|よる}‿は {忙|いそが}しい‿です。",
+          "meaning": {
+            "en": "It's busy in the evening.",
+            "ja": "夜は忙しいです。",
+            "ms": "Waktu malam sibuk."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

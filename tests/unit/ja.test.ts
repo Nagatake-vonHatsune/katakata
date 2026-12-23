@@ -112,6 +112,20 @@ describe('the Japanese course', () => {
     }
   });
 
+  it('has a second reading for each chapter, of its own, with every slot filled', () => {
+    for (const ch of japanese.chapters) {
+      const p = passageFor(ch.chapter, 'ja', 2)!;
+      expect(p?.part, `c${ch.chapter}b`).toBe(2);
+      expect(p.title.ms).not.toBe(passageFor(ch.chapter, 'ja')!.title.ms);
+      expect(p.ask! < p.questions.length, `c${ch.chapter}b: a repeat visit can ask others`).toBe(true);
+      expect(p.questions.filter((q) => q.kind === 'choice').length, `c${ch.chapter}b`).toBeGreaterThanOrEqual(2);
+      for (let seed = 1; seed <= 30; seed++) {
+        const v = build(p, seeded(seed));
+        for (const l of [...v.lines, ...v.questions.map((q) => q.q)]) for (const x of [l.ms, l.en, l.my]) expect(plain(x!), `c${ch.chapter}b`).not.toMatch(/[{}‿]/);
+      }
+    }
+  });
+
   it('its drills give different questions with one right answer, and tiles that build the sentence', () => {
     for (const s of drillPacks('ja').flatMap(drillSteps)) {
       const r = silapRound(s, rng(11)).map((q) => itemId(q.item));

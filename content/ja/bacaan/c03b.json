@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 3,
+  "part": 2,
+  "title": {
+    "text": "{切符|きっぷ}‿は いくら‿ですか",
+    "meaning": {
+      "en": "How much are the tickets?",
+      "ms": "Berapakah harga tiket?"
+    }
+  },
+  "setting": {
+    "en": "A sign at the entrance of a small castle garden.",
+    "ja": "小さいお城の庭の入口にある案内です。",
+    "ms": "Papan tanda di pintu masuk taman istana yang kecil."
+  },
+  "patterns": [
+    "ja-c03-f01",
+    "ja-c03-f03",
+    "ja-c03-f05"
+  ],
+  "pools": {
+    "adult": [
+      {
+        "text": "{800円|はっぴゃくえん}",
+        "meaning": {
+          "en": "800 yen",
+          "ja": "800円",
+          "ms": "800 yen"
+        }
+      },
+      {
+        "text": "{1,000円|せんえん}",
+        "meaning": {
+          "en": "1,000 yen",
+          "ja": "1,000円",
+          "ms": "1,000 yen"
+        }
+      },
+      {
+        "text": "{1,200円|せんにひゃくえん}",
+        "meaning": {
+          "en": "1,200 yen",
+          "ja": "1,200円",
+          "ms": "1,200 yen"
+        }
+      }
+    ],
+    "kid": [
+      {
+        "text": "{300円|さんびゃくえん}",
+        "meaning": {
+          "en": "300 yen",
+          "ja": "300円",
+          "ms": "300 yen"
+        }
+      },
+      {
+        "text": "{400円|よんひゃくえん}",
+        "meaning": {
+          "en": "400 yen",
+          "ja": "400円",
+          "ms": "400 yen"
+        }
+      },
+      {
+        "text": "{500円|ごひゃくえん}",
+        "meaning": {
+          "en": "500 yen",
+          "ja": "500円",
+          "ms": "500 yen"
+        }
+      }
+    ],
+    "age": [
+      {
+        "text": "{2歳|にさい}",
+        "meaning": {
+          "en": "two",
+          "ja": "2歳",
+          "ms": "dua tahun"
+        }
+      },
+      {
+        "text": "{3歳|さんさい}",
+        "meaning": {
+          "en": "three",
+          "ja": "3歳",
+          "ms": "tiga tahun"
+        }
+      },
+      {
+        "text": "{4歳|よんさい}",
+        "meaning": {
+          "en": "four",
+          "ja": "4歳",
+          "ms": "empat tahun"
+        }
+      }
+    ],
+    "water": [
+      {
+        "text": "{100円|ひゃくえん}",
+        "meaning": {
+          "en": "100 yen",
+          "ja": "100円",
+          "ms": "100 yen"
+        }
+      },
+      {
+        "text": "{130円|ひゃくさんじゅうえん}",
+        "meaning": {
+          "en": "130 yen",
+          "ja": "130円",
+          "ms": "130 yen"
+        }
+      },
+      {
+        "text": "{150円|ひゃくごじゅうえん}",
+        "meaning": {
+          "en": "150 yen",
+          "ja": "150円",
+          "ms": "150 yen"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "みなさん、こんにちは。ようこそ。",
+      "meaning": {
+        "en": "Hello, everyone, and welcome.",
+        "ms": "Selamat datang, semua."
+      }
+    },
+    {
+      "text": "{切符|きっぷ}‿の {値段|ねだん}‿は、{大人|おとな}‿は {adult}、{子|こ}ども‿は {kid}‿です。",
+      "meaning": {
+        "en": "Tickets are {adult} for adults and {kid} for children.",
+        "ms": "Harga tiket {adult} untuk orang dewasa dan {kid} untuk kanak-kanak."
+      }
+    },
+    {
+      "text": "{age}‿の お{子|こ}さん‿は ゼロ{円|えん}‿です。",
+      "meaning": {
+        "en": "Children aged {age} get in for nothing.",
+        "ms": "Kanak-kanak berumur {age} masuk percuma."
+      }
+    },
+    {
+      "text": "{切符|きっぷ}‿は {現金|げんきん}‿で お{願|ねが}いします。カード‿じゃありません。",
+      "meaning": {
+        "en": "Please pay for tickets in cash, not by card.",
+        "ms": "Tolong bayar tiket dengan wang tunai, bukan kad."
+      }
+    },
+    {
+      "text": "{店|みせ}‿の {水|みず}‿は {water}‿です。{本|ほん}‿は {900円|きゅうひゃくえん}‿です。",
+      "meaning": {
+        "en": "Water at the shop is {water}. The book is 900 yen.",
+        "ms": "Air di kedai berharga {water}. Buku berharga 900 yen."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "adult",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a ticket for an adult?",
+          "ja": "大人の切符はいくらですか。",
+          "ms": "Berapakah harga tiket orang dewasa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "kid",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a ticket for a child?",
+          "ja": "子どもの切符はいくらですか。",
+          "ms": "Berapakah harga tiket kanak-kanak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "age",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How old are the children who pay nothing?",
+          "ja": "お金がいらないのは何歳の子どもですか。",
+          "ms": "Kanak-kanak berumur berapa tidak perlu membayar?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "water",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is the water?",
+          "ja": "水はいくらですか。",
+          "ms": "Berapakah harga air?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "adult",
+      "q": {
+        "text": "{大人|おとな}‿は {adult}‿です。",
+        "meaning": {
+          "en": "Adults pay {adult}.",
+          "ja": "大人は{adult}です。",
+          "ms": "Orang dewasa membayar {adult}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "water",
+      "q": {
+        "text": "{水|みず}‿は {water}‿です。",
+        "meaning": {
+          "en": "The water is {water}.",
+          "ja": "水は{water}です。",
+          "ms": "Air berharga {water}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How do you pay for the tickets?",
+          "ja": "切符のお金はどう払いますか。",
+          "ms": "Bagaimanakah anda membayar tiket?"
+        }
+      },
+      "options": [
+        {
+          "text": "カード‿です。",
+          "meaning": {
+            "en": "By card.",
+            "ja": "カードです。",
+            "ms": "Dengan kad."
+          }
+        },
+        {
+          "text": "{現金|げんきん}‿です。",
+          "meaning": {
+            "en": "In cash.",
+            "ja": "現金です。",
+            "ms": "Dengan wang tunai."
+          }
+        },
+        {
+          "text": "リンギット‿です。",
+          "meaning": {
+            "en": "In ringgit.",
+            "ja": "リンギットです。",
+            "ms": "Dengan ringgit."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can you get at the shop?",
+          "ja": "店に何がありますか。",
+          "ms": "Apakah yang dijual di kedai?"
+        }
+      },
+      "options": [
+        {
+          "text": "{水|みず}‿と {本|ほん}‿です。",
+          "meaning": {
+            "en": "Water and a book.",
+            "ja": "水と本です。",
+            "ms": "Air dan buku."
+          }
+        },
+        {
+          "text": "かばん‿と ペン‿です。",
+          "meaning": {
+            "en": "Bags and pens.",
+            "ja": "かばんとペンです。",
+            "ms": "Beg dan pen."
+          }
+        },
+        {
+          "text": "お{茶|ちゃ}‿と コーヒー‿です。",
+          "meaning": {
+            "en": "Tea and coffee.",
+            "ja": "お茶とコーヒーです。",
+            "ms": "Teh dan kopi."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

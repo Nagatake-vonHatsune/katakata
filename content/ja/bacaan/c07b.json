@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 7,
+  "part": 2,
+  "title": {
+    "text": "この {建物|たてもの}‿に ようこそ",
+    "meaning": {
+      "en": "Welcome to this building",
+      "ms": "Selamat datang ke bangunan ini"
+    }
+  },
+  "setting": {
+    "en": "A guide to a building, on the wall beside the lift.",
+    "ja": "エレベーターのそばのかべにある、建物の案内です。",
+    "ms": "Panduan bangunan di dinding sebelah lif."
+  },
+  "patterns": [
+    "ja-c07-f01",
+    "ja-c07-f02",
+    "ja-c07-f04",
+    "ja-c07-f07"
+  ],
+  "pools": {
+    "one": [
+      {
+        "text": "コンビニ",
+        "meaning": {
+          "en": "a convenience store",
+          "ja": "コンビニ",
+          "ms": "kedai serbaneka"
+        }
+      },
+      {
+        "text": "{薬局|やっきょく}",
+        "meaning": {
+          "en": "a pharmacy",
+          "ja": "薬局",
+          "ms": "farmasi"
+        }
+      },
+      {
+        "text": "{銀行|ぎんこう}",
+        "meaning": {
+          "en": "a bank",
+          "ja": "銀行",
+          "ms": "bank"
+        }
+      }
+    ],
+    "toilet": [
+      {
+        "text": "{2階|にかい}",
+        "meaning": {
+          "en": "second floor",
+          "ja": "2階",
+          "ms": "tingkat 2"
+        }
+      },
+      {
+        "text": "{3階|さんがい}",
+        "meaning": {
+          "en": "third floor",
+          "ja": "3階",
+          "ms": "tingkat 3"
+        }
+      },
+      {
+        "text": "{4階|よんかい}",
+        "meaning": {
+          "en": "fourth floor",
+          "ja": "4階",
+          "ms": "tingkat 4"
+        }
+      }
+    ],
+    "cinema": [
+      {
+        "text": "{5階|ごかい}",
+        "meaning": {
+          "en": "fifth floor",
+          "ja": "5階",
+          "ms": "tingkat 5"
+        }
+      },
+      {
+        "text": "{6階|ろっかい}",
+        "meaning": {
+          "en": "sixth floor",
+          "ja": "6階",
+          "ms": "tingkat 6"
+        }
+      },
+      {
+        "text": "{7階|ななかい}",
+        "meaning": {
+          "en": "seventh floor",
+          "ja": "7階",
+          "ms": "tingkat 7"
+        }
+      }
+    ],
+    "park": [
+      {
+        "text": "{後|うし}ろ",
+        "meaning": {
+          "en": "behind",
+          "ja": "後ろ",
+          "ms": "di belakang"
+        }
+      },
+      {
+        "text": "となり",
+        "meaning": {
+          "en": "next to",
+          "ja": "となり",
+          "ms": "di sebelah"
+        }
+      },
+      {
+        "text": "{前|まえ}",
+        "meaning": {
+          "en": "in front of",
+          "ja": "前",
+          "ms": "di hadapan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "ここ‿は {1階|いっかい}‿です。{1階|いっかい}‿に {one}‿が あります。",
+      "meaning": {
+        "en": "This is the ground floor. There is {one} here.",
+        "ms": "Ini tingkat bawah. Di sini ada {one}."
+      }
+    },
+    {
+      "text": "トイレ‿は {toilet}‿に あります。エレベーター‿の となり‿です。",
+      "meaning": {
+        "en": "The toilets are on the {toilet}, next to the lift.",
+        "ms": "Tandas di {toilet}, di sebelah lif."
+      }
+    },
+    {
+      "text": "{映画館|えいがかん}‿は {cinema}‿です。{切符|きっぷ}‿は {入口|いりぐち}‿で お{願|ねが}いします。",
+      "meaning": {
+        "en": "The cinema is on the {cinema}. Tickets are at its entrance.",
+        "ms": "Pawagam di {cinema}. Tiket dibeli di pintu masuknya."
+      }
+    },
+    {
+      "text": "{会議|かいぎ}‿の {部屋|へや}‿は {8階|はっかい}‿です。エレベーター‿を {降|お}りて ください。それから、{右|みぎ}‿へ {行|い}って ください。",
+      "meaning": {
+        "en": "The meeting rooms are on the eighth floor. Get out of the lift and go right.",
+        "ms": "Bilik mesyuarat di tingkat 8. Keluar dari lif dan pergi ke kanan."
+      }
+    },
+    {
+      "text": "{駐車場|ちゅうしゃじょう}‿は {建物|たてもの}‿の {park}‿に あります。",
+      "meaning": {
+        "en": "The car park is {park} the building.",
+        "ms": "Tempat letak kereta {park} bangunan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "one",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is on the ground floor?",
+          "ja": "1階に何がありますか。",
+          "ms": "Apakah yang ada di tingkat bawah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "toilet",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which floor are the toilets on?",
+          "ja": "トイレは何階ですか。",
+          "ms": "Tandas di tingkat berapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "cinema",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which floor is the cinema on?",
+          "ja": "映画館は何階ですか。",
+          "ms": "Pawagam di tingkat berapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "park",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the car park?",
+          "ja": "駐車場は建物のどこにありますか。",
+          "ms": "Di manakah tempat letak kereta?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "toilet",
+      "q": {
+        "text": "トイレ‿は {toilet}‿に あります。",
+        "meaning": {
+          "en": "The toilets are on the {toilet}.",
+          "ja": "トイレは{toilet}にあります。",
+          "ms": "Tandas di {toilet}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "one",
+      "q": {
+        "text": "{1階|いっかい}‿に {one}‿が あります。",
+        "meaning": {
+          "en": "There is {one} on the ground floor.",
+          "ja": "1階に{one}があります。",
+          "ms": "Ada {one} di tingkat bawah."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is next to the toilets?",
+          "ja": "トイレのとなりに何がありますか。",
+          "ms": "Apakah yang ada di sebelah tandas?"
+        }
+      },
+      "options": [
+        {
+          "text": "{階段|かいだん}‿です。",
+          "meaning": {
+            "en": "The stairs.",
+            "ja": "階段です。",
+            "ms": "Tangga."
+          }
+        },
+        {
+          "text": "エレベーター‿です。",
+          "meaning": {
+            "en": "The lift.",
+            "ja": "エレベーターです。",
+            "ms": "Lif."
+          }
+        },
+        {
+          "text": "{映画館|えいがかん}‿です。",
+          "meaning": {
+            "en": "The cinema.",
+            "ja": "映画館です。",
+            "ms": "Pawagam."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You have a meeting. Which way do you go from the lift?",
+          "ja": "会議があります。エレベーターからどちらへ行きますか。",
+          "ms": "Anda ada mesyuarat. Arah manakah dari lif?"
+        }
+      },
+      "options": [
+        {
+          "text": "{左|ひだり}‿です。",
+          "meaning": {
+            "en": "Left.",
+            "ja": "左です。",
+            "ms": "Kiri."
+          }
+        },
+        {
+          "text": "まっすぐ‿です。",
+          "meaning": {
+            "en": "Straight on.",
+            "ja": "まっすぐです。",
+            "ms": "Terus."
+          }
+        },
+        {
+          "text": "{右|みぎ}‿です。",
+          "meaning": {
+            "en": "Right.",
+            "ja": "右です。",
+            "ms": "Kanan."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

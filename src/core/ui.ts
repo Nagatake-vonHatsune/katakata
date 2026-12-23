@@ -34,11 +34,23 @@ function ruby(base: string, kana: string): HTMLElement {
   return r;
 }
 
+/** A text with kanji readings, phrase by phrase: a short phrase («お元気ですか») stays on one line, where a browser would break at the kanji. */
+function marked(s: string): Array<Node | string> {
+  return s.split(/(\s+)|(?<=[、。？！])/).filter(Boolean).flatMap((phrase) => {
+    const parts = rubyParts(phrase).map((p) => (typeof p === 'string' ? p : ruby(p.base, p.kana)));
+    if (parts.length < 2 || plain(phrase).length > 10) return parts;
+    const span = document.createElement('span');
+    span.className = 'ja-phrase';
+    span.append(...parts);
+    return [span];
+  });
+}
+
 function append(el: Element, children: Child[]): void {
   for (const c of children) {
     if (c === null || c === undefined || c === false) continue;
     if (Array.isArray(c)) append(el, c);
-    else if (typeof c === 'string' && hasMarks(c)) el.append(...rubyParts(c).map((p) => (typeof p === 'string' ? p : ruby(p.base, p.kana))));
+    else if (typeof c === 'string' && hasMarks(c)) el.append(...marked(c));
     else el.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
   }
 }

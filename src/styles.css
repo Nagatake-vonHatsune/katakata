@@ -4034,6 +4034,8 @@ ruby { ruby-position: over; }
 rt { font-size: 0.55em; line-height: 1.1; font-weight: 500; letter-spacing: 0; user-select: none; }
 html[data-course='ja'] [lang='ja']:not(html) { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.9; }
 html[data-course='ja'] .tile { line-height: 1.7; }
+/* Goes to the next line whole; wraps inside only where the box itself is narrower than the phrase (a drill card on a phone). */
+.ja-phrase { display: inline-block; max-width: 100%; }
 .romaji { letter-spacing: 0.02em; }
 .chapter-can { margin: 0; }
 .reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }

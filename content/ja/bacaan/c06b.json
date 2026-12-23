@@ -1,0 +1,325 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 6,
+  "part": 2,
+  "title": {
+    "text": "{電車|でんしゃ}‿と バス",
+    "meaning": {
+      "en": "The train or the bus?",
+      "ms": "Kereta api atau bas?"
+    }
+  },
+  "setting": {
+    "en": "Aina asks her colleagues how to travel. Two of them answer.",
+    "ja": "アイナさんが、何で行くのがいいか同僚に聞きます。二人が答えます。",
+    "ms": "Aina bertanya rakan sekerja cara untuk pergi. Dua orang menjawab."
+  },
+  "patterns": [
+    "ja-c06-f01",
+    "ja-c06-f02",
+    "ja-c06-f03",
+    "ja-c06-f04"
+  ],
+  "pools": {
+    "bus": [
+      {
+        "text": "{4,000円|よんせんえん}",
+        "meaning": {
+          "en": "4,000 yen",
+          "ja": "4,000円",
+          "ms": "4,000 yen"
+        }
+      },
+      {
+        "text": "{5,000円|ごせんえん}",
+        "meaning": {
+          "en": "5,000 yen",
+          "ja": "5,000円",
+          "ms": "5,000 yen"
+        }
+      },
+      {
+        "text": "{6,000円|ろくせんえん}",
+        "meaning": {
+          "en": "6,000 yen",
+          "ja": "6,000円",
+          "ms": "6,000 yen"
+        }
+      }
+    ],
+    "wx": [
+      {
+        "text": "{暑|あつ}い",
+        "meaning": {
+          "en": "hot",
+          "ja": "暑い",
+          "ms": "panas"
+        }
+      },
+      {
+        "text": "{寒|さむ}い",
+        "meaning": {
+          "en": "cold",
+          "ja": "寒い",
+          "ms": "sejuk"
+        }
+      },
+      {
+        "text": "{暖|あたた}かい",
+        "meaning": {
+          "en": "warm",
+          "ja": "暖かい",
+          "ms": "hangat"
+        }
+      }
+    ],
+    "food": [
+      {
+        "text": "ラーメン",
+        "meaning": {
+          "en": "ramen",
+          "ja": "ラーメン",
+          "ms": "ramen"
+        }
+      },
+      {
+        "text": "カレー",
+        "meaning": {
+          "en": "curry",
+          "ja": "カレー",
+          "ms": "kari"
+        }
+      },
+      {
+        "text": "{魚|さかな}",
+        "meaning": {
+          "en": "fish",
+          "ja": "魚",
+          "ms": "ikan"
+        }
+      }
+    ],
+    "go": [
+      {
+        "text": "{電車|でんしゃ}",
+        "meaning": {
+          "en": "train",
+          "ja": "電車",
+          "ms": "kereta api"
+        }
+      },
+      {
+        "text": "バス",
+        "meaning": {
+          "en": "bus",
+          "ja": "バス",
+          "ms": "bas"
+        }
+      },
+      {
+        "text": "{飛行機|ひこうき}",
+        "meaning": {
+          "en": "plane",
+          "ja": "飛行機",
+          "ms": "kapal terbang"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "アイナ",
+      "text": "{来週|らいしゅう} {大阪|おおさか}‿へ {行|い}きます。{電車|でんしゃ}‿と バス‿と、どちら‿が いい‿ですか。",
+      "meaning": {
+        "en": "I'm going to Osaka next week. Which is better, the train or the bus?",
+        "ms": "Minggu depan saya pergi ke Osaka. Kereta api atau bas, yang mana lebih baik?"
+      }
+    },
+    {
+      "who": "{佐藤|さとう}",
+      "text": "{電車|でんしゃ}‿の ほう‿が {速|はや}い‿です。でも、バス‿の ほう‿が ずっと {安|やす}い‿です。{bus}‿です。",
+      "meaning": {
+        "en": "The train is faster, but the bus is much cheaper. It's {bus}.",
+        "ms": "Kereta api lebih laju, tetapi bas jauh lebih murah. Harganya {bus}."
+      }
+    },
+    {
+      "who": "{木村|きむら}",
+      "text": "バス‿は {遅|おそ}い‿ですから、わたし‿は {電車|でんしゃ}‿が いい‿と {思|おも}います。{大阪|おおさか}‿は {今|いま} {wx}‿です。",
+      "meaning": {
+        "en": "The bus is slow, so I think the train is better. Osaka is {wx} now.",
+        "ms": "Bas lambat, jadi saya rasa kereta api lebih baik. Osaka {wx} sekarang."
+      }
+    },
+    {
+      "who": "{佐藤|さとう}",
+      "text": "{大阪|おおさか}‿の {食|た}べ{物|もの}‿の {中|なか}‿で、{food}‿が いちばん おいしい‿です。",
+      "meaning": {
+        "en": "Of all the food in Osaka, the {food} is the best.",
+        "ms": "Antara makanan di Osaka, {food} paling sedap."
+      }
+    },
+    {
+      "who": "アイナ",
+      "text": "ありがとうございます。じゃあ、{go}‿で {行|い}きます。",
+      "meaning": {
+        "en": "Thank you. Then I'll go by {go}.",
+        "ms": "Terima kasih. Kalau begitu, saya pergi dengan {go}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "bus",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is the bus?",
+          "ja": "バスはいくらですか。",
+          "ms": "Berapakah tambang bas?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "wx",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the weather like in Osaka?",
+          "ja": "大阪の天気はどうですか。",
+          "ms": "Bagaimanakah cuaca di Osaka?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "food",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the best food in Osaka, Sato-san thinks?",
+          "ja": "佐藤さんは、大阪で何がいちばんおいしいと言いますか。",
+          "ms": "Bagi Sato-san, apakah makanan paling sedap di Osaka?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "go",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How will Aina travel?",
+          "ja": "アイナさんは何で行きますか。",
+          "ms": "Aina akan pergi dengan apa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "go",
+      "q": {
+        "text": "アイナさん‿は {go}‿で {行|い}きます。",
+        "meaning": {
+          "en": "Aina will go by {go}.",
+          "ja": "アイナさんは{go}で行きます。",
+          "ms": "Aina akan pergi dengan {go}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "wx",
+      "q": {
+        "text": "{大阪|おおさか}‿は {今|いま} {wx}‿です。",
+        "meaning": {
+          "en": "Osaka is {wx} now.",
+          "ja": "大阪は今{wx}です。",
+          "ms": "Osaka {wx} sekarang."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is good about the train?",
+          "ja": "電車は何がいいですか。",
+          "ms": "Apakah kelebihan kereta api?"
+        }
+      },
+      "options": [
+        {
+          "text": "バス‿より {速|はや}い‿です。",
+          "meaning": {
+            "en": "It's faster than the bus.",
+            "ja": "バスより速いです。",
+            "ms": "Lebih laju daripada bas."
+          }
+        },
+        {
+          "text": "バス‿より {安|やす}い‿です。",
+          "meaning": {
+            "en": "It's cheaper than the bus.",
+            "ja": "バスより安いです。",
+            "ms": "Lebih murah daripada bas."
+          }
+        },
+        {
+          "text": "バス‿より {新|あたら}しい‿です。",
+          "meaning": {
+            "en": "It's newer than the bus.",
+            "ja": "バスより新しいです。",
+            "ms": "Lebih baharu daripada bas."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kimura-san think?",
+          "ja": "木村さんはどう思いますか。",
+          "ms": "Apakah pendapat Kimura-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "バス‿が いい‿です。",
+          "meaning": {
+            "en": "The bus is better.",
+            "ja": "バスがいいです。",
+            "ms": "Bas lebih baik."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が いい‿です。",
+          "meaning": {
+            "en": "The train is better.",
+            "ja": "電車がいいです。",
+            "ms": "Kereta api lebih baik."
+          }
+        },
+        {
+          "text": "{同|おな}じ‿です。",
+          "meaning": {
+            "en": "They are the same.",
+            "ja": "同じです。",
+            "ms": "Sama sahaja."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

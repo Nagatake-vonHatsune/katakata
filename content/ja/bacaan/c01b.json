@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 1,
+  "part": 2,
+  "title": {
+    "text": "みなさん、ようこそ",
+    "meaning": {
+      "en": "Welcome, everyone",
+      "ms": "Selamat datang, semua"
+    }
+  },
+  "setting": {
+    "en": "A new teacher writes to the class chat for the first time.",
+    "ja": "新しい先生が、はじめてクラスのチャットに書きます。",
+    "ms": "Guru baharu menulis di ruang sembang kelas buat kali pertama."
+  },
+  "patterns": [
+    "ja-c01-f01",
+    "ja-c01-f04",
+    "ja-c01-f06"
+  ],
+  "pools": {
+    "greet": [
+      {
+        "text": "おはようございます",
+        "meaning": {
+          "en": "good morning",
+          "ja": "おはようございます",
+          "ms": "selamat pagi"
+        }
+      },
+      {
+        "text": "こんにちは",
+        "meaning": {
+          "en": "hello",
+          "ja": "こんにちは",
+          "ms": "selamat tengah hari"
+        }
+      },
+      {
+        "text": "こんばんは",
+        "meaning": {
+          "en": "good evening",
+          "ja": "こんばんは",
+          "ms": "selamat malam"
+        }
+      }
+    ],
+    "teacher": [
+      {
+        "text": "{田中|たなか}",
+        "meaning": {
+          "en": "Tanaka",
+          "ja": "田中",
+          "ms": "Tanaka"
+        }
+      },
+      {
+        "text": "{木村|きむら}",
+        "meaning": {
+          "en": "Kimura",
+          "ja": "木村",
+          "ms": "Kimura"
+        }
+      },
+      {
+        "text": "{鈴木|すずき}",
+        "meaning": {
+          "en": "Suzuki",
+          "ja": "鈴木",
+          "ms": "Suzuki"
+        }
+      }
+    ],
+    "helper": [
+      {
+        "text": "アミンさん",
+        "meaning": {
+          "en": "Amin-san",
+          "ja": "アミンさん",
+          "ms": "Amin-san"
+        }
+      },
+      {
+        "text": "ラジさん",
+        "meaning": {
+          "en": "Raj-san",
+          "ja": "ラジさん",
+          "ms": "Raj-san"
+        }
+      },
+      {
+        "text": "メイさん",
+        "meaning": {
+          "en": "Mei-san",
+          "ja": "メイさん",
+          "ms": "Mei-san"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "{明日|あした}",
+        "meaning": {
+          "en": "tomorrow",
+          "ja": "明日",
+          "ms": "esok"
+        }
+      },
+      {
+        "text": "{来週|らいしゅう}",
+        "meaning": {
+          "en": "next week",
+          "ja": "来週",
+          "ms": "minggu depan"
+        }
+      },
+      {
+        "text": "{後|あと}で",
+        "meaning": {
+          "en": "later",
+          "ja": "後で",
+          "ms": "nanti"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "みなさん、{greet}。はじめまして。",
+      "meaning": {
+        "en": "Everyone, {greet}. Nice to meet you.",
+        "ms": "Semua, {greet}. Salam perkenalan."
+      }
+    },
+    {
+      "text": "{teacher}‿です。よろしくお{願|ねが}いします。",
+      "meaning": {
+        "en": "I'm {teacher}. I look forward to working with you.",
+        "ms": "Saya {teacher}. Harap dapat bekerjasama."
+      }
+    },
+    {
+      "text": "{helper}、{今日|きょう}‿は どうも ありがとうございます。",
+      "meaning": {
+        "en": "{helper}, thank you very much for today.",
+        "ms": "{helper}, terima kasih banyak untuk hari ini."
+      }
+    },
+    {
+      "text": "みなさん、お{元気|げんき}ですか。",
+      "meaning": {
+        "en": "How are you all?",
+        "ms": "Apa khabar semua?"
+      }
+    },
+    {
+      "text": "じゃあ、また {when}。お{疲|つか}れさまです。",
+      "meaning": {
+        "en": "Well, see you {when}. Thank you all for your hard work.",
+        "ms": "Baiklah, jumpa {when}. Terima kasih atas usaha anda."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "teacher",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the teacher's name?",
+          "ja": "先生の名前は何ですか。",
+          "ms": "Apakah nama guru itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "helper",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does the teacher thank?",
+          "ja": "先生はだれにお礼を言いますか。",
+          "ms": "Guru itu berterima kasih kepada siapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will they see each other?",
+          "ja": "次はいつ会いますか。",
+          "ms": "Bilakah mereka akan berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "greet",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which greeting does the teacher use?",
+          "ja": "先生はどのあいさつを使いますか。",
+          "ms": "Salam apakah yang digunakan oleh guru itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "when",
+      "q": {
+        "text": "また {when}。",
+        "meaning": {
+          "en": "The teacher says see you {when}.",
+          "ja": "先生は「また{when}」と言います。",
+          "ms": "Guru itu berkata jumpa {when}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "teacher",
+      "q": {
+        "text": "{teacher}‿です。",
+        "meaning": {
+          "en": "The teacher's name is {teacher}.",
+          "ja": "先生の名前は{teacher}です。",
+          "ms": "Nama guru itu {teacher}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How do you know they meet for the first time?",
+          "ja": "はじめて会うことは、どこでわかりますか。",
+          "ms": "Bagaimanakah anda tahu ini pertemuan pertama?"
+        }
+      },
+      "options": [
+        {
+          "text": "はじめまして。",
+          "meaning": {
+            "en": "The teacher says “Nice to meet you”.",
+            "ja": "「はじめまして」と言います。",
+            "ms": "Guru itu berkata “salam perkenalan”."
+          }
+        },
+        {
+          "text": "お{久|ひさ}しぶりです。",
+          "meaning": {
+            "en": "The teacher says “It's been a while”.",
+            "ja": "「お久しぶりです」と言います。",
+            "ms": "Guru itu berkata “lama tak jumpa”."
+          }
+        },
+        {
+          "text": "お{大事|だいじ}に。",
+          "meaning": {
+            "en": "The teacher says “Take care of yourself”.",
+            "ja": "「お大事に」と言います。",
+            "ms": "Guru itu berkata “jaga diri”."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the message end?",
+          "ja": "メッセージはどう終わりますか。",
+          "ms": "Bagaimanakah mesej itu berakhir?"
+        }
+      },
+      "options": [
+        {
+          "text": "おやすみなさい。",
+          "meaning": {
+            "en": "With “Good night”.",
+            "ja": "「おやすみなさい」です。",
+            "ms": "Dengan “selamat tidur”."
+          }
+        },
+        {
+          "text": "お{疲|つか}れさまです。",
+          "meaning": {
+            "en": "With thanks for the day's work.",
+            "ja": "「お疲れさまです」です。",
+            "ms": "Dengan terima kasih atas usaha."
+          }
+        },
+        {
+          "text": "すみません。",
+          "meaning": {
+            "en": "With “Sorry”.",
+            "ja": "「すみません」です。",
+            "ms": "Dengan “maaf”."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

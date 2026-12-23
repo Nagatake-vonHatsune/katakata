@@ -1,0 +1,342 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 8,
+  "part": 2,
+  "title": {
+    "text": "{赤|あか}い‿のは あります‿か",
+    "meaning": {
+      "en": "Do you have a red one?",
+      "ms": "Ada yang merah?"
+    }
+  },
+  "setting": {
+    "en": "Mei writes to a small shop online. The shop answers.",
+    "ja": "メイさんがインターネットの小さい店に書きます。店の人が答えます。",
+    "ms": "Mei menulis kepada sebuah kedai kecil dalam talian. Kedai itu menjawab."
+  },
+  "patterns": [
+    "ja-c08-f01",
+    "ja-c08-f04",
+    "ja-c08-f05",
+    "ja-c08-f07",
+    "ja-c08-f08"
+  ],
+  "pools": {
+    "item": [
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "a hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      },
+      {
+        "text": "{傘|かさ}",
+        "meaning": {
+          "en": "an umbrella",
+          "ja": "傘",
+          "ms": "payung"
+        }
+      },
+      {
+        "text": "かばん",
+        "meaning": {
+          "en": "a bag",
+          "ja": "かばん",
+          "ms": "beg"
+        }
+      }
+    ],
+    "col": [
+      {
+        "text": "{黒|くろ}い",
+        "meaning": {
+          "en": "black",
+          "ja": "黒い",
+          "ms": "hitam"
+        }
+      },
+      {
+        "text": "{白|しろ}い",
+        "meaning": {
+          "en": "white",
+          "ja": "白い",
+          "ms": "putih"
+        }
+      },
+      {
+        "text": "{青|あお}い",
+        "meaning": {
+          "en": "blue",
+          "ja": "青い",
+          "ms": "biru"
+        }
+      },
+      {
+        "text": "{黄色|きいろ}い",
+        "meaning": {
+          "en": "yellow",
+          "ja": "黄色い",
+          "ms": "kuning"
+        }
+      }
+    ],
+    "num": [
+      {
+        "text": "{二|ふた}つ",
+        "meaning": {
+          "en": "two",
+          "ja": "二つ",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "{三|みっ}つ",
+        "meaning": {
+          "en": "three",
+          "ja": "三つ",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "{四|よっ}つ",
+        "meaning": {
+          "en": "four",
+          "ja": "四つ",
+          "ms": "empat"
+        }
+      }
+    ],
+    "close": [
+      {
+        "text": "{6時|ろくじ}",
+        "meaning": {
+          "en": "six",
+          "ja": "6時",
+          "ms": "pukul 6"
+        }
+      },
+      {
+        "text": "{7時|しちじ}",
+        "meaning": {
+          "en": "seven",
+          "ja": "7時",
+          "ms": "pukul 7"
+        }
+      },
+      {
+        "text": "{8時|はちじ}",
+        "meaning": {
+          "en": "eight",
+          "ja": "8時",
+          "ms": "pukul 8"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "メイ",
+      "text": "すみません、{item}‿を {探|さが}して います。{赤|あか}い‿のは あります‿か。",
+      "meaning": {
+        "en": "Excuse me, I'm looking for {item}. Do you have a red one?",
+        "ms": "Maaf, saya sedang mencari {item}. Ada yang merah?"
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "すみません、{赤|あか}い‿のは {売|う}り{切|き}れ‿です。{col}‿のは あります。",
+      "meaning": {
+        "en": "I'm sorry, the red ones are sold out. We have {col} ones.",
+        "ms": "Maaf, yang merah sudah habis dijual. Yang {col} ada."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "じゃあ、{col}‿のを {num} ください。{誕生日|たんじょうび}‿の プレゼント‿です。",
+      "meaning": {
+        "en": "Then I'll take {num} of the {col} ones, please. They're birthday presents.",
+        "ms": "Kalau begitu, tolong beri {num} yang {col}. Ini hadiah hari lahir."
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "ありがとうございます。{箱|はこ}‿は いります‿か。",
+      "meaning": {
+        "en": "Thank you. Do you need boxes?",
+        "ms": "Terima kasih. Perlukah kotak?"
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "はい、お{願|ねが}いします。{明日|あした} {店|みせ}‿へ {行|い}きます。{何時|なんじ}‿に {閉|し}まります‿か。",
+      "meaning": {
+        "en": "Yes, please. I'll come to the shop tomorrow. What time do you close?",
+        "ms": "Ya, tolong. Esok saya ke kedai. Pukul berapa tutup?"
+      }
+    },
+    {
+      "who": "{店員|てんいん}",
+      "text": "{close}‿に {閉|し}まります。",
+      "meaning": {
+        "en": "We close at {close}.",
+        "ms": "Kami tutup {close}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "item",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Mei looking for?",
+          "ja": "メイさんは何を探していますか。",
+          "ms": "Apakah yang Mei cari?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "col",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which colour does she buy?",
+          "ja": "何色のを買いますか。",
+          "ms": "Warna apakah yang dia beli?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "num",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many does she buy?",
+          "ja": "いくつ買いますか。",
+          "ms": "Berapakah yang dia beli?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "close",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the shop close?",
+          "ja": "店は何時に閉まりますか。",
+          "ms": "Pukul berapakah kedai itu tutup?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "num",
+      "q": {
+        "text": "メイさん‿は {num} {買|か}います。",
+        "meaning": {
+          "en": "Mei buys {num}.",
+          "ja": "メイさんは{num}買います。",
+          "ms": "Mei membeli {num}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "close",
+      "q": {
+        "text": "{店|みせ}‿は {close}‿に {閉|し}まります。",
+        "meaning": {
+          "en": "The shop closes at {close}.",
+          "ja": "店は{close}に閉まります。",
+          "ms": "Kedai itu tutup {close}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why doesn't she buy a red one?",
+          "ja": "なぜ赤いのを買いませんか。",
+          "ms": "Mengapakah dia tidak membeli yang merah?"
+        }
+      },
+      "options": [
+        {
+          "text": "とても {高|たか}い‿です。",
+          "meaning": {
+            "en": "It's very expensive.",
+            "ja": "とても高いです。",
+            "ms": "Sangat mahal."
+          }
+        },
+        {
+          "text": "{売|う}り{切|き}れ‿です。",
+          "meaning": {
+            "en": "It's sold out.",
+            "ja": "売り切れです。",
+            "ms": "Sudah habis dijual."
+          }
+        },
+        {
+          "text": "{赤|あか}い {色|いろ}‿は きらい‿です。",
+          "meaning": {
+            "en": "She doesn't like red.",
+            "ja": "赤い色はきらいです。",
+            "ms": "Dia tidak suka warna merah."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she want with them?",
+          "ja": "何のために買いますか。",
+          "ms": "Untuk apakah dia membelinya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{誕生日|たんじょうび}‿の プレゼント‿です。",
+          "meaning": {
+            "en": "For birthday presents.",
+            "ja": "誕生日のプレゼントです。",
+            "ms": "Untuk hadiah hari lahir."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿で {使|つか}います。",
+          "meaning": {
+            "en": "To use at work.",
+            "ja": "仕事で使います。",
+            "ms": "Untuk digunakan di tempat kerja."
+          }
+        },
+        {
+          "text": "{学校|がっこう}‿で {使|つか}います。",
+          "meaning": {
+            "en": "To use at school.",
+            "ja": "学校で使います。",
+            "ms": "Untuk digunakan di sekolah."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
