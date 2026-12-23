@@ -211,6 +211,7 @@ describe('strings that name the language being learnt', () => {
       expect(t('app.subtitle')).toBe(dicts[l]['app.subtitle']);
       setCourse('en');
       expect(t('app.subtitle')).toBe(dicts[l]['app.subtitle@en']);
+      expect([t('bacaan.true'), t('bacaan.false')]).toEqual(['True', 'False']);
       setCourse('ms');
     }
     setLang('en');
