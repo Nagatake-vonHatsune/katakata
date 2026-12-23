@@ -2,7 +2,7 @@ import './styles.css';
 import { content, setCourse } from './core/content';
 import { course, courseAvailable, DEFAULT_COURSE, readRoute, routeIn, savedCourse } from './core/course';
 import { loadShared } from './core/shared';
-import { isLang, setLang } from './core/i18n';
+import { isLang, setLang, t } from './core/i18n';
 import { buildToday, buildUlang, type Session } from './core/session';
 import { loadState, saveNow, state, update } from './core/state';
 import { setRate } from './core/tts';
@@ -118,6 +118,11 @@ function render(): void {
   lessonChip(go);
 }
 
+/** The browser tab names the course on screen, in the interface language. */
+function nameTab(): void {
+  document.title = `Kata-Kata · ${t('app.subtitle')}`;
+}
+
 function renderRoute(): void {
   // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
   if (!state.profile.onboarded) {
@@ -129,10 +134,12 @@ function renderRoute(): void {
   const at = readRoute(location.hash.replace(/^#\/?/, '').replace(/\/+$/, ''), savedCourse(state));
   if (!courseAvailable(at.course)) {
     setCourse(DEFAULT_COURSE);
+    nameTab();
     return renderCourseClosed(root, go, at.course);
   }
   setCourse(at.course);
   document.documentElement.dataset.course = at.course;
+  nameTab();
   if (!at.keep && savedCourse(state) !== at.course)
     update((s) => {
       if (at.course === DEFAULT_COURSE) delete s.profile.course;

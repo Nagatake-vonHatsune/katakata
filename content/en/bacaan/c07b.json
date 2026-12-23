@@ -1,0 +1,323 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 7,
+  "part": 2,
+  "title": {
+    "text": "Welcome to the hotel",
+    "meaning": {
+      "ja": "ホテルへようこそ",
+      "ms": "Selamat datang ke hotel"
+    }
+  },
+  "setting": {
+    "en": "A card in a hotel room tells guests what they need to know.",
+    "ja": "ホテルの部屋に、お客さま向けの案内カードがあります。",
+    "ms": "Kad di bilik hotel memberi maklumat kepada tetamu."
+  },
+  "patterns": [
+    "en-c07-f01",
+    "en-c07-f02",
+    "en-c07-f04",
+    "en-c07-f06",
+    "en-c07-f07"
+  ],
+  "pools": {
+    "floor": [
+      {
+        "text": "first",
+        "meaning": {
+          "ja": "1",
+          "ms": "satu"
+        }
+      },
+      {
+        "text": "second",
+        "meaning": {
+          "ja": "2",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "third",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      }
+    ],
+    "shop": [
+      {
+        "text": "a supermarket",
+        "meaning": {
+          "ja": "スーパー",
+          "ms": "pasar raya"
+        }
+      },
+      {
+        "text": "a pharmacy",
+        "meaning": {
+          "ja": "薬局",
+          "ms": "farmasi"
+        }
+      },
+      {
+        "text": "a market",
+        "meaning": {
+          "ja": "市場",
+          "ms": "pasar"
+        }
+      }
+    ],
+    "min": [
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      },
+      {
+        "text": "thirty",
+        "meaning": {
+          "ja": "30",
+          "ms": "tiga puluh"
+        }
+      },
+      {
+        "text": "forty",
+        "meaning": {
+          "ja": "40",
+          "ms": "empat puluh"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "the cinema",
+        "meaning": {
+          "ja": "映画館",
+          "ms": "pawagam"
+        }
+      },
+      {
+        "text": "the post office",
+        "meaning": {
+          "ja": "郵便局",
+          "ms": "pejabat pos"
+        }
+      },
+      {
+        "text": "the bank",
+        "meaning": {
+          "ja": "銀行",
+          "ms": "bank"
+        }
+      },
+      {
+        "text": "the park",
+        "meaning": {
+          "ja": "公園",
+          "ms": "taman"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Welcome! Breakfast is on the {floor.0} floor, from seven to ten.",
+      "meaning": {
+        "ja": "ようこそ！朝食は{floor.0}階で、7時から10時までです。",
+        "ms": "Selamat datang! Sarapan di tingkat {floor.0}, dari pukul tujuh hingga sepuluh."
+      }
+    },
+    {
+      "text": "The lift is next to the stairs. There are toilets on the {floor.1} floor, too.",
+      "meaning": {
+        "ja": "エレベーターは階段の隣です。お手洗いは{floor.1}階にもあります。",
+        "ms": "Lif di sebelah tangga. Tandas ada di tingkat {floor.1} juga."
+      }
+    },
+    {
+      "text": "There is {shop} opposite the hotel, and there is a bus stop in front of it.",
+      "meaning": {
+        "ja": "ホテルの向かいに{shop}があり、その前にバス停があります。",
+        "ms": "Ada {shop} bertentangan dengan hotel, dan ada hentian bas di hadapannya."
+      }
+    },
+    {
+      "text": "Do you have a car? The car park is behind {place}.",
+      "meaning": {
+        "ja": "お車の方へ：駐車場は{place}の後ろです。",
+        "ms": "Ada kereta? Tempat letak kereta di belakang {place}."
+      }
+    },
+    {
+      "text": "The airport? It takes {min} minutes by train. The station is over there, on the left.",
+      "meaning": {
+        "ja": "空港までは電車で{min}分です。駅は出て左手にあります。",
+        "ms": "Lapangan terbang? {min} minit dengan kereta api. Stesennya di sebelah kiri sana."
+      }
+    },
+    {
+      "text": "Are you lost? Call us. Our phone number is on this card.",
+      "meaning": {
+        "ja": "道に迷ったら、電話をください。番号はこのカードにあります。",
+        "ms": "Sesat? Telefon kami. Nombor telefon kami ada pada kad ini."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "floor.0",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which floor is breakfast on?",
+          "ja": "朝食は何階ですか。",
+          "ms": "Sarapan di tingkat berapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "shop",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is opposite the hotel?",
+          "ja": "ホテルの向かいに何がありますか。",
+          "ms": "Apakah yang ada di seberang hotel?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the car park? Behind …",
+          "ja": "駐車場は何の後ろにありますか。",
+          "ms": "Tempat letak kereta di belakang apa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "min",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long does it take to the airport?",
+          "ja": "空港までどのくらいかかりますか（分）。",
+          "ms": "Berapa minitkah ke lapangan terbang?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "The car park is behind {place}.",
+        "meaning": {
+          "en": "The car park is behind {place}.",
+          "ja": "駐車場は{place}の後ろです。",
+          "ms": "Tempat letak kereta di belakang {place}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "min",
+      "q": {
+        "text": "The airport is {min} minutes by train.",
+        "meaning": {
+          "en": "It takes {min} minutes by train to the airport.",
+          "ja": "空港まで電車で{min}分です。",
+          "ms": "Ke lapangan terbang {min} minit dengan kereta api."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "It's half past ten in the morning. What is the problem?",
+          "ja": "今は朝10時半です。何が困りますか。",
+          "ms": "Sekarang pukul sepuluh setengah pagi. Apakah masalahnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "It's too late for breakfast.",
+          "meaning": {
+            "en": "It finished at ten.",
+            "ja": "朝食にはもう遅い。",
+            "ms": "Sudah terlalu lewat untuk sarapan."
+          }
+        },
+        {
+          "text": "There isn't a bus stop.",
+          "meaning": {
+            "en": "You cannot take a bus.",
+            "ja": "バス停がない。",
+            "ms": "Tiada hentian bas."
+          }
+        },
+        {
+          "text": "The lift is full.",
+          "meaning": {
+            "en": "You have to walk up.",
+            "ja": "エレベーターが満員だ。",
+            "ms": "Lif penuh."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where do you wait for a bus?",
+          "ja": "バスはどこで待ちますか。",
+          "ms": "Di manakah anda menunggu bas?"
+        }
+      },
+      "options": [
+        {
+          "text": "Behind the hotel.",
+          "meaning": {
+            "en": "At the back.",
+            "ja": "ホテルの後ろ。",
+            "ms": "Di belakang hotel."
+          }
+        },
+        {
+          "text": "In front of the shop opposite the hotel.",
+          "meaning": {
+            "en": "On the other side of the road.",
+            "ja": "ホテルの向かいの店の前。",
+            "ms": "Di hadapan kedai di seberang hotel."
+          }
+        },
+        {
+          "text": "Next to the lift.",
+          "meaning": {
+            "en": "Inside the building.",
+            "ja": "エレベーターの隣。",
+            "ms": "Di sebelah lif."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

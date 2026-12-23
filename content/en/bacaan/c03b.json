@@ -1,0 +1,323 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 3,
+  "part": 2,
+  "title": {
+    "text": "Film night!",
+    "meaning": {
+      "ja": "映画の夜！",
+      "ms": "Malam filem!"
+    }
+  },
+  "setting": {
+    "en": "A notice on the wall of a school.",
+    "ja": "学校の壁に貼ってあるお知らせです。",
+    "ms": "Notis di dinding sebuah sekolah."
+  },
+  "patterns": [
+    "en-c03-f01",
+    "en-c03-f02",
+    "en-c03-f04",
+    "en-c03-f05",
+    "en-c03-f08"
+  ],
+  "pools": {
+    "price": [
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      },
+      {
+        "text": "fourteen",
+        "meaning": {
+          "ja": "14",
+          "ms": "empat belas"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15",
+          "ms": "lima belas"
+        }
+      }
+    ],
+    "stu": [
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "5",
+          "ms": "lima"
+        }
+      },
+      {
+        "text": "six",
+        "meaning": {
+          "ja": "6",
+          "ms": "enam"
+        }
+      },
+      {
+        "text": "seven",
+        "meaning": {
+          "ja": "7",
+          "ms": "tujuh"
+        }
+      },
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8",
+          "ms": "lapan"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "two",
+        "meaning": {
+          "ja": "2",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4",
+          "ms": "empat"
+        }
+      }
+    ],
+    "num": [
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      },
+      {
+        "text": "fifty",
+        "meaning": {
+          "ja": "50",
+          "ms": "lima puluh"
+        }
+      },
+      {
+        "text": "sixty",
+        "meaning": {
+          "ja": "60",
+          "ms": "enam puluh"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Film night at our school! Welcome!",
+      "meaning": {
+        "ja": "学校で映画の夜を開きます！ようこそ！",
+        "ms": "Malam filem di sekolah kami! Selamat datang!"
+      }
+    },
+    {
+      "text": "Tickets are {price} ringgit. For students, only {stu} ringgit!",
+      "meaning": {
+        "ja": "チケットは{price}リンギット。学生は{stu}リンギットだけ！",
+        "ms": "Tiket {price} ringgit. Untuk pelajar, {stu} ringgit sahaja!"
+      }
+    },
+    {
+      "text": "Coffee and tea are {drink} ringgit. We have Malaysian food, too.",
+      "meaning": {
+        "ja": "コーヒーと紅茶は{drink}リンギット。マレーシアの食べ物もあります。",
+        "ms": "Kopi dan teh {drink} ringgit. Ada makanan Malaysia juga."
+      }
+    },
+    {
+      "text": "Please pay in cash. Sorry, no cards!",
+      "meaning": {
+        "ja": "お支払いは現金でお願いします。すみませんが、カードは使えません。",
+        "ms": "Sila bayar tunai. Maaf, kad tidak diterima!"
+      }
+    },
+    {
+      "text": "We have only {num} tickets. For a family ticket, see Ms Tan at the office.",
+      "meaning": {
+        "ja": "チケットは{num}枚だけです。家族券の値段は、事務室のタンさんに聞いてください。",
+        "ms": "Ada {num} tiket sahaja. Untuk harga tiket keluarga, jumpa Cik Tan di pejabat."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is one ticket for a teacher?",
+          "ja": "先生のチケットは一枚いくらですか。",
+          "ms": "Berapakah harga satu tiket untuk guru?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "stu",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much does a student pay?",
+          "ja": "学生はいくら払いますか。",
+          "ms": "Berapakah yang pelajar bayar?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "drink",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a coffee?",
+          "ja": "コーヒーはいくらですか。",
+          "ms": "Berapakah harga kopi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "num",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many tickets are there?",
+          "ja": "チケットは何枚ありますか。",
+          "ms": "Berapakah bilangan tiket?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "stu",
+      "q": {
+        "text": "For students, it is {stu} ringgit.",
+        "meaning": {
+          "en": "A student ticket is {stu} ringgit.",
+          "ja": "学生のチケットは{stu}リンギットです。",
+          "ms": "Tiket pelajar {stu} ringgit."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "drink",
+      "q": {
+        "text": "Tea is {drink} ringgit.",
+        "meaning": {
+          "en": "Tea is {drink} ringgit.",
+          "ja": "紅茶は{drink}リンギットです。",
+          "ms": "Teh {drink} ringgit."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You only have your bank card with you. What is the problem?",
+          "ja": "銀行のカードしか持っていません。何が困りますか。",
+          "ms": "Anda cuma ada kad bank. Apakah masalahnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "The tickets are expensive.",
+          "meaning": {
+            "en": "The price is too high.",
+            "ja": "チケットが高い。",
+            "ms": "Tiketnya mahal."
+          }
+        },
+        {
+          "text": "Please pay in cash.",
+          "meaning": {
+            "en": "You need paper money.",
+            "ja": "現金で払わなければならない。",
+            "ms": "Kena bayar tunai."
+          }
+        },
+        {
+          "text": "Tickets are only for students.",
+          "meaning": {
+            "en": "You cannot go.",
+            "ja": "学生しか買えない。",
+            "ms": "Tiket untuk pelajar sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who do you go to for a family ticket?",
+          "ja": "家族券がほしいとき、だれのところへ行きますか。",
+          "ms": "Untuk tiket keluarga, anda jumpa siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Ms Tan at the office.",
+          "meaning": {
+            "en": "A person who works at the school.",
+            "ja": "事務室のタンさん。",
+            "ms": "Cik Tan di pejabat."
+          }
+        },
+        {
+          "text": "A student.",
+          "meaning": {
+            "en": "Someone who learns there.",
+            "ja": "学生。",
+            "ms": "Pelajar."
+          }
+        },
+        {
+          "text": "The bank.",
+          "meaning": {
+            "en": "A place with money.",
+            "ja": "銀行。",
+            "ms": "Bank."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

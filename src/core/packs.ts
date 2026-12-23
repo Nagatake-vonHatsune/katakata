@@ -57,7 +57,7 @@ function readCoursePack(p: CoursePack): KelasPack {
       lang: p.lang,
       term: c.text,
       gloss_en: c.meaning.en,
-      gloss_ja: c.meaning.ja,
+      gloss_ja: asLabel(c.meaning.ja),
       gloss_my: c.meaning.ms,
       pos: c.pos,
       affix_tag: '',
@@ -112,3 +112,6 @@ function readCoursePack(p: CoursePack): KelasPack {
     sedia_kelas: { cards: p.prep.cards, frames: p.prep.patterns, scene: null },
   };
 }
+/** A Japanese meaning as a label: some come from the word sheet written as sentences («試着する。»), and most without the full stop. */
+export const asLabel = (ja: string): string => ja.replace(/。\s*$/, '').replace(/。\s*/g, '、');
+

@@ -156,6 +156,25 @@ describe('the English course', () => {
     expect(passageFor(1, 'ms')!.lang).toBeUndefined();
   });
 
+  it('has Malay for every label of the class lessons, booklets and «Practise again», for a teacher with a Malay screen', () => {
+    const shared = Object.keys(en).filter((k) => /^(lesson|booklet|semak|teach|ujian|latihan)\./.test(k));
+    expect(shared.filter((k) => !(k in ms))).toEqual([]);
+  });
+
+  it('has a second reading for each chapter, of its own, with questions that need the whole text', () => {
+    for (const ch of english.chapters) {
+      const p = passageFor(ch.chapter, 'en', 2)!;
+      expect(p?.part, `c${ch.chapter}b`).toBe(2);
+      expect(p.title.ms).not.toBe(passageFor(ch.chapter, 'en')!.title.ms);
+      expect(p.ask! < p.questions.length, `c${ch.chapter}b: a repeat visit can ask others`).toBe(true);
+      expect(p.questions.filter((q) => q.kind === 'choice').length, `c${ch.chapter}b`).toBeGreaterThanOrEqual(2);
+      for (let seed = 1; seed <= 30; seed++) {
+        const v = build(p, seeded(seed));
+        for (const l of [...v.lines, ...v.questions.map((q) => q.q)]) expect([l.ja, l.my].every((x) => x && !x.includes('{')), `c${ch.chapter}b «${l.ms}»`).toBe(true);
+      }
+    }
+  });
+
   it('a sentence that opens with a drawn value opens with a capital, inside a line too', () => {
     const p = passageFor(3, 'en')!;
     for (let seed = 1; seed <= 20; seed++) {

@@ -1,0 +1,333 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 5,
+  "part": 2,
+  "title": {
+    "text": "Go early!",
+    "meaning": {
+      "ja": "早めに行って！",
+      "ms": "Pergi awal!"
+    }
+  },
+  "setting": {
+    "en": "Somebody writes about a restaurant on the internet.",
+    "ja": "ある人がインターネットにレストランの感想を書いています。",
+    "ms": "Seseorang menulis ulasan tentang sebuah restoran di internet."
+  },
+  "patterns": [
+    "en-c05-f02",
+    "en-c05-f03",
+    "en-c05-f04",
+    "en-c05-f05",
+    "en-c05-f06",
+    "en-c05-f07"
+  ],
+  "pools": {
+    "dish": [
+      {
+        "text": "chicken rice",
+        "meaning": {
+          "ja": "チキンライス",
+          "ms": "nasi ayam"
+        }
+      },
+      {
+        "text": "rice with egg",
+        "meaning": {
+          "ja": "卵のせご飯",
+          "ms": "nasi dengan telur"
+        }
+      },
+      {
+        "text": "fish with vegetables",
+        "meaning": {
+          "ja": "魚と野菜の料理",
+          "ms": "ikan dengan sayur"
+        }
+      }
+    ],
+    "bad": [
+      {
+        "text": "fish soup",
+        "meaning": {
+          "ja": "魚のスープ",
+          "ms": "sup ikan"
+        }
+      },
+      {
+        "text": "chicken soup",
+        "meaning": {
+          "ja": "チキンスープ",
+          "ms": "sup ayam"
+        }
+      },
+      {
+        "text": "meat soup",
+        "meaning": {
+          "ja": "肉のスープ",
+          "ms": "sup daging"
+        }
+      }
+    ],
+    "prob": [
+      {
+        "text": "salty",
+        "meaning": {
+          "ja": "しょっぱい",
+          "ms": "masin"
+        }
+      },
+      {
+        "text": "sour",
+        "meaning": {
+          "ja": "酸っぱい",
+          "ms": "masam"
+        }
+      },
+      {
+        "text": "spicy",
+        "meaning": {
+          "ja": "辛い",
+          "ms": "pedas"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "juice",
+        "meaning": {
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      },
+      {
+        "text": "tea",
+        "meaning": {
+          "ja": "お茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "coffee",
+        "meaning": {
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12時",
+          "ms": "dua belas"
+        }
+      },
+      {
+        "text": "one",
+        "meaning": {
+          "ja": "1時",
+          "ms": "satu"
+        }
+      },
+      {
+        "text": "seven",
+        "meaning": {
+          "ja": "7時",
+          "ms": "tujuh"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "This is a small restaurant near my office. It's old, but it's very clean.",
+      "meaning": {
+        "ja": "会社の近くの小さなレストランです。古いですが、とても清潔です。",
+        "ms": "Ini restoran kecil dekat pejabat saya. Lama, tetapi sangat bersih."
+      }
+    },
+    {
+      "text": "My favourite food here is the {dish}. It's fresh and delicious, and it isn't expensive.",
+      "meaning": {
+        "ja": "ここで一番好きなのは{dish}です。新鮮でおいしくて、高くありません。",
+        "ms": "Makanan kegemaran saya di sini ialah {dish}. Segar, sedap dan tidak mahal."
+      }
+    },
+    {
+      "text": "I don't like the {bad}, because it's too {prob}.",
+      "meaning": {
+        "ja": "{bad}は好きではありません。私には{prob}んです。",
+        "ms": "Saya tidak suka {bad}, kerana terlalu {prob}."
+      }
+    },
+    {
+      "text": "Are you thirsty? I like the {drink} with ice. It's cold, and it's not too sweet.",
+      "meaning": {
+        "ja": "のどが渇いたら、氷入りの{drink}がおすすめです。冷たくて、甘すぎません。",
+        "ms": "Dahaga? Saya suka {drink} dengan ais. Sejuk dan tidak terlalu manis."
+      }
+    },
+    {
+      "text": "Go early, because it's always full at {time} o'clock!",
+      "meaning": {
+        "ja": "{time}はいつも満席なので、早めに行ってください！",
+        "ms": "Pergi awal, kerana restoran ini selalu penuh pada pukul {time}!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "dish",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the best thing to eat there?",
+          "ja": "そこで一番おいしいものは何ですか。",
+          "ms": "Apakah makanan yang paling bagus di situ?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "prob",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is wrong with the soup?",
+          "ja": "スープの何がよくないのですか。",
+          "ms": "Apakah yang tidak kena dengan sup itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "drink",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer drink?",
+          "ja": "この人は何を飲みますか。",
+          "ms": "Apakah yang penulis minum?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is it difficult to find a table?",
+          "ja": "席がないのは何時ですか。",
+          "ms": "Pukul berapakah susah hendak dapat meja?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "bad",
+      "q": {
+        "text": "I don't like the {bad}.",
+        "meaning": {
+          "en": "The writer doesn't like the {bad}.",
+          "ja": "この人は{bad}が好きではありません。",
+          "ms": "Penulis tidak suka {bad}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "dish",
+      "q": {
+        "text": "The {dish} is delicious.",
+        "meaning": {
+          "en": "The {dish} is very good.",
+          "ja": "{dish}はおいしいです。",
+          "ms": "{dish} itu sedap."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer think of the restaurant?",
+          "ja": "この人はレストランをどう思っていますか。",
+          "ms": "Apakah pendapat penulis tentang restoran itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "It's too dirty.",
+          "meaning": {
+            "en": "Nobody can eat there.",
+            "ja": "汚すぎる。",
+            "ms": "Terlalu kotor."
+          }
+        },
+        {
+          "text": "It's good, but I don't like the soup.",
+          "meaning": {
+            "en": "Most things are good; one is not.",
+            "ja": "いいけれど、スープは好きではない。",
+            "ms": "Bagus, tetapi supnya kurang."
+          }
+        },
+        {
+          "text": "It's delicious, but it's expensive.",
+          "meaning": {
+            "en": "The food is good but costs a lot.",
+            "ja": "おいしいけれど高い。",
+            "ms": "Sedap, tetapi mahal."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is it a good idea to go early?",
+          "ja": "なぜ早く行くほうがいいのですか。",
+          "ms": "Mengapakah elok pergi awal?"
+        }
+      },
+      "options": [
+        {
+          "text": "Because it's full later.",
+          "meaning": {
+            "en": "Later there are no tables.",
+            "ja": "あとで満席になるから。",
+            "ms": "Kerana nanti penuh."
+          }
+        },
+        {
+          "text": "Because the food is cheap before lunch.",
+          "meaning": {
+            "en": "You pay less early.",
+            "ja": "昼食の前は安いから。",
+            "ms": "Kerana sebelum tengah hari lebih murah."
+          }
+        },
+        {
+          "text": "Because it's noisy at night.",
+          "meaning": {
+            "en": "You can hear nothing in the evening.",
+            "ja": "夜はうるさいから。",
+            "ms": "Kerana malam bising."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

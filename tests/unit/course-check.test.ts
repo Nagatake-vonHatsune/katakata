@@ -150,3 +150,12 @@ describe('the Japanese course on disk', () => {
       expect(courseProblems(c).join('\n')).toMatch(want);
     });
 });
+
+describe('Japanese meanings as labels', () => {
+  it('drop the full stop some have in the word sheet', async () => {
+    const { asLabel } = await import('../../src/core/packs');
+    expect(asLabel('試着する。')).toBe('試着する');
+    expect(asLabel('同じではない。違う。')).toBe('同じではない、違う');
+    expect(asLabel('りんご')).toBe('りんご');
+  });
+});

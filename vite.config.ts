@@ -30,7 +30,7 @@ function contentPlugin(): Plugin {
     load(source) {
       if (source !== resolved) return null;
       // content/<lang>/bacaan holds passages and latihan drills, not packs, and guru teacher pages (src/core/bacaan.ts, latihan.ts and course-guru.ts load those).
-      const files = readdirSync(join(root, 'content')).filter((l) => /^[a-z]{2}$/.test(l)).sort().flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/](?:bacaan|latihan|guru)[\\/]c\d\d\.json$/.test(f)).sort());
+      const files = readdirSync(join(root, 'content')).filter((l) => /^[a-z]{2}$/.test(l)).sort().flatMap((l) => walk(join(root, 'content', l)).filter((f) => f.endsWith('.json') && !/[\\/](?:bacaan|latihan|guru)[\\/]c\d\db?\.json$/.test(f)).sort());
       const packs = [];
       for (const f of files) {
         this.addWatchFile(f);

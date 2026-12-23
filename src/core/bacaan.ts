@@ -2,7 +2,7 @@
 // sentence patterns; the same text is a listening exercise (the device voice reads it, text hidden) and a speaking one (the
 // learner reads it aloud, then hears the model). The passage is dynamic: its slots ({people}, {place.1} …) take new values on
 // every visit, and the comprehension questions follow the values drawn, so a repeat visit is a new text with the same
-// structures. Each Malay chapter has a second text (cNNb.json, 23 Dec 2026) of another kind (a notice, a letter, messages, a
+// structures. Each chapter has a second text (cNNb.json, 23 Dec 2026) of another kind (a notice, a letter, messages, a
 // review) whose fixed questions ask why, what next and which word. Pure: no DOM, no state. Content: content/bacaan/cNN.json
 // (format content/schema/bacaan.schema.json).
 //
@@ -274,7 +274,7 @@ export const PASSAGES: BPassage[] = inOrder.filter((p) => p.part !== 2);
 /** Every chapter's second Malay passage, by chapter. */
 export const SECOND_PASSAGES: BPassage[] = inOrder.filter((p) => p.part === 2);
 
-// ---------------------------------------------------------------- other courses (katakata.bacaan/2, content/<lang>/bacaan/cNN.json)
+// ---------------------------------------------------------------- other courses (katakata.bacaan/2, content/<lang>/bacaan/cNN.json, second texts cNNb.json)
 
 interface CourseText {
   text: string;
@@ -284,6 +284,7 @@ export interface CoursePassage {
   schema: 'katakata.bacaan/2';
   lang: Course;
   chapter: number;
+  part?: 2;
   title: CourseText;
   setting: { en: string; ja: string; ms: string };
   patterns: string[];
@@ -299,6 +300,7 @@ export function readPassage(f: CoursePassage): BPassage {
   const one = (x: CourseText, own = false): BText => ({ ms: x.text, en: x.meaning.en ?? (own ? x.text : ''), ja: x.meaning.ja ?? (own ? x.text : ''), my: x.meaning.ms });
   return {
     chapter: f.chapter,
+    ...(f.part ? { part: f.part } : {}),
     lang: f.lang,
     title: one(f.title),
     setting: { en: f.setting.en, ja: f.setting.ja, my: f.setting.ms },
@@ -315,8 +317,8 @@ const courseFiles = import.meta.glob<CoursePassage>('../../content/*/bacaan/c*.j
 /** Every passage of the other courses. */
 export const COURSE_PASSAGES: BPassage[] = Object.values(courseFiles).map(readPassage).sort((a, b) => a.chapter - b.chapter);
 
-/** The passage of a chapter of the course on screen: the first, or its second text (Malay only so far). */
+/** The passage of a chapter of the course on screen: the first, or its second text. */
 export function passageFor(chapter: number, c: Course = course, part: 1 | 2 = 1): BPassage | undefined {
-  if (part === 2) return c === 'ms' ? SECOND_PASSAGES.find((p) => p.chapter === chapter) : undefined;
-  return c === 'ms' ? PASSAGES.find((p) => p.chapter === chapter) : COURSE_PASSAGES.find((p) => p.lang === c && p.chapter === chapter);
+  const from = c === 'ms' ? (part === 2 ? SECOND_PASSAGES : PASSAGES) : COURSE_PASSAGES.filter((p) => p.lang === c && (p.part ?? 1) === part);
+  return from.find((p) => p.chapter === chapter);
 }
