@@ -135,6 +135,9 @@ export class JaGate {
         for (const [f, from] of cardForms(c, p.chapter, rules)) for (const part of f.split(/\s+/)) put(part, from, kind);
       }
     this.list = [...this.pieces.values()].sort((a, b) => b.f.length - a.f.length);
+    /** The same list by first unit, so a phrase is tried only against pieces that can begin it. */
+    this.starts = new Map();
+    for (const p of this.list) this.starts.set(p.f[0], [...(this.starts.get(p.f[0]) ?? []), p]);
   }
   key(w) {
     return w;
@@ -185,7 +188,7 @@ export class JaGate {
         if (rest && (!best || rest.length + 1 < best.length)) best = [{ text: us.slice(at, at + len).join(''), kind, at }, ...rest];
       };
       if (state !== 'tail' && (REF.test(us[at]) || (this.figure(us[at]) ?? 99) <= Math.min(chapter, 98))) take(1, 'word');
-      for (const p of this.list) {
+      for (const p of this.starts.get(us[at]) ?? []) {
         if (p.from > chapter || (p.kind === 'tail' && state === 'open') || (p.kind === 'addon' && state !== 'word' && state !== 'start') || (state === 'tail' && p.kind !== 'tail')) continue;
         if (p.f.every((x, j) => us[at + j] === x)) take(p.f.length, p.kind);
       }
