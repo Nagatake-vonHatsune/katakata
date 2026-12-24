@@ -646,6 +646,26 @@
         "ja": "両方とも",
         "ms": "kedua-dua"
       }
+    },
+    {
+      "id": "en-c15-051",
+      "text": "their",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Of them: their house.",
+        "ja": "彼らの・それらの",
+        "ms": "mereka (punya)"
+      }
+    },
+    {
+      "id": "en-c15-052",
+      "text": "camera",
+      "pos": "noun",
+      "meaning": {
+        "en": "You take photos with it.",
+        "ja": "カメラ",
+        "ms": "kamera"
+      }
     }
   ],
   "patterns": [
@@ -1126,14 +1146,14 @@
       {
         "id": "en-c15-s07",
         "speaker": "Staff",
-        "text": "One moment, please. We have two blue backpacks. Is one of these yours?",
+        "text": "Just a minute, please. We have two blue backpacks. Is one of these yours?",
         "meaning": {
           "ja": "少々お待ちください。青いリュックが二つあります。どちらかがお客様のですか。",
           "ms": "Sekejap ya. Kami ada dua beg galas biru. Adakah satu daripadanya encik punya?"
         },
         "wrong": [
           {
-            "text": "One moment, please. We have two blue backpacks. Is one of these your?",
+            "text": "Just a minute, please. We have two blue backpacks. Is one of these your?",
             "why": {
               "en": "Alone at the end: “yours”. “Your” needs a noun after it.",
               "ja": "後に名詞がないので yours です。your の後には名詞が必要です。",
@@ -1141,7 +1161,7 @@
             }
           },
           {
-            "text": "One moment, please. We have two pink dresses. Is one of these yours?",
+            "text": "Just a minute, please. We have two pink dresses. Is one of these yours?",
             "why": {
               "en": "He lost a blue backpack, not a dress.",
               "ja": "なくしたのは青いリュックです。",
@@ -1222,7 +1242,7 @@
             }
           },
           {
-            "text": "That's a pity. I'll call her to say sorry.",
+            "text": "That was very bad of her! I'll call her to say sorry.",
             "why": {
               "en": "She helped him. He wants to thank her.",
               "ja": "助けてもらったので、謝るのではなくお礼を言います。",
@@ -1257,7 +1277,8 @@
       "en-c15-045",
       "en-c15-046",
       "en-c15-049",
-      "en-c15-050"
+      "en-c15-050",
+      "en-c15-051"
     ],
     "patterns": [
       "en-c15-f01",

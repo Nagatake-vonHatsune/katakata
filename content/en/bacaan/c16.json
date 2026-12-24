@@ -1,0 +1,343 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 16,
+  "title": {
+    "text": "A lucky day?",
+    "meaning": {
+      "ja": "ついている日？",
+      "ms": "Hari bertuah?"
+    }
+  },
+  "setting": {
+    "en": "Hafiz writes to his sister about his morning.",
+    "ja": "ハフィズさんが妹に、朝の出来事を書いています。",
+    "ms": "Hafiz menulis kepada adiknya tentang paginya."
+  },
+  "patterns": [
+    "en-c16-f01",
+    "en-c16-f02",
+    "en-c16-f04",
+    "en-c16-f05",
+    "en-c16-f06"
+  ],
+  "pools": {
+    "doing": [
+      {
+        "text": "having breakfast",
+        "meaning": {
+          "ja": "朝食を食べて",
+          "ms": "bersarapan"
+        }
+      },
+      {
+        "text": "having a shower",
+        "meaning": {
+          "ja": "シャワーを浴びて",
+          "ms": "mandi"
+        }
+      },
+      {
+        "text": "making coffee",
+        "meaning": {
+          "ja": "コーヒーを入れて",
+          "ms": "membuat kopi"
+        }
+      }
+    ],
+    "part": [
+      {
+        "text": "my knee",
+        "meaning": {
+          "ja": "ひざ",
+          "ms": "lutut saya"
+        }
+      },
+      {
+        "text": "my hand",
+        "meaning": {
+          "ja": "手",
+          "ms": "tangan saya"
+        }
+      },
+      {
+        "text": "my back",
+        "meaning": {
+          "ja": "背中",
+          "ms": "belakang saya"
+        }
+      }
+    ],
+    "what": [
+      {
+        "text": "my wallet",
+        "meaning": {
+          "ja": "財布",
+          "ms": "dompet saya"
+        }
+      },
+      {
+        "text": "my laptop",
+        "meaning": {
+          "ja": "ノートパソコン",
+          "ms": "komputer riba saya"
+        }
+      },
+      {
+        "text": "my keys",
+        "meaning": {
+          "ja": "鍵",
+          "ms": "kunci saya"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "a taxi driver",
+        "meaning": {
+          "ja": "タクシーの運転手",
+          "ms": "seorang pemandu teksi"
+        }
+      },
+      {
+        "text": "an old man",
+        "meaning": {
+          "ja": "おじいさん",
+          "ms": "seorang lelaki tua"
+        }
+      },
+      {
+        "text": "a girl in a school uniform",
+        "meaning": {
+          "ja": "制服の女の子",
+          "ms": "seorang budak perempuan berpakaian seragam sekolah"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "a cake",
+        "meaning": {
+          "ja": "ケーキ",
+          "ms": "sebiji kek"
+        }
+      },
+      {
+        "text": "some flowers",
+        "meaning": {
+          "ja": "花",
+          "ms": "bunga"
+        }
+      },
+      {
+        "text": "a box of durians",
+        "meaning": {
+          "ja": "ドリアン一箱",
+          "ms": "sekotak durian"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "What a morning! I was {doing} when we had a power cut.",
+      "meaning": {
+        "ja": "ひどい朝だったよ！{doing}いた時に停電になったんだ。",
+        "ms": "Teruknya pagi ini! Saya sedang {doing} apabila bekalan elektrik terputus."
+      }
+    },
+    {
+      "text": "It was very dark. I was looking for the light on my phone when I slipped and hurt {part}.",
+      "meaning": {
+        "ja": "真っ暗だった。電話のライトを探していた時に滑って、{part}を痛めた。",
+        "ms": "Gelap sangat. Saya sedang mencari lampu telefon apabila saya tergelincir dan tercedera {part}."
+      }
+    },
+    {
+      "text": "Then, while I was running for the train, I dropped {what} on the street.",
+      "meaning": {
+        "ja": "その後、電車に乗ろうと走っていて、道に{what}を落とした。",
+        "ms": "Kemudian, semasa berlari mengejar tren, saya tercicir {what} di jalan."
+      }
+    },
+    {
+      "text": "Luckily, {who} saw it, ran after me and gave it back!",
+      "meaning": {
+        "ja": "幸い、{who}が見ていて、追いかけて返してくれた！",
+        "ms": "Nasib baik, {who} nampak, mengejar saya dan memulangkannya!"
+      }
+    },
+    {
+      "text": "I want to say thank you with {gift}. So it wasn't a bad day after all!",
+      "meaning": {
+        "ja": "{gift}でお礼がしたい。だから、結局は悪い日じゃなかったよ！",
+        "ms": "Saya mahu berterima kasih dengan {gift}. Jadi, hari ini tidaklah seteruk itu!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "doing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was Hafiz doing when the lights went off?",
+          "ja": "停電の時、ハフィズさんは何をしていましたか。",
+          "ms": "Apakah yang sedang Hafiz buat apabila lampu terpadam?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "part",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where did he hurt himself?",
+          "ja": "どこを痛めましたか。",
+          "ms": "Di manakah dia cedera?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "what",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did he drop?",
+          "ja": "何を落としましたか。",
+          "ms": "Apakah yang tercicir?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who helped him?",
+          "ja": "だれが助けてくれましたか。",
+          "ms": "Siapakah yang menolongnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he want to give?",
+          "ja": "何をあげたいですか。",
+          "ms": "Apakah yang dia mahu beri?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "what",
+      "q": {
+        "text": "Someone stole {what}.",
+        "meaning": {
+          "en": "A thief took {what}.",
+          "ja": "だれかが{what}を盗みました。",
+          "ms": "Seseorang mencuri {what}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "who",
+      "q": {
+        "text": "He got it back because of {who}.",
+        "meaning": {
+          "en": "{who} helped him.",
+          "ja": "{who}のおかげで戻ってきました。",
+          "ms": "Dia mendapatnya semula kerana {who}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did he slip?",
+          "ja": "なぜ滑りましたか。",
+          "ms": "Mengapakah dia tergelincir?"
+        }
+      },
+      "options": [
+        {
+          "text": "He was running for the train.",
+          "meaning": {
+            "en": "He was late.",
+            "ja": "電車に乗ろうと走っていたから。",
+            "ms": "Dia mengejar tren."
+          }
+        },
+        {
+          "text": "He couldn't see well.",
+          "meaning": {
+            "en": "There was no light.",
+            "ja": "よく見えなかったから。",
+            "ms": "Dia tidak nampak dengan jelas."
+          }
+        },
+        {
+          "text": "Someone hit him.",
+          "meaning": {
+            "en": "A man didn't look.",
+            "ja": "だれかがぶつかったから。",
+            "ms": "Seseorang melanggarnya."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does he feel at the end?",
+          "ja": "最後にどう思っていますか。",
+          "ms": "Bagaimanakah perasaannya pada akhirnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Angry with everyone.",
+          "meaning": {
+            "en": "It was all bad.",
+            "ja": "みんなに怒っている。",
+            "ms": "Marah kepada semua orang."
+          }
+        },
+        {
+          "text": "Afraid of the dark.",
+          "meaning": {
+            "en": "He can't sleep.",
+            "ja": "暗いのが怖い。",
+            "ms": "Takut akan gelap."
+          }
+        },
+        {
+          "text": "Happy, because someone was kind to him.",
+          "meaning": {
+            "en": "It was a good end.",
+            "ja": "親切にしてもらってうれしい。",
+            "ms": "Gembira kerana ada orang baik hati."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
