@@ -326,8 +326,10 @@ export function courseRowProblems({ lang, packs }, rows, form) {
       if (!c) out.push(`${r.ID} «${r[form]}» names ${id}, which is no card`);
       else if (lang === 'ja') {
         // The Japanese tab has the word and its reading apart, the reading in hiragana also for a katakana word.
+        // A word of two phrases (気を つけます) stands there without the space.
         const hira = (t) => t.replace(/[ァ-ヶ]/g, (k) => String.fromCharCode(k.charCodeAt(0) - 0x60));
-        if (r[form] !== plainJa(c.text) || r.Reading !== hira(kanaJa(c.text))) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}» (${r.Reading})`);
+        const one = (t) => t.replaceAll(' ', '');
+        if (r[form] !== one(plainJa(c.text)) || r.Reading !== one(hira(kanaJa(c.text)))) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}» (${r.Reading})`);
       }
       else if (![r[form], ...r[form].split('/')].some((w) => w.trim().toLowerCase() === c.text.toLowerCase())) out.push(`${id} «${c.text}» stands on ${r.ID} «${r[form]}»`);
       on.set(id, r.ID);

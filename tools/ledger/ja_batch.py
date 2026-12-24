@@ -65,7 +65,10 @@ def plan(a):
             if info.get('row'):
                 jid = info['row']
                 assert old[jid][1] == word, (jid, old[jid][1], word)
-                out['JapaneseCells'].append({'id': jid, 'cards': c['id'], 'place': place, 'en': c['meaning']['en'], 'ms': c['meaning']['ms'], 'date': a.date, 'who': WHO})
+                cell = {'id': jid, 'cards': c['id'], 'place': place, 'en': c['meaning']['en'], 'ms': c['meaning']['ms'], 'date': a.date, 'who': WHO}
+                if not old[jid][2]:
+                    cell['reading'] = reading(c['text'])  # the seed left some readings to add
+                out['JapaneseCells'].append(cell)
             else:
                 jid = f'J-{j:04d}'
                 j += 1
@@ -129,6 +132,8 @@ def apply(a):
             for c in p['JapaneseCells']:
                 r = rows[c['id']]
                 r[14], r[15], r[16], r[17] = c['date'], c['who'], c['en'], c['ms']
+                if c.get('reading'):
+                    r[2], r[12] = c['reading'], r[12].replace('Reading to add', '').strip('; ')
                 r[18] = ', '.join(x for x in [r[18], c['cards']] if x)
                 r[19] = '; '.join(x for x in [r[19], c['place']] if x)
         write_csv(tab, [head, *(rows[k] for k in sorted(rows))])

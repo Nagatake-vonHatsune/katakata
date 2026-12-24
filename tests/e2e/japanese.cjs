@@ -172,6 +172,10 @@ const said = (loc) =>
       await page.waitForFunction((x) => document.querySelector('.chapter-can') && document.querySelector('.screen').textContent.includes(x), p.can.en);
       await clean(page, `chapter ${n}`);
       if (n > 1) await shot(page, `chapter-${n}`);
+      if (n >= 10) {
+        const href = await page.locator('.hs-scene-link').getAttribute('href');
+        assert(href.includes('target=ja') && href.includes(encodeURIComponent(`#/ja/sedia/${n}`)), `chapter ${n} leads to a Hanashishou scene in Japanese, with the way back`);
+      }
       await page.click('.dialogue-box .btn');
       const replies = p.dialogue.lines.filter((l) => l.wrong).length;
       for (let i = 0; i < replies; i++) {
