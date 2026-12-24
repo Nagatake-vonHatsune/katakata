@@ -15,10 +15,10 @@ const hs = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'hanashisho
 const kk = loadKataKata(packs);
 
 describe('concept ladders (content/concepts/)', () => {
-  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in Malay and English, thirteen in Japanese too', () => {
+  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in Malay and English, fifteen in Japanese too', () => {
     expect(doc.concepts).toHaveLength(17);
     expect(doc.concepts.filter((c: any) => c.langs.join() === 'ms').map((c: any) => c.id)).toEqual(['ms-affixes']);
-    expect(doc.concepts.filter((c: any) => c.langs.includes('ja'))).toHaveLength(13);
+    expect(doc.concepts.filter((c: any) => c.langs.includes('ja'))).toHaveLength(15);
     for (const c of doc.concepts) expect(c.ja_review, c.id).toBe('pending');
   });
   it('resolves every pointer (schema, Kata-Kata content, the pinned Hanashishou index) and keeps docs/concepts.md current', () => {
@@ -75,6 +75,13 @@ describe('concept ladders (content/concepts/)', () => {
     expect(bad('focus:tenses/future@2', 'en')).toBe(true);
     expect(bad('talk:small-talk@3', 'en')).toBe(true);
     expect(bad('focus:tenses@3', 'ms')).toBe(true);
+    // Hanashishou's Malay and Japanese question sets, each on its own language's rungs (Sam, 24 Dec 2026)
+    expect(bad('focus:ms-change/pairs@2')).toBe(false);
+    expect(bad('focus:ms-change/pairs@2', 'en')).toBe(true);
+    expect(bad('focus:ja-passive@4', 'ja')).toBe(false);
+    expect(bad('focus:ja-passive@1', 'ja')).toBe(true);
+    expect(bad('focus:ja-passive/nope@2', 'ja')).toBe(true);
+    expect(bad('focus:constructor', 'en')).toBe(true);
     expect(bad('f:c04-f01', 'en')).toBe(true);
     expect(bad('f:c04-f01')).toBe(false);
     expect(bad('#/nombor/masa')).toBe(false);
@@ -104,8 +111,8 @@ describe('concept ladders (content/concepts/)', () => {
   });
   it('counts pointers and GAPs per language', () => {
     const t = conceptStats(doc).find((s: any) => s.id === 'frequency');
-    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026) and the English course's «now or every day» (23 Dec)
-    expect(t.langs.en).toEqual({ pointers: 2, gaps: 4 });
-    expect(t.langs.ms.gaps).toBe(3);
+    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026) and the English course's «now or every day» (23 Dec); B1 to C1 Hanashishou's «Per, each, every other» (24 Dec)
+    expect(t.langs.en).toEqual({ pointers: 5, gaps: 1 });
+    expect(t.langs.ms.gaps).toBe(0);
   });
 });

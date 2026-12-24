@@ -60,7 +60,7 @@ export function parsePointer(ptr) {
     return r ? { kind: r.kind === 'f' ? 'frame' : 'guru', chapter: r.chapter, stage: r.stage, from: r.from, to: r.to, ids: r.ids } : null;
   }
   if ((m = /^x(\d\d)$/.exec(ptr))) return { kind: 'stretch', chapter: Number(m[1]) };
-  if ((m = /^focus:([a-z]+)(?:\/([a-z_]+))?(?:@([1-4]))?$/.exec(ptr))) return { kind: 'focus', pack: m[1], ...(m[2] ? { topic: m[2] } : {}), ...(m[3] ? { band: Number(m[3]) } : {}) };
+  if ((m = /^focus:([a-z]+(?:-[a-z]+)*)(?:\/([a-z_]+))?(?:@([1-4]))?$/.exec(ptr))) return { kind: 'focus', pack: m[1], ...(m[2] ? { topic: m[2] } : {}), ...(m[3] ? { band: Number(m[3]) } : {}) };
   if ((m = /^lesson:([a-z-]+)(?:@([1-4]))?$/.exec(ptr))) return { kind: 'lesson', id: m[1], ...(m[2] ? { band: Number(m[2]) } : {}) };
   if ((m = /^(talk|email):([a-z-]+)(?:@([1-4]))?$/.exec(ptr))) return { kind: m[1], id: m[2], ...(m[3] ? { band: Number(m[3]) } : {}) };
   if ((m = /^ep:([a-z-]+)\/([a-z_]+)$/.exec(ptr))) return { kind: 'episode', pack: m[1], episode: m[2] };
@@ -77,7 +77,7 @@ export function parsePointer(ptr) {
 export function resolvePointer(ptr, lang, kk, hs) {
   const bad = (why) => [`${ptr}: ${why}`];
   const onlyMs = () => (lang === 'ms' ? [] : bad('Kata-Kata pointers belong on ms rungs'));
-  const onlyEn = () => (lang === 'en' ? [] : bad('Focus, lesson, talk and email pointers belong on en rungs (Hanashishou Focus and Lesson mode are English only)'));
+  const onlyEn = () => (lang === 'en' ? [] : bad('lesson, talk and email pointers belong on en rungs (only Hanashishou\'s English ones are indexed)'));
 
   const p = parsePointer(ptr);
   if (!p) return /^[fg]:/.test(ptr) ? (onlyMs().length ? onlyMs() : bad('not a frame or Guru point id (expected f:cNN-fNN, g:cNN-gNN or a range such as f:cNN-f03..06)')) : bad('unknown pointer shape');
@@ -141,10 +141,10 @@ export function resolvePointer(ptr, lang, kk, hs) {
       return kk.stretch.has(`x${pad(p.chapter)}`) ? [] : bad('no live ⚡ stage');
     }
     case 'focus': {
-      const wrong = onlyEn();
-      if (wrong.length) return wrong;
-      const f = hs.focus[p.pack];
+      const f = Object.hasOwn(hs.focus, p.pack) ? hs.focus[p.pack] : undefined;
       if (!f) return bad(`Hanashishou has no Focus pack "${p.pack}"`);
+      // A pack practises one language (Malay and Japanese ones on the ladders: Sam, 24 Dec 2026, «Link them»).
+      if (f.lang !== lang) return bad(`Focus pack ${p.pack} belongs on ${f.lang} rungs`);
       let bands = f.bands;
       if (p.topic) {
         if (!f.topics[p.topic]) return bad(`Focus pack ${p.pack} has no topic "${p.topic}"`);
