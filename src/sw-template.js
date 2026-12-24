@@ -73,7 +73,7 @@ self.addEventListener('fetch', (event) => {
       if (hit && right(hit, req.url)) return hit;
       return fetchAndKeep(req).catch(() =>
         req.mode === 'navigate'
-          ? caches.match(new URL(req.url).pathname.startsWith(new URL('./teacher/', self.registration.scope).pathname) ? './teacher/' : './')
+          ? caches.match(new URL(req.url).pathname.startsWith(new URL('./teacher/', self.registration.scope).pathname) ? './teacher/' : './', SAME)
           : Response.error(),
       );
     }),
