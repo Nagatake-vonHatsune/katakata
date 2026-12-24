@@ -377,6 +377,7 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 Sam, 24 Dec 2026: «Ok go ahead», to a trial chapter 19 in Malay and English with about 180 words for the shared sheet, to judge the size and feel before the other
 chapters of the zero-to-N2 plan are written. The subject is looking for a home to rent, in both languages. Later chapters, ladder links and rule changes are not part of it.
 
+- **Sheet rows:** 111 new English (E-1372 to E-1482), 29 new Malay (L-2464 to L-2492), 53 senses (S-3459 to S-3511), 142 links (R-5460 to R-5601); 9 English and 31 Malay rows only gained their chapter 19 card. A word that chapter 19 shares with a scene goes in `SHARED_CARDS` (`src/core/state.ts`), so its schedule carries over; `core.test.ts` fails if one is missing.
 - **English** (`content/en/{kelas,bacaan,latihan,guru}/c19*.json`): 120 cards (chapters 10 to 18 have about 60; `course-pack.schema.json` now allows 130), 7 patterns,
   a dialogue, two readings, five drill steps, a teacher page. New grammar: have been + -ing, if + past … would, which / where / that clauses, have something done.
   `content/rules/en.json` has no gate for these yet: a gate is a rule change, which is Sam's. The level is unverified (`unverified_egp`), Japanese and Malay are drafts.
