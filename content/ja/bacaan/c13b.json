@@ -1,0 +1,327 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 13,
+  "part": 2,
+  "title": {
+    "text": "{会社|かいしゃ}‿を {休|やす}みます",
+    "meaning": {
+      "en": "Taking the day off",
+      "ms": "Bercuti sakit"
+    }
+  },
+  "setting": {
+    "en": "A message to the manager, early in the morning.",
+    "ja": "朝早く、部長に送ったメールです。",
+    "ms": "Mesej kepada ketua jabatan pada awal pagi."
+  },
+  "patterns": [
+    "ja-c13-f01",
+    "ja-c13-f02",
+    "ja-c13-f06",
+    "ja-c13-f07"
+  ],
+  "pools": {
+    "part": [
+      {
+        "text": "{頭|あたま}",
+        "meaning": {
+          "en": "head",
+          "ja": "頭",
+          "ms": "kepala"
+        }
+      },
+      {
+        "text": "おなか",
+        "meaning": {
+          "en": "stomach",
+          "ja": "おなか",
+          "ms": "perut"
+        }
+      },
+      {
+        "text": "のど",
+        "meaning": {
+          "en": "throat",
+          "ja": "のど",
+          "ms": "tekak"
+        }
+      }
+    ],
+    "temp": [
+      {
+        "text": "{38度|さんじゅうはちど}",
+        "meaning": {
+          "en": "38 degrees",
+          "ja": "38度",
+          "ms": "38 darjah"
+        }
+      },
+      {
+        "text": "{39度|さんじゅうきゅうど}",
+        "meaning": {
+          "en": "39 degrees",
+          "ja": "39度",
+          "ms": "39 darjah"
+        }
+      },
+      {
+        "text": "{40度|よんじゅうど}",
+        "meaning": {
+          "en": "40 degrees",
+          "ja": "40度",
+          "ms": "40 darjah"
+        }
+      }
+    ],
+    "cause": [
+      {
+        "text": "{残業|ざんぎょう}しすぎて",
+        "meaning": {
+          "en": "after too much overtime",
+          "ja": "残業しすぎて",
+          "ms": "kerana terlalu banyak kerja lebih masa"
+        }
+      },
+      {
+        "text": "{運動|うんどう}しすぎて",
+        "meaning": {
+          "en": "after too much exercise",
+          "ja": "運動しすぎて",
+          "ms": "kerana terlalu banyak bersenam"
+        }
+      },
+      {
+        "text": "{寒|さむ}い {部屋|へや}‿に いて",
+        "meaning": {
+          "en": "after being in a cold room",
+          "ja": "寒い部屋にいて",
+          "ms": "kerana berada di bilik sejuk"
+        }
+      }
+    ],
+    "back": [
+      {
+        "text": "{明日|あした}",
+        "meaning": {
+          "en": "tomorrow",
+          "ja": "明日",
+          "ms": "esok"
+        }
+      },
+      {
+        "text": "あさって",
+        "meaning": {
+          "en": "the day after tomorrow",
+          "ja": "あさって",
+          "ms": "lusa"
+        }
+      },
+      {
+        "text": "{来週|らいしゅう}",
+        "meaning": {
+          "en": "next week",
+          "ja": "来週",
+          "ms": "minggu depan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{部長|ぶちょう}、おはようございます。アミン‿です。すみません‿が、{今日|きょう}‿は {会社|かいしゃ}‿を {休|やす}みたい‿んです。",
+      "meaning": {
+        "en": "Good morning. This is Amin. I'm sorry, but I'd like to take today off.",
+        "ms": "Selamat pagi, tuan. Saya Amin. Maaf, saya ingin bercuti hari ini."
+      }
+    },
+    {
+      "text": "{cause}、{風邪|かぜ}を ひいて しまいました。",
+      "meaning": {
+        "en": "I've caught a cold {cause}.",
+        "ms": "Saya kena selesema {cause}."
+      }
+    },
+    {
+      "text": "{昨日|きのう}‿から {part}‿が {痛|いた}くて、{今|いま}{朝|あさ}‿は {熱|ねつ}‿が {temp}‿でした。",
+      "meaning": {
+        "en": "My {part} has hurt since yesterday, and this morning my temperature was {temp}.",
+        "ms": "{part} saya sakit sejak semalam, dan pagi tadi suhu badan saya {temp}."
+      }
+    },
+    {
+      "text": "これ‿から {病院|びょういん}‿へ {行|い}って、{検査|けんさ}‿を しなければ なりません。",
+      "meaning": {
+        "en": "I have to go to the hospital now for a test.",
+        "ms": "Sekarang saya mesti pergi ke hospital untuk ujian."
+      }
+    },
+    {
+      "text": "{今日|きょう}‿の {会議|かいぎ}‿の {資料|しりょう}‿は、もう {木村|きむら}さん‿に {送|おく}って おきました。",
+      "meaning": {
+        "en": "I've already sent today's meeting handouts to Kimura-san.",
+        "ms": "Saya sudah menghantar bahan mesyuarat hari ini kepada Kimura-san."
+      }
+    },
+    {
+      "text": "{back}‿は {行|い}く こと‿が できる‿と {思|おも}います。よろしくお{願|ねが}いします。",
+      "meaning": {
+        "en": "I think I can come in {back}. Thank you.",
+        "ms": "Saya rasa saya dapat datang {back}. Terima kasih."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "part",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What hurts?",
+          "ja": "どこが痛いですか。",
+          "ms": "Bahagian manakah yang sakit?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "temp",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How high is the fever?",
+          "ja": "熱は何度ですか。",
+          "ms": "Berapakah suhu badannya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "cause",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did Amin catch a cold?",
+          "ja": "どうして風邪をひきましたか。",
+          "ms": "Mengapakah Amin kena selesema?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "back",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will Amin be back?",
+          "ja": "いつ会社へ来ますか。",
+          "ms": "Bilakah Amin akan kembali bekerja?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "part",
+      "q": {
+        "text": "{part}‿が {痛|いた}い‿です。",
+        "meaning": {
+          "en": "Amin's {part} hurts.",
+          "ja": "{part}が痛いです。",
+          "ms": "{part} Amin sakit."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "back",
+      "q": {
+        "text": "{back} {会社|かいしゃ}‿へ {行|い}きます。",
+        "meaning": {
+          "en": "Amin will go to work {back}.",
+          "ja": "{back}、会社へ行きます。",
+          "ms": "Amin akan pergi kerja {back}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must Amin do today?",
+          "ja": "今日、アミンさんは何をしなければなりませんか。",
+          "ms": "Apakah yang mesti dibuat oleh Amin hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{残業|ざんぎょう}‿を します。",
+          "meaning": {
+            "en": "Work overtime.",
+            "ja": "残業をします。",
+            "ms": "Bekerja lebih masa."
+          }
+        },
+        {
+          "text": "{資料|しりょう}‿を {作|つく}ります。",
+          "meaning": {
+            "en": "Make handouts.",
+            "ja": "資料を作ります。",
+            "ms": "Menyediakan bahan."
+          }
+        },
+        {
+          "text": "{検査|けんさ}‿を します。",
+          "meaning": {
+            "en": "Have a test.",
+            "ja": "検査をします。",
+            "ms": "Menjalani ujian."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What about the meeting handouts?",
+          "ja": "会議の資料はどうなりましたか。",
+          "ms": "Bagaimanakah dengan bahan mesyuarat?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう {送|おく}りました。",
+          "meaning": {
+            "en": "They have been sent.",
+            "ja": "もう送りました。",
+            "ms": "Sudah dihantar."
+          }
+        },
+        {
+          "text": "{忘|わす}れて しまいました。",
+          "meaning": {
+            "en": "Amin forgot them.",
+            "ja": "忘れてしまいました。",
+            "ms": "Amin terlupa."
+          }
+        },
+        {
+          "text": "まだ {書|か}いて いません。",
+          "meaning": {
+            "en": "They are not written yet.",
+            "ja": "まだ書いていません。",
+            "ms": "Belum ditulis."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

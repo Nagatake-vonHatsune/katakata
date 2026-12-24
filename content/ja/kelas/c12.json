@@ -1,0 +1,1372 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c12",
+  "chapter": 12,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "エアコン‿が {壊|こわ}れて しまいました",
+    "ja": "家の中のトラブル",
+    "ms": "Masalah di rumah"
+  },
+  "can": {
+    "en": "Say what is wrong at home, say what happens when you press or turn something, ask people not to do things, and get things ready ahead.",
+    "ja": "家の中の困ったことを伝え、使うとどうなるかを言い、しないように頼み、前もって準備することを言うことができます。",
+    "ms": "Memberitahu masalah di rumah, menerangkan apa yang berlaku apabila sesuatu digunakan, meminta orang tidak membuat sesuatu, dan membuat persediaan awal."
+  },
+  "cards": [
+    {
+      "id": "ja-c12-001",
+      "text": "つけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn on",
+        "ja": "電気やテレビを使い始めること",
+        "ms": "buka, pasang (lampu, suis)"
+      },
+      "note": {
+        "en": "You do it, with を. When the light comes on, {電気|でんき}が つきます.",
+        "ja": "人が「〜をつけます」、電気が「つきます」です。",
+        "ms": "Orang membuatnya: を つけます. Lampu itu sendiri: {電気|でんき}が つきます."
+      },
+      "near": [
+        "つきます"
+      ]
+    },
+    {
+      "id": "ja-c12-002",
+      "text": "{消|け}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn off; erase",
+        "ja": "電気やテレビを止めること",
+        "ms": "tutup, padam"
+      },
+      "note": {
+        "en": "You do it: {電気|でんき}を {消|け}します. By itself: {電気|でんき}が {消|き}えます.",
+        "ja": "人が「電気を消します」、電気が「消えます」です。",
+        "ms": "Orang membuatnya: {電気|でんき}を {消|け}します. Dengan sendiri: {電気|でんき}が {消|き}えます."
+      },
+      "near": [
+        "{消|き}えます"
+      ]
+    },
+    {
+      "id": "ja-c12-003",
+      "text": "つきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "come on (a light)",
+        "ja": "電気が明るくなること",
+        "ms": "menyala, hidup"
+      },
+      "near": [
+        "つけます"
+      ]
+    },
+    {
+      "id": "ja-c12-004",
+      "text": "{消|き}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go off, go out",
+        "ja": "電気や音がなくなること",
+        "ms": "terpadam"
+      },
+      "near": [
+        "{消|け}します"
+      ]
+    },
+    {
+      "id": "ja-c12-005",
+      "text": "{開|あ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "open (something)",
+        "ja": "閉まっている物を開くこと",
+        "ms": "buka"
+      },
+      "note": {
+        "en": "{窓|まど}を {開|あ}けます, but {窓|まど}が {開|あ}きます.",
+        "ja": "「窓を開けます」「窓が開きます」と使います。",
+        "ms": "{窓|まど}を {開|あ}けます, tetapi {窓|まど}が {開|あ}きます."
+      },
+      "near": [
+        "{閉|し}めます"
+      ]
+    },
+    {
+      "id": "ja-c12-006",
+      "text": "{閉|し}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "close (something)",
+        "ja": "開いている物をとじること",
+        "ms": "tutup (pintu, tingkap)"
+      },
+      "note": {
+        "en": "{窓|まど}を {閉|し}めます, but {窓|まど}が {閉|し}まります.",
+        "ja": "「窓を閉めます」「窓が閉まります」と使います。",
+        "ms": "{窓|まど}を {閉|し}めます, tetapi {窓|まど}が {閉|し}まります."
+      },
+      "near": [
+        "{開|あ}けます"
+      ]
+    },
+    {
+      "id": "ja-c12-007",
+      "text": "{止|と}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stop (something); park",
+        "ja": "動いている物を、動かないようにすること",
+        "ms": "hentikan; letak kereta"
+      },
+      "near": [
+        "{止|と}まります"
+      ]
+    },
+    {
+      "id": "ja-c12-008",
+      "text": "{止|と}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "stop (by itself)",
+        "ja": "動いている物が、動かなくなること",
+        "ms": "berhenti"
+      },
+      "near": [
+        "{止|と}めます"
+      ]
+    },
+    {
+      "id": "ja-c12-009",
+      "text": "{壊|こわ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "break, stop working",
+        "ja": "使えなくなること",
+        "ms": "rosak, pecah"
+      }
+    },
+    {
+      "id": "ja-c12-010",
+      "text": "{直|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "fix, mend",
+        "ja": "壊れた物を、使えるようにすること",
+        "ms": "baiki"
+      }
+    },
+    {
+      "id": "ja-c12-011",
+      "text": "{押|お}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "press, push",
+        "ja": "指や手で、前や下へ力を入れること",
+        "ms": "tekan, tolak"
+      }
+    },
+    {
+      "id": "ja-c12-012",
+      "text": "{入|い}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put in",
+        "ja": "中に置くこと",
+        "ms": "masukkan"
+      },
+      "note": {
+        "en": "You put it in: かばんに {入|い}れます. Going in yourself is {入|はい}ります.",
+        "ja": "物は「入れます」、人は「入ります」です。",
+        "ms": "Benda: {入|い}れます. Orang: {入|はい}ります."
+      }
+    },
+    {
+      "id": "ja-c12-013",
+      "text": "{捨|す}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "throw away",
+        "ja": "いらない物をごみにすること",
+        "ms": "buang"
+      }
+    },
+    {
+      "id": "ja-c12-014",
+      "text": "{落|お}とします",
+      "pos": "verb",
+      "meaning": {
+        "en": "drop",
+        "ja": "持っていた物が、手から下へ行くこと",
+        "ms": "menjatuhkan, tercicir"
+      },
+      "near": [
+        "{落|お}ちます"
+      ]
+    },
+    {
+      "id": "ja-c12-015",
+      "text": "{落|お}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall",
+        "ja": "上から下へ行くこと",
+        "ms": "jatuh"
+      },
+      "near": [
+        "{落|お}とします"
+      ]
+    },
+    {
+      "id": "ja-c12-016",
+      "text": "なくします",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose (a thing)",
+        "ja": "物がどこにあるか、わからなくなること",
+        "ms": "hilangkan"
+      }
+    },
+    {
+      "id": "ja-c12-017",
+      "text": "{掃除|そうじ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "clean (a room)",
+        "ja": "部屋をきれいにすること",
+        "ms": "mengemas, membersihkan"
+      }
+    },
+    {
+      "id": "ja-c12-018",
+      "text": "{洗濯|せんたく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "do the laundry",
+        "ja": "服を洗うこと",
+        "ms": "membasuh pakaian"
+      }
+    },
+    {
+      "id": "ja-c12-019",
+      "text": "{変|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "change (something)",
+        "ja": "前とちがうようにすること",
+        "ms": "tukar, ubah"
+      }
+    },
+    {
+      "id": "ja-c12-020",
+      "text": "{漏|も}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leak",
+        "ja": "水やガスが、小さい所から出ること",
+        "ms": "bocor"
+      }
+    },
+    {
+      "id": "ja-c12-021",
+      "text": "なります",
+      "pos": "verb",
+      "meaning": {
+        "en": "become, get",
+        "ja": "前とちがうようすに変わること",
+        "ms": "menjadi"
+      },
+      "note": {
+        "en": "い words change to く: {寒|さむ}く なります. Others take に: きれいに なります.",
+        "ja": "「寒くなります」「きれいになります」と形が変わります。",
+        "ms": "Kata い menjadi く: {寒|さむ}く なります. Yang lain mengambil に: きれいに なります."
+      }
+    },
+    {
+      "id": "ja-c12-022",
+      "text": "{気|き}を つけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be careful",
+        "ja": "危なくないように、よく見ること",
+        "ms": "berhati-hati"
+      },
+      "note": {
+        "en": "{気|き}を つけて ください is “Take care”.",
+        "ja": "「気をつけてください」とよく言います。",
+        "ms": "{気|き}を つけて ください bermaksud “Jaga diri”."
+      }
+    },
+    {
+      "id": "ja-c12-023",
+      "text": "{連絡|れんらく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "contact, let know",
+        "ja": "電話やメールで知らせること",
+        "ms": "hubungi"
+      }
+    },
+    {
+      "id": "ja-c12-024",
+      "text": "おきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(after て) do in advance",
+        "ja": "後のために、先にすること",
+        "ms": "(selepas て) membuat siap-siap"
+      },
+      "note": {
+        "en": "After the て form: {買|か}って おきます, I'll buy it ahead of time.",
+        "ja": "「て」の形の後ろに付けます：買っておきます。",
+        "ms": "Selepas bentuk て: {買|か}って おきます, saya beli siap-siap."
+      },
+      "near": [
+        "みます"
+      ]
+    },
+    {
+      "id": "ja-c12-025",
+      "text": "みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(after て) try doing",
+        "ja": "どうなるか、一度すること",
+        "ms": "(selepas て) cuba membuat"
+      },
+      "note": {
+        "en": "After the て form: {使|つか}って みます, I'll try using it.",
+        "ja": "「て」の形の後ろに付けます：使ってみます。",
+        "ms": "Selepas bentuk て: {使|つか}って みます, saya cuba guna."
+      },
+      "near": [
+        "おきます"
+      ]
+    },
+    {
+      "id": "ja-c12-026",
+      "text": "しまいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(after て) do by mistake; finish",
+        "ja": "よくないことが起きて困った、という気持ち。全部終わること",
+        "ms": "(selepas て) terbuat; habis"
+      },
+      "note": {
+        "en": "{忘|わす}れて しまいました: I forgot it, and I'm sorry about it.",
+        "ja": "「忘れてしまいました」は残念な気持ちです。",
+        "ms": "{忘|わす}れて しまいました: saya terlupa, dan menyesal."
+      }
+    },
+    {
+      "id": "ja-c12-027",
+      "text": "マンション",
+      "pos": "noun",
+      "meaning": {
+        "en": "flat, condominium",
+        "ja": "たくさんの家族が住む、高い建物",
+        "ms": "kondominium, pangsapuri"
+      },
+      "note": {
+        "en": "Not a mansion: a concrete block of flats.",
+        "ja": "英語の「mansion（大きい家）」とはちがいます。",
+        "ms": "Bukan rumah agam: bangunan pangsapuri."
+      }
+    },
+    {
+      "id": "ja-c12-028",
+      "text": "{管理人|かんりにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "building manager, caretaker",
+        "ja": "マンションの仕事をする人",
+        "ms": "pengurus bangunan"
+      }
+    },
+    {
+      "id": "ja-c12-029",
+      "text": "{電気|でんき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "light; electricity",
+        "ja": "部屋を明るくする物、その力",
+        "ms": "lampu; elektrik"
+      }
+    },
+    {
+      "id": "ja-c12-030",
+      "text": "エアコン",
+      "pos": "noun",
+      "meaning": {
+        "en": "air conditioner",
+        "ja": "部屋を涼しく、暖かくする機械",
+        "ms": "penyaman udara"
+      }
+    },
+    {
+      "id": "ja-c12-031",
+      "text": "{洗濯機|せんたくき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "washing machine",
+        "ja": "服を洗う機械",
+        "ms": "mesin basuh"
+      }
+    },
+    {
+      "id": "ja-c12-032",
+      "text": "{冷蔵庫|れいぞうこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fridge",
+        "ja": "食べ物を冷たくしておく箱",
+        "ms": "peti sejuk"
+      }
+    },
+    {
+      "id": "ja-c12-033",
+      "text": "テーブル",
+      "pos": "noun",
+      "meaning": {
+        "en": "table",
+        "ja": "食べたり、物を置いたりする台",
+        "ms": "meja"
+      }
+    },
+    {
+      "id": "ja-c12-034",
+      "text": "いす",
+      "pos": "noun",
+      "meaning": {
+        "en": "chair",
+        "ja": "座る物",
+        "ms": "kerusi"
+      }
+    },
+    {
+      "id": "ja-c12-035",
+      "text": "{窓|まど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "window",
+        "ja": "外の光や風が入る所",
+        "ms": "tingkap"
+      }
+    },
+    {
+      "id": "ja-c12-036",
+      "text": "ドア",
+      "pos": "noun",
+      "meaning": {
+        "en": "door",
+        "ja": "部屋に入るとき開ける物",
+        "ms": "pintu"
+      }
+    },
+    {
+      "id": "ja-c12-037",
+      "text": "{鍵|かぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "key; lock",
+        "ja": "ドアを閉めておく、小さい物",
+        "ms": "kunci"
+      }
+    },
+    {
+      "id": "ja-c12-038",
+      "text": "{台所|だいどころ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kitchen",
+        "ja": "料理をする部屋",
+        "ms": "dapur"
+      }
+    },
+    {
+      "id": "ja-c12-039",
+      "text": "お{風呂|ふろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bath",
+        "ja": "体を洗って、お湯に入る所",
+        "ms": "mandian, tab mandi"
+      },
+      "note": {
+        "en": "It takes に: お{風呂|ふろ}に {入|はい}ります.",
+        "ja": "「お風呂に入ります」と言います。",
+        "ms": "Menggunakan に: お{風呂|ふろ}に {入|はい}ります."
+      }
+    },
+    {
+      "id": "ja-c12-040",
+      "text": "{天井|てんじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ceiling",
+        "ja": "部屋のいちばん上の所",
+        "ms": "siling"
+      }
+    },
+    {
+      "id": "ja-c12-041",
+      "text": "{床|ゆか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "floor",
+        "ja": "部屋の下の、歩く所",
+        "ms": "lantai"
+      }
+    },
+    {
+      "id": "ja-c12-042",
+      "text": "ごみ",
+      "pos": "noun",
+      "meaning": {
+        "en": "rubbish",
+        "ja": "いらない物",
+        "ms": "sampah"
+      }
+    },
+    {
+      "id": "ja-c12-043",
+      "text": "ボタン",
+      "pos": "noun",
+      "meaning": {
+        "en": "button",
+        "ja": "押すと機械が動く、小さい所",
+        "ms": "butang, punat"
+      }
+    },
+    {
+      "id": "ja-c12-044",
+      "text": "{音|おと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sound, noise",
+        "ja": "耳に聞こえるもの",
+        "ms": "bunyi"
+      }
+    },
+    {
+      "id": "ja-c12-045",
+      "text": "{服|ふく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "clothes",
+        "ja": "体に着る物",
+        "ms": "pakaian"
+      }
+    },
+    {
+      "id": "ja-c12-046",
+      "text": "{使|つか}い{方|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "how to use it",
+        "ja": "どうやって使うかということ",
+        "ms": "cara menggunakan"
+      },
+      "note": {
+        "en": "Verb without ます + かた: {書|か}き{方|かた}, {読|よ}み{方|かた}, {作|つく}り{方|かた}.",
+        "ja": "「ます」を取って「方（かた）」を付けます。",
+        "ms": "Kata kerja tanpa ます + かた: {書|か}き{方|かた}, {読|よ}み{方|かた}, {作|つく}り{方|かた}."
+      },
+      "forms": [
+        "{書|か}き{方|かた}",
+        "{読|よ}み{方|かた}",
+        "{作|つく}り{方|かた}",
+        "{行|い}き{方|かた}",
+        "{飲|の}み{方|かた}"
+      ]
+    },
+    {
+      "id": "ja-c12-047",
+      "text": "{自分|じぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "yourself, oneself",
+        "ja": "ほかの人ではなく、その人",
+        "ms": "diri sendiri"
+      }
+    },
+    {
+      "id": "ja-c12-048",
+      "text": "{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thing (you can touch)",
+        "ja": "手で持てるもの",
+        "ms": "barang, benda"
+      }
+    },
+    {
+      "id": "ja-c12-049",
+      "text": "お{皿|さら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plate",
+        "ja": "食べ物をのせる物",
+        "ms": "pinggan"
+      }
+    },
+    {
+      "id": "ja-c12-050",
+      "text": "{外|そと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "outside",
+        "ja": "部屋や建物の中ではない所",
+        "ms": "luar"
+      }
+    },
+    {
+      "id": "ja-c12-051",
+      "text": "{春|はる}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spring",
+        "ja": "冬の次、花が咲く季節",
+        "ms": "musim bunga"
+      }
+    },
+    {
+      "id": "ja-c12-052",
+      "text": "もしもし",
+      "pos": "interjection",
+      "meaning": {
+        "en": "hello (on the phone)",
+        "ja": "電話で最初に言うことば",
+        "ms": "helo (di telefon)"
+      }
+    },
+    {
+      "id": "ja-c12-053",
+      "text": "{大変|たいへん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "terrible, hard",
+        "ja": "困ったことや、つらいことがあるようす",
+        "ms": "teruk, susah"
+      }
+    },
+    {
+      "id": "ja-c12-054",
+      "text": "{修理|しゅうり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "repair",
+        "ja": "壊れた物を直すこと",
+        "ms": "pembaikan"
+      }
+    },
+    {
+      "id": "ja-c12-055",
+      "text": "お{湯|ゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hot water",
+        "ja": "熱い水",
+        "ms": "air panas"
+      }
+    },
+    {
+      "id": "ja-c12-056",
+      "text": "{危|あぶ}ない",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "dangerous",
+        "ja": "けがをするかもしれないようす",
+        "ms": "bahaya"
+      }
+    },
+    {
+      "id": "ja-c12-057",
+      "text": "{汚|きたな}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "dirty",
+        "ja": "きれいではないようす",
+        "ms": "kotor"
+      }
+    },
+    {
+      "id": "ja-c12-058",
+      "text": "うるさい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "noisy",
+        "ja": "音が大きくて、いやなようす",
+        "ms": "bising"
+      }
+    },
+    {
+      "id": "ja-c12-059",
+      "text": "{暗|くら}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "dark",
+        "ja": "光が少ないようす",
+        "ms": "gelap"
+      }
+    },
+    {
+      "id": "ja-c12-060",
+      "text": "{急|きゅう}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "suddenly",
+        "ja": "準備がないときに、すぐ起きるようす",
+        "ms": "tiba-tiba"
+      }
+    },
+    {
+      "id": "ja-c12-061",
+      "text": "{先|さき}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "first, ahead of others",
+        "ja": "ほかの人やことより前に",
+        "ms": "dahulu, terlebih dahulu"
+      }
+    },
+    {
+      "id": "ja-c12-062",
+      "text": "まず",
+      "pos": "adverb",
+      "meaning": {
+        "en": "first of all",
+        "ja": "いちばん初めに",
+        "ms": "mula-mula sekali"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c12-f01",
+      "pattern": "___ないで ください。",
+      "sentences": [
+        {
+          "text": "ここ‿に {車|くるま}‿を {止|と}めないで ください。",
+          "meaning": {
+            "en": "Please don't park here.",
+            "ja": "入口の前なので、困ります",
+            "ms": "Tolong jangan letak kereta di sini."
+          }
+        },
+        {
+          "text": "{夜|よる}‿は {洗濯機|せんたくき}‿を {使|つか}わないで ください。",
+          "meaning": {
+            "en": "Please don't use the washing machine at night.",
+            "ja": "音が隣の部屋に聞こえます",
+            "ms": "Tolong jangan guna mesin basuh pada waktu malam."
+          }
+        },
+        {
+          "text": "ボタン‿を {押|お}さないで ください。{危|あぶ}ない‿です。",
+          "meaning": {
+            "en": "Please don't press the button. It's dangerous.",
+            "ja": "機械の前の人に注意します",
+            "ms": "Tolong jangan tekan butang itu. Bahaya."
+          }
+        },
+        {
+          "text": "{鍵|かぎ}‿を {忘|わす}れないで ください。",
+          "meaning": {
+            "en": "Please don't forget your key.",
+            "ja": "出かける家族に言います",
+            "ms": "Tolong jangan lupa kunci."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿の {中|なか}‿で ごみ‿を {捨|す}てないで ください。",
+          "meaning": {
+            "en": "Please don't throw rubbish in the room.",
+            "ja": "きれいに使ってほしいです",
+            "ms": "Tolong jangan buang sampah di dalam bilik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f02",
+      "pattern": "___が ___て います。",
+      "sentences": [
+        {
+          "text": "{電気|でんき}‿が ついて います。",
+          "meaning": {
+            "en": "The light is on.",
+            "ja": "だれか部屋にいます",
+            "ms": "Lampu terpasang."
+          }
+        },
+        {
+          "text": "{窓|まど}‿が {開|あ}いて います。",
+          "meaning": {
+            "en": "The window is open.",
+            "ja": "外の音がよく聞こえます",
+            "ms": "Tingkap terbuka."
+          }
+        },
+        {
+          "text": "エアコン‿が {壊|こわ}れて います。",
+          "meaning": {
+            "en": "The air conditioner is broken.",
+            "ja": "部屋がとても暑いです",
+            "ms": "Penyaman udara rosak."
+          }
+        },
+        {
+          "text": "{天井|てんじょう}‿から {水|みず}‿が {漏|も}れて います。",
+          "meaning": {
+            "en": "Water is leaking from the ceiling.",
+            "ja": "上から落ちてくるので、床がぬれます",
+            "ms": "Air bocor dari siling."
+          }
+        },
+        {
+          "text": "エレベーター‿が {止|と}まって います。",
+          "meaning": {
+            "en": "The lift has stopped.",
+            "ja": "今日は階段で行きます",
+            "ms": "Lif berhenti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f03",
+      "pattern": "___て しまいました。",
+      "sentences": [
+        {
+          "text": "{鍵|かぎ}‿を なくして しまいました。",
+          "meaning": {
+            "en": "I've lost my key.",
+            "ja": "部屋に入れなくて困っています",
+            "ms": "Saya terhilang kunci."
+          }
+        },
+        {
+          "text": "お{皿|さら}‿を {落|お}として しまいました。",
+          "meaning": {
+            "en": "I've dropped a plate.",
+            "ja": "台所で大きい音がしました",
+            "ms": "Saya terjatuhkan pinggan."
+          }
+        },
+        {
+          "text": "エアコン‿が {急|きゅう}に {止|と}まって しまいました。",
+          "meaning": {
+            "en": "The air conditioner has suddenly stopped.",
+            "ja": "さっきまで涼しかったです",
+            "ms": "Penyaman udara tiba-tiba berhenti."
+          }
+        },
+        {
+          "text": "{約束|やくそく}‿を {忘|わす}れて しまいました。すみません。",
+          "meaning": {
+            "en": "I forgot our appointment. I'm sorry.",
+            "ja": "友だちを待たせました",
+            "ms": "Saya terlupa janji kita. Maaf."
+          }
+        },
+        {
+          "text": "ケーキ‿を {全部|ぜんぶ} {食|た}べて しまいました。",
+          "meaning": {
+            "en": "I've eaten the whole cake.",
+            "ja": "冷蔵庫にはもう何もありません",
+            "ms": "Saya sudah habiskan semua kek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f04",
+      "pattern": "___と、___。",
+      "sentences": [
+        {
+          "text": "この ボタン‿を {押|お}す‿と、お{湯|ゆ}‿が {出|で}ます。",
+          "meaning": {
+            "en": "When you press this button, hot water comes out.",
+            "ja": "お風呂の使い方を教えます",
+            "ms": "Apabila butang ini ditekan, air panas keluar."
+          }
+        },
+        {
+          "text": "{窓|まど}‿を {開|あ}ける‿と、うるさい‿です。",
+          "meaning": {
+            "en": "It's noisy when you open the window.",
+            "ja": "外の道は車が多いです",
+            "ms": "Bising apabila tingkap dibuka."
+          }
+        },
+        {
+          "text": "{電気|でんき}‿を つける‿と、{明|あか}るく なります。",
+          "meaning": {
+            "en": "It gets bright when you turn on the light.",
+            "ja": "暗い部屋ですることです",
+            "ms": "Menjadi terang apabila lampu dipasang."
+          }
+        },
+        {
+          "text": "{右|みぎ}‿に {曲|ま}がる‿と、{受付|うけつけ}‿が あります。",
+          "meaning": {
+            "en": "If you turn right, you'll see the reception.",
+            "ja": "マンションの中の道を教えます",
+            "ms": "Jika belok kanan, ada kaunter penyambut tetamu."
+          }
+        },
+        {
+          "text": "{春|はる}‿に なる‿と、{暖|あたた}かく なります。",
+          "meaning": {
+            "en": "When spring comes, it gets warm.",
+            "ja": "冬の次の天気の話です",
+            "ms": "Apabila musim bunga tiba, cuaca menjadi panas sedikit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f05",
+      "pattern": "___く なります。/ ___に なります。",
+      "sentences": [
+        {
+          "text": "{部屋|へや}‿が {寒|さむ}く なりました。",
+          "meaning": {
+            "en": "The room has got cold.",
+            "ja": "エアコンをつけて、1時間です",
+            "ms": "Bilik menjadi sejuk."
+          }
+        },
+        {
+          "text": "{掃除|そうじ}して、きれい‿に なりました。",
+          "meaning": {
+            "en": "I cleaned it, and now it's clean.",
+            "ja": "前は汚い台所でした",
+            "ms": "Saya bersihkan, dan sekarang bersih."
+          }
+        },
+        {
+          "text": "{娘|むすめ}‿は {来年|らいねん} {会社員|かいしゃいん}‿に なります。",
+          "meaning": {
+            "en": "My daughter will start working in a company next year.",
+            "ja": "家族の新しい生活です",
+            "ms": "Anak perempuan saya akan menjadi pekerja syarikat tahun depan."
+          }
+        },
+        {
+          "text": "{暗|くら}く なりました‿ね。{電気|でんき}‿を つけましょう。",
+          "meaning": {
+            "en": "It's got dark, hasn't it? Let's turn on the light.",
+            "ja": "夕方の部屋で言います",
+            "ms": "Sudah gelap, kan? Mari pasang lampu."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿が {上手|じょうず}‿に なりました‿ね。",
+          "meaning": {
+            "en": "Your Japanese has got better.",
+            "ja": "勉強した友だちをほめます",
+            "ms": "Bahasa Jepun awak sudah bertambah baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f06",
+      "pattern": "___て おきます。",
+      "sentences": [
+        {
+          "text": "{飲|の}み{物|もの}‿を {冷蔵庫|れいぞうこ}‿に {入|い}れて おきます。",
+          "meaning": {
+            "en": "I'll put the drinks in the fridge ahead of time.",
+            "ja": "午後のパーティーの準備です",
+            "ms": "Saya masukkan minuman ke dalam peti sejuk siap-siap."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿が {来|く}る {前|まえ}‿に、{掃除|そうじ}して おきました。",
+          "meaning": {
+            "en": "I cleaned up before the guests came.",
+            "ja": "部屋は朝からきれいです",
+            "ms": "Saya sudah kemas sebelum tetamu datang."
+          }
+        },
+        {
+          "text": "{管理人|かんりにん}‿に {連絡|れんらく}して おきます‿ね。",
+          "meaning": {
+            "en": "I'll let the building manager know in advance.",
+            "ja": "後で困らないように、先に電話します",
+            "ms": "Saya akan maklumkan kepada pengurus bangunan siap-siap."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿の {前|まえ}‿に、{資料|しりょう}‿を {読|よ}んで おいて ください。",
+          "meaning": {
+            "en": "Please read the handouts before the meeting.",
+            "ja": "話し合いの準備を頼みます",
+            "ms": "Tolong baca bahan sebelum mesyuarat."
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿は もう {買|か}って おきました。",
+          "meaning": {
+            "en": "I've already bought the tickets ahead.",
+            "ja": "旅行の日に急がなくてもいいです",
+            "ms": "Saya sudah beli tiket siap-siap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f07",
+      "pattern": "___て みます。",
+      "sentences": [
+        {
+          "text": "{新|あたら}しい {洗濯機|せんたくき}‿を {使|つか}って みました。",
+          "meaning": {
+            "en": "I tried the new washing machine.",
+            "ja": "昨日買った機械の感想を話します",
+            "ms": "Saya cuba mesin basuh baharu."
+          }
+        },
+        {
+          "text": "もう {一度|いちど} ボタン‿を {押|お}して みます。",
+          "meaning": {
+            "en": "I'll try pressing the button again.",
+            "ja": "機械が動かないので、同じことをします",
+            "ms": "Saya cuba tekan butang itu sekali lagi."
+          }
+        },
+        {
+          "text": "{管理人|かんりにん}‿に {聞|き}いて みましょう。",
+          "meaning": {
+            "en": "Let's ask the building manager.",
+            "ja": "二人ともわからないことがあります",
+            "ms": "Mari kita cuba tanya pengurus bangunan."
+          }
+        },
+        {
+          "text": "これ、おいしい‿ですよ。{食|た}べて みて ください。",
+          "meaning": {
+            "en": "This is good. Try some.",
+            "ja": "自分で作った料理をすすめます",
+            "ms": "Ini sedap. Cubalah."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿の {国|くに}‿の {料理|りょうり}‿を {作|つく}って みたい‿です。",
+          "meaning": {
+            "en": "I'd like to try cooking food from my country.",
+            "ja": "日本の台所でしたいことです",
+            "ms": "Saya mahu cuba memasak makanan negara saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c12-f08",
+      "pattern": "___を {開|あ}けます。/ ___が {開|あ}きます。",
+      "sentences": [
+        {
+          "text": "{暑|あつ}い‿ですね。{窓|まど}‿を {開|あ}けましょう。",
+          "meaning": {
+            "en": "It's hot, isn't it? Let's open the window.",
+            "ja": "風を入れたいです",
+            "ms": "Panas, kan? Mari buka tingkap."
+          }
+        },
+        {
+          "text": "この {窓|まど}‿は {開|あ}きません。",
+          "meaning": {
+            "en": "This window won't open.",
+            "ja": "強く押しましたが、だめです",
+            "ms": "Tingkap ini tidak boleh dibuka."
+          }
+        },
+        {
+          "text": "{寝|ね}る {前|まえ}‿に、{電気|でんき}‿を {消|け}して ください。",
+          "meaning": {
+            "en": "Please turn off the light before you go to sleep.",
+            "ja": "夜、子どもに言います",
+            "ms": "Tolong tutup lampu sebelum tidur."
+          }
+        },
+        {
+          "text": "{急|きゅう}に {電気|でんき}‿が {消|き}えました。",
+          "meaning": {
+            "en": "The lights suddenly went out.",
+            "ja": "部屋が暗くなって、びっくりしました",
+            "ms": "Lampu tiba-tiba terpadam."
+          }
+        },
+        {
+          "text": "ドア‿が {閉|し}まります。{気|き}を つけて ください。",
+          "meaning": {
+            "en": "The doors are closing. Please be careful.",
+            "ja": "電車やエレベーターで聞きます",
+            "ms": "Pintu akan ditutup. Sila berhati-hati."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Water from the ceiling",
+      "ja": "天井から水が漏れる",
+      "ms": "Air bocor dari siling"
+    },
+    "lines": [
+      {
+        "id": "ja-c12-s01",
+        "speaker": "リー",
+        "text": "もしもし、{3階|さんがい}‿の リー‿です。{天井|てんじょう}‿から {水|みず}‿が {漏|も}れて います。",
+        "meaning": {
+          "en": "Hello, this is Lee on the third floor. Water is leaking from the ceiling.",
+          "ms": "Helo, saya Lee di tingkat tiga. Air bocor dari siling."
+        }
+      },
+      {
+        "id": "ja-c12-s02",
+        "speaker": "{管理人|かんりにん}",
+        "text": "それ‿は {大変|たいへん}‿ですね。いつ‿からですか。",
+        "meaning": {
+          "en": "Oh no, that's terrible. Since when?",
+          "ms": "Alamak, teruknya. Sejak bila?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿は いい‿ですね。いくら‿ですか。",
+            "why": {
+              "en": "A leak is not good news.",
+              "ja": "水が漏れるのは、いいことではありません。",
+              "ms": "Kebocoran bukan berita baik."
+            }
+          },
+          {
+            "text": "それ‿は {大変|たいへん}‿ですね。いつ {食|た}べました‿か。",
+            "why": {
+              "en": "{食|た}べます is for food. Ask when it started.",
+              "ja": "「食べます」は食べ物に使います。いつ始まったか聞きます。",
+              "ms": "{食|た}べます untuk makanan. Tanya bila ia bermula."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s03",
+        "speaker": "リー",
+        "text": "{今|いま}{朝|あさ}‿からです。{床|ゆか}‿も {汚|きたな}く なって しまいました。",
+        "meaning": {
+          "en": "Since this morning. The floor has got dirty too.",
+          "ms": "Sejak pagi tadi. Lantai pun sudah kotor."
+        },
+        "wrong": [
+          {
+            "text": "{今|いま}{朝|あさ}‿からです。{床|ゆか}‿も {汚|きたな}い‿に なりました。",
+            "why": {
+              "en": "い words change to く: {汚|きたな}く なりました.",
+              "ja": "「い」のことばは「く」になります。",
+              "ms": "Kata い menjadi く: {汚|きたな}く なりました."
+            }
+          },
+          {
+            "text": "{明日|あした}‿からです。{床|ゆか}‿が きれい‿に なりました。",
+            "why": {
+              "en": "The water is leaking now, and it does not clean the floor.",
+              "ja": "水は今漏れています。床はきれいになりません。",
+              "ms": "Air bocor sekarang, dan lantai tidak menjadi bersih."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s04",
+        "speaker": "{管理人|かんりにん}",
+        "text": "{台所|だいどころ}‿の {天井|てんじょう}‿ですか。{上|うえ}‿の {部屋|へや}‿の {人|ひと}‿に {電話|でんわ}して みます。",
+        "meaning": {
+          "en": "Is it the kitchen ceiling? I'll try calling the person upstairs.",
+          "ms": "Siling dapur? Saya cuba telefon orang di bilik atas."
+        },
+        "wrong": [
+          {
+            "text": "{台所|だいどころ}‿の {天井|てんじょう}‿ですか。{上|うえ}‿の {部屋|へや}‿の {人|ひと}‿を {飲|の}んで みます。",
+            "why": {
+              "en": "You phone a person: {電話|でんわ}して みます.",
+              "ja": "人には「電話してみます」です。",
+              "ms": "Kita menelefon orang: {電話|でんわ}して みます."
+            }
+          },
+          {
+            "text": "{台所|だいどころ}‿の {天井|てんじょう}‿ですか。じゃあ、{窓|まど}‿を {押|お}して ください。",
+            "why": {
+              "en": "A window has nothing to do with it.",
+              "ja": "窓は関係ありません。",
+              "ms": "Tingkap tiada kaitan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s05",
+        "speaker": "リー",
+        "text": "お{願|ねが}いします。エアコン‿も {急|きゅう}に {止|と}まって しまいました。",
+        "meaning": {
+          "en": "Please do. The air conditioner has suddenly stopped too.",
+          "ms": "Tolong ya. Penyaman udara pun tiba-tiba berhenti."
+        },
+        "wrong": [
+          {
+            "text": "お{願|ねが}いします。エアコン‿も {急|きゅう}に {止|と}めて しまいました。",
+            "why": {
+              "en": "It stopped by itself: {止|と}まります.",
+              "ja": "自分で止まったので「止まります」です。",
+              "ms": "Ia berhenti sendiri: {止|と}まります."
+            }
+          },
+          {
+            "text": "お{願|ねが}いします。エアコン‿を {食|た}べて しまいました。",
+            "why": {
+              "en": "An air conditioner is not food.",
+              "ja": "エアコンは食べ物ではありません。",
+              "ms": "Penyaman udara bukan makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s06",
+        "speaker": "{管理人|かんりにん}",
+        "text": "{危|あぶ}ない‿ですから、エアコン‿の ボタン‿を {押|お}さないで ください。",
+        "meaning": {
+          "en": "It's dangerous, so please don't press the button on the air conditioner.",
+          "ms": "Bahaya, jadi tolong jangan tekan butang penyaman udara."
+        },
+        "wrong": [
+          {
+            "text": "{危|あぶ}ない‿ですから、エアコン‿の ボタン‿を {押|お}して ください。",
+            "why": {
+              "en": "If it is dangerous, ask them not to: {押|お}さないで ください.",
+              "ja": "危ないときは「押さないでください」です。",
+              "ms": "Jika bahaya, minta mereka tidak menekannya: {押|お}さないで ください."
+            }
+          },
+          {
+            "text": "{静|しず}か‿ですから、ボタン‿を {捨|す}てないで ください。",
+            "why": {
+              "en": "The reason is danger, and you press a button.",
+              "ja": "理由は「危ない」です。ボタンは「押します」です。",
+              "ms": "Sebabnya bahaya, dan butang ditekan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s07",
+        "speaker": "リー",
+        "text": "わかりました。{床|ゆか}‿に {何|なに}か {置|お}いて おきましょう‿か。",
+        "meaning": {
+          "en": "All right. Shall I put something on the floor in the meantime?",
+          "ms": "Baik. Perlukah saya letak sesuatu di atas lantai dahulu?"
+        },
+        "wrong": [
+          {
+            "text": "わかりました。もう {一度|いちど} {押|お}して みます‿ね。",
+            "why": {
+              "en": "They have just asked you not to press it.",
+              "ja": "押さないでと言われたところです。",
+              "ms": "Anda baru diminta supaya tidak menekannya."
+            }
+          },
+          {
+            "text": "わかりました。{床|ゆか}‿に {何|なに}か {置|お}いて しまいましょう‿か。",
+            "why": {
+              "en": "To get ready for later, {置|お}いて おきます.",
+              "ja": "後のためにすることは「おきます」です。",
+              "ms": "Untuk persediaan, guna {置|お}いて おきます."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c12-s08",
+        "speaker": "{管理人|かんりにん}",
+        "text": "はい、{大|おお}きい {箱|はこ}‿を {置|お}いて ください。すぐ {修理|しゅうり}‿の {人|ひと}‿と {行|い}きます。",
+        "meaning": {
+          "en": "Yes, please put down a big box. I'll come right away with a repair person.",
+          "ms": "Ya, tolong letak kotak besar. Saya akan segera datang dengan tukang baiki."
+        },
+        "wrong": [
+          {
+            "text": "はい、{大|おお}きい {箱|はこ}‿を {置|お}かないで ください。{来月|らいげつ} {行|い}きます。",
+            "why": {
+              "en": "You need the box there, and next month is too late.",
+              "ja": "箱はいります。来月では遅いです。",
+              "ms": "Kotak itu diperlukan, dan bulan depan terlalu lambat."
+            }
+          },
+          {
+            "text": "はい、{大|おお}きい {車|くるま}‿を {止|と}めて ください。あさって {行|い}きました。",
+            "why": {
+              "en": "Not a car in the kitchen, and あさって is still to come.",
+              "ja": "台所に車は止めません。「あさって」はこれからです。",
+              "ms": "Bukan kereta di dapur, dan あさって belum tiba."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c12-001",
+      "ja-c12-002",
+      "ja-c12-005",
+      "ja-c12-006",
+      "ja-c12-008",
+      "ja-c12-009",
+      "ja-c12-010",
+      "ja-c12-011",
+      "ja-c12-012",
+      "ja-c12-013",
+      "ja-c12-014",
+      "ja-c12-017",
+      "ja-c12-021",
+      "ja-c12-023",
+      "ja-c12-024",
+      "ja-c12-025",
+      "ja-c12-026",
+      "ja-c12-028",
+      "ja-c12-029",
+      "ja-c12-030",
+      "ja-c12-035",
+      "ja-c12-037",
+      "ja-c12-042",
+      "ja-c12-043",
+      "ja-c12-044",
+      "ja-c12-046",
+      "ja-c12-048",
+      "ja-c12-050",
+      "ja-c12-053",
+      "ja-c12-056",
+      "ja-c12-058",
+      "ja-c12-060",
+      "ja-c12-061"
+    ],
+    "patterns": [
+      "ja-c12-f01",
+      "ja-c12-f02",
+      "ja-c12-f03",
+      "ja-c12-f04",
+      "ja-c12-f05"
+    ]
+  }
+}

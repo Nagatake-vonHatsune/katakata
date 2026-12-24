@@ -1,0 +1,1318 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c11",
+  "chapter": 11,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "あさって‿までに できます‿か",
+    "ja": "仕事を頼む・締め切り",
+    "ms": "Tarikh akhir dan minta tolong di pejabat"
+  },
+  "can": {
+    "en": "Say what you can do, put actions in order with before and after, give a deadline, ask a colleague politely for help, and say what is not allowed.",
+    "ja": "できることを言い、前後の順番と締め切りを伝え、ていねいに頼み、してはいけないことを言うことができます。",
+    "ms": "Menyatakan kebolehan, menyusun perbuatan dengan sebelum dan selepas, memberi tarikh akhir, meminta tolong dengan sopan, dan menyatakan larangan."
+  },
+  "cards": [
+    {
+      "id": "ja-c11-001",
+      "text": "できます",
+      "pos": "verb",
+      "meaning": {
+        "en": "can do; be ready",
+        "ja": "する力があること。終わって、もうあること",
+        "ms": "boleh, dapat; siap"
+      },
+      "note": {
+        "en": "The thing takes が: {日本|にほん}{語|ご}が できます.",
+        "ja": "「が」を付けます：日本語ができます。",
+        "ms": "Diikuti が: {日本|にほん}{語|ご}が できます."
+      }
+    },
+    {
+      "id": "ja-c11-002",
+      "text": "わかります",
+      "pos": "verb",
+      "meaning": {
+        "en": "understand",
+        "ja": "意味が頭に入ること",
+        "ms": "faham"
+      },
+      "note": {
+        "en": "It takes が: {漢字|かんじ}が わかります.",
+        "ja": "「が」を付けます：漢字がわかります。",
+        "ms": "Menggunakan が: {漢字|かんじ}が わかります."
+      }
+    },
+    {
+      "id": "ja-c11-003",
+      "text": "{書|か}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "write",
+        "ja": "ペンで字を残すこと",
+        "ms": "tulis"
+      }
+    },
+    {
+      "id": "ja-c11-004",
+      "text": "{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "hand in; take out; post",
+        "ja": "先生や会社に渡すこと。中から外へ動かすこと",
+        "ms": "serahkan; keluarkan; pos"
+      },
+      "note": {
+        "en": "レポートを {出|だ}します is to hand it in, かばんから {出|だ}します to take it out.",
+        "ja": "「レポートを出します」「かばんから出します」と使います。",
+        "ms": "レポートを {出|だ}します: menyerahkan. かばんから {出|だ}します: mengeluarkan."
+      }
+    },
+    {
+      "id": "ja-c11-005",
+      "text": "{置|お}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put, leave (a thing)",
+        "ja": "物を、ある所にのせること",
+        "ms": "letak"
+      }
+    },
+    {
+      "id": "ja-c11-006",
+      "text": "{貸|か}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "lend",
+        "ja": "自分の物を、人に少しの間使わせること",
+        "ms": "pinjamkan"
+      },
+      "near": [
+        "{借|か}ります"
+      ]
+    },
+    {
+      "id": "ja-c11-007",
+      "text": "{借|か}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "borrow",
+        "ja": "人の物を、少しの間使うこと",
+        "ms": "pinjam"
+      },
+      "note": {
+        "en": "You borrow {友|とも}だちに or {友|とも}だちから.",
+        "ja": "「友だちに」も「友だちから」も使います。",
+        "ms": "Boleh guna {友|とも}だちに atau {友|とも}だちから."
+      },
+      "near": [
+        "{貸|か}します"
+      ]
+    },
+    {
+      "id": "ja-c11-008",
+      "text": "{返|かえ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "give back, return",
+        "ja": "借りた物を、持っていた人にもどすこと",
+        "ms": "pulangkan"
+      }
+    },
+    {
+      "id": "ja-c11-009",
+      "text": "{払|はら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "pay",
+        "ja": "お金を渡すこと",
+        "ms": "bayar"
+      }
+    },
+    {
+      "id": "ja-c11-010",
+      "text": "{呼|よ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "call (someone, a taxi)",
+        "ja": "声や電話で、来てくださいと言うこと",
+        "ms": "panggil"
+      }
+    },
+    {
+      "id": "ja-c11-011",
+      "text": "{電話|でんわ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "phone, call",
+        "ja": "電話で話すこと",
+        "ms": "telefon"
+      },
+      "note": {
+        "en": "It takes に: {部長|ぶちょう}に {電話|でんわ}します.",
+        "ja": "「に」を付けます：部長に電話します。",
+        "ms": "Menggunakan に: {部長|ぶちょう}に {電話|でんわ}します."
+      }
+    },
+    {
+      "id": "ja-c11-012",
+      "text": "コピーします",
+      "pos": "verb",
+      "meaning": {
+        "en": "copy, photocopy",
+        "ja": "同じ紙をもう一枚作ること",
+        "ms": "fotostat, salin"
+      }
+    },
+    {
+      "id": "ja-c11-013",
+      "text": "{準備|じゅんび}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "prepare, get ready",
+        "ja": "始まる前に、いる物をそろえること",
+        "ms": "menyediakan, bersiap"
+      }
+    },
+    {
+      "id": "ja-c11-014",
+      "text": "{説明|せつめい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "explain",
+        "ja": "わかるように話すこと",
+        "ms": "terangkan"
+      }
+    },
+    {
+      "id": "ja-c11-015",
+      "text": "{相談|そうだん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "talk it over, ask for advice",
+        "ja": "どうしたらいいか、人と話すこと",
+        "ms": "berbincang, minta nasihat"
+      }
+    },
+    {
+      "id": "ja-c11-016",
+      "text": "{決|き}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "decide",
+        "ja": "いくつかの中から一つにすること",
+        "ms": "memutuskan"
+      }
+    },
+    {
+      "id": "ja-c11-017",
+      "text": "{残業|ざんぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "overtime",
+        "ja": "会社が終わる時間の後も働くこと",
+        "ms": "kerja lebih masa"
+      },
+      "note": {
+        "en": "Add します: {残業|ざんぎょう}します.",
+        "ja": "「残業します」と使います。",
+        "ms": "Tambah します: {残業|ざんぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c11-018",
+      "text": "{遅|おく}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be late",
+        "ja": "決めた時間より後になること",
+        "ms": "lewat, lambat"
+      },
+      "note": {
+        "en": "It takes に: {会議|かいぎ}に {遅|おく}れます.",
+        "ja": "「に」を付けます：会議に遅れます。",
+        "ms": "Menggunakan に: {会議|かいぎ}に {遅|おく}れます."
+      },
+      "near": [
+        "{間|ま}に{合|あ}います"
+      ]
+    },
+    {
+      "id": "ja-c11-019",
+      "text": "{間|ま}に{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "be in time",
+        "ja": "遅れないこと",
+        "ms": "sempat"
+      },
+      "note": {
+        "en": "It takes に: {会議|かいぎ}に {間|ま}に{合|あ}います.",
+        "ja": "「に」を付けます：会議に間に合います。",
+        "ms": "Menggunakan に: {会議|かいぎ}に {間|ま}に{合|あ}います."
+      },
+      "near": [
+        "{遅|おく}れます"
+      ]
+    },
+    {
+      "id": "ja-c11-020",
+      "text": "{書類|しょるい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "document, papers",
+        "ja": "仕事で使う、大切なことを書いた紙",
+        "ms": "dokumen"
+      }
+    },
+    {
+      "id": "ja-c11-021",
+      "text": "{資料|しりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "materials, handout",
+        "ja": "会議や勉強で見る紙やデータ",
+        "ms": "bahan (mesyuarat)"
+      }
+    },
+    {
+      "id": "ja-c11-022",
+      "text": "レポート",
+      "pos": "noun",
+      "meaning": {
+        "en": "report",
+        "ja": "調べたことや仕事のことを書いたもの",
+        "ms": "laporan"
+      }
+    },
+    {
+      "id": "ja-c11-023",
+      "text": "{締|し}め{切|き}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "deadline",
+        "ja": "出す日、最後の日",
+        "ms": "tarikh akhir"
+      }
+    },
+    {
+      "id": "ja-c11-024",
+      "text": "{約束|やくそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "promise; appointment",
+        "ja": "会うことや、することを、前に決めたもの",
+        "ms": "janji; temu janji"
+      }
+    },
+    {
+      "id": "ja-c11-025",
+      "text": "{名刺|めいし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "business card",
+        "ja": "名前と会社を書いた、小さい紙",
+        "ms": "kad nama"
+      },
+      "note": {
+        "en": "Hand it over and take it with both hands.",
+        "ja": "両手で渡して、両手で受け取ります。",
+        "ms": "Beri dan terima dengan kedua-dua tangan."
+      }
+    },
+    {
+      "id": "ja-c11-026",
+      "text": "{場所|ばしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "place",
+        "ja": "何かをする所、物がある所",
+        "ms": "tempat"
+      }
+    },
+    {
+      "id": "ja-c11-027",
+      "text": "{受付|うけつけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reception",
+        "ja": "入口で、来た人の話を聞く所",
+        "ms": "kaunter penyambut tetamu"
+      }
+    },
+    {
+      "id": "ja-c11-028",
+      "text": "{会議室|かいぎしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "meeting room",
+        "ja": "みんなで話す部屋",
+        "ms": "bilik mesyuarat"
+      }
+    },
+    {
+      "id": "ja-c11-029",
+      "text": "{部長|ぶちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "head of department, manager",
+        "ja": "会社で、部のいちばん上の人",
+        "ms": "ketua jabatan"
+      },
+      "note": {
+        "en": "You can call them just {部長|ぶちょう}, with no さん.",
+        "ja": "「さん」を付けないで「部長」と呼びます。",
+        "ms": "Panggil {部長|ぶちょう} sahaja, tanpa さん."
+      }
+    },
+    {
+      "id": "ja-c11-030",
+      "text": "お{客|きゃく}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "customer, client, guest",
+        "ja": "店や会社に来る人",
+        "ms": "pelanggan, tetamu"
+      }
+    },
+    {
+      "id": "ja-c11-031",
+      "text": "{出張|しゅっちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "business trip",
+        "ja": "仕事で遠い所へ行くこと",
+        "ms": "perjalanan kerja"
+      }
+    },
+    {
+      "id": "ja-c11-032",
+      "text": "{質問|しつもん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "question",
+        "ja": "わからないことを聞くこと",
+        "ms": "soalan"
+      }
+    },
+    {
+      "id": "ja-c11-033",
+      "text": "{字|じ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "letter, handwriting",
+        "ja": "ひらがなや漢字など",
+        "ms": "huruf, tulisan"
+      }
+    },
+    {
+      "id": "ja-c11-034",
+      "text": "{住所|じゅうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "address",
+        "ja": "家や会社がある所の、町の名前と番号",
+        "ms": "alamat"
+      }
+    },
+    {
+      "id": "ja-c11-035",
+      "text": "{昼休|ひるやす}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "lunch break",
+        "ja": "昼に仕事や授業を休む時間",
+        "ms": "waktu rehat tengah hari"
+      }
+    },
+    {
+      "id": "ja-c11-036",
+      "text": "までに",
+      "pos": "particle",
+      "meaning": {
+        "en": "by (a time)",
+        "ja": "その時より遅くならないで",
+        "ms": "sebelum, selewat-lewatnya"
+      },
+      "note": {
+        "en": "まで is “until” and goes on; までに is a last moment: {5時|ごじ}までに {出|だ}します.",
+        "ja": "「まで」は続くこと、「までに」は終わりの時です。",
+        "ms": "まで bermaksud “hingga”; までに ialah had masa: {5時|ごじ}までに {出|だ}します."
+      },
+      "near": [
+        "すぐ"
+      ]
+    },
+    {
+      "id": "ja-c11-037",
+      "text": "すぐ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "right away, soon",
+        "ja": "時間をおかないで",
+        "ms": "segera, sekejap lagi"
+      },
+      "near": [
+        "までに"
+      ]
+    },
+    {
+      "id": "ja-c11-038",
+      "text": "さっき",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a little while ago",
+        "ja": "今より少し前",
+        "ms": "tadi"
+      }
+    },
+    {
+      "id": "ja-c11-039",
+      "text": "あさって",
+      "pos": "noun",
+      "meaning": {
+        "en": "the day after tomorrow",
+        "ja": "明日の次の日",
+        "ms": "lusa"
+      }
+    },
+    {
+      "id": "ja-c11-040",
+      "text": "{日|にち}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(day of the month)",
+        "ja": "1から31までの、月の中の日を言うことば",
+        "ms": "hari bulan"
+      },
+      "note": {
+        "en": "The first ten days have names of their own: {1日|ついたち} ついたち, {2日|ふつか} ふつか, {3日|みっか} みっか; also {20日|はつか} はつか.",
+        "ja": "1日から10日と20日は特別な読み方です。",
+        "ms": "Hari pertama hingga kesepuluh dan 20 ada nama khas: ついたち, ふつか, みっか … はつか."
+      }
+    },
+    {
+      "id": "ja-c11-041",
+      "text": "{何日|なんにち}",
+      "pos": "question word",
+      "meaning": {
+        "en": "what date",
+        "ja": "月の中のどの日か、聞くことば",
+        "ms": "hari bulan berapa"
+      }
+    },
+    {
+      "id": "ja-c11-042",
+      "text": "{一人|ひとり}で",
+      "pos": "adverb",
+      "meaning": {
+        "en": "alone, by yourself",
+        "ja": "ほかの人がいないようす",
+        "ms": "seorang diri"
+      }
+    },
+    {
+      "id": "ja-c11-043",
+      "text": "{大切|たいせつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "important, precious",
+        "ja": "なくてはならない、と思うようす",
+        "ms": "penting, berharga"
+      },
+      "near": [
+        "{必要|ひつよう}"
+      ]
+    },
+    {
+      "id": "ja-c11-044",
+      "text": "{必要|ひつよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "necessary, needed",
+        "ja": "いる、というようす",
+        "ms": "perlu"
+      },
+      "near": [
+        "{大切|たいせつ}"
+      ]
+    },
+    {
+      "id": "ja-c11-045",
+      "text": "{上手|じょうず}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "good at",
+        "ja": "きれいに、うまくできるようす",
+        "ms": "pandai, mahir"
+      },
+      "note": {
+        "en": "Say it of other people, not of yourself. The skill takes が.",
+        "ja": "ほかの人をほめることばです。「が」を付けます。",
+        "ms": "Untuk memuji orang lain, bukan diri sendiri. Kemahiran diikuti が."
+      },
+      "near": [
+        "{下手|へた}"
+      ]
+    },
+    {
+      "id": "ja-c11-046",
+      "text": "{下手|へた}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "bad at",
+        "ja": "うまくできないようす",
+        "ms": "tidak pandai"
+      },
+      "near": [
+        "{上手|じょうず}"
+      ]
+    },
+    {
+      "id": "ja-c11-047",
+      "text": "{無理|むり}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "impossible, too much",
+        "ja": "できないようす",
+        "ms": "mustahil, tidak dapat"
+      }
+    },
+    {
+      "id": "ja-c11-048",
+      "text": "くれませんか",
+      "pos": "phrase",
+      "meaning": {
+        "en": "would you (do it for me)?",
+        "ja": "友だちや同僚に頼む言い方",
+        "ms": "boleh tolong …?"
+      },
+      "note": {
+        "en": "After the て form: {手伝|てつだ}って くれませんか.",
+        "ja": "「て」の形の後ろに付けます。",
+        "ms": "Selepas bentuk て: {手伝|てつだ}って くれませんか."
+      },
+      "near": [
+        "いただけませんか"
+      ]
+    },
+    {
+      "id": "ja-c11-049",
+      "text": "いただけませんか",
+      "pos": "phrase",
+      "meaning": {
+        "en": "could you possibly …?",
+        "ja": "上の人やお客さんに、とてもていねいに頼む言い方",
+        "ms": "bolehkah tuan/puan …?"
+      },
+      "note": {
+        "en": "More polite than くれませんか: for a manager or a client.",
+        "ja": "「くれませんか」よりていねいです。",
+        "ms": "Lebih sopan daripada くれませんか: untuk ketua atau pelanggan."
+      },
+      "near": [
+        "くれませんか"
+      ],
+      "register": "formal"
+    },
+    {
+      "id": "ja-c11-050",
+      "text": "いけません",
+      "pos": "phrase",
+      "meaning": {
+        "en": "must not, not allowed",
+        "ja": "してはだめだ、という意味",
+        "ms": "tidak boleh"
+      },
+      "note": {
+        "en": "After the て form and は: {入|はい}っては いけません.",
+        "ja": "「ては」の後ろに付けます。",
+        "ms": "Selepas ては: {入|はい}っては いけません."
+      }
+    },
+    {
+      "id": "ja-c11-051",
+      "text": "お{待|ま}たせしました",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Thank you for waiting.",
+        "ja": "待っていた人に、来たときに言います",
+        "ms": "Maaf kerana menunggu."
+      }
+    },
+    {
+      "id": "ja-c11-052",
+      "text": "{助|たす}かります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be a big help",
+        "ja": "手伝ってもらって、よかったと思うこと",
+        "ms": "sangat membantu"
+      },
+      "note": {
+        "en": "Say it when someone offers: ありがとうございます。{助|たす}かります.",
+        "ja": "手伝ってもらうときに言います。",
+        "ms": "Disebut apabila seseorang menolong."
+      }
+    },
+    {
+      "id": "ja-c11-053",
+      "text": "{申|もう}し{訳|わけ}ありません",
+      "pos": "phrase",
+      "meaning": {
+        "en": "I'm very sorry.",
+        "ja": "仕事などで、ていねいにあやまることば",
+        "ms": "Saya minta maaf banyak-banyak."
+      },
+      "register": "formal"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c11-f01",
+      "pattern": "___ことが できます。",
+      "sentences": [
+        {
+          "text": "{日本|にほん}{語|ご}‿で {電話|でんわ}する こと‿が できます。",
+          "meaning": {
+            "en": "I can make a phone call in Japanese.",
+            "ja": "相手の顔を見ないで、外国のことばで話します",
+            "ms": "Saya boleh menelefon dalam bahasa Jepun."
+          }
+        },
+        {
+          "text": "ここ‿で コピーする こと‿が できます‿か。",
+          "meaning": {
+            "en": "Can I make copies here?",
+            "ja": "店で、紙を2枚にしたいです",
+            "ms": "Boleh saya buat fotostat di sini?"
+          }
+        },
+        {
+          "text": "ひらがな‿は {読|よ}む こと‿が できます‿が、{漢字|かんじ}‿は できません。",
+          "meaning": {
+            "en": "I can read hiragana, but not kanji.",
+            "ja": "できる字とできない字の話です",
+            "ms": "Saya boleh membaca hiragana, tetapi tidak boleh membaca kanji."
+          }
+        },
+        {
+          "text": "カード‿で {払|はら}う こと‿が できます。",
+          "meaning": {
+            "en": "You can pay by card.",
+            "ja": "お金がなくても大丈夫だと、店員が言います",
+            "ms": "Anda boleh membayar dengan kad."
+          }
+        },
+        {
+          "text": "{明日|あした}‿は {会議|かいぎ}‿に {出|で}る こと‿が できません。",
+          "meaning": {
+            "en": "I can't attend the meeting tomorrow.",
+            "ja": "病院へ行くので、会社の人に言います",
+            "ms": "Esok saya tidak dapat menghadiri mesyuarat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f02",
+      "pattern": "___{前|まえ}に、___。",
+      "sentences": [
+        {
+          "text": "{会議|かいぎ}‿の {前|まえ}‿に、{資料|しりょう}‿を コピーします。",
+          "meaning": {
+            "en": "I'll copy the handouts before the meeting.",
+            "ja": "みんなで話す時間より先に、紙を準備します",
+            "ms": "Saya akan fotostat bahan sebelum mesyuarat."
+          }
+        },
+        {
+          "text": "{寝|ね}る {前|まえ}‿に、{歯|は}‿を {磨|みが}きます。",
+          "meaning": {
+            "en": "I brush my teeth before I go to bed.",
+            "ja": "夜、口をきれいにします",
+            "ms": "Saya gosok gigi sebelum tidur."
+          }
+        },
+        {
+          "text": "{決|き}める {前|まえ}‿に、{部長|ぶちょう}‿に {相談|そうだん}しましょう。",
+          "meaning": {
+            "en": "Let's talk to the manager before we decide.",
+            "ja": "上の人の意見を先に聞きます",
+            "ms": "Mari kita berbincang dengan ketua jabatan sebelum membuat keputusan."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿へ {来|く}る {前|まえ}‿に、{少|すこ}し {日本|にほん}{語|ご}‿を {勉強|べんきょう}しました。",
+          "meaning": {
+            "en": "I studied a little Japanese before I came to Japan.",
+            "ja": "国でしたことを話します",
+            "ms": "Saya belajar sedikit bahasa Jepun sebelum datang ke Jepun."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿が {来|く}る {前|まえ}‿に、お{茶|ちゃ}‿を {準備|じゅんび}して ください。",
+          "meaning": {
+            "en": "Please get the tea ready before the client comes.",
+            "ja": "人が着くより先にすることを頼みます",
+            "ms": "Tolong sediakan teh sebelum pelanggan datang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f03",
+      "pattern": "___た {後|あと}で、___。",
+      "sentences": [
+        {
+          "text": "{昼|ひる}ごはん‿を {食|た}べた {後|あと}で、{少|すこ}し {散歩|さんぽ}します。",
+          "meaning": {
+            "en": "After lunch I take a short walk.",
+            "ja": "昼休みの過ごし方です",
+            "ms": "Selepas makan tengah hari, saya bersiar-siar sekejap."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿が {終|お}わった {後|あと}で、{電話|でんわ}します。",
+          "meaning": {
+            "en": "I'll call you after the meeting ends.",
+            "ja": "今は忙しいので、待ってもらいます",
+            "ms": "Saya akan telefon selepas mesyuarat habis."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿の {後|あと}で、いっしょに {食|た}べません‿か。",
+          "meaning": {
+            "en": "Shall we eat together after work?",
+            "ja": "夕方、同僚をさそいます",
+            "ms": "Nak makan bersama selepas kerja?"
+          }
+        },
+        {
+          "text": "{書類|しょるい}‿を {読|よ}んだ {後|あと}で、{名前|なまえ}‿を {書|か}いて ください。",
+          "meaning": {
+            "en": "Please write your name after you have read the document.",
+            "ja": "先に紙をよく見てから、することです",
+            "ms": "Tolong tulis nama anda selepas membaca dokumen itu."
+          }
+        },
+        {
+          "text": "{出張|しゅっちょう}‿から {帰|かえ}った {後|あと}で、レポート‿を {書|か}きました。",
+          "meaning": {
+            "en": "I wrote the report after I got back from my business trip.",
+            "ja": "遠い町での仕事の後のことです",
+            "ms": "Saya menulis laporan selepas pulang dari perjalanan kerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f04",
+      "pattern": "___て くれませんか。/ ___て いただけませんか。",
+      "sentences": [
+        {
+          "text": "すみません、{手伝|てつだ}って くれませんか。",
+          "meaning": {
+            "en": "Excuse me, would you help me?",
+            "ja": "荷物が多いので、同僚に頼みます",
+            "ms": "Maaf, boleh tolong saya?"
+          }
+        },
+        {
+          "text": "この {漢字|かんじ}‿を {教|おし}えて くれませんか。",
+          "meaning": {
+            "en": "Would you tell me this kanji?",
+            "ja": "読めない字を、友だちに聞きます",
+            "ms": "Boleh tolong beritahu saya kanji ini?"
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}、この {書類|しょるい}‿を {見|み}て いただけませんか。",
+          "meaning": {
+            "en": "Could you possibly look at this document?",
+            "ja": "上の人に、紙のことを頼みます",
+            "ms": "Bolehkah puan lihat dokumen ini?"
+          }
+        },
+        {
+          "text": "もう {一度|いちど} {説明|せつめい}して いただけませんか。",
+          "meaning": {
+            "en": "Could you possibly explain it once more?",
+            "ja": "わからなかったので、ていねいに頼みます",
+            "ms": "Bolehkah tuan terangkan sekali lagi?"
+          }
+        },
+        {
+          "text": "ペン‿を {貸|か}して くれませんか。",
+          "meaning": {
+            "en": "Would you lend me a pen?",
+            "ja": "字を書く物を忘れました",
+            "ms": "Boleh pinjamkan saya pen?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f05",
+      "pattern": "___までに ___。",
+      "sentences": [
+        {
+          "text": "{金曜日|きんようび}‿までに レポート‿を {出|だ}して ください。",
+          "meaning": {
+            "en": "Please hand in the report by Friday.",
+            "ja": "週の終わりが締め切りです",
+            "ms": "Tolong serahkan laporan sebelum hari Jumaat."
+          }
+        },
+        {
+          "text": "{3時|さんじ}‿までに {会議室|かいぎしつ}‿へ {来|き}て ください。",
+          "meaning": {
+            "en": "Please come to the meeting room by three o'clock.",
+            "ja": "午後、みんなが集まる時間を知らせます",
+            "ms": "Tolong datang ke bilik mesyuarat sebelum pukul tiga."
+          }
+        },
+        {
+          "text": "いつ‿までに {返|かえ}します‿か。",
+          "meaning": {
+            "en": "When do you have to give it back by?",
+            "ja": "借りた物の、最後の日を聞きます",
+            "ms": "Bila perlu dipulangkan?"
+          }
+        },
+        {
+          "text": "{20日|はつか}‿までに お{金|かね}‿を {払|はら}います。",
+          "meaning": {
+            "en": "I'll pay by the 20th.",
+            "ja": "締め切りは月の真ん中を少し過ぎた日です",
+            "ms": "Saya akan bayar sebelum 20 hari bulan."
+          }
+        },
+        {
+          "text": "あさって‿までに できます‿か。",
+          "meaning": {
+            "en": "Can you have it ready by the day after tomorrow?",
+            "ja": "仕事を頼んで、2日で終わるか聞きます",
+            "ms": "Boleh siap sebelum lusa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f06",
+      "pattern": "___ては いけません。",
+      "sentences": [
+        {
+          "text": "この {部屋|へや}‿に {入|はい}って‿は いけません。",
+          "meaning": {
+            "en": "You must not go into this room.",
+            "ja": "ドアに「だめ」と書いてあります",
+            "ms": "Tidak boleh masuk ke bilik ini."
+          }
+        },
+        {
+          "text": "ここ‿で {写真|しゃしん}‿を {撮|と}って‿は いけません。",
+          "meaning": {
+            "en": "You must not take photos here.",
+            "ja": "カメラはかばんに入れてください",
+            "ms": "Tidak boleh mengambil gambar di sini."
+          }
+        },
+        {
+          "text": "{約束|やくそく}‿の {時間|じかん}‿に {遅|おく}れて‿は いけません。",
+          "meaning": {
+            "en": "You must not be late for an appointment.",
+            "ja": "お客さんと会う日の注意です",
+            "ms": "Tidak boleh lewat untuk temu janji."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿で {電話|でんわ}‿を {使|つか}って‿は いけません。",
+          "meaning": {
+            "en": "You must not use your phone in the meeting.",
+            "ja": "みんなで話すときの注意です",
+            "ms": "Tidak boleh menggunakan telefon dalam mesyuarat."
+          }
+        },
+        {
+          "text": "{大切|たいせつ}‿な {書類|しょるい}‿です。{忘|わす}れて‿は いけません。",
+          "meaning": {
+            "en": "It's an important document. You must not forget it.",
+            "ja": "家に置いてきたら困る紙です",
+            "ms": "Ini dokumen penting. Tidak boleh lupa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f07",
+      "pattern": "もう ___ました。/ まだ ___て いません。",
+      "sentences": [
+        {
+          "text": "{書類|しょるい}‿は もう {出|だ}しました‿か。",
+          "meaning": {
+            "en": "Have you handed in the document yet?",
+            "ja": "締め切りの日に、同僚に聞きます",
+            "ms": "Sudah serahkan dokumen itu?"
+          }
+        },
+        {
+          "text": "いいえ、まだ {出|だ}して いません。",
+          "meaning": {
+            "en": "No, I haven't handed it in yet.",
+            "ja": "これから渡す紙の話です",
+            "ms": "Belum, saya belum serahkan."
+          }
+        },
+        {
+          "text": "{場所|ばしょ}‿は まだ {決|き}めて いません。",
+          "meaning": {
+            "en": "We haven't decided on the place yet.",
+            "ja": "パーティーをする店を考えています",
+            "ms": "Kami belum memutuskan tempatnya."
+          }
+        },
+        {
+          "text": "{資料|しりょう}‿は もう {準備|じゅんび}しました。",
+          "meaning": {
+            "en": "I've already prepared the handouts.",
+            "ja": "会議の紙は全部あります",
+            "ms": "Saya sudah sediakan bahan."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿は まだ {来|き}て いません。",
+          "meaning": {
+            "en": "The client hasn't come yet.",
+            "ja": "受付の人が答えます",
+            "ms": "Pelanggan belum sampai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c11-f08",
+      "pattern": "___の‿が {上手|じょうず}です。/ {好|す}きです。",
+      "sentences": [
+        {
+          "text": "{木村|きむら}さん‿は {説明|せつめい}する‿のが {上手|じょうず}‿です。",
+          "meaning": {
+            "en": "Kimura-san is good at explaining things.",
+            "ja": "同僚の話はいつもよくわかります",
+            "ms": "Kimura-san pandai menerangkan sesuatu."
+          }
+        },
+        {
+          "text": "{一人|ひとり}で {旅行|りょこう}する‿のが {好|す}き‿です。",
+          "meaning": {
+            "en": "I like travelling alone.",
+            "ja": "だれともいっしょに行かない趣味です",
+            "ms": "Saya suka melancong seorang diri."
+          }
+        },
+        {
+          "text": "{字|じ}‿を {書|か}く‿のが {下手|へた}‿です。",
+          "meaning": {
+            "en": "My handwriting is bad.",
+            "ja": "自分のひらがなはきれいじゃないです",
+            "ms": "Saya tidak pandai menulis dengan cantik."
+          }
+        },
+        {
+          "text": "{妹|いもうと}‿は {歌|うた}う‿のが {上手|じょうず}‿です。",
+          "meaning": {
+            "en": "My younger sister is good at singing.",
+            "ja": "家族の声がきれいです",
+            "ms": "Adik perempuan saya pandai menyanyi."
+          }
+        },
+        {
+          "text": "{外国|がいこく}‿の {人|ひと}‿と {話|はな}す‿のが {好|す}き‿です。",
+          "meaning": {
+            "en": "I like talking with people from other countries.",
+            "ja": "いろいろな国の話を聞きます",
+            "ms": "Saya suka berbual dengan orang dari negara lain."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A report and its deadline",
+      "ja": "レポートと締め切り",
+      "ms": "Laporan dan tarikh akhirnya"
+    },
+    "lines": [
+      {
+        "id": "ja-c11-s01",
+        "speaker": "{木村|きむら}",
+        "text": "ラジさん、さっき‿の {会議|かいぎ}‿の レポート‿は もう {書|か}きました‿か。",
+        "meaning": {
+          "en": "Raj-san, have you written the report on the meeting just now?",
+          "ms": "Raj-san, sudah tulis laporan mesyuarat tadi?"
+        }
+      },
+      {
+        "id": "ja-c11-s02",
+        "speaker": "ラジ",
+        "text": "すみません、まだ {書|か}いて いません。いつ‿までに {出|だ}します‿か。",
+        "meaning": {
+          "en": "Sorry, I haven't written it yet. When is it due?",
+          "ms": "Maaf, belum. Bila perlu diserahkan?"
+        },
+        "wrong": [
+          {
+            "text": "すみません、まだ {書|か}きました。いつ {出|だ}しました‿か。",
+            "why": {
+              "en": "まだ goes with 〜て いません.",
+              "ja": "「まだ」は「〜ていません」といっしょに使います。",
+              "ms": "まだ digunakan dengan 〜て いません."
+            }
+          },
+          {
+            "text": "はい、もう {食|た}べました。おいしかった‿です。",
+            "why": {
+              "en": "Kimura-san asked about a report, not a meal.",
+              "ja": "レポートの話です。食事ではありません。",
+              "ms": "Kimura-san bertanya tentang laporan, bukan makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s03",
+        "speaker": "{木村|きむら}",
+        "text": "あさって‿までに {部長|ぶちょう}‿に {出|だ}して ください。",
+        "meaning": {
+          "en": "Please hand it to the manager by the day after tomorrow.",
+          "ms": "Tolong serahkan kepada ketua jabatan sebelum lusa."
+        },
+        "wrong": [
+          {
+            "text": "あさって‿まで {部長|ぶちょう}‿を {出|だ}して ください。",
+            "why": {
+              "en": "A deadline is までに, and the person takes に.",
+              "ja": "締め切りは「までに」、相手は「に」です。",
+              "ms": "Tarikh akhir ialah までに, dan orangnya diikuti に."
+            }
+          },
+          {
+            "text": "さっき‿までに {部長|ぶちょう}‿に {出|だ}して ください。",
+            "why": {
+              "en": "さっき is already past.",
+              "ja": "「さっき」はもう終わった時です。",
+              "ms": "さっき sudah berlalu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s04",
+        "speaker": "ラジ",
+        "text": "あさって‿ですか。{明日|あした}‿は {出張|しゅっちょう}‿ですから、{一人|ひとり}で {書|か}く こと‿が できません。",
+        "meaning": {
+          "en": "The day after tomorrow? I'm on a business trip tomorrow, so I can't write it alone.",
+          "ms": "Lusa? Esok saya ada perjalanan kerja, jadi saya tidak dapat menulisnya seorang diri."
+        },
+        "wrong": [
+          {
+            "text": "あさって‿ですか。{明日|あした}‿は {出張|しゅっちょう}‿ですから、{一人|ひとり}で {書|か}いて こと‿が できません。",
+            "why": {
+              "en": "Before こと comes the dictionary form: {書|か}く こと.",
+              "ja": "「こと」の前は辞書の形「書く」です。",
+              "ms": "Sebelum こと ialah bentuk kamus: {書|か}く こと."
+            }
+          },
+          {
+            "text": "あさって‿ですか。{先週|せんしゅう}‿は {雨|あめ}‿でしたから、{大丈夫|だいじょうぶ}‿です。",
+            "why": {
+              "en": "Last week's rain has nothing to do with it.",
+              "ja": "先週の雨は関係ありません。",
+              "ms": "Hujan minggu lepas tiada kaitan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s05",
+        "speaker": "{木村|きむら}",
+        "text": "そうです‿か。じゃあ、わたし‿が {手伝|てつだ}いましょう‿か。",
+        "meaning": {
+          "en": "I see. Then shall I help you?",
+          "ms": "Begitu. Kalau begitu, boleh saya tolong?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。じゃあ、わたし‿を {手伝|てつだ}って ください。",
+            "why": {
+              "en": "That asks Raj-san to help you, but he is the busy one.",
+              "ja": "忙しいのはラジさんです。これは反対の意味です。",
+              "ms": "Itu meminta Raj-san menolong anda, sedangkan Raj-san yang sibuk."
+            }
+          },
+          {
+            "text": "そうです‿か。じゃあ、お{客|きゃく}さん‿を {飲|の}みましょう‿か。",
+            "why": {
+              "en": "{飲|の}みます is for drinks.",
+              "ja": "「飲みます」は飲み物に使います。",
+              "ms": "{飲|の}みます untuk minuman."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s06",
+        "speaker": "ラジ",
+        "text": "ありがとうございます。{助|たす}かります。{会議|かいぎ}‿の {資料|しりょう}‿を コピーして くれませんか。",
+        "meaning": {
+          "en": "Thank you, that's a big help. Would you copy the meeting handouts for me?",
+          "ms": "Terima kasih, sangat membantu. Boleh tolong fotostat bahan mesyuarat?"
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。{資料|しりょう}‿を コピーして‿は いけません。",
+            "why": {
+              "en": "That says copying is not allowed.",
+              "ja": "「してはだめ」という意味になります。",
+              "ms": "Itu bermaksud tidak boleh fotostat."
+            }
+          },
+          {
+            "text": "ありがとうございます。{会議|かいぎ}‿の {資料|しりょう}‿を コピーしましたくれませんか。",
+            "why": {
+              "en": "Before くれませんか comes the て form.",
+              "ja": "「くれませんか」の前は「て」の形です。",
+              "ms": "Sebelum くれませんか ialah bentuk て."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s07",
+        "speaker": "{木村|きむら}",
+        "text": "いい‿ですよ。{出張|しゅっちょう}‿の {前|まえ}‿に、{部長|ぶちょう}‿に {相談|そうだん}しました‿か。",
+        "meaning": {
+          "en": "Sure. Did you talk to the manager before your trip?",
+          "ms": "Boleh. Sudah berbincang dengan ketua jabatan sebelum perjalanan itu?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですよ。{出張|しゅっちょう}‿を {前|まえ}‿に、{部長|ぶちょう}‿に {入|はい}りました‿か。",
+            "why": {
+              "en": "{出張|しゅっちょう}の {前|まえ}に, and you talk to a person: {相談|そうだん}します.",
+              "ja": "「出張の前に」です。人には「相談します」です。",
+              "ms": "{出張|しゅっちょう}の {前|まえ}に, dan dengan orang kita {相談|そうだん}します."
+            }
+          },
+          {
+            "text": "いいえ、{無理|むり}‿です。さようなら。",
+            "why": {
+              "en": "Raj-san asked a small favour after your offer.",
+              "ja": "手伝うと言ったすぐ後です。",
+              "ms": "Anda baru menawarkan bantuan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s08",
+        "speaker": "ラジ",
+        "text": "いいえ、まだ‿です。{今日|きょう} {帰|かえ}る {前|まえ}‿に、{相談|そうだん}します。",
+        "meaning": {
+          "en": "No, not yet. I'll talk to the manager before I go home today.",
+          "ms": "Belum. Saya akan berbincang sebelum balik hari ini."
+        },
+        "wrong": [
+          {
+            "text": "いいえ、まだ‿です。{今日|きょう} {帰|かえ}った {前|まえ}‿に、{相談|そうだん}します。",
+            "why": {
+              "en": "Before {前|まえ}に comes the dictionary form: {帰|かえ}る {前|まえ}に.",
+              "ja": "「前に」の前は「帰る」です。",
+              "ms": "Sebelum {前|まえ}に ialah bentuk kamus: {帰|かえ}る {前|まえ}に."
+            }
+          },
+          {
+            "text": "はい、あさって‿です。{昨日|きのう} {相談|そうだん}します。",
+            "why": {
+              "en": "はい does not fit, and {昨日|きのう} is over.",
+              "ja": "「はい」は合いません。「昨日」は終わりました。",
+              "ms": "はい tidak sesuai, dan {昨日|きのう} sudah berlalu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c11-s09",
+        "speaker": "{木村|きむら}",
+        "text": "わかりました。{資料|しりょう}‿は {昼休|ひるやす}み‿の {後|あと}で {持|も}って {行|い}きます‿ね。",
+        "meaning": {
+          "en": "All right. I'll bring you the handouts after lunch break.",
+          "ms": "Baiklah. Saya akan bawa bahan itu selepas rehat tengah hari."
+        },
+        "wrong": [
+          {
+            "text": "わかりません。{資料|しりょう}‿は {売|う}り{切|き}れ‿です。",
+            "why": {
+              "en": "You have just agreed to help.",
+              "ja": "手伝うと言ったところです。",
+              "ms": "Anda baru bersetuju untuk menolong."
+            }
+          },
+          {
+            "text": "わかりました。{資料|しりょう}‿は {昼休|ひるやす}み‿に {後|あと}で {食|た}べます‿ね。",
+            "why": {
+              "en": "{昼休|ひるやす}みの {後|あと}で, and paper is not food.",
+              "ja": "「昼休みの後で」です。紙は食べません。",
+              "ms": "{昼休|ひるやす}みの {後|あと}で, dan kertas bukan makanan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c11-001",
+      "ja-c11-002",
+      "ja-c11-003",
+      "ja-c11-004",
+      "ja-c11-006",
+      "ja-c11-007",
+      "ja-c11-011",
+      "ja-c11-012",
+      "ja-c11-013",
+      "ja-c11-018",
+      "ja-c11-019",
+      "ja-c11-020",
+      "ja-c11-022",
+      "ja-c11-023",
+      "ja-c11-024",
+      "ja-c11-028",
+      "ja-c11-029",
+      "ja-c11-032",
+      "ja-c11-036",
+      "ja-c11-037",
+      "ja-c11-040",
+      "ja-c11-043",
+      "ja-c11-044",
+      "ja-c11-045",
+      "ja-c11-048",
+      "ja-c11-049",
+      "ja-c11-050"
+    ],
+    "patterns": [
+      "ja-c11-f01",
+      "ja-c11-f02",
+      "ja-c11-f04",
+      "ja-c11-f05",
+      "ja-c11-f06"
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 11,
+  "title": {
+    "text": "{木村|きむら}さん、お{願|ねが}いします",
+    "meaning": {
+      "en": "A note for Kimura-san",
+      "ms": "Nota untuk Kimura-san"
+    }
+  },
+  "setting": {
+    "en": "A note on a colleague's desk.",
+    "ja": "同僚の机の上に置いたメモです。",
+    "ms": "Nota di atas meja rakan sekerja."
+  },
+  "patterns": [
+    "ja-c11-f01",
+    "ja-c11-f02",
+    "ja-c11-f04",
+    "ja-c11-f05"
+  ],
+  "pools": {
+    "due": [
+      {
+        "text": "{水曜日|すいようび}",
+        "meaning": {
+          "en": "Wednesday",
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      },
+      {
+        "text": "{20日|はつか}",
+        "meaning": {
+          "en": "the 20th",
+          "ja": "20日",
+          "ms": "20 hari bulan"
+        }
+      },
+      {
+        "text": "{明日|あした}",
+        "meaning": {
+          "en": "tomorrow",
+          "ja": "明日",
+          "ms": "esok"
+        }
+      }
+    ],
+    "paper": [
+      {
+        "text": "{書類|しょるい}",
+        "meaning": {
+          "en": "documents",
+          "ja": "書類",
+          "ms": "dokumen"
+        }
+      },
+      {
+        "text": "{資料|しりょう}",
+        "meaning": {
+          "en": "handouts",
+          "ja": "資料",
+          "ms": "bahan"
+        }
+      },
+      {
+        "text": "レポート",
+        "meaning": {
+          "en": "report",
+          "ja": "レポート",
+          "ms": "laporan"
+        }
+      }
+    ],
+    "room": [
+      {
+        "text": "{会議室|かいぎしつ}",
+        "meaning": {
+          "en": "the meeting room",
+          "ja": "会議室",
+          "ms": "bilik mesyuarat"
+        }
+      },
+      {
+        "text": "{受付|うけつけ}",
+        "meaning": {
+          "en": "reception",
+          "ja": "受付",
+          "ms": "kaunter penyambut tetamu"
+        }
+      },
+      {
+        "text": "{2階|にかい}",
+        "meaning": {
+          "en": "the second floor",
+          "ja": "2階",
+          "ms": "tingkat dua"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "{3時|さんじ}",
+        "meaning": {
+          "en": "three o'clock",
+          "ja": "3時",
+          "ms": "pukul tiga"
+        }
+      },
+      {
+        "text": "{4時|よじ}",
+        "meaning": {
+          "en": "four o'clock",
+          "ja": "4時",
+          "ms": "pukul empat"
+        }
+      },
+      {
+        "text": "{5時|ごじ}",
+        "meaning": {
+          "en": "five o'clock",
+          "ja": "5時",
+          "ms": "pukul lima"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{木村|きむら}さん、お{疲|つか}れさまです。{今日|きょう}‿は {出張|しゅっちょう}‿ですから、{会|あ}う こと‿が できません。",
+      "meaning": {
+        "en": "Hello, Kimura-san. I'm on a business trip today, so I can't see you.",
+        "ms": "Selamat sejahtera, Kimura-san. Hari ini saya ada perjalanan kerja, jadi saya tidak dapat berjumpa."
+      }
+    },
+    {
+      "text": "{机|つくえ}‿の {上|うえ}‿に {paper}‿を {置|お}きました。{due}‿までに {部長|ぶちょう}‿に {出|だ}して くれませんか。",
+      "meaning": {
+        "en": "I've put the {paper} on your desk. Would you hand it to the manager by {due}?",
+        "ms": "Saya letak {paper} di atas meja. Boleh tolong serahkan kepada ketua jabatan sebelum {due}?"
+      }
+    },
+    {
+      "text": "{出|だ}す {前|まえ}‿に、もう {一度|いちど} {読|よ}んで ください。{漢字|かんじ}‿を {書|か}く‿のが {下手|へた}‿ですから。",
+      "meaning": {
+        "en": "Please read it once more before you hand it in. I'm bad at writing kanji.",
+        "ms": "Tolong baca sekali lagi sebelum diserahkan. Saya tidak pandai menulis kanji."
+      }
+    },
+    {
+      "text": "それから、{time}‿に お{客|きゃく}さん‿が {来|き}ます。{場所|ばしょ}‿は {room}‿です。",
+      "meaning": {
+        "en": "Also, a client is coming at {time}. The place is {room}.",
+        "ms": "Selain itu, pelanggan akan datang pada {time}. Tempatnya {room}."
+      }
+    },
+    {
+      "text": "お{客|きゃく}さん‿の {名刺|めいし}‿は {大切|たいせつ}‿ですから、{忘|わす}れて‿は いけません‿よ。",
+      "meaning": {
+        "en": "The client's business card is important, so don't forget it.",
+        "ms": "Kad nama pelanggan itu penting, jadi jangan lupa."
+      }
+    },
+    {
+      "text": "{帰|かえ}った {後|あと}で、{電話|でんわ}します。ラジ",
+      "meaning": {
+        "en": "I'll call after I get back. Raj",
+        "ms": "Saya akan telefon selepas pulang. Raj"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "paper",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Raj-san put on the desk?",
+          "ja": "ラジさんは机の上に何を置きましたか。",
+          "ms": "Apakah yang diletakkan oleh Raj-san di atas meja?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "due",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is it due?",
+          "ja": "いつまでに出しますか。",
+          "ms": "Bilakah tarikh akhirnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does the client come?",
+          "ja": "お客さんは何時に来ますか。",
+          "ms": "Pukul berapa pelanggan datang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "room",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where will they meet the client?",
+          "ja": "お客さんとどこで会いますか。",
+          "ms": "Di manakah mereka akan berjumpa pelanggan?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "due",
+      "q": {
+        "text": "{due}‿までに {出|だ}します。",
+        "meaning": {
+          "en": "It has to be handed in by {due}.",
+          "ja": "{due}までに出します。",
+          "ms": "Perlu diserahkan sebelum {due}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "time",
+      "q": {
+        "text": "お{客|きゃく}さん‿は {time}‿に {来|き}ます。",
+        "meaning": {
+          "en": "The client comes at {time}.",
+          "ja": "お客さんは{time}に来ます。",
+          "ms": "Pelanggan datang pada {time}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why can't Raj-san see Kimura-san?",
+          "ja": "ラジさんはどうして木村さんに会えませんか。",
+          "ms": "Mengapakah Raj-san tidak dapat berjumpa Kimura-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "{病気|びょうき}‿です。",
+          "meaning": {
+            "en": "Raj-san is ill.",
+            "ja": "病気です。",
+            "ms": "Raj-san sakit."
+          }
+        },
+        {
+          "text": "{出張|しゅっちょう}‿です。",
+          "meaning": {
+            "en": "Raj-san is on a business trip.",
+            "ja": "出張です。",
+            "ms": "Raj-san ada perjalanan kerja."
+          }
+        },
+        {
+          "text": "{休|やす}み‿です。",
+          "meaning": {
+            "en": "Raj-san has a day off.",
+            "ja": "休みです。",
+            "ms": "Raj-san bercuti."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should Kimura-san do before handing it in?",
+          "ja": "出す前に、木村さんは何をしますか。",
+          "ms": "Apakah yang perlu dibuat sebelum diserahkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう {一度|いちど} {読|よ}みます。",
+          "meaning": {
+            "en": "Read it once more.",
+            "ja": "もう一度読みます。",
+            "ms": "Baca sekali lagi."
+          }
+        },
+        {
+          "text": "ラジさん‿に {電話|でんわ}します。",
+          "meaning": {
+            "en": "Phone Raj-san.",
+            "ja": "ラジさんに電話します。",
+            "ms": "Telefon Raj-san."
+          }
+        },
+        {
+          "text": "コピーします。",
+          "meaning": {
+            "en": "Make a copy.",
+            "ja": "コピーします。",
+            "ms": "Buat salinan."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
