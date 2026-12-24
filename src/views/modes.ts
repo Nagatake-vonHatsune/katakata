@@ -1,5 +1,5 @@
 // Sedia Kelas, Main (mini-games) and Jaring Kata screens.
-import { firstStepsUrl } from '../core/bridge';
+import { firstStepsUrl, sceneUrl } from '../core/bridge';
 import { content, frameMeaning, gloss, srsKey, support } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
@@ -118,10 +118,13 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
 function courseDrills(chapter: number, nav: ModeNav): Array<HTMLElement | null> {
   const p = drillPack(chapter);
   const more = course === 'ms' ? null : firstStepsUrl(chapter, course);
+  const scene = course === 'ms' ? null : sceneUrl(chapter, course);
   return [
     p ? button(`🎯 ${t('mode.latihan')} · ${p.title.text}`, () => nav.go(`latihan/${p.id}`), 'btn btn-wide latihan-btn') : null,
     // The same subject by phrase, in Hanashishou's «First steps» (its return button comes back here).
     more ? h('a', { class: 'btn btn-wide link-btn first-steps-link', href: more, target: '_blank', rel: 'noopener' }, '💬 ' + t('sedia.first_steps') + ' ↗') : null,
+    // From chapter 10 (elementary): a scene on the same subject, played at Hanashishou's easiest level.
+    scene ? h('a', { class: 'btn btn-wide link-btn hs-scene-link', href: scene, target: '_blank', rel: 'noopener' }, '🎭 ' + t('sedia.hs_scene') + ' ↗') : null,
   ];
 }
 

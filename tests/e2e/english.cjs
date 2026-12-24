@@ -214,15 +214,19 @@ async function fits(page, what) {
     await fits(page, 'the reading');
     await shot(page, 'reading-ms');
 
-    // Chapters 2 to 9: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
+    // Chapters 2 to 18: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
     await seed(page, 'ja', TEACHER);
-    for (let n = 2; n <= 9; n++) {
+    for (let n = 2; n <= 18; n++) {
       const id = 'c' + String(n).padStart(2, '0');
       const p = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas', `${id}.json`), 'utf8'));
       await page.goto(BASE + `#/en/sedia/${n}`);
       await page.waitForFunction((x) => document.querySelector('.chapter-can') && document.querySelector('.screen').textContent.includes(x), p.title.text);
       assert((await page.textContent('.screen')).includes(p.can.ja), `chapter ${n} opens: ${p.title.text}`);
       await fits(page, `chapter ${n}`);
+      if (n >= 10) {
+        assert((await page.locator('.hs-scene-link').getAttribute('href')).includes(encodeURIComponent(`#/en/sedia/${n}`)), `chapter ${n} leads to a Hanashishou scene, with the way back`);
+        await shot(page, `chapter-${n}-ja`);
+      }
       await page.click('.dialogue-box .btn');
       const steps = p.dialogue.lines.filter((l) => l.wrong).length;
       for (let i = 0; i < steps; i++) {
@@ -238,6 +242,7 @@ async function fits(page, what) {
       const asked = await page.locator('.bacaan-q').count();
       assert(asked >= 5, `chapter ${n}: the reading asks ${asked} questions`);
       await fits(page, `chapter ${n}, the reading`);
+      if (n >= 10) await shot(page, `chapter-${n}-reading-ja`);
       await page.locator('.bacaan-text[data-text="2"]').click();
       await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"][data-part="2"] .bacaan-q`);
       assert(page.url().endsWith(`#/en/bacaan/${n}/2`) && !/[{}]/.test(await page.locator('.screen.bacaan').innerText()), `chapter ${n}: Text 2 opens with every slot filled`);
@@ -253,13 +258,13 @@ async function fits(page, what) {
     await page.locator('.modes .mode', { hasText: 'ドリル' }).click();
     await page.waitForSelector('.latihan .silap-pack-item');
     await hashIs(page, '#/en/latihan');
-    assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 9, 'the drills have a pack for each of the nine chapters');
+    assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 18, 'the drills have a pack for each of the eighteen chapters');
     await fits(page, 'the drill list');
     await shot(page, 'drills-ja');
     await page.waitForTimeout(500);
     const beforeDrills = JSON.stringify(await readState(page));
     const shots = new Set();
-    for (let n = 1; n <= 9; n++) {
+    for (let n = 1; n <= 18; n++) {
       const id = 'c' + String(n).padStart(2, '0');
       const d = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'latihan', `${id}.json`), 'utf8'));
       for (const st of d.steps) {
@@ -268,6 +273,7 @@ async function fits(page, what) {
         assert((await page.locator('.abc-notes li').first().innerText()) === st.notes[0].ja, `drill ${n}${st.id}: the card's notes are in Japanese`);
         await fits(page, `drill ${n}${st.id}, the card`);
         if (n === 5 && st.id === 'a') await shot(page, 'drill-card-ja');
+        if (n >= 10 && st.id === 'c') await shot(page, `chapter-${n}-drill-ja`);
         await page.click('.silap-play');
         for (let i = 0; i < st.round.length; i++) {
           await page.waitForSelector('.silap-round');
@@ -308,7 +314,7 @@ async function fits(page, what) {
     await page.click('.teacher-lessons');
     await hashIs(page, '#/en/pelajaran');
     await page.waitForSelector('.lesson-item');
-    assert((await page.locator('.lesson-item').count()) === 9, 'a class lesson for each of the nine chapters');
+    assert((await page.locator('.lesson-item').count()) === 18, 'a class lesson for each of the eighteen chapters');
     await fits(page, 'the lesson list');
     await page.click('.lesson-item[data-chapter="3"]');
     await page.waitForSelector('.lesson-run');
@@ -338,7 +344,7 @@ async function fits(page, what) {
     await page.click('.lesson-print-btn');
     await hashIs(page, '#/en/pelajaran/3/print');
     await page.waitForSelector('.bk-plan');
-    for (let n = 1; n <= 9; n++)
+    for (let n = 1; n <= 18; n++)
       for (const kind of ['student', 'teacher']) {
         await page.goto(BASE + `#/en/pelajaran/${n}/print/${kind}`);
         await page.waitForSelector(`.lesson-print-doc[data-chapter="${n}"][data-kind="${kind}"] .bk-section[data-stage="check"]`);
@@ -360,8 +366,8 @@ async function fits(page, what) {
     await page.click('.teacher-guru');
     await hashIs(page, '#/en/guru');
     await page.waitForSelector('.cguru-item');
-    assert((await page.locator('.cguru-item').count()) === 9, 'a teacher page for each of the nine chapters');
-    for (let n = 1; n <= 9; n++) {
+    assert((await page.locator('.cguru-item').count()) === 18, 'a teacher page for each of the eighteen chapters');
+    for (let n = 1; n <= 18; n++) {
       await page.goto(BASE + `#/en/guru/${n}`);
       await page.waitForSelector(`.cguru[data-chapter="${n}"] #cg-test`);
       await fits(page, `teacher page ${n}`);
@@ -384,7 +390,7 @@ async function fits(page, what) {
     await page.locator('.modes .mode', { hasText: '模擬テスト' }).click();
     await page.waitForSelector('.ujian-size');
     await hashIs(page, '#/en/ujian');
-    assert((await page.locator('.ujian-scope').innerText()).includes('第9課'), 'the test says it draws on chapters 1 to 9');
+    assert((await page.locator('.ujian-scope').innerText()).includes('第18課'), 'the test says it draws on chapters 1 to 18');
     await page.locator('.ujian-size').first().click();
     const testKinds = new Set();
     let wrongIdea = '';

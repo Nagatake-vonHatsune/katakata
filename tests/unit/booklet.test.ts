@@ -59,12 +59,12 @@ describe('lesson booklets', () => {
 describe('the English course: class lessons and booklets', () => {
   it('every chapter has the nine parts in two hours, its drill split over grammar, drill and stretch', () =>
     withCourse('en', () => {
-      expect(content.chapters).toHaveLength(9);
+      expect(content.chapters).toHaveLength(18);
       for (const c of content.chapters) {
         const l = lessonPlan(c.chapter)!;
         expect(l.stages.map((s) => s.id), `chapter ${c.chapter}`).toEqual(STAGES);
         expect(l.minutes).toBe(120);
-        const id = `c0${c.chapter}`;
+        const id = `c${String(c.chapter).padStart(2, '0')}`;
         const routes = (stage: string) => l.stages.find((s) => s.id === stage)!.steps.flatMap((s) => (s.kind === 'route' ? [s.route] : []));
         const steps = drillSteps(drillPack(c.chapter)!).map((s) => `latihan/${id}/${s.id}`);
         expect(routes('grammar')).toEqual([`guru/${c.chapter}/grammar`, ...steps.slice(0, 1)]);
