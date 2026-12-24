@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto';
-import { MOVED_CARDS } from '../../src/core/state';
+import { MOVED_CARDS, SHARED_CARDS, moveCards } from '../../src/core/state';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -285,6 +285,12 @@ describe('Hanashishou bridge', () => {
     const bridge = content.scenes.filter((s) => s.world.id === 'jambatan');
     expect(bridge.length).toBeGreaterThanOrEqual(4);
     expect(bridge.every((s) => s.chapter === 9)).toBe(true);
+  });
+  it('a scene word that a chapter from 19 on teaches keeps the learner\'s schedule', () => {
+    const shared = Object.fromEntries([...content.alias].filter(([, to]) => Number(/^ms-c(\d\d)-/.exec(to)![1]) > 18));
+    expect(SHARED_CARDS).toEqual(shared);
+    const known = { reps: 3 } as never;
+    expect(moveCards({ 'ms-j-social-17': known })['ms-c19-013']).toEqual(known);
   });
   it('splits the Social Jambatan scene by topic and keeps every card ID (step 6c-2, Sam 15 Nov 2026; Events and outings split in two, Build B3)', () => {
     const ids = content.scenes.filter((s) => s.world.id === 'jambatan').map((s) => s.id).sort();

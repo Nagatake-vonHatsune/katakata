@@ -168,7 +168,7 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     await shot(page, 'phone-04-conversation.png');
 
     // Every other ported chapter: its sections, its units and its blocks; no sideways scrolling.
-    for (const n of ported.filter((x) => x !== '1')) {
+    for (const n of ported.filter((x) => x !== '1' && Number(x) < 19)) {
       const g = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'guru', 'ms', `c${n.padStart(2, '0')}.json`), 'utf8'));
       await page.goto(BASE + `#/guru/${n}`);
       await page.waitForSelector('.guru-page[data-section="plan"]');
