@@ -1,0 +1,326 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 10,
+  "part": 2,
+  "title": {
+    "text": "{外国|がいこく}‿の {生活|せいかつ}",
+    "meaning": {
+      "en": "Life in another country",
+      "ms": "Kehidupan di negara asing"
+    }
+  },
+  "setting": {
+    "en": "A student writes about living abroad.",
+    "ja": "学生が、外国の生活について書きました。",
+    "ms": "Seorang pelajar menulis tentang kehidupan di luar negara."
+  },
+  "patterns": [
+    "ja-c10-f03",
+    "ja-c10-f05",
+    "ja-c10-f06"
+  ],
+  "pools": {
+    "place": [
+      {
+        "text": "{京都|きょうと}",
+        "meaning": {
+          "en": "Kyoto",
+          "ja": "京都",
+          "ms": "Kyoto"
+        }
+      },
+      {
+        "text": "{東京|とうきょう}",
+        "meaning": {
+          "en": "Tokyo",
+          "ja": "東京",
+          "ms": "Tokyo"
+        }
+      },
+      {
+        "text": "{札幌|さっぽろ}",
+        "meaning": {
+          "en": "Sapporo",
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      }
+    ],
+    "long": [
+      {
+        "text": "{2週間|にしゅうかん}",
+        "meaning": {
+          "en": "two weeks",
+          "ja": "2週間",
+          "ms": "dua minggu"
+        }
+      },
+      {
+        "text": "{3か月|さんかげつ}",
+        "meaning": {
+          "en": "three months",
+          "ja": "3か月",
+          "ms": "tiga bulan"
+        }
+      },
+      {
+        "text": "{6か月|ろっかげつ}",
+        "meaning": {
+          "en": "six months",
+          "ja": "6か月",
+          "ms": "enam bulan"
+        }
+      }
+    ],
+    "thing": [
+      {
+        "text": "{雪|ゆき}",
+        "meaning": {
+          "en": "snow",
+          "ja": "雪",
+          "ms": "salji"
+        }
+      },
+      {
+        "text": "{着物|きもの}",
+        "meaning": {
+          "en": "a kimono",
+          "ja": "着物",
+          "ms": "kimono"
+        }
+      },
+      {
+        "text": "お{祭|まつ}り",
+        "meaning": {
+          "en": "a festival",
+          "ja": "お祭り",
+          "ms": "pesta"
+        }
+      }
+    ],
+    "room": [
+      {
+        "text": "{広|ひろ}くて、{明|あか}るい",
+        "meaning": {
+          "en": "spacious and bright",
+          "ja": "広くて、明るい",
+          "ms": "luas dan cerah"
+        }
+      },
+      {
+        "text": "{狭|せま}くて、{古|ふる}い",
+        "meaning": {
+          "en": "small and old",
+          "ja": "狭くて、古い",
+          "ms": "sempit dan lama"
+        }
+      },
+      {
+        "text": "{新|あたら}しくて、きれい‿な",
+        "meaning": {
+          "en": "new and clean",
+          "ja": "新しくて、きれいな",
+          "ms": "baharu dan bersih"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{先月|せんげつ} マレーシア‿から {来|き}ました。{place}‿に {long} {住|す}みます。",
+      "meaning": {
+        "en": "I came from Malaysia last month. I'll live in {place} for {long}.",
+        "ms": "Bulan lepas saya datang dari Malaysia. Saya akan tinggal di {place} selama {long}."
+      }
+    },
+    {
+      "text": "{今|いま}‿の うち‿は {room} {部屋|へや}‿です。",
+      "meaning": {
+        "en": "My place now is a {room} room.",
+        "ms": "Tempat tinggal saya sekarang ialah bilik yang {room}."
+      }
+    },
+    {
+      "text": "{授業|じゅぎょう}‿が {終|お}わって‿から、{近所|きんじょ}‿を ゆっくり {散歩|さんぽ}します。",
+      "meaning": {
+        "en": "After class I take a slow walk around the neighbourhood.",
+        "ms": "Selepas kelas, saya bersiar-siar perlahan-lahan di kawasan kejiranan."
+      }
+    },
+    {
+      "text": "{日本|にほん}‿へ {来|き}て‿から、{thing}‿を {初|はじ}めて {見|み}ました。",
+      "meaning": {
+        "en": "After I came to Japan I saw {thing} for the first time.",
+        "ms": "Selepas datang ke Jepun, saya melihat {thing} buat kali pertama."
+      }
+    },
+    {
+      "text": "{日本|にほん}‿の {車|くるま}‿は {運転|うんてん}した こと‿が ありません。{電車|でんしゃ}‿が {便利|べんり}‿です。",
+      "meaning": {
+        "en": "I've never driven a car in Japan. The trains are handy.",
+        "ms": "Saya tidak pernah memandu kereta di Jepun. Kereta api memudahkan."
+      }
+    },
+    {
+      "text": "{最初|さいしょ}‿は {悲|かな}しかった‿ですが、{今|いま}‿は {友|とも}だち‿が たくさん います。",
+      "meaning": {
+        "en": "At first I was sad, but now I have a lot of friends.",
+        "ms": "Mula-mula saya sedih, tetapi sekarang saya ada ramai kawan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which city is the student living in?",
+          "ja": "学生はどの町に住んでいますか。",
+          "ms": "Pelajar itu tinggal di bandar mana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "long",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long will the student stay?",
+          "ja": "どのぐらい住みますか。",
+          "ms": "Berapa lama pelajar itu akan tinggal?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "room",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the room like?",
+          "ja": "どんな部屋ですか。",
+          "ms": "Bagaimanakah biliknya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the student see for the first time?",
+          "ja": "初めて見たものは何ですか。",
+          "ms": "Apakah yang dilihat buat kali pertama?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "{place}‿に {住|す}んで います。",
+        "meaning": {
+          "en": "The student lives in {place}.",
+          "ja": "{place}に住んでいます。",
+          "ms": "Pelajar itu tinggal di {place}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "thing",
+      "q": {
+        "text": "{thing}‿を {見|み}ました。",
+        "meaning": {
+          "en": "The student has seen {thing}.",
+          "ja": "{thing}を見ました。",
+          "ms": "Pelajar itu melihat {thing}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the student do after class?",
+          "ja": "授業のあと、何をしますか。",
+          "ms": "Apakah yang dibuat selepas kelas?"
+        }
+      },
+      "options": [
+        {
+          "text": "ギター‿を {弾|ひ}きます。",
+          "meaning": {
+            "en": "Plays the guitar.",
+            "ja": "ギターを弾きます。",
+            "ms": "Bermain gitar."
+          }
+        },
+        {
+          "text": "{近所|きんじょ}‿を {散歩|さんぽ}します。",
+          "meaning": {
+            "en": "Walks around the neighbourhood.",
+            "ja": "近所を散歩します。",
+            "ms": "Bersiar-siar di kawasan kejiranan."
+          }
+        },
+        {
+          "text": "{車|くるま}‿を {運転|うんてん}します。",
+          "meaning": {
+            "en": "Drives a car.",
+            "ja": "車を運転します。",
+            "ms": "Memandu kereta."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How is the student now?",
+          "ja": "今の気持ちはどうですか。",
+          "ms": "Bagaimanakah perasaan pelajar itu sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{友|とも}だち‿が いません。",
+          "meaning": {
+            "en": "Has no friends.",
+            "ja": "友だちがいません。",
+            "ms": "Tiada kawan."
+          }
+        },
+        {
+          "text": "{国|くに}‿へ {帰|かえ}りたい‿です。",
+          "meaning": {
+            "en": "Wants to go home.",
+            "ja": "国へ帰りたいです。",
+            "ms": "Mahu balik ke negaranya."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿が たくさん います。",
+          "meaning": {
+            "en": "Has a lot of friends.",
+            "ja": "友だちがたくさんいます。",
+            "ms": "Ada ramai kawan."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

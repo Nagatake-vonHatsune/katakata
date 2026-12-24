@@ -1,0 +1,333 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 17,
+  "part": 2,
+  "title": {
+    "text": "いっしょに {行|い}かない？",
+    "meaning": {
+      "en": "Messages between friends",
+      "ms": "Mesej antara kawan"
+    }
+  },
+  "setting": {
+    "en": "Two friends write to each other in casual Japanese.",
+    "ja": "友だち二人の、メッセージのやりとりです。",
+    "ms": "Dua orang kawan berkirim mesej dalam bahasa Jepun santai."
+  },
+  "patterns": [
+    "ja-c17-f01",
+    "ja-c17-f02",
+    "ja-c17-f03",
+    "ja-c17-f07"
+  ],
+  "pools": {
+    "thing": [
+      {
+        "text": "{映画|えいが}",
+        "meaning": {
+          "en": "film",
+          "ja": "映画",
+          "ms": "filem"
+        }
+      },
+      {
+        "text": "お{祭|まつ}り",
+        "meaning": {
+          "en": "festival",
+          "ja": "お祭り",
+          "ms": "pesta"
+        }
+      },
+      {
+        "text": "{花火|はなび}",
+        "meaning": {
+          "en": "fireworks",
+          "ja": "花火",
+          "ms": "bunga api"
+        }
+      }
+    ],
+    "busy": [
+      {
+        "text": "{残業|ざんぎょう}",
+        "meaning": {
+          "en": "I have to work late",
+          "ja": "残業",
+          "ms": "ada kerja lebih masa"
+        }
+      },
+      {
+        "text": "{病院|びょういん}",
+        "meaning": {
+          "en": "I have a hospital appointment",
+          "ja": "病院",
+          "ms": "ada temu janji hospital"
+        }
+      },
+      {
+        "text": "{出張|しゅっちょう}",
+        "meaning": {
+          "en": "I'm on a business trip",
+          "ja": "出張",
+          "ms": "ada perjalanan kerja"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "{日曜日|にちようび}",
+        "meaning": {
+          "en": "Sunday",
+          "ja": "日曜日",
+          "ms": "hari Ahad"
+        }
+      },
+      {
+        "text": "{月曜日|げつようび}",
+        "meaning": {
+          "en": "Monday",
+          "ja": "月曜日",
+          "ms": "hari Isnin"
+        }
+      },
+      {
+        "text": "{水曜日|すいようび}",
+        "meaning": {
+          "en": "Wednesday",
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "ケーキ",
+        "meaning": {
+          "en": "a cake",
+          "ja": "ケーキ",
+          "ms": "kek"
+        }
+      },
+      {
+        "text": "{本|ほん}",
+        "meaning": {
+          "en": "a book",
+          "ja": "本",
+          "ms": "buku"
+        }
+      },
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "a hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "メイ",
+      "text": "{今日|きょう}‿の {夜|よる}、{thing}‿を {見|み}‿に {行|い}かない？",
+      "meaning": {
+        "en": "Want to go and see the {thing} tonight?",
+        "ms": "Nak pergi tengok {thing} malam ini?"
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "ごめんなさい、{今日|きょう}‿は {行|い}けない。{busy}‿なんだ。",
+      "meaning": {
+        "en": "Sorry, I can't today. {busy}.",
+        "ms": "Maaf, hari ini tak boleh. Saya {busy}."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "そう。じゃあ、{day}‿は どう？",
+      "meaning": {
+        "en": "I see. How about {day}, then?",
+        "ms": "Oh. Kalau begitu, {day} macam mana?"
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "{day}‿なら、{行|い}ける。{誘|さそ}って くれて、ありがとう。",
+      "meaning": {
+        "en": "If it's {day}, I can go. Thanks for asking me.",
+        "ms": "Kalau {day}, boleh. Terima kasih sebab ajak."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "うん。リーさん‿も {誘|さそ}おう‿と {思|おも}って いる。{誕生日|たんじょうび}‿に {gift}‿を もらった‿から。",
+      "meaning": {
+        "en": "Yeah. I'm thinking of asking Lee along too, because Lee gave me {gift} for my birthday.",
+        "ms": "Ya. Saya ingat nak ajak Lee juga, sebab Lee beri saya {gift} pada hari jadi saya."
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "いい‿ね。じゃあ、{晩|ばん}ごはん‿は わたし‿が ごちそうする。",
+      "meaning": {
+        "en": "Great. Then dinner is on me.",
+        "ms": "Bagus. Kalau begitu, makan malam saya belanja."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Mei want to see?",
+          "ja": "メイさんは何を見たいですか。",
+          "ms": "Apakah yang Mei mahu tengok?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "busy",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why can't Amin go today?",
+          "ja": "アミンさんはどうして今日行けませんか。",
+          "ms": "Mengapakah Amin tidak boleh pergi hari ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will they go?",
+          "ja": "いつ行きますか。",
+          "ms": "Bilakah mereka akan pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Lee give Mei?",
+          "ja": "リーさんはメイさんに何をあげましたか。",
+          "ms": "Apakah yang diberi oleh Lee kepada Mei?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "{day}‿に {行|い}きます。",
+        "meaning": {
+          "en": "They'll go on {day}.",
+          "ja": "{day}に行きます。",
+          "ms": "Mereka akan pergi pada {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "gift",
+      "q": {
+        "text": "リーさん‿は メイさん‿に {gift}‿を あげました。",
+        "meaning": {
+          "en": "Lee gave Mei {gift}.",
+          "ja": "リーさんはメイさんに{gift}をあげました。",
+          "ms": "Lee memberi Mei {gift}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who else may come?",
+          "ja": "ほかに、だれが来るかもしれませんか。",
+          "ms": "Siapa lagi yang mungkin datang?"
+        }
+      },
+      "options": [
+        {
+          "text": "リーさん",
+          "meaning": {
+            "en": "Lee",
+            "ja": "リーさん",
+            "ms": "Lee"
+          }
+        },
+        {
+          "text": "{木村|きむら}さん",
+          "meaning": {
+            "en": "Kimura-san",
+            "ja": "木村さん",
+            "ms": "Kimura-san"
+          }
+        },
+        {
+          "text": "メイさん‿の {妹|いもうと}",
+          "meaning": {
+            "en": "Mei's younger sister",
+            "ja": "メイさんの妹",
+            "ms": "Adik perempuan Mei"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who pays for dinner?",
+          "ja": "晩ごはんのお金は、だれが払いますか。",
+          "ms": "Siapakah yang membayar makan malam?"
+        }
+      },
+      "options": [
+        {
+          "text": "メイさん",
+          "meaning": {
+            "en": "Mei",
+            "ja": "メイさん",
+            "ms": "Mei"
+          }
+        },
+        {
+          "text": "リーさん",
+          "meaning": {
+            "en": "Lee",
+            "ja": "リーさん",
+            "ms": "Lee"
+          }
+        },
+        {
+          "text": "アミンさん",
+          "meaning": {
+            "en": "Amin",
+            "ja": "アミンさん",
+            "ms": "Amin"
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

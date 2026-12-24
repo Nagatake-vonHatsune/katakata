@@ -1,0 +1,317 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g12",
+ "chapter": 12,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Say what is broken, open, on or off.",
+   "ja": "壊れている、開いている、ついている、などのようすを言う。",
+   "ms": "Menyatakan apa yang rosak, terbuka, terpasang atau tertutup."
+  },
+  {
+   "en": "Ask someone not to do something, in a polite way.",
+   "ja": "しないように、ていねいに頼む。",
+   "ms": "Meminta orang tidak membuat sesuatu dengan sopan."
+  },
+  {
+   "en": "Say what happens when you press, open or turn.",
+   "ja": "押すと、開けると、曲がると、どうなるか言う。",
+   "ms": "Menerangkan apa yang berlaku apabila ditekan, dibuka atau dibelok."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{窓|まど}‿を {開|あ}けます。{窓|まど}‿が {開|あ}きます。",
+   "patterns": [
+    "f02",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{窓|まど}‿は {開|あ}いて います‿か。",
+     "b": "いいえ、{閉|し}まって います。"
+    },
+    {
+     "a": "{電気|でんき}‿が ついて います‿か。",
+     "b": "はい、ついて います。"
+    },
+    {
+     "a": "{暑|あつ}い‿です。{何|なに}‿を します‿か。",
+     "b": "{窓|まど}‿を {開|あ}けます。"
+    }
+   ],
+   "note": {
+    "en": "Use the room itself. Open the window and say «{窓|まど}‿を {開|あ}けます»; step back, point and say «{窓|まど}‿が {開|あ}いて います».",
+    "ja": "教室の窓とドアを使います。開けながら「窓を開けます」、離れて「窓が開いています」と言います。",
+    "ms": "Gunakan bilik darjah. Buka tingkap dan sebut «{窓|まど}‿を {開|あ}けます»; kemudian tunjuk dan sebut «{窓|まど}‿が {開|あ}いて います»."
+   },
+   "watch": {
+    "en": "Malay “buka” and “terbuka” help: を with “buka”, が with “terbuka”. Learners say ‹{窓|まど}が {開|あ}けます›.",
+    "ja": "マレー語の「buka」と「terbuka」が助けになります。‹窓が 開けます›に注意します。",
+    "ms": "“Buka” dan “terbuka” membantu: を untuk “buka”, が untuk “terbuka”. Pelajar berkata ‹{窓|まど}が {開|あ}けます›."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{押|お}さないで ください。",
+   "patterns": [
+    "f01",
+    "f06",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "ここ‿に {車|くるま}‿を {止|と}めて‿も いい‿ですか。",
+     "b": "すみません、{止|と}めないで ください。"
+    },
+    {
+     "a": "パーティー‿の {前|まえ}‿に、{何|なに}‿を して おきます‿か。",
+     "b": "{飲|の}み{物|もの}‿を {買|か}って おきます。"
+    },
+    {
+     "a": "この {店|みせ}、おいしい‿ですか。",
+     "b": "わかりません。{行|い}って みましょう。"
+    }
+   ],
+   "note": {
+    "en": "The ない form is new and needs its own two-minute round: «{押|お}します» «{押|お}さない», «{食|た}べます» «{食|た}べない», «します» «しない».",
+    "ja": "「ない」の形も毎回2分練習します：「押します」→「押さない」。",
+    "ms": "Bentuk ない baharu dan perlu latihan dua minit: «{押|お}します» «{押|お}さない», «{食|た}べます» «{食|た}べない», «します» «しない»."
+   },
+   "watch": {
+    "en": "‹つかあないで› for つかわないで. Verbs in います turn to わ.",
+    "ja": "‹つかあないで›ではなく「使わないで」です。",
+    "ms": "‹つかあないで› sepatutnya つかわないで. Kata kerja dengan います bertukar kepada わ."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{忘|わす}れて しまいました。",
+   "patterns": [
+    "f03",
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "どう しました‿か。",
+     "b": "{鍵|かぎ}‿を {忘|わす}れて しまいました。"
+    },
+    {
+     "a": "この ボタン‿を {押|お}す‿と、どう なります‿か。",
+     "b": "お{湯|ゆ}‿が {出|で}ます。"
+    },
+    {
+     "a": "ケーキ‿は まだ あります‿か。",
+     "b": "いいえ、{全部|ぜんぶ} {食|た}べて しまいました。"
+    }
+   ],
+   "note": {
+    "en": "Say «{鍵|かぎ}‿を {忘|わす}れました» flatly, then «{鍵|かぎ}‿を {忘|わす}れて しまいました» with a face. The class hears the regret at once.",
+    "ja": "「忘れました」と「忘れてしまいました」を、顔も変えて言います。気持ちのちがいがすぐわかります。",
+    "ms": "Sebut «{鍵|かぎ}‿を {忘|わす}れました» tanpa perasaan, kemudian «{鍵|かぎ}‿を {忘|わす}れて しまいました» dengan mimik muka. Kelas terus rasa kesalnya."
+   },
+   "watch": {
+    "en": "と is not for requests: ‹{駅|えき}に {着|つ}くと、{電話|でんわ}して ください› is a slip. たら comes in chapter 14.",
+    "ja": "「と」は頼むときに使いません。「たら」は第14課です。",
+    "ms": "と bukan untuk permintaan. たら dipelajari dalam bab 14."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "{寒|さむ}く なりました。",
+   "patterns": [
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "{仕事|しごと}‿は どう‿ですか。",
+     "b": "{忙|いそが}しく なりました。"
+    },
+    {
+     "a": "{部屋|へや}‿は きれい‿に なりました‿か。",
+     "b": "はい、とても きれい‿に なりました。"
+    },
+    {
+     "a": "{夏|なつ}‿に なる‿と、どう なります‿か。",
+     "b": "{暑|あつ}く なります。"
+    }
+   ],
+   "note": {
+    "en": "Show two pictures, before and after, and let the class make the sentence: «{広|ひろ}く なりました», «{便利|べんり}‿に なりました».",
+    "ja": "前と後の絵を二枚見せて、「広くなりました」「便利になりました」と言います。",
+    "ms": "Tunjuk dua gambar, sebelum dan selepas, dan kelas membina ayat: «{広|ひろ}く なりました», «{便利|べんり}‿に なりました»."
+   },
+   "watch": {
+    "en": "‹{寒|さむ}いに なりました› and ‹きれいく なりました› are the two slips.",
+    "ja": "‹寒いに なりました›と‹きれいく なりました›が多い間違いです。",
+    "ms": "‹{寒|さむ}いに なりました› dan ‹きれいく なりました› ialah dua kesilapan biasa."
+   },
+   "drill": "d"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "つ in つけます, つきます",
+   "lines": [
+    "{電気|でんき}‿を つけます。",
+    "{電気|でんき}‿が つきます。"
+   ],
+   "note": {
+    "en": "Not “chu” and not “su”: the tongue taps behind the teeth, tsu.",
+    "ja": "「ちゅ」でも「す」でもありません。舌を歯の後ろに当てます。",
+    "ms": "Bukan “chu” atau “su”: lidah menyentuh belakang gigi, tsu."
+   }
+  },
+  {
+   "focus": "しまいました",
+   "lines": [
+    "{忘|わす}れて しまいました。",
+    "{壊|こわ}れて しまいました。"
+   ],
+   "note": {
+    "en": "Let the voice fall on しまいました. That fall carries the “oh no”.",
+    "ja": "「しまいました」で声を下げると、残念な気持ちが伝わります。",
+    "ms": "Rendahkan suara pada しまいました. Itulah yang membawa rasa “alamak”."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A tenant calls the building manager.",
+   "ja": "住んでいる人が、管理人に電話します。",
+   "ms": "Penyewa menelefon pengurus bangunan."
+  },
+  "lines": [
+   {
+    "who": "ファラ",
+    "text": "もしもし、{5階|ごかい}‿の ファラ‿です。{洗濯機|せんたくき}‿が {壊|こわ}れて [[しまいました]]。"
+   },
+   {
+    "who": "{管理人|かんりにん}",
+    "text": "そうです‿か。ボタン‿を [[{押|お}す]]‿と、どう なります‿か。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{音|おと}‿が {大|おお}きく [[なって]]、{急|きゅう}に {止|と}まります。"
+   },
+   {
+    "who": "{管理人|かんりにん}",
+    "text": "{危|あぶ}ない‿ですから、もう [[{使|つか}わないで]] ください。{水|みず}‿は {漏|も}れて います‿か。"
+   },
+   {
+    "who": "ファラ",
+    "text": "はい、{床|ゆか}‿に {少|すこ}し {漏|も}れて います。"
+   },
+   {
+    "who": "{管理人|かんりにん}",
+    "text": "わかりました。{修理|しゅうり}‿の {人|ひと}‿に {連絡|れんらく}して [[おきます]]。"
+   },
+   {
+    "who": "ファラ",
+    "text": "ありがとうございます。わたし‿も {床|ゆか}‿を {掃除|そうじ}して おきます。"
+   }
+  ],
+  "change": {
+   "en": "Change it: it is the fridge, and it is ten o'clock at night.",
+   "ja": "条件を変える：冷蔵庫の話で、夜の10時。",
+   "ms": "Ubah: peti sejuk yang rosak, dan sekarang pukul sepuluh malam."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "Two things in your flat are broken. Call the building manager and explain what happens when you use them.",
+   "ja": "あなたの部屋で二つの物が壊れている。管理人に電話して、使うとどうなるか説明する。",
+   "ms": "Dua barang di rumah anda rosak. Telefon pengurus bangunan dan terangkan apa yang berlaku apabila digunakan."
+  },
+  "b": {
+   "en": "You are the building manager. Ask since when, tell the tenant what not to do, and say when you will come.",
+   "ja": "あなたは管理人。いつからか聞き、してはいけないことを言い、いつ行くか伝える。",
+   "ms": "Anda pengurus bangunan. Tanya sejak bila, beritahu apa yang tidak boleh dibuat, dan nyatakan bila anda akan datang."
+  },
+  "after": {
+   "en": "Tell the class what is broken and what the manager will do.",
+   "ja": "何が壊れて、管理人が何をするか、クラスに話す。",
+   "ms": "Beritahu kelas apa yang rosak dan apa yang akan dibuat oleh pengurus."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a note for a friend who will use your room (six sentences).",
+   "ja": "あなたの部屋を使う友だちに、メモを書く（6文）。",
+   "ms": "Tulis nota untuk kawan yang akan menggunakan bilik anda (enam ayat)."
+  },
+  "model": "{鍵|かぎ}‿は テーブル‿の {上|うえ}‿に あります。エアコン‿の {白|しろ}い ボタン‿を {押|お}す‿と、{部屋|へや}‿が {寒|さむ}く なります。テレビ‿は {壊|こわ}れて います。{使|つか}わないで ください。{飲|の}み{物|もの}‿を {冷蔵庫|れいぞうこ}‿に {入|い}れて おきました。{出|で}る {前|まえ}‿に、{窓|まど}‿を {閉|し}めて ください。"
+ },
+ "test": [
+  {
+   "prompt": "{危|あぶ}ない‿です。ボタン‿を ___ ください。",
+   "answer": "{押|お}さないで",
+   "cue": {
+    "en": "Don't press it.",
+    "ja": "押すのはだめです。",
+    "ms": "Jangan tekan."
+   }
+  },
+  {
+   "prompt": "{暑|あつ}い‿ですね。{窓|まど}‿を ___。",
+   "answer": "{開|あ}けましょう",
+   "cue": {
+    "en": "Let's open it.",
+    "ja": "風を入れます。",
+    "ms": "Mari buka."
+   }
+  },
+  {
+   "prompt": "{部屋|へや}‿の {電気|でんき}‿___ ついて います。",
+   "answer": "が"
+  },
+  {
+   "prompt": "{鍵|かぎ}‿を {忘|わす}れて ___。",
+   "answer": "しまいました",
+   "cue": {
+    "en": "Oh no!",
+    "ja": "困りました。",
+    "ms": "Alamak!"
+   }
+  },
+  {
+   "prompt": "この ボタン‿を {押|お}す‿___、お{湯|ゆ}‿が {出|で}ます。",
+   "answer": "と"
+  },
+  {
+   "prompt": "{夜|よる}‿は ___ なります。",
+   "answer": "{寒|さむ}く",
+   "cue": {
+    "en": "You need a jacket.",
+    "ja": "上着がいります。",
+    "ms": "Anda perlu jaket."
+   }
+  },
+  {
+   "prompt": "{掃除|そうじ}して、{部屋|へや}‿が きれい‿___ なりました。",
+   "answer": "に"
+  },
+  {
+   "prompt": "{旅行|りょこう}‿の {前|まえ}‿に、{切符|きっぷ}‿を {買|か}って ___。",
+   "answer": "おきます",
+   "cue": {
+    "en": "For later.",
+    "ja": "前もってします。",
+    "ms": "Untuk nanti."
+   }
+  }
+ ],
+ "culture": {
+  "en": "Rubbish is sorted, and each kind has its own morning. The days are on a sheet by the bins or from the town office.",
+  "ja": "ごみは種類で分けて、決まった日の朝に出します。日は、ごみを出す所の紙などに書いてあります。",
+  "ms": "Sampah diasingkan, dan setiap jenis ada hari paginya sendiri. Harinya tertulis pada kertas berhampiran tempat sampah."
+ }
+}

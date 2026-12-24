@@ -41,7 +41,7 @@ export const squash = (s: string): string => plain(s).replace(PUNCT, '').replace
 // ---------------------------------------------------------------- word order
 
 /** Words that say when, with no particle: they stand before or after the topic. */
-const WHEN = new Set(['今日', '明日', '昨日', '今', '毎日', '毎朝', '毎晩', '毎週', '今週', '来週', '先週', '今月', '来月', '先月', '今年', '来年', '去年', '今朝', '今晩', 'いつも', 'ときどき', 'たいてい', 'よく', 'あした', 'きのう', 'きょう']);
+const WHEN = new Set(['今日', '明日', '昨日', '今', '毎日', '毎朝', '毎晩', '毎週', '今週', '来週', '先週', '今月', '来月', '先月', '今年', '来年', '去年', '今朝', '今晩', '昨夜', 'あさって', '最近', '今度', 'いつも', 'ときどき', 'たいてい', 'よく', 'あした', 'きのう', 'きょう']);
 /** Particles after which a phrase can change places with another. と and の lead on to the next phrase, so they stay with it. */
 const FREE = new Set(['は', 'が', 'を', 'に', 'で', 'へ', 'から', 'まで', 'も']);
 
@@ -50,10 +50,20 @@ function permutations<T>(xs: T[]): T[][] {
   return xs.flatMap((x, i) => permutations([...xs.slice(0, i), ...xs.slice(i + 1)]).map((p) => [x, ...p]));
 }
 
+/** A phrase that ends in a verb («作った», «食べて», «行く») and not in a particle; the adverbs that look like one are left out. */
+const VERBISH = /(?:[るうくぐすつぬぶむたてで]|んだ|ない|ば)$/;
+const NOT_VERB = new Set(['すぐ', 'まっすぐ', 'もうすぐ', 'よく', '早く', '近く', '全然', 'はじめて', '初めて', 'どうして', 'そう', 'どう']);
+const verbish = (p: string): boolean => {
+  const w = plain(p);
+  return !p.includes(CUT) && VERBISH.test(w) && !NOT_VERB.has(w);
+};
+
 /** The orders of one clause that are just as right: the phrases before the last one change places, but a topic (は) never follows a が
- *  or を phrase, and a phrase that belongs to the next («わたしの», «大きい», «この») stays with it. */
+ *  or を phrase, and a phrase that belongs to the next («わたしの», «大きい», «この») stays with it. A smaller clause inside the sentence
+ *  («友だちが 作った ケーキを», «車を 運転する ことが», from chapter 10) keeps its own order and moves as one; only a topic before it is free. */
 function clauseOrders(clause: string): string[] {
-  const groups: Array<{ text: string; end: string }> = [];
+  let groups: Array<{ text: string; end: string }> = [];
+  let inner = -1;
   let held: string[] = [];
   const phrases = clause.split(/\s+/).filter(Boolean);
   phrases.forEach((p, i) => {
@@ -62,10 +72,20 @@ function clauseOrders(clause: string): string[] {
     const last = plain(tiles.at(-1)!);
     const when = held.length === 1 && WHEN.has(plain(p));
     if (i === phrases.length - 1 || when || (tiles.length > 1 && FREE.has(last))) {
+      const first = plain(tiles[0]);
+      const joined = /[てで]$/.test(first) && (last === 'は' || last === 'も') && tiles.length === 2 && first.length > 1; // 入っては, 飲んでも
+      const purpose = last === 'に' && /(?:[いきぎしちにびみりえけげせてねべめれ]|^見)$/.test(first) && /^[行来帰]/.test(plain(phrases[i + 1] ?? '')); // 迎えに 行きます
+      const about = held.slice(0, -1).some((x) => verbish(x) || (groups.at(-1)?.end === 'が' && plain(x).endsWith('い'))); // ポケットが 多い かばんが
+      if (i < phrases.length - 1 && (about || joined || purpose)) inner = groups.length;
       groups.push({ text: held.join(' '), end: when ? 'when' : last });
       held = [];
     }
   });
+  if (inner > 0) {
+    let from = 0;
+    while (from < inner && groups[from].end === 'は') from++;
+    groups = [...groups.slice(0, from), { text: groups.slice(from, inner + 1).map((g) => g.text).join(' '), end: groups[inner].end }, ...groups.slice(inner + 1)];
+  }
   if (groups.length < 3 || groups.length > 6) return [clause];
   const last = groups.pop()!;
   return permutations(groups)
@@ -88,7 +108,7 @@ export function jaBuilt(built: string[], sentence: string): boolean {
 // ---------------------------------------------------------------- the voice
 
 /** Kanji a device voice may read another way: these are spoken from their kana. */
-const SAY_KANA = new Set(['何', '人', '四', '七', '九', '私', '明日', '家', '後', '一日', '日本', '方', '一人', '二人', '月', '年', '日', '回', '何月', '何日']);
+const SAY_KANA = new Set(['何', '人', '四', '七', '九', '私', '明日', '家', '後', '一日', '日本', '方', '一人', '二人', '月', '年', '日', '回', '何月', '何日', '開', '空', '降', '止', '外', '昨夜']);
 /** The days of the month as figures (5日 いつか) are spoken from their kana too. */
 const DAY = /^\d+日$/;
 export const jaSpeech = (s: string): string =>

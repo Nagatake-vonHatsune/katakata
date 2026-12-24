@@ -1,0 +1,306 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 18,
+  "part": 2,
+  "title": {
+    "text": "{昼休|ひるやす}み‿の うわさ",
+    "meaning": {
+      "en": "A lunchtime rumour",
+      "ms": "Khabar angin waktu rehat"
+    }
+  },
+  "setting": {
+    "en": "Two colleagues talk over lunch.",
+    "ja": "昼休みに、同僚二人が話しています。",
+    "ms": "Dua rakan sekerja berbual waktu makan tengah hari."
+  },
+  "patterns": [
+    "ja-c18-f01",
+    "ja-c18-f02",
+    "ja-c18-f03",
+    "ja-c18-f05",
+    "ja-c18-f06",
+    "ja-c18-f07",
+    "ja-c18-f08"
+  ],
+  "pools": {
+    "who": [
+      {
+        "text": "{佐藤|さとう}さん",
+        "meaning": {
+          "en": "Sato-san",
+          "ja": "佐藤さん",
+          "ms": "Sato-san"
+        }
+      },
+      {
+        "text": "{田中|たなか}さん",
+        "meaning": {
+          "en": "Tanaka-san",
+          "ja": "田中さん",
+          "ms": "Tanaka-san"
+        }
+      },
+      {
+        "text": "{山田|やまだ}さん",
+        "meaning": {
+          "en": "Yamada-san",
+          "ja": "山田さん",
+          "ms": "Yamada-san"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "{外国|がいこく}‿へ {留学|りゅうがく}する",
+        "meaning": {
+          "en": "study abroad",
+          "ja": "外国へ留学する",
+          "ms": "belajar di luar negara"
+        }
+      },
+      {
+        "text": "{国|くに}‿へ {帰|かえ}る",
+        "meaning": {
+          "en": "go back to their own country",
+          "ja": "国へ帰る",
+          "ms": "balik ke negara sendiri"
+        }
+      },
+      {
+        "text": "{新|あたら}しい {店|みせ}‿を {始|はじ}める",
+        "meaning": {
+          "en": "start a new shop",
+          "ja": "新しい店を始める",
+          "ms": "membuka kedai baharu"
+        }
+      }
+    ],
+    "from": [
+      {
+        "text": "{受付|うけつけ}‿の {人|ひと}",
+        "meaning": {
+          "en": "the receptionist",
+          "ja": "受付の人",
+          "ms": "penyambut tetamu"
+        }
+      },
+      {
+        "text": "{部長|ぶちょう}",
+        "meaning": {
+          "en": "the department manager",
+          "ja": "部長",
+          "ms": "ketua jabatan"
+        }
+      },
+      {
+        "text": "お{客|きゃく}さん",
+        "meaning": {
+          "en": "a client",
+          "ja": "お客さん",
+          "ms": "seorang pelanggan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "メイ",
+      "text": "アミンさん、{聞|き}きました‿か。{who}‿が {会社|かいしゃ}‿を やめるそうです‿よ。",
+      "meaning": {
+        "en": "Amin-san, have you heard? They say {who} is leaving the company.",
+        "ms": "Amin-san, awak dah dengar? Katanya {who} akan berhenti kerja."
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "へえ、{本当|ほんとう}‿ですか。どうして やめる‿んですか。",
+      "meaning": {
+        "en": "Oh, really? Why?",
+        "ms": "Oh, ya? Kenapa?"
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "{why} ために やめる‿と、{from}‿が {言|い}って いました。",
+      "meaning": {
+        "en": "{from} said it's to {why}.",
+        "ms": "{from} kata, untuk {why}."
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "でも、{who}‿は {昨日|きのう}、{来年|らいねん}‿も ここ‿で {頑張|がんば}る‿と {言|い}って いました‿よ。",
+      "meaning": {
+        "en": "But yesterday {who} said they'd be working hard here next year too.",
+        "ms": "Tetapi semalam {who} kata tahun depan pun akan terus bekerja di sini."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "そうなんですか。じゃあ、{本当|ほんとう}‿か どうか わかりません‿ね。",
+      "meaning": {
+        "en": "Is that so? Then we don't know whether it's true.",
+        "ms": "Oh, begitu? Kalau begitu, kita tidak tahu sama ada ia betul."
+      }
+    },
+    {
+      "who": "アミン",
+      "text": "はい。{who}‿に {聞|き}けば、すぐ わかります‿よ。",
+      "meaning": {
+        "en": "Right. If you ask {who}, you'll know at once.",
+        "ms": "Ya. Kalau tanya {who}, terus tahu."
+      }
+    },
+    {
+      "who": "メイ",
+      "text": "そうです‿ね。うわさ‿を {信|しん}じる {前|まえ}‿に、{聞|き}く こと‿に します。",
+      "meaning": {
+        "en": "True. I'll make it a rule to ask before I believe a rumour.",
+        "ms": "Betul. Saya akan bertanya dahulu sebelum percaya khabar angin."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is the rumour about?",
+          "ja": "だれのうわさですか。",
+          "ms": "Khabar angin itu tentang siapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What reason did Mei hear?",
+          "ja": "メイさんは、どんな理由を聞きましたか。",
+          "ms": "Apakah sebab yang didengar oleh Mei?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "from",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who told Mei the reason?",
+          "ja": "メイさんは、だれから理由を聞きましたか。",
+          "ms": "Siapakah yang memberitahu Mei sebabnya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "who",
+      "q": {
+        "text": "{who}‿が {会社|かいしゃ}‿を やめるという うわさ‿です。",
+        "meaning": {
+          "en": "The rumour is that {who} is leaving.",
+          "ja": "{who}が会社をやめるといううわさです。",
+          "ms": "Khabar anginnya {who} akan berhenti kerja."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "from",
+      "q": {
+        "text": "{from}‿が {理由|りゆう}‿を {言|い}って いました。",
+        "meaning": {
+          "en": "It was {from} who gave the reason.",
+          "ja": "{from}が理由を言っていました。",
+          "ms": "{from} yang memberitahu sebabnya."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is the rumour true?",
+          "ja": "うわさは本当ですか。",
+          "ms": "Adakah khabar angin itu betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "はい、{本当|ほんとう}‿です。",
+          "meaning": {
+            "en": "Yes, it's true.",
+            "ja": "はい、本当です。",
+            "ms": "Ya, betul."
+          }
+        },
+        {
+          "text": "まだ わかりません。",
+          "meaning": {
+            "en": "They don't know yet.",
+            "ja": "まだわかりません。",
+            "ms": "Belum tahu lagi."
+          }
+        },
+        {
+          "text": "いいえ、{部長|ぶちょう}‿の {話|はなし}‿です。",
+          "meaning": {
+            "en": "No, it's about the manager.",
+            "ja": "いいえ、部長の話です。",
+            "ms": "Tidak, ia tentang ketua jabatan."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will Mei do from now on?",
+          "ja": "メイさんは、これからどうしますか。",
+          "ms": "Apakah yang akan dibuat oleh Mei selepas ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "うわさ‿を みんな‿に {伝|つた}えます。",
+          "meaning": {
+            "en": "Pass the rumour on to everyone.",
+            "ja": "うわさをみんなに伝えます。",
+            "ms": "Menyampaikan khabar angin itu kepada semua."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿を やめます。",
+          "meaning": {
+            "en": "Leave the company.",
+            "ja": "会社をやめます。",
+            "ms": "Berhenti kerja."
+          }
+        },
+        {
+          "text": "{信|しん}じる {前|まえ}‿に {聞|き}きます。",
+          "meaning": {
+            "en": "Ask before believing it.",
+            "ja": "信じる前に聞きます。",
+            "ms": "Bertanya sebelum percaya."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

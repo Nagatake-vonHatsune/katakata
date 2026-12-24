@@ -1,0 +1,1192 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c17",
+  "chapter": 17,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "いっしょに {行|い}けます‿か",
+    "ja": "さそう・受ける・断る",
+    "ms": "Ajakan, terima dan tolak"
+  },
+  "can": {
+    "en": "Invite people, accept, say no kindly, say what you can manage, talk about favours people do for each other, and switch between polite and casual speech.",
+    "ja": "さそったり、受けたり、やさしく断ったりし、できることや、してもらったことを話し、ていねいな言い方と友だちの言い方を使い分けることができます。",
+    "ms": "Mengajak, menerima, menolak dengan baik, menyatakan apa yang boleh dibuat, bercerita tentang pertolongan, serta bertukar antara gaya sopan dan santai."
+  },
+  "cards": [
+    {
+      "id": "ja-c17-001",
+      "text": "{誘|さそ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "invite, ask along",
+        "ja": "いっしょにしましょう、と言うこと",
+        "ms": "ajak"
+      }
+    },
+    {
+      "id": "ja-c17-002",
+      "text": "{断|ことわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn down, say no",
+        "ja": "「できません」「行きません」と答えること",
+        "ms": "menolak"
+      }
+    },
+    {
+      "id": "ja-c17-003",
+      "text": "くれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "give (to me)",
+        "ja": "ほかの人が、わたしに物を渡すこと",
+        "ms": "beri (kepada saya)"
+      },
+      "note": {
+        "en": "Only towards me or my family. The giver takes が. After the て form it is a favour to me: {手伝|てつだ}って くれました.",
+        "ja": "わたしや家族に向かって来るときだけ使います。",
+        "ms": "Hanya kepada saya atau keluarga saya. Selepas bentuk て ia satu pertolongan: {手伝|てつだ}って くれました."
+      }
+    },
+    {
+      "id": "ja-c17-004",
+      "text": "{喜|よろこ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be pleased",
+        "ja": "うれしい気持ちになること",
+        "ms": "gembira, suka hati"
+      },
+      "note": {
+        "en": "Of other people. For yourself say うれしいです.",
+        "ja": "ほかの人のことに使います。自分は「うれしいです」です。",
+        "ms": "Untuk orang lain. Untuk diri sendiri: うれしいです."
+      }
+    },
+    {
+      "id": "ja-c17-005",
+      "text": "{踊|おど}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "dance",
+        "ja": "音楽に合わせて、体を動かすこと",
+        "ms": "menari"
+      }
+    },
+    {
+      "id": "ja-c17-006",
+      "text": "{運|はこ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "carry",
+        "ja": "物を、ほかの所へ持って行くこと",
+        "ms": "angkut, bawa"
+      }
+    },
+    {
+      "id": "ja-c17-007",
+      "text": "{並|なら}べます",
+      "pos": "verb",
+      "meaning": {
+        "en": "line up, set out",
+        "ja": "物を、きれいに順番に置くこと",
+        "ms": "susun"
+      }
+    },
+    {
+      "id": "ja-c17-008",
+      "text": "{飾|かざ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "decorate",
+        "ja": "花などで、きれいに見せること",
+        "ms": "hias"
+      }
+    },
+    {
+      "id": "ja-c17-009",
+      "text": "{似合|にあ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "suit (clothes)",
+        "ja": "服などが、その人によく合うこと",
+        "ms": "sesuai, padan"
+      },
+      "note": {
+        "en": "The clothes take が: その {服|ふく}が {似合|にあ}います.",
+        "ja": "服に「が」を付けます。",
+        "ms": "Pakaian diikuti が: その {服|ふく}が {似合|にあ}います."
+      }
+    },
+    {
+      "id": "ja-c17-010",
+      "text": "{着替|きが}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "change (clothes)",
+        "ja": "着ている服を、ほかの服に変えること",
+        "ms": "menukar pakaian"
+      }
+    },
+    {
+      "id": "ja-c17-011",
+      "text": "{決|き}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be decided",
+        "ja": "相談して、一つになること",
+        "ms": "diputuskan"
+      },
+      "note": {
+        "en": "It is decided, with が. A person decides: {決|き}めます.",
+        "ja": "人が「決めます」、日や場所が「決まります」です。",
+        "ms": "Diputuskan: が {決|き}まります. Orang memutuskan: {決|き}めます."
+      }
+    },
+    {
+      "id": "ja-c17-012",
+      "text": "{空|あ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be free, be vacant",
+        "ja": "席や時間を、だれも使っていないこと",
+        "ms": "kosong, lapang"
+      },
+      "note": {
+        "en": "{席|せき}が {空|あ}いて います: the seat is free.",
+        "ja": "「席が空いています」と使います。",
+        "ms": "{席|せき}が {空|あ}いて います: tempat duduk itu kosong."
+      }
+    },
+    {
+      "id": "ja-c17-013",
+      "text": "{包|つつ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "wrap",
+        "ja": "紙などで、物を全部かくすこと",
+        "ms": "bungkus"
+      }
+    },
+    {
+      "id": "ja-c17-014",
+      "text": "{受|う}け{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "receive, accept",
+        "ja": "渡された物を、手に取ること",
+        "ms": "menerima"
+      }
+    },
+    {
+      "id": "ja-c17-015",
+      "text": "ごちそうします",
+      "pos": "verb",
+      "meaning": {
+        "en": "treat (someone to a meal)",
+        "ja": "人の食事のお金を払うこと",
+        "ms": "belanja makan"
+      }
+    },
+    {
+      "id": "ja-c17-016",
+      "text": "{遠慮|えんりょ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "hold back, politely decline",
+        "ja": "相手のことを考えて、しないこと",
+        "ms": "segan, menolak dengan sopan"
+      },
+      "note": {
+        "en": "{遠慮|えんりょ}しないで ください: please feel free.",
+        "ja": "「遠慮しないでください」とよく言います。",
+        "ms": "{遠慮|えんりょ}しないで ください: jangan segan."
+      }
+    },
+    {
+      "id": "ja-c17-017",
+      "text": "{招待|しょうたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "invitation",
+        "ja": "パーティーなどに、来てくださいと言うこと",
+        "ms": "jemputan"
+      },
+      "note": {
+        "en": "Add します: {結婚式|けっこんしき}に {招待|しょうたい}します.",
+        "ja": "「結婚式に招待します」と使います。",
+        "ms": "Tambah します: {結婚式|けっこんしき}に {招待|しょうたい}します."
+      }
+    },
+    {
+      "id": "ja-c17-018",
+      "text": "{結婚式|けっこんしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wedding",
+        "ja": "結婚する日の、大切な会",
+        "ms": "majlis perkahwinan"
+      }
+    },
+    {
+      "id": "ja-c17-019",
+      "text": "お{祝|いわ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "congratulations, a gift for the occasion",
+        "ja": "うれしいことがあった人にあげる物や気持ち",
+        "ms": "ucapan tahniah, hadiah perayaan"
+      }
+    },
+    {
+      "id": "ja-c17-020",
+      "text": "{花束|はなたば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bouquet",
+        "ja": "花をたくさん集めて、一つにした物",
+        "ms": "jambangan bunga"
+      }
+    },
+    {
+      "id": "ja-c17-021",
+      "text": "{忘年会|ぼうねんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "year-end party",
+        "ja": "12月に、会社の人や友だちとする会",
+        "ms": "jamuan akhir tahun"
+      }
+    },
+    {
+      "id": "ja-c17-022",
+      "text": "{歓迎会|かんげいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "welcome party",
+        "ja": "新しく来た人のためにする会",
+        "ms": "majlis alu-aluan"
+      }
+    },
+    {
+      "id": "ja-c17-023",
+      "text": "{都合|つごう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "convenience (whether a time suits you)",
+        "ja": "その日や時間が、大丈夫かどうか",
+        "ms": "kelapangan, kesesuaian masa"
+      },
+      "note": {
+        "en": "{都合|つごう}が いいです, {都合|つごう}が {悪|わる}いです: the time suits me, does not suit me.",
+        "ja": "「都合がいい」「都合が悪い」と使います。",
+        "ms": "{都合|つごう}が いいです: masa itu sesuai. {都合|つごう}が {悪|わる}いです: tidak sesuai."
+      }
+    },
+    {
+      "id": "ja-c17-024",
+      "text": "{気持|きも}ち",
+      "pos": "noun",
+      "meaning": {
+        "en": "feeling",
+        "ja": "うれしい、悲しいなど、心のようす",
+        "ms": "perasaan"
+      }
+    },
+    {
+      "id": "ja-c17-025",
+      "text": "{返事|へんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reply",
+        "ja": "聞かれたことや手紙に答えること",
+        "ms": "jawapan, balasan"
+      }
+    },
+    {
+      "id": "ja-c17-026",
+      "text": "{会場|かいじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "venue",
+        "ja": "会やパーティーをする場所",
+        "ms": "tempat majlis"
+      }
+    },
+    {
+      "id": "ja-c17-027",
+      "text": "スーツ",
+      "pos": "noun",
+      "meaning": {
+        "en": "suit",
+        "ja": "仕事や結婚式で着る、上と下が同じ服",
+        "ms": "sut"
+      }
+    },
+    {
+      "id": "ja-c17-028",
+      "text": "{封筒|ふうとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "envelope",
+        "ja": "手紙やお金を入れる、紙の袋",
+        "ms": "sampul surat"
+      }
+    },
+    {
+      "id": "ja-c17-029",
+      "text": "{夫|おっと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) husband",
+        "ja": "結婚している男の人",
+        "ms": "suami (saya)"
+      },
+      "note": {
+        "en": "Someone else's is ご{主人|しゅじん}.",
+        "ja": "ほかの人の夫は「ご主人」です。",
+        "ms": "Suami orang lain: ご{主人|しゅじん}."
+      },
+      "near": [
+        "{妻|つま}"
+      ]
+    },
+    {
+      "id": "ja-c17-030",
+      "text": "{妻|つま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) wife",
+        "ja": "結婚している女の人",
+        "ms": "isteri (saya)"
+      },
+      "note": {
+        "en": "Someone else's is {奥|おく}さん.",
+        "ja": "ほかの人の妻は「奥さん」です。",
+        "ms": "Isteri orang lain: {奥|おく}さん."
+      },
+      "near": [
+        "{夫|おっと}"
+      ]
+    },
+    {
+      "id": "ja-c17-031",
+      "text": "{赤|あか}ちゃん",
+      "pos": "noun",
+      "meaning": {
+        "en": "baby",
+        "ja": "生まれたばかりの子ども",
+        "ms": "bayi"
+      }
+    },
+    {
+      "id": "ja-c17-032",
+      "text": "お{酒|さけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "alcohol",
+        "ja": "ビールやワインなど",
+        "ms": "minuman keras"
+      },
+      "note": {
+        "en": "If you don't drink, お{酒|さけ}は {飲|の}めません is enough. Nobody needs a reason.",
+        "ja": "飲まない人は「お酒は飲めません」と言えば大丈夫です。",
+        "ms": "Jika tidak minum, sebut お{酒|さけ}は {飲|の}めません sahaja."
+      }
+    },
+    {
+      "id": "ja-c17-033",
+      "text": "{乾杯|かんぱい}",
+      "pos": "interjection",
+      "meaning": {
+        "en": "Cheers!",
+        "ja": "飲む前に、みんなで言うことば",
+        "ms": "Minum untuk meraikan!"
+      }
+    },
+    {
+      "id": "ja-c17-034",
+      "text": "ありがとう",
+      "pos": "phrase",
+      "meaning": {
+        "en": "thanks (to friends)",
+        "ja": "友だちに言う「ありがとうございます」",
+        "ms": "terima kasih (kepada kawan)"
+      },
+      "note": {
+        "en": "To family and friends. At work, ありがとうございます.",
+        "ja": "会社では「ありがとうございます」です。",
+        "ms": "Untuk keluarga dan kawan. Di pejabat, ありがとうございます."
+      }
+    },
+    {
+      "id": "ja-c17-035",
+      "text": "んだ",
+      "pos": "copula",
+      "meaning": {
+        "en": "you see, it's that … (to friends)",
+        "ja": "友だちに言う「んです」",
+        "ms": "sebenarnya, sebab … (kepada kawan)"
+      },
+      "note": {
+        "en": "The friends' form of んです. After a noun, なんだ: {仕事|しごと}なんだ.",
+        "ja": "「んです」の友だちの言い方です。名詞の後は「なんだ」です。",
+        "ms": "Bentuk santai んです. Selepas kata nama, なんだ: {仕事|しごと}なんだ."
+      },
+      "forms": [
+        "なんだ"
+      ]
+    },
+    {
+      "id": "ja-c17-036",
+      "text": "おめでとうございます",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Congratulations.",
+        "ja": "いいことがあった人に言うことば",
+        "ms": "Tahniah."
+      }
+    },
+    {
+      "id": "ja-c17-037",
+      "text": "うん",
+      "pos": "interjection",
+      "meaning": {
+        "en": "yeah (to friends)",
+        "ja": "友だちに言う「はい」",
+        "ms": "ya (kepada kawan)"
+      },
+      "note": {
+        "en": "To family and friends. At work, はい.",
+        "ja": "家族や友だちに使います。会社では「はい」です。",
+        "ms": "Untuk keluarga dan kawan. Di pejabat, はい."
+      },
+      "near": [
+        "ううん"
+      ]
+    },
+    {
+      "id": "ja-c17-038",
+      "text": "ううん",
+      "pos": "interjection",
+      "meaning": {
+        "en": "nope, no (to friends)",
+        "ja": "友だちに言う「いいえ」",
+        "ms": "tak (kepada kawan)"
+      },
+      "near": [
+        "うん"
+      ]
+    },
+    {
+      "id": "ja-c17-039",
+      "text": "なら",
+      "pos": "particle",
+      "meaning": {
+        "en": "if it's (…), in that case",
+        "ja": "相手の話や条件を聞いて、答えるとき",
+        "ms": "kalau (yang itu)"
+      },
+      "note": {
+        "en": "It picks up what was just said: {土曜日|どようび}なら、{行|い}けます.",
+        "ja": "相手の話を受けて答えます：土曜日なら、行けます。",
+        "ms": "Menyambung apa yang baru disebut: {土曜日|どようび}なら、{行|い}けます."
+      }
+    },
+    {
+      "id": "ja-c17-040",
+      "text": "なんで",
+      "pos": "question word",
+      "meaning": {
+        "en": "why (to friends)",
+        "ja": "友だちに聞く「どうして」",
+        "ms": "kenapa (kepada kawan)"
+      }
+    },
+    {
+      "id": "ja-c17-041",
+      "text": "{特別|とくべつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "special",
+        "ja": "ほかとちがって、大切なようす",
+        "ms": "istimewa, khas"
+      }
+    },
+    {
+      "id": "ja-c17-042",
+      "text": "{丁寧|ていねい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "polite, careful",
+        "ja": "相手を大切にして、気をつけるようす",
+        "ms": "sopan, teliti"
+      }
+    },
+    {
+      "id": "ja-c17-043",
+      "text": "{失礼|しつれい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "rude",
+        "ja": "相手の気持ちを考えないようす",
+        "ms": "biadab, kurang sopan"
+      }
+    },
+    {
+      "id": "ja-c17-044",
+      "text": "ぴったり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "perfectly, a perfect fit",
+        "ja": "大きさや時間が、ちょうど合うようす",
+        "ms": "betul-betul padan"
+      }
+    },
+    {
+      "id": "ja-c17-045",
+      "text": "{代|か}わりに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "instead, in someone's place",
+        "ja": "その人や物ではなくて、ほかの人や物で",
+        "ms": "sebagai ganti"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c17-f01",
+      "pattern": "___られます。/ ___えます。",
+      "sentences": [
+        {
+          "text": "{土曜日|どようび}‿の {結婚式|けっこんしき}‿に {来|こ}られます‿か。",
+          "meaning": {
+            "en": "Can you come to the wedding on Saturday?",
+            "ja": "大切な会に来てほしいです",
+            "ms": "Boleh awak datang ke majlis perkahwinan pada hari Sabtu?"
+          }
+        },
+        {
+          "text": "すみません、その {日|にち}‿は {行|い}けません。",
+          "meaning": {
+            "en": "I'm sorry, I can't make it that day.",
+            "ja": "仕事があるので、断ります",
+            "ms": "Maaf, saya tidak dapat pergi pada hari itu."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿で お{祝|いわ}い‿が {言|い}えます‿か。",
+          "meaning": {
+            "en": "Can you say congratulations in Japanese?",
+            "ja": "結婚する同僚のために、ことばを習いたいです",
+            "ms": "Boleh awak mengucapkan tahniah dalam bahasa Jepun?"
+          }
+        },
+        {
+          "text": "{辛|から}い {物|もの}‿が {食|た}べられません。",
+          "meaning": {
+            "en": "I can't eat spicy food.",
+            "ja": "レストランを決める前に言います",
+            "ms": "Saya tidak boleh makan makanan pedas."
+          }
+        },
+        {
+          "text": "ここ‿から {海|うみ}‿が {見|み}られます。",
+          "meaning": {
+            "en": "You can see the sea from here.",
+            "ja": "会場の窓の近くで言います",
+            "ms": "Laut boleh dilihat dari sini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f02",
+      "pattern": "___(よ)うと {思|おも}って います。",
+      "sentences": [
+        {
+          "text": "お{祝|いわ}い‿に {花束|はなたば}‿を あげよう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "I'm thinking of giving them a bouquet.",
+            "ja": "友だちの結婚の話です",
+            "ms": "Saya bercadang untuk memberi jambangan bunga sebagai hadiah."
+          }
+        },
+        {
+          "text": "{来月|らいげつ} {歓迎会|かんげいかい}‿を しよう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "We're thinking of having a welcome party next month.",
+            "ja": "新しい人が会社に来ます",
+            "ms": "Kami bercadang mengadakan majlis alu-aluan bulan depan."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿を {誘|さそ}おう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "I'm thinking of inviting a friend along.",
+            "ja": "一人では行きたくないです",
+            "ms": "Saya bercadang untuk mengajak kawan."
+          }
+        },
+        {
+          "text": "{新|あたら}しい スーツ‿を {買|か}おう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "I'm thinking of buying a new suit.",
+            "ja": "結婚式で着る服がありません",
+            "ms": "Saya bercadang membeli sut baharu."
+          }
+        },
+        {
+          "text": "{今年|ことし}‿は {国|くに}‿へ {帰|かえ}ろう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "I'm thinking of going home to my country this year.",
+            "ja": "長い休みの計画です",
+            "ms": "Tahun ini saya bercadang balik ke negara saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f03",
+      "pattern": "___て くれました。/ ___て もらいました。",
+      "sentences": [
+        {
+          "text": "{友|とも}だち‿が {荷物|にもつ}‿を {運|はこ}んで くれました。",
+          "meaning": {
+            "en": "A friend carried my bags for me.",
+            "ja": "引っ越しの日、助かりました",
+            "ms": "Kawan saya tolong mengangkut barang saya."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿に {日本|にほん}{語|ご}‿を {教|おし}えて もらいました。",
+          "meaning": {
+            "en": "I got Kimura-san to teach me some Japanese.",
+            "ja": "同僚のおかげで、少し話せます",
+            "ms": "Saya belajar bahasa Jepun daripada Kimura-san."
+          }
+        },
+        {
+          "text": "{母|はは}‿が ケーキ‿を {作|つく}って くれました。",
+          "meaning": {
+            "en": "My mother made me a cake.",
+            "ja": "誕生日のうれしかったことです",
+            "ms": "Emak membuat kek untuk saya."
+          }
+        },
+        {
+          "text": "{店|みせ}‿の {人|ひと}‿に プレゼント‿を {包|つつ}んで もらいました。",
+          "meaning": {
+            "en": "I had the present wrapped at the shop.",
+            "ja": "きれいな紙できれいになりました",
+            "ms": "Saya minta pekerja kedai membungkus hadiah itu."
+          }
+        },
+        {
+          "text": "{妹|いもうと}‿に {傘|かさ}‿を {貸|か}して あげました。",
+          "meaning": {
+            "en": "I lent my younger sister an umbrella.",
+            "ja": "雨の日に、家族のためにしたことです",
+            "ms": "Saya meminjamkan payung kepada adik perempuan saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f04",
+      "pattern": "___なら、___。",
+      "sentences": [
+        {
+          "text": "{土曜日|どようび}‿なら、{行|い}けます。",
+          "meaning": {
+            "en": "If it's Saturday, I can go.",
+            "ja": "日曜日は都合が悪いです",
+            "ms": "Kalau hari Sabtu, saya boleh pergi."
+          }
+        },
+        {
+          "text": "お{茶|ちゃ}‿なら、{飲|の}めます。",
+          "meaning": {
+            "en": "If it's tea, I can drink that.",
+            "ja": "お酒は飲めない人が言います",
+            "ms": "Kalau teh, saya boleh minum."
+          }
+        },
+        {
+          "text": "{結婚式|けっこんしき}‿の お{祝|いわ}い‿なら、{花|はな}‿が いい‿ですよ。",
+          "meaning": {
+            "en": "If it's for a wedding, flowers are good.",
+            "ja": "何をあげたらいいか聞かれました",
+            "ms": "Kalau untuk perkahwinan, bunga sesuai."
+          }
+        },
+        {
+          "text": "{京都|きょうと}‿へ {行|い}く‿なら、{秋|あき}‿が いちばん いい‿です。",
+          "meaning": {
+            "en": "If you're going to Kyoto, autumn is best.",
+            "ja": "旅行の計画を聞いて、すすめます",
+            "ms": "Kalau hendak ke Kyoto, musim luruh paling baik."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿が {来|く}る‿なら、わたし‿も {行|い}きます。",
+          "meaning": {
+            "en": "If Tanaka-san is coming, I'll go too.",
+            "ja": "友だちがいっしょだと安心です",
+            "ms": "Kalau Tanaka-san datang, saya pun pergi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f05",
+      "pattern": "___て くれて、ありがとうございます。",
+      "sentences": [
+        {
+          "text": "{誘|さそ}って くれて、ありがとうございます。",
+          "meaning": {
+            "en": "Thank you for inviting me.",
+            "ja": "行けなくても、まずお礼を言います",
+            "ms": "Terima kasih kerana mengajak saya."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {来|き}て くれて、ありがとう。",
+          "meaning": {
+            "en": "Thanks for coming today.",
+            "ja": "パーティーで、友だちに言います",
+            "ms": "Terima kasih kerana datang hari ini."
+          }
+        },
+        {
+          "text": "{手伝|てつだ}って くれて、{助|たす}かりました。",
+          "meaning": {
+            "en": "It was a big help that you gave me a hand.",
+            "ja": "準備が終わって、同僚に言います",
+            "ms": "Pertolongan awak sangat membantu."
+          }
+        },
+        {
+          "text": "{招待|しょうたい}して くれて、うれしい‿です。",
+          "meaning": {
+            "en": "I'm happy that you invited me.",
+            "ja": "大切な会に呼ばれました",
+            "ms": "Saya gembira kerana dijemput."
+          }
+        },
+        {
+          "text": "{遅|おく}れて、すみません。",
+          "meaning": {
+            "en": "I'm sorry I'm late.",
+            "ja": "約束の時間を10分過ぎました",
+            "ms": "Maaf kerana lewat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f06",
+      "pattern": "___は ちょっと… / {都合|つごう}が {悪|わる}いんです。",
+      "sentences": [
+        {
+          "text": "すみません、{金曜日|きんようび}‿は ちょっと…",
+          "meaning": {
+            "en": "I'm sorry, Friday is a bit…",
+            "ja": "理由を言わないで、やさしく断ります",
+            "ms": "Maaf, hari Jumaat agak susah…"
+          }
+        },
+        {
+          "text": "{行|い}きたい‿んですが、その {日|にち}‿は {都合|つごう}‿が {悪|わる}い‿んです。",
+          "meaning": {
+            "en": "I'd like to go, but that day doesn't suit me.",
+            "ja": "気持ちを言ってから断ります",
+            "ms": "Saya mahu pergi, tetapi hari itu tidak sesuai."
+          }
+        },
+        {
+          "text": "また {今度|こんど} {誘|さそ}って ください。",
+          "meaning": {
+            "en": "Please ask me again another time.",
+            "ja": "断った後で、続けて言います",
+            "ms": "Tolong ajak saya lagi lain kali."
+          }
+        },
+        {
+          "text": "{代|か}わりに、{来週|らいしゅう}‿は どう‿ですか。",
+          "meaning": {
+            "en": "How about next week instead?",
+            "ja": "今週は行けないので、別の日を出します",
+            "ms": "Bagaimana kalau minggu depan sebagai ganti?"
+          }
+        },
+        {
+          "text": "お{酒|さけ}‿は {遠慮|えんりょ}します。",
+          "meaning": {
+            "en": "I'll pass on the alcohol, thank you.",
+            "ja": "飲み物をすすめられて、ていねいに断ります",
+            "ms": "Saya tidak minum minuman keras, terima kasih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f07",
+      "pattern": "{行|い}く？ うん、{行|い}く。",
+      "sentences": [
+        {
+          "text": "{明日|あした}、ひま？ うん、ひま‿だよ。",
+          "meaning": {
+            "en": "Free tomorrow? Yeah, I'm free.",
+            "ja": "友だちのメッセージです",
+            "ms": "Esok lapang? Ya, lapang."
+          }
+        },
+        {
+          "text": "{映画|えいが}、{見|み}‿に {行|い}かない？ いい‿ね、{行|い}こう。",
+          "meaning": {
+            "en": "Want to go and see a film? Sounds good, let's go.",
+            "ja": "仲がいい二人が、週末のことを話します",
+            "ms": "Nak pergi tengok wayang? Bagus, jom."
+          }
+        },
+        {
+          "text": "もう {食|た}べた？ ううん、まだ。",
+          "meaning": {
+            "en": "Have you eaten? No, not yet.",
+            "ja": "昼に、家族に聞きます",
+            "ms": "Dah makan? Belum."
+          }
+        },
+        {
+          "text": "なんで {来|こ}なかった‿の？ {頭|あたま}‿が {痛|いた}かった‿んだ。",
+          "meaning": {
+            "en": "Why didn't you come? I had a headache.",
+            "ja": "昨日の会にいなかった友だちに聞きます",
+            "ms": "Kenapa tak datang? Sakit kepala."
+          }
+        },
+        {
+          "text": "これ、あげる。ありがとう。うれしい。",
+          "meaning": {
+            "en": "Here, this is for you. Thanks, I'm so happy.",
+            "ja": "友だちに小さいプレゼントを渡します",
+            "ms": "Nah, untuk awak. Terima kasih. Gembiranya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c17-f08",
+      "pattern": "{何|なに}を ___たら いいですか。",
+      "sentences": [
+        {
+          "text": "{結婚式|けっこんしき}‿に {何|なに}‿を {着|き}て {行|い}ったら いい‿ですか。",
+          "meaning": {
+            "en": "What should I wear to the wedding?",
+            "ja": "服のことを、日本の友だちに聞きます",
+            "ms": "Apa yang patut saya pakai ke majlis perkahwinan?"
+          }
+        },
+        {
+          "text": "お{祝|いわ}い‿は いくら {包|つつ}んだら いい‿ですか。",
+          "meaning": {
+            "en": "How much should I put in the envelope?",
+            "ja": "封筒に入れるお金の話です",
+            "ms": "Berapa banyak wang yang patut saya beri?"
+          }
+        },
+        {
+          "text": "いつ‿までに {返事|へんじ}‿を したら いい‿ですか。",
+          "meaning": {
+            "en": "When should I reply by?",
+            "ja": "招待の紙をもらって聞きます",
+            "ms": "Bila perlu saya jawab?"
+          }
+        },
+        {
+          "text": "だれ‿に {相談|そうだん}したら いい‿ですか。",
+          "meaning": {
+            "en": "Who should I ask about it?",
+            "ja": "会場の決め方がわかりません",
+            "ms": "Kepada siapa patut saya bertanya?"
+          }
+        },
+        {
+          "text": "{何時|なんじ}‿に {会場|かいじょう}‿に {着|つ}いたら いい‿ですか。",
+          "meaning": {
+            "en": "What time should I be at the venue?",
+            "ja": "遅れたくないので、聞いておきます",
+            "ms": "Pukul berapa saya patut sampai di tempat majlis?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "An invitation to a wedding",
+      "ja": "結婚式への招待",
+      "ms": "Jemputan ke majlis perkahwinan"
+    },
+    "lines": [
+      {
+        "id": "ja-c17-s01",
+        "speaker": "{木村|きむら}",
+        "text": "アイナさん、{来月|らいげつ} {結婚|けっこん}する‿んです。{結婚式|けっこんしき}‿に {来|き}て くれませんか。",
+        "meaning": {
+          "en": "Aina-san, I'm getting married next month. Would you come to the wedding?",
+          "ms": "Aina-san, bulan depan saya akan berkahwin. Sudi datang ke majlisnya?"
+        }
+      },
+      {
+        "id": "ja-c17-s02",
+        "speaker": "アイナ",
+        "text": "おめでとうございます。{招待|しょうたい}して くれて、とても うれしい‿です。いつ‿ですか。",
+        "meaning": {
+          "en": "Congratulations! I'm so happy that you're inviting me. When is it?",
+          "ms": "Tahniah! Saya sangat gembira dijemput. Bila?"
+        },
+        "wrong": [
+          {
+            "text": "お{大事|だいじ}に。{結婚|けっこん}して しまった‿んですか。",
+            "why": {
+              "en": "お{大事|だいじ}に is for illness, and てしまった makes it sound like a mistake.",
+              "ja": "「お大事に」は病気の人に言います。「てしまった」は残念な言い方です。",
+              "ms": "お{大事|だいじ}に untuk orang sakit, dan てしまった membuatnya kedengaran seperti kesilapan."
+            }
+          },
+          {
+            "text": "おめでとうございます。いくら‿ですか。",
+            "why": {
+              "en": "A wedding is not for sale. Ask when it is.",
+              "ja": "結婚式は売り物ではありません。いつか聞きます。",
+              "ms": "Majlis perkahwinan bukan untuk dijual. Tanya bila."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s03",
+        "speaker": "{木村|きむら}",
+        "text": "{20日|はつか}‿の {土曜日|どようび}‿です。{都合|つごう}‿は どう‿ですか。",
+        "meaning": {
+          "en": "Saturday the 20th. Does that suit you?",
+          "ms": "Sabtu, 20 hari bulan. Sesuai tak dengan awak?"
+        },
+        "wrong": [
+          {
+            "text": "{20歳|はたち}‿の {土曜日|どようび}‿です。{気分|きぶん}‿は どう‿ですか。",
+            "why": {
+              "en": "{20歳|はたち} is an age. The date is {20日|はつか}.",
+              "ja": "「20歳」は年齢です。日は「20日」です。",
+              "ms": "{20歳|はたち} ialah umur. Tarikh ialah {20日|はつか}."
+            }
+          },
+          {
+            "text": "{昨日|きのう}‿の {土曜日|どようび}‿です。{来|こ}られます‿か。",
+            "why": {
+              "en": "You can't invite someone to yesterday.",
+              "ja": "もう終わった日には誘えません。",
+              "ms": "Tidak boleh menjemput orang ke hari semalam."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s04",
+        "speaker": "アイナ",
+        "text": "{土曜日|どようび}‿なら、{行|い}けます。{何|なに}‿を {着|き}て {行|い}ったら いい‿ですか。",
+        "meaning": {
+          "en": "If it's Saturday, I can come. What should I wear?",
+          "ms": "Kalau Sabtu, saya boleh pergi. Apa yang patut saya pakai?"
+        },
+        "wrong": [
+          {
+            "text": "{土曜日|どようび}‿なら、{行|い}けません。{楽|たの}しみ‿です。",
+            "why": {
+              "en": "“I can't go” and “I'm looking forward to it” don't fit together.",
+              "ja": "「行けません」と「楽しみです」は合いません。",
+              "ms": "“Tidak dapat pergi” dan “tidak sabar” tidak sepadan."
+            }
+          },
+          {
+            "text": "{土曜日|どようび}‿なら、{行|い}けます。{何|なに}‿を {盗|ぬす}んだら いい‿ですか。",
+            "why": {
+              "en": "{盗|ぬす}みます is to steal.",
+              "ja": "「盗みます」は、悪いことです。",
+              "ms": "{盗|ぬす}みます bermaksud mencuri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s05",
+        "speaker": "{木村|きむら}",
+        "text": "{着物|きもの}でも スーツでも、{大丈夫|だいじょうぶ}‿ですよ。{白|しろ}い {服|ふく}‿は {着|き}ない ほう‿が いい‿です。",
+        "meaning": {
+          "en": "A kimono or a suit, either is fine. Better not to wear white.",
+          "ms": "Kimono atau sut, kedua-duanya boleh. Lebih baik jangan pakai baju putih."
+        },
+        "wrong": [
+          {
+            "text": "{何|なに}‿も {着|き}ないで {来|き}て ください。",
+            "why": {
+              "en": "That says to come with nothing on.",
+              "ja": "「服を着ないで」という意味になります。",
+              "ms": "Itu bermaksud datang tanpa berpakaian."
+            }
+          },
+          {
+            "text": "{着物|きもの}でも スーツでも、だめ‿です。{寝|ね}ましょう。",
+            "why": {
+              "en": "Aina needs to know what she can wear.",
+              "ja": "何を着られるか、教えます。",
+              "ms": "Aina perlu tahu apa yang boleh dipakai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s06",
+        "speaker": "アイナ",
+        "text": "わかりました。お{祝|いわ}い‿は {花束|はなたば}‿を あげよう‿と {思|おも}って いる‿んですが…",
+        "meaning": {
+          "en": "I see. I was thinking of giving you a bouquet…",
+          "ms": "Baiklah. Saya bercadang memberi jambangan bunga…"
+        },
+        "wrong": [
+          {
+            "text": "わかりました。お{祝|いわ}い‿は {花束|はなたば}‿を くれよう‿と {思|おも}って います。",
+            "why": {
+              "en": "From you to someone else is あげます.",
+              "ja": "あなたが人に渡すときは「あげます」です。",
+              "ms": "Daripada anda kepada orang lain ialah あげます."
+            }
+          },
+          {
+            "text": "わかりました。お{祝|いわ}い‿は ごみ‿を {捨|す}てよう‿と {思|おも}って います。",
+            "why": {
+              "en": "Rubbish is no gift.",
+              "ja": "ごみはお祝いではありません。",
+              "ms": "Sampah bukan hadiah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{気持|きも}ち‿だけで うれしい‿です。{遠慮|えんりょ}しないで {来|き}て ください。",
+        "meaning": {
+          "en": "The thought alone makes me happy. Please just come, don't stand on ceremony.",
+          "ms": "Ingatan awak sudah cukup menggembirakan. Datang sahaja, jangan segan."
+        },
+        "wrong": [
+          {
+            "text": "{気持|きも}ち‿が {悪|わる}い‿です。{遠慮|えんりょ}して ください。",
+            "why": {
+              "en": "That says you feel sick and she should stay away.",
+              "ja": "「気分が悪い」「来ないで」という意味になります。",
+              "ms": "Itu bermaksud anda loya dan dia patut jangan datang."
+            }
+          },
+          {
+            "text": "{花束|はなたば}‿なら、{飲|の}めます。",
+            "why": {
+              "en": "Nobody drinks a bouquet.",
+              "ja": "花束は飲めません。",
+              "ms": "Jambangan bunga tidak boleh diminum."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s08",
+        "speaker": "アイナ",
+        "text": "ありがとうございます。{友|とも}だち‿も {誘|さそ}って いい‿ですか。",
+        "meaning": {
+          "en": "Thank you. May I bring a friend along?",
+          "ms": "Terima kasih. Bolehkah saya ajak kawan juga?"
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。{友|とも}だち‿も {断|ことわ}って いい‿ですか。",
+            "why": {
+              "en": "{断|ことわ}ります is to say no. To bring a friend, {誘|さそ}います.",
+              "ja": "「断ります」は「いいえ」と言うことです。",
+              "ms": "{断|ことわ}ります bermaksud menolak. Untuk mengajak kawan, {誘|さそ}います."
+            }
+          },
+          {
+            "text": "ありがとうございます。{友|とも}だち‿を {運|はこ}んで いい‿ですか。",
+            "why": {
+              "en": "{運|はこ}びます is for things.",
+              "ja": "「運びます」は物に使います。",
+              "ms": "{運|はこ}びます untuk barang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c17-s09",
+        "speaker": "{木村|きむら}",
+        "text": "もちろん‿です。{10日|とおか}‿までに {返事|へんじ}‿を して くれませんか。{会場|かいじょう}‿を {決|き}めなければ ならない‿ので。",
+        "meaning": {
+          "en": "Of course. Would you let me know by the 10th? We have to settle the venue.",
+          "ms": "Sudah tentu. Boleh beri jawapan sebelum 10 hari bulan? Kami mesti menetapkan tempat majlis."
+        },
+        "wrong": [
+          {
+            "text": "もちろん‿です。{10回|じゅっかい}‿までに {返事|へんじ}‿を して くれませんか。",
+            "why": {
+              "en": "{回|かい} counts times. A date is {10日|とおか}.",
+              "ja": "「回」は回数です。日は「10日」です。",
+              "ms": "{回|かい} mengira kali. Tarikh ialah {10日|とおか}."
+            }
+          },
+          {
+            "text": "もちろん‿です。{去年|きょねん}‿までに {返事|へんじ}‿を して ください。",
+            "why": {
+              "en": "Last year is over.",
+              "ja": "去年はもう終わっています。",
+              "ms": "Tahun lepas sudah berlalu."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c17-001",
+      "ja-c17-002",
+      "ja-c17-003",
+      "ja-c17-017",
+      "ja-c17-018",
+      "ja-c17-019",
+      "ja-c17-023",
+      "ja-c17-024",
+      "ja-c17-025",
+      "ja-c17-034",
+      "ja-c17-035",
+      "ja-c17-036",
+      "ja-c17-037",
+      "ja-c17-039",
+      "ja-c17-041"
+    ],
+    "patterns": [
+      "ja-c17-f01",
+      "ja-c17-f02",
+      "ja-c17-f03",
+      "ja-c17-f04"
+    ]
+  }
+}

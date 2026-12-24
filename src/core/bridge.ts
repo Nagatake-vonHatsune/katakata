@@ -19,7 +19,7 @@ export function firstStepsUrl(chapter: number, c: Course = 'en'): string | null 
   const id = c === 'en' ? FIRST_STEPS[chapter] : c === 'ja' ? FIRST_STEPS_JA[chapter] : undefined;
   return id ? `${HANASHISHOU_URL}#/primer/${id}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
-/** The Hanashishou scene on the same subject for chapters 10 to 19 of the English course: each has replies at its easiest level
+/** The Hanashishou scene on the same subject for chapters 10 to 18 of the English and Japanese courses (elementary) and chapter 19 of the English one: each has replies at its easiest level
  *  (band 1), which these chapters prepare for. tests/unit/course.test.ts checks them against content/concepts/hanashishou-index.json. */
 export const SCENES: Record<number, string> = {
   10: 'home-condo/new_neighbour',
@@ -35,8 +35,8 @@ export const SCENES: Record<number, string> = {
 };
 /** The link to it, with the way back to the chapter, or null. */
 export function sceneUrl(chapter: number, c: Course = 'en'): string | null {
-  const at = c === 'en' ? SCENES[chapter] : undefined;
-  return at ? `${HANASHISHOU_URL}#/play/${at}?target=en&from=katakata&back=${encodeURIComponent(`#/en/sedia/${chapter}`)}` : null;
+  const at = c === 'en' || c === 'ja' ? SCENES[chapter] : undefined;
+  return at ? `${HANASHISHOU_URL}#/play/${at}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
 export const WORD_LIBRARY_KIND = 'katakata-word-library';
 

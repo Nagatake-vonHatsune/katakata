@@ -1,0 +1,326 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 12,
+  "title": {
+    "text": "マンション‿の みなさん‿へ",
+    "meaning": {
+      "en": "To everyone in the building",
+      "ms": "Kepada semua penghuni"
+    }
+  },
+  "setting": {
+    "en": "A notice by the lift.",
+    "ja": "エレベーターの前にある、お知らせです。",
+    "ms": "Notis di tepi lif."
+  },
+  "patterns": [
+    "ja-c12-f01",
+    "ja-c12-f02",
+    "ja-c12-f04",
+    "ja-c12-f06"
+  ],
+  "pools": {
+    "thing": [
+      {
+        "text": "エレベーター",
+        "meaning": {
+          "en": "lift",
+          "ja": "エレベーター",
+          "ms": "lif"
+        }
+      },
+      {
+        "text": "{1階|いっかい}‿の ドア",
+        "meaning": {
+          "en": "first-floor door",
+          "ja": "1階のドア",
+          "ms": "pintu tingkat satu"
+        }
+      },
+      {
+        "text": "お{風呂|ふろ}‿の お{湯|ゆ}",
+        "meaning": {
+          "en": "hot water for the baths",
+          "ja": "お風呂のお湯",
+          "ms": "air panas untuk mandi"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "{月曜日|げつようび}",
+        "meaning": {
+          "en": "Monday",
+          "ja": "月曜日",
+          "ms": "hari Isnin"
+        }
+      },
+      {
+        "text": "{木曜日|もくようび}",
+        "meaning": {
+          "en": "Thursday",
+          "ja": "木曜日",
+          "ms": "hari Khamis"
+        }
+      },
+      {
+        "text": "あさって",
+        "meaning": {
+          "en": "the day after tomorrow",
+          "ja": "あさって",
+          "ms": "lusa"
+        }
+      }
+    ],
+    "hour": [
+      {
+        "text": "{10時|じゅうじ}",
+        "meaning": {
+          "en": "ten",
+          "ja": "10時",
+          "ms": "pukul sepuluh"
+        }
+      },
+      {
+        "text": "{2時|にじ}",
+        "meaning": {
+          "en": "two",
+          "ja": "2時",
+          "ms": "pukul dua"
+        }
+      },
+      {
+        "text": "{4時|よじ}",
+        "meaning": {
+          "en": "four",
+          "ja": "4時",
+          "ms": "pukul empat"
+        }
+      }
+    ],
+    "trash": [
+      {
+        "text": "{土曜日|どようび}",
+        "meaning": {
+          "en": "Saturday",
+          "ja": "土曜日",
+          "ms": "hari Sabtu"
+        }
+      },
+      {
+        "text": "{火曜日|かようび}",
+        "meaning": {
+          "en": "Tuesday",
+          "ja": "火曜日",
+          "ms": "hari Selasa"
+        }
+      },
+      {
+        "text": "{水曜日|すいようび}",
+        "meaning": {
+          "en": "Wednesday",
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{今|いま}、{thing}‿が {止|と}まって います。すみません。",
+      "meaning": {
+        "en": "At the moment the {thing} is not working. We apologise.",
+        "ms": "Buat masa ini {thing} tidak berfungsi. Kami minta maaf."
+      }
+    },
+    {
+      "text": "{修理|しゅうり}‿の {人|ひと}‿は {day}‿の {hour}‿に {来|き}ます。",
+      "meaning": {
+        "en": "The repair person comes on {day} at {hour}.",
+        "ms": "Tukang baiki datang pada {day}, {hour}."
+      }
+    },
+    {
+      "text": "{危|あぶ}ない‿ですから、ボタン‿を {押|お}さないで ください。",
+      "meaning": {
+        "en": "It's dangerous, so please don't press the button.",
+        "ms": "Bahaya, jadi tolong jangan tekan butang."
+      }
+    },
+    {
+      "text": "ごみ‿は {trash}‿の {朝|あさ}‿に {出|だ}して ください。{夜|よる}‿に {出|だ}さないで ください。",
+      "meaning": {
+        "en": "Please put your rubbish out on {trash} morning. Don't put it out at night.",
+        "ms": "Sila keluarkan sampah pada pagi {trash}. Jangan keluarkan pada waktu malam."
+      }
+    },
+    {
+      "text": "{鍵|かぎ}‿を なくす‿と、{新|あたら}しい {鍵|かぎ}‿は {5000円|ごせんえん}‿です。{気|き}を つけて ください。",
+      "meaning": {
+        "en": "If you lose your key, a new one is 5,000 yen. Please be careful.",
+        "ms": "Jika kunci hilang, kunci baharu berharga 5,000 yen. Sila berhati-hati."
+      }
+    },
+    {
+      "text": "{管理人|かんりにん}‿の {鈴木|すずき}",
+      "meaning": {
+        "en": "Suzuki, building manager",
+        "ms": "Suzuki, pengurus bangunan"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is not working?",
+          "ja": "何が止まっていますか。",
+          "ms": "Apakah yang tidak berfungsi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the repair person come?",
+          "ja": "修理の人はいつ来ますか。",
+          "ms": "Bilakah tukang baiki datang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "hour",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does the repair person come?",
+          "ja": "修理の人は何時に来ますか。",
+          "ms": "Pukul berapa tukang baiki datang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "trash",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day is for rubbish?",
+          "ja": "ごみの日は何曜日ですか。",
+          "ms": "Hari apakah untuk sampah?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "{修理|しゅうり}‿の {人|ひと}‿は {day}‿に {来|き}ます。",
+        "meaning": {
+          "en": "The repair person comes on {day}.",
+          "ja": "修理の人は{day}に来ます。",
+          "ms": "Tukang baiki datang pada {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "trash",
+      "q": {
+        "text": "ごみ‿は {trash}‿に {出|だ}します。",
+        "meaning": {
+          "en": "Rubbish goes out on {trash}.",
+          "ja": "ごみは{trash}に出します。",
+          "ms": "Sampah dikeluarkan pada {trash}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must you not do?",
+          "ja": "何をしてはいけませんか。",
+          "ms": "Apakah yang tidak boleh dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "ボタン‿を {押|お}します。",
+          "meaning": {
+            "en": "Press the button.",
+            "ja": "ボタンを押すこと。",
+            "ms": "Menekan butang."
+          }
+        },
+        {
+          "text": "{朝|あさ} ごみ‿を {出|だ}します。",
+          "meaning": {
+            "en": "Put rubbish out in the morning.",
+            "ja": "朝、ごみを出すこと。",
+            "ms": "Mengeluarkan sampah pada waktu pagi."
+          }
+        },
+        {
+          "text": "{階段|かいだん}‿を {使|つか}います。",
+          "meaning": {
+            "en": "Use the stairs.",
+            "ja": "階段を使うこと。",
+            "ms": "Menggunakan tangga."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens if you lose your key?",
+          "ja": "鍵をなくすと、どうなりますか。",
+          "ms": "Apakah yang berlaku jika kunci hilang?"
+        }
+      },
+      "options": [
+        {
+          "text": "ドア‿が {開|あ}きます。",
+          "meaning": {
+            "en": "The door opens.",
+            "ja": "ドアが開きます。",
+            "ms": "Pintu terbuka."
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {払|はら}います。",
+          "meaning": {
+            "en": "You pay money.",
+            "ja": "お金を払います。",
+            "ms": "Anda perlu membayar."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿を {変|か}えます。",
+          "meaning": {
+            "en": "You change rooms.",
+            "ja": "部屋を変えます。",
+            "ms": "Anda menukar bilik."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

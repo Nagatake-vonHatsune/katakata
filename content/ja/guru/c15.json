@@ -1,0 +1,304 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g15",
+ "chapter": 15,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Say which person or thing you mean.",
+   "ja": "どの人、どの物か、はっきり言う。",
+   "ms": "Menyatakan orang atau benda yang dimaksudkan."
+  },
+  {
+   "en": "Describe something you have lost and hand in something you found.",
+   "ja": "なくした物を説明し、拾った物を届ける。",
+   "ms": "Menerangkan barang yang hilang dan menyerahkan barang yang dijumpai."
+  },
+  {
+   "en": "Say how sure you are: it seems, it ought to be.",
+   "ja": "「ようです」「はずです」で、どのくらい確かか言う。",
+   "ms": "Menyatakan tahap kepastian: nampaknya, sepatutnya."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{眼鏡|めがね}‿を かけて いる {人|ひと}",
+   "patterns": [
+    "f01",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "{田中|たなか}さん‿は どの {人|ひと}‿ですか。",
+     "b": "{眼鏡|めがね}‿を かけて いる {人|ひと}‿です。"
+    },
+    {
+     "a": "{鈴木|すずき}さん‿は どんな {人|ひと}‿ですか。",
+     "b": "{髪|かみ}‿が {長|なが}くて、{背|せ}‿が {高|たか}い {人|ひと}‿です。"
+    },
+    {
+     "a": "あそこ‿で {話|はな}して いる {人|ひと}‿は だれ‿ですか。",
+     "b": "{新|あたら}しい {先生|せんせい}‿です。"
+    }
+   ],
+   "note": {
+    "en": "Malay puts «{人|ひと}» first and then “yang …”; Japanese turns it round. Write “orang yang memakai topi” and draw the arrow to «{帽子|ぼうし}‿を かぶって いる {人|ひと}».",
+    "ja": "マレー語は「人」が先で、日本語は後です。矢印をかいて見せます。",
+    "ms": "Bahasa Melayu meletakkan «{人|ひと}» dahulu, kemudian “yang …”; bahasa Jepun terbalik. Tulis “orang yang memakai topi” dan lukis anak panah ke «{帽子|ぼうし}‿を かぶって いる {人|ひと}»."
+   },
+   "watch": {
+    "en": "‹かけて います {人|ひと}› is the first slip, ‹かけて いるの {人|ひと}› the second.",
+    "ja": "‹かけて います 人›と‹かけて いるの 人›に注意します。",
+    "ms": "‹かけて います {人|ひと}› kesilapan pertama, ‹かけて いるの {人|ひと}› yang kedua."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{昨日|きのう} {買|か}った {傘|かさ}‿です。",
+   "patterns": [
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "それ‿は {何|なん}‿ですか。",
+     "b": "{母|はは}‿に もらった {時計|とけい}‿です。"
+    },
+    {
+     "a": "どの {店|みせ}‿へ {行|い}きました‿か。",
+     "b": "さくらという {店|みせ}‿へ {行|い}きました。"
+    },
+    {
+     "a": "だれ‿が {作|つく}った ケーキ‿ですか。",
+     "b": "わたし‿が {作|つく}った ケーキ‿です。"
+    }
+   ],
+   "note": {
+    "en": "Put five things from the class on a table. «{昨日|きのう} {買|か}った {物|もの}», «{友|とも}だち‿に もらった {物|もの}»: the class guesses which.",
+    "ja": "クラスの物を五つ机に置きます。「昨日買った物」「友だちにもらった物」と言って、当てます。",
+    "ms": "Letak lima barang di atas meja. «{昨日|きのう} {買|か}った {物|もの}», «{友|とも}だち‿に もらった {物|もの}»: kelas meneka yang mana."
+   },
+   "watch": {
+    "en": "Inside the description, my part takes が, not は: «わたし‿が {作|つく}った ケーキ».",
+    "ja": "説明の中では「は」ではなく「が」です：「わたしが作ったケーキ」。",
+    "ms": "Di dalam penerangan, guna が, bukan は: «わたし‿が {作|つく}った ケーキ»."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{忘|わす}れ{物|もの}‿の ようです。",
+   "patterns": [
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "この {傘|かさ}‿は だれ‿のですか。",
+     "b": "だれ‿かの {忘|わす}れ{物|もの}‿の ようです。"
+    },
+    {
+     "a": "{田中|たなか}さん‿は {来|き}ます‿か。",
+     "b": "はい、{来|く}る はず‿です。"
+    },
+    {
+     "a": "{店|みせ}‿は まだ {開|あ}いて います‿か。",
+     "b": "{9時|くじ}‿までですから、{開|あ}いて いる はず‿です。"
+    }
+   ],
+   "note": {
+    "en": "Ask “how do you know?” each time. Signs you can see give «ようです», a reason you know gives «はず‿です».",
+    "ja": "毎回「どうしてわかりますか」と聞きます。見てわかれば「ようです」、理由があれば「はずです」です。",
+    "ms": "Tanya “bagaimana awak tahu?” setiap kali. Tanda yang nampak: «ようです». Sebab yang diketahui: «はず‿です»."
+   },
+   "watch": {
+    "en": "はずです is not about your own plans. For those, つもりです.",
+    "ja": "自分の予定に「はずです」は使いません。「つもりです」です。",
+    "ms": "はずです bukan untuk rancangan sendiri. Untuk itu, つもりです."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "{名前|なまえ}‿が {書|か}いて あります。",
+   "patterns": [
+    "f06",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{名前|なまえ}‿は {書|か}いて あります‿か。",
+     "b": "はい、{中|なか}‿に {書|か}いて あります。"
+    },
+    {
+     "a": "{財布|さいふ}‿は {見|み}つかりました‿か。",
+     "b": "いいえ、まだ {見|み}つかりません。"
+    },
+    {
+     "a": "どんな {財布|さいふ}‿ですか。",
+     "b": "{茶色|ちゃいろ}‿で、{丸|まる}い {財布|さいふ}‿です。"
+    }
+   ],
+   "note": {
+    "en": "Walk round the room and name what somebody has done: «{紙|かみ}‿に {書|か}いて あります», «{棚|たな}‿に {置|お}いて あります».",
+    "ja": "教室を歩いて、だれかがしたことを言います。",
+    "ms": "Berjalan di dalam kelas dan sebut apa yang telah dibuat oleh seseorang: «{紙|かみ}‿に {書|か}いて あります», «{棚|たな}‿に {置|お}いて あります»."
+   },
+   "watch": {
+    "en": "‹{書|か}いて います› means someone is writing now. «{書|か}いて あります» means the writing is there.",
+    "ja": "「書いています」は今している、「書いてあります」は字がそこにあるという意味です。",
+    "ms": "‹{書|か}いて います› bermaksud sedang menulis. «{書|か}いて あります» bermaksud tulisan itu ada."
+   },
+   "drill": "d"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "かけて いる, かぶって いる",
+   "lines": [
+    "かけて いる {人|ひと}",
+    "かぶって いる {人|ひと}",
+    "{住|す}んで いる {人|ひと}"
+   ],
+   "note": {
+    "en": "People say “kaketeru hito”. Let the class hear it, and write いる.",
+    "ja": "話すときは「かけてる人」とも言います。聞かせて、書くときは「いる」です。",
+    "ms": "Orang menyebut “kaketeru hito”. Biar kelas mendengarnya, dan tulis いる."
+   }
+  },
+  {
+   "focus": "という",
+   "lines": [
+    "さくらという {店|みせ}",
+    "イポーという {町|まち}"
+   ],
+   "note": {
+    "en": "Say it as one word, “toyū”, with no break.",
+    "ja": "「とゆう」と続けて言います。",
+    "ms": "Sebut sebagai satu perkataan, “toyū”."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "At a police box.",
+   "ja": "交番での会話です。",
+   "ms": "Di pondok polis."
+  },
+  "lines": [
+   {
+    "who": "メイ",
+    "text": "すみません、{駅|えき}‿で [[{拾|ひろ}った]] かばん‿を {届|とど}け‿に {来|き}ました。"
+   },
+   {
+    "who": "{警察|けいさつ}の {人|ひと}",
+    "text": "ありがとうございます。どこ‿に ありました‿か。"
+   },
+   {
+    "who": "メイ",
+    "text": "ホーム‿の いす‿の {上|うえ}‿に {置|お}いて [[ありました]]。だれ‿かの {忘|わす}れ{物|もの}‿[[の]] ようです。"
+   },
+   {
+    "who": "{警察|けいさつ}の {人|ひと}",
+    "text": "{中|なか}‿に {名前|なまえ}‿が [[{書|か}いて]] あります‿ね。{田中|たなか}さん[[という]] {人|ひと}‿の かばん‿です。"
+   },
+   {
+    "who": "メイ",
+    "text": "{赤|あか}い {帽子|ぼうし}‿を [[かぶって]] いる {女|おんな}の {人|ひと}‿が、{近|ちか}く‿に いました。"
+   },
+   {
+    "who": "{警察|けいさつ}の {人|ひと}",
+    "text": "そうです‿か。その {人|ひと}‿が {来|く}る [[はず]]‿です。{電話|でんわ}して みます。"
+   }
+  ],
+  "change": {
+   "en": "Change it: Mei has lost her own phone, and nobody has handed it in yet.",
+   "ja": "条件を変える：メイさんが自分のスマホをなくして、まだだれも届けていない。",
+   "ms": "Ubah: Mei kehilangan telefonnya sendiri, dan belum ada orang menyerahkannya."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You have lost something. Say where, when, what it is like and what is inside.",
+   "ja": "あなたは物をなくした。場所、時間、ようす、中の物を言う。",
+   "ms": "Anda kehilangan sesuatu. Nyatakan di mana, bila, rupanya dan isinya."
+  },
+  "b": {
+   "en": "You work at the counter. Ask five questions, check the shelf, and say what you think.",
+   "ja": "あなたは窓口の人。五つ質問し、棚を調べて、考えを言う。",
+   "ms": "Anda bekerja di kaunter. Tanya lima soalan, periksa rak, dan nyatakan pendapat anda."
+  },
+  "after": {
+   "en": "Describe one person in the class without the name. The others guess.",
+   "ja": "クラスの一人を、名前を言わないで説明する。みんなで当てる。",
+   "ms": "Terangkan seorang dalam kelas tanpa menyebut nama. Yang lain meneka."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a notice about something you have lost (six sentences).",
+   "ja": "なくした物のお知らせを書く（6文）。",
+   "ms": "Tulis notis tentang barang yang hilang (enam ayat)."
+  },
+  "model": "{金曜日|きんようび}‿の {朝|あさ}、{駅|えき}‿の {近|ちか}く‿で {財布|さいふ}‿を なくしました。{茶色|ちゃいろ}‿で、{四角|しかく}い {財布|さいふ}‿です。{母|はは}‿に もらった {大切|たいせつ}‿な {物|もの}‿です。{中|なか}‿に {名前|なまえ}‿が {書|か}いて あります。{見|み}つけた {人|ひと}‿は、ファラという {人|ひと}‿に {電話|でんわ}して ください。どうぞ よろしくお{願|ねが}いします。"
+ },
+ "test": [
+  {
+   "prompt": "{眼鏡|めがね}‿を かけて ___ {人|ひと}‿は {先生|せんせい}‿です。",
+   "answer": "いる"
+  },
+  {
+   "prompt": "これ‿は {昨日|きのう} ___ {傘|かさ}‿です。",
+   "answer": "{買|か}った",
+   "cue": {
+    "en": "From the shop, yesterday.",
+    "ja": "店の物です。",
+    "ms": "Dari kedai, semalam."
+   }
+  },
+  {
+   "prompt": "さくら___ {店|みせ}‿を {知|し}って います‿か。",
+   "answer": "という"
+  },
+  {
+   "prompt": "{背|せ}‿___ {高|たか}い {人|ひと}‿が {来|き}ました。",
+   "answer": "が"
+  },
+  {
+   "prompt": "だれ‿かの {忘|わす}れ{物|もの}‿___ ようです。",
+   "answer": "の"
+  },
+  {
+   "prompt": "{鍵|かぎ}‿は かばん‿の {中|なか}‿に ある ___です。",
+   "answer": "はず‿",
+   "cue": {
+    "en": "You put it there this morning.",
+    "ja": "朝、入れました。",
+    "ms": "Anda letak di situ pagi tadi."
+   }
+  },
+  {
+   "prompt": "{財布|さいふ}‿の {中|なか}‿に {名前|なまえ}‿が {書|か}いて ___。",
+   "answer": "あります"
+  },
+  {
+   "prompt": "{駅|えき}‿で ___ {財布|さいふ}‿を {交番|こうばん}‿に {届|とど}けました。",
+   "answer": "{拾|ひろ}った",
+   "cue": {
+    "en": "It was on the ground.",
+    "ja": "落ちていました。",
+    "ms": "Ada di atas tanah."
+   }
+  }
+ ],
+ "culture": {
+  "en": "People do hand things in. Go to the station office first, then to a {交番|こうばん}. They write down what it looks like and call you if it turns up.",
+  "ja": "忘れ物を届ける人が多いです。まず駅、それから交番へ行きます。ようすを紙に書いて、見つかったら電話をくれます。",
+  "ms": "Ramai yang menyerahkan barang yang dijumpai. Pergi ke pejabat stesen dahulu, kemudian ke {交番|こうばん}. Mereka mencatat rupanya dan menelefon jika dijumpai."
+ }
+}
