@@ -1,0 +1,331 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 17,
+  "title": {
+    "text": "A message to Mei",
+    "meaning": {
+      "ja": "メイさんへのメッセージ",
+      "ms": "Mesej kepada Mei"
+    }
+  },
+  "setting": {
+    "en": "Aini writes to an old friend.",
+    "ja": "アイニさんが古い友達にメッセージを書きます。",
+    "ms": "Aini menulis mesej kepada kawan lamanya."
+  },
+  "patterns": [
+    "en-c17-f01",
+    "en-c17-f02",
+    "en-c17-f03",
+    "en-c17-f05",
+    "en-c17-f06"
+  ],
+  "pools": {
+    "day": [
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "Sabtu"
+        }
+      },
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "Ahad"
+        }
+      }
+    ],
+    "what": [
+      {
+        "text": "go to a concert",
+        "meaning": {
+          "ja": "コンサートに行く",
+          "ms": "pergi konsert"
+        }
+      },
+      {
+        "text": "watch a badminton game",
+        "meaning": {
+          "ja": "バドミントンの試合を見る",
+          "ms": "menonton perlawanan badminton"
+        }
+      },
+      {
+        "text": "have a picnic by the sea",
+        "meaning": {
+          "ja": "海辺でピクニックをする",
+          "ms": "berkelah di tepi laut"
+        }
+      }
+    ],
+    "bring": [
+      {
+        "text": "some snacks",
+        "meaning": {
+          "ja": "おやつ",
+          "ms": "makanan ringan"
+        }
+      },
+      {
+        "text": "some fruit",
+        "meaning": {
+          "ja": "果物",
+          "ms": "buah-buahan"
+        }
+      },
+      {
+        "text": "an umbrella",
+        "meaning": {
+          "ja": "傘",
+          "ms": "payung"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4時",
+          "ms": "pukul empat"
+        }
+      },
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "5時",
+          "ms": "pukul lima"
+        }
+      },
+      {
+        "text": "six",
+        "meaning": {
+          "ja": "6時",
+          "ms": "pukul enam"
+        }
+      }
+    ],
+    "food": [
+      {
+        "text": "vegetarian food",
+        "meaning": {
+          "ja": "ベジタリアン料理",
+          "ms": "makanan vegetarian"
+        }
+      },
+      {
+        "text": "halal food",
+        "meaning": {
+          "ja": "ハラル料理",
+          "ms": "makanan halal"
+        }
+      },
+      {
+        "text": "food that isn't spicy",
+        "meaning": {
+          "ja": "辛くない料理",
+          "ms": "makanan yang tidak pedas"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Hi Mei! Are you free this {day}? Hafiz and I are going to {what}. Would you like to join us?",
+      "meaning": {
+        "ja": "メイさん、こんにちは！今度の{day}、空いてる？ハフィズと私は{what}つもりなんだ。一緒にどう？",
+        "ms": "Hai Mei! Awak lapang {day} ini? Saya dan Hafiz akan {what}. Mahu ikut?"
+      }
+    },
+    {
+      "text": "We can meet at the station at {time}. Would you mind bringing {bring}? I'll bring the drinks.",
+      "meaning": {
+        "ja": "{time}に駅で会おう。{bring}を持って来てもらってもいい？飲み物は私が持って行くね。",
+        "ms": "Kita boleh jumpa di stesen {time}. Boleh tolong bawa {bring}? Saya bawa minuman."
+      }
+    },
+    {
+      "text": "After that, how about eating out? I know a place that has {food}, so everyone can eat there.",
+      "meaning": {
+        "ja": "その後、外で食べない？{food}がある店を知ってるから、みんな食べられるよ。",
+        "ms": "Selepas itu, apa kata kita makan di luar? Saya tahu satu tempat yang ada {food}, jadi semua orang boleh makan."
+      }
+    },
+    {
+      "text": "It's my treat this time, because you helped me so much with my new job.",
+      "meaning": {
+        "ja": "今回は私のおごり。新しい仕事のことで、たくさん助けてもらったから。",
+        "ms": "Kali ini saya belanja, kerana awak banyak menolong saya dengan kerja baharu saya."
+      }
+    },
+    {
+      "text": "I haven't seen you for months! I'm really looking forward to chatting with you.",
+      "meaning": {
+        "ja": "何か月も会ってないね！おしゃべりするのを本当に楽しみにしてる。",
+        "ms": "Sudah berbulan-bulan kita tidak berjumpa! Saya tidak sabar hendak berbual dengan awak."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day does Aini suggest?",
+          "ja": "何曜日に誘っていますか。",
+          "ms": "Hari apakah yang Aini cadangkan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "what",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What are they going to do?",
+          "ja": "何をするつもりですか。",
+          "ms": "Apakah yang mereka akan buat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time will they meet?",
+          "ja": "何時に会いますか。",
+          "ms": "Pukul berapakah mereka akan berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bring",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should Mei bring?",
+          "ja": "メイさんは何を持って行きますか。",
+          "ms": "Apakah yang patut Mei bawa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "food",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the restaurant have?",
+          "ja": "店には何がありますか。",
+          "ms": "Apakah yang ada di restoran itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "bring",
+      "q": {
+        "text": "Aini will bring {bring}.",
+        "meaning": {
+          "en": "Aini brings {bring}, and Mei brings the drinks.",
+          "ja": "アイニさんが{bring}を持って行きます。",
+          "ms": "Aini akan membawa {bring}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who will pay for dinner, and why?",
+          "ja": "だれが夕食代を払いますか。なぜですか。",
+          "ms": "Siapakah yang akan membayar makan malam, dan mengapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Mei, because she has a new job.",
+          "meaning": {
+            "en": "She has more money.",
+            "ja": "メイさん。新しい仕事があるから。",
+            "ms": "Mei, kerana dia ada kerja baharu."
+          }
+        },
+        {
+          "text": "Aini, because Mei helped her.",
+          "meaning": {
+            "en": "She wants to say thank you.",
+            "ja": "アイニさん。助けてもらったから。",
+            "ms": "Aini, kerana Mei menolongnya."
+          }
+        },
+        {
+          "text": "They will split the bill.",
+          "meaning": {
+            "en": "They are three people.",
+            "ja": "割り勘にする。",
+            "ms": "Mereka akan bayar asing-asing."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does Aini write?",
+          "ja": "アイニさんの書き方はどうですか。",
+          "ms": "Bagaimanakah cara Aini menulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "Very formal.",
+          "meaning": {
+            "en": "As if to a client.",
+            "ja": "とても改まっている。",
+            "ms": "Sangat formal."
+          }
+        },
+        {
+          "text": "Casual and warm.",
+          "meaning": {
+            "en": "As friends do.",
+            "ja": "くだけていて温かい。",
+            "ms": "Santai dan mesra."
+          }
+        },
+        {
+          "text": "Angry.",
+          "meaning": {
+            "en": "Mei never calls her.",
+            "ja": "怒っている。",
+            "ms": "Marah."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
