@@ -110,7 +110,7 @@ describe('⚡ content', () => {
 
 describe('🔥 checkpoints', () => {
   it('three per chapter (prep, the dialogue, every word), two for chapter 18 (no cards of its own)', () => {
-    for (const ch of content.chapters.filter((c) => c.chapter < 18))
+    for (const ch of content.chapters.filter((c) => c.chapter !== 18))
       expect(checkpoints(ch.chapter, defaultState()).map((c) => c.kind), `chapter ${ch.chapter}`).toEqual(['ready', 'dialogue', 'chapter']);
     expect(checkpoints(18, defaultState()).map((c) => c.kind)).toEqual(['ready', 'dialogue']);
   });

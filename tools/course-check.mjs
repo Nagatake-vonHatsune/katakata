@@ -138,7 +138,7 @@ export const drillFill = (it, w) => joinText(it.gap[0], it.gap[0].trim() || !w ?
 
 /** The problems of a course's drills (content/<lang>/latihan): the right sentences pass the chapter's checks, the wrong ones are wrong
  *  on purpose but use only known words, every slip is explained, and no question can have two right answers. */
-function drillProblems(lang, drills, gate, check, root) {
+export function drillProblems(lang, drills, gate, check, root) {
   const out = [];
   const okDrill = new Ajv({ allErrors: true }).compile(json(join(root, 'content', 'schema', 'latihan.schema.json')));
   for (const { _file: f, ...d } of drills) {
@@ -197,7 +197,7 @@ function drillProblems(lang, drills, gate, check, root) {
 const SPAN = /«([^«»]+)»/g;
 /** The problems of a course's teacher pages (content/<lang>/guru): every sentence a learner reads or says passes the chapter's checks,
  *  and so does every «…» in a note; ‹…› is a slip or a word named, so it is not checked. */
-function pageProblems(lang, pages, packs, drills, check, root) {
+export function pageProblems(lang, pages, packs, drills, check, root) {
   const out = [];
   const okPage = new Ajv({ allErrors: true }).compile(json(join(root, 'content', 'schema', 'course-guru.schema.json')));
   for (const { _file: f, ...d } of pages) {

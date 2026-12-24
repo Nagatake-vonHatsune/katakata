@@ -59,7 +59,7 @@ describe('lesson booklets', () => {
 describe('the English course: class lessons and booklets', () => {
   it('every chapter has the nine parts in two hours, its drill split over grammar, drill and stretch', () =>
     withCourse('en', () => {
-      expect(content.chapters).toHaveLength(18);
+      expect(content.chapters).toHaveLength(19);
       for (const c of content.chapters) {
         const l = lessonPlan(c.chapter)!;
         expect(l.stages.map((s) => s.id), `chapter ${c.chapter}`).toEqual(STAGES);

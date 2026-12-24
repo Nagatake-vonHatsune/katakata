@@ -131,6 +131,7 @@ const TEACHER = [
   ['lesson-print', '#/pelajaran/4/print'], ['booklet-student', '#/pelajaran/4/print/student'], ['booklet-teacher', '#/pelajaran/4/print/teacher'],
   ['guru', '#/guru'], ['guru-plan', '#/guru/4/plan', 'answers'], ['guru-grammar', '#/guru/4/grammar', 'answers'], ['guru-drills', '#/guru/4/drills', 'answers'], ['guru-listening', '#/guru/1/listening', 'answers'], ['guru-test', '#/guru/4/test', 'answers'],
   ['guru-stage', '#/guru/stage1'], ['guru-stage-test', '#/guru/stage1/test', 'answers'], ['guru-print', '#/guru/4/print/handout'], ['guru-print-test', '#/guru/4/print/test'], ['guru-print-plan', '#/guru/4/print/plan'],
+  ['latihan-step', '#/latihan/c19/a', 'round'], ['guru-course-page', '#/guru/19', 'answers'], ['guru-course-print', '#/guru/19/print/teacher'],
   ['launch-chapter', '#/', 'launch:chapters'], ['launch-nombor', '#/', 'launch:nombor'], ['launch-kala', '#/', 'launch:kala'], ['launch-banding', '#/', 'launch:banding'], ['launch-sambung', '#/', 'launch:sambung'], ['launch-sifat', '#/', 'launch:sifat'],
 ];
 const COURSE_TEACHER = (c) => [

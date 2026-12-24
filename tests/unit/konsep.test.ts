@@ -76,7 +76,7 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/en/latihan/c03/a', 'en')).toBe(false);
     expect(bad('#/en/sedia/9')).toBe(true);
     expect(bad('#/en/sedia/18', 'en')).toBe(false);
-    expect(bad('#/en/sedia/19', 'en')).toBe(true);
+    expect(bad('#/en/sedia/20', 'en')).toBe(true);
     expect(bad('#/en/latihan/c03/z', 'en')).toBe(true);
     expect(bad('#/en/latihan/c03/a/b', 'en')).toBe(true);
     expect(bad('#/en/bacaan/1', 'en')).toBe(true);

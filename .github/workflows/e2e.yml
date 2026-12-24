@@ -45,6 +45,7 @@ jobs:
       NUDGE_SHOT_DIR: e2e-shots/nudge
       ENGLISH_SHOT_DIR: e2e-shots/english
       JAPANESE_SHOT_DIR: e2e-shots/japanese
+      C19_SHOT_DIR: e2e-shots/chapter19
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -70,7 +71,7 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in half-update smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english japanese flag; do
+          for s in half-update smoke fun nombor kala kala-en stretch teacher cards guru guru-print banding sambung konsep sifat bacaan lanjut majmuk silap lesson semak tahap3 ujian nudge english japanese chapter19 flag; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi

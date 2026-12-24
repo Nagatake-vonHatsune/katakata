@@ -86,7 +86,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       dialogueSection(chapter, nav),
       // Every chapter has a short reading passage that doubles as listening and reading aloud (Sam, 12 Dec 2026).
       passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
-      course === 'ms' ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
+      course === 'ms' && !drillPack(chapter) ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
         ? h(

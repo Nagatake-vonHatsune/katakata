@@ -22,6 +22,7 @@ import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
 import { renderSemak } from './views/semak';
 import { renderUjian } from './views/ujian';
+import { hasCourseGuru } from './core/course-guru';
 import { drillPacks } from './core/latihan';
 import { renderSilap } from './views/silap';
 import { renderLatihan } from './views/latihan';
@@ -197,7 +198,8 @@ function renderRoute(): void {
     case 'students':
       return void renderStudents(root, go);
     case 'guru':
-      return course === DEFAULT_COURSE ? renderGuru(root, nav, arg, sub, extra) : renderCourseGuru(root, nav, arg, sub, extra);
+      // Malay chapters from 19 on have a page in the format of the other courses (src/core/course-guru.ts).
+      return course === DEFAULT_COURSE && !hasCourseGuru(Number(arg)) ? renderGuru(root, nav, arg, sub, extra) : renderCourseGuru(root, nav, arg, sub, extra);
     case 'pelajaran':
       return renderLesson(root, nav, arg, sub, extra);
     default:
