@@ -84,7 +84,8 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/ja/sedia/9', 'ja')).toBe(false);
     expect(bad('#/ja/latihan/c03/a', 'ja')).toBe(false);
     expect(bad('#/ja/sedia/9', 'en')).toBe(true);
-    expect(bad('#/ja/sedia/10', 'ja')).toBe(true);
+    expect(bad('#/ja/sedia/18', 'ja')).toBe(false);
+    expect(bad('#/ja/sedia/19', 'ja')).toBe(true);
     expect(bad('#/ja/latihan/c03/d', 'ja')).toBe(true);
     expect(bad('#/en/sedia/9', 'ja')).toBe(true);
     // Lanjutan (Sam, 12 Dec 2026, «Add the links»): the two trainers, a set or a part, Malay rungs only
