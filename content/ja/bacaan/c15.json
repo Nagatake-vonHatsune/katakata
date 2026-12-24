@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 15,
+  "title": {
+    "text": "{忘|わす}れ{物|もの}‿の お{知|し}らせ",
+    "meaning": {
+      "en": "Lost property notice",
+      "ms": "Notis barang hilang"
+    }
+  },
+  "setting": {
+    "en": "A notice at a language school.",
+    "ja": "日本語学校にある、お知らせです。",
+    "ms": "Notis di sekolah bahasa."
+  },
+  "patterns": [
+    "ja-c15-f01",
+    "ja-c15-f02",
+    "ja-c15-f06",
+    "ja-c15-f07"
+  ],
+  "pools": {
+    "item": [
+      {
+        "text": "{財布|さいふ}",
+        "meaning": {
+          "en": "wallet",
+          "ja": "財布",
+          "ms": "dompet"
+        }
+      },
+      {
+        "text": "{時計|とけい}",
+        "meaning": {
+          "en": "watch",
+          "ja": "時計",
+          "ms": "jam"
+        }
+      },
+      {
+        "text": "{手袋|てぶくろ}",
+        "meaning": {
+          "en": "pair of gloves",
+          "ja": "手袋",
+          "ms": "sarung tangan"
+        }
+      }
+    ],
+    "color": [
+      {
+        "text": "{黒|くろ}くて、{丸|まる}い",
+        "meaning": {
+          "en": "black and round",
+          "ja": "黒くて、丸い",
+          "ms": "hitam dan bulat"
+        }
+      },
+      {
+        "text": "{茶色|ちゃいろ}‿で、{大|おお}きい",
+        "meaning": {
+          "en": "brown and big",
+          "ja": "茶色で、大きい",
+          "ms": "perang dan besar"
+        }
+      },
+      {
+        "text": "{緑|みどり}‿で、{小|ちい}さい",
+        "meaning": {
+          "en": "green and small",
+          "ja": "緑で、小さい",
+          "ms": "hijau dan kecil"
+        }
+      }
+    ],
+    "where": [
+      {
+        "text": "{階段|かいだん}",
+        "meaning": {
+          "en": "on the stairs",
+          "ja": "階段",
+          "ms": "di tangga"
+        }
+      },
+      {
+        "text": "{台所|だいどころ}",
+        "meaning": {
+          "en": "in the kitchen",
+          "ja": "台所",
+          "ms": "di dapur"
+        }
+      },
+      {
+        "text": "トイレ",
+        "meaning": {
+          "en": "in the toilet",
+          "ja": "トイレ",
+          "ms": "di tandas"
+        }
+      }
+    ],
+    "keep": [
+      {
+        "text": "{受付|うけつけ}‿の {棚|たな}",
+        "meaning": {
+          "en": "on the shelf at reception",
+          "ja": "受付の棚",
+          "ms": "di rak kaunter"
+        }
+      },
+      {
+        "text": "{先生|せんせい}‿の {机|つくえ}",
+        "meaning": {
+          "en": "on the teacher's desk",
+          "ja": "先生の机",
+          "ms": "di meja guru"
+        }
+      },
+      {
+        "text": "{入口|いりぐち}‿の {箱|はこ}",
+        "meaning": {
+          "en": "in the box at the entrance",
+          "ja": "入口の箱",
+          "ms": "di dalam kotak di pintu masuk"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{昨日|きのう}、{where}‿で {item}‿を {拾|ひろ}いました。",
+      "meaning": {
+        "en": "Yesterday we found a {item} {where}.",
+        "ms": "Semalam kami menjumpai {item} {where}."
+      }
+    },
+    {
+      "text": "{color} {物|もの}‿です。{中|なか}‿に {小|ちい}さい {字|じ}‿で {何|なに}か {書|か}いて あります。",
+      "meaning": {
+        "en": "It is {color}. Something is written inside in small letters.",
+        "ms": "Barangnya {color}. Ada tulisan kecil di dalamnya."
+      }
+    },
+    {
+      "text": "{今|いま}、{keep}‿に {置|お}いて あります。",
+      "meaning": {
+        "en": "It is now {keep}.",
+        "ms": "Sekarang ia {keep}."
+      }
+    },
+    {
+      "text": "なくした {人|ひと}‿は、{受付|うけつけ}‿の {鈴木|すずき}さんという {人|ひと}‿に {言|い}って ください。{眼鏡|めがね}‿を かけて いる {女|おんな}の {人|ひと}‿です。",
+      "meaning": {
+        "en": "If you have lost it, please tell a person called Suzuki at reception. She is the woman with glasses.",
+        "ms": "Jika anda kehilangannya, beritahu orang bernama Suzuki di kaunter. Beliau perempuan yang memakai cermin mata."
+      }
+    },
+    {
+      "text": "{金曜日|きんようび}‿までに だれ‿も {来|こ}なかったら、{交番|こうばん}‿に {届|とど}けます。",
+      "meaning": {
+        "en": "If nobody comes by Friday, we'll hand it in at the police box.",
+        "ms": "Jika tiada sesiapa datang sebelum Jumaat, kami akan serahkan ke pondok polis."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "item",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was found?",
+          "ja": "何を拾いましたか。",
+          "ms": "Apakah yang dijumpai?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "where",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was it found?",
+          "ja": "どこで拾いましたか。",
+          "ms": "Di manakah ia dijumpai?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "color",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is it like?",
+          "ja": "どんな物ですか。",
+          "ms": "Bagaimanakah rupanya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "keep",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is it now?",
+          "ja": "今どこにありますか。",
+          "ms": "Di manakah ia sekarang?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "item",
+      "q": {
+        "text": "{item}‿の {忘|わす}れ{物|もの}‿です。",
+        "meaning": {
+          "en": "The lost thing is a {item}.",
+          "ja": "忘れ物は{item}です。",
+          "ms": "Barang yang hilang ialah {item}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "where",
+      "q": {
+        "text": "{where}‿で {拾|ひろ}った {物|もの}‿です。",
+        "meaning": {
+          "en": "It was found {where}.",
+          "ja": "{where}で拾った物です。",
+          "ms": "Ia dijumpai {where}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is Suzuki-san?",
+          "ja": "鈴木さんはどの人ですか。",
+          "ms": "Siapakah Suzuki-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "{眼鏡|めがね}‿を かけて いる {人|ひと}‿です。",
+          "meaning": {
+            "en": "The person with glasses.",
+            "ja": "眼鏡をかけている人です。",
+            "ms": "Orang yang memakai cermin mata."
+          }
+        },
+        {
+          "text": "{帽子|ぼうし}‿を かぶって いる {人|ひと}‿です。",
+          "meaning": {
+            "en": "The person in a hat.",
+            "ja": "帽子をかぶっている人です。",
+            "ms": "Orang yang memakai topi."
+          }
+        },
+        {
+          "text": "{髪|かみ}‿が {長|なが}い {人|ひと}‿です。",
+          "meaning": {
+            "en": "The person with long hair.",
+            "ja": "髪が長い人です。",
+            "ms": "Orang yang berambut panjang."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens if nobody comes by Friday?",
+          "ja": "金曜日までにだれも来なかったら、どうなりますか。",
+          "ms": "Apakah yang berlaku jika tiada sesiapa datang sebelum Jumaat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{捨|す}てます。",
+          "meaning": {
+            "en": "It is thrown away.",
+            "ja": "捨てます。",
+            "ms": "Ia dibuang."
+          }
+        },
+        {
+          "text": "{鈴木|すずき}さん‿が {使|つか}います。",
+          "meaning": {
+            "en": "Suzuki-san uses it.",
+            "ja": "鈴木さんが使います。",
+            "ms": "Suzuki-san menggunakannya."
+          }
+        },
+        {
+          "text": "{交番|こうばん}‿に {届|とど}けます。",
+          "meaning": {
+            "en": "It goes to the police box.",
+            "ja": "交番に届けます。",
+            "ms": "Ia diserahkan ke pondok polis."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

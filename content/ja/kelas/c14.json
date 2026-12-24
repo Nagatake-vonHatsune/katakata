@@ -1,0 +1,1259 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c14",
+  "chapter": 14,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{雨|あめ}‿が {降|ふ}ったら、どう します‿か",
+    "ja": "週末の予定と天気",
+    "ms": "Rancangan dan cuaca"
+  },
+  "can": {
+    "en": "Say what you think will happen, what you plan to do, what you'll do if it rains, and give reasons gently.",
+    "ja": "これからのことについて考えを言い、計画を話し、雨のときどうするかを決め、理由を柔らかく言うことができます。",
+    "ms": "Menyatakan apa yang anda rasa akan berlaku, rancangan anda, apa yang akan dibuat jika hujan, dan memberi sebab dengan lembut."
+  },
+  "cards": [
+    {
+      "id": "ja-c14-001",
+      "text": "{降|ふ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall (rain, snow)",
+        "ja": "雨や雪が空から落ちること",
+        "ms": "turun (hujan, salji)"
+      },
+      "note": {
+        "en": "Same kanji as {降|お}ります (get off), read ふ.",
+        "ja": "「電車を降ります」と同じ漢字ですが、「ふ」と読みます。",
+        "ms": "Kanji sama dengan {降|お}ります (turun kenderaan), tetapi disebut ふ."
+      },
+      "near": [
+        "やみます"
+      ]
+    },
+    {
+      "id": "ja-c14-002",
+      "text": "やみます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stop (rain, snow)",
+        "ja": "雨や雪が降らなくなること",
+        "ms": "berhenti (hujan, salji)"
+      },
+      "near": [
+        "{降|ふ}ります"
+      ]
+    },
+    {
+      "id": "ja-c14-003",
+      "text": "{晴|は}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "clear up, be sunny",
+        "ja": "雲がなくなって、空が青くなること",
+        "ms": "menjadi cerah"
+      }
+    },
+    {
+      "id": "ja-c14-004",
+      "text": "{吹|ふ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "blow",
+        "ja": "風が動くこと",
+        "ms": "bertiup"
+      }
+    },
+    {
+      "id": "ja-c14-005",
+      "text": "{出|で}かけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go out",
+        "ja": "用事や遊びで、外へ行くこと",
+        "ms": "keluar (berjalan)"
+      }
+    },
+    {
+      "id": "ja-c14-006",
+      "text": "{集|あつ}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "gather, meet up",
+        "ja": "たくさんの人が一つの所に来ること",
+        "ms": "berkumpul"
+      }
+    },
+    {
+      "id": "ja-c14-007",
+      "text": "{急|いそ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hurry",
+        "ja": "早く着くように、速く動くこと",
+        "ms": "bergegas, cepat-cepat"
+      }
+    },
+    {
+      "id": "ja-c14-008",
+      "text": "{迎|むか}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "meet, pick up (a person)",
+        "ja": "来る人を、駅などで待つこと",
+        "ms": "menjemput, menyambut"
+      },
+      "note": {
+        "en": "Usually {迎|むか}えに {行|い}きます, “go and pick up”.",
+        "ja": "「迎えに行きます」とよく言います。",
+        "ms": "Biasanya {迎|むか}えに {行|い}きます, “pergi menjemput”."
+      }
+    },
+    {
+      "id": "ja-c14-009",
+      "text": "{連|つ}れて{行|い}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (a person or pet)",
+        "ja": "人や犬といっしょに行くこと",
+        "ms": "bawa pergi (orang, haiwan)"
+      },
+      "near": [
+        "{持|も}って{行|い}きます"
+      ]
+    },
+    {
+      "id": "ja-c14-010",
+      "text": "{持|も}って{行|い}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (a thing)",
+        "ja": "物を持って、そこへ行くこと",
+        "ms": "bawa pergi (barang)"
+      },
+      "near": [
+        "{持|も}って{来|き}ます",
+        "{連|つ}れて{行|い}きます"
+      ]
+    },
+    {
+      "id": "ja-c14-011",
+      "text": "{持|も}って{来|き}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bring (a thing)",
+        "ja": "物を持って、ここへ来ること",
+        "ms": "bawa datang (barang)"
+      },
+      "near": [
+        "{持|も}って{行|い}きます"
+      ]
+    },
+    {
+      "id": "ja-c14-012",
+      "text": "{混|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get crowded",
+        "ja": "人や車がとても多くなること",
+        "ms": "menjadi sesak"
+      },
+      "note": {
+        "en": "“It's crowded” is {混|こ}んで います.",
+        "ja": "今人が多いときは「混んでいます」です。",
+        "ms": "“Sesak” ialah {混|こ}んで います."
+      }
+    },
+    {
+      "id": "ja-c14-013",
+      "text": "{考|かんが}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "think about, consider",
+        "ja": "頭を使って、どうするか決めようとすること",
+        "ms": "fikirkan"
+      },
+      "note": {
+        "en": "{考|かんが}えます is working it out; {思|おも}います is having an opinion.",
+        "ja": "「考えます」は頭を使うこと、「思います」は意見や気持ちです。",
+        "ms": "{考|かんが}えます: memikirkan. {思|おも}います: berpendapat."
+      }
+    },
+    {
+      "id": "ja-c14-014",
+      "text": "{足|た}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be enough",
+        "ja": "いるだけあること",
+        "ms": "cukup"
+      }
+    },
+    {
+      "id": "ja-c14-015",
+      "text": "{天気予報|てんきよほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weather forecast",
+        "ja": "明日や来週の天気を知らせること",
+        "ms": "ramalan cuaca"
+      }
+    },
+    {
+      "id": "ja-c14-016",
+      "text": "{台風|たいふう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "typhoon",
+        "ja": "夏や秋に来る、強い雨と風",
+        "ms": "taufan"
+      }
+    },
+    {
+      "id": "ja-c14-017",
+      "text": "{風|かぜ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wind",
+        "ja": "空気が動くこと",
+        "ms": "angin"
+      },
+      "note": {
+        "en": "Sounds like {風邪|かぜ}, a cold. The kanji tells them apart.",
+        "ja": "「風邪」と同じ音です。漢字がちがいます。",
+        "ms": "Sebutannya sama dengan {風邪|かぜ} (selesema). Kanjinya berbeza."
+      }
+    },
+    {
+      "id": "ja-c14-018",
+      "text": "{曇|くも}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "cloudy weather",
+        "ja": "空に雲が多い天気",
+        "ms": "cuaca mendung"
+      }
+    },
+    {
+      "id": "ja-c14-019",
+      "text": "{雷|かみなり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thunder, lightning",
+        "ja": "空が光って、大きい音がすること",
+        "ms": "guruh, kilat"
+      }
+    },
+    {
+      "id": "ja-c14-020",
+      "text": "{空|そら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sky",
+        "ja": "上を見ると、雲や星がある所",
+        "ms": "langit"
+      }
+    },
+    {
+      "id": "ja-c14-021",
+      "text": "{花|はな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flower",
+        "ja": "春にたくさん咲く、きれいな物",
+        "ms": "bunga"
+      }
+    },
+    {
+      "id": "ja-c14-022",
+      "text": "{桜|さくら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cherry blossom",
+        "ja": "春に咲く、日本でいちばん有名な花",
+        "ms": "bunga sakura"
+      },
+      "note": {
+        "en": "{花|はな}{見|み} is a picnic under the {桜|さくら}.",
+        "ja": "桜の下で食べたり飲んだりするのが「花見」です。",
+        "ms": "{花|はな}{見|み} ialah berkelah di bawah {桜|さくら}."
+      }
+    },
+    {
+      "id": "ja-c14-023",
+      "text": "{花火|はなび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fireworks",
+        "ja": "夏の夜、空に上がる光",
+        "ms": "bunga api"
+      }
+    },
+    {
+      "id": "ja-c14-024",
+      "text": "{秋|あき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "autumn",
+        "ja": "夏と冬の間の季節",
+        "ms": "musim luruh"
+      }
+    },
+    {
+      "id": "ja-c14-025",
+      "text": "{季節|きせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "season",
+        "ja": "春、夏、秋、冬",
+        "ms": "musim"
+      }
+    },
+    {
+      "id": "ja-c14-026",
+      "text": "{川|かわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "river",
+        "ja": "山から海へ行く水",
+        "ms": "sungai"
+      }
+    },
+    {
+      "id": "ja-c14-027",
+      "text": "{湖|みずうみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lake",
+        "ja": "山などにある、広い水",
+        "ms": "tasik"
+      }
+    },
+    {
+      "id": "ja-c14-028",
+      "text": "キャンプ",
+      "pos": "noun",
+      "meaning": {
+        "en": "camping",
+        "ja": "山や川の近くで、外に泊まる遊び",
+        "ms": "berkhemah"
+      }
+    },
+    {
+      "id": "ja-c14-029",
+      "text": "お{弁当|べんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "packed lunch",
+        "ja": "箱に入れて、外で食べるご飯",
+        "ms": "bekal makanan"
+      }
+    },
+    {
+      "id": "ja-c14-030",
+      "text": "{計画|けいかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plan (worked out)",
+        "ja": "何をどうするか、前に考えたもの",
+        "ms": "rancangan, pelan"
+      }
+    },
+    {
+      "id": "ja-c14-031",
+      "text": "つもり",
+      "pos": "noun",
+      "meaning": {
+        "en": "intention, plan to",
+        "ja": "こうしようと決めた気持ち",
+        "ms": "bercadang, berniat"
+      },
+      "note": {
+        "en": "After the dictionary form or the ない form: {行|い}く つもりです, {行|い}かない つもりです.",
+        "ja": "辞書の形か「ない」の形の後ろに付けます。",
+        "ms": "Selepas bentuk kamus atau bentuk ない: {行|い}く つもりです, {行|い}かない つもりです."
+      }
+    },
+    {
+      "id": "ja-c14-032",
+      "text": "{夕方|ゆうがた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "early evening",
+        "ja": "昼と夜の間、空が赤くなるころ",
+        "ms": "petang, senja"
+      }
+    },
+    {
+      "id": "ja-c14-033",
+      "text": "{中止|ちゅうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cancellation",
+        "ja": "する予定をやめること",
+        "ms": "pembatalan"
+      }
+    },
+    {
+      "id": "ja-c14-034",
+      "text": "{荷物|にもつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "luggage, bags",
+        "ja": "旅行や買い物で持つ物",
+        "ms": "bagasi, barang bawaan"
+      }
+    },
+    {
+      "id": "ja-c14-035",
+      "text": "{用事|ようじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "something to do, an errand",
+        "ja": "しなければならないこと",
+        "ms": "urusan, hal"
+      },
+      "note": {
+        "en": "A polite reason with no details: {用事|ようじ}が あります.",
+        "ja": "くわしく言わない、ていねいな理由です。",
+        "ms": "Alasan sopan tanpa butiran: {用事|ようじ}が あります."
+      }
+    },
+    {
+      "id": "ja-c14-036",
+      "text": "{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "take, get, pick up",
+        "ja": "手で持つこと。自分の所へ持って来ること",
+        "ms": "ambil"
+      },
+      "note": {
+        "en": "Photos have a kanji of their own, {撮|と}ります.",
+        "ja": "写真は「撮ります」と書きます。",
+        "ms": "Untuk gambar, kanjinya {撮|と}ります."
+      }
+    },
+    {
+      "id": "ja-c14-037",
+      "text": "{最近|さいきん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "recently, these days",
+        "ja": "少し前から今まで",
+        "ms": "kebelakangan ini"
+      }
+    },
+    {
+      "id": "ja-c14-038",
+      "text": "もし",
+      "pos": "adverb",
+      "meaning": {
+        "en": "if (it happens that)",
+        "ja": "「〜たら」といっしょに使うことば",
+        "ms": "jika, kalau"
+      },
+      "note": {
+        "en": "It only announces the “if”. The work is done by たら.",
+        "ja": "「もし」だけでは足りません。「たら」が必要です。",
+        "ms": "Hanya memberi isyarat “jika”. Yang penting ialah たら."
+      }
+    },
+    {
+      "id": "ja-c14-039",
+      "text": "きっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "surely, I'm sure",
+        "ja": "そうなると強く思う気持ち",
+        "ms": "pasti, tentu"
+      }
+    },
+    {
+      "id": "ja-c14-040",
+      "text": "そろそろ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "about time, before long",
+        "ja": "もうすぐその時間になるようす",
+        "ms": "sudah tiba masanya"
+      }
+    },
+    {
+      "id": "ja-c14-041",
+      "text": "もうすぐ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "soon, any moment",
+        "ja": "時間があまりないようす",
+        "ms": "tidak lama lagi"
+      }
+    },
+    {
+      "id": "ja-c14-042",
+      "text": "やっぱり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as I thought; after all",
+        "ja": "思ったとおり。考えて、前の答えにもどるとき",
+        "ms": "memang; akhirnya"
+      }
+    },
+    {
+      "id": "ja-c14-043",
+      "text": "だ",
+      "pos": "copula",
+      "meaning": {
+        "en": "(plain form of です)",
+        "ja": "友だちと話すときの「です」",
+        "ms": "(bentuk biasa です)"
+      },
+      "note": {
+        "en": "Before と {思|おも}います use it after a noun or a な word: {雨|あめ}だと {思|おも}います.",
+        "ja": "名詞と「な」のことばの後ろです：雨だと思います。",
+        "ms": "Selepas kata nama atau kata な: {雨|あめ}だと {思|おも}います."
+      },
+      "forms": [
+        "だった",
+        "だったら",
+        "じゃない",
+        "じゃなかった"
+      ]
+    },
+    {
+      "id": "ja-c14-044",
+      "text": "でしょう",
+      "pos": "copula",
+      "meaning": {
+        "en": "will probably be; right?",
+        "ja": "たぶんそうだ、と言うときの「です」",
+        "ms": "mungkin, agaknya; bukan?"
+      },
+      "note": {
+        "en": "The weather forecast ends like this: {明日|あした}は {晴|は}れでしょう.",
+        "ja": "天気予報でよく使います。",
+        "ms": "Ramalan cuaca berakhir begini: {明日|あした}は {晴|は}れでしょう."
+      },
+      "near": [
+        "かもしれません"
+      ]
+    },
+    {
+      "id": "ja-c14-045",
+      "text": "かもしれません",
+      "pos": "copula",
+      "meaning": {
+        "en": "may, might",
+        "ja": "そうなるか、ならないか、わからないとき",
+        "ms": "mungkin (tidak pasti)"
+      },
+      "note": {
+        "en": "Less sure than でしょう.",
+        "ja": "「でしょう」より、はっきりしません。",
+        "ms": "Kurang pasti daripada でしょう."
+      },
+      "near": [
+        "でしょう"
+      ]
+    },
+    {
+      "id": "ja-c14-046",
+      "text": "ので",
+      "pos": "particle",
+      "meaning": {
+        "en": "because, so (gentle)",
+        "ja": "理由を柔らかく言うことば",
+        "ms": "kerana, jadi (lembut)"
+      },
+      "note": {
+        "en": "Softer than から, so it suits work. After a noun or a な word, なので: {雨|あめ}なので.",
+        "ja": "「から」より柔らかいです。名詞と「な」のことばは「なので」です。",
+        "ms": "Lebih lembut daripada から. Selepas kata nama atau kata な: {雨|あめ}なので."
+      }
+    },
+    {
+      "id": "ja-c14-047",
+      "text": "けど",
+      "pos": "particle",
+      "meaning": {
+        "en": "but, though (in speech)",
+        "ja": "話すときの「が」",
+        "ms": "tetapi (pertuturan)"
+      },
+      "note": {
+        "en": "In speech. In a report or a letter use が.",
+        "ja": "話すことばです。書くときは「が」です。",
+        "ms": "Untuk pertuturan. Dalam tulisan guna が."
+      }
+    },
+    {
+      "id": "ja-c14-048",
+      "text": "{涼|すず}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cool, pleasant",
+        "ja": "暑くなくて、気持ちがいいようす",
+        "ms": "sejuk nyaman"
+      }
+    },
+    {
+      "id": "ja-c14-049",
+      "text": "{蒸|む}し{暑|あつ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "humid, muggy",
+        "ja": "水が多い空気で、とても暑いようす",
+        "ms": "panas lembap"
+      }
+    },
+    {
+      "id": "ja-c14-050",
+      "text": "すごい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "amazing, great",
+        "ja": "びっくりするほど、いいようす",
+        "ms": "hebat"
+      }
+    },
+    {
+      "id": "ja-c14-051",
+      "text": "{残念|ざんねん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "a pity, too bad",
+        "ja": "思ったようにならなくて、悲しいようす",
+        "ms": "sayang sekali"
+      }
+    },
+    {
+      "id": "ja-c14-052",
+      "text": "{楽|たの}しみ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "looking forward to",
+        "ja": "早くその日が来てほしい気持ち",
+        "ms": "tidak sabar menunggu"
+      },
+      "note": {
+        "en": "{旅行|りょこう}が {楽|たの}しみです: I'm looking forward to the trip.",
+        "ja": "「旅行が楽しみです」と言います。",
+        "ms": "{旅行|りょこう}が {楽|たの}しみです: Saya tidak sabar untuk melancong."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c14-f01",
+      "pattern": "___と {思|おも}います。",
+      "sentences": [
+        {
+          "text": "{明日|あした}‿は {雨|あめ}‿が {降|ふ}る‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think it will rain tomorrow.",
+            "ja": "空を見て、次の日の天気を考えます",
+            "ms": "Saya rasa esok akan hujan."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿は {来|こ}ない‿と {思|おも}います。",
+          "meaning": {
+            "en": "I don't think Tanaka-san is coming.",
+            "ja": "仕事が忙しい人の話です",
+            "ms": "Saya rasa Tanaka-san tidak akan datang."
+          }
+        },
+        {
+          "text": "この {計画|けいかく}‿は いい‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think this is a good plan.",
+            "ja": "週末の話を聞いて、意見を言います",
+            "ms": "Saya rasa rancangan ini bagus."
+          }
+        },
+        {
+          "text": "バス‿は もう {出|で}た‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think the bus has already left.",
+            "ja": "バス停にだれもいません",
+            "ms": "Saya rasa bas sudah bertolak."
+          }
+        },
+        {
+          "text": "あ‿の {人|ひと}‿は {先生|せんせい}‿だと {思|おも}います。",
+          "meaning": {
+            "en": "I think that person is a teacher.",
+            "ja": "学校の前で、本を持った人を見ました",
+            "ms": "Saya rasa orang itu guru."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f02",
+      "pattern": "___つもりです。/ ___{予定|よてい}です。",
+      "sentences": [
+        {
+          "text": "{週末|しゅうまつ}‿は {山|やま}‿へ {行|い}く つもり‿です。",
+          "meaning": {
+            "en": "I'm planning to go to the mountains at the weekend.",
+            "ja": "休みにすることを決めました",
+            "ms": "Hujung minggu ini saya bercadang ke gunung."
+          }
+        },
+        {
+          "text": "{来年|らいねん}‿も {日本|にほん}{語|ご}‿を {勉強|べんきょう}する つもり‿です。",
+          "meaning": {
+            "en": "I intend to continue studying Japanese next year.",
+            "ja": "まだやめないと決めました",
+            "ms": "Saya bercadang untuk terus belajar bahasa Jepun tahun depan."
+          }
+        },
+        {
+          "text": "{今|いま}{年|ねん}‿は {旅行|りょこう}しない つもり‿です。",
+          "meaning": {
+            "en": "I don't intend to travel this year.",
+            "ja": "お金を使わないと決めました",
+            "ms": "Saya bercadang untuk tidak melancong tahun ini."
+          }
+        },
+        {
+          "text": "{飛行機|ひこうき}‿は {9時|くじ}‿に {着|つ}く {予定|よてい}‿です。",
+          "meaning": {
+            "en": "The plane is due to arrive at nine.",
+            "ja": "空港で、時間を確かめます",
+            "ms": "Kapal terbang dijadualkan tiba pukul sembilan."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿に みんな‿で {集|あつ}まる {予定|よてい}‿です。",
+          "meaning": {
+            "en": "We're all due to get together on Saturday.",
+            "ja": "週末のパーティーの話です",
+            "ms": "Kami semua dijadualkan berkumpul pada hari Sabtu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f03",
+      "pattern": "___たら、___。",
+      "sentences": [
+        {
+          "text": "{雨|あめ}‿が {降|ふ}ったら、うち‿で {映画|えいが}‿を {見|み}ます。",
+          "meaning": {
+            "en": "If it rains, I'll watch a film at home.",
+            "ja": "天気が悪い日の予定です",
+            "ms": "Jika hujan, saya akan menonton filem di rumah."
+          }
+        },
+        {
+          "text": "{安|やす}かったら、{二|ふた}つ {買|か}います。",
+          "meaning": {
+            "en": "If it's cheap, I'll buy two.",
+            "ja": "店で値段を見て決めます",
+            "ms": "Jika murah, saya akan beli dua."
+          }
+        },
+        {
+          "text": "{駅|えき}‿に {着|つ}いたら、{電話|でんわ}して ください。",
+          "meaning": {
+            "en": "Please call me when you get to the station.",
+            "ja": "迎えに行くので、友だちに頼みます",
+            "ms": "Tolong telefon saya apabila sampai di stesen."
+          }
+        },
+        {
+          "text": "もし {時間|じかん}‿が なかったら、{来|こ}なくて‿も いい‿です。",
+          "meaning": {
+            "en": "If you don't have time, you don't have to come.",
+            "ja": "忙しい人にやさしく言います",
+            "ms": "Jika awak tidak ada masa, tidak perlu datang."
+          }
+        },
+        {
+          "text": "いい {天気|てんき}‿だったら、お{弁当|べんとう}‿を {持|も}って{行|い}きましょう。",
+          "meaning": {
+            "en": "If the weather's nice, let's take a packed lunch.",
+            "ja": "公園へ行く日の計画です",
+            "ms": "Jika cuaca baik, mari bawa bekal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f04",
+      "pattern": "___ので、___。",
+      "sentences": [
+        {
+          "text": "{風|かぜ}‿が {強|つよ}い‿ので、{窓|まど}‿を {閉|し}めました。",
+          "meaning": {
+            "en": "The wind is strong, so I closed the window.",
+            "ja": "外の音がうるさいです",
+            "ms": "Angin kuat, jadi saya tutup tingkap."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が {遅|おく}れた‿ので、{会議|かいぎ}‿に {間|ま}に{合|あ}いませんでした。",
+          "meaning": {
+            "en": "The train was late, so I missed the start of the meeting.",
+            "ja": "部長に理由を言います",
+            "ms": "Kereta api lewat, jadi saya tidak sempat untuk mesyuarat."
+          }
+        },
+        {
+          "text": "{明日|あした}‿は {休|やす}み‿なので、ゆっくり {寝|ね}ます。",
+          "meaning": {
+            "en": "Tomorrow is a day off, so I'll sleep in.",
+            "ja": "仕事がない日の朝のことです",
+            "ms": "Esok cuti, jadi saya akan tidur dengan santai."
+          }
+        },
+        {
+          "text": "{用事|ようじ}‿が ある‿ので、お{先|さき}に{失礼|しつれい}します。",
+          "meaning": {
+            "en": "I have something to do, so I'll leave first.",
+            "ja": "会社から早く帰ります",
+            "ms": "Saya ada urusan, jadi saya balik dahulu."
+          }
+        },
+        {
+          "text": "{荷物|にもつ}‿が {多|おお}い‿ので、タクシー‿に {乗|の}りましょう。",
+          "meaning": {
+            "en": "We have a lot of bags, so let's take a taxi.",
+            "ja": "空港に着いて言います",
+            "ms": "Barang banyak, jadi mari naik teksi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f05",
+      "pattern": "___かもしれません。/ ___でしょう。",
+      "sentences": [
+        {
+          "text": "{夕方|ゆうがた} {雪|ゆき}‿が {降|ふ}る‿かもしれません。",
+          "meaning": {
+            "en": "It might snow this evening.",
+            "ja": "とても寒い日の空を見て言います",
+            "ms": "Mungkin salji turun petang ini."
+          }
+        },
+        {
+          "text": "{明日|あした}‿は {晴|は}れる‿でしょう。",
+          "meaning": {
+            "en": "It will probably be sunny tomorrow.",
+            "ja": "天気予報の人が言います",
+            "ms": "Esok mungkin cerah."
+          }
+        },
+        {
+          "text": "{道|みち}‿が {混|こ}んで いる‿かもしれません。{早|はや}く {出|で}ましょう。",
+          "meaning": {
+            "en": "The roads might be busy. Let's leave early.",
+            "ja": "休みの日に車で出かけます",
+            "ms": "Jalan mungkin sesak. Mari keluar awal."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は {高|たか}い‿かもしれません。",
+          "meaning": {
+            "en": "This restaurant might be expensive.",
+            "ja": "入る前に、外からメニューを見ます",
+            "ms": "Restoran ini mungkin mahal."
+          }
+        },
+        {
+          "text": "キャンプ‿は {中止|ちゅうし}‿かもしれません。",
+          "meaning": {
+            "en": "The camping trip might be cancelled.",
+            "ja": "台風が近くに来ています",
+            "ms": "Perkhemahan mungkin dibatalkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f06",
+      "pattern": "___そうです。",
+      "sentences": [
+        {
+          "text": "{雨|あめ}‿が {降|ふ}りそう‿です。{傘|かさ}‿を {持|も}って{行|い}きましょう。",
+          "meaning": {
+            "en": "It looks like rain. Let's take umbrellas.",
+            "ja": "空が急に暗くなりました",
+            "ms": "Nampaknya hendak hujan. Mari bawa payung."
+          }
+        },
+        {
+          "text": "その ケーキ、おいしそう‿ですね。",
+          "meaning": {
+            "en": "That cake looks delicious.",
+            "ja": "まだ食べていませんが、見て言います",
+            "ms": "Kek itu nampak sedap."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿は {今日|きょう} {忙|いそが}しそう‿です。",
+          "meaning": {
+            "en": "Kimura-san looks busy today.",
+            "ja": "同僚の机に書類がたくさんあります",
+            "ms": "Kimura-san nampak sibuk hari ini."
+          }
+        },
+        {
+          "text": "{荷物|にもつ}‿が {落|お}ちそう‿です。{気|き}を つけて ください。",
+          "meaning": {
+            "en": "Your bag is about to fall. Be careful.",
+            "ja": "電車で、隣の人に言います",
+            "ms": "Barang awak hampir jatuh. Hati-hati."
+          }
+        },
+        {
+          "text": "この {計画|けいかく}‿は よさそう‿です。",
+          "meaning": {
+            "en": "This plan looks good.",
+            "ja": "紙を見て、すぐ思ったことです",
+            "ms": "Rancangan ini nampak bagus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f07",
+      "pattern": "___ても、___。",
+      "sentences": [
+        {
+          "text": "{雨|あめ}‿が {降|ふ}って‿も、{行|い}きます。",
+          "meaning": {
+            "en": "I'll go even if it rains.",
+            "ja": "天気は関係ないと言います",
+            "ms": "Saya tetap pergi walaupun hujan."
+          }
+        },
+        {
+          "text": "{高|たか}くて‿も、{買|か}いたい‿です。",
+          "meaning": {
+            "en": "I want to buy it even if it's expensive.",
+            "ja": "どうしてもほしい物があります",
+            "ms": "Saya mahu beli walaupun mahal."
+          }
+        },
+        {
+          "text": "{急|いそ}いで‿も、{間|ま}に{合|あ}わない‿と {思|おも}います。",
+          "meaning": {
+            "en": "I don't think we'll make it even if we hurry.",
+            "ja": "電車はあと1分で出ます",
+            "ms": "Saya rasa kita tidak sempat walaupun bergegas."
+          }
+        },
+        {
+          "text": "{薬|くすり}‿を {飲|の}んで‿も、{熱|ねつ}‿が ありました。",
+          "meaning": {
+            "en": "I still had a fever even after I took the medicine.",
+            "ja": "病気が治らなかった日の話です",
+            "ms": "Saya masih demam walaupun sudah makan ubat."
+          }
+        },
+        {
+          "text": "{休|やす}みでも、{朝|あさ} {早|はや}く {起|お}きます。",
+          "meaning": {
+            "en": "I get up early even on days off.",
+            "ja": "毎日同じ時間に起きる人です",
+            "ms": "Saya bangun awal walaupun cuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c14-f08",
+      "pattern": "___に {行|い}きます。",
+      "sentences": [
+        {
+          "text": "{春|はる}‿に なったら、{桜|さくら}‿を {見|み}‿に {行|い}きます。",
+          "meaning": {
+            "en": "When spring comes, I'll go to see the cherry blossoms.",
+            "ja": "花の季節の計画です",
+            "ms": "Apabila musim bunga tiba, saya akan pergi melihat sakura."
+          }
+        },
+        {
+          "text": "{駅|えき}‿へ {友|とも}だち‿を {迎|むか}え‿に {行|い}きました。",
+          "meaning": {
+            "en": "I went to the station to pick up a friend.",
+            "ja": "遠い町から来た人の話です",
+            "ms": "Saya pergi ke stesen untuk menjemput kawan."
+          }
+        },
+        {
+          "text": "お{弁当|べんとう}‿を {買|か}い‿に {行|い}きましょう。",
+          "meaning": {
+            "en": "Let's go and buy lunch boxes.",
+            "ja": "12時に、同僚をさそいます",
+            "ms": "Mari pergi beli bekal."
+          }
+        },
+        {
+          "text": "{川|かわ}‿へ {泳|およ}ぎ‿に {行|い}きたい‿です。",
+          "meaning": {
+            "en": "I want to go swimming in the river.",
+            "ja": "夏の暑い日にしたいことです",
+            "ms": "Saya mahu pergi berenang di sungai."
+          }
+        },
+        {
+          "text": "{忘|わす}れた {傘|かさ}‿を {会社|かいしゃ}‿へ {取|と}り‿に {行|い}きました。",
+          "meaning": {
+            "en": "I went to the office to get the umbrella I had left.",
+            "ja": "雨の日に困って、もどりました",
+            "ms": "Saya pergi ke pejabat untuk mengambil payung yang tertinggal."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Plans for the weekend",
+      "ja": "週末の計画",
+      "ms": "Rancangan hujung minggu"
+    },
+    "lines": [
+      {
+        "id": "ja-c14-s01",
+        "speaker": "{田中|たなか}",
+        "text": "{土曜日|どようび}、みんな‿で {湖|みずうみ}‿へ {行|い}く つもり‿なんですが、いっしょに どう‿ですか。",
+        "meaning": {
+          "en": "We're all planning to go to the lake on Saturday. Would you like to come?",
+          "ms": "Hari Sabtu ini kami bercadang pergi ke tasik. Nak ikut sekali?"
+        }
+      },
+      {
+        "id": "ja-c14-s02",
+        "speaker": "アイナ",
+        "text": "{行|い}きたい‿です。でも、{雨|あめ}‿が {降|ふ}る‿かもしれませんね。",
+        "meaning": {
+          "en": "I'd love to. But it might rain, mightn't it?",
+          "ms": "Saya nak ikut. Tetapi mungkin hujan, kan?"
+        },
+        "wrong": [
+          {
+            "text": "{行|い}きたい‿です。でも、{湖|みずうみ}‿は {高|たか}すぎます‿ね。",
+            "why": {
+              "en": "A lake has no price. The worry is the weather.",
+              "ja": "湖に値段はありません。心配なのは天気です。",
+              "ms": "Tasik tiada harga. Yang dirisaukan ialah cuaca."
+            }
+          },
+          {
+            "text": "{行|い}きました。{湖|みずうみ}‿は {病気|びょうき}‿かもしれませんね。",
+            "why": {
+              "en": "Saturday is still to come, and a lake can't be ill.",
+              "ja": "土曜日はこれからです。湖は病気になりません。",
+              "ms": "Sabtu belum tiba, dan tasik tidak boleh sakit."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s03",
+        "speaker": "{田中|たなか}",
+        "text": "{天気予報|てんきよほう}‿は {見|み}ました‿か。",
+        "meaning": {
+          "en": "Have you seen the forecast?",
+          "ms": "Sudah tengok ramalan cuaca?"
+        },
+        "wrong": [
+          {
+            "text": "{天気予報|てんきよほう}‿は {食|た}べました‿か。",
+            "why": {
+              "en": "You see or hear a forecast.",
+              "ja": "天気予報は「見る」か「聞く」です。",
+              "ms": "Ramalan cuaca dilihat atau didengar."
+            }
+          },
+          {
+            "text": "{天気予報|てんきよほう}‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age.",
+              "ja": "「何歳」は年齢を聞きます。",
+              "ms": "{何歳|なんさい} bertanya umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s04",
+        "speaker": "アイナ",
+        "text": "はい。{土曜日|どようび}‿は {曇|くも}り‿で、{夕方|ゆうがた}‿から {雨|あめ}‿が {降|ふ}る‿でしょうと {言|い}って いました。",
+        "meaning": {
+          "en": "Yes. They said Saturday will be cloudy, with rain probably from the evening.",
+          "ms": "Ya. Katanya Sabtu mendung, dan mungkin hujan mulai petang."
+        },
+        "wrong": [
+          {
+            "text": "はい。{土曜日|どようび}‿は {晴|は}れ‿で、{夕方|ゆうがた}‿から {店|みせ}‿が {降|ふ}る‿でしょう。",
+            "why": {
+              "en": "Rain falls. A shop doesn't.",
+              "ja": "「降る」のは雨や雪です。",
+              "ms": "Yang turun ialah hujan, bukan kedai."
+            }
+          },
+          {
+            "text": "いいえ。{先週|せんしゅう}‿は {晴|は}れ‿だったと {思|おも}います。",
+            "why": {
+              "en": "Tanaka-san asked about the coming Saturday.",
+              "ja": "次の土曜日の天気の話です。",
+              "ms": "Tanaka-san bertanya tentang Sabtu akan datang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s05",
+        "speaker": "{田中|たなか}",
+        "text": "じゃあ、{朝|あさ} {早|はや}く {出|で}かけましょう。{雨|あめ}‿が {降|ふ}ったら、{帰|かえ}りましょう。",
+        "meaning": {
+          "en": "Then let's leave early in the morning. If it rains, let's come home.",
+          "ms": "Kalau begitu, mari keluar awal pagi. Jika hujan, kita balik."
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、{夜|よる} {出|で}かけましょう。{雨|あめ}‿が {降|ふ}って‿も、{傘|かさ}‿は いりません‿ね。",
+            "why": {
+              "en": "The rain comes in the evening, and in rain you do need an umbrella.",
+              "ja": "雨は夕方からです。雨なら傘がいります。",
+              "ms": "Hujan mulai petang, dan ketika hujan payung diperlukan."
+            }
+          },
+          {
+            "text": "じゃあ、{朝|あさ} {早|はや}く {出|で}かけましょう。{晴|は}れたら、{帰|かえ}りましょう。",
+            "why": {
+              "en": "You go home if it rains, not if it is sunny.",
+              "ja": "帰るのは雨のときです。晴れではありません。",
+              "ms": "Kita balik jika hujan, bukan jika cerah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s06",
+        "speaker": "アイナ",
+        "text": "いい‿ですね。{何|なに}‿を {持|も}って{行|い}ったら いい‿ですか。",
+        "meaning": {
+          "en": "Good idea. What should I bring?",
+          "ms": "Baik. Apa yang patut saya bawa?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。だれ‿を {持|も}って{行|い}ったら いい‿ですか。",
+            "why": {
+              "en": "{持|も}って{行|い}きます is for things. For people, {連|つ}れて{行|い}きます.",
+              "ja": "「持って行く」は物、人は「連れて行く」です。",
+              "ms": "{持|も}って{行|い}きます untuk barang. Untuk orang, {連|つ}れて{行|い}きます."
+            }
+          },
+          {
+            "text": "いい‿ですね。いくら {持|も}って{行|い}きました‿か。",
+            "why": {
+              "en": "Saturday is still to come, and いくら asks a price.",
+              "ja": "土曜日はこれからです。「いくら」は値段です。",
+              "ms": "Sabtu belum tiba, dan いくら bertanya harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s07",
+        "speaker": "{田中|たなか}",
+        "text": "お{弁当|べんとう}‿は わたし‿が {作|つく}る つもり‿なので、{飲|の}み{物|もの}‿を お{願|ねが}いします。",
+        "meaning": {
+          "en": "I'm going to make the lunch, so please bring the drinks.",
+          "ms": "Saya bercadang menyediakan bekal, jadi tolong bawa minuman."
+        },
+        "wrong": [
+          {
+            "text": "お{弁当|べんとう}‿は わたし‿が {作|つく}る つもり‿なので、{飲|の}み{物|もの}‿を {捨|す}てて ください。",
+            "why": {
+              "en": "The drinks are to bring, not to throw away.",
+              "ja": "飲み物は持って来る物です。捨てません。",
+              "ms": "Minuman untuk dibawa, bukan dibuang."
+            }
+          },
+          {
+            "text": "お{弁当|べんとう}‿は {高|たか}い‿ので、{天気|てんき}‿を お{願|ねが}いします。",
+            "why": {
+              "en": "You can't ask a friend to bring the weather.",
+              "ja": "天気は頼むことができません。",
+              "ms": "Cuaca tidak boleh diminta daripada kawan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c14-s08",
+        "speaker": "アイナ",
+        "text": "わかりました。{楽|たの}しみ‿ですね。{晴|は}れたら いい‿ですね。",
+        "meaning": {
+          "en": "OK. I'm looking forward to it. I hope it's sunny.",
+          "ms": "Baiklah. Tidak sabar rasanya. Harap-harap cerah."
+        },
+        "wrong": [
+          {
+            "text": "わかりました。{残念|ざんねん}‿ですね。お{大事|だいじ}に。",
+            "why": {
+              "en": "{残念|ざんねん} is for bad news. This is good news.",
+              "ja": "「残念」はよくないときに言います。これはいい話です。",
+              "ms": "{残念|ざんねん} untuk berita buruk. Ini berita baik."
+            }
+          },
+          {
+            "text": "わかりました。きっと {食|た}べすぎました。",
+            "why": {
+              "en": "The trip hasn't happened yet.",
+              "ja": "まだ行っていません。",
+              "ms": "Perjalanan itu belum berlaku."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c14-001",
+      "ja-c14-005",
+      "ja-c14-006",
+      "ja-c14-010",
+      "ja-c14-011",
+      "ja-c14-013",
+      "ja-c14-015",
+      "ja-c14-017",
+      "ja-c14-030",
+      "ja-c14-031",
+      "ja-c14-034",
+      "ja-c14-036",
+      "ja-c14-038",
+      "ja-c14-039",
+      "ja-c14-043",
+      "ja-c14-044",
+      "ja-c14-045",
+      "ja-c14-046",
+      "ja-c14-048",
+      "ja-c14-052"
+    ],
+    "patterns": [
+      "ja-c14-f01",
+      "ja-c14-f02",
+      "ja-c14-f03",
+      "ja-c14-f04",
+      "ja-c14-f05"
+    ]
+  }
+}

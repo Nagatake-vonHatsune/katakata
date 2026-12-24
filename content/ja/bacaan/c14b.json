@@ -1,0 +1,327 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 14,
+  "part": 2,
+  "title": {
+    "text": "{日本|にほん}‿の {季節|きせつ}",
+    "meaning": {
+      "en": "Seasons in Japan",
+      "ms": "Musim di Jepun"
+    }
+  },
+  "setting": {
+    "en": "A page for people who are planning a trip to Japan.",
+    "ja": "日本へ旅行に行く人のためのページです。",
+    "ms": "Halaman untuk orang yang merancang melancong ke Jepun."
+  },
+  "patterns": [
+    "ja-c14-f03",
+    "ja-c14-f04",
+    "ja-c14-f07",
+    "ja-c14-f08"
+  ],
+  "pools": {
+    "season": [
+      {
+        "text": "{春|はる}",
+        "meaning": {
+          "en": "spring",
+          "ja": "春",
+          "ms": "musim bunga"
+        }
+      },
+      {
+        "text": "{秋|あき}",
+        "meaning": {
+          "en": "autumn",
+          "ja": "秋",
+          "ms": "musim luruh"
+        }
+      },
+      {
+        "text": "{冬|ふゆ}",
+        "meaning": {
+          "en": "winter",
+          "ja": "冬",
+          "ms": "musim sejuk"
+        }
+      }
+    ],
+    "see": [
+      {
+        "text": "{山|やま}",
+        "meaning": {
+          "en": "the mountains",
+          "ja": "山",
+          "ms": "gunung"
+        }
+      },
+      {
+        "text": "お{祭|まつ}り",
+        "meaning": {
+          "en": "a festival",
+          "ja": "お祭り",
+          "ms": "pesta"
+        }
+      },
+      {
+        "text": "{湖|みずうみ}",
+        "meaning": {
+          "en": "a lake",
+          "ja": "湖",
+          "ms": "tasik"
+        }
+      }
+    ],
+    "bring": [
+      {
+        "text": "{帽子|ぼうし}",
+        "meaning": {
+          "en": "a hat",
+          "ja": "帽子",
+          "ms": "topi"
+        }
+      },
+      {
+        "text": "{傘|かさ}",
+        "meaning": {
+          "en": "an umbrella",
+          "ja": "傘",
+          "ms": "payung"
+        }
+      },
+      {
+        "text": "{上着|うわぎ}",
+        "meaning": {
+          "en": "a jacket",
+          "ja": "上着",
+          "ms": "jaket"
+        }
+      }
+    ],
+    "city": [
+      {
+        "text": "{京都|きょうと}",
+        "meaning": {
+          "en": "Kyoto",
+          "ja": "京都",
+          "ms": "Kyoto"
+        }
+      },
+      {
+        "text": "{東京|とうきょう}",
+        "meaning": {
+          "en": "Tokyo",
+          "ja": "東京",
+          "ms": "Tokyo"
+        }
+      },
+      {
+        "text": "{大阪|おおさか}",
+        "meaning": {
+          "en": "Osaka",
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{日本|にほん}‿へ {遊|あそ}び‿に {行|い}く {前|まえ}‿に、{季節|きせつ}‿を {考|かんが}えて ください。",
+      "meaning": {
+        "en": "Before you go to Japan for a holiday, think about the season.",
+        "ms": "Sebelum pergi bercuti ke Jepun, fikirkan musimnya."
+      }
+    },
+    {
+      "text": "{夏|なつ}‿は {蒸|む}し{暑|あつ}い‿ので、わたし‿は {season}‿が いちばん いい‿と {思|おも}います。",
+      "meaning": {
+        "en": "Summer is muggy, so I think {season} is best.",
+        "ms": "Musim panas panas lembap, jadi saya rasa {season} paling baik."
+      }
+    },
+    {
+      "text": "{時間|じかん}‿が あったら、{see}‿を {見|み}‿に {行|い}って ください。",
+      "meaning": {
+        "en": "If you have time, go and see {see}.",
+        "ms": "Jika ada masa, pergilah melihat {see}."
+      }
+    },
+    {
+      "text": "{city}‿は いつも {混|こ}んで います。{月曜日|げつようび}でも、{人|ひと}‿が {多|おお}い‿です。",
+      "meaning": {
+        "en": "{city} is always crowded. There are a lot of people even on Mondays.",
+        "ms": "{city} sentiasa sesak. Ramai orang walaupun hari Isnin."
+      }
+    },
+    {
+      "text": "{天気|てんき}‿が よくて‿も、{bring}‿を {持|も}って{行|い}った ほう‿が いい‿です。",
+      "meaning": {
+        "en": "You should take {bring} even if the weather is good.",
+        "ms": "Lebih baik bawa {bring} walaupun cuaca baik."
+      }
+    },
+    {
+      "text": "{台風|たいふう}‿が {来|き}たら、{無理|むり}‿を しないで ください。",
+      "meaning": {
+        "en": "If a typhoon comes, don't push yourself.",
+        "ms": "Jika taufan datang, jangan memaksa diri."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "season",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which season does the writer like best?",
+          "ja": "書いた人は、どの季節がいちばんいいと思っていますか。",
+          "ms": "Musim yang manakah paling baik menurut penulis?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "see",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer say to go and see?",
+          "ja": "何を見に行ったらいいですか。",
+          "ms": "Apakah yang patut dilihat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which city is always crowded?",
+          "ja": "いつも混んでいる町はどこですか。",
+          "ms": "Bandar manakah yang sentiasa sesak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bring",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you take?",
+          "ja": "何を持って行ったほうがいいですか。",
+          "ms": "Apakah yang patut dibawa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "city",
+      "q": {
+        "text": "{city}‿は {人|ひと}‿が {多|おお}い‿です。",
+        "meaning": {
+          "en": "{city} has a lot of people.",
+          "ja": "{city}は人が多いです。",
+          "ms": "{city} ramai orang."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "bring",
+      "q": {
+        "text": "{bring}‿を {持|も}って{行|い}きます。",
+        "meaning": {
+          "en": "You take {bring}.",
+          "ja": "{bring}を持って行きます。",
+          "ms": "Anda membawa {bring}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is summer like?",
+          "ja": "夏はどうですか。",
+          "ms": "Bagaimanakah musim panas?"
+        }
+      },
+      "options": [
+        {
+          "text": "{蒸|む}し{暑|あつ}い‿です。",
+          "meaning": {
+            "en": "Muggy.",
+            "ja": "蒸し暑いです。",
+            "ms": "Panas lembap."
+          }
+        },
+        {
+          "text": "{涼|すず}しい‿です。",
+          "meaning": {
+            "en": "Cool.",
+            "ja": "涼しいです。",
+            "ms": "Nyaman."
+          }
+        },
+        {
+          "text": "{雪|ゆき}‿が {多|おお}い‿です。",
+          "meaning": {
+            "en": "Snowy.",
+            "ja": "雪が多いです。",
+            "ms": "Banyak salji."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What if a typhoon comes?",
+          "ja": "台風が来たら、どうしますか。",
+          "ms": "Apakah yang perlu dibuat jika taufan datang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{山|やま}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "Go to the mountains.",
+            "ja": "山へ行きます。",
+            "ms": "Pergi ke gunung."
+          }
+        },
+        {
+          "text": "すぐ {出|で}かけます。",
+          "meaning": {
+            "en": "Go out right away.",
+            "ja": "すぐ出かけます。",
+            "ms": "Terus keluar."
+          }
+        },
+        {
+          "text": "{無理|むり}‿を しません。",
+          "meaning": {
+            "en": "Don't push yourself.",
+            "ja": "無理をしません。",
+            "ms": "Jangan memaksa diri."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

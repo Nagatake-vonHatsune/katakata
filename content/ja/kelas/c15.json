@@ -1,0 +1,1292 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c15",
+  "chapter": 15,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{駅|えき}‿で なくした かばん",
+    "ja": "忘れ物を探す・人や物の説明",
+    "ms": "Barang hilang: menerangkan orang dan benda"
+  },
+  "can": {
+    "en": "Say which person or thing you mean, describe something you have lost, and say what seems to be so and what ought to be so.",
+    "ja": "どの人、どの物か説明し、なくした物のようすを伝え、「〜のようです」「〜はずです」と考えを言うことができます。",
+    "ms": "Menyatakan orang atau benda yang dimaksudkan, menerangkan barang yang hilang, dan menyatakan apa yang nampaknya atau sepatutnya benar."
+  },
+  "cards": [
+    {
+      "id": "ja-c15-001",
+      "text": "{財布|さいふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wallet, purse",
+        "ja": "お金やカードを入れる物",
+        "ms": "dompet"
+      }
+    },
+    {
+      "id": "ja-c15-002",
+      "text": "スマホ",
+      "pos": "noun",
+      "meaning": {
+        "en": "smartphone",
+        "ja": "ポケットに入れて使う電話",
+        "ms": "telefon pintar"
+      },
+      "note": {
+        "en": "Short for スマートフォン.",
+        "ja": "「スマートフォン」の短い言い方です。",
+        "ms": "Singkatan スマートフォン."
+      }
+    },
+    {
+      "id": "ja-c15-003",
+      "text": "{眼鏡|めがね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "glasses",
+        "ja": "よく見えるように、目にかける物",
+        "ms": "cermin mata"
+      },
+      "note": {
+        "en": "You かけます them.",
+        "ja": "「眼鏡をかけます」と言います。",
+        "ms": "Kata kerjanya かけます."
+      }
+    },
+    {
+      "id": "ja-c15-004",
+      "text": "{時計|とけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "watch, clock",
+        "ja": "時間を見る物",
+        "ms": "jam"
+      }
+    },
+    {
+      "id": "ja-c15-005",
+      "text": "{手袋|てぶくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gloves",
+        "ja": "寒いとき、手にはめる物",
+        "ms": "sarung tangan"
+      }
+    },
+    {
+      "id": "ja-c15-006",
+      "text": "{忘|わす}れ{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "something left behind",
+        "ja": "電車や店に、忘れて置いてきた物",
+        "ms": "barang tertinggal"
+      }
+    },
+    {
+      "id": "ja-c15-007",
+      "text": "{交番|こうばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "police box",
+        "ja": "町にある、警察の人がいる小さい建物",
+        "ms": "pondok polis"
+      },
+      "note": {
+        "en": "On many street corners. Ask the way there, or hand in what you find.",
+        "ja": "道を聞いたり、拾った物を届けたりします。",
+        "ms": "Boleh bertanya jalan atau menyerahkan barang yang dijumpai."
+      }
+    },
+    {
+      "id": "ja-c15-008",
+      "text": "{警察|けいさつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "police",
+        "ja": "町の安全を守る仕事の人たち",
+        "ms": "polis"
+      }
+    },
+    {
+      "id": "ja-c15-009",
+      "text": "{駅員|えきいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "station staff",
+        "ja": "駅で働く人",
+        "ms": "kakitangan stesen"
+      }
+    },
+    {
+      "id": "ja-c15-010",
+      "text": "{改札|かいさつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ticket gate",
+        "ja": "駅で、切符やカードを使って通る所",
+        "ms": "pintu tiket"
+      }
+    },
+    {
+      "id": "ja-c15-011",
+      "text": "ホーム",
+      "pos": "noun",
+      "meaning": {
+        "en": "platform",
+        "ja": "駅で、電車に乗る所",
+        "ms": "platform"
+      }
+    },
+    {
+      "id": "ja-c15-012",
+      "text": "{棚|たな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shelf, rack",
+        "ja": "物を置く、板でできた所",
+        "ms": "rak"
+      }
+    },
+    {
+      "id": "ja-c15-013",
+      "text": "ポケット",
+      "pos": "noun",
+      "meaning": {
+        "en": "pocket",
+        "ja": "服やかばんの、物を入れる小さい所",
+        "ms": "poket"
+      }
+    },
+    {
+      "id": "ja-c15-014",
+      "text": "{引|ひ}き{出|だ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "drawer",
+        "ja": "机などの、引いて開ける箱",
+        "ms": "laci"
+      }
+    },
+    {
+      "id": "ja-c15-015",
+      "text": "{紙|かみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paper",
+        "ja": "字を書く、うすい物",
+        "ms": "kertas"
+      }
+    },
+    {
+      "id": "ja-c15-016",
+      "text": "お{知|し}らせ",
+      "pos": "noun",
+      "meaning": {
+        "en": "notice, announcement",
+        "ja": "みんなに知ってほしいことを書いたもの",
+        "ms": "notis, makluman"
+      }
+    },
+    {
+      "id": "ja-c15-017",
+      "text": "や",
+      "pos": "particle",
+      "meaning": {
+        "en": "and (among other things)",
+        "ja": "「AやB」：ほかにもあります、という意味",
+        "ms": "dan (antara lain)"
+      },
+      "note": {
+        "en": "と names them all; や gives examples.",
+        "ja": "「と」は全部、「や」は例です。",
+        "ms": "と menyebut semuanya; や memberi contoh."
+      }
+    },
+    {
+      "id": "ja-c15-018",
+      "text": "{形|かたち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shape",
+        "ja": "丸い、四角いなど、物の見えるようす",
+        "ms": "bentuk"
+      }
+    },
+    {
+      "id": "ja-c15-019",
+      "text": "{大|おお}きさ",
+      "pos": "noun",
+      "meaning": {
+        "en": "size",
+        "ja": "どのくらい大きいかということ",
+        "ms": "saiz, besarnya"
+      },
+      "note": {
+        "en": "い word without い + さ: {長|なが}さ, {重|おも}さ, {高|たか}さ.",
+        "ja": "「い」を取って「さ」を付けます：長さ、重さ。",
+        "ms": "Kata い tanpa い + さ: {長|なが}さ, {重|おも}さ, {高|たか}さ."
+      },
+      "forms": [
+        "{長|なが}さ",
+        "{重|おも}さ",
+        "{高|たか}さ"
+      ]
+    },
+    {
+      "id": "ja-c15-020",
+      "text": "{茶色|ちゃいろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brown",
+        "ja": "木や土のような色",
+        "ms": "warna perang"
+      }
+    },
+    {
+      "id": "ja-c15-021",
+      "text": "{緑|みどり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "green",
+        "ja": "葉っぱの色",
+        "ms": "warna hijau"
+      }
+    },
+    {
+      "id": "ja-c15-022",
+      "text": "{革|かわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leather",
+        "ja": "牛などの皮で作った物",
+        "ms": "kulit (bahan)"
+      }
+    },
+    {
+      "id": "ja-c15-023",
+      "text": "{髪|かみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hair (on the head)",
+        "ja": "頭にある、長くなるもの",
+        "ms": "rambut"
+      }
+    },
+    {
+      "id": "ja-c15-024",
+      "text": "{背|せ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "height (of a person)",
+        "ja": "人の、足から頭までの長さ",
+        "ms": "ketinggian badan"
+      },
+      "note": {
+        "en": "“Tall” is {背|せ}が {高|たか}いです.",
+        "ja": "「背が高いです」と言います。",
+        "ms": "“Tinggi” ialah {背|せ}が {高|たか}いです."
+      }
+    },
+    {
+      "id": "ja-c15-025",
+      "text": "{男|おとこ}の {人|ひと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "man",
+        "ja": "父や兄のような、大人の人",
+        "ms": "lelaki"
+      },
+      "near": [
+        "{女|おんな}の {人|ひと}"
+      ]
+    },
+    {
+      "id": "ja-c15-026",
+      "text": "{女|おんな}の {人|ひと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "woman",
+        "ja": "母や姉のような、大人の人",
+        "ms": "perempuan, wanita"
+      },
+      "near": [
+        "{男|おとこ}の {人|ひと}"
+      ]
+    },
+    {
+      "id": "ja-c15-027",
+      "text": "{見|み}つけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "find",
+        "ja": "探していた物が、どこにあるかわかること",
+        "ms": "jumpa, menjumpai"
+      },
+      "note": {
+        "en": "You find it, with を. It is found: {見|み}つかります, with が.",
+        "ja": "人が「〜を見つけます」、物が「見つかります」です。",
+        "ms": "Orang menjumpai: を {見|み}つけます. Barang dijumpai: が {見|み}つかります."
+      },
+      "near": [
+        "{見|み}つかります"
+      ]
+    },
+    {
+      "id": "ja-c15-028",
+      "text": "{見|み}つかります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be found, turn up",
+        "ja": "なくなった物が、出てくること",
+        "ms": "dijumpai"
+      },
+      "near": [
+        "{見|み}つけます"
+      ]
+    },
+    {
+      "id": "ja-c15-029",
+      "text": "{拾|ひろ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "pick up (from the ground)",
+        "ja": "落ちている物を、手で取ること",
+        "ms": "kutip, pungut"
+      }
+    },
+    {
+      "id": "ja-c15-030",
+      "text": "{届|とど}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hand in, deliver",
+        "ja": "物を、いるべき所へ持って行くこと",
+        "ms": "serahkan, hantar"
+      }
+    },
+    {
+      "id": "ja-c15-031",
+      "text": "{届|とど}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "arrive (a parcel, a message)",
+        "ja": "送った物が、着くこと",
+        "ms": "sampai (bungkusan, mesej)"
+      }
+    },
+    {
+      "id": "ja-c15-032",
+      "text": "{疲|つか}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get tired",
+        "ja": "力がなくなって、休みたくなること",
+        "ms": "menjadi penat"
+      },
+      "note": {
+        "en": "“I'm tired” is {疲|つか}れました or {疲|つか}れて います.",
+        "ja": "今のことは「疲れました」「疲れています」です。",
+        "ms": "“Saya penat” ialah {疲|つか}れました atau {疲|つか}れて います."
+      }
+    },
+    {
+      "id": "ja-c15-033",
+      "text": "{渡|わた}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "hand over",
+        "ja": "手から手へ、物をあげること",
+        "ms": "beri, hulurkan"
+      }
+    },
+    {
+      "id": "ja-c15-034",
+      "text": "{調|しら}べます",
+      "pos": "verb",
+      "meaning": {
+        "en": "check, look up",
+        "ja": "わからないことを、本やパソコンで見ること",
+        "ms": "periksa, semak"
+      }
+    },
+    {
+      "id": "ja-c15-035",
+      "text": "{覚|おぼ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "memorise; {覚|おぼ}えて います = remember",
+        "ja": "忘れないように、頭に入れること",
+        "ms": "hafal; ingat"
+      },
+      "note": {
+        "en": "“I remember” is {覚|おぼ}えて います.",
+        "ja": "今も頭にあるときは「覚えています」です。",
+        "ms": "“Saya ingat” ialah {覚|おぼ}えて います."
+      }
+    },
+    {
+      "id": "ja-c15-036",
+      "text": "{選|えら}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "choose",
+        "ja": "いくつかの中から、いい物を取ること",
+        "ms": "pilih"
+      }
+    },
+    {
+      "id": "ja-c15-037",
+      "text": "かけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put on, wear (glasses)",
+        "ja": "眼鏡を目に付けること",
+        "ms": "pakai (cermin mata)"
+      }
+    },
+    {
+      "id": "ja-c15-038",
+      "text": "かぶります",
+      "pos": "verb",
+      "meaning": {
+        "en": "put on, wear (a hat)",
+        "ja": "帽子を頭にのせること",
+        "ms": "pakai (topi)"
+      }
+    },
+    {
+      "id": "ja-c15-039",
+      "text": "{付|つ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be attached, come with",
+        "ja": "物に、ほかの物がいっしょにあること",
+        "ms": "ada, terlekat"
+      },
+      "note": {
+        "en": "Mostly {付|つ}いて います: {鍵|かぎ}が {付|つ}いて います.",
+        "ja": "「鍵が付いています」と使います。",
+        "ms": "Biasanya {付|つ}いて います: {鍵|かぎ}が {付|つ}いて います."
+      }
+    },
+    {
+      "id": "ja-c15-040",
+      "text": "{似|に}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "look like, resemble",
+        "ja": "顔や形が、同じように見えること",
+        "ms": "serupa, mirip"
+      },
+      "note": {
+        "en": "{母|はは}に {似|に}て います: I look like my mother.",
+        "ja": "「母に似ています」と使います。",
+        "ms": "{母|はは}に {似|に}て います: Saya mirip emak."
+      }
+    },
+    {
+      "id": "ja-c15-041",
+      "text": "{丸|まる}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "round",
+        "ja": "ボールや月のような形のようす",
+        "ms": "bulat"
+      },
+      "near": [
+        "{四角|しかく}い"
+      ]
+    },
+    {
+      "id": "ja-c15-042",
+      "text": "{四角|しかく}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "square",
+        "ja": "箱のような形のようす",
+        "ms": "segi empat"
+      },
+      "near": [
+        "{丸|まる}い"
+      ]
+    },
+    {
+      "id": "ja-c15-043",
+      "text": "{珍|めずら}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "rare, unusual",
+        "ja": "あまり見ないようす",
+        "ms": "jarang ada, luar biasa"
+      }
+    },
+    {
+      "id": "ja-c15-044",
+      "text": "{別|べつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "another, different",
+        "ja": "同じではないようす",
+        "ms": "lain, berlainan"
+      },
+      "note": {
+        "en": "It takes の before a noun: {別|べつ}の {店|みせ}.",
+        "ja": "名詞の前は「別の」です。",
+        "ms": "Sebelum kata nama: {別|べつ}の."
+      }
+    },
+    {
+      "id": "ja-c15-045",
+      "text": "どの",
+      "pos": "determiner",
+      "meaning": {
+        "en": "which (…)",
+        "ja": "たくさんの中の一つを聞くことば",
+        "ms": "yang mana"
+      },
+      "note": {
+        "en": "Always with a noun: どの かばん. On its own, どれ.",
+        "ja": "後ろに名詞が来ます。一つだけなら「どれ」です。",
+        "ms": "Sentiasa dengan kata nama: どの かばん. Berseorangan: どれ."
+      }
+    },
+    {
+      "id": "ja-c15-046",
+      "text": "という",
+      "pos": "phrase",
+      "meaning": {
+        "en": "called, named",
+        "ja": "名前を教えるときのことば",
+        "ms": "bernama, yang dipanggil"
+      },
+      "note": {
+        "en": "さくらという {店|みせ}: a shop called Sakura. For things the listener may not know.",
+        "ja": "相手が知らないかもしれない名前に使います。",
+        "ms": "さくらという {店|みせ}: kedai bernama Sakura. Untuk nama yang mungkin pendengar tidak tahu."
+      }
+    },
+    {
+      "id": "ja-c15-047",
+      "text": "ようです",
+      "pos": "copula",
+      "meaning": {
+        "en": "it seems that",
+        "ja": "見たり聞いたりして、そう考えるとき",
+        "ms": "nampaknya, seolah-olah"
+      },
+      "note": {
+        "en": "After a noun, のようです: {忘|わす}れ{物|もの}のようです. With friends, みたいです.",
+        "ja": "名詞は「のようです」。友だちには「みたいです」も使います。",
+        "ms": "Selepas kata nama: のようです. Dengan kawan: みたいです."
+      }
+    },
+    {
+      "id": "ja-c15-048",
+      "text": "はず",
+      "pos": "noun",
+      "meaning": {
+        "en": "ought to be, should be",
+        "ja": "理由があって、そうだと強く思うこと",
+        "ms": "sepatutnya, mesti"
+      },
+      "note": {
+        "en": "You have a reason for it: {鍵|かぎ}は かばんに ある はずです.",
+        "ja": "理由があるときに使います。",
+        "ms": "Ada sebabnya: {鍵|かぎ}は かばんに ある はずです."
+      }
+    },
+    {
+      "id": "ja-c15-049",
+      "text": "ちょっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a little, a moment",
+        "ja": "少し。短い時間",
+        "ms": "sekejap, sedikit"
+      },
+      "note": {
+        "en": "Also a soft “no”: すみません、{土曜日|どようび}は ちょっと…",
+        "ja": "「土曜日はちょっと…」は、やさしい断り方です。",
+        "ms": "Juga penolakan lembut: {土曜日|どようび}は ちょっと…"
+      }
+    },
+    {
+      "id": "ja-c15-050",
+      "text": "だいたい",
+      "pos": "adverb",
+      "meaning": {
+        "en": "roughly, mostly",
+        "ja": "ほとんど全部。「ちょうど」ではないようす",
+        "ms": "lebih kurang"
+      }
+    },
+    {
+      "id": "ja-c15-051",
+      "text": "{全然|ぜんぜん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "not at all (with a negative)",
+        "ja": "少しも〜ない、という意味",
+        "ms": "langsung tidak"
+      },
+      "note": {
+        "en": "Followed by a negative: {全然|ぜんぜん} わかりません.",
+        "ja": "後ろは「ません」です。",
+        "ms": "Diikuti bentuk nafi: {全然|ぜんぜん} わかりません."
+      }
+    },
+    {
+      "id": "ja-c15-052",
+      "text": "まだまだ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "still a long way to go",
+        "ja": "もっと時間や練習がいるようす",
+        "ms": "masih jauh lagi"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c15-f01",
+      "pattern": "___て いる {人|ひと}",
+      "sentences": [
+        {
+          "text": "{眼鏡|めがね}‿を かけて いる {人|ひと}‿は {田中|たなか}さん‿です。",
+          "meaning": {
+            "en": "The person wearing glasses is Tanaka-san.",
+            "ja": "写真を見て、だれか教えます",
+            "ms": "Orang yang memakai cermin mata itu Tanaka-san."
+          }
+        },
+        {
+          "text": "あそこ‿で {電話|でんわ}して いる {人|ひと}‿は だれ‿ですか。",
+          "meaning": {
+            "en": "Who is the person on the phone over there?",
+            "ja": "知らない人のことを聞きます",
+            "ms": "Siapakah orang yang sedang bertelefon di sana?"
+          }
+        },
+        {
+          "text": "{赤|あか}い {帽子|ぼうし}‿を かぶって いる {子|こ}ども‿は わたし‿の {息子|むすこ}‿です。",
+          "meaning": {
+            "en": "The child in the red hat is my son.",
+            "ja": "公園で、家族を教えます",
+            "ms": "Budak yang memakai topi merah itu anak lelaki saya."
+          }
+        },
+        {
+          "text": "となり‿に {住|す}んで いる {人|ひと}‿は {親切|しんせつ}‿です。",
+          "meaning": {
+            "en": "The person who lives next door is kind.",
+            "ja": "近所の人の話です",
+            "ms": "Orang yang tinggal di sebelah baik hati."
+          }
+        },
+        {
+          "text": "{傘|かさ}‿を {持|も}って いない {人|ひと}‿は います‿か。",
+          "meaning": {
+            "en": "Is there anyone who has no umbrella?",
+            "ja": "急に雨が降って、みんなに聞きます",
+            "ms": "Ada sesiapa yang tidak membawa payung?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f02",
+      "pattern": "___た ___",
+      "sentences": [
+        {
+          "text": "これ‿は {昨日|きのう} {買|か}った {傘|かさ}‿です。",
+          "meaning": {
+            "en": "This is the umbrella I bought yesterday.",
+            "ja": "新しい物を友だちに見せます",
+            "ms": "Ini payung yang saya beli semalam."
+          }
+        },
+        {
+          "text": "{母|はは}‿に もらった {時計|とけい}‿を なくしました。",
+          "meaning": {
+            "en": "I've lost the watch my mother gave me.",
+            "ja": "家族からの大切な物の話です",
+            "ms": "Saya kehilangan jam yang diberi oleh emak."
+          }
+        },
+        {
+          "text": "{駅|えき}‿で {拾|ひろ}った {財布|さいふ}‿を {交番|こうばん}‿に {届|とど}けました。",
+          "meaning": {
+            "en": "I handed in the wallet I found at the station to the police box.",
+            "ja": "落ちていた物をどうしたか話します",
+            "ms": "Saya menyerahkan dompet yang dikutip di stesen ke pondok polis."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう} {行|い}った {店|みせ}‿は とても よかった‿です。",
+          "meaning": {
+            "en": "The restaurant I went to last week was very good.",
+            "ja": "おいしかった所を思い出します",
+            "ms": "Restoran yang saya pergi minggu lepas sangat bagus."
+          }
+        },
+        {
+          "text": "わたし‿が {作|つく}った ケーキ‿です。どうぞ。",
+          "meaning": {
+            "en": "It's a cake I made. Please have some.",
+            "ja": "自分の料理をすすめます",
+            "ms": "Ini kek yang saya buat. Silakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f03",
+      "pattern": "___という ___",
+      "sentences": [
+        {
+          "text": "さくらという レストラン‿を {知|し}って います‿か。",
+          "meaning": {
+            "en": "Do you know a restaurant called Sakura?",
+            "ja": "名前を言って、場所を聞きます",
+            "ms": "Awak tahu restoran bernama Sakura?"
+          }
+        },
+        {
+          "text": "{鈴木|すずき}さんという {人|ひと}‿から {電話|でんわ}‿が ありました。",
+          "meaning": {
+            "en": "There was a call from someone called Suzuki.",
+            "ja": "知らない人からの電話を、同僚に知らせます",
+            "ms": "Ada panggilan daripada orang bernama Suzuki."
+          }
+        },
+        {
+          "text": "これ‿は {日本|にほん}{語|ご}‿で {何|なん}という {花|はな}‿ですか。",
+          "meaning": {
+            "en": "What is this flower called in Japanese?",
+            "ja": "公園で、名前を聞きます",
+            "ms": "Apa nama bunga ini dalam bahasa Jepun?"
+          }
+        },
+        {
+          "text": "イポーという {町|まち}‿で {生|う}まれました。",
+          "meaning": {
+            "en": "I was born in a town called Ipoh.",
+            "ja": "日本の人に、国の町を紹介します",
+            "ms": "Saya lahir di bandar bernama Ipoh."
+          }
+        },
+        {
+          "text": "{雪|ゆき}という {名前|なまえ}‿の {犬|いぬ}‿が います。",
+          "meaning": {
+            "en": "I have a dog called Yuki.",
+            "ja": "白い動物の名前を教えます",
+            "ms": "Saya ada seekor anjing bernama Yuki."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f04",
+      "pattern": "___はずです。",
+      "sentences": [
+        {
+          "text": "{鍵|かぎ}‿は かばん‿の {中|なか}‿に ある はず‿です。",
+          "meaning": {
+            "en": "The key should be in the bag.",
+            "ja": "今朝入れたことを覚えています",
+            "ms": "Kunci itu sepatutnya ada di dalam beg."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿は {今日|きょう} {来|く}る はず‿です。",
+          "meaning": {
+            "en": "Tanaka-san should be coming today.",
+            "ja": "昨日、行くと言っていました",
+            "ms": "Tanaka-san sepatutnya datang hari ini."
+          }
+        },
+        {
+          "text": "{財布|さいふ}‿は もう {見|み}つかった はず‿です。",
+          "meaning": {
+            "en": "The wallet should have been found by now.",
+            "ja": "駅員から電話があったと聞きました",
+            "ms": "Dompet itu sepatutnya sudah dijumpai."
+          }
+        },
+        {
+          "text": "{店|みせ}‿は まだ {開|あ}いて いる はず‿です。",
+          "meaning": {
+            "en": "The shop should still be open.",
+            "ja": "閉まるのは9時で、今は8時です",
+            "ms": "Kedai itu sepatutnya masih buka."
+          }
+        },
+        {
+          "text": "この {部屋|へや}‿は {静|しず}か‿な はず‿です。",
+          "meaning": {
+            "en": "This room should be quiet.",
+            "ja": "道から遠い所を選びました",
+            "ms": "Bilik ini sepatutnya senyap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f05",
+      "pattern": "___ようです。/ ___の ようです。",
+      "sentences": [
+        {
+          "text": "これ‿は だれ‿かの {忘|わす}れ{物|もの}‿の ようです。",
+          "meaning": {
+            "en": "This seems to be something someone left behind.",
+            "ja": "いすの上に、かばんが一つあります",
+            "ms": "Nampaknya ini barang seseorang yang tertinggal."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿に だれ‿も いない ようです。",
+          "meaning": {
+            "en": "There seems to be nobody in the room.",
+            "ja": "電気が消えていて、音がしません",
+            "ms": "Nampaknya tiada sesiapa di dalam bilik."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿は {疲|つか}れて いる ようです。",
+          "meaning": {
+            "en": "Tanaka-san seems tired.",
+            "ja": "目を閉じて、あまり話しません",
+            "ms": "Tanaka-san nampaknya penat."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿は もう {出|で}た ようです。",
+          "meaning": {
+            "en": "It seems the train has already left.",
+            "ja": "ホームに人がいません",
+            "ms": "Nampaknya kereta api sudah bertolak."
+          }
+        },
+        {
+          "text": "{駅員|えきいん}‿は わたし‿の かばん‿を {見|み}つけた ようです。",
+          "meaning": {
+            "en": "It seems the station staff have found my bag.",
+            "ja": "「すぐ来てください」と電話がありました",
+            "ms": "Nampaknya kakitangan stesen sudah menjumpai beg saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f06",
+      "pattern": "___て あります。",
+      "sentences": [
+        {
+          "text": "{財布|さいふ}‿の {中|なか}‿に {名前|なまえ}‿が {書|か}いて あります。",
+          "meaning": {
+            "en": "My name is written inside the wallet.",
+            "ja": "だれの物か、わかるようにしました",
+            "ms": "Nama saya tertulis di dalam dompet."
+          }
+        },
+        {
+          "text": "{棚|たな}‿の {上|うえ}‿に {箱|はこ}‿が {置|お}いて あります。",
+          "meaning": {
+            "en": "A box has been put on the shelf.",
+            "ja": "だれかが置いた物の話です",
+            "ms": "Sebuah kotak diletakkan di atas rak."
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿は もう {買|か}って あります。",
+          "meaning": {
+            "en": "The tickets have already been bought.",
+            "ja": "旅行の準備はできています",
+            "ms": "Tiket sudah dibeli."
+          }
+        },
+        {
+          "text": "{窓|まど}‿が {開|あ}けて あります。",
+          "meaning": {
+            "en": "The window has been left open.",
+            "ja": "暑いので、だれかがそうしました",
+            "ms": "Tingkap dibiarkan terbuka."
+          }
+        },
+        {
+          "text": "{入口|いりぐち}‿に {地図|ちず}‿が {出|だ}して あります。",
+          "meaning": {
+            "en": "There's a map put out at the entrance.",
+            "ja": "道がわからない人のためです",
+            "ms": "Peta disediakan di pintu masuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f07",
+      "pattern": "___が ___い ___",
+      "sentences": [
+        {
+          "text": "{髪|かみ}‿が {長|なが}い {女|おんな}の {人|ひと}‿を {見|み}ました‿か。",
+          "meaning": {
+            "en": "Did you see a woman with long hair?",
+            "ja": "人を探していて、ようすを言います",
+            "ms": "Awak nampak perempuan berambut panjang?"
+          }
+        },
+        {
+          "text": "{背|せ}‿が {高|たか}い {男|おとこ}の {人|ひと}‿が {待|ま}って います。",
+          "meaning": {
+            "en": "A tall man is waiting.",
+            "ja": "受付から、だれが来たか知らせます",
+            "ms": "Seorang lelaki tinggi sedang menunggu."
+          }
+        },
+        {
+          "text": "{形|かたち}‿が {丸|まる}い {時計|とけい}‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for a round watch.",
+            "ja": "店員に、ほしい物を説明します",
+            "ms": "Saya mencari jam yang berbentuk bulat."
+          }
+        },
+        {
+          "text": "{色|いろ}‿が きれい‿な {傘|かさ}‿ですね。",
+          "meaning": {
+            "en": "What a beautifully coloured umbrella.",
+            "ja": "友だちの新しい物をほめます",
+            "ms": "Cantiknya warna payung itu."
+          }
+        },
+        {
+          "text": "ポケット‿が {多|おお}い かばん‿が {便利|べんり}‿です。",
+          "meaning": {
+            "en": "A bag with a lot of pockets is handy.",
+            "ja": "旅行の買い物の話です",
+            "ms": "Beg yang banyak poket memudahkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c15-f08",
+      "pattern": "___を {見|み}ませんでしたか。",
+      "sentences": [
+        {
+          "text": "すみません、{黒|くろ}い {財布|さいふ}‿を {見|み}ませんでした‿か。",
+          "meaning": {
+            "en": "Excuse me, have you seen a black wallet?",
+            "ja": "忘れた物を、店の人に聞きます",
+            "ms": "Maaf, awak ada nampak dompet hitam?"
+          }
+        },
+        {
+          "text": "どんな かばん‿ですか。{茶色|ちゃいろ}‿で、{四角|しかく}い かばん‿です。",
+          "meaning": {
+            "en": "What kind of bag is it? It's a brown, square bag.",
+            "ja": "駅員の質問に答えます",
+            "ms": "Beg yang bagaimana? Beg segi empat berwarna perang."
+          }
+        },
+        {
+          "text": "どの {電車|でんしゃ}‿に {乗|の}りました‿か。",
+          "meaning": {
+            "en": "Which train did you take?",
+            "ja": "忘れ物を調べるための質問です",
+            "ms": "Kereta api yang mana awak naik?"
+          }
+        },
+        {
+          "text": "{大|おお}きさ‿は どのぐらい‿ですか。",
+          "meaning": {
+            "en": "How big is it?",
+            "ja": "物のようすを聞きます",
+            "ms": "Berapa besar saiznya?"
+          }
+        },
+        {
+          "text": "{見|み}つかったら、{電話|でんわ}して いただけませんか。",
+          "meaning": {
+            "en": "Could you possibly call me if it turns up?",
+            "ja": "帰る前に、駅員に頼みます",
+            "ms": "Bolehkah tuan telefon saya jika dijumpai?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the lost property counter",
+      "ja": "駅の忘れ物の窓口で",
+      "ms": "Di kaunter barang hilang"
+    },
+    "lines": [
+      {
+        "id": "ja-c15-s01",
+        "speaker": "ファラ",
+        "text": "すみません、{電車|でんしゃ}‿に {財布|さいふ}‿を {忘|わす}れて しまいました。",
+        "meaning": {
+          "en": "Excuse me, I've left my wallet on the train.",
+          "ms": "Maaf, dompet saya tertinggal di dalam kereta api."
+        }
+      },
+      {
+        "id": "ja-c15-s02",
+        "speaker": "{駅員|えきいん}",
+        "text": "そうです‿か。{何時|なんじ}‿の {電車|でんしゃ}‿に {乗|の}りました‿か。",
+        "meaning": {
+          "en": "I see. Which train did you take, at what time?",
+          "ms": "Begitu. Awak naik kereta api pukul berapa?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。よかった‿ですね。{何|なに}‿を {食|た}べました‿か。",
+            "why": {
+              "en": "Losing a wallet is no happy news.",
+              "ja": "財布をなくしたのは、うれしい話ではありません。",
+              "ms": "Kehilangan dompet bukan berita gembira."
+            }
+          },
+          {
+            "text": "そうです‿か。{財布|さいふ}‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "{何歳|なんさい} asks for age.",
+              "ja": "「何歳」は年齢を聞きます。",
+              "ms": "{何歳|なんさい} bertanya umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s03",
+        "speaker": "ファラ",
+        "text": "{8時|はちじ}{半|はん}ごろ‿の {電車|でんしゃ}‿です。いちばん {前|まえ}‿に {座|すわ}りました。",
+        "meaning": {
+          "en": "The one around half past eight. I sat right at the front.",
+          "ms": "Yang sekitar pukul lapan setengah. Saya duduk di bahagian paling depan."
+        },
+        "wrong": [
+          {
+            "text": "{8時|はちじ}{半|はん}‿までの {時計|とけい}‿です。いちばん {前|まえ}‿に {泳|およ}ぎました。",
+            "why": {
+              "en": "The question is about a train, and nobody swims in it.",
+              "ja": "電車の話です。電車の中で泳ぎません。",
+              "ms": "Soalannya tentang kereta api, dan tiada orang berenang di dalamnya."
+            }
+          },
+          {
+            "text": "{8人|はちにん}‿です。みんな {元気|げんき}‿です。",
+            "why": {
+              "en": "He asked what time, not how many people.",
+              "ja": "時間を聞かれました。人の数ではありません。",
+              "ms": "Dia bertanya pukul berapa, bukan berapa orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s04",
+        "speaker": "{駅員|えきいん}",
+        "text": "どんな {財布|さいふ}‿ですか。{色|いろ}‿や {形|かたち}‿を {教|おし}えて ください。",
+        "meaning": {
+          "en": "What kind of wallet is it? Please tell me the colour and the shape.",
+          "ms": "Dompet yang bagaimana? Tolong beritahu warna dan bentuknya."
+        },
+        "wrong": [
+          {
+            "text": "どんな {財布|さいふ}‿ですか。いくら {買|か}いたい‿ですか。",
+            "why": {
+              "en": "Farah has lost a wallet. She is not shopping for one.",
+              "ja": "ファラさんは財布をなくしました。買い物ではありません。",
+              "ms": "Farah kehilangan dompet, bukan hendak membeli."
+            }
+          },
+          {
+            "text": "どの {財布|さいふ}‿を {捨|す}てました‿か。",
+            "why": {
+              "en": "She forgot it. She did not throw it away.",
+              "ja": "忘れたのです。捨てたのではありません。",
+              "ms": "Dompet itu tertinggal, bukan dibuang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s05",
+        "speaker": "ファラ",
+        "text": "{茶色|ちゃいろ}‿で、{四角|しかく}い {財布|さいふ}‿です。{母|はは}‿に もらった {物|もの}‿なんです。",
+        "meaning": {
+          "en": "It's a brown, square wallet. My mother gave it to me.",
+          "ms": "Dompet segi empat berwarna perang. Pemberian emak saya."
+        },
+        "wrong": [
+          {
+            "text": "{緑|みどり}‿です。わたし‿は {背|せ}‿が {高|たか}い‿です。",
+            "why": {
+              "en": "Your own height does not help to find a wallet.",
+              "ja": "自分の背の高さは、財布を探す助けになりません。",
+              "ms": "Ketinggian anda tidak membantu mencari dompet."
+            }
+          },
+          {
+            "text": "おいしい {財布|さいふ}‿です。{母|はは}‿が {食|た}べました。",
+            "why": {
+              "en": "おいしい is about food.",
+              "ja": "「おいしい」は食べ物に使います。",
+              "ms": "おいしい untuk makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s06",
+        "speaker": "{駅員|えきいん}",
+        "text": "{中|なか}‿に {名前|なまえ}‿が {書|か}いて あります‿か。",
+        "meaning": {
+          "en": "Is your name written inside?",
+          "ms": "Nama awak ada tertulis di dalamnya?"
+        },
+        "wrong": [
+          {
+            "text": "{中|なか}‿に {名前|なまえ}‿が {食|た}べて あります‿か。",
+            "why": {
+              "en": "A name is written: {書|か}いて あります.",
+              "ja": "名前は「書いてあります」です。",
+              "ms": "Nama ditulis: {書|か}いて あります."
+            }
+          },
+          {
+            "text": "{中|なか}‿に だれ‿が {住|す}んで います‿か。",
+            "why": {
+              "en": "Nobody lives in a wallet.",
+              "ja": "財布の中に人は住みません。",
+              "ms": "Tiada orang tinggal di dalam dompet."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s07",
+        "speaker": "ファラ",
+        "text": "はい。ファラという {名前|なまえ}‿の カード‿が {入|はい}って いる はず‿です。",
+        "meaning": {
+          "en": "Yes. There should be a card in it with the name Farah.",
+          "ms": "Ya. Sepatutnya ada kad dengan nama Farah di dalamnya."
+        },
+        "wrong": [
+          {
+            "text": "はい。ファラさんという わたし‿は カード‿です。",
+            "why": {
+              "en": "You are not a card, and no さん for yourself.",
+              "ja": "あなたはカードではありません。自分に「さん」は付けません。",
+              "ms": "Anda bukan kad, dan tiada さん untuk diri sendiri."
+            }
+          },
+          {
+            "text": "いいえ。カード‿は {全然|ぜんぜん} あります。",
+            "why": {
+              "en": "{全然|ぜんぜん} goes with a negative.",
+              "ja": "「全然」の後ろは「ありません」などです。",
+              "ms": "{全然|ぜんぜん} digunakan dengan bentuk nafi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s08",
+        "speaker": "{駅員|えきいん}",
+        "text": "{調|しら}べて みます。…あ、さっき {届|とど}いた {財布|さいふ}‿の ようです。これ‿ですか。",
+        "meaning": {
+          "en": "Let me check. … Ah, it seems to be the wallet that came in a moment ago. Is this it?",
+          "ms": "Saya semak dahulu. … Ah, nampaknya dompet yang diserahkan tadi. Yang inikah?"
+        },
+        "wrong": [
+          {
+            "text": "{調|しら}べて みます。…すみません、{明日|あした}‿は {雨|あめ}‿の ようです。",
+            "why": {
+              "en": "She is waiting to hear about the wallet.",
+              "ja": "財布の答えを待っています。",
+              "ms": "Dia menunggu jawapan tentang dompet."
+            }
+          },
+          {
+            "text": "{調|しら}べて しまいました。{財布|さいふ}‿は きらい‿です。",
+            "why": {
+              "en": "What you like does not matter here.",
+              "ja": "好きかどうかは関係ありません。",
+              "ms": "Suka atau tidak bukan soalnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c15-s09",
+        "speaker": "ファラ",
+        "text": "はい、それ‿です。よかった‿です。{拾|ひろ}った {人|ひと}‿に {会|あ}いたい‿です。",
+        "meaning": {
+          "en": "Yes, that's it. What a relief. I'd like to meet the person who found it.",
+          "ms": "Ya, itulah dia. Leganya. Saya mahu berjumpa orang yang mengutipnya."
+        },
+        "wrong": [
+          {
+            "text": "はい、それ‿です。{残念|ざんねん}‿ですね。{捨|す}てて ください。",
+            "why": {
+              "en": "She has just got it back.",
+              "ja": "財布がもどったところです。",
+              "ms": "Dia baru mendapatnya semula."
+            }
+          },
+          {
+            "text": "いいえ、それ‿は {駅|えき}‿です。",
+            "why": {
+              "en": "A wallet is not a station.",
+              "ja": "財布は駅ではありません。",
+              "ms": "Dompet bukan stesen."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c15-001",
+      "ja-c15-002",
+      "ja-c15-006",
+      "ja-c15-007",
+      "ja-c15-009",
+      "ja-c15-018",
+      "ja-c15-023",
+      "ja-c15-024",
+      "ja-c15-025",
+      "ja-c15-026",
+      "ja-c15-027",
+      "ja-c15-028",
+      "ja-c15-029",
+      "ja-c15-030",
+      "ja-c15-034",
+      "ja-c15-037",
+      "ja-c15-041",
+      "ja-c15-045",
+      "ja-c15-046",
+      "ja-c15-047",
+      "ja-c15-048"
+    ],
+    "patterns": [
+      "ja-c15-f01",
+      "ja-c15-f02",
+      "ja-c15-f03",
+      "ja-c15-f04",
+      "ja-c15-f05"
+    ]
+  }
+}
