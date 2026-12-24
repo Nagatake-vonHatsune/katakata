@@ -42,9 +42,9 @@ function learner(settings, course) {
   for (const lang of ['ms', 'en']) {
     const c1 = pack(lang, 1);
     for (const c of c1.cards) srs[c.id] = known();
-    for (const f of c1.frames) frames[f.id] = { tries: 1, correct: 1 };
+    for (const f of c1.frames ?? c1.patterns) frames[f.id] = { tries: 1, correct: 1 };
     pack(lang, 2).cards.slice(1, 13).forEach((c, i) => (srs[c.id] = i % 2 ? due() : known()));
-    srs[pack(lang, 18).cards[0].id] = known(); // the last chapter begun: every trainer is open
+    srs[pack(lang, lang === 'ms' ? 17 : 18).cards[0].id] = known(); // the last chapter with words begun: every trainer is open
   }
   for (const c of pack('ja', 1).cards.slice(0, 12)) srs[c.id] = known();
   return {
