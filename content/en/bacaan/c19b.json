@@ -1,0 +1,340 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 19,
+  "part": 2,
+  "title": {
+    "text": "A letter to the landlord",
+    "meaning": {
+      "ja": "大家さんへの手紙",
+      "ms": "Surat kepada tuan rumah"
+    }
+  },
+  "setting": {
+    "en": "A tenant writes to the owner. The contract finishes soon.",
+    "ja": "入居者が大家さんに手紙を書きます。契約がもうすぐ終わります。",
+    "ms": "Seorang penyewa menulis kepada pemilik. Kontraknya hampir tamat."
+  },
+  "patterns": [
+    "en-c19-f01",
+    "en-c19-f02",
+    "en-c19-f04",
+    "en-c19-f07"
+  ],
+  "pools": {
+    "name": [
+      {
+        "text": "Mr Tan",
+        "meaning": {
+          "ja": "タン様",
+          "ms": "Encik Tan"
+        }
+      },
+      {
+        "text": "Ms Devi",
+        "meaning": {
+          "ja": "デヴィ様",
+          "ms": "Cik Devi"
+        }
+      },
+      {
+        "text": "Mr Rahman",
+        "meaning": {
+          "ja": "ラーマン様",
+          "ms": "Encik Rahman"
+        }
+      }
+    ],
+    "years": [
+      {
+        "text": "two years",
+        "meaning": {
+          "ja": "2年",
+          "ms": "dua tahun"
+        }
+      },
+      {
+        "text": "three years",
+        "meaning": {
+          "ja": "3年",
+          "ms": "tiga tahun"
+        }
+      },
+      {
+        "text": "five years",
+        "meaning": {
+          "ja": "5年",
+          "ms": "lima tahun"
+        }
+      }
+    ],
+    "broken": [
+      {
+        "text": "the kitchen sink has been blocked",
+        "meaning": {
+          "ja": "台所の流しが詰まっています",
+          "ms": "sinki dapur tersumbat"
+        }
+      },
+      {
+        "text": "the bedroom window has been broken",
+        "meaning": {
+          "ja": "寝室の窓が壊れています",
+          "ms": "tingkap bilik tidur rosak"
+        }
+      },
+      {
+        "text": "the pipe behind the fridge has been leaking",
+        "meaning": {
+          "ja": "冷蔵庫の裏の配管から水が漏れています",
+          "ms": "paip di belakang peti sejuk bocor"
+        }
+      }
+    ],
+    "raise": [
+      {
+        "text": "100 ringgit",
+        "meaning": {
+          "ja": "100リンギット",
+          "ms": "100 ringgit"
+        }
+      },
+      {
+        "text": "150 ringgit",
+        "meaning": {
+          "ja": "150リンギット",
+          "ms": "150 ringgit"
+        }
+      },
+      {
+        "text": "200 ringgit",
+        "meaning": {
+          "ja": "200リンギット",
+          "ms": "200 ringgit"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "Rabu"
+        }
+      },
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Dear {name}, thank you for your letter about the new contract. We have been living here for {years}, and we have been very happy, so we would like to renew it.",
+      "meaning": {
+        "ja": "{name}、新しい契約についてのお手紙、ありがとうございました。ここに住んで{years}になり、とても満足しておりますので、契約を更新したいと思います。",
+        "ms": "Kepada {name}, terima kasih atas surat tentang kontrak baharu. Sudah {years} kami tinggal di sini dan kami sangat gembira, jadi kami ingin memperbaharuinya."
+      }
+    },
+    {
+      "text": "However, there are two things that we would like to talk about before we sign.",
+      "meaning": {
+        "ja": "ただ、署名する前に、二点ご相談したいことがあります。",
+        "ms": "Walau bagaimanapun, ada dua perkara yang ingin kami bincangkan dengan tuan/puan sebelum kami menandatanganinya."
+      }
+    },
+    {
+      "text": "First, {broken} for three weeks. We contacted the management office twice, but according to them, the owner is responsible for it.",
+      "meaning": {
+        "ja": "一つ目ですが、もう3週間{broken}。管理事務所に二度連絡しましたが、大家さんの責任だと言われました。",
+        "ms": "Pertama, sudah tiga minggu {broken}. Kami sudah dua kali menghubungi pejabat pengurusan, tetapi menurut mereka, itu tanggungjawab pemilik."
+      }
+    },
+    {
+      "text": "Could you have it repaired this month? We are worried about more damage, and there is already some mould on the wall.",
+      "meaning": {
+        "ja": "今月中に修理していただけますか。被害が広がるのが心配ですし、壁にはもうかびが出ています。",
+        "ms": "Bolehkah ia dibaiki bulan ini? Kami bimbang kerosakan bertambah teruk, dan sudah ada kulat pada dinding."
+      }
+    },
+    {
+      "text": "Second, you wrote that you want to raise the rent by {raise}. If we had a bigger budget, we would accept it, but my wife stopped working recently.",
+      "meaning": {
+        "ja": "二つ目は、家賃を{raise}上げたいというお話です。予算に余裕があればお受けするのですが、妻が最近仕事を辞めました。",
+        "ms": "Kedua, tuan/puan menulis bahawa sewa akan dinaikkan sebanyak {raise}. Kalau bajet kami lebih besar, kami akan terima, tetapi isteri saya baru berhenti kerja."
+      }
+    },
+    {
+      "text": "Even though we can't afford the whole increase, we could pay half of it. Besides, we have always paid on time, and we look after the flat well.",
+      "meaning": {
+        "ja": "値上げ分の全額は難しいのですが、半分ならお支払いできます。それに、家賃はいつも期日に払い、部屋も大切に使ってまいりました。",
+        "ms": "Walaupun kami tidak mampu membayar seluruh kenaikan itu, kami boleh membayar separuh. Selain itu, kami sentiasa membayar tepat pada masanya dan menjaga rumah ini dengan baik."
+      }
+    },
+    {
+      "text": "Would you be free to meet on {day}? You could see the damage, and we could make a decision together.",
+      "meaning": {
+        "ja": "{day}にお会いできますでしょうか。破損の状態を見ていただき、一緒に決められればと思います。",
+        "ms": "Adakah tuan/puan lapang untuk berjumpa pada hari {day}? Tuan/puan boleh melihat kerosakan itu, dan kita boleh membuat keputusan bersama-sama."
+      }
+    },
+    {
+      "text": "We look forward to your reply. Yours, Kenji Yamada",
+      "meaning": {
+        "ja": "お返事をお待ちしております。敬具　山田ケンジ",
+        "ms": "Kami menantikan balasan tuan/puan. Yang benar, Kenji Yamada"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "years",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long have they been living there?",
+          "ja": "どのくらい住んでいますか。",
+          "ms": "Sudah berapa lama mereka tinggal di situ?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "broken",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What needs a repair?",
+          "ja": "修理が必要なのは何ですか。",
+          "ms": "Apakah yang perlu dibaiki?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "raise",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much more does the owner want every month?",
+          "ja": "大家さんは月にいくら上げたいですか。",
+          "ms": "Berapakah kenaikan sewa yang pemilik mahu setiap bulan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does Kenji want to meet?",
+          "ja": "ケンジさんはいつ会いたいですか。",
+          "ms": "Bilakah Kenji mahu berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "raise",
+      "q": {
+        "text": "The owner wants {raise} more every month.",
+        "meaning": {
+          "en": "It is about the new contract.",
+          "ja": "大家さんは毎月{raise}多くほしいと言っています。",
+          "ms": "Pemilik mahu {raise} lebih setiap bulan."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the management office say?",
+          "ja": "管理事務所は何と言っていますか。",
+          "ms": "Apakah kata pejabat pengurusan?"
+        }
+      },
+      "options": [
+        {
+          "text": "They will send someone next week.",
+          "meaning": {
+            "en": "A technician will come.",
+            "ja": "来週人を送る。",
+            "ms": "Mereka akan menghantar orang minggu depan."
+          }
+        },
+        {
+          "text": "The owner has to pay for the repair.",
+          "meaning": {
+            "en": "It isn't their job.",
+            "ja": "修理は大家の責任だ。",
+            "ms": "Pemilik perlu membayar pembaikan itu."
+          }
+        },
+        {
+          "text": "The tenant broke it.",
+          "meaning": {
+            "en": "Kenji has to pay.",
+            "ja": "入居者が壊した。",
+            "ms": "Penyewa yang merosakkannya."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Kenji write this letter?",
+          "ja": "ケンジさんはなぜこの手紙を書きましたか。",
+          "ms": "Mengapakah Kenji menulis surat ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "To give notice.",
+          "meaning": {
+            "en": "They found another place.",
+            "ja": "退去を知らせるため。",
+            "ms": "Untuk memberi notis keluar."
+          }
+        },
+        {
+          "text": "To complain about a neighbour.",
+          "meaning": {
+            "en": "He is noisy.",
+            "ja": "近所の人の苦情を言うため。",
+            "ms": "Untuk mengadu tentang jiran."
+          }
+        },
+        {
+          "text": "To stay, but with a lower rent and a repair.",
+          "meaning": {
+            "en": "They like the place.",
+            "ja": "修理と家賃の相談をして、住み続けるため。",
+            "ms": "Untuk terus tinggal, dengan sewa lebih rendah dan pembaikan."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
