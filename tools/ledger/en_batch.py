@@ -8,6 +8,7 @@
       English row ("row": "E-0093") keeps it and only gains its card ID and place (and the meaning, where the row has none).
   python3 -I tools/ledger/en_batch.py verify plan.json English=read.json Senses=read.json Links=read.json
       Checks a read of the sheet (get_values, the planned ranges) against the plan.
+      --first 52 plans only the cards from number 52 on (words added to a chapter later).
   python3 -I tools/ledger/en_batch.py apply plan.json
       Adds the planned rows to the snapshots in content/ledger/ (sorted by ID, so batches from two branches merge).
 """
@@ -40,9 +41,9 @@ def plan(a):
     english = {r[0]: r for r in read_csv('English')[1:]}
     out = {'English': [], 'Senses': [], 'Links': [], 'EnglishCells': []}
     e, s, r = a.e, a.s, a.r
-    origin = 'Sam asked 22 Dec' if a.chapter < 10 else 'Sam asked 24 Dec'
+    origin = 'Sam asked 22 Dec' if a.chapter < 10 and a.first == 1 else 'Sam asked 24 Dec'
     place = f'En Ch{a.chapter}'
-    for c in pack['cards']:
+    for c in pack['cards'][a.first - 1:]:
         info = src[c['id']]
         assert info['word'] == c['text'], c['id']
         if info['row']:
@@ -119,6 +120,7 @@ x.add_argument('chapter', type=int)
 for k in 'esr':
     x.add_argument(f'--{k}', type=int, required=True)
 x.add_argument('--date', required=True)
+x.add_argument('--first', type=int, default=1)
 x.add_argument('--out', required=True)
 x = sub.add_parser('verify')
 x.add_argument('plan')

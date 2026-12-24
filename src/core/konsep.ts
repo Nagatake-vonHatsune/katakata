@@ -47,6 +47,10 @@ export const NAME_MS: Record<string, string> = {
   register: 'Laras bahasa: lisan dan baku, santai dan formal',
   'greetings-self': 'Memberi salam dan memperkenalkan diri',
   'ms-affixes': 'Imbuhan (ber-, meN-, di-, -kan, -i, ter-)',
+  'word-building': 'Membina kata: imbuhan dan kata majmuk',
+  'giving-lending': 'Memberi, meminjamkan dan membantu',
+  'say-tell': 'Kata, beritahu, cakap atau bual',
+  'reported-speech': 'Menyampaikan kata orang',
 };
 /** The concept's name in the interface language. */
 export const conceptName = (c: Concept, ui: Lang): string => (ui === 'ja' ? c.name.ja : (ui === 'ms' && NAME_MS[c.id]) || c.name.en);

@@ -212,8 +212,8 @@ describe('Hanashishou link builder (hsLink)', () => {
 });
 
 describe('every concept renders, in every interface language', () => {
-  it('has the 17 concepts; the list shows each in the interface language, Japanese names as drafts', () => {
-    expect(CONCEPTS).toHaveLength(17);
+  it('has the 21 concepts; the list shows each in the interface language, Japanese names as drafts', () => {
+    expect(CONCEPTS).toHaveLength(21);
     for (const ui of UI) {
       const index = conceptIndex(ui);
       expect(index.map((i) => i.id)).toEqual(CONCEPTS.map((c) => c.id));
@@ -373,7 +373,7 @@ describe('«See the whole ladder» on the drill hubs', () => {
   });
   it('Lanjutan: Simpulan Bahasa and Imbuhan list the concepts whose Malay B1 rungs point at them (Sam, 12 Dec 2026, «Add the links»)', () => {
     expect(ids('simpulan')).toEqual(['describing']);
-    expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes']);
+    expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes', 'word-building', 'giving-lending']);
     const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1;
     expect(b1('ms-affixes')).toEqual([...IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`), '#/lanjut/majmuk/eja', '#/lanjut/majmuk/rapat', 'focus:ms-change/pairs@2', 'focus:ms-change/cause@2']);
     // Kata Majmuk at B1 (23 Dec 2026, Sam left the call to Claude): spelling sets on the affix ladder, places on place-direction, family on greetings-self
