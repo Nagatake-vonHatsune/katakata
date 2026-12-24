@@ -242,9 +242,11 @@ const said = (loc) =>
             const spell = (left, rest) => {
               if (!left) return [];
               for (const w of new Set(rest)) {
-                if (!left.startsWith(w)) continue;
+                // The answer carries no punctuation, so a price tile («1,800円») is matched without its comma.
+                const bare = w.replace(/,/g, '');
+                if (!left.startsWith(bare)) continue;
                 const k = rest.indexOf(w);
-                const more = spell(left.slice(w.length), rest.filter((_, j) => j !== k));
+                const more = spell(left.slice(bare.length), rest.filter((_, j) => j !== k));
                 if (more) return [w, ...more];
               }
               return null;
