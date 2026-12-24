@@ -645,7 +645,7 @@
     },
     {
       "id": "if-will",
-      "pattern": "\\b(?:[Ii]f|[Aa]s soon as|[Uu]ntil) (?:I|you|we|they|he|she|it)(?:['’]ll| will)\\b",
+      "pattern": "(?<!\\b(?:know|sure|asked|asks|wonder|remember|me|him|her|us|them) )\\b(?:[Ii]f|[Aa]s soon as|[Uu]ntil) (?:I|you|we|they|he|she|it)(?:['’]ll| will)\\b",
       "why": "no will after if, as soon as and until"
     },
     {

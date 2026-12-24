@@ -1,0 +1,332 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 18,
+  "part": 2,
+  "title": {
+    "text": "One hour a week",
+    "meaning": {
+      "ja": "週に一時間",
+      "ms": "Satu jam seminggu"
+    }
+  },
+  "setting": {
+    "en": "Mei writes for her company's newsletter.",
+    "ja": "メイさんが社内報に書きました。",
+    "ms": "Mei menulis untuk surat berita syarikatnya."
+  },
+  "patterns": [
+    "en-c18-f01",
+    "en-c18-f02",
+    "en-c18-f03",
+    "en-c18-f05",
+    "en-c18-f06"
+  ],
+  "pools": {
+    "lang": [
+      {
+        "text": "English",
+        "meaning": {
+          "ja": "英語",
+          "ms": "bahasa Inggeris"
+        }
+      },
+      {
+        "text": "Japanese",
+        "meaning": {
+          "ja": "日本語",
+          "ms": "bahasa Jepun"
+        }
+      },
+      {
+        "text": "Malay",
+        "meaning": {
+          "ja": "マレー語",
+          "ms": "bahasa Melayu"
+        }
+      }
+    ],
+    "start": [
+      {
+        "text": "two years ago",
+        "meaning": {
+          "ja": "2年前",
+          "ms": "dua tahun lalu"
+        }
+      },
+      {
+        "text": "last January",
+        "meaning": {
+          "ja": "去年の1月",
+          "ms": "Januari lalu"
+        }
+      },
+      {
+        "text": "eighteen months ago",
+        "meaning": {
+          "ja": "1年半前",
+          "ms": "lapan belas bulan lalu"
+        }
+      }
+    ],
+    "fear": [
+      {
+        "text": "speaking on the phone",
+        "meaning": {
+          "ja": "電話で話すこと",
+          "ms": "bercakap di telefon"
+        }
+      },
+      {
+        "text": "asking questions in a meeting",
+        "meaning": {
+          "ja": "会議で質問すること",
+          "ms": "bertanya soalan dalam mesyuarat"
+        }
+      },
+      {
+        "text": "talking to clients",
+        "meaning": {
+          "ja": "取引先と話すこと",
+          "ms": "bercakap dengan pelanggan"
+        }
+      }
+    ],
+    "minutes": [
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10分",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15分",
+          "ms": "lima belas"
+        }
+      },
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20分",
+          "ms": "dua puluh"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "on the train",
+        "meaning": {
+          "ja": "電車の中",
+          "ms": "di dalam tren"
+        }
+      },
+      {
+        "text": "before breakfast",
+        "meaning": {
+          "ja": "朝食の前",
+          "ms": "sebelum sarapan"
+        }
+      },
+      {
+        "text": "after dinner",
+        "meaning": {
+          "ja": "夕食の後",
+          "ms": "selepas makan malam"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Is one hour a week enough to learn {lang}? I started {start}, and I used to think that the answer was no.",
+      "meaning": {
+        "ja": "週に一時間で{lang}が身につくでしょうか。私は{start}に始めましたが、以前は「無理だ」と思っていました。",
+        "ms": "Cukupkah satu jam seminggu untuk belajar {lang}? Saya bermula {start}, dan dulu saya fikir jawapannya tidak."
+      }
+    },
+    {
+      "text": "I was especially afraid of {fear}. My words were never fast enough.",
+      "meaning": {
+        "ja": "特に怖かったのは{fear}です。言葉がすぐに出てきませんでした。",
+        "ms": "Saya terutamanya takut {fear}. Kata-kata saya tidak pernah cukup cepat."
+      }
+    },
+    {
+      "text": "Then my teacher told me that the lesson was only the start. “What you do between lessons is worth more,” she said.",
+      "meaning": {
+        "ja": "ある時、先生が「授業は始まりにすぎません。授業と授業の間にすることの方が大切です」と教えてくれました。",
+        "ms": "Kemudian guru saya memberitahu bahawa pelajaran itu hanya permulaan. “Apa yang awak buat di antara kelas lebih berharga,” katanya."
+      }
+    },
+    {
+      "text": "So now I practise for {minutes} minutes every day {when}. I listen, I repeat, and I say one sentence about my day.",
+      "meaning": {
+        "ja": "それで今は毎日{when}に{minutes}分練習します。聞いて、くり返して、その日のことを一文で言います。",
+        "ms": "Jadi sekarang saya berlatih {minutes} minit setiap hari {when}. Saya mendengar, mengulang, dan menyebut satu ayat tentang hari saya."
+      }
+    },
+    {
+      "text": "I still make mistakes, and I still don't know why some words are so hard to say. But last week, a visitor told me that my {lang} was clear. In my opinion, that's enough!",
+      "meaning": {
+        "ja": "まだ間違えますし、なぜこんなに言いにくい言葉があるのかもわかりません。でも先週、お客様に「あなたの{lang}はわかりやすい」と言われました。私には、それで十分です！",
+        "ms": "Saya masih membuat kesilapan, dan saya masih tidak tahu mengapa sesetengah perkataan susah disebut. Tetapi minggu lepas, seorang pelawat memberitahu saya bahawa {lang} saya jelas. Pada pendapat saya, itu sudah cukup!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "lang",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which language is Mei learning?",
+          "ja": "メイさんは何語を習っていますか。",
+          "ms": "Bahasa apakah yang Mei belajar?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "start",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did she start?",
+          "ja": "いつ始めましたか。",
+          "ms": "Bilakah dia bermula?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "fear",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was she afraid of?",
+          "ja": "何が怖かったですか。",
+          "ms": "Apakah yang dia takuti?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "minutes",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many minutes does she practise a day?",
+          "ja": "一日に何分練習しますか。",
+          "ms": "Berapa minitkah dia berlatih sehari?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does she practise?",
+          "ja": "いつ練習しますか。",
+          "ms": "Bilakah dia berlatih?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "minutes",
+      "q": {
+        "text": "She only practises on the day of her lesson, for {minutes} minutes.",
+        "meaning": {
+          "en": "She does nothing for six days, then {minutes} minutes.",
+          "ja": "授業の日だけ{minutes}分練習します。",
+          "ms": "Dia berlatih {minutes} minit pada hari kelas sahaja."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the teacher mean?",
+          "ja": "先生は何が言いたかったのですか。",
+          "ms": "Apakah maksud guru itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "The lesson isn't important.",
+          "meaning": {
+            "en": "Don't come.",
+            "ja": "授業は大切ではない。",
+            "ms": "Pelajaran itu tidak penting."
+          }
+        },
+        {
+          "text": "You learn most when you use it every day.",
+          "meaning": {
+            "en": "One hour isn't all.",
+            "ja": "毎日使う時に一番身につく。",
+            "ms": "Kita paling banyak belajar apabila menggunakannya setiap hari."
+          }
+        },
+        {
+          "text": "She should pay more.",
+          "meaning": {
+            "en": "Lessons are cheap.",
+            "ja": "もっと払うべきだ。",
+            "ms": "Dia patut membayar lebih."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does Mei feel about her mistakes now?",
+          "ja": "メイさんは今、自分の間違いをどう思っていますか。",
+          "ms": "Bagaimanakah perasaan Mei tentang kesilapannya sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "She is OK with them.",
+          "meaning": {
+            "en": "People understand her.",
+            "ja": "気にしていない。通じるから。",
+            "ms": "Dia tidak kisah; orang faham."
+          }
+        },
+        {
+          "text": "She wants to stop.",
+          "meaning": {
+            "en": "It's too hard.",
+            "ja": "やめたいと思っている。",
+            "ms": "Dia mahu berhenti."
+          }
+        },
+        {
+          "text": "She makes no mistakes now.",
+          "meaning": {
+            "en": "She is perfect.",
+            "ja": "もう間違えない。",
+            "ms": "Dia tidak lagi membuat kesilapan."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

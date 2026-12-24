@@ -1,0 +1,1450 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c18",
+  "chapter": 18,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Tell me your story",
+    "ja": "あなたの話を聞かせて",
+    "ms": "Ceritakan kisah anda"
+  },
+  "can": {
+    "en": "Keep a real conversation going: tell your story, give an opinion, pass on what people said, and ask again when you don't understand.",
+    "ja": "会話を続けることができます。自分の話をし、意見を言い、人の言ったことを伝え、わからない時は聞き返します。",
+    "ms": "Meneruskan perbualan sebenar: bercerita, memberi pendapat, menyampaikan kata orang, dan bertanya semula apabila tidak faham."
+  },
+  "cards": [
+    {
+      "id": "en-c18-001",
+      "text": "used to",
+      "pos": "verb",
+      "meaning": {
+        "en": "It was true before, for a long time, but not now.",
+        "ja": "以前は〜していた・昔は〜だった",
+        "ms": "dulu (biasa)"
+      },
+      "forms": [
+        "use"
+      ],
+      "note": {
+        "en": "“I used to smoke.” In questions and with didn't, it is “use to”: “Did you use to live here?”",
+        "ja": "I used to smoke. 疑問文と否定文では use to です：Did you use to live here?",
+        "ms": "“I used to smoke.” Dalam soalan dan dengan didn't: “use to”: “Did you use to live here?”"
+      }
+    },
+    {
+      "id": "en-c18-002",
+      "text": "story",
+      "pos": "noun",
+      "meaning": {
+        "en": "What happened, from the start to the end.",
+        "ja": "話・物語",
+        "ms": "cerita, kisah"
+      },
+      "near": [
+        "topic",
+        "conversation"
+      ]
+    },
+    {
+      "id": "en-c18-003",
+      "text": "conversation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Two people talk, and both of them listen.",
+        "ja": "会話",
+        "ms": "perbualan"
+      },
+      "near": [
+        "story",
+        "topic"
+      ]
+    },
+    {
+      "id": "en-c18-004",
+      "text": "topic",
+      "pos": "noun",
+      "meaning": {
+        "en": "What a conversation is about.",
+        "ja": "話題",
+        "ms": "topik"
+      },
+      "near": [
+        "story",
+        "conversation"
+      ]
+    },
+    {
+      "id": "en-c18-005",
+      "text": "listen",
+      "pos": "verb",
+      "meaning": {
+        "en": "To hear with care: listen to music.",
+        "ja": "聞く",
+        "ms": "mendengar"
+      },
+      "note": {
+        "en": "listen to + a person or a thing: “Listen to me.”",
+        "ja": "listen の後には to が要ります：Listen to me.",
+        "ms": "listen to + orang atau benda: “Listen to me.”"
+      }
+    },
+    {
+      "id": "en-c18-006",
+      "text": "opinion",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you think about something.",
+        "ja": "意見",
+        "ms": "pendapat"
+      },
+      "note": {
+        "en": "“In my opinion, …” starts it politely.",
+        "ja": "In my opinion, … で丁寧に意見を始められます。",
+        "ms": "“In my opinion, …” memulakan pendapat dengan sopan."
+      },
+      "near": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "en-c18-007",
+      "text": "disagree",
+      "pos": "verb",
+      "meaning": {
+        "en": "Not to agree.",
+        "ja": "反対する・賛成しない",
+        "ms": "tidak bersetuju"
+      },
+      "note": {
+        "en": "Softer: “I'm not sure about that.”",
+        "ja": "やわらかく言うなら I'm not sure about that. です。",
+        "ms": "Lebih lembut: “I'm not sure about that.”"
+      },
+      "near": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "en-c18-008",
+      "text": "true",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not a lie; it really is like that.",
+        "ja": "本当の",
+        "ms": "benar, betul"
+      }
+    },
+    {
+      "id": "en-c18-009",
+      "text": "believe",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think that something is true.",
+        "ja": "信じる",
+        "ms": "percaya"
+      }
+    },
+    {
+      "id": "en-c18-010",
+      "text": "mean",
+      "pos": "verb",
+      "meaning": {
+        "en": "“What does it mean?” asks for the same idea in easier words.",
+        "ja": "〜という意味だ",
+        "ms": "bermaksud"
+      }
+    },
+    {
+      "id": "en-c18-011",
+      "text": "word",
+      "pos": "noun",
+      "meaning": {
+        "en": "“Dog” is one, and “happy” is another.",
+        "ja": "言葉・単語",
+        "ms": "perkataan"
+      },
+      "near": [
+        "sentence"
+      ]
+    },
+    {
+      "id": "en-c18-012",
+      "text": "sentence",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words together, with a full stop at the end.",
+        "ja": "文",
+        "ms": "ayat"
+      },
+      "near": [
+        "word"
+      ]
+    },
+    {
+      "id": "en-c18-013",
+      "text": "repeat",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say it one more time.",
+        "ja": "くり返す",
+        "ms": "mengulang"
+      }
+    },
+    {
+      "id": "en-c18-014",
+      "text": "spell",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say or write the letters of a word in order.",
+        "ja": "つづりを言う",
+        "ms": "mengeja"
+      }
+    },
+    {
+      "id": "en-c18-015",
+      "text": "clear",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easy to understand, with no confusion.",
+        "ja": "はっきりした、明確な",
+        "ms": "jelas"
+      }
+    },
+    {
+      "id": "en-c18-016",
+      "text": "confused",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not able to understand or think clearly about something.",
+        "ja": "困惑した、混乱した",
+        "ms": "keliru"
+      },
+      "near": [
+        "confident"
+      ]
+    },
+    {
+      "id": "en-c18-017",
+      "text": "guess",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give an answer without being sure.",
+        "ja": "推測する、当てる",
+        "ms": "meneka"
+      },
+      "near": [
+        "as far as I know"
+      ]
+    },
+    {
+      "id": "en-c18-018",
+      "text": "as far as I know",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Based on what I know, but I might not know everything.",
+        "ja": "自分の知る限りでは。すべてを知っているわけではないかもしれない、という含みがある。",
+        "ms": "setahu saya"
+      },
+      "near": [
+        "guess"
+      ]
+    },
+    {
+      "id": "en-c18-019",
+      "text": "I see",
+      "pos": "phrase",
+      "meaning": {
+        "en": "“Now I understand.”",
+        "ja": "なるほど・そうですか",
+        "ms": "oh begitu"
+      },
+      "near": [
+        "exactly"
+      ]
+    },
+    {
+      "id": "en-c18-020",
+      "text": "exactly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "“Yes! That is right.” Also: not more and not less.",
+        "ja": "まさにその通り・ちょうど",
+        "ms": "tepat sekali"
+      },
+      "near": [
+        "I see"
+      ]
+    },
+    {
+      "id": "en-c18-021",
+      "text": "actually",
+      "pos": "adverb",
+      "meaning": {
+        "en": "You say it before something that people don't expect.",
+        "ja": "実は",
+        "ms": "sebenarnya"
+      },
+      "note": {
+        "en": "Not 今 and not ‹sekarang›: “actually” means “in fact”.",
+        "ja": "「今」という意味はありません。「実は」です。",
+        "ms": "Bukan bermaksud ‹sekarang›: “actually” = sebenarnya."
+      }
+    },
+    {
+      "id": "en-c18-022",
+      "text": "for example",
+      "pos": "phrase",
+      "meaning": {
+        "en": "It opens one case: in KL, for example.",
+        "ja": "例えば",
+        "ms": "contohnya"
+      },
+      "near": [
+        "especially"
+      ]
+    },
+    {
+      "id": "en-c18-023",
+      "text": "especially",
+      "pos": "adverb",
+      "meaning": {
+        "en": "More than all the others: I love fruit, especially durian.",
+        "ja": "特に",
+        "ms": "terutamanya"
+      },
+      "near": [
+        "for example"
+      ]
+    },
+    {
+      "id": "en-c18-024",
+      "text": "by the way",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You say it when you change the topic.",
+        "ja": "ところで",
+        "ms": "omong-omong"
+      },
+      "near": [
+        "anyway"
+      ]
+    },
+    {
+      "id": "en-c18-025",
+      "text": "anyway",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It takes you back to the topic, or to the end.",
+        "ja": "とにかく・それはそうと",
+        "ms": "apa-apa pun"
+      },
+      "near": [
+        "by the way"
+      ]
+    },
+    {
+      "id": "en-c18-026",
+      "text": "on the other hand",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Now comes the other side of the idea.",
+        "ja": "その一方で",
+        "ms": "sebaliknya pula"
+      }
+    },
+    {
+      "id": "en-c18-027",
+      "text": "improve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get better, or to make something better.",
+        "ja": "上達する・良くする",
+        "ms": "bertambah baik"
+      },
+      "near": [
+        "practise"
+      ]
+    },
+    {
+      "id": "en-c18-028",
+      "text": "practise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do it again and again until you can.",
+        "ja": "練習する",
+        "ms": "berlatih"
+      },
+      "near": [
+        "improve"
+      ]
+    },
+    {
+      "id": "en-c18-029",
+      "text": "confident",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You believe that you can do it.",
+        "ja": "自信がある",
+        "ms": "yakin"
+      },
+      "near": [
+        "shy",
+        "confused"
+      ]
+    },
+    {
+      "id": "en-c18-030",
+      "text": "goal",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you want to do in the end.",
+        "ja": "目標",
+        "ms": "matlamat"
+      },
+      "near": [
+        "beginner"
+      ]
+    },
+    {
+      "id": "en-c18-031",
+      "text": "beginner",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who has just started to learn.",
+        "ja": "初心者",
+        "ms": "orang yang baru belajar"
+      },
+      "near": [
+        "goal"
+      ]
+    },
+    {
+      "id": "en-c18-032",
+      "text": "become",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start to be: become a doctor.",
+        "ja": "〜になる",
+        "ms": "menjadi"
+      }
+    },
+    {
+      "id": "en-c18-033",
+      "text": "future",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time that hasn't come yet.",
+        "ja": "将来・未来",
+        "ms": "masa depan"
+      },
+      "near": [
+        "past",
+        "nowadays"
+      ]
+    },
+    {
+      "id": "en-c18-034",
+      "text": "past",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time before now.",
+        "ja": "過去",
+        "ms": "masa lampau"
+      },
+      "near": [
+        "future",
+        "nowadays"
+      ]
+    },
+    {
+      "id": "en-c18-035",
+      "text": "nowadays",
+      "pos": "adverb",
+      "meaning": {
+        "en": "These days, not like before.",
+        "ja": "近ごろは・今どき",
+        "ms": "zaman sekarang"
+      },
+      "near": [
+        "past",
+        "future"
+      ]
+    },
+    {
+      "id": "en-c18-036",
+      "text": "online",
+      "pos": "adverb",
+      "meaning": {
+        "en": "On the internet.",
+        "ja": "オンラインで・ネットで",
+        "ms": "dalam talian"
+      }
+    },
+    {
+      "id": "en-c18-037",
+      "text": "village",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very small town, often with rice fields.",
+        "ja": "村",
+        "ms": "kampung"
+      },
+      "near": [
+        "river"
+      ]
+    },
+    {
+      "id": "en-c18-038",
+      "text": "river",
+      "pos": "noun",
+      "meaning": {
+        "en": "Water that goes from the mountains to the sea.",
+        "ja": "川",
+        "ms": "sungai"
+      },
+      "near": [
+        "village"
+      ]
+    },
+    {
+      "id": "en-c18-039",
+      "text": "person",
+      "pos": "noun",
+      "meaning": {
+        "en": "One man or one woman; two are people.",
+        "ja": "人",
+        "ms": "orang"
+      }
+    },
+    {
+      "id": "en-c18-040",
+      "text": "lesson",
+      "pos": "noun",
+      "meaning": {
+        "en": "An hour with a teacher.",
+        "ja": "授業・レッスン",
+        "ms": "pelajaran, kelas"
+      },
+      "near": [
+        "teach"
+      ]
+    },
+    {
+      "id": "en-c18-041",
+      "text": "teach",
+      "pos": "verb",
+      "meaning": {
+        "en": "To help people to learn.",
+        "ja": "教える",
+        "ms": "mengajar"
+      },
+      "near": [
+        "lesson"
+      ]
+    },
+    {
+      "id": "en-c18-042",
+      "text": "hard",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With all your power: work hard.",
+        "ja": "一生懸命に",
+        "ms": "bersungguh-sungguh"
+      },
+      "note": {
+        "en": "“Work hard” is good. “Hardly work” is the opposite!",
+        "ja": "work hard は「一生懸命働く」。hardly work は「ほとんど働かない」で反対の意味です！",
+        "ms": "“Work hard” bagus. “Hardly work” sebaliknya!"
+      }
+    },
+    {
+      "id": "en-c18-043",
+      "text": "funny",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It makes you laugh.",
+        "ja": "おもしろい・おかしい",
+        "ms": "lucu, kelakar"
+      },
+      "near": [
+        "bored"
+      ]
+    },
+    {
+      "id": "en-c18-044",
+      "text": "dangerous",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can get hurt there.",
+        "ja": "危ない",
+        "ms": "berbahaya"
+      },
+      "near": [
+        "safe"
+      ]
+    },
+    {
+      "id": "en-c18-045",
+      "text": "bored",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nothing is interesting, and time is slow.",
+        "ja": "退屈した",
+        "ms": "bosan"
+      },
+      "note": {
+        "en": "You are bored; the film is boring.",
+        "ja": "人は bored、映画は boring です。",
+        "ms": "Orang: bored. Filem: boring."
+      },
+      "near": [
+        "funny"
+      ]
+    },
+    {
+      "id": "en-c18-046",
+      "text": "difference",
+      "pos": "noun",
+      "meaning": {
+        "en": "What is not the same between two things.",
+        "ja": "違い",
+        "ms": "perbezaan"
+      }
+    },
+    {
+      "id": "en-c18-047",
+      "text": "culture",
+      "pos": "noun",
+      "meaning": {
+        "en": "How the people of a place live, eat, think and celebrate.",
+        "ja": "文化",
+        "ms": "budaya"
+      }
+    },
+    {
+      "id": "en-c18-048",
+      "text": "health",
+      "pos": "noun",
+      "meaning": {
+        "en": "How well your body is.",
+        "ja": "健康",
+        "ms": "kesihatan"
+      }
+    },
+    {
+      "id": "en-c18-049",
+      "text": "cost",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have a price: it costs ten ringgit.",
+        "ja": "（お金が）かかる",
+        "ms": "berharga (sekian)"
+      }
+    },
+    {
+      "id": "en-c18-050",
+      "text": "worth",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Good enough for the time or the money: it's worth seeing.",
+        "ja": "〜する価値がある",
+        "ms": "berbaloi"
+      }
+    },
+    {
+      "id": "en-c18-051",
+      "text": "quite",
+      "pos": "adverb",
+      "meaning": {
+        "en": "More than a little, but less than very.",
+        "ja": "かなり・けっこう",
+        "ms": "agak"
+      }
+    },
+    {
+      "id": "en-c18-052",
+      "text": "remind",
+      "pos": "verb",
+      "meaning": {
+        "en": "To help someone remember something.",
+        "ja": "思い出させる、念を押す",
+        "ms": "mengingatkan"
+      }
+    },
+    {
+      "id": "en-c18-053",
+      "text": "public transport",
+      "pos": "noun",
+      "meaning": {
+        "en": "Buses and trains for everyone.",
+        "ja": "公共交通機関",
+        "ms": "pengangkutan awam"
+      }
+    },
+    {
+      "id": "en-c18-054",
+      "text": "be able to",
+      "pos": "verb",
+      "meaning": {
+        "en": "The same as can; it goes after will, to and might.",
+        "ja": "〜できる",
+        "ms": "dapat, mampu"
+      },
+      "forms": [
+        "able"
+      ]
+    },
+    {
+      "id": "en-c18-055",
+      "text": "pronunciation",
+      "pos": "noun",
+      "meaning": {
+        "en": "How a word sounds in your mouth.",
+        "ja": "発音",
+        "ms": "sebutan"
+      }
+    },
+    {
+      "id": "en-c18-056",
+      "text": "shy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Afraid to talk to new people.",
+        "ja": "内気な・恥ずかしがりの",
+        "ms": "pemalu, malu"
+      },
+      "near": [
+        "confident"
+      ]
+    },
+    {
+      "id": "en-c18-057",
+      "text": "client",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company or a person that buys your company's work.",
+        "ja": "取引先・顧客",
+        "ms": "pelanggan, klien"
+      }
+    },
+    {
+      "id": "en-c18-058",
+      "text": "own",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Yours, and nobody else's: my own room.",
+        "ja": "自分の",
+        "ms": "sendiri"
+      }
+    },
+    {
+      "id": "en-c18-059",
+      "text": "age",
+      "pos": "noun",
+      "meaning": {
+        "en": "How old you are.",
+        "ja": "年齢・年",
+        "ms": "umur"
+      }
+    },
+    {
+      "id": "en-c18-060",
+      "text": "loud",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a big sound.",
+        "ja": "（音が）大きい",
+        "ms": "kuat (bunyi)"
+      }
+    },
+    {
+      "id": "en-c18-061",
+      "text": "safe",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not dangerous.",
+        "ja": "安全な",
+        "ms": "selamat"
+      },
+      "near": [
+        "dangerous"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c18-f01",
+      "pattern": "I used to ___. / Did you use to ___?",
+      "sentences": [
+        {
+          "text": "I used to live in a small village.",
+          "meaning": {
+            "en": "You talk about your life at ten. Now you live on the 20th floor in KL.",
+            "ja": "昔は小さな村に住んでいました。",
+            "ms": "Dulu saya tinggal di sebuah kampung kecil."
+          }
+        },
+        {
+          "text": "Did you use to have long hair?",
+          "meaning": {
+            "en": "You laugh at an old school photo on a colleague's desk.",
+            "ja": "昔は髪が長かったんですか。",
+            "ms": "Dulu rambut awak panjangkah?"
+          }
+        },
+        {
+          "text": "There used to be a cinema here.",
+          "meaning": {
+            "en": "You show your son a big car park and talk about your first film.",
+            "ja": "ここには昔、映画館がありました。",
+            "ms": "Dulu ada pawagam di sini."
+          }
+        },
+        {
+          "text": "I didn't use to like spicy food.",
+          "meaning": {
+            "en": "Now you put chilli on everything. Your friend from Osaka is surprised.",
+            "ja": "以前は辛い物が好きではありませんでした。",
+            "ms": "Dulu saya tidak suka makanan pedas."
+          }
+        },
+        {
+          "text": "We used to write letters, but nowadays everyone sends messages.",
+          "meaning": {
+            "en": "You find an old box of paper and stamps with your grandmother.",
+            "ja": "昔は手紙を書いていましたが、今はみんなメッセージを送ります。",
+            "ms": "Dulu kami menulis surat, tetapi sekarang semua orang menghantar mesej."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f02",
+      "pattern": "She said (that) ___. / He told me (that) ___.",
+      "sentences": [
+        {
+          "text": "She said that the lesson was fun.",
+          "meaning": {
+            "en": "Your daughter comes out of her first English class. Your wife asks you about it.",
+            "ja": "彼女は、授業は楽しかったと言っていました。",
+            "ms": "Dia kata pelajaran itu seronok."
+          }
+        },
+        {
+          "text": "He told me that he was from Melaka.",
+          "meaning": {
+            "en": "You sat next to a man on the bus. Now you tell your friend about him.",
+            "ja": "彼はマラッカ出身だと教えてくれました。",
+            "ms": "Dia beritahu saya dia dari Melaka."
+          }
+        },
+        {
+          "text": "The doctor told her to rest.",
+          "meaning": {
+            "en": "Nora isn't at work today. Her boss asks you why.",
+            "ja": "医者は彼女に休むように言いました。",
+            "ms": "Doktor menyuruhnya berehat."
+          }
+        },
+        {
+          "text": "Who told you that? It isn't true!",
+          "meaning": {
+            "en": "Someone says that your office is moving to Johor. You laugh.",
+            "ja": "だれがそう言ったのですか。本当じゃありませんよ！",
+            "ms": "Siapa beritahu awak? Itu tidak benar!"
+          }
+        },
+        {
+          "text": "My teacher always said, “Practise every day.”",
+          "meaning": {
+            "en": "You explain to a friend why your English is good now.",
+            "ja": "先生はいつも「毎日練習しなさい」と言っていました。",
+            "ms": "Guru saya selalu berkata, “Berlatihlah setiap hari.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f03",
+      "pattern": "Do you know where ___ is? / Could you tell me ___?",
+      "sentences": [
+        {
+          "text": "Do you know where the station is?",
+          "meaning": {
+            "en": "You are lost, and you stop a woman in the street.",
+            "ja": "駅がどこにあるかご存じですか。",
+            "ms": "Tahukah anda di mana stesen?"
+          }
+        },
+        {
+          "text": "Could you tell me what this word means?",
+          "meaning": {
+            "en": "A menu has one long Malay name, and you point to it.",
+            "ja": "この言葉の意味を教えていただけますか。",
+            "ms": "Boleh beritahu saya maksud perkataan ini?"
+          }
+        },
+        {
+          "text": "I don't know why he is angry.",
+          "meaning": {
+            "en": "Your boss closed his door with a big noise. A colleague looks at you.",
+            "ja": "彼がなぜ怒っているのかわかりません。",
+            "ms": "Saya tidak tahu mengapa dia marah."
+          }
+        },
+        {
+          "text": "Do you know if the shop is open today?",
+          "meaning": {
+            "en": "It is a holiday, and you need milk.",
+            "ja": "その店が今日開いているかどうか知っていますか。",
+            "ms": "Tahukah awak sama ada kedai itu buka hari ini?"
+          }
+        },
+        {
+          "text": "Can you remember what time it starts?",
+          "meaning": {
+            "en": "You and Hafiz are going to a concert tonight. You have no ticket in your hand.",
+            "ja": "何時に始まるか覚えていますか。",
+            "ms": "Ingatkah awak pukul berapa ia bermula?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f04",
+      "pattern": "I think ___. / In my opinion, ___. / I agree.",
+      "sentences": [
+        {
+          "text": "In my opinion, public transport should be cheaper.",
+          "meaning": {
+            "en": "In class, the topic is cars and trains. It is your turn to speak.",
+            "ja": "私の意見では、公共交通機関はもっと安くするべきです。",
+            "ms": "Pada pendapat saya, pengangkutan awam patut lebih murah."
+          }
+        },
+        {
+          "text": "I agree with you, but it isn't easy.",
+          "meaning": {
+            "en": "A friend says that everyone should learn three languages.",
+            "ja": "賛成ですが、簡単ではありませんね。",
+            "ms": "Saya setuju, tetapi bukan mudah."
+          }
+        },
+        {
+          "text": "I'm not sure about that. It's quite expensive.",
+          "meaning": {
+            "en": "Your team wants to buy ten new cameras. You don't want to be rude.",
+            "ja": "それはどうでしょう。かなり高いですよ。",
+            "ms": "Saya tidak pasti tentang itu. Agak mahal."
+          }
+        },
+        {
+          "text": "Exactly! That's what I think, too.",
+          "meaning": {
+            "en": "Your colleague says the thing that was in your head.",
+            "ja": "その通り！私もそう思います。",
+            "ms": "Tepat sekali! Saya pun fikir begitu."
+          }
+        },
+        {
+          "text": "On the other hand, it saves a lot of time.",
+          "meaning": {
+            "en": "You have said that a taxi costs too much. Now you give the good side.",
+            "ja": "その一方で、時間がかなり節約できます。",
+            "ms": "Sebaliknya pula, ia menjimatkan banyak masa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f05",
+      "pattern": "It's too ___ to ___. / ___ enough to ___",
+      "sentences": [
+        {
+          "text": "It's too hot to walk.",
+          "meaning": {
+            "en": "Two in the afternoon in KL. The shop is only ten minutes away.",
+            "ja": "暑すぎて歩けません。",
+            "ms": "Panas sangat untuk berjalan."
+          }
+        },
+        {
+          "text": "She's old enough to drive.",
+          "meaning": {
+            "en": "Your niece had her 18th birthday last week.",
+            "ja": "彼女はもう運転できる年です。",
+            "ms": "Dia sudah cukup umur untuk memandu."
+          }
+        },
+        {
+          "text": "I was too shy to speak.",
+          "meaning": {
+            "en": "You remember your first English lesson. Your mouth stayed closed.",
+            "ja": "恥ずかしくて話せませんでした。",
+            "ms": "Saya terlalu malu untuk bercakap."
+          }
+        },
+        {
+          "text": "My English isn't good enough to work there yet.",
+          "meaning": {
+            "en": "A hotel wants new staff. You will try again next year.",
+            "ja": "私の英語は、そこで働くにはまだ足りません。",
+            "ms": "Bahasa Inggeris saya belum cukup bagus untuk bekerja di sana."
+          }
+        },
+        {
+          "text": "Is it safe enough to swim here?",
+          "meaning": {
+            "en": "You and your children stand by a river. Nobody is in the water.",
+            "ja": "ここは泳いでも大丈夫ですか。",
+            "ms": "Cukup selamatkah untuk berenang di sini?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f06",
+      "pattern": "What does ___ mean? / Could you say that again?",
+      "sentences": [
+        {
+          "text": "What does “worth” mean?",
+          "meaning": {
+            "en": "You read a new word in an email. Your colleague is next to you.",
+            "ja": "「worth」はどういう意味ですか。",
+            "ms": "Apa maksud “worth”?"
+          }
+        },
+        {
+          "text": "Sorry, could you say that again more slowly?",
+          "meaning": {
+            "en": "A man on the phone speaks very fast.",
+            "ja": "すみません、もう一度ゆっくり言っていただけますか。",
+            "ms": "Maaf, boleh ulang dengan lebih perlahan?"
+          }
+        },
+        {
+          "text": "How do you spell your name?",
+          "meaning": {
+            "en": "You write a new guest's name on a card, but you aren't sure of the letters.",
+            "ja": "お名前はどうつづりますか。",
+            "ms": "Bagaimana ejaan nama anda?"
+          }
+        },
+        {
+          "text": "How do you say this in English?",
+          "meaning": {
+            "en": "You hold up a kitchen thing. You only know the Japanese word.",
+            "ja": "これは英語で何と言いますか。",
+            "ms": "Apakah ini dalam bahasa Inggeris?"
+          }
+        },
+        {
+          "text": "Do you mean this Friday or next Friday?",
+          "meaning": {
+            "en": "A friend says “See you on Friday”. Today is Thursday.",
+            "ja": "今週の金曜日ですか、来週の金曜日ですか。",
+            "ms": "Maksud awak Jumaat ini atau Jumaat depan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c18-f07",
+      "pattern": "My goal is to ___. / I hope to be able to ___.",
+      "sentences": [
+        {
+          "text": "My goal is to speak and not feel shy.",
+          "meaning": {
+            "en": "Your teacher asks the class: why are you here?",
+            "ja": "私の目標は、恥ずかしがらずに話すことです。",
+            "ms": "Matlamat saya ialah bercakap tanpa rasa malu."
+          }
+        },
+        {
+          "text": "I hope to be able to work abroad in the future.",
+          "meaning": {
+            "en": "A job interview. They ask about your next ten years.",
+            "ja": "将来は外国で働けるようになりたいです。",
+            "ms": "Saya harap dapat bekerja di luar negara pada masa depan."
+          }
+        },
+        {
+          "text": "My listening has improved a lot.",
+          "meaning": {
+            "en": "In January you understood nothing on TV. Now you laugh with everyone.",
+            "ja": "聞く力がかなり伸びました。",
+            "ms": "Kemahiran mendengar saya sudah bertambah baik."
+          }
+        },
+        {
+          "text": "If you practise a little every day, you'll become confident.",
+          "meaning": {
+            "en": "A beginner looks sad after a lesson. You have been there, too.",
+            "ja": "毎日少しずつ練習すれば、自信がつきますよ。",
+            "ms": "Kalau berlatih sedikit setiap hari, awak akan menjadi yakin."
+          }
+        },
+        {
+          "text": "It's hard work, but it's worth it.",
+          "meaning": {
+            "en": "A friend asks if it is a good idea to learn a language after work.",
+            "ja": "大変ですが、やる価値があります。",
+            "ms": "Memang susah, tetapi berbaloi."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Over coffee",
+      "ja": "コーヒーを飲みながら",
+      "ms": "Sambil minum kopi"
+    },
+    "lines": [
+      {
+        "id": "en-c18-s01",
+        "speaker": "Ms Devi",
+        "text": "Kenji, did you use to work in Osaka?",
+        "meaning": {
+          "ja": "ケンジさん、以前は大阪で働いていたんですか。",
+          "ms": "Kenji, dulu awak bekerja di Osaka?"
+        }
+      },
+      {
+        "id": "en-c18-s02",
+        "speaker": "Kenji",
+        "text": "Yes. I used to work for a small company there, near the river.",
+        "meaning": {
+          "ja": "はい。川の近くの小さな会社で働いていました。",
+          "ms": "Ya. Dulu saya bekerja dengan sebuah syarikat kecil di sana, dekat sungai."
+        },
+        "wrong": [
+          {
+            "text": "Yes. I use to work for a small company there, near the river.",
+            "why": {
+              "en": "It was before, so “used to” with a d.",
+              "ja": "昔の話なので、d の付いた used to です。",
+              "ms": "Ini cerita dahulu, jadi “used to” dengan d."
+            }
+          },
+          {
+            "text": "No. I used to work for a small company there, near the river.",
+            "why": {
+              "en": "“There” is Osaka, so the answer is yes.",
+              "ja": "there は大阪のことなので、答えは Yes です。",
+              "ms": "“There” ialah Osaka, jadi jawapannya ya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s03",
+        "speaker": "Ms Devi",
+        "text": "I see. What made you come to Malaysia?",
+        "meaning": {
+          "ja": "なるほど。どうしてマレーシアに来ようと思ったんですか。",
+          "ms": "Oh begitu. Apa yang membuat awak datang ke Malaysia?"
+        },
+        "wrong": [
+          {
+            "text": "I see. What do you mean Malaysia?",
+            "why": {
+              "en": "She heard him well. She wants to know the reason.",
+              "ja": "聞き取れなかったのではありません。理由を聞きたいのです。",
+              "ms": "Dia mendengar dengan jelas. Dia mahu tahu sebabnya."
+            }
+          },
+          {
+            "text": "I see. By the way, do you know what time it is?",
+            "why": {
+              "en": "It isn't a good time to change the topic. His story has just started.",
+              "ja": "話が始まったばかりなので、話題を変える時ではありません。",
+              "ms": "Bukan masa untuk tukar topik. Ceritanya baru bermula."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s04",
+        "speaker": "Kenji",
+        "text": "I wanted to see the world. My friends told me that it was a bad idea!",
+        "meaning": {
+          "ja": "世界を見たかったんです。友達には、やめた方がいいと言われました！",
+          "ms": "Saya mahu melihat dunia. Kawan-kawan saya kata itu idea yang tidak baik!"
+        },
+        "wrong": [
+          {
+            "text": "I wanted to see the world. My friends said me that it was a bad idea!",
+            "why": {
+              "en": "Before a person, use told: “told me”.",
+              "ja": "人の前は told です：told me",
+              "ms": "Sebelum orang: “told me”."
+            }
+          },
+          {
+            "text": "I wanted to see the world. My friends asked me that it was a bad idea!",
+            "why": {
+              "en": "You ask a question. This is not a question, so “told me that”.",
+              "ja": "ask は質問する時の動詞です。ここは told me that です。",
+              "ms": "“Ask” untuk soalan. Ini bukan soalan, jadi “told me that”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s05",
+        "speaker": "Ms Devi",
+        "text": "Were they right?",
+        "meaning": {
+          "ja": "お友達は正しかったですか。",
+          "ms": "Betulkah kata mereka?"
+        },
+        "wrong": [
+          {
+            "text": "Were they left?",
+            "why": {
+              "en": "“Right” is “correct” here. It has nothing to do with left.",
+              "ja": "この right は「正しい」です。left（左）とは関係ありません。",
+              "ms": "“Right” di sini bermaksud betul, bukan kanan."
+            }
+          },
+          {
+            "text": "Were he right?",
+            "why": {
+              "en": "He said “my friends”: they.",
+              "ja": "友達は複数なので they です。",
+              "ms": "Kawan-kawan: “they”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s06",
+        "speaker": "Kenji",
+        "text": "Not at all! At first, it was too hot to sleep, but now I love it here.",
+        "meaning": {
+          "ja": "全然！最初は暑くて眠れませんでしたが、今はここが大好きです。",
+          "ms": "Tidak sekali-kali! Pada mulanya panas sangat untuk tidur, tetapi sekarang saya suka di sini."
+        },
+        "wrong": [
+          {
+            "text": "Not at all! At first, it was hot enough to sleep, but now I love it here.",
+            "why": {
+              "en": "“Hot enough to sleep” is good for sleeping. He couldn't sleep: “too hot”.",
+              "ja": "hot enough to sleep だと「眠るのにちょうどよい暑さ」になります。眠れなかったので too hot です。",
+              "ms": "“Hot enough” bermaksud cukup panas untuk tidur. Dia tidak dapat tidur: “too hot”."
+            }
+          },
+          {
+            "text": "Yes, they were! At first, it was too hot to sleep, but now I love it here.",
+            "why": {
+              "en": "He loves it here, so his friends were wrong.",
+              "ja": "今は大好きなので、友達は間違っていました。",
+              "ms": "Dia suka di sini, jadi kawan-kawannya silap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s07",
+        "speaker": "Ms Devi",
+        "text": "And your English has improved a lot! Did you practise online?",
+        "meaning": {
+          "ja": "それに、英語がすごく上達しましたね！オンラインで練習したんですか。",
+          "ms": "Dan bahasa Inggeris awak sudah jauh lebih baik! Awak berlatih dalam talian?"
+        },
+        "wrong": [
+          {
+            "text": "And your English improves a lot last year! Did you practise online?",
+            "why": {
+              "en": "“Has improved” gives the change until now. “Last year” needs the past.",
+              "ja": "今までの変化は has improved。last year なら過去形です。",
+              "ms": "Perubahan hingga sekarang: “has improved”. “Last year” perlukan kala lampau."
+            }
+          },
+          {
+            "text": "And your English has improved a lot! Did you lose it online?",
+            "why": {
+              "en": "He got better, so nothing is lost. She asks how he practised.",
+              "ja": "上達したのですから、なくしてはいません。練習の方法を聞いています。",
+              "ms": "Bahasa Inggerisnya bertambah baik, jadi tiada yang hilang. Dia bertanya cara berlatih."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s08",
+        "speaker": "Kenji",
+        "text": "A little. Actually, I was too shy to speak, but my teacher said that mistakes were good.",
+        "meaning": {
+          "ja": "少しだけ。実は、恥ずかしくて話せなかったんです。でも、先生が間違いは良いことだと言ってくれました。",
+          "ms": "Sedikit. Sebenarnya, saya malu untuk bercakap, tetapi guru saya kata kesilapan itu baik."
+        },
+        "wrong": [
+          {
+            "text": "A little. Actually, I was too shy to speak, but my teacher told that mistakes were good.",
+            "why": {
+              "en": "Told needs a person after it. With no person, use said.",
+              "ja": "told の後には人が要ります。人がなければ said です。",
+              "ms": "“Told” perlukan orang selepasnya. Tanpa orang: “said”."
+            }
+          },
+          {
+            "text": "A little. Actually, I was too confident to speak, but my teacher said that mistakes were good.",
+            "why": {
+              "en": "A confident person speaks. He was shy.",
+              "ja": "自信がある人なら話せます。恥ずかしかったのです。",
+              "ms": "Orang yang yakin akan bercakap. Dia malu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s09",
+        "speaker": "Ms Devi",
+        "text": "I agree! By the way, do you know where she teaches now?",
+        "meaning": {
+          "ja": "私もそう思います！ところで、その先生が今どこで教えているか知っていますか。",
+          "ms": "Saya setuju! Omong-omong, awak tahu di mana dia mengajar sekarang?"
+        },
+        "wrong": [
+          {
+            "text": "I agree! By the way, do you know where does she teach now?",
+            "why": {
+              "en": "After “do you know”, put the person first: “where she teaches”.",
+              "ja": "do you know の後は「人 + 動詞」の順です：where she teaches",
+              "ms": "Selepas “do you know”, orang dahulu: “where she teaches”."
+            }
+          },
+          {
+            "text": "I disagree! By the way, do you know where she teaches now?",
+            "why": {
+              "en": "She likes that teacher, so she agrees.",
+              "ja": "その先生に習いたいのですから、賛成しています。",
+              "ms": "Dia berminat dengan guru itu, jadi dia setuju."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s10",
+        "speaker": "Kenji",
+        "text": "As far as I know, at a school in Bangsar. Why do you ask?",
+        "meaning": {
+          "ja": "私の知る限りでは、バンサーの学校です。どうしてですか。",
+          "ms": "Setahu saya, di sebuah sekolah di Bangsar. Kenapa tanya?"
+        },
+        "wrong": [
+          {
+            "text": "As far as I know, I don't know. Why do you ask?",
+            "why": {
+              "en": "“As far as I know” comes before something that you do know.",
+              "ja": "As far as I know の後には、知っていることが続きます。",
+              "ms": "“As far as I know” diikuti perkara yang kita tahu."
+            }
+          },
+          {
+            "text": "As far as I know, at a school in Bangsar. Why are you angry?",
+            "why": {
+              "en": "She only asked a question. Nobody is angry.",
+              "ja": "質問されただけです。だれも怒っていません。",
+              "ms": "Dia hanya bertanya. Tiada sesiapa marah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c18-s11",
+        "speaker": "Ms Devi",
+        "text": "Because my goal this year is to learn Japanese!",
+        "meaning": {
+          "ja": "今年の目標は、日本語を習うことなんです！",
+          "ms": "Kerana matlamat saya tahun ini ialah belajar bahasa Jepun!"
+        },
+        "wrong": [
+          {
+            "text": "Because my goal last year is to learn Japanese!",
+            "why": {
+              "en": "“Is” and “last year” don't go together.",
+              "ja": "is と last year は一緒に使えません。",
+              "ms": "“Is” dan “last year” tidak sepadan."
+            }
+          },
+          {
+            "text": "Because my goal this year is to forget Japanese!",
+            "why": {
+              "en": "She asks about a teacher because she wants to learn.",
+              "ja": "先生のことを聞いたのは、習いたいからです。",
+              "ms": "Dia bertanya tentang guru kerana mahu belajar."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c18-001",
+      "en-c18-002",
+      "en-c18-003",
+      "en-c18-004",
+      "en-c18-005",
+      "en-c18-006",
+      "en-c18-007",
+      "en-c18-008",
+      "en-c18-010",
+      "en-c18-011",
+      "en-c18-013",
+      "en-c18-014",
+      "en-c18-015",
+      "en-c18-017",
+      "en-c18-018",
+      "en-c18-019",
+      "en-c18-020",
+      "en-c18-021",
+      "en-c18-022",
+      "en-c18-024",
+      "en-c18-026",
+      "en-c18-027",
+      "en-c18-028",
+      "en-c18-029",
+      "en-c18-030",
+      "en-c18-032",
+      "en-c18-033",
+      "en-c18-035",
+      "en-c18-036",
+      "en-c18-039",
+      "en-c18-040",
+      "en-c18-042",
+      "en-c18-043",
+      "en-c18-046",
+      "en-c18-049",
+      "en-c18-050",
+      "en-c18-051",
+      "en-c18-052",
+      "en-c18-054",
+      "en-c18-055",
+      "en-c18-056",
+      "en-c18-058",
+      "en-c18-059",
+      "en-c18-060",
+      "en-c18-061"
+    ],
+    "patterns": [
+      "en-c18-f01",
+      "en-c18-f02",
+      "en-c18-f03",
+      "en-c18-f04",
+      "en-c18-f05",
+      "en-c18-f06",
+      "en-c18-f07"
+    ]
+  }
+}
