@@ -1,0 +1,2165 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c19",
+  "chapter": 19,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "We've been looking for months",
+    "ja": "もう何か月も探しています",
+    "ms": "Sudah berbulan-bulan kami mencari"
+  },
+  "can": {
+    "en": "Look for a home to rent, compare places, talk about money and rules, and ask for repairs.",
+    "ja": "借りる家を探し、物件を比べ、お金や決まりについて話し、修理を頼むことができます。",
+    "ms": "Mencari rumah sewa, membandingkan tempat, bercakap tentang wang dan peraturan, dan meminta pembaikan."
+  },
+  "cards": [
+    {
+      "id": "en-c19-001",
+      "text": "rent",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money you pay every month for your home. Also a verb: to rent a flat.",
+        "ja": "家賃・（家を）借りる",
+        "ms": "sewa, menyewa"
+      },
+      "forms": [
+        "renting",
+        "rents",
+        "rented"
+      ],
+      "note": {
+        "en": "You rent a home from the owner; the owner rents it to you. The same word goes both ways.",
+        "ja": "借りる側も貸す側も rent です。借りるなら rent from、貸すなら rent to。",
+        "ms": "Penyewa dan pemilik sama-sama guna “rent”: rent from = menyewa, rent to = menyewakan."
+      },
+      "near": [
+        "fee",
+        "payment",
+        "deposit"
+      ]
+    },
+    {
+      "id": "en-c19-002",
+      "text": "flat",
+      "pos": "noun",
+      "meaning": {
+        "en": "A home on one floor of a building.",
+        "ja": "アパート・マンション（の一戸）",
+        "ms": "flat, pangsapuri"
+      },
+      "note": {
+        "en": "People here say flat, condo, apartment and unit. A flat is often older and has no pool.",
+        "ja": "マレーシアでは flat・condo・apartment・unit と言います。flat は古めで、プールなどがないことが多いです。",
+        "ms": "Di sini orang sebut flat, kondo, apartmen dan unit. Flat biasanya lebih lama dan tiada kolam renang."
+      }
+    },
+    {
+      "id": "en-c19-003",
+      "text": "tenant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who pays rent to live in a place.",
+        "ja": "借りている人・入居者",
+        "ms": "penyewa"
+      },
+      "near": [
+        "landlord",
+        "resident",
+        "housemate"
+      ]
+    },
+    {
+      "id": "en-c19-004",
+      "text": "landlord",
+      "pos": "noun",
+      "meaning": {
+        "en": "The owner of a home that someone rents.",
+        "ja": "大家",
+        "ms": "tuan rumah (pemilik)"
+      },
+      "near": [
+        "tenant",
+        "resident",
+        "housemate"
+      ]
+    },
+    {
+      "id": "en-c19-005",
+      "text": "agent",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is to find homes, or tickets, for other people.",
+        "ja": "仲介業者・代理人",
+        "ms": "ejen"
+      }
+    },
+    {
+      "id": "en-c19-006",
+      "text": "property",
+      "pos": "noun",
+      "meaning": {
+        "en": "A house, a flat or a shop that people buy or rent.",
+        "ja": "物件・不動産",
+        "ms": "hartanah"
+      }
+    },
+    {
+      "id": "en-c19-007",
+      "text": "advert",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture or a few lines that try to sell something.",
+        "ja": "広告",
+        "ms": "iklan"
+      }
+    },
+    {
+      "id": "en-c19-008",
+      "text": "contract",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper that you both sign. It says what each person must do.",
+        "ja": "契約書",
+        "ms": "perjanjian, kontrak"
+      },
+      "near": [
+        "rule",
+        "permission"
+      ]
+    },
+    {
+      "id": "en-c19-009",
+      "text": "deposit",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money you pay at the start, returned at the end if nothing is damaged.",
+        "ja": "敷金、保証金、手付金。",
+        "ms": "wang deposit"
+      },
+      "near": [
+        "fee",
+        "payment",
+        "rent"
+      ]
+    },
+    {
+      "id": "en-c19-010",
+      "text": "location",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where something is.",
+        "ja": "場所・立地",
+        "ms": "lokasi"
+      },
+      "near": [
+        "area",
+        "neighbourhood"
+      ]
+    },
+    {
+      "id": "en-c19-011",
+      "text": "area",
+      "pos": "noun",
+      "meaning": {
+        "en": "A part of a town or a city.",
+        "ja": "地域・エリア",
+        "ms": "kawasan"
+      },
+      "near": [
+        "location",
+        "neighbourhood"
+      ]
+    },
+    {
+      "id": "en-c19-012",
+      "text": "neighbourhood",
+      "pos": "noun",
+      "meaning": {
+        "en": "The streets around your home, and the people there.",
+        "ja": "近所・この辺り",
+        "ms": "kawasan kejiranan"
+      },
+      "near": [
+        "location",
+        "area"
+      ]
+    },
+    {
+      "id": "en-c19-013",
+      "text": "nearby",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not far from here.",
+        "ja": "近くの",
+        "ms": "berdekatan"
+      }
+    },
+    {
+      "id": "en-c19-014",
+      "text": "distance",
+      "pos": "noun",
+      "meaning": {
+        "en": "How far it is from one place to another.",
+        "ja": "距離",
+        "ms": "jarak"
+      }
+    },
+    {
+      "id": "en-c19-015",
+      "text": "spacious",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of room inside.",
+        "ja": "広々とした",
+        "ms": "luas"
+      }
+    },
+    {
+      "id": "en-c19-016",
+      "text": "modern",
+      "pos": "adjective",
+      "meaning": {
+        "en": "New in style, not old.",
+        "ja": "現代的な",
+        "ms": "moden"
+      }
+    },
+    {
+      "id": "en-c19-017",
+      "text": "cosy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Small, warm and comfortable.",
+        "ja": "（小さくて）居心地のよい",
+        "ms": "kecil dan selesa"
+      },
+      "near": [
+        "peaceful"
+      ]
+    },
+    {
+      "id": "en-c19-018",
+      "text": "bright",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Full of light.",
+        "ja": "明るい",
+        "ms": "cerah, terang"
+      }
+    },
+    {
+      "id": "en-c19-019",
+      "text": "furnished",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With beds, tables and chairs already in it.",
+        "ja": "家具付きの",
+        "ms": "lengkap dengan perabot"
+      },
+      "near": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "en-c19-020",
+      "text": "furniture",
+      "pos": "noun",
+      "meaning": {
+        "en": "Beds, tables, chairs and so on.",
+        "ja": "家具",
+        "ms": "perabot"
+      },
+      "note": {
+        "en": "No -s and no “a”: “some furniture”, “a lot of furniture”, “a piece of furniture”.",
+        "ja": "数えられない名詞です。-s も a も付けません：some furniture、a piece of furniture。",
+        "ms": "Tidak boleh dibilang: “some furniture”, bukan “furnitures”."
+      },
+      "near": [
+        "furnished"
+      ]
+    },
+    {
+      "id": "en-c19-021",
+      "text": "sofa",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long, soft chair for two or three people.",
+        "ja": "ソファー",
+        "ms": "sofa"
+      }
+    },
+    {
+      "id": "en-c19-022",
+      "text": "wardrobe",
+      "pos": "noun",
+      "meaning": {
+        "en": "A tall box with doors for your clothes.",
+        "ja": "洋服だんす",
+        "ms": "almari pakaian"
+      },
+      "near": [
+        "cupboard",
+        "shelf"
+      ]
+    },
+    {
+      "id": "en-c19-023",
+      "text": "cupboard",
+      "pos": "noun",
+      "meaning": {
+        "en": "A box with doors on the kitchen wall, for plates and food.",
+        "ja": "戸棚",
+        "ms": "almari"
+      },
+      "note": {
+        "en": "Say ‹kubbud›: the p is silent.",
+        "ja": "発音は‹カバド›。p は読みません。",
+        "ms": "Sebutan: ‹kabed›. Huruf p tidak berbunyi."
+      },
+      "near": [
+        "wardrobe",
+        "shelf"
+      ]
+    },
+    {
+      "id": "en-c19-024",
+      "text": "shelf",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long, flat place on the wall for books.",
+        "ja": "棚",
+        "ms": "rak"
+      },
+      "forms": [
+        "shelves"
+      ],
+      "near": [
+        "cupboard",
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "en-c19-025",
+      "text": "curtain",
+      "pos": "noun",
+      "meaning": {
+        "en": "It hangs at the window. You close it at night.",
+        "ja": "カーテン",
+        "ms": "langsir"
+      }
+    },
+    {
+      "id": "en-c19-026",
+      "text": "stove",
+      "pos": "noun",
+      "meaning": {
+        "en": "You cook on it.",
+        "ja": "コンロ",
+        "ms": "dapur (gas)"
+      },
+      "near": [
+        "microwave"
+      ]
+    },
+    {
+      "id": "en-c19-027",
+      "text": "microwave",
+      "pos": "noun",
+      "meaning": {
+        "en": "It makes food hot in one minute.",
+        "ja": "電子レンジ",
+        "ms": "ketuhar gelombang mikro"
+      },
+      "near": [
+        "stove"
+      ]
+    },
+    {
+      "id": "en-c19-028",
+      "text": "sink",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wash plates or your hands in it.",
+        "ja": "流し・洗面台",
+        "ms": "sinki"
+      }
+    },
+    {
+      "id": "en-c19-029",
+      "text": "balcony",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small place outside, upstairs, where you can sit or dry clothes.",
+        "ja": "ベランダ・バルコニー",
+        "ms": "balkoni"
+      }
+    },
+    {
+      "id": "en-c19-030",
+      "text": "view",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you can see from a window.",
+        "ja": "眺め・景色",
+        "ms": "pemandangan"
+      }
+    },
+    {
+      "id": "en-c19-031",
+      "text": "spare room",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bedroom that nobody uses every day.",
+        "ja": "予備の部屋・空き部屋",
+        "ms": "bilik lebih"
+      }
+    },
+    {
+      "id": "en-c19-032",
+      "text": "ground floor",
+      "pos": "noun",
+      "meaning": {
+        "en": "The floor at the level of the street.",
+        "ja": "1階",
+        "ms": "tingkat bawah"
+      },
+      "note": {
+        "en": "In Malaysia and Britain, the first floor is one floor up. In Japan it is the second.",
+        "ja": "マレーシアとイギリスの first floor は、日本の2階です。",
+        "ms": "Di Malaysia, “first floor” ialah satu tingkat di atas tingkat bawah."
+      }
+    },
+    {
+      "id": "en-c19-033",
+      "text": "facilities",
+      "pos": "noun",
+      "meaning": {
+        "en": "The pool, the gym and other things that everyone in the building can use.",
+        "ja": "施設・設備",
+        "ms": "kemudahan"
+      }
+    },
+    {
+      "id": "en-c19-034",
+      "text": "playground",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place outside where children play.",
+        "ja": "遊び場",
+        "ms": "taman permainan"
+      }
+    },
+    {
+      "id": "en-c19-035",
+      "text": "security",
+      "pos": "noun",
+      "meaning": {
+        "en": "The guards, the cards and the cameras that keep a place safe.",
+        "ja": "警備・安全",
+        "ms": "keselamatan"
+      }
+    },
+    {
+      "id": "en-c19-036",
+      "text": "housemate",
+      "pos": "noun",
+      "meaning": {
+        "en": "Someone who lives in the same house as you, but isn't family.",
+        "ja": "同居人・ハウスメイト",
+        "ms": "rakan serumah"
+      },
+      "near": [
+        "tenant",
+        "landlord",
+        "resident"
+      ]
+    },
+    {
+      "id": "en-c19-037",
+      "text": "resident",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who lives there.",
+        "ja": "住民",
+        "ms": "penduduk, penghuni"
+      },
+      "near": [
+        "tenant",
+        "landlord",
+        "housemate"
+      ]
+    },
+    {
+      "id": "en-c19-038",
+      "text": "internet",
+      "pos": "noun",
+      "meaning": {
+        "en": "You need it to send emails and watch films online.",
+        "ja": "インターネット",
+        "ms": "internet"
+      }
+    },
+    {
+      "id": "en-c19-039",
+      "text": "connection",
+      "pos": "noun",
+      "meaning": {
+        "en": "The line that joins your home to the internet.",
+        "ja": "接続・回線",
+        "ms": "sambungan, talian"
+      }
+    },
+    {
+      "id": "en-c19-040",
+      "text": "move in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start living in a new home.",
+        "ja": "（新しい家に）引っ越してくる。",
+        "ms": "berpindah masuk"
+      },
+      "near": [
+        "settle in"
+      ]
+    },
+    {
+      "id": "en-c19-041",
+      "text": "move out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave a home and live in another place.",
+        "ja": "引っ越して出る",
+        "ms": "berpindah keluar"
+      }
+    },
+    {
+      "id": "en-c19-042",
+      "text": "pack",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put your things into boxes or bags.",
+        "ja": "荷造りをする",
+        "ms": "mengemas barang"
+      }
+    },
+    {
+      "id": "en-c19-043",
+      "text": "settle in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start to feel at home in a new place.",
+        "ja": "（新しい所に）慣れる・落ち着く",
+        "ms": "menyesuaikan diri"
+      },
+      "near": [
+        "move in"
+      ]
+    },
+    {
+      "id": "en-c19-044",
+      "text": "show around",
+      "pos": "phrase",
+      "meaning": {
+        "en": "To walk with a visitor and show every room or place.",
+        "ja": "案内する",
+        "ms": "bawa melihat-lihat"
+      }
+    },
+    {
+      "id": "en-c19-045",
+      "text": "include",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have it as a part: the price includes breakfast.",
+        "ja": "含む",
+        "ms": "termasuk"
+      },
+      "near": [
+        "including"
+      ]
+    },
+    {
+      "id": "en-c19-046",
+      "text": "including",
+      "pos": "preposition",
+      "meaning": {
+        "en": "With this as a part of it.",
+        "ja": "〜を含めて",
+        "ms": "termasuk"
+      },
+      "near": [
+        "include"
+      ]
+    },
+    {
+      "id": "en-c19-047",
+      "text": "extra",
+      "pos": "adjective",
+      "meaning": {
+        "en": "More than usual, or more to pay.",
+        "ja": "追加の・余分の",
+        "ms": "tambahan"
+      }
+    },
+    {
+      "id": "en-c19-048",
+      "text": "fee",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you pay for a service, like a club or a school.",
+        "ja": "料金・会費",
+        "ms": "yuran, bayaran"
+      },
+      "near": [
+        "payment",
+        "rent",
+        "deposit"
+      ]
+    },
+    {
+      "id": "en-c19-049",
+      "text": "charge",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask someone to pay for something.",
+        "ja": "（料金を）請求する",
+        "ms": "mengenakan bayaran"
+      }
+    },
+    {
+      "id": "en-c19-050",
+      "text": "refund",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money paid back to you.",
+        "ja": "返金（する）。",
+        "ms": "bayaran balik"
+      }
+    },
+    {
+      "id": "en-c19-051",
+      "text": "payment",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you pay, or the act of paying it.",
+        "ja": "支払い",
+        "ms": "bayaran"
+      },
+      "near": [
+        "fee",
+        "rent",
+        "deposit"
+      ]
+    },
+    {
+      "id": "en-c19-052",
+      "text": "total",
+      "pos": "noun",
+      "meaning": {
+        "en": "All of it together.",
+        "ja": "合計",
+        "ms": "jumlah"
+      },
+      "near": [
+        "amount"
+      ]
+    },
+    {
+      "id": "en-c19-053",
+      "text": "amount",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much money, or how much of something.",
+        "ja": "金額・量",
+        "ms": "jumlah, amaun"
+      },
+      "near": [
+        "total"
+      ]
+    },
+    {
+      "id": "en-c19-054",
+      "text": "monthly",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Every month.",
+        "ja": "毎月の",
+        "ms": "bulanan"
+      }
+    },
+    {
+      "id": "en-c19-055",
+      "text": "in advance",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Before you use it or before the day comes.",
+        "ja": "前もって・前払いで",
+        "ms": "terlebih dahulu"
+      }
+    },
+    {
+      "id": "en-c19-056",
+      "text": "due",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You must pay it, or finish it, by this day.",
+        "ja": "期限の・支払日の",
+        "ms": "perlu dibayar (pada tarikh)"
+      }
+    },
+    {
+      "id": "en-c19-057",
+      "text": "budget",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much money you have for something.",
+        "ja": "予算",
+        "ms": "bajet"
+      }
+    },
+    {
+      "id": "en-c19-058",
+      "text": "afford",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have enough money for something.",
+        "ja": "（お金の）余裕がある",
+        "ms": "mampu"
+      },
+      "note": {
+        "en": "afford needs can or could: “We can't afford it.” “Could you afford a house?”",
+        "ja": "can や could と一緒に使います：We can't afford it.",
+        "ms": "Biasanya dengan can atau could: “We can't afford it.”"
+      }
+    },
+    {
+      "id": "en-c19-059",
+      "text": "reasonable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not too expensive.",
+        "ja": "（値段が）手頃な",
+        "ms": "berpatutan"
+      }
+    },
+    {
+      "id": "en-c19-060",
+      "text": "save up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep money for something big.",
+        "ja": "（お金を）ためる",
+        "ms": "menabung"
+      }
+    },
+    {
+      "id": "en-c19-061",
+      "text": "low",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not high: a low price, a low wall.",
+        "ja": "低い・安い",
+        "ms": "rendah"
+      }
+    },
+    {
+      "id": "en-c19-062",
+      "text": "raise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make it higher.",
+        "ja": "上げる",
+        "ms": "menaikkan"
+      },
+      "near": [
+        "increase",
+        "reduce"
+      ]
+    },
+    {
+      "id": "en-c19-063",
+      "text": "reduce",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make it smaller or lower.",
+        "ja": "減らす・下げる",
+        "ms": "mengurangkan"
+      },
+      "near": [
+        "raise"
+      ]
+    },
+    {
+      "id": "en-c19-064",
+      "text": "increase",
+      "pos": "noun",
+      "meaning": {
+        "en": "It is when a price or a number goes up.",
+        "ja": "増加・値上げ",
+        "ms": "kenaikan"
+      },
+      "near": [
+        "raise"
+      ]
+    },
+    {
+      "id": "en-c19-065",
+      "text": "negotiate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To talk about the price until you both agree.",
+        "ja": "交渉する",
+        "ms": "berunding"
+      }
+    },
+    {
+      "id": "en-c19-066",
+      "text": "offer",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you will give something, or pay this price.",
+        "ja": "申し出る・提示する",
+        "ms": "menawarkan"
+      }
+    },
+    {
+      "id": "en-c19-067",
+      "text": "accept",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say yes to it.",
+        "ja": "受け入れる",
+        "ms": "menerima"
+      },
+      "near": [
+        "allow"
+      ]
+    },
+    {
+      "id": "en-c19-068",
+      "text": "refuse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say no to it.",
+        "ja": "断る",
+        "ms": "menolak"
+      }
+    },
+    {
+      "id": "en-c19-069",
+      "text": "compare",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at two things and see what is different.",
+        "ja": "比べる",
+        "ms": "membandingkan"
+      },
+      "near": [
+        "consider"
+      ]
+    },
+    {
+      "id": "en-c19-070",
+      "text": "consider",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think about it carefully before you decide.",
+        "ja": "検討する",
+        "ms": "mempertimbangkan"
+      },
+      "near": [
+        "compare"
+      ]
+    },
+    {
+      "id": "en-c19-071",
+      "text": "choice",
+      "pos": "noun",
+      "meaning": {
+        "en": "The thing you can choose, or the thing you chose.",
+        "ja": "選択・選択肢",
+        "ms": "pilihan"
+      },
+      "near": [
+        "decision"
+      ]
+    },
+    {
+      "id": "en-c19-072",
+      "text": "decision",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you decide: to make a decision.",
+        "ja": "決定",
+        "ms": "keputusan"
+      },
+      "note": {
+        "en": "make a decision, not “do a decision”.",
+        "ja": "「決める」は make a decision です。do は使いません。",
+        "ms": "“make a decision”, bukan “do a decision”."
+      },
+      "near": [
+        "choice"
+      ]
+    },
+    {
+      "id": "en-c19-073",
+      "text": "advantage",
+      "pos": "noun",
+      "meaning": {
+        "en": "A good thing about something.",
+        "ja": "長所・利点",
+        "ms": "kelebihan"
+      }
+    },
+    {
+      "id": "en-c19-074",
+      "text": "disadvantage",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bad thing about something.",
+        "ja": "短所・欠点",
+        "ms": "kelemahan"
+      }
+    },
+    {
+      "id": "en-c19-075",
+      "text": "rule",
+      "pos": "noun",
+      "meaning": {
+        "en": "It says what you can and can't do.",
+        "ja": "規則・ルール",
+        "ms": "peraturan"
+      },
+      "near": [
+        "permission",
+        "contract"
+      ]
+    },
+    {
+      "id": "en-c19-076",
+      "text": "permission",
+      "pos": "noun",
+      "meaning": {
+        "en": "When someone says that you may do it.",
+        "ja": "許可",
+        "ms": "kebenaran"
+      },
+      "near": [
+        "rule",
+        "contract"
+      ]
+    },
+    {
+      "id": "en-c19-077",
+      "text": "allow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say yes, someone may do it.",
+        "ja": "許可する",
+        "ms": "membenarkan"
+      },
+      "near": [
+        "accept"
+      ]
+    },
+    {
+      "id": "en-c19-078",
+      "text": "strict",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With many rules, and nobody may break them.",
+        "ja": "厳しい",
+        "ms": "tegas, ketat"
+      }
+    },
+    {
+      "id": "en-c19-079",
+      "text": "pet",
+      "pos": "noun",
+      "meaning": {
+        "en": "An animal that lives in your home.",
+        "ja": "ペット",
+        "ms": "haiwan peliharaan"
+      }
+    },
+    {
+      "id": "en-c19-080",
+      "text": "cat",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small animal that sleeps all day and drinks milk.",
+        "ja": "猫",
+        "ms": "kucing"
+      }
+    },
+    {
+      "id": "en-c19-081",
+      "text": "responsible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It is your job to do it or to pay for it.",
+        "ja": "責任がある",
+        "ms": "bertanggungjawab"
+      },
+      "note": {
+        "en": "responsible for + noun or -ing: “The owner is responsible for fixing the roof.”",
+        "ja": "後は for + 名詞か -ing：responsible for fixing the pipes。",
+        "ms": "responsible for + kata nama atau -ing."
+      }
+    },
+    {
+      "id": "en-c19-082",
+      "text": "give notice",
+      "pos": "phrase",
+      "meaning": {
+        "en": "To tell the owner or your boss, some weeks before, that you will leave.",
+        "ja": "（退去・退職を）事前に知らせる",
+        "ms": "memberi notis"
+      }
+    },
+    {
+      "id": "en-c19-083",
+      "text": "renew",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a contract or a card good for one more year.",
+        "ja": "更新する",
+        "ms": "memperbaharui"
+      },
+      "near": [
+        "extend"
+      ]
+    },
+    {
+      "id": "en-c19-084",
+      "text": "extend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make the time longer.",
+        "ja": "延長する",
+        "ms": "melanjutkan"
+      },
+      "near": [
+        "renew"
+      ]
+    },
+    {
+      "id": "en-c19-085",
+      "text": "contractor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person or company paid to do building or repair work.",
+        "ja": "工事業者、請負業者",
+        "ms": "kontraktor"
+      }
+    },
+    {
+      "id": "en-c19-086",
+      "text": "repair",
+      "pos": "verb",
+      "meaning": {
+        "en": "To fix something that is broken.",
+        "ja": "修理する",
+        "ms": "membaiki"
+      },
+      "near": [
+        "replace",
+        "install",
+        "renovate"
+      ]
+    },
+    {
+      "id": "en-c19-087",
+      "text": "replace",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take the old one away and put in a new one.",
+        "ja": "取り替える",
+        "ms": "menggantikan"
+      },
+      "near": [
+        "repair",
+        "install",
+        "renovate"
+      ]
+    },
+    {
+      "id": "en-c19-088",
+      "text": "install",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put in a machine, so that you can use it.",
+        "ja": "取り付ける",
+        "ms": "memasang"
+      },
+      "near": [
+        "repair",
+        "replace",
+        "renovate"
+      ]
+    },
+    {
+      "id": "en-c19-089",
+      "text": "damage",
+      "pos": "noun",
+      "meaning": {
+        "en": "What is broken after an accident or bad weather.",
+        "ja": "損害・破損",
+        "ms": "kerosakan"
+      }
+    },
+    {
+      "id": "en-c19-090",
+      "text": "complain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you are not happy about something.",
+        "ja": "苦情を言う",
+        "ms": "membuat aduan"
+      }
+    },
+    {
+      "id": "en-c19-091",
+      "text": "renovate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change an old house or room and make it like new.",
+        "ja": "改装する",
+        "ms": "mengubah suai"
+      },
+      "near": [
+        "repair",
+        "replace",
+        "install"
+      ]
+    },
+    {
+      "id": "en-c19-092",
+      "text": "mould",
+      "pos": "noun",
+      "meaning": {
+        "en": "The black or green thing that grows on wet walls.",
+        "ja": "かび",
+        "ms": "kulat"
+      }
+    },
+    {
+      "id": "en-c19-093",
+      "text": "blocked",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Water can't go through it.",
+        "ja": "詰まった",
+        "ms": "tersumbat"
+      }
+    },
+    {
+      "id": "en-c19-094",
+      "text": "cleaner",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is to clean.",
+        "ja": "清掃員",
+        "ms": "tukang cuci, pencuci"
+      }
+    },
+    {
+      "id": "en-c19-095",
+      "text": "provide",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give people what they need.",
+        "ja": "用意する・提供する",
+        "ms": "menyediakan"
+      }
+    },
+    {
+      "id": "en-c19-096",
+      "text": "contact",
+      "pos": "verb",
+      "meaning": {
+        "en": "To call or write to someone.",
+        "ja": "連絡する",
+        "ms": "menghubungi"
+      },
+      "note": {
+        "en": "No “to”: “Please contact me”, “contact the office”.",
+        "ja": "to は要りません：Please contact me.",
+        "ms": "Tanpa “to”: “Please contact me.”"
+      },
+      "near": [
+        "reply"
+      ]
+    },
+    {
+      "id": "en-c19-097",
+      "text": "reply",
+      "pos": "verb",
+      "meaning": {
+        "en": "To answer a letter or a message.",
+        "ja": "返事をする",
+        "ms": "membalas"
+      },
+      "near": [
+        "contact"
+      ]
+    },
+    {
+      "id": "en-c19-098",
+      "text": "arrange",
+      "pos": "verb",
+      "meaning": {
+        "en": "To plan a time or a visit with other people.",
+        "ja": "手配する・取り決める",
+        "ms": "mengatur"
+      }
+    },
+    {
+      "id": "en-c19-099",
+      "text": "confirm",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say or check that something is definitely true or agreed.",
+        "ja": "確認する、確定する",
+        "ms": "mengesahkan"
+      }
+    },
+    {
+      "id": "en-c19-100",
+      "text": "transfer",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send money from one account to another.",
+        "ja": "振り込む、送金する。",
+        "ms": "memindahkan wang"
+      }
+    },
+    {
+      "id": "en-c19-101",
+      "text": "unless",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "If … not: “unless it rains” = “if it doesn't rain”.",
+        "ja": "〜でない限り",
+        "ms": "kecuali jika"
+      },
+      "near": [
+        "as long as"
+      ]
+    },
+    {
+      "id": "en-c19-102",
+      "text": "as long as",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "Only if.",
+        "ja": "〜さえすれば・〜なら",
+        "ms": "asalkan"
+      },
+      "near": [
+        "unless"
+      ]
+    },
+    {
+      "id": "en-c19-103",
+      "text": "even though",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "Although; it is a surprise, but it is true.",
+        "ja": "〜なのに・〜だけれども",
+        "ms": "walaupun"
+      }
+    },
+    {
+      "id": "en-c19-104",
+      "text": "therefore",
+      "pos": "adverb",
+      "meaning": {
+        "en": "So; for this reason. For letters and reports.",
+        "ja": "そのため・したがって",
+        "ms": "oleh itu"
+      },
+      "near": [
+        "eventually"
+      ]
+    },
+    {
+      "id": "en-c19-105",
+      "text": "according to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "It says so in the contract, or a person said so.",
+        "ja": "〜によれば",
+        "ms": "menurut"
+      }
+    },
+    {
+      "id": "en-c19-106",
+      "text": "besides",
+      "pos": "adverb",
+      "meaning": {
+        "en": "And one more thing.",
+        "ja": "それに・その上",
+        "ms": "selain itu"
+      }
+    },
+    {
+      "id": "en-c19-107",
+      "text": "otherwise",
+      "pos": "adverb",
+      "meaning": {
+        "en": "If you don't, something bad happens.",
+        "ja": "そうしないと",
+        "ms": "jika tidak"
+      }
+    },
+    {
+      "id": "en-c19-108",
+      "text": "in case",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "Because it might happen: take an umbrella in case it rains.",
+        "ja": "〜するといけないので",
+        "ms": "kalau-kalau"
+      }
+    },
+    {
+      "id": "en-c19-109",
+      "text": "so far",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Until now.",
+        "ja": "今のところ・これまで",
+        "ms": "setakat ini"
+      }
+    },
+    {
+      "id": "en-c19-110",
+      "text": "recently",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Not long ago.",
+        "ja": "最近",
+        "ms": "baru-baru ini"
+      }
+    },
+    {
+      "id": "en-c19-111",
+      "text": "eventually",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the end, after a long time.",
+        "ja": "結局・最後には",
+        "ms": "akhirnya"
+      },
+      "near": [
+        "therefore"
+      ]
+    },
+    {
+      "id": "en-c19-112",
+      "text": "several",
+      "pos": "determiner",
+      "meaning": {
+        "en": "More than two, but not many.",
+        "ja": "いくつかの",
+        "ms": "beberapa"
+      }
+    },
+    {
+      "id": "en-c19-113",
+      "text": "whole",
+      "pos": "adjective",
+      "meaning": {
+        "en": "All of it: the whole day.",
+        "ja": "全体の・丸〜",
+        "ms": "seluruh"
+      }
+    },
+    {
+      "id": "en-c19-114",
+      "text": "neither",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Not this one and not the other one.",
+        "ja": "どちらも〜ない",
+        "ms": "kedua-duanya tidak"
+      },
+      "near": [
+        "either"
+      ]
+    },
+    {
+      "id": "en-c19-115",
+      "text": "either",
+      "pos": "determiner",
+      "meaning": {
+        "en": "This one or the other one; both are OK.",
+        "ja": "どちらか・どちらでも",
+        "ms": "salah satu"
+      },
+      "near": [
+        "neither"
+      ]
+    },
+    {
+      "id": "en-c19-116",
+      "text": "detail",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small piece of information.",
+        "ja": "詳細・細かい点",
+        "ms": "butiran"
+      }
+    },
+    {
+      "id": "en-c19-117",
+      "text": "situation",
+      "pos": "noun",
+      "meaning": {
+        "en": "What is happening now, and how things are.",
+        "ja": "状況",
+        "ms": "keadaan, situasi"
+      }
+    },
+    {
+      "id": "en-c19-118",
+      "text": "suitable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Right for this person or for this use.",
+        "ja": "適した・ふさわしい",
+        "ms": "sesuai"
+      }
+    },
+    {
+      "id": "en-c19-119",
+      "text": "crowded",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Full of people.",
+        "ja": "混んでいる",
+        "ms": "sesak"
+      }
+    },
+    {
+      "id": "en-c19-120",
+      "text": "peaceful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Quiet, with nothing to worry about.",
+        "ja": "静かで落ち着いた",
+        "ms": "tenang, damai"
+      },
+      "near": [
+        "cosy"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c19-f01",
+      "pattern": "I've been ___ing for ___. / How long have you been ___ing?",
+      "sentences": [
+        {
+          "text": "We've been looking for a place for three months.",
+          "meaning": {
+            "en": "You started in March, and now it is June. You still don't have one.",
+            "ja": "もう3か月、家を探しています。",
+            "ms": "Sudah tiga bulan kami mencari rumah."
+          }
+        },
+        {
+          "text": "How long have you been living here?",
+          "meaning": {
+            "en": "You meet a neighbour at the lift. You moved in last week.",
+            "ja": "ここにはどのくらいお住まいですか。",
+            "ms": "Sudah berapa lama anda tinggal di sini?"
+          }
+        },
+        {
+          "text": "It's been raining since this morning.",
+          "meaning": {
+            "en": "The road is full of water, and you can't move your boxes.",
+            "ja": "今朝からずっと雨が降っています。",
+            "ms": "Hujan turun sejak pagi tadi."
+          }
+        },
+        {
+          "text": "She's been saving up for a new sofa.",
+          "meaning": {
+            "en": "Every month she puts a hundred ringgit in a box. The old one is broken.",
+            "ja": "彼女は新しいソファーのためにお金をためています。",
+            "ms": "Dia sedang menabung untuk membeli sofa baharu."
+          }
+        },
+        {
+          "text": "I've been waiting for the technician since nine.",
+          "meaning": {
+            "en": "It is noon. You can't leave the house, and nobody has called.",
+            "ja": "9時からずっと技術者の人を待っています。",
+            "ms": "Saya menunggu juruteknik sejak pukul sembilan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f02",
+      "pattern": "If I had ___, I would ___.",
+      "sentences": [
+        {
+          "text": "If we had a bigger budget, we'd rent a house.",
+          "meaning": {
+            "en": "You have 2,000 ringgit a month. A house costs 3,500.",
+            "ja": "もっと予算があれば、一軒家を借りるのですが。",
+            "ms": "Kalau bajet kami lebih besar, kami akan menyewa rumah."
+          }
+        },
+        {
+          "text": "If I were you, I'd negotiate.",
+          "meaning": {
+            "en": "Your friend shows you a contract. You think the rent is too high.",
+            "ja": "私だったら交渉しますね。",
+            "ms": "Kalau saya jadi awak, saya akan berunding."
+          }
+        },
+        {
+          "text": "Where would you live if you could choose any city?",
+          "meaning": {
+            "en": "You ask a colleague at lunch, just for fun.",
+            "ja": "どの街でも選べるとしたら、どこに住みますか。",
+            "ms": "Kalau boleh pilih mana-mana bandar, di mana awak mahu tinggal?"
+          }
+        },
+        {
+          "text": "If the kitchen were bigger, I'd take it today.",
+          "meaning": {
+            "en": "You love the balcony and the price. But two people can't cook there.",
+            "ja": "台所がもっと広ければ、今日決めるのですが。",
+            "ms": "Kalau dapurnya lebih besar, saya akan ambil hari ini juga."
+          }
+        },
+        {
+          "text": "What would you do if the landlord raised the rent?",
+          "meaning": {
+            "en": "Your housemate is worried about next year.",
+            "ja": "大家さんが家賃を上げたら、どうしますか。",
+            "ms": "Apa yang awak akan buat kalau tuan rumah menaikkan sewa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f03",
+      "pattern": "the flat which/that ___ / the area where ___",
+      "sentences": [
+        {
+          "text": "The unit that we saw yesterday was very bright.",
+          "meaning": {
+            "en": "You saw four of them this week. One was full of light.",
+            "ja": "昨日見た部屋はとても明るかったです。",
+            "ms": "Unit yang kami lihat semalam sangat cerah."
+          }
+        },
+        {
+          "text": "This is the area where I grew up.",
+          "meaning": {
+            "en": "You drive past your old school and your grandmother's house.",
+            "ja": "ここは私が育った地域です。",
+            "ms": "Inilah kawasan tempat saya membesar."
+          }
+        },
+        {
+          "text": "I'm looking for a condo which allows pets.",
+          "meaning": {
+            "en": "The agent asks what is important to you. You have two cats.",
+            "ja": "ペットが飼えるコンドミニアムを探しています。",
+            "ms": "Saya mencari kondo yang membenarkan haiwan peliharaan."
+          }
+        },
+        {
+          "text": "Is there anything that I should know?",
+          "meaning": {
+            "en": "You are ready to sign, but you ask the owner one last question.",
+            "ja": "ほかに知っておくべきことはありますか。",
+            "ms": "Ada apa-apa lagi yang saya patut tahu?"
+          }
+        },
+        {
+          "text": "The agent who showed us around was very kind.",
+          "meaning": {
+            "en": "Your colleague needs an agent. You know a good one.",
+            "ja": "案内してくれた仲介の人は、とても親切でした。",
+            "ms": "Ejen yang membawa kami melihat-lihat itu sangat baik hati."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f04",
+      "pattern": "have something done: I had the locks changed.",
+      "sentences": [
+        {
+          "text": "We had the locks changed.",
+          "meaning": {
+            "en": "You moved in on Saturday. You don't know who still has a key.",
+            "ja": "鍵を取り替えてもらいました。",
+            "ms": "Kami minta orang tukar kunci pintu."
+          }
+        },
+        {
+          "text": "I need to have the aircon cleaned.",
+          "meaning": {
+            "en": "It is noisy, and the air smells. It is a job for a technician.",
+            "ja": "エアコンを掃除してもらわないといけません。",
+            "ms": "Saya perlu panggil orang untuk mencuci penyaman udara."
+          }
+        },
+        {
+          "text": "Can we have the walls painted before we move in?",
+          "meaning": {
+            "en": "The unit is nice, but the walls are dirty. You ask the owner.",
+            "ja": "入居する前に壁を塗ってもらえますか。",
+            "ms": "Boleh dinding ini dicat sebelum kami berpindah masuk?"
+          }
+        },
+        {
+          "text": "They're having the sink repaired today.",
+          "meaning": {
+            "en": "Their kitchen door is open. A man lies on the floor with his tools.",
+            "ja": "今日、流しを修理してもらっています。",
+            "ms": "Sinki mereka sedang dibaiki hari ini."
+          }
+        },
+        {
+          "text": "Where do you have your hair cut?",
+          "meaning": {
+            "en": "You are new in the neighbourhood, and your neighbour always looks nice.",
+            "ja": "髪はどこで切ってもらっていますか。",
+            "ms": "Awak gunting rambut di mana?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f05",
+      "pattern": "You can ___ as long as ___. / You can't ___ unless ___.",
+      "sentences": [
+        {
+          "text": "You can keep a cat as long as it stays inside.",
+          "meaning": {
+            "en": "The landlord is kind, but there is one rule.",
+            "ja": "室内で飼うなら、猫を飼ってもいいですよ。",
+            "ms": "Awak boleh bela kucing asalkan ia duduk di dalam rumah."
+          }
+        },
+        {
+          "text": "We won't get the deposit back unless we clean the stove.",
+          "meaning": {
+            "en": "It is your last day in the flat, and the kitchen is black.",
+            "ja": "コンロを掃除しないと、敷金は戻ってきません。",
+            "ms": "Kami tidak akan dapat balik deposit kecuali kami bersihkan dapur."
+          }
+        },
+        {
+          "text": "Keep the receipt in case there's a problem.",
+          "meaning": {
+            "en": "Your friend just bought a microwave, and she wants to throw the paper away.",
+            "ja": "問題があるといけないので、レシートを取っておいて。",
+            "ms": "Simpan resit itu, kalau-kalau ada masalah."
+          }
+        },
+        {
+          "text": "Pay before the fifth. Otherwise, there's an extra charge.",
+          "meaning": {
+            "en": "The agent explains the monthly rent to a new tenant.",
+            "ja": "5日までに払ってください。そうしないと追加料金がかかります。",
+            "ms": "Bayar sebelum lima hari bulan. Jika tidak, ada caj tambahan."
+          }
+        },
+        {
+          "text": "I'll take it as long as the rent includes water.",
+          "meaning": {
+            "en": "You and the owner are nearly ready to agree.",
+            "ja": "水道代込みなら、借ります。",
+            "ms": "Saya ambil, asalkan sewa itu termasuk air."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f06",
+      "pattern": "The rent is ___ a month, including ___.",
+      "sentences": [
+        {
+          "text": "The rent is 1,800 ringgit a month, including the internet.",
+          "meaning": {
+            "en": "Someone calls about your advert and asks how much.",
+            "ja": "家賃は月1,800リンギット、インターネット込みです。",
+            "ms": "Sewanya 1,800 ringgit sebulan, termasuk internet."
+          }
+        },
+        {
+          "text": "Water and electricity are not included.",
+          "meaning": {
+            "en": "The tenant thinks that he pays only one bill.",
+            "ja": "水道代と電気代は含まれていません。",
+            "ms": "Air dan elektrik tidak termasuk."
+          }
+        },
+        {
+          "text": "You pay two months' rent in advance.",
+          "meaning": {
+            "en": "A new tenant asks how much money to bring on the first day.",
+            "ja": "家賃2か月分を前払いします。",
+            "ms": "Anda bayar sewa dua bulan terlebih dahulu."
+          }
+        },
+        {
+          "text": "The first payment is due on 1 June.",
+          "meaning": {
+            "en": "The tenant moves in at the end of May.",
+            "ja": "最初の支払日は6月1日です。",
+            "ms": "Bayaran pertama perlu dibuat pada 1 Jun."
+          }
+        },
+        {
+          "text": "It's a reasonable price for this area.",
+          "meaning": {
+            "en": "Your cousin asks if 2,000 is too much. You live two streets away.",
+            "ja": "この辺りとしては手頃な値段です。",
+            "ms": "Harganya berpatutan untuk kawasan ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c19-f07",
+      "pattern": "Even though ___, ___. / Besides, ___.",
+      "sentences": [
+        {
+          "text": "Even though it's small, it's very comfortable.",
+          "meaning": {
+            "en": "You show your mother your new room. She looks at the size.",
+            "ja": "狭いのに、とても快適です。",
+            "ms": "Walaupun kecil, ia sangat selesa."
+          }
+        },
+        {
+          "text": "Neither place is near a station.",
+          "meaning": {
+            "en": "You saw two flats today. You don't have a car.",
+            "ja": "どちらも駅の近くではありません。",
+            "ms": "Kedua-duanya tidak dekat dengan stesen."
+          }
+        },
+        {
+          "text": "The rent is low. Besides, I know the neighbours.",
+          "meaning": {
+            "en": "A friend asks why you don't move to the city centre.",
+            "ja": "家賃が安いし、それに近所の人を知っていますから。",
+            "ms": "Sewanya rendah. Lagipun, saya kenal jiran-jiran di situ."
+          }
+        },
+        {
+          "text": "We compared several places before we made a decision.",
+          "meaning": {
+            "en": "You made a list with prices, distances and rooms.",
+            "ja": "決める前に、いくつかの物件を比べました。",
+            "ms": "Kami membandingkan beberapa tempat sebelum membuat keputusan."
+          }
+        },
+        {
+          "text": "One big advantage is the location.",
+          "meaning": {
+            "en": "It is old and small, but the train is two minutes away.",
+            "ja": "大きな長所の一つは立地です。",
+            "ms": "Satu kelebihan yang besar ialah lokasinya."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Can you show us around?",
+      "ja": "案内していただけますか",
+      "ms": "Boleh bawa kami melihat-lihat?"
+    },
+    "lines": [
+      {
+        "id": "en-c19-s01",
+        "speaker": "Kumar",
+        "text": "Come in, come in! So, how long have you been looking for a place?",
+        "meaning": {
+          "ja": "どうぞ、お入りください！家探しはどのくらい続けているんですか。",
+          "ms": "Silakan masuk! Jadi, sudah berapa lama anda mencari rumah?"
+        }
+      },
+      {
+        "id": "en-c19-s02",
+        "speaker": "Emi",
+        "text": "For about three months. The places that we liked were all too expensive.",
+        "meaning": {
+          "ja": "3か月くらいです。気に入った所は、どれも高すぎて。",
+          "ms": "Kira-kira tiga bulan. Tempat yang kami suka semuanya terlalu mahal."
+        },
+        "wrong": [
+          {
+            "text": "Since about three months. The places that we liked were all too expensive.",
+            "why": {
+              "en": "“Since” needs a starting point, like “since March”. For a length of time, use “for”.",
+              "ja": "since の後は始まった時です（since March）。期間には for を使います。",
+              "ms": "“Since” perlukan titik mula, contohnya “since March”. Untuk tempoh, guna “for”."
+            }
+          },
+          {
+            "text": "For about three months. The places what we liked were all too expensive.",
+            "why": {
+              "en": "“What” can't join a thing and more words about it. Use “that” or “which”.",
+              "ja": "what は名詞の説明には使えません。that か which です。",
+              "ms": "“What” tidak boleh menyambung kata nama. Guna “that” atau “which”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s03",
+        "speaker": "Kumar",
+        "text": "I see. This one is reasonable: 2,200 ringgit a month, including the internet.",
+        "meaning": {
+          "ja": "なるほど。ここは手頃ですよ。月2,200リンギット、インターネット込みです。",
+          "ms": "Oh begitu. Yang ini berpatutan: 2,200 ringgit sebulan, termasuk internet."
+        },
+        "wrong": [
+          {
+            "text": "I see. This one is reasonable: 2,200 ringgit a month, unless the internet.",
+            "why": {
+              "en": "“Unless” means “if not”, and a sentence follows it.",
+              "ja": "unless は「〜でない限り」で、後に文が来ます。",
+              "ms": "“Unless” bermaksud “kecuali jika” dan diikuti ayat."
+            }
+          },
+          {
+            "text": "I see. This one is strict: 2,200 ringgit a month, including the internet.",
+            "why": {
+              "en": "“Strict” is about rules, not prices.",
+              "ja": "strict は規則の話です。値段には使いません。",
+              "ms": "“Strict” tentang peraturan, bukan harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s04",
+        "speaker": "Emi",
+        "text": "It's bright, and what a great view! Is it furnished?",
+        "meaning": {
+          "ja": "明るいですね。それに、なんてすてきな眺め！家具付きですか。",
+          "ms": "Cerahnya, dan cantiknya pemandangan! Ada perabot?"
+        },
+        "wrong": [
+          {
+            "text": "It's bright, and what a great view! Is it a furniture?",
+            "why": {
+              "en": "Furniture is the beds and chairs. The flat is “furnished”.",
+              "ja": "furniture は家具そのものです。家具付きは furnished。",
+              "ms": "Furniture ialah perabot itu sendiri. Rumah itu “furnished”."
+            }
+          },
+          {
+            "text": "It's dark, and what a great view! Is it furnished?",
+            "why": {
+              "en": "She can see a lot of light and a view, so it isn't dark.",
+              "ja": "明るくて眺めも見えるので、dark は合いません。",
+              "ms": "Ada cahaya dan pemandangan, jadi bukan “dark”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s05",
+        "speaker": "Kumar",
+        "text": "There's a fridge, a stove and a wardrobe, but no sofa.",
+        "meaning": {
+          "ja": "冷蔵庫、コンロ、洋服だんすはありますが、ソファーはありません。",
+          "ms": "Ada peti sejuk, dapur dan almari pakaian, tetapi tiada sofa."
+        },
+        "wrong": [
+          {
+            "text": "There's a fridge, a stove and a wardrobe, but no furniture.",
+            "why": {
+              "en": "A wardrobe is furniture, so this can't be true.",
+              "ja": "洋服だんすも家具なので、話が合いません。",
+              "ms": "Almari pakaian juga perabot, jadi ini tidak mungkin."
+            }
+          },
+          {
+            "text": "There's a fridge, a stove and a tenant, but no sofa.",
+            "why": {
+              "en": "A tenant is a person who pays rent, not a thing in the kitchen!",
+              "ja": "tenant は「借りている人」です。家具ではありません。",
+              "ms": "Tenant ialah penyewa, bukan barang dapur!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s06",
+        "speaker": "Emi",
+        "text": "That's fine. We've got a cat. Would the landlord allow pets?",
+        "meaning": {
+          "ja": "それは大丈夫です。猫がいるんですが、大家さんはペットを許してくれるでしょうか。",
+          "ms": "Tidak mengapa. Kami ada seekor kucing. Tuan rumah benarkan haiwan peliharaan?"
+        },
+        "wrong": [
+          {
+            "text": "That's fine. We've got a cat. Would the landlord allow to pets?",
+            "why": {
+              "en": "No “to” before a noun: “allow pets”.",
+              "ja": "名詞の前に to は要りません：allow pets",
+              "ms": "Tiada “to” sebelum kata nama: “allow pets”."
+            }
+          },
+          {
+            "text": "That's fine. We've got a cat. Would the landlord raise pets?",
+            "why": {
+              "en": "To “raise” the rent is to make it higher. She asks for a yes.",
+              "ja": "ここの raise は「上げる」。許可を聞くなら allow です。",
+              "ms": "“Raise” = menaikkan. Dia bertanya kebenaran: “allow”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s07",
+        "speaker": "Kumar",
+        "text": "Yes, as long as it doesn't damage the furniture.",
+        "meaning": {
+          "ja": "はい、家具を傷つけないなら大丈夫です。",
+          "ms": "Boleh, asalkan ia tidak merosakkan perabot."
+        },
+        "wrong": [
+          {
+            "text": "Yes, unless it doesn't damage the furniture.",
+            "why": {
+              "en": "That says the opposite: a cat that does damage is OK!",
+              "ja": "それでは「家具を傷つけるならいい」という逆の意味です。",
+              "ms": "Maksudnya terbalik: kucing yang merosakkan perabot dibenarkan!"
+            }
+          },
+          {
+            "text": "Yes, as long as it doesn't renew the furniture.",
+            "why": {
+              "en": "A cat can't renew a sofa. What do cats do to sofas?",
+              "ja": "renew は「更新する」です。猫がソファーにすることは？",
+              "ms": "“Renew” = memperbaharui. Apa yang kucing buat pada sofa?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s08",
+        "speaker": "Emi",
+        "text": "And the bathroom tap is leaking. Could we have it fixed before we move in?",
+        "meaning": {
+          "ja": "それと、浴室の蛇口が水漏れしています。入居前に直してもらえますか。",
+          "ms": "Dan paip bilik air bocor. Boleh dibaiki sebelum kami berpindah masuk?"
+        },
+        "wrong": [
+          {
+            "text": "And the bathroom tap is leaking. Could we have it fix before we move in?",
+            "why": {
+              "en": "have + thing + fixed: the last word is like “broken” or “done”.",
+              "ja": "have + 物 + 過去分詞：have it fixed",
+              "ms": "have + benda + fixed (bentuk ketiga)."
+            }
+          },
+          {
+            "text": "And the bathroom tap is leaking. Could we have it fixed after we move out?",
+            "why": {
+              "en": "After you move out, the leak is not your problem.",
+              "ja": "引っ越した後では意味がありません。",
+              "ms": "Selepas berpindah keluar, itu bukan masalah anda lagi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s09",
+        "speaker": "Kumar",
+        "text": "Of course. The owner is responsible for repairs like that. So, what do you think?",
+        "meaning": {
+          "ja": "もちろんです。そういう修理は大家さんの責任です。それで、いかがですか。",
+          "ms": "Sudah tentu. Pemilik bertanggungjawab atas pembaikan begitu. Jadi, bagaimana?"
+        },
+        "wrong": [
+          {
+            "text": "Of course. The owner is responsible to repairs like that. So, what do you think?",
+            "why": {
+              "en": "The small word after responsible is “for”.",
+              "ja": "responsible の後は for です。",
+              "ms": "Selepas responsible: “for”."
+            }
+          },
+          {
+            "text": "Of course. The owner is allowed for repairs like that. So, what do you think?",
+            "why": {
+              "en": "“Allowed” means someone said yes. Who must pay?",
+              "ja": "allowed は「許されている」。だれの責任かを言います。",
+              "ms": "“Allowed” = dibenarkan. Di sini tentang tanggungjawab."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s10",
+        "speaker": "Emi",
+        "text": "If it were up to me, I'd sign today! But I have to ask my husband.",
+        "meaning": {
+          "ja": "私が決められるなら、今日サインします！でも夫に聞かないと。",
+          "ms": "Kalau ikut saya, hari ini juga saya tandatangan! Tetapi saya perlu tanya suami."
+        },
+        "wrong": [
+          {
+            "text": "If it is up to me, I'd sign today! But I have to ask my husband.",
+            "why": {
+              "en": "She imagines it, so after “if” she uses the past: “were”.",
+              "ja": "想像の話なので、if の後は過去の形 were です。",
+              "ms": "Ini andaian, jadi selepas “if” guna bentuk lampau: “were”."
+            }
+          },
+          {
+            "text": "If it were up to me, I sign today! But I have to ask my husband.",
+            "why": {
+              "en": "The other half needs would: “I'd sign”.",
+              "ja": "後半には would が要ります：I'd sign",
+              "ms": "Bahagian kedua perlukan would: “I'd sign”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c19-s11",
+        "speaker": "Kumar",
+        "text": "No problem. But decide soon, in case someone takes it first.",
+        "meaning": {
+          "ja": "大丈夫ですよ。でも、だれかに先に取られるといけないので、早めに決めてくださいね。",
+          "ms": "Tidak mengapa. Tetapi buat keputusan cepat, kalau-kalau ada orang ambil dahulu."
+        },
+        "wrong": [
+          {
+            "text": "No problem. But decide soon, so far someone takes it first.",
+            "why": {
+              "en": "“So far” means “until now”.",
+              "ja": "so far は「今のところ」です。",
+              "ms": "“So far” = setakat ini."
+            }
+          },
+          {
+            "text": "No problem. But decide soon, in case nobody takes it.",
+            "why": {
+              "en": "If nobody wants it, there is no hurry.",
+              "ja": "だれも借りないなら、急ぐ必要はありません。",
+              "ms": "Kalau tiada orang mahu, tidak perlu cepat."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c19-001",
+      "en-c19-002",
+      "en-c19-003",
+      "en-c19-004",
+      "en-c19-005",
+      "en-c19-006",
+      "en-c19-008",
+      "en-c19-009",
+      "en-c19-010",
+      "en-c19-011",
+      "en-c19-012",
+      "en-c19-013",
+      "en-c19-015",
+      "en-c19-018",
+      "en-c19-019",
+      "en-c19-020",
+      "en-c19-030",
+      "en-c19-033",
+      "en-c19-035",
+      "en-c19-038",
+      "en-c19-040",
+      "en-c19-041",
+      "en-c19-044",
+      "en-c19-045",
+      "en-c19-046",
+      "en-c19-047",
+      "en-c19-048",
+      "en-c19-051",
+      "en-c19-054",
+      "en-c19-055",
+      "en-c19-056",
+      "en-c19-057",
+      "en-c19-058",
+      "en-c19-059",
+      "en-c19-061",
+      "en-c19-062",
+      "en-c19-063",
+      "en-c19-065",
+      "en-c19-066",
+      "en-c19-067",
+      "en-c19-069",
+      "en-c19-070",
+      "en-c19-072",
+      "en-c19-073",
+      "en-c19-074",
+      "en-c19-075",
+      "en-c19-076",
+      "en-c19-077",
+      "en-c19-079",
+      "en-c19-081",
+      "en-c19-082",
+      "en-c19-083",
+      "en-c19-086",
+      "en-c19-087",
+      "en-c19-088",
+      "en-c19-089",
+      "en-c19-090",
+      "en-c19-093",
+      "en-c19-095",
+      "en-c19-096",
+      "en-c19-098",
+      "en-c19-099",
+      "en-c19-101",
+      "en-c19-102",
+      "en-c19-103",
+      "en-c19-104",
+      "en-c19-106",
+      "en-c19-107",
+      "en-c19-108",
+      "en-c19-109",
+      "en-c19-110",
+      "en-c19-112",
+      "en-c19-113",
+      "en-c19-116",
+      "en-c19-118",
+      "en-c19-120"
+    ],
+    "patterns": [
+      "en-c19-f01",
+      "en-c19-f02",
+      "en-c19-f03",
+      "en-c19-f04",
+      "en-c19-f05"
+    ]
+  }
+}

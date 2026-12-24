@@ -28,6 +28,8 @@
 import { Checker } from './stage-rules.mjs';
 
 export const STAGE2_FROM = 10;
+/** An extension row is «not core until Stage 3» (stage-rules.json, format.extension_rows): from chapter 19 every extension row counts at its chapter. */
+export const STAGE3_FROM = 19;
 const ALWAYS_BLOCKING = new Set(['affix', 'malaysian-form']);
 
 /** Legacy shape test, kept for the Python tools that copy it (bridge root-word filter, ledger builder). */
@@ -57,7 +59,7 @@ export function packSegments(pack) {
   const unit = `${pack.kind}-${pack.id}`;
   const chapter = guardChapter(pack);
   // ⚡ content: Kata-Kata's own-chapter extension view (a number), so only this chapter's extension rows are placed.
-  const ext = pack.kind === 'stretch' ? { extension: chapter } : {};
+  const ext = pack.kind === 'stretch' ? { extension: chapter } : chapter >= STAGE3_FROM ? { extension: true } : {};
   const segs = [];
   for (const c of pack.cards ?? [])
     segs.push({ unit, chapter, source: c.id, text: c.term, source_text: `${c.term} ${c.note ?? ''}`, kind: 'vocabulary', ...ext });

@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto';
-import { MOVED_CARDS } from '../../src/core/state';
+import { MOVED_CARDS, SHARED_CARDS, moveCards } from '../../src/core/state';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -18,7 +18,7 @@ import { buildWordLibrary, hanashishouForms, isInHanashishou, suggestedBand } fr
 
 function allPacks() {
   const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : n.endsWith('.json') ? [join(d, n)] : []));
-  return walk(join(__dirname, '../../content/ms')).map((f) => JSON.parse(readFileSync(f, 'utf8')));
+  return walk(join(__dirname, '../../content/ms')).filter((f) => !/\/(latihan|guru)\/c\d\d/.test(f)).map((f) => JSON.parse(readFileSync(f, 'utf8')));
 }
 
 describe('affix guard', () => {
@@ -59,8 +59,8 @@ describe('katakana hints', () => {
 });
 
 describe('content', () => {
-  it('ships the nine Stage 1 chapters, chapters 10 to 18 and 22 Dunia scenes (20 Stage 1, the chapter 10 picture scene, the practice pool)', () => {
-    expect(content.chapters.map((c) => c.chapter)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]);
+  it('ships the nine Stage 1 chapters, chapters 10 to 18, the Stage 3 trial chapter 19 and 22 Dunia scenes (20 Stage 1, the chapter 10 picture scene, the practice pool)', () => {
+    expect(content.chapters.map((c) => c.chapter)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
     expect(content.scenes.filter((s) => s.world.id !== 'jambatan')).toHaveLength(22);
   });
   it('chapter 10 has its Cari Benda picture scene as its Sedia Kelas scene, with kolam renang, taman and penuh', () => {
@@ -73,11 +73,12 @@ describe('content', () => {
     // each card is the twin of a chapter 10 class card, so it shares that card's schedule
     for (const c of scene.cards) expect(content.alias.get(c.id), c.term).toMatch(/^ms-c\d\d-/);
   });
-  it('the practice pool is a Dunia scene after every chapter and is nobody\'s Sedia Kelas scene', () => {
+  it('the practice pool is a Dunia scene after chapters 1 to 18 and is nobody\'s Sedia Kelas scene', () => {
     const pool = content.scenes.find((s) => s.id === 'kata-biasa')!;
     expect(pool.cards.map((c) => c.term).sort()).toEqual(['bersukan', 'disemak', 'disimpan', 'giliran', 'hidup', 'menyapu']);
     expect(content.chapters.some((c) => c.sedia_kelas.scene === 'kata-biasa')).toBe(false);
-    const last = content.path.slice(-pool.cards.length).sort();
+    const upTo18 = content.path.filter((id) => content.cards.get(id)!.chapter <= 18);
+    const last = upTo18.slice(-pool.cards.length).sort();
     expect(last).toEqual(pool.cards.map((c) => c.id).sort());
   });
   it('the Malaysian spelling tandatangan is used, never the spaced Indonesian «tanda tangan»', () => {
@@ -284,6 +285,12 @@ describe('Hanashishou bridge', () => {
     const bridge = content.scenes.filter((s) => s.world.id === 'jambatan');
     expect(bridge.length).toBeGreaterThanOrEqual(4);
     expect(bridge.every((s) => s.chapter === 9)).toBe(true);
+  });
+  it('a scene word that a chapter from 19 on teaches keeps the learner\'s schedule', () => {
+    const shared = Object.fromEntries([...content.alias].filter(([, to]) => Number(/^ms-c(\d\d)-/.exec(to)![1]) > 18));
+    expect(SHARED_CARDS).toEqual(shared);
+    const known = { reps: 3 } as never;
+    expect(moveCards({ 'ms-j-social-17': known })['ms-c19-013']).toEqual(known);
   });
   it('splits the Social Jambatan scene by topic and keeps every card ID (step 6c-2, Sam 15 Nov 2026; Events and outings split in two, Build B3)', () => {
     const ids = content.scenes.filter((s) => s.world.id === 'jambatan').map((s) => s.id).sort();

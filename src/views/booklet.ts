@@ -14,7 +14,7 @@ import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbQuestion } from '../core/imbuhan';
 import type { KalaShown } from '../core/kala';
 import type { Shown } from '../core/nombor';
-import { loadCourseGuru } from '../core/course-guru';
+import { hasCourseGuru, loadCourseGuru } from '../core/course-guru';
 import { loadChapter } from '../core/guru';
 import type { SambungShown } from '../core/sambung';
 import type { SifatShown } from '../core/sifat';
@@ -379,7 +379,7 @@ function blockEls(p: Paper, b: BookletBlock): HTMLElement[] {
       return imbuhanItems(p, IMB_PART_MS[b.part] ?? b.part, b.questions);
     case 'guru': {
       const slot = h('div', { class: 'bk-guru', 'data-chapter': String(b.chapter) }, h('p', { class: 'bk-small' }, t('common.loading')));
-      const notes = course === 'ms' ? loadChapter(b.chapter).then((g) => (g ? grammarForPaper(g, p.answers) : [])) : loadCourseGuru(b.chapter).then((g) => (g ? courseGrammarForPaper(g, p.answers) : []));
+      const notes = course === 'ms' && !hasCourseGuru(b.chapter) ? loadChapter(b.chapter).then((g) => (g ? grammarForPaper(g, p.answers) : [])) : loadCourseGuru(b.chapter).then((g) => (g ? courseGrammarForPaper(g, p.answers) : []));
       void notes
         .then((els) => {
           slot.replaceChildren(...(els.length ? els : [h('p', { class: 'bk-small' }, t('booklet.no_grammar'))]));

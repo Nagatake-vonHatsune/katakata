@@ -1,5 +1,5 @@
 // End-to-end: Pelajaran, the class lessons (Sam, 22 Dec 2026). Teacher mode off: #/pelajaran offers to turn it on. Teacher mode on:
-// the list has 18 chapters; chapter 4's lesson shows nine timed parts and a clock; a warm-up step runs as a class run and its ✕
+// the list has 19 chapters; chapter 4's lesson shows nine timed parts and a clock; a warm-up step runs as a class run and its ✕
 // comes back to the lesson; the Bacaan step opens the passage with a chip back to the lesson; the exit check runs to its end with
 // the keyboard and «Back to the lesson»; the printed plan has nine rows; the student and teacher booklets match and version B differs. The learner's saved state is the same at the end.
 // Screenshots at 1280×720 and 844×390 go to docs/lesson/ (or LESSON_SHOT_DIR).
@@ -106,7 +106,7 @@ const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
     const before = JSON.stringify(beforeState);
     await page.goto(BASE + '#/pelajaran');
     await page.waitForSelector('.lesson-item');
-    assert((await page.$$('.lesson-item')).length === 18, 'the list has a lesson for each of the 18 chapters');
+    assert((await page.$$('.lesson-item')).length === 19, 'the list has a lesson for each of the 19 chapters');
     await page.screenshot({ path: path.join(OUT, 'lesson-list-1280x720.png') });
 
     await page.click('.lesson-item[data-chapter="4"]');
@@ -195,11 +195,11 @@ const hashIs = (page, h) => page.waitForFunction((x) => location.hash === x, h);
     const versionB = await page.$$eval('.bk-item .bk-q', (els) => els.map((e) => e.textContent));
     assert(JSON.stringify(versionB) !== JSON.stringify(teacherItems), 'version B is another paper');
     assert(/#\/pelajaran\/4\/print\/teacher-b$/.test(page.url()), 'version B has its own address');
-    for (const n of [1, 9, 13, 18]) {
+    for (const n of [1, 9, 13, 18, 19]) {
       await page.goto(BASE + `#/pelajaran/${n}/print/teacher`);
       await page.waitForSelector(`.lesson-print-doc[data-chapter="${n}"] [data-testid="booklet-key"]`);
     }
-    assert(true, 'chapters 1, 9, 13 and 18 print a teacher booklet');
+    assert(true, 'chapters 1, 9, 13, 18 and 19 print a teacher booklet');
 
     // Phone held sideways.
     await page.setViewportSize({ width: 844, height: 390 });

@@ -2,6 +2,7 @@
 // frame's chapter, use no banned word, differ from the example and from each other, and make a puzzle of 3+ tiles.
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
+import { STAGE3_FROM } from '../../tools/affix-guard.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
 import { ALTERNATIVES, pickVariant, variants } from '../../src/core/susun';
 import { forgetRecent } from '../../src/core/fresh';
@@ -43,7 +44,7 @@ describe('Susun Ayat alternatives', () => {
     for (const [id, alts] of Object.entries(ALTERNATIVES)) {
       const f = frames.get(id)!;
       const r = new Checker().inspect(
-        [f.example, ...alts.map((a) => a.ms)].map((text, i) => ({ unit: `susun-${id}`, chapter: f.chapter, source: `susun|${id}|${i}`, text, kind: 'model' })),
+        [f.example, ...alts.map((a) => a.ms)].map((text, i) => ({ unit: `susun-${id}`, chapter: f.chapter, source: `susun|${id}|${i}`, text, kind: 'model', ...(f.chapter >= STAGE3_FROM ? { extension: true } : {}) })),
       );
       // The frame's own example is checked with its pack; a spoken form it teaches («kat», «ni») may recur in its alternatives.
       const own = new Set(tiles(f.example.toLowerCase().replace(/[^\p{L}\s-]/gu, ' ')));

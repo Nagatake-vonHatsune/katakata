@@ -61,9 +61,9 @@ describe('cards against the ledger', () => {
         expect(r, `${w.ms} has a live ledger row`).toBeTruthy();
         expect(allowed(r!, 'en'), `${w.ms} en`).toContain(w.meaning.en);
         expect(allowed(r!, 'ja'), `${w.ms} ja`).toContain(w.meaning.ja);
-        // Tahap 3 teaches words the chapters don't: no Kelas chapter place («ChN …»).
-        expect(r!['Kata-Kata place'].split(';').map((p) => p.trim()).filter((p) => /^Ch\d/.test(p)), `${w.ms} place`).toEqual([]);
-        if (r!['Kata-Kata place'].startsWith('Tahap 3')) expect(r!['Kata-Kata place']).toMatch(new RegExp(`^Tahap 3 · Bab ${u.unit} `));
+        // Tahap 3 teaches words that chapters 1 to 18 don't. Chapters from 19 on are Stage 3 too, so a word can be in both.
+        expect(r!['Kata-Kata place'].split(';').map((p) => p.trim()).filter((p) => Number(/^Ch(\d+)/.exec(p)?.[1] ?? 99) <= 18), `${w.ms} place`).toEqual([]);
+        if (r!['Kata-Kata place'].includes('Tahap 3')) expect(r!['Kata-Kata place']).toMatch(new RegExp(`(^|; )Tahap 3 · Bab ${u.unit} `));
         expect(wordAt(w), `${w.ms} is in its example`).toBeGreaterThanOrEqual(0);
         expect(blankOf(w)).toContain(BLANK);
         expect(w.example.en.length).toBeGreaterThan(0);

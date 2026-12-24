@@ -13,7 +13,7 @@
   "properties": {
     "schema": { "const": "katakata.bacaan/2" },
     "lang": { "enum": ["en", "ja"] },
-    "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 19 },
     "part": { "const": 2 },
     "title": { "$ref": "#/definitions/text" },
     "setting": { "type": "object", "additionalProperties": false, "required": ["en", "ja", "ms"], "properties": { "en": { "$ref": "#/definitions/s" }, "ja": { "$ref": "#/definitions/s" }, "ms": { "$ref": "#/definitions/s" } } },

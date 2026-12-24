@@ -89,15 +89,15 @@ export const DRILLS: Record<number, LessonStep[]> = {
 };
 
 /**
- * Another course's grammar, drill and stretch stages, from its drill pack of the chapter (src/core/latihan.ts): the grammar stage
+ * The grammar, drill and stretch stages of another course, or of a Malay chapter from 19 on (which has no trainer in code), from its drill pack of the chapter (src/core/latihan.ts): the grammar stage
  * opens the teacher page (src/core/course-guru.ts) and then the first step's card, the drill stage plays every step but the last, and the last step is the stretch.
  */
 export function courseDrillSteps(n: number): { grammar: LessonStep[]; drill: LessonStep[]; stretch: LessonStep[] } {
-  const pack = course === 'ms' ? undefined : drillPack(n);
+  const pack = drillPack(n);
   const steps: LessonStep[] = pack ? drillSteps(pack).map((s) => ({ kind: 'route', route: `latihan/${pack.id}/${s.id}`, label: 'latihan' })) : [];
   return {
     grammar: [
-      ...(course !== 'ms' && hasCourseGuru(n) ? [{ kind: 'route' as const, route: `guru/${n}/grammar`, label: 'guru' }] : []),
+      ...(hasCourseGuru(n) ? [{ kind: 'route' as const, route: `guru/${n}/grammar`, label: 'guru' }] : []),
       ...steps.slice(0, 1).map((s) => ({ ...s, label: 'card' }) as LessonStep),
     ],
     drill: steps.slice(0, -1),
@@ -115,10 +115,12 @@ export function stepCount(step: LessonStep): number {
 const live = (steps: LessonStep[]) => steps.filter((s) => stepCount(s) > 0);
 const cls = (n: number, activity: ClassActivity, limit?: number): LessonStep => ({ kind: 'class', src: ch(n), activity, ...(limit ? { limit } : {}) });
 
-/** The lesson for chapter `n` (1 to 18), or null for a chapter Kata-Kata does not have. */
+/** The lesson for chapter `n`, or null for a chapter Kata-Kata does not have. */
 export function lessonPlan(n: number): Lesson | null {
   if (!content.chapters.some((c) => c.chapter === n)) return null;
   const own = courseDrillSteps(n);
+  // Malay chapters 1 to 18: the Guru files and the trainers. From 19 on: the drill pack and the page of the course format.
+  const trainers = course === 'ms' && !own.drill.length;
   const steps: Record<StageId, LessonStep[]> = {
     // Warm-up: a quick Laju! on the chapter before; chapter 1 starts with its own picture board, or its words.
     warmup: n > 1 ? live([cls(n - 1, 'laju', WARMUP_SLIDES)]) : live([cls(1, 'cari', STRETCH_CARI)]).slice(0, 1),
@@ -126,9 +128,9 @@ export function lessonPlan(n: number): Lesson | null {
     words: live([cls(n, 'words')]),
     // The Guru grammar section (the review chapter has none: its Guru page leads to the Stage 2 review).
     // Another course: its own teacher page, then the card of the chapter's first drill.
-    grammar: course === 'ms' ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : own.grammar,
+    grammar: trainers ? [{ kind: 'route', route: n === 18 ? `guru/${n}` : `guru/${n}/grammar`, label: 'guru' }] : own.grammar,
     frames: live([cls(n, 'frames')]),
-    drill: live(course === 'ms' ? DRILLS[n] ?? [] : own.drill),
+    drill: live(trainers ? DRILLS[n] ?? [] : own.drill),
     dialogue: live([cls(n, 'dialogue')]),
     stretch: live([cls(n, 'xframes', STRETCH_FRAMES), cls(n, 'cari', STRETCH_CARI), ...own.stretch]),
     check: live([cls(n, 'check')]),

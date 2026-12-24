@@ -40,6 +40,7 @@ import {
   type GuruStage,
   type StageSection,
 } from '../core/guru';
+import { hasCourseGuru } from '../core/course-guru';
 import { teacher } from '../core/teacher';
 import { button, h, mount } from '../core/ui';
 
@@ -479,7 +480,8 @@ function listScreen(root: HTMLElement, nav: GuruNav, guru: GuruChapterRef[], sta
         'ul',
         { class: 'list guru-chapters' },
         content.chapters.flatMap((ch) => {
-          const g = have.get(ch.chapter);
+          // A Malay chapter from 19 on has its page in the course format (src/views/course-guru.ts).
+          const g = have.get(ch.chapter) ?? (hasCourseGuru(ch.chapter) || undefined);
           return [
             h(
               'li',

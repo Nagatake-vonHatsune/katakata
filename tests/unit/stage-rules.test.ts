@@ -58,8 +58,8 @@ describe('rule data against the ledger (ported from Cikgu Sensai, test_whole_wor
   const { rules } = loadRules();
   const roots = JSON.parse(readFileSync(join(rulesDir, 'malay-roots.json'), 'utf8')).roots;
   const ledger = loadLedger();
-  it('is consistent with the current ledger snapshot (L-0001 to L-2463)', () => {
-    expect(ledger.at(-1)!.ID).toBe('L-2463');
+  it('is consistent with the current ledger snapshot (L-0001 to L-2492)', () => {
+    expect(ledger.at(-1)!.ID).toBe('L-2492');
     expect(ruleProblems({ rules, roots, ledger })).toEqual([]);
   });
   it('every whole word is the first ledger row of its form, at the chapter the rule says', () => {
@@ -111,9 +111,9 @@ describe('casual register pairs (30 Nov 2026): standard first, spoken marked', (
     }
     expect(pair('mak').except).toEqual(['mak cik']);
   });
-  it('their ledger rows are the Ch17 extension rows (L-2028 to L-2034, L-0768)', () => {
+  it('their ledger rows are the Ch17 extension rows (L-2028 to L-2034, L-0768; chapter 19 teaches «semakin» again)', () => {
     const rows = (t: string) => checker.rowsOf(t).map((r: any) => `${r.ID} ${r['Kata-Kata place']}`);
-    for (const t of ['kasihan', 'kesian', 'semakin', 'makin', 'emak', 'mak', 'mengantuk', 'ngantuk']) expect(rows(t), t).toEqual([expect.stringMatching(/Ch17 \(extension\)$/)]);
+    for (const t of ['kasihan', 'kesian', 'semakin', 'makin', 'emak', 'mak', 'mengantuk', 'ngantuk']) expect(rows(t), t).toEqual([expect.stringMatching(/Ch17 \(extension\)(; Ch19)?$/)]);
   });
   it('«mak cik» (L-0035, a title) is no spoken «mak»', () => {
     const seg = (text: string, chapter = 17) => [{ unit: `fixture-c${chapter}`, chapter, source: 'fixture', text, kind: 'model' }];

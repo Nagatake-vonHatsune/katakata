@@ -1,0 +1,232 @@
+{
+  "chapter": 19,
+  "part": 2,
+  "title": {
+    "ms": "Surat kepada pemilik",
+    "en": "A letter to the owner",
+    "ja": "大家さんへの手紙"
+  },
+  "setting": {
+    "en": "Emi writes to the owner. The contract is nearly over.",
+    "ja": "エミさんが大家さんに手紙を書きます。契約がもうすぐ終わります。"
+  },
+  "frames": [
+    "ms-c19-f03",
+    "ms-c19-f04",
+    "ms-c19-f06",
+    "ms-c19-f08"
+  ],
+  "pools": {
+    "n": [
+      {
+        "ms": "dua",
+        "en": "two years",
+        "ja": "2年"
+      },
+      {
+        "ms": "tiga",
+        "en": "three years",
+        "ja": "3年"
+      },
+      {
+        "ms": "lima",
+        "en": "five years",
+        "ja": "5年"
+      }
+    ],
+    "rosak": [
+      {
+        "ms": "paip di dapur bocor",
+        "en": "the pipe in the kitchen is leaking",
+        "ja": "台所の配管が水漏れしています"
+      },
+      {
+        "ms": "peti sejuk rosak",
+        "en": "the fridge is broken",
+        "ja": "冷蔵庫が壊れています"
+      },
+      {
+        "ms": "lif selalu rosak",
+        "en": "the lift often breaks down",
+        "ja": "エレベーターがよく故障します"
+      }
+    ],
+    "naik": [
+      {
+        "ms": "RM100",
+        "en": "RM100",
+        "ja": "100リンギット"
+      },
+      {
+        "ms": "RM150",
+        "en": "RM150",
+        "ja": "150リンギット"
+      },
+      {
+        "ms": "RM200",
+        "en": "RM200",
+        "ja": "200リンギット"
+      }
+    ],
+    "hari": [
+      {
+        "ms": "hari Isnin",
+        "en": "Monday",
+        "ja": "月曜日"
+      },
+      {
+        "ms": "hari Rabu",
+        "en": "Wednesday",
+        "ja": "水曜日"
+      },
+      {
+        "ms": "hari Sabtu",
+        "en": "Saturday",
+        "ja": "土曜日"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Kepada Encik Lim, sudah {n} tahun kami menyewa rumah encik. Kami sangat selesa di sini, jadi kami mahu memperbaharui perjanjian.",
+      "en": "To Mr Lim: we have been renting your house for {n}. We are very comfortable here, so we want to renew the contract.",
+      "ja": "リム様、お宅を借りて{n}になります。とても快適なので、契約を更新したいと思います。"
+    },
+    {
+      "ms": "Namun, sebelum kami menandatangani perjanjian itu, ada dua perkara yang kami mahu tanya.",
+      "en": "However, before we sign the contract, there are two things that we want to ask.",
+      "ja": "ただ、契約書に署名する前に、お聞きしたいことが二つあります。"
+    },
+    {
+      "ms": "Pertama, {rosak}. Kami memerlukan juruteknik minggu ini, kerana masalah itu semakin serius.",
+      "en": "First, {rosak}. We need a technician this week, because the problem is getting more and more serious.",
+      "ja": "一つ目は、{rosak}。問題がますます深刻になっているので、今週、技術者の方に来ていただきたいです。"
+    },
+    {
+      "ms": "Kedua, encik mahu menaikkan sewa sebanyak {naik} sebulan. Memandangkan suami saya baru menukar kerja, kami tidak mampu membayar semuanya.",
+      "en": "Second, you want to raise the rent by {naik} a month. Given that my husband has just changed jobs, we can't afford to pay all of it.",
+      "ja": "二つ目は、家賃を月{naik}上げたいというお話です。夫が転職したばかりなので、全額はお支払いできません。"
+    },
+    {
+      "ms": "Bolehkah encik mengurangkan kenaikan itu? Kami boleh menandatangani perjanjian untuk tempoh dua tahun.",
+      "en": "Could you reduce the increase? We can sign a contract for a period of two years.",
+      "ja": "値上げ幅を小さくしていただけませんか。2年間の契約に署名できます。"
+    },
+    {
+      "ms": "Kami bukan sahaja membayar sewa pada awal bulan, malah rumah ini selalu bersih.",
+      "en": "We not only pay the rent at the beginning of the month, the house is also always clean.",
+      "ja": "家賃は月初めにお支払いしていますし、それだけでなく、家もいつもきれいにしています。"
+    },
+    {
+      "ms": "Kalau encik lapang pada {hari}, sila datang ke rumah. Encik boleh melihat kerosakan itu, kemudian kita boleh berunding.",
+      "en": "If you are free on {hari}, please come to the house. You can see the damage, and then we can negotiate.",
+      "ja": "{hari}にご都合がよければ、家にお越しください。破損を見ていただいてから、ご相談できればと思います。"
+    },
+    {
+      "ms": "Kami menunggu jawapan encik. Terima kasih. Emi Tanaka",
+      "en": "We are waiting for your answer. Thank you. Emi Tanaka",
+      "ja": "お返事をお待ちしております。ありがとうございます。田中エミ"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Sudah berapa lamakah Emi menyewa rumah itu?",
+        "en": "How long has Emi been renting the house?",
+        "ja": "エミさんは家をどのくらい借りていますか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apakah masalah di rumah itu?",
+        "en": "What is the problem in the house?",
+        "ja": "家の問題は何ですか。"
+      },
+      "slot": "rosak"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapakah kenaikan sewa yang pemilik mahu?",
+        "en": "How much of a rent increase does the owner want?",
+        "ja": "大家さんは家賃をいくら上げたいですか。"
+      },
+      "slot": "naik"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Bilakah pemilik boleh datang?",
+        "en": "When could the owner come?",
+        "ja": "大家さんはいつ来られますか。"
+      },
+      "slot": "hari"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Pemilik mahu menaikkan sewa sebanyak {naik} sebulan.",
+        "en": "The owner wants to raise the rent by {naik} a month.",
+        "ja": "大家さんは家賃を月{naik}上げたいと思っています。"
+      },
+      "slot": "naik"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mengapakah Emi menulis surat ini?",
+        "en": "Why does Emi write this letter?",
+        "ja": "エミさんはなぜこの手紙を書きましたか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana dia mahu tinggal lagi, tetapi sewanya mahal.",
+          "en": "Because she wants to stay, but the rent is high.",
+          "ja": "住み続けたいが、家賃が高いから。"
+        },
+        {
+          "ms": "Kerana dia mahu berpindah ke Jepun.",
+          "en": "Because she wants to move to Japan.",
+          "ja": "日本へ引っ越したいから。"
+        },
+        {
+          "ms": "Kerana dia mahu membeli rumah itu.",
+          "en": "Because she wants to buy the house.",
+          "ja": "その家を買いたいから。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mengapakah mereka tidak mampu membayar semuanya?",
+        "en": "Why can't they afford to pay all of it?",
+        "ja": "なぜ全額を払えないのですか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana Emi sakit.",
+          "en": "Because Emi is ill.",
+          "ja": "エミさんが病気だから。"
+        },
+        {
+          "ms": "Kerana anak mereka belajar di luar negara.",
+          "en": "Because their child is studying abroad.",
+          "ja": "子どもが海外で勉強しているから。"
+        },
+        {
+          "ms": "Kerana suami Emi baru menukar kerja.",
+          "en": "Because Emi's husband has just changed jobs.",
+          "ja": "エミさんの夫が転職したばかりだから。"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

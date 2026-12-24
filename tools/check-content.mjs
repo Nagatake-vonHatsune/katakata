@@ -12,6 +12,7 @@ import { checkConcepts } from './concepts-check.mjs';
 import { docProblems } from './concepts-doc.mjs';
 import { checkVisuals } from './visuals-check.mjs';
 import { jaSupport } from './ja-support.mjs';
+import { malayCourse } from './ms-course-check.mjs';
 import { courseProblems, courses, loadCourse } from './course-check.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -29,7 +30,8 @@ const validate = new Ajv({ allErrors: true }).compile(schema);
 
 const errors = [];
 const packs = [];
-for (const file of walk(contentDir)) {
+// The drill and teacher page of a chapter from Stage 3 on (latihan/, guru/) are not packs: tools/ms-course-check.mjs reads them.
+for (const file of walk(contentDir).filter((f) => !/[\\/](latihan|guru)[\\/]c\d\d\.json$/.test(f))) {
   const rel = relative(root, file);
   let pack;
   try {
@@ -127,6 +129,10 @@ for (const f of flags) errors.push(`affix guard: ${f.id} (${f.unit}, ${f.check})
 const guru = checkGuru(packs);
 errors.push(...guru.errors.map((e) => `guru: ${e}`));
 
+// The drills and teacher pages of the Malay chapters in the course format (content/ms/latihan, content/ms/guru).
+const msCourse = malayCourse(packs);
+errors.push(...msCourse.errors);
+
 // Concept ladders (content/concepts/concepts.json): schema, and every Kata-Kata and Hanashishou pointer resolves (tools/concepts-check.mjs).
 const conceptErrors = checkConcepts(packs);
 errors.push(...conceptErrors.map((e) => `concepts: ${e}`));
@@ -148,6 +154,7 @@ for (const c of others) errors.push(...courseProblems(c));
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
+console.log(`Malay course format: ${msCourse.drills.length} drill pack(s), ${msCourse.pages.length} teacher page(s), ${msCourse.segments} Malay segments checked`);
 for (const c of others) console.log(`course ${c.lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.readings.length} reading(s)`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';
 console.log(

@@ -66,7 +66,23 @@ export const MOVED_CARDS: Record<string, string> = {
   'ms-x04-012': 'ms-c04-076', // kerap (L-1498)
 };
 
-export function moveCards(srs: Record<string, SrsState>, moved: Record<string, string> = MOVED_CARDS): Record<string, SrsState> {
+/**
+ * Dunia and Jambatan words that a chapter from 19 on teaches (scene card -> chapter card). Both cards stay, and both share the
+ * chapter card's schedule (srsKey in content.ts), so a learner who knew the word from its scene keeps it.
+ */
+export const SHARED_CARDS: Record<string, string> = {
+  'ms-j-social-17': 'ms-c19-013', // balkoni (L-0718)
+  'ms-j-social-123': 'ms-c19-024', // termasuk (L-0913)
+  'ms-j-daily-life-48': 'ms-c19-022', // caj (L-1368)
+  'ms-j-daily-life-62': 'ms-c19-060', // hanya (L-1444)
+  'ms-j-daily-life-65': 'ms-c19-006', // kawasan (L-1449)
+  'ms-j-daily-life-70': 'ms-c19-043', // peraturan (L-1464)
+  'ms-j-home-condo-52': 'ms-c19-021', // deposit (L-0784)
+  'ms-j-home-condo-73': 'ms-c19-037', // perjanjian (L-1979)
+  'ms-j-office-40': 'ms-c19-042', // syarat (L-1401)
+};
+
+export function moveCards(srs: Record<string, SrsState>, moved: Record<string, string> = { ...MOVED_CARDS, ...SHARED_CARDS }): Record<string, SrsState> {
   const out = { ...srs };
   for (const [from, to] of Object.entries(moved)) if (out[from] && !out[to]) out[to] = { ...out[from] };
   return out;
