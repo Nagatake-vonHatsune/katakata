@@ -178,7 +178,7 @@ const BANNED = /\b(fon|lupakan|set|minggu|sepeda|kantor|bisa)\b/i;
     await page.waitForSelector('.imb-part-item');
     assert((await page.locator('.imb-part-item').count()) === IMB_PARTS.length, `imbuhan (${lang}): ${IMB_PARTS.length} parts`);
     const imbLadder = await page.locator('.konsep-hub-link[data-hub="imbuhan"] a').evaluateAll((as) => as.map((a) => a.getAttribute('data-concept')));
-    assert(imbLadder.join() === 'comparison,passive,mishaps-apology,ms-affixes', `imbuhan (${lang}): «See the whole ladder» links four concepts (${imbLadder.join()})`);
+    assert(imbLadder.join() === 'comparison,passive,mishaps-apology,ms-affixes,word-building,giving-lending', `imbuhan (${lang}): «See the whole ladder» links six concepts (${imbLadder.join()})`);
     if (lang === 'en') await shot('10-imbuhan-parts-en', { fullPage: true });
     for (const p of IMB_PARTS) {
       await page.goto(BASE + '#/lanjut/imbuhan/' + p);

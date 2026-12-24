@@ -10,9 +10,9 @@
  "title": {
   "text": "{昨日|きのう} {何|なに}を しましたか。",
   "meaning": {
-   "en": "What you did, how it was, what you want to do, already and not yet",
-   "ja": "したこと、感想、したいこと、「もう・まだ」",
-   "ms": "Perkara yang dibuat, pendapat, kemahuan, sudah dan belum"
+   "en": "What you did, how it was, what you want to do, already and not yet, the date",
+   "ja": "したこと、感想、したいこと、「もう・まだ」、日付",
+   "ms": "Perkara yang dibuat, pendapat, kemahuan, sudah dan belum, tarikh"
   }
  },
  "slips": {
@@ -80,6 +80,31 @@
    "en": "The part that hurts takes が.",
    "ja": "痛い所には「が」を付けます。",
    "ms": "Bahagian yang sakit diikuti が."
+  },
+  "other_day": {
+   "en": "The first ten days, 14, 20 and 24 have readings of their own: {3日|みっか}, {5日|いつか}, {20日|はつか}.",
+   "ja": "1日から10日、14日、20日、24日は特別な読み方です。",
+   "ms": "Sepuluh hari pertama, 14, 20 dan 24 ada sebutan sendiri: {3日|みっか}, {5日|いつか}, {20日|はつか}."
+  },
+  "sound_day": {
+   "en": "These sound alike: {4日|よっか} and {8日|ようか}, {5日|いつか} and {6日|むいか}, {2日|ふつか} and {20日|はつか}.",
+   "ja": "音が似ています：「4日（よっか）」と「8日（ようか）」、「5日（いつか）」と「6日（むいか）」、「2日（ふつか）」と「20日（はつか）」。",
+   "ms": "Bunyinya hampir sama: {4日|よっか} dan {8日|ようか}, {5日|いつか} dan {6日|むいか}, {2日|ふつか} dan {20日|はつか}."
+  },
+  "month_read": {
+   "en": "Listen to the month: April is {4月|しがつ}, July {7月|しちがつ}, September {9月|くがつ}.",
+   "ja": "月をよく聞きます：4月「しがつ」、7月「しちがつ」、9月「くがつ」。",
+   "ms": "Dengar bulannya: April {4月|しがつ}, Julai {7月|しちがつ}, September {9月|くがつ}."
+  },
+  "date_ni": {
+   "en": "A date takes に: {5月|ごがつ}{3日|みっか}に.",
+   "ja": "日付には「に」を付けます：5月3日に。",
+   "ms": "Tarikh diikuti に: {5月|ごがつ}{3日|みっか}に."
+  },
+  "ask_date": {
+   "en": "To ask the date: {何月|なんがつ} {何日|なんにち}.",
+   "ja": "日付を聞くときは「何月何日」です。",
+   "ms": "Untuk bertanya tarikh: {何月|なんがつ} {何日|なんにち}."
   }
  },
  "steps": [
@@ -980,6 +1005,350 @@
       [
        "{行|い}きたい‿ですか",
        "offer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{5月|ごがつ}{3日|みっか}に {行|い}きます。",
+   "about": {
+    "en": "Dates: the month and the day",
+    "ja": "日付を言う：何月何日",
+    "ms": "Tarikh: bulan dan hari bulan"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{1日|ついたち} {2日|ふつか} {3日|みっか} {4日|よっか} {5日|いつか} {6日|むいか} {7日|なのか} {8日|ようか} {9日|ここのか} {10日|とおか} ・ {14日|じゅうよっか} {20日|はつか} {24日|にじゅうよっか}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The month first, then the day: {5月|ごがつ}{3日|みっか}. When something happens on that day, add に.",
+     "ja": "「月」「日」の順番です。その日にすることには「に」を付けます。",
+     "ms": "Bulan dahulu, kemudian hari: {5月|ごがつ}{3日|みっか}. Untuk perkara yang berlaku pada hari itu, tambah に."
+    },
+    {
+     "en": "The days 1 to 10, 14, 20 and 24 have readings of their own. For the rest, the number and にち: {15日|じゅうごにち}. Watch {17日|じゅうしちにち} and {19日|じゅうくにち}.",
+     "ja": "1日から10日、14日、20日、24日は特別です。ほかは「数＋にち」：15日。17日は「しちにち」、19日は「くにち」。",
+     "ms": "Hari 1 hingga 10, 14, 20 dan 24 ada sebutan sendiri. Yang lain, nombor dan にち: {15日|じゅうごにち}. Awas {17日|じゅうしちにち} dan {19日|じゅうくにち}."
+    }
+   ],
+   "decoys": [
+    "を",
+    "の"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{誕生日|たんじょうび}‿は {3月|さんがつ}",
+      "{3日|みっか}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "My birthday is 3 March.",
+      "ja": "カレンダーの3と3",
+      "ms": "Hari lahir saya 3 Mac."
+     },
+     "wrong": [
+      [
+       "{8日|ようか}",
+       "sound_day"
+      ],
+      [
+       "{4日|よっか}",
+       "sound_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は {6月|ろくがつ}",
+      "{8日|ようか}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The meeting is on 8 June.",
+      "ja": "カレンダーの6と8",
+      "ms": "Mesyuarat pada 8 Jun."
+     },
+     "wrong": [
+      [
+       "{4日|よっか}",
+       "sound_day"
+      ],
+      [
+       "{7日|なのか}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "パーティー‿は {12月|じゅうにがつ}",
+      "{20日|はつか}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The party is on 20 December.",
+      "ja": "カレンダーの12と20",
+      "ms": "Parti itu pada 20 Disember."
+     },
+     "wrong": [
+      [
+       "{2日|ふつか}",
+       "sound_day"
+      ],
+      [
+       "{12日|じゅうににち}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{4月|しがつ}",
+      "{1日|ついたち}‿に {日本|にほん}‿へ {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "I came to Japan on 1 April.",
+      "ja": "カレンダーの4と1",
+      "ms": "Saya datang ke Jepun pada 1 April."
+     },
+     "wrong": [
+      [
+       "{7月|しちがつ}",
+       "month_read"
+      ],
+      [
+       "{1月|いちがつ}",
+       "month_read"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{10月|じゅうがつ}{10日|とおか}‿",
+      "に",
+      " {京都|きょうと}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I'm going to Kyoto on 10 October.",
+      "ja": "カレンダーの10と10",
+      "ms": "Saya akan pergi ke Kyoto pada 10 Oktober."
+     },
+     "wrong": [
+      [
+       "で",
+       "date_ni"
+      ],
+      [
+       "を",
+       "date_ni"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{休|やす}み‿は {7月|しちがつ}",
+      "{5日|いつか}‿",
+      "からです。"
+     ],
+     "meaning": {
+      "en": "My holiday starts on 5 July.",
+      "ja": "カレンダーの7と5から、{会社|かいしゃ}へ {行|い}きません",
+      "ms": "Cuti saya bermula pada 5 Julai."
+     },
+     "wrong": [
+      [
+       "{6日|むいか}",
+       "sound_day"
+      ],
+      [
+       "{15日|じゅうごにち}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は ",
+      "{何月|なんがつ}",
+      " {何日|なんにち}‿ですか。"
+     ],
+     "meaning": {
+      "en": "What's the date today?",
+      "ja": "{紙|かみ}に カレンダーの{数|かず}を {書|か}きます",
+      "ms": "Hari ini berapa hari bulan?"
+     },
+     "wrong": [
+      [
+       "{何時|なんじ}",
+       "ask_date"
+      ],
+      [
+       "{何階|なんがい}",
+       "ask_date"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿は {9月|くがつ}",
+      "{2日|ふつか}‿",
+      "に {始|はじ}まります。"
+     ],
+     "meaning": {
+      "en": "The class starts on 2 September.",
+      "ja": "カレンダーの9と2",
+      "ms": "Kelas bermula pada 2 September."
+     },
+     "wrong": [
+      [
+       "{20日|はつか}",
+       "sound_day"
+      ],
+      [
+       "{12日|じゅうににち}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿の {誕生日|たんじょうび}‿は ",
+      "{9月|くがつ}",
+      "{14日|じゅうよっか}‿です。"
+     ],
+     "meaning": {
+      "en": "My mother's birthday is 14 September.",
+      "ja": "カレンダーの9と14",
+      "ms": "Hari lahir ibu saya 14 September."
+     },
+     "wrong": [
+      [
+       "{6月|ろくがつ}",
+       "month_read"
+      ],
+      [
+       "{10月|じゅうがつ}",
+       "month_read"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{2月|にがつ}",
+      "{9日|ここのか}‿",
+      "に {病院|びょういん}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I'm going to the hospital on 9 February.",
+      "ja": "カレンダーの2と9",
+      "ms": "Saya akan pergi ke hospital pada 9 Februari."
+     },
+     "wrong": [
+      [
+       "{6日|むいか}",
+       "other_day"
+      ],
+      [
+       "{19日|じゅうくにち}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "メール‿は {11月|じゅういちがつ}",
+      "{7日|なのか}‿",
+      "に {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "The email came on 7 November.",
+      "ja": "カレンダーの11と7",
+      "ms": "E-mel itu sampai pada 7 November."
+     },
+     "wrong": [
+      [
+       "{17日|じゅうしちにち}",
+       "other_day"
+      ],
+      [
+       "{4日|よっか}",
+       "other_day"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{旅行|りょこう}‿は {何月|なんがつ} ",
+      "{何日|なんにち}‿",
+      "からですか。"
+     ],
+     "meaning": {
+      "en": "What date does the trip start?",
+      "ja": "{友|とも}だちに {予定|よてい}を {聞|き}きます",
+      "ms": "Perjalanan itu bermula berapa hari bulan?"
+     },
+     "wrong": [
+      [
+       "{何時|なんじ}",
+       "ask_date"
+      ],
+      [
+       "{何番|なんばん}",
+       "ask_date"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{8月|はちがつ}{4日|よっか}‿",
+      "に",
+      " {友|とも}だち‿に {会|あ}いました。"
+     ],
+     "meaning": {
+      "en": "I met my friend on 4 August.",
+      "ja": "カレンダーの8と4",
+      "ms": "Saya berjumpa kawan saya pada 4 Ogos."
+     },
+     "wrong": [
+      [
+       "で",
+       "date_ni"
+      ],
+      [
+       "を",
+       "date_ni"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿は {5月|ごがつ}",
+      "{24日|にじゅうよっか}‿",
+      "に {開|あ}きます。"
+     ],
+     "meaning": {
+      "en": "The shop opens on 24 May.",
+      "ja": "カレンダーの5と24",
+      "ms": "Kedai itu dibuka pada 24 Mei."
+     },
+     "wrong": [
+      [
+       "{14日|じゅうよっか}",
+       "other_day"
+      ],
+      [
+       "{20日|はつか}",
+       "other_day"
       ]
      ]
     }

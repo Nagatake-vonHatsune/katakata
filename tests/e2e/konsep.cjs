@@ -1,5 +1,5 @@
 // End-to-end: the concept ladder screens (#/konsep and #/konsep/<id>) and the «See the whole ladder» links on the four drill hubs.
-// Covers: the index of 17 concepts (en, ja, ms interface), two concept pages (tense-aspect, frequency) in each interface language
+// Covers: the index of 21 concepts (en, ja, ms interface), two concept pages (tense-aspect, frequency) in each interface language
 // (a block per language, rungs A1 to C1, GAP as «not yet», English rungs «level not yet verified»), each kind of pointer line
 // (Kata-Kata route, chapter line, ⚡ stage, Hanashishou link with its chip parameters, text-only ladder feature), the hub links,
 // an unknown id, and that visiting the screens writes nothing to learner data.
@@ -91,12 +91,12 @@ const NAMES = {
     const before = await readState(page);
     await page.goto(BASE + '#/konsep');
     await page.waitForSelector('.konsep-item');
-    assert((await page.locator('.konsep-item').count()) === 17, `${ui}: the index lists 17 concepts`);
+    assert((await page.locator('.konsep-item').count()) === 21, `${ui}: the index lists 21 concepts`);
     const names = await page.locator('.konsep-item .li-title').allInnerTexts();
     const first = NAMES['tense-aspect'][ui];
     assert(names[0].includes(first), `${ui}: first concept is «${first}» (${names[0].trim()})`);
     const drafts = await page.locator('.konsep-item .konsep-draft').count();
-    assert(drafts === (SAY[ui].draft ? 17 : 0), `${ui}: Japanese names are marked as drafts only in the Japanese interface (${drafts})`);
+    assert(drafts === (SAY[ui].draft ? 21 : 0), `${ui}: Japanese names are marked as drafts only in the Japanese interface (${drafts})`);
     const meta = await page.locator('.konsep-item[data-concept="ms-affixes"] .konsep-meta').innerText();
     assert(meta.includes(SAY[ui].ms) && !meta.includes(SAY[ui].enName), `${ui}: ms-affixes is Malay only (${meta})`);
     if (ui === 'ms') assert((await page.locator('.konsep-note').count()) === 1, 'ms: a note says the names are in English for now');
@@ -207,7 +207,7 @@ const NAMES = {
   assert((await lf.locator('a').count()) === 0 && /no page of its own/.test(await lf.innerText()), `a ladder feature is text with a note («${(await lf.innerText()).trim()}»)`);
   await page.goto(BASE + '#/konsep/no-such-concept');
   await page.waitForSelector('.konsep-item');
-  assert(page.url().endsWith('#/konsep') && (await page.locator('.konsep-item').count()) === 17, 'an unknown concept id shows the list');
+  assert(page.url().endsWith('#/konsep') && (await page.locator('.konsep-item').count()) === 21, 'an unknown concept id shows the list');
 
   // ---- the hub links
   for (const [lang, hub, selector, want] of [
