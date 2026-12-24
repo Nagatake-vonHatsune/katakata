@@ -70,7 +70,7 @@ export function abcCard(step: AbcStep): HTMLElement {
   return h(
     'section',
     { class: 'card-box stack abc-card', 'data-step': step },
-    h('h3', null, t('abc.card')),
+    h('h2', { class: 'h3' }, t('abc.card')),
     h('p', { class: 'abc-pattern', lang: 'ms' }, h('code', null, C.pattern)),
     pic(C.shown, { words: true }),
     h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: 'ms' }, r.text), listen(r.text))),
@@ -78,10 +78,10 @@ export function abcCard(step: AbcStep): HTMLElement {
     extra ? h('p', { class: 'abc-extra' }, h('b', { lang: 'ms' }, abcReading(extra).text), ' ', listen(abcReading(extra).text), h('span', { class: 'small muted' }, ' = ', meaningOf(abcMeaning(extra)))) : null,
     h('ul', { class: 'word-list abc-notes' }, Array.from({ length: C.notes }, (_, i) => h('li', null, t(`abc.${step}.note.${i + 1}`)))),
     C.slips.length
-      ? h('div', { class: 'stack abc-slips' }, h('h4', null, t('abc.slips')), C.slips.map((s) => h('p', { class: 'small abc-slip', 'data-slip': s.note }, h('span', { class: 'abc-x' }, '✗ '), h('s', { lang: 'ms' }, s.text), ' → ', t('abc.slip.' + s.note))))
+      ? h('div', { class: 'stack abc-slips' }, h('h3', null, t('abc.slips')), C.slips.map((s) => h('p', { class: 'small abc-slip', 'data-slip': s.note }, h('span', { class: 'abc-x' }, '✗ '), h('s', { lang: 'ms' }, s.text), ' → ', t('abc.slip.' + s.note))))
       : null,
     ter16
-      ? h('div', { class: 'stack abc-ter16' }, h('h4', null, t('abc.ter16')), h('p', { class: 'small' }, ABC_TER16_WORDS.map((w, i) => [i ? ' · ' : '', h('b', { lang: 'ms' }, w.ms), ` (${getLang() === 'ja' ? w.ja : w.en})`])), h('a', { href: ABC_LINK16, class: 'abc-link16' }, t('abc.ter16.link')))
+      ? h('div', { class: 'stack abc-ter16' }, h('h3', null, t('abc.ter16')), h('p', { class: 'small' }, ABC_TER16_WORDS.map((w, i) => [i ? ' · ' : '', h('b', { lang: 'ms' }, w.ms), ` (${getLang() === 'ja' ? w.ja : w.en})`])), h('a', { href: ABC_LINK16, class: 'abc-link16' }, t('abc.ter16.link')))
       : null,
   );
 }
@@ -183,7 +183,7 @@ function builder(q: AbcQuestion, finish: (ok: boolean) => void): HTMLElement {
   const bank = q.tiles!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

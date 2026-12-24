@@ -167,7 +167,7 @@ export function renderSambung(root: HTMLElement, go: (r: string) => void, lang?:
       h(
         'section',
         { class: 'card-box stack' },
-        h('h3', null, t('nm.charts')),
+        h('h2', { class: 'h3' }, t('nm.charts')),
         h('div', { class: 'row' }, (['order', 'join'] as SambungChart[]).map((c) => button('📊 ' + t('sambung.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small sambung-chart-open'))),
       ),
       hubLevel2(go),
@@ -191,7 +191,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: SambungPar
       ui === 'ms' ? null : h('p', { class: 'muted' }, t((l2 ? 'sambung2.part.' : 'sambung.part.') + part)),
       levelPicker(part, l2, go),
       l2 ? levelLine2() : levelLine(PART_CHAPTER[part]),
-      h('section', { class: 'card-box nm-explore sambung-explore' }, h('h3', null, t('nm.explore')), l2 ? explorer2(part) : explorer(part)),
+      h('section', { class: 'card-box nm-explore sambung-explore' }, h('h2', { class: 'h3' }, t('nm.explore')), l2 ? explorer2(part) : explorer(part)),
       voiceNote(),
       h(
         'div',
@@ -199,7 +199,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: SambungPar
         button(t('nm.play'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide nm-play sambung-play'),
         button('📊 ' + t('sambung.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide nm-chart-btn'),
       ),
-      h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
+      h('section', { class: 'card-box' }, h('h2', { class: 'h3' }, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
   );
 }
@@ -462,7 +462,7 @@ function hanashishou(part: SambungPart, l2 = false): HTMLElement {
   return h(
     'section',
     { class: 'card-box stack kala-hs sambung-hs' },
-    h('h3', null, t('sambung.hs.title')),
+    h('h2', { class: 'h3' }, t('sambung.hs.title')),
     h('p', { class: 'small' }, t('sambung.hs.body')),
     h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsPlayUrl(HANASHISHOU_URL, e.pack, e.episode, 'linking', `#/sambung/ms/${part}${l2 ? '/2' : ''}`), target: '_blank', rel: 'noopener', class: 'kala-hs-link sambung-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sambung.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
     part === 'tetapi' ? h('p', { class: 'small muted' }, t('sambung.hs.tapi')) : null,
@@ -475,7 +475,7 @@ function builder(q: SambungQuestion, finish: (ok: boolean, answer?: string | nul
   const bank = q.blocks!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

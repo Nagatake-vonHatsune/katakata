@@ -47,13 +47,15 @@ function learner(settings, course) {
     srs[pack(lang, lang === 'ms' ? 17 : 18).cards[0].id] = known(); // the last chapter with words begun: every trainer is open
   }
   for (const c of pack('ja', 1).cards.slice(0, 12)) srs[c.id] = known();
+  // Seen twice: the katakana hint at its faintest.
+  const kanaSeen = Object.fromEntries(pack('ms', 2).cards.map((c) => [c.id, 2]));
   return {
     schemaVersion: 1,
     createdAt: iso(-30),
     profile: { name: 'Test Learner', onboarded: true, voice: 'none', ...(course && course !== 'ms' ? { course } : {}) },
     settings: { theme: 'auto', kanaHints: true, backupReminder: true, speechRate: 0.9, textSize: 'm', showPoints: true, nudge: false, ...settings },
     srs,
-    kanaSeen: {},
+    kanaSeen,
     frames,
     lines: {},
     dialogues: { c01: { best: 9, total: 9, plays: 1, last: iso(-3) } },
@@ -92,12 +94,12 @@ const report = (student) => ({
 // ---------------------------------------------------------------- the screens: [name, address, what to do there]
 
 const TRAINERS = [
-  ['nombor', '#/nombor'], ['nombor-masa', '#/nombor/masa', 'round'], ['nombor-nombor', '#/nombor/nombor', 'round'], ['nombor-hari', '#/nombor/hari', 'round'], ['nombor-bulan', '#/nombor/bulan', 'round'],
+  ['nombor', '#/nombor', 'charts'], ['nombor-masa', '#/nombor/masa', 'round'], ['nombor-nombor', '#/nombor/nombor', 'round'], ['nombor-hari', '#/nombor/hari', 'round'], ['nombor-bulan', '#/nombor/bulan', 'round'],
   ['nombor-pecahan', '#/nombor/pecahan', 'round'], ['nombor-wang', '#/nombor/wang', 'round'],
-  ['kala', '#/kala/ms'], ['kala-sudah', '#/kala/ms/sudah', 'round'], ['kala-kali', '#/kala/ms/kali', 'round'], ['kala-bila-2', '#/kala/ms/bila/2', 'round'],
-  ['kala-en', '#/kala/en'], ['kala-en-past', '#/kala/en/past', 'round'], ['kala-en-often', '#/kala/en/often'],
-  ['banding', '#/banding/ms'], ['banding-lebih', '#/banding/ms/lebih', 'round'], ['banding-sangat', '#/banding/ms/sangat', 'round'], ['banding-ter-2', '#/banding/ms/ter/2', 'round'],
-  ['sambung', '#/sambung/ms'], ['sambung-sebab', '#/sambung/ms/sebab', 'round'], ['sambung-kemudian', '#/sambung/ms/kemudian', 'round'], ['sambung-kalau-2', '#/sambung/ms/kalau/2', 'round'],
+  ['kala', '#/kala/ms', 'charts'], ['kala-sudah', '#/kala/ms/sudah', 'round'], ['kala-kali', '#/kala/ms/kali', 'round'], ['kala-bila-2', '#/kala/ms/bila/2', 'round'],
+  ['kala-en', '#/kala/en', 'charts'], ['kala-en-past', '#/kala/en/past', 'round'], ['kala-en-often', '#/kala/en/often'],
+  ['banding', '#/banding/ms', 'charts'], ['banding-lebih', '#/banding/ms/lebih', 'round'], ['banding-sangat', '#/banding/ms/sangat', 'round'], ['banding-ter-2', '#/banding/ms/ter/2', 'round'],
+  ['sambung', '#/sambung/ms', 'charts'], ['sambung-sebab', '#/sambung/ms/sebab', 'round'], ['sambung-kemudian', '#/sambung/ms/kemudian', 'round'], ['sambung-kalau-2', '#/sambung/ms/kalau/2', 'round'],
   ['sifat', '#/sifat/ms'], ['sifat-warna', '#/sifat/ms/warna', 'round'], ['sifat-saiz', '#/sifat/ms/saiz', 'round'], ['sifat-rasa', '#/sifat/ms/rasa', 'round'], ['sifat-perasaan', '#/sifat/ms/perasaan', 'round'],
   ['sifat-yang-2', '#/sifat/ms/yang/2', 'round'], ['sifat-abc', '#/sifat/ms/abc'], ['sifat-abc-step', '#/sifat/ms/abc/d', 'round'], ['sifat-pelangi', '#/sifat/ms/pelangi'],
   ['silap', '#/silap/ms'], ['silap-pack', '#/silap/ms/di'], ['silap-step', '#/silap/ms/di/d', 'round'],
@@ -111,8 +113,8 @@ const CORE = [
   ['home', '#/'], ['sedia', '#/sedia'], ['chapter', '#/sedia/1'], ['chapter-stretch', '#/sedia/1/x'], ['chapter-2', '#/sedia/2'],
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
   ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
-  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
-  ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'],
+  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
+  ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
 ];
 const ALL = [...CORE.filter(([n]) => !TRAINERS.some(([x]) => x === n)), ...TRAINERS];
@@ -152,6 +154,8 @@ CONFIGS.push({ name: 'teacher-rebel-dark-ja', scheme: 'dark', palette: 'rebel', 
 CONFIGS.push({ name: 'teacher-english-course', scheme: 'light', palette: 'royal', lang: 'en', course: 'en', teacher: true, device: WIDE, screens: COURSE_TEACHER('en') });
 for (const scheme of ['light', 'dark']) CONFIGS.push({ name: `onboarding-${scheme}`, scheme, lang: scheme === 'light' ? 'ja' : 'en', run: onboarding });
 for (const scheme of ['light', 'dark']) CONFIGS.push({ name: `desk-${scheme}`, scheme, device: WIDE, run: desk });
+
+for (const scheme of ['light', 'dark']) CONFIGS.push({ name: `nudge-${scheme}`, scheme, palette: 'kancil', lang: 'en', run: nudge });
 
 // ---------------------------------------------------------------- the audit
 
@@ -327,6 +331,22 @@ const ACTS = {
     await page.locator('.sheet').waitFor();
     await audit(page, where(name));
   },
+  async delete(page, name, where) {
+    await tap(page, '.q-item .btn');
+    await page.locator('.sheet .btn-danger').waitFor();
+    await audit(page, where(name));
+  },
+  /** A trainer's hub, then each of its charts. */
+  async charts(page, name, where) {
+    await audit(page, where(name));
+    const buttons = page.locator('.card-box .btn-ghost.btn-small');
+    for (let i = 0; i < (await buttons.count()); i++) {
+      await buttons.nth(i).click();
+      await page.locator('.sheet').waitFor();
+      await audit(page, where(`${name}-chart-${i + 1}`));
+      await page.keyboard.press('Escape');
+    }
+  },
   async flag(page, name, where) {
     await tap(page, '.flag-fab');
     await page.locator('.sheet').waitFor();
@@ -352,6 +372,10 @@ const ACTS = {
   async lesson(page, name, where) {
     await page.locator('.lesson-stage-btn[data-stage=grammar]').click();
     await audit(page, where(name));
+    // A practice screen opened from the lesson carries the chip back to it.
+    await tap(page, '.lesson-step[data-kind=route]');
+    await page.locator('#lesson-chip').waitFor();
+    await audit(page, where(`${name}-chip`));
   },
   async answers(page, name, where) {
     await page.locator('.guru-item, .guru-section, .card-box').first().waitFor();
@@ -405,7 +429,7 @@ async function screens(page, cfg, where) {
       if (kind) await ACTS[kind](page, name, where, arg, () => open(hash));
       else await audit(page, where(name));
     } catch (e) {
-      errors.push(`${where(name)}: ${e.message.split('\n').slice(0, 3).join(' | ').slice(0, 300)}`);
+      errors.push(`${where(name)}: ${e.message.replace(/\x1b\[\d+m/g, '').split('\n').slice(0, 8).join(' | ').slice(0, 500)}`);
     }
   }
 }
@@ -427,6 +451,19 @@ async function onboarding(page, cfg, where) {
   }
   await page.locator('.home').waitFor({ timeout: 5000 });
   await audit(page, where('first-home'));
+}
+
+/** A learner who pauses: the tip and the outline round the options. The page's clock is turned on, so nothing really waits. */
+async function nudge(page, cfg, where) {
+  await page.goto(BASE + 'manifest.webmanifest');
+  await put(page, learner({ lang: cfg.lang, palette: cfg.palette, nudge: true }), { on: false });
+  await page.clock.install();
+  await page.goto(BASE + '#/silap/ms/di/d');
+  await tap(page, '.nm-play');
+  await page.clock.runFor(65000);
+  await page.clock.resume();
+  await page.locator('.nudge-tip:not([hidden])').waitFor({ timeout: 5000 });
+  await audit(page, where('tip'));
 }
 
 /** The Teacher Desk: empty, with two student files, with one student open. */
@@ -455,12 +492,13 @@ async function worker() {
     // The Google Form is never called from here, and nothing else outside the page is needed.
     await context.route((u) => u.hostname !== 'localhost', (r) => r.abort());
     const page = await context.newPage();
+    page.setDefaultTimeout(10000);
     page.on('pageerror', (e) => pageErrors.push(`${cfg.name}: ${e.message}`));
     const where = (screen) => `${screen}@${cfg.name}`;
     try {
       await (cfg.run ?? screens)(page, cfg, where);
     } catch (e) {
-      errors.push(`${cfg.name}: ${e.message.split('\n')[0]}`);
+      errors.push(`${cfg.name}: ${e.message.replace(/\x1b\[\d+m/g, '').split('\n').slice(0, 12).join(' | ').slice(0, 700)}`);
     }
     console.log(`audited ${cfg.name} (${Math.round((Date.now() - t0) / 1000)} s)`);
     await context.close();

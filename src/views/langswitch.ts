@@ -50,7 +50,7 @@ export function langButton(note?: string): HTMLButtonElement {
       onclick: () =>
         void sheet(
           (close) => [
-            h('h3', null, '🌐 ', t('lang.change')),
+            h('h2', { class: 'h3' }, '🌐 ', t('lang.change')),
             h('p', { class: 'muted small' }, '言語 · Language · Bahasa'),
             langPicker(() => close()),
             note ? h('p', { class: 'muted small' }, note) : null,

@@ -61,9 +61,12 @@ export function startNudge(o: NudgeOptions): () => void {
 
   const tip = document.createElement('div');
   tip.className = 'nudge-tip';
+  tip.setAttribute('role', 'region');
+  tip.setAttribute('aria-labelledby', 'nudge-text');
   tip.hidden = true;
   const words = document.createElement('span');
   words.className = 'nudge-text';
+  words.id = 'nudge-text';
   words.setAttribute('aria-hidden', 'true'); // read out once by the live region below
   const x = document.createElement('button');
   x.type = 'button';

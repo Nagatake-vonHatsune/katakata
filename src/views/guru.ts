@@ -561,7 +561,7 @@ function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], g: G
   const answersBtn = button(view.answers ? t('guru.answers_hide') : t('guru.answers_show'), () => toggleAnswers(), 'btn guru-answers' + (view.answers ? ' on' : ''));
   answersBtn.setAttribute('aria-pressed', String(view.answers));
   const langBtn = button(lang === 'ja' ? 'EN' : '日本語', () => toggleLang(), 'btn guru-lang');
-  langBtn.setAttribute('aria-label', t('guru.reading_lang'));
+  langBtn.setAttribute('aria-label', `${langBtn.textContent} · ${t('guru.reading_lang')}`);
   const body = RENDER[section](g, go);
   mount(
     root,
@@ -598,7 +598,7 @@ function chapterScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], g: G
         ),
         answersBtn,
       ),
-      h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.sec.${section}`) }, body),
+      h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.sec.${section}`) }, h('h2', { class: 'visually-hidden' }, t(`guru.sec.${section}`)), body),
       footer(nav, seq, (x) => x.kind === 'chapter' && x.chapter.chapter === g.chapter),
       h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
     ),
@@ -772,7 +772,7 @@ function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], c: Gur
   const answersBtn = button(view.answers ? t('guru.answers_hide') : t('guru.answers_show'), () => toggleAnswers(), 'btn guru-answers' + (view.answers ? ' on' : ''));
   answersBtn.setAttribute('aria-pressed', String(view.answers));
   const langBtn = button(lang === 'ja' ? 'EN' : '日本語', () => toggleLang(), 'btn guru-lang');
-  langBtn.setAttribute('aria-label', t('guru.reading_lang'));
+  langBtn.setAttribute('aria-label', `${langBtn.textContent} · ${t('guru.reading_lang')}`);
   mount(
     root,
     h(
@@ -933,7 +933,7 @@ function printControls<K extends string>(kinds: readonly K[], at: K, label: (k: 
 function printFrame(root: HTMLElement, nav: GuruNav, back: string, title: string, controls: HTMLElement, doc: HTMLElement): void {
   const lang = readLang();
   const langBtn = button(lang === 'ja' ? 'EN' : '日本語', () => toggleLang(), 'btn guru-lang');
-  langBtn.setAttribute('aria-label', t('guru.reading_lang'));
+  langBtn.setAttribute('aria-label', `${langBtn.textContent} · ${t('guru.reading_lang')}`);
   mount(
     root,
     h(

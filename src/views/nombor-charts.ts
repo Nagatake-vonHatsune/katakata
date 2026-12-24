@@ -162,7 +162,7 @@ function blocksChart(focus: 'nombor' | 'pecahan' | 'wang'): HTMLElement[] {
   const numbers = h(
     'section',
     { class: 'nm-chart-sec' },
-    h('h4', null, t('nm.chart.blocks')),
+    h('h3', null, t('nm.chart.blocks')),
     blockRow('0', ['kosong', 'sifar']),
     blockRow('1–10', [...ones.map(numberToWords), 'sepuluh']),
     blockRow('11–19', ones.map((n) => numberToWords(10 + n))),
@@ -179,7 +179,7 @@ function blocksChart(focus: 'nombor' | 'pecahan' | 'wang'): HTMLElement[] {
   const fractions = h(
     'section',
     { class: 'nm-chart-sec' },
-    h('h4', null, t('nm.chart.fractions')),
+    h('h3', null, t('nm.chart.fractions')),
     FRACTIONS.map((f) => h('div', { class: 'nm-row' }, h('span', { class: 'nm-row-label' }, f.sym), h('span', { lang: 'ms' }, f.reading.text, f.reading.variants.length ? h('span', { class: 'muted' }, ' · ' + f.reading.variants.map((v) => v.text).join(' · ')) : null))),
     h('p', { class: 'small' }, t('nm.note.pertiga')),
     h('div', { class: 'nm-row' }, h('span', { class: 'nm-row-label' }, '2.5'), h('span', { lang: 'ms' }, 'dua perpuluhan lima')),
@@ -188,7 +188,7 @@ function blocksChart(focus: 'nombor' | 'pecahan' | 'wang'): HTMLElement[] {
   const money = h(
     'section',
     { class: 'nm-chart-sec' },
-    h('h4', null, t('nm.chart.money')),
+    h('h3', null, t('nm.chart.money')),
     [50, 450, 1250, 125_000].map((c) => {
       const r = moneyReading(c);
       return h(
@@ -241,8 +241,8 @@ function clockChart(): HTMLElement[] {
     [[15, 0], [15, 15], [15, 30], [15, 20]].map(([hh, mm]) => h('li', null, h('span', { class: 'muted small' }, formatTime(hh, mm, getLang()) + ' '), h('b', { lang: 'ms' }, timeReading(hh, mm).text))),
   );
   return [
-    h('section', { class: 'nm-chart-sec center' }, h('h4', null, t('nm.chart.clock')), ring, parts, h('p', { class: 'muted small' }, t('nm.parts_note'))),
-    h('section', { class: 'nm-chart-sec center' }, h('h4', null, t('nm.chart.quarter')), quarters.el, examples, h('p', { class: 'small' }, t('nm.chart.pukul'))),
+    h('section', { class: 'nm-chart-sec center' }, h('h3', null, t('nm.chart.clock')), ring, parts, h('p', { class: 'muted small' }, t('nm.parts_note'))),
+    h('section', { class: 'nm-chart-sec center' }, h('h3', null, t('nm.chart.quarter')), quarters.el, examples, h('p', { class: 'small' }, t('nm.chart.pukul'))),
   ];
 }
 
@@ -259,17 +259,17 @@ function calendarChart(): HTMLElement[] {
     h(
       'section',
       { class: 'nm-chart-sec' },
-      h('h4', null, t('nm.chart.week')),
+      h('h3', null, t('nm.chart.week')),
       h('div', { class: 'nm-week nm-week-chart' }, DAYS.map((d, i) => h('span', { class: 'nm-week-day' }, h('b', { lang: 'ms' }, d), h('span', { class: 'small muted' }, dayName(i))))),
-      h('h4', null, t('nm.chart.rel')),
+      h('h3', null, t('nm.chart.rel')),
       rel,
     ),
     h(
       'section',
       { class: 'nm-chart-sec' },
-      h('h4', null, t('nm.chart.months')),
+      h('h3', null, t('nm.chart.months')),
       h('div', { class: 'nm-months' }, MONTHS.map((m, i) => h('span', { class: 'nm-month' }, h('span', { class: 'small muted' }, String(i + 1)), h('b', { lang: 'ms' }, m)))),
-      h('h4', null, t('nm.chart.date')),
+      h('h3', null, t('nm.chart.date')),
       h('p', null, h('b', null, '15 Ogos 2026'), ' = ', h('span', { lang: 'ms' }, 'lima belas Ogos dua ribu dua puluh enam')),
       h('p', { class: 'small muted' }, `${t('nm.label.also')}: `, h('span', { lang: 'ms' }, 'lima belas hari bulan Ogos dua ribu dua puluh enam')),
       h('p', null, t('nm.chart.hb_ask'), ' ', h('b', { lang: 'ms' }, 'Hari ini berapa hari bulan?'), ' → ', h('span', { lang: 'ms' }, 'Sebelas hari bulan.')),

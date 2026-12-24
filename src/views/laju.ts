@@ -69,7 +69,7 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
   const timeLeft = h('span', { class: 'laju-time', 'aria-live': 'off' });
   const bar = h('div', { class: 'laju-bar' }, h('div', { class: 'laju-bar-fill' }));
   const fill = bar.firstChild as HTMLElement;
-  const stage = h('main', { class: 'laju-stage' });
+  const stage = h('div', { class: 'laju-stage' });
   let remaining = LAJU_SECONDS * 1000;
   let last = performance.now();
   let over = false;
@@ -175,6 +175,7 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
       h(
         'header',
         { class: 'session-bar' },
+        h('h1', { class: 'visually-hidden' }, t('mode.laju')),
         h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('laju.quit'), onclick: () => stop(false) }, '×'),
         bar,
         timeLeft,

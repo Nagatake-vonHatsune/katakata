@@ -333,7 +333,7 @@ function silapItems(p: Paper, title: string, qs: SilapQuestion[]): HTMLElement[]
           : h('p', { class: 'bk-q' }, '“', two(it), '”');
     return item(n, head, stem, opts(p, q.options.map(label), q.answer));
   });
-  return [h('h4', { class: 'bk-block-title' }, title), h('ol', { class: 'bk-items' }, items)];
+  return [h('h3', { class: 'bk-block-title' }, title), h('ol', { class: 'bk-items' }, items)];
 }
 
 function imbuhanItems(p: Paper, part: string, qs: ImbQuestion[]): HTMLElement[] {
@@ -346,7 +346,7 @@ function imbuhanItems(p: Paper, part: string, qs: ImbQuestion[]): HTMLElement[] 
     p.note(n, `${letter(q.answer)} · ${imbOptionText(q, q.options[q.answer])}`);
     return item(n, h('p', { class: 'bk-instr-q' }, instruction), stem, opts(p, q.options.map((o) => (isMs ? ms(imbOptionText(q, o)) : imbOptionText(q, o))), q.answer));
   });
-  return [h('h4', { class: 'bk-block-title' }, `🔧 Imbuhan · ${part}`), h('ol', { class: 'bk-items' }, items)];
+  return [h('h3', { class: 'bk-block-title' }, `🔧 Imbuhan · ${part}`), h('ol', { class: 'bk-items' }, items)];
 }
 
 /** A course drill's card: the pattern, an example, the notes and the usual slips. */
@@ -355,7 +355,7 @@ function cardEls(step: SilapStep): HTMLElement[] {
   const ex = exampleItem(step);
   return [
     instr('booklet.do.card'),
-    h('h4', { class: 'bk-block-title' }, `${tr.icon(step.pack)} ${step.ms}`),
+    h('h3', { class: 'bk-block-title' }, `${tr.icon(step.pack)} ${step.ms}`),
     h('p', { class: 'bk-q' }, ms(step.pattern)),
     h('p', null, '✓ ', ms(ex.ms), ' ', h('span', { class: 'bk-small' }, '= ', two(ex))),
     h('ul', null, Array.from({ length: step.notes }, (_, i) => h('li', null, tr.note(step, i + 1)))),

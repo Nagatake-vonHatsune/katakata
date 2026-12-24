@@ -100,10 +100,11 @@ export async function runSession(root: HTMLElement, session: Session, onExit: ()
     const step = steps[i];
     const gameId = gameOf(step);
     await howTo(gameId);
-    const body = h('main', { class: 'step-body' });
+    const body = h('div', { class: 'step-body' });
     const header = h(
       'header',
       { class: 'session-bar' },
+      h('h1', { class: 'visually-hidden' }, t(`game.${gameId}.name`)),
       h(
         'button',
         {

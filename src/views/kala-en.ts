@@ -94,7 +94,7 @@ export function renderKalaEn(root: HTMLElement, go: (r: string) => void, arg?: s
       h(
         'section',
         { class: 'card-box stack' },
-        h('h3', null, t('nm.charts')),
+        h('h2', { class: 'h3' }, t('nm.charts')),
         h('div', { class: 'row' }, button('📊 ' + t('kala.en.chart.verbs'), () => openChart('verbs'), 'btn btn-ghost btn-small kala-chart-open'), button('📊 ' + t('kala.chart.freq'), () => openChart('freq'), 'btn btn-ghost btn-small kala-chart-open')),
       ),
       voiceNote(),
@@ -172,7 +172,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: EnPart): v
       topBar(`${EN_PART_ICON[part]} ${EN_PART_TITLE[part]}`, () => go('kala/en')),
       h('p', { class: 'muted' }, t('kala.en.part.' + part)),
       levelLine(part),
-      h('section', { class: 'card-box nm-explore kala-explore' }, h('h3', null, t('nm.explore')), explorerEn(part)),
+      h('section', { class: 'card-box nm-explore kala-explore' }, h('h2', { class: 'h3' }, t('nm.explore')), explorerEn(part)),
       voiceNote(),
       h(
         'div',
@@ -180,7 +180,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: EnPart): v
         button(t('nm.play'), () => playRound(root, go, part), 'btn btn-primary btn-wide nm-play kala-play'),
         button('📊 ' + (PART_CHART[part] === 'freq' ? t('kala.chart.freq') : t('kala.en.chart.verbs')), () => openChart(PART_CHART[part]), 'btn btn-ghost btn-wide nm-chart-btn'),
       ),
-      h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, [1, 2].map((n) => h('li', null, t(`kala.en.hook.${part}.${n}`))))),
+      h('section', { class: 'card-box' }, h('h2', { class: 'h3' }, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, [1, 2].map((n) => h('li', null, t(`kala.en.hook.${part}.${n}`))))),
     ),
   );
 }
@@ -399,7 +399,7 @@ function hanashishou(part: EnPart): HTMLElement {
   return h(
     'section',
     { class: 'card-box stack kala-hs kala-en-hs' },
-    h('h3', null, t('kala.hs.title')),
+    h('h2', { class: 'h3' }, t('kala.hs.title')),
     links.length
       ? [
           h('p', { class: 'small' }, t('kala.en.hs.body')),
@@ -415,7 +415,7 @@ function builder(q: EnQuestion, finish: (ok: boolean, answer?: string | null) =>
   const bank = q.blocks!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'en', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

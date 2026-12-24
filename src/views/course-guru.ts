@@ -150,6 +150,7 @@ function pageScreen(root: HTMLElement, nav: Nav, g: CourseGuru, section?: string
         button(t(answers ? 'guru.answers_hide' : 'guru.answers_show'), toggle, 'btn btn-primary cguru-answers'),
         button('📋 ' + t('cguru.lesson'), () => nav.go(`pelajaran/${n}`), 'btn cguru-lesson'),
       ),
+      h('h2', { class: 'visually-hidden' }, t('guru.title')),
       sections(g, { paper: false, answers }),
     ),
   );

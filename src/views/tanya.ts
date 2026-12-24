@@ -63,8 +63,8 @@ export function renderTanya(root: HTMLElement, go: (r: string) => void): void {
           button(t('tanya.send'), () => void sendToTeacher(), 'btn btn-primary'),
         ),
         !state.questions.length ? h('p', { class: 'muted' }, t('tanya.empty')) : null,
-        open.length ? h('section', null, h('h3', null, `${t('tanya.open')} (${open.length})`), h('ul', { class: 'q-list' }, open.map(item))) : null,
-        done.length ? h('section', null, h('h3', null, `${t('tanya.done')} (${done.length})`), h('ul', { class: 'q-list done' }, done.map(item))) : null,
+        open.length ? h('section', null, h('h2', { class: 'h3' }, `${t('tanya.open')} (${open.length})`), h('ul', { class: 'q-list' }, open.map(item))) : null,
+        done.length ? h('section', null, h('h2', { class: 'h3' }, `${t('tanya.done')} (${done.length})`), h('ul', { class: 'q-list done' }, done.map(item))) : null,
       ),
     );
   };
@@ -95,7 +95,7 @@ export async function sendToTeacher(): Promise<void> {
     return h('div', { class: 'send-row' }, h('label', { class: 'check' }, cb, h('span', null, label)), detail ?? null);
   };
   const ok = await sheet((close) => [
-    h('h3', null, t('send.title')),
+    h('h2', { class: 'h3' }, t('send.title')),
     h('p', { class: 'sheet-text' }, t('send.body')),
     h('label', { class: 'field' }, h('span', { class: 'small' }, t('send.name')), name),
     row('questions', t('send.questions', { n: openQs.length }), openQs.length ? h('ul', { class: 'preview' }, openQs.slice(0, 5).map((q) => h('li', null, `${t(`tanya.type.${q.type}`)}: ${q.context.text ?? ''} ${q.text}`.trim()))) : null),
