@@ -28,7 +28,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | Savefile export / import (checksum, preview, merge or replace) | `src/core/savefile.ts`, `src/views/rekod.ts` |
 | Stamp card, gentle streak (one rest day allowed), weekly backup reminder | `src/core/progress.ts` |
 | Teacher Desk: merge, duplicate counts, prep table, weakest words, A4 agenda | `teacher/`, `src/teacher/` |
-| Offline after first visit | service worker generated at build (`src/sw-template.js`) |
+| Offline after first visit | service worker generated at build (`src/sw-template.js`); a half-finished update is not taken, and a page with a failed script or style opens again by itself (`src/page-guard.js`) |
 | 話匠へ: hand words on to Hanashishou (stage 3, Jambatan) | `src/core/bridge.ts`, `src/views/jambatan.ts` |
 | 🔥 checkpoints per chapter (class prep, the chapter dialogue passed at 60 % first time, every word known) and the optional ⚡ stage («4 ⚡»: extension words, harder frames with decoy tiles, a dialogue with reply steps, Cari Benda ⚡ where there are pictures; «⚡ soon» where no stage exists yet) | `src/core/progress.ts`, `src/core/session.ts`, `src/views/stretch.ts`, `src/games/reply/` |
 | Points (speed bonus, combo, personal bests; never subtracted) and the 60-second Laju! ⏱️ round | `src/core/score.ts`, `src/views/points.ts`, `src/views/laju.ts` |
