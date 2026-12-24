@@ -241,10 +241,10 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: SifatPart,
       l2 ? levelLine2(level as SifatLevel2) : levelLine(part, level),
       sifatReadFirst(part, true, level),
       button(t('nm.play'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide nm-play sifat-play'),
-      h('section', { class: 'card-box nm-explore sifat-explore' }, h('h3', null, t('nm.explore')), l2 ? explorer2(part, level as SifatLevel2) : explorer(part, level)),
+      h('section', { class: 'card-box nm-explore sifat-explore' }, h('h2', { class: 'h3' }, t('nm.explore')), l2 ? explorer2(part, level as SifatLevel2) : explorer(part, level)),
       part === 'warna' ? pelangiLink(go) : null,
       voiceNote(),
-      h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
+      h('section', { class: 'card-box' }, h('h2', { class: 'h3' }, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
   );
 }
@@ -738,7 +738,7 @@ function hanashishou(part: SifatPart): HTMLElement | null {
   return h(
     'section',
     { class: 'card-box stack kala-hs sifat-hs' },
-    h('h3', null, t('sifat.hs.title')),
+    h('h2', { class: 'h3' }, t('sifat.hs.title')),
     h('p', { class: 'small' }, t('sifat.hs.body')),
     h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, h('a', { href: hsPlayUrl(HANASHISHOU_URL, e.pack, e.episode, HS_CONCEPT, `#/sifat/ms/${part}`), target: '_blank', rel: 'noopener', class: 'kala-hs-link sifat-hs-link', 'data-episode': `${e.pack}/${e.episode}` }, t(`sifat.hs.ep.${e.episode}`)), h('span', { class: 'small muted' }, ' · ' + t('kala.hs.chapter', { n: e.chapter }))))),
     h('p', { class: 'small muted' }, t('kala.hs.lang')),
@@ -750,7 +750,7 @@ function builder(q: SifatQuestion, finish: (ok: boolean, answer?: string | null)
   const bank = q.blocks!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

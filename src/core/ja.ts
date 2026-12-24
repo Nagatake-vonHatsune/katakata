@@ -108,10 +108,12 @@ export function jaBuilt(built: string[], sentence: string): boolean {
 // ---------------------------------------------------------------- the voice
 
 /** Kanji a device voice may read another way: these are spoken from their kana. */
-const SAY_KANA = new Set(['何', '人', '四', '七', '九', '私', '明日', '家', '後', '一日', '日本', '方', '一人', '二人', '開', '空', '降', '止', '外', '日', '昨夜']);
+const SAY_KANA = new Set(['何', '人', '四', '七', '九', '私', '明日', '家', '後', '一日', '日本', '方', '一人', '二人', '月', '年', '日', '回', '何月', '何日', '開', '空', '降', '止', '外', '昨夜']);
+/** The days of the month as figures (5日 いつか) are spoken from their kana too. */
+const DAY = /^\d+日$/;
 export const jaSpeech = (s: string): string =>
   s
-    .replace(RUBY, (_, base: string, kana: string) => (SAY_KANA.has(base) ? kana : base))
+    .replace(RUBY, (_, base: string, kana: string) => (SAY_KANA.has(base) || DAY.test(base) ? kana : base))
     .replaceAll(CUT, '')
     .replace(/(?<=[^\x00-\x7f]) +(?=[^\x00-\x7f])/g, '');
 

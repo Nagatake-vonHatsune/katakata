@@ -56,7 +56,7 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
   const built: typeof bank = [];
   return new Promise((resolve) => {
     let done = false;
-    const answerRow = h('div', { class: 'tiles tiles-answer', 'aria-label': 'answer' });
+    const answerRow = h('div', { class: 'tiles tiles-answer', role: 'group', 'aria-label': t('tiles.answer') });
     const bankRow = h('div', { class: 'tiles tiles-bank' });
     const result = h('div', { class: 'answer', 'aria-live': 'polite' });
     const check = button(t('game.susun.check'), () => finish(isBuilt(built.map((b) => b.w), sentence)), 'btn btn-primary btn-wide susun-check');

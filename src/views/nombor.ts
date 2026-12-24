@@ -89,7 +89,7 @@ export function renderNombor(root: HTMLElement, go: (r: string) => void, arg?: s
       h(
         'section',
         { class: 'card-box stack' },
-        h('h3', null, t('nm.charts')),
+        h('h2', { class: 'h3' }, t('nm.charts')),
         h(
           'div',
           { class: 'row' },
@@ -137,7 +137,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: PartId): v
       topBar(`${PART_ICON[part]} ${PART_MS[part]}`, () => go('nombor')),
       lang === 'ms' ? null : h('p', { class: 'muted' }, t('nm.part.' + part)),
       levels,
-      h('section', { class: 'card-box nm-explore' }, h('h3', null, t('nm.explore')), explorer(part)),
+      h('section', { class: 'card-box nm-explore' }, h('h2', { class: 'h3' }, t('nm.explore')), explorer(part)),
       voiceNote(),
       h(
         'div',
@@ -145,7 +145,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: PartId): v
         button(t('nm.play'), () => playRound(root, go, part), 'btn btn-primary btn-wide nm-play'),
         button('📊 ' + t('nm.chart.' + PART_CHART[part]), () => openChart(part), 'btn btn-ghost btn-wide nm-chart-btn'),
       ),
-      h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
+      h('section', { class: 'card-box' }, h('h2', { class: 'h3' }, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
   );
 }
@@ -515,7 +515,7 @@ function builder(q: Question, finish: (ok: boolean, answer?: string | null) => v
   const bank = q.blocks!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

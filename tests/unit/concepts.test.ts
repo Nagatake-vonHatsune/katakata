@@ -15,10 +15,11 @@ const hs = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'hanashisho
 const kk = loadKataKata(packs);
 
 describe('concept ladders (content/concepts/)', () => {
-  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in Malay and English, fifteen in Japanese too', () => {
-    expect(doc.concepts).toHaveLength(17);
+  it('holds the 21 concepts (17 of the plan, four of 24 Dec 2026), ms-affixes Malay only, every other concept in Malay and English, nineteen in Japanese too', () => {
+    expect(doc.concepts).toHaveLength(21);
+    expect(doc.concepts.slice(17).map((c: any) => c.id)).toEqual(['word-building', 'giving-lending', 'say-tell', 'reported-speech']);
     expect(doc.concepts.filter((c: any) => c.langs.join() === 'ms').map((c: any) => c.id)).toEqual(['ms-affixes']);
-    expect(doc.concepts.filter((c: any) => c.langs.includes('ja'))).toHaveLength(15);
+    expect(doc.concepts.filter((c: any) => c.langs.includes('ja'))).toHaveLength(19);
     for (const c of doc.concepts) expect(c.ja_review, c.id).toBe('pending');
   });
   it('resolves every pointer (schema, Kata-Kata content, the pinned Hanashishou index) and keeps docs/concepts.md current', () => {

@@ -6,6 +6,7 @@
       ({"new": [en, ja, word class, concept]} in content/source/ja/cNN-senses.json) and a Links row per sense. --j, --s and --r are the
       first free numbers of the live tabs (read the sheet just before: other batches add rows too). A word that already has a
       Japanese row keeps it ("row": "J-0116") and gains its card ID, place and meanings.
+      --first 8:52 9:53 plans only the cards from those numbers on (words added to a chapter later).
   python3 -I tools/ledger/ja_batch.py paste plan.json Japanese|Senses|Links
       The planned rows as tab-separated text, for a paste into the sheet.
   python3 -I tools/ledger/ja_batch.py verify plan.json Japanese=read.json Senses=read.json Links=read.json
@@ -57,7 +58,7 @@ def plan(a):
         pack = json.loads((ROOT / 'content' / 'ja' / 'kelas' / f'{n}.json').read_text('utf-8'))
         src = json.loads((ROOT / 'content' / 'source' / 'ja' / f'{n}-senses.json').read_text('utf-8'))
         place = f'Ja Ch{chapter}'
-        for c in pack['cards']:
+        for c in pack['cards'][dict(a.first).get(chapter, 1) - 1:]:
             info = src[c['id']]
             word = base(c['text'])
             assert info['word'] == word, c['id']
@@ -141,6 +142,7 @@ x.add_argument('chapters', type=int, nargs='+')
 for k in 'jsr':
     x.add_argument(f'--{k}', type=int, required=True)
 x.add_argument('--date', required=True)
+x.add_argument('--first', type=lambda v: tuple(map(int, v.split(':'))), nargs='+', default=[])
 x.add_argument('--out', required=True)
 x = sub.add_parser('paste')
 x.add_argument('plan')

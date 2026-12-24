@@ -488,12 +488,12 @@ async function play(page, hooks = {}) {
     assert(/Parti dan makanan/.test(progress) && /Muzik dan persembahan/.test(progress) && !/Acara dan keluar/.test(progress),
       'Jaring lists «Parti dan makanan» and «Muzik dan persembahan», not «Acara dan keluar»');
     for (const sc of scenes) {
-      const box = p.locator('.jaring-list section.card-box', { has: p.locator('h3', { hasText: sc.title.ms }) });
+      const box = p.locator('.jaring-list section.card-box', { has: p.locator('h2', { hasText: sc.title.ms }) });
       const n = await box.locator('.jaring-word').count();
       assert(n === sc.cards.length, `Jambatan · ${sc.title.en}: all ${sc.cards.length} words listed (${n})`);
       const fresh = sc.cards.find((c) => Number(c.id.split('-').pop()) > 120);
       assert(fresh && (await box.innerText()).includes(fresh.term), `Jambatan · ${sc.title.en}: a placement batch 2 word is in it («${fresh && fresh.term}»)`);
-      await box.locator('h3').scrollIntoViewIfNeeded();
+      await box.locator('h2').scrollIntoViewIfNeeded();
       await box.screenshot({ path: path.join(OUT, `jambatan-${sc.id.replace('jambatan-', '')}-kancil-light.png`) });
     }
     await p.close();

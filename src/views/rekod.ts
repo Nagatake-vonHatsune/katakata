@@ -95,7 +95,7 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
               'div',
               { class: 'prog-row' },
               h('span', null, `${t('common.chapter', { n: ch.chapter })} `, h('span', { lang: course }, ch.title.ms)),
-              progressBar(p.known, p.total),
+              progressBar(p.known, p.total, `${t('common.chapter', { n: ch.chapter })} ${ch.title.ms}`),
               h(
                 'span',
                 { class: 'small' },
@@ -108,7 +108,7 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
           h('h2', null, t('rekod.worlds')),
           content.scenes.map((s) => {
             const p = sceneProgress(s.id);
-            return h('div', { class: 'prog-row' }, h('span', { lang: course }, `${s.world.ms} · ${s.title.ms}`), progressBar(p.known, p.total), h('span', { class: 'small' }, t('rekod.words', { a: p.known, b: p.total })));
+            return h('div', { class: 'prog-row' }, h('span', { lang: course }, `${s.world.ms} · ${s.title.ms}`), progressBar(p.known, p.total, `${s.world.ms} · ${s.title.ms}`), h('span', { class: 'small' }, t('rekod.words', { a: p.known, b: p.total })));
           }),
         ),
         h(

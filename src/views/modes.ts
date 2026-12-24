@@ -278,7 +278,7 @@ export function renderJaring(root: HTMLElement, nav: ModeNav): void {
           return h(
             'section',
             { class: 'card-box' },
-            h('h3', null, g.title),
+            h('h2', { class: 'h3' }, g.title),
             cards.map((c) =>
               h(
                 'div',
@@ -307,7 +307,7 @@ export function renderJaring(root: HTMLElement, nav: ModeNav): void {
         { class: 'scene-progress' },
         content.scenes.map((s) => {
           const sp = sceneProgress(s.id);
-          return h('div', { class: 'sp' }, h('span', { class: 'small' }, s.title.ms), progressBar(sp.known, sp.total));
+          return h('div', { class: 'sp' }, h('span', { class: 'small' }, s.title.ms), progressBar(sp.known, sp.total, s.title.ms));
         }),
       ),
       search,

@@ -20,7 +20,8 @@ The current version is **0.10.0** (release candidate). Bump `package.json` to 1.
 | 8 | **Real-phone test** (spec 12: every phase on real student phones in airplane mode): iPhone Safari and Android Chrome, Add to Home Screen, voices and the text-only fallback, share sheet for Send to teacher and the word file | ⏳ To do | Sam |
 | 9 | **Open spec decisions (13)**: unlocking (now self-paced, everything open), minutes studied (now opt-in), audio fallback (record ~200 core words?), name and mascot (native reaction, trademark and app-store search) | ⏳ Decisions | Sam |
 | 10 | **Small pilot**: a few students for a week; fix what Tanya Cikgu reports and ⚑ content reports surface | ⏳ To do | Sam collects; Claude fixes |
-| 11 | Accessibility and PWA audit (Lighthouse, screen-reader spot check, contrast in light and dark) | ⏳ To do | Claude |
+| 11 | Accessibility: the `a11y` workflow runs axe on every kind of screen, palette, language and course on every pull request and fails on any finding; Lighthouse scores the start page and the Teacher Desk (report only) | ✅ Done 24 Dec 2026 | Claude |
+| 11b | Screen-reader spot check on a real phone: five minutes, [SCREEN-READER-CHECK.md](SCREEN-READER-CHECK.md) | ⏳ To do | Sam |
 | 12 | Cloudflare production deploy from `main` (Workers Builds) | ✅ Confirmed 6 Nov 2026 | Sam |
 | 13 | Changelog and 1.0.0 version bump | ⏳ Last step | Claude |
 

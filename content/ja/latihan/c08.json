@@ -10,9 +10,9 @@
  "title": {
   "text": "シャツを {2枚|にまい} ください。",
   "meaning": {
-   "en": "Counting things, wanting and looking for things, asking if you may",
-   "ja": "物の数、ほしい物、「てもいいですか」",
-   "ms": "Mengira benda, menyatakan kemahuan, meminta izin"
+   "en": "Counting things, wanting and looking for things, asking if you may, how often",
+   "ja": "物の数、ほしい物、「てもいいですか」、どのくらいするか",
+   "ms": "Mengira benda, menyatakan kemahuan, meminta izin, kekerapan"
   }
  },
  "slips": {
@@ -115,6 +115,31 @@
    "en": "An い word takes の with no な: {大|おお}きいの.",
    "ja": "「い」のことばに「な」は付けません。",
    "ms": "Kata い terus diikuti の, tanpa な: {大|おお}きいの."
+  },
+  "kai": {
+   "en": "How often something happens is counted with {回|かい}.",
+   "ja": "何度するかは「回」で数えます。",
+   "ms": "Kekerapan dikira dengan {回|かい}."
+  },
+  "kai_floor": {
+   "en": "{3階|さんがい} is the third floor. Three times is {3回|さんかい}.",
+   "ja": "「3階（さんがい）」は建物です。「3回（さんかい）」と言います。",
+   "ms": "{3階|さんがい} ialah tingkat tiga. Tiga kali ialah {3回|さんかい}."
+  },
+  "per_ni": {
+   "en": "After the week, month or year, に: {週|しゅう}に {2回|にかい}.",
+   "ja": "「週・月・年」のあとは「に」です：週に2回。",
+   "ms": "Selepas minggu, bulan atau tahun, guna に: {週|しゅう}に {2回|にかい}."
+  },
+  "span": {
+   "en": "Look at the cue: is it in a week, a month or a year?",
+   "ja": "一週間か、一か月か、一年か、ヒントを見ます。",
+   "ms": "Lihat petunjuk: dalam seminggu, sebulan atau setahun?"
+  },
+  "ask_kai": {
+   "en": "To ask how often, {何回|なんかい}.",
+   "ja": "何度するかを聞くときは「何回」です。",
+   "ms": "Untuk bertanya kekerapan, guna {何回|なんかい}."
   }
  },
  "steps": [
@@ -1340,6 +1365,328 @@
       [
        "{簡単|かんたん}‿の",
        "na_na"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "text": "{週|しゅう}に {2回|にかい} {行|い}きます。",
+   "about": {
+    "en": "How often: once a week, twice a month",
+    "ja": "どのくらいするか：週に1回、月に2回",
+    "ms": "Kekerapan: sekali seminggu, dua kali sebulan"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{週|しゅう}に {1回|いっかい} ・ {月|つき}に {2回|にかい} ・ {年|ねん}に {3回|さんかい} ・ {週|しゅう}に {何回|なんかい} {行|い}きますか",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The week, the month or the year comes first with に, then the number of times: {週|しゅう}に {2回|にかい}. English and Malay say it the other way round: twice a week, dua kali seminggu.",
+     "ja": "「週・月・年」＋に＋「〜回」の順番です。",
+     "ms": "Minggu, bulan atau tahun dahulu dengan に, kemudian bilangannya: {週|しゅう}に {2回|にかい}. Bahasa Melayu terbalik: dua kali seminggu."
+    },
+    {
+     "en": "Once is {1回|いっかい}, six times {6回|ろっかい}, ten times {10回|じゅっかい}.",
+     "ja": "「1回（いっかい）、6回（ろっかい）、10回（じゅっかい）」は音が変わります。",
+     "ms": "Sekali ialah {1回|いっかい}, enam kali {6回|ろっかい}, sepuluh kali {10回|じゅっかい}."
+    }
+   ],
+   "decoys": [
+    "を",
+    "の"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{週|しゅう}‿に ",
+      "{2回|にかい}",
+      " {料理|りょうり}‿を します。"
+     ],
+     "meaning": {
+      "en": "I cook twice a week.",
+      "ja": "{月曜日|げつようび}と{木曜日|もくようび}です",
+      "ms": "Saya memasak dua kali seminggu."
+     },
+     "wrong": [
+      [
+       "{2枚|にまい}",
+       "kai"
+      ],
+      [
+       "{二|ふた}つ",
+       "kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週|しゅう}‿",
+      "に",
+      " {3回|さんかい} {会社|かいしゃ}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the office three times a week.",
+      "ja": "ほかの{日|ひ}は うちで {働|はたら}きます",
+      "ms": "Saya pergi ke pejabat tiga kali seminggu."
+     },
+     "wrong": [
+      [
+       "で",
+       "per_ni"
+      ],
+      [
+       "を",
+       "per_ni"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{月|つき}‿",
+      "に {1回|いっかい} デパート‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the department store once a month.",
+      "ja": "{毎月|まいつき}、{最後|さいご}の{日曜日|にちようび}です",
+      "ms": "Saya pergi ke gedung beli-belah sekali sebulan."
+     },
+     "wrong": [
+      [
+       "{週|しゅう}",
+       "span"
+      ],
+      [
+       "{年|ねん}",
+       "span"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{年|ねん}‿",
+      "に {1回|いっかい} {日本|にほん}‿へ {帰|かえ}ります。"
+     ],
+     "meaning": {
+      "en": "I go back to Japan once a year.",
+      "ja": "{毎年|まいとし}、12{月|がつ}だけです",
+      "ms": "Saya pulang ke Jepun sekali setahun."
+     },
+     "wrong": [
+      [
+       "{週|しゅう}",
+       "span"
+      ],
+      [
+       "{月|つき}",
+       "span"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週|しゅう}‿に ",
+      "{何回|なんかい}",
+      " {日本|にほん}{語|ご}‿を {勉強|べんきょう}します‿か。"
+     ],
+     "meaning": {
+      "en": "How many times a week do you study Japanese?",
+      "ja": "{答|こた}えは「2{回|かい}です」",
+      "ms": "Berapa kali seminggu anda belajar bahasa Jepun?"
+     },
+     "wrong": [
+      [
+       "{何枚|なんまい}",
+       "ask_kai"
+      ],
+      [
+       "いくつ",
+       "ask_kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{月|つき}‿に ",
+      "{4回|よんかい}",
+      " {母|はは}‿に {会|あ}います。"
+     ],
+     "meaning": {
+      "en": "I meet my mother four times a month.",
+      "ja": "{毎週|まいしゅう} {日曜日|にちようび}です",
+      "ms": "Saya berjumpa ibu empat kali sebulan."
+     },
+     "wrong": [
+      [
+       "{4枚|よんまい}",
+       "kai"
+      ],
+      [
+       "{四|よっ}つ",
+       "kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|ねん}‿に ",
+      "{2回|にかい}",
+      " {新|あたら}しい {靴|くつ}‿を {買|か}います。"
+     ],
+     "meaning": {
+      "en": "I buy new shoes twice a year.",
+      "ja": "{夏|なつ}と{冬|ふゆ}です",
+      "ms": "Saya membeli kasut baharu dua kali setahun."
+     },
+     "wrong": [
+      [
+       "{2本|にほん}",
+       "kai"
+      ],
+      [
+       "{二人|ふたり}",
+       "kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週|しゅう}‿",
+      "に",
+      " {1回|いっかい} スーパー‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the supermarket once a week.",
+      "ja": "{土曜日|どようび}だけです",
+      "ms": "Saya pergi ke pasar raya sekali seminggu."
+     },
+     "wrong": [
+      [
+       "を",
+       "per_ni"
+      ],
+      [
+       "で",
+       "per_ni"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{月|つき}‿に ",
+      "{3回|さんかい}",
+      " レストラン‿で {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I eat at a restaurant three times a month.",
+      "ja": "ほかの{日|ひ}は うちで {食|た}べます",
+      "ms": "Saya makan di restoran tiga kali sebulan."
+     },
+     "wrong": [
+      [
+       "{3階|さんがい}",
+       "kai_floor"
+      ],
+      [
+       "{三|みっ}つ",
+       "kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{週|しゅう}‿",
+      "に {5回|ごかい} {6時|ろくじ}‿に {起|お}きます。"
+     ],
+     "meaning": {
+      "en": "I get up at six five times a week.",
+      "ja": "{土曜日|どようび}と{日曜日|にちようび}は ちがいます",
+      "ms": "Lima kali seminggu saya bangun pukul enam."
+     },
+     "wrong": [
+      [
+       "{月|つき}",
+       "span"
+      ],
+      [
+       "{年|ねん}",
+       "span"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|ねん}‿に ",
+      "{何回|なんかい}",
+      " {国|くに}‿へ {帰|かえ}ります‿か。"
+     ],
+     "meaning": {
+      "en": "How many times a year do you go back to your country?",
+      "ja": "{答|こた}えは「1{回|かい}です」",
+      "ms": "Berapa kali setahun anda pulang ke negara anda?"
+     },
+     "wrong": [
+      [
+       "{何階|なんがい}",
+       "ask_kai"
+      ],
+      [
+       "{何歳|なんさい}",
+       "ask_kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{月|つき}‿に ",
+      "{2回|にかい}",
+      " {友|とも}だち‿と {映画|えいが}‿を {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "I watch a film with a friend twice a month.",
+      "ja": "{映画館|えいがかん}が {好|す}きです",
+      "ms": "Saya menonton filem dengan kawan dua kali sebulan."
+     },
+     "wrong": [
+      [
+       "{2杯|にはい}",
+       "kai"
+      ],
+      [
+       "{二|ふた}つ",
+       "kai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週|しゅう}‿に ",
+      "{1回|いっかい}‿",
+      "だけ テレビ‿を {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "I watch TV only once a week.",
+      "ja": "{金曜日|きんようび}の{夜|よる}です",
+      "ms": "Saya menonton TV sekali sahaja seminggu."
+     },
+     "wrong": [
+      [
+       "{1枚|いちまい}",
+       "kai"
+      ],
+      [
+       "{一|ひと}つ",
+       "kai"
       ]
      ]
     }

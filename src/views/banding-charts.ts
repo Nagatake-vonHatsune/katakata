@@ -133,7 +133,7 @@ function level2Sections(): HTMLElement[] {
   const ter = terExamples();
   return [
     h('section', { class: 'nm-chart-sec bd-chart-l2', 'data-level': '16' },
-      h('h4', null, t('banding2.chart.title')),
+      h('h3', null, t('banding2.chart.title')),
       row(bars('jarak', ['bank', 'sekolah'], [2, 9], true), { rel: 'more', scene: 'jarak', x: 'bank', y: 'sekolah', adj: 'dekat' }),
       row(bars('umur', ['rahman', 'meiling'], [58, 30], true), { rel: 'more', scene: 'umur', x: 'rahman', y: 'meiling', adj: 'tua' }),
       row(bars('umur', ['tanaka', 'aini'], [40, 40], true), { rel: 'equal', scene: 'umur', x: 'tanaka', y: 'aini', adj: 'tua' }),
@@ -142,7 +142,7 @@ function level2Sections(): HTMLElement[] {
       h('p', { class: 'small' }, t('banding2.chart.siapa')),
     ),
     h('section', { class: 'nm-chart-sec bd-chart-ter' },
-      h('h4', null, '🔀 ' + t('banding2.chart.ter')),
+      h('h3', null, '🔀 ' + t('banding2.chart.ter')),
       h('p', { class: 'small' }, t('banding2.chart.ter_note')),
       ter.map((ex) => row(ex.claim.rel === 'oops' ? oopsPicture(ex.claim.oops, true) : shownPicture(terExamplePicture(ex), true), ex.claim)),
     ),
@@ -156,7 +156,7 @@ export function chartContent(id: BandingChart, l2 = false): HTMLElement {
       'div',
       { class: 'nm-chart kala-chart bd-chart', 'data-chart': 'compare' },
       h('section', { class: 'nm-chart-sec' },
-        h('h4', null, t('banding.chart.compare')),
+        h('h3', null, t('banding.chart.compare')),
         h('p', { class: 'small' }, t('banding.chart.no_change')),
         row(two(), { rel: 'more', scene: 'sewa', x: 'kondo-A', y: 'kondo-B', adj: 'mahal' }),
         row(two(), { rel: 'more', scene: 'sewa', x: 'kondo-B', y: 'kondo-A', adj: 'murah' }),
@@ -167,7 +167,7 @@ export function chartContent(id: BandingChart, l2 = false): HTMLElement {
         h('p', { class: 'small' }, t('banding.chart.daripada')),
         h('p', { class: 'small' }, t('banding.chart.whole')),
       ),
-      h('section', { class: 'nm-chart-sec' }, h('h4', null, '👉 Yang mana?'), h('p', { class: 'small' }, t('banding.chart.mana'))),
+      h('section', { class: 'nm-chart-sec' }, h('h3', null, '👉 Yang mana?'), h('p', { class: 'small' }, t('banding.chart.mana'))),
       l2 ? level2Sections() : null,
     );
   }
@@ -175,7 +175,7 @@ export function chartContent(id: BandingChart, l2 = false): HTMLElement {
     'div',
     { class: 'nm-chart kala-chart bd-chart', 'data-chart': 'degree' },
     h('section', { class: 'nm-chart-sec' },
-      h('h4', null, t('banding.chart.degree')),
+      h('h3', null, t('banding.chart.degree')),
       row(gauge('kopi', 25, true), { rel: 'degree', item: 'kopi', level: 'kurang' }),
       row(gauge('kopi', 60, true), { rel: 'degree', item: 'kopi', level: 'sangat' }),
       row(gauge('mi', 92, true), { rel: 'degree', item: 'mi', level: 'terlalu' }),

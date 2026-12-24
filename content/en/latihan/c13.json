@@ -7,7 +7,7 @@
   "ja_review": "pending",
   "ms_review": "pending",
   "icon": "🩺",
-  "title": {"text": "You should rest", "meaning": {"en": "At the clinic: it hurts, I have; should; must, mustn't, don't have to; how long", "ja": "クリニックで：it hurts・I have、should、must・mustn't・don't have to、how long", "ms": "Di klinik: it hurts, I have; should; must, mustn't, don't have to; how long"}},
+  "title": {"text": "You should rest", "meaning": {"en": "At the clinic: it hurts, I have; should; must, mustn't, don't have to; how long; the date", "ja": "クリニックで：it hurts・I have、should、must・mustn't・don't have to、how long、日付", "ms": "Di klinik: it hurts, I have; should; must, mustn't, don't have to; how long; tarikh"}},
   "slips": {
     "hurt_one": {"en": "One thing hurts: «My head hurts».", "ja": "一つのものは hurts です：My head hurts。", "ms": "Satu benda: «My head hurts»."},
     "hurt_two": {"en": "Two or more hurt, with no -s: «My eyes hurt».", "ja": "二つ以上は hurt（s なし）です：My eyes hurt。", "ms": "Dua atau lebih: hurt, tanpa -s: «My eyes hurt»."},
@@ -22,7 +22,13 @@
     "has_to": {"en": "he, she, it: has to, doesn't have to.", "ja": "he・she・it は has to、doesn't have to です。", "ms": "he, she, it: has to, doesn't have to."},
     "have_had": {"en": "It started before and is still there: have had, has had.", "ja": "前から続いているので have had・has had です。", "ms": "Bermula dahulu dan masih ada: have had, has had."},
     "since_start": {"en": "A starting time takes since.", "ja": "始まった時には since を使います。", "ms": "Masa mula memerlukan since."},
-    "for_length": {"en": "A length of time takes for.", "ja": "期間には for を使います。", "ms": "Tempoh memerlukan for."}
+    "for_length": {"en": "A length of time takes for.", "ja": "期間には for を使います。", "ms": "Tempoh memerlukan for."},
+    "order_word": {"en": "For the day of the month, use the order word: five → «the fifth».", "ja": "日付は順番の言葉です：five → the fifth。", "ms": "Untuk tarikh, gunakan kata urutan: five → «the fifth»."},
+    "other_date": {"en": "That is another date. Listen to the end of the word: -teenth, -tieth.", "ja": "別の日です。終わりの音（-teenth、-tieth）に注意します。", "ms": "Itu tarikh lain. Dengar hujung perkataan: -teenth, -tieth."},
+    "on_day": {"en": "A day takes «on»: on the third of March.", "ja": "日には on を使います：on the third of March。", "ms": "Untuk hari, gunakan «on»: on the third of March."},
+    "in_month": {"en": "A month on its own takes «in»: in September.", "ja": "月だけのときは in です：in September。", "ms": "Untuk bulan sahaja, gunakan «in»: in September."},
+    "of_month": {"en": "«of» joins the day and the month: the twentieth of November.", "ja": "日と月は of でつなぎます：the twentieth of November。", "ms": "«of» menyambung hari dan bulan: the twentieth of November."},
+    "date_word": {"en": "The date is the day and the month. The time is on the clock.", "ja": "date は月と日、time は時計の時間です。", "ms": "Date ialah hari dan bulan. Time ialah waktu pada jam."}
   },
   "steps": [
     {
@@ -119,6 +125,32 @@
         {"gap": ["We ", "have known", " Dr Lim for ten years."], "meaning": {"en": "Your family and your doctor: old friends", "ja": "私たちはリム先生を10年知っています。", "ms": "Kami sudah sepuluh tahun mengenali Dr Lim."}, "wrong": [["know", "have_had"], ["are knowing", "have_had"]]},
         {"gap": ["She ", "has had", " a cold for three days."], "meaning": {"en": "Her nose: day three", "ja": "彼女は3日間風邪をひいています。", "ms": "Dia sudah tiga hari selesema."}, "wrong": [["has", "have_had"], ["is having", "have_had"]]},
         {"gap": ["His eyes have been red ", "since", " yesterday."], "meaning": {"en": "His eyes: red from the day before today", "ja": "彼の目は昨日から赤いです。", "ms": "Matanya merah sejak semalam."}, "wrong": [["for", "since_start"], ["ago", "since_start"]], "alts": ["Yesterday, his eyes have been red since."]}
+      ]
+    },
+    {
+      "id": "e",
+      "text": "on the twelfth of June, in June",
+      "about": {"en": "Say the date", "ja": "日付を言う", "ms": "Katakan tarikh"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "on the [fifth] of [May] · in [May] · What's the date today?",
+      "example": 0,
+      "notes": [{"en": "We write «12 June» and say «the twelfth of June». With a day, on; with only a month, in.", "ja": "12 June と書いて、the twelfth of June と読みます。日があれば on、月だけなら in です。", "ms": "Kita menulis «12 June» dan menyebut «the twelfth of June». Ada hari: on; bulan sahaja: in."}, {"en": "Four change their spelling: fifth, eighth, ninth, twelfth. After twenty, only the last word changes: twenty-first.", "ja": "つづりが変わる四つ：fifth、eighth、ninth、twelfth。20より上は最後だけ変わります：twenty-first。", "ms": "Empat berubah ejaan: fifth, eighth, ninth, twelfth. Selepas twenty, hanya yang akhir berubah: twenty-first."}, {"en": "Some people write the month first: 6/12 can be 6 December or 12 June. In Malaysia the day comes first.", "ja": "国によって順番が違います。マレーシアでは日、月の順番なので、6/12 は12月6日です。", "ms": "Ada negara yang menulis bulan dahulu. Di Malaysia hari dahulu, jadi 6/12 ialah 6 Disember."}],
+      "decoys": ["at", "to"],
+      "items": [
+        {"gap": ["My appointment is on the ", "twelfth", " of June."], "meaning": {"en": "Your card for the clinic: 12 / 6", "ja": "予約は6月12日です。", "ms": "Temu janji saya pada 12 Jun."}, "wrong": [["twelve", "order_word"], ["twentieth", "other_date"]]},
+        {"gap": ["The dentist can see you on the ", "fifth", " of May."], "meaning": {"en": "The receptionist looks at the calendar: 5 / 5", "ja": "歯医者は5月5日に診られます。", "ms": "Doktor gigi boleh berjumpa anda pada 5 Mei."}, "wrong": [["five", "order_word"], ["fifteenth", "other_date"]], "alts": ["On the fifth of May the dentist can see you."]},
+        {"gap": ["The blood test is ", "on", " the third of March."], "meaning": {"en": "The nurse tells you the day: 3 / 3", "ja": "血液検査は3月3日です。", "ms": "Ujian darah itu pada 3 Mac."}, "wrong": [["in", "on_day"], ["at", "on_day"]]},
+        {"gap": ["I was born ", "in", " September."], "meaning": {"en": "Say only the month of your birthday.", "ja": "私は9月に生まれました。", "ms": "Saya lahir pada bulan September."}, "wrong": [["on", "in_month"], ["at", "in_month"]], "alts": ["In September I was born."]},
+        {"gap": ["My mother was born ", "on", " the thirtieth of April."], "meaning": {"en": "Your mother's birthday: 30 / 4", "ja": "母は4月30日に生まれました。", "ms": "Ibu saya lahir pada 30 April."}, "wrong": [["in", "on_day"], ["at", "on_day"]], "alts": ["On the thirtieth of April my mother was born."]},
+        {"gap": ["The clinic is closed on the ", "ninth", " of August."], "meaning": {"en": "A paper on the door: no doctor on 9 / 8", "ja": "クリニックは8月9日は休みです。", "ms": "Klinik itu tutup pada 9 Ogos."}, "wrong": [["nine", "order_word"], ["nineteenth", "other_date"]], "alts": ["On the ninth of August the clinic is closed."]},
+        {"gap": ["My insurance finishes on the ", "thirty-first", " of December."], "meaning": {"en": "Your insurance card: the last day of the year", "ja": "私の保険は12月31日で終わります。", "ms": "Insurans saya tamat pada 31 Disember."}, "wrong": [["thirty-one", "order_word"], ["thirteenth", "other_date"]], "alts": ["On the thirty-first of December my insurance finishes."]},
+        {"gap": ["Dr Devi is on holiday ", "in", " February."], "meaning": {"en": "No Dr Devi for the whole month", "ja": "デヴィ先生は2月は休暇です。", "ms": "Dr Devi bercuti pada bulan Februari."}, "wrong": [["on", "in_month"], ["at", "in_month"]], "alts": ["In February Dr Devi is on holiday."]},
+        {"gap": ["Can I come back on the ", "twenty-second", " of July?"], "meaning": {"en": "You look at your calendar: 22 / 7", "ja": "7月22日にまた来てもいいですか。", "ms": "Boleh saya datang semula pada 22 Julai?"}, "wrong": [["twenty-two", "order_word"], ["twelfth", "other_date"]]},
+        {"gap": ["My back has hurt since the ", "first", " of October."], "meaning": {"en": "Your back: the pain started on 1 / 10", "ja": "10月1日から背中が痛いです。", "ms": "Belakang saya sakit sejak 1 Oktober."}, "wrong": [["one", "order_word"], ["third", "other_date"]], "alts": ["Since the first of October my back has hurt."]},
+        {"gap": ["What's the ", "date", " today?"], "meaning": {"en": "You register at the clinic and must write the day and the month.", "ja": "今日は何日ですか。", "ms": "Hari ini berapa hari bulan?"}, "wrong": [["time", "date_word"], ["month", "date_word"]]},
+        {"gap": ["My medical certificate is for the ", "eighth", " and the ninth of January."], "meaning": {"en": "Two days at home: 8 and 9 / 1", "ja": "診断書は1月8日と9日の分です。", "ms": "Sijil cuti sakit saya untuk 8 dan 9 Januari."}, "wrong": [["eight", "order_word"], ["eighteenth", "other_date"]]},
+        {"gap": ["Your next appointment is on the twentieth ", "of", " November."], "meaning": {"en": "The receptionist gives you a card: 20 / 11", "ja": "次の予約は11月20日です。", "ms": "Temu janji anda yang seterusnya pada 20 November."}, "wrong": [["in", "of_month"], ["at", "of_month"]]},
+        {"gap": ["We moved to this town ", "in", " August."], "meaning": {"en": "The doctor asks: new here? Say only the month.", "ja": "私たちは8月にこの町に引っ越してきました。", "ms": "Kami berpindah ke bandar ini pada bulan Ogos."}, "wrong": [["on", "in_month"], ["at", "in_month"]], "alts": ["In August we moved to this town."]}
       ]
     }
   ]
