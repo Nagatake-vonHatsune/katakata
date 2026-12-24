@@ -1,0 +1,361 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 12,
+  "part": 2,
+  "title": {
+    "text": "A room for my friend",
+    "meaning": {
+      "ja": "友達の部屋探し",
+      "ms": "Bilik untuk kawan saya"
+    }
+  },
+  "setting": {
+    "en": "Hiro asks Ms Aini about her empty unit. A colleague needs a home.",
+    "ja": "ヒロさんが、アイニさんの空いている部屋についてたずねています。同僚が家を探しています。",
+    "ms": "Hiro bertanya kepada Cik Aini tentang unitnya yang kosong. Rakan sekerjanya mencari rumah."
+  },
+  "patterns": [
+    "en-c12-f01",
+    "en-c12-f02",
+    "en-c12-f03",
+    "en-c12-f04",
+    "en-c12-f05"
+  ],
+  "pools": {
+    "year": [
+      {
+        "text": "2012",
+        "meaning": {
+          "ja": "2012年",
+          "ms": "2012"
+        }
+      },
+      {
+        "text": "2016",
+        "meaning": {
+          "ja": "2016年",
+          "ms": "2016"
+        }
+      },
+      {
+        "text": "2019",
+        "meaning": {
+          "ja": "2019年",
+          "ms": "2019"
+        }
+      }
+    ],
+    "price": [
+      {
+        "text": "1,500",
+        "meaning": {
+          "ja": "1,500",
+          "ms": "1,500"
+        }
+      },
+      {
+        "text": "1,800",
+        "meaning": {
+          "ja": "1,800",
+          "ms": "1,800"
+        }
+      },
+      {
+        "text": "2,200",
+        "meaning": {
+          "ja": "2,200",
+          "ms": "2,200"
+        }
+      }
+    ],
+    "has": [
+      {
+        "text": "a washing machine",
+        "meaning": {
+          "ja": "洗濯機",
+          "ms": "mesin basuh"
+        }
+      },
+      {
+        "text": "a new fridge",
+        "meaning": {
+          "ja": "新しい冷蔵庫",
+          "ms": "peti sejuk baharu"
+        }
+      },
+      {
+        "text": "two fans",
+        "meaning": {
+          "ja": "扇風機2台",
+          "ms": "dua buah kipas"
+        }
+      }
+    ],
+    "bad": [
+      {
+        "text": "The kitchen light",
+        "meaning": {
+          "ja": "台所の電気",
+          "ms": "Lampu dapur"
+        }
+      },
+      {
+        "text": "The bedroom aircon",
+        "meaning": {
+          "ja": "寝室のエアコン",
+          "ms": "Penghawa dingin bilik tidur"
+        }
+      },
+      {
+        "text": "The bathroom tap",
+        "meaning": {
+          "ja": "浴室の蛇口",
+          "ms": "Kepala paip bilik air"
+        }
+      }
+    ],
+    "see": [
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "hari Jumaat"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "hari Sabtu"
+        }
+      },
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "hari Ahad"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Hiro",
+      "text": "Hi, Ms Aini. Someone in my office is looking for a room. Is your unit still free?",
+      "meaning": {
+        "ja": "アイニさん、こんにちは。会社の人が部屋を探しています。お部屋はまだ空いていますか。",
+        "ms": "Hai, Cik Aini. Seseorang di pejabat saya mencari bilik. Unit Cik Aini masih kosong?"
+      }
+    },
+    {
+      "who": "Ms Aini",
+      "text": "Yes, it is! It has two bedrooms, {has} and an aircon in every room.",
+      "meaning": {
+        "ja": "はい、空いていますよ！寝室が二つで、{has}があり、全部の部屋にエアコンがあります。",
+        "ms": "Ya, masih kosong! Ada dua bilik tidur, {has} dan penghawa dingin di setiap bilik."
+      }
+    },
+    {
+      "who": "Hiro",
+      "text": "Is it a new building?",
+      "meaning": {
+        "ja": "新しい建物ですか。",
+        "ms": "Bangunan baharukah?"
+      }
+    },
+    {
+      "who": "Ms Aini",
+      "text": "It was built in {year}, and the walls were painted last month.",
+      "meaning": {
+        "ja": "{year}に建てられて、壁は先月塗りました。",
+        "ms": "Bangunan itu dibina pada tahun {year}, dan dindingnya dicat bulan lepas."
+      }
+    },
+    {
+      "who": "Hiro",
+      "text": "That's great. How much is it?",
+      "meaning": {
+        "ja": "いいですね。家賃はいくらですか。",
+        "ms": "Baguslah. Berapa sewanya?"
+      }
+    },
+    {
+      "who": "Ms Aini",
+      "text": "It's {price} ringgit a month with water, but without electricity.",
+      "meaning": {
+        "ja": "水道代込みで月{price}リンギットです。電気代は別です。",
+        "ms": "{price} ringgit sebulan termasuk air, tetapi tidak termasuk elektrik."
+      }
+    },
+    {
+      "who": "Ms Aini",
+      "text": "There's one small problem. {bad} is broken, but it will be fixed this week.",
+      "meaning": {
+        "ja": "小さな問題が一つあります。{bad}が壊れていますが、今週直ります。",
+        "ms": "Ada satu masalah kecil. {bad} rosak, tetapi akan dibaiki minggu ini."
+      }
+    },
+    {
+      "who": "Hiro",
+      "text": "No problem. Can we come and see it on {see}?",
+      "meaning": {
+        "ja": "大丈夫です。{see}に見に行ってもいいですか。",
+        "ms": "Tiada masalah. Boleh kami datang tengok pada {see}?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "year",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When was it built?",
+          "ja": "いつ建てられましたか。",
+          "ms": "Bilakah bangunan itu dibina?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is it for a month?",
+          "ja": "1か月いくらですか。",
+          "ms": "Berapakah sewanya sebulan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "has",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is in the unit?",
+          "ja": "部屋には何がありますか。",
+          "ms": "Apakah yang ada di dalam unit itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bad",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What isn't working now?",
+          "ja": "今動かないものは何ですか。",
+          "ms": "Apakah yang tidak berfungsi sekarang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "see",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When do they want to see it?",
+          "ja": "いつ見に行きたいですか。",
+          "ms": "Bilakah mereka mahu melihatnya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "year",
+      "q": {
+        "text": "The building was built in {year}.",
+        "meaning": {
+          "en": "It is there since {year}.",
+          "ja": "建物は{year}に建てられました。",
+          "ms": "Bangunan itu dibina pada tahun {year}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do you need to pay for apart from the {price} ringgit?",
+          "ja": "{price}リンギットのほかに何を払いますか。",
+          "ms": "Selain {price} ringgit, apakah yang perlu dibayar?"
+        }
+      },
+      "options": [
+        {
+          "text": "The water.",
+          "meaning": {
+            "en": "For the kitchen and bathroom.",
+            "ja": "水道代。",
+            "ms": "Air."
+          }
+        },
+        {
+          "text": "The new paint.",
+          "meaning": {
+            "en": "For the walls.",
+            "ja": "壁の塗装代。",
+            "ms": "Cat baharu."
+          }
+        },
+        {
+          "text": "The electricity.",
+          "meaning": {
+            "en": "For the lights and the aircon.",
+            "ja": "電気代。",
+            "ms": "Elektrik."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is the room for?",
+          "ja": "部屋を探しているのはだれですか。",
+          "ms": "Bilik itu untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Someone at Hiro's office.",
+          "meaning": {
+            "en": "A colleague of his.",
+            "ja": "ヒロさんの会社の人。",
+            "ms": "Seseorang di pejabat Hiro."
+          }
+        },
+        {
+          "text": "Hiro's parents.",
+          "meaning": {
+            "en": "They are coming from Japan.",
+            "ja": "ヒロさんの両親。",
+            "ms": "Ibu bapa Hiro."
+          }
+        },
+        {
+          "text": "Nobody. Ms Aini is going to live there.",
+          "meaning": {
+            "en": "She is the owner.",
+            "ja": "だれでもない。アイニさんが住む。",
+            "ms": "Tiada sesiapa. Cik Aini akan tinggal di sana."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

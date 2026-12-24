@@ -1,7 +1,7 @@
 {
   "lang": "en",
   "status": "draft",
-  "note": "The English course's chapter rules (content/en), drafted 22 Dec 2026 under Sam's overnight go-ahead and listed for him to change. tools/course-check.mjs applies them to every English string of a chapter: cards, pattern sentences, dialogue, wrong replies and the reading. A rule change needs Sam's approval and a fixture in en-fixtures.json; never edit a rule to make content pass.",
+  "note": "The English course's chapter rules (content/en), drafted 22 Dec 2026 under Sam's overnight go-ahead and listed for him to change. tools/course-check.mjs applies them to every English string of a chapter: cards, pattern sentences, dialogue, wrong replies and the reading. A rule change needs Sam's approval and a fixture in en-fixtures.json; never edit a rule to make content pass. Chapters 10 to 18 were added on 24 Dec 2026 (Sam: «Ok how about we work on all»): the present perfect at 10, the passive at 12, who / that at 15, was …ing at 16, used to and indirect questions at 18, with the word forms and never-right forms they need.",
   "standard": "British spelling, everyday Malaysian workplaces.",
   "token": "[A-Za-z]+(?:['’][A-Za-z]+)*",
   "names": [
@@ -260,6 +260,235 @@
           "swam"
         ]
       }
+    },
+    {
+      "from": 2,
+      "what": "the plural",
+      "forms": {
+        "tooth": [
+          "teeth"
+        ],
+        "foot": [
+          "feet"
+        ]
+      }
+    },
+    {
+      "from": 4,
+      "what": "-ing, British spelling",
+      "forms": {
+        "travel": [
+          "travelling"
+        ],
+        "cancel": [
+          "cancelling"
+        ],
+        "lie": [
+          "lying"
+        ],
+        "agree": [
+          "agreeing"
+        ],
+        "prefer": [
+          "preferring"
+        ]
+      }
+    },
+    {
+      "from": 9,
+      "what": "the past",
+      "forms": {
+        "bring": [
+          "brought"
+        ],
+        "sell": [
+          "sold"
+        ],
+        "know": [
+          "knew"
+        ],
+        "wear": [
+          "wore"
+        ],
+        "ride": [
+          "rode"
+        ],
+        "grow": [
+          "grew"
+        ],
+        "run": [
+          "ran"
+        ],
+        "tell": [
+          "told"
+        ],
+        "understand": [
+          "understood"
+        ],
+        "choose": [
+          "chose"
+        ],
+        "lend": [
+          "lent"
+        ],
+        "break": [
+          "broke"
+        ],
+        "build": [
+          "built"
+        ],
+        "put": [
+          "put"
+        ],
+        "hurt": [
+          "hurt"
+        ],
+        "lie": [
+          "lay"
+        ],
+        "spend": [
+          "spent"
+        ],
+        "catch": [
+          "caught"
+        ],
+        "lose": [
+          "lost"
+        ],
+        "fall": [
+          "fell"
+        ],
+        "spill": [
+          "spilt"
+        ],
+        "cut": [
+          "cut"
+        ],
+        "hit": [
+          "hit"
+        ],
+        "burn": [
+          "burnt"
+        ],
+        "steal": [
+          "stole"
+        ],
+        "sing": [
+          "sang"
+        ],
+        "keep": [
+          "kept"
+        ],
+        "hear": [
+          "heard"
+        ],
+        "mean": [
+          "meant"
+        ],
+        "spell": [
+          "spelt"
+        ],
+        "become": [
+          "became"
+        ],
+        "cost": [
+          "cost"
+        ],
+        "travel": [
+          "travelled"
+        ],
+        "cancel": [
+          "cancelled"
+        ],
+        "agree": [
+          "agreed"
+        ],
+        "prefer": [
+          "preferred"
+        ]
+      }
+    },
+    {
+      "from": 10,
+      "what": "the form after have",
+      "forms": {
+        "go": [
+          "gone",
+          "been"
+        ],
+        "do": [
+          "done"
+        ],
+        "see": [
+          "seen"
+        ],
+        "eat": [
+          "eaten"
+        ],
+        "drink": [
+          "drunk"
+        ],
+        "take": [
+          "taken"
+        ],
+        "give": [
+          "given"
+        ],
+        "write": [
+          "written"
+        ],
+        "speak": [
+          "spoken"
+        ],
+        "forget": [
+          "forgotten"
+        ],
+        "swim": [
+          "swum"
+        ],
+        "come": [
+          "come"
+        ],
+        "know": [
+          "known"
+        ],
+        "wear": [
+          "worn"
+        ],
+        "ride": [
+          "ridden"
+        ],
+        "grow": [
+          "grown"
+        ],
+        "run": [
+          "run"
+        ],
+        "wake": [
+          "woken"
+        ],
+        "break": [
+          "broken"
+        ],
+        "choose": [
+          "chosen"
+        ],
+        "fall": [
+          "fallen"
+        ],
+        "steal": [
+          "stolen"
+        ],
+        "sing": [
+          "sung"
+        ],
+        "become": [
+          "become"
+        ],
+        "show": [
+          "shown"
+        ]
+      }
     }
   ],
   "structures": [
@@ -313,9 +542,33 @@
     },
     {
       "id": "passive",
-      "from": 10,
-      "pattern": "\\b(?:is|are|was|were) (?:made|written|sold|built|sent|paid|served|spoken) (?:in|by|at|from|with)\\b",
+      "from": 12,
+      "pattern": "\\b(?:is|are|was|were|isn['’]t|aren['’]t|wasn['’]t|weren['’]t|been)(?: not| never| always| usually)? (?:made|written|sold(?! out)|built|sent|paid|served|spoken|cleaned|delivered|fixed|repaired|painted|cooked|checked|collected|used(?! to)|stolen|opened|carried|turned)\\b",
       "what": "the passive"
+    },
+    {
+      "id": "who-that",
+      "from": 15,
+      "pattern": "\\b(?:man|woman|person|people|colleague|friend|boy|girl|someone|driver|guard) (?:who|that) [a-z]+|\\bthe (?:place|shop|restaurant) where\\b",
+      "what": "the man who …, the place where …"
+    },
+    {
+      "id": "past-continuous",
+      "from": 16,
+      "pattern": "\\b(?:was|were|wasn['’]t|weren['’]t)(?: not| I| you| he| she| it| we| they)? (?!(?:morning|evening|something|nothing|anything|everything|interesting|boring|exciting|parking|building|meeting|during|amazing|surprising|cooking|reading|hiking)\\b)[a-z]+ing\\b",
+      "what": "I was …ing"
+    },
+    {
+      "id": "used-to",
+      "from": 18,
+      "pattern": "\\b(?:I|you|we|they|he|she|it|there|people) used to\\b",
+      "what": "used to"
+    },
+    {
+      "id": "indirect-question",
+      "from": 18,
+      "pattern": "\\b(?:[Dd]o you know|[Cc](?:an|ould) you tell me) (?:where|what|when|who|how|which|if|whether|why)\\b",
+      "what": "Do you know where …?"
     }
   ],
   "never": [
@@ -362,6 +615,31 @@
       "pattern": "\\b(?:assalamualaikum|salam|god bless|merry christmas|selamat hari raya)\\b",
       "flags": "i",
       "why": "no faith-specific greetings in class material"
+    },
+    {
+      "id": "modal-to",
+      "pattern": "\\b(?:should|shouldn['’]t|must|mustn['’]t|could|might|can|can['’]t) to\\b",
+      "why": "no to after can, could, should, must and might"
+    },
+    {
+      "id": "have-past",
+      "pattern": "\\b(?:[Hh]ave|[Hh]as|[Hh]aven['’]t|[Hh]asn['’]t|['’]ve)(?: never| ever| already| just| you| he| she| they| we| I){0,2} (?:went|saw|ate|did|took|wrote|spoke|gave|broke|forgot|drove|drank|swam|fell|knew|wore|chose|stole)\\b",
+      "why": "after have: gone, seen, eaten, done, not the past form"
+    },
+    {
+      "id": "since-length",
+      "pattern": "\\b[Ss]ince (?:a|two|three|four|five|six|seven|eight|nine|ten|twenty|\\d{1,2}|many) (?:hours?|days?|weeks?|months?|years?)\\b(?! ago)",
+      "why": "for + how long; since + when it started"
+    },
+    {
+      "id": "if-will",
+      "pattern": "\\b(?:[Ii]f|[Aa]s soon as|[Uu]ntil) (?:I|you|we|they|he|she|it)(?:['’]ll| will)\\b",
+      "why": "no will after if, as soon as and until"
+    },
+    {
+      "id": "used-to-ing",
+      "pattern": "\\b(?:forward to|used to) (?:go|see|meet|hear)ing\\b(?!.)|\\bforward to (?:go|see|meet|hear)\\b",
+      "why": "look forward to + -ing"
     }
   ]
 }
