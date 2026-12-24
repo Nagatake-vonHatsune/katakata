@@ -1,0 +1,1360 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c16",
+  "chapter": 16,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "What happened?",
+    "ja": "何があったの？",
+    "ms": "Apa yang berlaku?"
+  },
+  "can": {
+    "en": "Tell a short story about an accident or a mistake, say sorry, and answer kindly when someone is sorry.",
+    "ja": "事故や失敗について短い話をし、謝り、謝られた時にやさしく答えることができます。",
+    "ms": "Menceritakan kemalangan atau kesilapan dengan ringkas, meminta maaf, dan membalas dengan baik apabila orang meminta maaf."
+  },
+  "cards": [
+    {
+      "id": "en-c16-001",
+      "text": "happen",
+      "pos": "verb",
+      "meaning": {
+        "en": "When something is not planned, but it comes.",
+        "ja": "起こる",
+        "ms": "berlaku"
+      },
+      "note": {
+        "en": "“What happened?”, not “What was happened?”",
+        "ja": "What happened? と言います。was は付けません。",
+        "ms": "“What happened?”, bukan “What was happened?”"
+      }
+    },
+    {
+      "id": "en-c16-002",
+      "text": "accident",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something bad that nobody planned, like two cars that hit.",
+        "ja": "事故",
+        "ms": "kemalangan"
+      },
+      "near": [
+        "fault"
+      ]
+    },
+    {
+      "id": "en-c16-003",
+      "text": "by accident",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not because you wanted it.",
+        "ja": "うっかり・わざとではなく",
+        "ms": "secara tidak sengaja"
+      },
+      "near": [
+        "by mistake",
+        "on purpose"
+      ]
+    },
+    {
+      "id": "en-c16-004",
+      "text": "on purpose",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Because you wanted to do it.",
+        "ja": "わざと",
+        "ms": "dengan sengaja"
+      },
+      "near": [
+        "by accident",
+        "by mistake"
+      ]
+    },
+    {
+      "id": "en-c16-005",
+      "text": "fall",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go down to the floor by accident.",
+        "ja": "転ぶ・落ちる",
+        "ms": "jatuh"
+      },
+      "note": {
+        "en": "fall – fell – fallen: “I fell on the stairs.”",
+        "ja": "fall – fell – fallen。I fell on the stairs.（階段で転びました）",
+        "ms": "fall – fell – fallen: “I fell on the stairs.”"
+      },
+      "near": [
+        "slip",
+        "drop"
+      ]
+    },
+    {
+      "id": "en-c16-006",
+      "text": "slip",
+      "pos": "verb",
+      "meaning": {
+        "en": "Your foot moves on a wet floor, and you fall.",
+        "ja": "滑る",
+        "ms": "tergelincir"
+      },
+      "near": [
+        "fall",
+        "drop"
+      ]
+    },
+    {
+      "id": "en-c16-007",
+      "text": "slippery",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easy to slip on, like a wet floor.",
+        "ja": "滑りやすい",
+        "ms": "licin"
+      }
+    },
+    {
+      "id": "en-c16-008",
+      "text": "drop",
+      "pos": "verb",
+      "meaning": {
+        "en": "Something falls from your hand.",
+        "ja": "落とす",
+        "ms": "terjatuhkan"
+      },
+      "note": {
+        "en": "I drop the cup; the cup falls.",
+        "ja": "人が物を drop し、物が fall します。I dropped the cup. The cup fell.",
+        "ms": "Orang “drop” benda; benda “fall”."
+      },
+      "near": [
+        "fall",
+        "slip"
+      ]
+    },
+    {
+      "id": "en-c16-009",
+      "text": "spill",
+      "pos": "verb",
+      "meaning": {
+        "en": "Coffee or water goes on the table by accident.",
+        "ja": "こぼす",
+        "ms": "menumpahkan"
+      }
+    },
+    {
+      "id": "en-c16-010",
+      "text": "hit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To touch something very hard: a car hits a wall.",
+        "ja": "ぶつかる・打つ",
+        "ms": "melanggar, memukul"
+      }
+    },
+    {
+      "id": "en-c16-011",
+      "text": "cut",
+      "pos": "verb",
+      "meaning": {
+        "en": "To open or break with a knife or glass.",
+        "ja": "切る",
+        "ms": "memotong, terhiris"
+      },
+      "near": [
+        "burn"
+      ]
+    },
+    {
+      "id": "en-c16-012",
+      "text": "burn",
+      "pos": "verb",
+      "meaning": {
+        "en": "To hurt or damage with something very hot.",
+        "ja": "やけどする・焦がす・燃える",
+        "ms": "membakar, melecur"
+      },
+      "near": [
+        "cut"
+      ]
+    },
+    {
+      "id": "en-c16-013",
+      "text": "fall asleep",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start to sleep.",
+        "ja": "眠り込む",
+        "ms": "tertidur"
+      }
+    },
+    {
+      "id": "en-c16-014",
+      "text": "lock",
+      "pos": "verb",
+      "meaning": {
+        "en": "To close a door with a key.",
+        "ja": "鍵をかける",
+        "ms": "mengunci"
+      }
+    },
+    {
+      "id": "en-c16-015",
+      "text": "steal",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take a thing that is not yours, and not give it back.",
+        "ja": "盗む",
+        "ms": "mencuri"
+      },
+      "note": {
+        "en": "Things are stolen, not people: “My bag was stolen.”",
+        "ja": "盗まれるのは物です。My bag was stolen. と言い、I was stolen とは言いません。",
+        "ms": "Benda yang dicuri: “My bag was stolen”, bukan “I was stolen”."
+      }
+    },
+    {
+      "id": "en-c16-016",
+      "text": "police",
+      "pos": "noun",
+      "meaning": {
+        "en": "The people that you call when someone steals from you.",
+        "ja": "警察",
+        "ms": "polis"
+      },
+      "note": {
+        "en": "“The police are here”: always “are”.",
+        "ja": "複数扱いです。The police are here.",
+        "ms": "Sentiasa jamak: “The police are here.”"
+      },
+      "near": [
+        "police station"
+      ]
+    },
+    {
+      "id": "en-c16-017",
+      "text": "police station",
+      "pos": "noun",
+      "meaning": {
+        "en": "The building where the police work.",
+        "ja": "警察署・交番",
+        "ms": "balai polis"
+      },
+      "near": [
+        "police"
+      ]
+    },
+    {
+      "id": "en-c16-018",
+      "text": "fire",
+      "pos": "noun",
+      "meaning": {
+        "en": "It is hot and red, and it burns things.",
+        "ja": "火・火事",
+        "ms": "api, kebakaran"
+      }
+    },
+    {
+      "id": "en-c16-019",
+      "text": "finger",
+      "pos": "noun",
+      "meaning": {
+        "en": "You have five on each hand.",
+        "ja": "指",
+        "ms": "jari"
+      }
+    },
+    {
+      "id": "en-c16-020",
+      "text": "knee",
+      "pos": "noun",
+      "meaning": {
+        "en": "The middle of your leg, where it turns.",
+        "ja": "ひざ",
+        "ms": "lutut"
+      }
+    },
+    {
+      "id": "en-c16-021",
+      "text": "blood",
+      "pos": "noun",
+      "meaning": {
+        "en": "The red water in your body.",
+        "ja": "血",
+        "ms": "darah"
+      }
+    },
+    {
+      "id": "en-c16-022",
+      "text": "plaster",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put it on a small cut.",
+        "ja": "ばんそうこう",
+        "ms": "plaster"
+      }
+    },
+    {
+      "id": "en-c16-023",
+      "text": "injured",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Hurt in an accident.",
+        "ja": "けがをした",
+        "ms": "cedera"
+      }
+    },
+    {
+      "id": "en-c16-024",
+      "text": "motorbike",
+      "pos": "noun",
+      "meaning": {
+        "en": "It has two wheels and is faster than a bicycle.",
+        "ja": "バイク",
+        "ms": "motosikal"
+      }
+    },
+    {
+      "id": "en-c16-025",
+      "text": "driver",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who drives a car or a bus.",
+        "ja": "運転手",
+        "ms": "pemandu"
+      }
+    },
+    {
+      "id": "en-c16-026",
+      "text": "run",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go very fast on foot.",
+        "ja": "走る",
+        "ms": "berlari"
+      }
+    },
+    {
+      "id": "en-c16-027",
+      "text": "suddenly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Very fast, when you don't expect it.",
+        "ja": "突然・急に",
+        "ms": "tiba-tiba"
+      },
+      "near": [
+        "luckily"
+      ]
+    },
+    {
+      "id": "en-c16-028",
+      "text": "luckily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It was good that this happened.",
+        "ja": "運よく・幸い",
+        "ms": "nasib baik"
+      },
+      "near": [
+        "suddenly"
+      ]
+    },
+    {
+      "id": "en-c16-029",
+      "text": "carefully",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With care, to be safe.",
+        "ja": "気をつけて",
+        "ms": "dengan berhati-hati"
+      }
+    },
+    {
+      "id": "en-c16-030",
+      "text": "angry",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You feel hot inside because something is not right.",
+        "ja": "怒っている",
+        "ms": "marah"
+      },
+      "near": [
+        "embarrassed",
+        "afraid"
+      ]
+    },
+    {
+      "id": "en-c16-031",
+      "text": "afraid",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You think that something bad will happen to you.",
+        "ja": "怖い・恐れて",
+        "ms": "takut"
+      },
+      "near": [
+        "angry",
+        "embarrassed"
+      ]
+    },
+    {
+      "id": "en-c16-032",
+      "text": "surprised",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You didn't expect it.",
+        "ja": "驚いた",
+        "ms": "terkejut"
+      },
+      "note": {
+        "en": "You are surprised; the news is surprising.",
+        "ja": "人は surprised、出来事は surprising です。",
+        "ms": "Orang: “surprised”. Berita: “surprising”."
+      },
+      "near": [
+        "surprise"
+      ]
+    },
+    {
+      "id": "en-c16-033",
+      "text": "embarrassed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Your face goes red because people saw your mistake.",
+        "ja": "恥ずかしい",
+        "ms": "malu"
+      },
+      "near": [
+        "angry",
+        "afraid"
+      ]
+    },
+    {
+      "id": "en-c16-034",
+      "text": "it doesn't matter",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A kind answer to “Sorry”: it's OK.",
+        "ja": "大したことないですよ・構いませんよ",
+        "ms": "tidak mengapa"
+      },
+      "near": [
+        "never mind"
+      ]
+    },
+    {
+      "id": "en-c16-035",
+      "text": "never mind",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Don't worry about it; forget it.",
+        "ja": "気にしないで",
+        "ms": "tak apa"
+      },
+      "near": [
+        "it doesn't matter"
+      ]
+    },
+    {
+      "id": "en-c16-036",
+      "text": "fault",
+      "pos": "noun",
+      "meaning": {
+        "en": "“It's my fault”: it happened because of me.",
+        "ja": "（〜の）せい・責任",
+        "ms": "salah, kesalahan"
+      },
+      "near": [
+        "accident"
+      ]
+    },
+    {
+      "id": "en-c16-037",
+      "text": "apologise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you are sorry.",
+        "ja": "謝る",
+        "ms": "meminta maaf"
+      },
+      "note": {
+        "en": "To people you know, “I'm sorry” is enough. “Apologise” is for letters and work.",
+        "ja": "親しい人には I'm sorry. で十分です。apologise は手紙や仕事で使います。",
+        "ms": "Dengan orang yang dikenali, “I'm sorry” sudah cukup. “Apologise” untuk surat dan kerja."
+      }
+    },
+    {
+      "id": "en-c16-038",
+      "text": "mean to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To want to do it: I didn't mean to break it.",
+        "ja": "〜するつもりである",
+        "ms": "berniat"
+      },
+      "note": {
+        "en": "“I didn't mean to” is the most useful apology for an accident.",
+        "ja": "わざとでない時は I didn't mean to. がとても便利です。",
+        "ms": "“I didn't mean to” sangat berguna untuk kemalangan kecil."
+      }
+    },
+    {
+      "id": "en-c16-039",
+      "text": "myself",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "“I” and “me” are the same person: I hurt myself.",
+        "ja": "私自身・自分を",
+        "ms": "diri saya"
+      },
+      "forms": [
+        "himself",
+        "herself",
+        "themselves",
+        "ourselves"
+      ],
+      "note": {
+        "en": "I → myself, you → yourself, he → himself, she → herself, we → ourselves, they → themselves.",
+        "ja": "人によって形が変わります。I → myself、you → yourself、he → himself、she → herself、we → ourselves、they → themselves",
+        "ms": "I → myself, you → yourself, he → himself, she → herself, we → ourselves, they → themselves."
+      },
+      "near": [
+        "yourself"
+      ]
+    },
+    {
+      "id": "en-c16-040",
+      "text": "yourself",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The same “you” two times: Did you hurt yourself?",
+        "ja": "あなた自身・自分を",
+        "ms": "diri anda"
+      },
+      "near": [
+        "myself"
+      ]
+    },
+    {
+      "id": "en-c16-041",
+      "text": "screen",
+      "pos": "noun",
+      "meaning": {
+        "en": "You look at it on a phone or a computer.",
+        "ja": "画面",
+        "ms": "skrin"
+      }
+    },
+    {
+      "id": "en-c16-042",
+      "text": "shout",
+      "pos": "verb",
+      "meaning": {
+        "en": "To speak very, very loud.",
+        "ja": "叫ぶ・どなる",
+        "ms": "menjerit"
+      }
+    },
+    {
+      "id": "en-c16-043",
+      "text": "laugh",
+      "pos": "verb",
+      "meaning": {
+        "en": "You do it when something is funny.",
+        "ja": "笑う",
+        "ms": "ketawa"
+      }
+    },
+    {
+      "id": "en-c16-044",
+      "text": "cry",
+      "pos": "verb",
+      "meaning": {
+        "en": "Water comes from your eyes because you are sad.",
+        "ja": "泣く",
+        "ms": "menangis"
+      }
+    },
+    {
+      "id": "en-c16-045",
+      "text": "run out of",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have no more: we ran out of milk.",
+        "ja": "〜を使い切る・切らす",
+        "ms": "kehabisan"
+      }
+    },
+    {
+      "id": "en-c16-046",
+      "text": "power cut",
+      "pos": "noun",
+      "meaning": {
+        "en": "No electricity in your home or street.",
+        "ja": "停電",
+        "ms": "terputus bekalan elektrik"
+      }
+    },
+    {
+      "id": "en-c16-047",
+      "text": "by mistake",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not on purpose; because of an error.",
+        "ja": "まちがって、うっかり。",
+        "ms": "tersilap"
+      },
+      "near": [
+        "by accident",
+        "on purpose"
+      ]
+    },
+    {
+      "id": "en-c16-048",
+      "text": "into",
+      "pos": "preposition",
+      "meaning": {
+        "en": "To the inside of: into the room.",
+        "ja": "〜の中へ",
+        "ms": "ke dalam"
+      }
+    },
+    {
+      "id": "en-c16-049",
+      "text": "during",
+      "pos": "preposition",
+      "meaning": {
+        "en": "While it is going on: during the meeting.",
+        "ja": "〜の間に・〜中に",
+        "ms": "semasa"
+      },
+      "note": {
+        "en": "during + noun; while + sentence: “during lunch”, “while I was having lunch”.",
+        "ja": "during + 名詞、while + 文：during lunch / while I was having lunch",
+        "ms": "during + kata nama; while + ayat: “during lunch”, “while I was having lunch”."
+      }
+    },
+    {
+      "id": "en-c16-050",
+      "text": "ring",
+      "pos": "verb",
+      "meaning": {
+        "en": "The noise that a phone makes: my phone rang.",
+        "ja": "鳴る",
+        "ms": "berbunyi"
+      }
+    },
+    {
+      "id": "en-c16-051",
+      "text": "dog",
+      "pos": "noun",
+      "meaning": {
+        "en": "An animal that lives with people and guards the house.",
+        "ja": "犬",
+        "ms": "anjing"
+      }
+    },
+    {
+      "id": "en-c16-052",
+      "text": "letter",
+      "pos": "noun",
+      "meaning": {
+        "en": "You write it on paper and send it to someone.",
+        "ja": "手紙",
+        "ms": "surat"
+      }
+    },
+    {
+      "id": "en-c16-053",
+      "text": "tree",
+      "pos": "noun",
+      "meaning": {
+        "en": "It is tall and green, and birds sit in it.",
+        "ja": "木",
+        "ms": "pokok"
+      }
+    },
+    {
+      "id": "en-c16-054",
+      "text": "flower",
+      "pos": "noun",
+      "meaning": {
+        "en": "You give them to someone on a birthday.",
+        "ja": "花",
+        "ms": "bunga"
+      }
+    },
+    {
+      "id": "en-c16-055",
+      "text": "knife",
+      "pos": "noun",
+      "meaning": {
+        "en": "You cut food with it.",
+        "ja": "ナイフ・包丁",
+        "ms": "pisau"
+      }
+    },
+    {
+      "id": "en-c16-056",
+      "text": "lucky",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Good things happen to you.",
+        "ja": "運がいい",
+        "ms": "bertuah"
+      }
+    },
+    {
+      "id": "en-c16-057",
+      "text": "pass",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do well enough in a test.",
+        "ja": "合格する",
+        "ms": "lulus"
+      }
+    },
+    {
+      "id": "en-c16-058",
+      "text": "surprise",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you didn't expect: a surprise party.",
+        "ja": "驚き・思いがけないこと",
+        "ms": "kejutan"
+      },
+      "near": [
+        "surprised"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c16-f01",
+      "pattern": "I was ___ing when ___.",
+      "sentences": [
+        {
+          "text": "I was cooking dinner when the power cut happened.",
+          "meaning": {
+            "en": "The kitchen was suddenly dark. The rice wasn't ready yet.",
+            "ja": "夕食を作っていた時に停電になりました。",
+            "ms": "Saya sedang memasak makan malam apabila bekalan elektrik terputus."
+          }
+        },
+        {
+          "text": "He was riding his motorbike when a dog ran into the road.",
+          "meaning": {
+            "en": "You tell a friend about an accident near your house. An animal was there.",
+            "ja": "彼がバイクに乗っていると、犬が道路に飛び出してきました。",
+            "ms": "Dia sedang menunggang motosikal apabila seekor anjing berlari ke jalan."
+          }
+        },
+        {
+          "text": "We were sleeping when someone shouted.",
+          "meaning": {
+            "en": "Two in the morning: eyes closed, and then a noise from the street.",
+            "ja": "私たちが寝ていると、だれかが叫びました。",
+            "ms": "Kami sedang tidur apabila seseorang menjerit."
+          }
+        },
+        {
+          "text": "It was raining when I left the office.",
+          "meaning": {
+            "en": "You had no umbrella at six o'clock. You tell your wife why you are wet.",
+            "ja": "会社を出た時、雨が降っていました。",
+            "ms": "Hujan sedang turun semasa saya keluar dari pejabat."
+          }
+        },
+        {
+          "text": "They weren't looking when the bag was stolen.",
+          "meaning": {
+            "en": "Two friends talked at a coffee shop. Their backs were to the chair.",
+            "ja": "かばんが盗まれた時、彼らは見ていませんでした。",
+            "ms": "Mereka tidak memandang semasa beg itu dicuri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f02",
+      "pattern": "While I was ___ing, ___.",
+      "sentences": [
+        {
+          "text": "While I was running for the bus, I fell.",
+          "meaning": {
+            "en": "You are late for work with a dirty knee. You explain.",
+            "ja": "バスに乗ろうと走っていて、転びました。",
+            "ms": "Semasa berlari mengejar bas, saya terjatuh."
+          }
+        },
+        {
+          "text": "While she was washing the glasses, she cut her finger.",
+          "meaning": {
+            "en": "There is a little blood in the kitchen. You ask for a plaster.",
+            "ja": "彼女はグラスを洗っている時に指を切りました。",
+            "ms": "Semasa mencuci gelas, jarinya terhiris."
+          }
+        },
+        {
+          "text": "My phone rang while I was talking to my boss.",
+          "meaning": {
+            "en": "You were embarrassed. The noise came from your pocket in a small room.",
+            "ja": "上司と話している間に電話が鳴りました。",
+            "ms": "Telefon saya berbunyi semasa saya bercakap dengan bos."
+          }
+        },
+        {
+          "text": "While you were out, Mr Lim called.",
+          "meaning": {
+            "en": "A colleague comes back from lunch. You have a message for her.",
+            "ja": "お出かけの間に、リムさんからお電話がありました。",
+            "ms": "Semasa anda keluar, Encik Lim telefon."
+          }
+        },
+        {
+          "text": "While we were waiting, it got dark.",
+          "meaning": {
+            "en": "You and Emi stood at the bus stop from six to half past seven.",
+            "ja": "待っている間に暗くなりました。",
+            "ms": "Semasa kami menunggu, hari menjadi gelap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f03",
+      "pattern": "What happened? / What were you doing ___?",
+      "sentences": [
+        {
+          "text": "What happened to your hand?",
+          "meaning": {
+            "en": "A friend has a big white plaster on his finger.",
+            "ja": "手、どうしたんですか。",
+            "ms": "Kenapa dengan tangan awak?"
+          }
+        },
+        {
+          "text": "What were you doing when the accident happened?",
+          "meaning": {
+            "en": "The police talk to you. You saw two cars hit.",
+            "ja": "事故が起きた時、何をしていましたか。",
+            "ms": "Apa yang anda sedang buat semasa kemalangan itu berlaku?"
+          }
+        },
+        {
+          "text": "Were you driving too fast?",
+          "meaning": {
+            "en": "A man tells you that his car hit a tree. You are his father.",
+            "ja": "スピードを出しすぎていたのですか。",
+            "ms": "Adakah awak memandu terlalu laju?"
+          }
+        },
+        {
+          "text": "Is anyone injured?",
+          "meaning": {
+            "en": "You run to two cars on the road. You think about the people first.",
+            "ja": "けがをした人はいますか。",
+            "ms": "Ada sesiapa yang cedera?"
+          }
+        },
+        {
+          "text": "Nothing serious happened, luckily.",
+          "meaning": {
+            "en": "You fell from your bicycle, but you can stand and walk.",
+            "ja": "幸い、大したことにはなりませんでした。",
+            "ms": "Nasib baik, tiada apa yang serius berlaku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f04",
+      "pattern": "I've ___ my ___.",
+      "sentences": [
+        {
+          "text": "I've cut my finger. Do you have a plaster?",
+          "meaning": {
+            "en": "You are in a colleague's kitchen with a knife and some fruit.",
+            "ja": "指を切ってしまいました。ばんそうこうはありますか。",
+            "ms": "Jari saya terhiris. Ada plaster?"
+          }
+        },
+        {
+          "text": "I've dropped my phone, and the screen is broken.",
+          "meaning": {
+            "en": "It fell on the road. Now there are lines all over the glass.",
+            "ja": "電話を落として、画面が割れてしまいました。",
+            "ms": "Telefon saya terjatuh dan skrinnya pecah."
+          }
+        },
+        {
+          "text": "Oh no! I've locked my key inside the car.",
+          "meaning": {
+            "en": "You stand in a car park. You can see it, but you can't get it.",
+            "ja": "しまった！車の中に鍵を閉じ込めてしまいました。",
+            "ms": "Alamak! Kunci saya terkunci di dalam kereta."
+          }
+        },
+        {
+          "text": "We've run out of paper.",
+          "meaning": {
+            "en": "The printer stops, and the box next to it is empty.",
+            "ja": "紙がなくなりました。",
+            "ms": "Kita sudah kehabisan kertas."
+          }
+        },
+        {
+          "text": "Someone has stolen her wallet.",
+          "meaning": {
+            "en": "A woman cries at the station. Her bag is open.",
+            "ja": "だれかが彼女の財布を盗みました。",
+            "ms": "Seseorang telah mencuri dompetnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f05",
+      "pattern": "I didn't mean to ___. / ___ by accident.",
+      "sentences": [
+        {
+          "text": "I'm so sorry! I didn't mean to hit you.",
+          "meaning": {
+            "en": "You turned with a big bag, and it hit a man on the train.",
+            "ja": "本当にすみません！ぶつけるつもりはなかったんです。",
+            "ms": "Maafkan saya! Saya tidak sengaja terlanggar anda."
+          }
+        },
+        {
+          "text": "I took your umbrella by mistake.",
+          "meaning": {
+            "en": "There were two black ones by the door. You come back with the wrong one.",
+            "ja": "間違えてあなたの傘を持って行ってしまいました。",
+            "ms": "Saya tersilap mengambil payung anda."
+          }
+        },
+        {
+          "text": "It's not lost. I closed it by accident.",
+          "meaning": {
+            "en": "Your colleague can't see her file on the screen. You touched the computer.",
+            "ja": "なくなっていません。うっかり閉じてしまっただけです。",
+            "ms": "Fail itu tidak hilang. Saya tertutup fail itu secara tidak sengaja."
+          }
+        },
+        {
+          "text": "He didn't do it on purpose.",
+          "meaning": {
+            "en": "Your son broke a neighbour's window with a ball. You explain.",
+            "ja": "彼はわざとしたのではありません。",
+            "ms": "Dia tidak sengaja."
+          }
+        },
+        {
+          "text": "It was my fault. I wasn't looking.",
+          "meaning": {
+            "en": "You spilt a customer's coffee. You want to say sorry in the right way.",
+            "ja": "私のせいです。よく見ていませんでした。",
+            "ms": "Salah saya. Saya tidak memandang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f06",
+      "pattern": "I'm sorry about ___. / It doesn't matter. / Never mind.",
+      "sentences": [
+        {
+          "text": "I'm really sorry about the mistake in your bill.",
+          "meaning": {
+            "en": "You work in a restaurant. A customer paid for food that she didn't eat.",
+            "ja": "お会計の間違い、本当に申し訳ありません。",
+            "ms": "Saya betul-betul minta maaf tentang kesilapan dalam bil anda."
+          }
+        },
+        {
+          "text": "It doesn't matter. I have another one.",
+          "meaning": {
+            "en": "A friend broke your cup, and his face is red.",
+            "ja": "構いませんよ。もう一つありますから。",
+            "ms": "Tak mengapa. Saya ada satu lagi."
+          }
+        },
+        {
+          "text": "Never mind. We can try again tomorrow.",
+          "meaning": {
+            "en": "Your team lost, or the cake didn't work. You are kind.",
+            "ja": "気にしないで。明日また挑戦しましょう。",
+            "ms": "Tak apa. Kita boleh cuba lagi esok."
+          }
+        },
+        {
+          "text": "Please don't be angry. It was only an accident.",
+          "meaning": {
+            "en": "Someone wants to shout at your little daughter. There is juice on the floor.",
+            "ja": "怒らないでください。ただの事故でしたから。",
+            "ms": "Tolong jangan marah. Ia hanya kemalangan kecil."
+          }
+        },
+        {
+          "text": "I'd like to apologise for yesterday.",
+          "meaning": {
+            "en": "You shouted in a meeting. Today you go to your colleague's desk.",
+            "ja": "昨日のことをお詫びしたいのですが。",
+            "ms": "Saya ingin meminta maaf tentang semalam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c16-f07",
+      "pattern": "___ hurt / cut / burnt ___self.",
+      "sentences": [
+        {
+          "text": "Did you hurt yourself?",
+          "meaning": {
+            "en": "A woman slipped on the wet stairs in front of you.",
+            "ja": "けがはありませんか。",
+            "ms": "Awak cedera?"
+          }
+        },
+        {
+          "text": "I burnt myself on the soup.",
+          "meaning": {
+            "en": "Your mouth is red. You couldn't wait.",
+            "ja": "スープでやけどしました。",
+            "ms": "Saya melecur kerana sup itu."
+          }
+        },
+        {
+          "text": "She made this cake herself.",
+          "meaning": {
+            "en": "You think it came from a shop, but no. Her friend tells you.",
+            "ja": "彼女はこのケーキを自分で作りました。",
+            "ms": "Dia membuat kek ini sendiri."
+          }
+        },
+        {
+          "text": "He cut himself while he was cooking.",
+          "meaning": {
+            "en": "There is a plaster on the hand of the man in the kitchen.",
+            "ja": "彼は料理中に指を切りました。",
+            "ms": "Dia terhiris semasa memasak."
+          }
+        },
+        {
+          "text": "Take care of yourself!",
+          "meaning": {
+            "en": "A friend goes to live in another country. You say goodbye.",
+            "ja": "お体に気をつけて！",
+            "ms": "Jaga diri baik-baik!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Coffee on the laptop",
+      "ja": "ノートパソコンにコーヒー",
+      "ms": "Kopi di atas komputer riba"
+    },
+    "lines": [
+      {
+        "id": "en-c16-s01",
+        "speaker": "Ms Devi",
+        "text": "Kenji, you look worried. What happened?",
+        "meaning": {
+          "ja": "ケンジさん、心配そうですね。何があったんですか。",
+          "ms": "Kenji, awak nampak bimbang. Apa yang berlaku?"
+        }
+      },
+      {
+        "id": "en-c16-s02",
+        "speaker": "Kenji",
+        "text": "I've had an accident. I spilt coffee on Mr Lim's laptop!",
+        "meaning": {
+          "ja": "やってしまいました。リムさんのノートパソコンにコーヒーをこぼしたんです！",
+          "ms": "Saya buat silap. Saya tertumpahkan kopi pada komputer riba Encik Lim!"
+        },
+        "wrong": [
+          {
+            "text": "I'm having an accident tomorrow. I spilt coffee on Mr Lim's laptop!",
+            "why": {
+              "en": "Nobody plans an accident. It has already happened.",
+              "ja": "事故は予定するものではありません。もう起きたことです。",
+              "ms": "Kemalangan tidak dirancang. Ia sudah berlaku."
+            }
+          },
+          {
+            "text": "I've had a holiday. I spilt coffee on Mr Lim's laptop!",
+            "why": {
+              "en": "She asks why he looks worried. A holiday is good news.",
+              "ja": "心配そうな理由を聞かれています。休暇は良い話です。",
+              "ms": "Dia bertanya mengapa Kenji bimbang. Cuti ialah berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s03",
+        "speaker": "Ms Devi",
+        "text": "Oh no! How did it happen?",
+        "meaning": {
+          "ja": "まあ！どうしてそうなったんですか。",
+          "ms": "Alamak! Bagaimana boleh jadi begitu?"
+        },
+        "wrong": [
+          {
+            "text": "Oh great! How did it happen?",
+            "why": {
+              "en": "Coffee on a laptop is bad news.",
+              "ja": "パソコンにコーヒーは悪い知らせです。",
+              "ms": "Kopi pada komputer riba ialah berita buruk."
+            }
+          },
+          {
+            "text": "Oh no! How was it happened?",
+            "why": {
+              "en": "“Happen” has no “was”: “How did it happen?”",
+              "ja": "happen に was は付きません。How did it happen? です。",
+              "ms": "“Happen” tidak guna “was”: “How did it happen?”"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s04",
+        "speaker": "Kenji",
+        "text": "I was carrying two cups when someone opened the door suddenly.",
+        "meaning": {
+          "ja": "カップを二つ運んでいたら、だれかが急にドアを開けたんです。",
+          "ms": "Saya sedang membawa dua cawan apabila seseorang tiba-tiba membuka pintu."
+        },
+        "wrong": [
+          {
+            "text": "I carry two cups when someone opened the door suddenly.",
+            "why": {
+              "en": "It was going on at that moment: “I was carrying”.",
+              "ja": "その時していたことなので I was carrying です。",
+              "ms": "Perbuatan yang sedang berlaku ketika itu: “I was carrying”."
+            }
+          },
+          {
+            "text": "I was carrying two cups when someone was opened the door suddenly.",
+            "why": {
+              "en": "Someone did it, so “opened”, with no “was”.",
+              "ja": "だれかが「開けた」ので opened です。was は要りません。",
+              "ms": "Seseorang membukanya, jadi “opened” tanpa “was”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s05",
+        "speaker": "Ms Devi",
+        "text": "Did you burn yourself?",
+        "meaning": {
+          "ja": "やけどはしませんでしたか。",
+          "ms": "Awak melecur tak?"
+        },
+        "wrong": [
+          {
+            "text": "Did you burn himself?",
+            "why": {
+              "en": "She talks to Kenji: “you” goes with “yourself”.",
+              "ja": "相手は you なので yourself です。",
+              "ms": "Dia bercakap dengan Kenji: “you” dengan “yourself”."
+            }
+          },
+          {
+            "text": "Did you burn the coffee on purpose?",
+            "why": {
+              "en": "She is worried about his hands. He didn't want this to happen.",
+              "ja": "手の心配をしています。わざとしたことではありません。",
+              "ms": "Dia bimbang tentang tangan Kenji. Dia tidak sengaja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s06",
+        "speaker": "Kenji",
+        "text": "No, I'm fine. But the screen is black, and it won't turn on.",
+        "meaning": {
+          "ja": "いいえ、大丈夫です。でも画面が真っ黒で、電源が入りません。",
+          "ms": "Tidak, saya okey. Tetapi skrinnya hitam dan tidak boleh dihidupkan."
+        },
+        "wrong": [
+          {
+            "text": "No, I'm fine. And the laptop is fine, too, so I'm worried.",
+            "why": {
+              "en": "If the laptop is fine, there is no reason to be worried.",
+              "ja": "パソコンが大丈夫なら、心配する理由がありません。",
+              "ms": "Jika komputer itu elok, tiada sebab untuk bimbang."
+            }
+          },
+          {
+            "text": "Yes, I'm fine. But the screen is black, and I won't sleep.",
+            "why": {
+              "en": "She asks “Did you burn yourself?” He didn't, so “No”. And the problem is the laptop.",
+              "ja": "やけどはしていないので No です。困っているのはパソコンです。",
+              "ms": "Dia tidak melecur, jadi “No”. Masalahnya ialah komputer riba."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s07",
+        "speaker": "Ms Devi",
+        "text": "Have you told Mr Lim?",
+        "meaning": {
+          "ja": "リムさんには話しましたか。",
+          "ms": "Sudah beritahu Encik Lim?"
+        },
+        "wrong": [
+          {
+            "text": "Have you said Mr Lim?",
+            "why": {
+              "en": "Before a person, use “tell”: “Have you told Mr Lim?”",
+              "ja": "人の前では tell を使います。Have you told Mr Lim? です。",
+              "ms": "Sebelum orang, gunakan “tell”: “Have you told Mr Lim?”"
+            }
+          },
+          {
+            "text": "Have you stolen Mr Lim?",
+            "why": {
+              "en": "You steal things. She asks if Mr Lim knows.",
+              "ja": "盗むのは物です。リムさんが知っているか聞いています。",
+              "ms": "Yang dicuri ialah benda. Dia bertanya sama ada Encik Lim tahu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s08",
+        "speaker": "Kenji",
+        "text": "Not yet. He was talking on the phone when I went to his room.",
+        "meaning": {
+          "ja": "まだです。部屋に行った時、電話中だったんです。",
+          "ms": "Belum. Dia sedang bercakap di telefon semasa saya pergi ke biliknya."
+        },
+        "wrong": [
+          {
+            "text": "Not yet. He talks on the phone when I went to his room.",
+            "why": {
+              "en": "It was going on when Kenji came: “He was talking”.",
+              "ja": "その時続いていたことなので He was talking です。",
+              "ms": "Sedang berlaku ketika itu: “He was talking”."
+            }
+          },
+          {
+            "text": "Yes, I have. He was talking on the phone when I went to his room.",
+            "why": {
+              "en": "If Mr Lim was on the phone, Kenji couldn't tell him.",
+              "ja": "電話中だったなら、まだ話せていません。",
+              "ms": "Jika Encik Lim di telefon, Kenji belum sempat memberitahunya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s09",
+        "speaker": "Ms Devi",
+        "text": "Just say sorry. Tell him that you didn't mean to do it.",
+        "meaning": {
+          "ja": "素直に謝りましょう。わざとではないと伝えてください。",
+          "ms": "Minta maaf sahaja. Beritahu dia awak tidak sengaja."
+        },
+        "wrong": [
+          {
+            "text": "Just say sorry. Tell him that you did it on purpose.",
+            "why": {
+              "en": "“On purpose” means he wanted to. He didn't!",
+              "ja": "on purpose は「わざと」です。わざとではありません！",
+              "ms": "“On purpose” = dengan sengaja. Dia tidak sengaja!"
+            }
+          },
+          {
+            "text": "Just shout. Tell him that you didn't mean to do it.",
+            "why": {
+              "en": "When it's your fault, you say sorry. You don't shout.",
+              "ja": "自分のせいなら謝ります。どなりません。",
+              "ms": "Jika salah sendiri, minta maaf, bukan menjerit."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c16-s10",
+        "speaker": "Kenji",
+        "text": "You're right. It was my fault. I'll go and apologise now.",
+        "meaning": {
+          "ja": "そうですね。私のせいです。今から謝りに行きます。",
+          "ms": "Betul. Salah saya. Saya akan pergi meminta maaf sekarang."
+        },
+        "wrong": [
+          {
+            "text": "You're right. It was your fault. I'll go and apologise now.",
+            "why": {
+              "en": "Ms Devi did nothing. Kenji spilt the coffee.",
+              "ja": "デヴィさんは何もしていません。こぼしたのはケンジさんです。",
+              "ms": "Cik Devi tidak buat apa-apa. Kenji yang menumpahkan kopi."
+            }
+          },
+          {
+            "text": "You're right. It doesn't matter. I'll go home now.",
+            "why": {
+              "en": "“It doesn't matter” is what the other person can say, not the one who broke it.",
+              "ja": "It doesn't matter は相手が言う言葉です。壊した人は言いません。",
+              "ms": "“It doesn't matter” diucapkan oleh orang yang satu lagi, bukan yang merosakkannya."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c16-001",
+      "en-c16-002",
+      "en-c16-003",
+      "en-c16-005",
+      "en-c16-006",
+      "en-c16-008",
+      "en-c16-009",
+      "en-c16-010",
+      "en-c16-011",
+      "en-c16-014",
+      "en-c16-015",
+      "en-c16-016",
+      "en-c16-019",
+      "en-c16-026",
+      "en-c16-027",
+      "en-c16-028",
+      "en-c16-030",
+      "en-c16-032",
+      "en-c16-034",
+      "en-c16-035",
+      "en-c16-036",
+      "en-c16-037",
+      "en-c16-038",
+      "en-c16-039",
+      "en-c16-040",
+      "en-c16-047",
+      "en-c16-049"
+    ],
+    "patterns": [
+      "en-c16-f01",
+      "en-c16-f02",
+      "en-c16-f03",
+      "en-c16-f04",
+      "en-c16-f05"
+    ]
+  }
+}

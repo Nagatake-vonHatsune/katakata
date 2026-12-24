@@ -1,0 +1,340 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "en",
+ "id": "g12",
+ "chapter": 12,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can tell the management office about a problem at home.",
+   "ja": "家の困りごとを管理事務所に伝えられる。",
+   "ms": "Saya boleh memberitahu pejabat pengurusan tentang masalah di rumah."
+  },
+  {
+   "en": "I can say what was done: fixed, cleaned, delivered.",
+   "ja": "何がされたか（直された、清掃された、配達された）を言える。",
+   "ms": "Saya boleh menyatakan apa yang telah dibuat: dibaiki, dibersihkan, dihantar."
+  },
+  {
+   "en": "I can ask someone to do something at home, politely.",
+   "ja": "家のことを丁寧に頼める。",
+   "ms": "Saya boleh meminta seseorang membuat sesuatu di rumah dengan sopan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "It's cleaned every Monday.",
+   "patterns": [
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "When is the pool cleaned?",
+     "b": "It's cleaned every Monday."
+    },
+    {
+     "a": "Where were these chairs made?",
+     "b": "They were made in Malaysia."
+    },
+    {
+     "a": "Has my parcel come?",
+     "b": "Yes, it was delivered this morning."
+    }
+   ],
+   "note": {
+    "en": "be + the third form puts the thing first: «My parcel was delivered». The time sits in be: «is cleaned» every day, «was cleaned» yesterday, «will be cleaned» tomorrow.",
+    "ja": "be + 過去分詞で「物」を主役にします：「My parcel was delivered」。時は be で表します：毎日なら「is cleaned」、昨日なら「was cleaned」、明日なら「will be cleaned」。",
+    "ms": "be + bentuk ketiga mendahulukan benda: «My parcel was delivered». Masa ditunjukkan oleh be: setiap hari «is cleaned», semalam «was cleaned», esok «will be cleaned»."
+   },
+   "watch": {
+    "en": "Dropping be: ‹My parcel delivered›. Also ‹I was stolen my bag›, from the Japanese 盗まれた: only the thing can be stolen, not the person.",
+    "ja": "be の抜け‹My parcel delivered›。また「盗まれた」から‹I was stolen my bag›と言いがちですが、盗まれるのは人ではなく物です。",
+    "ms": "be tertinggal: ‹My parcel delivered›. Juga ‹I was stolen my bag›: yang dicuri ialah benda, bukan orang."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "He fixed it. It was fixed by him.",
+   "patterns": [
+    "f01",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "Who fixed the pipe?",
+     "b": "The technician fixed it."
+    },
+    {
+     "a": "Who painted this wall?",
+     "b": "It was painted by my son!"
+    },
+    {
+     "a": "Did you break the window?",
+     "b": "No, it was broken before I came."
+    }
+   ],
+   "note": {
+    "en": "Same news, two starts. Person first: the plain past. Thing first: was or were + the third form. Say by only when the person matters. Malay does the same with ‹membaiki› and ‹dibaiki›.",
+    "ja": "同じ内容でも始め方が二つあります。人が先なら過去形、物が先なら was / were + 過去分詞。by は「だれが」が大切なときだけ。マレー語の‹membaiki›と‹dibaiki›と同じ関係です。",
+    "ms": "Berita yang sama, dua permulaan. Orang dahulu: masa lampau biasa. Benda dahulu: was atau were + bentuk ketiga. Guna by hanya apabila orangnya penting. Sama seperti ‹membaiki› dan ‹dibaiki›."
+   },
+   "watch": {
+    "en": "‹The technician was fixed the pipe›: that means someone repaired the technician.",
+    "ja": "‹The technician was fixed the pipe›。これでは技術者が修理されたことになります。",
+    "ms": "‹The technician was fixed the pipe›: itu bermaksud juruteknik yang dibaiki."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "Turn on the light. Turn it off.",
+   "patterns": [
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "It's hot in here.",
+     "b": "I'll turn on the fan."
+    },
+    {
+     "a": "Is the TV still on?",
+     "b": "Yes. Please turn it off."
+    },
+    {
+     "a": "Can you pick me up at six?",
+     "b": "Sure. Where are you?"
+    }
+   ],
+   "note": {
+    "en": "These verbs have two pieces. A noun can follow or stand in the middle: «turn off the light», «turn the light off». it and them stand only in the middle: «turn it off», «pick them up».",
+    "ja": "二つの語でできた動詞です。名詞は後ろでも間でもよく：「turn off the light」「turn the light off」、it や them は間だけです：「turn it off」「pick them up」。",
+    "ms": "Kata kerja ini ada dua bahagian. Kata nama boleh di belakang atau di tengah: «turn off the light», «turn the light off». it dan them hanya di tengah: «turn it off», «pick them up»."
+   },
+   "watch": {
+    "en": "‹Turn off it› and ‹Open the light›. Japanese and Malay both use one verb for a light and a door; English does not.",
+    "ja": "‹Turn off it›と‹Open the light›。マレー語の buka は「開ける」にも「つける」にも使うので、ここでは特に混同しやすいです。",
+    "ms": "‹Turn off it› dan ‹Open the light›. Dalam bahasa Melayu “buka” digunakan untuk lampu dan pintu; bahasa Inggeris tidak."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "Someone, anyone, nobody",
+   "patterns": [
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "Is anyone at home?",
+     "b": "No, nobody is there."
+    },
+    {
+     "a": "Did you see anything?",
+     "b": "No, I didn't see anything."
+    },
+    {
+     "a": "Who called?",
+     "b": "Someone from the bank."
+    }
+   ],
+   "note": {
+    "en": "someone and something in a yes sentence; anyone and anything in questions and with not; nobody and nothing carry the not inside: «Nobody came».",
+    "ja": "肯定文は someone・something、疑問文と否定文は anyone・anything。nobody と nothing は否定を含みます：「Nobody came」。",
+    "ms": "someone dan something dalam ayat positif; anyone dan anything dalam soalan dan dengan not; nobody dan nothing sudah mengandungi not: «Nobody came»."
+   },
+   "watch": {
+    "en": "Two nots: ‹I don't know nobody›, ‹Nobody didn't come›. Japanese だれも…ない needs both parts, so learners put both in.",
+    "ja": "二重の否定‹I don't know nobody›‹Nobody didn't come›。「だれも…ない」の感覚で両方入れてしまいます。",
+    "ms": "Dua penafian: ‹I don't know nobody›, ‹Nobody didn't come›."
+   },
+   "drill": "d"
+  },
+  {
+   "id": "e",
+   "title": "Ask him to wait.",
+   "patterns": [
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "What did the guard say?",
+     "b": "He told us to wait here."
+    },
+    {
+     "a": "Can someone look at the aircon?",
+     "b": "Yes, I'll ask the technician to come."
+    },
+    {
+     "a": "Did you ask her to call me?",
+     "b": "Yes, I did."
+    }
+   ],
+   "note": {
+    "en": "ask or tell + person + to + the plain verb: «I asked him to wait». The person takes the object form: me, him, her, them.",
+    "ja": "ask / tell + 人 + to + 動詞の元の形：「I asked him to wait」。人は me、him、her、them の形です。",
+    "ms": "ask atau tell + orang + to + kata kerja asal: «I asked him to wait». Orang dalam bentuk me, him, her, them."
+   },
+   "watch": {
+    "en": "‹I asked to him wait› and ‹I said him to wait›.",
+    "ja": "‹I asked to him wait›と‹I said him to wait›。",
+    "ms": "‹I asked to him wait› dan ‹I said him to wait›."
+   },
+   "drill": "e"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "turn it off",
+   "lines": [
+    "Turn it off. Turn it on. Pick it up."
+   ],
+   "note": {
+    "en": "Join everything: ‹tur-ni-toff›, ‹pi-ki-tup›. The last little word is the strong one.",
+    "ja": "全部つなげて‹ター・ニ・トフ›‹ピ・キ・タップ›のように。強く言うのは最後の小さな語です。",
+    "ms": "Sambungkan semuanya: ‹tur-ni-toff›, ‹pi-ki-tup›. Perkataan terakhir yang kuat."
+   }
+  },
+  {
+   "focus": "l and r",
+   "lines": [
+    "There's a leak. The light is on the right. All the walls are clean."
+   ],
+   "note": {
+    "en": "leak and light with the tongue on the teeth; right with the tongue touching nothing.",
+    "ja": "leak や light は舌先を歯の裏につけます。right は舌をどこにもつけません。",
+    "ms": "leak dan light: lidah menyentuh gigi; right: lidah tidak menyentuh apa-apa."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "Yuki calls the owner of her unit.",
+   "ja": "ユキさんが部屋のオーナーに電話する。",
+   "ms": "Yuki menelefon pemilik unitnya."
+  },
+  "lines": [
+   {
+    "who": "Yuki",
+    "text": "Hello, Ms Aini. The aircon in my bedroom [[isn't]] working."
+   },
+   {
+    "who": "Ms Aini",
+    "text": "Oh, I'm sorry. It [[was]] fixed in March! Have you turned it off and on again?"
+   },
+   {
+    "who": "Yuki",
+    "text": "Yes, I've turned it [[off]] three times. Now water is coming out."
+   },
+   {
+    "who": "Ms Aini",
+    "text": "OK. Please don't turn [[it]] on again. I'll ask a technician [[to]] come."
+   },
+   {
+    "who": "Yuki",
+    "text": "Thank you. Is [[anyone]] free today? It's very hot!"
+   },
+   {
+    "who": "Ms Aini",
+    "text": "I'll check. There's a fan in the kitchen. You can use that tonight."
+   },
+   {
+    "who": "Yuki",
+    "text": "Great. I'll [[pick]] it up now."
+   }
+  ],
+  "change": {
+   "en": "Change it: the washing machine is broken, and the technician is only free on Friday.",
+   "ja": "条件を変える：洗濯機が壊れていて、技術者は金曜日しか空いていない。",
+   "ms": "Ubah: mesin basuh rosak, dan juruteknik hanya lapang pada hari Jumaat."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "Three things in your home are broken. Call the management office, say what and where, and ask for help.",
+   "ja": "家で三つのものが壊れている。管理事務所に電話し、何がどこで壊れているか伝え、助けを頼む。",
+   "ms": "Tiga benda di rumah anda rosak. Telefon pejabat pengurusan, nyatakan apa dan di mana, dan minta bantuan."
+  },
+  "b": {
+   "en": "You are the office. Ask two questions about each problem, give one thing to do now, and say when it will be fixed.",
+   "ja": "あなたは事務所の人。それぞれ二つ質問し、今できることを一つ伝え、いつ直るか言う。",
+   "ms": "Anda dari pejabat. Tanya dua soalan bagi setiap masalah, beri satu perkara untuk dibuat sekarang, dan nyatakan bila akan dibaiki."
+  },
+  "after": {
+   "en": "Say what was broken in your partner's home, and when it will be fixed.",
+   "ja": "相手の家で何が壊れていて、いつ直るか言う。",
+   "ms": "Katakan apa yang rosak di rumah pasangan anda, dan bila akan dibaiki."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a message to the management office (five sentences): your unit, the problem, since when, what you have already done, your request.",
+   "ja": "管理事務所にメッセージを書く（5文）：部屋番号、問題、いつから、もうしたこと、お願い。",
+   "ms": "Tulis mesej kepada pejabat pengurusan (lima ayat): unit anda, masalah, sejak bila, apa yang sudah dibuat, permintaan anda."
+  },
+  "model": "Good morning. I live in unit 8-5. The light in my kitchen hasn't worked since Sunday. I've already put in a new one, but it still isn't working. Could you ask a technician to look at it, please? I'm at home until two today."
+ },
+ "culture": {
+  "en": "Most condos in the Klang Valley have guards, and visitors often sign in at the guardhouse. Problems in shared places go to the management office; problems inside a rented unit usually go to the owner first.",
+  "ja": "クランバレーのコンドミニアムには多くの場合警備員がいて、訪問者は守衛所で記入することがよくあります。共用部分の問題は管理事務所へ、借りている部屋の中の問題はまずオーナーへ伝えるのが普通です。",
+  "ms": "Kebanyakan kondominium di Lembah Klang ada pengawal, dan pelawat biasanya mendaftar di pondok pengawal. Masalah di kawasan bersama disampaikan kepada pejabat pengurusan; masalah di dalam unit sewa biasanya kepada pemilik dahulu."
+ },
+ "test": [
+  {
+   "prompt": "The parcel ___ delivered yesterday.",
+   "answer": "was"
+  },
+  {
+   "prompt": "These bags are ___ in Malaysia.",
+   "answer": "made",
+   "cue": {
+    "en": "the word: make",
+    "ja": "使う語：make",
+    "ms": "perkataan: make"
+   }
+  },
+  {
+   "prompt": "The aircon isn't ___.",
+   "answer": "working",
+   "cue": {
+    "en": "the word: work",
+    "ja": "使う語：work",
+    "ms": "perkataan: work"
+   }
+  },
+  {
+   "prompt": "It's too noisy. Please turn it ___.",
+   "answer": "off"
+  },
+  {
+   "prompt": "Can you pick ___ up at the station?",
+   "answer": "me",
+   "cue": {
+    "en": "I",
+    "ja": "私",
+    "ms": "saya"
+   }
+  },
+  {
+   "prompt": "I didn't see ___ in the room.",
+   "answer": "anyone",
+   "cue": {
+    "en": "a person",
+    "ja": "人",
+    "ms": "orang"
+   }
+  },
+  {
+   "prompt": "___ came to the party. I ate all the food.",
+   "answer": "Nobody"
+  },
+  {
+   "prompt": "I asked the guard ___ help me.",
+   "answer": "to"
+  }
+ ]
+}

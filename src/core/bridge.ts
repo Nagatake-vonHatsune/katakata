@@ -19,6 +19,24 @@ export function firstStepsUrl(chapter: number, c: Course = 'en'): string | null 
   const id = c === 'en' ? FIRST_STEPS[chapter] : c === 'ja' ? FIRST_STEPS_JA[chapter] : undefined;
   return id ? `${HANASHISHOU_URL}#/primer/${id}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
+/** The Hanashishou scene on the same subject for chapters 10 to 18 of the English course (elementary): each has replies at its easiest level
+ *  (band 1), which these chapters prepare for. tests/unit/course.test.ts checks them against content/concepts/hanashishou-index.json. */
+export const SCENES: Record<number, string> = {
+  10: 'home-condo/new_neighbour',
+  11: 'office/report_deadline',
+  12: 'home-condo/ceiling_leak',
+  13: 'health/clinic_visit',
+  14: 'social/weekend_plans',
+  15: 'daily-life/lost_wallet',
+  16: 'daily-life/missed_bus',
+  17: 'social/wedding_invite',
+  18: 'social/monday_catchup',
+};
+/** The link to it, with the way back to the chapter, or null. */
+export function sceneUrl(chapter: number, c: Course = 'en'): string | null {
+  const at = c === 'en' ? SCENES[chapter] : undefined;
+  return at ? `${HANASHISHOU_URL}#/play/${at}?target=en&from=katakata&back=${encodeURIComponent(`#/en/sedia/${chapter}`)}` : null;
+}
 export const WORD_LIBRARY_KIND = 'katakata-word-library';
 
 const inHanashishou = new Set(Object.keys((hanashishou as { words: Record<string, unknown> }).words).map((w) => w.toLowerCase()));

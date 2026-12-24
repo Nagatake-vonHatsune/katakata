@@ -1,0 +1,343 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 14,
+  "title": {
+    "text": "Plans for Sunday",
+    "meaning": {
+      "ja": "日曜日の予定",
+      "ms": "Rancangan hari Ahad"
+    }
+  },
+  "setting": {
+    "en": "Mr Rahman writes to his badminton friends.",
+    "ja": "ラーマンさんがバドミントンの仲間に書いています。",
+    "ms": "Encik Rahman menulis kepada kawan-kawan badmintonnya."
+  },
+  "patterns": [
+    "en-c14-f01",
+    "en-c14-f02",
+    "en-c14-f04",
+    "en-c14-f05",
+    "en-c14-f06"
+  ],
+  "pools": {
+    "time": [
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8時",
+          "ms": "pukul lapan"
+        }
+      },
+      {
+        "text": "nine",
+        "meaning": {
+          "ja": "9時",
+          "ms": "pukul sembilan"
+        }
+      },
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10時",
+          "ms": "pukul sepuluh"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "at the park",
+        "meaning": {
+          "ja": "公園",
+          "ms": "di taman"
+        }
+      },
+      {
+        "text": "at the beach",
+        "meaning": {
+          "ja": "海辺",
+          "ms": "di pantai"
+        }
+      },
+      {
+        "text": "near the swimming pool",
+        "meaning": {
+          "ja": "プールの近く",
+          "ms": "dekat kolam renang"
+        }
+      }
+    ],
+    "instead": [
+      {
+        "text": "watch a film",
+        "meaning": {
+          "ja": "映画を見ます",
+          "ms": "menonton filem"
+        }
+      },
+      {
+        "text": "have lunch at my condo",
+        "meaning": {
+          "ja": "私のコンドミニアムで昼食をとります",
+          "ms": "makan tengah hari di kondo saya"
+        }
+      },
+      {
+        "text": "play in the school",
+        "meaning": {
+          "ja": "学校でバドミントンをします",
+          "ms": "main di sekolah"
+        }
+      }
+    ],
+    "late": [
+      {
+        "text": "Siti",
+        "meaning": {
+          "ja": "シティさん",
+          "ms": "Siti"
+        }
+      },
+      {
+        "text": "Kumar",
+        "meaning": {
+          "ja": "クマールさん",
+          "ms": "Kumar"
+        }
+      },
+      {
+        "text": "Hafiz",
+        "meaning": {
+          "ja": "ハフィズさん",
+          "ms": "Hafiz"
+        }
+      }
+    ],
+    "bring": [
+      {
+        "text": "some fruit",
+        "meaning": {
+          "ja": "果物",
+          "ms": "buah-buahan"
+        }
+      },
+      {
+        "text": "a lot of water",
+        "meaning": {
+          "ja": "たくさんの水",
+          "ms": "banyak air"
+        }
+      },
+      {
+        "text": "some bread and eggs",
+        "meaning": {
+          "ja": "パンと卵",
+          "ms": "roti dan telur"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Hi, everyone! Let's meet {place} at {time} on Sunday for a picnic and some badminton.",
+      "meaning": {
+        "ja": "皆さん、こんにちは！日曜日の{time}に{place}に集まって、ピクニックとバドミントンをしましょう。",
+        "ms": "Hai, semua! Jom jumpa {place} pada {time} hari Ahad untuk berkelah dan main badminton."
+      }
+    },
+    {
+      "text": "If it rains, we'll {instead} instead. I'll decide as soon as I see the forecast on Saturday night.",
+      "meaning": {
+        "ja": "雨が降ったら、代わりに{instead}。土曜日の夜に天気予報を見たらすぐ決めます。",
+        "ms": "Kalau hujan, kita akan {instead}. Saya akan buat keputusan sebaik sahaja melihat ramalan cuaca pada malam Sabtu."
+      }
+    },
+    {
+      "text": "{late} might be late because of work, so we'll start without {late}.",
+      "meaning": {
+        "ja": "{late}は仕事で遅れるかもしれないので、{late}を待たずに始めます。",
+        "ms": "{late} mungkin lewat kerana kerja, jadi kita mula tanpa {late}."
+      }
+    },
+    {
+      "text": "Could someone bring {bring}? I'll cook the chicken.",
+      "meaning": {
+        "ja": "だれか{bring}を持ってきてくれますか。チキンは私が作ります。",
+        "ms": "Boleh sesiapa bawa {bring}? Saya akan masak ayam."
+      }
+    },
+    {
+      "text": "Please come by train if you can. There will probably be a lot of traffic.",
+      "meaning": {
+        "ja": "できれば電車で来てください。たぶん道が混みます。",
+        "ms": "Kalau boleh, datanglah naik tren. Kemungkinan besar jalan sesak."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where are they going to meet?",
+          "ja": "どこに集まりますか。",
+          "ms": "Di manakah mereka akan berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time will they meet?",
+          "ja": "何時に集まりますか。",
+          "ms": "Pukul berapakah mereka akan berjumpa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "instead",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will they do if it rains?",
+          "ja": "雨が降ったら何をしますか。",
+          "ms": "Apakah yang mereka akan buat kalau hujan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "late",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who might be late?",
+          "ja": "遅れるかもしれないのはだれですか。",
+          "ms": "Siapakah yang mungkin lewat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bring",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he want someone to bring?",
+          "ja": "だれかに持ってきてほしいものは何ですか。",
+          "ms": "Apakah yang dia mahu seseorang bawa?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "instead",
+      "q": {
+        "text": "If the weather is good, they'll {instead}.",
+        "meaning": {
+          "en": "Sun on Sunday: they {instead}.",
+          "ja": "天気がよければ{instead}。",
+          "ms": "Kalau cuaca baik, mereka akan {instead}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "late",
+      "q": {
+        "text": "They'll wait for {late} before they start.",
+        "meaning": {
+          "en": "Nobody plays until {late} is there.",
+          "ja": "{late}を待ってから始めます。",
+          "ms": "Mereka akan menunggu {late} sebelum bermula."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will he decide about the plan?",
+          "ja": "いつ予定を決めますか。",
+          "ms": "Bilakah dia akan membuat keputusan?"
+        }
+      },
+      "options": [
+        {
+          "text": "On Sunday, when he wakes up.",
+          "meaning": {
+            "en": "He looks out of the window.",
+            "ja": "日曜日、目が覚めた時。",
+            "ms": "Pada hari Ahad, apabila dia bangun."
+          }
+        },
+        {
+          "text": "On Saturday night, after the weather news.",
+          "meaning": {
+            "en": "He looks at the forecast.",
+            "ja": "土曜日の夜、天気予報の後。",
+            "ms": "Pada malam Sabtu, selepas berita cuaca."
+          }
+        },
+        {
+          "text": "When everyone arrives.",
+          "meaning": {
+            "en": "They decide together.",
+            "ja": "全員が来た時。",
+            "ms": "Apabila semua orang sampai."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does he want them to take the train?",
+          "ja": "なぜ電車で来てほしいのですか。",
+          "ms": "Mengapakah dia mahu mereka naik tren?"
+        }
+      },
+      "options": [
+        {
+          "text": "The roads will be very busy.",
+          "meaning": {
+            "en": "Too many cars.",
+            "ja": "道がとても混むから。",
+            "ms": "Jalan akan sangat sesak."
+          }
+        },
+        {
+          "text": "There is no car park there.",
+          "meaning": {
+            "en": "You can't stop your car.",
+            "ja": "駐車場がないから。",
+            "ms": "Tiada tempat letak kereta."
+          }
+        },
+        {
+          "text": "The train is free on Sunday.",
+          "meaning": {
+            "en": "You don't pay.",
+            "ja": "日曜日は電車が無料だから。",
+            "ms": "Tren percuma pada hari Ahad."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

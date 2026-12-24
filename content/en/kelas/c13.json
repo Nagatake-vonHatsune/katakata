@@ -1,0 +1,1338 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c13",
+  "chapter": 13,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "At the clinic",
+    "ja": "クリニックで",
+    "ms": "Di klinik"
+  },
+  "can": {
+    "en": "Say how you feel and how long, make an appointment, and understand what you should, must and don't have to do.",
+    "ja": "具合とその期間を伝え、予約をし、「したほうがいい・しなければならない・しなくてもいい」を理解することができます。",
+    "ms": "Menyatakan keadaan anda dan berapa lama, membuat janji temu, serta memahami apa yang patut, mesti dan tidak perlu dibuat."
+  },
+  "cards": [
+    {
+      "id": "en-c13-001",
+      "text": "hurt",
+      "pos": "verb",
+      "meaning": {
+        "en": "“My foot hurts”: there is a bad feeling in it.",
+        "ja": "痛む・痛い",
+        "ms": "sakit (rasa)"
+      },
+      "note": {
+        "en": "One thing hurts: “My head hurts.” Two hurt: “My eyes hurt.”",
+        "ja": "一つなら hurts（My head hurts.）、二つなら hurt（My eyes hurt.）です。",
+        "ms": "Satu: “My head hurts.” Dua: “My eyes hurt.”"
+      }
+    },
+    {
+      "id": "en-c13-002",
+      "text": "head",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of you above your neck.",
+        "ja": "頭",
+        "ms": "kepala"
+      },
+      "near": [
+        "headache"
+      ]
+    },
+    {
+      "id": "en-c13-003",
+      "text": "stomach",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your food goes here.",
+        "ja": "おなか・胃",
+        "ms": "perut"
+      },
+      "near": [
+        "stomach ache"
+      ]
+    },
+    {
+      "id": "en-c13-004",
+      "text": "back",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of your body behind you.",
+        "ja": "背中・腰",
+        "ms": "belakang (badan)"
+      }
+    },
+    {
+      "id": "en-c13-005",
+      "text": "eye",
+      "pos": "noun",
+      "meaning": {
+        "en": "You see with it.",
+        "ja": "目",
+        "ms": "mata"
+      }
+    },
+    {
+      "id": "en-c13-006",
+      "text": "ear",
+      "pos": "noun",
+      "meaning": {
+        "en": "You hear with it.",
+        "ja": "耳",
+        "ms": "telinga"
+      }
+    },
+    {
+      "id": "en-c13-007",
+      "text": "tooth",
+      "pos": "noun",
+      "meaning": {
+        "en": "A white thing in your mouth. One tooth, two teeth.",
+        "ja": "歯",
+        "ms": "gigi"
+      }
+    },
+    {
+      "id": "en-c13-008",
+      "text": "arm",
+      "pos": "noun",
+      "meaning": {
+        "en": "It is between your body and your hand.",
+        "ja": "腕",
+        "ms": "lengan"
+      },
+      "near": [
+        "hand"
+      ]
+    },
+    {
+      "id": "en-c13-009",
+      "text": "hand",
+      "pos": "noun",
+      "meaning": {
+        "en": "You write and hold things with it.",
+        "ja": "手",
+        "ms": "tangan"
+      },
+      "near": [
+        "arm"
+      ]
+    },
+    {
+      "id": "en-c13-010",
+      "text": "leg",
+      "pos": "noun",
+      "meaning": {
+        "en": "You walk with two of these.",
+        "ja": "脚",
+        "ms": "kaki"
+      },
+      "near": [
+        "foot"
+      ]
+    },
+    {
+      "id": "en-c13-011",
+      "text": "foot",
+      "pos": "noun",
+      "meaning": {
+        "en": "It goes in a shoe. One foot, two feet.",
+        "ja": "足",
+        "ms": "kaki (tapak)"
+      },
+      "note": {
+        "en": "In Japanese and Malay, one word (足, kaki) covers both “leg” and “foot”.",
+        "ja": "日本語の「あし」は leg（脚）と foot（足首から下）の両方に当たります。",
+        "ms": "“Kaki” dalam bahasa Melayu bermaksud “leg” dan juga “foot”."
+      },
+      "near": [
+        "leg"
+      ]
+    },
+    {
+      "id": "en-c13-012",
+      "text": "headache",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your head hurts.",
+        "ja": "頭痛",
+        "ms": "sakit kepala"
+      },
+      "note": {
+        "en": "“I have a headache” = “My head hurts.”",
+        "ja": "I have a headache. と My head hurts. は同じ意味です。",
+        "ms": "“I have a headache” = “My head hurts.”"
+      },
+      "near": [
+        "head"
+      ]
+    },
+    {
+      "id": "en-c13-013",
+      "text": "stomach ache",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your stomach hurts.",
+        "ja": "腹痛",
+        "ms": "sakit perut"
+      },
+      "near": [
+        "stomach"
+      ]
+    },
+    {
+      "id": "en-c13-014",
+      "text": "fever",
+      "pos": "noun",
+      "meaning": {
+        "en": "A body temperature that is higher than normal.",
+        "ja": "平熱より高い体温。熱。",
+        "ms": "demam"
+      },
+      "near": [
+        "cold",
+        "cough",
+        "sore throat"
+      ]
+    },
+    {
+      "id": "en-c13-015",
+      "text": "cough",
+      "pos": "noun",
+      "meaning": {
+        "en": "A noisy push of air from your throat, often when you're sick.",
+        "ja": "咳",
+        "ms": "batuk"
+      },
+      "near": [
+        "cold",
+        "fever",
+        "sore throat"
+      ]
+    },
+    {
+      "id": "en-c13-016",
+      "text": "cold",
+      "pos": "noun",
+      "meaning": {
+        "en": "You have it when your nose runs.",
+        "ja": "風邪",
+        "ms": "selesema"
+      },
+      "note": {
+        "en": "“I have a cold” = I'm sick. “I'm cold” = I need a jacket.",
+        "ja": "I have a cold. は「風邪をひいた」、I'm cold. は「寒い」です。",
+        "ms": "“I have a cold” = selesema. “I'm cold” = saya kesejukan."
+      },
+      "near": [
+        "cough",
+        "fever",
+        "sore throat"
+      ]
+    },
+    {
+      "id": "en-c13-017",
+      "text": "sore throat",
+      "pos": "noun",
+      "meaning": {
+        "en": "Pain in your throat, especially when you swallow.",
+        "ja": "のどの痛み",
+        "ms": "sakit tekak"
+      },
+      "near": [
+        "cold",
+        "cough",
+        "fever"
+      ]
+    },
+    {
+      "id": "en-c13-018",
+      "text": "temperature",
+      "pos": "noun",
+      "meaning": {
+        "en": "How hot your body or the weather is: 37 degrees.",
+        "ja": "体温・温度",
+        "ms": "suhu"
+      }
+    },
+    {
+      "id": "en-c13-019",
+      "text": "feel",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be well, sick, happy or sad inside.",
+        "ja": "（体や気持ちが）〜と感じる",
+        "ms": "berasa"
+      },
+      "note": {
+        "en": "“I feel sick”, not “I feel myself sick”.",
+        "ja": "I feel sick. と言います。myself は付けません。",
+        "ms": "“I feel sick”, tanpa “myself”."
+      }
+    },
+    {
+      "id": "en-c13-020",
+      "text": "what's the matter",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You ask a person who looks sick or sad.",
+        "ja": "どうしましたか",
+        "ms": "Kenapa? Apa yang tak kena?"
+      }
+    },
+    {
+      "id": "en-c13-021",
+      "text": "how often",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about times: every day? once a week?",
+        "ja": "どのくらいの頻度で",
+        "ms": "berapa kerap"
+      }
+    },
+    {
+      "id": "en-c13-022",
+      "text": "should",
+      "pos": "verb",
+      "meaning": {
+        "en": "It is a good idea: You should rest.",
+        "ja": "〜したほうがいい",
+        "ms": "patut, sebaiknya"
+      },
+      "forms": [
+        "shouldn't"
+      ],
+      "near": [
+        "must",
+        "have to"
+      ]
+    },
+    {
+      "id": "en-c13-023",
+      "text": "must",
+      "pos": "verb",
+      "meaning": {
+        "en": "You need to; there is no other way.",
+        "ja": "〜しなければならない",
+        "ms": "mesti"
+      },
+      "forms": [
+        "mustn't"
+      ],
+      "note": {
+        "en": "“Mustn't” = don't do it! “Don't have to” = you can, but you don't need to.",
+        "ja": "mustn't は「してはいけない」、don't have to は「しなくてもよい」です。",
+        "ms": "“Mustn't” = jangan buat! “Don't have to” = tidak perlu."
+      },
+      "near": [
+        "have to",
+        "should"
+      ]
+    },
+    {
+      "id": "en-c13-024",
+      "text": "have to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You need to do it: I have to go.",
+        "ja": "〜しなければならない",
+        "ms": "perlu, terpaksa"
+      },
+      "note": {
+        "en": "He, she, it: “has to”. Question: “Do I have to …?”",
+        "ja": "he / she / it は has to、質問は Do I have to …? です。",
+        "ms": "He, she, it: “has to”. Soalan: “Do I have to …?”"
+      },
+      "near": [
+        "must",
+        "should"
+      ]
+    },
+    {
+      "id": "en-c13-025",
+      "text": "rest",
+      "pos": "verb",
+      "meaning": {
+        "en": "To relax or sleep so your body can recover.",
+        "ja": "休む",
+        "ms": "berehat"
+      },
+      "near": [
+        "lie down"
+      ]
+    },
+    {
+      "id": "en-c13-026",
+      "text": "lie down",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put your body on a bed.",
+        "ja": "横になる",
+        "ms": "berbaring"
+      },
+      "near": [
+        "rest"
+      ]
+    },
+    {
+      "id": "en-c13-027",
+      "text": "exercise",
+      "pos": "noun",
+      "meaning": {
+        "en": "You run, swim or walk fast to be strong.",
+        "ja": "運動",
+        "ms": "senaman"
+      }
+    },
+    {
+      "id": "en-c13-028",
+      "text": "smoke",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have a cigarette.",
+        "ja": "たばこを吸う",
+        "ms": "merokok"
+      }
+    },
+    {
+      "id": "en-c13-029",
+      "text": "wash",
+      "pos": "verb",
+      "meaning": {
+        "en": "To clean with water: wash your hands.",
+        "ja": "洗う",
+        "ms": "membasuh"
+      }
+    },
+    {
+      "id": "en-c13-030",
+      "text": "appointment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A time you arrange to see someone, such as a doctor or dentist.",
+        "ja": "予約、約束",
+        "ms": "janji temu"
+      },
+      "near": [
+        "make an appointment"
+      ]
+    },
+    {
+      "id": "en-c13-031",
+      "text": "make an appointment",
+      "pos": "phrase",
+      "meaning": {
+        "en": "To ask for a day and time to see someone.",
+        "ja": "予約を取る",
+        "ms": "membuat janji temu"
+      },
+      "near": [
+        "appointment"
+      ]
+    },
+    {
+      "id": "en-c13-032",
+      "text": "receptionist",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person at the front desk who greets people and registers them.",
+        "ja": "受付係",
+        "ms": "penyambut tetamu"
+      }
+    },
+    {
+      "id": "en-c13-033",
+      "text": "register",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put a name or car on an official list.",
+        "ja": "登録する。",
+        "ms": "mendaftar"
+      }
+    },
+    {
+      "id": "en-c13-034",
+      "text": "dentist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A doctor for your teeth.",
+        "ja": "歯医者",
+        "ms": "doktor gigi"
+      }
+    },
+    {
+      "id": "en-c13-035",
+      "text": "pharmacist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who gives you medicine and tells you how to take it.",
+        "ja": "薬剤師",
+        "ms": "ahli farmasi"
+      }
+    },
+    {
+      "id": "en-c13-036",
+      "text": "tablet",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small, hard piece of medicine that you swallow.",
+        "ja": "飲み込む小さく固い薬。錠剤。",
+        "ms": "tablet, biji ubat"
+      },
+      "near": [
+        "times a day"
+      ]
+    },
+    {
+      "id": "en-c13-037",
+      "text": "times a day",
+      "pos": "phrase",
+      "meaning": {
+        "en": "How often in one day: three times a day.",
+        "ja": "1日に〜回",
+        "ms": "kali sehari"
+      },
+      "near": [
+        "tablet"
+      ]
+    },
+    {
+      "id": "en-c13-038",
+      "text": "meal",
+      "pos": "noun",
+      "meaning": {
+        "en": "Breakfast, lunch or dinner.",
+        "ja": "食事",
+        "ms": "waktu makan, hidangan"
+      }
+    },
+    {
+      "id": "en-c13-039",
+      "text": "at least",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not less than this: at least two days.",
+        "ja": "少なくとも",
+        "ms": "sekurang-kurangnya"
+      }
+    },
+    {
+      "id": "en-c13-040",
+      "text": "a few",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Three or four; not many.",
+        "ja": "少しの・いくつかの",
+        "ms": "beberapa"
+      }
+    },
+    {
+      "id": "en-c13-041",
+      "text": "allergic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Having a bad body reaction to something (allergic to peanuts).",
+        "ja": "アレルギーがある",
+        "ms": "alergik, alahan"
+      },
+      "note": {
+        "en": "“I'm allergic to eggs”: use “to”.",
+        "ja": "前置詞は to です。I'm allergic to eggs.",
+        "ms": "Gunakan “to”: “I'm allergic to eggs”."
+      }
+    },
+    {
+      "id": "en-c13-042",
+      "text": "insurance",
+      "pos": "noun",
+      "meaning": {
+        "en": "You pay every month, and it helps to pay the hospital.",
+        "ja": "保険",
+        "ms": "insurans"
+      }
+    },
+    {
+      "id": "en-c13-043",
+      "text": "medical certificate",
+      "pos": "noun",
+      "meaning": {
+        "en": "A doctor's note saying you are too sick to work (called an \"MC\" in Malaysia).",
+        "ja": "病気で働けないことを示す医師の書類（マレーシアでは \"MC\" と呼ばれる）。診断書。",
+        "ms": "sijil cuti sakit (MC)"
+      },
+      "note": {
+        "en": "In Malaysia, people say “MC”.",
+        "ja": "マレーシアでは MC と言います。",
+        "ms": "Di Malaysia, orang menyebut “MC”."
+      }
+    },
+    {
+      "id": "en-c13-044",
+      "text": "blood test",
+      "pos": "noun",
+      "meaning": {
+        "en": "They take a little blood and look at it.",
+        "ja": "血液検査",
+        "ms": "ujian darah"
+      }
+    },
+    {
+      "id": "en-c13-045",
+      "text": "advice",
+      "pos": "noun",
+      "meaning": {
+        "en": "Good words about what you should do.",
+        "ja": "助言・アドバイス",
+        "ms": "nasihat"
+      },
+      "note": {
+        "en": "No plural: “some advice”, not “advices”.",
+        "ja": "複数形はありません。some advice と言います。",
+        "ms": "Tiada bentuk jamak: “some advice”."
+      }
+    },
+    {
+      "id": "en-c13-046",
+      "text": "healthy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not sick; good for your body.",
+        "ja": "健康な・体に良い",
+        "ms": "sihat"
+      }
+    },
+    {
+      "id": "en-c13-047",
+      "text": "serious",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very bad; not a small problem.",
+        "ja": "深刻な・重い",
+        "ms": "serius"
+      }
+    },
+    {
+      "id": "en-c13-048",
+      "text": "worried",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You think that something bad will happen.",
+        "ja": "心配な",
+        "ms": "bimbang"
+      }
+    },
+    {
+      "id": "en-c13-049",
+      "text": "careful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You look and think, so nothing bad happens.",
+        "ja": "気をつける・慎重な",
+        "ms": "berhati-hati"
+      }
+    },
+    {
+      "id": "en-c13-050",
+      "text": "strange",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not usual.",
+        "ja": "変な・おかしい",
+        "ms": "pelik"
+      }
+    },
+    {
+      "id": "en-c13-051",
+      "text": "don't worry",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Kind words to a worried person: it will be OK.",
+        "ja": "心配しないで",
+        "ms": "jangan bimbang"
+      }
+    },
+    {
+      "id": "en-c13-052",
+      "text": "Dr",
+      "pos": "title",
+      "meaning": {
+        "en": "“Doctor” before a name: Dr Lim.",
+        "ja": "〜先生（医者）",
+        "ms": "Dr. (doktor)"
+      }
+    },
+    {
+      "id": "en-c13-053",
+      "text": "get better",
+      "pos": "verb",
+      "meaning": {
+        "en": "To feel less sick every day.",
+        "ja": "よくなる・回復する",
+        "ms": "bertambah baik, sembuh"
+      },
+      "near": [
+        "get well soon"
+      ]
+    },
+    {
+      "id": "en-c13-054",
+      "text": "get well soon",
+      "pos": "phrase",
+      "meaning": {
+        "en": "What you say to wish a sick person a quick recovery.",
+        "ja": "お大事に、早く良くなりますように",
+        "ms": "semoga cepat sembuh"
+      },
+      "near": [
+        "get better"
+      ]
+    },
+    {
+      "id": "en-c13-055",
+      "text": "emergency",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something very bad happens, and you need help now.",
+        "ja": "緊急事態",
+        "ms": "kecemasan"
+      }
+    },
+    {
+      "id": "en-c13-056",
+      "text": "ambulance",
+      "pos": "noun",
+      "meaning": {
+        "en": "A fast car that takes sick people to hospital.",
+        "ja": "救急車",
+        "ms": "ambulans"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c13-f01",
+      "pattern": "My ___ hurts. / I have a ___.",
+      "sentences": [
+        {
+          "text": "My back hurts when I sit for a long time.",
+          "meaning": {
+            "en": "You work at a desk all day. You tell the doctor where the problem is.",
+            "ja": "長い時間座ると背中が痛いです。",
+            "ms": "Belakang saya sakit apabila duduk lama."
+          }
+        },
+        {
+          "text": "I have a fever and a sore throat.",
+          "meaning": {
+            "en": "You feel hot, and you can't eat. You call your boss.",
+            "ja": "熱があって、のどが痛いです。",
+            "ms": "Saya demam dan sakit tekak."
+          }
+        },
+        {
+          "text": "My son has a stomach ache.",
+          "meaning": {
+            "en": "He ate five pieces of cake. You call the school.",
+            "ja": "息子はおなかが痛いです。",
+            "ms": "Anak lelaki saya sakit perut."
+          }
+        },
+        {
+          "text": "Do your eyes hurt?",
+          "meaning": {
+            "en": "A colleague looked at a computer for ten hours. You are worried.",
+            "ja": "目が痛いですか。",
+            "ms": "Adakah mata anda sakit?"
+          }
+        },
+        {
+          "text": "She has a bad cold, so she isn't coming today.",
+          "meaning": {
+            "en": "A colleague called you at eight. You tell the team.",
+            "ja": "彼女はひどい風邪なので、今日は来ません。",
+            "ms": "Dia selesema teruk, jadi dia tidak datang hari ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f02",
+      "pattern": "I feel ___. / I've had ___ for / since ___.",
+      "sentences": [
+        {
+          "text": "I've had this cough for two weeks.",
+          "meaning": {
+            "en": "The doctor asks how long. It started 14 days ago.",
+            "ja": "この咳は2週間続いています。",
+            "ms": "Saya sudah dua minggu batuk."
+          }
+        },
+        {
+          "text": "I don't feel very well today.",
+          "meaning": {
+            "en": "You are at work, but you want to go home and lie down.",
+            "ja": "今日はあまり気分がよくありません。",
+            "ms": "Saya rasa kurang sihat hari ini."
+          }
+        },
+        {
+          "text": "How long have you had a headache?",
+          "meaning": {
+            "en": "You are the doctor. A woman holds her head.",
+            "ja": "頭痛はどのくらい続いていますか。",
+            "ms": "Sudah berapa lama anda sakit kepala?"
+          }
+        },
+        {
+          "text": "He's felt tired since Monday.",
+          "meaning": {
+            "en": "You are worried about your husband. It is Friday now.",
+            "ja": "彼は月曜日から疲れを感じています。",
+            "ms": "Dia berasa letih sejak hari Isnin."
+          }
+        },
+        {
+          "text": "I feel much better now, thank you.",
+          "meaning": {
+            "en": "You were sick last week. A friend asks about you.",
+            "ja": "もうずっとよくなりました。ありがとう。",
+            "ms": "Saya rasa jauh lebih sihat sekarang, terima kasih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f03",
+      "pattern": "You should / shouldn't ___.",
+      "sentences": [
+        {
+          "text": "You should drink more water.",
+          "meaning": {
+            "en": "It is very hot, and your friend has a headache.",
+            "ja": "もっと水を飲んだほうがいいですよ。",
+            "ms": "Anda patut minum lebih banyak air."
+          }
+        },
+        {
+          "text": "You shouldn't work so late every night.",
+          "meaning": {
+            "en": "Your colleague is tired. He sends emails at midnight.",
+            "ja": "毎晩そんなに遅くまで働かないほうがいいですよ。",
+            "ms": "Anda tidak patut bekerja sampai lewat setiap malam."
+          }
+        },
+        {
+          "text": "Should I see a doctor?",
+          "meaning": {
+            "en": "You have had a cough for a long time. You ask a pharmacist.",
+            "ja": "医者に行ったほうがいいですか。",
+            "ms": "Patutkah saya berjumpa doktor?"
+          }
+        },
+        {
+          "text": "He should make an appointment with the dentist.",
+          "meaning": {
+            "en": "Your friend's tooth hurts. His wife asks for your advice.",
+            "ja": "彼は歯医者の予約を取ったほうがいいです。",
+            "ms": "Dia patut membuat janji temu dengan doktor gigi."
+          }
+        },
+        {
+          "text": "I think you should rest for a few days.",
+          "meaning": {
+            "en": "You are the doctor. It is not serious, but this man needs sleep.",
+            "ja": "数日休んだほうがいいと思います。",
+            "ms": "Saya rasa anda patut berehat beberapa hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f04",
+      "pattern": "You have to ___. / You don't have to ___.",
+      "sentences": [
+        {
+          "text": "You have to take this after meals.",
+          "meaning": {
+            "en": "The pharmacist gives you a box and tells you when.",
+            "ja": "これは食後に飲んでください。",
+            "ms": "Anda perlu makan ubat ini selepas makan."
+          }
+        },
+        {
+          "text": "Do I have to come back next week?",
+          "meaning": {
+            "en": "You feel better now. You ask at the end of your appointment.",
+            "ja": "来週また来なければなりませんか。",
+            "ms": "Perlukah saya datang semula minggu depan?"
+          }
+        },
+        {
+          "text": "You don't have to pay today. The company pays.",
+          "meaning": {
+            "en": "You take out your card, but the receptionist smiles.",
+            "ja": "今日払う必要はありません。会社が払います。",
+            "ms": "Anda tidak perlu bayar hari ini. Syarikat yang bayar."
+          }
+        },
+        {
+          "text": "She has to wear glasses for reading.",
+          "meaning": {
+            "en": "Your mother can't read a menu without something on her face.",
+            "ja": "彼女は読む時に眼鏡をかけなければなりません。",
+            "ms": "Dia perlu memakai cermin mata untuk membaca."
+          }
+        },
+        {
+          "text": "We had to wait for two hours at the hospital.",
+          "meaning": {
+            "en": "You tell a friend about a long evening with your son.",
+            "ja": "病院で2時間待たなければなりませんでした。",
+            "ms": "Kami terpaksa menunggu dua jam di hospital."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f05",
+      "pattern": "You must ___. / You mustn't ___.",
+      "sentences": [
+        {
+          "text": "You must finish all the tablets.",
+          "meaning": {
+            "en": "You feel OK after two days, but there is still medicine in the box.",
+            "ja": "錠剤は全部飲み切ってください。",
+            "ms": "Anda mesti habiskan semua tablet ini."
+          }
+        },
+        {
+          "text": "You mustn't eat before the blood test.",
+          "meaning": {
+            "en": "The test is at 8 a.m. The clinic tells you: only water.",
+            "ja": "血液検査の前に食べてはいけません。",
+            "ms": "Anda tidak boleh makan sebelum ujian darah."
+          }
+        },
+        {
+          "text": "You mustn't smoke in the hospital.",
+          "meaning": {
+            "en": "A man outside a door has a cigarette in his hand.",
+            "ja": "病院でたばこを吸ってはいけません。",
+            "ms": "Anda tidak boleh merokok di hospital."
+          }
+        },
+        {
+          "text": "You must tell the doctor about all your medicine.",
+          "meaning": {
+            "en": "A nurse sees two boxes in your bag. This is very important before a new tablet.",
+            "ja": "飲んでいる薬は全部、医者に伝えなければなりません。",
+            "ms": "Anda mesti beritahu doktor tentang semua ubat anda."
+          }
+        },
+        {
+          "text": "Everyone must register at the guardhouse.",
+          "meaning": {
+            "en": "You come to see a friend at a condo. You read the big letters by the exit.",
+            "ja": "全員、守衛所で登録しなければなりません。",
+            "ms": "Semua orang mesti mendaftar di pondok pengawal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f06",
+      "pattern": "I'd like to make an appointment ___.",
+      "sentences": [
+        {
+          "text": "I'd like to make an appointment for tomorrow.",
+          "meaning": {
+            "en": "You call the dentist. Your tooth hurts more every day.",
+            "ja": "明日の予約を取りたいのですが。",
+            "ms": "Saya ingin membuat janji temu untuk esok."
+          }
+        },
+        {
+          "text": "I have an appointment with Dr Lim at ten.",
+          "meaning": {
+            "en": "You arrive at the clinic and talk to the receptionist.",
+            "ja": "10時にリム先生の予約があります。",
+            "ms": "Saya ada janji temu dengan Dr Lim pada pukul sepuluh."
+          }
+        },
+        {
+          "text": "Could I have a medical certificate, please?",
+          "meaning": {
+            "en": "You can't work today. Your office needs a paper from the doctor.",
+            "ja": "診断書をいただけますか。",
+            "ms": "Boleh saya dapatkan sijil cuti sakit?"
+          }
+        },
+        {
+          "text": "I'm allergic to eggs. Is this medicine OK for me?",
+          "meaning": {
+            "en": "You are careful. You ask before you take it.",
+            "ja": "卵アレルギーです。この薬は大丈夫ですか。",
+            "ms": "Saya alah kepada telur. Adakah ubat ini sesuai untuk saya?"
+          }
+        },
+        {
+          "text": "Take one tablet three times a day.",
+          "meaning": {
+            "en": "You are the pharmacist. You put a small box in a bag.",
+            "ja": "1日3回、1錠ずつ飲んでください。",
+            "ms": "Makan satu tablet tiga kali sehari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c13-f07",
+      "pattern": "I hope you ___ soon.",
+      "sentences": [
+        {
+          "text": "Get well soon! We need you in the team.",
+          "meaning": {
+            "en": "You write to a sick colleague. She has a match on Sunday.",
+            "ja": "早くよくなってね！チームにはあなたが必要です。",
+            "ms": "Semoga cepat sembuh! Pasukan kita memerlukan awak."
+          }
+        },
+        {
+          "text": "Don't worry. It isn't serious.",
+          "meaning": {
+            "en": "Your friend looks at a small red place on her arm.",
+            "ja": "心配しないで。大したことはありません。",
+            "ms": "Jangan bimbang. Tidak serius."
+          }
+        },
+        {
+          "text": "Are you getting better?",
+          "meaning": {
+            "en": "Your neighbour was sick last week. You meet him in the lift.",
+            "ja": "よくなっていますか。",
+            "ms": "Adakah anda semakin sihat?"
+          }
+        },
+        {
+          "text": "Be careful! The floor is wet.",
+          "meaning": {
+            "en": "A child runs to the swimming pool.",
+            "ja": "気をつけて！床が濡れていますよ。",
+            "ms": "Hati-hati! Lantai basah."
+          }
+        },
+        {
+          "text": "Call an ambulance! It's an emergency.",
+          "meaning": {
+            "en": "A man lies on the street and can't speak.",
+            "ja": "救急車を呼んで！緊急です。",
+            "ms": "Panggil ambulans! Ini kecemasan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "I don't feel well",
+      "ja": "具合がよくありません",
+      "ms": "Saya rasa kurang sihat"
+    },
+    "lines": [
+      {
+        "id": "en-c13-s01",
+        "speaker": "Dr Lim",
+        "text": "Good morning, Ms Sato. What's the matter?",
+        "meaning": {
+          "ja": "おはようございます、サトウさん。どうしましたか。",
+          "ms": "Selamat pagi, Cik Sato. Kenapa?"
+        }
+      },
+      {
+        "id": "en-c13-s02",
+        "speaker": "Ms Sato",
+        "text": "I don't feel well. I have a fever, and my throat hurts.",
+        "meaning": {
+          "ja": "具合がよくありません。熱があって、のどが痛いです。",
+          "ms": "Saya rasa kurang sihat. Saya demam dan tekak saya sakit."
+        },
+        "wrong": [
+          {
+            "text": "I'm fine, thank you. I have a fever, and my throat hurts.",
+            "why": {
+              "en": "This is a doctor, and you are sick. Say what is wrong.",
+              "ja": "お医者さんの前では I'm fine と言わず、具合を伝えましょう。",
+              "ms": "Di hadapan doktor, nyatakan masalah anda, bukan “I'm fine”."
+            }
+          },
+          {
+            "text": "I don't feel well. I am a fever, and my throat hurts.",
+            "why": {
+              "en": "You “have” a fever. You are not a fever!",
+              "ja": "熱は have を使います。I am a fever では「私は熱です」になります。",
+              "ms": "Demam: “have a fever”. “I am a fever” = saya ialah demam!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s03",
+        "speaker": "Dr Lim",
+        "text": "How long have you had the fever?",
+        "meaning": {
+          "ja": "熱はどのくらい続いていますか。",
+          "ms": "Sudah berapa lama Cik demam?"
+        },
+        "wrong": [
+          {
+            "text": "How long is your fever?",
+            "why": {
+              "en": "It is not about size. He asks about the time: “How long have you had it?”",
+              "ja": "長さではなく期間を聞くので have you had を使います。",
+              "ms": "Bukan ukuran. Tanya tempoh: “How long have you had it?”"
+            }
+          },
+          {
+            "text": "How often do you have a fever?",
+            "why": {
+              "en": "She is sick now. He wants to know when it started.",
+              "ja": "今の熱がいつから続いているかを聞いています。",
+              "ms": "Dia demam sekarang. Doktor mahu tahu sejak bila."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s04",
+        "speaker": "Ms Sato",
+        "text": "Since Tuesday. I've had a cough for a week, too.",
+        "meaning": {
+          "ja": "火曜日からです。咳も1週間続いています。",
+          "ms": "Sejak hari Selasa. Saya juga sudah seminggu batuk."
+        },
+        "wrong": [
+          {
+            "text": "For Tuesday. I've had a cough for a week, too.",
+            "why": {
+              "en": "Tuesday is when it started, so “since”.",
+              "ja": "Tuesday は始まった日なので since です。",
+              "ms": "“Tuesday” ialah hari mula, jadi “since”."
+            }
+          },
+          {
+            "text": "Since Tuesday. I'll have a cough next week, too.",
+            "why": {
+              "en": "She talks about a cough that she already has.",
+              "ja": "もう続いている咳の話です。来週の予定ではありません。",
+              "ms": "Dia bercakap tentang batuk yang sudah ada."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s05",
+        "speaker": "Dr Lim",
+        "text": "I see. Are you allergic to any medicine?",
+        "meaning": {
+          "ja": "そうですか。薬のアレルギーはありますか。",
+          "ms": "Begitu. Ada alahan pada sebarang ubat?"
+        },
+        "wrong": [
+          {
+            "text": "I see. Are you allergic to me?",
+            "why": {
+              "en": "He asks about medicine, because he is going to give her some.",
+              "ja": "これから薬を出すので、薬について聞きます。",
+              "ms": "Dia bertanya tentang ubat kerana dia akan memberikannya."
+            }
+          },
+          {
+            "text": "I see. Do you like medicine?",
+            "why": {
+              "en": "He doesn't ask what she likes. He must know if it is safe for her.",
+              "ja": "好みではなく、飲んで大丈夫かを確かめています。",
+              "ms": "Bukan soal suka. Dia mesti tahu sama ada ubat itu selamat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s06",
+        "speaker": "Ms Sato",
+        "text": "No, I'm not. Is it serious, Doctor?",
+        "meaning": {
+          "ja": "いいえ、ありません。先生、重い病気ですか。",
+          "ms": "Tiada. Adakah serius, Doktor?"
+        },
+        "wrong": [
+          {
+            "text": "No, I don't. Is it serious, Doctor?",
+            "why": {
+              "en": "“Are you …?” takes “No, I'm not”.",
+              "ja": "Are you …? への答えは No, I'm not です。",
+              "ms": "Untuk “Are you …?”, jawab “No, I'm not”."
+            }
+          },
+          {
+            "text": "No, I'm not. Is it delicious, Doctor?",
+            "why": {
+              "en": "She is worried about her body, not about food.",
+              "ja": "体の心配をしています。おいしいかどうかではありません。",
+              "ms": "Dia bimbang tentang badannya, bukan makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s07",
+        "speaker": "Dr Lim",
+        "text": "No, it's only a bad cold. You should rest and drink a lot of water.",
+        "meaning": {
+          "ja": "いいえ、ひどい風邪だけです。休んで、水をたくさん飲んだほうがいいですよ。",
+          "ms": "Tidak, hanya selesema teruk. Cik patut berehat dan minum banyak air."
+        },
+        "wrong": [
+          {
+            "text": "No, it's only a bad cold. You shouldn't rest and drink a lot of water.",
+            "why": {
+              "en": "Rest and water are good for a cold, so “should”.",
+              "ja": "休むことと水分は風邪に良いので should です。",
+              "ms": "Rehat dan air baik untuk selesema, jadi “should”."
+            }
+          },
+          {
+            "text": "Yes, it's very serious. Call an ambulance for a cold.",
+            "why": {
+              "en": "A cold is not an emergency.",
+              "ja": "風邪は緊急事態ではありません。",
+              "ms": "Selesema bukan kecemasan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s08",
+        "speaker": "Ms Sato",
+        "text": "Do I have to stay at home?",
+        "meaning": {
+          "ja": "家にいなければなりませんか。",
+          "ms": "Perlukah saya duduk di rumah?"
+        },
+        "wrong": [
+          {
+            "text": "Do I have stay at home?",
+            "why": {
+              "en": "After “have”, put “to”: “Do I have to stay”.",
+              "ja": "have の後に to が必要です。Do I have to stay です。",
+              "ms": "Selepas “have”, letak “to”: “Do I have to stay”."
+            }
+          },
+          {
+            "text": "Do I have to stay at the airport?",
+            "why": {
+              "en": "A sick person rests at home, not at the airport.",
+              "ja": "具合が悪い時は家で休みます。空港ではありません。",
+              "ms": "Orang sakit berehat di rumah, bukan di lapangan terbang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s09",
+        "speaker": "Dr Lim",
+        "text": "Yes, for at least two days. Take one tablet after every meal.",
+        "meaning": {
+          "ja": "はい、少なくとも2日間は。毎食後に1錠飲んでください。",
+          "ms": "Ya, sekurang-kurangnya dua hari. Makan satu tablet setiap kali selepas makan."
+        },
+        "wrong": [
+          {
+            "text": "No, for at least two days. Take one tablet after every meal.",
+            "why": {
+              "en": "If she stays home for two days, the answer is “Yes”.",
+              "ja": "2日間家にいるなら Yes です。",
+              "ms": "Jika perlu duduk di rumah dua hari, jawabannya “Yes”."
+            }
+          },
+          {
+            "text": "Yes, for at least two days. Eat one table after every meal.",
+            "why": {
+              "en": "A “tablet” is medicine. A “table” is in the kitchen!",
+              "ja": "tablet は錠剤、table はテーブルです！",
+              "ms": "“Tablet” = ubat. “Table” = meja!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c13-s10",
+        "speaker": "Ms Sato",
+        "text": "Thank you, Doctor. Could I have a medical certificate for my office?",
+        "meaning": {
+          "ja": "先生、ありがとうございます。会社に出す診断書をいただけますか。",
+          "ms": "Terima kasih, Doktor. Boleh saya dapatkan sijil cuti sakit untuk pejabat saya?"
+        },
+        "wrong": [
+          {
+            "text": "Thank you, Doctor. Get well soon!",
+            "why": {
+              "en": "You say “Get well soon” to a sick person. The doctor isn't sick.",
+              "ja": "Get well soon! は病気の人に言う言葉です。",
+              "ms": "“Get well soon” untuk orang sakit. Doktor tidak sakit."
+            }
+          },
+          {
+            "text": "Thank you, Doctor. Could I have a birthday cake for my office?",
+            "why": {
+              "en": "Her office needs a paper that says she was sick.",
+              "ja": "会社に必要なのは病気だったことを示す書類です。",
+              "ms": "Pejabatnya memerlukan surat bahawa dia sakit."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c13-001",
+      "en-c13-002",
+      "en-c13-003",
+      "en-c13-004",
+      "en-c13-012",
+      "en-c13-014",
+      "en-c13-015",
+      "en-c13-016",
+      "en-c13-019",
+      "en-c13-020",
+      "en-c13-022",
+      "en-c13-023",
+      "en-c13-024",
+      "en-c13-025",
+      "en-c13-030",
+      "en-c13-032",
+      "en-c13-036",
+      "en-c13-037",
+      "en-c13-041",
+      "en-c13-046",
+      "en-c13-048",
+      "en-c13-051",
+      "en-c13-053",
+      "en-c13-054"
+    ],
+    "patterns": [
+      "en-c13-f01",
+      "en-c13-f02",
+      "en-c13-f03",
+      "en-c13-f04"
+    ]
+  }
+}

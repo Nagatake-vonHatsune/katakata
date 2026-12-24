@@ -1,0 +1,343 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 15,
+  "title": {
+    "text": "Who is who?",
+    "meaning": {
+      "ja": "だれがだれ？",
+      "ms": "Siapa siapa?"
+    }
+  },
+  "setting": {
+    "en": "Yuki sends her mother a photo from the office party.",
+    "ja": "ユキさんがお母さんに、会社のパーティーの写真を送っています。",
+    "ms": "Yuki menghantar gambar majlis pejabat kepada emaknya."
+  },
+  "patterns": [
+    "en-c15-f01",
+    "en-c15-f02",
+    "en-c15-f03",
+    "en-c15-f04",
+    "en-c15-f06"
+  ],
+  "pools": {
+    "boss": [
+      {
+        "text": "grey hair",
+        "meaning": {
+          "ja": "白髪",
+          "ms": "rambut kelabu"
+        }
+      },
+      {
+        "text": "a black beard",
+        "meaning": {
+          "ja": "黒いあごひげ",
+          "ms": "janggut hitam"
+        }
+      },
+      {
+        "text": "round glasses",
+        "meaning": {
+          "ja": "丸いめがね",
+          "ms": "cermin mata bulat"
+        }
+      }
+    ],
+    "colour": [
+      {
+        "text": "yellow",
+        "meaning": {
+          "ja": "黄色",
+          "ms": "kuning"
+        }
+      },
+      {
+        "text": "purple",
+        "meaning": {
+          "ja": "紫",
+          "ms": "ungu"
+        }
+      },
+      {
+        "text": "pink",
+        "meaning": {
+          "ja": "ピンク",
+          "ms": "merah jambu"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "sits next to me",
+        "meaning": {
+          "ja": "私の隣に座っています",
+          "ms": "duduk di sebelah saya"
+        }
+      },
+      {
+        "text": "helps me with my Malay",
+        "meaning": {
+          "ja": "私にマレー語を教えてくれます",
+          "ms": "mengajar saya bahasa Melayu"
+        }
+      },
+      {
+        "text": "makes the best coffee",
+        "meaning": {
+          "ja": "一番おいしいコーヒーを入れます",
+          "ms": "membuat kopi paling sedap"
+        }
+      }
+    ],
+    "baby": [
+      {
+        "text": "Mr Kumar",
+        "meaning": {
+          "ja": "クマールさん",
+          "ms": "Encik Kumar"
+        }
+      },
+      {
+        "text": "Ms Devi",
+        "meaning": {
+          "ja": "デヴィさん",
+          "ms": "Cik Devi"
+        }
+      },
+      {
+        "text": "Ms Nora",
+        "meaning": {
+          "ja": "ノラさん",
+          "ms": "Cik Nora"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "the restaurant",
+        "meaning": {
+          "ja": "レストラン",
+          "ms": "restoran"
+        }
+      },
+      {
+        "text": "the coffee shop",
+        "meaning": {
+          "ja": "喫茶店",
+          "ms": "kedai kopi"
+        }
+      },
+      {
+        "text": "the hotel",
+        "meaning": {
+          "ja": "ホテル",
+          "ms": "hotel"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Hi! This is the photo that you wanted. The tall man with {boss} is my boss, Mr Lim.",
+      "meaning": {
+        "ja": "お母さん、見たがっていた写真です。{boss}の背の高い男性が、上司のリムさんです。",
+        "ms": "Hai, mak! Inilah gambar yang mak mahu. Lelaki tinggi dengan {boss} itu bos saya, Encik Lim."
+      }
+    },
+    {
+      "text": "The woman in the {colour} dress is Farah. She's the colleague who {job}.",
+      "meaning": {
+        "ja": "{colour}のワンピースの女性はファラさんです。{job}。",
+        "ms": "Wanita yang memakai gaun {colour} itu Farah. Dialah rakan sekerja yang {job}."
+      }
+    },
+    {
+      "text": "Everyone asks whose baby that is! He belongs to {baby}. He looks like his father.",
+      "meaning": {
+        "ja": "みんな「だれの赤ちゃん？」と聞きます！{baby}のお子さんです。お父さんに似ています。",
+        "ms": "Semua orang bertanya bayi siapa itu! Dia anak {baby}. Mukanya serupa dengan bapanya."
+      }
+    },
+    {
+      "text": "We took it at {place} where we always have lunch on Fridays.",
+      "meaning": {
+        "ja": "いつも金曜日に昼食をとる{place}で撮りました。",
+        "ms": "Kami mengambilnya di {place} tempat kami selalu makan tengah hari setiap Jumaat."
+      }
+    },
+    {
+      "text": "I'm the one with short hair! It was long last week. Do you like it?",
+      "meaning": {
+        "ja": "髪が短いのが私です！先週は長かったんですよ。どうですか。",
+        "ms": "Yang berambut pendek itu saya! Minggu lepas masih panjang. Mak suka?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "boss",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Yuki's boss look like?",
+          "ja": "ユキさんの上司はどんな見た目ですか。",
+          "ms": "Bagaimanakah rupa bos Yuki?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "colour",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What colour is Farah's dress?",
+          "ja": "ファラさんのワンピースは何色ですか。",
+          "ms": "Apakah warna gaun Farah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which colleague is Farah?",
+          "ja": "ファラさんはどんな同僚ですか。",
+          "ms": "Rakan sekerja yang manakah Farah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "baby",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Whose baby is it?",
+          "ja": "だれの赤ちゃんですか。",
+          "ms": "Bayi siapakah itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was the photo taken?",
+          "ja": "写真はどこで撮りましたか。",
+          "ms": "Di manakah gambar itu diambil?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "colour",
+      "q": {
+        "text": "The woman in the {colour} dress is Farah.",
+        "meaning": {
+          "en": "Farah wears {colour}.",
+          "ja": "{colour}のワンピースの女性はファラさんです。",
+          "ms": "Wanita bergaun {colour} itu Farah."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "baby",
+      "q": {
+        "text": "The baby belongs to {baby}.",
+        "meaning": {
+          "en": "{baby} is a parent.",
+          "ja": "赤ちゃんは{baby}のお子さんです。",
+          "ms": "Bayi itu anak {baby}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is new about Yuki?",
+          "ja": "ユキさんの何が新しいですか。",
+          "ms": "Apakah yang baharu tentang Yuki?"
+        }
+      },
+      "options": [
+        {
+          "text": "She has a new boss.",
+          "meaning": {
+            "en": "He started last week.",
+            "ja": "新しい上司。",
+            "ms": "Dia ada bos baharu."
+          }
+        },
+        {
+          "text": "She has a new dress.",
+          "meaning": {
+            "en": "It is in the photo.",
+            "ja": "新しい服。",
+            "ms": "Dia ada gaun baharu."
+          }
+        },
+        {
+          "text": "Her hair is short now.",
+          "meaning": {
+            "en": "It was long before.",
+            "ja": "髪が短くなった。",
+            "ms": "Rambutnya pendek sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is in the photo?",
+          "ja": "写真に写っているのはだれですか。",
+          "ms": "Siapakah yang ada dalam gambar itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "People from her office.",
+          "meaning": {
+            "en": "And one small child.",
+            "ja": "会社の人たち。",
+            "ms": "Orang dari pejabatnya."
+          }
+        },
+        {
+          "text": "Her family in Japan.",
+          "meaning": {
+            "en": "Her mother and father.",
+            "ja": "日本の家族。",
+            "ms": "Keluarganya di Jepun."
+          }
+        },
+        {
+          "text": "People that she doesn't know.",
+          "meaning": {
+            "en": "She met them on the street.",
+            "ja": "知らない人たち。",
+            "ms": "Orang yang dia tidak kenal."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

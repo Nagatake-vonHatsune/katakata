@@ -1,0 +1,341 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 11,
+  "part": 2,
+  "title": {
+    "text": "The wrong file",
+    "meaning": {
+      "ja": "違うファイル",
+      "ms": "Fail yang salah"
+    }
+  },
+  "setting": {
+    "en": "Mr Lim and Emi write to each other at work.",
+    "ja": "リムさんとエミさんが仕事中にメッセージを送り合っています。",
+    "ms": "Encik Lim dan Emi berbalas mesej di tempat kerja."
+  },
+  "patterns": [
+    "en-c11-f01",
+    "en-c11-f02",
+    "en-c11-f03",
+    "en-c11-f05",
+    "en-c11-f07"
+  ],
+  "pools": {
+    "file": [
+      {
+        "text": "the plan for June",
+        "meaning": {
+          "ja": "6月の計画",
+          "ms": "rancangan bulan Jun"
+        }
+      },
+      {
+        "text": "a photo of your cake",
+        "meaning": {
+          "ja": "あなたのケーキの写真",
+          "ms": "gambar kek awak"
+        }
+      },
+      {
+        "text": "your lunch order",
+        "meaning": {
+          "ja": "あなたの昼食の注文",
+          "ms": "pesanan makan tengah hari awak"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "the hotel",
+        "meaning": {
+          "ja": "ホテル",
+          "ms": "hotel"
+        }
+      },
+      {
+        "text": "the airport",
+        "meaning": {
+          "ja": "空港",
+          "ms": "lapangan terbang"
+        }
+      },
+      {
+        "text": "the station",
+        "meaning": {
+          "ja": "駅",
+          "ms": "stesen"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3時",
+          "ms": "pukul tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4時",
+          "ms": "pukul empat"
+        }
+      },
+      {
+        "text": "five",
+        "meaning": {
+          "ja": "5時",
+          "ms": "pukul lima"
+        }
+      }
+    ],
+    "pages": [
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      },
+      {
+        "text": "twenty",
+        "meaning": {
+          "ja": "20",
+          "ms": "dua puluh"
+        }
+      },
+      {
+        "text": "thirty",
+        "meaning": {
+          "ja": "30",
+          "ms": "tiga puluh"
+        }
+      }
+    ],
+    "drink": [
+      {
+        "text": "coffee",
+        "meaning": {
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      },
+      {
+        "text": "tea",
+        "meaning": {
+          "ja": "お茶",
+          "ms": "teh"
+        }
+      },
+      {
+        "text": "juice",
+        "meaning": {
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Mr Lim",
+      "text": "Hi, Emi. I've just opened your email. I think it's the wrong file!",
+      "meaning": {
+        "ja": "エミさん、今メールを開きました。ファイルが違うと思います！",
+        "ms": "Hai, Emi. Saya baru sahaja membuka e-mel awak. Saya rasa failnya salah!"
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "Oh no! What did I send?",
+      "meaning": {
+        "ja": "えっ！何を送りましたか。",
+        "ms": "Alamak! Saya hantar apa?"
+      }
+    },
+    {
+      "who": "Mr Lim",
+      "text": "It's {file}. I need the report. It has {pages} pages.",
+      "meaning": {
+        "ja": "{file}です。必要なのは報告書です。{pages}ページあります。",
+        "ms": "{file}. Saya perlukan laporan itu. Ada {pages} halaman."
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "I'm so sorry. I'm at {place} now, and my laptop is on my desk.",
+      "meaning": {
+        "ja": "本当にすみません。今{place}にいて、ノートパソコンは机の上です。",
+        "ms": "Saya minta maaf. Saya di {place} sekarang dan komputer riba saya di atas meja."
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "Could you wait until {time}? I'll be back then.",
+      "meaning": {
+        "ja": "{time}まで待っていただけますか。その時に戻ります。",
+        "ms": "Boleh tunggu sehingga {time}? Saya akan balik pada masa itu."
+      }
+    },
+    {
+      "who": "Mr Lim",
+      "text": "No problem. I don't need it today. Take care!",
+      "meaning": {
+        "ja": "大丈夫です。今日は必要ありません。気をつけて！",
+        "ms": "Tiada masalah. Saya tidak memerlukannya hari ini. Hati-hati!"
+      }
+    },
+    {
+      "who": "Emi",
+      "text": "Thank you! I'll buy you some {drink} tomorrow.",
+      "meaning": {
+        "ja": "ありがとうございます！明日{drink}をごちそうします。",
+        "ms": "Terima kasih! Esok saya belanja {drink}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "file",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Emi send?",
+          "ja": "エミさんは何を送りましたか。",
+          "ms": "Apakah yang dihantar oleh Emi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is Emi now?",
+          "ja": "エミさんは今どこにいますか。",
+          "ms": "Di manakah Emi sekarang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "pages",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long is the report?",
+          "ja": "報告書は何ページですか。",
+          "ms": "Berapa halamankah laporan itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will she be back?",
+          "ja": "何時に戻りますか。",
+          "ms": "Pukul berapakah dia akan balik?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "Emi is at {place} now.",
+        "meaning": {
+          "en": "She writes on her phone at {place}.",
+          "ja": "エミさんは今{place}にいます。",
+          "ms": "Emi berada di {place} sekarang."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why can't Emi send the report now?",
+          "ja": "エミさんはなぜ今、報告書を送れないのですか。",
+          "ms": "Mengapakah Emi tidak dapat menghantar laporan itu sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "She hasn't finished it.",
+          "meaning": {
+            "en": "There is still work to do.",
+            "ja": "まだ終わっていないから。",
+            "ms": "Dia belum menyiapkannya."
+          }
+        },
+        {
+          "text": "She forgot her password.",
+          "meaning": {
+            "en": "The computer doesn't open.",
+            "ja": "パスワードを忘れたから。",
+            "ms": "Dia terlupa kata laluannya."
+          }
+        },
+        {
+          "text": "She hasn't got her laptop with her.",
+          "meaning": {
+            "en": "It is at the office.",
+            "ja": "パソコンを持っていないから。",
+            "ms": "Komputer ribanya tiada bersamanya."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Mr Lim think?",
+          "ja": "リムさんはどう思っていますか。",
+          "ms": "Apakah pendapat Encik Lim?"
+        }
+      },
+      "options": [
+        {
+          "text": "It's OK. He can wait.",
+          "meaning": {
+            "en": "He is friendly about it.",
+            "ja": "大丈夫。待ってくれる。",
+            "ms": "Tidak mengapa. Dia boleh menunggu."
+          }
+        },
+        {
+          "text": "He wants it as soon as possible.",
+          "meaning": {
+            "en": "He can't wait.",
+            "ja": "できるだけ早くほしい。",
+            "ms": "Dia mahukannya secepat mungkin."
+          }
+        },
+        {
+          "text": "He wants another report.",
+          "meaning": {
+            "en": "This one is not good.",
+            "ja": "別の報告書がほしい。",
+            "ms": "Dia mahu laporan lain."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

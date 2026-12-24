@@ -1,0 +1,364 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 10,
+  "part": 2,
+  "title": {
+    "text": "My grandmother",
+    "meaning": {
+      "ja": "私の祖母",
+      "ms": "Nenek saya"
+    }
+  },
+  "setting": {
+    "en": "Ms Devi writes about her grandmother for a class at university.",
+    "ja": "デヴィさんが大学の授業で、おばあさんについて書いています。",
+    "ms": "Cik Devi menulis tentang neneknya untuk kelas di universiti."
+  },
+  "patterns": [
+    "en-c10-f01",
+    "en-c10-f03",
+    "en-c10-f05",
+    "en-c10-f06"
+  ],
+  "pools": {
+    "age": [
+      {
+        "text": "seventy-eight",
+        "meaning": {
+          "ja": "78",
+          "ms": "tujuh puluh lapan"
+        }
+      },
+      {
+        "text": "eighty",
+        "meaning": {
+          "ja": "80",
+          "ms": "lapan puluh"
+        }
+      },
+      {
+        "text": "eighty-five",
+        "meaning": {
+          "ja": "85",
+          "ms": "lapan puluh lima"
+        }
+      }
+    ],
+    "town": [
+      {
+        "text": "Ipoh",
+        "meaning": {
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "Penang",
+        "meaning": {
+          "ja": "ペナン",
+          "ms": "Pulau Pinang"
+        }
+      },
+      {
+        "text": "Melaka",
+        "meaning": {
+          "ja": "ムラカ",
+          "ms": "Melaka"
+        }
+      }
+    ],
+    "since": [
+      {
+        "text": "1965",
+        "meaning": {
+          "ja": "1965年",
+          "ms": "1965"
+        }
+      },
+      {
+        "text": "1970",
+        "meaning": {
+          "ja": "1970年",
+          "ms": "1970"
+        }
+      },
+      {
+        "text": "1975",
+        "meaning": {
+          "ja": "1975年",
+          "ms": "1975"
+        }
+      }
+    ],
+    "sport": [
+      {
+        "text": "swims",
+        "meaning": {
+          "ja": "泳ぎます",
+          "ms": "berenang"
+        }
+      },
+      {
+        "text": "walks in the park",
+        "meaning": {
+          "ja": "公園を歩きます",
+          "ms": "berjalan di taman"
+        }
+      },
+      {
+        "text": "rides her bicycle",
+        "meaning": {
+          "ja": "自転車に乗ります",
+          "ms": "menunggang basikal"
+        }
+      }
+    ],
+    "never": [
+      {
+        "text": "been abroad",
+        "meaning": {
+          "ja": "海外に行ったこと",
+          "ms": "pergi ke luar negara"
+        }
+      },
+      {
+        "text": "had a phone",
+        "meaning": {
+          "ja": "電話を持ったこと",
+          "ms": "mempunyai telefon"
+        }
+      },
+      {
+        "text": "seen a film at the cinema",
+        "meaning": {
+          "ja": "映画館で映画を見たこと",
+          "ms": "menonton filem di pawagam"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "My grandmother is {age} years old. She was born in a small town near {town}.",
+      "meaning": {
+        "ja": "祖母は{age}歳です。{town}の近くの小さな町で生まれました。",
+        "ms": "Nenek saya berumur {age} tahun. Dia dilahirkan di sebuah pekan kecil dekat {town}."
+      }
+    },
+    {
+      "text": "She has lived in the same house since {since}.",
+      "meaning": {
+        "ja": "{since}からずっと同じ家に住んでいます。",
+        "ms": "Dia tinggal di rumah yang sama sejak tahun {since}."
+      }
+    },
+    {
+      "text": "She's never {never}, but she knows everyone in the town.",
+      "meaning": {
+        "ja": "{never}は一度もありませんが、町の人はみんな知っています。",
+        "ms": "Dia tidak pernah {never}, tetapi dia mengenali semua orang di pekan itu."
+      }
+    },
+    {
+      "text": "Every morning she still {sport}, and then she cooks for ten people!",
+      "meaning": {
+        "ja": "今でも毎朝{sport}。それから10人分の料理を作ります！",
+        "ms": "Setiap pagi dia masih {sport}, kemudian memasak untuk sepuluh orang!"
+      }
+    },
+    {
+      "text": "Last year I wanted to learn her fish soup, so I stayed with her for a month.",
+      "meaning": {
+        "ja": "去年、祖母の魚のスープを習いたくて、1か月泊まりました。",
+        "ms": "Tahun lepas saya mahu belajar memasak sup ikannya, jadi saya tinggal dengannya selama sebulan."
+      }
+    },
+    {
+      "text": "I've made it many times now, but her soup is still better.",
+      "meaning": {
+        "ja": "もう何度も作りましたが、祖母のスープのほうが今でもおいしいです。",
+        "ms": "Saya sudah banyak kali memasaknya, tetapi sup nenek masih lebih sedap."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "age",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How old is she?",
+          "ja": "おばあさんは何歳ですか。",
+          "ms": "Berapakah umurnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "since",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did she move into the house?",
+          "ja": "いつからその家に住んでいますか。",
+          "ms": "Sejak bila dia tinggal di rumah itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "never",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has she never done?",
+          "ja": "したことがないのは何ですか。",
+          "ms": "Apakah yang tidak pernah dia buat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "sport",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she do every morning?",
+          "ja": "毎朝、何をしますか。",
+          "ms": "Apakah yang dia buat setiap pagi?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "town",
+      "q": {
+        "text": "She was born near {town}.",
+        "meaning": {
+          "en": "She comes from a place near {town}.",
+          "ja": "{town}の近くで生まれました。",
+          "ms": "Dia dilahirkan dekat {town}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did Devi stay for a month?",
+          "ja": "デヴィさんはなぜ1か月泊まりましたか。",
+          "ms": "Mengapakah Devi tinggal di sana selama sebulan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Her grandmother was sick.",
+          "meaning": {
+            "en": "She needed a doctor.",
+            "ja": "祖母が病気だったから。",
+            "ms": "Neneknya sakit."
+          }
+        },
+        {
+          "text": "She wanted to learn from her.",
+          "meaning": {
+            "en": "The fish soup is famous at home.",
+            "ja": "料理を習いたかったから。",
+            "ms": "Dia mahu belajar memasak sesuatu."
+          }
+        },
+        {
+          "text": "She had no house.",
+          "meaning": {
+            "en": "She moved out.",
+            "ja": "家がなかったから。",
+            "ms": "Dia tiada rumah."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Devi think about her own soup?",
+          "ja": "デヴィさんは自分のスープをどう思っていますか。",
+          "ms": "Apakah pendapat Devi tentang supnya sendiri?"
+        }
+      },
+      "options": [
+        {
+          "text": "It isn't as good as her grandmother's.",
+          "meaning": {
+            "en": "The old one is the best.",
+            "ja": "祖母のスープほどおいしくない。",
+            "ms": "Tidak sesedap sup neneknya."
+          }
+        },
+        {
+          "text": "It is the best in the town.",
+          "meaning": {
+            "en": "Everyone wants it.",
+            "ja": "町で一番おいしい。",
+            "ms": "Paling sedap di pekan itu."
+          }
+        },
+        {
+          "text": "It is too salty.",
+          "meaning": {
+            "en": "She used too much salt.",
+            "ja": "しょっぱすぎる。",
+            "ms": "Terlalu masin."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is the grandmother alone all day?",
+          "ja": "おばあさんは一日中一人ですか。",
+          "ms": "Adakah nenek itu seorang diri sepanjang hari?"
+        }
+      },
+      "options": [
+        {
+          "text": "Yes, she never talks to people.",
+          "meaning": {
+            "en": "She is quiet.",
+            "ja": "はい、人と話しません。",
+            "ms": "Ya, dia tidak bercakap dengan orang."
+          }
+        },
+        {
+          "text": "Yes, she doesn't like the town.",
+          "meaning": {
+            "en": "She wants to move.",
+            "ja": "はい、町が好きではありません。",
+            "ms": "Ya, dia tidak suka pekan itu."
+          }
+        },
+        {
+          "text": "No, she cooks for many people.",
+          "meaning": {
+            "en": "Ten of them eat with her.",
+            "ja": "いいえ、大勢のために料理します。",
+            "ms": "Tidak, dia memasak untuk ramai orang."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

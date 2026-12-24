@@ -1,0 +1,343 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 12,
+  "title": {
+    "text": "A notice in the lift",
+    "meaning": {
+      "ja": "エレベーターのお知らせ",
+      "ms": "Notis di dalam lif"
+    }
+  },
+  "setting": {
+    "en": "There is a new paper from the management office in the lift.",
+    "ja": "エレベーターに、管理事務所からの新しいお知らせがあります。",
+    "ms": "Ada notis baharu daripada pejabat pengurusan di dalam lif."
+  },
+  "patterns": [
+    "en-c12-f01",
+    "en-c12-f02",
+    "en-c12-f03",
+    "en-c12-f04",
+    "en-c12-f06"
+  ],
+  "pools": {
+    "place": [
+      {
+        "text": "swimming pool",
+        "meaning": {
+          "ja": "プール",
+          "ms": "kolam renang"
+        }
+      },
+      {
+        "text": "gym",
+        "meaning": {
+          "ja": "ジム",
+          "ms": "gim"
+        }
+      },
+      {
+        "text": "car park",
+        "meaning": {
+          "ja": "駐車場",
+          "ms": "tempat letak kereta"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "hari Isnin"
+        }
+      },
+      {
+        "text": "Tuesday",
+        "meaning": {
+          "ja": "火曜日",
+          "ms": "hari Selasa"
+        }
+      },
+      {
+        "text": "Thursday",
+        "meaning": {
+          "ja": "木曜日",
+          "ms": "hari Khamis"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "one",
+        "meaning": {
+          "ja": "1時",
+          "ms": "pukul satu"
+        }
+      },
+      {
+        "text": "two",
+        "meaning": {
+          "ja": "2時",
+          "ms": "pukul dua"
+        }
+      },
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3時",
+          "ms": "pukul tiga"
+        }
+      }
+    ],
+    "lift": [
+      {
+        "text": "The small lift",
+        "meaning": {
+          "ja": "小さいエレベーター",
+          "ms": "Lif kecil"
+        }
+      },
+      {
+        "text": "The big lift",
+        "meaning": {
+          "ja": "大きいエレベーター",
+          "ms": "Lif besar"
+        }
+      },
+      {
+        "text": "The old lift",
+        "meaning": {
+          "ja": "古いエレベーター",
+          "ms": "Lif lama"
+        }
+      }
+    ],
+    "floor": [
+      {
+        "text": "first",
+        "meaning": {
+          "ja": "1階",
+          "ms": "tingkat satu"
+        }
+      },
+      {
+        "text": "second",
+        "meaning": {
+          "ja": "2階",
+          "ms": "tingkat dua"
+        }
+      },
+      {
+        "text": "third",
+        "meaning": {
+          "ja": "3階",
+          "ms": "tingkat tiga"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "The {place} is closed on {day}. It will be cleaned and painted.",
+      "meaning": {
+        "ja": "{day}は{place}が閉まります。清掃と塗装をします。",
+        "ms": "{place} ditutup pada {day}. Tempat itu akan dibersihkan dan dicat."
+      }
+    },
+    {
+      "text": "{lift} isn't working. The technician has been called, and it will be fixed by {time} o'clock today.",
+      "meaning": {
+        "ja": "{lift}は動いていません。技術者を呼びました。今日の{time}までに直ります。",
+        "ms": "{lift} tidak berfungsi. Juruteknik sudah dipanggil dan lif itu akan dibaiki sebelum {time} hari ini."
+      }
+    },
+    {
+      "text": "Someone left a bed and two chairs near the stairs on the {floor} floor. Please don't put anything there.",
+      "meaning": {
+        "ja": "だれかが{floor}の階段の近くにベッドといす二つを置いていきました。そこに物を置かないでください。",
+        "ms": "Seseorang meninggalkan katil dan dua kerusi dekat tangga di {floor}. Tolong jangan letak apa-apa di sana."
+      }
+    },
+    {
+      "text": "Parcels are kept at the guardhouse for seven days. Please pick them up soon.",
+      "meaning": {
+        "ja": "小包は守衛所で7日間保管します。早めに取りに来てください。",
+        "ms": "Bungkusan disimpan di pondok pengawal selama tujuh hari. Sila ambil segera."
+      }
+    },
+    {
+      "text": "Is something broken in your unit? Call us before six, or send us a message.",
+      "meaning": {
+        "ja": "お部屋で何か壊れていますか。6時前にお電話いただくか、メッセージを送ってください。",
+        "ms": "Ada benda rosak di unit anda? Telefon kami sebelum pukul enam, atau hantar mesej."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which place is closed for a day?",
+          "ja": "一日閉まるのはどこですか。",
+          "ms": "Tempat manakah yang ditutup sehari?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day is it closed?",
+          "ja": "閉まるのは何曜日ですか。",
+          "ms": "Hari apakah tempat itu ditutup?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "lift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which lift is broken?",
+          "ja": "壊れているのはどのエレベーターですか。",
+          "ms": "Lif manakah yang rosak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will the lift be OK again?",
+          "ja": "エレベーターは何時までに直りますか。",
+          "ms": "Sebelum pukul berapakah lif itu akan siap dibaiki?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "floor",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where are the bed and the chairs?",
+          "ja": "ベッドといすはどこにありますか。",
+          "ms": "Di manakah katil dan kerusi itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "lift",
+      "q": {
+        "text": "{lift} isn't working today.",
+        "meaning": {
+          "en": "{lift} is broken today.",
+          "ja": "今日は{lift}が動いていません。",
+          "ms": "{lift} tidak berfungsi hari ini."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "The {place} is closed today and every day.",
+        "meaning": {
+          "en": "Nobody can use the {place} again.",
+          "ja": "{place}は今日からずっと閉まっています。",
+          "ms": "{place} ditutup hari ini dan setiap hari."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Your parcel came nine days ago. What is the problem?",
+          "ja": "小包は9日前に届きました。何が問題ですか。",
+          "ms": "Bungkusan anda sampai sembilan hari lalu. Apakah masalahnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "The guardhouse was painted.",
+          "meaning": {
+            "en": "It has a new colour.",
+            "ja": "守衛所が塗られた。",
+            "ms": "Pondok pengawal sudah dicat."
+          }
+        },
+        {
+          "text": "Parcels are not delivered here.",
+          "meaning": {
+            "en": "You need to go to the post office.",
+            "ja": "ここには小包が配達されない。",
+            "ms": "Bungkusan tidak dihantar ke sini."
+          }
+        },
+        {
+          "text": "They keep parcels for only seven days.",
+          "meaning": {
+            "en": "You are two days late.",
+            "ja": "保管は7日間だけ。",
+            "ms": "Bungkusan disimpan tujuh hari sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they want the owner of the bed to do?",
+          "ja": "ベッドの持ち主にどうしてほしいですか。",
+          "ms": "Apakah yang mereka mahu pemilik katil itu buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Move it to another place.",
+          "meaning": {
+            "en": "The stairs are not for beds.",
+            "ja": "別の場所に移す。",
+            "ms": "Pindahkannya ke tempat lain."
+          }
+        },
+        {
+          "text": "Sell it to the guard.",
+          "meaning": {
+            "en": "The guard needs a bed.",
+            "ja": "警備員に売る。",
+            "ms": "Jual kepada pengawal."
+          }
+        },
+        {
+          "text": "Paint it.",
+          "meaning": {
+            "en": "It is an old colour.",
+            "ja": "色を塗る。",
+            "ms": "Mengecatnya."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
