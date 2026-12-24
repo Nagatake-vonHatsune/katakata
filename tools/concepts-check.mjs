@@ -7,7 +7,7 @@
 //      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts, the Lebih & Paling parts in src/core/banding.ts, the Sebab & Kalau parts in src/core/sambung.ts, the Warna & Saiz parts in src/core/sifat.ts). `..` ranges resolve member by member.
 //      (the resolver itself is src/core/pointers.mjs, shared with the #/konsep screens).
 //    - Hanashishou: against content/concepts/hanashishou-index.json, pinned to one Hanashishou commit (tools/hanashishou-index.mjs).
-// 3. Kata-Kata pointers sit on ms rungs only, but for Tenses & Frequency (kala/en) and the English and Japanese courses (en/… and ja/…, each on its own language's rungs); focus, lesson, talk and email only on en rungs; every English rung has a level_check.
+// 3. Kata-Kata pointers sit on ms rungs only, but for Tenses & Frequency (kala/en) and the English and Japanese courses (en/… and ja/…, each on its own language's rungs); a Focus pack on the rungs of the language it practises; lesson, talk and email only on en rungs; every English rung has a level_check.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';

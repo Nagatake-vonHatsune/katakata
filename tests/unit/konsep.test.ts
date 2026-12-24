@@ -117,20 +117,23 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
 });
 
 describe('Hanashishou link builder (hsLink)', () => {
-  const link = (ptr: string, lang: 'ms' | 'en', concept: string) => hsLink(parsePointer(ptr)!, lang, concept, BASE);
+  const link = (ptr: string, lang: 'ms' | 'en' | 'ja', concept: string) => hsLink(parsePointer(ptr)!, lang, concept, BASE);
   const chip = (concept: string) => `from=katakata&concept=${concept}&back=%23%2Fkonsep%2F${concept}`;
 
   it('grammar rounds: focus pack/topic@band → #/focus/<pack>?mode=<band>&topic=<topic>', () => {
-    expect(link('focus:tenses/pp_ps@2', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/tenses?mode=2&topic=pp_ps&${chip('tense-aspect')}`);
-    expect(link('focus:softening@3', 'en', 'requests-politeness')).toBe(`${BASE}#/focus/softening?mode=3&${chip('requests-politeness')}`);
-    expect(link('focus:tenses/future@4', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/tenses?mode=4&topic=future&${chip('tense-aspect')}`);
-    expect(link('focus:emails@2', 'en', 'register')).toBe(`${BASE}#/focus/emails?mode=2&${chip('register')}`);
+    expect(link('focus:tenses/pp_ps@2', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/tenses?mode=2&topic=pp_ps&target=en&${chip('tense-aspect')}`);
+    expect(link('focus:softening@3', 'en', 'requests-politeness')).toBe(`${BASE}#/focus/softening?mode=3&target=en&${chip('requests-politeness')}`);
+    expect(link('focus:tenses/future@4', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/tenses?mode=4&topic=future&target=en&${chip('tense-aspect')}`);
+    expect(link('focus:emails@2', 'en', 'register')).toBe(`${BASE}#/focus/emails?mode=2&target=en&${chip('register')}`);
+    // The Malay and Japanese question sets, each in its own language (Sam, 24 Dec 2026: «Link them»)
+    expect(link('focus:ms-change/pairs@3', 'ms', 'ms-affixes')).toBe(`${BASE}#/focus/ms-change?mode=3&topic=pairs&target=ms&${chip('ms-affixes')}`);
+    expect(link('focus:ja-must-might@4', 'ja', 'modality')).toBe(`${BASE}#/focus/ja-must-might?mode=4&target=ja&${chip('modality')}`);
   });
   it('lessons, talk cards and emails', () => {
     expect(link('lesson:tenses-lesson', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/lesson/tenses-lesson?target=en&${chip('tense-aspect')}`);
     expect(link('lesson:biz-numbers@2', 'en', 'numbers-quantity')).toBe(`${BASE}#/focus/lesson/biz-numbers?target=en&${chip('numbers-quantity')}`);
-    expect(link('talk:intro-company@2', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/talk/intro-company?${chip('tense-aspect')}`);
-    expect(link('email:ask-info', 'en', 'questions')).toBe(`${BASE}#/focus/emails/ask-info?${chip('questions')}`);
+    expect(link('talk:intro-company@2', 'en', 'tense-aspect')).toBe(`${BASE}#/focus/talk/intro-company?target=en&${chip('tense-aspect')}`);
+    expect(link('email:ask-info', 'en', 'questions')).toBe(`${BASE}#/focus/emails/ask-info?target=en&${chip('questions')}`);
   });
   it('episodes: #/play/<pack>/<episode> with target = the language of the rung', () => {
     expect(link('ep:office/standup_update', 'ms', 'tense-aspect')).toBe(`${BASE}#/play/office/standup_update?target=ms&${chip('tense-aspect')}`);
@@ -196,8 +199,8 @@ describe('Hanashishou link builder (hsLink)', () => {
               expect(q.get('mode'), ptr).toBe(p.band ? String(p.band) : null);
               expect(q.get('topic'), ptr).toBe(p.topic ?? null);
             }
-            // Hanashishou's links.ts: target only on lessons and episodes; mode and topic only on grammar rounds.
-            expect(q.has('target'), ptr).toBe(p.kind === 'lesson' || p.kind === 'episode');
+            // Everything opens in one learnt language, so every link names it (Hanashishou's links.ts, SPEC 8.2); topic only on grammar rounds.
+            expect(q.get('target'), ptr).toBe(lang);
             expect(q.has('topic'), ptr).toBe(p.kind === 'focus' && !!p.topic);
           }
         }
@@ -268,16 +271,16 @@ describe('every concept renders, in every interface language', () => {
     expect(ja('greetings-self', false)).toBeUndefined();
     expect(ja('greetings-self', true)!.rungs[0].lines[0]).toMatchObject({ app: 'ja/sedia/1', label: '🇯🇵 日本語 · Chapter 1 · はじめまして' });
     expect(ja('place-direction', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/latihan/c07/b']);
-    expect(ja('passive', true)).toBeUndefined();
+    // The passive and register are on the Japanese ladders since the question sets (Sam, 24 Dec 2026: «Link them»); mishaps is not.
+    expect(ja('passive', true)!.rungs.map((r) => r.lines.map((l) => l.ptr).join())).toEqual(['', '', 'focus:ja-passive@2', 'focus:ja-passive@3', 'focus:ja-passive@4']);
+    expect(ja('mishaps-apology', true)).toBeUndefined();
     const item = (open: boolean) => conceptIndex('en', (c) => c === 'en' || open).find((c) => c.id === 'greetings-self')!;
     expect(item(false).langs).toEqual(['ms', 'en']);
     expect(item(true).langs).toEqual(['ms', 'en', 'ja']);
-    expect([item(true).practised - item(false).practised, item(true).total - item(false).total]).toEqual([1, 5]);
-    // Every chapter page and every drill step is on a ladder, but for the steps that wait for Sam's yes to a new link (rule 10);
-    // Japanese rungs hold nothing but the course.
-    const waiting = ['#/ja/latihan/c05/d', '#/ja/latihan/c07/d', '#/ja/latihan/c08/d'];
-    const all = new Set(CONCEPTS.flatMap((c) => Object.values(c.rungs.ja ?? {}).flat()).filter((x) => x !== 'GAP'));
-    const want = drillPacks('ja').flatMap((p) => [`#/ja/sedia/${p.chapter}`, ...p.steps.map((s) => `#/ja/latihan/${p.id}/${s.id}`)]).filter((x) => !waiting.includes(x));
+    expect([item(true).practised - item(false).practised, item(true).total - item(false).total]).toEqual([4, 5]);
+    // Every chapter page and every drill step is on a ladder; Japanese rungs hold the course and Hanashishou's Japanese question sets.
+    const all = new Set(CONCEPTS.flatMap((c) => Object.values(c.rungs.ja ?? {}).flat()).filter((x) => x !== 'GAP' && !x.startsWith('focus:ja-')));
+    const want = drillPacks('ja').flatMap((p) => [`#/ja/sedia/${p.chapter}`, ...p.steps.map((s) => `#/ja/latihan/${p.id}/${s.id}`)]);
     expect([...all].sort()).toEqual(want.sort());
   });
   it('shows each kind of pointer as the brief says (one example each)', () => {
@@ -300,6 +303,9 @@ describe('every concept renders, in every interface language', () => {
     expect(line('greetings-self', 'ms', 'B1', '#/lanjut/majmuk/orang', 'ja').label).toBe('🧩 発展（Lanjutan） · Kata Majmuk（複合語） · Orang dan keluarga');
     expect(line('register', 'ms', 'B1', '#/tahap3/2/laras')).toMatchObject({ app: 'tahap3/2/laras', label: '🎓 Tahap 3 · Bab 2 · Emel dan surat rasmi · Laras bahasa' });
     expect(line('linking', 'ms', 'B1', '#/tahap3/6')).toMatchObject({ app: 'tahap3/6', label: '🎓 Tahap 3 · Bab 6 · Pendapat dan perbincangan' });
+    // Hanashishou's question sets carry their own names, in the interface language (Sam, 24 Dec 2026: «Link them»)
+    expect(line('ms-affixes', 'ms', 'B1', 'focus:ms-change/cause@2').label).toBe('Hanashishou · Grammar round · Making something happen: -kan · band 2');
+    expect(line('describing', 'en', 'B2', 'focus:describing@3', 'ja').label).toContain('Hanashishou');
     // Guru point and frames: «Chapter N» lines to Sedia Kelas chapter N
     expect(line('tense-aspect', 'ms', 'A1', 'g:c04-g06')).toEqual({ ptr: 'g:c04-g06', app: 'sedia/4', label: 'Chapter 4 · grammar point 6' });
     expect(line('tense-aspect', 'ms', 'A1', 'f:c04-f03..f06')).toEqual({ ptr: 'f:c04-f03..f06', app: 'sedia/4', label: 'Chapter 4 · sentence patterns 3 to 6' });
@@ -307,7 +313,7 @@ describe('every concept renders, in every interface language', () => {
     expect(line('tense-aspect', 'ms', 'A1', 'x04')).toEqual({ ptr: 'x04', app: 'sedia/4/x', label: 'Chapter 4 · ⚡ stage' });
     // Hanashishou: a link with the chip parameters, or text
     expect(line('tense-aspect', 'ms', 'B1', 'ep:office/standup_update')).toMatchObject({ hs: `${BASE}#/play/office/standup_update?target=ms&from=katakata&concept=tense-aspect&back=%23%2Fkonsep%2Ftense-aspect`, label: 'Hanashishou · Episode · office · standup update' });
-    expect(line('tense-aspect', 'en', 'B1', 'focus:tenses/pp_ps@2').hs).toBe(`${BASE}#/focus/tenses?mode=2&topic=pp_ps&from=katakata&concept=tense-aspect&back=%23%2Fkonsep%2Ftense-aspect`);
+    expect(line('tense-aspect', 'en', 'B1', 'focus:tenses/pp_ps@2').hs).toBe(`${BASE}#/focus/tenses?mode=2&topic=pp_ps&target=en&from=katakata&concept=tense-aspect&back=%23%2Fkonsep%2Ftense-aspect`);
     expect(line('tense-aspect', 'ms', 'B1', 'fw:present_past_future')).toEqual({ ptr: 'fw:present_past_future', label: 'Hanashishou · Framework · present past future', note: 'no page of its own' });
     expect(line('time-dates', 'ms', 'B1', 'lf:specifies_time').hs).toBeUndefined();
     // Japanese interface
@@ -369,7 +375,7 @@ describe('«See the whole ladder» on the drill hubs', () => {
     expect(ids('simpulan')).toEqual(['describing']);
     expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes']);
     const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1;
-    expect(b1('ms-affixes')).toEqual([...IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`), '#/lanjut/majmuk/eja', '#/lanjut/majmuk/rapat']);
+    expect(b1('ms-affixes')).toEqual([...IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`), '#/lanjut/majmuk/eja', '#/lanjut/majmuk/rapat', 'focus:ms-change/pairs@2', 'focus:ms-change/cause@2']);
     // Kata Majmuk at B1 (23 Dec 2026, Sam left the call to Claude): spelling sets on the affix ladder, places on place-direction, family on greetings-self
     expect(b1('place-direction')).toEqual(['lf:precise_landmark', '#/lanjut/majmuk/bandar', '#/lanjut/majmuk/rumah']);
     expect(b1('greetings-self')).toEqual(['ep:office/new_joiner', '#/lanjut/majmuk/orang']);

@@ -3,6 +3,7 @@
 // src/core/pointers.mjs, the module tools/concepts-check.mjs resolves them with, so what the screen links to is what the check proved exists.
 // Nothing here reads or writes learner data.
 import conceptsJson from '../../content/concepts/concepts.json';
+import setsJson from '../../content/concepts/hanashishou-sets.json';
 import { contentFor } from './content';
 import { courseAvailable, courseInfo, type Course } from './course';
 import { tIn, type Lang } from './i18n';
@@ -71,9 +72,11 @@ const enc = encodeURIComponent;
  * Where a Hanashishou pointer opens, with the return chip parameters: `from=katakata&concept=<id>&back=#/konsep/<id>` (SPEC 8.2), or null when the
  * pointer has no screen there (ladder features `lf:`, frameworks `fw:`, and every Kata-Kata pointer). Pure; `base` is Hanashishou's address with a
  * trailing slash. The query is built with URLSearchParams, so `#` and `/` in `back` are percent-encoded and Hanashishou decodes them.
- *   focus:pack/topic@band  →  #/focus/<pack>?mode=<band>&topic=<topic>      (grammar round; no mode or topic when the pointer has none)
+ *   focus:pack/topic@band  →  #/focus/<pack>?mode=<band>&topic=<topic>&target=<rung language>
+ *                                                                           (grammar round; no mode or topic when the pointer has none)
  *   lesson:id              →  #/focus/lesson/<id>?target=en                 (lessons are English)
- *   talk:id / email:id     →  #/focus/talk/<id> / #/focus/emails/<id>       (the packs are `talk` and `emails`)
+ *   talk:id / email:id     →  #/focus/talk/<id> / #/focus/emails/<id>, ?target=en   (the packs are `talk` and `emails`)
+ * Everything opens in one learnt language, so every link names it; Hanashishou asks before it switches.
  *   ep:pack/episode        →  #/play/<pack>/<episode>?target=<rung language>
  */
 export function hsLink(p: Pointer, rungLang: RungLang, conceptId: string, base: string): string | null {
@@ -86,6 +89,7 @@ export function hsLink(p: Pointer, rungLang: RungLang, conceptId: string, base: 
       path = `/focus/${enc(p.pack)}`;
       if (p.band) q.set('mode', String(p.band));
       if (p.topic) q.set('topic', p.topic);
+      q.set('target', rungLang);
       break;
     case 'lesson':
       path = `/focus/lesson/${enc(p.id)}`;
@@ -93,9 +97,11 @@ export function hsLink(p: Pointer, rungLang: RungLang, conceptId: string, base: 
       break;
     case 'talk':
       path = `/focus/talk/${enc(p.id)}`;
+      q.set('target', 'en');
       break;
     case 'email':
       path = `/focus/emails/${enc(p.id)}`;
+      q.set('target', 'en');
       break;
     case 'episode':
       path = `/play/${enc(p.pack)}/${enc(p.episode)}`;
@@ -155,6 +161,9 @@ const DRILL: Record<string, { title: string; icon: string; part: (arg: string | 
 /** A Tahap 3 unit part's Malay name, as on its unit page (src/views/tahap3.ts). */
 const TAHAP3_PART_MS: Record<string, string> = { kata: 'Kata baharu', bacaan: 'Bacaan & dengar', laras: 'Laras bahasa' };
 
+/** Hanashishou's own names for its question sets and their topics (made by tools/hanashishou-index.mjs). */
+const SETS = setsJson as Record<string, { title: Record<Lang, string>; topics: Record<string, Record<Lang, string>> }>;
+
 const words = (id: string) => id.replace(/[_-]/g, ' ');
 
 function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept, ui: Lang, hsBase: string): LineView {
@@ -213,7 +222,10 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
       const band = p.kind !== 'episode' && p.kind !== 'framework' && p.band ? tt('konsep.band', { n: p.band }) : null;
       const what = tt(`konsep.hs.${p.kind}`);
       let name: string;
-      if (p.kind === 'focus') name = [p.pack, p.topic].filter(Boolean).map((x) => words(x as string)).join(' · ');
+      if (p.kind === 'focus') {
+        const set = SETS[p.pack];
+        name = (p.topic ? set?.topics[p.topic] : set?.title)?.[ui] ?? [p.pack, p.topic].filter(Boolean).map((x) => words(x as string)).join(' · ');
+      }
       else if (p.kind === 'episode') name = `${words(p.pack)} · ${words(p.episode)}`;
       else if (p.kind === 'feature') name = p.id === '*' ? tt('konsep.hs.any') : words(p.id);
       else name = words(p.id);
@@ -234,7 +246,7 @@ export function openPointers(ptrs: string[], open: OpenCourse = isOpen): string[
   return out.length ? out : ['GAP'];
 }
 
-/** The languages a concept's ladder shows: Japanese has only the Japanese course on it, so it waits for that course to be open. */
+/** The languages a concept's ladder shows: the Japanese block waits for the Japanese course to be open, Hanashishou's Japanese sets on it included. */
 const openLangs = (c: Concept, open: OpenCourse): RungLang[] => c.langs.filter((l) => l !== 'ja' || open('ja'));
 
 /** The whole ladder of one concept for the interface language `ui`. `hsBase` is Hanashishou's address (HANASHISHOU_URL). */

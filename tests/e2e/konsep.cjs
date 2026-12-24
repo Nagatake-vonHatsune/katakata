@@ -138,11 +138,9 @@ const NAMES = {
     assert((await frames.getAttribute('href')) === '#/sedia/4' && (await frames.innerText()).startsWith(say.chapter4), `${ui}: f:c04-f03..f06 is a «${say.chapter4}» line linking to #/sedia/4 («${await frames.innerText()}»)`);
     const stage = rung('ms', 'A1').locator('li[data-ptr="x04"] a');
     assert((await stage.getAttribute('href')) === '#/sedia/4/x' && (await stage.innerText()).includes('⚡'), `${ui}: x04 links to the ⚡ stage #/sedia/4/x («${await stage.innerText()}»)`);
-    // GAP is «not yet»
-    for (const lv of ['B2', 'C1']) {
-      const r = rung('ms', lv);
-      assert((await r.getAttribute('data-gap')) === 'yes' && (await r.locator('.konsep-gap').innerText()) === say.gap && (await r.locator('a').count()) === 0, `${ui}: ms ${lv} is a gap, shown as «${say.gap}»`);
-    }
+    // Hanashishou's Malay question sets on the upper rungs (Sam, 24 Dec 2026: «Link them»): the link names the set's language
+    const set = rung('ms', 'B2').locator('li[data-ptr="focus:ms-change/state@3"] a');
+    assert((await set.getAttribute('href')) === `${HS}#/focus/ms-change?mode=3&topic=state&target=ms&${chip('tense-aspect')}`, `${ui}: Malay question set link: ${await set.getAttribute('href')}`);
     // English rungs carry «level not yet verified»; Malay rungs do not
     assert((await block('en').locator('.konsep-unverified').count()) === 5, `${ui}: all five English rungs say «${say.unverified}»`);
     assert((await block('en').locator('.konsep-unverified').first().innerText()) === say.unverified, `${ui}: the chip reads «${say.unverified}»`);
@@ -157,17 +155,17 @@ const NAMES = {
     assert((await ep.getAttribute('href')) === `${HS}#/play/office/standup_update?target=ms&${chip('tense-aspect')}`, `${ui}: ms episode link: ${await ep.getAttribute('href')}`);
     assert((await ep.getAttribute('target')) === '_blank' && /noopener/.test(await ep.getAttribute('rel')), `${ui}: Hanashishou links open in a new tab with noopener`);
     const focus = rung('en', 'B1').locator('li[data-ptr="focus:tenses/pp_ps@2"] a');
-    assert((await focus.getAttribute('href')) === `${HS}#/focus/tenses?mode=2&topic=pp_ps&${chip('tense-aspect')}`, `${ui}: grammar round link: ${await focus.getAttribute('href')}`);
+    assert((await focus.getAttribute('href')) === `${HS}#/focus/tenses?mode=2&topic=pp_ps&target=en&${chip('tense-aspect')}`, `${ui}: grammar round link: ${await focus.getAttribute('href')}`);
     const lesson = rung('en', 'B1').locator('li[data-ptr="lesson:tenses-lesson"] a');
     assert((await lesson.getAttribute('href')) === `${HS}#/focus/lesson/tenses-lesson?target=en&${chip('tense-aspect')}`, `${ui}: lesson link: ${await lesson.getAttribute('href')}`);
     const talk = rung('en', 'B1').locator('li[data-ptr="talk:intro-company"] a');
-    assert((await talk.getAttribute('href')) === `${HS}#/focus/talk/intro-company?${chip('tense-aspect')}`, `${ui}: talk card link: ${await talk.getAttribute('href')}`);
+    assert((await talk.getAttribute('href')) === `${HS}#/focus/talk/intro-company?target=en&${chip('tense-aspect')}`, `${ui}: talk card link: ${await talk.getAttribute('href')}`);
     // A framework has no route: text, no link
     const fw = rung('ms', 'B1').locator('li[data-ptr="fw:present_past_future"]');
     assert((await fw.locator('a').count()) === 0 && (await fw.innerText()).startsWith('Hanashishou'), `${ui}: the framework is plain text («${(await fw.innerText()).trim()}»)`);
     // Every back parameter on the page passes Hanashishou's allowlist
     const hrefs = await page.locator('a[data-kind="hs"]').evaluateAll((as) => as.map((a) => a.href));
-    assert(hrefs.length === 9, `${ui}: nine Hanashishou links on the page (${hrefs.length})`);
+    assert(hrefs.length === 12, `${ui}: twelve Hanashishou links on the page (${hrefs.length})`);
     for (const href of hrefs) {
       const q = new URLSearchParams(href.split('?')[1]);
       assert(/^#\/konsep(\/[A-Za-z0-9_-]{1,40}){1,2}$/.test(q.get('back')) && q.get('from') === 'katakata' && q.get('concept') === 'tense-aspect', `${ui}: ${href.slice(HS.length)}`);
@@ -184,11 +182,12 @@ const NAMES = {
     await page.waitForSelector('.stretch-screen');
     assert(page.url().endsWith('#/sedia/4/x'), `${ui}: the ⚡ line opens the ⚡ stage of chapter 4`);
 
-    // frequency: English A1 is Tenses & Frequency «How often?»; A2 to C1 are gaps
+    // frequency: English A1 is Tenses & Frequency «How often?»; A2 is a gap, «not yet»
     await page.goto(BASE + '#/konsep/frequency');
     await page.waitForSelector('.konsep-block');
     assert((await page.locator('.topbar-title').innerText()).includes(NAMES.frequency[ui]), `${ui}: frequency page is titled «${NAMES.frequency[ui]}»`);
-    assert((await block('en').locator('.konsep-rung[data-gap="yes"]').count()) === 4, `${ui}: frequency English A2 to C1 are four «${say.gap}»`);
+    const gap = rung('en', 'A2');
+    assert((await gap.getAttribute('data-gap')) === 'yes' && (await gap.locator('.konsep-gap').innerText()) === say.gap && (await gap.locator('a').count()) === 0, `${ui}: frequency English A2 is a gap, shown as «${say.gap}»`);
     assert((await rung('en', 'A1').locator('a[href="#/kala/en/often"]').count()) === 1, `${ui}: frequency en A1 links to #/kala/en/often`);
     assert((await block('en').locator('.konsep-unverified').count()) === 5, `${ui}: and each English rung still says «${say.unverified}»`);
     assert((await rung('ms', 'A1').locator('a[href="#/kala/ms/kali"]').count()) === 1, `${ui}: frequency ms A1 links to #/kala/ms/kali`);
