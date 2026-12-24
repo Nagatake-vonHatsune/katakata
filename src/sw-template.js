@@ -3,6 +3,9 @@ const VERSION = '__VERSION__';
 const CACHE = 'katakata-' + VERSION;
 const PRECACHE = __PRECACHE__;
 
+/** One file, one copy, whatever headers it was asked for with (a server's `Vary` would otherwise hide the kept copy from the page). */
+const SAME = { ignoreSearch: true, ignoreVary: true };
+
 const absolute = (u, base = self.location.href) => new URL(u, base).href;
 
 /** A script or style that is empty, or is really the page (some servers answer so for a missing file), is a wrong copy. */
@@ -18,7 +21,7 @@ async function keepAll() {
     await cache.addAll(PRECACHE.map((u) => new Request(u, { cache: 'reload' })));
     const names = new Set(PRECACHE.map((u) => absolute(u)));
     for (const url of names) {
-      const res = await cache.match(url);
+      const res = await cache.match(url, SAME);
       if (!res || !right(res, url)) throw new Error('wrong copy: ' + url);
       if (!url.endsWith('/')) continue;
       for (const [, file] of (await res.text()).matchAll(/(?:src|href)="([^":]+\.(?:css|js))"/g)) {
@@ -51,8 +54,8 @@ async function fetchAndKeep(req) {
     const copy = res.clone();
     try {
       const cache = await caches.open(CACHE);
-      await cache.delete(req.url, { ignoreVary: true });
-      await cache.put(req.url, copy);
+      await cache.delete(req, SAME);
+      await cache.put(req, copy);
     } catch {
       /* no room: the page still gets its file */
     }
@@ -66,7 +69,7 @@ self.addEventListener('fetch', (event) => {
   // page-guard.js asks for a file afresh after a wrong copy
   if (req.cache === 'reload' && req.mode !== 'navigate') return event.respondWith(fetchAndKeep(req));
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((hit) => {
+    caches.match(req, SAME).then((hit) => {
       if (hit && right(hit, req.url)) return hit;
       return fetchAndKeep(req).catch(() =>
         req.mode === 'navigate'

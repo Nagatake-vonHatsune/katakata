@@ -189,9 +189,10 @@ const cases = {
     await styled(page, 'the app opens with its styles');
     next = { pages: true, rest: true };
     await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
-    await page.waitForFunction(async (old) => { const k = await caches.keys(); return k.length === 1 && k[0] !== old; }, first, { timeout: 20000 });
+    for (let i = 0; i < 100 && ((await names()) === first || (await names()).includes(' ')); i++) await page.waitForTimeout(200);
+    check((await names()) !== first && !(await names()).includes(' '), 'the whole update is on the phone, and the old copy is gone');
     await page.reload().catch(() => {});
-    await styled(page, 'the whole update is taken, with its styles');
+    await styled(page, 'the app opens with its styles again');
     check(await page.locator('link[href*="-next.css"]').count() > 0, 'and it is the new version');
     await page.waitForSelector('.today');
     check(await stored(page), 'the progress is still there');
