@@ -247,11 +247,6 @@ async function start(): Promise<void> {
   installFlag();
   if (!content.chapters.length) console.warn('No live content packs found.');
   render();
-  try {
-    sessionStorage.removeItem('kk-retry'); // the page opened: index.html may try again after a later update
-  } catch {
-    /* no session storage: the page doesn't retry either */
-  }
   if ('serviceWorker' in navigator && import.meta.env.PROD) {
     navigator.serviceWorker.register('./sw.js').catch((e) => console.warn('SW registration failed', e));
   }

@@ -92,6 +92,21 @@ function guruPlugin(): Plugin {
   };
 }
 
+/** Puts src/page-guard.js at the top of both pages, in the page itself: it has to be there when a file is not. */
+function pageGuardPlugin(): Plugin {
+  const mark = '<!-- page-guard -->';
+  return {
+    name: 'katakata-page-guard',
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html) {
+        if (!html.includes(mark)) throw new Error(`a page has no ${mark}`);
+        return html.replace(mark, () => `<script>\n${readFileSync(join(root, 'src', 'page-guard.js'), 'utf8')}</script>`);
+      },
+    },
+  };
+}
+
 /** Writes dist/sw.js with a precache list of every built file (offline after first visit). */
 function serviceWorkerPlugin(): Plugin {
   let outDir = 'dist';
@@ -108,9 +123,9 @@ function serviceWorkerPlugin(): Plugin {
         .sort();
       const hash = createHash('sha256');
       for (const f of files) hash.update(f).update(readFileSync(join(outDir, f)));
-      const version = hash.digest('hex').slice(0, 12);
-      const urls = files.map((f) => './' + f.replace(/(^|\/)index\.html$/, '$1'));
       const template = readFileSync(join(root, 'src', 'sw-template.js'), 'utf8');
+      const version = hash.update(template).digest('hex').slice(0, 12); // a new worker never shares its cache with the one before
+      const urls = files.map((f) => './' + f.replace(/(^|\/)index\.html$/, '$1'));
       writeFileSync(
         join(outDir, 'sw.js'),
         template.replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(urls, null, 0)),
@@ -124,7 +139,7 @@ const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 export default defineConfig({
   base: './',
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
-  plugins: [contentPlugin(), guruPlugin(), serviceWorkerPlugin()],
+  plugins: [contentPlugin(), guruPlugin(), pageGuardPlugin(), serviceWorkerPlugin()],
   build: {
     target: 'es2020',
     rollupOptions: {
