@@ -1,0 +1,331 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 18,
+  "title": {
+    "text": "Then and now",
+    "meaning": {
+      "ja": "昔と今",
+      "ms": "Dulu dan sekarang"
+    }
+  },
+  "setting": {
+    "en": "A magazine at the station: people of our city talk about their lives.",
+    "ja": "駅に置いてある雑誌より：街の人が自分の人生を語ります。",
+    "ms": "Sebuah majalah di stesen: orang bandar kita bercerita tentang hidup mereka."
+  },
+  "patterns": [
+    "en-c18-f01",
+    "en-c18-f02",
+    "en-c18-f03",
+    "en-c18-f05",
+    "en-c18-f06"
+  ],
+  "pools": {
+    "place": [
+      {
+        "text": "on an island near Penang",
+        "meaning": {
+          "ja": "ペナン近くの島",
+          "ms": "sebuah pulau dekat Pulau Pinang"
+        }
+      },
+      {
+        "text": "in a small town in the mountains",
+        "meaning": {
+          "ja": "山の中の小さな町",
+          "ms": "sebuah pekan kecil di pergunungan"
+        }
+      },
+      {
+        "text": "in a village near Ipoh",
+        "meaning": {
+          "ja": "イポー近くの村",
+          "ms": "sebuah kampung dekat Ipoh"
+        }
+      }
+    ],
+    "job": [
+      {
+        "text": "a bus driver",
+        "meaning": {
+          "ja": "バスの運転手",
+          "ms": "pemandu bas"
+        }
+      },
+      {
+        "text": "a nurse",
+        "meaning": {
+          "ja": "看護師",
+          "ms": "jururawat"
+        }
+      },
+      {
+        "text": "a cook",
+        "meaning": {
+          "ja": "料理人",
+          "ms": "tukang masak"
+        }
+      }
+    ],
+    "said": [
+      {
+        "text": "the city was too noisy",
+        "meaning": {
+          "ja": "都会はうるさすぎる",
+          "ms": "bandar terlalu bising"
+        }
+      },
+      {
+        "text": "the job was too difficult",
+        "meaning": {
+          "ja": "その仕事は難しすぎる",
+          "ms": "kerja itu terlalu susah"
+        }
+      },
+      {
+        "text": "I was too young to leave home",
+        "meaning": {
+          "ja": "家を出るには若すぎる",
+          "ms": "saya terlalu muda untuk meninggalkan rumah"
+        }
+      }
+    ],
+    "goal": [
+      {
+        "text": "to open my own shop",
+        "meaning": {
+          "ja": "自分の店を開くこと",
+          "ms": "membuka kedai sendiri"
+        }
+      },
+      {
+        "text": "to teach young people",
+        "meaning": {
+          "ja": "若い人に教えること",
+          "ms": "mengajar orang muda"
+        }
+      },
+      {
+        "text": "to buy a house for my parents",
+        "meaning": {
+          "ja": "両親に家を買うこと",
+          "ms": "membeli rumah untuk ibu bapa saya"
+        }
+      }
+    ],
+    "miss": [
+      {
+        "text": "the quiet nights",
+        "meaning": {
+          "ja": "静かな夜",
+          "ms": "malam yang tenang"
+        }
+      },
+      {
+        "text": "my mother's cooking",
+        "meaning": {
+          "ja": "母の料理",
+          "ms": "masakan emak saya"
+        }
+      },
+      {
+        "text": "swimming in the river",
+        "meaning": {
+          "ja": "川で泳ぐこと",
+          "ms": "berenang di sungai"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "I used to live {place}. There was one shop and one bus a day, and everyone knew my name.",
+      "meaning": {
+        "ja": "昔は{place}に住んでいました。店は一軒、バスは一日に一本で、みんなが私の名前を知っていました。",
+        "ms": "Dulu saya tinggal di {place}. Ada satu kedai dan satu bas sehari, dan semua orang tahu nama saya."
+      }
+    },
+    {
+      "text": "When I was twenty, I came to KL to become {job}. My father said that {said}.",
+      "meaning": {
+        "ja": "二十歳の時、{job}になるためにKLへ来ました。父は「{said}」と言いました。",
+        "ms": "Semasa berumur dua puluh tahun, saya datang ke KL untuk menjadi {job}. Bapa saya kata {said}."
+      }
+    },
+    {
+      "text": "At first, it was hard. I didn't know anyone, and I wasn't confident enough to ask for help.",
+      "meaning": {
+        "ja": "最初は大変でした。知り合いもなく、助けを求める自信もありませんでした。",
+        "ms": "Pada mulanya, memang susah. Saya tidak kenal sesiapa dan tidak cukup yakin untuk meminta tolong."
+      }
+    },
+    {
+      "text": "Nowadays, I feel at home here, although I still miss {miss}.",
+      "meaning": {
+        "ja": "今ではここが自分の家のようですが、{miss}は今でも恋しいです。",
+        "ms": "Sekarang saya berasa seperti di rumah sendiri di sini, walaupun saya masih rindu {miss}."
+      }
+    },
+    {
+      "text": "My goal is {goal}. As far as I know, there is no age when it is too late to start.",
+      "meaning": {
+        "ja": "私の目標は{goal}です。始めるのに遅すぎる年はないと思っています。",
+        "ms": "Matlamat saya ialah {goal}. Setahu saya, tiada umur yang terlalu lewat untuk bermula."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where did this person use to live?",
+          "ja": "この人は昔どこに住んでいましたか。",
+          "ms": "Di manakah orang ini tinggal dahulu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "job",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the new job?",
+          "ja": "新しい仕事は何でしたか。",
+          "ms": "Apakah kerja baharunya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "said",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the father say?",
+          "ja": "お父さんは何と言いましたか。",
+          "ms": "Apakah kata bapanya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "miss",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this person miss?",
+          "ja": "何が恋しいですか。",
+          "ms": "Apakah yang dia rindui?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "goal",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the goal?",
+          "ja": "目標は何ですか。",
+          "ms": "Apakah matlamatnya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "This person still lives {place}.",
+        "meaning": {
+          "en": "Home is still {place}.",
+          "ja": "今も{place}に住んでいます。",
+          "ms": "Orang ini masih tinggal di {place}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why was it hard at first?",
+          "ja": "最初はなぜ大変でしたか。",
+          "ms": "Mengapakah susah pada mulanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "There were too many shops.",
+          "meaning": {
+            "en": "It was noisy.",
+            "ja": "店が多すぎたから。",
+            "ms": "Terlalu banyak kedai."
+          }
+        },
+        {
+          "text": "This person knew nobody and was shy.",
+          "meaning": {
+            "en": "No help came.",
+            "ja": "知り合いがなく、内気だったから。",
+            "ms": "Orang ini tiada kenalan dan malu."
+          }
+        },
+        {
+          "text": "The father came, too.",
+          "meaning": {
+            "en": "They lived together.",
+            "ja": "お父さんも来たから。",
+            "ms": "Bapanya datang juga."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the last sentence mean?",
+          "ja": "最後の文はどういう意味ですか。",
+          "ms": "Apakah maksud ayat terakhir?"
+        }
+      },
+      "options": [
+        {
+          "text": "Only young people can learn.",
+          "meaning": {
+            "en": "After twenty, it's too late.",
+            "ja": "若い人だけが学べる。",
+            "ms": "Hanya orang muda boleh belajar."
+          }
+        },
+        {
+          "text": "This person is too old now.",
+          "meaning": {
+            "en": "The goal is lost.",
+            "ja": "もう年を取りすぎた。",
+            "ms": "Orang ini sudah terlalu tua."
+          }
+        },
+        {
+          "text": "You can start something new at any age.",
+          "meaning": {
+            "en": "It is never too late.",
+            "ja": "何歳でも新しいことを始められる。",
+            "ms": "Pada umur berapa pun, kita boleh memulakan sesuatu."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,332 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 16,
+  "part": 2,
+  "title": {
+    "text": "A letter under the door",
+    "meaning": {
+      "ja": "ドアの下の手紙",
+      "ms": "Surat di bawah pintu"
+    }
+  },
+  "setting": {
+    "en": "Ms Devi comes home and finds a letter from a neighbour.",
+    "ja": "デヴィさんが帰宅すると、近所の人からの手紙がありました。",
+    "ms": "Cik Devi balik rumah dan menjumpai surat daripada jirannya."
+  },
+  "patterns": [
+    "en-c16-f01",
+    "en-c16-f02",
+    "en-c16-f03",
+    "en-c16-f05",
+    "en-c16-f06"
+  ],
+  "pools": {
+    "who": [
+      {
+        "text": "my son",
+        "meaning": {
+          "ja": "息子",
+          "ms": "anak lelaki saya"
+        }
+      },
+      {
+        "text": "my cousin",
+        "meaning": {
+          "ja": "いとこ",
+          "ms": "sepupu saya"
+        }
+      },
+      {
+        "text": "my father",
+        "meaning": {
+          "ja": "父",
+          "ms": "bapa saya"
+        }
+      }
+    ],
+    "doing": [
+      {
+        "text": "riding a bicycle",
+        "meaning": {
+          "ja": "自転車に乗って",
+          "ms": "menunggang basikal"
+        }
+      },
+      {
+        "text": "moving a big table",
+        "meaning": {
+          "ja": "大きなテーブルを運んで",
+          "ms": "mengalihkan meja besar"
+        }
+      },
+      {
+        "text": "fixing his car",
+        "meaning": {
+          "ja": "車を直して",
+          "ms": "membaiki keretanya"
+        }
+      }
+    ],
+    "thing": [
+      {
+        "text": "your window",
+        "meaning": {
+          "ja": "お宅の窓",
+          "ms": "tingkap anda"
+        }
+      },
+      {
+        "text": "your motorbike",
+        "meaning": {
+          "ja": "あなたのバイク",
+          "ms": "motosikal anda"
+        }
+      },
+      {
+        "text": "your door",
+        "meaning": {
+          "ja": "お宅のドア",
+          "ms": "pintu anda"
+        }
+      }
+    ],
+    "pay": [
+      {
+        "text": "a hundred ringgit",
+        "meaning": {
+          "ja": "100リンギット",
+          "ms": "seratus ringgit"
+        }
+      },
+      {
+        "text": "two hundred ringgit",
+        "meaning": {
+          "ja": "200リンギット",
+          "ms": "dua ratus ringgit"
+        }
+      },
+      {
+        "text": "fifty ringgit",
+        "meaning": {
+          "ja": "50リンギット",
+          "ms": "lima puluh ringgit"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "seven",
+        "meaning": {
+          "ja": "7時",
+          "ms": "pukul tujuh"
+        }
+      },
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8時",
+          "ms": "pukul lapan"
+        }
+      },
+      {
+        "text": "nine",
+        "meaning": {
+          "ja": "9時",
+          "ms": "pukul sembilan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "To our neighbour: I'm writing to apologise. This afternoon, {who} was {doing} outside when he hit {thing} by accident.",
+      "meaning": {
+        "ja": "ご近所の方へ。お詫びのためにこれを書いています。今日の午後、{who}が外で{doing}いて、うっかり{thing}にぶつけてしまいました。",
+        "ms": "Jiran yang dihormati, saya menulis untuk meminta maaf. Petang tadi, {who} sedang {doing} di luar apabila dia terlanggar {thing}."
+      }
+    },
+    {
+      "text": "He isn't injured, but he feels very bad about it, and he was afraid to tell me.",
+      "meaning": {
+        "ja": "本人にけがはありませんが、とても反省していて、怖くて私に言えなかったそうです。",
+        "ms": "Dia tidak cedera, tetapi dia sangat kesal dan takut hendak memberitahu saya."
+      }
+    },
+    {
+      "text": "We came to your door at {time}, but nobody answered.",
+      "meaning": {
+        "ja": "{time}にお宅へ伺いましたが、どなたも出られませんでした。",
+        "ms": "Kami datang ke pintu anda pada {time}, tetapi tiada sesiapa menjawab."
+      }
+    },
+    {
+      "text": "There is {pay} in this letter. If you need more to fix it, please tell us.",
+      "meaning": {
+        "ja": "この手紙に{pay}を入れました。修理にもっと必要でしたら、お知らせください。",
+        "ms": "Ada {pay} di dalam surat ini. Kalau perlu lebih untuk membaikinya, tolong beritahu kami."
+      }
+    },
+    {
+      "text": "It was our fault, and we are really sorry. We live upstairs, in unit 7-2.",
+      "meaning": {
+        "ja": "私たちのせいです。本当に申し訳ありません。上の階の7-2に住んでいます。",
+        "ms": "Ini salah kami, dan kami betul-betul minta maaf. Kami tinggal di tingkat atas, unit 7-2."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who hit something?",
+          "ja": "だれがぶつけましたか。",
+          "ms": "Siapakah yang melanggar sesuatu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "doing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was he doing when it happened?",
+          "ja": "その時、何をしていましたか。",
+          "ms": "Apakah yang sedang dia buat apabila ia berlaku?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did he hit?",
+          "ja": "何にぶつけましたか。",
+          "ms": "Apakah yang dia langgar?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did they come to the door?",
+          "ja": "何時に来ましたか。",
+          "ms": "Pukul berapakah mereka datang ke pintu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "pay",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much money is in the letter?",
+          "ja": "手紙にいくら入っていますか。",
+          "ms": "Berapakah wang di dalam surat itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "thing",
+      "q": {
+        "text": "He hit {thing} because he was angry.",
+        "meaning": {
+          "en": "He wanted to hit {thing}.",
+          "ja": "怒っていて{thing}にぶつけました。",
+          "ms": "Dia melanggar {thing} kerana marah."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do they write a letter?",
+          "ja": "なぜ手紙を書きましたか。",
+          "ms": "Mengapakah mereka menulis surat?"
+        }
+      },
+      "options": [
+        {
+          "text": "They don't want to meet her.",
+          "meaning": {
+            "en": "They feel shy.",
+            "ja": "会いたくないから。",
+            "ms": "Mereka tidak mahu berjumpa dengannya."
+          }
+        },
+        {
+          "text": "They want her to pay.",
+          "meaning": {
+            "en": "It was her fault.",
+            "ja": "払ってほしいから。",
+            "ms": "Mereka mahu dia membayar."
+          }
+        },
+        {
+          "text": "She wasn't at home when they came.",
+          "meaning": {
+            "en": "The door stayed closed.",
+            "ja": "伺った時、留守だったから。",
+            "ms": "Dia tiada di rumah semasa mereka datang."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can she do if the money isn't enough?",
+          "ja": "お金が足りない時はどうしますか。",
+          "ms": "Apakah yang boleh dia buat jika wang itu tidak cukup?"
+        }
+      },
+      "options": [
+        {
+          "text": "Tell the family upstairs.",
+          "meaning": {
+            "en": "They will pay more.",
+            "ja": "上の階の家族に伝える。",
+            "ms": "Beritahu keluarga di tingkat atas."
+          }
+        },
+        {
+          "text": "Call the police.",
+          "meaning": {
+            "en": "It was on purpose.",
+            "ja": "警察に電話する。",
+            "ms": "Telefon polis."
+          }
+        },
+        {
+          "text": "Nothing. They will move soon.",
+          "meaning": {
+            "en": "It's too late.",
+            "ja": "何もできない。もうすぐ引っ越すから。",
+            "ms": "Tiada apa-apa. Mereka akan berpindah."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

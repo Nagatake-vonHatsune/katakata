@@ -4,7 +4,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { packs } from 'virtual:katakata-content';
 import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../../src/core/bacaan';
 import { activities, buildSlides } from '../../src/core/classroom';
-import { firstStepsUrl } from '../../src/core/bridge';
+import { firstStepsUrl, SCENES, sceneUrl } from '../../src/core/bridge';
+import hsIndex from '../../content/concepts/hanashishou-index.json';
 import { content, contentFor, setCourse, withCourse } from '../../src/core/content';
 import { course, COURSES, courseAvailable, readRoute, routeIn, savedCourse, stampCourse } from '../../src/core/course';
 import { setLang, t } from '../../src/core/i18n';
@@ -266,5 +267,17 @@ describe('links from the English course to Hanashishou', () => {
       else expect(new URLSearchParams(url!.split('?')[1]).get('back')).toBe(`#/en/sedia/${n}`);
     }
     expect(firstStepsUrl(10)).toBeNull();
+  });
+  it('chapters 10 to 18 each lead to a scene that Hanashishou has, and the way back is that chapter', () => {
+    const packs = hsIndex.episodes as Record<string, Record<string, unknown>>;
+    for (let n = 10; n <= 18; n++) {
+      const [pack, episode] = SCENES[n].split('/');
+      expect(packs[pack]?.[episode], SCENES[n]).toBeTruthy();
+      const url = sceneUrl(n)!;
+      expect(url).toContain(`#/play/${SCENES[n]}?target=en&`);
+      expect(new URLSearchParams(url.split('?')[1]).get('back')).toBe(`#/en/sedia/${n}`);
+    }
+    expect(sceneUrl(9)).toBeNull();
+    expect(sceneUrl(10, 'ja')).toBeNull();
   });
 });

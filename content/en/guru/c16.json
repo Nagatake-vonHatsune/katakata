@@ -1,0 +1,327 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "en",
+ "id": "g16",
+ "chapter": 16,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can tell a short story about an accident or a mistake.",
+   "ja": "事故や失敗について短い話ができる。",
+   "ms": "Saya boleh menceritakan kemalangan atau kesilapan dengan ringkas."
+  },
+  {
+   "en": "I can say what I was doing when something happened.",
+   "ja": "何かが起きた時に何をしていたか言える。",
+   "ms": "Saya boleh menyatakan apa yang sedang saya buat apabila sesuatu berlaku."
+  },
+  {
+   "en": "I can say sorry for an accident, and answer kindly.",
+   "ja": "わざとでないことを謝り、やさしく答えられる。",
+   "ms": "Saya boleh meminta maaf dan membalas dengan baik."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "I was cooking when the phone rang.",
+   "patterns": [
+    "f01",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "What were you doing when the lights went off?",
+     "b": "I was having dinner."
+    },
+    {
+     "a": "What happened to your knee?",
+     "b": "I fell when I was running for the bus."
+    },
+    {
+     "a": "Was it raining?",
+     "b": "Yes, and the road was slippery."
+    }
+   ],
+   "note": {
+    "en": "The long action takes was or were + -ing; the short one takes the simple past. The long one is the place, and the short one is the news: «I was cooking when the phone rang».",
+    "ja": "長く続いていた動作は was・were + 〜ing、短い出来事は過去形。長い方が場面、短い方がニュースです：「I was cooking when the phone rang」。",
+    "ms": "Perbuatan lama: was atau were + -ing; yang sekejap: kala lampau. Yang lama ialah latar, yang sekejap ialah berita: «I was cooking when the phone rang»."
+   },
+   "watch": {
+    "en": "‹I was cook when …›, ‹I cooking when …›, and -ing for everything: ‹He was falling and was breaking his arm›.",
+    "ja": "‹I was cook when …›‹I cooking when …›。何でも -ing にする‹He was falling and was breaking his arm›。",
+    "ms": "‹I was cook when …›, ‹I cooking when …›, dan -ing untuk semuanya: ‹He was falling and was breaking his arm›."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "While I was waiting, it got dark.",
+   "patterns": [
+    "f02"
+   ],
+   "qa": [
+    {
+     "a": "What did you do while you were waiting?",
+     "b": "I read a book."
+    },
+    {
+     "a": "When did you lose your wallet?",
+     "b": "While I was running, I think."
+    },
+    {
+     "a": "Did anyone call while I was out?",
+     "b": "Yes, Mr Lim did."
+    }
+   ],
+   "note": {
+    "en": "while comes before the long action, when before the short one. during needs a noun: «during the meeting», «while we were talking».",
+    "ja": "while は長い動作の前、when は短い出来事の前。during の後は名詞です：「during the meeting」「while we were talking」。",
+    "ms": "while sebelum perbuatan lama, when sebelum yang sekejap. during memerlukan kata nama: «during the meeting», «while we were talking»."
+   },
+   "watch": {
+    "en": "‹During I was waiting› (〜の間に, ‹semasa›: English has two words).",
+    "ja": "‹During I was waiting›（「〜の間に」は英語では二つの語に分かれます）。",
+    "ms": "‹During I was waiting› (‹semasa›: bahasa Inggeris ada dua perkataan)."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "I've cut my finger. I've hurt myself.",
+   "patterns": [
+    "f04",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "Are you all right?",
+     "b": "Not really. I've hurt my back."
+    },
+    {
+     "a": "Did he hurt himself?",
+     "b": "No, luckily he's fine."
+    },
+    {
+     "a": "Did you make this yourself?",
+     "b": "Yes, I did. Do you like it?"
+    }
+   ],
+   "note": {
+    "en": "News that matters now: «I've cut my finger» (look, there is blood). With a time, it is a story: «I cut my finger yesterday». Same person twice: «I hurt myself».",
+    "ja": "今に関係する知らせは「I've cut my finger」（ほら、血が出ています）。時を言えば話になります：「I cut my finger yesterday」。同じ人が二度なら「I hurt myself」。",
+    "ms": "Berita yang penting sekarang: «I've cut my finger» (ada darah). Dengan masa, ia cerita: «I cut my finger yesterday». Orang yang sama: «I hurt myself»."
+   },
+   "watch": {
+    "en": "‹I've cut my finger yesterday›, ‹I hurt me›, and ‹hisself›.",
+    "ja": "‹I've cut my finger yesterday›や‹I hurt me›、‹hisself›と言うこと。",
+    "ms": "‹I've cut my finger yesterday›, ‹I hurt me›, dan ‹hisself›."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "I didn't mean to. – Never mind.",
+   "patterns": [
+    "f05",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "Did you do this on purpose?",
+     "b": "No, it was an accident. I'm really sorry."
+    },
+    {
+     "a": "I've lost your umbrella. I'm so sorry!",
+     "b": "Never mind. It was only five ringgit."
+    },
+    {
+     "a": "Whose fault was it?",
+     "b": "Mine. I wasn't looking."
+    }
+   ],
+   "note": {
+    "en": "Three steps in a good apology: say sorry, say what happened, say what you will do: «I'm so sorry. I've spilt coffee on your book. I'll buy you a new one».",
+    "ja": "良い謝り方は三段階。謝る、何があったか言う、どうするか言う：「I'm so sorry. I've spilt coffee on your book. I'll buy you a new one」。",
+    "ms": "Tiga langkah: minta maaf, nyatakan apa yang berlaku, nyatakan apa yang akan dibuat: «I'm so sorry. I've spilt coffee on your book. I'll buy you a new one»."
+   },
+   "watch": {
+    "en": "‹I don't mean it› for something already done, and ‹Never mind› from the person who broke the thing.",
+    "ja": "もうしてしまったことに‹I don't mean it›と言うこと。壊した本人が‹Never mind›と言うこと。",
+    "ms": "‹I don't mean it› untuk perkara yang sudah berlaku, dan ‹Never mind› daripada orang yang merosakkannya."
+   },
+   "drill": "d"
+  },
+  {
+   "id": "e",
+   "title": "Suddenly … Luckily … Finally …",
+   "patterns": [
+    "f01",
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "And then what happened?",
+     "b": "Suddenly, someone shouted."
+    },
+    {
+     "a": "Was anyone injured?",
+     "b": "Luckily, nobody was."
+    },
+    {
+     "a": "What happened after that?",
+     "b": "Finally, we got home at midnight."
+    }
+   ],
+   "note": {
+    "en": "One word at the start tells the listener what is coming. Two or three in a story are enough.",
+    "ja": "文の初めの一語で、次に何が来るかが伝わります。一つの話に二つか三つで十分です。",
+    "ms": "Satu perkataan di awal memberitahu apa yang akan datang. Dua atau tiga dalam satu cerita sudah cukup."
+   },
+   "watch": {
+    "en": "‹Suddenly› in every sentence, and ‹Lucky, he was fine›.",
+    "ja": "毎回‹Suddenly›と言うこと。‹Lucky, he was fine›（正しくは Luckily）。",
+    "ms": "‹Suddenly› dalam setiap ayat, dan ‹Lucky, he was fine› (sepatutnya Luckily)."
+   },
+   "drill": "e"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "fell, hurt",
+   "lines": [
+    "I fell and hurt my knee."
+   ],
+   "note": {
+    "en": "Teeth on the lip for f. One long relaxed vowel in hurt: ‹hert›, not ‹haato›. The k in knee is silent.",
+    "ja": "f は下唇に歯を軽く当てます。hurt は力を抜いた長い母音で、‹ハート›ではありません。knee の k は読みません。",
+    "ms": "Gigi pada bibir untuk f. hurt: satu vokal panjang yang santai, bukan ‹hat›. Huruf k dalam knee tidak berbunyi."
+   }
+  },
+  {
+   "focus": "was",
+   "lines": [
+    "What was he doing? He was running."
+   ],
+   "note": {
+    "en": "In a sentence was is short and weak: ‹wəz›. Keep the power for doing and running.",
+    "ja": "文の中の was は短く弱く‹ワズ›。強く言うのは doing と running です。",
+    "ms": "Dalam ayat, was pendek dan lemah. Tekankan doing dan running."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "In the office on Monday morning. Hafiz has a plaster on his hand.",
+   "ja": "月曜の朝のオフィス。ハフィズさんは手にばんそうこうをしている。",
+   "ms": "Di pejabat pada pagi Isnin. Tangan Hafiz berplaster."
+  },
+  "lines": [
+   {
+    "who": "Emi",
+    "text": "Hafiz! What [[happened]] to your hand?"
+   },
+   {
+    "who": "Hafiz",
+    "text": "I [[was]] cutting a durian when the knife slipped."
+   },
+   {
+    "who": "Emi",
+    "text": "Oh no! Did you hurt [[yourself]]?"
+   },
+   {
+    "who": "Hafiz",
+    "text": "No. [[Luckily]], it's only a small cut."
+   },
+   {
+    "who": "Emi",
+    "text": "Did you go to the clinic?"
+   },
+   {
+    "who": "Hafiz",
+    "text": "Yes. And [[while]] I was waiting, I fell asleep and missed my number!"
+   },
+   {
+    "who": "Emi",
+    "text": "Never [[mind]]. How was the durian?"
+   }
+  ],
+  "change": {
+   "en": "Change it: Hafiz fell from a ladder while he was painting.",
+   "ja": "条件を変える：ハフィズさんはペンキを塗っていて、はしごから落ちた。",
+   "ms": "Ubah: Hafiz jatuh dari tangga semasa mengecat."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "Something bad happened to a thing that your friend lent you. Say sorry, explain what happened, and say what you will do.",
+   "ja": "友達に借りた物に困ったことが起きた。謝り、何があったか説明し、どうするか言う。",
+   "ms": "Sesuatu berlaku pada barang yang dipinjam daripada kawan. Minta maaf, terangkan dan nyatakan apa yang akan dibuat."
+  },
+  "b": {
+   "en": "It was your thing. Ask three questions: when, how, what were you doing? Then answer kindly.",
+   "ja": "あなたの物だった。いつ、どうして、何をしていたか、三つ質問してから、やさしく答える。",
+   "ms": "Itu barang anda. Tanya tiga soalan: bila, bagaimana, sedang buat apa? Kemudian balas dengan baik."
+  },
+  "after": {
+   "en": "Tell the class your partner's story in four sentences: at first, suddenly, luckily, finally.",
+   "ja": "相手の話を四つの文でクラスに伝える：at first、suddenly、luckily、finally。",
+   "ms": "Ceritakan kisah pasangan anda dalam empat ayat: at first, suddenly, luckily, finally."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write about a small accident or a mistake that you remember (six to eight sentences). Say what you were doing, what happened, and how it ended.",
+   "ja": "覚えている小さな事故や失敗について書く（6〜8文）。何をしていて、何が起き、どうなったか。",
+   "ms": "Tulis tentang kemalangan kecil atau kesilapan yang anda ingat (enam hingga lapan ayat): sedang buat apa, apa yang berlaku, bagaimana berakhir."
+  },
+  "model": "Last month, I was having lunch with my new boss. I wanted to show him a photo, but while I was looking for my phone, I hit my glass. The juice went all over his white shirt! At first, he said nothing, and I was very embarrassed. Then he laughed and said, “Never mind. I never liked this shirt.” Now we have lunch together every week."
+ },
+ "culture": {
+  "en": "After a small road accident in Malaysia, people stop where it is safe, take photos, and exchange names and phone numbers. A police report must be made within 24 hours.",
+  "ja": "マレーシアで小さな交通事故が起きたら、安全な所に止まり、写真を撮り、名前と電話番号を交換します。警察への届け出は24時間以内に必要です。",
+  "ms": "Selepas kemalangan kecil di Malaysia, orang berhenti di tempat selamat, mengambil gambar, dan bertukar nama serta nombor telefon. Laporan polis mesti dibuat dalam masa 24 jam."
+ },
+ "test": [
+  {
+   "prompt": "I was cooking ___ the phone rang.",
+   "answer": "when"
+  },
+  {
+   "prompt": "They ___ sleeping when we came home.",
+   "answer": "were"
+  },
+  {
+   "prompt": "___ I was waiting, it got dark.",
+   "answer": "While"
+  },
+  {
+   "prompt": "What ___ to your finger?",
+   "answer": "happened"
+  },
+  {
+   "prompt": "He cut ___ with a knife.",
+   "answer": "himself"
+  },
+  {
+   "prompt": "I'm sorry. I didn't ___ to wake you up.",
+   "answer": "mean"
+  },
+  {
+   "prompt": "It wasn't on purpose. It was an ___.",
+   "answer": "accident"
+  },
+  {
+   "prompt": "I fell, but ___, I wasn't hurt.",
+   "answer": "luckily",
+   "cue": {
+    "en": "good news",
+    "ja": "良い知らせ",
+    "ms": "berita baik"
+   }
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 10,
+  "title": {
+    "text": "A new colleague",
+    "meaning": {
+      "ja": "新しい同僚",
+      "ms": "Rakan sekerja baharu"
+    }
+  },
+  "setting": {
+    "en": "Mei Ling writes about a new person in her office.",
+    "ja": "メイ・リンさんが、オフィスの新しい人について書いています。",
+    "ms": "Mei Ling menulis tentang orang baharu di pejabatnya."
+  },
+  "patterns": [
+    "en-c10-f01",
+    "en-c10-f03",
+    "en-c10-f05",
+    "en-c10-f06"
+  ],
+  "pools": {
+    "city": [
+      {
+        "text": "Osaka",
+        "meaning": {
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      },
+      {
+        "text": "Nagoya",
+        "meaning": {
+          "ja": "名古屋",
+          "ms": "Nagoya"
+        }
+      },
+      {
+        "text": "Sapporo",
+        "meaning": {
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      }
+    ],
+    "years": [
+      {
+        "text": "two years",
+        "meaning": {
+          "ja": "2年",
+          "ms": "dua tahun"
+        }
+      },
+      {
+        "text": "three years",
+        "meaning": {
+          "ja": "3年",
+          "ms": "tiga tahun"
+        }
+      },
+      {
+        "text": "six years",
+        "meaning": {
+          "ja": "6年",
+          "ms": "enam tahun"
+        }
+      }
+    ],
+    "where": [
+      {
+        "text": "Penang",
+        "meaning": {
+          "ja": "ペナン",
+          "ms": "Pulau Pinang"
+        }
+      },
+      {
+        "text": "Ipoh",
+        "meaning": {
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "Melaka",
+        "meaning": {
+          "ja": "ムラカ",
+          "ms": "Melaka"
+        }
+      }
+    ],
+    "enjoy": [
+      {
+        "text": "cooking",
+        "meaning": {
+          "ja": "料理",
+          "ms": "memasak"
+        }
+      },
+      {
+        "text": "hiking",
+        "meaning": {
+          "ja": "ハイキング",
+          "ms": "mendaki"
+        }
+      },
+      {
+        "text": "taking photos",
+        "meaning": {
+          "ja": "写真を撮ること",
+          "ms": "mengambil gambar"
+        }
+      }
+    ],
+    "times": [
+      {
+        "text": "once",
+        "meaning": {
+          "ja": "1回",
+          "ms": "sekali"
+        }
+      },
+      {
+        "text": "twice",
+        "meaning": {
+          "ja": "2回",
+          "ms": "dua kali"
+        }
+      },
+      {
+        "text": "three times",
+        "meaning": {
+          "ja": "3回",
+          "ms": "tiga kali"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "We have a new colleague. His name is Kenji, and he was born in {city}.",
+      "meaning": {
+        "ja": "新しい同僚が来ました。名前はケンジさんで、{city}生まれです。",
+        "ms": "Kami ada rakan sekerja baharu. Namanya Kenji dan dia dilahirkan di {city}."
+      }
+    },
+    {
+      "text": "He has worked for our company for {years}, but this is his first job abroad.",
+      "meaning": {
+        "ja": "うちの会社で{years}働いていますが、海外で働くのは初めてです。",
+        "ms": "Dia sudah {years} bekerja dengan syarikat kami, tetapi ini kali pertama dia bekerja di luar negara."
+      }
+    },
+    {
+      "text": "He's very friendly, and he really enjoys {enjoy}.",
+      "meaning": {
+        "ja": "とても気さくで、{enjoy}が大好きです。",
+        "ms": "Dia sangat peramah dan suka {enjoy}."
+      }
+    },
+    {
+      "text": "He's been to {where} {times}, but he's never tried durian!",
+      "meaning": {
+        "ja": "{where}には{times}行ったことがありますが、ドリアンは食べたことがないそうです！",
+        "ms": "Dia sudah {times} pergi ke {where}, tetapi tidak pernah mencuba durian!"
+      }
+    },
+    {
+      "text": "Yesterday I told him about my cousin's stall. We're going to go there on Friday.",
+      "meaning": {
+        "ja": "昨日、いとこの屋台のことを話しました。金曜日に一緒に行く予定です。",
+        "ms": "Semalam saya memberitahunya tentang gerai sepupu saya. Kami akan pergi ke sana pada hari Jumaat."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was Kenji born?",
+          "ja": "ケンジさんはどこで生まれましたか。",
+          "ms": "Di manakah Kenji dilahirkan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "years",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long has he worked for the company?",
+          "ja": "会社でどのくらい働いていますか。",
+          "ms": "Sudah berapa lama dia bekerja dengan syarikat itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "enjoy",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he enjoy?",
+          "ja": "何を楽しんでいますか。",
+          "ms": "Apakah yang dia suka buat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "where",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which place has he been to?",
+          "ja": "どこに行ったことがありますか。",
+          "ms": "Tempat manakah yang pernah dia pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "times",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many times has he been there?",
+          "ja": "そこには何回行ったことがありますか。",
+          "ms": "Berapa kali dia pernah pergi ke sana?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "city",
+      "q": {
+        "text": "He was born in {city}.",
+        "meaning": {
+          "en": "Kenji was born in {city}.",
+          "ja": "{city}で生まれました。",
+          "ms": "Dia dilahirkan di {city}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "where",
+      "q": {
+        "text": "He's been to {where}.",
+        "meaning": {
+          "en": "Kenji went to {where} and came back.",
+          "ja": "{where}に行ったことがあります。",
+          "ms": "Dia pernah pergi ke {where}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is new for Kenji?",
+          "ja": "ケンジさんにとって初めてのことは何ですか。",
+          "ms": "Apakah perkara baharu bagi Kenji?"
+        }
+      },
+      "options": [
+        {
+          "text": "The company.",
+          "meaning": {
+            "en": "He started there this week.",
+            "ja": "会社。",
+            "ms": "Syarikat itu."
+          }
+        },
+        {
+          "text": "Taking photos.",
+          "meaning": {
+            "en": "He has no camera.",
+            "ja": "写真を撮ること。",
+            "ms": "Mengambil gambar."
+          }
+        },
+        {
+          "text": "Working in another country.",
+          "meaning": {
+            "en": "His other jobs were in Japan.",
+            "ja": "外国で働くこと。",
+            "ms": "Bekerja di negara lain."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What are they going to do on Friday?",
+          "ja": "金曜日に何をする予定ですか。",
+          "ms": "Apakah yang mereka akan buat pada hari Jumaat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Eat at a stall.",
+          "meaning": {
+            "en": "They will visit her cousin.",
+            "ja": "屋台で食べる。",
+            "ms": "Makan di gerai."
+          }
+        },
+        {
+          "text": "Climb a mountain.",
+          "meaning": {
+            "en": "They will go hiking.",
+            "ja": "山に登る。",
+            "ms": "Mendaki gunung."
+          }
+        },
+        {
+          "text": "Travel to Japan.",
+          "meaning": {
+            "en": "They will go by plane.",
+            "ja": "日本へ行く。",
+            "ms": "Pergi ke Jepun."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

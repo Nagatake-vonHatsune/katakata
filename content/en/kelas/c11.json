@@ -1,0 +1,1373 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c11",
+  "chapter": 11,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Have you finished yet?",
+    "ja": "もう終わりましたか",
+    "ms": "Sudah siapkah?"
+  },
+  "can": {
+    "en": "Say what is done and what is not done at work, ask for things politely, and talk about deadlines.",
+    "ja": "仕事で終わったこと・まだのことを言い、丁寧に頼み、締め切りについて話すことができます。",
+    "ms": "Menyatakan kerja yang sudah dan belum siap, meminta dengan sopan, dan bercakap tentang tarikh akhir."
+  },
+  "cards": [
+    {
+      "id": "en-c11-001",
+      "text": "already",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before now; it is done.",
+        "ja": "もう・すでに",
+        "ms": "sudah"
+      },
+      "note": {
+        "en": "“I've already sent it.” Put “already” after have or has.",
+        "ja": "have / has の後に置きます。I've already sent it.",
+        "ms": "Letak “already” selepas have atau has: “I've already sent it.”"
+      },
+      "near": [
+        "just"
+      ]
+    },
+    {
+      "id": "en-c11-002",
+      "text": "just",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A very short time ago.",
+        "ja": "たった今・〜したばかり",
+        "ms": "baru sahaja"
+      },
+      "note": {
+        "en": "“I've just arrived” = I arrived a minute ago.",
+        "ja": "I've just arrived は「今着いたばかり」です。",
+        "ms": "“I've just arrived” = saya baru sahaja sampai."
+      },
+      "near": [
+        "already"
+      ]
+    },
+    {
+      "id": "en-c11-003",
+      "text": "yet",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Until now; for questions and “not”.",
+        "ja": "（疑問文で）もう・（否定文で）まだ",
+        "ms": "lagi, sudah (dalam soalan), belum"
+      },
+      "note": {
+        "en": "At the end: “Have you finished yet?” “Not yet.”",
+        "ja": "文の最後に置きます。Have you finished yet? — Not yet.",
+        "ms": "Di hujung ayat: “Have you finished yet?” “Not yet.”"
+      }
+    },
+    {
+      "id": "en-c11-004",
+      "text": "could",
+      "pos": "verb",
+      "meaning": {
+        "en": "A polite “can”: Could you help me?",
+        "ja": "〜していただけますか（can の丁寧な形）",
+        "ms": "boleh (lebih sopan)"
+      },
+      "note": {
+        "en": "“Could you …?” is softer than “Can you …?” Add “please”.",
+        "ja": "Can you …? よりやわらかい言い方です。please を付けましょう。",
+        "ms": "“Could you …?” lebih lembut daripada “Can you …?” Tambah “please”."
+      }
+    },
+    {
+      "id": "en-c11-005",
+      "text": "can't",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Can not”: I can't open it.",
+        "ja": "〜できない",
+        "ms": "tidak boleh, tidak dapat"
+      },
+      "forms": [
+        "cannot"
+      ]
+    },
+    {
+      "id": "en-c11-006",
+      "text": "who",
+      "pos": "question word",
+      "meaning": {
+        "en": "It asks about a person: Who is she?",
+        "ja": "だれ",
+        "ms": "siapa"
+      }
+    },
+    {
+      "id": "en-c11-007",
+      "text": "way",
+      "pos": "noun",
+      "meaning": {
+        "en": "How you go to a place: the way to the station.",
+        "ja": "道・行き方",
+        "ms": "jalan, arah"
+      }
+    },
+    {
+      "id": "en-c11-008",
+      "text": "give",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something in someone's hand.",
+        "ja": "あげる・渡す",
+        "ms": "memberi"
+      },
+      "note": {
+        "en": "Two ways: “Give me the file” or “Give the file to me”.",
+        "ja": "語順は二つ：Give me the file / Give the file to me",
+        "ms": "Dua cara: “Give me the file” atau “Give the file to me”."
+      }
+    },
+    {
+      "id": "en-c11-009",
+      "text": "show",
+      "pos": "verb",
+      "meaning": {
+        "en": "To let someone see something.",
+        "ja": "見せる",
+        "ms": "menunjukkan"
+      }
+    },
+    {
+      "id": "en-c11-010",
+      "text": "email",
+      "pos": "noun",
+      "meaning": {
+        "en": "A letter on the computer.",
+        "ja": "メール",
+        "ms": "e-mel"
+      },
+      "near": [
+        "message"
+      ]
+    },
+    {
+      "id": "en-c11-011",
+      "text": "message",
+      "pos": "noun",
+      "meaning": {
+        "en": "Short words that you send by phone.",
+        "ja": "メッセージ",
+        "ms": "mesej"
+      },
+      "near": [
+        "email"
+      ]
+    },
+    {
+      "id": "en-c11-012",
+      "text": "file",
+      "pos": "noun",
+      "meaning": {
+        "en": "A report or a photo on a computer; also papers kept together.",
+        "ja": "ファイル",
+        "ms": "fail"
+      },
+      "near": [
+        "document",
+        "report"
+      ]
+    },
+    {
+      "id": "en-c11-013",
+      "text": "report",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper that says what happened or what you found.",
+        "ja": "報告書・レポート",
+        "ms": "laporan"
+      },
+      "near": [
+        "file",
+        "document"
+      ]
+    },
+    {
+      "id": "en-c11-014",
+      "text": "document",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper with information, at work or at a bank.",
+        "ja": "書類・文書",
+        "ms": "dokumen"
+      },
+      "near": [
+        "file",
+        "report"
+      ]
+    },
+    {
+      "id": "en-c11-015",
+      "text": "form",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper with empty lines for your name and other information.",
+        "ja": "申込書・用紙",
+        "ms": "borang"
+      }
+    },
+    {
+      "id": "en-c11-016",
+      "text": "deadline",
+      "pos": "noun",
+      "meaning": {
+        "en": "The latest time or date by which something must be done.",
+        "ja": "締め切り",
+        "ms": "tarikh akhir"
+      }
+    },
+    {
+      "id": "en-c11-017",
+      "text": "by tomorrow",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Tomorrow or before, not later.",
+        "ja": "明日までに",
+        "ms": "selewat-lewatnya esok"
+      },
+      "note": {
+        "en": "“By Friday” = on Friday or before. “Until Friday” = all the time to Friday.",
+        "ja": "by Friday は「金曜までに」、until Friday は「金曜までずっと」です。",
+        "ms": "“By Friday” = pada atau sebelum Jumaat. “Until Friday” = berterusan sehingga Jumaat."
+      }
+    },
+    {
+      "id": "en-c11-018",
+      "text": "as soon as possible",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Very soon; as fast as you can.",
+        "ja": "できるだけ早く",
+        "ms": "secepat mungkin"
+      }
+    },
+    {
+      "id": "en-c11-019",
+      "text": "meeting room",
+      "pos": "noun",
+      "meaning": {
+        "en": "The room at work where people meet.",
+        "ja": "会議室",
+        "ms": "bilik mesyuarat"
+      }
+    },
+    {
+      "id": "en-c11-020",
+      "text": "desk",
+      "pos": "noun",
+      "meaning": {
+        "en": "The table where you work.",
+        "ja": "机",
+        "ms": "meja kerja"
+      }
+    },
+    {
+      "id": "en-c11-021",
+      "text": "laptop",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small computer that you can take with you.",
+        "ja": "ノートパソコン",
+        "ms": "komputer riba"
+      }
+    },
+    {
+      "id": "en-c11-022",
+      "text": "printer",
+      "pos": "noun",
+      "meaning": {
+        "en": "It makes paper copies from a computer.",
+        "ja": "プリンター",
+        "ms": "pencetak"
+      }
+    },
+    {
+      "id": "en-c11-023",
+      "text": "print",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a paper copy from a computer.",
+        "ja": "印刷する",
+        "ms": "mencetak"
+      }
+    },
+    {
+      "id": "en-c11-024",
+      "text": "copy",
+      "pos": "noun",
+      "meaning": {
+        "en": "One more paper that is the same.",
+        "ja": "コピー・控え",
+        "ms": "salinan"
+      },
+      "near": [
+        "paper"
+      ]
+    },
+    {
+      "id": "en-c11-025",
+      "text": "paper",
+      "pos": "noun",
+      "meaning": {
+        "en": "You write or print on it.",
+        "ja": "紙",
+        "ms": "kertas"
+      },
+      "near": [
+        "copy"
+      ]
+    },
+    {
+      "id": "en-c11-026",
+      "text": "page",
+      "pos": "noun",
+      "meaning": {
+        "en": "One side of a paper in a book or a report.",
+        "ja": "ページ",
+        "ms": "muka surat, halaman"
+      }
+    },
+    {
+      "id": "en-c11-027",
+      "text": "use",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something with a thing: use a pen.",
+        "ja": "使う",
+        "ms": "menggunakan"
+      }
+    },
+    {
+      "id": "en-c11-028",
+      "text": "pen",
+      "pos": "noun",
+      "meaning": {
+        "en": "You write with it.",
+        "ja": "ペン",
+        "ms": "pen"
+      }
+    },
+    {
+      "id": "en-c11-029",
+      "text": "password",
+      "pos": "noun",
+      "meaning": {
+        "en": "Secret letters that open your computer.",
+        "ja": "パスワード",
+        "ms": "kata laluan"
+      }
+    },
+    {
+      "id": "en-c11-030",
+      "text": "boss",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who tells you what to do at work.",
+        "ja": "上司",
+        "ms": "bos, ketua"
+      }
+    },
+    {
+      "id": "en-c11-031",
+      "text": "team",
+      "pos": "noun",
+      "meaning": {
+        "en": "People who work or play together.",
+        "ja": "チーム",
+        "ms": "pasukan"
+      }
+    },
+    {
+      "id": "en-c11-032",
+      "text": "project",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big job with a plan and a deadline.",
+        "ja": "プロジェクト",
+        "ms": "projek"
+      }
+    },
+    {
+      "id": "en-c11-033",
+      "text": "problem",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that is wrong or difficult.",
+        "ja": "問題・困ったこと",
+        "ms": "masalah"
+      },
+      "near": [
+        "mistake"
+      ]
+    },
+    {
+      "id": "en-c11-034",
+      "text": "question",
+      "pos": "noun",
+      "meaning": {
+        "en": "You ask it, and you want an answer.",
+        "ja": "質問",
+        "ms": "soalan"
+      }
+    },
+    {
+      "id": "en-c11-035",
+      "text": "idea",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something new that you think of.",
+        "ja": "アイデア・考え",
+        "ms": "idea"
+      }
+    },
+    {
+      "id": "en-c11-036",
+      "text": "mistake",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you did wrong.",
+        "ja": "間違い・ミス",
+        "ms": "kesilapan"
+      },
+      "near": [
+        "problem"
+      ]
+    },
+    {
+      "id": "en-c11-037",
+      "text": "information",
+      "pos": "noun",
+      "meaning": {
+        "en": "Things that you want to know: times, names, prices.",
+        "ja": "情報",
+        "ms": "maklumat"
+      },
+      "note": {
+        "en": "No plural: “some information”, not “informations”.",
+        "ja": "複数形はありません。some information と言います。",
+        "ms": "Tiada bentuk jamak: “some information”."
+      }
+    },
+    {
+      "id": "en-c11-038",
+      "text": "ready",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can start or go now.",
+        "ja": "準備ができた",
+        "ms": "siap, bersedia"
+      }
+    },
+    {
+      "id": "en-c11-039",
+      "text": "correct",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Right; with no mistakes.",
+        "ja": "正しい",
+        "ms": "betul"
+      }
+    },
+    {
+      "id": "en-c11-040",
+      "text": "wrong",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not right; with a mistake.",
+        "ja": "間違った",
+        "ms": "salah"
+      }
+    },
+    {
+      "id": "en-c11-041",
+      "text": "something",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "One thing, but you don't say which.",
+        "ja": "何か",
+        "ms": "sesuatu"
+      },
+      "near": [
+        "anything"
+      ]
+    },
+    {
+      "id": "en-c11-042",
+      "text": "anything",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "“Something”, in questions and with “not”.",
+        "ja": "（疑問文・否定文で）何か・何も",
+        "ms": "apa-apa"
+      },
+      "near": [
+        "something"
+      ]
+    },
+    {
+      "id": "en-c11-043",
+      "text": "all",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Every one of them; not only some.",
+        "ja": "すべての",
+        "ms": "semua"
+      }
+    },
+    {
+      "id": "en-c11-044",
+      "text": "open",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a door, file or shop open.",
+        "ja": "開ける・開く",
+        "ms": "membuka"
+      }
+    },
+    {
+      "id": "en-c11-045",
+      "text": "close",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a door, file or shop closed.",
+        "ja": "閉める・閉じる",
+        "ms": "menutup"
+      }
+    },
+    {
+      "id": "en-c11-046",
+      "text": "write",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make words with a pen or a computer.",
+        "ja": "書く",
+        "ms": "menulis"
+      }
+    },
+    {
+      "id": "en-c11-047",
+      "text": "ask",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say a question to someone.",
+        "ja": "たずねる・頼む",
+        "ms": "bertanya, meminta"
+      },
+      "note": {
+        "en": "No “to”: “Ask her”, not “Ask to her”.",
+        "ja": "to は付けません。Ask her. と言います。",
+        "ms": "Tanpa “to”: “Ask her”, bukan “Ask to her”."
+      }
+    },
+    {
+      "id": "en-c11-048",
+      "text": "answer",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say or write something after a question.",
+        "ja": "答える",
+        "ms": "menjawab"
+      }
+    },
+    {
+      "id": "en-c11-049",
+      "text": "check",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look again and see if it is right.",
+        "ja": "確認する",
+        "ms": "menyemak"
+      }
+    },
+    {
+      "id": "en-c11-050",
+      "text": "change",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something different.",
+        "ja": "変える",
+        "ms": "mengubah, menukar"
+      }
+    },
+    {
+      "id": "en-c11-051",
+      "text": "choose",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take the one that you want.",
+        "ja": "選ぶ",
+        "ms": "memilih"
+      }
+    },
+    {
+      "id": "en-c11-052",
+      "text": "borrow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take something now and give it back later.",
+        "ja": "借りる",
+        "ms": "meminjam"
+      },
+      "near": [
+        "lend"
+      ]
+    },
+    {
+      "id": "en-c11-053",
+      "text": "lend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give something for a short time.",
+        "ja": "貸す",
+        "ms": "meminjamkan"
+      },
+      "note": {
+        "en": "I borrow from you; you lend to me. “Can I borrow your pen?” “Could you lend me your pen?”",
+        "ja": "borrow は「借りる」、lend は「貸す」。Can I borrow your pen? / Could you lend me your pen?",
+        "ms": "Saya “borrow” daripada anda; anda “lend” kepada saya."
+      },
+      "near": [
+        "borrow"
+      ]
+    },
+    {
+      "id": "en-c11-054",
+      "text": "explain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say it so that people understand.",
+        "ja": "説明する",
+        "ms": "menerangkan"
+      },
+      "note": {
+        "en": "“Explain it to me”, not “explain me”.",
+        "ja": "Explain it to me. が正しく、explain me とは言いません。",
+        "ms": "“Explain it to me”, bukan “explain me”."
+      }
+    },
+    {
+      "id": "en-c11-055",
+      "text": "understand",
+      "pos": "verb",
+      "meaning": {
+        "en": "To know what something means.",
+        "ja": "わかる・理解する",
+        "ms": "faham"
+      }
+    },
+    {
+      "id": "en-c11-056",
+      "text": "sign",
+      "pos": "verb",
+      "meaning": {
+        "en": "To write your name on a paper to say yes.",
+        "ja": "署名する",
+        "ms": "menandatangani"
+      }
+    },
+    {
+      "id": "en-c11-057",
+      "text": "fill in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To write the information a form asks for.",
+        "ja": "（書類に）記入する。",
+        "ms": "mengisi"
+      }
+    },
+    {
+      "id": "en-c11-058",
+      "text": "save",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep a file on your computer.",
+        "ja": "保存する",
+        "ms": "menyimpan"
+      }
+    },
+    {
+      "id": "en-c11-059",
+      "text": "back",
+      "pos": "adverb",
+      "meaning": {
+        "en": "To the place or person from before: come back.",
+        "ja": "戻って・返して",
+        "ms": "balik, semula"
+      },
+      "note": {
+        "en": "“Give it back”, “call me back”, “come back”.",
+        "ja": "give it back（返す）、call me back（折り返し電話する）、come back（戻る）",
+        "ms": "“Give it back”, “call me back”, “come back”."
+      }
+    },
+    {
+      "id": "en-c11-060",
+      "text": "quickly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Fast; in a short time.",
+        "ja": "速く。短い時間で。",
+        "ms": "dengan cepat"
+      }
+    },
+    {
+      "id": "en-c11-061",
+      "text": "useful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It helps you.",
+        "ja": "役に立つ",
+        "ms": "berguna"
+      }
+    },
+    {
+      "id": "en-c11-062",
+      "text": "no problem",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A friendly “yes” or “you're welcome”.",
+        "ja": "いいですよ・大丈夫です",
+        "ms": "tiada masalah"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c11-f01",
+      "pattern": "I've already ___. / I've just ___.",
+      "sentences": [
+        {
+          "text": "I've already sent the email.",
+          "meaning": {
+            "en": "Your boss asks about a message to a customer. You did it this morning.",
+            "ja": "メールはもう送りました。",
+            "ms": "Saya sudah menghantar e-mel itu."
+          }
+        },
+        {
+          "text": "She's just left the office.",
+          "meaning": {
+            "en": "Someone calls for a colleague. She went out two minutes ago.",
+            "ja": "彼女はたった今オフィスを出ました。",
+            "ms": "Dia baru sahaja keluar dari pejabat."
+          }
+        },
+        {
+          "text": "We've already had lunch, thanks.",
+          "meaning": {
+            "en": "A colleague asks you to come and eat. You ate at noon.",
+            "ja": "もう昼食を食べました。ありがとう。",
+            "ms": "Kami sudah makan tengah hari, terima kasih."
+          }
+        },
+        {
+          "text": "I've just found a mistake in the report.",
+          "meaning": {
+            "en": "You read a paper. You stop at page three, surprised.",
+            "ja": "報告書に今、間違いを見つけました。",
+            "ms": "Saya baru sahaja menjumpai kesilapan dalam laporan itu."
+          }
+        },
+        {
+          "text": "He's already signed the form.",
+          "meaning": {
+            "en": "A customer's name is on the paper now. You need nothing more from him.",
+            "ja": "彼はもう申込書に署名しました。",
+            "ms": "Dia sudah menandatangani borang itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f02",
+      "pattern": "Have you ___ yet? / I haven't ___ yet.",
+      "sentences": [
+        {
+          "text": "Have you finished the report yet?",
+          "meaning": {
+            "en": "The deadline is today. You ask a colleague about her work.",
+            "ja": "報告書はもう終わりましたか。",
+            "ms": "Sudahkah anda menyiapkan laporan itu?"
+          }
+        },
+        {
+          "text": "I haven't read your message yet.",
+          "meaning": {
+            "en": "A friend asks about something on your phone. You were in a meeting.",
+            "ja": "あなたのメッセージはまだ読んでいません。",
+            "ms": "Saya belum membaca mesej anda."
+          }
+        },
+        {
+          "text": "Has the boss answered yet?",
+          "meaning": {
+            "en": "Your team waits for a yes or a no from one person.",
+            "ja": "上司からもう返事がありましたか。",
+            "ms": "Bos sudah jawab?"
+          }
+        },
+        {
+          "text": "They haven't paid yet.",
+          "meaning": {
+            "en": "You sent the bill to a customer last month. There is no money.",
+            "ja": "彼らはまだ払っていません。",
+            "ms": "Mereka belum bayar lagi."
+          }
+        },
+        {
+          "text": "Not yet. I need five more minutes.",
+          "meaning": {
+            "en": "Someone asks if you can go now. You look for your shoes.",
+            "ja": "まだです。あと5分ください。",
+            "ms": "Belum. Saya perlukan lima minit lagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f03",
+      "pattern": "Could you ___, please?",
+      "sentences": [
+        {
+          "text": "Could you check this for me, please?",
+          "meaning": {
+            "en": "You wrote something in English. You want a colleague to look at it.",
+            "ja": "これを確認していただけますか。",
+            "ms": "Boleh tolong semak ini untuk saya?"
+          }
+        },
+        {
+          "text": "Could you send me the file again, please?",
+          "meaning": {
+            "en": "You can't open the first one. You ask for one more.",
+            "ja": "ファイルをもう一度送っていただけますか。",
+            "ms": "Boleh hantar fail itu kepada saya sekali lagi?"
+          }
+        },
+        {
+          "text": "Could you explain that again, please?",
+          "meaning": {
+            "en": "The teacher spoke very fast. You did not understand.",
+            "ja": "もう一度説明していただけますか。",
+            "ms": "Boleh terangkan sekali lagi?"
+          }
+        },
+        {
+          "text": "Could I ask you something?",
+          "meaning": {
+            "en": "Your boss is at her desk. You want to start with a question.",
+            "ja": "ちょっとお聞きしてもいいですか。",
+            "ms": "Boleh saya tanya sesuatu?"
+          }
+        },
+        {
+          "text": "Could you call me back after three?",
+          "meaning": {
+            "en": "You are in a meeting now. The person on the phone wants to talk.",
+            "ja": "3時過ぎに折り返しお電話いただけますか。",
+            "ms": "Boleh telefon saya semula selepas pukul tiga?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f04",
+      "pattern": "___ me / him / her / them ___. / ___ it to ___.",
+      "sentences": [
+        {
+          "text": "Can you give me your new password?",
+          "meaning": {
+            "en": "You help a colleague with his computer. It doesn't open.",
+            "ja": "新しいパスワードを教えてくれますか。",
+            "ms": "Boleh beri saya kata laluan baharu anda?"
+          }
+        },
+        {
+          "text": "I showed her the photos from the party.",
+          "meaning": {
+            "en": "A colleague was at home that night. Now she knows how it was.",
+            "ja": "彼女にパーティーの写真を見せました。",
+            "ms": "Saya menunjukkan gambar majlis itu kepadanya."
+          }
+        },
+        {
+          "text": "Please send it to Mr Lim by Friday.",
+          "meaning": {
+            "en": "You give a file to a colleague. It is for another person, this week.",
+            "ja": "金曜日までにリムさんに送ってください。",
+            "ms": "Tolong hantar kepada Encik Lim selewat-lewatnya hari Jumaat."
+          }
+        },
+        {
+          "text": "Can I borrow your pen? I'll give it back.",
+          "meaning": {
+            "en": "You need to sign a form, but you have nothing to write with.",
+            "ja": "ペンを借りてもいいですか。返しますから。",
+            "ms": "Boleh pinjam pen anda? Nanti saya pulangkan."
+          }
+        },
+        {
+          "text": "She lent them her laptop for the meeting.",
+          "meaning": {
+            "en": "Two people had no computer. A kind colleague helped.",
+            "ja": "彼女は会議のために彼らにノートパソコンを貸しました。",
+            "ms": "Dia meminjamkan komputer ribanya kepada mereka untuk mesyuarat itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f05",
+      "pattern": "I want / need / forgot to ___.",
+      "sentences": [
+        {
+          "text": "I need to print this before the meeting.",
+          "meaning": {
+            "en": "You are at the computer at 9:50. The people come at 10:00.",
+            "ja": "会議の前にこれを印刷しないといけません。",
+            "ms": "Saya perlu mencetak ini sebelum mesyuarat."
+          }
+        },
+        {
+          "text": "I forgot to save the file!",
+          "meaning": {
+            "en": "You worked for an hour. Then you closed the computer. Oh no.",
+            "ja": "ファイルを保存するのを忘れました！",
+            "ms": "Saya terlupa menyimpan fail itu!"
+          }
+        },
+        {
+          "text": "Remember to sign the last page.",
+          "meaning": {
+            "en": "You give a form to a customer. Page four needs a name.",
+            "ja": "最後のページに署名するのを忘れないでください。",
+            "ms": "Jangan lupa tandatangan halaman akhir."
+          }
+        },
+        {
+          "text": "Do you want to change anything?",
+          "meaning": {
+            "en": "A colleague reads your plan. You ask if it is all OK.",
+            "ja": "何か変えたいところはありますか。",
+            "ms": "Ada apa-apa yang anda mahu ubah?"
+          }
+        },
+        {
+          "text": "He started to write the report yesterday.",
+          "meaning": {
+            "en": "A man has a new job on his desk. Day one was the day before today.",
+            "ja": "彼は昨日、報告書を書き始めました。",
+            "ms": "Dia mula menulis laporan itu semalam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f06",
+      "pattern": "by ___ / until ___",
+      "sentences": [
+        {
+          "text": "I'll finish it by five o'clock.",
+          "meaning": {
+            "en": "Your boss waits for a report. You say the last time: 5:00.",
+            "ja": "5時までに終わらせます。",
+            "ms": "Saya akan siapkan sebelum pukul lima."
+          }
+        },
+        {
+          "text": "I'm in a meeting until three.",
+          "meaning": {
+            "en": "A friend wants to talk. You are busy from two, for an hour.",
+            "ja": "3時まで会議中です。",
+            "ms": "Saya ada mesyuarat sehingga pukul tiga."
+          }
+        },
+        {
+          "text": "We need your answer by Monday.",
+          "meaning": {
+            "en": "A company writes to you. They give a deadline: the start of next week.",
+            "ja": "月曜日までにお返事が必要です。",
+            "ms": "Kami perlukan jawapan anda selewat-lewatnya hari Isnin."
+          }
+        },
+        {
+          "text": "The office is open until six.",
+          "meaning": {
+            "en": "A customer asks about this evening. Your door closes at 18:00.",
+            "ja": "オフィスは6時まで開いています。",
+            "ms": "Pejabat dibuka sehingga pukul enam."
+          }
+        },
+        {
+          "text": "Please answer as soon as possible.",
+          "meaning": {
+            "en": "It is important, and you can't wait long. You write it at the end of an email.",
+            "ja": "できるだけ早くお返事ください。",
+            "ms": "Sila jawab secepat mungkin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c11-f07",
+      "pattern": "There's something wrong with ___. / Is there anything ___?",
+      "sentences": [
+        {
+          "text": "There's something wrong with the printer.",
+          "meaning": {
+            "en": "You want a paper copy, but only black pages come out.",
+            "ja": "プリンターの調子が悪いです。",
+            "ms": "Ada yang tidak kena dengan pencetak itu."
+          }
+        },
+        {
+          "text": "Is there anything I can do?",
+          "meaning": {
+            "en": "A colleague looks very busy. You want to help her.",
+            "ja": "何かできることはありますか。",
+            "ms": "Ada apa-apa yang boleh saya bantu?"
+          }
+        },
+        {
+          "text": "I don't understand this question. Can you help me?",
+          "meaning": {
+            "en": "You do some homework. Number five is too difficult.",
+            "ja": "この質問がわかりません。手伝ってくれますか。",
+            "ms": "Saya tidak faham soalan ini. Boleh tolong saya?"
+          }
+        },
+        {
+          "text": "We found a small problem with your form.",
+          "meaning": {
+            "en": "A bank calls a customer. One line is empty.",
+            "ja": "申込書に小さな問題が見つかりました。",
+            "ms": "Kami menjumpai masalah kecil pada borang anda."
+          }
+        },
+        {
+          "text": "All the information is correct.",
+          "meaning": {
+            "en": "You checked the names, the times and the prices. It is OK.",
+            "ja": "情報はすべて正しいです。",
+            "ms": "Semua maklumat itu betul."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Before the meeting",
+      "ja": "会議の前に",
+      "ms": "Sebelum mesyuarat"
+    },
+    "lines": [
+      {
+        "id": "en-c11-s01",
+        "speaker": "Ms Farah",
+        "text": "Hi, Kenji. Have you finished the report yet?",
+        "meaning": {
+          "ja": "ケンジさん、報告書はもう終わりましたか。",
+          "ms": "Hai, Kenji. Sudah siapkah laporan itu?"
+        }
+      },
+      {
+        "id": "en-c11-s02",
+        "speaker": "Kenji",
+        "text": "Yes, I've just finished it. I'll send it to you now.",
+        "meaning": {
+          "ja": "はい、今終わったところです。すぐに送ります。",
+          "ms": "Ya, saya baru sahaja siapkannya. Saya hantar sekarang."
+        },
+        "wrong": [
+          {
+            "text": "Not yet, I've just finished it. I'll send it to you now.",
+            "why": {
+              "en": "If it is finished, the answer is “Yes”.",
+              "ja": "終わったなら Yes です。Not yet は「まだ」です。",
+              "ms": "Jika sudah siap, jawapannya “Yes”. “Not yet” = belum."
+            }
+          },
+          {
+            "text": "Yes, I'll finish it next week. I'll send it to you now.",
+            "why": {
+              "en": "He can't send a report now if it isn't ready.",
+              "ja": "来週終わるなら、今は送れません。",
+              "ms": "Jika siap minggu depan, dia tidak boleh menghantarnya sekarang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s03",
+        "speaker": "Ms Farah",
+        "text": "Thanks! Could you print a copy for Mr Lim, too?",
+        "meaning": {
+          "ja": "ありがとう！リムさんにも一部印刷してもらえますか。",
+          "ms": "Terima kasih! Boleh cetak satu salinan untuk Encik Lim juga?"
+        },
+        "wrong": [
+          {
+            "text": "Thanks! Did you print a copy for Mr Lim, please?",
+            "why": {
+              "en": "“Please” goes with a request: “Could you …?”",
+              "ja": "please は頼むときに使います。Could you …? です。",
+              "ms": "“Please” untuk permintaan: “Could you …?”"
+            }
+          },
+          {
+            "text": "Thanks! Could you eat a copy for Mr Lim, too?",
+            "why": {
+              "en": "People don't eat a report!",
+              "ja": "報告書は食べられません！",
+              "ms": "Laporan bukan untuk dimakan!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s04",
+        "speaker": "Kenji",
+        "text": "Of course. When does he need it?",
+        "meaning": {
+          "ja": "もちろんです。いつまでに必要ですか。",
+          "ms": "Sudah tentu. Bila dia memerlukannya?"
+        },
+        "wrong": [
+          {
+            "text": "Of course. Where does he need it?",
+            "why": {
+              "en": "She gives a time next, so he asks “When”.",
+              "ja": "次に時間を答えているので When です。",
+              "ms": "Jawapan seterusnya ialah masa, jadi “When”."
+            }
+          },
+          {
+            "text": "No, I can't. When does he need it?",
+            "why": {
+              "en": "He wants to help: “Of course”.",
+              "ja": "手伝うつもりなので Of course です。",
+              "ms": "Dia mahu menolong: “Of course”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s05",
+        "speaker": "Ms Farah",
+        "text": "By two o'clock. The meeting is at half past two.",
+        "meaning": {
+          "ja": "2時までに。会議は2時半からです。",
+          "ms": "Sebelum pukul dua. Mesyuarat bermula pukul dua setengah."
+        },
+        "wrong": [
+          {
+            "text": "Until two o'clock. The meeting is at half past two.",
+            "why": {
+              "en": "It is a deadline, so “by”. “Until” is for a long time to two o'clock.",
+              "ja": "締め切りなので by です。until は「ずっと」の意味になります。",
+              "ms": "Ini tarikh akhir, jadi “by”. “Until” = berterusan sehingga."
+            }
+          },
+          {
+            "text": "By three o'clock. The meeting is at half past two.",
+            "why": {
+              "en": "Three o'clock is after the meeting. That's too late.",
+              "ja": "3時では会議に間に合いません。",
+              "ms": "Pukul tiga sudah terlalu lewat untuk mesyuarat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s06",
+        "speaker": "Kenji",
+        "text": "Oh no! There's something wrong with the printer.",
+        "meaning": {
+          "ja": "しまった！プリンターの調子が悪いです。",
+          "ms": "Alamak! Ada yang tidak kena dengan pencetak ini."
+        },
+        "wrong": [
+          {
+            "text": "Oh no! The printer is new and very good.",
+            "why": {
+              "en": "“Oh no!” goes with a problem.",
+              "ja": "Oh no! は困った時に言います。",
+              "ms": "“Oh no!” untuk masalah."
+            }
+          },
+          {
+            "text": "Oh no! There isn't anything wrong with the printer.",
+            "why": {
+              "en": "Then there is no problem, and no “Oh no!”",
+              "ja": "問題がないなら Oh no! とは言いません。",
+              "ms": "Jika tiada masalah, tidak perlu “Oh no!”"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s07",
+        "speaker": "Ms Farah",
+        "text": "Have you asked Nora? She knows all about printers.",
+        "meaning": {
+          "ja": "ノラさんに聞きましたか。プリンターのことなら何でも知っていますよ。",
+          "ms": "Sudah tanya Nora? Dia tahu semua tentang pencetak."
+        },
+        "wrong": [
+          {
+            "text": "Have you asked Nora? She's never seen a printer.",
+            "why": {
+              "en": "Then Nora can't help him.",
+              "ja": "それではノラさんは手伝えません。",
+              "ms": "Kalau begitu, Nora tidak dapat menolong."
+            }
+          },
+          {
+            "text": "Have you eaten Nora? She knows all about printers.",
+            "why": {
+              "en": "“Asked” is a question to a person. “Eaten” is for food!",
+              "ja": "人には asked（聞いた）です。eaten は食べ物に使います！",
+              "ms": "“Asked” = bertanya. “Eaten” untuk makanan!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s08",
+        "speaker": "Kenji",
+        "text": "Not yet. I'll ask her now. Can I borrow your phone?",
+        "meaning": {
+          "ja": "まだです。今聞いてみます。電話を借りてもいいですか。",
+          "ms": "Belum. Saya tanya sekarang. Boleh pinjam telefon awak?"
+        },
+        "wrong": [
+          {
+            "text": "Not yet. I'll ask her now. Can I lend your phone?",
+            "why": {
+              "en": "He takes it for a short time, so “borrow”.",
+              "ja": "借りる側なので borrow です。lend は「貸す」です。",
+              "ms": "Dia yang meminjam, jadi “borrow”. “Lend” = meminjamkan."
+            }
+          },
+          {
+            "text": "Yes, I have. I'll ask her now. Can I borrow your phone?",
+            "why": {
+              "en": "If he asked her before, he doesn't need to ask now.",
+              "ja": "もう聞いたなら、今から聞く必要はありません。",
+              "ms": "Jika sudah bertanya, tidak perlu tanya sekarang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s09",
+        "speaker": "Ms Farah",
+        "text": "No problem. Here you are.",
+        "meaning": {
+          "ja": "いいですよ。どうぞ。",
+          "ms": "Tiada masalah. Nah."
+        },
+        "wrong": [
+          {
+            "text": "No problem. I need it now.",
+            "why": {
+              "en": "“No problem” is a yes, so she gives him the phone.",
+              "ja": "No problem は「いいですよ」なので、電話を渡します。",
+              "ms": "“No problem” bermaksud boleh, jadi dia memberikan telefonnya."
+            }
+          },
+          {
+            "text": "Here you are. I haven't got a phone.",
+            "why": {
+              "en": "She can't give him a phone if she has none.",
+              "ja": "持っていないなら渡せません。",
+              "ms": "Jika tiada telefon, dia tidak boleh memberinya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c11-s10",
+        "speaker": "Kenji",
+        "text": "Thanks. I'll give it back in five minutes!",
+        "meaning": {
+          "ja": "ありがとう。5分で返します！",
+          "ms": "Terima kasih. Saya pulangkan dalam lima minit!"
+        },
+        "wrong": [
+          {
+            "text": "Thanks. I gave it back in five minutes!",
+            "why": {
+              "en": "He has the phone now. He will give it back later.",
+              "ja": "今借りたところです。返すのはこれからです。",
+              "ms": "Dia baru meminjamnya. Dia akan memulangkannya nanti."
+            }
+          },
+          {
+            "text": "Thanks. I'll sell it in five minutes!",
+            "why": {
+              "en": "It is her phone! He can't sell it.",
+              "ja": "彼女の電話です！売ってはいけません。",
+              "ms": "Itu telefon Farah! Dia tidak boleh menjualnya."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c11-001",
+      "en-c11-002",
+      "en-c11-003",
+      "en-c11-004",
+      "en-c11-005",
+      "en-c11-006",
+      "en-c11-008",
+      "en-c11-009",
+      "en-c11-010",
+      "en-c11-011",
+      "en-c11-012",
+      "en-c11-013",
+      "en-c11-016",
+      "en-c11-023",
+      "en-c11-027",
+      "en-c11-033",
+      "en-c11-038",
+      "en-c11-040",
+      "en-c11-041",
+      "en-c11-042",
+      "en-c11-044",
+      "en-c11-045",
+      "en-c11-046",
+      "en-c11-047",
+      "en-c11-049",
+      "en-c11-052",
+      "en-c11-053",
+      "en-c11-055",
+      "en-c11-059"
+    ],
+    "patterns": [
+      "en-c11-f01",
+      "en-c11-f02",
+      "en-c11-f03",
+      "en-c11-f04"
+    ]
+  }
+}

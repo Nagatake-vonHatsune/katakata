@@ -1,0 +1,332 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 17,
+  "part": 2,
+  "title": {
+    "text": "An invitation from the office",
+    "meaning": {
+      "ja": "会社からの招待状",
+      "ms": "Jemputan daripada pejabat"
+    }
+  },
+  "setting": {
+    "en": "An email comes to all the staff.",
+    "ja": "社員全員にメールが届きました。",
+    "ms": "Satu e-mel dihantar kepada semua kakitangan."
+  },
+  "patterns": [
+    "en-c17-f01",
+    "en-c17-f02",
+    "en-c17-f03",
+    "en-c17-f05",
+    "en-c17-f06"
+  ],
+  "pools": {
+    "who": [
+      {
+        "text": "Mr Tan",
+        "meaning": {
+          "ja": "タンさん",
+          "ms": "Encik Tan"
+        }
+      },
+      {
+        "text": "Ms Kimura",
+        "meaning": {
+          "ja": "木村さん",
+          "ms": "Cik Kimura"
+        }
+      },
+      {
+        "text": "Mr Kumar",
+        "meaning": {
+          "ja": "クマールさん",
+          "ms": "Encik Kumar"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "is going back to Japan",
+        "meaning": {
+          "ja": "日本へ帰られる",
+          "ms": "akan pulang ke Jepun"
+        }
+      },
+      {
+        "text": "is starting a new job in Penang",
+        "meaning": {
+          "ja": "ペナンで新しいお仕事を始められる",
+          "ms": "akan memulakan kerja baharu di Pulau Pinang"
+        }
+      },
+      {
+        "text": "is getting married and moving to Johor",
+        "meaning": {
+          "ja": "ご結婚されてジョホールへ引っ越される",
+          "ms": "akan berkahwin dan berpindah ke Johor"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "the hotel next to our office",
+        "meaning": {
+          "ja": "会社の隣のホテル",
+          "ms": "hotel di sebelah pejabat kita"
+        }
+      },
+      {
+        "text": "the Japanese restaurant on the third floor",
+        "meaning": {
+          "ja": "3階の日本料理店",
+          "ms": "restoran Jepun di tingkat tiga"
+        }
+      },
+      {
+        "text": "the big meeting room",
+        "meaning": {
+          "ja": "大会議室",
+          "ms": "bilik mesyuarat besar"
+        }
+      }
+    ],
+    "date": [
+      {
+        "text": "5 March",
+        "meaning": {
+          "ja": "3月5日",
+          "ms": "5 Mac"
+        }
+      },
+      {
+        "text": "12 March",
+        "meaning": {
+          "ja": "3月12日",
+          "ms": "12 Mac"
+        }
+      },
+      {
+        "text": "19 March",
+        "meaning": {
+          "ja": "3月19日",
+          "ms": "19 Mac"
+        }
+      }
+    ],
+    "gift": [
+      {
+        "text": "a camera",
+        "meaning": {
+          "ja": "カメラ",
+          "ms": "sebuah kamera"
+        }
+      },
+      {
+        "text": "a leather bag",
+        "meaning": {
+          "ja": "革のかばん",
+          "ms": "sebuah beg kulit"
+        }
+      },
+      {
+        "text": "a painting of KL",
+        "meaning": {
+          "ja": "KLの絵",
+          "ms": "sebuah lukisan KL"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Dear all, we would like to invite you to a farewell party for {who}, who {why}.",
+      "meaning": {
+        "ja": "皆様、このたび{why}{who}の送別会にご招待いたします。",
+        "ms": "Kepada semua, kami ingin menjemput anda ke majlis perpisahan {who}, yang {why}."
+      }
+    },
+    {
+      "text": "It will be at {place} on {date}, from half past six to nine.",
+      "meaning": {
+        "ja": "{date}の6時半から9時まで、{place}で行います。",
+        "ms": "Majlis ini akan diadakan di {place} pada {date}, dari pukul enam setengah hingga sembilan."
+      }
+    },
+    {
+      "text": "We are collecting money for a special gift: {gift}. Please give it to Ms Nora before Friday.",
+      "meaning": {
+        "ja": "特別な贈り物として{gift}を用意するため、お金を集めています。金曜日までにノラさんへお渡しください。",
+        "ms": "Kami sedang mengumpul wang untuk hadiah istimewa: {gift}. Sila beri kepada Cik Nora sebelum hari Jumaat."
+      }
+    },
+    {
+      "text": "Would you mind telling us by Wednesday if you can't eat meat or fish? There will be dishes for everyone.",
+      "meaning": {
+        "ja": "お肉やお魚を召し上がれない方は、水曜日までにお知らせいただけますか。どなたにも合うお料理をご用意します。",
+        "ms": "Boleh tolong beritahu kami sebelum hari Rabu jika anda tidak makan daging atau ikan? Akan ada hidangan untuk semua orang."
+      }
+    },
+    {
+      "text": "Clothes are casual, and you may bring your family. We look forward to seeing you there.",
+      "meaning": {
+        "ja": "服装は自由で、ご家族もご一緒にどうぞ。お会いできるのを楽しみにしております。",
+        "ms": "Pakaian santai, dan anda boleh membawa keluarga. Kami menantikan kehadiran anda."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is leaving?",
+          "ja": "だれが会社を離れますか。",
+          "ms": "Siapakah yang akan pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is this person leaving?",
+          "ja": "なぜ離れますか。",
+          "ms": "Mengapakah orang ini akan pergi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the party?",
+          "ja": "会場はどこですか。",
+          "ms": "Di manakah majlis itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "date",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is it?",
+          "ja": "いつですか。",
+          "ms": "Bilakah majlis itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "gift",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will the gift be?",
+          "ja": "贈り物は何ですか。",
+          "ms": "Apakah hadiahnya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "date",
+      "q": {
+        "text": "The party on {date} finishes at half past six.",
+        "meaning": {
+          "en": "It is over at 6.30 on {date}.",
+          "ja": "{date}のパーティーは6時半に終わります。",
+          "ms": "Majlis pada {date} tamat pukul enam setengah."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You eat no meat. What should you do?",
+          "ja": "お肉を食べない人はどうしますか。",
+          "ms": "Anda tidak makan daging. Apakah yang patut dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Tell them by Wednesday.",
+          "meaning": {
+            "en": "They will cook something else.",
+            "ja": "水曜日までに伝える。",
+            "ms": "Beritahu mereka sebelum hari Rabu."
+          }
+        },
+        {
+          "text": "Bring some food from home.",
+          "meaning": {
+            "en": "In a box.",
+            "ja": "自分の食べ物を持って行く。",
+            "ms": "Bawa makanan sendiri."
+          }
+        },
+        {
+          "text": "Stay at home.",
+          "meaning": {
+            "en": "There is nothing for you.",
+            "ja": "家にいる。",
+            "ms": "Tinggal di rumah."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can you wear?",
+          "ja": "何を着て行けますか。",
+          "ms": "Apakah yang boleh dipakai?"
+        }
+      },
+      "options": [
+        {
+          "text": "Only a uniform.",
+          "meaning": {
+            "en": "It is for staff.",
+            "ja": "制服だけ。",
+            "ms": "Pakaian seragam sahaja."
+          }
+        },
+        {
+          "text": "A T-shirt is fine.",
+          "meaning": {
+            "en": "It isn't formal.",
+            "ja": "Tシャツでもよい。",
+            "ms": "Kemeja-T pun boleh."
+          }
+        },
+        {
+          "text": "Something black.",
+          "meaning": {
+            "en": "Everyone wears one colour.",
+            "ja": "黒い服。",
+            "ms": "Pakaian hitam."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,353 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 13,
+  "part": 2,
+  "title": {
+    "text": "Ask the pharmacist",
+    "meaning": {
+      "ja": "薬剤師に聞く",
+      "ms": "Tanya ahli farmasi"
+    }
+  },
+  "setting": {
+    "en": "Mr Kumar talks to the pharmacist in a shopping centre in PJ.",
+    "ja": "PJ のショッピングセンターで、クマールさんが薬剤師と話しています。",
+    "ms": "Encik Kumar bercakap dengan ahli farmasi di pusat beli-belah di PJ."
+  },
+  "patterns": [
+    "en-c13-f01",
+    "en-c13-f02",
+    "en-c13-f03",
+    "en-c13-f04",
+    "en-c13-f06"
+  ],
+  "pools": {
+    "part": [
+      {
+        "text": "My eyes",
+        "meaning": {
+          "ja": "目",
+          "ms": "Mata saya"
+        }
+      },
+      {
+        "text": "My hands",
+        "meaning": {
+          "ja": "手",
+          "ms": "Tangan saya"
+        }
+      },
+      {
+        "text": "My feet",
+        "meaning": {
+          "ja": "足",
+          "ms": "Kaki saya"
+        }
+      }
+    ],
+    "long": [
+      {
+        "text": "two days",
+        "meaning": {
+          "ja": "2日",
+          "ms": "dua hari"
+        }
+      },
+      {
+        "text": "a week",
+        "meaning": {
+          "ja": "1週間",
+          "ms": "seminggu"
+        }
+      },
+      {
+        "text": "ten days",
+        "meaning": {
+          "ja": "10日",
+          "ms": "sepuluh hari"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "in the morning",
+        "meaning": {
+          "ja": "朝",
+          "ms": "pada waktu pagi"
+        }
+      },
+      {
+        "text": "after lunch",
+        "meaning": {
+          "ja": "昼食後",
+          "ms": "selepas makan tengah hari"
+        }
+      },
+      {
+        "text": "before bed",
+        "meaning": {
+          "ja": "寝る前",
+          "ms": "sebelum tidur"
+        }
+      }
+    ],
+    "food": [
+      {
+        "text": "eggs",
+        "meaning": {
+          "ja": "卵",
+          "ms": "telur"
+        }
+      },
+      {
+        "text": "fish",
+        "meaning": {
+          "ja": "魚",
+          "ms": "ikan"
+        }
+      },
+      {
+        "text": "milk",
+        "meaning": {
+          "ja": "牛乳",
+          "ms": "susu"
+        }
+      }
+    ],
+    "price": [
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12",
+          "ms": "dua belas"
+        }
+      },
+      {
+        "text": "eighteen",
+        "meaning": {
+          "ja": "18",
+          "ms": "lapan belas"
+        }
+      },
+      {
+        "text": "twenty-five",
+        "meaning": {
+          "ja": "25",
+          "ms": "dua puluh lima"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "Mr Kumar",
+      "text": "Excuse me. {part} have hurt for {long}. What should I do?",
+      "meaning": {
+        "ja": "すみません。{long}前から{part}が痛いんです。どうしたらいいですか。",
+        "ms": "Maafkan saya. {part} sudah {long} sakit. Apa yang patut saya buat?"
+      }
+    },
+    {
+      "who": "Pharmacist",
+      "text": "I see. Are you allergic to anything?",
+      "meaning": {
+        "ja": "そうですか。何かアレルギーはありますか。",
+        "ms": "Begitu. Ada alahan pada apa-apa?"
+      }
+    },
+    {
+      "who": "Mr Kumar",
+      "text": "Yes, I'm allergic to {food}.",
+      "meaning": {
+        "ja": "はい、{food}アレルギーです。",
+        "ms": "Ya, saya alah kepada {food}."
+      }
+    },
+    {
+      "who": "Pharmacist",
+      "text": "OK. This one is OK for you. Use it once a day, {when}. It's {price} ringgit.",
+      "meaning": {
+        "ja": "わかりました。これなら大丈夫です。1日1回、{when}に使ってください。{price}リンギットです。",
+        "ms": "Baik. Ini selamat untuk encik. Guna sekali sehari, {when}. Harganya {price} ringgit."
+      }
+    },
+    {
+      "who": "Mr Kumar",
+      "text": "Do I have to see a doctor?",
+      "meaning": {
+        "ja": "医者に行かなければなりませんか。",
+        "ms": "Perlukah saya berjumpa doktor?"
+      }
+    },
+    {
+      "who": "Pharmacist",
+      "text": "Not today. But is it still bad in three days? Then you should make an appointment.",
+      "meaning": {
+        "ja": "今日は大丈夫です。でも3日後もまだ悪いですか。その時は予約を取ったほうがいいですよ。",
+        "ms": "Tidak perlu hari ini. Tetapi masih teruk selepas tiga hari? Kalau begitu, encik patut membuat janji temu."
+      }
+    },
+    {
+      "who": "Mr Kumar",
+      "text": "Thank you very much. I'm not so worried now.",
+      "meaning": {
+        "ja": "どうもありがとうございます。もうそれほど心配ではありません。",
+        "ms": "Terima kasih banyak. Saya tidak begitu bimbang lagi."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "part",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What hurts?",
+          "ja": "どこが痛いですか。",
+          "ms": "Bahagian manakah yang sakit?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "long",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long has he had the problem?",
+          "ja": "どのくらい続いていますか。",
+          "ms": "Sudah berapa lama dia ada masalah itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "food",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is he allergic to?",
+          "ja": "何のアレルギーですか。",
+          "ms": "Dia alah kepada apa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When should he use the medicine?",
+          "ja": "いつ薬を使ったほうがいいですか。",
+          "ms": "Bilakah dia patut menggunakan ubat itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "price",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much does he pay?",
+          "ja": "いくら払いますか。",
+          "ms": "Berapakah yang dia bayar?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "food",
+      "q": {
+        "text": "He mustn't eat {food}.",
+        "meaning": {
+          "en": "{food} are a problem for him.",
+          "ja": "{food}を食べてはいけません。",
+          "ms": "Dia tidak boleh makan {food}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When should he make an appointment?",
+          "ja": "予約を取ったほうがいいのはどんな時ですか。",
+          "ms": "Bilakah dia patut membuat janji temu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Today, as soon as possible.",
+          "meaning": {
+            "en": "It is an emergency.",
+            "ja": "今日、できるだけ早く。",
+            "ms": "Hari ini, secepat mungkin."
+          }
+        },
+        {
+          "text": "Never. The medicine is enough.",
+          "meaning": {
+            "en": "It always works.",
+            "ja": "必要ない。薬で十分。",
+            "ms": "Tidak perlu. Ubat itu sudah cukup."
+          }
+        },
+        {
+          "text": "When the problem is still there after three days.",
+          "meaning": {
+            "en": "Not before that.",
+            "ja": "3日たっても続いている時。",
+            "ms": "Apabila masalah itu masih ada selepas tiga hari."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does he feel at the end?",
+          "ja": "最後にどんな気持ちですか。",
+          "ms": "Bagaimanakah perasaannya pada akhir perbualan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Better than before.",
+          "meaning": {
+            "en": "He was worried, but not now.",
+            "ja": "前より安心している。",
+            "ms": "Lebih tenang daripada tadi."
+          }
+        },
+        {
+          "text": "Not happy about the price.",
+          "meaning": {
+            "en": "He thinks it is expensive.",
+            "ja": "値段に不満がある。",
+            "ms": "Tidak puas hati dengan harganya."
+          }
+        },
+        {
+          "text": "Sick because of the eggs.",
+          "meaning": {
+            "en": "He had them for breakfast.",
+            "ja": "卵で具合が悪い。",
+            "ms": "Sakit kerana telur."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

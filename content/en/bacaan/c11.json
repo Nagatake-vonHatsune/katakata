@@ -1,0 +1,343 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 11,
+  "title": {
+    "text": "Monday morning email",
+    "meaning": {
+      "ja": "月曜の朝のメール",
+      "ms": "E-mel pagi Isnin"
+    }
+  },
+  "setting": {
+    "en": "Ms Nora writes to her team on Monday morning.",
+    "ja": "ノラさんが月曜の朝、チームに書いています。",
+    "ms": "Cik Nora menulis kepada pasukannya pada pagi Isnin."
+  },
+  "patterns": [
+    "en-c11-f01",
+    "en-c11-f02",
+    "en-c11-f03",
+    "en-c11-f04",
+    "en-c11-f06"
+  ],
+  "pools": {
+    "done": [
+      {
+        "text": "checked the names",
+        "meaning": {
+          "ja": "名前を確認しました",
+          "ms": "menyemak nama-nama itu"
+        }
+      },
+      {
+        "text": "chosen the photos",
+        "meaning": {
+          "ja": "写真を選びました",
+          "ms": "memilih gambar"
+        }
+      },
+      {
+        "text": "written the first page",
+        "meaning": {
+          "ja": "最初のページを書きました",
+          "ms": "menulis halaman pertama"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      },
+      {
+        "text": "Thursday",
+        "meaning": {
+          "ja": "木曜日",
+          "ms": "hari Khamis"
+        }
+      },
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "hari Jumaat"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "Mr Tan",
+        "meaning": {
+          "ja": "タンさん",
+          "ms": "Encik Tan"
+        }
+      },
+      {
+        "text": "Ms Devi",
+        "meaning": {
+          "ja": "デヴィさん",
+          "ms": "Cik Devi"
+        }
+      },
+      {
+        "text": "the manager",
+        "meaning": {
+          "ja": "マネージャー",
+          "ms": "pengurus"
+        }
+      }
+    ],
+    "need": [
+      {
+        "text": "prices",
+        "meaning": {
+          "ja": "値段",
+          "ms": "harga"
+        }
+      },
+      {
+        "text": "phone numbers",
+        "meaning": {
+          "ja": "電話番号",
+          "ms": "nombor telefon"
+        }
+      },
+      {
+        "text": "forms",
+        "meaning": {
+          "ja": "申込書",
+          "ms": "borang"
+        }
+      }
+    ],
+    "until": [
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10時",
+          "ms": "pukul sepuluh"
+        }
+      },
+      {
+        "text": "eleven",
+        "meaning": {
+          "ja": "11時",
+          "ms": "pukul sebelas"
+        }
+      },
+      {
+        "text": "twelve",
+        "meaning": {
+          "ja": "12時",
+          "ms": "pukul dua belas"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Good morning, team! We need to finish the report by {day}.",
+      "meaning": {
+        "ja": "皆さん、おはようございます！報告書を{day}までに終わらせなければなりません。",
+        "ms": "Selamat pagi, semua! Kita perlu menyiapkan laporan itu selewat-lewatnya {day}."
+      }
+    },
+    {
+      "text": "I've already {done}, but I haven't got the {need} yet.",
+      "meaning": {
+        "ja": "もう{done}が、{need}はまだもらっていません。",
+        "ms": "Saya sudah {done}, tetapi saya belum mendapat {need}."
+      }
+    },
+    {
+      "text": "Kenji, could you send them to me today, please?",
+      "meaning": {
+        "ja": "ケンジさん、今日送っていただけますか。",
+        "ms": "Kenji, boleh hantar kepada saya hari ini?"
+      }
+    },
+    {
+      "text": "I'm in a meeting with {who} until {until}. Please call me after that.",
+      "meaning": {
+        "ja": "{until}まで{who}と会議です。電話はその後にお願いします。",
+        "ms": "Saya ada mesyuarat dengan {who} sehingga {until}. Sila telefon saya selepas itu."
+      }
+    },
+    {
+      "text": "There's something wrong with the printer again, so please don't print anything. Thanks, everyone!",
+      "meaning": {
+        "ja": "プリンターの調子がまた悪いので、何も印刷しないでください。皆さん、ありがとう！",
+        "ms": "Pencetak rosak lagi, jadi tolong jangan cetak apa-apa. Terima kasih, semua!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the deadline?",
+          "ja": "締め切りはいつですか。",
+          "ms": "Bilakah tarikh akhirnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "done",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has Nora already done?",
+          "ja": "ノラさんがもう終えたことは何ですか。",
+          "ms": "Apakah yang sudah dibuat oleh Nora?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "need",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does she still need?",
+          "ja": "まだ必要なものは何ですか。",
+          "ms": "Apakah yang masih diperlukannya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is she going to meet this morning?",
+          "ja": "今朝、だれと会いますか。",
+          "ms": "Dengan siapakah dia bermesyuarat pagi ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "until",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does her meeting finish?",
+          "ja": "会議は何時に終わりますか。",
+          "ms": "Pukul berapakah mesyuaratnya tamat?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "They need to finish by {day}.",
+        "meaning": {
+          "en": "The last day is {day}.",
+          "ja": "{day}までに終わらせます。",
+          "ms": "Mereka perlu siap selewat-lewatnya {day}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "until",
+      "q": {
+        "text": "Nora is busy until {until}.",
+        "meaning": {
+          "en": "Her meeting is over at {until}.",
+          "ja": "ノラさんは{until}まで忙しいです。",
+          "ms": "Nora sibuk sehingga {until}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the problem in the office?",
+          "ja": "オフィスで困っていることは何ですか。",
+          "ms": "Apakah masalah di pejabat?"
+        }
+      },
+      "options": [
+        {
+          "text": "The laptops are old.",
+          "meaning": {
+            "en": "They need new computers.",
+            "ja": "ノートパソコンが古い。",
+            "ms": "Komputer ribanya lama."
+          }
+        },
+        {
+          "text": "They can't print.",
+          "meaning": {
+            "en": "The machine is not OK.",
+            "ja": "印刷できない。",
+            "ms": "Mereka tidak dapat mencetak."
+          }
+        },
+        {
+          "text": "The meeting room is closed.",
+          "meaning": {
+            "en": "The door does not open.",
+            "ja": "会議室が閉まっている。",
+            "ms": "Bilik mesyuarat ditutup."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who needs to send something to Nora?",
+          "ja": "ノラさんに何かを送るのはだれですか。",
+          "ms": "Siapakah yang perlu menghantar sesuatu kepada Nora?"
+        }
+      },
+      "options": [
+        {
+          "text": "Everyone.",
+          "meaning": {
+            "en": "All the people in the team.",
+            "ja": "全員。",
+            "ms": "Semua orang."
+          }
+        },
+        {
+          "text": "Her boss.",
+          "meaning": {
+            "en": "The person above her.",
+            "ja": "上司。",
+            "ms": "Bosnya."
+          }
+        },
+        {
+          "text": "Kenji.",
+          "meaning": {
+            "en": "One man in the team.",
+            "ja": "ケンジさん。",
+            "ms": "Kenji."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

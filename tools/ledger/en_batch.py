@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The shared word sheet rows of an English course chapter (Sam, 22 Dec 2026: «Yes, add the words», chapter by chapter).
+"""The shared word sheet rows of an English course chapter (Sam, 22 Dec 2026: «Yes, add the words»; chapters 10 to 18, 24 Dec 2026: «Yes, add both»).
 
   python3 -I tools/ledger/en_batch.py plan N --e 415 --s 2896 --r 3485 --date 2026-12-22 --out plan.json
       One English row per card of content/en/kelas/cNN.json, a Senses row for each meaning the sheet does not have
@@ -40,6 +40,7 @@ def plan(a):
     english = {r[0]: r for r in read_csv('English')[1:]}
     out = {'English': [], 'Senses': [], 'Links': [], 'EnglishCells': []}
     e, s, r = a.e, a.s, a.r
+    origin = 'Sam asked 22 Dec' if a.chapter < 10 else 'Sam asked 24 Dec'
     place = f'En Ch{a.chapter}'
     for c in pack['cards']:
         info = src[c['id']]
@@ -63,7 +64,7 @@ def plan(a):
                 sid, fit = f'S-{s:04d}', 'exact'
                 s += 1
                 en, ja, cls, con = x['new']
-                out['Senses'].append([sid, en, ja, cls, con, '', '', 'pending', 'Draft', '', f'From {eid} (Sam asked 22 Dec, Kata-Kata English course)', '', a.date, WHO])
+                out['Senses'].append([sid, en, ja, cls, con, '', '', 'pending', 'Draft', '', f'From {eid} ({origin}, Kata-Kata English course)', '', a.date, WHO])
             else:
                 sid, _, fit = x.partition(':')
                 fit = fit or 'exact'

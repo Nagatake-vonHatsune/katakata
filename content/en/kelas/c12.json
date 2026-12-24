@@ -1,0 +1,1256 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c12",
+  "chapter": 12,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Something is broken",
+    "ja": "何かが壊れています",
+    "ms": "Ada benda yang rosak"
+  },
+  "can": {
+    "en": "Say what is wrong at home, ask for a repair, and say what was done, fixed or delivered.",
+    "ja": "家の困りごとを伝え、修理を頼み、何がされたか（直された、配達されたなど）を言うことができます。",
+    "ms": "Menyatakan masalah di rumah, meminta pembaikan, dan menyatakan apa yang telah dibuat, dibaiki atau dihantar."
+  },
+  "cards": [
+    {
+      "id": "en-c12-001",
+      "text": "condo",
+      "pos": "noun",
+      "meaning": {
+        "en": "A home in a tall building with a guard and a pool.",
+        "ja": "コンドミニアム（マンション）",
+        "ms": "kondominium"
+      },
+      "near": [
+        "unit"
+      ]
+    },
+    {
+      "id": "en-c12-002",
+      "text": "unit",
+      "pos": "noun",
+      "meaning": {
+        "en": "One home in a building, like a flat or apartment.",
+        "ja": "部屋、住戸",
+        "ms": "unit, rumah"
+      },
+      "near": [
+        "condo"
+      ]
+    },
+    {
+      "id": "en-c12-003",
+      "text": "guard",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is to protect a building or check who comes in.",
+        "ja": "建物を守ったり、出入りする人を確認したりする仕事の人。警備員。",
+        "ms": "pengawal"
+      },
+      "near": [
+        "guardhouse"
+      ]
+    },
+    {
+      "id": "en-c12-004",
+      "text": "guardhouse",
+      "pos": "noun",
+      "meaning": {
+        "en": "The small building at a condo entrance where security guards work.",
+        "ja": "守衛所、警備員室",
+        "ms": "pondok pengawal"
+      },
+      "near": [
+        "guard"
+      ]
+    },
+    {
+      "id": "en-c12-005",
+      "text": "management office",
+      "pos": "noun",
+      "meaning": {
+        "en": "The office that runs a condo building and arranges repairs.",
+        "ja": "管理事務所",
+        "ms": "pejabat pengurusan"
+      }
+    },
+    {
+      "id": "en-c12-006",
+      "text": "parcel",
+      "pos": "noun",
+      "meaning": {
+        "en": "A box or package that you send by post.",
+        "ja": "小包。",
+        "ms": "bungkusan"
+      }
+    },
+    {
+      "id": "en-c12-007",
+      "text": "deliver",
+      "pos": "verb",
+      "meaning": {
+        "en": "To bring a parcel or food to someone's home.",
+        "ja": "配達する・届ける",
+        "ms": "menghantar (ke rumah)"
+      }
+    },
+    {
+      "id": "en-c12-008",
+      "text": "leak",
+      "pos": "noun",
+      "meaning": {
+        "en": "A hole or crack that lets water or gas escape; the water that escapes.",
+        "ja": "水漏れ、漏れ",
+        "ms": "kebocoran"
+      },
+      "forms": [
+        "leaking"
+      ],
+      "note": {
+        "en": "“The pipe is leaking” = water is coming out of it.",
+        "ja": "The pipe is leaking. は「配管から水が漏れている」です。",
+        "ms": "“The pipe is leaking” = air keluar dari paip itu."
+      },
+      "near": [
+        "pipe",
+        "tap"
+      ]
+    },
+    {
+      "id": "en-c12-009",
+      "text": "wet",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With water on it.",
+        "ja": "濡れた",
+        "ms": "basah"
+      },
+      "near": [
+        "dry"
+      ]
+    },
+    {
+      "id": "en-c12-010",
+      "text": "dry",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With no water on it.",
+        "ja": "乾いた",
+        "ms": "kering"
+      },
+      "near": [
+        "wet"
+      ]
+    },
+    {
+      "id": "en-c12-011",
+      "text": "pipe",
+      "pos": "noun",
+      "meaning": {
+        "en": "A tube that carries water or gas.",
+        "ja": "配管、パイプ",
+        "ms": "paip (saluran)"
+      },
+      "near": [
+        "leak",
+        "tap"
+      ]
+    },
+    {
+      "id": "en-c12-012",
+      "text": "tap",
+      "pos": "noun",
+      "meaning": {
+        "en": "You turn it, and water comes out.",
+        "ja": "蛇口",
+        "ms": "paip air, kepala paip"
+      },
+      "near": [
+        "leak",
+        "pipe"
+      ]
+    },
+    {
+      "id": "en-c12-013",
+      "text": "ceiling",
+      "pos": "noun",
+      "meaning": {
+        "en": "The inside surface at the top of a room.",
+        "ja": "部屋の上側の内面。天井。",
+        "ms": "siling"
+      }
+    },
+    {
+      "id": "en-c12-014",
+      "text": "wall",
+      "pos": "noun",
+      "meaning": {
+        "en": "Every room has four of these.",
+        "ja": "壁",
+        "ms": "dinding"
+      }
+    },
+    {
+      "id": "en-c12-015",
+      "text": "window",
+      "pos": "noun",
+      "meaning": {
+        "en": "Glass in a wall. You open it for air.",
+        "ja": "窓",
+        "ms": "tingkap"
+      }
+    },
+    {
+      "id": "en-c12-016",
+      "text": "kitchen",
+      "pos": "noun",
+      "meaning": {
+        "en": "The room where you cook.",
+        "ja": "台所・キッチン",
+        "ms": "dapur"
+      }
+    },
+    {
+      "id": "en-c12-017",
+      "text": "bathroom",
+      "pos": "noun",
+      "meaning": {
+        "en": "A room with a toilet, a sink and a shower or bath.",
+        "ja": "浴室・トイレ",
+        "ms": "bilik air"
+      }
+    },
+    {
+      "id": "en-c12-018",
+      "text": "bedroom",
+      "pos": "noun",
+      "meaning": {
+        "en": "The room where you sleep.",
+        "ja": "寝室",
+        "ms": "bilik tidur"
+      }
+    },
+    {
+      "id": "en-c12-019",
+      "text": "living room",
+      "pos": "noun",
+      "meaning": {
+        "en": "The room where a family sits and watches TV.",
+        "ja": "居間・リビング",
+        "ms": "ruang tamu"
+      }
+    },
+    {
+      "id": "en-c12-020",
+      "text": "bed",
+      "pos": "noun",
+      "meaning": {
+        "en": "You sleep on it.",
+        "ja": "ベッド",
+        "ms": "katil"
+      }
+    },
+    {
+      "id": "en-c12-021",
+      "text": "chair",
+      "pos": "noun",
+      "meaning": {
+        "en": "You sit on it.",
+        "ja": "いす",
+        "ms": "kerusi"
+      }
+    },
+    {
+      "id": "en-c12-022",
+      "text": "sit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be on a chair.",
+        "ja": "座る",
+        "ms": "duduk"
+      }
+    },
+    {
+      "id": "en-c12-023",
+      "text": "fridge",
+      "pos": "noun",
+      "meaning": {
+        "en": "It keeps food cold.",
+        "ja": "冷蔵庫",
+        "ms": "peti sejuk"
+      }
+    },
+    {
+      "id": "en-c12-024",
+      "text": "washing machine",
+      "pos": "noun",
+      "meaning": {
+        "en": "It cleans your shirts and socks.",
+        "ja": "洗濯機",
+        "ms": "mesin basuh"
+      }
+    },
+    {
+      "id": "en-c12-025",
+      "text": "aircon",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine that makes a room cold.",
+        "ja": "エアコン",
+        "ms": "penghawa dingin"
+      },
+      "near": [
+        "fan"
+      ]
+    },
+    {
+      "id": "en-c12-026",
+      "text": "fan",
+      "pos": "noun",
+      "meaning": {
+        "en": "It turns and moves the air in a hot room.",
+        "ja": "扇風機",
+        "ms": "kipas"
+      },
+      "near": [
+        "aircon"
+      ]
+    },
+    {
+      "id": "en-c12-027",
+      "text": "light",
+      "pos": "noun",
+      "meaning": {
+        "en": "You turn it on at night to see.",
+        "ja": "電気・明かり",
+        "ms": "lampu"
+      }
+    },
+    {
+      "id": "en-c12-028",
+      "text": "electricity",
+      "pos": "noun",
+      "meaning": {
+        "en": "The power for lights, fans and TVs.",
+        "ja": "電気・電力",
+        "ms": "elektrik"
+      }
+    },
+    {
+      "id": "en-c12-029",
+      "text": "technician",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is to check and repair equipment or buildings.",
+        "ja": "技術者、修理の人",
+        "ms": "juruteknik"
+      }
+    },
+    {
+      "id": "en-c12-030",
+      "text": "fix",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a broken thing OK again.",
+        "ja": "直す・修理する",
+        "ms": "membaiki"
+      },
+      "near": [
+        "clean"
+      ]
+    },
+    {
+      "id": "en-c12-031",
+      "text": "clean",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something not dirty.",
+        "ja": "掃除する・きれいにする",
+        "ms": "membersihkan"
+      },
+      "near": [
+        "fix"
+      ]
+    },
+    {
+      "id": "en-c12-032",
+      "text": "paint",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put colour on a wall.",
+        "ja": "（壁などを）塗る",
+        "ms": "mengecat"
+      }
+    },
+    {
+      "id": "en-c12-033",
+      "text": "build",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a house or a road.",
+        "ja": "建てる",
+        "ms": "membina"
+      }
+    },
+    {
+      "id": "en-c12-034",
+      "text": "break",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something stop working, or into pieces.",
+        "ja": "壊す・壊れる・割れる",
+        "ms": "memecahkan, merosakkan"
+      }
+    },
+    {
+      "id": "en-c12-035",
+      "text": "broken",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not working, or in pieces.",
+        "ja": "壊れた・割れた",
+        "ms": "rosak, pecah"
+      },
+      "note": {
+        "en": "“It's broken” and “It isn't working” are both good.",
+        "ja": "It's broken. も It isn't working. も使えます。",
+        "ms": "“It's broken” dan “It isn't working”, kedua-duanya boleh."
+      }
+    },
+    {
+      "id": "en-c12-036",
+      "text": "turn on",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start a light or a machine.",
+        "ja": "（電気・機械を）つける",
+        "ms": "memasang, menghidupkan"
+      },
+      "near": [
+        "turn off"
+      ]
+    },
+    {
+      "id": "en-c12-037",
+      "text": "turn off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop a light or a machine.",
+        "ja": "（電気・機械を）消す・止める",
+        "ms": "menutup, mematikan"
+      },
+      "note": {
+        "en": "“Turn off the fan” or “Turn the fan off”. With “it”, only “turn it off”.",
+        "ja": "Turn off the fan. / Turn the fan off. は両方正しいですが、it のときは turn it off だけです。",
+        "ms": "“Turn off the fan” atau “Turn the fan off”. Dengan “it”, hanya “turn it off”."
+      },
+      "near": [
+        "turn on"
+      ]
+    },
+    {
+      "id": "en-c12-038",
+      "text": "put",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move a thing to a place: put it here.",
+        "ja": "置く・入れる",
+        "ms": "meletakkan"
+      }
+    },
+    {
+      "id": "en-c12-039",
+      "text": "collect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go and get something that is waiting for you.",
+        "ja": "取る・受け取る",
+        "ms": "mengutip, mengambil"
+      }
+    },
+    {
+      "id": "en-c12-040",
+      "text": "serve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give food or help to a customer.",
+        "ja": "（食事などを）出す",
+        "ms": "menghidangkan, melayan"
+      }
+    },
+    {
+      "id": "en-c12-041",
+      "text": "notice",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper with news for everyone.",
+        "ja": "お知らせ",
+        "ms": "notis"
+      }
+    },
+    {
+      "id": "en-c12-042",
+      "text": "carry",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have something in your hands and walk.",
+        "ja": "（手で）運ぶ",
+        "ms": "membawa, mengangkat"
+      },
+      "near": [
+        "pick up"
+      ]
+    },
+    {
+      "id": "en-c12-043",
+      "text": "pick up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go and get something or someone.",
+        "ja": "取りに行く・迎えに行く",
+        "ms": "mengambil, menjemput"
+      },
+      "near": [
+        "carry"
+      ]
+    },
+    {
+      "id": "en-c12-044",
+      "text": "rubbish",
+      "pos": "noun",
+      "meaning": {
+        "en": "Things you throw away.",
+        "ja": "ごみ。",
+        "ms": "sampah"
+      }
+    },
+    {
+      "id": "en-c12-045",
+      "text": "upstairs",
+      "pos": "adverb",
+      "meaning": {
+        "en": "On a higher floor.",
+        "ja": "上の階に。",
+        "ms": "di tingkat atas"
+      }
+    },
+    {
+      "id": "en-c12-046",
+      "text": "downstairs",
+      "pos": "adverb",
+      "meaning": {
+        "en": "On a lower floor.",
+        "ja": "下の階に・階下へ",
+        "ms": "di tingkat bawah"
+      },
+      "note": {
+        "en": "No “to”: “go upstairs”, “go downstairs”.",
+        "ja": "to は付けません。go upstairs、go downstairs と言います。",
+        "ms": "Tanpa “to”: “go upstairs”, “go downstairs”."
+      }
+    },
+    {
+      "id": "en-c12-047",
+      "text": "inside",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a room, a house or a box.",
+        "ja": "中に・中で",
+        "ms": "di dalam"
+      }
+    },
+    {
+      "id": "en-c12-048",
+      "text": "outside",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Not in a building.",
+        "ja": "外に・外で",
+        "ms": "di luar"
+      }
+    },
+    {
+      "id": "en-c12-049",
+      "text": "noise",
+      "pos": "noun",
+      "meaning": {
+        "en": "A sound that you don't want to hear.",
+        "ja": "騒音・物音",
+        "ms": "bunyi bising"
+      }
+    },
+    {
+      "id": "en-c12-050",
+      "text": "swimming pool",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place with water for swimming.",
+        "ja": "プール",
+        "ms": "kolam renang"
+      }
+    },
+    {
+      "id": "en-c12-051",
+      "text": "gym",
+      "pos": "noun",
+      "meaning": {
+        "en": "A room with machines where you run and get strong.",
+        "ja": "ジム",
+        "ms": "gim"
+      }
+    },
+    {
+      "id": "en-c12-052",
+      "text": "key",
+      "pos": "noun",
+      "meaning": {
+        "en": "It opens a door.",
+        "ja": "鍵",
+        "ms": "kunci"
+      }
+    },
+    {
+      "id": "en-c12-053",
+      "text": "someone",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "A person, but you don't say who.",
+        "ja": "だれか",
+        "ms": "seseorang"
+      },
+      "near": [
+        "anyone"
+      ]
+    },
+    {
+      "id": "en-c12-054",
+      "text": "anyone",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "“Someone”, in questions and with “not”.",
+        "ja": "（疑問文・否定文で）だれか・だれも",
+        "ms": "sesiapa"
+      },
+      "near": [
+        "someone"
+      ]
+    },
+    {
+      "id": "en-c12-055",
+      "text": "nobody",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "No person.",
+        "ja": "だれも〜ない",
+        "ms": "tiada sesiapa"
+      },
+      "note": {
+        "en": "“Nobody” already says “not”: “Nobody came.” Not “Nobody didn't come.”",
+        "ja": "nobody に否定の意味が入っています。Nobody came. と言い、didn't は付けません。",
+        "ms": "“Nobody” sudah bermaksud “tiada”: “Nobody came.”"
+      },
+      "near": [
+        "nothing"
+      ]
+    },
+    {
+      "id": "en-c12-056",
+      "text": "nothing",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "Not one thing.",
+        "ja": "何も〜ない",
+        "ms": "tiada apa-apa"
+      },
+      "near": [
+        "nobody"
+      ]
+    },
+    {
+      "id": "en-c12-057",
+      "text": "owner",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person a thing belongs to.",
+        "ja": "所有者、オーナー",
+        "ms": "pemilik"
+      }
+    },
+    {
+      "id": "en-c12-058",
+      "text": "keep",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have something and not give it back or lose it; to hold food in a place.",
+        "ja": "取っておく・保管する",
+        "ms": "menyimpan"
+      }
+    },
+    {
+      "id": "en-c12-059",
+      "text": "hear",
+      "pos": "verb",
+      "meaning": {
+        "en": "A sound comes to you.",
+        "ja": "聞こえる",
+        "ms": "mendengar"
+      },
+      "note": {
+        "en": "“Hear”: the sound comes to you. “Listen to”: you try to hear.",
+        "ja": "hear は「聞こえる」、listen to は「聞く」です。",
+        "ms": "“Hear” = terdengar; “listen to” = mendengar dengan sengaja."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c12-f01",
+      "pattern": "The ___ is broken. / The ___ isn't working.",
+      "sentences": [
+        {
+          "text": "The aircon in the bedroom isn't working.",
+          "meaning": {
+            "en": "It is 33 degrees, and you can't sleep. You call the owner.",
+            "ja": "寝室のエアコンが動きません。",
+            "ms": "Penghawa dingin di bilik tidur tidak berfungsi."
+          }
+        },
+        {
+          "text": "The lift is broken again.",
+          "meaning": {
+            "en": "You live on the 15th floor. Today you walk, and it is not the first time.",
+            "ja": "エレベーターがまた壊れています。",
+            "ms": "Lif rosak lagi."
+          }
+        },
+        {
+          "text": "There's a leak in the ceiling.",
+          "meaning": {
+            "en": "Water comes down on your bed from the room above.",
+            "ja": "天井から水が漏れています。",
+            "ms": "Ada kebocoran di siling."
+          }
+        },
+        {
+          "text": "Who broke the window?",
+          "meaning": {
+            "en": "There is glass on the floor. Three boys look at their shoes.",
+            "ja": "だれが窓を割ったのですか。",
+            "ms": "Siapa yang memecahkan tingkap?"
+          }
+        },
+        {
+          "text": "The light in the kitchen has stopped working.",
+          "meaning": {
+            "en": "You want to cook dinner, but you can't see.",
+            "ja": "台所の電気がつかなくなりました。",
+            "ms": "Lampu di dapur sudah tidak menyala."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c12-f02",
+      "pattern": "It's made in / of ___. / It's ___ed every ___.",
+      "sentences": [
+        {
+          "text": "These chairs are made in Malaysia.",
+          "meaning": {
+            "en": "You ask about something new in a shop: which country?",
+            "ja": "このいすはマレーシア製です。",
+            "ms": "Kerusi ini dibuat di Malaysia."
+          }
+        },
+        {
+          "text": "The swimming pool is cleaned every Monday.",
+          "meaning": {
+            "en": "A paper on the door says why you can't swim today.",
+            "ja": "プールは毎週月曜日に清掃されます。",
+            "ms": "Kolam renang dibersihkan setiap hari Isnin."
+          }
+        },
+        {
+          "text": "Is breakfast served in the room?",
+          "meaning": {
+            "en": "You call the hotel from your bed. You are hungry.",
+            "ja": "朝食は部屋に出されますか。",
+            "ms": "Adakah sarapan dihidangkan di bilik?"
+          }
+        },
+        {
+          "text": "The rubbish is collected at night.",
+          "meaning": {
+            "en": "A new neighbour asks about the bags by the door.",
+            "ja": "ごみは夜に回収されます。",
+            "ms": "Sampah dikutip pada waktu malam."
+          }
+        },
+        {
+          "text": "English is spoken in this office.",
+          "meaning": {
+            "en": "A new person asks which language you use at work.",
+            "ja": "このオフィスでは英語が話されています。",
+            "ms": "Bahasa Inggeris digunakan di pejabat ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c12-f03",
+      "pattern": "It was ___ed (by ___).",
+      "sentences": [
+        {
+          "text": "Your parcel was delivered this morning.",
+          "meaning": {
+            "en": "The guard calls you. There is a box for you downstairs.",
+            "ja": "あなたの小包は今朝配達されました。",
+            "ms": "Bungkusan anda dihantar pagi tadi."
+          }
+        },
+        {
+          "text": "This condo was built in 2010.",
+          "meaning": {
+            "en": "A friend asks how old your building is.",
+            "ja": "このコンドミニアムは2010年に建てられました。",
+            "ms": "Kondominium ini dibina pada tahun 2010."
+          }
+        },
+        {
+          "text": "The pipe was fixed by the technician.",
+          "meaning": {
+            "en": "The kitchen is dry now. A man with a big bag came yesterday.",
+            "ja": "配管は技術者が直しました。",
+            "ms": "Paip itu dibaiki oleh juruteknik."
+          }
+        },
+        {
+          "text": "When were the walls painted?",
+          "meaning": {
+            "en": "The living room looks very clean and white. You ask the owner.",
+            "ja": "壁はいつ塗られましたか。",
+            "ms": "Bilakah dinding dicat?"
+          }
+        },
+        {
+          "text": "My car wasn't cleaned yesterday.",
+          "meaning": {
+            "en": "You paid for this every week, but it is still dirty.",
+            "ja": "昨日、私の車は洗われていませんでした。",
+            "ms": "Kereta saya tidak dibersihkan semalam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c12-f04",
+      "pattern": "Turn on / off ___. / Turn it on / off.",
+      "sentences": [
+        {
+          "text": "Could you turn on the fan, please?",
+          "meaning": {
+            "en": "It is hot in the meeting room. The machine is on the wall behind him.",
+            "ja": "扇風機をつけていただけますか。",
+            "ms": "Boleh tolong pasang kipas?"
+          }
+        },
+        {
+          "text": "Don't forget to turn off the lights.",
+          "meaning": {
+            "en": "You are the last person in the office tonight.",
+            "ja": "電気を消すのを忘れないでください。",
+            "ms": "Jangan lupa tutup lampu."
+          }
+        },
+        {
+          "text": "The TV is too noisy. Please turn it off.",
+          "meaning": {
+            "en": "You want to sleep, but your son is still in the living room.",
+            "ja": "テレビがうるさいです。消してください。",
+            "ms": "TV itu terlalu bising. Tolong tutup."
+          }
+        },
+        {
+          "text": "I'll pick you up at seven.",
+          "meaning": {
+            "en": "Your friend has no car. You go to her condo in the evening.",
+            "ja": "7時に迎えに行きます。",
+            "ms": "Saya akan jemput awak pukul tujuh."
+          }
+        },
+        {
+          "text": "Put the parcel on the table, please. I'll open it later.",
+          "meaning": {
+            "en": "Someone carries a box into your home. You are busy.",
+            "ja": "小包はテーブルに置いてください。後で開けます。",
+            "ms": "Tolong letak bungkusan itu di atas meja. Saya akan buka nanti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c12-f05",
+      "pattern": "Could you ask someone to ___?",
+      "sentences": [
+        {
+          "text": "Could you ask someone to look at it?",
+          "meaning": {
+            "en": "You tell the management office about a leak. You want a technician.",
+            "ja": "だれかに見てもらえますか。",
+            "ms": "Boleh minta seseorang memeriksanya?"
+          }
+        },
+        {
+          "text": "I asked the guard to keep my parcel.",
+          "meaning": {
+            "en": "You were at work, so a box waited for you downstairs.",
+            "ja": "警備員に小包を預かってもらうよう頼みました。",
+            "ms": "Saya meminta pengawal menyimpan bungkusan saya."
+          }
+        },
+        {
+          "text": "She told us to wait outside.",
+          "meaning": {
+            "en": "The floor in the office was wet. A woman spoke to you at the door.",
+            "ja": "彼女は私たちに外で待つように言いました。",
+            "ms": "Dia menyuruh kami menunggu di luar."
+          }
+        },
+        {
+          "text": "Can you ask your son to turn off the music?",
+          "meaning": {
+            "en": "It is midnight. You are at your neighbour's door.",
+            "ja": "息子さんに音楽を消すように言ってもらえますか。",
+            "ms": "Boleh suruh anak lelaki anda tutup muzik?"
+          }
+        },
+        {
+          "text": "They asked me to come back tomorrow.",
+          "meaning": {
+            "en": "You went to the office at five past six. It was closed.",
+            "ja": "明日また来るように言われました。",
+            "ms": "Mereka meminta saya datang semula esok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c12-f06",
+      "pattern": "Someone / Nobody / Nothing ___.",
+      "sentences": [
+        {
+          "text": "Is anyone there?",
+          "meaning": {
+            "en": "You hear a noise in the dark kitchen at night.",
+            "ja": "だれかいますか。",
+            "ms": "Ada sesiapa di sana?"
+          }
+        },
+        {
+          "text": "Nobody was at the guardhouse.",
+          "meaning": {
+            "en": "You came home late and looked for the guard, but his chair was empty.",
+            "ja": "守衛所にはだれもいませんでした。",
+            "ms": "Tiada sesiapa di pondok pengawal."
+          }
+        },
+        {
+          "text": "There's nothing in the fridge.",
+          "meaning": {
+            "en": "You want breakfast, but you forgot to go to the supermarket.",
+            "ja": "冷蔵庫に何もありません。",
+            "ms": "Tiada apa-apa di dalam peti sejuk."
+          }
+        },
+        {
+          "text": "Someone has left a key at the gym.",
+          "meaning": {
+            "en": "You find something small on a chair after sport.",
+            "ja": "だれかがジムに鍵を忘れました。",
+            "ms": "Seseorang tertinggal kunci di gim."
+          }
+        },
+        {
+          "text": "I can't hear anything.",
+          "meaning": {
+            "en": "A friend calls you on the bus. It is too noisy.",
+            "ja": "何も聞こえません。",
+            "ms": "Saya tidak dengar apa-apa."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A leak in the kitchen",
+      "ja": "台所の水漏れ",
+      "ms": "Kebocoran di dapur"
+    },
+    "lines": [
+      {
+        "id": "en-c12-s01",
+        "speaker": "Office",
+        "text": "Good morning, management office. Can I help you?",
+        "meaning": {
+          "ja": "おはようございます、管理事務所です。ご用件は何でしょうか。",
+          "ms": "Selamat pagi, pejabat pengurusan. Boleh saya bantu?"
+        }
+      },
+      {
+        "id": "en-c12-s02",
+        "speaker": "Kenji",
+        "text": "Good morning. I'm calling from unit 12-3. There's a leak in my kitchen.",
+        "meaning": {
+          "ja": "おはようございます。12-3号室です。台所で水漏れしています。",
+          "ms": "Selamat pagi. Saya menelefon dari unit 12-3. Ada kebocoran di dapur saya."
+        },
+        "wrong": [
+          {
+            "text": "Good morning. I'm calling from unit 12-3. There's a party in my kitchen.",
+            "why": {
+              "en": "The office helps with problems. A party is not a problem to fix.",
+              "ja": "管理事務所には困っていることを伝えます。パーティーは修理できません。",
+              "ms": "Pejabat membantu dengan masalah. Parti bukan masalah untuk dibaiki."
+            }
+          },
+          {
+            "text": "Good night. I'm calling from unit 12-3. There's a leak in my kitchen.",
+            "why": {
+              "en": "“Good night” is for the end of the evening, not the start of a call.",
+              "ja": "Good night は別れる時のあいさつです。",
+              "ms": "“Good night” untuk berpisah pada waktu malam."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s03",
+        "speaker": "Office",
+        "text": "I'm sorry to hear that. Where is the water coming from?",
+        "meaning": {
+          "ja": "それは大変ですね。水はどこから出ていますか。",
+          "ms": "Simpati mendengarnya. Dari mana air itu keluar?"
+        },
+        "wrong": [
+          {
+            "text": "I'm happy to hear that. Where is the water coming from?",
+            "why": {
+              "en": "A leak is bad news, so “sorry”, not “happy”.",
+              "ja": "水漏れは悪い知らせなので happy は失礼です。",
+              "ms": "Kebocoran berita buruk, jadi “sorry”, bukan “happy”."
+            }
+          },
+          {
+            "text": "I'm sorry to hear that. When was the water born?",
+            "why": {
+              "en": "People are born. She asks about the place: “Where”.",
+              "ja": "born は人に使います。場所を聞くので Where です。",
+              "ms": "“Born” untuk manusia. Dia bertanya tempat: “Where”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s04",
+        "speaker": "Kenji",
+        "text": "From a pipe under the window. The floor is very wet.",
+        "meaning": {
+          "ja": "窓の下の配管からです。床がとても濡れています。",
+          "ms": "Dari paip di bawah tingkap. Lantai sangat basah."
+        },
+        "wrong": [
+          {
+            "text": "From nine o'clock. The floor is very wet.",
+            "why": {
+              "en": "She asks “Where”, not “When”.",
+              "ja": "Where（どこ）と聞かれています。When（いつ）ではありません。",
+              "ms": "Dia bertanya “Where”, bukan “When”."
+            }
+          },
+          {
+            "text": "From a pipe under the window. The floor is very dry.",
+            "why": {
+              "en": "If there is a leak, the floor isn't dry.",
+              "ja": "水が漏れているなら、床は乾いていません。",
+              "ms": "Jika ada kebocoran, lantai tidak kering."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s05",
+        "speaker": "Office",
+        "text": "Could you turn off the tap, please? I'll send someone now.",
+        "meaning": {
+          "ja": "蛇口を閉めていただけますか。今すぐ人を行かせます。",
+          "ms": "Boleh tolong tutup kepala paip? Saya hantar orang sekarang."
+        },
+        "wrong": [
+          {
+            "text": "Could you turn on the tap, please? I'll send someone now.",
+            "why": {
+              "en": "There is too much water already, so “turn off”.",
+              "ja": "もう水が多すぎるので turn off です。",
+              "ms": "Air sudah terlalu banyak, jadi “turn off”."
+            }
+          },
+          {
+            "text": "Could you turn off the tap, please? I'll send nobody now.",
+            "why": {
+              "en": "She wants to help. “Nobody” means no person.",
+              "ja": "手伝うつもりなので someone です。nobody は「だれも〜ない」です。",
+              "ms": "Dia mahu menolong. “Nobody” = tiada sesiapa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s06",
+        "speaker": "Kenji",
+        "text": "I've already turned it off, but it's still leaking.",
+        "meaning": {
+          "ja": "もう閉めましたが、まだ漏れています。",
+          "ms": "Saya sudah tutup, tetapi masih bocor."
+        },
+        "wrong": [
+          {
+            "text": "I haven't turned it off yet, because it's not leaking.",
+            "why": {
+              "en": "There is a leak. He told her a minute ago.",
+              "ja": "水漏れしていると、さっき言ったばかりです。",
+              "ms": "Memang ada kebocoran. Dia baru memberitahunya."
+            }
+          },
+          {
+            "text": "I've already turned it on, but it's still leaking.",
+            "why": {
+              "en": "She asked him to turn it off, not on.",
+              "ja": "閉める（turn off）ように頼まれました。",
+              "ms": "Dia diminta “turn off”, bukan “turn on”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s07",
+        "speaker": "Office",
+        "text": "OK. The technician is downstairs. It'll take him ten minutes.",
+        "meaning": {
+          "ja": "わかりました。技術者は下の階にいます。10分ほどで着きます。",
+          "ms": "Baik. Juruteknik ada di bawah. Dia perlukan sepuluh minit untuk sampai."
+        },
+        "wrong": [
+          {
+            "text": "OK. The technician is in Japan. It'll take him ten minutes.",
+            "why": {
+              "en": "He can't come from Japan in ten minutes!",
+              "ja": "日本から10分では来られません！",
+              "ms": "Dia tidak boleh datang dari Jepun dalam sepuluh minit!"
+            }
+          },
+          {
+            "text": "OK. The technician is downstairs. It took him ten minutes.",
+            "why": {
+              "en": "He hasn't come yet, so “It'll take”.",
+              "ja": "まだ来ていないので It'll take です。",
+              "ms": "Dia belum datang, jadi “It'll take”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s08",
+        "speaker": "Kenji",
+        "text": "Thank you. That pipe was fixed last month, too!",
+        "meaning": {
+          "ja": "ありがとうございます。あの配管は先月も直してもらったんです！",
+          "ms": "Terima kasih. Paip itu dibaiki bulan lepas juga!"
+        },
+        "wrong": [
+          {
+            "text": "Thank you. That pipe fixed last month, too!",
+            "why": {
+              "en": "A pipe can't fix. Someone fixed it: “was fixed”.",
+              "ja": "配管が自分で直すことはできません。直されたので was fixed です。",
+              "ms": "Paip tidak boleh membaiki. Ia “was fixed”."
+            }
+          },
+          {
+            "text": "Thank you. That pipe was eaten last month, too!",
+            "why": {
+              "en": "Nobody eats a pipe. It was fixed.",
+              "ja": "配管は食べられません。was fixed（直された）です。",
+              "ms": "Tiada orang makan paip. Ia “was fixed”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c12-s09",
+        "speaker": "Office",
+        "text": "Oh no. I'll ask him to check all the pipes today.",
+        "meaning": {
+          "ja": "まあ。今日は配管を全部点検するように頼みます。",
+          "ms": "Alamak. Saya akan minta dia periksa semua paip hari ini."
+        },
+        "wrong": [
+          {
+            "text": "Great! I'll ask him to check all the pipes today.",
+            "why": {
+              "en": "A second leak is not great.",
+              "ja": "また漏れているので Great! は合いません。",
+              "ms": "Kebocoran kali kedua bukan “Great!”"
+            }
+          },
+          {
+            "text": "Oh no. I'll ask him to paint all the pipes today.",
+            "why": {
+              "en": "New colour doesn't stop a leak.",
+              "ja": "色を塗っても水漏れは止まりません。",
+              "ms": "Cat baharu tidak menghentikan kebocoran."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c12-001",
+      "en-c12-002",
+      "en-c12-005",
+      "en-c12-006",
+      "en-c12-007",
+      "en-c12-008",
+      "en-c12-013",
+      "en-c12-016",
+      "en-c12-017",
+      "en-c12-022",
+      "en-c12-025",
+      "en-c12-027",
+      "en-c12-029",
+      "en-c12-030",
+      "en-c12-031",
+      "en-c12-035",
+      "en-c12-036",
+      "en-c12-037",
+      "en-c12-038",
+      "en-c12-043",
+      "en-c12-053",
+      "en-c12-055"
+    ],
+    "patterns": [
+      "en-c12-f01",
+      "en-c12-f02",
+      "en-c12-f03",
+      "en-c12-f04"
+    ]
+  }
+}

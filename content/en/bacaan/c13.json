@@ -1,0 +1,338 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 13,
+  "title": {
+    "text": "A message to the boss",
+    "meaning": {
+      "ja": "上司へのメッセージ",
+      "ms": "Mesej kepada bos"
+    }
+  },
+  "setting": {
+    "en": "Kenji writes to his boss, Ms Farah, early in the morning.",
+    "ja": "ケンジさんが朝早く、上司のファラさんに書いています。",
+    "ms": "Kenji menulis kepada bosnya, Cik Farah, awal pagi."
+  },
+  "patterns": [
+    "en-c13-f01",
+    "en-c13-f02",
+    "en-c13-f03",
+    "en-c13-f04",
+    "en-c13-f05"
+  ],
+  "pools": {
+    "sick": [
+      {
+        "text": "a fever",
+        "meaning": {
+          "ja": "熱",
+          "ms": "demam"
+        }
+      },
+      {
+        "text": "a bad cold",
+        "meaning": {
+          "ja": "ひどい風邪",
+          "ms": "selesema teruk"
+        }
+      },
+      {
+        "text": "a stomach ache",
+        "meaning": {
+          "ja": "腹痛",
+          "ms": "sakit perut"
+        }
+      }
+    ],
+    "since": [
+      {
+        "text": "last night",
+        "meaning": {
+          "ja": "昨夜",
+          "ms": "malam tadi"
+        }
+      },
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "hari Ahad"
+        }
+      },
+      {
+        "text": "yesterday morning",
+        "meaning": {
+          "ja": "昨日の朝",
+          "ms": "pagi semalam"
+        }
+      }
+    ],
+    "days": [
+      {
+        "text": "two",
+        "meaning": {
+          "ja": "2",
+          "ms": "dua"
+        }
+      },
+      {
+        "text": "three",
+        "meaning": {
+          "ja": "3",
+          "ms": "tiga"
+        }
+      },
+      {
+        "text": "four",
+        "meaning": {
+          "ja": "4",
+          "ms": "empat"
+        }
+      }
+    ],
+    "times": [
+      {
+        "text": "twice a day",
+        "meaning": {
+          "ja": "1日2回",
+          "ms": "dua kali sehari"
+        }
+      },
+      {
+        "text": "three times a day",
+        "meaning": {
+          "ja": "1日3回",
+          "ms": "tiga kali sehari"
+        }
+      },
+      {
+        "text": "four times a day",
+        "meaning": {
+          "ja": "1日4回",
+          "ms": "empat kali sehari"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "Nora",
+        "meaning": {
+          "ja": "ノラさん",
+          "ms": "Nora"
+        }
+      },
+      {
+        "text": "Mr Tan",
+        "meaning": {
+          "ja": "タンさん",
+          "ms": "Encik Tan"
+        }
+      },
+      {
+        "text": "Emi",
+        "meaning": {
+          "ja": "エミさん",
+          "ms": "Emi"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Good morning, Ms Farah. I'm sorry, but I can't come to work today. I have {sick}.",
+      "meaning": {
+        "ja": "ファラさん、おはようございます。すみませんが、今日は出勤できません。{sick}があります。",
+        "ms": "Selamat pagi, Cik Farah. Maaf, saya tidak dapat datang kerja hari ini. Saya {sick}."
+      }
+    },
+    {
+      "text": "I haven't felt well since {since}, so I've just been to the clinic.",
+      "meaning": {
+        "ja": "{since}から具合が悪くて、今クリニックに行ってきました。",
+        "ms": "Saya kurang sihat sejak {since}, jadi saya baru sahaja pergi ke klinik."
+      }
+    },
+    {
+      "text": "The doctor says it isn't serious, but I should rest for {days} days.",
+      "meaning": {
+        "ja": "医者は大したことはないと言っていますが、{days}日間休んだほうがいいそうです。",
+        "ms": "Doktor kata tidak serius, tetapi saya patut berehat {days} hari."
+      }
+    },
+    {
+      "text": "I have to take medicine {times}, and I mustn't drink coffee!",
+      "meaning": {
+        "ja": "薬を{times}飲まなければならず、コーヒーは飲んではいけません！",
+        "ms": "Saya perlu makan ubat {times}, dan saya tidak boleh minum kopi!"
+      }
+    },
+    {
+      "text": "The report has to be ready tomorrow. I've already asked {who} to finish it.",
+      "meaning": {
+        "ja": "報告書は明日までに必要です。もう{who}に仕上げを頼みました。",
+        "ms": "Laporan itu perlu siap esok. Saya sudah meminta {who} menyiapkannya."
+      }
+    },
+    {
+      "text": "I'll send you the medical certificate this afternoon.",
+      "meaning": {
+        "ja": "今日の午後、診断書を送ります。",
+        "ms": "Saya akan hantar sijil cuti sakit petang ini."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "sick",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What's the matter with Kenji?",
+          "ja": "ケンジさんはどうしましたか。",
+          "ms": "Apakah masalah Kenji?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "since",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Since when has he felt sick?",
+          "ja": "いつから具合が悪いですか。",
+          "ms": "Sejak bila dia berasa sakit?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "days",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many days should he rest?",
+          "ja": "何日休んだほうがいいですか。",
+          "ms": "Berapa harikah dia patut berehat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "times",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How often does he have to take the medicine?",
+          "ja": "薬を1日に何回飲みますか。",
+          "ms": "Berapa kerapkah dia perlu makan ubat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is going to finish the report?",
+          "ja": "報告書を仕上げるのはだれですか。",
+          "ms": "Siapakah yang akan menyiapkan laporan itu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "days",
+      "q": {
+        "text": "He should rest for {days} days.",
+        "meaning": {
+          "en": "The doctor says {days} days at home.",
+          "ja": "{days}日間休んだほうがいいです。",
+          "ms": "Dia patut berehat {days} hari."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the doctor think?",
+          "ja": "医者はどう思っていますか。",
+          "ms": "Apakah pendapat doktor?"
+        }
+      },
+      "options": [
+        {
+          "text": "He has to go to hospital.",
+          "meaning": {
+            "en": "It is an emergency.",
+            "ja": "入院が必要。",
+            "ms": "Dia perlu ke hospital."
+          }
+        },
+        {
+          "text": "It is a small problem, but he needs rest.",
+          "meaning": {
+            "en": "He will be OK in a few days.",
+            "ja": "大したことはないが、休む必要がある。",
+            "ms": "Masalah kecil, tetapi dia perlu berehat."
+          }
+        },
+        {
+          "text": "He can work, but only until one o'clock.",
+          "meaning": {
+            "en": "Half a day is OK.",
+            "ja": "1時までなら働ける。",
+            "ms": "Dia boleh bekerja sehingga pukul satu."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will Ms Farah get this afternoon?",
+          "ja": "今日の午後、ファラさんは何を受け取りますか。",
+          "ms": "Apakah yang Cik Farah akan terima petang ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "A paper from the clinic.",
+          "meaning": {
+            "en": "It says that he was sick.",
+            "ja": "クリニックからの書類。",
+            "ms": "Surat daripada klinik."
+          }
+        },
+        {
+          "text": "The report.",
+          "meaning": {
+            "en": "It is finished.",
+            "ja": "報告書。",
+            "ms": "Laporan itu."
+          }
+        },
+        {
+          "text": "Some medicine.",
+          "meaning": {
+            "en": "For her headache.",
+            "ja": "薬。",
+            "ms": "Ubat."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
