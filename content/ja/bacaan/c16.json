@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 16,
+  "title": {
+    "text": "{今朝|けさ}‿の {電車|でんしゃ}‿で",
+    "meaning": {
+      "en": "On the train this morning",
+      "ms": "Di dalam kereta api pagi tadi"
+    }
+  },
+  "setting": {
+    "en": "A diary entry.",
+    "ja": "ある日の日記です。",
+    "ms": "Catatan diari."
+  },
+  "patterns": [
+    "ja-c16-f01",
+    "ja-c16-f02",
+    "ja-c16-f03",
+    "ja-c16-f06"
+  ],
+  "pools": {
+    "late": [
+      {
+        "text": "{寝坊|ねぼう}して",
+        "meaning": {
+          "en": "I overslept",
+          "ja": "寝坊して",
+          "ms": "terlewat bangun"
+        }
+      },
+      {
+        "text": "{雨|あめ}‿が {降|ふ}って",
+        "meaning": {
+          "en": "it was raining",
+          "ja": "雨が降って",
+          "ms": "hujan"
+        }
+      },
+      {
+        "text": "{道|みち}‿が {混|こ}んで いて",
+        "meaning": {
+          "en": "the roads were busy",
+          "ja": "道が混んでいて",
+          "ms": "jalan sesak"
+        }
+      }
+    ],
+    "doing": [
+      {
+        "text": "{音楽|おんがく}‿を {聞|き}いて",
+        "meaning": {
+          "en": "listening to music",
+          "ja": "音楽を聞いて",
+          "ms": "mendengar muzik"
+        }
+      },
+      {
+        "text": "{本|ほん}‿を {読|よ}んで",
+        "meaning": {
+          "en": "reading a book",
+          "ja": "本を読んで",
+          "ms": "membaca buku"
+        }
+      },
+      {
+        "text": "スマホ‿を {見|み}て",
+        "meaning": {
+          "en": "looking at my phone",
+          "ja": "スマホを見て",
+          "ms": "melihat telefon"
+        }
+      }
+    ],
+    "lost": [
+      {
+        "text": "{財布|さいふ}",
+        "meaning": {
+          "en": "wallet",
+          "ja": "財布",
+          "ms": "dompet"
+        }
+      },
+      {
+        "text": "{傘|かさ}",
+        "meaning": {
+          "en": "umbrella",
+          "ja": "傘",
+          "ms": "payung"
+        }
+      },
+      {
+        "text": "{時計|とけい}",
+        "meaning": {
+          "en": "watch",
+          "ja": "時計",
+          "ms": "jam"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "{女|おんな}の {人|ひと}",
+        "meaning": {
+          "en": "a woman",
+          "ja": "女の人",
+          "ms": "seorang perempuan"
+        }
+      },
+      {
+        "text": "{学生|がくせい}",
+        "meaning": {
+          "en": "a student",
+          "ja": "学生",
+          "ms": "seorang pelajar"
+        }
+      },
+      {
+        "text": "{駅員|えきいん}",
+        "meaning": {
+          "en": "a member of the station staff",
+          "ja": "駅員",
+          "ms": "seorang kakitangan stesen"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{今朝|けさ}‿は {late}、いつも‿の {電車|でんしゃ}‿に {間|ま}に{合|あ}いませんでした。",
+      "meaning": {
+        "en": "This morning {late}, and I missed my usual train.",
+        "ms": "Pagi tadi {late}, dan saya terlepas kereta api yang biasa."
+      }
+    },
+    {
+      "text": "{次|つぎ}‿の {電車|でんしゃ}‿は とても {混|こ}んで いました。{doing} いた とき、{足|あし}‿を {踏|ふ}まれました。",
+      "meaning": {
+        "en": "The next train was very crowded. While I was {doing}, someone stepped on my foot.",
+        "ms": "Kereta api berikutnya sangat sesak. Semasa saya {doing}, kaki saya dipijak."
+      }
+    },
+    {
+      "text": "{電車|でんしゃ}‿を {降|お}りた とき、{lost}‿が ない こと‿に {気|き}が つきました。{盗|ぬす}まれた‿と {思|おも}いました。",
+      "meaning": {
+        "en": "When I got off, I noticed that my {lost} was gone. I thought it had been stolen.",
+        "ms": "Semasa turun, saya perasan {lost} saya tiada. Saya fikir ia dicuri."
+      }
+    },
+    {
+      "text": "{困|こま}って いる‿と、{後|うし}ろ‿から {名前|なまえ}‿を {呼|よ}ばれました。{who}‿でした。",
+      "meaning": {
+        "en": "As I stood there not knowing what to do, someone called my name from behind. It was {who}.",
+        "ms": "Sedang saya buntu, nama saya dipanggil dari belakang. Rupa-rupanya {who}."
+      }
+    },
+    {
+      "text": "「{落|お}としました‿よ」と {笑|わら}いながら {渡|わた}しました。とても うれしかった‿です。",
+      "meaning": {
+        "en": "“You dropped this,” the person said, handing it to me with a smile. I was so happy.",
+        "ms": "“Ini tercicir,” katanya sambil tersenyum dan menghulurkannya. Saya sangat gembira."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "late",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the writer miss the usual train?",
+          "ja": "どうしていつもの電車に間に合いませんでしたか。",
+          "ms": "Mengapakah penulis terlepas kereta api yang biasa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "doing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the writer doing on the train?",
+          "ja": "電車の中で何をしていましたか。",
+          "ms": "Apakah yang sedang dibuat oleh penulis di dalam kereta api?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "lost",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was missing?",
+          "ja": "何がありませんでしたか。",
+          "ms": "Apakah yang hilang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who gave it back?",
+          "ja": "だれが渡しましたか。",
+          "ms": "Siapakah yang memulangkannya?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "lost",
+      "q": {
+        "text": "{lost}‿は {盗|ぬす}まれました。",
+        "meaning": {
+          "en": "The {lost} was stolen.",
+          "ja": "{lost}は盗まれました。",
+          "ms": "{lost} itu dicuri."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "who",
+      "q": {
+        "text": "{who}‿に {名前|なまえ}‿を {呼|よ}ばれました。",
+        "meaning": {
+          "en": "The writer was called by {who}.",
+          "ja": "{who}に名前を呼ばれました。",
+          "ms": "Penulis dipanggil oleh {who}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened on the crowded train?",
+          "ja": "混んだ電車で、何がありましたか。",
+          "ms": "Apakah yang berlaku di dalam kereta api yang sesak?"
+        }
+      },
+      "options": [
+        {
+          "text": "{転|ころ}びました。",
+          "meaning": {
+            "en": "The writer fell.",
+            "ja": "転びました。",
+            "ms": "Penulis terjatuh."
+          }
+        },
+        {
+          "text": "{足|あし}‿を {踏|ふ}まれました。",
+          "meaning": {
+            "en": "Someone stepped on the writer's foot.",
+            "ja": "足を踏まれました。",
+            "ms": "Kaki penulis dipijak."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿に {会|あ}いました。",
+          "meaning": {
+            "en": "The writer met the manager.",
+            "ja": "部長に会いました。",
+            "ms": "Penulis berjumpa ketua."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did the writer feel at the end?",
+          "ja": "最後に、どんな気持ちでしたか。",
+          "ms": "Bagaimanakah perasaan penulis akhirnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{怖|こわ}かった‿です。",
+          "meaning": {
+            "en": "Frightened.",
+            "ja": "怖かったです。",
+            "ms": "Takut."
+          }
+        },
+        {
+          "text": "{恥|は}ずかしかった‿です。",
+          "meaning": {
+            "en": "Embarrassed.",
+            "ja": "恥ずかしかったです。",
+            "ms": "Malu."
+          }
+        },
+        {
+          "text": "うれしかった‿です。",
+          "meaning": {
+            "en": "Happy.",
+            "ja": "うれしかったです。",
+            "ms": "Gembira."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

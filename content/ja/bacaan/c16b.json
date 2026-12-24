@@ -1,0 +1,327 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 16,
+  "part": 2,
+  "title": {
+    "text": "{地震|じしん}‿の {日|にち}",
+    "meaning": {
+      "en": "The day of the earthquake",
+      "ms": "Hari gempa bumi"
+    }
+  },
+  "setting": {
+    "en": "A message to family at home.",
+    "ja": "国の家族に送ったメッセージです。",
+    "ms": "Mesej kepada keluarga di kampung halaman."
+  },
+  "patterns": [
+    "ja-c16-f02",
+    "ja-c16-f04",
+    "ja-c16-f07",
+    "ja-c16-f08"
+  ],
+  "pools": {
+    "act": [
+      {
+        "text": "お{風呂|ふろ}‿に {入|はい}って",
+        "meaning": {
+          "en": "in the bath",
+          "ja": "お風呂に入って",
+          "ms": "mandi"
+        }
+      },
+      {
+        "text": "{料理|りょうり}‿を して",
+        "meaning": {
+          "en": "cooking",
+          "ja": "料理をして",
+          "ms": "memasak"
+        }
+      },
+      {
+        "text": "レポート‿を {書|か}いて",
+        "meaning": {
+          "en": "writing a report",
+          "ja": "レポートを書いて",
+          "ms": "menulis laporan"
+        }
+      }
+    ],
+    "thing": [
+      {
+        "text": "コップ",
+        "meaning": {
+          "en": "glass",
+          "ja": "コップ",
+          "ms": "gelas"
+        }
+      },
+      {
+        "text": "お{皿|さら}",
+        "meaning": {
+          "en": "plate",
+          "ja": "皿",
+          "ms": "pinggan"
+        }
+      },
+      {
+        "text": "{時計|とけい}",
+        "meaning": {
+          "en": "clock",
+          "ja": "時計",
+          "ms": "jam"
+        }
+      }
+    ],
+    "hour": [
+      {
+        "text": "{1時間|いちじかん}",
+        "meaning": {
+          "en": "an hour",
+          "ja": "1時間",
+          "ms": "sejam"
+        }
+      },
+      {
+        "text": "{2時間|にじかん}",
+        "meaning": {
+          "en": "two hours",
+          "ja": "2時間",
+          "ms": "dua jam"
+        }
+      },
+      {
+        "text": "{3時間|さんじかん}",
+        "meaning": {
+          "en": "three hours",
+          "ja": "3時間",
+          "ms": "tiga jam"
+        }
+      }
+    ],
+    "neighbor": [
+      {
+        "text": "となり‿の {人|ひと}",
+        "meaning": {
+          "en": "the person next door",
+          "ja": "となりの人",
+          "ms": "jiran sebelah"
+        }
+      },
+      {
+        "text": "{管理人|かんりにん}",
+        "meaning": {
+          "en": "the building manager",
+          "ja": "管理人",
+          "ms": "pengurus bangunan"
+        }
+      },
+      {
+        "text": "{佐藤|さとう}さん",
+        "meaning": {
+          "en": "Sato-san",
+          "ja": "佐藤さん",
+          "ms": "Sato-san"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "みなさん、わたし‿は {無事|ぶじ}‿です。{心配|しんぱい}しないで ください。",
+      "meaning": {
+        "en": "Hello, everyone. I'm safe. Please don't worry.",
+        "ms": "Apa khabar semua. Saya selamat. Jangan risau."
+      }
+    },
+    {
+      "text": "{昨夜|ゆうべ} {地震|じしん}‿が あった とき、うち‿で {act} いました。",
+      "meaning": {
+        "en": "When the earthquake hit last night, I was at home, {act}.",
+        "ms": "Semasa gempa bumi malam tadi, saya di rumah, sedang {act}."
+      }
+    },
+    {
+      "text": "{thing}‿が {棚|たな}‿から {落|お}ちて、{割|わ}れて しまいました。とても {怖|こわ}かった‿です。",
+      "meaning": {
+        "en": "A {thing} fell off the shelf and broke. I was very frightened.",
+        "ms": "{thing} jatuh dari rak lalu pecah. Saya sangat takut."
+      }
+    },
+    {
+      "text": "{上着|うわぎ}‿を {着|き}ないで、{外|そと}‿へ {走|はし}りました。{夜|よる}‿なのに、{近所|きんじょ}‿の {人|ひと}‿が たくさん いました。",
+      "meaning": {
+        "en": "I ran outside without a jacket. Although it was night, there were many neighbours there.",
+        "ms": "Saya berlari keluar tanpa jaket. Walaupun malam, ramai jiran ada di sana."
+      }
+    },
+    {
+      "text": "{neighbor}‿に {上着|うわぎ}‿を {借|か}りて、{hour} {外|そと}‿で {待|ま}って いました。",
+      "meaning": {
+        "en": "I borrowed a jacket from {neighbor} and waited outside for {hour}.",
+        "ms": "Saya meminjam jaket daripada {neighbor} dan menunggu di luar selama {hour}."
+      }
+    },
+    {
+      "text": "みんな {親切|しんせつ}‿で、よかった‿です。{今日|きょう}‿は {部屋|へや}‿を {掃除|そうじ}します。",
+      "meaning": {
+        "en": "I'm glad everyone was so kind. Today I'll clean my room.",
+        "ms": "Syukur semua orang baik hati. Hari ini saya akan mengemas bilik."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "act",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the writer doing when it happened?",
+          "ja": "地震のとき、何をしていましたか。",
+          "ms": "Apakah yang sedang dibuat oleh penulis?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What broke?",
+          "ja": "何が割れましたか。",
+          "ms": "Apakah yang pecah?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "neighbor",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who lent the writer a jacket?",
+          "ja": "だれに上着を借りましたか。",
+          "ms": "Siapakah yang meminjamkan jaket?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "hour",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long did they wait outside?",
+          "ja": "外でどのぐらい待っていましたか。",
+          "ms": "Berapa lama mereka menunggu di luar?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "thing",
+      "q": {
+        "text": "{thing}‿が {割|わ}れました。",
+        "meaning": {
+          "en": "A {thing} broke.",
+          "ja": "{thing}が割れました。",
+          "ms": "{thing} pecah."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "hour",
+      "q": {
+        "text": "{hour} {外|そと}‿に いました。",
+        "meaning": {
+          "en": "The writer was outside for {hour}.",
+          "ja": "{hour}外にいました。",
+          "ms": "Penulis berada di luar selama {hour}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did the writer go outside?",
+          "ja": "どうやって外へ行きましたか。",
+          "ms": "Bagaimanakah penulis keluar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{上着|うわぎ}‿を {着|き}ないで {走|はし}りました。",
+          "meaning": {
+            "en": "Ran out without a jacket.",
+            "ja": "上着を着ないで走りました。",
+            "ms": "Berlari keluar tanpa jaket."
+          }
+        },
+        {
+          "text": "{傘|かさ}‿を {持|も}って {歩|ある}きました。",
+          "meaning": {
+            "en": "Walked out with an umbrella.",
+            "ja": "傘を持って歩きました。",
+            "ms": "Berjalan keluar dengan payung."
+          }
+        },
+        {
+          "text": "{車|くるま}‿に {乗|の}りました。",
+          "meaning": {
+            "en": "Went by car.",
+            "ja": "車に乗りました。",
+            "ms": "Naik kereta."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will the writer do today?",
+          "ja": "今日、何をしますか。",
+          "ms": "Apakah yang akan dibuat hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{国|くに}‿へ {帰|かえ}ります。",
+          "meaning": {
+            "en": "Go home to their country.",
+            "ja": "国へ帰ります。",
+            "ms": "Balik ke negara asal."
+          }
+        },
+        {
+          "text": "{掃除|そうじ}します。",
+          "meaning": {
+            "en": "Clean up.",
+            "ja": "掃除します。",
+            "ms": "Mengemas."
+          }
+        },
+        {
+          "text": "{病院|びょういん}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "Go to the hospital.",
+            "ja": "病院へ行きます。",
+            "ms": "Pergi ke hospital."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

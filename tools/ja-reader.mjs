@@ -77,7 +77,7 @@ export function verbForms(masu, rules) {
     const pre = stem.slice(0, -1);
     [a, dict, e, o, te, ta] = [stem, pre + 'する', pre + 'すれ', stem + 'よ', stem + 'て', stem + 'た'];
   } else [a, dict, e, o, te, ta] = [stem, stem + 'る', stem + 'れ', stem + 'よ', stem + 'て', stem + 'た'];
-  const polite = (b) => ['ます', 'ません', 'ました', 'ませんでした', 'る', 'ない', 'なかった', 'て', 'た', 'たら'].map((x) => b + x);
+  const polite = (b) => ['ます', 'ません', 'ました', 'ませんでした', 'る', 'ない', 'なかった', 'て', 'た', 'たら', 'たり'].map((x) => b + x);
   const pre = stem.slice(0, -1);
   const potential = { godan: e, ichidan: stem + 'られ', suru: pre + 'でき', kuru: a + 'られ' }[kind];
   const passive = { godan: a + 'れ', ichidan: stem + 'られ', suru: pre + 'され', kuru: a + 'られ' }[kind];
