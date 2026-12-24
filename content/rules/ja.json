@@ -2,7 +2,7 @@
   "lang": "ja",
   "status": "draft",
   "reader": "ja",
-  "note": "The Japanese course's chapter rules (content/ja), drafted 23 Dec 2026 under Sam's «Proceed to address the gaps» and listed for him to change. tools/course-check.mjs applies them to every Japanese string of a chapter; tools/ja-reader.mjs reads the phrases. A rule change needs Sam's approval and a fixture in ja-fixtures.json; never edit a rule to make content pass.",
+  "note": "The Japanese course's chapter rules (content/ja), drafted 23 Dec 2026 under Sam's «Proceed to address the gaps» and listed for him to change. tools/course-check.mjs applies them to every Japanese string of a chapter; tools/ja-reader.mjs reads the phrases. A rule change needs Sam's approval and a fixture in ja-fixtures.json; never edit a rule to make content pass. Chapters 10 to 18 (24 Dec 2026, Sam: «Ok so the items 1-6 you are working on them right»): `verb_forms` opens the plain and joining forms of a verb one chapter at a time; a draft too, for Sam to change.",
   "standard": "Everyday polite Japanese (です, ます). Every kanji with its reading: {漢字|かんじ}. A space between phrases.",
   "names": [
     "{田中|たなか}",
@@ -114,6 +114,223 @@
         "いい"
       ],
       "what": "the past of an い word"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "たくない",
+        "たかった",
+        "たくなかった",
+        "たくて"
+      ],
+      "from": 10,
+      "what": "want to, bent like an い word"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "くて"
+      ],
+      "from": 10,
+      "not": [
+        "いい"
+      ],
+      "what": "joining an い word"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "く"
+      ],
+      "from": 11,
+      "not": [
+        "いい"
+      ],
+      "what": "an い word before a verb"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "すぎます",
+        "すぎません",
+        "すぎました",
+        "すぎる",
+        "すぎて",
+        "すぎた"
+      ],
+      "from": 13,
+      "not": [
+        "いい"
+      ],
+      "what": "too …"
+    },
+    {
+      "pos": [
+        "na-adjective"
+      ],
+      "off": "",
+      "add": [
+        "すぎます",
+        "すぎません",
+        "すぎました",
+        "すぎる",
+        "すぎて",
+        "すぎた"
+      ],
+      "from": 13,
+      "what": "too …"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "そう",
+        "くなくて",
+        "かったら",
+        "くなさそう"
+      ],
+      "from": 14,
+      "not": [
+        "いい"
+      ],
+      "what": "how it looks; if"
+    },
+    {
+      "pos": [
+        "na-adjective"
+      ],
+      "off": "",
+      "add": [
+        "そう"
+      ],
+      "from": 14,
+      "what": "how it looks"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "ければ"
+      ],
+      "from": 18,
+      "not": [
+        "いい"
+      ],
+      "what": "if"
+    }
+  ],
+  "ichidan": [
+    "{起|お}きます",
+    "{見|み}ます",
+    "{浴|あ}びます",
+    "います",
+    "{降|お}ります",
+    "{着|き}ます",
+    "{借|か}ります",
+    "できます",
+    "{足|た}ります",
+    "{落|お}ちます",
+    "{信|しん}じます",
+    "{感|かん}じます",
+    "{過|す}ぎます",
+    "{閉|と}じます"
+  ],
+  "verb_forms": [
+    {
+      "form": "te",
+      "from": 10,
+      "what": "the て form"
+    },
+    {
+      "form": "ta",
+      "from": 10,
+      "what": "the た form"
+    },
+    {
+      "form": "dict",
+      "from": 11,
+      "what": "the dictionary form"
+    },
+    {
+      "form": "nai",
+      "from": 12,
+      "what": "the ない form"
+    },
+    {
+      "form": "naku",
+      "from": 13,
+      "what": "なくて, なければ"
+    },
+    {
+      "form": "sugi",
+      "from": 13,
+      "what": "〜すぎます"
+    },
+    {
+      "form": "nakatta",
+      "from": 14,
+      "what": "the plain negative past"
+    },
+    {
+      "form": "tara",
+      "from": 14,
+      "what": "〜たら"
+    },
+    {
+      "form": "sou",
+      "from": 14,
+      "what": "〜そうです, how it looks"
+    },
+    {
+      "form": "purpose",
+      "from": 14,
+      "what": "見に 行きます"
+    },
+    {
+      "form": "nagara",
+      "from": 16,
+      "what": "〜ながら"
+    },
+    {
+      "form": "tari",
+      "from": 16,
+      "what": "〜たり"
+    },
+    {
+      "form": "passive",
+      "from": 16,
+      "what": "the passive"
+    },
+    {
+      "form": "potential",
+      "from": 17,
+      "what": "can do"
+    },
+    {
+      "form": "volitional",
+      "from": 17,
+      "what": "the plain form of ましょう"
+    },
+    {
+      "form": "ba",
+      "from": 18,
+      "what": "〜ば"
     }
   ],
   "irregular": [
@@ -133,6 +350,52 @@
         "いい": [
           "よかった",
           "よくなかった"
+        ]
+      }
+    },
+    {
+      "from": 10,
+      "what": "いい, joining",
+      "forms": {
+        "いい": [
+          "よくて"
+        ]
+      }
+    },
+    {
+      "from": 11,
+      "what": "いい, before a verb",
+      "forms": {
+        "いい": [
+          "よく"
+        ]
+      }
+    },
+    {
+      "from": 13,
+      "what": "いい, too much",
+      "forms": {
+        "いい": [
+          "よすぎます"
+        ]
+      }
+    },
+    {
+      "from": 14,
+      "what": "いい, how it looks; if",
+      "forms": {
+        "いい": [
+          "よさそう",
+          "よかったら"
+        ]
+      }
+    },
+    {
+      "from": 18,
+      "what": "いい, if",
+      "forms": {
+        "いい": [
+          "よければ"
         ]
       }
     }
@@ -251,6 +514,84 @@
         "8": "はっかい",
         "10": "じゅっかい"
       }
+    },
+    "回": {
+      "from": 10,
+      "kana": "かい",
+      "odd": {
+        "1": "いっかい",
+        "6": "ろっかい",
+        "8": "はっかい",
+        "10": "じゅっかい"
+      }
+    },
+    "年": {
+      "from": 10,
+      "kana": "ねん",
+      "odd": {
+        "4": "よねん"
+      }
+    },
+    "か月": {
+      "from": 10,
+      "kana": "かげつ",
+      "odd": {
+        "1": "いっかげつ",
+        "6": "ろっかげつ",
+        "8": "はっかげつ",
+        "10": "じゅっかげつ"
+      }
+    },
+    "週間": {
+      "from": 10,
+      "kana": "しゅうかん",
+      "odd": {
+        "1": "いっしゅうかん",
+        "8": "はっしゅうかん",
+        "10": "じゅっしゅうかん"
+      }
+    },
+    "日": {
+      "from": 11,
+      "kana": "にち",
+      "odd": {
+        "1": "ついたち",
+        "2": "ふつか",
+        "3": "みっか",
+        "4": "よっか",
+        "5": "いつか",
+        "6": "むいか",
+        "7": "なのか",
+        "8": "ようか",
+        "9": "ここのか",
+        "10": "とおか",
+        "11": "じゅういちにち",
+        "12": "じゅうににち",
+        "13": "じゅうさんにち",
+        "14": "じゅうよっか",
+        "15": "じゅうごにち",
+        "16": "じゅうろくにち",
+        "17": "じゅうしちにち",
+        "18": "じゅうはちにち",
+        "19": "じゅうくにち",
+        "20": "はつか",
+        "21": "にじゅういちにち",
+        "22": "にじゅうににち",
+        "23": "にじゅうさんにち",
+        "24": "にじゅうよっか",
+        "25": "にじゅうごにち",
+        "26": "にじゅうろくにち",
+        "27": "にじゅうしちにち",
+        "28": "にじゅうはちにち",
+        "29": "にじゅうくにち",
+        "30": "さんじゅうにち",
+        "31": "さんじゅういちにち"
+      }
+    },
+    "度": {
+      "from": 13,
+      "kana": "ど",
+      "odd": {}
     }
   },
   "structures": [
@@ -283,6 +624,96 @@
       "from": 9,
       "pattern": "[きしちにびみりいぎ食見べえ]たいです",
       "what": "〜たいです"
+    },
+    {
+      "id": "experience",
+      "from": 10,
+      "pattern": "[ただ]こと(?:が|は)(?:あり|ない|ある)",
+      "what": "〜たことがあります"
+    },
+    {
+      "id": "can-do",
+      "from": 11,
+      "pattern": "ことができ",
+      "what": "〜ことができます"
+    },
+    {
+      "id": "must-not",
+      "from": 11,
+      "pattern": "[てで]はいけません",
+      "what": "〜てはいけません"
+    },
+    {
+      "id": "please-dont",
+      "from": 12,
+      "pattern": "ないでください",
+      "what": "〜ないでください"
+    },
+    {
+      "id": "must",
+      "from": 13,
+      "pattern": "なければなりません|なくてもいい",
+      "what": "〜なければなりません and 〜なくてもいいです"
+    },
+    {
+      "id": "better-to",
+      "from": 13,
+      "pattern": "(?:[ただ]|ない)(?:方|ほう)がいい",
+      "what": "〜た ほうが いいです"
+    },
+    {
+      "id": "explain",
+      "from": 13,
+      "pattern": "[るうくぐすつぬぶむいただな]んです",
+      "what": "〜んです"
+    },
+    {
+      "id": "may",
+      "from": 14,
+      "pattern": "かもしれません|でしょう",
+      "what": "〜かもしれません and 〜でしょう"
+    },
+    {
+      "id": "named",
+      "from": 15,
+      "pattern": "という",
+      "what": "〜という"
+    },
+    {
+      "id": "expected",
+      "from": 15,
+      "pattern": "はずです",
+      "what": "〜はずです"
+    },
+    {
+      "id": "seems",
+      "from": 15,
+      "pattern": "ようです",
+      "what": "〜ようです"
+    },
+    {
+      "id": "when-toki",
+      "from": 16,
+      "pattern": "とき(?!どき)",
+      "what": "〜とき"
+    },
+    {
+      "id": "plan-to",
+      "from": 17,
+      "pattern": "[うよこそとぼもろお]うと思",
+      "what": "〜(よ)うと 思って います"
+    },
+    {
+      "id": "hearsay",
+      "from": 18,
+      "pattern": "(?:[うくぐすつぬぶむるただい])そうです(?<!さそうです)",
+      "what": "〜そうです, what someone said"
+    },
+    {
+      "id": "come-to",
+      "from": 18,
+      "pattern": "ように(?:なり|し)",
+      "what": "〜ように なりました"
     }
   ],
   "never": [
@@ -335,6 +766,41 @@
       "id": "ni-de-work",
       "pattern": "に(?:働きます|勉強します|食べます|買います)",
       "why": "where something is done takes で"
+    },
+    {
+      "id": "i-da",
+      "pattern": "(?:高|安|新し|おいし|辛|甘|暑|寒|忙し|楽し|近|遠|難し|痛|多|少な|大き|小さ)いだ(?!け)",
+      "why": "a plain word in い stands alone: 高いと 思います"
+    },
+    {
+      "id": "nai-deshita",
+      "pattern": "ないでした",
+      "why": "plain ない becomes なかった: 行かなかったです"
+    },
+    {
+      "id": "watashi-ni-age",
+      "pattern": "(?:私|わたし)にあげ",
+      "why": "to me is くれます: わたしに くれました"
+    },
+    {
+      "id": "ta-hou-masu",
+      "pattern": "ますほうが",
+      "why": "a plain form stands before ほうが: 休んだ ほうが いいです"
+    },
+    {
+      "id": "masu-koto",
+      "pattern": "ます(?:こと|とき|人|前に)",
+      "why": "a plain form stands before a noun: 寝る 前に, 行く とき"
+    },
+    {
+      "id": "i-kute-kudasai",
+      "pattern": "(?:高|安|大き|小さ|早|速|新し)くてください",
+      "why": "ください follows the て form of a verb: 早く して ください"
+    },
+    {
+      "id": "soudesu-tense",
+      "pattern": "[いう]そうでした",
+      "why": "what you heard keeps です: 〜そうです"
     }
   ]
 }

@@ -42,6 +42,67 @@ const SEAM = '\u0001';
 const units = (s) => s.match(/\{[^{}|]+\|[^{}|]+\}|\{[a-z]+(?:\.\d+)?\}|\[\[|\]\]|[\s\S]/g) ?? [];
 const through = (u) => u === '[[' || u === ']]' || u === CUT || u === SEAM;
 
+/** The rows a verb of the first group (読みます) moves through: ない, dictionary form, ば and potential, volitional, then て. */
+const GODAN = {
+  い: ['わ', 'う', 'え', 'お', 'って'], き: ['か', 'く', 'け', 'こ', 'いて'], ぎ: ['が', 'ぐ', 'げ', 'ご', 'いで'], し: ['さ', 'す', 'せ', 'そ', 'して'],
+  ち: ['た', 'つ', 'て', 'と', 'って'], に: ['な', 'ぬ', 'ね', 'の', 'んで'], び: ['ば', 'ぶ', 'べ', 'ぼ', 'んで'], み: ['ま', 'む', 'め', 'も', 'んで'],
+  り: ['ら', 'る', 'れ', 'ろ', 'って'],
+};
+const E_ROW = /[えけげせぜてでねへべぺめれ]$/;
+/** A verb's class from its ます form: «kuru», «suru», «ichidan» (食べます; the ones in い are listed in the rules) or «godan». */
+export function verbClass(masu, rules) {
+  const stem = masu.slice(0, -2);
+  if (/\{来\|き\}$/.test(stem)) return 'kuru';
+  if ((rules.ichidan ?? []).includes(masu)) return 'ichidan';
+  if (stem === 'し' || (stem.endsWith('し') && /(?:\p{Script=Han}{2,}\|[^{}|]+\}|\p{Script=Katakana}|ー)し$/u.test(stem))) return 'suru';
+  return E_ROW.test(kanaJa(stem)) ? 'ichidan' : 'godan';
+}
+/** The plain and joining forms of a verb, by name (content/rules/ja.json `verb_forms` says from which chapter each is open):
+ *  {食|た}べます → te 食べて, ta 食べた, dict 食べる, nai 食べない … A potential or passive bends on like 食べます. */
+export function verbForms(masu, rules) {
+  const kind = verbClass(masu, rules);
+  const stem = masu.slice(0, -2);
+  let a, dict, e, o, te, ta;
+  if (kind === 'godan') {
+    const base = stem.slice(0, -1);
+    const row = GODAN[stem.at(-1)];
+    if (!row) return {};
+    [a, dict, e, o] = row.slice(0, 4).map((x) => base + x);
+    te = base + (/\{行\|い\}$/.test(base) ? 'って' : row[4]);
+    ta = te.replace(/て$/, 'た').replace(/で$/, 'だ');
+  } else if (kind === 'kuru') {
+    const pre = stem.replace(/\{来\|き\}$/, '');
+    [a, dict, e, o, te, ta] = [pre + '{来|こ}', pre + '{来|く}る', pre + '{来|く}れ', pre + '{来|こ}よ', stem + 'て', stem + 'た'];
+  } else if (kind === 'suru') {
+    const pre = stem.slice(0, -1);
+    [a, dict, e, o, te, ta] = [stem, pre + 'する', pre + 'すれ', stem + 'よ', stem + 'て', stem + 'た'];
+  } else [a, dict, e, o, te, ta] = [stem, stem + 'る', stem + 'れ', stem + 'よ', stem + 'て', stem + 'た'];
+  const polite = (b) => ['ます', 'ません', 'ました', 'ませんでした', 'る', 'ない', 'なかった', 'て', 'た', 'たら'].map((x) => b + x);
+  const pre = stem.slice(0, -1);
+  const potential = { godan: e, ichidan: stem + 'られ', suru: pre + 'でき', kuru: a + 'られ' }[kind];
+  const passive = { godan: a + 'れ', ichidan: stem + 'られ', suru: pre + 'され', kuru: a + 'られ' }[kind];
+  const none = stem === 'あり'; // «not there» is ない
+  const nai = none ? '' : a;
+  return {
+    te: [te],
+    ta: [ta],
+    dict: [dict],
+    nai: [nai + 'ない', nai + 'ないで'],
+    naku: [nai + 'なくて', nai + 'なければ'],
+    nakatta: [nai + 'なかった', nai + 'なかったら'],
+    sugi: polite(stem + 'すぎ'),
+    tara: [ta + 'ら'],
+    sou: [stem + 'そう'],
+    purpose: none || stem === 'し' || stem === 'い' ? [] : [stem],
+    nagara: [stem + 'ながら'],
+    tari: [ta + 'り'],
+    passive: none ? [] : polite(passive),
+    potential: none ? [] : polite(potential),
+    volitional: none ? [] : [o + 'う'],
+    ba: [e + 'ば'],
+  };
+}
+
 /** The forms of a card's word: the card's text, the forms on the card, the endings its word class takes. Each with its first chapter. */
 export function cardForms(c, chapter, rules) {
   const out = [];
@@ -49,6 +110,10 @@ export function cardForms(c, chapter, rules) {
   const word = c.text.replace(/〜/g, '').trim();
   for (const w of [word, ...(c.forms ?? [])]) add(w, chapter);
   for (const e of rules.endings) if (e.pos.includes(c.pos) && word.endsWith(e.off) && !(e.not ?? []).includes(word)) for (const a of e.add) add(word.slice(0, word.length - e.off.length) + a, e.from);
+  if (c.pos === 'verb' && word.endsWith('ます') && rules.verb_forms) {
+    const forms = verbForms(word, rules);
+    for (const v of rules.verb_forms) for (const f of forms[v.form] ?? []) add(f, v.from);
+  }
   for (const i of rules.irregular) for (const f of i.forms[word] ?? []) add(f, i.from);
   return out;
 }

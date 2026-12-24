@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 10,
+  "title": {
+    "text": "{佐藤|さとう}さん‿の {生活|せいかつ}",
+    "meaning": {
+      "en": "Sato-san's life",
+      "ms": "Kehidupan Sato-san"
+    }
+  },
+  "setting": {
+    "en": "A short introduction in a neighbourhood newsletter.",
+    "ja": "近所の人に配る、短い紹介文です。",
+    "ms": "Pengenalan ringkas dalam surat berita kejiranan."
+  },
+  "patterns": [
+    "ja-c10-f01",
+    "ja-c10-f02",
+    "ja-c10-f04",
+    "ja-c10-f07"
+  ],
+  "pools": {
+    "years": [
+      {
+        "text": "{3年|さんねん}",
+        "meaning": {
+          "en": "three years",
+          "ja": "3年",
+          "ms": "tiga tahun"
+        }
+      },
+      {
+        "text": "{10年|じゅうねん}",
+        "meaning": {
+          "en": "ten years",
+          "ja": "10年",
+          "ms": "sepuluh tahun"
+        }
+      },
+      {
+        "text": "{20年|にじゅうねん}",
+        "meaning": {
+          "en": "twenty years",
+          "ja": "20年",
+          "ms": "dua puluh tahun"
+        }
+      }
+    ],
+    "hobby": [
+      {
+        "text": "ギター",
+        "meaning": {
+          "en": "the guitar",
+          "ja": "ギター",
+          "ms": "gitar"
+        }
+      },
+      {
+        "text": "{料理|りょうり}",
+        "meaning": {
+          "en": "cooking",
+          "ja": "料理",
+          "ms": "memasak"
+        }
+      },
+      {
+        "text": "{英語|えいご}",
+        "meaning": {
+          "en": "English",
+          "ja": "英語",
+          "ms": "bahasa Inggeris"
+        }
+      }
+    ],
+    "city": [
+      {
+        "text": "{大阪|おおさか}",
+        "meaning": {
+          "en": "Osaka",
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      },
+      {
+        "text": "{福岡|ふくおか}",
+        "meaning": {
+          "en": "Fukuoka",
+          "ja": "福岡",
+          "ms": "Fukuoka"
+        }
+      },
+      {
+        "text": "{札幌|さっぽろ}",
+        "meaning": {
+          "en": "Sapporo",
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      }
+    ],
+    "times": [
+      {
+        "text": "{2回|にかい}",
+        "meaning": {
+          "en": "twice",
+          "ja": "2回",
+          "ms": "dua kali"
+        }
+      },
+      {
+        "text": "{3回|さんかい}",
+        "meaning": {
+          "en": "three times",
+          "ja": "3回",
+          "ms": "tiga kali"
+        }
+      },
+      {
+        "text": "{5回|ごかい}",
+        "meaning": {
+          "en": "five times",
+          "ja": "5回",
+          "ms": "lima kali"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{佐藤|さとう}さん‿は {city}‿で {生|う}まれました。{今|いま}‿は この {町|まち}‿に {years} {住|す}んで います。",
+      "meaning": {
+        "en": "Sato-san was born in {city}. Now Sato-san has lived in this town for {years}.",
+        "ms": "Sato-san lahir di {city}. Sekarang Sato-san sudah {years} tinggal di bandar ini."
+      }
+    },
+    {
+      "text": "{毎朝|まいあさ} {5時|ごじ}‿に {起|お}きて、{犬|いぬ}‿と {散歩|さんぽ}して‿から、{会社|かいしゃ}‿へ {行|い}きます。",
+      "meaning": {
+        "en": "Every morning Sato-san gets up at five, walks the dog and then goes to work.",
+        "ms": "Setiap pagi Sato-san bangun pukul lima, bersiar-siar dengan anjing, kemudian pergi ke pejabat."
+      }
+    },
+    {
+      "text": "{夜|よる}‿は {hobby}‿を {習|なら}って います。とても {楽|たの}しい‿です。",
+      "meaning": {
+        "en": "In the evening Sato-san takes lessons in {hobby}. It's great fun.",
+        "ms": "Pada waktu malam Sato-san belajar {hobby}. Sangat seronok."
+      }
+    },
+    {
+      "text": "{富士山|ふじさん}‿に {times} {登|のぼ}った こと‿が あります。でも、{外国|がいこく}‿へは {一度|いちど}も {行|い}った こと‿が ありません。",
+      "meaning": {
+        "en": "Sato-san has climbed Mount Fuji {times}, but has never been abroad.",
+        "ms": "Sato-san pernah mendaki Gunung Fuji {times}. Tetapi Sato-san tidak pernah pergi ke luar negara."
+      }
+    },
+    {
+      "text": "{近所|きんじょ}‿の みなさん、よろしくお{願|ねが}いします。",
+      "meaning": {
+        "en": "Neighbours, I look forward to getting to know you.",
+        "ms": "Jiran-jiran sekalian, salam perkenalan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was Sato-san born?",
+          "ja": "佐藤さんはどこで生まれましたか。",
+          "ms": "Di manakah Sato-san lahir?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "years",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long has Sato-san lived in this town?",
+          "ja": "この町にどのぐらい住んでいますか。",
+          "ms": "Sudah berapa lama Sato-san tinggal di bandar ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "hobby",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Sato-san learn in the evening?",
+          "ja": "夜、何を習っていますか。",
+          "ms": "Apakah yang dipelajari oleh Sato-san pada waktu malam?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "times",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many times has Sato-san climbed Mount Fuji?",
+          "ja": "富士山に何回登りましたか。",
+          "ms": "Berapa kali Sato-san mendaki Gunung Fuji?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "hobby",
+      "q": {
+        "text": "{hobby}‿を {習|なら}って います。",
+        "meaning": {
+          "en": "Sato-san takes lessons in {hobby}.",
+          "ja": "{hobby}を習っています。",
+          "ms": "Sato-san belajar {hobby}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "years",
+      "q": {
+        "text": "この {町|まち}‿に {years} {住|す}んで います。",
+        "meaning": {
+          "en": "Sato-san has lived in this town for {years}.",
+          "ja": "この町に{years}住んでいます。",
+          "ms": "Sato-san sudah {years} tinggal di bandar ini."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Sato-san do before work?",
+          "ja": "会社へ行く前に、何をしますか。",
+          "ms": "Apakah yang dibuat oleh Sato-san sebelum pergi kerja?"
+        }
+      },
+      "options": [
+        {
+          "text": "{犬|いぬ}‿と {散歩|さんぽ}します。",
+          "meaning": {
+            "en": "Walks the dog.",
+            "ja": "犬と散歩します。",
+            "ms": "Bersiar-siar dengan anjing."
+          }
+        },
+        {
+          "text": "{映画|えいが}‿を {見|み}ます。",
+          "meaning": {
+            "en": "Watches a film.",
+            "ja": "映画を見ます。",
+            "ms": "Menonton filem."
+          }
+        },
+        {
+          "text": "{車|くるま}‿を {洗|あら}います。",
+          "meaning": {
+            "en": "Washes the car.",
+            "ja": "車を洗います。",
+            "ms": "Membasuh kereta."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has Sato-san never done?",
+          "ja": "佐藤さんがしたことがないことは何ですか。",
+          "ms": "Apakah yang tidak pernah dibuat oleh Sato-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "{山|やま}‿に {登|のぼ}りました。",
+          "meaning": {
+            "en": "Climbed a mountain.",
+            "ja": "山に登ること。",
+            "ms": "Mendaki gunung."
+          }
+        },
+        {
+          "text": "{外国|がいこく}‿へ {行|い}きました。",
+          "meaning": {
+            "en": "Been abroad.",
+            "ja": "外国へ行くこと。",
+            "ms": "Pergi ke luar negara."
+          }
+        },
+        {
+          "text": "{犬|いぬ}‿と {散歩|さんぽ}しました。",
+          "meaning": {
+            "en": "Walked a dog.",
+            "ja": "犬と散歩すること。",
+            "ms": "Bersiar-siar dengan anjing."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

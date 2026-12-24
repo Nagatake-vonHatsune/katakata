@@ -1,0 +1,1463 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c10",
+  "chapter": 10,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{富士山|ふじさん}‿に {登|のぼ}った こと‿が あります‿か",
+    "ja": "日本に住んで3年です（経験と生活）",
+    "ms": "Pengalaman dan kehidupan saya"
+  },
+  "can": {
+    "en": "Talk about your life now, say how long and how often, join what you do into one sentence, and share experiences.",
+    "ja": "今の生活や期間を言い、することを一つの文でつなぎ、経験を話すことができます。",
+    "ms": "Bercerita tentang kehidupan sekarang, menyatakan tempoh dan kekerapan, menyambung beberapa perbuatan dalam satu ayat, dan berkongsi pengalaman."
+  },
+  "cards": [
+    {
+      "id": "ja-c10-001",
+      "text": "{住|す}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "live (in a place)",
+        "ja": "ある所に家があって、そこで生活すること",
+        "ms": "tinggal, menetap"
+      },
+      "note": {
+        "en": "It takes に, and for now you say {住|す}んで います.",
+        "ja": "「に」を付けて、今のことは「住んでいます」と言います。",
+        "ms": "Menggunakan に. Untuk keadaan sekarang: {住|す}んで います."
+      }
+    },
+    {
+      "id": "ja-c10-002",
+      "text": "{生|う}まれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be born",
+        "ja": "赤ちゃんがこの世に出ること",
+        "ms": "lahir"
+      }
+    },
+    {
+      "id": "ja-c10-003",
+      "text": "{結婚|けっこん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "get married",
+        "ja": "夫と妻になること",
+        "ms": "berkahwin"
+      },
+      "note": {
+        "en": "“I'm married” is {結婚|けっこん}して います.",
+        "ja": "今、夫か妻がいるときは「結婚しています」です。",
+        "ms": "“Saya sudah berkahwin” ialah {結婚|けっこん}して います."
+      }
+    },
+    {
+      "id": "ja-c10-004",
+      "text": "{引|ひ}っ{越|こ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "move house",
+        "ja": "住む家を変えること",
+        "ms": "berpindah rumah"
+      }
+    },
+    {
+      "id": "ja-c10-005",
+      "text": "{知|し}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "know, get to know",
+        "ja": "聞いたり読んだりして、頭に入ること",
+        "ms": "tahu, kenal"
+      },
+      "note": {
+        "en": "“I know” is {知|し}って います, but “I don't know” is {知|し}りません.",
+        "ja": "今わかっていることは「知っています」、否定は「知りません」です。",
+        "ms": "“Saya tahu” ialah {知|し}って います, tetapi “saya tidak tahu” ialah {知|し}りません."
+      }
+    },
+    {
+      "id": "ja-c10-006",
+      "text": "{持|も}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hold, have",
+        "ja": "手に取ること。自分の物にすること",
+        "ms": "pegang, memiliki"
+      },
+      "note": {
+        "en": "“I have a car” is {車|くるま}を {持|も}って います.",
+        "ja": "自分の物は「車を持っています」と言います。",
+        "ms": "“Saya ada kereta” ialah {車|くるま}を {持|も}って います."
+      }
+    },
+    {
+      "id": "ja-c10-007",
+      "text": "{入|はい}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go in, enter",
+        "ja": "外から中へ行くこと",
+        "ms": "masuk"
+      },
+      "note": {
+        "en": "It takes に: {部屋|へや}に {入|はい}ります.",
+        "ja": "「に」を付けます：部屋に入ります。",
+        "ms": "Menggunakan に: {部屋|へや}に {入|はい}ります."
+      }
+    },
+    {
+      "id": "ja-c10-008",
+      "text": "{習|なら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "learn, take lessons in",
+        "ja": "先生に教えてもらうこと",
+        "ms": "belajar (dengan guru)"
+      },
+      "near": [
+        "{始|はじ}めます"
+      ]
+    },
+    {
+      "id": "ja-c10-009",
+      "text": "{始|はじ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "start (something)",
+        "ja": "新しくすること",
+        "ms": "memulakan"
+      },
+      "note": {
+        "en": "You start it, with を. When it starts by itself, {始|はじ}まります.",
+        "ja": "人が「〜を始めます」、物は「〜が始まります」です。",
+        "ms": "Orang memulakan sesuatu: を {始|はじ}めます. Bermula sendiri: {始|はじ}まります."
+      }
+    },
+    {
+      "id": "ja-c10-010",
+      "text": "{続|つづ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "continue, keep on with",
+        "ja": "やめないで、ずっとすること",
+        "ms": "meneruskan"
+      },
+      "near": [
+        "やめます"
+      ]
+    },
+    {
+      "id": "ja-c10-011",
+      "text": "やめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stop, quit",
+        "ja": "続けないこと",
+        "ms": "berhenti, tidak teruskan"
+      },
+      "near": [
+        "{続|つづ}けます"
+      ]
+    },
+    {
+      "id": "ja-c10-012",
+      "text": "{遊|あそ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "play, have fun with friends",
+        "ja": "好きなことをして楽しむこと",
+        "ms": "bermain, bersuka ria"
+      },
+      "note": {
+        "en": "Adults use it too: {友|とも}だちと {遊|あそ}びます is to spend time out with friends.",
+        "ja": "大人も使います。「友だちと遊びます」。",
+        "ms": "Orang dewasa pun menggunakannya: {友|とも}だちと {遊|あそ}びます bermaksud keluar dengan kawan."
+      }
+    },
+    {
+      "id": "ja-c10-013",
+      "text": "{洗|あら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "wash",
+        "ja": "水できれいにすること",
+        "ms": "basuh, cuci"
+      }
+    },
+    {
+      "id": "ja-c10-014",
+      "text": "{磨|みが}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "brush, polish",
+        "ja": "歯や靴をきれいにすること",
+        "ms": "gosok, berus"
+      }
+    },
+    {
+      "id": "ja-c10-015",
+      "text": "{散歩|さんぽ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "go for a walk",
+        "ja": "公園や道をゆっくり歩くこと",
+        "ms": "bersiar-siar (berjalan kaki)"
+      }
+    },
+    {
+      "id": "ja-c10-016",
+      "text": "{運転|うんてん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "drive",
+        "ja": "車を動かすこと",
+        "ms": "memandu"
+      }
+    },
+    {
+      "id": "ja-c10-017",
+      "text": "{登|のぼ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "climb",
+        "ja": "山の上へ行くこと",
+        "ms": "mendaki"
+      },
+      "note": {
+        "en": "It takes に: {山|やま}に {登|のぼ}ります.",
+        "ja": "「に」を付けます：山に登ります。",
+        "ms": "Menggunakan に: {山|やま}に {登|のぼ}ります."
+      }
+    },
+    {
+      "id": "ja-c10-018",
+      "text": "{歌|うた}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "sing",
+        "ja": "声で音楽をすること",
+        "ms": "menyanyi"
+      }
+    },
+    {
+      "id": "ja-c10-019",
+      "text": "{弾|ひ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "play (piano, guitar)",
+        "ja": "ピアノやギターで音を出すこと",
+        "ms": "bermain (piano, gitar)"
+      },
+      "note": {
+        "en": "Only for strings and keys. Sports take します.",
+        "ja": "ピアノやギターに使います。スポーツは「します」です。",
+        "ms": "Hanya untuk piano dan gitar. Sukan menggunakan します."
+      }
+    },
+    {
+      "id": "ja-c10-020",
+      "text": "{紹介|しょうかい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "introduce",
+        "ja": "人を、知らない人に教えること",
+        "ms": "memperkenalkan"
+      }
+    },
+    {
+      "id": "ja-c10-021",
+      "text": "{経験|けいけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "experience",
+        "ja": "今までにしたこと",
+        "ms": "pengalaman"
+      }
+    },
+    {
+      "id": "ja-c10-022",
+      "text": "{話|はなし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "talk, story",
+        "ja": "言ったことや、聞いたこと",
+        "ms": "cerita, perbualan"
+      }
+    },
+    {
+      "id": "ja-c10-023",
+      "text": "{生活|せいかつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life, daily living",
+        "ja": "毎日の暮らし",
+        "ms": "kehidupan harian"
+      }
+    },
+    {
+      "id": "ja-c10-024",
+      "text": "{外国|がいこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "foreign country",
+        "ja": "自分の国ではない国",
+        "ms": "negara asing, luar negara"
+      },
+      "note": {
+        "en": "{外国|がいこく}の {人|ひと} is the polite way to say “a person from another country”.",
+        "ja": "「外国の人」はていねいな言い方です。",
+        "ms": "{外国|がいこく}の {人|ひと} ialah cara sopan untuk “orang asing”."
+      }
+    },
+    {
+      "id": "ja-c10-025",
+      "text": "お{祭|まつ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "festival",
+        "ja": "町の人が集まって楽しむ行事",
+        "ms": "pesta, perayaan"
+      }
+    },
+    {
+      "id": "ja-c10-026",
+      "text": "{着物|きもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kimono",
+        "ja": "日本の昔からの服",
+        "ms": "kimono"
+      }
+    },
+    {
+      "id": "ja-c10-027",
+      "text": "{富士山|ふじさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Mount Fuji",
+        "ja": "日本でいちばん高い山",
+        "ms": "Gunung Fuji"
+      }
+    },
+    {
+      "id": "ja-c10-028",
+      "text": "{歌|うた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "song",
+        "ja": "声で歌う音楽",
+        "ms": "lagu"
+      }
+    },
+    {
+      "id": "ja-c10-029",
+      "text": "ギター",
+      "pos": "noun",
+      "meaning": {
+        "en": "guitar",
+        "ja": "糸が6本ある楽器",
+        "ms": "gitar"
+      }
+    },
+    {
+      "id": "ja-c10-030",
+      "text": "サッカー",
+      "pos": "noun",
+      "meaning": {
+        "en": "football",
+        "ja": "足でボールをける、11人のスポーツ",
+        "ms": "bola sepak"
+      }
+    },
+    {
+      "id": "ja-c10-031",
+      "text": "{犬|いぬ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dog",
+        "ja": "「ワンワン」と鳴く動物",
+        "ms": "anjing"
+      }
+    },
+    {
+      "id": "ja-c10-032",
+      "text": "{近所|きんじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "neighbourhood",
+        "ja": "家の近くの所",
+        "ms": "kawasan kejiranan"
+      }
+    },
+    {
+      "id": "ja-c10-033",
+      "text": "{兄|あに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) older brother",
+        "ja": "自分より年が上の、男の兄弟",
+        "ms": "abang (saya)"
+      },
+      "note": {
+        "en": "Someone else's is お{兄|あに}さん.",
+        "ja": "ほかの人の家族は「お兄さん」です。",
+        "ms": "Abang orang lain: お{兄|にい}さん."
+      },
+      "near": [
+        "{弟|おとうと}"
+      ]
+    },
+    {
+      "id": "ja-c10-034",
+      "text": "{姉|あね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) older sister",
+        "ja": "自分より年が上の、女の兄弟",
+        "ms": "kakak (saya)"
+      },
+      "note": {
+        "en": "Someone else's is お{姉|あね}さん.",
+        "ja": "ほかの人の家族は「お姉さん」です。",
+        "ms": "Kakak orang lain: お{姉|ねえ}さん."
+      },
+      "near": [
+        "{妹|いもうと}"
+      ]
+    },
+    {
+      "id": "ja-c10-035",
+      "text": "{弟|おとうと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "younger brother",
+        "ja": "自分より年が下の、男の兄弟",
+        "ms": "adik lelaki"
+      },
+      "near": [
+        "{兄|あに}"
+      ]
+    },
+    {
+      "id": "ja-c10-036",
+      "text": "{妹|いもうと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "younger sister",
+        "ja": "自分より年が下の、女の兄弟",
+        "ms": "adik perempuan"
+      },
+      "near": [
+        "{姉|あね}"
+      ]
+    },
+    {
+      "id": "ja-c10-037",
+      "text": "{手|て}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hand",
+        "ja": "物を持つ、体の部分",
+        "ms": "tangan"
+      }
+    },
+    {
+      "id": "ja-c10-038",
+      "text": "{顔|かお}",
+      "pos": "noun",
+      "meaning": {
+        "en": "face",
+        "ja": "目や口がある、頭の前のほう",
+        "ms": "muka"
+      }
+    },
+    {
+      "id": "ja-c10-039",
+      "text": "{歯|は}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tooth, teeth",
+        "ja": "口の中の、白くてかたいもの",
+        "ms": "gigi"
+      }
+    },
+    {
+      "id": "ja-c10-040",
+      "text": "{回|かい}",
+      "pos": "counter",
+      "meaning": {
+        "en": "(counts times)",
+        "ja": "何度したかを数えることば",
+        "ms": "kali (bilangan)"
+      },
+      "note": {
+        "en": "{1回|いっかい} is いっかい, {6回|ろっかい} ろっかい, {10回|じゅっかい} じゅっかい.",
+        "ja": "「いっかい、ろっかい、じゅっかい」と読みます。",
+        "ms": "Sebutan khas: いっかい, ろっかい, じゅっかい."
+      }
+    },
+    {
+      "id": "ja-c10-041",
+      "text": "{何回|なんかい}",
+      "pos": "question word",
+      "meaning": {
+        "en": "how many times",
+        "ja": "数を聞くことば（1回、2回…）",
+        "ms": "berapa kali"
+      }
+    },
+    {
+      "id": "ja-c10-042",
+      "text": "{年|ねん}",
+      "pos": "counter",
+      "meaning": {
+        "en": "years; the year …",
+        "ja": "1年は12か月です",
+        "ms": "tahun (bilangan)"
+      },
+      "note": {
+        "en": "{4年|よねん} is よねん.",
+        "ja": "「4年」は「よねん」です。",
+        "ms": "{4年|よねん} disebut よねん."
+      }
+    },
+    {
+      "id": "ja-c10-043",
+      "text": "か{月|げつ}",
+      "pos": "counter",
+      "meaning": {
+        "en": "months (how long)",
+        "ja": "1か月は30日ぐらいです",
+        "ms": "bulan (tempoh)"
+      },
+      "note": {
+        "en": "{3か月|さんかげつ} is three months; {3月|さんがつ} is March.",
+        "ja": "「3か月」は長さ、「3月」は月の名前です。",
+        "ms": "{3か月|さんかげつ} ialah tempoh; {3月|さんがつ} ialah bulan Mac."
+      }
+    },
+    {
+      "id": "ja-c10-044",
+      "text": "{週間|しゅうかん}",
+      "pos": "counter",
+      "meaning": {
+        "en": "weeks (how long)",
+        "ja": "1週間は7日です",
+        "ms": "minggu (tempoh)"
+      }
+    },
+    {
+      "id": "ja-c10-045",
+      "text": "{一度|いちど}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "once",
+        "ja": "1回",
+        "ms": "sekali, pernah sekali"
+      }
+    },
+    {
+      "id": "ja-c10-046",
+      "text": "{一度|いちど}も",
+      "pos": "adverb",
+      "meaning": {
+        "en": "never, not once (with a negative)",
+        "ja": "0回です、という気持ち",
+        "ms": "tidak pernah walau sekali"
+      },
+      "note": {
+        "en": "Always with a negative: {一度|いちど}も ありません.",
+        "ja": "後ろは「ありません」などです。",
+        "ms": "Sentiasa dengan bentuk nafi: {一度|いちど}も ありません."
+      }
+    },
+    {
+      "id": "ja-c10-047",
+      "text": "もう{一度|いちど}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "one more time, again",
+        "ja": "あと1回",
+        "ms": "sekali lagi"
+      }
+    },
+    {
+      "id": "ja-c10-048",
+      "text": "{最初|さいしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the first, the beginning",
+        "ja": "いちばん前、始まりのとき",
+        "ms": "mula-mula, permulaan"
+      }
+    },
+    {
+      "id": "ja-c10-049",
+      "text": "{長|なが}い{間|あいだ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for a long time",
+        "ja": "時間がたくさん続くようす",
+        "ms": "untuk masa yang lama"
+      }
+    },
+    {
+      "id": "ja-c10-050",
+      "text": "{本当|ほんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "truth; really",
+        "ja": "うそではないこと",
+        "ms": "benar, betul"
+      },
+      "note": {
+        "en": "{本当|ほんとう}ですか is “Really?”",
+        "ja": "「本当ですか」はおどろいたときに使います。",
+        "ms": "{本当|ほんとう}ですか bermaksud “Betulkah?”"
+      }
+    },
+    {
+      "id": "ja-c10-051",
+      "text": "{今度|こんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next time, soon",
+        "ja": "この次のとき",
+        "ms": "lain kali, nanti"
+      }
+    },
+    {
+      "id": "ja-c10-052",
+      "text": "ゆっくり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "slowly, taking your time",
+        "ja": "急がないようす",
+        "ms": "perlahan-lahan, dengan santai"
+      }
+    },
+    {
+      "id": "ja-c10-053",
+      "text": "{広|ひろ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "spacious, wide",
+        "ja": "部屋や道が大きいようす",
+        "ms": "luas"
+      },
+      "near": [
+        "{狭|せま}い"
+      ]
+    },
+    {
+      "id": "ja-c10-054",
+      "text": "{狭|せま}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "small (a room), narrow",
+        "ja": "部屋や道が小さいようす",
+        "ms": "sempit"
+      },
+      "near": [
+        "{広|ひろ}い"
+      ]
+    },
+    {
+      "id": "ja-c10-055",
+      "text": "{明|あか}るい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "bright; cheerful",
+        "ja": "光が多いようす。元気なようす",
+        "ms": "cerah; ceria"
+      }
+    },
+    {
+      "id": "ja-c10-056",
+      "text": "こと",
+      "pos": "noun",
+      "meaning": {
+        "en": "thing (something you do, a fact)",
+        "ja": "手で持てない「もの」。すること、話、経験など",
+        "ms": "hal, perkara"
+      },
+      "note": {
+        "en": "After a verb it turns the action into a thing: {行|い}った こと.",
+        "ja": "動詞の後ろに付けて「行ったこと」と言います。",
+        "ms": "Selepas kata kerja, ia menjadikan perbuatan itu satu perkara: {行|い}った こと."
+      }
+    },
+    {
+      "id": "ja-c10-057",
+      "text": "{毎週|まいしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "every week",
+        "ja": "どの週も、いつも",
+        "ms": "setiap minggu"
+      }
+    },
+    {
+      "id": "ja-c10-058",
+      "text": "{毎朝|まいあさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "every morning",
+        "ja": "どの日の朝も、いつも",
+        "ms": "setiap pagi"
+      }
+    },
+    {
+      "id": "ja-c10-059",
+      "text": "{先月|せんげつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last month",
+        "ja": "今月の前の月",
+        "ms": "bulan lepas"
+      }
+    },
+    {
+      "id": "ja-c10-060",
+      "text": "よ",
+      "pos": "particle",
+      "meaning": {
+        "en": "(I'm telling you something new)",
+        "ja": "相手が知らないことを教えるときに付けます",
+        "ms": "(memberitahu sesuatu yang baharu)"
+      },
+      "note": {
+        "en": "At the end, for something the listener does not know yet: {便利|べんり}ですよ. With ね you both know it.",
+        "ja": "相手が知らないことには「よ」、二人とも知っていることには「ね」です。",
+        "ms": "Di hujung ayat, untuk sesuatu yang pendengar belum tahu: {便利|べんり}ですよ. Dengan ね, kedua-duanya sudah tahu."
+      }
+    },
+    {
+      "id": "ja-c10-061",
+      "text": "ぜひ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "by all means, I'd love you to",
+        "ja": "強くすすめたり、願ったりするときのことば",
+        "ms": "sudah tentu, silalah"
+      }
+    },
+    {
+      "id": "ja-c10-062",
+      "text": "{親切|しんせつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "kind, helpful",
+        "ja": "人を手伝ったり、教えたりするようす",
+        "ms": "baik hati, suka menolong"
+      },
+      "near": [
+        "{優|やさ}しい"
+      ]
+    },
+    {
+      "id": "ja-c10-063",
+      "text": "{優|やさ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "gentle, kind",
+        "ja": "人のことを大切に思うようす",
+        "ms": "lembut, baik hati"
+      },
+      "near": [
+        "{親切|しんせつ}"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c10-f01",
+      "pattern": "___て、___て、___。",
+      "sentences": [
+        {
+          "text": "{朝|あさ} {起|お}きて、{顔|かお}‿を {洗|あら}って、{朝|あさ}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "I get up, wash my face and have breakfast.",
+            "ja": "一日の始まりを、一つの文で話します",
+            "ms": "Saya bangun, basuh muka dan makan sarapan."
+          }
+        },
+        {
+          "text": "{昨日|きのう}‿は {友|とも}だち‿に {会|あ}って、{映画|えいが}‿を {見|み}ました。",
+          "meaning": {
+            "en": "Yesterday I met a friend and saw a film.",
+            "ja": "前の日にしたことを、順番に言います",
+            "ms": "Semalam saya berjumpa kawan dan menonton filem."
+          }
+        },
+        {
+          "text": "うち‿へ {帰|かえ}って、シャワー‿を {浴|あ}びて、{寝|ね}ます。",
+          "meaning": {
+            "en": "I go home, take a shower and go to bed.",
+            "ja": "夜にすることです",
+            "ms": "Saya balik, mandi, lalu tidur."
+          }
+        },
+        {
+          "text": "{駅|えき}‿で {降|お}りて、{10分|じゅっぷん} {歩|ある}いて ください。",
+          "meaning": {
+            "en": "Get off at the station and walk for ten minutes.",
+            "ja": "友だちに来る道を教えます",
+            "ms": "Turun di stesen dan jalan kaki sepuluh minit."
+          }
+        },
+        {
+          "text": "{手|て}‿を {洗|あら}って、ご{飯|はん}‿を {作|つく}ります。",
+          "meaning": {
+            "en": "I wash my hands and cook.",
+            "ja": "料理の前にすることも言います",
+            "ms": "Saya basuh tangan dan memasak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f02",
+      "pattern": "___て います。",
+      "sentences": [
+        {
+          "text": "{今|いま} {大阪|おおさか}‿に {住|す}んで います。",
+          "meaning": {
+            "en": "I live in Osaka now.",
+            "ja": "家がある町を言います",
+            "ms": "Sekarang saya tinggal di Osaka."
+          }
+        },
+        {
+          "text": "{姉|あね}‿は {結婚|けっこん}して います。",
+          "meaning": {
+            "en": "My older sister is married.",
+            "ja": "家族に夫がいます",
+            "ms": "Kakak saya sudah berkahwin."
+          }
+        },
+        {
+          "text": "{父|ちち}‿は {今|いま} {散歩|さんぽ}して います。",
+          "meaning": {
+            "en": "My father is out for a walk now.",
+            "ja": "家にいない理由を言います",
+            "ms": "Ayah saya sedang bersiar-siar sekarang."
+          }
+        },
+        {
+          "text": "{毎週|まいしゅう} ギター‿を {習|なら}って います。",
+          "meaning": {
+            "en": "I take guitar lessons every week.",
+            "ja": "先生がいる趣味の話です",
+            "ms": "Setiap minggu saya belajar gitar."
+          }
+        },
+        {
+          "text": "{兄|あに}‿は {車|くるま}‿を {持|も}って います。",
+          "meaning": {
+            "en": "My older brother has a car.",
+            "ja": "家族の乗り物の話です",
+            "ms": "Abang saya ada kereta."
+          }
+        },
+        {
+          "text": "その {歌|うた}‿を {知|し}って います‿か。",
+          "meaning": {
+            "en": "Do you know that song?",
+            "ja": "音楽の話で、相手に聞きます",
+            "ms": "Awak tahu lagu itu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f03",
+      "pattern": "___てから、___。",
+      "sentences": [
+        {
+          "text": "{仕事|しごと}‿が {終|お}わって‿から、{友|とも}だち‿と {遊|あそ}びます。",
+          "meaning": {
+            "en": "After work I go out with friends.",
+            "ja": "夕方からの予定です",
+            "ms": "Selepas habis kerja, saya keluar dengan kawan."
+          }
+        },
+        {
+          "text": "{歯|は}‿を {磨|みが}いて‿から、{寝|ね}ます。",
+          "meaning": {
+            "en": "I brush my teeth and then go to bed.",
+            "ja": "夜、最後にすることの順番です",
+            "ms": "Saya gosok gigi, kemudian tidur."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿へ {来|き}て‿から、{日本|にほん}{語|ご}‿を {始|はじ}めました。",
+          "meaning": {
+            "en": "I started Japanese after I came to Japan.",
+            "ja": "国では勉強しませんでした",
+            "ms": "Saya mula belajar bahasa Jepun selepas datang ke Jepun."
+          }
+        },
+        {
+          "text": "{昼|ひる}ごはん‿を {食|た}べて‿から、{会議|かいぎ}‿を {始|はじ}めましょう。",
+          "meaning": {
+            "en": "Let's start the meeting after lunch.",
+            "ja": "会社で、時間をすすめます",
+            "ms": "Mari kita mulakan mesyuarat selepas makan tengah hari."
+          }
+        },
+        {
+          "text": "シャワー‿を {浴|あ}びて‿から、{部屋|へや}‿へ {入|はい}って ください。",
+          "meaning": {
+            "en": "Please take a shower and then go into the room.",
+            "ja": "温泉のホテルで、順番を説明します",
+            "ms": "Sila mandi dahulu, kemudian masuk ke bilik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f04",
+      "pattern": "___た ことが あります。",
+      "sentences": [
+        {
+          "text": "{京都|きょうと}‿へ {行|い}った こと‿が あります。",
+          "meaning": {
+            "en": "I've been to Kyoto.",
+            "ja": "前にした旅行の経験です",
+            "ms": "Saya pernah pergi ke Kyoto."
+          }
+        },
+        {
+          "text": "{富士山|ふじさん}‿に {登|のぼ}った こと‿が あります‿か。",
+          "meaning": {
+            "en": "Have you ever climbed Mount Fuji?",
+            "ja": "高い山の経験を聞きます",
+            "ms": "Pernahkah awak mendaki Gunung Fuji?"
+          }
+        },
+        {
+          "text": "{一度|いちど} {着物|きもの}‿を {着|き}た こと‿が あります。",
+          "meaning": {
+            "en": "I've worn a kimono once.",
+            "ja": "日本の服の経験は1回です",
+            "ms": "Saya pernah memakai kimono sekali."
+          }
+        },
+        {
+          "text": "その {話|はなし}‿は {聞|き}いた こと‿が あります。",
+          "meaning": {
+            "en": "I've heard that story.",
+            "ja": "知っている話です",
+            "ms": "Saya pernah dengar cerita itu."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の お{祭|まつ}り‿を {見|み}た こと‿が あります‿か。",
+          "meaning": {
+            "en": "Have you ever seen a Japanese festival?",
+            "ja": "町の楽しい行事の経験を聞きます",
+            "ms": "Pernahkah awak melihat pesta Jepun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f05",
+      "pattern": "___た ことが ありません。",
+      "sentences": [
+        {
+          "text": "{雪|ゆき}‿を {見|み}た こと‿が ありません。",
+          "meaning": {
+            "en": "I've never seen snow.",
+            "ja": "暑い国から来た人の話です",
+            "ms": "Saya tidak pernah melihat salji."
+          }
+        },
+        {
+          "text": "{外国|がいこく}‿に {住|す}んだ こと‿が ありません。",
+          "meaning": {
+            "en": "I've never lived in a foreign country.",
+            "ja": "ずっと自分の国にいます",
+            "ms": "Saya tidak pernah tinggal di luar negara."
+          }
+        },
+        {
+          "text": "{車|くるま}‿を {運転|うんてん}した こと‿が {一度|いちど}も ありません。",
+          "meaning": {
+            "en": "I've never once driven a car.",
+            "ja": "いつもバスに乗る人の話です",
+            "ms": "Saya tidak pernah memandu kereta walau sekali."
+          }
+        },
+        {
+          "text": "まだ {日本|にほん}‿の {温泉|おんせん}‿に {入|はい}った こと‿が ありません。",
+          "meaning": {
+            "en": "I haven't been in a Japanese hot spring yet.",
+            "ja": "熱い湯の経験はゼロです",
+            "ms": "Saya belum pernah masuk kolam air panas Jepun."
+          }
+        },
+        {
+          "text": "その {人|ひと}‿には {会|あ}った こと‿が ありません。",
+          "meaning": {
+            "en": "I've never met that person.",
+            "ja": "名前だけ知っています",
+            "ms": "Saya tidak pernah berjumpa orang itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f06",
+      "pattern": "___くて、___。/ ___で、___。",
+      "sentences": [
+        {
+          "text": "この {部屋|へや}‿は {広|ひろ}くて、{明|あか}るい‿です。",
+          "meaning": {
+            "en": "This room is spacious and bright.",
+            "ja": "新しいうちのいい所を二つ言います",
+            "ms": "Bilik ini luas dan cerah."
+          }
+        },
+        {
+          "text": "{近所|きんじょ}‿の {人|ひと}‿は {親切|しんせつ}‿で、{優|やさ}しい‿です。",
+          "meaning": {
+            "en": "The people in the neighbourhood are helpful and kind.",
+            "ja": "家の近くの人たちの話です",
+            "ms": "Orang di kawasan ini baik hati dan lembut."
+          }
+        },
+        {
+          "text": "{駅|えき}‿が {近|ちか}くて、{便利|べんり}‿です。",
+          "meaning": {
+            "en": "The station is close, so it's convenient.",
+            "ja": "住む場所のいい所を言います",
+            "ms": "Stesen dekat, jadi senang."
+          }
+        },
+        {
+          "text": "{妹|いもうと}‿は {学生|がくせい}‿で、{弟|おとうと}‿は {会社員|かいしゃいん}‿です。",
+          "meaning": {
+            "en": "My younger sister is a student and my younger brother works in a company.",
+            "ja": "家族二人の仕事を続けて言います",
+            "ms": "Adik perempuan saya pelajar dan adik lelaki saya pekerja syarikat."
+          }
+        },
+        {
+          "text": "{前|まえ}‿の {部屋|へや}‿は {狭|せま}くて、{暑|あつ}かった‿です。",
+          "meaning": {
+            "en": "My old room was small and hot.",
+            "ja": "引っ越す前の生活の感想です",
+            "ms": "Bilik saya dahulu sempit dan panas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f07",
+      "pattern": "___{年|ねん} / ___か{月|げつ} {住|す}んで います。",
+      "sentences": [
+        {
+          "text": "{日本|にほん}‿に {3年|さんねん} {住|す}んで います。",
+          "meaning": {
+            "en": "I've lived in Japan for three years.",
+            "ja": "この国での時間の長さを言います",
+            "ms": "Saya sudah tiga tahun tinggal di Jepun."
+          }
+        },
+        {
+          "text": "どのぐらい {日本|にほん}{語|ご}‿を {勉強|べんきょう}して います‿か。",
+          "meaning": {
+            "en": "How long have you been studying Japanese?",
+            "ja": "ことばの勉強の長さを聞きます",
+            "ms": "Sudah berapa lama awak belajar bahasa Jepun?"
+          }
+        },
+        {
+          "text": "この {会社|かいしゃ}‿で {6か月|ろっかげつ} {働|はたら}いて います。",
+          "meaning": {
+            "en": "I've worked at this company for six months.",
+            "ja": "一年の半分、同じ仕事です",
+            "ms": "Saya sudah enam bulan bekerja di syarikat ini."
+          }
+        },
+        {
+          "text": "{長|なが}い{間|あいだ} {同|おな}じ {町|まち}‿に {住|す}んで います。",
+          "meaning": {
+            "en": "I've lived in the same town for a long time.",
+            "ja": "引っ越しをしない人の話です",
+            "ms": "Saya sudah lama tinggal di bandar yang sama."
+          }
+        },
+        {
+          "text": "{2週間|にしゅうかん} {雨|あめ}‿です。",
+          "meaning": {
+            "en": "It's been raining for two weeks.",
+            "ja": "14日間、天気がよくないです",
+            "ms": "Sudah dua minggu hujan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c10-f08",
+      "pattern": "___{回|かい} / {何回|なんかい}",
+      "sentences": [
+        {
+          "text": "{日本|にほん}‿へ {何回|なんかい} {来|き}ました‿か。",
+          "meaning": {
+            "en": "How many times have you come to Japan?",
+            "ja": "旅行の数を聞きます",
+            "ms": "Berapa kali awak datang ke Jepun?"
+          }
+        },
+        {
+          "text": "{1年|いちねん}‿に {2回|にかい}、{国|くに}‿へ {帰|かえ}ります。",
+          "meaning": {
+            "en": "I go home to my country twice a year.",
+            "ja": "両親に会うのは半年ごとです",
+            "ms": "Saya balik ke negara saya dua kali setahun."
+          }
+        },
+        {
+          "text": "もう {一度|いちど} {言|い}って ください。",
+          "meaning": {
+            "en": "Please say it one more time.",
+            "ja": "聞こえなかったので、頼みます",
+            "ms": "Tolong sebut sekali lagi."
+          }
+        },
+        {
+          "text": "ペナン‿へ {3回|さんかい} {行|い}った こと‿が あります。",
+          "meaning": {
+            "en": "I've been to Penang three times.",
+            "ja": "同じ町へ何度も旅行しました",
+            "ms": "Saya pernah pergi ke Penang tiga kali."
+          }
+        },
+        {
+          "text": "その {映画|えいが}‿は {一度|いちど}も {見|み}た こと‿が ありません。",
+          "meaning": {
+            "en": "I've never seen that film.",
+            "ja": "みんなが話す映画ですが、知りません",
+            "ms": "Saya tidak pernah menonton filem itu."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Meeting a new neighbour",
+      "ja": "新しい近所の人に会う",
+      "ms": "Berjumpa jiran baharu"
+    },
+    "lines": [
+      {
+        "id": "ja-c10-s01",
+        "speaker": "{佐藤|さとう}",
+        "text": "こんにちは。{先週|せんしゅう} {引|ひ}っ{越|こ}して {来|き}た {人|ひと}‿ですか。",
+        "meaning": {
+          "en": "Hello. Are you the person who moved in last week?",
+          "ms": "Selamat tengah hari. Awakkah yang berpindah ke sini minggu lepas?"
+        }
+      },
+      {
+        "id": "ja-c10-s02",
+        "speaker": "アミン",
+        "text": "はい、アミン‿です。マレーシア‿から {来|き}ました。よろしくお{願|ねが}いします。",
+        "meaning": {
+          "en": "Yes, I'm Amin. I'm from Malaysia. Nice to meet you.",
+          "ms": "Ya, saya Amin. Saya dari Malaysia. Salam perkenalan."
+        },
+        "wrong": [
+          {
+            "text": "はい、アミンさん‿です。{来月|らいげつ} {引|ひ}っ{越|こ}しました。",
+            "why": {
+              "en": "No さん for yourself, and {来月|らいげつ} is still to come.",
+              "ja": "自分に「さん」は付けません。「来月」はこれからです。",
+              "ms": "Tiada さん untuk diri sendiri, dan {来月|らいげつ} belum tiba."
+            }
+          },
+          {
+            "text": "はい、{知|し}って います。さようなら。",
+            "why": {
+              "en": "Sato-san is saying hello. Give your name first.",
+              "ja": "佐藤さんはあいさつしています。まず名前を言います。",
+              "ms": "Sato-san sedang menyapa. Beritahu nama dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s03",
+        "speaker": "{佐藤|さとう}",
+        "text": "{佐藤|さとう}‿です。こちらこそ。{日本|にほん}‿に どのぐらい {住|す}んで います‿か。",
+        "meaning": {
+          "en": "I'm Sato. Nice to meet you too. How long have you lived in Japan?",
+          "ms": "Saya Sato. Sama-sama. Sudah berapa lama awak tinggal di Jepun?"
+        },
+        "wrong": [
+          {
+            "text": "{佐藤|さとう}‿です。{日本|にほん}‿は いくら‿ですか。",
+            "why": {
+              "en": "いくら asks for a price.",
+              "ja": "「いくら」は値段を聞きます。",
+              "ms": "いくら bertanya harga."
+            }
+          },
+          {
+            "text": "{佐藤|さとう}‿です。{日本|にほん}‿に {何時|なんじ}‿に {住|す}みます‿か。",
+            "why": {
+              "en": "{何時|なんじ} asks the time on the clock, not how long.",
+              "ja": "「何時」は時計の時間です。長さは「どのぐらい」です。",
+              "ms": "{何時|なんじ} bertanya waktu, bukan tempoh."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s04",
+        "speaker": "アミン",
+        "text": "{3年|さんねん} {住|す}んで います。{前|まえ}‿は {東京|とうきょう}‿に いました。",
+        "meaning": {
+          "en": "I've lived here for three years. I was in Tokyo before.",
+          "ms": "Sudah tiga tahun. Dahulu saya di Tokyo."
+        },
+        "wrong": [
+          {
+            "text": "{3月|さんがつ} {住|す}んで います。{前|まえ}‿は {東京|とうきょう}‿です。",
+            "why": {
+              "en": "{3月|さんがつ} is the month of March. Three years is {3年|さんねん}.",
+              "ja": "「3月」は月の名前です。長さは「3年」です。",
+              "ms": "{3月|さんがつ} ialah bulan Mac. Tiga tahun ialah {3年|さんねん}."
+            }
+          },
+          {
+            "text": "{3回|さんかい} {住|す}みます。{前|まえ}‿は {東京|とうきょう}‿に います。",
+            "why": {
+              "en": "{回|かい} counts times. For how long, {3年|さんねん} {住|す}んで います.",
+              "ja": "「回」は回数です。長さは「3年住んでいます」です。",
+              "ms": "{回|かい} mengira kali. Untuk tempoh: {3年|さんねん} {住|す}んで います."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s05",
+        "speaker": "{佐藤|さとう}",
+        "text": "そうです‿か。この {町|まち}‿は {静|しず}か‿で、{駅|えき}‿も {近|ちか}くて、{便利|べんり}‿ですよ。",
+        "meaning": {
+          "en": "I see. This town is quiet, the station is near, and it's convenient.",
+          "ms": "Begitu. Bandar ini tenang, stesennya dekat, dan semuanya mudah."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。この {町|まち}‿は {狭|せま}くて、{駅|えき}‿も {遠|とお}い‿ですよ。{便利|べんり}‿です。",
+            "why": {
+              "en": "Small and far from the station is not “convenient”.",
+              "ja": "狭くて遠い所は「便利」ではありません。",
+              "ms": "Sempit dan jauh dari stesen bukan “mudah”."
+            }
+          },
+          {
+            "text": "そうです‿か。この {町|まち}‿は {雨|あめ}‿で、{大丈夫|だいじょうぶ}‿でした。",
+            "why": {
+              "en": "Amin has just told you about himself. Tell him about the town.",
+              "ja": "町のことを教えるところです。",
+              "ms": "Amin baru bercerita tentang dirinya. Ceritakan tentang bandar ini."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s06",
+        "speaker": "アミン",
+        "text": "いい‿ですね。{佐藤|さとう}さん‿は {長|なが}い{間|あいだ} ここ‿に {住|す}んで います‿か。",
+        "meaning": {
+          "en": "That's nice. Have you lived here for a long time, Sato-san?",
+          "ms": "Bagusnya. Adakah Sato-san sudah lama tinggal di sini?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。{佐藤|さとう}さん‿は ここ‿を {飲|の}んで います‿か。",
+            "why": {
+              "en": "{飲|の}みます is to drink.",
+              "ja": "「飲みます」は飲み物に使います。",
+              "ms": "{飲|の}みます bermaksud minum."
+            }
+          },
+          {
+            "text": "いい‿ですね。{佐藤|さとう}さん‿は {何枚|なんまい} {住|す}んで います‿か。",
+            "why": {
+              "en": "{何枚|なんまい} counts flat things.",
+              "ja": "「何枚」は紙やシャツの数です。",
+              "ms": "{何枚|なんまい} mengira benda nipis."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s07",
+        "speaker": "{佐藤|さとう}",
+        "text": "はい、{20年|にじゅうねん} {住|す}んで います。アミンさん‿は {富士山|ふじさん}‿に {登|のぼ}った こと‿が あります‿か。",
+        "meaning": {
+          "en": "Yes, twenty years. Have you ever climbed Mount Fuji, Amin-san?",
+          "ms": "Ya, dua puluh tahun. Pernahkah Amin-san mendaki Gunung Fuji?"
+        },
+        "wrong": [
+          {
+            "text": "はい、{20歳|はたち}‿です。{富士山|ふじさん}‿は {高|たか}い‿ですか。",
+            "why": {
+              "en": "{20歳|はたち} is an age. How long is {20年|にじゅうねん}.",
+              "ja": "「20歳」は年齢です。長さは「20年」です。",
+              "ms": "{20歳|はたち} ialah umur. Tempoh ialah {20年|にじゅうねん}."
+            }
+          },
+          {
+            "text": "いいえ、{一度|いちど}も {住|す}んで います。",
+            "why": {
+              "en": "{一度|いちど}も needs a negative.",
+              "ja": "「一度も」の後ろは「ません」です。",
+              "ms": "{一度|いちど}も memerlukan bentuk nafi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s08",
+        "speaker": "アミン",
+        "text": "いいえ、まだ ありません。でも、{一度|いちど} {登|のぼ}りたい‿です。",
+        "meaning": {
+          "en": "No, not yet. But I'd like to climb it once.",
+          "ms": "Belum lagi. Tetapi saya mahu mendakinya sekali."
+        },
+        "wrong": [
+          {
+            "text": "はい、{一度|いちど}も ありません。{昨日|きのう} {登|のぼ}りたい‿です。",
+            "why": {
+              "en": "はい does not fit “never”, and {昨日|きのう} is over.",
+              "ja": "「はい」は合いません。「昨日」はもう終わっています。",
+              "ms": "はい tidak sesuai dengan “tidak pernah”, dan {昨日|きのう} sudah berlalu."
+            }
+          },
+          {
+            "text": "いいえ、{富士山|ふじさん}‿を {食|た}べた こと‿が ありません。",
+            "why": {
+              "en": "You climb a mountain. You don't eat it.",
+              "ja": "山は「登ります」です。",
+              "ms": "Gunung didaki, bukan dimakan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s09",
+        "speaker": "{佐藤|さとう}",
+        "text": "わたし‿は {3回|さんかい} {登|のぼ}りました。{今度|こんど} いっしょに {行|い}きません‿か。",
+        "meaning": {
+          "en": "I've climbed it three times. Shall we go together some time?",
+          "ms": "Saya sudah mendakinya tiga kali. Nak pergi bersama lain kali?"
+        },
+        "wrong": [
+          {
+            "text": "わたし‿は {三|みっ}つ {登|のぼ}りました。{去年|きょねん} いっしょに {行|い}きましょう。",
+            "why": {
+              "en": "Times are {3回|さんかい}, and {去年|きょねん} is over.",
+              "ja": "回数は「3回」です。「去年」はもう終わっています。",
+              "ms": "Kekerapan ialah {3回|さんかい}, dan {去年|きょねん} sudah berlalu."
+            }
+          },
+          {
+            "text": "わたし‿は {海|うみ}‿が {好|す}き‿です。{富士山|ふじさん}‿は {売|う}り{切|き}れ‿です。",
+            "why": {
+              "en": "A mountain can't be sold out.",
+              "ja": "山は「売り切れ」になりません。",
+              "ms": "Gunung tidak boleh habis dijual."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c10-s10",
+        "speaker": "アミン",
+        "text": "{本当|ほんとう}‿ですか。ぜひ お{願|ねが}いします。ありがとうございます。",
+        "meaning": {
+          "en": "Really? Yes, please. Thank you.",
+          "ms": "Betulkah? Ya, sudah tentu. Terima kasih."
+        },
+        "wrong": [
+          {
+            "text": "{本当|ほんとう}‿ですか。{大丈夫|だいじょうぶ}‿です。もう {食|た}べました。",
+            "why": {
+              "en": "Sato-san invited you to a mountain, not to a meal.",
+              "ja": "山へのさそいです。食事ではありません。",
+              "ms": "Sato-san mengajak ke gunung, bukan makan."
+            }
+          },
+          {
+            "text": "{本当|ほんとう}‿ですか。じゃあ、お{大事|だいじ}に。",
+            "why": {
+              "en": "お{大事|だいじ}に is for someone who is ill.",
+              "ja": "「お大事に」は病気の人に言います。",
+              "ms": "お{大事|だいじ}に untuk orang yang sakit."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c10-001",
+      "ja-c10-003",
+      "ja-c10-004",
+      "ja-c10-005",
+      "ja-c10-006",
+      "ja-c10-007",
+      "ja-c10-008",
+      "ja-c10-009",
+      "ja-c10-011",
+      "ja-c10-012",
+      "ja-c10-013",
+      "ja-c10-015",
+      "ja-c10-017",
+      "ja-c10-021",
+      "ja-c10-022",
+      "ja-c10-024",
+      "ja-c10-031",
+      "ja-c10-033",
+      "ja-c10-034",
+      "ja-c10-037",
+      "ja-c10-040",
+      "ja-c10-041",
+      "ja-c10-042",
+      "ja-c10-043",
+      "ja-c10-045",
+      "ja-c10-046",
+      "ja-c10-051",
+      "ja-c10-053",
+      "ja-c10-056",
+      "ja-c10-057",
+      "ja-c10-060",
+      "ja-c10-062"
+    ],
+    "patterns": [
+      "ja-c10-f01",
+      "ja-c10-f02",
+      "ja-c10-f03",
+      "ja-c10-f04",
+      "ja-c10-f05"
+    ]
+  }
+}
