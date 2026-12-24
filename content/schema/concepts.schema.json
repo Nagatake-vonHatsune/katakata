@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "katakata.concepts/1",
   "title": "Kata-Kata concept ladders",
-  "description": "content/concepts/concepts.json. The concept list shared with Hanashishou: for each concept and language, what practises it at each CEFR rung (A1 to C1). A rung is a non-empty list of pointers, or exactly [\"GAP\"] when nothing practises it (never an empty list; GAP never sits beside a pointer, which tools/concepts-check.mjs enforces). Pointers: Kata-Kata `f:cNN-fNN` (frame ms-cNN-fNN; `f:cNN-fAA..BB` is a range), `g:cNN-gNN` (Guru point ms-cNN-gNN; ranges the same), `xNN` (the ⚡ stage), `#/route`; Hanashishou `focus:pack[/topic][@band]`, `lesson:id[@band]`, `talk:id[@band]`, `email:id[@band]`, `ep:pack/episode`, `fw:framework`, `lf:feature[@band]` (`lf:*@band` = the plan names the band's ladders but no feature). Band 1 is about A2, 2 about B1, 3 about B2, 4 about C1. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs (Hanashishou's Focus and Lesson mode are English only). English rung levels are unverified against the English Grammar Profile (`level_check`). tools/concepts-check.mjs (inside `content:check`) resolves every pointer: Kata-Kata ones against the live packs, Guru files and routes, Hanashishou ones against content/concepts/hanashishou-index.json. Changes to this file need Sam's agreement and a Journal row (AGENTS.md rule 10).",
+  "description": "content/concepts/concepts.json. The concept list shared with Hanashishou: for each concept and language, what practises it at each CEFR rung (A1 to C1). A rung is a non-empty list of pointers, or exactly [\"GAP\"] when nothing practises it (never an empty list; GAP never sits beside a pointer, which tools/concepts-check.mjs enforces). Pointers: Kata-Kata `f:cNN-fNN` (frame ms-cNN-fNN; `f:cNN-fAA..BB` is a range), `g:cNN-gNN` (Guru point ms-cNN-gNN; ranges the same), `xNN` (the ⚡ stage), `#/route`; Hanashishou `focus:pack[/topic][@band]`, `lesson:id[@band]`, `talk:id[@band]`, `email:id[@band]`, `ep:pack/episode`, `fw:framework`, `lf:feature[@band]` (`lf:*@band` = the plan names the band's ladders but no feature). Band 1 is about A2, 2 about B1, 3 about B2, 4 about C1. Kata-Kata pointers sit on ms rungs only; focus, lesson, talk and email only on en rungs (Hanashishou's Focus and Lesson mode are English only). English rung levels are unverified against the English Grammar Profile (`level_check`). tools/concepts-check.mjs (inside `content:check`) resolves every pointer: Kata-Kata ones against the live packs, Guru files and routes, Hanashishou ones against content/concepts/hanashishou-index.json. Japanese rungs hold the Japanese course only (`#/ja/sedia/<chapter>`, `#/ja/latihan/<cNN>[/<step>]`); their levels are unverified against the JF Standard. Changes to this file need Sam's agreement and a Journal row (AGENTS.md rule 10).",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema", "source", "hanashishou_index", "concepts"],
@@ -63,13 +63,13 @@
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "enum": ["ms", "en"] }
+          "items": { "enum": ["ms", "en", "ja"] }
         },
         "langs_note": { "type": "string" },
         "rungs": {
           "type": "object",
           "additionalProperties": false,
-          "properties": { "ms": { "$ref": "#/definitions/ladder" }, "en": { "$ref": "#/definitions/ladder" } }
+          "properties": { "ms": { "$ref": "#/definitions/ladder" }, "en": { "$ref": "#/definitions/ladder" }, "ja": { "$ref": "#/definitions/ladder" } }
         },
         "level_check": {
           "type": "object",
@@ -86,13 +86,25 @@
                 "B2": { "enum": ["unverified_egp", "verified_egp"] },
                 "C1": { "enum": ["unverified_egp", "verified_egp"] }
               }
+            },
+            "ja": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["A1", "A2", "B1", "B2", "C1"],
+              "properties": {
+                "A1": { "enum": ["unverified_jfs", "verified_jfs"] },
+                "A2": { "enum": ["unverified_jfs", "verified_jfs"] },
+                "B1": { "enum": ["unverified_jfs", "verified_jfs"] },
+                "B2": { "enum": ["unverified_jfs", "verified_jfs"] },
+                "C1": { "enum": ["unverified_jfs", "verified_jfs"] }
+              }
             }
           }
         },
         "notes": {
           "type": "object",
           "additionalProperties": false,
-          "properties": { "ms": { "$ref": "#/definitions/levelNotes" }, "en": { "$ref": "#/definitions/levelNotes" } }
+          "properties": { "ms": { "$ref": "#/definitions/levelNotes" }, "en": { "$ref": "#/definitions/levelNotes" }, "ja": { "$ref": "#/definitions/levelNotes" } }
         }
       }
     }

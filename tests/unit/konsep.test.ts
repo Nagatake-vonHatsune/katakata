@@ -9,6 +9,7 @@ import { parsePointer, resolvePointer } from '../../src/core/pointers.mjs';
 import { IMB_PARTS } from '../../src/core/imbuhan';
 import { BACK_KONSEP, CONCEPTS, conceptById, conceptIndex, conceptName, conceptView, HUB_FALLBACK, HUB_ROUTE, hsLink, hubConcepts, konsepBack, LEVEL_LIST, NAME_MS, type Hub } from '../../src/core/konsep';
 import type { Lang } from '../../src/core/i18n';
+import { drillPacks } from '../../src/core/latihan';
 import en from '../../i18n/en.json';
 import ja from '../../i18n/ja.json';
 import msUi from '../../i18n/ms.json';
@@ -78,6 +79,13 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/en/latihan/c03/z', 'en')).toBe(true);
     expect(bad('#/en/latihan/c03/a/b', 'en')).toBe(true);
     expect(bad('#/en/bacaan/1', 'en')).toBe(true);
+    // The Japanese course (Sam, 24 Dec 2026): the same, on Japanese rungs only
+    expect(bad('#/ja/sedia/9', 'ja')).toBe(false);
+    expect(bad('#/ja/latihan/c03/a', 'ja')).toBe(false);
+    expect(bad('#/ja/sedia/9', 'en')).toBe(true);
+    expect(bad('#/ja/sedia/10', 'ja')).toBe(true);
+    expect(bad('#/ja/latihan/c03/d', 'ja')).toBe(true);
+    expect(bad('#/en/sedia/9', 'ja')).toBe(true);
     // Lanjutan (Sam, 12 Dec 2026, «Add the links»): the two trainers, a set or a part, Malay rungs only
     expect(bad('#/lanjut/simpulan')).toBe(false);
     expect(bad('#/lanjut/simpulan/hati')).toBe(false);
@@ -219,7 +227,7 @@ describe('every concept renders, in every interface language', () => {
   it('builds a block per language with rungs A1 to C1, a line per pointer, GAP as «not yet», English rungs with their level check', () => {
     for (const ui of UI) {
       for (const c of CONCEPTS) {
-        const v = conceptView(c, ui, BASE, true);
+        const v = conceptView(c, ui, BASE, () => true);
         expect(v.blocks.map((b) => b.lang), c.id).toEqual(c.langs);
         for (const b of v.blocks) {
           expect(b.rungs.map((r) => r.level)).toEqual(LEVEL_LIST);
@@ -228,7 +236,7 @@ describe('every concept renders, in every interface language', () => {
             const gap = ptrs.length === 1 && ptrs[0] === 'GAP';
             expect(r.gap, `${c.id} ${b.lang} ${r.level}`).toBe(gap);
             expect(r.lines.map((l) => l.ptr)).toEqual(gap ? [] : ptrs);
-            expect(r.unverified, `${c.id} ${b.lang} ${r.level}`).toBe(b.lang === 'en' && c.level_check!.en![r.level] === 'unverified_egp');
+            expect(r.unverified, `${c.id} ${b.lang} ${r.level}`).toBe(b.lang !== 'ms' && c.level_check![b.lang]![r.level]!.startsWith('unverified'));
             for (const l of r.lines) {
               expect(l.label.trim(), l.ptr).not.toBe('');
               expect(l.label, l.ptr).not.toMatch(/\{\w+\}|konsep\./);
@@ -236,26 +244,41 @@ describe('every concept renders, in every interface language', () => {
               expect(!!l.app && !!l.hs, l.ptr).toBe(false);
             }
           }
-          // The brief: English rungs carry «level not yet verified»; Malay rungs do not.
-          expect(b.rungs.every((r) => r.unverified) === (b.lang === 'en'), `${c.id} ${b.lang}`).toBe(true);
+          // The brief: English rungs carry «level not yet verified», and so do Japanese ones; Malay rungs do not.
+          expect(b.rungs.every((r) => r.unverified) === (b.lang !== 'ms'), `${c.id} ${b.lang}`).toBe(true);
         }
       }
     }
   });
   it('shows the English course on the ladders only while it is open to the learner (Sam, 23 Dec 2026: «Yes, link them»)', () => {
-    const a1 = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, open).blocks.find((b) => b.lang === 'en')!.rungs[0];
+    const a1 = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'en' && open).blocks.find((b) => b.lang === 'en')!.rungs[0];
     expect(a1('greetings-self', true).lines.map((l) => l.label)).toContain('🇬🇧 English · Chapter 1 · Hello and goodbye');
     expect(a1('greetings-self', true, 'ja').lines.find((l) => l.ptr === '#/en/latihan/c01/b')).toMatchObject({ app: 'en/latihan/c01/b', label: '🇬🇧 English · 第1課 · 🎯 ドリル · Mr Tanaka, Ms Kimura' });
     expect(a1('greetings-self', false)).toMatchObject({ gap: true, lines: [] });
     expect(a1('tense-aspect', false).lines.map((l) => l.ptr)).toEqual(['#/kala/en/past', '#/kala/en/now']);
-    const n = (open: boolean) => conceptIndex('en', open).find((c) => c.id === 'greetings-self')!.practised;
+    const n = (open: boolean) => conceptIndex('en', (c) => c === 'en' && open).find((c) => c.id === 'greetings-self')!.practised;
     expect(n(true)).toBe(n(false) + 1);
     // Every chapter is on a ladder, by its own page or a drill.
     const all = CONCEPTS.flatMap((c) => Object.values(c.rungs.en ?? {}).flat()).filter((x) => x.startsWith('#/en/'));
     for (let ch = 1; ch <= 9; ch++) expect(all.some((x) => x === `#/en/sedia/${ch}`), `chapter ${ch}`).toBe(true);
   });
+  it('shows the Japanese course on the ladders only while it is open to the learner, with no empty Japanese block before that (Sam, 24 Dec 2026: «Link them»)', () => {
+    const ja = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'en' || open).blocks.find((b) => b.lang === 'ja');
+    expect(ja('greetings-self', false)).toBeUndefined();
+    expect(ja('greetings-self', true)!.rungs[0].lines[0]).toMatchObject({ app: 'ja/sedia/1', label: '🇯🇵 日本語 · Chapter 1 · はじめまして' });
+    expect(ja('place-direction', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/latihan/c07/b']);
+    expect(ja('passive', true)).toBeUndefined();
+    const item = (open: boolean) => conceptIndex('en', (c) => c === 'en' || open).find((c) => c.id === 'greetings-self')!;
+    expect(item(false).langs).toEqual(['ms', 'en']);
+    expect(item(true).langs).toEqual(['ms', 'en', 'ja']);
+    expect([item(true).practised - item(false).practised, item(true).total - item(false).total]).toEqual([1, 5]);
+    // Every chapter page and every drill step is on a ladder; Japanese rungs hold nothing but the course.
+    const all = new Set(CONCEPTS.flatMap((c) => Object.values(c.rungs.ja ?? {}).flat()).filter((x) => x !== 'GAP'));
+    const want = drillPacks('ja').flatMap((p) => [`#/ja/sedia/${p.chapter}`, ...p.steps.map((s) => `#/ja/latihan/${p.id}/${s.id}`)]);
+    expect([...all].sort()).toEqual(want.sort());
+  });
   it('shows each kind of pointer as the brief says (one example each)', () => {
-    const view = (id: string, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, true);
+    const view = (id: string, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, () => true);
     const line = (id: string, lang: 'ms' | 'en', level: string, ptr: string, ui: Lang = 'en') => view(id, ui).blocks.find((b) => b.lang === lang)!.rungs.find((r) => r.level === level)!.lines.find((l) => l.ptr === ptr)!;
     // Kata-Kata route, in the app
     expect(line('tense-aspect', 'ms', 'A1', '#/kala/ms/sudah')).toMatchObject({ app: 'kala/ms/sudah', label: expect.stringContaining('Sudah & Selalu') });
@@ -297,17 +320,17 @@ describe('every concept renders, in every interface language', () => {
 
 describe('every Kata-Kata link resolves to a real screen', () => {
   const links = new Set<string>();
-  for (const c of CONCEPTS) for (const ui of UI) for (const b of conceptView(c, ui, BASE).blocks) for (const r of b.rungs) for (const l of r.lines) if (l.app) links.add(l.app);
+  for (const c of CONCEPTS) for (const ui of UI) for (const b of conceptView(c, ui, BASE, () => true).blocks) for (const r of b.rungs) for (const l of r.lines) if (l.app) links.add(l.app);
 
   it('links to chapters, ⚡ stages and drill pages that exist, and a route the router knows', () => {
     expect(links.size).toBeGreaterThan(40);
     for (const app of links) {
-      // «en/sedia/1» is a screen of the English course: the router reads the course first, then the route inside it.
-      const english = app.startsWith('en/');
-      const [route, a, sub] = (english ? app.slice(3) : app).split('/');
+      // «en/sedia/1» is a screen of the English course («ja/…» of the Japanese one): the router reads the course first, then the route inside it.
+      const inCourse = /^(en|ja)\//.exec(app)?.[1];
+      const [route, a, sub] = (inCourse ? app.slice(3) : app).split('/');
       expect(kk.top.has(route), `route ${route} in src/main.ts`).toBe(true);
-      expect(resolvePointer('#/' + app, english || app.startsWith('kala/en/') ? 'en' : 'ms', kk, hs), app).toEqual([]);
-      if (route === 'sedia' && !english) {
+      expect(resolvePointer('#/' + app, inCourse ?? (app.startsWith('kala/en/') ? 'en' : 'ms'), kk, hs), app).toEqual([]);
+      if (route === 'sedia' && !inCourse) {
         expect(kk.chapters.has(Number(a)), `Kelas chapter ${a}`).toBe(true);
         if (sub === 'x') expect(kk.stretch.has(`x${String(a).padStart(2, '0')}`), `⚡ stage ${a}`).toBe(true);
       }
