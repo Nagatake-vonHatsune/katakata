@@ -658,6 +658,82 @@
         "ja": "いろいろな売り場がある、大きい店",
         "ms": "gedung beli-belah"
       }
+    },
+    {
+      "id": "ja-c08-052",
+      "text": "{回|かい}",
+      "pos": "counter",
+      "meaning": {
+        "en": "time, times (how often)",
+        "ja": "何度するかを数えることば",
+        "ms": "kali"
+      },
+      "note": {
+        "en": "The sound changes: {1回|いっかい}, {6回|ろっかい}, {8回|はっかい}, {10回|じゅっかい}. It sounds like the {階|かい} of floors, but three times is {3回|さんかい} and the third floor {3階|さんがい}.",
+        "ja": "「1回、6回、8回、10回」は音が変わります。「3回（さんかい）」と「3階（さんがい）」に注意。",
+        "ms": "Sebutan berubah: {1回|いっかい}, {6回|ろっかい}, {8回|はっかい}, {10回|じゅっかい}. Bunyinya seperti {階|かい} untuk tingkat, tetapi tiga kali ialah {3回|さんかい} dan tingkat tiga {3階|さんがい}."
+      },
+      "near": [
+        "{何回|なんかい}"
+      ]
+    },
+    {
+      "id": "ja-c08-053",
+      "text": "{何回|なんかい}",
+      "pos": "question word",
+      "meaning": {
+        "en": "how many times",
+        "ja": "何度するかを聞くことば",
+        "ms": "berapa kali"
+      },
+      "near": [
+        "{回|かい}"
+      ]
+    },
+    {
+      "id": "ja-c08-054",
+      "text": "{週|しゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "week",
+        "ja": "月曜日から日曜日までの七日間",
+        "ms": "minggu"
+      },
+      "note": {
+        "en": "{週|しゅう}に {2回|にかい} is twice a week. The に does the work of “a” in “a week”.",
+        "ja": "「週に2回」は、七日の中で2回という意味です。",
+        "ms": "{週|しゅう}に {2回|にかい} bermaksud dua kali seminggu."
+      }
+    },
+    {
+      "id": "ja-c08-055",
+      "text": "{月|つき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "month",
+        "ja": "一年を12に分けた一つ",
+        "ms": "bulan"
+      },
+      "note": {
+        "en": "On its own it is つき: {月|つき}に {1回|いっかい}, once a month. In the names of the months it is がつ.",
+        "ja": "一つの言葉のときは「つき」です：月に1回。",
+        "ms": "Bersendirian, sebutannya つき: {月|つき}に {1回|いっかい}, sekali sebulan. Dalam nama bulan, sebutannya がつ."
+      }
+    },
+    {
+      "id": "ja-c08-056",
+      "text": "{年|ねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "year",
+        "ja": "12か月の間",
+        "ms": "tahun"
+      },
+      "note": {
+        "en": "{年|ねん}に {2回|にかい}: twice a year.",
+        "ja": "「年に2回」のように使います。",
+        "ms": "{年|ねん}に {2回|にかい}: dua kali setahun."
+      }
     }
   ],
   "patterns": [
@@ -1025,6 +1101,52 @@
             "en": "I buy a lot of fruit on Saturdays.",
             "ja": "週末の買い物の話です",
             "ms": "Pada hari Sabtu saya beli banyak buah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c08-f09",
+      "pattern": "{週|しゅう}に ___{回|かい} ___ます。",
+      "sentences": [
+        {
+          "text": "{週|しゅう}‿に {2回|にかい} スーパー‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I go to the supermarket twice a week.",
+            "ja": "火曜日と土曜日に買い物をします",
+            "ms": "Saya pergi ke pasar raya dua kali seminggu."
+          }
+        },
+        {
+          "text": "{月|つき}‿に {1回|いっかい} {映画|えいが}‿を {見|み}ます。",
+          "meaning": {
+            "en": "I watch a film once a month.",
+            "ja": "30日の中で一つだけです",
+            "ms": "Saya menonton filem sekali sebulan."
+          }
+        },
+        {
+          "text": "{週|しゅう}‿に {何回|なんかい} {料理|りょうり}‿を します‿か。",
+          "meaning": {
+            "en": "How many times a week do you cook?",
+            "ja": "友だちに、うちのごはんのことを聞きます",
+            "ms": "Berapa kali seminggu anda memasak?"
+          }
+        },
+        {
+          "text": "{年|ねん}‿に {1回|いっかい} {国|くに}‿へ {帰|かえ}ります。",
+          "meaning": {
+            "en": "I go back to my country once a year.",
+            "ja": "12月に家族に会います",
+            "ms": "Saya pulang ke negara saya sekali setahun."
+          }
+        },
+        {
+          "text": "{年|ねん}‿に {3回|さんかい} {新|あたら}しい {靴|くつ}‿を {買|か}います。",
+          "meaning": {
+            "en": "I buy new shoes three times a year.",
+            "ja": "はく物が好きな人の話です",
+            "ms": "Saya membeli kasut baharu tiga kali setahun."
           }
         }
       ]

@@ -64,6 +64,10 @@ describe('marked Japanese text', () => {
   it('speaks from the kanji without spaces, and from kana where a voice may misread', () => {
     expect(jaSpeech(S)).toBe('わたしは学生です。');
     expect(jaSpeech('Selamat pagi')).toBe('Selamat pagi');
+    // the days of the month, as words and as figures, and how often (24 Dec 2026)
+    expect(jaSpeech('{4月|しがつ} {8日|ようか}‿です。')).toBe('4月ようかです。');
+    expect(jaSpeech('{週|しゅう}‿に {2回|にかい}')).toBe('週に 2回');
+    expect(jaSpeech('{何日|なんにち}‿です‿か。')).toBe('なんにちですか。');
   });
 });
 
