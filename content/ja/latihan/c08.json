@@ -100,6 +100,21 @@
    "en": "いくつ asks how many, いくら asks the price.",
    "ja": "「いくつ」は数、「いくら」は値段です。",
    "ms": "いくつ bertanya bilangan, いくら bertanya harga."
+  },
+  "need_no": {
+   "en": "Without the thing's name, add の: {赤|あか}いの.",
+   "ja": "物の名前を言わないときは「の」を付けます。",
+   "ms": "Tanpa nama benda itu, tambah の: {赤|あか}いの."
+  },
+  "na_na": {
+   "en": "A な word keeps な before の: きれいなの.",
+   "ja": "「な」のことばは「なの」になります。",
+   "ms": "Kata な mengekalkan な sebelum の: きれいなの."
+  },
+  "i_no_na": {
+   "en": "An い word takes の with no な: {大|おお}きいの.",
+   "ja": "「い」のことばに「な」は付けません。",
+   "ms": "Kata い terus diikuti の, tanpa な: {大|おお}きいの."
   }
  },
  "steps": [
@@ -1005,6 +1020,328 @@
       ]
      ],
      "ask": "{袋|ふくろ}‿は いります‿か。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{赤|あか}いのを ください。",
+   "about": {
+    "en": "The red one: choose without the name",
+    "ja": "名前を言わないで選ぶ",
+    "ms": "Yang merah: pilih tanpa menyebut nama"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{赤|あか}い シャツ → {赤|あか}いの ・ きれいな {靴|くつ} → きれいなの",
+   "example": 0,
+   "notes": [
+    {
+     "en": "の stands for the thing you both see: {赤|あか}いの, “the red one”. It is the same for one or many.",
+     "ja": "「の」は二人が見ている物です。一つでも、たくさんでも「の」です。",
+     "ms": "の menggantikan benda yang dilihat bersama: {赤|あか}いの, “yang merah”. Sama untuk satu atau banyak."
+    },
+    {
+     "en": "Malay yang comes first (yang merah); の comes last.",
+     "ja": "「の」はことばの最後に来ます。",
+     "ms": "«yang» di depan (yang merah); の di belakang."
+    }
+   ],
+   "decoys": [
+    "と",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "{赤|あか}い‿の",
+      "を ください。"
+     ],
+     "meaning": {
+      "en": "The red one, please. (shirt)",
+      "ja": "{赤|あか}い シャツ",
+      "ms": "Beri saya yang merah. (baju)"
+     },
+     "wrong": [
+      [
+       "{赤|あか}い",
+       "need_no"
+      ],
+      [
+       "{赤|あか}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もっと ",
+      "{大|おお}きい‿の",
+      "が ほしい‿です。"
+     ],
+     "meaning": {
+      "en": "I want a bigger one. (bag)",
+      "ja": "この かばんは {小|ちい}さいです",
+      "ms": "Saya mahu yang lebih besar. (beg)"
+     },
+     "wrong": [
+      [
+       "{大|おお}きい",
+       "need_no"
+      ],
+      [
+       "{大|おお}きい‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{白|しろ}い‿の",
+      "は いくら‿ですか。"
+     ],
+     "meaning": {
+      "en": "How much is the white one? (hat)",
+      "ja": "{白|しろ}い {帽子|ぼうし}",
+      "ms": "Berapa harga yang putih? (topi)"
+     },
+     "wrong": [
+      [
+       "{白|しろ}い",
+       "need_no"
+      ],
+      [
+       "{白|しろ}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "きれい‿なの",
+      "を {買|か}います。"
+     ],
+     "meaning": {
+      "en": "I'll buy the pretty one. (umbrella)",
+      "ja": "きれいな {傘|かさ}",
+      "ms": "Saya beli yang cantik. (payung)"
+     },
+     "wrong": [
+      [
+       "きれい‿な",
+       "need_no"
+      ],
+      [
+       "きれい‿の",
+       "na_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{安|やす}い‿の",
+      "は あります‿か。"
+     ],
+     "meaning": {
+      "en": "Do you have a cheap one? (bag)",
+      "ja": "{高|たか}い かばんは いりません",
+      "ms": "Ada yang murah? (beg)"
+     },
+     "wrong": [
+      [
+       "{安|やす}い",
+       "need_no"
+      ],
+      [
+       "{安|やす}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{軽|かる}い‿の",
+      "が いい‿です。"
+     ],
+     "meaning": {
+      "en": "I'd like a light one. (shoes)",
+      "ja": "{重|おも}い {靴|くつ}は きらいです",
+      "ms": "Saya mahu yang ringan. (kasut)"
+     },
+     "wrong": [
+      [
+       "{軽|かる}い",
+       "need_no"
+      ],
+      [
+       "{軽|かる}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{便利|べんり}‿なの",
+      "を {探|さが}して います。"
+     ],
+     "meaning": {
+      "en": "I'm looking for a handy one. (computer)",
+      "ja": "{便利|べんり}な パソコン",
+      "ms": "Saya mencari yang mudah digunakan. (komputer)"
+     },
+     "wrong": [
+      [
+       "{便利|べんり}‿な",
+       "need_no"
+      ],
+      [
+       "{便利|べんり}‿の",
+       "na_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{新|あたら}しい‿の",
+      "は {高|たか}い‿です。"
+     ],
+     "meaning": {
+      "en": "The new one is expensive. (PC)",
+      "ja": "{新|あたら}しい パソコン",
+      "ms": "Yang baharu mahal. (komputer)"
+     },
+     "wrong": [
+      [
+       "{新|あたら}しい",
+       "need_no"
+      ],
+      [
+       "{新|あたら}しい‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{黄色|きいろ}い‿の",
+      "を {三|みっ}つ ください。"
+     ],
+     "meaning": {
+      "en": "Three yellow ones, please. (apples)",
+      "ja": "{黄色|きいろ}い りんご",
+      "ms": "Beri saya tiga yang kuning. (epal)"
+     },
+     "wrong": [
+      [
+       "{黄色|きいろ}い",
+       "need_no"
+      ],
+      [
+       "{黄色|きいろ}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{有名|ゆうめい}‿なの",
+      "は どれ‿ですか。"
+     ],
+     "meaning": {
+      "en": "Which is the famous one? (cakes)",
+      "ja": "{有名|ゆうめい}な ケーキ",
+      "ms": "Yang terkenal yang mana? (kek)"
+     },
+     "wrong": [
+      [
+       "{有名|ゆうめい}‿な",
+       "need_no"
+      ],
+      [
+       "{有名|ゆうめい}‿の",
+       "na_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{黒|くろ}い‿の",
+      "を {二|ふた}つ ください。"
+     ],
+     "meaning": {
+      "en": "Two black ones, please. (bags)",
+      "ja": "{黒|くろ}い かばん",
+      "ms": "Beri saya dua yang hitam. (beg)"
+     },
+     "wrong": [
+      [
+       "{黒|くろ}い",
+       "need_no"
+      ],
+      [
+       "{黒|くろ}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し ",
+      "{長|なが}い‿の",
+      "は あります‿か。"
+     ],
+     "meaning": {
+      "en": "Do you have a slightly longer one? (trousers)",
+      "ja": "この ズボンは {短|みじか}いです",
+      "ms": "Ada yang lebih panjang sedikit? (seluar)"
+     },
+     "wrong": [
+      [
+       "{長|なが}い",
+       "need_no"
+      ],
+      [
+       "{長|なが}い‿なの",
+       "i_no_na"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{簡単|かんたん}‿なの",
+      "を {作|つく}ります。"
+     ],
+     "meaning": {
+      "en": "I'll make an easy one. (dish)",
+      "ja": "{簡単|かんたん}な {料理|りょうり}",
+      "ms": "Saya masak yang mudah. (masakan)"
+     },
+     "wrong": [
+      [
+       "{簡単|かんたん}‿な",
+       "need_no"
+      ],
+      [
+       "{簡単|かんたん}‿の",
+       "na_na"
+      ]
+     ]
     }
    ]
   }

@@ -72,6 +72,21 @@
    "en": "To join two things you order, と.",
    "ja": "注文する物をつなぐときは「と」です。",
    "ms": "Untuk menyambung dua pesanan, guna と."
+  },
+  "amari_no": {
+   "en": "あまり goes with ません.",
+   "ja": "「あまり」は「〜ません」と使います。",
+   "ms": "あまり digunakan dengan ません."
+  },
+  "itsumo_yes": {
+   "en": "いつも goes with ます here. For “not often”, use あまり.",
+   "ja": "「いつも」は「〜ます」と使います。回数が少ないときは「あまり」です。",
+   "ms": "いつも digunakan dengan ます di sini. Untuk “jarang”, guna あまり."
+  },
+  "totemo": {
+   "en": "とても is for い words and な words, not for how often.",
+   "ja": "「とても」は回数には使いません。",
+   "ms": "とても untuk kata い dan kata な, bukan untuk kekerapan."
   }
  },
  "steps": [
@@ -970,6 +985,328 @@
       [
        "だから",
        "start"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "いつも {食|た}べます。あまり {食|た}べません。",
+   "about": {
+    "en": "How often: いつも, たいてい, ときどき, あまり",
+    "ja": "どのくらいするか",
+    "ms": "Kekerapan: いつも, たいてい, ときどき, あまり"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "いつも {食|た}べます ・ たいてい {食|た}べます ・ ときどき {食|た}べます ・ あまり {食|た}べません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "いつも is always, たいてい usually, ときどき sometimes. They all take ます.",
+     "ja": "「いつも、たいてい、ときどき」は「〜ます」です。",
+     "ms": "いつも ialah selalu, たいてい biasanya, ときどき kadang-kadang. Semuanya dengan ます."
+    },
+    {
+     "en": "あまり is “not often”, and the verb must say no too: あまり {飲|の}みません. Malay says it once: jarang minum.",
+     "ja": "「あまり」の後は「〜ません」です。",
+     "ms": "あまり bermaksud jarang, tetapi kata kerjanya juga mesti nafi: あまり {飲|の}みません."
+    }
+   ],
+   "decoys": [
+    "の",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{朝|あさ}‿は ",
+      "いつも",
+      " {卵|たまご}‿を {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I always eat eggs in the morning.",
+      "ja": "{毎日|まいにち}です",
+      "ms": "Pagi saya selalu makan telur."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{肉|にく}‿は ",
+      "あまり",
+      " {食|た}べません。"
+     ],
+     "meaning": {
+      "en": "I don't eat meat much.",
+      "ja": "{少|すこ}しだけです",
+      "ms": "Saya jarang makan daging."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "いつも",
+       "itsumo_yes"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{週末|しゅうまつ}‿は ",
+      "ときどき",
+      " {映画|えいが}‿を {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "I sometimes watch a film at the weekend.",
+      "ja": "{毎週|まいしゅう}じゃありません",
+      "ms": "Hujung minggu saya kadang-kadang menonton filem."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{夜|よる}‿は ",
+      "たいてい",
+      " うち‿で {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I usually eat at home in the evening.",
+      "ja": "{外|そと}で{食|た}べる{日|ひ}もあります",
+      "ms": "Malam saya biasanya makan di rumah."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "コーヒー‿は ",
+      "あまり",
+      " {飲|の}みません。"
+     ],
+     "meaning": {
+      "en": "I don't drink coffee much.",
+      "ja": "お{茶|ちゃ}が{好|す}きです",
+      "ms": "Saya jarang minum kopi."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "いつも",
+       "itsumo_yes"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昼|ひる}ごはん‿は ",
+      "たいてい",
+      " {会社|かいしゃ}‿で {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I usually have lunch at the office.",
+      "ja": "レストランへ{行|い}く{日|ひ}もあります",
+      "ms": "Makan tengah hari biasanya di pejabat."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "テレビ‿は ",
+      "あまり",
+      " {見|み}ません。"
+     ],
+     "meaning": {
+      "en": "I don't watch TV much.",
+      "ja": "{本|ほん}のほうが{好|す}きです",
+      "ms": "Saya jarang menonton TV."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "いつも",
+       "itsumo_yes"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{土曜日|どようび}‿は ",
+      "いつも",
+      " {友|とも}だち‿に {会|あ}います。"
+     ],
+     "meaning": {
+      "en": "I always meet my friends on Saturday.",
+      "ja": "{毎週|まいしゅう}です",
+      "ms": "Hari Sabtu saya selalu berjumpa kawan."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日曜日|にちようび}‿は ",
+      "ときどき",
+      " {料理|りょうり}‿を します。"
+     ],
+     "meaning": {
+      "en": "I sometimes cook on Sunday.",
+      "ja": "しない{日|ひ}もあります",
+      "ms": "Hari Ahad saya kadang-kadang memasak."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "デザート‿は ",
+      "あまり",
+      " {食|た}べません。"
+     ],
+     "meaning": {
+      "en": "I don't eat dessert much.",
+      "ja": "{甘|あま}い{物|もの}はきらいです",
+      "ms": "Saya jarang makan pencuci mulut."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "いつも",
+       "itsumo_yes"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿は ",
+      "いつも",
+      " {6時|ろくじ}‿に {起|お}きます。"
+     ],
+     "meaning": {
+      "en": "I always get up at six.",
+      "ja": "{毎朝|まいあさ}です",
+      "ms": "Saya selalu bangun pukul enam."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本|ほん}‿は ",
+      "あまり",
+      " {読|よ}みません。"
+     ],
+     "meaning": {
+      "en": "I don't read books much.",
+      "ja": "{映画|えいが}のほうが{好|す}きです",
+      "ms": "Saya jarang membaca buku."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "いつも",
+       "itsumo_yes"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{晩|ばん}ごはん‿は ",
+      "ときどき",
+      " レストラン‿で {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I sometimes have dinner at a restaurant.",
+      "ja": "たいていうちで{食|た}べます",
+      "ms": "Makan malam kadang-kadang di restoran."
+     },
+     "wrong": [
+      [
+       "とても",
+       "totemo"
+      ],
+      [
+       "あまり",
+       "amari_no"
       ]
      ]
     }

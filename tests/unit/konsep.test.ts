@@ -272,9 +272,11 @@ describe('every concept renders, in every interface language', () => {
     expect(item(false).langs).toEqual(['ms', 'en']);
     expect(item(true).langs).toEqual(['ms', 'en', 'ja']);
     expect([item(true).practised - item(false).practised, item(true).total - item(false).total]).toEqual([1, 5]);
-    // Every chapter page and every drill step is on a ladder; Japanese rungs hold nothing but the course.
+    // Every chapter page and every drill step is on a ladder, but for the steps that wait for Sam's yes to a new link (rule 10);
+    // Japanese rungs hold nothing but the course.
+    const waiting = ['#/ja/latihan/c05/d', '#/ja/latihan/c07/d', '#/ja/latihan/c08/d'];
     const all = new Set(CONCEPTS.flatMap((c) => Object.values(c.rungs.ja ?? {}).flat()).filter((x) => x !== 'GAP'));
-    const want = drillPacks('ja').flatMap((p) => [`#/ja/sedia/${p.chapter}`, ...p.steps.map((s) => `#/ja/latihan/${p.id}/${s.id}`)]);
+    const want = drillPacks('ja').flatMap((p) => [`#/ja/sedia/${p.chapter}`, ...p.steps.map((s) => `#/ja/latihan/${p.id}/${s.id}`)]).filter((x) => !waiting.includes(x));
     expect([...all].sort()).toEqual(want.sort());
   });
   it('shows each kind of pointer as the brief says (one example each)', () => {

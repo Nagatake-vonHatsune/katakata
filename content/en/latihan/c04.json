@@ -18,7 +18,14 @@
     "be_do": {"en": "There is a verb here, so use does, not is.", "ja": "動詞があるので、is ではなく does を使います。", "ms": "Ada kata kerja di sini, jadi guna does, bukan is."},
     "now_ing": {"en": "It is happening now: am, is or are + -ing.", "ja": "今していることは am・is・are + -ing です。", "ms": "Ia sedang berlaku: am, is atau are + -ing."},
     "habit": {"en": "It happens every day or often: use the simple form.", "ja": "毎日やよくすることは、そのままの形で言います。", "ms": "Ia berlaku setiap hari atau selalu: guna bentuk biasa."},
-    "need_be": {"en": "Do not forget am, is or are before -ing.", "ja": "-ing の前の am・is・are を忘れないでください。", "ms": "Jangan lupa am, is atau are sebelum -ing."}
+    "need_be": {"en": "Do not forget am, is or are before -ing.", "ja": "-ing の前の am・is・are を忘れないでください。", "ms": "Jangan lupa am, is atau are sebelum -ing."},
+    "his_man": {"en": "This is about a man: «his».", "ja": "男の人のことなので his です。", "ms": "Ini tentang seorang lelaki: «his»."},
+    "her_woman": {"en": "This is about a woman: «her».", "ja": "女の人のことなので her です。", "ms": "Ini tentang seorang perempuan: «her»."},
+    "whose": {"en": "«{w}» does something. To say whose, use my, your, his, her or our.", "ja": "「{w}」は「だれが」です。「だれの」は my・your・his・her・our です。", "ms": "«{w}» ialah pelaku. Untuk pemilik, guna my, your, his, her atau our."},
+    "w_before": {"en": "«before» says that the other thing comes later.", "ja": "before は「〜の前に」です。", "ms": "«before» bermaksud perkara satu lagi berlaku kemudian."},
+    "w_after": {"en": "«after» says that the other thing comes first.", "ja": "after は「〜の後で」です。", "ms": "«after» bermaksud perkara satu lagi berlaku dahulu."},
+    "w_until": {"en": "«until» gives the time when something stops.", "ja": "until は「〜まで（続く）」です。", "ms": "«until» memberikan masa sesuatu itu berhenti."},
+    "w_then": {"en": "«then» starts the next thing in a list. It does not go before a time.", "ja": "then は「それから」で、時刻の前には置きません。", "ms": "«then» memulakan perkara seterusnya, bukan sebelum waktu."}
   },
   "steps": [
     {
@@ -98,6 +105,57 @@
         {"gap": ["I ", "read", " a book every night."], "meaning": {"en": "A book: every night", "ja": "毎晩、本を読みます。", "ms": "Saya membaca buku setiap malam."}, "wrong": [["am reading", "habit"], ["reading", "habit"]], "alts": ["Every night, I read a book."]},
         {"gap": ["He ", "cooks", " dinner every Friday."], "meaning": {"en": "His Friday: always cooks", "ja": "彼は毎週金曜日に夕食を作ります。", "ms": "Dia memasak makan malam setiap hari Jumaat."}, "wrong": [["is cooking", "habit"], ["cooking", "habit"]], "alts": ["Every Friday, he cooks dinner."]},
         {"gap": ["My son ", "plays", " badminton every week."], "meaning": {"en": "Your son's sport: every week", "ja": "息子は毎週バドミントンをします。", "ms": "Anak lelaki saya bermain badminton setiap minggu."}, "wrong": [["is playing", "habit"], ["playing", "habit"]], "alts": ["Every week, my son plays badminton."]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "his brother, her friends",
+      "about": {"en": "Say whose it is: my, your, his, her, our", "ja": "「だれの」を言う：my, your, his, her, our", "ms": "Nyatakan pemiliknya: my, your, his, her, our"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "I → my · you → your · he → his · she → her · we → our",
+      "example": 0,
+      "notes": [{"en": "Look at the person, not at the thing: a man's sister is «his sister».", "ja": "物ではなく「だれの」に合わせます。男の人の妹は his sister です。", "ms": "Lihat pemiliknya, bukan bendanya: adik perempuan seorang lelaki ialah «his sister»."}, {"en": "Malay -nya and dia are for a man or a woman. English has two words: his and her.", "ja": "男の人なら his、女の人なら her です。日本語の「の」にあたる形です。", "ms": "«-nya» dan «dia» untuk lelaki atau perempuan. Bahasa Inggeris ada dua kata: his dan her."}],
+      "decoys": ["the", "a"],
+      "items": [
+        {"gap": ["Mr Tan has a brother. ", "His", " name is Ali."], "meaning": {"en": "A man's brother", "ja": "タンさんには兄弟がいます。彼の名前はアリです。", "ms": "Encik Tan ada seorang abang. Namanya Ali."}, "wrong": [["Her", "his_man"], ["He", "whose"]]},
+        {"gap": ["Ms Kimura is a nurse. ", "Her", " hospital is near here."], "meaning": {"en": "A woman's workplace", "ja": "木村さんは看護師です。彼女の病院はこの近くです。", "ms": "Cik Kimura seorang jururawat. Hospitalnya dekat sini."}, "wrong": [["His", "her_woman"], ["She", "whose"]]},
+        {"gap": ["My son likes ", "his", " teacher."], "meaning": {"en": "A boy at school", "ja": "息子は自分の先生が好きです。", "ms": "Anak lelaki saya suka gurunya."}, "wrong": [["her", "his_man"], ["he", "whose"]]},
+        {"gap": ["My daughter plays badminton with ", "her", " friends."], "meaning": {"en": "A girl and her sport", "ja": "娘は友だちとバドミントンをします。", "ms": "Anak perempuan saya bermain badminton dengan kawan-kawannya."}, "wrong": [["his", "her_woman"], ["she", "whose"]]},
+        {"gap": ["We like ", "our", " new teacher."], "meaning": {"en": "You and your class", "ja": "わたしたちは新しい先生が好きです。", "ms": "Kami suka guru baharu kami."}, "wrong": [["we", "whose"], ["you", "whose"]]},
+        {"gap": ["I watch films with ", "my", " wife."], "meaning": {"en": "You and your family", "ja": "わたしは妻と映画を見ます。", "ms": "Saya menonton filem dengan isteri saya."}, "wrong": [["I", "whose"], ["we", "whose"]]},
+        {"gap": ["What time does ", "your", " class start?"], "meaning": {"en": "Ask a friend about today.", "ja": "あなたの授業は何時に始まりますか。", "ms": "Pukul berapa kelas awak bermula?"}, "wrong": [["you", "whose"], ["he", "whose"]]},
+        {"gap": ["My husband works on Saturday. ", "His", " office is busy."], "meaning": {"en": "A man's workplace", "ja": "夫は土曜日に働きます。彼の会社は忙しいです。", "ms": "Suami saya bekerja pada hari Sabtu. Pejabatnya sibuk."}, "wrong": [["Her", "his_man"], ["He", "whose"]]},
+        {"gap": ["My sister studies every night. ", "Her", " class starts at seven."], "meaning": {"en": "A woman's evening class", "ja": "姉は毎晩勉強します。彼女の授業は7時に始まります。", "ms": "Kakak saya belajar setiap malam. Kelasnya bermula pukul tujuh."}, "wrong": [["His", "her_woman"], ["She", "whose"]]},
+        {"gap": ["Mr Kumar starts early. ", "His", " meeting is at seven."], "meaning": {"en": "A man's morning", "ja": "クマールさんは早く始めます。彼の会議は7時です。", "ms": "Encik Kumar mula awal. Mesyuaratnya pukul tujuh."}, "wrong": [["Her", "his_man"], ["He", "whose"]]},
+        {"gap": ["My wife cooks dinner. I like ", "her", " food."], "meaning": {"en": "A woman's cooking", "ja": "妻が夕食を作ります。わたしは彼女の料理が好きです。", "ms": "Isteri saya memasak makan malam. Saya suka masakannya."}, "wrong": [["his", "her_woman"], ["she", "whose"]]},
+        {"gap": ["We live with ", "our", " family."], "meaning": {"en": "You and your brother", "ja": "わたしたちは家族と住んでいます。", "ms": "Kami tinggal dengan keluarga kami."}, "wrong": [["we", "whose"], ["I", "whose"]]},
+        {"gap": ["Do you like ", "your", " job?"], "meaning": {"en": "Ask a new friend.", "ja": "仕事は好きですか。", "ms": "Awak suka kerja awak?"}, "wrong": [["you", "whose"], ["she", "whose"]]},
+        {"gap": ["I have lunch with ", "my", " colleagues."], "meaning": {"en": "You at noon, at work", "ja": "わたしは同僚と昼ごはんを食べます。", "ms": "Saya makan tengah hari dengan rakan sekerja saya."}, "wrong": [["I", "whose"], ["he", "whose"]]}
+      ]
+    },
+    {
+      "id": "e",
+      "text": "before breakfast, after lunch, then …",
+      "about": {"en": "Put things in order: before, after, then, until", "ja": "順番を言う：before, after, then, until", "ms": "Susun mengikut urutan: before, after, then, until"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "[first] before [second] · [second] after [first] · [first], then [second] · until + [the time you stop]",
+      "example": 0,
+      "notes": [{"en": "before and after go with a thing or a sentence: before breakfast, before I sleep.", "ja": "before と after の後は、物でも文でもかまいません：before breakfast、before I sleep。", "ms": "before dan after boleh diikuti benda atau ayat: before breakfast, before I sleep."}, {"en": "«until six» is まで, the time you stop. までに is another word, «by».", "ja": "until six は「6時まで」です。「6時までに」は by です。", "ms": "«until six» ialah sampai pukul enam, iaitu masa anda berhenti."}],
+      "decoys": ["at", "on"],
+      "items": [
+        {"gap": ["I have a shower ", "before", " breakfast."], "meaning": {"en": "1. shower 2. breakfast", "ja": "朝ごはんの前にシャワーを浴びます。", "ms": "Saya mandi sebelum sarapan."}, "wrong": [["after", "w_after"], ["until", "w_until"]], "alts": ["Before breakfast I have a shower."]},
+        {"gap": ["We drink coffee ", "after", " lunch."], "meaning": {"en": "1. lunch 2. coffee", "ja": "昼ごはんの後でコーヒーを飲みます。", "ms": "Kami minum kopi selepas makan tengah hari."}, "wrong": [["before", "w_before"], ["until", "w_until"]], "alts": ["After lunch we drink coffee."]},
+        {"gap": ["I work ", "until", " six o'clock."], "meaning": {"en": "You stop at six.", "ja": "6時まで働きます。", "ms": "Saya bekerja sampai pukul enam."}, "wrong": [["then", "w_then"], ["before", "w_before"]], "alts": ["Until six o'clock I work."]},
+        {"gap": ["I get up, ", "then", " I have breakfast."], "meaning": {"en": "1. get up 2. breakfast", "ja": "起きて、それから朝ごはんを食べます。", "ms": "Saya bangun, kemudian saya bersarapan."}, "wrong": [["after", "w_after"], ["until", "w_until"]]},
+        {"gap": ["He reads a book ", "before", " he goes to bed."], "meaning": {"en": "1. book 2. bed", "ja": "彼は寝る前に本を読みます。", "ms": "Dia membaca buku sebelum tidur."}, "wrong": [["after", "w_after"], ["until", "w_until"]], "alts": ["Before he goes to bed he reads a book."]},
+        {"gap": ["She watches TV ", "after", " she finishes work."], "meaning": {"en": "1. work 2. TV", "ja": "彼女は仕事が終わった後でテレビを見ます。", "ms": "Dia menonton TV selepas habis kerja."}, "wrong": [["before", "w_before"], ["until", "w_until"]], "alts": ["After she finishes work she watches TV."]},
+        {"gap": ["I study ", "until", " ten every night."], "meaning": {"en": "You stop at ten.", "ja": "毎晩10時まで勉強します。", "ms": "Saya belajar sampai pukul sepuluh setiap malam."}, "wrong": [["then", "w_then"], ["after", "w_after"]], "alts": ["Every night I study until ten."]},
+        {"gap": ["I finish work, ", "then", " I play badminton."], "meaning": {"en": "1. work 2. badminton", "ja": "仕事が終わって、それからバドミントンをします。", "ms": "Saya habis kerja, kemudian saya bermain badminton."}, "wrong": [["after", "w_after"], ["until", "w_until"]]},
+        {"gap": ["I read my book ", "before", " the class."], "meaning": {"en": "1. book 2. class", "ja": "授業の前に本を読みます。", "ms": "Saya membaca buku saya sebelum kelas."}, "wrong": [["after", "w_after"], ["then", "w_then"]], "alts": ["Before the class I read my book."]},
+        {"gap": ["We go home ", "after", " the meeting."], "meaning": {"en": "1. meeting 2. home", "ja": "会議の後で家に帰ります。", "ms": "Kami pulang selepas mesyuarat."}, "wrong": [["before", "w_before"], ["then", "w_then"]], "alts": ["After the meeting we go home."]},
+        {"gap": ["They play ", "until", " dinner."], "meaning": {"en": "They stop at dinner time.", "ja": "彼らは夕食まで遊びます。", "ms": "Mereka bermain sampai makan malam."}, "wrong": [["then", "w_then"], ["after", "w_after"]], "alts": ["Until dinner they play."]},
+        {"gap": ["She cooks dinner, ", "then", " she watches TV."], "meaning": {"en": "1. dinner 2. TV", "ja": "彼女は夕食を作って、それからテレビを見ます。", "ms": "Dia memasak makan malam, kemudian menonton TV."}, "wrong": [["after", "w_after"], ["until", "w_until"]]},
+        {"gap": ["I drink tea ", "before", " I sleep."], "meaning": {"en": "1. tea 2. sleep", "ja": "寝る前にお茶を飲みます。", "ms": "Saya minum teh sebelum tidur."}, "wrong": [["after", "w_after"], ["until", "w_until"]], "alts": ["Before I sleep I drink tea."]}
       ]
     }
   ]

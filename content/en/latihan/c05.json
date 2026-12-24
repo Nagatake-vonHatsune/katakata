@@ -8,6 +8,7 @@
   "ms_review": "pending",
   "icon": "🍜",
   "title": {"text": "a big table", "meaning": {"en": "Describe things, give a reason, and order politely", "ja": "物の様子を言う、理由を言う、ていねいに注文する", "ms": "Menerangkan benda, memberi sebab, dan memesan dengan sopan"}},
+  "slip_words": ["much"],
   "slips": {
     "before": {"en": "The describing word comes before the thing: a big table.", "ja": "様子を表す言葉は物の前に来ます：a big table。", "ms": "Kata sifat diletakkan sebelum benda: a big table (meja besar)."},
     "need_a": {"en": "One thing needs «a» or «an»: a big table.", "ja": "一つの物には a か an が必要です：a big table。", "ms": "Satu benda memerlukan «a» atau «an»: a big table."},
@@ -17,7 +18,9 @@
     "but": {"en": "The two parts do not go together as you expect, so use «but».", "ja": "予想と反対のことを言うときは but を使います。", "ms": "Dua bahagian itu berlawanan, jadi guna «but»."},
     "order": {"en": "You want it now, so say «I'd like». «I like» only says what you enjoy.", "ja": "今ほしい物を頼むときは I'd like です。I like は「好き」という意味です。", "ms": "Anda mahukannya sekarang, jadi katakan «I'd like». «I like» hanya bermaksud suka."},
     "taste": {"en": "This is about what you enjoy always, so say «I like».", "ja": "いつも好きな物の話なので I like です。", "ms": "Ini tentang apa yang anda suka selalu, jadi katakan «I like»."},
-    "be_like": {"en": "Do not use am with like.", "ja": "like と am は一緒に使いません。", "ms": "Jangan guna am dengan like."}
+    "be_like": {"en": "Do not use am with like.", "ja": "like と am は一緒に使いません。", "ms": "Jangan guna am dengan like."},
+    "adj_much": {"en": "Before a describing word, say «very» or «too», without «much».", "ja": "様子を表すことばの前は very か too だけで、much は付けません。", "ms": "Sebelum kata sifat, guna «very» atau «too» sahaja, tanpa «much»."},
+    "verb_much": {"en": "With like and thank you, say «very much» at the end.", "ja": "like や thank you には、最後に very much を付けます。", "ms": "Dengan like dan thank you, sebut «very much» di hujung."}
   },
   "steps": [
     {
@@ -92,6 +95,32 @@
         {"gap": ["", "I like", " this colour."], "meaning": {"en": "Blue: your favourite colour", "ja": "この色が好きです。", "ms": "Saya suka warna ini."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
         {"gap": ["", "I like", " Japanese food."], "meaning": {"en": "Food from Japan: yes", "ja": "日本料理が好きです。", "ms": "Saya suka makanan Jepun."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}},
         {"gap": ["", "I like", " quiet restaurants."], "meaning": {"en": "Restaurants: you enjoy a quiet one", "ja": "静かなレストランが好きです。", "ms": "Saya suka restoran yang tenang."}, "wrong": [["I'd like", "taste"], ["I'm like", "be_like"]], "ctx": {"en": "Talking to a friend about food", "ja": "友達と食べ物の話をしています", "ms": "Berbual dengan kawan tentang makanan"}}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "very good, too salty, very much",
+      "about": {"en": "Say how strong it is: very, too, very much", "ja": "強さを言う：very, too, very much", "ms": "Nyatakan kekuatannya: very, too, very much"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "very + [describing word] · too + [describing word] = a problem · I like … very much",
+      "example": 0,
+      "notes": [{"en": "very is とても or sangat. too is すぎます or terlalu: there is a problem.", "ja": "very は「とても」、too は「〜すぎます」で、困っているときに使います。", "ms": "very ialah «sangat». too ialah «terlalu»: ada masalah."}, {"en": "Not «I very like it»: say «I like it very much».", "ja": "I very like it とは言いません。I like it very much です。", "ms": "Bukan «I very like it» walaupun kita sebut «sangat suka»: sebut «I like it very much»."}],
+      "decoys": ["a", "not"],
+      "items": [
+        {"gap": ["This coffee is ", "too", " sweet."], "meaning": {"en": "You don't want it.", "ja": "このコーヒーは甘すぎます。", "ms": "Kopi ini terlalu manis."}, "wrong": [["too much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The soup is ", "too", " salty."], "meaning": {"en": "You stop after one taste.", "ja": "このスープはしょっぱすぎます。", "ms": "Sup ini terlalu masin."}, "wrong": [["too much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["My bag is ", "too", " small."], "meaning": {"en": "Your books don't go in.", "ja": "わたしのかばんは小さすぎます。", "ms": "Beg saya terlalu kecil."}, "wrong": [["too much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["This restaurant is ", "too", " noisy."], "meaning": {"en": "You want another place.", "ja": "このレストランはうるさすぎます。", "ms": "Restoran ini terlalu bising."}, "wrong": [["too much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The noodles are ", "too", " spicy for my son."], "meaning": {"en": "He wants water now!", "ja": "このめんは息子には辛すぎます。", "ms": "Mi ini terlalu pedas untuk anak saya."}, "wrong": [["too much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The food here is ", "very", " good."], "meaning": {"en": "You are happy with this place.", "ja": "ここの料理はとてもおいしいです。", "ms": "Makanan di sini sangat sedap."}, "wrong": [["very much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The fish is ", "very", " fresh."], "meaning": {"en": "Good news from the kitchen", "ja": "この魚はとても新鮮です。", "ms": "Ikan ini sangat segar."}, "wrong": [["very much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["I am ", "very", " hungry."], "meaning": {"en": "No lunch today!", "ja": "とてもおなかがすいています。", "ms": "Saya sangat lapar."}, "wrong": [["very much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The table is ", "very", " big."], "meaning": {"en": "Good for a big family", "ja": "このテーブルはとても大きいです。", "ms": "Meja ini sangat besar."}, "wrong": [["very much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["The restaurant is ", "very", " clean."], "meaning": {"en": "You like that.", "ja": "このレストランはとてもきれいです。", "ms": "Restoran ini sangat bersih."}, "wrong": [["very much", "adj_much"], ["much", "adj_much"]]},
+        {"gap": ["I like chicken ", "very much", "."], "meaning": {"en": "Your favourite meat", "ja": "わたしは鶏肉がとても好きです。", "ms": "Saya sangat suka ayam."}, "wrong": [["very", "verb_much"], ["much", "verb_much"]]},
+        {"gap": ["I like this restaurant ", "very much", "."], "meaning": {"en": "Your favourite place", "ja": "わたしはこのレストランがとても好きです。", "ms": "Saya sangat suka restoran ini."}, "wrong": [["very", "verb_much"], ["much", "verb_much"]]},
+        {"gap": ["Thank you ", "very much", "."], "meaning": {"en": "Your friend gives you a cake.", "ja": "どうもありがとうございます。", "ms": "Terima kasih banyak."}, "wrong": [["very", "verb_much"], ["much", "verb_much"]]},
+        {"gap": ["We like spicy food ", "very much", "."], "meaning": {"en": "Your family and hot dishes", "ja": "わたしたちは辛い料理がとても好きです。", "ms": "Kami sangat suka makanan pedas."}, "wrong": [["very", "verb_much"], ["much", "verb_much"]]}
       ]
     }
   ]
