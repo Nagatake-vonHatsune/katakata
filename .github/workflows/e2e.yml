@@ -4,10 +4,7 @@ name: e2e
 # the same scripts as HANDOFF.md "Checks", against `vite preview --port 4173`. bridge.cjs (needs Hanashishou
 # served on 4179) and shots-final-polish.cjs (screenshots only) are left out, as in HANDOFF.
 on:
-  pull_request:
   push:
-    branches: [main]
-  workflow_dispatch:
 
 concurrency:
   group: e2e-${{ github.ref }}
@@ -79,7 +76,7 @@ jobs:
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
           echo "All the e2e scripts passed."
-      - if: failure()
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: e2e-screenshots
