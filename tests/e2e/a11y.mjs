@@ -448,6 +448,7 @@ async function onboarding(page, cfg, where) {
       await audit(page, where(`panel-${i}-voice`));
     }
     await page.locator('.onboarding .btn-primary.btn-wide').last().click();
+    await page.waitForTimeout(200); // the last panel leaves through the address, a moment later
   }
   await page.locator('.home').waitFor({ timeout: 5000 });
   await audit(page, where('first-home'));

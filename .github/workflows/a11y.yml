@@ -35,6 +35,8 @@ jobs:
           fc-cache -f
       - name: axe audit (all courses, palettes and languages)
         run: node tests/e2e/a11y.mjs
+        env:
+          A11Y_STRICT: '1' # any rule broken, any screen that can't be reached and any page script error fails the check
       - name: Lighthouse (start page and Teacher Desk, report only)
         if: always()
         run: |

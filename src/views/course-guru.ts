@@ -195,6 +195,7 @@ function printScreen(root: HTMLElement, nav: Nav, g: CourseGuru, kind: CGPrint):
           h('h1', { class: 'gp-title' }, where),
           learner ? h('div', { class: 'gp-name' }, ['guru.print_name', 'guru.print_class', 'guru.print_date'].map((k) => h('span', { class: 'gp-field' }, t(k), h('span', { class: 'gp-fill' })))) : null,
         ),
+        h('h2', { class: 'visually-hidden' }, t(`cguru.print.${kind}`)),
         sections(g, { paper: true, answers: !learner }),
         h('footer', { class: 'gp-foot muted small' }, where, ' · ', t(`cguru.print.${kind}`)),
       ),

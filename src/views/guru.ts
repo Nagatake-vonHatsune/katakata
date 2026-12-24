@@ -812,7 +812,7 @@ function stageScreen(root: HTMLElement, nav: GuruNav, seq: GuruRefStop[], c: Gur
         ),
         answersBtn,
       ),
-      h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.stage_sec.${section}`, { cefr: c.test.cefr }) }, STAGE_RENDER[section](c)),
+      h('div', { class: 'guru-body', role: 'tabpanel', 'aria-label': t(`guru.stage_sec.${section}`, { cefr: c.test.cefr }) }, h('h2', { class: 'visually-hidden' }, t(`guru.stage_sec.${section}`, { cefr: c.test.cefr })), STAGE_RENDER[section](c)),
       footer(nav, seq, (x) => x.kind === 'stage' && x.stage.id === c.id),
       h('p', { class: 'muted small guru-keys' }, '⌨️ ', t('guru.keys')),
     ),

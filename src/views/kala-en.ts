@@ -142,7 +142,7 @@ function chartContent(id: EnChart): HTMLElement {
     h('p', { class: 'small' }, t('kala.en.chart.verbs_note')),
     h(
       'table',
-      { class: 'kala-en-verbs' },
+      { class: 'kala-en-verbs', tabindex: '0' }, // it scrolls sideways on a phone, so the keyboard has to reach it
       h('thead', null, h('tr', null, ['base', '-s', 'past', 'have + …', '-ing'].map((x) => h('th', { lang: 'en' }, x)))),
       h('tbody', null, ACTIVITIES.map((a) => h('tr', null, h('td', { lang: 'en' }, a.icon + ' ' + a.en.base), [a.en.s, a.en.past, a.en.pp, a.en.ing].map((x) => h('td', { lang: 'en' }, x))))),
     ),
