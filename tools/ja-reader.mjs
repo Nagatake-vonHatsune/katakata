@@ -54,6 +54,7 @@ export function verbClass(masu, rules) {
   const stem = masu.slice(0, -2);
   if (/\{来\|き\}$/.test(stem)) return 'kuru';
   if ((rules.ichidan ?? []).includes(masu)) return 'ichidan';
+  if ((rules.suru ?? []).includes(masu)) return 'suru';
   if (stem === 'し' || (stem.endsWith('し') && /(?:\p{Script=Han}{2,}\|[^{}|]+\}|\p{Script=Katakana}|ー)し$/u.test(stem))) return 'suru';
   return E_ROW.test(kanaJa(stem)) ? 'ichidan' : 'godan';
 }
