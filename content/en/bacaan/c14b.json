@@ -1,0 +1,357 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 14,
+  "part": 2,
+  "title": {
+    "text": "A bad morning",
+    "meaning": {
+      "ja": "ひどい朝",
+      "ms": "Pagi yang malang"
+    }
+  },
+  "setting": {
+    "en": "Emi tells a friend about her trip to the airport.",
+    "ja": "エミさんが友達に、空港へ行った時のことを話しています。",
+    "ms": "Emi menceritakan perjalanannya ke lapangan terbang kepada seorang kawan."
+  },
+  "patterns": [
+    "en-c14-f02",
+    "en-c14-f03",
+    "en-c14-f04",
+    "en-c14-f07"
+  ],
+  "pools": {
+    "city": [
+      {
+        "text": "Osaka",
+        "meaning": {
+          "ja": "大阪",
+          "ms": "Osaka"
+        }
+      },
+      {
+        "text": "Tokyo",
+        "meaning": {
+          "ja": "東京",
+          "ms": "Tokyo"
+        }
+      },
+      {
+        "text": "Sapporo",
+        "meaning": {
+          "ja": "札幌",
+          "ms": "Sapporo"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "seven",
+        "meaning": {
+          "ja": "7時",
+          "ms": "pukul tujuh"
+        }
+      },
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8時",
+          "ms": "pukul lapan"
+        }
+      },
+      {
+        "text": "nine",
+        "meaning": {
+          "ja": "9時",
+          "ms": "pukul sembilan"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "visit my parents",
+        "meaning": {
+          "ja": "両親を訪ねる",
+          "ms": "melawat ibu bapa saya"
+        }
+      },
+      {
+        "text": "meet an old friend",
+        "meaning": {
+          "ja": "昔の友達に会う",
+          "ms": "berjumpa kawan lama"
+        }
+      },
+      {
+        "text": "start a new project",
+        "meaning": {
+          "ja": "新しいプロジェクトを始める",
+          "ms": "memulakan projek baharu"
+        }
+      }
+    ],
+    "forgot": [
+      {
+        "text": "my umbrella",
+        "meaning": {
+          "ja": "傘",
+          "ms": "payung saya"
+        }
+      },
+      {
+        "text": "my laptop",
+        "meaning": {
+          "ja": "ノートパソコン",
+          "ms": "komputer riba saya"
+        }
+      },
+      {
+        "text": "my medicine",
+        "meaning": {
+          "ja": "薬",
+          "ms": "ubat saya"
+        }
+      }
+    ],
+    "wait": [
+      {
+        "text": "two hours",
+        "meaning": {
+          "ja": "2時間",
+          "ms": "dua jam"
+        }
+      },
+      {
+        "text": "three hours",
+        "meaning": {
+          "ja": "3時間",
+          "ms": "tiga jam"
+        }
+      },
+      {
+        "text": "five hours",
+        "meaning": {
+          "ja": "5時間",
+          "ms": "lima jam"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "On Friday I had a flight to {city} at {time} in the morning. I wanted to {why}.",
+      "meaning": {
+        "ja": "金曜日の朝{time}に{city}行きの便がありました。{why}ためです。",
+        "ms": "Pada hari Jumaat saya ada penerbangan ke {city} {time} pagi. Saya mahu {why}."
+      }
+    },
+    {
+      "text": "Although I set two alarms, I woke up late. I had to hurry, and I forgot {forgot}!",
+      "meaning": {
+        "ja": "目覚ましを二つかけたのに、寝坊しました。急がなければならず、{forgot}を忘れました！",
+        "ms": "Walaupun saya pasang dua jam loceng, saya terjaga lewat. Saya terpaksa bergegas dan terlupa {forgot}!"
+      }
+    },
+    {
+      "text": "At first the road was empty, but then there was a lot of traffic, and we were stuck.",
+      "meaning": {
+        "ja": "最初は道がすいていましたが、その後渋滞して、動けなくなりました。",
+        "ms": "Pada mulanya jalan kosong, tetapi kemudian trafik sesak dan kami tersekat."
+      }
+    },
+    {
+      "text": "I arrived at the airport very late. However, the plane was still there because of a storm in Japan.",
+      "meaning": {
+        "ja": "空港に着いたのはとても遅い時間でした。しかし、日本の嵐のために飛行機はまだそこにいました。",
+        "ms": "Saya sampai di lapangan terbang sangat lewat. Namun, kapal terbang masih ada di sana kerana ribut di Jepun."
+      }
+    },
+    {
+      "text": "They postponed the flight, and I waited for {wait}. Finally, I had time for breakfast!",
+      "meaning": {
+        "ja": "便が遅れて、{wait}待ちました。やっと朝食を食べる時間ができました！",
+        "ms": "Penerbangan itu ditangguhkan dan saya menunggu {wait}. Akhirnya, saya ada masa untuk bersarapan!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "city",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was she going to fly?",
+          "ja": "どこへ行く予定でしたか。",
+          "ms": "Ke manakah dia akan terbang?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did she want to go there?",
+          "ja": "なぜそこへ行きたかったのですか。",
+          "ms": "Mengapakah dia mahu pergi ke sana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "forgot",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did she forget?",
+          "ja": "何を忘れましたか。",
+          "ms": "Apakah yang dia terlupa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "wait",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long did she wait at the airport?",
+          "ja": "空港でどのくらい待ちましたか。",
+          "ms": "Berapa lamakah dia menunggu di lapangan terbang?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "time",
+      "q": {
+        "text": "The plane left at {time}.",
+        "meaning": {
+          "en": "It left at {time}, on time.",
+          "ja": "飛行機は{time}に出発しました。",
+          "ms": "Kapal terbang itu berlepas {time}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the storm do for Emi?",
+          "ja": "嵐はエミさんにとってどうでしたか。",
+          "ms": "Apakah kesan ribut itu kepada Emi?"
+        }
+      },
+      "options": [
+        {
+          "text": "It closed the road.",
+          "meaning": {
+            "en": "Her car was stuck in the rain.",
+            "ja": "道が閉まった。",
+            "ms": "Jalan ditutup."
+          }
+        },
+        {
+          "text": "It cancelled her trip.",
+          "meaning": {
+            "en": "She went home.",
+            "ja": "旅行がなくなった。",
+            "ms": "Perjalanannya dibatalkan."
+          }
+        },
+        {
+          "text": "It helped her. The plane left later.",
+          "meaning": {
+            "en": "She didn't miss it.",
+            "ja": "助けになった。飛行機が遅れたから。",
+            "ms": "Ia membantunya. Kapal terbang berlepas lebih lewat."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why was she in a hurry?",
+          "ja": "なぜ急いでいたのですか。",
+          "ms": "Mengapakah dia tergesa-gesa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Her friend was early.",
+          "meaning": {
+            "en": "Someone was at the door.",
+            "ja": "友達が早く来たから。",
+            "ms": "Kawannya datang awal."
+          }
+        },
+        {
+          "text": "She didn't wake up on time.",
+          "meaning": {
+            "en": "The alarms didn't help.",
+            "ja": "時間どおりに起きられなかったから。",
+            "ms": "Dia tidak terjaga tepat pada masanya."
+          }
+        },
+        {
+          "text": "The airport was closed.",
+          "meaning": {
+            "en": "Nobody was there.",
+            "ja": "空港が閉まっていたから。",
+            "ms": "Lapangan terbang ditutup."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did Emi have breakfast?",
+          "ja": "エミさんはいつ朝食を食べましたか。",
+          "ms": "Bilakah Emi bersarapan?"
+        }
+      },
+      "options": [
+        {
+          "text": "At the airport.",
+          "meaning": {
+            "en": "She had a lot of time there.",
+            "ja": "空港で。",
+            "ms": "Di lapangan terbang."
+          }
+        },
+        {
+          "text": "In the car.",
+          "meaning": {
+            "en": "On the busy road.",
+            "ja": "車の中で。",
+            "ms": "Di dalam kereta."
+          }
+        },
+        {
+          "text": "At home, before the alarm.",
+          "meaning": {
+            "en": "Very early.",
+            "ja": "家で、目覚ましの前に。",
+            "ms": "Di rumah, sebelum jam loceng."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,332 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 15,
+  "part": 2,
+  "title": {
+    "text": "Found at the gym",
+    "meaning": {
+      "ja": "ジムの忘れ物",
+      "ms": "Dijumpai di gim"
+    }
+  },
+  "setting": {
+    "en": "There is a paper on the wall of the condo gym.",
+    "ja": "コンドミニアムのジムの壁に紙が貼ってあります。",
+    "ms": "Ada sehelai kertas di dinding gim kondominium."
+  },
+  "patterns": [
+    "en-c15-f02",
+    "en-c15-f03",
+    "en-c15-f05",
+    "en-c15-f06",
+    "en-c15-f07"
+  ],
+  "pools": {
+    "bag": [
+      {
+        "text": "brown",
+        "meaning": {
+          "ja": "茶色",
+          "ms": "coklat"
+        }
+      },
+      {
+        "text": "orange",
+        "meaning": {
+          "ja": "オレンジ色",
+          "ms": "jingga"
+        }
+      },
+      {
+        "text": "striped",
+        "meaning": {
+          "ja": "しま模様",
+          "ms": "berjalur"
+        }
+      }
+    ],
+    "inside": [
+      {
+        "text": "a wet T-shirt",
+        "meaning": {
+          "ja": "濡れたTシャツ",
+          "ms": "kemeja-T yang basah"
+        }
+      },
+      {
+        "text": "two books",
+        "meaning": {
+          "ja": "本2冊",
+          "ms": "dua buah buku"
+        }
+      },
+      {
+        "text": "a pair of pink socks",
+        "meaning": {
+          "ja": "ピンクの靴下",
+          "ms": "sepasang stoking merah jambu"
+        }
+      }
+    ],
+    "key": [
+      {
+        "text": "a small metal fish",
+        "meaning": {
+          "ja": "小さな金属の魚",
+          "ms": "ikan logam kecil"
+        }
+      },
+      {
+        "text": "a round photo",
+        "meaning": {
+          "ja": "丸い写真",
+          "ms": "gambar bulat"
+        }
+      },
+      {
+        "text": "a red strap",
+        "meaning": {
+          "ja": "赤いひも",
+          "ms": "tali merah"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "hari Isnin"
+        }
+      },
+      {
+        "text": "Wednesday",
+        "meaning": {
+          "ja": "水曜日",
+          "ms": "hari Rabu"
+        }
+      },
+      {
+        "text": "Saturday",
+        "meaning": {
+          "ja": "土曜日",
+          "ms": "hari Sabtu"
+        }
+      }
+    ],
+    "time": [
+      {
+        "text": "six",
+        "meaning": {
+          "ja": "6時",
+          "ms": "pukul enam"
+        }
+      },
+      {
+        "text": "eight",
+        "meaning": {
+          "ja": "8時",
+          "ms": "pukul lapan"
+        }
+      },
+      {
+        "text": "nine",
+        "meaning": {
+          "ja": "9時",
+          "ms": "pukul sembilan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Whose bag is this? It's {bag}, and it has two pockets and a black zip.",
+      "meaning": {
+        "ja": "このかばんはだれのですか。{bag}で、ポケットが二つと黒いファスナーが付いています。",
+        "ms": "Beg siapa ini? Beg ini {bag}, ada dua poket dan zip hitam."
+      }
+    },
+    {
+      "text": "It was found on {day} evening in the room where people change their shoes.",
+      "meaning": {
+        "ja": "{day}の夜、靴を履き替える部屋で見つかりました。",
+        "ms": "Beg ini dijumpai pada malam {day} di bilik tempat orang menukar kasut."
+      }
+    },
+    {
+      "text": "There are three things inside: {inside}, an empty bottle, and a key with {key}.",
+      "meaning": {
+        "ja": "中には三つの物が入っています：{inside}、空のボトル、そして{key}の付いた鍵です。",
+        "ms": "Ada tiga benda di dalamnya: {inside}, botol kosong, dan kunci dengan {key}."
+      }
+    },
+    {
+      "text": "Is it yours? Please come to the management office before {time} and describe one more thing that is in the bag.",
+      "meaning": {
+        "ja": "あなたのですか。{time}までに管理事務所に来て、かばんの中のもう一つの物を説明してください。",
+        "ms": "Adakah ini anda punya? Sila datang ke pejabat pengurusan sebelum {time} dan terangkan satu lagi benda di dalam beg itu."
+      }
+    },
+    {
+      "text": "We'll keep it for thirty days. After that, it will be given to a school that needs bags.",
+      "meaning": {
+        "ja": "30日間保管します。その後は、かばんを必要としている学校に寄付します。",
+        "ms": "Kami akan menyimpannya selama tiga puluh hari. Selepas itu, beg ini akan diberikan kepada sekolah yang memerlukan beg."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "bag",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the bag look like?",
+          "ja": "どんなかばんですか。",
+          "ms": "Bagaimanakah rupa beg itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "day",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When was it found?",
+          "ja": "いつ見つかりましたか。",
+          "ms": "Bilakah beg itu dijumpai?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "inside",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is in the bag with the bottle and the key?",
+          "ja": "ボトルと鍵のほかに何が入っていますか。",
+          "ms": "Apakah yang ada di dalam beg selain botol dan kunci?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "key",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the key have on it?",
+          "ja": "鍵には何が付いていますか。",
+          "ms": "Apakah yang ada pada kunci itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "time",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What time does the office need you before?",
+          "ja": "何時までに事務所に行きますか。",
+          "ms": "Sebelum pukul berapakah anda perlu ke pejabat?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "Someone lost the bag on {day} or before that.",
+        "meaning": {
+          "en": "It was there on {day}.",
+          "ja": "かばんは{day}かその前になくされました。",
+          "ms": "Beg itu hilang pada {day} atau sebelumnya."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do they want you to describe one more thing?",
+          "ja": "なぜもう一つ説明してほしいのですか。",
+          "ms": "Mengapakah mereka mahu anda menerangkan satu lagi benda?"
+        }
+      },
+      "options": [
+        {
+          "text": "They want to buy it.",
+          "meaning": {
+            "en": "They like it.",
+            "ja": "買いたいから。",
+            "ms": "Mereka mahu membelinya."
+          }
+        },
+        {
+          "text": "They want to know that the bag is really yours.",
+          "meaning": {
+            "en": "Only the owner knows.",
+            "ja": "本当にあなたのかばんか確かめたいから。",
+            "ms": "Mereka mahu pastikan beg itu memang milik anda."
+          }
+        },
+        {
+          "text": "They lost one thing.",
+          "meaning": {
+            "en": "It isn't in the bag now.",
+            "ja": "一つなくしたから。",
+            "ms": "Mereka menghilangkan satu benda."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will happen if nobody comes?",
+          "ja": "だれも来なかったらどうなりますか。",
+          "ms": "Apakah yang akan berlaku kalau tiada sesiapa datang?"
+        }
+      },
+      "options": [
+        {
+          "text": "The guard will keep it.",
+          "meaning": {
+            "en": "He needs a bag.",
+            "ja": "警備員がもらう。",
+            "ms": "Pengawal akan mengambilnya."
+          }
+        },
+        {
+          "text": "It will stay at the gym.",
+          "meaning": {
+            "en": "For another year.",
+            "ja": "ジムに置いておく。",
+            "ms": "Beg itu akan tinggal di gim."
+          }
+        },
+        {
+          "text": "A school will get it.",
+          "meaning": {
+            "en": "After a month.",
+            "ja": "学校に渡される。",
+            "ms": "Sebuah sekolah akan mendapatnya."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}
