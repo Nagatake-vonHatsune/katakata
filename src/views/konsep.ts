@@ -1,5 +1,5 @@
 // Concept ladders (#/konsep and #/konsep/<id>): a page for one concept's ladder, rendered from content/concepts/concepts.json.
-// One block per language (Malay, English), rungs A1 to C1, each pointer a readable line; a link where it has a screen:
+// One block per language (Malay, English, and Japanese while its course is open to the learner), rungs A1 to C1, each pointer a readable line; a link where it has a screen:
 // Kata-Kata routes and chapters open inside the app, Hanashishou pointers open Hanashishou in a new tab (with the «← Kata-Kata» chip back here).
 // The screens only read: they write nothing to learner data (no `update`, no `saveNow`).
 import { HANASHISHOU_URL } from '../core/bridge';

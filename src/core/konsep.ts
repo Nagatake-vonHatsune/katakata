@@ -4,14 +4,14 @@
 // Nothing here reads or writes learner data.
 import conceptsJson from '../../content/concepts/concepts.json';
 import { contentFor } from './content';
-import { courseAvailable, courseInfo } from './course';
+import { courseAvailable, courseInfo, type Course } from './course';
 import { tIn, type Lang } from './i18n';
 import { drillPack } from './latihan';
 import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
 import { unitOf } from './tahap3';
 import { SET_MS, type MajmukSet } from './majmuk';
 
-export type RungLang = 'ms' | 'en';
+export type RungLang = 'ms' | 'en' | 'ja';
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 
 export interface Concept {
@@ -20,7 +20,7 @@ export interface Concept {
   ja_review: 'pending' | 'reviewed';
   langs: RungLang[];
   rungs: Partial<Record<RungLang, Record<Level, string[]>>>;
-  level_check?: { en?: Partial<Record<Level, string>> };
+  level_check?: { en?: Partial<Record<Level, string>>; ja?: Partial<Record<Level, string>> };
 }
 
 export const LEVEL_LIST = LEVELS as Level[];
@@ -124,7 +124,7 @@ export interface LineView {
 export interface RungView {
   level: Level;
   gap: boolean;
-  /** English rungs only: the level comes from Hanashishou's bands and is not checked against the English Grammar Profile yet. */
+  /** English and Japanese rungs: the level is not checked yet (against the English Grammar Profile; against the JF Standard). */
   unverified: boolean;
   lines: LineView[];
 }
@@ -185,13 +185,13 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
         const u = p.arg ? unitOf(Number(p.arg)) : undefined;
         return { ptr, app, label: [`🎓 ${tt('tahap3.title')}`, u ? `Bab ${u.unit} · ${u.title.ms}` : null, p.sub ? TAHAP3_PART_MS[p.sub] ?? p.sub : null].filter(Boolean).join(' · ') };
       }
-      // The English course: a chapter by its title, or a drill step under its chapter.
-      if (p.route === 'en') {
-        const { flag, label } = courseInfo('en');
+      // The English or the Japanese course: a chapter by its title, or a drill step under its chapter.
+      if (p.route === 'en' || p.route === 'ja') {
+        const { flag, label } = courseInfo(p.route);
         const step = (p as { rest?: string[] }).rest?.[0];
-        const pack = p.arg === 'latihan' ? drillPack(p.sub ?? '', 'en') : undefined;
+        const pack = p.arg === 'latihan' ? drillPack(p.sub ?? '', p.route) : undefined;
         const n = pack ? pack.chapter : Number(p.sub);
-        const title = contentFor('en').chapters.find((x) => x.chapter === n)?.title.ms;
+        const title = contentFor(p.route).chapters.find((x) => x.chapter === n)?.title.ms;
         const what = pack ? ['🎯 ' + tt('mode.latihan'), step ? pack.steps.find((s) => s.id === step)?.text : pack.title.text] : [title];
         return { ptr, app, label: [`${flag} ${label}`, chapter(n), ...what].filter(Boolean).join(' · ') };
       }
@@ -224,23 +224,30 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
   }
 }
 
-/** A rung's pointers a learner can open: the English course's screens show only while that course is open to them. */
-export function openPointers(ptrs: string[], english = courseAvailable('en')): string[] {
-  const out = english ? ptrs : ptrs.filter((x) => !x.startsWith('#/en/'));
+/** Which courses are open to the learner: the ladders list the screens of those only. */
+export type OpenCourse = (c: Course) => boolean;
+const isOpen: OpenCourse = (c) => courseAvailable(c);
+
+/** A rung's pointers a learner can open: a course's screens show only while that course is open to them. */
+export function openPointers(ptrs: string[], open: OpenCourse = isOpen): string[] {
+  const out = ptrs.filter((x) => (['en', 'ja'] as const).every((c) => !x.startsWith(`#/${c}/`) || open(c)));
   return out.length ? out : ['GAP'];
 }
 
+/** The languages a concept's ladder shows: Japanese has only the Japanese course on it, so it waits for that course to be open. */
+const openLangs = (c: Concept, open: OpenCourse): RungLang[] => c.langs.filter((l) => l !== 'ja' || open('ja'));
+
 /** The whole ladder of one concept for the interface language `ui`. `hsBase` is Hanashishou's address (HANASHISHOU_URL). */
-export function conceptView(c: Concept, ui: Lang, hsBase: string, english = courseAvailable('en')): ConceptView {
-  const blocks: BlockView[] = c.langs.map((lang) => ({
+export function conceptView(c: Concept, ui: Lang, hsBase: string, open: OpenCourse = isOpen): ConceptView {
+  const blocks: BlockView[] = openLangs(c, open).map((lang) => ({
     lang,
     rungs: LEVEL_LIST.map((level) => {
-      const ptrs = openPointers(c.rungs[lang]?.[level] ?? ['GAP'], english);
+      const ptrs = openPointers(c.rungs[lang]?.[level] ?? ['GAP'], open);
       const gap = ptrs.length === 1 && ptrs[0] === 'GAP';
       return {
         level,
         gap,
-        unverified: lang === 'en' && c.level_check?.en?.[level] === 'unverified_egp',
+        unverified: lang !== 'ms' && !!c.level_check?.[lang]?.[level]?.startsWith('unverified'),
         lines: gap ? [] : ptrs.map((ptr) => lineFor(ptr, parsePointer(ptr), lang, c, ui, hsBase)),
       };
     }),
@@ -259,14 +266,15 @@ export interface IndexItem {
 }
 
 /** The list on #/konsep. */
-export function conceptIndex(ui: Lang, english = courseAvailable('en')): IndexItem[] {
+export function conceptIndex(ui: Lang, open: OpenCourse = isOpen): IndexItem[] {
   return CONCEPTS.map((c) => {
-    const rungs = c.langs.flatMap((lang) => LEVEL_LIST.map((lv) => openPointers(c.rungs[lang]?.[lv] ?? ['GAP'], english)));
+    const langs = openLangs(c, open);
+    const rungs = langs.flatMap((lang) => LEVEL_LIST.map((lv) => openPointers(c.rungs[lang]?.[lv] ?? ['GAP'], open)));
     return {
       id: c.id,
       name: conceptName(c, ui),
       draft: isDraftName(c, ui),
-      langs: c.langs,
+      langs,
       practised: rungs.filter((r) => !(r.length === 1 && r[0] === 'GAP')).length,
       total: rungs.length,
     };

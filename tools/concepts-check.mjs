@@ -7,7 +7,7 @@
 //      the router in src/main.ts (and the Nombor & Masa parts in src/core/nombor.ts, the Sudah & Selalu parts in src/core/kala.ts, the Lebih & Paling parts in src/core/banding.ts, the Sebab & Kalau parts in src/core/sambung.ts, the Warna & Saiz parts in src/core/sifat.ts). `..` ranges resolve member by member.
 //      (the resolver itself is src/core/pointers.mjs, shared with the #/konsep screens).
 //    - Hanashishou: against content/concepts/hanashishou-index.json, pinned to one Hanashishou commit (tools/hanashishou-index.mjs).
-// 3. Kata-Kata pointers sit on ms rungs only, but for Tenses & Frequency (kala/en) and the English course (en/…); focus, lesson, talk and email only on en rungs; every English rung has a level_check.
+// 3. Kata-Kata pointers sit on ms rungs only, but for Tenses & Frequency (kala/en) and the English and Japanese courses (en/… and ja/…, each on its own language's rungs); focus, lesson, talk and email only on en rungs; every English rung has a level_check.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,13 +52,15 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaEnSrc = readFileSync(join(root, 'src', 'core', 'kala-en.ts'), 'utf8').match(/export const EN_PARTS: EnPart\[\] = \[([^\]]*)\]/);
   const kalaEnParts = new Set(kalaEnSrc ? [...kalaEnSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const chapters = new Set(packs.filter((p) => p.kind === 'kelas' && p.status === 'live').map((p) => p.chapter));
-  // The English course (en/sedia/<chapter>, en/latihan/<cNN>[/<step>]): its live chapters and the steps of its live drills.
-  const enOf = (dir) => {
-    const at = join(root, 'content', 'en', dir);
+  // The English and Japanese courses (en/sedia/<chapter>, en/latihan/<cNN>[/<step>]): their live chapters and the steps of their live drills.
+  const courseOf = (lang, dir) => {
+    const at = join(root, 'content', lang, dir);
     return existsSync(at) ? readdirSync(at).filter((n) => /^c\d\d\.json$/.test(n)).map((n) => readJson(join(at, n))).filter((x) => x.status === 'live') : [];
   };
-  const enChapters = new Set(enOf('kelas').map((x) => x.chapter));
-  const enDrills = new Map(enOf('latihan').map((x) => [x.id, new Set(x.steps.map((s) => s.id))]));
+  const chaptersOf = (lang) => new Set(courseOf(lang, 'kelas').map((x) => x.chapter));
+  const drillsOf = (lang) => new Map(courseOf(lang, 'latihan').map((x) => [x.id, new Set(x.steps.map((s) => s.id))]));
+  const [enChapters, jaChapters] = ['en', 'ja'].map(chaptersOf);
+  const [enDrills, jaDrills] = ['en', 'ja'].map(drillsOf);
   const bandingSrc = readFileSync(join(root, 'src', 'core', 'banding.ts'), 'utf8').match(/export const BANDING_PARTS: BandingPart\[\] = \[([^\]]*)\]/);
   const bandingParts = new Set(bandingSrc ? [...bandingSrc[1].matchAll(/'([a-z]+)'/g)].map((m) => m[1]) : []);
   const sambungSrc = readFileSync(join(root, 'src', 'core', 'sambung.ts'), 'utf8').match(/export const SAMBUNG_PARTS: SambungPart\[\] = \[([^\]]*)\]/);
@@ -89,7 +91,7 @@ export function loadKataKata(packs, root = ROOT) {
   const kalaL2Parts = l2Of('kala.ts');
   const sambungL2Parts = l2Of('sambung2.ts');
   const bandingL2Parts = l2Of('banding2.ts');
-  return { enChapters, enDrills, frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters };
+  return { enChapters, enDrills, jaChapters, jaDrills, frames, stretch, points, top, nomborParts, kalaParts, kalaEnParts, bandingParts, sambungParts, sifatParts, sifatL2Parts, kalaL2Parts, sambungL2Parts, bandingL2Parts, silapPacks, simpulanSets, imbuhanParts, majmukSets, tahap3Units, chapters };
 }
 
 /** Every problem in concepts.json (and its Hanashishou index) as a list of strings; `packs` are the parsed content packs. */
@@ -129,8 +131,8 @@ export function checkConcepts(packs, root = ROOT) {
         }
       }
     }
-    // English levels come from Hanashishou's bands and are unchecked against the English Grammar Profile: say so on every rung.
-    if (c.langs.includes('en') && !c.level_check?.en) errors.push(`${c.id}: every English rung needs a level_check`);
+    // English levels come from Hanashishou's bands and are unchecked against the English Grammar Profile; Japanese ones against the JF Standard: say so on every rung.
+    for (const [lang, name] of [['en', 'English'], ['ja', 'Japanese']]) if (c.langs.includes(lang) !== !!c.level_check?.[lang]) errors.push(`${c.id}: every ${name} rung needs a level_check, and only those`);
     if (!c.langs.includes('en') && c.level_check) errors.push(`${c.id}: level_check without English rungs`);
   }
   return errors;

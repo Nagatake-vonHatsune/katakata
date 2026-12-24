@@ -401,7 +401,8 @@ Sam (23 Dec 2026): «Proceed to address the gaps» (the parity review: Kata-Kata
 - **Word sheet.** The Japanese tab has four more columns: Meaning (EN), Meaning (MS), Kata-Kata (card IDs), Kata-Kata place. `tools/ledger/ja_batch.py` plans, checks and applies a batch.
 - **Hanashishou.** A chapter page links to the same chapter of Hanashishou's beginner Japanese (`FIRST_STEPS_JA`, `src/core/bridge.ts`).
 - **Second readings** (`content/ja/bacaan/cNNb.json`, `"part": 2`), one per chapter, as in the English course. A short phrase with small kana stays on one line (`marked` in `ui.ts`, class `ja-phrase`).
-- **Not in yet:** the concept ladders (they wait for Sam's yes); opening the course to students (`COURSES`, `open: false`); reading practice for kana itself (Hanashishou teaches kana and the first kanji).
+- **Concept ladders (Sam, 24 Dec 2026: «Link them»).** Pointers `#/ja/sedia/<chapter>` and `#/ja/latihan/<cNN>[/<step>]`, Japanese rungs only: 13 concepts, 41 links, A1 and A2; every chapter and drill step is on one. `openLangs` (`konsep.ts`) hides the whole Japanese block while the course is closed to the learner. Levels are `unverified_jfs`. Hanashishou's Japanese scenes and lessons are not on the ladders.
+- **Not in yet:** opening the course to students (`COURSES`, `open: false`); reading practice for kana itself (Hanashishou teaches kana and the first kanji).
 - Tests: `tests/unit/ja.test.ts`, `tests/unit/course-check.test.ts`, `tests/e2e/japanese.cjs`.
 
 ## Pelajaran: class lessons (`#/pelajaran`, 22 Dec 2026, a pull request)

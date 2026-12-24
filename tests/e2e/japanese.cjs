@@ -339,6 +339,25 @@ const said = (loc) =>
     await clean(page, 'the test results');
     await shot(page, 'test-results');
 
+    // The concept ladders list the Japanese course for a teacher; a student sees no Japanese block while the course is closed.
+    for (const lang of ['ja', 'en', 'ms']) {
+      await seed(page, lang, TEACHER);
+      await page.goto(BASE + '#/konsep/place-direction');
+      await page.waitForSelector('.konsep-block[data-lang="ja"] a[href="#/ja/sedia/7"]');
+      await clean(page, `${lang}: a concept ladder with the Japanese course`);
+      if (lang === 'en') await shot(page, 'ladder');
+      await page.click('.konsep-block[data-lang="ja"] a[href="#/ja/latihan/c07/b"]');
+      await page.waitForSelector('.silap[data-step="b"][data-pack="ja-c07"] .silap-card');
+      await page.goto(BASE + '#/konsep');
+      await page.waitForSelector('.konsep-item');
+      await clean(page, `${lang}: the list of ladders`);
+    }
+    await seed(page, 'en', STUDENT);
+    await page.goto(BASE + '#/konsep/place-direction');
+    await page.waitForSelector('.konsep-block[data-lang="en"]');
+    assert((await page.locator('.konsep-block[data-lang="ja"]').count()) === 0, 'a student sees no Japanese block on a ladder yet');
+    await seed(page, 'ja', TEACHER);
+
     // Back to Malay: every tile is there again.
     await page.goto(BASE + '#/ja');
     await page.click('.course-switch [data-course="ms"]');

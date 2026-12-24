@@ -15,9 +15,10 @@ const hs = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'hanashisho
 const kk = loadKataKata(packs);
 
 describe('concept ladders (content/concepts/)', () => {
-  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in both languages', () => {
+  it('holds the 17 concepts of the plan, ms-affixes Malay only, every other concept in Malay and English, thirteen in Japanese too', () => {
     expect(doc.concepts).toHaveLength(17);
     expect(doc.concepts.filter((c: any) => c.langs.join() === 'ms').map((c: any) => c.id)).toEqual(['ms-affixes']);
+    expect(doc.concepts.filter((c: any) => c.langs.includes('ja'))).toHaveLength(13);
     for (const c of doc.concepts) expect(c.ja_review, c.id).toBe('pending');
   });
   it('resolves every pointer (schema, Kata-Kata content, the pinned Hanashishou index) and keeps docs/concepts.md current', () => {
@@ -28,6 +29,7 @@ describe('concept ladders (content/concepts/)', () => {
     for (const c of doc.concepts.filter((c: any) => c.langs.includes('en'))) {
       expect(Object.keys(c.level_check.en), c.id).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
       for (const v of Object.values(c.level_check.en)) expect(v).toBe('unverified_egp');
+      if (c.langs.includes('ja')) expect(Object.values(c.level_check.ja), c.id).toEqual(Array(5).fill('unverified_jfs'));
     }
   });
   it('pins Hanashishou to a full commit, the way the Jambatan importer does', () => {

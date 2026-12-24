@@ -86,13 +86,17 @@ export function resolvePointer(ptr, lang, kk, hs) {
       return [];
     case 'route': {
       const { route, arg, sub } = p;
-      // A screen of the English course (`en/sedia/<chapter>`, `en/latihan/<pack>[/<step>]`), on en rungs (Sam, 23 Dec 2026: «Yes, link them»).
-      if (route === 'en') {
-        if (lang !== 'en') return bad('the English course belongs on en rungs');
+      // A screen of the English or the Japanese course (`en/sedia/<chapter>`, `en/latihan/<pack>[/<step>]`), on that language's rungs
+      // (Sam, 23 Dec 2026: «Yes, link them»; 24 Dec 2026: «Link them»).
+      if (route === 'en' || route === 'ja') {
+        const name = route === 'en' ? 'English' : 'Japanese';
+        const chapters = kk[`${route}Chapters`];
+        const drills = kk[`${route}Drills`];
+        if (lang !== route) return bad(`the ${name} course belongs on ${route} rungs`);
         const step = p.rest?.[0];
-        if (arg === 'sedia' && sub && kk.enChapters?.has(Number(sub)) && !p.extra) return [];
-        if (arg === 'latihan' && kk.enDrills?.has(sub) && p.extra <= 1 && (!step || kk.enDrills.get(sub).has(step))) return [];
-        return bad(`the English course has no page "${[arg, sub, ...(p.rest ?? [])].filter(Boolean).join('/')}" (en/sedia/<chapter> or en/latihan/<cNN>[/<step>])`);
+        if (arg === 'sedia' && sub && chapters?.has(Number(sub)) && !p.extra) return [];
+        if (arg === 'latihan' && drills?.has(sub) && p.extra <= 1 && (!step || drills.get(sub).has(step))) return [];
+        return bad(`the ${name} course has no page "${[arg, sub, ...(p.rest ?? [])].filter(Boolean).join('/')}" (${route}/sedia/<chapter> or ${route}/latihan/<cNN>[/<step>])`);
       }
       // Tenses & Frequency (`kala/en`, the English side of Sudah & Selalu) belongs on en rungs; every other Kata-Kata route on ms rungs.
       const english = route === 'kala' && arg === 'en';
