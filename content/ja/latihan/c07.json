@@ -86,6 +86,21 @@
    "en": "To suggest doing something together, 〜ましょう.",
    "ja": "いっしょにすることをすすめるときは「ましょう」です。",
    "ms": "Untuk mengajak buat bersama, guna 〜ましょう."
+  },
+  "before": {
+   "en": "の {前|まえ}に is “before”: this comes first.",
+   "ja": "「の前に」は、先にすることに使います。",
+   "ms": "の {前|まえ}に ialah “sebelum”: perkara ini dahulu."
+  },
+  "after": {
+   "en": "の {後|あと}で is “after”: this comes second.",
+   "ja": "「の後で」は、後ですることに使います。",
+   "ms": "の {後|あと}で ialah “selepas”: perkara ini kemudian."
+  },
+  "made": {
+   "en": "まで is “until”, and it takes no の: {会議|かいぎ}まで.",
+   "ja": "「まで」の前に「の」は付けません。",
+   "ms": "まで ialah “sampai”, dan tidak memakai の: {会議|かいぎ}まで."
   }
  },
  "steps": [
@@ -992,6 +1007,328 @@
       ]
      ],
      "ask": "タクシー‿で どのぐらい かかります‿か。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{会議|かいぎ}の {前|まえ}に・{仕事|しごと}の {後|あと}で",
+   "about": {
+    "en": "Before and after something",
+    "ja": "順番を言う：前に・後で",
+    "ms": "Sebelum dan selepas sesuatu"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{会議|かいぎ}の {前|まえ}に {飲|の}みます ・ {会議|かいぎ}の {後|あと}で {飲|の}みます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Put の between the thing and {前|まえ}に or {後|あと}で. The order is the other way round from English: {仕事|しごと}の {後|あと}で, “after work”.",
+     "ja": "物の後に「の」を付けて「前に・後で」と言います。",
+     "ms": "Letak の antara benda itu dengan {前|まえ}に atau {後|あと}で. Urutannya terbalik daripada bahasa Melayu: {仕事|しごと}の {後|あと}で, “selepas kerja”."
+    },
+    {
+     "en": "{駅|えき}の {前|まえ}に あります is a place, in front of. {会議|かいぎ}の {前|まえ}に {飲|の}みます is a time, before.",
+     "ja": "「駅の前」は場所、「会議の前」は時間です。",
+     "ms": "{駅|えき}の {前|まえ}に あります ialah tempat, di hadapan. {会議|かいぎ}の {前|まえ}に {飲|の}みます ialah masa, sebelum."
+    }
+   ],
+   "decoys": [
+    "が",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{会議|かいぎ}‿の ",
+      "{前|まえ}‿に",
+      " コーヒー‿を {飲|の}みます。"
+     ],
+     "meaning": {
+      "en": "I drink coffee before the meeting.",
+      "ja": "コーヒー → {会議|かいぎ}",
+      "ms": "Saya minum kopi sebelum mesyuarat."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仕事|しごと}‿の ",
+      "{後|あと}で",
+      " {友|とも}だち‿に {会|あ}います。"
+     ],
+     "meaning": {
+      "en": "I meet a friend after work.",
+      "ja": "{仕事|しごと} → {友|とも}だち",
+      "ms": "Saya berjumpa kawan selepas kerja."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{晩|ばん}ごはん‿の ",
+      "{前|まえ}‿に",
+      " シャワー‿を {浴|あ}びます。"
+     ],
+     "meaning": {
+      "en": "I have a shower before dinner.",
+      "ja": "シャワー → {晩|ばん}ごはん",
+      "ms": "Saya mandi sebelum makan malam."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昼|ひる}ごはん‿の ",
+      "{後|あと}で",
+      " {銀行|ぎんこう}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the bank after lunch.",
+      "ja": "{昼|ひる}ごはん → {銀行|ぎんこう}",
+      "ms": "Saya pergi ke bank selepas makan tengah hari."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿の ",
+      "{前|まえ}‿に",
+      " {本|ほん}‿を {読|よ}みます。"
+     ],
+     "meaning": {
+      "en": "I read the book before class.",
+      "ja": "{本|ほん} → {授業|じゅぎょう}",
+      "ms": "Saya membaca buku sebelum kelas."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{映画|えいが}‿の ",
+      "{後|あと}で",
+      " カレー‿を {食|た}べます。"
+     ],
+     "meaning": {
+      "en": "I eat curry after the film.",
+      "ja": "{映画|えいが} → カレー",
+      "ms": "Saya makan kari selepas filem."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{授業|じゅぎょう}‿の ",
+      "{後|あと}で",
+      " {公園|こうえん}‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the park after class.",
+      "ja": "{授業|じゅぎょう} → {公園|こうえん}",
+      "ms": "Saya pergi ke taman selepas kelas."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿の ",
+      "{後|あと}で",
+      " うち‿へ {帰|かえ}ります。"
+     ],
+     "meaning": {
+      "en": "I go home after the meeting.",
+      "ja": "{会議|かいぎ} → うち",
+      "ms": "Saya pulang selepas mesyuarat."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バドミントン‿の ",
+      "{後|あと}で",
+      " {水|みず}‿を {飲|の}みます。"
+     ],
+     "meaning": {
+      "en": "I drink water after badminton.",
+      "ja": "バドミントン → {水|みず}",
+      "ms": "Saya minum air selepas bermain badminton."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仕事|しごと}‿の ",
+      "{前|まえ}‿に",
+      " コンビニ‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the convenience store before work.",
+      "ja": "コンビニ → {仕事|しごと}",
+      "ms": "Saya pergi ke kedai serbaneka sebelum kerja."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "シャワー‿の ",
+      "{後|あと}で",
+      " テレビ‿を {見|み}ます。"
+     ],
+     "meaning": {
+      "en": "I watch TV after a shower.",
+      "ja": "シャワー → テレビ",
+      "ms": "Saya menonton TV selepas mandi."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "before"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{朝|あさ}ごはん‿の ",
+      "{前|まえ}‿に",
+      " {音楽|おんがく}‿を {聞|き}きます。"
+     ],
+     "meaning": {
+      "en": "I listen to music before breakfast.",
+      "ja": "{音楽|おんがく} → {朝|あさ}ごはん",
+      "ms": "Saya mendengar muzik sebelum sarapan."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{映画|えいが}‿の ",
+      "{前|まえ}‿に",
+      " トイレ‿へ {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I go to the toilet before the film.",
+      "ja": "トイレ → {映画|えいが}",
+      "ms": "Saya pergi ke tandas sebelum filem."
+     },
+     "wrong": [
+      [
+       "{後|あと}で",
+       "after"
+      ],
+      [
+       "まで",
+       "made"
+      ]
+     ]
     }
    ]
   }

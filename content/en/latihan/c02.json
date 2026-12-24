@@ -20,7 +20,10 @@
     "be_are": {"en": "There is no other verb here, so ask with «Are you …?»", "ja": "ほかに動詞がないので、Are you …? で聞きます。", "ms": "Tiada kata kerja lain di sini, jadi tanya dengan «Are you …?»"},
     "is_you": {"en": "«you» goes with «are», not «is».", "ja": "you には is ではなく are を使います。", "ms": "«you» dengan «are», bukan «is»."},
     "is_she": {"en": "«she» and «he» go with «is».", "ja": "she と he には is を使います。", "ms": "«she» dan «he» dengan «is»."},
-    "is_thing": {"en": "«your office» is one thing, so ask with «Is».", "ja": "your office は一つのものなので、Is で聞きます。", "ms": "«your office» ialah satu benda, jadi tanya dengan «Is»."}
+    "is_thing": {"en": "«your office» is one thing, so ask with «Is».", "ja": "your office は一つのものなので、Is で聞きます。", "ms": "«your office» ialah satu benda, jadi tanya dengan «Is»."},
+    "be_not": {"en": "With a job, a place or a word like «busy», say «am not», «is not» or «are not».", "ja": "仕事・場所・busy のようなことばには am not・is not・are not を使います。", "ms": "Dengan kerja, tempat atau kata seperti «busy», guna «am not», «is not» atau «are not»."},
+    "do_not": {"en": "With like, live, work and speak, say «don't».", "ja": "like・live・work・speak には don't を使います。", "ms": "Dengan like, live, work dan speak, guna «don't»."},
+    "not_alone": {"en": "«not» needs am, is, are or do in front of it.", "ja": "not の前には am・is・are・do が必要です。", "ms": "«not» memerlukan am, is, are atau do di depannya."}
   },
   "steps": [
     {
@@ -101,6 +104,32 @@
         {"gap": ["", "Is", " she your wife?"], "meaning": {"en": "Ask about the woman with your friend", "ja": "彼女は奥さんですか。", "ms": "Adakah dia isteri anda?"}, "wrong": [["Are", "is_she"], ["Do", "is_she"]]},
         {"gap": ["", "Is", " he a teacher?"], "meaning": {"en": "Ask about his job: teacher?", "ja": "彼は教師ですか。", "ms": "Adakah dia seorang guru?"}, "wrong": [["Are", "is_she"], ["Do", "is_she"]]},
         {"gap": ["", "Is", " your office near here?"], "meaning": {"en": "Ask about your friend's office", "ja": "会社はこの近くですか。", "ms": "Adakah pejabat anda berdekatan?"}, "wrong": [["Are", "is_thing"], ["Do", "is_thing"]]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "I am not a teacher. I don't work here.",
+      "about": {"en": "Say no: am not, or don't?", "ja": "「〜ではない・〜しない」を言う", "ms": "Ayat nafi: am not atau don't?"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "I am not … · he / she is not … · you / we are not … · I / you / we don't + like, live, work, speak",
+      "example": 0,
+      "notes": [{"en": "Japanese ではありません and Malay bukan go with am, is, are. 〜ません and tidak before like, live or work are «don't».", "ja": "「〜ではありません」は am・is・are と not、「〜ません」は don't です。", "ms": "«bukan» sepadan dengan am, is, are dan not. «tidak» sebelum like, live atau work ialah «don't»."}, {"en": "Malay tidak also goes with busy and tired, but English still says «am not busy».", "ja": "busy や tired は「〜ません」ではなく am not busy と言います。", "ms": "«tidak sibuk» bukan «don't busy»: sebut «am not busy»."}, {"en": "When you speak, make it short: I'm not, she isn't, we aren't.", "ja": "話すときは短くします：I'm not、she isn't、we aren't。", "ms": "Semasa bercakap, pendekkan: I'm not, she isn't, we aren't."}],
+      "decoys": ["no", "and"],
+      "items": [
+        {"gap": ["I ", "am not", " a teacher."], "meaning": {"en": "Is this your job? No.", "ja": "わたしは先生ではありません。", "ms": "Saya bukan guru."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["I ", "don't", " like coffee."], "meaning": {"en": "Coffee? No.", "ja": "わたしはコーヒーが好きではありません。", "ms": "Saya tidak suka kopi."}, "wrong": [["am not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["She ", "is not", " from Japan."], "meaning": {"en": "Her country is another one.", "ja": "彼女は日本の出身ではありません。", "ms": "Dia bukan dari Jepun."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["We ", "are not", " students."], "meaning": {"en": "You two have jobs.", "ja": "わたしたちは学生ではありません。", "ms": "Kami bukan pelajar."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["We ", "don't", " work at a bank."], "meaning": {"en": "A bank? No, a school.", "ja": "わたしたちは銀行で働いていません。", "ms": "Kami tidak bekerja di bank."}, "wrong": [["are not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["You ", "are not", " busy today."], "meaning": {"en": "Your friend has a free day.", "ja": "あなたは今日、忙しくありません。", "ms": "Awak tidak sibuk hari ini."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["I ", "don't", " live near here."], "meaning": {"en": "Your home is far.", "ja": "わたしはこの近くに住んでいません。", "ms": "Saya tidak tinggal di sekitar sini."}, "wrong": [["am not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["He ", "is not", " my colleague."], "meaning": {"en": "He is a friend, not from your office.", "ja": "彼はわたしの同僚ではありません。", "ms": "Dia bukan rakan sekerja saya."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["We ", "don't", " like cooking."], "meaning": {"en": "Cooking? No, you two eat out.", "ja": "わたしたちは料理が好きではありません。", "ms": "Kami tidak suka memasak."}, "wrong": [["are not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["I ", "am not", " tired."], "meaning": {"en": "You feel fine.", "ja": "わたしは疲れていません。", "ms": "Saya tidak penat."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["I ", "don't", " speak Japanese."], "meaning": {"en": "Only English and Malay.", "ja": "わたしは日本語を話しません。", "ms": "Saya tidak bercakap bahasa Jepun."}, "wrong": [["am not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["My office ", "is not", " near here."], "meaning": {"en": "Your workplace is far.", "ja": "わたしの会社はこの近くではありません。", "ms": "Pejabat saya bukan di sekitar sini."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]},
+        {"gap": ["You ", "don't", " work here."], "meaning": {"en": "He is a guest at your office.", "ja": "あなたはここで働いていません。", "ms": "Awak tidak bekerja di sini."}, "wrong": [["are not", "do_not"], ["not", "not_alone"]]},
+        {"gap": ["We ", "are not", " from here."], "meaning": {"en": "You two are new in this town.", "ja": "わたしたちはここの出身ではありません。", "ms": "Kami bukan dari sini."}, "wrong": [["don't", "be_not"], ["not", "not_alone"]]}
       ]
     }
   ]

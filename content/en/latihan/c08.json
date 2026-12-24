@@ -19,7 +19,10 @@
     "these_many": {"en": "Two or more things here: «these».", "ja": "近くにある二つ以上の物は these です。", "ms": "Dua benda atau lebih yang dekat: «these»."},
     "this_one": {"en": "One thing here: «this».", "ja": "近くにある一つの物は this です。", "ms": "Satu benda yang dekat: «this»."},
     "those_many": {"en": "Two or more things over there: «those».", "ja": "遠くにある二つ以上の物は those です。", "ms": "Dua benda atau lebih yang jauh: «those»."},
-    "that_one": {"en": "One thing over there: «that».", "ja": "遠くにある一つの物は that です。", "ms": "Satu benda yang jauh: «that»."}
+    "that_one": {"en": "One thing over there: «that».", "ja": "遠くにある一つの物は that です。", "ms": "Satu benda yang jauh: «that»."},
+    "one_only": {"en": "One thing only: «one».", "ja": "一つだけなら one です。", "ms": "Satu benda sahaja: «one»."},
+    "ones_many": {"en": "Two or more things, or shoes and socks: «ones».", "ja": "二つ以上の物や、靴・靴下には ones を使います。", "ms": "Dua benda atau lebih, atau kasut dan stoking: «ones»."},
+    "no_it": {"en": "After the, a, which or a describing word, say «one» or «ones», not «it».", "ja": "the・a・which や様子を表すことばの後は it ではなく one・ones です。", "ms": "Selepas the, a, which atau kata sifat, guna «one» atau «ones», bukan «it»."}
   },
   "steps": [
     {
@@ -120,6 +123,32 @@
         {"gap": ["How much are ", "those", " bananas?"], "meaning": {"en": "Over there: bananas. Ask the price.", "ja": "あのバナナはいくらですか。", "ms": "Berapa harga pisang-pisang itu?"}, "wrong": [["that", "those_many"], ["this", "those_many"]]},
         {"gap": ["I like ", "those", " shoes."], "meaning": {"en": "Over there: shoes. Very nice!", "ja": "あの靴が好きです。", "ms": "Saya suka kasut itu."}, "wrong": [["that", "those_many"], ["this", "those_many"]]},
         {"gap": ["", "Those", " boxes are heavy."], "meaning": {"en": "Over there: 6 boxes. Not light.", "ja": "あの箱は重いです。", "ms": "Kotak-kotak itu berat."}, "wrong": [["That", "those_many"], ["This", "those_many"]]}
+      ]
+    },
+    {
+      "id": "e",
+      "text": "the red one, the black ones",
+      "about": {"en": "Pick one without saying its name again", "ja": "名前をくり返さずに選ぶ", "ms": "Pilih tanpa menyebut namanya semula"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "1 shirt → the red one · 2 shoes → the black ones · Which one? · another one",
+      "example": 0,
+      "notes": [{"en": "It is Japanese 赤いの and Malay yang merah. English changes with the number: one, ones.", "ja": "「赤いの」の「の」にあたります。英語は一つなら one、二つ以上なら ones です。", "ms": "Sama seperti «yang merah». Bahasa Inggeris berubah mengikut jumlah: one, ones."}],
+      "decoys": ["much", "of"],
+      "items": [
+        {"gap": ["I'd like the red ", "one", ", please."], "meaning": {"en": "1 shirt, red", "ja": "赤いのをください。（シャツ1枚）", "ms": "Saya mahu yang merah. (sehelai baju)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["I'd like the black ", "ones", ", please."], "meaning": {"en": "Shoes, black", "ja": "黒いのをください。（靴）", "ms": "Saya mahu yang hitam. (kasut)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["Do you have a bigger ", "one", "?"], "meaning": {"en": "1 hat. This one is small.", "ja": "もっと大きいのはありますか。（帽子）", "ms": "Ada yang lebih besar? (topi)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["Do you have bigger ", "ones", "?"], "meaning": {"en": "Socks. They are small.", "ja": "もっと大きいのはありますか。（靴下）", "ms": "Ada yang lebih besar? (stoking)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["Can I try on this ", "one", ", please?"], "meaning": {"en": "1 jacket, here", "ja": "これを試着してもいいですか。（上着）", "ms": "Boleh saya cuba yang ini? (jaket)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["The yellow ", "ones", " are cheaper."], "meaning": {"en": "6 bananas, yellow", "ja": "黄色いののほうが安いです。（バナナ）", "ms": "Yang kuning lebih murah. (pisang)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["Which ", "one", " do you like?"], "meaning": {"en": "2 umbrellas. Your friend buys 1.", "ja": "どちらが好きですか。（傘1本）", "ms": "Yang mana satu awak suka? (payung)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["Which ", "ones", " are sweet?"], "meaning": {"en": "A lot of apples. You want 4.", "ja": "どれが甘いですか。（りんご4個）", "ms": "Yang mana manis? (epal)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["I need a big ", "one", "."], "meaning": {"en": "1 box, big", "ja": "大きいのがいります。（箱1個）", "ms": "Saya perlukan yang besar. (kotak)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["The long ", "ones", " are too expensive."], "meaning": {"en": "Trousers, long", "ja": "長いのは高すぎます。（ズボン）", "ms": "Yang panjang terlalu mahal. (seluar)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["Can I see another ", "one", ", please?"], "meaning": {"en": "1 bag, not this bag", "ja": "ほかのを見せてもらえますか。（かばん）", "ms": "Boleh saya lihat yang lain? (beg)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["The new ", "ones", " are over there."], "meaning": {"en": "Shoes, new", "ja": "新しいのはあそこにあります。（靴）", "ms": "Yang baharu ada di sana. (kasut)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]},
+        {"gap": ["I don't like the green ", "one", "."], "meaning": {"en": "1 hat, green", "ja": "緑のは好きではありません。（帽子）", "ms": "Saya tidak suka yang hijau. (topi)"}, "wrong": [["ones", "one_only"], ["it", "no_it"]]},
+        {"gap": ["I'd like two small ", "ones", ", please."], "meaning": {"en": "2 cakes, small", "ja": "小さいのを二つください。（ケーキ）", "ms": "Saya mahu dua yang kecil. (kek)"}, "wrong": [["one", "ones_many"], ["it", "no_it"]]}
       ]
     }
   ]
