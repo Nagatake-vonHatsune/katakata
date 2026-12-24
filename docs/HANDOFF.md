@@ -1,6 +1,6 @@
 # Kata-Kata hand-off
 
-Last updated 24 Dec 2026 (the English course goes on to chapter 18, elementary level, see The English course below; 23 Dec: a second reading for every chapter, see Bacaan below; the English course, chapters 1 to 9 and their drills, open to students at `#/en`, see The English course below; Kata Majmuk on the concept ladders, see Lanjutan below; 22 Dec: the same day: Kata Majmuk, Japanese support text, the action line and nudge, lesson booklets, Ujian and Tahap 3 on the ladders, each with its own section).
+Last updated 24 Dec 2026 (a trial chapter 19 in Malay and English, see Chapter 19 below; the English course goes on to chapter 18, elementary level, see The English course below; 23 Dec: a second reading for every chapter, see Bacaan below; the English course, chapters 1 to 9 and their drills, open to students at `#/en`, see The English course below; Kata Majmuk on the concept ladders, see Lanjutan below; 22 Dec: the same day: Kata Majmuk, Japanese support text, the action line and nudge, lesson booklets, Ujian and Tahap 3 on the ladders, each with its own section).
 Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-1.0.md).
 
 ## State
@@ -371,6 +371,26 @@ Earlier: [clean-up after Stage 1](CLEANUP-2026-11-12.md), [road to 1.0](RELEASE-
 - Checks: `npm run check && node tests/e2e/half-update.cjs && node tests/e2e/smoke.cjs && node tests/e2e/fun.cjs && node tests/e2e/nombor.cjs && node tests/e2e/kala.cjs && node tests/e2e/kala-en.cjs && node tests/e2e/stretch.cjs && node tests/e2e/teacher.cjs && node tests/e2e/cards.cjs && node tests/e2e/guru.cjs && node tests/e2e/guru-print.cjs && node tests/e2e/banding.cjs && node tests/e2e/sambung.cjs && node tests/e2e/konsep.cjs && node tests/e2e/sifat.cjs && node tests/e2e/bacaan.cjs && node tests/e2e/lanjut.cjs && node tests/e2e/majmuk.cjs && node tests/e2e/silap.cjs && node tests/e2e/lesson.cjs && node tests/e2e/semak.cjs && node tests/e2e/ujian.cjs && node tests/e2e/nudge.cjs && node tests/e2e/english.cjs && node tests/e2e/japanese.cjs && node tests/e2e/flag.cjs` (against `vite preview --port 4173`).
   On GitHub: the `check` workflow runs `npm run check`; the `e2e` workflow (`.github/workflows/e2e.yml`, 11 Dec 2026) runs these scripts against `vite preview --port 4173` with Playwright 1.63.0 and Chromium, on every pull request and push to main, and uploads their screenshots if one fails. It maps the system font to Inter (`.github/fonts/56-prefer-inter.conf`, a stand-in for the phone's SF Pro); with Ubuntu's default DejaVu Sans the 844×390 fit checks fail. A Claude Duet session cannot run them itself (no browser download there), so it reads the `e2e` result on the pull request instead.
 - **Accessibility (24 Dec 2026, RELEASE-1.0 item 11).** The `a11y` workflow runs `tests/e2e/a11y.mjs` (about 8 minutes) on every pull request and push to main: axe-core's WCAG 2.1 and 2.2 A and AA rules and its best-practice rules, on the three courses, the four palettes in light and dark, the three interface languages, each kind of question before and after an answer, sheets, charts, onboarding, teacher mode and the Teacher Desk. Any rule broken, any screen it cannot reach and any page script error fails it; the log names the screen, the element and the colour pair. One part only: `node tests/e2e/a11y.mjs teacher-light`. **A new screen gets a line in its lists** (`ALL`, `CORE`, `course()`, `TEACHER`). House rules it keeps: `#app` is the page's one `main`; every screen has one `h1`, then `h2` (class `h3` for the smaller look), then `h3`; a floating button outside `#app` sits in its own `aside` or `nav`; `progressBar` needs a label; `sheet` names itself from its title and makes the page behind it inert; dimmed text uses `--muted`, not `opacity`; text on `--accent` or `--danger` is `--surface`.
+
+## Chapter 19: the first chapter past the elementary level, a trial (24 Dec 2026, a pull request)
+
+Sam, 24 Dec 2026: «Ok go ahead», to a trial chapter 19 in Malay and English with about 180 words for the shared sheet, to judge the size and feel before the other
+chapters of the zero-to-N2 plan are written. The subject is looking for a home to rent, in both languages. Later chapters, ladder links and rule changes are not part of it.
+
+- **English** (`content/en/{kelas,bacaan,latihan,guru}/c19*.json`): 120 cards (chapters 10 to 18 have about 60; `course-pack.schema.json` now allows 130), 7 patterns,
+  a dialogue, two readings, five drill steps, a teacher page. New grammar: have been + -ing, if + past … would, which / where / that clauses, have something done.
+  `content/rules/en.json` has no gate for these yet: a gate is a rule change, which is Sam's. The level is unverified (`unverified_egp`), Japanese and Malay are drafts.
+- **Malay** (`content/ms/kelas/c19.json`, `content/bacaan/c19{,b}.json`, `content/ms/latihan/c19.json`, `content/ms/guru/c19.json`): 60 cards, 10 frames with five
+  sentences each, a dialogue, two readings, four drill steps (menyewa / menyewakan; rumah yang saya lihat; semakin, bukan sahaja … malah; asalkan, memandangkan,
+  manakala, sebaik sahaja), a teacher page. Japanese is a draft (`ja_review: pending`).
+- **A Malay chapter from 19 on is content only.** Chapters 1 to 18 keep their trainers in code and the Guru files of `content/guru/ms`. From 19 on a chapter has a drill pack
+  and a teacher page in the formats of the other courses; `lesson.ts`, `modes.ts`, `main.ts`, `booklet.ts`, `guru.ts` (the list) and `ujian.ts` take them where they exist.
+  `tools/ms-course-check.mjs` (in `content:check`) holds every Malay string to its chapter with the stage checker, every check blocking.
+- **Extension rows count from chapter 19** (`STAGE3_FROM` in `tools/affix-guard.mjs`): `format.extension_rows` says a «ChN (extension)» row is «not core until Stage 3».
+- **Words:** `tools/ledger/en_batch.py plan 19`, then `tools/ledger/ms_batch.py plan 19 --en <that plan>`: a Malay word shares the meaning of its English card
+  (`content/source/ms/c19-senses.json`, `en:agent`). A reused row keeps its own place: «Ch19; Jambatan · Home and condo».
+- Not done: a ⚡ stage for chapter 19 (its place says «⚡ soon»), a reading picture, a native reader's review, a phone.
+- Tests: `tests/e2e/chapter19.cjs`, `tests/unit/ms-course.test.ts`, and the chapter counts in the older tests.
 
 ## Updates: never half there (24 Dec 2026, a pull request)
 
