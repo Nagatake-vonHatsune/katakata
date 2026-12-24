@@ -1,0 +1,1151 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c16",
+  "chapter": 16,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{何|なに}‿が あった‿んですか",
+    "ja": "出来事を話す",
+    "ms": "Apa yang telah berlaku?"
+  },
+  "can": {
+    "en": "Tell what happened step by step, say what you were doing at the time, say what was done to you, and show surprise or regret.",
+    "ja": "何があったか順番に話し、そのとき何をしていたか、何をされたかを言い、おどろきや残念な気持ちを伝えることができます。",
+    "ms": "Menceritakan kejadian mengikut urutan, apa yang sedang dibuat ketika itu, apa yang dilakukan kepada anda, serta menyatakan rasa terkejut atau kesal."
+  },
+  "cards": [
+    {
+      "id": "ja-c16-001",
+      "text": "とき",
+      "pos": "noun",
+      "meaning": {
+        "en": "when, time",
+        "ja": "「いつ」を言うことば。その時間",
+        "ms": "semasa, ketika"
+      },
+      "note": {
+        "en": "{寝|ね}て いる とき, {子|こ}どもの とき, {暑|あつ}い とき. {駅|えき}へ {行|い}く とき is on the way; {駅|えき}に {着|つ}いた とき is after arriving.",
+        "ja": "「行くとき」は行く前か途中、「着いたとき」は着いた後です。",
+        "ms": "{駅|えき}へ {行|い}く とき: dalam perjalanan. {駅|えき}に {着|つ}いた とき: selepas sampai."
+      }
+    },
+    {
+      "id": "ja-c16-002",
+      "text": "{事故|じこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "accident",
+        "ja": "車などがぶつかる、悪い出来事",
+        "ms": "kemalangan"
+      }
+    },
+    {
+      "id": "ja-c16-003",
+      "text": "{地震|じしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "earthquake",
+        "ja": "地面が動くこと",
+        "ms": "gempa bumi"
+      }
+    },
+    {
+      "id": "ja-c16-004",
+      "text": "{火事|かじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fire (a building on fire)",
+        "ja": "家や建物が燃えること",
+        "ms": "kebakaran"
+      }
+    },
+    {
+      "id": "ja-c16-005",
+      "text": "{泥棒|どろぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thief, burglar",
+        "ja": "人の物を取って、逃げる人",
+        "ms": "pencuri"
+      }
+    },
+    {
+      "id": "ja-c16-006",
+      "text": "{原因|げんいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cause",
+        "ja": "どうしてそうなったか、ということ",
+        "ms": "punca"
+      }
+    },
+    {
+      "id": "ja-c16-007",
+      "text": "{途中|とちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "on the way, halfway",
+        "ja": "着く前、終わる前",
+        "ms": "dalam perjalanan, separuh jalan"
+      },
+      "note": {
+        "en": "{会社|かいしゃ}へ {行|い}く {途中|とちゅう}で: on the way to work.",
+        "ja": "「会社へ行く途中で」と使います。",
+        "ms": "{会社|かいしゃ}へ {行|い}く {途中|とちゅう}で: dalam perjalanan ke pejabat."
+      }
+    },
+    {
+      "id": "ja-c16-008",
+      "text": "{運転手|うんてんしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "driver",
+        "ja": "バスやタクシーを運転する人",
+        "ms": "pemandu"
+      }
+    },
+    {
+      "id": "ja-c16-009",
+      "text": "{救急車|きゅうきゅうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ambulance",
+        "ja": "病気やけがの人を、急いで病院へ運ぶ車",
+        "ms": "ambulans"
+      },
+      "note": {
+        "en": "In Japan call 119. For the police, 110.",
+        "ja": "日本では119番です。警察は110番です。",
+        "ms": "Di Jepun, dail 119. Untuk polis, 110."
+      }
+    },
+    {
+      "id": "ja-c16-010",
+      "text": "{次|つぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next",
+        "ja": "すぐ後に来るもの",
+        "ms": "seterusnya, berikutnya"
+      }
+    },
+    {
+      "id": "ja-c16-011",
+      "text": "コップ",
+      "pos": "noun",
+      "meaning": {
+        "en": "glass, cup (for water)",
+        "ja": "水などを飲む入れ物",
+        "ms": "gelas, cawan"
+      }
+    },
+    {
+      "id": "ja-c16-012",
+      "text": "{指|ゆび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "finger",
+        "ja": "手の先の、五本に分かれた所",
+        "ms": "jari"
+      }
+    },
+    {
+      "id": "ja-c16-013",
+      "text": "びっくりします",
+      "pos": "verb",
+      "meaning": {
+        "en": "be surprised",
+        "ja": "急なことに、心が動くこと",
+        "ms": "terkejut"
+      }
+    },
+    {
+      "id": "ja-c16-014",
+      "text": "{走|はし}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "run",
+        "ja": "足で速く進むこと",
+        "ms": "berlari"
+      }
+    },
+    {
+      "id": "ja-c16-015",
+      "text": "{倒|たお}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall over, collapse",
+        "ja": "立っていた物や人が、横になること",
+        "ms": "tumbang, rebah"
+      }
+    },
+    {
+      "id": "ja-c16-016",
+      "text": "{割|わ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "break (glass, a plate)",
+        "ja": "皿やガラスが、いくつかになること",
+        "ms": "pecah"
+      },
+      "note": {
+        "en": "It breaks by itself, with が: コップが {割|わ}れました.",
+        "ja": "「コップが割れました」と言います。",
+        "ms": "Pecah sendiri, dengan が: コップが {割|わ}れました."
+      }
+    },
+    {
+      "id": "ja-c16-017",
+      "text": "{盗|ぬす}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "steal",
+        "ja": "人の物を、だまって取ること",
+        "ms": "mencuri"
+      }
+    },
+    {
+      "id": "ja-c16-018",
+      "text": "{踏|ふ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "step on",
+        "ja": "足で、物の上にのること",
+        "ms": "pijak"
+      }
+    },
+    {
+      "id": "ja-c16-019",
+      "text": "{怒|おこ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "get angry",
+        "ja": "いやなことがあって、強い気持ちになること",
+        "ms": "marah"
+      }
+    },
+    {
+      "id": "ja-c16-020",
+      "text": "しかります",
+      "pos": "verb",
+      "meaning": {
+        "en": "tell off, scold",
+        "ja": "悪いことをした人に、強く言うこと",
+        "ms": "memarahi, menegur"
+      }
+    },
+    {
+      "id": "ja-c16-021",
+      "text": "ほめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "praise",
+        "ja": "いいことをした人に、「すごいですね」と言うこと",
+        "ms": "memuji"
+      }
+    },
+    {
+      "id": "ja-c16-022",
+      "text": "{泣|な}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "cry",
+        "ja": "悲しくて、目から水が出ること",
+        "ms": "menangis"
+      },
+      "near": [
+        "{笑|わら}います"
+      ]
+    },
+    {
+      "id": "ja-c16-023",
+      "text": "{笑|わら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "laugh, smile",
+        "ja": "うれしくて、明るい顔になること",
+        "ms": "ketawa, senyum"
+      },
+      "near": [
+        "{泣|な}きます"
+      ]
+    },
+    {
+      "id": "ja-c16-024",
+      "text": "{起|お}こします",
+      "pos": "verb",
+      "meaning": {
+        "en": "wake (someone) up",
+        "ja": "寝ている人を、起きるようにすること",
+        "ms": "kejutkan (dari tidur)"
+      },
+      "note": {
+        "en": "You wake someone, with を. Waking up yourself is {起|お}きます.",
+        "ja": "人を「起こします」、自分は「起きます」です。",
+        "ms": "Kejutkan orang: を {起|お}こします. Bangun sendiri: {起|お}きます."
+      }
+    },
+    {
+      "id": "ja-c16-025",
+      "text": "{逃|に}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "run away",
+        "ja": "危ない所から、急いで離れること",
+        "ms": "melarikan diri"
+      }
+    },
+    {
+      "id": "ja-c16-026",
+      "text": "{間違|まちが}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get wrong, mix up",
+        "ja": "正しくない答えや物を選ぶこと",
+        "ms": "tersilap"
+      }
+    },
+    {
+      "id": "ja-c16-027",
+      "text": "{気|き}が つきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "notice, realise",
+        "ja": "それまでわからなかったことが、わかること",
+        "ms": "perasan, sedar"
+      }
+    },
+    {
+      "id": "ja-c16-028",
+      "text": "{謝|あやま}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "apologise",
+        "ja": "「すみません」と言うこと",
+        "ms": "minta maaf"
+      }
+    },
+    {
+      "id": "ja-c16-029",
+      "text": "{思|おも}い{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "remember, recall",
+        "ja": "忘れていたことが、また頭に出てくること",
+        "ms": "teringat"
+      },
+      "note": {
+        "en": "It comes back to you now. What you have kept in mind is {覚|おぼ}えて います.",
+        "ja": "忘れていたことは「思い出します」、ずっと頭にあることは「覚えています」です。",
+        "ms": "Baru teringat: {思|おも}い{出|だ}します. Masih ingat: {覚|おぼ}えて います."
+      }
+    },
+    {
+      "id": "ja-c16-030",
+      "text": "{動|うご}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "move",
+        "ja": "止まっていないこと",
+        "ms": "bergerak"
+      }
+    },
+    {
+      "id": "ja-c16-031",
+      "text": "ぬれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get wet",
+        "ja": "雨などで、水が付くこと",
+        "ms": "basah"
+      }
+    },
+    {
+      "id": "ja-c16-032",
+      "text": "{困|こま}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be in trouble, be stuck",
+        "ja": "どうしたらいいか、わからないこと",
+        "ms": "menghadapi masalah, susah hati"
+      }
+    },
+    {
+      "id": "ja-c16-033",
+      "text": "{助|たす}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "help, rescue",
+        "ja": "困った人や危ない人の力になること",
+        "ms": "menolong, menyelamatkan"
+      },
+      "note": {
+        "en": "{手伝|てつだ}います is to help with a task; {助|たす}けます is to help someone in trouble.",
+        "ja": "仕事は「手伝います」、困った人は「助けます」です。",
+        "ms": "{手伝|てつだ}います: membantu kerja. {助|たす}けます: menolong orang dalam kesusahan."
+      }
+    },
+    {
+      "id": "ja-c16-034",
+      "text": "{寝坊|ねぼう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "oversleep",
+        "ja": "起きる時間に起きないで、寝ていること",
+        "ms": "terlewat bangun"
+      }
+    },
+    {
+      "id": "ja-c16-035",
+      "text": "{乗|の}り{換|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "change (trains)",
+        "ja": "降りて、ほかの電車やバスに乗ること",
+        "ms": "tukar (kereta api)"
+      },
+      "note": {
+        "en": "It takes に: バスに {乗|の}り{換|か}えます.",
+        "ja": "「〜に乗り換えます」と使います。",
+        "ms": "Menggunakan に."
+      }
+    },
+    {
+      "id": "ja-c16-036",
+      "text": "ちょうど",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just, exactly",
+        "ja": "早くも遅くもない、その時",
+        "ms": "tepat, betul-betul ketika"
+      }
+    },
+    {
+      "id": "ja-c16-037",
+      "text": "やっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at last, finally",
+        "ja": "長い時間がかかって、できたようす",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "ja-c16-038",
+      "text": "うっかり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "carelessly, without thinking",
+        "ja": "気を付けていなくて、してしまうようす",
+        "ms": "tidak sengaja, terleka"
+      }
+    },
+    {
+      "id": "ja-c16-039",
+      "text": "それで",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "and so, that's why",
+        "ja": "前の話が理由だと言うときのことば",
+        "ms": "oleh sebab itu, maka"
+      },
+      "note": {
+        "en": "Also what a listener says to hear more: それで？",
+        "ja": "「それで？」と、続きを聞くときにも使います。",
+        "ms": "Juga disebut oleh pendengar untuk terus mendengar: それで？"
+      }
+    },
+    {
+      "id": "ja-c16-040",
+      "text": "のに",
+      "pos": "particle",
+      "meaning": {
+        "en": "although, even though",
+        "ja": "思ったこととちがって、残念な気持ち",
+        "ms": "walaupun, sedangkan"
+      },
+      "note": {
+        "en": "It carries surprise or regret. After a noun or a な word, なのに.",
+        "ja": "残念な気持ちが入ります。名詞と「な」のことばは「なのに」です。",
+        "ms": "Membawa rasa terkejut atau kesal. Selepas kata nama atau kata な: なのに."
+      }
+    },
+    {
+      "id": "ja-c16-041",
+      "text": "{無事|ぶじ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "safe, unharmed",
+        "ja": "けがや事故がないようす",
+        "ms": "selamat"
+      }
+    },
+    {
+      "id": "ja-c16-042",
+      "text": "{恥|は}ずかしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "embarrassed; embarrassing",
+        "ja": "顔が赤くなるような気持ち",
+        "ms": "malu"
+      }
+    },
+    {
+      "id": "ja-c16-043",
+      "text": "{怖|こわ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "scary, frightened",
+        "ja": "危ない、逃げたいと思う気持ち",
+        "ms": "menakutkan, takut"
+      }
+    },
+    {
+      "id": "ja-c16-044",
+      "text": "{昨夜|ゆうべ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last night",
+        "ja": "昨日の夜",
+        "ms": "malam tadi"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c16-f01",
+      "pattern": "___とき、___。",
+      "sentences": [
+        {
+          "text": "{駅|えき}‿に {着|つ}いた とき、{電車|でんしゃ}‿は もう {出|で}て いました。",
+          "meaning": {
+            "en": "When I got to the station, the train had already left.",
+            "ja": "間に合わなかった朝の話です",
+            "ms": "Semasa saya sampai di stesen, kereta api sudah bertolak."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の とき、{犬|いぬ}‿が {怖|こわ}かった‿です。",
+          "meaning": {
+            "en": "I was afraid of dogs when I was a child.",
+            "ja": "昔のことを話します",
+            "ms": "Semasa kecil, saya takut anjing."
+          }
+        },
+        {
+          "text": "{道|みち}‿が わからない とき、{駅員|えきいん}‿に {聞|き}きます。",
+          "meaning": {
+            "en": "When I don't know the way, I ask the station staff.",
+            "ja": "困ったときにすることです",
+            "ms": "Apabila tidak tahu jalan, saya bertanya kepada kakitangan stesen."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿を {出|で}る とき、{鍵|かぎ}‿を {忘|わす}れました。",
+          "meaning": {
+            "en": "I forgot my key when I was leaving the room.",
+            "ja": "急いでいた朝のことです",
+            "ms": "Semasa keluar dari bilik, saya terlupa kunci."
+          }
+        },
+        {
+          "text": "ひま‿な とき、{本|ほん}‿を {読|よ}みます。",
+          "meaning": {
+            "en": "I read books when I'm free.",
+            "ja": "時間があるときの過ごし方です",
+            "ms": "Saya membaca buku apabila lapang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f02",
+      "pattern": "___て いました。",
+      "sentences": [
+        {
+          "text": "{昨夜|ゆうべ} {8時|はちじ}ごろ、{晩|ばん}ごはん‿を {食|た}べて いました。",
+          "meaning": {
+            "en": "I was having dinner around eight last night.",
+            "ja": "警察の人に、何をしていたか聞かれました",
+            "ms": "Malam tadi sekitar pukul lapan, saya sedang makan malam."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿が {来|き}た とき、お{風呂|ふろ}‿に {入|はい}って いました。",
+          "meaning": {
+            "en": "I was in the bath when the phone rang.",
+            "ja": "電話に出なかった理由です",
+            "ms": "Semasa telefon berbunyi, saya sedang mandi."
+          }
+        },
+        {
+          "text": "{地震|じしん}‿の とき、{何|なに}‿を して いました‿か。",
+          "meaning": {
+            "en": "What were you doing when the earthquake hit?",
+            "ja": "地面が動いた日のことを、友だちに聞きます",
+            "ms": "Apa yang awak buat semasa gempa bumi?"
+          }
+        },
+        {
+          "text": "{雨|あめ}‿の {中|なか}、みんな バス‿を {待|ま}って いました。",
+          "meaning": {
+            "en": "Everyone was waiting for the bus in the rain.",
+            "ja": "ぬれている人たちの話です",
+            "ms": "Semua orang sedang menunggu bas dalam hujan."
+          }
+        },
+        {
+          "text": "{前|まえ}‿は {銀行|ぎんこう}‿で {働|はたら}いて いました。",
+          "meaning": {
+            "en": "I used to work at a bank.",
+            "ja": "今とちがう仕事の話をします",
+            "ms": "Dahulu saya bekerja di bank."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f03",
+      "pattern": "___られました。",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿で {足|あし}‿を {踏|ふ}まれました。",
+          "meaning": {
+            "en": "Someone stepped on my foot on the train.",
+            "ja": "混んでいて、痛かったです",
+            "ms": "Kaki saya dipijak orang di dalam kereta api."
+          }
+        },
+        {
+          "text": "{財布|さいふ}‿を {盗|ぬす}まれました。",
+          "meaning": {
+            "en": "My wallet was stolen.",
+            "ja": "警察へ行かなければなりません",
+            "ms": "Dompet saya dicuri."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿に ほめられました。",
+          "meaning": {
+            "en": "I was praised by the manager.",
+            "ja": "いいレポートを書きました",
+            "ms": "Saya dipuji oleh ketua jabatan."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の とき、よく {母|はは}‿に しかられました。",
+          "meaning": {
+            "en": "My mother often told me off when I was a child.",
+            "ja": "遊びすぎて、怒らせました",
+            "ms": "Semasa kecil, saya selalu dimarahi oleh emak."
+          }
+        },
+        {
+          "text": "{急|きゅう}に {名前|なまえ}‿を {呼|よ}ばれて、びっくりしました。",
+          "meaning": {
+            "en": "I was surprised when my name was suddenly called.",
+            "ja": "病院で待っているとき、寝ていました",
+            "ms": "Saya terkejut apabila nama saya tiba-tiba dipanggil."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f04",
+      "pattern": "___のに、___。",
+      "sentences": [
+        {
+          "text": "{急|いそ}いだ‿のに、{間|ま}に{合|あ}いませんでした。",
+          "meaning": {
+            "en": "I hurried, but I still didn't make it.",
+            "ja": "走りましたが、電車は出ました",
+            "ms": "Saya sudah bergegas, tetapi tetap tidak sempat."
+          }
+        },
+        {
+          "text": "{薬|くすり}‿を {飲|の}んだ‿のに、まだ {痛|いた}い‿です。",
+          "meaning": {
+            "en": "I took medicine, but it still hurts.",
+            "ja": "治ると思っていました",
+            "ms": "Saya sudah makan ubat, tetapi masih sakit."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿なのに、{会社|かいしゃ}‿へ {行|い}きました。",
+          "meaning": {
+            "en": "I went to work even though it was Sunday.",
+            "ja": "休みたかった日のことです",
+            "ms": "Saya pergi kerja sedangkan hari itu Ahad."
+          }
+        },
+        {
+          "text": "{約束|やくそく}した‿のに、{田中|たなか}さん‿は {来|き}ませんでした。",
+          "meaning": {
+            "en": "Tanaka-san didn't come even though we had arranged it.",
+            "ja": "1時間、一人で待ちました",
+            "ms": "Tanaka-san tidak datang sedangkan kami sudah berjanji."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は {高|たか}い‿のに、おいしくない‿です。",
+          "meaning": {
+            "en": "This restaurant is expensive, and yet the food isn't good.",
+            "ja": "もう行きたくない所です",
+            "ms": "Restoran ini mahal, tetapi tidak sedap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f05",
+      "pattern": "___ながら、___。",
+      "sentences": [
+        {
+          "text": "{音楽|おんがく}‿を {聞|き}きながら、{走|はし}ります。",
+          "meaning": {
+            "en": "I listen to music while I run.",
+            "ja": "二つのことをいっしょにします",
+            "ms": "Saya berlari sambil mendengar muzik."
+          }
+        },
+        {
+          "text": "スマホ‿を {見|み}ながら {歩|ある}かないで ください。",
+          "meaning": {
+            "en": "Please don't look at your phone while you walk.",
+            "ja": "駅のホームの注意です",
+            "ms": "Tolong jangan berjalan sambil melihat telefon."
+          }
+        },
+        {
+          "text": "{働|はたら}きながら、{大学|だいがく}‿で {勉強|べんきょう}して います。",
+          "meaning": {
+            "en": "I'm studying at university while working.",
+            "ja": "昼は会社、夜は学校の人です",
+            "ms": "Saya belajar di universiti sambil bekerja."
+          }
+        },
+        {
+          "text": "コーヒー‿を {飲|の}みながら、{話|はな}しましょう。",
+          "meaning": {
+            "en": "Let's talk over coffee.",
+            "ja": "同僚を休みにさそいます",
+            "ms": "Mari berbual sambil minum kopi."
+          }
+        },
+        {
+          "text": "{笑|わら}いながら、{話|はなし}‿を {聞|き}いて いました。",
+          "meaning": {
+            "en": "They were listening to the story and laughing.",
+            "ja": "楽しそうな友だちのようすです",
+            "ms": "Mereka mendengar cerita itu sambil ketawa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f06",
+      "pattern": "___たり、___たり しました。",
+      "sentences": [
+        {
+          "text": "{休|やす}み‿の {日|にち}‿は {本|ほん}‿を {読|よ}んだり、{散歩|さんぽ}したり します。",
+          "meaning": {
+            "en": "On my days off I do things like reading and going for walks.",
+            "ja": "週末にすることの例です",
+            "ms": "Pada hari cuti, saya membaca, bersiar-siar dan sebagainya."
+          }
+        },
+        {
+          "text": "{京都|きょうと}‿で {桜|さくら}‿を {見|み}たり、{着物|きもの}‿を {着|き}たり しました。",
+          "meaning": {
+            "en": "In Kyoto we saw the cherry blossoms, wore kimonos and so on.",
+            "ja": "旅行でしたことの例です",
+            "ms": "Di Kyoto kami melihat sakura, memakai kimono dan sebagainya."
+          }
+        },
+        {
+          "text": "みんな {泣|な}いたり、{笑|わら}ったり して いました。",
+          "meaning": {
+            "en": "Everyone was crying and laughing.",
+            "ja": "友だちが引っ越す日のパーティーです",
+            "ms": "Semua orang menangis dan ketawa."
+          }
+        },
+        {
+          "text": "{昨夜|ゆうべ}‿は {電話|でんわ}‿を したり、レポート‿を {書|か}いたり して、{忙|いそが}しかった‿です。",
+          "meaning": {
+            "en": "Last night was busy, with phone calls, report writing and so on.",
+            "ja": "早く寝ることができなかった理由です",
+            "ms": "Malam tadi sibuk dengan panggilan telefon, menulis laporan dan sebagainya."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {降|ふ}ったり やんだり して います。",
+          "meaning": {
+            "en": "It keeps raining and stopping.",
+            "ja": "傘を開けて、また閉めます",
+            "ms": "Hujan turun dan berhenti silih berganti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f07",
+      "pattern": "___ないで、___。",
+      "sentences": [
+        {
+          "text": "{朝|あさ}ごはん‿を {食|た}べないで、{会社|かいしゃ}‿へ {行|い}きました。",
+          "meaning": {
+            "en": "I went to work without having breakfast.",
+            "ja": "寝坊した朝のことです",
+            "ms": "Saya pergi kerja tanpa sarapan."
+          }
+        },
+        {
+          "text": "{傘|かさ}‿を {持|も}たないで {出|で}かけて、ぬれて しまいました。",
+          "meaning": {
+            "en": "I went out without an umbrella and got wet.",
+            "ja": "天気予報を見ませんでした",
+            "ms": "Saya keluar tanpa payung lalu basah."
+          }
+        },
+        {
+          "text": "{昨夜|ゆうべ}‿は {寝|ね}ないで、レポート‿を {書|か}きました。",
+          "meaning": {
+            "en": "I stayed up last night and wrote the report.",
+            "ja": "締め切りは今朝でした",
+            "ms": "Malam tadi saya tidak tidur dan menulis laporan."
+          }
+        },
+        {
+          "text": "{電気|でんき}‿を {消|け}さないで {寝|ね}て しまいました。",
+          "meaning": {
+            "en": "I fell asleep without turning off the light.",
+            "ja": "とても疲れていました",
+            "ms": "Saya tertidur tanpa menutup lampu."
+          }
+        },
+        {
+          "text": "{何|なに}‿も {言|い}わないで、{帰|かえ}りました。",
+          "meaning": {
+            "en": "They left without saying anything.",
+            "ja": "怒っているようでした",
+            "ms": "Mereka balik tanpa berkata apa-apa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c16-f08",
+      "pattern": "___て、よかったです。/ びっくりしました。",
+      "sentences": [
+        {
+          "text": "みんな {無事|ぶじ}‿で、よかった‿です。",
+          "meaning": {
+            "en": "I'm glad everyone is safe.",
+            "ja": "事故の後で、安心しました",
+            "ms": "Syukur semua orang selamat."
+          }
+        },
+        {
+          "text": "{財布|さいふ}‿が {見|み}つかって、よかった‿ですね。",
+          "meaning": {
+            "en": "I'm glad your wallet turned up.",
+            "ja": "友だちのいい知らせを聞きました",
+            "ms": "Syukur dompet awak dijumpai."
+          }
+        },
+        {
+          "text": "{急|きゅう}に {電気|でんき}‿が {消|き}えて、びっくりしました。",
+          "meaning": {
+            "en": "I was surprised when the lights suddenly went out.",
+            "ja": "夜、テレビを見ていました",
+            "ms": "Saya terkejut apabila lampu tiba-tiba terpadam."
+          }
+        },
+        {
+          "text": "みんな‿の {前|まえ}‿で {転|ころ}んで、{恥|は}ずかしかった‿です。",
+          "meaning": {
+            "en": "I was embarrassed that I fell over in front of everyone.",
+            "ja": "顔が赤くなりました",
+            "ms": "Saya malu kerana terjatuh di depan semua orang."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が {止|と}まって、{困|こま}りました。",
+          "meaning": {
+            "en": "The train stopped and I was stuck.",
+            "ja": "大切な会議の日のことです",
+            "ms": "Kereta api berhenti dan saya menghadapi masalah."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Why were you late?",
+      "ja": "どうして遅れたか",
+      "ms": "Mengapa awak lewat?"
+    },
+    "lines": [
+      {
+        "id": "ja-c16-s01",
+        "speaker": "{部長|ぶちょう}",
+        "text": "アミンさん、{会議|かいぎ}‿は もう {終|お}わりました‿よ。{何|なに}‿が あった‿んですか。",
+        "meaning": {
+          "en": "Amin-san, the meeting is already over. What happened?",
+          "ms": "Amin-san, mesyuarat sudah habis. Apa yang berlaku?"
+        }
+      },
+      {
+        "id": "ja-c16-s02",
+        "speaker": "アミン",
+        "text": "すみません。{電車|でんしゃ}‿が {事故|じこ}‿で {止|と}まって しまった‿んです。",
+        "meaning": {
+          "en": "I'm sorry. The train stopped because of an accident.",
+          "ms": "Saya minta maaf. Kereta api terhenti kerana kemalangan."
+        },
+        "wrong": [
+          {
+            "text": "とても うれしい‿です。{電車|でんしゃ}‿が {楽|たの}しかった‿んです。",
+            "why": {
+              "en": "The manager wants a reason and an apology.",
+              "ja": "部長は理由を聞いています。まず謝ります。",
+              "ms": "Ketua mahu sebab dan permohonan maaf."
+            }
+          },
+          {
+            "text": "すみません。{電車|でんしゃ}‿を {止|と}めて しまった‿んです。",
+            "why": {
+              "en": "That says you stopped the train yourself.",
+              "ja": "「自分で止めた」という意味になります。",
+              "ms": "Itu bermaksud anda sendiri yang menghentikan kereta api."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s03",
+        "speaker": "{部長|ぶちょう}",
+        "text": "そうです‿か。けが‿は ありませんでした‿か。",
+        "meaning": {
+          "en": "I see. You weren't hurt, were you?",
+          "ms": "Begitu. Awak tidak cedera?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。けが‿を {食|た}べませんでした‿か。",
+            "why": {
+              "en": "けが goes with あります or します.",
+              "ja": "「けが」は「あります、します」です。",
+              "ms": "けが digunakan dengan あります atau します."
+            }
+          },
+          {
+            "text": "そうです‿か。{事故|じこ}‿は いくら‿でしたか。",
+            "why": {
+              "en": "いくら asks for a price.",
+              "ja": "「いくら」は値段を聞きます。",
+              "ms": "いくら bertanya harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s04",
+        "speaker": "アミン",
+        "text": "はい、{大丈夫|だいじょうぶ}‿です。でも、{混|こ}んで いた‿ので、{足|あし}‿を {踏|ふ}まれました。",
+        "meaning": {
+          "en": "No, I'm fine. But it was crowded, and someone stepped on my foot.",
+          "ms": "Ya, saya tidak apa-apa. Tetapi keadaan sesak, dan kaki saya dipijak."
+        },
+        "wrong": [
+          {
+            "text": "はい、{大丈夫|だいじょうぶ}‿です。でも、{部長|ぶちょう}‿の {足|あし}‿を {踏|ふ}みました。",
+            "why": {
+              "en": "Your manager was not on the train.",
+              "ja": "部長は電車にいませんでした。",
+              "ms": "Ketua anda tidak berada di dalam kereta api itu."
+            }
+          },
+          {
+            "text": "はい、{大丈夫|だいじょうぶ}‿です。でも、{足|あし}‿に ほめられました。",
+            "why": {
+              "en": "A foot can't praise you.",
+              "ja": "足は人をほめません。",
+              "ms": "Kaki tidak boleh memuji anda."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s05",
+        "speaker": "{部長|ぶちょう}",
+        "text": "それ‿は {大変|たいへん}‿でしたね。どうして {電話|でんわ}‿を しなかった‿んですか。",
+        "meaning": {
+          "en": "That sounds awful. Why didn't you call?",
+          "ms": "Teruknya. Mengapa awak tidak telefon?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿は おいしかった‿ですね。どうして {食|た}べなかった‿んですか。",
+            "why": {
+              "en": "A crowded train is not something to eat.",
+              "ja": "混んだ電車は食べ物ではありません。",
+              "ms": "Kereta api sesak bukan makanan."
+            }
+          },
+          {
+            "text": "それ‿は よかった‿ですね。もう {一度|いちど} {踏|ふ}まれて ください。",
+            "why": {
+              "en": "Nobody wants that to happen twice.",
+              "ja": "いやなことを、もう一度すすめません。",
+              "ms": "Tiada siapa mahu itu berlaku dua kali."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s06",
+        "speaker": "アミン",
+        "text": "{電話|でんわ}したかった‿のに、スマホ‿を うち‿に {忘|わす}れて しまった‿んです。",
+        "meaning": {
+          "en": "I wanted to call, but I had left my phone at home.",
+          "ms": "Saya mahu telefon, tetapi telefon saya tertinggal di rumah."
+        },
+        "wrong": [
+          {
+            "text": "{電話|でんわ}した‿ので、スマホ‿を うち‿に {忘|わす}れて しまった‿んです。",
+            "why": {
+              "en": "The two do not fit. For “although”, のに.",
+              "ja": "二つの文が合いません。「のに」を使います。",
+              "ms": "Dua bahagian itu tidak sepadan. Untuk “walaupun”, guna のに."
+            }
+          },
+          {
+            "text": "スマホ‿を {盗|ぬす}んだ‿んです。",
+            "why": {
+              "en": "That says you stole a phone.",
+              "ja": "「自分が盗んだ」という意味になります。",
+              "ms": "Itu bermaksud anda mencuri telefon."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s07",
+        "speaker": "{部長|ぶちょう}",
+        "text": "そう‿でしたか。それで、どう しました‿か。",
+        "meaning": {
+          "en": "I see. So what did you do?",
+          "ms": "Begitu. Jadi, apa yang awak buat?"
+        },
+        "wrong": [
+          {
+            "text": "そう‿でしたか。それで、{何|なに}{色|いろ}‿ですか。",
+            "why": {
+              "en": "Ask what happened next.",
+              "ja": "次に何があったか聞きます。",
+              "ms": "Tanya apa yang berlaku seterusnya."
+            }
+          },
+          {
+            "text": "そう‿でしたか。じゃあ、お{大事|だいじ}に。さようなら。",
+            "why": {
+              "en": "The story isn't finished yet.",
+              "ja": "話はまだ終わっていません。",
+              "ms": "Ceritanya belum habis."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s08",
+        "speaker": "アミン",
+        "text": "{次|つぎ}‿の {駅|えき}‿まで {歩|ある}いて、バス‿に {乗|の}り{換|か}えました。",
+        "meaning": {
+          "en": "I walked to the next station and changed to a bus.",
+          "ms": "Saya berjalan ke stesen berikutnya dan bertukar naik bas."
+        },
+        "wrong": [
+          {
+            "text": "{次|つぎ}‿の {駅|えき}‿まで {歩|ある}きながら、{寝|ね}て いました。",
+            "why": {
+              "en": "Nobody can walk and sleep at the same time.",
+              "ja": "歩くことと寝ることは、いっしょにできません。",
+              "ms": "Tiada orang boleh berjalan sambil tidur."
+            }
+          },
+          {
+            "text": "{次|つぎ}‿の {駅|えき}‿を {食|た}べて、バス‿に {泣|な}きました。",
+            "why": {
+              "en": "A station is not food, and you ride a bus: {乗|の}ります.",
+              "ja": "駅は食べ物ではありません。バスは「乗ります」です。",
+              "ms": "Stesen bukan makanan, dan bas dinaiki."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c16-s09",
+        "speaker": "{部長|ぶちょう}",
+        "text": "そうです‿か。{無事|ぶじ}‿で よかった‿です。{資料|しりょう}‿は {木村|きむら}さん‿に もらって ください。",
+        "meaning": {
+          "en": "I see. I'm glad you're safe. Please get the handouts from Kimura-san.",
+          "ms": "Begitu. Syukur awak selamat. Tolong ambil bahan daripada Kimura-san."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。{無事|ぶじ}‿で {残念|ざんねん}‿です。{資料|しりょう}‿は ありません‿よ。",
+            "why": {
+              "en": "{残念|ざんねん} is for bad news.",
+              "ja": "「残念」はよくないときに言います。",
+              "ms": "{残念|ざんねん} untuk berita buruk."
+            }
+          },
+          {
+            "text": "そうです‿か。{火事|かじ}‿で よかった‿です。",
+            "why": {
+              "en": "A fire is never good news.",
+              "ja": "火事はいい話ではありません。",
+              "ms": "Kebakaran bukan berita baik."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c16-001",
+      "ja-c16-002",
+      "ja-c16-007",
+      "ja-c16-010",
+      "ja-c16-013",
+      "ja-c16-014",
+      "ja-c16-017",
+      "ja-c16-018",
+      "ja-c16-019",
+      "ja-c16-020",
+      "ja-c16-021",
+      "ja-c16-027",
+      "ja-c16-033",
+      "ja-c16-036",
+      "ja-c16-037",
+      "ja-c16-039",
+      "ja-c16-040",
+      "ja-c16-041"
+    ],
+    "patterns": [
+      "ja-c16-f01",
+      "ja-c16-f02",
+      "ja-c16-f03",
+      "ja-c16-f04"
+    ]
+  }
+}

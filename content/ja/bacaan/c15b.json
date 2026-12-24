@@ -1,0 +1,320 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 15,
+  "part": 2,
+  "title": {
+    "text": "{写真|しゃしん}‿の {中|なか}‿の {人|ひと}",
+    "meaning": {
+      "en": "The people in the photo",
+      "ms": "Orang dalam gambar"
+    }
+  },
+  "setting": {
+    "en": "A message to a friend, with a photo from a party.",
+    "ja": "パーティーの写真といっしょに、友だちに送ったメッセージです。",
+    "ms": "Mesej kepada kawan bersama gambar parti."
+  },
+  "patterns": [
+    "ja-c15-f01",
+    "ja-c15-f03",
+    "ja-c15-f04",
+    "ja-c15-f05"
+  ],
+  "pools": {
+    "wear": [
+      {
+        "text": "{赤|あか}い {帽子|ぼうし}‿を かぶって いる",
+        "meaning": {
+          "en": "in the red hat",
+          "ja": "赤い帽子をかぶっている",
+          "ms": "yang memakai topi merah"
+        }
+      },
+      {
+        "text": "{眼鏡|めがね}‿を かけて いる",
+        "meaning": {
+          "en": "with glasses",
+          "ja": "眼鏡をかけている",
+          "ms": "yang memakai cermin mata"
+        }
+      },
+      {
+        "text": "{白|しろ}い {服|ふく}‿を {着|き}て いる",
+        "meaning": {
+          "en": "in white clothes",
+          "ja": "白い服を着ている",
+          "ms": "yang berpakaian putih"
+        }
+      }
+    ],
+    "town": [
+      {
+        "text": "イポー",
+        "meaning": {
+          "en": "Ipoh",
+          "ja": "イポー",
+          "ms": "Ipoh"
+        }
+      },
+      {
+        "text": "マラッカ",
+        "meaning": {
+          "en": "Melaka",
+          "ja": "マラッカ",
+          "ms": "Melaka"
+        }
+      },
+      {
+        "text": "ペナン",
+        "meaning": {
+          "en": "Penang",
+          "ja": "ペナン",
+          "ms": "Pulau Pinang"
+        }
+      }
+    ],
+    "made": [
+      {
+        "text": "カレー",
+        "meaning": {
+          "en": "curry",
+          "ja": "カレー",
+          "ms": "kari"
+        }
+      },
+      {
+        "text": "ケーキ",
+        "meaning": {
+          "en": "cake",
+          "ja": "ケーキ",
+          "ms": "kek"
+        }
+      },
+      {
+        "text": "スープ",
+        "meaning": {
+          "en": "soup",
+          "ja": "スープ",
+          "ms": "sup"
+        }
+      }
+    ],
+    "work": [
+      {
+        "text": "{医者|いしゃ}",
+        "meaning": {
+          "en": "a doctor",
+          "ja": "医者",
+          "ms": "doktor"
+        }
+      },
+      {
+        "text": "エンジニア",
+        "meaning": {
+          "en": "an engineer",
+          "ja": "エンジニア",
+          "ms": "jurutera"
+        }
+      },
+      {
+        "text": "{看護師|かんごし}",
+        "meaning": {
+          "en": "a nurse",
+          "ja": "看護師",
+          "ms": "jururawat"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{先週|せんしゅう}‿の パーティー‿で {撮|と}った {写真|しゃしん}‿を {送|おく}ります。",
+      "meaning": {
+        "en": "I'm sending you a photo I took at last week's party.",
+        "ms": "Saya hantar gambar yang diambil di parti minggu lepas."
+      }
+    },
+    {
+      "text": "{wear} {人|ひと}‿は アイナさん‿です。{town}という {町|まち}‿から {来|き}ました。",
+      "meaning": {
+        "en": "The person {wear} is Aina. She comes from a town called {town}.",
+        "ms": "Orang {wear} itu Aina. Dia datang dari bandar bernama {town}."
+      }
+    },
+    {
+      "text": "となり‿に {立|た}って いる {背|せ}‿が {高|たか}い {男|おとこ}の {人|ひと}‿は、アイナさん‿の {兄弟|きょうだい}‿の ようです。{顔|かお}‿が {似|に}て います。",
+      "meaning": {
+        "en": "The tall man standing next to her seems to be Aina's brother. They look alike.",
+        "ms": "Lelaki tinggi yang berdiri di sebelahnya nampaknya adik-beradik Aina. Muka mereka serupa."
+      }
+    },
+    {
+      "text": "テーブル‿の {上|うえ}‿に ある {made}‿は、わたし‿が {作|つく}った {物|もの}‿です。",
+      "meaning": {
+        "en": "The {made} on the table is what I made.",
+        "ms": "{made} di atas meja itu saya yang buat."
+      }
+    },
+    {
+      "text": "ギター‿を {弾|ひ}いて いる {女|おんな}の {人|ひと}‿の {名前|なまえ}‿は、{全然|ぜんぜん} {覚|おぼ}えて いません。{work}‿の はず‿です。",
+      "meaning": {
+        "en": "I don't remember the name of the woman playing the guitar at all. She should be {work}.",
+        "ms": "Saya langsung tidak ingat nama perempuan yang bermain gitar. Dia sepatutnya {work}."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "wear",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which one is Aina?",
+          "ja": "アイナさんはどの人ですか。",
+          "ms": "Yang manakah Aina?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "town",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where does Aina come from?",
+          "ja": "アイナさんはどこから来ましたか。",
+          "ms": "Dari manakah Aina?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "made",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the writer make?",
+          "ja": "書いた人は何を作りましたか。",
+          "ms": "Apakah yang dibuat oleh penulis?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "work",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer think the woman with the guitar does?",
+          "ja": "ギターの女の人の仕事は何だと思っていますか。",
+          "ms": "Apakah pekerjaan perempuan yang bermain gitar menurut penulis?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "town",
+      "q": {
+        "text": "アイナさん‿は {town}‿から {来|き}ました。",
+        "meaning": {
+          "en": "Aina comes from {town}.",
+          "ja": "アイナさんは{town}から来ました。",
+          "ms": "Aina datang dari {town}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "made",
+      "q": {
+        "text": "テーブル‿の {上|うえ}‿に {made}‿が あります。",
+        "meaning": {
+          "en": "There is {made} on the table.",
+          "ja": "テーブルの上に{made}があります。",
+          "ms": "Ada {made} di atas meja."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer think the man is Aina's brother?",
+          "ja": "どうして兄弟だと思いますか。",
+          "ms": "Mengapakah penulis fikir lelaki itu adik-beradik Aina?"
+        }
+      },
+      "options": [
+        {
+          "text": "{名前|なまえ}‿が {同|おな}じ‿です。",
+          "meaning": {
+            "en": "They have the same name.",
+            "ja": "名前が同じです。",
+            "ms": "Nama mereka sama."
+          }
+        },
+        {
+          "text": "{顔|かお}‿が {似|に}て います。",
+          "meaning": {
+            "en": "They look alike.",
+            "ja": "顔が似ています。",
+            "ms": "Muka mereka serupa."
+          }
+        },
+        {
+          "text": "いっしょに {来|き}ました。",
+          "meaning": {
+            "en": "They came together.",
+            "ja": "いっしょに来ました。",
+            "ms": "Mereka datang bersama."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has the writer forgotten?",
+          "ja": "書いた人が忘れたことは何ですか。",
+          "ms": "Apakah yang dilupakan oleh penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{女|おんな}の {人|ひと}‿の {名前|なまえ}",
+          "meaning": {
+            "en": "The woman's name",
+            "ja": "女の人の名前",
+            "ms": "Nama perempuan itu"
+          }
+        },
+        {
+          "text": "パーティー‿の {日|にち}",
+          "meaning": {
+            "en": "The day of the party",
+            "ja": "パーティーの日",
+            "ms": "Hari parti itu"
+          }
+        },
+        {
+          "text": "{写真|しゃしん}‿を {撮|と}った {人|ひと}",
+          "meaning": {
+            "en": "Who took the photo",
+            "ja": "写真を撮った人",
+            "ms": "Orang yang mengambil gambar"
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

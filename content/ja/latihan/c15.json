@@ -1,0 +1,1286 @@
+{
+ "slip_words": [
+  "いるの",
+  "{買|か}ったの",
+  "もらったの",
+  "{作|つく}ったの",
+  "{住|す}んで いますの",
+  "{行|い}ったの",
+  "{拾|ひろ}ったの",
+  "{乗|の}ったの",
+  "たな",
+  "いるな",
+  "るな",
+  "るだ",
+  "ただ",
+  "{物|もの}よう",
+  "{疲|つか}れよう",
+  "{来|こ}よう",
+  "しずかの"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c15",
+ "chapter": 15,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "👛",
+ "title": {
+  "text": "{駅|えき}で なくした かばん",
+  "meaning": {
+   "en": "Saying which one: people, things, names, what seems so",
+   "ja": "どの人・どの物か言う、「という」、「ようです・はずです」",
+   "ms": "Menyatakan yang mana: orang, benda, nama, nampaknya"
+  }
+ },
+ "slips": {
+  "plain": {
+   "en": "The words before a noun are in the plain form: いる, {買|か}った.",
+   "ja": "名詞の前は普通の形です：いる、買った。",
+   "ms": "Kata sebelum kata nama dalam bentuk biasa: いる, {買|か}った."
+  },
+  "nono": {
+   "en": "No の between the verb and the noun: {買|か}った {傘|かさ}.",
+   "ja": "動詞と名詞の間に「の」は入れません。",
+   "ms": "Tiada の antara kata kerja dan kata nama: {買|か}った {傘|かさ}."
+  },
+  "tense": {
+   "en": "Done already, so た: {買|か}った {傘|かさ}.",
+   "ja": "もうしたことは「た」です。",
+   "ms": "Sudah berlaku, jadi た: {買|か}った {傘|かさ}."
+  },
+  "wear": {
+   "en": "Glasses かけます, hats かぶります, tops {着|き}ます, trousers and shoes はきます.",
+   "ja": "眼鏡は「かけます」、帽子は「かぶります」、シャツは「着ます」、靴は「はきます」です。",
+   "ms": "Cermin mata かけます, topi かぶります, baju {着|き}ます, seluar dan kasut はきます."
+  },
+  "name": {
+   "en": "To give a name, name + という + noun.",
+   "ja": "名前は「〜という＋名詞」で教えます。",
+   "ms": "Untuk memberi nama: nama + という + kata nama."
+  },
+  "noun_no": {
+   "en": "A noun takes の before ようです and はずです.",
+   "ja": "名詞は「のようです、のはずです」です。",
+   "ms": "Kata nama mengambil の sebelum ようです dan はずです."
+  },
+  "tearu": {
+   "en": "Somebody did it, and it is still so: {書|か}いて あります.",
+   "ja": "だれかがして、今もそのままのときは「〜てあります」です。",
+   "ms": "Seseorang membuatnya, dan ia masih begitu: {書|か}いて あります."
+  },
+  "self": {
+   "en": "It happened by itself: 〜て います.",
+   "ja": "自分でそうなったときは「〜ています」です。",
+   "ms": "Terjadi sendiri: 〜て います."
+  },
+  "found": {
+   "en": "You find it: を {見|み}つけます. It is found: が {見|み}つかります.",
+   "ja": "人が「見つけます」、物が「見つかります」です。",
+   "ms": "Orang: を {見|み}つけます. Barang: が {見|み}つかります."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{眼鏡|めがね}を かけて いる {人|ひと}",
+   "about": {
+    "en": "Which person: 〜て いる {人|ひと}",
+    "ja": "どの人か言う",
+    "ms": "Orang yang mana"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{眼鏡|めがね}を かけて いる {人|ひと} ・ {髪|かみ}が {長|なが}い {人|ひと} ・ となりに {住|す}んで いる {人|ひと}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "In Japanese everything that says which one comes before the noun. There is no word for “who” or “yang”.",
+     "ja": "日本語では、説明は全部名詞の前に来ます。「who」や「yang」のことばはありません。",
+     "ms": "Dalam bahasa Jepun, semua penerangan datang sebelum kata nama. Tiada perkataan untuk “yang”."
+    },
+    {
+     "en": "Inside the description the subject takes が: {背|せ}が {高|たか}い {人|ひと}.",
+     "ja": "説明の中では「が」を使います：背が高い人。",
+     "ms": "Di dalam penerangan, subjek mengambil が: {背|せ}が {高|たか}い {人|ひと}."
+    }
+   ],
+   "decoys": [
+    "を",
+    "は"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{眼鏡|めがね}‿を ",
+      "かけて いる",
+      " {人|ひと}‿は {先生|せんせい}‿です。"
+     ],
+     "meaning": {
+      "en": "The person with glasses is the teacher.",
+      "ja": "顔を見て、だれか教えます",
+      "ms": "Orang yang memakai cermin mata itu guru."
+     },
+     "wrong": [
+      [
+       "かけて います",
+       "plain"
+      ],
+      [
+       "かけて いる‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{帽子|ぼうし}‿を ",
+      "かぶって いる",
+      " {子|こ}ども‿は {弟|おとうと}‿です。"
+     ],
+     "meaning": {
+      "en": "The child in the hat is my younger brother.",
+      "ja": "頭にある物で説明します",
+      "ms": "Budak yang memakai topi itu adik lelaki saya."
+     },
+     "wrong": [
+      [
+       "かけて いる",
+       "wear"
+      ],
+      [
+       "はいて いる",
+       "wear"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "となり‿に ",
+      "{住|す}んで いる",
+      " {人|ひと}‿は {親切|しんせつ}‿です。"
+     ],
+     "meaning": {
+      "en": "The person who lives next door is kind.",
+      "ja": "近所の人の話です",
+      "ms": "Orang yang tinggal di sebelah baik hati."
+     },
+     "wrong": [
+      [
+       "{住|す}んで います",
+       "plain"
+      ],
+      [
+       "{住|す}んで いる‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{背|せ}‿",
+      "が",
+      " {高|たか}い {男|おとこ}の {人|ひと}‿が {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "A tall man came.",
+      "ja": "受付から知らせます",
+      "ms": "Seorang lelaki tinggi datang."
+     },
+     "wrong": [
+      [
+       "を",
+       "plain"
+      ],
+      [
+       "に",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あそこ‿で ",
+      "{電話|でんわ}して いる",
+      " {人|ひと}‿は だれ‿ですか。"
+     ],
+     "meaning": {
+      "en": "Who is the person on the phone over there?",
+      "ja": "知らない人のことを聞きます",
+      "ms": "Siapakah orang yang bertelefon di sana?"
+     },
+     "wrong": [
+      [
+       "{電話|でんわ}して います",
+       "plain"
+      ],
+      [
+       "{電話|でんわ}して いる‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{白|しろ}い シャツ‿を ",
+      "{着|き}て いる",
+      " {人|ひと}‿が {田中|たなか}さん‿です。"
+     ],
+     "meaning": {
+      "en": "The person in the white shirt is Tanaka-san.",
+      "ja": "服の色で教えます",
+      "ms": "Orang yang memakai baju putih itu Tanaka-san."
+     },
+     "wrong": [
+      [
+       "はいて いる",
+       "wear"
+      ],
+      [
+       "かぶって いる",
+       "wear"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ギター‿を ",
+      "{弾|ひ}いて いる",
+      " {人|ひと}‿を {知|し}って います‿か。"
+     ],
+     "meaning": {
+      "en": "Do you know the person who is playing the guitar?",
+      "ja": "音楽をしている人のことです",
+      "ms": "Awak kenal orang yang bermain gitar itu?"
+     },
+     "wrong": [
+      [
+       "{弾|ひ}いて います",
+       "plain"
+      ],
+      [
+       "{弾|ひ}いて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {会社|かいしゃ}‿で ",
+      "{働|はたら}いて いる",
+      " {人|ひと}‿は {20人|にじゅうにん}‿です。"
+     ],
+     "meaning": {
+      "en": "Twenty people work at this company.",
+      "ja": "会社の大きさを説明します",
+      "ms": "Dua puluh orang bekerja di syarikat ini."
+     },
+     "wrong": [
+      [
+       "{働|はたら}いて います",
+       "plain"
+      ],
+      [
+       "{働|はたら}いて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{傘|かさ}‿を ",
+      "{持|も}って いない",
+      " {人|ひと}‿は います‿か。"
+     ],
+     "meaning": {
+      "en": "Is there anyone who has no umbrella?",
+      "ja": "急に雨が降りました",
+      "ms": "Ada sesiapa yang tidak membawa payung?"
+     },
+     "wrong": [
+      [
+       "{持|も}って いません",
+       "plain"
+      ],
+      [
+       "{持|も}って いなくて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{髪|かみ}‿",
+      "が",
+      " {長|なが}い {女|おんな}の {人|ひと}‿を {見|み}ました‿か。"
+     ],
+     "meaning": {
+      "en": "Did you see a woman with long hair?",
+      "ja": "友だちを探しています",
+      "ms": "Awak nampak perempuan berambut panjang?"
+     },
+     "wrong": [
+      [
+       "を",
+       "plain"
+      ],
+      [
+       "で",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{黒|くろ}い {靴|くつ}‿を ",
+      "はいて いる",
+      " {人|ひと}‿です。"
+     ],
+     "meaning": {
+      "en": "It's the person in black shoes.",
+      "ja": "足を見て教えます",
+      "ms": "Orang yang memakai kasut hitam."
+     },
+     "wrong": [
+      [
+       "{着|き}て いる",
+       "wear"
+      ],
+      [
+       "かけて いる",
+       "wear"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{英語|えいご}‿を ",
+      "{話|はな}す",
+      " {人|ひと}‿を {探|さが}して います。"
+     ],
+     "meaning": {
+      "en": "I'm looking for someone who speaks English.",
+      "ja": "仕事を手伝ってもらいたいです",
+      "ms": "Saya mencari orang yang bercakap bahasa Inggeris."
+     },
+     "wrong": [
+      [
+       "{話|はな}します",
+       "plain"
+      ],
+      [
+       "{話|はな}して",
+       "plain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{昨日|きのう} {買|か}った {傘|かさ}です。",
+   "about": {
+    "en": "Which thing: 〜た {物|もの}",
+    "ja": "どの物か言う",
+    "ms": "Benda yang mana"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{昨日|きのう} {買|か}った {傘|かさ} ・ {母|はは}に もらった {時計|とけい} ・ わたしが {作|つく}った ケーキ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Put the plain form straight in front of the noun: {買|か}った {傘|かさ}. No の, no と.",
+     "ja": "普通の形をそのまま名詞の前に置きます。「の」は付けません。",
+     "ms": "Letak bentuk biasa terus di depan kata nama: {買|か}った {傘|かさ}. Tanpa の."
+    },
+    {
+     "en": "To give a name the listener may not know, という: さくらという {店|みせ}.",
+     "ja": "相手が知らない名前は「という」で教えます。",
+     "ms": "Untuk nama yang mungkin tidak diketahui pendengar: という."
+    }
+   ],
+   "decoys": [
+    "の",
+    "を"
+   ],
+   "items": [
+    {
+     "gap": [
+      "これ‿は {昨日|きのう} ",
+      "{買|か}った",
+      " {傘|かさ}‿です。"
+     ],
+     "meaning": {
+      "en": "This is the umbrella I bought yesterday.",
+      "ja": "新しい物を見せます",
+      "ms": "Ini payung yang saya beli semalam."
+     },
+     "wrong": [
+      [
+       "{買|か}いました",
+       "plain"
+      ],
+      [
+       "{買|か}った‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿に ",
+      "もらった",
+      " {時計|とけい}‿を なくしました。"
+     ],
+     "meaning": {
+      "en": "I've lost the watch my mother gave me.",
+      "ja": "家族からの大切な物です",
+      "ms": "Saya kehilangan jam pemberian emak."
+     },
+     "wrong": [
+      [
+       "もらいました",
+       "plain"
+      ],
+      [
+       "もらった‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿で ",
+      "{拾|ひろ}った",
+      " {財布|さいふ}‿を {届|とど}けました。"
+     ],
+     "meaning": {
+      "en": "I handed in the wallet I found at the station.",
+      "ja": "落ちていた物の話です",
+      "ms": "Saya serahkan dompet yang dikutip di stesen."
+     },
+     "wrong": [
+      [
+       "{拾|ひろ}いました",
+       "plain"
+      ],
+      [
+       "{拾|ひろ}った‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿が ",
+      "{作|つく}った",
+      " ケーキ‿です。"
+     ],
+     "meaning": {
+      "en": "It's a cake I made.",
+      "ja": "自分の料理をすすめます",
+      "ms": "Ini kek yang saya buat."
+     },
+     "wrong": [
+      [
+       "{作|つく}りました",
+       "plain"
+      ],
+      [
+       "{作|つく}った‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先週|せんしゅう} ",
+      "{行|い}った",
+      " {店|みせ}‿は どこ‿ですか。"
+     ],
+     "meaning": {
+      "en": "Where is the restaurant we went to last week?",
+      "ja": "おいしかった所へまた行きたいです",
+      "ms": "Di manakah restoran yang kita pergi minggu lepas?"
+     },
+     "wrong": [
+      [
+       "{行|い}きました",
+       "plain"
+      ],
+      [
+       "{行|い}った‿の",
+       "nono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした} ",
+      "{乗|の}る",
+      " {電車|でんしゃ}‿は {何時|なんじ}‿ですか。"
+     ],
+     "meaning": {
+      "en": "What time is the train you're taking tomorrow?",
+      "ja": "これからの予定を聞きます",
+      "ms": "Pukul berapa kereta api yang awak naik esok?"
+     },
+     "wrong": [
+      [
+       "{乗|の}ります",
+       "plain"
+      ],
+      [
+       "{乗|の}った",
+       "tense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "さくら",
+      "という",
+      " {店|みせ}‿を {知|し}って います‿か。"
+     ],
+     "meaning": {
+      "en": "Do you know a shop called Sakura?",
+      "ja": "名前を言って、場所を聞きます",
+      "ms": "Awak tahu kedai bernama Sakura?"
+     },
+     "wrong": [
+      [
+       "から",
+       "name"
+      ],
+      [
+       "まで",
+       "name"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "イポー",
+      "という",
+      " {町|まち}‿で {生|う}まれました。"
+     ],
+     "meaning": {
+      "en": "I was born in a town called Ipoh.",
+      "ja": "日本の人に、国の町を教えます",
+      "ms": "Saya lahir di bandar bernama Ipoh."
+     },
+     "wrong": [
+      [
+       "から",
+       "name"
+      ],
+      [
+       "より",
+       "name"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう} ",
+      "{撮|と}った",
+      " {写真|しゃしん}‿を {見|み}せて ください。"
+     ],
+     "meaning": {
+      "en": "Please show me the photos you took yesterday.",
+      "ja": "旅行から帰った友だちに頼みます",
+      "ms": "Tolong tunjukkan gambar yang awak ambil semalam."
+     },
+     "wrong": [
+      [
+       "{撮|と}りました",
+       "plain"
+      ],
+      [
+       "{撮|と}る",
+       "tense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{来週|らいしゅう} ",
+      "{泊|と}まる",
+      " ホテル‿を {予約|よやく}しました。"
+     ],
+     "meaning": {
+      "en": "I've booked the hotel where we're staying next week.",
+      "ja": "旅行の準備の話です",
+      "ms": "Saya sudah menempah hotel yang akan kita inap minggu depan."
+     },
+     "wrong": [
+      [
+       "{泊|と}まります",
+       "plain"
+      ],
+      [
+       "{泊|と}まった",
+       "tense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん",
+      "という",
+      " {人|ひと}‿から {電話|でんわ}‿が ありました。"
+     ],
+     "meaning": {
+      "en": "There was a call from someone called Tanaka.",
+      "ja": "知らない人の名前を、部長に知らせます",
+      "ms": "Ada panggilan daripada orang bernama Tanaka."
+     },
+     "wrong": [
+      [
+       "だけ",
+       "name"
+      ],
+      [
+       "まで",
+       "name"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿に ",
+      "{借|か}りた",
+      " {本|ほん}‿を {返|かえ}します。"
+     ],
+     "meaning": {
+      "en": "I'm giving back the book I borrowed from a friend.",
+      "ja": "読み終わったので、会いに行きます",
+      "ms": "Saya pulangkan buku yang dipinjam daripada kawan."
+     },
+     "wrong": [
+      [
+       "{借|か}りました",
+       "plain"
+      ],
+      [
+       "{借|か}りる",
+       "tense"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{忘|わす}れ{物|もの}の ようです。ある はずです。",
+   "about": {
+    "en": "It seems, it ought to be",
+    "ja": "ようです・はずです",
+    "ms": "Nampaknya, sepatutnya"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{忘|わす}れ{物|もの}の ようです ・ {疲|つか}れて いる ようです ・ ある はずです ・ {休|やす}みの はずです",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ようです: you look at the signs. はずです: you know a reason.",
+     "ja": "「ようです」はようすを見て、「はずです」は理由があって言います。",
+     "ms": "ようです: anda melihat tandanya. はずです: anda tahu sebabnya."
+    },
+    {
+     "en": "Plain form before both. A noun takes の, a な word takes な.",
+     "ja": "どちらも前は普通の形です。名詞は「の」、「な」のことばは「な」です。",
+     "ms": "Bentuk biasa sebelum kedua-duanya. Kata nama mengambil の, kata な mengambil な."
+    }
+   ],
+   "decoys": [
+    "を",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "これ‿は だれ‿かの {忘|わす}れ{物|もの}‿",
+      "の",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "This seems to be something someone left behind.",
+      "ja": "いすの上にかばんがあります",
+      "ms": "Nampaknya ini barang tertinggal seseorang."
+     },
+     "wrong": [
+      [
+       "だ",
+       "noun_no"
+      ],
+      [
+       "な",
+       "noun_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部屋|へや}‿に だれ‿も ",
+      "いない",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "There seems to be nobody in the room.",
+      "ja": "電気が消えて、音がしません",
+      "ms": "Nampaknya tiada sesiapa di dalam bilik."
+     },
+     "wrong": [
+      [
+       "いません",
+       "plain"
+      ],
+      [
+       "いなくて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん‿は ",
+      "{疲|つか}れて いる",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "Tanaka-san seems tired.",
+      "ja": "目を閉じて座っています",
+      "ms": "Tanaka-san nampaknya penat."
+     },
+     "wrong": [
+      [
+       "{疲|つか}れて います",
+       "plain"
+      ],
+      [
+       "{疲|つか}れて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{鍵|かぎ}‿は かばん‿に ",
+      "ある",
+      " はず‿です。"
+     ],
+     "meaning": {
+      "en": "The key should be in the bag.",
+      "ja": "朝、自分で入れました",
+      "ms": "Kunci sepatutnya ada di dalam beg."
+     },
+     "wrong": [
+      [
+       "あります",
+       "plain"
+      ],
+      [
+       "あって",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿は {今日|きょう} ",
+      "{休|やす}み‿の",
+      " はず‿です。"
+     ],
+     "meaning": {
+      "en": "The manager should be off today.",
+      "ja": "昨日、そう聞きました",
+      "ms": "Ketua jabatan sepatutnya bercuti hari ini."
+     },
+     "wrong": [
+      [
+       "{休|やす}み‿だ",
+       "noun_no"
+      ],
+      [
+       "{休|やす}み",
+       "noun_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿は もう ",
+      "{出|で}た",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "It seems the bus has already left.",
+      "ja": "バス停にだれもいません",
+      "ms": "Nampaknya bas sudah bertolak."
+     },
+     "wrong": [
+      [
+       "{出|で}ました",
+       "plain"
+      ],
+      [
+       "{出|で}て",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿は まだ ",
+      "{開|あ}いて いる",
+      " はず‿です。"
+     ],
+     "meaning": {
+      "en": "The shop should still be open.",
+      "ja": "閉まるのは9時です",
+      "ms": "Kedai sepatutnya masih buka."
+     },
+     "wrong": [
+      [
+       "{開|あ}いて います",
+       "plain"
+      ],
+      [
+       "{開|あ}いて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {二人|ふたり}‿は ",
+      "{兄弟|きょうだい}‿の",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "Those two seem to be brothers.",
+      "ja": "顔がよく似ています",
+      "ms": "Nampaknya mereka berdua adik-beradik."
+     },
+     "wrong": [
+      [
+       "{兄弟|きょうだい}‿だ",
+       "noun_no"
+      ],
+      [
+       "{兄弟|きょうだい}",
+       "noun_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{荷物|にもつ}‿は {明日|あした} ",
+      "{着|つ}く",
+      " はず‿です。"
+     ],
+     "meaning": {
+      "en": "The parcel should arrive tomorrow.",
+      "ja": "送った人からメールが来ました",
+      "ms": "Bungkusan sepatutnya sampai esok."
+     },
+     "wrong": [
+      [
+       "{着|つ}きます",
+       "plain"
+      ],
+      [
+       "{着|つ}いて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {時計|とけい}‿は ",
+      "{壊|こわ}れて いる",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "This clock seems to be broken.",
+      "ja": "ずっと3時のままです",
+      "ms": "Jam ini nampaknya rosak."
+     },
+     "wrong": [
+      [
+       "{壊|こわ}れて います",
+       "plain"
+      ],
+      [
+       "{壊|こわ}れて",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ホテル‿は ",
+      "{静|しず}か‿な",
+      " はず‿です。"
+     ],
+     "meaning": {
+      "en": "The hotel should be quiet.",
+      "ja": "駅から遠い所を選びました",
+      "ms": "Hotel itu sepatutnya senyap."
+     },
+     "wrong": [
+      [
+       "{静|しず}か‿だ",
+       "noun_no"
+      ],
+      [
+       "{静|しず}か‿に",
+       "noun_no"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外|そと}‿は ",
+      "{寒|さむ}い",
+      " ようです。"
+     ],
+     "meaning": {
+      "en": "It seems to be cold outside.",
+      "ja": "みんな上着を着ています",
+      "ms": "Nampaknya di luar sejuk."
+     },
+     "wrong": [
+      [
+       "{寒|さむ}い‿な",
+       "plain"
+      ],
+      [
+       "{寒|さむ}くて",
+       "plain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{名前|なまえ}が {書|か}いて あります。",
+   "about": {
+    "en": "Left that way, found, handed in",
+    "ja": "てあります・見つかります",
+    "ms": "Dibiarkan begitu, dijumpai, diserahkan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{書|か}いて あります ・ {置|お}いて あります ・ {見|み}つかりました ・ {見|み}つけました",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜て あります: somebody did it on purpose, and you can still see the result.",
+     "ja": "「〜てあります」は、だれかがして、今もそのままのようすです。",
+     "ms": "〜て あります: seseorang sengaja membuatnya, dan hasilnya masih kelihatan."
+    },
+    {
+     "en": "Compare {窓|まど}が {開|あ}いて います (it is open) and {窓|まど}が {開|あ}けて あります (someone opened it for a reason).",
+     "ja": "「窓が開いています」と「窓が開けてあります」をくらべましょう。",
+     "ms": "Bandingkan {窓|まど}が {開|あ}いて います (terbuka) dan {窓|まど}が {開|あ}けて あります (seseorang membukanya)."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{財布|さいふ}‿に {名前|なまえ}‿が ",
+      "{書|か}いて",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's a name written in the wallet.",
+      "ja": "だれの物か、わかります",
+      "ms": "Ada nama tertulis di dalam dompet."
+     },
+     "wrong": [
+      [
+       "{書|か}いた",
+       "tearu"
+      ],
+      [
+       "{書|か}きます",
+       "tearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{机|つくえ}‿の {上|うえ}‿に {手袋|てぶくろ}‿が ",
+      "{置|お}いて",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "A pair of gloves has been put on the desk.",
+      "ja": "だれかが拾った物のようです",
+      "ms": "Sepasang sarung tangan diletakkan di atas meja."
+     },
+     "wrong": [
+      [
+       "{置|お}いた",
+       "tearu"
+      ],
+      [
+       "{置|お}きます",
+       "tearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿の ドア‿が ",
+      "{閉|し}まって",
+      " います。"
+     ],
+     "meaning": {
+      "en": "The train doors are closed.",
+      "ja": "もう乗ることができません",
+      "ms": "Pintu kereta api tertutup."
+     },
+     "wrong": [
+      [
+       "{閉|し}めて",
+       "self"
+      ],
+      [
+       "{閉|し}まる",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿は もう ",
+      "{買|か}って",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "The tickets have already been bought.",
+      "ja": "旅行の準備ができています",
+      "ms": "Tiket sudah dibeli."
+     },
+     "wrong": [
+      [
+       "{買|か}った",
+       "tearu"
+      ],
+      [
+       "{買|か}います",
+       "tearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "かばん‿が ",
+      "{見|み}つかりました",
+      "。"
+     ],
+     "meaning": {
+      "en": "My bag has been found.",
+      "ja": "駅からうれしい電話がありました",
+      "ms": "Beg saya sudah dijumpai."
+     },
+     "wrong": [
+      [
+       "{見|み}つけました",
+       "found"
+      ],
+      [
+       "{探|さが}しました",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{棚|たな}‿の {下|した}‿で {鍵|かぎ}‿を ",
+      "{見|み}つけました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I found the key under the shelf.",
+      "ja": "1時間探して、やっとです",
+      "ms": "Saya jumpa kunci di bawah rak."
+     },
+     "wrong": [
+      [
+       "{見|み}つかりました",
+       "found"
+      ],
+      [
+       "ありました",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "パーティー‿の {飲|の}み{物|もの}‿は ",
+      "{準備|じゅんび}して",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "The drinks for the party are ready.",
+      "ja": "もう何もしなくてもいいです",
+      "ms": "Minuman untuk parti sudah disediakan."
+     },
+     "wrong": [
+      [
+       "{準備|じゅんび}した",
+       "tearu"
+      ],
+      [
+       "{準備|じゅんび}します",
+       "tearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{財布|さいふ}‿",
+      "を",
+      " {拾|ひろ}いました。"
+     ],
+     "meaning": {
+      "en": "I picked up a wallet.",
+      "ja": "道に落ちていました",
+      "ms": "Saya mengutip sebuah dompet."
+     },
+     "wrong": [
+      [
+       "が",
+       "found"
+      ],
+      [
+       "に",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{眼鏡|めがね}‿",
+      "が",
+      " {見|み}つかりませんでした。"
+     ],
+     "meaning": {
+      "en": "My glasses weren't found.",
+      "ja": "家の中を全部見ました",
+      "ms": "Cermin mata saya tidak dijumpai."
+     },
+     "wrong": [
+      [
+       "を",
+       "found"
+      ],
+      [
+       "で",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{入口|いりぐち}‿に {地図|ちず}‿が ",
+      "{出|だ}して",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's a map put out at the entrance.",
+      "ja": "道がわからない人のためです",
+      "ms": "Peta disediakan di pintu masuk."
+     },
+     "wrong": [
+      [
+       "{出|だ}した",
+       "tearu"
+      ],
+      [
+       "{出|だ}します",
+       "tearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電気|でんき}‿が ",
+      "{消|き}えて",
+      " います。"
+     ],
+     "meaning": {
+      "en": "The light is off.",
+      "ja": "部屋にはだれもいないようです",
+      "ms": "Lampu terpadam."
+     },
+     "wrong": [
+      [
+       "{消|け}して",
+       "self"
+      ],
+      [
+       "{消|き}える",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{弁当|べんとう}‿が ",
+      "{作|つく}って",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "A packed lunch has been made.",
+      "ja": "朝早く、母がしてくれました",
+      "ms": "Bekal sudah disediakan."
+     },
+     "wrong": [
+      [
+       "{作|つく}った",
+       "tearu"
+      ],
+      [
+       "{作|つく}ります",
+       "tearu"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

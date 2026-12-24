@@ -1,0 +1,318 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 13,
+  "title": {
+    "text": "{薬|くすり}‿の {飲|の}み{方|かた}",
+    "meaning": {
+      "en": "How to take your medicine",
+      "ms": "Cara makan ubat"
+    }
+  },
+  "setting": {
+    "en": "A sheet from the pharmacy.",
+    "ja": "薬局でもらった紙です。",
+    "ms": "Kertas dari farmasi."
+  },
+  "patterns": [
+    "ja-c13-f04",
+    "ja-c13-f05",
+    "ja-c13-f08"
+  ],
+  "pools": {
+    "times": [
+      {
+        "text": "{2回|にかい}",
+        "meaning": {
+          "en": "twice",
+          "ja": "2回",
+          "ms": "dua kali"
+        }
+      },
+      {
+        "text": "{3回|さんかい}",
+        "meaning": {
+          "en": "three times",
+          "ja": "3回",
+          "ms": "tiga kali"
+        }
+      },
+      {
+        "text": "{4回|よんかい}",
+        "meaning": {
+          "en": "four times",
+          "ja": "4回",
+          "ms": "empat kali"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "{朝|あさ}",
+        "meaning": {
+          "en": "in the morning",
+          "ja": "朝",
+          "ms": "pada waktu pagi"
+        }
+      },
+      {
+        "text": "{昼|ひる}",
+        "meaning": {
+          "en": "at midday",
+          "ja": "昼",
+          "ms": "pada waktu tengah hari"
+        }
+      },
+      {
+        "text": "{寝|ね}る {前|まえ}",
+        "meaning": {
+          "en": "before bed",
+          "ja": "寝る前",
+          "ms": "sebelum tidur"
+        }
+      }
+    ],
+    "days": [
+      {
+        "text": "{3日|みっか}",
+        "meaning": {
+          "en": "three days",
+          "ja": "3日",
+          "ms": "tiga hari"
+        }
+      },
+      {
+        "text": "{5日|いつか}",
+        "meaning": {
+          "en": "five days",
+          "ja": "5日",
+          "ms": "lima hari"
+        }
+      },
+      {
+        "text": "{7日|なのか}",
+        "meaning": {
+          "en": "seven days",
+          "ja": "7日",
+          "ms": "tujuh hari"
+        }
+      }
+    ],
+    "avoid": [
+      {
+        "text": "{牛乳|ぎゅうにゅう}",
+        "meaning": {
+          "en": "milk",
+          "ja": "牛乳",
+          "ms": "susu"
+        }
+      },
+      {
+        "text": "コーヒー",
+        "meaning": {
+          "en": "coffee",
+          "ja": "コーヒー",
+          "ms": "kopi"
+        }
+      },
+      {
+        "text": "ジュース",
+        "meaning": {
+          "en": "juice",
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "メイさん、{白|しろ}い {薬|くすり}‿は {一日|ついたち}‿に {times}、{必|かなら}ず {水|みず}‿で {飲|の}んで ください。",
+      "meaning": {
+        "en": "Mei-san, take the white medicine {times} a day, always with water.",
+        "ms": "Mei-san, makan ubat putih {times} sehari, mesti dengan air."
+      }
+    },
+    {
+      "text": "{青|あお}い {薬|くすり}‿は {when}‿に {飲|の}みます。{眠|ねむ}く なります‿から、{運転|うんてん}しないで ください。",
+      "meaning": {
+        "en": "Take the blue medicine {when}. It makes you sleepy, so don't drive.",
+        "ms": "Makan ubat biru {when}. Ubat ini membuat anda mengantuk, jadi jangan memandu."
+      }
+    },
+    {
+      "text": "{薬|くすり}‿と いっしょに {avoid}‿を {飲|の}まない ほう‿が いい‿です。",
+      "meaning": {
+        "en": "You'd better not drink {avoid} with the medicine.",
+        "ms": "Lebih baik jangan minum {avoid} bersama ubat."
+      }
+    },
+    {
+      "text": "{熱|ねつ}‿が ない‿と、{青|あお}い {薬|くすり}‿は {飲|の}まなくて‿も いい‿です。",
+      "meaning": {
+        "en": "If you have no fever, you don't have to take the blue medicine.",
+        "ms": "Jika tidak demam, anda tidak perlu makan ubat biru."
+      }
+    },
+    {
+      "text": "{白|しろ}い {薬|くすり}‿は {days} {続|つづ}けなければ なりません。すぐ やめて‿は いけません。",
+      "meaning": {
+        "en": "You must keep taking the white medicine for {days}. You must not stop early.",
+        "ms": "Anda mesti meneruskan ubat putih selama {days}. Jangan berhenti awal."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "times",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many times a day is the white medicine?",
+          "ja": "白い薬は一日に何回飲みますか。",
+          "ms": "Berapa kali sehari ubat putih dimakan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is the blue medicine taken?",
+          "ja": "青い薬はいつ飲みますか。",
+          "ms": "Bilakah ubat biru dimakan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "avoid",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is better not to drink with it?",
+          "ja": "いっしょに飲まないほうがいい物は何ですか。",
+          "ms": "Apakah yang lebih baik tidak diminum bersama ubat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "days",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long is the white medicine?",
+          "ja": "白い薬は何日続けますか。",
+          "ms": "Berapa hari ubat putih mesti diteruskan?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "times",
+      "q": {
+        "text": "{白|しろ}い {薬|くすり}‿は {一日|ついたち}‿に {times} {飲|の}みます。",
+        "meaning": {
+          "en": "The white medicine is taken {times} a day.",
+          "ja": "白い薬は一日に{times}飲みます。",
+          "ms": "Ubat putih dimakan {times} sehari."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "days",
+      "q": {
+        "text": "{白|しろ}い {薬|くすり}‿は {days} {飲|の}みます。",
+        "meaning": {
+          "en": "The white medicine is taken for {days}.",
+          "ja": "白い薬は{days}飲みます。",
+          "ms": "Ubat putih dimakan selama {days}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why shouldn't Mei drive?",
+          "ja": "どうして運転しないほうがいいですか。",
+          "ms": "Mengapakah Mei tidak patut memandu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{熱|ねつ}‿が {出|で}ます。",
+          "meaning": {
+            "en": "She gets a fever.",
+            "ja": "熱が出ます。",
+            "ms": "Dia demam."
+          }
+        },
+        {
+          "text": "{眠|ねむ}く なります。",
+          "meaning": {
+            "en": "She gets sleepy.",
+            "ja": "眠くなります。",
+            "ms": "Dia mengantuk."
+          }
+        },
+        {
+          "text": "{目|め}‿が {痛|いた}く なります。",
+          "meaning": {
+            "en": "Her eyes hurt.",
+            "ja": "目が痛くなります。",
+            "ms": "Matanya sakit."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is the blue medicine not needed?",
+          "ja": "青い薬は、いつ飲まなくてもいいですか。",
+          "ms": "Bilakah ubat biru tidak perlu dimakan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{熱|ねつ}‿が ありません。",
+          "meaning": {
+            "en": "When there is no fever.",
+            "ja": "熱がないとき。",
+            "ms": "Apabila tidak demam."
+          }
+        },
+        {
+          "text": "おなか‿が {痛|いた}い‿です。",
+          "meaning": {
+            "en": "When her stomach hurts.",
+            "ja": "おなかが痛いとき。",
+            "ms": "Apabila perutnya sakit."
+          }
+        },
+        {
+          "text": "{水|みず}‿が ありません。",
+          "meaning": {
+            "en": "When there is no water.",
+            "ja": "水がないとき。",
+            "ms": "Apabila tiada air."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

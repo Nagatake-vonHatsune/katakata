@@ -1,0 +1,1261 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c18",
+  "chapter": 18,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{週末|しゅうまつ}‿は どう‿でしたか",
+    "ja": "週末の話・聞いた話",
+    "ms": "Cerita hujung minggu"
+  },
+  "can": {
+    "en": "Tell a story from start to finish, pass on what people said and what you heard, say what you can do now that you couldn't before, and keep a conversation going.",
+    "ja": "始めから終わりまで話をし、人が言ったことや聞いたことを伝え、できるようになったことを言い、会話を続けることができます。",
+    "ms": "Bercerita dari awal hingga akhir, menyampaikan kata orang dan apa yang didengar, menyatakan apa yang sudah boleh dibuat, dan meneruskan perbualan."
+  },
+  "cards": [
+    {
+      "id": "ja-c18-001",
+      "text": "{伝|つた}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass on, tell",
+        "ja": "聞いたことを、ほかの人に言うこと",
+        "ms": "menyampaikan, memberitahu"
+      }
+    },
+    {
+      "id": "ja-c18-002",
+      "text": "{聞|き}こえます",
+      "pos": "verb",
+      "meaning": {
+        "en": "can be heard",
+        "ja": "音が耳に入ること",
+        "ms": "kedengaran"
+      },
+      "note": {
+        "en": "The sound takes が: {歌|うた}が {聞|き}こえます.",
+        "ja": "音に「が」を付けます。",
+        "ms": "Bunyi diikuti が: {歌|うた}が {聞|き}こえます."
+      }
+    },
+    {
+      "id": "ja-c18-003",
+      "text": "{見|み}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "can be seen",
+        "ja": "物が目に入ること",
+        "ms": "kelihatan, nampak"
+      },
+      "note": {
+        "en": "It is there to see, with no effort: {海|うみ}が {見|み}えます.",
+        "ja": "目に入るときに使います。",
+        "ms": "Nampak dengan sendirinya: {海|うみ}が {見|み}えます."
+      }
+    },
+    {
+      "id": "ja-c18-004",
+      "text": "{信|しん}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "believe",
+        "ja": "本当だと思うこと",
+        "ms": "percaya"
+      }
+    },
+    {
+      "id": "ja-c18-005",
+      "text": "{感|かん}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "feel",
+        "ja": "心や体で、何かがわかること",
+        "ms": "rasa"
+      }
+    },
+    {
+      "id": "ja-c18-006",
+      "text": "{過|す}ごします",
+      "pos": "verb",
+      "meaning": {
+        "en": "spend (time)",
+        "ja": "時間を使うこと",
+        "ms": "meluangkan (masa)"
+      }
+    },
+    {
+      "id": "ja-c18-007",
+      "text": "{増|ふ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "increase",
+        "ja": "多くなること",
+        "ms": "bertambah"
+      },
+      "near": [
+        "{減|へ}ります"
+      ]
+    },
+    {
+      "id": "ja-c18-008",
+      "text": "{減|へ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "decrease",
+        "ja": "少なくなること",
+        "ms": "berkurang"
+      },
+      "near": [
+        "{増|ふ}えます"
+      ]
+    },
+    {
+      "id": "ja-c18-009",
+      "text": "{慣|な}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get used to",
+        "ja": "何度もして、難しくなくなること",
+        "ms": "biasa (dengan)"
+      },
+      "note": {
+        "en": "With に: {新|あたら}しい {仕事|しごと}に {慣|な}れました.",
+        "ja": "「〜に慣れます」と使います。",
+        "ms": "Dengan に: {新|あたら}しい {仕事|しごと}に {慣|な}れました."
+      }
+    },
+    {
+      "id": "ja-c18-010",
+      "text": "{比|くら}べます",
+      "pos": "verb",
+      "meaning": {
+        "en": "compare",
+        "ja": "二つの物を見て、ちがいを考えること",
+        "ms": "membandingkan"
+      }
+    },
+    {
+      "id": "ja-c18-011",
+      "text": "{頑張|がんば}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "do your best, work hard",
+        "ja": "大変でも、やめないで続けること",
+        "ms": "berusaha bersungguh-sungguh"
+      }
+    },
+    {
+      "id": "ja-c18-012",
+      "text": "{受|う}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (an exam, a lesson)",
+        "ja": "試験や授業に出ること",
+        "ms": "mengambil (peperiksaan, kelas)"
+      }
+    },
+    {
+      "id": "ja-c18-013",
+      "text": "{合格|ごうかく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass (an exam)",
+        "ja": "試験で、いい結果になること",
+        "ms": "lulus"
+      },
+      "note": {
+        "en": "With に: {試験|しけん}に {合格|ごうかく}しました.",
+        "ja": "「試験に合格します」と使います。",
+        "ms": "Dengan に: {試験|しけん}に {合格|ごうかく}しました."
+      }
+    },
+    {
+      "id": "ja-c18-014",
+      "text": "{卒業|そつぎょう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "graduate",
+        "ja": "学校の勉強が全部終わること",
+        "ms": "tamat pengajian"
+      }
+    },
+    {
+      "id": "ja-c18-015",
+      "text": "{驚|おどろ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be surprised, be astonished",
+        "ja": "知らなかったことを聞いて、「えっ」と思うこと",
+        "ms": "terkejut, hairan"
+      },
+      "note": {
+        "en": "The same as びっくりします, a little more formal.",
+        "ja": "「びっくりします」より、少しかたい言い方です。",
+        "ms": "Sama seperti びっくりします, sedikit lebih formal."
+      }
+    },
+    {
+      "id": "ja-c18-016",
+      "text": "{試験|しけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "exam",
+        "ja": "どのぐらいできるか、調べること",
+        "ms": "peperiksaan"
+      }
+    },
+    {
+      "id": "ja-c18-017",
+      "text": "ニュース",
+      "pos": "noun",
+      "meaning": {
+        "en": "news",
+        "ja": "テレビなどで伝える、新しい出来事",
+        "ms": "berita"
+      }
+    },
+    {
+      "id": "ja-c18-018",
+      "text": "うわさ",
+      "pos": "noun",
+      "meaning": {
+        "en": "rumour",
+        "ja": "本当かどうかわからない、みんなが言っている話",
+        "ms": "khabar angin"
+      }
+    },
+    {
+      "id": "ja-c18-019",
+      "text": "{意味|いみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "meaning",
+        "ja": "ことばや文が言っていること",
+        "ms": "maksud, erti"
+      }
+    },
+    {
+      "id": "ja-c18-020",
+      "text": "{単語|たんご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "word, vocabulary",
+        "ja": "「水」「食べます」のような、一つのことば",
+        "ms": "perkataan, kosa kata"
+      }
+    },
+    {
+      "id": "ja-c18-021",
+      "text": "{会話|かいわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "conversation",
+        "ja": "二人か、もっと多い人で話すこと",
+        "ms": "perbualan"
+      }
+    },
+    {
+      "id": "ja-c18-022",
+      "text": "{日記|にっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "diary",
+        "ja": "その日のことを、毎日書く物",
+        "ms": "diari"
+      }
+    },
+    {
+      "id": "ja-c18-023",
+      "text": "{理由|りゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reason",
+        "ja": "「どうして」の答え",
+        "ms": "sebab, alasan"
+      }
+    },
+    {
+      "id": "ja-c18-024",
+      "text": "{最後|さいご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the end, last",
+        "ja": "いちばん後",
+        "ms": "akhir, terakhir"
+      }
+    },
+    {
+      "id": "ja-c18-025",
+      "text": "{昔|むかし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "long ago, the old days",
+        "ja": "ずっと前のこと",
+        "ms": "dahulu, zaman dahulu"
+      }
+    },
+    {
+      "id": "ja-c18-026",
+      "text": "ころ",
+      "pos": "noun",
+      "meaning": {
+        "en": "the time when",
+        "ja": "その時の、だいたいの時間",
+        "ms": "masa, waktu (dahulu)"
+      },
+      "note": {
+        "en": "With の or a plain verb: {子|こ}どもの ころ, {日本|にほん}に {住|す}んで いた ころ.",
+        "ja": "「子どものころ」「住んでいたころ」と使います。",
+        "ms": "Dengan の atau kata kerja biasa: {子|こ}どもの ころ."
+      }
+    },
+    {
+      "id": "ja-c18-027",
+      "text": "{将来|しょうらい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the future (your own)",
+        "ja": "これから先の時間",
+        "ms": "masa depan"
+      }
+    },
+    {
+      "id": "ja-c18-028",
+      "text": "{夢|ゆめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dream",
+        "ja": "将来したいこと。寝ているときに見る話",
+        "ms": "impian, mimpi"
+      }
+    },
+    {
+      "id": "ja-c18-029",
+      "text": "{目標|もくひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "goal, target",
+        "ja": "頑張って、そこまで行きたい所",
+        "ms": "matlamat"
+      }
+    },
+    {
+      "id": "ja-c18-030",
+      "text": "{自信|じしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "confidence",
+        "ja": "「わたしはできる」と思う気持ち",
+        "ms": "keyakinan diri"
+      }
+    },
+    {
+      "id": "ja-c18-031",
+      "text": "{留学|りゅうがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "studying abroad",
+        "ja": "外国の学校で勉強すること",
+        "ms": "belajar di luar negara"
+      },
+      "note": {
+        "en": "Add します: {日本|にほん}へ {留学|りゅうがく}します.",
+        "ja": "「日本へ留学します」と使います。",
+        "ms": "Tambah します: {日本|にほん}へ {留学|りゅうがく}します."
+      }
+    },
+    {
+      "id": "ja-c18-032",
+      "text": "{転職|てんしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a change of job",
+        "ja": "今の会社をやめて、ほかの会社に入ること",
+        "ms": "pertukaran kerja"
+      },
+      "note": {
+        "en": "Add します: {転職|てんしょく}しました.",
+        "ja": "「転職しました」と使います。",
+        "ms": "Tambah します: {転職|てんしょく}しました."
+      }
+    },
+    {
+      "id": "ja-c18-033",
+      "text": "そうです",
+      "pos": "particle",
+      "meaning": {
+        "en": "I hear, they say",
+        "ja": "人から聞いたことを、ほかの人に言うとき",
+        "ms": "katanya, dengar kata"
+      },
+      "note": {
+        "en": "After the plain form: {来|く}るそうです. After a noun, だ: {本当|ほんとう}だそうです.",
+        "ja": "普通の形の後に付けます：来るそうです、本当だそうです。",
+        "ms": "Selepas bentuk biasa: {来|く}るそうです. Selepas kata nama, だ: {本当|ほんとう}だそうです."
+      }
+    },
+    {
+      "id": "ja-c18-034",
+      "text": "か どうか",
+      "pos": "particle",
+      "meaning": {
+        "en": "whether (or not)",
+        "ja": "「はい」か「いいえ」か、わからないとき",
+        "ms": "sama ada … atau tidak"
+      },
+      "note": {
+        "en": "For yes-or-no questions. After a question word, か is enough: {何時|なんじ}に {来|く}るか.",
+        "ja": "「はい・いいえ」の質問に使います。質問のことばの後は「か」だけです。",
+        "ms": "Untuk soalan ya atau tidak. Selepas kata tanya, か sahaja: {何時|なんじ}に {来|く}るか."
+      }
+    },
+    {
+      "id": "ja-c18-035",
+      "text": "ように",
+      "pos": "particle",
+      "meaning": {
+        "en": "so that, to the point that",
+        "ja": "前とちがって、できるとき",
+        "ms": "sehingga (boleh), supaya"
+      },
+      "note": {
+        "en": "ように なりました: it has come to be so. {話|はな}せる ように なりました.",
+        "ja": "「〜ようになりました」と使います。",
+        "ms": "ように なりました: sudah menjadi begitu."
+      }
+    },
+    {
+      "id": "ja-c18-036",
+      "text": "ために",
+      "pos": "particle",
+      "meaning": {
+        "en": "in order to, for",
+        "ja": "何がしたくて、それをするか",
+        "ms": "untuk, demi"
+      },
+      "note": {
+        "en": "A plain verb goes straight in; a noun takes の: {家族|かぞく}の ために.",
+        "ja": "名詞には「の」を付けます。",
+        "ms": "Kata kerja biasa terus; kata nama dengan の: {家族|かぞく}の ために."
+      }
+    },
+    {
+      "id": "ja-c18-037",
+      "text": "{実|じつ}は",
+      "pos": "adverb",
+      "meaning": {
+        "en": "actually, to tell the truth",
+        "ja": "大切な話や、知らない話を始めるとき",
+        "ms": "sebenarnya"
+      }
+    },
+    {
+      "id": "ja-c18-038",
+      "text": "なるほど",
+      "pos": "interjection",
+      "meaning": {
+        "en": "I see, that makes sense",
+        "ja": "理由を聞いて、よくわかったとき",
+        "ms": "oh begitu, patutlah"
+      },
+      "note": {
+        "en": "Said to friends and colleagues. To the manager, そうなんですか is safer.",
+        "ja": "友だちや同僚に使います。上の人には「そうなんですか」がいいです。",
+        "ms": "Untuk kawan dan rakan sekerja. Kepada ketua, そうなんですか lebih selamat."
+      }
+    },
+    {
+      "id": "ja-c18-039",
+      "text": "へえ",
+      "pos": "interjection",
+      "meaning": {
+        "en": "Oh, really? (surprised)",
+        "ja": "知らなかったことを聞いたとき",
+        "ms": "Oh, ya? (terkejut)"
+      }
+    },
+    {
+      "id": "ja-c18-040",
+      "text": "そうなんですか",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Is that so? I didn't know.",
+        "ja": "初めて聞いた話に、答えることば",
+        "ms": "Oh, begitu? Saya tidak tahu."
+      }
+    },
+    {
+      "id": "ja-c18-041",
+      "text": "えっと",
+      "pos": "interjection",
+      "meaning": {
+        "en": "um, let me see",
+        "ja": "次のことばを考えるとき",
+        "ms": "err, nanti kejap"
+      }
+    },
+    {
+      "id": "ja-c18-042",
+      "text": "たとえば",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for example",
+        "ja": "一つ、二つ、名前を出して説明するとき",
+        "ms": "contohnya"
+      }
+    },
+    {
+      "id": "ja-c18-043",
+      "text": "ところで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "by the way",
+        "ja": "ほかの話を始めるとき",
+        "ms": "oh ya, bercakap tentang hal lain"
+      }
+    },
+    {
+      "id": "ja-c18-044",
+      "text": "それに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "besides, what's more",
+        "ja": "もう一つ、理由や説明を言うとき",
+        "ms": "lagipun, tambahan pula"
+      }
+    },
+    {
+      "id": "ja-c18-045",
+      "text": "{結局|けっきょく}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in the end, after all",
+        "ja": "いろいろあって、最後にそうなったとき",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "ja-c18-046",
+      "text": "{特|とく}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "especially",
+        "ja": "ほかの物より、もっと",
+        "ms": "terutamanya"
+      }
+    },
+    {
+      "id": "ja-c18-047",
+      "text": "{寂|さび}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "lonely, sad to miss someone",
+        "ja": "人がいなくて、悲しい気持ち",
+        "ms": "sunyi, sedih berpisah"
+      }
+    },
+    {
+      "id": "ja-c18-048",
+      "text": "{正|ただ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "right, correct",
+        "ja": "まちがいがないようす",
+        "ms": "betul"
+      }
+    },
+    {
+      "id": "ja-c18-049",
+      "text": "うらやましい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "envious, “lucky you”",
+        "ja": "「わたしもそうなりたい」と思う気持ち",
+        "ms": "cemburu, “untungnya awak”"
+      }
+    },
+    {
+      "id": "ja-c18-050",
+      "text": "つまらない",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "boring",
+        "ja": "面白くないようす",
+        "ms": "membosankan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c18-f01",
+      "pattern": "___と {言|い}って いました。",
+      "sentences": [
+        {
+          "text": "{先生|せんせい}‿は {来月|らいげつ} {日本|にほん}‿へ {帰|かえ}る‿と {言|い}って いました。",
+          "meaning": {
+            "en": "The teacher said they're going back to Japan next month.",
+            "ja": "昔の先生に会って、聞いたことです",
+            "ms": "Cikgu kata cikgu akan balik ke Jepun bulan depan."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿は {少|すこ}し {遅|おく}れる‿と {言|い}って いました。",
+          "meaning": {
+            "en": "Kimura-san said they'd be a little late.",
+            "ja": "会議の前に、みんなに伝えます",
+            "ms": "Kimura-san kata akan lewat sedikit."
+          }
+        },
+        {
+          "text": "{妹|いもうと}‿は {映画|えいが}‿が つまらなかった‿と {言|い}って いました。",
+          "meaning": {
+            "en": "My sister said the film was boring.",
+            "ja": "家族が見た物の話です",
+            "ms": "Adik saya kata filem itu membosankan."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿は {明日|あした} {会社|かいしゃ}‿に {来|こ}ない‿と {言|い}って いました。",
+          "meaning": {
+            "en": "The manager said they won't be in tomorrow.",
+            "ja": "電話をかけてきた人に答えます",
+            "ms": "Ketua jabatan kata tidak akan datang ke pejabat esok."
+          }
+        },
+        {
+          "text": "{医者|いしゃ}‿は もう {大丈夫|だいじょうぶ}‿だと {言|い}って いました。",
+          "meaning": {
+            "en": "The doctor said I'm fine now.",
+            "ja": "病院から帰って、家族に話します",
+            "ms": "Doktor kata saya sudah sihat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f02",
+      "pattern": "___そうです。",
+      "sentences": [
+        {
+          "text": "ニュース‿で {見|み}ました。{明日|あした}‿は {台風|たいふう}‿が {来|く}るそうです。",
+          "meaning": {
+            "en": "I saw it on the news. They say a typhoon is coming tomorrow.",
+            "ja": "テレビで知ったことを伝えます",
+            "ms": "Saya nampak di berita. Katanya taufan akan datang esok."
+          }
+        },
+        {
+          "text": "{佐藤|さとう}さん‿は {会社|かいしゃ}‿を やめるそうです。",
+          "meaning": {
+            "en": "I hear Sato-san is leaving the company.",
+            "ja": "同僚から聞いた話です",
+            "ms": "Dengar kata Sato-san akan berhenti kerja."
+          }
+        },
+        {
+          "text": "あ‿の {店|みせ}‿の ラーメン‿は とても おいしいそうです。",
+          "meaning": {
+            "en": "They say the ramen at that place is really good.",
+            "ja": "まだ食べたことがありません",
+            "ms": "Katanya ramen di kedai itu sangat sedap."
+          }
+        },
+        {
+          "text": "{昔|むかし}、ここ‿は {学校|がっこう}‿だったそうです。",
+          "meaning": {
+            "en": "I'm told this used to be a school.",
+            "ja": "近所の人に教えてもらいました",
+            "ms": "Katanya dahulu tempat ini sebuah sekolah."
+          }
+        },
+        {
+          "text": "{弟|おとうと}さん‿は {試験|しけん}‿に {合格|ごうかく}したそうです‿ね。",
+          "meaning": {
+            "en": "I hear your brother passed his exam.",
+            "ja": "いいことを聞いて、友だちに言います",
+            "ms": "Dengar kata adik awak lulus peperiksaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f03",
+      "pattern": "___か(どうか)、わかりません。",
+      "sentences": [
+        {
+          "text": "うわさ‿が {本当|ほんとう}‿か どうか、わかりません。",
+          "meaning": {
+            "en": "I don't know whether the rumour is true.",
+            "ja": "聞いた話を、すぐ信じません",
+            "ms": "Saya tidak tahu sama ada khabar angin itu betul."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿が {来|く}る‿か どうか、{聞|き}いて みます。",
+          "meaning": {
+            "en": "I'll ask whether Tanaka-san is coming.",
+            "ja": "パーティーの準備をしています",
+            "ms": "Saya akan tanya sama ada Tanaka-san akan datang."
+          }
+        },
+        {
+          "text": "パーティー‿が {何時|なんじ}‿に {始|はじ}まる‿か、{知|し}って います‿か。",
+          "meaning": {
+            "en": "Do you know what time the party starts?",
+            "ja": "行く前に、友だちに聞きます",
+            "ms": "Awak tahu pukul berapa majlis itu bermula?"
+          }
+        },
+        {
+          "text": "どうして {泣|な}いて いる‿か、わかりません。",
+          "meaning": {
+            "en": "I don't know why they're crying.",
+            "ja": "子どもを見て、困っています",
+            "ms": "Saya tidak tahu mengapa dia menangis."
+          }
+        },
+        {
+          "text": "この {単語|たんご}‿が {正|ただ}しい‿か どうか、{見|み}て ください。",
+          "meaning": {
+            "en": "Please check whether this word is right.",
+            "ja": "書いた物を、先生に渡します",
+            "ms": "Tolong semak sama ada perkataan ini betul."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f04",
+      "pattern": "___ように なりました。",
+      "sentences": [
+        {
+          "text": "{日本|にほん}{語|ご}‿で {電話|でんわ}‿が できる ように なりました。",
+          "meaning": {
+            "en": "I can make phone calls in Japanese now.",
+            "ja": "去年は、こわくてできませんでした",
+            "ms": "Sekarang saya sudah boleh menelefon dalam bahasa Jepun."
+          }
+        },
+        {
+          "text": "{漢字|かんじ}‿が {読|よ}める ように なりました。",
+          "meaning": {
+            "en": "I can read kanji now.",
+            "ja": "毎日、少し勉強しました",
+            "ms": "Sekarang saya sudah boleh membaca kanji."
+          }
+        },
+        {
+          "text": "ニュース‿の {意味|いみ}‿が わかる ように なりました。",
+          "meaning": {
+            "en": "I've come to understand the news.",
+            "ja": "前は、全然わかりませんでした",
+            "ms": "Saya sudah faham maksud berita."
+          }
+        },
+        {
+          "text": "{息子|むすこ}‿は {毎朝|まいあさ} {一人|ひとり}で {起|お}きる ように なりました。",
+          "meaning": {
+            "en": "My son gets up by himself every morning now.",
+            "ja": "前は、わたしが起こしていました",
+            "ms": "Anak lelaki saya sekarang bangun sendiri setiap pagi."
+          }
+        },
+        {
+          "text": "{料理|りょうり}‿が {楽|たの}しい‿と {思|おも}う ように なりました。",
+          "meaning": {
+            "en": "I've come to enjoy cooking.",
+            "ja": "前は好きじゃありませんでした",
+            "ms": "Saya mula rasa memasak itu menyeronokkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f05",
+      "pattern": "___ために、",
+      "sentences": [
+        {
+          "text": "{試験|しけん}‿に {合格|ごうかく}する ために、{毎日|まいにち} {二|に}{時間|じかん} {勉強|べんきょう}して います。",
+          "meaning": {
+            "en": "I study two hours a day to pass the exam.",
+            "ja": "頑張っている理由です",
+            "ms": "Saya belajar dua jam sehari untuk lulus peperiksaan."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿の ために、{早|はや}く {帰|かえ}ります。",
+          "meaning": {
+            "en": "I go home early for my family.",
+            "ja": "残業を断る理由です",
+            "ms": "Saya balik awal demi keluarga."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿で {働|はたら}く ために、{日本|にほん}{語|ご}‿を {習|なら}って います。",
+          "meaning": {
+            "en": "I'm learning Japanese in order to work in Japan.",
+            "ja": "将来の夢の話です",
+            "ms": "Saya belajar bahasa Jepun untuk bekerja di Jepun."
+          }
+        },
+        {
+          "text": "{体|からだ}‿の ために、エレベーター‿に {乗|の}らないで {歩|ある}きます。",
+          "meaning": {
+            "en": "For my health I walk and don't take the lift.",
+            "ja": "運動をする時間がありません",
+            "ms": "Demi kesihatan, saya berjalan dan tidak naik lif."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿に {会|あ}う ために、{京都|きょうと}‿まで {行|い}きました。",
+          "meaning": {
+            "en": "I went all the way to Kyoto to see a friend.",
+            "ja": "週末の話をしています",
+            "ms": "Saya pergi sampai ke Kyoto untuk berjumpa kawan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f06",
+      "pattern": "___ば、",
+      "sentences": [
+        {
+          "text": "{毎日|まいにち} {話|はな}せば、すぐ {慣|な}れます‿よ。",
+          "meaning": {
+            "en": "If you speak every day, you'll soon get used to it.",
+            "ja": "会話が苦手な友だちに言います",
+            "ms": "Kalau bercakap setiap hari, awak akan cepat biasa."
+          }
+        },
+        {
+          "text": "{急|いそ}げば、まだ {間|ま}に{合|あ}います。",
+          "meaning": {
+            "en": "If we hurry, we can still make it.",
+            "ja": "電車の時間まで五分です",
+            "ms": "Kalau cepat, kita masih sempat."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿に {聞|き}けば、わかります‿よ。",
+          "meaning": {
+            "en": "If you ask the teacher, you'll find out.",
+            "ja": "意味がわからない人に言います",
+            "ms": "Kalau tanya cikgu, awak akan tahu."
+          }
+        },
+        {
+          "text": "{安|やす}ければ、{買|か}おう‿と {思|おも}って います。",
+          "meaning": {
+            "en": "If it's cheap, I'm thinking of buying it.",
+            "ja": "店へ行く前に話します",
+            "ms": "Kalau murah, saya bercadang membelinya."
+          }
+        },
+        {
+          "text": "どう すれば、{上手|じょうず}‿に なります‿か。",
+          "meaning": {
+            "en": "What do I have to do to get good at it?",
+            "ja": "できる人に、やり方を聞きます",
+            "ms": "Bagaimana caranya untuk menjadi mahir?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f07",
+      "pattern": "___ことに しました。",
+      "sentences": [
+        {
+          "text": "{来年|らいねん} {日本|にほん}‿へ {留学|りゅうがく}する こと‿に しました。",
+          "meaning": {
+            "en": "I've decided to study in Japan next year.",
+            "ja": "両親と長い間話しました",
+            "ms": "Saya sudah memutuskan untuk belajar di Jepun tahun depan."
+          }
+        },
+        {
+          "text": "{毎晩|まいばん} {日記|にっき}‿を {書|か}く こと‿に しました。",
+          "meaning": {
+            "en": "I've decided to write a diary every night.",
+            "ja": "新しい年に始めることです",
+            "ms": "Saya sudah memutuskan untuk menulis diari setiap malam."
+          }
+        },
+        {
+          "text": "{夜|よる}‿は コーヒー‿を {飲|の}まない こと‿に しました。",
+          "meaning": {
+            "en": "I've decided not to drink coffee at night.",
+            "ja": "最近、よく寝られませんでした",
+            "ms": "Saya sudah memutuskan untuk tidak minum kopi pada waktu malam."
+          }
+        },
+        {
+          "text": "{結局|けっきょく}、{転職|てんしょく}しない こと‿に しました。",
+          "meaning": {
+            "en": "In the end I decided not to change jobs.",
+            "ja": "今の会社の人が好きです",
+            "ms": "Akhirnya saya memutuskan untuk tidak bertukar kerja."
+          }
+        },
+        {
+          "text": "みんな‿で {先生|せんせい}‿に プレゼント‿を あげる こと‿に しました。",
+          "meaning": {
+            "en": "We've all decided to give the teacher a present.",
+            "ja": "先生の最後の授業の話です",
+            "ms": "Kami semua memutuskan untuk memberi hadiah kepada cikgu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c18-f08",
+      "pattern": "そうなんですか。それで、___",
+      "sentences": [
+        {
+          "text": "そうなんですか。それで、どう しました‿か。",
+          "meaning": {
+            "en": "Really? So what did you do?",
+            "ja": "話の続きが聞きたいです",
+            "ms": "Oh, begitu? Jadi, awak buat apa?"
+          }
+        },
+        {
+          "text": "へえ、すごい‿ですね。それで、だれ‿が {助|たす}けて くれました‿か。",
+          "meaning": {
+            "en": "Wow, that's amazing. So who helped you?",
+            "ja": "事故の話を聞いています",
+            "ms": "Wah, hebatnya. Jadi, siapa yang membantu awak?"
+          }
+        },
+        {
+          "text": "なるほど。それで、{遅|おく}れた‿んですね。",
+          "meaning": {
+            "en": "I see. So that's why you were late.",
+            "ja": "電車が止まった話を聞きました",
+            "ms": "Oh, begitu. Patutlah awak lewat."
+          }
+        },
+        {
+          "text": "そうなんですか。それ‿は {大変|たいへん}‿でしたね。",
+          "meaning": {
+            "en": "Really? That must have been hard.",
+            "ja": "同僚の家の水漏れの話です",
+            "ms": "Oh, begitu? Tentu susah."
+          }
+        },
+        {
+          "text": "へえ、そうなんですか。{知|し}りませんでした。",
+          "meaning": {
+            "en": "Oh, is that so? I didn't know.",
+            "ja": "新しいことを教えてもらいました",
+            "ms": "Oh, ya? Saya tidak tahu."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Monday morning at the office",
+      "ja": "月曜日の朝、会社で",
+      "ms": "Pagi Isnin di pejabat"
+    },
+    "lines": [
+      {
+        "id": "ja-c18-s01",
+        "speaker": "{木村|きむら}",
+        "text": "ファラさん、おはようございます。{週末|しゅうまつ}‿は どう‿でしたか。",
+        "meaning": {
+          "en": "Good morning, Farah-san. How was your weekend?",
+          "ms": "Selamat pagi, Farah-san. Bagaimana hujung minggu awak?"
+        }
+      },
+      {
+        "id": "ja-c18-s02",
+        "speaker": "ファラ",
+        "text": "おはようございます。{実|じつ}は、{電車|でんしゃ}‿で {昔|むかし}‿の {日本|にほん}{語|ご}‿の {先生|せんせい}‿に {会|あ}った‿んです。",
+        "meaning": {
+          "en": "Good morning. Actually, I ran into my old Japanese teacher on the train.",
+          "ms": "Selamat pagi. Sebenarnya, saya terjumpa cikgu bahasa Jepun saya yang dahulu di dalam tren."
+        },
+        "wrong": [
+          {
+            "text": "おはようございます。{実|じつ}は、{電車|でんしゃ}‿で {来年|らいねん}‿の {先生|せんせい}‿に {会|あ}った‿んです。",
+            "why": {
+              "en": "A teacher from the past is {昔|むかし}の {先生|せんせい}.",
+              "ja": "前に習った先生は「昔の先生」です。",
+              "ms": "Guru yang dahulu ialah {昔|むかし}の {先生|せんせい}."
+            }
+          },
+          {
+            "text": "おやすみなさい。ところで、{週末|しゅうまつ}‿は {月曜日|げつようび}‿です。",
+            "why": {
+              "en": "It is morning, and he asked what you did.",
+              "ja": "朝です。何をしたか聞かれました。",
+              "ms": "Waktu pagi, dan dia bertanya apa yang awak buat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s03",
+        "speaker": "{木村|きむら}",
+        "text": "へえ、そうなんですか。{先生|せんせい}‿は {元気|げんき}‿でしたか。",
+        "meaning": {
+          "en": "Oh, really? Was the teacher well?",
+          "ms": "Oh, ya? Cikgu sihat?"
+        },
+        "wrong": [
+          {
+            "text": "へえ、そうなんですか。{先生|せんせい}‿は おいしかった‿ですか。",
+            "why": {
+              "en": "おいしい is for food.",
+              "ja": "「おいしい」は食べ物に使います。",
+              "ms": "おいしい untuk makanan."
+            }
+          },
+          {
+            "text": "なるほど。{先生|せんせい}‿は いくら‿でしたか。",
+            "why": {
+              "en": "いくら asks for a price.",
+              "ja": "「いくら」は値段を聞くことばです。",
+              "ms": "いくら bertanya harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s04",
+        "speaker": "ファラ",
+        "text": "はい、とても。でも、{来月|らいげつ} {日本|にほん}‿へ {帰|かえ}る‿と {言|い}って いました。",
+        "meaning": {
+          "en": "Yes, very. But they said they're going back to Japan next month.",
+          "ms": "Ya, sihat. Tetapi cikgu kata akan balik ke Jepun bulan depan."
+        },
+        "wrong": [
+          {
+            "text": "はい、とても。でも、{来月|らいげつ} {日本|にほん}‿へ {帰|かえ}って {言|い}って いました。",
+            "why": {
+              "en": "What was said takes the plain form and と: {帰|かえ}ると.",
+              "ja": "言ったことは「普通の形＋と」です。",
+              "ms": "Kata-kata orang: bentuk biasa dan と: {帰|かえ}ると."
+            }
+          },
+          {
+            "text": "はい、とても。でも、{先月|せんげつ} {日本|にほん}‿へ {行|い}くそうです。",
+            "why": {
+              "en": "{先月|せんげつ} is over, so {行|い}く does not fit.",
+              "ja": "「先月」は終わったので、「行く」は合いません。",
+              "ms": "{先月|せんげつ} sudah berlalu, jadi {行|い}く tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s05",
+        "speaker": "{木村|きむら}",
+        "text": "そうです‿か。それ‿は {寂|さび}しい‿ですね。もう {会|あ}えない‿んですか。",
+        "meaning": {
+          "en": "I see. You'll miss them. Won't you be able to meet again?",
+          "ms": "Oh. Tentu sedih. Awak tidak dapat berjumpa lagi?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。それ‿は おめでとうございます。",
+            "why": {
+              "en": "It is sad news for Farah.",
+              "ja": "ファラさんには寂しい話です。",
+              "ms": "Ini berita sedih bagi Farah."
+            }
+          },
+          {
+            "text": "そうです‿か。それ‿は つまらない‿ですね。",
+            "why": {
+              "en": "つまらない says her story is boring.",
+              "ja": "「つまらない」は、話が面白くないという意味になります。",
+              "ms": "つまらない bermaksud ceritanya membosankan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s06",
+        "speaker": "ファラ",
+        "text": "まだ {会|あ}えます。{帰|かえ}る {前|まえ}‿に、みんな‿で パーティー‿を する こと‿に しました。",
+        "meaning": {
+          "en": "I still can. We've decided to have a party before they leave.",
+          "ms": "Masih boleh. Kami memutuskan untuk mengadakan jamuan sebelum cikgu balik."
+        },
+        "wrong": [
+          {
+            "text": "まだ {会|あ}えます。{帰|かえ}った {前|まえ}‿に、パーティー‿を します。",
+            "why": {
+              "en": "Before {前|まえ}に, the dictionary form: {帰|かえ}る {前|まえ}に.",
+              "ja": "「前に」の前は「帰る」です。",
+              "ms": "Sebelum {前|まえ}に, bentuk kamus: {帰|かえ}る {前|まえ}に."
+            }
+          },
+          {
+            "text": "まだ {会|あ}えます。パーティー‿を やめる こと‿に しました。",
+            "why": {
+              "en": "やめる calls it off, but she is planning it.",
+              "ja": "「やめる」と、パーティーがなくなります。",
+              "ms": "やめる membatalkannya, sedangkan dia merancangnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s07",
+        "speaker": "{木村|きむら}",
+        "text": "いい‿ですね。{先生|せんせい}‿が {来|こ}られる‿か どうか、もう {聞|き}きました‿か。",
+        "meaning": {
+          "en": "That's nice. Have you asked whether the teacher can come?",
+          "ms": "Bagusnya. Awak sudah tanya sama ada cikgu boleh datang?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。{先生|せんせい}‿が いつ {来|く}る‿か どうか、{聞|き}きました‿か。",
+            "why": {
+              "en": "After いつ, か is enough: いつ {来|く}るか.",
+              "ja": "「いつ」の後は「か」だけです。",
+              "ms": "Selepas いつ, か sahaja: いつ {来|く}るか."
+            }
+          },
+          {
+            "text": "いい‿ですね。{先生|せんせい}‿が {来|く}れば、{行|い}きません。",
+            "why": {
+              "en": "That says you will stay away if the teacher comes.",
+              "ja": "先生が来たら行かない、という意味になります。",
+              "ms": "Itu bermaksud awak tidak akan pergi jika cikgu datang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s08",
+        "speaker": "ファラ",
+        "text": "はい。とても {楽|たの}しみ‿に して いるそうです。{木村|きむら}さん‿も {来|き}ません‿か。",
+        "meaning": {
+          "en": "Yes. I hear they're really looking forward to it. Won't you come too, Kimura-san?",
+          "ms": "Sudah. Katanya cikgu sangat tidak sabar. Kimura-san pun datanglah."
+        },
+        "wrong": [
+          {
+            "text": "はい。とても {残念|ざんねん}‿だそうです。{木村|きむら}さん‿も {来|き}ません‿か。",
+            "why": {
+              "en": "{残念|ざんねん} means the teacher can't come.",
+              "ja": "「残念」は、来られないときのことばです。",
+              "ms": "{残念|ざんねん} bermaksud cikgu tidak dapat datang."
+            }
+          },
+          {
+            "text": "はい。とても {楽|たの}しみ‿に して いるそうです。{木村|きむら}さん‿は {来|こ}ないで ください。",
+            "why": {
+              "en": "That tells him not to come.",
+              "ja": "「来ないで」と言うと、失礼です。",
+              "ms": "Itu menyuruh dia jangan datang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s09",
+        "speaker": "{木村|きむら}",
+        "text": "ありがとうございます。{土曜日|どようび}‿なら、{行|い}けます。ファラさん、{日本|にほん}{語|ご}‿が {上手|じょうず}‿に {話|はな}せる ように なりました‿ね。",
+        "meaning": {
+          "en": "Thank you. If it's a Saturday, I can come. Farah-san, you speak Japanese really well now.",
+          "ms": "Terima kasih. Kalau Sabtu, saya boleh datang. Farah-san, awak sudah pandai bercakap bahasa Jepun."
+        },
+        "wrong": [
+          {
+            "text": "{土曜日|どようび}‿なら、{行|い}けます。{日本|にほん}{語|ご}‿が {上手|じょうず}‿に {話|はな}せない ように なりました‿ね。",
+            "why": {
+              "en": "That says she has got worse.",
+              "ja": "前より下手になった、という意味になります。",
+              "ms": "Itu bermaksud dia semakin lemah."
+            }
+          },
+          {
+            "text": "{土曜日|どようび}‿は {行|い}けません。じゃあ、{土曜日|どようび}‿に {会|あ}いましょう。",
+            "why": {
+              "en": "You can't go and still meet that day.",
+              "ja": "行けない日に会うことはできません。",
+              "ms": "Tidak boleh berjumpa pada hari yang awak tidak dapat datang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c18-s10",
+        "speaker": "ファラ",
+        "text": "ありがとうございます。{先生|せんせい}‿の ために、{日本|にほん}{語|ご}‿で {歌|うた}‿を {歌|うた}おう‿と {思|おも}って います。",
+        "meaning": {
+          "en": "Thank you. I'm thinking of singing a song in Japanese for the teacher.",
+          "ms": "Terima kasih. Saya bercadang menyanyikan lagu bahasa Jepun untuk cikgu."
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。{先生|せんせい} ために、{歌|うた}‿を {歌|うた}おう‿と {思|おも}って います。",
+            "why": {
+              "en": "A noun takes の before ために: {先生|せんせい}の ために.",
+              "ja": "名詞の後は「のために」です。",
+              "ms": "Kata nama perlukan の: {先生|せんせい}の ために."
+            }
+          },
+          {
+            "text": "ありがとうございます。{先生|せんせい}‿の ために、うわさ‿を {伝|つた}えよう‿と {思|おも}って います。",
+            "why": {
+              "en": "A rumour is no present.",
+              "ja": "うわさは、先生へのプレゼントではありません。",
+              "ms": "Khabar angin bukan hadiah untuk cikgu."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c18-001",
+      "ja-c18-002",
+      "ja-c18-003",
+      "ja-c18-009",
+      "ja-c18-011",
+      "ja-c18-012",
+      "ja-c18-013",
+      "ja-c18-016",
+      "ja-c18-018",
+      "ja-c18-019",
+      "ja-c18-023",
+      "ja-c18-024",
+      "ja-c18-033",
+      "ja-c18-034",
+      "ja-c18-035",
+      "ja-c18-036",
+      "ja-c18-037",
+      "ja-c18-038",
+      "ja-c18-039",
+      "ja-c18-040",
+      "ja-c18-042",
+      "ja-c18-043"
+    ],
+    "patterns": [
+      "ja-c18-f01",
+      "ja-c18-f02",
+      "ja-c18-f03",
+      "ja-c18-f04",
+      "ja-c18-f05",
+      "ja-c18-f06",
+      "ja-c18-f07",
+      "ja-c18-f08"
+    ]
+  }
+}

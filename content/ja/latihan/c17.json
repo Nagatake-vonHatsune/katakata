@@ -1,0 +1,1375 @@
+{
+ "slip_words": [
+  "らせません",
+  "{来|く}るれ",
+  "{書|か}くれ",
+  "{話|はな}しれ",
+  "{話|はな}すれ",
+  "{買|か}うれ",
+  "{買|か}いれ",
+  "{運転|うんてん}すれ",
+  "{運転|うんてん}しれ",
+  "{持|も}つれ",
+  "{見|み}るれ",
+  "{見|み}れる",
+  "{寝|ね}るれ",
+  "{寝|ね}ろう",
+  "{習|なら}いよう",
+  "あげろう",
+  "{行|い}くれ",
+  "{食|た}べるれ",
+  "{食|た}べれ",
+  "{来|き}れ",
+  "{行|い}きよう",
+  "しろう",
+  "{食|た}べろう",
+  "{行|い}くよう",
+  "{買|か}うよう",
+  "{帰|かえ}るよう",
+  "{来|き}ろう",
+  "みろう",
+  "{飲|の}みれ",
+  "{書|か}きれ",
+  "{言|い}いれ",
+  "あるれ",
+  "{土曜日|どようび}だなら",
+  "だなら",
+  "のなら",
+  "{誘|さそ}いよう"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c17",
+ "chapter": 17,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "💌",
+ "title": {
+  "text": "いっしょに {行|い}けますか。",
+  "meaning": {
+   "en": "What you can manage, plans, favours, “if it's …”, polite and casual",
+   "ja": "可能形、「(よ)う」、「くれる・もらう・あげる」、「なら」、友だちの言い方",
+   "ms": "Kebolehan, rancangan, pertolongan, “kalau …”, sopan dan santai"
+  }
+ },
+ "slips": {
+  "can": {
+   "en": "Can do, in one word: {行|い}けます, {飲|の}めます, {食|た}べられます, できます, {来|こ}られます.",
+   "ja": "できることは一語で「行けます、飲めます、食べられます」です。",
+   "ms": "Boleh, dalam satu perkataan: {行|い}けます, {飲|の}めます, {食|た}べられます, できます, {来|こ}られます."
+  },
+  "cannot": {
+   "en": "You can't, so the negative: {行|い}けません.",
+   "ja": "できないので「行けません」です。",
+   "ms": "Tidak boleh, jadi bentuk nafi: {行|い}けません."
+  },
+  "vol": {
+   "en": "The plain form of ましょう: {行|い}こう, {食|た}べよう, しよう, {来|こ}よう.",
+   "ja": "「ましょう」の普通の形：行こう、食べよう、しよう、来よう。",
+   "ms": "Bentuk biasa ましょう: {行|い}こう, {食|た}べよう, しよう, {来|こ}よう."
+  },
+  "kureru": {
+   "en": "Someone does it for me: くれます, and the person takes が.",
+   "ja": "人がわたしのためにするときは「くれます」、人に「が」です。",
+   "ms": "Orang lain membuatnya untuk saya: くれます, dan orangnya diikuti が."
+  },
+  "morau": {
+   "en": "I get someone to do it: もらいます, and the person takes に.",
+   "ja": "人にしてもらうときは「もらいます」、人に「に」です。",
+   "ms": "Saya mendapat pertolongan: もらいます, dan orangnya diikuti に."
+  },
+  "ageru": {
+   "en": "I do it for someone else: あげます.",
+   "ja": "わたしがほかの人のためにするときは「あげます」です。",
+   "ms": "Saya membuatnya untuk orang lain: あげます."
+  },
+  "nara": {
+   "en": "なら goes straight onto a noun: {土曜日|どようび}なら.",
+   "ja": "「なら」は名詞にそのまま付けます。",
+   "ms": "なら terus selepas kata nama: {土曜日|どようび}なら."
+  },
+  "fit": {
+   "en": "Read the rest of the sentence: does it go together?",
+   "ja": "文の後ろまで読んで、合うか考えます。",
+   "ms": "Baca hingga habis: adakah ia sepadan?"
+  },
+  "casual": {
+   "en": "To a friend, the plain form: {行|い}く, {食|た}べた.",
+   "ja": "友だちには普通の形「行く、食べた」です。",
+   "ms": "Kepada kawan, bentuk biasa: {行|い}く, {食|た}べた."
+  },
+  "polite": {
+   "en": "To the manager or a client, です and ます.",
+   "ja": "部長やお客さんには「です、ます」です。",
+   "ms": "Kepada ketua atau pelanggan: です dan ます."
+  },
+  "te": {
+   "en": "The て form comes before くれます, もらいます and あげます.",
+   "ja": "「くれます、もらいます、あげます」の前は「て」の形です。",
+   "ms": "Bentuk て sebelum くれます, もらいます dan あげます."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{土曜日|どようび}は {行|い}けます。お{酒|さけ}は {飲|の}めません。",
+   "about": {
+    "en": "Can and can't in one word",
+    "ja": "可能の形",
+    "ms": "Boleh dan tidak boleh dalam satu perkataan"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{行|い}きます → {行|い}けます ・ {飲|の}みます → {飲|の}めます ・ {食|た}べます → {食|た}べられます ・ します → できます ・ {来|き}ます → {来|こ}られます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{書|か}く ことが できます and {書|か}けます mean the same. The short one is what people say.",
+     "ja": "「書くことができます」と「書けます」は同じ意味です。話すときは短いほうをよく使います。",
+     "ms": "{書|か}く ことが できます dan {書|か}けます sama maksudnya. Yang pendek lebih kerap disebut."
+    },
+    {
+     "en": "What you can do usually takes が: {日本|にほん}{語|ご}が {話|はな}せます.",
+     "ja": "できることには、よく「が」を付けます：日本語が話せます。",
+     "ms": "Perkara yang boleh dibuat biasanya diikuti が: {日本|にほん}{語|ご}が {話|はな}せます."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{土曜日|どようび}‿なら、",
+      "{行|い}けます",
+      "。"
+     ],
+     "meaning": {
+      "en": "If it's Saturday, I can go.",
+      "ja": "都合がいい日を言います",
+      "ms": "Kalau Sabtu, saya boleh pergi."
+     },
+     "wrong": [
+      [
+       "{行|い}くれます",
+       "can"
+      ],
+      [
+       "{行|い}けません",
+       "fit"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{酒|さけ}‿は ",
+      "{飲|の}めません",
+      "。お{茶|ちゃ}‿を ください。"
+     ],
+     "meaning": {
+      "en": "I can't drink alcohol. Tea, please.",
+      "ja": "飲み物をすすめられました",
+      "ms": "Saya tidak boleh minum minuman keras. Tolong beri teh."
+     },
+     "wrong": [
+      [
+       "{飲|の}めます",
+       "cannot"
+      ],
+      [
+       "{飲|の}みれません",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{辛|から}い {物|もの}‿が ",
+      "{食|た}べられません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I can't eat spicy food.",
+      "ja": "カレーはだめだと言います",
+      "ms": "Saya tidak boleh makan makanan pedas."
+     },
+     "wrong": [
+      [
+       "{食|た}べるれません",
+       "can"
+      ],
+      [
+       "{食|た}べらせません",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした}‿の パーティー‿に ",
+      "{来|こ}られます‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Can you come to the party tomorrow?",
+      "ja": "来てほしいので聞きます",
+      "ms": "Boleh awak datang ke majlis esok?"
+     },
+     "wrong": [
+      [
+       "{来|き}れるますか",
+       "can"
+      ],
+      [
+       "{来|く}るれますか",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{漢字|かんじ}‿が {少|すこ}し ",
+      "{書|か}けます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I can write a few kanji.",
+      "ja": "勉強して、できるようになりました",
+      "ms": "Saya boleh menulis sedikit kanji."
+     },
+     "wrong": [
+      [
+       "{書|か}きれます",
+       "can"
+      ],
+      [
+       "{書|か}くれます",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿が ",
+      "{話|はな}せます‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Can you speak Japanese?",
+      "ja": "ことばの力を聞きます",
+      "ms": "Boleh awak bertutur dalam bahasa Jepun?"
+     },
+     "wrong": [
+      [
+       "{話|はな}しれますか",
+       "can"
+      ],
+      [
+       "{話|はな}すれますか",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {日|にち}‿は {仕事|しごと}‿が あって、",
+      "{行|い}けません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I have work that day, so I can't go.",
+      "ja": "残念ですが、断ります",
+      "ms": "Saya bekerja pada hari itu, jadi tidak dapat pergi."
+     },
+     "wrong": [
+      [
+       "{行|い}けます",
+       "cannot"
+      ],
+      [
+       "{行|い}くれません",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ここ‿で {切符|きっぷ}‿が ",
+      "{買|か}えます",
+      "。"
+     ],
+     "meaning": {
+      "en": "You can buy tickets here.",
+      "ja": "駅の使い方を教えます",
+      "ms": "Tiket boleh dibeli di sini."
+     },
+     "wrong": [
+      [
+       "{買|か}うれます",
+       "can"
+      ],
+      [
+       "{買|か}いれます",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{車|くるま}‿が ",
+      "{運転|うんてん}できます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I can drive.",
+      "ja": "仕事で必要なことです",
+      "ms": "Saya boleh memandu."
+     },
+     "wrong": [
+      [
+       "{運転|うんてん}すれます",
+       "can"
+      ],
+      [
+       "{運転|うんてん}しれます",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{荷物|にもつ}‿が {重|おも}すぎて、",
+      "{持|も}てません",
+      "。"
+     ],
+     "meaning": {
+      "en": "The bag is too heavy for me to carry.",
+      "ja": "一人では無理です",
+      "ms": "Beg itu terlalu berat untuk saya bawa."
+     },
+     "wrong": [
+      [
+       "{持|も}てます",
+       "cannot"
+      ],
+      [
+       "{持|も}つれません",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{窓|まど}‿から {海|うみ}‿が ",
+      "{見|み}られます",
+      "。"
+     ],
+     "meaning": {
+      "en": "You can see the sea from the window.",
+      "ja": "ホテルのいい所を言います",
+      "ms": "Laut boleh dilihat dari tingkap."
+     },
+     "wrong": [
+      [
+       "{見|み}るれます",
+       "can"
+      ],
+      [
+       "{見|み}れるます",
+       "can"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨夜|ゆうべ}‿は ",
+      "{寝|ね}られませんでした",
+      "。"
+     ],
+     "meaning": {
+      "en": "I couldn't sleep last night.",
+      "ja": "外がうるさかったです",
+      "ms": "Malam tadi saya tidak dapat tidur."
+     },
+     "wrong": [
+      [
+       "{寝|ね}られました",
+       "cannot"
+      ],
+      [
+       "{寝|ね}るれませんでした",
+       "can"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{手伝|てつだ}って くれました。{教|おし}えて もらいました。",
+   "about": {
+    "en": "Who does it for whom",
+    "ja": "くれます・もらいます・あげます",
+    "ms": "Siapa membuat untuk siapa"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{友|とも}だちが {手伝|てつだ}って くれました ・ {友|とも}だちに {手伝|てつだ}って もらいました ・ {妹|いもうと}に {貸|か}して あげました",
+   "example": 0,
+   "notes": [
+    {
+     "en": "くれます comes towards me. あげます goes away from me. もらいます is me getting it.",
+     "ja": "「くれます」はわたしのほうへ、「あげます」はほかの人へ、「もらいます」はわたしが受けます。",
+     "ms": "くれます datang kepada saya. あげます pergi daripada saya. もらいます: saya yang menerima."
+    },
+    {
+     "en": "{友|とも}だちが {手伝|てつだ}って くれました and {友|とも}だちに {手伝|てつだ}って もらいました tell the same story from two sides.",
+     "ja": "「友だちがくれました」と「友だちにもらいました」は、同じことを二つの方向から言います。",
+     "ms": "Kedua-duanya cerita yang sama dari dua sudut."
+    }
+   ],
+   "decoys": [
+    "を",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{友|とも}だち‿が {荷物|にもつ}‿を {運|はこ}んで ",
+      "くれました",
+      "。"
+     ],
+     "meaning": {
+      "en": "A friend carried my bags for me.",
+      "ja": "引っ越しの日、助かりました",
+      "ms": "Kawan saya tolong mengangkut barang saya."
+     },
+     "wrong": [
+      [
+       "あげました",
+       "kureru"
+      ],
+      [
+       "もらいました",
+       "kureru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん‿に {日本|にほん}{語|ご}‿を {教|おし}えて ",
+      "もらいました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I got Kimura-san to teach me Japanese.",
+      "ja": "同僚から習ったことです",
+      "ms": "Saya belajar bahasa Jepun daripada Kimura-san."
+     },
+     "wrong": [
+      [
+       "くれました",
+       "morau"
+      ],
+      [
+       "{教|おし}えました",
+       "morau"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{妹|いもうと}‿に {傘|かさ}‿を {貸|か}して ",
+      "あげました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I lent my sister an umbrella.",
+      "ja": "雨の日に、わたしがしたことです",
+      "ms": "Saya meminjamkan payung kepada adik perempuan saya."
+     },
+     "wrong": [
+      [
+       "くれました",
+       "ageru"
+      ],
+      [
+       "{貸|か}しました",
+       "ageru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿",
+      "が",
+      " お{弁当|べんとう}‿を {作|つく}って くれました。"
+     ],
+     "meaning": {
+      "en": "My mother made me a packed lunch.",
+      "ja": "朝早く、わたしのためにしてくれました",
+      "ms": "Emak menyediakan bekal untuk saya."
+     },
+     "wrong": [
+      [
+       "を",
+       "kureru"
+      ],
+      [
+       "へ",
+       "kureru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿の {人|ひと}‿",
+      "に",
+      " {包|つつ}んで もらいました。"
+     ],
+     "meaning": {
+      "en": "I had it wrapped at the shop.",
+      "ja": "プレゼントがきれいになりました",
+      "ms": "Saya minta pekerja kedai membungkusnya."
+     },
+     "wrong": [
+      [
+       "が",
+       "morau"
+      ],
+      [
+       "を",
+       "morau"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先生|せんせい}‿が {本|ほん}‿を ",
+      "{貸|か}して",
+      " くれました。"
+     ],
+     "meaning": {
+      "en": "The teacher lent me a book.",
+      "ja": "おもしろい話を読みたかったです",
+      "ms": "Guru meminjamkan buku kepada saya."
+     },
+     "wrong": [
+      [
+       "{貸|か}した",
+       "te"
+      ],
+      [
+       "{貸|か}します",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{誘|さそ}って ",
+      "くれて",
+      "、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you for inviting me.",
+      "ja": "パーティーに呼ばれて、お礼を言います",
+      "ms": "Terima kasih kerana mengajak saya."
+     },
+     "wrong": [
+      [
+       "あげて",
+       "kureru"
+      ],
+      [
+       "もらって",
+       "kureru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿に {書類|しょるい}‿を ",
+      "{見|み}て",
+      " もらいました。"
+     ],
+     "meaning": {
+      "en": "I had the manager look at the document.",
+      "ja": "出す前に、上の人に頼みました",
+      "ms": "Saya minta ketua jabatan melihat dokumen itu."
+     },
+     "wrong": [
+      [
+       "{見|み}た",
+       "te"
+      ],
+      [
+       "{見|み}ます",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿の {子|こ}ども‿に {歌|うた}‿を ",
+      "{歌|うた}って",
+      " あげました。"
+     ],
+     "meaning": {
+      "en": "I sang a song for my friend's child.",
+      "ja": "小さい子が笑いました",
+      "ms": "Saya menyanyikan lagu untuk anak kawan saya."
+     },
+     "wrong": [
+      [
+       "{歌|うた}った",
+       "te"
+      ],
+      [
+       "{歌|うた}います",
+       "te"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{佐藤|さとう}さん‿が {駅|えき}‿まで {迎|むか}え‿に {来|き}て ",
+      "くれました",
+      "。"
+     ],
+     "meaning": {
+      "en": "Sato-san came to the station to pick me up.",
+      "ja": "雨が降っていて、うれしかったです",
+      "ms": "Sato-san datang menjemput saya di stesen."
+     },
+     "wrong": [
+      [
+       "あげました",
+       "kureru"
+      ],
+      [
+       "もらいました",
+       "kureru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿に {写真|しゃしん}‿を {撮|と}って ",
+      "もらいました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I had a friend take my photo.",
+      "ja": "着物を着た日のことです",
+      "ms": "Saya minta kawan mengambil gambar saya."
+     },
+     "wrong": [
+      [
+       "くれました",
+       "morau"
+      ],
+      [
+       "{撮|と}りました",
+       "morau"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{息子|むすこ}‿に {本|ほん}‿を {読|よ}んで ",
+      "あげました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I read a book to my son.",
+      "ja": "寝る前に、家族のためにしました",
+      "ms": "Saya membacakan buku untuk anak lelaki saya."
+     },
+     "wrong": [
+      [
+       "くれました",
+       "ageru"
+      ],
+      [
+       "もらいました",
+       "ageru"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{誘|さそ}おうと {思|おも}って います。{土曜日|どようび}なら、{行|い}けます。",
+   "about": {
+    "en": "Thinking of doing, and “if it's …”",
+    "ja": "〜(よ)うと 思って います・なら",
+    "ms": "Bercadang, dan “kalau …”"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{行|い}こうと {思|おも}って います ・ {食|た}べようと {思|おも}って います ・ {土曜日|どようび}なら ・ {行|い}くなら",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜(よ)うと {思|おも}って います is softer than つもりです: the plan is still open.",
+     "ja": "「〜(よ)うと思っています」は「つもりです」より柔らかいです。まだ変わるかもしれません。",
+     "ms": "〜(よ)うと {思|おも}って います lebih lembut daripada つもりです: rancangan masih terbuka."
+    },
+    {
+     "en": "なら picks up what the other person said and answers it.",
+     "ja": "「なら」は、相手の話を受けて答えます。",
+     "ms": "なら menyambung kata-kata orang lain dan menjawabnya."
+    }
+   ],
+   "decoys": [
+    "が",
+    "を"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{友|とも}だち‿を ",
+      "{誘|さそ}おう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of asking a friend along.",
+      "ja": "一人では行きたくないです",
+      "ms": "Saya bercadang mengajak kawan."
+     },
+     "wrong": [
+      [
+       "{誘|さそ}いよう",
+       "vol"
+      ],
+      [
+       "{誘|さそ}います",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい スーツ‿を ",
+      "{買|か}おう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of buying a new suit.",
+      "ja": "結婚式で着ます",
+      "ms": "Saya bercadang membeli sut baharu."
+     },
+     "wrong": [
+      [
+       "{買|か}うよう",
+       "vol"
+      ],
+      [
+       "{買|か}います",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日曜日|にちようび}‿",
+      "なら",
+      "、{行|い}けます。"
+     ],
+     "meaning": {
+      "en": "If it's Sunday, I can go.",
+      "ja": "土曜日はだめです",
+      "ms": "Kalau Ahad, saya boleh pergi."
+     },
+     "wrong": [
+      [
+       "だなら",
+       "nara"
+      ],
+      [
+       "のなら",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{来年|らいねん} {日本|にほん}‿へ ",
+      "{行|い}こう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of going to Japan next year.",
+      "ja": "旅行の計画がまだ決まっていません",
+      "ms": "Saya bercadang ke Jepun tahun depan."
+     },
+     "wrong": [
+      [
+       "{行|い}きよう",
+       "vol"
+      ],
+      [
+       "{行|い}きます",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{茶|ちゃ}‿",
+      "なら",
+      "、{飲|の}めます。"
+     ],
+     "meaning": {
+      "en": "If it's tea, I can drink it.",
+      "ja": "お酒は断りました",
+      "ms": "Kalau teh, saya boleh minum."
+     },
+     "wrong": [
+      [
+       "だなら",
+       "nara"
+      ],
+      [
+       "のなら",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は {早|はや}く ",
+      "{寝|ね}よう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of going to bed early today.",
+      "ja": "とても疲れました",
+      "ms": "Saya bercadang tidur awal hari ini."
+     },
+     "wrong": [
+      [
+       "{寝|ね}ろう",
+       "vol"
+      ],
+      [
+       "{寝|ね}ます",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ギター‿を ",
+      "{習|なら}おう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of taking guitar lessons.",
+      "ja": "新しい趣味がほしいです",
+      "ms": "Saya bercadang belajar gitar."
+     },
+     "wrong": [
+      [
+       "{習|なら}いよう",
+       "vol"
+      ],
+      [
+       "{習|なら}います",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{京都|きょうと}‿へ {行|い}く‿",
+      "なら",
+      "、{秋|あき}‿が いい‿ですよ。"
+     ],
+     "meaning": {
+      "en": "If you're going to Kyoto, autumn is good.",
+      "ja": "旅行の計画を聞いて、すすめます",
+      "ms": "Kalau ke Kyoto, musim luruh sesuai."
+     },
+     "wrong": [
+      [
+       "だなら",
+       "nara"
+      ],
+      [
+       "のに",
+       "fit"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{花束|はなたば}‿を ",
+      "あげよう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of giving a bouquet.",
+      "ja": "結婚する同僚のお祝いです",
+      "ms": "Saya bercadang memberi jambangan bunga."
+     },
+     "wrong": [
+      [
+       "あげろう",
+       "vol"
+      ],
+      [
+       "あげます",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう {一度|いちど} ",
+      "しよう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of trying it again.",
+      "ja": "昨日は上手にできませんでした",
+      "ms": "Saya bercadang membuatnya sekali lagi."
+     },
+     "wrong": [
+      [
+       "しろう",
+       "vol"
+      ],
+      [
+       "します",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした} また ",
+      "{来|こ}よう‿",
+      "と {思|おも}って います。"
+     ],
+     "meaning": {
+      "en": "I'm thinking of coming again tomorrow.",
+      "ja": "今日は店が閉まっていました",
+      "ms": "Saya bercadang datang lagi esok."
+     },
+     "wrong": [
+      [
+       "{来|き}ろう",
+       "vol"
+      ],
+      [
+       "{来|き}ます",
+       "vol"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{田中|たなか}さん‿が {来|く}る‿",
+      "なら",
+      "、わたし‿も {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "If Tanaka-san is coming, I'll go too.",
+      "ja": "友だちがいっしょだと安心です",
+      "ms": "Kalau Tanaka-san datang, saya pun pergi."
+     },
+     "wrong": [
+      [
+       "だなら",
+       "nara"
+      ],
+      [
+       "のに",
+       "fit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{行|い}く？ うん、{行|い}く。",
+   "about": {
+    "en": "To a friend, or to the manager",
+    "ja": "友だちに・部長に",
+    "ms": "Kepada kawan, atau kepada ketua"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{行|い}く？ うん、{行|い}く。 ・ {行|い}きますか。はい、{行|い}きます。",
+   "example": 0,
+   "notes": [
+    {
+     "en": "With friends the plain form is enough, and か drops: {行|い}く？ With です and ます you keep a little distance.",
+     "ja": "友だちには普通の形です。「か」は付けないで、声を上げます。",
+     "ms": "Dengan kawan, bentuk biasa sudah cukup dan か dibuang: {行|い}く？ です dan ます menjaga sedikit jarak."
+    },
+    {
+     "en": "Do not mix them in one breath. Follow the person you are talking to.",
+     "ja": "二つを混ぜません。相手の話し方に合わせます。",
+     "ms": "Jangan campurkan. Ikut cara orang yang bercakap dengan anda."
+    }
+   ],
+   "decoys": [
+    "を",
+    "に"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{映画|えいが}、{見|み}‿に ",
+      "{行|い}かない",
+      "？"
+     ],
+     "meaning": {
+      "en": "Want to go and see a film?",
+      "ja": "仲がいい友だちをさそいます",
+      "ms": "Nak pergi tengok wayang?"
+     },
+     "wrong": [
+      [
+       "{行|い}きません‿か",
+       "casual"
+      ],
+      [
+       "{行|い}きません",
+       "casual"
+      ]
+     ],
+     "ctx": {
+      "en": "To a close friend.",
+      "ja": "仲がいい友だちに。",
+      "ms": "Kepada kawan rapat."
+     }
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}、お{茶|ちゃ}‿を ",
+      "{飲|の}みます‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Would you like some tea?",
+      "ja": "上の人に、飲み物をすすめます",
+      "ms": "Tuan mahu minum teh?"
+     },
+     "wrong": [
+      [
+       "{飲|の}む",
+       "polite"
+      ],
+      [
+       "{飲|の}もう",
+       "polite"
+      ]
+     ],
+     "ctx": {
+      "en": "To your manager.",
+      "ja": "部長に。",
+      "ms": "Kepada ketua anda."
+     }
+    },
+    {
+     "gap": [
+      "もう ご{飯|はん} ",
+      "{食|た}べた",
+      "？"
+     ],
+     "meaning": {
+      "en": "Have you eaten yet?",
+      "ja": "昼に、家で妹に聞きます",
+      "ms": "Dah makan?"
+     },
+     "wrong": [
+      [
+       "{食|た}べました‿か",
+       "casual"
+      ],
+      [
+       "{食|た}べました",
+       "casual"
+      ]
+     ],
+     "ctx": {
+      "en": "To your younger sister.",
+      "ja": "妹に。",
+      "ms": "Kepada adik perempuan anda."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "うん",
+      "、{食|た}べた。"
+     ],
+     "meaning": {
+      "en": "Yeah, I have.",
+      "ja": "家族の質問に短く答えます",
+      "ms": "Ya, dah."
+     },
+     "wrong": [
+      [
+       "はい",
+       "casual"
+      ],
+      [
+       "いいえ",
+       "fit"
+      ]
+     ],
+     "ctx": {
+      "en": "Your brother asks: もう {食|た}べた？",
+      "ja": "兄に「もう食べた？」と聞かれました。",
+      "ms": "Abang anda bertanya: もう {食|た}べた？"
+     }
+    },
+    {
+     "gap": [
+      "お{客|きゃく}さん、こちら‿へ ",
+      "どうぞ",
+      "。"
+     ],
+     "meaning": {
+      "en": "This way, please.",
+      "ja": "会社に来た人を部屋へ連れて行きます",
+      "ms": "Sila ke sini."
+     },
+     "wrong": [
+      [
+       "{来|き}て",
+       "polite"
+      ],
+      [
+       "{行|い}こう",
+       "polite"
+      ]
+     ],
+     "ctx": {
+      "en": "To a client.",
+      "ja": "お客さんに。",
+      "ms": "Kepada pelanggan."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "なんで",
+      " {来|こ}なかった‿の？"
+     ],
+     "meaning": {
+      "en": "Why didn't you come?",
+      "ja": "昨日の会にいなかった友だちに聞きます",
+      "ms": "Kenapa tak datang?"
+     },
+     "wrong": [
+      [
+       "だれ",
+       "fit"
+      ],
+      [
+       "いくら",
+       "fit"
+      ]
+     ],
+     "ctx": {
+      "en": "To a close friend.",
+      "ja": "仲がいい友だちに。",
+      "ms": "Kepada kawan rapat."
+     }
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿の {資料|しりょう}‿を ",
+      "{見|み}て いただけませんか",
+      "。"
+     ],
+     "meaning": {
+      "en": "Could you possibly look at the handouts?",
+      "ja": "上の人に、ていねいに頼みます",
+      "ms": "Bolehkah tuan melihat bahan mesyuarat?"
+     },
+     "wrong": [
+      [
+       "{見|み}て",
+       "polite"
+      ],
+      [
+       "{見|み}る",
+       "polite"
+      ]
+     ],
+     "ctx": {
+      "en": "To your manager.",
+      "ja": "部長に。",
+      "ms": "Kepada ketua anda."
+     }
+    },
+    {
+     "gap": [
+      "これ、",
+      "あげる",
+      "。"
+     ],
+     "meaning": {
+      "en": "Here, this is for you.",
+      "ja": "友だちに小さいお土産を渡します",
+      "ms": "Nah, untuk awak."
+     },
+     "wrong": [
+      [
+       "あげます",
+       "casual"
+      ],
+      [
+       "くれる",
+       "ageru"
+      ]
+     ],
+     "ctx": {
+      "en": "To a close friend.",
+      "ja": "仲がいい友だちに。",
+      "ms": "Kepada kawan rapat."
+     }
+    },
+    {
+     "gap": [
+      "すみません、{金曜日|きんようび}‿は ",
+      "{行|い}けません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm sorry, I can't make it on Friday.",
+      "ja": "部長に誘われて、断ります",
+      "ms": "Maaf, saya tidak dapat pergi pada hari Jumaat."
+     },
+     "wrong": [
+      [
+       "{行|い}けない",
+       "polite"
+      ],
+      [
+       "{行|い}かない",
+       "polite"
+      ]
+     ],
+     "ctx": {
+      "en": "To your manager.",
+      "ja": "部長に。",
+      "ms": "Kepada ketua anda."
+     }
+    },
+    {
+     "gap": [
+      "いい‿ね。いっしょに ",
+      "{行|い}こう",
+      "。"
+     ],
+     "meaning": {
+      "en": "Sounds good. Let's go together.",
+      "ja": "友だちにさそわれて、うれしいです",
+      "ms": "Bagus. Jom pergi sama-sama."
+     },
+     "wrong": [
+      [
+       "{行|い}きましょう‿か",
+       "casual"
+      ],
+      [
+       "{行|い}きます",
+       "casual"
+      ]
+     ],
+     "ctx": {
+      "en": "To a close friend.",
+      "ja": "仲がいい友だちに。",
+      "ms": "Kepada kawan rapat."
+     }
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿は ",
+      "{楽|たの}しかった‿",
+      "ね。"
+     ],
+     "meaning": {
+      "en": "Yesterday was fun, wasn't it?",
+      "ja": "次の日に、友だちに送るメッセージです",
+      "ms": "Semalam seronok, kan?"
+     },
+     "wrong": [
+      [
+       "{楽|たの}しかった‿です",
+       "casual"
+      ],
+      [
+       "{楽|たの}しい",
+       "fit"
+      ]
+     ],
+     "ctx": {
+      "en": "To a close friend.",
+      "ja": "仲がいい友だちに。",
+      "ms": "Kepada kawan rapat."
+     }
+    },
+    {
+     "gap": [
+      "はじめまして。どうぞ ",
+      "よろしくお{願|ねが}いします",
+      "。"
+     ],
+     "meaning": {
+      "en": "Nice to meet you.",
+      "ja": "初めて会ったお客さんに言います",
+      "ms": "Salam perkenalan."
+     },
+     "wrong": [
+      [
+       "じゃあ また",
+       "polite"
+      ],
+      [
+       "ありがとう",
+       "polite"
+      ]
+     ],
+     "ctx": {
+      "en": "To a client you meet for the first time.",
+      "ja": "初めて会うお客さんに。",
+      "ms": "Kepada pelanggan yang baru dikenali."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 12,
+  "part": 2,
+  "title": {
+    "text": "{新|あたら}しい {部屋|へや}‿の {使|つか}い{方|かた}",
+    "meaning": {
+      "en": "How things work in the new room",
+      "ms": "Cara guna bilik baharu"
+    }
+  },
+  "setting": {
+    "en": "A host's note for a friend who is staying for a week.",
+    "ja": "1週間泊まる友だちへの、部屋の説明です。",
+    "ms": "Nota untuk kawan yang menumpang selama seminggu."
+  },
+  "patterns": [
+    "ja-c12-f03",
+    "ja-c12-f04",
+    "ja-c12-f05",
+    "ja-c12-f07"
+  ],
+  "pools": {
+    "button": [
+      {
+        "text": "{赤|あか}い",
+        "meaning": {
+          "en": "red",
+          "ja": "赤い",
+          "ms": "merah"
+        }
+      },
+      {
+        "text": "{青|あお}い",
+        "meaning": {
+          "en": "blue",
+          "ja": "青い",
+          "ms": "biru"
+        }
+      },
+      {
+        "text": "{白|しろ}い",
+        "meaning": {
+          "en": "white",
+          "ja": "白い",
+          "ms": "putih"
+        }
+      }
+    ],
+    "broken": [
+      {
+        "text": "{洗濯機|せんたくき}",
+        "meaning": {
+          "en": "washing machine",
+          "ja": "洗濯機",
+          "ms": "mesin basuh"
+        }
+      },
+      {
+        "text": "テレビ",
+        "meaning": {
+          "en": "television",
+          "ja": "テレビ",
+          "ms": "televisyen"
+        }
+      },
+      {
+        "text": "{台所|だいどころ}‿の {電気|でんき}",
+        "meaning": {
+          "en": "kitchen light",
+          "ja": "台所の電気",
+          "ms": "lampu dapur"
+        }
+      }
+    ],
+    "food": [
+      {
+        "text": "ジュース",
+        "meaning": {
+          "en": "juice",
+          "ja": "ジュース",
+          "ms": "jus"
+        }
+      },
+      {
+        "text": "{果物|くだもの}",
+        "meaning": {
+          "en": "fruit",
+          "ja": "果物",
+          "ms": "buah-buahan"
+        }
+      },
+      {
+        "text": "ケーキ",
+        "meaning": {
+          "en": "cake",
+          "ja": "ケーキ",
+          "ms": "kek"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "{机|つくえ}‿の {上|うえ}",
+        "meaning": {
+          "en": "on the desk",
+          "ja": "机の上",
+          "ms": "di atas meja"
+        }
+      },
+      {
+        "text": "ドア‿の {近|ちか}く",
+        "meaning": {
+          "en": "near the door",
+          "ja": "ドアの近く",
+          "ms": "dekat pintu"
+        }
+      },
+      {
+        "text": "{冷蔵庫|れいぞうこ}‿の {上|うえ}",
+        "meaning": {
+          "en": "on top of the fridge",
+          "ja": "冷蔵庫の上",
+          "ms": "di atas peti sejuk"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "ようこそ。{鍵|かぎ}‿は {place}‿に あります。",
+      "meaning": {
+        "en": "Welcome. The key is {place}.",
+        "ms": "Selamat datang. Kunci ada {place}."
+      }
+    },
+    {
+      "text": "お{風呂|ふろ}‿の {button} ボタン‿を {押|お}す‿と、お{湯|ゆ}‿が {熱|あつ}く なります。",
+      "meaning": {
+        "en": "When you press the {button} button in the bath, the water gets hot.",
+        "ms": "Apabila butang {button} di bilik mandi ditekan, air menjadi panas."
+      }
+    },
+    {
+      "text": "{broken}‿は {先週|せんしゅう} {壊|こわ}れて しまいました。{使|つか}わないで ください。",
+      "meaning": {
+        "en": "The {broken} broke last week. Please don't use it.",
+        "ms": "{broken} rosak minggu lepas. Tolong jangan guna."
+      }
+    },
+    {
+      "text": "{food}‿を {買|か}って おきました。{冷蔵庫|れいぞうこ}‿に {入|はい}って います。{食|た}べて みて ください。",
+      "meaning": {
+        "en": "I bought some {food} for you. It's in the fridge. Do try it.",
+        "ms": "Saya sudah belikan {food}. Ada di dalam peti sejuk. Cubalah."
+      }
+    },
+    {
+      "text": "{夜|よる}‿に なる‿と、{外|そと}‿は {暗|くら}く なります。{気|き}を つけて ください。",
+      "meaning": {
+        "en": "It gets dark outside at night. Please take care.",
+        "ms": "Apabila malam, di luar menjadi gelap. Jaga diri."
+      }
+    },
+    {
+      "text": "{出|で}る {前|まえ}‿に、{窓|まど}‿を {閉|し}めて、エアコン‿を {消|け}して ください‿ね。",
+      "meaning": {
+        "en": "Before you go out, close the window and turn off the air conditioner, please.",
+        "ms": "Sebelum keluar, tolong tutup tingkap dan matikan penyaman udara, ya."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the key?",
+          "ja": "鍵はどこにありますか。",
+          "ms": "Di manakah kunci?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "button",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which button heats the bath?",
+          "ja": "お風呂はどのボタンですか。",
+          "ms": "Butang yang manakah memanaskan air mandi?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "broken",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is broken?",
+          "ja": "何が壊れていますか。",
+          "ms": "Apakah yang rosak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "food",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the host buy?",
+          "ja": "何を買っておきましたか。",
+          "ms": "Apakah yang dibeli untuk tetamu?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "place",
+      "q": {
+        "text": "{鍵|かぎ}‿は {place}‿に あります。",
+        "meaning": {
+          "en": "The key is {place}.",
+          "ja": "鍵は{place}にあります。",
+          "ms": "Kunci ada {place}."
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "broken",
+      "q": {
+        "text": "{broken}‿は {壊|こわ}れて います。",
+        "meaning": {
+          "en": "The {broken} is broken.",
+          "ja": "{broken}は壊れています。",
+          "ms": "{broken} rosak."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should the friend do before going out?",
+          "ja": "出る前に、何をしますか。",
+          "ms": "Apakah yang perlu dibuat sebelum keluar?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{風呂|ふろ}‿に {入|はい}ります。",
+          "meaning": {
+            "en": "Take a bath.",
+            "ja": "お風呂に入ります。",
+            "ms": "Mandi."
+          }
+        },
+        {
+          "text": "{冷蔵庫|れいぞうこ}‿を {開|あ}けて おきます。",
+          "meaning": {
+            "en": "Leave the fridge open.",
+            "ja": "冷蔵庫を開けておきます。",
+            "ms": "Biarkan peti sejuk terbuka."
+          }
+        },
+        {
+          "text": "{窓|まど}‿を {閉|し}めます。",
+          "meaning": {
+            "en": "Close the window.",
+            "ja": "窓を閉めます。",
+            "ms": "Tutup tingkap."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is it like outside at night?",
+          "ja": "夜、外はどうですか。",
+          "ms": "Bagaimanakah keadaan di luar pada waktu malam?"
+        }
+      },
+      "options": [
+        {
+          "text": "{暗|くら}い‿です。",
+          "meaning": {
+            "en": "Dark.",
+            "ja": "暗いです。",
+            "ms": "Gelap."
+          }
+        },
+        {
+          "text": "うるさい‿です。",
+          "meaning": {
+            "en": "Noisy.",
+            "ja": "うるさいです。",
+            "ms": "Bising."
+          }
+        },
+        {
+          "text": "{明|あか}るい‿です。",
+          "meaning": {
+            "en": "Bright.",
+            "ja": "明るいです。",
+            "ms": "Terang."
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

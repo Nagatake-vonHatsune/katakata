@@ -276,8 +276,10 @@ describe('links from the English course to Hanashishou', () => {
       const url = sceneUrl(n)!;
       expect(url).toContain(`#/play/${SCENES[n]}?target=en&`);
       expect(new URLSearchParams(url.split('?')[1]).get('back')).toBe(`#/en/sedia/${n}`);
+      const ja = new URLSearchParams(sceneUrl(n, 'ja')!.split('?')[1]);
+      expect([ja.get('target'), ja.get('back')]).toEqual(['ja', `#/ja/sedia/${n}`]);
     }
     expect(sceneUrl(9)).toBeNull();
-    expect(sceneUrl(10, 'ja')).toBeNull();
+    expect(sceneUrl(9, 'ja')).toBeNull();
   });
 });
