@@ -63,8 +63,11 @@ describe('the unlock bypass applies only in teacher mode', () => {
   it('class activities are offered for every chapter whatever the learner has done', () => {
     for (const ch of content.chapters) {
       const ids = activities({ kind: 'chapter', chapter: ch.chapter }).map((a) => a.id);
-      expect(ids).toEqual(expect.arrayContaining(['words', 'frames', 'dialogue', 'xframes', 'xdialogue']));
-      if (content.stretch.find((x) => x.chapter === ch.chapter)!.cards.length) expect(ids).toContain('xwords');
+      expect(ids).toEqual(expect.arrayContaining(['words', 'frames', 'dialogue']));
+      const x = content.stretch.find((s) => s.chapter === ch.chapter);
+      // Chapter 19, a trial (24 Dec 2026), has no ⚡ stage yet.
+      if (ch.chapter <= 18) expect(ids).toEqual(expect.arrayContaining(['xframes', 'xdialogue']));
+      if (x?.cards.length) expect(ids).toContain('xwords');
     }
   });
 });

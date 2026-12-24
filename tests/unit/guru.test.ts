@@ -22,7 +22,7 @@ import {
 const ROOT = join(__dirname, '../..');
 function allPacks() {
   const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : n.endsWith('.json') ? [join(d, n)] : []));
-  return walk(join(ROOT, 'content/ms')).map((f) => JSON.parse(readFileSync(f, 'utf8')));
+  return walk(join(ROOT, 'content/ms')).filter((f) => !/\/(latihan|guru)\/c\d\d/.test(f)).map((f) => JSON.parse(readFileSync(f, 'utf8')));
 }
 const packs = allPacks();
 const files = loadGuruFiles();

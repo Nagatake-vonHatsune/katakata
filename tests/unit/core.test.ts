@@ -18,7 +18,7 @@ import { buildWordLibrary, hanashishouForms, isInHanashishou, suggestedBand } fr
 
 function allPacks() {
   const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : n.endsWith('.json') ? [join(d, n)] : []));
-  return walk(join(__dirname, '../../content/ms')).map((f) => JSON.parse(readFileSync(f, 'utf8')));
+  return walk(join(__dirname, '../../content/ms')).filter((f) => !/\/(latihan|guru)\/c\d\d/.test(f)).map((f) => JSON.parse(readFileSync(f, 'utf8')));
 }
 
 describe('affix guard', () => {

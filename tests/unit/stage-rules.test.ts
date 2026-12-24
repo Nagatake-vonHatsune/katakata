@@ -111,9 +111,9 @@ describe('casual register pairs (30 Nov 2026): standard first, spoken marked', (
     }
     expect(pair('mak').except).toEqual(['mak cik']);
   });
-  it('their ledger rows are the Ch17 extension rows (L-2028 to L-2034, L-0768)', () => {
+  it('their ledger rows are the Ch17 extension rows (L-2028 to L-2034, L-0768; chapter 19 teaches «semakin» again)', () => {
     const rows = (t: string) => checker.rowsOf(t).map((r: any) => `${r.ID} ${r['Kata-Kata place']}`);
-    for (const t of ['kasihan', 'kesian', 'semakin', 'makin', 'emak', 'mak', 'mengantuk', 'ngantuk']) expect(rows(t), t).toEqual([expect.stringMatching(/Ch17 \(extension\)$/)]);
+    for (const t of ['kasihan', 'kesian', 'semakin', 'makin', 'emak', 'mak', 'mengantuk', 'ngantuk']) expect(rows(t), t).toEqual([expect.stringMatching(/Ch17 \(extension\)(; Ch19)?$/)]);
   });
   it('«mak cik» (L-0035, a title) is no spoken «mak»', () => {
     const seg = (text: string, chapter = 17) => [{ unit: `fixture-c${chapter}`, chapter, source: 'fixture', text, kind: 'model' }];

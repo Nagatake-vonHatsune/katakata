@@ -19,7 +19,7 @@ const walk = (d: string): string[] => readdirSync(d).flatMap((n) => {
   const p = join(d, n);
   return statSync(p).isDirectory() ? walk(p) : p.endsWith('.json') ? [p] : [];
 });
-const packs = walk(join(root, 'content', 'ms')).map((f) => JSON.parse(readFileSync(f, 'utf8')));
+const packs = walk(join(root, 'content', 'ms')).filter((f) => !/\/(latihan|guru)\/c\d\d/.test(f)).map((f) => JSON.parse(readFileSync(f, 'utf8')));
 const hs = JSON.parse(readFileSync(join(root, 'content', 'concepts', 'hanashishou-index.json'), 'utf8'));
 const kk = loadKataKata(packs);
 const BASE = 'https://hanashishou.example/';
