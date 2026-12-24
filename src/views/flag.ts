@@ -74,7 +74,7 @@ export async function openFlag(opts: { item?: ItemContext; kind?: FlagKind } = {
         );
         send.setAttribute('data-testid', 'flag-send');
         return [
-          h('h3', null, `⚑ ${t('flag.title')}`),
+          h('h2', { class: 'h3' }, `⚑ ${t('flag.title')}`),
           h('p', { class: 'small muted' }, t('flag.intro')),
           item?.text ? h('p', { class: 'about' }, h('b', { lang: 'ms' }, item.text)) : null,
           seg(t('flag.who'), ['Student', 'Teacher'] as const, who, (v) => t(`flag.who.${v.toLowerCase()}`), (v) => (who = v), 'flag-who'),
@@ -94,9 +94,11 @@ export async function openFlag(opts: { item?: ItemContext; kind?: FlagKind } = {
 /** Put the ⚑ tab on the page (outside #app, so screens can redraw freely) and start the outbox. Call once. */
 export function installFlag(): void {
   const b = h('button', { class: 'flag-fab', type: 'button', 'data-flag-skip': '', 'data-testid': 'flag-button' }, h('span', { 'aria-hidden': 'true' }, '⚑'));
+  const corner = h('aside', null, b);
   const label = () => {
     b.setAttribute('aria-label', t('flag.aria'));
     b.title = t('flag.aria');
+    corner.setAttribute('aria-label', t('flag.title'));
   };
   label();
   window.addEventListener(LANG_EVENT, label);
@@ -104,6 +106,6 @@ export function installFlag(): void {
     label();
     void openFlag();
   });
-  document.body.appendChild(b);
+  document.body.appendChild(corner);
   startOutbox();
 }

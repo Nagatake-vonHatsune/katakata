@@ -89,7 +89,7 @@ function render(): void {
         'header',
         { class: 'home-head no-print' },
         h('img', { class: 'logo', src: '../kancil.svg', alt: '' }),
-        h('div', null, h('div', { class: 'brand-sm' }, 'Kata-Kata · Teacher Desk'), h('div', { class: 'subtitle-sm' }, 'Everything stays on this device. Nothing is uploaded.')),
+        h('div', null, h('h1', { class: 'brand-sm' }, 'Kata-Kata · Teacher Desk'), h('div', { class: 'subtitle-sm' }, 'Everything stays on this device. Nothing is uploaded.')),
       ),
       h('div', { class: 'no-print' }, drop),
       reports.length

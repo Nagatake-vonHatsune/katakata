@@ -1,0 +1,65 @@
+name: a11y
+
+# Accessibility check (docs/RELEASE-1.0.md item 11). axe-core on every kind of screen: the three courses, the four palettes in light and
+# dark, the three interface languages, teacher mode and the Teacher Desk (tests/e2e/a11y.mjs); then Lighthouse on the start page and the desk.
+# Same phone-like fonts as the e2e workflow, so colour contrast and text sizes are judged as on a phone.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: a11y-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  a11y:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # Audit tools are added here without touching package.json, as in the e2e workflow.
+      - run: npm install --no-save playwright@1.63.0 axe-core@4 lighthouse@12
+      - run: npx playwright install --with-deps chromium
+      - name: Phone-like fonts (Inter for the system font, see .github/fonts)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/
+          fc-cache -f
+      - name: axe audit (all courses, palettes and languages)
+        run: node tests/e2e/a11y.mjs
+        env:
+          A11Y_STRICT: '1' # any rule broken, any screen that can't be reached and any page script error fails the check
+      - name: Lighthouse (start page and Teacher Desk, report only)
+        if: always()
+        run: |
+          npx vite preview --port 4182 --strictPort &
+          sleep 3
+          export CHROME_PATH=$(node -e "console.log(require('playwright').chromium.executablePath())")
+          for target in mobile: desktop: desktop:teacher/; do
+            preset=${target%%:*}; page=${target#*:}; name=$preset${page:+-desk}
+            flag=""; [ "$preset" = desktop ] && flag="--preset=desktop"
+            npx lighthouse "http://localhost:4182/$page" $flag --only-categories=accessibility,best-practices,performance \
+              --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=test-results/lighthouse-$name.json --quiet
+            node -e '
+              const r = require(process.argv[1]);
+              console.log(`Lighthouse (${process.argv[2]}): ` + Object.values(r.categories).map((c) => `${c.title} ${Math.round(c.score * 100)}`).join(", "));
+              for (const c of Object.values(r.categories)) for (const ref of c.auditRefs) {
+                const a = r.audits[ref.id];
+                if (a.score !== null && a.score < 0.9 && ref.weight > 0) console.log(`  - [${c.title}] ${a.title} (${a.displayValue ?? Math.round(a.score * 100)})`);
+              }' "$PWD/test-results/lighthouse-$name.json" $name
+          done
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-report
+          path: test-results/
+          retention-days: 14
+          if-no-files-found: ignore

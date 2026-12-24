@@ -243,16 +243,15 @@ export function lessonOpen(): boolean {
 
 /** The floating chip on a practice-only screen opened from a lesson: one tap back to the lesson. */
 export function lessonChip(go: (r: string) => void): void {
-  document.getElementById('lesson-chip')?.remove();
+  document.getElementById('lesson-chip')?.parentElement?.remove();
   const route = readRoute(location.hash.replace(/^#\/?/, ''), course).route.split('/')[0];
   const place = loadPlace();
   if (!teacher.on || !place || route === 'pelajaran' || route === '' || !lessonPlan(place.chapter)) return;
   document.body.append(
     h(
-      'button',
-      { id: 'lesson-chip', class: 'lesson-chip', type: 'button', onclick: () => go(`pelajaran/${place.chapter}`) },
-      '📋 ',
-      t('lesson.chip', { n: place.chapter }),
+      'nav',
+      { 'aria-label': t('lesson.title') },
+      h('button', { id: 'lesson-chip', class: 'lesson-chip', type: 'button', onclick: () => go(`pelajaran/${place.chapter}`) }, '📋 ', t('lesson.chip', { n: place.chapter })),
     ),
   );
 }

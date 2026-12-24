@@ -150,6 +150,7 @@ function pageScreen(root: HTMLElement, nav: Nav, g: CourseGuru, section?: string
         button(t(answers ? 'guru.answers_hide' : 'guru.answers_show'), toggle, 'btn btn-primary cguru-answers'),
         button('📋 ' + t('cguru.lesson'), () => nav.go(`pelajaran/${n}`), 'btn cguru-lesson'),
       ),
+      h('h2', { class: 'visually-hidden' }, t('guru.title')),
       sections(g, { paper: false, answers }),
     ),
   );
@@ -194,6 +195,7 @@ function printScreen(root: HTMLElement, nav: Nav, g: CourseGuru, kind: CGPrint):
           h('h1', { class: 'gp-title' }, where),
           learner ? h('div', { class: 'gp-name' }, ['guru.print_name', 'guru.print_class', 'guru.print_date'].map((k) => h('span', { class: 'gp-field' }, t(k), h('span', { class: 'gp-fill' })))) : null,
         ),
+        h('h2', { class: 'visually-hidden' }, t(`cguru.print.${kind}`)),
         sections(g, { paper: true, answers: !learner }),
         h('footer', { class: 'gp-foot muted small' }, where, ' · ', t(`cguru.print.${kind}`)),
       ),

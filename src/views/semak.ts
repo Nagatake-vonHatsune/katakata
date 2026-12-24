@@ -82,7 +82,7 @@ export function semakList(go: (r: string) => void): HTMLElement {
       ? h(
           'section',
           { class: 'semak-later' },
-          h('h3', null, '🗓️ ', t('semak.later')),
+          h('h2', { class: 'h3' }, '🗓️ ', t('semak.later')),
           h(
             'ul',
             { class: 'word-list semak-later-list' },

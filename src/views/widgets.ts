@@ -32,8 +32,9 @@ export function kanaHint(card: Card): HTMLElement | null {
   const seen = state.kanaSeen[card.id] ?? 0;
   if (seen >= KANA_SHOWS) return null;
   update((s) => (s.kanaSeen[card.id] = seen + 1));
-  const opacity = [1, 0.7, 0.45][seen] ?? 0.4;
-  return h('div', { class: 'kana', style: `opacity:${opacity}`, 'aria-label': 'katakana' }, toKana(card.term));
+  // Fainter each time, but never too faint to read (4.5:1 in every palette, light and dark: tests/e2e/a11y.mjs).
+  const opacity = [1, 0.8, 0.7][seen];
+  return h('div', { class: 'kana', style: `color:var(--text);opacity:${opacity}` }, toKana(card.term));
 }
 
 export function wordHeader(card: Card, opts: { autoplay?: boolean; kana?: boolean } = {}): HTMLElement {
@@ -138,7 +139,7 @@ export async function editHook(card: Card): Promise<void> {
   ta.value = state.myHooks[card.id] ?? '';
   await sheet(
     (close) => [
-      h('h3', null, `${t('link.hook_saya')}: `, h('span', { lang: course }, card.term)),
+      h('h2', { class: 'h3' }, `${t('link.hook_saya')}: `, h('span', { lang: course }, card.term)),
       ta,
       h(
         'div',
@@ -189,7 +190,7 @@ export async function askTeacher(ctx: ItemContext): Promise<boolean> {
   );
   const saved = await sheet(
     (close) => [
-      h('h3', null, t('tanya.title')),
+      h('h2', { class: 'h3' }, t('tanya.title')),
       ctx.text ? h('p', { class: 'about' }, `${t('tanya.about')}: `, h('b', { lang: course }, ctx.text)) : null,
       typeRow,
       ta,
@@ -226,7 +227,7 @@ export async function howTo(game: 'kad' | 'cari' | 'susun' | 'reply', force = fa
   await sheet(
     (close) => [
       h('p', { class: 'eyebrow' }, t('howto.title')),
-      h('h3', null, t(`game.${game}.name`)),
+      h('h2', { class: 'h3' }, t(`game.${game}.name`)),
       h('p', { class: 'sheet-text' }, t(`game.${game}.howto`)),
       h('p', { class: 'example' }, t(`game.${game}.example`)),
       h('div', { class: 'row' }, button(t('howto.ok'), () => close(), 'btn btn-primary btn-wide')),

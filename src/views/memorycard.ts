@@ -76,7 +76,7 @@ export async function loadCard(redraw: () => void): Promise<void> {
   if (teacher.on) return plugIn(file, redraw);
   const match = sameStudent(state.profile.name, file.state.profile.name);
   const choice = await sheet((close) => [
-    h('h3', null, '💾 ', t('card.load')),
+    h('h2', { class: 'h3' }, '💾 ', t('card.load')),
     cardPreview(file),
     match === 'different'
       ? h('p', { class: 'warn-box', role: 'alert' }, t('card.other_student', { card: file.state.profile.name, me: state.profile.name }))
@@ -104,7 +104,7 @@ export async function loadCard(redraw: () => void): Promise<void> {
 export async function plugIn(file: Savefile, redraw: () => void): Promise<void> {
   const same = matchSlots(slots().list, file.state.profile.name);
   const choice = await sheet((close) => [
-    h('h3', null, '💾 ', t('slots.plug_in')),
+    h('h2', { class: 'h3' }, '💾 ', t('slots.plug_in')),
     cardPreview(file),
     same.length
       ? h(

@@ -168,7 +168,7 @@ export function renderBanding(root: HTMLElement, go: (r: string) => void, lang?:
       h(
         'section',
         { class: 'card-box stack' },
-        h('h3', null, t('nm.charts')),
+        h('h2', { class: 'h3' }, t('nm.charts')),
         h('div', { class: 'row' }, (['compare', 'degree'] as BandingChart[]).map((c) => button('📊 ' + t('banding.chart.' + c), () => openChart(c), 'btn btn-ghost btn-small banding-chart-open'))),
       ),
       hubLevel2(go),
@@ -194,7 +194,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: AnyPart, l
       ui === 'ms' ? null : h('p', { class: 'muted' }, t((l2 ? 'banding2.part.' : 'banding.part.') + part)),
       levelPicker(part, l2, go),
       l2 ? levelLine2() : levelLine(),
-      h('section', { class: 'card-box nm-explore banding-explore' }, h('h3', null, t('nm.explore')), l2 && part === 'ter' ? terExplorer() : explorer(part as BandingPart, l2)),
+      h('section', { class: 'card-box nm-explore banding-explore' }, h('h2', { class: 'h3' }, t('nm.explore')), l2 && part === 'ter' ? terExplorer() : explorer(part as BandingPart, l2)),
       voiceNote(),
       h(
         'div',
@@ -202,7 +202,7 @@ function renderPart(root: HTMLElement, go: (r: string) => void, part: AnyPart, l
         button(t('nm.play'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide nm-play banding-play'),
         button('📊 ' + t('banding.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide nm-chart-btn'),
       ),
-      h('section', { class: 'card-box' }, h('h3', null, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
+      h('section', { class: 'card-box' }, h('h2', { class: 'h3' }, t('nm.hooks')), h('ul', { class: 'word-list nm-hooks' }, hooks)),
     ),
   );
 }
@@ -460,7 +460,7 @@ function hanashishou(part: AnyPart, l2 = false): HTMLElement {
   return h(
     'section',
     { class: 'card-box stack kala-hs banding-hs' },
-    h('h3', null, t('banding.hs.title')),
+    h('h2', { class: 'h3' }, t('banding.hs.title')),
     eps.length ? h('ul', { class: 'word-list' }, eps.map((e) => h('li', null, `${e.pack}/${e.episode}`))) : h('p', { class: 'small muted' }, t('banding.hs.none')),
   );
 }
@@ -470,7 +470,7 @@ function builder(q: BandingQuestion, finish: (ok: boolean, answer?: string | nul
   const bank = q.blocks!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: 'ms', onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

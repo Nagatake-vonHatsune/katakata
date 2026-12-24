@@ -167,11 +167,11 @@ function row2(pic: HTMLElement, c: Claim2): HTMLElement {
 
 /** Level 2's rows on a chart (chapter 14): «sambil» and «Mula-mula … akhirnya» on Order; «jadi», «supaya», «walaupun», «jika» on Joining. */
 function level2Sec(id: SambungChart): HTMLElement {
-  const sec = (title: string, key: string, ...rows: HTMLElement[]) => h('section', { class: 'nm-chart-sec sb-chart-l2' }, h('h4', null, title), h('p', { class: 'small' }, t(key)), rows);
+  const sec = (title: string, key: string, ...rows: HTMLElement[]) => h('section', { class: 'nm-chart-sec sb-chart-l2' }, h('h3', null, title), h('p', { class: 'small' }, t(key)), rows);
   return h(
     'div',
     { class: 'sb-chart-l2-box' },
-    h('h4', { class: 'sb-chart-l2-title' }, t('sambung2.chart.l2')),
+    h('h3', { class: 'sb-chart-l2-title' }, t('sambung2.chart.l2')),
     id === 'order'
       ? [
           sec('⏱️ sambil', 'sambung2.chart.sambil', row2(both(['makan', 'baca'], true), { rel: 'while', subj: 'dia', a: 'makan', b: 'baca' }), row2(strip(['makan', 'baca'], true), { rel: 'order', subj: 'dia', a: 'makan', b: 'baca', form: 'kemudian' })),
@@ -200,7 +200,7 @@ function chartContent1(id: SambungChart): HTMLElement {
       'div',
       { class: 'nm-chart kala-chart sb-chart', 'data-chart': 'order' },
       h('section', { class: 'nm-chart-sec' },
-        h('h4', null, '⏮️ sebelum · selepas'),
+        h('h3', null, '⏮️ sebelum · selepas'),
         h('p', { class: 'small' }, t('sambung.chart.sebelum')),
         row(day, { rel: 'order', subj: 'saya', a: 'makan', b: 'tidur', form: 'sebelum' }, 'sebelum'),
         row(strip(['makan', 'tidur'], true), { rel: 'order', subj: 'saya', a: 'makan', b: 'tidur', form: 'selepas' }, 'sebelum'),
@@ -209,7 +209,7 @@ function chartContent1(id: SambungChart): HTMLElement {
         h('p', { class: 'small' }, t('sambung.chart.noun')),
       ),
       h('section', { class: 'nm-chart-sec' },
-        h('h4', null, '➡️ kemudian'),
+        h('h3', null, '➡️ kemudian'),
         h('p', { class: 'small' }, t('sambung.chart.kemudian')),
         row(route(['terus', 'kanan-lampu'], undefined, true), { rel: 'route', a: 'terus', b: 'kanan-lampu' }, 'kemudian'),
         row(strip(['keretaapi', 'kaki'], true), { rel: 'order', subj: 'saya', a: 'keretaapi', b: 'kaki', form: 'kemudian' }, 'kemudian'),
@@ -220,19 +220,19 @@ function chartContent1(id: SambungChart): HTMLElement {
     'div',
     { class: 'nm-chart kala-chart sb-chart', 'data-chart': 'join' },
     h('section', { class: 'nm-chart-sec' },
-      h('h4', null, '💡 sebab · kerana'),
+      h('h3', null, '💡 sebab · kerana'),
       h('p', { class: 'small' }, t('sambung.chart.sebab')),
       row(cause('penat', 'tidur', true), { rel: 'cause', subj: 'saya', reason: 'penat', out: 'tidur', form: 'sebab' }, 'sebab'),
       row(cause('kenyang', 'tidakmakan', true), { rel: 'cause', subj: 'dia', reason: 'kenyang', out: 'tidakmakan', form: 'kerana' }, 'sebab'),
     ),
     h('section', { class: 'nm-chart-sec' },
-      h('h4', null, '👍 tetapi'),
+      h('h3', null, '👍 tetapi'),
       h('p', { class: 'small' }, t('sambung.chart.tetapi')),
       row(evaluation('mi', ['sedap', 'pedas'], true), { rel: 'contrast', thing: 'mi', x: 'sedap', y: 'pedas' }, 'tetapi'),
       row(evaluation('kopi', ['mahal', 'sedap'], true), { rel: 'contrast', thing: 'kopi', x: 'mahal', y: 'sedap' }, 'tetapi'),
     ),
     h('section', { class: 'nm-chart-sec' },
-      h('h4', null, '🔀 kalau'),
+      h('h3', null, '🔀 kalau'),
       h('p', { class: 'small' }, t('sambung.chart.kalau')),
       row(fork('jarak', [0, 1], true, 0), { rel: 'cond', rule: 'jarak', c: 0, o: 0, form: 'front' }, 'kalau'),
       row(fork('sesak', [0, 1], true, 1), { rel: 'cond', rule: 'sesak', c: 1, o: 1, form: 'back' }, 'kalau'),

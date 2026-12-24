@@ -131,14 +131,14 @@ export function silapCard(step: SilapStep, tr: SilapTrainer = SILAP): HTMLElemen
   return h(
     'section',
     { class: 'card-box stack abc-card silap-card', 'data-pack': step.pack, 'data-step': step.id },
-    h('h3', null, t('abc.card')),
+    h('h2', { class: 'h3' }, t('abc.card')),
     h('p', { class: 'abc-pattern', lang: tr.lang }, h('code', null, step.pattern)),
     ctxLine(ex),
     askLine(tr, ex),
     h('div', { class: 'nm-reading' }, h('div', { class: 'nm-reading-main' }, h('b', { lang: tr.lang }, ex.ms), listen(ex.ms))),
     meaningLine(ex),
     h('ul', { class: 'word-list abc-notes' }, Array.from({ length: step.notes }, (_, i) => h('li', null, tr.note(step, i + 1)))),
-    h('div', { class: 'stack abc-slips' }, h('h4', null, t('abc.slips')), ex.slips.map((s) => slipLine(tr, step, s))),
+    h('div', { class: 'stack abc-slips' }, h('h3', null, t('abc.slips')), ex.slips.map((s) => slipLine(tr, step, s))),
   );
 }
 
@@ -261,7 +261,7 @@ function builder(q: SilapQuestion, finish: (ok: boolean, chosen: undefined, buil
   const bank = q.tiles!.map((w, k) => ({ w, k }));
   const built: typeof bank = [];
   let done = false;
-  const answer = h('div', { class: 'tiles tiles-answer nm-built', 'aria-label': 'answer' });
+  const answer = h('div', { class: 'tiles tiles-answer nm-built', role: 'group', 'aria-label': t('tiles.answer') });
   const bankRow = h('div', { class: 'tiles tiles-bank nm-bank' });
   const draw = () => {
     answer.replaceChildren(...built.map((b) => h('button', { class: 'tile tile-on', type: 'button', lang: tr.lang, onclick: () => !done && (built.splice(built.indexOf(b), 1), bank.push(b), draw()) }, b.w)));

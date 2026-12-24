@@ -76,9 +76,12 @@ export function sheet(build: (close: (v?: unknown) => void) => Child, opts: { la
   return new Promise((resolve) => {
     const prev = document.activeElement as HTMLElement | null;
     const backdrop = h('div', { class: 'sheet-backdrop' });
-    const panel = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': opts.label ?? '' });
+    const panel = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': opts.label });
+    // While it is open, the page behind is out of reach for the keyboard and a screen reader, as it is for a tap.
+    const behind = [...document.body.children].filter((el): el is HTMLElement => el instanceof HTMLElement && !el.inert && !el.matches('script, [role="status"]'));
     const close = (v?: unknown) => {
       backdrop.remove();
+      behind.forEach((el) => (el.inert = false));
       document.removeEventListener('keydown', onKey);
       prev?.focus?.();
       resolve(v);
@@ -90,7 +93,13 @@ export function sheet(build: (close: (v?: unknown) => void) => Child, opts: { la
       if (e.target === backdrop) close(undefined);
     });
     append(panel, [build(close)]);
+    const title = opts.label ? null : panel.querySelector('h1, h2, h3, .sheet-text');
+    if (title) {
+      title.id ||= 'sheet-title';
+      panel.setAttribute('aria-labelledby', title.id);
+    }
     backdrop.appendChild(panel);
+    behind.forEach((el) => (el.inert = true));
     document.body.appendChild(backdrop);
     document.addEventListener('keydown', onKey);
     (panel.querySelector('textarea, input, button') as HTMLElement | null)?.focus();
@@ -129,11 +138,11 @@ export function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function progressBar(value: number, max: number, label?: string): HTMLElement {
+export function progressBar(value: number, max: number, label: string): HTMLElement {
   const pct = max ? Math.round((value / max) * 100) : 0;
   return h(
     'div',
-    { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(max), 'aria-valuenow': String(value), 'aria-label': label ?? '' },
+    { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(max), 'aria-valuenow': String(value), 'aria-label': plain(label) },
     h('div', { class: 'progress-fill', style: `width:${pct}%` }),
   );
 }

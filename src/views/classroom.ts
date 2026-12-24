@@ -273,7 +273,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
             { class: 'cl-build' },
             h(
               'div',
-              { class: 'tiles tiles-answer cl-built', 'aria-label': 'answer' },
+              { class: 'tiles tiles-answer cl-built', role: 'group', 'aria-label': t('tiles.answer') },
               run.built.map((i, pos) => h('button', { class: 'tile tile-on', type: 'button', lang: course, onclick: () => (run.unplace(pos), draw()) }, s.bank[i])),
             ),
             h(
@@ -365,7 +365,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
               type: 'button',
               'data-id': o.id,
               style: `left:${pos[i].x}%;top:${pos[i].y}%`,
-              'aria-label': `${i + 1}`,
+              'aria-label': `${i + 1}: ${gloss(o, getLang())}`,
               onclick: () => act({ kind: 'choose', n: i + 1 }),
             },
             h('span', { class: 'cari-emoji', 'aria-hidden': 'true' }, o.image ?? '❓'),
@@ -703,7 +703,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     const s = run.slide;
     const hasAnswer = run.hasAnswer();
     timerEl.textContent = activity === 'laju' && teacher.lajuTimer ? `⏱️ ${remaining}` : '';
-    const stage = h('main', { class: 'cl-stage', 'data-kind': s?.kind ?? 'done' }, h('p', { class: 'rotate-hint', role: 'note' }, '📱↻ ', t('teach.rotate')), slideBody(s));
+    const stage = h('div', { class: 'cl-stage', 'data-kind': s?.kind ?? 'done' }, h('p', { class: 'rotate-hint', role: 'note' }, '📱↻ ', t('teach.rotate')), slideBody(s));
     if (timeUp) stage.append(h('div', { class: 'cl-timeup', role: 'status' }, h('b', null, '⏱️ ', t('teach.time_up')), h('span', null, t('teach.laju_right', { n: run.right })), button(backLabel, () => finish(handlers.exit), 'btn btn-primary')));
     const n = run.slides.length;
     mount(

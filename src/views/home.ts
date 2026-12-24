@@ -31,7 +31,7 @@ function banners(nav: Nav): HTMLElement[] {
         'div',
         { class: 'banner' },
         h('p', null, t('home.ios_banner')),
-        button(t('home.ios_how'), () => void sheet((close) => [h('h3', null, t('onb.ios_title')), h('p', null, t('onb.ios_body')), iosSteps(), button(t('common.close'), () => close(), 'btn btn-primary btn-wide')]), 'btn btn-small'),
+        button(t('home.ios_how'), () => void sheet((close) => [h('h2', { class: 'h3' }, t('onb.ios_title')), h('p', null, t('onb.ios_body')), iosSteps(), button(t('common.close'), () => close(), 'btn btn-primary btn-wide')]), 'btn btn-small'),
       ),
     );
   const hasProgress = Object.keys(state.srs).length > 0;
@@ -69,7 +69,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         'header',
         { class: 'home-head' },
         h('img', { class: 'logo', src: './kancil.svg', alt: '' }),
-        h('div', null, h('div', { class: 'brand-sm' }, 'Kata-Kata'), h('div', { class: 'subtitle-sm' }, t('app.subtitle'))),
+        h('div', null, h('h1', { class: 'brand-sm' }, 'Kata-Kata'), h('div', { class: 'subtitle-sm' }, t('app.subtitle'))),
         h(
           'div',
           { class: 'head-actions' },
@@ -108,7 +108,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         : null,
       h(
         'nav',
-        { class: 'modes', 'aria-label': 'modes' },
+        { class: 'modes', 'aria-label': t('home.modes') },
         tile('mode.sedia', 'sedia', '🎒'),
         tile('mode.ulang', 'ulang', '🔁'),
         tile('mode.main', 'main', '🎲'),

@@ -1,7 +1,7 @@
 // Cari Benda: a drawn scene; hear a word, tap the object (L1, input).
-import { content } from '../../core/content';
+import { content, gloss } from '../../core/content';
 import { course } from '../../core/course';
-import { t } from '../../core/i18n';
+import { getLang, t } from '../../core/i18n';
 import { cariCards, type Step } from '../../core/session';
 import { state } from '../../core/state';
 import { speak } from '../../core/tts';
@@ -60,7 +60,7 @@ function run(step: CariStep, ctx: GameContext): Promise<StepResult> {
     objs.forEach((o, i) => {
       const b = h(
         'button',
-        { class: 'cari-obj', type: 'button', 'data-id': o.id, style: `left:${pos[i].x}%;top:${pos[i].y}%`, 'aria-label': `${i + 1}` },
+        { class: 'cari-obj', type: 'button', 'data-id': o.id, style: `left:${pos[i].x}%;top:${pos[i].y}%`, 'aria-label': gloss(o, getLang()) },
         h('span', { class: 'cari-emoji', 'aria-hidden': 'true' }, o.image ?? '❓'),
       );
       b.addEventListener('click', () => finish(o.id === target.id, b, o.id));
