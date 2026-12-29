@@ -1,0 +1,315 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ms",
+ "id": "g29",
+ "chapter": 29,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can understand a short news report: what, where, how many people, and the cause.",
+   "ja": "短いニュースを読んで、何が・どこで・何人・原因が分かる。",
+   "ms": "Saya boleh memahami berita pendek: apa, di mana, berapa ramai, dan puncanya."
+  },
+  {
+   "en": "I can tell a colleague a piece of news and say how certain it is.",
+   "ja": "同僚にニュースを伝え、どのくらい確かか言える。",
+   "ms": "Saya boleh menceritakan berita kepada rakan sekerja dan menyatakan sama ada ia pasti."
+  },
+  {
+   "en": "I can ask for the source and stop a rumour politely.",
+   "ja": "情報源を聞き、うわさを丁寧に止められる。",
+   "ms": "Saya boleh bertanya tentang sumber berita dan menghentikan khabar angin dengan sopan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "dijangka, dilaporkan, dipercayai",
+   "patterns": [
+    "f01",
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "Bilakah hujan akan berhenti?",
+     "b": "Hujan dijangka berhenti petang ini."
+    },
+    {
+     "a": "Di manakah pencuri itu sekarang?",
+     "b": "Dia dipercayai berada di luar negara."
+    },
+    {
+     "a": "Adakah sesiapa yang cedera?",
+     "b": "Dua orang dilaporkan cedera."
+    }
+   ],
+   "note": {
+    "en": "Three ways to say something without naming who says it. Japanese news does the same with 〜見込みです, 〜と報じられています, 〜とみられています. No oleh is needed: nobody asks who expects it.",
+    "ja": "「私は」を言わずに伝える三つの言い方です。日本のニュースの「〜見込みです」「〜と報じられています」「〜とみられています」に当たります。oleh は要りません。",
+    "ms": "Tiga cara menyampaikan berita tanpa menyebut siapa yang berkata. Tidak perlu oleh: tiada siapa bertanya siapa yang menjangka."
+   },
+   "watch": {
+    "en": "‹Saya dijangka hujan akan turun›. With saya: Saya rasa hujan akan turun.",
+    "ja": "‹Saya dijangka hujan akan turun›。saya が主語なら Saya rasa hujan akan turun です。",
+    "ms": "‹Saya dijangka hujan akan turun›. Dengan saya: Saya rasa hujan akan turun."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "disebabkan oleh, mengakibatkan",
+   "patterns": [
+    "f04",
+    "f05",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "Mengapakah penerbangan itu lewat?",
+     "b": "Kelewatan itu disebabkan oleh ribut."
+    },
+    {
+     "a": "Apakah akibat kemarau itu?",
+     "b": "Kemarau itu mengakibatkan kekurangan air."
+    },
+    {
+     "a": "Apakah punca kebakaran itu?",
+     "b": "Kebakaran itu berpunca daripada plag yang rosak."
+    }
+   ],
+   "note": {
+    "en": "Let learners draw cause → result and read it from both ends. Watch the partner words: disebabkan oleh, berpunca daripada, akibat daripada.",
+    "ja": "原因→結果の矢印を書かせ、両方から読ませましょう。組になる言葉に注意：disebabkan oleh、berpunca daripada、akibat daripada。",
+    "ms": "Minta pelajar lukis punca → akibat dan baca dari dua arah. Perhatikan pasangannya: disebabkan oleh, berpunca daripada, akibat daripada."
+   },
+   "watch": {
+    "en": "‹disebabkan kerana›: two words for “because”.",
+    "ja": "‹disebabkan kerana›：「〜のため」が二重です。",
+    "ms": "‹disebabkan kerana›: dua kata sebab."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "seramai, setakat ini, berikutan",
+   "patterns": [
+    "f07",
+    "f08",
+    "f09"
+   ],
+   "qa": [
+    {
+     "a": "Berapa ramaikah mangsa banjir?",
+     "b": "Seramai 200 orang."
+    },
+    {
+     "a": "Adakah polis sudah menangkap pencuri itu?",
+     "b": "Setakat ini, belum."
+    },
+    {
+     "a": "Mengapakah sekolah ditutup?",
+     "b": "Berikutan jerebu yang teruk."
+    }
+   ],
+   "note": {
+    "en": "These open almost every report. Give learners a headline and three facts, and let them write three first sentences.",
+    "ja": "ほとんどのニュースがこう始まります。見出しと事実を三つ渡して、最初の一文を三つ書かせましょう。",
+    "ms": "Hampir setiap laporan bermula begini. Beri satu tajuk dan tiga fakta, dan minta pelajar tulis tiga ayat pertama."
+   },
+   "watch": {
+    "en": "‹seramai 20 buah kereta› and ‹sebanyak 20 orang›.",
+    "ja": "‹seramai 20 buah kereta›と‹sebanyak 20 orang›。",
+    "ms": "‹seramai 20 buah kereta› dan ‹sebanyak 20 orang›."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "Betulkah …? Siapakah sumbernya?",
+   "patterns": [
+    "f10"
+   ],
+   "qa": [
+    {
+     "a": "Betulkah esok cuti?",
+     "b": "Saya tidak pasti. Mari kita semak terlebih dahulu."
+    },
+    {
+     "a": "Dari mana awak dapat berita itu?",
+     "b": "Daripada kakak saya."
+    },
+    {
+     "a": "Bolehkah saya hantar mesej ini kepada semua orang?",
+     "b": "Jangan. Tunggu dulu. Siapakah sumbernya?"
+    }
+   ],
+   "note": {
+    "en": "The kindest way to stop a rumour is a question. It lets the other person find the hole in the story without losing face (jaga air muka).",
+    "ja": "うわさを止める一番優しい方法は、質問です。相手の顔をつぶさずに（jaga air muka）、話の穴に気づいてもらえます。",
+    "ms": "Cara paling baik menghentikan khabar angin ialah bertanya. Orang itu akan nampak sendiri kesilapannya tanpa malu (jaga air muka)."
+   },
+   "watch": {
+    "en": "‹Berita itu bohong!›, said straight to an older colleague. Ask first.",
+    "ja": "年上の同僚にいきなり‹Berita itu bohong!›と言うこと。まず聞きましょう。",
+    "ms": "‹Berita itu bohong!› terus kepada rakan sekerja yang lebih tua. Tanya dahulu."
+   },
+   "drill": "d"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "meng- + akibat, korban",
+   "lines": [
+    "mengakibatkan",
+    "mengorbankan",
+    "terkorban"
+   ],
+   "note": {
+    "en": "me-nga-ki-bat-kan (5), me-ngor-ban-kan (4). The ng is one sound, as in singer, not finger.",
+    "ja": "me-nga-ki-bat-kan（5拍）、me-ngor-ban-kan（4拍）。ng は一つの音で、「ガ」を鼻にかけた音です。",
+    "ms": "me-nga-ki-bat-kan (5), me-ngor-ban-kan (4). Bunyi ng ialah satu bunyi sahaja."
+   }
+  },
+  {
+   "focus": "dahsyat, khabar",
+   "lines": [
+    "berita yang dahsyat",
+    "khabar angin"
+   ],
+   "note": {
+    "en": "dah-syat: breathe out on the h, then sy as in ship. Kh in khabar is a soft, dry k; many people say ‹kabar›.",
+    "ja": "dah-syat：h で息を出してから、sy は「シャ」。khabar の kh は乾いた k で、‹カバル›と言う人も多いです。",
+    "ms": "dah-syat: hembus pada h, kemudian sy. Bunyi kh dalam khabar lembut; ramai orang menyebut ‹kabar›."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "In the pantry. Aini shows Kenji a message.",
+   "ja": "給湯室で。アイニさんがケンジさんにメッセージを見せます。",
+   "ms": "Di pantri. Aini menunjukkan satu mesej kepada Kenji."
+  },
+  "lines": [
+   {
+    "who": "Aini",
+    "text": "Encik Kenji, tengok mesej ini! Ada gempa bumi di Penang, dan [[seramai]] 100 orang cedera!"
+   },
+   {
+    "who": "Kenji",
+    "text": "Dahsyatnya! Siapakah [[sumbernya]]?"
+   },
+   {
+    "who": "Aini",
+    "text": "Saya tidak pasti. Sepupu saya yang menghantarnya."
+   },
+   {
+    "who": "Kenji",
+    "text": "Cuba tengok gambar ini. Saya rasa ini gambar lama. [[Setakat]] ini, tiada berita di akhbar."
+   },
+   {
+    "who": "Aini",
+    "text": "Betul juga. Menurut mesej ini, kejadian itu berlaku pagi [[tadi]]."
+   },
+   {
+    "who": "Kenji",
+    "text": "Kalau benar, tentu pihak berkuasa sudah mengeluarkan [[kenyataan]]."
+   },
+   {
+    "who": "Aini",
+    "text": "Jadi ini mungkin [[khabar]] angin sahaja. Nasib baik saya belum menghantarnya kepada orang lain!"
+   }
+  ],
+  "change": {
+   "en": "Change it: the news is true, and Aini's parents live in Penang.",
+   "ja": "条件を変える：ニュースは本当で、アイニさんの両親はペナンに住んでいる。",
+   "ms": "Ubah: berita itu benar, dan ibu bapa Aini tinggal di Penang."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a reporter. Tell your partner, the radio host, about a flood: where, how many people, the cause, and what is expected next.",
+   "ja": "あなたは記者。相手（ラジオの司会者）に洪水について伝える：場所、人数、原因、これからの見込み。",
+   "ms": "Anda seorang wartawan. Beritahu pasangan anda, juruhebah radio, tentang banjir: di mana, berapa ramai, puncanya, dan apa yang dijangka."
+  },
+  "b": {
+   "en": "You are the radio host. Ask four questions. One of them must be «Siapakah sumbernya?»",
+   "ja": "あなたはラジオの司会者。質問を四つする。一つは «Siapakah sumbernya?» を使う。",
+   "ms": "Anda juruhebah radio. Tanya empat soalan. Satu daripadanya mesti «Siapakah sumbernya?»"
+  },
+  "after": {
+   "en": "Tell the class the news in three sentences: Seramai …; disebabkan oleh …; dijangka …",
+   "ja": "ニュースを3文でクラスに伝える：Seramai …；disebabkan oleh …；dijangka …",
+   "ms": "Sampaikan berita itu kepada kelas dalam tiga ayat: Seramai …; disebabkan oleh …; dijangka …"
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a short news report (five sentences) about a small incident in your building: what, when, how many people, the cause, and what is expected.",
+   "ja": "ビルで起きた小さな出来事のニュースを5文で書く：何が、いつ、何人、原因、これからの見込み。",
+   "ms": "Tulis laporan berita pendek (lima ayat) tentang satu kejadian kecil di bangunan anda: apa, bila, berapa ramai, puncanya, dan apa yang dijangka."
+  },
+  "model": "Seramai enam orang terperangkap di dalam lif sebuah pejabat petang semalam. Kejadian itu berlaku pada pukul enam, disebabkan oleh gangguan bekalan elektrik. Ahli bomba sampai sekitar dua puluh minit kemudian. Setakat ini, tiada sesiapa yang dilaporkan cedera. Lif itu dijangka dibuka semula esok."
+ },
+ "culture": {
+  "en": "Floods are most common on the east coast during the north-east monsoon, from about November to March. Haze comes more often in the dry middle of the year. In news reports, people are counted with seramai, and leaders are named with their full titles, so the first sentence is often long. Read it to the end before you worry.",
+  "ja": "洪水は、11月ごろから3月ごろの北東モンスーンの時期に、東海岸で多く起こります。煙霧は、乾燥した年の半ばに出やすいです。ニュースでは人数に seramai を使い、要人は肩書きを全部付けて呼ぶので、最初の文が長くなりがちです。慌てずに最後まで読みましょう。",
+  "ms": "Banjir paling kerap berlaku di pantai timur semasa monsun timur laut, kira-kira dari November hingga Mac. Jerebu lebih kerap berlaku pada pertengahan tahun yang kering. Dalam berita, bilangan orang disebut dengan seramai, dan pemimpin disebut dengan gelaran penuh, jadi ayat pertama selalunya panjang."
+ },
+ "test": [
+  {
+   "prompt": "Hujan ___ berhenti petang ini.",
+   "answer": "dijangka",
+   "cue": {
+    "en": "the word: is expected",
+    "ja": "使う語：〜の見込み",
+    "ms": "perkataan: jangka"
+   }
+  },
+  {
+   "prompt": "___ 50 orang penduduk dipindahkan ke sekolah.",
+   "answer": "Seramai"
+  },
+  {
+   "prompt": "Kemalangan itu disebabkan ___ jalan yang licin.",
+   "answer": "oleh"
+  },
+  {
+   "prompt": "Kemarau itu ___ kekurangan air.",
+   "answer": "mengakibatkan",
+   "cue": {
+    "en": "the word: akibat",
+    "ja": "使う語：akibat",
+    "ms": "perkataan: akibat"
+   }
+  },
+  {
+   "prompt": "Setakat ___, tiada sesiapa yang cedera.",
+   "answer": "ini"
+  },
+  {
+   "prompt": "Dua orang pencuri ___ oleh polis.",
+   "answer": "ditangkap",
+   "cue": {
+    "en": "the word: menangkap",
+    "ja": "使う語：menangkap",
+    "ms": "perkataan: menangkap"
+   }
+  },
+  {
+   "prompt": "Jangan sebarkan khabar ___ itu.",
+   "answer": "angin"
+  },
+  {
+   "prompt": "Tiga orang ___ di dalam lif selama sejam.",
+   "answer": "terperangkap",
+   "cue": {
+    "en": "the word: perangkap",
+    "ja": "使う語：perangkap",
+    "ms": "perkataan: perangkap"
+   }
+  }
+ ]
+}

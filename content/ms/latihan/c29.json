@@ -1,0 +1,122 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "ms",
+  "id": "c29",
+  "chapter": 29,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "📰",
+  "title": {"text": "Dalam berita", "meaning": {"en": "The news: who says so, cause and result, how many, and who did what to whom", "ja": "ニュース：だれの話か、原因と結果、人数、だれが何をしたか", "ms": "Berita: kata siapa, punca dan akibat, berapa ramai, dan siapa buat apa"}},
+  "slips": {
+    "no_speaker": {"en": "Nobody is named, so the verb takes di-: dilaporkan, dijangka, dipercayai.", "ja": "「だれが」がないので di- の形です：dilaporkan、dijangka、dipercayai。", "ms": "Tiada nama penyampai, jadi guna di-: dilaporkan, dijangka, dipercayai."},
+    "named_speaker": {"en": "The person who reports or believes stands in front, so no di-.", "ja": "報告する人・信じる人が前にいるので di- は付けません。", "ms": "Orang yang melaporkan atau percaya ada di depan, jadi tiada di-."},
+    "is_noun": {"en": "This is a noun. The sentence needs a verb here.", "ja": "これは名詞です。ここは動詞が必要です。", "ms": "Ini kata nama. Ayat ini memerlukan kata kerja."},
+    "points_cause": {"en": "These words point back to the cause. Here the result follows.", "ja": "原因を指す言葉です。ここは後に結果が来ます。", "ms": "Kata ini menunjuk kepada punca. Di sini akibatnya yang mengikut."},
+    "points_result": {"en": "mengakibatkan and menyebabkan point forward to the result. Here the cause follows.", "ja": "mengakibatkan・menyebabkan は結果を指します。ここは後に原因が来ます。", "ms": "mengakibatkan dan menyebabkan menunjuk kepada akibat. Di sini puncanya yang mengikut."},
+    "people_seramai": {"en": "You count people: seramai … orang.", "ja": "人を数える時は seramai … orang です。", "ms": "Kita mengira orang: seramai … orang."},
+    "things_sebanyak": {"en": "You count money or things, not people: sebanyak.", "ja": "お金や物の量なので sebanyak です。", "ms": "Kita mengira wang atau benda: sebanyak."},
+    "not_until": {"en": "sehingga means until; here you need «as many as».", "ja": "sehingga は「〜まで」。ここは「〜人も」です。", "ms": "sehingga bermaksud sampai. Di sini perlu jumlah."},
+    "not_wanted": {"en": "It happened to them, and nobody planned it: ter-.", "ja": "だれも意図せず起きたことなので ter- です。", "ms": "Ia berlaku tanpa dirancang: ter-."},
+    "does_it": {"en": "The subject does the action to someone: meN-.", "ja": "主語がほかの人や物に対してする動作なので meN- です。", "ms": "Pelakunya membuat sesuatu kepada orang lain: meN-."},
+    "done_to": {"en": "The subject receives the action: di-.", "ja": "主語は動作を受ける側なので di- です。", "ms": "Subjeknya menerima perbuatan itu: di-."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "dilaporkan, dijangka, dipercayai",
+      "about": {"en": "The news voice: nobody says «I»", "ja": "ニュースの声：「だれが」を言わない", "ms": "Suara berita: tiada siapa berkata «saya»"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "dijangka = is expected to · dilaporkan = is reported · dipercayai = is believed · Wartawan melaporkan bahawa …",
+      "example": 0,
+      "notes": [{"en": "Use dijangka for the future, dipercayai when nobody is sure yet, and dilaporkan when somebody has already said it.", "ja": "これからのことは dijangka、まだ確かでないことは dipercayai、だれかがすでに伝えたことは dilaporkan。", "ms": "dijangka untuk masa depan, dipercayai apabila belum pasti, dan dilaporkan apabila sudah ada orang memberitahu."}, {"en": "When the person stands in front, the verb goes back to meN-: «Wartawan itu melaporkan kejadian itu.»", "ja": "人が前に来れば meN- に戻ります：«Wartawan itu melaporkan kejadian itu.»", "ms": "Jika orangnya ada di depan, guna meN-: «Wartawan itu melaporkan kejadian itu.»"}],
+      "decoys": ["laporan", "percaya"],
+      "items": [
+        {"gap": ["Ribut itu ", "dijangka", " sampai petang esok."], "meaning": {"en": "The storm is expected to arrive tomorrow afternoon.", "ja": "嵐はあすの午後に来る見込みです。", "ms": "Kami menutup semua tingkap"}, "wrong": [["melaporkan", "no_speaker"], ["ramalan", "is_noun"]]},
+        {"gap": ["Tiga orang pelancong ", "dilaporkan", " hilang di laut."], "meaning": {"en": "Three tourists are reported missing at sea.", "ja": "観光客3人が海で行方不明と報じられています。", "ms": "Mereka belum pulang sejak semalam"}, "wrong": [["melaporkan", "no_speaker"], ["laporan", "is_noun"]]},
+        {"gap": ["Wartawan itu ", "melaporkan", " kejadian itu dari hospital."], "meaning": {"en": "The journalist reported the incident from the hospital.", "ja": "その記者は病院から事件を伝えました。", "ms": "Saya mendengar dia di telefon"}, "wrong": [["dilaporkan", "named_speaker"], ["laporan", "is_noun"]]},
+        {"gap": ["Pencuri itu ", "dipercayai", " masih berada di dalam bangunan."], "meaning": {"en": "The thief is believed to be still inside the building.", "ja": "泥棒はまだ建物の中にいるとみられています。", "ms": "Semua pintu dikawal oleh polis"}, "wrong": [["percaya", "no_speaker"], ["siasatan", "is_noun"]]},
+        {"gap": ["Kami ", "percaya", " berita itu benar."], "meaning": {"en": "We believe that the news is true.", "ja": "私たちは、そのニュースは本当だと思います。", "ms": "Sumbernya seorang doktor yang kami kenal"}, "wrong": [["dipercayai", "named_speaker"], ["siasatan", "is_noun"]]},
+        {"gap": ["Keputusan pilihan raya ", "dijangka", " diumumkan malam ini."], "meaning": {"en": "The election result is expected to be announced tonight.", "ja": "選挙の結果は今夜発表される見込みです。", "ms": "Semua orang menunggu berita"}, "wrong": [["melaporkan", "no_speaker"], ["ramalan", "is_noun"]]},
+        {"gap": ["Letupan itu ", "dilaporkan", " berlaku pada pukul dua petang."], "meaning": {"en": "The explosion is reported to have happened at two in the afternoon.", "ja": "爆発は午後2時に起きたと報じられています。", "ms": "Kami mendengar bunyi yang kuat dari pejabat"}, "wrong": [["melaporkan", "no_speaker"], ["laporan", "is_noun"]]},
+        {"gap": ["Rumah itu ", "dipercayai", " berumur dua ratus tahun."], "meaning": {"en": "The house is believed to be two hundred years old.", "ja": "その家は築200年とみられています。", "ms": "Seorang pakar sedang menyiasat"}, "wrong": [["percaya", "no_speaker"], ["siasatan", "is_noun"]]},
+        {"gap": ["Jirannya yang ", "melaporkan", " kebakaran itu."], "meaning": {"en": "It was the neighbour who reported the fire.", "ja": "火事を通報したのは隣の人でした。", "ms": "Dia nampak asap dari tingkap"}, "wrong": [["dilaporkan", "named_speaker"], ["laporan", "is_noun"]]},
+        {"gap": ["Harga sayur ", "dijangka", " naik tahun depan."], "meaning": {"en": "The price of vegetables is expected to go up next year.", "ja": "来年、野菜の値段が上がる見込みです。", "ms": "Kemarau kali ini sangat panjang"}, "wrong": [["melaporkan", "no_speaker"], ["ramalan", "is_noun"]]},
+        {"gap": ["Menteri itu ", "dilaporkan", " selamat selepas kemalangan itu."], "meaning": {"en": "The minister is reported safe after the accident.", "ja": "事故の後、大臣は無事だと報じられています。", "ms": "Keretanya rosak teruk"}, "wrong": [["melaporkan", "no_speaker"], ["laporan", "is_noun"]]},
+        {"gap": ["Kebakaran itu ", "dipercayai", " bermula di tingkat bawah."], "meaning": {"en": "The fire is believed to have started on the lower floor.", "ja": "火は下の階から出たとみられています。", "ms": "Ahli bomba menunjukkan tempat itu kepada polis"}, "wrong": [["percaya", "no_speaker"], ["siasatan", "is_noun"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "mengakibatkan; disebabkan oleh",
+      "about": {"en": "From cause to result, and back", "ja": "原因から結果へ、結果から原因へ", "ms": "Dari punca ke akibat, dan sebaliknya"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "cause + mengakibatkan + result · result + disebabkan oleh / berpunca daripada + cause · akibat daripada + cause, …",
+      "example": 0,
+      "notes": [{"en": "Draw an arrow: hujan → banjir. «Hujan itu mengakibatkan banjir.» «Banjir itu disebabkan oleh hujan.»", "ja": "矢印を書きましょう：hujan → banjir。«Hujan itu mengakibatkan banjir.» «Banjir itu disebabkan oleh hujan.»", "ms": "Lukis anak panah: hujan → banjir. «Hujan itu mengakibatkan banjir.» «Banjir itu disebabkan oleh hujan.»"}, {"en": "With friends, «sebab» is enough: «Lambat sebab hujan.» These long words belong to news and reports.", "ja": "友達には «sebab» で十分：«Lambat sebab hujan.» 長い言葉はニュースや報告用です。", "ms": "Dengan kawan, «sebab» sudah cukup: «Lambat sebab hujan.» Kata-kata panjang ini untuk berita dan laporan."}],
+      "decoys": ["kerana", "supaya"],
+      "items": [
+        {"gap": ["Hujan lebat itu ", "mengakibatkan", " banjir di dua buah negeri."], "meaning": {"en": "The heavy rain resulted in floods in two states.", "ja": "大雨の結果、二つの州で洪水が起きました。", "ms": "Hujan turun selama tiga hari"}, "wrong": [["disebabkan oleh", "points_cause"], ["akibat daripada", "points_cause"]]},
+        {"gap": ["Banjir itu ", "disebabkan oleh", " hujan lebat."], "meaning": {"en": "The flood was caused by heavy rain.", "ja": "洪水の原因は大雨でした。", "ms": "Wartawan mahu tahu puncanya"}, "wrong": [["mengakibatkan", "points_result"], ["menyebabkan", "points_result"]]},
+        {"gap": ["Kemalangan itu ", "mengakibatkan", " kesesakan yang panjang."], "meaning": {"en": "The accident resulted in a long traffic jam.", "ja": "事故の結果、長い渋滞になりました。", "ms": "Kami sampai di pejabat dua jam lewat"}, "wrong": [["disebabkan oleh", "points_cause"], ["berpunca daripada", "points_cause"]]},
+        {"gap": ["Kebakaran itu ", "berpunca daripada", " plag yang rosak."], "meaning": {"en": "The fire was caused by a faulty plug.", "ja": "火事の原因は、壊れたプラグでした。", "ms": "Ahli bomba mengambil gambar plag itu"}, "wrong": [["mengakibatkan", "points_result"], ["menyebabkan", "points_result"]]},
+        {"gap": ["", "Akibat daripada", " jerebu, sekolah ditutup selama dua hari."], "meaning": {"en": "As a result of the haze, schools were closed for two days.", "ja": "煙霧の結果、学校が2日間休みになりました。", "ms": "Kanak-kanak bermain di rumah"}, "wrong": [["Mengakibatkan", "points_result"], ["Menyebabkan", "points_result"]]},
+        {"gap": ["Ribut itu ", "menyebabkan", " banyak pokok jatuh di jalan."], "meaning": {"en": "The storm caused many trees to fall on the road.", "ja": "嵐で、道に木がたくさん倒れました。", "ms": "Tiada bas pagi ini"}, "wrong": [["disebabkan oleh", "points_cause"], ["akibat daripada", "points_cause"]]},
+        {"gap": ["Sakit kepala saya ", "berpunca daripada", " kerja yang terlalu banyak."], "meaning": {"en": "My headache comes from too much work.", "ja": "私の頭痛の原因は、働きすぎです。", "ms": "Doktor menyuruh saya berehat"}, "wrong": [["mengakibatkan", "points_result"], ["menyebabkan", "points_result"]]},
+        {"gap": ["Kesilapan itu ", "mengakibatkan", " kerugian sebanyak RM10,000."], "meaning": {"en": "The mistake resulted in a loss of RM10,000.", "ja": "そのミスで1万リンギットの損失が出ました。", "ms": "Dia tertulis satu nombor yang salah"}, "wrong": [["disebabkan oleh", "points_cause"], ["berpunca daripada", "points_cause"]]},
+        {"gap": ["Kelewatan penerbangan itu ", "disebabkan oleh", " cuaca buruk."], "meaning": {"en": "The flight delay was caused by bad weather.", "ja": "便の遅れの原因は悪天候でした。", "ms": "Kami menunggu di lapangan terbang selama lima jam"}, "wrong": [["mengakibatkan", "points_result"], ["menyebabkan", "points_result"]]},
+        {"gap": ["", "Akibat daripada", " rompakan itu, kedai itu ditutup seminggu."], "meaning": {"en": "As a result of the robbery, the shop was closed for a week.", "ja": "強盗の結果、その店は1週間閉まりました。", "ms": "Pemiliknya masih takut"}, "wrong": [["Mengakibatkan", "points_result"], ["Menyebabkan", "points_result"]]},
+        {"gap": ["Perang itu ", "menyebabkan", " ramai orang hilang tempat tinggal."], "meaning": {"en": "The war caused many people to lose their homes.", "ja": "その戦争で、多くの人が住む所を失いました。", "ms": "Nenek saya masih ingat tahun itu"}, "wrong": [["disebabkan oleh", "points_cause"], ["akibat daripada", "points_cause"]]},
+        {"gap": ["Kekurangan air itu ", "disebabkan oleh", " kemarau yang panjang."], "meaning": {"en": "The water shortage was caused by a long drought.", "ja": "水不足の原因は、長い干ばつでした。", "ms": "Sudah empat bulan hujan tidak turun"}, "wrong": [["mengakibatkan", "points_result"], ["menyebabkan", "points_result"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "seramai 200 orang; sebanyak RM5,000",
+      "about": {"en": "How many, in the news", "ja": "ニュースの数の言い方", "ms": "Bilangan dalam berita"},
+      "round": ["hear", "gap", "hear", "fix", "hear"],
+      "pattern": "seramai + number + orang · sebanyak + number / money · sebuah, seekor for one",
+      "example": 0,
+      "notes": [{"en": "seramai comes from ramai, so it is only for people; sebanyak comes from banyak, for everything else.", "ja": "seramai は ramai から来るので人だけ。sebanyak は banyak から、それ以外に使います。", "ms": "seramai daripada ramai, jadi untuk orang sahaja; sebanyak daripada banyak, untuk yang lain."}, {"en": "Every news sentence with people starts this way: «Seramai lima orang cedera.» In speech, just «Lima orang cedera.»", "ja": "人の数が出るニュースはこう始まります：«Seramai lima orang cedera.» 会話では «Lima orang cedera.» だけで十分。", "ms": "Ayat berita tentang orang bermula begini: «Seramai lima orang cedera.» Dalam perbualan, cukup «Lima orang cedera.»"}],
+      "decoys": ["setiap", "kali"],
+      "items": [
+        {"gap": ["", "Seramai", " 60 orang pelajar tinggal di balai raya itu."], "meaning": {"en": "Sixty students are staying in the village hall.", "ja": "学生60人が集会所に泊まっています。", "ms": "Sekolah mereka terjejas oleh banjir"}, "wrong": [["Sebanyak", "people_seramai"], ["Sehingga", "not_until"]]},
+        {"gap": ["Kerajaan memberi bantuan ", "sebanyak", " RM2 juta."], "meaning": {"en": "The government gave aid of RM2 million.", "ja": "政府は200万リンギットの支援をしました。", "ms": "Mangsa gempa bumi memerlukan makanan"}, "wrong": [["seramai", "things_sebanyak"], ["sehingga", "not_until"]]},
+        {"gap": ["Polis menangkap ", "seramai", " empat orang lelaki."], "meaning": {"en": "The police arrested four men.", "ja": "警察は男4人を逮捕しました。", "ms": "Rompakan itu berlaku malam tadi"}, "wrong": [["sebanyak", "people_seramai"], ["sehingga", "not_until"]]},
+        {"gap": ["", "Sebanyak", " 30 buah rumah rosak dalam kebakaran itu."], "meaning": {"en": "Thirty houses were damaged in the fire.", "ja": "火事で家30軒が被害を受けました。", "ms": "Kampung itu kini kosong"}, "wrong": [["Seramai", "things_sebanyak"], ["Sehingga", "not_until"]]},
+        {"gap": ["", "Seramai", " sepuluh orang wartawan menunggu di luar mahkamah."], "meaning": {"en": "Ten journalists waited outside the court.", "ja": "記者10人が裁判所の外で待っていました。", "ms": "Menteri itu belum keluar"}, "wrong": [["Sebanyak", "people_seramai"], ["Sehingga", "not_until"]]},
+        {"gap": ["Mereka mencuri barang kemas ", "sebanyak", " RM50,000."], "meaning": {"en": "They stole jewellery worth RM50,000.", "ja": "彼らは5万リンギット分の宝石を盗みました。", "ms": "Pemilik kedai menangis di depan kamera"}, "wrong": [["seramai", "things_sebanyak"], ["sehingga", "not_until"]]},
+        {"gap": ["Kemalangan itu mengorbankan ", "seramai", " tiga orang."], "meaning": {"en": "The accident killed three people.", "ja": "その事故で3人が亡くなりました。", "ms": "Bas itu melanggar sebuah lori"}, "wrong": [["sebanyak", "people_seramai"], ["sehingga", "not_until"]]},
+        {"gap": ["", "Sebanyak", " lima buah lori membawa makanan ke kawasan itu."], "meaning": {"en": "Five lorries carried food to the area.", "ja": "トラック5台が、その地域に食べ物を運びました。", "ms": "Jalan baru dibuka pagi tadi"}, "wrong": [["Seramai", "things_sebanyak"], ["Sehingga", "not_until"]]},
+        {"gap": ["", "Seramai", " dua ribu orang menghadiri acara itu."], "meaning": {"en": "Two thousand people attended the event.", "ja": "2千人がその催しに出席しました。", "ms": "Perdana menteri juga datang"}, "wrong": [["Sebanyak", "people_seramai"], ["Sehingga", "not_until"]]},
+        {"gap": ["Harga minyak naik ", "sebanyak", " lima sen."], "meaning": {"en": "The price of petrol went up by five sen.", "ja": "ガソリンが5セン値上がりしました。", "ms": "Orang ramai beratur di stesen minyak malam tadi"}, "wrong": [["seramai", "things_sebanyak"], ["sehingga", "not_until"]]},
+        {"gap": ["Hospital itu merawat ", "seramai", " 12 orang mangsa."], "meaning": {"en": "The hospital treated 12 victims.", "ja": "その病院は被害者12人を治療しました。", "ms": "Letupan itu berlaku di sebuah kilang"}, "wrong": [["sebanyak", "people_seramai"], ["sehingga", "not_until"]]},
+        {"gap": ["", "Sebanyak", " dua puluh buah kereta tersangkut dalam banjir."], "meaning": {"en": "Twenty cars were stuck in the flood.", "ja": "車20台が洪水で立ち往生しました。", "ms": "Air naik terlalu cepat"}, "wrong": [["Seramai", "things_sebanyak"], ["Sehingga", "not_until"]]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "terperangkap, menangkap, ditangkap",
+      "about": {"en": "It happened, someone did it, it was done", "ja": "起きた・した・された", "ms": "Terjadi, membuat, dibuat"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "ter- = nobody wanted it · meN- = the subject does it · di- = it is done to the subject",
+      "example": 0,
+      "notes": [{"en": "Ask who stands in front. The police: «menangkap». The thief: «ditangkap». The family in the lift: «terperangkap».", "ja": "前にいるのはだれか考えましょう。警察なら «menangkap»、泥棒なら «ditangkap»、エレベーターの中の家族なら «terperangkap»。", "ms": "Siapa di depan? Polis: «menangkap». Pencuri: «ditangkap». Keluarga di dalam lif: «terperangkap»."}, {"en": "«terkorban» and «terselamat» are pairs: lost their lives, and saved.", "ja": "«terkorban»（命を落とす）と «terselamat»（助かる）は対になります。", "ms": "«terkorban» dan «terselamat» berpasangan."}],
+      "decoys": ["sengaja", "oleh"],
+      "items": [
+        {"gap": ["Polis ", "menangkap", " dua orang pencuri pagi tadi."], "meaning": {"en": "The police arrested two thieves this morning.", "ja": "警察は今朝、泥棒2人を逮捕しました。", "ms": "Mereka tidur di dalam sebuah lori"}, "wrong": [["ditangkap", "does_it"], ["terperangkap", "does_it"]]},
+        {"gap": ["Dua orang pencuri ", "ditangkap", " pagi tadi."], "meaning": {"en": "Two thieves were arrested this morning.", "ja": "今朝、泥棒2人が逮捕されました。", "ms": "Pemilik kedai sangat gembira"}, "wrong": [["menangkap", "done_to"], ["terperangkap", "done_to"]]},
+        {"gap": ["Lima orang ", "terperangkap", " di dalam lif selama dua jam."], "meaning": {"en": "Five people were trapped in the lift for two hours.", "ja": "5人がエレベーターに2時間閉じ込められました。", "ms": "Bekalan elektrik terputus"}, "wrong": [["menangkap", "not_wanted"], ["ditahan", "not_wanted"]]},
+        {"gap": ["Ribut itu ", "memusnahkan", " sepuluh buah rumah."], "meaning": {"en": "The storm destroyed ten houses.", "ja": "嵐で家10軒が壊れました。", "ms": "Kami melihat gambarnya di akhbar"}, "wrong": [["dimusnahkan", "does_it"], ["terjejas", "does_it"]]},
+        {"gap": ["Semua penumpang ", "terselamat", " dalam kemalangan itu."], "meaning": {"en": "All the passengers survived the accident.", "ja": "乗客は全員助かりました。", "ms": "Bas itu jatuh ke dalam sungai"}, "wrong": [["menyelamatkan", "not_wanted"], ["ditahan", "not_wanted"]]},
+        {"gap": ["Pasukan itu ", "menyelamatkan", " seorang kanak-kanak."], "meaning": {"en": "The team rescued a child.", "ja": "救助隊は子どもを一人助けました。", "ms": "Dia terperangkap di atas bumbung"}, "wrong": [["diselamatkan", "does_it"], ["terselamat", "does_it"]]},
+        {"gap": ["Kanak-kanak itu ", "diselamatkan", " oleh ahli bomba."], "meaning": {"en": "The child was rescued by firefighters.", "ja": "その子は消防士に助けられました。", "ms": "Ibunya menangis dan tersenyum"}, "wrong": [["menyelamatkan", "done_to"], ["terkorban", "done_to"]]},
+        {"gap": ["Tiga orang pekerja ", "terkorban", " dalam letupan itu."], "meaning": {"en": "Three workers lost their lives in the explosion.", "ja": "その爆発で作業員3人が命を落としました。", "ms": "Kejadian itu berlaku di sebuah kilang"}, "wrong": [["mengorbankan", "not_wanted"], ["ditangkap", "not_wanted"]]},
+        {"gap": ["Seorang lelaki ", "ditahan", " kerana menyebarkan berita palsu."], "meaning": {"en": "A man was detained for spreading false news.", "ja": "うそのニュースを広めたとして、男が拘束されました。", "ms": "Polis menyemak telefonnya"}, "wrong": [["menangkap", "done_to"], ["terselamat", "done_to"]]},
+        {"gap": ["Lori itu ", "melanggar", " pagar sekolah."], "meaning": {"en": "The lorry crashed into the school fence.", "ja": "トラックが学校の柵にぶつかりました。", "ms": "Mujurlah hari itu hari Ahad"}, "wrong": [["dilanggar", "does_it"], ["terlanggar", "does_it"]]},
+        {"gap": ["Kampung itu ", "dilanda", " banjir setiap tahun."], "meaning": {"en": "The village is hit by floods every year.", "ja": "その村は毎年洪水に見舞われます。", "ms": "Rumah mereka terletak di tepi sungai"}, "wrong": [["melanda", "done_to"], ["terkorban", "done_to"]]},
+        {"gap": ["Ramai penduduk ", "terjejas", " oleh jerebu."], "meaning": {"en": "Many residents are affected by the haze.", "ja": "多くの住民が煙霧の影響を受けています。", "ms": "Mereka tidak dapat keluar dari rumah"}, "wrong": [["menangkap", "not_wanted"], ["ditahan", "not_wanted"]]}
+      ]
+    }
+  ]
+}

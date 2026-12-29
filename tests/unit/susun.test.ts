@@ -41,15 +41,17 @@ describe('Susun Ayat alternatives', () => {
 
   it('every sentence passes the stage checker at its frame\'s chapter', () => {
     const problems: string[] = [];
+    const checker = new Checker(); // one for all frames: it reads the whole word list
     for (const [id, alts] of Object.entries(ALTERNATIVES)) {
       const f = frames.get(id)!;
-      const r = new Checker().inspect(
+      const r = checker.inspect(
         [f.example, ...alts.map((a) => a.ms)].map((text, i) => ({ unit: `susun-${id}`, chapter: f.chapter, source: `susun|${id}|${i}`, text, kind: 'model', ...(f.chapter >= STAGE3_FROM ? { extension: true } : {}) })),
       );
       // The frame's own example is checked with its pack; a spoken form it teaches («kat», «ni») may recur in its alternatives.
       const own = new Set(tiles(f.example.toLowerCase().replace(/[^\p{L}\s-]/gu, ' ')));
       for (const v of Object.values(r.violations as Record<string, { check: string; term: string; reasons: string[]; evidence: Array<{ text: string }> }>))
-        if (!(v.check === 'register' && own.has(v.term)))
+        // So may a word of its own example that a later chapter teaches since (chapter 3: «bangunan», Ch29).
+        if (!((v.check === 'register' || (v.check === 'ledger' && v.evidence.every((e) => e.text === f.example))) && own.has(v.term)))
         problems.push(`${id} (ch ${f.chapter}) ${v.check} ${v.term}: ${v.reasons.join('; ')} in «${v.evidence[0]?.text}»`);
       for (const v of Object.values(r.ledger_gaps as Record<string, { term: string; evidence: Array<{ text: string }> }>))
         if (v.evidence.some((e) => e.text !== f.example))

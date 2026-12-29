@@ -112,8 +112,8 @@ describe('concept ladders (content/concepts/)', () => {
   });
   it('counts pointers and GAPs per language', () => {
     const t = conceptStats(doc).find((s: any) => s.id === 'frequency');
-    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026) and the English course's «now or every day» (23 Dec); B1 to C1 Hanashishou's «Per, each, every other» (24 Dec)
-    expect(t.langs.en).toEqual({ pointers: 6, gaps: 1 });
+    // en A1 holds Tenses & Frequency «How often?» (#/kala/en/often, Sam, 12 Dec 2026) and the English course's «now or every day» (23 Dec); B1 to C1 Hanashishou's «Per, each, every other» (24 Dec); B1 also chapter 30's «tend to» drill (29 Dec)
+    expect(t.langs.en).toEqual({ pointers: 7, gaps: 1 });
     expect(t.langs.ms.gaps).toBe(0);
   });
 });

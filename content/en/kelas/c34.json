@@ -1,0 +1,2210 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c34",
+  "chapter": 34,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Read the small print",
+    "ja": "細かい字まで読もう",
+    "ms": "Baca tulisan kecil"
+  },
+  "can": {
+    "en": "Understand the main points of a contract, an insurance policy and a letter of dispute.",
+    "ja": "契約書、保険の約款、苦情の手紙の要点が分かります。",
+    "ms": "Memahami perkara penting dalam kontrak, polisi insurans dan surat pertikaian."
+  },
+  "cards": [
+    {
+      "id": "en-c34-001",
+      "text": "law",
+      "pos": "noun",
+      "meaning": {
+        "en": "A rule that a whole country must follow.",
+        "ja": "法律",
+        "ms": "undang-undang"
+      },
+      "near": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "en-c34-002",
+      "text": "lawyer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is the law.",
+        "ja": "弁護士",
+        "ms": "peguam"
+      }
+    },
+    {
+      "id": "en-c34-003",
+      "text": "regulation",
+      "pos": "noun",
+      "meaning": {
+        "en": "An official rule.",
+        "ja": "規制・規則",
+        "ms": "peraturan"
+      },
+      "near": [
+        "law"
+      ]
+    },
+    {
+      "id": "en-c34-004",
+      "text": "clause",
+      "pos": "noun",
+      "meaning": {
+        "en": "One numbered part of a contract.",
+        "ja": "条項",
+        "ms": "fasal"
+      },
+      "near": [
+        "amendment"
+      ]
+    },
+    {
+      "id": "en-c34-005",
+      "text": "obligation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you must do because of a law or a promise.",
+        "ja": "義務",
+        "ms": "kewajipan"
+      },
+      "near": [
+        "requirement"
+      ]
+    },
+    {
+      "id": "en-c34-006",
+      "text": "breach",
+      "pos": "noun",
+      "meaning": {
+        "en": "When somebody breaks a contract or a rule.",
+        "ja": "違反",
+        "ms": "pelanggaran"
+      },
+      "near": [
+        "violation",
+        "offence"
+      ]
+    },
+    {
+      "id": "en-c34-007",
+      "text": "dispute",
+      "pos": "noun",
+      "meaning": {
+        "en": "A serious disagreement, often about money or work.",
+        "ja": "紛争・争い",
+        "ms": "pertikaian"
+      },
+      "near": [
+        "lawsuit",
+        "settlement"
+      ]
+    },
+    {
+      "id": "en-c34-008",
+      "text": "settlement",
+      "pos": "noun",
+      "meaning": {
+        "en": "An agreement that ends a dispute.",
+        "ja": "和解・解決",
+        "ms": "penyelesaian"
+      },
+      "near": [
+        "dispute",
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "en-c34-009",
+      "text": "lawsuit",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you take a problem to a judge.",
+        "ja": "訴訟",
+        "ms": "saman"
+      },
+      "near": [
+        "dispute",
+        "settlement"
+      ]
+    },
+    {
+      "id": "en-c34-010",
+      "text": "copyright",
+      "pos": "noun",
+      "meaning": {
+        "en": "The right to say who may copy your work.",
+        "ja": "著作権",
+        "ms": "hak cipta"
+      }
+    },
+    {
+      "id": "en-c34-011",
+      "text": "licence",
+      "pos": "noun",
+      "meaning": {
+        "en": "An official paper that says you may do something, like drive.",
+        "ja": "免許（証）",
+        "ms": "lesen"
+      },
+      "near": [
+        "permit"
+      ]
+    },
+    {
+      "id": "en-c34-012",
+      "text": "permit",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper that allows something for a time, like work or parking.",
+        "ja": "許可証",
+        "ms": "permit"
+      },
+      "near": [
+        "licence"
+      ]
+    },
+    {
+      "id": "en-c34-013",
+      "text": "consent",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you say yes, officially.",
+        "ja": "同意",
+        "ms": "persetujuan, izin"
+      }
+    },
+    {
+      "id": "en-c34-014",
+      "text": "identity card",
+      "pos": "noun",
+      "meaning": {
+        "en": "A card with your name, your photo and your number.",
+        "ja": "身分証明書",
+        "ms": "kad pengenalan"
+      }
+    },
+    {
+      "id": "en-c34-015",
+      "text": "renewal",
+      "pos": "noun",
+      "meaning": {
+        "en": "Making something last for another period.",
+        "ja": "更新",
+        "ms": "pembaharuan"
+      },
+      "near": [
+        "validity",
+        "expiry date"
+      ]
+    },
+    {
+      "id": "en-c34-016",
+      "text": "validity",
+      "pos": "noun",
+      "meaning": {
+        "en": "How long, or whether, a paper still counts.",
+        "ja": "有効性・有効期間",
+        "ms": "kesahan, tempoh sah"
+      },
+      "near": [
+        "renewal",
+        "expiry date"
+      ]
+    },
+    {
+      "id": "en-c34-017",
+      "text": "expiry date",
+      "pos": "noun",
+      "meaning": {
+        "en": "The last day on which you can use something.",
+        "ja": "有効期限",
+        "ms": "tarikh luput"
+      },
+      "near": [
+        "renewal",
+        "validity"
+      ]
+    },
+    {
+      "id": "en-c34-018",
+      "text": "guarantee",
+      "pos": "noun",
+      "meaning": {
+        "en": "A promise to repair or change something if it breaks. Also a verb.",
+        "ja": "保証（書）",
+        "ms": "jaminan"
+      }
+    },
+    {
+      "id": "en-c34-019",
+      "text": "insurance policy",
+      "pos": "noun",
+      "meaning": {
+        "en": "The contract between you and an insurance company.",
+        "ja": "保険契約・保険証券",
+        "ms": "polisi insurans"
+      }
+    },
+    {
+      "id": "en-c34-020",
+      "text": "coverage",
+      "pos": "noun",
+      "meaning": {
+        "en": "What an insurance company will pay for.",
+        "ja": "補償範囲",
+        "ms": "perlindungan insurans"
+      },
+      "near": [
+        "premium",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "en-c34-021",
+      "text": "premium",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you pay for insurance.",
+        "ja": "保険料",
+        "ms": "premium"
+      },
+      "near": [
+        "coverage",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "en-c34-022",
+      "text": "exclusion",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that a policy does not pay for.",
+        "ja": "免責事項・除外",
+        "ms": "pengecualian"
+      },
+      "near": [
+        "coverage",
+        "premium"
+      ]
+    },
+    {
+      "id": "en-c34-023",
+      "text": "small print",
+      "pos": "noun",
+      "meaning": {
+        "en": "The tiny letters in a contract that nobody reads.",
+        "ja": "細かい字の但し書き",
+        "ms": "tulisan kecil"
+      }
+    },
+    {
+      "id": "en-c34-024",
+      "text": "amendment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A change in the words of a contract or a law.",
+        "ja": "修正・改正",
+        "ms": "pindaan"
+      },
+      "near": [
+        "clause"
+      ]
+    },
+    {
+      "id": "en-c34-025",
+      "text": "confidentiality",
+      "pos": "noun",
+      "meaning": {
+        "en": "Keeping information secret at work.",
+        "ja": "守秘・機密保持",
+        "ms": "kerahsiaan"
+      },
+      "near": [
+        "confidential"
+      ]
+    },
+    {
+      "id": "en-c34-026",
+      "text": "personal data",
+      "pos": "noun",
+      "meaning": {
+        "en": "Information about you: your name, address, phone number.",
+        "ja": "個人情報",
+        "ms": "data peribadi"
+      }
+    },
+    {
+      "id": "en-c34-027",
+      "text": "harassment",
+      "pos": "noun",
+      "meaning": {
+        "en": "Unkind words or acts that happen again and again.",
+        "ja": "嫌がらせ・ハラスメント",
+        "ms": "gangguan"
+      }
+    },
+    {
+      "id": "en-c34-028",
+      "text": "offence",
+      "pos": "noun",
+      "meaning": {
+        "en": "An act that breaks the law.",
+        "ja": "違反行為・犯罪",
+        "ms": "kesalahan"
+      },
+      "near": [
+        "breach",
+        "violation"
+      ]
+    },
+    {
+      "id": "en-c34-029",
+      "text": "guarantor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who promises to pay if you don't.",
+        "ja": "保証人",
+        "ms": "penjamin"
+      }
+    },
+    {
+      "id": "en-c34-030",
+      "text": "tenancy",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time and the contract for renting a home.",
+        "ja": "賃貸借（期間）",
+        "ms": "penyewaan"
+      }
+    },
+    {
+      "id": "en-c34-031",
+      "text": "eviction",
+      "pos": "noun",
+      "meaning": {
+        "en": "When the owner makes a tenant leave.",
+        "ja": "立ち退き",
+        "ms": "pengusiran"
+      }
+    },
+    {
+      "id": "en-c34-032",
+      "text": "ownership",
+      "pos": "noun",
+      "meaning": {
+        "en": "The fact that something is yours.",
+        "ja": "所有（権）",
+        "ms": "pemilikan"
+      },
+      "near": [
+        "possession",
+        "asset"
+      ]
+    },
+    {
+      "id": "en-c34-033",
+      "text": "asset",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something valuable that a person or a company has.",
+        "ja": "資産・財産",
+        "ms": "aset, harta"
+      },
+      "near": [
+        "ownership",
+        "possession"
+      ]
+    },
+    {
+      "id": "en-c34-034",
+      "text": "inheritance",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money or things that you get when someone in the family dies.",
+        "ja": "相続・遺産",
+        "ms": "harta pusaka"
+      },
+      "near": [
+        "heir"
+      ]
+    },
+    {
+      "id": "en-c34-035",
+      "text": "heir",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who gets the inheritance.",
+        "ja": "相続人",
+        "ms": "waris"
+      },
+      "near": [
+        "inheritance"
+      ]
+    },
+    {
+      "id": "en-c34-036",
+      "text": "ministry",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big government office, for example for health.",
+        "ja": "省",
+        "ms": "kementerian"
+      }
+    },
+    {
+      "id": "en-c34-037",
+      "text": "enforcement",
+      "pos": "noun",
+      "meaning": {
+        "en": "Making sure that people follow a rule.",
+        "ja": "執行・取り締まり",
+        "ms": "penguatkuasaan"
+      }
+    },
+    {
+      "id": "en-c34-038",
+      "text": "violation",
+      "pos": "noun",
+      "meaning": {
+        "en": "An act that goes against a rule.",
+        "ja": "違反・侵害",
+        "ms": "pencabulan, pelanggaran"
+      },
+      "near": [
+        "breach",
+        "offence"
+      ]
+    },
+    {
+      "id": "en-c34-039",
+      "text": "restriction",
+      "pos": "noun",
+      "meaning": {
+        "en": "A rule that puts a limit on something.",
+        "ja": "制限",
+        "ms": "sekatan"
+      },
+      "near": [
+        "requirement"
+      ]
+    },
+    {
+      "id": "en-c34-040",
+      "text": "requirement",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you must have or do.",
+        "ja": "必要条件・要件",
+        "ms": "syarat, keperluan"
+      },
+      "near": [
+        "restriction",
+        "obligation"
+      ]
+    },
+    {
+      "id": "en-c34-041",
+      "text": "applicant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who applies for something.",
+        "ja": "応募者・申請者",
+        "ms": "pemohon"
+      }
+    },
+    {
+      "id": "en-c34-042",
+      "text": "original",
+      "pos": "noun",
+      "meaning": {
+        "en": "The first paper, not a copy. Also an adjective.",
+        "ja": "原本・元の",
+        "ms": "salinan asal, asal"
+      }
+    },
+    {
+      "id": "en-c34-043",
+      "text": "representative",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who speaks for a company or a group.",
+        "ja": "代表者・担当者",
+        "ms": "wakil"
+      }
+    },
+    {
+      "id": "en-c34-044",
+      "text": "secretary",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who writes letters and keeps the papers for a boss or a club.",
+        "ja": "秘書・書記",
+        "ms": "setiausaha"
+      },
+      "near": [
+        "chairman",
+        "director"
+      ]
+    },
+    {
+      "id": "en-c34-045",
+      "text": "chairman",
+      "pos": "noun",
+      "meaning": {
+        "en": "The man at the head of a meeting or a company. For anyone: chairperson.",
+        "ja": "議長・会長",
+        "ms": "pengerusi"
+      },
+      "near": [
+        "director",
+        "secretary"
+      ]
+    },
+    {
+      "id": "en-c34-046",
+      "text": "director",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person at the top of a company or a film.",
+        "ja": "取締役・監督",
+        "ms": "pengarah"
+      },
+      "near": [
+        "chairman",
+        "secretary"
+      ]
+    },
+    {
+      "id": "en-c34-047",
+      "text": "possession",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you have; having it.",
+        "ja": "所持品・所有",
+        "ms": "milik"
+      },
+      "near": [
+        "ownership",
+        "asset"
+      ]
+    },
+    {
+      "id": "en-c34-048",
+      "text": "commission",
+      "pos": "noun",
+      "meaning": {
+        "en": "Extra money for a person who sells something.",
+        "ja": "手数料・歩合",
+        "ms": "komisen"
+      }
+    },
+    {
+      "id": "en-c34-049",
+      "text": "corruption",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people with power take money in secret.",
+        "ja": "汚職・腐敗",
+        "ms": "rasuah"
+      }
+    },
+    {
+      "id": "en-c34-050",
+      "text": "equipment",
+      "pos": "noun",
+      "meaning": {
+        "en": "The machines and tools for a job. No plural!",
+        "ja": "備品・設備",
+        "ms": "peralatan"
+      }
+    },
+    {
+      "id": "en-c34-051",
+      "text": "period",
+      "pos": "noun",
+      "meaning": {
+        "en": "A length of time.",
+        "ja": "期間",
+        "ms": "tempoh"
+      }
+    },
+    {
+      "id": "en-c34-052",
+      "text": "comply",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do what a rule asks. Comply with.",
+        "ja": "従う・守る",
+        "ms": "mematuhi"
+      },
+      "near": [
+        "abide by",
+        "adhere to",
+        "violate"
+      ]
+    },
+    {
+      "id": "en-c34-053",
+      "text": "violate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go against a rule or a right.",
+        "ja": "違反する・侵害する",
+        "ms": "melanggar"
+      },
+      "near": [
+        "comply"
+      ]
+    },
+    {
+      "id": "en-c34-054",
+      "text": "terminate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To end a contract, in formal words.",
+        "ja": "（契約などを）終了させる",
+        "ms": "menamatkan"
+      },
+      "near": [
+        "amend"
+      ]
+    },
+    {
+      "id": "en-c34-055",
+      "text": "amend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change the words of a contract or a law.",
+        "ja": "修正する・改正する",
+        "ms": "meminda"
+      },
+      "near": [
+        "terminate"
+      ]
+    },
+    {
+      "id": "en-c34-056",
+      "text": "enforce",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make people follow a rule.",
+        "ja": "施行する・守らせる",
+        "ms": "menguatkuasakan"
+      },
+      "near": [
+        "impose"
+      ]
+    },
+    {
+      "id": "en-c34-057",
+      "text": "prohibit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say officially that something is not allowed.",
+        "ja": "禁止する",
+        "ms": "melarang"
+      },
+      "near": [
+        "forbid"
+      ]
+    },
+    {
+      "id": "en-c34-058",
+      "text": "forbid",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say no; to not allow.",
+        "ja": "禁じる",
+        "ms": "melarang"
+      },
+      "forms": [
+        "forbidden",
+        "forbidding"
+      ],
+      "near": [
+        "prohibit"
+      ]
+    },
+    {
+      "id": "en-c34-059",
+      "text": "authorise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give somebody the official power to do something.",
+        "ja": "権限を与える・認可する",
+        "ms": "memberi kuasa"
+      }
+    },
+    {
+      "id": "en-c34-060",
+      "text": "entitle",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give a right. Usually: be entitled to.",
+        "ja": "権利を与える",
+        "ms": "memberi hak"
+      }
+    },
+    {
+      "id": "en-c34-061",
+      "text": "oblige",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make it a duty. Usually: be obliged to.",
+        "ja": "義務づける",
+        "ms": "mewajibkan"
+      }
+    },
+    {
+      "id": "en-c34-062",
+      "text": "require",
+      "pos": "verb",
+      "meaning": {
+        "en": "To need, or to say that something must be done.",
+        "ja": "必要とする・要求する",
+        "ms": "memerlukan, menghendaki"
+      }
+    },
+    {
+      "id": "en-c34-063",
+      "text": "insure",
+      "pos": "verb",
+      "meaning": {
+        "en": "To pay a company so that it helps you after an accident.",
+        "ja": "保険をかける",
+        "ms": "menginsuranskan"
+      }
+    },
+    {
+      "id": "en-c34-064",
+      "text": "sue",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take somebody to a judge for money.",
+        "ja": "訴える",
+        "ms": "menyaman"
+      }
+    },
+    {
+      "id": "en-c34-065",
+      "text": "appeal",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask officially for a new decision. Also a noun.",
+        "ja": "上訴する・異議を申し立てる",
+        "ms": "merayu"
+      }
+    },
+    {
+      "id": "en-c34-066",
+      "text": "impose",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put a rule, a tax or a fine on people.",
+        "ja": "課す",
+        "ms": "mengenakan"
+      },
+      "near": [
+        "enforce"
+      ]
+    },
+    {
+      "id": "en-c34-067",
+      "text": "expire",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be past the date when food or a document can be used.",
+        "ja": "期限が切れる",
+        "ms": "tamat tempoh, luput"
+      }
+    },
+    {
+      "id": "en-c34-068",
+      "text": "take effect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To begin to work, for a rule or a medicine.",
+        "ja": "発効する・効き始める",
+        "ms": "berkuat kuasa"
+      },
+      "forms": [
+        "takes effect",
+        "took effect",
+        "taken effect",
+        "taking effect"
+      ],
+      "near": [
+        "come into force"
+      ]
+    },
+    {
+      "id": "en-c34-069",
+      "text": "come into force",
+      "pos": "verb",
+      "meaning": {
+        "en": "To become law.",
+        "ja": "（法律が）施行される",
+        "ms": "mula berkuat kuasa"
+      },
+      "forms": [
+        "comes into force",
+        "came into force",
+        "coming into force"
+      ],
+      "near": [
+        "take effect"
+      ]
+    },
+    {
+      "id": "en-c34-070",
+      "text": "abide by",
+      "pos": "verb",
+      "meaning": {
+        "en": "To accept a rule and follow it.",
+        "ja": "（決まりを）守る",
+        "ms": "mematuhi, menurut"
+      },
+      "forms": [
+        "abides by",
+        "abided by",
+        "abiding by"
+      ],
+      "near": [
+        "comply",
+        "adhere to"
+      ]
+    },
+    {
+      "id": "en-c34-071",
+      "text": "adhere to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay exactly with a rule or a plan.",
+        "ja": "厳守する",
+        "ms": "berpegang kepada"
+      },
+      "forms": [
+        "adheres to",
+        "adhered to",
+        "adhering to"
+      ],
+      "near": [
+        "comply",
+        "abide by"
+      ]
+    },
+    {
+      "id": "en-c34-072",
+      "text": "consult",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask an expert, or to look in a book.",
+        "ja": "相談する・調べる",
+        "ms": "merujuk, berunding dengan"
+      }
+    },
+    {
+      "id": "en-c34-073",
+      "text": "return",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give something back; to go back.",
+        "ja": "返す・戻る",
+        "ms": "mengembalikan, pulang"
+      }
+    },
+    {
+      "id": "en-c34-074",
+      "text": "act",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something about a problem. Also a noun.",
+        "ja": "行動する",
+        "ms": "bertindak"
+      }
+    },
+    {
+      "id": "en-c34-075",
+      "text": "reveal",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show or tell something that was hidden.",
+        "ja": "明らかにする",
+        "ms": "mendedahkan"
+      }
+    },
+    {
+      "id": "en-c34-076",
+      "text": "legal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Allowed by law; about the law.",
+        "ja": "合法の・法律の",
+        "ms": "sah di sisi undang-undang"
+      },
+      "near": [
+        "illegal"
+      ]
+    },
+    {
+      "id": "en-c34-077",
+      "text": "illegal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Against the law.",
+        "ja": "違法の",
+        "ms": "haram, salah di sisi undang-undang"
+      },
+      "near": [
+        "legal"
+      ]
+    },
+    {
+      "id": "en-c34-078",
+      "text": "invalid",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not accepted; it doesn't count.",
+        "ja": "無効の",
+        "ms": "tidak sah"
+      }
+    },
+    {
+      "id": "en-c34-079",
+      "text": "binding",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You must follow it, by law.",
+        "ja": "拘束力のある",
+        "ms": "mengikat"
+      }
+    },
+    {
+      "id": "en-c34-080",
+      "text": "mandatory",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You have no choice; the rule says so.",
+        "ja": "義務の・必須の",
+        "ms": "wajib"
+      },
+      "near": [
+        "voluntary"
+      ]
+    },
+    {
+      "id": "en-c34-081",
+      "text": "voluntary",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You do it because you want to.",
+        "ja": "自発的な・任意の",
+        "ms": "sukarela"
+      },
+      "near": [
+        "mandatory"
+      ]
+    },
+    {
+      "id": "en-c34-082",
+      "text": "written",
+      "pos": "adjective",
+      "meaning": {
+        "en": "On paper, not only spoken.",
+        "ja": "書面の",
+        "ms": "bertulis"
+      },
+      "near": [
+        "verbal"
+      ]
+    },
+    {
+      "id": "en-c34-083",
+      "text": "verbal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Spoken, not on paper.",
+        "ja": "口頭の",
+        "ms": "lisan"
+      },
+      "near": [
+        "written"
+      ]
+    },
+    {
+      "id": "en-c34-084",
+      "text": "confidential",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Secret; only for certain people.",
+        "ja": "機密の・秘密の",
+        "ms": "sulit"
+      },
+      "near": [
+        "confidentiality"
+      ]
+    },
+    {
+      "id": "en-c34-085",
+      "text": "eligible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The rules allow you to have it.",
+        "ja": "資格のある",
+        "ms": "layak"
+      },
+      "near": [
+        "liable"
+      ]
+    },
+    {
+      "id": "en-c34-086",
+      "text": "liable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You must pay if something goes wrong.",
+        "ja": "（法的に）責任がある",
+        "ms": "bertanggungan, bertanggungjawab"
+      },
+      "near": [
+        "eligible"
+      ]
+    },
+    {
+      "id": "en-c34-087",
+      "text": "applicable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "This rule is for you, or for this case.",
+        "ja": "当てはまる・適用される",
+        "ms": "terpakai, berkenaan"
+      }
+    },
+    {
+      "id": "en-c34-088",
+      "text": "prohibited",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not allowed.",
+        "ja": "禁止された",
+        "ms": "dilarang"
+      },
+      "near": [
+        "authorised"
+      ]
+    },
+    {
+      "id": "en-c34-089",
+      "text": "authorised",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With official permission.",
+        "ja": "許可された・公認の",
+        "ms": "yang diberi kuasa"
+      },
+      "near": [
+        "prohibited"
+      ]
+    },
+    {
+      "id": "en-c34-090",
+      "text": "sole",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The only one.",
+        "ja": "唯一の",
+        "ms": "tunggal"
+      },
+      "near": [
+        "prior"
+      ]
+    },
+    {
+      "id": "en-c34-091",
+      "text": "prior",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Earlier; before this.",
+        "ja": "事前の",
+        "ms": "terlebih dahulu"
+      },
+      "near": [
+        "sole"
+      ]
+    },
+    {
+      "id": "en-c34-092",
+      "text": "sufficient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Enough, in formal words.",
+        "ja": "十分な",
+        "ms": "mencukupi"
+      },
+      "near": [
+        "adequate",
+        "insufficient"
+      ]
+    },
+    {
+      "id": "en-c34-093",
+      "text": "insufficient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not enough.",
+        "ja": "不十分な",
+        "ms": "tidak mencukupi"
+      },
+      "near": [
+        "sufficient",
+        "adequate"
+      ]
+    },
+    {
+      "id": "en-c34-094",
+      "text": "adequate",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Good enough, but not wonderful.",
+        "ja": "適切な・まずまずの",
+        "ms": "memadai"
+      },
+      "near": [
+        "sufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "id": "en-c34-095",
+      "text": "standard",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Normal; the same for everyone.",
+        "ja": "標準の",
+        "ms": "standard, biasa"
+      }
+    },
+    {
+      "id": "en-c34-096",
+      "text": "additional",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Extra.",
+        "ja": "追加の",
+        "ms": "tambahan"
+      }
+    },
+    {
+      "id": "en-c34-097",
+      "text": "consecutive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "One after another, without a break.",
+        "ja": "連続した",
+        "ms": "berturut-turut"
+      }
+    },
+    {
+      "id": "en-c34-098",
+      "text": "non-refundable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You won't get this money back.",
+        "ja": "返金不可の",
+        "ms": "tidak boleh dikembalikan"
+      }
+    },
+    {
+      "id": "en-c34-099",
+      "text": "commercial",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For business, for making money.",
+        "ja": "商業の・営利の",
+        "ms": "komersial"
+      }
+    },
+    {
+      "id": "en-c34-100",
+      "text": "legally",
+      "pos": "adverb",
+      "meaning": {
+        "en": "By law.",
+        "ja": "法的に",
+        "ms": "dari segi undang-undang"
+      }
+    },
+    {
+      "id": "en-c34-101",
+      "text": "strictly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With no exceptions.",
+        "ja": "厳しく・厳密に",
+        "ms": "dengan ketat, sama sekali"
+      }
+    },
+    {
+      "id": "en-c34-102",
+      "text": "solely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Only.",
+        "ja": "もっぱら・〜だけ",
+        "ms": "semata-mata"
+      },
+      "near": [
+        "exclusively"
+      ]
+    },
+    {
+      "id": "en-c34-103",
+      "text": "promptly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Without waiting.",
+        "ja": "速やかに",
+        "ms": "dengan segera"
+      }
+    },
+    {
+      "id": "en-c34-104",
+      "text": "exclusively",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Only for one person or group.",
+        "ja": "独占的に・〜専用で",
+        "ms": "secara eksklusif"
+      },
+      "near": [
+        "solely"
+      ]
+    },
+    {
+      "id": "en-c34-105",
+      "text": "barely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Almost not.",
+        "ja": "かろうじて・ほとんど〜ない",
+        "ms": "hampir tidak"
+      }
+    },
+    {
+      "id": "en-c34-106",
+      "text": "somewhat",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A little; to some degree.",
+        "ja": "いくぶん",
+        "ms": "agak, sedikit sebanyak"
+      }
+    },
+    {
+      "id": "en-c34-107",
+      "text": "subject to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "It depends on this rule or condition.",
+        "ja": "〜を条件として・〜に従って",
+        "ms": "tertakluk kepada"
+      },
+      "near": [
+        "on condition that",
+        "in the event of"
+      ]
+    },
+    {
+      "id": "en-c34-108",
+      "text": "in the event of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "If this happens. A noun comes next.",
+        "ja": "〜の場合には",
+        "ms": "sekiranya berlaku"
+      },
+      "near": [
+        "subject to",
+        "on condition that"
+      ]
+    },
+    {
+      "id": "en-c34-109",
+      "text": "on condition that",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Only if.",
+        "ja": "〜という条件で",
+        "ms": "dengan syarat bahawa"
+      },
+      "near": [
+        "subject to",
+        "in the event of"
+      ]
+    },
+    {
+      "id": "en-c34-110",
+      "text": "with immediate effect",
+      "pos": "phrase",
+      "meaning": {
+        "en": "From now.",
+        "ja": "即時に・即日",
+        "ms": "berkuat kuasa serta-merta"
+      }
+    },
+    {
+      "id": "en-c34-111",
+      "text": "under no circumstances",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Never, for any reason.",
+        "ja": "いかなる場合も〜ない",
+        "ms": "dalam apa jua keadaan (jangan)"
+      }
+    },
+    {
+      "id": "en-c34-112",
+      "text": "on request",
+      "pos": "phrase",
+      "meaning": {
+        "en": "If you ask for it.",
+        "ja": "請求があれば",
+        "ms": "atas permintaan"
+      }
+    },
+    {
+      "id": "en-c34-113",
+      "text": "whichever",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "This one or that one; it doesn't matter.",
+        "ja": "どちらでも・どれでも",
+        "ms": "yang mana-mana"
+      }
+    },
+    {
+      "id": "en-c34-114",
+      "text": "at your own risk",
+      "pos": "phrase",
+      "meaning": {
+        "en": "If something bad happens, it's your problem.",
+        "ja": "自己責任で",
+        "ms": "atas risiko sendiri"
+      }
+    },
+    {
+      "id": "en-c34-115",
+      "text": "himself",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "He, and nobody else; the same man again.",
+        "ja": "彼自身",
+        "ms": "dirinya sendiri (lelaki)"
+      },
+      "near": [
+        "herself",
+        "itself"
+      ]
+    },
+    {
+      "id": "en-c34-116",
+      "text": "herself",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "She, and nobody else; the same woman again.",
+        "ja": "彼女自身",
+        "ms": "dirinya sendiri (perempuan)"
+      },
+      "near": [
+        "himself",
+        "itself"
+      ]
+    },
+    {
+      "id": "en-c34-117",
+      "text": "itself",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The thing alone, without help.",
+        "ja": "それ自体",
+        "ms": "dengan sendirinya"
+      },
+      "near": [
+        "himself",
+        "herself"
+      ]
+    },
+    {
+      "id": "en-c34-118",
+      "text": "themselves",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "They, and nobody else.",
+        "ja": "彼ら自身",
+        "ms": "diri mereka sendiri"
+      },
+      "near": [
+        "ourselves"
+      ]
+    },
+    {
+      "id": "en-c34-119",
+      "text": "ourselves",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "We, and nobody else.",
+        "ja": "私たち自身",
+        "ms": "diri kami sendiri, diri kita sendiri"
+      },
+      "near": [
+        "themselves"
+      ]
+    },
+    {
+      "id": "en-c34-120",
+      "text": "last",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go on for a time; to stay good.",
+        "ja": "続く・もつ",
+        "ms": "berlangsung, tahan"
+      }
+    },
+    {
+      "id": "en-c34-121",
+      "text": "proof",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that shows it's true, like a receipt.",
+        "ja": "証拠・証明",
+        "ms": "bukti"
+      }
+    },
+    {
+      "id": "en-c34-122",
+      "text": "condition",
+      "pos": "noun",
+      "meaning": {
+        "en": "What must be true before you get something.",
+        "ja": "条件",
+        "ms": "syarat"
+      }
+    },
+    {
+      "id": "en-c34-123",
+      "text": "kilometre",
+      "pos": "noun",
+      "meaning": {
+        "en": "1,000 metres.",
+        "ja": "キロメートル",
+        "ms": "kilometer"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c34-f01",
+      "pattern": "Should you ___, ___. / Had I ___, ___.",
+      "sentences": [
+        {
+          "text": "Should you need any help, please call this number.",
+          "meaning": {
+            "en": "You write the last line of a formal letter to a client.",
+            "ja": "お手伝いが必要でしたら、この番号にお電話ください。",
+            "ms": "Sekiranya anda memerlukan bantuan, sila hubungi nombor ini."
+          }
+        },
+        {
+          "text": "Had I read the small print, I wouldn't have signed.",
+          "meaning": {
+            "en": "You find out that your gym contract lasts for three years.",
+            "ja": "細かい字を読んでいたら、署名しなかったのに。",
+            "ms": "Kalaulah saya membaca tulisan kecil itu, saya tidak akan menandatanganinya."
+          }
+        },
+        {
+          "text": "Should the machine stop, press the red button.",
+          "meaning": {
+            "en": "You read the card on a photocopier.",
+            "ja": "機械が止まった場合は、赤いボタンを押してください。",
+            "ms": "Sekiranya mesin berhenti, tekan butang merah."
+          }
+        },
+        {
+          "text": "Had we known about the strike, we would have taken the bus.",
+          "meaning": {
+            "en": "You sit in an empty station with your suitcase.",
+            "ja": "ストライキのことを知っていたら、バスにしたのに。",
+            "ms": "Kalaulah kami tahu tentang mogok itu, kami akan naik bas."
+          }
+        },
+        {
+          "text": "Should you change your mind, let us know within seven days.",
+          "meaning": {
+            "en": "A shop assistant hands over a big box and a receipt.",
+            "ja": "お気持ちが変わりましたら、7日以内にお知らせください。",
+            "ms": "Sekiranya anda berubah fikiran, beritahu kami dalam tempoh tujuh hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f02",
+      "pattern": "be entitled to ___ / be liable for ___ / be obliged to ___",
+      "sentences": [
+        {
+          "text": "You are entitled to 16 days of leave a year.",
+          "meaning": {
+            "en": "A new worker asks about holidays on her first morning.",
+            "ja": "年に16日の休暇を取る権利があります。",
+            "ms": "Anda berhak mendapat 16 hari cuti setahun."
+          }
+        },
+        {
+          "text": "The tenant is liable for any damage to the furniture.",
+          "meaning": {
+            "en": "The owner points at a glass table and then at your two boys.",
+            "ja": "家具の損傷については、借り主が責任を負います。",
+            "ms": "Penyewa bertanggungjawab atas sebarang kerosakan perabot."
+          }
+        },
+        {
+          "text": "We are legally obliged to keep these records for seven years.",
+          "meaning": {
+            "en": "A colleague wants to throw away a room full of paper.",
+            "ja": "この記録は、法律により7年間保管する義務があります。",
+            "ms": "Dari segi undang-undang, kami wajib menyimpan rekod ini selama tujuh tahun."
+          }
+        },
+        {
+          "text": "Only full-time staff are eligible for this loan.",
+          "meaning": {
+            "en": "A student with a weekend job asks for the form.",
+            "ja": "このローンの対象は正社員だけです。",
+            "ms": "Hanya kakitangan sepenuh masa layak mendapat pinjaman ini."
+          }
+        },
+        {
+          "text": "Am I entitled to a refund?",
+          "meaning": {
+            "en": "Your concert has been cancelled, and you still have the ticket.",
+            "ja": "返金してもらえますか。",
+            "ms": "Adakah saya berhak mendapat bayaran balik?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f03",
+      "pattern": "subject to ___ / on condition that ___ / in the event of ___",
+      "sentences": [
+        {
+          "text": "All prices are subject to change without notice.",
+          "meaning": {
+            "en": "A tourist holds an old menu and asks why the soup costs more.",
+            "ja": "価格は予告なく変更されることがあります。",
+            "ms": "Semua harga tertakluk kepada perubahan tanpa notis."
+          }
+        },
+        {
+          "text": "He lent me the car on condition that I washed it.",
+          "meaning": {
+            "en": "Your sister sees you with a bucket outside your brother's house.",
+            "ja": "洗車するという条件で、彼は車を貸してくれました。",
+            "ms": "Dia meminjamkan kereta itu dengan syarat saya mencucinya."
+          }
+        },
+        {
+          "text": "In the event of fire, do not use the lift.",
+          "meaning": {
+            "en": "You read the sign next to the button.",
+            "ja": "火災の場合は、エレベーターを使わないでください。",
+            "ms": "Sekiranya berlaku kebakaran, jangan gunakan lif."
+          }
+        },
+        {
+          "text": "The offer is subject to a medical check-up.",
+          "meaning": {
+            "en": "You got the job, but there is one more line in the email.",
+            "ja": "採用は、健康診断の結果を条件とします。",
+            "ms": "Tawaran ini tertakluk kepada pemeriksaan kesihatan."
+          }
+        },
+        {
+          "text": "A copy of the contract is available on request.",
+          "meaning": {
+            "en": "You wonder how to see the other pages.",
+            "ja": "契約書の写しは、ご請求があればお渡しします。",
+            "ms": "Salinan kontrak boleh diperoleh atas permintaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f04",
+      "pattern": "Under no circumstances ___. / ___ is strictly prohibited.",
+      "sentences": [
+        {
+          "text": "Under no circumstances should you give anyone your password.",
+          "meaning": {
+            "en": "The bank writes to you after a wave of scams.",
+            "ja": "いかなる場合も、パスワードを他人に教えないでください。",
+            "ms": "Dalam apa jua keadaan, jangan beri kata laluan anda kepada sesiapa."
+          }
+        },
+        {
+          "text": "Smoking is strictly prohibited in the building.",
+          "meaning": {
+            "en": "A guest takes out a cigarette in the lobby.",
+            "ja": "館内は全面禁煙です。",
+            "ms": "Merokok dilarang sama sekali di dalam bangunan ini."
+          }
+        },
+        {
+          "text": "Under no circumstances may this door be locked.",
+          "meaning": {
+            "en": "You read a red sign on an emergency exit.",
+            "ja": "いかなる場合も、この扉に鍵をかけてはいけません。",
+            "ms": "Dalam apa jua keadaan, pintu ini tidak boleh dikunci."
+          }
+        },
+        {
+          "text": "Swim at your own risk.",
+          "meaning": {
+            "en": "There is a sign on the beach, but there is no lifeguard.",
+            "ja": "泳ぐ場合は自己責任でお願いします。",
+            "ms": "Berenang atas risiko sendiri."
+          }
+        },
+        {
+          "text": "Our contract forbids us to work for another company.",
+          "meaning": {
+            "en": "A friend offers you a job on Saturdays.",
+            "ja": "私たちの契約では、他社で働くことが禁じられています。",
+            "ms": "Kontrak kami melarang kami bekerja untuk syarikat lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f05",
+      "pattern": "We ask / require that ___ be ___.",
+      "sentences": [
+        {
+          "text": "We ask that all phones be switched off.",
+          "meaning": {
+            "en": "The film is about to begin.",
+            "ja": "携帯電話の電源をお切りくださいますようお願いします。",
+            "ms": "Kami meminta supaya semua telefon dimatikan."
+          }
+        },
+        {
+          "text": "The law requires that every driver have a licence.",
+          "meaning": {
+            "en": "Your cousin has never taken the test, but he wants the keys.",
+            "ja": "法律では、運転する人は全員、免許が必要です。",
+            "ms": "Undang-undang menghendaki setiap pemandu mempunyai lesen."
+          }
+        },
+        {
+          "text": "It is important that he be told today.",
+          "meaning": {
+            "en": "The answer has arrived, and nobody wants to call him.",
+            "ja": "今日中に彼に知らせることが大切です。",
+            "ms": "Penting supaya dia diberitahu hari ini."
+          }
+        },
+        {
+          "text": "She asked that her name not be used.",
+          "meaning": {
+            "en": "A journalist explains why the story says “a teacher”.",
+            "ja": "彼女は、名前を出さないでほしいと頼みました。",
+            "ms": "Dia meminta supaya namanya tidak digunakan."
+          }
+        },
+        {
+          "text": "My lawyer suggests that we wait.",
+          "meaning": {
+            "en": "Your partner wants to sue the company tomorrow.",
+            "ja": "弁護士は待つことを勧めています。",
+            "ms": "Peguam saya mencadangkan supaya kita menunggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f06",
+      "pattern": "himself / herself / itself / ourselves / themselves; whichever ___",
+      "sentences": [
+        {
+          "text": "The director himself answered my letter.",
+          "meaning": {
+            "en": "You show your family a page with a famous signature.",
+            "ja": "取締役本人が私の手紙に返事をくれました。",
+            "ms": "Pengarah itu sendiri membalas surat saya."
+          }
+        },
+        {
+          "text": "The contract renews itself every year.",
+          "meaning": {
+            "en": "You wonder why the gym is still taking your money.",
+            "ja": "契約は毎年自動で更新されます。",
+            "ms": "Kontrak itu diperbaharui dengan sendirinya setiap tahun."
+          }
+        },
+        {
+          "text": "We painted the flat ourselves.",
+          "meaning": {
+            "en": "A guest asks how much the workers charged.",
+            "ja": "アパートは自分たちで塗りました。",
+            "ms": "Kami mengecat pangsapuri itu sendiri."
+          }
+        },
+        {
+          "text": "Pay on the first or the fifth, whichever is easier for you.",
+          "meaning": {
+            "en": "The landlady is in a good mood.",
+            "ja": "1日でも5日でも、ご都合のいい方にお支払いください。",
+            "ms": "Bayarlah pada 1 atau 5 hari bulan, yang mana-mana sesuai."
+          }
+        },
+        {
+          "text": "The guarantee lasts for three years or 50,000 kilometres, whichever comes first.",
+          "meaning": {
+            "en": "You ask the salesman how long the free repairs will last.",
+            "ja": "保証は3年または5万キロの、早い方までです。",
+            "ms": "Jaminan itu selama tiga tahun atau 50,000 kilometer, yang mana lebih awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c34-f07",
+      "pattern": "___ takes effect on ___. / ___ expires on ___. / with immediate effect",
+      "sentences": [
+        {
+          "text": "The new regulation takes effect on 1 March.",
+          "meaning": {
+            "en": "A shop owner asks if he can still use plastic bags in February.",
+            "ja": "新しい規則は3月1日に発効します。",
+            "ms": "Peraturan baharu ini berkuat kuasa pada 1 Mac."
+          }
+        },
+        {
+          "text": "My passport expires next month.",
+          "meaning": {
+            "en": "Your friend invites you to Tokyo in six weeks.",
+            "ja": "私のパスポートは来月期限が切れます。",
+            "ms": "Pasport saya tamat tempoh bulan depan."
+          }
+        },
+        {
+          "text": "The bank has closed his account with immediate effect.",
+          "meaning": {
+            "en": "A customer finds that his card doesn't work today.",
+            "ja": "銀行は彼の口座を即日閉鎖しました。",
+            "ms": "Bank telah menutup akaunnya serta-merta."
+          }
+        },
+        {
+          "text": "Either side may terminate the contract with one month's notice.",
+          "meaning": {
+            "en": "You ask what happens if you find a better job.",
+            "ja": "どちらの側も、1か月前の通知で契約を終了できます。",
+            "ms": "Mana-mana pihak boleh menamatkan kontrak dengan notis sebulan."
+          }
+        },
+        {
+          "text": "A verbal promise is somewhat hard to prove.",
+          "meaning": {
+            "en": "Your uncle lent money to a friend and wrote nothing down.",
+            "ja": "口約束は、証明するのがなかなか難しいです。",
+            "ms": "Janji lisan agak sukar dibuktikan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Clause 19",
+      "ja": "第19条",
+      "ms": "Fasal 19"
+    },
+    "lines": [
+      {
+        "id": "en-c34-s01",
+        "speaker": "Farah",
+        "text": "Take your time, Kenji. Should you have any questions, I'm right here.",
+        "meaning": {
+          "ja": "ゆっくりどうぞ、ケンジさん。ご質問があれば、ここにいますから。",
+          "ms": "Ambil masa, Kenji. Sekiranya ada soalan, saya ada di sini."
+        }
+      },
+      {
+        "id": "en-c34-s02",
+        "speaker": "Kenji",
+        "text": "Thanks. It says that I'm entitled to 16 days of leave, subject to approval. What does that mean?",
+        "meaning": {
+          "ja": "ありがとうございます。「承認を条件として」16日の休暇を取る権利がある、とあります。どういう意味ですか。",
+          "ms": "Terima kasih. Di sini tertulis saya berhak mendapat 16 hari cuti, tertakluk kepada kelulusan. Apa maksudnya?"
+        },
+        "wrong": [
+          {
+            "text": "Thanks. It says that I'm entitled for 16 days of leave, subject to approval. What does that mean?",
+            "why": {
+              "en": "Entitled to, not for.",
+              "ja": "entitled to です。",
+              "ms": "Entitled to, bukan for."
+            }
+          },
+          {
+            "text": "Thanks. It says that I'm liable for 16 days of leave, subject to approval. What does that mean?",
+            "why": {
+              "en": "Liable means that you must pay. A holiday is a right: entitled to.",
+              "ja": "liable は「責任を負う」。休暇は権利なので entitled to です。",
+              "ms": "Liable = bertanggungjawab membayar. Cuti ialah hak: entitled to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s03",
+        "speaker": "Farah",
+        "text": "It means that your manager has to say yes first. She has never refused anyone, on condition that they ask in writing.",
+        "meaning": {
+          "ja": "上司の承認が先に必要だということです。書面で頼めば、今まで断られた人はいません。",
+          "ms": "Maksudnya, pengurus perlu bersetuju dahulu. Dia tidak pernah menolak sesiapa, dengan syarat permintaan itu bertulis."
+        },
+        "wrong": [
+          {
+            "text": "It means that your manager has to say yes first. She has never refused anyone, in the event of they ask in writing.",
+            "why": {
+              "en": "After in the event of comes a noun, not a sentence.",
+              "ja": "in the event of の後は名詞です。",
+              "ms": "Selepas in the event of: kata nama."
+            }
+          },
+          {
+            "text": "It means that your manager has to say yes first. She has never refused anyone, on condition they are asking in write.",
+            "why": {
+              "en": "In writing: a fixed phrase.",
+              "ja": "「書面で」は in writing です。",
+              "ms": "Secara bertulis = in writing."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s04",
+        "speaker": "Kenji",
+        "text": "And clause 7? “Employees must not reveal confidential information.” What if my wife asks about my day?",
+        "meaning": {
+          "ja": "では第7条は？「社員は機密情報を明かしてはならない」。妻に今日のことを聞かれたら？",
+          "ms": "Dan fasal 7? “Pekerja tidak boleh mendedahkan maklumat sulit.” Bagaimana kalau isteri saya bertanya tentang hari saya?"
+        },
+        "wrong": [
+          {
+            "text": "And clause 7? “Employees must not reveal confidential information.” What if my wife will ask about my day?",
+            "why": {
+              "en": "After if, no will: “asks”.",
+              "ja": "if の後に will は使いません。",
+              "ms": "Selepas if, tiada will."
+            }
+          },
+          {
+            "text": "And clause 7? “Employees must not reveal confidentiality information.” What if my wife asks about my day?",
+            "why": {
+              "en": "Before a noun, the adjective: confidential.",
+              "ja": "名詞の前は形容詞 confidential です。",
+              "ms": "Sebelum kata nama: confidential."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s05",
+        "speaker": "Farah",
+        "text": "Tell her that you were busy. That isn't confidential, and it's always true.",
+        "meaning": {
+          "ja": "忙しかったと言ってください。機密ではないし、いつも本当のことですから。",
+          "ms": "Beritahu dia awak sibuk. Itu tidak sulit, dan sentiasa benar."
+        },
+        "wrong": [
+          {
+            "text": "Tell to her that you were busy. That isn't confidential, and it's always true.",
+            "why": {
+              "en": "Tell somebody, with no to.",
+              "ja": "tell の後に to は要りません。",
+              "ms": "Tell her, tanpa to."
+            }
+          },
+          {
+            "text": "Tell her that you were busy. That isn't mandatory, and it's always true.",
+            "why": {
+              "en": "Mandatory means you must do it. He asked about a secret.",
+              "ja": "mandatory は「義務の」。秘密の話なので confidential です。",
+              "ms": "Mandatory = wajib. Dia bertanya tentang rahsia."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s06",
+        "speaker": "Kenji",
+        "text": "Clause 12 says that I'm liable for lost equipment. Does that include pens?",
+        "meaning": {
+          "ja": "第12条に、紛失した備品は私の責任とあります。ペンも入りますか。",
+          "ms": "Fasal 12 menyatakan saya bertanggungjawab atas peralatan yang hilang. Adakah itu termasuk pen?"
+        },
+        "wrong": [
+          {
+            "text": "Clause 12 says that I'm liable for lost equipments. Does that include pens?",
+            "why": {
+              "en": "Equipment has no plural.",
+              "ja": "equipment は数えられない名詞です。",
+              "ms": "Equipment tiada bentuk jamak."
+            }
+          },
+          {
+            "text": "Clause 12 says that I'm eligible for lost equipment. Does that include pens?",
+            "why": {
+              "en": "Eligible for a prize, liable for a loss.",
+              "ja": "eligible は「資格がある」。損失なら liable です。",
+              "ms": "Eligible = layak. Untuk kerugian: liable."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s07",
+        "speaker": "Farah",
+        "text": "If it did, everybody here would be in prison. It's for laptops and phones.",
+        "meaning": {
+          "ja": "入るなら、ここの全員が刑務所行きです。パソコンと電話のことですよ。",
+          "ms": "Kalau termasuk, semua orang di sini sudah masuk penjara. Itu untuk komputer riba dan telefon."
+        },
+        "wrong": [
+          {
+            "text": "If it does, everybody here would be in prison. It's for laptops and phones.",
+            "why": {
+              "en": "It isn't true, so: if it did, … would.",
+              "ja": "事実と違う話なので did … would です。",
+              "ms": "Tidak benar: if it did … would."
+            }
+          },
+          {
+            "text": "If it did, everybody here will be in prison. It's for laptops and phones.",
+            "why": {
+              "en": "If it did … would be.",
+              "ja": "did と組むのは would です。",
+              "ms": "If it did … would."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s08",
+        "speaker": "Kenji",
+        "text": "Wait. Clause 19: “An applicant who has read this far is entitled to a piece of cake, on request.” Is that legally binding?",
+        "meaning": {
+          "ja": "待ってください。第19条「ここまで読んだ応募者は、請求によりケーキ一切れを受け取る権利がある」。法的拘束力はあるんですか。",
+          "ms": "Sekejap. Fasal 19: “Pemohon yang telah membaca sampai di sini berhak mendapat sepotong kek, atas permintaan.” Adakah itu mengikat dari segi undang-undang?"
+        },
+        "wrong": [
+          {
+            "text": "Wait. Clause 19: “An applicant who has read this far is entitled to a piece of cake, on request.” Is that legal binding?",
+            "why": {
+              "en": "Before an adjective, the adverb: legally binding.",
+              "ja": "形容詞の前は副詞 legally です。",
+              "ms": "Sebelum kata adjektif: legally."
+            }
+          },
+          {
+            "text": "Wait. Clause 19: “An applicant who has read this far is entitled to a piece of cake, on request.” Is that legally banned?",
+            "why": {
+              "en": "Banned means not allowed. He hopes that he will get it!",
+              "ja": "banned は「禁止された」。彼は欲しいのです。",
+              "ms": "Banned = diharamkan. Dia mahukannya!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s09",
+        "speaker": "Farah",
+        "text": "It is. I wrote it myself. In six years, you are the second person to ask.",
+        "meaning": {
+          "ja": "ありますよ。私が自分で書きました。6年間で、聞いてきたのはあなたが二人目です。",
+          "ms": "Ya. Saya sendiri yang menulisnya. Dalam enam tahun, awak orang kedua yang bertanya."
+        },
+        "wrong": [
+          {
+            "text": "It is. I wrote it herself. In six years, you are the second person to ask.",
+            "why": {
+              "en": "I … myself.",
+              "ja": "I には myself です。",
+              "ms": "I … myself."
+            }
+          },
+          {
+            "text": "It is. I wrote it myself. In six years, you are the second person asking for.",
+            "why": {
+              "en": "The second person to ask.",
+              "ja": "the second person to ask の形です。",
+              "ms": "The second person to ask."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s10",
+        "speaker": "Kenji",
+        "text": "Who was the first?",
+        "meaning": {
+          "ja": "一人目はだれだったんですか。",
+          "ms": "Siapa yang pertama?"
+        },
+        "wrong": [
+          {
+            "text": "Who was first the?",
+            "why": {
+              "en": "The first.",
+              "ja": "the first の順です。",
+              "ms": "The first."
+            }
+          },
+          {
+            "text": "Who did the first?",
+            "why": {
+              "en": "You want a name: who was …?",
+              "ja": "人を聞くので who was です。",
+              "ms": "Untuk orang: who was …?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c34-s11",
+        "speaker": "Farah",
+        "text": "The chairman's lawyer. He took two pieces, and then he amended clause 19.",
+        "meaning": {
+          "ja": "会長の弁護士です。二切れ食べてから、第19条を修正しました。",
+          "ms": "Peguam pengerusi. Dia ambil dua potong, kemudian dia meminda fasal 19."
+        },
+        "wrong": [
+          {
+            "text": "The chairman's lawyer. He took two pieces, and then he amendment clause 19.",
+            "why": {
+              "en": "Amendment is the noun. The verb is amend.",
+              "ja": "amendment は名詞、動詞は amend です。",
+              "ms": "Amendment = kata nama; kata kerja: amend."
+            }
+          },
+          {
+            "text": "The chairman's lawyer. He took two pieces, and then he sued clause 19.",
+            "why": {
+              "en": "You sue a person or a company, not a clause.",
+              "ja": "sue は人や会社を訴えること。",
+              "ms": "Sue = menyaman orang atau syarikat."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c34-001",
+      "en-c34-002",
+      "en-c34-003",
+      "en-c34-004",
+      "en-c34-005",
+      "en-c34-007",
+      "en-c34-011",
+      "en-c34-012",
+      "en-c34-013",
+      "en-c34-014",
+      "en-c34-015",
+      "en-c34-017",
+      "en-c34-018",
+      "en-c34-019",
+      "en-c34-020",
+      "en-c34-021",
+      "en-c34-023",
+      "en-c34-026",
+      "en-c34-036",
+      "en-c34-039",
+      "en-c34-040",
+      "en-c34-041",
+      "en-c34-042",
+      "en-c34-043",
+      "en-c34-044",
+      "en-c34-046",
+      "en-c34-050",
+      "en-c34-051",
+      "en-c34-054",
+      "en-c34-057",
+      "en-c34-058",
+      "en-c34-060",
+      "en-c34-062",
+      "en-c34-065",
+      "en-c34-067",
+      "en-c34-068",
+      "en-c34-072",
+      "en-c34-073",
+      "en-c34-074",
+      "en-c34-075",
+      "en-c34-076",
+      "en-c34-077",
+      "en-c34-078",
+      "en-c34-080",
+      "en-c34-081",
+      "en-c34-082",
+      "en-c34-083",
+      "en-c34-084",
+      "en-c34-085",
+      "en-c34-086",
+      "en-c34-088",
+      "en-c34-092",
+      "en-c34-095",
+      "en-c34-096",
+      "en-c34-098",
+      "en-c34-101",
+      "en-c34-103",
+      "en-c34-105",
+      "en-c34-107",
+      "en-c34-108",
+      "en-c34-109",
+      "en-c34-110",
+      "en-c34-111",
+      "en-c34-112",
+      "en-c34-113",
+      "en-c34-114",
+      "en-c34-115",
+      "en-c34-116",
+      "en-c34-117",
+      "en-c34-118",
+      "en-c34-119",
+      "en-c34-120",
+      "en-c34-121",
+      "en-c34-122"
+    ],
+    "patterns": [
+      "en-c34-f01",
+      "en-c34-f02",
+      "en-c34-f03",
+      "en-c34-f04"
+    ]
+  }
+}

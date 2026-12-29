@@ -1,0 +1,2248 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c31",
+  "chapter": 31,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "More and more people are living alone",
+    "ja": "一人暮らしの人が増えています",
+    "ms": "Semakin ramai orang tinggal seorang diri"
+  },
+  "can": {
+    "en": "Talk about how a society is changing: more and fewer people, jobs, city and countryside, and what could be done.",
+    "ja": "社会の変化（人口、仕事、都市と田舎）と、できることについて話せます。",
+    "ms": "Bercakap tentang perubahan masyarakat: bilangan penduduk, pekerjaan, bandar dan luar bandar, dan apa yang boleh dilakukan."
+  },
+  "cards": [
+    {
+      "id": "en-c31-001",
+      "text": "society",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the people who live together in a country, with their laws and habits.",
+        "ja": "社会",
+        "ms": "masyarakat"
+      }
+    },
+    {
+      "id": "en-c31-002",
+      "text": "population",
+      "pos": "noun",
+      "meaning": {
+        "en": "The number of people who live in a place.",
+        "ja": "人口",
+        "ms": "penduduk, jumlah penduduk"
+      },
+      "note": {
+        "en": "Say “a population of 5,000”, and “a large population”, not “many population”.",
+        "ja": "a large population と言います。many population とは言いません。",
+        "ms": "a large population, bukan “many population”."
+      }
+    },
+    {
+      "id": "en-c31-003",
+      "text": "birth rate",
+      "pos": "noun",
+      "meaning": {
+        "en": "How many babies are born in a year for every 1,000 people.",
+        "ja": "出生率",
+        "ms": "kadar kelahiran"
+      }
+    },
+    {
+      "id": "en-c31-004",
+      "text": "life expectancy",
+      "pos": "noun",
+      "meaning": {
+        "en": "How many years a person will probably live.",
+        "ja": "平均寿命",
+        "ms": "jangka hayat"
+      }
+    },
+    {
+      "id": "en-c31-005",
+      "text": "workforce",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the people who can work in a country or a company.",
+        "ja": "労働力・全従業員",
+        "ms": "tenaga kerja"
+      }
+    },
+    {
+      "id": "en-c31-006",
+      "text": "labour",
+      "pos": "noun",
+      "meaning": {
+        "en": "Hard work, often with your hands; also, workers as a group.",
+        "ja": "労働",
+        "ms": "buruh, tenaga buruh"
+      }
+    },
+    {
+      "id": "en-c31-007",
+      "text": "unemployment",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people want to work but can't find a job.",
+        "ja": "失業",
+        "ms": "pengangguran"
+      },
+      "near": [
+        "employment"
+      ]
+    },
+    {
+      "id": "en-c31-008",
+      "text": "immigrant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who comes to live in another country.",
+        "ja": "移民",
+        "ms": "pendatang, imigran"
+      }
+    },
+    {
+      "id": "en-c31-009",
+      "text": "refugee",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who had to leave their country because of war or danger.",
+        "ja": "難民",
+        "ms": "pelarian"
+      }
+    },
+    {
+      "id": "en-c31-010",
+      "text": "poverty",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people don't have enough money for food, clothes and a home.",
+        "ja": "貧困",
+        "ms": "kemiskinan"
+      },
+      "near": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "en-c31-011",
+      "text": "inequality",
+      "pos": "noun",
+      "meaning": {
+        "en": "When some people have much more than others.",
+        "ja": "不平等・格差",
+        "ms": "ketidaksamaan"
+      },
+      "near": [
+        "poverty",
+        "equality"
+      ]
+    },
+    {
+      "id": "en-c31-012",
+      "text": "gap",
+      "pos": "noun",
+      "meaning": {
+        "en": "A space or a difference between two things: the gap between rich and poor.",
+        "ja": "隔たり・差",
+        "ms": "jurang"
+      }
+    },
+    {
+      "id": "en-c31-013",
+      "text": "equality",
+      "pos": "noun",
+      "meaning": {
+        "en": "When everyone has the same rights and chances.",
+        "ja": "平等",
+        "ms": "kesaksamaan"
+      },
+      "near": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "en-c31-014",
+      "text": "discrimination",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people are treated badly because of who they are.",
+        "ja": "差別",
+        "ms": "diskriminasi"
+      }
+    },
+    {
+      "id": "en-c31-015",
+      "text": "opportunity",
+      "pos": "noun",
+      "meaning": {
+        "en": "A good time or chance to do something.",
+        "ja": "機会・好機",
+        "ms": "peluang"
+      },
+      "note": {
+        "en": "“I had the opportunity to work abroad.” to + verb comes after it.",
+        "ja": "後に to + 動詞：the opportunity to work abroad。",
+        "ms": "Diikuti to + kata kerja."
+      },
+      "near": [
+        "challenge"
+      ]
+    },
+    {
+      "id": "en-c31-016",
+      "text": "welfare",
+      "pos": "noun",
+      "meaning": {
+        "en": "Help from the government for people in need; also, health and happiness.",
+        "ja": "福祉・福利",
+        "ms": "kebajikan"
+      },
+      "near": [
+        "service"
+      ]
+    },
+    {
+      "id": "en-c31-017",
+      "text": "healthcare",
+      "pos": "noun",
+      "meaning": {
+        "en": "Doctors, nurses, hospitals and everything they do.",
+        "ja": "医療",
+        "ms": "penjagaan kesihatan"
+      }
+    },
+    {
+      "id": "en-c31-018",
+      "text": "childcare",
+      "pos": "noun",
+      "meaning": {
+        "en": "Looking after small children while their parents work.",
+        "ja": "保育・育児",
+        "ms": "penjagaan anak"
+      }
+    },
+    {
+      "id": "en-c31-019",
+      "text": "service",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that people do for you: buses, banks, repairs.",
+        "ja": "サービス",
+        "ms": "perkhidmatan"
+      },
+      "near": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "en-c31-020",
+      "text": "institution",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big, important place or group, like a bank, a university or a court.",
+        "ja": "（公的な）機関・施設",
+        "ms": "institusi"
+      },
+      "near": [
+        "organisation"
+      ]
+    },
+    {
+      "id": "en-c31-021",
+      "text": "organisation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A group of people who work together for one purpose.",
+        "ja": "組織・団体",
+        "ms": "pertubuhan, organisasi"
+      },
+      "near": [
+        "institution"
+      ]
+    },
+    {
+      "id": "en-c31-022",
+      "text": "countryside",
+      "pos": "noun",
+      "meaning": {
+        "en": "Land outside towns: fields, trees and villages.",
+        "ja": "田舎・田園地帯",
+        "ms": "luar bandar, kawasan desa"
+      }
+    },
+    {
+      "id": "en-c31-023",
+      "text": "commuter",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who travels to work and back every day.",
+        "ja": "通勤者",
+        "ms": "pengulang-alik"
+      }
+    },
+    {
+      "id": "en-c31-024",
+      "text": "housing",
+      "pos": "noun",
+      "meaning": {
+        "en": "Houses and flats as a group.",
+        "ja": "住宅",
+        "ms": "perumahan"
+      },
+      "note": {
+        "en": "No -s: “cheap housing”. One house, two houses.",
+        "ja": "数えられません：cheap housing。",
+        "ms": "Tidak boleh dibilang: “cheap housing”."
+      }
+    },
+    {
+      "id": "en-c31-025",
+      "text": "infrastructure",
+      "pos": "noun",
+      "meaning": {
+        "en": "Roads, water, electricity and phone lines that a country needs.",
+        "ja": "インフラ",
+        "ms": "infrastruktur"
+      }
+    },
+    {
+      "id": "en-c31-026",
+      "text": "cost of living",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much money you need for normal life in a place.",
+        "ja": "生活費",
+        "ms": "kos sara hidup"
+      }
+    },
+    {
+      "id": "en-c31-027",
+      "text": "entrepreneur",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who starts a business.",
+        "ja": "起業家",
+        "ms": "usahawan"
+      },
+      "note": {
+        "en": "Say ‹on-tre-pre-NEUR›: it comes from French.",
+        "ja": "フランス語から。後ろを強く‹オントレプレナー›。",
+        "ms": "Daripada bahasa Perancis; tekanan di hujung."
+      }
+    },
+    {
+      "id": "en-c31-028",
+      "text": "industry",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the companies that make or do one kind of thing.",
+        "ja": "産業・業界",
+        "ms": "industri"
+      },
+      "near": [
+        "sector"
+      ]
+    },
+    {
+      "id": "en-c31-029",
+      "text": "sector",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a country's business.",
+        "ja": "部門・分野",
+        "ms": "sektor"
+      },
+      "near": [
+        "industry"
+      ]
+    },
+    {
+      "id": "en-c31-030",
+      "text": "agriculture",
+      "pos": "noun",
+      "meaning": {
+        "en": "The work of growing food and keeping animals.",
+        "ja": "農業",
+        "ms": "pertanian"
+      }
+    },
+    {
+      "id": "en-c31-031",
+      "text": "tourism",
+      "pos": "noun",
+      "meaning": {
+        "en": "The business of holidays and visitors.",
+        "ja": "観光業",
+        "ms": "pelancongan"
+      }
+    },
+    {
+      "id": "en-c31-032",
+      "text": "export",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that a country sells to other countries. Also a verb.",
+        "ja": "輸出（品）",
+        "ms": "eksport"
+      },
+      "forms": [
+        "exports",
+        "exported",
+        "exporting"
+      ]
+    },
+    {
+      "id": "en-c31-033",
+      "text": "import",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that a country buys from other countries. Also a verb.",
+        "ja": "輸入（品）",
+        "ms": "import"
+      },
+      "forms": [
+        "imports",
+        "imported",
+        "importing"
+      ]
+    },
+    {
+      "id": "en-c31-034",
+      "text": "growth",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something gets bigger.",
+        "ja": "成長・増加",
+        "ms": "pertumbuhan"
+      },
+      "near": [
+        "decline"
+      ]
+    },
+    {
+      "id": "en-c31-035",
+      "text": "decline",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something gets smaller or worse. Also a verb.",
+        "ja": "減少・衰退",
+        "ms": "kemerosotan"
+      },
+      "forms": [
+        "declines",
+        "declined",
+        "declining"
+      ],
+      "near": [
+        "growth"
+      ]
+    },
+    {
+      "id": "en-c31-036",
+      "text": "recession",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bad time for a country's economy.",
+        "ja": "不況",
+        "ms": "kemelesetan"
+      }
+    },
+    {
+      "id": "en-c31-037",
+      "text": "crisis",
+      "pos": "noun",
+      "meaning": {
+        "en": "A time of great danger or difficulty.",
+        "ja": "危機",
+        "ms": "krisis"
+      },
+      "forms": [
+        "crises"
+      ],
+      "note": {
+        "en": "One crisis, two crises ‹KRY-seez›.",
+        "ja": "複数形は crises‹クライシーズ›。",
+        "ms": "Jamak: crises."
+      }
+    },
+    {
+      "id": "en-c31-038",
+      "text": "challenge",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something new and difficult that tests you.",
+        "ja": "課題・挑戦",
+        "ms": "cabaran"
+      },
+      "near": [
+        "opportunity"
+      ]
+    },
+    {
+      "id": "en-c31-039",
+      "text": "decade",
+      "pos": "noun",
+      "meaning": {
+        "en": "Ten years.",
+        "ja": "10年間",
+        "ms": "dekad"
+      },
+      "near": [
+        "century"
+      ]
+    },
+    {
+      "id": "en-c31-040",
+      "text": "century",
+      "pos": "noun",
+      "meaning": {
+        "en": "A hundred years.",
+        "ja": "世紀・100年間",
+        "ms": "abad"
+      },
+      "near": [
+        "decade"
+      ]
+    },
+    {
+      "id": "en-c31-041",
+      "text": "pattern",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way something usually happens; also, a design that repeats.",
+        "ja": "傾向・型・模様",
+        "ms": "corak, pola"
+      }
+    },
+    {
+      "id": "en-c31-042",
+      "text": "individual",
+      "pos": "noun",
+      "meaning": {
+        "en": "One person, not a group.",
+        "ja": "個人",
+        "ms": "individu"
+      }
+    },
+    {
+      "id": "en-c31-043",
+      "text": "isolation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Being far away from other people.",
+        "ja": "孤立",
+        "ms": "pengasingan"
+      },
+      "near": [
+        "loneliness"
+      ]
+    },
+    {
+      "id": "en-c31-044",
+      "text": "loneliness",
+      "pos": "noun",
+      "meaning": {
+        "en": "The sad feeling of being alone.",
+        "ja": "孤独・寂しさ",
+        "ms": "kesunyian"
+      },
+      "near": [
+        "isolation"
+      ]
+    },
+    {
+      "id": "en-c31-045",
+      "text": "burden",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something heavy or difficult that you have to carry.",
+        "ja": "負担・重荷",
+        "ms": "beban"
+      }
+    },
+    {
+      "id": "en-c31-046",
+      "text": "youth",
+      "pos": "noun",
+      "meaning": {
+        "en": "Young people; also, the time when you are young.",
+        "ja": "若者・青春時代",
+        "ms": "belia, masa muda"
+      }
+    },
+    {
+      "id": "en-c31-047",
+      "text": "policy",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plan that a government or a company follows.",
+        "ja": "政策・方針",
+        "ms": "dasar"
+      }
+    },
+    {
+      "id": "en-c31-048",
+      "text": "reform",
+      "pos": "noun",
+      "meaning": {
+        "en": "A change that makes a law or a system better.",
+        "ja": "改革",
+        "ms": "pembaharuan"
+      }
+    },
+    {
+      "id": "en-c31-049",
+      "text": "capital",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money to start a business; also, the main city of a country.",
+        "ja": "資本・首都",
+        "ms": "modal, ibu negara"
+      }
+    },
+    {
+      "id": "en-c31-050",
+      "text": "production",
+      "pos": "noun",
+      "meaning": {
+        "en": "Making or growing things to sell.",
+        "ja": "生産",
+        "ms": "pengeluaran"
+      }
+    },
+    {
+      "id": "en-c31-051",
+      "text": "structure",
+      "pos": "noun",
+      "meaning": {
+        "en": "How the parts of something are organised.",
+        "ja": "構成、組み立て。",
+        "ms": "struktur"
+      }
+    },
+    {
+      "id": "en-c31-052",
+      "text": "employment",
+      "pos": "noun",
+      "meaning": {
+        "en": "Having a job; work.",
+        "ja": "雇用・就職",
+        "ms": "pekerjaan"
+      },
+      "near": [
+        "unemployment"
+      ]
+    },
+    {
+      "id": "en-c31-053",
+      "text": "male",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of the sex that can't have babies.",
+        "ja": "男性の・雄の",
+        "ms": "lelaki, jantan"
+      }
+    },
+    {
+      "id": "en-c31-054",
+      "text": "female",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of the sex that can have babies.",
+        "ja": "女性の・雌の",
+        "ms": "perempuan, betina"
+      }
+    },
+    {
+      "id": "en-c31-055",
+      "text": "million",
+      "pos": "number",
+      "meaning": {
+        "en": "1,000,000",
+        "ja": "百万",
+        "ms": "juta"
+      },
+      "note": {
+        "en": "“five million people”, with no -s and no “of”.",
+        "ja": "five million people：-s も of も付けません。",
+        "ms": "five million people: tanpa -s dan tanpa of."
+      }
+    },
+    {
+      "id": "en-c31-056",
+      "text": "billion",
+      "pos": "number",
+      "meaning": {
+        "en": "1,000,000,000",
+        "ja": "十億",
+        "ms": "bilion"
+      }
+    },
+    {
+      "id": "en-c31-057",
+      "text": "dozen",
+      "pos": "noun",
+      "meaning": {
+        "en": "Twelve. Dozens of = a lot of.",
+        "ja": "ダース・12個",
+        "ms": "dozen"
+      }
+    },
+    {
+      "id": "en-c31-058",
+      "text": "depression",
+      "pos": "noun",
+      "meaning": {
+        "en": "An illness that makes you feel very sad for a long time.",
+        "ja": "うつ病",
+        "ms": "kemurungan"
+      }
+    },
+    {
+      "id": "en-c31-059",
+      "text": "shrink",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get smaller.",
+        "ja": "縮む・減る",
+        "ms": "mengecil, menyusut"
+      },
+      "forms": [
+        "shrank",
+        "shrunk"
+      ],
+      "near": [
+        "expand"
+      ]
+    },
+    {
+      "id": "en-c31-060",
+      "text": "expand",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get bigger, or to make something bigger.",
+        "ja": "拡大する",
+        "ms": "berkembang, mengembangkan"
+      },
+      "near": [
+        "shrink"
+      ]
+    },
+    {
+      "id": "en-c31-061",
+      "text": "outnumber",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be more in number than another group.",
+        "ja": "〜より数で上回る",
+        "ms": "melebihi bilangan"
+      }
+    },
+    {
+      "id": "en-c31-062",
+      "text": "tackle",
+      "pos": "verb",
+      "meaning": {
+        "en": "To try hard to solve a difficult problem.",
+        "ja": "（問題に）取り組む",
+        "ms": "menangani"
+      },
+      "near": [
+        "address",
+        "cope with"
+      ]
+    },
+    {
+      "id": "en-c31-063",
+      "text": "address",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start to deal with a problem. Formal.",
+        "ja": "（問題に）対処する",
+        "ms": "menangani (masalah)"
+      },
+      "near": [
+        "tackle",
+        "cope with"
+      ]
+    },
+    {
+      "id": "en-c31-064",
+      "text": "cope with",
+      "pos": "verb",
+      "meaning": {
+        "en": "To deal well enough with something difficult.",
+        "ja": "〜に対処する・何とかやっていく",
+        "ms": "mengatasi, menghadapi"
+      },
+      "near": [
+        "tackle",
+        "address"
+      ]
+    },
+    {
+      "id": "en-c31-065",
+      "text": "struggle",
+      "pos": "verb",
+      "meaning": {
+        "en": "To try very hard, because it is difficult.",
+        "ja": "苦労する・奮闘する",
+        "ms": "bergelut"
+      },
+      "near": [
+        "suffer"
+      ]
+    },
+    {
+      "id": "en-c31-066",
+      "text": "suffer",
+      "pos": "verb",
+      "meaning": {
+        "en": "To feel pain, or to be in a bad situation.",
+        "ja": "苦しむ",
+        "ms": "menderita"
+      },
+      "near": [
+        "struggle"
+      ]
+    },
+    {
+      "id": "en-c31-067",
+      "text": "adapt",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change so that you fit a new situation.",
+        "ja": "適応する",
+        "ms": "menyesuaikan diri"
+      },
+      "near": [
+        "adjust",
+        "integrate"
+      ]
+    },
+    {
+      "id": "en-c31-068",
+      "text": "adjust",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change something a little so that it fits better.",
+        "ja": "調整する・慣れる",
+        "ms": "melaraskan"
+      },
+      "near": [
+        "adapt",
+        "integrate"
+      ]
+    },
+    {
+      "id": "en-c31-069",
+      "text": "integrate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To become part of a group or a society.",
+        "ja": "溶け込む・統合する",
+        "ms": "berintegrasi"
+      },
+      "near": [
+        "adapt",
+        "adjust"
+      ]
+    },
+    {
+      "id": "en-c31-070",
+      "text": "exclude",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep someone or something out.",
+        "ja": "除外する・締め出す",
+        "ms": "mengecualikan"
+      }
+    },
+    {
+      "id": "en-c31-071",
+      "text": "commute",
+      "pos": "verb",
+      "meaning": {
+        "en": "To travel to work and back every day.",
+        "ja": "通勤する",
+        "ms": "berulang-alik"
+      },
+      "near": [
+        "migrate"
+      ]
+    },
+    {
+      "id": "en-c31-072",
+      "text": "migrate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move to another place to live or work.",
+        "ja": "移住する",
+        "ms": "berhijrah"
+      },
+      "near": [
+        "commute"
+      ]
+    },
+    {
+      "id": "en-c31-073",
+      "text": "transform",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change completely.",
+        "ja": "すっかり変える",
+        "ms": "mengubah"
+      }
+    },
+    {
+      "id": "en-c31-074",
+      "text": "vary",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be different each time or in each place.",
+        "ja": "さまざまである・変わる",
+        "ms": "berbeza-beza"
+      },
+      "near": [
+        "range from"
+      ]
+    },
+    {
+      "id": "en-c31-075",
+      "text": "range from",
+      "pos": "verb",
+      "meaning": {
+        "en": "“Ages range from 6 to 80”: the lowest is 6, the highest is 80.",
+        "ja": "〜から〜に及ぶ",
+        "ms": "merangkumi (dari … hingga …)"
+      },
+      "near": [
+        "vary"
+      ]
+    },
+    {
+      "id": "en-c31-076",
+      "text": "account for",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be a part of a total: Women account for 60 per cent.",
+        "ja": "（割合を）占める",
+        "ms": "merangkumi, membentuk (peratusan)"
+      }
+    },
+    {
+      "id": "en-c31-077",
+      "text": "employ",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give someone a job and pay them.",
+        "ja": "雇う",
+        "ms": "menggaji"
+      }
+    },
+    {
+      "id": "en-c31-078",
+      "text": "dismiss",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell a worker to leave their job; to send away.",
+        "ja": "解雇する",
+        "ms": "memecat"
+      }
+    },
+    {
+      "id": "en-c31-079",
+      "text": "neglect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give someone or something too little care.",
+        "ja": "放っておく・怠る",
+        "ms": "mengabaikan"
+      }
+    },
+    {
+      "id": "en-c31-080",
+      "text": "deserve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be good enough or bad enough to get something.",
+        "ja": "〜に値する",
+        "ms": "layak mendapat, patut mendapat"
+      }
+    },
+    {
+      "id": "en-c31-081",
+      "text": "seek",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look for something. Formal.",
+        "ja": "求める・探す",
+        "ms": "mencari"
+      },
+      "forms": [
+        "sought"
+      ]
+    },
+    {
+      "id": "en-c31-082",
+      "text": "ageing",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Getting older.",
+        "ja": "高齢化する・年を取っていく",
+        "ms": "menua"
+      },
+      "near": [
+        "growing",
+        "rising"
+      ]
+    },
+    {
+      "id": "en-c31-083",
+      "text": "growing",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Getting bigger.",
+        "ja": "増えつつある",
+        "ms": "semakin bertambah"
+      },
+      "near": [
+        "ageing",
+        "rising"
+      ]
+    },
+    {
+      "id": "en-c31-084",
+      "text": "rising",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Going up.",
+        "ja": "上昇する",
+        "ms": "semakin meningkat"
+      },
+      "near": [
+        "ageing",
+        "growing"
+      ]
+    },
+    {
+      "id": "en-c31-085",
+      "text": "rapid",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very fast.",
+        "ja": "急速な",
+        "ms": "pesat"
+      },
+      "near": [
+        "widespread"
+      ]
+    },
+    {
+      "id": "en-c31-086",
+      "text": "widespread",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In many places or among many people.",
+        "ja": "広範囲の・広まった",
+        "ms": "berleluasa, meluas"
+      },
+      "near": [
+        "rapid"
+      ]
+    },
+    {
+      "id": "en-c31-087",
+      "text": "middle-class",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not rich and not poor.",
+        "ja": "中流の",
+        "ms": "kelas menengah"
+      }
+    },
+    {
+      "id": "en-c31-088",
+      "text": "disabled",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a body or mind that makes some things harder to do.",
+        "ja": "障害のある",
+        "ms": "kurang upaya"
+      }
+    },
+    {
+      "id": "en-c31-089",
+      "text": "vulnerable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easily hurt, and in need of protection.",
+        "ja": "弱い立場の",
+        "ms": "terdedah, mudah terjejas"
+      }
+    },
+    {
+      "id": "en-c31-090",
+      "text": "unemployed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Without a job.",
+        "ja": "失業中の",
+        "ms": "menganggur"
+      },
+      "near": [
+        "self-employed",
+        "homeless"
+      ]
+    },
+    {
+      "id": "en-c31-091",
+      "text": "self-employed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Working for yourself, not for a company.",
+        "ja": "自営業の",
+        "ms": "bekerja sendiri"
+      },
+      "near": [
+        "unemployed",
+        "homeless"
+      ]
+    },
+    {
+      "id": "en-c31-092",
+      "text": "skilled",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With the training to do a job well.",
+        "ja": "熟練した",
+        "ms": "mahir"
+      }
+    },
+    {
+      "id": "en-c31-093",
+      "text": "diverse",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of many different kinds.",
+        "ja": "多様な",
+        "ms": "pelbagai"
+      }
+    },
+    {
+      "id": "en-c31-094",
+      "text": "equal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The same in size, number or rights.",
+        "ja": "平等の・等しい",
+        "ms": "sama rata"
+      }
+    },
+    {
+      "id": "en-c31-095",
+      "text": "homeless",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Without a home.",
+        "ja": "家のない",
+        "ms": "tiada tempat tinggal"
+      },
+      "near": [
+        "unemployed",
+        "self-employed"
+      ]
+    },
+    {
+      "id": "en-c31-096",
+      "text": "economic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About money, business and jobs in a country.",
+        "ja": "経済の",
+        "ms": "(berkaitan) ekonomi"
+      }
+    },
+    {
+      "id": "en-c31-097",
+      "text": "industrial",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of factories; about factories.",
+        "ja": "工業の・産業の",
+        "ms": "perindustrian"
+      }
+    },
+    {
+      "id": "en-c31-098",
+      "text": "domestic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Inside one country; also, in the home.",
+        "ja": "国内の・家庭の",
+        "ms": "domestik, dalam negeri"
+      }
+    },
+    {
+      "id": "en-c31-099",
+      "text": "global",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About the whole world.",
+        "ja": "世界的な",
+        "ms": "global, sejagat"
+      }
+    },
+    {
+      "id": "en-c31-100",
+      "text": "contemporary",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of today.",
+        "ja": "現代の",
+        "ms": "kontemporari"
+      }
+    },
+    {
+      "id": "en-c31-101",
+      "text": "crucial",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Extremely important.",
+        "ja": "極めて重要な",
+        "ms": "sangat penting"
+      },
+      "near": [
+        "significant"
+      ]
+    },
+    {
+      "id": "en-c31-102",
+      "text": "significant",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Big or important enough to notice.",
+        "ja": "重要な・かなりの",
+        "ms": "ketara, bermakna"
+      },
+      "near": [
+        "crucial"
+      ]
+    },
+    {
+      "id": "en-c31-103",
+      "text": "long-term",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For many years ahead.",
+        "ja": "長期の",
+        "ms": "jangka panjang"
+      },
+      "near": [
+        "short-term"
+      ]
+    },
+    {
+      "id": "en-c31-104",
+      "text": "short-term",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For only a short time ahead.",
+        "ja": "短期の",
+        "ms": "jangka pendek"
+      },
+      "near": [
+        "long-term"
+      ]
+    },
+    {
+      "id": "en-c31-105",
+      "text": "capable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Able to do something well.",
+        "ja": "能力がある・有能な",
+        "ms": "berkebolehan"
+      }
+    },
+    {
+      "id": "en-c31-106",
+      "text": "typical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Like most others of its kind.",
+        "ja": "典型的な",
+        "ms": "tipikal, lazim"
+      }
+    },
+    {
+      "id": "en-c31-107",
+      "text": "rapidly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Very fast.",
+        "ja": "急速に",
+        "ms": "dengan pesat"
+      },
+      "near": [
+        "dramatically",
+        "steadily"
+      ]
+    },
+    {
+      "id": "en-c31-108",
+      "text": "steadily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Slowly, but without stopping.",
+        "ja": "着実に・じわじわと",
+        "ms": "secara berterusan"
+      },
+      "near": [
+        "rapidly",
+        "dramatically"
+      ]
+    },
+    {
+      "id": "en-c31-109",
+      "text": "dramatically",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Suddenly and by a lot.",
+        "ja": "劇的に",
+        "ms": "secara mendadak"
+      },
+      "near": [
+        "rapidly",
+        "steadily"
+      ]
+    },
+    {
+      "id": "en-c31-110",
+      "text": "significantly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "By an amount that matters.",
+        "ja": "著しく・かなり",
+        "ms": "dengan ketara"
+      }
+    },
+    {
+      "id": "en-c31-111",
+      "text": "increasingly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "More and more.",
+        "ja": "ますます",
+        "ms": "semakin"
+      }
+    },
+    {
+      "id": "en-c31-112",
+      "text": "largely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Mostly.",
+        "ja": "大部分は",
+        "ms": "sebahagian besarnya"
+      }
+    },
+    {
+      "id": "en-c31-113",
+      "text": "roughly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "About; not exactly.",
+        "ja": "おおよそ",
+        "ms": "lebih kurang"
+      },
+      "near": [
+        "approximately"
+      ]
+    },
+    {
+      "id": "en-c31-114",
+      "text": "approximately",
+      "pos": "adverb",
+      "meaning": {
+        "en": "About. For reports.",
+        "ja": "約・およそ",
+        "ms": "kira-kira"
+      },
+      "near": [
+        "roughly"
+      ]
+    },
+    {
+      "id": "en-c31-115",
+      "text": "relatively",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Compared with others.",
+        "ja": "比較的",
+        "ms": "secara relatif, agak"
+      }
+    },
+    {
+      "id": "en-c31-116",
+      "text": "globally",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the whole world.",
+        "ja": "世界的に",
+        "ms": "di seluruh dunia"
+      },
+      "near": [
+        "overseas"
+      ]
+    },
+    {
+      "id": "en-c31-117",
+      "text": "overseas",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In or to another country across the sea.",
+        "ja": "海外で・海外へ",
+        "ms": "di luar negara"
+      },
+      "near": [
+        "globally"
+      ]
+    },
+    {
+      "id": "en-c31-118",
+      "text": "compared with",
+      "pos": "preposition",
+      "meaning": {
+        "en": "If you put this next to that and look at both.",
+        "ja": "〜と比べて",
+        "ms": "berbanding dengan"
+      },
+      "near": [
+        "by contrast"
+      ]
+    },
+    {
+      "id": "en-c31-119",
+      "text": "regardless of",
+      "pos": "preposition",
+      "meaning": {
+        "en": "It doesn't matter what: regardless of age.",
+        "ja": "〜に関係なく",
+        "ms": "tanpa mengira"
+      },
+      "near": [
+        "no matter"
+      ]
+    },
+    {
+      "id": "en-c31-120",
+      "text": "no matter",
+      "pos": "phrase",
+      "meaning": {
+        "en": "No matter how, what, who: it changes nothing.",
+        "ja": "たとえ〜でも",
+        "ms": "tidak kira"
+      },
+      "near": [
+        "regardless of"
+      ]
+    },
+    {
+      "id": "en-c31-121",
+      "text": "as for",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Now I will talk about this one.",
+        "ja": "〜については",
+        "ms": "bagi … pula"
+      }
+    },
+    {
+      "id": "en-c31-122",
+      "text": "in addition to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "As well as.",
+        "ja": "〜に加えて",
+        "ms": "selain, sebagai tambahan kepada"
+      }
+    },
+    {
+      "id": "en-c31-123",
+      "text": "by contrast",
+      "pos": "phrase",
+      "meaning": {
+        "en": "This one is very different from the other.",
+        "ja": "それに対して・対照的に",
+        "ms": "sebaliknya"
+      },
+      "near": [
+        "compared with"
+      ]
+    },
+    {
+      "id": "en-c31-124",
+      "text": "whom",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "“Who”, when the person isn't the one who does it: for whom, most of whom.",
+        "ja": "だれを・（前置詞の後の）人",
+        "ms": "(yang) siapa"
+      }
+    },
+    {
+      "id": "en-c31-125",
+      "text": "grow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get bigger; to put a plant in the ground and take care of it.",
+        "ja": "育つ・増える・栽培する",
+        "ms": "membesar, bertambah, menanam"
+      },
+      "forms": [
+        "grew",
+        "grown"
+      ]
+    },
+    {
+      "id": "en-c31-126",
+      "text": "farm",
+      "pos": "noun",
+      "meaning": {
+        "en": "Land where people grow food or keep animals.",
+        "ja": "農場",
+        "ms": "ladang, kebun"
+      }
+    },
+    {
+      "id": "en-c31-127",
+      "text": "farmer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who has a farm or works on one.",
+        "ja": "農家",
+        "ms": "petani, peladang"
+      }
+    },
+    {
+      "id": "en-c31-128",
+      "text": "worker",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who works.",
+        "ja": "従業員・働く人",
+        "ms": "pekerja"
+      }
+    },
+    {
+      "id": "en-c31-129",
+      "text": "tourist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who visits a place on holiday.",
+        "ja": "観光客",
+        "ms": "pelancong"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c31-f01",
+      "pattern": "The number of ___ has been ___ing. / A number of ___ have ___.",
+      "sentences": [
+        {
+          "text": "The number of people who live alone has been rising for years.",
+          "meaning": {
+            "en": "A shop starts to sell very small rice cookers.",
+            "ja": "一人暮らしの人の数は、何年も増え続けています。",
+            "ms": "Bilangan orang yang tinggal seorang diri terus meningkat sejak bertahun-tahun."
+          }
+        },
+        {
+          "text": "A number of small schools have closed since then.",
+          "meaning": {
+            "en": "A reporter goes back to a valley after ten years.",
+            "ja": "それ以来、いくつかの小さな学校が閉校しました。",
+            "ms": "Beberapa buah sekolah kecil telah ditutup sejak itu."
+          }
+        },
+        {
+          "text": "The cost of living has been growing faster than our salaries.",
+          "meaning": {
+            "en": "You show your boss two lines on a chart, and ask for more pay.",
+            "ja": "生活費は、給料より速く上がり続けています。",
+            "ms": "Kos sara hidup terus naik lebih cepat daripada gaji kami."
+          }
+        },
+        {
+          "text": "The birth rate has been falling steadily since 1990.",
+          "meaning": {
+            "en": "A toy company explains why it now makes toys for adults.",
+            "ja": "出生率は1990年から下がり続けています。",
+            "ms": "Kadar kelahiran terus menurun sejak 1990."
+          }
+        },
+        {
+          "text": "The number of tourists is growing, but the number of beds isn't.",
+          "meaning": {
+            "en": "The mayor looks at a long queue in front of the only hotel.",
+            "ja": "観光客の数は増えていますが、ベッドの数は増えていません。",
+            "ms": "Bilangan pelancong bertambah, tetapi bilangan katil tidak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f02",
+      "pattern": "___, most of whom ___ / the person for whom ___ / the way in which ___",
+      "sentences": [
+        {
+          "text": "We have forty workers, most of whom are over fifty.",
+          "meaning": {
+            "en": "You explain why the company must hire young people soon.",
+            "ja": "従業員は40人で、その大半が50歳を超えています。",
+            "ms": "Kami ada empat puluh pekerja, kebanyakannya berumur lebih lima puluh tahun."
+          }
+        },
+        {
+          "text": "She is a doctor for whom I have great respect.",
+          "meaning": {
+            "en": "Somebody asks why you drive an hour to see her.",
+            "ja": "私が深く尊敬しているお医者さんです。",
+            "ms": "Dia doktor yang sangat saya hormati."
+          }
+        },
+        {
+          "text": "I like the way in which they treat older staff.",
+          "meaning": {
+            "en": "You tell a friend why you won't leave your company.",
+            "ja": "年上の社員への接し方が気に入っています。",
+            "ms": "Saya suka cara mereka melayan kakitangan yang lebih tua."
+          }
+        },
+        {
+          "text": "He employs ten people, two of whom are disabled.",
+          "meaning": {
+            "en": "A newspaper writes about a small factory with open doors.",
+            "ja": "彼は10人を雇っていて、そのうち2人は障害のある人です。",
+            "ms": "Dia menggaji sepuluh orang, dua daripadanya orang kurang upaya."
+          }
+        },
+        {
+          "text": "The village in which my father was born is now empty.",
+          "meaning": {
+            "en": "You show your children a road with no names on it.",
+            "ja": "父が生まれた村は、今はだれも住んでいません。",
+            "ms": "Kampung tempat ayah saya lahir kini kosong."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f03",
+      "pattern": "No matter how / what / where ___, ___.",
+      "sentences": [
+        {
+          "text": "No matter how hard I work, I can't save anything.",
+          "meaning": {
+            "en": "Your friend asks if you have enough for a flat.",
+            "ja": "どんなに働いても、少しも貯金できません。",
+            "ms": "Tidak kira betapa kuat saya bekerja, saya tidak dapat menyimpan apa-apa."
+          }
+        },
+        {
+          "text": "No matter where you go, people need nurses.",
+          "meaning": {
+            "en": "“Will you find work overseas?” your mother asks. You look at your uniform.",
+            "ja": "どこへ行っても、看護師は必要とされています。",
+            "ms": "Tidak kira ke mana awak pergi, jururawat tetap diperlukan."
+          }
+        },
+        {
+          "text": "No matter what he says, don't sign it.",
+          "meaning": {
+            "en": "An agent with a big smile is on his way to your grandmother's house.",
+            "ja": "何と言われても、サインはしないで。",
+            "ms": "Tidak kira apa yang dia kata, jangan tandatangan."
+          }
+        },
+        {
+          "text": "She stays calm, no matter who calls.",
+          "meaning": {
+            "en": "You recommend your receptionist to another company.",
+            "ja": "だれから電話が来ても、彼女は落ち着いています。",
+            "ms": "Dia tetap tenang, tidak kira siapa yang menelefon."
+          }
+        },
+        {
+          "text": "No matter how old you are, you can learn this.",
+          "meaning": {
+            "en": "A man of eighty stands at the door of a computer class.",
+            "ja": "何歳でも、これは学べます。",
+            "ms": "Tidak kira berapa umur anda, anda boleh mempelajarinya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f04",
+      "pattern": "regardless of ___",
+      "sentences": [
+        {
+          "text": "Everyone is welcome, regardless of age.",
+          "meaning": {
+            "en": "A poster for a dance club has a picture of a child and a grandfather.",
+            "ja": "年齢に関係なく、だれでも歓迎です。",
+            "ms": "Semua orang dialu-alukan, tanpa mengira umur."
+          }
+        },
+        {
+          "text": "We pay the same salary, regardless of who does the job.",
+          "meaning": {
+            "en": "A woman asks if the men earn more.",
+            "ja": "だれがするかに関係なく、同じ給料を払います。",
+            "ms": "Kami membayar gaji yang sama, tanpa mengira siapa yang melakukan kerja itu."
+          }
+        },
+        {
+          "text": "The clinic treats people regardless of their income.",
+          "meaning": {
+            "en": "A homeless man waits outside and looks at the price list.",
+            "ja": "その診療所は、収入に関係なく診てくれます。",
+            "ms": "Klinik itu merawat orang tanpa mengira pendapatan mereka."
+          }
+        },
+        {
+          "text": "Regardless of the weather, the market opens at six.",
+          "meaning": {
+            "en": "It has rained all night, but you can already smell the bread.",
+            "ja": "天気に関係なく、市場は6時に開きます。",
+            "ms": "Tanpa mengira cuaca, pasar dibuka pada pukul enam."
+          }
+        },
+        {
+          "text": "They will build it regardless of what we say.",
+          "meaning": {
+            "en": "After the meeting, your neighbour puts his papers away.",
+            "ja": "私たちが何を言おうと、彼らは建てるでしょう。",
+            "ms": "Mereka akan membinanya tanpa mengira apa yang kita katakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f05",
+      "pattern": "As ___, ___. (two things change together)",
+      "sentences": [
+        {
+          "text": "As people get older, they need more healthcare.",
+          "meaning": {
+            "en": "A town must choose between a playground and a clinic.",
+            "ja": "年を取るにつれて、医療がもっと必要になります。",
+            "ms": "Apabila orang semakin tua, mereka memerlukan lebih banyak penjagaan kesihatan."
+          }
+        },
+        {
+          "text": "As rents rise, families move further out.",
+          "meaning": {
+            "en": "You ask why the morning trains are so full now.",
+            "ja": "家賃が上がるにつれて、家族は郊外へ移っていきます。",
+            "ms": "Apabila sewa naik, keluarga berpindah lebih jauh."
+          }
+        },
+        {
+          "text": "As the factory expanded, the town grew with it.",
+          "meaning": {
+            "en": "A guide shows you two photos of the same street.",
+            "ja": "工場が大きくなるにつれて、町も大きくなりました。",
+            "ms": "Apabila kilang itu berkembang, bandar itu turut membesar."
+          }
+        },
+        {
+          "text": "I understood her better as I got older.",
+          "meaning": {
+            "en": "You read your mother's old letters again.",
+            "ja": "年を取るにつれて、母のことが分かるようになりました。",
+            "ms": "Saya lebih memahami dia apabila saya semakin tua."
+          }
+        },
+        {
+          "text": "As the group became more diverse, the discussions got better.",
+          "meaning": {
+            "en": "A manager explains why he hired people from six countries.",
+            "ja": "多様な人が集まるにつれて、話し合いは良くなりました。",
+            "ms": "Apabila kumpulan itu menjadi lebih pelbagai, perbincangannya bertambah baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f06",
+      "pattern": "With ___ ___ing, ___.",
+      "sentences": [
+        {
+          "text": "With more parents working, childcare is crucial.",
+          "meaning": {
+            "en": "A company opens a room full of toys on the ground floor.",
+            "ja": "働く親が増えているので、保育は極めて大切です。",
+            "ms": "Dengan semakin ramai ibu bapa bekerja, penjagaan anak sangat penting."
+          }
+        },
+        {
+          "text": "With fuel prices rising, fewer people drive to work.",
+          "meaning": {
+            "en": "There are suddenly forty bicycles in front of your office.",
+            "ja": "燃料の値段が上がっているので、車通勤の人が減っています。",
+            "ms": "Dengan harga bahan api yang meningkat, kurang orang memandu ke tempat kerja."
+          }
+        },
+        {
+          "text": "With nobody looking after it, the house began to fall down.",
+          "meaning": {
+            "en": "You walk past a broken roof with a tree in it.",
+            "ja": "だれも手入れをしないので、その家は壊れ始めました。",
+            "ms": "Tanpa sesiapa menjaganya, rumah itu mula runtuh."
+          }
+        },
+        {
+          "text": "With the population shrinking, the town sold its second school.",
+          "meaning": {
+            "en": "It is a hotel now, and you sleep in classroom three.",
+            "ja": "人口が減っているので、町は二つ目の学校を売りました。",
+            "ms": "Dengan penduduk yang semakin berkurangan, bandar itu menjual sekolah keduanya."
+          }
+        },
+        {
+          "text": "With so many people leaving, who will run the shops?",
+          "meaning": {
+            "en": "Three families wave goodbye on the same day.",
+            "ja": "こんなに多くの人が出て行ったら、だれが店をやるのでしょう。",
+            "ms": "Dengan begitu ramai orang pergi, siapa akan mengurus kedai?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c31-f07",
+      "pattern": "Compared with ___, ___. / By contrast, ___. / As for ___, ___.",
+      "sentences": [
+        {
+          "text": "Compared with my parents, I have much more freedom.",
+          "meaning": {
+            "en": "Your grandmother asks if young people today are happy.",
+            "ja": "両親と比べると、私にはずっと自由があります。",
+            "ms": "Berbanding dengan ibu bapa saya, saya jauh lebih bebas."
+          }
+        },
+        {
+          "text": "The city is growing. The villages, by contrast, are almost empty.",
+          "meaning": {
+            "en": "A teacher shows the class two maps.",
+            "ja": "都市は大きくなっています。それに対して、村はほとんど空っぽです。",
+            "ms": "Bandar semakin membesar. Kampung-kampung pula hampir kosong."
+          }
+        },
+        {
+          "text": "Rents are relatively low here, compared with KL.",
+          "meaning": {
+            "en": "A new colleague asks what a flat costs in your town.",
+            "ja": "KLと比べると、ここの家賃は比較的安いです。",
+            "ms": "Sewa di sini agak rendah berbanding dengan KL."
+          }
+        },
+        {
+          "text": "Ages in the class range from 18 to 74.",
+          "meaning": {
+            "en": "You describe your evening class to a friend.",
+            "ja": "クラスの人の年齢は18歳から74歳までです。",
+            "ms": "Umur pelajar dalam kelas itu dari 18 hingga 74 tahun."
+          }
+        },
+        {
+          "text": "As for me, I'm staying.",
+          "meaning": {
+            "en": "Everyone at the table talks about moving abroad, and then they look at you.",
+            "ja": "私はと言えば、ここに残ります。",
+            "ms": "Saya pula akan tinggal di sini."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Moving back home",
+      "ja": "故郷に帰る",
+      "ms": "Pulang ke kampung halaman"
+    },
+    "lines": [
+      {
+        "id": "en-c31-s01",
+        "speaker": "Hiro",
+        "text": "So it's true? You're leaving KL and moving back to the countryside?",
+        "meaning": {
+          "ja": "本当なんですね。KLを離れて、田舎に戻るんですか。",
+          "ms": "Jadi betullah? Awak akan meninggalkan KL dan pulang ke kampung?"
+        }
+      },
+      {
+        "id": "en-c31-s02",
+        "speaker": "Siti",
+        "text": "Yes. With more and more companies letting people work online, I can keep my job.",
+        "meaning": {
+          "ja": "ええ。オンライン勤務を認める会社が増えているので、仕事は続けられるんです。",
+          "ms": "Ya. Dengan semakin banyak syarikat membenarkan kerja dalam talian, saya boleh mengekalkan pekerjaan saya."
+        },
+        "wrong": [
+          {
+            "text": "Yes. With more and more companies let people work online, I can keep my job.",
+            "why": {
+              "en": "After with + noun, use -ing: “with companies letting”.",
+              "ja": "with + 名詞の後は -ing です。",
+              "ms": "With + kata nama + -ing."
+            }
+          },
+          {
+            "text": "Yes. With more and more companies letting people work online, I can dismiss my job.",
+            "why": {
+              "en": "An employer dismisses a worker. You keep, change or leave a job.",
+              "ja": "dismiss は会社が人を解雇すること。仕事は keep / leave です。",
+              "ms": "Dismiss = majikan memecat pekerja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s03",
+        "speaker": "Hiro",
+        "text": "But isn't it difficult there? The number of buses has been falling for years.",
+        "meaning": {
+          "ja": "でも、不便じゃないですか。バスの本数は何年も減り続けていますよ。",
+          "ms": "Tetapi tidakkah susah di sana? Bilangan bas terus berkurangan sejak bertahun-tahun."
+        },
+        "wrong": [
+          {
+            "text": "But isn't it difficult there? The number of buses have been falling for years.",
+            "why": {
+              "en": "The number is one thing, so has. (A number of buses have …)",
+              "ja": "the number は一つなので has です。a number of なら have。",
+              "ms": "The number = tunggal: has."
+            }
+          },
+          {
+            "text": "But isn't it difficult there? The number of buses has been fallen for years.",
+            "why": {
+              "en": "It is still happening: has been + -ing.",
+              "ja": "今も続いているので has been + -ing です。",
+              "ms": "Masih berlaku: has been + -ing."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s04",
+        "speaker": "Siti",
+        "text": "It is. But no matter where you live, there's a problem. Here it's the rent.",
+        "meaning": {
+          "ja": "そうですね。でも、どこに住んでも問題はあります。ここでは家賃です。",
+          "ms": "Memang. Tetapi di mana-mana pun kita tinggal, ada masalah. Di sini, sewanya."
+        },
+        "wrong": [
+          {
+            "text": "It is. But no matter where do you live, there's a problem. Here it's the rent.",
+            "why": {
+              "en": "After no matter where, use normal order: “where you live”.",
+              "ja": "no matter where の後は普通の語順です。",
+              "ms": "Selepas no matter where, susunan biasa."
+            }
+          },
+          {
+            "text": "It is. But regardless where you live, there's a problem. Here it's the rent.",
+            "why": {
+              "en": "Regardless needs of: “regardless of where you live”.",
+              "ja": "regardless の後には of が要ります。",
+              "ms": "Regardless perlukan of."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s05",
+        "speaker": "Hiro",
+        "text": "And your mother? Isn't she lonely, with all the young people leaving?",
+        "meaning": {
+          "ja": "お母さんは？若い人がみんな出て行って、寂しくないんですか。",
+          "ms": "Ibu awak pula? Tidakkah dia sunyi, dengan semua orang muda pergi?"
+        },
+        "wrong": [
+          {
+            "text": "And your mother? Isn't she alone, with all the young people have left?",
+            "why": {
+              "en": "After with + people, no have: “with the young people leaving”.",
+              "ja": "with + 人の後に have は使えません。leaving です。",
+              "ms": "With + orang + -ing, bukan have."
+            }
+          },
+          {
+            "text": "And your mother? Isn't she lonely, as all the young people arriving?",
+            "why": {
+              "en": "If young people arrived, she wouldn't be lonely; and as needs a full verb.",
+              "ja": "若い人が来るなら寂しくないはず。as の後には文が必要です。",
+              "ms": "Kalau orang muda datang, dia tidak sunyi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s06",
+        "speaker": "Siti",
+        "text": "She has four neighbours, most of whom are over eighty. They drink coffee together and fight about politics.",
+        "meaning": {
+          "ja": "近所の人が4人いて、ほとんどが80歳を超えています。一緒にコーヒーを飲んで、政治の話でけんかしていますよ。",
+          "ms": "Dia ada empat orang jiran, kebanyakannya berumur lebih lapan puluh tahun. Mereka minum kopi bersama dan bergaduh tentang politik."
+        },
+        "wrong": [
+          {
+            "text": "She has four neighbours, most of who are over eighty. They drink coffee together and fight about politics.",
+            "why": {
+              "en": "After of, use whom: “most of whom”.",
+              "ja": "of の後は whom です。",
+              "ms": "Selepas of: whom."
+            }
+          },
+          {
+            "text": "She has four neighbours, most of them are over eighty. They drink coffee together and fight about politics.",
+            "why": {
+              "en": "Two full sentences can't be joined with only a comma. Use “most of whom”.",
+              "ja": "二つの文をコンマだけではつなげません。most of whom を使います。",
+              "ms": "Dua ayat tidak boleh disambung dengan koma sahaja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s07",
+        "speaker": "Hiro",
+        "text": "And if one of them gets sick?",
+        "meaning": {
+          "ja": "だれかが病気になったら？",
+          "ms": "Kalau salah seorang jatuh sakit?"
+        },
+        "wrong": [
+          {
+            "text": "And if one of them will get sick?",
+            "why": {
+              "en": "After if, use the present for the future.",
+              "ja": "if の後は、未来のことでも現在形です。",
+              "ms": "Selepas if, guna masa kini."
+            }
+          },
+          {
+            "text": "And if one of them gets skilled?",
+            "why": {
+              "en": "Skilled means good at a job. He is worried about their health.",
+              "ja": "skilled は「熟練した」。心配しているのは健康です。",
+              "ms": "Skilled = mahir. Dia risau tentang kesihatan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s08",
+        "speaker": "Siti",
+        "text": "There's a nurse who looks after three villages. She's someone for whom I have a lot of respect.",
+        "meaning": {
+          "ja": "三つの村を担当している看護師さんがいます。私がとても尊敬している人です。",
+          "ms": "Ada seorang jururawat yang menjaga tiga buah kampung. Saya sangat menghormatinya."
+        },
+        "wrong": [
+          {
+            "text": "There's a nurse who looks after three villages. She's someone for who I have a lot of respect.",
+            "why": {
+              "en": "After a preposition, use whom: “for whom”.",
+              "ja": "前置詞の後は whom です。",
+              "ms": "Selepas kata sendi: whom."
+            }
+          },
+          {
+            "text": "There's a nurse who neglects three villages. She's someone for whom I have a lot of respect.",
+            "why": {
+              "en": "Neglect means that she doesn't care for them. Then why respect her?",
+              "ja": "neglect は「放っておく」。尊敬の理由になりません。",
+              "ms": "Neglect = mengabaikan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s09",
+        "speaker": "Hiro",
+        "text": "Three! As the population gets older, we'll need many more like her.",
+        "meaning": {
+          "ja": "三つも！人口の高齢化が進むにつれて、そういう人がもっと必要になりますね。",
+          "ms": "Tiga! Apabila penduduk semakin tua, kita memerlukan lebih ramai orang seperti dia."
+        },
+        "wrong": [
+          {
+            "text": "Three! As the population will get older, we'll need many more like her.",
+            "why": {
+              "en": "After as (two things change together), no will.",
+              "ja": "「〜につれて」の as の後に will は使いません。",
+              "ms": "Selepas as, tiada will."
+            }
+          },
+          {
+            "text": "Three! Compared with the population gets older, we'll need many more like her.",
+            "why": {
+              "en": "Compared with takes a noun. For two changes together, use as.",
+              "ja": "compared with の後は名詞。二つの変化が一緒に進むなら as です。",
+              "ms": "Compared with + kata nama. Dua perubahan serentak: as."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c31-s10",
+        "speaker": "Siti",
+        "text": "Exactly. So come and visit. As for the internet, it's slow, but the durians are wonderful.",
+        "meaning": {
+          "ja": "そうなんです。だから遊びに来てください。インターネットは遅いですが、ドリアンは最高ですよ。",
+          "ms": "Betul. Jadi datanglah melawat. Internet memang perlahan, tetapi duriannya memang terbaik."
+        },
+        "wrong": [
+          {
+            "text": "Exactly. So come and commute. As for the internet, it's slow, but the durians are wonderful.",
+            "why": {
+              "en": "You commute to work every day. A friend visits.",
+              "ja": "commute は毎日の通勤。友達は visit します。",
+              "ms": "Commute = berulang-alik ke tempat kerja."
+            }
+          },
+          {
+            "text": "Exactly. So come and visit. By contrast the internet, it's slow, but the durians are wonderful.",
+            "why": {
+              "en": "To change the subject: “as for the internet”.",
+              "ja": "話題を変える時は as for です。",
+              "ms": "Untuk menukar topik: as for."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c31-001",
+      "en-c31-002",
+      "en-c31-003",
+      "en-c31-004",
+      "en-c31-005",
+      "en-c31-007",
+      "en-c31-008",
+      "en-c31-010",
+      "en-c31-012",
+      "en-c31-013",
+      "en-c31-014",
+      "en-c31-015",
+      "en-c31-016",
+      "en-c31-017",
+      "en-c31-018",
+      "en-c31-019",
+      "en-c31-021",
+      "en-c31-022",
+      "en-c31-024",
+      "en-c31-026",
+      "en-c31-027",
+      "en-c31-028",
+      "en-c31-031",
+      "en-c31-034",
+      "en-c31-035",
+      "en-c31-037",
+      "en-c31-038",
+      "en-c31-039",
+      "en-c31-040",
+      "en-c31-041",
+      "en-c31-042",
+      "en-c31-044",
+      "en-c31-045",
+      "en-c31-046",
+      "en-c31-047",
+      "en-c31-052",
+      "en-c31-055",
+      "en-c31-056",
+      "en-c31-058",
+      "en-c31-059",
+      "en-c31-060",
+      "en-c31-061",
+      "en-c31-062",
+      "en-c31-064",
+      "en-c31-065",
+      "en-c31-066",
+      "en-c31-067",
+      "en-c31-071",
+      "en-c31-073",
+      "en-c31-074",
+      "en-c31-075",
+      "en-c31-076",
+      "en-c31-077",
+      "en-c31-079",
+      "en-c31-080",
+      "en-c31-082",
+      "en-c31-083",
+      "en-c31-084",
+      "en-c31-085",
+      "en-c31-086",
+      "en-c31-088",
+      "en-c31-089",
+      "en-c31-090",
+      "en-c31-091",
+      "en-c31-092",
+      "en-c31-094",
+      "en-c31-095",
+      "en-c31-096",
+      "en-c31-099",
+      "en-c31-101",
+      "en-c31-102",
+      "en-c31-103",
+      "en-c31-104",
+      "en-c31-105",
+      "en-c31-106",
+      "en-c31-107",
+      "en-c31-108",
+      "en-c31-110",
+      "en-c31-111",
+      "en-c31-112",
+      "en-c31-113",
+      "en-c31-114",
+      "en-c31-115",
+      "en-c31-117",
+      "en-c31-118",
+      "en-c31-119",
+      "en-c31-120",
+      "en-c31-122",
+      "en-c31-123",
+      "en-c31-124",
+      "en-c31-125",
+      "en-c31-126",
+      "en-c31-127",
+      "en-c31-128",
+      "en-c31-129"
+    ],
+    "patterns": [
+      "en-c31-f01",
+      "en-c31-f02",
+      "en-c31-f03",
+      "en-c31-f04",
+      "en-c31-f05",
+      "en-c31-f06"
+    ]
+  }
+}
