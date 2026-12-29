@@ -128,7 +128,7 @@ const course = (c) => [
 ];
 
 const TEACHER = [
-  ['home', '#/'], ['settings', '#/settings'], ['students', '#/students'], ['lessons', '#/pelajaran'], ['lesson', '#/pelajaran/4'], ['lesson-grammar', '#/pelajaran/4', 'lesson'],
+  ['home', '#/'], ['settings', '#/settings'], ['students', '#/students'], ['lessons', '#/pelajaran'], ['lesson', '#/pelajaran/4'], ['lesson-grammar', '#/pelajaran/4', 'lesson'], ['kilat', '#/kilat', 'kilat'],
   ['lesson-print', '#/pelajaran/4/print'], ['booklet-student', '#/pelajaran/4/print/student'], ['booklet-teacher', '#/pelajaran/4/print/teacher'],
   ['guru', '#/guru'], ['guru-plan', '#/guru/4/plan', 'answers'], ['guru-grammar', '#/guru/4/grammar', 'answers'], ['guru-drills', '#/guru/4/drills', 'answers'], ['guru-listening', '#/guru/1/listening', 'answers'], ['guru-test', '#/guru/4/test', 'answers'],
   ['guru-stage', '#/guru/stage1'], ['guru-stage-test', '#/guru/stage1/test', 'answers'], ['guru-print', '#/guru/4/print/handout'], ['guru-print-test', '#/guru/4/print/test'], ['guru-print-plan', '#/guru/4/print/plan'],
@@ -137,7 +137,7 @@ const TEACHER = [
   ['launch-chapter', '#/', 'launch:chapters'], ['launch-nombor', '#/', 'launch:nombor'], ['launch-kala', '#/', 'launch:kala'], ['launch-banding', '#/', 'launch:banding'], ['launch-sambung', '#/', 'launch:sambung'], ['launch-sifat', '#/', 'launch:sifat'],
 ];
 const COURSE_TEACHER = (c) => [
-  ...course(c), ['lesson', `#/${c}/pelajaran/3`], ['booklet-student', `#/${c}/pelajaran/3/print/student`], ['booklet-teacher', `#/${c}/pelajaran/3/print/teacher`],
+  ...course(c), ['lesson', `#/${c}/pelajaran/3`], ['kilat', `#/${c}/kilat`, 'kilat'], ['booklet-student', `#/${c}/pelajaran/3/print/student`], ['booklet-teacher', `#/${c}/pelajaran/3/print/teacher`],
   ['guru', `#/${c}/guru`], ['guru-chapter', `#/${c}/guru/3`, 'answers'], ['guru-print', `#/${c}/guru/3/print/teacher`], ['launch-chapter', `#/${c}`, 'launch:chapters'],
 ];
 
@@ -458,6 +458,57 @@ const ACTS = {
     await tap(page, '.lesson-step[data-kind=route]');
     await page.locator('#lesson-chip').waitFor();
     await audit(page, where(`${name}-chip`));
+  },
+  /** The quick class: the setup, the plan, every kind of part, every speaking card in it, and the end. */
+  async kilat(page, name, where) {
+    await page.selectOption('.kilat-upto', { index: 11 });
+    await page.click('[data-choice=minutes] [data-value="120"]');
+    await page.click('[data-choice=pace] [data-value=brisk]');
+    await audit(page, where(name));
+    await tap(page, '.kilat-make');
+    await page.locator('.kilat-plan').waitFor();
+    await audit(page, where(`${name}-plan`));
+    await tap(page, '.kilat-start');
+    await page.locator('.kilat-run').waitFor();
+    const seen = new Set();
+    const n = await page.locator('.lesson-stage-btn').count();
+    for (let i = 0; i < n; i++) {
+      await page.locator('.lesson-stage-btn').nth(i).click();
+      const kind = await page.locator('.kilat-run').getAttribute('data-kind');
+      if (!seen.has(kind)) await audit(page, where(`${name}-${kind}`));
+      seen.add(kind);
+      const cards = await page.locator('.lesson-step[data-kind=talk]').count();
+      for (let k = 0; k < cards; k++) {
+        await page.locator('.lesson-step[data-kind=talk]').nth(k).click();
+        const task = await page.locator('.kilat-talk').getAttribute('data-task');
+        if (!seen.has(task)) await audit(page, where(`${name}-card-${task}`));
+        seen.add(task);
+        if (await shown(page, '.kilat-show')) await tap(page, '.kilat-show');
+        if (await shown(page, '.kilat-help')) await tap(page, '.kilat-help');
+        await audit(page, where(`${name}-card-${task}-help`));
+        // A mark goes on to the next card, or back to the class after the last one: only a set of cards still needs «back».
+        const more = await shown(page, '.kilat-talk .topbar .pill');
+        await tap(page, '.kilat-mark[data-ok=false]');
+        if (more) {
+          await page.locator('.kilat-talk[data-card="1"]').waitFor();
+          await page.locator('.kilat-talk .topbar .icon-btn').first().click();
+        }
+        await page.locator('.kilat-run').waitFor();
+      }
+      if (kind === 'recall' && !seen.has('words')) {
+        seen.add('words');
+        await page.locator('.lesson-step').first().click();
+        await audit(page, where(`${name}-words`));
+        await page.keyboard.press('r');
+        await audit(page, where(`${name}-words-shown`));
+        await tap(page, '.cl-exit');
+        await page.locator('.kilat-run').waitFor();
+      }
+    }
+    await tap(page, '.kilat-finish');
+    await page.locator('.kilat-done').waitFor();
+    await audit(page, where(`${name}-done`));
+    await tap(page, '.kilat-close');
   },
   async answers(page, name, where) {
     await page.locator('.guru-item, .guru-section, .card-box').first().waitFor();

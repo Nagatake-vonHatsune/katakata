@@ -14,6 +14,7 @@ import { speak, speakLines, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
 import { meaning, questionsSection } from './bacaan';
+import { lessonOpen } from './lesson';
 import { nextCard } from './next';
 import { askTeacher, topBar } from './widgets';
 
@@ -129,7 +130,8 @@ function renderStory(root: HTMLElement, go: Go, s: Story): void {
     if (recorded || quiz.picked.some((x) => x === null)) return;
     recorded = true;
     const right = quiz.shown.questions.filter((q, i) => quiz.picked[i] === q.answer).length;
-    update((st) => recordStory(st, s, right));
+    // Read together in class: the learner's own list of stories stays as it is.
+    if (!lessonOpen()) update((st) => recordStory(st, s, right));
     drawEnd();
   };
 

@@ -114,7 +114,8 @@ async function fits(page, what) {
       await hashIs(page, '#/en');
       await page.waitForSelector('.course-switch [data-course="en"].on');
       const tiles = await page.$$eval('.modes .mode', (x) => x.length);
-      assert(tiles <= 12, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
+      // Thirteen since the quick class got its tile (29 Dec 2026).
+      assert(tiles <= 13, `${lang}: Home has the English course's screens only (${tiles} tiles)`);
       await fits(page, `${lang} Home`);
       await page.locator('.home-head').scrollIntoViewIfNeeded();
       await shot(page, `home-${lang}`);
