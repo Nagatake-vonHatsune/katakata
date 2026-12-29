@@ -77,6 +77,7 @@ const readState = (page) =>
     assert((await page.locator('.list-item').count()) >= 5, say('Mini-games lists them'));
     await shot(`main-${tag}`, { fullPage: true });
     const learner = async () => JSON.stringify({ ...(await readState(page)), profile: null }); // the profile keeps which course is open
+    await page.waitForTimeout(700); // opening a course saves which one is open, a moment later, with the whole state
     const before = await learner();
 
     // Jaring!
