@@ -112,7 +112,7 @@ const TRAINERS = [
 const CORE = [
   ['home', '#/'], ['sedia', '#/sedia'], ['chapter', '#/sedia/1'], ['chapter-stretch', '#/sedia/1/x'], ['chapter-2', '#/sedia/2'],
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
-  ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
+  ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
   ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
@@ -300,6 +300,15 @@ const ACTS = {
   },
   async bacaan(page, name, where) {
     if (await shown(page, '.bacaan-meanings')) await tap(page, '.bacaan-meanings');
+    await audit(page, where(name));
+    for (const q of await page.locator('.bacaan-q').all()) await q.locator('.bacaan-option').first().click();
+    await audit(page, where(`${name}-answered`));
+    await tap(page, '[data-mode=listen].bacaan-tab');
+    await audit(page, where(`${name}-listen`));
+  },
+  async cerita(page, name, where) {
+    await tap(page, '.cerita-words summary');
+    if (await shown(page, '.cerita-meanings')) await tap(page, '.cerita-meanings');
     await audit(page, where(name));
     for (const q of await page.locator('.bacaan-q').all()) await q.locator('.bacaan-option').first().click();
     await audit(page, where(`${name}-answered`));

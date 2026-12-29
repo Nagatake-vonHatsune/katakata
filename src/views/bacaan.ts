@@ -42,7 +42,7 @@ const newAsked = (p: BPassage, key: string): number[] => freshPick(key, p.questi
 
 /** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row;
  *  an English passage has no English meaning, and a Malay one for the Malay interface). */
-function meaning(l: ShownLine): string {
+export function meaning(l: ShownLine): string {
   const ui = getLang();
   return ui === 'ja' ? l.ja : ui === 'en' ? l.en : l.my ?? '';
 }
@@ -84,6 +84,10 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
       label,
     );
   const textVisible = v.mode === 'read' || v.textShown;
+  // An answer redraws the questions alone, so the page stays where the learner is reading.
+  const quiz = h('div', null);
+  const drawQuiz = (): void => quiz.replaceChildren(questionsSection(shown, v, (i) => (drawQuiz(), quiz.querySelectorAll<HTMLElement>('.bacaan-q')[i]?.querySelector<HTMLElement>('.bacaan-feedback')?.focus({ preventScroll: true }))));
+  drawQuiz();
   mount(
     root,
     h(
@@ -122,7 +126,7 @@ function draw(root: HTMLElement, go: (r: string) => void, v: View): void {
         ),
         textVisible ? passageText(shown, v.meanings || v.mode === 'listen') : h('p', { class: 'muted bacaan-hidden' }, t('bacaan.hidden')),
       ),
-      questionsSection(shown, v, redraw),
+      quiz,
       h('div', { class: 'stack' }, button('🔀 ' + t('bacaan.again'), () => ((v.seed = newSeed()), (v.asked = newAsked(p, v.key)), (v.picked = []), (v.textShown = false), stopSpeech(), redraw()), 'btn btn-wide bacaan-again')),
       h('p', { class: 'muted small' }, t('bacaan.practice_only'), ui === 'ja' && p.ja_review === 'pending' ? ' ' + t('guru.ja_draft') : ''),
     ),
@@ -175,7 +179,8 @@ function label(l: ShownLine): HTMLElement {
   return h('span', null, h('span', { lang: course }, l.ms), m && squash(m) !== squash(l.ms) ? h('span', { class: 'muted small' }, ' · ' + m) : null);
 }
 
-function questionsSection(shown: ShownPassage, v: View, redraw: () => void): HTMLElement {
+/** The questions under a text (Cerita uses them too). `onPick` runs after an answer, with the question's place in the list. */
+export function questionsSection(shown: Pick<ShownPassage, 'questions'>, v: Pick<View, 'picked'>, onPick: (i: number) => void): HTMLElement {
   const done = v.picked.filter((x) => x !== null).length;
   const right = shown.questions.filter((q, i) => v.picked[i] === q.answer).length;
   return h(
@@ -199,12 +204,12 @@ function questionsSection(shown: ShownPassage, v: View, redraw: () => void): HTM
               const state = pickedNow === null ? '' : j === q.answer ? ' correct' : j === pickedNow ? ' wrong' : '';
               return h(
                 'button',
-                { class: 'btn btn-small bacaan-option' + state, type: 'button', disabled: pickedNow !== null, 'data-i': String(j), onclick: () => ((v.picked[i] = j), redraw()) },
+                { class: 'btn btn-small bacaan-option' + state, type: 'button', disabled: pickedNow !== null, 'data-i': String(j), onclick: () => ((v.picked[i] = j), onPick(i)) },
                 q.kind === 'truefalse' ? o.ms : label(o),
               );
             }),
           ),
-          pickedNow === null ? null : h('p', { class: 'small bacaan-feedback', role: 'status' }, pickedNow === q.answer ? '✅ ' + t('bacaan.right') : '↩️ ' + t('bacaan.wrong')),
+          pickedNow === null ? null : h('p', { class: 'small bacaan-feedback', role: 'status', tabindex: '-1' }, pickedNow === q.answer ? '✅ ' + t('bacaan.right') : '↩️ ' + t('bacaan.wrong')),
         );
       }),
     ),
