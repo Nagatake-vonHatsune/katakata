@@ -138,10 +138,12 @@ describe('word lists', () => {
 
   it('words left out of Level 1 really are later or missing in the ledger (the report lists them)', () => {
     const forms = (w: string) => ledger.filter((r) => r.Malay.toLowerCase().split('/').map((x) => x.trim()).includes(w));
-    // tadi: Ch9 (the plan puts it at Level 2); kekerapan, kala, sering: no row.
+    // tadi: Ch9 (the plan puts it at Level 2); kala: no row.
     // telah: L-2048 since 12 Dec 2026 (Sam: «Add them to the sheet»), taught from Kelas c17 (ms-c17-026, formal register), so later than Level 1.
     expect(forms('tadi').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([9]);
-    for (const w of ['kekerapan', 'kala']) expect(forms(w), w).toEqual([]);
+    for (const w of ['kala']) expect(forms(w), w).toEqual([]);
+    // kekerapan: taught from Kelas c33 since 29 Dec 2026, so later than Level 1.
+    expect(forms('kekerapan').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([33]);
     // sering: L-2346 since 22 Dec 2026 (Hanashishou Level Check word, Sam: «develop everything»), taught from Kelas c25 since 29 Dec 2026 (ms-c25-110), so later than Level 1.
     expect(forms('sering').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([25]);
     expect(forms('telah').map((r) => [r.ID, r['Kata-Kata place']])).toEqual([['L-2048', 'Ch17']]);

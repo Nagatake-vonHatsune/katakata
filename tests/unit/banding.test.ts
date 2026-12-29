@@ -191,7 +191,7 @@ describe('the guard', () => {
     const blocked: Array<[string, RegExp]> = [
       ['Kereta A lebih cepat daripada kereta B.', /ledger: kereta/],
       ['Beg A lebih berat daripada beg B.', /ledger: beg/],
-      ['Suhu hari ini tinggi.', /ledger gap: suhu/],
+      ['Zirafah itu tinggi.', /ledger gap: zirafah/],
       ['Kedua-dua kondo sama mahal.', /ledger gap: kedua-dua/],
       ['Kafe A dapat lima bintang.', /ledger gap: (dapat|bintang)/],
       ['Kondo A tertinggi.', /tertinggi/],

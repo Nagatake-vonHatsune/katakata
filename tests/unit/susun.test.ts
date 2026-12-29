@@ -49,7 +49,8 @@ describe('Susun Ayat alternatives', () => {
       // The frame's own example is checked with its pack; a spoken form it teaches («kat», «ni») may recur in its alternatives.
       const own = new Set(tiles(f.example.toLowerCase().replace(/[^\p{L}\s-]/gu, ' ')));
       for (const v of Object.values(r.violations as Record<string, { check: string; term: string; reasons: string[]; evidence: Array<{ text: string }> }>))
-        if (!(v.check === 'register' && own.has(v.term)))
+        // So may a word of its own example that a later chapter teaches since (chapter 3: «bangunan», Ch29).
+        if (!((v.check === 'register' || (v.check === 'ledger' && v.evidence.every((e) => e.text === f.example))) && own.has(v.term)))
         problems.push(`${id} (ch ${f.chapter}) ${v.check} ${v.term}: ${v.reasons.join('; ')} in «${v.evidence[0]?.text}»`);
       for (const v of Object.values(r.ledger_gaps as Record<string, { term: string; evidence: Array<{ text: string }> }>))
         if (v.evidence.some((e) => e.text !== f.example))
