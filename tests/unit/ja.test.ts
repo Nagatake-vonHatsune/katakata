@@ -12,6 +12,8 @@ import { drillPacks, drillSteps } from '../../src/core/latihan';
 import { buildDialogue, buildSedia, buildToday, replyOptions } from '../../src/core/session';
 import { buildMatches, itemId, silapPool, silapQuestion, silapRound, tilesOf } from '../../src/core/silap';
 import { defaultState, replaceState } from '../../src/core/state';
+import rules from '../../content/rules/ja.json';
+import { wrongCounts } from '../../tools/ja-reader.mjs';
 
 const S = '{私|わたし}‿は {学生|がくせい}‿です。';
 const japanese = contentFor('ja');
@@ -102,6 +104,15 @@ describe('the Japanese course', () => {
       // 日 is にち only in a date or a count of days (___日); «休みの日», «その日» read ひ.
       expect(text, f).not.toMatch(/(?<!___)\{日\|にち\}/);
     }
+  });
+
+  it('reads a number in kanji with its counter as one: 一週間 いっしゅうかん, 三人 さんにん', () => {
+    const { counters } = rules;
+    expect(wrongCounts('{一|いち}{週間|しゅうかん}、{三|さん}{人|ひと}、{六|ろく}か{月|げつ}、{何|なに}{人|ひと}、{何|なに}{度|ど}', counters)).toHaveLength(5);
+    expect(wrongCounts('{一|ひと}{人|り}、{三|さん}{分|ぶん}の{一|いち}、{三|さん}{年|ねん}、{何|なん}{人|にん}', counters)).toEqual([]);
+    expect(wrongCounts('{何|なに}でも、{何|なに}だ、{何|なん}でも、{何|なに}も', counters)).toHaveLength(2);
+    const raw = import.meta.glob(['../../content/ja/{kelas,bacaan,latihan,guru}/c*.json', '../../content/cerita/ja/c*.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+    for (const [f, text] of Object.entries(raw)) expect(wrongCounts(text, counters), f).toEqual([]);
   });
 
   it('explains every word, sentence and line in English and Malay', () => {
