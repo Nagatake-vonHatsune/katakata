@@ -95,9 +95,10 @@ async function play(page) {
 
 /** Take the test on screen: the first `wrong` questions wrong, the rest right. Returns how many questions it had. */
 async function takeTest(page, wrong) {
-  const total = Number((await page.textContent('.ujian-run')).match(/1 \/ (\d+)/)[1]);
+  // The title alone: the clock stands right after it.
+  const total = Number((await page.textContent('.ujian-run .topbar-title')).match(/1 \/ (\d+)$/)[1]);
   for (let q = 0; q < total; q++) {
-    await page.waitForFunction(([n, all]) => document.querySelector('.ujian-run')?.textContent.includes(`${n} / ${all}`), [q + 1, total]);
+    await page.waitForFunction(([n, all]) => document.querySelector('.ujian-run .topbar-title')?.textContent.trim().endsWith(` ${n} / ${all}`), [q + 1, total]);
     await page.locator(`.ujian-opt[data-right="${q >= wrong}"]`).first().click();
   }
   await page.waitForSelector('.ujian-results');
@@ -170,7 +171,7 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     assert((await page.getAttribute('.kaji-verdict', 'data-passed')) === 'no' && !(await page.$('.kaji-up')), '10 of 15 does not pass');
     assert((await page.$$('.ujian-practise')).length > 0, 'each idea that went wrong has its way to practise');
     await shot('kaji-not-yet');
-    await page.goto(BASE + '#/kaji/1-3');
+    await page.reload(); // the test leaves the address as it was
     await page.waitForSelector('.kaji-test');
     await page.click('.kaji-test');
     await page.waitForSelector('.ujian-run');
