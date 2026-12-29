@@ -75,7 +75,8 @@ const readState = (page) =>
     await page.waitForSelector('.list-item');
     assert((await page.locator('.list-item').count()) >= 5, say('Mini-games lists them'));
     await shot(`main-${tag}`, { fullPage: true });
-    const before = JSON.stringify(await readState(page));
+    const learner = async () => JSON.stringify({ ...(await readState(page)), profile: null }); // the profile keeps which course is open
+    const before = await learner();
 
     // Jaring!
     await page.locator('.list-item', { hasText: '🕸️' }).click();
@@ -171,7 +172,7 @@ const readState = (page) =>
     assert(turns >= 2 && (await page.locator('.cakap-whole').count()) === 1, say(`Cakap: a role with ${turns} turns to the end`));
 
     await page.waitForTimeout(700);
-    assert(JSON.stringify(await readState(page)) === before, say('nothing is written to learner data'));
+    assert((await learner()) === before, say('nothing is written to learner data'));
   }
 
   // no microphone: the screen says so and the line can still be practised
