@@ -171,8 +171,8 @@ const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話',
   await opensWhole('en', 'en/', STORIES('en'));
   if (later.length) {
     await page.goto(`${BASE}#/cerita/${later[0].id}`);
-    await page.waitForSelector('.screen.cerita-list');
-    assert((await page.locator('.cerita-item').count()) === ms.length, `a student who opens Malay ${later[0].id} gets the list of the open stories`);
+    await page.waitForSelector('.chapter-closed .course-turn-on');
+    assert((await page.locator('.cerita-line').count()) === 0, `a student who opens Malay ${later[0].id} is told that the chapter is in teacher mode`);
   }
 
   // the Japanese course, in teacher mode only: every story opens whole, with small kana over the kanji and nothing off the side
