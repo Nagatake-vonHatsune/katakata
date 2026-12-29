@@ -1,0 +1,2155 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c44",
+  "chapter": 44,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{偶然|ぐうぜん}‿から {始|はじ}まる {発見|はっけん}",
+    "ja": "科学と研究",
+    "ms": "Sains dan penyelidikan"
+  },
+  "can": {
+    "en": "Follow how a discovery is made, separate what has been shown from what is only supposed, and read a popular science article and an interview with a researcher.",
+    "ja": "発見までの過程を追い、わかったことと推測とを区別し、科学の記事や研究者のインタビューを読むことができます。",
+    "ms": "Mengikuti cara sesuatu penemuan dibuat, membezakan apa yang sudah terbukti daripada andaian, dan membaca rencana sains serta temu bual dengan penyelidik."
+  },
+  "cards": [
+    {
+      "id": "ja-c44-001",
+      "text": "{作用|さよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "action, effect (of a substance or force)",
+        "ja": "ある物が、ほかの物に影響を与えること",
+        "ms": "tindakan, kesan"
+      },
+      "note": {
+        "en": "Add します: {作用|さよう}します.",
+        "ja": "「{作用|さよう}します」と使います。",
+        "ms": "Tambah します: {作用|さよう}します."
+      }
+    },
+    {
+      "id": "ja-c44-002",
+      "text": "{過程|かてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "process, course",
+        "ja": "始めから終わりまでの、進んでいく途中",
+        "ms": "proses"
+      }
+    },
+    {
+      "id": "ja-c44-003",
+      "text": "{物質|ぶっしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "substance, matter",
+        "ja": "物を作っているもの",
+        "ms": "bahan, jirim"
+      }
+    },
+    {
+      "id": "ja-c44-004",
+      "text": "{角度|かくど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "angle",
+        "ja": "二つの線の間の開き方。物を見る方向",
+        "ms": "sudut"
+      }
+    },
+    {
+      "id": "ja-c44-005",
+      "text": "{素材|そざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "material (that something is made of)",
+        "ja": "物を作るときの、もとになるもの",
+        "ms": "bahan asas"
+      }
+    },
+    {
+      "id": "ja-c44-006",
+      "text": "{手法|しゅほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "method, technique",
+        "ja": "研究や作品のためのやり方",
+        "ms": "kaedah, teknik"
+      }
+    },
+    {
+      "id": "ja-c44-007",
+      "text": "{次元|じげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dimension",
+        "ja": "長さ、広さ、高さのような、空間の広がりの数",
+        "ms": "dimensi"
+      }
+    },
+    {
+      "id": "ja-c44-008",
+      "text": "{博士|はかせ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "doctor (PhD), expert",
+        "ja": "大学院でいちばん上の資格を取った人",
+        "ms": "doktor falsafah, pakar"
+      }
+    },
+    {
+      "id": "ja-c44-009",
+      "text": "{学者|がくしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scholar",
+        "ja": "学問を研究する人",
+        "ms": "sarjana"
+      }
+    },
+    {
+      "id": "ja-c44-010",
+      "text": "{学会|がっかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "academic society, conference",
+        "ja": "同じ分野の研究者が集まる会",
+        "ms": "persatuan ilmiah, persidangan"
+      }
+    },
+    {
+      "id": "ja-c44-011",
+      "text": "{分野|ぶんや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "field, area",
+        "ja": "仕事や学問を分けた、一つの部分",
+        "ms": "bidang"
+      }
+    },
+    {
+      "id": "ja-c44-012",
+      "text": "{用語|ようご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "term, terminology",
+        "ja": "ある分野で特別に使われる言葉",
+        "ms": "istilah"
+      }
+    },
+    {
+      "id": "ja-c44-013",
+      "text": "{定義|ていぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "definition",
+        "ja": "言葉の意味を、正しく決めること",
+        "ms": "takrif, definisi"
+      },
+      "note": {
+        "en": "Add します: {定義|ていぎ}します.",
+        "ja": "「{定義|ていぎ}します」と使います。",
+        "ms": "Tambah します: {定義|ていぎ}します."
+      }
+    },
+    {
+      "id": "ja-c44-014",
+      "text": "{概念|がいねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "concept",
+        "ja": "ある物事についての、一般的な考え",
+        "ms": "konsep"
+      }
+    },
+    {
+      "id": "ja-c44-015",
+      "text": "{理論|りろん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "theory",
+        "ja": "物事を説明するための、順番のある考え",
+        "ms": "teori"
+      }
+    },
+    {
+      "id": "ja-c44-016",
+      "text": "{原理|げんり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "principle",
+        "ja": "物事のもとになる決まり",
+        "ms": "prinsip"
+      }
+    },
+    {
+      "id": "ja-c44-017",
+      "text": "{法則|ほうそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "law (of nature), rule",
+        "ja": "いつも同じように起こる、自然の決まり",
+        "ms": "hukum"
+      }
+    },
+    {
+      "id": "ja-c44-018",
+      "text": "{何度|なんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "how many times, what temperature",
+        "ja": "回数や温度を聞く言葉。「何度も」は「たくさん」",
+        "ms": "berapa kali, berapa darjah"
+      }
+    },
+    {
+      "id": "ja-c44-019",
+      "text": "{表面|ひょうめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "surface",
+        "ja": "物の、いちばん外側の面",
+        "ms": "permukaan"
+      }
+    },
+    {
+      "id": "ja-c44-020",
+      "text": "{仮説|かせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hypothesis",
+        "ja": "まだ証明されていないが、正しいかもしれない考え",
+        "ms": "hipotesis"
+      }
+    },
+    {
+      "id": "ja-c44-021",
+      "text": "{観察|かんさつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "observation",
+        "ja": "物の様子や変化を、よく見ること",
+        "ms": "pemerhatian"
+      },
+      "note": {
+        "en": "Add します: {観察|かんさつ}します.",
+        "ja": "「{観察|かんさつ}します」と使います。",
+        "ms": "Tambah します: {観察|かんさつ}します."
+      }
+    },
+    {
+      "id": "ja-c44-022",
+      "text": "{測定|そくてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "measurement",
+        "ja": "道具を使って、長さや重さなどを測ること",
+        "ms": "pengukuran"
+      },
+      "note": {
+        "en": "Add します: {測定|そくてい}します.",
+        "ja": "「{測定|そくてい}します」と使います。",
+        "ms": "Tambah します: {測定|そくてい}します."
+      }
+    },
+    {
+      "id": "ja-c44-023",
+      "text": "{分析|ぶんせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "analysis",
+        "ja": "物事を細かく分けて、よく調べること",
+        "ms": "analisis"
+      },
+      "note": {
+        "en": "Add します: {分析|ぶんせき}します.",
+        "ja": "「{分析|ぶんせき}します」と使います。",
+        "ms": "Tambah します: {分析|ぶんせき}します."
+      }
+    },
+    {
+      "id": "ja-c44-024",
+      "text": "{解析|かいせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(detailed) analysis",
+        "ja": "データなどを、数学を使って細かく調べること",
+        "ms": "penganalisisan"
+      },
+      "note": {
+        "en": "Add します: {解析|かいせき}します.",
+        "ja": "「{解析|かいせき}します」と使います。",
+        "ms": "Tambah します: {解析|かいせき}します."
+      }
+    },
+    {
+      "id": "ja-c44-025",
+      "text": "{検証|けんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "verification",
+        "ja": "本当に正しいかどうか、調べて確かめること",
+        "ms": "pengesahan, pembuktian"
+      },
+      "note": {
+        "en": "Add します: {検証|けんしょう}します.",
+        "ja": "「{検証|けんしょう}します」と使います。",
+        "ms": "Tambah します: {検証|けんしょう}します."
+      }
+    },
+    {
+      "id": "ja-c44-026",
+      "text": "{再現|さいげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reproduction",
+        "ja": "前にあったことを、もう一度同じように起こすこと",
+        "ms": "penghasilan semula"
+      },
+      "note": {
+        "en": "Add します: {再現|さいげん}します.",
+        "ja": "「{再現|さいげん}します」と使います。",
+        "ms": "Tambah します: {再現|さいげん}します."
+      }
+    },
+    {
+      "id": "ja-c44-027",
+      "text": "{顕微鏡|けんびきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "microscope",
+        "ja": "とても小さい物を、大きくして見る道具",
+        "ms": "mikroskop"
+      }
+    },
+    {
+      "id": "ja-c44-028",
+      "text": "{細胞|さいぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cell",
+        "ja": "生き物の体を作っている、小さな部屋のようなもの",
+        "ms": "sel"
+      }
+    },
+    {
+      "id": "ja-c44-029",
+      "text": "{遺伝子|いでんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gene",
+        "ja": "親から子に、体の特徴を伝えるもの",
+        "ms": "gen"
+      }
+    },
+    {
+      "id": "ja-c44-030",
+      "text": "{遺伝|いでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heredity",
+        "ja": "親の特徴が子に伝わること",
+        "ms": "warisan genetik"
+      },
+      "note": {
+        "en": "Add します: {遺伝|いでん}します.",
+        "ja": "「{遺伝|いでん}します」と使います。",
+        "ms": "Tambah します: {遺伝|いでん}します."
+      }
+    },
+    {
+      "id": "ja-c44-031",
+      "text": "{進化|しんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evolution",
+        "ja": "生き物が、長い時間をかけて変わっていくこと",
+        "ms": "evolusi"
+      },
+      "note": {
+        "en": "Add します: {進化|しんか}します.",
+        "ja": "「{進化|しんか}します」と使います。",
+        "ms": "Tambah します: {進化|しんか}します."
+      }
+    },
+    {
+      "id": "ja-c44-032",
+      "text": "{液体|えきたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "liquid",
+        "ja": "水や油のように、流れて形が変わるもの",
+        "ms": "cecair"
+      }
+    },
+    {
+      "id": "ja-c44-033",
+      "text": "{金属|きんぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "metal",
+        "ja": "鉄や金や銀など",
+        "ms": "logam"
+      }
+    },
+    {
+      "id": "ja-c44-034",
+      "text": "{鉄|てつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "iron",
+        "ja": "橋や車などに使われる、重くて強い金属",
+        "ms": "besi"
+      }
+    },
+    {
+      "id": "ja-c44-035",
+      "text": "{原子|げんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "atom",
+        "ja": "物を作っている、いちばん基本の小さい粒",
+        "ms": "atom"
+      }
+    },
+    {
+      "id": "ja-c44-036",
+      "text": "{電子|でんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "electron",
+        "ja": "原子の中にある、とても小さい粒",
+        "ms": "elektron"
+      }
+    },
+    {
+      "id": "ja-c44-037",
+      "text": "{酸|さん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "acid",
+        "ja": "酢の中にもある、酸っぱい味の物質",
+        "ms": "asid"
+      }
+    },
+    {
+      "id": "ja-c44-038",
+      "text": "{圧力|あつりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pressure",
+        "ja": "物を押す力",
+        "ms": "tekanan"
+      }
+    },
+    {
+      "id": "ja-c44-039",
+      "text": "{重力|じゅうりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gravity",
+        "ja": "物が下に落ちる力",
+        "ms": "graviti"
+      }
+    },
+    {
+      "id": "ja-c44-040",
+      "text": "{振動|しんどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vibration",
+        "ja": "細かく揺れ続けること",
+        "ms": "getaran"
+      },
+      "note": {
+        "en": "Add します: {振動|しんどう}します.",
+        "ja": "「{振動|しんどう}します」と使います。",
+        "ms": "Tambah します: {振動|しんどう}します."
+      }
+    },
+    {
+      "id": "ja-c44-041",
+      "text": "{宇宙|うちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "space, the universe",
+        "ja": "地球の外の、星がある所",
+        "ms": "angkasa lepas, alam semesta"
+      }
+    },
+    {
+      "id": "ja-c44-042",
+      "text": "{衛星|えいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "satellite",
+        "ja": "地球などのまわりを回っている物",
+        "ms": "satelit"
+      }
+    },
+    {
+      "id": "ja-c44-043",
+      "text": "{惑星|わくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "planet",
+        "ja": "地球のように、太陽のまわりを回る星",
+        "ms": "planet"
+      }
+    },
+    {
+      "id": "ja-c44-044",
+      "text": "{火星|かせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Mars",
+        "ja": "地球のとなりの、赤い星",
+        "ms": "Marikh"
+      }
+    },
+    {
+      "id": "ja-c44-045",
+      "text": "{銀河|ぎんが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "galaxy",
+        "ja": "とてもたくさんの星の集まり",
+        "ms": "galaksi"
+      }
+    },
+    {
+      "id": "ja-c44-046",
+      "text": "{軌道|きどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "orbit",
+        "ja": "星や衛星が通る道",
+        "ms": "orbit"
+      }
+    },
+    {
+      "id": "ja-c44-047",
+      "text": "{打|う}ち{上|あ}げ",
+      "pos": "noun",
+      "meaning": {
+        "en": "launch",
+        "ja": "衛星などを、空の上へ飛ばすこと",
+        "ms": "pelancaran"
+      }
+    },
+    {
+      "id": "ja-c44-048",
+      "text": "{無人|むじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "with no one on board, unmanned",
+        "ja": "人が乗っていないこと、いないこと",
+        "ms": "tanpa manusia"
+      }
+    },
+    {
+      "id": "ja-c44-049",
+      "text": "{部品|ぶひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "part, component",
+        "ja": "機械などを作っている、一つ一つの物",
+        "ms": "komponen"
+      }
+    },
+    {
+      "id": "ja-c44-050",
+      "text": "{設計|せっけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "design (of a machine or building)",
+        "ja": "建物や機械を作る前に、形や大きさを決めること",
+        "ms": "reka bentuk"
+      },
+      "note": {
+        "en": "Add します: {設計|せっけい}します.",
+        "ja": "「{設計|せっけい}します」と使います。",
+        "ms": "Tambah します: {設計|せっけい}します."
+      }
+    },
+    {
+      "id": "ja-c44-051",
+      "text": "{装備|そうび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "equipment",
+        "ja": "必要な道具をそろえて付けること。その道具",
+        "ms": "kelengkapan"
+      },
+      "note": {
+        "en": "Add します: {装備|そうび}します.",
+        "ja": "「{装備|そうび}します」と使います。",
+        "ms": "Tambah します: {装備|そうび}します."
+      }
+    },
+    {
+      "id": "ja-c44-052",
+      "text": "{構造|こうぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "structure",
+        "ja": "物の組み立てられ方",
+        "ms": "struktur"
+      }
+    },
+    {
+      "id": "ja-c44-053",
+      "text": "{仕組|しく}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "how something works, mechanism",
+        "ja": "物がどのように動くかということ",
+        "ms": "mekanisme, cara kerja"
+      }
+    },
+    {
+      "id": "ja-c44-054",
+      "text": "{特性|とくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "characteristic, property",
+        "ja": "その物だけが持っている、特別な性質",
+        "ms": "sifat khas"
+      }
+    },
+    {
+      "id": "ja-c44-055",
+      "text": "{学問|がくもん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "learning, study (as a subject)",
+        "ja": "大学などで学ぶ、知識や研究のまとまり",
+        "ms": "ilmu, bidang ilmu"
+      }
+    },
+    {
+      "id": "ja-c44-056",
+      "text": "{工学|こうがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "engineering",
+        "ja": "科学を使って、物を作る方法を研究する学問",
+        "ms": "kejuruteraan"
+      }
+    },
+    {
+      "id": "ja-c44-057",
+      "text": "{医学|いがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "medical science",
+        "ja": "病気や体について研究する学問",
+        "ms": "sains perubatan"
+      }
+    },
+    {
+      "id": "ja-c44-058",
+      "text": "{発想|はっそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "idea, way of thinking",
+        "ja": "新しい考えを思いつくこと。その考え",
+        "ms": "idea"
+      }
+    },
+    {
+      "id": "ja-c44-059",
+      "text": "{偶然|ぐうぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chance, coincidence",
+        "ja": "思ってもいなかったことが、たまたま起こること",
+        "ms": "kebetulan"
+      }
+    },
+    {
+      "id": "ja-c44-060",
+      "text": "{範囲|はんい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "range, scope",
+        "ja": "どこからどこまでという広さ",
+        "ms": "skop, lingkungan"
+      }
+    },
+    {
+      "id": "ja-c44-061",
+      "text": "{実用|じつよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "practical use",
+        "ja": "毎日の生活や仕事で、本当に使うこと",
+        "ms": "kegunaan praktikal"
+      }
+    },
+    {
+      "id": "ja-c44-062",
+      "text": "{特許|とっきょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "patent",
+        "ja": "発明した人だけが、それを使える権利",
+        "ms": "paten"
+      }
+    },
+    {
+      "id": "ja-c44-063",
+      "text": "{底|そこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bottom",
+        "ja": "いちばん下の所",
+        "ms": "dasar"
+      }
+    },
+    {
+      "id": "ja-c44-064",
+      "text": "{謎|なぞ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mystery, riddle",
+        "ja": "まだ答えがわかっていないこと",
+        "ms": "misteri, teka-teki"
+      }
+    },
+    {
+      "id": "ja-c44-065",
+      "text": "{限界|げんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "limit",
+        "ja": "それより先へは行けない所",
+        "ms": "had, batas"
+      }
+    },
+    {
+      "id": "ja-c44-066",
+      "text": "{奇跡|きせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "miracle",
+        "ja": "起こるはずがないのに起こった、すばらしいこと",
+        "ms": "keajaiban"
+      }
+    },
+    {
+      "id": "ja-c44-067",
+      "text": "{放射|ほうしゃ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "radiate",
+        "ja": "光や熱を、外へ向けて出すこと",
+        "ms": "memancarkan"
+      },
+      "forms": [
+        "{放射|ほうしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c44-068",
+      "text": "{基|もと}づきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be based on",
+        "ja": "あることをもとにすること",
+        "ms": "berdasarkan"
+      },
+      "note": {
+        "en": "With に: データに {基|もと}づいて.",
+        "ja": "「〜に基づきます」と使います。",
+        "ms": "Dengan に: データに {基|もと}づいて."
+      }
+    },
+    {
+      "id": "ja-c44-069",
+      "text": "{除去|じょきょ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "remove",
+        "ja": "いらないものを取って、なくすこと",
+        "ms": "membuang, menyingkirkan"
+      },
+      "forms": [
+        "{除去|じょきょ}"
+      ]
+    },
+    {
+      "id": "ja-c44-070",
+      "text": "{仮定|かてい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "assume, suppose",
+        "ja": "もしそうだったら、と決めて考えること",
+        "ms": "menganggap, mengandaikan"
+      },
+      "forms": [
+        "{仮定|かてい}"
+      ]
+    },
+    {
+      "id": "ja-c44-071",
+      "text": "{推測|すいそく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "guess, infer",
+        "ja": "わかっていることから、たぶんこうだと考えること",
+        "ms": "meneka, membuat andaian"
+      },
+      "forms": [
+        "{推測|すいそく}"
+      ]
+    },
+    {
+      "id": "ja-c44-072",
+      "text": "{推定|すいてい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "estimate",
+        "ja": "調べたことから、だいたいの答えを出すこと",
+        "ms": "menganggarkan"
+      },
+      "forms": [
+        "{推定|すいてい}"
+      ]
+    },
+    {
+      "id": "ja-c44-073",
+      "text": "{解明|かいめい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "work out, clear up",
+        "ja": "わからなかったことを、はっきりさせること",
+        "ms": "merungkai, menjelaskan"
+      },
+      "forms": [
+        "{解明|かいめい}"
+      ]
+    },
+    {
+      "id": "ja-c44-074",
+      "text": "{分解|ぶんかい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "take apart, break down",
+        "ja": "一つの物を、小さい部分に分けること",
+        "ms": "menguraikan, membuka"
+      },
+      "forms": [
+        "{分解|ぶんかい}"
+      ]
+    },
+    {
+      "id": "ja-c44-075",
+      "text": "{分離|ぶんり}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "separate",
+        "ja": "まざっている物が、別々になること",
+        "ms": "mengasingkan"
+      },
+      "forms": [
+        "{分離|ぶんり}"
+      ]
+    },
+    {
+      "id": "ja-c44-076",
+      "text": "{合成|ごうせい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "combine, synthesise",
+        "ja": "二つの物から、新しい物を作ること",
+        "ms": "mensintesis"
+      },
+      "forms": [
+        "{合成|ごうせい}"
+      ]
+    },
+    {
+      "id": "ja-c44-077",
+      "text": "{結合|けつごう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "join together, bond",
+        "ja": "二つの物が、しっかり一つになること",
+        "ms": "bergabung, mengikat"
+      },
+      "forms": [
+        "{結合|けつごう}"
+      ]
+    },
+    {
+      "id": "ja-c44-078",
+      "text": "{膨|ふく}らみます",
+      "pos": "verb",
+      "meaning": {
+        "en": "swell",
+        "ja": "中から押されて、大きくなること",
+        "ms": "mengembang"
+      }
+    },
+    {
+      "id": "ja-c44-079",
+      "text": "{縮|ちぢ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "shrink",
+        "ja": "前より小さくなること",
+        "ms": "mengecut"
+      }
+    },
+    {
+      "id": "ja-c44-080",
+      "text": "{固|かた}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "harden, set",
+        "ja": "やわらかい物が、硬くなること",
+        "ms": "menjadi keras, membeku"
+      }
+    },
+    {
+      "id": "ja-c44-081",
+      "text": "{固|かた}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "make firm",
+        "ja": "やわらかい物を、硬くすること",
+        "ms": "mengeraskan"
+      }
+    },
+    {
+      "id": "ja-c44-082",
+      "text": "{浮|う}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "float",
+        "ja": "水や空気の中で、上のほうにいること",
+        "ms": "terapung, timbul"
+      }
+    },
+    {
+      "id": "ja-c44-083",
+      "text": "{浮|う}かびます",
+      "pos": "verb",
+      "meaning": {
+        "en": "float up, come to mind",
+        "ja": "水の上に出ること。考えが頭に出て来ること",
+        "ms": "terapung, terlintas"
+      }
+    },
+    {
+      "id": "ja-c44-084",
+      "text": "{沈|しず}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "sink (something)",
+        "ja": "水の中に入れて、下まで行かせること",
+        "ms": "menenggelamkan"
+      }
+    },
+    {
+      "id": "ja-c44-085",
+      "text": "{回転|かいてん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "revolve, rotate",
+        "ja": "丸く動くこと",
+        "ms": "berputar"
+      },
+      "forms": [
+        "{回転|かいてん}"
+      ]
+    },
+    {
+      "id": "ja-c44-086",
+      "text": "{回|まわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go round",
+        "ja": "円をかくように動くこと",
+        "ms": "berpusing"
+      }
+    },
+    {
+      "id": "ja-c44-087",
+      "text": "{回|まわ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn (something)",
+        "ja": "円をかくように動かすこと",
+        "ms": "memusingkan"
+      }
+    },
+    {
+      "id": "ja-c44-088",
+      "text": "{傾|かたむ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "tilt",
+        "ja": "少し斜めにすること",
+        "ms": "mencondongkan"
+      }
+    },
+    {
+      "id": "ja-c44-089",
+      "text": "{吸収|きゅうしゅう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "absorb",
+        "ja": "外にある物を、中に入れること",
+        "ms": "menyerap"
+      },
+      "forms": [
+        "{吸収|きゅうしゅう}"
+      ]
+    },
+    {
+      "id": "ja-c44-090",
+      "text": "{放出|ほうしゅつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "release, give off",
+        "ja": "中にある物を、外へ出すこと",
+        "ms": "membebaskan"
+      },
+      "forms": [
+        "{放出|ほうしゅつ}"
+      ]
+    },
+    {
+      "id": "ja-c44-091",
+      "text": "{放|はな}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "give off, let go",
+        "ja": "光やにおいなどを、外へ出すこと",
+        "ms": "melepaskan, memancarkan"
+      }
+    },
+    {
+      "id": "ja-c44-092",
+      "text": "{照|て}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "light up",
+        "ja": "光を当てて、明るくすること",
+        "ms": "menerangi"
+      }
+    },
+    {
+      "id": "ja-c44-093",
+      "text": "{光|ひか}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "shine",
+        "ja": "光を出すこと",
+        "ms": "bersinar"
+      }
+    },
+    {
+      "id": "ja-c44-094",
+      "text": "{輝|かがや}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "shine brightly",
+        "ja": "きれいな光を出すこと",
+        "ms": "bergemerlapan"
+      }
+    },
+    {
+      "id": "ja-c44-095",
+      "text": "{燃焼|ねんしょう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "burn (combust)",
+        "ja": "物が、熱と光を出して燃えること",
+        "ms": "terbakar"
+      },
+      "forms": [
+        "{燃焼|ねんしょう}"
+      ]
+    },
+    {
+      "id": "ja-c44-096",
+      "text": "{打|う}ち{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "launch",
+        "ja": "空の上へ飛ばすこと",
+        "ms": "melancarkan"
+      }
+    },
+    {
+      "id": "ja-c44-097",
+      "text": "{着陸|ちゃくりく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "land",
+        "ja": "飛行機などが、地面に降りること",
+        "ms": "mendarat"
+      },
+      "forms": [
+        "{着陸|ちゃくりく}"
+      ]
+    },
+    {
+      "id": "ja-c44-098",
+      "text": "{組|く}み{立|た}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "assemble",
+        "ja": "部品を合わせて、一つの物を作ること",
+        "ms": "memasang"
+      }
+    },
+    {
+      "id": "ja-c44-099",
+      "text": "{組|く}み{合|あ}わせます",
+      "pos": "verb",
+      "meaning": {
+        "en": "combine",
+        "ja": "二つより多い物を、合わせて使うこと",
+        "ms": "menggabungkan"
+      }
+    },
+    {
+      "id": "ja-c44-100",
+      "text": "{試|こころ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "attempt",
+        "ja": "できるかどうか、やってみること",
+        "ms": "mencuba"
+      }
+    },
+    {
+      "id": "ja-c44-101",
+      "text": "{積|つ}み{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pile up, build up",
+        "ja": "上へ上へと重ねること",
+        "ms": "menimbun, membina sedikit demi sedikit"
+      }
+    },
+    {
+      "id": "ja-c44-102",
+      "text": "{及|およ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "extend to, reach",
+        "ja": "ある所や数まで届くこと",
+        "ms": "mencapai, merangkumi"
+      }
+    },
+    {
+      "id": "ja-c44-103",
+      "text": "{科学的|かがくてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "scientific",
+        "ja": "科学の方法で考えるようす",
+        "ms": "saintifik"
+      }
+    },
+    {
+      "id": "ja-c44-104",
+      "text": "{画期的|かっきてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "epoch-making, groundbreaking",
+        "ja": "今までになくて、とても新しいようす",
+        "ms": "revolusioner"
+      }
+    },
+    {
+      "id": "ja-c44-105",
+      "text": "{精密|せいみつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "precise",
+        "ja": "細かい所まで正しいようす",
+        "ms": "jitu, tepat"
+      }
+    },
+    {
+      "id": "ja-c44-106",
+      "text": "{高度|こうど}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "advanced",
+        "ja": "程度がとても高いようす",
+        "ms": "tinggi, maju"
+      }
+    },
+    {
+      "id": "ja-c44-107",
+      "text": "{無数|むすう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "countless",
+        "ja": "数えられないほど多いようす",
+        "ms": "tidak terkira"
+      }
+    },
+    {
+      "id": "ja-c44-108",
+      "text": "{透明|とうめい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "transparent",
+        "ja": "向こう側が見えるようす",
+        "ms": "lut sinar, jernih"
+      }
+    },
+    {
+      "id": "ja-c44-109",
+      "text": "{垂直|すいちょく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "vertical, perpendicular",
+        "ja": "上から下へ、まっすぐなようす",
+        "ms": "menegak"
+      }
+    },
+    {
+      "id": "ja-c44-110",
+      "text": "{水平|すいへい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "level, horizontal",
+        "ja": "傾いていないで、平らなようす",
+        "ms": "mendatar"
+      }
+    },
+    {
+      "id": "ja-c44-111",
+      "text": "{斜|なな}め",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "diagonal, slanting",
+        "ja": "傾いているようす",
+        "ms": "condong, serong"
+      }
+    },
+    {
+      "id": "ja-c44-112",
+      "text": "{地味|じみ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "plain, unshowy",
+        "ja": "目立たないようす",
+        "ms": "sederhana, tidak menonjol"
+      }
+    },
+    {
+      "id": "ja-c44-113",
+      "text": "{顕著|けんちょ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "marked, striking",
+        "ja": "とてもはっきり目立つようす",
+        "ms": "ketara"
+      }
+    },
+    {
+      "id": "ja-c44-114",
+      "text": "{特有|とくゆう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "peculiar to",
+        "ja": "その物だけにあるようす",
+        "ms": "khas pada"
+      }
+    },
+    {
+      "id": "ja-c44-115",
+      "text": "{独自|どくじ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "one's own, original",
+        "ja": "ほかの人とはちがう、その人だけのようす",
+        "ms": "tersendiri"
+      }
+    },
+    {
+      "id": "ja-c44-116",
+      "text": "{完全|かんぜん}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "completely",
+        "ja": "残りがなく、全部",
+        "ms": "sepenuhnya"
+      }
+    },
+    {
+      "id": "ja-c44-117",
+      "text": "{極|きわ}めて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "extremely",
+        "ja": "「とても」のかたい言い方",
+        "ms": "amat, teramat"
+      }
+    },
+    {
+      "id": "ja-c44-118",
+      "text": "ごく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "very (small, few)",
+        "ja": "「とても」。少ないことによく使う",
+        "ms": "sangat"
+      }
+    },
+    {
+      "id": "ja-c44-119",
+      "text": "いわゆる",
+      "pos": "adverb",
+      "meaning": {
+        "en": "what is called",
+        "ja": "みんながよく言う言い方では",
+        "ms": "yang dipanggil"
+      }
+    },
+    {
+      "id": "ja-c44-120",
+      "text": "いわば",
+      "pos": "adverb",
+      "meaning": {
+        "en": "so to speak",
+        "ja": "ほかの言葉で言ってみれば",
+        "ms": "boleh dikatakan"
+      }
+    },
+    {
+      "id": "ja-c44-121",
+      "text": "{次|つ}いで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "next, after that",
+        "ja": "その次に",
+        "ms": "seterusnya"
+      }
+    },
+    {
+      "id": "ja-c44-122",
+      "text": "ひとまず",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for now",
+        "ja": "後のことは別にして、今は",
+        "ms": "buat sementara waktu"
+      }
+    },
+    {
+      "id": "ja-c44-123",
+      "text": "{概|おおむ}ね",
+      "pos": "adverb",
+      "meaning": {
+        "en": "by and large",
+        "ja": "「だいたい」のかたい言い方",
+        "ms": "pada keseluruhannya"
+      }
+    },
+    {
+      "id": "ja-c44-124",
+      "text": "なぜ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "why",
+        "ja": "「どうして」の少しかたい言い方",
+        "ms": "mengapa"
+      }
+    },
+    {
+      "id": "ja-c44-125",
+      "text": "〜{室|しつ}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "room, laboratory (in names)",
+        "ja": "「研究室」「会議室」のように、部屋の名前に付ける言葉",
+        "ms": "bilik, makmal (dalam nama)"
+      }
+    },
+    {
+      "id": "ja-c44-126",
+      "text": "に{過|す}ぎません",
+      "pos": "particle",
+      "meaning": {
+        "en": "is no more than",
+        "ja": "それより上ではない、ただそれだけだと言うとき",
+        "ms": "hanyalah … sahaja"
+      },
+      "note": {
+        "en": "Also に{過|す}ぎない. After a noun or the plain form.",
+        "ja": "「に過ぎない」も使います。名詞や普通の形に付けます。",
+        "ms": "Juga に{過|す}ぎない. Selepas kata nama atau bentuk biasa."
+      },
+      "forms": [
+        "に{過|す}ぎない",
+        "に{過|す}ぎず",
+        "に{過|す}ぎなかった"
+      ]
+    },
+    {
+      "id": "ja-c44-127",
+      "text": "まい",
+      "pos": "particle",
+      "meaning": {
+        "en": "surely not; will not",
+        "ja": "「〜ないだろう」「〜ないつもりだ」のかたい言い方",
+        "ms": "tentu tidak; tidak akan"
+      },
+      "note": {
+        "en": "After the dictionary form: あるまい. {食|た}べます verbs often drop る: {忘|わす}れまい.",
+        "ja": "「あるまい」「忘れまい」のように使います。",
+        "ms": "Selepas bentuk kamus: あるまい. Kata kerja jenis {食|た}べます sering tanpa る: {忘|わす}れまい."
+      },
+      "register": "formal"
+    },
+    {
+      "id": "ja-c44-128",
+      "text": "こと‿に",
+      "pos": "particle",
+      "meaning": {
+        "en": "to one's (surprise, regret)",
+        "ja": "自分の気持ちを、文の最初に言うとき",
+        "ms": "yang (mengejutkan) ialah"
+      },
+      "note": {
+        "en": "{驚|おどろ}いた ことに, {残念|ざんねん}な ことに.",
+        "ja": "「驚いたことに」「残念なことに」のように使います。",
+        "ms": "{驚|おどろ}いた ことに, {残念|ざんねん}な ことに."
+      }
+    },
+    {
+      "id": "ja-c44-129",
+      "text": "こと なく",
+      "pos": "particle",
+      "meaning": {
+        "en": "without (ever) doing",
+        "ja": "「〜ないで」のかたい言い方",
+        "ms": "tanpa"
+      },
+      "note": {
+        "en": "After the dictionary form: {休|やす}む ことなく.",
+        "ja": "「休むことなく」のように使います。",
+        "ms": "Selepas bentuk kamus: {休|やす}む ことなく."
+      },
+      "register": "formal"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c44-f01",
+      "pattern": "___に{過|す}ぎません。",
+      "sentences": [
+        {
+          "text": "それ‿は まだ {仮説|かせつ}‿に{過|す}ぎません。",
+          "meaning": {
+            "en": "That is still no more than a hypothesis.",
+            "ja": "新聞に大きく出た話について、研究者が言います",
+            "ms": "Itu masih sekadar hipotesis sahaja."
+          }
+        },
+        {
+          "text": "{成功|せいこう}した‿のは、{100回|ひゃっかい}‿の うち {1回|いっかい}‿に{過|す}ぎません。",
+          "meaning": {
+            "en": "It worked only once in a hundred times.",
+            "ja": "実験の結果を、上司に正直に話します",
+            "ms": "Hanya sekali berjaya daripada seratus kali."
+          }
+        },
+        {
+          "text": "{私|わたし}たち‿が {知|し}って いる‿のは、{宇宙|うちゅう}‿の ごく {一部|いちぶ}‿に{過|す}ぎない。",
+          "meaning": {
+            "en": "What we know is no more than a tiny part of the universe.",
+            "ja": "科学の本の、最初のページの文です",
+            "ms": "Yang kita ketahui hanyalah sebahagian kecil daripada alam semesta."
+          }
+        },
+        {
+          "text": "これ‿は {私|わたし}‿の {推測|すいそく}‿に{過|す}ぎませんが、{原因|げんいん}‿は {温度|おんど}‿だと {思|おも}います。",
+          "meaning": {
+            "en": "This is only my guess, but I think the cause is the temperature.",
+            "ja": "会議で、自信がない意見を言います",
+            "ms": "Ini cuma andaian saya, tetapi saya rasa puncanya ialah suhu."
+          }
+        },
+        {
+          "text": "あ‿の {発見|はっけん}‿は、{偶然|ぐうぜん}‿に{過|す}ぎなかったと {本人|ほんにん}‿は {言|い}って います。",
+          "meaning": {
+            "en": "The person says that discovery was nothing but chance.",
+            "ja": "有名な研究者へのインタビューの話です",
+            "ms": "Orang itu sendiri berkata penemuan tersebut kebetulan sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f02",
+      "pattern": "___と {考|かんが}えられて います。",
+      "sentences": [
+        {
+          "text": "この {星|ほし}‿には、{昔|むかし} {水|みず}‿が あった‿と {考|かんが}えられて います。",
+          "meaning": {
+            "en": "It is thought that this planet once had water.",
+            "ja": "惑星についての番組を見ています",
+            "ms": "Dipercayai planet ini pernah mempunyai air."
+          }
+        },
+        {
+          "text": "{原因|げんいん}‿は、{機械|きかい}‿の {振動|しんどう}‿だと {考|かんが}えられます。",
+          "meaning": {
+            "en": "The cause is thought to be the machine's vibration.",
+            "ja": "工場で故障を調べた人の報告です",
+            "ms": "Puncanya dipercayai ialah getaran mesin."
+          }
+        },
+        {
+          "text": "この {物質|ぶっしつ}‿は、{体|からだ}‿に {無害|むがい}‿だと されて います。",
+          "meaning": {
+            "en": "This substance is held to be harmless to the body.",
+            "ja": "商品の説明書に書いてあります",
+            "ms": "Bahan ini dianggap tidak memudaratkan badan."
+          }
+        },
+        {
+          "text": "{鳥|とり}‿は、この {生|い}き{物|もの}‿から {進化|しんか}した‿と {考|かんが}えられて います。",
+          "meaning": {
+            "en": "Birds are thought to have evolved from this creature.",
+            "ja": "博物館の展示の説明です",
+            "ms": "Burung dipercayai berevolusi daripada haiwan ini."
+          }
+        },
+        {
+          "text": "この {建物|たてもの}‿は、{500年|ごひゃくねん} {前|まえ}‿に {建|た}てられた‿と されて います。",
+          "meaning": {
+            "en": "This building is said to have been built five hundred years ago.",
+            "ja": "観光案内の看板を読みます",
+            "ms": "Bangunan ini dikatakan dibina lima ratus tahun yang lalu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f03",
+      "pattern": "___まい",
+      "sentences": [
+        {
+          "text": "こんな {簡単|かんたん}‿な {間違|まちが}い‿は、もう {二|に}{度|ど}‿と する まい。",
+          "meaning": {
+            "en": "I will never make such a simple mistake again.",
+            "ja": "実験に失敗した夜の日記です",
+            "ms": "Saya tidak akan membuat kesilapan semudah ini lagi."
+          }
+        },
+        {
+          "text": "この {結果|けっか}‿は、{偶然|ぐうぜん}‿では ある まい。",
+          "meaning": {
+            "en": "This result can hardly be a coincidence.",
+            "ja": "同じ数字が何度も出ました",
+            "ms": "Keputusan ini tentu bukan kebetulan."
+          }
+        },
+        {
+          "text": "{同|おな}じ {事故|じこ}‿は、{二|に}{度|ど}‿と {起|お}こる まい。",
+          "meaning": {
+            "en": "The same accident will surely never happen again.",
+            "ja": "安全のための工事が終わりました",
+            "ms": "Kemalangan yang sama pasti tidak akan berulang."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は、この {話|はなし}‿を {信|しん}じる まい。",
+          "meaning": {
+            "en": "He is hardly likely to believe this story.",
+            "ja": "不思議な出来事を、だれに話すか考えます",
+            "ms": "Dia tentu tidak akan percaya cerita ini."
+          }
+        },
+        {
+          "text": "{泣|な}く まいと {思|おも}った‿が、{涙|なみだ}‿が {出|で}て しまった。",
+          "meaning": {
+            "en": "I meant not to cry, but the tears came.",
+            "ja": "長い研究が終わった日のことです",
+            "ms": "Saya cuba untuk tidak menangis, tetapi air mata tetap mengalir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f04",
+      "pattern": "___ことが {明|あき}らかに なりました。",
+      "sentences": [
+        {
+          "text": "{調査|ちょうさ}‿の {結果|けっか}、{湖|みずうみ}‿の {水|みず}‿が {汚|よご}れて いる こと‿が {明|あき}らか‿に なりました。",
+          "meaning": {
+            "en": "The survey made it clear that the lake's water is polluted.",
+            "ja": "環境についての記者発表です",
+            "ms": "Hasil tinjauan menunjukkan dengan jelas bahawa air tasik itu tercemar."
+          }
+        },
+        {
+          "text": "{分析|ぶんせき}‿によって、{二|ふた}つ‿の {物質|ぶっしつ}‿が {同|おな}じ‿である こと‿が {明|あき}らか‿に なりました。",
+          "meaning": {
+            "en": "Analysis showed that the two substances are the same.",
+            "ja": "事件の証拠を調べた報告です",
+            "ms": "Analisis membuktikan bahawa kedua-dua bahan itu sama."
+          }
+        },
+        {
+          "text": "この {薬|くすり}‿に {別|べつ}‿の {作用|さよう}‿が ある こと‿が {明|あき}らか‿に なりました。",
+          "meaning": {
+            "en": "It has become clear that this drug has another effect.",
+            "ja": "医学の雑誌の記事です",
+            "ms": "Terbukti bahawa ubat ini mempunyai kesan lain."
+          }
+        },
+        {
+          "text": "データ‿が {書|か}き{直|なお}されて いた こと‿が {明|あき}らか‿に なりました。",
+          "meaning": {
+            "en": "It came to light that the data had been rewritten.",
+            "ja": "残念なニュースを読みます",
+            "ms": "Terbongkar bahawa data itu telah diubah."
+          }
+        },
+        {
+          "text": "{睡眠|すいみん}‿が {記憶|きおく}‿を {助|たす}ける こと‿が {明|あき}らか‿に なって います。",
+          "meaning": {
+            "en": "It is now clear that sleep helps memory.",
+            "ja": "試験の前の学生に話します",
+            "ms": "Kini jelas bahawa tidur membantu ingatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f05",
+      "pattern": "___、すなわち ___",
+      "sentences": [
+        {
+          "text": "{火星|かせい}、すなわち {地球|ちきゅう}‿の となり‿の {惑星|わくせい}‿です。",
+          "meaning": {
+            "en": "Mars, that is, the planet next to Earth.",
+            "ja": "子どもに、わかりやすく言い換えます",
+            "ms": "Marikh, iaitu planet di sebelah Bumi."
+          }
+        },
+        {
+          "text": "{検証|けんしょう}、すなわち {結果|けっか}‿が {正|ただ}しい‿かどうかを {確|たし}かめる {作業|さぎょう}‿が {必要|ひつよう}‿です。",
+          "meaning": {
+            "en": "Verification, that is, checking whether the result is right, is needed.",
+            "ja": "研究の計画を説明します",
+            "ms": "Pengesahan, iaitu kerja memastikan sama ada hasilnya betul, perlu dibuat."
+          }
+        },
+        {
+          "text": "{液体|えきたい}‿の {重|おも}さ‿は {1キロ|いちキロ}、すなわち {1000グラム|せんグラム}‿です。",
+          "meaning": {
+            "en": "The liquid weighs one kilo, that is, 1,000 grams.",
+            "ja": "測定の結果を言い換えます",
+            "ms": "Berat cecair itu satu kilogram, iaitu 1,000 gram."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {工学|こうがく}、すなわち {物|もの}‿を {作|つく}る ための {学問|がくもん}‿を {学|まな}んで います。",
+          "meaning": {
+            "en": "He is studying engineering, that is, the science of making things.",
+            "ja": "息子の専攻を、祖母に説明します",
+            "ms": "Dia mempelajari kejuruteraan, iaitu ilmu untuk membuat sesuatu."
+          }
+        },
+        {
+          "text": "{失敗|しっぱい}、すなわち {終|お}わり‿だと {考|かんが}えて‿は いけません。",
+          "meaning": {
+            "en": "You mustn't think that failure means the end.",
+            "ja": "落ち込んでいる後輩に言います",
+            "ms": "Jangan anggap kegagalan bermakna tamat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f06",
+      "pattern": "___ことに、",
+      "sentences": [
+        {
+          "text": "{驚|おどろ}いた こと‿に、その {細胞|さいぼう}‿は まだ {生|い}きて いました。",
+          "meaning": {
+            "en": "To our surprise, the cell was still alive.",
+            "ja": "顕微鏡を見た人が、大きい声を出しました",
+            "ms": "Yang mengejutkan, sel itu masih hidup."
+          }
+        },
+        {
+          "text": "{残念|ざんねん}‿な こと‿に、{実験|じっけん}‿は {途中|とちゅう}‿で {中止|ちゅうし}‿に なりました。",
+          "meaning": {
+            "en": "Unfortunately, the experiment was stopped halfway.",
+            "ja": "予算がなくなった話です",
+            "ms": "Malangnya, eksperimen itu dihentikan separuh jalan."
+          }
+        },
+        {
+          "text": "うれしい こと‿に、{2回|にかい}{目|め}‿の {測定|そくてい}でも {同|おな}じ {結果|けっか}‿が {出|で}ました。",
+          "meaning": {
+            "en": "Happily, the second measurement gave the same result.",
+            "ja": "研究室からの、いい知らせです",
+            "ms": "Gembiranya, pengukuran kedua juga memberi hasil yang sama."
+          }
+        },
+        {
+          "text": "{不思議|ふしぎ}‿な こと‿に、{氷|こおり}‿は {水|みず}‿に {浮|う}きます。",
+          "meaning": {
+            "en": "Strangely enough, ice floats on water.",
+            "ja": "コップを見ながら、子どもと話します",
+            "ms": "Anehnya, ais terapung di atas air."
+          }
+        },
+        {
+          "text": "{困|こま}った こと‿に、だれ‿も {使|つか}い{方|かた}‿を {知|し}りません。",
+          "meaning": {
+            "en": "The trouble is that nobody knows how to use it.",
+            "ja": "新しい装置が届きました",
+            "ms": "Masalahnya, tiada siapa tahu cara menggunakannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f07",
+      "pattern": "___ずに {済|す}みました。",
+      "sentences": [
+        {
+          "text": "{部品|ぶひん}‿が {残|のこ}って いた‿ので、{新|あたら}しく {買|か}わずに {済|す}みました。",
+          "meaning": {
+            "en": "There were parts left over, so we got by without buying new ones.",
+            "ja": "予算を心配していました",
+            "ms": "Masih ada komponen yang tinggal, jadi kami tidak perlu membeli yang baharu."
+          }
+        },
+        {
+          "text": "{早|はや}く {気|き}づいた‿ので、{大|おお}きな {事故|じこ}‿に ならずに {済|す}みました。",
+          "meaning": {
+            "en": "We noticed it early, so it didn't turn into a serious accident.",
+            "ja": "機械から変な音がしました",
+            "ms": "Kami menyedarinya awal, jadi ia tidak menjadi kemalangan besar."
+          }
+        },
+        {
+          "text": "{友人|ゆうじん}‿が {手伝|てつだ}って くれて、{夜中|よなか}‿まで {働|はたら}かずに {済|す}みました。",
+          "meaning": {
+            "en": "A friend helped, so I didn't have to work into the night.",
+            "ja": "学会の前の日の話です",
+            "ms": "Kawan membantu, jadi saya tidak perlu bekerja sampai tengah malam."
+          }
+        },
+        {
+          "text": "{先|さき}に {相談|そうだん}して おけば、{後悔|こうかい}せずに {済|す}みます。",
+          "meaning": {
+            "en": "If you ask for advice first, you'll be spared regrets.",
+            "ja": "大きい買い物をする友人に言います",
+            "ms": "Kalau berbincang dahulu, awak tidak akan menyesal."
+          }
+        },
+        {
+          "text": "この {手法|しゅほう}‿なら、{動物|どうぶつ}‿を {使|つか}わずに {済|す}みます。",
+          "meaning": {
+            "en": "With this method there's no need to use animals.",
+            "ja": "新しい実験の、いい点を説明します",
+            "ms": "Dengan kaedah ini, haiwan tidak perlu digunakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c44-f08",
+      "pattern": "___ことなく、",
+      "sentences": [
+        {
+          "text": "{3年|さんねん}、{休|やす}む ことなく {観察|かんさつ}‿を {続|つづ}けました。",
+          "meaning": {
+            "en": "We went on observing for three years without a break.",
+            "ja": "研究者の努力を紹介します",
+            "ms": "Kami meneruskan pemerhatian selama tiga tahun tanpa rehat."
+          }
+        },
+        {
+          "text": "{諦|あきら}める ことなく、{何度|なんど}でも {試|こころ}みて ください。",
+          "meaning": {
+            "en": "Please try as many times as it takes, without giving up.",
+            "ja": "先生が、学生を励まします",
+            "ms": "Cubalah berkali-kali tanpa berputus asa."
+          }
+        },
+        {
+          "text": "この {衛星|えいせい}‿は、{人|ひと}‿の {手|て}‿を {借|か}りる ことなく {動|うご}きます。",
+          "meaning": {
+            "en": "This satellite runs without human help.",
+            "ja": "無人の機械の説明です",
+            "ms": "Satelit ini beroperasi tanpa bantuan manusia."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {理由|りゆう}‿を {言|い}う ことなく、{研究|けんきゅう}{室|しつ}‿を やめました。",
+          "meaning": {
+            "en": "He left the lab without giving a reason.",
+            "ja": "同僚が急にいなくなりました",
+            "ms": "Dia meninggalkan makmal tanpa memberitahu sebabnya."
+          }
+        },
+        {
+          "text": "{形|かたち}‿を {変|か}える ことなく、{軽|かる}く する こと‿に {成功|せいこう}しました。",
+          "meaning": {
+            "en": "We succeeded in making it lighter without changing its shape.",
+            "ja": "新しい素材の発表です",
+            "ms": "Kami berjaya menjadikannya lebih ringan tanpa mengubah bentuknya."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Late in the lab",
+      "ja": "夜の研究室で",
+      "ms": "Lewat malam di makmal"
+    },
+    "lines": [
+      {
+        "id": "ja-c44-s01",
+        "speaker": "リー",
+        "text": "{先生|せんせい}、{昨日|きのう}‿の {液体|えきたい}‿が、{朝|あさ} {見|み}たら {完全|かんぜん}に {固|かた}まって いた‿んです。",
+        "meaning": {
+          "en": "Professor, when I looked this morning, yesterday's liquid had completely set.",
+          "ms": "Profesor, apabila saya lihat pagi tadi, cecair semalam sudah keras sepenuhnya."
+        }
+      },
+      {
+        "id": "ja-c44-s02",
+        "speaker": "{鈴木|すずき}",
+        "text": "{固|かた}まって いた？ {温度|おんど}‿は {変|か}えて いないはず‿ですね。",
+        "meaning": {
+          "en": "Set? You didn't change the temperature, did you?",
+          "ms": "Sudah keras? Suhunya tidak diubah, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "{固|かた}まって いた？ では、{早|はや}く {飲|の}んで ください。",
+            "why": {
+              "en": "It's an experiment, not a drink.",
+              "ja": "実験の液体で、飲み物ではありません。",
+              "ms": "Itu bahan eksperimen, bukan minuman."
+            }
+          },
+          {
+            "text": "{固|かた}まって いた？ {予定通|よていどお}り‿ですね。よく できました。",
+            "why": {
+              "en": "She says it as a surprise; it was not the plan.",
+              "ja": "リーさんは驚いています。予定とはちがう結果です。",
+              "ms": "Dia terkejut; itu bukan seperti yang dirancang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s03",
+        "speaker": "リー",
+        "text": "はい。{困|こま}った こと‿に、{原因|げんいん}‿が わからない‿んです。{記録|きろく}‿も {見|み}{直|なお}しました‿が。",
+        "meaning": {
+          "en": "That's right. The trouble is, I can't find the cause. I went over the records too.",
+          "ms": "Ya. Masalahnya, saya tidak tahu puncanya. Rekod pun sudah saya semak semula."
+        },
+        "wrong": [
+          {
+            "text": "はい。{困|こま}る まいに、{原因|げんいん}‿が わからない‿んです。",
+            "why": {
+              "en": "It's {困|こま}った ことに; まい means “surely not”.",
+              "ja": "「困ったことに」が正しいです。「まい」は「〜ないだろう」の意味です。",
+              "ms": "Yang betul {困|こま}った ことに; まい bermaksud “tentu tidak”."
+            }
+          },
+          {
+            "text": "はい。うれしい こと‿に、{原因|げんいん}‿が わからない‿んです。",
+            "why": {
+              "en": "Not knowing the cause is nothing to be glad about here.",
+              "ja": "原因がわからないのは、うれしいことではありません。",
+              "ms": "Tidak tahu punca bukan perkara yang menggembirakan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s04",
+        "speaker": "{鈴木|すずき}",
+        "text": "{夜|よる}‿の うち‿に、{何|なに}か {変|か}わった こと‿は ありませんでした‿か。",
+        "meaning": {
+          "en": "Did anything unusual happen during the night?",
+          "ms": "Ada apa-apa yang luar biasa berlaku pada waktu malam?"
+        },
+        "wrong": [
+          {
+            "text": "{夜|よる}‿の うち‿に、よく {眠|ねむ}れました‿か。",
+            "why": {
+              "en": "He is asking about the experiment, not about her sleep.",
+              "ja": "実験の話で、睡眠の話ではありません。",
+              "ms": "Dia bertanya tentang eksperimen, bukan tidur."
+            }
+          },
+          {
+            "text": "{夜|よる}‿の うち‿に、もう {論文|ろんぶん}‿を {発表|はっぴょう}しました‿か。",
+            "why": {
+              "en": "Nothing is ready to publish yet.",
+              "ja": "まだ発表できる段階ではありません。",
+              "ms": "Belum ada apa-apa untuk diterbitkan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s05",
+        "speaker": "リー",
+        "text": "そう {言|い}えば、{窓|まど}‿が {少|すこ}し {開|あ}いて いました。{光|ひかり}‿が {当|あ}たって いた‿のかもしれません。",
+        "meaning": {
+          "en": "Now that you mention it, the window was a little open. Light may have been falling on it.",
+          "ms": "Oh ya, tingkap terbuka sedikit. Mungkin ada cahaya yang mengenainya."
+        },
+        "wrong": [
+          {
+            "text": "そう {言|い}えば、{昼|ひる}ごはん‿は カレー‿でした。",
+            "why": {
+              "en": "Lunch has nothing to do with the liquid.",
+              "ja": "昼ごはんは、液体と関係がありません。",
+              "ms": "Makan tengah hari tiada kaitan dengan cecair itu."
+            }
+          },
+          {
+            "text": "そう {言|い}えば、{窓|まど}‿は {完全|かんぜん}に {閉|し}まって いました。だから {光|ひかり}‿が {当|あ}たった‿んです。",
+            "why": {
+              "en": "With the window shut and covered, that would not explain it.",
+              "ja": "窓が閉まっていたなら、説明になりません。",
+              "ms": "Kalau tingkap tertutup, itu tidak menerangkan apa-apa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s06",
+        "speaker": "{鈴木|すずき}",
+        "text": "{光|ひかり}‿ですか。{面白|おもしろ}い {仮説|かせつ}‿ですね。ただ、{1回|いっかい}‿だけなら {偶然|ぐうぜん}‿に{過|す}ぎません。",
+        "meaning": {
+          "en": "Light? An interesting hypothesis. But if it happened only once, it is no more than chance.",
+          "ms": "Cahaya? Hipotesis yang menarik. Tetapi kalau sekali sahaja, itu kebetulan semata-mata."
+        },
+        "wrong": [
+          {
+            "text": "{光|ひかり}‿ですか。では、もう {証明|しょうめい}されました‿ね。",
+            "why": {
+              "en": "One night's result proves nothing yet.",
+              "ja": "1回の結果では、まだ証明になりません。",
+              "ms": "Hasil satu malam belum membuktikan apa-apa."
+            }
+          },
+          {
+            "text": "{光|ひかり}‿ですか。{偶然|ぐうぜん}‿が {過|す}ぎません。",
+            "why": {
+              "en": "It's に{過|す}ぎません, after a noun: {偶然|ぐうぜん}に{過|す}ぎません.",
+              "ja": "名詞の後は「に過ぎません」です。",
+              "ms": "Selepas kata nama: に{過|す}ぎません, iaitu {偶然|ぐうぜん}に{過|す}ぎません."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s07",
+        "speaker": "リー",
+        "text": "では、{今晩|こんばん}‿から {条件|じょうけん}‿を {分|わ}けて、もう {一度|いちど} {再現|さいげん}して みます。",
+        "meaning": {
+          "en": "Then from tonight I'll separate the conditions and try to reproduce it.",
+          "ms": "Kalau begitu, mulai malam ini saya akan asingkan syaratnya dan cuba menghasilkannya semula."
+        },
+        "wrong": [
+          {
+            "text": "では、もう {実験|じっけん}‿は やめて、{結果|けっか}‿だけを {書|か}きます。",
+            "why": {
+              "en": "Without checking, there is nothing sound to write.",
+              "ja": "確かめないで、結果を書くことはできません。",
+              "ms": "Tanpa pengesahan, tiada apa yang boleh ditulis."
+            }
+          },
+          {
+            "text": "では、{今晩|こんばん}‿から {条件|じょうけん}‿を {全部|ぜんぶ} {変|か}えて みます。",
+            "why": {
+              "en": "If everything changes at once, you can't tell what did it.",
+              "ja": "全部を変えると、何が原因かわかりません。",
+              "ms": "Kalau semuanya diubah serentak, puncanya tidak dapat diketahui."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s08",
+        "speaker": "{鈴木|すずき}",
+        "text": "いい‿ですね。{焦|あせ}る ことなく、{一|ひと}つ‿ずつ {検証|けんしょう}しましょう。",
+        "meaning": {
+          "en": "Good. Let's verify it one step at a time, without rushing.",
+          "ms": "Bagus. Mari kita sahkan satu demi satu tanpa tergesa-gesa."
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。{焦|あせ}った ことなく、{検証|けんしょう}しましょう。",
+            "why": {
+              "en": "ことなく takes the dictionary form: {焦|あせ}る ことなく.",
+              "ja": "「ことなく」の前は「焦る」です。",
+              "ms": "Sebelum ことなく, bentuk kamus: {焦|あせ}る ことなく."
+            }
+          },
+          {
+            "text": "いい‿ですね。{検証|けんしょう}する ことなく、すぐ‿に {発表|はっぴょう}しましょう。",
+            "why": {
+              "en": "That would skip the very step they need.",
+              "ja": "必要な検証をしないことになります。",
+              "ms": "Itu melangkau langkah yang paling penting."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s09",
+        "speaker": "リー",
+        "text": "はい。もし {本当|ほんとう}‿なら、{熱|ねつ}‿を {使|つか}わずに {済|す}みます。{画期的|かっきてき}‿ですよね。",
+        "meaning": {
+          "en": "Yes. If it's true, we won't need heat at all. That would be groundbreaking.",
+          "ms": "Ya. Kalau benar, kita tidak perlu menggunakan haba. Itu revolusioner, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "はい。もし {本当|ほんとう}‿なら、{熱|ねつ}‿を {使|つか}って {済|す}みます。",
+            "why": {
+              "en": "“Without needing to” is {使|つか}わずに {済|す}みます.",
+              "ja": "「使わなくてもいい」は「使わずに済みます」です。",
+              "ms": "“Tidak perlu guna” ialah {使|つか}わずに {済|す}みます."
+            }
+          },
+          {
+            "text": "はい。もし {本当|ほんとう}‿なら、とても {困|こま}ります。",
+            "why": {
+              "en": "A way that saves heat would be good news.",
+              "ja": "熱を使わない方法なら、いい知らせです。",
+              "ms": "Kaedah yang menjimatkan haba ialah berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c44-s10",
+        "speaker": "{鈴木|すずき}",
+        "text": "ええ。でも、{大|おお}きな {夢|ゆめ}‿は、{確|たし}かめて‿から {見|み}ましょう。",
+        "meaning": {
+          "en": "It would. But let's save the big dreams until we have checked.",
+          "ms": "Ya. Tetapi simpan dahulu impian besar itu sehingga kita sahkannya."
+        },
+        "wrong": [
+          {
+            "text": "ええ。だから、{今|いま}すぐ {記者|きしゃ}‿に {連絡|れんらく}しましょう。",
+            "why": {
+              "en": "He wants to check before telling anyone.",
+              "ja": "先生は、先に確かめたいと考えています。",
+              "ms": "Dia mahu mengesahkannya dahulu."
+            }
+          },
+          {
+            "text": "ええ。{夢|ゆめ}‿の {話|はなし}‿は、もう {忘|わす}れました。",
+            "why": {
+              "en": "He is encouraging her, not dismissing her.",
+              "ja": "先生は励ましているので、合いません。",
+              "ms": "Dia sedang memberi galakan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c44-001",
+      "ja-c44-002",
+      "ja-c44-003",
+      "ja-c44-005",
+      "ja-c44-006",
+      "ja-c44-009",
+      "ja-c44-011",
+      "ja-c44-012",
+      "ja-c44-013",
+      "ja-c44-015",
+      "ja-c44-020",
+      "ja-c44-021",
+      "ja-c44-022",
+      "ja-c44-023",
+      "ja-c44-025",
+      "ja-c44-026",
+      "ja-c44-028",
+      "ja-c44-032",
+      "ja-c44-033",
+      "ja-c44-038",
+      "ja-c44-041",
+      "ja-c44-049",
+      "ja-c44-050",
+      "ja-c44-052",
+      "ja-c44-053",
+      "ja-c44-058",
+      "ja-c44-059",
+      "ja-c44-060",
+      "ja-c44-061",
+      "ja-c44-064",
+      "ja-c44-065",
+      "ja-c44-068",
+      "ja-c44-071",
+      "ja-c44-073",
+      "ja-c44-079",
+      "ja-c44-080",
+      "ja-c44-082",
+      "ja-c44-089",
+      "ja-c44-093",
+      "ja-c44-098",
+      "ja-c44-099",
+      "ja-c44-100",
+      "ja-c44-102",
+      "ja-c44-103",
+      "ja-c44-106",
+      "ja-c44-108",
+      "ja-c44-112",
+      "ja-c44-116",
+      "ja-c44-117",
+      "ja-c44-119",
+      "ja-c44-122",
+      "ja-c44-126",
+      "ja-c44-127",
+      "ja-c44-128",
+      "ja-c44-129"
+    ],
+    "patterns": [
+      "ja-c44-f01",
+      "ja-c44-f02",
+      "ja-c44-f03",
+      "ja-c44-f04",
+      "ja-c44-f05",
+      "ja-c44-f06",
+      "ja-c44-f07",
+      "ja-c44-f08"
+    ]
+  }
+}

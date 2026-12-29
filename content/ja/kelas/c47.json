@@ -1,0 +1,2085 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c47",
+  "chapter": 47,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{最初|さいしょ}‿の {一|いち}ページ",
+    "ja": "本と文学",
+    "ms": "Halaman pertama"
+  },
+  "can": {
+    "en": "Read the opening of a story, say what a book made you feel, retell a plot, and recommend a book to a friend.",
+    "ja": "物語の始まりを読み、本から感じたことを話し、筋を伝え、友人に本をすすめることができます。",
+    "ms": "Membaca permulaan sebuah cerita, menyatakan perasaan terhadap buku, menceritakan jalan cerita, dan mengesyorkan buku."
+  },
+  "cards": [
+    {
+      "id": "ja-c47-001",
+      "text": "{連載|れんさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "serial (in a magazine)",
+        "ja": "雑誌などに、続けて何回も載せること",
+        "ms": "siri bersambung"
+      },
+      "note": {
+        "en": "Add します: {連載|れんさい}します.",
+        "ja": "「{連載|れんさい}します」と使います。",
+        "ms": "Tambah します: {連載|れんさい}します."
+      }
+    },
+    {
+      "id": "ja-c47-002",
+      "text": "{怪物|かいぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "monster",
+        "ja": "力が強くて、恐ろしい生き物",
+        "ms": "raksasa"
+      }
+    },
+    {
+      "id": "ja-c47-003",
+      "text": "{魔女|まじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "witch",
+        "ja": "物語に出てくる、不思議な力を持つ女の人",
+        "ms": "ahli sihir wanita"
+      }
+    },
+    {
+      "id": "ja-c47-004",
+      "text": "{天使|てんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "angel",
+        "ja": "神の使い。やさしい人の例え",
+        "ms": "malaikat"
+      }
+    },
+    {
+      "id": "ja-c47-005",
+      "text": "{悪魔|あくま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "devil",
+        "ja": "人を悪い方へ誘うもの",
+        "ms": "syaitan"
+      }
+    },
+    {
+      "id": "ja-c47-006",
+      "text": "{悲劇|ひげき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tragedy",
+        "ja": "悲しい終わり方をする物語や出来事",
+        "ms": "tragedi"
+      }
+    },
+    {
+      "id": "ja-c47-007",
+      "text": "{勇者|ゆうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hero, brave one",
+        "ja": "物語の中で、恐れないで戦う人",
+        "ms": "wira"
+      }
+    },
+    {
+      "id": "ja-c47-008",
+      "text": "{文学|ぶんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "literature",
+        "ja": "小説や詩など、言葉で作る芸術",
+        "ms": "kesusasteraan"
+      }
+    },
+    {
+      "id": "ja-c47-009",
+      "text": "{小説|しょうせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "novel",
+        "ja": "人や出来事を書いた、長い物語",
+        "ms": "novel"
+      }
+    },
+    {
+      "id": "ja-c47-010",
+      "text": "{短編|たんぺん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "short story",
+        "ja": "短い小説",
+        "ms": "cerpen"
+      }
+    },
+    {
+      "id": "ja-c47-011",
+      "text": "エッセイ",
+      "pos": "noun",
+      "meaning": {
+        "en": "essay",
+        "ja": "思ったことを、自由に書いた文",
+        "ms": "esei"
+      }
+    },
+    {
+      "id": "ja-c47-012",
+      "text": "{詩|し}",
+      "pos": "noun",
+      "meaning": {
+        "en": "poem",
+        "ja": "気持ちなどを、短い言葉で表した文",
+        "ms": "sajak"
+      }
+    },
+    {
+      "id": "ja-c47-013",
+      "text": "{古典|こてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the classics, classic work",
+        "ja": "昔に書かれて、今も読まれる作品",
+        "ms": "karya klasik"
+      }
+    },
+    {
+      "id": "ja-c47-014",
+      "text": "{名作|めいさく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "masterpiece",
+        "ja": "とてもすぐれた、有名な作品",
+        "ms": "karya agung"
+      }
+    },
+    {
+      "id": "ja-c47-015",
+      "text": "{傑作|けっさく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "masterwork",
+        "ja": "特にすぐれた作品",
+        "ms": "karya terbaik"
+      }
+    },
+    {
+      "id": "ja-c47-016",
+      "text": "{続編|ぞくへん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sequel",
+        "ja": "前の話の続きを書いた作品",
+        "ms": "sambungan (karya)"
+      }
+    },
+    {
+      "id": "ja-c47-017",
+      "text": "{文庫|ぶんこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "small paperback edition",
+        "ja": "小さくて安い形の本",
+        "ms": "edisi poket"
+      }
+    },
+    {
+      "id": "ja-c47-018",
+      "text": "{単行本|たんこうぼん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "single-volume book",
+        "ja": "1冊だけで出される本",
+        "ms": "buku tunggal"
+      }
+    },
+    {
+      "id": "ja-c47-019",
+      "text": "{新刊|しんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new book",
+        "ja": "新しく出た本",
+        "ms": "buku baharu"
+      }
+    },
+    {
+      "id": "ja-c47-020",
+      "text": "{書店|しょてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bookshop",
+        "ja": "本を売る店",
+        "ms": "kedai buku"
+      }
+    },
+    {
+      "id": "ja-c47-021",
+      "text": "{書籍|しょせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "books",
+        "ja": "「本」のかたい言い方",
+        "ms": "buku-buku"
+      }
+    },
+    {
+      "id": "ja-c47-022",
+      "text": "{出版|しゅっぱん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "publishing",
+        "ja": "本や雑誌を作って、世に出すこと",
+        "ms": "penerbitan"
+      },
+      "note": {
+        "en": "Add します: {出版|しゅっぱん}します.",
+        "ja": "「{出版|しゅっぱん}します」と使います。",
+        "ms": "Tambah します: {出版|しゅっぱん}します."
+      }
+    },
+    {
+      "id": "ja-c47-023",
+      "text": "{編集|へんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "editing",
+        "ja": "文や写真を集めて、本などにまとめること",
+        "ms": "penyuntingan"
+      },
+      "note": {
+        "en": "Add します: {編集|へんしゅう}します.",
+        "ja": "「{編集|へんしゅう}します」と使います。",
+        "ms": "Tambah します: {編集|へんしゅう}します."
+      }
+    },
+    {
+      "id": "ja-c47-024",
+      "text": "{原稿|げんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "manuscript",
+        "ja": "本にする前の、書いた文",
+        "ms": "manuskrip"
+      }
+    },
+    {
+      "id": "ja-c47-025",
+      "text": "{著者|ちょしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "author",
+        "ja": "その本を書いた人",
+        "ms": "pengarang"
+      }
+    },
+    {
+      "id": "ja-c47-026",
+      "text": "{著書|ちょしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "written work",
+        "ja": "その人が書いた本",
+        "ms": "karya tulisan"
+      }
+    },
+    {
+      "id": "ja-c47-027",
+      "text": "{題名|だいめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "title",
+        "ja": "本や曲などの名前",
+        "ms": "judul"
+      }
+    },
+    {
+      "id": "ja-c47-028",
+      "text": "{題|だい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "title, subject",
+        "ja": "作品や話に付ける名前",
+        "ms": "tajuk"
+      }
+    },
+    {
+      "id": "ja-c47-029",
+      "text": "{題材|だいざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "subject matter",
+        "ja": "作品のもとになる材料",
+        "ms": "bahan cerita"
+      }
+    },
+    {
+      "id": "ja-c47-030",
+      "text": "{章|しょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chapter",
+        "ja": "長い文を、大きく分けた一つ",
+        "ms": "bab"
+      }
+    },
+    {
+      "id": "ja-c47-031",
+      "text": "{節|せつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "section, verse",
+        "ja": "章を、小さく分けた一つ",
+        "ms": "bahagian, rangkap"
+      }
+    },
+    {
+      "id": "ja-c47-032",
+      "text": "{引用|いんよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "quotation",
+        "ja": "人の言葉や文を、自分の文に使うこと",
+        "ms": "petikan"
+      },
+      "note": {
+        "en": "Add します: {引用|いんよう}します.",
+        "ja": "「{引用|いんよう}します」と使います。",
+        "ms": "Tambah します: {引用|いんよう}します."
+      }
+    },
+    {
+      "id": "ja-c47-033",
+      "text": "{筋|すじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plot, line",
+        "ja": "話の、始まりから終わりまでの流れ",
+        "ms": "jalan cerita"
+      }
+    },
+    {
+      "id": "ja-c47-034",
+      "text": "{結末|けつまつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ending",
+        "ja": "物語や出来事の終わり",
+        "ms": "penamat"
+      }
+    },
+    {
+      "id": "ja-c47-035",
+      "text": "{場面|ばめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scene",
+        "ja": "物語などの、一つの場所での出来事",
+        "ms": "babak"
+      }
+    },
+    {
+      "id": "ja-c47-036",
+      "text": "{舞台|ぶたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stage, setting",
+        "ja": "劇をする所。物語が起こる所",
+        "ms": "pentas, latar"
+      }
+    },
+    {
+      "id": "ja-c47-037",
+      "text": "{主役|しゅやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leading role",
+        "ja": "物語や劇の、いちばん中心の役",
+        "ms": "watak utama"
+      }
+    },
+    {
+      "id": "ja-c47-038",
+      "text": "{悪役|あくやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "villain",
+        "ja": "物語や劇の、悪い人の役",
+        "ms": "watak jahat"
+      }
+    },
+    {
+      "id": "ja-c47-039",
+      "text": "{描写|びょうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "description, depiction",
+        "ja": "様子を、目に見えるように書くこと",
+        "ms": "gambaran"
+      },
+      "note": {
+        "en": "Add します: {描写|びょうしゃ}します.",
+        "ja": "「{描写|びょうしゃ}します」と使います。",
+        "ms": "Tambah します: {描写|びょうしゃ}します."
+      }
+    },
+    {
+      "id": "ja-c47-040",
+      "text": "{台詞|せりふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "line (in a play), words",
+        "ja": "劇や物語で、人が話す言葉",
+        "ms": "dialog, skrip"
+      }
+    },
+    {
+      "id": "ja-c47-041",
+      "text": "{運命|うんめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fate",
+        "ja": "人の力では、変えられない流れ",
+        "ms": "takdir"
+      }
+    },
+    {
+      "id": "ja-c47-042",
+      "text": "{死|し}",
+      "pos": "noun",
+      "meaning": {
+        "en": "death",
+        "ja": "命が終わること",
+        "ms": "kematian"
+      }
+    },
+    {
+      "id": "ja-c47-043",
+      "text": "{生|せい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life, being alive",
+        "ja": "生きていること",
+        "ms": "kehidupan"
+      }
+    },
+    {
+      "id": "ja-c47-044",
+      "text": "{生涯|しょうがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lifetime",
+        "ja": "生まれてから死ぬまで",
+        "ms": "seumur hidup"
+      }
+    },
+    {
+      "id": "ja-c47-045",
+      "text": "{青春|せいしゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "youth",
+        "ja": "若くて、元気な時代",
+        "ms": "zaman muda"
+      }
+    },
+    {
+      "id": "ja-c47-046",
+      "text": "{初恋|はつこい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "first love",
+        "ja": "初めて、人を好きになること",
+        "ms": "cinta pertama"
+      }
+    },
+    {
+      "id": "ja-c47-047",
+      "text": "{別|わか}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "parting",
+        "ja": "人と別れること",
+        "ms": "perpisahan"
+      }
+    },
+    {
+      "id": "ja-c47-048",
+      "text": "{出会|であ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "encounter",
+        "ja": "初めて人や物に会うこと",
+        "ms": "pertemuan"
+      }
+    },
+    {
+      "id": "ja-c47-049",
+      "text": "{夕日|ゆうひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evening sun",
+        "ja": "夕方の、沈む太陽",
+        "ms": "matahari petang"
+      }
+    },
+    {
+      "id": "ja-c47-050",
+      "text": "{夕焼|ゆうや}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "sunset glow",
+        "ja": "夕方、空が赤くなること",
+        "ms": "langit senja"
+      }
+    },
+    {
+      "id": "ja-c47-051",
+      "text": "{夜明|よあ}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "dawn",
+        "ja": "朝が来て、明るくなるころ",
+        "ms": "fajar"
+      }
+    },
+    {
+      "id": "ja-c47-052",
+      "text": "{真夜中|まよなか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "middle of the night",
+        "ja": "夜の、いちばん遅い時間",
+        "ms": "tengah malam"
+      }
+    },
+    {
+      "id": "ja-c47-053",
+      "text": "{暗闇|くらやみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "darkness",
+        "ja": "光がなくて、暗い所",
+        "ms": "kegelapan"
+      }
+    },
+    {
+      "id": "ja-c47-054",
+      "text": "{闇|やみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the dark",
+        "ja": "光が全くないこと",
+        "ms": "gelap gelita"
+      }
+    },
+    {
+      "id": "ja-c47-055",
+      "text": "{星空|ほしぞら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "starry sky",
+        "ja": "星がたくさん見える空",
+        "ms": "langit berbintang"
+      }
+    },
+    {
+      "id": "ja-c47-056",
+      "text": "{虹|にじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rainbow",
+        "ja": "雨の後、空に見える七色の橋のような光",
+        "ms": "pelangi"
+      }
+    },
+    {
+      "id": "ja-c47-057",
+      "text": "{峠|とうげ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mountain pass",
+        "ja": "山道の、いちばん高い所",
+        "ms": "genting"
+      }
+    },
+    {
+      "id": "ja-c47-058",
+      "text": "{谷|たに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "valley",
+        "ja": "山と山の間の、低い所",
+        "ms": "lembah"
+      }
+    },
+    {
+      "id": "ja-c47-059",
+      "text": "{丘|おか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hill",
+        "ja": "山より低い、少し高い所",
+        "ms": "bukit kecil"
+      }
+    },
+    {
+      "id": "ja-c47-060",
+      "text": "{小川|おがわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brook",
+        "ja": "小さい川",
+        "ms": "anak sungai"
+      }
+    },
+    {
+      "id": "ja-c47-061",
+      "text": "{泉|いずみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spring (of water)",
+        "ja": "地面から、水が出てくる所",
+        "ms": "mata air"
+      }
+    },
+    {
+      "id": "ja-c47-062",
+      "text": "{小屋|こや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hut",
+        "ja": "小さくて、簡単な家",
+        "ms": "pondok"
+      }
+    },
+    {
+      "id": "ja-c47-063",
+      "text": "{予感|よかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "premonition",
+        "ja": "何かが起こりそうだと、感じること",
+        "ms": "firasat"
+      },
+      "note": {
+        "en": "Add します: {予感|よかん}します.",
+        "ja": "「{予感|よかん}します」と使います。",
+        "ms": "Tambah します: {予感|よかん}します."
+      }
+    },
+    {
+      "id": "ja-c47-064",
+      "text": "{幻|まぼろし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "phantom, vision",
+        "ja": "本当はないのに、見えるもの",
+        "ms": "bayangan khayalan"
+      }
+    },
+    {
+      "id": "ja-c47-065",
+      "text": "{想像|そうぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "imagination",
+        "ja": "見ていないことを、頭の中で考えること",
+        "ms": "khayalan, bayangan"
+      },
+      "note": {
+        "en": "Add します: {想像|そうぞう}します.",
+        "ja": "「{想像|そうぞう}します」と使います。",
+        "ms": "Tambah します: {想像|そうぞう}します."
+      }
+    },
+    {
+      "id": "ja-c47-066",
+      "text": "{書評|しょひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "book review",
+        "ja": "本を読んで、よさなどを書いた文",
+        "ms": "ulasan buku"
+      }
+    },
+    {
+      "id": "ja-c47-067",
+      "text": "{男|おとこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "man",
+        "ja": "大人の、男の人",
+        "ms": "lelaki"
+      }
+    },
+    {
+      "id": "ja-c47-068",
+      "text": "{評論|ひょうろん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "criticism, review essay",
+        "ja": "作品などのよさや意味を、論じること",
+        "ms": "ulasan kritis"
+      },
+      "note": {
+        "en": "Add します: {評論|ひょうろん}します.",
+        "ja": "「{評論|ひょうろん}します」と使います。",
+        "ms": "Tambah します: {評論|ひょうろん}します."
+      }
+    },
+    {
+      "id": "ja-c47-069",
+      "text": "{批評|ひひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "critique",
+        "ja": "よい所と悪い所を、言うこと",
+        "ms": "kritikan"
+      },
+      "note": {
+        "en": "Add します: {批評|ひひょう}します.",
+        "ja": "「{批評|ひひょう}します」と使います。",
+        "ms": "Tambah します: {批評|ひひょう}します."
+      }
+    },
+    {
+      "id": "ja-c47-070",
+      "text": "{老人|ろうじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "old person",
+        "ja": "年を取った人",
+        "ms": "orang tua"
+      }
+    },
+    {
+      "id": "ja-c47-071",
+      "text": "{一晩|ひとばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one night, overnight",
+        "ja": "夜から、朝までの間",
+        "ms": "satu malam, semalaman"
+      }
+    },
+    {
+      "id": "ja-c47-072",
+      "text": "{去|さ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave, go away",
+        "ja": "その場所から、いなくなること",
+        "ms": "pergi meninggalkan"
+      }
+    },
+    {
+      "id": "ja-c47-073",
+      "text": "{抱|だ}きしめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hug, hold tight",
+        "ja": "両手で、強く抱くこと",
+        "ms": "memeluk erat"
+      }
+    },
+    {
+      "id": "ja-c47-074",
+      "text": "{思|おも}い{浮|う}かべます",
+      "pos": "verb",
+      "meaning": {
+        "en": "picture, call to mind",
+        "ja": "頭の中に、様子を出すこと",
+        "ms": "membayangkan"
+      }
+    },
+    {
+      "id": "ja-c47-075",
+      "text": "{読|よ}み{返|かえ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "read again",
+        "ja": "一度読んだ物を、また読むこと",
+        "ms": "membaca semula"
+      }
+    },
+    {
+      "id": "ja-c47-076",
+      "text": "{読|よ}み{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "read aloud",
+        "ja": "声に出して、読むこと",
+        "ms": "membaca dengan kuat"
+      }
+    },
+    {
+      "id": "ja-c47-077",
+      "text": "{読|よ}み{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "read (a meaning) from",
+        "ja": "文や様子から、意味を知ること",
+        "ms": "memahami daripada bacaan"
+      }
+    },
+    {
+      "id": "ja-c47-078",
+      "text": "{書|か}き{直|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "rewrite",
+        "ja": "もう一度、書くこと",
+        "ms": "menulis semula"
+      }
+    },
+    {
+      "id": "ja-c47-079",
+      "text": "{没頭|ぼっとう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be absorbed in",
+        "ja": "ほかのことを忘れて、一つのことをすること",
+        "ms": "tenggelam dalam, asyik"
+      },
+      "forms": [
+        "{没頭|ぼっとう}"
+      ]
+    },
+    {
+      "id": "ja-c47-080",
+      "text": "{見上|みあ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "look up at",
+        "ja": "下から、上の方を見ること",
+        "ms": "mendongak"
+      }
+    },
+    {
+      "id": "ja-c47-081",
+      "text": "{見下|みお}ろします",
+      "pos": "verb",
+      "meaning": {
+        "en": "look down on",
+        "ja": "上から、下の方を見ること",
+        "ms": "memandang ke bawah"
+      }
+    },
+    {
+      "id": "ja-c47-082",
+      "text": "{見|み}{渡|わた}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "look out over",
+        "ja": "広く、遠くまで見ること",
+        "ms": "memandang sekeliling"
+      }
+    },
+    {
+      "id": "ja-c47-083",
+      "text": "{見失|みうしな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose sight of",
+        "ja": "見えていた物が、どこか分からなくなること",
+        "ms": "hilang daripada pandangan"
+      }
+    },
+    {
+      "id": "ja-c47-084",
+      "text": "{振|ふ}り{向|む}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn round",
+        "ja": "後ろの方を、見ること",
+        "ms": "menoleh"
+      }
+    },
+    {
+      "id": "ja-c47-085",
+      "text": "{追|お}いかけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "chase",
+        "ja": "前の物に着こうとして、急いで行くこと",
+        "ms": "mengejar"
+      }
+    },
+    {
+      "id": "ja-c47-086",
+      "text": "{追|お}いつきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "catch up with",
+        "ja": "前を行く物に、並ぶこと",
+        "ms": "mengejar hingga dapat"
+      }
+    },
+    {
+      "id": "ja-c47-087",
+      "text": "{追|お}い{越|こ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "overtake",
+        "ja": "前を行く物より、先に行くこと",
+        "ms": "memotong"
+      }
+    },
+    {
+      "id": "ja-c47-088",
+      "text": "{追|お}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "follow, pursue",
+        "ja": "後から付いて行くこと",
+        "ms": "mengejar, mengikuti"
+      }
+    },
+    {
+      "id": "ja-c47-089",
+      "text": "{蘇|よみがえ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "come back to life",
+        "ja": "死んだ物や忘れたことが、戻ってくること",
+        "ms": "hidup semula"
+      }
+    },
+    {
+      "id": "ja-c47-090",
+      "text": "{生|い}き{延|の}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "survive",
+        "ja": "危ない所を助かって、生きること",
+        "ms": "terus hidup"
+      }
+    },
+    {
+      "id": "ja-c47-091",
+      "text": "{暮|く}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "grow dark, draw to a close",
+        "ja": "日が沈んで、暗くなること",
+        "ms": "menjadi gelap, berakhir"
+      }
+    },
+    {
+      "id": "ja-c47-092",
+      "text": "{昇|のぼ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "rise (the sun)",
+        "ja": "太陽などが、上に上がること",
+        "ms": "terbit, naik"
+      }
+    },
+    {
+      "id": "ja-c47-093",
+      "text": "{舞|ま}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "dance, flutter",
+        "ja": "踊ること。空中を、軽く動くこと",
+        "ms": "menari, berterbangan"
+      }
+    },
+    {
+      "id": "ja-c47-094",
+      "text": "{淡|あわ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "faint, pale",
+        "ja": "色や気持ちなどが、薄いようす",
+        "ms": "pudar, samar"
+      }
+    },
+    {
+      "id": "ja-c47-095",
+      "text": "{眩|まぶ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "dazzling",
+        "ja": "光が強くて、見ていられないようす",
+        "ms": "menyilaukan"
+      }
+    },
+    {
+      "id": "ja-c47-096",
+      "text": "{生々|なまなま}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "vivid, raw",
+        "ja": "今、目の前にあるように感じるようす",
+        "ms": "segar dan nyata"
+      }
+    },
+    {
+      "id": "ja-c47-097",
+      "text": "{鮮|あざ}やか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "vivid, bright",
+        "ja": "色や形が、はっきりして美しいようす",
+        "ms": "terang, jelas"
+      }
+    },
+    {
+      "id": "ja-c47-098",
+      "text": "ひそか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "secret",
+        "ja": "人に知られないようにするようす",
+        "ms": "rahsia, diam-diam"
+      }
+    },
+    {
+      "id": "ja-c47-099",
+      "text": "{静寂|せいじゃく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "silence, stillness",
+        "ja": "音がなくて、とても静かなようす",
+        "ms": "sunyi sepi"
+      }
+    },
+    {
+      "id": "ja-c47-100",
+      "text": "{退屈|たいくつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "boring",
+        "ja": "することがなくて、おもしろくないようす",
+        "ms": "membosankan"
+      }
+    },
+    {
+      "id": "ja-c47-101",
+      "text": "{残酷|ざんこく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "cruel",
+        "ja": "人を苦しめても、平気なようす",
+        "ms": "kejam"
+      }
+    },
+    {
+      "id": "ja-c47-102",
+      "text": "{悲惨|ひさん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "wretched, tragic",
+        "ja": "見ていられないほど、悲しいようす",
+        "ms": "menyayat hati"
+      }
+    },
+    {
+      "id": "ja-c47-103",
+      "text": "{哀|あわ}れ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "pitiful",
+        "ja": "かわいそうだと思うようす",
+        "ms": "menyedihkan"
+      }
+    },
+    {
+      "id": "ja-c47-104",
+      "text": "{滑稽|こっけい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "comical",
+        "ja": "おかしくて、笑いたくなるようす",
+        "ms": "melucukan"
+      }
+    },
+    {
+      "id": "ja-c47-105",
+      "text": "{奇妙|きみょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "strange",
+        "ja": "普通とちがって、不思議なようす",
+        "ms": "pelik"
+      }
+    },
+    {
+      "id": "ja-c47-106",
+      "text": "{不気味|ぶきみ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "eerie",
+        "ja": "何となく恐ろしいようす",
+        "ms": "menyeramkan"
+      }
+    },
+    {
+      "id": "ja-c47-107",
+      "text": "{真|ま}っ{赤|か}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "bright red",
+        "ja": "とても赤いようす",
+        "ms": "merah menyala"
+      }
+    },
+    {
+      "id": "ja-c47-108",
+      "text": "{真|ま}っ{白|しろ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "pure white",
+        "ja": "とても白いようす",
+        "ms": "putih bersih"
+      }
+    },
+    {
+      "id": "ja-c47-109",
+      "text": "{真|ま}っ{黒|くろ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "pitch black",
+        "ja": "とても黒いようす",
+        "ms": "hitam pekat"
+      }
+    },
+    {
+      "id": "ja-c47-110",
+      "text": "{真|ま}っ{暗|くら}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "pitch dark",
+        "ja": "とても暗いようす",
+        "ms": "gelap gelita"
+      }
+    },
+    {
+      "id": "ja-c47-111",
+      "text": "{劇的|げきてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "dramatic",
+        "ja": "劇のように、心を強く動かすようす",
+        "ms": "dramatik"
+      }
+    },
+    {
+      "id": "ja-c47-112",
+      "text": "ふと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "suddenly, by chance",
+        "ja": "特に理由もなく、急に",
+        "ms": "tiba-tiba, terlintas"
+      }
+    },
+    {
+      "id": "ja-c47-113",
+      "text": "ひっそり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "quietly, silently",
+        "ja": "静かで、人の気配がないようす",
+        "ms": "senyap sunyi"
+      }
+    },
+    {
+      "id": "ja-c47-114",
+      "text": "そっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "softly, gently",
+        "ja": "音を立てないで、静かに",
+        "ms": "perlahan-lahan"
+      }
+    },
+    {
+      "id": "ja-c47-115",
+      "text": "じっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "still, fixedly",
+        "ja": "動かないで、そのまま",
+        "ms": "tidak bergerak, tekun"
+      }
+    },
+    {
+      "id": "ja-c47-116",
+      "text": "にっこり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "with a smile",
+        "ja": "声を出さないで、うれしそうに笑うようす",
+        "ms": "tersenyum manis"
+      }
+    },
+    {
+      "id": "ja-c47-117",
+      "text": "きらきら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "glittering",
+        "ja": "小さい光が、光り続けるようす",
+        "ms": "berkilau-kilauan"
+      }
+    },
+    {
+      "id": "ja-c47-118",
+      "text": "さらさら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "murmuring, silky",
+        "ja": "水が流れる音。軽くて乾いたようす",
+        "ms": "gemercik, halus licin"
+      }
+    },
+    {
+      "id": "ja-c47-119",
+      "text": "いきなり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all of a sudden",
+        "ja": "前触れがなくて、急に",
+        "ms": "tiba-tiba"
+      }
+    },
+    {
+      "id": "ja-c47-120",
+      "text": "{不意|ふい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "unexpectedly",
+        "ja": "思っていないときに、急に",
+        "ms": "tanpa disangka"
+      }
+    },
+    {
+      "id": "ja-c47-121",
+      "text": "しばしば",
+      "pos": "adverb",
+      "meaning": {
+        "en": "often",
+        "ja": "「何度も」「よく」のかたい言い方",
+        "ms": "kerap kali"
+      }
+    },
+    {
+      "id": "ja-c47-122",
+      "text": "{延々|えんえん}と",
+      "pos": "adverb",
+      "meaning": {
+        "en": "on and on, endlessly",
+        "ja": "いつまでも、長く続くようす",
+        "ms": "berjela-jela"
+      }
+    },
+    {
+      "id": "ja-c47-123",
+      "text": "あたかも",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as if",
+        "ja": "「まるで」のかたい言い方",
+        "ms": "seolah-olah"
+      }
+    },
+    {
+      "id": "ja-c47-124",
+      "text": "かと{思|おも}うと",
+      "pos": "particle",
+      "meaning": {
+        "en": "no sooner … than",
+        "ja": "一つのことのすぐ後に、次のことが起こるとき",
+        "ms": "sebaik sahaja … terus"
+      },
+      "note": {
+        "en": "Quick and one after another: {立|た}ったかと {思|おも}うと、{走|はし}り{出|だ}した.",
+        "ja": "すぐ続いて起こることに使います。",
+        "ms": "Berlaku serta-merta: {立|た}ったかと {思|おも}うと、{走|はし}り{出|だ}した."
+      },
+      "forms": [
+        "かと{思|おも}ったら"
+      ]
+    },
+    {
+      "id": "ja-c47-125",
+      "text": "ばかりに",
+      "pos": "particle",
+      "meaning": {
+        "en": "simply because (with a bad result)",
+        "ja": "「それだけの理由で、悪い結果になった」",
+        "ms": "hanya kerana"
+      },
+      "note": {
+        "en": "Regret: {急|いそ}いだばかりに {転|ころ}んだ.",
+        "ja": "残念な気持ちを表します。",
+        "ms": "Rasa kesal: {急|いそ}いだばかりに {転|ころ}んだ."
+      }
+    },
+    {
+      "id": "ja-c47-126",
+      "text": "こと‿か",
+      "pos": "particle",
+      "meaning": {
+        "en": "how (very) …!",
+        "ja": "「とても〜だ」と強く感じるとき",
+        "ms": "betapa …!"
+      },
+      "note": {
+        "en": "With どんなに, {何度|なんど}, どれほど: どんなに うれしかったことか.",
+        "ja": "「どんなに」「何度」といっしょに使います。",
+        "ms": "Bersama どんなに, {何度|なんど}: どんなに うれしかったことか."
+      },
+      "forms": [
+        "こと‿だろう",
+        "こと‿でしょう"
+      ]
+    },
+    {
+      "id": "ja-c47-127",
+      "text": "ものがあります",
+      "pos": "particle",
+      "meaning": {
+        "en": "there is something (moving, sad) about it",
+        "ja": "「そう感じさせる力がある」という意味",
+        "ms": "ada sesuatu yang (menyentuh)"
+      },
+      "note": {
+        "en": "A feeling the thing gives: {悲|かな}しい ものが あります.",
+        "ja": "感じたことを、少しかたく言います。",
+        "ms": "Perasaan yang ditimbulkan: {悲|かな}しい ものが あります."
+      },
+      "forms": [
+        "ものがある",
+        "ものがあった"
+      ]
+    },
+    {
+      "id": "ja-c47-128",
+      "text": "ごとく",
+      "pos": "particle",
+      "meaning": {
+        "en": "like, as",
+        "ja": "「〜のように」の古くてかたい言い方",
+        "ms": "bagaikan, seperti"
+      },
+      "note": {
+        "en": "Old and literary: {矢|や}の ごとく.",
+        "ja": "古い言い方です：矢のごとく。",
+        "ms": "Bahasa lama: {矢|や}の ごとく."
+      },
+      "forms": [
+        "ごとき",
+        "ごとし"
+      ]
+    },
+    {
+      "id": "ja-c47-129",
+      "text": "までもありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "there is no need to",
+        "ja": "「〜する必要はない」という意味",
+        "ms": "tidak perlu pun"
+      },
+      "note": {
+        "en": "{言|い}う までも ありません.",
+        "ja": "「言うまでもありません」のように使います。",
+        "ms": "{言|い}う までも ありません."
+      },
+      "forms": [
+        "までもない",
+        "までもなく"
+      ]
+    },
+    {
+      "id": "ja-c47-130",
+      "text": "きり",
+      "pos": "particle",
+      "meaning": {
+        "en": "and never since; only",
+        "ja": "「それが最後で、その後はない」",
+        "ms": "sejak … tidak lagi; hanya"
+      },
+      "note": {
+        "en": "{会|あ}ったきり、{会|あ}って いない; {二人|ふたり}きり.",
+        "ja": "「会ったきり」「二人きり」のように使います。",
+        "ms": "{会|あ}ったきり、{会|あ}って いない; {二人|ふたり}きり."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c47-f01",
+      "pattern": "___かと {思|おも}うと、",
+      "sentences": [
+        {
+          "text": "{空|そら}‿が {光|ひか}った‿かと {思|おも}う‿と、{大|おお}きな {音|おと}‿が しました。",
+          "meaning": {
+            "en": "No sooner had the sky flashed than there was a loud crash.",
+            "ja": "小説の、雨の夜の場面です",
+            "ms": "Sebaik sahaja langit berkilat, kedengaran bunyi yang kuat."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {立|た}ち{上|あ}がった‿かと {思|おも}う‿と、{走|はし}り{出|だ}しました。",
+          "meaning": {
+            "en": "No sooner had he stood up than he began to run.",
+            "ja": "物語の一場面を読み上げます",
+            "ms": "Sebaik sahaja dia bangun, terus dia berlari."
+          }
+        },
+        {
+          "text": "{笑|わら}った‿かと {思|おも}う‿と、{急|きゅう}に {黙|だま}って しまいました。",
+          "meaning": {
+            "en": "They laughed, and the next moment fell silent.",
+            "ja": "登場する人の様子を話します",
+            "ms": "Baru sahaja ketawa, tiba-tiba dia terdiam."
+          }
+        },
+        {
+          "text": "{夜|よる}‿が {明|あ}けた‿かと {思|おも}う‿と、{鳥|とり}‿が {鳴|な}き{始|はじ}めました。",
+          "meaning": {
+            "en": "Hardly had day broken when the birds began to sing.",
+            "ja": "山の小屋で過ごした朝のことです",
+            "ms": "Sebaik sahaja fajar menyingsing, burung mula berkicau."
+          }
+        },
+        {
+          "text": "{魔女|まじょ}‿は {現|あらわ}れた‿かと {思|おも}う‿と、もう {消|き}えて いました。",
+          "meaning": {
+            "en": "The witch had no sooner appeared than she was gone.",
+            "ja": "子どもに物語を読んでいます",
+            "ms": "Sebaik sahaja ahli sihir itu muncul, terus dia lenyap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f02",
+      "pattern": "___ては ___、 ___ては ___",
+      "sentences": [
+        {
+          "text": "{原稿|げんこう}‿を {書|か}いて‿は {消|け}し、{書|か}いて‿は {消|け}しました。",
+          "meaning": {
+            "en": "I wrote and rubbed out, wrote and rubbed out.",
+            "ja": "作家が、苦労した時期を話します",
+            "ms": "Saya menulis lalu memadam, menulis lalu memadam."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {降|ふ}って‿は やみ、{降|ふ}って‿は やむ {一日|いちにち}‿でした。",
+          "meaning": {
+            "en": "All day the rain came on and stopped, came on and stopped.",
+            "ja": "日記に書きます",
+            "ms": "Sepanjang hari hujan turun dan berhenti, turun dan berhenti."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿は {起|お}きて‿は {泣|な}き、{泣|な}いて‿は {眠|ねむ}りました。",
+          "meaning": {
+            "en": "The child kept waking and crying, crying and falling asleep.",
+            "ja": "眠れなかった夜の話です",
+            "ms": "Anak itu terjaga lalu menangis, menangis lalu tertidur."
+          }
+        },
+        {
+          "text": "{彼女|かのじょ}‿は {手紙|てがみ}‿を {読|よ}んで‿は ため{息|いき}‿を つきました。",
+          "meaning": {
+            "en": "She read the letter again and again, sighing each time.",
+            "ja": "小説の、別れの場面です",
+            "ms": "Dia membaca surat itu berulang kali sambil mengeluh."
+          }
+        },
+        {
+          "text": "{食|た}べて‿は {寝|ね}る {生活|せいかつ}‿を {続|つづ}けて います。",
+          "meaning": {
+            "en": "I go on doing nothing but eat and sleep.",
+            "ja": "長い休みの過ごし方を聞かれました",
+            "ms": "Saya terus hidup dengan makan dan tidur sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f03",
+      "pattern": "___ばかりに、",
+      "sentences": [
+        {
+          "text": "{本当|ほんとう}‿の こと‿を {言|い}った‿ばかりに、{友人|ゆうじん}‿を {失|うしな}いました。",
+          "meaning": {
+            "en": "Simply because I told the truth, I lost a friend.",
+            "ja": "主人公の、つらい思い出です",
+            "ms": "Hanya kerana berkata benar, saya kehilangan kawan."
+          }
+        },
+        {
+          "text": "{切符|きっぷ}‿を なくした‿ばかりに、{最後|さいご}‿の {電車|でんしゃ}‿に {乗|の}れませんでした。",
+          "meaning": {
+            "en": "All because I lost my ticket, I missed the last train.",
+            "ja": "物語の始まりです",
+            "ms": "Hanya kerana tiket hilang, saya terlepas kereta api terakhir."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿を {信|しん}じた‿ばかりに、{財産|ざいさん}‿を {失|うしな}いました。",
+          "meaning": {
+            "en": "Simply because she trusted him, she lost a fortune.",
+            "ja": "悲劇の筋を説明します",
+            "ms": "Hanya kerana mempercayainya, dia kehilangan banyak wang."
+          }
+        },
+        {
+          "text": "{振|ふ}り{向|む}いた‿ばかりに、{全部|ぜんぶ} {消|き}えて しまいました。",
+          "meaning": {
+            "en": "Just because he turned round, everything vanished.",
+            "ja": "古い物語の結末です",
+            "ms": "Hanya kerana menoleh, semuanya lenyap."
+          }
+        },
+        {
+          "text": "お{金|かね}‿が ない‿ばかりに、{出版|しゅっぱん}‿を {諦|あきら}めました。",
+          "meaning": {
+            "en": "For want of money alone, they gave up publishing the book.",
+            "ja": "若い作家の話を聞きます",
+            "ms": "Hanya kerana tiada wang, dia terpaksa melupakan penerbitan buku itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f04",
+      "pattern": "どんなに ___ことか。",
+      "sentences": [
+        {
+          "text": "{続|つづ}き‿を どんな‿に {待|ま}った こと‿か。",
+          "meaning": {
+            "en": "How I waited for the next part!",
+            "ja": "雑誌の連載が、やっと再開しました",
+            "ms": "Betapa saya menantikan sambungannya!"
+          }
+        },
+        {
+          "text": "この {詩|し}‿を {何度|なんど} {読|よ}み{返|かえ}した こと‿か。",
+          "meaning": {
+            "en": "How many times I've read this poem over!",
+            "ja": "大切な本を友人に見せます",
+            "ms": "Entah berapa kali saya membaca semula sajak ini!"
+          }
+        },
+        {
+          "text": "{一人|ひとり}で {真夜中|まよなか}‿に {歩|ある}く‿のは、どんな‿に {怖|こわ}かった こと‿か。",
+          "meaning": {
+            "en": "How frightening it must have been to walk alone in the middle of the night!",
+            "ja": "主人公の気持ちを想像します",
+            "ms": "Betapa takutnya berjalan seorang diri pada tengah malam!"
+          }
+        },
+        {
+          "text": "{母|はは}‿は どれ‿ほど {心配|しんぱい}した こと‿でしょう。",
+          "meaning": {
+            "en": "How worried my mother must have been!",
+            "ja": "若いころの旅を思い出しています",
+            "ms": "Betapa risaunya ibu ketika itu!"
+          }
+        },
+        {
+          "text": "{賞|しょう}‿を もらった とき、どんな‿に うれしかった こと‿か。",
+          "meaning": {
+            "en": "How happy I was when I was given the prize!",
+            "ja": "作家へのインタビューです",
+            "ms": "Betapa gembiranya saya ketika menerima hadiah itu!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f05",
+      "pattern": "___ものが あります。",
+      "sentences": [
+        {
+          "text": "この {小説|しょうせつ}‿の {結末|けつまつ}‿には、{考|かんが}えさせられる ものが あります。",
+          "meaning": {
+            "en": "There's something thought-provoking about the end of this novel.",
+            "ja": "読書会で、感想を話します",
+            "ms": "Penamat novel ini ada sesuatu yang membuat kita berfikir."
+          }
+        },
+        {
+          "text": "{古|ふる}い {友人|ゆうじん}との {別|わか}れ‿には、つらい ものが あります。",
+          "meaning": {
+            "en": "There is something hard about parting from an old friend.",
+            "ja": "引っ越しの前の日です",
+            "ms": "Berpisah dengan kawan lama memang ada pedihnya."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿の {詩|し}‿には、{人|ひと}‿の {気持|きも}ち‿を {動|うご}かす ものが あります。",
+          "meaning": {
+            "en": "There's something in their poems that moves people.",
+            "ja": "新しい詩人を紹介します",
+            "ms": "Sajaknya ada sesuatu yang menyentuh hati."
+          }
+        },
+        {
+          "text": "{毎日|まいにち} {5時|ごじ}‿に {起|お}きる‿のは、{正直|しょうじき}、{厳|きび}しい ものが あります。",
+          "meaning": {
+            "en": "Getting up at five every day is, frankly, hard going.",
+            "ja": "夏休みの生活について話します",
+            "ms": "Bangun pukul lima setiap hari, sejujurnya, memang berat."
+          }
+        },
+        {
+          "text": "{真夜中|まよなか}‿の {書店|しょてん}‿には、{不気味|ぶきみ}‿な ものが あります。",
+          "meaning": {
+            "en": "There's something eerie about a bookshop at midnight.",
+            "ja": "書店で働いた人の思い出です",
+            "ms": "Kedai buku pada tengah malam ada sesuatu yang menyeramkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f06",
+      "pattern": "___の ごとく / あたかも ___ように",
+      "sentences": [
+        {
+          "text": "{時間|じかん}‿は {矢|や}‿の ごとく {過|す}ぎて いきます。",
+          "meaning": {
+            "en": "Time flies like an arrow.",
+            "ja": "卒業式の言葉です",
+            "ms": "Masa berlalu bagaikan anak panah."
+          }
+        },
+        {
+          "text": "{男|おとこ}‿は あたかも {自分|じぶん}‿の {家|いえ}‿の ように、{店|みせ}‿に {入|はい}って きました。",
+          "meaning": {
+            "en": "The man came into the shop as if it were his own house.",
+            "ja": "小説の一場面です",
+            "ms": "Lelaki itu masuk ke kedai seolah-olah rumahnya sendiri."
+          }
+        },
+        {
+          "text": "{彼女|かのじょ}‿は {風|かぜ}‿の ごとく {去|さ}って いきました。",
+          "meaning": {
+            "en": "She was gone like the wind.",
+            "ja": "古い小説の結末です",
+            "ms": "Dia pergi bagaikan angin."
+          }
+        },
+        {
+          "text": "{町|まち}‿は、あたかも {時間|じかん}‿が {止|と}まった‿かの ように {静|しず}か‿でした。",
+          "meaning": {
+            "en": "The town was as still as if time had stopped.",
+            "ja": "旅行のエッセイです",
+            "ms": "Bandar itu sunyi seolah-olah masa terhenti."
+          }
+        },
+        {
+          "text": "{前|まえ}‿に {述|の}べた‿ごとく、この {作品|さくひん}‿には {二|ふた}つ‿の {題名|だいめい}‿が あります。",
+          "meaning": {
+            "en": "As stated above, this work has two titles.",
+            "ja": "かたい評論の文です",
+            "ms": "Seperti yang dinyatakan tadi, karya ini mempunyai dua judul."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f07",
+      "pattern": "___までも ありません。",
+      "sentences": [
+        {
+          "text": "{言|い}う までも なく、これ‿は {日本|にほん}{文学|ぶんがく}‿の {名作|めいさく}‿です。",
+          "meaning": {
+            "en": "Needless to say, this is a masterpiece of Japanese literature.",
+            "ja": "授業で、先生が紹介します",
+            "ms": "Tidak perlu dikatakan lagi, ini karya agung kesusasteraan Jepun."
+          }
+        },
+        {
+          "text": "{筋|すじ}‿は {簡単|かんたん}‿ですから、{書|か}く までも ありません。",
+          "meaning": {
+            "en": "The plot is simple; there's no need to write it down.",
+            "ja": "読書会の準備をしています",
+            "ms": "Jalan ceritanya mudah, tidak perlu ditulis pun."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿で {聞|き}く までも ありません。ここ‿に {書|か}いて あります。",
+          "meaning": {
+            "en": "There's no need even to telephone. It's written here.",
+            "ja": "書店の開く時間を調べています",
+            "ms": "Tidak perlu menelefon pun. Ada tertulis di sini."
+          }
+        },
+        {
+          "text": "だれ‿が {書|か}いた‿か、{考|かんが}える までも ありません。",
+          "meaning": {
+            "en": "There's no need to think about who wrote it.",
+            "ja": "名前のない手紙が届きました",
+            "ms": "Tidak perlu berfikir siapa yang menulisnya."
+          }
+        },
+        {
+          "text": "{最後|さいご}‿まで {読|よ}む までも なく、{犯人|はんにん}‿が わかりました。",
+          "meaning": {
+            "en": "I knew who did it without even having to read to the end.",
+            "ja": "簡単すぎた小説の感想です",
+            "ms": "Saya sudah tahu penjenayahnya tanpa perlu membaca hingga akhir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c47-f08",
+      "pattern": "___たきり、 / ___きりです。",
+      "sentences": [
+        {
+          "text": "{彼|かれ}‿とは {卒業式|そつぎょうしき}‿で {会|あ}ったきり、{一度|いちど}も {会|あ}って いません。",
+          "meaning": {
+            "en": "I last saw him at graduation, and haven't seen him since.",
+            "ja": "初恋の話をします",
+            "ms": "Saya bertemu dengannya di majlis graduasi, dan sejak itu tidak pernah bertemu lagi."
+          }
+        },
+        {
+          "text": "{本|ほん}‿を {貸|か}したきり、{戻|もど}って {来|き}ません。",
+          "meaning": {
+            "en": "I lent them a book, and it has never come back.",
+            "ja": "本を貸すかどうか、話しています",
+            "ms": "Saya meminjamkan buku, dan sampai sekarang tidak dipulangkan."
+          }
+        },
+        {
+          "text": "{父|ちち}‿は {朝|あさ} {出|で}かけたきり、まだ {戻|もど}りません。",
+          "meaning": {
+            "en": "My father went out this morning and still hasn't come home.",
+            "ja": "夜遅く、電話で相談します",
+            "ms": "Ayah keluar pagi tadi dan masih belum pulang."
+          }
+        },
+        {
+          "text": "{小屋|こや}‿の {中|なか}‿は、{二人|ふたり}きり‿でした。",
+          "meaning": {
+            "en": "In the hut there were only the two of them.",
+            "ja": "物語の、雪の夜の場面です",
+            "ms": "Di dalam pondok itu hanya mereka berdua."
+          }
+        },
+        {
+          "text": "その {作家|さっか}‿は、{1冊|いっさつ} {書|か}いたきり、{書|か}く‿のを やめて しまいました。",
+          "meaning": {
+            "en": "The writer wrote one book and never wrote again.",
+            "ja": "不思議な作家を紹介します",
+            "ms": "Penulis itu menulis sebuah buku, kemudian berhenti menulis."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a reading group",
+      "ja": "読書会で",
+      "ms": "Di kumpulan membaca"
+    },
+    "lines": [
+      {
+        "id": "ja-c47-s01",
+        "speaker": "{鈴木|すずき}",
+        "text": "では、「{終点|しゅうてん}‿の {駅|えき}」の {感想|かんそう}‿を {話|はな}しましょう。リーさん、いかが‿でしたか。",
+        "meaning": {
+          "en": "Let's share our thoughts on “The Last Station”. Li-san, what did you think?",
+          "ms": "Mari kita kongsi pendapat tentang “Stesen Terakhir”. Lee-san, bagaimana?"
+        }
+      },
+      {
+        "id": "ja-c47-s02",
+        "speaker": "リー",
+        "text": "{一晩|ひとばん}‿で {読|よ}みました。{雨|あめ}‿の {場面|ばめん}‿の {描写|びょうしゃ}‿が とても {上手|じょうず}‿で、{途中|とちゅう}‿で {閉|と}じられませんでした。",
+        "meaning": {
+          "en": "I read it in one night. The description of the rain was so good I couldn't close the book halfway.",
+          "ms": "Saya membacanya dalam satu malam. Gambaran hujannya sangat bagus sehingga saya tidak dapat menutup buku di tengah-tengah."
+        },
+        "wrong": [
+          {
+            "text": "{一晩|ひとばん}‿で {読|よ}みました。{退屈|たいくつ}‿で、{途中|とちゅう}‿で {閉|と}じて しまいました。",
+            "why": {
+              "en": "If Li-san closed it halfway, it can't have been read in a night.",
+              "ja": "途中でやめたら、一晩で読んだことになりません。",
+              "ms": "Kalau berhenti di tengah, tidak mungkin habis dalam semalam."
+            }
+          },
+          {
+            "text": "{一晩|ひとばん}‿で {読|よ}みました。{駅|えき}‿まで どうやって {行|い}きます‿か。",
+            "why": {
+              "en": "“The Last Station” is a book, not a place to go.",
+              "ja": "「終点の駅」は本の題名です。",
+              "ms": "“Stesen Terakhir” ialah judul buku, bukan tempat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s03",
+        "speaker": "{鈴木|すずき}",
+        "text": "{老人|ろうじん}‿が {現|あらわ}れた‿かと {思|おも}う‿と、もう いない。あそこ‿は {不気味|ぶきみ}‿でしたね。",
+        "meaning": {
+          "en": "The old man appears, and the next moment he's gone. That bit was eerie.",
+          "ms": "Orang tua itu muncul, dan sekelip mata sudah tiada. Bahagian itu menyeramkan."
+        },
+        "wrong": [
+          {
+            "text": "{老人|ろうじん}‿が {現|あらわ}れた ごとく、もう いない。",
+            "why": {
+              "en": "ごとく means “like”; for two quick events use かと {思|おも}うと.",
+              "ja": "「ごとく」は「のように」です。すぐ続くことは「かと思うと」です。",
+              "ms": "ごとく bermaksud “seperti”; untuk dua kejadian pantas guna かと {思|おも}うと."
+            }
+          },
+          {
+            "text": "{老人|ろうじん}‿が {毎日|まいにち} {来|く}る‿ので、にぎやか‿でしたね。",
+            "why": {
+              "en": "Li-san has just praised the quiet rain; the scene is an empty one.",
+              "ja": "静かな雨の場面の話です。",
+              "ms": "Babak itu sunyi, bukan meriah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s04",
+        "speaker": "リー",
+        "text": "ええ。それに、{主人公|しゅじんこう}‿が かわいそう‿で。{手紙|てがみ}‿を {出|だ}さなかった‿ばかりに、{10年|じゅうねん}‿も {一人|ひとり}で {待|ま}つ‿なんて。",
+        "meaning": {
+          "en": "Yes. And I felt so sorry for the hero. To wait alone for ten years, all because of a letter that wasn't sent.",
+          "ms": "Ya. Saya juga kasihan kepada watak utamanya. Menunggu seorang diri sepuluh tahun, hanya kerana sepucuk surat tidak dihantar."
+        },
+        "wrong": [
+          {
+            "text": "ええ。それに、{主人公|しゅじんこう}‿が かわいそう‿で。{手紙|てがみ}‿を {出|だ}した‿ばかりに、すぐ {会|あ}えて。",
+            "why": {
+              "en": "Meeting at once is no reason to feel sorry; ばかりに needs a bad result.",
+              "ja": "「ばかりに」の後は、悪い結果です。",
+              "ms": "ばかりに memerlukan akibat buruk."
+            }
+          },
+          {
+            "text": "ええ。それに、{主人公|しゅじんこう}‿は とても {幸|しあわ}せ‿でしたね。{手紙|てがみ}‿を {出|だ}さなかった‿ばかりに。",
+            "why": {
+              "en": "ばかりに and happiness don't go together.",
+              "ja": "幸せな結果には「ばかりに」を使いません。",
+              "ms": "ばかりに tidak sesuai dengan hasil yang gembira."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s05",
+        "speaker": "{鈴木|すずき}",
+        "text": "どんな‿に {寂|さび}しかった こと‿か。{最後|さいご}‿の {台詞|せりふ}‿は、どう {読|よ}みました‿か。",
+        "meaning": {
+          "en": "How lonely it must have been. How did you read the last line?",
+          "ms": "Betapa sunyinya. Bagaimana anda memahami dialog terakhir itu?"
+        },
+        "wrong": [
+          {
+            "text": "どんな‿に {寂|さび}しい‿ですか。{最後|さいご}‿の {台詞|せりふ}‿は、{何|なん}ページ‿ですか。",
+            "why": {
+              "en": "どんなに calls for ことか when you share a feeling.",
+              "ja": "気持ちを強く言うときは「どんなに〜ことか」です。",
+              "ms": "どんなに berpasangan dengan ことか untuk perasaan."
+            }
+          },
+          {
+            "text": "{寂|さび}しい までも ありません。{最後|さいご}‿の {台詞|せりふ}‿は、どう {読|よ}みました‿か。",
+            "why": {
+              "en": "までも ありません means “no need to”.",
+              "ja": "「までもありません」は「必要がない」という意味です。",
+              "ms": "までも ありません bermaksud “tidak perlu”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s06",
+        "speaker": "リー",
+        "text": "「{電車|でんしゃ}‿は もう {来|き}た‿んです」という {言葉|ことば}‿ですね。{私|わたし}‿は、{死|し}‿を {表|あらわ}して いる‿と {思|おも}いました。",
+        "meaning": {
+          "en": "You mean, “The train has already come.” I took it as standing for death.",
+          "ms": "Maksud anda, “Kereta api sudah tiba.” Saya rasa ia melambangkan kematian."
+        },
+        "wrong": [
+          {
+            "text": "「{電車|でんしゃ}‿は もう {来|き}た‿んです」という {言葉|ことば}‿ですね。{時間|じかん}‿が {間違|まちが}って います。",
+            "why": {
+              "en": "It's a line of the story, not a timetable.",
+              "ja": "物語の言葉で、時刻表ではありません。",
+              "ms": "Itu dialog cerita, bukan jadual waktu."
+            }
+          },
+          {
+            "text": "{最後|さいご}‿の {台詞|せりふ}‿は {読|よ}む までも ない‿ので、{読|よ}みませんでした。",
+            "why": {
+              "en": "A reader who finished it in one night did read the last line.",
+              "ja": "一晩で全部読んだ人は、最後も読みました。",
+              "ms": "Orang yang habis membaca tentu membaca ayat akhir."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s07",
+        "speaker": "{鈴木|すずき}",
+        "text": "なるほど。{私|わたし}‿は {反対|はんたい}‿に、{新|あたら}しい {出会|であ}い‿の {始|はじ}まり‿だと {読|よ}みました。",
+        "meaning": {
+          "en": "I see. I read it the other way: the start of a new encounter.",
+          "ms": "Begitu. Saya pula menganggapnya permulaan pertemuan baharu."
+        },
+        "wrong": [
+          {
+            "text": "なるほど。{私|わたし}‿も {反対|はんたい}‿に、{死|し}‿を {表|あらわ}して いる‿と {読|よ}みました。",
+            "why": {
+              "en": "{反対|はんたい}に must bring a different reading.",
+              "ja": "「反対に」の後は、ちがう意見です。",
+              "ms": "Selepas {反対|はんたい}に mesti pandangan berbeza."
+            }
+          },
+          {
+            "text": "なるほど。では、{最初|さいしょ}‿から {書|か}き{直|なお}して ください。",
+            "why": {
+              "en": "A reading group talks about a book; it doesn't make the author rewrite it.",
+              "ja": "読書会は、書き直させる所ではありません。",
+              "ms": "Kumpulan membaca tidak menyuruh pengarang menulis semula."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c47-s08",
+        "speaker": "リー",
+        "text": "{一|ひと}つ‿の {台詞|せりふ}‿が、{読|よ}む {人|ひと}‿に よって {変|か}わる。そこ‿には {深|ふか}い ものが あります‿ね。",
+        "meaning": {
+          "en": "One line changes with the reader. There's something deep in that.",
+          "ms": "Satu dialog berubah mengikut pembacanya. Ada sesuatu yang mendalam di situ."
+        },
+        "wrong": [
+          {
+            "text": "{一|ひと}つ‿の {台詞|せりふ}‿が、{読|よ}む {人|ひと}‿に よって {変|か}わる。だから {答|こた}え‿は {一|ひと}つ‿です。",
+            "why": {
+              "en": "If it changes with the reader, there can't be only one answer.",
+              "ja": "人によって変わるなら、答えは一つではありません。",
+              "ms": "Kalau berubah mengikut pembaca, jawapannya bukan satu."
+            }
+          },
+          {
+            "text": "{一|ひと}つ‿の {台詞|せりふ}‿が、{読|よ}む {人|ひと}‿に よって {変|か}わる。{書|か}く {人|ひと}‿が {悪|わる}い‿ですね。",
+            "why": {
+              "en": "Suzuki-san has just shown how good that openness is.",
+              "ja": "いろいろに読めることは、作品のよさです。",
+              "ms": "Keterbukaan itu kelebihan karya, bukan kelemahan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c47-004",
+      "ja-c47-005",
+      "ja-c47-006",
+      "ja-c47-008",
+      "ja-c47-009",
+      "ja-c47-012",
+      "ja-c47-014",
+      "ja-c47-019",
+      "ja-c47-022",
+      "ja-c47-023",
+      "ja-c47-025",
+      "ja-c47-027",
+      "ja-c47-030",
+      "ja-c47-033",
+      "ja-c47-034",
+      "ja-c47-035",
+      "ja-c47-036",
+      "ja-c47-039",
+      "ja-c47-040",
+      "ja-c47-041",
+      "ja-c47-044",
+      "ja-c47-045",
+      "ja-c47-047",
+      "ja-c47-048",
+      "ja-c47-050",
+      "ja-c47-051",
+      "ja-c47-052",
+      "ja-c47-053",
+      "ja-c47-056",
+      "ja-c47-058",
+      "ja-c47-059",
+      "ja-c47-062",
+      "ja-c47-063",
+      "ja-c47-065",
+      "ja-c47-069",
+      "ja-c47-074",
+      "ja-c47-075",
+      "ja-c47-076",
+      "ja-c47-079",
+      "ja-c47-080",
+      "ja-c47-082",
+      "ja-c47-084",
+      "ja-c47-085",
+      "ja-c47-086",
+      "ja-c47-088",
+      "ja-c47-091",
+      "ja-c47-092",
+      "ja-c47-095",
+      "ja-c47-097",
+      "ja-c47-099",
+      "ja-c47-100",
+      "ja-c47-103",
+      "ja-c47-105",
+      "ja-c47-107",
+      "ja-c47-110",
+      "ja-c47-112",
+      "ja-c47-113",
+      "ja-c47-114",
+      "ja-c47-115",
+      "ja-c47-119",
+      "ja-c47-121",
+      "ja-c47-123",
+      "ja-c47-124",
+      "ja-c47-125",
+      "ja-c47-126",
+      "ja-c47-127",
+      "ja-c47-128",
+      "ja-c47-129",
+      "ja-c47-130"
+    ],
+    "patterns": [
+      "ja-c47-f01",
+      "ja-c47-f02",
+      "ja-c47-f03",
+      "ja-c47-f04",
+      "ja-c47-f05",
+      "ja-c47-f06",
+      "ja-c47-f07",
+      "ja-c47-f08"
+    ]
+  }
+}

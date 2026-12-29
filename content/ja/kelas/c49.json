@@ -1,0 +1,2120 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c49",
+  "chapter": 49,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{最後|さいご}‿まで {走|はし}り{抜|ぬ}く",
+    "ja": "スポーツと挑戦",
+    "ms": "Berlari hingga ke garisan penamat"
+  },
+  "can": {
+    "en": "Tell how someone came back from an injury or a defeat, explain why you go on, make excuses politely, and report a match.",
+    "ja": "けがや負けから立ち直った話をし、続ける理由を説明し、ていねいに言い訳をし、試合の様子を伝えることができます。",
+    "ms": "Menceritakan kebangkitan selepas cedera atau kalah, menerangkan sebab meneruskan, memberi alasan dengan sopan, dan melaporkan perlawanan."
+  },
+  "cards": [
+    {
+      "id": "ja-c49-001",
+      "text": "{勝負|しょうぶ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "match, contest",
+        "ja": "勝つか負けるか、争うこと",
+        "ms": "pertarungan"
+      },
+      "note": {
+        "en": "Add します: {勝負|しょうぶ}します.",
+        "ja": "「{勝負|しょうぶ}します」と使います。",
+        "ms": "Tambah します: {勝負|しょうぶ}します."
+      }
+    },
+    {
+      "id": "ja-c49-002",
+      "text": "チャンピオン",
+      "pos": "noun",
+      "meaning": {
+        "en": "champion",
+        "ja": "大会などで、いちばんになった人",
+        "ms": "juara"
+      }
+    },
+    {
+      "id": "ja-c49-003",
+      "text": "リーグ",
+      "pos": "noun",
+      "meaning": {
+        "en": "league",
+        "ja": "いくつものチームが、順番に試合をする集まり",
+        "ms": "liga"
+      }
+    },
+    {
+      "id": "ja-c49-004",
+      "text": "プレー",
+      "pos": "noun",
+      "meaning": {
+        "en": "play (in sport)",
+        "ja": "スポーツで、動いて競うこと",
+        "ms": "permainan"
+      },
+      "note": {
+        "en": "Add します: プレーします.",
+        "ja": "「プレーします」と使います。",
+        "ms": "Tambah します: プレーします."
+      }
+    },
+    {
+      "id": "ja-c49-005",
+      "text": "トレーニング",
+      "pos": "noun",
+      "meaning": {
+        "en": "training",
+        "ja": "体や力を強くする練習",
+        "ms": "latihan"
+      },
+      "note": {
+        "en": "Add します: トレーニングします.",
+        "ja": "「トレーニングします」と使います。",
+        "ms": "Tambah します: トレーニングします."
+      }
+    },
+    {
+      "id": "ja-c49-006",
+      "text": "{選手|せんしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "player, athlete",
+        "ja": "スポーツの試合に、出る人",
+        "ms": "atlet, pemain"
+      }
+    },
+    {
+      "id": "ja-c49-007",
+      "text": "コーチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "coach",
+        "ja": "スポーツの練習を、教える人",
+        "ms": "jurulatih"
+      }
+    },
+    {
+      "id": "ja-c49-008",
+      "text": "{審判|しんぱん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "referee, umpire",
+        "ja": "試合で、規則を守っているか決める人",
+        "ms": "pengadil"
+      },
+      "note": {
+        "en": "Add します: {審判|しんぱん}します.",
+        "ja": "「{審判|しんぱん}します」と使います。",
+        "ms": "Tambah します: {審判|しんぱん}します."
+      }
+    },
+    {
+      "id": "ja-c49-009",
+      "text": "{競技|きょうぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sporting event",
+        "ja": "力や技を、比べて争うスポーツ",
+        "ms": "acara sukan"
+      }
+    },
+    {
+      "id": "ja-c49-010",
+      "text": "{陸上|りくじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "track and field, on land",
+        "ja": "走ったり跳んだりするスポーツ。陸の上",
+        "ms": "olahraga, daratan"
+      }
+    },
+    {
+      "id": "ja-c49-011",
+      "text": "マラソン",
+      "pos": "noun",
+      "meaning": {
+        "en": "marathon",
+        "ja": "42キロほどの、長い道を走る競技",
+        "ms": "maraton"
+      }
+    },
+    {
+      "id": "ja-c49-012",
+      "text": "{駅伝|えきでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "long-distance relay",
+        "ja": "長い道を、何人かで順番に走る競技",
+        "ms": "lumba lari berganti-ganti"
+      }
+    },
+    {
+      "id": "ja-c49-013",
+      "text": "{柔道|じゅうどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "judo",
+        "ja": "相手を投げたりする、日本のスポーツ",
+        "ms": "judo"
+      }
+    },
+    {
+      "id": "ja-c49-014",
+      "text": "{剣道|けんどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kendo",
+        "ja": "竹の刀で打ち合う、日本のスポーツ",
+        "ms": "kendo"
+      }
+    },
+    {
+      "id": "ja-c49-015",
+      "text": "{空手|からて}",
+      "pos": "noun",
+      "meaning": {
+        "en": "karate",
+        "ja": "手や足で、突いたり蹴ったりするスポーツ",
+        "ms": "karate"
+      }
+    },
+    {
+      "id": "ja-c49-016",
+      "text": "{投手|とうしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pitcher",
+        "ja": "野球で、球を投げる人",
+        "ms": "pembaling (besbol)"
+      }
+    },
+    {
+      "id": "ja-c49-017",
+      "text": "{打者|だしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "batter",
+        "ja": "野球で、球を打つ人",
+        "ms": "pemukul (besbol)"
+      }
+    },
+    {
+      "id": "ja-c49-018",
+      "text": "{球|たま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ball",
+        "ja": "スポーツで使う、丸い物",
+        "ms": "bola"
+      }
+    },
+    {
+      "id": "ja-c49-019",
+      "text": "{球場|きゅうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ballpark",
+        "ja": "野球をする所",
+        "ms": "stadium besbol"
+      }
+    },
+    {
+      "id": "ja-c49-020",
+      "text": "ボール",
+      "pos": "noun",
+      "meaning": {
+        "en": "ball",
+        "ja": "遊びやスポーツで使う、丸い物",
+        "ms": "bola"
+      }
+    },
+    {
+      "id": "ja-c49-021",
+      "text": "バット",
+      "pos": "noun",
+      "meaning": {
+        "en": "bat",
+        "ja": "球を打つ棒",
+        "ms": "kayu pemukul"
+      }
+    },
+    {
+      "id": "ja-c49-022",
+      "text": "グローブ",
+      "pos": "noun",
+      "meaning": {
+        "en": "glove (for sport)",
+        "ja": "球を捕るときに、手にはめる物",
+        "ms": "sarung tangan (sukan)"
+      }
+    },
+    {
+      "id": "ja-c49-023",
+      "text": "{卓球|たっきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "table tennis",
+        "ja": "台の上で、小さい球を打ち合うスポーツ",
+        "ms": "pingpong"
+      }
+    },
+    {
+      "id": "ja-c49-024",
+      "text": "コート",
+      "pos": "noun",
+      "meaning": {
+        "en": "court (sport), coat",
+        "ja": "テニスなどをする所。寒いとき着る服",
+        "ms": "gelanggang, kot"
+      }
+    },
+    {
+      "id": "ja-c49-025",
+      "text": "ゴルフ",
+      "pos": "noun",
+      "meaning": {
+        "en": "golf",
+        "ja": "小さい球を打って、穴に入れるスポーツ",
+        "ms": "golf"
+      }
+    },
+    {
+      "id": "ja-c49-026",
+      "text": "スキー",
+      "pos": "noun",
+      "meaning": {
+        "en": "skiing",
+        "ja": "2枚の板で、雪の上を滑るスポーツ",
+        "ms": "ski"
+      },
+      "note": {
+        "en": "Add します: スキーします.",
+        "ja": "「スキーします」と使います。",
+        "ms": "Tambah します: スキーします."
+      }
+    },
+    {
+      "id": "ja-c49-027",
+      "text": "スケート",
+      "pos": "noun",
+      "meaning": {
+        "en": "skating",
+        "ja": "氷の上を滑るスポーツ",
+        "ms": "meluncur ais"
+      },
+      "note": {
+        "en": "Add します: スケートします.",
+        "ja": "「スケートします」と使います。",
+        "ms": "Tambah します: スケートします."
+      }
+    },
+    {
+      "id": "ja-c49-028",
+      "text": "{登山|とざん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mountain climbing",
+        "ja": "山に登ること",
+        "ms": "mendaki gunung"
+      },
+      "note": {
+        "en": "Add します: {登山|とざん}します.",
+        "ja": "「{登山|とざん}します」と使います。",
+        "ms": "Tambah します: {登山|とざん}します."
+      }
+    },
+    {
+      "id": "ja-c49-029",
+      "text": "{山頂|さんちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mountain top",
+        "ja": "山のいちばん高い所",
+        "ms": "puncak gunung"
+      }
+    },
+    {
+      "id": "ja-c49-030",
+      "text": "{頂上|ちょうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "summit",
+        "ja": "いちばん高い所",
+        "ms": "kemuncak"
+      }
+    },
+    {
+      "id": "ja-c49-031",
+      "text": "{冒険|ぼうけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adventure",
+        "ja": "危ないかもしれないことを、進んですること",
+        "ms": "pengembaraan"
+      },
+      "note": {
+        "en": "Add します: {冒険|ぼうけん}します.",
+        "ja": "「{冒険|ぼうけん}します」と使います。",
+        "ms": "Tambah します: {冒険|ぼうけん}します."
+      }
+    },
+    {
+      "id": "ja-c49-032",
+      "text": "{探検|たんけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "exploration",
+        "ja": "知らない所へ行って、調べること",
+        "ms": "penerokaan"
+      },
+      "note": {
+        "en": "Add します: {探検|たんけん}します.",
+        "ja": "「{探検|たんけん}します」と使います。",
+        "ms": "Tambah します: {探検|たんけん}します."
+      }
+    },
+    {
+      "id": "ja-c49-033",
+      "text": "{決勝|けっしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "final",
+        "ja": "優勝を決める、最後の試合",
+        "ms": "perlawanan akhir"
+      }
+    },
+    {
+      "id": "ja-c49-034",
+      "text": "{準決勝|じゅんけっしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "semi-final",
+        "ja": "決勝に出る人を決める試合",
+        "ms": "separuh akhir"
+      }
+    },
+    {
+      "id": "ja-c49-035",
+      "text": "{予選|よせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "preliminary round",
+        "ja": "大会に出る人を、選ぶための試合",
+        "ms": "pusingan kelayakan"
+      }
+    },
+    {
+      "id": "ja-c49-036",
+      "text": "{引|ひ}き{分|わ}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "draw, tie",
+        "ja": "勝ち負けが決まらないで、終わること",
+        "ms": "seri"
+      }
+    },
+    {
+      "id": "ja-c49-037",
+      "text": "{得点|とくてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "score, points scored",
+        "ja": "試合などで、取った点",
+        "ms": "mata, gol"
+      },
+      "note": {
+        "en": "Add します: {得点|とくてん}します.",
+        "ja": "「{得点|とくてん}します」と使います。",
+        "ms": "Tambah します: {得点|とくてん}します."
+      }
+    },
+    {
+      "id": "ja-c49-038",
+      "text": "{失点|しってん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "points conceded",
+        "ja": "試合で、相手に取られた点",
+        "ms": "mata yang dilepaskan"
+      }
+    },
+    {
+      "id": "ja-c49-039",
+      "text": "{逆転|ぎゃくてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "turnaround",
+        "ja": "負けていたのに、勝つこと",
+        "ms": "kebangkitan, terbalik"
+      },
+      "note": {
+        "en": "Add します: {逆転|ぎゃくてん}します.",
+        "ja": "「{逆転|ぎゃくてん}します」と使います。",
+        "ms": "Tambah します: {逆転|ぎゃくてん}します."
+      }
+    },
+    {
+      "id": "ja-c49-040",
+      "text": "{金|きん}メダル",
+      "pos": "noun",
+      "meaning": {
+        "en": "gold medal",
+        "ja": "1位の人がもらう、金色の印",
+        "ms": "pingat emas"
+      }
+    },
+    {
+      "id": "ja-c49-041",
+      "text": "トロフィー",
+      "pos": "noun",
+      "meaning": {
+        "en": "trophy",
+        "ja": "優勝した人がもらう、大きなカップなど",
+        "ms": "trofi"
+      }
+    },
+    {
+      "id": "ja-c49-042",
+      "text": "オリンピック",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Olympics",
+        "ja": "4年に一度の、世界のスポーツの大会",
+        "ms": "Sukan Olimpik"
+      }
+    },
+    {
+      "id": "ja-c49-043",
+      "text": "パラリンピック",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Paralympics",
+        "ja": "障害のある選手の、世界の大会",
+        "ms": "Paralimpik"
+      }
+    },
+    {
+      "id": "ja-c49-044",
+      "text": "ゴール",
+      "pos": "noun",
+      "meaning": {
+        "en": "goal, finish",
+        "ja": "競技の、最後の所。サッカーなどで、球を入れる所",
+        "ms": "gol, garisan penamat"
+      }
+    },
+    {
+      "id": "ja-c49-045",
+      "text": "クラブ",
+      "pos": "noun",
+      "meaning": {
+        "en": "club",
+        "ja": "同じことをする人の集まり",
+        "ms": "kelab"
+      }
+    },
+    {
+      "id": "ja-c49-046",
+      "text": "プロ",
+      "pos": "noun",
+      "meaning": {
+        "en": "professional",
+        "ja": "それを仕事にしている人",
+        "ms": "profesional"
+      }
+    },
+    {
+      "id": "ja-c49-047",
+      "text": "{連続|れんぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "in a row, continuous",
+        "ja": "切れないで、続くこと",
+        "ms": "berturut-turut"
+      },
+      "note": {
+        "en": "Add します: {連続|れんぞく}します.",
+        "ja": "「{連続|れんぞく}します」と使います。",
+        "ms": "Tambah します: {連続|れんぞく}します."
+      }
+    },
+    {
+      "id": "ja-c49-048",
+      "text": "{国旗|こっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "national flag",
+        "ja": "国を表す旗",
+        "ms": "bendera negara"
+      }
+    },
+    {
+      "id": "ja-c49-049",
+      "text": "{国歌|こっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "national anthem",
+        "ja": "国を表す歌",
+        "ms": "lagu kebangsaan"
+      }
+    },
+    {
+      "id": "ja-c49-050",
+      "text": "{強敵|きょうてき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strong opponent",
+        "ja": "勝つのが難しい、強い相手",
+        "ms": "lawan yang kuat"
+      }
+    },
+    {
+      "id": "ja-c49-051",
+      "text": "ライバル",
+      "pos": "noun",
+      "meaning": {
+        "en": "rival",
+        "ja": "お互いに、負けたくないと思う相手",
+        "ms": "pesaing"
+      }
+    },
+    {
+      "id": "ja-c49-052",
+      "text": "{団結|だんけつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "solidarity",
+        "ja": "人が、心を一つにして力を合わせること",
+        "ms": "perpaduan"
+      },
+      "note": {
+        "en": "Add します: {団結|だんけつ}します.",
+        "ja": "「{団結|だんけつ}します」と使います。",
+        "ms": "Tambah します: {団結|だんけつ}します."
+      }
+    },
+    {
+      "id": "ja-c49-053",
+      "text": "{連携|れんけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cooperation, teamwork",
+        "ja": "連絡し合って、いっしょにすること",
+        "ms": "kerjasama"
+      },
+      "note": {
+        "en": "Add します: {連携|れんけい}します.",
+        "ja": "「{連携|れんけい}します」と使います。",
+        "ms": "Tambah します: {連携|れんけい}します."
+      }
+    },
+    {
+      "id": "ja-c49-054",
+      "text": "{作戦|さくせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plan, tactics",
+        "ja": "勝つための、やり方の計画",
+        "ms": "strategi"
+      }
+    },
+    {
+      "id": "ja-c49-055",
+      "text": "{戦術|せんじゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tactics",
+        "ja": "試合などで、勝つための方法",
+        "ms": "taktik"
+      }
+    },
+    {
+      "id": "ja-c49-056",
+      "text": "{攻|せ}め",
+      "pos": "noun",
+      "meaning": {
+        "en": "attack",
+        "ja": "自分から、相手の方へ進むこと",
+        "ms": "serangan"
+      }
+    },
+    {
+      "id": "ja-c49-057",
+      "text": "{守備|しゅび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "defence, fielding",
+        "ja": "相手に点を取られないように、守ること",
+        "ms": "pertahanan"
+      }
+    },
+    {
+      "id": "ja-c49-058",
+      "text": "{反則|はんそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "foul",
+        "ja": "競技の規則を、破ること",
+        "ms": "kesalahan (sukan)"
+      },
+      "note": {
+        "en": "Add します: {反則|はんそく}します.",
+        "ja": "「{反則|はんそく}します」と使います。",
+        "ms": "Tambah します: {反則|はんそく}します."
+      }
+    },
+    {
+      "id": "ja-c49-059",
+      "text": "{退場|たいじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sending off, leaving (the stage)",
+        "ja": "試合や舞台から、出て行くこと",
+        "ms": "keluar padang"
+      },
+      "note": {
+        "en": "Add します: {退場|たいじょう}します.",
+        "ja": "「{退場|たいじょう}します」と使います。",
+        "ms": "Tambah します: {退場|たいじょう}します."
+      }
+    },
+    {
+      "id": "ja-c49-060",
+      "text": "{抗議|こうぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "protest",
+        "ja": "「それはおかしい」と強く言うこと",
+        "ms": "bantahan"
+      },
+      "note": {
+        "en": "Add します: {抗議|こうぎ}します.",
+        "ja": "「{抗議|こうぎ}します」と使います。",
+        "ms": "Tambah します: {抗議|こうぎ}します."
+      }
+    },
+    {
+      "id": "ja-c49-061",
+      "text": "{引退|いんたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "retirement (from sport)",
+        "ja": "選手などを、やめること",
+        "ms": "persaraan (sukan)"
+      },
+      "note": {
+        "en": "Add します: {引退|いんたい}します.",
+        "ja": "「{引退|いんたい}します」と使います。",
+        "ms": "Tambah します: {引退|いんたい}します."
+      }
+    },
+    {
+      "id": "ja-c49-062",
+      "text": "{現役|げんえき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being active (as a player)",
+        "ja": "今も、選手などとして活動していること",
+        "ms": "masih aktif"
+      }
+    },
+    {
+      "id": "ja-c49-063",
+      "text": "{復帰|ふっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "return, comeback",
+        "ja": "前の場所や仕事に、戻ること",
+        "ms": "kembali beraksi"
+      },
+      "note": {
+        "en": "Add します: {復帰|ふっき}します.",
+        "ja": "「{復帰|ふっき}します」と使います。",
+        "ms": "Tambah します: {復帰|ふっき}します."
+      }
+    },
+    {
+      "id": "ja-c49-064",
+      "text": "{骨折|こっせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "broken bone",
+        "ja": "骨が折れること",
+        "ms": "patah tulang"
+      },
+      "note": {
+        "en": "Add します: {骨折|こっせつ}します.",
+        "ja": "「{骨折|こっせつ}します」と使います。",
+        "ms": "Tambah します: {骨折|こっせつ}します."
+      }
+    },
+    {
+      "id": "ja-c49-065",
+      "text": "リハビリ",
+      "pos": "noun",
+      "meaning": {
+        "en": "rehabilitation",
+        "ja": "病気やけがの後、体を元に戻す練習",
+        "ms": "pemulihan (fisioterapi)"
+      }
+    },
+    {
+      "id": "ja-c49-066",
+      "text": "{後遺症|こういしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "after-effects",
+        "ja": "病気やけがの後に、残る症状",
+        "ms": "kesan sampingan berkekalan"
+      }
+    },
+    {
+      "id": "ja-c49-067",
+      "text": "{体格|たいかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "build, physique",
+        "ja": "体の大きさや形",
+        "ms": "susuk badan"
+      }
+    },
+    {
+      "id": "ja-c49-068",
+      "text": "{筋力|きんりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "muscle strength",
+        "ja": "筋肉の力",
+        "ms": "kekuatan otot"
+      }
+    },
+    {
+      "id": "ja-c49-069",
+      "text": "{特訓|とっくん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "intensive training",
+        "ja": "短い間に、特に厳しくする練習",
+        "ms": "latihan intensif"
+      },
+      "note": {
+        "en": "Add します: {特訓|とっくん}します.",
+        "ja": "「{特訓|とっくん}します」と使います。",
+        "ms": "Tambah します: {特訓|とっくん}します."
+      }
+    },
+    {
+      "id": "ja-c49-070",
+      "text": "{合宿|がっしゅく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "training camp",
+        "ja": "同じ所に泊まって、いっしょに練習すること",
+        "ms": "kem latihan"
+      },
+      "note": {
+        "en": "Add します: {合宿|がっしゅく}します.",
+        "ja": "「{合宿|がっしゅく}します」と使います。",
+        "ms": "Tambah します: {合宿|がっしゅく}します."
+      }
+    },
+    {
+      "id": "ja-c49-071",
+      "text": "{反復|はんぷく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "repetition",
+        "ja": "何度も、くり返すこと",
+        "ms": "pengulangan"
+      },
+      "note": {
+        "en": "Add します: {反復|はんぷく}します.",
+        "ja": "「{反復|はんぷく}します」と使います。",
+        "ms": "Tambah します: {反復|はんぷく}します."
+      }
+    },
+    {
+      "id": "ja-c49-072",
+      "text": "{減量|げんりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "losing weight, reduction",
+        "ja": "重さや量を、減らすこと",
+        "ms": "pengurangan berat"
+      },
+      "note": {
+        "en": "Add します: {減量|げんりょう}します.",
+        "ja": "「{減量|げんりょう}します」と使います。",
+        "ms": "Tambah します: {減量|げんりょう}します."
+      }
+    },
+    {
+      "id": "ja-c49-073",
+      "text": "{素質|そしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "natural ability",
+        "ja": "生まれつき持っている、のびる力",
+        "ms": "bakat semula jadi"
+      }
+    },
+    {
+      "id": "ja-c49-074",
+      "text": "{忍耐|にんたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "patience, endurance",
+        "ja": "苦しいことを、じっと我慢すること",
+        "ms": "ketabahan"
+      }
+    },
+    {
+      "id": "ja-c49-075",
+      "text": "{達成|たっせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "achievement",
+        "ja": "目標を、やり終えること",
+        "ms": "pencapaian"
+      },
+      "note": {
+        "en": "Add します: {達成|たっせい}します.",
+        "ja": "「{達成|たっせい}します」と使います。",
+        "ms": "Tambah します: {達成|たっせい}します."
+      }
+    },
+    {
+      "id": "ja-c49-076",
+      "text": "{快挙|かいきょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brilliant feat",
+        "ja": "みんなが驚く、すばらしい結果",
+        "ms": "kejayaan gemilang"
+      }
+    },
+    {
+      "id": "ja-c49-077",
+      "text": "{栄光|えいこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "glory",
+        "ja": "勝ったり成功したりして得る、輝く名誉",
+        "ms": "kegemilangan"
+      }
+    },
+    {
+      "id": "ja-c49-078",
+      "text": "{名誉|めいよ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "honour",
+        "ja": "よいことをして、人に認められること",
+        "ms": "penghormatan, maruah"
+      }
+    },
+    {
+      "id": "ja-c49-079",
+      "text": "{屈辱|くつじょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "humiliation",
+        "ja": "負けたりばかにされたりした、つらい気持ち",
+        "ms": "penghinaan"
+      }
+    },
+    {
+      "id": "ja-c49-080",
+      "text": "{敗者|はいしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "loser",
+        "ja": "負けた人",
+        "ms": "pihak yang kalah"
+      }
+    },
+    {
+      "id": "ja-c49-081",
+      "text": "{勝者|しょうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "winner",
+        "ja": "勝った人",
+        "ms": "pemenang"
+      }
+    },
+    {
+      "id": "ja-c49-082",
+      "text": "{勝敗|しょうはい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "victory or defeat",
+        "ja": "勝つことと、負けること",
+        "ms": "kalah menang"
+      }
+    },
+    {
+      "id": "ja-c49-083",
+      "text": "{無責任|むせきにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "irresponsibility",
+        "ja": "責任を、考えないこと",
+        "ms": "tidak bertanggungjawab"
+      }
+    },
+    {
+      "id": "ja-c49-084",
+      "text": "{出場|しゅつじょう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "take part (in a contest)",
+        "ja": "大会や試合に、出ること",
+        "ms": "menyertai pertandingan"
+      },
+      "forms": [
+        "{出場|しゅつじょう}"
+      ]
+    },
+    {
+      "id": "ja-c49-085",
+      "text": "{勝|か}ち{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "win, gain by effort",
+        "ja": "頑張って、自分の物にすること",
+        "ms": "memenangi"
+      }
+    },
+    {
+      "id": "ja-c49-086",
+      "text": "{引|ひ}き{分|わ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "draw, tie",
+        "ja": "勝ち負けが決まらないで、終わること",
+        "ms": "seri"
+      }
+    },
+    {
+      "id": "ja-c49-087",
+      "text": "{打|う}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hit, strike",
+        "ja": "球などに、物を強く当てること",
+        "ms": "memukul"
+      }
+    },
+    {
+      "id": "ja-c49-088",
+      "text": "{蹴|け}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "kick",
+        "ja": "足で、物を強く押すこと",
+        "ms": "menendang"
+      }
+    },
+    {
+      "id": "ja-c49-089",
+      "text": "{捕|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "catch",
+        "ja": "動く物を、手でつかむこと",
+        "ms": "menangkap"
+      }
+    },
+    {
+      "id": "ja-c49-090",
+      "text": "{跳|と}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "jump",
+        "ja": "足で強く押して、上や前へ行くこと",
+        "ms": "melompat"
+      }
+    },
+    {
+      "id": "ja-c49-091",
+      "text": "{飛|と}び{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "dive, jump in",
+        "ja": "水の中などに、勢いよく入ること",
+        "ms": "terjun"
+      }
+    },
+    {
+      "id": "ja-c49-092",
+      "text": "{跳|は}ねます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bounce, leap",
+        "ja": "上に、勢いよく上がること",
+        "ms": "melantun, melompat"
+      }
+    },
+    {
+      "id": "ja-c49-093",
+      "text": "{滑|すべ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "slide, slip, ski",
+        "ja": "氷や雪の上などを、すっと動くこと",
+        "ms": "menggelongsor, tergelincir"
+      }
+    },
+    {
+      "id": "ja-c49-094",
+      "text": "{追|お}い{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "drive into, corner",
+        "ja": "逃げられない所まで、追うこと",
+        "ms": "mendesak"
+      }
+    },
+    {
+      "id": "ja-c49-095",
+      "text": "{追|お}い{詰|つ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "corner, hunt down",
+        "ja": "逃げる所がなくなるまで、追うこと",
+        "ms": "menghimpit"
+      }
+    },
+    {
+      "id": "ja-c49-096",
+      "text": "{追|お}い{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "close in on, catch up",
+        "ja": "前の相手に、近づいて行くこと",
+        "ms": "semakin menghampiri"
+      }
+    },
+    {
+      "id": "ja-c49-097",
+      "text": "{踏|ふ}み{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "step forward",
+        "ja": "前へ足を出すこと。新しいことを始めること",
+        "ms": "melangkah ke hadapan"
+      }
+    },
+    {
+      "id": "ja-c49-098",
+      "text": "{乗|の}り{切|き}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "get through, ride out",
+        "ja": "苦しい時を、最後まで頑張ること",
+        "ms": "mengharungi"
+      }
+    },
+    {
+      "id": "ja-c49-099",
+      "text": "やり{遂|と}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "carry through",
+        "ja": "難しいことを、最後までやること",
+        "ms": "menyelesaikan hingga akhir"
+      }
+    },
+    {
+      "id": "ja-c49-100",
+      "text": "{成|な}し{遂|と}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "accomplish",
+        "ja": "大きなことを、最後までやること",
+        "ms": "mencapai (perkara besar)"
+      }
+    },
+    {
+      "id": "ja-c49-101",
+      "text": "{力尽|ちからつ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "run out of strength",
+        "ja": "力を全部使って、動けなくなること",
+        "ms": "kehabisan tenaga"
+      }
+    },
+    {
+      "id": "ja-c49-102",
+      "text": "くじけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose heart",
+        "ja": "途中で、やる気がなくなること",
+        "ms": "patah semangat"
+      }
+    },
+    {
+      "id": "ja-c49-103",
+      "text": "{燃|も}え{尽|つ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "burn out",
+        "ja": "全部燃えること。全力を出して、やる気がなくなること",
+        "ms": "kehabisan semangat"
+      }
+    },
+    {
+      "id": "ja-c49-104",
+      "text": "{素早|すばや}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "quick, nimble",
+        "ja": "動きが、とても速いようす",
+        "ms": "pantas"
+      }
+    },
+    {
+      "id": "ja-c49-105",
+      "text": "たくましい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sturdy, robust",
+        "ja": "体や心が、強くて頼れるようす",
+        "ms": "tegap, tabah"
+      }
+    },
+    {
+      "id": "ja-c49-106",
+      "text": "{勇|いさ}ましい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "brave",
+        "ja": "恐れないで、向かって行くようす",
+        "ms": "berani"
+      }
+    },
+    {
+      "id": "ja-c49-107",
+      "text": "{誇|ほこ}らしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "proud",
+        "ja": "自分や仲間を、立派だと思うようす",
+        "ms": "berasa bangga"
+      }
+    },
+    {
+      "id": "ja-c49-108",
+      "text": "{強烈|きょうれつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "intense, fierce",
+        "ja": "力や印象が、とても強いようす",
+        "ms": "sangat kuat"
+      }
+    },
+    {
+      "id": "ja-c49-109",
+      "text": "{互角|ごかく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "evenly matched",
+        "ja": "両方の力が、同じぐらいのようす",
+        "ms": "seimbang"
+      }
+    },
+    {
+      "id": "ja-c49-110",
+      "text": "{無敵|むてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unbeatable",
+        "ja": "相手になる人がいないほど、強いようす",
+        "ms": "tidak terkalahkan"
+      }
+    },
+    {
+      "id": "ja-c49-111",
+      "text": "{不屈|ふくつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "indomitable",
+        "ja": "どんなに苦しくても、負けないようす",
+        "ms": "pantang menyerah"
+      }
+    },
+    {
+      "id": "ja-c49-112",
+      "text": "{無謀|むぼう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "reckless",
+        "ja": "後のことを考えないで、危ないことをするようす",
+        "ms": "melulu"
+      }
+    },
+    {
+      "id": "ja-c49-113",
+      "text": "{過酷|かこく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "harsh, gruelling",
+        "ja": "厳しすぎるようす",
+        "ms": "sangat berat, memeritkan"
+      }
+    },
+    {
+      "id": "ja-c49-114",
+      "text": "{必死|ひっし}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "desperate, with all one's might",
+        "ja": "死ぬ気で、一生懸命するようす",
+        "ms": "bermati-matian"
+      }
+    },
+    {
+      "id": "ja-c49-115",
+      "text": "{全力|ぜんりょく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "(with) all one's strength",
+        "ja": "出せるだけの、全部の力",
+        "ms": "sepenuh tenaga"
+      }
+    },
+    {
+      "id": "ja-c49-116",
+      "text": "{対等|たいとう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "equal",
+        "ja": "どちらも、上や下がないようす",
+        "ms": "setara"
+      }
+    },
+    {
+      "id": "ja-c49-117",
+      "text": "{健闘|けんとう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "good fight",
+        "ja": "力いっぱい、よく戦うこと",
+        "ms": "perjuangan yang baik"
+      }
+    },
+    {
+      "id": "ja-c49-118",
+      "text": "ぎりぎり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just barely",
+        "ja": "もう少しで、だめになるところのようす",
+        "ms": "cukup-cukup, nyaris"
+      }
+    },
+    {
+      "id": "ja-c49-119",
+      "text": "まんまと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "neatly, fairly (deceived)",
+        "ja": "思ったとおりに、上手に",
+        "ms": "dengan mudah (tertipu)"
+      }
+    },
+    {
+      "id": "ja-c49-120",
+      "text": "{正々堂々|せいせいどうどう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "fair and square",
+        "ja": "悪いことをしないで、立派に",
+        "ms": "secara jujur dan berani"
+      }
+    },
+    {
+      "id": "ja-c49-121",
+      "text": "ひたすら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "single-mindedly",
+        "ja": "ほかのことを考えないで、それだけ",
+        "ms": "semata-mata, tanpa henti"
+      }
+    },
+    {
+      "id": "ja-c49-122",
+      "text": "てまで",
+      "pos": "particle",
+      "meaning": {
+        "en": "even going so far as to",
+        "ja": "「〜するのは普通ではない。それほどのことをして」",
+        "ms": "sehingga sanggup"
+      },
+      "note": {
+        "en": "{体|からだ}を {壊|こわ}してまで {続|つづ}ける: too high a price.",
+        "ja": "「体を壊してまで」のように使います。",
+        "ms": "{体|からだ}を {壊|こわ}してまで {続|つづ}ける: harga yang terlalu tinggi."
+      },
+      "forms": [
+        "でまで"
+      ]
+    },
+    {
+      "id": "ja-c49-123",
+      "text": "からこそ",
+      "pos": "particle",
+      "meaning": {
+        "en": "precisely because",
+        "ja": "「それが本当の理由だ」と強く言うとき",
+        "ms": "justeru kerana"
+      },
+      "note": {
+        "en": "{負|ま}けたからこそ、{強|つよ}く なれた.",
+        "ja": "「負けたからこそ」のように使います。",
+        "ms": "{負|ま}けたからこそ、{強|つよ}く なれた."
+      }
+    },
+    {
+      "id": "ja-c49-124",
+      "text": "ものですから",
+      "pos": "particle",
+      "meaning": {
+        "en": "because (a polite excuse)",
+        "ja": "理由をていねいに言って、わかってもらうとき",
+        "ms": "sebab (alasan sopan)"
+      },
+      "note": {
+        "en": "For excuses: {電車|でんしゃ}が {止|と}まった ものですから.",
+        "ja": "言い訳をするときに使います。",
+        "ms": "Untuk alasan: {電車|でんしゃ}が {止|と}まった ものですから."
+      },
+      "forms": [
+        "もので",
+        "もんで"
+      ]
+    },
+    {
+      "id": "ja-c49-125",
+      "text": "てでも",
+      "pos": "particle",
+      "meaning": {
+        "en": "even if it means",
+        "ja": "「どんなに難しい方法でも、必ず」",
+        "ms": "walaupun terpaksa"
+      },
+      "note": {
+        "en": "はってでも {行|い}く: whatever it takes.",
+        "ja": "「お金を払ってでも」のように使います。",
+        "ms": "お{金|かね}を {払|はら}ってでも {行|い}く."
+      },
+      "forms": [
+        "でも"
+      ]
+    },
+    {
+      "id": "ja-c49-126",
+      "text": "ばこそ",
+      "pos": "particle",
+      "meaning": {
+        "en": "only because",
+        "ja": "「〜だから」を強く言う、かたい言い方",
+        "ms": "hanya kerana"
+      },
+      "note": {
+        "en": "あなたを {思|おも}えばこそ.",
+        "ja": "「あなたを思えばこそ」のように使います。",
+        "ms": "あなたを {思|おも}えばこそ."
+      }
+    },
+    {
+      "id": "ja-c49-127",
+      "text": "なり",
+      "pos": "particle",
+      "meaning": {
+        "en": "either … or (some such)",
+        "ja": "例を挙げて、「どれかを選んで」と言うとき",
+        "ms": "sama ada … atau"
+      },
+      "note": {
+        "en": "{電話|でんわ}するなり、メールを {送|おく}るなり.",
+        "ja": "「電話するなり、メールを送るなり」のように使います。",
+        "ms": "{電話|でんわ}するなり、メールを {送|おく}るなり."
+      }
+    },
+    {
+      "id": "ja-c49-128",
+      "text": "ところ‿まで",
+      "pos": "particle",
+      "meaning": {
+        "en": "as far as, to the point where",
+        "ja": "「〜できる最後の所まで」",
+        "ms": "setakat yang"
+      },
+      "note": {
+        "en": "{行|い}ける ところまで {行|い}く.",
+        "ja": "「行けるところまで行く」のように使います。",
+        "ms": "{行|い}ける ところまで {行|い}く."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c49-f01",
+      "pattern": "___{抜|ぬ}きます。",
+      "sentences": [
+        {
+          "text": "{足|あし}‿が {痛|いた}くて‿も、{最後|さいご}‿まで {走|はし}り{抜|ぬ}きました。",
+          "meaning": {
+            "en": "Though my foot hurt, I ran right to the end.",
+            "ja": "初めてマラソンに出た人が話します",
+            "ms": "Walaupun kaki sakit, saya berlari hingga ke penghujung."
+          }
+        },
+        {
+          "text": "{苦|くる}しい リハビリ‿を、{6か月|ろっかげつ} {頑張|がんば}り{抜|ぬ}きました。",
+          "meaning": {
+            "en": "I stuck out six hard months of rehabilitation.",
+            "ja": "けがから戻った選手です",
+            "ms": "Saya bertahan melalui pemulihan yang perit selama enam bulan."
+          }
+        },
+        {
+          "text": "チーム‿は、{最後|さいご}‿まで {戦|たたか}い{抜|ぬ}きました。",
+          "meaning": {
+            "en": "The team fought to the very end.",
+            "ja": "決勝の後のニュースです",
+            "ms": "Pasukan berjuang hingga ke titik akhir."
+          }
+        },
+        {
+          "text": "{考|かんが}え{抜|ぬ}いた {作戦|さくせん}‿でしたが、{負|ま}けて しまいました。",
+          "meaning": {
+            "en": "It was a plan thought through to the last detail, but we lost.",
+            "ja": "コーチが、試合を振り返ります",
+            "ms": "Strateginya sudah difikirkan masak-masak, tetapi kami kalah."
+          }
+        },
+        {
+          "text": "{一度|いちど} {決|き}めたら、やり{抜|ぬ}く つもり‿です。",
+          "meaning": {
+            "en": "Once I've decided, I mean to see it through.",
+            "ja": "登山の計画を話します",
+            "ms": "Apabila sudah membuat keputusan, saya akan menyelesaikannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f02",
+      "pattern": "___てまで",
+      "sentences": [
+        {
+          "text": "{体|からだ}‿を {壊|こわ}して‿まで、{練習|れんしゅう}‿を {続|つづ}ける {必要|ひつよう}‿は ありません。",
+          "meaning": {
+            "en": "There's no need to go on training until you ruin your health.",
+            "ja": "医者が、若い選手に言います",
+            "ms": "Tidak perlu berlatih sehingga merosakkan badan."
+          }
+        },
+        {
+          "text": "{反則|はんそく}‿を して‿まで、{勝|か}ちたい‿とは {思|おも}いません。",
+          "meaning": {
+            "en": "I don't want to win if it means fouling.",
+            "ja": "選手が、負けた理由を聞かれました",
+            "ms": "Saya tidak mahu menang sehingga melakukan kesalahan."
+          }
+        },
+        {
+          "text": "{借金|しゃっきん}‿を して‿まで、{海外|かいがい}‿の {大会|たいかい}‿に {行|い}きました。",
+          "meaning": {
+            "en": "They even borrowed money to go to a tournament abroad.",
+            "ja": "若いころの話をしています",
+            "ms": "Dia sampai berhutang untuk pergi ke kejohanan di luar negara."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿を やめて‿まで、{夢|ゆめ}‿を {追|お}いかけました。",
+          "meaning": {
+            "en": "He gave up even his job to follow his dream.",
+            "ja": "登山家を紹介します",
+            "ms": "Dia sampai berhenti kerja demi mengejar impian."
+          }
+        },
+        {
+          "text": "{友人|ゆうじん}‿を {失|うしな}って‿まで、{勝負|しょうぶ}‿に こだわる‿のですか。",
+          "meaning": {
+            "en": "Do you care about winning so much that you'd lose a friend over it?",
+            "ja": "けんかをした二人に、コーチが言います",
+            "ms": "Adakah awak begitu mementingkan kemenangan sehingga sanggup kehilangan kawan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f03",
+      "pattern": "___からこそ、",
+      "sentences": [
+        {
+          "text": "{負|ま}けた‿からこそ、{大切|たいせつ}‿な こと‿が わかりました。",
+          "meaning": {
+            "en": "It was precisely because I lost that I learned what matters.",
+            "ja": "決勝で負けた選手の言葉です",
+            "ms": "Justeru kerana kalah, saya memahami apa yang penting."
+          }
+        },
+        {
+          "text": "{仲間|なかま}‿が いる‿からこそ、くじけないで {続|つづ}けられます。",
+          "meaning": {
+            "en": "It's because I have teammates that I can go on without losing heart.",
+            "ja": "合宿の夜に話します",
+            "ms": "Justeru kerana ada rakan sepasukan, saya dapat meneruskan tanpa patah semangat."
+          }
+        },
+        {
+          "text": "ライバルだからこそ、{相手|あいて}‿の {強|つよ}さ‿が わかります。",
+          "meaning": {
+            "en": "It's just because we're rivals that I know how strong they are.",
+            "ja": "試合の前のインタビューです",
+            "ms": "Justeru kerana kami pesaing, saya tahu kekuatannya."
+          }
+        },
+        {
+          "text": "{危|あぶ}ない‿からこそ、{準備|じゅんび}‿を しっかり します。",
+          "meaning": {
+            "en": "Precisely because it's dangerous, we prepare thoroughly.",
+            "ja": "冬の登山の説明会です",
+            "ms": "Justeru kerana berbahaya, kami membuat persediaan rapi."
+          }
+        },
+        {
+          "text": "{今|いま}だからこそ、{言|い}える こと‿も あります。",
+          "meaning": {
+            "en": "There are things I can say only now.",
+            "ja": "引退した選手が、昔の話をします",
+            "ms": "Ada perkara yang hanya boleh saya katakan sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f04",
+      "pattern": "___ものですから、 / ___もので、",
+      "sentences": [
+        {
+          "text": "{電車|でんしゃ}‿が {止|と}まった ものですから、{遅|おく}れて しまいました。",
+          "meaning": {
+            "en": "The trains stopped, you see, and so I'm late.",
+            "ja": "練習に遅れて、コーチに謝ります",
+            "ms": "Kereta api berhenti, sebab itu saya lewat."
+          }
+        },
+        {
+          "text": "{初|はじ}めて‿な もので、やり{方|かた}‿が よく わかりません。",
+          "meaning": {
+            "en": "It's my first time, so I don't quite know how it's done.",
+            "ja": "スキーの教室で、先生に言います",
+            "ms": "Ini kali pertama, jadi saya kurang tahu caranya."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿が {熱|ねつ}‿を {出|だ}した ものですから、{今日|きょう}‿は {休|やす}ませて ください。",
+          "meaning": {
+            "en": "My child has a fever, so please let me take today off.",
+            "ja": "会社に電話をかけます",
+            "ms": "Anak saya demam, jadi izinkan saya bercuti hari ini."
+          }
+        },
+        {
+          "text": "あまり‿に {速|はや}い もので、{球|たま}‿が {見|み}えませんでした。",
+          "meaning": {
+            "en": "It was so fast that I couldn't see the ball.",
+            "ja": "強い投手と勝負した後です",
+            "ms": "Terlalu laju sehingga saya tidak nampak bolanya."
+          }
+        },
+        {
+          "text": "{足|あし}‿を けがした ものですから、しばらく {走|はし}れません。",
+          "meaning": {
+            "en": "I've hurt my foot, so I can't run for a while.",
+            "ja": "友人に、大会へ誘われました",
+            "ms": "Kaki saya cedera, jadi saya tidak dapat berlari buat sementara waktu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f05",
+      "pattern": "___てでも",
+      "sentences": [
+        {
+          "text": "{仕事|しごと}‿を {休|やす}んででも、{決勝|けっしょう}‿を {見|み}‿に {行|い}きます。",
+          "meaning": {
+            "en": "I'll go and see the final even if I have to take a day off.",
+            "ja": "同じチームのファンが話します",
+            "ms": "Walaupun terpaksa bercuti, saya akan pergi menonton perlawanan akhir."
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {借|か}りてでも、この {大会|たいかい}‿に {出|で}たい‿です。",
+          "meaning": {
+            "en": "I want to be in this contest even if I have to borrow the money.",
+            "ja": "若い選手が、親に頼みます",
+            "ms": "Walaupun terpaksa berhutang, saya mahu menyertai pertandingan ini."
+          }
+        },
+        {
+          "text": "{眠|ねむ}る {時間|じかん}‿を {減|へ}らしてでも、{練習|れんしゅう}‿を {続|つづ}けます。",
+          "meaning": {
+            "en": "I'll keep on training even at the cost of sleep.",
+            "ja": "仕事をしながら走る人の話です",
+            "ms": "Walaupun terpaksa mengurangkan tidur, saya akan terus berlatih."
+          }
+        },
+        {
+          "text": "{医者|いしゃ}‿を {呼|よ}んででも、{休|やす}ませる‿べきです。",
+          "meaning": {
+            "en": "You should make them rest, even if you have to call a doctor.",
+            "ja": "無理をする選手を、みんなが心配しています",
+            "ms": "Dia patut disuruh berehat walaupun terpaksa memanggil doktor."
+          }
+        },
+        {
+          "text": "{歩|ある}いてでも、ゴール‿まで {行|い}く つもり‿です。",
+          "meaning": {
+            "en": "I mean to reach the finish, even if I have to walk.",
+            "ja": "マラソンの途中で、足が痛くなりました",
+            "ms": "Saya mahu sampai ke garisan penamat walaupun terpaksa berjalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f06",
+      "pattern": "___ばこそ、",
+      "sentences": [
+        {
+          "text": "あなた‿の {体|からだ}‿を {思|おも}えば‿こそ、{厳|きび}しく {言|い}う‿んです。",
+          "meaning": {
+            "en": "It's only because I care about your health that I speak so firmly.",
+            "ja": "コーチが、選手に話します",
+            "ms": "Saya bertegas hanya kerana memikirkan kesihatan awak."
+          }
+        },
+        {
+          "text": "{健康|けんこう}‿で あれば‿こそ、{好|す}き‿な スポーツ‿も できます。",
+          "meaning": {
+            "en": "It is only because one is healthy that one can enjoy one's sport.",
+            "ja": "病気が治った人の言葉です",
+            "ms": "Hanya kerana sihat, kita boleh bersukan."
+          }
+        },
+        {
+          "text": "{仲間|なかま}‿が あれば‿こそ、ここ‿まで {来|こ}られました。",
+          "meaning": {
+            "en": "It is only thanks to my teammates that I have come this far.",
+            "ja": "優勝のあいさつです",
+            "ms": "Hanya kerana adanya rakan, saya dapat sampai ke sini."
+          }
+        },
+        {
+          "text": "{信|しん}じて いれば‿こそ、{任|まか}せた‿のです。",
+          "meaning": {
+            "en": "It is just because I trust you that I left it to you.",
+            "ja": "若い選手を最後に出した理由です",
+            "ms": "Hanya kerana percaya, saya menyerahkannya kepada awak."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿の {支|ささ}え‿が あれば‿こそ、{成|な}し{遂|と}げられた {快挙|かいきょ}‿です。",
+          "meaning": {
+            "en": "It is a feat that could be achieved only with a family's support.",
+            "ja": "山頂に着いた人を紹介する記事です",
+            "ms": "Kejayaan ini hanya dapat dicapai kerana sokongan keluarga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f07",
+      "pattern": "___なり ___なり",
+      "sentences": [
+        {
+          "text": "{困|こま}ったら、{電話|でんわ}するなり メール‿を {送|おく}るなり して ください。",
+          "meaning": {
+            "en": "If you're in trouble, phone or e-mail or whatever.",
+            "ja": "合宿の前に、担当の人が言います",
+            "ms": "Kalau ada masalah, telefonlah atau hantarlah e-mel."
+          }
+        },
+        {
+          "text": "{疲|つか}れた‿なら、{座|すわ}るなり {横|よこ}‿に なるなり して {休|やす}んで ください。",
+          "meaning": {
+            "en": "If you're tired, sit down or lie down and rest.",
+            "ja": "登山の途中で、案内の人が言います",
+            "ms": "Kalau penat, duduklah atau baringlah untuk berehat."
+          }
+        },
+        {
+          "text": "{先生|せんせい}なり コーチなり、だれか‿に {相談|そうだん}した ほう‿が いい‿です。",
+          "meaning": {
+            "en": "You should talk to someone, a teacher or a coach.",
+            "ja": "部活をやめたい友人に言います",
+            "ms": "Lebih baik berbincang dengan seseorang, sama ada guru atau jurulatih."
+          }
+        },
+        {
+          "text": "{走|はし}るなり {泳|およ}ぐなり、{毎日|まいにち} {体|からだ}‿を {動|うご}かして います。",
+          "meaning": {
+            "en": "Running or swimming, I get some exercise every day.",
+            "ja": "健康の秘密を聞かれました",
+            "ms": "Sama ada berlari atau berenang, saya bergerak setiap hari."
+          }
+        },
+        {
+          "text": "{賛成|さんせい}するなり {反対|はんたい}するなり、はっきり {言|い}って ください。",
+          "meaning": {
+            "en": "For or against, please say it clearly.",
+            "ja": "作戦の会議です",
+            "ms": "Sama ada setuju atau membantah, tolong nyatakan dengan jelas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c49-f08",
+      "pattern": "___ところまで / ___だけ",
+      "sentences": [
+        {
+          "text": "{行|い}ける ところ‿まで、{行|い}って みましょう。",
+          "meaning": {
+            "en": "Let's go as far as we can.",
+            "ja": "天気が悪くなりそうな山で話します",
+            "ms": "Mari kita pergi sejauh yang boleh."
+          }
+        },
+        {
+          "text": "やれる ところ‿まで やって、だめ‿なら {諦|あきら}めます。",
+          "meaning": {
+            "en": "I'll do as much as I can, and if it's no good, I'll give up.",
+            "ja": "リハビリを始める選手です",
+            "ms": "Saya akan buat setakat yang mampu; kalau gagal, saya mengalah."
+          }
+        },
+        {
+          "text": "できるだけ‿の こと‿は しました。",
+          "meaning": {
+            "en": "We did all we could.",
+            "ja": "負けた試合の後です",
+            "ms": "Kami sudah melakukan segala yang termampu."
+          }
+        },
+        {
+          "text": "あ‿と {1点|いってん}‿の ところ‿まで {追|お}い{上|あ}げました‿が、{負|ま}けました。",
+          "meaning": {
+            "en": "We closed to within a point, but lost.",
+            "ja": "バスケットボールの試合の話です",
+            "ms": "Kami mengejar hingga tinggal satu mata, tetapi kalah."
+          }
+        },
+        {
+          "text": "{走|はし}れる‿だけ {走|はし}って、{最後|さいご}‿は {歩|ある}きました。",
+          "meaning": {
+            "en": "I ran for as long as I could and walked the last part.",
+            "ja": "初めての大会の感想です",
+            "ms": "Saya berlari selagi mampu, dan berjalan pada akhirnya."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A runner and a coach, three months after the injury",
+      "ja": "けがから3か月後、選手とコーチが話す",
+      "ms": "Pelari dan jurulatih, tiga bulan selepas kecederaan"
+    },
+    "lines": [
+      {
+        "id": "ja-c49-s01",
+        "speaker": "コーチ",
+        "text": "アイナさん、{少|すこ}し いい‿ですか。{昨日|きのう}‿も {夜|よる} {走|はし}って いた‿と {聞|き}きました‿が。",
+        "meaning": {
+          "en": "Aina-san, have you a moment? I hear you were running last night again.",
+          "ms": "Aina-san, ada masa sekejap? Saya dengar awak berlari malam tadi lagi."
+        }
+      },
+      {
+        "id": "ja-c49-s02",
+        "speaker": "アイナ",
+        "text": "すみません。{大会|たいかい}‿まで あ‿と {1か月|いっかげつ}‿な もので、{不安|ふあん}‿に なって しまって。",
+        "meaning": {
+          "en": "I'm sorry. With only a month until the race, you see, I got anxious.",
+          "ms": "Maaf. Tinggal sebulan sahaja lagi, jadi saya berasa risau."
+        },
+        "wrong": [
+          {
+            "text": "すみません。{大会|たいかい}‿まで あ‿と {1か月|いっかげつ}‿なのに、だれ‿も {走|はし}りません。",
+            "why": {
+              "en": "The coach asks about Aina-san's own running.",
+              "ja": "アイナさん自身のことを聞かれています。",
+              "ms": "Jurulatih bertanya tentang larian Aina-san sendiri."
+            }
+          },
+          {
+            "text": "すみません。{大会|たいかい}‿は もう {終|お}わった もので、{不安|ふあん}‿に なって しまって。",
+            "why": {
+              "en": "The race is still to come.",
+              "ja": "大会はこれからです。",
+              "ms": "Pertandingan belum berlangsung."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s03",
+        "speaker": "コーチ",
+        "text": "{気持|きも}ち‿は わかります。でも、{体|からだ}‿を {壊|こわ}して‿まで {出|で}る {大会|たいかい}‿では ありません‿よ。",
+        "meaning": {
+          "en": "I understand how you feel. But no race is worth ruining your health for.",
+          "ms": "Saya faham. Tetapi tiada pertandingan yang berbaloi sehingga merosakkan badan."
+        },
+        "wrong": [
+          {
+            "text": "{気持|きも}ち‿は わかります。だから、{毎晩|まいばん} {倒|たお}れる‿まで {走|はし}って ください。",
+            "why": {
+              "en": "No coach would order that three months after an injury.",
+              "ja": "けがの3か月後に、そんなことは言いません。",
+              "ms": "Tiada jurulatih menyuruh begitu selepas kecederaan."
+            }
+          },
+          {
+            "text": "{気持|きも}ち‿は わかります。でも、{体|からだ}‿を {壊|こわ}してでも {休|やす}んで ください。",
+            "why": {
+              "en": "Resting doesn't ruin your health; てでも is for something you want at any price.",
+              "ja": "休んでも体は壊れません。「てでも」は、強く望むときに使います。",
+              "ms": "Berehat tidak merosakkan badan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s04",
+        "speaker": "アイナ",
+        "text": "でも、この {大会|たいかい}‿だけは、{歩|ある}いてでも {出|で}たい‿んです。",
+        "meaning": {
+          "en": "But this one race I want to be in even if I have to walk it.",
+          "ms": "Tetapi pertandingan ini, saya mahu sertai walaupun terpaksa berjalan."
+        },
+        "wrong": [
+          {
+            "text": "でも、この {大会|たいかい}‿だけは、{歩|ある}いて‿まで {休|やす}みたい‿んです。",
+            "why": {
+              "en": "You can't walk your way to a rest.",
+              "ja": "歩くことと休むことは反対です。",
+              "ms": "Berjalan dan berehat itu bertentangan."
+            }
+          },
+          {
+            "text": "はい、では {引退|いんたい}します。さようなら。",
+            "why": {
+              "en": "Aina-san has just said how anxious they are to run.",
+              "ja": "走りたいと思っている人の答えではありません。",
+              "ms": "Itu bukan jawapan orang yang mahu berlari."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s05",
+        "speaker": "コーチ",
+        "text": "どうして そんな‿に こだわる‿んですか。",
+        "meaning": {
+          "en": "Why does it matter so much to you?",
+          "ms": "Mengapa awak begitu mementingkannya?"
+        },
+        "wrong": [
+          {
+            "text": "どうして そんな‿に {走|はし}りたく ない‿んですか。",
+            "why": {
+              "en": "Aina-san does want to run.",
+              "ja": "アイナさんは走りたいのです。",
+              "ms": "Aina-san memang mahu berlari."
+            }
+          },
+          {
+            "text": "{靴|くつ}‿は どこ‿で {買|か}いました‿か。",
+            "why": {
+              "en": "The coach wants the reason, not a shoe shop.",
+              "ja": "理由を聞く所です。",
+              "ms": "Jurulatih mahu tahu sebabnya, bukan kedai kasut."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s06",
+        "speaker": "アイナ",
+        "text": "{去年|きょねん}、この {大会|たいかい}‿で けが‿を しました。だからこそ、{同|おな}じ {道|みち}‿を {走|はし}り{抜|ぬ}いて、{終|お}わり‿に したい‿んです。",
+        "meaning": {
+          "en": "Last year it was in this race that I was hurt. That's exactly why I want to run that same road to the end and be done with it.",
+          "ms": "Tahun lepas saya cedera dalam pertandingan ini. Justeru itu, saya mahu menghabiskan jalan yang sama dan menamatkannya."
+        },
+        "wrong": [
+          {
+            "text": "{去年|きょねん}、この {大会|たいかい}‿で {優勝|ゆうしょう}しました。だからこそ、{怖|こわ}い‿んです。",
+            "why": {
+              "en": "The injury happened there; a win would be nothing to fear.",
+              "ja": "そこでけがをしたのです。優勝なら怖くありません。",
+              "ms": "Di situ dia cedera; menang bukan sesuatu yang menakutkan."
+            }
+          },
+          {
+            "text": "{去年|きょねん}、この {大会|たいかい}‿を {走|はし}り{抜|ぬ}きました‿から、もう いい‿です。",
+            "why": {
+              "en": "If it had been run to the end, there'd be nothing left to finish.",
+              "ja": "走り抜いたなら、もう出る理由がありません。",
+              "ms": "Kalau sudah dihabiskan, tiada sebab untuk menyertainya lagi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s07",
+        "speaker": "コーチ",
+        "text": "…わかりました。では、{約束|やくそく}‿です。{痛|いた}み‿が {出|で}たら、{止|と}まるなり {歩|ある}くなり、{必|かなら}ず {自分|じぶん}‿で {決|き}める こと。",
+        "meaning": {
+          "en": "…All right. Then promise me: if it hurts, you'll stop or walk; you decide for yourself.",
+          "ms": "…Baiklah. Kalau begitu, janji: jika sakit, berhentilah atau berjalanlah; awak sendiri yang tentukan."
+        },
+        "wrong": [
+          {
+            "text": "…わかりました。では、{約束|やくそく}‿です。{痛|いた}み‿が {出|で}て‿も、{絶対|ぜったい}に {止|と}まらない こと。",
+            "why": {
+              "en": "That's the opposite of taking care.",
+              "ja": "体を大切にする言葉と反対です。",
+              "ms": "Itu bertentangan dengan menjaga badan."
+            }
+          },
+          {
+            "text": "…わかりました。では、{約束|やくそく}‿です。{痛|いた}み‿が {出|で}たら、{止|と}まる‿から {歩|ある}く‿から {決|き}める こと。",
+            "why": {
+              "en": "“Either … or” is 〜なり 〜なり.",
+              "ja": "例を挙げて選ばせるときは「〜なり〜なり」です。",
+              "ms": "“Sama ada … atau” ialah 〜なり 〜なり."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c49-s08",
+        "speaker": "アイナ",
+        "text": "はい。{行|い}ける ところ‿まで、{行|い}かせて ください。",
+        "meaning": {
+          "en": "Yes. Let me go as far as I can.",
+          "ms": "Baik. Izinkan saya pergi sejauh yang mampu."
+        },
+        "wrong": [
+          {
+            "text": "はい。{行|い}ける ところ‿から、{帰|かえ}らせて ください。",
+            "why": {
+              "en": "“As far as I can” is {行|い}ける ところまで.",
+              "ja": "「最後の所まで」は「行けるところまで」です。",
+              "ms": "“Sejauh yang mampu” ialah {行|い}ける ところまで."
+            }
+          },
+          {
+            "text": "いいえ、{約束|やくそく}‿は しません。",
+            "why": {
+              "en": "The coach has just agreed on that one condition.",
+              "ja": "約束が、出てもいい条件です。",
+              "ms": "Janji itulah syarat untuk menyertai."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c49-001",
+      "ja-c49-004",
+      "ja-c49-005",
+      "ja-c49-006",
+      "ja-c49-007",
+      "ja-c49-009",
+      "ja-c49-011",
+      "ja-c49-018",
+      "ja-c49-020",
+      "ja-c49-026",
+      "ja-c49-028",
+      "ja-c49-029",
+      "ja-c49-033",
+      "ja-c49-035",
+      "ja-c49-036",
+      "ja-c49-037",
+      "ja-c49-039",
+      "ja-c49-044",
+      "ja-c49-051",
+      "ja-c49-054",
+      "ja-c49-061",
+      "ja-c49-063",
+      "ja-c49-064",
+      "ja-c49-065",
+      "ja-c49-068",
+      "ja-c49-070",
+      "ja-c49-075",
+      "ja-c49-078",
+      "ja-c49-084",
+      "ja-c49-087",
+      "ja-c49-088",
+      "ja-c49-090",
+      "ja-c49-093",
+      "ja-c49-097",
+      "ja-c49-098",
+      "ja-c49-099",
+      "ja-c49-102",
+      "ja-c49-104",
+      "ja-c49-105",
+      "ja-c49-107",
+      "ja-c49-112",
+      "ja-c49-113",
+      "ja-c49-114",
+      "ja-c49-115",
+      "ja-c49-118",
+      "ja-c49-121",
+      "ja-c49-122",
+      "ja-c49-123",
+      "ja-c49-124",
+      "ja-c49-125",
+      "ja-c49-126",
+      "ja-c49-127",
+      "ja-c49-128"
+    ],
+    "patterns": [
+      "ja-c49-f01",
+      "ja-c49-f02",
+      "ja-c49-f03",
+      "ja-c49-f04",
+      "ja-c49-f05",
+      "ja-c49-f06",
+      "ja-c49-f07",
+      "ja-c49-f08"
+    ]
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 53,
+  "title": {
+    "text": "{社説|しゃせつ} {診断|しんだん}する‿のは だれか",
+    "meaning": {
+      "en": "Editorial: Who makes the diagnosis?",
+      "ms": "Editorial: Siapa yang membuat diagnosis?"
+    }
+  },
+  "setting": {
+    "en": "A newspaper editorial. The hospital and the figures are invented.",
+    "ja": "新聞の社説です。病院も数字も作った話です。",
+    "ms": "Editorial akhbar. Hospital dan angkanya rekaan."
+  },
+  "patterns": [
+    "ja-c53-f01",
+    "ja-c53-f02",
+    "ja-c53-f04",
+    "ja-c53-f05",
+    "ja-c53-f06",
+    "ja-c53-f08"
+  ],
+  "pools": {
+    "rate": [
+      {
+        "text": "{91パーセント|きゅうじゅういちパーセント}",
+        "meaning": {
+          "en": "91 per cent",
+          "ja": "91パーセント",
+          "ms": "91 peratus"
+        }
+      },
+      {
+        "text": "{93パーセント|きゅうじゅうさんパーセント}",
+        "meaning": {
+          "en": "93 per cent",
+          "ja": "93パーセント",
+          "ms": "93 peratus"
+        }
+      },
+      {
+        "text": "{96パーセント|きゅうじゅうろくパーセント}",
+        "meaning": {
+          "en": "96 per cent",
+          "ja": "96パーセント",
+          "ms": "96 peratus"
+        }
+      }
+    ],
+    "part": [
+      {
+        "text": "{肺|はい}‿の {画像|がぞう}",
+        "meaning": {
+          "en": "images of the lungs",
+          "ja": "肺の 画像",
+          "ms": "imej paru-paru"
+        }
+      },
+      {
+        "text": "{目|め}‿の {画像|がぞう}",
+        "meaning": {
+          "en": "images of the eye",
+          "ja": "目の 画像",
+          "ms": "imej mata"
+        }
+      },
+      {
+        "text": "{皮膚|ひふ}‿の {写真|しゃしん}",
+        "meaning": {
+          "en": "photographs of the skin",
+          "ja": "皮膚の 写真",
+          "ms": "gambar kulit"
+        }
+      }
+    ],
+    "num": [
+      {
+        "text": "{5人|ごにん}",
+        "meaning": {
+          "en": "five people",
+          "ja": "5人",
+          "ms": "lima orang"
+        }
+      },
+      {
+        "text": "{6人|ろくにん}",
+        "meaning": {
+          "en": "six people",
+          "ja": "6人",
+          "ms": "enam orang"
+        }
+      },
+      {
+        "text": "{7人|しちにん}",
+        "meaning": {
+          "en": "seven people",
+          "ja": "7人",
+          "ms": "tujuh orang"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "ある {病院|びょういん}‿が、{人工知能|じんこうちのう}‿に {part}‿を {見|み}せて、{病気|びょうき}‿を {判別|はんべつ}させた。{答|こた}え‿が {正|ただ}しかった‿のは {rate}。{経験|けいけん} {20年|にじゅうねん}‿の {医師|いし}‿を、わずかに {上回|うわまわ}った という。",
+      "meaning": {
+        "en": "A hospital showed {part} to an artificial intelligence and had it tell which were diseased. It was right {rate} of the time, slightly more than doctors with twenty years' experience.",
+        "ms": "Sebuah hospital menunjukkan {part} kepada kecerdasan buatan untuk mengenal pasti penyakit. Jawapannya betul {rate}, sedikit melebihi doktor berpengalaman dua puluh tahun."
+      }
+    },
+    {
+      "text": "{医師|いし}‿の {足|た}りない {地方|ちほう}‿の {病院|びょういん}‿にとって、この {技術|ぎじゅつ}‿の {恩恵|おんけい}‿は {大|おお}きい。{専門|せんもん}‿の {医師|いし}‿が いなくて‿も、{早期|そうき}‿に {病気|びょうき}‿を {見|み}つけられる。{命|いのち}‿を {救|すく}う {技術|ぎじゅつ}‿だと {言|い}って‿も {過言|かごん}では ない。",
+      "meaning": {
+        "en": "For hospitals in the country, short of doctors, the benefit is great. Illness can be found early even where there is no specialist. It is no exaggeration to call it a technology that saves lives.",
+        "ms": "Bagi hospital luar bandar yang kekurangan doktor, manfaatnya besar. Penyakit dapat dikesan awal walaupun tanpa pakar. Tidak keterlaluan jika dikatakan ia teknologi penyelamat nyawa."
+      }
+    },
+    {
+      "text": "しかし、{同|おな}じ {病院|びょういん}‿で こんな こと‿も あった。{機械|きかい}‿が「{異常|いじょう}‿なし」と {答|こた}えた {患者|かんじゃ}‿の うち {num}‿に、その{後|ご} {病気|びょうき}‿が {見|み}つかった‿のである。{珍|めずら}しい {症状|しょうじょう}‿で、{機械|きかい}‿が {学習|がくしゅう}した データ‿には なかった。",
+      "meaning": {
+        "en": "But this too happened at the same hospital. Among the patients the machine had passed as clear, {num} were later found to be ill. Their symptoms were rare and had not been in the data the machine had learned from.",
+        "ms": "Tetapi di hospital yang sama berlaku juga hal ini. Antara pesakit yang dijawab “tiada masalah” oleh mesin, {num} kemudian didapati sakit. Simptomnya jarang ditemui dan tiada dalam data yang dipelajari mesin."
+      }
+    },
+    {
+      "text": "{間違|まちが}える こと‿だけなら、{人|ひと}‿も {同|おな}じ‿だ。{問題|もんだい}‿は、{間違|まちが}えた とき‿の {責任|せきにん}‿の {所在|しょざい}‿である。{機械|きかい}‿を {作|つく}った {会社|かいしゃ}‿か、{使|つか}った {病院|びょういん}‿か、それ‿とも {答|こた}え‿を {信|しん}じた {医師|いし}‿か。",
+      "meaning": {
+        "en": "If it were only a matter of making mistakes, people do that too. The question is where responsibility lies when a mistake is made. With the company that made the machine, the hospital that used it, or the doctor who believed it?",
+        "ms": "Kalau sekadar tersilap, manusia pun sama. Masalahnya ialah siapa yang bertanggungjawab apabila berlaku kesilapan: syarikat yang membuat mesin, hospital yang menggunakannya, atau doktor yang mempercayainya?"
+      }
+    },
+    {
+      "text": "{医師|いし}‿の ほう‿にも、{心配|しんぱい}‿は ある。{毎日|まいにち} {機械|きかい}‿の {答|こた}え‿を {見|み}て いる‿と、{自分|じぶん}‿の {目|め}‿で {考|かんが}える {力|ちから}‿が {弱|よわ}く なり‿かねない。{若|わか}い {医師|いし}‿なら、もっと {心配|しんぱい}‿だ。{便利|べんり}‿な {地図|ちず}‿を {使|つか}う うち‿に、{道|みち}‿を {覚|おぼ}えなく なる‿のと {同|おな}じ‿で ある。",
+      "meaning": {
+        "en": "There is a worry on the doctors' side too. If they look at the machine's answers every day, their own power to see and think may well weaken; all the more so with young doctors. It is the same as no longer remembering the way once we use a handy map.",
+        "ms": "Di pihak doktor pun ada kebimbangan. Jika setiap hari melihat jawapan mesin, keupayaan mereka melihat dan berfikir sendiri mungkin lemah, lebih-lebih lagi doktor muda. Sama seperti kita tidak lagi mengingati jalan kerana menggunakan peta yang mudah."
+      }
+    },
+    {
+      "text": "{今|いま}‿の {法律|ほうりつ}‿は、この {質問|しつもん}‿に はっきり {答|こた}えて いない。その まま‿では、{被害|ひがい}‿を {受|う}けた {患者|かんじゃ}‿が、だれ‿にも {責任|せきにん}‿を {問|と}えない こと‿に なり‿かねない。",
+      "meaning": {
+        "en": "Today's law gives no clear answer to that question. As things stand, a patient who has been harmed may well find that nobody can be held responsible.",
+        "ms": "Undang-undang hari ini tidak menjawab soalan ini dengan jelas. Jika dibiarkan, pesakit yang teraniaya mungkin tidak dapat mempersoalkan sesiapa."
+      }
+    },
+    {
+      "text": "{情報|じょうほう}‿の {扱|あつか}い‿も {気|き}‿に なる。{機械|きかい}‿を {育|そだ}てる‿には、{大量|たいりょう}‿の {記録|きろく}‿が {必要|ひつよう}‿だ。{名前|なまえ}‿から {昔|むかし}‿の {病気|びょうき}‿に{至|いた}るまで、{私|わたし}たち‿の {体|からだ}‿の {秘密|ひみつ}‿が、{知|し}らない うち‿に {集|あつ}められて い‿ないだろうか。",
+      "meaning": {
+        "en": "We are uneasy too about how data is handled. To train a machine takes a great mass of records. Are the secrets of our bodies, from our names to our medical histories, not being collected without our knowing?",
+        "ms": "Pengendalian maklumat juga membimbangkan. Untuk melatih mesin, rekod yang banyak diperlukan. Adakah rahsia tubuh kita, daripada nama hinggalah sejarah penyakit, dikumpulkan tanpa pengetahuan kita?"
+      }
+    },
+    {
+      "text": "もちろん、{危険|きけん}‿が ある‿から {使|つか}うな‿と {言|い}う‿のでは ない。{助|たす}かる {命|いのち}‿を {前|まえ}‿に して、{技術|ぎじゅつ}‿を {止|と}める こと‿は できない。{新|あたら}しい {物|もの}‿に {不安|ふあん}‿が ある こと‿は {否|いな}めないが、{今|いま}‿では {当|あ}たり{前|まえ}‿の {聴診器|ちょうしんき}‿も、{昔|むかし}‿は「{医師|いし}‿の {耳|みみ}‿を {悪|わる}く する」と {批判|ひはん}された‿のだ。",
+      "meaning": {
+        "en": "We do not say, of course, that it should not be used because there is danger. With lives there to be saved, one cannot stop technology. There is no denying that new things make us uneasy; but the stethoscope too was at first attacked on the grounds that it would ruin the doctor's ear.",
+        "ms": "Kami tidak berkata jangan gunakannya kerana ada bahaya. Dengan nyawa yang boleh diselamatkan, teknologi tidak dapat dihentikan. Tidak dapat dinafikan benda baharu membimbangkan; tetapi stetoskop pun pada mulanya dikritik akan merosakkan telinga doktor."
+      }
+    },
+    {
+      "text": "{費|ひ}{用|よう}‿の {問題|もんだい}‿も {忘|わす}れて‿は ならない。{最新|さいしん}‿の {機械|きかい}‿は {高|たか}く、{買|か}える‿のは {大|おお}きな {病院|びょういん}‿だけだ。{都会|とかい}‿と {地方|ちほう}‿の {差|さ}‿を {小|ちい}さく する はず‿の {技術|ぎじゅつ}‿が、{逆|ぎゃく}‿に その {差|さ}‿を {広|ひろ}げる こと‿も ある‿だろう。{国|くに}‿が どこ‿まで {助|たす}ける‿のか、{早|はや}く {決|き}める {必要|ひつよう}‿が ある。",
+      "meaning": {
+        "en": "Nor must we forget the question of cost. The latest machines are dear, and only large hospitals can buy them. A technology meant to narrow the gap between city and country may instead widen it. How far the state will help needs to be settled soon.",
+        "ms": "Soal kos juga tidak boleh dilupakan. Mesin terkini mahal dan hanya hospital besar mampu membelinya. Teknologi yang sepatutnya mengecilkan jurang antara bandar dan luar bandar mungkin meluaskannya pula. Sejauh mana kerajaan akan membantu perlu segera ditentukan."
+      }
+    },
+    {
+      "text": "{必要|ひつよう}‿なのは、{約束|やくそく}‿である。{機械|きかい}‿の {答|こた}え‿を {最後|さいご}‿に {確|たし}かめる‿のは {人|ひと}‿で ある こと。{患者|かんじゃ}‿には、{機械|きかい}‿を {使|つか}った こと‿を {必|かなら}ず {伝|つた}える こと。{集|あつ}めた {記録|きろく}‿は、{病気|びょうき}‿を {治|なお}す {目的|もくてき}‿だけに {使|つか}う こと。",
+      "meaning": {
+        "en": "What is needed is a set of promises. That the last check on the machine's answer is made by a person. That patients are always told when a machine has been used. That the records gathered are used only to cure illness.",
+        "ms": "Yang diperlukan ialah janji. Bahawa jawapan mesin akhirnya disahkan oleh manusia. Bahawa pesakit sentiasa dimaklumkan apabila mesin digunakan. Bahawa rekod hanya digunakan untuk mengubati penyakit."
+      }
+    },
+    {
+      "text": "{病気|びょうき}‿を {知|し}らされる とき、{人|ひと}‿は {数字|すうじ}‿では なく、{目|め}‿を {見|み}て {話|はな}して くれる {相手|あいて}‿を {求|もと}める。その {役目|やくめ}‿まで {機械|きかい}‿に {渡|わた}して しまったら、それ‿は もう {医療|いりょう}‿では ない。{技術|ぎじゅつ}‿は、{人|ひと}‿を {楽|らく}‿に する ために {使|つか}う。それ‿が {進歩|しんぽ}という‿ものだろう。",
+      "meaning": {
+        "en": "When we are told that we are ill, we look not for a figure but for someone who will meet our eyes. Hand over even that part to a machine, and it is no longer medicine. Technology is there to lighten people's burden. That, surely, is what progress means.",
+        "ms": "Apabila diberitahu tentang penyakit, kita mencari bukan angka tetapi orang yang memandang mata kita. Jika peranan itu pun diserahkan kepada mesin, itu bukan lagi perubatan. Teknologi digunakan untuk memudahkan manusia. Itulah kemajuan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "rate",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How often was the machine right?",
+          "ja": "機械の答えは、どのくらい正しかったですか。",
+          "ms": "Berapa kerapkah jawapan mesin itu betul?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "part",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the machine shown?",
+          "ja": "機械に、何を見せましたか。",
+          "ms": "Apakah yang ditunjukkan kepada mesin itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "num",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "In how many patients did the machine miss an illness?",
+          "ja": "機械は、何人の病気を見落としましたか。",
+          "ms": "Berapa orangkah yang penyakitnya terlepas oleh mesin?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "part",
+      "q": {
+        "text": "この {人工知能|じんこうちのう}‿は、{part}‿から {病気|びょうき}‿を {見|み}つける。",
+        "meaning": {
+          "en": "This artificial intelligence finds illness from {part}.",
+          "ja": "この人工知能は、{part}から病気を見つける。",
+          "ms": "Kecerdasan buatan ini mengesan penyakit daripada {part}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the machine miss those patients?",
+          "ja": "機械がその患者の病気を見落としたのは、なぜですか。",
+          "ms": "Mengapakah mesin itu terlepas penyakit pesakit tersebut?"
+        }
+      },
+      "options": [
+        {
+          "text": "{画像|がぞう}‿が {暗|くら}かった‿から。",
+          "meaning": {
+            "en": "Because the images were dark.",
+            "ja": "画像が暗かったから。",
+            "ms": "Kerana imejnya gelap."
+          }
+        },
+        {
+          "text": "{学|まな}んだ こと‿の ない {症状|しょうじょう}‿だったから。",
+          "meaning": {
+            "en": "Because it had never learned those symptoms.",
+            "ja": "学んだことのない症状だったから。",
+            "ms": "Kerana simptom itu belum pernah dipelajarinya."
+          }
+        },
+        {
+          "text": "{医師|いし}‿が {答|こた}え‿を {変|か}えた‿から。",
+          "meaning": {
+            "en": "Because a doctor changed the answer.",
+            "ja": "医師が答えを変えたから。",
+            "ms": "Kerana doktor menukar jawapannya."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which question does the law not yet answer?",
+          "ja": "今の法律が答えていないのは、どんなことですか。",
+          "ms": "Soalan apakah yang belum dijawab oleh undang-undang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{間違|まちが}えた とき、だれ‿の {責任|せきにん}‿か",
+          "meaning": {
+            "en": "whose responsibility a mistake is",
+            "ja": "間違えたとき、だれの責任か",
+            "ms": "siapa yang bertanggungjawab atas kesilapan"
+          }
+        },
+        {
+          "text": "{機械|きかい}‿の {値段|ねだん}‿は いくら‿か",
+          "meaning": {
+            "en": "how much the machine costs",
+            "ja": "機械の値段はいくらか",
+            "ms": "berapa harga mesin itu"
+          }
+        },
+        {
+          "text": "だれ‿が {医師|いし}‿に なれる‿か",
+          "meaning": {
+            "en": "who can become a doctor",
+            "ja": "だれが医師になれるか",
+            "ms": "siapa yang boleh menjadi doktor"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer mention the stethoscope?",
+          "ja": "筆者が聴診器の話をしたのは、なぜですか。",
+          "ms": "Mengapakah penulis menyebut stetoskop?"
+        }
+      },
+      "options": [
+        {
+          "text": "{今|いま}‿の {機械|きかい}‿より {便利|べんり}だから。",
+          "meaning": {
+            "en": "Because it is handier than today's machines.",
+            "ja": "今の機械より便利だから。",
+            "ms": "Kerana ia lebih mudah digunakan daripada mesin sekarang."
+          }
+        },
+        {
+          "text": "{医師|いし}‿の {耳|みみ}‿が {悪|わる}く なった‿から。",
+          "meaning": {
+            "en": "Because doctors' ears grew worse.",
+            "ja": "医師の耳が悪くなったから。",
+            "ms": "Kerana telinga doktor menjadi teruk."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {道具|どうぐ}‿は、{最初|さいしょ}‿は {批判|ひはん}される ものだから。",
+          "meaning": {
+            "en": "Because new tools are always criticised at first.",
+            "ja": "新しい道具は、最初は批判されるものだから。",
+            "ms": "Kerana alat baharu memang dikritik pada mulanya."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the editorial ask for?",
+          "ja": "この社説は、何を求めていますか。",
+          "ms": "Apakah yang diminta oleh editorial ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{機械|きかい}‿を すぐ‿に やめる こと",
+          "meaning": {
+            "en": "that machines be stopped at once",
+            "ja": "機械をすぐにやめること",
+            "ms": "mesin dihentikan serta-merta"
+          }
+        },
+        {
+          "text": "{人|ひと}‿が {最後|さいご}‿に {確|たし}かめる こと",
+          "meaning": {
+            "en": "that a person make the last check",
+            "ja": "人が最後に確かめること",
+            "ms": "manusia membuat pengesahan terakhir"
+          }
+        },
+        {
+          "text": "{医師|いし}‿の {数|かず}‿を {減|へ}らす こと",
+          "meaning": {
+            "en": "that there be fewer doctors",
+            "ja": "医師の数を減らすこと",
+            "ms": "bilangan doktor dikurangkan"
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

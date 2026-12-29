@@ -1,0 +1,1268 @@
+{
+ "slip_words": [
+  "わかり",
+  "{買|か}い",
+  "{当|あ}たり",
+  "{信|しん}じ",
+  "{戻|もど}れる",
+  "{返|かえ}せる",
+  "{押|お}そう",
+  "{遅|おく}れよう",
+  "{隠|かく}そう"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c46",
+ "chapter": 46,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🏷️",
+ "title": {
+  "text": "{広告|こうこく}‿を {見分|みわ}ける",
+  "meaning": {
+   "en": "Judging what you see, no way!, for the price, starting with, and if only",
+   "ja": "「と見えます」「っこない」「わりに」「にしては」「からして」「ものなら」",
+   "ms": "Menilai apa yang dilihat, mustahil!, berbanding harga, bermula dengan, dan kalaulah boleh"
+  }
+ },
+ "slips": {
+  "stem": {
+   "en": "っこ takes the verb without ます: わかりっこ ありません.",
+   "ja": "「っこ」の前は「ます」をとった形です：わかります→わかりっこ。",
+   "ms": "っこ mengikuti kata kerja tanpa ます: わかりっこ ありません."
+  },
+  "wari": {
+   "en": "わりに joins like a noun: {値段|ねだん}の わりに, {安|やす}い わりに, {有名|ゆうめい}な わりに.",
+   "ja": "「わりに」は名詞と同じようにつながります：値段のわりに、安いわりに、有名なわりに。",
+   "ms": "わりに bersambung seperti kata nama: {値段|ねだん}の わりに, {安|やす}い わりに, {有名|ゆうめい}な わりに."
+  },
+  "shite": {
+   "en": "にしては sits right after the noun or the plain form, with no の: {日曜日|にちようび}にしては.",
+   "ja": "「にしては」の前に「の」は付けません：日曜日にしては。",
+   "ms": "にしては terus selepas kata nama, tanpa の: {日曜日|にちようび}にしては."
+  },
+  "mazu": {
+   "en": "“Starting with this very thing” is からして: {名前|なまえ}からして.",
+   "ja": "「まずこれを見ただけで」という意味は「からして」です。",
+   "ms": "“Bermula dengan ini lagi” ialah からして: {名前|なまえ}からして."
+  },
+  "tachi": {
+   "en": "“From where they stand” is からすると or から{見|み}ると.",
+   "ja": "立場から言うときは「からすると」「から見ると」です。",
+   "ms": "“Dari sudut mereka” ialah からすると atau から{見|み}ると."
+  },
+  "kano": {
+   "en": "Wishing for what can't be: the “can” form + ものなら: {戻|もど}れる ものなら.",
+   "ja": "できないことを願うときは、「できる」の形＋「ものなら」です：戻れるものなら。",
+   "ms": "Mengharapkan yang mustahil: bentuk “boleh” + ものなら: {戻|もど}れる ものなら."
+  },
+  "ikou": {
+   "en": "A warning takes the 〜よう form: {遅|おく}れようものなら.",
+   "ja": "注意するときは「〜よう」の形です：遅れようものなら。",
+   "ms": "Amaran menggunakan bentuk 〜よう: {遅|おく}れようものなら."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{値段|ねだん}の わりに、 {日曜日|にちようび}にしては、",
+   "about": {
+    "en": "Better or worse than you'd expect",
+    "ja": "思ったより、いいか悪いか",
+    "ms": "Lebih baik atau lebih teruk daripada jangkaan"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{値段|ねだん}の わりに いい ・ {安|やす}い わりに {頑丈|がんじょう} ・ {日曜日|にちようび}にしては {空|あ}いて います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Both say “not what you'd expect”. わりに weighs a degree (price, age, fame); にしては takes one fact (Sunday, a beginner).",
+     "ja": "どちらも「思ったのとちがう」です。「わりに」は程度、「にしては」は一つの事実に使います。",
+     "ms": "Kedua-duanya bermaksud “di luar jangkaan”. わりに untuk darjah (harga, umur); にしては untuk satu fakta (hari Ahad, orang baharu)."
+    },
+    {
+     "en": "にしては is not said of yourself with praise; it sounds like a judge.",
+     "ja": "「にしては」は、評価する言い方です。自分をほめるときは使いません。",
+     "ms": "にしては berbunyi seperti menilai; jangan guna untuk memuji diri sendiri."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この {靴|くつ}‿は {値段|ねだん}‿",
+      "の わりに",
+      "、{長持|ながも}ちします。"
+     ],
+     "meaning": {
+      "en": "These shoes last long for the price.",
+      "ja": "店で、客に説明します",
+      "ms": "Kasut ini tahan lama berbanding harganya."
+     },
+     "wrong": [
+      [
+       "に わりに",
+       "wari"
+      ],
+      [
+       "を わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新人|しんじん}‿",
+      "にしては",
+      "、{落|お}ち{着|つ}いて います。"
+     ],
+     "meaning": {
+      "en": "For a beginner, they're calm.",
+      "ja": "上司が、新しい社員をほめます",
+      "ms": "Bagi orang baharu, dia tenang."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{有名|ゆうめい}‿",
+      "な わりに",
+      "、サービス‿が よく ありません。"
+     ],
+     "meaning": {
+      "en": "Considering how famous it is, the service is not good.",
+      "ja": "ホテルの感想です",
+      "ms": "Walaupun terkenal, layanannya tidak baik."
+     },
+     "wrong": [
+      [
+       "の わりに",
+       "wari"
+      ],
+      [
+       "に わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冬|ふゆ}‿",
+      "にしては",
+      "、{暖|あたた}かい {日|ひ}‿です。"
+     ],
+     "meaning": {
+      "en": "It's a warm day for winter.",
+      "ja": "1月の公園で話します",
+      "ms": "Bagi musim sejuk, hari ini panas."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|とし}‿",
+      "の わりに",
+      "、{考|かんが}え{方|かた}‿が {新|あたら}しい‿です。"
+     ],
+     "meaning": {
+      "en": "Their way of thinking is modern for their age.",
+      "ja": "祖母の話をします",
+      "ms": "Cara berfikirnya moden berbanding usianya."
+     },
+     "wrong": [
+      [
+       "に わりに",
+       "wari"
+      ],
+      [
+       "を わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{専門家|せんもんか}‿が {作|つく}った‿",
+      "にしては",
+      "、{安|やす}っぽい‿です。"
+     ],
+     "meaning": {
+      "en": "It looks cheap for something made by a professional.",
+      "ja": "広告の写真を見ています",
+      "ms": "Nampak murahan bagi hasil kerja profesional."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{量|りょう}‿が {多|おお}い ",
+      "わりに",
+      "、{割安|わりやす}‿では ありません。"
+     ],
+     "meaning": {
+      "en": "For all its size, it's not good value.",
+      "ja": "スーパーで、二つの商品を見比べます",
+      "ms": "Walaupun banyak, ia tidak berbaloi."
+     },
+     "wrong": [
+      [
+       "な わりに",
+       "wari"
+      ],
+      [
+       "の わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{1年|いちねん} {勉強|べんきょう}した‿",
+      "にしては",
+      "、{上手|じょうず}‿ですね。"
+     ],
+     "meaning": {
+      "en": "You're good for someone who's studied for a year.",
+      "ja": "日本語で話しかけられました",
+      "ms": "Awak pandai bagi orang yang belajar setahun."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{働|はたら}いた ",
+      "わりに",
+      "、{給料|きゅうりょう}‿が {少|すく}ない‿です。"
+     ],
+     "meaning": {
+      "en": "The pay is small for the work I've done.",
+      "ja": "アルバイトの学生が話します",
+      "ms": "Gajinya sedikit berbanding kerja yang dibuat."
+     },
+     "wrong": [
+      [
+       "な わりに",
+       "wari"
+      ],
+      [
+       "の わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{初|はじ}めて‿",
+      "にしては",
+      "、よく できました。"
+     ],
+     "meaning": {
+      "en": "Well done, for a first time.",
+      "ja": "料理教室で、先生に言われました",
+      "ms": "Bagus, bagi kali pertama."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{派手|はで}‿",
+      "な わりに",
+      "、{中身|なかみ}‿は {普通|ふつう}‿です。"
+     ],
+     "meaning": {
+      "en": "For all its show, what's inside is ordinary.",
+      "ja": "大きな箱を開けてみました",
+      "ms": "Walaupun luarannya mencolok, isinya biasa."
+     },
+     "wrong": [
+      [
+       "の わりに",
+       "wari"
+      ],
+      [
+       "に わりに",
+       "wari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{都会|とかい}‿",
+      "にしては",
+      "、{静|しず}か‿な {町|まち}‿です。"
+     ],
+     "meaning": {
+      "en": "It's a quiet town for a big city.",
+      "ja": "引っ越した先のことを、友人に話します",
+      "ms": "Bagi bandar besar, tempat ini tenang."
+     },
+     "wrong": [
+      [
+       "の にしては",
+       "shite"
+      ],
+      [
+       "なにしては",
+       "shite"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "わかりっこ ありません",
+   "about": {
+    "en": "No way in the world",
+    "ja": "絶対に、ない",
+    "ms": "Mustahil sama sekali"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "わかります → わかりっこ ありません ・ {当|あ}たります → {当|あ}たりっこ ないよ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Very common in talk between friends. In a report, write はずが ありません.",
+     "ja": "友人との会話でよく使います。レポートでは「はずがありません」と書きます。",
+     "ms": "Biasa antara kawan. Dalam laporan, tulis はずが ありません."
+    },
+    {
+     "en": "Listen for the little stop: かり・っ・こ. Without it the word disappears.",
+     "ja": "小さい「っ」をよく聞いてください。",
+     "ms": "Dengar hentian kecil: かり・っ・こ. Tanpanya, perkataan itu hilang."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "こんな {問題|もんだい}、",
+      "わかり‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "There's no way I can work out a problem like this.",
+      "ja": "弟の宿題を見て言います",
+      "ms": "Mustahil saya faham soalan begini."
+     },
+     "wrong": [
+      [
+       "わかる‿っこ",
+       "stem"
+      ],
+      [
+       "わかって‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {人|ひと}‿に ",
+      "{勝|か}ち‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "You'll never beat them.",
+      "ja": "試合の前に、友人が心配します",
+      "ms": "Mustahil awak menang melawan dia."
+     },
+     "wrong": [
+      [
+       "{勝|か}つ‿っこ",
+       "stem"
+      ],
+      [
+       "{勝|か}って‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "くじ‿なんて、",
+      "{当|あ}たり‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "You never win with lottery tickets.",
+      "ja": "母が、父に言います",
+      "ms": "Cabutan bertuah? Mustahil menang."
+     },
+     "wrong": [
+      [
+       "{当|あ}たる‿っこ",
+       "stem"
+      ],
+      [
+       "{当|あ}たって‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "そんな‿に たくさん、",
+      "{食|た}べられ‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "You can't possibly eat that much.",
+      "ja": "食べ放題の店で、友人に言います",
+      "ms": "Mustahil awak boleh makan sebanyak itu."
+     },
+     "wrong": [
+      [
+       "{食|た}べられる‿っこ",
+       "stem"
+      ],
+      [
+       "{食|た}べられて‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一日|いちにち}‿で ",
+      "{終|お}わり‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "It'll never be finished in a day.",
+      "ja": "仕事の量を見て、同僚が言います",
+      "ms": "Mustahil siap dalam sehari."
+     },
+     "wrong": [
+      [
+       "{終|お}わる‿っこ",
+       "stem"
+      ],
+      [
+       "{終|お}わって‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{父|ちち}‿は {本当|ほんとう}‿の こと‿を ",
+      "{言|い}い‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "Dad will never tell the truth.",
+      "ja": "兄と妹が、父の病気の話をします",
+      "ms": "Ayah tidak mungkin memberitahu perkara sebenar."
+     },
+     "wrong": [
+      [
+       "{言|い}う‿っこ",
+       "stem"
+      ],
+      [
+       "{言|い}って‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{広告|こうこく}‿の とおりに {若|わか}く ",
+      "なり‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "You'll never turn young the way the advert says.",
+      "ja": "怪しいクリームの話です",
+      "ms": "Mustahil menjadi muda seperti dalam iklan."
+     },
+     "wrong": [
+      [
+       "なる‿っこ",
+       "stem"
+      ],
+      [
+       "なって‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿が {約束|やくそく}‿を ",
+      "{忘|わす}れ‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "There's no way he'd forget a promise.",
+      "ja": "駅で、友人を待っています",
+      "ms": "Mustahil dia lupa janji."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れる‿っこ",
+       "stem"
+      ],
+      [
+       "{忘|わす}れて‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "そんな {値段|ねだん}‿で ",
+      "{売|う}れ‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "It'll never sell at that price.",
+      "ja": "店長が、新しい商品に反対します",
+      "ms": "Mustahil laku dengan harga itu."
+     },
+     "wrong": [
+      [
+       "{売|う}れる‿っこ",
+       "stem"
+      ],
+      [
+       "{売|う}れて‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}‿から {走|はし}って‿も、",
+      "{間|ま}に{合|あ}い‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "Even if we run, we'll never make it.",
+      "ja": "終電の時間が近づいています",
+      "ms": "Kalau berlari sekarang pun, mustahil sempat."
+     },
+     "wrong": [
+      [
+       "{間|ま}に{合|あ}う‿っこ",
+       "stem"
+      ],
+      [
+       "{間|ま}に{合|あ}って‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こんな {味|あじ}‿では、{子|こ}ども‿は ",
+      "{喜|よろこ}び‿っこ",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "With a taste like this, children will never be pleased.",
+      "ja": "新商品の試食の会です",
+      "ms": "Dengan rasa begini, mustahil kanak-kanak gembira."
+     },
+     "wrong": [
+      [
+       "{喜|よろこ}ぶ‿っこ",
+       "stem"
+      ],
+      [
+       "{喜|よろこ}んで‿っこ",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "だれ‿も そんな {話|はなし}‿を ",
+      "{信|しん}じ‿っこ",
+      " ない‿よ。"
+     ],
+     "meaning": {
+      "en": "Nobody will ever believe such a story.",
+      "ja": "友人の言い訳を聞いています",
+      "ms": "Tiada siapa akan percaya cerita itu."
+     },
+     "wrong": [
+      [
+       "{信|しん}じる‿っこ",
+       "stem"
+      ],
+      [
+       "{信|しん}じて‿っこ",
+       "stem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{名前|なまえ}からして {怪|あや}しい、 {客|きゃく}からすると {高|たか}い",
+   "about": {
+    "en": "From the very first thing, and from where you stand",
+    "ja": "まずそれだけで、その立場から",
+    "ms": "Dari perkara pertama lagi, dan dari sudut seseorang"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{名前|なまえ}からして {怪|あや}しい ・ {客|きゃく}からすると {高|たか}い ・ {話|はな}し{方|かた}からすると、{怒|おこ}って います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "からして picks one thing and says “if even that, then the rest too”, mostly for something bad.",
+     "ja": "「からして」は、一つの例を出して「ほかもそうだ」と言います。よくないことに多く使います。",
+     "ms": "からして memilih satu perkara: “itu pun begitu, apatah lagi yang lain”, biasanya perkara buruk."
+    },
+    {
+     "en": "からすると judges: from a person's place ({客|きゃく}からすると), or from a clue ({声|こえ}からすると).",
+     "ja": "「からすると」は、立場や手がかりから判断します。",
+     "ms": "からすると ialah penilaian: dari kedudukan seseorang ({客|きゃく}からすると) atau petunjuk ({声|こえ}からすると)."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この {店|みせ}‿は、{入口|いりぐち}‿",
+      "からして",
+      " {汚|きたな}い‿です。"
+     ],
+     "meaning": {
+      "en": "This shop is dirty from the entrance on.",
+      "ja": "店を出て、別の所へ行きます",
+      "ms": "Kedai ini kotor sejak dari pintu masuk."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{親|おや}‿",
+      "からすると",
+      "、{子|こ}ども‿は いつまでも {子|こ}ども‿です。"
+     ],
+     "meaning": {
+      "en": "To a parent, a child is always a child.",
+      "ja": "40歳の娘を心配する母の話です",
+      "ms": "Bagi ibu bapa, anak sentiasa anak."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {手紙|てがみ}‿は、{始|はじ}まり‿",
+      "からして",
+      " {失礼|しつれい}‿です。"
+     ],
+     "meaning": {
+      "en": "This letter is rude from its opening.",
+      "ja": "会社に届いた手紙を読んでいます",
+      "ms": "Surat ini biadab dari permulaannya lagi."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外国人|がいこくじん}‿",
+      "から {見|み}る‿と",
+      "、この {習慣|しゅうかん}‿は {不思議|ふしぎ}‿です。"
+     ],
+     "meaning": {
+      "en": "To foreigners this custom is strange.",
+      "ja": "日本の文化について話します",
+      "ms": "Pada mata orang asing, adat ini pelik."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は {服|ふく}‿",
+      "からして",
+      " {派手|はで}‿です。"
+     ],
+     "meaning": {
+      "en": "They're showy, starting with the clothes.",
+      "ja": "新しい同僚の話です",
+      "ms": "Dia mencolok, pakaiannya sahaja sudah begitu."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{空|そら}‿の {色|いろ}‿",
+      "からすると",
+      "、{雨|あめ}‿が {降|ふ}りそう‿です。"
+     ],
+     "meaning": {
+      "en": "Judging by the colour of the sky, it's going to rain.",
+      "ja": "山で、案内の人が言います",
+      "ms": "Berdasarkan warna langit, hujan akan turun."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {本|ほん}‿は、{名前|なまえ}‿",
+      "からして",
+      " {難|むずか}しそう‿です。"
+     ],
+     "meaning": {
+      "en": "This book looks hard, starting with the title.",
+      "ja": "図書館で本を選んでいます",
+      "ms": "Buku ini nampak sukar, tajuknya sahaja sudah begitu."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿の {人|ひと}‿",
+      "からすると",
+      "、この {客|きゃく}‿は {困|こま}る‿でしょう。"
+     ],
+     "meaning": {
+      "en": "From the shop's side, this customer must be a nuisance.",
+      "ja": "大声で話す客がいます",
+      "ms": "Dari sudut kedai, pelanggan ini tentu menyusahkan."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {会社|かいしゃ}‿は、{社長|しゃちょう}‿",
+      "からして",
+      " {時間|じかん}‿を {守|まも}りません。"
+     ],
+     "meaning": {
+      "en": "In this company even the president is never on time.",
+      "ja": "友人が、仕事を辞めたいと言います",
+      "ms": "Di syarikat ini, presidennya sendiri pun tidak menepati masa."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}‿の {点|てん}‿",
+      "からすると",
+      "、{合格|ごうかく}する‿のは {難|むずか}しい‿です。"
+     ],
+     "meaning": {
+      "en": "Judging from your present marks, you're unlikely to pass.",
+      "ja": "先生が、学生と話します",
+      "ms": "Berdasarkan markah sekarang, sukar untuk lulus."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{料理|りょうり}‿が {苦手|にがて}‿な {人|ひと}‿は、{買|か}い{物|もの}‿",
+      "からして",
+      " {失敗|しっぱい}します。"
+     ],
+     "meaning": {
+      "en": "People who are bad at cooking go wrong from the shopping onwards.",
+      "ja": "料理の先生が笑って話します",
+      "ms": "Orang yang tidak pandai memasak silap sejak membeli-belah lagi."
+     },
+     "wrong": [
+      [
+       "からすると",
+       "mazu"
+      ],
+      [
+       "から {見|み}る‿と",
+       "mazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼女|かのじょ}‿の {話|はなし}‿",
+      "からすると",
+      "、{二人|ふたり}‿は {仲直|なかなお}りした‿ようです。"
+     ],
+     "meaning": {
+      "en": "Judging from what she says, the two have made up.",
+      "ja": "友人のけんかの話です",
+      "ms": "Berdasarkan ceritanya, mereka berdua sudah berbaik semula."
+     },
+     "wrong": [
+      [
+       "からして",
+       "tachi"
+      ],
+      [
+       "からには",
+       "tachi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{戻|もど}れる ものなら… {遅|おく}れようものなら…",
+   "about": {
+    "en": "If only I could, and just you dare",
+    "ja": "できたらいいのに、もしそうしたら大変",
+    "ms": "Kalaulah boleh, dan jangan berani"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{戻|もど}れる ものなら、{戻|もど}りたい ・ {遅|おく}れようものなら、{電話|でんわ}が かかって くる",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The “can” form is a wish you hardly hope for. The 〜よう form is a warning: do it, and something awful follows.",
+     "ja": "「できる」の形は難しい願い、「〜よう」の形は注意です。",
+     "ms": "Bentuk “boleh” ialah harapan yang tipis. Bentuk 〜よう ialah amaran: buatlah, dan padahlah akibatnya."
+    },
+    {
+     "en": "«やれる ものなら やって みろ» is a challenge. Know it, but don't say it to anyone.",
+     "ja": "「やれるものならやってみろ」は、けんかの言葉です。",
+     "ms": "«やれる ものなら やって みろ» ialah cabaran. Ketahuilah, tetapi jangan sebut kepada orang."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "{戻|もど}れる",
+      " ものなら、あ‿の {日|ひ}‿に {戻|もど}りたい‿です。"
+     ],
+     "meaning": {
+      "en": "If I could, I'd go back to that day.",
+      "ja": "けんかした友人のことを考えています",
+      "ms": "Jika boleh, saya mahu kembali ke hari itu."
+     },
+     "wrong": [
+      [
+       "{戻|もど}ろう",
+       "kano"
+      ],
+      [
+       "{戻|もど}って",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{少|すこ}しでも ",
+      "{遅|おく}れよう‿",
+      "ものなら、{父|ちち}‿が {怒|おこ}ります。"
+     ],
+     "meaning": {
+      "en": "Be the least bit late and my father tells me off.",
+      "ja": "高校生が、友人に話します",
+      "ms": "Lewat sedikit pun, ayah akan memarahi saya."
+     },
+     "wrong": [
+      [
+       "{遅|おく}れて",
+       "ikou"
+      ],
+      [
+       "{遅|おく}れ",
+       "ikou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{会|あ}える",
+      " ものなら、もう{一度|いちど} {会|あ}いたい‿です。"
+     ],
+     "meaning": {
+      "en": "If only I could, I'd like to meet them once more.",
+      "ja": "昔の先生の話です",
+      "ms": "Kalaulah boleh, saya mahu bertemu dengannya sekali lagi."
+     },
+     "wrong": [
+      [
+       "{会|あ}おう",
+       "kano"
+      ],
+      [
+       "{会|あ}って",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {皿|さら}‿を ",
+      "{落|お}とそう‿",
+      "ものなら、{大変|たいへん}‿です。"
+     ],
+     "meaning": {
+      "en": "Drop this plate, and heaven help you.",
+      "ja": "高い物が並ぶ店で、母が子どもに言います",
+      "ms": "Kalau pinggan ini terjatuh, nahas."
+     },
+     "wrong": [
+      [
+       "{落|お}として",
+       "ikou"
+      ],
+      [
+       "{落|お}とし",
+       "ikou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{休|やす}める",
+      " ものなら、{1か月|いっかげつ}ぐらい {休|やす}みたい‿です。"
+     ],
+     "meaning": {
+      "en": "If I could, I'd take a month off.",
+      "ja": "忙しい時期に、同僚と話します",
+      "ms": "Jika boleh, saya mahu bercuti sebulan."
+     },
+     "wrong": [
+      [
+       "{休|やす}もう",
+       "kano"
+      ],
+      [
+       "{休|やす}んで",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿の {前|まえ}‿で その {話|はなし}‿を ",
+      "しよう‿",
+      "ものなら、{怒|おこ}り{出|だ}します。"
+     ],
+     "meaning": {
+      "en": "Mention that in front of him and he flies into a rage.",
+      "ja": "会う前に、友人が注意します",
+      "ms": "Kalau perkara itu disebut di hadapannya, dia akan naik marah."
+     },
+     "wrong": [
+      [
+       "して",
+       "ikou"
+      ],
+      [
+       "した",
+       "ikou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {傷|きず}‿を ",
+      "{消|け}せる",
+      " ものなら、{消|け}したい‿です。"
+     ],
+     "meaning": {
+      "en": "If I could make this scar go away, I would.",
+      "ja": "転んだときの話をします",
+      "ms": "Jika parut ini boleh dihilangkan, saya mahu menghilangkannya."
+     },
+     "wrong": [
+      [
+       "{消|け}そう",
+       "kano"
+      ],
+      [
+       "{消|け}して",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {箱|はこ}‿を ",
+      "{開|あ}けよう‿",
+      "ものなら、{返品|へんぴん}できなく なります。"
+     ],
+     "meaning": {
+      "en": "Open this box, and you can no longer return it.",
+      "ja": "店員が、買う前に注意します",
+      "ms": "Kalau kotak ini dibuka, ia tidak boleh dipulangkan lagi."
+     },
+     "wrong": [
+      [
+       "{開|あ}けて",
+       "ikou"
+      ],
+      [
+       "{開|あ}け",
+       "ikou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一人|ひとり}で ",
+      "できる",
+      " ものなら、もう やって います。"
+     ],
+     "meaning": {
+      "en": "If I could do it alone, I'd have done it long ago.",
+      "ja": "手伝いを頼む友人の言葉です",
+      "ms": "Kalau saya boleh buat seorang diri, sudah lama saya buat."
+     },
+     "wrong": [
+      [
+       "しよう",
+       "kano"
+      ],
+      [
+       "して",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿で {反対|はんたい}",
+      "しよう‿",
+      "ものなら、{部長|ぶちょう}‿に {注意|ちゅうい}されます。"
+     ],
+     "meaning": {
+      "en": "Object at a meeting, and the head of department tells you off.",
+      "ja": "厳しい会社の話です",
+      "ms": "Kalau membantah dalam mesyuarat, ketua jabatan akan menegur."
+     },
+     "wrong": [
+      [
+       "して",
+       "ikou"
+      ],
+      [
+       "した",
+       "ikou"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{住|す}める",
+      " ものなら、{海|うみ}‿の {近|ちか}く‿に {住|す}みたい‿です。"
+     ],
+     "meaning": {
+      "en": "If only I could, I'd live near the sea.",
+      "ja": "週末の旅行から帰りました",
+      "ms": "Kalaulah boleh, saya mahu tinggal berhampiran laut."
+     },
+     "wrong": [
+      [
+       "{住|す}もう",
+       "kano"
+      ],
+      [
+       "{住|す}んで",
+       "kano"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {時期|じき}‿に {風邪|かぜ}を ",
+      "{引|ひ}こう‿",
+      "ものなら、{仕事|しごと}‿が {止|と}まります。"
+     ],
+     "meaning": {
+      "en": "Catch a cold at this time of year and all work stops.",
+      "ja": "小さい会社の社長が話します",
+      "ms": "Kalau terkena selesema pada masa ini, kerja terhenti."
+     },
+     "wrong": [
+      [
+       "{引|ひ}いて",
+       "ikou"
+      ],
+      [
+       "{引|ひ}き",
+       "ikou"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

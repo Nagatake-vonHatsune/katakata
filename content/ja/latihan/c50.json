@@ -1,0 +1,1270 @@
+{
+ "slip_words": [
+  "{海|うみ}",
+  "{大通|おおどお}り",
+  "{事故|じこ}",
+  "{開業|かいぎょう}",
+  "{夕方|ゆうがた}",
+  "{朝|あさ}",
+  "{命|いのち}",
+  "{信用|しんよう}",
+  "{続|つづ}く",
+  "{眠|ねむ}って",
+  "{建|た}てられた"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c50",
+ "chapter": 50,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🚉",
+ "title": {
+  "text": "{駅前|えきまえ}‿を {歩|ある}く",
+  "meaning": {
+   "en": "Facing, turning point, from … to, no wonder, and careful guesses",
+   "ja": "「に面して」「を契機に」「から〜にかけて」「にかかわる」「ものと思われる」「道理で」",
+   "ms": "Menghadap, titik tolak, dari … hingga, patutlah, dan tekaan berhati-hati"
+  }
+ },
+ "slips": {
+  "men": {
+   "en": "A place looks towards it: {海|うみ}に{面|めん}して.",
+   "ja": "場所がそちらを向いているので「に面して」です：海に面して。",
+   "ms": "Tempat itu menghadap ke arahnya: {海|うみ}に{面|めん}して."
+  },
+  "kei": {
+   "en": "One event starts a change: {開業|かいぎょう}を{契機|けいき}に.",
+   "ja": "一つの出来事から変化が始まるので「を契機に」です。",
+   "ms": "Satu kejadian memulakan perubahan: {開業|かいぎょう}を{契機|けいき}に."
+  },
+  "kake": {
+   "en": "Two ends of a stretch: {朝|あさ}から {昼|ひる}にかけて.",
+   "ja": "始まりと終わりの間は「から〜にかけて」です。",
+   "ms": "Dua hujung satu tempoh: {朝|あさ}から {昼|ひる}にかけて."
+  },
+  "kaka": {
+   "en": "It touches something serious: {命|いのち}にかかわる {問題|もんだい}.",
+   "ja": "大事なことに関係があるので「にかかわる」です：命にかかわる問題。",
+   "ms": "Melibatkan hal serius: {命|いのち}にかかわる {問題|もんだい}."
+  },
+  "omowa": {
+   "en": "The plain form stands before ものと {思|おも}われます.",
+   "ja": "「ものと思われます」の前は、普通の形です。",
+   "ms": "Bentuk biasa datang sebelum ものと {思|おも}われます."
+  },
+  "wake": {
+   "en": "{道理|どうり}で closes with わけだ: now I see why.",
+   "ja": "「道理で」の終わりは「わけだ」です。",
+   "ms": "{道理|どうり}で berakhir dengan わけだ: patutlah."
+  },
+  "mie": {
+   "en": "A guess from what you see: 〜とみえて.",
+   "ja": "見た様子からの推測は「とみえて」です。",
+   "ms": "Tekaan daripada apa yang dilihat: 〜とみえて."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{海|うみ}に{面|めん}して、 {開業|かいぎょう}を{契機|けいき}に",
+   "about": {
+    "en": "Which way it looks, and what set it going",
+    "ja": "向きと、きっかけ",
+    "ms": "Arah menghadap, dan titik tolak"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{海|うみ}に{面|めん}した ホテル ・ {開業|かいぎょう}を{契機|けいき}に、{客|きゃく}が {増|ふ}えた",
+   "example": 0,
+   "notes": [
+    {
+     "en": "に{面|めん}して is for buildings, rooms, towns: the side that looks out.",
+     "ja": "「に面して」は、建物・部屋・町などに使います。",
+     "ms": "に{面|めん}して untuk bangunan, bilik, pekan: sisi yang menghadap."
+    },
+    {
+     "en": "を{契機|けいき}に is the stiff brother of をきっかけに. It likes big turns: a law, a war, an opening, a marriage.",
+     "ja": "「を契機に」は「をきっかけに」のかたい言い方で、大きな変化に使います。",
+     "ms": "を{契機|けいき}に lebih formal daripada をきっかけに; untuk perubahan besar."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{大通|おおどお}り‿",
+      "に{面|めん}して",
+      "、{新|あたら}しい {銀行|ぎんこう}‿が できました。"
+     ],
+     "meaning": {
+      "en": "A new bank has opened on the main street.",
+      "ja": "町の新しい地図を見ています",
+      "ms": "Sebuah bank baharu dibuka menghadap jalan besar."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{事故|じこ}‿",
+      "を{契機|けいき}に",
+      "、{制限|せいげん}{速度|そくど}‿が {下|さ}げられました。"
+     ],
+     "meaning": {
+      "en": "Following the accident the speed limit was lowered.",
+      "ja": "近所の道の話です",
+      "ms": "Susulan kemalangan itu, had laju diturunkan."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{湖|みずうみ}‿",
+      "に{面|めん}した",
+      " {部屋|へや}‿を {予約|よやく}しました。"
+     ],
+     "meaning": {
+      "en": "I booked a room overlooking the lake.",
+      "ja": "旅行の計画を話します",
+      "ms": "Saya menempah bilik yang menghadap tasik."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会社|かいしゃ}‿の {合併|がっぺい}‿",
+      "を{契機|けいき}に",
+      "、{本部|ほんぶ}‿が {移|うつ}りました。"
+     ],
+     "meaning": {
+      "en": "With the merger, the head office moved.",
+      "ja": "会社の歴史を説明します",
+      "ms": "Susulan penggabungan syarikat, ibu pejabat berpindah."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {家|いえ}‿は、{道|みち}‿",
+      "に{面|めん}して",
+      " いなくて {静|しず}か‿です。"
+     ],
+     "meaning": {
+      "en": "This house doesn't face the road, so it's quiet.",
+      "ja": "不動産の会社の人が、客に話します",
+      "ms": "Rumah ini tidak menghadap jalan, jadi sunyi."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿の {誕生|たんじょう}‿",
+      "を{契機|けいき}に",
+      "、{車|くるま}‿を {買|か}い{換|か}えました。"
+     ],
+     "meaning": {
+      "en": "When our child was born, we changed our car.",
+      "ja": "新しい車を友人に見せます",
+      "ms": "Sejak anak lahir, kami menukar kereta."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿の {広場|ひろば}‿",
+      "に{面|めん}した",
+      " カフェ‿で {待|ま}って います。"
+     ],
+     "meaning": {
+      "en": "I'll be waiting in the café on the station square.",
+      "ja": "電話で、場所を伝えます",
+      "ms": "Saya menunggu di kafe yang menghadap dataran stesen."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大|おお}きな {地震|じしん}‿",
+      "を{契機|けいき}に",
+      "、{法律|ほうりつ}‿が {変|か}わりました。"
+     ],
+     "meaning": {
+      "en": "A great earthquake led to a change in the law.",
+      "ja": "建物の安全の授業です",
+      "ms": "Gempa bumi besar menyebabkan undang-undang berubah."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{運河|うんが}‿",
+      "に{面|めん}して",
+      "、{古|ふる}い {倉庫|そうこ}‿が {並|なら}んで います。"
+     ],
+     "meaning": {
+      "en": "Old warehouses line the canal.",
+      "ja": "船の上で、案内の人が話します",
+      "ms": "Gudang-gudang lama berderet menghadap terusan."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {路線|ろせん}‿の {開業|かいぎょう}‿",
+      "を{契機|けいき}に",
+      "、{人口|じんこう}‿が {増|ふ}えました。"
+     ],
+     "meaning": {
+      "en": "With the opening of the new line, the population grew.",
+      "ja": "市の人が、グラフを見せます",
+      "ms": "Bermula dengan pembukaan laluan baharu, penduduk bertambah."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{窓|まど}‿が {庭|にわ}‿",
+      "に{面|めん}して",
+      " いる‿ので、{明|あか}るい‿です。"
+     ],
+     "meaning": {
+      "en": "The window looks on to the garden, so it's bright.",
+      "ja": "新しい部屋を紹介します",
+      "ms": "Tingkap menghadap taman, jadi terang."
+     },
+     "wrong": [
+      [
+       "を{契機|けいき}に",
+       "men"
+      ],
+      [
+       "にかけて",
+       "men"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {本|ほん}‿",
+      "を{契機|けいき}に",
+      "、{町|まち}‿の {歴史|れきし}‿に {関心|かんしん}‿を {持|も}ちました。"
+     ],
+     "meaning": {
+      "en": "This book first gave me an interest in the town's history.",
+      "ja": "古い本を友人に見せます",
+      "ms": "Buku ini mencetuskan minat saya terhadap sejarah pekan."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kei"
+      ],
+      [
+       "にかけて",
+       "kei"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{朝|あさ}から {昼|ひる}にかけて、 {命|いのち}にかかわる",
+   "about": {
+    "en": "All the way through, and what it touches",
+    "ja": "始まりから終わりまで、大事な関係",
+    "ms": "Sepanjang tempoh, dan apa yang terlibat"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{朝|あさ}から {昼|ひる}にかけて {混|こ}む ・ {命|いのち}にかかわる {問題|もんだい}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜から〜まで has clear ends. 〜から〜にかけて is softer: somewhere in there, on and on.",
+     "ja": "「から〜まで」ははっきりした終わり、「から〜にかけて」はだいたいの間です。",
+     "ms": "〜から〜まで ada hujung yang jelas; 〜から〜にかけて lebih kurang."
+    },
+    {
+     "en": "にかかわる follows weighty nouns: {命|いのち}, {名誉|めいよ}, {信用|しんよう}, {将来|しょうらい}.",
+     "ja": "「にかかわる」は、命・名誉・信用・将来など、大事な名詞の後に来ます。",
+     "ms": "にかかわる mengikuti kata nama berat: {命|いのち}, {名誉|めいよ}, {信用|しんよう}, {将来|しょうらい}."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{夜中|よなか}‿から {朝|あさ}‿",
+      "にかけて",
+      "、{工事|こうじ}‿が {行|おこな}われます。"
+     ],
+     "meaning": {
+      "en": "Work will be done from midnight until morning.",
+      "ja": "駅のお知らせです",
+      "ms": "Kerja dijalankan dari tengah malam hingga pagi."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安全|あんぜん}‿",
+      "にかかわる",
+      " {規則|きそく}‿は、{必|かなら}ず {守|まも}って ください。"
+     ],
+     "meaning": {
+      "en": "Be sure to keep the rules that concern safety.",
+      "ja": "工場で、新人に説明します",
+      "ms": "Pastikan peraturan berkaitan keselamatan dipatuhi."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{6月|ろくがつ}‿から {7月|しちがつ}‿",
+      "にかけて",
+      "、{雨|あめ}‿が {多|おお}く なります。"
+     ],
+     "meaning": {
+      "en": "From June into July it rains a lot.",
+      "ja": "日本の季節を説明します",
+      "ms": "Dari Jun hingga Julai, hujan kerap turun."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "それ‿は {命|いのち}‿",
+      "にかかわる",
+      " {病気|びょうき}‿です。すぐ {入院|にゅういん}して ください。"
+     ],
+     "meaning": {
+      "en": "That is a life-threatening illness. Please go into hospital at once.",
+      "ja": "医者が、患者に話します",
+      "ms": "Itu penyakit yang mengancam nyawa. Masuklah hospital segera."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {沿岸|えんがん}‿から {半島|はんとう}‿",
+      "にかけて",
+      "、{漁師|りょうし}‿の {町|まち}‿が {続|つづ}いて います。"
+     ],
+     "meaning": {
+      "en": "From this coast out to the peninsula there is one fishing village after another.",
+      "ja": "地図を見ながら話します",
+      "ms": "Dari pesisir ini hingga ke semenanjung, perkampungan nelayan berderetan."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人|ひと}‿の {名誉|めいよ}‿",
+      "にかかわる",
+      " {話|はなし}‿を、{簡単|かんたん}‿に して‿は いけません。"
+     ],
+     "meaning": {
+      "en": "One mustn't talk lightly of what touches a person's honour.",
+      "ja": "うわさを話す友人に言います",
+      "ms": "Jangan bercakap sembarangan tentang hal yang melibatkan maruah orang."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今晩|こんばん}‿から {明日|あした}‿の {朝|あさ}‿",
+      "にかけて",
+      "、{風|かぜ}‿が {強|つよ}く なる‿でしょう。"
+     ],
+     "meaning": {
+      "en": "From tonight into tomorrow morning the wind will grow strong.",
+      "ja": "天気予報です",
+      "ms": "Dari malam ini hingga pagi esok, angin akan menjadi kuat."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は {国|くに}‿の {将来|しょうらい}‿",
+      "にかかわる",
+      " {選挙|せんきょ}‿です。"
+     ],
+     "meaning": {
+      "en": "This is an election that bears on the country's future.",
+      "ja": "テレビで、記者が話します",
+      "ms": "Ini pilihan raya yang melibatkan masa depan negara."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{首|くび}‿から {肩|かた}‿",
+      "にかけて",
+      "、{少|すこ}し {痛|いた}い‿です。"
+     ],
+     "meaning": {
+      "en": "I've a slight pain from my neck to my shoulder.",
+      "ja": "長く車に乗った後です",
+      "ms": "Leher hingga ke bahu saya sakit sedikit."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{金|かね}‿",
+      "にかかわる",
+      " こと‿は、{紙|かみ}‿に {書|か}いて おきましょう。"
+     ],
+     "meaning": {
+      "en": "Let's put anything to do with money down on paper.",
+      "ja": "友人と、店を始めます",
+      "ms": "Hal yang melibatkan wang, mari kita tuliskan."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{春|はる}‿から {夏|なつ}‿",
+      "にかけて",
+      "、この {高原|こうげん}‿は {花|はな}‿で いっぱい‿です。"
+     ],
+     "meaning": {
+      "en": "From spring into summer this highland is full of flowers.",
+      "ja": "旅行の雑誌の言葉です",
+      "ms": "Dari musim bunga hingga musim panas, tanah tinggi ini penuh bunga."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kake"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{個人|こじん}‿の {秘密|ひみつ}‿",
+      "にかかわる",
+      " {質問|しつもん}‿には {答|こた}えません。"
+     ],
+     "meaning": {
+      "en": "I don't answer questions that touch on private matters.",
+      "ja": "俳優のインタビューです",
+      "ms": "Saya tidak menjawab soalan yang melibatkan rahsia peribadi."
+     },
+     "wrong": [
+      [
+       "に{面|めん}して",
+       "kaka"
+      ],
+      [
+       "を{契機|けいき}に",
+       "kaka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "〜ものと {思|おも}われます、 〜とみえて",
+   "about": {
+    "en": "A careful guess, and one from your own eyes",
+    "ja": "かたい推測と、見た様子からの推測",
+    "ms": "Tekaan berhati-hati, dan tekaan daripada pandangan"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{眠|ねむ}って いた ものと {思|おも}われます ・ {疲|つか}れたとみえて、{眠|ねむ}って います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ものと {思|おも}われます keeps the speaker out of it: reports, news, science. Never “I think I'll have tea”.",
+     "ja": "「ものと思われます」は、レポートやニュースの言い方です。自分の気持ちには使いません。",
+     "ms": "ものと {思|おも}われます untuk laporan dan berita, bukan perasaan sendiri."
+    },
+    {
+     "en": "とみえて looks at a sign and guesses: wet road, so it rained.",
+     "ja": "「とみえて」は、見たことから推測します：道がぬれている→雨が降った。",
+     "ms": "とみえて meneka daripada tanda: jalan basah, jadi hujan."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{車|くるま}‿は かなり {速|はや}く ",
+      "{走|はし}って いた",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "The car is thought to have been going quite fast.",
+      "ja": "事故のニュースです",
+      "ms": "Kereta itu dipercayai bergerak agak laju."
+     },
+     "wrong": [
+      [
+       "{走|はし}って いて",
+       "omowa"
+      ],
+      [
+       "{走|はし}って いました",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "だれ‿も いない‿",
+      "とみえて",
+      "、{電気|でんき}‿が {消|き}えて います。"
+     ],
+     "meaning": {
+      "en": "There's evidently nobody there: the lights are out.",
+      "ja": "友人の家の前です",
+      "ms": "Nampaknya tiada orang, lampu terpadam."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {船|ふね}‿は、{200年|にひゃくねん} {前|まえ}‿に ",
+      "{沈|しず}んだ",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "This ship is thought to have sunk two hundred years ago.",
+      "ja": "海の調査の発表です",
+      "ms": "Kapal ini dipercayai tenggelam dua ratus tahun lalu."
+     },
+     "wrong": [
+      [
+       "{沈|しず}んで",
+       "omowa"
+      ],
+      [
+       "{沈|しず}みました",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "よほど おいしい‿",
+      "とみえて",
+      "、{店|みせ}‿の {前|まえ}‿に {行列|ぎょうれつ}‿が できて います。"
+     ],
+     "meaning": {
+      "en": "It must be very good; there's a queue outside.",
+      "ja": "知らない町を歩いています",
+      "ms": "Nampaknya sangat sedap, orang beratur di depan kedai."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{物価|ぶっか}‿は、{来年|らいねん}‿も ",
+      "{上|あ}がる",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "Prices are expected to rise next year as well.",
+      "ja": "経済の専門家が話します",
+      "ms": "Harga barang dijangka naik juga tahun depan."
+     },
+     "wrong": [
+      [
+       "{上|あ}がって",
+       "omowa"
+      ],
+      [
+       "{上|あ}がります",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は {怒|おこ}って いる‿",
+      "とみえて",
+      "、{返事|へんじ}‿を しません。"
+     ],
+     "meaning": {
+      "en": "He's evidently angry: he doesn't answer.",
+      "ja": "同僚に、小さい声で話します",
+      "ms": "Nampaknya dia marah, dia tidak menjawab."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{犯人|はんにん}‿は、{窓|まど}‿から ",
+      "{入|はい}った",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "The culprit is thought to have come in by the window.",
+      "ja": "警察の発表です",
+      "ms": "Penjenayah dipercayai masuk melalui tingkap."
+     },
+     "wrong": [
+      [
+       "{入|はい}って",
+       "omowa"
+      ],
+      [
+       "{入|はい}りました",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {車|くるま}‿を {買|か}った‿",
+      "とみえて",
+      "、うれしそう‿です。"
+     ],
+     "meaning": {
+      "en": "He seems to have bought a new car; he looks so happy.",
+      "ja": "近所の人を見て話します",
+      "ms": "Nampaknya dia membeli kereta baharu, gembira sekali."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{工事|こうじ}‿の {影響|えいきょう}‿で、{道|みち}‿が ",
+      "{混|こ}む",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "The roads are expected to be busy because of the work.",
+      "ja": "市からのお知らせです",
+      "ms": "Jalan dijangka sesak akibat kerja pembinaan."
+     },
+     "wrong": [
+      [
+       "{混|こ}んで",
+       "omowa"
+      ],
+      [
+       "{混|こ}みます",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "バス‿は {行|い}って しまった‿",
+      "とみえて",
+      "、だれ‿も {待|ま}って いません。"
+     ],
+     "meaning": {
+      "en": "The bus must have gone; there's nobody waiting.",
+      "ja": "バス停に着きました",
+      "ms": "Nampaknya bas sudah pergi, tiada orang menunggu."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {絵|え}‿は、{弟子|でし}‿が ",
+      "{描|えが}いた",
+      " ものと {思|おも}われます。"
+     ],
+     "meaning": {
+      "en": "This picture is believed to have been painted by a pupil.",
+      "ja": "美術館の説明です",
+      "ms": "Lukisan ini dipercayai dilukis oleh anak murid."
+     },
+     "wrong": [
+      [
+       "{描|えが}いて",
+       "omowa"
+      ],
+      [
+       "{描|えが}きました",
+       "omowa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外|そと}‿は {寒|さむ}い‿",
+      "とみえて",
+      "、みんな {厚|あつ}い {服|ふく}‿を {着|き}て います。"
+     ],
+     "meaning": {
+      "en": "It must be cold out; everyone's in thick clothes.",
+      "ja": "窓から外を見ています",
+      "ms": "Nampaknya di luar sejuk, semua orang memakai baju tebal."
+     },
+     "wrong": [
+      [
+       "ものと",
+       "mie"
+      ],
+      [
+       "わけ‿だと",
+       "mie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{道理|どうり}で {静|しず}かな わけだ",
+   "about": {
+    "en": "So that's why!",
+    "ja": "なるほど、だからか",
+    "ms": "Patutlah!"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{今日|きょう}は {祝日|しゅくじつ}ですか。{道理|どうり}で {静|しず}かな わけだ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "First you hear the reason; then you say {道理|どうり}で and the thing that had puzzled you.",
+     "ja": "先に理由を聞いて、それから「道理で」と、不思議だったことを言います。",
+     "ms": "Mula-mula dengar sebabnya, kemudian {道理|どうり}で dan perkara yang menghairankan tadi."
+    },
+    {
+     "en": "Before わけだ: {静|しず}かな, {休|やす}みの(である), {高|たか}い, {混|こ}んで いる.",
+     "ja": "「わけだ」の前は、「静かな」「高い」「混んでいる」のような形です。",
+     "ms": "Sebelum わけだ: {静|しず}かな, {高|たか}い, {混|こ}んで いる."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{窓|まど}‿が {開|あ}いて いた‿んですか。{道理|どうり}で ",
+      "{寒|さむ}い",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "The window was open? No wonder it's cold.",
+      "ja": "冬の会議室です",
+      "ms": "Tingkap terbuka rupanya. Patutlah sejuk."
+     },
+     "wrong": [
+      [
+       "{寒|さむ}くて",
+       "wake"
+      ],
+      [
+       "{寒|さむ}く",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼女|かのじょ}‿は {日本|にほん}‿で {育|そだ}った‿んですか。{道理|どうり}で {日本|にほん}{語|ご}‿が ",
+      "{上手|じょうず}‿な",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "She grew up in Japan? No wonder her Japanese is so good.",
+      "ja": "パーティーで、友人と話します",
+      "ms": "Dia membesar di Jepun? Patutlah bahasa Jepunnya bagus."
+     },
+     "wrong": [
+      [
+       "{上手|じょうず}‿に",
+       "wake"
+      ],
+      [
+       "{上手|じょうず}‿で",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿が {止|と}まって いる‿んですね。{道理|どうり}で バス‿が ",
+      "{混|こ}んで いる",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "So the trains have stopped. That's why the bus is so full.",
+      "ja": "朝のバス停です",
+      "ms": "Kereta api berhenti rupanya. Patutlah bas sesak."
+     },
+     "wrong": [
+      [
+       "{混|こ}んで いて",
+       "wake"
+      ],
+      [
+       "{混|こ}んで い",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう} {寝|ね}て いない‿んですか。{道理|どうり}で {顔|かお}{色|いろ}‿が ",
+      "{悪|わる}い",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "You didn't sleep last night? No wonder you look pale.",
+      "ja": "会社で、同僚が心配します",
+      "ms": "Awak tidak tidur malam tadi? Patutlah pucat."
+     },
+     "wrong": [
+      [
+       "{悪|わる}くて",
+       "wake"
+      ],
+      [
+       "{悪|わる}く",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ここ‿は {昔|むかし} {川|かわ}‿だったんですか。{道理|どうり}で {道|みち}‿が ",
+      "{曲|ま}がって いる",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "This used to be a river? No wonder the road winds.",
+      "ja": "町の案内を聞いています",
+      "ms": "Di sini dahulu sungai? Patutlah jalannya berliku."
+     },
+     "wrong": [
+      [
+       "{曲|ま}がって いて",
+       "wake"
+      ],
+      [
+       "{曲|ま}がって い",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {二人|ふたり}‿は {兄弟|きょうだい}‿だったんですか。{道理|どうり}で ",
+      "{似|に}て いる",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "Those two are brothers? No wonder they're alike.",
+      "ja": "写真を見ています",
+      "ms": "Mereka berdua adik-beradik? Patutlah serupa."
+     },
+     "wrong": [
+      [
+       "{似|に}て いて",
+       "wake"
+      ],
+      [
+       "{似|に}て い",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は お{祭|まつ}り‿ですか。{道理|どうり}で {店|みせ}‿が ",
+      "にぎやか‿な",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "There's a festival today? So that's why the shops are so lively.",
+      "ja": "金曜日の夜、駅前を歩いています",
+      "ms": "Hari ini ada pesta? Patutlah kedai meriah."
+     },
+     "wrong": [
+      [
+       "にぎやか‿に",
+       "wake"
+      ],
+      [
+       "にぎやか‿で",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{材料|ざいりょう}‿が {上等|じょうとう}‿なんですね。{道理|どうり}で ",
+      "おいしい",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "First-rate ingredients. No wonder it's delicious.",
+      "ja": "小さいレストランで、店の人と話します",
+      "ms": "Bahannya bermutu rupanya. Patutlah sedap."
+     },
+     "wrong": [
+      [
+       "おいしくて",
+       "wake"
+      ],
+      [
+       "おいしく",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {映画|えいが}、{賞|しょう}‿を {取|と}った‿んですか。{道理|どうり}で {切符|きっぷ}‿が ",
+      "{売|う}り{切|き}れる",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "That film won a prize? No wonder the tickets sell out.",
+      "ja": "映画館の前で話します",
+      "ms": "Filem itu menang anugerah? Patutlah tiket habis."
+     },
+     "wrong": [
+      [
+       "{売|う}り{切|き}れて",
+       "wake"
+      ],
+      [
+       "{売|う}り{切|き}れ",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {路線|ろせん}‿が できた‿んですか。{道理|どうり}で {家賃|やちん}‿が ",
+      "{上|あ}がる",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "There's a new line? No wonder rents are going up.",
+      "ja": "不動産の会社で聞きました",
+      "ms": "Ada laluan baharu? Patutlah sewa naik."
+     },
+     "wrong": [
+      [
+       "{上|あ}がって",
+       "wake"
+      ],
+      [
+       "{上|あ}がり",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{犬|いぬ}‿が {病気|びょうき}‿だったんですね。{道理|どうり}で {元気|げんき}‿が ",
+      "ない",
+      " わけ‿です。"
+     ],
+     "meaning": {
+      "en": "So the dog was ill. No wonder it had no life in it.",
+      "ja": "動物の病院から帰りました",
+      "ms": "Anjing itu sakit rupanya. Patutlah lesu."
+     },
+     "wrong": [
+      [
+       "なくて",
+       "wake"
+      ],
+      [
+       "なく",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう {夜|よる}‿の {11時|じゅういちじ}‿ですか。{道理|どうり}で ",
+      "{眠|ねむ}い",
+      " わけ‿だ。"
+     ],
+     "meaning": {
+      "en": "Eleven at night already? No wonder I'm sleepy.",
+      "ja": "友人の家で、長く話しました",
+      "ms": "Sudah pukul sebelas malam? Patutlah mengantuk."
+     },
+     "wrong": [
+      [
+       "{眠|ねむ}くて",
+       "wake"
+      ],
+      [
+       "{眠|ねむ}く",
+       "wake"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

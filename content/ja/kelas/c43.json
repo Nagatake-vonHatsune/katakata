@@ -1,0 +1,2105 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c43",
+  "chapter": 43,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{言葉|ことば}‿の {向|む}こう‿に ある もの",
+    "ja": "言葉と異文化",
+    "ms": "Bahasa dan budaya lain"
+  },
+  "can": {
+    "en": "Talk about what words mean and what they hide, explain a misunderstanding between people from different cultures, and follow an essay on language.",
+    "ja": "言葉の意味とその裏にあるものを話し、文化のちがいから生まれた誤解を説明し、言葉についての随筆を読むことができます。",
+    "ms": "Bercakap tentang maksud perkataan dan apa yang tersembunyi di sebaliknya, menerangkan salah faham antara budaya, dan mengikuti esei tentang bahasa."
+  },
+  "cards": [
+    {
+      "id": "ja-c43-001",
+      "text": "{欧米|おうべい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Europe and America, the West",
+        "ja": "ヨーロッパとアメリカ",
+        "ms": "Eropah dan Amerika, Barat"
+      }
+    },
+    {
+      "id": "ja-c43-002",
+      "text": "{各国|かっこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "each country, various countries",
+        "ja": "それぞれの国",
+        "ms": "setiap negara, pelbagai negara"
+      }
+    },
+    {
+      "id": "ja-c43-003",
+      "text": "{日常|にちじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "everyday life",
+        "ja": "特別ではない、いつもの生活",
+        "ms": "kehidupan seharian"
+      }
+    },
+    {
+      "id": "ja-c43-004",
+      "text": "{言語|げんご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "language (as a system)",
+        "ja": "日本語や英語など、人が話す言葉の全体",
+        "ms": "bahasa"
+      }
+    },
+    {
+      "id": "ja-c43-005",
+      "text": "{母語|ぼご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mother tongue",
+        "ja": "生まれて最初に覚えた言葉",
+        "ms": "bahasa ibunda"
+      }
+    },
+    {
+      "id": "ja-c43-006",
+      "text": "{母国|ぼこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "home country",
+        "ja": "自分が生まれた国",
+        "ms": "tanah air, negara asal"
+      }
+    },
+    {
+      "id": "ja-c43-007",
+      "text": "{方言|ほうげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dialect",
+        "ja": "ある地方だけで使われる言葉",
+        "ms": "loghat, dialek"
+      }
+    },
+    {
+      "id": "ja-c43-008",
+      "text": "{訛|なま}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "accent (regional)",
+        "ja": "その地方の人の、発音の特徴",
+        "ms": "pelat, telor"
+      }
+    },
+    {
+      "id": "ja-c43-009",
+      "text": "{造語|ぞうご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "coined word",
+        "ja": "新しく作られた言葉",
+        "ms": "kata ciptaan"
+      }
+    },
+    {
+      "id": "ja-c43-010",
+      "text": "{死語|しご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "word no one uses any more",
+        "ja": "今はもう使われない言葉",
+        "ms": "perkataan yang sudah mati"
+      }
+    },
+    {
+      "id": "ja-c43-011",
+      "text": "{外来語|がいらいご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "loanword",
+        "ja": "外国の言葉から入って来た言葉",
+        "ms": "kata pinjaman"
+      }
+    },
+    {
+      "id": "ja-c43-012",
+      "text": "{略語|りゃくご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "abbreviation",
+        "ja": "長い言葉を短くした言葉",
+        "ms": "singkatan"
+      }
+    },
+    {
+      "id": "ja-c43-013",
+      "text": "{省略|しょうりゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving out, omission",
+        "ja": "全部言わないで、一部をなくすこと",
+        "ms": "pengguguran, penyingkatan"
+      },
+      "note": {
+        "en": "Add します: {省略|しょうりゃく}します.",
+        "ja": "「{省略|しょうりゃく}します」と使います。",
+        "ms": "Tambah します: {省略|しょうりゃく}します."
+      }
+    },
+    {
+      "id": "ja-c43-014",
+      "text": "{文法|ぶんぽう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grammar",
+        "ja": "言葉を文にするときのルール",
+        "ms": "tatabahasa"
+      }
+    },
+    {
+      "id": "ja-c43-015",
+      "text": "{語源|ごげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "origin of a word",
+        "ja": "その言葉がどこから来たか",
+        "ms": "asal usul kata"
+      }
+    },
+    {
+      "id": "ja-c43-016",
+      "text": "{主語|しゅご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "subject (of a sentence)",
+        "ja": "文の中で「だれが」「何が」に当たる言葉",
+        "ms": "subjek"
+      }
+    },
+    {
+      "id": "ja-c43-017",
+      "text": "{名詞|めいし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "noun",
+        "ja": "「山」「水」のように、物の名前を表す言葉",
+        "ms": "kata nama"
+      }
+    },
+    {
+      "id": "ja-c43-018",
+      "text": "{動詞|どうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "verb",
+        "ja": "「行く」「食べる」のように、動きを表す言葉",
+        "ms": "kata kerja"
+      }
+    },
+    {
+      "id": "ja-c43-019",
+      "text": "{形容詞|けいようし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adjective",
+        "ja": "「高い」「静かな」のように、様子を表す言葉",
+        "ms": "kata sifat"
+      }
+    },
+    {
+      "id": "ja-c43-020",
+      "text": "{助詞|じょし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "particle",
+        "ja": "「は」「が」「を」のように、言葉の後に付く小さい言葉",
+        "ms": "partikel"
+      }
+    },
+    {
+      "id": "ja-c43-021",
+      "text": "{敬意|けいい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "respect",
+        "ja": "相手を大切に思い、尊敬する気持ち",
+        "ms": "rasa hormat"
+      }
+    },
+    {
+      "id": "ja-c43-022",
+      "text": "ことわざ",
+      "pos": "noun",
+      "meaning": {
+        "en": "proverb",
+        "ja": "昔から言われている、短くて役に立つ言葉",
+        "ms": "peribahasa"
+      }
+    },
+    {
+      "id": "ja-c43-023",
+      "text": "{言|い}い{回|まわ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "turn of phrase, way of putting it",
+        "ja": "あることを言うときの、言葉の使い方",
+        "ms": "cara pengucapan"
+      }
+    },
+    {
+      "id": "ja-c43-024",
+      "text": "{聞|き}き{取|と}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "listening comprehension",
+        "ja": "話されたことを正しく聞くこと",
+        "ms": "kefahaman mendengar"
+      }
+    },
+    {
+      "id": "ja-c43-025",
+      "text": "{話|はな}し{言葉|ことば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spoken language",
+        "ja": "会話で使う言葉",
+        "ms": "bahasa lisan"
+      }
+    },
+    {
+      "id": "ja-c43-026",
+      "text": "{書|か}き{言葉|ことば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "written language",
+        "ja": "文章で使う言葉",
+        "ms": "bahasa tulisan"
+      }
+    },
+    {
+      "id": "ja-c43-027",
+      "text": "{話術|わじゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "art of talking",
+        "ja": "人をうまく引きつける話し方",
+        "ms": "seni bertutur"
+      }
+    },
+    {
+      "id": "ja-c43-028",
+      "text": "{読|よ}み{書|か}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "reading and writing",
+        "ja": "文字を読むことと書くこと",
+        "ms": "membaca dan menulis"
+      }
+    },
+    {
+      "id": "ja-c43-029",
+      "text": "{音読|おんどく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reading aloud",
+        "ja": "声を出して読むこと",
+        "ms": "bacaan kuat"
+      },
+      "note": {
+        "en": "Add します: {音読|おんどく}します.",
+        "ja": "「{音読|おんどく}します」と使います。",
+        "ms": "Tambah します: {音読|おんどく}します."
+      }
+    },
+    {
+      "id": "ja-c43-030",
+      "text": "{音声|おんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "voice, sound (recorded or spoken)",
+        "ja": "人の声や、機械から出る声",
+        "ms": "suara, audio"
+      }
+    },
+    {
+      "id": "ja-c43-031",
+      "text": "{母音|ぼいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vowel",
+        "ja": "「あ、い、う、え、お」の音",
+        "ms": "vokal"
+      }
+    },
+    {
+      "id": "ja-c43-032",
+      "text": "{子音|しいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "consonant",
+        "ja": "「か」の「k」のように、母音の前に付く音",
+        "ms": "konsonan"
+      }
+    },
+    {
+      "id": "ja-c43-033",
+      "text": "アクセント",
+      "pos": "noun",
+      "meaning": {
+        "en": "accent, stress",
+        "ja": "言葉の中で、高く言うか低く言うか",
+        "ms": "tekanan suara, aksen"
+      }
+    },
+    {
+      "id": "ja-c43-034",
+      "text": "イントネーション",
+      "pos": "noun",
+      "meaning": {
+        "en": "intonation",
+        "ja": "文全体の、声の上がり下がり",
+        "ms": "intonasi"
+      }
+    },
+    {
+      "id": "ja-c43-035",
+      "text": "{直訳|ちょくやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "literal translation",
+        "ja": "一つ一つの言葉を、そのまま訳すこと",
+        "ms": "terjemahan harfiah"
+      },
+      "note": {
+        "en": "Add します: {直訳|ちょくやく}します.",
+        "ja": "「{直訳|ちょくやく}します」と使います。",
+        "ms": "Tambah します: {直訳|ちょくやく}します."
+      }
+    },
+    {
+      "id": "ja-c43-036",
+      "text": "{意訳|いやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "free translation",
+        "ja": "言葉より意味を大事にして訳すこと",
+        "ms": "terjemahan bebas"
+      },
+      "note": {
+        "en": "Add します: {意訳|いやく}します.",
+        "ja": "「{意訳|いやく}します」と使います。",
+        "ms": "Tambah します: {意訳|いやく}します."
+      }
+    },
+    {
+      "id": "ja-c43-037",
+      "text": "{誤訳|ごやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mistranslation",
+        "ja": "まちがった訳",
+        "ms": "salah terjemah"
+      }
+    },
+    {
+      "id": "ja-c43-038",
+      "text": "{解釈|かいしゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "interpretation",
+        "ja": "言葉や行動の意味を、自分で考えて理解すること",
+        "ms": "tafsiran"
+      },
+      "note": {
+        "en": "Add します: {解釈|かいしゃく}します.",
+        "ja": "「{解釈|かいしゃく}します」と使います。",
+        "ms": "Tambah します: {解釈|かいしゃく}します."
+      }
+    },
+    {
+      "id": "ja-c43-039",
+      "text": "{意図|いと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "intention",
+        "ja": "何のためにそうするかという考え",
+        "ms": "niat, maksud"
+      },
+      "note": {
+        "en": "Add します: {意図|いと}します.",
+        "ja": "「{意図|いと}します」と使います。",
+        "ms": "Tambah します: {意図|いと}します."
+      }
+    },
+    {
+      "id": "ja-c43-040",
+      "text": "{真意|しんい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "true meaning, real intention",
+        "ja": "言葉の裏にある、本当の気持ち",
+        "ms": "maksud sebenar"
+      }
+    },
+    {
+      "id": "ja-c43-041",
+      "text": "{含|ふく}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "hidden meaning, implication",
+        "ja": "言葉の中に入っている、はっきり言わない意味",
+        "ms": "maksud tersirat"
+      }
+    },
+    {
+      "id": "ja-c43-042",
+      "text": "{遠回|とおまわ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "roundabout way",
+        "ja": "はっきり言わないで、少しずつ伝えるやり方",
+        "ms": "cara berkias"
+      }
+    },
+    {
+      "id": "ja-c43-043",
+      "text": "{建前|たてまえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "what you say in public",
+        "ja": "みんなの前で言う、本音とはちがう考え",
+        "ms": "kata-kata di khalayak"
+      }
+    },
+    {
+      "id": "ja-c43-044",
+      "text": "{本心|ほんしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "what one really feels",
+        "ja": "心の中の、本当の気持ち",
+        "ms": "isi hati sebenar"
+      }
+    },
+    {
+      "id": "ja-c43-045",
+      "text": "{無礼|ぶれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rudeness",
+        "ja": "礼儀がなく、とても失礼なこと",
+        "ms": "kebiadaban"
+      }
+    },
+    {
+      "id": "ja-c43-046",
+      "text": "{失言|しつげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "slip of the tongue, gaffe",
+        "ja": "言ってはいけないことを、つい言うこと",
+        "ms": "terlepas cakap"
+      }
+    },
+    {
+      "id": "ja-c43-047",
+      "text": "{摩擦|まさつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "friction",
+        "ja": "考えや習慣がちがって、うまくいかないこと",
+        "ms": "geseran, pergeseran"
+      }
+    },
+    {
+      "id": "ja-c43-048",
+      "text": "{食|く}い{違|ちが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "discrepancy",
+        "ja": "話や意見が合わないこと",
+        "ms": "percanggahan"
+      }
+    },
+    {
+      "id": "ja-c43-049",
+      "text": "すれ{違|ちが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "missing each other's point, passing by",
+        "ja": "気持ちや時間が合わないこと",
+        "ms": "selisih faham, berselisih jalan"
+      }
+    },
+    {
+      "id": "ja-c43-050",
+      "text": "ずれ",
+      "pos": "noun",
+      "meaning": {
+        "en": "gap, difference",
+        "ja": "二つの物が、ぴったり合わないこと",
+        "ms": "jurang, perbezaan"
+      }
+    },
+    {
+      "id": "ja-c43-051",
+      "text": "{慣習|かんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "custom, convention",
+        "ja": "社会で昔から行われているやり方",
+        "ms": "adat, kelaziman"
+      }
+    },
+    {
+      "id": "ja-c43-052",
+      "text": "{慣例|かんれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "established practice",
+        "ja": "いつもそうすることになっているやり方",
+        "ms": "amalan biasa"
+      }
+    },
+    {
+      "id": "ja-c43-053",
+      "text": "{風俗|ふうぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "manners and customs",
+        "ja": "ある時代や地方の、生活の様子",
+        "ms": "adat resam"
+      }
+    },
+    {
+      "id": "ja-c43-054",
+      "text": "{民族|みんぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ethnic group, people",
+        "ja": "同じ言葉や文化を持つ人の集まり",
+        "ms": "kaum, bangsa"
+      }
+    },
+    {
+      "id": "ja-c43-055",
+      "text": "{衣装|いしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "costume",
+        "ja": "祭りや舞台などで着る、特別な服",
+        "ms": "kostum, pakaian"
+      }
+    },
+    {
+      "id": "ja-c43-056",
+      "text": "{人種|じんしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "race",
+        "ja": "体の特徴で人を分けた言い方",
+        "ms": "kaum, ras"
+      }
+    },
+    {
+      "id": "ja-c43-057",
+      "text": "{帰国|きこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "return to one's country",
+        "ja": "自分の国へ帰ること",
+        "ms": "pulang ke tanah air"
+      },
+      "note": {
+        "en": "Add します: {帰国|きこく}します.",
+        "ja": "「{帰国|きこく}します」と使います。",
+        "ms": "Tambah します: {帰国|きこく}します."
+      }
+    },
+    {
+      "id": "ja-c43-058",
+      "text": "ホームステイ",
+      "pos": "noun",
+      "meaning": {
+        "en": "homestay",
+        "ja": "外国で、その国の家庭に泊まって生活すること",
+        "ms": "inap desa, tinggal dengan keluarga angkat"
+      },
+      "note": {
+        "en": "Add します: ホームステイします.",
+        "ja": "「ホームステイします」と使います。",
+        "ms": "Tambah します: ホームステイします."
+      }
+    },
+    {
+      "id": "ja-c43-059",
+      "text": "{現地|げんち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the actual place, on site",
+        "ja": "今、話している、その場所",
+        "ms": "tempat berkenaan"
+      }
+    },
+    {
+      "id": "ja-c43-060",
+      "text": "{違和感|いわかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "feeling that something is off",
+        "ja": "何かちがう、合わないという感じ",
+        "ms": "rasa janggal"
+      }
+    },
+    {
+      "id": "ja-c43-061",
+      "text": "{間合|まあ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "pause, distance, timing",
+        "ja": "人と人の間の、ちょうどいい時間や距離",
+        "ms": "jarak, jeda"
+      }
+    },
+    {
+      "id": "ja-c43-062",
+      "text": "{相槌|あいづち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "small sounds that show you are listening",
+        "ja": "「はい」「へえ」と言って、聞いていることを伝えること",
+        "ms": "respons kecil tanda mendengar"
+      }
+    },
+    {
+      "id": "ja-c43-063",
+      "text": "{頷|うなず}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "nod",
+        "ja": "頭を上下に動かして、「はい」と伝えること",
+        "ms": "anggukan"
+      }
+    },
+    {
+      "id": "ja-c43-064",
+      "text": "{視線|しせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gaze, eyes",
+        "ja": "目が見ている方向",
+        "ms": "pandangan mata"
+      }
+    },
+    {
+      "id": "ja-c43-065",
+      "text": "{握手|あくしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "handshake",
+        "ja": "手と手を握る挨拶",
+        "ms": "berjabat tangan"
+      },
+      "note": {
+        "en": "Add します: {握手|あくしゅ}します.",
+        "ja": "「{握手|あくしゅ}します」と使います。",
+        "ms": "Tambah します: {握手|あくしゅ}します."
+      }
+    },
+    {
+      "id": "ja-c43-066",
+      "text": "{抱擁|ほうよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "embrace",
+        "ja": "相手を腕で抱くこと",
+        "ms": "pelukan"
+      },
+      "note": {
+        "en": "Add します: {抱擁|ほうよう}します.",
+        "ja": "「{抱擁|ほうよう}します」と使います。",
+        "ms": "Tambah します: {抱擁|ほうよう}します."
+      }
+    },
+    {
+      "id": "ja-c43-067",
+      "text": "{手本|てほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "model, example",
+        "ja": "習うとき、同じようにするためのいい例",
+        "ms": "contoh"
+      }
+    },
+    {
+      "id": "ja-c43-068",
+      "text": "{模範|もはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "model, pattern to follow",
+        "ja": "みんなが見習うべき、りっぱな例",
+        "ms": "teladan"
+      }
+    },
+    {
+      "id": "ja-c43-069",
+      "text": "{見習|みなら}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "apprentice, trainee",
+        "ja": "仕事を習っている途中の人",
+        "ms": "perantis"
+      }
+    },
+    {
+      "id": "ja-c43-070",
+      "text": "{真似|まね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "imitation",
+        "ja": "ほかの人と同じようにすること",
+        "ms": "tiruan, peniruan"
+      },
+      "note": {
+        "en": "Add します: {真似|まね}します.",
+        "ja": "「{真似|まね}します」と使います。",
+        "ms": "Tambah します: {真似|まね}します."
+      }
+    },
+    {
+      "id": "ja-c43-071",
+      "text": "{訂正|ていせい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "correct (a mistake)",
+        "ja": "まちがいを正しく直すこと",
+        "ms": "membetulkan"
+      },
+      "forms": [
+        "{訂正|ていせい}"
+      ]
+    },
+    {
+      "id": "ja-c43-072",
+      "text": "{通|つう}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get through, be understood",
+        "ja": "言いたいことが相手にわかること",
+        "ms": "difahami, sampai maksudnya"
+      },
+      "note": {
+        "en": "With が and に: {話|はなし}が {相手|あいて}に {通|つう}じました.",
+        "ja": "「話が相手に通じます」と使います。",
+        "ms": "Dengan が dan に: {話|はなし}が {相手|あいて}に {通|つう}じました."
+      }
+    },
+    {
+      "id": "ja-c43-073",
+      "text": "{言|い}い{表|あらわ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "put into words",
+        "ja": "気持ちや考えを言葉にすること",
+        "ms": "mengungkapkan dengan kata-kata"
+      }
+    },
+    {
+      "id": "ja-c43-074",
+      "text": "{聞|き}き{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "catch (what is said)",
+        "ja": "話されたことを正しく聞くこと",
+        "ms": "menangkap (kata-kata)"
+      }
+    },
+    {
+      "id": "ja-c43-075",
+      "text": "{聞|き}き{返|かえ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask again",
+        "ja": "よくわからなくて、もう一度聞くこと",
+        "ms": "bertanya semula"
+      }
+    },
+    {
+      "id": "ja-c43-076",
+      "text": "{聞|き}き{流|なが}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "let it go past, not take notice",
+        "ja": "聞いても、気にしないこと",
+        "ms": "buat tidak dengar"
+      }
+    },
+    {
+      "id": "ja-c43-077",
+      "text": "{言|い}い{残|のこ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave unsaid, leave word",
+        "ja": "言うことを全部言わないこと。言葉を残して行くこと",
+        "ms": "meninggalkan pesan, tidak sempat berkata"
+      }
+    },
+    {
+      "id": "ja-c43-078",
+      "text": "{言|い}い{過|す}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go too far in what you say",
+        "ja": "言わなくてもいいことまで言うこと",
+        "ms": "terlebih cakap"
+      }
+    },
+    {
+      "id": "ja-c43-079",
+      "text": "{省|はぶ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave out, cut",
+        "ja": "いらないものを、なくすこと",
+        "ms": "meninggalkan, membuang"
+      }
+    },
+    {
+      "id": "ja-c43-080",
+      "text": "{当|あ}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hit, guess right, apply",
+        "ja": "正しい答えを言うこと。物に付けること",
+        "ms": "meneka tepat, mengenakan"
+      }
+    },
+    {
+      "id": "ja-c43-081",
+      "text": "{真似|まね}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "imitate, copy",
+        "ja": "ほかの人と同じようにすること",
+        "ms": "meniru"
+      }
+    },
+    {
+      "id": "ja-c43-082",
+      "text": "{見習|みなら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "follow the example of",
+        "ja": "いい人を見て、同じようにすること",
+        "ms": "mencontohi"
+      }
+    },
+    {
+      "id": "ja-c43-083",
+      "text": "{順応|じゅんのう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "adapt",
+        "ja": "新しい環境や習慣に、自分を合わせること",
+        "ms": "menyesuaikan diri"
+      },
+      "forms": [
+        "{順応|じゅんのう}"
+      ]
+    },
+    {
+      "id": "ja-c43-084",
+      "text": "{戸惑|とまど}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "be at a loss, be confused",
+        "ja": "どうしたらいいか、わからなくなること",
+        "ms": "tergamam, keliru"
+      }
+    },
+    {
+      "id": "ja-c43-085",
+      "text": "ためらいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hesitate",
+        "ja": "迷って、すぐにできないこと",
+        "ms": "teragak-agak"
+      }
+    },
+    {
+      "id": "ja-c43-086",
+      "text": "{察|さっ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "sense, guess (someone's feelings)",
+        "ja": "言われなくても、相手の気持ちがわかること",
+        "ms": "dapat meneka, memahami tanpa diberitahu"
+      }
+    },
+    {
+      "id": "ja-c43-087",
+      "text": "{汲|く}み{取|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "understand (what lies behind), draw out",
+        "ja": "相手の気持ちや意図を、考えて理解すること",
+        "ms": "menyelami (maksud)"
+      }
+    },
+    {
+      "id": "ja-c43-088",
+      "text": "{踏|ふ}まえます",
+      "pos": "verb",
+      "meaning": {
+        "en": "base on, take into account",
+        "ja": "あることを基本にして考えること",
+        "ms": "berdasarkan, mengambil kira"
+      }
+    },
+    {
+      "id": "ja-c43-089",
+      "text": "{踏|ふ}み{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "step into, go deeper",
+        "ja": "中まで入ること。深い所まで話すこと",
+        "ms": "melangkah masuk, menyelidik lebih dalam"
+      }
+    },
+    {
+      "id": "ja-c43-090",
+      "text": "{触|ふ}れ{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "come into contact, connect",
+        "ja": "人と人が、近くで心を通わせること",
+        "ms": "berinteraksi, bersentuhan"
+      }
+    },
+    {
+      "id": "ja-c43-091",
+      "text": "{触|ふ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "touch, mention",
+        "ja": "手などを付けること。少しだけ話すこと",
+        "ms": "menyentuh, menyebut"
+      }
+    },
+    {
+      "id": "ja-c43-092",
+      "text": "{尊|とうと}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "value highly, respect",
+        "ja": "大切なものとして考えること",
+        "ms": "menghormati, memuliakan"
+      }
+    },
+    {
+      "id": "ja-c43-093",
+      "text": "{重|おも}んじます",
+      "pos": "verb",
+      "meaning": {
+        "en": "attach importance to",
+        "ja": "大切だと考えること",
+        "ms": "mementingkan"
+      }
+    },
+    {
+      "id": "ja-c43-094",
+      "text": "{隔|へだ}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "separate",
+        "ja": "間に何かがあって、離れること",
+        "ms": "memisahkan"
+      }
+    },
+    {
+      "id": "ja-c43-095",
+      "text": "{混同|こんどう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "confuse, mix up",
+        "ja": "ちがうものを、同じだと考えること",
+        "ms": "mengelirukan, mencampuradukkan"
+      },
+      "forms": [
+        "{混同|こんどう}"
+      ]
+    },
+    {
+      "id": "ja-c43-096",
+      "text": "{見分|みわ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "tell apart (by looking)",
+        "ja": "見て、ちがいがわかること",
+        "ms": "membezakan"
+      }
+    },
+    {
+      "id": "ja-c43-097",
+      "text": "{使|つか}い{分|わ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "use each in its place",
+        "ja": "場合に合わせて、ちがうものを使うこと",
+        "ms": "menggunakan mengikut keadaan"
+      }
+    },
+    {
+      "id": "ja-c43-098",
+      "text": "{奥深|おくぶか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "deep, profound",
+        "ja": "簡単ではなく、深い意味があるようす",
+        "ms": "mendalam"
+      }
+    },
+    {
+      "id": "ja-c43-099",
+      "text": "{馴|な}れ{馴|な}れしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "overfamiliar",
+        "ja": "親しくないのに、友だちのように話すようす",
+        "ms": "terlalu mesra"
+      }
+    },
+    {
+      "id": "ja-c43-100",
+      "text": "{堅|かた}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "stiff, formal",
+        "ja": "まじめで、やわらかくないようす",
+        "ms": "kaku, formal"
+      }
+    },
+    {
+      "id": "ja-c43-101",
+      "text": "{寛容|かんよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "tolerant",
+        "ja": "自分とちがう考えも、受け入れるようす",
+        "ms": "bertolak ansur"
+      }
+    },
+    {
+      "id": "ja-c43-102",
+      "text": "{直接的|ちょくせつてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "direct",
+        "ja": "遠回しではなく、はっきりしているようす",
+        "ms": "secara langsung"
+      }
+    },
+    {
+      "id": "ja-c43-103",
+      "text": "{微妙|びみょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "subtle, delicate",
+        "ja": "小さなちがいで、はっきり言えないようす",
+        "ms": "halus, sukar dipastikan"
+      }
+    },
+    {
+      "id": "ja-c43-104",
+      "text": "{同一|どういつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "identical",
+        "ja": "まったく同じようす",
+        "ms": "sama, serupa"
+      }
+    },
+    {
+      "id": "ja-c43-105",
+      "text": "{異質|いしつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "different in kind",
+        "ja": "性質がちがうようす",
+        "ms": "berlainan sifat"
+      }
+    },
+    {
+      "id": "ja-c43-106",
+      "text": "{固有|こゆう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "peculiar, one's own",
+        "ja": "それだけが持っているようす",
+        "ms": "khas, tersendiri"
+      }
+    },
+    {
+      "id": "ja-c43-107",
+      "text": "あやふや",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "vague, unsure",
+        "ja": "はっきりしなくて、信じられないようす",
+        "ms": "tidak pasti, samar"
+      }
+    },
+    {
+      "id": "ja-c43-108",
+      "text": "{流暢|りゅうちょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "fluent",
+        "ja": "言葉がすらすら出て、上手なようす",
+        "ms": "fasih"
+      }
+    },
+    {
+      "id": "ja-c43-109",
+      "text": "{滑|なめ}らか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "smooth",
+        "ja": "止まらないで、うまく進むようす",
+        "ms": "lancar, licin"
+      }
+    },
+    {
+      "id": "ja-c43-110",
+      "text": "{片言|かたこと}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "broken (speech)",
+        "ja": "言葉がまだ少ししか話せないようす",
+        "ms": "(bahasa) yang tergagap-gagap"
+      }
+    },
+    {
+      "id": "ja-c43-111",
+      "text": "{案|あん}の{定|じょう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just as expected",
+        "ja": "思っていたとおりに（よくないことが多い）",
+        "ms": "seperti dijangka"
+      }
+    },
+    {
+      "id": "ja-c43-112",
+      "text": "てっきり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(thought) surely, and was wrong",
+        "ja": "まちがいなくそうだと思っていたのに、ちがったとき",
+        "ms": "sangkakan pasti"
+      }
+    },
+    {
+      "id": "ja-c43-113",
+      "text": "ずばり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "straight to the point",
+        "ja": "大事なことを、はっきり言うようす",
+        "ms": "tepat, terus terang"
+      }
+    },
+    {
+      "id": "ja-c43-114",
+      "text": "きっぱり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "flatly, once and for all",
+        "ja": "迷わないで、はっきり断るようす",
+        "ms": "dengan tegas"
+      }
+    },
+    {
+      "id": "ja-c43-115",
+      "text": "あっさり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "simply, without fuss",
+        "ja": "こだわらないで、簡単にするようす",
+        "ms": "dengan mudah, ringkas"
+      }
+    },
+    {
+      "id": "ja-c43-116",
+      "text": "{遠回|とおまわ}しに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in a roundabout way",
+        "ja": "はっきり言わないで",
+        "ms": "secara berkias"
+      }
+    },
+    {
+      "id": "ja-c43-117",
+      "text": "{口々|くちぐち}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "one after another (of people speaking)",
+        "ja": "たくさんの人が、それぞれに言うようす",
+        "ms": "masing-masing berkata"
+      }
+    },
+    {
+      "id": "ja-c43-118",
+      "text": "めいめい",
+      "pos": "adverb",
+      "meaning": {
+        "en": "each person",
+        "ja": "一人一人、それぞれ",
+        "ms": "masing-masing"
+      }
+    },
+    {
+      "id": "ja-c43-119",
+      "text": "いちいち",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every single time, one by one",
+        "ja": "小さいことまで、全部するようす",
+        "ms": "satu per satu, setiap kali"
+      }
+    },
+    {
+      "id": "ja-c43-120",
+      "text": "いかに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "how (much), in what way",
+        "ja": "「どんなに」「どのように」のかたい言い方",
+        "ms": "betapa, bagaimana"
+      }
+    },
+    {
+      "id": "ja-c43-121",
+      "text": "とは",
+      "pos": "particle",
+      "meaning": {
+        "en": "is defined as; that …!",
+        "ja": "ある言葉の意味を説明するとき。驚いたとき",
+        "ms": "ialah; tidak sangka …"
+      },
+      "note": {
+        "en": "{沈黙|ちんもく}とは … explains a word. At the end of a sentence it shows surprise.",
+        "ja": "言葉の意味を説明します。文の最後では驚きを表します。",
+        "ms": "Menerangkan maksud sesuatu kata. Di hujung ayat ia menunjukkan rasa terkejut."
+      },
+      "register": "formal"
+    },
+    {
+      "id": "ja-c43-122",
+      "text": "にしたら",
+      "pos": "particle",
+      "meaning": {
+        "en": "from the point of view of",
+        "ja": "その人の立場で考えると",
+        "ms": "bagi (seseorang), dari sudut"
+      },
+      "note": {
+        "en": "Also にすれば.",
+        "ja": "「にすれば」も同じです。",
+        "ms": "にすれば juga sama."
+      },
+      "forms": [
+        "にすれば"
+      ]
+    },
+    {
+      "id": "ja-c43-123",
+      "text": "こと‿には",
+      "pos": "particle",
+      "meaning": {
+        "en": "unless (after a negative)",
+        "ja": "それをしなければ、何も始まらないとき",
+        "ms": "selagi tidak …"
+      },
+      "note": {
+        "en": "Always after ない, and a negative follows: {話|はな}さない ことには、わかりません.",
+        "ja": "「〜ないことには、〜ない」と使います。",
+        "ms": "Sentiasa selepas ない, dan diikuti nafi."
+      }
+    },
+    {
+      "id": "ja-c43-124",
+      "text": "なんて",
+      "pos": "particle",
+      "meaning": {
+        "en": "the idea that …!, such a thing as",
+        "ja": "驚いたり、軽く見たりするとき",
+        "ms": "tak sangka …, yang bukan-bukan"
+      },
+      "note": {
+        "en": "あなたが {来|く}るなんて！ surprise. くじなんて dismisses it.",
+        "ja": "「あなたが来るなんて」は驚き、「くじなんて」は軽く見る気持ちです。",
+        "ms": "あなたが {来|く}るなんて！ terkejut. くじなんて memandang ringan."
+      }
+    },
+    {
+      "id": "ja-c43-125",
+      "text": "に{相違|そうい}ありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "there is no doubt that",
+        "ja": "きっとそうだと、強く思うとき",
+        "ms": "tidak syak lagi bahawa"
+      },
+      "note": {
+        "en": "A stiff, written に{違|ちが}いありません.",
+        "ja": "「に違いありません」より、かたい書き言葉です。",
+        "ms": "Bentuk tulisan yang lebih kaku bagi に{違|ちが}いありません."
+      },
+      "forms": [
+        "に{相違|そうい}ない"
+      ],
+      "register": "formal"
+    },
+    {
+      "id": "ja-c43-126",
+      "text": "つつ",
+      "pos": "particle",
+      "meaning": {
+        "en": "while; even though",
+        "ja": "二つのことがいっしょに起こるとき。「つつも」は「のに」に近い",
+        "ms": "sambil; walaupun"
+      },
+      "note": {
+        "en": "After the ます stem: {迷|まよ}いつつ, {知|し}りつつも.",
+        "ja": "「ます」の前の形に付けます。",
+        "ms": "Selepas bentuk sebelum ます: {迷|まよ}いつつ, {知|し}りつつも."
+      },
+      "register": "formal"
+    },
+    {
+      "id": "ja-c43-127",
+      "text": "ようによっては",
+      "pos": "particle",
+      "meaning": {
+        "en": "depending on how you …",
+        "ja": "やり方や考え方で、結果が変わるとき",
+        "ms": "bergantung pada cara …"
+      },
+      "note": {
+        "en": "After the ます stem: {考|かんが}えようによっては.",
+        "ja": "「ます」の前の形に付けます。",
+        "ms": "Selepas bentuk sebelum ます: {考|かんが}えようによっては."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c43-f01",
+      "pattern": "___とは、___",
+      "sentences": [
+        {
+          "text": "{方言|ほうげん}‿とは、ある {地方|ちほう}‿だけで {使|つか}われる {言葉|ことば}‿の ことです。",
+          "meaning": {
+            "en": "A dialect is the language used only in a certain region.",
+            "ja": "言葉の意味を、かんたんに説明します",
+            "ms": "Loghat ialah bahasa yang digunakan di sesuatu kawasan sahaja."
+          }
+        },
+        {
+          "text": "{相槌|あいづち}‿とは、{話|はなし}‿を {聞|き}いて いる こと‿を {伝|つた}える {短|みじか}い {言葉|ことば}‿です。",
+          "meaning": {
+            "en": "«Aizuchi» are short words that show you are listening.",
+            "ja": "外国人に、日本語の会話について話します",
+            "ms": "«Aizuchi» ialah kata-kata pendek yang menunjukkan kita sedang mendengar."
+          }
+        },
+        {
+          "text": "{外来語|がいらいご}‿とは、{外国|がいこく}‿の {言葉|ことば}‿から {入|はい}って {来|き}た {言葉|ことば}‿を {指|さ}します。",
+          "meaning": {
+            "en": "A loanword is a word that came in from a foreign language.",
+            "ja": "辞書のような説明です",
+            "ms": "Kata pinjaman merujuk kepada perkataan yang datang daripada bahasa asing."
+          }
+        },
+        {
+          "text": "あ‿の {静|しず}か‿な {人|ひと}‿が、{人|ひと}‿の {前|まえ}‿で こんな‿に {上手|じょうず}‿に {話|はな}す‿とは。",
+          "meaning": {
+            "en": "To think that such a quiet person speaks so well in front of others!",
+            "ja": "思っていたこととちがって、驚きました",
+            "ms": "Tidak sangka orang yang pendiam itu begitu pandai bercakap di khalayak."
+          }
+        },
+        {
+          "text": "たった {半年|はんとし}‿で {通訳|つうやく}‿に なる‿とは、{思|おも}い‿も しませんでした。",
+          "meaning": {
+            "en": "I never imagined you'd become an interpreter in just half a year.",
+            "ja": "友人の成長に驚いています",
+            "ms": "Langsung tidak terfikir awak akan menjadi jurubahasa dalam masa setengah tahun sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f02",
+      "pattern": "___という ものでは ありません。",
+      "sentences": [
+        {
+          "text": "{単語|たんご}‿を たくさん {覚|おぼ}えれば {話|はな}せるという ものでは ありません。",
+          "meaning": {
+            "en": "It's not as if you can speak just because you learn a lot of words.",
+            "ja": "勉強の方法について、先生が注意します",
+            "ms": "Bukan bermakna kita boleh bertutur hanya kerana menghafal banyak perkataan."
+          }
+        },
+        {
+          "text": "{直訳|ちょくやく}すれば {意味|いみ}‿が {通|つう}じるという ものでは ありません。",
+          "meaning": {
+            "en": "A literal translation doesn't always get the meaning across.",
+            "ja": "翻訳の仕事で学んだことです",
+            "ms": "Terjemahan harfiah tidak semestinya menyampaikan maksud."
+          }
+        },
+        {
+          "text": "はっきり {言|い}えば いいという ものでは ありません。",
+          "meaning": {
+            "en": "Saying it bluntly isn't necessarily the answer.",
+            "ja": "相手を怒らせた人に言います",
+            "ms": "Bukan semestinya baik kalau berterus terang."
+          }
+        },
+        {
+          "text": "{発音|はつおん}‿さえ {良|よ}ければ いいという ものでも ありません。",
+          "meaning": {
+            "en": "Nor is good pronunciation all that matters.",
+            "ja": "話し方の授業のまとめです",
+            "ms": "Sebutan yang baik sahaja pun tidak mencukupi."
+          }
+        },
+        {
+          "text": "{長|なが}く {住|す}めば {文化|ぶんか}‿が わかるという ものでは ありません。",
+          "meaning": {
+            "en": "Living somewhere for a long time doesn't by itself mean you understand its culture.",
+            "ja": "10年住んでも、まだ戸惑うことがあります",
+            "ms": "Tinggal lama di sesuatu tempat tidak bermakna kita memahami budayanya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f03",
+      "pattern": "___にしたら / にすれば、___",
+      "sentences": [
+        {
+          "text": "{現地|げんち}‿の {人|ひと}‿にしたら、{当|あ}たり{前|まえ}‿の {慣習|かんしゅう}‿です。",
+          "meaning": {
+            "en": "For the local people it's a perfectly normal custom.",
+            "ja": "旅行者が驚いた習慣について話します",
+            "ms": "Bagi penduduk tempatan, itu adat yang biasa sahaja."
+          }
+        },
+        {
+          "text": "{言|い}った {本人|ほんにん}‿にすれば、{冗談|じょうだん}‿の つもり‿だったのでしょう。",
+          "meaning": {
+            "en": "From the speaker's point of view, it was probably meant as a joke.",
+            "ja": "傷ついた友人をなぐさめます",
+            "ms": "Dari sudut orang yang berkata, mungkin dia sekadar bergurau."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿が {母語|ぼご}‿では ない {人|ひと}‿にしたら、{省略|しょうりゃく}‿が {多|おお}い {会話|かいわ}‿は {難|むずか}しい‿です。",
+          "meaning": {
+            "en": "For someone whose mother tongue isn't Japanese, a conversation full of omissions is hard.",
+            "ja": "わかりやすい話し方を考えています",
+            "ms": "Bagi orang yang bahasa ibundanya bukan bahasa Jepun, perbualan yang banyak pengguguran itu susah."
+          }
+        },
+        {
+          "text": "{親|おや}‿にすれば、{何歳|なんさい}‿に なって‿も {子|こ}ども‿は {子|こ}ども‿です。",
+          "meaning": {
+            "en": "To a parent, a child is a child at any age.",
+            "ja": "何度も電話してくる母の気持ちを考えます",
+            "ms": "Bagi ibu bapa, anak tetap anak walau berapa pun umurnya."
+          }
+        },
+        {
+          "text": "{通訳|つうやく}‿にしたら、{話|はな}す‿のが {速|はや}すぎる {人|ひと}‿が いちばん {困|こま}ります。",
+          "meaning": {
+            "en": "For an interpreter, fast talkers are the biggest problem.",
+            "ja": "会議の前に、みんなにお願いします",
+            "ms": "Bagi jurubahasa, orang yang bercakap laju paling menyusahkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f04",
+      "pattern": "___ない ことには、___",
+      "sentences": [
+        {
+          "text": "{話|はな}して みない こと‿には、{相手|あいて}‿の {真意|しんい}‿は わかりません。",
+          "meaning": {
+            "en": "Unless you talk to them, you won't know what they really mean.",
+            "ja": "メールだけで怒っている人に言います",
+            "ms": "Selagi tidak bercakap dengannya, kita tidak akan tahu maksud sebenarnya."
+          }
+        },
+        {
+          "text": "{現地|げんち}‿へ {行|い}かない こと‿には、{本当|ほんとう}‿の {様子|ようす}‿は わかりません。",
+          "meaning": {
+            "en": "Unless you go there, you can't get the real picture.",
+            "ja": "記事を書く前に、記者が言います",
+            "ms": "Selagi tidak pergi ke tempat itu, keadaan sebenar tidak dapat diketahui."
+          }
+        },
+        {
+          "text": "{誤解|ごかい}‿を {解|と}かない こと‿には、{仕事|しごと}‿が {前|まえ}‿に {進|すす}みません。",
+          "meaning": {
+            "en": "Until we clear up the misunderstanding, the work can't move forward.",
+            "ja": "二つの部の間に問題があります",
+            "ms": "Selagi salah faham tidak dileraikan, kerja tidak dapat diteruskan."
+          }
+        },
+        {
+          "text": "{意味|いみ}‿を {正|ただ}しく {聞|き}き{取|と}らない こと‿には、{通訳|つうやく}する こと‿が できません。",
+          "meaning": {
+            "en": "If I don't catch the meaning correctly, there's no way to translate it.",
+            "ja": "音声が悪くて、通訳が困っています",
+            "ms": "Kalau tidak menangkap maksudnya dengan betul, mustahil untuk diterjemah."
+          }
+        },
+        {
+          "text": "お{互|たが}い‿の {習慣|しゅうかん}‿を {知|し}らない こと‿には、{信頼|しんらい}‿は {生|う}まれません。",
+          "meaning": {
+            "en": "Without knowing each other's customs, trust cannot grow.",
+            "ja": "外国の会社と仕事を始めるときの話です",
+            "ms": "Tanpa mengetahui adat masing-masing, kepercayaan tidak akan wujud."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f05",
+      "pattern": "いかに ___か",
+      "sentences": [
+        {
+          "text": "{外国|がいこく}‿で {暮|く}らして みて、{言葉|ことば}‿が いかに {大切|たいせつ}‿か わかりました。",
+          "meaning": {
+            "en": "Living abroad showed me how important language is.",
+            "ja": "帰国した学生が話します",
+            "ms": "Setelah tinggal di luar negara, barulah saya sedar betapa pentingnya bahasa."
+          }
+        },
+        {
+          "text": "この {失敗|しっぱい}‿から、{確認|かくにん}‿が いかに {重要|じゅうよう}‿かを {学|まな}びました。",
+          "meaning": {
+            "en": "From this mistake we learned how important it is to check.",
+            "ja": "誤訳の後の報告です",
+            "ms": "Daripada kesilapan ini kami belajar betapa pentingnya pengesahan."
+          }
+        },
+        {
+          "text": "{敬語|けいご}‿を いかに {使|つか}い{分|わ}ける‿かが、{会話|かいわ}‿の {印象|いんしょう}‿を {決|き}めます。",
+          "meaning": {
+            "en": "How you choose between polite forms decides the impression your conversation makes.",
+            "ja": "接客の研修で聞いた話です",
+            "ms": "Cara kita memilih bahasa hormat menentukan kesan perbualan."
+          }
+        },
+        {
+          "text": "{同|おな}じ {言葉|ことば}でも、いかに {言|い}う‿かで {伝|つた}わり{方|かた}‿が {変|か}わります。",
+          "meaning": {
+            "en": "Even with the same words, how you say it changes how it comes across.",
+            "ja": "声や表情の大切さを話しています",
+            "ms": "Dengan kata yang sama pun, cara menyebutnya mengubah penerimaan."
+          }
+        },
+        {
+          "text": "{方言|ほうげん}‿が いかに {豊|ゆた}か‿かは、{祖母|そぼ}‿の {話|はなし}‿を {聞|き}けば わかります。",
+          "meaning": {
+            "en": "You only have to listen to my grandmother to know how rich a dialect is.",
+            "ja": "田舎の家族の言葉について話します",
+            "ms": "Dengar sahaja cerita nenek, kita akan tahu betapa kayanya sesuatu loghat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f06",
+      "pattern": "___に{相違|そうい}ありません。",
+      "sentences": [
+        {
+          "text": "この {文章|ぶんしょう}‿は、{同|おな}じ {人|ひと}‿が {書|か}いた ものに{相違|そうい}ありません。",
+          "meaning": {
+            "en": "There is no doubt that this text was written by the same person.",
+            "ja": "二つの手紙を比べた人の結論です",
+            "ms": "Tidak syak lagi tulisan ini ditulis oleh orang yang sama."
+          }
+        },
+        {
+          "text": "{二人|ふたり}‿の {間|あいだ}‿に {何|なに}か {誤解|ごかい}‿が あった‿に{相違|そうい}ありません。",
+          "meaning": {
+            "en": "There must surely have been some misunderstanding between the two.",
+            "ja": "急に話さなくなった二人について書きます",
+            "ms": "Pasti ada salah faham antara mereka berdua."
+          }
+        },
+        {
+          "text": "この {言|い}い{回|まわ}し‿は、{古|ふる}い {方言|ほうげん}‿に{相違|そうい}ありません。",
+          "meaning": {
+            "en": "This turn of phrase is without doubt an old dialect form.",
+            "ja": "言葉の専門家の意見です",
+            "ms": "Ungkapan ini tidak syak lagi loghat lama."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿の {沈黙|ちんもく}‿は、{反対|はんたい}‿の {意思|いし}‿に{相違|そうい}ありません。",
+          "meaning": {
+            "en": "His silence can only mean that he is against it.",
+            "ja": "会議で何も言わなかった人について考えます",
+            "ms": "Kebisuannya tidak syak lagi bermaksud dia membantah."
+          }
+        },
+        {
+          "text": "それ‿は {失言|しつげん}‿では なく、{本心|ほんしん}‿に{相違|そうい}ありません。",
+          "meaning": {
+            "en": "That was no slip of the tongue; it was surely what they really feel.",
+            "ja": "政治家の発言について、記事に書きます",
+            "ms": "Itu bukan terlepas cakap, tetapi pasti isi hatinya yang sebenar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f07",
+      "pattern": "___つつ、 / ___つつも、",
+      "sentences": [
+        {
+          "text": "{相手|あいて}‿の {表情|ひょうじょう}‿を {見|み}‿つつ、{言葉|ことば}‿を {選|えら}びます。",
+          "meaning": {
+            "en": "I choose my words while watching the other person's face.",
+            "ja": "通訳の仕事のやり方です",
+            "ms": "Saya memilih kata-kata sambil memerhatikan air muka lawan bicara."
+          }
+        },
+        {
+          "text": "{悪|わる}い‿と {知|し}り‿つつも、{本当|ほんとう}‿の こと‿を {言|い}えませんでした。",
+          "meaning": {
+            "en": "Though I knew it was wrong, I couldn't tell the truth.",
+            "ja": "後で後悔したことを書きます",
+            "ms": "Walaupun tahu itu salah, saya tidak mampu berkata benar."
+          }
+        },
+        {
+          "text": "お{互|たが}い‿の {違|ちが}い‿を {認|みと}め‿つつ、いっしょに {働|はたら}いて います。",
+          "meaning": {
+            "en": "We work together while accepting each other's differences.",
+            "ja": "いろいろな国の人がいる職場です",
+            "ms": "Kami bekerja bersama sambil menerima perbezaan masing-masing."
+          }
+        },
+        {
+          "text": "{戸惑|とまど}い‿つつも、{新|あたら}しい {習慣|しゅうかん}‿に {慣|な}れて いきました。",
+          "meaning": {
+            "en": "Confused as I was, I gradually got used to the new customs.",
+            "ja": "留学した最初の月の話です",
+            "ms": "Walaupun keliru, lama-kelamaan saya biasa dengan adat baharu."
+          }
+        },
+        {
+          "text": "{辞書|じしょ}‿を {引|ひ}き‿つつ、{祖父|そふ}‿の {古|ふる}い {手紙|てがみ}‿を {読|よ}みました。",
+          "meaning": {
+            "en": "I read my grandfather's old letters, dictionary in hand.",
+            "ja": "わからない言葉がたくさんありました",
+            "ms": "Saya membaca surat lama datuk sambil merujuk kamus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c43-f08",
+      "pattern": "___ようによっては、",
+      "sentences": [
+        {
+          "text": "{考|かんが}え‿ようによっては、{誤解|ごかい}‿も いい {経験|けいけん}‿です。",
+          "meaning": {
+            "en": "Depending on how you look at it, even a misunderstanding is a good experience.",
+            "ja": "失敗して元気がない同僚に言います",
+            "ms": "Bergantung pada cara melihatnya, salah faham pun satu pengalaman yang baik."
+          }
+        },
+        {
+          "text": "{同|おな}じ {言葉|ことば}でも、{言|い}い‿ようによっては {失礼|しつれい}‿に なります。",
+          "meaning": {
+            "en": "Even the same words can be rude, depending on how you say them.",
+            "ja": "新入社員に話し方を教えます",
+            "ms": "Kata yang sama pun boleh menjadi biadab, bergantung pada cara menyebutnya."
+          }
+        },
+        {
+          "text": "この {文|ぶん}‿は、{読|よ}み‿ようによっては {反対|はんたい}‿の {意味|いみ}‿に なります。",
+          "meaning": {
+            "en": "Depending on how it's read, this sentence can mean the opposite.",
+            "ja": "契約書を見て、直したほうがいいと言います",
+            "ms": "Bergantung pada cara membacanya, ayat ini boleh membawa maksud yang bertentangan."
+          }
+        },
+        {
+          "text": "やり‿ようによっては、{半|はん}{分|ぶん}の {時間|じかん}‿で {終|お}わります‿よ。",
+          "meaning": {
+            "en": "Depending on how you do it, you could finish in half the time.",
+            "ja": "大変そうな人に、方法を教えます",
+            "ms": "Bergantung pada caranya, kerja ini boleh siap dalam separuh masa."
+          }
+        },
+        {
+          "text": "{使|つか}い‿ようによっては、{古|ふる}い {辞書|じしょ}‿も まだ {役|やく}に{立|た}ちます。",
+          "meaning": {
+            "en": "Used in the right way, an old dictionary is still useful.",
+            "ja": "本棚を片付けながら話します",
+            "ms": "Kalau kena caranya, kamus lama pun masih berguna."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "After the meeting with the client",
+      "ja": "取引先との会議の後で",
+      "ms": "Selepas mesyuarat dengan pelanggan"
+    },
+    "lines": [
+      {
+        "id": "ja-c43-s01",
+        "speaker": "{佐藤|さとう}",
+        "text": "ファラさん、{通訳|つうやく}、お{疲|つか}れさまです。でも、{最後|さいご}‿の {返事|へんじ}‿が どうも {気|き}‿に なって いる‿んです。",
+        "meaning": {
+          "en": "Farah-san, thank you for interpreting. But the last reply is bothering me.",
+          "ms": "Farah-san, terima kasih kerana menjadi jurubahasa. Tetapi jawapan terakhir itu mengganggu fikiran saya."
+        }
+      },
+      {
+        "id": "ja-c43-s02",
+        "speaker": "ファラ",
+        "text": "「{検討|けんとう}します」という お{返事|へんじ}‿ですね。",
+        "meaning": {
+          "en": "You mean the reply «We'll look into it».",
+          "ms": "Maksud awak jawapan «Kami akan pertimbangkan»."
+        },
+        "wrong": [
+          {
+            "text": "「{検討|けんとう}します」という {契約|けいやく}{書|しょ}‿ですね。",
+            "why": {
+              "en": "It was something they said, not a contract.",
+              "ja": "相手が言った言葉で、契約書ではありません。",
+              "ms": "Itu kata-kata mereka, bukan kontrak."
+            }
+          },
+          {
+            "text": "いいえ、{最初|さいしょ}‿の {挨拶|あいさつ}‿は {短|みじか}かった‿です。",
+            "why": {
+              "en": "Sato asks about the last reply, not the greeting.",
+              "ja": "佐藤さんは最後の返事について話しています。",
+              "ms": "Sato bertanya tentang jawapan terakhir, bukan salam pembukaan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s03",
+        "speaker": "{佐藤|さとう}",
+        "text": "ええ。{直訳|ちょくやく}すれば 「{考|かんが}えて みます」ですよね。てっきり、いい {返事|へんじ}‿だと {思|おも}った‿んですが。",
+        "meaning": {
+          "en": "Yes. Taken literally it's «we'll think about it», isn't it? I took it for a good sign.",
+          "ms": "Ya. Secara harfiah maksudnya «kami akan fikirkan», bukan? Saya sangkakan itu jawapan yang baik."
+        },
+        "wrong": [
+          {
+            "text": "ええ。{意訳|いやく}すれば 「さようなら」ですよね。",
+            "why": {
+              "en": "{検討|けんとう}する has nothing to do with saying goodbye.",
+              "ja": "「検討する」に「さようなら」の意味はありません。",
+              "ms": "{検討|けんとう}する tidak ada kaitan dengan ucapan selamat tinggal."
+            }
+          },
+          {
+            "text": "ええ。だから、もう きっぱり {断|ことわ}られました。",
+            "why": {
+              "en": "They did not refuse flatly; the reply was vague.",
+              "ja": "きっぱり断ったのではなく、あやふやな返事でした。",
+              "ms": "Mereka tidak menolak dengan tegas; jawapannya samar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s04",
+        "speaker": "ファラ",
+        "text": "{言葉|ことば}‿だけ {見|み}れば そうです‿が、{直訳|ちょくやく}すれば いいという ものでは ありません。",
+        "meaning": {
+          "en": "If you look only at the words, yes, but a literal translation isn't always enough.",
+          "ms": "Kalau dilihat pada kata-kata sahaja, ya, tetapi terjemahan harfiah tidak semestinya memadai."
+        },
+        "wrong": [
+          {
+            "text": "{言葉|ことば}‿だけ {見|み}れば そうです‿から、{直訳|ちょくやく}すれば いいという ことです。",
+            "why": {
+              "en": "She is warning that the words alone can mislead.",
+              "ja": "ファラさんは、言葉だけでは足りないと言いたいのです。",
+              "ms": "Dia mahu memberi amaran bahawa kata-kata sahaja boleh mengelirukan."
+            }
+          },
+          {
+            "text": "{直訳|ちょくやく}しない こと‿には、いいという ものでは ありません。",
+            "why": {
+              "en": "ないことには needs a result that cannot happen.",
+              "ja": "「ないことには」の後は「できない」という結果です。",
+              "ms": "Selepas ないことには mesti ada akibat yang tidak dapat berlaku."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s05",
+        "speaker": "{佐藤|さとう}",
+        "text": "それ‿は、どんな {意味|いみ}‿ですか。",
+        "meaning": {
+          "en": "What do you mean by that?",
+          "ms": "Apa maksudnya?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿は、だれ‿の かばん‿ですか。",
+            "why": {
+              "en": "Nobody is talking about a bag.",
+              "ja": "かばんの話はしていません。",
+              "ms": "Tiada siapa bercakap tentang beg."
+            }
+          },
+          {
+            "text": "それ‿は、もう {知|し}って います。",
+            "why": {
+              "en": "Then there would be nothing left to ask.",
+              "ja": "知っているなら、質問しないはずです。",
+              "ms": "Kalau sudah tahu, tidak perlu bertanya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s06",
+        "speaker": "ファラ",
+        "text": "{部長|ぶちょう}さん‿は {少|すこ}し {間|あいだ}‿を {置|お}いて、{下|した}‿を {見|み}て {言|い}いました。あれ‿は、{遠回|とおまわ}しに {断|ことわ}って いた‿のかもしれません。",
+        "meaning": {
+          "en": "The manager paused for a moment and said it looking down. That may have been a roundabout way of refusing.",
+          "ms": "Pengurus itu berhenti sejenak dan berkata sambil menunduk. Mungkin itu cara berkias untuk menolak."
+        },
+        "wrong": [
+          {
+            "text": "{部長|ぶちょう}さん‿は {笑顔|えがお}‿で {握手|あくしゅ}‿を しました。あれ‿は、{遠回|とおまわ}しに {断|ことわ}って いた‿のかもしれません。",
+            "why": {
+              "en": "A smile and a handshake would point the other way.",
+              "ja": "笑顔と握手なら、反対の意味になります。",
+              "ms": "Senyuman dan jabat tangan membawa maksud sebaliknya."
+            }
+          },
+          {
+            "text": "{部長|ぶちょう}さん‿は よく {話|はな}しました‿から、{日本|にほん}{語|ご}‿が {流暢|りゅうちょう}‿なのかもしれません。",
+            "why": {
+              "en": "That says nothing about what the manager meant.",
+              "ja": "部長の気持ちの説明になっていません。",
+              "ms": "Itu tidak menerangkan maksud pengurus tersebut."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s07",
+        "speaker": "{佐藤|さとう}",
+        "text": "なるほど。{相手|あいて}‿にしたら、はっきり 「できない」とは {言|い}いにくい‿ですよね。",
+        "meaning": {
+          "en": "I see. From their side, it's hard to say plainly that they can't.",
+          "ms": "Oh, begitu. Bagi mereka, tentu susah untuk berkata terus terang «tidak boleh»."
+        },
+        "wrong": [
+          {
+            "text": "なるほど。{相手|あいて}‿にしたら、いつも はっきり {断|ことわ}りたい‿ですよね。",
+            "why": {
+              "en": "Then there would have been no need to be so vague.",
+              "ja": "それなら、遠回しに言わないはずです。",
+              "ms": "Kalau begitu, mereka tidak perlu berkias."
+            }
+          },
+          {
+            "text": "なるほど。{相手|あいて}‿つつ、はっきり {言|い}いにくい‿ですよね。",
+            "why": {
+              "en": "つつ follows a verb stem, not a noun.",
+              "ja": "「つつ」は動詞の後に付きます。",
+              "ms": "つつ mengikuti kata kerja, bukan kata nama."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s08",
+        "speaker": "ファラ",
+        "text": "ええ。ただ、{聞|き}かない こと‿には {真意|しんい}‿は わかりません。もう {一度|いちど}、{私|わたし}‿から {条件|じょうけん}‿について {確認|かくにん}して みましょう‿か。",
+        "meaning": {
+          "en": "Right. But unless we ask, we won't know what they really mean. Shall I check the terms with them once more?",
+          "ms": "Betul. Tetapi selagi tidak bertanya, kita tidak tahu maksud sebenar mereka. Boleh saya sahkan syarat-syaratnya sekali lagi?"
+        },
+        "wrong": [
+          {
+            "text": "ええ。ただ、{聞|き}く こと‿には {真意|しんい}‿は わかりません。",
+            "why": {
+              "en": "It must be ない: {聞|き}かない ことには.",
+              "ja": "「聞かないことには」と、「ない」が必要です。",
+              "ms": "Mesti ada ない: {聞|き}かない ことには."
+            }
+          },
+          {
+            "text": "ええ。だから、もう {何|なに}‿も {聞|き}かないで {諦|あきら}めましょう。",
+            "why": {
+              "en": "She isn't sure yet, so giving up is too early.",
+              "ja": "まだはっきりしていないので、あきらめるのは早いです。",
+              "ms": "Belum pasti, jadi terlalu awal untuk berputus asa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s09",
+        "speaker": "{佐藤|さとう}",
+        "text": "{助|たす}かります。{言葉|ことば}‿が {通|つう}じて‿も、{意図|いと}‿が {通|つう}じる‿とは {限|かぎ}らない‿んですね。",
+        "meaning": {
+          "en": "That would help. So even when the words get through, the intention may not.",
+          "ms": "Itu amat membantu. Jadi walaupun kata-kata difahami, niatnya belum tentu sampai."
+        },
+        "wrong": [
+          {
+            "text": "{助|たす}かります。{言葉|ことば}‿が {通|つう}じれば、{意図|いと}‿は {必|かなら}ず {通|つう}じる‿んですね。",
+            "why": {
+              "en": "That is the opposite of what they have just learned.",
+              "ja": "今わかったことと反対です。",
+              "ms": "Itu bertentangan dengan apa yang baru mereka sedari."
+            }
+          },
+          {
+            "text": "{助|たす}かります。{言葉|ことば}‿を {省|はぶ}けば、{誤解|ごかい}‿は なくなる‿んですね。",
+            "why": {
+              "en": "Leaving words out is what causes the trouble.",
+              "ja": "言葉を省くと、誤解が増えます。",
+              "ms": "Menggugurkan kata-kata itulah punca masalahnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c43-s10",
+        "speaker": "ファラ",
+        "text": "ええ。でも、{考|かんが}え‿ようによっては、そこ‿が {通訳|つうやく}‿の いちばん {面白|おもしろ}い ところ‿です。",
+        "meaning": {
+          "en": "No. But depending on how you see it, that's the most interesting part of interpreting.",
+          "ms": "Betul. Tetapi bergantung pada cara melihatnya, itulah bahagian paling menarik dalam kerja jurubahasa."
+        },
+        "wrong": [
+          {
+            "text": "ええ。{考|かんが}える‿ようによっては、そこ‿が {面白|おもしろ}い ところ‿です。",
+            "why": {
+              "en": "よう follows the ます stem: {考|かんが}えようによっては.",
+              "ja": "「考えようによっては」が正しい形です。",
+              "ms": "よう mengikuti bentuk sebelum ます: {考|かんが}えようによっては."
+            }
+          },
+          {
+            "text": "ええ。でも、{考|かんが}え‿ようによっては、{通訳|つうやく}‿は もう {終|お}わりました。",
+            "why": {
+              "en": "That is a fact, not a way of seeing things.",
+              "ja": "それは事実で、見方の話ではありません。",
+              "ms": "Itu fakta, bukan cara melihat sesuatu."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c43-003",
+      "ja-c43-004",
+      "ja-c43-005",
+      "ja-c43-007",
+      "ja-c43-011",
+      "ja-c43-013",
+      "ja-c43-021",
+      "ja-c43-022",
+      "ja-c43-023",
+      "ja-c43-035",
+      "ja-c43-037",
+      "ja-c43-038",
+      "ja-c43-039",
+      "ja-c43-040",
+      "ja-c43-043",
+      "ja-c43-047",
+      "ja-c43-049",
+      "ja-c43-050",
+      "ja-c43-051",
+      "ja-c43-054",
+      "ja-c43-059",
+      "ja-c43-060",
+      "ja-c43-062",
+      "ja-c43-064",
+      "ja-c43-065",
+      "ja-c43-071",
+      "ja-c43-072",
+      "ja-c43-075",
+      "ja-c43-079",
+      "ja-c43-082",
+      "ja-c43-084",
+      "ja-c43-085",
+      "ja-c43-086",
+      "ja-c43-088",
+      "ja-c43-093",
+      "ja-c43-095",
+      "ja-c43-097",
+      "ja-c43-100",
+      "ja-c43-101",
+      "ja-c43-102",
+      "ja-c43-103",
+      "ja-c43-107",
+      "ja-c43-109",
+      "ja-c43-111",
+      "ja-c43-112",
+      "ja-c43-114",
+      "ja-c43-116",
+      "ja-c43-120",
+      "ja-c43-121",
+      "ja-c43-122",
+      "ja-c43-123",
+      "ja-c43-125",
+      "ja-c43-126",
+      "ja-c43-127"
+    ],
+    "patterns": [
+      "ja-c43-f01",
+      "ja-c43-f02",
+      "ja-c43-f03",
+      "ja-c43-f04",
+      "ja-c43-f05",
+      "ja-c43-f06",
+      "ja-c43-f07",
+      "ja-c43-f08"
+    ]
+  }
+}

@@ -1,0 +1,2096 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c51",
+  "chapter": 51,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{土|つち}‿から {食卓|しょくたく}‿まで",
+    "ja": "農業と食の安全",
+    "ms": "Dari tanah ke meja makan"
+  },
+  "can": {
+    "en": "Talk about growing food and what it depends on, give advice on eating safely, and understand a notice of a recall.",
+    "ja": "食べ物を作ることと、それが何に左右されるかを話し、安全に食べるための助言をし、商品回収のお知らせを理解することができます。",
+    "ms": "Bercakap tentang menanam makanan dan apa yang mempengaruhinya, memberi nasihat makan dengan selamat, dan memahami notis penarikan balik produk."
+  },
+  "cards": [
+    {
+      "id": "ja-c51-001",
+      "text": "{品種|ひんしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "variety (of a plant or animal)",
+        "ja": "同じ種類の中で、特徴で分けたもの",
+        "ms": "baka, varieti"
+      }
+    },
+    {
+      "id": "ja-c51-002",
+      "text": "{栽培|さいばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "growing, cultivation",
+        "ja": "野菜や花などを、植えて育てること",
+        "ms": "penanaman"
+      },
+      "note": {
+        "en": "Add します: {栽培|さいばい}します.",
+        "ja": "「{栽培|さいばい}します」と使います。",
+        "ms": "Tambah します: {栽培|さいばい}します."
+      }
+    },
+    {
+      "id": "ja-c51-003",
+      "text": "{改良|かいりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "improvement",
+        "ja": "悪い所を直して、よくすること",
+        "ms": "pembaikan"
+      },
+      "note": {
+        "en": "Add します: {改良|かいりょう}します.",
+        "ja": "「{改良|かいりょう}します」と使います。",
+        "ms": "Tambah します: {改良|かいりょう}します."
+      }
+    },
+    {
+      "id": "ja-c51-004",
+      "text": "{農作物|のうさくもつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crops",
+        "ja": "畑や田で作る、米や野菜など",
+        "ms": "tanaman"
+      }
+    },
+    {
+      "id": "ja-c51-005",
+      "text": "{作物|さくもつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crop",
+        "ja": "畑や田で、育てる植物",
+        "ms": "hasil tanaman"
+      }
+    },
+    {
+      "id": "ja-c51-006",
+      "text": "{農産物|のうさんぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farm produce",
+        "ja": "農業で作られた物",
+        "ms": "hasil pertanian"
+      }
+    },
+    {
+      "id": "ja-c51-007",
+      "text": "{稲|いね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice plant",
+        "ja": "米がとれる植物",
+        "ms": "pokok padi"
+      }
+    },
+    {
+      "id": "ja-c51-008",
+      "text": "{田|た}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice field",
+        "ja": "米を作る所",
+        "ms": "sawah"
+      }
+    },
+    {
+      "id": "ja-c51-009",
+      "text": "{田|た}んぼ",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice paddy",
+        "ja": "「田」の、普段の言い方",
+        "ms": "sawah padi"
+      }
+    },
+    {
+      "id": "ja-c51-010",
+      "text": "{収穫|しゅうかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "harvest",
+        "ja": "畑などから、できた物をとること",
+        "ms": "tuaian"
+      },
+      "note": {
+        "en": "Add します: {収穫|しゅうかく}します.",
+        "ja": "「{収穫|しゅうかく}します」と使います。",
+        "ms": "Tambah します: {収穫|しゅうかく}します."
+      }
+    },
+    {
+      "id": "ja-c51-011",
+      "text": "{豊作|ほうさく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "good harvest",
+        "ja": "農作物が、たくさんとれること",
+        "ms": "hasil yang melimpah"
+      }
+    },
+    {
+      "id": "ja-c51-012",
+      "text": "{果実|かじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fruit (of a plant)",
+        "ja": "木などになる実",
+        "ms": "buah"
+      }
+    },
+    {
+      "id": "ja-c51-013",
+      "text": "{苗|なえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seedling",
+        "ja": "種から少し育った、若い植物",
+        "ms": "anak benih"
+      }
+    },
+    {
+      "id": "ja-c51-014",
+      "text": "{芽|め}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bud, sprout",
+        "ja": "種や枝から、最初に出る小さい葉",
+        "ms": "tunas"
+      }
+    },
+    {
+      "id": "ja-c51-015",
+      "text": "{花粉|かふん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pollen",
+        "ja": "花の中にある、細かい粉",
+        "ms": "debunga"
+      }
+    },
+    {
+      "id": "ja-c51-016",
+      "text": "{根|ね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "root",
+        "ja": "土の中にある、植物の部分",
+        "ms": "akar"
+      }
+    },
+    {
+      "id": "ja-c51-017",
+      "text": "{茎|くき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stem",
+        "ja": "根と葉の間の、細長い部分",
+        "ms": "batang"
+      }
+    },
+    {
+      "id": "ja-c51-018",
+      "text": "{実|み}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fruit, nut",
+        "ja": "花の後にできる、種の入った部分",
+        "ms": "buah"
+      }
+    },
+    {
+      "id": "ja-c51-019",
+      "text": "{実|みの}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "bearing fruit, harvest",
+        "ja": "植物に実ができること。努力の結果",
+        "ms": "hasil, buah"
+      }
+    },
+    {
+      "id": "ja-c51-020",
+      "text": "{肥料|ひりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fertiliser",
+        "ja": "植物がよく育つように、土に入れる物",
+        "ms": "baja"
+      }
+    },
+    {
+      "id": "ja-c51-021",
+      "text": "{農薬|のうやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farm chemicals, pesticide",
+        "ja": "虫や病気を防ぐ、農業の薬",
+        "ms": "racun perosak"
+      }
+    },
+    {
+      "id": "ja-c51-022",
+      "text": "{害虫|がいちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "harmful insect, pest",
+        "ja": "植物や人に、害を与える虫",
+        "ms": "serangga perosak"
+      }
+    },
+    {
+      "id": "ja-c51-023",
+      "text": "{駆除|くじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "extermination",
+        "ja": "害虫などを、取り除くこと",
+        "ms": "pembasmian"
+      },
+      "note": {
+        "en": "Add します: {駆除|くじょ}します.",
+        "ja": "「{駆除|くじょ}します」と使います。",
+        "ms": "Tambah します: {駆除|くじょ}します."
+      }
+    },
+    {
+      "id": "ja-c51-024",
+      "text": "{温室|おんしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "greenhouse",
+        "ja": "植物を暖かく育てる、ガラスなどの建物",
+        "ms": "rumah hijau"
+      }
+    },
+    {
+      "id": "ja-c51-025",
+      "text": "{水田|すいでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paddy field",
+        "ja": "水を入れて、米を作る田",
+        "ms": "sawah berair"
+      }
+    },
+    {
+      "id": "ja-c51-026",
+      "text": "{用水|ようすい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water for irrigation",
+        "ja": "農業などに使うために、引いた水",
+        "ms": "air pengairan"
+      }
+    },
+    {
+      "id": "ja-c51-027",
+      "text": "{農地|のうち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farmland",
+        "ja": "農業に使う土地",
+        "ms": "tanah pertanian"
+      }
+    },
+    {
+      "id": "ja-c51-028",
+      "text": "{牧場|ぼくじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(stock) farm, ranch",
+        "ja": "牛や馬などを、育てる広い所",
+        "ms": "ladang ternakan"
+      }
+    },
+    {
+      "id": "ja-c51-029",
+      "text": "{畜産|ちくさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "livestock farming",
+        "ja": "牛や豚などを育てて、肉などを作る仕事",
+        "ms": "penternakan"
+      }
+    },
+    {
+      "id": "ja-c51-030",
+      "text": "{酪農|らくのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dairy farming",
+        "ja": "牛を育てて、牛乳などを作る農業",
+        "ms": "penternakan tenusu"
+      }
+    },
+    {
+      "id": "ja-c51-031",
+      "text": "{家畜|かちく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farm animal",
+        "ja": "人が育てる、牛や豚などの動物",
+        "ms": "haiwan ternakan"
+      }
+    },
+    {
+      "id": "ja-c51-032",
+      "text": "{牛|うし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cow, cattle",
+        "ja": "牛乳や肉になる、大きな動物",
+        "ms": "lembu"
+      }
+    },
+    {
+      "id": "ja-c51-033",
+      "text": "{豚|ぶた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pig",
+        "ja": "肉になる、鼻の丸い動物",
+        "ms": "babi"
+      }
+    },
+    {
+      "id": "ja-c51-034",
+      "text": "{鶏|にわとり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chicken, hen",
+        "ja": "卵や肉のために育てる鳥",
+        "ms": "ayam"
+      }
+    },
+    {
+      "id": "ja-c51-035",
+      "text": "{羊|ひつじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sheep",
+        "ja": "毛が服などになる動物",
+        "ms": "biri-biri"
+      }
+    },
+    {
+      "id": "ja-c51-036",
+      "text": "{馬|うま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "horse",
+        "ja": "人を乗せて走る、大きな動物",
+        "ms": "kuda"
+      }
+    },
+    {
+      "id": "ja-c51-037",
+      "text": "{飼料|しりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "animal feed",
+        "ja": "家畜に食べさせる物",
+        "ms": "makanan ternakan"
+      }
+    },
+    {
+      "id": "ja-c51-038",
+      "text": "{飼|か}い{主|ぬし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "owner (of an animal)",
+        "ja": "動物を飼っている人",
+        "ms": "tuan (haiwan)"
+      }
+    },
+    {
+      "id": "ja-c51-039",
+      "text": "{乳製品|にゅうせいひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dairy products",
+        "ja": "牛乳から作った食べ物",
+        "ms": "produk tenusu"
+      }
+    },
+    {
+      "id": "ja-c51-040",
+      "text": "{養殖|ようしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fish or shellfish farming",
+        "ja": "魚や貝を、人が育てること",
+        "ms": "akuakultur"
+      },
+      "note": {
+        "en": "Add します: {養殖|ようしょく}します.",
+        "ja": "「{養殖|ようしょく}します」と使います。",
+        "ms": "Tambah します: {養殖|ようしょく}します."
+      }
+    },
+    {
+      "id": "ja-c51-041",
+      "text": "{漁|りょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fishing",
+        "ja": "海や川で、魚をとること",
+        "ms": "menangkap ikan"
+      }
+    },
+    {
+      "id": "ja-c51-042",
+      "text": "{漁港|ぎょこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fishing port",
+        "ja": "魚をとる船のための港",
+        "ms": "pelabuhan perikanan"
+      }
+    },
+    {
+      "id": "ja-c51-043",
+      "text": "{漁船|ぎょせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fishing boat",
+        "ja": "魚をとる船",
+        "ms": "bot nelayan"
+      }
+    },
+    {
+      "id": "ja-c51-044",
+      "text": "{乱獲|らんかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "overfishing, overhunting",
+        "ja": "魚などを、とりすぎること",
+        "ms": "tangkapan berlebihan"
+      },
+      "note": {
+        "en": "Add します: {乱獲|らんかく}します.",
+        "ja": "「{乱獲|らんかく}します」と使います。",
+        "ms": "Tambah します: {乱獲|らんかく}します."
+      }
+    },
+    {
+      "id": "ja-c51-045",
+      "text": "{網|あみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "net",
+        "ja": "糸などを編んで、魚などをとる物",
+        "ms": "jaring"
+      }
+    },
+    {
+      "id": "ja-c51-046",
+      "text": "{釣|つ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "fishing (with a rod)",
+        "ja": "糸と針で、魚をとること",
+        "ms": "memancing"
+      }
+    },
+    {
+      "id": "ja-c51-047",
+      "text": "{特産品|とくさんひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "local speciality",
+        "ja": "その土地だけで、特にとれる物",
+        "ms": "produk khas tempatan"
+      }
+    },
+    {
+      "id": "ja-c51-048",
+      "text": "{名産|めいさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "famous local product",
+        "ja": "その土地の、有名な産物",
+        "ms": "hasil terkenal"
+      }
+    },
+    {
+      "id": "ja-c51-049",
+      "text": "{食糧|しょくりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food supplies, provisions",
+        "ja": "米など、生きるために必要な食べ物",
+        "ms": "bekalan makanan"
+      }
+    },
+    {
+      "id": "ja-c51-050",
+      "text": "{飢|う}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "hunger",
+        "ja": "食べ物がなくて、苦しむこと",
+        "ms": "kelaparan"
+      }
+    },
+    {
+      "id": "ja-c51-051",
+      "text": "{飢餓|きが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "starvation, famine",
+        "ja": "長く、食べ物がない状態",
+        "ms": "kebuluran"
+      }
+    },
+    {
+      "id": "ja-c51-052",
+      "text": "{食品|しょくひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food product",
+        "ja": "食べ物として、売っている品物",
+        "ms": "produk makanan"
+      }
+    },
+    {
+      "id": "ja-c51-053",
+      "text": "{加工|かこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "processing",
+        "ja": "材料に手を加えて、別の物にすること",
+        "ms": "pemprosesan"
+      },
+      "note": {
+        "en": "Add します: {加工|かこう}します.",
+        "ja": "「{加工|かこう}します」と使います。",
+        "ms": "Tambah します: {加工|かこう}します."
+      }
+    },
+    {
+      "id": "ja-c51-054",
+      "text": "{添加物|てんかぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "additive",
+        "ja": "色や味のために、食品に加える物",
+        "ms": "bahan tambahan"
+      }
+    },
+    {
+      "id": "ja-c51-055",
+      "text": "{残留|ざんりゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "residue, remaining",
+        "ja": "薬などが、後に残ること",
+        "ms": "sisa yang tertinggal"
+      },
+      "note": {
+        "en": "Add します: {残留|ざんりゅう}します.",
+        "ja": "「{残留|ざんりゅう}します」と使います。",
+        "ms": "Tambah します: {残留|ざんりゅう}します."
+      }
+    },
+    {
+      "id": "ja-c51-056",
+      "text": "{検出|けんしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "detection",
+        "ja": "調べて、入っていることを見つけること",
+        "ms": "pengesanan"
+      },
+      "note": {
+        "en": "Add します: {検出|けんしゅつ}します.",
+        "ja": "「{検出|けんしゅつ}します」と使います。",
+        "ms": "Tambah します: {検出|けんしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c51-057",
+      "text": "{食中毒|しょくちゅうどく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food poisoning",
+        "ja": "食べ物が原因で、おなかなどを悪くすること",
+        "ms": "keracunan makanan"
+      }
+    },
+    {
+      "id": "ja-c51-058",
+      "text": "{衛生|えいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hygiene",
+        "ja": "病気を防ぐために、きれいにすること",
+        "ms": "kebersihan"
+      }
+    },
+    {
+      "id": "ja-c51-059",
+      "text": "{消毒|しょうどく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disinfection",
+        "ja": "薬や熱で、悪い菌を殺すこと",
+        "ms": "pembasmian kuman"
+      },
+      "note": {
+        "en": "Add します: {消毒|しょうどく}します.",
+        "ja": "「{消毒|しょうどく}します」と使います。",
+        "ms": "Tambah します: {消毒|しょうどく}します."
+      }
+    },
+    {
+      "id": "ja-c51-060",
+      "text": "{殺菌|さっきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sterilising",
+        "ja": "菌を殺すこと",
+        "ms": "pensterilan"
+      },
+      "note": {
+        "en": "Add します: {殺菌|さっきん}します.",
+        "ja": "「{殺菌|さっきん}します」と使います。",
+        "ms": "Tambah します: {殺菌|さっきん}します."
+      }
+    },
+    {
+      "id": "ja-c51-061",
+      "text": "{原産|げんさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(place of) origin",
+        "ja": "動物や植物が、初めにとれた土地",
+        "ms": "asal (tumbuhan, haiwan)"
+      }
+    },
+    {
+      "id": "ja-c51-062",
+      "text": "{冷蔵|れいぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "keeping cold",
+        "ja": "食べ物を、低い温度で置くこと",
+        "ms": "penyejukan"
+      },
+      "note": {
+        "en": "Add します: {冷蔵|れいぞう}します.",
+        "ja": "「{冷蔵|れいぞう}します」と使います。",
+        "ms": "Tambah します: {冷蔵|れいぞう}します."
+      }
+    },
+    {
+      "id": "ja-c51-063",
+      "text": "{冷凍庫|れいとうこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "freezer",
+        "ja": "食べ物を、凍らせて置く箱",
+        "ms": "peti sejuk beku"
+      }
+    },
+    {
+      "id": "ja-c51-064",
+      "text": "{鮮度|せんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "freshness",
+        "ja": "魚や野菜の、新しさの程度",
+        "ms": "kesegaran"
+      }
+    },
+    {
+      "id": "ja-c51-065",
+      "text": "{保管|ほかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "keeping, storage",
+        "ja": "物を、大切に置いておくこと",
+        "ms": "penyimpanan"
+      },
+      "note": {
+        "en": "Add します: {保管|ほかん}します.",
+        "ja": "「{保管|ほかん}します」と使います。",
+        "ms": "Tambah します: {保管|ほかん}します."
+      }
+    },
+    {
+      "id": "ja-c51-066",
+      "text": "{農協|のうきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farmers' cooperative",
+        "ja": "農家が集まって作った組織",
+        "ms": "koperasi peladang"
+      }
+    },
+    {
+      "id": "ja-c51-067",
+      "text": "{若手|わかて}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the younger members",
+        "ja": "仲間の中で、若くて元気な人",
+        "ms": "golongan muda"
+      }
+    },
+    {
+      "id": "ja-c51-068",
+      "text": "{確保|かくほ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "securing",
+        "ja": "必要な物を、必ず手に入れておくこと",
+        "ms": "memastikan (bekalan)"
+      },
+      "note": {
+        "en": "Add します: {確保|かくほ}します.",
+        "ja": "「{確保|かくほ}します」と使います。",
+        "ms": "Tambah します: {確保|かくほ}します."
+      }
+    },
+    {
+      "id": "ja-c51-069",
+      "text": "トラクター",
+      "pos": "noun",
+      "meaning": {
+        "en": "tractor",
+        "ja": "畑を耕すときなどに使う車",
+        "ms": "traktor"
+      }
+    },
+    {
+      "id": "ja-c51-070",
+      "text": "{霜|しも}",
+      "pos": "noun",
+      "meaning": {
+        "en": "frost",
+        "ja": "寒い朝、地面などに付く、細かい氷",
+        "ms": "fros, embun beku"
+      }
+    },
+    {
+      "id": "ja-c51-071",
+      "text": "{風評|ふうひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rumour, (bad) reputation",
+        "ja": "世の中に広がる、本当とはかぎらないうわさ",
+        "ms": "khabar angin"
+      }
+    },
+    {
+      "id": "ja-c51-072",
+      "text": "{貯蔵|ちょぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "storing",
+        "ja": "後で使うために、たくさんしまっておくこと",
+        "ms": "penyimpanan simpanan"
+      },
+      "note": {
+        "en": "Add します: {貯蔵|ちょぞう}します.",
+        "ja": "「{貯蔵|ちょぞう}します」と使います。",
+        "ms": "Tambah します: {貯蔵|ちょぞう}します."
+      }
+    },
+    {
+      "id": "ja-c51-073",
+      "text": "{蔵|くら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "storehouse",
+        "ja": "大事な物や米を、しまっておく建物",
+        "ms": "gudang lama"
+      }
+    },
+    {
+      "id": "ja-c51-074",
+      "text": "{酒蔵|さかぐら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sake brewery",
+        "ja": "日本酒を作ったり、しまったりする建物",
+        "ms": "kilang sake"
+      }
+    },
+    {
+      "id": "ja-c51-075",
+      "text": "{井戸|いど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "well",
+        "ja": "地面を深く掘って、水をくむ所",
+        "ms": "perigi"
+      }
+    },
+    {
+      "id": "ja-c51-076",
+      "text": "{土壌|どじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soil",
+        "ja": "植物が育つ土",
+        "ms": "tanih"
+      }
+    },
+    {
+      "id": "ja-c51-077",
+      "text": "{砂利|じゃり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gravel",
+        "ja": "小さい石の集まり",
+        "ms": "batu kerikil"
+      }
+    },
+    {
+      "id": "ja-c51-078",
+      "text": "{小石|こいし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pebble",
+        "ja": "小さい石",
+        "ms": "anak batu"
+      }
+    },
+    {
+      "id": "ja-c51-079",
+      "text": "{岩|いわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rock",
+        "ja": "とても大きな石",
+        "ms": "batu besar"
+      }
+    },
+    {
+      "id": "ja-c51-080",
+      "text": "{天候|てんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weather (over some days)",
+        "ja": "何日かの間の、天気の様子",
+        "ms": "keadaan cuaca"
+      }
+    },
+    {
+      "id": "ja-c51-081",
+      "text": "{朝市|あさいち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "morning market",
+        "ja": "朝、野菜や魚を売る市場",
+        "ms": "pasar pagi"
+      }
+    },
+    {
+      "id": "ja-c51-082",
+      "text": "{缶詰|かんづめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tinned food",
+        "ja": "缶に入れて、長くもつ食べ物",
+        "ms": "makanan dalam tin"
+      }
+    },
+    {
+      "id": "ja-c51-083",
+      "text": "{育児|いくじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "child-rearing, childcare",
+        "ja": "小さい子どもを、育てること",
+        "ms": "penjagaan anak"
+      },
+      "note": {
+        "en": "Add します: {育児|いくじ}します.",
+        "ja": "「{育児|いくじ}します」と使います。",
+        "ms": "Tambah します: {育児|いくじ}します."
+      }
+    },
+    {
+      "id": "ja-c51-084",
+      "text": "{講演|こうえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lecture, talk",
+        "ja": "多くの人の前で、話をすること",
+        "ms": "syarahan, ceramah"
+      },
+      "note": {
+        "en": "Add します: {講演|こうえん}します.",
+        "ja": "「{講演|こうえん}します」と使います。",
+        "ms": "Tambah します: {講演|こうえん}します."
+      }
+    },
+    {
+      "id": "ja-c51-085",
+      "text": "{採|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pick, gather",
+        "ja": "野菜やきのこなどを、手で集めること",
+        "ms": "memetik, mengutip"
+      }
+    },
+    {
+      "id": "ja-c51-086",
+      "text": "{出回|でまわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "come on the market",
+        "ja": "商品が、店にたくさん並ぶこと",
+        "ms": "mula dijual di pasaran"
+      }
+    },
+    {
+      "id": "ja-c51-087",
+      "text": "{耕|たがや}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "plough, till",
+        "ja": "土を掘って、やわらかくすること",
+        "ms": "membajak"
+      }
+    },
+    {
+      "id": "ja-c51-088",
+      "text": "{育成|いくせい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "bring on, train",
+        "ja": "人や物が、よく育つようにすること",
+        "ms": "membentuk, melatih"
+      },
+      "forms": [
+        "{育成|いくせい}"
+      ]
+    },
+    {
+      "id": "ja-c51-089",
+      "text": "{実|みの}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "bear fruit",
+        "ja": "植物に、実ができること",
+        "ms": "berbuah"
+      }
+    },
+    {
+      "id": "ja-c51-090",
+      "text": "まきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "sow",
+        "ja": "種を、土の上に散らすこと",
+        "ms": "menyemai"
+      }
+    },
+    {
+      "id": "ja-c51-091",
+      "text": "{摘|つ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pick (tea, flowers)",
+        "ja": "葉や花を、指でとること",
+        "ms": "memetik"
+      }
+    },
+    {
+      "id": "ja-c51-092",
+      "text": "{掘|ほ}り{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "dig up",
+        "ja": "土の中から、掘って出すこと",
+        "ms": "menggali keluar"
+      }
+    },
+    {
+      "id": "ja-c51-093",
+      "text": "{掘|ほ}り{起|お}こします",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn over (soil)",
+        "ja": "土を掘って、上と下を変えること",
+        "ms": "menggembur"
+      }
+    },
+    {
+      "id": "ja-c51-094",
+      "text": "{取|と}り{除|のぞ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "remove",
+        "ja": "要らない物を、とってなくすこと",
+        "ms": "membuang"
+      }
+    },
+    {
+      "id": "ja-c51-095",
+      "text": "{搾|しぼ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "squeeze, milk",
+        "ja": "強く押して、水や汁を出すこと",
+        "ms": "memerah"
+      }
+    },
+    {
+      "id": "ja-c51-096",
+      "text": "{釣|つ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be caught (fish)",
+        "ja": "魚が、針にかかること",
+        "ms": "dapat dipancing"
+      }
+    },
+    {
+      "id": "ja-c51-097",
+      "text": "{獲|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "catch (fish, game)",
+        "ja": "魚や動物を、つかまえること",
+        "ms": "menangkap"
+      }
+    },
+    {
+      "id": "ja-c51-098",
+      "text": "{詰|つ}め{合|あ}わせます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pack an assortment",
+        "ja": "いろいろな物を、一つの箱に入れること",
+        "ms": "mengisi pelbagai jenis"
+      }
+    },
+    {
+      "id": "ja-c51-099",
+      "text": "{傷|いた}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go bad, be damaged",
+        "ja": "食べ物が悪くなること。物が壊れること",
+        "ms": "rosak"
+      }
+    },
+    {
+      "id": "ja-c51-100",
+      "text": "{枯|か}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "let wither, kill (a plant)",
+        "ja": "植物を、死なせてしまうこと",
+        "ms": "menyebabkan layu"
+      }
+    },
+    {
+      "id": "ja-c51-101",
+      "text": "{飢|う}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "starve",
+        "ja": "食べ物がなくて、苦しむこと",
+        "ms": "kebuluran"
+      }
+    },
+    {
+      "id": "ja-c51-102",
+      "text": "{自給|じきゅう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be self-sufficient in",
+        "ja": "必要な物を、自分で作って使うこと",
+        "ms": "menampung sendiri"
+      },
+      "forms": [
+        "{自給|じきゅう}"
+      ]
+    },
+    {
+      "id": "ja-c51-103",
+      "text": "{見合|みあ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "match, be worth",
+        "ja": "二つの物が、ちょうど合うこと",
+        "ms": "sepadan dengan"
+      }
+    },
+    {
+      "id": "ja-c51-104",
+      "text": "{恵|めぐ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bless, give in charity",
+        "ja": "助けになる物を、与えること",
+        "ms": "mengurniakan"
+      }
+    },
+    {
+      "id": "ja-c51-105",
+      "text": "もたらします",
+      "pos": "verb",
+      "meaning": {
+        "en": "bring about",
+        "ja": "ある結果や物を、持って来ること",
+        "ms": "membawa (hasil, kesan)"
+      }
+    },
+    {
+      "id": "ja-c51-106",
+      "text": "{被|こうむ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "suffer (damage)",
+        "ja": "害などを、受けること",
+        "ms": "mengalami (kerugian)"
+      }
+    },
+    {
+      "id": "ja-c51-107",
+      "text": "{免|まぬが}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "escape, avoid",
+        "ja": "悪いことを、受けないで済むこと",
+        "ms": "terlepas daripada"
+      }
+    },
+    {
+      "id": "ja-c51-108",
+      "text": "{左右|さゆう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "sway, decide",
+        "ja": "物事を、大きく動かすこと",
+        "ms": "menentukan, mempengaruhi"
+      },
+      "forms": [
+        "{左右|さゆう}"
+      ]
+    },
+    {
+      "id": "ja-c51-109",
+      "text": "{甘酸|あまず}っぱい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sweet and sour",
+        "ja": "甘くて、少し酸っぱいようす",
+        "ms": "masam-masam manis"
+      }
+    },
+    {
+      "id": "ja-c51-110",
+      "text": "{渋|しぶ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "bitter, astringent",
+        "ja": "舌がざらざらするような味のようす",
+        "ms": "kelat"
+      }
+    },
+    {
+      "id": "ja-c51-111",
+      "text": "{分厚|ぶあつ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "thick",
+        "ja": "とても厚いようす",
+        "ms": "tebal"
+      }
+    },
+    {
+      "id": "ja-c51-112",
+      "text": "{豊富|ほうふ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "plentiful, rich",
+        "ja": "種類や量が、たくさんあるようす",
+        "ms": "banyak, melimpah"
+      }
+    },
+    {
+      "id": "ja-c51-113",
+      "text": "{不衛生|ふえいせい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unhygienic",
+        "ja": "汚くて、病気になりそうなようす",
+        "ms": "tidak bersih"
+      }
+    },
+    {
+      "id": "ja-c51-114",
+      "text": "{零細|れいさい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "tiny (business)",
+        "ja": "商売などの、大きさがとても小さいようす",
+        "ms": "sangat kecil (perniagaan)"
+      }
+    },
+    {
+      "id": "ja-c51-115",
+      "text": "{天然|てんねん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "natural",
+        "ja": "人の手が、加わっていないようす",
+        "ms": "semula jadi"
+      }
+    },
+    {
+      "id": "ja-c51-116",
+      "text": "{人工|じんこう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "artificial, man-made",
+        "ja": "人の手で、作ったようす",
+        "ms": "buatan manusia"
+      }
+    },
+    {
+      "id": "ja-c51-117",
+      "text": "{希少|きしょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "rare",
+        "ja": "数が少なくて、珍しいようす",
+        "ms": "jarang ditemui"
+      }
+    },
+    {
+      "id": "ja-c51-118",
+      "text": "せっせと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "diligently",
+        "ja": "休まないで、一生懸命に",
+        "ms": "dengan tekun"
+      }
+    },
+    {
+      "id": "ja-c51-119",
+      "text": "すくすく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(grow) quickly and well",
+        "ja": "元気に、どんどん育つようす",
+        "ms": "(membesar) dengan sihat"
+      }
+    },
+    {
+      "id": "ja-c51-120",
+      "text": "{丸|まる}ごと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "whole, in its entirety",
+        "ja": "切ったり分けたりしないで、全部",
+        "ms": "seluruhnya"
+      }
+    },
+    {
+      "id": "ja-c51-121",
+      "text": "{年中|ねんじゅう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all year round",
+        "ja": "1年の間、いつも",
+        "ms": "sepanjang tahun"
+      }
+    },
+    {
+      "id": "ja-c51-122",
+      "text": "{年間|ねんかん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in a year, annual",
+        "ja": "1年の間に",
+        "ms": "setahun"
+      }
+    },
+    {
+      "id": "ja-c51-123",
+      "text": "{例年|れいねん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(in) an average year",
+        "ja": "いつもの年",
+        "ms": "tahun-tahun biasa"
+      }
+    },
+    {
+      "id": "ja-c51-124",
+      "text": "{度々|たびたび}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "time and again",
+        "ja": "何度も",
+        "ms": "berkali-kali"
+      }
+    },
+    {
+      "id": "ja-c51-125",
+      "text": "{次第|しだい}で",
+      "pos": "particle",
+      "meaning": {
+        "en": "depending on",
+        "ja": "「〜によって決まる」という意味",
+        "ms": "bergantung pada"
+      },
+      "note": {
+        "en": "{天候|てんこう}{次第|しだい}で, {考|かんが}え{方|かた}{次第|しだい}です.",
+        "ja": "「天候次第で」「考え方次第です」のように使います。",
+        "ms": "{天候|てんこう}{次第|しだい}で, {考|かんが}え{方|かた}{次第|しだい}です."
+      },
+      "forms": [
+        "{次第|しだい}です",
+        "{次第|しだい}だ",
+        "{次第|しだい}では"
+      ]
+    },
+    {
+      "id": "ja-c51-126",
+      "text": "に {越|こ}した こと‿は ありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "nothing could be better than",
+        "ja": "「そのほうがいいのは、もちろんだ」",
+        "ms": "sebaik-baiknya ialah"
+      },
+      "note": {
+        "en": "{安|やす}いに {越|こ}した ことは ない: it's best, though not a must.",
+        "ja": "「早いに越したことはない」のように使います。",
+        "ms": "{安|やす}いに {越|こ}した ことは ない: itulah yang terbaik."
+      },
+      "forms": [
+        "に {越|こ}した こと‿は ない"
+      ]
+    },
+    {
+      "id": "ja-c51-127",
+      "text": "のことだから",
+      "pos": "particle",
+      "meaning": {
+        "en": "knowing (someone)",
+        "ja": "「その人の性格から考えて」という意味",
+        "ms": "memandangkan (dia memang begitu)"
+      },
+      "note": {
+        "en": "{父|ちち}の ことだから、{必|かなら}ず {来|く}る.",
+        "ja": "「父のことだから、必ず来る」のように使います。",
+        "ms": "{父|ちち}の ことだから、{必|かなら}ず {来|く}る."
+      },
+      "forms": [
+        "のことですから"
+      ]
+    },
+    {
+      "id": "ja-c51-128",
+      "text": "といい",
+      "pos": "particle",
+      "meaning": {
+        "en": "what with …, both … and",
+        "ja": "例を二つ挙げて、「どれも」と評価するとき",
+        "ms": "baik … mahupun …"
+      },
+      "note": {
+        "en": "{味|あじ}といい {香|かお}りといい、{申|もう}し{分|ぶん}ない.",
+        "ja": "「味といい値段といい」のように、2回使います。",
+        "ms": "{味|あじ}といい {値段|ねだん}といい: digunakan dua kali."
+      }
+    },
+    {
+      "id": "ja-c51-129",
+      "text": "なくしては",
+      "pos": "particle",
+      "meaning": {
+        "en": "without … (nothing)",
+        "ja": "「もしそれがなければ、できない」という意味",
+        "ms": "tanpa …"
+      },
+      "note": {
+        "en": "{水|みず}なくしては、{生|い}きられない.",
+        "ja": "「水なくしては」のように使います。",
+        "ms": "{水|みず}なくしては、{生|い}きられない."
+      },
+      "forms": [
+        "なくして"
+      ],
+      "register": "formal"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c51-f01",
+      "pattern": "___に {加|くわ}え、",
+      "sentences": [
+        {
+          "text": "{霜|しも}‿に {加|くわ}え、{害虫|がいちゅう}‿の {被害|ひがい}‿も {出|で}ました。",
+          "meaning": {
+            "en": "On top of the frost there was damage from pests.",
+            "ja": "農家の人が、大変だった年を話します",
+            "ms": "Selain fros, terdapat juga kerosakan akibat serangga perosak."
+          }
+        },
+        {
+          "text": "{野菜|やさい}‿に {加|くわ}え、{卵|たまご}‿や {肉|にく}‿も {朝市|あさいち}‿で {売|う}って います。",
+          "meaning": {
+            "en": "Besides vegetables they sell eggs and meat at the morning market.",
+            "ja": "観光客に、朝市を紹介します",
+            "ms": "Selain sayur, telur dan daging juga dijual di pasar pagi."
+          }
+        },
+        {
+          "text": "{大雨|おおあめ}‿に {加|くわ}え、{風|かぜ}‿も {強|つよ}く なって きました。",
+          "meaning": {
+            "en": "In addition to the heavy rain, the wind has got up.",
+            "ja": "漁船が、港に戻って来ます",
+            "ms": "Selain hujan lebat, angin juga semakin kuat."
+          }
+        },
+        {
+          "text": "{味|あじ}‿に {加|くわ}え、{安全|あんぜん}‿も {大切|たいせつ}‿です。",
+          "meaning": {
+            "en": "In addition to taste, safety matters.",
+            "ja": "食品の会社の会議です",
+            "ms": "Selain rasa, keselamatan juga penting."
+          }
+        },
+        {
+          "text": "{肥料|ひりょう}‿の {値上|ねあ}げ‿に {加|くわ}え、{働|はたら}く {人|ひと}‿も {足|た}りません。",
+          "meaning": {
+            "en": "On top of the rise in the price of fertiliser, there aren't enough hands.",
+            "ja": "農協で、みんなが話しています",
+            "ms": "Selain harga baja naik, tenaga kerja juga tidak cukup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f02",
+      "pattern": "___{次第|しだい}で / ___{次第|しだい}です。",
+      "sentences": [
+        {
+          "text": "{天候|てんこう}‿{次第|しだい}で、{収穫|しゅうかく}‿の {時期|じき}‿が {変|か}わります。",
+          "meaning": {
+            "en": "The time of the harvest changes depending on the weather.",
+            "ja": "農家の人に、いつ忙しいか聞きました",
+            "ms": "Masa menuai berubah bergantung pada cuaca."
+          }
+        },
+        {
+          "text": "おいしく なる‿か どうかは、{土|つち}‿{次第|しだい}です。",
+          "meaning": {
+            "en": "Whether it will taste good depends on the soil.",
+            "ja": "祖父が、孫に話します",
+            "ms": "Sedap atau tidak bergantung pada tanahnya."
+          }
+        },
+        {
+          "text": "{保管|ほかん}‿の {方法|ほうほう}‿{次第|しだい}で、{鮮度|せんど}‿が {長|なが}く {続|つづ}きます。",
+          "meaning": {
+            "en": "Depending on how you store it, it stays fresh for a long time.",
+            "ja": "魚屋が、客に教えます",
+            "ms": "Bergantung pada cara penyimpanan, kesegarannya bertahan lama."
+          }
+        },
+        {
+          "text": "{値段|ねだん}‿{次第|しだい}では、{全部|ぜんぶ} {買|か}います。",
+          "meaning": {
+            "en": "Depending on the price, I'll buy the lot.",
+            "ja": "朝市で、農家の人と話します",
+            "ms": "Bergantung pada harga, saya akan beli semuanya."
+          }
+        },
+        {
+          "text": "{続|つづ}ける‿か やめる‿かは、あなた‿{次第|しだい}です。",
+          "meaning": {
+            "en": "Whether to go on or give up is up to you.",
+            "ja": "農業をやめたい若い人に言います",
+            "ms": "Sama ada meneruskan atau berhenti, terpulang kepada awak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f03",
+      "pattern": "___に {左右|さゆう}されます。",
+      "sentences": [
+        {
+          "text": "{農業|のうぎょう}‿は、{天候|てんこう}‿に {左右|さゆう}されます。",
+          "meaning": {
+            "en": "Farming is at the mercy of the weather.",
+            "ja": "学校で、農家の人が話します",
+            "ms": "Pertanian dipengaruhi oleh cuaca."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿の {値段|ねだん}‿は、その {日|ひ}‿の {漁|りょう}‿に {左右|さゆう}されます。",
+          "meaning": {
+            "en": "The price of fish depends on the day's catch.",
+            "ja": "漁港の市場で聞きました",
+            "ms": "Harga ikan dipengaruhi oleh tangkapan hari itu."
+          }
+        },
+        {
+          "text": "{売|う}れ{方|かた}‿は、{風評|ふうひょう}‿に {左右|さゆう}される こと‿が あります。",
+          "meaning": {
+            "en": "Sales can be swayed by rumour.",
+            "ja": "野菜が売れなくなった理由を話します",
+            "ms": "Jualan kadangkala dipengaruhi oleh khabar angin."
+          }
+        },
+        {
+          "text": "{人|ひと}‿の {気持|きも}ち‿に {左右|さゆう}されないで、{自分|じぶん}‿で {決|き}めて ください。",
+          "meaning": {
+            "en": "Decide for yourself, without being swayed by how others feel.",
+            "ja": "農業を始めるか迷う友人に言います",
+            "ms": "Buatlah keputusan sendiri tanpa dipengaruhi perasaan orang lain."
+          }
+        },
+        {
+          "text": "{米|こめ}‿の {味|あじ}‿は、{水|みず}‿に {大|おお}きく {左右|さゆう}されます。",
+          "meaning": {
+            "en": "The taste of rice depends greatly on the water.",
+            "ja": "酒蔵の人が説明します",
+            "ms": "Rasa beras banyak dipengaruhi oleh air."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f04",
+      "pattern": "___ない ものでしょうか。",
+      "sentences": [
+        {
+          "text": "{農薬|のうやく}‿を {使|つか}わないで、{害虫|がいちゅう}‿を {防|ふせ}げない ものでしょうか。",
+          "meaning": {
+            "en": "Is there no way to keep off pests without using chemicals?",
+            "ja": "農協の人に相談します",
+            "ms": "Tiadakah cara untuk mencegah serangga tanpa racun perosak?"
+          }
+        },
+        {
+          "text": "もう {少|すこ}し {安|やす}く ならない ものでしょうか。",
+          "meaning": {
+            "en": "Couldn't it be made a little cheaper?",
+            "ja": "トラクターを買いに来ました",
+            "ms": "Tidak bolehkah murah sedikit?"
+          }
+        },
+        {
+          "text": "この {苗|なえ}‿を、{何|なん}‿とか {助|たす}けられない ものでしょうか。",
+          "meaning": {
+            "en": "Isn't there some way to save these seedlings?",
+            "ja": "霜が降りた朝です",
+            "ms": "Tiadakah cara untuk menyelamatkan anak benih ini?"
+          }
+        },
+        {
+          "text": "{早|はや}く {雨|あめ}‿が やまない ものか。",
+          "meaning": {
+            "en": "If only the rain would stop!",
+            "ja": "畑を見ながら、一人で言います",
+            "ms": "Alangkah baiknya kalau hujan cepat berhenti!"
+          }
+        },
+        {
+          "text": "{若|わか}い {人|ひと}‿が {村|むら}‿に {戻|もど}って {来|こ}ない ものでしょうか。",
+          "meaning": {
+            "en": "Won't young people come back to the village somehow?",
+            "ja": "村の集まりで話します",
+            "ms": "Tidakkah anak muda akan pulang ke kampung?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f05",
+      "pattern": "___に {越|こ}した ことは ありません。",
+      "sentences": [
+        {
+          "text": "{野菜|やさい}‿は、{新|あたら}しい‿に {越|こ}した こと‿は ありません。",
+          "meaning": {
+            "en": "With vegetables, the fresher the better, of course.",
+            "ja": "料理の先生が話します",
+            "ms": "Sayur, sudah tentu lebih segar lebih baik."
+          }
+        },
+        {
+          "text": "{手|て}‿を {洗|あら}う‿に {越|こ}した こと‿は ありません。",
+          "meaning": {
+            "en": "There's nothing like washing your hands.",
+            "ja": "食中毒を防ぐ方法を聞きました",
+            "ms": "Sebaik-baiknya basuhlah tangan."
+          }
+        },
+        {
+          "text": "{農薬|のうやく}‿は、{少|すく}ない‿に {越|こ}した こと‿は ありません。",
+          "meaning": {
+            "en": "The fewer chemicals, the better.",
+            "ja": "農家と客が、話し合います",
+            "ms": "Racun perosak, lebih sedikit lebih baik."
+          }
+        },
+        {
+          "text": "{準備|じゅんび}‿は、{早|はや}い‿に {越|こ}した こと‿は ありません。",
+          "meaning": {
+            "en": "The earlier you prepare, the better.",
+            "ja": "台風が来る前です",
+            "ms": "Persediaan, lebih awal lebih baik."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿で {作|つく}れる‿なら、それに {越|こ}した こと‿は ありません。",
+          "meaning": {
+            "en": "If you can grow it yourself, nothing could be better.",
+            "ja": "庭で野菜を育てる友人に言います",
+            "ms": "Kalau boleh menanam sendiri, itulah yang terbaik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f06",
+      "pattern": "___の ことだから、",
+      "sentences": [
+        {
+          "text": "{祖父|そふ}‿の ことだから、もう {畑|はたけ}‿に いる‿でしょう。",
+          "meaning": {
+            "en": "Knowing Grandfather, he'll be in the field already.",
+            "ja": "朝早く、祖父がいません",
+            "ms": "Datuk memang begitu, tentu dia sudah di ladang."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿の ことだから、{約束|やくそく}‿は {忘|わす}れない‿と {思|おも}います。",
+          "meaning": {
+            "en": "Being Tanaka-san, they won't forget a promise.",
+            "ja": "朝市の準備をしています",
+            "ms": "Tanaka-san memang boleh diharap, tentu tidak lupa janji."
+          }
+        },
+        {
+          "text": "{弟|おとうと}‿の ことだから、{丸|まる}ごと {食|た}べて しまう‿でしょう。",
+          "meaning": {
+            "en": "Knowing my brother, he'll eat it whole.",
+            "ja": "大きなすいかをもらいました",
+            "ms": "Adik saya memang begitu, tentu dimakannya seluruhnya."
+          }
+        },
+        {
+          "text": "{農協|のうきょう}‿の ことだから、{何|なに}か {方法|ほうほう}‿を {考|かんが}えて くれる‿でしょう。",
+          "meaning": {
+            "en": "The cooperative being what it is, they'll think of something.",
+            "ja": "困った農家の人が話します",
+            "ms": "Koperasi itu memang begitu, tentu ada cara yang difikirkan."
+          }
+        },
+        {
+          "text": "{母|はは}‿の ことです‿から、{食料|しょくりょう}‿は たくさん {買|か}って あります。",
+          "meaning": {
+            "en": "My mother being my mother, there's plenty of food in.",
+            "ja": "台風のニュースを見ています",
+            "ms": "Ibu saya memang begitu, makanan tentu sudah cukup dibeli."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f07",
+      "pattern": "___といい ___といい、",
+      "sentences": [
+        {
+          "text": "{色|いろ}‿といい {味|あじ}‿といい、{今年|ことし}‿の りんご‿は {最高|さいこう}‿です。",
+          "meaning": {
+            "en": "In colour and in flavour this year's apples are the best.",
+            "ja": "農家の人が、うれしそうに話します",
+            "ms": "Baik warna mahupun rasa, epal tahun ini memang terbaik."
+          }
+        },
+        {
+          "text": "{鮮度|せんど}‿といい {値段|ねだん}‿といい、この {店|みせ}‿が いちばん‿です。",
+          "meaning": {
+            "en": "For freshness and for price this shop is the best.",
+            "ja": "魚を買いに行く友人に教えます",
+            "ms": "Baik kesegaran mahupun harga, kedai ini paling bagus."
+          }
+        },
+        {
+          "text": "{景色|けしき}‿といい {空気|くうき}‿といい、ここ‿は {申|もう}し{分|ぶん} ありません。",
+          "meaning": {
+            "en": "What with the view and the air, this place leaves nothing to be desired.",
+            "ja": "牧場に来た客が話します",
+            "ms": "Baik pemandangan mahupun udaranya, tempat ini sempurna."
+          }
+        },
+        {
+          "text": "{土|つち}‿といい {水|みず}‿といい、{稲|いね}‿に {合|あ}って います。",
+          "meaning": {
+            "en": "Both the soil and the water are right for growing rice.",
+            "ja": "新しい農地を見ています",
+            "ms": "Baik tanah mahupun air, sesuai untuk menanam padi."
+          }
+        },
+        {
+          "text": "{包装|ほうそう}‿といい {名前|なまえ}‿といい、{高|たか}そう‿な {食品|しょくひん}‿です。",
+          "meaning": {
+            "en": "From the wrapping to the name, it looks an expensive product.",
+            "ja": "店で、贈り物を選びます",
+            "ms": "Baik bungkusan mahupun nama, nampak seperti makanan mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c51-f08",
+      "pattern": "___なくしては、",
+      "sentences": [
+        {
+          "text": "{農家|のうか}‿の {努力|どりょく}‿なくしては、この {味|あじ}‿は {生|う}まれません。",
+          "meaning": {
+            "en": "Without the farmers' labour there would be no such flavour.",
+            "ja": "レストランの人が、客に話します",
+            "ms": "Tanpa usaha petani, rasa ini tidak akan wujud."
+          }
+        },
+        {
+          "text": "{水|みず}‿なくしては、{何|なに}‿も {育|そだ}ちません。",
+          "meaning": {
+            "en": "Without water nothing grows.",
+            "ja": "用水の歴史の話です",
+            "ms": "Tanpa air, tiada apa yang tumbuh."
+          }
+        },
+        {
+          "text": "{信頼|しんらい}‿なくしては、{食品|しょくひん}‿は {売|う}れません。",
+          "meaning": {
+            "en": "Without trust, food can't be sold.",
+            "ja": "会社で、新人に教えます",
+            "ms": "Tanpa kepercayaan, makanan tidak akan laku."
+          }
+        },
+        {
+          "text": "{若手|わかて}‿の {育成|いくせい}‿なくしては、{農業|のうぎょう}‿の {将来|しょうらい}‿は ありません。",
+          "meaning": {
+            "en": "Without training the young there is no future for farming.",
+            "ja": "農協の会長のあいさつです",
+            "ms": "Tanpa melatih golongan muda, pertanian tiada masa depan."
+          }
+        },
+        {
+          "text": "{皆様|みなさま}‿の {協力|きょうりょく}‿なくしては、{朝市|あさいち}‿は {続|つづ}けられませんでした。",
+          "meaning": {
+            "en": "Without your help we could not have kept the morning market going.",
+            "ja": "10年目の朝市のあいさつです",
+            "ms": "Tanpa kerjasama tuan puan, pasar pagi ini tidak dapat diteruskan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The morning after a frost, in the vegetable fields",
+      "ja": "霜が降りた朝、畑で",
+      "ms": "Pagi selepas fros, di ladang sayur"
+    },
+    "lines": [
+      {
+        "id": "ja-c51-s01",
+        "speaker": "リー",
+        "text": "おはようございます。{昨日|きのう}‿の {夜|よる}‿は {寒|さむ}かった‿ですね。{苗|なえ}‿は {大丈夫|だいじょうぶ}‿でしたか。",
+        "meaning": {
+          "en": "Good morning. It was cold last night. Were the seedlings all right?",
+          "ms": "Selamat pagi. Malam tadi sejuk, ya. Anak benih tidak apa-apa?"
+        }
+      },
+      {
+        "id": "ja-c51-s02",
+        "speaker": "{木村|きむら}",
+        "text": "い‿や、{霜|しも}‿で {半|はん}{分|ぶん} だめ‿に なりました。{去年|きょねん}‿の {大雨|おおあめ}‿に {加|くわ}え、{今年|ことし}‿は {霜|しも}‿です。",
+        "meaning": {
+          "en": "No, the frost has ruined half of them. Last year the heavy rain, and now this year the frost.",
+          "ms": "Tidak, separuh rosak kerana fros. Selain hujan lebat tahun lepas, tahun ini fros pula."
+        },
+        "wrong": [
+          {
+            "text": "ええ、{霜|しも}‿の おかげ‿で、よく {育|そだ}ちました。",
+            "why": {
+              "en": "Frost kills seedlings; it doesn't help them.",
+              "ja": "霜は苗を枯らします。",
+              "ms": "Fros membunuh anak benih, bukan menyuburkannya."
+            }
+          },
+          {
+            "text": "い‿や、{霜|しも}‿で {半|はん}{分|ぶん} だめ‿に なりました。{去年|きょねん}‿の {大雨|おおあめ}‿{次第|しだい}で、{今年|ことし}‿は {霜|しも}‿です。",
+            "why": {
+              "en": "{次第|しだい}で means “depending on”; use に {加|くわ}え to add.",
+              "ja": "もう一つ足すときは「に加え」です。「次第で」は「それで決まる」という意味です。",
+              "ms": "{次第|しだい}で bermaksud “bergantung pada”; untuk menambah guna に {加|くわ}え."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s03",
+        "speaker": "リー",
+        "text": "それ‿は {大変|たいへん}‿でしたね。{植|う}え{直|なお}す‿んですか。",
+        "meaning": {
+          "en": "That's hard. Will you plant again?",
+          "ms": "Teruknya. Encik akan menanam semula?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿は おめでとうございます。",
+            "why": {
+              "en": "You don't congratulate someone on a loss.",
+              "ja": "被害を受けた人に「おめでとう」は言いません。",
+              "ms": "Kita tidak mengucap tahniah atas kerugian."
+            }
+          },
+          {
+            "text": "それ‿は {大変|たいへん}‿でしたね。{霜|しも}‿を {売|う}る‿んですか。",
+            "why": {
+              "en": "Nobody buys frost; it's the seedlings that matter.",
+              "ja": "霜は売れません。苗の話です。",
+              "ms": "Fros tidak boleh dijual; yang penting anak benih."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s04",
+        "speaker": "{木村|きむら}",
+        "text": "{今|いま}‿から {間|ま}に{合|あ}う‿か どうかは、これ‿からの {天候|てんこう}‿{次第|しだい}ですね。",
+        "meaning": {
+          "en": "Whether there's still time depends on the weather from now on.",
+          "ms": "Sama ada masih sempat atau tidak, bergantung pada cuaca selepas ini."
+        },
+        "wrong": [
+          {
+            "text": "{今|いま}‿から {間|ま}に{合|あ}う‿か どうかは、{霜|しも}‿の ことです‿から。",
+            "why": {
+              "en": "“Depending on” is {次第|しだい}.",
+              "ja": "「〜で決まる」は「次第」です。",
+              "ms": "“Bergantung pada” ialah {次第|しだい}."
+            }
+          },
+          {
+            "text": "もう {収穫|しゅうかく}‿は {終|お}わりました。",
+            "why": {
+              "en": "Seedlings are the beginning, not the harvest.",
+              "ja": "苗を植えるのは初めで、収穫は終わりです。",
+              "ms": "Anak benih ialah permulaan, bukan tuaian."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s05",
+        "speaker": "リー",
+        "text": "{毎年|まいとし} こんな‿に {天気|てんき}‿に {左右|さゆう}される‿なんて。{何|なん}‿とか ならない ものでしょうか。",
+        "meaning": {
+          "en": "To be so much at the mercy of the weather every year! Can nothing be done?",
+          "ms": "Setiap tahun bergantung pada cuaca begini! Tiadakah caranya?"
+        },
+        "wrong": [
+          {
+            "text": "{毎年|まいとし} こんな‿に {天気|てんき}‿を {左右|さゆう}する‿なんて。",
+            "why": {
+              "en": "It's the weather that sways the farmer, not the other way round.",
+              "ja": "農家は天気を動かせません。「天気に左右される」です。",
+              "ms": "Cuaca yang mempengaruhi petani, bukan sebaliknya."
+            }
+          },
+          {
+            "text": "{毎年|まいとし} こんな‿に {天気|てんき}‿が いい‿なんて。うらやましい‿です。",
+            "why": {
+              "en": "Kimura-san has just lost half the seedlings to the weather.",
+              "ja": "天気で苗を失ったばかりです。",
+              "ms": "Kimura-san baru kehilangan separuh anak benih kerana cuaca."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s06",
+        "speaker": "{木村|きむら}",
+        "text": "{温室|おんしつ}‿を {建|た}てられれば、それに {越|こ}した こと‿は ない‿んですが、お{金|かね}‿が ね。",
+        "meaning": {
+          "en": "If we could put up a greenhouse, nothing would be better, but the money…",
+          "ms": "Kalau dapat membina rumah hijau, itulah yang terbaik, tetapi wangnya…"
+        },
+        "wrong": [
+          {
+            "text": "{温室|おんしつ}‿を {建|た}てる‿に {左右|さゆう}されます‿が、お{金|かね}‿が ね。",
+            "why": {
+              "en": "“That would be best” is それに {越|こ}した ことは ない.",
+              "ja": "「それがいちばんいい」は「それに越したことはない」です。",
+              "ms": "“Itulah yang terbaik” ialah それに {越|こ}した ことは ない."
+            }
+          },
+          {
+            "text": "{温室|おんしつ}‿は {寒|さむ}くて、{使|つか}えません。",
+            "why": {
+              "en": "A greenhouse is there to keep plants warm.",
+              "ja": "温室は、植物を暖かくする所です。",
+              "ms": "Rumah hijau menghangatkan tanaman."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s07",
+        "speaker": "リー",
+        "text": "わたし‿に できる こと‿が あれば、{言|い}って ください。{土曜日|どようび}‿なら、{友|とも}だち‿と いっしょに {来|こ}られます。",
+        "meaning": {
+          "en": "If there's anything I can do, please say so. On Saturday I could come with friends.",
+          "ms": "Kalau ada yang boleh saya bantu, beritahulah. Hari Sabtu saya boleh datang dengan kawan-kawan."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿に できる こと‿は ありません。さようなら。",
+            "why": {
+              "en": "Li-san has just asked how things could be made better.",
+              "ja": "助けたいと思っている人の言葉ではありません。",
+              "ms": "Itu bukan kata-kata orang yang mahu membantu."
+            }
+          },
+          {
+            "text": "{土曜日|どようび}‿なら、{友|とも}だち‿を {植|う}えられます。",
+            "why": {
+              "en": "It's seedlings that are planted.",
+              "ja": "植えるのは苗です。",
+              "ms": "Yang ditanam ialah anak benih."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c51-s08",
+        "speaker": "{木村|きむら}",
+        "text": "ありがたい。リーさん‿の ことだから、{本当|ほんとう}‿に {来|き}て くれます‿ね。みんな‿の {助|たす}け‿なくしては、とても {続|つづ}けられません。",
+        "meaning": {
+          "en": "That's kind. Knowing you, Li-san, you really will come. Without everyone's help we could never keep on.",
+          "ms": "Terima kasih. Lee-san memang begitu, tentu benar-benar datang. Tanpa bantuan semua, kami tidak mampu meneruskan."
+        },
+        "wrong": [
+          {
+            "text": "ありがたい。リーさん‿といい、{本当|ほんとう}‿に {来|き}て くれます‿ね。",
+            "why": {
+              "en": "といい comes in pairs; for “knowing you” use の ことだから.",
+              "ja": "「といい」は二つ並べます。性格から考えるときは「のことだから」です。",
+              "ms": "といい datang berpasangan; untuk “memang begitu” guna の ことだから."
+            }
+          },
+          {
+            "text": "{手伝|てつだ}い‿は けっこう‿です。{半|はん}{分|ぶん}‿は {元気|げんき}‿ですから。",
+            "why": {
+              "en": "Half the seedlings are gone; help is just what's needed.",
+              "ja": "半分だめになって、助けが必要です。",
+              "ms": "Separuh rosak; bantuan memang diperlukan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c51-001",
+      "ja-c51-002",
+      "ja-c51-003",
+      "ja-c51-004",
+      "ja-c51-009",
+      "ja-c51-010",
+      "ja-c51-013",
+      "ja-c51-014",
+      "ja-c51-016",
+      "ja-c51-018",
+      "ja-c51-020",
+      "ja-c51-021",
+      "ja-c51-022",
+      "ja-c51-028",
+      "ja-c51-032",
+      "ja-c51-033",
+      "ja-c51-034",
+      "ja-c51-036",
+      "ja-c51-045",
+      "ja-c51-046",
+      "ja-c51-052",
+      "ja-c51-053",
+      "ja-c51-054",
+      "ja-c51-057",
+      "ja-c51-058",
+      "ja-c51-059",
+      "ja-c51-061",
+      "ja-c51-063",
+      "ja-c51-064",
+      "ja-c51-065",
+      "ja-c51-068",
+      "ja-c51-070",
+      "ja-c51-076",
+      "ja-c51-079",
+      "ja-c51-080",
+      "ja-c51-085",
+      "ja-c51-086",
+      "ja-c51-087",
+      "ja-c51-089",
+      "ja-c51-090",
+      "ja-c51-091",
+      "ja-c51-094",
+      "ja-c51-099",
+      "ja-c51-100",
+      "ja-c51-104",
+      "ja-c51-105",
+      "ja-c51-108",
+      "ja-c51-109",
+      "ja-c51-112",
+      "ja-c51-115",
+      "ja-c51-120",
+      "ja-c51-121",
+      "ja-c51-123",
+      "ja-c51-125",
+      "ja-c51-126",
+      "ja-c51-127",
+      "ja-c51-128",
+      "ja-c51-129"
+    ],
+    "patterns": [
+      "ja-c51-f01",
+      "ja-c51-f02",
+      "ja-c51-f03",
+      "ja-c51-f04",
+      "ja-c51-f05",
+      "ja-c51-f06",
+      "ja-c51-f07",
+      "ja-c51-f08"
+    ]
+  }
+}
