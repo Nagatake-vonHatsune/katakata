@@ -1,0 +1,123 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "ms",
+  "id": "c25",
+  "chapter": 25,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "👨‍👩‍👧",
+  "title": {"text": "Keluarga dan hubungan", "meaning": {"en": "Family: who is who, saling and satu sama lain, meN- -i and meN- -kan verbs, seakan-akan and mirip, and words for what people are like", "ja": "家族：呼び方、saling と satu sama lain、meN- -i と meN- -kan の動詞、seakan-akan と mirip、人柄の言葉", "ms": "Keluarga: panggilan, saling dan satu sama lain, kata kerja meN- -i dan meN- -kan, seakan-akan dan mirip, perangai orang"}},
+  "slips": {
+    "who_family": {"en": "Look at the age and the family tree.", "ja": "年齢と家系図を見ましょう。", "ms": "Lihat umur dan hubungan keluarganya."},
+    "first_last": {"en": "sulung = the first child. bongsu = the last.", "ja": "sulung は一番上、bongsu は末っ子です。", "ms": "sulung = yang pertama. bongsu = yang akhir."},
+    "saling_place": {"en": "saling comes before the verb; satu sama lain comes at the end.", "ja": "saling は動詞の前、satu sama lain は文末です。", "ms": "saling di depan kata kerja; satu sama lain di hujung."},
+    "alone_word": {"en": "seorang diri = alone. bersama-sama = together.", "ja": "seorang diri は「一人で」、bersama-sama は「一緒に」。", "ms": "seorang diri = tiada orang lain. bersama-sama = dengan orang lain."},
+    "i_verb": {"en": "Add -i when a person receives the feeling: marah → memarahi, sayang → menyayangi.", "ja": "感情を受ける相手がいる時は -i：marah → memarahi、sayang → menyayangi。", "ms": "Tambah -i apabila ada orang yang menerimanya: memarahi, menyayangi."},
+    "kan_verb": {"en": "Add -kan when you make someone so: manja → memanjakan, besar → membesarkan.", "ja": "相手をそうさせる時は -kan：manja → memanjakan、besar → membesarkan。", "ms": "Tambah -kan apabila menjadikan orang begitu: memanjakan, membesarkan."},
+    "ber_verb": {"en": "Two people do it together, so ber-: bergaduh, bercerai, bersalaman.", "ja": "二人でするので ber-：bergaduh・bercerai・bersalaman。", "ms": "Dua orang melakukannya bersama: bergaduh, bercerai, bersalaman."},
+    "not_real": {"en": "It isn't really so: seakan-akan.", "ja": "実際は違います：seakan-akan。", "ms": "Sebenarnya tidak begitu: seakan-akan."},
+    "same_face": {"en": "Like a person: mirip, or serupa dengan.", "ja": "人に似ている：mirip、または serupa dengan。", "ms": "Sama dengan seseorang: mirip atau serupa dengan."},
+    "time_word": {"en": "sejak kecil = from then until now. semasa kecil = only then.", "ja": "sejak kecil は「子供の頃から今まで」、semasa kecil は「その頃」だけです。", "ms": "sejak kecil = sampai sekarang. semasa kecil = pada masa itu sahaja."},
+    "people_like": {"en": "Look at what the person does, then choose.", "ja": "その人の行動を見て選びましょう。", "ms": "Lihat perbuatannya, kemudian pilih."},
+    "opposite": {"en": "This is the opposite. Read the clue again.", "ja": "反対の意味です。手がかりをもう一度読みましょう。", "ms": "Ini lawannya. Baca petunjuk sekali lagi."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "pak cik, sepupu, cucu, bongsu",
+      "about": {"en": "Who is who in the family", "ja": "家族の呼び方", "ms": "Siapa dalam keluarga"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "datuk + nenek → ibu bapa, pak cik, mak cik → adik-beradik, sepupu → anak saudara → cucu",
+      "example": 0,
+      "notes": [{"en": "kakak and abang are older, adik is younger (boy or girl). Malays call each other by age, not by name.", "ja": "kakak（姉）と abang（兄）は年上、adik は年下（男女とも）です。名前ではなく年齢で呼び合います。", "ms": "kakak dan abang lebih tua, adik lebih muda. Kita memanggil orang ikut umur, bukan nama."}, {"en": "Husband or wife's family: ibu mentua, bapa mentua, abang ipar. Your child's husband or wife: menantu.", "ja": "配偶者の家族：ibu mentua・bapa mentua・abang ipar。子の配偶者は menantu です。", "ms": "Keluarga suami atau isteri: ibu mentua, bapa mentua, abang ipar. Suami atau isteri anak kita: menantu."}],
+      "decoys": ["dan", "dengan"],
+      "items": [
+        {"gap": ["Abang ibu saya ialah ", "pak cik", " saya."], "meaning": {"en": "My mother's older brother is my uncle.", "ja": "母の兄は、私のおじです。", "ms": "Dia mengajar saya berenang"}, "wrong": [["datuk", "who_family"], ["sepupu", "who_family"]]},
+        {"gap": ["Anak pak cik saya ialah ", "sepupu", " saya."], "meaning": {"en": "My uncle's child is my cousin.", "ja": "おじの子は、私のいとこです。", "ms": "Kami sama umur"}, "wrong": [["cucu", "who_family"], ["adik-beradik", "who_family"]]},
+        {"gap": ["Nenek sangat menyayangi semua ", "cucunya", "."], "meaning": {"en": "Grandmother loves all her grandchildren very much.", "ja": "祖母は孫たちをみんなとてもかわいがっています。", "ms": "Dia membesarkan tiga orang daripada mereka"}, "wrong": [["menantunya", "who_family"], ["mentuanya", "who_family"]]},
+        {"gap": ["Saya anak ", "bongsu", ". Semua abang dan kakak saya sudah berkahwin."], "meaning": {"en": "I'm the youngest child. All my brothers and sisters are married.", "ja": "私は末っ子です。兄も姉もみんな結婚しています。", "ms": "Saya lahir selepas mereka semua"}, "wrong": [["sulung", "first_last"], ["dewasa", "who_family"]]},
+        {"gap": ["Ibu suami saya ialah ibu ", "mentua", " saya."], "meaning": {"en": "My husband's mother is my mother-in-law.", "ja": "夫の母は、私の義理の母です。", "ms": "Kami memasak bersama-sama setiap hari Ahad"}, "wrong": [["saudara", "who_family"], ["menantu", "who_family"]]},
+        {"gap": ["", "Anak saudara", " saya baru lahir semalam! Kakak saya sangat gembira."], "meaning": {"en": "My niece was born yesterday! My sister is so happy.", "ja": "昨日、姪が生まれました！姉はとても喜んでいます。", "ms": "Sekarang saya seorang mak cik"}, "wrong": [["Cucu", "who_family"], ["Mak cik", "who_family"]]},
+        {"gap": ["Kami empat ", "beradik", ": dua lelaki dan dua perempuan."], "meaning": {"en": "There are four of us: two boys and two girls.", "ja": "うちは4人兄弟です。男二人、女二人です。", "ms": "Saya yang ketiga"}, "wrong": [["pengantin", "who_family"], ["pasangan", "who_family"]]},
+        {"gap": ["", "Pengantin", " itu memakai baju berwarna emas."], "meaning": {"en": "The bride and groom wore gold.", "ja": "その新郎新婦は金色の衣装を着ていました。", "ms": "Lima ratus orang datang ke kenduri itu"}, "wrong": [["Pengasuh", "who_family"], ["Remaja", "who_family"]]},
+        {"gap": ["Anak ", "sulung", " saya sudah bekerja, tetapi adiknya masih belajar."], "meaning": {"en": "My eldest child is working already, but the younger one is still studying.", "ja": "一番上の子はもう働いていますが、下の子はまだ学生です。", "ms": "Dia lahir lima tahun lebih awal"}, "wrong": [["bongsu", "first_last"], ["bayi", "who_family"]]},
+        {"gap": ["Tempat duduk ini untuk ", "warga emas", "."], "meaning": {"en": "This seat is for senior citizens.", "ja": "この席はお年寄りの方のためのものです。", "ms": "Sila bangun kalau ada orang tua"}, "wrong": [["remaja", "who_family"], ["anak bongsu", "who_family"]]},
+        {"gap": ["", "Kakak", " saya lebih tua daripada saya tiga tahun."], "meaning": {"en": "My older sister is three years older than I am.", "ja": "姉は私より3歳年上です。", "ms": "Dia seorang jururawat"}, "wrong": [["Adik", "who_family"], ["Cucu", "who_family"]]},
+        {"gap": ["", "Pengasuh", " itu menjaga anak kami sampai pukul enam petang."], "meaning": {"en": "The babysitter looks after our child until six.", "ja": "ベビーシッターが夕方6時まで子供を見てくれます。", "ms": "Kami berdua bekerja"}, "wrong": [["Pengantin", "who_family"], ["Menantu", "who_family"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "saling, satu sama lain, seorang diri",
+      "about": {"en": "Together or alone", "ja": "一緒に、それとも一人で", "ms": "Bersama atau seorang diri"},
+      "round": ["hear", "gap", "hear", "fix", "hear"],
+      "pattern": "saling + verb · verb + satu sama lain · tolong-menolong · bersama-sama · seorang diri",
+      "example": 0,
+      "notes": [{"en": "«saling membantu» = «tolong-menolong» = «membantu satu sama lain». Choose one; don't put two together.", "ja": "三つとも「助け合う」。どれか一つで十分です。", "ms": "Tiga-tiganya sama makna. Pilih satu sahaja."}, {"en": "«ber- … -an» can also show both sides: bersalaman (shake hands), berjauhan (far from each other).", "ja": "「ber- … -an」も「互いに」を表します：bersalaman（握手する）、berjauhan（離れ離れ）。", "ms": "«ber- … -an» juga bermaksud kedua-dua pihak: bersalaman, berjauhan."}],
+      "decoys": ["dan", "tetapi"],
+      "items": [
+        {"gap": ["Jiran-jiran di sini ", "saling", " menghormati."], "meaning": {"en": "The neighbours here respect each other.", "ja": "ここの隣人たちは互いに尊重し合っています。", "ms": "Tiada sesiapa membuat bising pada waktu malam"}, "wrong": [["satu sama lain", "saling_place"], ["seorang diri", "alone_word"]]},
+        {"gap": ["Mereka sudah lama kenal ", "satu sama lain", "."], "meaning": {"en": "They've known each other for a long time.", "ja": "二人は長い付き合いです。", "ms": "Mereka belajar di sekolah yang sama"}, "wrong": [["saling", "saling_place"], ["seorang diri", "alone_word"]]},
+        {"gap": ["Nenek tinggal ", "seorang diri", " di kampung."], "meaning": {"en": "Grandmother lives alone in the village.", "ja": "祖母は村で一人暮らしをしています。", "ms": "Semua anaknya bekerja di bandar"}, "wrong": [["bersama-sama", "alone_word"], ["saling", "alone_word"]]},
+        {"gap": ["Setiap malam, kami makan ", "bersama-sama", "."], "meaning": {"en": "Every night, we eat together.", "ja": "毎晩、みんなで一緒に食べます。", "ms": "Telefon ditutup, dan semua orang bercerita"}, "wrong": [["seorang diri", "alone_word"], ["saling", "saling_place"]]},
+        {"gap": ["Orang kampung ", "tolong-menolong", " semasa kenduri."], "meaning": {"en": "The villagers help one another at a feast.", "ja": "村の人たちは、宴会の時に助け合います。", "ms": "Ada yang memasak, ada yang mencuci pinggan"}, "wrong": [["saling", "saling_place"], ["bergaduh", "opposite"]]},
+        {"gap": ["Kakak dan abang saya ", "saling", " menyalahkan."], "meaning": {"en": "My brother and sister blamed each other.", "ja": "姉と兄は責任を押し付け合いました。", "ms": "“Dia yang mula!” kata kedua-duanya"}, "wrong": [["satu sama lain", "saling_place"], ["seorang diri", "alone_word"]]},
+        {"gap": ["Suami saya bekerja di Jepun, jadi kami hidup ", "berjauhan", "."], "meaning": {"en": "My husband works in Japan, so we live far apart.", "ja": "夫は日本で働いているので、離れ離れに暮らしています。", "ms": "Kami bercakap melalui telefon setiap malam"}, "wrong": [["bersama-sama", "opposite"], ["bersalaman", "ber_verb"]]},
+        {"gap": ["Tetamu ", "bersalaman", " dengan pengantin."], "meaning": {"en": "The guests shook hands with the bride and groom.", "ja": "招待客は新郎新婦と握手をしました。", "ms": "Kemudian mereka pergi ke meja makan"}, "wrong": [["berjauhan", "ber_verb"], ["berebut", "ber_verb"]]},
+        {"gap": ["Kami empat beradik ", "berkongsi", " satu bilik."], "meaning": {"en": "The four of us shared one room.", "ja": "私たち兄弟4人は一つの部屋を一緒に使っていました。", "ms": "Rumah kami kecil"}, "wrong": [["berebut", "opposite"], ["bercerai", "ber_verb"]]},
+        {"gap": ["Budak-budak itu ", "berebut", " mainan yang sama."], "meaning": {"en": "The children fought over the same toy.", "ja": "子供たちは同じおもちゃを取り合いました。", "ms": "“Itu saya punya!”"}, "wrong": [["berkongsi", "opposite"], ["bersalaman", "ber_verb"]]},
+        {"gap": ["Dia pergi ke pawagam ", "seorang diri", ", dan dia suka begitu."], "meaning": {"en": "She went to the cinema alone, and she likes it that way.", "ja": "彼女は一人で映画館に行きました。そのほうが好きなんです。", "ms": "Tiada orang bercakap semasa filem"}, "wrong": [["satu sama lain", "alone_word"], ["bersama-sama", "alone_word"]]},
+        {"gap": ["Kawan yang baik tidak menyimpan rahsia daripada ", "satu sama lain", "."], "meaning": {"en": "Good friends don't keep secrets from each other.", "ja": "良い友達は、お互いに隠し事をしません。", "ms": "Mereka jujur tentang semuanya"}, "wrong": [["saling", "saling_place"], ["seorang diri", "alone_word"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "menyayangi, memanjakan, bergaduh",
+      "about": {"en": "One feeling, three verbs", "ja": "気持ちを表す動詞", "ms": "Kata kerja dalam keluarga"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "meN- -i + person: memarahi, menyayangi, menghormati · meN- -kan: memanjakan, membesarkan, memaafkan · ber-: bergaduh, bercerai",
+      "example": 0,
+      "notes": [{"en": "«Ibu marah» (Mother is angry), «Ibu memarahi saya» (Mother scolds me).", "ja": "«Ibu marah»（母は怒っている）、«Ibu memarahi saya»（母が私を叱る）。", "ms": "«Ibu marah» (perasaan ibu), «Ibu memarahi saya» (saya yang menerimanya)."}, {"en": "«sayang» is one of the most useful words: «Saya sayang awak» (I care for you), «Sayangnya!» (what a pity!).", "ja": "«sayang» はとても便利：«Saya sayang awak»（大切に思っているよ）、«Sayangnya!»（残念！）。", "ms": "«sayang» sangat berguna: «Saya sayang awak», «Sayangnya!»."}],
+      "decoys": ["yang", "akan"],
+      "items": [
+        {"gap": ["Guru itu ", "memarahi", " kami kerana bising."], "meaning": {"en": "The teacher scolded us for being noisy.", "ja": "うるさくしたので、先生に叱られました。", "ms": "Kami semua terus diam"}, "wrong": [["marah", "i_verb"], ["memuji", "opposite"]]},
+        {"gap": ["Datuk terlalu ", "memanjakan", " cucunya."], "meaning": {"en": "Grandfather spoils his grandchildren too much.", "ja": "祖父は孫を甘やかしすぎです。", "ms": "Dia membeli mainan setiap minggu"}, "wrong": [["manja", "kan_verb"], ["memarahi", "opposite"]]},
+        {"gap": ["Mak cik ", "membesarkan", " saya selepas ibu meninggal dunia."], "meaning": {"en": "My aunt brought me up after my mother passed away.", "ja": "母が亡くなった後、おばが私を育ててくれました。", "ms": "Saya berumur empat tahun pada masa itu"}, "wrong": [["besar", "kan_verb"], ["menyukai", "kan_verb"]]},
+        {"gap": ["Kami sudah ", "memaafkan", " dia."], "meaning": {"en": "We have already forgiven him.", "ja": "私たちはもう彼を許しました。", "ms": "Dia meminta maaf dan membayar kerosakan itu"}, "wrong": [["menyalahkan", "opposite"], ["bergaduh", "opposite"]]},
+        {"gap": ["Adik saya sering ", "bergaduh", " dengan kawannya."], "meaning": {"en": "My little brother often fights with his friends.", "ja": "弟はよく友達とけんかをします。", "ms": "Semalam bajunya koyak"}, "wrong": [["gaduh", "ber_verb"], ["bersalaman", "opposite"]]},
+        {"gap": ["Kita perlu ", "menghormati", " orang tua."], "meaning": {"en": "We need to respect older people.", "ja": "お年寄りを敬わなければなりません。", "ms": "Mereka lebih banyak pengalaman"}, "wrong": [["menyalahkan", "opposite"], ["memanjakan", "kan_verb"]]},
+        {"gap": ["Bos saya jarang ", "memuji", " pekerjanya."], "meaning": {"en": "My boss rarely praises his staff.", "ja": "上司はめったに部下を褒めません。", "ms": "“Baik” sahaja katanya, sekali setahun"}, "wrong": [["memarahi", "opposite"], ["memanjakan", "kan_verb"]]},
+        {"gap": ["Ibu bapanya ", "bercerai", " semasa dia kecil."], "meaning": {"en": "His parents divorced when he was little.", "ja": "彼が小さい頃、両親は離婚しました。", "ms": "Sekarang dia ada dua buah rumah"}, "wrong": [["berkahwin", "opposite"], ["bersalaman", "ber_verb"]]},
+        {"gap": ["Bolehkah awak ", "menemani", " saya ke hospital?"], "meaning": {"en": "Can you come with me to the hospital?", "ja": "病院に付き添ってくれますか。", "ms": "Saya takut pergi seorang diri"}, "wrong": [["merindui", "i_verb"], ["memarahi", "opposite"]]},
+        {"gap": ["Anak itu ", "merajuk", " kerana tidak dapat kek."], "meaning": {"en": "The child sulked because he didn't get any cake.", "ja": "その子はケーキをもらえなくて、すねました。", "ms": "Dia duduk di bilik dan tidak mahu bercakap"}, "wrong": [["tersenyum", "opposite"], ["bersabar", "opposite"]]},
+        {"gap": ["Saya ", "merindui", " masakan ibu saya."], "meaning": {"en": "I miss my mother's cooking.", "ja": "母の手料理が恋しいです。", "ms": "Saya sudah setahun di luar negara"}, "wrong": [["rindu dari", "i_verb"], ["memarahi", "opposite"]]},
+        {"gap": ["Dia ", "menyayangi", " kucing itu seperti anaknya sendiri."], "meaning": {"en": "She loves that cat like her own child.", "ja": "彼女はその猫を我が子のようにかわいがっています。", "ms": "Kucing itu ada katil sendiri"}, "wrong": [["menyalahkan", "opposite"], ["memarahi", "opposite"]]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "seakan-akan, mirip, degil, rajin",
+      "about": {"en": "What are they like?", "ja": "どんな人？", "ms": "Orangnya bagaimana?"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "seakan-akan + sentence · mirip + person · serupa dengan · sejak kecil · degil, manja, rajin, pendiam",
+      "example": 0,
+      "notes": [{"en": "Soften a hard word with «agak» or «sedikit»: «Dia agak degil».", "ja": "きつい言葉は «agak» や «sedikit» で和らげます：«Dia agak degil»。", "ms": "Lembutkan kata yang keras: «Dia agak degil»."}, {"en": "«malu» is shy or ashamed. «Malu-malu» is only shy: «Jangan malu-malu, makanlah!»", "ja": "«malu» は「内気」と「恥じる」の両方。«Jangan malu-malu, makanlah!»「遠慮しないで食べて！」", "ms": "«malu» ada dua makna. «Jangan malu-malu, makanlah!»"}],
+      "decoys": ["itu", "ada"],
+      "items": [
+        {"gap": ["Dia makan ", "seakan-akan", " tiga hari tidak jumpa nasi."], "meaning": {"en": "He eats as if he hadn't seen rice for three days.", "ja": "彼は3日間ご飯を見ていないかのように食べます。", "ms": "Itu pinggan yang keempat"}, "wrong": [["sejak kecil", "time_word"], ["mirip", "same_face"]]},
+        {"gap": ["Muka awak ", "mirip", " muka bapa awak."], "meaning": {"en": "Your face is like your father's.", "ja": "あなたの顔はお父さんに似ています。", "ms": "Saya kenal awak dari jauh"}, "wrong": [["seakan-akan", "same_face"], ["saling", "same_face"]]},
+        {"gap": ["", "Sejak kecil", ", dia mahu menjadi doktor."], "meaning": {"en": "She has wanted to be a doctor since she was little.", "ja": "彼女は子供の頃から医者になりたいと思っています。", "ms": "Sekarang dia bekerja di hospital"}, "wrong": [["Semasa kecil", "time_word"], ["Seakan-akan", "not_real"]]},
+        {"gap": ["Bapa saya sangat ", "degil", ". Dia tidak mahu berjumpa doktor."], "meaning": {"en": "My father is very stubborn. He won't see a doctor.", "ja": "父はとても頑固です。医者に行こうとしません。", "ms": "“Saya sihat,” katanya, tetapi dia tidak dapat berdiri"}, "wrong": [["manja", "people_like"], ["penyayang", "people_like"]]},
+        {"gap": ["Kakak saya ", "rajin", ". Dia bangun pukul lima untuk belajar."], "meaning": {"en": "My sister is hard-working. She gets up at five to study.", "ja": "姉は勤勉です。5時に起きて勉強します。", "ms": "Biliknya juga sentiasa bersih"}, "wrong": [["malas", "opposite"], ["nakal", "people_like"]]},
+        {"gap": ["Suami saya ", "pendiam", ", tetapi dia mendengar dengan baik."], "meaning": {"en": "My husband is quiet, but he listens well.", "ja": "夫は無口ですが、よく話を聞いてくれます。", "ms": "Dia bercakap sepuluh perkataan sehari"}, "wrong": [["garang", "people_like"], ["manja", "people_like"]]},
+        {"gap": ["Anak itu ", "manja", ". Dia mahu ibunya sepanjang masa."], "meaning": {"en": "That child is clingy. He wants his mother all the time.", "ja": "その子は甘えん坊です。いつもお母さんから離れません。", "ms": "Dia berumur tujuh tahun, tetapi masih tidur dengan ibunya"}, "wrong": [["berdikari", "opposite"], ["rajin", "people_like"]]},
+        {"gap": ["Dia ", "cemburu", " kerana kawannya dapat hadiah."], "meaning": {"en": "He's jealous because his friend got a present.", "ja": "友達がプレゼントをもらったので、彼はうらやましがっています。", "ms": "“Mengapa bukan saya?”"}, "wrong": [["bangga", "people_like"], ["sopan", "people_like"]]},
+        {"gap": ["Saya sangat ", "bangga", " dengan anak saya."], "meaning": {"en": "I'm so proud of my child.", "ja": "我が子をとても誇りに思います。", "ms": "Dia menang di sekolahnya"}, "wrong": [["malu", "opposite"], ["cemburu", "people_like"]]},
+        {"gap": ["Pelajar itu ", "sopan", ". Dia selalu memberi salam."], "meaning": {"en": "That student is polite. She always greets people.", "ja": "その学生は礼儀正しいです。いつも挨拶をします。", "ms": "Semua guru menyukainya"}, "wrong": [["nakal", "opposite"], ["degil", "people_like"]]},
+        {"gap": ["Perangai kembar itu tidak ", "serupa", " langsung."], "meaning": {"en": "The twins' characters aren't alike at all.", "ja": "その双子の性格は全然似ていません。", "ms": "Seorang pendiam, seorang suka bercakap"}, "wrong": [["mirip dari", "same_face"], ["saling", "same_face"]]},
+        {"gap": ["", "Semasa kecil", ", saya takut anjing. Sekarang saya ada dua ekor!"], "meaning": {"en": "As a child, I was afraid of dogs. Now I have two!", "ja": "子供の頃は犬が怖かったです。今は2匹飼っています！", "ms": "Manusia boleh berubah"}, "wrong": [["Sejak kecil", "time_word"], ["Rasanya", "time_word"]]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "ms",
+  "id": "c26",
+  "chapter": 26,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "🎓",
+  "title": {"text": "Pendidikan dan cita-cita", "meaning": {"en": "School and dreams: bukannya and melainkan, ialah and adalah, demi and agar, dengan + adjective, ke-…-an nouns and study verbs", "ja": "学校と夢：bukannya と melainkan、ialah と adalah、demi と agar、dengan + 形容詞、ke-…-an の名詞、勉強の動詞", "ms": "Sekolah dan cita-cita: bukannya dan melainkan, ialah dan adalah, demi dan agar, dengan + kata adjektif, kata nama ke-…-an, kata kerja belajar"}},
+  "slips": {
+    "school_place": {"en": "Look at who studies there, or what is done there.", "ja": "だれが学ぶ所か、何をする所かを見ましょう。", "ms": "Lihat siapa yang belajar di situ, atau apa yang dibuat di situ."},
+    "school_person": {"en": "Look at what the person does at school.", "ja": "学校で何をする人かを見ましょう。", "ms": "Lihat kerja orang itu di sekolah."},
+    "paper_word": {"en": "Look at what is on the paper or in the book.", "ja": "その紙や本に何があるかを見ましょう。", "ms": "Lihat apa yang ada pada kertas atau buku itu."},
+    "not_but": {"en": "bukannya A tetapi B: not A, but B.", "ja": "bukannya A tetapi B は「A ではなく B」。", "ms": "bukannya A tetapi B: yang betul ialah B."},
+    "only_word": {"en": "tidak … melainkan …: only this, nothing else.", "ja": "tidak … melainkan … は「〜だけ」。", "ms": "tidak … melainkan …: yang ini sahaja."},
+    "is_word": {"en": "ialah + noun. adalah + adjective, or untuk, daripada.", "ja": "ialah + 名詞。adalah + 形容詞・untuk・daripada。", "ms": "ialah + kata nama. adalah + kata adjektif, atau untuk, daripada."},
+    "purpose": {"en": "agar + sentence. demi + noun.", "ja": "agar + 文、demi + 名詞。", "ms": "agar + ayat. demi + kata nama."},
+    "dengan_word": {"en": "How do you do it? dengan + adjective.", "ja": "どのように？ dengan + 形容詞。", "ms": "Bagaimana caranya? dengan + kata adjektif."},
+    "noun_form": {"en": "A noun is needed here: ke-…-an or pe-…-an.", "ja": "ここは名詞です：ke-…-an か pe-…-an。", "ms": "Di sini perlu kata nama: ke-…-an atau pe-…-an."},
+    "root_form": {"en": "A verb or an adjective is needed here, not the noun.", "ja": "ここは名詞ではなく、動詞か形容詞です。", "ms": "Di sini perlu kata kerja atau kata adjektif."},
+    "study_verb": {"en": "Think of what the learner does: menghafal, mencatat, menterjemahkan, mengulang kaji.", "ja": "何をするかを考えましょう：menghafal・mencatat・menterjemahkan・mengulang kaji。", "ms": "Fikir perbuatannya: menghafal, mencatat, menterjemahkan, mengulang kaji."},
+    "win_lose": {"en": "menang and lulus are good news; kalah, gagal and ketinggalan are not.", "ja": "menang・lulus は良い知らせ、kalah・gagal・ketinggalan はその反対です。", "ms": "menang dan lulus: berita baik; kalah, gagal dan ketinggalan: tidak."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "tadika, pensyarah, sijil, kamus",
+      "about": {"en": "Places, people and papers at school", "ja": "学校の場所・人・書類", "ms": "Tempat, orang dan kertas di sekolah"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "tadika → sekolah rendah → sekolah menengah → kolej / universiti · murid, pelajar · cikgu, pensyarah · sijil, ijazah",
+      "example": 0,
+      "notes": [{"en": "A teacher in class is «cikgu», for men and women. At a university, use «Dr» or «Prof» if they have the title.", "ja": "教室の先生は男女とも «cikgu»。大学では、肩書きがあれば «Dr»、«Prof» を使います。", "ms": "Guru di sekolah dipanggil «cikgu», lelaki atau perempuan. Di universiti, gunakan «Dr» atau «Prof»."}, {"en": "«guru besar» leads a primary school, and «pengetua» leads a secondary school.", "ja": "小学校の校長は «guru besar»、中学・高校の校長は «pengetua» です。", "ms": "«guru besar» di sekolah rendah, «pengetua» di sekolah menengah."}],
+      "decoys": ["di", "ke"],
+      "items": [
+        {"gap": ["Anak saya berumur lima tahun dan belajar di ", "tadika", "."], "meaning": {"en": "My child is five and goes to kindergarten.", "ja": "うちの子は5歳で、幼稚園に通っています。", "ms": "Dia belum masuk sekolah"}, "wrong": [["kolej", "school_place"], ["universiti", "school_place"]]},
+        {"gap": ["Kami membuat kerja sains di dalam ", "makmal", "."], "meaning": {"en": "We do our science work in the laboratory.", "ja": "私たちは実験室で理科の実習をします。", "ms": "Jangan makan atau minum di situ"}, "wrong": [["tadika", "school_place"], ["perpustakaan", "school_place"]]},
+        {"gap": ["", "Pensyarah", " itu mengajar sejarah di universiti."], "meaning": {"en": "That lecturer teaches history at a university.", "ja": "その講師は大学で歴史を教えています。", "ms": "Dua ratus orang pelajar mendengarnya"}, "wrong": [["Murid", "school_person"], ["Pengetua", "school_person"]]},
+        {"gap": ["Selepas empat tahun di universiti, dia mendapat ", "ijazah", "."], "meaning": {"en": "After four years at university, she got her degree.", "ja": "大学で4年学び、彼女は学位を取りました。", "ms": "Seluruh keluarganya datang dan mengambil gambar"}, "wrong": [["biasiswa", "paper_word"], ["karangan", "paper_word"]]},
+        {"gap": ["Saya mencari makna perkataan itu dalam ", "kamus", "."], "meaning": {"en": "I looked up the meaning of the word in a dictionary.", "ja": "その単語の意味を辞書で調べました。", "ms": "Ada tiga puluh ribu perkataan di dalamnya"}, "wrong": [["karangan", "paper_word"], ["sijil", "paper_word"]]},
+        {"gap": ["Kolej memberi dia ", "biasiswa", " kerana dia cemerlang."], "meaning": {"en": "The college gave him a scholarship because he's excellent.", "ja": "優秀なので、カレッジは彼に奨学金を出しました。", "ms": "Sekarang dia tidak perlu membayar yuran"}, "wrong": [["gunting", "paper_word"], ["kamus", "paper_word"]]},
+        {"gap": ["Cikgu menyuruh kami menulis ", "karangan", " tentang cuti sekolah."], "meaning": {"en": "The teacher told us to write an essay about the school holidays.", "ja": "先生は、学校の休みについて作文を書くように言いました。", "ms": "Tiga perenggan sudah cukup"}, "wrong": [["kamus", "paper_word"], ["ijazah", "paper_word"]]},
+        {"gap": ["", "Pengetua", " bercakap kepada semua pelajar pada hari Isnin."], "meaning": {"en": "The principal speaks to all the students on Mondays.", "ja": "月曜日に、校長が全生徒に話をします。", "ms": "Dia bos semua guru di sekolah menengah itu"}, "wrong": [["Murid", "school_person"], ["Rakan sekelas", "school_person"]]},
+        {"gap": ["Ali ", "rakan sekelas", " saya. Kami duduk bersebelahan."], "meaning": {"en": "Ali is my classmate. We sit next to each other.", "ja": "アリは私のクラスメートです。隣同士に座っています。", "ms": "Kami belajar di dalam bilik yang sama"}, "wrong": [["pensyarah", "school_person"], ["cikgu", "school_person"]]},
+        {"gap": ["Potong kertas itu dengan ", "gunting", "."], "meaning": {"en": "Cut the paper with scissors.", "ja": "その紙をはさみで切ってください。", "ms": "Hati-hati dengan jari awak"}, "wrong": [["pensel", "paper_word"], ["kamus", "paper_word"]]},
+        {"gap": ["Umurnya sembilan tahun. Dia belajar di ", "sekolah rendah", "."], "meaning": {"en": "She's nine. She goes to primary school.", "ja": "彼女は9歳です。小学校に通っています。", "ms": "Tahun ini dia masuk Tahun Tiga"}, "wrong": [["sekolah menengah", "school_place"], ["kolej", "school_place"]]},
+        {"gap": ["Selepas kursus itu, saya mendapat ", "sijil", "."], "meaning": {"en": "After the course, I got a certificate.", "ja": "コースの後、修了証をもらいました。", "ms": "Kertas itu ada nama saya dan nama kolej itu"}, "wrong": [["markah", "paper_word"], ["gunting", "paper_word"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "bukannya, melainkan, ialah, adalah",
+      "about": {"en": "Not this but that", "ja": "A ではなく B", "ms": "Bukan ini, tetapi itu"},
+      "round": ["hear", "gap", "hear", "fix", "hear"],
+      "pattern": "bukannya A tetapi B · tidak … melainkan … · ialah + noun · adalah + adjective / untuk / daripada",
+      "example": 0,
+      "notes": [{"en": "In conversation, ialah and adalah are often left out: «Cita-cita saya guru». In writing, keep them.", "ja": "会話では ialah・adalah をよく省きます：«Cita-cita saya guru»。書く時は入れます。", "ms": "Dalam percakapan, ialah dan adalah boleh digugurkan. Dalam tulisan, kekalkan."}, {"en": "In conversation, people say «cuma» or «sahaja» for melainkan: «Dia baca buku sejarah sahaja».", "ja": "会話では melainkan の代わりに «cuma»・«sahaja»：«Dia baca buku sejarah sahaja»。", "ms": "Dalam percakapan, guna «cuma» atau «sahaja»."}],
+      "decoys": ["dan", "juga"],
+      "items": [
+        {"gap": ["Dia ", "bukannya", " malas, tetapi penat."], "meaning": {"en": "He isn't lazy; he's tired.", "ja": "彼は怠けているのではなく、疲れているのです。", "ms": "Semalam dia bekerja sampai pukul dua pagi"}, "wrong": [["ialah", "not_but"], ["melainkan", "only_word"]]},
+        {"gap": ["Tiada jalan lain ", "melainkan", " belajar."], "meaning": {"en": "There is no other way but to study.", "ja": "勉強するほかに道はありません。", "ms": "Peperiksaan itu esok"}, "wrong": [["adalah", "only_word"], ["bukannya", "not_but"]]},
+        {"gap": ["Cita-cita saya ", "ialah", " menjadi doktor."], "meaning": {"en": "My ambition is to be a doctor.", "ja": "私の夢は医者になることです。", "ms": "Saya suka menolong orang yang sakit"}, "wrong": [["melainkan", "is_word"], ["bukannya", "not_but"]]},
+        {"gap": ["Yang penting bukannya markah, ", "tetapi", " usaha."], "meaning": {"en": "What is important isn't the marks but the effort.", "ja": "大事なのは点数ではなく、努力です。", "ms": "Kata-kata itu ditulis di dinding kelas"}, "wrong": [["melainkan", "not_but"], ["ialah", "not_but"]]},
+        {"gap": ["Kehadiran ", "adalah", " wajib."], "meaning": {"en": "Attendance is compulsory.", "ja": "出席は必須です。", "ms": "Sila datang setiap minggu"}, "wrong": [["ialah", "is_word"], ["melainkan", "only_word"]]},
+        {"gap": ["Dia ", "tidak", " minum apa-apa melainkan air kosong."], "meaning": {"en": "She drinks nothing but plain water.", "ja": "彼女は水しか飲みません。", "ms": "Tiada kopi, tiada teh"}, "wrong": [["ialah", "only_word"], ["adalah", "only_word"]]},
+        {"gap": ["Mata pelajaran kegemaran saya ", "ialah", " seni."], "meaning": {"en": "My favourite subject is art.", "ja": "私の好きな科目は美術です。", "ms": "Saya boleh melukis sepanjang hari"}, "wrong": [["adalah", "is_word"], ["demi", "purpose"]]},
+        {"gap": ["Biasiswa ini ", "adalah", " untuk anak petani."], "meaning": {"en": "This scholarship is for farmers' children.", "ja": "この奨学金は農家の子供のためのものです。", "ms": "Ayah mereka bekerja di kebun"}, "wrong": [["ialah", "is_word"], ["agar", "purpose"]]},
+        {"gap": ["Buku itu bukannya mahal, tetapi ", "susah dicari", "."], "meaning": {"en": "The book isn't expensive, but it's hard to find.", "ja": "その本は高いのではなく、見つけにくいのです。", "ms": "Saya sudah pergi ke lima buah kedai"}, "wrong": [["murah", "not_but"], ["tidak mahal", "not_but"]]},
+        {"gap": ["Cikgu tidak memberi kerja rumah ", "melainkan", " pada hari Jumaat."], "meaning": {"en": "The teacher gives no homework except on Fridays.", "ja": "先生は金曜日以外、宿題を出しません。", "ms": "Pada hari lain, kami boleh bermain"}, "wrong": [["adalah", "only_word"], ["agar", "purpose"]]},
+        {"gap": ["Saya bukannya gagal, tetapi ", "belum berjaya", "."], "meaning": {"en": "I haven't failed; I just haven't succeeded yet.", "ja": "私は失敗したのではなく、まだ成功していないだけです。", "ms": "Saya akan cuba sekali lagi"}, "wrong": [["sudah gagal", "not_but"], ["tidak lulus", "not_but"]]},
+        {"gap": ["Orang yang menang itu ", "ialah", " adik saya."], "meaning": {"en": "The person who won is my little brother.", "ja": "優勝したのは私の弟です。", "ms": "Muka kami serupa"}, "wrong": [["adalah", "is_word"], ["melainkan", "only_word"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "demi, agar, dengan teliti, dari segi",
+      "about": {"en": "Why and how you study", "ja": "なぜ、どのように学ぶか", "ms": "Mengapa dan bagaimana belajar"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "demi + noun · agar + sentence · dengan + teliti / yakin / fasih · dari segi + noun · terutamanya",
+      "example": 0,
+      "notes": [{"en": "«agar» and «supaya» mean the same. «agar» sounds a little more written.", "ja": "«agar» と «supaya» は同じ意味。«agar» は少し書き言葉です。", "ms": "«agar» dan «supaya» sama makna. «agar» lebih biasa dalam tulisan."}, {"en": "«demi» is strong: you give up something for it. For everyday things, use «untuk».", "ja": "«demi» は強い言葉で、何かを犠牲にする感じ。普段は «untuk» です。", "ms": "«demi» kuat maknanya: ada sesuatu yang dikorbankan. Untuk perkara biasa, guna «untuk»."}],
+      "decoys": ["untuk", "sangat"],
+      "items": [
+        {"gap": ["Saya mencatat ", "agar", " tidak lupa."], "meaning": {"en": "I take notes so that I don't forget.", "ja": "忘れないようにメモを取ります。", "ms": "Buku nota saya sudah penuh"}, "wrong": [["demi", "purpose"], ["ialah", "is_word"]]},
+        {"gap": ["Dia bekerja keras ", "demi", " masa depan anaknya."], "meaning": {"en": "She works hard for her child's future.", "ja": "彼女は子供の将来のために一生懸命働いています。", "ms": "Dia ada dua pekerjaan"}, "wrong": [["agar", "purpose"], ["melainkan", "only_word"]]},
+        {"gap": ["Baca soalan ", "dengan teliti", "."], "meaning": {"en": "Read the questions carefully.", "ja": "問題を注意深く読んでください。", "ms": "Ada satu perkataan kecil: \"tidak\""}, "wrong": [["demi soalan", "dengan_word"], ["agar soalan", "dengan_word"]]},
+        {"gap": ["Dia bertutur bahasa Jepun dengan ", "fasih", "."], "meaning": {"en": "He speaks Japanese fluently.", "ja": "彼は日本語を流ちょうに話します。", "ms": "Orang Osaka pun ketawa mendengar ceritanya"}, "wrong": [["cita-cita", "dengan_word"], ["kamus", "dengan_word"]]},
+        {"gap": ["", "Dari segi", " harga, kolej ini lebih baik."], "meaning": {"en": "In terms of price, this college is better.", "ja": "値段の面では、このカレッジのほうがいいです。", "ms": "Yurannya dua ratus ringgit sahaja"}, "wrong": [["Agar", "purpose"], ["Melainkan", "only_word"]]},
+        {"gap": ["Semua orang gementar, ", "terutamanya", " saya."], "meaning": {"en": "Everyone was nervous, especially me.", "ja": "みんな緊張していました。特に私が。", "ms": "Tangan saya sejuk"}, "wrong": [["melainkan", "only_word"], ["agar", "purpose"]]},
+        {"gap": ["Guru bercakap perlahan-lahan ", "agar", " semua murid faham."], "meaning": {"en": "The teacher speaks slowly so that all the pupils understand.", "ja": "生徒全員が分かるように、先生はゆっくり話します。", "ms": "Ini kelas asas"}, "wrong": [["demi", "purpose"], ["bukannya", "not_but"]]},
+        {"gap": ["", "Demi", " keluarganya, dia belajar pada waktu malam."], "meaning": {"en": "For his family, he studies at night.", "ja": "家族のために、彼は夜勉強しています。", "ms": "Pada waktu siang, dia bekerja di kilang"}, "wrong": [["Agar", "purpose"], ["Ialah", "is_word"]]},
+        {"gap": ["Mereka belajar dengan ", "bersungguh-sungguh", "."], "meaning": {"en": "They study in earnest.", "ja": "彼らは一生懸命勉強しています。", "ms": "Pada pukul dua belas malam, mereka masih membaca"}, "wrong": [["peperiksaan", "dengan_word"], ["kelayakan", "dengan_word"]]},
+        {"gap": ["Dia menjawab dengan ", "yakin", "."], "meaning": {"en": "She answered with confidence.", "ja": "彼女は自信を持って答えました。", "ms": "Suaranya kuat dan dia tersenyum"}, "wrong": [["gagal", "win_lose"], ["semangatnya itu", "dengan_word"]]},
+        {"gap": ["Duduk di hadapan ", "agar", " dapat mendengar."], "meaning": {"en": "Sit at the front so that you can hear.", "ja": "聞こえるように前に座りなさい。", "ms": "Pensyarah itu bercakap perlahan"}, "wrong": [["demi", "purpose"], ["ialah", "is_word"]]},
+        {"gap": ["Dari segi ", "kosa kata", ", awak sudah lebih baik."], "meaning": {"en": "In terms of vocabulary, you're better already.", "ja": "語彙の面では、もう良くなりましたね。", "ms": "Sekarang awak tahu dua ribu perkataan"}, "wrong": [["melainkan", "only_word"], ["agar", "purpose"]]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "kekuatan, menghafal, lulus, ketinggalan",
+      "about": {"en": "How study goes", "ja": "勉強の進み具合", "ms": "Belajar dan hasilnya"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "kuat → kekuatan · lemah → kelemahan · boleh → kebolehan · hadir → kehadiran · didik → pendidikan · menghafal, mencatat, mengulang kaji · lulus / gagal, menang / kalah",
+      "example": 0,
+      "notes": [{"en": "«ketinggalan» has two uses: «ketinggalan bas» (miss the bus) and «ketinggalan dalam pelajaran» (fall behind in lessons).", "ja": "«ketinggalan» は二通り：«ketinggalan bas»（バスに乗り遅れる）、«ketinggalan dalam pelajaran»（勉強で遅れる）。", "ms": "«ketinggalan bas» dan «ketinggalan dalam pelajaran»."}, {"en": "«lulus» is to pass. «meluluskan» (chapter 21) is to approve: «Bos meluluskan cuti saya».", "ja": "«lulus» は「合格する」、«meluluskan»（21課）は「承認する」。", "ms": "«lulus» dalam peperiksaan; «meluluskan» cuti (bab 21)."}],
+      "decoys": ["itu", "ada"],
+      "items": [
+        {"gap": ["", "Kekuatan", " saya ialah saya tidak mudah putus asa."], "meaning": {"en": "My strength is that I don't give up easily.", "ja": "私の長所は、簡単にあきらめないことです。", "ms": "Saya sudah cuba lima kali"}, "wrong": [["Kuat", "noun_form"], ["Kelemahan", "win_lose"]]},
+        {"gap": ["", "Kehadiran", " saya seratus peratus."], "meaning": {"en": "My attendance is a hundred per cent.", "ja": "私の出席率は100パーセントです。", "ms": "Saya tidak pernah bercuti"}, "wrong": [["Hadir", "noun_form"], ["Menghadiri", "noun_form"]]},
+        {"gap": ["Saya perlu ", "menghafal", " sepuluh ayat untuk esok."], "meaning": {"en": "I have to memorise ten sentences for tomorrow.", "ja": "明日までに10の文を暗記しなければなりません。", "ms": "Saya menyebutnya di dalam bilik mandi"}, "wrong": [["menterjemahkan", "study_verb"], ["menang", "win_lose"]]},
+        {"gap": ["Dia ", "lulus", " ujian memandu pada kali kelima!"], "meaning": {"en": "He passed the driving test on the fifth try!", "ja": "彼は5回目で運転の試験に合格しました！", "ms": "Seluruh keluarganya gembira"}, "wrong": [["gagal", "win_lose"], ["ketinggalan", "win_lose"]]},
+        {"gap": ["Boleh awak ", "menterjemahkan", " surat ini ke bahasa Inggeris?"], "meaning": {"en": "Could you translate this letter into English?", "ja": "この手紙を英語に訳してもらえますか。", "ms": "Bos saya tidak faham bahasa Melayu"}, "wrong": [["menghafal", "study_verb"], ["mengulang kaji", "study_verb"]]},
+        {"gap": ["Saya sakit seminggu dan ", "ketinggalan", " dalam pelajaran."], "meaning": {"en": "I was ill for a week and fell behind in my lessons.", "ja": "1週間病気で、授業に遅れてしまいました。", "ms": "Sekarang mereka sudah sampai muka surat empat puluh"}, "wrong": [["cemerlang", "win_lose"], ["menang", "win_lose"]]},
+        {"gap": ["Pasukan kami ", "kalah", " lima kosong."], "meaning": {"en": "Our team lost five nil.", "ja": "私たちのチームは5対0で負けました。", "ms": "Kami balik tanpa bercakap"}, "wrong": [["menang", "win_lose"], ["lulus", "win_lose"]]},
+        {"gap": ["", "Pendidikan", " adalah penting untuk masa depan."], "meaning": {"en": "Education is important for the future.", "ja": "教育は将来のために大切です。", "ms": "Ibu saya menjual cincinnya untuk kami"}, "wrong": [["Mendidik", "noun_form"], ["Mengajar", "noun_form"]]},
+        {"gap": ["Peperiksaan itu esok, jadi saya ", "mengulang kaji", " malam ini."], "meaning": {"en": "The exam is tomorrow, so I'm revising tonight.", "ja": "試験は明日なので、今夜は復習します。", "ms": "Saya membuka semua nota lama saya"}, "wrong": [["melanjutkan", "study_verb"], ["membayangkan", "study_verb"]]},
+        {"gap": ["Kursus ini memperbaiki ", "kebolehan", " menulis saya."], "meaning": {"en": "This course has improved my writing.", "ja": "このコースで書く力が良くなりました。", "ms": "Dahulu, saya hanya tahu menulis nama saya"}, "wrong": [["boleh", "noun_form"], ["kehadiran", "study_verb"]]},
+        {"gap": ["Dia mahu ", "melanjutkan", " pelajaran di Jepun."], "meaning": {"en": "He wants to continue his studies in Japan.", "ja": "彼は日本に進学したいと思っています。", "ms": "Dia sudah lulus sekolah menengah"}, "wrong": [["menghafal", "study_verb"], ["mencatat", "study_verb"]]},
+        {"gap": ["Saya tidak ", "hadir", " semalam kerana demam."], "meaning": {"en": "I wasn't in class yesterday because I had a fever.", "ja": "昨日は熱で欠席しました。", "ms": "Cikgu menulis nama saya di dalam buku kecilnya"}, "wrong": [["kehadiran", "root_form"], ["kelemahan", "root_form"]]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2371 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c28",
+  "chapter": 28,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "They asked us to keep the noise down",
+    "ja": "静かにするように頼まれました",
+    "ms": "Mereka meminta kami supaya jangan bising"
+  },
+  "can": {
+    "en": "Talk to your neighbours about noise, pests and shared places, suggest what to do, and understand a notice or a short local news story.",
+    "ja": "騒音や害虫、共用の場所について近所の人と話し、どうするか提案し、お知らせや短い地域のニュースを理解することができます。",
+    "ms": "Bercakap dengan jiran tentang bunyi bising, haiwan perosak dan tempat bersama, mencadangkan tindakan, dan memahami notis atau berita setempat yang pendek."
+  },
+  "cards": [
+    {
+      "id": "en-c28-001",
+      "text": "community",
+      "pos": "noun",
+      "meaning": {
+        "en": "The people who live in one area, as a group.",
+        "ja": "地域社会・コミュニティー",
+        "ms": "komuniti"
+      },
+      "near": [
+        "association",
+        "committee",
+        "council"
+      ]
+    },
+    {
+      "id": "en-c28-002",
+      "text": "committee",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small group that makes decisions for a bigger group.",
+        "ja": "委員会",
+        "ms": "jawatankuasa"
+      },
+      "near": [
+        "community",
+        "association",
+        "council"
+      ]
+    },
+    {
+      "id": "en-c28-003",
+      "text": "volunteer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who works for free because they want to help.",
+        "ja": "ボランティア",
+        "ms": "sukarelawan"
+      }
+    },
+    {
+      "id": "en-c28-004",
+      "text": "association",
+      "pos": "noun",
+      "meaning": {
+        "en": "A group of people with the same interest: a residents' association.",
+        "ja": "協会・会",
+        "ms": "persatuan"
+      },
+      "near": [
+        "community",
+        "committee",
+        "council"
+      ]
+    },
+    {
+      "id": "en-c28-005",
+      "text": "district",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a city or a country.",
+        "ja": "地区",
+        "ms": "daerah"
+      },
+      "near": [
+        "suburb"
+      ]
+    },
+    {
+      "id": "en-c28-006",
+      "text": "suburb",
+      "pos": "noun",
+      "meaning": {
+        "en": "An area of houses outside the middle of a city.",
+        "ja": "郊外",
+        "ms": "pinggir bandar"
+      },
+      "near": [
+        "district"
+      ]
+    },
+    {
+      "id": "en-c28-007",
+      "text": "council",
+      "pos": "noun",
+      "meaning": {
+        "en": "The people who manage a town.",
+        "ja": "（市・町の）議会・役所",
+        "ms": "majlis (bandar)"
+      },
+      "near": [
+        "community",
+        "association",
+        "committee"
+      ]
+    },
+    {
+      "id": "en-c28-008",
+      "text": "mayor",
+      "pos": "noun",
+      "meaning": {
+        "en": "The leader of a town or city.",
+        "ja": "市長・町長",
+        "ms": "datuk bandar"
+      }
+    },
+    {
+      "id": "en-c28-009",
+      "text": "pavement",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of the street where you walk.",
+        "ja": "歩道",
+        "ms": "kaki lima, laluan pejalan kaki"
+      },
+      "note": {
+        "en": "In American English it is sidewalk.",
+        "ja": "アメリカ英語では sidewalk と言います。",
+        "ms": "Dalam bahasa Inggeris Amerika: sidewalk."
+      },
+      "near": [
+        "zebra crossing",
+        "roundabout",
+        "junction"
+      ]
+    },
+    {
+      "id": "en-c28-010",
+      "text": "zebra crossing",
+      "pos": "noun",
+      "meaning": {
+        "en": "The black and white lines where you cross the road.",
+        "ja": "横断歩道",
+        "ms": "lintasan zebra"
+      },
+      "near": [
+        "pavement",
+        "roundabout",
+        "junction"
+      ]
+    },
+    {
+      "id": "en-c28-011",
+      "text": "bench",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long seat in a park.",
+        "ja": "ベンチ",
+        "ms": "bangku"
+      }
+    },
+    {
+      "id": "en-c28-012",
+      "text": "fountain",
+      "pos": "noun",
+      "meaning": {
+        "en": "It throws water up into the air in a park.",
+        "ja": "噴水",
+        "ms": "air pancut"
+      }
+    },
+    {
+      "id": "en-c28-013",
+      "text": "fence",
+      "pos": "noun",
+      "meaning": {
+        "en": "It goes around a garden or a house. It is lower than a wall.",
+        "ja": "柵・フェンス",
+        "ms": "pagar"
+      }
+    },
+    {
+      "id": "en-c28-014",
+      "text": "drain",
+      "pos": "noun",
+      "meaning": {
+        "en": "Rain water runs away through it.",
+        "ja": "排水溝",
+        "ms": "longkang"
+      },
+      "near": [
+        "gutter"
+      ]
+    },
+    {
+      "id": "en-c28-015",
+      "text": "junction",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where two roads meet.",
+        "ja": "交差点",
+        "ms": "persimpangan"
+      },
+      "near": [
+        "pavement",
+        "zebra crossing",
+        "roundabout"
+      ]
+    },
+    {
+      "id": "en-c28-016",
+      "text": "roundabout",
+      "pos": "noun",
+      "meaning": {
+        "en": "A round junction. Cars drive around it.",
+        "ja": "環状交差点・ロータリー",
+        "ms": "bulatan (jalan)"
+      },
+      "near": [
+        "pavement",
+        "zebra crossing",
+        "junction"
+      ]
+    },
+    {
+      "id": "en-c28-017",
+      "text": "landmark",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something easy to see and recognise that helps people find a place.",
+        "ja": "目印、ランドマーク",
+        "ms": "mercu tanda"
+      }
+    },
+    {
+      "id": "en-c28-018",
+      "text": "traffic jam",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long line of cars that can't move.",
+        "ja": "渋滞",
+        "ms": "kesesakan lalu lintas"
+      }
+    },
+    {
+      "id": "en-c28-019",
+      "text": "litter",
+      "pos": "noun",
+      "meaning": {
+        "en": "Rubbish that people drop in the street.",
+        "ja": "（道などに捨てられた）ごみ",
+        "ms": "sampah sarap"
+      },
+      "near": [
+        "mess"
+      ]
+    },
+    {
+      "id": "en-c28-020",
+      "text": "vandalism",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people break things in public places for fun.",
+        "ja": "公共物を壊すこと",
+        "ms": "vandalisme"
+      },
+      "near": [
+        "crime"
+      ]
+    },
+    {
+      "id": "en-c28-021",
+      "text": "burglar",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thief who gets into houses.",
+        "ja": "空き巣・泥棒",
+        "ms": "pencuri (rumah)"
+      },
+      "near": [
+        "burglary",
+        "crime"
+      ]
+    },
+    {
+      "id": "en-c28-022",
+      "text": "burglary",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a thief gets into a house and steals things.",
+        "ja": "空き巣（の被害）",
+        "ms": "kecurian (di rumah)"
+      },
+      "near": [
+        "burglar",
+        "crime"
+      ]
+    },
+    {
+      "id": "en-c28-023",
+      "text": "security camera",
+      "pos": "noun",
+      "meaning": {
+        "en": "It watches a door or a car park all day.",
+        "ja": "防犯カメラ",
+        "ms": "kamera keselamatan"
+      }
+    },
+    {
+      "id": "en-c28-024",
+      "text": "patrol",
+      "pos": "noun",
+      "meaning": {
+        "en": "When guards walk around an area to keep it safe.",
+        "ja": "見回り・巡回",
+        "ms": "rondaan"
+      }
+    },
+    {
+      "id": "en-c28-025",
+      "text": "crime",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that is against the law, like stealing.",
+        "ja": "犯罪",
+        "ms": "jenayah"
+      },
+      "near": [
+        "burglar",
+        "burglary",
+        "vandalism"
+      ]
+    },
+    {
+      "id": "en-c28-026",
+      "text": "complaint",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you say or write when you aren't happy with something.",
+        "ja": "苦情",
+        "ms": "aduan"
+      },
+      "note": {
+        "en": "complain (Ch12) is the verb: “We complained, but nobody read our complaint.”",
+        "ja": "動詞は complain です：We complained, but nobody read our complaint.",
+        "ms": "Kata kerjanya complain: “We complained, but nobody read our complaint.”"
+      },
+      "near": [
+        "petition"
+      ]
+    },
+    {
+      "id": "en-c28-027",
+      "text": "petition",
+      "pos": "noun",
+      "meaning": {
+        "en": "A letter that many people sign to ask for a change.",
+        "ja": "署名・嘆願書",
+        "ms": "petisyen"
+      },
+      "near": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "en-c28-028",
+      "text": "campaign",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plan of many actions with one goal: a safety campaign.",
+        "ja": "キャンペーン・運動",
+        "ms": "kempen"
+      }
+    },
+    {
+      "id": "en-c28-029",
+      "text": "poster",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big picture or notice on a wall.",
+        "ja": "ポスター",
+        "ms": "poster"
+      },
+      "near": [
+        "banner"
+      ]
+    },
+    {
+      "id": "en-c28-030",
+      "text": "banner",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long piece of cloth with big words on it.",
+        "ja": "横断幕",
+        "ms": "kain rentang"
+      },
+      "near": [
+        "poster"
+      ]
+    },
+    {
+      "id": "en-c28-031",
+      "text": "participant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who takes part in something.",
+        "ja": "参加者",
+        "ms": "peserta"
+      },
+      "near": [
+        "pedestrian",
+        "cyclist"
+      ]
+    },
+    {
+      "id": "en-c28-032",
+      "text": "sponsor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company that pays for an event and gets its name on the poster.",
+        "ja": "スポンサー",
+        "ms": "penaja"
+      }
+    },
+    {
+      "id": "en-c28-033",
+      "text": "stray",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A stray cat or dog has no home.",
+        "ja": "野良の",
+        "ms": "terbiar, liar (haiwan)"
+      }
+    },
+    {
+      "id": "en-c28-034",
+      "text": "pest",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small animal that people don't want in the house.",
+        "ja": "害虫・害獣",
+        "ms": "haiwan perosak"
+      },
+      "near": [
+        "rat"
+      ]
+    },
+    {
+      "id": "en-c28-035",
+      "text": "mosquito",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small insect that bites you and flies at night, or by day.",
+        "ja": "蚊",
+        "ms": "nyamuk"
+      },
+      "forms": [
+        "mosquitoes"
+      ],
+      "near": [
+        "cockroach"
+      ]
+    },
+    {
+      "id": "en-c28-036",
+      "text": "cockroach",
+      "pos": "noun",
+      "meaning": {
+        "en": "A brown insect that lives in dirty kitchens.",
+        "ja": "ゴキブリ",
+        "ms": "lipas"
+      },
+      "forms": [
+        "cockroaches"
+      ],
+      "near": [
+        "mosquito"
+      ]
+    },
+    {
+      "id": "en-c28-037",
+      "text": "rat",
+      "pos": "noun",
+      "meaning": {
+        "en": "Like a mouse, but bigger. It lives in drains.",
+        "ja": "ネズミ",
+        "ms": "tikus"
+      },
+      "near": [
+        "pest"
+      ]
+    },
+    {
+      "id": "en-c28-038",
+      "text": "dengue",
+      "pos": "noun",
+      "meaning": {
+        "en": "An illness that mosquitoes carry. You get a high fever.",
+        "ja": "デング熱",
+        "ms": "denggi"
+      }
+    },
+    {
+      "id": "en-c28-039",
+      "text": "dust",
+      "pos": "noun",
+      "meaning": {
+        "en": "Dry, fine dirt. You see it on old shelves.",
+        "ja": "ほこり",
+        "ms": "habuk"
+      }
+    },
+    {
+      "id": "en-c28-040",
+      "text": "smell",
+      "pos": "noun",
+      "meaning": {
+        "en": "What your nose tells you about a thing.",
+        "ja": "におい",
+        "ms": "bau"
+      },
+      "forms": [
+        "smells",
+        "smelt",
+        "smelled",
+        "smelling"
+      ],
+      "note": {
+        "en": "It is a verb, too: “It smells good.” “Can you smell smoke?”",
+        "ja": "動詞にもなります：It smells good. / Can you smell smoke?",
+        "ms": "Juga kata kerja: “It smells good.” “Can you smell smoke?”"
+      }
+    },
+    {
+      "id": "en-c28-041",
+      "text": "shelter",
+      "pos": "noun",
+      "meaning": {
+        "en": "A safe place, out of the rain or for animals.",
+        "ja": "避難所・雨宿りの場所・保護施設",
+        "ms": "tempat perlindungan"
+      }
+    },
+    {
+      "id": "en-c28-042",
+      "text": "gutter",
+      "pos": "noun",
+      "meaning": {
+        "en": "The small drain along the edge of a roof or a street.",
+        "ja": "雨どい・側溝",
+        "ms": "saluran air hujan"
+      },
+      "near": [
+        "drain"
+      ]
+    },
+    {
+      "id": "en-c28-043",
+      "text": "plant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A living thing with leaves that grows in the ground.",
+        "ja": "植物",
+        "ms": "tumbuhan"
+      },
+      "forms": [
+        "plants",
+        "planted",
+        "planting"
+      ],
+      "note": {
+        "en": "Also a verb: to plant a tree.",
+        "ja": "動詞にもなります：to plant a tree（木を植える）。",
+        "ms": "Juga kata kerja: to plant a tree = menanam pokok."
+      },
+      "near": [
+        "bush",
+        "grass"
+      ]
+    },
+    {
+      "id": "en-c28-044",
+      "text": "bath",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wash your whole body in it.",
+        "ja": "浴槽・風呂",
+        "ms": "tab mandi"
+      }
+    },
+    {
+      "id": "en-c28-045",
+      "text": "monkey",
+      "pos": "noun",
+      "meaning": {
+        "en": "A clever animal that lives in trees. It loves bananas.",
+        "ja": "猿",
+        "ms": "monyet"
+      }
+    },
+    {
+      "id": "en-c28-046",
+      "text": "bush",
+      "pos": "noun",
+      "meaning": {
+        "en": "Like a tree, but low and wide.",
+        "ja": "低木・茂み",
+        "ms": "pokok renek"
+      },
+      "forms": [
+        "bushes"
+      ],
+      "near": [
+        "plant",
+        "grass"
+      ]
+    },
+    {
+      "id": "en-c28-047",
+      "text": "grass",
+      "pos": "noun",
+      "meaning": {
+        "en": "The green plant that covers a garden or a football field.",
+        "ja": "草・芝生",
+        "ms": "rumput"
+      },
+      "near": [
+        "plant",
+        "bush",
+        "ground"
+      ]
+    },
+    {
+      "id": "en-c28-048",
+      "text": "leaf",
+      "pos": "noun",
+      "meaning": {
+        "en": "The flat, green part of a plant.",
+        "ja": "葉",
+        "ms": "daun"
+      },
+      "forms": [
+        "leaves"
+      ]
+    },
+    {
+      "id": "en-c28-049",
+      "text": "bird",
+      "pos": "noun",
+      "meaning": {
+        "en": "An animal that can fly.",
+        "ja": "鳥",
+        "ms": "burung"
+      }
+    },
+    {
+      "id": "en-c28-050",
+      "text": "snake",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long animal with no legs.",
+        "ja": "蛇",
+        "ms": "ular"
+      }
+    },
+    {
+      "id": "en-c28-051",
+      "text": "stone",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small piece of rock.",
+        "ja": "石",
+        "ms": "batu"
+      },
+      "near": [
+        "wood"
+      ]
+    },
+    {
+      "id": "en-c28-052",
+      "text": "hole",
+      "pos": "noun",
+      "meaning": {
+        "en": "An empty space in something: a hole in the road.",
+        "ja": "穴",
+        "ms": "lubang"
+      }
+    },
+    {
+      "id": "en-c28-053",
+      "text": "ground",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you stand on when you are outside.",
+        "ja": "地面",
+        "ms": "tanah"
+      },
+      "near": [
+        "grass"
+      ]
+    },
+    {
+      "id": "en-c28-054",
+      "text": "wood",
+      "pos": "noun",
+      "meaning": {
+        "en": "Tables, doors and old boats are made of it.",
+        "ja": "木材・木",
+        "ms": "kayu"
+      },
+      "near": [
+        "stone"
+      ]
+    },
+    {
+      "id": "en-c28-055",
+      "text": "bell",
+      "pos": "noun",
+      "meaning": {
+        "en": "You ring it at the door.",
+        "ja": "ベル・鐘",
+        "ms": "loceng"
+      }
+    },
+    {
+      "id": "en-c28-056",
+      "text": "voice",
+      "pos": "noun",
+      "meaning": {
+        "en": "The sound that you make when you speak.",
+        "ja": "声",
+        "ms": "suara"
+      }
+    },
+    {
+      "id": "en-c28-057",
+      "text": "everybody",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "All the people. It means the same as everyone.",
+        "ja": "みんな・全員",
+        "ms": "semua orang"
+      }
+    },
+    {
+      "id": "en-c28-058",
+      "text": "harmony",
+      "pos": "noun",
+      "meaning": {
+        "en": "When different people live together in peace.",
+        "ja": "調和",
+        "ms": "keharmonian"
+      },
+      "near": [
+        "cooperation"
+      ]
+    },
+    {
+      "id": "en-c28-059",
+      "text": "cooperation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Working together to do something.",
+        "ja": "協力",
+        "ms": "kerjasama"
+      },
+      "near": [
+        "harmony"
+      ]
+    },
+    {
+      "id": "en-c28-060",
+      "text": "newcomer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who has just arrived in a place.",
+        "ja": "新しく来た人",
+        "ms": "orang baharu"
+      }
+    },
+    {
+      "id": "en-c28-061",
+      "text": "pedestrian",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who is walking in the street.",
+        "ja": "歩行者",
+        "ms": "pejalan kaki"
+      },
+      "near": [
+        "cyclist",
+        "participant"
+      ]
+    },
+    {
+      "id": "en-c28-062",
+      "text": "cyclist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person on a bicycle.",
+        "ja": "自転車に乗る人",
+        "ms": "penunggang basikal"
+      },
+      "near": [
+        "pedestrian",
+        "participant"
+      ]
+    },
+    {
+      "id": "en-c28-063",
+      "text": "activity",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you do for fun or in a group.",
+        "ja": "活動",
+        "ms": "aktiviti"
+      },
+      "near": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "en-c28-064",
+      "text": "corner shop",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small shop near your house.",
+        "ja": "（近所の）小さな店",
+        "ms": "kedai runcit"
+      }
+    },
+    {
+      "id": "en-c28-065",
+      "text": "trouble",
+      "pos": "noun",
+      "meaning": {
+        "en": "Problems: to be in trouble, to cause trouble.",
+        "ja": "困ったこと・面倒",
+        "ms": "masalah, kesusahan"
+      }
+    },
+    {
+      "id": "en-c28-066",
+      "text": "mess",
+      "pos": "noun",
+      "meaning": {
+        "en": "When everything is in the wrong place.",
+        "ja": "散らかった状態",
+        "ms": "keadaan bersepah"
+      },
+      "near": [
+        "litter"
+      ]
+    },
+    {
+      "id": "en-c28-067",
+      "text": "atmosphere",
+      "pos": "noun",
+      "meaning": {
+        "en": "The feeling of a place.",
+        "ja": "雰囲気",
+        "ms": "suasana"
+      }
+    },
+    {
+      "id": "en-c28-068",
+      "text": "celebration",
+      "pos": "noun",
+      "meaning": {
+        "en": "A party for a special day.",
+        "ja": "お祝い",
+        "ms": "sambutan, perayaan"
+      },
+      "near": [
+        "activity"
+      ]
+    },
+    {
+      "id": "en-c28-069",
+      "text": "gather",
+      "pos": "verb",
+      "meaning": {
+        "en": "To come together in one place.",
+        "ja": "集まる",
+        "ms": "berkumpul"
+      }
+    },
+    {
+      "id": "en-c28-070",
+      "text": "join in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start doing something with other people.",
+        "ja": "（活動に）加わる",
+        "ms": "turut serta"
+      }
+    },
+    {
+      "id": "en-c28-071",
+      "text": "get rid of",
+      "pos": "verb",
+      "meaning": {
+        "en": "To throw something away or make it go away.",
+        "ja": "〜を処分する・追い払う",
+        "ms": "membuang, menghapuskan"
+      },
+      "forms": [
+        "gets rid of",
+        "got rid of",
+        "getting rid of"
+      ],
+      "near": [
+        "throw away"
+      ]
+    },
+    {
+      "id": "en-c28-072",
+      "text": "throw away",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something in the bin.",
+        "ja": "捨てる",
+        "ms": "membuang"
+      },
+      "forms": [
+        "throws away",
+        "threw away",
+        "thrown away",
+        "throwing away"
+      ],
+      "near": [
+        "get rid of"
+      ]
+    },
+    {
+      "id": "en-c28-073",
+      "text": "tidy up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put things back in the right place.",
+        "ja": "片付ける",
+        "ms": "mengemas"
+      },
+      "forms": [
+        "tidies up",
+        "tidied up",
+        "tidying up"
+      ]
+    },
+    {
+      "id": "en-c28-074",
+      "text": "put up with",
+      "pos": "verb",
+      "meaning": {
+        "en": "To accept something bad and not complain.",
+        "ja": "〜を我慢する",
+        "ms": "bersabar dengan, tahan"
+      },
+      "forms": [
+        "puts up with",
+        "putting up with"
+      ]
+    },
+    {
+      "id": "en-c28-075",
+      "text": "disturb",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make it hard for somebody to work, rest or sleep.",
+        "ja": "邪魔をする",
+        "ms": "mengganggu"
+      },
+      "near": [
+        "annoy"
+      ]
+    },
+    {
+      "id": "en-c28-076",
+      "text": "annoy",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make somebody a little angry.",
+        "ja": "いらいらさせる",
+        "ms": "menjengkelkan"
+      },
+      "near": [
+        "disturb"
+      ]
+    },
+    {
+      "id": "en-c28-077",
+      "text": "bark",
+      "pos": "verb",
+      "meaning": {
+        "en": "(Of a dog) to make its loud, short sound.",
+        "ja": "ほえる",
+        "ms": "menyalak"
+      }
+    },
+    {
+      "id": "en-c28-078",
+      "text": "pollute",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make air or water dirty.",
+        "ja": "汚染する",
+        "ms": "mencemarkan"
+      }
+    },
+    {
+      "id": "en-c28-079",
+      "text": "vote",
+      "pos": "verb",
+      "meaning": {
+        "en": "To choose a person or an idea by raising your hand or with a piece of paper.",
+        "ja": "投票する",
+        "ms": "mengundi"
+      }
+    },
+    {
+      "id": "en-c28-080",
+      "text": "object to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you don't agree with a plan.",
+        "ja": "〜に反対する",
+        "ms": "membantah"
+      }
+    },
+    {
+      "id": "en-c28-081",
+      "text": "request",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask for something. It is formal.",
+        "ja": "求める・要請する",
+        "ms": "meminta"
+      },
+      "near": [
+        "recommend"
+      ]
+    },
+    {
+      "id": "en-c28-082",
+      "text": "recommend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that something is good, or that somebody should do it.",
+        "ja": "勧める",
+        "ms": "mengesyorkan"
+      },
+      "near": [
+        "request"
+      ]
+    },
+    {
+      "id": "en-c28-083",
+      "text": "greet",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say hello to somebody.",
+        "ja": "挨拶する",
+        "ms": "menyapa"
+      }
+    },
+    {
+      "id": "en-c28-084",
+      "text": "look out for",
+      "pos": "verb",
+      "meaning": {
+        "en": "To watch carefully so that you see something, or so that somebody is safe.",
+        "ja": "〜に気をつける・〜を気にかける",
+        "ms": "berjaga-jaga, menjaga"
+      },
+      "forms": [
+        "looks out for",
+        "looked out for",
+        "looking out for"
+      ],
+      "near": [
+        "keep an eye on"
+      ]
+    },
+    {
+      "id": "en-c28-085",
+      "text": "keep an eye on",
+      "pos": "verb",
+      "meaning": {
+        "en": "To watch something so that it stays safe.",
+        "ja": "〜を見守る・見張る",
+        "ms": "mengawasi"
+      },
+      "forms": [
+        "keeps an eye on",
+        "kept an eye on",
+        "keeping an eye on"
+      ],
+      "near": [
+        "look out for"
+      ]
+    },
+    {
+      "id": "en-c28-086",
+      "text": "keep down",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something stay low: keep the noise down.",
+        "ja": "（音などを）抑える",
+        "ms": "memperlahankan"
+      },
+      "forms": [
+        "keep the noise down",
+        "kept the noise down",
+        "keeping the noise down",
+        "keep it down",
+        "keep your voice down",
+        "keep our voices down"
+      ]
+    },
+    {
+      "id": "en-c28-087",
+      "text": "turn up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To arrive, often as a surprise. Also: to make the TV louder.",
+        "ja": "現れる・（音を）大きくする",
+        "ms": "muncul"
+      },
+      "forms": [
+        "turns up",
+        "turned up",
+        "turning up"
+      ],
+      "near": [
+        "drop by",
+        "bump into"
+      ]
+    },
+    {
+      "id": "en-c28-088",
+      "text": "drop by",
+      "pos": "verb",
+      "meaning": {
+        "en": "To visit somebody for a short time.",
+        "ja": "立ち寄る",
+        "ms": "singgah"
+      },
+      "forms": [
+        "drops by",
+        "dropped by",
+        "dropping by"
+      ],
+      "near": [
+        "turn up",
+        "bump into"
+      ]
+    },
+    {
+      "id": "en-c28-089",
+      "text": "bump into",
+      "pos": "verb",
+      "meaning": {
+        "en": "To meet somebody by chance.",
+        "ja": "偶然会う",
+        "ms": "terserempak dengan"
+      },
+      "forms": [
+        "bumps into",
+        "bumped into",
+        "bumping into"
+      ],
+      "near": [
+        "turn up",
+        "drop by"
+      ]
+    },
+    {
+      "id": "en-c28-090",
+      "text": "hand out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give one to each person.",
+        "ja": "配る",
+        "ms": "mengedarkan"
+      },
+      "forms": [
+        "hands out",
+        "handed out",
+        "handing out"
+      ]
+    },
+    {
+      "id": "en-c28-091",
+      "text": "spray",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send very small drops of water or medicine into the air.",
+        "ja": "噴霧する・スプレーする",
+        "ms": "menyembur"
+      }
+    },
+    {
+      "id": "en-c28-092",
+      "text": "touch",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put your hand on something.",
+        "ja": "触る",
+        "ms": "menyentuh"
+      }
+    },
+    {
+      "id": "en-c28-093",
+      "text": "push",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move a door or a chair away from you.",
+        "ja": "押す",
+        "ms": "menolak"
+      },
+      "near": [
+        "pull"
+      ]
+    },
+    {
+      "id": "en-c28-094",
+      "text": "pull",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move something towards you.",
+        "ja": "引く",
+        "ms": "menarik"
+      },
+      "near": [
+        "push"
+      ]
+    },
+    {
+      "id": "en-c28-095",
+      "text": "knock on",
+      "pos": "verb",
+      "meaning": {
+        "en": "To hit a door softly with your hand, so that somebody opens it.",
+        "ja": "（ドアを）ノックする",
+        "ms": "mengetuk"
+      },
+      "forms": [
+        "knocks on",
+        "knocked on",
+        "knocking on"
+      ]
+    },
+    {
+      "id": "en-c28-096",
+      "text": "shut",
+      "pos": "verb",
+      "meaning": {
+        "en": "To close.",
+        "ja": "閉める",
+        "ms": "menutup"
+      },
+      "forms": [
+        "shut",
+        "shutting"
+      ],
+      "near": [
+        "cover"
+      ]
+    },
+    {
+      "id": "en-c28-097",
+      "text": "hold",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep something in your hand.",
+        "ja": "持つ・抱える",
+        "ms": "memegang"
+      },
+      "forms": [
+        "held"
+      ]
+    },
+    {
+      "id": "en-c28-098",
+      "text": "handle",
+      "pos": "verb",
+      "meaning": {
+        "en": "To deal with something: handle a complaint.",
+        "ja": "処理する・対応する",
+        "ms": "mengendalikan"
+      }
+    },
+    {
+      "id": "en-c28-099",
+      "text": "cover",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something over a thing.",
+        "ja": "覆う・ふたをする",
+        "ms": "menutup (dengan sesuatu)"
+      },
+      "near": [
+        "shut"
+      ]
+    },
+    {
+      "id": "en-c28-100",
+      "text": "urban",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In or of a city.",
+        "ja": "都市の",
+        "ms": "bandar"
+      }
+    },
+    {
+      "id": "en-c28-101",
+      "text": "rural",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In or of the countryside.",
+        "ja": "田舎の",
+        "ms": "luar bandar"
+      }
+    },
+    {
+      "id": "en-c28-102",
+      "text": "tidy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With everything in the right place.",
+        "ja": "きちんと片付いた",
+        "ms": "kemas"
+      }
+    },
+    {
+      "id": "en-c28-103",
+      "text": "filthy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very dirty.",
+        "ja": "とても汚い",
+        "ms": "sangat kotor"
+      },
+      "near": [
+        "smelly"
+      ]
+    },
+    {
+      "id": "en-c28-104",
+      "text": "smelly",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a bad smell.",
+        "ja": "くさい",
+        "ms": "busuk"
+      },
+      "near": [
+        "filthy"
+      ]
+    },
+    {
+      "id": "en-c28-105",
+      "text": "lively",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Full of people, music and fun.",
+        "ja": "にぎやかな・活気のある",
+        "ms": "meriah"
+      }
+    },
+    {
+      "id": "en-c28-106",
+      "text": "dull",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Boring, or not bright.",
+        "ja": "退屈な・さえない",
+        "ms": "membosankan, suram"
+      }
+    },
+    {
+      "id": "en-c28-107",
+      "text": "considerate",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Always thinking about other people's feelings.",
+        "ja": "思いやりのある",
+        "ms": "bertimbang rasa"
+      },
+      "near": [
+        "welcoming"
+      ]
+    },
+    {
+      "id": "en-c28-108",
+      "text": "annoying",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Making you a little angry.",
+        "ja": "いらいらさせる・うっとうしい",
+        "ms": "menjengkelkan"
+      }
+    },
+    {
+      "id": "en-c28-109",
+      "text": "welcoming",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Friendly to visitors and newcomers.",
+        "ja": "温かく迎えてくれる",
+        "ms": "mesra"
+      },
+      "near": [
+        "considerate"
+      ]
+    },
+    {
+      "id": "en-c28-110",
+      "text": "multicultural",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With people from many cultures.",
+        "ja": "多文化の",
+        "ms": "berbilang budaya"
+      }
+    },
+    {
+      "id": "en-c28-111",
+      "text": "united",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Together, with one goal.",
+        "ja": "団結した",
+        "ms": "bersatu"
+      }
+    },
+    {
+      "id": "en-c28-112",
+      "text": "abandoned",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Left by its owner, and nobody uses it.",
+        "ja": "捨てられた・放置された",
+        "ms": "terbiar"
+      },
+      "near": [
+        "unsafe"
+      ]
+    },
+    {
+      "id": "en-c28-113",
+      "text": "unsafe",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Dangerous.",
+        "ja": "安全でない・危険な",
+        "ms": "tidak selamat"
+      },
+      "near": [
+        "abandoned"
+      ]
+    },
+    {
+      "id": "en-c28-114",
+      "text": "fair",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The same for everyone, with no tricks.",
+        "ja": "公平な",
+        "ms": "adil"
+      }
+    },
+    {
+      "id": "en-c28-115",
+      "text": "narrow",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not wide: a narrow road.",
+        "ja": "狭い・細い",
+        "ms": "sempit"
+      }
+    },
+    {
+      "id": "en-c28-116",
+      "text": "broad",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Wide: a broad street, broad shoulders.",
+        "ja": "広い・幅の広い",
+        "ms": "luas, lebar"
+      }
+    },
+    {
+      "id": "en-c28-117",
+      "text": "weird",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very strange.",
+        "ja": "変な・奇妙な",
+        "ms": "pelik"
+      },
+      "near": [
+        "crazy"
+      ]
+    },
+    {
+      "id": "en-c28-118",
+      "text": "crazy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not sensible at all.",
+        "ja": "ばかげた・とんでもない",
+        "ms": "gila"
+      },
+      "near": [
+        "weird"
+      ]
+    },
+    {
+      "id": "en-c28-119",
+      "text": "cool",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Great. Also: a little cold.",
+        "ja": "かっこいい・涼しい",
+        "ms": "hebat; sejuk"
+      }
+    },
+    {
+      "id": "en-c28-120",
+      "text": "active",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Doing a lot of things.",
+        "ja": "活動的な",
+        "ms": "aktif"
+      }
+    },
+    {
+      "id": "en-c28-121",
+      "text": "outdoors",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Outside, not in a building.",
+        "ja": "屋外で",
+        "ms": "di luar"
+      }
+    },
+    {
+      "id": "en-c28-122",
+      "text": "indoors",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Inside a building.",
+        "ja": "屋内で",
+        "ms": "di dalam"
+      }
+    },
+    {
+      "id": "en-c28-123",
+      "text": "easily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With no difficulty.",
+        "ja": "簡単に",
+        "ms": "dengan mudah"
+      }
+    },
+    {
+      "id": "en-c28-124",
+      "text": "hopefully",
+      "pos": "adverb",
+      "meaning": {
+        "en": "I hope that this will happen.",
+        "ja": "うまくいけば・できれば",
+        "ms": "semoga"
+      }
+    },
+    {
+      "id": "en-c28-125",
+      "text": "next door",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the next house or flat.",
+        "ja": "隣に・隣の家に",
+        "ms": "di sebelah"
+      }
+    },
+    {
+      "id": "en-c28-126",
+      "text": "beyond",
+      "pos": "preposition",
+      "meaning": {
+        "en": "On the other side of, and further than.",
+        "ja": "〜の向こうに",
+        "ms": "di sebalik"
+      },
+      "near": [
+        "across"
+      ]
+    },
+    {
+      "id": "en-c28-127",
+      "text": "across",
+      "pos": "preposition",
+      "meaning": {
+        "en": "From one side to the other.",
+        "ja": "〜を横切って・〜の向こう側に",
+        "ms": "merentasi, di seberang"
+      },
+      "near": [
+        "beyond"
+      ]
+    },
+    {
+      "id": "en-c28-128",
+      "text": "among",
+      "pos": "preposition",
+      "meaning": {
+        "en": "In the middle of three or more people or things.",
+        "ja": "〜の間に・〜の中に",
+        "ms": "di antara, dalam kalangan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c28-f01",
+      "pattern": "They asked / told / warned us (not) to ___.",
+      "sentences": [
+        {
+          "text": "They asked us to keep the noise down.",
+          "meaning": {
+            "en": "You had a party last night. There is a note on your door this morning.",
+            "ja": "静かにするように頼まれました。",
+            "ms": "Mereka meminta kami supaya jangan bising."
+          }
+        },
+        {
+          "text": "The guard told him not to block the gate.",
+          "meaning": {
+            "en": "A driver left his car in front of the entrance, just for a minute.",
+            "ja": "警備員は彼に、門の前をふさがないように言いました。",
+            "ms": "Pengawal itu menyuruhnya jangan menghalang pintu pagar."
+          }
+        },
+        {
+          "text": "We warned the children not to touch the stray dog.",
+          "meaning": {
+            "en": "It looks hungry and afraid, and it is standing near the bins.",
+            "ja": "子供たちに、その野良犬に触らないように注意しました。",
+            "ms": "Kami memberi amaran kepada kanak-kanak supaya jangan menyentuh anjing liar itu."
+          }
+        },
+        {
+          "text": "She asked me to keep an eye on her flat.",
+          "meaning": {
+            "en": "Your neighbour is flying to Osaka for two weeks.",
+            "ja": "彼女に、部屋を気にかけておいてほしいと頼まれました。",
+            "ms": "Dia meminta saya mengawasi flatnya."
+          }
+        },
+        {
+          "text": "The council has told everyone to throw away their old tyres.",
+          "meaning": {
+            "en": "There are too many mosquitoes in the area this month.",
+            "ja": "市は全員に、古いタイヤを捨てるように言っています。",
+            "ms": "Majlis bandar menyuruh semua orang membuang tayar lama masing-masing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f02",
+      "pattern": "I suggest ___ing. / I recommend that we ___.",
+      "sentences": [
+        {
+          "text": "I suggest talking to them first.",
+          "meaning": {
+            "en": "Your husband wants to call the police about the music next door.",
+            "ja": "まず本人たちと話すことを提案します。",
+            "ms": "Saya cadangkan kita bercakap dengan mereka dahulu."
+          }
+        },
+        {
+          "text": "I recommend that we put up a fence.",
+          "meaning": {
+            "en": "Dogs run through the community garden every night.",
+            "ja": "柵を立てることを勧めます。",
+            "ms": "Saya mengesyorkan supaya kita memasang pagar."
+          }
+        },
+        {
+          "text": "He suggested planting trees along the road.",
+          "meaning": {
+            "en": "The street is hot, grey and dull, and the council wants ideas.",
+            "ja": "彼は道沿いに木を植えることを提案しました。",
+            "ms": "Dia mencadangkan supaya pokok ditanam di sepanjang jalan itu."
+          }
+        },
+        {
+          "text": "I suggest keeping the windows shut tonight.",
+          "meaning": {
+            "en": "Workers are going to spray the drains at seven.",
+            "ja": "今夜は窓を閉めておくことをお勧めします。",
+            "ms": "Saya cadangkan tingkap ditutup malam ini."
+          }
+        },
+        {
+          "text": "The committee recommends that every block have two volunteers.",
+          "meaning": {
+            "en": "You read the last line of a notice about the community day.",
+            "ja": "委員会は、各棟に二人のボランティアを置くことを勧めています。",
+            "ms": "Jawatankuasa mengesyorkan supaya setiap blok mempunyai dua orang sukarelawan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f03",
+      "pattern": "___, isn't it? / ___, don't you?",
+      "sentences": [
+        {
+          "text": "This street is lively, isn't it?",
+          "meaning": {
+            "en": "You walk with a newcomer past the food stalls on a Friday night.",
+            "ja": "この通りはにぎやかですね。",
+            "ms": "Jalan ini meriah, bukan?"
+          }
+        },
+        {
+          "text": "You live next door, don't you?",
+          "meaning": {
+            "en": "You bump into somebody in the lift, and you know their face.",
+            "ja": "お隣にお住まいですよね。",
+            "ms": "Awak tinggal di sebelah, bukan?"
+          }
+        },
+        {
+          "text": "They didn't disturb you last night, did they?",
+          "meaning": {
+            "en": "Your children had friends over, and you meet the man from downstairs.",
+            "ja": "昨夜、うるさくありませんでしたよね。",
+            "ms": "Mereka tidak mengganggu encik malam tadi, bukan?"
+          }
+        },
+        {
+          "text": "We can plant flowers here, can't we?",
+          "meaning": {
+            "en": "There is an empty piece of ground behind the car park.",
+            "ja": "ここに花を植えてもいいですよね。",
+            "ms": "Kita boleh menanam bunga di sini, bukan?"
+          }
+        },
+        {
+          "text": "She has never complained, has she?",
+          "meaning": {
+            "en": "You talk about the quiet woman on the third floor.",
+            "ja": "彼女、一度も苦情を言ったことがないですよね。",
+            "ms": "Dia tidak pernah mengadu, bukan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f04",
+      "pattern": "Don't you think ___? / Can't we ___? / Why don't we ___?",
+      "sentences": [
+        {
+          "text": "Don't you think the music is too loud?",
+          "meaning": {
+            "en": "It is midnight, and the wall is shaking.",
+            "ja": "音楽、うるさすぎると思いませんか。",
+            "ms": "Tidakkah awak rasa muzik itu terlalu kuat?"
+          }
+        },
+        {
+          "text": "Can't we put the bins behind the building?",
+          "meaning": {
+            "en": "They are next to the playground, and they are smelly.",
+            "ja": "ごみ箱を建物の裏に置けませんか。",
+            "ms": "Tidak bolehkah kita letakkan tong sampah di belakang bangunan?"
+          }
+        },
+        {
+          "text": "Why don't we knock on their door and ask?",
+          "meaning": {
+            "en": "Nobody has seen the old couple on level 4 for three days.",
+            "ja": "ドアをノックして聞いてみませんか。",
+            "ms": "Apa kata kita ketuk pintu mereka dan bertanya?"
+          }
+        },
+        {
+          "text": "Didn't you see the notice?",
+          "meaning": {
+            "en": "A man is washing his car, but there is no water supply today.",
+            "ja": "お知らせを見なかったんですか。",
+            "ms": "Tidakkah awak nampak notis itu?"
+          }
+        },
+        {
+          "text": "Isn't there a zebra crossing near here?",
+          "meaning": {
+            "en": "You stand by a busy road with your grandmother.",
+            "ja": "この近くに横断歩道はありませんか。",
+            "ms": "Tiadakah lintasan zebra dekat sini?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f05",
+      "pattern": "put up with ___ / get rid of ___ / keep an eye on ___",
+      "sentences": [
+        {
+          "text": "I can't put up with that smell any longer.",
+          "meaning": {
+            "en": "The drain behind your kitchen has been blocked since Monday.",
+            "ja": "あのにおいには、もう我慢できません。",
+            "ms": "Saya tidak tahan lagi dengan bau itu."
+          }
+        },
+        {
+          "text": "How can we get rid of the cockroaches?",
+          "meaning": {
+            "en": "You turn on the kitchen light, and they run.",
+            "ja": "ゴキブリはどうすれば退治できますか。",
+            "ms": "Bagaimanakah kita boleh menghapuskan lipas ini?"
+          }
+        },
+        {
+          "text": "Could you keep an eye on my bicycle?",
+          "meaning": {
+            "en": "You need to buy one thing at the corner shop, and you have no lock.",
+            "ja": "自転車を見ていてもらえますか。",
+            "ms": "Boleh awak tengokkan basikal saya?"
+          }
+        },
+        {
+          "text": "We tidied up and threw away ten bags of litter.",
+          "meaning": {
+            "en": "You tell a friend about your Saturday morning at the beach.",
+            "ja": "片付けて、ごみを10袋も捨てました。",
+            "ms": "Kami mengemas dan membuang sepuluh beg sampah."
+          }
+        },
+        {
+          "text": "She puts up with a lot, but she never gets angry.",
+          "meaning": {
+            "en": "You describe a very patient neighbour.",
+            "ja": "彼女はいろいろ我慢していますが、決して怒りません。",
+            "ms": "Dia banyak bersabar, tetapi tidak pernah marah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f06",
+      "pattern": "___ along / across / beyond / among ___",
+      "sentences": [
+        {
+          "text": "There are holes all along the pavement.",
+          "meaning": {
+            "en": "You warn a friend who is walking with a phone in his hand.",
+            "ja": "歩道のあちこちに穴があります。",
+            "ms": "Ada lubang di sepanjang kaki lima itu."
+          }
+        },
+        {
+          "text": "A cat ran across the road.",
+          "meaning": {
+            "en": "That is why you stopped so suddenly.",
+            "ja": "猫が道を横切りました。",
+            "ms": "Seekor kucing berlari melintasi jalan."
+          }
+        },
+        {
+          "text": "The river is just beyond those trees.",
+          "meaning": {
+            "en": "A visitor can hear water, but can't see it.",
+            "ja": "川はあの木のすぐ向こうです。",
+            "ms": "Sungai itu betul-betul di sebalik pokok-pokok itu."
+          }
+        },
+        {
+          "text": "There's a doctor among the volunteers.",
+          "meaning": {
+            "en": "Somebody falls down at the community day.",
+            "ja": "ボランティアの中に医者がいます。",
+            "ms": "Ada seorang doktor dalam kalangan sukarelawan."
+          }
+        },
+        {
+          "text": "My aunt lives across the street.",
+          "meaning": {
+            "en": "You tell a colleague why you never cook on Sundays.",
+            "ja": "おばは通りの向かいに住んでいます。",
+            "ms": "Mak cik saya tinggal di seberang jalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c28-f07",
+      "pattern": "___ keeps ___ing. / Someone keeps ___ing.",
+      "sentences": [
+        {
+          "text": "Someone keeps blocking my car.",
+          "meaning": {
+            "en": "You are late for work again because of the same white van.",
+            "ja": "だれかがいつも私の車の前をふさぐんです。",
+            "ms": "Ada orang yang asyik menghalang kereta saya."
+          }
+        },
+        {
+          "text": "Their dog keeps barking at nothing.",
+          "meaning": {
+            "en": "It is two in the morning, and nobody on your floor is asleep.",
+            "ja": "あの家の犬が、何もないのにほえ続けるんです。",
+            "ms": "Anjing mereka asyik menyalak tanpa sebab."
+          }
+        },
+        {
+          "text": "The lift keeps stopping on the third floor.",
+          "meaning": {
+            "en": "There is nobody there when the door opens.",
+            "ja": "エレベーターが何度も3階で止まるんです。",
+            "ms": "Lif itu asyik berhenti di tingkat tiga."
+          }
+        },
+        {
+          "text": "My neighbour keeps giving me bananas.",
+          "meaning": {
+            "en": "Your kitchen is full of yellow fruit.",
+            "ja": "隣の人がいつもバナナをくれるんです。",
+            "ms": "Jiran saya asyik memberi saya pisang."
+          }
+        },
+        {
+          "text": "People keep throwing litter over the fence.",
+          "meaning": {
+            "en": "You tidied up on Sunday, and on Tuesday it looks the same.",
+            "ja": "柵越しにごみを捨てる人が後を絶ちません。",
+            "ms": "Orang asyik membuang sampah melepasi pagar."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A note under the door",
+      "ja": "ドアの下の手紙",
+      "ms": "Nota di bawah pintu"
+    },
+    "lines": [
+      {
+        "id": "en-c28-s01",
+        "speaker": "Emi",
+        "text": "Look, there was a note under our door. The neighbours have asked us to keep the noise down.",
+        "meaning": {
+          "ja": "見て、ドアの下に手紙が入ってたの。静かにしてくださいって、近所の人から。",
+          "ms": "Tengok, ada nota di bawah pintu kita. Jiran meminta kita supaya jangan bising."
+        }
+      },
+      {
+        "id": "en-c28-s02",
+        "speaker": "Ali",
+        "text": "Us? That's weird. We're never at home during the day, are we?",
+        "meaning": {
+          "ja": "うちが？変だな。昼間はいつもいないよね。",
+          "ms": "Kita? Peliknya. Kita tidak pernah ada di rumah pada waktu siang, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "Us? That's weird. We're never at home during the day, aren't we?",
+            "why": {
+              "en": "Never makes the sentence negative, so the tag is positive: “are we?”",
+              "ja": "never で文が否定になるので、後ろは肯定の are we? です。",
+              "ms": "Never menjadikan ayat negatif, jadi hujungnya positif: “are we?”"
+            }
+          },
+          {
+            "text": "Us? That's right. We're never at home during the day, are we?",
+            "why": {
+              "en": "If nobody is at home, the note can't be right.",
+              "ja": "だれも家にいないなら、「そのとおり」では合いません。",
+              "ms": "Kalau tiada orang di rumah, nota itu tentu tidak betul."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s03",
+        "speaker": "Emi",
+        "text": "No. But it says that our dog keeps barking from nine to five.",
+        "meaning": {
+          "ja": "そうなの。でも、うちの犬が9時から5時までほえ続けてるって書いてある。",
+          "ms": "Tidak. Tetapi katanya anjing kita asyik menyalak dari pukul sembilan hingga lima."
+        },
+        "wrong": [
+          {
+            "text": "No. But it says that our dog keeps to bark from nine to five.",
+            "why": {
+              "en": "After keep, use -ing: “keeps barking”.",
+              "ja": "keep の後は -ing です：keeps barking",
+              "ms": "Selepas keep guna -ing: “keeps barking”."
+            }
+          },
+          {
+            "text": "No. But it says that our dog keeps an eye on the door from nine to five.",
+            "why": {
+              "en": "Nobody writes a complaint about a dog that quietly watches a door.",
+              "ja": "静かにドアを見張る犬に、苦情は来ません。",
+              "ms": "Tiada orang mengadu tentang anjing yang menjaga pintu dengan senyap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s04",
+        "speaker": "Ali",
+        "text": "A dog? But we don't have a dog!",
+        "meaning": {
+          "ja": "犬？犬なんて飼ってないよ！",
+          "ms": "Anjing? Kita tiada anjing!"
+        },
+        "wrong": [
+          {
+            "text": "A dog? But we don't have dog!",
+            "why": {
+              "en": "One dog: “a dog”.",
+              "ja": "数えられる名詞なので a dog です。",
+              "ms": "Seekor anjing: “a dog”."
+            }
+          },
+          {
+            "text": "A dog? But we've got rid of two dogs!",
+            "why": {
+              "en": "He is surprised because there has never been a dog in this flat.",
+              "ja": "この家には犬がいたことがないので、驚いているのです。",
+              "ms": "Dia terkejut kerana memang tidak pernah ada anjing di sini."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s05",
+        "speaker": "Emi",
+        "text": "I know. And they've warned us not to leave it alone on the balcony. Don't you think it's a bit crazy?",
+        "meaning": {
+          "ja": "そうでしょう。しかも、ベランダに置き去りにしないようにって。ちょっとおかしいと思わない？",
+          "ms": "Saya tahu. Mereka juga memberi amaran supaya jangan tinggalkannya di balkoni. Tidakkah awak rasa ini gila sikit?"
+        },
+        "wrong": [
+          {
+            "text": "I know. And they've warned us to not leaving it alone on the balcony. Don't you think it's a bit crazy?",
+            "why": {
+              "en": "warn somebody not to + verb: “warned us not to leave”.",
+              "ja": "warn + 人 + not to + 動詞です。",
+              "ms": "warn + orang + not to + kata kerja."
+            }
+          },
+          {
+            "text": "I know. And they've warned us not to leave it alone on the balcony. Don't you think it's completely normal?",
+            "why": {
+              "en": "A letter about a dog that doesn't exist is far from normal.",
+              "ja": "いない犬についての手紙は、普通ではありません。",
+              "ms": "Surat tentang anjing yang tidak wujud bukan perkara biasa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s06",
+        "speaker": "Ali",
+        "text": "Maybe they knocked on the wrong door. Who wrote it?",
+        "meaning": {
+          "ja": "間違った家に入れたのかも。だれが書いたの？",
+          "ms": "Mungkin mereka tersalah pintu. Siapa yang menulisnya?"
+        },
+        "wrong": [
+          {
+            "text": "Maybe they knocked on the wrong door. Who did write it?",
+            "why": {
+              "en": "When who is the subject, there is no did: “Who wrote it?”",
+              "ja": "who が主語の時は did を使いません：Who wrote it?",
+              "ms": "Jika who ialah subjek, tiada did: “Who wrote it?”"
+            }
+          },
+          {
+            "text": "Maybe they turned up the wrong door. Who wrote it?",
+            "why": {
+              "en": "You knock on a door. To turn up is to arrive, or to make the TV louder.",
+              "ja": "ドアは knock on します。turn up は「現れる・音を大きくする」です。",
+              "ms": "Pintu: knock on. Turn up = muncul, atau menguatkan TV."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s07",
+        "speaker": "Emi",
+        "text": "The Lim family, next door. They're usually so considerate, aren't they?",
+        "meaning": {
+          "ja": "隣のリムさん。いつもはとても気を遣ってくれる人たちよね。",
+          "ms": "Keluarga Lim di sebelah. Selalunya mereka sangat bertimbang rasa, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "The Lim family, next door. They're usually so considerate, don't they?",
+            "why": {
+              "en": "The sentence has are, so the tag has are, too: “aren't they?”",
+              "ja": "文が are なので、後ろも aren't they? です。",
+              "ms": "Ayat ada are, jadi hujungnya juga: “aren't they?”"
+            }
+          },
+          {
+            "text": "The Lim family, beyond the door. They're usually so considerate, aren't they?",
+            "why": {
+              "en": "People in the next flat live next door.",
+              "ja": "隣の家は next door と言います。",
+              "ms": "Jiran di flat sebelah = next door."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s08",
+        "speaker": "Ali",
+        "text": "They are. I suggest talking to them. And I'd recommend that we bring a cake.",
+        "meaning": {
+          "ja": "そうだね。話しに行こうよ。ケーキを持って行くのがいいと思う。",
+          "ms": "Betul. Saya cadangkan kita bercakap dengan mereka. Elok juga kita bawa kek."
+        },
+        "wrong": [
+          {
+            "text": "They are. I suggest to talk to them. And I'd recommend that we bring a cake.",
+            "why": {
+              "en": "suggest + -ing: “I suggest talking”.",
+              "ja": "suggest の後は -ing です。",
+              "ms": "Suggest diikuti -ing: “I suggest talking”."
+            }
+          },
+          {
+            "text": "They are. I suggest objecting to them. And I'd recommend that we bring a cake.",
+            "why": {
+              "en": "You object to a plan. With a cake, you want to talk, not fight.",
+              "ja": "object to は「反対する」。ケーキを持って行くのは仲良く話すためです。",
+              "ms": "Object to = membantah. Dengan kek, kita mahu berbual, bukan bergaduh."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s09",
+        "speaker": "Emi",
+        "text": "Good idea. Wait. Can't you hear that? Something is barking right now!",
+        "meaning": {
+          "ja": "いい考えね。待って。聞こえない？今、何かがほえてる！",
+          "ms": "Bagus. Tunggu. Tak dengarkah? Ada sesuatu yang menyalak sekarang!"
+        },
+        "wrong": [
+          {
+            "text": "Good idea. Wait. Can't you to hear that? Something is barking right now!",
+            "why": {
+              "en": "After can't, the verb has no “to”: “Can't you hear that?”",
+              "ja": "can't の後は動詞の原形です。",
+              "ms": "Selepas can't tiada “to”."
+            }
+          },
+          {
+            "text": "Good idea. Wait. Can't you smell that? Something is barking right now!",
+            "why": {
+              "en": "You hear a bark. You don't smell it.",
+              "ja": "ほえる声は「聞く」もので、「におう」ものではありません。",
+              "ms": "Bunyi menyalak didengar, bukan dihidu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s10",
+        "speaker": "Ali",
+        "text": "It's coming from our balcony! Emi, it's the bird!",
+        "meaning": {
+          "ja": "うちのベランダからだ！エミ、鳥だよ！",
+          "ms": "Bunyi itu dari balkoni kita! Emi, burung kita!"
+        },
+        "wrong": [
+          {
+            "text": "It's come from our balcony! Emi, it's the bird!",
+            "why": {
+              "en": "It is happening now: “It's coming from”.",
+              "ja": "今起きていることなので It's coming です。",
+              "ms": "Ia sedang berlaku: “It's coming from”."
+            }
+          },
+          {
+            "text": "It's coming from our balcony! Emi, it's the bench!",
+            "why": {
+              "en": "A bench is a seat. It can't bark.",
+              "ja": "bench はいす。ほえません。",
+              "ms": "Bench = bangku. Bangku tidak menyalak."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s11",
+        "speaker": "Emi",
+        "text": "Of course! It has been listening to the dog across the street since we moved in.",
+        "meaning": {
+          "ja": "そうか！引っ越してきてから、ずっと向かいの犬の声を聞いてたのよ。",
+          "ms": "Patutlah! Ia mendengar anjing di seberang jalan sejak kita berpindah ke sini."
+        },
+        "wrong": [
+          {
+            "text": "Of course! It has been listening the dog across the street since we moved in.",
+            "why": {
+              "en": "listen to: “listening to the dog”.",
+              "ja": "listen には to が必要です。",
+              "ms": "Listen mesti ada to."
+            }
+          },
+          {
+            "text": "Of course! It has been listening to the dog among the street since we moved in.",
+            "why": {
+              "en": "On the other side of the street is across the street.",
+              "ja": "通りの向こう側は across the street です。",
+              "ms": "Di seberang jalan = across the street."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c28-s12",
+        "speaker": "Ali",
+        "text": "Clever bird. Now, who's going to teach it to keep the noise down?",
+        "meaning": {
+          "ja": "賢い鳥だね。さて、静かにすることをだれが教える？",
+          "ms": "Pandai burung ini. Sekarang, siapa yang akan mengajarnya supaya jangan bising?"
+        },
+        "wrong": [
+          {
+            "text": "Clever bird. Now, who's going to teach it keep the noise down?",
+            "why": {
+              "en": "teach somebody to + verb: “teach it to keep”.",
+              "ja": "teach + 相手 + to + 動詞です。",
+              "ms": "teach + sesuatu + to + kata kerja."
+            }
+          },
+          {
+            "text": "Clever bird. Now, who's going to teach it to turn the noise up?",
+            "why": {
+              "en": "The neighbours want less noise, not more.",
+              "ja": "近所の人は静かにしてほしいのです。逆です。",
+              "ms": "Jiran mahu kurang bising, bukan lebih bising."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c28-001",
+      "en-c28-002",
+      "en-c28-003",
+      "en-c28-008",
+      "en-c28-009",
+      "en-c28-010",
+      "en-c28-013",
+      "en-c28-014",
+      "en-c28-017",
+      "en-c28-018",
+      "en-c28-019",
+      "en-c28-023",
+      "en-c28-025",
+      "en-c28-026",
+      "en-c28-028",
+      "en-c28-029",
+      "en-c28-033",
+      "en-c28-034",
+      "en-c28-035",
+      "en-c28-036",
+      "en-c28-037",
+      "en-c28-038",
+      "en-c28-039",
+      "en-c28-040",
+      "en-c28-043",
+      "en-c28-044",
+      "en-c28-047",
+      "en-c28-048",
+      "en-c28-049",
+      "en-c28-052",
+      "en-c28-053",
+      "en-c28-055",
+      "en-c28-056",
+      "en-c28-057",
+      "en-c28-060",
+      "en-c28-063",
+      "en-c28-064",
+      "en-c28-065",
+      "en-c28-066",
+      "en-c28-069",
+      "en-c28-070",
+      "en-c28-071",
+      "en-c28-072",
+      "en-c28-073",
+      "en-c28-074",
+      "en-c28-075",
+      "en-c28-076",
+      "en-c28-077",
+      "en-c28-080",
+      "en-c28-082",
+      "en-c28-083",
+      "en-c28-085",
+      "en-c28-086",
+      "en-c28-087",
+      "en-c28-088",
+      "en-c28-089",
+      "en-c28-092",
+      "en-c28-093",
+      "en-c28-094",
+      "en-c28-095",
+      "en-c28-096",
+      "en-c28-097",
+      "en-c28-099",
+      "en-c28-102",
+      "en-c28-104",
+      "en-c28-105",
+      "en-c28-106",
+      "en-c28-107",
+      "en-c28-108",
+      "en-c28-112",
+      "en-c28-114",
+      "en-c28-115",
+      "en-c28-117",
+      "en-c28-118",
+      "en-c28-119",
+      "en-c28-121",
+      "en-c28-122",
+      "en-c28-123",
+      "en-c28-124",
+      "en-c28-125",
+      "en-c28-126",
+      "en-c28-127",
+      "en-c28-128"
+    ],
+    "patterns": [
+      "en-c28-f01",
+      "en-c28-f02",
+      "en-c28-f03",
+      "en-c28-f04",
+      "en-c28-f05"
+    ]
+  }
+}
