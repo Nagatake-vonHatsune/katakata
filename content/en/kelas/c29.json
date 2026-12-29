@@ -1,0 +1,2216 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c29",
+  "chapter": 29,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "It must have happened at night",
+    "ja": "夜のうちに起きたに違いない",
+    "ms": "Tentu berlaku pada waktu malam"
+  },
+  "can": {
+    "en": "Follow a news story, say how sure you are about what happened, and check whether a rumour is true.",
+    "ja": "ニュースを追い、何が起きたかをどのくらい確かかも含めて話し、うわさが本当か確かめることができます。",
+    "ms": "Mengikuti berita, menyatakan sejauh mana anda pasti tentang sesuatu kejadian, dan menyemak sama ada khabar angin itu benar."
+  },
+  "cards": [
+    {
+      "id": "en-c29-001",
+      "text": "headline",
+      "pos": "noun",
+      "meaning": {
+        "en": "The big words at the top of a news story.",
+        "ja": "（新聞などの）見出し",
+        "ms": "tajuk berita"
+      },
+      "near": [
+        "newspaper",
+        "article"
+      ]
+    },
+    {
+      "id": "en-c29-002",
+      "text": "reporter",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who finds out the news and tells people about it.",
+        "ja": "記者・レポーター",
+        "ms": "pemberita, wartawan"
+      },
+      "near": [
+        "journalist"
+      ]
+    },
+    {
+      "id": "en-c29-003",
+      "text": "journalist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who writes for a newspaper, a magazine or a news website.",
+        "ja": "ジャーナリスト",
+        "ms": "wartawan"
+      },
+      "near": [
+        "reporter"
+      ]
+    },
+    {
+      "id": "en-c29-004",
+      "text": "article",
+      "pos": "noun",
+      "meaning": {
+        "en": "One story in a newspaper or on a website.",
+        "ja": "記事",
+        "ms": "artikel, rencana"
+      },
+      "near": [
+        "newspaper",
+        "headline"
+      ]
+    },
+    {
+      "id": "en-c29-005",
+      "text": "newspaper",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many large pages of news. It comes out every day.",
+        "ja": "新聞",
+        "ms": "surat khabar, akhbar"
+      },
+      "near": [
+        "article",
+        "headline"
+      ]
+    },
+    {
+      "id": "en-c29-006",
+      "text": "channel",
+      "pos": "noun",
+      "meaning": {
+        "en": "One TV station: change the channel.",
+        "ja": "（テレビの）チャンネル",
+        "ms": "saluran (TV)"
+      },
+      "near": [
+        "television",
+        "radio"
+      ]
+    },
+    {
+      "id": "en-c29-007",
+      "text": "television",
+      "pos": "noun",
+      "meaning": {
+        "en": "The long word for TV.",
+        "ja": "テレビ",
+        "ms": "televisyen"
+      },
+      "near": [
+        "radio",
+        "channel"
+      ]
+    },
+    {
+      "id": "en-c29-008",
+      "text": "radio",
+      "pos": "noun",
+      "meaning": {
+        "en": "You listen to it in the car. It has news and music, but no pictures.",
+        "ja": "ラジオ",
+        "ms": "radio"
+      },
+      "near": [
+        "television",
+        "channel"
+      ]
+    },
+    {
+      "id": "en-c29-009",
+      "text": "source",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person or place that a piece of news comes from.",
+        "ja": "情報源・出どころ",
+        "ms": "sumber"
+      },
+      "note": {
+        "en": "“Who is your source?” is a good question for any message that surprises you.",
+        "ja": "驚くような知らせには Who is your source? と聞いてみましょう。",
+        "ms": "“Who is your source?” soalan yang baik apabila berita itu mengejutkan."
+      }
+    },
+    {
+      "id": "en-c29-010",
+      "text": "rumour",
+      "pos": "noun",
+      "meaning": {
+        "en": "A story that people pass on, but nobody knows if it is true.",
+        "ja": "うわさ",
+        "ms": "khabar angin"
+      }
+    },
+    {
+      "id": "en-c29-011",
+      "text": "incident",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that happens, often something bad or strange.",
+        "ja": "出来事・事件",
+        "ms": "kejadian, insiden"
+      },
+      "near": [
+        "disaster"
+      ]
+    },
+    {
+      "id": "en-c29-012",
+      "text": "disaster",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very bad event that hurts many people, like a big flood.",
+        "ja": "災害・大惨事",
+        "ms": "bencana"
+      },
+      "near": [
+        "incident"
+      ]
+    },
+    {
+      "id": "en-c29-013",
+      "text": "flood",
+      "pos": "noun",
+      "meaning": {
+        "en": "Water from a river or heavy rain that covers roads and houses.",
+        "ja": "洪水",
+        "ms": "banjir"
+      }
+    },
+    {
+      "id": "en-c29-014",
+      "text": "earthquake",
+      "pos": "noun",
+      "meaning": {
+        "en": "When the ground shakes.",
+        "ja": "地震",
+        "ms": "gempa bumi"
+      }
+    },
+    {
+      "id": "en-c29-015",
+      "text": "landslide",
+      "pos": "noun",
+      "meaning": {
+        "en": "When earth and stones slip down a hill.",
+        "ja": "土砂崩れ",
+        "ms": "tanah runtuh"
+      }
+    },
+    {
+      "id": "en-c29-016",
+      "text": "haze",
+      "pos": "noun",
+      "meaning": {
+        "en": "Smoke in the air that makes the sky grey, often from burning forests.",
+        "ja": "煙霧・ヘイズ",
+        "ms": "jerebu"
+      }
+    },
+    {
+      "id": "en-c29-017",
+      "text": "drought",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long time with no rain.",
+        "ja": "干ばつ",
+        "ms": "kemarau"
+      }
+    },
+    {
+      "id": "en-c29-018",
+      "text": "evacuation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people leave a dangerous place together.",
+        "ja": "避難",
+        "ms": "pemindahan (mangsa)"
+      }
+    },
+    {
+      "id": "en-c29-019",
+      "text": "survivor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who is still alive after a disaster or an accident.",
+        "ja": "生存者",
+        "ms": "mangsa yang terselamat"
+      }
+    },
+    {
+      "id": "en-c29-020",
+      "text": "explosion",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something bursts with fire and a very loud noise.",
+        "ja": "爆発",
+        "ms": "letupan"
+      },
+      "near": [
+        "bomb"
+      ]
+    },
+    {
+      "id": "en-c29-021",
+      "text": "effect",
+      "pos": "noun",
+      "meaning": {
+        "en": "What changes because of something else.",
+        "ja": "影響・効果",
+        "ms": "kesan"
+      },
+      "note": {
+        "en": "affect is the verb, effect the noun: “The haze affects children.” “The effect is serious.”",
+        "ja": "affect は動詞、effect は名詞です：The haze affects children. / The effect is serious.",
+        "ms": "affect ialah kata kerja, effect kata nama."
+      }
+    },
+    {
+      "id": "en-c29-022",
+      "text": "investigation",
+      "pos": "noun",
+      "meaning": {
+        "en": "The work of finding out what really happened.",
+        "ja": "調査・捜査",
+        "ms": "siasatan"
+      }
+    },
+    {
+      "id": "en-c29-023",
+      "text": "court",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where a judge listens to both sides.",
+        "ja": "裁判所・法廷",
+        "ms": "mahkamah"
+      }
+    },
+    {
+      "id": "en-c29-024",
+      "text": "judge",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who decides in court.",
+        "ja": "裁判官",
+        "ms": "hakim"
+      }
+    },
+    {
+      "id": "en-c29-025",
+      "text": "trial",
+      "pos": "noun",
+      "meaning": {
+        "en": "The days in court when people decide if someone did a crime.",
+        "ja": "裁判",
+        "ms": "perbicaraan"
+      }
+    },
+    {
+      "id": "en-c29-026",
+      "text": "prison",
+      "pos": "noun",
+      "meaning": {
+        "en": "A building where people stay as a punishment for a crime.",
+        "ja": "刑務所",
+        "ms": "penjara"
+      }
+    },
+    {
+      "id": "en-c29-027",
+      "text": "prisoner",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who is kept in prison.",
+        "ja": "囚人・受刑者",
+        "ms": "banduan"
+      },
+      "near": [
+        "killer",
+        "murder"
+      ]
+    },
+    {
+      "id": "en-c29-028",
+      "text": "killer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person, an animal or an illness that kills.",
+        "ja": "殺人犯・命を奪うもの",
+        "ms": "pembunuh"
+      },
+      "near": [
+        "murder",
+        "prisoner"
+      ]
+    },
+    {
+      "id": "en-c29-029",
+      "text": "murder",
+      "pos": "noun",
+      "meaning": {
+        "en": "The crime of killing a person on purpose.",
+        "ja": "殺人",
+        "ms": "pembunuhan"
+      },
+      "near": [
+        "killer",
+        "prisoner"
+      ]
+    },
+    {
+      "id": "en-c29-030",
+      "text": "weapon",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing like a knife or a gun that is made or used to hurt people.",
+        "ja": "武器・凶器",
+        "ms": "senjata"
+      }
+    },
+    {
+      "id": "en-c29-031",
+      "text": "robbery",
+      "pos": "noun",
+      "meaning": {
+        "en": "Stealing money or things from a person, a shop or a bank, often with a weapon.",
+        "ja": "強盗",
+        "ms": "rompakan"
+      }
+    },
+    {
+      "id": "en-c29-032",
+      "text": "crowd",
+      "pos": "noun",
+      "meaning": {
+        "en": "A lot of people together in one place.",
+        "ja": "群衆・人だかり",
+        "ms": "orang ramai, kerumunan"
+      }
+    },
+    {
+      "id": "en-c29-033",
+      "text": "protest",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people gather to say that they are against something.",
+        "ja": "抗議（活動）",
+        "ms": "bantahan, protes"
+      }
+    },
+    {
+      "id": "en-c29-034",
+      "text": "government",
+      "pos": "noun",
+      "meaning": {
+        "en": "The people who run a country.",
+        "ja": "政府",
+        "ms": "kerajaan"
+      },
+      "near": [
+        "politics",
+        "parliament"
+      ]
+    },
+    {
+      "id": "en-c29-035",
+      "text": "minister",
+      "pos": "noun",
+      "meaning": {
+        "en": "An important person in the government: the health minister.",
+        "ja": "大臣",
+        "ms": "menteri"
+      },
+      "near": [
+        "prime minister",
+        "president",
+        "politician"
+      ]
+    },
+    {
+      "id": "en-c29-036",
+      "text": "prime minister",
+      "pos": "noun",
+      "meaning": {
+        "en": "The head of the government.",
+        "ja": "首相",
+        "ms": "perdana menteri"
+      },
+      "near": [
+        "president",
+        "minister",
+        "politician"
+      ]
+    },
+    {
+      "id": "en-c29-037",
+      "text": "president",
+      "pos": "noun",
+      "meaning": {
+        "en": "The head of some countries, or of a club or a company.",
+        "ja": "大統領・会長",
+        "ms": "presiden"
+      },
+      "near": [
+        "prime minister",
+        "minister",
+        "politician"
+      ]
+    },
+    {
+      "id": "en-c29-038",
+      "text": "politician",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is in politics.",
+        "ja": "政治家",
+        "ms": "ahli politik"
+      },
+      "near": [
+        "prime minister",
+        "president",
+        "minister"
+      ]
+    },
+    {
+      "id": "en-c29-039",
+      "text": "politics",
+      "pos": "noun",
+      "meaning": {
+        "en": "The work and ideas of running a country.",
+        "ja": "政治",
+        "ms": "politik"
+      },
+      "note": {
+        "en": "It ends in -s, but it is one thing: “Politics is not my favourite topic.”",
+        "ja": "-s で終わりますが単数扱いです：Politics is …",
+        "ms": "Berakhir dengan -s, tetapi tunggal: Politics is …"
+      },
+      "near": [
+        "parliament",
+        "government"
+      ]
+    },
+    {
+      "id": "en-c29-040",
+      "text": "parliament",
+      "pos": "noun",
+      "meaning": {
+        "en": "The group of people who make a country's laws, and their building.",
+        "ja": "国会・議会",
+        "ms": "parlimen"
+      },
+      "near": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "en-c29-041",
+      "text": "election",
+      "pos": "noun",
+      "meaning": {
+        "en": "The day when people vote for their leaders.",
+        "ja": "選挙",
+        "ms": "pilihan raya"
+      }
+    },
+    {
+      "id": "en-c29-042",
+      "text": "citizen",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who belongs to a country by law.",
+        "ja": "国民・市民",
+        "ms": "warganegara"
+      },
+      "near": [
+        "nation"
+      ]
+    },
+    {
+      "id": "en-c29-043",
+      "text": "nation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A country and all its people.",
+        "ja": "国・国家",
+        "ms": "negara, bangsa"
+      },
+      "near": [
+        "citizen"
+      ]
+    },
+    {
+      "id": "en-c29-044",
+      "text": "army",
+      "pos": "noun",
+      "meaning": {
+        "en": "A country's large group of soldiers.",
+        "ja": "軍隊・陸軍",
+        "ms": "tentera darat"
+      },
+      "near": [
+        "soldier"
+      ]
+    },
+    {
+      "id": "en-c29-045",
+      "text": "soldier",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who works in an army.",
+        "ja": "兵士",
+        "ms": "askar, tentera"
+      },
+      "near": [
+        "army"
+      ]
+    },
+    {
+      "id": "en-c29-046",
+      "text": "war",
+      "pos": "noun",
+      "meaning": {
+        "en": "Fighting between countries, for months or years.",
+        "ja": "戦争",
+        "ms": "peperangan"
+      }
+    },
+    {
+      "id": "en-c29-047",
+      "text": "peace",
+      "pos": "noun",
+      "meaning": {
+        "en": "A time with no war.",
+        "ja": "平和",
+        "ms": "keamanan"
+      }
+    },
+    {
+      "id": "en-c29-048",
+      "text": "bomb",
+      "pos": "noun",
+      "meaning": {
+        "en": "A weapon that explodes.",
+        "ja": "爆弾",
+        "ms": "bom"
+      },
+      "near": [
+        "explosion"
+      ]
+    },
+    {
+      "id": "en-c29-049",
+      "text": "enemy",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person or country that you fight against.",
+        "ja": "敵",
+        "ms": "musuh"
+      }
+    },
+    {
+      "id": "en-c29-050",
+      "text": "authority",
+      "pos": "noun",
+      "meaning": {
+        "en": "The people with the power to make rules: the health authorities.",
+        "ja": "当局・関係機関",
+        "ms": "pihak berkuasa"
+      }
+    },
+    {
+      "id": "en-c29-051",
+      "text": "relief",
+      "pos": "noun",
+      "meaning": {
+        "en": "Food, clothes and money for people after a disaster.",
+        "ja": "救援（物資）",
+        "ms": "bantuan (mangsa bencana)"
+      },
+      "near": [
+        "aid"
+      ]
+    },
+    {
+      "id": "en-c29-052",
+      "text": "aid",
+      "pos": "noun",
+      "meaning": {
+        "en": "Help, often from one country to another.",
+        "ja": "援助・支援",
+        "ms": "bantuan"
+      },
+      "near": [
+        "relief"
+      ]
+    },
+    {
+      "id": "en-c29-053",
+      "text": "bridge",
+      "pos": "noun",
+      "meaning": {
+        "en": "You cross a river or a road on it.",
+        "ja": "橋",
+        "ms": "jambatan"
+      }
+    },
+    {
+      "id": "en-c29-054",
+      "text": "tunnel",
+      "pos": "noun",
+      "meaning": {
+        "en": "A road or a railway that goes through a hill or under the ground.",
+        "ja": "トンネル",
+        "ms": "terowong"
+      }
+    },
+    {
+      "id": "en-c29-055",
+      "text": "helicopter",
+      "pos": "noun",
+      "meaning": {
+        "en": "It flies and it can stop in the air.",
+        "ja": "ヘリコプター",
+        "ms": "helikopter"
+      }
+    },
+    {
+      "id": "en-c29-056",
+      "text": "ship",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very large boat for the sea.",
+        "ja": "船",
+        "ms": "kapal"
+      }
+    },
+    {
+      "id": "en-c29-057",
+      "text": "pilot",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who flies a plane.",
+        "ja": "パイロット",
+        "ms": "juruterbang"
+      }
+    },
+    {
+      "id": "en-c29-058",
+      "text": "scene",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where an accident or a crime happened.",
+        "ja": "現場",
+        "ms": "tempat kejadian"
+      }
+    },
+    {
+      "id": "en-c29-059",
+      "text": "warning",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words or a sign that tell you about a danger.",
+        "ja": "警告・警報",
+        "ms": "amaran"
+      },
+      "near": [
+        "danger",
+        "threat"
+      ]
+    },
+    {
+      "id": "en-c29-060",
+      "text": "danger",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something bad could happen to you.",
+        "ja": "危険",
+        "ms": "bahaya"
+      },
+      "near": [
+        "threat",
+        "warning"
+      ]
+    },
+    {
+      "id": "en-c29-061",
+      "text": "firefighter",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who puts out fires and saves people.",
+        "ja": "消防士",
+        "ms": "ahli bomba"
+      }
+    },
+    {
+      "id": "en-c29-062",
+      "text": "celebrity",
+      "pos": "noun",
+      "meaning": {
+        "en": "A famous person from films, TV or sport.",
+        "ja": "有名人・芸能人",
+        "ms": "selebriti"
+      }
+    },
+    {
+      "id": "en-c29-063",
+      "text": "region",
+      "pos": "noun",
+      "meaning": {
+        "en": "A large part of a country.",
+        "ja": "地方・地域",
+        "ms": "wilayah, kawasan"
+      },
+      "near": [
+        "zone"
+      ]
+    },
+    {
+      "id": "en-c29-064",
+      "text": "zone",
+      "pos": "noun",
+      "meaning": {
+        "en": "An area with its own rules: a school zone, a danger zone.",
+        "ja": "区域・ゾーン",
+        "ms": "zon"
+      },
+      "near": [
+        "region"
+      ]
+    },
+    {
+      "id": "en-c29-065",
+      "text": "lightning",
+      "pos": "noun",
+      "meaning": {
+        "en": "The bright light in the sky in a storm.",
+        "ja": "稲妻・雷",
+        "ms": "kilat"
+      }
+    },
+    {
+      "id": "en-c29-066",
+      "text": "threat",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that could hurt you or cause trouble.",
+        "ja": "脅威・脅し",
+        "ms": "ancaman"
+      },
+      "near": [
+        "danger",
+        "warning"
+      ]
+    },
+    {
+      "id": "en-c29-067",
+      "text": "moment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very short time: at that moment.",
+        "ja": "瞬間・ちょっとの間",
+        "ms": "saat, ketika"
+      }
+    },
+    {
+      "id": "en-c29-068",
+      "text": "broadcast",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send a programme out on TV or radio.",
+        "ja": "放送する",
+        "ms": "menyiarkan"
+      },
+      "forms": [
+        "broadcast"
+      ]
+    },
+    {
+      "id": "en-c29-069",
+      "text": "publish",
+      "pos": "verb",
+      "meaning": {
+        "en": "To print a book or an article, or put it online for everyone.",
+        "ja": "発表する・出版する",
+        "ms": "menerbitkan"
+      }
+    },
+    {
+      "id": "en-c29-070",
+      "text": "investigate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look for the facts about a crime or an accident.",
+        "ja": "調査する・捜査する",
+        "ms": "menyiasat"
+      },
+      "near": [
+        "locate",
+        "identify"
+      ]
+    },
+    {
+      "id": "en-c29-071",
+      "text": "arrest",
+      "pos": "verb",
+      "meaning": {
+        "en": "The police arrest someone when they take him to the police station.",
+        "ja": "逮捕する",
+        "ms": "menangkap"
+      }
+    },
+    {
+      "id": "en-c29-072",
+      "text": "accuse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that someone did something wrong.",
+        "ja": "（〜したと）責める・訴える",
+        "ms": "menuduh"
+      },
+      "note": {
+        "en": "accuse someone of + -ing: “They accused him of stealing the money.”",
+        "ja": "accuse + 人 + of + -ing：They accused him of stealing.",
+        "ms": "accuse + orang + of + -ing."
+      }
+    },
+    {
+      "id": "en-c29-073",
+      "text": "release",
+      "pos": "verb",
+      "meaning": {
+        "en": "To let a person go free, or to give news to everyone.",
+        "ja": "釈放する・公表する",
+        "ms": "membebaskan, mengeluarkan"
+      }
+    },
+    {
+      "id": "en-c29-074",
+      "text": "evacuate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move people out of a dangerous place.",
+        "ja": "避難させる",
+        "ms": "memindahkan (mangsa)"
+      }
+    },
+    {
+      "id": "en-c29-075",
+      "text": "trap",
+      "pos": "verb",
+      "meaning": {
+        "en": "When a person can't get out: trapped in a lift.",
+        "ja": "閉じ込める",
+        "ms": "memerangkap"
+      },
+      "forms": [
+        "trapped",
+        "trapping"
+      ]
+    },
+    {
+      "id": "en-c29-076",
+      "text": "collapse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To fall down suddenly, like a weak building.",
+        "ja": "崩れる・倒壊する",
+        "ms": "runtuh"
+      },
+      "near": [
+        "destroy"
+      ]
+    },
+    {
+      "id": "en-c29-077",
+      "text": "explode",
+      "pos": "verb",
+      "meaning": {
+        "en": "A bomb or a gas bottle does this with a loud noise.",
+        "ja": "爆発する",
+        "ms": "meletup"
+      }
+    },
+    {
+      "id": "en-c29-078",
+      "text": "collide",
+      "pos": "verb",
+      "meaning": {
+        "en": "Two cars or ships collide when they hit each other.",
+        "ja": "衝突する",
+        "ms": "berlanggar"
+      }
+    },
+    {
+      "id": "en-c29-079",
+      "text": "destroy",
+      "pos": "verb",
+      "meaning": {
+        "en": "To damage something so badly that nobody can use it again.",
+        "ja": "破壊する",
+        "ms": "memusnahkan"
+      },
+      "near": [
+        "collapse"
+      ]
+    },
+    {
+      "id": "en-c29-080",
+      "text": "injure",
+      "pos": "verb",
+      "meaning": {
+        "en": "To hurt a person's body.",
+        "ja": "けがをさせる",
+        "ms": "mencederakan"
+      },
+      "near": [
+        "attack",
+        "strike"
+      ]
+    },
+    {
+      "id": "en-c29-081",
+      "text": "kill",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a person or an animal die.",
+        "ja": "殺す・命を奪う",
+        "ms": "membunuh, mengorbankan"
+      }
+    },
+    {
+      "id": "en-c29-082",
+      "text": "die",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop living.",
+        "ja": "死ぬ・亡くなる",
+        "ms": "meninggal dunia, mati"
+      },
+      "forms": [
+        "died",
+        "dying"
+      ]
+    },
+    {
+      "id": "en-c29-083",
+      "text": "survive",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay alive after an accident or a disaster.",
+        "ja": "生き残る",
+        "ms": "terselamat"
+      },
+      "near": [
+        "escape"
+      ]
+    },
+    {
+      "id": "en-c29-084",
+      "text": "strike",
+      "pos": "verb",
+      "meaning": {
+        "en": "To hit hard: the storm struck at night.",
+        "ja": "襲う・打つ",
+        "ms": "melanda"
+      },
+      "forms": [
+        "struck",
+        "striking"
+      ],
+      "near": [
+        "injure",
+        "attack"
+      ]
+    },
+    {
+      "id": "en-c29-085",
+      "text": "escape",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get away from a dangerous place or person.",
+        "ja": "逃げる・脱出する",
+        "ms": "melarikan diri"
+      },
+      "near": [
+        "survive"
+      ]
+    },
+    {
+      "id": "en-c29-086",
+      "text": "state",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say something clearly, in an official way.",
+        "ja": "（公式に）述べる",
+        "ms": "menyatakan"
+      },
+      "near": [
+        "mention"
+      ]
+    },
+    {
+      "id": "en-c29-087",
+      "text": "occur",
+      "pos": "verb",
+      "meaning": {
+        "en": "The formal word for happen.",
+        "ja": "起こる・発生する",
+        "ms": "berlaku"
+      },
+      "forms": [
+        "occurred",
+        "occurring"
+      ],
+      "near": [
+        "take place"
+      ]
+    },
+    {
+      "id": "en-c29-088",
+      "text": "take place",
+      "pos": "verb",
+      "meaning": {
+        "en": "To happen at a planned time or place.",
+        "ja": "行われる",
+        "ms": "berlangsung"
+      },
+      "near": [
+        "occur"
+      ]
+    },
+    {
+      "id": "en-c29-089",
+      "text": "spread",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move to more places or more people.",
+        "ja": "広がる・広める",
+        "ms": "merebak, menyebarkan"
+      },
+      "forms": [
+        "spread"
+      ]
+    },
+    {
+      "id": "en-c29-090",
+      "text": "result in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have this as the end: the storm resulted in a flood.",
+        "ja": "〜という結果になる",
+        "ms": "mengakibatkan"
+      }
+    },
+    {
+      "id": "en-c29-091",
+      "text": "remain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay the same, or to stay in a place.",
+        "ja": "〜のままである・残る",
+        "ms": "kekal, masih"
+      }
+    },
+    {
+      "id": "en-c29-092",
+      "text": "attack",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start to hurt someone or fight against them.",
+        "ja": "攻撃する・襲う",
+        "ms": "menyerang"
+      },
+      "near": [
+        "injure",
+        "strike"
+      ]
+    },
+    {
+      "id": "en-c29-093",
+      "text": "defend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To fight or speak so that something stays safe.",
+        "ja": "守る・弁護する",
+        "ms": "mempertahankan"
+      }
+    },
+    {
+      "id": "en-c29-094",
+      "text": "mention",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say one small thing about something.",
+        "ja": "〜に触れる・言及する",
+        "ms": "menyebut"
+      },
+      "near": [
+        "state"
+      ]
+    },
+    {
+      "id": "en-c29-095",
+      "text": "identify",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say who a person is or what a thing is.",
+        "ja": "身元を確認する・特定する",
+        "ms": "mengenal pasti"
+      },
+      "near": [
+        "investigate",
+        "locate"
+      ]
+    },
+    {
+      "id": "en-c29-096",
+      "text": "locate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find the exact place of something.",
+        "ja": "位置を突き止める",
+        "ms": "mengesan (lokasi)"
+      },
+      "near": [
+        "investigate",
+        "identify"
+      ]
+    },
+    {
+      "id": "en-c29-097",
+      "text": "attempt",
+      "pos": "verb",
+      "meaning": {
+        "en": "The formal word for try.",
+        "ja": "試みる",
+        "ms": "mencuba"
+      }
+    },
+    {
+      "id": "en-c29-098",
+      "text": "surround",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be on every side of something.",
+        "ja": "取り囲む",
+        "ms": "mengepung, mengelilingi"
+      }
+    },
+    {
+      "id": "en-c29-099",
+      "text": "dead",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not living any more.",
+        "ja": "死んでいる",
+        "ms": "mati"
+      }
+    },
+    {
+      "id": "en-c29-100",
+      "text": "alive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Living, not dead.",
+        "ja": "生きている",
+        "ms": "masih hidup"
+      }
+    },
+    {
+      "id": "en-c29-101",
+      "text": "unknown",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nobody knows it yet.",
+        "ja": "不明の",
+        "ms": "tidak diketahui"
+      }
+    },
+    {
+      "id": "en-c29-102",
+      "text": "innocent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "He didn't do the crime.",
+        "ja": "無実の",
+        "ms": "tidak bersalah"
+      }
+    },
+    {
+      "id": "en-c29-103",
+      "text": "guilty",
+      "pos": "adjective",
+      "meaning": {
+        "en": "He did the crime, or he feels bad about it.",
+        "ja": "有罪の・罪悪感のある",
+        "ms": "bersalah"
+      }
+    },
+    {
+      "id": "en-c29-104",
+      "text": "violent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Using force to hurt people; very strong and dangerous.",
+        "ja": "暴力的な・激しい",
+        "ms": "ganas"
+      }
+    },
+    {
+      "id": "en-c29-105",
+      "text": "major",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Big and important.",
+        "ja": "大きな・主要な",
+        "ms": "besar, utama"
+      },
+      "near": [
+        "massive"
+      ]
+    },
+    {
+      "id": "en-c29-106",
+      "text": "minor",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Small and not serious: a minor accident.",
+        "ja": "軽い・小さな",
+        "ms": "kecil, ringan"
+      }
+    },
+    {
+      "id": "en-c29-107",
+      "text": "massive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very big.",
+        "ja": "巨大な・大規模な",
+        "ms": "besar-besaran"
+      },
+      "near": [
+        "major"
+      ]
+    },
+    {
+      "id": "en-c29-108",
+      "text": "official",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From the government or the people in charge.",
+        "ja": "公式の",
+        "ms": "rasmi"
+      }
+    },
+    {
+      "id": "en-c29-109",
+      "text": "national",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About the whole country.",
+        "ja": "国の・全国的な",
+        "ms": "kebangsaan"
+      }
+    },
+    {
+      "id": "en-c29-110",
+      "text": "international",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Between two or more countries.",
+        "ja": "国際的な",
+        "ms": "antarabangsa"
+      }
+    },
+    {
+      "id": "en-c29-111",
+      "text": "political",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About politics.",
+        "ja": "政治的な",
+        "ms": "politik, berkaitan politik"
+      }
+    },
+    {
+      "id": "en-c29-112",
+      "text": "latest",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The newest: the latest news.",
+        "ja": "最新の",
+        "ms": "terkini"
+      },
+      "near": [
+        "recent"
+      ]
+    },
+    {
+      "id": "en-c29-113",
+      "text": "shocking",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very surprising, and bad.",
+        "ja": "衝撃的な",
+        "ms": "mengejutkan"
+      }
+    },
+    {
+      "id": "en-c29-114",
+      "text": "military",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About soldiers and the army.",
+        "ja": "軍の",
+        "ms": "ketenteraan"
+      }
+    },
+    {
+      "id": "en-c29-115",
+      "text": "recent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It happened not long ago.",
+        "ja": "最近の",
+        "ms": "baru-baru ini"
+      },
+      "near": [
+        "latest"
+      ]
+    },
+    {
+      "id": "en-c29-116",
+      "text": "reportedly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "People say so, but it is not certain.",
+        "ja": "伝えられるところでは",
+        "ms": "dilaporkan"
+      }
+    },
+    {
+      "id": "en-c29-117",
+      "text": "seriously",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a bad way: seriously injured. Also: not as a joke.",
+        "ja": "深刻に・真剣に",
+        "ms": "dengan teruk, dengan serius"
+      }
+    },
+    {
+      "id": "en-c29-118",
+      "text": "fortunately",
+      "pos": "adverb",
+      "meaning": {
+        "en": "It was good luck.",
+        "ja": "幸いにも",
+        "ms": "mujurlah"
+      }
+    },
+    {
+      "id": "en-c29-119",
+      "text": "truly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Really.",
+        "ja": "本当に・心から",
+        "ms": "benar-benar"
+      }
+    },
+    {
+      "id": "en-c29-120",
+      "text": "as a result of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Because of; this is what caused it.",
+        "ja": "〜の結果として",
+        "ms": "akibat daripada"
+      },
+      "near": [
+        "owing to"
+      ]
+    },
+    {
+      "id": "en-c29-121",
+      "text": "owing to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "The formal way to say because of.",
+        "ja": "〜のために・〜が原因で",
+        "ms": "disebabkan oleh"
+      },
+      "near": [
+        "as a result of"
+      ]
+    },
+    {
+      "id": "en-c29-122",
+      "text": "under control",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not dangerous now, because someone is managing it.",
+        "ja": "制御されて・おさまって",
+        "ms": "terkawal"
+      }
+    },
+    {
+      "id": "en-c29-123",
+      "text": "force",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make someone do something that they don't want to do.",
+        "ja": "無理に〜させる",
+        "ms": "memaksa"
+      }
+    },
+    {
+      "id": "en-c29-124",
+      "text": "false",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not true.",
+        "ja": "うその・誤った",
+        "ms": "palsu, tidak benar"
+      }
+    },
+    {
+      "id": "en-c29-125",
+      "text": "none",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "Not one of them.",
+        "ja": "一つも・だれも〜ない",
+        "ms": "tiada satu pun"
+      }
+    },
+    {
+      "id": "en-c29-126",
+      "text": "its",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Belonging to it: the bridge and its lights.",
+        "ja": "それの・その",
+        "ms": "-nya (benda)"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c29-f01",
+      "pattern": "must have ___ / might have ___ / can't have ___",
+      "sentences": [
+        {
+          "text": "It must have rained all night.",
+          "meaning": {
+            "en": "You wake up. The road is wet, and the river is very high.",
+            "ja": "一晩中雨が降ったに違いありません。",
+            "ms": "Tentu hujan turun sepanjang malam."
+          }
+        },
+        {
+          "text": "The thief might have had a key.",
+          "meaning": {
+            "en": "The door is not broken, but the money is gone. You are not sure.",
+            "ja": "泥棒は鍵を持っていたのかもしれません。",
+            "ms": "Pencuri itu mungkin mempunyai kunci."
+          }
+        },
+        {
+          "text": "She can't have heard the warning.",
+          "meaning": {
+            "en": "She walked straight into the danger zone and smiled at you.",
+            "ja": "彼女は警告を聞いていなかったはずです。",
+            "ms": "Mustahil dia mendengar amaran itu."
+          }
+        },
+        {
+          "text": "They must have left before the bridge collapsed.",
+          "meaning": {
+            "en": "You phone them, and they answer from another town.",
+            "ja": "橋が崩れる前に出発したに違いありません。",
+            "ms": "Tentu mereka sudah bertolak sebelum jambatan itu runtuh."
+          }
+        },
+        {
+          "text": "He might not have seen your message.",
+          "meaning": {
+            "en": "You sent it at nine, and there is still no reply.",
+            "ja": "彼はメッセージを見ていないのかもしれません。",
+            "ms": "Mungkin dia belum melihat mesej awak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f02",
+      "pattern": "It is said that ___. / ___ is expected to ___.",
+      "sentences": [
+        {
+          "text": "It is said that the fire started in the kitchen.",
+          "meaning": {
+            "en": "Everybody on the street tells the same story, but there is no report yet.",
+            "ja": "火は台所から出たと言われています。",
+            "ms": "Dikatakan bahawa api itu bermula di dapur."
+          }
+        },
+        {
+          "text": "The rain is expected to continue until Friday.",
+          "meaning": {
+            "en": "You check the forecast before a long drive.",
+            "ja": "雨は金曜日まで続く見込みです。",
+            "ms": "Hujan dijangka berterusan hingga hari Jumaat."
+          }
+        },
+        {
+          "text": "Three people are believed to be missing.",
+          "meaning": {
+            "en": "The police have a list of names, but they can't be certain.",
+            "ja": "3人が行方不明とみられています。",
+            "ms": "Tiga orang dipercayai masih hilang."
+          }
+        },
+        {
+          "text": "The minister is expected to visit the area tomorrow.",
+          "meaning": {
+            "en": "Workers are cleaning the road, and cameras are ready.",
+            "ja": "大臣はあす現地を訪れる予定です。",
+            "ms": "Menteri itu dijangka melawat kawasan tersebut esok."
+          }
+        },
+        {
+          "text": "It is believed that the driver was not injured.",
+          "meaning": {
+            "en": "You read about the lorry in the river, and you fear the worst.",
+            "ja": "運転手にけがはなかったとみられています。",
+            "ms": "Dipercayai pemandu itu tidak cedera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f03",
+      "pattern": "___ resulted in ___. / As a result of ___, ___. / owing to ___",
+      "sentences": [
+        {
+          "text": "The heavy rain resulted in a major flood.",
+          "meaning": {
+            "en": "It rained for three days, and then the river came into the town.",
+            "ja": "大雨の結果、大きな洪水が起きました。",
+            "ms": "Hujan lebat itu mengakibatkan banjir besar."
+          }
+        },
+        {
+          "text": "As a result of the haze, all schools are closed.",
+          "meaning": {
+            "en": "You can't see the building across the road, and it smells of smoke.",
+            "ja": "煙霧のため、すべての学校が休校です。",
+            "ms": "Akibat daripada jerebu, semua sekolah ditutup."
+          }
+        },
+        {
+          "text": "The flight was delayed owing to a storm.",
+          "meaning": {
+            "en": "You read the board at the airport.",
+            "ja": "嵐のため、便が遅れました。",
+            "ms": "Penerbangan itu ditunda disebabkan oleh ribut."
+          }
+        },
+        {
+          "text": "A small mistake resulted in a terrible accident.",
+          "meaning": {
+            "en": "Someone forgot to turn off the gas.",
+            "ja": "小さなミスが、ひどい事故につながりました。",
+            "ms": "Satu kesilapan kecil mengakibatkan kemalangan yang dahsyat."
+          }
+        },
+        {
+          "text": "Many families lost everything as a result of the fire.",
+          "meaning": {
+            "en": "You ask why so many families sleep in the school hall.",
+            "ja": "火事の結果、多くの家族がすべてを失いました。",
+            "ms": "Banyak keluarga kehilangan segala-galanya akibat daripada kebakaran itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f04",
+      "pattern": "___, leaving ___ / forcing ___ to ___",
+      "sentences": [
+        {
+          "text": "A car hit a bus this morning, leaving two people injured.",
+          "meaning": {
+            "en": "You tell a friend why the road is closed.",
+            "ja": "今朝、車がバスに衝突し、2人がけがをしました。",
+            "ms": "Sebuah kereta melanggar bas pagi tadi, menyebabkan dua orang cedera."
+          }
+        },
+        {
+          "text": "The river rose quickly, forcing families to leave their houses.",
+          "meaning": {
+            "en": "A reporter stands in the water and talks to the camera.",
+            "ja": "川の水が急に増え、家族たちは家を離れなければなりませんでした。",
+            "ms": "Air sungai naik dengan cepat, memaksa penduduk meninggalkan rumah."
+          }
+        },
+        {
+          "text": "Lightning struck the station, causing long delays.",
+          "meaning": {
+            "en": "Your train is an hour late, and you ask why.",
+            "ja": "駅に雷が落ち、大きな遅れが出ました。",
+            "ms": "Kilat menyambar stesen itu, menyebabkan kelewatan yang panjang."
+          }
+        },
+        {
+          "text": "The roof collapsed, trapping three people inside.",
+          "meaning": {
+            "en": "Firefighters run to an old factory.",
+            "ja": "屋根が崩れ、3人が中に閉じ込められました。",
+            "ms": "Bumbung itu runtuh, dan tiga orang terperangkap di dalam."
+          }
+        },
+        {
+          "text": "The storm passed over the town, destroying forty houses.",
+          "meaning": {
+            "en": "You see the photos from the helicopter.",
+            "ja": "嵐が町を通過し、40軒の家を破壊しました。",
+            "ms": "Ribut melanda pekan itu, memusnahkan empat puluh buah rumah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f05",
+      "pattern": "He denied / admitted ___ing. / They accused him of ___ing.",
+      "sentences": [
+        {
+          "text": "He denied taking the money.",
+          "meaning": {
+            "en": "The boss asked him, and he shook his head.",
+            "ja": "彼はお金を取っていないと言いました。",
+            "ms": "Dia menafikan bahawa dia mengambil wang itu."
+          }
+        },
+        {
+          "text": "She admitted sharing the rumour.",
+          "meaning": {
+            "en": "“Yes, it was me,” she said. “I'm sorry.”",
+            "ja": "彼女は、うわさを広めたことを認めました。",
+            "ms": "Dia mengaku berkongsi khabar angin itu."
+          }
+        },
+        {
+          "text": "They accused the guard of sleeping at work.",
+          "meaning": {
+            "en": "The shop was robbed at two, and he saw nothing.",
+            "ja": "彼らは、警備員が仕事中に寝ていたと責めました。",
+            "ms": "Mereka menuduh pengawal itu tidur semasa bertugas."
+          }
+        },
+        {
+          "text": "The man was accused of stealing a motorbike.",
+          "meaning": {
+            "en": "He is in court this week, and the judge is listening.",
+            "ja": "男はバイクを盗んだ罪に問われました。",
+            "ms": "Lelaki itu dituduh mencuri motosikal."
+          }
+        },
+        {
+          "text": "He mentioned seeing a stranger near the gate.",
+          "meaning": {
+            "en": "The police talk to a neighbour, and he remembers something.",
+            "ja": "彼は、門の近くで知らない人を見たと話しました。",
+            "ms": "Dia ada menyebut bahawa dia melihat orang yang tidak dikenali dekat pintu pagar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f06",
+      "pattern": "It is still unknown how / whether ___.",
+      "sentences": [
+        {
+          "text": "It is still unknown how the fire started.",
+          "meaning": {
+            "en": "The investigation will take at least a week.",
+            "ja": "出火の原因はまだ分かっていません。",
+            "ms": "Punca kebakaran itu masih tidak diketahui."
+          }
+        },
+        {
+          "text": "It is not clear whether anyone was inside.",
+          "meaning": {
+            "en": "The building collapsed at midnight, and nobody can go in yet.",
+            "ja": "中に人がいたかどうかは、はっきりしていません。",
+            "ms": "Belum pasti sama ada terdapat orang di dalam."
+          }
+        },
+        {
+          "text": "Nobody knows why the ship turned left.",
+          "meaning": {
+            "en": "It hit the bridge on a clear, calm day.",
+            "ja": "船がなぜ左に曲がったのか、だれにも分かりません。",
+            "ms": "Tiada siapa tahu mengapa kapal itu membelok ke kiri."
+          }
+        },
+        {
+          "text": "The police have not said who called them.",
+          "meaning": {
+            "en": "The reporter asks a third time, and there is still no answer.",
+            "ja": "だれが通報したのか、警察は明らかにしていません。",
+            "ms": "Polis belum memberitahu siapa yang menelefon mereka."
+          }
+        },
+        {
+          "text": "The cause of the explosion remains unknown.",
+          "meaning": {
+            "en": "You read the last line of the article.",
+            "ja": "爆発の原因は不明のままです。",
+            "ms": "Punca letupan itu masih tidak diketahui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c29-f07",
+      "pattern": "Is it true that ___? / According to ___, ___.",
+      "sentences": [
+        {
+          "text": "Is it true that the airport is closed?",
+          "meaning": {
+            "en": "A friend sends you a message with no source, and your flight is tonight.",
+            "ja": "空港が閉鎖されたって本当ですか。",
+            "ms": "Betulkah lapangan terbang itu ditutup?"
+          }
+        },
+        {
+          "text": "According to the authorities, the situation is under control.",
+          "meaning": {
+            "en": "You turn on the radio after the explosion.",
+            "ja": "当局によれば、事態はおさまっているそうです。",
+            "ms": "Menurut pihak berkuasa, keadaan sudah terkawal."
+          }
+        },
+        {
+          "text": "Several people were reportedly seen on the roof.",
+          "meaning": {
+            "en": "You are a reporter, and you are not certain yet.",
+            "ja": "数人が屋根の上で目撃されたとのことです。",
+            "ms": "Beberapa orang dilaporkan dilihat di atas bumbung."
+          }
+        },
+        {
+          "text": "Where did you read that?",
+          "meaning": {
+            "en": "Your uncle says that coffee cures everything.",
+            "ja": "それ、どこで読んだんですか。",
+            "ms": "Di mana awak baca itu?"
+          }
+        },
+        {
+          "text": "I'd wait for an official statement.",
+          "meaning": {
+            "en": "Your friend wants to pass a shocking story on to everyone.",
+            "ja": "私だったら公式の発表を待ちますね。",
+            "ms": "Kalau saya, saya akan tunggu kenyataan rasmi."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Have you seen the headline?",
+      "ja": "見出しを見ましたか",
+      "ms": "Sudah tengok tajuk berita itu?"
+    },
+    "lines": [
+      {
+        "id": "en-c29-s01",
+        "speaker": "Kenji",
+        "text": "Have you seen the headline? There was a robbery at the jewellery shop downstairs.",
+        "meaning": {
+          "ja": "見出しを見ましたか。下の宝石店に強盗が入ったそうですよ。",
+          "ms": "Sudah tengok tajuk berita itu? Ada rompakan di kedai barang kemas di bawah."
+        }
+      },
+      {
+        "id": "en-c29-s02",
+        "speaker": "Farah",
+        "text": "Really? It must have happened at night. The shop was fine when I left at seven.",
+        "meaning": {
+          "ja": "本当ですか。夜のうちに起きたんでしょうね。7時に帰った時は何ともなかったので。",
+          "ms": "Betulkah? Tentu berlaku pada waktu malam. Kedai itu tiada masalah semasa saya balik pukul tujuh."
+        },
+        "wrong": [
+          {
+            "text": "Really? It must happened at night. The shop was fine when I left at seven.",
+            "why": {
+              "en": "After must, talk about the past with have + the done form: “must have happened”.",
+              "ja": "must の後で過去のことを言うには have + 過去分詞：must have happened",
+              "ms": "Selepas must, untuk masa lampau: have + bentuk ketiga."
+            }
+          },
+          {
+            "text": "Really? It can't have happened at night. The shop was fine when I left at seven.",
+            "why": {
+              "en": "At seven everything was fine, so it did happen later. She is almost sure.",
+              "ja": "7時に無事だったなら、その後に起きたはずです。can't have では逆になります。",
+              "ms": "Pukul tujuh masih elok, jadi tentu berlaku selepas itu. “can't have” terbalik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s03",
+        "speaker": "Kenji",
+        "text": "The alarm rang at two. The police think that the thief might have had a key.",
+        "meaning": {
+          "ja": "2時に警報が鳴ったそうです。警察は、泥棒が鍵を持っていたのかもしれないと考えています。",
+          "ms": "Penggera berbunyi pukul dua. Polis fikir pencuri itu mungkin mempunyai kunci."
+        },
+        "wrong": [
+          {
+            "text": "The alarm rang at two. The police think that the thief might had a key.",
+            "why": {
+              "en": "Might never stands right before had: “might have had”.",
+              "ja": "might のすぐ後に had は来ません：might have had",
+              "ms": "Selepas might bukan had terus: “might have had”."
+            }
+          },
+          {
+            "text": "The alarm rang at two. The police think that the thief denies having a key.",
+            "why": {
+              "en": "They haven't found the thief yet, so he can't deny anything.",
+              "ja": "泥棒はまだ見つかっていないので、否定することもできません。",
+              "ms": "Pencuri belum ditemui, jadi dia belum boleh menafikan apa-apa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s04",
+        "speaker": "Farah",
+        "text": "Have they arrested anyone?",
+        "meaning": {
+          "ja": "だれか逮捕されたんですか。",
+          "ms": "Sudah ada sesiapa yang ditangkap?"
+        },
+        "wrong": [
+          {
+            "text": "Have they arrested of anyone?",
+            "why": {
+              "en": "Arrest takes the person directly: “arrest a man”. No “of”.",
+              "ja": "arrest の後はすぐ人です。of は要りません。",
+              "ms": "Arrest terus diikuti orang, tanpa “of”."
+            }
+          },
+          {
+            "text": "Have they released anyone?",
+            "why": {
+              "en": "You can only release a person after you arrest one.",
+              "ja": "release は「釈放する」。まず逮捕が先です。",
+              "ms": "Release = membebaskan. Mesti tangkap dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s05",
+        "speaker": "Kenji",
+        "text": "Not yet. They talked to a man who was seen at the scene, but he denied entering the building.",
+        "meaning": {
+          "ja": "まだです。現場で目撃された男に話を聞いたそうですが、建物には入っていないと言っているそうです。",
+          "ms": "Belum. Mereka bercakap dengan lelaki yang dilihat di tempat kejadian, tetapi dia menafikan dia masuk ke bangunan itu."
+        },
+        "wrong": [
+          {
+            "text": "Not yet. They talked to a man who was seen at the scene, but he denied to enter the building.",
+            "why": {
+              "en": "After deny, use -ing: “denied entering”.",
+              "ja": "deny の後は -ing です：denied entering",
+              "ms": "Selepas deny guna -ing: “denied entering”."
+            }
+          },
+          {
+            "text": "Not yet. They talked to a man who was seen at the scene, and he admitted stealing everything.",
+            "why": {
+              "en": "If he admitted it, the police would arrest him at once.",
+              "ja": "認めたのなら、すぐ逮捕されるはずです。",
+              "ms": "Kalau dia mengaku, tentu polis terus menangkapnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s06",
+        "speaker": "Farah",
+        "text": "My cousin sent me a message. It says that two guards were killed!",
+        "meaning": {
+          "ja": "いとこからメッセージが来ました。警備員が二人亡くなったって！",
+          "ms": "Sepupu saya hantar mesej. Katanya dua orang pengawal terbunuh!"
+        },
+        "wrong": [
+          {
+            "text": "My cousin sent me a message. It says that two guards was killed!",
+            "why": {
+              "en": "Two guards: “were killed”.",
+              "ja": "two guards は複数なので were です。",
+              "ms": "Two guards = jamak: “were killed”."
+            }
+          },
+          {
+            "text": "My cousin sent me a message. It says that two guards were survived!",
+            "why": {
+              "en": "Nobody “is survived”. People survive: “two guards survived”.",
+              "ja": "survive は受け身にしません：two guards survived",
+              "ms": "Survive tidak dipasifkan: “two guards survived”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s07",
+        "speaker": "Kenji",
+        "text": "They can't have been killed. I talked to both of them this morning!",
+        "meaning": {
+          "ja": "そんなはずはありません。今朝、二人と話しましたよ！",
+          "ms": "Mustahil. Saya bercakap dengan kedua-duanya pagi tadi!"
+        },
+        "wrong": [
+          {
+            "text": "They mustn't have been killed. I talked to both of them this morning!",
+            "why": {
+              "en": "For “I'm sure it didn't happen”, English says can't have, not mustn't have.",
+              "ja": "「〜したはずがない」は can't have。mustn't have とは言いません。",
+              "ms": "“Pasti tidak berlaku” = can't have, bukan mustn't have."
+            }
+          },
+          {
+            "text": "They might have been killed. I talked to both of them this morning!",
+            "why": {
+              "en": "He saw them alive this morning, so he is completely sure.",
+              "ja": "今朝会っているので、「かもしれない」では合いません。",
+              "ms": "Dia baru jumpa mereka, jadi dia pasti: bukan “might”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s08",
+        "speaker": "Farah",
+        "text": "Then it's just a rumour. Do you know who started it?",
+        "meaning": {
+          "ja": "じゃあ、ただのうわさですね。だれが言い始めたんでしょう。",
+          "ms": "Jadi itu khabar angin sahaja. Awak tahu siapa yang memulakannya?"
+        },
+        "wrong": [
+          {
+            "text": "Then it's just a rumour. Do you know who did start it?",
+            "why": {
+              "en": "In a question inside a question, no did: “who started it”.",
+              "ja": "質問の中の質問では did は要りません：who started it",
+              "ms": "Dalam soalan tak langsung, tiada did: “who started it”."
+            }
+          },
+          {
+            "text": "Then it's the official story. Do you know who started it?",
+            "why": {
+              "en": "Official means from the police. This story is wrong.",
+              "ja": "official は「公式の」。この話は間違いです。",
+              "ms": "Official = rasmi, daripada polis. Cerita ini salah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s09",
+        "speaker": "Kenji",
+        "text": "No idea. There's no source and no name, so I wouldn't pass it on.",
+        "meaning": {
+          "ja": "さあ。出どころも名前もないので、私なら広めませんね。",
+          "ms": "Entahlah. Tiada sumber dan tiada nama, jadi saya tidak akan sebarkannya."
+        },
+        "wrong": [
+          {
+            "text": "No idea. There's no source and no name, so I'd pass it on right now.",
+            "why": {
+              "en": "No source and no name are reasons to stop, not to share.",
+              "ja": "出どころも名前もないなら、広めない方がいいです。",
+              "ms": "Tiada sumber dan nama: itu sebab untuk berhenti, bukan menyebarkan."
+            }
+          },
+          {
+            "text": "No idea. There's no source and no name, so I wouldn't passed it on.",
+            "why": {
+              "en": "After wouldn't, use the base form: “wouldn't pass it on”.",
+              "ja": "wouldn't の後は動詞の原形です。",
+              "ms": "Selepas wouldn't guna kata dasar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s10",
+        "speaker": "Farah",
+        "text": "I'd better tell her before it spreads any further.",
+        "meaning": {
+          "ja": "これ以上広まる前に、いとこに教えないと。",
+          "ms": "Elok saya beritahu dia sebelum ia merebak lagi."
+        },
+        "wrong": [
+          {
+            "text": "I'd better to tell her before it spreads any further.",
+            "why": {
+              "en": "No “to” after had better: “I'd better tell her”.",
+              "ja": "had better の後に to は要りません。",
+              "ms": "Tiada “to” selepas had better."
+            }
+          },
+          {
+            "text": "I'd better tell her after it spreads any further.",
+            "why": {
+              "en": "After that, it is too late to stop it.",
+              "ja": "広まってからでは遅いです。",
+              "ms": "Selepas ia merebak, sudah terlambat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c29-s11",
+        "speaker": "Kenji",
+        "text": "Good idea. The police are expected to make a statement at five.",
+        "meaning": {
+          "ja": "そうですね。5時に警察の発表があるそうですよ。",
+          "ms": "Bagus. Polis dijangka mengeluarkan kenyataan pada pukul lima."
+        },
+        "wrong": [
+          {
+            "text": "Good idea. The police are expected making a statement at five.",
+            "why": {
+              "en": "Expected to + verb: “expected to make”.",
+              "ja": "be expected の後は to + 動詞です。",
+              "ms": "Selepas expected: to + kata kerja."
+            }
+          },
+          {
+            "text": "Good idea. The police is expected to make a statement at five.",
+            "why": {
+              "en": "Police is always plural in English: “the police are”.",
+              "ja": "police はいつも複数扱い：the police are",
+              "ms": "Police sentiasa jamak: “the police are”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c29-001",
+      "en-c29-002",
+      "en-c29-004",
+      "en-c29-005",
+      "en-c29-006",
+      "en-c29-009",
+      "en-c29-010",
+      "en-c29-011",
+      "en-c29-012",
+      "en-c29-013",
+      "en-c29-014",
+      "en-c29-016",
+      "en-c29-019",
+      "en-c29-021",
+      "en-c29-022",
+      "en-c29-023",
+      "en-c29-024",
+      "en-c29-026",
+      "en-c29-031",
+      "en-c29-032",
+      "en-c29-034",
+      "en-c29-035",
+      "en-c29-036",
+      "en-c29-038",
+      "en-c29-039",
+      "en-c29-041",
+      "en-c29-046",
+      "en-c29-047",
+      "en-c29-050",
+      "en-c29-051",
+      "en-c29-053",
+      "en-c29-058",
+      "en-c29-059",
+      "en-c29-060",
+      "en-c29-061",
+      "en-c29-063",
+      "en-c29-067",
+      "en-c29-069",
+      "en-c29-070",
+      "en-c29-071",
+      "en-c29-072",
+      "en-c29-073",
+      "en-c29-074",
+      "en-c29-075",
+      "en-c29-076",
+      "en-c29-079",
+      "en-c29-080",
+      "en-c29-081",
+      "en-c29-082",
+      "en-c29-083",
+      "en-c29-085",
+      "en-c29-087",
+      "en-c29-088",
+      "en-c29-089",
+      "en-c29-090",
+      "en-c29-091",
+      "en-c29-094",
+      "en-c29-095",
+      "en-c29-099",
+      "en-c29-100",
+      "en-c29-101",
+      "en-c29-102",
+      "en-c29-103",
+      "en-c29-105",
+      "en-c29-106",
+      "en-c29-108",
+      "en-c29-109",
+      "en-c29-110",
+      "en-c29-112",
+      "en-c29-113",
+      "en-c29-115",
+      "en-c29-116",
+      "en-c29-117",
+      "en-c29-118",
+      "en-c29-120",
+      "en-c29-121",
+      "en-c29-122",
+      "en-c29-123",
+      "en-c29-124",
+      "en-c29-126"
+    ],
+    "patterns": [
+      "en-c29-f01",
+      "en-c29-f02",
+      "en-c29-f03",
+      "en-c29-f04",
+      "en-c29-f05"
+    ]
+  }
+}

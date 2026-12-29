@@ -1,0 +1,2138 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c32",
+  "chapter": 32,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "What if the ice melts?",
+    "ja": "氷が溶けたらどうなる？",
+    "ms": "Bagaimana jika ais mencair?"
+  },
+  "can": {
+    "en": "Talk about the environment: what is going wrong, what could have been done, and what one person or one company can do.",
+    "ja": "環境について、何が問題か、何ができたはずか、一人や一社に何ができるかを話せます。",
+    "ms": "Bercakap tentang alam sekitar: apa yang tidak kena, apa yang patut dibuat, dan apa yang boleh dilakukan oleh seseorang atau sebuah syarikat."
+  },
+  "cards": [
+    {
+      "id": "en-c32-001",
+      "text": "environment",
+      "pos": "noun",
+      "meaning": {
+        "en": "The air, water, land, plants and animals around us.",
+        "ja": "環境",
+        "ms": "alam sekitar, persekitaran"
+      },
+      "near": [
+        "climate"
+      ]
+    },
+    {
+      "id": "en-c32-002",
+      "text": "climate",
+      "pos": "noun",
+      "meaning": {
+        "en": "The usual weather of a place over many years.",
+        "ja": "気候",
+        "ms": "iklim"
+      },
+      "note": {
+        "en": "Weather is today; climate is thirty years.",
+        "ja": "weather は今日の天気、climate は長年の気候です。",
+        "ms": "Weather = cuaca hari ini; climate = iklim bertahun-tahun."
+      },
+      "near": [
+        "environment"
+      ]
+    },
+    {
+      "id": "en-c32-003",
+      "text": "global warming",
+      "pos": "noun",
+      "meaning": {
+        "en": "When the whole earth gets warmer, year after year.",
+        "ja": "地球温暖化",
+        "ms": "pemanasan global"
+      }
+    },
+    {
+      "id": "en-c32-004",
+      "text": "greenhouse gas",
+      "pos": "noun",
+      "meaning": {
+        "en": "A gas that keeps heat near the earth.",
+        "ja": "温室効果ガス",
+        "ms": "gas rumah hijau"
+      }
+    },
+    {
+      "id": "en-c32-005",
+      "text": "carbon",
+      "pos": "noun",
+      "meaning": {
+        "en": "What coal is mostly made of; also, short for the gas that comes from burning fuel.",
+        "ja": "炭素・二酸化炭素",
+        "ms": "karbon"
+      }
+    },
+    {
+      "id": "en-c32-006",
+      "text": "emission",
+      "pos": "noun",
+      "meaning": {
+        "en": "Gas that goes out into the air: car emissions.",
+        "ja": "排出（物）",
+        "ms": "pelepasan (gas)"
+      },
+      "near": [
+        "pollution",
+        "exhaust"
+      ]
+    },
+    {
+      "id": "en-c32-007",
+      "text": "pollution",
+      "pos": "noun",
+      "meaning": {
+        "en": "Dirty things in the air, water or ground.",
+        "ja": "汚染・公害",
+        "ms": "pencemaran"
+      },
+      "near": [
+        "emission",
+        "exhaust"
+      ]
+    },
+    {
+      "id": "en-c32-008",
+      "text": "exhaust",
+      "pos": "noun",
+      "meaning": {
+        "en": "The dirty gas that comes out of a car.",
+        "ja": "排気ガス",
+        "ms": "asap ekzos"
+      },
+      "near": [
+        "pollution",
+        "emission"
+      ]
+    },
+    {
+      "id": "en-c32-009",
+      "text": "oil",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thick liquid from under the ground, or from plants for cooking.",
+        "ja": "石油・油",
+        "ms": "minyak"
+      },
+      "near": [
+        "coal"
+      ]
+    },
+    {
+      "id": "en-c32-010",
+      "text": "coal",
+      "pos": "noun",
+      "meaning": {
+        "en": "A black stone that people burn for heat.",
+        "ja": "石炭",
+        "ms": "arang batu"
+      },
+      "near": [
+        "oil"
+      ]
+    },
+    {
+      "id": "en-c32-011",
+      "text": "fossil fuel",
+      "pos": "noun",
+      "meaning": {
+        "en": "Oil, coal or gas. It took millions of years to form.",
+        "ja": "化石燃料",
+        "ms": "bahan api fosil"
+      }
+    },
+    {
+      "id": "en-c32-012",
+      "text": "solar panel",
+      "pos": "noun",
+      "meaning": {
+        "en": "A flat thing on a roof that turns sunlight into electricity.",
+        "ja": "太陽光パネル",
+        "ms": "panel solar"
+      },
+      "forms": [
+        "solar panels"
+      ]
+    },
+    {
+      "id": "en-c32-013",
+      "text": "wind",
+      "pos": "noun",
+      "meaning": {
+        "en": "Air that moves.",
+        "ja": "風",
+        "ms": "angin"
+      }
+    },
+    {
+      "id": "en-c32-014",
+      "text": "power plant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place that makes electricity.",
+        "ja": "発電所",
+        "ms": "loji kuasa"
+      }
+    },
+    {
+      "id": "en-c32-015",
+      "text": "resource",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something useful that a country or a company has: water, forests, time.",
+        "ja": "資源",
+        "ms": "sumber"
+      },
+      "near": [
+        "raw material"
+      ]
+    },
+    {
+      "id": "en-c32-016",
+      "text": "raw material",
+      "pos": "noun",
+      "meaning": {
+        "en": "What a factory starts with: wood, oil, cotton.",
+        "ja": "原料",
+        "ms": "bahan mentah"
+      },
+      "near": [
+        "resource"
+      ]
+    },
+    {
+      "id": "en-c32-017",
+      "text": "plastic",
+      "pos": "noun",
+      "meaning": {
+        "en": "A light material made from oil: bottles, bags, toys.",
+        "ja": "プラスチック",
+        "ms": "plastik"
+      }
+    },
+    {
+      "id": "en-c32-018",
+      "text": "packaging",
+      "pos": "noun",
+      "meaning": {
+        "en": "The box, bag or paper around a product.",
+        "ja": "包装",
+        "ms": "pembungkusan"
+      }
+    },
+    {
+      "id": "en-c32-019",
+      "text": "landfill",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where rubbish is buried.",
+        "ja": "ごみの埋め立て地",
+        "ms": "tapak pelupusan sampah"
+      }
+    },
+    {
+      "id": "en-c32-020",
+      "text": "chemical",
+      "pos": "noun",
+      "meaning": {
+        "en": "A strong material made in a factory or a laboratory. Also an adjective.",
+        "ja": "化学物質・薬品",
+        "ms": "bahan kimia"
+      }
+    },
+    {
+      "id": "en-c32-021",
+      "text": "pesticide",
+      "pos": "noun",
+      "meaning": {
+        "en": "A chemical that kills insects on plants.",
+        "ja": "農薬・殺虫剤",
+        "ms": "racun perosak"
+      }
+    },
+    {
+      "id": "en-c32-022",
+      "text": "soil",
+      "pos": "noun",
+      "meaning": {
+        "en": "The top part of the ground, where plants grow.",
+        "ja": "土・土壌",
+        "ms": "tanah"
+      },
+      "near": [
+        "earth"
+      ]
+    },
+    {
+      "id": "en-c32-023",
+      "text": "crop",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plant that farmers grow for food or money.",
+        "ja": "作物",
+        "ms": "tanaman"
+      }
+    },
+    {
+      "id": "en-c32-024",
+      "text": "cattle",
+      "pos": "noun",
+      "meaning": {
+        "en": "Cows, as a group.",
+        "ja": "牛（まとめて）",
+        "ms": "lembu (sekumpulan)"
+      },
+      "forms": [
+        "cattle"
+      ],
+      "near": [
+        "cow"
+      ]
+    },
+    {
+      "id": "en-c32-025",
+      "text": "sheep",
+      "pos": "noun",
+      "meaning": {
+        "en": "A farm animal that gives us wool.",
+        "ja": "羊",
+        "ms": "biri-biri"
+      },
+      "forms": [
+        "sheep"
+      ],
+      "note": {
+        "en": "One sheep, ten sheep.",
+        "ja": "複数形も sheep です。",
+        "ms": "Jamak juga sheep."
+      }
+    },
+    {
+      "id": "en-c32-026",
+      "text": "pig",
+      "pos": "noun",
+      "meaning": {
+        "en": "A pink or black farm animal. Some religions don't allow its meat.",
+        "ja": "豚",
+        "ms": "khinzir, babi"
+      }
+    },
+    {
+      "id": "en-c32-027",
+      "text": "cow",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big animal that gives us milk.",
+        "ja": "牛・雌牛",
+        "ms": "lembu"
+      },
+      "near": [
+        "cattle"
+      ]
+    },
+    {
+      "id": "en-c32-028",
+      "text": "deforestation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When forests are cut down.",
+        "ja": "森林破壊",
+        "ms": "penebangan hutan"
+      }
+    },
+    {
+      "id": "en-c32-029",
+      "text": "rainforest",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thick forest in a hot, wet country.",
+        "ja": "熱帯雨林",
+        "ms": "hutan hujan"
+      },
+      "near": [
+        "jungle"
+      ]
+    },
+    {
+      "id": "en-c32-030",
+      "text": "jungle",
+      "pos": "noun",
+      "meaning": {
+        "en": "Another word for a thick, hot forest.",
+        "ja": "ジャングル",
+        "ms": "hutan rimba"
+      },
+      "near": [
+        "rainforest"
+      ]
+    },
+    {
+      "id": "en-c32-031",
+      "text": "wildlife",
+      "pos": "noun",
+      "meaning": {
+        "en": "Animals and plants that live free.",
+        "ja": "野生生物",
+        "ms": "hidupan liar"
+      },
+      "near": [
+        "species"
+      ]
+    },
+    {
+      "id": "en-c32-032",
+      "text": "species",
+      "pos": "noun",
+      "meaning": {
+        "en": "One kind of animal or plant.",
+        "ja": "（生物の）種",
+        "ms": "spesies"
+      },
+      "forms": [
+        "species"
+      ],
+      "near": [
+        "wildlife"
+      ]
+    },
+    {
+      "id": "en-c32-033",
+      "text": "habitat",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where an animal or plant normally lives.",
+        "ja": "生息地",
+        "ms": "habitat"
+      }
+    },
+    {
+      "id": "en-c32-034",
+      "text": "extinction",
+      "pos": "noun",
+      "meaning": {
+        "en": "When the last one of its kind has died.",
+        "ja": "絶滅",
+        "ms": "kepupusan"
+      }
+    },
+    {
+      "id": "en-c32-035",
+      "text": "elephant",
+      "pos": "noun",
+      "meaning": {
+        "en": "The biggest animal on land.",
+        "ja": "象",
+        "ms": "gajah"
+      }
+    },
+    {
+      "id": "en-c32-036",
+      "text": "tiger",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big orange cat with black stripes.",
+        "ja": "トラ",
+        "ms": "harimau"
+      }
+    },
+    {
+      "id": "en-c32-037",
+      "text": "turtle",
+      "pos": "noun",
+      "meaning": {
+        "en": "An animal with a hard shell on its back. Some live in the sea.",
+        "ja": "カメ",
+        "ms": "penyu, kura-kura"
+      }
+    },
+    {
+      "id": "en-c32-038",
+      "text": "coral reef",
+      "pos": "noun",
+      "meaning": {
+        "en": "A colourful place under the sea, built by tiny animals.",
+        "ja": "サンゴ礁",
+        "ms": "terumbu karang"
+      }
+    },
+    {
+      "id": "en-c32-039",
+      "text": "ocean",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very big sea.",
+        "ja": "海・大洋",
+        "ms": "lautan"
+      },
+      "near": [
+        "shore"
+      ]
+    },
+    {
+      "id": "en-c32-040",
+      "text": "sea level",
+      "pos": "noun",
+      "meaning": {
+        "en": "How high the sea is.",
+        "ja": "海面・海抜",
+        "ms": "paras laut"
+      }
+    },
+    {
+      "id": "en-c32-041",
+      "text": "heatwave",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many very hot days, one after the other.",
+        "ja": "熱波・猛暑",
+        "ms": "gelombang haba"
+      },
+      "near": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "en-c32-042",
+      "text": "wildfire",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big fire in a forest or in dry grass.",
+        "ja": "山火事",
+        "ms": "kebakaran hutan"
+      },
+      "near": [
+        "heatwave"
+      ]
+    },
+    {
+      "id": "en-c32-043",
+      "text": "rainfall",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much rain falls in a place.",
+        "ja": "降水量",
+        "ms": "jumlah hujan"
+      }
+    },
+    {
+      "id": "en-c32-044",
+      "text": "conservation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Protecting nature so that it isn't lost.",
+        "ja": "保護・保全",
+        "ms": "pemuliharaan"
+      },
+      "near": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-c32-045",
+      "text": "nature",
+      "pos": "noun",
+      "meaning": {
+        "en": "Everything that people didn't make: animals, plants, mountains, rain.",
+        "ja": "自然",
+        "ms": "alam semula jadi"
+      },
+      "near": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "en-c32-046",
+      "text": "activist",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who works hard for a change in society.",
+        "ja": "活動家",
+        "ms": "aktivis"
+      }
+    },
+    {
+      "id": "en-c32-047",
+      "text": "awareness",
+      "pos": "noun",
+      "meaning": {
+        "en": "Knowing that something is there and that it matters.",
+        "ja": "意識・認識",
+        "ms": "kesedaran"
+      }
+    },
+    {
+      "id": "en-c32-048",
+      "text": "footprint",
+      "pos": "noun",
+      "meaning": {
+        "en": "The mark of a foot. A carbon footprint: how much carbon you cause.",
+        "ja": "足跡・（炭素の）排出量",
+        "ms": "tapak kaki, jejak (karbon)"
+      }
+    },
+    {
+      "id": "en-c32-049",
+      "text": "planet",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very big ball that goes round the sun.",
+        "ja": "惑星",
+        "ms": "planet"
+      },
+      "near": [
+        "earth",
+        "moon"
+      ]
+    },
+    {
+      "id": "en-c32-050",
+      "text": "earth",
+      "pos": "noun",
+      "meaning": {
+        "en": "The planet that we live on; also, soil.",
+        "ja": "地球・土",
+        "ms": "bumi"
+      },
+      "near": [
+        "soil",
+        "planet",
+        "moon"
+      ]
+    },
+    {
+      "id": "en-c32-051",
+      "text": "moon",
+      "pos": "noun",
+      "meaning": {
+        "en": "You see it in the sky at night.",
+        "ja": "月",
+        "ms": "bulan"
+      },
+      "near": [
+        "earth",
+        "planet"
+      ]
+    },
+    {
+      "id": "en-c32-052",
+      "text": "universe",
+      "pos": "noun",
+      "meaning": {
+        "en": "Everything: all the stars and planets.",
+        "ja": "宇宙",
+        "ms": "alam semesta"
+      }
+    },
+    {
+      "id": "en-c32-053",
+      "text": "surface",
+      "pos": "noun",
+      "meaning": {
+        "en": "The top or the outside of something.",
+        "ja": "表面",
+        "ms": "permukaan"
+      }
+    },
+    {
+      "id": "en-c32-054",
+      "text": "layer",
+      "pos": "noun",
+      "meaning": {
+        "en": "One flat thing on top of another: a layer of dust.",
+        "ja": "層",
+        "ms": "lapisan"
+      }
+    },
+    {
+      "id": "en-c32-055",
+      "text": "spring",
+      "pos": "noun",
+      "meaning": {
+        "en": "The season after winter: flowers open.",
+        "ja": "春",
+        "ms": "musim bunga"
+      },
+      "near": [
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "en-c32-056",
+      "text": "autumn",
+      "pos": "noun",
+      "meaning": {
+        "en": "The season before winter: leaves fall.",
+        "ja": "秋",
+        "ms": "musim luruh"
+      },
+      "near": [
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "id": "en-c32-057",
+      "text": "cotton",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plant that shirts are made from.",
+        "ja": "綿・コットン",
+        "ms": "kapas"
+      }
+    },
+    {
+      "id": "en-c32-058",
+      "text": "cycle",
+      "pos": "noun",
+      "meaning": {
+        "en": "Things that happen again and again in the same order. Also a verb: to ride a bicycle.",
+        "ja": "循環・周期",
+        "ms": "kitaran"
+      },
+      "forms": [
+        "cycles",
+        "cycled",
+        "cycling"
+      ]
+    },
+    {
+      "id": "en-c32-059",
+      "text": "reduction",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something gets smaller or less.",
+        "ja": "削減・減少",
+        "ms": "pengurangan"
+      },
+      "near": [
+        "destruction"
+      ]
+    },
+    {
+      "id": "en-c32-060",
+      "text": "destruction",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something is destroyed.",
+        "ja": "破壊",
+        "ms": "kemusnahan"
+      },
+      "near": [
+        "reduction"
+      ]
+    },
+    {
+      "id": "en-c32-061",
+      "text": "shore",
+      "pos": "noun",
+      "meaning": {
+        "en": "The land at the edge of a sea or a lake.",
+        "ja": "岸",
+        "ms": "pantai, tepian"
+      },
+      "near": [
+        "ocean"
+      ]
+    },
+    {
+      "id": "en-c32-062",
+      "text": "emit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send out gas, light or heat. Formal.",
+        "ja": "排出する",
+        "ms": "mengeluarkan (gas)"
+      },
+      "forms": [
+        "emitted",
+        "emitting"
+      ]
+    },
+    {
+      "id": "en-c32-063",
+      "text": "absorb",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take in water, heat or gas, as a towel does.",
+        "ja": "吸収する",
+        "ms": "menyerap"
+      }
+    },
+    {
+      "id": "en-c32-064",
+      "text": "melt",
+      "pos": "verb",
+      "meaning": {
+        "en": "To turn from ice into water.",
+        "ja": "溶ける・溶かす",
+        "ms": "mencair, mencairkan"
+      }
+    },
+    {
+      "id": "en-c32-065",
+      "text": "dump",
+      "pos": "verb",
+      "meaning": {
+        "en": "To throw rubbish in a place where it shouldn't go.",
+        "ja": "（ごみを）捨てる",
+        "ms": "membuang (sesuka hati)"
+      },
+      "near": [
+        "dispose of"
+      ]
+    },
+    {
+      "id": "en-c32-066",
+      "text": "dispose of",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get rid of something. Formal.",
+        "ja": "処分する",
+        "ms": "melupuskan"
+      },
+      "near": [
+        "dump"
+      ]
+    },
+    {
+      "id": "en-c32-067",
+      "text": "conserve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To protect; to use only a little: conserve water.",
+        "ja": "保護する・節約する",
+        "ms": "memulihara, menjimatkan"
+      },
+      "near": [
+        "preserve"
+      ]
+    },
+    {
+      "id": "en-c32-068",
+      "text": "preserve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep something as it is.",
+        "ja": "保存する・守る",
+        "ms": "memelihara"
+      },
+      "near": [
+        "conserve"
+      ]
+    },
+    {
+      "id": "en-c32-069",
+      "text": "generate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make electricity, money or ideas.",
+        "ja": "生み出す・発電する",
+        "ms": "menjana"
+      },
+      "near": [
+        "produce"
+      ]
+    },
+    {
+      "id": "en-c32-070",
+      "text": "produce",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make or grow something.",
+        "ja": "生み出す・生産する",
+        "ms": "menghasilkan"
+      },
+      "near": [
+        "generate"
+      ]
+    },
+    {
+      "id": "en-c32-071",
+      "text": "consume",
+      "pos": "verb",
+      "meaning": {
+        "en": "To use energy or time, or to eat or drink. Formal.",
+        "ja": "消費する",
+        "ms": "menggunakan"
+      }
+    },
+    {
+      "id": "en-c32-072",
+      "text": "harvest",
+      "pos": "noun",
+      "meaning": {
+        "en": "When farmers bring in the crop. Also a verb.",
+        "ja": "収穫",
+        "ms": "penuaian, hasil tuaian"
+      },
+      "forms": [
+        "harvests",
+        "harvested",
+        "harvesting"
+      ]
+    },
+    {
+      "id": "en-c32-073",
+      "text": "die out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To become fewer and fewer until none is left.",
+        "ja": "絶滅する・死に絶える",
+        "ms": "pupus"
+      },
+      "near": [
+        "wipe out"
+      ]
+    },
+    {
+      "id": "en-c32-074",
+      "text": "endanger",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something in danger.",
+        "ja": "危険にさらす",
+        "ms": "membahayakan"
+      },
+      "near": [
+        "threaten"
+      ]
+    },
+    {
+      "id": "en-c32-075",
+      "text": "threaten",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you will hurt someone; to be a danger to something.",
+        "ja": "脅す・脅かす",
+        "ms": "mengancam"
+      },
+      "near": [
+        "endanger"
+      ]
+    },
+    {
+      "id": "en-c32-076",
+      "text": "wipe out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To destroy all of something.",
+        "ja": "全滅させる",
+        "ms": "memusnahkan sama sekali"
+      },
+      "near": [
+        "die out"
+      ]
+    },
+    {
+      "id": "en-c32-077",
+      "text": "ban",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say officially that something isn't allowed. Also a noun.",
+        "ja": "禁止する",
+        "ms": "mengharamkan, melarang"
+      }
+    },
+    {
+      "id": "en-c32-078",
+      "text": "switch to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop using one thing and start using another.",
+        "ja": "〜に切り替える",
+        "ms": "bertukar kepada"
+      }
+    },
+    {
+      "id": "en-c32-079",
+      "text": "reuse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To use something again.",
+        "ja": "再利用する",
+        "ms": "mengguna semula"
+      }
+    },
+    {
+      "id": "en-c32-080",
+      "text": "sustain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something continue for a long time.",
+        "ja": "持続させる",
+        "ms": "mengekalkan"
+      }
+    },
+    {
+      "id": "en-c32-081",
+      "text": "raise awareness",
+      "pos": "verb",
+      "meaning": {
+        "en": "To help more people know about a problem.",
+        "ja": "意識を高める",
+        "ms": "meningkatkan kesedaran"
+      }
+    },
+    {
+      "id": "en-c32-082",
+      "text": "take action",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something about a problem.",
+        "ja": "行動を起こす",
+        "ms": "mengambil tindakan"
+      }
+    },
+    {
+      "id": "en-c32-083",
+      "text": "minimise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something as small as possible.",
+        "ja": "最小限にする",
+        "ms": "meminimumkan"
+      }
+    },
+    {
+      "id": "en-c32-084",
+      "text": "hunt",
+      "pos": "verb",
+      "meaning": {
+        "en": "To follow and kill wild animals.",
+        "ja": "狩る",
+        "ms": "memburu"
+      }
+    },
+    {
+      "id": "en-c32-085",
+      "text": "feed",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give food to someone.",
+        "ja": "食べ物を与える",
+        "ms": "memberi makan"
+      },
+      "forms": [
+        "fed"
+      ]
+    },
+    {
+      "id": "en-c32-086",
+      "text": "flow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move like water in a river.",
+        "ja": "流れる",
+        "ms": "mengalir"
+      }
+    },
+    {
+      "id": "en-c32-087",
+      "text": "exist",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be real; to be there.",
+        "ja": "存在する",
+        "ms": "wujud"
+      }
+    },
+    {
+      "id": "en-c32-088",
+      "text": "environmental",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About the environment.",
+        "ja": "環境の",
+        "ms": "(berkaitan) alam sekitar"
+      }
+    },
+    {
+      "id": "en-c32-089",
+      "text": "natural",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Made by nature, not by people.",
+        "ja": "自然の・天然の",
+        "ms": "semula jadi"
+      },
+      "near": [
+        "organic"
+      ]
+    },
+    {
+      "id": "en-c32-090",
+      "text": "renewable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It comes back, so it never runs out: wind, sun, water.",
+        "ja": "再生可能な",
+        "ms": "boleh diperbaharui"
+      },
+      "near": [
+        "sustainable",
+        "solar"
+      ]
+    },
+    {
+      "id": "en-c32-091",
+      "text": "sustainable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Able to go on for a long time without harm.",
+        "ja": "持続可能な",
+        "ms": "mampan"
+      },
+      "near": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "id": "en-c32-092",
+      "text": "solar",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From the sun.",
+        "ja": "太陽の",
+        "ms": "solar"
+      },
+      "near": [
+        "renewable",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "en-c32-093",
+      "text": "nuclear",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Using the power inside very small things.",
+        "ja": "原子力の・核の",
+        "ms": "nuklear"
+      }
+    },
+    {
+      "id": "en-c32-094",
+      "text": "toxic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Dangerous to eat, drink or breathe.",
+        "ja": "有毒な",
+        "ms": "beracun"
+      },
+      "near": [
+        "polluted"
+      ]
+    },
+    {
+      "id": "en-c32-095",
+      "text": "disposable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You use it once and throw it away.",
+        "ja": "使い捨ての",
+        "ms": "pakai buang"
+      }
+    },
+    {
+      "id": "en-c32-096",
+      "text": "organic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Grown without chemicals.",
+        "ja": "有機栽培の・オーガニックの",
+        "ms": "organik"
+      },
+      "near": [
+        "natural"
+      ]
+    },
+    {
+      "id": "en-c32-097",
+      "text": "endangered",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In danger of dying out.",
+        "ja": "絶滅危惧の",
+        "ms": "terancam"
+      },
+      "near": [
+        "extinct"
+      ]
+    },
+    {
+      "id": "en-c32-098",
+      "text": "extinct",
+      "pos": "adjective",
+      "meaning": {
+        "en": "No longer alive anywhere.",
+        "ja": "絶滅した",
+        "ms": "pupus"
+      },
+      "near": [
+        "endangered"
+      ]
+    },
+    {
+      "id": "en-c32-099",
+      "text": "wild",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Living free in nature, not with people.",
+        "ja": "野生の",
+        "ms": "liar"
+      }
+    },
+    {
+      "id": "en-c32-100",
+      "text": "tropical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From the hot, wet parts of the earth.",
+        "ja": "熱帯の",
+        "ms": "tropika"
+      }
+    },
+    {
+      "id": "en-c32-101",
+      "text": "humid",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of water in the air.",
+        "ja": "湿気の多い・蒸し暑い",
+        "ms": "lembap"
+      }
+    },
+    {
+      "id": "en-c32-102",
+      "text": "extreme",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very strong or unusual.",
+        "ja": "極端な",
+        "ms": "melampau"
+      },
+      "near": [
+        "drastic"
+      ]
+    },
+    {
+      "id": "en-c32-103",
+      "text": "drastic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Strong and sudden: drastic action.",
+        "ja": "思い切った・抜本的な",
+        "ms": "drastik"
+      },
+      "near": [
+        "extreme"
+      ]
+    },
+    {
+      "id": "en-c32-104",
+      "text": "scarce",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Hard to find because there isn't enough.",
+        "ja": "乏しい・不足した",
+        "ms": "sukar didapati, terhad"
+      }
+    },
+    {
+      "id": "en-c32-105",
+      "text": "polluted",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Dirty and harmful: a polluted river.",
+        "ja": "汚染された",
+        "ms": "tercemar"
+      },
+      "near": [
+        "toxic"
+      ]
+    },
+    {
+      "id": "en-c32-106",
+      "text": "deep",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It is a long way down to the bottom.",
+        "ja": "深い",
+        "ms": "dalam"
+      }
+    },
+    {
+      "id": "en-c32-107",
+      "text": "visible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can see it.",
+        "ja": "目に見える",
+        "ms": "kelihatan"
+      }
+    },
+    {
+      "id": "en-c32-108",
+      "text": "wooden",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Made of wood.",
+        "ja": "木製の",
+        "ms": "(diperbuat daripada) kayu"
+      }
+    },
+    {
+      "id": "en-c32-109",
+      "text": "naturally",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a natural way; of course.",
+        "ja": "自然に・当然",
+        "ms": "secara semula jadi"
+      }
+    },
+    {
+      "id": "en-c32-110",
+      "text": "severely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Very badly.",
+        "ja": "ひどく・深刻に",
+        "ms": "dengan teruk"
+      }
+    },
+    {
+      "id": "en-c32-111",
+      "text": "permanently",
+      "pos": "adverb",
+      "meaning": {
+        "en": "For ever.",
+        "ja": "永久に",
+        "ms": "secara kekal"
+      }
+    },
+    {
+      "id": "en-c32-112",
+      "text": "provided that",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "Only if.",
+        "ja": "〜という条件で",
+        "ms": "dengan syarat"
+      }
+    },
+    {
+      "id": "en-c32-113",
+      "text": "bound to",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It will surely happen: be bound to happen.",
+        "ja": "必ず〜する",
+        "ms": "pasti akan"
+      },
+      "near": [
+        "about to"
+      ]
+    },
+    {
+      "id": "en-c32-114",
+      "text": "about to",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In the next minute: be about to leave.",
+        "ja": "まさに〜するところ",
+        "ms": "hampir hendak, baru hendak"
+      },
+      "near": [
+        "bound to"
+      ]
+    },
+    {
+      "id": "en-c32-115",
+      "text": "for the sake of",
+      "pos": "preposition",
+      "meaning": {
+        "en": "To help or to please someone or something.",
+        "ja": "〜のために",
+        "ms": "demi"
+      },
+      "near": [
+        "thanks to",
+        "by means of"
+      ]
+    },
+    {
+      "id": "en-c32-116",
+      "text": "by means of",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Using this. Formal.",
+        "ja": "〜によって・〜を用いて",
+        "ms": "dengan menggunakan"
+      },
+      "near": [
+        "thanks to",
+        "for the sake of"
+      ]
+    },
+    {
+      "id": "en-c32-117",
+      "text": "thanks to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Because of something good or someone kind.",
+        "ja": "〜のおかげで",
+        "ms": "berkat, hasil daripada"
+      },
+      "near": [
+        "for the sake of",
+        "by means of"
+      ]
+    },
+    {
+      "id": "en-c32-118",
+      "text": "in the meantime",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Until that happens.",
+        "ja": "その間に・それまで",
+        "ms": "sementara itu"
+      }
+    },
+    {
+      "id": "en-c32-119",
+      "text": "worse",
+      "pos": "adjective",
+      "meaning": {
+        "en": "More bad (the comparative of \"bad\").",
+        "ja": "もっと悪い（\"bad\" の比較級）。",
+        "ms": "lebih teruk"
+      }
+    },
+    {
+      "id": "en-c32-120",
+      "text": "season",
+      "pos": "noun",
+      "meaning": {
+        "en": "One of the parts of a year: the dry season, the rainy season.",
+        "ja": "季節",
+        "ms": "musim"
+      }
+    },
+    {
+      "id": "en-c32-121",
+      "text": "winter",
+      "pos": "noun",
+      "meaning": {
+        "en": "The coldest season.",
+        "ja": "冬",
+        "ms": "musim sejuk"
+      },
+      "near": [
+        "spring",
+        "autumn"
+      ]
+    },
+    {
+      "id": "en-c32-122",
+      "text": "summer",
+      "pos": "noun",
+      "meaning": {
+        "en": "The hottest season.",
+        "ja": "夏",
+        "ms": "musim panas"
+      }
+    },
+    {
+      "id": "en-c32-123",
+      "text": "truck",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big vehicle that carries heavy things.",
+        "ja": "トラック",
+        "ms": "lori"
+      }
+    },
+    {
+      "id": "en-c32-124",
+      "text": "being",
+      "pos": "verb",
+      "meaning": {
+        "en": "Be + -ing: “without being asked”.",
+        "ja": "be の -ing 形（〜されること）",
+        "ms": "(bentuk -ing bagi be)"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c32-f01",
+      "pattern": "If we had ___, we would ___ now. (then and now)",
+      "sentences": [
+        {
+          "text": "If they had protected the forest, we would still have clean water.",
+          "meaning": {
+            "en": "Your grandfather points at a brown river and a hill without trees.",
+            "ja": "森を守っていたら、今もきれいな水があるはずです。",
+            "ms": "Jika mereka melindungi hutan itu dahulu, kita masih ada air bersih sekarang."
+          }
+        },
+        {
+          "text": "If I had bought a smaller car, I would have some money now.",
+          "meaning": {
+            "en": "You fill the tank and look at the bill with sadness.",
+            "ja": "小さい車を買っていたら、今ごろお金が残っているのに。",
+            "ms": "Kalau saya membeli kereta yang lebih kecil dahulu, tentu saya ada wang sekarang."
+          }
+        },
+        {
+          "text": "If you had closed the window, the room wouldn't be so wet.",
+          "meaning": {
+            "en": "Your son left for school, and then the storm came.",
+            "ja": "窓を閉めていたら、部屋がこんなにぬれていないのに。",
+            "ms": "Kalau awak tutup tingkap tadi, bilik ini tidak basah begini."
+          }
+        },
+        {
+          "text": "If nobody had hunted them, these birds would still exist.",
+          "meaning": {
+            "en": "A child asks why the picture in the museum is so old.",
+            "ja": "だれも狩らなかったら、この鳥は今も存在するでしょう。",
+            "ms": "Jika tiada orang memburunya, burung ini masih wujud."
+          }
+        },
+        {
+          "text": "We'd be there by now if we had taken the train.",
+          "meaning": {
+            "en": "You sit in a hot car on a highway, and nothing moves.",
+            "ja": "電車で行っていたら、もう着いているのに。",
+            "ms": "Kita sudah sampai sekarang kalau kita naik kereta api tadi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f02",
+      "pattern": "provided that ___ / as long as ___ / unless ___",
+      "sentences": [
+        {
+          "text": "You can sleep here, provided that you take your rubbish home.",
+          "meaning": {
+            "en": "A park guard answers a family with a big bag.",
+            "ja": "ごみを持ち帰るなら、ここに泊まってもいいです。",
+            "ms": "Anda boleh bermalam di sini, dengan syarat anda membawa pulang sampah."
+          }
+        },
+        {
+          "text": "I'll join you, as long as nobody picks up a snake.",
+          "meaning": {
+            "en": "Your friends plan a night walk in the rainforest.",
+            "ja": "だれも蛇を捕まえないなら、参加します。",
+            "ms": "Saya akan ikut, asalkan tiada sesiapa mengambil ular."
+          }
+        },
+        {
+          "text": "Unless we take action, this beach will disappear.",
+          "meaning": {
+            "en": "An activist holds up two photos, one from 1990 and one from today.",
+            "ja": "行動を起こさなければ、この浜辺はなくなってしまいます。",
+            "ms": "Kalau kita tidak bertindak, pantai ini akan hilang."
+          }
+        },
+        {
+          "text": "We accept old phones, provided that the battery has been removed.",
+          "meaning": {
+            "en": "A customer puts a full box on the counter of a recycling shop.",
+            "ja": "電池を外してあれば、古い電話を引き取ります。",
+            "ms": "Kami menerima telefon lama, dengan syarat baterinya sudah dikeluarkan."
+          }
+        },
+        {
+          "text": "The plan will work, as long as everybody helps.",
+          "meaning": {
+            "en": "Ten neighbours stand in front of a mountain of plastic.",
+            "ja": "みんなが協力すれば、その計画はうまくいきます。",
+            "ms": "Rancangan itu akan berjaya, asalkan semua orang membantu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f03",
+      "pattern": "be bound to ___ / be about to ___ / be likely to ___",
+      "sentences": [
+        {
+          "text": "Prices are bound to rise after such a dry year.",
+          "meaning": {
+            "en": "A shop owner looks at the few vegetables in his basket.",
+            "ja": "こんなに雨の少ない年の後は、必ず値段が上がります。",
+            "ms": "Harga pasti naik selepas tahun yang begitu kering."
+          }
+        },
+        {
+          "text": "Quick, take a photo! The turtle is about to disappear.",
+          "meaning": {
+            "en": "You sit in a small boat, and your friend looks for her camera.",
+            "ja": "早く写真を！カメがもうすぐ見えなくなるよ。",
+            "ms": "Cepat, ambil gambar! Penyu itu hampir hendak hilang."
+          }
+        },
+        {
+          "text": "It's likely to flood again before the end of the year.",
+          "meaning": {
+            "en": "A family asks if it is safe to buy the house by the river.",
+            "ja": "年末までに、また洪水になりそうです。",
+            "ms": "Kawasan itu mungkin banjir lagi sebelum akhir tahun."
+          }
+        },
+        {
+          "text": "You're bound to see wild birds on this path.",
+          "meaning": {
+            "en": "A child is disappointed because the zoo is closed.",
+            "ja": "この道なら、必ず野鳥が見られますよ。",
+            "ms": "Awak pasti akan nampak burung liar di laluan ini."
+          }
+        },
+        {
+          "text": "I was about to throw it away when you called.",
+          "meaning": {
+            "en": "Your cousin asks if you still have the old lamp.",
+            "ja": "電話をもらった時、ちょうど捨てるところでした。",
+            "ms": "Saya baru hendak membuangnya semasa awak menelefon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f04",
+      "pattern": "thanks to ___ / for the sake of ___ / by means of ___",
+      "sentences": [
+        {
+          "text": "Thanks to the volunteers, the river is clean again.",
+          "meaning": {
+            "en": "A mayor gives cake to forty people with dirty shoes.",
+            "ja": "ボランティアのおかげで、川はまたきれいになりました。",
+            "ms": "Berkat para sukarelawan, sungai itu bersih semula."
+          }
+        },
+        {
+          "text": "They moved to the hills for the sake of the children's health.",
+          "meaning": {
+            "en": "You ask a couple why they left such a good flat.",
+            "ja": "子どもの健康のために、彼らは丘の方へ引っ越しました。",
+            "ms": "Mereka berpindah ke kawasan bukit demi kesihatan anak-anak."
+          }
+        },
+        {
+          "text": "The house makes hot water by means of the sun.",
+          "meaning": {
+            "en": "A guest finds no switch in the bathroom.",
+            "ja": "その家は、太陽の力でお湯を作っています。",
+            "ms": "Rumah itu memanaskan air dengan menggunakan cahaya matahari."
+          }
+        },
+        {
+          "text": "Thanks to you, I haven't used a plastic bag for a year.",
+          "meaning": {
+            "en": "Your friend gave you a strong cotton bag on your birthday.",
+            "ja": "あなたのおかげで、1年間ビニール袋を使っていません。",
+            "ms": "Berkat awak, sudah setahun saya tidak menggunakan beg plastik."
+          }
+        },
+        {
+          "text": "For the sake of peace at home, I turned off the aircon.",
+          "meaning": {
+            "en": "Your husband is always cold, and you are always hot.",
+            "ja": "家庭の平和のために、エアコンを消しました。",
+            "ms": "Demi keharmonian di rumah, saya mematikan penghawa dingin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f05",
+      "pattern": "need(s) to be ___ / avoid being ___ / without being ___",
+      "sentences": [
+        {
+          "text": "These bottles need to be washed before you recycle them.",
+          "meaning": {
+            "en": "Your guest is about to put a jar with fish sauce into the box.",
+            "ja": "リサイクルの前に、これらの瓶は洗う必要があります。",
+            "ms": "Botol-botol ini perlu dicuci sebelum dikitar semula."
+          }
+        },
+        {
+          "text": "Wear a bright jacket to avoid being hit by a car.",
+          "meaning": {
+            "en": "Your daughter wants to cycle home in the dark.",
+            "ja": "車にひかれないように、明るい色の上着を着なさい。",
+            "ms": "Pakai jaket berwarna terang untuk mengelak daripada dilanggar kereta."
+          }
+        },
+        {
+          "text": "The roof needs to be cleaned, or the solar panels won't work well.",
+          "meaning": {
+            "en": "A technician climbs down and shows you his black hands.",
+            "ja": "屋根を掃除しないと、パネルがうまく働きません。",
+            "ms": "Bumbung perlu dibersihkan, kalau tidak panel tidak berfungsi dengan baik."
+          }
+        },
+        {
+          "text": "He turns off the lights without being asked.",
+          "meaning": {
+            "en": "You are proud of your ten-year-old son.",
+            "ja": "彼は言われなくても明かりを消します。",
+            "ms": "Dia menutup lampu tanpa disuruh."
+          }
+        },
+        {
+          "text": "Something has to be done about the smell.",
+          "meaning": {
+            "en": "The windows are closed, and still nobody can eat.",
+            "ja": "このにおいは何とかしなければなりません。",
+            "ms": "Sesuatu perlu dibuat tentang bau itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f06",
+      "pattern": "What if ___? / Suppose ___.",
+      "sentences": [
+        {
+          "text": "What if the ice melts?",
+          "meaning": {
+            "en": "A little girl stands in front of a picture of a white bear.",
+            "ja": "氷が溶けたらどうなるの？",
+            "ms": "Bagaimana jika ais mencair?"
+          }
+        },
+        {
+          "text": "Suppose petrol cost twice as much. Would you still drive?",
+          "meaning": {
+            "en": "A teacher tries to start a discussion in a sleepy class.",
+            "ja": "ガソリンが2倍の値段だとしましょう。それでも運転しますか。",
+            "ms": "Andaikan harga petrol dua kali ganda. Adakah anda masih akan memandu?"
+          }
+        },
+        {
+          "text": "What if we shared one car?",
+          "meaning": {
+            "en": "Three colleagues live on the same street and leave at the same time.",
+            "ja": "1台の車を一緒に使うのはどう？",
+            "ms": "Bagaimana kalau kita berkongsi sebuah kereta?"
+          }
+        },
+        {
+          "text": "What if everybody did that?",
+          "meaning": {
+            "en": "A man drops his cup on the grass and says that it's only one cup.",
+            "ja": "みんながそうしたら、どうなりますか。",
+            "ms": "Bagaimana kalau semua orang berbuat begitu?"
+          }
+        },
+        {
+          "text": "Suppose you had only one bucket of water a day.",
+          "meaning": {
+            "en": "You explain to your son why some children don't have long showers.",
+            "ja": "1日にバケツ1杯の水しかないと考えてみて。",
+            "ms": "Bayangkan awak hanya ada sebaldi air sehari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c32-f07",
+      "pattern": "switch to ___ / instead of ___ / In the meantime, ___.",
+      "sentences": [
+        {
+          "text": "We've switched to paper cups, but they aren't perfect either.",
+          "meaning": {
+            "en": "A visitor praises your office, and you feel a little guilty.",
+            "ja": "紙コップに替えましたが、それも完璧ではありません。",
+            "ms": "Kami sudah bertukar kepada cawan kertas, tetapi itu pun tidak sempurna."
+          }
+        },
+        {
+          "text": "I repair my shoes instead of buying new ones.",
+          "meaning": {
+            "en": "Your friend asks why you know the old man in the corner shop so well.",
+            "ja": "新しいのを買わないで、靴を直しています。",
+            "ms": "Saya membaiki kasut dan tidak membeli yang baharu."
+          }
+        },
+        {
+          "text": "The new bins arrive in May. In the meantime, use these boxes.",
+          "meaning": {
+            "en": "A resident stands in the lobby with a bag of glass.",
+            "ja": "新しいごみ箱は5月に来ます。それまでは、この箱を使ってください。",
+            "ms": "Tong baharu tiba pada bulan Mei. Sementara itu, gunakan kotak-kotak ini."
+          }
+        },
+        {
+          "text": "Walking uses no fuel, and it's free.",
+          "meaning": {
+            "en": "Someone complains about the price of a taxi to the next street.",
+            "ja": "歩くのは燃料が要らないし、無料です。",
+            "ms": "Berjalan kaki tidak menggunakan bahan api, dan percuma."
+          }
+        },
+        {
+          "text": "The less we buy, the less we throw away.",
+          "meaning": {
+            "en": "You help your aunt move house, and there are sixty boxes.",
+            "ja": "買う物が少ないほど、捨てる物も少なくなります。",
+            "ms": "Semakin kurang kita membeli, semakin kurang kita membuang."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Fifty cups a day",
+      "ja": "1日50個のコップ",
+      "ms": "Lima puluh cawan sehari"
+    },
+    "lines": [
+      {
+        "id": "en-c32-s01",
+        "speaker": "Ken",
+        "text": "Nora, why is there a mountain of paper cups on my desk?",
+        "meaning": {
+          "ja": "ノラさん、どうして私の机に紙コップの山があるんですか。",
+          "ms": "Nora, mengapa ada segunung cawan kertas di atas meja saya?"
+        }
+      },
+      {
+        "id": "en-c32-s02",
+        "speaker": "Nora",
+        "text": "Those are the cups that your team used yesterday. I didn't throw them away for the sake of this conversation.",
+        "meaning": {
+          "ja": "昨日、ケンさんのチームが使ったコップです。この話をするために、捨てずに取っておきました。",
+          "ms": "Itulah cawan yang digunakan pasukan awak semalam. Saya tidak membuangnya demi perbualan ini."
+        },
+        "wrong": [
+          {
+            "text": "Those are the cups that your team used yesterday. I didn't throw them away thanks to this conversation.",
+            "why": {
+              "en": "Thanks to gives a cause in the past. For a purpose, use for the sake of.",
+              "ja": "thanks to は「〜のおかげで」。目的なら for the sake of です。",
+              "ms": "Thanks to = berkat. Untuk tujuan: for the sake of."
+            }
+          },
+          {
+            "text": "Those are the cups that used by your team yesterday. I didn't throw them away for the sake of this conversation.",
+            "why": {
+              "en": "Cups don't use. Say “that were used by your team” or “that your team used”.",
+              "ja": "「使われた」なら that were used が必要です。",
+              "ms": "Perlu were: that were used by your team."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s03",
+        "speaker": "Ken",
+        "text": "Really? If you hadn't shown me, I wouldn't believe it.",
+        "meaning": {
+          "ja": "本当に？見せてもらわなかったら、信じられませんよ。",
+          "ms": "Betulkah? Kalau awak tidak tunjukkan, saya tidak akan percaya."
+        },
+        "wrong": [
+          {
+            "text": "Really? If you wouldn't have shown me, I wouldn't believe it.",
+            "why": {
+              "en": "No would after if. Say “If you hadn't shown me”.",
+              "ja": "if の中に would は使いません。hadn't shown です。",
+              "ms": "Tiada would selepas if."
+            }
+          },
+          {
+            "text": "Really? If you hadn't shown me, I don't believe it.",
+            "why": {
+              "en": "She did show him, so this is imagined: “I wouldn't”.",
+              "ja": "事実と違う想像なので wouldn't です。",
+              "ms": "Ini bayangan: wouldn't."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s04",
+        "speaker": "Nora",
+        "text": "Fifty a day. That's about 12,000 a year, provided that nobody has a party.",
+        "meaning": {
+          "ja": "1日50個。1年で約1万2千個です。だれもパーティーをしなければ、ですが。",
+          "ms": "Lima puluh sehari. Lebih kurang 12,000 setahun, dengan syarat tiada sesiapa mengadakan parti."
+        },
+        "wrong": [
+          {
+            "text": "Fifty a day. That's about 12,000 a year, unless nobody has a party.",
+            "why": {
+              "en": "Unless means if not: this says that a party makes the number smaller.",
+              "ja": "unless だと意味が逆になります。",
+              "ms": "Unless = kecuali jika; maknanya terbalik."
+            }
+          },
+          {
+            "text": "Fifty a day. That's about 12,000 a year, provided nobody of a party.",
+            "why": {
+              "en": "After provided (that) comes a full sentence.",
+              "ja": "provided (that) の後は文です。",
+              "ms": "Selepas provided (that): ayat penuh."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s05",
+        "speaker": "Ken",
+        "text": "But they're paper. Paper can be recycled, can't it?",
+        "meaning": {
+          "ja": "でも、紙ですよ。紙はリサイクルできますよね。",
+          "ms": "Tetapi ini kertas. Kertas boleh dikitar semula, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "But they're paper. Paper can recycle, can't it?",
+            "why": {
+              "en": "Paper doesn't recycle anything. It is recycled: “can be recycled”.",
+              "ja": "紙は「される」側なので can be recycled です。",
+              "ms": "Kertas dikitar semula: can be recycled."
+            }
+          },
+          {
+            "text": "But they're plastic. Paper can be recycled, can't it?",
+            "why": {
+              "en": "He wants to say that these are made of paper.",
+              "ja": "「これは紙だ」と言いたい場面です。",
+              "ms": "Dia mahu berkata cawan itu kertas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s06",
+        "speaker": "Nora",
+        "text": "Not these. There's a thin layer of plastic inside, so most of them are bound to end up in a landfill.",
+        "meaning": {
+          "ja": "これはだめなんです。内側に薄いプラスチックの層があるので、ほとんどは結局埋め立て地行きです。",
+          "ms": "Bukan yang ini. Ada lapisan plastik nipis di dalam, jadi kebanyakannya pasti berakhir di tapak pelupusan."
+        },
+        "wrong": [
+          {
+            "text": "Not these. There's a thin layer of plastic inside, so most of them are bound end up in a landfill.",
+            "why": {
+              "en": "Bound needs to: “bound to end up”.",
+              "ja": "bound の後は to + 動詞です。",
+              "ms": "Bound to + kata kerja."
+            }
+          },
+          {
+            "text": "Not these. There's a deep layer of plastic inside, so most of them are bound to end up in a landfill.",
+            "why": {
+              "en": "A layer in a cup is thin. Deep is for water and holes.",
+              "ja": "コップの層は thin。deep は水や穴に使います。",
+              "ms": "Lapisan cawan nipis: thin."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s07",
+        "speaker": "Ken",
+        "text": "OK, what if everyone brought their own cup?",
+        "meaning": {
+          "ja": "なるほど。じゃあ、みんなが自分のコップを持って来るのはどうですか。",
+          "ms": "Baiklah. Bagaimana kalau semua orang membawa cawan sendiri?"
+        },
+        "wrong": [
+          {
+            "text": "OK, what if would everyone bring their own cup?",
+            "why": {
+              "en": "After what if, use normal order.",
+              "ja": "what if の後は普通の語順です。",
+              "ms": "Selepas what if, susunan biasa."
+            }
+          },
+          {
+            "text": "OK, what if everyone brought their own landfill?",
+            "why": {
+              "en": "Nobody can bring a landfill to the office!",
+              "ja": "埋め立て地は持って来られません！",
+              "ms": "Tiada siapa boleh membawa tapak pelupusan!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s08",
+        "speaker": "Nora",
+        "text": "I like it. But the cups would need to be washed, and you know what our sink looks like.",
+        "meaning": {
+          "ja": "いいですね。でも、洗わなければなりません。うちの流しの様子は知っているでしょう。",
+          "ms": "Saya suka. Tetapi cawan itu perlu dicuci, dan awak tahu rupa sinki kita."
+        },
+        "wrong": [
+          {
+            "text": "I like it. But the cups would need to wash, and you know what our sink looks like.",
+            "why": {
+              "en": "The cups don't wash anything: “need to be washed”.",
+              "ja": "コップは「洗われる」側です。",
+              "ms": "Cawan dicuci: need to be washed."
+            }
+          },
+          {
+            "text": "I like it. But the cups would need to be washed, and you know how our sink looks like.",
+            "why": {
+              "en": "What … look like, or how … looks. Not both.",
+              "ja": "what … looks like か how … looks のどちらかです。",
+              "ms": "What … looks like, atau how … looks."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c32-s09",
+        "speaker": "Ken",
+        "text": "Then I'll wash mine without being asked. And I'll start now. Where can I put forty-nine cups?",
+        "meaning": {
+          "ja": "それなら、言われなくても自分のは洗います。今から始めますよ。で、残りの49個はどこに置けば？",
+          "ms": "Kalau begitu, saya akan mencuci cawan saya tanpa disuruh. Saya mula sekarang. Di mana boleh saya letak empat puluh sembilan cawan lagi?"
+        },
+        "wrong": [
+          {
+            "text": "Then I'll wash mine without asking. And I'll start now. Where can I put forty-nine cups?",
+            "why": {
+              "en": "Nobody has to tell him: “without being asked”.",
+              "ja": "「言われなくても」なので being asked です。",
+              "ms": "Tanpa disuruh: without being asked."
+            }
+          },
+          {
+            "text": "Then I'll wash mine without being ask. And I'll start now. Where can I put forty-nine cups?",
+            "why": {
+              "en": "Being + “done” form: being asked.",
+              "ja": "being + 過去分詞です。",
+              "ms": "Being + bentuk ketiga."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c32-001",
+      "en-c32-002",
+      "en-c32-003",
+      "en-c32-004",
+      "en-c32-005",
+      "en-c32-007",
+      "en-c32-009",
+      "en-c32-011",
+      "en-c32-012",
+      "en-c32-013",
+      "en-c32-015",
+      "en-c32-017",
+      "en-c32-018",
+      "en-c32-020",
+      "en-c32-022",
+      "en-c32-023",
+      "en-c32-026",
+      "en-c32-027",
+      "en-c32-029",
+      "en-c32-031",
+      "en-c32-032",
+      "en-c32-035",
+      "en-c32-036",
+      "en-c32-037",
+      "en-c32-039",
+      "en-c32-040",
+      "en-c32-044",
+      "en-c32-045",
+      "en-c32-047",
+      "en-c32-048",
+      "en-c32-049",
+      "en-c32-050",
+      "en-c32-053",
+      "en-c32-055",
+      "en-c32-059",
+      "en-c32-060",
+      "en-c32-061",
+      "en-c32-063",
+      "en-c32-064",
+      "en-c32-065",
+      "en-c32-066",
+      "en-c32-068",
+      "en-c32-069",
+      "en-c32-070",
+      "en-c32-071",
+      "en-c32-073",
+      "en-c32-075",
+      "en-c32-077",
+      "en-c32-078",
+      "en-c32-079",
+      "en-c32-081",
+      "en-c32-082",
+      "en-c32-084",
+      "en-c32-085",
+      "en-c32-086",
+      "en-c32-087",
+      "en-c32-088",
+      "en-c32-089",
+      "en-c32-090",
+      "en-c32-091",
+      "en-c32-094",
+      "en-c32-095",
+      "en-c32-096",
+      "en-c32-097",
+      "en-c32-099",
+      "en-c32-102",
+      "en-c32-105",
+      "en-c32-106",
+      "en-c32-107",
+      "en-c32-109",
+      "en-c32-112",
+      "en-c32-113",
+      "en-c32-114",
+      "en-c32-115",
+      "en-c32-116",
+      "en-c32-117",
+      "en-c32-118",
+      "en-c32-119",
+      "en-c32-120",
+      "en-c32-121",
+      "en-c32-122",
+      "en-c32-123",
+      "en-c32-124"
+    ],
+    "patterns": [
+      "en-c32-f01",
+      "en-c32-f02",
+      "en-c32-f03",
+      "en-c32-f04",
+      "en-c32-f05"
+    ]
+  }
+}

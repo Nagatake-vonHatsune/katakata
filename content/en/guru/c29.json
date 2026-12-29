@@ -1,0 +1,335 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "en",
+ "id": "g29",
+ "chapter": 29,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can follow a short news report and tell someone what happened, where and why.",
+   "ja": "短いニュースを読んで、いつ・どこで・なぜ何が起きたかを話せる。",
+   "ms": "Saya boleh memahami laporan berita yang pendek dan menceritakan apa yang berlaku, di mana dan mengapa."
+  },
+  {
+   "en": "I can say how sure I am about something in the past.",
+   "ja": "過去のことについて、どのくらい確かか言える。",
+   "ms": "Saya boleh menyatakan sejauh mana saya pasti tentang sesuatu yang sudah berlaku."
+  },
+  {
+   "en": "I can ask for the source of a story and stop a rumour politely.",
+   "ja": "話の出どころを聞き、うわさを丁寧に止められる。",
+   "ms": "Saya boleh bertanya tentang sumber sesuatu cerita dan menghentikan khabar angin dengan sopan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "It must have happened at night.",
+   "patterns": [
+    "f01"
+   ],
+   "qa": [
+    {
+     "a": "Why is the road wet?",
+     "b": "It must have rained."
+    },
+    {
+     "a": "Where's Kumar?",
+     "b": "I'm not sure. He might have gone home."
+    },
+    {
+     "a": "Did Emi take my umbrella?",
+     "b": "She can't have taken it. She's on holiday."
+    }
+   ],
+   "note": {
+    "en": "All three look back from now. Must have: the signs say yes. Can't have: the facts say no. Might have: no clear sign. Japanese 〜たに違いない, 〜たはずがない, 〜たかもしれない match them one by one.",
+    "ja": "三つとも、今から過去をふり返る言い方です。must have は「〜たに違いない」、can't have は「〜たはずがない」、might have は「〜たかもしれない」。一つずつ対応します。",
+    "ms": "Ketiga-tiganya memandang ke belakang dari sekarang. Must have: tentu. Can't have: mustahil. Might have: mungkin."
+   },
+   "watch": {
+    "en": "‹It must rained› and ‹He must have went›.",
+    "ja": "‹It must rained›と‹He must have went›。",
+    "ms": "‹It must rained› dan ‹He must have went›."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "It is said that …; is expected to …",
+   "patterns": [
+    "f02",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "When will the rain stop?",
+     "b": "It's expected to stop on Friday."
+    },
+    {
+     "a": "Is the hotel really that old?",
+     "b": "It's said to be over a hundred years old."
+    },
+    {
+     "a": "How did the fire start?",
+     "b": "It's still unknown."
+    }
+   ],
+   "note": {
+    "en": "A reporter's way of not saying who. The Japanese 〜とみられています and 〜と言われています do the same job. Move a sentence from one shape to the other: «It is believed that he is abroad», «He is believed to be abroad».",
+    "ja": "「だれが」を言わない、記者の言い方です。「〜とみられています」「〜と言われています」と同じ働きです。二つの形を行き来させましょう：「It is believed that he is abroad」「He is believed to be abroad」。",
+    "ms": "Cara wartawan mengelak daripada menyebut siapa. Tukar daripada satu bentuk kepada bentuk lain: «It is believed that he is abroad», «He is believed to be abroad»."
+   },
+   "watch": {
+    "en": "‹It is expected to rain will stop› and ‹The rain expects to stop›.",
+    "ja": "‹The rain expects to stop›。雨は「見込む」側ではありません。",
+    "ms": "‹The rain expects to stop›: hujan tidak menjangka apa-apa."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "resulted in; as a result of; owing to",
+   "patterns": [
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "Why is the school closed?",
+     "b": "It's closed owing to the haze."
+    },
+    {
+     "a": "What did the storm do?",
+     "b": "It resulted in a major flood."
+    },
+    {
+     "a": "Why were you late?",
+     "b": "Because the bridge was closed."
+    }
+   ],
+   "note": {
+    "en": "Have learners draw an arrow from cause to result, then read it both ways. «Because» takes a sentence; «because of», «owing to» and «as a result of» take a noun.",
+    "ja": "原因から結果へ矢印を書かせ、両方向から読ませましょう。「because」の後は文、「because of」「owing to」「as a result of」の後は名詞です。",
+    "ms": "Minta pelajar lukis anak panah dari punca ke akibat, kemudian baca dari dua arah. «Because» diikuti ayat; «because of», «owing to» dan «as a result of» diikuti kata nama."
+   },
+   "watch": {
+    "en": "‹The rain was resulted in a flood› and ‹owing to it rained›.",
+    "ja": "‹The rain was resulted in a flood›と‹owing to it rained›。",
+    "ms": "‹The rain was resulted in a flood› dan ‹owing to it rained›."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "…, leaving two people hurt",
+   "patterns": [
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "What happened on the bridge?",
+     "b": "A car hit a bus, leaving four people hurt."
+    },
+    {
+     "a": "What did the storm do?",
+     "b": "It destroyed the school, forcing it to close."
+    },
+    {
+     "a": "Why was the road closed?",
+     "b": "A tree fell, blocking the whole road."
+    }
+   ],
+   "note": {
+    "en": "Good for reading; in speech two short sentences are fine. Take a headline and let learners build it: event, comma, -ing, result.",
+    "ja": "読んで分かれば十分。会話では短い二文でかまいません。見出しを使って「出来事、コンマ、-ing、結果」の順に作らせましょう。",
+    "ms": "Cukup jika pelajar faham semasa membaca; dalam perbualan dua ayat pendek pun boleh. Guna tajuk berita: kejadian, koma, -ing, akibat."
+   },
+   "watch": {
+    "en": "‹A car hit a bus, left four people hurt›.",
+    "ja": "‹A car hit a bus, left four people hurt›と言うこと。",
+    "ms": "‹A car hit a bus, left four people hurt›."
+   },
+   "drill": "d"
+  },
+  {
+   "id": "e",
+   "title": "He denied taking the money.",
+   "patterns": [
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "Did he say yes?",
+     "b": "No, he denied taking anything."
+    },
+    {
+     "a": "What did they say about the guard?",
+     "b": "They accused him of sleeping."
+    },
+    {
+     "a": "Did she tell you about the trip?",
+     "b": "She mentioned going to Melaka."
+    }
+   ],
+   "note": {
+    "en": "Deny, admit and mention take -ing, because the act comes first and the words after it. Compare «refuse to» and «promise to»: there the act is still in the future.",
+    "ja": "deny・admit・mention は、先に行動があって後で話すので -ing。「refuse to」「promise to」は、行動がまだ先のことなので to です。",
+    "ms": "Deny, admit dan mention mengambil -ing kerana perbuatan itu berlaku dahulu. Bandingkan dengan «refuse to» dan «promise to»: perbuatannya belum berlaku."
+   },
+   "watch": {
+    "en": "‹He denied to take› and ‹They accused him to steal›.",
+    "ja": "‹He denied to take›と‹They accused him to steal›。",
+    "ms": "‹He denied to take› dan ‹They accused him to steal›."
+   },
+   "drill": "e"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "must have, might have",
+   "lines": [
+    "It must have happened at night.",
+    "He might have gone home."
+   ],
+   "note": {
+    "en": "In speech, have shrinks to ‹uv›: ‹mustuv›, ‹mightuv›. Learners who listen for a full have will miss it.",
+    "ja": "会話の have は‹アヴ›まで縮みます：‹マスタヴ›‹マイタヴ›。はっきりした have を待っていると聞き逃します。",
+    "ms": "Dalam pertuturan, have menjadi ‹ev›: ‹mastev›, ‹maitev›."
+   }
+  },
+  {
+   "focus": "can't have",
+   "lines": [
+    "She can't have heard us.",
+    "They can't have been killed."
+   ],
+   "note": {
+    "en": "The t of can't is nearly silent; the long, strong vowel tells you it is a no.",
+    "ja": "can't の t はほとんど聞こえません。長く強い母音が「否定」の合図です。",
+    "ms": "Bunyi t pada can't hampir hilang; vokalnya yang panjang dan kuat menunjukkan “tidak”."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "On the train home. Mei Ling shows Hiro a message on her phone.",
+   "ja": "帰りの電車で。メイリンさんがヒロさんに電話のメッセージを見せます。",
+   "ms": "Di dalam kereta api. Mei Ling menunjukkan mesej di telefonnya kepada Hiro."
+  },
+  "lines": [
+   {
+    "who": "Mei Ling",
+    "text": "Look at this! It says there was an explosion at the airport."
+   },
+   {
+    "who": "Hiro",
+    "text": "Really? Who's the [[source]]?"
+   },
+   {
+    "who": "Mei Ling",
+    "text": "It doesn't say. My uncle sent it. It [[must]] have happened this morning."
+   },
+   {
+    "who": "Hiro",
+    "text": "It [[can't]] have been this morning. My flight landed there at eleven, and everything was normal."
+   },
+   {
+    "who": "Mei Ling",
+    "text": "Oh. Then it's just a [[rumour]]."
+   },
+   {
+    "who": "Hiro",
+    "text": "Look at the photo. Everyone is wearing a heavy jacket. It might have been [[taken]] in another country."
+   },
+   {
+    "who": "Mei Ling",
+    "text": "You're right. I nearly [[passed]] it on to forty people!"
+   },
+   {
+    "who": "Hiro",
+    "text": "Tell your uncle, but be kind. He was worried [[about]] us."
+   }
+  ],
+  "change": {
+   "en": "Change it: the story is true, and Hiro's flight is tonight.",
+   "ja": "条件を変える：話は本当で、ヒロさんの便は今夜。",
+   "ms": "Ubah: cerita itu benar, dan penerbangan Hiro malam ini."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You saw a terrible story online and you believe it. Tell your partner, say how it must have happened, and ask them to pass it on.",
+   "ja": "ネットでひどい話を見て、信じている。相手に話し、どう起きたに違いないかを言い、広めてほしいと頼む。",
+   "ms": "Anda membaca cerita yang dahsyat di internet dan mempercayainya. Beritahu pasangan anda, teka bagaimana ia berlaku, dan minta dia sebarkan."
+  },
+  "b": {
+   "en": "You don't believe it. Ask about the source, the date and the photo. Say what can't have happened, and suggest what to do.",
+   "ja": "あなたは信じていない。出どころ、日付、写真について聞く。起きたはずのないことを言い、どうするか提案する。",
+   "ms": "Anda tidak percaya. Tanya tentang sumber, tarikh dan gambarnya. Nyatakan apa yang mustahil berlaku, dan cadangkan apa yang patut dibuat."
+  },
+  "after": {
+   "en": "Tell the class: is the story true, false or still unknown? Give two reasons.",
+   "ja": "クラスに話す：その話は本当か、うそか、まだ不明か。理由を二つ。",
+   "ms": "Beritahu kelas: cerita itu benar, palsu atau belum pasti? Beri dua sebab."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a news report about a small incident in your building or office. Say what happened, what caused it, and what is still unknown (six sentences).",
+   "ja": "ビルや会社で起きた小さな出来事のニュースを書く。何が、なぜ起きたか、まだ分からないことは何か（6文）。",
+   "ms": "Tulis laporan berita tentang satu kejadian kecil di bangunan atau pejabat anda: apa yang berlaku, puncanya, dan apa yang masih tidak diketahui (enam ayat)."
+  },
+  "model": "A lift stopped between two floors yesterday evening, trapping five colleagues for an hour. The incident occurred at about six, owing to a power cut in the area. Firefighters opened the door by hand, and nobody was injured. One of them admitted eating everyone's snacks. According to the management, the lift might have been too full. It is still unknown why the alarm didn't ring."
+ },
+ "culture": {
+  "en": "In Malaysia, floods come with the north-east monsoon, from about November to March, and mostly hit the east coast. Haze is more often a problem in the drier middle of the year. Spreading false news can break the law, so “Is there a source?” is a useful habit as well as a polite question.",
+  "ja": "マレーシアの洪水は、11月ごろから3月ごろの北東モンスーンの時期に多く、主に東海岸で起こります。煙霧は、雨の少ない年の半ばに出やすいです。うその情報を広めると法律に触れることもあるので、「情報源は？」と聞くのは礼儀であり、身を守る習慣でもあります。",
+  "ms": "Di Malaysia, banjir biasanya berlaku semasa monsun timur laut, kira-kira dari November hingga Mac, terutamanya di pantai timur. Jerebu lebih kerap berlaku pada pertengahan tahun yang lebih kering. Menyebarkan berita palsu boleh menyalahi undang-undang, jadi bertanya tentang sumber ialah tabiat yang baik."
+ },
+ "test": [
+  {
+   "prompt": "The road is wet. It must ___ rained last night.",
+   "answer": "have"
+  },
+  {
+   "prompt": "She was abroad, so she ___ have taken your bag.",
+   "answer": "can't"
+  },
+  {
+   "prompt": "The rain is expected ___ stop tonight.",
+   "answer": "to"
+  },
+  {
+   "prompt": "As a ___ of the haze, the schools are closed.",
+   "answer": "result"
+  },
+  {
+   "prompt": "The storm resulted ___ a major flood.",
+   "answer": "in"
+  },
+  {
+   "prompt": "A car hit a bus, ___ two people injured.",
+   "answer": "leaving",
+   "cue": {
+    "en": "the word: leave",
+    "ja": "使う語：leave",
+    "ms": "perkataan: leave"
+   }
+  },
+  {
+   "prompt": "He denied ___ the money.",
+   "answer": "taking",
+   "cue": {
+    "en": "the word: take",
+    "ja": "使う語：take",
+    "ms": "perkataan: take"
+   }
+  },
+  {
+   "prompt": "They accused him ___ lying.",
+   "answer": "of"
+  }
+ ]
+}

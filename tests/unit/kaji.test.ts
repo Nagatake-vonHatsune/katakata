@@ -48,8 +48,9 @@ describe('revision: the stretches', () => {
     const groups = stageStretches();
     expect(groups[0].list.map((x) => x.id)).toEqual(['1-3', '4-6', '7-9', '1-9']);
     expect(groups[1].list.map((x) => x.id)).toEqual(['10-12', '13-15', '16-18', '10-18']);
-    // a learner has Malay to chapter 18 only
-    expect(groups).toHaveLength(2);
+    // every stage whose chapters are open to the learner, and no other (which are open: src/core/course.ts)
+    const open = new Set(content.chapters.map((c) => c.chapter));
+    expect(groups.map((g) => [g.from, g.to])).toEqual(STAGES.ms.filter(([a]) => open.has(a) && open.has(a + 2)));
     for (const c of ['ms', 'en', 'ja'] as const) {
       const all = STAGES[c].flatMap(([a, b]) => span(a, b));
       expect(all).toEqual(span(1, all.length));
