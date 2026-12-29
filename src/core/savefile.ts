@@ -181,9 +181,24 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     sambung2: mergeSambung(local.sambung2, incoming.sambung2),
     banding2: mergeBanding(local.banding2, incoming.banding2),
     ...reviewField(mergeReview(local.review, incoming.review)),
+    ...storiesField(mergeStories(local.cerita, incoming.cerita)),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }
+
+/** Two copies of a learner: the better score of each story. No record on either side: none after the merge. */
+function mergeStories(a: AppState['cerita'], b: AppState['cerita']): AppState['cerita'] {
+  if (!a || !b) return a ?? b;
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b)) {
+    const m = out[k];
+    out[k] = m ? { best: Math.max(m.best, v.best), total: Math.max(m.total, v.total), plays: Math.max(m.plays, v.plays), last: (v.last ?? '') > (m.last ?? '') ? v.last : m.last } : v;
+  }
+  return out;
+}
+
+/** The stories read, only when there are some (as for the review field). */
+const storiesField = (c: AppState['cerita']): Pick<AppState, 'cerita'> => (c ? { cerita: c } : {});
 
 /** The review field only when there is one, so a merged learner with no concept review gets no empty key. */
 function reviewField(r: ReturnType<typeof mergeReview>): { review?: NonNullable<ReturnType<typeof mergeReview>> } {

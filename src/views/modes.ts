@@ -5,6 +5,7 @@ import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { kanaOf, plain } from '../core/ja';
 import { passageFor } from '../core/bacaan';
+import { storyOfChapter } from '../core/cerita';
 import { drillPack } from '../core/latihan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
 import { buildCari, buildDialogue, buildKad, buildSedia, buildSusun, cariCards, type Session } from '../core/session';
@@ -62,6 +63,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
   const p = chapterProgress(chapter);
   const session = buildSedia(chapter);
   const scene = content.scenes.find((s) => s.id === ch.sedia_kelas.scene);
+  const story = storyOfChapter(chapter);
   const frames = ch.sedia_kelas.frames.map((id) => ch.frames.find((f) => f.id === id)!);
   mount(
     root,
@@ -86,6 +88,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       dialogueSection(chapter, nav),
       // Every chapter has a short reading passage that doubles as listening and reading aloud (Sam, 12 Dec 2026).
       passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
+      // The chapter's story (src/core/cerita.ts): the same words again, in something to finish.
+      story ? button(`${story.emoji} ${t('cerita.button')} · ${story.title.text}`, () => nav.go(`cerita/${story.id}`), 'btn btn-wide cerita-btn') : null,
       course === 'ms' && !drillPack(chapter) ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
@@ -254,7 +258,6 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
         content.scenes.length ? game(t('game.cari.name'), t('game.cari.howto'), () => nav.go('main/cari')) : null,
         game(t('game.susun.name'), t('game.susun.howto'), () => nav.go('main/susun')),
       ),
-      h('p', { class: 'muted small' }, t('main.phase2')),
     ),
   );
 }
