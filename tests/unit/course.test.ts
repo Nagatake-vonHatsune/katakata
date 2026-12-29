@@ -268,9 +268,9 @@ describe('links from the English course to Hanashishou', () => {
     }
     expect(firstStepsUrl(10)).toBeNull();
   });
-  it('chapters 10 to 18 each lead to a scene that Hanashishou has, and the way back is that chapter', () => {
+  it('chapters 10 to 19 each lead to a scene that Hanashishou has, and the way back is that chapter', () => {
     const packs = hsIndex.episodes as Record<string, Record<string, unknown>>;
-    for (let n = 10; n <= 18; n++) {
+    for (let n = 10; n <= 19; n++) {
       const [pack, episode] = SCENES[n].split('/');
       expect(packs[pack]?.[episode], SCENES[n]).toBeTruthy();
       const url = sceneUrl(n)!;
