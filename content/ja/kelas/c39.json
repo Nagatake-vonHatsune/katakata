@@ -1,0 +1,2085 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c39",
+  "chapter": 39,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{手|て}‿を {貸|か}す、{手|て}‿を {借|か}りる",
+    "ja": "地域と福祉",
+    "ms": "Menghulur dan menerima bantuan"
+  },
+  "can": {
+    "en": "Offer and accept help without fuss, explain what a volunteer group does, discuss how a town cares for its people, and give a speech of thanks.",
+    "ja": "助けを申し出たり受けたりし、ボランティアの活動を説明し、町の福祉について話し合い、お礼のスピーチをすることができます。",
+    "ms": "Menawarkan dan menerima bantuan dengan mudah, menerangkan kegiatan sukarelawan, membincangkan kebajikan di bandar, dan menyampaikan ucapan terima kasih."
+  },
+  "cards": [
+    {
+      "id": "ja-c39-001",
+      "text": "ボランティア",
+      "pos": "noun",
+      "meaning": {
+        "en": "volunteer, volunteering",
+        "ja": "お金をもらわないで、人や町のために働くこと。その人",
+        "ms": "sukarelawan, kerja sukarela"
+      }
+    },
+    {
+      "id": "ja-c39-002",
+      "text": "{行政|ぎょうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(public) administration",
+        "ja": "国や市が、法律のとおりに行う仕事",
+        "ms": "pentadbiran awam"
+      }
+    },
+    {
+      "id": "ja-c39-003",
+      "text": "{民間|みんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "private sector, non-government",
+        "ja": "国や市ではない、普通の会社や人",
+        "ms": "swasta"
+      }
+    },
+    {
+      "id": "ja-c39-004",
+      "text": "{活用|かつよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "making good use",
+        "ja": "うまく使って、役に立てること",
+        "ms": "pemanfaatan"
+      },
+      "note": {
+        "en": "Add します: {活用|かつよう}します.",
+        "ja": "「{活用|かつよう}します」と使います。",
+        "ms": "Tambah します: {活用|かつよう}します."
+      }
+    },
+    {
+      "id": "ja-c39-005",
+      "text": "{推進|すいしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "promotion, pushing forward",
+        "ja": "計画などを、前へ進めること",
+        "ms": "penggalakan"
+      },
+      "note": {
+        "en": "Add します: {推進|すいしん}します.",
+        "ja": "「{推進|すいしん}します」と使います。",
+        "ms": "Tambah します: {推進|すいしん}します."
+      }
+    },
+    {
+      "id": "ja-c39-006",
+      "text": "{訪問|ほうもん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "visit",
+        "ja": "人の家や会社へ行くこと",
+        "ms": "lawatan, kunjungan"
+      },
+      "note": {
+        "en": "Add します: {訪問|ほうもん}します.",
+        "ja": "「{訪問|ほうもん}します」と使います。",
+        "ms": "Tambah します: {訪問|ほうもん}します."
+      }
+    },
+    {
+      "id": "ja-c39-007",
+      "text": "{連合|れんごう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "union, alliance",
+        "ja": "いくつかのグループが、一つになること",
+        "ms": "gabungan, perikatan"
+      },
+      "note": {
+        "en": "Add します: {連合|れんごう}します.",
+        "ja": "「{連合|れんごう}します」と使います。",
+        "ms": "Tambah します: {連合|れんごう}します."
+      }
+    },
+    {
+      "id": "ja-c39-008",
+      "text": "{集会|しゅうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "meeting, assembly",
+        "ja": "同じ目的で、人が集まる会",
+        "ms": "perhimpunan"
+      }
+    },
+    {
+      "id": "ja-c39-009",
+      "text": "{当事者|とうじしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person concerned",
+        "ja": "そのことに、直接関係のある人",
+        "ms": "pihak yang terlibat"
+      }
+    },
+    {
+      "id": "ja-c39-010",
+      "text": "{協議|きょうぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "consultation, talks",
+        "ja": "関係のある人が集まって、相談すること",
+        "ms": "rundingan"
+      },
+      "note": {
+        "en": "Add します: {協議|きょうぎ}します.",
+        "ja": "「{協議|きょうぎ}します」と使います。",
+        "ms": "Tambah します: {協議|きょうぎ}します."
+      }
+    },
+    {
+      "id": "ja-c39-011",
+      "text": "{慈善|じぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "charity",
+        "ja": "困っている人を、お金や物で助けること",
+        "ms": "amal"
+      }
+    },
+    {
+      "id": "ja-c39-012",
+      "text": "{障害|しょうがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disability; obstacle",
+        "ja": "体や心に、不自由なところがあること",
+        "ms": "ketidakupayaan; halangan"
+      }
+    },
+    {
+      "id": "ja-c39-013",
+      "text": "{車椅子|くるまいす}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wheelchair",
+        "ja": "歩くのが難しい人が使う、車の付いた椅子",
+        "ms": "kerusi roda"
+      }
+    },
+    {
+      "id": "ja-c39-014",
+      "text": "{点字|てんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "braille",
+        "ja": "目の不自由な人が、指で読む字",
+        "ms": "Braille"
+      }
+    },
+    {
+      "id": "ja-c39-015",
+      "text": "{手話|しゅわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sign language",
+        "ja": "手や顔を動かして、話すことば",
+        "ms": "bahasa isyarat"
+      }
+    },
+    {
+      "id": "ja-c39-016",
+      "text": "{盲導犬|もうどうけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "guide dog",
+        "ja": "目の不自由な人を、安全に案内する犬",
+        "ms": "anjing pemandu"
+      }
+    },
+    {
+      "id": "ja-c39-017",
+      "text": "{補助|ほじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "help, support, subsidy",
+        "ja": "足りないところを助けること",
+        "ms": "bantuan, subsidi"
+      },
+      "note": {
+        "en": "Add します: {補助|ほじょ}します.",
+        "ja": "「{補助|ほじょ}します」と使います。",
+        "ms": "Tambah します: {補助|ほじょ}します."
+      }
+    },
+    {
+      "id": "ja-c39-018",
+      "text": "{介助|かいじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(physical) assistance",
+        "ja": "食事や着替えなどを、そばで助けること",
+        "ms": "bantuan (fizikal)"
+      },
+      "note": {
+        "en": "Add します: {介助|かいじょ}します.",
+        "ja": "「{介助|かいじょ}します」と使います。",
+        "ms": "Tambah します: {介助|かいじょ}します."
+      }
+    },
+    {
+      "id": "ja-c39-019",
+      "text": "{物忘|ものわす}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "forgetfulness",
+        "ja": "よく物事を忘れること",
+        "ms": "mudah lupa"
+      }
+    },
+    {
+      "id": "ja-c39-020",
+      "text": "{足腰|あしこし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "legs and back",
+        "ja": "足と腰。体を支えるところ",
+        "ms": "kaki dan pinggang"
+      }
+    },
+    {
+      "id": "ja-c39-021",
+      "text": "{杖|つえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "walking stick",
+        "ja": "歩くときに、手に持つ棒",
+        "ms": "tongkat"
+      }
+    },
+    {
+      "id": "ja-c39-022",
+      "text": "{手|て}すり",
+      "pos": "noun",
+      "meaning": {
+        "en": "handrail",
+        "ja": "階段などで、手で持つ所",
+        "ms": "pemegang tangga"
+      }
+    },
+    {
+      "id": "ja-c39-023",
+      "text": "{段差|だんさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "step, difference in level",
+        "ja": "道や床の、高さが違うところ",
+        "ms": "perbezaan aras, tangga kecil"
+      }
+    },
+    {
+      "id": "ja-c39-024",
+      "text": "スロープ",
+      "pos": "noun",
+      "meaning": {
+        "en": "ramp",
+        "ja": "階段の代わりの、斜めの道",
+        "ms": "tanjakan"
+      }
+    },
+    {
+      "id": "ja-c39-025",
+      "text": "バリアフリー",
+      "pos": "noun",
+      "meaning": {
+        "en": "barrier-free",
+        "ja": "体の不自由な人が、困らないようにすること",
+        "ms": "bebas halangan"
+      }
+    },
+    {
+      "id": "ja-c39-026",
+      "text": "{譲|ゆず}り{合|あ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "giving way to one another",
+        "ja": "お互いに、相手を先にすること",
+        "ms": "sikap saling mengalah"
+      }
+    },
+    {
+      "id": "ja-c39-027",
+      "text": "{見守|みまも}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "watching over",
+        "ja": "安全かどうか、そばや遠くから見ていること",
+        "ms": "penjagaan dari jauh"
+      }
+    },
+    {
+      "id": "ja-c39-028",
+      "text": "{虐待|ぎゃくたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "abuse",
+        "ja": "弱い人や動物に、ひどいことをすること",
+        "ms": "penderaan"
+      },
+      "note": {
+        "en": "Add します: {虐待|ぎゃくたい}します.",
+        "ja": "「{虐待|ぎゃくたい}します」と使います。",
+        "ms": "Tambah します: {虐待|ぎゃくたい}します."
+      }
+    },
+    {
+      "id": "ja-c39-029",
+      "text": "{保育士|ほいくし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nursery teacher",
+        "ja": "小さい子どもの世話をする仕事の人",
+        "ms": "guru taska"
+      }
+    },
+    {
+      "id": "ja-c39-030",
+      "text": "ホームレス",
+      "pos": "noun",
+      "meaning": {
+        "en": "homeless person",
+        "ja": "住む家がない人",
+        "ms": "gelandangan"
+      }
+    },
+    {
+      "id": "ja-c39-031",
+      "text": "{給付|きゅうふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "benefit payment",
+        "ja": "国や市が、お金や物を渡すこと",
+        "ms": "pemberian manfaat"
+      },
+      "note": {
+        "en": "Add します: {給付|きゅうふ}します.",
+        "ja": "「{給付|きゅうふ}します」と使います。",
+        "ms": "Tambah します: {給付|きゅうふ}します."
+      }
+    },
+    {
+      "id": "ja-c39-032",
+      "text": "{財政|ざいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "public finance",
+        "ja": "国や市の、お金の使い方",
+        "ms": "kewangan awam"
+      }
+    },
+    {
+      "id": "ja-c39-033",
+      "text": "{自治体|じちたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "local government",
+        "ja": "市や町や村など、その土地を治める組織",
+        "ms": "kerajaan tempatan"
+      }
+    },
+    {
+      "id": "ja-c39-034",
+      "text": "{市長|しちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mayor (of a city)",
+        "ja": "市のいちばん上の人",
+        "ms": "datuk bandar"
+      }
+    },
+    {
+      "id": "ja-c39-035",
+      "text": "{知事|ちじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(prefectural) governor",
+        "ja": "県などの、いちばん上の人",
+        "ms": "gabenor"
+      }
+    },
+    {
+      "id": "ja-c39-036",
+      "text": "{町長|ちょうちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mayor (of a town)",
+        "ja": "町のいちばん上の人",
+        "ms": "ketua bandar kecil"
+      }
+    },
+    {
+      "id": "ja-c39-037",
+      "text": "{公民館|こうみんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "community centre",
+        "ja": "町の人が、勉強や集まりに使う建物",
+        "ms": "dewan komuniti"
+      }
+    },
+    {
+      "id": "ja-c39-038",
+      "text": "{共生|きょうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "living together",
+        "ja": "違うものどうしが、いっしょに生きること",
+        "ms": "hidup bersama"
+      },
+      "note": {
+        "en": "Add します: {共生|きょうせい}します.",
+        "ja": "「{共生|きょうせい}します」と使います。",
+        "ms": "Tambah します: {共生|きょうせい}します."
+      }
+    },
+    {
+      "id": "ja-c39-039",
+      "text": "{通訳|つうやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "interpreting, interpreter",
+        "ja": "話すことばを、ほかのことばに変えること。その人",
+        "ms": "penterjemahan lisan, jurubahasa"
+      },
+      "note": {
+        "en": "Add します: {通訳|つうやく}します.",
+        "ja": "「{通訳|つうやく}します」と使います。",
+        "ms": "Tambah します: {通訳|つうやく}します."
+      }
+    },
+    {
+      "id": "ja-c39-040",
+      "text": "{翻訳|ほんやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "translation",
+        "ja": "書いたことばを、ほかのことばに変えること",
+        "ms": "terjemahan"
+      },
+      "note": {
+        "en": "Add します: {翻訳|ほんやく}します.",
+        "ja": "「{翻訳|ほんやく}します」と使います。",
+        "ms": "Tambah します: {翻訳|ほんやく}します."
+      }
+    },
+    {
+      "id": "ja-c39-041",
+      "text": "{相談員|そうだんいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adviser, counsellor",
+        "ja": "困っている人の相談を受ける人",
+        "ms": "penasihat"
+      }
+    },
+    {
+      "id": "ja-c39-042",
+      "text": "{善意|ぜんい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "goodwill",
+        "ja": "人のためになりたいという、よい気持ち",
+        "ms": "niat baik"
+      }
+    },
+    {
+      "id": "ja-c39-043",
+      "text": "{思|おも}いやり",
+      "pos": "noun",
+      "meaning": {
+        "en": "consideration, kindness",
+        "ja": "相手の気持ちを考えること",
+        "ms": "timbang rasa"
+      }
+    },
+    {
+      "id": "ja-c39-044",
+      "text": "{親切心|しんせつしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kind heart",
+        "ja": "人に親切にしたいと思う心",
+        "ms": "sifat baik hati"
+      }
+    },
+    {
+      "id": "ja-c39-045",
+      "text": "{恩|おん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kindness received, debt of gratitude",
+        "ja": "人から受けた、ありがたいこと",
+        "ms": "budi, jasa"
+      }
+    },
+    {
+      "id": "ja-c39-046",
+      "text": "{恩返|おんがえ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "repaying a kindness",
+        "ja": "受けた恩に、お礼をすること",
+        "ms": "balas budi"
+      },
+      "note": {
+        "en": "Add します: {恩返|おんがえ}しします.",
+        "ja": "「{恩返|おんがえ}しします」と使います。",
+        "ms": "Tambah します: {恩返|おんがえ}しします."
+      }
+    },
+    {
+      "id": "ja-c39-047",
+      "text": "{恩人|おんじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person one owes much to",
+        "ja": "自分を助けてくれた、大切な人",
+        "ms": "orang yang berjasa"
+      }
+    },
+    {
+      "id": "ja-c39-048",
+      "text": "{謝礼|しゃれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fee, honorarium",
+        "ja": "お礼として渡すお金や物",
+        "ms": "bayaran penghargaan"
+      }
+    },
+    {
+      "id": "ja-c39-049",
+      "text": "{無償|むしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "free of charge, unpaid",
+        "ja": "お金をもらわないこと",
+        "ms": "tanpa bayaran"
+      }
+    },
+    {
+      "id": "ja-c39-050",
+      "text": "{有償|ゆうしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paid",
+        "ja": "お金をもらうこと",
+        "ms": "berbayar"
+      }
+    },
+    {
+      "id": "ja-c39-051",
+      "text": "やりがい",
+      "pos": "noun",
+      "meaning": {
+        "en": "sense that something is worth doing",
+        "ja": "してよかったと思える気持ち",
+        "ms": "kepuasan (kerja)"
+      }
+    },
+    {
+      "id": "ja-c39-052",
+      "text": "{居心地|いごこち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "how comfortable a place feels",
+        "ja": "その場所にいるときの、気持ちのよさ",
+        "ms": "keselesaan (tempat)"
+      }
+    },
+    {
+      "id": "ja-c39-053",
+      "text": "{世話|せわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "care, looking after",
+        "ja": "人や動物のために、いろいろしてあげること",
+        "ms": "penjagaan"
+      },
+      "note": {
+        "en": "Add します: {世話|せわ}します.",
+        "ja": "「{世話|せわ}します」と使います。",
+        "ms": "Tambah します: {世話|せわ}します."
+      }
+    },
+    {
+      "id": "ja-c39-054",
+      "text": "{手助|てだす}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "help, a hand",
+        "ja": "人の仕事などを手伝うこと",
+        "ms": "pertolongan"
+      },
+      "note": {
+        "en": "Add します: {手助|てだす}けします.",
+        "ja": "「{手助|てだす}けします」と使います。",
+        "ms": "Tambah します: {手助|てだす}けします."
+      }
+    },
+    {
+      "id": "ja-c39-055",
+      "text": "{手当|てあ}て",
+      "pos": "noun",
+      "meaning": {
+        "en": "medical care; allowance",
+        "ja": "けがなどを治すこと。給料と別にもらうお金",
+        "ms": "rawatan; elaun"
+      }
+    },
+    {
+      "id": "ja-c39-056",
+      "text": "{励|はげ}まし",
+      "pos": "noun",
+      "meaning": {
+        "en": "encouragement",
+        "ja": "元気が出るように言うことば",
+        "ms": "galakan"
+      }
+    },
+    {
+      "id": "ja-c39-057",
+      "text": "{人材|じんざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "capable people",
+        "ja": "役に立つ力のある人",
+        "ms": "tenaga berbakat"
+      }
+    },
+    {
+      "id": "ja-c39-058",
+      "text": "{送迎|そうげい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "taking and fetching",
+        "ja": "人を送ったり、迎えに行ったりすること",
+        "ms": "menghantar dan menjemput"
+      },
+      "note": {
+        "en": "Add します: {送迎|そうげい}します.",
+        "ja": "「{送迎|そうげい}します」と使います。",
+        "ms": "Tambah します: {送迎|そうげい}します."
+      }
+    },
+    {
+      "id": "ja-c39-059",
+      "text": "{配達|はいたつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "delivery",
+        "ja": "物を、家などへ届けること",
+        "ms": "penghantaran"
+      },
+      "note": {
+        "en": "Add します: {配達|はいたつ}します.",
+        "ja": "「{配達|はいたつ}します」と使います。",
+        "ms": "Tambah します: {配達|はいたつ}します."
+      }
+    },
+    {
+      "id": "ja-c39-060",
+      "text": "{呼|よ}びかけ",
+      "pos": "noun",
+      "meaning": {
+        "en": "appeal, call",
+        "ja": "大勢の人に、「〜しよう」と言うこと",
+        "ms": "seruan"
+      }
+    },
+    {
+      "id": "ja-c39-061",
+      "text": "{手伝|てつだ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "help; helper",
+        "ja": "手伝うこと。その人",
+        "ms": "bantuan; pembantu"
+      },
+      "forms": [
+        "お{手伝|てつだ}い"
+      ]
+    },
+    {
+      "id": "ja-c39-062",
+      "text": "{弁当|べんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "boxed lunch",
+        "ja": "箱に入れて、持って行く食事",
+        "ms": "bekal makanan"
+      },
+      "forms": [
+        "お{弁当|べんとう}"
+      ]
+    },
+    {
+      "id": "ja-c39-063",
+      "text": "{促|うなが}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "urge, encourage",
+        "ja": "早くするように、相手に言うこと",
+        "ms": "menggalakkan, mendesak"
+      }
+    },
+    {
+      "id": "ja-c39-064",
+      "text": "{取|と}り{入|い}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "adopt, take in",
+        "ja": "いいものを、自分のところで使うこと",
+        "ms": "menerima guna"
+      }
+    },
+    {
+      "id": "ja-c39-065",
+      "text": "{尽|つ}くします",
+      "pos": "verb",
+      "meaning": {
+        "en": "do all one can for",
+        "ja": "人や社会のために、力を全部出すこと",
+        "ms": "berbakti, berusaha sepenuhnya"
+      }
+    },
+    {
+      "id": "ja-c39-066",
+      "text": "{支給|しきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "payment, provision",
+        "ja": "会社や国が、お金や物を渡すこと",
+        "ms": "pemberian (wang, barang)"
+      },
+      "note": {
+        "en": "Add します: {支給|しきゅう}します.",
+        "ja": "「{支給|しきゅう}します」と使います。",
+        "ms": "Tambah します: {支給|しきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c39-067",
+      "text": "{募|つの}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "invite, collect (people, money)",
+        "ja": "人やお金を、広く集めること",
+        "ms": "mengumpul, menjemput penyertaan"
+      }
+    },
+    {
+      "id": "ja-c39-068",
+      "text": "{引|ひ}っ{張|ぱ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pull; lead",
+        "ja": "自分のほうへ、強く引くこと",
+        "ms": "menarik; memimpin"
+      }
+    },
+    {
+      "id": "ja-c39-069",
+      "text": "{押|お}し{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "push up",
+        "ja": "下から、上のほうへ押すこと",
+        "ms": "menolak ke atas"
+      }
+    },
+    {
+      "id": "ja-c39-070",
+      "text": "{支|ささ}え{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "support each other",
+        "ja": "お互いに助けること",
+        "ms": "saling menyokong"
+      }
+    },
+    {
+      "id": "ja-c39-071",
+      "text": "{貢献|こうけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "contribution",
+        "ja": "社会や会社のために、役に立つこと",
+        "ms": "sumbangan"
+      },
+      "note": {
+        "en": "Add します: {貢献|こうけん}します.",
+        "ja": "「{貢献|こうけん}します」と使います。",
+        "ms": "Tambah します: {貢献|こうけん}します."
+      }
+    },
+    {
+      "id": "ja-c39-072",
+      "text": "{奉仕|ほうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "service (to others)",
+        "ja": "人や社会のために働くこと",
+        "ms": "khidmat"
+      },
+      "note": {
+        "en": "Add します: {奉仕|ほうし}します.",
+        "ja": "「{奉仕|ほうし}します」と使います。",
+        "ms": "Tambah します: {奉仕|ほうし}します."
+      }
+    },
+    {
+      "id": "ja-c39-073",
+      "text": "{応援|おうえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "support, cheering on",
+        "ja": "がんばっている人を助けたり、元気づけたりすること",
+        "ms": "sokongan"
+      },
+      "note": {
+        "en": "Add します: {応援|おうえん}します.",
+        "ja": "「{応援|おうえん}します」と使います。",
+        "ms": "Tambah します: {応援|おうえん}します."
+      }
+    },
+    {
+      "id": "ja-c39-074",
+      "text": "{付|つ}き{添|そ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "accompany (to help)",
+        "ja": "世話をするために、そばにいること",
+        "ms": "menemani"
+      }
+    },
+    {
+      "id": "ja-c39-075",
+      "text": "{寄|よ}り{添|そ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "stay close, be at one's side",
+        "ja": "相手の近くにいて、気持ちを分け合うこと",
+        "ms": "mendampingi"
+      }
+    },
+    {
+      "id": "ja-c39-076",
+      "text": "{報|むく}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "repay, reward",
+        "ja": "受けた恩に、お返しをすること",
+        "ms": "membalas (jasa)"
+      }
+    },
+    {
+      "id": "ja-c39-077",
+      "text": "{結成|けっせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "forming (a group)",
+        "ja": "新しいグループを作ること",
+        "ms": "penubuhan (kumpulan)"
+      },
+      "note": {
+        "en": "Add します: {結成|けっせい}します.",
+        "ja": "「{結成|けっせい}します」と使います。",
+        "ms": "Tambah します: {結成|けっせい}します."
+      }
+    },
+    {
+      "id": "ja-c39-078",
+      "text": "{設|もう}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "set up, provide",
+        "ja": "場所や機会などを、前もって作ること",
+        "ms": "menubuhkan, menyediakan"
+      }
+    },
+    {
+      "id": "ja-c39-079",
+      "text": "{設置|せっち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "installation, setting up",
+        "ja": "機械や場所などを、作って置くこと",
+        "ms": "pemasangan, penubuhan"
+      },
+      "note": {
+        "en": "Add します: {設置|せっち}します.",
+        "ja": "「{設置|せっち}します」と使います。",
+        "ms": "Tambah します: {設置|せっち}します."
+      }
+    },
+    {
+      "id": "ja-c39-080",
+      "text": "{運営|うんえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "running (of an organization)",
+        "ja": "会や店などを、うまく動かすこと",
+        "ms": "pengendalian"
+      },
+      "note": {
+        "en": "Add します: {運営|うんえい}します.",
+        "ja": "「{運営|うんえい}します」と使います。",
+        "ms": "Tambah します: {運営|うんえい}します."
+      }
+    },
+    {
+      "id": "ja-c39-081",
+      "text": "{携|たずさ}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be engaged in",
+        "ja": "その仕事に関係して、働くこと",
+        "ms": "terlibat dalam"
+      }
+    },
+    {
+      "id": "ja-c39-082",
+      "text": "{立|た}ち{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "launch, set up",
+        "ja": "新しい会や会社を始めること",
+        "ms": "melancarkan, menubuhkan"
+      }
+    },
+    {
+      "id": "ja-c39-083",
+      "text": "{打|う}ち{明|あ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "confide, open up about",
+        "ja": "だれにも言えなかったことを話すこと",
+        "ms": "meluahkan"
+      }
+    },
+    {
+      "id": "ja-c39-084",
+      "text": "{打|う}ち{解|と}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "become friendly, open up",
+        "ja": "緊張しないで、親しく話せるようになること",
+        "ms": "menjadi mesra"
+      }
+    },
+    {
+      "id": "ja-c39-085",
+      "text": "{溶|と}け{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "blend in, fit in",
+        "ja": "周りの人や物に、自然に合うこと",
+        "ms": "menyesuaikan diri, sebati"
+      }
+    },
+    {
+      "id": "ja-c39-086",
+      "text": "{馴染|なじ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get used to, settle in",
+        "ja": "新しい所や人に、慣れること",
+        "ms": "membiasakan diri"
+      }
+    },
+    {
+      "id": "ja-c39-087",
+      "text": "{行|い}き{届|とど}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be thorough, reach every corner",
+        "ja": "細かいところまで、よく注意されていること",
+        "ms": "menyeluruh, teliti"
+      }
+    },
+    {
+      "id": "ja-c39-088",
+      "text": "{応|こた}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "respond to, meet (a wish)",
+        "ja": "相手の希望や期待のとおりにすること",
+        "ms": "memenuhi, menyahut"
+      },
+      "note": {
+        "en": "With に: {期待|きたい}に {応|こた}えます.",
+        "ja": "「期待に応えます」と使います。",
+        "ms": "Dengan に: {期待|きたい}に {応|こた}えます."
+      }
+    },
+    {
+      "id": "ja-c39-089",
+      "text": "{心強|こころづよ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "reassuring",
+        "ja": "助けてくれる人がいて、安心できる",
+        "ms": "melegakan hati"
+      }
+    },
+    {
+      "id": "ja-c39-090",
+      "text": "{快|こころよ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "pleasant; willing",
+        "ja": "気持ちがいい。喜んでする",
+        "ms": "menyenangkan; dengan rela"
+      },
+      "forms": [
+        "{快|こころよ}く"
+      ]
+    },
+    {
+      "id": "ja-c39-091",
+      "text": "{情|なさ}け{深|ぶか}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "compassionate",
+        "ja": "人に優しくする心が大きい",
+        "ms": "berhati mulia"
+      }
+    },
+    {
+      "id": "ja-c39-092",
+      "text": "{継続的|けいぞくてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "continuous",
+        "ja": "長く続けて行う",
+        "ms": "berterusan"
+      }
+    },
+    {
+      "id": "ja-c39-093",
+      "text": "{主体的|しゅたいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "on one's own initiative",
+        "ja": "自分で考えて行動する",
+        "ms": "atas inisiatif sendiri"
+      }
+    },
+    {
+      "id": "ja-c39-094",
+      "text": "{不自由|ふじゆう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "disabled; inconvenient",
+        "ja": "体や生活が、思うようにならない",
+        "ms": "kurang upaya; sukar"
+      }
+    },
+    {
+      "id": "ja-c39-095",
+      "text": "{誠実|せいじつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sincere, honest",
+        "ja": "うそがなくて、まじめな",
+        "ms": "jujur, ikhlas"
+      }
+    },
+    {
+      "id": "ja-c39-096",
+      "text": "{地道|じみち}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "steady, unshowy",
+        "ja": "目立たないが、少しずつ続ける",
+        "ms": "tekun tanpa menonjol"
+      }
+    },
+    {
+      "id": "ja-c39-097",
+      "text": "{親身|しんみ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "caring, like family",
+        "ja": "家族のように、本当に心配してくれる",
+        "ms": "penuh perhatian"
+      }
+    },
+    {
+      "id": "ja-c39-098",
+      "text": "{円滑|えんかつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "smooth",
+        "ja": "問題がなく、うまく進む",
+        "ms": "lancar"
+      }
+    },
+    {
+      "id": "ja-c39-099",
+      "text": "お{節介|せっかい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "meddlesome",
+        "ja": "いらない世話をしたがる",
+        "ms": "suka campur tangan"
+      },
+      "note": {
+        "en": "{節介|せっかい} is almost always said with お.",
+        "ja": "「お節介」の形で使います。",
+        "ms": "Hampir selalu dengan お."
+      }
+    },
+    {
+      "id": "ja-c39-100",
+      "text": "{率先|そっせん}して",
+      "pos": "adverb",
+      "meaning": {
+        "en": "taking the lead",
+        "ja": "人より先に、自分から",
+        "ms": "mendahului orang lain"
+      }
+    },
+    {
+      "id": "ja-c39-101",
+      "text": "{自|みずか}ら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "oneself, personally",
+        "ja": "自分で。書くときのことば",
+        "ms": "sendiri"
+      }
+    },
+    {
+      "id": "ja-c39-102",
+      "text": "{進|すす}んで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "willingly",
+        "ja": "したいと思って、自分から",
+        "ms": "dengan rela hati"
+      }
+    },
+    {
+      "id": "ja-c39-103",
+      "text": "{定期的|ていきてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "regular",
+        "ja": "決まった時に、いつも行う",
+        "ms": "berkala"
+      }
+    },
+    {
+      "id": "ja-c39-104",
+      "text": "{心|こころ}から",
+      "pos": "adverb",
+      "meaning": {
+        "en": "from the heart",
+        "ja": "本当に、そう思って",
+        "ms": "sepenuh hati"
+      }
+    },
+    {
+      "id": "ja-c39-105",
+      "text": "{陰|かげ}で",
+      "pos": "adverb",
+      "meaning": {
+        "en": "behind the scenes",
+        "ja": "人に見えないところで",
+        "ms": "di sebalik tabir"
+      }
+    },
+    {
+      "id": "ja-c39-106",
+      "text": "こつこつ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "steadily, little by little",
+        "ja": "毎日少しずつ、まじめに続けるようす",
+        "ms": "sedikit demi sedikit, tekun"
+      },
+      "note": {
+        "en": "Add します: こつこつします.",
+        "ja": "「こつこつします」と使います。",
+        "ms": "Tambah します: こつこつします."
+      }
+    },
+    {
+      "id": "ja-c39-107",
+      "text": "{加|くわ}えて",
+      "pos": "particle",
+      "meaning": {
+        "en": "in addition to",
+        "ja": "もう一つあるとき",
+        "ms": "selain"
+      },
+      "note": {
+        "en": "に {加|くわ}えて: {食事|しょくじ}に {加|くわ}えて.",
+        "ja": "「食事に加えて」と使います。",
+        "ms": "に {加|くわ}えて: {食事|しょくじ}に {加|くわ}えて."
+      }
+    },
+    {
+      "id": "ja-c39-108",
+      "text": "はもちろん",
+      "pos": "particle",
+      "meaning": {
+        "en": "not to mention, of course",
+        "ja": "言わなくてもわかることに、ほかのことを足すとき",
+        "ms": "apatah lagi, sudah tentu"
+      },
+      "note": {
+        "en": "In writing also: はもとより.",
+        "ja": "書くときは「はもとより」も使います。",
+        "ms": "Dalam tulisan juga: はもとより."
+      },
+      "forms": [
+        "はもとより"
+      ]
+    },
+    {
+      "id": "ja-c39-109",
+      "text": "めぐって",
+      "pos": "particle",
+      "meaning": {
+        "en": "over, concerning (a dispute)",
+        "ja": "意見が分かれている話題を言うとき",
+        "ms": "berkaitan (pertikaian)"
+      },
+      "note": {
+        "en": "を めぐって: {予算|よさん}を めぐって.",
+        "ja": "「予算をめぐって」と使います。",
+        "ms": "を めぐって: {予算|よさん}を めぐって."
+      }
+    },
+    {
+      "id": "ja-c39-110",
+      "text": "{抜|ぬ}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "without, leaving out",
+        "ja": "「〜を入れないで」という意味のことば",
+        "ms": "tanpa"
+      },
+      "note": {
+        "en": "{冗談|じょうだん}{抜|ぬ}きで: joking apart.",
+        "ja": "「冗談抜きで」：冗談ではなく。",
+        "ms": "{冗談|じょうだん}{抜|ぬ}きで: tanpa bergurau."
+      }
+    },
+    {
+      "id": "ja-c39-111",
+      "text": "〜{上|じょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "from the standpoint of",
+        "ja": "「〜の面から見ると」という意味のことば",
+        "ms": "dari segi"
+      },
+      "note": {
+        "en": "{制度上|せいどじょう}: as the system stands.",
+        "ja": "「制度上」：制度の面から見ると。",
+        "ms": "{制度上|せいどじょう}: mengikut sistem."
+      }
+    },
+    {
+      "id": "ja-c39-112",
+      "text": "〜ながらも",
+      "pos": "particle",
+      "meaning": {
+        "en": "although, while",
+        "ja": "「〜だけれど」という意味。違うことが続くとき",
+        "ms": "walaupun, meskipun"
+      },
+      "forms": [
+        "ながら",
+        "ながらも"
+      ]
+    },
+    {
+      "id": "ja-c39-113",
+      "text": "{期待|きたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "expectation, hope",
+        "ja": "そうなったらいいと、待つこと",
+        "ms": "harapan"
+      },
+      "note": {
+        "en": "Add します: {期待|きたい}します.",
+        "ja": "「{期待|きたい}します」と使います。",
+        "ms": "Tambah します: {期待|きたい}します."
+      }
+    },
+    {
+      "id": "ja-c39-114",
+      "text": "{調子|ちょうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "condition",
+        "ja": "体や機械のようす",
+        "ms": "keadaan"
+      }
+    },
+    {
+      "id": "ja-c39-115",
+      "text": "{番|ばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "turn",
+        "ja": "順番に回ってきて、自分がする時",
+        "ms": "giliran"
+      }
+    },
+    {
+      "id": "ja-c39-116",
+      "text": "{勇気|ゆうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "courage",
+        "ja": "怖くても、やってみる心",
+        "ms": "keberanian"
+      }
+    },
+    {
+      "id": "ja-c39-117",
+      "text": "センチ",
+      "pos": "counter",
+      "meaning": {
+        "en": "centimetre",
+        "ja": "長さを表す単位",
+        "ms": "sentimeter"
+      }
+    },
+    {
+      "id": "ja-c39-118",
+      "text": "そのとおりです",
+      "pos": "phrase",
+      "meaning": {
+        "en": "that's right, exactly",
+        "ja": "相手の言うことが正しいと言うとき",
+        "ms": "betul, tepat"
+      },
+      "forms": [
+        "そのとおり"
+      ]
+    },
+    {
+      "id": "ja-c39-119",
+      "text": "{分|わ}かれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be divided, split",
+        "ja": "一つだった物が、いくつかになること",
+        "ms": "berpecah, berbelah bahagi"
+      }
+    },
+    {
+      "id": "ja-c39-120",
+      "text": "お{年寄|としよ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "elderly person",
+        "ja": "年を取った人。ていねいな言い方",
+        "ms": "orang tua"
+      }
+    },
+    {
+      "id": "ja-c39-121",
+      "text": "{連|つ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take (someone) along",
+        "ja": "人や動物といっしょに行くこと",
+        "ms": "membawa (seseorang) bersama"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c39-f01",
+      "pattern": "___に {加|くわ}えて、",
+      "sentences": [
+        {
+          "text": "{食事|しょくじ}‿に {加|くわ}えて、{毎日|まいにち}‿の {見守|みまも}り‿も {行|い}って います。",
+          "meaning": {
+            "en": "In addition to meals, we also check on people every day.",
+            "ja": "弁当を配達する会の説明です",
+            "ms": "Selain makanan, kami juga menjenguk mereka setiap hari."
+          }
+        },
+        {
+          "text": "{経験|けいけん}‿に {加|くわ}えて、{思|おも}いやり‿も {必要|ひつよう}‿な {仕事|しごと}‿だ。",
+          "meaning": {
+            "en": "It is a job that takes kindness as well as experience.",
+            "ja": "介護の仕事の話です",
+            "ms": "Ini kerja yang memerlukan timbang rasa selain pengalaman."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿に {加|くわ}えて、{風|かぜ}‿も {強|つよ}く なって きました。",
+          "meaning": {
+            "en": "On top of the rain, the wind has got stronger too.",
+            "ja": "配達の途中です",
+            "ms": "Selain hujan, angin juga semakin kuat."
+          }
+        },
+        {
+          "text": "{市|し}‿の {補助|ほじょ}‿に {加|くわ}えて、{住民|じゅうみん}‿の {寄付|きふ}‿も {集|あつ}まった。",
+          "meaning": {
+            "en": "On top of the city's grant, donations came in from residents.",
+            "ja": "公民館を直すお金の話です",
+            "ms": "Selain bantuan bandar, derma penduduk juga terkumpul."
+          }
+        },
+        {
+          "text": "{点字|てんじ}‿に {加|くわ}えて、{音|おと}‿の {案内|あんない}‿も {設置|せっち}されました。",
+          "meaning": {
+            "en": "As well as braille, sound guides have been installed.",
+            "ja": "駅が使いやすくなりました",
+            "ms": "Selain Braille, panduan bunyi juga dipasang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f02",
+      "pattern": "___はもちろん、",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿はもちろん、{大人|おとな}‿も {楽|たの}しめる {会|かい}‿です。",
+          "meaning": {
+            "en": "It's an event for adults to enjoy too, not to mention children.",
+            "ja": "公民館のチラシです",
+            "ms": "Acara ini untuk dinikmati orang dewasa juga, apatah lagi kanak-kanak."
+          }
+        },
+        {
+          "text": "{平日|へいじつ}‿はもちろん、{休|やす}み‿の {日|ひ}‿も {相談|そうだん}‿を {受|う}けて います。",
+          "meaning": {
+            "en": "We give advice on days off too, and of course on weekdays.",
+            "ja": "市の相談員が言います",
+            "ms": "Kami menerima aduan pada hari cuti juga, apatah lagi hari biasa."
+          }
+        },
+        {
+          "text": "{英語|えいご}‿はもちろん、{手話|しゅわ}‿も できる {人|ひと}‿を {募|つの}って いる。",
+          "meaning": {
+            "en": "They are looking for people who can sign as well as, of course, speak English.",
+            "ja": "ボランティアの募集です",
+            "ms": "Mereka mencari orang yang boleh berbahasa isyarat, selain sudah tentu bahasa Inggeris."
+          }
+        },
+        {
+          "text": "この {制度|せいど}‿は、{高齢者|こうれいしゃ}‿はもとより、{若者|わかもの}‿にも {役立|やくだ}つ。",
+          "meaning": {
+            "en": "This system helps the young, to say nothing of the old.",
+            "ja": "新聞の記事です",
+            "ms": "Sistem ini berguna untuk orang muda, apatah lagi warga emas."
+          }
+        },
+        {
+          "text": "{建物|たてもの}‿はもちろん、{道|みち}‿の {段差|だんさ}‿も なく しました。",
+          "meaning": {
+            "en": "They got rid of steps in the streets, not only in the buildings.",
+            "ja": "バリアフリーの町です",
+            "ms": "Bukan sahaja bangunan, tangga di jalan pun dibuang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f03",
+      "pattern": "___を めぐって、",
+      "sentences": [
+        {
+          "text": "{予算|よさん}‿を めぐって、{市|し}‿の {会議|かいぎ}‿が {長|なが}く なった。",
+          "meaning": {
+            "en": "The city council meeting ran long over the budget.",
+            "ja": "市の財政の記事です",
+            "ms": "Mesyuarat bandar berlanjutan kerana soal bajet."
+          }
+        },
+        {
+          "text": "{公民館|こうみんかん}‿の {場所|ばしょ}‿を めぐって、{意見|いけん}‿が {分|わ}かれて います。",
+          "meaning": {
+            "en": "Opinions are divided over where to put the community centre.",
+            "ja": "町長が説明します",
+            "ms": "Pendapat berbelah bahagi tentang lokasi dewan komuniti."
+          }
+        },
+        {
+          "text": "{保育|ほいく}‿の {制度|せいど}‿を めぐって、{協議|きょうぎ}‿が {続|つづ}いて いる。",
+          "meaning": {
+            "en": "Talks are going on about the nursery system.",
+            "ja": "夜のニュースです",
+            "ms": "Rundingan tentang sistem taska masih berterusan."
+          }
+        },
+        {
+          "text": "{祭|まつ}り‿の {日|ひ}‿を めぐって、{二|ふた}つ‿の {案|あん}‿が {出|で}ました。",
+          "meaning": {
+            "en": "Two proposals came up over the date of the festival.",
+            "ja": "町の集会の話です",
+            "ms": "Dua cadangan timbul tentang tarikh pesta."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {施設|しせつ}‿を めぐって、{住民|じゅうみん}‿が {反対|はんたい}して いる。",
+          "meaning": {
+            "en": "Residents are protesting over the new facility.",
+            "ja": "工事が始まらない理由です",
+            "ms": "Penduduk membantah kemudahan baharu itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f04",
+      "pattern": "___に {応|こた}えて、",
+      "sentences": [
+        {
+          "text": "{住民|じゅうみん}‿の {希望|きぼう}‿に {応|こた}えて、スロープ‿を {作|つく}りました。",
+          "meaning": {
+            "en": "We built a ramp in response to residents' wishes.",
+            "ja": "公民館の入口が変わりました",
+            "ms": "Kami membina tanjakan sebagai memenuhi permintaan penduduk."
+          }
+        },
+        {
+          "text": "{呼|よ}びかけ‿に {応|こた}えて、{100人|ひゃくにん}‿が {集|あつ}まった。",
+          "meaning": {
+            "en": "A hundred people came in answer to the appeal.",
+            "ja": "川の掃除の日の話です",
+            "ms": "Seratus orang datang menyahut seruan itu."
+          }
+        },
+        {
+          "text": "みなさん‿の {応援|おうえん}‿に {応|こた}えて、{最後|さいご}‿まで {走|はし}りました。",
+          "meaning": {
+            "en": "I ran to the end in answer to everyone's cheers.",
+            "ja": "町の大会の後で話します",
+            "ms": "Saya berlari sampai habis untuk membalas sokongan semua."
+          }
+        },
+        {
+          "text": "{市|し}‿は、{親|おや}‿の {声|こえ}‿に {応|こた}えて {保育士|ほいくし}‿を {増|ふ}やした。",
+          "meaning": {
+            "en": "The city took on more nursery teachers in answer to what parents said.",
+            "ja": "自治体の仕事の記事です",
+            "ms": "Pihak bandar menambah guru taska sebagai memenuhi suara ibu bapa."
+          }
+        },
+        {
+          "text": "{期待|きたい}‿に {応|こた}えられる ように、{努力|どりょく}します。",
+          "meaning": {
+            "en": "I'll do my best to live up to your expectations.",
+            "ja": "新しい代表の挨拶です",
+            "ms": "Saya akan berusaha untuk memenuhi harapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f05",
+      "pattern": "___{抜|ぬ}きで、/ ___{抜|ぬ}きには",
+      "sentences": [
+        {
+          "text": "{彼女|かのじょ}‿の {協力|きょうりょく}{抜|ぬ}き‿には、この {会|かい}‿は {続|つづ}けられません。",
+          "meaning": {
+            "en": "We couldn't keep this group going without her help.",
+            "ja": "会の代表が、仲間を紹介します",
+            "ms": "Kumpulan ini tidak dapat diteruskan tanpa bantuannya."
+          }
+        },
+        {
+          "text": "{挨拶|あいさつ}{抜|ぬ}き‿で、すぐ {仕事|しごと}‿を {始|はじ}めましょう。",
+          "meaning": {
+            "en": "Let's skip the speeches and get straight to work.",
+            "ja": "時間がありません",
+            "ms": "Mari terus bekerja tanpa ucapan."
+          }
+        },
+        {
+          "text": "{冗談|じょうだん}{抜|ぬ}き‿で、{本当|ほんとう}‿に {助|たす}かりました。",
+          "meaning": {
+            "en": "Joking apart, you really saved me.",
+            "ja": "友だちにお礼を言います",
+            "ms": "Tanpa bergurau, awak betul-betul menolong saya."
+          }
+        },
+        {
+          "text": "この {町|まち}‿の {歴史|れきし}‿は、{祭|まつ}り{抜|ぬ}き‿には {語|かた}れない。",
+          "meaning": {
+            "en": "You can't tell the history of this town without the festival.",
+            "ja": "町の本の一文です",
+            "ms": "Sejarah bandar ini tidak boleh diceritakan tanpa pestanya."
+          }
+        },
+        {
+          "text": "{当事者|とうじしゃ}{抜|ぬ}き‿で {決|き}める‿のは、よく ない‿と {思|おも}います。",
+          "meaning": {
+            "en": "I don't think it's right to decide without the people concerned.",
+            "ja": "車椅子を使う人が、意見を言います",
+            "ms": "Saya rasa tidak wajar membuat keputusan tanpa pihak yang terlibat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f06",
+      "pattern": "___{上|じょう}、",
+      "sentences": [
+        {
+          "text": "{制度|せいど}{上|じょう}、{一人|ひとり} {1回|いっかい}し‿か {受|う}けられません。",
+          "meaning": {
+            "en": "Under the system, each person can receive it only once.",
+            "ja": "給付の説明を聞いています",
+            "ms": "Mengikut sistem, setiap orang hanya boleh menerimanya sekali."
+          }
+        },
+        {
+          "text": "{安全|あんぜん}{上|じょう}、{二人|ふたり}‿で {運|はこ}んで ください。",
+          "meaning": {
+            "en": "For safety, please carry it in pairs.",
+            "ja": "車椅子の人を手伝います",
+            "ms": "Atas sebab keselamatan, sila angkat berdua."
+          }
+        },
+        {
+          "text": "{仕事|しごと}{上|じょう}、{知|し}った こと‿は だれ‿にも {話|はな}せない。",
+          "meaning": {
+            "en": "I can't tell anyone what I learn in the course of my work.",
+            "ja": "相談員の仕事の決まりです",
+            "ms": "Saya tidak boleh memberitahu sesiapa perkara yang diketahui dalam kerja."
+          }
+        },
+        {
+          "text": "{健康|けんこう}{上|じょう}‿の {理由|りゆう}‿で、{代|だい}{表|ひょう}‿を やめます。",
+          "meaning": {
+            "en": "I'm stepping down as head for health reasons.",
+            "ja": "会の人に、お知らせします",
+            "ms": "Saya berhenti sebagai ketua atas sebab kesihatan."
+          }
+        },
+        {
+          "text": "{法律|ほうりつ}{上|じょう}‿は {問題|もんだい}‿が なくて‿も、{心|こころ}‿の {問題|もんだい}‿は {残|のこ}る。",
+          "meaning": {
+            "en": "Even if there is no problem in law, a human problem remains.",
+            "ja": "新聞の意見の文です",
+            "ms": "Walaupun tiada masalah dari segi undang-undang, masalah hati tetap ada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f07",
+      "pattern": "___てこそ、",
+      "sentences": [
+        {
+          "text": "{支|ささ}え{合|あ}って‿こそ、{本当|ほんとう}‿の {地域|ちいき}‿だと {思|おも}います。",
+          "meaning": {
+            "en": "I believe a place becomes a real community only when people support each other.",
+            "ja": "市長が、集会で話します",
+            "ms": "Saya percaya sesebuah tempat menjadi komuniti sebenar hanya apabila orang saling menyokong."
+          }
+        },
+        {
+          "text": "{続|つづ}けて‿こそ、{意味|いみ}‿が ある {活動|かつどう}‿だ。",
+          "meaning": {
+            "en": "It is an activity that has meaning only if you keep it up.",
+            "ja": "十年続く会の記事です",
+            "ms": "Kegiatan ini bermakna hanya jika diteruskan."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿で やって みて‿こそ、{大変|たいへん}さ‿が わかります。",
+          "meaning": {
+            "en": "You only understand how hard it is when you try it yourself.",
+            "ja": "車椅子に乗る体験の後です",
+            "ms": "Kita hanya faham kesukarannya apabila mencubanya sendiri."
+          }
+        },
+        {
+          "text": "{元気|げんき}‿で あって‿こそ、{人|ひと}‿の {世話|せわ}‿も できる。",
+          "meaning": {
+            "en": "Only when you're well yourself can you look after others.",
+            "ja": "介助をする人に言います",
+            "ms": "Hanya apabila diri sendiri sihat, kita dapat menjaga orang lain."
+          }
+        },
+        {
+          "text": "{顔|かお}‿を {合|あ}わせて‿こそ、{打|う}ち{解|と}けられる‿のでは ないでしょうか。",
+          "meaning": {
+            "en": "Isn't it only by meeting face to face that people open up?",
+            "ja": "会を開く理由を話します",
+            "ms": "Bukankah kita hanya menjadi mesra apabila bertemu muka?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c39-f08",
+      "pattern": "___ながらも、",
+      "sentences": [
+        {
+          "text": "{小|ちい}さい {会|かい}‿ながらも、{二|に}{十|じゅう}{年|ねん} {続|つづ}いて います。",
+          "meaning": {
+            "en": "Though it's a small group, it has lasted twenty years.",
+            "ja": "会の歴史を紹介します",
+            "ms": "Walaupun kumpulan kecil, ia sudah bertahan dua puluh tahun."
+          }
+        },
+        {
+          "text": "{残念|ざんねん}‿ながら、{今年|ことし}‿は {中止|ちゅうし}‿に なりました。",
+          "meaning": {
+            "en": "Unfortunately, it has been called off this year.",
+            "ja": "祭りのお知らせです",
+            "ms": "Malangnya, ia dibatalkan tahun ini."
+          }
+        },
+        {
+          "text": "{迷|まよ}いながら‿も、{手|て}‿を {挙|あ}げて みました。",
+          "meaning": {
+            "en": "I hesitated, but I put up my hand.",
+            "ja": "初めてボランティアをした理由です",
+            "ms": "Walaupun ragu-ragu, saya mengangkat tangan."
+          }
+        },
+        {
+          "text": "{体|からだ}‿が {不自由|ふじゆう}‿ながらも、{毎日|まいにち} こつこつ {絵|え}‿を {描|えが}いて いる。",
+          "meaning": {
+            "en": "Though disabled, she draws steadily every day.",
+            "ja": "展示の作者の紹介です",
+            "ms": "Walaupun kurang upaya, dia melukis dengan tekun setiap hari."
+          }
+        },
+        {
+          "text": "{狭|せま}い {部屋|へや}‿ながらも、{居心地|いごこち}‿は いい‿です。",
+          "meaning": {
+            "en": "It's a small room, but it is comfortable.",
+            "ja": "公民館の相談室です",
+            "ms": "Biliknya kecil, tetapi selesa."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The lunch round",
+      "ja": "弁当の配達",
+      "ms": "Menghantar bekal makanan"
+    },
+    "lines": [
+      {
+        "id": "ja-c39-s01",
+        "speaker": "{佐藤|さとう}",
+        "text": "ラジさん、{今日|きょう}‿が {初|はじ}めて‿ですね。{私|わたし}‿は {会|かい}‿の {代|だい}{表|ひょう}‿の {佐藤|さとう}‿です。",
+        "meaning": {
+          "en": "Raj, it's your first day, isn't it? I'm Sato, who runs the group.",
+          "ms": "Raj, hari ini hari pertama awak, kan? Saya Sato, ketua kumpulan ini."
+        }
+      },
+      {
+        "id": "ja-c39-s02",
+        "speaker": "ラジ",
+        "text": "はい。{呼|よ}びかけ‿に {応|こた}えて、{来|き}て みました。{役|やく}に{立|た}てる‿か どうか…。",
+        "meaning": {
+          "en": "Yes. I saw the appeal and thought I'd come. I'm not sure I'll be any use...",
+          "ms": "Ya. Saya menyahut seruan dan datang. Tak pasti saya boleh membantu atau tidak..."
+        },
+        "wrong": [
+          {
+            "text": "はい。{呼|よ}びかけ‿を めぐって、{来|き}て みました。",
+            "why": {
+              "en": "を めぐって is for a dispute.",
+              "ja": "「をめぐって」は、意見が分かれる時に使います。",
+              "ms": "を めぐって untuk pertikaian."
+            }
+          },
+          {
+            "text": "はい。{呼|よ}びかけ{抜|ぬ}き‿で、{来|き}ました。{何|なに}‿も できます。",
+            "why": {
+              "en": "“Anything” with a yes is {何|なに}でも.",
+              "ja": "「何でもできます」です。",
+              "ms": "“Apa-apa pun boleh” ialah {何|なに}でも できます."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s03",
+        "speaker": "{佐藤|さとう}",
+        "text": "{大丈夫|だいじょうぶ}‿ですよ。{弁当|べんとう}‿を {渡|わた}す‿のに {加|くわ}えて、{元気|げんき}‿か どうか {見|み}て あげて ください。",
+        "meaning": {
+          "en": "You'll be fine. As well as handing over the lunch, see whether they're all right.",
+          "ms": "Tak apa. Selain menyerahkan bekal, tengok sama ada mereka sihat."
+        },
+        "wrong": [
+          {
+            "text": "{大丈夫|だいじょうぶ}‿ですよ。{弁当|べんとう}‿を {食|た}べて、{帰|かえ}って ください。",
+            "why": {
+              "en": "The lunches are for the old people.",
+              "ja": "弁当は、高齢者のための物です。",
+              "ms": "Bekal itu untuk warga emas."
+            }
+          },
+          {
+            "text": "{心配|しんぱい}‿ですね。もう {来|こ}なくて いい‿です。",
+            "why": {
+              "en": "That would send away a new helper.",
+              "ja": "新しい人が、帰ってしまいます。",
+              "ms": "Itu akan menghalau pembantu baharu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s04",
+        "speaker": "ラジ",
+        "text": "{見守|みまも}り‿も する‿んですね。{気|き}を つける こと‿は あります‿か。",
+        "meaning": {
+          "en": "So we watch over them too. Is there anything I should be careful about?",
+          "ms": "Jadi kita menjenguk mereka juga. Ada apa-apa yang perlu saya beri perhatian?"
+        },
+        "wrong": [
+          {
+            "text": "{見守|みまも}り‿は お{節介|せっかい}‿ですね。やめましょう。",
+            "why": {
+              "en": "He came to help, not to criticise.",
+              "ja": "手伝いに来た人のことばとして変です。",
+              "ms": "Dia datang membantu, bukan mengkritik."
+            }
+          },
+          {
+            "text": "{気|き}を つける こと‿は ありません‿ね。",
+            "why": {
+              "en": "That closes the subject instead of asking.",
+              "ja": "質問になっていません。",
+              "ms": "Itu menutup topik, bukan bertanya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s05",
+        "speaker": "{佐藤|さとう}",
+        "text": "{仕事|しごと}{上|じょう} {知|し}った こと‿は、{外|そと}‿で {話|はな}さないで ください。それから、{手|て}‿を {貸|か}す {前|まえ}‿に、{必|かなら}ず {聞|き}いて ください。",
+        "meaning": {
+          "en": "Please don't talk outside about what you learn in this work. And always ask before you lend a hand.",
+          "ms": "Jangan bercakap di luar tentang apa yang diketahui dalam kerja ini. Dan tanya dahulu sebelum menghulurkan tangan."
+        },
+        "wrong": [
+          {
+            "text": "{仕事|しごと}{上|じょう} {知|し}った こと‿は、{近所|きんじょ}‿の {人|ひと}‿に {教|おし}えて ください。",
+            "why": {
+              "en": "Private matters stay private.",
+              "ja": "人の生活のことは、話してはいけません。",
+              "ms": "Hal peribadi mesti dirahsiakan."
+            }
+          },
+          {
+            "text": "{手|て}‿を {貸|か}す {前|まえ}‿に、{何|なに}‿も {言|い}わないで {押|お}して ください。",
+            "why": {
+              "en": "Pushing a wheelchair without asking can frighten someone.",
+              "ja": "何も言わないで押すと、危ないです。",
+              "ms": "Menolak tanpa bertanya boleh menakutkan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s06",
+        "speaker": "ラジ",
+        "text": "{聞|き}いて‿から、ですか。{段差|だんさ}‿が あって‿も？",
+        "meaning": {
+          "en": "Ask first? Even if there's a step?",
+          "ms": "Tanya dahulu? Walaupun ada tangga?"
+        },
+        "wrong": [
+          {
+            "text": "{聞|き}かないで、ですか。わかりました。",
+            "why": {
+              "en": "She said the opposite.",
+              "ja": "佐藤さんは、「聞いてください」と言いました。",
+              "ms": "Dia berkata sebaliknya."
+            }
+          },
+          {
+            "text": "{段差|だんさ}‿は、おいしい‿ですか。",
+            "why": {
+              "en": "You can't eat a step.",
+              "ja": "段差は、食べ物ではありません。",
+              "ms": "Tangga bukan makanan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s07",
+        "speaker": "{佐藤|さとう}",
+        "text": "ええ。{自分|じぶん}‿で できる {人|ひと}‿も {多|おお}い‿ですから。{聞|き}いて‿こそ、いい {手助|てだす}け‿に なる‿んです。",
+        "meaning": {
+          "en": "Yes. Many people can manage by themselves. It's only when you ask that it becomes real help.",
+          "ms": "Ya. Ramai yang boleh buat sendiri. Hanya apabila bertanya, ia menjadi bantuan yang baik."
+        },
+        "wrong": [
+          {
+            "text": "ええ。みんな {何|なに}‿も できません‿から。",
+            "why": {
+              "en": "That looks down on people.",
+              "ja": "相手を低く見ています。",
+              "ms": "Itu memandang rendah orang lain."
+            }
+          },
+          {
+            "text": "ええ。{聞|き}く‿こそ、いい {手助|てだす}け‿に なる‿んです。",
+            "why": {
+              "en": "Use the て form: {聞|き}いてこそ.",
+              "ja": "「聞いてこそ」です。",
+              "ms": "Guna bentuk て: {聞|き}いてこそ."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s08",
+        "speaker": "ラジ",
+        "text": "なるほど。{相手|あいて}‿の {気持|きも}ち{抜|ぬ}き‿には、できない {仕事|しごと}‿ですね。",
+        "meaning": {
+          "en": "I see. It isn't work you can do without thinking of how the other person feels.",
+          "ms": "Begitu. Kerja ini tidak boleh dibuat tanpa memikirkan perasaan orang lain."
+        },
+        "wrong": [
+          {
+            "text": "なるほど。{相手|あいて}‿の {気持|きも}ち‿はもちろん、できない {仕事|しごと}‿ですね。",
+            "why": {
+              "en": "はもちろん adds things; here “without” is needed.",
+              "ja": "ここは「抜きには」です。",
+              "ms": "Di sini “tanpa”: {抜|ぬ}きには."
+            }
+          },
+          {
+            "text": "なるほど。では、{弁当|べんとう}‿は いくら‿で {売|う}れます‿か。",
+            "why": {
+              "en": "The lunches aren't for sale by the helper.",
+              "ja": "売る仕事ではありません。",
+              "ms": "Bekal itu bukan untuk dijual."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c39-s09",
+        "speaker": "{佐藤|さとう}",
+        "text": "そのとおりです。では、{行|い}きましょう‿か。{最初|さいしょ}‿の {家|いえ}‿では、おばあさん‿が {楽|たの}しみ‿に {待|ま}って います‿よ。",
+        "meaning": {
+          "en": "Exactly. Shall we go, then? At the first house an old lady is looking forward to seeing us.",
+          "ms": "Betul. Jom kita pergi. Di rumah pertama, seorang nenek tidak sabar menunggu."
+        },
+        "wrong": [
+          {
+            "text": "そのとおりです。では、もう {帰|かえ}りましょう‿か。",
+            "why": {
+              "en": "They haven't started the round yet.",
+              "ja": "まだ配達していません。",
+              "ms": "Mereka belum mula menghantar."
+            }
+          },
+          {
+            "text": "{残念|ざんねん}‿ながら、そのとおりです。",
+            "why": {
+              "en": "{残念|ざんねん}ながら is for bad news.",
+              "ja": "「残念ながら」は、よくない知らせに使います。",
+              "ms": "{残念|ざんねん}ながら untuk berita buruk."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c39-001",
+      "ja-c39-006",
+      "ja-c39-012",
+      "ja-c39-013",
+      "ja-c39-015",
+      "ja-c39-018",
+      "ja-c39-023",
+      "ja-c39-027",
+      "ja-c39-033",
+      "ja-c39-037",
+      "ja-c39-038",
+      "ja-c39-039",
+      "ja-c39-042",
+      "ja-c39-043",
+      "ja-c39-045",
+      "ja-c39-049",
+      "ja-c39-051",
+      "ja-c39-052",
+      "ja-c39-053",
+      "ja-c39-054",
+      "ja-c39-059",
+      "ja-c39-064",
+      "ja-c39-065",
+      "ja-c39-068",
+      "ja-c39-070",
+      "ja-c39-071",
+      "ja-c39-073",
+      "ja-c39-074",
+      "ja-c39-080",
+      "ja-c39-082",
+      "ja-c39-084",
+      "ja-c39-086",
+      "ja-c39-088",
+      "ja-c39-094",
+      "ja-c39-096",
+      "ja-c39-099",
+      "ja-c39-101",
+      "ja-c39-103",
+      "ja-c39-104",
+      "ja-c39-106",
+      "ja-c39-107",
+      "ja-c39-108",
+      "ja-c39-109",
+      "ja-c39-110",
+      "ja-c39-111",
+      "ja-c39-112",
+      "ja-c39-113",
+      "ja-c39-115",
+      "ja-c39-116",
+      "ja-c39-119"
+    ],
+    "patterns": [
+      "ja-c39-f01",
+      "ja-c39-f02",
+      "ja-c39-f03",
+      "ja-c39-f04",
+      "ja-c39-f05",
+      "ja-c39-f06",
+      "ja-c39-f07",
+      "ja-c39-f08"
+    ]
+  }
+}

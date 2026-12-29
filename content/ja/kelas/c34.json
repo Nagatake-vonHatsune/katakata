@@ -1,0 +1,2215 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c34",
+  "chapter": 34,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "サインする {前|まえ}‿に",
+    "ja": "契約とルール",
+    "ms": "Sebelum menandatangani"
+  },
+  "can": {
+    "en": "Read the terms of a contract or an insurance policy, say what is allowed and what is not, and write a firm but polite letter when something is unfair.",
+    "ja": "契約書や保険の条件を読み、していいこと、いけないことを言い、おかしいと思ったときに、ていねいではっきりした手紙を書くことができます。",
+    "ms": "Membaca syarat kontrak atau polisi insurans, menyatakan apa yang dibenarkan dan dilarang, dan menulis surat yang tegas tetapi sopan apabila sesuatu tidak adil."
+  },
+  "cards": [
+    {
+      "id": "ja-c34-001",
+      "text": "{条項|じょうこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "clause",
+        "ja": "契約書などの、一つ一つの決まり",
+        "ms": "fasal"
+      }
+    },
+    {
+      "id": "ja-c34-002",
+      "text": "{条文|じょうぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the text of an article (of law)",
+        "ja": "法律などの、書いてある文",
+        "ms": "teks peruntukan"
+      },
+      "near": [
+        "{条項|じょうこう}"
+      ]
+    },
+    {
+      "id": "ja-c34-003",
+      "text": "{規定|きてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rule, provision",
+        "ja": "文書で決めたこと",
+        "ms": "peruntukan, peraturan"
+      },
+      "note": {
+        "en": "Add します: {規定|きてい}します.",
+        "ja": "「{規定|きてい}します」と使います。",
+        "ms": "Tambah します: {規定|きてい}します."
+      }
+    },
+    {
+      "id": "ja-c34-004",
+      "text": "{条例|じょうれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "local by-law",
+        "ja": "市や県が決めたルール",
+        "ms": "undang-undang kecil tempatan"
+      }
+    },
+    {
+      "id": "ja-c34-005",
+      "text": "{法案|ほうあん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bill (in parliament)",
+        "ja": "まだ決まっていない、新しい法律の案",
+        "ms": "rang undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-006",
+      "text": "{法律|ほうりつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "law",
+        "ja": "国が決めた、みんなが守るルール",
+        "ms": "undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-007",
+      "text": "{憲法|けんぽう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "constitution",
+        "ja": "国のいちばん大切な法律",
+        "ms": "perlembagaan"
+      }
+    },
+    {
+      "id": "ja-c34-008",
+      "text": "{申請|しんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "application (to an authority)",
+        "ja": "役所などに、許可や認定を求めること",
+        "ms": "permohonan (kepada pihak berkuasa)"
+      },
+      "note": {
+        "en": "Add します: {申請|しんせい}します.",
+        "ja": "「{申請|しんせい}します」と使います。",
+        "ms": "Tambah します: {申請|しんせい}します."
+      }
+    },
+    {
+      "id": "ja-c34-009",
+      "text": "{認定|にんてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "official recognition, approval",
+        "ja": "条件に合うと、正式に認めること",
+        "ms": "pengiktirafan rasmi"
+      },
+      "note": {
+        "en": "Add します: {認定|にんてい}します.",
+        "ja": "「{認定|にんてい}します」と使います。",
+        "ms": "Tambah します: {認定|にんてい}します."
+      }
+    },
+    {
+      "id": "ja-c34-010",
+      "text": "{公認|こうにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "official approval",
+        "ja": "国や会が、正式に認めること",
+        "ms": "diiktiraf secara rasmi"
+      }
+    },
+    {
+      "id": "ja-c34-011",
+      "text": "{届|とど}け{出|で}",
+      "pos": "noun",
+      "meaning": {
+        "en": "notification, report (to an office)",
+        "ja": "役所や会社に、正式に知らせること",
+        "ms": "pemberitahuan rasmi"
+      }
+    },
+    {
+      "id": "ja-c34-012",
+      "text": "{戸籍|こせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "family register",
+        "ja": "日本人の家族や生まれた日などを書いた、役所の記録",
+        "ms": "daftar keluarga"
+      }
+    },
+    {
+      "id": "ja-c34-013",
+      "text": "{署名|しょめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "signature",
+        "ja": "自分の名前を書くこと",
+        "ms": "tandatangan"
+      },
+      "note": {
+        "en": "Add します: {署名|しょめい}します.",
+        "ja": "「{署名|しょめい}します」と使います。",
+        "ms": "Tambah します: {署名|しょめい}します."
+      }
+    },
+    {
+      "id": "ja-c34-014",
+      "text": "{押印|おういん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stamping one's seal",
+        "ja": "書類に、はんこを押すこと",
+        "ms": "mengecap mohor"
+      },
+      "note": {
+        "en": "Add します: {押印|おういん}します.",
+        "ja": "「{押印|おういん}します」と使います。",
+        "ms": "Tambah します: {押印|おういん}します."
+      }
+    },
+    {
+      "id": "ja-c34-015",
+      "text": "{同意|どうい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "consent, agreement",
+        "ja": "「それでいい」と認めること",
+        "ms": "persetujuan"
+      },
+      "note": {
+        "en": "Add します: {同意|どうい}します.",
+        "ja": "「{同意|どうい}します」と使います。",
+        "ms": "Tambah します: {同意|どうい}します."
+      }
+    },
+    {
+      "id": "ja-c34-016",
+      "text": "{合意|ごうい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mutual agreement",
+        "ja": "話し合って、両方が同じ意見になること",
+        "ms": "persefahaman, persetujuan bersama"
+      },
+      "note": {
+        "en": "Add します: {合意|ごうい}します.",
+        "ja": "「{合意|ごうい}します」と使います。",
+        "ms": "Tambah します: {合意|ごうい}します."
+      }
+    },
+    {
+      "id": "ja-c34-017",
+      "text": "{請求|せいきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "claim, demand (for payment)",
+        "ja": "お金などを「ください」と求めること",
+        "ms": "tuntutan"
+      },
+      "note": {
+        "en": "Add します: {請求|せいきゅう}します.",
+        "ja": "「{請求|せいきゅう}します」と使います。",
+        "ms": "Tambah します: {請求|せいきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c34-018",
+      "text": "{保障|ほしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "security, guarantee (of rights, safety)",
+        "ja": "安全や権利を守ること",
+        "ms": "jaminan"
+      },
+      "note": {
+        "en": "Same sound as {保証|ほしょう} (a guarantee on goods) and {補償|ほしょう} (compensation).",
+        "ja": "「保証」「補償」も「ほしょう」と読みます。",
+        "ms": "Sebutan sama dengan {保証|ほしょう} (jaminan barangan) dan {補償|ほしょう} (pampasan)."
+      }
+    },
+    {
+      "id": "ja-c34-019",
+      "text": "{補償|ほしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "compensation",
+        "ja": "相手の損を、お金などで補うこと",
+        "ms": "pampasan"
+      },
+      "note": {
+        "en": "Add します: {補償|ほしょう}します.",
+        "ja": "「{補償|ほしょう}します」と使います。",
+        "ms": "Tambah します: {補償|ほしょう}します."
+      }
+    },
+    {
+      "id": "ja-c34-020",
+      "text": "{賠償|ばいしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "damages, reparation",
+        "ja": "悪いことをした人が、相手の損を払うこと",
+        "ms": "ganti rugi"
+      },
+      "note": {
+        "en": "Add します: {賠償|ばいしょう}します.",
+        "ja": "「{賠償|ばいしょう}します」と使います。",
+        "ms": "Tambah します: {賠償|ばいしょう}します."
+      },
+      "near": [
+        "{補償|ほしょう}"
+      ]
+    },
+    {
+      "id": "ja-c34-021",
+      "text": "{損害|そんがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "damage, loss",
+        "ja": "事故などで、お金や物を失うこと",
+        "ms": "kerugian, kerosakan"
+      }
+    },
+    {
+      "id": "ja-c34-022",
+      "text": "{過失|かしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "negligence, fault",
+        "ja": "気をつけなかったために起きた失敗",
+        "ms": "kecuaian"
+      }
+    },
+    {
+      "id": "ja-c34-023",
+      "text": "{故意|こい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "on purpose, intent",
+        "ja": "わざとすること",
+        "ms": "sengaja"
+      },
+      "forms": [
+        "{故意|こい}に"
+      ]
+    },
+    {
+      "id": "ja-c34-024",
+      "text": "{債務|さいむ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "debt, obligation",
+        "ja": "返さなければならないお金",
+        "ms": "hutang, liabiliti"
+      }
+    },
+    {
+      "id": "ja-c34-025",
+      "text": "{返済|へんさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "repayment",
+        "ja": "借りたお金を返すこと",
+        "ms": "pembayaran balik"
+      },
+      "note": {
+        "en": "Add します: {返済|へんさい}します.",
+        "ja": "「{返済|へんさい}します」と使います。",
+        "ms": "Tambah します: {返済|へんさい}します."
+      }
+    },
+    {
+      "id": "ja-c34-026",
+      "text": "{滞納|たいのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "failure to pay, arrears",
+        "ja": "決まった日までに払わないこと",
+        "ms": "tunggakan"
+      },
+      "note": {
+        "en": "Add します: {滞納|たいのう}します.",
+        "ja": "「{滞納|たいのう}します」と使います。",
+        "ms": "Tambah します: {滞納|たいのう}します."
+      }
+    },
+    {
+      "id": "ja-c34-027",
+      "text": "{延滞|えんたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being overdue",
+        "ja": "払ったり返したりするのが遅れること",
+        "ms": "lewat bayar"
+      },
+      "note": {
+        "en": "Add します: {延滞|えんたい}します.",
+        "ja": "「{延滞|えんたい}します」と使います。",
+        "ms": "Tambah します: {延滞|えんたい}します."
+      },
+      "near": [
+        "{滞納|たいのう}"
+      ]
+    },
+    {
+      "id": "ja-c34-028",
+      "text": "{退去|たいきょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "moving out",
+        "ja": "借りていた部屋を出ること",
+        "ms": "keluar (dari rumah sewa)"
+      },
+      "note": {
+        "en": "Add します: {退去|たいきょ}します.",
+        "ja": "「{退去|たいきょ}します」と使います。",
+        "ms": "Tambah します: {退去|たいきょ}します."
+      }
+    },
+    {
+      "id": "ja-c34-029",
+      "text": "{修繕|しゅうぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "repair (of a building)",
+        "ja": "建物などの悪いところを直すこと",
+        "ms": "pembaikan (bangunan)"
+      },
+      "note": {
+        "en": "Add します: {修繕|しゅうぜん}します.",
+        "ja": "「{修繕|しゅうぜん}します」と使います。",
+        "ms": "Tambah します: {修繕|しゅうぜん}します."
+      }
+    },
+    {
+      "id": "ja-c34-030",
+      "text": "{立|た}ち{会|あ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "being present (as a witness)",
+        "ja": "その場にいて、いっしょに確かめること",
+        "ms": "kehadiran sebagai saksi"
+      }
+    },
+    {
+      "id": "ja-c34-031",
+      "text": "{傷|きず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scratch; wound",
+        "ja": "物や体の、切れたり壊れたりした所",
+        "ms": "calar; luka"
+      }
+    },
+    {
+      "id": "ja-c34-032",
+      "text": "{汚|よご}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "dirt, stain",
+        "ja": "汚くなった所",
+        "ms": "kotoran"
+      }
+    },
+    {
+      "id": "ja-c34-033",
+      "text": "ひび",
+      "pos": "noun",
+      "meaning": {
+        "en": "crack",
+        "ja": "壁や皿などに入った、細い線",
+        "ms": "retak"
+      }
+    },
+    {
+      "id": "ja-c34-034",
+      "text": "{要求|ようきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "demand",
+        "ja": "「こうしろ」と強く求めること",
+        "ms": "tuntutan, permintaan"
+      },
+      "note": {
+        "en": "Add します: {要求|ようきゅう}します.",
+        "ja": "「{要求|ようきゅう}します」と使います。",
+        "ms": "Tambah します: {要求|ようきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c34-035",
+      "text": "{要望|ようぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "request, wish",
+        "ja": "「こうしてほしい」という願い",
+        "ms": "permintaan, hasrat"
+      },
+      "note": {
+        "en": "Add します: {要望|ようぼう}します.",
+        "ja": "「{要望|ようぼう}します」と使います。",
+        "ms": "Tambah します: {要望|ようぼう}します."
+      }
+    },
+    {
+      "id": "ja-c34-036",
+      "text": "{命令|めいれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "order, command",
+        "ja": "上の人が「しなさい」と言うこと",
+        "ms": "arahan"
+      },
+      "note": {
+        "en": "Add します: {命令|めいれい}します.",
+        "ja": "「{命令|めいれい}します」と使います。",
+        "ms": "Tambah します: {命令|めいれい}します."
+      }
+    },
+    {
+      "id": "ja-c34-037",
+      "text": "{処分|しょぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disposal; punishment",
+        "ja": "いらない物を捨てること。悪いことをした人への罰",
+        "ms": "pelupusan; hukuman"
+      },
+      "note": {
+        "en": "Add します: {処分|しょぶん}します.",
+        "ja": "「{処分|しょぶん}します」と使います。",
+        "ms": "Tambah します: {処分|しょぶん}します."
+      }
+    },
+    {
+      "id": "ja-c34-038",
+      "text": "{指導|しどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "guidance, instruction",
+        "ja": "やり方を教えて、よくすること",
+        "ms": "bimbingan"
+      },
+      "note": {
+        "en": "Add します: {指導|しどう}します.",
+        "ja": "「{指導|しどう}します」と使います。",
+        "ms": "Tambah します: {指導|しどう}します."
+      }
+    },
+    {
+      "id": "ja-c34-039",
+      "text": "{対処|たいしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dealing with, handling",
+        "ja": "起きた問題に合ったことをすること",
+        "ms": "penanganan"
+      },
+      "note": {
+        "en": "Add します: {対処|たいしょ}します.",
+        "ja": "「{対処|たいしょ}します」と使います。",
+        "ms": "Tambah します: {対処|たいしょ}します."
+      }
+    },
+    {
+      "id": "ja-c34-040",
+      "text": "{措置|そち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "measure, step",
+        "ja": "問題をなくすために、決めてすること",
+        "ms": "langkah"
+      }
+    },
+    {
+      "id": "ja-c34-041",
+      "text": "{解除|かいじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cancellation, termination",
+        "ja": "契約や命令をなくすこと",
+        "ms": "pembatalan, penamatan"
+      },
+      "note": {
+        "en": "Add します: {解除|かいじょ}します.",
+        "ja": "「{解除|かいじょ}します」と使います。",
+        "ms": "Tambah します: {解除|かいじょ}します."
+      }
+    },
+    {
+      "id": "ja-c34-042",
+      "text": "{妨害|ぼうがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "obstruction",
+        "ja": "人がすることの邪魔をすること",
+        "ms": "gangguan, halangan"
+      },
+      "note": {
+        "en": "Add します: {妨害|ぼうがい}します.",
+        "ja": "「{妨害|ぼうがい}します」と使います。",
+        "ms": "Tambah します: {妨害|ぼうがい}します."
+      }
+    },
+    {
+      "id": "ja-c34-043",
+      "text": "{被告|ひこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "defendant",
+        "ja": "裁判で、訴えられた人",
+        "ms": "defendan"
+      }
+    },
+    {
+      "id": "ja-c34-044",
+      "text": "{弁護士|べんごし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lawyer",
+        "ja": "法律を使って、人を助ける仕事の人",
+        "ms": "peguam"
+      }
+    },
+    {
+      "id": "ja-c34-045",
+      "text": "{裁判官|さいばんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "judge",
+        "ja": "裁判で、最後に決める人",
+        "ms": "hakim"
+      }
+    },
+    {
+      "id": "ja-c34-046",
+      "text": "{訴訟|そしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lawsuit",
+        "ja": "裁判をするよう求めること",
+        "ms": "tindakan undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-047",
+      "text": "{予想|よそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "expectation, prediction",
+        "ja": "これからどうなるか、考えること",
+        "ms": "jangkaan"
+      },
+      "note": {
+        "en": "Add します: {予想|よそう}します.",
+        "ja": "「{予想|よそう}します」と使います。",
+        "ms": "Tambah します: {予想|よそう}します."
+      }
+    },
+    {
+      "id": "ja-c34-048",
+      "text": "{昼夜|ちゅうや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "day and night",
+        "ja": "昼と夜",
+        "ms": "siang dan malam"
+      }
+    },
+    {
+      "id": "ja-c34-049",
+      "text": "{争|あらそ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "dispute, conflict",
+        "ja": "意見や利益がちがって、対立すること",
+        "ms": "pertikaian"
+      },
+      "near": [
+        "もめごと"
+      ]
+    },
+    {
+      "id": "ja-c34-050",
+      "text": "もめごと",
+      "pos": "noun",
+      "meaning": {
+        "en": "quarrel, trouble (between people)",
+        "ja": "意見が合わなくて起きる問題",
+        "ms": "perselisihan"
+      },
+      "near": [
+        "{争|あらそ}い"
+      ]
+    },
+    {
+      "id": "ja-c34-051",
+      "text": "{和解|わかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "settlement, reconciliation",
+        "ja": "争いをやめて、仲直りすること",
+        "ms": "perdamaian"
+      },
+      "note": {
+        "en": "Add します: {和解|わかい}します.",
+        "ja": "「{和解|わかい}します」と使います。",
+        "ms": "Tambah します: {和解|わかい}します."
+      }
+    },
+    {
+      "id": "ja-c34-052",
+      "text": "{示談|じだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "out-of-court settlement",
+        "ja": "裁判をしないで、話し合いで解決すること",
+        "ms": "penyelesaian luar mahkamah"
+      }
+    },
+    {
+      "id": "ja-c34-053",
+      "text": "{雇用|こよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "employment",
+        "ja": "人を雇って、働いてもらうこと",
+        "ms": "pengambilan kerja, pekerjaan"
+      },
+      "note": {
+        "en": "Add します: {雇用|こよう}します.",
+        "ja": "「{雇用|こよう}します」と使います。",
+        "ms": "Tambah します: {雇用|こよう}します."
+      }
+    },
+    {
+      "id": "ja-c34-054",
+      "text": "{雇|やと}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "employ, hire",
+        "ja": "お金を払って、人に働いてもらうこと",
+        "ms": "mengupah, mengambil bekerja"
+      }
+    },
+    {
+      "id": "ja-c34-055",
+      "text": "{解雇|かいこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dismissal, being fired",
+        "ja": "会社が社員をやめさせること",
+        "ms": "pemecatan"
+      },
+      "note": {
+        "en": "Add します: {解雇|かいこ}します.",
+        "ja": "「{解雇|かいこ}します」と使います。",
+        "ms": "Tambah します: {解雇|かいこ}します."
+      }
+    },
+    {
+      "id": "ja-c34-056",
+      "text": "{退職|たいしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving a job, retirement",
+        "ja": "会社をやめること",
+        "ms": "perletakan jawatan, persaraan"
+      },
+      "note": {
+        "en": "Add します: {退職|たいしょく}します.",
+        "ja": "「{退職|たいしょく}します」と使います。",
+        "ms": "Tambah します: {退職|たいしょく}します."
+      }
+    },
+    {
+      "id": "ja-c34-057",
+      "text": "{辞表|じひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "letter of resignation",
+        "ja": "「会社をやめます」と書いた紙",
+        "ms": "surat peletakan jawatan"
+      }
+    },
+    {
+      "id": "ja-c34-058",
+      "text": "{組合|くみあい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "union, association",
+        "ja": "働く人などが、協力するために作った会",
+        "ms": "kesatuan"
+      }
+    },
+    {
+      "id": "ja-c34-059",
+      "text": "{休憩|きゅうけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "break, rest",
+        "ja": "仕事などの途中で、少し休むこと",
+        "ms": "rehat"
+      },
+      "note": {
+        "en": "Add します: {休憩|きゅうけい}します.",
+        "ja": "「{休憩|きゅうけい}します」と使います。",
+        "ms": "Tambah します: {休憩|きゅうけい}します."
+      }
+    },
+    {
+      "id": "ja-c34-060",
+      "text": "{時給|じきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hourly wage",
+        "ja": "一時間のお金",
+        "ms": "upah sejam"
+      }
+    },
+    {
+      "id": "ja-c34-061",
+      "text": "{月給|げっきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "monthly salary",
+        "ja": "一か月のお金",
+        "ms": "gaji bulanan"
+      }
+    },
+    {
+      "id": "ja-c34-062",
+      "text": "{年収|ねんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "annual income",
+        "ja": "一年の収入",
+        "ms": "pendapatan tahunan"
+      }
+    },
+    {
+      "id": "ja-c34-063",
+      "text": "{手当|てあて}",
+      "pos": "noun",
+      "meaning": {
+        "en": "allowance (on top of pay)",
+        "ja": "給料のほかに、もらうお金",
+        "ms": "elaun"
+      }
+    },
+    {
+      "id": "ja-c34-064",
+      "text": "{待遇|たいぐう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(working) conditions, treatment",
+        "ja": "会社での給料や休みなどの条件",
+        "ms": "layanan, syarat pekerjaan"
+      }
+    },
+    {
+      "id": "ja-c34-065",
+      "text": "{未成年|みせいねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "minor, under age",
+        "ja": "まだ大人ではない年齢",
+        "ms": "bawah umur"
+      }
+    },
+    {
+      "id": "ja-c34-066",
+      "text": "{成人|せいじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adult",
+        "ja": "法律で、大人になった人",
+        "ms": "orang dewasa"
+      }
+    },
+    {
+      "id": "ja-c34-067",
+      "text": "{代理|だいり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "acting for, representative",
+        "ja": "本人の代わりにすること。する人",
+        "ms": "wakil"
+      }
+    },
+    {
+      "id": "ja-c34-068",
+      "text": "{第三者|だいさんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "third party",
+        "ja": "そのことに関係がない人",
+        "ms": "pihak ketiga"
+      }
+    },
+    {
+      "id": "ja-c34-069",
+      "text": "{役員|やくいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "executive, board member",
+        "ja": "会社や会の、上に立って決める人",
+        "ms": "ahli lembaga, pegawai kanan"
+      }
+    },
+    {
+      "id": "ja-c34-070",
+      "text": "{会計|かいけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "accounts; bill",
+        "ja": "お金の出し入れを記録すること",
+        "ms": "akaun; bil"
+      }
+    },
+    {
+      "id": "ja-c34-071",
+      "text": "{適用|てきよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "application (of a rule)",
+        "ja": "規則などを、その場合に使うこと",
+        "ms": "penggunaan (peraturan)"
+      },
+      "note": {
+        "en": "Add します: {適用|てきよう}します.",
+        "ja": "「{適用|てきよう}します」と使います。",
+        "ms": "Tambah します: {適用|てきよう}します."
+      }
+    },
+    {
+      "id": "ja-c34-072",
+      "text": "{上限|じょうげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "upper limit",
+        "ja": "それより上はだめだという数",
+        "ms": "had maksimum"
+      }
+    },
+    {
+      "id": "ja-c34-073",
+      "text": "{下限|かげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lower limit",
+        "ja": "それより下はだめだという数",
+        "ms": "had minimum"
+      }
+    },
+    {
+      "id": "ja-c34-074",
+      "text": "{限度|げんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "limit",
+        "ja": "それ以上はできないところ",
+        "ms": "had"
+      }
+    },
+    {
+      "id": "ja-c34-075",
+      "text": "{制限|せいげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "restriction, limit",
+        "ja": "「ここまで」と決めること",
+        "ms": "sekatan, had"
+      },
+      "note": {
+        "en": "Add します: {制限|せいげん}します.",
+        "ja": "「{制限|せいげん}します」と使います。",
+        "ms": "Tambah します: {制限|せいげん}します."
+      }
+    },
+    {
+      "id": "ja-c34-076",
+      "text": "{罰|ばつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "punishment, penalty",
+        "ja": "悪いことをした人に与えるもの",
+        "ms": "hukuman"
+      }
+    },
+    {
+      "id": "ja-c34-077",
+      "text": "{罰則|ばっそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "penalty (in the rules)",
+        "ja": "規則を破ったときの罰を決めたもの",
+        "ms": "peruntukan hukuman"
+      }
+    },
+    {
+      "id": "ja-c34-078",
+      "text": "{刑|けい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sentence, criminal penalty",
+        "ja": "裁判で決まる罰",
+        "ms": "hukuman jenayah"
+      }
+    },
+    {
+      "id": "ja-c34-079",
+      "text": "{罪|つみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crime, guilt",
+        "ja": "法律や道徳に反すること",
+        "ms": "jenayah, kesalahan"
+      }
+    },
+    {
+      "id": "ja-c34-080",
+      "text": "{権限|けんげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "authority, power",
+        "ja": "仕事の上で、決めたりできる力",
+        "ms": "kuasa, bidang kuasa"
+      }
+    },
+    {
+      "id": "ja-c34-081",
+      "text": "{所有|しょゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ownership",
+        "ja": "自分のものとして持っていること",
+        "ms": "pemilikan"
+      },
+      "note": {
+        "en": "Add します: {所有|しょゆう}します.",
+        "ja": "「{所有|しょゆう}します」と使います。",
+        "ms": "Tambah します: {所有|しょゆう}します."
+      }
+    },
+    {
+      "id": "ja-c34-082",
+      "text": "{持|も}ち{主|ぬし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "owner",
+        "ja": "その物を持っている人",
+        "ms": "pemilik"
+      }
+    },
+    {
+      "id": "ja-c34-083",
+      "text": "{相続|そうぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "inheritance",
+        "ja": "死んだ人の財産を受け継ぐこと",
+        "ms": "pewarisan"
+      },
+      "note": {
+        "en": "Add します: {相続|そうぞく}します.",
+        "ja": "「{相続|そうぞく}します」と使います。",
+        "ms": "Tambah します: {相続|そうぞく}します."
+      }
+    },
+    {
+      "id": "ja-c34-084",
+      "text": "{遺産|いさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "estate, legacy",
+        "ja": "死んだ人が残した財産",
+        "ms": "harta pusaka, warisan"
+      }
+    },
+    {
+      "id": "ja-c34-085",
+      "text": "{遺言|ゆいごん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "will (of a dead person)",
+        "ja": "死んだ後のことを書いて残したもの",
+        "ms": "wasiat"
+      }
+    },
+    {
+      "id": "ja-c34-086",
+      "text": "{拒否|きょひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "refusal, rejection",
+        "ja": "「いやだ」と強く断ること",
+        "ms": "penolakan"
+      },
+      "note": {
+        "en": "Add します: {拒否|きょひ}します.",
+        "ja": "「{拒否|きょひ}します」と使います。",
+        "ms": "Tambah します: {拒否|きょひ}します."
+      }
+    },
+    {
+      "id": "ja-c34-087",
+      "text": "{問|と}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask, question; hold (someone) to account",
+        "ja": "質問すること。責任などを確かめること",
+        "ms": "bertanya; mempersoalkan"
+      }
+    },
+    {
+      "id": "ja-c34-088",
+      "text": "{交|か}わします",
+      "pos": "verb",
+      "meaning": {
+        "en": "exchange (words, a contract)",
+        "ja": "お互いに言ったり渡したりすること",
+        "ms": "bertukar (kata, kontrak)"
+      }
+    },
+    {
+      "id": "ja-c34-089",
+      "text": "{定|さだ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lay down, fix (a rule)",
+        "ja": "規則などを、正式に決めること",
+        "ms": "menetapkan"
+      }
+    },
+    {
+      "id": "ja-c34-090",
+      "text": "{限|かぎ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "limit, restrict",
+        "ja": "「これだけ」と決めること",
+        "ms": "mengehadkan"
+      }
+    },
+    {
+      "id": "ja-c34-091",
+      "text": "{生|しょう}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "arise, occur",
+        "ja": "問題などが起きること",
+        "ms": "timbul, berlaku"
+      }
+    },
+    {
+      "id": "ja-c34-092",
+      "text": "{応|おう}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "respond, comply with",
+        "ja": "相手の求めに「はい」と答えること",
+        "ms": "memenuhi, menyambut"
+      },
+      "note": {
+        "en": "With に: {要求|ようきゅう}に {応|おう}じます.",
+        "ja": "「要求に応じます」と使います。",
+        "ms": "Dengan に: {要求|ようきゅう}に {応|おう}じます."
+      }
+    },
+    {
+      "id": "ja-c34-093",
+      "text": "{結|むす}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "tie; conclude (a contract)",
+        "ja": "ひもなどをつなぐこと。約束や契約をすること",
+        "ms": "mengikat; memeterai (kontrak)"
+      }
+    },
+    {
+      "id": "ja-c34-094",
+      "text": "{果|は}たします",
+      "pos": "verb",
+      "meaning": {
+        "en": "fulfil, carry out",
+        "ja": "約束や責任などを、最後までやること",
+        "ms": "menunaikan"
+      }
+    },
+    {
+      "id": "ja-c34-095",
+      "text": "{負|お}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "bear, take on (responsibility)",
+        "ja": "責任などを引き受けること",
+        "ms": "menanggung"
+      }
+    },
+    {
+      "id": "ja-c34-096",
+      "text": "{立|た}ち{会|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "be present at",
+        "ja": "その場にいて、確かめること",
+        "ms": "hadir menyaksikan"
+      }
+    },
+    {
+      "id": "ja-c34-097",
+      "text": "{取|と}り{消|け}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "cancel, withdraw, take back",
+        "ja": "前に言ったことや決めたことを、なくすこと",
+        "ms": "membatalkan, menarik balik"
+      }
+    },
+    {
+      "id": "ja-c34-098",
+      "text": "{破棄|はき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "annulment, tearing up",
+        "ja": "契約などを、一方的にやめること",
+        "ms": "pembatalan, pemansuhan"
+      },
+      "note": {
+        "en": "Add します: {破棄|はき}します.",
+        "ja": "「{破棄|はき}します」と使います。",
+        "ms": "Tambah します: {破棄|はき}します."
+      }
+    },
+    {
+      "id": "ja-c34-099",
+      "text": "{見落|みお}とします",
+      "pos": "verb",
+      "meaning": {
+        "en": "overlook, miss",
+        "ja": "見たのに、気がつかないこと",
+        "ms": "terlepas pandang"
+      }
+    },
+    {
+      "id": "ja-c34-100",
+      "text": "{紛|まぎ}らわしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "confusing, easily mistaken",
+        "ja": "似ていて、まちがえやすい",
+        "ms": "mengelirukan"
+      }
+    },
+    {
+      "id": "ja-c34-101",
+      "text": "{強制的|きょうせいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "compulsory, forced",
+        "ja": "いやでも、しなければならない",
+        "ms": "secara paksa, wajib"
+      }
+    },
+    {
+      "id": "ja-c34-102",
+      "text": "{適正|てきせい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "proper, fair",
+        "ja": "ちょうどよくて、正しい",
+        "ms": "wajar"
+      }
+    },
+    {
+      "id": "ja-c34-103",
+      "text": "{法的|ほうてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "legal",
+        "ja": "法律に関係がある",
+        "ms": "dari segi undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-104",
+      "text": "{合法|ごうほう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "lawful",
+        "ja": "法律に合っている",
+        "ms": "sah di sisi undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-105",
+      "text": "{違法|いほう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "illegal",
+        "ja": "法律に反している",
+        "ms": "menyalahi undang-undang"
+      }
+    },
+    {
+      "id": "ja-c34-106",
+      "text": "{有利|ゆうり}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "advantageous",
+        "ja": "ほかより、いい結果になりやすい",
+        "ms": "menguntungkan"
+      }
+    },
+    {
+      "id": "ja-c34-107",
+      "text": "{不利|ふり}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "disadvantageous",
+        "ja": "ほかより、悪い結果になりやすい",
+        "ms": "merugikan"
+      }
+    },
+    {
+      "id": "ja-c34-108",
+      "text": "{公正|こうせい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "fair, just",
+        "ja": "一方だけの味方をしない",
+        "ms": "adil, saksama"
+      }
+    },
+    {
+      "id": "ja-c34-109",
+      "text": "{不当|ふとう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unfair, unjustified",
+        "ja": "正しい理由がなくて、よくない",
+        "ms": "tidak wajar, tidak adil"
+      }
+    },
+    {
+      "id": "ja-c34-110",
+      "text": "{正当|せいとう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "justified, legitimate",
+        "ja": "正しい理由がある",
+        "ms": "wajar, sah"
+      }
+    },
+    {
+      "id": "ja-c34-111",
+      "text": "{一定|いってい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fixed, a certain (amount)",
+        "ja": "決まっていて、変わらないこと",
+        "ms": "tetap, tertentu"
+      }
+    },
+    {
+      "id": "ja-c34-112",
+      "text": "{万一|まんいち}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in the unlikely event that",
+        "ja": "とても少ないけれど、もしあったら",
+        "ms": "sekiranya berlaku"
+      }
+    },
+    {
+      "id": "ja-c34-113",
+      "text": "{原則|げんそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "principle, general rule",
+        "ja": "ふつうは守る、いちばん大切な決まり",
+        "ms": "prinsip"
+      },
+      "note": {
+        "en": "{原則|げんそく}として: as a rule.",
+        "ja": "「原則として」と、よく使います。",
+        "ms": "{原則|げんそく}として: pada prinsipnya."
+      }
+    },
+    {
+      "id": "ja-c34-114",
+      "text": "{一切|いっさい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(not) at all; everything",
+        "ja": "全部。少しも（〜ない）",
+        "ms": "sama sekali (tidak); segala"
+      }
+    },
+    {
+      "id": "ja-c34-115",
+      "text": "いかなる",
+      "pos": "adverb",
+      "meaning": {
+        "en": "any … whatsoever (formal)",
+        "ja": "「どんな」の、とてもかたい言い方",
+        "ms": "apa jua (formal)"
+      }
+    },
+    {
+      "id": "ja-c34-116",
+      "text": "{単|たん}なる",
+      "pos": "adverb",
+      "meaning": {
+        "en": "mere, nothing but",
+        "ja": "それだけで、ほかには何もない",
+        "ms": "semata-mata, hanya"
+      }
+    },
+    {
+      "id": "ja-c34-117",
+      "text": "に {応|おう}じて",
+      "pos": "particle",
+      "meaning": {
+        "en": "according to, depending on",
+        "ja": "それが変われば、合わせて変えるとき",
+        "ms": "mengikut, bergantung pada"
+      },
+      "forms": [
+        "{応|おう}じた"
+      ]
+    },
+    {
+      "id": "ja-c34-118",
+      "text": "に {限|かぎ}り",
+      "pos": "particle",
+      "meaning": {
+        "en": "only, limited to",
+        "ja": "それだけ特別だと言うとき",
+        "ms": "hanya, terhad kepada"
+      },
+      "note": {
+        "en": "{初|はじ}めての {方|かた}に {限|かぎ}り. に {限|かぎ}って is for bad luck: {急|いそ}ぐ {日|ひ}に {限|かぎ}って, on just the day I'm in a hurry.",
+        "ja": "「に限って」は、困ったときによく使います。",
+        "ms": "に {限|かぎ}って untuk nasib malang: {急|いそ}ぐ {日|ひ}に {限|かぎ}って."
+      },
+      "forms": [
+        "{限|かぎ}って"
+      ]
+    },
+    {
+      "id": "ja-c34-119",
+      "text": "を {問|と}わず",
+      "pos": "particle",
+      "meaning": {
+        "en": "regardless of",
+        "ja": "それがどうでも、同じだと決めるとき",
+        "ms": "tanpa mengira"
+      }
+    },
+    {
+      "id": "ja-c34-120",
+      "text": "に かかわらず",
+      "pos": "particle",
+      "meaning": {
+        "en": "regardless of, whether or not",
+        "ja": "どちらでも、結果が同じとき",
+        "ms": "tidak kira, sama ada … atau tidak"
+      },
+      "note": {
+        "en": "Not にも かかわらず (despite) from chapter 31.",
+        "ja": "第31課の「にもかかわらず」とはちがいます。",
+        "ms": "Bukan にも かかわらず (walaupun) daripada bab 31."
+      }
+    },
+    {
+      "id": "ja-c34-121",
+      "text": "に {反|はん}して",
+      "pos": "particle",
+      "meaning": {
+        "en": "against, contrary to",
+        "ja": "決まりや予想と、反対のとき",
+        "ms": "bertentangan dengan"
+      },
+      "forms": [
+        "{反|はん}し",
+        "{反|はん}する",
+        "{反|はん}した"
+      ]
+    },
+    {
+      "id": "ja-c34-122",
+      "text": "{場合|ばあい}を {除|のぞ}き",
+      "pos": "particle",
+      "meaning": {
+        "en": "except when, unless",
+        "ja": "その場合だけは別だと言うとき",
+        "ms": "kecuali jika"
+      }
+    },
+    {
+      "id": "ja-c34-123",
+      "text": "た{以上|いじょう}は",
+      "pos": "particle",
+      "meaning": {
+        "en": "now that, since (it is so)",
+        "ja": "そうなのだから、当然だと言うとき",
+        "ms": "memandangkan, setelah"
+      }
+    },
+    {
+      "id": "ja-c34-124",
+      "text": "ては ならない",
+      "pos": "particle",
+      "meaning": {
+        "en": "must not",
+        "ja": "規則で、してはいけないと書くとき",
+        "ms": "tidak boleh"
+      },
+      "forms": [
+        "なりません"
+      ]
+    },
+    {
+      "id": "ja-c34-125",
+      "text": "ねば ならない",
+      "pos": "particle",
+      "meaning": {
+        "en": "must (written)",
+        "ja": "「なければならない」の書き言葉",
+        "ms": "mesti (gaya tulisan)"
+      },
+      "note": {
+        "en": "On the ない stem: {守|まも}らねば ならない; する becomes せねば.",
+        "ja": "「守らない」の「守ら」に付けます。「する」は「せねば」です。",
+        "ms": "Pada pangkal ない: {守|まも}らねば ならない; する menjadi せねば."
+      }
+    },
+    {
+      "id": "ja-c34-126",
+      "text": "た{上|うえ}で",
+      "pos": "particle",
+      "meaning": {
+        "en": "after (doing), upon",
+        "ja": "まずそれをして、それから大切なことをするとき",
+        "ms": "selepas, setelah"
+      },
+      "note": {
+        "en": "After the た form: {確認|かくにん}した {上|うえ}で.",
+        "ja": "「た」の形の後に使います。",
+        "ms": "Selepas bentuk た: {確認|かくにん}した {上|うえ}で."
+      }
+    },
+    {
+      "id": "ja-c34-127",
+      "text": "{権|けん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "right to …",
+        "ja": "権利を表すことば",
+        "ms": "hak untuk …"
+      }
+    },
+    {
+      "id": "ja-c34-128",
+      "text": "{証|しょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "card, certificate",
+        "ja": "証明する物を表すことば",
+        "ms": "kad, sijil"
+      }
+    },
+    {
+      "id": "ja-c34-129",
+      "text": "{料金|りょうきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "charge, fee",
+        "ja": "使ったり乗ったりするとき、払うお金",
+        "ms": "bayaran, caj"
+      }
+    },
+    {
+      "id": "ja-c34-130",
+      "text": "{以降|いこう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "from … on, after",
+        "ja": "その時から後ずっと",
+        "ms": "mulai …, selepas …"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c34-f01",
+      "pattern": "___に {応|おう}じて、",
+      "sentences": [
+        {
+          "text": "{給料|きゅうりょう}‿は、{経験|けいけん}‿に {応|おう}じて {決|き}まります。",
+          "meaning": {
+            "en": "Pay is decided according to experience.",
+            "ja": "仕事の面接で説明されました",
+            "ms": "Gaji ditentukan mengikut pengalaman."
+          }
+        },
+        {
+          "text": "{使|つか}った {量|りょう}‿に {応|おう}じて、{料金|りょうきん}‿が {変|か}わる。",
+          "meaning": {
+            "en": "The charge varies with the amount used.",
+            "ja": "電気やガスの契約の話です",
+            "ms": "Bayaran berubah mengikut jumlah yang digunakan."
+          }
+        },
+        {
+          "text": "{必要|ひつよう}‿に {応|おう}じて、{休憩|きゅうけい}‿を {取|と}って ください。",
+          "meaning": {
+            "en": "Please take breaks as needed.",
+            "ja": "長い作業の前に言われました",
+            "ms": "Sila berehat mengikut keperluan."
+          }
+        },
+        {
+          "text": "{年齢|ねんれい}‿に {応|おう}じた {運動|うんどう}‿を {勧|すす}めて います。",
+          "meaning": {
+            "en": "We recommend exercise suited to your age.",
+            "ja": "健康の講座の案内です",
+            "ms": "Kami menggalakkan senaman yang sesuai dengan umur."
+          }
+        },
+        {
+          "text": "{損害|そんがい}‿の {程度|ていど}‿に {応|おう}じて、{補償|ほしょう}‿の {金額|きんがく}‿を {決|き}めます。",
+          "meaning": {
+            "en": "We decide the amount of compensation according to the degree of damage.",
+            "ja": "保険会社の人の説明です",
+            "ms": "Kami menentukan jumlah pampasan mengikut tahap kerosakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f02",
+      "pattern": "___に {限|かぎ}り、",
+      "sentences": [
+        {
+          "text": "{初|はじ}めて‿の {方|かた}‿に {限|かぎ}り、{1か月|いっかげつ} {無料|むりょう}‿です。",
+          "meaning": {
+            "en": "The first month is free, for new customers only.",
+            "ja": "スポーツクラブのチラシです",
+            "ms": "Sebulan percuma, untuk pelanggan baharu sahaja."
+          }
+        },
+        {
+          "text": "{本人|ほんにん}‿に {限|かぎ}り、{書類|しょるい}‿を {受|う}け{取|と}れます。",
+          "meaning": {
+            "en": "Only the person themselves can collect the papers.",
+            "ja": "役所の窓口で言われました",
+            "ms": "Hanya tuan punya sendiri boleh mengambil dokumen."
+          }
+        },
+        {
+          "text": "{本日|ほんじつ}‿に {限|かぎ}り、すべて‿の {商品|しょうひん}‿が {二|に}{割引|わりびき}‿です。",
+          "meaning": {
+            "en": "Today only, twenty per cent off everything.",
+            "ja": "店の放送です",
+            "ms": "Hari ini sahaja, semua barang diskaun dua puluh peratus."
+          }
+        },
+        {
+          "text": "{急|いそ}いで いる {日|ひ}‿に {限|かぎ}って、{電車|でんしゃ}‿が {遅|おく}れる。",
+          "meaning": {
+            "en": "It's always on the day I'm in a hurry that the train is late.",
+            "ja": "遅刻の理由を話しています",
+            "ms": "Pada hari saya tergesa-gesalah tren selalu lewat."
+          }
+        },
+        {
+          "text": "{使用|しよう}‿は、{会員|かいいん}‿に {限|かぎ}ります。",
+          "meaning": {
+            "en": "Use is limited to members.",
+            "ja": "入り口のドアに書いてあります",
+            "ms": "Penggunaan terhad kepada ahli sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f03",
+      "pattern": "___を {問|と}わず、___に かかわらず、",
+      "sentences": [
+        {
+          "text": "{経験|けいけん}‿を {問|と}わず、だれでも {応募|おうぼ}できます。",
+          "meaning": {
+            "en": "Anyone can apply, with or without experience.",
+            "ja": "アルバイトの広告です",
+            "ms": "Sesiapa sahaja boleh memohon, tanpa mengira pengalaman."
+          }
+        },
+        {
+          "text": "{男女|だんじょ}‿を {問|と}わず、{同|おな}じ {待遇|たいぐう}‿を {受|う}けられます。",
+          "meaning": {
+            "en": "Men and women alike receive the same conditions.",
+            "ja": "会社の決まりについて話します",
+            "ms": "Lelaki dan perempuan menerima layanan yang sama."
+          }
+        },
+        {
+          "text": "{天気|てんき}‿に かかわらず、{工事|こうじ}‿は {続|つづ}けます。",
+          "meaning": {
+            "en": "The work will go on regardless of the weather.",
+            "ja": "工事の会社の説明です",
+            "ms": "Kerja akan diteruskan tidak kira cuaca."
+          }
+        },
+        {
+          "text": "{参加|さんか}する‿か しない‿かに かかわらず、{返事|へんじ}‿を ください。",
+          "meaning": {
+            "en": "Please reply, whether or not you are taking part.",
+            "ja": "会の案内のメールです",
+            "ms": "Sila balas, sama ada anda menyertai atau tidak."
+          }
+        },
+        {
+          "text": "{昼夜|ちゅうや}‿を {問|と}わず、{電話|でんわ}‿で {相談|そうだん}できます。",
+          "meaning": {
+            "en": "You can call for advice day or night.",
+            "ja": "困った人のためのサービスです",
+            "ms": "Anda boleh menelefon untuk nasihat siang atau malam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f04",
+      "pattern": "___に {反|はん}して、",
+      "sentences": [
+        {
+          "text": "{契約|けいやく}‿に {反|はん}して、{大家|おおや}さん‿は {家賃|やちん}‿を {上|あ}げた。",
+          "meaning": {
+            "en": "Contrary to the contract, the landlord raised the rent.",
+            "ja": "困って、弁護士に相談しました",
+            "ms": "Bertentangan dengan kontrak, tuan rumah menaikkan sewa."
+          }
+        },
+        {
+          "text": "{規則|きそく}‿に {反|はん}した {場合|ばあい}‿は、{罰則|ばっそく}‿が あります。",
+          "meaning": {
+            "en": "If you break the rules, there is a penalty.",
+            "ja": "会員の決まりです",
+            "ms": "Jika melanggar peraturan, ada hukuman."
+          }
+        },
+        {
+          "text": "{予想|よそう}‿に {反|はん}して、{裁判|さいばん}‿は {一日|いちにち}‿で {終|お}わった。",
+          "meaning": {
+            "en": "Contrary to expectations, the trial ended in a day.",
+            "ja": "ニュースの記者の話です",
+            "ms": "Di luar jangkaan, perbicaraan selesai dalam sehari."
+          }
+        },
+        {
+          "text": "{本人|ほんにん}‿の {希望|きぼう}‿に {反|はん}して、{転勤|てんきん}‿が {決|き}まった。",
+          "meaning": {
+            "en": "Against their wishes, the transfer was decided.",
+            "ja": "同僚に同情しています",
+            "ms": "Bertentangan dengan kehendaknya, pertukaran itu diputuskan."
+          }
+        },
+        {
+          "text": "{法律|ほうりつ}‿に {反|はん}する {命令|めいれい}‿には、{従|したが}う {必要|ひつよう}‿が ありません。",
+          "meaning": {
+            "en": "You need not follow an order that is against the law.",
+            "ja": "組合の人が教えてくれました",
+            "ms": "Anda tidak perlu mengikut arahan yang melanggar undang-undang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f05",
+      "pattern": "___ない {場合|ばあい}は、___{場合|ばあい}を {除|のぞ}き、",
+      "sentences": [
+        {
+          "text": "{期限|きげん}‿までに {連絡|れんらく}‿が ない {場合|ばあい}‿は、{同意|どうい}した ものと します。",
+          "meaning": {
+            "en": "If we do not hear from you by the deadline, you will be taken to have agreed.",
+            "ja": "書類の小さい字の部分です",
+            "ms": "Jika tiada maklum balas sebelum tarikh akhir, anda dianggap bersetuju."
+          }
+        },
+        {
+          "text": "{家賃|やちん}‿を {払|はら}えない {場合|ばあい}‿は、{早|はや}めに ご{相談|そうだん} ください。",
+          "meaning": {
+            "en": "If you cannot pay the rent, please talk to us early.",
+            "ja": "大家さんからの手紙です",
+            "ms": "Jika tidak mampu membayar sewa, sila berbincang awal."
+          }
+        },
+        {
+          "text": "{特別|とくべつ}‿な {場合|ばあい}を {除|のぞ}き、{返品|へんぴん}‿は できません。",
+          "meaning": {
+            "en": "Except in special cases, goods cannot be returned.",
+            "ja": "レシートに書いてあります",
+            "ms": "Kecuali kes khas, barang tidak boleh dipulangkan."
+          }
+        },
+        {
+          "text": "{故障|こしょう}した {場合|ばあい}を {除|のぞ}き、{修理|しゅうり}‿は {有料|ゆうりょう}‿です。",
+          "meaning": {
+            "en": "Except in the case of a breakdown, repairs are charged.",
+            "ja": "保証書を読んでいます",
+            "ms": "Kecuali jika rosak sendiri, pembaikan dikenakan bayaran."
+          }
+        },
+        {
+          "text": "{緊急|きんきゅう}‿の {場合|ばあい}を {除|のぞ}き、この ドア‿を {開|あ}けないで ください。",
+          "meaning": {
+            "en": "Do not open this door except in an emergency.",
+            "ja": "ビルの奥のドアです",
+            "ms": "Jangan buka pintu ini kecuali semasa kecemasan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f06",
+      "pattern": "___{以上|いじょう}は、",
+      "sentences": [
+        {
+          "text": "{契約|けいやく}した {以上|いじょう}‿は、{条件|じょうけん}‿を {守|まも}らなければ なりません。",
+          "meaning": {
+            "en": "Now that you have signed, you must keep to the terms.",
+            "ja": "契約をやめたいと言う人に答えます",
+            "ms": "Setelah membuat kontrak, anda mesti mematuhi syaratnya."
+          }
+        },
+        {
+          "text": "{約束|やくそく}した {以上|いじょう}、{最後|さいご}‿まで {責任|せきにん}‿を {果|は}たします。",
+          "meaning": {
+            "en": "Since I promised, I'll see my responsibility through to the end.",
+            "ja": "仕事を引き受けました",
+            "ms": "Memandangkan saya sudah berjanji, saya akan menunaikan tanggungjawab hingga akhir."
+          }
+        },
+        {
+          "text": "{働|はたら}く {以上|いじょう}‿は、{給料|きゅうりょう}‿を もらう {権利|けんり}‿が ある。",
+          "meaning": {
+            "en": "If you work, you have a right to be paid.",
+            "ja": "給料が払われなくて、怒っています",
+            "ms": "Jika anda bekerja, anda berhak mendapat gaji."
+          }
+        },
+        {
+          "text": "{証拠|しょうこ}‿が ない {以上|いじょう}、{責任|せきにん}‿は {問|と}えません。",
+          "meaning": {
+            "en": "As there is no proof, no one can be held responsible.",
+            "ja": "弁護士の説明です",
+            "ms": "Oleh sebab tiada bukti, tiada siapa boleh dipertanggungjawabkan."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿で {決|き}めた {以上|いじょう}‿は、{人|ひと}‿の せい‿に しないで ください。",
+          "meaning": {
+            "en": "Since you decided it yourself, don't blame others.",
+            "ja": "文句を言う友だちに言います",
+            "ms": "Memandangkan awak sendiri yang memutuskan, jangan salahkan orang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f07",
+      "pattern": "___ては ならない。___ねば ならない。",
+      "sentences": [
+        {
+          "text": "お{客様|きゃくさま}‿の {情報|じょうほう}‿を {外|そと}‿に {出|だ}して‿は ならない。",
+          "meaning": {
+            "en": "Customers' information must not be let out.",
+            "ja": "会社の規則の文です",
+            "ms": "Maklumat pelanggan tidak boleh didedahkan."
+          }
+        },
+        {
+          "text": "{医者|いしゃ}‿は、{患者|かんじゃ}‿の {秘密|ひみつ}‿を {守|まも}らねば ならない。",
+          "meaning": {
+            "en": "A doctor must keep patients' secrets.",
+            "ja": "法律についての本の一文です",
+            "ms": "Doktor mesti menjaga rahsia pesakit."
+          }
+        },
+        {
+          "text": "だれ‿も {不当|ふとう}‿に {差別|さべつ}されて‿は ならない。",
+          "meaning": {
+            "en": "No one must be unfairly discriminated against.",
+            "ja": "人の権利についての文です",
+            "ms": "Tiada siapa boleh didiskriminasi secara tidak adil."
+          }
+        },
+        {
+          "text": "{企業|きぎょう}‿は、{働|はたら}く {人|ひと}‿の {安全|あんぜん}‿に {注意|ちゅうい}せねば ならない。",
+          "meaning": {
+            "en": "Companies must take care of their workers' safety.",
+            "ja": "新聞の社会のページです",
+            "ms": "Syarikat mesti menjaga keselamatan pekerja."
+          }
+        },
+        {
+          "text": "この {失敗|しっぱい}‿を {忘|わす}れて‿は なりません。",
+          "meaning": {
+            "en": "We must not forget this mistake.",
+            "ja": "事故の後の、社長のことばです",
+            "ms": "Kita tidak boleh melupakan kesilapan ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c34-f08",
+      "pattern": "___た {上|うえ}で、",
+      "sentences": [
+        {
+          "text": "{内容|ないよう}‿を {確認|かくにん}した {上|うえ}‿で、{署名|しょめい}して ください。",
+          "meaning": {
+            "en": "Please sign after checking the contents.",
+            "ja": "契約書を渡されました",
+            "ms": "Sila tandatangan setelah menyemak kandungannya."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿と {相談|そうだん}した {上|うえ}‿で、お{返事|へんじ}します。",
+          "meaning": {
+            "en": "I'll give you my answer after talking it over with my family.",
+            "ja": "その場で決めたくないときです",
+            "ms": "Saya akan memberi jawapan setelah berbincang dengan keluarga."
+          }
+        },
+        {
+          "text": "{両方|りょうほう}‿の {話|はなし}‿を {聞|き}いた {上|うえ}‿で、{判断|はんだん}します。",
+          "meaning": {
+            "en": "I'll judge after hearing both sides.",
+            "ja": "けんかの間に入りました",
+            "ms": "Saya akan membuat keputusan setelah mendengar kedua-dua pihak."
+          }
+        },
+        {
+          "text": "{見積|みつ}もり‿を {取|と}った {上|うえ}‿で、{修繕|しゅうぜん}‿を {頼|たの}みましょう。",
+          "meaning": {
+            "en": "Let's ask for the repairs after getting an estimate.",
+            "ja": "屋根が壊れました",
+            "ms": "Mari dapatkan sebut harga dahulu, kemudian minta dibaiki."
+          }
+        },
+        {
+          "text": "よく {考|かんが}えた {上|うえ}‿での {決定|けってい}‿です。",
+          "meaning": {
+            "en": "It is a decision made after careful thought.",
+            "ja": "会社をやめる理由を聞かれました",
+            "ms": "Ini keputusan setelah berfikir masak-masak."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Getting the deposit back",
+      "ja": "敷金を返してもらう",
+      "ms": "Mendapatkan semula wang cagaran"
+    },
+    "lines": [
+      {
+        "id": "ja-c34-s01",
+        "speaker": "タン",
+        "text": "{先月|せんげつ} {退去|たいきょ}した タン‿です。{敷金|しききん}‿の こと‿で、お{電話|でんわ}しました。",
+        "meaning": {
+          "en": "This is Tan. I moved out last month. I'm calling about the deposit.",
+          "ms": "Saya Tan. Saya berpindah keluar bulan lepas. Saya menelefon tentang wang cagaran."
+        }
+      },
+      {
+        "id": "ja-c34-s02",
+        "speaker": "{大家|おおや}さん",
+        "text": "ああ、{壁|かべ}‿の {傷|きず}‿が ひどい‿ので、{敷金|しききん}‿は {一切|いっさい} {返|かえ}せません‿よ。",
+        "meaning": {
+          "en": "Ah, the walls are badly scratched, so I can't return any of the deposit.",
+          "ms": "Oh, dindingnya calar teruk, jadi wang cagaran langsung tidak dapat dipulangkan."
+        },
+        "wrong": [
+          {
+            "text": "ああ、{壁|かべ}‿の {傷|きず}‿が ひどい‿ので、{敷金|しききん}‿は {全部|ぜんぶ} {返|かえ}します。",
+            "why": {
+              "en": "If the walls are bad, a landlord keeps money back.",
+              "ja": "傷がひどいのに全部返すのは、合いません。",
+              "ms": "Jika dinding teruk, tuan rumah tidak memulangkan semuanya."
+            }
+          },
+          {
+            "text": "ああ、お{部屋|へや}‿を お{探|さが}し‿ですか。",
+            "why": {
+              "en": "He has moved out; he isn't looking.",
+              "ja": "タンさんは、もう出た人です。",
+              "ms": "Dia sudah berpindah keluar, bukan mencari rumah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s03",
+        "speaker": "タン",
+        "text": "でも、{契約|けいやく}{書|しょ}‿には「{住|す}む {人|ひと}‿の {過失|かしつ}‿による {場合|ばあい}を {除|のぞ}き、{敷金|しききん}‿を {返|かえ}す」と {書|か}いて あります。",
+        "meaning": {
+          "en": "But the contract says, “The deposit shall be returned except where the tenant is at fault.”",
+          "ms": "Tetapi kontrak menyatakan, “Wang cagaran akan dipulangkan kecuali atas kecuaian penyewa.”"
+        },
+        "wrong": [
+          {
+            "text": "でも、{契約|けいやく}{書|しょ}‿には「{住|す}む {人|ひと}‿の {過失|かしつ}‿による {場合|ばあい}‿に {限|かぎ}り、{敷金|しききん}‿を {返|かえ}す」と {書|か}いて あります。",
+            "why": {
+              "en": "That would pay only the careless ones.",
+              "ja": "失敗した人だけに返す、という意味になります。",
+              "ms": "Itu bermaksud hanya penyewa cuai dibayar."
+            }
+          },
+          {
+            "text": "でも、{契約|けいやく}{書|しょ}‿は {読|よ}みませんでした。",
+            "why": {
+              "en": "That does not help his case.",
+              "ja": "それでは、話が弱くなります。",
+              "ms": "Itu melemahkan hujahnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s04",
+        "speaker": "{大家|おおや}さん",
+        "text": "しかし、{契約|けいやく}した {以上|いじょう}‿は、{部屋|へや}‿を きれい‿に {使|つか}う {義務|ぎむ}‿が ある‿でしょう。",
+        "meaning": {
+          "en": "But having signed, you have a duty to keep the place clean, don't you?",
+          "ms": "Tetapi setelah membuat kontrak, awak wajib menjaga rumah itu, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "しかし、{契約|けいやく}した {上|うえ}‿で、{昨日|きのう} {雨|あめ}‿が {降|ふ}りました。",
+            "why": {
+              "en": "た {上|うえ}で links a step to the next decision.",
+              "ja": "「た上で」は、次の大切なことにつなぎます。",
+              "ms": "た {上|うえ}で mengaitkan satu langkah dengan keputusan berikutnya."
+            }
+          },
+          {
+            "text": "しかし、{契約|けいやく}‿に {応|おう}じて、だれ‿も {義務|ぎむ}‿が ありません。",
+            "why": {
+              "en": "A contract does bring duties.",
+              "ja": "契約をしたら、義務があります。",
+              "ms": "Kontrak memang membawa kewajipan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s05",
+        "speaker": "タン",
+        "text": "{確|たし}かに そうです。しかし、あ‿の {傷|きず}‿は {引|ひ}っ{越|こ}して {来|き}た とき‿から ありました。{写真|しゃしん}‿も あります。",
+        "meaning": {
+          "en": "That's true. But those scratches were there when I moved in. I have photographs too.",
+          "ms": "Memang betul. Tetapi calar itu sudah ada semasa saya masuk. Saya ada gambar juga."
+        },
+        "wrong": [
+          {
+            "text": "{確|たし}かに そうです。{私|わたし}‿が {故意|こい}に {傷|きず}‿を {付|つ}けました。",
+            "why": {
+              "en": "That says he did it on purpose.",
+              "ja": "わざとしたという意味になります。",
+              "ms": "Itu mengaku dia sengaja melakukannya."
+            }
+          },
+          {
+            "text": "{確|たし}かに そうです。では、{敷金|しききん}‿を {二|に}{倍|ばい} {払|はら}います。",
+            "why": {
+              "en": "He is asking for money back.",
+              "ja": "お金を返してもらう話です。",
+              "ms": "Dia mahu wangnya dipulangkan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s06",
+        "speaker": "{大家|おおや}さん",
+        "text": "{写真|しゃしん}？ それなら、{見|み}せて もらった {上|うえ}‿で、もう {一度|いちど} {考|かんが}えます。",
+        "meaning": {
+          "en": "Photographs? In that case, let me see them, and then I'll think again.",
+          "ms": "Gambar? Kalau begitu, tunjukkan dahulu, kemudian saya akan fikir semula."
+        },
+        "wrong": [
+          {
+            "text": "{写真|しゃしん}？ それなら、{見|み}せて もらう {上|うえ}‿で、もう {考|かんが}えました。",
+            "why": {
+              "en": "た {上|うえ}で: first see, then decide.",
+              "ja": "「見せてもらった上で、考えます」です。",
+              "ms": "た {上|うえ}で: lihat dahulu, kemudian putuskan."
+            }
+          },
+          {
+            "text": "{写真|しゃしん}？ {私|わたし}‿は、{写真|しゃしん}‿が {趣味|しゅみ}‿です。",
+            "why": {
+              "en": "That runs away from the subject.",
+              "ja": "話がちがいます。",
+              "ms": "Itu lari daripada topik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s07",
+        "speaker": "タン",
+        "text": "お{願|ねが}いします。{話|はな}し{合|あ}い‿で {解決|かいけつ}できない {場合|ばあい}‿は、{専門|せんもん}‿の {窓口|まどぐち}‿に {相談|そうだん}する つもり‿です。",
+        "meaning": {
+          "en": "Please do. If we can't settle this by talking, I intend to go to an advice centre.",
+          "ms": "Tolonglah. Jika tidak dapat diselesaikan melalui perbincangan, saya akan merujuk kepada pusat nasihat."
+        },
+        "wrong": [
+          {
+            "text": "お{願|ねが}いします。{返|かえ}さなければ、{家|いえ}‿を {燃|も}やします。",
+            "why": {
+              "en": "A threat is a crime.",
+              "ja": "人を怖がらせるのは、罪になります。",
+              "ms": "Ugutan ialah jenayah."
+            }
+          },
+          {
+            "text": "お{願|ねが}いします。{話|はな}し{合|あ}い‿で {解決|かいけつ}した {場合|ばあい}‿は、{裁判|さいばん}‿に します。",
+            "why": {
+              "en": "If it's settled, no court is needed.",
+              "ja": "解決したら、裁判はいりません。",
+              "ms": "Jika selesai, tidak perlu ke mahkamah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c34-s08",
+        "speaker": "{大家|おおや}さん",
+        "text": "わかりました。{修繕|しゅうぜん}‿の {費|ひ}{用|よう}‿に {応|おう}じて、{残|のこ}り‿を お{返|かえ}しします。{来週|らいしゅう}‿までに {計算|けいさん}して おきます。",
+        "meaning": {
+          "en": "All right. I'll return what's left, depending on the repair costs. I'll have it worked out by next week.",
+          "ms": "Baiklah. Saya akan pulangkan bakinya mengikut kos pembaikan. Saya akan kira sebelum minggu depan."
+        },
+        "wrong": [
+          {
+            "text": "わかりました。{修繕|しゅうぜん}‿の {費|ひ}{用|よう}‿を {問|と}わず、お{金|かね}‿を ください。",
+            "why": {
+              "en": "That demands money from him.",
+              "ja": "お金を求めています。",
+              "ms": "Itu meminta wang daripadanya."
+            }
+          },
+          {
+            "text": "わかりました。では、この {話|はなし}‿は {取|と}り{消|け}して、{傷|きず}‿を {増|ふ}やします。",
+            "why": {
+              "en": "More scratches help nobody.",
+              "ja": "傷を増やすのは、おかしいです。",
+              "ms": "Menambah calar tidak membantu sesiapa."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c34-001",
+      "ja-c34-003",
+      "ja-c34-006",
+      "ja-c34-008",
+      "ja-c34-011",
+      "ja-c34-013",
+      "ja-c34-015",
+      "ja-c34-016",
+      "ja-c34-017",
+      "ja-c34-018",
+      "ja-c34-019",
+      "ja-c34-021",
+      "ja-c34-022",
+      "ja-c34-028",
+      "ja-c34-029",
+      "ja-c34-031",
+      "ja-c34-032",
+      "ja-c34-034",
+      "ja-c34-035",
+      "ja-c34-039",
+      "ja-c34-041",
+      "ja-c34-044",
+      "ja-c34-047",
+      "ja-c34-049",
+      "ja-c34-053",
+      "ja-c34-056",
+      "ja-c34-059",
+      "ja-c34-063",
+      "ja-c34-066",
+      "ja-c34-071",
+      "ja-c34-072",
+      "ja-c34-075",
+      "ja-c34-076",
+      "ja-c34-079",
+      "ja-c34-081",
+      "ja-c34-082",
+      "ja-c34-088",
+      "ja-c34-089",
+      "ja-c34-092",
+      "ja-c34-093",
+      "ja-c34-094",
+      "ja-c34-097",
+      "ja-c34-101",
+      "ja-c34-103",
+      "ja-c34-105",
+      "ja-c34-106",
+      "ja-c34-107",
+      "ja-c34-109",
+      "ja-c34-111",
+      "ja-c34-112",
+      "ja-c34-113",
+      "ja-c34-114",
+      "ja-c34-117",
+      "ja-c34-118",
+      "ja-c34-119",
+      "ja-c34-121",
+      "ja-c34-122",
+      "ja-c34-123",
+      "ja-c34-124",
+      "ja-c34-126",
+      "ja-c34-129"
+    ],
+    "patterns": [
+      "ja-c34-f01",
+      "ja-c34-f02",
+      "ja-c34-f03",
+      "ja-c34-f05",
+      "ja-c34-f06",
+      "ja-c34-f08"
+    ]
+  }
+}

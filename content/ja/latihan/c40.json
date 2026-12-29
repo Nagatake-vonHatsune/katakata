@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{受|う}ける",
+  "{受|う}けた",
+  "{引|ひ}き{受|う}ける",
+  "{引|ひ}き{受|う}けた",
+  "{約束|やくそく}する",
+  "{約束|やくそく}した",
+  "{起|お}こる",
+  "{起|お}こり",
+  "{変|か}わる",
+  "{変|か}わり"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c40",
+ "chapter": 40,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "💼",
+ "title": {
+  "text": "{面接|めんせつ}と {仕事|しごと}の {言葉|ことば}",
+  "meaning": {
+   "en": "Can happen, not only, on the occasion of, now that, as of, when it comes to, precisely because",
+   "ja": "「得る」「に限らず」「に際して」「からには」「をもって」「にかけては」「だけに」",
+   "ms": "Boleh berlaku, bukan sahaja, semasa, memandangkan, setakat, dalam hal, justeru kerana"
+  }
+ },
+ "slips": {
+  "possible": {
+   "en": "It can happen: {得|う}る. It can't: {得|え}ない.",
+   "ja": "可能性があるなら「得る」、ないなら「得ない」です。",
+   "ms": "Boleh berlaku: {得|う}る. Mustahil: {得|え}ない."
+  },
+  "notonly": {
+   "en": "Not just that: に {限|かぎ}らず.",
+   "ja": "それだけではないときは「に限らず」です。",
+   "ms": "Bukan itu sahaja: に {限|かぎ}らず."
+  },
+  "occasion": {
+   "en": "At a special moment: に {際|さい}して.",
+   "ja": "特別なことをする時は「に際して」です。",
+   "ms": "Pada saat istimewa: に {際|さい}して."
+  },
+  "since": {
+   "en": "Now that it is decided, of course: からには.",
+   "ja": "決めたのだから当然、というときは「からには」です。",
+   "ms": "Memandangkan sudah diputuskan: からには."
+  },
+  "by": {
+   "en": "In this way, or as of this day: を もって.",
+   "ja": "方法や終わりの日をかたく言うときは「をもって」です。",
+   "ms": "Dengan cara ini, atau setakat hari ini: を もって."
+  },
+  "best": {
+   "en": "Nobody is better at it: に かけては.",
+   "ja": "だれにも負けないことは「にかけては」です。",
+   "ms": "Tiada yang lebih hebat: に かけては."
+  },
+  "because": {
+   "en": "For that very reason, all the more: だけに.",
+   "ja": "「だから、もっと」というときは「だけに」です。",
+   "ms": "Justeru kerana itu: だけに."
+  },
+  "sorry": {
+   "en": "Thanking someone for their trouble: ところを.",
+   "ja": "相手が忙しい時にお礼を言うなら「ところを」です。",
+   "ms": "Berterima kasih atas kesusahan orang: ところを."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{新卒|しんそつ}に {限|かぎ}らず、{面接|めんせつ}に {際|さい}して",
+   "about": {
+    "en": "Not only, on the occasion of, as of",
+    "ja": "「に限らず」「に際して」「をもって」",
+    "ms": "Bukan sahaja, semasa, setakat"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{新卒|しんそつ} → {新卒|しんそつ}に {限|かぎ}らず ・ {入社|にゅうしゃ} → {入社|にゅうしゃ}に {際|さい}して ・ {三|さん}{月|がつ} → {三|さん}{月|がつ}を もって",
+   "example": 0,
+   "notes": [
+    {
+     "en": "を もって has two uses: a means ({書|しょ}{面|めん}を もって) and a last day ({本日|ほんじつ}を もって). Both are formal.",
+     "ja": "「をもって」は、方法と、終わりの日に使います。どちらもかたいことばです。",
+     "ms": "を もって ada dua guna: cara ({書|しょ}{面|めん}を もって) dan hari terakhir ({本日|ほんじつ}を もって)."
+    },
+    {
+     "en": "に {際|さい}して is for a step in life or a formal act: joining, signing, leaving.",
+     "ja": "「に際して」は、入社や契約など、大切なことに使います。",
+     "ms": "に {際|さい}して untuk peristiwa penting: menyertai, menandatangani, berhenti."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{新卒|しんそつ}‿に ",
+      "{限|かぎ}らず",
+      "、だれでも {応募|おうぼ}できます。"
+     ],
+     "meaning": {
+      "en": "Anyone can apply, not only new graduates.",
+      "ja": "求人の広告です",
+      "ms": "Sesiapa sahaja boleh memohon, bukan graduan baharu sahaja."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "notonly"
+      ],
+      [
+       "{先立|さきだ}って",
+       "notonly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{入社|にゅうしゃ}‿に ",
+      "{際|さい}して",
+      "、{書類|しょるい}‿を {出|だ}します。"
+     ],
+     "meaning": {
+      "en": "You hand in papers when you join.",
+      "ja": "会社に入る時のことです",
+      "ms": "Anda menyerahkan dokumen semasa menyertai syarikat."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "occasion"
+      ],
+      [
+       "{加|くわ}えて",
+       "occasion"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{三|さん}{月|がつ} {三|さん}{十|じゅう}{一日|いちにち}‿を ",
+      "もって",
+      "、{退職|たいしょく}します。"
+     ],
+     "meaning": {
+      "en": "I'm leaving as of 31 March.",
+      "ja": "最後の日を伝えます",
+      "ms": "Saya berhenti kerja mulai 31 Mac."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "by"
+      ],
+      [
+       "{除|のぞ}いて",
+       "by"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大手|おおて}‿に ",
+      "{限|かぎ}らず",
+      "、{小|ちい}さい {会社|かいしゃ}‿も いい‿です。"
+     ],
+     "meaning": {
+      "en": "Small companies are good too, not only the big ones.",
+      "ja": "会社の選び方です",
+      "ms": "Syarikat kecil juga bagus, bukan yang besar sahaja."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "notonly"
+      ],
+      [
+       "{先立|さきだ}って",
+       "notonly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{結果|けっか}‿は、{書|しょ}{面|めん}‿を ",
+      "もって",
+      " お{知|し}らせします。"
+     ],
+     "meaning": {
+      "en": "We'll tell you the result in writing.",
+      "ja": "電話では伝えません",
+      "ms": "Keputusan dimaklumkan secara bertulis."
+     },
+     "wrong": [
+      [
+       "{通|とお}って",
+       "by"
+      ],
+      [
+       "{除|のぞ}いて",
+       "by"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{契約|けいやく}‿に ",
+      "{際|さい}して",
+      "、{質問|しつもん}‿は あります‿か。"
+     ],
+     "meaning": {
+      "en": "Do you have any questions as you sign?",
+      "ja": "サインの前です",
+      "ms": "Ada soalan semasa menandatangani kontrak?"
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "occasion"
+      ],
+      [
+       "{加|くわ}えて",
+       "occasion"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{平日|へいじつ}‿に ",
+      "{限|かぎ}らず",
+      "、{土曜日|どようび}‿も {働|はたら}きます。"
+     ],
+     "meaning": {
+      "en": "I work Saturdays too, not only weekdays.",
+      "ja": "店の仕事です",
+      "ms": "Saya bekerja hari Sabtu juga, bukan hari biasa sahaja."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "notonly"
+      ],
+      [
+       "{先立|さきだ}って",
+       "notonly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本日|ほんじつ}‿を ",
+      "もって",
+      "、{店|みせ}‿を {閉|し}めます。"
+     ],
+     "meaning": {
+      "en": "We are closing the shop as of today.",
+      "ja": "店の入口に書いてあります",
+      "ms": "Kedai ditutup setakat hari ini."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "by"
+      ],
+      [
+       "{除|のぞ}いて",
+       "by"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{応募|おうぼ}‿に ",
+      "{際|さい}して",
+      "、{写真|しゃしん}‿が {必要|ひつよう}‿です。"
+     ],
+     "meaning": {
+      "en": "You need a photograph to apply.",
+      "ja": "募集の案内です",
+      "ms": "Gambar diperlukan semasa memohon."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "occasion"
+      ],
+      [
+       "{加|くわ}えて",
+       "occasion"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{人|じん}‿に ",
+      "{限|かぎ}らず",
+      "、{外国人|がいこくじん}‿の {社員|しゃいん}‿も {多|おお}い。"
+     ],
+     "meaning": {
+      "en": "There are many foreign employees too, not only Japanese.",
+      "ja": "会社の説明です",
+      "ms": "Ramai pekerja asing juga, bukan orang Jepun sahaja."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "notonly"
+      ],
+      [
+       "{先立|さきだ}って",
+       "notonly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{退職|たいしょく}‿に ",
+      "{際|さい}して",
+      "、{挨拶|あいさつ}‿を しました。"
+     ],
+     "meaning": {
+      "en": "I said a few words on leaving.",
+      "ja": "最後の日のことです",
+      "ms": "Saya memberi ucapan semasa berhenti kerja."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "occasion"
+      ],
+      [
+       "{加|くわ}えて",
+       "occasion"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自信|じしん}‿を ",
+      "もって",
+      " {話|はな}して ください。"
+     ],
+     "meaning": {
+      "en": "Speak with confidence.",
+      "ja": "面接の前に、先生が言います",
+      "ms": "Bercakaplah dengan yakin."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "by"
+      ],
+      [
+       "{除|のぞ}いて",
+       "by"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{引|ひ}き{受|う}けたからには。{初|はじ}めてだけに。",
+   "about": {
+    "en": "Now that, and precisely because",
+    "ja": "「からには」「だけに」",
+    "ms": "Memandangkan, dan justeru kerana"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{受|う}ける → {受|う}けるからには ・ {約束|やくそく}した → {約束|やくそく}したからには ・ {初|はじ}めて → {初|はじ}めてだけに",
+   "example": 0,
+   "notes": [
+    {
+     "en": "After からには comes what you must do or want to do.",
+     "ja": "「からには」の後ろは、「〜したい」「〜べきだ」などです。",
+     "ms": "Selepas からには datang tekad atau kewajipan."
+    },
+    {
+     "en": "だけに says the reason makes the feeling stronger. だけあって (chapter 37) only praises.",
+     "ja": "「だけに」は、理由で気持ちがもっと強くなる時です。「だけあって」はほめる時です。",
+     "ms": "だけに: sebab itu menguatkan perasaan. だけあって (bab 37) hanya untuk memuji."
+    }
+   ],
+   "decoys": [
+    "に",
+    "を"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{受|う}ける‿",
+      "からには",
+      "、{合格|ごうかく}したい‿です。"
+     ],
+     "meaning": {
+      "en": "Now that I'm taking it, I want to pass.",
+      "ja": "試験の前です",
+      "ms": "Memandangkan saya mengambilnya, saya mahu lulus."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{初|はじ}めて‿",
+      "だけに",
+      "、{緊張|きんちょう}しました。"
+     ],
+     "meaning": {
+      "en": "It was my first time, so I was all the more nervous.",
+      "ja": "面接の話です",
+      "ms": "Justeru kerana kali pertama, saya gementar."
+     },
+     "wrong": [
+      [
+       "からには",
+       "because"
+      ],
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{約束|やくそく}した‿",
+      "からには",
+      "、{守|まも}ります。"
+     ],
+     "meaning": {
+      "en": "I promised, so I'll keep it.",
+      "ja": "友だちに言います",
+      "ms": "Saya sudah berjanji, jadi saya tepati."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{期待|きたい}して いた",
+      "だけ‿に",
+      "、{残念|ざんねん}‿です。"
+     ],
+     "meaning": {
+      "en": "I'd so looked forward to it that it's a real disappointment.",
+      "ja": "旅行が中止になりました",
+      "ms": "Justeru kerana berharap, saya kecewa."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ],
+      [
+       "あげく",
+       "because"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{働|はたら}く‿",
+      "からには",
+      "、{楽|たの}しく {働|はたら}きたい。"
+     ],
+     "meaning": {
+      "en": "If I'm going to work, I want to enjoy it.",
+      "ja": "会社を選んでいます",
+      "ms": "Memandangkan perlu bekerja, saya mahu bekerja dengan gembira."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人気|にんき}‿の {会社|かいしゃ}‿",
+      "だけに",
+      "、{倍率|ばいりつ}‿が {高|たか}い。"
+     ],
+     "meaning": {
+      "en": "It's a popular company, so the competition is high.",
+      "ja": "応募の話です",
+      "ms": "Syarikat popular, tentulah persaingannya sengit."
+     },
+     "wrong": [
+      [
+       "からには",
+       "because"
+      ],
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{始|はじ}めた‿",
+      "からには",
+      "、{最後|さいご}‿まで やろう。"
+     ],
+     "meaning": {
+      "en": "We've started, so let's finish.",
+      "ja": "難しい仕事です",
+      "ms": "Kita sudah mula, jadi mari habiskan."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{長|なが}く {勤|つと}めた‿",
+      "だけに",
+      "、{寂|さび}しい‿です。"
+     ],
+     "meaning": {
+      "en": "I worked here so long that I'm sad to go.",
+      "ja": "退職の日です",
+      "ms": "Justeru kerana lama bekerja, saya berasa sedih."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ],
+      [
+       "あげく",
+       "because"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{社員|しゃいん}‿に なった‿",
+      "からには",
+      "、{規則|きそく}‿を {守|まも}って ください。"
+     ],
+     "meaning": {
+      "en": "Now that you're an employee, please keep the rules.",
+      "ja": "入社した日です",
+      "ms": "Memandangkan sudah menjadi pekerja, patuhi peraturan."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大切|たいせつ}‿な {会議|かいぎ}‿",
+      "だけに",
+      "、{遅刻|ちこく}‿は できません。"
+     ],
+     "meaning": {
+      "en": "It's an important meeting, so I can't be late.",
+      "ja": "早く家を出ます",
+      "ms": "Mesyuarat penting, jadi saya tidak boleh lewat."
+     },
+     "wrong": [
+      [
+       "からには",
+       "because"
+      ],
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿に {来|き}た‿",
+      "からには",
+      "、{富士山|ふじさん}‿に {登|のぼ}りたい。"
+     ],
+     "meaning": {
+      "en": "Now that I'm in Japan, I want to climb Mount Fuji.",
+      "ja": "旅行の話です",
+      "ms": "Memandangkan sudah di Jepun, saya mahu mendaki Gunung Fuji."
+     },
+     "wrong": [
+      [
+       "ものの",
+       "since"
+      ],
+      [
+       "あげく",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{若|わか}い‿",
+      "だけに",
+      "、{覚|おぼ}える‿のが {早|はや}い。"
+     ],
+     "meaning": {
+      "en": "Being young, they learn fast.",
+      "ja": "新入社員の話です",
+      "ms": "Kerana masih muda, mereka cepat belajar."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "because"
+      ],
+      [
+       "あげく",
+       "because"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{計算|けいさん}に かけては、だれにも {負|ま}けません。",
+   "about": {
+    "en": "When it comes to, can happen, and thanks for your time",
+    "ja": "「にかけては」「得る」「ところを」",
+    "ms": "Dalam hal, boleh berlaku, dan terima kasih meluangkan masa"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{計算|けいさん} → {計算|けいさん}に かけては ・ {起|お}こります → {起|お}こり{得|う}る ・ お{忙|いそが}しい → お{忙|いそが}しい ところを",
+   "example": 0,
+   "notes": [
+    {
+     "en": "に かけては praises: use it for yourself only when you have an example ready.",
+     "ja": "「にかけては」は、強みを言うことばです。例を用意して使います。",
+     "ms": "に かけては untuk memuji: guna untuk diri sendiri hanya dengan contoh."
+    },
+    {
+     "en": "{起|お}こり{得|う}る is read うる or える; the negative is only えない.",
+     "ja": "「起こり得る」は「うる」とも「える」とも読みます。「得ない」は「えない」だけです。",
+     "ms": "{起|お}こり{得|う}る dibaca うる atau える; bentuk negatif hanya えない."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{計算|けいさん}‿に ",
+      "かけては",
+      "、{自信|じしん}‿が あります。"
+     ],
+     "meaning": {
+      "en": "When it comes to figures, I'm confident.",
+      "ja": "面接で、強みを言います",
+      "ms": "Dalam hal mengira, saya yakin."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "best"
+      ],
+      [
+       "{際|さい}して",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "だれ‿にでも {起|お}こり",
+      "{得|う}る",
+      " {失敗|しっぱい}‿です。"
+     ],
+     "meaning": {
+      "en": "It's a mistake anyone could make.",
+      "ja": "後輩を励まします",
+      "ms": "Kesilapan ini boleh berlaku kepada sesiapa."
+     },
+     "wrong": [
+      [
+       "{続|つづ}ける",
+       "possible"
+      ],
+      [
+       "{始|はじ}める",
+       "possible"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{忙|いそが}しい ",
+      "ところを",
+      "、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you for your time when you're busy.",
+      "ja": "会ってくれた人に言います",
+      "ms": "Terima kasih meluangkan masa walaupun sibuk."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "sorry"
+      ],
+      [
+       "ついでに",
+       "sorry"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{料理|りょうり}‿に ",
+      "かけては",
+      "、{父|ちち}‿が {一|いち}{番|ばん}‿です。"
+     ],
+     "meaning": {
+      "en": "When it comes to cooking, Dad's the best.",
+      "ja": "家族を紹介します",
+      "ms": "Dalam hal memasak, ayah yang terbaik."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "best"
+      ],
+      [
+       "{際|さい}して",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "そんな こと‿は、",
+      "あり{得|え}ない",
+      "。"
+     ],
+     "meaning": {
+      "en": "That's impossible.",
+      "ja": "信じられない話です",
+      "ms": "Itu mustahil."
+     },
+     "wrong": [
+      [
+       "あり{続|つづ}ける",
+       "possible"
+      ],
+      [
+       "あり{得|う}る",
+       "possible"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{休|やす}み‿の ",
+      "ところを",
+      "、すみません。"
+     ],
+     "meaning": {
+      "en": "I'm sorry to bother you on your day off.",
+      "ja": "日曜日の電話です",
+      "ms": "Maaf mengganggu pada hari cuti."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "sorry"
+      ],
+      [
+       "ついでに",
+       "sorry"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{説明|せつめい}‿に ",
+      "かけては",
+      "、{彼女|かのじょ}‿が {一|いち}{番|ばん}‿です。"
+     ],
+     "meaning": {
+      "en": "When it comes to explaining, she's the best.",
+      "ja": "同僚をほめます",
+      "ms": "Dalam hal menerangkan, dialah yang terbaik."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "best"
+      ],
+      [
+       "{際|さい}して",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{計画|けいかく}‿は、{変|か}わり",
+      "{得|う}る",
+      "。"
+     ],
+     "meaning": {
+      "en": "Plans can change.",
+      "ja": "決まったことではありません",
+      "ms": "Rancangan boleh berubah."
+     },
+     "wrong": [
+      [
+       "{始|はじ}める",
+       "possible"
+      ],
+      [
+       "{続|つづ}ける",
+       "possible"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{疲|つか}れ‿の ",
+      "ところを",
+      "、ありがとう。"
+     ],
+     "meaning": {
+      "en": "Thank you, tired as you must be.",
+      "ja": "仕事の後で、手伝ってもらいました",
+      "ms": "Terima kasih, walaupun anda letih."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "sorry"
+      ],
+      [
+       "ついでに",
+       "sorry"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{走|はし}る こと‿に ",
+      "かけては",
+      "、{負|ま}けません。"
+     ],
+     "meaning": {
+      "en": "When it comes to running, I'm second to none.",
+      "ja": "得意なことを話します",
+      "ms": "Dalam hal berlari, saya tidak kalah."
+     },
+     "wrong": [
+      [
+       "{限|かぎ}らず",
+       "best"
+      ],
+      [
+       "{際|さい}して",
+       "best"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{地震|じしん}‿は、いつでも {起|お}こり",
+      "{得|う}る",
+      "。"
+     ],
+     "meaning": {
+      "en": "An earthquake can happen at any time.",
+      "ja": "防災の本の文です",
+      "ms": "Gempa bumi boleh berlaku bila-bila masa."
+     },
+     "wrong": [
+      [
+       "{続|つづ}ける",
+       "possible"
+      ],
+      [
+       "{始|はじ}める",
+       "possible"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{急|いそ}ぎ‿の ",
+      "ところを",
+      "、すみません。"
+     ],
+     "meaning": {
+      "en": "I'm sorry when you're in a hurry.",
+      "ja": "駅で、人に道を聞きます",
+      "ms": "Maaf, saya tahu anda tergesa-gesa."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "sorry"
+      ],
+      [
+       "ついでに",
+       "sorry"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{仕事|しごと}を {探|さが}す {言葉|ことば}",
+   "about": {
+    "en": "The words of job hunting",
+    "ja": "仕事を探すことば",
+    "ms": "Kata-kata mencari kerja"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{求人|きゅうじん} → {応募|おうぼ} → {選考|せんこう} → {面接|めんせつ} → {内定|ないてい} → {入社|にゅうしゃ} ・ {強|つよ}み ⇔ {弱|よわ}み ・ {採用|さいよう} ・ {辞退|じたい} ・ {緊張|きんちょう} ・ {挑戦|ちょうせん}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{勤|つと}めます takes に ({銀行|ぎんこう}に {勤|つと}めます); {働|はたら}きます takes で ({銀行|ぎんこう}で {働|はたら}きます).",
+     "ja": "「銀行に勤めます」「銀行で働きます」です。",
+     "ms": "{勤|つと}めます dengan に; {働|はたら}きます dengan で."
+    },
+    {
+     "en": "{謙虚|けんきょ} is praised in Japan, but in an interview say your {強|つよ}み clearly too.",
+     "ja": "「謙虚」はよいことですが、面接では強みもはっきり言います。",
+     "ms": "{謙虚|けんきょ} dipuji di Jepun, tetapi dalam temu duga nyatakan juga {強|つよ}み anda."
+    }
+   ],
+   "decoys": [
+    "は",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{私|わたし}‿は {銀行|ぎんこう}‿に ",
+      "{勤|つと}めて",
+      " います。"
+     ],
+     "meaning": {
+      "en": "I work for a bank.",
+      "ja": "仕事を聞かれました",
+      "ms": "Saya bekerja di bank."
+     },
+     "wrong": [
+      [
+       "{憧|あこが}れて",
+       "word"
+      ],
+      [
+       "{粘|ねば}って",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks what you do.",
+      "ja": "仕事を聞かれました。",
+      "ms": "Seseorang bertanya pekerjaan anda."
+     }
+    },
+    {
+     "gap": [
+      "{明日|あした}‿は ",
+      "{面接|めんせつ}‿",
+      "です。スーツ‿を {着|き}て {行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I have an interview tomorrow. I'll wear a suit.",
+      "ja": "会社の人と会って話します",
+      "ms": "Esok saya ada temu duga. Saya akan memakai sut."
+     },
+     "wrong": [
+      [
+       "{副業|ふくぎょう}",
+       "word"
+      ],
+      [
+       "{報酬|ほうしゅう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks why you're ironing a suit.",
+      "ja": "友だちが、スーツのことを聞きます。",
+      "ms": "Kawan bertanya tentang sut anda."
+     }
+    },
+    {
+     "gap": [
+      "とても ",
+      "{緊張|きんちょう}",
+      "して、{名前|なまえ}‿も {言|い}えませんでした。"
+     ],
+     "meaning": {
+      "en": "I was so nervous I couldn't even say my name.",
+      "ja": "手が冷たくなりました",
+      "ms": "Saya terlalu gementar hingga tak dapat menyebut nama sendiri."
+     },
+     "wrong": [
+      [
+       "{安定|あんてい}",
+       "word"
+      ],
+      [
+       "{推薦|すいせん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks how the speech went.",
+      "ja": "スピーチがどうだったか聞かれました。",
+      "ms": "Seseorang bertanya tentang ucapan anda."
+     }
+    },
+    {
+     "gap": [
+      "あなた‿の ",
+      "{強|つよ}み‿",
+      "は {何|なん}‿ですか。"
+     ],
+     "meaning": {
+      "en": "What is your strong point?",
+      "ja": "得意なことを聞きます",
+      "ms": "Apakah kekuatan anda?"
+     },
+     "wrong": [
+      [
+       "{弱|よわ}み",
+       "word"
+      ],
+      [
+       "{社風|しゃふう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You interview someone and want to hear what they're good at.",
+      "ja": "面接で、相手の得意なことを聞きます。",
+      "ms": "Anda menemu duga seseorang tentang kelebihannya."
+     }
+    },
+    {
+     "gap": [
+      "{失敗|しっぱい}して‿も、",
+      "{落|お}ち{込|こ}まないで",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Even if you fail, don't be downhearted.",
+      "ja": "友だちを励まします",
+      "ms": "Kalau gagal pun, janganlah kecewa."
+     },
+     "wrong": [
+      [
+       "{微笑|ほほえ}まないで",
+       "word"
+      ],
+      [
+       "{務|つと}めないで",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend failed an exam.",
+      "ja": "友だちが試験に落ちました。",
+      "ms": "Kawan gagal peperiksaan."
+     }
+    },
+    {
+     "gap": [
+      "もう {一度|いちど}、{最初|さいしょ}‿から ",
+      "やり{直|なお}します",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll do it again from the beginning.",
+      "ja": "計算が間違っていました",
+      "ms": "Saya akan buat semula dari awal."
+     },
+     "wrong": [
+      [
+       "{見|み}つめます",
+       "word"
+      ],
+      [
+       "{見込|みこ}みます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your report has mistakes all through it.",
+      "ja": "報告書が間違いだらけです。",
+      "ms": "Laporan anda penuh kesilapan."
+     }
+    },
+    {
+     "gap": [
+      "{話|はなし}‿は、",
+      "{簡潔|かんけつ}‿",
+      "に お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Please keep it brief.",
+      "ja": "時間が三分しかありません",
+      "ms": "Tolong ringkaskan."
+     },
+     "wrong": [
+      [
+       "{有望|ゆうぼう}",
+       "word"
+      ],
+      [
+       "{勤勉|きんべん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "There are three minutes left.",
+      "ja": "あと三分しかありません。",
+      "ms": "Tinggal tiga minit sahaja."
+     }
+    },
+    {
+     "gap": [
+      "この {会社|かいしゃ}‿を ",
+      "{志望|しぼう}",
+      "した {理由|りゆう}‿を {教|おし}えて ください。"
+     ],
+     "meaning": {
+      "en": "Please tell us why you want to join this company.",
+      "ja": "どうして入りたいか聞きます",
+      "ms": "Sila nyatakan sebab anda mahu menyertai syarikat ini."
+     },
+     "wrong": [
+      [
+       "{離職|りしょく}",
+       "word"
+      ],
+      [
+       "{派遣|はけん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You're the interviewer.",
+      "ja": "あなたは面接官です。",
+      "ms": "Anda penemu duga."
+     }
+    },
+    {
+     "gap": [
+      "{学生|がくせい}‿の とき‿の {経験|けいけん}‿を、{仕事|しごと}‿に ",
+      "{活|い}かしたい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want to use my student experience at work.",
+      "ja": "うまく使いたいです",
+      "ms": "Saya mahu memanfaatkan pengalaman semasa belajar dalam kerja."
+     },
+     "wrong": [
+      [
+       "{逃|のが}したい",
+       "word"
+      ],
+      [
+       "{見抜|みぬ}きたい",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You're asked what you'll bring to the job.",
+      "ja": "仕事で何ができるか聞かれました。",
+      "ms": "Anda ditanya apa yang boleh disumbangkan."
+     }
+    },
+    {
+     "gap": [
+      "{難|むずか}しい {仕事|しごと}‿ですが、",
+      "{挑戦|ちょうせん}",
+      "して みます。"
+     ],
+     "meaning": {
+      "en": "It's a hard job, but I'll give it a try.",
+      "ja": "やってみたいです",
+      "ms": "Kerja ini sukar, tetapi saya akan mencubanya."
+     },
+     "wrong": [
+      [
+       "{辞退|じたい}",
+       "word"
+      ],
+      [
+       "{配属|はいぞく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your boss offers you a big project.",
+      "ja": "上司が、大きい仕事を勧めます。",
+      "ms": "Bos menawarkan projek besar."
+     }
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は ",
+      "{謙虚|けんきょ}‿",
+      "で、{人|ひと}‿の {話|はなし}‿を よく {聞|き}きます。"
+     ],
+     "meaning": {
+      "en": "He is modest and listens well.",
+      "ja": "「私はまだまだです」と言います",
+      "ms": "Dia rendah hati dan pandai mendengar."
+     },
+     "wrong": [
+      [
+       "{徹底的|てっていてき}",
+       "word"
+      ],
+      [
+       "{正規|せいき}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You recommend a colleague.",
+      "ja": "同僚を推薦します。",
+      "ms": "Anda mengesyorkan rakan sekerja."
+     }
+    },
+    {
+     "gap": [
+      "もっと ",
+      "はきはき",
+      " {話|はな}した ほう‿が いい‿ですよ。"
+     ],
+     "meaning": {
+      "en": "You'd better speak up more clearly.",
+      "ja": "声が小さいです",
+      "ms": "Lebih baik bercakap dengan lebih jelas."
+     },
+     "wrong": [
+      [
+       "ありのまま",
+       "word"
+      ],
+      [
+       "いずれ",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You help a friend practise for an interview.",
+      "ja": "友だちの面接の練習を手伝います。",
+      "ms": "Anda membantu kawan berlatih temu duga."
+     }
+    }
+   ]
+  }
+ ]
+}

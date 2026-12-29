@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{地震|じしん}",
+  "{台風|たいふう}",
+  "{停電|ていでん}",
+  "{降|ふ}る",
+  "{降|ふ}らない",
+  "{消|き}える",
+  "{消|き}えない",
+  "{終|お}わる",
+  "{終|お}わらない",
+  "{逃|に}げる"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c38",
+ "chapter": 38,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🔦",
+ "title": {
+  "text": "いざという {時|じ}の {言葉|ことば}",
+  "meaning": {
+   "en": "In case, although, no choice, after all that, before, along, and hardly had it",
+   "ja": "「に備えて」「ものの」「ざるを得ません」「末に」「に先立って」「ないうちに」「に沿って」",
+   "ms": "Sebagai persediaan, walaupun, terpaksa, setelah itu semua, sebelum, menyusuri, dan baru sahaja"
+  }
+ },
+ "slips": {
+  "ready": {
+   "en": "In case it happens: に {備|そな}えて.",
+   "ja": "起こるかもしれないことの準備は「に備えて」です。",
+   "ms": "Sebagai persediaan: に {備|そな}えて."
+  },
+  "although": {
+   "en": "It is true, but the result is not what you hoped: ものの.",
+   "ja": "本当だが、思ったようにならないときは「ものの」です。",
+   "ms": "Benar, tetapi hasilnya tidak seperti yang diharapkan: ものの."
+  },
+  "forced": {
+   "en": "No other way: ざるを {得|え}ません.",
+   "ja": "ほかに方法がないときは「ざるを得ません」です。",
+   "ms": "Tiada jalan lain: ざるを {得|え}ません."
+  },
+  "after": {
+   "en": "After long effort, a result: {末|すえ}に. After all that, a bad one: あげく.",
+   "ja": "長い間した後の結果は「末に」、悪い結果は「あげく」です。",
+   "ms": "Selepas usaha lama: {末|すえ}に. Hasil buruk: あげく."
+  },
+  "prior": {
+   "en": "Before a big or official event: に {先立|さきだ}って.",
+   "ja": "大きな行事や工事の前は「に先立って」です。",
+   "ms": "Sebelum acara besar atau rasmi: に {先立|さきだ}って."
+  },
+  "before": {
+   "en": "Before it changes: 〜ない うちに.",
+   "ja": "変わる前にするなら「ないうちに」です。",
+   "ms": "Sebelum keadaan berubah: 〜ない うちに."
+  },
+  "along": {
+   "en": "Following a line or a plan: に {沿|そ}って.",
+   "ja": "線や計画のとおりなら「に沿って」です。",
+   "ms": "Mengikut garisan atau rancangan: に {沿|そ}って."
+  },
+  "hardly": {
+   "en": "One thing had barely happened when the next came: か 〜ないかの うちに.",
+   "ja": "すぐ次のことが起こったときは「か〜ないかのうちに」です。",
+   "ms": "Belum sempat, yang berikutnya sudah berlaku: か 〜ないかの うちに."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{地震|じしん}に {備|そな}えて、{訓練|くんれん}に {先立|さきだ}って",
+   "about": {
+    "en": "In case, prior to, along",
+    "ja": "「に備えて」「に先立って」「に沿って」",
+    "ms": "Sebagai persediaan, sebelum, mengikut"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{地震|じしん} → {地震|じしん}に {備|そな}えて ・ {工事|こうじ} → {工事|こうじ}に {先立|さきだ}って ・ {川|かわ} → {川|かわ}に {沿|そ}って",
+   "example": 0,
+   "notes": [
+    {
+     "en": "に {備|そな}えて looks at something that may happen; に {先立|さきだ}って at something that will.",
+     "ja": "「に備えて」は起こるかもしれないこと、「に先立って」は予定のあることです。",
+     "ms": "に {備|そな}えて untuk perkara yang mungkin berlaku; に {先立|さきだ}って untuk yang akan berlaku."
+    },
+    {
+     "en": "に {沿|そ}って is for lines (rivers, roads) and for plans, steps and wishes.",
+     "ja": "「に沿って」は、川や道、計画や手順に使います。",
+     "ms": "に {沿|そ}って untuk sungai, jalan, dan juga rancangan, langkah atau permintaan."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{地震|じしん}‿に ",
+      "{備|そな}えて",
+      "、{水|みず}‿を {買|か}って おきます。"
+     ],
+     "meaning": {
+      "en": "I buy water in case of an earthquake.",
+      "ja": "いつ起こるかわかりません",
+      "ms": "Saya membeli air sebagai persediaan gempa bumi."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "ready"
+      ],
+      [
+       "{比|くら}べて",
+       "ready"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{川|かわ}‿に ",
+      "{沿|そ}って",
+      "、{桜|さくら}‿の {木|き}‿が {並|なら}んで います。"
+     ],
+     "meaning": {
+      "en": "Cherry trees stand along the river.",
+      "ja": "春の散歩の道です",
+      "ms": "Pokok sakura berbaris di sepanjang sungai."
+     },
+     "wrong": [
+      [
+       "{備|そな}えて",
+       "along"
+      ],
+      [
+       "{先立|さきだ}って",
+       "along"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{工事|こうじ}‿に ",
+      "{先立|さきだ}って",
+      "、{説明|せつめい}{会|かい}‿を {開|ひら}きます。"
+     ],
+     "meaning": {
+      "en": "Before the work starts we'll hold a meeting.",
+      "ja": "来月から工事が始まります",
+      "ms": "Sebelum kerja pembinaan, taklimat akan diadakan."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "prior"
+      ],
+      [
+       "{比|くら}べて",
+       "prior"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{停電|ていでん}‿に ",
+      "{備|そな}えて",
+      "、{懐中電灯|かいちゅうでんとう}‿を {置|お}いて います。"
+     ],
+     "meaning": {
+      "en": "I keep a torch in case of a power cut.",
+      "ja": "寝る部屋に置きました",
+      "ms": "Saya menyimpan lampu suluh sebagai persediaan putus elektrik."
+     },
+     "wrong": [
+      [
+       "{先立|さきだ}って",
+       "ready"
+      ],
+      [
+       "{沿|そ}って",
+       "ready"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{計画|けいかく}‿に ",
+      "{沿|そ}って",
+      "、{町|まち}‿を {直|なお}して います。"
+     ],
+     "meaning": {
+      "en": "They are rebuilding the town according to the plan.",
+      "ja": "復興の話です",
+      "ms": "Bandar dibaiki mengikut rancangan."
+     },
+     "wrong": [
+      [
+       "{備|そな}えて",
+       "along"
+      ],
+      [
+       "{先立|さきだ}って",
+       "along"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{試合|しあい}‿に ",
+      "{先立|さきだ}って",
+      "、{市|し}{長|ちょう}‿が {話|はな}しました。"
+     ],
+     "meaning": {
+      "en": "Before the match the mayor spoke.",
+      "ja": "スポーツの大会の日です",
+      "ms": "Sebelum perlawanan, datuk bandar berucap."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "prior"
+      ],
+      [
+       "{比|くら}べて",
+       "prior"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{台風|たいふう}‿に ",
+      "{備|そな}えて",
+      "、{窓|まど}‿を {閉|し}めました。"
+     ],
+     "meaning": {
+      "en": "I shut the windows ready for the typhoon.",
+      "ja": "今夜、強い風が来ます",
+      "ms": "Saya menutup tingkap sebagai persediaan taufan."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "ready"
+      ],
+      [
+       "{比|くら}べて",
+       "ready"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{手順|てじゅん}‿に ",
+      "{沿|そ}って",
+      "、{火|ひ}‿を {消|け}します。"
+     ],
+     "meaning": {
+      "en": "Put out the fire following the steps.",
+      "ja": "消火の訓練です",
+      "ms": "Padamkan api mengikut langkah-langkah."
+     },
+     "wrong": [
+      [
+       "{備|そな}えて",
+       "along"
+      ],
+      [
+       "{先立|さきだ}って",
+       "along"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{避難|ひなん}‿に ",
+      "{先立|さきだ}って",
+      "、ガス‿を {止|と}めて ください。"
+     ],
+     "meaning": {
+      "en": "Turn off the gas before you evacuate.",
+      "ja": "家を出る前にすることです",
+      "ms": "Matikan gas sebelum berpindah."
+     },
+     "wrong": [
+      [
+       "{沿|そ}って",
+       "prior"
+      ],
+      [
+       "{比|くら}べて",
+       "prior"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{海岸|かいがん}‿に ",
+      "{沿|そ}って",
+      "、{道|みち}‿が {続|つづ}いて いる。"
+     ],
+     "meaning": {
+      "en": "The road runs along the coast.",
+      "ja": "車で旅行しています",
+      "ms": "Jalan itu menyusuri pantai."
+     },
+     "wrong": [
+      [
+       "{備|そな}えて",
+       "along"
+      ],
+      [
+       "{先立|さきだ}って",
+       "along"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冬|ふゆ}‿に ",
+      "{備|そな}えて",
+      "、{食料|しょくりょう}‿を {集|あつ}めます。"
+     ],
+     "meaning": {
+      "en": "They gather food ready for winter.",
+      "ja": "山の動物の話です",
+      "ms": "Mereka mengumpul makanan sebagai persediaan musim sejuk."
+     },
+     "wrong": [
+      [
+       "{先立|さきだ}って",
+       "ready"
+      ],
+      [
+       "{沿|そ}って",
+       "ready"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{客|きゃく}‿の {希望|きぼう}‿に ",
+      "{沿|そ}って",
+      "、{部屋|へや}‿を {作|つく}ります。"
+     ],
+     "meaning": {
+      "en": "We build the rooms to the customer's wishes.",
+      "ja": "家を作る会社です",
+      "ms": "Kami membina bilik mengikut permintaan pelanggan."
+     },
+     "wrong": [
+      [
+       "{備|そな}えて",
+       "along"
+      ],
+      [
+       "{先立|さきだ}って",
+       "along"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{暗|くら}く ならない うちに。{鳴|な}るか {鳴|な}らないかの うちに。",
+   "about": {
+    "en": "Before it changes, and hardly had it",
+    "ja": "「ないうちに」「か〜ないかのうちに」",
+    "ms": "Sebelum berubah, dan baru sahaja"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{暗|くら}く なる → {暗|くら}く ならない うちに ・ {鳴|な}ります → {鳴|な}るか {鳴|な}らないかの うちに",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜ない うちに has a hurry in it: do it now, or it will be too late.",
+     "ja": "「〜ないうちに」は、「今しないと遅くなる」という気持ちがあります。",
+     "ms": "〜ない うちに ada rasa tergesa: buat sekarang sebelum terlambat."
+    },
+    {
+     "en": "{鳴|な}るか {鳴|な}らないかの うちに: the two things are almost one.",
+     "ja": "「鳴るか鳴らないかのうちに」は、二つのことがほとんど同時です。",
+     "ms": "{鳴|な}るか {鳴|な}らないかの うちに: dua perkara itu hampir serentak."
+    }
+   ],
+   "decoys": [
+    "を",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{暗|くら}く ",
+      "ならない",
+      " うち‿に、{帰|かえ}りましょう。"
+     ],
+     "meaning": {
+      "en": "Let's go home before it gets dark.",
+      "ja": "山の上で、もう五時です",
+      "ms": "Mari pulang sebelum gelap."
+     },
+     "wrong": [
+      [
+       "なった",
+       "before"
+      ],
+      [
+       "なって",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ベッド‿に {入|はい}る‿か ",
+      "{入|はい}らない‿か",
+      "の うち‿に、{寝|ね}て しまった。"
+     ],
+     "meaning": {
+      "en": "I was asleep almost before I was in bed.",
+      "ja": "とても疲れていました",
+      "ms": "Baru sahaja masuk ke katil, saya sudah tertidur."
+     },
+     "wrong": [
+      [
+       "{入|はい}って",
+       "hardly"
+      ],
+      [
+       "{入|はい}った",
+       "hardly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿が ",
+      "{降|ふ}らない",
+      " うち‿に、{洗濯|せんたく}{物|もの}‿を {入|い}れます。"
+     ],
+     "meaning": {
+      "en": "I'll bring in the washing before it rains.",
+      "ja": "空が暗くなってきました",
+      "ms": "Saya angkat kain sebelum hujan."
+     },
+     "wrong": [
+      [
+       "{降|ふ}った",
+       "before"
+      ],
+      [
+       "{降|ふ}って",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冷|さ}めない ",
+      "うち‿に",
+      "、{食|た}べて ください。"
+     ],
+     "meaning": {
+      "en": "Please eat it before it gets cold.",
+      "ja": "温かい料理です",
+      "ms": "Sila makan sebelum sejuk."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "before"
+      ],
+      [
+       "あげく",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{警報|けいほう}‿が {鳴|な}る‿か {鳴|な}らない‿かの ",
+      "うち‿に",
+      "、{走|はし}り{出|だ}した。"
+     ],
+     "meaning": {
+      "en": "The alarm had hardly sounded when they ran.",
+      "ja": "訓練が始まりました",
+      "ms": "Baru sahaja amaran berbunyi, mereka berlari."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "hardly"
+      ],
+      [
+       "あげく",
+       "hardly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{忘|わす}れない ",
+      "うち‿に",
+      "、{書|か}いて おきます。"
+     ],
+     "meaning": {
+      "en": "I'll write it down before I forget.",
+      "ja": "大切な番号を聞きました",
+      "ms": "Saya tulis sebelum terlupa."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "before"
+      ],
+      [
+       "あげく",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{食|た}べ{終|お}わる‿か",
+      " {終|お}わらない‿かの うち‿に、{電話|でんわ}‿が {鳴|な}りました。"
+     ],
+     "meaning": {
+      "en": "I'd barely finished eating when the phone rang.",
+      "ja": "昼休みのことです",
+      "ms": "Baru sahaja habis makan, telefon berbunyi."
+     },
+     "wrong": [
+      [
+       "{食|た}べ{終|お}わって",
+       "hardly"
+      ],
+      [
+       "{食|た}べ{終|お}わった",
+       "hardly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{水|みず}‿が ",
+      "あふれない",
+      " うち‿に、{逃|に}げて ください。"
+     ],
+     "meaning": {
+      "en": "Get away before the water overflows.",
+      "ja": "川の近くの人への放送です",
+      "ms": "Larilah sebelum air melimpah."
+     },
+     "wrong": [
+      [
+       "あふれた",
+       "before"
+      ],
+      [
+       "あふれて",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外|そと}‿へ {出|で}る‿か ",
+      "{出|で}ない‿か",
+      "の うち‿に、また {揺|ゆ}れた。"
+     ],
+     "meaning": {
+      "en": "We were barely outside when it shook again.",
+      "ja": "余震の話です",
+      "ms": "Baru sahaja keluar, bergegar lagi."
+     },
+     "wrong": [
+      [
+       "{出|で}て",
+       "hardly"
+      ],
+      [
+       "{出|で}た",
+       "hardly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿が ",
+      "{起|お}きない",
+      " うち‿に、{出|で}かけます。"
+     ],
+     "meaning": {
+      "en": "I leave before the children wake.",
+      "ja": "朝五時です",
+      "ms": "Saya keluar sebelum anak-anak bangun."
+     },
+     "wrong": [
+      [
+       "{起|お}きた",
+       "before"
+      ],
+      [
+       "{起|お}きて",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿が {混|こ}まない ",
+      "うち‿に",
+      "、{昼|ひる}ご{飯|はん}‿を {食|た}べよう。"
+     ],
+     "meaning": {
+      "en": "Let's have lunch before the place gets crowded.",
+      "ja": "今、十一時半です",
+      "ms": "Mari makan tengah hari sebelum kedai sesak."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "before"
+      ],
+      [
+       "あげく",
+       "before"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{着|つ}く‿か ",
+      "{着|つ}かない‿か",
+      "の うち‿に、{雪|ゆき}‿が {降|ふ}り{出|だ}した。"
+     ],
+     "meaning": {
+      "en": "We'd hardly arrived when it began to snow.",
+      "ja": "山の旅館に着きました",
+      "ms": "Baru sahaja sampai, salji mula turun."
+     },
+     "wrong": [
+      [
+       "{着|つ}いて",
+       "hardly"
+      ],
+      [
+       "{着|つ}いた",
+       "hardly"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{買|か}ったものの、{見合|みあ}わせざるを {得|え}ません。",
+   "about": {
+    "en": "Although, no choice, after all that",
+    "ja": "「ものの」「ざるを得ません」「末に・あげく」",
+    "ms": "Walaupun, terpaksa, setelah itu semua"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{買|か}いました → {買|か}ったものの ・ {見合|みあ}わせます → {見合|みあ}わせざるを {得|え}ません ・ します → せざるを {得|え}ません ・ {話|はな}し{合|あ}った {末|すえ}に",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ざるを {得|え}ません is made from the ない form: {行|い}かない → {行|い}かざるを {得|え}ません. する becomes せざる.",
+     "ja": "「ない」の形から作ります：行かない→行かざるを得ません。「する」は「せざる」です。",
+     "ms": "Dibentuk daripada bentuk ない: {行|い}かない → {行|い}かざるを {得|え}ません. する menjadi せざる."
+    },
+    {
+     "en": "{末|すえ}に can end well or badly; あげく always ends badly.",
+     "ja": "「末に」はよい結果にも使いますが、「あげく」は悪い結果だけです。",
+     "ms": "{末|すえ}に boleh berakhir baik atau buruk; あげく sentiasa buruk."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{買|か}った‿",
+      "ものの",
+      "、{一度|いちど}も {使|つか}って いません。"
+     ],
+     "meaning": {
+      "en": "I bought it, but I've never used it.",
+      "ja": "高い道具の話です",
+      "ms": "Saya membelinya, tetapi tidak pernah menggunakannya."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "although"
+      ],
+      [
+       "うち‿に",
+       "although"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿なので、{中止|ちゅうし}",
+      "せざる‿",
+      "を {得|え}ません。"
+     ],
+     "meaning": {
+      "en": "It's raining, so we have to cancel.",
+      "ja": "外の行事の話です",
+      "ms": "Hujan, jadi terpaksa dibatalkan."
+     },
+     "wrong": [
+      [
+       "しない",
+       "forced"
+      ],
+      [
+       "する",
+       "forced"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{長|なが}く {悩|なや}んだ ",
+      "{末|すえ}に",
+      "、{会社|かいしゃ}‿を やめた。"
+     ],
+     "meaning": {
+      "en": "After agonising over it for a long time, I left the company.",
+      "ja": "新しい生活を始めました",
+      "ms": "Setelah lama berfikir, saya berhenti kerja."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "after"
+      ],
+      [
+       "{際|さい}に",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿が ない‿ので、",
+      "{歩|ある}かざる‿",
+      "を {得|え}ない。"
+     ],
+     "meaning": {
+      "en": "There's no train, so I'll have to walk.",
+      "ja": "夜の一時です",
+      "ms": "Tiada kereta api, jadi terpaksa berjalan."
+     },
+     "wrong": [
+      [
+       "{歩|ある}かない",
+       "forced"
+      ],
+      [
+       "{歩|ある}く",
+       "forced"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{長|なが}く {待|ま}たされた ",
+      "あげく",
+      "、{断|ことわ}られた。"
+     ],
+     "meaning": {
+      "en": "They kept me waiting for ages and then said no.",
+      "ja": "ひどい店の話です",
+      "ms": "Setelah lama disuruh menunggu, saya ditolak."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "after"
+      ],
+      [
+       "{際|さい}に",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{薬|くすり}‿を {飲|の}んだ‿",
+      "ものの",
+      "、{熱|ねつ}‿が {下|さ}がりません。"
+     ],
+     "meaning": {
+      "en": "I took the medicine, but the fever won't go down.",
+      "ja": "医者に電話します",
+      "ms": "Saya sudah makan ubat, tetapi demam tidak kebah."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "although"
+      ],
+      [
+       "うち‿に",
+       "although"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{危険|きけん}‿なので、",
+      "{戻|もど}らざる‿",
+      "を {得|え}ませんでした。"
+     ],
+     "meaning": {
+      "en": "It was dangerous, so we had to go back.",
+      "ja": "山で天気が変わりました",
+      "ms": "Berbahaya, jadi kami terpaksa berpatah balik."
+     },
+     "wrong": [
+      [
+       "{戻|もど}らない",
+       "forced"
+      ],
+      [
+       "{戻|もど}る",
+       "forced"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{話|はな}し{合|あ}った ",
+      "{末|すえ}に",
+      "、{全員|ぜんいん}‿が {賛成|さんせい}した。"
+     ],
+     "meaning": {
+      "en": "After discussion everyone agreed.",
+      "ja": "長い会議でした",
+      "ms": "Setelah berbincang, semua bersetuju."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "after"
+      ],
+      [
+       "{際|さい}に",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{地図|ちず}‿を {見|み}た‿",
+      "ものの",
+      "、よく わかりません。"
+     ],
+     "meaning": {
+      "en": "I looked at the map, but I'm none the wiser.",
+      "ja": "知らない町にいます",
+      "ms": "Saya melihat peta, tetapi tetap tidak faham."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "although"
+      ],
+      [
+       "うち‿に",
+       "although"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{迷|まよ}った ",
+      "あげく",
+      "、{反対|はんたい}‿の {電車|でんしゃ}‿に {乗|の}った。"
+     ],
+     "meaning": {
+      "en": "I dithered, and then got on the train going the wrong way.",
+      "ja": "旅行の失敗の話です",
+      "ms": "Setelah ragu-ragu, saya menaiki kereta api arah bertentangan."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "after"
+      ],
+      [
+       "{際|さい}に",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{予算|よさん}‿が ない‿ので、",
+      "{見合|みあ}わせざる‿",
+      "を {得|え}ない。"
+     ],
+     "meaning": {
+      "en": "There's no budget, so we must put it off.",
+      "ja": "新しい計画の話です",
+      "ms": "Tiada bajet, jadi terpaksa ditangguhkan."
+     },
+     "wrong": [
+      [
+       "{見合|みあ}わせない",
+       "forced"
+      ],
+      [
+       "{見合|みあ}わせる",
+       "forced"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{練習|れんしゅう}した‿",
+      "ものの",
+      "、{発表|はっぴょう}‿では {失敗|しっぱい}した。"
+     ],
+     "meaning": {
+      "en": "I practised, but on the day I failed.",
+      "ja": "発表の後で話します",
+      "ms": "Saya berlatih, tetapi gagal pada hari sebenar."
+     },
+     "wrong": [
+      [
+       "{末|すえ}に",
+       "although"
+      ],
+      [
+       "うち‿に",
+       "although"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{災害|さいがい}の {言葉|ことば}",
+   "about": {
+    "en": "The words of an emergency",
+    "ja": "災害の時のことば",
+    "ms": "Kata-kata semasa kecemasan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{揺|ゆ}れます ・ {収|おさ}まります ・ {避難所|ひなんじょ} ・ {物資|ぶっし} ・ {安否|あんぴ} ・ {復旧|ふっきゅう} → {復興|ふっこう} ・ {停止|ていし} ⇔ {再開|さいかい} ・ {励|はげ}まします",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{復旧|ふっきゅう} brings back lights, water and trains; {復興|ふっこう} brings back a town.",
+     "ja": "「復旧」は電気や道路、「復興」は町の生活が元に戻ることです。",
+     "ms": "{復旧|ふっきゅう} memulihkan elektrik dan jalan; {復興|ふっこう} memulihkan bandar."
+    },
+    {
+     "en": "いざという とき is the moment everything is prepared for.",
+     "ja": "「いざという時」は、本当に困った時のことです。",
+     "ms": "いざという {時|じ} ialah saat kecemasan yang sebenar."
+    }
+   ],
+   "decoys": [
+    "と",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{地震|じしん}‿です。{建物|たてもの}‿が ",
+      "{揺|ゆ}れて",
+      " います。"
+     ],
+     "meaning": {
+      "en": "It's an earthquake. The building is shaking.",
+      "ja": "机の下に入ります",
+      "ms": "Gempa bumi. Bangunan bergegar."
+     },
+     "wrong": [
+      [
+       "あふれて",
+       "word"
+      ],
+      [
+       "{溺|おぼ}れて",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Everything starts to move.",
+      "ja": "急に、物が動き始めました。",
+      "ms": "Semuanya mula bergerak."
+     }
+    },
+    {
+     "gap": [
+      "{落|お}ち{着|つ}いて。",
+      "{冷静|れいせい}‿",
+      "に {行動|こうどう}しましょう。"
+     ],
+     "meaning": {
+      "en": "Steady. Let's act calmly.",
+      "ja": "みんなが慌てています",
+      "ms": "Bertenang. Mari bertindak dengan tenang."
+     },
+     "wrong": [
+      [
+       "{無力|むりょく}",
+       "word"
+      ],
+      [
+       "{不安定|ふあんてい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "People around you are panicking.",
+      "ja": "周りの人が慌てています。",
+      "ms": "Orang di sekeliling panik."
+     }
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿は、{30分|さんじゅっぷん}{後|ご}‿に ",
+      "{再開|さいかい}",
+      "します。"
+     ],
+     "meaning": {
+      "en": "Trains will start again in thirty minutes.",
+      "ja": "止まっていた電車が動きます",
+      "ms": "Kereta api akan disambung semula dalam 30 minit."
+     },
+     "wrong": [
+      [
+       "{倒壊|とうかい}",
+       "word"
+      ],
+      [
+       "{浸水|しんすい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You ask station staff about the stopped train.",
+      "ja": "駅員に、止まった電車のことを聞きます。",
+      "ms": "Anda bertanya tentang kereta api yang berhenti."
+     }
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿の ",
+      "{安否|あんぴ}‿",
+      "が まだ わかりません。"
+     ],
+     "meaning": {
+      "en": "I still don't know if my family is safe.",
+      "ja": "電話がつながりません",
+      "ms": "Saya belum tahu sama ada keluarga saya selamat."
+     },
+     "wrong": [
+      [
+       "{湿度|しつど}",
+       "word"
+      ],
+      [
+       "{規模|きぼ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The phones are down after a quake.",
+      "ja": "地震の後で、電話が使えません。",
+      "ms": "Telefon tidak berfungsi selepas gempa."
+     }
+    },
+    {
+     "gap": [
+      "やっと {電気|でんき}‿が ",
+      "{復旧|ふっきゅう}",
+      "しました。"
+     ],
+     "meaning": {
+      "en": "The power is back at last.",
+      "ja": "明かりがつきました",
+      "ms": "Akhirnya elektrik pulih."
+     },
+     "wrong": [
+      [
+       "{停止|ていし}",
+       "word"
+      ],
+      [
+       "{落下|らっか}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The lights come on after two days.",
+      "ja": "二日後に、明かりがつきました。",
+      "ms": "Lampu menyala selepas dua hari."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{避難所|ひなんじょ}‿",
+      "は どこ‿ですか。"
+     ],
+     "meaning": {
+      "en": "Where is the shelter?",
+      "ja": "安全な場所へ行きたいです",
+      "ms": "Di manakah pusat pemindahan?"
+     },
+     "wrong": [
+      [
+       "{電柱|でんちゅう}",
+       "word"
+      ],
+      [
+       "{震源|しんげん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You have to leave your home.",
+      "ja": "家にいるのは危ないです。",
+      "ms": "Anda perlu meninggalkan rumah."
+     }
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿が {泣|な}いて いた‿ので、",
+      "{励|はげ}ましました",
+      "。"
+     ],
+     "meaning": {
+      "en": "My friend was crying, so I cheered them up.",
+      "ja": "「大丈夫だよ」と言いました",
+      "ms": "Kawan saya menangis, jadi saya memberi semangat."
+     },
+     "wrong": [
+      [
+       "{揺|ゆ}らしました",
+       "word"
+      ],
+      [
+       "{固定|こてい}しました",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks what you did for your friend.",
+      "ja": "友だちに何をしたか聞かれました。",
+      "ms": "Seseorang bertanya apa yang anda buat untuk kawan."
+     }
+    },
+    {
+     "gap": [
+      "{棚|たな}‿を {壁|かべ}‿に ",
+      "{固定|こてい}",
+      "して ください。"
+     ],
+     "meaning": {
+      "en": "Please fix the shelf to the wall.",
+      "ja": "倒れないようにします",
+      "ms": "Sila kukuhkan rak pada dinding."
+     },
+     "wrong": [
+      [
+       "{出動|しゅつどう}",
+       "word"
+      ],
+      [
+       "{噴火|ふんか}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A tall shelf looks unsafe.",
+      "ja": "高い棚が危ないです。",
+      "ms": "Rak tinggi kelihatan tidak selamat."
+     }
+    },
+    {
+     "gap": [
+      "{火事|かじ}‿だ！ ",
+      "{非常口|ひじょうぐち}‿",
+      "から {出|で}よう。"
+     ],
+     "meaning": {
+      "en": "Fire! Let's go out by the emergency exit.",
+      "ja": "エレベーターは使いません",
+      "ms": "Kebakaran! Mari keluar ikut pintu kecemasan."
+     },
+     "wrong": [
+      [
+       "{堤防|ていぼう}",
+       "word"
+      ],
+      [
+       "{日陰|ひかげ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Smoke in the hotel.",
+      "ja": "ホテルで、火事になりました。",
+      "ms": "Ada asap di hotel."
+     }
+    },
+    {
+     "gap": [
+      "{自転車|じてんしゃ}‿が ",
+      "ひっくり{返|かえ}って",
+      " います。"
+     ],
+     "meaning": {
+      "en": "A bicycle is lying overturned.",
+      "ja": "強い風の後です",
+      "ms": "Basikal terbalik."
+     },
+     "wrong": [
+      [
+       "{駆|か}けつけて",
+       "word"
+      ],
+      [
+       "{振|ふ}り{返|かえ}って",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You look outside after a storm.",
+      "ja": "台風の後で、外を見ます。",
+      "ms": "Anda melihat ke luar selepas ribut."
+     }
+    },
+    {
+     "gap": [
+      "{大変|たいへん}‿でしたが、みんな‿で ",
+      "{乗|の}り{越|こ}えました",
+      "。"
+     ],
+     "meaning": {
+      "en": "It was hard, but we got through it together.",
+      "ja": "今は元気です",
+      "ms": "Sukar, tetapi kami mengatasinya bersama."
+     },
+     "wrong": [
+      [
+       "{逃|に}げ{出|だ}しました",
+       "word"
+      ],
+      [
+       "{巻|ま}き{込|こ}みました",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Years later, you talk about that time.",
+      "ja": "何年も後に、その時の話をします。",
+      "ms": "Bertahun kemudian, anda bercerita tentang masa itu."
+     }
+    },
+    {
+     "gap": [
+      "{水|みず}‿や {食料|しょくりょう}‿などの ",
+      "{物資|ぶっし}‿",
+      "が {届|とど}きました。"
+     ],
+     "meaning": {
+      "en": "Supplies such as water and food have arrived.",
+      "ja": "トラックが着きました",
+      "ms": "Bekalan seperti air dan makanan telah sampai."
+     },
+     "wrong": [
+      [
+       "{破片|はへん}",
+       "word"
+      ],
+      [
+       "{日差|ひざ}し",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A truck reaches the shelter.",
+      "ja": "避難所にトラックが着きました。",
+      "ms": "Sebuah lori sampai di pusat pemindahan."
+     }
+    }
+   ]
+  }
+ ]
+}

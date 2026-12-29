@@ -1,0 +1,1334 @@
+{
+ "slip_words": [
+  "{確認|かくにん}",
+  "{説明|せつめい}",
+  "{連絡|れんらく}",
+  "{変更|へんこう}",
+  "{返事|へんじ}",
+  "{休|やす}む",
+  "{休|やす}ませる",
+  "{答|こた}える",
+  "{決|き}める",
+  "{決|き}め"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c41",
+ "chapter": 41,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "📞",
+ "title": {
+  "text": "ていねいに {伝|つた}える",
+  "meaning": {
+   "en": "Let me, I'd be grateful, I'm afraid we can't, kindly, regarding, thank you for, on checking",
+   "ja": "「させていただきます」「いただければ幸いです」「かねます」「ますよう」「につきましては」「ましたところ」",
+   "ms": "Izinkan saya, amat menghargai, tidak dapat, mohon, berhubung, terima kasih kerana, setelah disemak"
+  }
+ },
+ "slips": {
+  "let": {
+   "en": "Doing something with the other person's leave: させて いただきます.",
+   "ja": "相手の許しをもらってするときは「させていただきます」です。",
+   "ms": "Membuat sesuatu dengan izin: させて いただきます."
+  },
+  "glad": {
+   "en": "A soft request in writing: いただければ {幸|さいわ}いです.",
+   "ja": "書くときのやわらかい頼み方は「いただければ幸いです」です。",
+   "ms": "Permintaan lembut dalam tulisan: いただければ {幸|さいわ}いです."
+  },
+  "cannot": {
+   "en": "A polite “we can't”: かねます.",
+   "ja": "「できません」をやわらかく言うと「かねます」です。",
+   "ms": "“Tidak dapat” yang sopan: かねます."
+  },
+  "kindly": {
+   "en": "A formal request: くださいますよう、お{願|ねが}い いたします.",
+   "ja": "かたいお願いは「くださいますよう」です。",
+   "ms": "Permintaan rasmi: くださいますよう."
+  },
+  "about": {
+   "en": "Naming the subject formally: に つきましては.",
+   "ja": "話題をていねいに出すときは「につきましては」です。",
+   "ms": "Menyebut perkara secara rasmi: に つきましては."
+  },
+  "honour": {
+   "en": "What the other person kindly does: お … いただきます, ご … いただきます.",
+   "ja": "相手がしてくれることは「お〜いただく」「ご〜いただく」です。",
+   "ms": "Perbuatan pihak lain: お … いただきます, ご … いただきます."
+  },
+  "found": {
+   "en": "What you found on doing it: ましたところ.",
+   "ja": "してみてわかったことは「ましたところ」です。",
+   "ms": "Apa yang didapati setelah dibuat: ましたところ."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{説明|せつめい}させて いただきます。ご{覧|らん}いただけます。",
+   "about": {
+    "en": "What I do with your leave, and what you kindly do",
+    "ja": "「させていただきます」「お・ご〜いただきます」",
+    "ms": "Apa yang saya buat dengan izin, dan apa yang anda sudi buat"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{説明|せつめい}します → {説明|せつめい}させて いただきます ・ {休|やす}みます → {休|やす}ませて いただきます ・ {来|き}ます → お{集|あつ}まり いただきます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "させて いただきます is for things that touch the other person. For your own lunch, {食|た}べます is enough.",
+     "ja": "「させていただきます」は、相手に関係のあることに使います。何にでも使うと変です。",
+     "ms": "させて いただきます untuk perkara yang melibatkan pihak lain. Untuk makan tengah hari sendiri, {食|た}べます memadai."
+    },
+    {
+     "en": "お goes with Japanese-style words (お{待|ま}ち, お{集|あつ}まり), ご with two-kanji words (ご{参加|さんか}, ご{確認|かくにん}).",
+     "ja": "「お」は「お待ち」など、「ご」は「ご参加」「ご確認」などに付けます。",
+     "ms": "お untuk perkataan asli Jepun, ご untuk perkataan dua kanji."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "では、{説明|せつめい}",
+      "させて",
+      " いただきます。"
+     ],
+     "meaning": {
+      "en": "Then let me explain.",
+      "ja": "発表を始めます",
+      "ms": "Baiklah, izinkan saya menerangkan."
+     },
+     "wrong": [
+      [
+       "されて",
+       "let"
+      ],
+      [
+       "し‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お",
+      "{待|ま}ち",
+      " いただけます‿か。"
+     ],
+     "meaning": {
+      "en": "Could you wait, please?",
+      "ja": "電話を取り次ぎます",
+      "ms": "Boleh tunggu?"
+     },
+     "wrong": [
+      [
+       "{待|ま}って",
+       "honour"
+      ],
+      [
+       "{待|ま}つ",
+       "honour"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした}‿は、",
+      "{休|やす}ませて",
+      " いただきます。"
+     ],
+     "meaning": {
+      "en": "I'll be taking tomorrow off.",
+      "ja": "上司に言います",
+      "ms": "Esok saya bercuti."
+     },
+     "wrong": [
+      [
+       "{休|やす}まれて",
+       "let"
+      ],
+      [
+       "{休|やす}み‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ご",
+      "{参加|さんか}",
+      " いただき、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you for taking part.",
+      "ja": "会の最後に言います",
+      "ms": "Terima kasih kerana menyertai."
+     },
+     "wrong": [
+      [
+       "{参加|さんか}して",
+       "honour"
+      ],
+      [
+       "{参加|さんか}した",
+       "honour"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{後|のち}ほど、",
+      "{連絡|れんらく}させて",
+      " いただきます。"
+     ],
+     "meaning": {
+      "en": "I'll contact you later.",
+      "ja": "電話を切る前です",
+      "ms": "Saya akan menghubungi anda kemudian."
+     },
+     "wrong": [
+      [
+       "{連絡|れんらく}されて",
+       "let"
+      ],
+      [
+       "{連絡|れんらく}し‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お",
+      "{集|あつ}まり",
+      " いただき、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you for gathering here.",
+      "ja": "説明会の始めです",
+      "ms": "Terima kasih kerana berkumpul."
+     },
+     "wrong": [
+      [
+       "{集|あつ}まって",
+       "honour"
+      ],
+      [
+       "{集|あつ}まる",
+       "honour"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こちら‿の {席|せき}‿に ",
+      "{座|すわ}らせて",
+      " いただきます。"
+     ],
+     "meaning": {
+      "en": "I'll sit here, if I may.",
+      "ja": "面接で、席を勧められました",
+      "ms": "Izinkan saya duduk di sini."
+     },
+     "wrong": [
+      [
+       "{座|すわ}られて",
+       "let"
+      ],
+      [
+       "{座|すわ}り‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{無料|むりょう}‿で ご",
+      "{利用|りよう}",
+      " いただけます。"
+     ],
+     "meaning": {
+      "en": "You can use it free of charge.",
+      "ja": "図書館の案内です",
+      "ms": "Anda boleh menggunakannya secara percuma."
+     },
+     "wrong": [
+      [
+       "{利用|りよう}して",
+       "honour"
+      ],
+      [
+       "{利用|りよう}した",
+       "honour"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿で ",
+      "{終|お}わらせて",
+      " いただきます。"
+     ],
+     "meaning": {
+      "en": "With this I'll close.",
+      "ja": "発表の終わりです",
+      "ms": "Dengan ini saya menamatkannya."
+     },
+     "wrong": [
+      [
+       "{終|お}わられて",
+       "let"
+      ],
+      [
+       "{終|お}わり‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ホームページ‿で ご",
+      "{確認|かくにん}",
+      " いただけます。"
+     ],
+     "meaning": {
+      "en": "You can check it on our website.",
+      "ja": "電話で説明します",
+      "ms": "Anda boleh menyemaknya di laman web kami."
+     },
+     "wrong": [
+      [
+       "{確認|かくにん}して",
+       "honour"
+      ],
+      [
+       "{確認|かくにん}した",
+       "honour"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一|ひと}つ、",
+      "{質問|しつもん}させて",
+      " いただけます‿か。"
+     ],
+     "meaning": {
+      "en": "May I ask one question?",
+      "ja": "会議で、手を挙げます",
+      "ms": "Boleh saya bertanya satu soalan?"
+     },
+     "wrong": [
+      [
+       "{質問|しつもん}されて",
+       "let"
+      ],
+      [
+       "{質問|しつもん}し‿に",
+       "let"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{早速|さっそく} お",
+      "{返事|へんじ}",
+      " いただき、ありがとうございます。"
+     ],
+     "meaning": {
+      "en": "Thank you for replying so soon.",
+      "ja": "メールの始めです",
+      "ms": "Terima kasih atas jawapan yang cepat."
+     },
+     "wrong": [
+      [
+       "{返事|へんじ}して",
+       "honour"
+      ],
+      [
+       "{返事|へんじ}した",
+       "honour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{料金|りょうきん}に つきましては。{確認|かくにん}しましたところ。",
+   "about": {
+    "en": "Regarding, and on checking",
+    "ja": "「につきましては」「ましたところ」",
+    "ms": "Berhubung, dan setelah disemak"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{料金|りょうきん} → {料金|りょうきん}に つきましては ・ {確認|かくにん}しました → {確認|かくにん}しましたところ、…",
+   "example": 0,
+   "notes": [
+    {
+     "en": "に つきましては is the polite face of については. Said to a friend it sounds like a joke.",
+     "ja": "「につきましては」は「については」のていねいな形です。",
+     "ms": "に つきましては ialah bentuk sopan については."
+    },
+    {
+     "en": "ましたところ、… tells what came to light: {調|しら}べましたところ、{間違|まちが}いが ありました.",
+     "ja": "「ましたところ」の後ろは、してみてわかったことです。",
+     "ms": "Selepas ましたところ datang apa yang diketahui."
+    }
+   ],
+   "decoys": [
+    "を",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{料金|りょうきん}‿に ",
+      "つきましては",
+      "、こちら‿を ご{覧|らん} ください。"
+     ],
+     "meaning": {
+      "en": "As for charges, please look here.",
+      "ja": "案内の紙を見せます",
+      "ms": "Berhubung bayaran, sila lihat di sini."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{倉庫|そうこ}‿を {確認|かくにん}しました",
+      "ところ",
+      "、{在庫|ざいこ}‿が ありました。"
+     ],
+     "meaning": {
+      "en": "On checking the warehouse, we found some in stock.",
+      "ja": "客に返事をします",
+      "ms": "Setelah menyemak gudang, stoknya ada."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{納期|のうき}‿に ",
+      "つきましては",
+      "、{後|のち}ほど お{知|し}らせします。"
+     ],
+     "meaning": {
+      "en": "We will tell you later about delivery.",
+      "ja": "まだ決まっていません",
+      "ms": "Berhubung penghantaran, kami akan maklumkan kemudian."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{調|しら}べました",
+      "ところ",
+      "、{弊社|へいしゃ}‿の {間違|まちが}い‿でした。"
+     ],
+     "meaning": {
+      "en": "On looking into it, we found the mistake was ours.",
+      "ja": "原因がわかりました",
+      "ms": "Setelah disiasat, kesilapan itu daripada kami."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{場所|ばしょ}‿に ",
+      "つきましては",
+      "、{変更|へんこう}‿は ありません。"
+     ],
+     "meaning": {
+      "en": "There is no change about the place.",
+      "ja": "時間だけが変わりました",
+      "ms": "Berhubung tempat, tiada perubahan."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電話|でんわ}‿を かけました",
+      "ところ",
+      "、{不在|ふざい}‿でした。"
+     ],
+     "meaning": {
+      "en": "I phoned, but they were out.",
+      "ja": "上司に報告します",
+      "ms": "Saya menelefon, tetapi dia tiada."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{支払|しはら}い‿に ",
+      "つきましては",
+      "、{別|べつ}‿の {紙|かみ}‿に {書|か}いて あります。"
+     ],
+     "meaning": {
+      "en": "Payment is explained on a separate sheet.",
+      "ja": "商品といっしょに入っていました",
+      "ms": "Berhubung bayaran, ada pada helaian berasingan."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{担当者|たんとうしゃ}‿に {聞|き}きました",
+      "ところ",
+      "、{明日|あした} {届|とど}くそうです。"
+     ],
+     "meaning": {
+      "en": "I asked the person in charge, and it seems it will arrive tomorrow.",
+      "ja": "荷物について答えます",
+      "ms": "Saya bertanya pegawai berkenaan, katanya ia sampai esok."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今回|こんかい}‿の {件|けん}‿に ",
+      "つきましては",
+      "、お{詫|わ}び いたします。"
+     ],
+     "meaning": {
+      "en": "We apologise regarding this matter.",
+      "ja": "客に手紙を書きます",
+      "ms": "Berhubung perkara ini, kami memohon maaf."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{見本|みほん}‿を {送|おく}りました",
+      "ところ",
+      "、{注文|ちゅうもん}‿が {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "We sent a sample, and an order came.",
+      "ja": "営業の報告です",
+      "ms": "Kami menghantar contoh, lalu pesanan diterima."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{後任|こうにん}‿に ",
+      "つきましては",
+      "、{来週|らいしゅう} ご{紹介|しょうかい}します。"
+     ],
+     "meaning": {
+      "en": "I'll introduce my successor next week.",
+      "ja": "異動の挨拶です",
+      "ms": "Pengganti saya akan diperkenalkan minggu depan."
+     },
+     "wrong": [
+      [
+       "かけては",
+       "about"
+      ],
+      [
+       "{際|さい}しては",
+       "about"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{箱|はこ}‿を {開|あ}けました",
+      "ところ",
+      "、{皿|さら}‿が {割|わ}れて いました。"
+     ],
+     "meaning": {
+      "en": "When I opened the box, a plate was broken.",
+      "ja": "店に電話します",
+      "ms": "Apabila kotak dibuka, sebiji pinggan sudah pecah."
+     },
+     "wrong": [
+      [
+       "あげく",
+       "found"
+      ],
+      [
+       "ついでに",
+       "found"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "いただければ {幸|さいわ}いです。いたしかねます。",
+   "about": {
+    "en": "Asking and refusing, softly",
+    "ja": "「いただければ幸いです」「かねます」「くださいますよう」",
+    "ms": "Meminta dan menolak dengan lembut"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{送|おく}ります → {送|おく}って いただければ {幸|さいわ}いです ・ {答|こた}えます → お{答|こた}えしかねます ・ {確認|かくにん} → ご{確認|かくにん}くださいますよう",
+   "example": 0,
+   "notes": [
+    {
+     "en": "かねます is a soft no. かねません is a different word: “might well (do something bad)”.",
+     "ja": "「かねます」は「できない」、「かねません」は「悪いことが起こるかもしれない」です。",
+     "ms": "かねます ialah penolakan lembut. かねません pula bermaksud “mungkin (berlaku perkara buruk)”."
+    },
+    {
+     "en": "Give a reason or another way after かねます; a bare refusal feels cold.",
+     "ja": "「かねます」の後に、理由やほかの方法を言うと、やさしく聞こえます。",
+     "ms": "Selepas かねます, beri sebab atau cara lain."
+    }
+   ],
+   "decoys": [
+    "と",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{見本|みほん}‿を ",
+      "{送|おく}って いただければ",
+      " {幸|さいわ}いです。"
+     ],
+     "meaning": {
+      "en": "I'd be grateful if you'd send a sample.",
+      "ja": "メールで頼みます",
+      "ms": "Saya amat menghargai jika contoh dihantar."
+     },
+     "wrong": [
+      [
+       "{送|おく}らなければ",
+       "glad"
+      ],
+      [
+       "{送|おく}って しまえば",
+       "glad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {質問|しつもん}‿には、お{答|こた}えし",
+      "かねます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'm afraid I can't answer that question.",
+      "ja": "記者に言います",
+      "ms": "Maaf, saya tidak dapat menjawab soalan itu."
+     },
+     "wrong": [
+      [
+       "すぎます",
+       "cannot"
+      ],
+      [
+       "{続|つづ}けます",
+       "cannot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ご{確認|かくにん}ください",
+      "ます‿よう",
+      "、お{願|ねが}い いたします。"
+     ],
+     "meaning": {
+      "en": "We kindly ask you to check.",
+      "ja": "書類を送りました",
+      "ms": "Kami memohon agar anda menyemaknya."
+     },
+     "wrong": [
+      [
+       "ますから",
+       "kindly"
+      ],
+      [
+       "ますので",
+       "kindly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{返事|へんじ}‿を ",
+      "いただければ",
+      " {幸|さいわ}いです。"
+     ],
+     "meaning": {
+      "en": "I'd be glad of a reply.",
+      "ja": "メールの最後です",
+      "ms": "Saya amat menghargai jawapan anda."
+     },
+     "wrong": [
+      [
+       "もらわなければ",
+       "glad"
+      ],
+      [
+       "いただかなければ",
+       "glad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {値段|ねだん}‿では、お{引|ひ}き{受|う}けし",
+      "かねます",
+      "。"
+     ],
+     "meaning": {
+      "en": "We can't take it on at this price.",
+      "ja": "交渉をしています",
+      "ms": "Kami tidak dapat menerimanya pada harga ini."
+     },
+     "wrong": [
+      [
+       "すぎます",
+       "cannot"
+      ],
+      [
+       "{始|はじ}めます",
+       "cannot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{期限|きげん}‿までに お{支払|しはら}いください",
+      "ます‿よう",
+      "、お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Please be so kind as to pay by the deadline.",
+      "ja": "請求書の文です",
+      "ms": "Mohon bayar sebelum tarikh akhir."
+     },
+     "wrong": [
+      [
+       "ますから",
+       "kindly"
+      ],
+      [
+       "ますので",
+       "kindly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日程|にってい}‿を ",
+      "{変更|へんこう}して いただければ",
+      " {幸|さいわ}いです。"
+     ],
+     "meaning": {
+      "en": "I'd be grateful if the date could be changed.",
+      "ja": "急な用ができました",
+      "ms": "Saya amat menghargai jika tarikh diubah."
+     },
+     "wrong": [
+      [
+       "{変更|へんこう}しなければ",
+       "glad"
+      ],
+      [
+       "{変更|へんこう}して しまえば",
+       "glad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{私|わたし}‿では わかり",
+      "かねます‿",
+      "ので、{担当者|たんとうしゃ}‿に {取|と}り{次|つ}ぎます。"
+     ],
+     "meaning": {
+      "en": "I'm not able to say, so I'll pass you to the person in charge.",
+      "ja": "電話で、難しいことを聞かれました",
+      "ms": "Saya tidak pasti, jadi saya sambungkan kepada pegawai berkenaan."
+     },
+     "wrong": [
+      [
+       "{始|はじ}めます",
+       "cannot"
+      ],
+      [
+       "{続|つづ}けます",
+       "cannot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ご{了承|りょうしょう}ください",
+      "ます‿よう",
+      "、お{願|ねが}い いたします。"
+     ],
+     "meaning": {
+      "en": "We ask for your understanding.",
+      "ja": "工事のお知らせです",
+      "ms": "Kami memohon kefahaman anda."
+     },
+     "wrong": [
+      [
+       "ますから",
+       "kindly"
+      ],
+      [
+       "ますので",
+       "kindly"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ご{意見|いけん}‿を ",
+      "{聞|き}かせて いただければ",
+      " {幸|さいわ}いです。"
+     ],
+     "meaning": {
+      "en": "I'd be glad to hear your views.",
+      "ja": "新しい商品を送ります",
+      "ms": "Saya amat menghargai pandangan anda."
+     },
+     "wrong": [
+      [
+       "{聞|き}いて しまえば",
+       "glad"
+      ],
+      [
+       "{聞|き}かせなければ",
+       "glad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{返品|へんぴん}‿は、いたし",
+      "かねます",
+      "。"
+     ],
+     "meaning": {
+      "en": "We are unable to accept returns.",
+      "ja": "店の紙に書いてあります",
+      "ms": "Kami tidak dapat menerima pemulangan."
+     },
+     "wrong": [
+      [
+       "すぎます",
+       "cannot"
+      ],
+      [
+       "{続|つづ}けます",
+       "cannot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{体|からだ}‿を {大切|たいせつ}‿に してください",
+      "ます‿よう",
+      "、お{願|ねが}い {申|もう}し{上|あ}げます。"
+     ],
+     "meaning": {
+      "en": "Please do take good care of yourself.",
+      "ja": "手紙の終わりです",
+      "ms": "Jagalah kesihatan anda."
+     },
+     "wrong": [
+      [
+       "ますから",
+       "kindly"
+      ],
+      [
+       "ますので",
+       "kindly"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{会社|かいしゃ}の {電話|でんわ}の {言葉|ことば}",
+   "about": {
+    "en": "The words of the office phone",
+    "ja": "会社の電話のことば",
+    "ms": "Kata-kata telefon pejabat"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{御社|おんしゃ} ⇔ {弊社|へいしゃ} ・ ご{覧|らん} ください ⇔ {拝見|はいけん}します ・ {取|と}り{次|つ}ぎます ・ {折|お}り{返|かえ}します ・ {承|うけたまわ}ります ・ {承知|しょうち}しました",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{御社|おんしゃ} lifts the other company, {弊社|へいしゃ} lowers your own. {御社|おんしゃ} is for talking; letters often use {貴社|きしゃ}.",
+     "ja": "相手の会社は「御社」、自分の会社は「弊社」です。",
+     "ms": "{御社|おんしゃ} meninggikan syarikat lain, {弊社|へいしゃ} merendahkan syarikat sendiri."
+    },
+    {
+     "en": "To a customer say {承知|しょうち}しました or かしこまりました, not わかりました.",
+     "ja": "客には「承知しました」と言います。",
+     "ms": "Kepada pelanggan, sebut {承知|しょうち}しました."
+    }
+   ],
+   "decoys": [
+    "や",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{申|もう}し{訳|わけ}ございません。{木村|きむら}‿は ただいま ",
+      "{外出|がいしゅつ}",
+      "して おります。"
+     ],
+     "meaning": {
+      "en": "I'm sorry, Kimura is out at the moment.",
+      "ja": "三時に会社へ戻ります",
+      "ms": "Maaf, Kimura sedang keluar."
+     },
+     "wrong": [
+      [
+       "{出荷|しゅっか}",
+       "word"
+      ],
+      [
+       "{同封|どうふう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone calls for Kimura, who has gone to see a client.",
+      "ja": "木村さんは、客の所へ行っています。",
+      "ms": "Seseorang menelefon Kimura yang pergi berjumpa pelanggan."
+     }
+    },
+    {
+     "gap": [
+      "{戻|もど}りましたら、",
+      "{折|お}り{返|かえ}し",
+      " お{電話|でんわ}します。"
+     ],
+     "meaning": {
+      "en": "He'll call you back when he returns.",
+      "ja": "こちらから電話します",
+      "ms": "Dia akan menelefon semula apabila kembali."
+     },
+     "wrong": [
+      [
+       "{取|と}り{急|いそ}ぎ",
+       "word"
+      ],
+      [
+       "{追|お}って",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The person they want is out.",
+      "ja": "相手の話したい人がいません。",
+      "ms": "Orang yang dicari tiada."
+     }
+    },
+    {
+     "gap": [
+      "はい、",
+      "{承知|しょうち}",
+      "しました。{明日|あした} お{送|おく}りします。"
+     ],
+     "meaning": {
+      "en": "Certainly. I'll send it tomorrow.",
+      "ja": "頼まれたことを受けます",
+      "ms": "Baik, faham. Saya akan hantar esok."
+     },
+     "wrong": [
+      [
+       "{催促|さいそく}",
+       "word"
+      ],
+      [
+       "{交渉|こうしょう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A client asks you to send papers.",
+      "ja": "客に、書類を頼まれました。",
+      "ms": "Pelanggan meminta anda menghantar dokumen."
+     }
+    },
+    {
+     "gap": [
+      "ただいま、{担当|たんとう}‿の {者|もの}‿に ",
+      "{取|と}り{次|つ}ぎます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll put you through to the person in charge now.",
+      "ja": "電話を回します",
+      "ms": "Saya akan sambungkan kepada pegawai berkenaan."
+     },
+     "wrong": [
+      [
+       "{立|た}て{替|か}えます",
+       "word"
+      ],
+      [
+       "{差|さ}し{控|ひか}えます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A caller asks for the sales section.",
+      "ja": "営業の人と話したいという電話です。",
+      "ms": "Pemanggil mahu bercakap dengan bahagian jualan."
+     }
+    },
+    {
+     "gap": [
+      "この {件|けん}‿は、{社内|しゃない}‿で ",
+      "{検討|けんとう}",
+      "させて ください。"
+     ],
+     "meaning": {
+      "en": "Please let us think this over in the company.",
+      "ja": "すぐには決められません",
+      "ms": "Izinkan kami mempertimbangkannya dalam syarikat."
+     },
+     "wrong": [
+      [
+       "{発送|はっそう}",
+       "word"
+      ],
+      [
+       "{入金|にゅうきん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The offer is interesting, but you can't decide alone.",
+      "ja": "いい話ですが、一人では決められません。",
+      "ms": "Tawaran menarik, tetapi anda tidak boleh memutuskan sendiri."
+     }
+    },
+    {
+     "gap": [
+      "この たび‿は、{大変|たいへん} ",
+      "{申|もう}し{訳|わけ}",
+      "ございません。"
+     ],
+     "meaning": {
+      "en": "We are terribly sorry about this.",
+      "ja": "間違いを謝ります",
+      "ms": "Kami benar-benar memohon maaf."
+     },
+     "wrong": [
+      [
+       "お{世話|せわ}",
+       "word"
+      ],
+      [
+       "ご{覧|らん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You sent the wrong goods.",
+      "ja": "違う商品を送ってしまいました。",
+      "ms": "Anda tersilap menghantar barang."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{弊社|へいしゃ}‿",
+      "の {新|あたら}しい カタログ‿を お{送|おく}りします。"
+     ],
+     "meaning": {
+      "en": "We'll send you our new catalogue.",
+      "ja": "自分の会社のことです",
+      "ms": "Kami akan menghantar katalog baharu kami."
+     },
+     "wrong": [
+      [
+       "{御社|おんしゃ}",
+       "word"
+      ],
+      [
+       "{他社|たしゃ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A client asks what you sell.",
+      "ja": "客に、何を売っているか聞かれました。",
+      "ms": "Pelanggan bertanya apa yang anda jual."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{納期|のうき}‿",
+      "は いつ‿ですか。"
+     ],
+     "meaning": {
+      "en": "When is the delivery date?",
+      "ja": "いつまでに渡すか聞きます",
+      "ms": "Bilakah tarikh akhir penghantaran?"
+     },
+     "wrong": [
+      [
+       "{内線|ないせん}",
+       "word"
+      ],
+      [
+       "{来客|らいきゃく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You've taken a big order.",
+      "ja": "大きい注文を受けました。",
+      "ms": "Anda menerima pesanan besar."
+     }
+    },
+    {
+     "gap": [
+      "この {仕事|しごと}‿を、ぜひ {御社|おんしゃ}‿に ",
+      "{依頼|いらい}",
+      "したい‿です。"
+     ],
+     "meaning": {
+      "en": "We'd very much like to ask your company to do this job.",
+      "ja": "仕事を頼みます",
+      "ms": "Kami ingin meminta syarikat anda melakukan kerja ini."
+     },
+     "wrong": [
+      [
+       "{謝罪|しゃざい}",
+       "word"
+      ],
+      [
+       "{異動|いどう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You've found just the right company.",
+      "ja": "ちょうどいい会社を見つけました。",
+      "ms": "Anda menemui syarikat yang sesuai."
+     }
+    },
+    {
+     "gap": [
+      "{領収書|りょうしゅうしょ}‿の ",
+      "{控|ひか}え‿",
+      "は、{残|のこ}して おいて ください。"
+     ],
+     "meaning": {
+      "en": "Please keep a copy of the receipt.",
+      "ja": "後で必要になるかもしれません",
+      "ms": "Sila simpan salinan resit."
+     },
+     "wrong": [
+      [
+       "{宛先|あてさき}",
+       "word"
+      ],
+      [
+       "{速達|そくたつ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A new colleague is about to throw a copy away.",
+      "ja": "新しい社員が、書類を捨てようとしています。",
+      "ms": "Rakan baharu hampir membuang salinan."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "あいにく",
+      "、その {日|ひ}‿は {予定|よてい}‿が あります。"
+     ],
+     "meaning": {
+      "en": "Unfortunately I have something on that day.",
+      "ja": "誘いを断ります",
+      "ms": "Malangnya, saya ada urusan pada hari itu."
+     },
+     "wrong": [
+      [
+       "{何卒|なにとぞ}",
+       "word"
+      ],
+      [
+       "{後|のち}ほど",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone suggests a day you can't do.",
+      "ja": "都合の悪い日を言われました。",
+      "ms": "Seseorang mencadangkan hari yang anda tidak lapang."
+     }
+    },
+    {
+     "gap": [
+      "{同|おな}じ {間違|まちが}い‿の ",
+      "{再発|さいはつ}‿",
+      "を {防|ふせ}ぎます。"
+     ],
+     "meaning": {
+      "en": "We'll prevent the same mistake happening again.",
+      "ja": "二度と起こらないようにします",
+      "ms": "Kami akan mengelakkan kesilapan yang sama berulang."
+     },
+     "wrong": [
+      [
+       "{成立|せいりつ}",
+       "word"
+      ],
+      [
+       "{来訪|らいほう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your boss asks what you'll do now.",
+      "ja": "上司に、これからどうするか聞かれました。",
+      "ms": "Bos bertanya tindakan anda selepas ini."
+     }
+    }
+   ]
+  }
+ ]
+}

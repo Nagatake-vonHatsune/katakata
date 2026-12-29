@@ -122,6 +122,7 @@ export function verbForms(masu, rules) {
     casual: [te + 'る', te + 'た', te + 'ない', ...['', 'う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
     prohibit: none ? [] : [dict + 'な'],
     join: [stem], // 調査し、 あり、
+    neba: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ねば'],
     zaru: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ざる'],
     formal: [stem + 'まして', stem + 'ましたら', stem + 'ますれば'],
   };

@@ -1,0 +1,2205 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c31",
+  "chapter": 31,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{町|まち}‿が {変|か}わり‿つつ あります",
+    "ja": "変わる社会・町の話",
+    "ms": "Masyarakat yang berubah"
+  },
+  "can": {
+    "en": "Describe how a town, a job or a family has changed over the years, link one change to another, and follow an article about an ageing area.",
+    "ja": "町や仕事、家族がどう変わってきたかを話し、変化と変化の関係を説明し、高齢化についての記事を読むことができます。",
+    "ms": "Menerangkan bagaimana sebuah bandar, pekerjaan atau keluarga berubah dari tahun ke tahun, mengaitkan satu perubahan dengan yang lain, dan memahami rencana tentang kawasan yang semakin menua."
+  },
+  "cards": [
+    {
+      "id": "ja-c31-001",
+      "text": "{人口|じんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "population",
+        "ja": "その国や町に住んでいる人の数",
+        "ms": "jumlah penduduk"
+      }
+    },
+    {
+      "id": "ja-c31-002",
+      "text": "{減少|げんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "decrease, decline",
+        "ja": "数や量が少なくなること",
+        "ms": "penurunan, pengurangan"
+      },
+      "note": {
+        "en": "Add します: {減少|げんしょう}します.",
+        "ja": "「{減少|げんしょう}します」と使います。",
+        "ms": "Tambah します: {減少|げんしょう}します."
+      }
+    },
+    {
+      "id": "ja-c31-003",
+      "text": "{増加|ぞうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "increase",
+        "ja": "数や量が多くなること",
+        "ms": "pertambahan, peningkatan"
+      },
+      "note": {
+        "en": "Add します: {増加|ぞうか}します.",
+        "ja": "「{増加|ぞうか}します」と使います。",
+        "ms": "Tambah します: {増加|ぞうか}します."
+      }
+    },
+    {
+      "id": "ja-c31-004",
+      "text": "{少子化|しょうしか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a falling number of children",
+        "ja": "生まれる子どもが少なくなること",
+        "ms": "kekurangan anak (kadar kelahiran menurun)"
+      }
+    },
+    {
+      "id": "ja-c31-005",
+      "text": "{出生率|しゅっしょうりつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "birth rate",
+        "ja": "一年に子どもがどのぐらい生まれるか",
+        "ms": "kadar kelahiran"
+      },
+      "note": {
+        "en": "Read しゅっしょうりつ; many people also say しゅっせいりつ.",
+        "ja": "「しゅっせいりつ」と読む人も多いです。",
+        "ms": "Dibaca しゅっしょうりつ; ramai juga menyebut しゅっせいりつ."
+      }
+    },
+    {
+      "id": "ja-c31-006",
+      "text": "{寿命|じゅみょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life span",
+        "ja": "生まれてから死ぬまでの長さ",
+        "ms": "jangka hayat"
+      }
+    },
+    {
+      "id": "ja-c31-007",
+      "text": "{層|そう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "layer, group in society",
+        "ja": "年齢や収入などで分けた人の集まり",
+        "ms": "lapisan, golongan"
+      }
+    },
+    {
+      "id": "ja-c31-008",
+      "text": "{世帯|せたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "household",
+        "ja": "いっしょに住んで、家計が同じ人たち",
+        "ms": "isi rumah"
+      }
+    },
+    {
+      "id": "ja-c31-009",
+      "text": "{独身|どくしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "single, not married",
+        "ja": "結婚していないこと",
+        "ms": "bujang"
+      }
+    },
+    {
+      "id": "ja-c31-010",
+      "text": "{単身赴任|たんしんふにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "working away from one's family",
+        "ja": "家族と離れて、一人で別の町へ転勤すること",
+        "ms": "bertugas jauh tanpa keluarga"
+      }
+    },
+    {
+      "id": "ja-c31-011",
+      "text": "{共働|ともばたら}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "both partners working",
+        "ja": "夫も妻も働いていること",
+        "ms": "suami isteri sama-sama bekerja"
+      }
+    },
+    {
+      "id": "ja-c31-012",
+      "text": "{主婦|しゅふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "housewife",
+        "ja": "家の仕事をする女の人",
+        "ms": "suri rumah"
+      }
+    },
+    {
+      "id": "ja-c31-013",
+      "text": "{保育|ほいく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "childcare",
+        "ja": "小さい子どもを預かって、世話をすること",
+        "ms": "penjagaan kanak-kanak"
+      }
+    },
+    {
+      "id": "ja-c31-014",
+      "text": "{介護|かいご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nursing care (for the old or sick)",
+        "ja": "高齢の人や病気の人の生活を助けること",
+        "ms": "penjagaan warga emas atau pesakit"
+      },
+      "note": {
+        "en": "Add します: {介護|かいご}します.",
+        "ja": "「{介護|かいご}します」と使います。",
+        "ms": "Tambah します: {介護|かいご}します."
+      }
+    },
+    {
+      "id": "ja-c31-015",
+      "text": "{施設|しせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "facility, institution",
+        "ja": "みんなのために作った建物や場所",
+        "ms": "kemudahan, institusi"
+      }
+    },
+    {
+      "id": "ja-c31-016",
+      "text": "{福祉|ふくし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "welfare",
+        "ja": "みんなが安心して生活できるように助けること",
+        "ms": "kebajikan"
+      }
+    },
+    {
+      "id": "ja-c31-017",
+      "text": "{年代|ねんだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "age group, generation; the … s",
+        "ja": "年齢や時代を、十年ぐらいで分けたもの",
+        "ms": "golongan umur; dekad"
+      }
+    },
+    {
+      "id": "ja-c31-018",
+      "text": "{世|よ}の{中|なか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the world, society",
+        "ja": "人々が生活している社会",
+        "ms": "dunia, masyarakat"
+      }
+    },
+    {
+      "id": "ja-c31-019",
+      "text": "{現象|げんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "phenomenon",
+        "ja": "目に見えて起こっていること",
+        "ms": "fenomena"
+      }
+    },
+    {
+      "id": "ja-c31-020",
+      "text": "{傾向|けいこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tendency, trend",
+        "ja": "だいたいそうなることが多いということ",
+        "ms": "kecenderungan"
+      }
+    },
+    {
+      "id": "ja-c31-021",
+      "text": "{変化|へんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "change",
+        "ja": "前とちがうようになること",
+        "ms": "perubahan"
+      },
+      "note": {
+        "en": "Add します: {変化|へんか}します.",
+        "ja": "「{変化|へんか}します」と使います。",
+        "ms": "Tambah します: {変化|へんか}します."
+      }
+    },
+    {
+      "id": "ja-c31-022",
+      "text": "{動|うご}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "movement, trend",
+        "ja": "社会や人が動いていくようす",
+        "ms": "pergerakan, perkembangan"
+      }
+    },
+    {
+      "id": "ja-c31-023",
+      "text": "{流|なが}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "flow, current",
+        "ja": "水や時代が進んでいく方向",
+        "ms": "aliran"
+      }
+    },
+    {
+      "id": "ja-c31-024",
+      "text": "{流行|りゅうこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fashion, being in fashion",
+        "ja": "今、多くの人が好きで、していること",
+        "ms": "fesyen, trend"
+      },
+      "note": {
+        "en": "Add します: {流行|りゅうこう}します.",
+        "ja": "「{流行|りゅうこう}します」と使います。",
+        "ms": "Tambah します: {流行|りゅうこう}します."
+      }
+    },
+    {
+      "id": "ja-c31-025",
+      "text": "{時代遅|じだいおく}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "out of date",
+        "ja": "今の時代に合わないこと",
+        "ms": "ketinggalan zaman"
+      }
+    },
+    {
+      "id": "ja-c31-026",
+      "text": "{過疎|かそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "depopulation",
+        "ja": "人が減りすぎて、生活が難しくなること",
+        "ms": "kekurangan penduduk (luar bandar)"
+      }
+    },
+    {
+      "id": "ja-c31-027",
+      "text": "{農村|のうそん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farming village",
+        "ja": "農業をしている人が多い村",
+        "ms": "kampung petani"
+      }
+    },
+    {
+      "id": "ja-c31-028",
+      "text": "{農家|のうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farmer, farming household",
+        "ja": "米や野菜を作って生活している家",
+        "ms": "petani, keluarga petani"
+      }
+    },
+    {
+      "id": "ja-c31-029",
+      "text": "{農業|のうぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "farming, agriculture",
+        "ja": "米や野菜を作る仕事",
+        "ms": "pertanian"
+      }
+    },
+    {
+      "id": "ja-c31-030",
+      "text": "{漁業|ぎょぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fishing industry",
+        "ja": "魚をとる仕事",
+        "ms": "perikanan"
+      }
+    },
+    {
+      "id": "ja-c31-031",
+      "text": "{工業|こうぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "manufacturing industry",
+        "ja": "工場で物を作る仕事",
+        "ms": "perindustrian"
+      }
+    },
+    {
+      "id": "ja-c31-032",
+      "text": "{産業|さんぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "industry",
+        "ja": "国や町の経済を支える仕事",
+        "ms": "industri"
+      }
+    },
+    {
+      "id": "ja-c31-033",
+      "text": "{商業|しょうぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "commerce, trade",
+        "ja": "物を売ったり買ったりする仕事",
+        "ms": "perdagangan"
+      }
+    },
+    {
+      "id": "ja-c31-034",
+      "text": "{職業|しょくぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "occupation",
+        "ja": "生活のためにしている仕事",
+        "ms": "pekerjaan"
+      }
+    },
+    {
+      "id": "ja-c31-035",
+      "text": "{職人|しょくにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "craftsman, skilled worker",
+        "ja": "手を使って、いい物を作る仕事の人",
+        "ms": "tukang mahir"
+      }
+    },
+    {
+      "id": "ja-c31-036",
+      "text": "{労働|ろうどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "labour, work",
+        "ja": "体や頭を使って働くこと",
+        "ms": "buruh, kerja"
+      }
+    },
+    {
+      "id": "ja-c31-037",
+      "text": "{人手|ひとで}",
+      "pos": "noun",
+      "meaning": {
+        "en": "workers, hands",
+        "ja": "働く人",
+        "ms": "tenaga kerja"
+      }
+    },
+    {
+      "id": "ja-c31-038",
+      "text": "{不足|ふそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shortage",
+        "ja": "足りないこと",
+        "ms": "kekurangan"
+      },
+      "note": {
+        "en": "Add します: {不足|ふそく}します.",
+        "ja": "「{不足|ふそく}します」と使います。",
+        "ms": "Tambah します: {不足|ふそく}します."
+      }
+    },
+    {
+      "id": "ja-c31-039",
+      "text": "{移民|いみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "immigrant, immigration",
+        "ja": "ほかの国へ移って住む人",
+        "ms": "pendatang, imigrasi"
+      }
+    },
+    {
+      "id": "ja-c31-040",
+      "text": "{移住|いじゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "moving to live elsewhere",
+        "ja": "ほかの土地へ移って、そこで暮らすこと",
+        "ms": "penghijrahan"
+      },
+      "note": {
+        "en": "Add します: {移住|いじゅう}します.",
+        "ja": "「{移住|いじゅう}します」と使います。",
+        "ms": "Tambah します: {移住|いじゅう}します."
+      }
+    },
+    {
+      "id": "ja-c31-041",
+      "text": "{失業|しつぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "unemployment",
+        "ja": "仕事をなくすこと",
+        "ms": "pengangguran"
+      },
+      "note": {
+        "en": "Add します: {失業|しつぎょう}します.",
+        "ja": "「{失業|しつぎょう}します」と使います。",
+        "ms": "Tambah します: {失業|しつぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c31-042",
+      "text": "{貧困|ひんこん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "poverty",
+        "ja": "お金がなくて、生活が苦しいこと",
+        "ms": "kemiskinan"
+      }
+    },
+    {
+      "id": "ja-c31-043",
+      "text": "{格差|かくさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gap, disparity",
+        "ja": "収入や生活のちがいが大きいこと",
+        "ms": "jurang"
+      }
+    },
+    {
+      "id": "ja-c31-044",
+      "text": "{地元|じもと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's local area, home town",
+        "ja": "自分が生まれたり住んだりしている土地",
+        "ms": "kawasan sendiri, tempat asal"
+      }
+    },
+    {
+      "id": "ja-c31-045",
+      "text": "{空|あ}き{家|や}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vacant house",
+        "ja": "だれも住んでいない家",
+        "ms": "rumah kosong"
+      }
+    },
+    {
+      "id": "ja-c31-046",
+      "text": "{店主|てんしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shop owner",
+        "ja": "店の主人",
+        "ms": "tuan punya kedai"
+      }
+    },
+    {
+      "id": "ja-c31-047",
+      "text": "{跡継|あとつ}ぎ",
+      "pos": "noun",
+      "meaning": {
+        "en": "successor (to a family business)",
+        "ja": "親の店や仕事を受け継ぐ人",
+        "ms": "pewaris perniagaan keluarga"
+      }
+    },
+    {
+      "id": "ja-c31-048",
+      "text": "{昭和|しょうわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Showa era (1926–1989)",
+        "ja": "1926年から1989年までの時代",
+        "ms": "era Showa (1926–1989)"
+      }
+    },
+    {
+      "id": "ja-c31-049",
+      "text": "{平成|へいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Heisei era (1989–2019)",
+        "ja": "1989年から2019年までの時代",
+        "ms": "era Heisei (1989–2019)"
+      }
+    },
+    {
+      "id": "ja-c31-050",
+      "text": "{世紀|せいき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "century",
+        "ja": "百年を一つと数える時代",
+        "ms": "abad"
+      }
+    },
+    {
+      "id": "ja-c31-051",
+      "text": "{戦後|せんご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "after the war, the postwar years",
+        "ja": "戦争が終わった後の時代",
+        "ms": "selepas perang"
+      }
+    },
+    {
+      "id": "ja-c31-052",
+      "text": "{発展|はってん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "development, growth",
+        "ja": "もっといい状態へ大きく進むこと",
+        "ms": "pembangunan, kemajuan"
+      },
+      "note": {
+        "en": "Add します: {発展|はってん}します.",
+        "ja": "「{発展|はってん}します」と使います。",
+        "ms": "Tambah します: {発展|はってん}します."
+      }
+    },
+    {
+      "id": "ja-c31-053",
+      "text": "{発達|はったつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "development (of technology, the body)",
+        "ja": "技術や体が、よりよく進んでいくこと",
+        "ms": "perkembangan"
+      },
+      "note": {
+        "en": "Add します: {発達|はったつ}します.",
+        "ja": "「{発達|はったつ}します」と使います。",
+        "ms": "Tambah します: {発達|はったつ}します."
+      },
+      "near": [
+        "{発展|はってん}"
+      ]
+    },
+    {
+      "id": "ja-c31-054",
+      "text": "{成長|せいちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "growth",
+        "ja": "大きくなること。育つこと",
+        "ms": "pertumbuhan"
+      },
+      "note": {
+        "en": "Add します: {成長|せいちょう}します.",
+        "ja": "「{成長|せいちょう}します」と使います。",
+        "ms": "Tambah します: {成長|せいちょう}します."
+      }
+    },
+    {
+      "id": "ja-c31-055",
+      "text": "{経済成長|けいざいせいちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "economic growth",
+        "ja": "国の経済が大きくなること",
+        "ms": "pertumbuhan ekonomi"
+      }
+    },
+    {
+      "id": "ja-c31-056",
+      "text": "{拡大|かくだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "expansion",
+        "ja": "広がって、大きくなること",
+        "ms": "peluasan"
+      },
+      "note": {
+        "en": "Add します: {拡大|かくだい}します.",
+        "ja": "「{拡大|かくだい}します」と使います。",
+        "ms": "Tambah します: {拡大|かくだい}します."
+      }
+    },
+    {
+      "id": "ja-c31-057",
+      "text": "{縮小|しゅくしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reduction in size",
+        "ja": "小さくなること。小さくすること",
+        "ms": "pengecilan"
+      },
+      "note": {
+        "en": "Add します: {縮小|しゅくしょう}します.",
+        "ja": "「{縮小|しゅくしょう}します」と使います。",
+        "ms": "Tambah します: {縮小|しゅくしょう}します."
+      }
+    },
+    {
+      "id": "ja-c31-058",
+      "text": "{低下|ていか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fall, decline",
+        "ja": "低くなること",
+        "ms": "penurunan"
+      },
+      "note": {
+        "en": "Add します: {低下|ていか}します.",
+        "ja": "「{低下|ていか}します」と使います。",
+        "ms": "Tambah します: {低下|ていか}します."
+      }
+    },
+    {
+      "id": "ja-c31-059",
+      "text": "{上昇|じょうしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rise",
+        "ja": "上がること",
+        "ms": "kenaikan"
+      },
+      "note": {
+        "en": "Add します: {上昇|じょうしょう}します.",
+        "ja": "「{上昇|じょうしょう}します」と使います。",
+        "ms": "Tambah します: {上昇|じょうしょう}します."
+      }
+    },
+    {
+      "id": "ja-c31-060",
+      "text": "{水準|すいじゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "level, standard",
+        "ja": "質や程度の高さ",
+        "ms": "tahap, taraf"
+      }
+    },
+    {
+      "id": "ja-c31-061",
+      "text": "{役目|やくめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "role, duty",
+        "ja": "その人がしなければならないこと",
+        "ms": "tugas, peranan"
+      }
+    },
+    {
+      "id": "ja-c31-062",
+      "text": "{生|い}きがい",
+      "pos": "noun",
+      "meaning": {
+        "en": "something to live for",
+        "ja": "生きていてよかったと思えること",
+        "ms": "sesuatu yang memberi makna hidup"
+      }
+    },
+    {
+      "id": "ja-c31-063",
+      "text": "{居場所|いばしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a place where one belongs",
+        "ja": "安心して、自分でいられる場所",
+        "ms": "tempat untuk berasa diterima"
+      }
+    },
+    {
+      "id": "ja-c31-064",
+      "text": "{孤独|こどく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "loneliness, being alone",
+        "ja": "一人ぼっちで、頼る人がいないこと",
+        "ms": "kesunyian, bersendirian"
+      }
+    },
+    {
+      "id": "ja-c31-065",
+      "text": "{絆|きずな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bond",
+        "ja": "人と人との強いつながり",
+        "ms": "ikatan"
+      },
+      "near": [
+        "つながり"
+      ]
+    },
+    {
+      "id": "ja-c31-066",
+      "text": "つながり",
+      "pos": "noun",
+      "meaning": {
+        "en": "connection, tie",
+        "ja": "人と人がつながっていること",
+        "ms": "hubungan, pertalian"
+      },
+      "near": [
+        "{絆|きずな}"
+      ]
+    },
+    {
+      "id": "ja-c31-067",
+      "text": "{暮|く}らし",
+      "pos": "noun",
+      "meaning": {
+        "en": "life, way of living",
+        "ja": "毎日の生活",
+        "ms": "kehidupan"
+      }
+    },
+    {
+      "id": "ja-c31-068",
+      "text": "{文化|ぶんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "culture",
+        "ja": "その国や町の人が作ってきた考え方や習慣",
+        "ms": "budaya"
+      }
+    },
+    {
+      "id": "ja-c31-069",
+      "text": "{組織|そしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "organisation",
+        "ja": "同じ目的のために集まった人の集まり",
+        "ms": "organisasi"
+      }
+    },
+    {
+      "id": "ja-c31-070",
+      "text": "{男女|だんじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "men and women",
+        "ja": "男の人と女の人",
+        "ms": "lelaki dan perempuan"
+      }
+    },
+    {
+      "id": "ja-c31-071",
+      "text": "{活躍|かつやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "playing an active part",
+        "ja": "力を出して、いい仕事をすること",
+        "ms": "bergiat aktif, menyerlah"
+      },
+      "note": {
+        "en": "Add します: {活躍|かつやく}します.",
+        "ja": "「{活躍|かつやく}します」と使います。",
+        "ms": "Tambah します: {活躍|かつやく}します."
+      }
+    },
+    {
+      "id": "ja-c31-072",
+      "text": "{増|ま}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "increase, grow (in strength)",
+        "ja": "量や力が、前より多くなること",
+        "ms": "bertambah"
+      },
+      "note": {
+        "en": "{増|ま}します is written style: {不安|ふあん}が {増|ま}します. People and prices {増|ふ}えます.",
+        "ja": "「増します」は書き言葉で、不安や力に使います。",
+        "ms": "{増|ま}します ialah gaya tulisan: {不安|ふあん}が {増|ま}します. Orang dan benda: {増|ふ}えます."
+      }
+    },
+    {
+      "id": "ja-c31-073",
+      "text": "{伴|ともな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "come with, involve",
+        "ja": "一つの事といっしょに、別の事も起こること",
+        "ms": "disertai, melibatkan"
+      }
+    },
+    {
+      "id": "ja-c31-074",
+      "text": "{高|たか}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "rise, grow stronger",
+        "ja": "気持ちや力などが高くなること",
+        "ms": "meningkat"
+      }
+    },
+    {
+      "id": "ja-c31-075",
+      "text": "{高|たか}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "raise, improve",
+        "ja": "質や力などを高くすること",
+        "ms": "meningkatkan"
+      }
+    },
+    {
+      "id": "ja-c31-076",
+      "text": "{衰|おとろ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "weaken, decline",
+        "ja": "力や勢いが弱くなること",
+        "ms": "merosot, menjadi lemah"
+      },
+      "near": [
+        "{廃|すた}れます"
+      ]
+    },
+    {
+      "id": "ja-c31-077",
+      "text": "{廃|すた}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "die out, go out of use",
+        "ja": "使われなくなって、消えていくこと",
+        "ms": "lenyap, tidak digunakan lagi"
+      },
+      "near": [
+        "{衰|おとろ}えます"
+      ]
+    },
+    {
+      "id": "ja-c31-078",
+      "text": "{栄|さか}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "prosper, flourish",
+        "ja": "町や店に人が多く、元気なこと",
+        "ms": "berkembang maju"
+      }
+    },
+    {
+      "id": "ja-c31-079",
+      "text": "{担|にな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "carry, take on (a role)",
+        "ja": "大切な役目を引き受けること",
+        "ms": "memikul, menggalas"
+      }
+    },
+    {
+      "id": "ja-c31-080",
+      "text": "{占|し}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "make up, account for",
+        "ja": "全体の中で、その割合を持つこと",
+        "ms": "merangkumi"
+      }
+    },
+    {
+      "id": "ja-c31-081",
+      "text": "{暮|く}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "live, make a living",
+        "ja": "毎日の生活をすること",
+        "ms": "hidup, menjalani kehidupan"
+      }
+    },
+    {
+      "id": "ja-c31-082",
+      "text": "{独立|どくりつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "become independent, start one's own business",
+        "ja": "会社や国などが、自分だけでやっていくこと",
+        "ms": "berdikari, membuka perniagaan sendiri"
+      },
+      "near": [
+        "{自立|じりつ}します"
+      ]
+    },
+    {
+      "id": "ja-c31-083",
+      "text": "{自立|じりつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "stand on one's own feet",
+        "ja": "親やほかの人に頼らないで生活すること",
+        "ms": "berdikari"
+      },
+      "near": [
+        "{独立|どくりつ}します"
+      ]
+    },
+    {
+      "id": "ja-c31-084",
+      "text": "{老|お}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "grow old",
+        "ja": "年を取ること",
+        "ms": "menjadi tua"
+      }
+    },
+    {
+      "id": "ja-c31-085",
+      "text": "{補|おぎな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "make up for, supplement",
+        "ja": "足りないところを、ほかの物で足すこと",
+        "ms": "menampung kekurangan"
+      }
+    },
+    {
+      "id": "ja-c31-086",
+      "text": "{受|う}け{入|い}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "accept, take in",
+        "ja": "人や考えを、いいと言って入れること",
+        "ms": "menerima"
+      }
+    },
+    {
+      "id": "ja-c31-087",
+      "text": "{受|う}け{継|つ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "inherit, carry on",
+        "ja": "前の人の仕事や考えを、もらって続けること",
+        "ms": "mewarisi"
+      }
+    },
+    {
+      "id": "ja-c31-088",
+      "text": "{取|と}り{組|く}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "tackle, work on",
+        "ja": "難しい問題を、頑張ってやること",
+        "ms": "berusaha menangani"
+      },
+      "note": {
+        "en": "With に: {問題|もんだい}に {取|と}り{組|く}みます.",
+        "ja": "「問題に取り組みます」と使います。",
+        "ms": "Dengan に: {問題|もんだい}に {取|と}り{組|く}みます."
+      }
+    },
+    {
+      "id": "ja-c31-089",
+      "text": "{著|いちじる}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "striking, remarkable",
+        "ja": "だれが見てもわかるぐらい、変化が大きい",
+        "ms": "ketara"
+      }
+    },
+    {
+      "id": "ja-c31-090",
+      "text": "{若々|わかわか}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "youthful",
+        "ja": "年を取っても、若く見える",
+        "ms": "kelihatan muda"
+      }
+    },
+    {
+      "id": "ja-c31-091",
+      "text": "{急速|きゅうそく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "rapid",
+        "ja": "変わるのがとても速い",
+        "ms": "pesat"
+      }
+    },
+    {
+      "id": "ja-c31-092",
+      "text": "{多様|たよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "diverse",
+        "ja": "いろいろな種類がある",
+        "ms": "pelbagai"
+      }
+    },
+    {
+      "id": "ja-c31-093",
+      "text": "{一般的|いっぱんてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "general, common",
+        "ja": "ふつうで、どこでも見られる",
+        "ms": "umum, lazim"
+      }
+    },
+    {
+      "id": "ja-c31-094",
+      "text": "{伝統的|でんとうてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "traditional",
+        "ja": "昔から受け継がれている",
+        "ms": "tradisional"
+      }
+    },
+    {
+      "id": "ja-c31-095",
+      "text": "{社会的|しゃかいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "social, of society",
+        "ja": "社会に関係がある",
+        "ms": "sosial"
+      }
+    },
+    {
+      "id": "ja-c31-096",
+      "text": "{経済的|けいざいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "economic; economical",
+        "ja": "お金や経済に関係がある。お金がかからない",
+        "ms": "dari segi ekonomi; jimat"
+      }
+    },
+    {
+      "id": "ja-c31-097",
+      "text": "こうして",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in this way",
+        "ja": "今まで話したような方法で",
+        "ms": "dengan cara ini"
+      }
+    },
+    {
+      "id": "ja-c31-098",
+      "text": "その{結果|けっか}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as a result",
+        "ja": "それが原因で、そうなった",
+        "ms": "akibatnya, hasilnya"
+      }
+    },
+    {
+      "id": "ja-c31-099",
+      "text": "ますます",
+      "pos": "adverb",
+      "meaning": {
+        "en": "more and more",
+        "ja": "前よりもっと",
+        "ms": "semakin"
+      }
+    },
+    {
+      "id": "ja-c31-100",
+      "text": "{今後|こんご}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "from now on, in future",
+        "ja": "これから後",
+        "ms": "pada masa akan datang"
+      }
+    },
+    {
+      "id": "ja-c31-101",
+      "text": "{近年|きんねん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in recent years",
+        "ja": "ここ何年かの間",
+        "ms": "sejak beberapa tahun kebelakangan ini"
+      }
+    },
+    {
+      "id": "ja-c31-102",
+      "text": "かつて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "once, formerly",
+        "ja": "ずっと前に。以前",
+        "ms": "pada suatu masa dahulu"
+      }
+    },
+    {
+      "id": "ja-c31-103",
+      "text": "{従来|じゅうらい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "up to now, conventionally",
+        "ja": "前から今まで",
+        "ms": "selama ini, lazimnya"
+      }
+    },
+    {
+      "id": "ja-c31-104",
+      "text": "もはや",
+      "pos": "adverb",
+      "meaning": {
+        "en": "no longer, by now",
+        "ja": "今となっては、もう",
+        "ms": "tidak lagi, sudah"
+      }
+    },
+    {
+      "id": "ja-c31-105",
+      "text": "{依然|いぜん}として",
+      "pos": "adverb",
+      "meaning": {
+        "en": "still, as before",
+        "ja": "前と同じで、変わらないで",
+        "ms": "masih, tetap"
+      }
+    },
+    {
+      "id": "ja-c31-106",
+      "text": "に つれて",
+      "pos": "particle",
+      "meaning": {
+        "en": "as (one thing changes, so does another)",
+        "ja": "一つが変わると、もう一つもいっしょに変わるとき",
+        "ms": "semakin … semakin"
+      },
+      "note": {
+        "en": "After the dictionary form or a noun of change: {暗|くら}く なるに つれて.",
+        "ja": "変化を表す動詞や名詞の後に使います。",
+        "ms": "Selepas bentuk kamus atau kata nama perubahan: {暗|くら}く なるに つれて."
+      }
+    },
+    {
+      "id": "ja-c31-107",
+      "text": "に したがって",
+      "pos": "particle",
+      "meaning": {
+        "en": "as, in step with",
+        "ja": "一つが進むと、もう一つも進むとき。ルールのとおりにするとき",
+        "ms": "seiring dengan, mengikut"
+      },
+      "note": {
+        "en": "Also “according to”: {案内|あんない}に したがって {進|すす}みます.",
+        "ja": "「案内にしたがって」のように、「そのとおりに」の意味もあります。",
+        "ms": "Juga “mengikut”: {案内|あんない}に したがって {進|すす}みます."
+      }
+    },
+    {
+      "id": "ja-c31-108",
+      "text": "に {伴|ともな}って",
+      "pos": "particle",
+      "meaning": {
+        "en": "along with, as … happens",
+        "ja": "大きな変化といっしょに、ほかの事も起こるとき",
+        "ms": "sejajar dengan"
+      },
+      "note": {
+        "en": "Formal: news and reports.",
+        "ja": "ニュースや報告書のことばです。",
+        "ms": "Formal: berita dan laporan."
+      }
+    },
+    {
+      "id": "ja-c31-109",
+      "text": "{一方|いっぽう}です",
+      "pos": "particle",
+      "meaning": {
+        "en": "keeps on …ing, only gets more",
+        "ja": "変化が一つの方向にだけ進んで、止まらないとき",
+        "ms": "semakin … sahaja"
+      },
+      "note": {
+        "en": "After the dictionary form of a verb of change: {減|へ}る {一方|いっぽう}です.",
+        "ja": "「増える、減る、悪くなる」などの後に使います。",
+        "ms": "Selepas bentuk kamus kata kerja perubahan: {減|へ}る {一方|いっぽう}です."
+      }
+    },
+    {
+      "id": "ja-c31-110",
+      "text": "にも かかわらず",
+      "pos": "particle",
+      "meaning": {
+        "en": "despite, although",
+        "ja": "ふつうに考えたら、ちがう結果になるはずのとき",
+        "ms": "walaupun, meskipun"
+      },
+      "note": {
+        "en": "Straight after a noun: {雨|あめ}にも かかわらず.",
+        "ja": "名詞の後にそのまま付けます：雨にもかかわらず。",
+        "ms": "Terus selepas kata nama: {雨|あめ}にも かかわらず."
+      }
+    },
+    {
+      "id": "ja-c31-111",
+      "text": "ものです",
+      "pos": "particle",
+      "meaning": {
+        "en": "used to (looking back)",
+        "ja": "昔よくしたことを、思い出して言うとき",
+        "ms": "dahulu selalu (mengimbas kembali)"
+      },
+      "note": {
+        "en": "After the た form of something you did often: よく {遊|あそ}んだ ものです.",
+        "ja": "昔よくしたことを「〜たものです」と言います。",
+        "ms": "Selepas bentuk た bagi perkara yang selalu dibuat dahulu: よく {遊|あそ}んだ ものです."
+      }
+    },
+    {
+      "id": "ja-c31-112",
+      "text": "つつ あります",
+      "pos": "particle",
+      "meaning": {
+        "en": "be in the course of …ing",
+        "ja": "変化が今、少しずつ進んでいるとき",
+        "ms": "sedang dalam proses, sedang mula"
+      },
+      "note": {
+        "en": "On the ます stem of a verb of change: {減|へ}りつつ あります. Written style.",
+        "ja": "「減ります」の「減り」に付けます。書き言葉です。",
+        "ms": "Pada pangkal ます: {減|へ}りつつ あります. Gaya tulisan."
+      }
+    },
+    {
+      "id": "ja-c31-113",
+      "text": "{業|ぎょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "industry, business",
+        "ja": "仕事の種類を表すことば",
+        "ms": "industri, perniagaan"
+      },
+      "note": {
+        "en": "{観光|かんこう}{業|ぎょう}, サービス{業|ぎょう} and so on.",
+        "ja": "観光業などと使います。",
+        "ms": "{観光|かんこう}{業|ぎょう} dan sebagainya."
+      }
+    },
+    {
+      "id": "ja-c31-114",
+      "text": "いきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(after て) go on …ing, from now on",
+        "ja": "「て」の後で、これからも変わる、続けると言うとき",
+        "ms": "akan terus …, semakin … (mulai sekarang)"
+      },
+      "note": {
+        "en": "In kana after て: {増|ふ}えて いきます. {行|い}きます is for places.",
+        "ja": "「増えていきます」のように、ひらがなで書きます。",
+        "ms": "Ditulis dengan kana selepas て: {増|ふ}えて いきます. {行|い}きます untuk tempat."
+      },
+      "forms": [
+        "いって",
+        "いった",
+        "いく"
+      ]
+    },
+    {
+      "id": "ja-c31-115",
+      "text": "きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(after て) have come to, have been …ing up to now",
+        "ja": "「て」の後で、前から今まで変わった、続いたと言うとき",
+        "ms": "mula …, semakin … (sehingga kini)"
+      },
+      "note": {
+        "en": "In kana after て: {増|ふ}えて きました. {来|き}ます is for places.",
+        "ja": "「増えてきました」のように、ひらがなで書きます。",
+        "ms": "Ditulis dengan kana selepas て: {増|ふ}えて きました. {来|き}ます untuk tempat."
+      },
+      "forms": [
+        "きて",
+        "きた",
+        "くる",
+        "こない",
+        "きたら",
+        "くれば"
+      ]
+    },
+    {
+      "id": "ja-c31-116",
+      "text": "たちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(time) pass",
+        "ja": "時間や日が過ぎること",
+        "ms": "(masa) berlalu"
+      }
+    },
+    {
+      "id": "ja-c31-117",
+      "text": "だろう",
+      "pos": "copula",
+      "meaning": {
+        "en": "probably (plain でしょう)",
+        "ja": "「でしょう」の、書くときや親しい人に使う形",
+        "ms": "agaknya (bentuk biasa でしょう)"
+      }
+    },
+    {
+      "id": "ja-c31-118",
+      "text": "〜{者|しゃ}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "person who …",
+        "ja": "することや立場で、人を表すことば",
+        "ms": "orang yang …"
+      },
+      "forms": [
+        "{高齢者|こうれいしゃ}",
+        "{研究者|けんきゅうしゃ}",
+        "{応募者|おうぼしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c31-119",
+      "text": "〜たち",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(plural for people)",
+        "ja": "二人以上の人を表すことば",
+        "ms": "(jamak untuk orang)"
+      },
+      "forms": [
+        "{子|こ}どもたち",
+        "{人|ひと}たち"
+      ]
+    },
+    {
+      "id": "ja-c31-120",
+      "text": "{大|おお}きな",
+      "pos": "determiner",
+      "meaning": {
+        "en": "big, great",
+        "ja": "「大きい」と同じ意味。名詞の前だけで使う",
+        "ms": "besar"
+      }
+    },
+    {
+      "id": "ja-c31-121",
+      "text": "{完成|かんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "completion",
+        "ja": "全部できあがること",
+        "ms": "penyiapan, siap sepenuhnya"
+      },
+      "note": {
+        "en": "Add します: {完成|かんせい}します.",
+        "ja": "「{完成|かんせい}します」と使います。",
+        "ms": "Tambah します: {完成|かんせい}します."
+      }
+    },
+    {
+      "id": "ja-c31-122",
+      "text": "くださいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "(someone respected) gives, does for me",
+        "ja": "「くれます」の、ていねいな言い方",
+        "ms": "memberi (hormat), sudi berbuat untuk saya"
+      },
+      "forms": [
+        "くださって",
+        "くださった",
+        "くださる"
+      ]
+    },
+    {
+      "id": "ja-c31-123",
+      "text": "くらい",
+      "pos": "particle",
+      "meaning": {
+        "en": "about, to the extent that",
+        "ja": "「ぐらい」と同じ",
+        "ms": "kira-kira, sehingga"
+      }
+    },
+    {
+      "id": "ja-c31-124",
+      "text": "{初|はじ}め",
+      "pos": "noun",
+      "meaning": {
+        "en": "the beginning, early part",
+        "ja": "時代や月などの、最初のころ",
+        "ms": "permulaan, awal"
+      }
+    },
+    {
+      "id": "ja-c31-125",
+      "text": "{皆様|みなさま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "everyone (very polite)",
+        "ja": "「みなさん」の、とてもていねいな言い方",
+        "ms": "tuan-tuan dan puan-puan, semua"
+      }
+    },
+    {
+      "id": "ja-c31-126",
+      "text": "{係員|かかりいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person in charge, attendant",
+        "ja": "その仕事を受け持っている人",
+        "ms": "petugas"
+      }
+    },
+    {
+      "id": "ja-c31-127",
+      "text": "{保育所|ほいくしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nursery, day-care centre",
+        "ja": "小さい子どもを昼間預かる所",
+        "ms": "taska, pusat jagaan kanak-kanak"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c31-f01",
+      "pattern": "___に つれて、",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿が {減|へ}る‿に つれて、{学校|がっこう}‿の {数|かず}‿も {少|すく}なく なって いる。",
+          "meaning": {
+            "en": "As the number of children falls, there are fewer schools too.",
+            "ja": "一つの変化が、もう一つの変化を起こしています",
+            "ms": "Semakin kanak-kanak berkurang, bilangan sekolah juga semakin sedikit."
+          }
+        },
+        {
+          "text": "{年|とし}‿を {取|と}る‿に つれて、{体力|たいりょく}‿が {衰|おとろ}えて きました。",
+          "meaning": {
+            "en": "As I've got older, my strength has declined.",
+            "ja": "自分の体の変化を話します",
+            "ms": "Semakin saya tua, tenaga saya semakin merosot."
+          }
+        },
+        {
+          "text": "{町|まち}‿が {発展|はってん}する‿に つれて、{家賃|やちん}‿も {上|あ}がりました。",
+          "meaning": {
+            "en": "As the town developed, rents went up as well.",
+            "ja": "駅ができてからの話です",
+            "ms": "Semakin bandar itu membangun, sewa rumah turut naik."
+          }
+        },
+        {
+          "text": "{時間|じかん}‿が たつ‿に つれて、{悲|かな}しい {気持|きも}ち‿は {薄|うす}く なって いきます。",
+          "meaning": {
+            "en": "As time passes, the sadness fades.",
+            "ja": "祖母を亡くした友だちに言います",
+            "ms": "Semakin masa berlalu, kesedihan akan beransur pudar."
+          }
+        },
+        {
+          "text": "{夜|よる}‿が {近|ちか}づく‿に つれて、{不安|ふあん}‿が {増|ま}して いった。",
+          "meaning": {
+            "en": "As night drew near, my anxiety grew.",
+            "ja": "山で道に迷ったときのことです",
+            "ms": "Semakin malam menghampiri, kebimbangan saya bertambah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f02",
+      "pattern": "___に したがって、",
+      "sentences": [
+        {
+          "text": "{技術|ぎじゅつ}‿が {進|すす}む‿に したがって、{農業|のうぎょう}‿の やり{方|かた}‿も {変|か}わって きた。",
+          "meaning": {
+            "en": "As technology advances, ways of farming have changed too.",
+            "ja": "今の畑には、機械がたくさんあります",
+            "ms": "Seiring dengan kemajuan teknologi, cara bertani turut berubah."
+          }
+        },
+        {
+          "text": "{高|たか}く {登|のぼ}る‿に したがって、{温度|おんど}‿が {低下|ていか}します。",
+          "meaning": {
+            "en": "The higher you climb, the lower the temperature falls.",
+            "ja": "山へ行く人に、上着を勧めます",
+            "ms": "Semakin tinggi kita mendaki, suhu semakin menurun."
+          }
+        },
+        {
+          "text": "{係員|かかりいん}‿の {指示|しじ}‿に したがって、ゆっくり {進|すす}んで ください。",
+          "meaning": {
+            "en": "Please follow the staff's instructions and move forward slowly.",
+            "ja": "駅や会場で聞く案内です",
+            "ms": "Sila bergerak perlahan-lahan mengikut arahan petugas."
+          }
+        },
+        {
+          "text": "{収入|しゅうにゅう}‿が {増|ふ}える‿に したがって、{暮|く}らし‿の {水準|すいじゅん}‿も {上|あ}がった。",
+          "meaning": {
+            "en": "As incomes grew, the standard of living rose as well.",
+            "ja": "戦後の家庭の話です",
+            "ms": "Seiring dengan peningkatan pendapatan, taraf hidup turut naik."
+          }
+        },
+        {
+          "text": "{慣|な}れる‿に したがって、{仕事|しごと}‿が {楽|たの}しく なります‿よ。",
+          "meaning": {
+            "en": "The more used to it you get, the more you'll enjoy the work.",
+            "ja": "新人に、先輩が言います",
+            "ms": "Semakin awak biasa, kerja akan menjadi semakin seronok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f03",
+      "pattern": "___に {伴|ともな}って、",
+      "sentences": [
+        {
+          "text": "{人口|じんこう}‿の {減少|げんしょう}‿に {伴|ともな}って、{空|あ}き{家|や}‿が {増|ふ}えて います。",
+          "meaning": {
+            "en": "With the fall in population, vacant houses are increasing.",
+            "ja": "地方の町について、ニュースで言っています",
+            "ms": "Sejajar dengan penurunan penduduk, rumah kosong semakin bertambah."
+          }
+        },
+        {
+          "text": "{高齢化|こうれいか}‿に {伴|ともな}って、{介護|かいご}‿の {施設|しせつ}‿が {必要|ひつよう}‿に なった。",
+          "meaning": {
+            "en": "As the population aged, care homes became necessary.",
+            "ja": "市が新しい計画を作った理由です",
+            "ms": "Sejajar dengan penuaan penduduk, pusat jagaan warga emas menjadi perlu."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿の {成長|せいちょう}‿に {伴|ともな}って、{社員|しゃいん}‿が {三|さん}{倍|ばい}‿に なりました。",
+          "meaning": {
+            "en": "Along with the company's growth, the staff has tripled.",
+            "ja": "社長が十年の歴史を話します",
+            "ms": "Sejajar dengan pertumbuhan syarikat, bilangan pekerja meningkat tiga kali ganda."
+          }
+        },
+        {
+          "text": "{引|ひ}っ{越|こ}し‿に {伴|ともな}って、{電話番号|でんわばんごう}‿が {変|か}わりました。",
+          "meaning": {
+            "en": "My phone number has changed with the move.",
+            "ja": "知り合いに出すお知らせです",
+            "ms": "Nombor telefon saya bertukar kerana saya berpindah."
+          }
+        },
+        {
+          "text": "{海|うみ}‿の {温度|おんど}‿の {上昇|じょうしょう}‿に {伴|ともな}って、{魚|さかな}‿の {種類|しゅるい}‿も {変化|へんか}して いる。",
+          "meaning": {
+            "en": "As the sea gets warmer, the kinds of fish are changing too.",
+            "ja": "漁業をしている人の話です",
+            "ms": "Sejajar dengan kenaikan suhu laut, jenis ikan turut berubah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f04",
+      "pattern": "___ {一方|いっぽう}です。",
+      "sentences": [
+        {
+          "text": "この {村|むら}‿の {人口|じんこう}‿は {減|へ}る {一方|いっぽう}です。",
+          "meaning": {
+            "en": "This village's population just keeps on falling.",
+            "ja": "若い人が戻ってきません",
+            "ms": "Penduduk kampung ini semakin berkurang sahaja."
+          }
+        },
+        {
+          "text": "{物価|ぶっか}‿は {上|あ}がる {一方|いっぽう}‿なのに、{給料|きゅうりょう}‿は {変|か}わりません。",
+          "meaning": {
+            "en": "Prices only go up, but my pay stays the same.",
+            "ja": "同僚と、生活の話をしています",
+            "ms": "Harga barang asyik naik, tetapi gaji saya tidak berubah."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿は {忙|いそが}しく なる {一方|いっぽう}‿で、{休|やす}み‿も {取|と}れない。",
+          "meaning": {
+            "en": "Work just gets busier and busier, and I can't even take a day off.",
+            "ja": "人手不足の会社で働いています",
+            "ms": "Kerja semakin sibuk sahaja, sampai cuti pun tidak dapat diambil."
+          }
+        },
+        {
+          "text": "{薬|くすり}‿を {飲|の}んで いる‿のに、{母|はは}‿の せき‿は ひどく なる {一方|いっぽう}です。",
+          "meaning": {
+            "en": "Mum's taking medicine, but her cough only gets worse.",
+            "ja": "医者に、心配なことを伝えます",
+            "ms": "Ibu makan ubat, tetapi batuknya semakin teruk sahaja."
+          }
+        },
+        {
+          "text": "{都会|とかい}‿に {人|ひと}‿が {集|あつ}まり、{格差|かくさ}‿は {拡大|かくだい}する {一方|いっぽう}‿だ。",
+          "meaning": {
+            "en": "People gather in the cities, and the gap only widens.",
+            "ja": "都会と地方のちがいについての意見です",
+            "ms": "Orang berkumpul di bandar, dan jurang semakin melebar sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f05",
+      "pattern": "___て きました。___て いきます。",
+      "sentences": [
+        {
+          "text": "この {十|じゅう}{年|ねん}‿で、{共働|ともばたら}き‿の {世帯|せたい}‿が {増|ふ}えて きました。",
+          "meaning": {
+            "en": "Over the past ten years, households where both work have been increasing.",
+            "ja": "前から今までの変化を話します",
+            "ms": "Sepanjang sepuluh tahun ini, isi rumah yang suami isterinya bekerja semakin bertambah."
+          }
+        },
+        {
+          "text": "{今後|こんご}、{働|はたら}く {高齢者|こうれいしゃ}‿は {増|ふ}えて いく‿でしょう。",
+          "meaning": {
+            "en": "From now on, the number of older people working will probably go on growing.",
+            "ja": "これからのことを予想します",
+            "ms": "Pada masa akan datang, warga emas yang bekerja mungkin akan terus bertambah."
+          }
+        },
+        {
+          "text": "だんだん {仕事|しごと}‿が {面白|おもしろ}く なって きました。",
+          "meaning": {
+            "en": "Little by little the work has become interesting.",
+            "ja": "入社して半年の人が話します",
+            "ms": "Lama-kelamaan kerja ini mula terasa menarik."
+          }
+        },
+        {
+          "text": "{伝統的|でんとうてき}‿な {店|みせ}‿が {町|まち}‿から {消|き}えて いく‿のは {寂|さび}しい。",
+          "meaning": {
+            "en": "It's sad to see traditional shops disappearing from the town.",
+            "ja": "商店街を歩いて、思ったことです",
+            "ms": "Sedih melihat kedai-kedai tradisional semakin hilang dari bandar."
+          }
+        },
+        {
+          "text": "{祖父|そふ}‿から {受|う}け{継|つ}いだ {店|みせ}‿を、これ‿からも {守|まも}って いきます。",
+          "meaning": {
+            "en": "I'll go on looking after the shop I took over from my grandfather.",
+            "ja": "若い店主の決心です",
+            "ms": "Saya akan terus menjaga kedai yang saya warisi daripada datuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f06",
+      "pattern": "___にも かかわらず、",
+      "sentences": [
+        {
+          "text": "{雨|あめ}‿にも かかわらず、お{祭|まつ}り‿には {大勢|おおぜい}‿の {人|ひと}‿が {集|あつ}まった。",
+          "meaning": {
+            "en": "Despite the rain, a great many people gathered for the festival.",
+            "ja": "天気が悪い日のニュースです",
+            "ms": "Walaupun hujan, ramai orang berkumpul untuk pesta itu."
+          }
+        },
+        {
+          "text": "{人手|ひとで}‿が {不足|ふそく}して いる‿にも かかわらず、{給料|きゅうりょう}‿は {上|あ}がらない。",
+          "meaning": {
+            "en": "Although there is a shortage of workers, pay does not rise.",
+            "ja": "働く人の文句です",
+            "ms": "Meskipun kekurangan tenaga kerja, gaji tidak naik."
+          }
+        },
+        {
+          "text": "{高齢|こうれい}‿にも かかわらず、{店主|てんしゅ}‿は {毎朝|まいあさ} {五|ご}{時|じ}‿に {起|お}きて {働|はたら}いて います。",
+          "meaning": {
+            "en": "In spite of his great age, the shop owner gets up at five every morning and works.",
+            "ja": "八十歳の人の話です",
+            "ms": "Walaupun sudah lanjut usia, tuan punya kedai itu bangun pukul lima setiap pagi dan bekerja."
+          }
+        },
+        {
+          "text": "{経済|けいざい}‿が {成長|せいちょう}した‿にも かかわらず、{貧困|ひんこん}‿は なくなって いない。",
+          "meaning": {
+            "en": "Even though the economy has grown, poverty has not gone away.",
+            "ja": "新聞の記事の一文です",
+            "ms": "Walaupun ekonomi berkembang, kemiskinan belum hilang."
+          }
+        },
+        {
+          "text": "{何回|なんかい}‿も {説明|せつめい}した‿にも かかわらず、わかって もらえませんでした。",
+          "meaning": {
+            "en": "Although I explained many times, they didn't understand.",
+            "ja": "会議の後で、同僚に話します",
+            "ms": "Walaupun saya sudah menerangkan berkali-kali, mereka tidak faham."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f07",
+      "pattern": "___た ものです。",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿の ころ‿は、この {川|かわ}‿で よく {泳|およ}いだ ものです。",
+          "meaning": {
+            "en": "When I was a child, I often used to swim in this river.",
+            "ja": "昔の川を思い出しています",
+            "ms": "Semasa kecil, saya selalu berenang di sungai ini."
+          }
+        },
+        {
+          "text": "{昔|むかし}‿は、{近所|きんじょ}‿の {人|ひと}‿が {勝手|かって}‿に {家|いえ}‿に {入|はい}って きた ものです。",
+          "meaning": {
+            "en": "In the old days the neighbours used to walk into the house as they pleased.",
+            "ja": "農村の暮らしを、孫に話します",
+            "ms": "Dahulu, jiran-jiran selalu masuk ke rumah sesuka hati."
+          }
+        },
+        {
+          "text": "{学生|がくせい}{時代|じだい}‿は、{朝|あさ}‿まで {友|とも}だち‿と {話|はな}した ものだ。",
+          "meaning": {
+            "en": "In my student days I would talk with friends until morning.",
+            "ja": "同じ大学の友人と会いました",
+            "ms": "Semasa belajar dahulu, saya selalu berbual dengan kawan sampai pagi."
+          }
+        },
+        {
+          "text": "かつて、この {通|とお}り‿は {買|か}い{物|もの}{客|きゃく}‿で にぎやか‿だった ものです。",
+          "meaning": {
+            "en": "This street once used to be lively with shoppers.",
+            "ja": "閉まった店の前で話しています",
+            "ms": "Pada suatu masa dahulu, jalan ini meriah dengan orang membeli-belah."
+          }
+        },
+        {
+          "text": "{若|わか}い ころ‿は、よく {父|ちち}‿に しかられた ものです。",
+          "meaning": {
+            "en": "When I was young, I was often told off by my father.",
+            "ja": "今は、父の気持ちがわかります",
+            "ms": "Semasa muda, saya selalu dimarahi oleh ayah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c31-f08",
+      "pattern": "___つつ あります。",
+      "sentences": [
+        {
+          "text": "この {町|まち}‿は、{観光|かんこう}‿の {町|まち}‿に {変|か}わり‿つつ あります。",
+          "meaning": {
+            "en": "This town is turning into a tourist town.",
+            "ja": "旅館やカフェが、少しずつ増えています",
+            "ms": "Bandar ini sedang berubah menjadi bandar pelancongan."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿についての {考|かんが}え{方|かた}‿も、{多様|たよう}‿に なり‿つつ ある。",
+          "meaning": {
+            "en": "Ideas about the family, too, are becoming more varied.",
+            "ja": "若い世代についての記事です",
+            "ms": "Pandangan tentang keluarga juga sedang menjadi semakin pelbagai."
+          }
+        },
+        {
+          "text": "{手紙|てがみ}‿を {書|か}く {習慣|しゅうかん}‿は、{消|き}え‿つつ あります。",
+          "meaning": {
+            "en": "The habit of writing letters is disappearing.",
+            "ja": "今は、メッセージが一般的です",
+            "ms": "Tabiat menulis surat sedang lenyap."
+          }
+        },
+        {
+          "text": "{患者|かんじゃ}‿の {体力|たいりょく}‿は {回復|かいふく}し‿つつ あります。",
+          "meaning": {
+            "en": "The patient's strength is returning.",
+            "ja": "医者が家族に説明します",
+            "ms": "Tenaga pesakit itu sedang pulih."
+          }
+        },
+        {
+          "text": "{男女|だんじょ}‿の {役割|やくわり}‿が {変|か}わり‿つつ ある {時代|じだい}‿です。",
+          "meaning": {
+            "en": "This is an age in which the roles of men and women are changing.",
+            "ja": "家事をする父親の話から始まりました",
+            "ms": "Inilah zaman peranan lelaki dan perempuan sedang berubah."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "An old shopping street",
+      "ja": "古い商店街で",
+      "ms": "Di deretan kedai lama"
+    },
+    "lines": [
+      {
+        "id": "ja-c31-s01",
+        "speaker": "{記者|きしゃ}",
+        "text": "すみません。この {店|みせ}‿は、いつ‿から ある‿んですか。",
+        "meaning": {
+          "en": "Excuse me. How long has this shop been here?",
+          "ms": "Maaf, sejak bila kedai ini ada?"
+        }
+      },
+      {
+        "id": "ja-c31-s02",
+        "speaker": "{店主|てんしゅ}",
+        "text": "{昭和|しょうわ}‿の {初|はじ}め‿に、{祖父|そふ}‿が {始|はじ}めました。もう {九|きゅう}{十|じゅう}{年|ねん}‿に なります。",
+        "meaning": {
+          "en": "My grandfather started it at the beginning of the Showa era. It's been ninety years now.",
+          "ms": "Datuk saya memulakannya pada awal era Showa. Sudah sembilan puluh tahun."
+        },
+        "wrong": [
+          {
+            "text": "{昭和|しょうわ}‿の {初|はじ}め‿に、{孫|まご}‿が {始|はじ}めます。{来年|らいねん} {九|きゅう}{十|じゅう}{年|ねん}‿に なりました。",
+            "why": {
+              "en": "The shop is old, so the past is needed: {始|はじ}めました.",
+              "ja": "昔のことなので「始めました」です。",
+              "ms": "Kedai itu lama, jadi perlu masa lampau: {始|はじ}めました."
+            }
+          },
+          {
+            "text": "かつて、この {店|みせ}‿は {新|あたら}しく なる {一方|いっぽう}です。",
+            "why": {
+              "en": "かつて looks back; {一方|いっぽう}です is about now.",
+              "ja": "「かつて」は昔、「一方です」は今の変化です。",
+              "ms": "かつて untuk dahulu; {一方|いっぽう}です untuk perubahan sekarang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s03",
+        "speaker": "{記者|きしゃ}",
+        "text": "{九|きゅう}{十|じゅう}{年|ねん}‿ですか。{昔|むかし}‿は、とても にぎやか‿だったでしょうね。",
+        "meaning": {
+          "en": "Ninety years! It must have been lively in the old days.",
+          "ms": "Sembilan puluh tahun! Tentu meriah dahulu, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "{九|きゅう}{十|じゅう}{年|ねん}‿ですか。それ‿は、{時代遅|じだいおく}れ‿で {残念|ざんねん}‿ですね。",
+            "why": {
+              "en": "That calls the shop out of date: very rude.",
+              "ja": "相手の店を悪く言うので、とても失礼です。",
+              "ms": "Itu mengatakan kedainya ketinggalan zaman: sangat biadab."
+            }
+          },
+          {
+            "text": "{九|きゅう}{十|じゅう}{年|ねん}‿ですか。{昔|むかし}‿は、とても にぎやか‿に なり‿つつ あります‿ね。",
+            "why": {
+              "en": "つつ あります is for a change going on now.",
+              "ja": "「つつあります」は、今進んでいる変化に使います。",
+              "ms": "つつ あります untuk perubahan yang sedang berlaku."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s04",
+        "speaker": "{店主|てんしゅ}",
+        "text": "ええ。{夕方|ゆうがた}‿に なる‿と、{通|とお}り‿を {歩|ある}けないぐらい {人|ひと}‿が {集|あつ}まった ものです。",
+        "meaning": {
+          "en": "Yes. In the evening so many people used to gather that you couldn't walk down the street.",
+          "ms": "Ya. Apabila petang, orang berkumpul sampai jalan ini susah hendak dilalui."
+        },
+        "wrong": [
+          {
+            "text": "ええ。{夕方|ゆうがた}‿に なる‿と、{人|ひと}‿が {集|あつ}まり‿つつ あった ものです。",
+            "why": {
+              "en": "For an old habit, the た form alone: {集|あつ}まった ものです.",
+              "ja": "昔の習慣は「集まったものです」だけです。",
+              "ms": "Untuk kebiasaan dahulu, bentuk た sahaja: {集|あつ}まった ものです."
+            }
+          },
+          {
+            "text": "ええ。{明日|あした}‿の {夕方|ゆうがた}‿は、{人|ひと}‿が {集|あつ}まった ものです。",
+            "why": {
+              "en": "{明日|あした} is still to come.",
+              "ja": "「明日」はまだ来ていません。",
+              "ms": "{明日|あした} belum tiba."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s05",
+        "speaker": "{記者|きしゃ}",
+        "text": "それ‿が、どうして {変|か}わって きた‿んですか。",
+        "meaning": {
+          "en": "So why has it changed?",
+          "ms": "Jadi, mengapa ia berubah?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿が、どうして {変|か}わって いくつもり‿ですか。",
+            "why": {
+              "en": "He asks about the change up to now: {変|か}わって きた.",
+              "ja": "今までの変化なので「変わってきた」です。",
+              "ms": "Dia bertanya tentang perubahan sehingga kini: {変|か}わって きた."
+            }
+          },
+          {
+            "text": "それ‿が、いつ {変|か}わらないで ください。",
+            "why": {
+              "en": "That is an order, not a question.",
+              "ja": "質問ではなくて、命令になっています。",
+              "ms": "Itu arahan, bukan soalan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s06",
+        "speaker": "{店主|てんしゅ}",
+        "text": "{大|おお}きい スーパー‿が できて、{若|わか}い {人|ひと}‿が {都会|とかい}‿へ {出|で}て いきました。それに {伴|ともな}って、{店|みせ}‿も {減|へ}る {一方|いっぽう}です。",
+        "meaning": {
+          "en": "A big supermarket opened, and young people left for the city. With that, the shops just keep closing.",
+          "ms": "Sebuah pasar raya besar dibuka, dan orang muda berhijrah ke bandar. Sejajar dengan itu, kedai semakin berkurang sahaja."
+        },
+        "wrong": [
+          {
+            "text": "{大|おお}きい スーパー‿が できた‿にも かかわらず、{店|みせ}‿は {減|へ}る {一方|いっぽう}です。",
+            "why": {
+              "en": "A supermarket is the reason the shops close, so no “despite”.",
+              "ja": "スーパーは理由なので、「にもかかわらず」は合いません。",
+              "ms": "Pasar raya itulah puncanya, jadi bukan “walaupun”."
+            }
+          },
+          {
+            "text": "{若|わか}い {人|ひと}‿が {出|で}て いきました。それに {伴|ともな}って、{店|みせ}‿も {増|ふ}える {一方|いっぽう}です。",
+            "why": {
+              "en": "With fewer people there are fewer shops, not more.",
+              "ja": "人が減ったら、店は増えません。",
+              "ms": "Apabila orang berkurang, kedai tidak bertambah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s07",
+        "speaker": "{記者|きしゃ}",
+        "text": "{跡継|あとつ}ぎ‿の {方|かた}‿は、います‿か。",
+        "meaning": {
+          "en": "Do you have someone to take over?",
+          "ms": "Adakah sesiapa yang akan mewarisinya?"
+        },
+        "wrong": [
+          {
+            "text": "{跡継|あとつ}ぎ‿の {方|かた}‿は、どちら‿に {捨|す}てました‿か。",
+            "why": {
+              "en": "{捨|す}てます is for rubbish.",
+              "ja": "「捨てます」は、ごみに使います。",
+              "ms": "{捨|す}てます untuk sampah."
+            }
+          },
+          {
+            "text": "{跡継|あとつ}ぎ‿の {方|かた}‿は、おいくら‿ですか。",
+            "why": {
+              "en": "That asks a price.",
+              "ja": "値段を聞くことばです。",
+              "ms": "Itu bertanya harga."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s08",
+        "speaker": "{店主|てんしゅ}",
+        "text": "それ‿が、うれしい こと‿に、{孫|まご}‿が {戻|もど}って きて くれた‿んです。インターネット‿で {商品|しょうひん}‿を {売|う}り{始|はじ}めました。",
+        "meaning": {
+          "en": "Well, happily, my grandchild came back. They've started selling our goods online.",
+          "ms": "Gembiranya, cucu saya sudah pulang. Dia mula menjual barang kami melalui Internet."
+        },
+        "wrong": [
+          {
+            "text": "それ‿が、{残念|ざんねん}‿な こと‿に、{孫|まご}‿が {戻|もど}って きて くれた‿んです。",
+            "why": {
+              "en": "くれた shows gratitude, so {残念|ざんねん} does not fit.",
+              "ja": "「くれた」はうれしい気持ちなので、「残念」は合いません。",
+              "ms": "くれた menunjukkan rasa syukur, jadi {残念|ざんねん} tidak sesuai."
+            }
+          },
+          {
+            "text": "それ‿が、{孫|まご}‿が {戻|もど}って いって くれた‿んです。",
+            "why": {
+              "en": "Coming back here is {戻|もど}って きて.",
+              "ja": "こちらへ来るので「戻ってきて」です。",
+              "ms": "Pulang ke sini ialah {戻|もど}って きて."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s09",
+        "speaker": "{記者|きしゃ}",
+        "text": "すごい‿ですね。{町|まち}‿も、また {変|か}わり‿つつ ある‿んですね。",
+        "meaning": {
+          "en": "That's wonderful. So the town is changing again.",
+          "ms": "Hebatnya. Jadi bandar ini sedang berubah lagi."
+        },
+        "wrong": [
+          {
+            "text": "すごい‿ですね。では、もはや だれ‿も {来|き}ません‿ね。",
+            "why": {
+              "en": "もはや gives up hope, but this is good news.",
+              "ja": "いい話なのに、希望がない言い方です。",
+              "ms": "もはや bunyinya putus asa, sedangkan ini berita baik."
+            }
+          },
+          {
+            "text": "すごい‿ですね。{町|まち}‿は、{変|か}わる つつですね。",
+            "why": {
+              "en": "つつ goes on the ます stem: {変|か}わりつつ.",
+              "ja": "「変わりつつ」です。",
+              "ms": "つつ pada pangkal ます: {変|か}わりつつ."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c31-s10",
+        "speaker": "{店主|てんしゅ}",
+        "text": "ええ。{時代|じだい}‿が {変|か}わる‿に したがって、{店|みせ}‿も {変|か}わって いかなければ なりません‿ね。",
+        "meaning": {
+          "en": "Yes. As the times change, a shop has to go on changing too.",
+          "ms": "Ya. Seiring dengan perubahan zaman, kedai juga perlu terus berubah."
+        },
+        "wrong": [
+          {
+            "text": "ええ。{時代|じだい}‿が {変|か}わる‿に したがって、{店|みせ}‿は {絶対|ぜったい}に {変|か}わりません。",
+            "why": {
+              "en": "にしたがって needs both sides to change.",
+              "ja": "「にしたがって」は、両方が変わります。",
+              "ms": "にしたがって memerlukan kedua-duanya berubah."
+            }
+          },
+          {
+            "text": "ええ。{時代|じだい}‿に つれて、{昨日|きのう} {店|みせ}‿が {閉|し}まりました。",
+            "why": {
+              "en": "A single event yesterday is not a gradual change.",
+              "ja": "「昨日」の一回だけのことには使いません。",
+              "ms": "Satu kejadian semalam bukan perubahan beransur-ansur."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c31-001",
+      "ja-c31-002",
+      "ja-c31-004",
+      "ja-c31-008",
+      "ja-c31-011",
+      "ja-c31-012",
+      "ja-c31-013",
+      "ja-c31-014",
+      "ja-c31-015",
+      "ja-c31-016",
+      "ja-c31-017",
+      "ja-c31-018",
+      "ja-c31-020",
+      "ja-c31-021",
+      "ja-c31-024",
+      "ja-c31-026",
+      "ja-c31-027",
+      "ja-c31-028",
+      "ja-c31-029",
+      "ja-c31-031",
+      "ja-c31-032",
+      "ja-c31-034",
+      "ja-c31-035",
+      "ja-c31-036",
+      "ja-c31-037",
+      "ja-c31-038",
+      "ja-c31-040",
+      "ja-c31-043",
+      "ja-c31-044",
+      "ja-c31-045",
+      "ja-c31-050",
+      "ja-c31-051",
+      "ja-c31-052",
+      "ja-c31-054",
+      "ja-c31-058",
+      "ja-c31-059",
+      "ja-c31-062",
+      "ja-c31-064",
+      "ja-c31-066",
+      "ja-c31-067",
+      "ja-c31-068",
+      "ja-c31-070",
+      "ja-c31-072",
+      "ja-c31-074",
+      "ja-c31-080",
+      "ja-c31-081",
+      "ja-c31-086",
+      "ja-c31-087",
+      "ja-c31-088",
+      "ja-c31-091",
+      "ja-c31-092",
+      "ja-c31-093",
+      "ja-c31-094",
+      "ja-c31-095",
+      "ja-c31-098",
+      "ja-c31-099",
+      "ja-c31-100",
+      "ja-c31-101",
+      "ja-c31-102",
+      "ja-c31-106",
+      "ja-c31-107",
+      "ja-c31-108",
+      "ja-c31-109",
+      "ja-c31-110",
+      "ja-c31-111",
+      "ja-c31-112",
+      "ja-c31-114",
+      "ja-c31-115",
+      "ja-c31-117",
+      "ja-c31-118",
+      "ja-c31-119"
+    ],
+    "patterns": [
+      "ja-c31-f01",
+      "ja-c31-f02",
+      "ja-c31-f04",
+      "ja-c31-f05",
+      "ja-c31-f06",
+      "ja-c31-f07"
+    ]
+  }
+}

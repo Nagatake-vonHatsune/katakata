@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{食|た}べる",
+  "{食|た}べ",
+  "{飲|の}む",
+  "{飲|の}み",
+  "{使|つか}う",
+  "{使|つか}い",
+  "{作|つく}る",
+  "{作|つく}り",
+  "{洗|あら}って",
+  "{洗|あら}った"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c37",
+ "chapter": 37,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🍲",
+ "title": {
+  "text": "{台所|だいどころ}の {言葉|ことば}",
+  "meaning": {
+   "en": "Not until, finish it all, half done, as you'd expect, made for, only here, while you're at it, it depends",
+   "ja": "「てからでないと」「きる」「かけ」「だけあって」「向け」「ならではの」「ついでに」「次第」",
+   "ms": "Selagi belum, habiskan semua, separuh jalan, memang patut, untuk, hanya di sini, alang-alang, bergantung"
+  }
+ },
+ "slips": {
+  "until": {
+   "en": "Not before that is done: てからでないと.",
+   "ja": "前のことが終わる前はだめなら「てからでないと」です。",
+   "ms": "Selagi itu belum selesai, tidak boleh: てからでないと."
+  },
+  "finish": {
+   "en": "To the last bit: きります, きれません.",
+   "ja": "全部するかどうかは「きります」「きれません」です。",
+   "ms": "Sampai habis: きります, きれません."
+  },
+  "half": {
+   "en": "Begun and not finished: かけの.",
+   "ja": "途中までなら「かけの」です。",
+   "ms": "Sudah mula tetapi belum habis: かけの."
+  },
+  "worthy": {
+   "en": "Good, just as you'd expect: だけあって.",
+   "ja": "期待どおり、すばらしいときは「だけあって」です。",
+   "ms": "Hebat, seperti yang dijangka: だけあって."
+  },
+  "aimed": {
+   "en": "Made with someone in mind: {向|む}けの.",
+   "ja": "だれかのために作った物は「向けの」です。",
+   "ms": "Dibuat untuk seseorang: {向|む}けの."
+  },
+  "only": {
+   "en": "Found nowhere else: ならではの.",
+   "ja": "そこにしかないよさは「ならではの」です。",
+   "ms": "Tiada di tempat lain: ならではの."
+  },
+  "while": {
+   "en": "Two errands in one: ついでに.",
+   "ja": "一つのことをするとき、いっしょにするなら「ついでに」です。",
+   "ms": "Dua kerja sekali jalan: ついでに."
+  },
+  "depends": {
+   "en": "Decided by something else: {次第|しだい}です.",
+   "ja": "それで決まるときは「次第です」です。",
+   "ms": "Ditentukan oleh perkara lain: {次第|しだい}です."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{洗|あら}ってからでないと、{始|はじ}められません。",
+   "about": {
+    "en": "Not until, and it depends",
+    "ja": "「てからでないと」「次第です」",
+    "ms": "Selagi belum, dan bergantung"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{洗|あら}います → {洗|あら}ってからでないと、{始|はじ}められません ・ {好|この}み → {好|この}み{次第|しだい}です ・ {天気|てんき}{次第|しだい}です",
+   "example": 0,
+   "notes": [
+    {
+     "en": "What follows てからでないと is always a “can't” or a “not good”.",
+     "ja": "「てからでないと」の後ろは、「できない」「だめだ」です。",
+     "ms": "Selepas てからでないと sentiasa “tidak boleh” atau “tidak elok”."
+    },
+    {
+     "en": "{次第|しだい} follows a noun straight away: {天気|てんき}{次第|しだい}, あなた{次第|しだい}.",
+     "ja": "「次第」は、名詞のすぐ後ろです。",
+     "ms": "{次第|しだい} terus selepas kata nama: {天気|てんき}{次第|しだい}, あなた{次第|しだい}."
+    }
+   ],
+   "decoys": [
+    "が",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{手|て}‿を ",
+      "{洗|あら}って‿",
+      "からでないと、{食|た}べて‿は だめ‿ですよ。"
+     ],
+     "meaning": {
+      "en": "You can't eat until you've washed your hands.",
+      "ja": "子どもに言います",
+      "ms": "Tak boleh makan selagi belum basuh tangan."
+     },
+     "wrong": [
+      [
+       "{洗|あら}う",
+       "until"
+      ],
+      [
+       "{洗|あら}った",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{味|あじ}‿は、{出汁|だし}‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "The taste depends on the stock.",
+      "ja": "汁の作り方です",
+      "ms": "Rasanya bergantung pada stok."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "depends"
+      ],
+      [
+       "ならではの",
+       "depends"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{湯|ゆ}‿が {沸|わ}いて‿",
+      "からでないと",
+      "、{入|い}れないで ください。"
+     ],
+     "meaning": {
+      "en": "Don't put it in until the water boils.",
+      "ja": "うどんの箱に書いてあります",
+      "ms": "Jangan masukkan selagi air belum mendidih."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "until"
+      ],
+      [
+       "ならではの",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{何|なに}‿を {食|た}べる‿かは、あなた‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "What we eat is up to you.",
+      "ja": "友だちに選んでもらいます",
+      "ms": "Apa yang kita makan, terpulang kepada awak."
+     },
+     "wrong": [
+      [
+       "からでないと",
+       "depends"
+      ],
+      [
+       "だけあって",
+       "depends"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "よく ",
+      "{冷|さ}めて‿",
+      "からでないと、{冷凍|れいとう}できません。"
+     ],
+     "meaning": {
+      "en": "You can't freeze it until it's cool.",
+      "ja": "残ったカレーの話です",
+      "ms": "Tidak boleh dibekukan selagi belum sejuk."
+     },
+     "wrong": [
+      [
+       "{冷|さ}めた",
+       "until"
+      ],
+      [
+       "{冷|さ}める",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{肉|にく}‿は、",
+      "{解凍|かいとう}して‿",
+      "からでないと {焼|や}けません。"
+     ],
+     "meaning": {
+      "en": "You can't grill the meat until it's thawed.",
+      "ja": "冷凍の肉を出しました",
+      "ms": "Daging tidak boleh dipanggang selagi belum dinyahbeku."
+     },
+     "wrong": [
+      [
+       "{解凍|かいとう}した",
+       "until"
+      ],
+      [
+       "{解凍|かいとう}する",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{値段|ねだん}‿は、{大|おお}きさ‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "The price depends on the size.",
+      "ja": "市場で、魚を買います",
+      "ms": "Harganya bergantung pada saiz."
+     },
+     "wrong": [
+      [
+       "ならではの",
+       "depends"
+      ],
+      [
+       "だけあって",
+       "depends"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{予約|よやく}‿を ",
+      "して‿",
+      "からでないと、{入|い}れない {店|みせ}‿です。"
+     ],
+     "meaning": {
+      "en": "You can't get in without booking first.",
+      "ja": "人気の和食の店です",
+      "ms": "Tidak boleh masuk tanpa menempah dahulu."
+     },
+     "wrong": [
+      [
+       "した",
+       "until"
+      ],
+      [
+       "する",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{行|い}ける‿か どうかは、{仕事|しごと}‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Whether I can go depends on work.",
+      "ja": "食事に誘われました",
+      "ms": "Boleh pergi atau tidak, bergantung pada kerja."
+     },
+     "wrong": [
+      [
+       "からでないと",
+       "depends"
+      ],
+      [
+       "ならではの",
+       "depends"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{親|おや}‿に ",
+      "{聞|き}いて‿",
+      "からでないと、{返事|へんじ}‿が できません。"
+     ],
+     "meaning": {
+      "en": "I can't answer until I've asked my parents.",
+      "ja": "旅行に誘われました",
+      "ms": "Saya tidak boleh menjawab selagi belum bertanya ibu bapa."
+     },
+     "wrong": [
+      [
+       "{聞|き}いた",
+       "until"
+      ],
+      [
+       "{聞|き}く",
+       "until"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{辛|から}さ‿は、{好|この}み‿",
+      "{次第|しだい}で",
+      " {変|か}えられます。"
+     ],
+     "meaning": {
+      "en": "You can change how hot it is to suit your taste.",
+      "ja": "カレーの店の説明です",
+      "ms": "Kepedasannya boleh diubah mengikut cita rasa."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "depends"
+      ],
+      [
+       "ならではの",
+       "depends"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{皮|かわ}‿を ",
+      "{剥|む}いて‿",
+      "からでないと、{食|た}べられない {芋|いも}‿です。"
+     ],
+     "meaning": {
+      "en": "You can't eat this potato without peeling it first.",
+      "ja": "台所で教えます",
+      "ms": "Ubi ini tidak boleh dimakan selagi belum dikupas."
+     },
+     "wrong": [
+      [
+       "{剥|む}いた",
+       "until"
+      ],
+      [
+       "{剥|む}く",
+       "until"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{食|た}べきれない。{食|た}べかけの パン。",
+   "about": {
+    "en": "All of it, or half of it",
+    "ja": "「きります」「かけの」",
+    "ms": "Habis semua, atau separuh jalan"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{食|た}べます → {食|た}べきります ・ {食|た}べきれません ・ {食|た}べかけの パン ・ {買|か}い{物|もの}の ついでに",
+   "example": 0,
+   "notes": [
+    {
+     "en": "きれません is about the amount: too much to finish. {食|た}べられません can also mean you don't like it.",
+     "ja": "「食べきれません」は、量が多すぎるという意味です。",
+     "ms": "きれません tentang jumlah: terlalu banyak untuk dihabiskan. {食|た}べられません mungkin bermaksud tidak suka."
+    },
+    {
+     "en": "ついでに: the first errand is the real one; the second rides along.",
+     "ja": "「ついでに」の前が大切な用事で、後ろはいっしょにすることです。",
+     "ms": "ついでに: urusan pertama yang utama; yang kedua menumpang."
+    }
+   ],
+   "decoys": [
+    "と",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{多|おお}すぎて、",
+      "{食|た}べきれ",
+      "ません。"
+     ],
+     "meaning": {
+      "en": "It's too much, I can't finish it.",
+      "ja": "大きい丼です",
+      "ms": "Terlalu banyak, tidak terhabis."
+     },
+     "wrong": [
+      [
+       "{食|た}べかけ",
+       "finish"
+      ],
+      [
+       "{食|た}べたがり",
+       "finish"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{飲|の}みかけ‿の",
+      " お{茶|ちゃ}‿を こぼして しまった。"
+     ],
+     "meaning": {
+      "en": "I spilled my half-drunk tea.",
+      "ja": "机の上がぬれました",
+      "ms": "Saya tertumpahkan teh yang separuh diminum."
+     },
+     "wrong": [
+      [
+       "{飲|の}みきり‿の",
+       "half"
+      ],
+      [
+       "{飲|の}みやすい‿の",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{買|か}い{物|もの}‿の ",
+      "ついでに",
+      "、{手紙|てがみ}‿を {出|だ}して きた。"
+     ],
+     "meaning": {
+      "en": "I posted a letter while I was out shopping.",
+      "ja": "スーパーの隣に、郵便局があります",
+      "ms": "Alang-alang membeli-belah, saya mengeposkan surat."
+     },
+     "wrong": [
+      [
+       "{代|か}わりに",
+       "while"
+      ],
+      [
+       "たび‿に",
+       "while"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {牛乳|ぎゅうにゅう}‿は、{今日|きょう} ",
+      "{飲|の}みきって",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please finish this milk today.",
+      "ja": "期限が今日までです",
+      "ms": "Sila habiskan susu ini hari ini."
+     },
+     "wrong": [
+      [
+       "{飲|の}みかけて",
+       "finish"
+      ],
+      [
+       "{飲|の}みすぎて",
+       "finish"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{作|つく}りかけ‿の",
+      " {料理|りょうり}‿を {見|み}て、{母|はは}‿が {笑|わら}った。"
+     ],
+     "meaning": {
+      "en": "Mum laughed at the half-made dish.",
+      "ja": "子どもが料理を始めました",
+      "ms": "Ibu ketawa melihat masakan yang separuh siap."
+     },
+     "wrong": [
+      [
+       "{作|つく}りきり‿の",
+       "half"
+      ],
+      [
+       "{作|つく}りやすい‿の",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{京都|きょうと}‿へ {行|い}った ",
+      "ついでに",
+      "、{友|とも}だち‿に {会|あ}った。"
+     ],
+     "meaning": {
+      "en": "While I was in Kyoto I met a friend.",
+      "ja": "仕事で京都へ行きました",
+      "ms": "Alang-alang ke Kyoto, saya berjumpa kawan."
+     },
+     "wrong": [
+      [
+       "{代|か}わりに",
+       "while"
+      ],
+      [
+       "たび‿に",
+       "while"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一日|いちにち}‿では、とても ",
+      "{見|み}きれない",
+      " {広|ひろ}さ‿です。"
+     ],
+     "meaning": {
+      "en": "It's far too big to see in one day.",
+      "ja": "大きい博物館の話です",
+      "ms": "Terlalu luas untuk dilihat habis dalam sehari."
+     },
+     "wrong": [
+      [
+       "{見|み}かけ‿の",
+       "finish"
+      ],
+      [
+       "{見|み}たがる",
+       "finish"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{食|た}べかけ‿の",
+      " {菓子|かし}‿を、{袋|ふくろ}‿に {戻|もど}しました。"
+     ],
+     "meaning": {
+      "en": "I put the half-eaten sweets back in the bag.",
+      "ja": "電話が鳴りました",
+      "ms": "Saya memasukkan semula kuih yang separuh dimakan ke dalam beg."
+     },
+     "wrong": [
+      [
+       "{食|た}べきり‿の",
+       "half"
+      ],
+      [
+       "{食|た}べやすい‿の",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{掃除|そうじ}‿の ",
+      "ついでに",
+      "、いらない {物|もの}‿を {捨|す}てた。"
+     ],
+     "meaning": {
+      "en": "While cleaning, I threw out what I didn't need.",
+      "ja": "日曜日にしたことです",
+      "ms": "Sambil mengemas, saya membuang barang yang tidak diperlukan."
+     },
+     "wrong": [
+      [
+       "{代|か}わりに",
+       "while"
+      ],
+      [
+       "たび‿に",
+       "while"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{米|こめ}‿を {全部|ぜんぶ} ",
+      "{使|つか}いきって",
+      " しまった。"
+     ],
+     "meaning": {
+      "en": "We've used up all the rice.",
+      "ja": "今日はパンにします",
+      "ms": "Beras sudah habis digunakan."
+     },
+     "wrong": [
+      [
+       "{使|つか}いかけて",
+       "finish"
+      ],
+      [
+       "{使|つか}いすぎて",
+       "finish"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{机|つくえ}‿の {上|うえ}‿に、",
+      "{読|よ}みかけ‿の",
+      " {本|ほん}‿が ある。"
+     ],
+     "meaning": {
+      "en": "There's a half-read book on the desk.",
+      "ja": "昨日の夜、途中で寝ました",
+      "ms": "Ada buku yang separuh dibaca di atas meja."
+     },
+     "wrong": [
+      [
+       "{読|よ}みきり‿の",
+       "half"
+      ],
+      [
+       "{読|よ}みやすい‿の",
+       "half"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}‿の {分|ぶん}‿を {作|つく}る ",
+      "ついでに",
+      "、{弟|おとうと}‿の {分|ぶん}‿も {作|つく}る。"
+     ],
+     "meaning": {
+      "en": "While making mine, I make my brother's too.",
+      "ja": "朝、弁当を作ります",
+      "ms": "Sambil membuat untuk diri sendiri, saya buat untuk adik juga."
+     },
+     "wrong": [
+      [
+       "{代|か}わりに",
+       "while"
+      ],
+      [
+       "たび‿に",
+       "while"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "プロだけあって、{店|みせ}ならではの {味|あじ}です。",
+   "about": {
+    "en": "As you'd expect, only here, and made for",
+    "ja": "「だけあって」「ならではの」「向けの」",
+    "ms": "Memang patut, hanya di sini, dan untuk"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{産地|さんち} → {産地|さんち}だけあって ・ {京都|きょうと} → {京都|きょうと}ならではの {味|あじ} ・ {子|こ}ども → {子|こ}ども{向|む}けの {本|ほん}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "だけあって praises. For something bad, use another word.",
+     "ja": "「だけあって」は、ほめるときに使います。",
+     "ms": "だけあって memuji. Untuk perkara buruk, guna perkataan lain."
+    },
+    {
+     "en": "{子|こ}ども{向|む}け is made for children; {子|こ}ども{向|む}き suits children, whoever it was made for.",
+     "ja": "「向け」は作った目的、「向き」は合っているかどうかです。",
+     "ms": "{向|む}け: tujuan dibuat; {向|む}き: kesesuaian."
+    }
+   ],
+   "decoys": [
+    "も",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{高|たか}い‿",
+      "だけあって",
+      "、よく {切|き}れる {包丁|ほうちょう}‿です。"
+     ],
+     "meaning": {
+      "en": "It's expensive, and it cuts well, as it should.",
+      "ja": "新しい包丁を使いました",
+      "ms": "Memang berbaloi harganya, pisau ini tajam."
+     },
+     "wrong": [
+      [
+       "{次第|しだい}で",
+       "worthy"
+      ],
+      [
+       "ついでに",
+       "worthy"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は、{京都|きょうと}‿",
+      "ならではの",
+      " {菓子|かし}‿です。"
+     ],
+     "meaning": {
+      "en": "These are sweets you only find in Kyoto.",
+      "ja": "お土産を渡します",
+      "ms": "Ini kuih yang hanya ada di Kyoto."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "only"
+      ],
+      [
+       "からでないと",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども",
+      "{向|む}け‿の",
+      " カレー‿は、{甘|あま}い‿です。"
+     ],
+     "meaning": {
+      "en": "Curry made for children is mild and sweet.",
+      "ja": "スーパーで選びます",
+      "ms": "Kari untuk kanak-kanak manis."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "aimed"
+      ],
+      [
+       "{次第|しだい}の",
+       "aimed"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人気|にんき}‿の {店|みせ}‿",
+      "だけあって",
+      "、{一時|いちじ}{間|あいだ}‿も {待|ま}った。"
+     ],
+     "meaning": {
+      "en": "It's popular all right: we waited an hour.",
+      "ja": "並んで入りました",
+      "ms": "Memang patut kedai popular, kami menunggu sejam."
+     },
+     "wrong": [
+      [
+       "ついでに",
+       "worthy"
+      ],
+      [
+       "{次第|しだい}で",
+       "worthy"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{秋|あき}‿",
+      "ならではの",
+      " {味|あじ}‿を {楽|たの}しんで ください。"
+     ],
+     "meaning": {
+      "en": "Please enjoy the tastes only autumn brings.",
+      "ja": "レストランのメニューです",
+      "ms": "Nikmatilah rasa yang hanya ada pada musim luruh."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "only"
+      ],
+      [
+       "からでないと",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外国人|がいこくじん}",
+      "{向|む}け‿の",
+      " メニュー‿も あります。"
+     ],
+     "meaning": {
+      "en": "We also have a menu for foreigners.",
+      "ja": "店員が言います",
+      "ms": "Kami juga ada menu untuk orang asing."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "aimed"
+      ],
+      [
+       "{次第|しだい}の",
+       "aimed"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} {作|つく}って いる‿",
+      "だけあって",
+      "、{早|はや}い‿ですね。"
+     ],
+     "meaning": {
+      "en": "You make it every day, and it shows. You're quick!",
+      "ja": "友だちをほめます",
+      "ms": "Memang patut, awak buat setiap hari, cepat betul."
+     },
+     "wrong": [
+      [
+       "ついでに",
+       "worthy"
+      ],
+      [
+       "{次第|しだい}で",
+       "worthy"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{手作|てづく}り‿",
+      "ならではの",
+      " {温|あたた}かさ‿が あります。"
+     ],
+     "meaning": {
+      "en": "It has the warmth only home-made things have.",
+      "ja": "祖母の菓子です",
+      "ms": "Ada kemesraan yang hanya ada pada buatan tangan."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "only"
+      ],
+      [
+       "からでないと",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一人暮|ひとりぐ}らし‿の {人|ひと}",
+      "{向|む}け‿の",
+      " {小|ちい}さい {冷蔵庫|れいぞうこ}‿です。"
+     ],
+     "meaning": {
+      "en": "It's a small fridge for people living alone.",
+      "ja": "電気の店で説明します",
+      "ms": "Ini peti sejuk kecil untuk orang yang tinggal sendirian."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "aimed"
+      ],
+      [
+       "{次第|しだい}の",
+       "aimed"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{米|こめ}‿の {産地|さんち}‿",
+      "だけあって",
+      "、ご{飯|はん}‿が おいしい。"
+     ],
+     "meaning": {
+      "en": "It's rice country, and the rice tastes like it.",
+      "ja": "新潟の旅館です",
+      "ms": "Memang patut tempat pengeluaran beras, nasinya sedap."
+     },
+     "wrong": [
+      [
+       "ついでに",
+       "worthy"
+      ],
+      [
+       "{次第|しだい}で",
+       "worthy"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{港|みなと}‿の {町|まち}‿",
+      "ならではの",
+      " {新鮮|しんせん}‿な {刺身|さしみ}‿です。"
+     ],
+     "meaning": {
+      "en": "This is the kind of fresh sashimi only a harbour town has.",
+      "ja": "旅行の写真を見せます",
+      "ms": "Ini sashimi segar yang hanya ada di bandar pelabuhan."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "only"
+      ],
+      [
+       "からでないと",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{高齢者|こうれいしゃ}",
+      "{向|む}け‿の",
+      " {食事|しょくじ}‿を {作|つく}って います。"
+     ],
+     "meaning": {
+      "en": "We make meals for older people.",
+      "ja": "会社の仕事を説明します",
+      "ms": "Kami membuat makanan untuk warga emas."
+     },
+     "wrong": [
+      [
+       "だけあって",
+       "aimed"
+      ],
+      [
+       "{次第|しだい}の",
+       "aimed"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{味|あじ}と {作|つく}り{方|かた}の {言葉|ことば}",
+   "about": {
+    "en": "The words of taste and cooking",
+    "ja": "味と作り方のことば",
+    "ms": "Kata-kata rasa dan cara memasak"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{炒|いた}めます ・ {揚|あ}げます ・ {茹|ゆ}でます ・ {煮込|にこ}みます ・ {混|ま}ぜます ・ {刻|きざ}みます ・ {剥|む}きます ・ {濃|こ}い ⇔ {薄|うす}い",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{茹|ゆ}でます is only water; {煮|に}ます has flavour in it; {炊|た}きます is for rice.",
+     "ja": "「茹でます」は水だけ、「煮ます」は味をつけて、「炊きます」は米です。",
+     "ms": "{茹|ゆ}でます air sahaja; {煮|に}ます dengan perasa; {炊|た}きます untuk nasi."
+    },
+    {
+     "en": "{冷|さ}めます is for hot things losing heat; {冷|ひ}えます is for getting properly cold.",
+     "ja": "「冷めます」は熱い物が、「冷えます」はとても冷たくなることです。",
+     "ms": "{冷|さ}めます: makanan panas hilang panasnya; {冷|ひ}えます: menjadi betul-betul sejuk."
+    }
+   ],
+   "decoys": [
+    "は",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "まず、{野菜|やさい}‿の {皮|かわ}‿を ",
+      "{剥|む}いて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "First, please peel the vegetables.",
+      "ja": "外側を取ります",
+      "ms": "Mula-mula, sila kupas sayur."
+     },
+     "wrong": [
+      [
+       "{炊|た}いて",
+       "word"
+      ],
+      [
+       "{注|そそ}いで",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You teach someone to cook.",
+      "ja": "料理を教えます。",
+      "ms": "Anda mengajar memasak."
+     }
+    },
+    {
+     "gap": [
+      "{早|はや}く {食|た}べない‿と、",
+      "{冷|さ}めて",
+      " しまいます‿よ。"
+     ],
+     "meaning": {
+      "en": "Eat it soon or it'll get cold.",
+      "ja": "温かい料理が来ました",
+      "ms": "Cepat makan, nanti sejuk."
+     },
+     "wrong": [
+      [
+       "{混|ま}ぜて",
+       "word"
+      ],
+      [
+       "{飽|あ}きて",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend is busy with the phone, and the food is hot.",
+      "ja": "友だちが、熱い料理の前で電話を見ています。",
+      "ms": "Kawan sibuk dengan telefon di hadapan makanan panas."
+     }
+    },
+    {
+     "gap": [
+      "{少|すこ}し {味|あじ}‿が ",
+      "{濃|こ}い‿",
+      "ですね。{水|みず}‿を {足|た}しましょう。"
+     ],
+     "meaning": {
+      "en": "It's a bit strong. Let's add water.",
+      "ja": "塩が多すぎました",
+      "ms": "Rasanya agak pekat. Mari tambah air."
+     },
+     "wrong": [
+      [
+       "{新鮮|しんせん}",
+       "word"
+      ],
+      [
+       "{手頃|てごろ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The soup is too salty.",
+      "ja": "汁の味が強すぎます。",
+      "ms": "Sup terlalu masin."
+     }
+    },
+    {
+     "gap": [
+      "{変|へん}‿な {匂|にお}い‿が します。",
+      "{腐|くさ}って",
+      " いる ようです。"
+     ],
+     "meaning": {
+      "en": "It smells odd. It seems to have gone bad.",
+      "ja": "1週間前の肉です",
+      "ms": "Baunya pelik. Nampaknya sudah basi."
+     },
+     "wrong": [
+      [
+       "{焼|や}けて",
+       "word"
+      ],
+      [
+       "{炊|た}けて",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You open old food.",
+      "ja": "古い食べ物を開けました。",
+      "ms": "Anda membuka makanan lama."
+     }
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} {同|おな}じ {物|もの}‿だと、",
+      "{飽|あ}きます‿",
+      "よ。"
+     ],
+     "meaning": {
+      "en": "You get tired of the same thing every day.",
+      "ja": "一週間、ずっとカレーです",
+      "ms": "Kalau makanan sama setiap hari, jemulah."
+     },
+     "wrong": [
+      [
+       "{味|あじ}わいます",
+       "word"
+      ],
+      [
+       "{混|ま}ざります",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "It's curry again.",
+      "ja": "今日もカレーです。",
+      "ms": "Kari lagi hari ini."
+     }
+    },
+    {
+     "gap": [
+      "{魚|さかな}‿が とても ",
+      "{新鮮|しんせん}‿",
+      "ですね。"
+     ],
+     "meaning": {
+      "en": "The fish is very fresh.",
+      "ja": "今朝、海でとりました",
+      "ms": "Ikan ini sangat segar."
+     },
+     "wrong": [
+      [
+       "{好物|こうぶつ}",
+       "word"
+      ],
+      [
+       "{適量|てきりょう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You taste sashimi in a harbour town.",
+      "ja": "港の町で刺身を食べます。",
+      "ms": "Anda merasa sashimi di bandar pelabuhan."
+     }
+    },
+    {
+     "gap": [
+      "{火|ひ}‿が {強|つよ}くて、",
+      "{焦|こ}げて",
+      " しまいました。"
+     ],
+     "meaning": {
+      "en": "The heat was too high and it burned.",
+      "ja": "肉が黒くなりました",
+      "ms": "Api terlalu besar, jadi hangus."
+     },
+     "wrong": [
+      [
+       "{冷|さ}めて",
+       "word"
+      ],
+      [
+       "{腐|くさ}って",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "The meat is black.",
+      "ja": "肉が黒いです。",
+      "ms": "Daging menjadi hitam."
+     }
+    },
+    {
+     "gap": [
+      "{野菜|やさい}‿を {細|こま}かく ",
+      "{刻|きざ}みます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Chop the vegetables finely.",
+      "ja": "包丁を使います",
+      "ms": "Cincang sayur halus-halus."
+     },
+     "wrong": [
+      [
+       "{注|そそ}ぎます",
+       "word"
+      ],
+      [
+       "{炊|た}きます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks what the knife is for.",
+      "ja": "包丁で何をするか聞かれました。",
+      "ms": "Seseorang bertanya apa yang dibuat dengan pisau."
+     }
+    },
+    {
+     "gap": [
+      "すみません、{水|みず}‿を ",
+      "こぼして",
+      " しまいました。"
+     ],
+     "meaning": {
+      "en": "I'm sorry, I've spilled the water.",
+      "ja": "テーブルがぬれました",
+      "ms": "Maaf, saya tertumpahkan air."
+     },
+     "wrong": [
+      [
+       "{揚|あ}げて",
+       "word"
+      ],
+      [
+       "{刻|きざ}んで",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your glass falls over in a restaurant.",
+      "ja": "店で、コップが倒れました。",
+      "ms": "Gelas anda terbalik di restoran."
+     }
+    },
+    {
+     "gap": [
+      "{肉|にく}‿を {醤油|しょうゆ}‿に {三|さん}{時間|じかん} ",
+      "{漬|つ}けて",
+      " おきます。"
+     ],
+     "meaning": {
+      "en": "I leave the meat in soy sauce for three hours.",
+      "ja": "味を付けます",
+      "ms": "Saya memeram daging dalam kicap selama tiga jam."
+     },
+     "wrong": [
+      [
+       "{剥|む}いて",
+       "word"
+      ],
+      [
+       "{蒸|む}して",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks why your meat tastes so good.",
+      "ja": "友だちが、肉の味をほめます。",
+      "ms": "Kawan memuji rasa daging anda."
+     }
+    },
+    {
+     "gap": [
+      "この {店|みせ}‿は、{値段|ねだん}‿も ",
+      "{手頃|てごろ}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "The prices here are reasonable too.",
+      "ja": "高くないです",
+      "ms": "Harga di kedai ini pun berpatutan."
+     },
+     "wrong": [
+      [
+       "{新鮮|しんせん}",
+       "word"
+      ],
+      [
+       "{独特|どくとく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You recommend a lunch place.",
+      "ja": "昼ご飯の店を勧めます。",
+      "ms": "Anda mengesyorkan tempat makan tengah hari."
+     }
+    },
+    {
+     "gap": [
+      "{暑|あつ}い {日|ひ}‿は、",
+      "さっぱり",
+      "した {物|もの}‿が {食|た}べたい‿です。"
+     ],
+     "meaning": {
+      "en": "On hot days I want something light.",
+      "ja": "油の多い物は食べたくないです",
+      "ms": "Pada hari panas, saya mahu makan yang ringan."
+     },
+     "wrong": [
+      [
+       "こってり",
+       "word"
+      ],
+      [
+       "たっぷり",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "It's 35 degrees. What shall we eat?",
+      "ja": "とても暑い日です。何を食べますか。",
+      "ms": "Hari yang sangat panas. Makan apa?"
+     }
+    }
+   ]
+  }
+ ]
+}

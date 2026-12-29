@@ -1,0 +1,322 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g33",
+ "chapter": 33,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Find the date, the place, the condition and the deadline in a notice in one minute.",
+   "ja": "お知らせから、日時、場所、条件、締め切りを一分で見つける。",
+   "ms": "Mencari tarikh, tempat, syarat dan tarikh akhir dalam notis dalam masa seminit."
+  },
+  {
+   "en": "Turn the stiff words of a notice into plain spoken Japanese for a friend.",
+   "ja": "お知らせのかたいことばを、やさしい会話のことばに直す。",
+   "ms": "Menukar kata-kata formal notis kepada bahasa Jepun biasa untuk kawan."
+  },
+  {
+   "en": "Report figures: shares, rises and falls, and what they are based on.",
+   "ja": "割合や変化、データのもとを報告する。",
+   "ms": "Melaporkan angka: bahagian, kenaikan dan penurunan, serta asasnya."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{工事|こうじ}{中|ちゅう}‿に つき、お{降|お}り‿の {際|さい}は",
+   "patterns": [
+    "f01",
+    "f02",
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "どうして エレベーター‿が {使|つか}えない‿んですか。",
+     "b": "{点検|てんけん}‿に つき、{使|つか}えません。"
+    },
+    {
+     "a": "{申|もう}し{込|こ}み‿の {際|さい}に、{何|なに}‿が {必要|ひつよう}‿ですか。",
+     "b": "{身分|みぶん}{証明書|しょうめいしょ}‿が {必要|ひつよう}‿です。"
+    },
+    {
+     "a": "{契約|けいやく}‿に あたって、{何|なに}‿を {確認|かくにん}します‿か。",
+     "b": "{家賃|やちん}‿と {期間|きかん}‿を {確認|かくにん}します。"
+    }
+   ],
+   "note": {
+    "en": "Bring photos of real signs. One learner reads the sign, another says it as they would to a friend: «{点検|てんけん}‿に つき、{使|つか}えません» becomes «{点検|てんけん}だから、{使|つか}えない‿よ».",
+    "ja": "本当の看板の写真を使います。一人が読んで、もう一人が友だちに言うことばに直します。「点検につき、使えません」は「点検だから、使えないよ」です。",
+    "ms": "Bawa gambar papan tanda sebenar. Seorang membaca, seorang lagi menyebutnya seperti kepada kawan: «{点検|てんけん}‿に つき、{使|つか}えません» menjadi «{点検|てんけん}だから、{使|つか}えない‿よ»."
+   },
+   "watch": {
+    "en": "On signs につき also means “per”: {一人|ひとり}に つき {1個|いっこ}. The number shows which it is.",
+    "ja": "「一人につき一個」の「につき」は、「一人に一個ずつ」という意味です。",
+    "ms": "Pada papan tanda につき juga bermaksud “setiap”: {一人|ひとり}に つき {1個|いっこ}. Nombor menunjukkan maksudnya."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{決|き}まり‿{次第|しだい}、ご{連絡|れんらく}します。",
+   "patterns": [
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "いつ {連絡|れんらく}‿が あります‿か。",
+     "b": "{詳細|しょうさい}‿が {決|き}まり‿{次第|しだい}、ご{連絡|れんらく}します。"
+    },
+    {
+     "a": "{会議|かいぎ}‿の {後|あと}、{来|こ}られます‿か。",
+     "b": "はい、{終|お}わり‿{次第|しだい} {行|い}きます。"
+    },
+    {
+     "a": "{土日|どにち}‿も {開|あ}いて います‿か。",
+     "b": "いいえ、{土日|どにち}‿を {除|のぞ}いて、{毎日|まいにち} {開|あ}いて います。"
+    }
+   ],
+   "note": {
+    "en": "Play the office: one learner asks «いつ できます‿か», the other always answers with {次第|しだい} and a reason: «データ‿が {届|とど}き‿{次第|しだい}、{作|つく}ります».",
+    "ja": "会社の会話をします。「いつできますか」に、いつも「次第」で答えます。「データが届き次第、作ります」。",
+    "ms": "Main peranan pejabat: seorang bertanya «いつ できます‿か», seorang lagi menjawab dengan {次第|しだい}: «データ‿が {届|とど}き‿{次第|しだい}、{作|つく}ります»."
+   },
+   "watch": {
+    "en": "{次第|しだい} with the past is wrong: ‹{着|つ}き{次第|しだい}、{電話|でんわ}しました›. Use たら すぐ for that.",
+    "ja": "過去のことに「次第」は使えません。「着いたら、すぐ電話しました」と言います。",
+    "ms": "{次第|しだい} dengan masa lampau salah: ‹{着|つ}き{次第|しだい}、{電話|でんわ}しました›. Guna たら すぐ."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{三|さん}{分|ぶん}の {一|いち}、{100人|ひゃくにん}‿の うち",
+   "patterns": [
+    "f06",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "{男性|だんせい}‿は どのぐらい‿ですか。",
+     "b": "{回答|かいとう}{者|しゃ}‿の {三|さん}{分|ぶん}の {一|いち}‿です。"
+    },
+    {
+     "a": "この {数字|すうじ}‿は {本当|ほんとう}‿ですか。",
+     "b": "はい、{統計|とうけい}‿に {基|もと}づいて います。"
+    },
+    {
+     "a": "{売|う}り{上|あ}げ‿は どう‿ですか。",
+     "b": "{前年|ぜんねん}‿を {上回|うわまわ}りました。"
+    }
+   ],
+   "note": {
+    "en": "Take a class survey with three questions and report it in one sentence each: «{10人|じゅうにん}‿の うち、{7人|しちにん}‿が {電車|でんしゃ}‿で {来|き}ます».",
+    "ja": "クラスで三つの質問をして、結果を一文ずつ報告します。「10人のうち、七人が電車で来ます」。",
+    "ms": "Buat tinjauan kelas dengan tiga soalan dan laporkan dengan satu ayat setiap satu: «{10人|じゅうにん}‿の うち、{7人|しちにん}‿が {電車|でんしゃ}‿で {来|き}ます»."
+   },
+   "watch": {
+    "en": "English speakers read fractions from the top. «{三|さん}{分|ぶん}の {一|いち}» starts from the whole, three parts.",
+    "ja": "分数を上から読む人がいます。「三分の一」は、下の数字が先です。",
+    "ms": "Ramai membaca pecahan dari atas. «{三|さん}{分|ぶん}の {一|いち}» bermula dengan keseluruhan."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "{支払|しはら}う‿ものと します。",
+   "patterns": [
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{参加|さんか}{費|ひ}‿は いつ {払|はら}います‿か。",
+     "b": "{当日|とうじつ} {支払|しはら}う‿ものと します、と {書|か}いて あります。"
+    },
+    {
+     "a": "{書類|しょるい}‿は {返|かえ}して もらえます‿か。",
+     "b": "いいえ、{返|かえ}さない‿ものと します。"
+    },
+    {
+     "a": "{次|つぎ}‿の {会議|かいぎ}‿は どこ‿ですか。",
+     "b": "{本社|ほんしゃ}‿で {行|おこな}う こと‿と しました。"
+    }
+   ],
+   "note": {
+    "en": "This is for reading more than speaking. Let learners find ものと します in a contract or a set of rules and explain each one simply.",
+    "ja": "話すより、読むための文型です。規則や契約書から探して、やさしく説明します。",
+    "ms": "Ini lebih untuk membaca daripada bercakap. Minta pelajar mencari ものと します dalam kontrak atau peraturan dan menerangkannya."
+   },
+   "watch": {
+    "en": "ことに します is your own decision; ことと します is how a group writes its decision down.",
+    "ja": "「ことにします」は自分で決めること、「こととします」は会などが決めて書くことです。",
+    "ms": "ことに します ialah keputusan sendiri; ことと します ialah cara kumpulan menulis keputusannya."
+   }
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "{除|のぞ}いて",
+   "lines": [
+    "{土日|どにち}‿を {除|のぞ}いて",
+    "{一部|いちぶ}‿を {除|のぞ}き"
+   ],
+   "note": {
+    "en": "The voice is low on の, high on ぞ. Learners often say のぞいて (peep) the same way, and context settles it.",
+    "ja": "「除いて」と「のぞいて」は同じ音です。前後の意味でわかります。",
+    "ms": "Suara rendah pada の, tinggi pada ぞ. のぞいて (mengintai) bunyinya sama; konteks menentukan."
+   }
+  },
+  {
+   "focus": "〜{分|ぶん}の 〜",
+   "lines": [
+    "{三|さん}{分|ぶん}の {一|いち}",
+    "{四|よん}{分|ぶん}の {三|さん}"
+   ],
+   "note": {
+    "en": "{分|ふん} is ぶん here, never ふん or ぷん: さんぶんの いち.",
+    "ja": "ここの「分」は「ぶん」です。「ふん」「ぷん」ではありません。",
+    "ms": "{分|ふん} dibaca ぶん di sini, bukan ふん atau ぷん: さんぶんの いち."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "At the city hall counter, asking about a course.",
+   "ja": "市役所の窓口で、講座について聞きます。",
+   "ms": "Di kaunter pejabat bandar, bertanya tentang kursus."
+  },
+  "lines": [
+   {
+    "who": "ファラ",
+    "text": "すみません。{日本|にほん}{語|ご}‿の {講座|こうざ}‿に [[{申|もう}し{込|こ}みたい]]‿んですが。"
+   },
+   {
+    "who": "{係員|かかりいん}",
+    "text": "ありがとうございます。{申|もう}し{込|こ}み‿の [[{際|さい}に]]、{身分|みぶん}{証明書|しょうめいしょ}‿が {必要|ひつよう}‿です。"
+   },
+   {
+    "who": "ファラ",
+    "text": "はい、{持|も}って います。いつ {始|はじ}まります‿か。"
+   },
+   {
+    "who": "{係員|かかりいん}",
+    "text": "{10月|じゅうがつ} {中旬|ちゅうじゅん}‿の {予定|よてい}‿です。{詳細|しょうさい}‿が [[{決|き}まり‿{次第|しだい}]]、メール‿で お{知|し}らせします。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{授業|じゅぎょう}‿は {毎日|まいにち} あります‿か。"
+   },
+   {
+    "who": "{係員|かかりいん}",
+    "text": "{土日|どにち}‿を [[{除|のぞ}いて]]、{毎日|まいにち} あります。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{参加者|さんかしゃ}‿は、どんな {人|ひと}‿が {多|おお}い‿ですか。"
+   },
+   {
+    "who": "{係員|かかりいん}",
+    "text": "{30人|さんじゅうにん}‿の [[うち]]、{半分|はんぶん}‿が {会社員|かいしゃいん}‿です。"
+   },
+   {
+    "who": "ファラ",
+    "text": "わかりました。{年齢|ねんれい}‿も {書|か}かなければ なりません‿か。"
+   },
+   {
+    "who": "{係員|かかりいん}",
+    "text": "いいえ、その {欄|らん}‿は [[{任意|にんい}]]‿です。{書|か}かなくて‿も いい‿ですよ。"
+   }
+  ],
+  "change": {
+   "en": "Change it: a sports club, with a fee and a health certificate.",
+   "ja": "条件を変える：スポーツクラブ。お金と健康診断の書類が必要。",
+   "ms": "Ubah: kelab sukan, dengan yuran dan sijil kesihatan."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You work at the counter. You have a course with a date, a limit on places and one rule.",
+   "ja": "窓口の人。講座の日時、人数、決まりを一つ考えて説明する。",
+   "ms": "Anda bekerja di kaunter. Anda ada kursus dengan tarikh, had tempat dan satu peraturan."
+  },
+  "b": {
+   "en": "You want to join. Ask when, how much, what to bring and what happens if it is full.",
+   "ja": "参加したい。いつ、いくら、何が必要か、いっぱいのときはどうなるか聞く。",
+   "ms": "Anda mahu menyertai. Tanya bila, berapa, apa yang perlu dibawa dan apa jadi jika penuh."
+  },
+  "after": {
+   "en": "Write the notice for the course together in five lines.",
+   "ja": "二人で、講座のお知らせを五行で書く。",
+   "ms": "Tulis bersama notis kursus itu dalam lima baris."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a notice for an event at your building or office (seven lines).",
+   "ja": "マンションか会社の行事のお知らせを書く（7文）。",
+   "ms": "Tulis notis untuk acara di bangunan atau pejabat anda (tujuh baris)."
+  },
+  "model": "{掃除|そうじ}‿の {会|かい}‿を {行|おこな}います。{日時|にちじ}‿は {11月|じゅういちがつ} {3日|みっか}、{午前|ごぜん} {10時|じゅうじ} {開始|かいし}‿です。{雨|あめ}‿の {場合|ばあい}‿は、{翌日|よくじつ}‿に {延期|えんき}します。{参加|さんか}‿の {際|さい}は、{動|うご}きやすい {服装|ふくそう}‿で {来|き}て ください。{申|もう}し{込|こ}み‿は、{前日|ぜんじつ}‿までに {管理人|かんりにん}‿へ お{願|ねが}いします。{30人|さんじゅうにん}‿に {達|たっ}し‿{次第|しだい}、{受付|うけつけ}‿を {終了|しゅうりょう}します。{詳細|しょうさい}‿は、{管理人|かんりにん}‿に お{問|と}い{合|あ}わせ ください。"
+ },
+ "test": [
+  {
+   "prompt": "{工事|こうじ}{中|ちゅう}‿___、この {道|みち}‿は {通|とお}れません。",
+   "answer": "に つき",
+   "cue": {
+    "en": "A sign.",
+    "ja": "看板のことばです。",
+    "ms": "Papan tanda."
+   }
+  },
+  {
+   "prompt": "{詳細|しょうさい}‿が ___{次第|しだい}、ご{連絡|れんらく}します。",
+   "answer": "{決|き}まり‿",
+   "cue": {
+    "en": "Use {決|き}まります.",
+    "ja": "「決まります」を使います。",
+    "ms": "Guna {決|き}まります."
+   }
+  },
+  {
+   "prompt": "{土日|どにち}‿を ___、{毎日|まいにち} {開|あ}いて います。",
+   "answer": "{除|のぞ}いて"
+  },
+  {
+   "prompt": "{申|もう}し{込|こ}み‿の ___、{写真|しゃしん}‿が {必要|ひつよう}‿です。",
+   "answer": "{際|さい}に"
+  },
+  {
+   "prompt": "{回答|かいとう}{者|しゃ}‿の うち、{三|さん}___の {一|いち}‿が {男性|だんせい}‿です。",
+   "answer": "{分|ふん}‿"
+  },
+  {
+   "prompt": "この {報告|ほうこく}‿は {統計|とうけい}‿に ___ います。",
+   "answer": "{基|もと}づいて"
+  },
+  {
+   "prompt": "{売|う}り{上|あ}げ‿は {前年|ぜんねん}‿を ___。",
+   "answer": "{上回|うわまわ}りました",
+   "cue": {
+    "en": "It was higher.",
+    "ja": "前より多いです。",
+    "ms": "Lebih tinggi."
+   }
+  },
+  {
+   "prompt": "{年齢|ねんれい}‿は {任意|にんい}‿ですが、{名前|なまえ}‿は ___です。",
+   "answer": "{必須|ひっす}‿"
+  },
+  {
+   "prompt": "{18歳|じゅうはっさい}___は {入|い}れません。{18歳|じゅうはっさい}‿は {入|い}れます。",
+   "answer": "{未満|みまん}‿"
+  }
+ ],
+ "culture": {
+  "en": "The Japanese fiscal and school year starts on 1 April, so a report on the 2026 {年度|ねんど} runs to March 2027. New jobs, schools and many contracts begin in April.",
+  "ja": "日本の年度は四月に始まり、翌年の三月に終わります。会社や学校も、四月に始まります。",
+  "ms": "Tahun kewangan dan sekolah di Jepun bermula 1 April, jadi laporan 2026 {年度|ねんど} berakhir Mac 2027. Pekerjaan, sekolah dan banyak kontrak bermula pada April."
+ }
+}

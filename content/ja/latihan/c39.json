@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{食事|しょくじ}",
+  "{掃除|そうじ}",
+  "{予算|よさん}",
+  "{場所|ばしょ}",
+  "{希望|きぼう}",
+  "{期待|きたい}",
+  "{聞|き}く",
+  "{聞|き}いて",
+  "{続|つづ}ける",
+  "{続|つづ}けて"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c39",
+ "chapter": 39,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🤝",
+ "title": {
+  "text": "{支|ささ}え{合|あ}う {言葉|ことば}",
+  "meaning": {
+   "en": "In addition, not to mention, over, in answer to, without, from the standpoint of, only when, although",
+   "ja": "「に加えて」「はもちろん」「をめぐって」「に応えて」「抜きで」「上」「てこそ」「ながらも」",
+   "ms": "Selain, apatah lagi, tentang, memenuhi, tanpa, dari segi, hanya apabila, walaupun"
+  }
+ },
+ "slips": {
+  "plus": {
+   "en": "One more thing on top: に {加|くわ}えて.",
+   "ja": "もう一つ足すときは「に加えて」です。",
+   "ms": "Satu lagi: に {加|くわ}えて."
+  },
+  "course": {
+   "en": "Of course that, and this too: はもちろん.",
+   "ja": "それは言わなくてもわかる、これも、というときは「はもちろん」です。",
+   "ms": "Sudah tentu itu, dan ini juga: はもちろん."
+  },
+  "over": {
+   "en": "What they are arguing about: を めぐって.",
+   "ja": "意見が分かれていることは「をめぐって」です。",
+   "ms": "Perkara yang dipertikaikan: を めぐって."
+  },
+  "answer": {
+   "en": "Doing what someone hoped for: に {応|こた}えて.",
+   "ja": "希望や期待のとおりにするときは「に応えて」です。",
+   "ms": "Memenuhi harapan: に {応|こた}えて."
+  },
+  "without": {
+   "en": "Leaving something out: {抜|ぬ}きで, {抜|ぬ}きには.",
+   "ja": "入れないなら「抜きで」「抜きには」です。",
+   "ms": "Tanpa: {抜|ぬ}きで, {抜|ぬ}きには."
+  },
+  "side": {
+   "en": "From that side of things: {上|うえ} (じょう).",
+   "ja": "その面から見るときは「上」です。",
+   "ms": "Dari segi itu: {上|うえ} (じょう)."
+  },
+  "only": {
+   "en": "Only when you do it: てこそ.",
+   "ja": "そうして初めて、というときは「てこそ」です。",
+   "ms": "Hanya apabila dibuat: てこそ."
+  },
+  "though": {
+   "en": "Although it is so: ながらも.",
+   "ja": "そうだけれど、というときは「ながらも」です。",
+   "ms": "Walaupun begitu: ながらも."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{食事|しょくじ}に {加|くわ}えて、{子|こ}どもはもちろん",
+   "about": {
+    "en": "In addition, not to mention, in answer to",
+    "ja": "「に加えて」「はもちろん」「に応えて」",
+    "ms": "Selain, apatah lagi, memenuhi"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{食事|しょくじ} → {食事|しょくじ}に {加|くわ}えて ・ {子|こ}ども → {子|こ}どもはもちろん ・ {希望|きぼう} → {希望|きぼう}に {応|こた}えて",
+   "example": 0,
+   "notes": [
+    {
+     "en": "はもちろん starts from what everybody expects; the surprise comes after it.",
+     "ja": "「はもちろん」の前は、だれでもわかることです。後ろに、もう一つ足します。",
+     "ms": "はもちろん bermula dengan yang dijangka; kejutannya selepas itu."
+    },
+    {
+     "en": "{応|こた}えて is written with {応|こた}え, not {答|こた}え: you meet a wish, you don't answer a question.",
+     "ja": "「応えて」は、質問ではなく、希望や期待に使います。",
+     "ms": "{応|こた}えて untuk memenuhi harapan, bukan menjawab soalan."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{食事|しょくじ}‿に ",
+      "{加|くわ}えて",
+      "、{掃除|そうじ}‿も {手伝|てつだ}います。"
+     ],
+     "meaning": {
+      "en": "As well as meals, we help with cleaning.",
+      "ja": "会の仕事を説明します",
+      "ms": "Selain makanan, kami membantu membersih."
+     },
+     "wrong": [
+      [
+       "{応|こた}えて",
+       "plus"
+      ],
+      [
+       "{沿|そ}って",
+       "plus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿",
+      "はもちろん",
+      "、{大人|おとな}‿も {来|き}て ください。"
+     ],
+     "meaning": {
+      "en": "Adults, please come too, not just the children.",
+      "ja": "祭りのお知らせです",
+      "ms": "Orang dewasa juga silalah datang, bukan kanak-kanak sahaja."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "course"
+      ],
+      [
+       "{上|うえ}‿は",
+       "course"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{希望|きぼう}‿に ",
+      "{応|こた}えて",
+      "、{時間|じかん}‿を {長|なが}く しました。"
+     ],
+     "meaning": {
+      "en": "We've extended the hours, as you asked.",
+      "ja": "図書館のお知らせです",
+      "ms": "Kami memanjangkan waktu, seperti yang diminta."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "answer"
+      ],
+      [
+       "{先立|さきだ}って",
+       "answer"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{給料|きゅうりょう}‿に ",
+      "{加|くわ}えて",
+      "、{手当|てあ}て‿も {出|で}ます。"
+     ],
+     "meaning": {
+      "en": "There's an allowance on top of the wage.",
+      "ja": "仕事の説明を聞きます",
+      "ms": "Selain gaji, ada elaun."
+     },
+     "wrong": [
+      [
+       "{応|こた}えて",
+       "plus"
+      ],
+      [
+       "{沿|そ}って",
+       "plus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{平日|へいじつ}‿",
+      "はもちろん",
+      "、{日曜日|にちようび}‿も {開|あ}いて います。"
+     ],
+     "meaning": {
+      "en": "We're open Sundays too, and weekdays of course.",
+      "ja": "公民館に電話しました",
+      "ms": "Kami buka hari Ahad juga, apatah lagi hari biasa."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "course"
+      ],
+      [
+       "{上|うえ}‿は",
+       "course"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{応援|おうえん}‿に ",
+      "{応|こた}えて",
+      "、{最後|さいご}‿まで {走|はし}った。"
+     ],
+     "meaning": {
+      "en": "I ran to the end in answer to the cheers.",
+      "ja": "町の大会です",
+      "ms": "Saya berlari sampai habis membalas sokongan."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "answer"
+      ],
+      [
+       "{先立|さきだ}って",
+       "answer"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿に ",
+      "{加|くわ}えて",
+      "、{風|かぜ}‿も {強|つよ}い‿です。"
+     ],
+     "meaning": {
+      "en": "It's windy on top of the rain.",
+      "ja": "配達が大変です",
+      "ms": "Selain hujan, angin juga kuat."
+     },
+     "wrong": [
+      [
+       "{応|こた}えて",
+       "plus"
+      ],
+      [
+       "{沿|そ}って",
+       "plus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家|いえ}‿の {中|なか}‿",
+      "はもちろん",
+      "、{庭|にわ}‿も きれい‿です。"
+     ],
+     "meaning": {
+      "en": "The garden is lovely too, not just the house.",
+      "ja": "友だちの家に来ました",
+      "ms": "Halaman juga cantik, bukan dalam rumah sahaja."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "course"
+      ],
+      [
+       "{上|うえ}‿は",
+       "course"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{期待|きたい}‿に ",
+      "{応|こた}えて",
+      "、いい {結果|けっか}‿を {出|だ}した。"
+     ],
+     "meaning": {
+      "en": "They met expectations with a good result.",
+      "ja": "新しい代表の話です",
+      "ms": "Mereka memenuhi harapan dengan keputusan yang baik."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "answer"
+      ],
+      [
+       "{先立|さきだ}って",
+       "answer"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{経験|けいけん}‿に ",
+      "{加|くわ}えて",
+      "、{体|からだ}‿の {力|ちから}‿も {必要|ひつよう}‿だ。"
+     ],
+     "meaning": {
+      "en": "It takes strength as well as experience.",
+      "ja": "介護の仕事です",
+      "ms": "Selain pengalaman, tenaga juga perlu."
+     },
+     "wrong": [
+      [
+       "{応|こた}えて",
+       "plus"
+      ],
+      [
+       "{沿|そ}って",
+       "plus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{英語|えいご}‿",
+      "はもちろん",
+      "、{手話|しゅわ}‿も できます。"
+     ],
+     "meaning": {
+      "en": "I can sign too, and English of course.",
+      "ja": "自己紹介です",
+      "ms": "Saya boleh berbahasa isyarat juga, apatah lagi bahasa Inggeris."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "course"
+      ],
+      [
+       "{上|うえ}‿は",
+       "course"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{呼|よ}びかけ‿に ",
+      "{応|こた}えて",
+      "、{大勢|おおぜい} {集|あつ}まりました。"
+     ],
+     "meaning": {
+      "en": "Many people came in answer to the appeal.",
+      "ja": "川の掃除の日です",
+      "ms": "Ramai datang menyahut seruan."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "answer"
+      ],
+      [
+       "{先立|さきだ}って",
+       "answer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{冗談|じょうだん}{抜|ぬ}きで、{制度|せいど}{上|じょう}、{予算|よさん}を めぐって",
+   "about": {
+    "en": "Without, from that side, over",
+    "ja": "「抜きで」「上」「をめぐって」",
+    "ms": "Tanpa, dari segi, tentang"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{冗談|じょうだん} → {冗談|じょうだん}{抜|ぬ}きで ・ {制度|せいど} → {制度上|せいどじょう} ・ {予算|よさん} → {予算|よさん}を めぐって",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{上|うえ} after a noun is read じょう: {安全|あんぜん}{上|じょう}, {仕事|しごと}{上|じょう}, {法律|ほうりつ}{上|じょう}.",
+     "ja": "名詞の後の「上」は「じょう」と読みます。",
+     "ms": "{上|うえ} selepas kata nama dibaca じょう: {安全|あんぜん}{上|じょう}, {仕事|しごと}{上|じょう}, {法律|ほうりつ}{上|じょう}."
+    },
+    {
+     "en": "を めぐって needs more than one side: a debate, a lawsuit, a quarrel.",
+     "ja": "「をめぐって」は、二つ以上の意見がある時に使います。",
+     "ms": "を めぐって memerlukan lebih daripada satu pihak."
+    }
+   ],
+   "decoys": [
+    "に",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{冗談|じょうだん}",
+      "{抜|ぬ}き‿で",
+      "、{助|たす}かりました。"
+     ],
+     "meaning": {
+      "en": "Joking apart, you saved me.",
+      "ja": "本当にお礼を言いたいです",
+      "ms": "Tanpa bergurau, awak menolong saya."
+     },
+     "wrong": [
+      [
+       "ながらも",
+       "without"
+      ],
+      [
+       "はもちろん",
+       "without"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安全|あんぜん}",
+      "{上|うえ}",
+      "、{走|はし}らないで ください。"
+     ],
+     "meaning": {
+      "en": "For safety, please don't run.",
+      "ja": "駅の階段です",
+      "ms": "Atas sebab keselamatan, jangan berlari."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き",
+       "side"
+      ],
+      [
+       "{向|む}け",
+       "side"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{予算|よさん}‿を ",
+      "めぐって",
+      "、{会議|かいぎ}‿が {長|なが}く なった。"
+     ],
+     "meaning": {
+      "en": "The meeting ran long over the budget.",
+      "ja": "意見が分かれました",
+      "ms": "Mesyuarat berlanjutan kerana soal bajet."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "over"
+      ],
+      [
+       "{除|のぞ}いて",
+       "over"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}",
+      "{抜|ぬ}き‿には",
+      "、この {会|かい}‿は できない。"
+     ],
+     "meaning": {
+      "en": "We can't run this group without him.",
+      "ja": "とても大切な人です",
+      "ms": "Kumpulan ini tidak dapat berjalan tanpanya."
+     },
+     "wrong": [
+      [
+       "ながらも",
+       "without"
+      ],
+      [
+       "はもちろん",
+       "without"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仕事|しごと}",
+      "{上|うえ}",
+      "、よく {電話|でんわ}‿を {使|つか}います。"
+     ],
+     "meaning": {
+      "en": "I use the phone a lot for work.",
+      "ja": "相談員の仕事です",
+      "ms": "Saya kerap menggunakan telefon kerana kerja."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き",
+       "side"
+      ],
+      [
+       "{向|む}け",
+       "side"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{場所|ばしょ}‿を ",
+      "めぐって",
+      "、{住民|じゅうみん}‿が {反対|はんたい}して いる。"
+     ],
+     "meaning": {
+      "en": "Residents are protesting over the site.",
+      "ja": "新しい施設の話です",
+      "ms": "Penduduk membantah tentang lokasi."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "over"
+      ],
+      [
+       "{除|のぞ}いて",
+       "over"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{朝|あさ}ご{飯|はん}",
+      "{抜|ぬ}き‿で",
+      "、{配達|はいたつ}‿に {行|い}きました。"
+     ],
+     "meaning": {
+      "en": "I went on the round without breakfast.",
+      "ja": "寝坊しました",
+      "ms": "Saya pergi menghantar tanpa sarapan."
+     },
+     "wrong": [
+      [
+       "ながらも",
+       "without"
+      ],
+      [
+       "はもちろん",
+       "without"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{法律|ほうりつ}",
+      "{上|うえ}",
+      "、{問題|もんだい}‿は ありません。"
+     ],
+     "meaning": {
+      "en": "There's no problem in law.",
+      "ja": "弁護士に聞きました",
+      "ms": "Dari segi undang-undang, tiada masalah."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き",
+       "side"
+      ],
+      [
+       "{向|む}け",
+       "side"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{制度|せいど}‿を ",
+      "めぐって",
+      "、{議論|ぎろん}‿が {続|つづ}く。"
+     ],
+     "meaning": {
+      "en": "The debate over the system goes on.",
+      "ja": "新聞の記事です",
+      "ms": "Perbahasan tentang sistem itu berterusan."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "over"
+      ],
+      [
+       "{除|のぞ}いて",
+       "over"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{挨拶|あいさつ}",
+      "{抜|ぬ}き‿で",
+      "、{始|はじ}めましょう。"
+     ],
+     "meaning": {
+      "en": "Let's start without speeches.",
+      "ja": "時間がありません",
+      "ms": "Mari mulakan tanpa ucapan."
+     },
+     "wrong": [
+      [
+       "ながらも",
+       "without"
+      ],
+      [
+       "はもちろん",
+       "without"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{健康|けんこう}",
+      "{上|うえ}‿",
+      "の {理由|りゆう}‿で、{休|やす}みます。"
+     ],
+     "meaning": {
+      "en": "I'm taking time off for health reasons.",
+      "ja": "会社に連絡します",
+      "ms": "Saya berehat atas sebab kesihatan."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き",
+       "side"
+      ],
+      [
+       "{向|む}け",
+       "side"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{金|かね}‿を ",
+      "めぐって",
+      "、{兄弟|きょうだい}‿が けんかした。"
+     ],
+     "meaning": {
+      "en": "The brothers quarrelled over money.",
+      "ja": "残念な話です",
+      "ms": "Adik-beradik itu bergaduh kerana wang."
+     },
+     "wrong": [
+      [
+       "{加|くわ}えて",
+       "over"
+      ],
+      [
+       "{除|のぞ}いて",
+       "over"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{聞|き}いてこそ、{小|ちい}さい {会|かい}ながらも",
+   "about": {
+    "en": "Only when, and although",
+    "ja": "「てこそ」「ながらも」",
+    "ms": "Hanya apabila, dan walaupun"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{聞|き}きます → {聞|き}いてこそ ・ {小|ちい}さい {会|かい} → {小|ちい}さい {会|かい}ながらも ・ {残念|ざんねん} → {残念|ざんねん}ながら",
+   "example": 0,
+   "notes": [
+    {
+     "en": "てこそ is followed by something good: {続|つづ}けてこそ、{意味|いみ}が ある.",
+     "ja": "「てこそ」の後ろは、いいことが来ます。",
+     "ms": "Selepas てこそ datang sesuatu yang baik: {続|つづ}けてこそ、{意味|いみ}が ある."
+    },
+    {
+     "en": "ながら with an action ({歩|ある}きながら) is “while”; with a state ({小|ちい}さい {会|かい}ながらも) it is “although”.",
+     "ja": "動作の「ながら」は同時、ようすの「ながらも」は「〜けれど」です。",
+     "ms": "ながら dengan perbuatan ialah “sambil”; dengan keadaan ialah “walaupun”."
+    }
+   ],
+   "decoys": [
+    "を",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{相手|あいて}‿に ",
+      "{聞|き}いて‿こそ",
+      "、いい {手助|てだす}け‿に なります。"
+     ],
+     "meaning": {
+      "en": "Help is good only when you ask first.",
+      "ja": "手を貸す前の話です",
+      "ms": "Bantuan menjadi baik hanya apabila kita bertanya."
+     },
+     "wrong": [
+      [
+       "{聞|き}く‿こそ",
+       "only"
+      ],
+      [
+       "{聞|き}いた‿こそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{小|ちい}さい {会|かい}‿",
+      "ながらも",
+      "、とても {楽|たの}しい‿です。"
+     ],
+     "meaning": {
+      "en": "It's a small group, but a happy one.",
+      "ja": "会員は10人だけです",
+      "ms": "Walaupun kecil, kumpulan ini menyeronokkan."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{続|つづ}けて‿こそ",
+      "、{意味|いみ}‿が あります。"
+     ],
+     "meaning": {
+      "en": "It only means something if you keep going.",
+      "ja": "毎日の練習の話です",
+      "ms": "Ia bermakna hanya jika diteruskan."
+     },
+     "wrong": [
+      [
+       "{続|つづ}ける‿こそ",
+       "only"
+      ],
+      [
+       "{続|つづ}けた‿こそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{残念|ざんねん}‿",
+      "ながら",
+      "、{今日|きょう}‿は {行|い}けません。"
+     ],
+     "meaning": {
+      "en": "Unfortunately I can't go today.",
+      "ja": "誘いを断ります",
+      "ms": "Malangnya saya tidak dapat pergi hari ini."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}‿で ",
+      "やって‿こそ",
+      "、わかる ことです。"
+     ],
+     "meaning": {
+      "en": "You only understand it by doing it yourself.",
+      "ja": "体験の後で話します",
+      "ms": "Kita hanya faham apabila membuatnya sendiri."
+     },
+     "wrong": [
+      [
+       "やる‿こそ",
+       "only"
+      ],
+      [
+       "やった‿こそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{狭|せま}い {部屋|へや}‿",
+      "ながらも",
+      "、{居心地|いごこち}‿が いい。"
+     ],
+     "meaning": {
+      "en": "It's small but comfortable.",
+      "ja": "新しい部屋の話です",
+      "ms": "Walaupun sempit, ia selesa."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "みんな‿で ",
+      "{支|ささ}え{合|あ}って‿こそ",
+      "、{町|まち}‿は {続|つづ}く。"
+     ],
+     "meaning": {
+      "en": "A town lasts only if everyone supports each other.",
+      "ja": "市長の話です",
+      "ms": "Bandar bertahan hanya jika semua saling menyokong."
+     },
+     "wrong": [
+      [
+       "{支|ささ}え{合|あ}う‿こそ",
+       "only"
+      ],
+      [
+       "{支|ささ}え{合|あ}った‿こそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{迷|まよ}い",
+      "ながら‿も",
+      "、{手|て}‿を {挙|あ}げた。"
+     ],
+     "meaning": {
+      "en": "I hesitated, but I raised my hand.",
+      "ja": "初めて参加しました",
+      "ms": "Walaupun ragu-ragu, saya mengangkat tangan."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{元気|げんき}‿に {暮|く}らして‿こそ",
+      "、{仕事|しごと}‿も できる。"
+     ],
+     "meaning": {
+      "en": "You can work only if you're well.",
+      "ja": "休まない人に言います",
+      "ms": "Kita boleh bekerja hanya jika sihat."
+     },
+     "wrong": [
+      [
+       "{元気|げんき}‿なこそ",
+       "only"
+      ],
+      [
+       "{元気|げんき}‿だこそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{若者|わかもの}‿",
+      "ながらも",
+      "、{立派|りっぱ}‿な {代|だい}{表|ひょう}‿です。"
+     ],
+     "meaning": {
+      "en": "Young as she is, she's a dependable leader.",
+      "ja": "学生の代表の話です",
+      "ms": "Walaupun muda, dia ketua yang boleh diharap."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会|あ}って ",
+      "{話|はな}して‿こそ",
+      "、{打|う}ち{解|と}けられます。"
+     ],
+     "meaning": {
+      "en": "People open up only when they meet and talk.",
+      "ja": "電話だけではだめです",
+      "ms": "Orang menjadi mesra hanya apabila bertemu dan berbual."
+     },
+     "wrong": [
+      [
+       "{話|はな}す‿こそ",
+       "only"
+      ],
+      [
+       "{話|はな}した‿こそ",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{不自由|ふじゆう}‿",
+      "ながらも",
+      "、{一人|ひとり}で {暮|く}らして います。"
+     ],
+     "meaning": {
+      "en": "They live alone in spite of a disability.",
+      "ja": "近所の人の話です",
+      "ms": "Walaupun kurang upaya, dia tinggal sendirian."
+     },
+     "wrong": [
+      [
+       "{抜|ぬ}き‿で",
+       "though"
+      ],
+      [
+       "{次第|しだい}で",
+       "though"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{人|ひと}を {支|ささ}える {言葉|ことば}",
+   "about": {
+    "en": "Words that hold people up",
+    "ja": "人を支えることば",
+    "ms": "Kata-kata yang menyokong orang"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{手助|てだす}け ・ {介助|かいじょ} ・ {見守|みまも}り ・ {恩返|おんがえ}し ・ {善意|ぜんい} ・ {通訳|つうやく} ⇔ {翻訳|ほんやく} ・ {無償|むしょう} ⇔ {有償|ゆうしょう} ・ {付|つ}き{添|そ}います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{通訳|つうやく} is for speech, {翻訳|ほんやく} for writing.",
+     "ja": "「通訳」は話すことば、「翻訳」は書いたことばです。",
+     "ms": "{通訳|つうやく} untuk pertuturan, {翻訳|ほんやく} untuk tulisan."
+    },
+    {
+     "en": "お{節介|せっかい} is help nobody asked for. 「お{手伝|てつだ}いしましょうか」 keeps you safe from it.",
+     "ja": "「お節介」は、頼まれていない世話です。先に聞くと安心です。",
+     "ms": "お{節介|せっかい} ialah bantuan yang tidak diminta. Tanya dahulu: お{手伝|てつだ}いしましょうか."
+    }
+   ],
+   "decoys": [
+    "と",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{何|なに}か ",
+      "お{手伝|てつだ}い",
+      "しましょう‿か。"
+     ],
+     "meaning": {
+      "en": "Shall I help you with anything?",
+      "ja": "重い荷物を持った人がいます",
+      "ms": "Boleh saya bantu?"
+     },
+     "wrong": [
+      [
+       "お{節介|せっかい}",
+       "word"
+      ],
+      [
+       "お{礼|れい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone is struggling with heavy bags.",
+      "ja": "重い荷物で困っている人がいます。",
+      "ms": "Seseorang bergelut dengan beg berat."
+     }
+    },
+    {
+     "gap": [
+      "{入口|いりぐち}‿に ",
+      "{段差|だんさ}‿",
+      "が あります。{気|き}を つけて ください。"
+     ],
+     "meaning": {
+      "en": "There's a step at the entrance. Please be careful.",
+      "ja": "車椅子の人に言います",
+      "ms": "Ada tangga di pintu masuk. Berhati-hati."
+     },
+     "wrong": [
+      [
+       "{手話|しゅわ}",
+       "word"
+      ],
+      [
+       "{財政|ざいせい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You are guiding a wheelchair user.",
+      "ja": "車椅子の人を案内します。",
+      "ms": "Anda memandu pengguna kerusi roda."
+     }
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿が わからない‿ので、",
+      "{通訳|つうやく}‿",
+      "を お{願|ねが}いできます‿か。"
+     ],
+     "meaning": {
+      "en": "I don't understand Japanese. Could you interpret for me?",
+      "ja": "話すことばを変えてもらいます",
+      "ms": "Saya tidak faham bahasa Jepun. Boleh tolong terjemahkan?"
+     },
+     "wrong": [
+      [
+       "{翻訳|ほんやく}",
+       "word"
+      ],
+      [
+       "{補助|ほじょ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You need help at the city office.",
+      "ja": "市役所で話がわかりません。",
+      "ms": "Anda perlukan bantuan di pejabat bandar."
+     }
+    },
+    {
+     "gap": [
+      "{病院|びょういん}‿へ {母|はは}‿に ",
+      "{付|つ}き{添|そ}います",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll go to the hospital with my mother.",
+      "ja": "一人では心配です",
+      "ms": "Saya akan menemani ibu ke hospital."
+     },
+     "wrong": [
+      [
+       "{打|う}ち{明|あ}けます",
+       "word"
+      ],
+      [
+       "{設|もう}けます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your boss asks why you need the morning off.",
+      "ja": "上司に、休む理由を聞かれました。",
+      "ms": "Bos bertanya mengapa anda mahu cuti pagi."
+     }
+    },
+    {
+     "gap": [
+      "{大変|たいへん}‿ですが、",
+      "やりがい‿",
+      "の ある {仕事|しごと}‿です。"
+     ],
+     "meaning": {
+      "en": "It's hard, but it's worthwhile work.",
+      "ja": "してよかったと思います",
+      "ms": "Susah, tetapi kerja ini memuaskan hati."
+     },
+     "wrong": [
+      [
+       "{物忘|ものわす}れ",
+       "word"
+      ],
+      [
+       "{謝礼|しゃれい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks if you like caring for people.",
+      "ja": "介護の仕事が好きか聞かれました。",
+      "ms": "Seseorang bertanya sama ada anda suka kerja penjagaan."
+     }
+    },
+    {
+     "gap": [
+      "みんな‿の ",
+      "{善意|ぜんい}‿",
+      "で、{会|かい}‿が {続|つづ}いて います。"
+     ],
+     "meaning": {
+      "en": "The group keeps going on everyone's goodwill.",
+      "ja": "寄付や手伝いが集まります",
+      "ms": "Kumpulan ini bertahan atas niat baik semua orang."
+     },
+     "wrong": [
+      [
+       "{虐待|ぎゃくたい}",
+       "word"
+      ],
+      [
+       "{段差|だんさ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A visitor asks how the group manages.",
+      "ja": "会がどうやって続くのか聞かれました。",
+      "ms": "Pelawat bertanya bagaimana kumpulan itu bertahan."
+     }
+    },
+    {
+     "gap": [
+      "いつも {人|ひと}‿の ",
+      "{世話|せわ}‿",
+      "を して くれます。"
+     ],
+     "meaning": {
+      "en": "She's always looking after others.",
+      "ja": "優しい人の話です",
+      "ms": "Dia sentiasa menjaga orang lain."
+     },
+     "wrong": [
+      [
+       "{財政|ざいせい}",
+       "word"
+      ],
+      [
+       "{集会|しゅうかい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You describe a kind neighbour.",
+      "ja": "優しい近所の人の話をします。",
+      "ms": "Anda menerangkan jiran yang baik hati."
+     }
+    },
+    {
+     "gap": [
+      "{助|たす}けて もらった‿ので、",
+      "お{礼|れい}‿",
+      "を {言|い}いたい‿です。"
+     ],
+     "meaning": {
+      "en": "You helped me, and I'd like to say thank you.",
+      "ja": "ありがとうを伝えます",
+      "ms": "Awak menolong saya, saya mahu mengucapkan terima kasih."
+     },
+     "wrong": [
+      [
+       "お{節介|せっかい}",
+       "word"
+      ],
+      [
+       "{手|て}すり",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You meet the person who helped you.",
+      "ja": "助けてくれた人に会いました。",
+      "ms": "Anda bertemu orang yang menolong anda."
+     }
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {学校|がっこう}‿に、もう ",
+      "{馴染|なじ}みました‿",
+      "か。"
+     ],
+     "meaning": {
+      "en": "Have you settled into your new school yet?",
+      "ja": "転校して一か月です",
+      "ms": "Awak sudah biasa dengan sekolah baharu?"
+     },
+     "wrong": [
+      [
+       "{尽|つ}くしました",
+       "word"
+      ],
+      [
+       "{促|うなが}しました",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A child changed schools a month ago.",
+      "ja": "子どもが一か月前に学校を変わりました。",
+      "ms": "Seorang budak bertukar sekolah sebulan lalu."
+     }
+    },
+    {
+     "gap": [
+      "この {仕事|しごと}‿で、{社会|しゃかい}‿に ",
+      "{貢献|こうけん}",
+      "したい‿です。"
+     ],
+     "meaning": {
+      "en": "I want to contribute to society through this work.",
+      "ja": "人の役に立ちたいです",
+      "ms": "Saya mahu menyumbang kepada masyarakat melalui kerja ini."
+     },
+     "wrong": [
+      [
+       "{協議|きょうぎ}",
+       "word"
+      ],
+      [
+       "{支給|しきゅう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "An interviewer asks why you want the job.",
+      "ja": "面接で、理由を聞かれました。",
+      "ms": "Penemu duga bertanya sebab anda mahu kerja itu."
+     }
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} ",
+      "こつこつ",
+      " {練習|れんしゅう}すれば、できます‿よ。"
+     ],
+     "meaning": {
+      "en": "If you practise steadily every day, you'll manage.",
+      "ja": "少しずつ続けます",
+      "ms": "Kalau berlatih tekun setiap hari, pasti boleh."
+     },
+     "wrong": [
+      [
+       "{陰|かげ}で",
+       "word"
+      ],
+      [
+       "{率先|そっせん}して",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend wants to give up learning sign language.",
+      "ja": "友だちが手話をやめたいと言います。",
+      "ms": "Kawan mahu berhenti belajar bahasa isyarat."
+     }
+    },
+    {
+     "gap": [
+      "この カフェ‿は、とても ",
+      "{居心地|いごこち}‿",
+      "が いい‿です。"
+     ],
+     "meaning": {
+      "en": "This café is a very comfortable place to be.",
+      "ja": "長くいたくなる店です",
+      "ms": "Kafe ini sangat selesa."
+     },
+     "wrong": [
+      [
+       "{足腰|あしこし}",
+       "word"
+      ],
+      [
+       "{行政|ぎょうせい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You recommend a place to meet.",
+      "ja": "会う場所を勧めます。",
+      "ms": "Anda mengesyorkan tempat untuk berjumpa."
+     }
+    }
+   ]
+  }
+ ]
+}

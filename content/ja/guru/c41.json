@@ -1,0 +1,311 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g41",
+ "chapter": 41,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Take a phone message: who, what, when, and say it back.",
+   "ja": "電話の伝言を、だれが、何を、いつ、と確かめて受ける。",
+   "ms": "Menerima pesanan telefon: siapa, apa, bila, dan mengulanginya."
+  },
+  {
+   "en": "Write an email in five parts: greeting, name, purpose, details, closing.",
+   "ja": "メールを、挨拶、名前、用件、詳しいこと、終わりの五つで書く。",
+   "ms": "Menulis e-mel dalam lima bahagian: salam, nama, tujuan, butiran, penutup."
+  },
+  {
+   "en": "Apologise without excuses: what happened, why, what you'll do.",
+   "ja": "言い訳をしないで、何が起こったか、原因、これからのことを言って謝る。",
+   "ms": "Memohon maaf tanpa alasan: apa yang berlaku, sebab, tindakan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "〜させて いただきます、お〜いただきます",
+   "patterns": [
+    "f01",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "{明日|あした}‿は {来|こ}られます‿か。",
+     "b": "{申|もう}し{訳|わけ}ありません。{休|やす}ませて いただきます。"
+    },
+    {
+     "a": "{少々|しょうしょう} お{待|ま}ちいただけます‿か。",
+     "b": "はい、{待|ま}ちます。"
+    },
+    {
+     "a": "いつ {連絡|れんらく}して もらえます‿か。",
+     "b": "{後|のち}ほど、{連絡|れんらく}させて いただきます。"
+    }
+   ],
+   "note": {
+    "en": "Draw two arrows on the board: from me to you (させて いただく) and from you to me (お〜いただく). Learners put ten verbs on the right arrow.",
+    "ja": "「私から相手へ」と「相手から私へ」の二つの矢を書いて、動詞を分けます。",
+    "ms": "Lukis dua anak panah: dari saya kepada anda (させて いただく) dan dari anda kepada saya (お〜いただく)."
+   },
+   "watch": {
+    "en": "Many Japanese people themselves find too many させて いただきます tiring. One in a message is plenty.",
+    "ja": "「させていただきます」は、一つのメールに一回で十分です。",
+    "ms": "Satu させて いただきます dalam satu mesej sudah cukup."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "〜いただければ {幸|さいわ}いです、〜ますよう",
+   "patterns": [
+    "f02",
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "いつ‿までに {必要|ひつよう}‿ですか。",
+     "b": "{金曜日|きんようび}‿までに いただければ {幸|さいわ}いです。"
+    },
+    {
+     "a": "{何|なに}‿を すれば いい‿ですか。",
+     "b": "ご{確認|かくにん}くださいます‿よう、お{願|ねが}い いたします。"
+    },
+    {
+     "a": "{見本|みほん}‿は あります‿か。",
+     "b": "はい。ご{覧|らん}いただければ {幸|さいわ}いです。"
+    }
+   ],
+   "note": {
+    "en": "Give learners a blunt note («{早|はや}く お{金|かね}‿を {払|はら}って») and let them raise it one step at a time: {払|はら}って ください, お{支払|しはら}い ください, お{支払|しはら}いくださいますよう….",
+    "ja": "「早くお金を払って」を、少しずつていねいに言い換えます。",
+    "ms": "Beri nota yang kasar («{早|はや}く お{金|かね}‿を {払|はら}って») dan minta pelajar menjadikannya semakin sopan."
+   },
+   "watch": {
+    "en": "{幸|さいわ}いです is for writing. On the phone say 〜て いただけると {助|たす}かります.",
+    "ja": "「幸いです」は書くときに使います。電話では「助かります」です。",
+    "ms": "{幸|さいわ}いです untuk tulisan. Di telefon guna {助|たす}かります."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "〜かねます、〜に つきましては",
+   "patterns": [
+    "f03",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "{割引|わりびき}‿は できます‿か。",
+     "b": "{申|もう}し{訳|わけ}ありません‿が、いたしかねます。"
+    },
+    {
+     "a": "{納期|のうき}‿は いつ‿ですか。",
+     "b": "{納期|のうき}‿に つきましては、{追|お}って ご{連絡|れんらく}します。"
+    },
+    {
+     "a": "{理由|りゆう}‿を {教|おし}えて ください。",
+     "b": "その {件|けん}‿に つきましては、お{答|こた}えしかねます。"
+    }
+   ],
+   "note": {
+    "en": "Play the difficult customer. The customer asks for five impossible things; the clerk may not say できません even once.",
+    "ja": "難しい客の役を作ります。店員は「できません」を一回も使わないで断ります。",
+    "ms": "Main watak pelanggan cerewet. Kerani tidak boleh menyebut できません walau sekali."
+   },
+   "watch": {
+    "en": "かねます ends in ます, so learners hear yes. Say it slowly and add {申|もう}し{訳|わけ}ありませんが.",
+    "ja": "「かねます」は「ます」で終わるので、「できる」と間違えやすいです。",
+    "ms": "かねます berakhir dengan ます, jadi pelajar menyangka “ya”."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "d",
+   "title": "{確認|かくにん}しましたところ、〜{次第|しだい}で ございます",
+   "patterns": [
+    "f07",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{原因|げんいん}‿は わかりました‿か。",
+     "b": "{調|しら}べましたところ、{弊社|へいしゃ}‿の {手違|てちが}い‿でした。"
+    },
+    {
+     "a": "{今日|きょう}‿は どう しました‿か。",
+     "b": "お{礼|れい}‿を {申|もう}し{上|あ}げたく、{参|まい}った {次第|しだい}です。"
+    },
+    {
+     "a": "{在庫|ざいこ}‿は ありました‿か。",
+     "b": "{確認|かくにん}しましたところ、ございました。"
+    }
+   ],
+   "note": {
+    "en": "Learners write a two-sentence report: what they did (ましたところ) and why they are telling you ({次第|しだい}です).",
+    "ja": "したことを「ましたところ」で、伝える理由を「次第です」で、二つの文で報告します。",
+    "ms": "Pelajar menulis laporan dua ayat: apa yang dibuat (ましたところ) dan sebab memaklumkannya ({次第|しだい}です)."
+   },
+   "watch": {
+    "en": "{次第|しだい}です in chapter 37 meant “it depends on”. After a た verb it means “that is why”.",
+    "ja": "37課の「次第です」は「〜で決まる」でした。「た」の後では「〜というわけです」です。",
+    "ms": "Dalam bab 37, {次第|しだい}です bermaksud “bergantung”. Selepas た ia bermaksud “itulah sebabnya”."
+   },
+   "drill": "c"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "{申|もう}し{訳|わけ}ございません",
+   "lines": [
+    "{申|もう}し{訳|わけ}ございません。"
+   ],
+   "note": {
+    "en": "mooshiwake: hold もう for two beats, and let your voice go down at the end.",
+    "ja": "「もう」を二拍で言って、最後を静かに下げます。",
+    "ms": "Tahan もう dua ketukan dan rendahkan suara di hujung."
+   }
+  },
+  {
+   "focus": "{電話|でんわ}の {声|こえ}",
+   "lines": [
+    "お{電話|でんわ} ありがとうございます。{山田|やまだ}{商店|しょうてん}‿で ございます。"
+   ],
+   "note": {
+    "en": "Start a little higher than your usual voice, and slow down for names and numbers.",
+    "ja": "いつもより少し高い声で始めて、名前と数字はゆっくり言います。",
+    "ms": "Mula dengan suara lebih tinggi sedikit, dan perlahankan nama serta nombor."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A customer calls about goods that have not arrived.",
+   "ja": "商品が届かないので、客が電話をかけました。",
+   "ms": "Pelanggan menelefon kerana barang belum tiba."
+  },
+  "lines": [
+   {
+    "who": "{店員|てんいん}",
+    "text": "お{電話|でんわ} ありがとうございます。{山田|やまだ}{商店|しょうてん}‿で ございます。"
+   },
+   {
+    "who": "ラジ",
+    "text": "{先週|せんしゅう} {注文|ちゅうもん}した {商品|しょうひん}‿が、まだ {届|とど}かない‿んですが。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "ご{迷惑|めいわく}‿を おかけしまして、[[{申|もう}し{訳|わけ}]]ございません。お{名前|なまえ}‿を [[{聞|き}かせて]] いただけます‿か。"
+   },
+   {
+    "who": "ラジ",
+    "text": "ラジ‿です。{明日|あした}‿の {会|かい}‿で {使|つか}う {予定|よてい}‿なんです。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "ただいま {確認|かくにん}しました[[ところ]]、{倉庫|そうこ}‿の {手違|てちが}い‿で、{発送|はっそう}‿が {遅|おく}れて おりました。"
+   },
+   {
+    "who": "ラジ",
+    "text": "{明日|あした}‿の {朝|あさ}‿までに {届|とど}きます‿か。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "はい。{本日|ほんじつ} {速達|そくたつ}‿で {送|おく}らせて [[いただきます]]。{送料|そうりょう}‿に [[つきましては]]、{弊社|へいしゃ}‿が お{支払|しはら}いします。"
+   },
+   {
+    "who": "ラジ",
+    "text": "{値段|ねだん}‿も {少|すこ}し {安|やす}く なります‿か。"
+   },
+   {
+    "who": "{店員|てんいん}",
+    "text": "{申|もう}し{訳|わけ}ありません‿が、{割引|わりびき}‿は [[いたしかねます]]。{次|つぎ}‿の お{買|か}い{物|もの}‿で {使|つか}える {券|けん}‿を お{送|おく}りします。"
+   },
+   {
+    "who": "ラジ",
+    "text": "わかりました。{朝|あさ} {9時|くじ}‿までに {届|とど}けて [[いただければ]] {助|たす}かります。"
+   }
+  ],
+  "change": {
+   "en": "Change it: the goods arrived, but the colour is wrong.",
+   "ja": "条件を変える：商品は届いたが、色が違っていた。",
+   "ms": "Ubah: barang sudah tiba, tetapi warnanya salah."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are the clerk. Apologise once, find the cause, offer one solution.",
+   "ja": "店員になる。一回謝って、原因を言って、方法を一つ示す。",
+   "ms": "Anda kerani. Minta maaf sekali, cari punca, tawarkan satu penyelesaian."
+  },
+  "b": {
+   "en": "You are the customer. Be firm but polite, and thank the clerk at the end.",
+   "ja": "客になる。はっきり、でもていねいに話して、最後にお礼を言う。",
+   "ms": "Anda pelanggan. Tegas tetapi sopan, dan ucapkan terima kasih di akhir."
+  },
+  "after": {
+   "en": "Say which sentence made you feel better as the customer.",
+   "ja": "客として、うれしかった文を一つ言う。",
+   "ms": "Nyatakan ayat yang melegakan anda sebagai pelanggan."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write an email putting off a meeting (eight sentences): greeting, name, reason, new date, closing.",
+   "ja": "会議を延期するメールを書く（8文）。挨拶、名前、理由、新しい日、終わりのことばを入れる。",
+   "ms": "Tulis e-mel menangguhkan mesyuarat (lapan ayat): salam, nama, sebab, tarikh baharu, penutup."
+  },
+  "model": "{件名|けんめい}‿は、{会議|かいぎ}‿の {日程|にってい}‿の {変更|へんこう}‿です。いつも お{世話|せわ}になって おります。さくら{旅行|りょこう}‿の タン‿で ございます。{来週|らいしゅう}‿の {会議|かいぎ}‿に つきまして、お{願|ねが}い‿が あり、ご{連絡|れんらく}した {次第|しだい}です。{担当|たんとう}‿の {者|もの}‿が {急|きゅう}に {出張|しゅっちょう}する こと‿に なり、{火曜日|かようび}‿は {参加|さんか}いたしかねます。{大変|たいへん} {恐縮|きょうしゅく}‿ですが、{木曜日|もくようび}‿の {二|に}{時|じ}‿に {変更|へんこう}して いただければ {幸|さいわ}いです。{場所|ばしょ}‿に つきましては、{変更|へんこう}‿は ありません。ご{都合|つごう}‿を お{聞|き}かせくださいます‿よう、お{願|ねが}い {申|もう}し{上|あ}げます。"
+ },
+ "test": [
+  {
+   "prompt": "では、{説明|せつめい}___ いただきます。",
+   "answer": "させて"
+  },
+  {
+   "prompt": "お{返事|へんじ}‿を ___ {幸|さいわ}いです。",
+   "answer": "いただければ"
+  },
+  {
+   "prompt": "その {質問|しつもん}‿には、お{答|こた}えし___。",
+   "answer": "かねます"
+  },
+  {
+   "prompt": "ご{確認|かくにん}ください___、お{願|ねが}い いたします。",
+   "answer": "ます‿よう"
+  },
+  {
+   "prompt": "{料金|りょうきん}‿に ___、{別|べつ}‿の {紙|かみ}‿を ご{覧|らん} ください。",
+   "answer": "つきましては"
+  },
+  {
+   "prompt": "{倉庫|そうこ}‿を {確認|かくにん}しました___、{在庫|ざいこ}‿が ありました。",
+   "answer": "ところ"
+  },
+  {
+   "prompt": "お{礼|れい}‿を {申|もう}し{上|あ}げたく、ご{連絡|れんらく}した ___です。",
+   "answer": "{次第|しだい}"
+  },
+  {
+   "prompt": "{自分|じぶん}‿の {会社|かいしゃ}‿を {低|ひく}く {言|い}う {言葉|ことば}‿は、___です。",
+   "answer": "{弊社|へいしゃ}‿"
+  },
+  {
+   "prompt": "{木村|きむら}‿は ただいま ___して おります。",
+   "answer": "{外出|がいしゅつ}",
+   "cue": {
+    "en": "He has gone out.",
+    "ja": "外へ出かけています。",
+    "ms": "Dia sedang keluar."
+   }
+  }
+ ],
+ "culture": {
+  "en": "A Japanese business email nearly always opens with お{世話|せわ}になっております, even to someone you have never met. It says little, and that is its use: it shows you know the form before you ask for anything.",
+  "ja": "日本のビジネスのメールは、ほとんど「お世話になっております」で始まります。まず形を守って、それから用件を書きます。",
+  "ms": "E-mel perniagaan Jepun hampir sentiasa bermula dengan お{世話|せわ}になっております, walaupun kepada orang yang belum pernah ditemui. Ia menunjukkan anda tahu adabnya sebelum meminta sesuatu."
+ }
+}

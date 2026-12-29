@@ -1,0 +1,2092 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c40",
+  "chapter": 40,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{自分|じぶん}‿を {伝|つた}える",
+    "ja": "就職活動",
+    "ms": "Memperkenalkan kebolehan diri"
+  },
+  "can": {
+    "en": "Read a job advertisement, write a short cover letter, answer common interview questions with examples, and begin a first week well.",
+    "ja": "求人の広告を読み、短い志望の手紙を書き、面接でよく聞かれる質問に例を挙げて答え、入社した週をうまく始めることができます。",
+    "ms": "Membaca iklan kerja, menulis surat permohonan ringkas, menjawab soalan biasa temu duga dengan contoh, dan memulakan minggu pertama dengan baik."
+  },
+  "cards": [
+    {
+      "id": "ja-c40-001",
+      "text": "{就職活動|しゅうしょくかつどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "job hunting",
+        "ja": "働く会社を探すこと",
+        "ms": "usaha mencari kerja"
+      },
+      "forms": [
+        "{就活|しゅうかつ}"
+      ]
+    },
+    {
+      "id": "ja-c40-002",
+      "text": "{求人|きゅうじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "job offer, vacancy",
+        "ja": "会社が、働く人を探すこと",
+        "ms": "tawaran kerja, jawatan kosong"
+      }
+    },
+    {
+      "id": "ja-c40-003",
+      "text": "{志望|しぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wish (to join)",
+        "ja": "そこに入りたいと望むこと",
+        "ms": "hasrat (menyertai)"
+      },
+      "note": {
+        "en": "Add します: {志望|しぼう}します.",
+        "ja": "「{志望|しぼう}します」と使います。",
+        "ms": "Tambah します: {志望|しぼう}します."
+      }
+    },
+    {
+      "id": "ja-c40-004",
+      "text": "{動機|どうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "motive, reason",
+        "ja": "そうしようと思った理由",
+        "ms": "motif, sebab"
+      }
+    },
+    {
+      "id": "ja-c40-005",
+      "text": "{派遣|はけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "temporary (agency) work; dispatch",
+        "ja": "ほかの会社へ、働く人を送ること",
+        "ms": "pekerja agensi; penghantaran"
+      },
+      "note": {
+        "en": "Add します: {派遣|はけん}します.",
+        "ja": "「{派遣|はけん}します」と使います。",
+        "ms": "Tambah します: {派遣|はけん}します."
+      }
+    },
+    {
+      "id": "ja-c40-006",
+      "text": "{報酬|ほうしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pay, reward",
+        "ja": "仕事のお礼としてもらうお金",
+        "ms": "ganjaran, upah"
+      }
+    },
+    {
+      "id": "ja-c40-007",
+      "text": "ビジネス",
+      "pos": "noun",
+      "meaning": {
+        "en": "business",
+        "ja": "会社の仕事。商売",
+        "ms": "perniagaan"
+      }
+    },
+    {
+      "id": "ja-c40-008",
+      "text": "キャリア",
+      "pos": "noun",
+      "meaning": {
+        "en": "career",
+        "ja": "仕事の経験の積み重ね",
+        "ms": "kerjaya"
+      }
+    },
+    {
+      "id": "ja-c40-009",
+      "text": "スキル",
+      "pos": "noun",
+      "meaning": {
+        "en": "skill",
+        "ja": "仕事などに必要な技",
+        "ms": "kemahiran"
+      }
+    },
+    {
+      "id": "ja-c40-010",
+      "text": "{出身|しゅっしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "where one is from",
+        "ja": "生まれた土地や、出た学校",
+        "ms": "asal (tempat)"
+      }
+    },
+    {
+      "id": "ja-c40-011",
+      "text": "{適応|てきおう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adapting",
+        "ja": "新しい所や状況に、合わせること",
+        "ms": "penyesuaian"
+      },
+      "note": {
+        "en": "Add します: {適応|てきおう}します.",
+        "ja": "「{適応|てきおう}します」と使います。",
+        "ms": "Tambah します: {適応|てきおう}します."
+      }
+    },
+    {
+      "id": "ja-c40-012",
+      "text": "{推薦|すいせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "recommendation",
+        "ja": "よい人や物だと言って、勧めること",
+        "ms": "pengesyoran"
+      },
+      "note": {
+        "en": "Add します: {推薦|すいせん}します.",
+        "ja": "「{推薦|すいせん}します」と使います。",
+        "ms": "Tambah します: {推薦|すいせん}します."
+      }
+    },
+    {
+      "id": "ja-c40-013",
+      "text": "{職歴|しょくれき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "work history",
+        "ja": "今まで、どこで働いたかということ",
+        "ms": "sejarah pekerjaan"
+      }
+    },
+    {
+      "id": "ja-c40-014",
+      "text": "{学歴|がくれき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "academic background",
+        "ja": "今まで、どの学校を出たかということ",
+        "ms": "latar belakang pendidikan"
+      }
+    },
+    {
+      "id": "ja-c40-015",
+      "text": "{経歴|けいれき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "personal history",
+        "ja": "今まで、どんなことをしてきたか",
+        "ms": "riwayat hidup"
+      }
+    },
+    {
+      "id": "ja-c40-016",
+      "text": "{履歴書|りれきしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "CV, resume",
+        "ja": "学歴や職歴を書いて、会社に出す紙",
+        "ms": "resume"
+      }
+    },
+    {
+      "id": "ja-c40-017",
+      "text": "{自己紹介|じこしょうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "self-introduction",
+        "ja": "自分の名前や仕事を、人に話すこと",
+        "ms": "perkenalan diri"
+      },
+      "note": {
+        "en": "Add します: {自己紹介|じこしょうかい}します.",
+        "ja": "「{自己紹介|じこしょうかい}します」と使います。",
+        "ms": "Tambah します: {自己紹介|じこしょうかい}します."
+      }
+    },
+    {
+      "id": "ja-c40-018",
+      "text": "{適性|てきせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "aptitude",
+        "ja": "その仕事に向いている性質",
+        "ms": "kesesuaian"
+      }
+    },
+    {
+      "id": "ja-c40-019",
+      "text": "{筆記|ひっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "writing (a test)",
+        "ja": "紙に書くこと",
+        "ms": "bertulis (ujian)"
+      },
+      "note": {
+        "en": "Add します: {筆記|ひっき}します.",
+        "ja": "「{筆記|ひっき}します」と使います。",
+        "ms": "Tambah します: {筆記|ひっき}します."
+      }
+    },
+    {
+      "id": "ja-c40-020",
+      "text": "{面接官|めんせつかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "interviewer",
+        "ja": "面接で質問する人",
+        "ms": "penemu duga"
+      }
+    },
+    {
+      "id": "ja-c40-021",
+      "text": "{採用|さいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hiring",
+        "ja": "会社に入れると決めること",
+        "ms": "pengambilan pekerja"
+      },
+      "note": {
+        "en": "Add します: {採用|さいよう}します.",
+        "ja": "「{採用|さいよう}します」と使います。",
+        "ms": "Tambah します: {採用|さいよう}します."
+      }
+    },
+    {
+      "id": "ja-c40-022",
+      "text": "{内定|ないてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(unofficial) job offer",
+        "ja": "正式の前に、採用が決まること",
+        "ms": "tawaran kerja awal"
+      }
+    },
+    {
+      "id": "ja-c40-023",
+      "text": "{辞退|じたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "declining (an offer)",
+        "ja": "もらえるものを、ていねいに断ること",
+        "ms": "penolakan (tawaran)"
+      },
+      "note": {
+        "en": "Add します: {辞退|じたい}します.",
+        "ja": "「{辞退|じたい}します」と使います。",
+        "ms": "Tambah します: {辞退|じたい}します."
+      }
+    },
+    {
+      "id": "ja-c40-024",
+      "text": "{新卒|しんそつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new graduate",
+        "ja": "その年に学校を卒業した人",
+        "ms": "graduan baharu"
+      }
+    },
+    {
+      "id": "ja-c40-025",
+      "text": "{選考|せんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "selection",
+        "ja": "たくさんの中から、選ぶために調べること",
+        "ms": "pemilihan"
+      },
+      "note": {
+        "en": "Add します: {選考|せんこう}します.",
+        "ja": "「{選考|せんこう}します」と使います。",
+        "ms": "Tambah します: {選考|せんこう}します."
+      }
+    },
+    {
+      "id": "ja-c40-026",
+      "text": "{説明会|せつめいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "briefing session",
+        "ja": "説明を聞くために集まる会",
+        "ms": "sesi taklimat"
+      }
+    },
+    {
+      "id": "ja-c40-027",
+      "text": "{業界|ぎょうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "industry, trade",
+        "ja": "同じ種類の仕事をする会社の集まり",
+        "ms": "industri"
+      }
+    },
+    {
+      "id": "ja-c40-028",
+      "text": "{業種|ぎょうしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "type of business",
+        "ja": "仕事の種類。会社の種類",
+        "ms": "jenis perniagaan"
+      }
+    },
+    {
+      "id": "ja-c40-029",
+      "text": "{職種|しょくしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "type of job",
+        "ja": "事務や販売など、仕事の種類",
+        "ms": "jenis pekerjaan"
+      }
+    },
+    {
+      "id": "ja-c40-030",
+      "text": "{職場|しょくば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "workplace",
+        "ja": "働いている所",
+        "ms": "tempat kerja"
+      }
+    },
+    {
+      "id": "ja-c40-031",
+      "text": "{職務|しょくむ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "duties",
+        "ja": "仕事として、しなければならないこと",
+        "ms": "tugas"
+      }
+    },
+    {
+      "id": "ja-c40-032",
+      "text": "{事務|じむ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "office work",
+        "ja": "書類を作ったり、計算したりする仕事",
+        "ms": "kerja pejabat"
+      }
+    },
+    {
+      "id": "ja-c40-033",
+      "text": "{公務員|こうむいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "civil servant",
+        "ja": "国や市で働く人",
+        "ms": "penjawat awam"
+      }
+    },
+    {
+      "id": "ja-c40-034",
+      "text": "{自営業|じえいぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "self-employment",
+        "ja": "自分で店や仕事を持つこと",
+        "ms": "bekerja sendiri"
+      }
+    },
+    {
+      "id": "ja-c40-035",
+      "text": "{起業|きぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "starting a business",
+        "ja": "新しい会社を作ること",
+        "ms": "memulakan perniagaan"
+      },
+      "note": {
+        "en": "Add します: {起業|きぎょう}します.",
+        "ja": "「{起業|きぎょう}します」と使います。",
+        "ms": "Tambah します: {起業|きぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c40-036",
+      "text": "{経営|けいえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "management",
+        "ja": "会社や店を動かすこと",
+        "ms": "pengurusan"
+      },
+      "note": {
+        "en": "Add します: {経営|けいえい}します.",
+        "ja": "「{経営|けいえい}します」と使います。",
+        "ms": "Tambah します: {経営|けいえい}します."
+      }
+    },
+    {
+      "id": "ja-c40-037",
+      "text": "{大手|おおて}",
+      "pos": "noun",
+      "meaning": {
+        "en": "major company",
+        "ja": "その業界で、大きい会社",
+        "ms": "syarikat besar"
+      }
+    },
+    {
+      "id": "ja-c40-038",
+      "text": "{本業|ほんぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "main job",
+        "ja": "いちばん中心の仕事",
+        "ms": "pekerjaan utama"
+      }
+    },
+    {
+      "id": "ja-c40-039",
+      "text": "{副業|ふくぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "side job",
+        "ja": "本業のほかにする仕事",
+        "ms": "kerja sampingan"
+      }
+    },
+    {
+      "id": "ja-c40-040",
+      "text": "{正規|せいき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "regular, formal",
+        "ja": "決まりのとおりの、正式なこと",
+        "ms": "tetap, rasmi"
+      }
+    },
+    {
+      "id": "ja-c40-041",
+      "text": "フリーター",
+      "pos": "noun",
+      "meaning": {
+        "en": "person living on part-time jobs",
+        "ja": "アルバイトだけで生活する人",
+        "ms": "orang yang hidup dengan kerja sambilan"
+      }
+    },
+    {
+      "id": "ja-c40-042",
+      "text": "{離職|りしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving a job",
+        "ja": "仕事をやめること",
+        "ms": "berhenti kerja"
+      },
+      "note": {
+        "en": "Add します: {離職|りしょく}します.",
+        "ja": "「{離職|りしょく}します」と使います。",
+        "ms": "Tambah します: {離職|りしょく}します."
+      }
+    },
+    {
+      "id": "ja-c40-043",
+      "text": "{配属|はいぞく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "assignment (to a section)",
+        "ja": "会社の中で、働く部を決めること",
+        "ms": "penempatan (ke jabatan)"
+      },
+      "note": {
+        "en": "Add します: {配属|はいぞく}します.",
+        "ja": "「{配属|はいぞく}します」と使います。",
+        "ms": "Tambah します: {配属|はいぞく}します."
+      }
+    },
+    {
+      "id": "ja-c40-044",
+      "text": "{強|つよ}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "strength, strong point",
+        "ja": "ほかの人より、いいところ",
+        "ms": "kekuatan"
+      }
+    },
+    {
+      "id": "ja-c40-045",
+      "text": "{弱|よわ}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "weakness, weak point",
+        "ja": "足りないところ",
+        "ms": "kelemahan"
+      }
+    },
+    {
+      "id": "ja-c40-046",
+      "text": "{協調性|きょうちょうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ability to work with others",
+        "ja": "ほかの人と、いっしょにできる性質",
+        "ms": "sikap bekerjasama"
+      }
+    },
+    {
+      "id": "ja-c40-047",
+      "text": "{主体性|しゅたいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "initiative",
+        "ja": "自分で考えて、進んでする性質",
+        "ms": "sikap berinisiatif"
+      }
+    },
+    {
+      "id": "ja-c40-048",
+      "text": "{積極性|せっきょくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drive, positive attitude",
+        "ja": "自分から、どんどんする性質",
+        "ms": "sikap proaktif"
+      }
+    },
+    {
+      "id": "ja-c40-049",
+      "text": "{実務|じつむ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "practical work",
+        "ja": "本当の仕事",
+        "ms": "kerja praktikal"
+      }
+    },
+    {
+      "id": "ja-c40-050",
+      "text": "{実績|じっせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "track record, results",
+        "ja": "今までに、本当に出した結果",
+        "ms": "rekod pencapaian"
+      }
+    },
+    {
+      "id": "ja-c40-051",
+      "text": "{業績|ぎょうせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(business) results",
+        "ja": "会社や人が、仕事で出した結果",
+        "ms": "prestasi"
+      }
+    },
+    {
+      "id": "ja-c40-052",
+      "text": "{取得|しゅとく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "obtaining (a licence, leave)",
+        "ja": "資格や休みなどを取ること",
+        "ms": "perolehan"
+      },
+      "note": {
+        "en": "Add します: {取得|しゅとく}します.",
+        "ja": "「{取得|しゅとく}します」と使います。",
+        "ms": "Tambah します: {取得|しゅとく}します."
+      }
+    },
+    {
+      "id": "ja-c40-053",
+      "text": "{習得|しゅうとく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mastering, learning",
+        "ja": "技やことばを、覚えて使えるようにすること",
+        "ms": "penguasaan"
+      },
+      "note": {
+        "en": "Add します: {習得|しゅうとく}します.",
+        "ja": "「{習得|しゅうとく}します」と使います。",
+        "ms": "Tambah します: {習得|しゅうとく}します."
+      }
+    },
+    {
+      "id": "ja-c40-054",
+      "text": "{身|み}だしなみ",
+      "pos": "noun",
+      "meaning": {
+        "en": "neat appearance",
+        "ja": "服や髪を、きちんとすること",
+        "ms": "penampilan kemas"
+      }
+    },
+    {
+      "id": "ja-c40-055",
+      "text": "お{辞儀|じぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bow (of the head)",
+        "ja": "頭を下げてする挨拶",
+        "ms": "tunduk hormat"
+      },
+      "note": {
+        "en": "Add します: お{辞儀|じぎ}します.",
+        "ja": "「お{辞儀|じぎ}します」と使います。",
+        "ms": "Tambah します: お{辞儀|じぎ}します."
+      }
+    },
+    {
+      "id": "ja-c40-056",
+      "text": "{作法|さほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "manners, etiquette",
+        "ja": "決まった、正しいやり方",
+        "ms": "adab, tatacara"
+      }
+    },
+    {
+      "id": "ja-c40-057",
+      "text": "{敬語|けいご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "polite language",
+        "ja": "相手を大切にするための、ていねいなことば",
+        "ms": "bahasa hormat"
+      }
+    },
+    {
+      "id": "ja-c40-058",
+      "text": "{挑戦|ちょうせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "challenge, attempt",
+        "ja": "難しいことを、やってみること",
+        "ms": "cabaran, percubaan"
+      },
+      "note": {
+        "en": "Add します: {挑戦|ちょうせん}します.",
+        "ja": "「{挑戦|ちょうせん}します」と使います。",
+        "ms": "Tambah します: {挑戦|ちょうせん}します."
+      }
+    },
+    {
+      "id": "ja-c40-059",
+      "text": "{倍率|ばいりつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "competition ratio",
+        "ja": "何人に一人が選ばれるかということ",
+        "ms": "nisbah persaingan"
+      }
+    },
+    {
+      "id": "ja-c40-060",
+      "text": "{人柄|ひとがら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "character, personality",
+        "ja": "その人の、性格や感じ",
+        "ms": "peribadi"
+      }
+    },
+    {
+      "id": "ja-c40-061",
+      "text": "{人物|じんぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person, figure",
+        "ja": "人。どんな人かということ",
+        "ms": "orang, tokoh"
+      }
+    },
+    {
+      "id": "ja-c40-062",
+      "text": "{意欲|いよく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "will, eagerness",
+        "ja": "進んでしたいと思う気持ち",
+        "ms": "kemahuan, semangat"
+      }
+    },
+    {
+      "id": "ja-c40-063",
+      "text": "{熱意|ねつい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "enthusiasm",
+        "ja": "強く、したいと思う心",
+        "ms": "kesungguhan"
+      }
+    },
+    {
+      "id": "ja-c40-064",
+      "text": "{志|こころざし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ambition, aspiration",
+        "ja": "こうしようと決めた、大きな目標",
+        "ms": "cita-cita"
+      }
+    },
+    {
+      "id": "ja-c40-065",
+      "text": "{安定|あんてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stability",
+        "ja": "急に変わらないで、落ち着いていること",
+        "ms": "kestabilan"
+      },
+      "note": {
+        "en": "Add します: {安定|あんてい}します.",
+        "ja": "「{安定|あんてい}します」と使います。",
+        "ms": "Tambah します: {安定|あんてい}します."
+      }
+    },
+    {
+      "id": "ja-c40-066",
+      "text": "{社風|しゃふう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "company culture",
+        "ja": "その会社の、感じや習慣",
+        "ms": "budaya syarikat"
+      }
+    },
+    {
+      "id": "ja-c40-067",
+      "text": "{入社|にゅうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "joining a company",
+        "ja": "会社に入ること",
+        "ms": "menyertai syarikat"
+      },
+      "note": {
+        "en": "Add します: {入社|にゅうしゃ}します.",
+        "ja": "「{入社|にゅうしゃ}します」と使います。",
+        "ms": "Tambah します: {入社|にゅうしゃ}します."
+      }
+    },
+    {
+      "id": "ja-c40-068",
+      "text": "{新入社員|しんにゅうしゃいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new employee",
+        "ja": "入社したばかりの人",
+        "ms": "pekerja baharu"
+      }
+    },
+    {
+      "id": "ja-c40-069",
+      "text": "{問|と}われます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be asked, be called into question",
+        "ja": "聞かれること。大切だとされること",
+        "ms": "ditanya, dipersoalkan"
+      }
+    },
+    {
+      "id": "ja-c40-070",
+      "text": "{逃|のが}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "miss, let slip",
+        "ja": "つかまえられないこと。機会をなくすこと",
+        "ms": "terlepas (peluang)"
+      }
+    },
+    {
+      "id": "ja-c40-071",
+      "text": "{活|い}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "make the most of",
+        "ja": "力や経験を、うまく使うこと",
+        "ms": "memanfaatkan"
+      }
+    },
+    {
+      "id": "ja-c40-072",
+      "text": "{積|つ}み{重|かさ}ねます",
+      "pos": "verb",
+      "meaning": {
+        "en": "build up, accumulate",
+        "ja": "少しずつ増やしていくこと",
+        "ms": "mengumpul sedikit demi sedikit"
+      }
+    },
+    {
+      "id": "ja-c40-073",
+      "text": "{重|かさ}ねます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pile up; repeat",
+        "ja": "物の上に、物を置くこと。何度もすること",
+        "ms": "menindih; mengulangi"
+      }
+    },
+    {
+      "id": "ja-c40-074",
+      "text": "{挑|いど}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take on (a challenge)",
+        "ja": "難しいことや強い相手に、向かっていくこと",
+        "ms": "mencabar, menghadapi"
+      }
+    },
+    {
+      "id": "ja-c40-075",
+      "text": "{発揮|はっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "showing (one's ability)",
+        "ja": "持っている力を、全部出すこと",
+        "ms": "menunjukkan (kebolehan)"
+      },
+      "note": {
+        "en": "Add します: {発揮|はっき}します.",
+        "ja": "「{発揮|はっき}します」と使います。",
+        "ms": "Tambah します: {発揮|はっき}します."
+      }
+    },
+    {
+      "id": "ja-c40-076",
+      "text": "{備|そな}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be equipped with, have",
+        "ja": "必要なものを、ちゃんと持っていること",
+        "ms": "dilengkapi, dimiliki"
+      }
+    },
+    {
+      "id": "ja-c40-077",
+      "text": "{言|い}い{直|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "say again, correct oneself",
+        "ja": "もう一度、違う言い方で言うこと",
+        "ms": "menyebut semula, membetulkan"
+      }
+    },
+    {
+      "id": "ja-c40-078",
+      "text": "うなずきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "nod",
+        "ja": "「はい」の意味で、頭を少し下げること",
+        "ms": "mengangguk"
+      }
+    },
+    {
+      "id": "ja-c40-079",
+      "text": "{微笑|ほほえ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "smile",
+        "ja": "声を出さないで、少し笑うこと",
+        "ms": "tersenyum"
+      }
+    },
+    {
+      "id": "ja-c40-080",
+      "text": "{見|み}つめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "gaze at",
+        "ja": "じっと見ること",
+        "ms": "merenung"
+      }
+    },
+    {
+      "id": "ja-c40-081",
+      "text": "{見抜|みぬ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "see through",
+        "ja": "隠れていることが、見てわかること",
+        "ms": "dapat mengesan"
+      }
+    },
+    {
+      "id": "ja-c40-082",
+      "text": "{見込|みこ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "expect, count on",
+        "ja": "そうなると予想すること",
+        "ms": "menjangkakan"
+      }
+    },
+    {
+      "id": "ja-c40-083",
+      "text": "{憧|あこが}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "long for, look up to",
+        "ja": "「あのようになりたい」と思うこと",
+        "ms": "mengidamkan, mengagumi"
+      }
+    },
+    {
+      "id": "ja-c40-084",
+      "text": "{就|つ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take up (a post)",
+        "ja": "仕事や地位を得て、始めること",
+        "ms": "memegang (jawatan)"
+      }
+    },
+    {
+      "id": "ja-c40-085",
+      "text": "{務|つと}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "serve as",
+        "ja": "役や仕事の責任を持ってすること",
+        "ms": "bertugas sebagai"
+      }
+    },
+    {
+      "id": "ja-c40-086",
+      "text": "{勤|つと}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "work for (a company)",
+        "ja": "会社などで働くこと",
+        "ms": "bekerja di"
+      },
+      "note": {
+        "en": "With に: {銀行|ぎんこう}に {勤|つと}めて います.",
+        "ja": "「銀行に勤めています」と使います。",
+        "ms": "Dengan に: {銀行|ぎんこう}に {勤|つと}めて います."
+      }
+    },
+    {
+      "id": "ja-c40-087",
+      "text": "{志|こころざ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "aspire to",
+        "ja": "目標を決めて、それに向かうこと",
+        "ms": "bercita-cita"
+      }
+    },
+    {
+      "id": "ja-c40-088",
+      "text": "{切|き}り{替|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "switch, change over",
+        "ja": "新しいものに変えること",
+        "ms": "menukar"
+      }
+    },
+    {
+      "id": "ja-c40-089",
+      "text": "やり{直|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "do over again",
+        "ja": "もう一度、初めからすること",
+        "ms": "membuat semula"
+      }
+    },
+    {
+      "id": "ja-c40-090",
+      "text": "{落|お}ち{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "feel down",
+        "ja": "失敗などで、元気がなくなること",
+        "ms": "murung, kecewa"
+      }
+    },
+    {
+      "id": "ja-c40-091",
+      "text": "{粘|ねば}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "stick at it",
+        "ja": "あきらめないで、がんばり続けること",
+        "ms": "bertahan, tidak putus asa"
+      }
+    },
+    {
+      "id": "ja-c40-092",
+      "text": "{粘|ねば}り{強|づよ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "persevering",
+        "ja": "あきらめないで、長く続けられる",
+        "ms": "gigih"
+      }
+    },
+    {
+      "id": "ja-c40-093",
+      "text": "{頼|たよ}りがいのある",
+      "pos": "phrase",
+      "meaning": {
+        "en": "dependable",
+        "ja": "困ったときに、頼れる",
+        "ms": "boleh diharap"
+      }
+    },
+    {
+      "id": "ja-c40-094",
+      "text": "{勤勉|きんべん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "hard-working",
+        "ja": "まじめに、よく働く",
+        "ms": "rajin"
+      }
+    },
+    {
+      "id": "ja-c40-095",
+      "text": "{謙虚|けんきょ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "modest",
+        "ja": "自分を大きく見せないで、人の話を聞く",
+        "ms": "rendah hati"
+      }
+    },
+    {
+      "id": "ja-c40-096",
+      "text": "{率直|そっちょく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "frank",
+        "ja": "思ったことを、隠さないで言う",
+        "ms": "berterus terang"
+      }
+    },
+    {
+      "id": "ja-c40-097",
+      "text": "{簡潔|かんけつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "concise",
+        "ja": "短くて、わかりやすい",
+        "ms": "ringkas dan padat"
+      }
+    },
+    {
+      "id": "ja-c40-098",
+      "text": "{控|ひか}えめ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "reserved, moderate",
+        "ja": "目立たないようにする。少なめの",
+        "ms": "merendah diri, sederhana"
+      }
+    },
+    {
+      "id": "ja-c40-099",
+      "text": "{有望|ゆうぼう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "promising",
+        "ja": "これから、よくなりそうな",
+        "ms": "berpotensi"
+      }
+    },
+    {
+      "id": "ja-c40-100",
+      "text": "{徹底的|てっていてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "thorough",
+        "ja": "最後まで、全部きちんとする",
+        "ms": "menyeluruh"
+      }
+    },
+    {
+      "id": "ja-c40-101",
+      "text": "はきはき",
+      "pos": "adverb",
+      "meaning": {
+        "en": "clearly and briskly",
+        "ja": "話し方が、はっきりして元気なようす",
+        "ms": "dengan jelas dan yakin"
+      },
+      "note": {
+        "en": "Add します: はきはきします.",
+        "ja": "「はきはきします」と使います。",
+        "ms": "Tambah します: はきはきします."
+      }
+    },
+    {
+      "id": "ja-c40-102",
+      "text": "ありのまま",
+      "pos": "noun",
+      "meaning": {
+        "en": "as one is",
+        "ja": "隠さない、本当のようす",
+        "ms": "seadanya"
+      }
+    },
+    {
+      "id": "ja-c40-103",
+      "text": "いずれ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "sooner or later, some day",
+        "ja": "そのうちに。いつか",
+        "ms": "lambat-laun, suatu hari nanti"
+      }
+    },
+    {
+      "id": "ja-c40-104",
+      "text": "{前向|まえむ}き",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "positive",
+        "ja": "いいほうに考えて、進もうとする",
+        "ms": "positif"
+      }
+    },
+    {
+      "id": "ja-c40-105",
+      "text": "{協力|きょうりょく}し{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "cooperate",
+        "ja": "お互いに力を出すこと",
+        "ms": "saling bekerjasama"
+      }
+    },
+    {
+      "id": "ja-c40-106",
+      "text": "〜{得|う}る",
+      "pos": "suffix",
+      "meaning": {
+        "en": "can happen, is possible",
+        "ja": "そうなる可能性があること",
+        "ms": "boleh berlaku"
+      },
+      "note": {
+        "en": "Written style. The “can't” is {得|え}ない (えない): あり{得|え}ない, impossible.",
+        "ja": "書き言葉です。できないときは「得ない（えない）」です。",
+        "ms": "Gaya tulisan. “Mustahil” ialah あり{得|え}ない (えない)."
+      },
+      "forms": [
+        "{得|え}ない",
+        "{得|え}ます",
+        "{得|え}ません"
+      ]
+    },
+    {
+      "id": "ja-c40-107",
+      "text": "{限|かぎ}らず",
+      "pos": "particle",
+      "meaning": {
+        "en": "not only, not limited to",
+        "ja": "「〜だけではなくて」と言うとき",
+        "ms": "bukan sahaja"
+      },
+      "note": {
+        "en": "に {限|かぎ}らず: {新卒|しんそつ}に {限|かぎ}らず.",
+        "ja": "「新卒に限らず」と使います。",
+        "ms": "に {限|かぎ}らず: {新卒|しんそつ}に {限|かぎ}らず."
+      }
+    },
+    {
+      "id": "ja-c40-108",
+      "text": "{際|さい}して",
+      "pos": "particle",
+      "meaning": {
+        "en": "on the occasion of",
+        "ja": "特別なことをする時に",
+        "ms": "semasa, sempena"
+      },
+      "note": {
+        "en": "に {際|さい}して: {面接|めんせつ}に {際|さい}して.",
+        "ja": "「面接に際して」と使います。",
+        "ms": "に {際|さい}して: {面接|めんせつ}に {際|さい}して."
+      }
+    },
+    {
+      "id": "ja-c40-109",
+      "text": "からには",
+      "pos": "particle",
+      "meaning": {
+        "en": "now that, since",
+        "ja": "「〜するのだから、当然」と言うとき",
+        "ms": "memandangkan sudah"
+      },
+      "note": {
+        "en": "Also with {上|うえ}は: {引|ひ}き{受|う}けた {上|うえ}は.",
+        "ja": "「引き受けた上は」も同じ意味です。",
+        "ms": "Juga dengan {上|うえ}は: {引|ひ}き{受|う}けた {上|うえ}は."
+      }
+    },
+    {
+      "id": "ja-c40-110",
+      "text": "もって",
+      "pos": "particle",
+      "meaning": {
+        "en": "by means of; as of (a date)",
+        "ja": "方法や、終わる日を、かたく言うとき",
+        "ms": "dengan; mulai/setakat (tarikh)"
+      },
+      "note": {
+        "en": "を もって: {書|しょ}{面|めん}を もって, {三|さん}{月|がつ}を もって.",
+        "ja": "「書面をもって」「三月をもって」と使います。",
+        "ms": "を もって: {書|しょ}{面|めん}を もって, {三|さん}{月|がつ}を もって."
+      }
+    },
+    {
+      "id": "ja-c40-111",
+      "text": "かけては",
+      "pos": "particle",
+      "meaning": {
+        "en": "when it comes to (a strong point)",
+        "ja": "「そのことなら、だれにも負けない」と言うとき",
+        "ms": "dalam hal (kelebihan)"
+      },
+      "note": {
+        "en": "に かけては: {計算|けいさん}に かけては.",
+        "ja": "「計算にかけては」と使います。",
+        "ms": "に かけては: {計算|けいさん}に かけては."
+      }
+    },
+    {
+      "id": "ja-c40-112",
+      "text": "だけに",
+      "pos": "particle",
+      "meaning": {
+        "en": "precisely because",
+        "ja": "「〜だから、もっと」と言うとき",
+        "ms": "justeru kerana"
+      }
+    },
+    {
+      "id": "ja-c40-113",
+      "text": "ところを",
+      "pos": "particle",
+      "meaning": {
+        "en": "at a time when (you are busy)",
+        "ja": "相手に悪いと思って、お礼を言うとき",
+        "ms": "pada ketika (anda sibuk)"
+      },
+      "note": {
+        "en": "お{忙|いそが}しい ところを ありがとうございます.",
+        "ja": "「お忙しいところをありがとうございます」と使います。",
+        "ms": "お{忙|いそが}しい ところを ありがとうございます."
+      }
+    },
+    {
+      "id": "ja-c40-114",
+      "text": "{御社|おんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "your company (polite)",
+        "ja": "相手の会社を、ていねいに言うことば",
+        "ms": "syarikat tuan/puan (sopan)"
+      }
+    },
+    {
+      "id": "ja-c40-115",
+      "text": "{椅子|いす}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chair",
+        "ja": "座るときに使う家具",
+        "ms": "kerusi"
+      }
+    },
+    {
+      "id": "ja-c40-116",
+      "text": "{歓迎|かんげい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "welcome",
+        "ja": "来た人を、喜んで迎えること",
+        "ms": "sambutan, alu-aluan"
+      },
+      "note": {
+        "en": "Add します: {歓迎|かんげい}します.",
+        "ja": "「{歓迎|かんげい}します」と使います。",
+        "ms": "Tambah します: {歓迎|かんげい}します."
+      }
+    },
+    {
+      "id": "ja-c40-117",
+      "text": "{完璧|かんぺき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "perfect",
+        "ja": "悪いところが、一つもない",
+        "ms": "sempurna"
+      }
+    },
+    {
+      "id": "ja-c40-118",
+      "text": "{文|ぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sentence",
+        "ja": "ことばが並んで、一つの意味になったもの",
+        "ms": "ayat"
+      }
+    },
+    {
+      "id": "ja-c40-119",
+      "text": "{頼|たの}もしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "reliable, reassuring",
+        "ja": "強くて、頼れると思える",
+        "ms": "boleh diharap, meyakinkan"
+      }
+    },
+    {
+      "id": "ja-c40-120",
+      "text": "に とって",
+      "pos": "particle",
+      "meaning": {
+        "en": "for, from the point of view of",
+        "ja": "その人や物の立場から見ると",
+        "ms": "bagi, untuk"
+      }
+    },
+    {
+      "id": "ja-c40-121",
+      "text": "{与|あた}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "give, provide (formal)",
+        "ja": "上の立場から渡すこと。影響や機会などを人にもたらすこと",
+        "ms": "memberi, memberikan"
+      }
+    },
+    {
+      "id": "ja-c40-122",
+      "text": "やり{方|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "way of doing, method",
+        "ja": "何かをするときの方法",
+        "ms": "cara membuat"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c40-f01",
+      "pattern": "___{得|う}る。/ あり{得|え}ない。",
+      "sentences": [
+        {
+          "text": "だれ‿にでも {起|お}こり{得|う}る {失敗|しっぱい}‿です。",
+          "meaning": {
+            "en": "It's a mistake that could happen to anyone.",
+            "ja": "落ち込んだ後輩を励まします",
+            "ms": "Kesilapan ini boleh berlaku kepada sesiapa sahaja."
+          }
+        },
+        {
+          "text": "{準備|じゅんび}しないで {合格|ごうかく}する こと‿は、あり{得|え}ない。",
+          "meaning": {
+            "en": "Passing without preparing is out of the question.",
+            "ja": "面接の本に書いてあります",
+            "ms": "Lulus tanpa persediaan memang mustahil."
+          }
+        },
+        {
+          "text": "{考|かんが}え{得|う}る {質問|しつもん}‿を、{全部|ぜんぶ} {書|か}き{出|だ}しました。",
+          "meaning": {
+            "en": "I wrote out every question I could think of.",
+            "ja": "明日の面接の準備です",
+            "ms": "Saya menulis semua soalan yang boleh difikirkan."
+          }
+        },
+        {
+          "text": "{予定|よてい}‿は、{変|か}わり{得|う}る‿と {考|かんが}えて ください。",
+          "meaning": {
+            "en": "Please bear in mind that the schedule may change.",
+            "ja": "説明会の案内です",
+            "ms": "Harap maklum bahawa jadual mungkin berubah."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿の {方針|ほうしん}‿が、{急|きゅう}に {変|か}わる こと‿も あり{得|え}ます。",
+          "meaning": {
+            "en": "It can also happen that company policy changes suddenly.",
+            "ja": "先輩が教えてくれました",
+            "ms": "Dasar syarikat juga boleh berubah tiba-tiba."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f02",
+      "pattern": "___に {限|かぎ}らず、",
+      "sentences": [
+        {
+          "text": "{新卒|しんそつ}‿に {限|かぎ}らず、{経験|けいけん}‿の ある {人|ひと}‿も {募集|ぼしゅう}して います。",
+          "meaning": {
+            "en": "We are recruiting experienced people too, not only new graduates.",
+            "ja": "求人の広告です",
+            "ms": "Kami mencari orang berpengalaman juga, bukan graduan baharu sahaja."
+          }
+        },
+        {
+          "text": "{若|わか}い {人|ひと}‿に {限|かぎ}らず、だれでも {応募|おうぼ}できます。",
+          "meaning": {
+            "en": "Anyone can apply, not only young people.",
+            "ja": "年齢について質問しました",
+            "ms": "Sesiapa sahaja boleh memohon, bukan orang muda sahaja."
+          }
+        },
+        {
+          "text": "{面接|めんせつ}‿に {限|かぎ}らず、{挨拶|あいさつ}‿は {大切|たいせつ}‿だ。",
+          "meaning": {
+            "en": "Greetings matter, and not only in interviews.",
+            "ja": "父のことばです",
+            "ms": "Sapaan penting, bukan dalam temu duga sahaja."
+          }
+        },
+        {
+          "text": "{大手|おおて}‿に {限|かぎ}らず、{小|ちい}さい {会社|かいしゃ}‿も {調|しら}べて みましょう。",
+          "meaning": {
+            "en": "Look into small companies too, not just the big ones.",
+            "ja": "相談員がアドバイスします",
+            "ms": "Cuba selidik syarikat kecil juga, bukan yang besar sahaja."
+          }
+        },
+        {
+          "text": "この {仕事|しごと}‿は、{平日|へいじつ}‿に {限|かぎ}らず、{週末|しゅうまつ}‿に {働|はたら}く こと‿も ある。",
+          "meaning": {
+            "en": "In this job you sometimes work weekends, not only weekdays.",
+            "ja": "仕事の説明を読んでいます",
+            "ms": "Kerja ini kadangkala pada hujung minggu, bukan hari biasa sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f03",
+      "pattern": "___に {際|さい}して、",
+      "sentences": [
+        {
+          "text": "{入社|にゅうしゃ}‿に {際|さい}して、{必要|ひつよう}‿な {書類|しょるい}‿を お{送|おく}りします。",
+          "meaning": {
+            "en": "On your joining the company we will send you the papers you need.",
+            "ja": "会社からの手紙です",
+            "ms": "Sempena penyertaan anda, kami akan menghantar dokumen yang perlu."
+          }
+        },
+        {
+          "text": "{面接|めんせつ}‿に {際|さい}して、{注意|ちゅうい}する {点|てん}‿が {三|みっ}つ あります。",
+          "meaning": {
+            "en": "There are three points to watch in an interview.",
+            "ja": "学校の先生が説明します",
+            "ms": "Ada tiga perkara yang perlu diperhatikan semasa temu duga."
+          }
+        },
+        {
+          "text": "{契約|けいやく}‿に {際|さい}して、{内容|ないよう}‿を よく {確|たし}かめて ください。",
+          "meaning": {
+            "en": "When you sign the contract, check what it says carefully.",
+            "ja": "担当の人のことばです",
+            "ms": "Semasa menandatangani kontrak, semak kandungannya dengan teliti."
+          }
+        },
+        {
+          "text": "{退職|たいしょく}‿に {際|さい}して、{社長|しゃちょう}‿から {花束|はなたば}‿を もらった。",
+          "meaning": {
+            "en": "On retiring, I was given flowers by the president.",
+            "ja": "祖父の思い出です",
+            "ms": "Sempena persaraan, saya menerima bunga daripada presiden syarikat."
+          }
+        },
+        {
+          "text": "{応募|おうぼ}‿に {際|さい}しては、{写真|しゃしん}‿を {一|いち}{枚|まい} {用意|ようい}する こと。",
+          "meaning": {
+            "en": "Applicants must provide one photograph.",
+            "ja": "募集の案内の注意です",
+            "ms": "Pemohon hendaklah menyediakan sekeping gambar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f04",
+      "pattern": "___からには、/ ___ {上|うえ}は、",
+      "sentences": [
+        {
+          "text": "{受|う}ける‿からには、{合格|ごうかく}したい‿です。",
+          "meaning": {
+            "en": "Now that I'm taking it, I want to pass.",
+            "ja": "資格の試験の前です",
+            "ms": "Memandangkan saya mengambilnya, saya mahu lulus."
+          }
+        },
+        {
+          "text": "{約束|やくそく}した‿からには、{最後|さいご}‿まで やります。",
+          "meaning": {
+            "en": "I promised, so I'll see it through.",
+            "ja": "大変な仕事を引き受けました",
+            "ms": "Saya sudah berjanji, jadi saya akan buat sampai habis."
+          }
+        },
+        {
+          "text": "{社会|しゃかい}{人|じん}‿に なった‿からには、{時間|じかん}‿を {守|まも}る べきだ。",
+          "meaning": {
+            "en": "Now that you're a working adult, you should be on time.",
+            "ja": "上司が新入社員に言います",
+            "ms": "Memandangkan sudah bekerja, anda patut menepati masa."
+          }
+        },
+        {
+          "text": "{引|ひ}き{受|う}けた {上|うえ}‿は、{責任|せきにん}‿を {持|も}ちます。",
+          "meaning": {
+            "en": "Having taken it on, I will be responsible for it.",
+            "ja": "会議で、はっきり言います",
+            "ms": "Setelah menerimanya, saya akan bertanggungjawab."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿で {働|はたら}く‿からには、{敬語|けいご}‿も {習得|しゅうとく}したい。",
+          "meaning": {
+            "en": "Since I'm working in Japan, I want to master polite language too.",
+            "ja": "自己紹介で話します",
+            "ms": "Memandangkan bekerja di Jepun, saya mahu menguasai bahasa hormat juga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f05",
+      "pattern": "___を もって、",
+      "sentences": [
+        {
+          "text": "{結果|けっか}‿は、{書|しょ}{面|めん}‿を もって お{知|し}らせします。",
+          "meaning": {
+            "en": "We will let you know the result in writing.",
+            "ja": "面接の最後に、面接官が言います",
+            "ms": "Keputusan akan dimaklumkan secara bertulis."
+          }
+        },
+        {
+          "text": "{三|さん}{月|がつ} {三|さん}{十|じゅう}{一日|いちにち}‿を もって、{退職|たいしょく}いたします。",
+          "meaning": {
+            "en": "I shall be leaving the company as of 31 March.",
+            "ja": "職場の人への手紙です",
+            "ms": "Saya akan berhenti kerja mulai 31 Mac."
+          }
+        },
+        {
+          "text": "{本日|ほんじつ}‿を もって、{募集|ぼしゅう}‿を {締|し}め{切|き}りました。",
+          "meaning": {
+            "en": "Applications closed as of today.",
+            "ja": "会社のお知らせです",
+            "ms": "Permohonan ditutup setakat hari ini."
+          }
+        },
+        {
+          "text": "{自信|じしん}‿を もって、{自分|じぶん}‿の {強|つよ}み‿を {話|はな}して ください。",
+          "meaning": {
+            "en": "Speak about your strengths with confidence.",
+            "ja": "面接の練習です",
+            "ms": "Bercakaplah tentang kekuatan anda dengan yakin."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {十|じゅう}{年|ねん}‿の {経験|けいけん}‿を もって、{難|むずか}しい {仕事|しごと}‿を まとめた。",
+          "meaning": {
+            "en": "With ten years' experience behind him, he brought a difficult job together.",
+            "ja": "先輩の実績の話です",
+            "ms": "Dengan pengalaman sepuluh tahun, dia menjayakan kerja yang sukar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f06",
+      "pattern": "___に かけては、",
+      "sentences": [
+        {
+          "text": "{計算|けいさん}‿の {速|はや}さ‿に かけては、だれ‿にも {負|ま}けません。",
+          "meaning": {
+            "en": "When it comes to quick arithmetic, I'm second to none.",
+            "ja": "面接で、強みを話します",
+            "ms": "Dalam hal mengira dengan pantas, saya tidak kalah kepada sesiapa."
+          }
+        },
+        {
+          "text": "{料理|りょうり}‿に かけては、{父|ちち}‿が {一|いち}{番|ばん}‿です。",
+          "meaning": {
+            "en": "When it comes to cooking, my father is the best.",
+            "ja": "家族を紹介します",
+            "ms": "Dalam hal memasak, ayah saya yang terbaik."
+          }
+        },
+        {
+          "text": "{粘|ねば}り{強|づよ}さ‿に かけては、{自信|じしん}‿が あります。",
+          "meaning": {
+            "en": "I'm confident about my perseverance.",
+            "ja": "自己紹介の文です",
+            "ms": "Dalam hal kegigihan, saya yakin."
+          }
+        },
+        {
+          "text": "お{客様|きゃくさま}‿への {説明|せつめい}‿に かけては、{彼女|かのじょ}‿が いちばん {上手|じょうず}‿だ。",
+          "meaning": {
+            "en": "When it comes to explaining things to customers, she's the best.",
+            "ja": "部長が、社員をほめます",
+            "ms": "Dalam hal menerangkan kepada pelanggan, dialah yang paling mahir."
+          }
+        },
+        {
+          "text": "この {会社|かいしゃ}‿は、{安全|あんぜん}‿に かけては {業界|ぎょうかい}‿で {有名|ゆうめい}‿だ。",
+          "meaning": {
+            "en": "This company is known in the industry for safety.",
+            "ja": "会社について調べました",
+            "ms": "Syarikat ini terkenal dalam industri dari segi keselamatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f07",
+      "pattern": "___だけに、",
+      "sentences": [
+        {
+          "text": "{初|はじ}めて‿の {面接|めんせつ}‿だけに、とても {緊張|きんちょう}しました。",
+          "meaning": {
+            "en": "It was my first interview, so I was all the more nervous.",
+            "ja": "面接の後で、友だちに話します",
+            "ms": "Justeru kerana temu duga pertama, saya sangat gementar."
+          }
+        },
+        {
+          "text": "{期待|きたい}して いただけ‿に、{残念|ざんねん}‿です。",
+          "meaning": {
+            "en": "I had hoped so much, and that makes it all the more disappointing.",
+            "ja": "不採用の手紙が来ました",
+            "ms": "Justeru kerana berharap, saya berasa kecewa."
+          }
+        },
+        {
+          "text": "{大手|おおて}‿の {会社|かいしゃ}‿だけに、{倍率|ばいりつ}‿も {高|たか}い。",
+          "meaning": {
+            "en": "It's a major company, so naturally the competition is fierce.",
+            "ja": "就活の記事です",
+            "ms": "Syarikat besar, tentulah persaingannya sengit."
+          }
+        },
+        {
+          "text": "{若|わか}い‿だけに、{新|あたら}しい {技術|ぎじゅつ}‿に すぐ {適応|てきおう}する。",
+          "meaning": {
+            "en": "Being young, they adapt to new technology at once.",
+            "ja": "新入社員の話です",
+            "ms": "Kerana masih muda, mereka cepat menyesuaikan diri dengan teknologi baharu."
+          }
+        },
+        {
+          "text": "{長|なが}く {勤|つと}めた‿だけに、{別|わか}れ‿が つらい。",
+          "meaning": {
+            "en": "I worked there so long that parting is hard.",
+            "ja": "最後の日のことばです",
+            "ms": "Justeru kerana lama bekerja di situ, perpisahan terasa berat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c40-f08",
+      "pattern": "___ところを、",
+      "sentences": [
+        {
+          "text": "お{忙|いそが}しい ところを、ありがとうございます。",
+          "meaning": {
+            "en": "Thank you for your time when you are so busy.",
+            "ja": "面接の始めの挨拶です",
+            "ms": "Terima kasih kerana meluangkan masa walaupun sibuk."
+          }
+        },
+        {
+          "text": "お{休|やす}み‿の ところを、すみません。",
+          "meaning": {
+            "en": "I'm sorry to trouble you on your day off.",
+            "ja": "日曜日に電話をかけます",
+            "ms": "Maaf mengganggu pada hari cuti."
+          }
+        },
+        {
+          "text": "お{急|いそ}ぎ‿の ところを {申|もう}し{訳|わけ}ありません‿が、{書類|しょるい}‿を {見|み}て いただけます‿か。",
+          "meaning": {
+            "en": "I'm sorry when you're in a hurry, but could you look at these papers?",
+            "ja": "上司に頼みます",
+            "ms": "Maaf, saya tahu anda tergesa-gesa, tetapi boleh tolong lihat dokumen ini?"
+          }
+        },
+        {
+          "text": "お{疲|つか}れ‿の ところを、{来|き}て くださって ありがとう。",
+          "meaning": {
+            "en": "Thank you for coming when you must be tired.",
+            "ja": "仕事の後の集まりです",
+            "ms": "Terima kasih kerana datang walaupun letih."
+          }
+        },
+        {
+          "text": "もう {少|すこ}し‿で {遅刻|ちこく}する ところを、{友人|ゆうじん}‿に {助|たす}けられた。",
+          "meaning": {
+            "en": "I was about to be late when a friend saved me.",
+            "ja": "車で送ってもらいました",
+            "ms": "Saya hampir terlambat, tetapi diselamatkan oleh kawan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The interview",
+      "ja": "面接",
+      "ms": "Temu duga"
+    },
+    "lines": [
+      {
+        "id": "ja-c40-s01",
+        "speaker": "ファラ",
+        "text": "{失礼|しつれい}します。ファラ‿と {申|もう}します。お{忙|いそが}しい ところを、ありがとうございます。",
+        "meaning": {
+          "en": "Good morning. My name is Farah. Thank you for seeing me when you're so busy.",
+          "ms": "Selamat pagi. Nama saya Farah. Terima kasih kerana meluangkan masa."
+        }
+      },
+      {
+        "id": "ja-c40-s02",
+        "speaker": "{面接官|めんせつかん}",
+        "text": "どうぞ、{座|すわ}って ください。では、{志望|しぼう}‿の {動機|どうき}‿を {簡潔|かんけつ}‿に お{願|ねが}いします。",
+        "meaning": {
+          "en": "Please have a seat. Now, tell us briefly why you want to join us.",
+          "ms": "Sila duduk. Baiklah, nyatakan dengan ringkas sebab anda mahu menyertai kami."
+        },
+        "wrong": [
+          {
+            "text": "どうぞ、{帰|かえ}って ください。では、{始|はじ}めましょう。",
+            "why": {
+              "en": "They can't start if she goes home.",
+              "ja": "帰ったら、始められません。",
+              "ms": "Jika dia pulang, temu duga tidak boleh bermula."
+            }
+          },
+          {
+            "text": "どうぞ、{座|すわ}って います。{動機|どうき}‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "A reason has no age.",
+              "ja": "「動機」は、理由のことです。",
+              "ms": "Sebab tiada umur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s03",
+        "speaker": "ファラ",
+        "text": "はい。{大学|だいがく}‿で {学|まな}んだ {日本|にほん}{語|ご}‿を {活|い}かして、{二|ふた}つ‿の {国|くに}‿を {結|むす}ぶ {仕事|しごと}‿が したい‿からです。",
+        "meaning": {
+          "en": "Yes. I want to use the Japanese I learned at university in work that joins two countries.",
+          "ms": "Ya. Saya mahu menggunakan bahasa Jepun yang dipelajari di universiti untuk kerja yang menghubungkan dua negara."
+        },
+        "wrong": [
+          {
+            "text": "はい。{家|いえ}‿から {近|ちか}い‿からです。それ‿だけです。",
+            "why": {
+              "en": "Being near home isn't enough of a reason.",
+              "ja": "近いことだけでは、熱意が伝わりません。",
+              "ms": "Dekat dengan rumah bukan sebab yang cukup."
+            }
+          },
+          {
+            "text": "はい。{動機|どうき}‿は {書|か}いて あります。{読|よ}んで ください。",
+            "why": {
+              "en": "He asked her to say it herself.",
+              "ja": "自分のことばで話すことが大切です。",
+              "ms": "Dia meminta anda menyatakannya sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s04",
+        "speaker": "{面接官|めんせつかん}",
+        "text": "なるほど。ご{自分|じぶん}‿の {強|つよ}み‿は {何|なに}‿だと {思|おも}います‿か。",
+        "meaning": {
+          "en": "I see. What do you think your strength is?",
+          "ms": "Begitu. Pada pendapat anda, apakah kekuatan anda?"
+        },
+        "wrong": [
+          {
+            "text": "なるほど。{強|つよ}み‿が ない‿と {思|おも}います‿か。",
+            "why": {
+              "en": "That is a rude way to ask.",
+              "ja": "失礼な聞き方です。",
+              "ms": "Itu cara bertanya yang kurang sopan."
+            }
+          },
+          {
+            "text": "なるほど。{強|つよ}み‿は、どこ‿で {売|う}って います‿か。",
+            "why": {
+              "en": "A strength isn't sold in shops.",
+              "ja": "強みは、店で買えません。",
+              "ms": "Kekuatan tidak dijual di kedai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s05",
+        "speaker": "ファラ",
+        "text": "{粘|ねば}り{強|づよ}さ‿に かけては、{自信|じしん}‿が あります。{図書館|としょかん}‿の {仕事|しごと}‿では、{一|いち}{年|ねん}かけて {古|ふる}い {記録|きろく}‿を {全部|ぜんぶ} {整理|せいり}しました。",
+        "meaning": {
+          "en": "When it comes to perseverance, I'm confident. In my library job I spent a year putting all the old records in order.",
+          "ms": "Dalam hal kegigihan, saya yakin. Semasa bekerja di perpustakaan, saya mengambil masa setahun menyusun semua rekod lama."
+        },
+        "wrong": [
+          {
+            "text": "{粘|ねば}り{強|づよ}さ‿に {限|かぎ}らず、{自信|じしん}‿が ありません。",
+            "why": {
+              "en": "That tells them she has no confidence at all.",
+              "ja": "「自信がない」と言っています。",
+              "ms": "Itu bermaksud anda langsung tidak yakin."
+            }
+          },
+          {
+            "text": "{粘|ねば}り{強|づよ}い‿です。{例|れい}‿は ありません。",
+            "why": {
+              "en": "Give an example; a strength needs proof.",
+              "ja": "強みには、例が必要です。",
+              "ms": "Kekuatan memerlukan contoh."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s06",
+        "speaker": "{面接官|めんせつかん}",
+        "text": "それ‿は {頼|たの}もしい‿ですね。では、{弱|よわ}み‿は？",
+        "meaning": {
+          "en": "That's reassuring. And your weakness?",
+          "ms": "Itu melegakan. Kelemahan pula?"
+        },
+        "wrong": [
+          {
+            "text": "それ‿は {残念|ざんねん}‿ですね。では、{弱|よわ}み‿は？",
+            "why": {
+              "en": "She has just said something good.",
+              "ja": "強みを話したので、「残念」は変です。",
+              "ms": "Dia baru menyatakan kekuatannya."
+            }
+          },
+          {
+            "text": "それ‿は {頼|たの}もしい‿ですね。{弱|よわ}み‿は {言|い}わないで ください。",
+            "why": {
+              "en": "Interviewers do ask about weaknesses.",
+              "ja": "面接では、弱みもよく聞かれます。",
+              "ms": "Penemu duga memang bertanya tentang kelemahan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s07",
+        "speaker": "ファラ",
+        "text": "{慎重|しんちょう}‿なだけに、{時間|じかん}‿が かかる こと‿が あります。{今|いま}‿は、{先|さき}に {締|し}め{切|き}り‿を {決|き}めて {始|はじ}めて います。",
+        "meaning": {
+          "en": "Because I'm careful, I sometimes take time. These days I set a deadline first and then begin.",
+          "ms": "Justeru kerana berhati-hati, saya kadangkala mengambil masa. Kini saya menetapkan tarikh akhir dahulu sebelum bermula."
+        },
+        "wrong": [
+          {
+            "text": "{慎重|しんちょう}‿なだけに、{弱|よわ}み‿は ありません。",
+            "why": {
+              "en": "Nobody has no weakness; say how you work on it.",
+              "ja": "弱みがない人はいません。どう直しているかを言います。",
+              "ms": "Tiada orang tanpa kelemahan; nyatakan cara anda memperbaikinya."
+            }
+          },
+          {
+            "text": "いつも {遅刻|ちこく}します。{変|か}わりません。",
+            "why": {
+              "en": "Say it with how you are improving, not as a dead end.",
+              "ja": "直すつもりがないと聞こえます。",
+              "ms": "Itu seolah-olah anda tidak mahu berubah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s08",
+        "speaker": "{面接官|めんせつかん}",
+        "text": "いい‿ですね。もし {採用|さいよう}‿に なったら、いつ‿から {働|はたら}けます‿か。",
+        "meaning": {
+          "en": "Good. If you were hired, when could you start?",
+          "ms": "Bagus. Jika diterima, bila boleh mula bekerja?"
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。もし {採用|さいよう}‿に なったら、だれ‿が {働|はたら}けます‿か。",
+            "why": {
+              "en": "He means her, so he asks when.",
+              "ja": "ファラさんのことなので、「いつから」です。",
+              "ms": "Dia maksudkan anda, jadi soalannya “bila”."
+            }
+          },
+          {
+            "text": "いい‿ですね。では、{昨日|きのう}‿から {働|はたら}けます‿か。",
+            "why": {
+              "en": "Yesterday has already gone.",
+              "ja": "昨日は、もう終わりました。",
+              "ms": "Semalam sudah berlalu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s09",
+        "speaker": "ファラ",
+        "text": "{三|さん}{月|がつ}‿を もって {今|いま}‿の {仕事|しごと}‿が {終|お}わります‿ので、{4月|しがつ}‿から お{願|ねが}いできます。",
+        "meaning": {
+          "en": "My present job ends with March, so I could start in April.",
+          "ms": "Kerja saya sekarang tamat pada hujung Mac, jadi saya boleh bermula pada April."
+        },
+        "wrong": [
+          {
+            "text": "{三|さん}{月|がつ}‿に かけては {今|いま}‿の {仕事|しごと}‿が {終|お}わります‿ので、だれ‿にも {負|ま}けません。",
+            "why": {
+              "en": "に かけては is for what you're good at.",
+              "ja": "「にかけては」は、得意なことに使います。",
+              "ms": "に かけては untuk perkara yang anda mahir."
+            }
+          },
+          {
+            "text": "{働|はたら}きたく ない‿ですが、{4月|しがつ}‿からです。",
+            "why": {
+              "en": "That undoes everything she has said.",
+              "ja": "熱意がないと思われます。",
+              "ms": "Itu memadamkan segala yang telah dikatakan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c40-s10",
+        "speaker": "{面接官|めんせつかん}",
+        "text": "わかりました。{結果|けっか}‿は、{1週間|いっしゅうかん} {以内|いない}‿に {書|しょ}{面|めん}‿を もって お{知|し}らせします。",
+        "meaning": {
+          "en": "Very well. We'll let you know the result in writing within a week.",
+          "ms": "Baiklah. Keputusan akan dimaklumkan secara bertulis dalam masa seminggu."
+        },
+        "wrong": [
+          {
+            "text": "わかりました。{結果|けっか}‿は、{教|おし}えません。",
+            "why": {
+              "en": "An applicant has to be told the result.",
+              "ja": "結果は、必ず伝えます。",
+              "ms": "Pemohon mesti diberitahu keputusannya."
+            }
+          },
+          {
+            "text": "わかりました。{結果|けっか}‿は、{昨日|きのう} お{知|し}らせします。",
+            "why": {
+              "en": "{昨日|きのう} doesn't go with a plan.",
+              "ja": "これからのことに「昨日」は使えません。",
+              "ms": "{昨日|きのう} tidak sesuai dengan rancangan."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c40-001",
+      "ja-c40-002",
+      "ja-c40-003",
+      "ja-c40-004",
+      "ja-c40-007",
+      "ja-c40-009",
+      "ja-c40-016",
+      "ja-c40-017",
+      "ja-c40-021",
+      "ja-c40-027",
+      "ja-c40-030",
+      "ja-c40-032",
+      "ja-c40-033",
+      "ja-c40-036",
+      "ja-c40-044",
+      "ja-c40-045",
+      "ja-c40-054",
+      "ja-c40-055",
+      "ja-c40-057",
+      "ja-c40-058",
+      "ja-c40-060",
+      "ja-c40-063",
+      "ja-c40-065",
+      "ja-c40-067",
+      "ja-c40-071",
+      "ja-c40-083",
+      "ja-c40-086",
+      "ja-c40-089",
+      "ja-c40-090",
+      "ja-c40-092",
+      "ja-c40-094",
+      "ja-c40-095",
+      "ja-c40-097",
+      "ja-c40-101",
+      "ja-c40-104",
+      "ja-c40-106",
+      "ja-c40-107",
+      "ja-c40-108",
+      "ja-c40-109",
+      "ja-c40-110",
+      "ja-c40-111",
+      "ja-c40-112",
+      "ja-c40-113",
+      "ja-c40-114",
+      "ja-c40-115",
+      "ja-c40-118",
+      "ja-c40-120"
+    ],
+    "patterns": [
+      "ja-c40-f02",
+      "ja-c40-f03",
+      "ja-c40-f04",
+      "ja-c40-f05",
+      "ja-c40-f06",
+      "ja-c40-f07",
+      "ja-c40-f08"
+    ]
+  }
+}
