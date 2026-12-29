@@ -311,6 +311,10 @@ export function conceptIndex(ui: Lang, open: OpenCourse = isOpen): IndexItem[] {
   });
 }
 
+/** Every pointer of a concept's ladder that the learner can open, in every language it shows. */
+export const conceptPointers = (c: Concept, open: OpenCourse = isOpen): string[] =>
+  openLangs(c, open).flatMap((lang) => LEVEL_LIST.flatMap((lv) => openPointers(c.rungs[lang]?.[lv] ?? ['GAP'], open))).filter((x) => x !== 'GAP');
+
 // ---------------------------------------------------------------- drill hubs
 
 export type Hub = 'kala' | 'nombor' | 'banding' | 'sambung' | 'sifat' | 'simpulan' | 'imbuhan' | 'tahap3';
