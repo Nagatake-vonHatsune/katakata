@@ -6,7 +6,7 @@
 // To add a story: one file, content/cerita/<course>/cNN.json (cNNb.json for a chapter's second story), format
 // content/schema/cerita.schema.json, checked by tools/cerita-check.mjs (part of `npm run content:check`). No code changes.
 import type { ShownLine, ShownQuestion } from './bacaan';
-import { course, coursePrefix, type Course } from './course';
+import { chapterOpen, course, coursePrefix, type Course } from './course';
 import { plain, squash } from './ja';
 import type { AppState, Card } from './types';
 
@@ -42,9 +42,10 @@ const files = import.meta.glob<Story>('../../content/cerita/*/c*.json', { eager:
 /** Every story of every course, in reading order. */
 export const STORIES: Story[] = Object.values(files).sort((a, b) => a.chapter - b.chapter || a.id.localeCompare(b.id));
 
-export const storiesFor = (c: Course = course): Story[] => STORIES.filter((s) => s.lang === c);
-export const storyFor = (id: string, c: Course = course): Story | undefined => STORIES.find((s) => s.lang === c && s.id === id);
-export const storyOfChapter = (chapter: number, c: Course = course): Story | undefined => STORIES.find((s) => s.lang === c && s.chapter === chapter);
+/** A course's stories, of the chapters that are open (course.ts). */
+export const storiesFor = (c: Course = course): Story[] => STORIES.filter((s) => s.lang === c && chapterOpen(s.chapter, c));
+export const storyFor = (id: string, c: Course = course): Story | undefined => storiesFor(c).find((s) => s.id === id);
+export const storyOfChapter = (chapter: number, c: Course = course): Story | undefined => storiesFor(c).find((s) => s.chapter === chapter);
 /** The story after this one in its course. */
 export function nextStory(s: Story): Story | undefined {
   const all = storiesFor(s.lang);

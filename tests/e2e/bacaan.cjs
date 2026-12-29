@@ -1,5 +1,5 @@
 // End-to-end: the chapter reading passage (#/bacaan/<chapter>), opened from the chapter screen's «Reading & listening» button.
-// Covers: the button on every chapter screen 1 to 19, the read view (lines with 🔊, meanings toggle), the listen view (text
+// Covers: the button on every chapter screen, the read view (lines with 🔊, meanings toggle), the listen view (text
 // hidden, then shown), answering every question (feedback, score), «New passage», the three interface languages, an unknown
 // chapter, and that the screen writes nothing to learner data. Phone-size screenshots go to docs/bacaan/ (or BACAAN_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/bacaan.cjs
@@ -8,6 +8,8 @@ const fs = require('fs');
 const path = require('path');
 
 const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+/** The last chapter of the course (one file a chapter, none left out). */
+const LAST = fs.readdirSync(path.join(__dirname, '..', '..', 'content', 'ms', 'kelas')).filter((f) => /^c\d\d\.json$/.test(f)).length;
 const OUT = process.env.BACAAN_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'bacaan');
 fs.mkdirSync(OUT, { recursive: true });
 const assert = (ok, msg) => {
@@ -25,21 +27,22 @@ function freshState(lang) {
   };
 }
 
-async function seed(page, state) {
+async function seed(page, state, teacher = false) {
   await page.goto(BASE);
   await page.evaluate(
-    (s) =>
+    ([s, on]) =>
       new Promise((resolve, reject) => {
         const req = indexedDB.open('katakata', 1);
         req.onupgradeneeded = () => req.result.createObjectStore('kv');
         req.onsuccess = () => {
           const tx = req.result.transaction('kv', 'readwrite');
           tx.objectStore('kv').put(s, 'state');
+          tx.objectStore('kv').put({ on, translations: false, lajuTimer: false, autoplay: false }, 'teacher');
           tx.oncomplete = () => resolve();
           tx.onerror = () => reject(tx.error);
         };
       }),
-    state,
+    [state, teacher],
   );
   await page.reload();
 }
@@ -128,16 +131,16 @@ const SAY = {
     assert(JSON.stringify((await readState(page)).srs) === before, `(${lang}): the review schedule is unchanged`);
   }
 
-  // every chapter screen has the button, and each passage opens
-  await seed(page, freshState('en'));
+  // every chapter screen has the button, and each passage opens (teacher mode, where the Malay chapters from 19 on show too)
+  await seed(page, freshState('en'), true);
   await page.waitForSelector('.today');
-  for (let c = 1; c <= 19; c++) {
+  for (let c = 1; c <= LAST; c++) {
     await page.goto(BASE + '#/sedia/' + c);
     await page.waitForSelector('.bacaan-btn');
     await page.goto(BASE + '#/bacaan/' + c);
     await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"] .bacaan-line`);
   }
-  assert(true, 'chapters 1 to 19: the button is there and each passage opens');
+  assert(true, `chapters 1 to ${LAST}: the button is there and each passage opens`);
 
   // the second text of a chapter: its button, its own lines and questions, the picture only on the first, and back again
   for (const lang of ['en', 'ja', 'ms']) {
@@ -159,9 +162,9 @@ const SAY = {
     await page.locator('.bacaan-text[data-text="1"]').click();
     await page.waitForSelector('.screen.bacaan[data-part="1"]');
   }
-  await seed(page, freshState('en'));
+  await seed(page, freshState('en'), true);
   await page.waitForSelector('.today');
-  for (let c = 1; c <= 19; c++) {
+  for (let c = 1; c <= LAST; c++) {
     await page.goto(BASE + `#/bacaan/${c}/2`);
     await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"][data-part="2"] .bacaan-line`);
     assert(!/[{}]/.test(await page.locator('.screen.bacaan').innerText()), `chapter ${c}: the second text opens with every slot filled`);
@@ -169,7 +172,7 @@ const SAY = {
 
   // reading pictures (content/visuals/bacaan.json): a ready chapter shows its picture, loaded, with alt text; others show none
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'visuals', 'bacaan.json'), 'utf8')).chapters;
-  for (let c = 1; c <= 19; c++) {
+  for (let c = 1; c <= LAST; c++) {
     const v = manifest[String(c)];
     await page.goto(BASE + '#/bacaan/' + c);
     await page.waitForSelector(`.screen.bacaan[data-chapter="${c}"] .bacaan-line`);

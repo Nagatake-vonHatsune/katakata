@@ -1,8 +1,9 @@
 import { packs as livePacks } from 'virtual:katakata-content';
-import { course, DEFAULT_COURSE, setCourseId, type Course } from './course';
+import { chapterOpen, course, DEFAULT_COURSE, setCourseId, type Course } from './course';
 import type { Lang } from './i18n';
 import { plain } from './ja';
 import { readPack, type PackFile } from './packs';
+import { onTeacherChange } from './teacher';
 import type { Card, DuniaPack, Frame, KelasPack, Pack, ScenarioLine, StretchPack } from './types';
 
 /** A dialogue line with where it sits: its chapter, whether it is ⚡ content, and its position in its pack's dialogue. */
@@ -35,7 +36,12 @@ export function norm(term: string): string {
   return plain(term).toLowerCase().replace(/[.!?,]/g, '').trim();
 }
 
-export function buildContent(packs: Pack[]): Content {
+/**
+ * `open` says which chapters are on screen (all of them unless given). A word a Dunia scene shares with a chapter that is not open keeps
+ * that chapter card's schedule, so nothing a learner knows is lost when the chapter opens or closes: the scene's own card stands in for it.
+ */
+export function buildContent(allPacks: Pack[], open: (chapter: number) => boolean = () => true): Content {
+  const packs = allPacks.filter((p) => p.kind === 'dunia' || open(p.chapter));
   const chapters = packs.filter((p): p is KelasPack => p.kind === 'kelas').sort((a, b) => a.chapter - b.chapter);
   const scenes = packs.filter((p): p is DuniaPack => p.kind === 'dunia').sort((a, b) => a.chapter - b.chapter || a.id.localeCompare(b.id));
   const stretch = packs.filter((p): p is StretchPack => p.kind === 'stretch').sort((a, b) => a.chapter - b.chapter);
@@ -51,12 +57,13 @@ export function buildContent(packs: Pack[]): Content {
     p.scenario.lines.forEach((line, index) => lines.set(line.id, { line, chapter: p.chapter, stretch: p.kind === 'stretch', index, lines: p.scenario.lines }));
 
   const kelasByTerm = new Map<string, string>();
-  for (const ch of chapters) for (const c of ch.cards) kelasByTerm.set(norm(c.term), c.id);
+  for (const ch of allPacks.filter((p): p is KelasPack => p.kind === 'kelas').sort((a, b) => a.chapter - b.chapter)) for (const c of ch.cards) kelasByTerm.set(norm(c.term), c.id);
   const alias = new Map<string, string>();
   for (const s of scenes)
     for (const c of s.cards) {
       const k = kelasByTerm.get(norm(c.term));
       if (k) alias.set(c.id, k);
+      if (k && !cards.has(k)) cards.set(k, { ...c, id: k });
     }
 
   // Learning path: each chapter's core words, then its primed scene, then the
@@ -110,10 +117,20 @@ export function buildContent(packs: Pack[]): Content {
 }
 
 const allPacks: Pack[] = (livePacks as unknown as PackFile[]).map(readPack);
-const built = new Map<Course, Content>();
+const built = new Map<string, Content>();
 
-/** A course's content: its own packs only, built once. */
+/** A course's content: its own packs only, and only the chapters open on this device (all of them in teacher mode). Built once each. */
 export function contentFor(c: Course): Content {
+  const all = courseContent(c);
+  if (all.chapters.every((ch) => chapterOpen(ch.chapter, c))) return all;
+  const key = `${c} open`;
+  let x = built.get(key);
+  if (!x) built.set(key, (x = buildContent(allPacks.filter((p) => p.lang === c), (n) => chapterOpen(n, c, false))));
+  return x;
+}
+
+/** Every chapter of a course, whether or not it is open yet. */
+export function courseContent(c: Course): Content {
   let x = built.get(c);
   if (!x) built.set(c, (x = buildContent(allPacks.filter((p) => p.lang === c))));
   return x;
@@ -121,6 +138,11 @@ export function contentFor(c: Course): Content {
 
 /** The content of the course on screen (Malay until `setCourse` is called). */
 export let content: Content = contentFor(DEFAULT_COURSE);
+
+// Teacher mode opens and closes chapters.
+onTeacherChange(() => {
+  content = contentFor(course);
+});
 
 /** Put a course on screen. */
 export function setCourse(c: Course): void {

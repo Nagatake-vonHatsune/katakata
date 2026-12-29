@@ -16,6 +16,9 @@ export interface CourseInfo {
   flag: string;
   /** Open to every learner. A course that is not open yet shows in teacher mode only (Sam tries it first). */
   open: boolean;
+  /** The last chapter open to every learner; the chapters after it show in teacher mode only (Sam, 24 and 29 Dec 2026: new Malay stays
+   *  there until a native reader has checked it). None: every chapter is open. */
+  openTo?: number;
   /** Katakana hints and Malay sound tips under a word. English has none: katakana teaches a wrong sound there. */
   kana: boolean;
   /** Romaji under a new word, for learners who are still learning kana (the Japanese course). */
@@ -23,7 +26,7 @@ export interface CourseInfo {
 }
 
 export const COURSES: CourseInfo[] = [
-  { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, kana: true },
+  { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, openTo: 18, kana: true },
   { id: 'en', label: 'English', flag: '🇬🇧', open: true, kana: false },
   { id: 'ja', label: '日本語', flag: '🇯🇵', open: false, kana: false, romaji: true },
 ];
@@ -44,6 +47,17 @@ export const courseInfo = (c: Course = course): CourseInfo => COURSES.find((x) =
 
 export function courseAvailable(c: Course, teacherOn = isTeacherMode()): boolean {
   return courseInfo(c).open || teacherOn;
+}
+
+/** Can a chapter be opened: every chapter of an open course up to its `openTo`, and in teacher mode every chapter. */
+export function chapterOpen(chapter: number, c: Course = course, teacherOn = isTeacherMode()): boolean {
+  return teacherOn || chapter <= (courseInfo(c).openTo ?? Infinity);
+}
+
+/** The chapter a screen's address belongs to (`sedia/19`, `bacaan/19/2`, `latihan/c19/a`, `cerita/c19`), or null. */
+export function routeChapter(route: string): number | null {
+  const m = /^(?:sedia|bacaan|latihan|cerita|guru|pelajaran)\/c?(\d+)/.exec(route);
+  return m ? Number(m[1]) : null;
 }
 
 /** The course a learner is on: the saved one while it is available, otherwise Malay. */

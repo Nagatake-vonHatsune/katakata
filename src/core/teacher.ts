@@ -28,6 +28,7 @@ export async function loadTeacher(): Promise<TeacherPrefs> {
   } catch {
     teacher = defaultPrefs();
   }
+  listeners.forEach((l) => l());
   return teacher;
 }
 
