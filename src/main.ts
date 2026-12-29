@@ -140,6 +140,7 @@ function renderRoute(): void {
   const hs = readHsLink(location.hash);
   if (hs) {
     update((s) => void (s.hs = hs));
+    void saveNow();
     history.replaceState(null, '', '#/semak');
   }
   // The address says which course: its content goes on screen before anything is drawn. Opening another course's screen moves the

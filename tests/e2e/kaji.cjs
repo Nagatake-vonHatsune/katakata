@@ -223,6 +223,7 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     assert(!(await page.$('.semak-hs-how')) && (await page.$$('.semak-list [data-concept]')).length > 0, 'the ideas missed here are on the same page');
     assert(await fits(page), 'the list is no wider than the phone');
     await shot('one-list');
+    assert((await readState(page)).hs.ideas.length === 2, 'the list is kept with the learner');
     await page.reload();
     await page.waitForSelector('.semak-hs');
     await page.click('.semak-hs-off');
