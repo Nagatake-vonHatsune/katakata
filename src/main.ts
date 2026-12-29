@@ -22,6 +22,7 @@ import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
 import { renderSemak } from './views/semak';
 import { renderUjian } from './views/ujian';
+import { renderKaji } from './views/kaji';
 import { hasCourseGuru } from './core/course-guru';
 import { drillPacks } from './core/latihan';
 import { renderSilap } from './views/silap';
@@ -66,7 +67,7 @@ function run(session: Session): void {
   inSession = true;
   void runSession(root, session, () => {
     inSession = false;
-    go('');
+    go(session.back ?? '');
     render();
   });
 }
@@ -177,6 +178,8 @@ function renderRoute(): void {
       return renderSemak(root, go);
     case 'ujian':
       return renderUjian(root, go, arg);
+    case 'kaji':
+      return renderKaji(root, nav, arg);
     case 'jambatan':
       return renderJambatan(root, go);
     case 'settings':

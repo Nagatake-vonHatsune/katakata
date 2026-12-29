@@ -63,6 +63,8 @@ function applyResult(step: Step, res: StepResult, learned: Set<string>, missed: 
     if (wrong) missed.add(key);
     if (!step.retry) {
       if (!learned.has(key)) reviewed.add(key);
+      // Revision asks words before they are due: right leaves the date alone (else practising often would push it far away), wrong counts.
+      if ('keep' in step && step.keep && !wrong) return;
       s.srs[key] = review(s.srs[key], grade);
     }
   });
@@ -248,7 +250,7 @@ function showSummary(
         ? h('section', { class: 'card-box stamps-new' }, h('h2', null, t('sum.stamp')), h('div', { class: 'stamp-row' }, r.stamps.map((s) => stampEl(s))))
         : null,
       r.opened.map((n) => h('p', { class: 'stretch-open', role: 'status' }, t('stretch.open', { n }))),
-      button(t('sum.home'), onExit, 'btn btn-primary btn-wide'),
+      button(t(session.back ? 'kaji.back' : 'sum.home'), onExit, 'btn btn-primary btn-wide'),
     ),
   );
 }

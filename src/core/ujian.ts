@@ -14,7 +14,8 @@ import { SAMBUNG_PARTS, round as sambungRound, sambungItem } from './sambung';
 import { L2_PARTS as SAMBUNG_L2, l2Open as sambungL2Open, round2 as sambungRound2, sambungItem2 } from './sambung2';
 import { SIFAT_PARTS, round as sifatRound, round2 as sifatRound2, sifatItem, l2Open as sifatL2Open, type SifatLevel, type SifatLevel2 } from './sifat';
 import { drillItem, drillPacks, drillSteps } from './latihan';
-import { fillGap, silapPool, silapQuestion, type SilapItem, type SilapStep } from './silap';
+import { fillGap, SILAP_STEPS, silapConcept, silapItem, silapPool, silapQuestion, type SilapItem, type SilapStep } from './silap';
+import type { ShownLine } from './bacaan';
 import type { Course } from './course';
 import type { MistakeGame } from './types';
 
@@ -43,11 +44,14 @@ export interface UjianQuestion {
   item: string;
   concept: string;
   game: MistakeGame;
-  /** meaning: «choose the Malay that says this»; reply: «choose the best reply»; gap: «choose the word that fits» (a course drill). */
-  kind: 'meaning' | 'reply' | 'gap';
+  /** meaning: «choose the Malay that says this»; reply: «choose the best reply»; gap: «choose the word that fits» (a course drill).
+   *  Revision tests (kaji.ts) add gloss: a word, choose its meaning; word: a meaning, choose the word; baca: a question on a short text. */
+  kind: 'meaning' | 'reply' | 'gap' | 'gloss' | 'word' | 'baca';
   /** meaning: the English and Japanese (or, for Nombor & Masa, the number or time as figures); reply: the Malay question. */
-  prompt: { ms?: string; en?: string; ja?: string; my?: string; figure?: string; ctx?: { en: string; ja: string; my?: string }; ask?: string; gap?: [string, string] };
+  prompt: { ms?: string; en?: string; ja?: string; my?: string; figure?: string; ctx?: { en: string; ja: string; my?: string }; ask?: string; gap?: [string, string]; text?: ShownLine[] };
   options: string[];
+  /** The options are in the interface language (meanings), not in the language learnt. */
+  own?: boolean;
   /** gap: each option in its sentence, for the mistake log and the review. */
   whole?: string[];
   answer: number;
@@ -127,7 +131,7 @@ export function ujianSources(lv: UjianLevels): UjianSource[] {
 }
 
 /** A course drill's item in test form: a gap to fill, or the right sentence among its slips; both with the meaning. */
-export function drillUjian(step: SilapStep, it: SilapItem, rng: Rng): UjianQuestion | null {
+export function drillUjian(step: SilapStep, it: SilapItem, rng: Rng, game: 'latihan' | 'silap' = 'latihan'): UjianQuestion | null {
   // A gap takes up to three of its wrong words («no word» cannot stand as an option on its own, so it is left out).
   const wrong = [...new Set(it.gap.wrong.map((w) => w.w))].filter((w) => w && w !== it.gap.answer);
   const gap = !!it.gap.answer && wrong.length > 0 && rng() < 0.5;
@@ -136,11 +140,11 @@ export function drillUjian(step: SilapStep, it: SilapItem, rng: Rng): UjianQuest
   const up = (w: string) => (it.gap.pre ? w : w[0].toUpperCase() + w.slice(1));
   const options = q ? q.options.map((o) => o.ms!) : words.map(up);
   if (options.length < 2 || new Set(options).size !== options.length) return null;
-  const item = drillItem(step, it);
+  const item = game === 'silap' ? silapItem(step, it) : drillItem(step, it);
   return {
     item,
     concept: conceptOf(item),
-    game: 'latihan',
+    game,
     kind: gap ? 'gap' : 'meaning',
     prompt: { en: it.en, ja: it.ja, my: it.my, ctx: it.ctx, ask: it.ask, ...(gap ? { gap: [it.gap.pre, it.gap.post] as [string, string] } : {}) },
     options,
@@ -149,6 +153,14 @@ export function drillUjian(step: SilapStep, it: SilapItem, rng: Rng): UjianQuest
     right: it.ms,
     meaning: { en: it.en, ja: it.ja },
   };
+}
+
+/** The sources of Jangan Silap! (the Malay trouble spots): one per step taught in these chapters. */
+export function silapSources(has: (chapter: number) => boolean): UjianSource[] {
+  return SILAP_STEPS.filter((step) => has(step.chapter)).map((step) => ({
+    concept: silapConcept(step),
+    make: (r: Rng) => keep(shuffle(silapPool(step), r).map((it) => drillUjian(step, it, r, 'silap'))),
+  }));
 }
 
 /** The sources of another course: one per drill step of the chapters opened so far. */

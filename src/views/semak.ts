@@ -12,6 +12,7 @@ import { daysUntil, dueConcepts, inCourse, SPACING_DAYS, upcomingConcepts } from
 import { SAMBUNG_PART_MS } from '../core/sambung';
 import { SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { SIFAT_PART_MS } from '../core/sifat';
+import { conceptSilap, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId } from '../core/silap';
 import { button, h, mount } from '../core/ui';
 import { PART_MS as NOMBOR_PART_MS } from './nombor';
 import { topBar } from './widgets';
@@ -24,6 +25,10 @@ export function conceptRoute(concept: string): string | null {
   if (game === 'latihan') {
     const d = conceptDrill(concept);
     return d ? `${lvl}/latihan/${d.pack.id}/${d.step.id}` : null;
+  }
+  if (game === 'silap') {
+    const st = conceptSilap(concept);
+    return st ? `silap/ms/${st.pack}/${st.id}` : null;
   }
   if (game === 'nombor') return lvl ? `nombor/${lvl}` : null;
   if (!part || !ICON[game]) return null;
@@ -38,6 +43,8 @@ export function conceptLabel(concept: string): string {
   const [game, lvl, part] = concept.split(':');
   const d = conceptDrill(concept);
   if (d) return `${d.pack.icon} ${d.pack.title.text} · ${d.step.text}`;
+  const st = conceptSilap(concept);
+  if (st) return `${SILAP_PACK_ICON[st.pack as SilapPackId]} ${SILAP_PACK_MS[st.pack as SilapPackId]} · ${st.ms}`;
   const l2 = lvl === 'ms2';
   const name = (rec: Record<string, string>, key: string | undefined) => (key && rec[key]) || key || '';
   let drill = t('mode.' + game);

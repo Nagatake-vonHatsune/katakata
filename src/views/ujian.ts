@@ -7,6 +7,9 @@ import { noteRun, recentRuns } from '../core/fresh';
 import { course } from '../core/course';
 import { drillPacks } from '../core/latihan';
 import { dueConcepts, inCourse, missedItems, recordAnswer } from '../core/review';
+import { srsKey } from '../core/content';
+import { Rating, review } from '../core/srs';
+import { update } from '../core/state';
 import { button, h, mount } from '../core/ui';
 import { buildUjian, byConcept, courseSources, ujianScore, ujianSources, UJIAN_SIZE_LIST, UJIAN_SIZES, type UjianLevels, type UjianQuestion, type UjianSize } from '../core/ujian';
 import { drillLevel2 as bandingL2 } from './banding';
@@ -16,7 +19,7 @@ import { conceptLabel } from './semak';
 import { drillLevel as sifatL1, drillLevel2 as sifatL2 } from './sifat';
 import { silapChapter } from './silap';
 import { topBar } from './widgets';
-import { actionLine } from './action';
+import { actionLine, type ActionKind } from './action';
 
 /** The fresh-rounds key for the last test's items (memory only), so the next test asks others where it can. */
 const recentKey = () => (course === 'ms' ? 'ujian' : 'ujian:' + course);
@@ -60,8 +63,21 @@ export function renderUjian(root: HTMLElement, go: (r: string) => void, arg?: st
 /** A text in the interface language, where the question has it. */
 const tell = (m: { en?: string; ja?: string; my?: string }): string => (getLang() === 'ja' ? m.ja : (getLang() === 'ms' && m.my) || m.en) ?? '';
 
+/** What a question asked, in a line, for the review at the end. */
+const asked = (q: UjianQuestion): string => (q.kind === 'reply' || q.kind === 'gloss' ? q.prompt.ms ?? '' : q.kind === 'baca' ? q.prompt.ask ?? '' : q.prompt.figure ?? tell(q.prompt));
+
 function promptEl(q: UjianQuestion): HTMLElement {
-  if (q.game === 'latihan')
+  if (q.kind === 'gloss') return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', { lang: course }, q.prompt.ms ?? ''));
+  if (q.kind === 'word') return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', null, tell(q.prompt)));
+  if (q.kind === 'baca')
+    return h(
+      'div',
+      { class: 'stack ujian-prompt' },
+      h('div', { class: 'card-box ujian-text', lang: course }, (q.prompt.text ?? []).map((l) => h('p', null, l.who ? h('b', null, l.who + ': ') : null, l.ms))),
+      h('p', { class: 'nm-ms-prompt' }, h('b', { lang: q.prompt.en !== undefined ? course : undefined }, q.prompt.ask ?? '')),
+      tell(q.prompt) ? h('p', { class: 'small muted' }, tell(q.prompt)) : null,
+    );
+  if (q.game === 'latihan' || q.game === 'silap')
     return h(
       'div',
       { class: 'stack ujian-prompt' },
@@ -70,10 +86,25 @@ function promptEl(q: UjianQuestion): HTMLElement {
       h('p', { class: 'silap-meaning' }, h('b', null, tell(q.prompt))),
       q.prompt.gap ? h('p', { class: 'nm-ms-prompt silap-gap', lang: course }, q.prompt.gap[0], h('span', { class: 'silap-blank' }, '＿＿＿'), q.prompt.gap[1]) : null,
     );
-  if (q.kind === 'reply') return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', { lang: 'ms' }, q.prompt.ms ?? ''));
+  if (q.kind === 'reply') return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', { lang: course }, q.prompt.ms ?? ''));
   if (q.prompt.figure) return h('div', { class: 'nm-ms-prompt ujian-prompt ujian-figure' }, h('b', null, q.prompt.figure));
   const lang = getLang();
   return h('div', { class: 'nm-ms-prompt ujian-prompt' }, h('b', { lang: lang === 'ja' ? 'ja' : 'en' }, (lang === 'ja' ? q.prompt.ja : q.prompt.en) ?? ''));
+}
+
+/** One test, as the runner needs it. */
+export interface TestRun {
+  title: string;
+  seconds: number;
+  questions: UjianQuestion[];
+  /** Where the back arrow of the results leads. */
+  back: string;
+  /** The name of a part of the test, and where to practise it (null: nowhere). */
+  label?: (concept: string) => string;
+  practise?: (concept: string) => string | null;
+  /** Called once, when the test ends; what it returns stands under the score. */
+  finished?: (right: number, total: number) => HTMLElement | null;
+  again: () => void;
 }
 
 function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize): void {
@@ -84,6 +115,28 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
     recent: new Set(recentRuns(recentKey()).flat()),
   });
   noteRun(recentKey(), qs.map((q) => q.item));
+  runTest(root, go, { title: t('ujian.title'), seconds, questions: qs, back: 'ujian', again: () => startTest(root, go, size) });
+}
+
+/** An answer, as it counts for the learner: an idea goes to concept review, a word missed comes back for review soon, a text's question nowhere. */
+function noteAnswer(q: UjianQuestion, k: number): void {
+  if (q.kind === 'baca') return;
+  const ok = k === q.answer;
+  recordAnswer(ok, { id: q.item, game: q.game, answer: q.whole?.[k] ?? q.options[k], right: q.right });
+  if (!ok && (q.kind === 'gloss' || q.kind === 'word'))
+    update((s) => {
+      const key = srsKey(q.item);
+      if (s.srs[key]) s.srs[key] = review(s.srs[key], Rating.Again);
+    });
+}
+
+const ACTION: Record<UjianQuestion['kind'], ActionKind> = { reply: 'reply', gap: 'gap', meaning: 'pick', gloss: 'pick', word: 'pick', baca: 'pick' };
+/** The language of a question's options: the interface's for meanings, the course's otherwise. */
+const optionLang = (q: UjianQuestion): string => (q.own ? getLang() : course);
+
+/** Runs a test: one question at a time, no feedback, a countdown, then the results by idea. */
+export function runTest(root: HTMLElement, go: (r: string) => void, run: TestRun): void {
+  const { questions: qs, seconds } = run;
   const answers: Array<number | null> = qs.map(() => null);
   const started = Date.now();
   let i = 0;
@@ -100,7 +153,7 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
     if (over) return;
     over = true;
     clearInterval(timer);
-    results(root, go, size, qs, answers, Math.min(seconds, Math.round((Date.now() - started) / 1000)), timeUp);
+    results(root, go, run, answers, Math.min(seconds, Math.round((Date.now() - started) / 1000)), timeUp);
   };
   const next = () => {
     if (over) return;
@@ -114,12 +167,12 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
           {
             class: 'opt nm-opt ujian-opt',
             type: 'button',
-            lang: course,
+            lang: optionLang(q),
             'data-right': String(k === q.answer),
             onclick: () => {
               if (over) return;
               answers[i] = k;
-              recordAnswer(k === q.answer, { id: q.item, game: q.game, answer: q.whole?.[k] ?? o, right: q.right });
+              noteAnswer(q, k);
               i += 1;
               next();
             },
@@ -134,7 +187,7 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
         'div',
         { class: 'screen nm ujian ujian-run', 'data-kind': q.kind, 'data-concept': q.concept },
         topBar(`⏱️ ${i + 1} / ${qs.length}`, () => (finish(false), undefined), clock),
-        actionLine(q.kind === 'reply' ? 'reply' : q.kind === 'gap' ? 'gap' : 'pick', t('ujian.q.' + q.kind)),
+        actionLine(ACTION[q.kind], t('ujian.q.' + q.kind)),
         h('div', { class: 'nm-q-stage ujian-stage' }, promptEl(q)),
         list,
         h('div', { class: 'row' }, button(t('ujian.skip') + ' ›', () => ((i += 1), next()), 'btn btn-ghost ujian-skip')),
@@ -144,21 +197,33 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
   next();
 }
 
-function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs: UjianQuestion[], answers: Array<number | null>, used: number, timeUp: boolean): void {
+function results(root: HTMLElement, go: (r: string) => void, run: TestRun, answers: Array<number | null>, used: number, timeUp: boolean): void {
+  const qs = run.questions;
+  const label = run.label ?? conceptLabel;
   const score = ujianScore(qs, answers);
+  const verdict = run.finished?.(score, qs.length) ?? null;
   const rows = byConcept(qs, answers);
   const misses = qs.map((q, k) => ({ q, a: answers[k] })).filter((x) => x.a !== x.q.answer);
   const lang = getLang();
+  /** In a revision test, a part that went wrong has its way to practise beside it. */
+  const practiseButton = (r: { concept: string; right: number; total: number }, name: string): HTMLElement | null => {
+    const at = r.right < r.total ? run.practise?.(r.concept) : null;
+    if (!at) return null;
+    const b = button(t('semak.practise') + ' ›', () => go(at), 'btn btn-small ujian-practise');
+    b.setAttribute('aria-label', `${t('semak.practise')}: ${name}`);
+    return b;
+  };
   const meaningOf = (q: UjianQuestion) => (q.meaning ? (lang === 'ja' ? q.meaning.ja : q.meaning.en) : '');
   mount(
     root,
     h(
       'div',
       { class: 'screen summary nm ujian ujian-results' },
-      topBar('⏱️ ' + t('ujian.title'), () => go('ujian')),
+      topBar('⏱️ ' + run.title, () => go(run.back)),
       timeUp ? h('p', { class: 'feedback neutral ujian-timeup' }, t('ujian.timeup')) : null,
       h('p', { class: 'center nm-score ujian-score' }, t('nm.score', { a: score, b: qs.length })),
-      h('p', { class: 'center small muted ujian-time' }, t('ujian.time_used', { used: mmss(used), all: mmss(UJIAN_SIZES[size].seconds) })),
+      h('p', { class: 'center small muted ujian-time' }, t('ujian.time_used', { used: mmss(used), all: mmss(run.seconds) })),
+      verdict,
       h(
         'section',
         { class: 'card-box stack ujian-by' },
@@ -166,7 +231,7 @@ function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs
         h(
           'ul',
           { class: 'word-list ujian-by-list' },
-          rows.map((r) => h('li', { class: 'ujian-by-row', 'data-concept': r.concept, 'data-weak': String(r.right < r.total) }, h('span', null, conceptLabel(r.concept)), h('b', null, ` ${r.right} / ${r.total}`))),
+          rows.map((r) => h('li', { class: 'ujian-by-row', 'data-concept': r.concept, 'data-weak': String(r.right < r.total) }, h('span', null, label(r.concept)), h('b', null, ` ${r.right} / ${r.total}`), practiseButton(r, label(r.concept)))),
         ),
       ),
       misses.length
@@ -182,9 +247,9 @@ function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs
                 h(
                   'li',
                   { class: 'ujian-miss', 'data-concept': q.concept },
-                  h('div', { class: 'small muted' }, q.kind === 'reply' ? q.prompt.ms ?? '' : q.prompt.figure ?? tell(q.prompt)),
-                  a === null ? h('div', { class: 'small' }, t('ujian.no_answer')) : h('div', { class: 'small' }, h('s', { lang: course }, q.whole?.[a] ?? q.options[a])),
-                  h('div', null, '✓ ', h('b', { lang: course }, q.right), meaningOf(q) && q.kind === 'reply' ? h('span', { class: 'small muted' }, ' = ' + meaningOf(q)) : null),
+                  h('div', { class: 'small muted' }, asked(q)),
+                  a === null ? h('div', { class: 'small' }, t('ujian.no_answer')) : h('div', { class: 'small' }, h('s', { lang: optionLang(q) }, q.whole?.[a] ?? q.options[a])),
+                  h('div', null, '✓ ', h('b', { lang: optionLang(q) }, q.right), meaningOf(q) && q.kind === 'reply' ? h('span', { class: 'small muted' }, ' = ' + meaningOf(q)) : null),
                 ),
               ),
             ),
@@ -194,7 +259,7 @@ function results(root: HTMLElement, go: (r: string) => void, size: UjianSize, qs
         'div',
         { class: 'stack' },
         dueConcepts().some(inCourse) ? button('🔁 ' + t('rekod.semak'), () => go('semak'), 'btn btn-primary btn-wide ujian-semak') : null,
-        button(t('ujian.again'), () => startTest(root, go, size), 'btn btn-wide ujian-again'),
+        button(t('ujian.again'), run.again, 'btn btn-wide ujian-again'),
         button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide'),
       ),
       h('p', { class: 'small muted' }, t('ujian.not_official')),

@@ -12,7 +12,8 @@
 //   3. later rounds of that concept steer away from the missed sentences (reviewRound), so a review never re-asks the
 //      question to be memorised, only the idea behind it.
 // Class runs (teacher mode) play on a copy of the learner, so nothing here reaches the learner from a class (AGENTS rule 9).
-// Practice-only trainers (Jangan Silap!, Lanjutan, A·B·C, Bacaan) use followUp alone and save nothing.
+// Practice-only trainers (Lanjutan, A·B·C, Bacaan) use followUp alone and save nothing. Jangan Silap! takes part since 29 Dec 2026, so
+// its ideas come back too and the revision page (kaji.ts) can say how they are going.
 import { FRESH_KEEP, FRESH_TRIES, freshRound, recentRuns, replaceLatestRun } from './fresh';
 import { logMistake } from './mistakes';
 import { course, DEFAULT_COURSE, isCourse, type Course } from './course';
@@ -38,7 +39,7 @@ export const FOLLOW_UP_MAX = 4;
 export const FOLLOW_UP_GAP = 3;
 
 /** The games whose questions are concept trainers (their item IDs start with the game). */
-export const CONCEPT_GAMES = ['kala', 'banding', 'sambung', 'sifat', 'nombor', 'latihan'] as const;
+export const CONCEPT_GAMES = ['kala', 'banding', 'sambung', 'sifat', 'nombor', 'latihan', 'silap'] as const;
 
 /**
  * The concept of an item ID: the first three parts of a trainer ID ("kala:ms2:sudah"), the first two of a Nombor & Masa ID
@@ -115,12 +116,59 @@ export function noteRight(s: AppState, itemId: string, now = Date.now()): boolea
  * counts towards clearing its concept.
  */
 export function recordAnswer(ok: boolean, e: Omit<MistakeEntry, 'date'>): void {
-  if (!ok) {
-    logMistake(e);
-    update((s) => noteMiss(s, e.id, e.game));
-  } else if (state.review?.[conceptOf(e.id)]) {
-    update((s) => void noteRight(s, e.id));
-  }
+  if (!ok) logMistake(e);
+  if (!isConceptItem(e.id)) return;
+  update((s) => {
+    noteIdea(s, e.id, ok);
+    if (!ok) noteMiss(s, e.id, e.game);
+    else if (s.review?.[conceptOf(e.id)]) noteRight(s, e.id);
+  });
+}
+
+// ---------------------------------------------------------------- how an idea is going
+
+/** Answers kept per idea. */
+export const IDEA_KEEP = 8;
+/** An idea is strong when, of its last IDEA_LOOK answers, at least IDEA_RIGHT were right and no miss waits to be fixed. */
+export const IDEA_LOOK = 5;
+export const IDEA_RIGHT = 4;
+
+/** Note one answer on a concept: a mark at the end of its trail, the oldest dropped. */
+export function noteIdea(s: AppState, itemId: string, ok: boolean): void {
+  if (!isConceptItem(itemId)) return;
+  const c = conceptOf(itemId);
+  const all = (s.ideas ??= {});
+  all[c] = ((all[c] ?? '') + (ok ? '1' : '0')).slice(-IDEA_KEEP);
+}
+
+/** weak: missed, and not yet fixed; solid: strong; learning: begun; new: not tried yet. */
+export type IdeaLevel = 'new' | 'weak' | 'learning' | 'solid';
+
+/** The best round of a trainer part, as a share, from the records kept before there were trails (so older progress counts), or null. */
+function bestRound(concept: string, s: AppState): number | null {
+  const [game, lvl, part] = concept.split(':');
+  const rounds = s as unknown as Record<string, Record<string, Record<string, { best: number; total: number }>> | undefined>;
+  const r = game === 'nombor' ? s.nombor?.[lvl] : rounds[game + (lvl === 'ms2' ? '2' : '')]?.[lvl === 'ms2' ? 'ms' : lvl]?.[part];
+  return r && typeof r.best === 'number' && r.total ? r.best / r.total : null;
+}
+
+export function ideaLevel(concept: string, s: AppState = state): IdeaLevel {
+  const r = s.review?.[concept];
+  if (r && !r.step) return 'weak';
+  const trail = s.ideas?.[concept] ?? '';
+  const last = trail.slice(-IDEA_LOOK);
+  if (last.length === IDEA_LOOK) return [...last].filter((x) => x === '1').length >= IDEA_RIGHT ? 'solid' : 'learning';
+  const best = bestRound(concept, s);
+  if (best !== null && best >= IDEA_RIGHT / IDEA_LOOK && !trail.includes('0')) return 'solid';
+  return trail || best !== null || r ? 'learning' : 'new';
+}
+
+/** Merge the trails of two copies of a learner: the longer one of each idea (they can't be put in order). None on either side: none after. */
+export function mergeIdeas(a?: Record<string, string>, b?: Record<string, string>): Record<string, string> | undefined {
+  if (!a || !b) return a ?? b;
+  const out = { ...a };
+  for (const [c, trail] of Object.entries(b)) if (trail.length > (out[c] ?? '').length) out[c] = trail;
+  return out;
 }
 
 /** The concepts to practise now (being fixed, or a spaced check due), most recent miss first. */
