@@ -1,5 +1,6 @@
 // Pelajaran (Sam, 22 Dec 2026): every chapter has a whole class lesson whose steps all exist and fit about two hours; the exit
 // check is built from the chapter; the teacher's place in the lesson moves and parses safely.
+import 'fake-indexeddb/auto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -9,6 +10,10 @@ import { IMB_PARTS } from '../../src/core/imbuhan';
 import { DRILLS, goStage, lessonPlan, parsePlace, placeFor, STAGES, STAGE_MINUTES, stepCount } from '../../src/core/lesson';
 import { drillPack } from '../../src/core/latihan';
 import { silapStep } from '../../src/core/silap';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 const ROOT = join(__dirname, '../..');
 const read = (p: string) => readFileSync(join(ROOT, p), 'utf8');

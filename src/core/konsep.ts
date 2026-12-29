@@ -5,7 +5,7 @@
 import conceptsJson from '../../content/concepts/concepts.json';
 import setsJson from '../../content/concepts/hanashishou-sets.json';
 import { contentFor } from './content';
-import { courseAvailable, courseInfo, type Course } from './course';
+import { chapterOpen, courseAvailable, courseInfo, routeChapter, type Course } from './course';
 import { tIn, type Lang } from './i18n';
 import { drillPack } from './latihan';
 import { LEVELS, parsePointer, type Pointer } from './pointers.mjs';
@@ -241,12 +241,26 @@ function lineFor(ptr: string, p: Pointer | null, rungLang: RungLang, c: Concept,
 }
 
 /** Which courses are open to the learner: the ladders list the screens of those only. */
-export type OpenCourse = (c: Course) => boolean;
-const isOpen: OpenCourse = (c) => courseAvailable(c);
+export type OpenCourse = (c: Course, chapter?: number) => boolean;
+const isOpen: OpenCourse = (c, chapter) => courseAvailable(c) && (chapter === undefined || chapterOpen(chapter, c));
 
-/** A rung's pointers a learner can open: a course's screens show only while that course is open to them. */
+/** The course and the chapter a pointer opens, or null for a drill or a Hanashishou page. */
+function pointerChapter(ptr: string): [Course, number] | null {
+  const p = parsePointer(ptr) as Pointer | null;
+  if (!p) return null;
+  if (p.kind === 'frame' || p.kind === 'guru' || p.kind === 'stretch') return ['ms', p.chapter];
+  if (p.kind !== 'route') return null;
+  const m = /^#\/(?:(en|ja)\/)?(.*)$/.exec(ptr)!;
+  const n = routeChapter(m[2]);
+  return n === null ? null : [(m[1] as Course | undefined) ?? 'ms', n];
+}
+
+/** A rung's pointers a learner can open: a course's screens show only while that course, and the chapter, is open to them. */
 export function openPointers(ptrs: string[], open: OpenCourse = isOpen): string[] {
-  const out = ptrs.filter((x) => (['en', 'ja'] as const).every((c) => !x.startsWith(`#/${c}/`) || open(c)));
+  const out = ptrs.filter((x) => {
+    const at = pointerChapter(x);
+    return (!at || open(...at)) && (['en', 'ja'] as const).every((c) => !x.startsWith(`#/${c}/`) || open(c));
+  });
   return out.length ? out : ['GAP'];
 }
 

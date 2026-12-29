@@ -1,5 +1,6 @@
 // Cerita (src/core/cerita.ts, content/cerita/<course>/cNN.json): the format and the words check (tools/cerita-check.mjs), that a story grows with
 // its chapter and has questions that can be answered one way, the words list, and the saved record.
+import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { checkStories, malayProblems, storyTexts } from '../../tools/cerita-check.mjs';
 import { seeded } from '../../src/core/bacaan';
@@ -9,6 +10,10 @@ import { COURSES } from '../../src/core/course';
 import { nextStory, recordStory, shownText, STORIES, storiesFor, storyFor, storyKey, storyOfChapter, storyQuestions, storyRecord, storyWords } from '../../src/core/cerita';
 import { defaultState, migrate } from '../../src/core/state';
 import type { AppState } from '../../src/core/types';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 const id = (s: (typeof STORIES)[number]) => `${s.lang} ${s.id}`;
 

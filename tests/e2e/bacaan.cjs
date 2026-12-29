@@ -27,21 +27,22 @@ function freshState(lang) {
   };
 }
 
-async function seed(page, state) {
+async function seed(page, state, teacher = false) {
   await page.goto(BASE);
   await page.evaluate(
-    (s) =>
+    ([s, on]) =>
       new Promise((resolve, reject) => {
         const req = indexedDB.open('katakata', 1);
         req.onupgradeneeded = () => req.result.createObjectStore('kv');
         req.onsuccess = () => {
           const tx = req.result.transaction('kv', 'readwrite');
           tx.objectStore('kv').put(s, 'state');
+          tx.objectStore('kv').put({ on, translations: false, lajuTimer: false, autoplay: false }, 'teacher');
           tx.oncomplete = () => resolve();
           tx.onerror = () => reject(tx.error);
         };
       }),
-    state,
+    [state, teacher],
   );
   await page.reload();
 }
@@ -130,8 +131,8 @@ const SAY = {
     assert(JSON.stringify((await readState(page)).srs) === before, `(${lang}): the review schedule is unchanged`);
   }
 
-  // every chapter screen has the button, and each passage opens
-  await seed(page, freshState('en'));
+  // every chapter screen has the button, and each passage opens (teacher mode, where the Malay chapters from 19 on show too)
+  await seed(page, freshState('en'), true);
   await page.waitForSelector('.today');
   for (let c = 1; c <= LAST; c++) {
     await page.goto(BASE + '#/sedia/' + c);
@@ -161,7 +162,7 @@ const SAY = {
     await page.locator('.bacaan-text[data-text="1"]').click();
     await page.waitForSelector('.screen.bacaan[data-part="1"]');
   }
-  await seed(page, freshState('en'));
+  await seed(page, freshState('en'), true);
   await page.waitForSelector('.today');
   for (let c = 1; c <= LAST; c++) {
     await page.goto(BASE + `#/bacaan/${c}/2`);

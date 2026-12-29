@@ -4,7 +4,7 @@
  * the best score. The review schedule doesn't change.
  */
 import type { ShownLine } from '../core/bacaan';
-import { nextStory, recordStory, shownText, STORIES, storiesFor, storyFor, storyQuestions, storyRecord, storyWords, type Story } from '../core/cerita';
+import { nextStory, recordStory, shownText, storiesFor, storyFor, storyQuestions, storyRecord, storyWords, type Story } from '../core/cerita';
 import { content, gloss } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
@@ -219,4 +219,4 @@ function part(emoji: string, lines: ShownLine[]): HTMLElement {
 }
 
 /** Is there a story for this course? The Home tile shows only then. */
-export const hasStories = (): boolean => STORIES.some((s) => s.lang === course);
+export const hasStories = (): boolean => storiesFor().length > 0;
