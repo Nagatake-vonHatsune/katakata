@@ -114,6 +114,7 @@ export interface DuniaPack {
 /**
  * A chapter's ⚡ stage (content/ms/stretch/xNN.json). Its cards are the chapter's extension rows («ChN (extension)»);
  * they are never added to the chapter pack, so chapter progress, stamps, Sedia Kelas and the learning path do not change.
+ * Another course's stage (content/<lang>/stretch/xNN.json) is read into the same shape by packs.ts.
  */
 export interface StretchPack {
   schema: string;

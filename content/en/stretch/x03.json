@@ -1,0 +1,641 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "stretch",
+  "id": "x03",
+  "chapter": 3,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Numbers and money",
+    "ja": "数とお金",
+    "ms": "Nombor dan wang"
+  },
+  "cards": [
+    {
+      "id": "en-x03-001",
+      "text": "cashier",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who takes your money in a shop.",
+        "ja": "レジ係",
+        "ms": "juruwang"
+      }
+    },
+    {
+      "id": "en-x03-002",
+      "text": "credit card",
+      "pos": "noun",
+      "meaning": {
+        "en": "You pay with it now, and the bank asks you for the money later.",
+        "ja": "クレジットカード",
+        "ms": "kad kredit"
+      },
+      "near": [
+        "en-x03-003",
+        "en-c03-044"
+      ]
+    },
+    {
+      "id": "en-x03-003",
+      "text": "debit card",
+      "pos": "noun",
+      "meaning": {
+        "en": "You pay with it, and the money leaves your bank at once.",
+        "ja": "デビットカード",
+        "ms": "kad debit"
+      },
+      "near": [
+        "en-x03-002",
+        "en-c03-044"
+      ]
+    },
+    {
+      "id": "en-x03-004",
+      "text": "cash machine",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine that gives you money from your bank: an ATM.",
+        "ja": "ATM・現金自動預払機",
+        "ms": "mesin ATM"
+      }
+    },
+    {
+      "id": "en-x03-005",
+      "text": "purse",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small bag for money.",
+        "ja": "（小さな）財布・小銭入れ",
+        "ms": "dompet (wanita)"
+      }
+    },
+    {
+      "id": "en-x03-006",
+      "text": "price tag",
+      "pos": "noun",
+      "meaning": {
+        "en": "The small paper on a thing that shows how much it is.",
+        "ja": "値札",
+        "ms": "tanda harga"
+      }
+    },
+    {
+      "id": "en-x03-007",
+      "text": "service charge",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money added to a restaurant bill, often ten per cent.",
+        "ja": "サービス料",
+        "ms": "caj perkhidmatan"
+      }
+    },
+    {
+      "id": "en-x03-008",
+      "text": "tip",
+      "pos": "noun",
+      "meaning": {
+        "en": "A little extra money for good service.",
+        "ja": "チップ",
+        "ms": "tip, duit saguhati"
+      },
+      "note": {
+        "en": "People do not usually leave a tip in Malaysia.",
+        "ja": "マレーシアでは普通チップを渡しません。",
+        "ms": "Di Malaysia, orang biasanya tidak memberi tip."
+      }
+    },
+    {
+      "id": "en-x03-009",
+      "text": "exact change",
+      "pos": "noun",
+      "meaning": {
+        "en": "The right money, so nobody has to give any back.",
+        "ja": "ちょうどの金額・お釣りのいらない額",
+        "ms": "wang yang cukup-cukup"
+      },
+      "near": [
+        "en-x03-010",
+        "en-c03-045"
+      ]
+    },
+    {
+      "id": "en-x03-010",
+      "text": "small change",
+      "pos": "noun",
+      "meaning": {
+        "en": "A few coins and small notes.",
+        "ja": "小銭",
+        "ms": "duit kecil"
+      },
+      "near": [
+        "en-x03-009",
+        "en-c03-045"
+      ]
+    },
+    {
+      "id": "en-x03-011",
+      "text": "pocket money",
+      "pos": "noun",
+      "meaning": {
+        "en": "A little money that parents give a child every week.",
+        "ja": "お小遣い",
+        "ms": "duit poket, wang saku"
+      }
+    },
+    {
+      "id": "en-x03-012",
+      "text": "free of charge",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You do not have to pay for it.",
+        "ja": "無料で",
+        "ms": "percuma"
+      }
+    },
+    {
+      "id": "en-x03-013",
+      "text": "altogether",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With everything added: the total.",
+        "ja": "全部で・合計で",
+        "ms": "semuanya, jumlahnya"
+      }
+    },
+    {
+      "id": "en-x03-014",
+      "text": "plus",
+      "pos": "preposition",
+      "meaning": {
+        "en": "+",
+        "ja": "足す・プラス",
+        "ms": "tambah"
+      }
+    },
+    {
+      "id": "en-x03-015",
+      "text": "minus",
+      "pos": "preposition",
+      "meaning": {
+        "en": "−",
+        "ja": "引く・マイナス",
+        "ms": "tolak"
+      }
+    },
+    {
+      "id": "en-x03-016",
+      "text": "digit",
+      "pos": "noun",
+      "meaning": {
+        "en": "One of the numbers 0 to 9.",
+        "ja": "（数字の）桁",
+        "ms": "digit"
+      }
+    },
+    {
+      "id": "en-x03-017",
+      "text": "extension number",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short phone number inside one company.",
+        "ja": "内線番号",
+        "ms": "nombor sambungan"
+      }
+    },
+    {
+      "id": "en-x03-018",
+      "text": "postcode",
+      "pos": "noun",
+      "meaning": {
+        "en": "The numbers in an address for your area.",
+        "ja": "郵便番号",
+        "ms": "poskod"
+      }
+    },
+    {
+      "id": "en-x03-019",
+      "text": "odd number",
+      "pos": "noun",
+      "meaning": {
+        "en": "1, 3, 5, 7 or 9.",
+        "ja": "奇数",
+        "ms": "nombor ganjil"
+      }
+    },
+    {
+      "id": "en-x03-020",
+      "text": "even number",
+      "pos": "noun",
+      "meaning": {
+        "en": "2, 4, 6, 8 or 10.",
+        "ja": "偶数",
+        "ms": "nombor genap"
+      }
+    },
+    {
+      "id": "en-x03-021",
+      "text": "overpriced",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Too expensive for what it is.",
+        "ja": "高すぎる・割高な",
+        "ms": "terlalu mahal (tidak berbaloi)"
+      },
+      "near": [
+        "en-c03-040"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-x03-f01",
+      "pattern": "Can I pay by ___?",
+      "decoys": [
+        "for"
+      ],
+      "sentences": [
+        {
+          "text": "Can I pay by credit card, please?",
+          "meaning": {
+            "en": "You have no cash. You want to use your bank's card and pay later.",
+            "ja": "クレジットカードで払えますか。",
+            "ms": "Boleh saya bayar dengan kad kredit?"
+          }
+        },
+        {
+          "text": "Can I pay by debit card and have a receipt?",
+          "meaning": {
+            "en": "The money leaves your bank now. You want a paper too.",
+            "ja": "デビットカードで払って、レシートをもらえますか。",
+            "ms": "Boleh saya bayar dengan kad debit dan dapatkan resit?"
+          }
+        },
+        {
+          "text": "Excuse me, can I pay the cashier by cash?",
+          "meaning": {
+            "en": "You only have notes and coins. You ask a person in the shop.",
+            "ja": "すみません、レジで現金で払えますか。",
+            "ms": "Maaf, boleh saya bayar tunai kepada juruwang?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x03-f02",
+      "pattern": "It's ___ altogether.",
+      "decoys": [
+        "are"
+      ],
+      "sentences": [
+        {
+          "text": "That's forty-five ringgit altogether, please.",
+          "meaning": {
+            "en": "You tell the customer the total.",
+            "ja": "全部で45リンギットです。",
+            "ms": "Semuanya empat puluh lima ringgit."
+          }
+        },
+        {
+          "text": "The food is ninety ringgit, plus a ten per cent service charge.",
+          "meaning": {
+            "en": "The restaurant adds RM9.",
+            "ja": "食事代は90リンギットに、10パーセントのサービス料が付きます。",
+            "ms": "Makanannya sembilan puluh ringgit, tambah caj perkhidmatan sepuluh peratus."
+          }
+        },
+        {
+          "text": "It's twelve ringgit, and the coffee is free of charge.",
+          "meaning": {
+            "en": "You pay for the food only.",
+            "ja": "12リンギットで、コーヒーは無料です。",
+            "ms": "Harganya dua belas ringgit, dan kopi itu percuma."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x03-f03",
+      "pattern": "What's your ___ number?",
+      "decoys": [
+        "you"
+      ],
+      "sentences": [
+        {
+          "text": "What's your extension number, please?",
+          "meaning": {
+            "en": "You want to call a colleague inside the company.",
+            "ja": "内線番号は何番ですか。",
+            "ms": "Apakah nombor sambungan anda?"
+          }
+        },
+        {
+          "text": "Is your postcode five zero four eight zero?",
+          "meaning": {
+            "en": "You check the numbers in her address.",
+            "ja": "郵便番号は50480ですか。",
+            "ms": "Adakah poskod anda lima kosong empat lapan kosong?"
+          }
+        },
+        {
+          "text": "Sorry, is your new phone number eleven digits?",
+          "meaning": {
+            "en": "The number looks very long.",
+            "ja": "すみません、新しい電話番号は11桁ですか。",
+            "ms": "Maaf, nombor telefon baharu anda sebelas digit?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x03-f04",
+      "pattern": "___ plus / minus ___ is ___.",
+      "decoys": [
+        "are"
+      ],
+      "sentences": [
+        {
+          "text": "Seven plus eight is fifteen. That's an odd number.",
+          "meaning": {
+            "en": "7 + 8 = 15",
+            "ja": "7足す8は15。奇数です。",
+            "ms": "Tujuh tambah lapan sama dengan lima belas. Itu nombor ganjil."
+          }
+        },
+        {
+          "text": "Twenty minus six is fourteen. That's an even number.",
+          "meaning": {
+            "en": "20 − 6 = 14",
+            "ja": "20引く6は14。偶数です。",
+            "ms": "Dua puluh tolak enam sama dengan empat belas. Itu nombor genap."
+          }
+        },
+        {
+          "text": "One hundred minus thirty is seventy. That's your change.",
+          "meaning": {
+            "en": "You pay RM100 for a RM30 bag.",
+            "ja": "100引く30は70。それがお釣りです。",
+            "ms": "Seratus tolak tiga puluh sama dengan tujuh puluh. Itu baki anda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x03-f05",
+      "pattern": "Do you have ___?",
+      "decoys": [
+        "are"
+      ],
+      "sentences": [
+        {
+          "text": "Do you have small change for a two ringgit ticket?",
+          "meaning": {
+            "en": "You only have a RM50 note.",
+            "ja": "2リンギットの切符用の小銭はありますか。",
+            "ms": "Anda ada duit kecil untuk tiket dua ringgit?"
+          }
+        },
+        {
+          "text": "Do you have a cash machine near here?",
+          "meaning": {
+            "en": "You need money from your bank.",
+            "ja": "この近くにATMはありますか。",
+            "ms": "Ada mesin ATM dekat sini?"
+          }
+        },
+        {
+          "text": "Do you have the exact change, please?",
+          "meaning": {
+            "en": "It is RM7.30. You want RM7.30.",
+            "ja": "ちょうどの金額はお持ちですか。",
+            "ms": "Ada wang yang cukup-cukup?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x03-f06",
+      "pattern": "That's ___. It's only ___.",
+      "decoys": [
+        "am"
+      ],
+      "sentences": [
+        {
+          "text": "That bag is overpriced. It's only thirty ringgit in PJ.",
+          "meaning": {
+            "en": "The same bag is cheap in another town.",
+            "ja": "あのかばんは割高です。PJならたった30リンギットです。",
+            "ms": "Beg itu terlalu mahal. Di PJ harganya tiga puluh ringgit sahaja."
+          }
+        },
+        {
+          "text": "Is that the price tag? Two hundred ringgit? It's overpriced!",
+          "meaning": {
+            "en": "You look at the small paper on a pen.",
+            "ja": "それが値札ですか。200リンギット？高すぎます！",
+            "ms": "Itukah tanda harganya? Dua ratus ringgit? Terlalu mahal!"
+          }
+        },
+        {
+          "text": "My son is only eight. That's too much pocket money!",
+          "meaning": {
+            "en": "His grandmother gives him RM100.",
+            "ja": "息子はまだ8歳です。お小遣いとしては多すぎます！",
+            "ms": "Anak saya baru lapan tahun. Duit poket itu terlalu banyak!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Only cash today",
+      "ja": "今日は現金のみ",
+      "ms": "Tunai sahaja hari ini"
+    },
+    "lines": [
+      {
+        "id": "en-x03-s01",
+        "speaker": "Cashier",
+        "text": "Hello. That's sixty-two ringgit altogether, please.",
+        "meaning": {
+          "ja": "こんにちは。全部で62リンギットです。",
+          "ms": "Helo. Semuanya enam puluh dua ringgit."
+        }
+      },
+      {
+        "id": "en-x03-s02",
+        "speaker": "Emi",
+        "text": "Can I pay by credit card?",
+        "meaning": {
+          "ja": "クレジットカードで払えますか。",
+          "ms": "Boleh saya bayar dengan kad kredit?"
+        },
+        "wrong": [
+          {
+            "text": "Can I have a credit card?",
+            "why": {
+              "en": "That asks the cashier to give her a card.",
+              "ja": "それではカードを「ください」という意味になります。",
+              "ms": "Itu bermaksud dia minta sekeping kad kredit."
+            }
+          },
+          {
+            "text": "Can I pay for credit card?",
+            "why": {
+              "en": "You pay by card. You pay for the bag.",
+              "ja": "支払い方法は by、買う物は for です。",
+              "ms": "Bayar “by card”, tetapi “for the bag”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x03-s03",
+        "speaker": "Cashier",
+        "text": "I'm sorry. Today you can only pay by cash.",
+        "meaning": {
+          "ja": "申し訳ありません。本日は現金のみです。",
+          "ms": "Maaf. Hari ini boleh bayar tunai sahaja."
+        }
+      },
+      {
+        "id": "en-x03-s04",
+        "speaker": "Emi",
+        "text": "Oh no! I have only fifty ringgit in my purse.",
+        "meaning": {
+          "ja": "困った！財布に50リンギットしかありません。",
+          "ms": "Alamak! Dalam dompet saya ada lima puluh ringgit sahaja."
+        },
+        "wrong": [
+          {
+            "text": "Oh, good! I have only fifty ringgit in my purse.",
+            "why": {
+              "en": "Fifty is not enough for sixty-two, so it is not good.",
+              "ja": "62リンギットに50では足りないので、good は合いません。",
+              "ms": "Lima puluh tidak cukup untuk enam puluh dua, jadi bukan “good”."
+            }
+          },
+          {
+            "text": "Oh no! I'm only fifty ringgit in my purse.",
+            "why": {
+              "en": "Say “I have” for the things you own.",
+              "ja": "持っている物には I have を使います。",
+              "ms": "Gunakan “I have” untuk barang yang anda ada."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x03-s05",
+        "speaker": "Cashier",
+        "text": "That's OK. We have a cash machine here.",
+        "meaning": {
+          "ja": "大丈夫です。ここにATMがあります。",
+          "ms": "Tidak apa. Ada mesin ATM di sini."
+        }
+      },
+      {
+        "id": "en-x03-s06",
+        "speaker": "Emi",
+        "text": "Thank you! Now I have one hundred ringgit. Here you are.",
+        "meaning": {
+          "ja": "ありがとうございます！100リンギットあります。はい、どうぞ。",
+          "ms": "Terima kasih! Sekarang saya ada seratus ringgit. Nah."
+        }
+      },
+      {
+        "id": "en-x03-s07",
+        "speaker": "Cashier",
+        "text": "Do you have two ringgit? I don't have small change.",
+        "meaning": {
+          "ja": "2リンギットはありますか。小銭がないんです。",
+          "ms": "Ada dua ringgit? Saya tidak ada duit kecil."
+        }
+      },
+      {
+        "id": "en-x03-s08",
+        "speaker": "Emi",
+        "text": "Yes, I do. Here you are.",
+        "meaning": {
+          "ja": "はい、あります。どうぞ。",
+          "ms": "Ya, ada. Nah."
+        },
+        "wrong": [
+          {
+            "text": "Yes, I am. Here you are.",
+            "why": {
+              "en": "The question is “Do you have …?”, so answer “I do”.",
+              "ja": "Do you have …? には I do で答えます。",
+              "ms": "Soalannya “Do you have …?”, jadi jawab “I do”."
+            }
+          },
+          {
+            "text": "No, I don't. Here you are.",
+            "why": {
+              "en": "She gives him the money, so she does have it.",
+              "ja": "お金を渡しているので No は合いません。",
+              "ms": "Dia memberi wang itu, jadi dia memang ada."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x03-s09",
+        "speaker": "Cashier",
+        "text": "Thank you. Your change is forty ringgit.",
+        "meaning": {
+          "ja": "ありがとうございます。お釣りは40リンギットです。",
+          "ms": "Terima kasih. Bakinya empat puluh ringgit."
+        }
+      },
+      {
+        "id": "en-x03-s10",
+        "speaker": "Emi",
+        "text": "And is this bag free of charge?",
+        "meaning": {
+          "ja": "この袋は無料ですか。",
+          "ms": "Beg ini percuma?"
+        },
+        "wrong": [
+          {
+            "text": "And is this bag a service charge?",
+            "why": {
+              "en": "A service charge is money on a restaurant bill.",
+              "ja": "service charge はレストランのサービス料のことです。",
+              "ms": "“Service charge” ialah caj pada bil restoran."
+            }
+          },
+          {
+            "text": "And how old is this bag?",
+            "why": {
+              "en": "She wants to know the price, not the age.",
+              "ja": "知りたいのは値段です。何年前の物かではありません。",
+              "ms": "Dia mahu tahu harga, bukan umur beg itu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x03-s11",
+        "speaker": "Cashier",
+        "text": "Yes, it is. Have a good day!",
+        "meaning": {
+          "ja": "はい、無料です。よい一日を！",
+          "ms": "Ya, percuma. Semoga hari anda baik!"
+        }
+      },
+      {
+        "id": "en-x03-s12",
+        "speaker": "Emi",
+        "text": "Thank you. And this is for you, a small tip!",
+        "meaning": {
+          "ja": "ありがとう。これは少しですがチップです！",
+          "ms": "Terima kasih. Ini untuk anda, tip sedikit!"
+        }
+      }
+    ]
+  }
+}

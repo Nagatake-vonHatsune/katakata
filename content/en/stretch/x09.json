@@ -1,0 +1,672 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "stretch",
+  "id": "x09",
+  "chapter": 9,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Yesterday and tomorrow",
+    "ja": "昨日と明日",
+    "ms": "Semalam dan esok"
+  },
+  "cards": [
+    {
+      "id": "en-x09-001",
+      "text": "the day before yesterday",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Two days ago.",
+        "ja": "おととい",
+        "ms": "kelmarin dulu, dua hari lepas"
+      },
+      "near": [
+        "en-x09-003",
+        "en-c09-003"
+      ]
+    },
+    {
+      "id": "en-x09-002",
+      "text": "the day after tomorrow",
+      "pos": "phrase",
+      "meaning": {
+        "en": "In two days.",
+        "ja": "あさって",
+        "ms": "lusa"
+      }
+    },
+    {
+      "id": "en-x09-003",
+      "text": "the other day",
+      "pos": "phrase",
+      "meaning": {
+        "en": "A few days ago.",
+        "ja": "この間・先日",
+        "ms": "beberapa hari lepas"
+      },
+      "near": [
+        "en-c09-003",
+        "en-x09-001"
+      ]
+    },
+    {
+      "id": "en-x09-004",
+      "text": "sightseeing",
+      "pos": "noun",
+      "meaning": {
+        "en": "Visiting the famous places of a city: go sightseeing.",
+        "ja": "観光",
+        "ms": "bersiar-siar melihat tempat menarik"
+      }
+    },
+    {
+      "id": "en-x09-005",
+      "text": "day trip",
+      "pos": "noun",
+      "meaning": {
+        "en": "A trip where you go and come back on the same day.",
+        "ja": "日帰り旅行",
+        "ms": "lawatan sehari"
+      },
+      "near": [
+        "en-x09-006",
+        "en-c09-020"
+      ]
+    },
+    {
+      "id": "en-x09-006",
+      "text": "road trip",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long trip by car.",
+        "ja": "車での長旅・ドライブ旅行",
+        "ms": "perjalanan jauh dengan kereta"
+      },
+      "near": [
+        "en-x09-005",
+        "en-c09-020"
+      ]
+    },
+    {
+      "id": "en-x09-007",
+      "text": "theme park",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big park with fast rides and games.",
+        "ja": "テーマパーク",
+        "ms": "taman tema"
+      }
+    },
+    {
+      "id": "en-x09-008",
+      "text": "zoo",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you can see animals from many countries.",
+        "ja": "動物園",
+        "ms": "zoo"
+      }
+    },
+    {
+      "id": "en-x09-009",
+      "text": "aquarium",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you can see fish and other sea animals.",
+        "ja": "水族館",
+        "ms": "akuarium"
+      }
+    },
+    {
+      "id": "en-x09-010",
+      "text": "campsite",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you can put your tent.",
+        "ja": "キャンプ場",
+        "ms": "tapak perkhemahan"
+      }
+    },
+    {
+      "id": "en-x09-011",
+      "text": "tent",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small house of cloth. You sleep in it outside.",
+        "ja": "テント",
+        "ms": "khemah"
+      }
+    },
+    {
+      "id": "en-x09-012",
+      "text": "resort",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big hotel by the sea or in the mountains, for holidays.",
+        "ja": "リゾート（ホテル）",
+        "ms": "pusat peranginan, resort"
+      },
+      "near": [
+        "en-c06-038"
+      ]
+    },
+    {
+      "id": "en-x09-013",
+      "text": "seafood",
+      "pos": "noun",
+      "meaning": {
+        "en": "Fish, prawns and other food from the sea.",
+        "ja": "海鮮・シーフード",
+        "ms": "makanan laut"
+      },
+      "near": [
+        "en-c05-004"
+      ]
+    },
+    {
+      "id": "en-x09-014",
+      "text": "snorkelling",
+      "pos": "noun",
+      "meaning": {
+        "en": "Swimming with a mask and looking at the fish.",
+        "ja": "シュノーケリング",
+        "ms": "snorkeling"
+      }
+    },
+    {
+      "id": "en-x09-015",
+      "text": "sunburn",
+      "pos": "noun",
+      "meaning": {
+        "en": "Red skin after too much sun.",
+        "ja": "（ひりひりする）日焼け",
+        "ms": "selaran matahari"
+      }
+    },
+    {
+      "id": "en-x09-016",
+      "text": "sunscreen",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put it on your skin before you go out in the sun.",
+        "ja": "日焼け止め",
+        "ms": "losyen pelindung matahari"
+      }
+    },
+    {
+      "id": "en-x09-017",
+      "text": "postcard",
+      "pos": "noun",
+      "meaning": {
+        "en": "A card with a photo. You send it from a trip.",
+        "ja": "絵はがき",
+        "ms": "poskad"
+      }
+    },
+    {
+      "id": "en-x09-018",
+      "text": "selfie",
+      "pos": "noun",
+      "meaning": {
+        "en": "A photo that you take of yourself.",
+        "ja": "自撮り写真",
+        "ms": "swafoto, selfie"
+      }
+    },
+    {
+      "id": "en-x09-019",
+      "text": "unforgettable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "So good or so strange that you always remember it.",
+        "ja": "忘れられない",
+        "ms": "tidak dapat dilupakan"
+      }
+    },
+    {
+      "id": "en-x09-020",
+      "text": "tiring",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It makes you tired.",
+        "ja": "疲れる・骨の折れる",
+        "ms": "memenatkan"
+      },
+      "note": {
+        "en": "The trip is tiring. I am tired.",
+        "ja": "旅行は tiring、疲れた自分は tired です。",
+        "ms": "Perjalanan itu “tiring”. Saya “tired”."
+      }
+    },
+    {
+      "id": "en-x09-021",
+      "text": "awful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very bad.",
+        "ja": "ひどい・最悪の",
+        "ms": "teruk"
+      }
+    },
+    {
+      "id": "en-x09-022",
+      "text": "can't wait",
+      "pos": "expression",
+      "meaning": {
+        "en": "You are very happy about something that will come soon.",
+        "ja": "待ちきれない・すごく楽しみ",
+        "ms": "tidak sabar"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-x09-f01",
+      "pattern": "We ___ed ___ last ___.",
+      "decoys": [
+        "go"
+      ],
+      "sentences": [
+        {
+          "text": "We went snorkelling near the island last month.",
+          "meaning": {
+            "en": "You were in the sea and saw many fish.",
+            "ja": "先月、島の近くでシュノーケリングをしました。",
+            "ms": "Bulan lepas kami pergi snorkeling dekat pulau itu."
+          }
+        },
+        {
+          "text": "They went on a road trip to Penang last week.",
+          "meaning": {
+            "en": "Your friends were in their car for five hours.",
+            "ja": "彼らは先週、ペナンまで車で旅行しました。",
+            "ms": "Minggu lepas mereka memandu jauh ke Pulau Pinang."
+          }
+        },
+        {
+          "text": "I went sightseeing in Kyoto the other day.",
+          "meaning": {
+            "en": "A few days ago you visited old places in Japan.",
+            "ja": "この間、京都を観光しました。",
+            "ms": "Beberapa hari lepas saya bersiar-siar di Kyoto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x09-f02",
+      "pattern": "Did you ___?",
+      "decoys": [
+        "went"
+      ],
+      "sentences": [
+        {
+          "text": "Did you go to the aquarium the day before yesterday?",
+          "meaning": {
+            "en": "Two days ago you saw your friend near the fish place.",
+            "ja": "おととい水族館へ行きましたか。",
+            "ms": "Awak pergi ke akuarium dua hari lepas?"
+          }
+        },
+        {
+          "text": "Did you send your mother a postcard from Japan?",
+          "meaning": {
+            "en": "You ask about a card with a photo.",
+            "ja": "日本からお母さんに絵はがきを送りましたか。",
+            "ms": "Awak hantar poskad kepada ibu awak dari Jepun?"
+          }
+        },
+        {
+          "text": "Did you eat a lot of seafood on your holiday?",
+          "meaning": {
+            "en": "Your friend stayed near the sea.",
+            "ja": "休暇中、海鮮をたくさん食べましたか。",
+            "ms": "Banyakkah makanan laut yang awak makan semasa bercuti?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x09-f03",
+      "pattern": "We're going to ___.",
+      "decoys": [
+        "will"
+      ],
+      "sentences": [
+        {
+          "text": "We're going to visit a theme park the day after tomorrow.",
+          "meaning": {
+            "en": "Your children are very happy. It is in two days.",
+            "ja": "あさって、テーマパークへ行く予定です。",
+            "ms": "Lusa kami akan melawat taman tema."
+          }
+        },
+        {
+          "text": "We're going to sleep in a tent at the campsite.",
+          "meaning": {
+            "en": "No hotel this time. You have a plan for tonight.",
+            "ja": "キャンプ場でテントに泊まる予定です。",
+            "ms": "Kami akan tidur dalam khemah di tapak perkhemahan."
+          }
+        },
+        {
+          "text": "We're going to stay at a resort near the beach.",
+          "meaning": {
+            "en": "A big hotel by the sea is your plan for next year.",
+            "ja": "海辺のリゾートに泊まる予定です。",
+            "ms": "Kami akan menginap di pusat peranginan dekat pantai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x09-f04",
+      "pattern": "It was ___, but ___.",
+      "decoys": [
+        "is"
+      ],
+      "sentences": [
+        {
+          "text": "It was a tiring day trip, but the food was great.",
+          "meaning": {
+            "en": "You left at five in the morning and came home at midnight.",
+            "ja": "日帰り旅行は疲れましたが、食べ物は最高でした。",
+            "ms": "Lawatan sehari itu memenatkan, tetapi makanannya hebat."
+          }
+        },
+        {
+          "text": "The weather was awful, but we had fun together.",
+          "meaning": {
+            "en": "Rain, rain, rain! But you were with good friends.",
+            "ja": "天気は最悪でしたが、みんなで楽しみました。",
+            "ms": "Cuacanya teruk, tetapi kami seronok bersama-sama."
+          }
+        },
+        {
+          "text": "The hotel was old, but our trip was unforgettable.",
+          "meaning": {
+            "en": "The room was not nice, but you will always remember those days.",
+            "ja": "ホテルは古かったですが、忘れられない旅になりました。",
+            "ms": "Hotel itu lama, tetapi percutian kami tidak dapat dilupakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x09-f05",
+      "pattern": "___, so ___.",
+      "decoys": [
+        "because"
+      ],
+      "sentences": [
+        {
+          "text": "I forgot my sunscreen, so I got a bad sunburn.",
+          "meaning": {
+            "en": "You were on the beach for four hours. Now you are red.",
+            "ja": "日焼け止めを忘れたので、ひどい日焼けをしました。",
+            "ms": "Saya terlupa losyen pelindung matahari, jadi kulit saya terbakar."
+          }
+        },
+        {
+          "text": "We didn't have a tent, so we stayed in the car.",
+          "meaning": {
+            "en": "You arrived at the campsite and looked in your bags.",
+            "ja": "テントがなかったので、車に泊まりました。",
+            "ms": "Kami tidak ada khemah, jadi kami tidur di dalam kereta."
+          }
+        },
+        {
+          "text": "It was sunny on the island, so we took a lot of selfies.",
+          "meaning": {
+            "en": "Good weather, a beautiful beach, and your phone.",
+            "ja": "島は晴れていたので、自撮りをたくさんしました。",
+            "ms": "Cuaca cerah di pulau itu, jadi kami ambil banyak swafoto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x09-f06",
+      "pattern": "I can't wait ___.",
+      "decoys": [
+        "am"
+      ],
+      "sentences": [
+        {
+          "text": "I'll send you a postcard. I can't wait to go!",
+          "meaning": {
+            "en": "Your trip starts tomorrow, and you are very happy.",
+            "ja": "絵はがきを送るね。出発が待ちきれない！",
+            "ms": "Saya akan hantar poskad kepada awak. Tak sabar hendak pergi!"
+          }
+        },
+        {
+          "text": "We'll go to the zoo tomorrow. The children can't wait!",
+          "meaning": {
+            "en": "You have a plan, and your two sons are very happy.",
+            "ja": "明日は動物園へ行きます。子供たちは待ちきれない様子です！",
+            "ms": "Esok kami akan ke zoo. Budak-budak sudah tidak sabar!"
+          }
+        },
+        {
+          "text": "I can't wait for the weekend. We'll go snorkelling!",
+          "meaning": {
+            "en": "It is Thursday. On Saturday you will see the fish.",
+            "ja": "週末が待ちきれない。シュノーケリングに行くんだ！",
+            "ms": "Tak sabar menunggu hujung minggu. Kami akan pergi snorkeling!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "How was the island?",
+      "ja": "島はどうだった？",
+      "ms": "Macam mana pulau itu?"
+    },
+    "lines": [
+      {
+        "id": "en-x09-s01",
+        "speaker": "Aini",
+        "text": "Hi, Kenji! How was your trip to the island?",
+        "meaning": {
+          "ja": "こんにちは、ケンジ！島への旅行はどうだった？",
+          "ms": "Hai, Kenji! Macam mana percutian awak ke pulau?"
+        }
+      },
+      {
+        "id": "en-x09-s02",
+        "speaker": "Kenji",
+        "text": "Unforgettable! We went snorkelling every day.",
+        "meaning": {
+          "ja": "忘れられないよ！毎日シュノーケリングをしたんだ。",
+          "ms": "Tidak dapat dilupakan! Kami pergi snorkeling setiap hari."
+        },
+        "wrong": [
+          {
+            "text": "Unforgettable! We go snorkelling every day.",
+            "why": {
+              "en": "The trip is finished, so “went”.",
+              "ja": "旅行は終わったので went です。",
+              "ms": "Percutian sudah tamat, jadi “went”."
+            }
+          },
+          {
+            "text": "Awful! We went snorkelling every day.",
+            "why": {
+              "en": "Awful is very bad. He was happy every day.",
+              "ja": "awful は「最悪」です。彼は楽しんでいました。",
+              "ms": "“Awful” bermaksud teruk. Dia pula seronok."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x09-s03",
+        "speaker": "Aini",
+        "text": "Nice! Did you see many fish?",
+        "meaning": {
+          "ja": "いいね！魚はたくさん見た？",
+          "ms": "Bestnya! Banyak ikan yang awak nampak?"
+        }
+      },
+      {
+        "id": "en-x09-s04",
+        "speaker": "Kenji",
+        "text": "Yes, we did. A thousand, maybe!",
+        "meaning": {
+          "ja": "見たよ。千匹くらいかな！",
+          "ms": "Ya, banyak. Mungkin seribu ekor!"
+        },
+        "wrong": [
+          {
+            "text": "Yes, we were. A thousand, maybe!",
+            "why": {
+              "en": "“Did you …?” needs “we did”.",
+              "ja": "Did you …? には we did で答えます。",
+              "ms": "“Did you …?” dijawab dengan “we did”."
+            }
+          },
+          {
+            "text": "No, we didn't. A thousand, maybe!",
+            "why": {
+              "en": "A thousand is a lot, so “yes”.",
+              "ja": "千匹も見たので Yes です。",
+              "ms": "Seribu itu banyak, jadi “yes”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x09-s05",
+        "speaker": "Aini",
+        "text": "But why are you so red?",
+        "meaning": {
+          "ja": "でも、どうしてそんなに赤いの？",
+          "ms": "Tapi kenapa merah sangat?"
+        }
+      },
+      {
+        "id": "en-x09-s06",
+        "speaker": "Kenji",
+        "text": "It's sunburn! I forgot my sunscreen on the first day.",
+        "meaning": {
+          "ja": "日焼けだよ！初日に日焼け止めを忘れたんだ。",
+          "ms": "Terbakar matahari! Saya terlupa losyen pada hari pertama."
+        },
+        "wrong": [
+          {
+            "text": "It's seafood! I forgot my sunscreen on the first day.",
+            "why": {
+              "en": "Seafood is something to eat. The sun made him red.",
+              "ja": "seafood は食べ物です。赤いのは太陽のせいです。",
+              "ms": "“Seafood” ialah makanan. Dia merah kerana matahari."
+            }
+          },
+          {
+            "text": "It's sunburn! I'll forget my sunscreen on the first day.",
+            "why": {
+              "en": "The first day is over, so “forgot”.",
+              "ja": "初日はもう終わったので forgot です。",
+              "ms": "Hari pertama sudah lepas, jadi “forgot”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x09-s07",
+        "speaker": "Aini",
+        "text": "Oh no! And where did you stay?",
+        "meaning": {
+          "ja": "あらら！どこに泊まったの？",
+          "ms": "Alamak! Awak menginap di mana?"
+        }
+      },
+      {
+        "id": "en-x09-s08",
+        "speaker": "Kenji",
+        "text": "In a tent at a campsite. The resort was full.",
+        "meaning": {
+          "ja": "キャンプ場のテント。リゾートは満室だったんだ。",
+          "ms": "Dalam khemah di tapak perkhemahan. Resort sudah penuh."
+        },
+        "wrong": [
+          {
+            "text": "For a week at a campsite. The resort was full.",
+            "why": {
+              "en": "She asks where, not how long.",
+              "ja": "「どこに」と聞かれています。期間ではありません。",
+              "ms": "Dia bertanya “di mana”, bukan “berapa lama”."
+            }
+          },
+          {
+            "text": "In a tent at a campsite. The resort was hungry.",
+            "why": {
+              "en": "A hotel is full. People are hungry.",
+              "ja": "hotel は full、人が hungry です。",
+              "ms": "Hotel “full”. Orang pula “hungry”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x09-s09",
+        "speaker": "Aini",
+        "text": "I'm going to visit the island too, the day after tomorrow!",
+        "meaning": {
+          "ja": "私もあさって、その島へ行くの！",
+          "ms": "Lusa saya pun akan ke pulau itu!"
+        }
+      },
+      {
+        "id": "en-x09-s10",
+        "speaker": "Kenji",
+        "text": "Great! Don't forget your sunscreen.",
+        "meaning": {
+          "ja": "いいね！日焼け止めを忘れないで。",
+          "ms": "Hebat! Jangan lupa losyen pelindung matahari."
+        },
+        "wrong": [
+          {
+            "text": "Great! Didn't forget your sunscreen.",
+            "why": {
+              "en": "To tell someone what to do: “Don't forget”.",
+              "ja": "「〜しないで」は Don't forget です。",
+              "ms": "Untuk menasihati: “Don't forget”."
+            }
+          },
+          {
+            "text": "Great! How was your trip?",
+            "why": {
+              "en": "Her trip starts in two days.",
+              "ja": "彼女の旅行はあさってからです。",
+              "ms": "Percutiannya bermula lusa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x09-s11",
+        "speaker": "Aini",
+        "text": "OK, I'll remember! I'll send you a postcard.",
+        "meaning": {
+          "ja": "わかった、覚えておくね！絵はがきを送るね。",
+          "ms": "OK, saya akan ingat! Saya akan hantar poskad."
+        }
+      },
+      {
+        "id": "en-x09-s12",
+        "speaker": "Kenji",
+        "text": "And a selfie on the beach, please. Have fun!",
+        "meaning": {
+          "ja": "ビーチの自撮りもよろしく。楽しんでね！",
+          "ms": "Dan swafoto di pantai juga. Selamat berseronok!"
+        }
+      }
+    ]
+  }
+}

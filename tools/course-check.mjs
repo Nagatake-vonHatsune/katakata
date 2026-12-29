@@ -8,6 +8,8 @@
 //   - every reply step has two wrong replies with reasons; a meaning in the language being learnt never gives the sentence away;
 //   - every sentence of a teacher page passes it too (content/<lang>/guru, course-guru.schema.json);
 //   - every drill sentence passes the same gate, its wrong answers are explained and never right (content/<lang>/latihan);
+//   - a chapter's ⚡ stage (content/<lang>/stretch, course-stretch.schema.json) uses the words of its chapter, the ones before it and its
+//     own, teaches no word another card teaches, and gives every pattern a decoy that is a tile of none of its sentences;
 //   - every card stands on a row of the shared word sheet's tab for the language (tools/ledger/multilingual.mjs checks the meanings).
 // `node tools/course-check.mjs [--words]` runs it alone; --words lists the words each chapter adds.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -30,7 +32,7 @@ export function loadCourse(lang, root = ROOT) {
     const d = join(root, 'content', lang, dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((f) => ({ ...json(join(d, f)), _file: `content/${lang}/${dir}/${f}` })) : [];
   };
-  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), readings: read('bacaan'), drills: read('latihan'), pages: read('guru') };
+  return { lang, rules: json(join(root, 'content', 'rules', `${lang}.json`)), packs: read('kelas'), stretch: read('stretch'), readings: read('bacaan'), drills: read('latihan'), pages: read('guru') };
 }
 
 /** The word forms a learner may meet in a chapter. */
@@ -238,7 +240,60 @@ export function pageProblems(lang, pages, packs, drills, check, root) {
   return out;
 }
 
-export function courseProblems({ lang, rules, packs, readings, drills = [], pages = [] }, root = ROOT) {
+/** The problems of a course's ⚡ stages (content/<lang>/stretch). `packs` are the chapters; `homes` says which card teaches a word. */
+export function stretchProblems(lang, rules, stages, packs, homes, checker, root) {
+  const out = [];
+  const ok = new Ajv({ allErrors: true }).compile(json(join(root, 'content', 'schema', 'course-stretch.schema.json')));
+  const coreCards = new Map(packs.flatMap((p) => p.cards.map((c) => [c.id, p.chapter])));
+  for (const { _file: f, ...x } of stages) {
+    if (!ok(x)) {
+      out.push(...ok.errors.map((e) => `${f}: schema ${e.instancePath || '/'} ${e.message}`));
+      continue;
+    }
+    const id = `${lang}-x${pad(x.chapter)}`;
+    const chapter = packs.find((p) => p.chapter === x.chapter);
+    if (!chapter || x.lang !== lang || x.id !== `x${pad(x.chapter)}` || !f.endsWith(`/${x.id}.json`)) out.push(`${f}: no chapter ${x.chapter} pack, or its lang, id or file name does not agree`);
+    else if (JSON.stringify(x.title) !== JSON.stringify(chapter.title)) out.push(`${f}: its title is not the chapter's`);
+    x.cards.forEach((c, i) => c.id !== `${id}-${String(i + 1).padStart(3, '0')}` && out.push(`${f}: card ${i + 1} is ${c.id}`));
+    x.patterns.forEach((p, i) => p.id !== `${id}-f${pad(i + 1)}` && out.push(`${f}: pattern ${i + 1} is ${p.id}`));
+    x.dialogue.lines.forEach((l, i) => l.id !== `${id}-s${pad(i + 1)}` && out.push(`${f}: line ${i + 1} is ${l.id}`));
+    // Its own words and those of the chapters up to it; never another ⚡ stage's, which the learner may not have opened.
+    const gate = gateFor(rules, [...packs.filter((p) => p.chapter <= x.chapter), x]);
+    const check = checker(gate, out);
+    const own = new Set(x.cards.map((c) => c.id));
+    for (const c of x.cards) {
+      const k = `${gate.key(c.text)}|${c.pos}`;
+      if (homes.has(k)) out.push(`${f}: ${c.id} «${c.text}» is already ${homes.get(k)}`);
+      homes.set(k, c.id);
+      for (const n of c.near ?? []) if (!own.has(n) && !(coreCards.get(n) <= x.chapter)) out.push(`${f}: ${c.id} is near «${n}», which is no card of this stage or of a chapter up to it`);
+    }
+    for (const t of packTexts(x)) check(f, x.chapter, t.at, t.text);
+    const sentences = new Set();
+    for (const p of x.patterns)
+      for (const s of p.sentences) {
+        if (sentences.has(flat(s.text))) out.push(`${f}: «${s.text}» is there twice`);
+        sentences.add(flat(s.text));
+        if (flat(s.meaning[lang] ?? '') === flat(s.text)) out.push(`${f}: ${p.id} «${s.text}»: its ${lang} meaning is the sentence itself; give the situation`);
+        const tiles = s.text.split(/\s+/).map(flat);
+        for (const d of p.decoys) {
+          if (tiles.includes(flat(d))) out.push(`${f}: ${p.id} decoy «${d}» is a tile of «${s.text}»`);
+          const miss = gate.unknown(d, x.chapter);
+          if (miss.length) out.push(`${f}: ${p.id} decoy «${d}» is not taught by chapter ${x.chapter}`);
+        }
+      }
+    const replies = x.dialogue.lines.filter((l) => l.wrong);
+    if (replies.length < 3 || replies.length > 5) out.push(`${f}: ${replies.length} reply steps, 3 to 5 wanted`);
+    if (x.dialogue.lines[0].wrong) out.push(`${f}: ${x.dialogue.lines[0].id} opens the dialogue, so it cannot be a reply`);
+    for (const l of replies) {
+      const all = [l.text, ...l.wrong.map((w) => w.text)].map(flat);
+      if (new Set(all).size !== all.length) out.push(`${f}: ${l.id} has the same reply twice`);
+    }
+    for (const { path, m } of meanings(x)) if (!JA.test(m.ja)) out.push(`${f}: ${path}.ja «${m.ja}» is not Japanese`);
+  }
+  return out;
+}
+
+export function courseProblems({ lang, rules, packs, stretch = [], readings, drills = [], pages = [] }, root = ROOT) {
   const out = [];
   const ajv = new Ajv({ allErrors: true });
   const okPack = ajv.compile(json(join(root, 'content', 'schema', 'course-pack.schema.json')));
@@ -255,7 +310,7 @@ export function courseProblems({ lang, rules, packs, readings, drills = [], page
   });
   const gate = gateFor(rules, good);
   const homes = new Map(); // word → the card that teaches it
-  const check = (file, chapter, at, text, words = true) => {
+  const checker = (gate, out) => (file, chapter, at, text, words = true) => {
     // Japanese: every kanji has its reading, and the tile cuts are where the reader puts them (`node tools/ja-cuts.mjs` writes them).
     if (rules.reader === 'ja') {
       const bare = bareKanji(text);
@@ -267,6 +322,7 @@ export function courseProblems({ lang, rules, packs, readings, drills = [], page
     const miss = [...new Set(gate.unknown(text, chapter))];
     if (miss.length) out.push(`${file}: ${at} «${text}» uses ${miss.map((w) => `«${w}»`).join(', ')}, not taught by chapter ${chapter}`);
   };
+  const check = checker(gate, out);
   for (const p of good) {
     const f = p._file;
     const id = `${lang}-c${pad(p.chapter)}`;
@@ -311,17 +367,18 @@ export function courseProblems({ lang, rules, packs, readings, drills = [], page
   }
   out.push(...drillProblems(lang, drills, gate, check, root));
   out.push(...pageProblems(lang, pages, good, drills, check, root));
+  out.push(...stretchProblems(lang, rules, stretch, good, homes, checker, root));
   for (const p of good) if (!readings.some((r) => r.chapter === p.chapter && r.part !== 2)) out.push(`${p._file}: chapter ${p.chapter} has no reading`);
   return out;
 }
 
 /** Every card on a row of the language's own tab, with the word the row has; every row's card exists. */
-export function courseRowProblems({ lang, packs }, rows, form) {
+export function courseRowProblems({ lang, packs, stretch = [] }, rows, form) {
   const out = [];
-  const cards = new Map(packs.flatMap((p) => p.cards.map((c) => [c.id, c])));
+  const cards = new Map([...packs, ...stretch].flatMap((p) => p.cards.map((c) => [c.id, c])));
   const on = new Map();
   for (const r of rows)
-    for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter((x) => x.startsWith(`${lang}-c`))) {
+    for (const id of r['Kata-Kata (card IDs)'].split(/[,;\s]+/).filter((x) => new RegExp(`^${lang}-[cx]`).test(x))) {
       const c = cards.get(id);
       if (!c) out.push(`${r.ID} «${r[form]}» names ${id}, which is no card`);
       else if (lang === 'ja') {
@@ -344,7 +401,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const c = loadCourse(lang);
     const problems = courseProblems(c);
     bad += problems.length;
-    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.drills.reduce((n, d) => n + d.steps.reduce((m, x) => m + x.items.length, 0), 0)} drill sentences, ${c.pages.length} teacher page(s), ${problems.length} problem(s)`);
+    console.log(`${lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.drills.reduce((n, d) => n + d.steps.reduce((m, x) => m + x.items.length, 0), 0)} drill sentences, ${c.pages.length} teacher page(s), ${c.stretch.length} ⚡ stage(s) with ${c.stretch.reduce((n, x) => n + x.cards.length, 0)} cards, ${problems.length} problem(s)`);
     for (const p of problems) console.log(`  ✗ ${p}`);
     if (process.argv.includes('--words')) for (const p of c.packs) console.log(`  ${p.chapter}: ${p.cards.map((x) => x.text).join(' · ')}`);
   }

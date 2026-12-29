@@ -164,7 +164,7 @@ const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
 console.log(`Malay course format: ${msCourse.drills.length} drill pack(s), ${msCourse.pages.length} teacher page(s), ${msCourse.segments} Malay segments checked`);
-for (const c of others) console.log(`course ${c.lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.readings.length} reading(s)`);
+for (const c of others) console.log(`course ${c.lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.readings.length} reading(s), ${c.stretch.length} ⚡ stage(s)`);
 console.log(`stories: ${Object.entries(stories.counts).map(([l, n]) => `${l} ${n}`).join(', ')}`);
 console.log(`games: ${Object.entries(games.counts).map(([k, n]) => `${k} ${n}`).join(', ')}`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';

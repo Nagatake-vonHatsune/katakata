@@ -1,0 +1,686 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "stretch",
+  "id": "x18",
+  "chapter": 18,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Tell me your story",
+    "ja": "あなたの話を聞かせて",
+    "ms": "Ceritakan kisah anda"
+  },
+  "cards": [
+    {
+      "id": "en-x18-001",
+      "text": "small talk",
+      "pos": "noun",
+      "meaning": {
+        "en": "Friendly talk about easy things, like the weather.",
+        "ja": "雑談・世間話",
+        "ms": "bual kosong"
+      }
+    },
+    {
+      "id": "en-x18-002",
+      "text": "joke",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short, funny story.",
+        "ja": "冗談・ジョーク",
+        "ms": "jenaka, lawak"
+      },
+      "near": [
+        "en-c18-043",
+        "en-x18-007",
+        "en-x18-003"
+      ]
+    },
+    {
+      "id": "en-x18-003",
+      "text": "punchline",
+      "pos": "noun",
+      "meaning": {
+        "en": "The last line of a joke. It makes people laugh.",
+        "ja": "（笑い話の）落ち",
+        "ms": "penghujung jenaka"
+      },
+      "near": [
+        "en-c18-043",
+        "en-x18-007",
+        "en-x18-002"
+      ]
+    },
+    {
+      "id": "en-x18-004",
+      "text": "gossip",
+      "pos": "noun",
+      "meaning": {
+        "en": "Talk about other people's private lives.",
+        "ja": "うわさ話・ゴシップ",
+        "ms": "gosip, umpatan"
+      },
+      "note": {
+        "en": "No “a”, no -s: “some gossip”.",
+        "ja": "数えられません：some gossip",
+        "ms": "Tidak boleh dikira: “some gossip”."
+      }
+    },
+    {
+      "id": "en-x18-005",
+      "text": "accent",
+      "pos": "noun",
+      "meaning": {
+        "en": "How a person from one place says words.",
+        "ja": "なまり・アクセント",
+        "ms": "loghat, pelat"
+      }
+    },
+    {
+      "id": "en-x18-006",
+      "text": "slang",
+      "pos": "noun",
+      "meaning": {
+        "en": "Very casual words that friends or young people use.",
+        "ja": "俗語・スラング",
+        "ms": "bahasa slanga"
+      }
+    },
+    {
+      "id": "en-x18-007",
+      "text": "hilarious",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very funny.",
+        "ja": "とても面白い・爆笑ものの",
+        "ms": "sangat kelakar"
+      },
+      "near": [
+        "en-c18-043",
+        "en-x18-002",
+        "en-x18-003"
+      ]
+    },
+    {
+      "id": "en-x18-008",
+      "text": "memorable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "So good or special that you remember it.",
+        "ja": "記憶に残る・思い出深い",
+        "ms": "sukar dilupakan"
+      }
+    },
+    {
+      "id": "en-x18-009",
+      "text": "misunderstand",
+      "pos": "verb",
+      "meaning": {
+        "en": "To understand something in the wrong way.",
+        "ja": "誤解する",
+        "ms": "salah faham"
+      },
+      "forms": [
+        "misunderstood"
+      ]
+    },
+    {
+      "id": "en-x18-010",
+      "text": "rephrase",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say the same thing in other words.",
+        "ja": "言い換える",
+        "ms": "menyatakan dengan cara lain"
+      }
+    },
+    {
+      "id": "en-x18-011",
+      "text": "guess what",
+      "pos": "expression",
+      "meaning": {
+        "en": "“I have news for you!”",
+        "ja": "ねえ、聞いて",
+        "ms": "cuba teka"
+      }
+    },
+    {
+      "id": "en-x18-012",
+      "text": "no way",
+      "pos": "expression",
+      "meaning": {
+        "en": "“I can't believe it!” Or a very strong “no”.",
+        "ja": "まさか・絶対だめ",
+        "ms": "biar betul; tak mungkin"
+      },
+      "near": [
+        "en-x18-013",
+        "en-x18-014"
+      ]
+    },
+    {
+      "id": "en-x18-013",
+      "text": "you're kidding",
+      "pos": "expression",
+      "meaning": {
+        "en": "“Is that true? I'm so surprised!”",
+        "ja": "冗談でしょう・うそでしょう",
+        "ms": "awak bergurau"
+      },
+      "near": [
+        "en-x18-012",
+        "en-x18-014"
+      ]
+    },
+    {
+      "id": "en-x18-014",
+      "text": "believe it or not",
+      "pos": "expression",
+      "meaning": {
+        "en": "“It's strange, but it's true.”",
+        "ja": "信じられないかもしれないけど",
+        "ms": "percaya atau tidak"
+      },
+      "near": [
+        "en-x18-012",
+        "en-x18-013"
+      ]
+    },
+    {
+      "id": "en-x18-015",
+      "text": "to cut a long story short",
+      "pos": "expression",
+      "meaning": {
+        "en": "You say it before you jump to the end of a story.",
+        "ja": "早い話が・かいつまんで言うと",
+        "ms": "pendek cerita"
+      },
+      "near": [
+        "en-x18-018"
+      ]
+    },
+    {
+      "id": "en-x18-016",
+      "text": "that reminds me",
+      "pos": "expression",
+      "meaning": {
+        "en": "Said when something makes you remember another thing.",
+        "ja": "「それで思い出した」「そういえば」。",
+        "ms": "itu mengingatkan saya"
+      },
+      "near": [
+        "en-x18-017",
+        "en-c18-024"
+      ]
+    },
+    {
+      "id": "en-x18-017",
+      "text": "speaking of",
+      "pos": "expression",
+      "meaning": {
+        "en": "A bridge phrase that links to a related topic.",
+        "ja": "〜と言えば（話題をつなぐ表現）。",
+        "ms": "bercakap tentang"
+      },
+      "near": [
+        "en-x18-016",
+        "en-c18-024"
+      ]
+    },
+    {
+      "id": "en-x18-018",
+      "text": "in a nutshell",
+      "pos": "idiom",
+      "meaning": {
+        "en": "In a few words; briefly.",
+        "ja": "ひと言で言うと、要するに。",
+        "ms": "secara ringkasnya"
+      },
+      "near": [
+        "en-x18-015"
+      ]
+    },
+    {
+      "id": "en-x18-019",
+      "text": "fair enough",
+      "pos": "expression",
+      "meaning": {
+        "en": "\"That's reasonable\" (agreeing).",
+        "ja": "「もっともだね」「それならいいよ」。",
+        "ms": "betul juga, patutlah"
+      },
+      "near": [
+        "en-x18-020",
+        "en-x18-021",
+        "en-c17-026"
+      ]
+    },
+    {
+      "id": "en-x18-020",
+      "text": "good point",
+      "pos": "expression",
+      "meaning": {
+        "en": "“That is a clever thing to say.”",
+        "ja": "確かに・いい指摘ですね",
+        "ms": "betul juga kata awak"
+      },
+      "near": [
+        "en-x18-019",
+        "en-x18-021",
+        "en-c17-026"
+      ]
+    },
+    {
+      "id": "en-x18-021",
+      "text": "I couldn't agree more",
+      "pos": "expression",
+      "meaning": {
+        "en": "“I agree with you 100 per cent.”",
+        "ja": "まったく同感です",
+        "ms": "saya setuju sepenuhnya"
+      },
+      "note": {
+        "en": "It sounds negative, but it is a very strong yes.",
+        "ja": "否定に見えますが、強い賛成です。",
+        "ms": "Bunyinya seperti tidak setuju, tetapi maksudnya sangat setuju."
+      },
+      "near": [
+        "en-x18-020",
+        "en-x18-019",
+        "en-c17-026"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-x18-f01",
+      "pattern": "___, ___. (opening a story)",
+      "decoys": [
+        "use"
+      ],
+      "sentences": [
+        {
+          "text": "Believe it or not, I used to be a very shy child.",
+          "meaning": {
+            "en": "You talk a lot now, so people are surprised.",
+            "ja": "信じられないかもしれませんが、昔はとても内気な子供でした。",
+            "ms": "Percaya atau tidak, dulu saya budak yang sangat pemalu."
+          }
+        },
+        {
+          "text": "Guess what? Our teacher told a hilarious joke today.",
+          "meaning": {
+            "en": "You come home from class, and you are still laughing.",
+            "ja": "ねえ、聞いて。今日、先生が爆笑ものの冗談を言ったんだ。",
+            "ms": "Cuba teka? Hari ini guru kami buat lawak yang sangat kelakar."
+          }
+        },
+        {
+          "text": "To cut a long story short, we missed the last bus.",
+          "meaning": {
+            "en": "A lot happened that night. You only tell the end.",
+            "ja": "早い話が、最終バスに乗り遅れたんです。",
+            "ms": "Pendek cerita, kami terlepas bas terakhir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x18-f02",
+      "pattern": "Could you ___, please?",
+      "decoys": [
+        "can"
+      ],
+      "sentences": [
+        {
+          "text": "Could you rephrase that, please? I'm a bit confused.",
+          "meaning": {
+            "en": "You understand the words, but not the idea.",
+            "ja": "別の言い方をしていただけますか。少しわからなくなりました。",
+            "ms": "Boleh sebut dengan cara lain? Saya keliru sedikit."
+          }
+        },
+        {
+          "text": "Could you repeat that, please? I don't know this accent.",
+          "meaning": {
+            "en": "She is from a village far away. Her words sound different.",
+            "ja": "もう一度言っていただけますか。このなまりは聞き慣れなくて。",
+            "ms": "Boleh ulang sekali lagi? Saya tidak biasa dengan loghat ini."
+          }
+        },
+        {
+          "text": "Could you explain the punchline, please? I didn't laugh.",
+          "meaning": {
+            "en": "Everyone thinks the end is funny, but not you.",
+            "ja": "落ちを説明していただけますか。笑えなかったんです。",
+            "ms": "Boleh terangkan penghujung jenaka itu? Saya tidak ketawa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x18-f03",
+      "pattern": "Do you know / Can you tell me ___?",
+      "decoys": [
+        "does"
+      ],
+      "sentences": [
+        {
+          "text": "Do you know what this slang word means?",
+          "meaning": {
+            "en": "You read a very casual message from a teenager.",
+            "ja": "この俗語がどういう意味か知っていますか。",
+            "ms": "Awak tahu apa maksud perkataan slanga ini?"
+          }
+        },
+        {
+          "text": "Can you tell me where you heard this gossip?",
+          "meaning": {
+            "en": "People are talking about your boss. You want to know more.",
+            "ja": "このうわさ話をどこで聞いたか教えてもらえますか。",
+            "ms": "Boleh beritahu saya di mana awak dengar gosip ini?"
+          }
+        },
+        {
+          "text": "Do you know why everyone is laughing at his joke?",
+          "meaning": {
+            "en": "You came late. All the people in the room are happy.",
+            "ja": "みんながどうして彼の冗談に笑っているか知っていますか。",
+            "ms": "Awak tahu kenapa semua orang ketawakan lawaknya?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x18-f04",
+      "pattern": "Speaking of / That reminds me, ___.",
+      "decoys": [
+        "for"
+      ],
+      "sentences": [
+        {
+          "text": "Speaking of food, have you tried the new restaurant?",
+          "meaning": {
+            "en": "Your friend talks about lunch. You have an idea.",
+            "ja": "食べ物と言えば、新しいレストランにはもう行きましたか。",
+            "ms": "Bercakap tentang makanan, sudah cuba restoran baharu itu?"
+          }
+        },
+        {
+          "text": "That reminds me, I have to call my mother tonight.",
+          "meaning": {
+            "en": "Your friend talks about her family. Oh! You forgot something.",
+            "ja": "それで思い出しました。今夜、母に電話しなければ。",
+            "ms": "Itu mengingatkan saya, saya perlu telefon ibu malam ini."
+          }
+        },
+        {
+          "text": "Speaking of trips, what was your most memorable one?",
+          "meaning": {
+            "en": "You talk about Japan. You want to hear a good story.",
+            "ja": "旅行と言えば、いちばん思い出深い旅は何でしたか。",
+            "ms": "Bercakap tentang percutian, yang mana paling sukar dilupakan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x18-f05",
+      "pattern": "___. I ___. (an opinion)",
+      "decoys": [
+        "am"
+      ],
+      "sentences": [
+        {
+          "text": "Good point. I couldn't agree more with your opinion.",
+          "meaning": {
+            "en": "Your colleague says something clever. You think the same.",
+            "ja": "確かに。ご意見にまったく同感です。",
+            "ms": "Betul kata awak. Saya setuju sepenuhnya dengan pendapat awak."
+          }
+        },
+        {
+          "text": "I think small talk is more difficult than a meeting.",
+          "meaning": {
+            "en": "The weather, the weekend ... You never know what to say.",
+            "ja": "正式な会議より雑談のほうがずっと難しいと思います。",
+            "ms": "Bagi saya, bual kosong jauh lebih susah daripada mesyuarat rasmi."
+          }
+        },
+        {
+          "text": "Fair enough. I misunderstood you because of the noise.",
+          "meaning": {
+            "en": "It was loud. You thought she said “fifty”. She said “fifteen”.",
+            "ja": "なるほど。騒がしくて誤解していました。",
+            "ms": "Patutlah. Saya salah faham kerana bising."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x18-f06",
+      "pattern": "In a nutshell, ___.",
+      "decoys": [
+        "were"
+      ],
+      "sentences": [
+        {
+          "text": "In a nutshell, it's a story about two old friends.",
+          "meaning": {
+            "en": "Your friend asks about a long film. You use one sentence.",
+            "ja": "ひと言で言うと、昔からの友だち二人の話です。",
+            "ms": "Secara ringkasnya, ini cerita tentang dua orang kawan lama."
+          }
+        },
+        {
+          "text": "In a nutshell, she said that she wanted another job.",
+          "meaning": {
+            "en": "You talked with your colleague for two hours.",
+            "ja": "要するに、彼女は別の仕事がしたいと言っていました。",
+            "ms": "Secara ringkasnya, dia kata dia mahu kerja lain."
+          }
+        },
+        {
+          "text": "In a nutshell, I used to live alone, but now I'm married.",
+          "meaning": {
+            "en": "An old friend asks what happened in the last ten years.",
+            "ja": "要するに、昔は一人暮らしでしたが、今は結婚しています。",
+            "ms": "Secara ringkasnya, dulu saya tinggal seorang, tetapi kini saya sudah berkahwin."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Because of a cup of coffee",
+      "ja": "一杯のコーヒーのおかげで",
+      "ms": "Kerana secawan kopi"
+    },
+    "lines": [
+      {
+        "id": "en-x18-s01",
+        "speaker": "Kumar",
+        "text": "Guess what? I met my wife because of my bad accent.",
+        "meaning": {
+          "ja": "ねえ、聞いて。僕が妻に出会ったのは、発音が悪かったおかげなんだ。",
+          "ms": "Cuba teka? Saya berjumpa isteri saya kerana sebutan saya yang teruk."
+        }
+      },
+      {
+        "id": "en-x18-s02",
+        "speaker": "Yuki",
+        "text": "No way! What happened?",
+        "meaning": {
+          "ja": "まさか！何があったの？",
+          "ms": "Biar betul! Apa yang berlaku?"
+        },
+        "wrong": [
+          {
+            "text": "Fair enough! What happened?",
+            "why": {
+              "en": "“Fair enough” means “OK, I accept that”. She is surprised.",
+              "ja": "Fair enough は「なるほど、いいよ」です。ここは驚きです。",
+              "ms": "“Fair enough” bermaksud “OK, betul juga”. Dia sebenarnya terkejut."
+            }
+          },
+          {
+            "text": "No way! What did happen?",
+            "why": {
+              "en": "“What” is the subject here: What happened?",
+              "ja": "What が主語なので did は要りません。",
+              "ms": "“What” ialah subjek: What happened?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x18-s03",
+        "speaker": "Kumar",
+        "text": "I asked her for a coffee, but she thought I said “copy”.",
+        "meaning": {
+          "ja": "コーヒーを頼んだら、「コピー」だと思われて。",
+          "ms": "Saya minta kopi, tetapi dia sangka saya kata “copy”."
+        }
+      },
+      {
+        "id": "en-x18-s04",
+        "speaker": "Yuki",
+        "text": "You're kidding! So what did she do?",
+        "meaning": {
+          "ja": "うそでしょう！それで彼女はどうしたの？",
+          "ms": "Awak bergurau! Jadi, apa dia buat?"
+        },
+        "wrong": [
+          {
+            "text": "You're kidding! So what she did?",
+            "why": {
+              "en": "The question needs “did she do”.",
+              "ja": "疑問文は what did she do です。",
+              "ms": "Soalan: what did she do."
+            }
+          },
+          {
+            "text": "You're welcome! So what did she do?",
+            "why": {
+              "en": "Nobody said “thank you”.",
+              "ja": "お礼は言われていません。",
+              "ms": "Tiada sesiapa berkata “thank you”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x18-s05",
+        "speaker": "Kumar",
+        "text": "She took my report and made fifty copies!",
+        "meaning": {
+          "ja": "僕の報告書を持って行って、50部もコピーしたんだ！",
+          "ms": "Dia ambil laporan saya dan buat lima puluh salinan!"
+        }
+      },
+      {
+        "id": "en-x18-s06",
+        "speaker": "Yuki",
+        "text": "That's hilarious! And then you talked?",
+        "meaning": {
+          "ja": "おかしい！それで話すようになったの？",
+          "ms": "Kelakarnya! Lepas itu awak berdua berbual?"
+        }
+      },
+      {
+        "id": "en-x18-s07",
+        "speaker": "Kumar",
+        "text": "For hours. To cut a long story short, we got married.",
+        "meaning": {
+          "ja": "何時間もね。早い話が、結婚したんだ。",
+          "ms": "Berjam-jam. Pendek cerita, kami berkahwin."
+        }
+      },
+      {
+        "id": "en-x18-s08",
+        "speaker": "Yuki",
+        "text": "What a memorable way to meet! That reminds me, isn't it her birthday today?",
+        "meaning": {
+          "ja": "すてきな出会い！そういえば、今日は奥さんの誕生日じゃない？",
+          "ms": "Sukar dilupakan! Itu mengingatkan saya, bukankah hari ini hari jadinya?"
+        }
+      },
+      {
+        "id": "en-x18-s09",
+        "speaker": "Kumar",
+        "text": "Oh no! You're right!",
+        "meaning": {
+          "ja": "しまった！そうだった！",
+          "ms": "Alamak! Betul!"
+        }
+      },
+      {
+        "id": "en-x18-s10",
+        "speaker": "Yuki",
+        "text": "Then go and buy some flowers. Now!",
+        "meaning": {
+          "ja": "じゃあ花を買いに行って。今すぐ！",
+          "ms": "Kalau begitu, pergi beli bunga. Sekarang!"
+        },
+        "wrong": [
+          {
+            "text": "Then why you don't buy some flowers? Now!",
+            "why": {
+              "en": "In a question, “don't” comes before “you”.",
+              "ja": "疑問文では don't が you の前に来ます。",
+              "ms": "Dalam soalan, “don't” sebelum “you”."
+            }
+          },
+          {
+            "text": "In a nutshell, happy birthday to you! Now!",
+            "why": {
+              "en": "It is his wife's birthday, not his.",
+              "ja": "誕生日なのは奥さんです。",
+              "ms": "Hari jadi isterinya, bukan dia."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x18-s11",
+        "speaker": "Kumar",
+        "text": "Good point. But could you finish this report for me?",
+        "meaning": {
+          "ja": "確かに。でもこの報告書、代わりに仕上げてくれる？",
+          "ms": "Betul juga. Tapi boleh awak siapkan laporan ini?"
+        }
+      },
+      {
+        "id": "en-x18-s12",
+        "speaker": "Yuki",
+        "text": "Fair enough. But don't ask me for fifty copies!",
+        "meaning": {
+          "ja": "いいよ。でも50部コピーは頼まないでね！",
+          "ms": "Bolehlah. Tapi jangan minta lima puluh salinan!"
+        },
+        "wrong": [
+          {
+            "text": "I couldn't agree more. You should finish it yourself.",
+            "why": {
+              "en": "He should go home to his wife. That is not agreeing!",
+              "ja": "それでは賛成ではなく断りになります。",
+              "ms": "Itu bukan bersetuju, tetapi menolak."
+            }
+          },
+          {
+            "text": "Fair enough. But I finished it tomorrow.",
+            "why": {
+              "en": "“Tomorrow” needs “I'll finish”.",
+              "ja": "tomorrow なので I'll finish です。",
+              "ms": "“Tomorrow” perlukan “I'll finish”."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

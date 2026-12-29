@@ -1,0 +1,653 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "stretch",
+  "id": "x11",
+  "chapter": 11,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Have you finished yet?",
+    "ja": "もう終わりましたか",
+    "ms": "Sudah siapkah?"
+  },
+  "cards": [
+    {
+      "id": "en-x11-001",
+      "text": "to-do list",
+      "pos": "noun",
+      "meaning": {
+        "en": "A list of the things you have to do.",
+        "ja": "やることリスト",
+        "ms": "senarai tugas"
+      }
+    },
+    {
+      "id": "en-x11-002",
+      "text": "reminder",
+      "pos": "noun",
+      "meaning": {
+        "en": "A message that helps you to remember something.",
+        "ja": "リマインダー・確認の知らせ",
+        "ms": "peringatan"
+      }
+    },
+    {
+      "id": "en-x11-003",
+      "text": "spreadsheet",
+      "pos": "noun",
+      "meaning": {
+        "en": "A computer file with numbers in rows, like Excel.",
+        "ja": "表計算ファイル・スプレッドシート",
+        "ms": "hamparan elektronik"
+      }
+    },
+    {
+      "id": "en-x11-004",
+      "text": "paperwork",
+      "pos": "noun",
+      "meaning": {
+        "en": "Office work with forms and documents.",
+        "ja": "書類仕事・事務処理",
+        "ms": "kerja kertas"
+      },
+      "note": {
+        "en": "No -s, and no “a”: “a lot of paperwork”.",
+        "ja": "数えられません：a lot of paperwork",
+        "ms": "Tidak boleh dikira: “a lot of paperwork”."
+      }
+    },
+    {
+      "id": "en-x11-005",
+      "text": "drawer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A box in a desk. You pull it out to open it.",
+        "ja": "引き出し",
+        "ms": "laci"
+      }
+    },
+    {
+      "id": "en-x11-006",
+      "text": "stapler",
+      "pos": "noun",
+      "meaning": {
+        "en": "You use it to keep papers together with a small piece of metal.",
+        "ja": "ホッチキス",
+        "ms": "stapler, pengokot"
+      },
+      "note": {
+        "en": "“Hotchkiss” is not English. Say “stapler”.",
+        "ja": "「ホッチキス」は通じません。stapler と言いましょう。",
+        "ms": "Orang Jepun menyebutnya “hotchkiss”."
+      }
+    },
+    {
+      "id": "en-x11-007",
+      "text": "projector",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine that shows a computer screen on the wall.",
+        "ja": "プロジェクター",
+        "ms": "projektor"
+      }
+    },
+    {
+      "id": "en-x11-008",
+      "text": "whiteboard",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big white board that you write on in a meeting.",
+        "ja": "ホワイトボード",
+        "ms": "papan putih"
+      }
+    },
+    {
+      "id": "en-x11-009",
+      "text": "photocopy",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a copy of a paper on a machine.",
+        "ja": "コピーを取る・複写する",
+        "ms": "membuat salinan, memfotokopi"
+      },
+      "near": [
+        "en-c11-024"
+      ]
+    },
+    {
+      "id": "en-x11-010",
+      "text": "inbox",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where new emails arrive.",
+        "ja": "受信箱",
+        "ms": "peti masuk"
+      }
+    },
+    {
+      "id": "en-x11-011",
+      "text": "typo",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small mistake when you type.",
+        "ja": "誤字・入力ミス",
+        "ms": "silap taip"
+      }
+    },
+    {
+      "id": "en-x11-012",
+      "text": "intern",
+      "pos": "noun",
+      "meaning": {
+        "en": "A student who works in a company for a short time to learn.",
+        "ja": "インターン・実習生",
+        "ms": "pelatih (praktikal)"
+      }
+    },
+    {
+      "id": "en-x11-013",
+      "text": "in progress",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Started, but not finished.",
+        "ja": "進行中で",
+        "ms": "sedang berjalan"
+      },
+      "near": [
+        "en-x11-015",
+        "en-x11-014"
+      ]
+    },
+    {
+      "id": "en-x11-014",
+      "text": "pending",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Waiting for a yes or a no from someone.",
+        "ja": "保留中の・未決の",
+        "ms": "menunggu keputusan"
+      },
+      "near": [
+        "en-x11-013",
+        "en-x11-015"
+      ]
+    },
+    {
+      "id": "en-x11-015",
+      "text": "unfinished",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not finished.",
+        "ja": "未完成の・終わっていない",
+        "ms": "belum siap"
+      },
+      "near": [
+        "en-x11-013",
+        "en-x11-014"
+      ]
+    },
+    {
+      "id": "en-x11-016",
+      "text": "double-check",
+      "pos": "verb",
+      "meaning": {
+        "en": "To check again to be sure.",
+        "ja": "再確認する、念のため確認する。",
+        "ms": "menyemak sekali lagi"
+      },
+      "near": [
+        "en-c11-049",
+        "en-x11-017"
+      ]
+    },
+    {
+      "id": "en-x11-017",
+      "text": "proofread",
+      "pos": "verb",
+      "meaning": {
+        "en": "To read a text and look for small mistakes.",
+        "ja": "校正する",
+        "ms": "membaca pruf"
+      },
+      "forms": [
+        "proofread"
+      ],
+      "near": [
+        "en-x11-016",
+        "en-c11-049"
+      ]
+    },
+    {
+      "id": "en-x11-018",
+      "text": "follow up",
+      "pos": "phrasal verb",
+      "meaning": {
+        "en": "To check on something you started earlier.",
+        "ja": "（さらに）問い合わせる",
+        "ms": "membuat susulan"
+      },
+      "forms": [
+        "followed"
+      ]
+    },
+    {
+      "id": "en-x11-019",
+      "text": "at the latest",
+      "pos": "phrase",
+      "meaning": {
+        "en": "No later than (the time you say).",
+        "ja": "遅くとも。",
+        "ms": "selewat-lewatnya"
+      }
+    },
+    {
+      "id": "en-x11-020",
+      "text": "at the moment",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Now.",
+        "ja": "今は・ただ今",
+        "ms": "sekarang, buat masa ini"
+      },
+      "near": [
+        "en-c01-049"
+      ]
+    },
+    {
+      "id": "en-x11-021",
+      "text": "hold on",
+      "pos": "phrasal verb",
+      "meaning": {
+        "en": "Wait a little: “Hold on, please.”",
+        "ja": "ちょっと待つ・（電話を）切らずに待つ",
+        "ms": "tunggu sekejap"
+      },
+      "near": [
+        "en-c09-031"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-x11-f01",
+      "pattern": "Could you ___, please?",
+      "decoys": [
+        "can"
+      ],
+      "sentences": [
+        {
+          "text": "Could you proofread this email before lunch, please?",
+          "meaning": {
+            "en": "You wrote to a customer in English. A colleague can find your mistakes.",
+            "ja": "昼までにこのメールを校正していただけますか。",
+            "ms": "Boleh baca pruf e-mel ini sebelum makan tengah hari?"
+          }
+        },
+        {
+          "text": "Could you double-check the numbers in this spreadsheet, please?",
+          "meaning": {
+            "en": "You looked one time. Now you want another person to look.",
+            "ja": "このスプレッドシートの数字を再確認していただけますか。",
+            "ms": "Boleh semak sekali lagi nombor dalam hamparan ini?"
+          }
+        },
+        {
+          "text": "Could you photocopy these forms for the intern, please?",
+          "meaning": {
+            "en": "A student is new in the office. He needs papers.",
+            "ja": "インターンのためにこの書式をコピーしていただけますか。",
+            "ms": "Boleh buat salinan borang ini untuk pelatih itu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x11-f02",
+      "pattern": "___ just / already ___.",
+      "decoys": [
+        "yet"
+      ],
+      "sentences": [
+        {
+          "text": "I've already sent a reminder to everyone in the team.",
+          "meaning": {
+            "en": "Nobody will forget the meeting. You wrote this morning.",
+            "ja": "チーム全員にもうリマインダーを送りました。",
+            "ms": "Saya sudah menghantar peringatan kepada semua orang dalam pasukan."
+          }
+        },
+        {
+          "text": "I've just found a typo on the first page.",
+          "meaning": {
+            "en": "One second ago you saw “teh” for “the”.",
+            "ja": "1ページ目に誤字を見つけたところです。",
+            "ms": "Saya baru sahaja jumpa silap taip di muka surat pertama."
+          }
+        },
+        {
+          "text": "We've already followed up with the customer by phone.",
+          "meaning": {
+            "en": "He didn't answer your email, so you called him.",
+            "ja": "お客様にはもう電話で確認の連絡をしました。",
+            "ms": "Kami sudah membuat susulan dengan pelanggan itu melalui telefon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x11-f03",
+      "pattern": "___ yet ___.",
+      "decoys": [
+        "already"
+      ],
+      "sentences": [
+        {
+          "text": "Have you checked your inbox yet this morning?",
+          "meaning": {
+            "en": "You sent your colleague an email at eight o'clock.",
+            "ja": "今朝はもう受信箱を確認しましたか。",
+            "ms": "Sudahkah awak semak peti masuk pagi ini?"
+          }
+        },
+        {
+          "text": "The project is pending. The boss hasn't signed yet.",
+          "meaning": {
+            "en": "You can't start. You need a name on the paper.",
+            "ja": "その企画は保留中です。上司がまだ署名していません。",
+            "ms": "Projek itu masih menunggu. Bos belum tandatangan."
+          }
+        },
+        {
+          "text": "The report is unfinished. I haven't written page two yet.",
+          "meaning": {
+            "en": "You have only one page.",
+            "ja": "報告書は未完成です。2ページ目をまだ書いていません。",
+            "ms": "Laporan itu belum siap. Saya belum tulis muka surat dua."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x11-f04",
+      "pattern": "___ by ___ at the latest.",
+      "decoys": [
+        "until"
+      ],
+      "sentences": [
+        {
+          "text": "I need the paperwork by Friday at the latest.",
+          "meaning": {
+            "en": "Not on Saturday! You say the last day.",
+            "ja": "遅くとも金曜までに書類が必要です。",
+            "ms": "Saya perlukan kerja kertas itu selewat-lewatnya hari Jumaat."
+          }
+        },
+        {
+          "text": "Please answer his email by five o'clock at the latest.",
+          "meaning": {
+            "en": "The customer goes home at half past five.",
+            "ja": "遅くとも5時までに彼のメールに返事をしてください。",
+            "ms": "Sila jawab e-melnya selewat-lewatnya pukul lima."
+          }
+        },
+        {
+          "text": "We have to choose a date by tomorrow at the latest.",
+          "meaning": {
+            "en": "There is no time after that.",
+            "ja": "遅くとも明日までに日にちを決めなければなりません。",
+            "ms": "Kita kena pilih tarikh selewat-lewatnya esok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x11-f05",
+      "pattern": "___ at the moment.",
+      "decoys": [
+        "by"
+      ],
+      "sentences": [
+        {
+          "text": "The new project is still in progress at the moment.",
+          "meaning": {
+            "en": "Your team started in May. It is not finished.",
+            "ja": "新しいプロジェクトは今も進行中です。",
+            "ms": "Projek baharu itu masih berjalan buat masa ini."
+          }
+        },
+        {
+          "text": "The projector isn't working at the moment, so I'll write.",
+          "meaning": {
+            "en": "You can't show your screen on the wall in this meeting.",
+            "ja": "今プロジェクターが動かないので、書いて説明します。",
+            "ms": "Projektor tidak berfungsi sekarang, jadi saya akan tulis."
+          }
+        },
+        {
+          "text": "Hold on, please. She's very busy at the moment.",
+          "meaning": {
+            "en": "A customer calls. He wants to talk to your boss.",
+            "ja": "少々お待ちください。彼女は今とても忙しいんです。",
+            "ms": "Tunggu sekejap. Dia sangat sibuk sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x11-f06",
+      "pattern": "There's ___ in / on ___.",
+      "decoys": [
+        "are"
+      ],
+      "sentences": [
+        {
+          "text": "There's a stapler in the second drawer of my desk.",
+          "meaning": {
+            "en": "A colleague wants to keep ten papers together.",
+            "ja": "私の机の2番目の引き出しにホッチキスがあります。",
+            "ms": "Ada stapler dalam laci kedua meja saya."
+          }
+        },
+        {
+          "text": "There's a long to-do list on the whiteboard this week.",
+          "meaning": {
+            "en": "Everyone in the team can see the work.",
+            "ja": "今週はホワイトボードに長いやることリストがあります。",
+            "ms": "Ada senarai tugas yang panjang di papan putih minggu ini."
+          }
+        },
+        {
+          "text": "There's a lot of paperwork on my desk again.",
+          "meaning": {
+            "en": "So many forms! You can't see your computer.",
+            "ja": "また机の上に書類仕事がたまっています。",
+            "ms": "Ada banyak kerja kertas di atas meja saya lagi."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Before the meeting",
+      "ja": "会議の前に",
+      "ms": "Sebelum mesyuarat"
+    },
+    "lines": [
+      {
+        "id": "en-x11-s01",
+        "speaker": "Ms Lim",
+        "text": "Hafiz, have you finished the spreadsheet yet?",
+        "meaning": {
+          "ja": "ハフィズさん、スプレッドシートはもう終わりましたか。",
+          "ms": "Hafiz, sudah siapkah hamparan itu?"
+        }
+      },
+      {
+        "id": "en-x11-s02",
+        "speaker": "Hafiz",
+        "text": "Not yet. It's still in progress.",
+        "meaning": {
+          "ja": "まだです。作業中です。",
+          "ms": "Belum. Masih dalam proses."
+        },
+        "wrong": [
+          {
+            "text": "Not already. It's still in progress.",
+            "why": {
+              "en": "The short answer is “Not yet”.",
+              "ja": "短い答えは Not yet です。",
+              "ms": "Jawapan ringkasnya “Not yet”."
+            }
+          },
+          {
+            "text": "Yes, I have. It's still in progress.",
+            "why": {
+              "en": "“In progress” means it is not finished.",
+              "ja": "in progress は「まだ途中」です。",
+              "ms": "“In progress” bermaksud belum siap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x11-s03",
+        "speaker": "Ms Lim",
+        "text": "I need it by three o'clock at the latest.",
+        "meaning": {
+          "ja": "遅くとも3時までに必要です。",
+          "ms": "Saya perlukannya selewat-lewatnya pukul tiga."
+        }
+      },
+      {
+        "id": "en-x11-s04",
+        "speaker": "Hafiz",
+        "text": "No problem. I'll double-check the numbers first.",
+        "meaning": {
+          "ja": "大丈夫です。まず数字を再確認します。",
+          "ms": "Tiada masalah. Saya akan semak sekali lagi nombornya dulu."
+        },
+        "wrong": [
+          {
+            "text": "No problem. I'll send it to you at five o'clock.",
+            "why": {
+              "en": "“By three at the latest” means before three.",
+              "ja": "3時までに必要なので5時では遅いです。",
+              "ms": "“By three at the latest” bermaksud sebelum pukul tiga."
+            }
+          },
+          {
+            "text": "No problem. I need it until three o'clock.",
+            "why": {
+              "en": "She needs it, not he. And a deadline takes “by”.",
+              "ja": "必要なのは彼女です。締め切りには by を使います。",
+              "ms": "Dia yang perlukan. Tarikh akhir guna “by”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x11-s05",
+        "speaker": "Ms Lim",
+        "text": "Good. Is the projector ready?",
+        "meaning": {
+          "ja": "けっこうです。プロジェクターは準備できていますか。",
+          "ms": "Bagus. Projektor sudah sedia?"
+        }
+      },
+      {
+        "id": "en-x11-s06",
+        "speaker": "Hafiz",
+        "text": "Hold on, I'll look. No, it isn't working at the moment.",
+        "meaning": {
+          "ja": "少々お待ちください、見てみます。だめです、今動きません。",
+          "ms": "Tunggu sekejap, saya tengok. Tidak, projektor tidak berfungsi sekarang."
+        }
+      },
+      {
+        "id": "en-x11-s07",
+        "speaker": "Ms Lim",
+        "text": "Then we'll use the whiteboard. Four customers are coming.",
+        "meaning": {
+          "ja": "じゃあホワイトボードを使いましょう。お客様が4名いらっしゃいます。",
+          "ms": "Kalau begitu kita guna papan putih. Empat pelanggan akan datang."
+        }
+      },
+      {
+        "id": "en-x11-s08",
+        "speaker": "Hafiz",
+        "text": "Yes, I've already sent them a reminder.",
+        "meaning": {
+          "ja": "はい、もうリマインダーを送りました。",
+          "ms": "Ya, saya sudah hantar peringatan kepada mereka."
+        },
+        "wrong": [
+          {
+            "text": "Yes, I've already sent them a reminder tomorrow.",
+            "why": {
+              "en": "“Already” is for the past, not for tomorrow.",
+              "ja": "already は済んだことに使います。",
+              "ms": "“Already” untuk perkara yang sudah lepas."
+            }
+          },
+          {
+            "text": "Yes, I've just forgotten to send them a reminder.",
+            "why": {
+              "en": "That is bad news, so “yes” does not fit.",
+              "ja": "悪い知らせなので Yes は合いません。",
+              "ms": "Itu berita buruk, jadi “yes” tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x11-s09",
+        "speaker": "Ms Lim",
+        "text": "Great. But there's a typo on the first page of the report.",
+        "meaning": {
+          "ja": "すばらしい。でも報告書の1ページ目に誤字がありますよ。",
+          "ms": "Hebat. Tapi ada silap taip di muka surat pertama laporan."
+        }
+      },
+      {
+        "id": "en-x11-s10",
+        "speaker": "Hafiz",
+        "text": "Oh, sorry! I'll proofread it again now.",
+        "meaning": {
+          "ja": "あっ、すみません！今すぐもう一度校正します。",
+          "ms": "Oh, maaf! Saya baca pruf sekali lagi sekarang."
+        },
+        "wrong": [
+          {
+            "text": "Oh, sorry! I'll photocopy it again now.",
+            "why": {
+              "en": "A copy has the same mistake.",
+              "ja": "コピーしても誤字は直りません。",
+              "ms": "Salinan tetap ada kesilapan yang sama."
+            }
+          },
+          {
+            "text": "Oh, thank you! I'll leave it in the drawer.",
+            "why": {
+              "en": "He has to correct the mistake, not leave it.",
+              "ja": "しまうのではなく、直さなければなりません。",
+              "ms": "Dia patut membetulkannya, bukan menyimpannya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x11-s11",
+        "speaker": "Ms Lim",
+        "text": "Thank you, Hafiz. You've learned a lot here!",
+        "meaning": {
+          "ja": "ありがとう、ハフィズさん。ここでたくさん学びましたね！",
+          "ms": "Terima kasih, Hafiz. Banyak yang awak sudah belajar di sini!"
+        }
+      }
+    ]
+  }
+}
