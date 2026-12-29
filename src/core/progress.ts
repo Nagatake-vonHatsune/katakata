@@ -34,9 +34,17 @@ export function isReady(chapter: number, s: AppState = state): boolean {
   return p.coreKnown === p.coreTotal && framesOk;
 }
 
+/** The chapter a learner starts at in the course on screen (Sam, 29 Dec 2026: students «at different levels»): 0 for a beginner. The chapters
+ *  before it stay open; new words and the next class begin here. */
+export function startChapter(s: AppState = state): number {
+  const n = s.profile.start?.[course];
+  return n && content.chapters.some((c) => c.chapter === n) ? n : 0;
+}
+
 /** The first chapter not yet ready (what "next class" means for a self-paced learner). */
 export function nextChapter(s: AppState = state): number {
-  const ch = content.chapters.find((c) => !isReady(c.chapter, s));
+  const from = startChapter(s);
+  const ch = content.chapters.find((c) => c.chapter >= from && !isReady(c.chapter, s)) ?? content.chapters.find((c) => !isReady(c.chapter, s));
   return (ch ?? content.chapters[content.chapters.length - 1])?.chapter ?? 1;
 }
 
@@ -48,6 +56,8 @@ export function nextChapter(s: AppState = state): number {
 export function currentChapter(s: AppState = state): number {
   let cur = 0;
   for (const ch of content.chapters) if (ch.cards.some((c) => !content.sceneHome.has(c.id) && s.srs[srsKey(c.id)])) cur = ch.chapter;
+  const from = startChapter(s);
+  if (cur < from) return from;
   if (!cur) return content.chapters[0]?.chapter ?? 1;
   const after = content.chapters.find((c) => c.chapter > cur);
   return isReady(cur, s) && after ? after.chapter : cur;

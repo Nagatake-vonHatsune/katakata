@@ -8,7 +8,7 @@ import { speak } from '../../core/tts';
 import { add, button, h, shuffle } from '../../core/ui';
 import { audioButtons } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
-import { logMistake } from '../../core/mistakes';
+import { logAnswer } from '../../core/mistakes';
 import { pickVariant } from '../../core/susun';
 import { actionLine } from '../../views/action';
 
@@ -96,10 +96,8 @@ function run(step: SusunStep, ctx: GameContext): Promise<StepResult> {
       if (done) return;
       done = true;
       const badge = ctx.answered(correct);
-      if (!correct) {
-        const words = built.map((b) => b.w);
-        logMistake({ id: frame.id, game: 'susun', answer: words.length ? words.join(' ') : null, right: sentence, decoys: words.filter((w) => decoys.includes(w)) });
-      }
+      const said = built.map((b) => b.w);
+      logAnswer(correct, { id: frame.id, game: 'susun', answer: said.length ? said.join(' ') : null, right: sentence, decoys: said.filter((w) => decoys.includes(w)) });
       controls.remove();
       void speak(sentence);
       add(result, 

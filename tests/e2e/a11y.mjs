@@ -9,6 +9,14 @@ import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 
+/** A homework set of one question, packed as src/classrecord/link.ts does without compression. */
+const QS = [
+  { k: 'choose', ask: 'Dia ____ makan.', options: ['akan', 'sudah'], right: 1, whole: 'Dia sudah makan.' },
+  { k: 'order', ask: 'I drink coffee.', tiles: ['kopi.', 'Saya', 'minum'], right: 'Saya minum kopi.' },
+  { k: 'recall', how: 'fix', ask: 'Dia akan makan.', right: 'Dia sudah makan.', hint: 'sudah: done' },
+];
+const HOMEWORK = (i) => '#/homework?d=j' + Buffer.from(JSON.stringify({ kind: 'homework', v: 1, lang: 'ms', ui: 'en', made: '2026-12-26T02:00:00.000Z', qs: [QS[i]] })).toString('base64url');
+
 const require = createRequire(import.meta.url);
 const { chromium, devices } = require('playwright');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -114,7 +122,7 @@ const CORE = [
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
   ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['jaring-game', '#/jaring/main'], ['jaring-play', '#/jaring/main/5', 'jaring'], ['kedai', '#/kedai'], ['kedai-play', '#/kedai', 'kedai'], ['cakap', '#/cakap'], ['cakap-chapter', '#/cakap/3'], ['cakap-say', '#/cakap/3/ayat', 'cakap'], ['cakap-role', '#/cakap/3/bual', 'cakapRole'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
   ['kaji', '#/kaji'], ['kaji-all', '#/kaji/all', 'kaji'], ['kaji-test', '#/kaji/all', 'kajiTest'],
-  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
+  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['homework-choose', HOMEWORK(0)], ['homework-order', HOMEWORK(1)], ['homework-recall', HOMEWORK(2)], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
 ];
@@ -128,7 +136,7 @@ const course = (c) => [
 ];
 
 const TEACHER = [
-  ['home', '#/'], ['settings', '#/settings'], ['students', '#/students'], ['lessons', '#/pelajaran'], ['lesson', '#/pelajaran/4'], ['lesson-grammar', '#/pelajaran/4', 'lesson'], ['kilat', '#/kilat', 'kilat'],
+  ['home', '#/'], ['settings', '#/settings'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['lessons', '#/pelajaran'], ['lesson', '#/pelajaran/4'], ['lesson-grammar', '#/pelajaran/4', 'lesson'], ['kilat', '#/kilat', 'kilat'],
   ['lesson-print', '#/pelajaran/4/print'], ['booklet-student', '#/pelajaran/4/print/student'], ['booklet-teacher', '#/pelajaran/4/print/teacher'],
   ['guru', '#/guru'], ['guru-plan', '#/guru/4/plan', 'answers'], ['guru-grammar', '#/guru/4/grammar', 'answers'], ['guru-drills', '#/guru/4/drills', 'answers'], ['guru-listening', '#/guru/1/listening', 'answers'], ['guru-test', '#/guru/4/test', 'answers'],
   ['guru-stage', '#/guru/stage1'], ['guru-stage-test', '#/guru/stage1/test', 'answers'], ['guru-print', '#/guru/4/print/handout'], ['guru-print-test', '#/guru/4/print/test'], ['guru-print-plan', '#/guru/4/print/plan'],
@@ -202,9 +210,19 @@ async function audit(page, where) {
 
 // ---------------------------------------------------------------- getting there
 
+/** One class in the records of the device's own learner (invented), so the student's page and the class page have something on them. */
+const CLASSES = [{
+  id: 'a11y-1', v: 1, app: 'katakata', lang: 'ms', sid: 'p-a11y', startedAt: iso(-1), endedAt: iso(-1), minutes: 45, note: 'A note.', next: 'Chapter 2.',
+  activities: [{
+    kind: 'words', ref: 'ms:chapter:1:words', title: { en: 'Chapter 1 · Words', ja: '第1課・単語', ms: 'Bab 1 · Perkataan' }, chapter: 1, at: iso(-1), seconds: 600, asked: 4, right: 3,
+    covered: [{ id: 'ms-c01-001', type: 'word', text: 'saya', meaning: { en: 'I', ja: '私' } }, { id: 'g', type: 'point', text: 'ialah' }],
+    mistakes: [{ id: 'ms-c01-001', text: 'saya', meaning: { en: 'I', ja: '私' }, answers: ['awak', null], right: 'saya', times: 2 }],
+  }],
+}];
+
 const put = (page, state, teacher) =>
   page.evaluate(
-    ([s, tp]) =>
+    ([s, tp, cs]) =>
       new Promise((resolve, reject) => {
         const req = indexedDB.open('katakata', 1);
         req.onupgradeneeded = () => req.result.createObjectStore('kv');
@@ -213,11 +231,12 @@ const put = (page, state, teacher) =>
           const tx = req.result.transaction('kv', 'readwrite');
           tx.objectStore('kv').put(s, 'state');
           tx.objectStore('kv').put(tp, 'teacher');
+          tx.objectStore('kv').put(cs, 'classes:me');
           tx.oncomplete = () => (req.result.close(), resolve());
           tx.onerror = () => reject(tx.error);
         };
       }),
-    [state, teacher],
+    [state, teacher, CLASSES],
   );
 
 const shown = (page, sel) => page.locator(sel).first().isVisible().catch(() => false);

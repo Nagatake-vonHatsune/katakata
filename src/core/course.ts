@@ -82,7 +82,7 @@ export const stampCourse = (s: { course?: string }): Course => (isCourse(s.cours
 /** Screens that belong to a course: «#/en/sedia/1» is the English chapter 1, «#/sedia/1» the Malay one. */
 const COURSE_ROUTES = new Set(['', 'sedia', 'ulang', 'main', 'jaring', 'kedai', 'cakap', 'laju', 'bacaan', 'cerita', 'rekod', 'pelajaran', 'kilat', 'latihan', 'ujian', 'kaji', 'guru']);
 /** Screens shared by every course: they keep the course they were opened from. */
-const SHARED_ROUTES = new Set(['settings', 'students', 'tanya', 'semak', 'konsep']);
+const SHARED_ROUTES = new Set(['settings', 'students', 'class-in', 'tanya', 'semak', 'konsep']);
 
 /** The address of a screen asked for from course `c`: a course screen of English gets «en/» in front. */
 export function routeIn(c: Course, route: string): string {

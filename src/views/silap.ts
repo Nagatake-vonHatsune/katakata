@@ -2,6 +2,7 @@
 // a screen per step (its card: the pattern, an example, notes and the common slips, then Play and a link to more practice), a
 // five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
 // Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). A miss goes to concept review; nothing else is recorded.
+import { classOnlyAnswer } from '../core/classlog';
 import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
@@ -51,7 +52,7 @@ const SILAP: SilapTrainer = {
   // A miss comes back on «Practise again» with other sentences, as in the other trainers; a class lesson writes nothing (AGENTS rule 9).
   itemOf: silapItem,
   answered: (s, it, ok, said) => {
-    if (!lessonOpen()) recordAnswer(ok, { id: silapItem(s, it), game: 'silap', answer: said, right: it.ms });
+    (lessonOpen() ? classOnlyAnswer : recordAnswer)(ok, { id: silapItem(s, it), game: 'silap', answer: said, right: it.ms });
   },
 };
 

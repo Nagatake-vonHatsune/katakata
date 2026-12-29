@@ -19,8 +19,19 @@ export function recordMistake(s: AppState, e: Omit<MistakeEntry, 'date'> & { dat
   log.counts[entry.id] = (log.counts[entry.id] ?? 0) + 1;
 }
 
+/** The class being recorded listens here (classlog.ts), so every answer in every game reaches it by one door. */
+let listener: ((ok: boolean, e: Omit<MistakeEntry, 'date'>) => void) | null = null;
+export const onAnswer = (fn: typeof listener): void => void (listener = fn);
+
+/** An answer in a game: a wrong one goes to the learner's mistakes, and either goes to the class when one is being recorded. */
+export function logAnswer(ok: boolean, e: Omit<MistakeEntry, 'date'>): void {
+  listener?.(ok, e);
+  if (!ok) logMistakeQuiet(e);
+}
 /** Record a wrong answer for the current learner (saved like any other progress). */
-export function logMistake(e: Omit<MistakeEntry, 'date'>): void {
+export const logMistake = (e: Omit<MistakeEntry, 'date'>): void => logAnswer(false, e);
+/** The same, without telling the class (which has it already). */
+export function logMistakeQuiet(e: Omit<MistakeEntry, 'date'>): void {
   update((s) => recordMistake(s, e));
 }
 
