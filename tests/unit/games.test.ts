@@ -74,7 +74,7 @@ describe('Kedai Tanaka', () => {
   });
   it('every sum can be paid exactly from the purse', () => {
     for (let c = 10; c < 10_000; c += 10) expect(change(c).reduce((a, b) => a + b, 0)).toBe(c);
-    expect(PURSE.map(moneyLabel).slice(-4)).toEqual(['RM1', '50 sen', '20 sen', '10 sen']);
+    expect(PURSE.map((v) => moneyLabel(v)).slice(-4)).toEqual(['RM1', '50 sen', '20 sen', '10 sen']);
     expect(englishNumber(47)).toBe('forty-seven');
     expect(sayMoney(80, 'en')).toBe('eighty sen');
     expect(sayMoney(1200, 'en')).toBe('twelve ringgit');
