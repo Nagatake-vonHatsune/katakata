@@ -1,0 +1,326 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 23,
+  "title": {
+    "text": "{欠航|けっこう}‿の お{知|し}らせ",
+    "meaning": {
+      "en": "A cancelled flight",
+      "ms": "Penerbangan dibatalkan"
+    }
+  },
+  "setting": {
+    "en": "A sign at the airport, with a note on how to get your money back.",
+    "ja": "空港のお知らせと、払い戻しの説明です。",
+    "ms": "Papan tanda di lapangan terbang, dengan penerangan bayaran balik."
+  },
+  "patterns": [
+    "ja-c23-f01",
+    "ja-c23-f02",
+    "ja-c23-f03",
+    "ja-c23-f05",
+    "ja-c23-f06"
+  ],
+  "pools": {
+    "flight": [
+      {
+        "text": "{15時|じゅうごじ}",
+        "meaning": {
+          "en": "3 p.m.",
+          "ja": "15時",
+          "ms": "3 petang"
+        }
+      },
+      {
+        "text": "{16時|じゅうろくじ}",
+        "meaning": {
+          "en": "4 p.m.",
+          "ja": "16時",
+          "ms": "4 petang"
+        }
+      },
+      {
+        "text": "{18時|じゅうはちじ}",
+        "meaning": {
+          "en": "6 p.m.",
+          "ja": "18時",
+          "ms": "6 petang"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "{嵐|あらし}",
+        "meaning": {
+          "en": "a storm",
+          "ja": "嵐",
+          "ms": "ribut"
+        }
+      },
+      {
+        "text": "{強|つよ}い {雪|ゆき}",
+        "meaning": {
+          "en": "heavy snow",
+          "ja": "強い雪",
+          "ms": "salji lebat"
+        }
+      },
+      {
+        "text": "{台風|たいふう}",
+        "meaning": {
+          "en": "a typhoon",
+          "ja": "台風",
+          "ms": "taufan"
+        }
+      }
+    ],
+    "days": [
+      {
+        "text": "{7日|なのか}",
+        "meaning": {
+          "en": "the 7th",
+          "ja": "7日",
+          "ms": "7 hari bulan"
+        }
+      },
+      {
+        "text": "{10日|とおか}",
+        "meaning": {
+          "en": "the 10th",
+          "ja": "10日",
+          "ms": "10 hari bulan"
+        }
+      },
+      {
+        "text": "{14日|じゅうよっか}",
+        "meaning": {
+          "en": "the 14th",
+          "ja": "14日",
+          "ms": "14 hari bulan"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "お{客|きゃく}さん",
+      "text": "{今日|きょう} {flight}‿に {出発|しゅっぱつ}する はず‿だった {札幌|さっぽろ}‿への {便|びん}‿は、{why}‿の せい‿で、{欠航|けっこう}‿に なりました。ご{迷惑|めいわく}‿を おかけして、{申|もう}し{訳|わけ}ございません。",
+      "meaning": {
+        "en": "To our passengers: the flight to Sapporo that was due to leave today at {flight} has been cancelled because of {why}. We are very sorry for the trouble.",
+        "ms": "Kepada penumpang: penerbangan ke Sapporo yang sepatutnya bertolak hari ini pada {flight} dibatalkan kerana {why}. Kami memohon maaf atas kesulitan ini."
+      }
+    },
+    {
+      "text": "{明日|あした}‿の {便|びん}‿に {変更|へんこう}なさる {方|かた}‿は、{2階|にかい}‿の {窓口|まどぐち}‿に お{集|あつ}まりください。{明日|あした}‿の {朝|あさ}‿の {便|びん}‿は {満席|まんせき}‿でございます。{午後|ごご}‿の {便|びん}‿は、まだ {空席|くうせき}‿が ございます。",
+      "meaning": {
+        "en": "If you wish to change to a flight tomorrow, please come to the counter on the second floor. Tomorrow's morning flight is full. The afternoon flight still has seats.",
+        "ms": "Bagi yang mahu menukar ke penerbangan esok, sila ke kaunter di tingkat dua. Penerbangan pagi esok penuh. Penerbangan petang masih ada tempat."
+      }
+    },
+    {
+      "text": "{今夜|こんや} {泊|と}まる {所|ところ}‿が {必要|ひつよう}‿な {方|かた}‿には、{空港|くうこう}‿の {近|ちか}く‿の ホテル‿を ご{紹介|しょうかい}します。{宿泊|しゅくはく}‿の お{金|かね}‿は {会社|かいしゃ}‿が お{支払|しはら}いします‿ので、{領収書|りょうしゅうしょ}‿を お{持|も}ちください。",
+      "meaning": {
+        "en": "For those who need somewhere to stay tonight, we will find a hotel near the airport. The company pays for the stay, so please keep the receipt.",
+        "ms": "Bagi yang memerlukan tempat bermalam, kami akan carikan hotel berdekatan. Syarikat menanggung kos penginapan, jadi simpan resitnya."
+      }
+    },
+    {
+      "text": "{旅行|りょこう}‿を おやめ‿に なる {方|かた}‿には、{全部|ぜんぶ}‿の お{金|かね}‿を {払|はら}い{戻|もど}します。{手続|てつづ}き‿の {仕方|しかた}‿は {簡単|かんたん}‿です。",
+      "meaning": {
+        "en": "For those giving up their trip, we refund the full amount. The procedure is simple.",
+        "ms": "Bagi yang membatalkan perjalanan, bayaran penuh dipulangkan. Prosedurnya mudah."
+      }
+    },
+    {
+      "who": "{一|いち}",
+      "text": "{払|はら}い{戻|もど}し‿の {紙|かみ}‿に、お{名前|なまえ}、{便|びん}‿の {番号|ばんごう}、{口座|こうざ}‿の {番号|ばんごう}‿を お{書|か}きください。クレジットカード‿で お{支払|しはら}い‿に なった {方|かた}‿は、カード‿の {口座|こうざ}‿に お{戻|もど}しします。",
+      "meaning": {
+        "en": "1. On the refund form, please write your name, flight number and account number. If you paid by credit card, we return the money to the card.",
+        "ms": "1. Pada borang bayaran balik, tulis nama, nombor penerbangan dan nombor akaun. Kalau dibayar dengan kad kredit, wang dipulangkan ke kad itu."
+      }
+    },
+    {
+      "who": "{二|に}",
+      "text": "その {紙|かみ}‿と {航空券|こうくうけん}‿を、{今月|こんげつ}‿の {days}‿までに {窓口|まどぐち}‿に お{出|だ}しください。ご{自分|じぶん}‿で いらっしゃる {必要|ひつよう}‿は ありません。メール‿で {送|おく}って‿も {大丈夫|だいじょうぶ}‿です。",
+      "meaning": {
+        "en": "2. Please hand in the form and your ticket at the counter by {days} of this month. You need not come in person; email is fine.",
+        "ms": "2. Serahkan borang dan tiket di kaunter sebelum {days} bulan ini. Tak perlu datang sendiri; e-mel pun boleh."
+      }
+    },
+    {
+      "who": "{三|さん}",
+      "text": "{二|に}{週間|しゅうかん}ぐらい‿で お{金|かね}‿を お{返|かえ}しします。ご{質問|しつもん}‿は、いつでも {窓口|まどぐち}‿で {伺|うかが}います。",
+      "meaning": {
+        "en": "3. We return the money in about two weeks. We are happy to take questions at the counter at any time.",
+        "ms": "3. Wang dipulangkan dalam kira-kira dua minggu. Soalan boleh diajukan di kaunter bila-bila masa."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "flight",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When was the flight due to leave?",
+          "ja": "この便は、何時に出発するはずでしたか。",
+          "ms": "Pukul berapakah penerbangan ini sepatutnya bertolak?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why was it cancelled?",
+          "ja": "どうして欠航になりましたか。",
+          "ms": "Mengapakah ia dibatalkan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "days",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "By when must you ask for a refund?",
+          "ja": "払い戻しの紙は、いつまでに出しますか。",
+          "ms": "Bilakah tarikh akhir memohon bayaran balik?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "why",
+      "q": {
+        "text": "{why}‿の せい‿で、{便|びん}‿が {出|で}ません。",
+        "meaning": {
+          "en": "The flight will not leave because of {why}.",
+          "ja": "{why}のせいで、便が出ません。",
+          "ms": "Penerbangan tidak bertolak kerana {why}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which flight can you change to?",
+          "ja": "どの便に変えることができますか。",
+          "ms": "Penerbangan manakah boleh dipilih?"
+        }
+      },
+      "options": [
+        {
+          "text": "{今日|きょう}‿の {夜|よる}‿の {便|びん}",
+          "meaning": {
+            "en": "tonight's flight",
+            "ja": "今日の夜の便",
+            "ms": "penerbangan malam ini"
+          }
+        },
+        {
+          "text": "{明日|あした}‿の {朝|あさ}‿の {便|びん}",
+          "meaning": {
+            "en": "tomorrow morning's flight",
+            "ja": "明日の朝の便",
+            "ms": "penerbangan pagi esok"
+          }
+        },
+        {
+          "text": "{明日|あした}‿の {午後|ごご}‿の {便|びん}",
+          "meaning": {
+            "en": "tomorrow afternoon's flight",
+            "ja": "明日の午後の便",
+            "ms": "penerbangan petang esok"
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who pays for tonight's hotel?",
+          "ja": "今夜のホテルは、だれがお金を払いますか。",
+          "ms": "Siapakah yang membayar hotel malam ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{飛行機|ひこうき}‿の {会社|かいしゃ}",
+          "meaning": {
+            "en": "the airline",
+            "ja": "飛行機の会社",
+            "ms": "syarikat penerbangan"
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん",
+          "meaning": {
+            "en": "the passengers",
+            "ja": "お客さん",
+            "ms": "penumpang"
+          }
+        },
+        {
+          "text": "ホテル",
+          "meaning": {
+            "en": "the hotel",
+            "ja": "ホテル",
+            "ms": "hotel"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How can you hand in the form?",
+          "ja": "払い戻しの紙は、どうやって出せますか。",
+          "ms": "Bagaimanakah borang boleh diserahkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{電話|でんわ}‿だけです。",
+          "meaning": {
+            "en": "Only by phone.",
+            "ja": "電話だけです。",
+            "ms": "Melalui telefon sahaja."
+          }
+        },
+        {
+          "text": "{窓口|まどぐち}‿か メール‿です。",
+          "meaning": {
+            "en": "At the counter or by email.",
+            "ja": "窓口かメールです。",
+            "ms": "Di kaunter atau melalui e-mel."
+          }
+        },
+        {
+          "text": "ホテル‿で {渡|わた}します。",
+          "meaning": {
+            "en": "You give it to the hotel.",
+            "ja": "ホテルで渡します。",
+            "ms": "Diserahkan di hotel."
+          }
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

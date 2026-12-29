@@ -1,0 +1,2188 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c22",
+  "chapter": 22,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{健康|けんこう}‿な {生活|せいかつ}",
+    "ja": "健康な生活",
+    "ms": "Hidup sihat"
+  },
+  "can": {
+    "en": "Tell a doctor about your health, understand advice, say what you are trying to do, and talk about changing a habit.",
+    "ja": "医者に体のことを話し、アドバイスを聞いて、気をつけていることや、変えたい習慣について話すことができます。",
+    "ms": "Memberitahu doktor tentang kesihatan, memahami nasihat, menyatakan apa yang sedang diusahakan, dan bercakap tentang mengubah tabiat."
+  },
+  "cards": [
+    {
+      "id": "ja-c22-001",
+      "text": "{練習|れんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "practice",
+        "ja": "上手になるために、何度もすること",
+        "ms": "latihan"
+      },
+      "note": {
+        "en": "Add します: {練習|れんしゅう}します.",
+        "ja": "「{練習|れんしゅう}します」と使います。",
+        "ms": "Tambah します: {練習|れんしゅう}します."
+      }
+    },
+    {
+      "id": "ja-c22-002",
+      "text": "{試合|しあい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "match, game",
+        "ja": "スポーツで、どちらが強いか決めること",
+        "ms": "perlawanan"
+      }
+    },
+    {
+      "id": "ja-c22-003",
+      "text": "{水泳|すいえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "swimming",
+        "ja": "泳ぐスポーツ",
+        "ms": "renang"
+      }
+    },
+    {
+      "id": "ja-c22-004",
+      "text": "{味|あじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "taste",
+        "ja": "食べて、甘いとか辛いとかわかるもの",
+        "ms": "rasa"
+      }
+    },
+    {
+      "id": "ja-c22-005",
+      "text": "におい",
+      "pos": "noun",
+      "meaning": {
+        "en": "smell",
+        "ja": "鼻でわかるもの",
+        "ms": "bau"
+      }
+    },
+    {
+      "id": "ja-c22-006",
+      "text": "{油|あぶら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "oil (for cooking)",
+        "ja": "料理で、焼くときなどに使うもの",
+        "ms": "minyak"
+      }
+    },
+    {
+      "id": "ja-c22-007",
+      "text": "{牛肉|ぎゅうにく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "beef",
+        "ja": "牛の肉",
+        "ms": "daging lembu"
+      },
+      "near": [
+        "{豚肉|ぶたにく}"
+      ]
+    },
+    {
+      "id": "ja-c22-008",
+      "text": "{豚肉|ぶたにく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pork",
+        "ja": "豚の肉",
+        "ms": "daging babi"
+      },
+      "near": [
+        "{牛肉|ぎゅうにく}"
+      ]
+    },
+    {
+      "id": "ja-c22-009",
+      "text": "{健康|けんこう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "healthy; health",
+        "ja": "体に悪い所がないようす",
+        "ms": "sihat; kesihatan"
+      }
+    },
+    {
+      "id": "ja-c22-010",
+      "text": "{健康診断|けんこうしんだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "health check-up",
+        "ja": "病気がないか、体を全部調べること",
+        "ms": "pemeriksaan kesihatan"
+      }
+    },
+    {
+      "id": "ja-c22-011",
+      "text": "{体調|たいちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "physical condition",
+        "ja": "体がいいか悪いか",
+        "ms": "keadaan badan"
+      }
+    },
+    {
+      "id": "ja-c22-012",
+      "text": "{体重|たいじゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "body weight",
+        "ja": "体の重さ",
+        "ms": "berat badan"
+      }
+    },
+    {
+      "id": "ja-c22-013",
+      "text": "{身長|しんちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "height (of a person)",
+        "ja": "背の高さ",
+        "ms": "tinggi badan"
+      }
+    },
+    {
+      "id": "ja-c22-014",
+      "text": "{体力|たいりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stamina, strength",
+        "ja": "長く動ける体の力",
+        "ms": "stamina, tenaga"
+      }
+    },
+    {
+      "id": "ja-c22-015",
+      "text": "{体温|たいおん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "body temperature",
+        "ja": "体の温度",
+        "ms": "suhu badan"
+      }
+    },
+    {
+      "id": "ja-c22-016",
+      "text": "{血圧|けつあつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood pressure",
+        "ja": "血が体の中を流れるときの強さ",
+        "ms": "tekanan darah"
+      }
+    },
+    {
+      "id": "ja-c22-017",
+      "text": "{血|ち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood",
+        "ja": "けがをすると出る、赤いもの",
+        "ms": "darah"
+      }
+    },
+    {
+      "id": "ja-c22-018",
+      "text": "{血液|けつえき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood (medical)",
+        "ja": "「血」の、病院での言い方",
+        "ms": "darah (perubatan)"
+      }
+    },
+    {
+      "id": "ja-c22-019",
+      "text": "{骨|ほね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bone",
+        "ja": "体の中の、白くて硬いもの",
+        "ms": "tulang"
+      }
+    },
+    {
+      "id": "ja-c22-020",
+      "text": "{筋肉|きんにく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "muscle",
+        "ja": "体を動かすもの。運動すると強くなる",
+        "ms": "otot"
+      }
+    },
+    {
+      "id": "ja-c22-021",
+      "text": "{肌|はだ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "skin",
+        "ja": "顔や手の、いちばん外の所",
+        "ms": "kulit"
+      }
+    },
+    {
+      "id": "ja-c22-022",
+      "text": "{心臓|しんぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heart",
+        "ja": "胸の中で、血を送る所",
+        "ms": "jantung"
+      }
+    },
+    {
+      "id": "ja-c22-023",
+      "text": "{胃|い}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stomach",
+        "ja": "食べた物が入る所",
+        "ms": "perut (organ)"
+      }
+    },
+    {
+      "id": "ja-c22-024",
+      "text": "{脳|のう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brain",
+        "ja": "頭の中の、考える所",
+        "ms": "otak"
+      }
+    },
+    {
+      "id": "ja-c22-025",
+      "text": "{腰|こし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lower back, hips",
+        "ja": "背中の下のほう",
+        "ms": "pinggang"
+      }
+    },
+    {
+      "id": "ja-c22-026",
+      "text": "{肩|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shoulder",
+        "ja": "首と腕の間",
+        "ms": "bahu"
+      }
+    },
+    {
+      "id": "ja-c22-027",
+      "text": "{首|くび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "neck",
+        "ja": "頭と体の間",
+        "ms": "leher"
+      }
+    },
+    {
+      "id": "ja-c22-028",
+      "text": "{膝|ひざ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "knee",
+        "ja": "足の、曲がる所",
+        "ms": "lutut"
+      }
+    },
+    {
+      "id": "ja-c22-029",
+      "text": "{胸|むね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chest",
+        "ja": "体の前の、おなかの上",
+        "ms": "dada"
+      }
+    },
+    {
+      "id": "ja-c22-030",
+      "text": "{爪|つめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nail (finger, toe)",
+        "ja": "指の先の、切る所",
+        "ms": "kuku"
+      }
+    },
+    {
+      "id": "ja-c22-031",
+      "text": "{汗|あせ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sweat",
+        "ja": "暑いとき、体から出る水",
+        "ms": "peluh"
+      }
+    },
+    {
+      "id": "ja-c22-032",
+      "text": "{涙|なみだ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tear",
+        "ja": "泣くとき、目から出る水",
+        "ms": "air mata"
+      }
+    },
+    {
+      "id": "ja-c22-033",
+      "text": "{息|いき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "breath",
+        "ja": "口や鼻から、空気を出したり入れたりすること",
+        "ms": "nafas"
+      }
+    },
+    {
+      "id": "ja-c22-034",
+      "text": "{呼吸|こきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "breathing",
+        "ja": "息をすること",
+        "ms": "pernafasan"
+      },
+      "note": {
+        "en": "Add します: {呼吸|こきゅう}します.",
+        "ja": "「{呼吸|こきゅう}します」と使います。",
+        "ms": "Tambah します: {呼吸|こきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c22-035",
+      "text": "{症状|しょうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "symptom",
+        "ja": "病気のとき、体に出るようす",
+        "ms": "gejala"
+      }
+    },
+    {
+      "id": "ja-c22-036",
+      "text": "{痛|いた}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "pain",
+        "ja": "痛いと感じること",
+        "ms": "kesakitan"
+      }
+    },
+    {
+      "id": "ja-c22-037",
+      "text": "{頭痛|ずつう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "headache",
+        "ja": "頭が痛いこと",
+        "ms": "sakit kepala"
+      }
+    },
+    {
+      "id": "ja-c22-038",
+      "text": "{腹痛|ふくつう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stomach ache",
+        "ja": "おなかが痛いこと",
+        "ms": "sakit perut"
+      }
+    },
+    {
+      "id": "ja-c22-039",
+      "text": "{食欲|しょくよく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "appetite",
+        "ja": "食べたいと思う気持ち",
+        "ms": "selera makan"
+      }
+    },
+    {
+      "id": "ja-c22-040",
+      "text": "{栄養|えいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nutrition",
+        "ja": "体のために必要な、食べ物の中のもの",
+        "ms": "khasiat, nutrisi"
+      }
+    },
+    {
+      "id": "ja-c22-041",
+      "text": "カロリー",
+      "pos": "noun",
+      "meaning": {
+        "en": "calorie",
+        "ja": "食べ物の、体を動かす力の数字",
+        "ms": "kalori"
+      }
+    },
+    {
+      "id": "ja-c22-042",
+      "text": "{脂肪|しぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fat",
+        "ja": "使わなかった栄養が、体に残ったもの",
+        "ms": "lemak"
+      }
+    },
+    {
+      "id": "ja-c22-043",
+      "text": "たんぱく{質|しつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "protein",
+        "ja": "肉や魚や豆にある、筋肉を作る栄養",
+        "ms": "protein"
+      }
+    },
+    {
+      "id": "ja-c22-044",
+      "text": "ビタミン",
+      "pos": "noun",
+      "meaning": {
+        "en": "vitamin",
+        "ja": "野菜や果物に多い栄養",
+        "ms": "vitamin"
+      }
+    },
+    {
+      "id": "ja-c22-045",
+      "text": "{塩分|えんぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "salt (in food)",
+        "ja": "食べ物の中の塩の量",
+        "ms": "garam (dalam makanan)"
+      }
+    },
+    {
+      "id": "ja-c22-046",
+      "text": "{糖分|とうぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sugar (in food)",
+        "ja": "食べ物の中の砂糖などの量",
+        "ms": "gula (dalam makanan)"
+      }
+    },
+    {
+      "id": "ja-c22-047",
+      "text": "{水分|すいぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fluids, water",
+        "ja": "体や食べ物の中の水",
+        "ms": "cecair, air"
+      }
+    },
+    {
+      "id": "ja-c22-048",
+      "text": "ストレッチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "stretching",
+        "ja": "体をゆっくり伸ばす運動",
+        "ms": "regangan"
+      },
+      "note": {
+        "en": "Add します: ストレッチします.",
+        "ja": "「ストレッチします」と使います。",
+        "ms": "Tambah します: ストレッチします."
+      }
+    },
+    {
+      "id": "ja-c22-049",
+      "text": "ジョギング",
+      "pos": "noun",
+      "meaning": {
+        "en": "jogging",
+        "ja": "健康のために、ゆっくり走ること",
+        "ms": "joging"
+      },
+      "note": {
+        "en": "Add します: ジョギングします.",
+        "ja": "「ジョギングします」と使います。",
+        "ms": "Tambah します: ジョギングします."
+      }
+    },
+    {
+      "id": "ja-c22-050",
+      "text": "ジム",
+      "pos": "noun",
+      "meaning": {
+        "en": "gym",
+        "ja": "運動するための機械がある所",
+        "ms": "gim"
+      }
+    },
+    {
+      "id": "ja-c22-051",
+      "text": "{睡眠|すいみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sleep",
+        "ja": "寝ること。医者がよく使う言葉",
+        "ms": "tidur"
+      }
+    },
+    {
+      "id": "ja-c22-052",
+      "text": "{寝不足|ねぶそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lack of sleep",
+        "ja": "寝る時間が足りないこと",
+        "ms": "kurang tidur"
+      }
+    },
+    {
+      "id": "ja-c22-053",
+      "text": "{夜更|よふ}かし",
+      "pos": "noun",
+      "meaning": {
+        "en": "staying up late",
+        "ja": "夜遅くまで起きていること",
+        "ms": "berjaga lewat malam"
+      },
+      "note": {
+        "en": "Add します: {夜更|よふ}かしします.",
+        "ja": "「{夜更|よふ}かしします」と使います。",
+        "ms": "Tambah します: {夜更|よふ}かしします."
+      }
+    },
+    {
+      "id": "ja-c22-054",
+      "text": "{昼寝|ひるね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nap",
+        "ja": "昼、少し寝ること",
+        "ms": "tidur siang"
+      },
+      "note": {
+        "en": "Add します: {昼寝|ひるね}します.",
+        "ja": "「{昼寝|ひるね}します」と使います。",
+        "ms": "Tambah します: {昼寝|ひるね}します."
+      }
+    },
+    {
+      "id": "ja-c22-055",
+      "text": "ストレス",
+      "pos": "noun",
+      "meaning": {
+        "en": "stress",
+        "ja": "仕事などで、心が疲れること",
+        "ms": "tekanan"
+      }
+    },
+    {
+      "id": "ja-c22-056",
+      "text": "{疲|つか}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "tiredness",
+        "ja": "疲れたという感じ",
+        "ms": "keletihan"
+      }
+    },
+    {
+      "id": "ja-c22-057",
+      "text": "{悩|なや}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "worry, trouble",
+        "ja": "どうしたらいいかわからなくて、困っていること",
+        "ms": "masalah, kebimbangan"
+      }
+    },
+    {
+      "id": "ja-c22-058",
+      "text": "{気分転換|きぶんてんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a change of mood, a break",
+        "ja": "気持ちを新しくするために、別のことをすること",
+        "ms": "menukar suasana"
+      }
+    },
+    {
+      "id": "ja-c22-059",
+      "text": "リラックス",
+      "pos": "noun",
+      "meaning": {
+        "en": "relaxing",
+        "ja": "心も体も、ゆっくり休むこと",
+        "ms": "bersantai"
+      },
+      "note": {
+        "en": "Add します: リラックスします.",
+        "ja": "「リラックスします」と使います。",
+        "ms": "Tambah します: リラックスします."
+      }
+    },
+    {
+      "id": "ja-c22-060",
+      "text": "たばこ",
+      "pos": "noun",
+      "meaning": {
+        "en": "cigarette, tobacco",
+        "ja": "火をつけて吸うもの",
+        "ms": "rokok"
+      }
+    },
+    {
+      "id": "ja-c22-061",
+      "text": "{禁煙|きんえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "giving up smoking; no smoking",
+        "ja": "たばこをやめること",
+        "ms": "berhenti merokok; dilarang merokok"
+      },
+      "note": {
+        "en": "Add します: {禁煙|きんえん}します.",
+        "ja": "「{禁煙|きんえん}します」と使います。",
+        "ms": "Tambah します: {禁煙|きんえん}します."
+      }
+    },
+    {
+      "id": "ja-c22-062",
+      "text": "{予防|よぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prevention",
+        "ja": "病気にならないように、先にすること",
+        "ms": "pencegahan"
+      },
+      "note": {
+        "en": "Add します: {予防|よぼう}します.",
+        "ja": "「{予防|よぼう}します」と使います。",
+        "ms": "Tambah します: {予防|よぼう}します."
+      }
+    },
+    {
+      "id": "ja-c22-063",
+      "text": "{予防接種|よぼうせっしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vaccination",
+        "ja": "病気にならないように、先にする注射",
+        "ms": "vaksinasi"
+      }
+    },
+    {
+      "id": "ja-c22-064",
+      "text": "{治療|ちりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "treatment",
+        "ja": "病気やけがを治すこと",
+        "ms": "rawatan"
+      },
+      "note": {
+        "en": "Add します: {治療|ちりょう}します.",
+        "ja": "「{治療|ちりょう}します」と使います。",
+        "ms": "Tambah します: {治療|ちりょう}します."
+      }
+    },
+    {
+      "id": "ja-c22-065",
+      "text": "{手術|しゅじゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "operation, surgery",
+        "ja": "体を切って、悪い所を治すこと",
+        "ms": "pembedahan"
+      },
+      "note": {
+        "en": "Add します: {手術|しゅじゅつ}します.",
+        "ja": "「{手術|しゅじゅつ}します」と使います。",
+        "ms": "Tambah します: {手術|しゅじゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c22-066",
+      "text": "{入院|にゅういん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "going into hospital",
+        "ja": "病気を治すために、病院に泊まること",
+        "ms": "masuk hospital"
+      },
+      "note": {
+        "en": "Add します: {入院|にゅういん}します.",
+        "ja": "「{入院|にゅういん}します」と使います。",
+        "ms": "Tambah します: {入院|にゅういん}します."
+      },
+      "near": [
+        "{退院|たいいん}"
+      ]
+    },
+    {
+      "id": "ja-c22-067",
+      "text": "{退院|たいいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving hospital",
+        "ja": "病気がよくなって、病院から帰ること",
+        "ms": "keluar hospital"
+      },
+      "note": {
+        "en": "Add します: {退院|たいいん}します.",
+        "ja": "「{退院|たいいん}します」と使います。",
+        "ms": "Tambah します: {退院|たいいん}します."
+      },
+      "near": [
+        "{入院|にゅういん}"
+      ]
+    },
+    {
+      "id": "ja-c22-068",
+      "text": "{患者|かんじゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "patient",
+        "ja": "病院で治してもらう人",
+        "ms": "pesakit"
+      }
+    },
+    {
+      "id": "ja-c22-069",
+      "text": "{目薬|めぐすり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eye drops",
+        "ja": "目に入れる薬",
+        "ms": "ubat titis mata"
+      }
+    },
+    {
+      "id": "ja-c22-070",
+      "text": "{副作用|ふくさよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "side effect",
+        "ja": "薬を飲んで出る、よくない症状",
+        "ms": "kesan sampingan"
+      }
+    },
+    {
+      "id": "ja-c22-071",
+      "text": "マスク",
+      "pos": "noun",
+      "meaning": {
+        "en": "mask",
+        "ja": "風邪のとき、口と鼻にかける布",
+        "ms": "pelitup muka"
+      }
+    },
+    {
+      "id": "ja-c22-072",
+      "text": "うがい",
+      "pos": "noun",
+      "meaning": {
+        "en": "gargling",
+        "ja": "水を口に入れて、のどを洗うこと",
+        "ms": "berkumur"
+      },
+      "note": {
+        "en": "Add します: うがいします.",
+        "ja": "「うがいします」と使います。",
+        "ms": "Tambah します: うがいします."
+      }
+    },
+    {
+      "id": "ja-c22-073",
+      "text": "{手洗|てあら}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "washing one's hands",
+        "ja": "手を洗うこと",
+        "ms": "membasuh tangan"
+      }
+    },
+    {
+      "id": "ja-c22-074",
+      "text": "{感染|かんせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "infection",
+        "ja": "病気が、人から人へうつること",
+        "ms": "jangkitan"
+      },
+      "note": {
+        "en": "Add します: {感染|かんせん}します.",
+        "ja": "「{感染|かんせん}します」と使います。",
+        "ms": "Tambah します: {感染|かんせん}します."
+      }
+    },
+    {
+      "id": "ja-c22-075",
+      "text": "インフルエンザ",
+      "pos": "noun",
+      "meaning": {
+        "en": "influenza, flu",
+        "ja": "冬に多い、熱が高くなる病気",
+        "ms": "influenza"
+      }
+    },
+    {
+      "id": "ja-c22-076",
+      "text": "{花粉症|かふんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hay fever",
+        "ja": "春、花の粉で鼻や目が悪くなること",
+        "ms": "alahan debunga"
+      }
+    },
+    {
+      "id": "ja-c22-077",
+      "text": "{高齢|こうれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "old age (formal)",
+        "ja": "年が多いこと。お知らせの言葉",
+        "ms": "usia lanjut"
+      }
+    },
+    {
+      "id": "ja-c22-078",
+      "text": "{変|へん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "strange, odd",
+        "ja": "いつもと違うようす",
+        "ms": "pelik"
+      }
+    },
+    {
+      "id": "ja-c22-079",
+      "text": "たび",
+      "pos": "noun",
+      "meaning": {
+        "en": "every time, whenever",
+        "ja": "「〜するときは、いつも」",
+        "ms": "setiap kali"
+      },
+      "note": {
+        "en": "{会|あ}う たびに: every time I see them.",
+        "ja": "「会うたびに」のように使います。",
+        "ms": "{会|あ}う たびに: setiap kali berjumpa."
+      }
+    },
+    {
+      "id": "ja-c22-080",
+      "text": "べき",
+      "pos": "particle",
+      "meaning": {
+        "en": "should, ought to",
+        "ja": "そうするのが正しいと、強く言うとき",
+        "ms": "patut, sepatutnya"
+      },
+      "note": {
+        "en": "Strong: not for telling your boss what to do. する becomes するべき or すべき.",
+        "ja": "強い言い方ですから、目上の人には使いません。",
+        "ms": "Tegas: jangan guna kepada bos."
+      }
+    },
+    {
+      "id": "ja-c22-081",
+      "text": "らしい",
+      "pos": "particle",
+      "meaning": {
+        "en": "I hear, it seems (from what I heard)",
+        "ja": "聞いたり読んだりして、そう思うとき",
+        "ms": "dengarnya, nampaknya"
+      },
+      "note": {
+        "en": "After the plain form: {効|き}くらしいです. A noun goes straight in: {病気|びょうき}らしいです.",
+        "ja": "普通の形の後に付けます。",
+        "ms": "Selepas bentuk biasa: {効|き}くらしいです."
+      }
+    },
+    {
+      "id": "ja-c22-082",
+      "text": "〜{科|か}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… department (of a hospital)",
+        "ja": "病院の中の、体の場所などで分けた所",
+        "ms": "jabatan … (hospital)"
+      },
+      "forms": [
+        "{内科|ないか}",
+        "{外科|げか}",
+        "{歯科|しか}",
+        "{眼科|がんか}"
+      ]
+    },
+    {
+      "id": "ja-c22-083",
+      "text": "〜{師|し}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(makes the name of a skilled job)",
+        "ja": "仕事の名前を作る言葉",
+        "ms": "(nama pekerjaan mahir)"
+      },
+      "forms": [
+        "{医師|いし}",
+        "{薬剤師|やくざいし}",
+        "{看護師|かんごし}"
+      ]
+    },
+    {
+      "id": "ja-c22-084",
+      "text": "〜{剤|ざい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(makes the name of a medicine)",
+        "ja": "薬の名前を作る言葉",
+        "ms": "(nama jenis ubat)"
+      },
+      "forms": [
+        "{錠剤|じょうざい}",
+        "{栄養剤|えいようざい}"
+      ]
+    },
+    {
+      "id": "ja-c22-085",
+      "text": "〜{不足|ぶそく}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "lack of …",
+        "ja": "足りないことを表す言葉",
+        "ms": "kekurangan …"
+      },
+      "forms": [
+        "{運動不足|うんどうぶそく}",
+        "{水分不足|すいぶんぶそく}"
+      ]
+    },
+    {
+      "id": "ja-c22-086",
+      "text": "〜{的|てき}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "-al, -ic (makes a な word)",
+        "ja": "「〜のような」「〜の」という言葉を作る",
+        "ms": "(menjadikan kata sifat な)"
+      },
+      "forms": [
+        "{健康的|けんこうてき}"
+      ]
+    },
+    {
+      "id": "ja-c22-087",
+      "text": "{生|い}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "live, be alive",
+        "ja": "命があること",
+        "ms": "hidup"
+      },
+      "near": [
+        "{死|し}にます"
+      ]
+    },
+    {
+      "id": "ja-c22-088",
+      "text": "{死|し}にます",
+      "pos": "verb",
+      "meaning": {
+        "en": "die",
+        "ja": "命がなくなること",
+        "ms": "mati, meninggal"
+      },
+      "near": [
+        "{生|い}きます"
+      ]
+    },
+    {
+      "id": "ja-c22-089",
+      "text": "{投|な}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "throw",
+        "ja": "ボールなどを、手で遠くへ出すこと",
+        "ms": "membaling"
+      }
+    },
+    {
+      "id": "ja-c22-090",
+      "text": "{焼|や}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bake, grill, fry",
+        "ja": "肉などを、火で料理すること",
+        "ms": "membakar, menggoreng"
+      }
+    },
+    {
+      "id": "ja-c22-091",
+      "text": "{煮|に}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "simmer, boil (in broth)",
+        "ja": "水と味を入れて、火で料理すること",
+        "ms": "merebus"
+      }
+    },
+    {
+      "id": "ja-c22-092",
+      "text": "{治|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "cure, heal",
+        "ja": "病気やけがを、よくすること",
+        "ms": "menyembuhkan"
+      }
+    },
+    {
+      "id": "ja-c22-093",
+      "text": "{立|た}ち{上|あ}がります",
+      "pos": "verb",
+      "meaning": {
+        "en": "stand up",
+        "ja": "座っていた人が、立つこと",
+        "ms": "bangun berdiri"
+      }
+    },
+    {
+      "id": "ja-c22-094",
+      "text": "{太|ふと}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "put on weight",
+        "ja": "体重が増えること",
+        "ms": "menjadi gemuk"
+      },
+      "near": [
+        "{痩|や}せます"
+      ]
+    },
+    {
+      "id": "ja-c22-095",
+      "text": "{痩|や}せます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose weight",
+        "ja": "体重が減ること",
+        "ms": "menjadi kurus"
+      },
+      "near": [
+        "{太|ふと}ります"
+      ]
+    },
+    {
+      "id": "ja-c22-096",
+      "text": "{控|ひか}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "cut down on, hold back from",
+        "ja": "体のためなどに、少なくすること",
+        "ms": "mengurangkan, mengawal"
+      }
+    },
+    {
+      "id": "ja-c22-097",
+      "text": "{避|さ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "avoid",
+        "ja": "そちらへ行かないように、しないようにすること",
+        "ms": "mengelakkan"
+      }
+    },
+    {
+      "id": "ja-c22-098",
+      "text": "{防|ふせ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "prevent, keep out",
+        "ja": "悪いことが起きないようにすること",
+        "ms": "mencegah"
+      }
+    },
+    {
+      "id": "ja-c22-099",
+      "text": "{鍛|きた}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "train, build up",
+        "ja": "運動して、体を強くすること",
+        "ms": "melatih, menguatkan"
+      }
+    },
+    {
+      "id": "ja-c22-100",
+      "text": "{伸|の}ばします",
+      "pos": "verb",
+      "meaning": {
+        "en": "stretch; let grow",
+        "ja": "まっすぐにすること、長くすること",
+        "ms": "meregangkan; memanjangkan"
+      }
+    },
+    {
+      "id": "ja-c22-101",
+      "text": "{吸|す}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "breathe in; smoke",
+        "ja": "口や鼻から、中に入れること",
+        "ms": "menyedut; merokok"
+      }
+    },
+    {
+      "id": "ja-c22-102",
+      "text": "{吐|は}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "breathe out; vomit",
+        "ja": "口から外へ出すこと",
+        "ms": "menghembus; muntah"
+      }
+    },
+    {
+      "id": "ja-c22-103",
+      "text": "{飲|の}み{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "swallow",
+        "ja": "口の中の物を、のどへ送ること",
+        "ms": "menelan"
+      }
+    },
+    {
+      "id": "ja-c22-104",
+      "text": "{噛|か}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "chew, bite",
+        "ja": "歯で、食べ物を小さくすること",
+        "ms": "mengunyah, menggigit"
+      }
+    },
+    {
+      "id": "ja-c22-105",
+      "text": "{効|き}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "work, have an effect",
+        "ja": "薬などの効果が出ること",
+        "ms": "mujarab, berkesan"
+      }
+    },
+    {
+      "id": "ja-c22-106",
+      "text": "{回復|かいふく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "recovery",
+        "ja": "病気の前の体に戻ること",
+        "ms": "pemulihan"
+      },
+      "note": {
+        "en": "Add します: {回復|かいふく}します.",
+        "ja": "「{回復|かいふく}します」と使います。",
+        "ms": "Tambah します: {回復|かいふく}します."
+      }
+    },
+    {
+      "id": "ja-c22-107",
+      "text": "{眠|ねむ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "sleep",
+        "ja": "目を閉じて、よく寝ること",
+        "ms": "tidur"
+      }
+    },
+    {
+      "id": "ja-c22-108",
+      "text": "{診|み}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "examine (a patient)",
+        "ja": "医者が、体を調べること",
+        "ms": "memeriksa (pesakit)"
+      }
+    },
+    {
+      "id": "ja-c22-109",
+      "text": "{腫|は}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "swell",
+        "ja": "けがをした所が、大きくなること",
+        "ms": "membengkak"
+      }
+    },
+    {
+      "id": "ja-c22-110",
+      "text": "{震|ふる}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "shake, shiver",
+        "ja": "寒いときや怖いとき、体が細かく動くこと",
+        "ms": "menggigil"
+      }
+    },
+    {
+      "id": "ja-c22-111",
+      "text": "まずい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "bad-tasting; awkward",
+        "ja": "おいしくないようす",
+        "ms": "tidak sedap; tak kena"
+      }
+    },
+    {
+      "id": "ja-c22-112",
+      "text": "かゆい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "itchy",
+        "ja": "肌を爪でこすりたいようす",
+        "ms": "gatal"
+      }
+    },
+    {
+      "id": "ja-c22-113",
+      "text": "だるい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sluggish, heavy (body)",
+        "ja": "体が重くて、動きたくないようす",
+        "ms": "lesu"
+      }
+    },
+    {
+      "id": "ja-c22-114",
+      "text": "つらい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hard to bear, painful",
+        "ja": "体や心が苦しくて、いやなようす",
+        "ms": "perit, menyeksakan"
+      }
+    },
+    {
+      "id": "ja-c22-115",
+      "text": "{苦|くる}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hard to breathe; painful",
+        "ja": "息ができないようなようす",
+        "ms": "sesak; menyeksakan"
+      }
+    },
+    {
+      "id": "ja-c22-116",
+      "text": "しつこい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "persistent, won't go away",
+        "ja": "なかなかなくならないようす",
+        "ms": "degil, tak hilang-hilang"
+      }
+    },
+    {
+      "id": "ja-c22-117",
+      "text": "{不規則|ふきそく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "irregular",
+        "ja": "時間などが、いつも同じじゃないようす",
+        "ms": "tidak teratur"
+      }
+    },
+    {
+      "id": "ja-c22-118",
+      "text": "{敏感|びんかん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sensitive",
+        "ja": "小さいことにも、すぐ感じるようす",
+        "ms": "sensitif"
+      }
+    },
+    {
+      "id": "ja-c22-119",
+      "text": "{適度|てきど}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "moderate, right amount of",
+        "ja": "多すぎなくて、少なすぎないようす",
+        "ms": "sederhana, secukupnya"
+      }
+    },
+    {
+      "id": "ja-c22-120",
+      "text": "なかなか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(not) easily; rather",
+        "ja": "思ったように、すぐできないとき",
+        "ms": "tidak mudah; agak"
+      },
+      "note": {
+        "en": "With ない: なかなか {治|なお}りません.",
+        "ja": "「なかなか〜ない」とよく使います。",
+        "ms": "Dengan ない: なかなか {治|なお}りません."
+      }
+    },
+    {
+      "id": "ja-c22-121",
+      "text": "{全|まった}く",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(not) at all; entirely",
+        "ja": "少しも。「全然」より、少しかたい言い方",
+        "ms": "langsung (tidak); benar-benar"
+      }
+    },
+    {
+      "id": "ja-c22-122",
+      "text": "いつか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "someday, some time",
+        "ja": "いつかわからないけれど、先の時",
+        "ms": "suatu hari nanti"
+      }
+    },
+    {
+      "id": "ja-c22-123",
+      "text": "その{上|うえ}",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "besides, on top of that",
+        "ja": "もう一つ、足して言うとき",
+        "ms": "tambahan pula"
+      }
+    },
+    {
+      "id": "ja-c22-124",
+      "text": "{毎年|まいとし}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every year",
+        "ja": "どの年も",
+        "ms": "setiap tahun"
+      }
+    },
+    {
+      "id": "ja-c22-125",
+      "text": "{一日中|いちにちじゅう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all day long",
+        "ja": "朝から夜まで、ずっと",
+        "ms": "sepanjang hari"
+      }
+    },
+    {
+      "id": "ja-c22-126",
+      "text": "そのまま",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as it is, like that",
+        "ja": "何も変えないで",
+        "ms": "begitu sahaja"
+      }
+    },
+    {
+      "id": "ja-c22-127",
+      "text": "{徐々|じょじょ}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "gradually",
+        "ja": "少しずつ。かたい言い方",
+        "ms": "beransur-ansur"
+      }
+    },
+    {
+      "id": "ja-c22-128",
+      "text": "{少|すこ}しずつ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "little by little",
+        "ja": "一度にたくさんじゃなくて、少し、また少し",
+        "ms": "sedikit demi sedikit"
+      }
+    },
+    {
+      "id": "ja-c22-129",
+      "text": "{普段|ふだん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "usually, normally",
+        "ja": "いつもは",
+        "ms": "biasanya"
+      }
+    },
+    {
+      "id": "ja-c22-130",
+      "text": "ぐっすり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(sleep) soundly",
+        "ja": "よく寝ているようす",
+        "ms": "(tidur) nyenyak"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c22-f01",
+      "pattern": "___ように して います。/ ___ように します。",
+      "sentences": [
+        {
+          "text": "{毎日|まいにち} {野菜|やさい}‿を {食|た}べる‿ように して います。",
+          "meaning": {
+            "en": "I try to eat vegetables every day.",
+            "ja": "健康のことを聞かれました",
+            "ms": "Saya berusaha makan sayur setiap hari."
+          }
+        },
+        {
+          "text": "{夜|よる} {遅|おそ}く {食|た}べない‿ように して います。",
+          "meaning": {
+            "en": "I try not to eat late at night.",
+            "ja": "太らないための工夫です",
+            "ms": "Saya berusaha tidak makan lewat malam."
+          }
+        },
+        {
+          "text": "これ‿から、{早|はや}く {寝|ね}る‿ように します。",
+          "meaning": {
+            "en": "From now on I'll make a point of going to bed early.",
+            "ja": "医者に約束します",
+            "ms": "Mulai sekarang saya akan tidur awal."
+          }
+        },
+        {
+          "text": "エレベーター‿を {使|つか}わないで、{歩|ある}く‿ように して います。",
+          "meaning": {
+            "en": "I try to walk and not use the lift.",
+            "ja": "運動不足の人の話です",
+            "ms": "Saya berusaha berjalan tanpa guna lif."
+          }
+        },
+        {
+          "text": "{塩分|えんぶん}‿を {控|ひか}える‿ように して ください。",
+          "meaning": {
+            "en": "Please try to cut down on salt.",
+            "ja": "健康診断の後で、医者が言います",
+            "ms": "Cuba kurangkan garam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f02",
+      "pattern": "___ないように、___。",
+      "sentences": [
+        {
+          "text": "{風邪|かぜ}を ひかない‿ように、{手|て}‿を {洗|あら}います。",
+          "meaning": {
+            "en": "I wash my hands so as not to catch a cold.",
+            "ja": "冬の習慣です",
+            "ms": "Saya membasuh tangan supaya tidak selesema."
+          }
+        },
+        {
+          "text": "{忘|わす}れない‿ように、{薬|くすり}‿を テーブル‿に {置|お}いて おきます。",
+          "meaning": {
+            "en": "I leave the medicine on the table so I won't forget.",
+            "ja": "一人暮らしの人の工夫です",
+            "ms": "Saya letak ubat di atas meja supaya tidak lupa."
+          }
+        },
+        {
+          "text": "{太|ふと}らない‿ように、カロリー‿を {計算|けいさん}して います。",
+          "meaning": {
+            "en": "I count calories so as not to put on weight.",
+            "ja": "食事の話をします",
+            "ms": "Saya mengira kalori supaya tidak gemuk."
+          }
+        },
+        {
+          "text": "{腰|こし}‿が {痛|いた}く ならない‿ように、ときどき {立|た}ち{上|あ}がります。",
+          "meaning": {
+            "en": "I stand up now and then so my back won't hurt.",
+            "ja": "一日中座る仕事です",
+            "ms": "Saya bangun sekali-sekala supaya pinggang tidak sakit."
+          }
+        },
+        {
+          "text": "{感染|かんせん}しない‿ように、マスク‿を して ください。",
+          "meaning": {
+            "en": "Please wear a mask so as not to be infected.",
+            "ja": "病院の受付です",
+            "ms": "Sila pakai pelitup muka supaya tidak dijangkiti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f03",
+      "pattern": "___{続|つづ}けます。/ ___{始|はじ}めます。/ ___{終|お}わります。",
+      "sentences": [
+        {
+          "text": "{薬|くすり}‿は {一|いち}{週間|しゅうかん} {飲|の}み{続|つづ}けて ください。",
+          "meaning": {
+            "en": "Please keep taking the medicine for a week.",
+            "ja": "薬局で説明を聞きます",
+            "ms": "Teruskan makan ubat selama seminggu."
+          }
+        },
+        {
+          "text": "{先月|せんげつ}‿から ジム‿で {走|はし}り{始|はじ}めました。",
+          "meaning": {
+            "en": "I started running at the gym last month.",
+            "ja": "新しい習慣の話です",
+            "ms": "Saya mula berlari di gim bulan lepas."
+          }
+        },
+        {
+          "text": "{食|た}べ{終|お}わったら、{少|すこ}し {歩|ある}きましょう。",
+          "meaning": {
+            "en": "When you've finished eating, let's walk a little.",
+            "ja": "夫を散歩に誘います",
+            "ms": "Selepas habis makan, jom berjalan sekejap."
+          }
+        },
+        {
+          "text": "{一日中|いちにちじゅう}、せき‿が {出|で}{続|つづ}けました。",
+          "meaning": {
+            "en": "I kept coughing all day.",
+            "ja": "医者に症状を話します",
+            "ms": "Saya batuk sepanjang hari."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {降|ふ}り{始|はじ}めた‿ので、ジョギング‿を やめました。",
+          "meaning": {
+            "en": "It started to rain, so I stopped jogging.",
+            "ja": "朝のことを話します",
+            "ms": "Hujan mula turun, jadi saya berhenti joging."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f04",
+      "pattern": "___が します。",
+      "sentences": [
+        {
+          "text": "{変|へん}‿な におい‿が します‿ね。",
+          "meaning": {
+            "en": "There's a strange smell, isn't there?",
+            "ja": "台所で気がつきました",
+            "ms": "Ada bau pelik, kan?"
+          }
+        },
+        {
+          "text": "この {薬|くすり}‿は {変|へん}‿な {味|あじ}‿が します。",
+          "meaning": {
+            "en": "This medicine tastes odd.",
+            "ja": "薬を飲んだばかりです",
+            "ms": "Ubat ini rasanya pelik."
+          }
+        },
+        {
+          "text": "{息|いき}‿を すると、{胸|むね}‿で {音|おと}‿が します。",
+          "meaning": {
+            "en": "When I breathe, there is a sound in my chest.",
+            "ja": "医者に説明します",
+            "ms": "Bila saya bernafas, ada bunyi di dada."
+          }
+        },
+        {
+          "text": "いい におい‿が して、おなか‿が すきました。",
+          "meaning": {
+            "en": "It smelled good, and I got hungry.",
+            "ja": "肉を焼いています",
+            "ms": "Baunya sedap, saya pun lapar."
+          }
+        },
+        {
+          "text": "{少|すこ}し {寒|さむ}い {感|かん}じ‿が します。",
+          "meaning": {
+            "en": "I feel a bit cold.",
+            "ja": "熱が出る前です",
+            "ms": "Saya rasa sedikit sejuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f05",
+      "pattern": "___たびに、___。",
+      "sentences": [
+        {
+          "text": "せき‿を する たび‿に、{胸|むね}‿が {痛|いた}い‿です。",
+          "meaning": {
+            "en": "My chest hurts every time I cough.",
+            "ja": "症状を話します",
+            "ms": "Setiap kali batuk, dada saya sakit."
+          }
+        },
+        {
+          "text": "{健康診断|けんこうしんだん}‿を {受|う}ける たび‿に、{体重|たいじゅう}‿の こと‿を {言|い}われます。",
+          "meaning": {
+            "en": "Every time I have a check-up, they mention my weight.",
+            "ja": "友だちと笑いながら話します",
+            "ms": "Setiap kali pemeriksaan kesihatan, berat badan saya disebut."
+          }
+        },
+        {
+          "text": "{母|はは}‿は {電話|でんわ}する たび‿に、「ちゃんと {食|た}べて いる？」と {聞|き}きます。",
+          "meaning": {
+            "en": "Every time my mother calls, she asks if I'm eating properly.",
+            "ja": "一人暮らしの人の話です",
+            "ms": "Setiap kali menelefon, ibu bertanya sama ada saya makan betul-betul."
+          }
+        },
+        {
+          "text": "{階段|かいだん}‿を {歩|ある}く たび‿に、{膝|ひざ}‿が {痛|いた}い‿んです。",
+          "meaning": {
+            "en": "My knee hurts every time I climb the stairs.",
+            "ja": "医者に相談します",
+            "ms": "Setiap kali naik tangga, lutut saya sakit."
+          }
+        },
+        {
+          "text": "{旅行|りょこう}‿の たび‿に、おなか‿を {壊|こわ}します。",
+          "meaning": {
+            "en": "I get an upset stomach on every trip.",
+            "ja": "旅行の前に、薬を買います",
+            "ms": "Setiap kali melancong, perut saya meragam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f06",
+      "pattern": "___べきです。/ ___べきでは ありません。",
+      "sentences": [
+        {
+          "text": "{熱|ねつ}‿が ある‿なら、{休|やす}む‿べきです。",
+          "meaning": {
+            "en": "If you have a fever, you should rest.",
+            "ja": "同僚が会社に来ました",
+            "ms": "Kalau demam, patut berehat."
+          }
+        },
+        {
+          "text": "{痛|いた}み‿が {続|つづ}く‿なら、{病院|びょういん}‿へ {行|い}く‿べきですよ。",
+          "meaning": {
+            "en": "If the pain goes on, you ought to go to hospital.",
+            "ja": "友だちに強くすすめます",
+            "ms": "Kalau sakit berterusan, patut ke hospital."
+          }
+        },
+        {
+          "text": "{薬|くすり}‿を {自分|じぶん}‿で やめる‿べきでは ありません。",
+          "meaning": {
+            "en": "You should not stop the medicine on your own.",
+            "ja": "薬剤師が説明します",
+            "ms": "Tidak patut berhenti makan ubat sendiri."
+          }
+        },
+        {
+          "text": "もっと {早|はや}く {相談|そうだん}する‿べきでした。",
+          "meaning": {
+            "en": "I should have asked for advice sooner.",
+            "ja": "病気がひどくなった後です",
+            "ms": "Saya sepatutnya berbincang lebih awal."
+          }
+        },
+        {
+          "text": "{人|ひと}‿の {体|からだ}‿の こと‿を {笑|わら}う‿べきでは ありません。",
+          "meaning": {
+            "en": "You should not laugh at people's bodies.",
+            "ja": "子どもに教えます",
+            "ms": "Tidak patut mentertawakan tubuh orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f07",
+      "pattern": "___{代|か}わりに、___。",
+      "sentences": [
+        {
+          "text": "ケーキ‿の {代|か}わりに、{果物|くだもの}‿を {食|た}べて います。",
+          "meaning": {
+            "en": "I eat fruit in place of cake.",
+            "ja": "痩せるための工夫です",
+            "ms": "Saya makan buah sebagai ganti kek."
+          }
+        },
+        {
+          "text": "バス‿に {乗|の}る {代|か}わりに、{歩|ある}いて {通勤|つうきん}して います。",
+          "meaning": {
+            "en": "I walk to work in place of taking the bus.",
+            "ja": "運動不足をなくす方法です",
+            "ms": "Saya berjalan ke tempat kerja, bukan naik bas."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {母|はは}‿の {代|か}わりに、わたし‿が {病院|びょういん}‿へ {来|き}ました。",
+          "meaning": {
+            "en": "I've come to the hospital today in my mother's place.",
+            "ja": "受付で言います",
+            "ms": "Hari ini saya datang ke hospital bagi pihak ibu."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿に {働|はたら}いた {代|か}わりに、{今日|きょう} {休|やす}みます。",
+          "meaning": {
+            "en": "I worked on Sunday, so I'm taking today off.",
+            "ja": "同僚に説明します",
+            "ms": "Saya bekerja Ahad, jadi hari ini saya cuti ganti."
+          }
+        },
+        {
+          "text": "コーヒー‿の {代|か}わりに、お{茶|ちゃ}‿を {飲|の}む‿ように しました。",
+          "meaning": {
+            "en": "I've switched to tea in place of coffee.",
+            "ja": "よく眠れるようになりました",
+            "ms": "Saya minum teh sebagai ganti kopi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c22-f08",
+      "pattern": "___らしいです。",
+      "sentences": [
+        {
+          "text": "この {薬|くすり}‿は よく {効|き}く‿らしいです。",
+          "meaning": {
+            "en": "I hear this medicine works well.",
+            "ja": "友だちから聞きました",
+            "ms": "Dengarnya ubat ini mujarab."
+          }
+        },
+        {
+          "text": "インフルエンザ‿が {増|ふ}えて いる‿らしいですよ。",
+          "meaning": {
+            "en": "I hear flu is on the rise.",
+            "ja": "ニュースで見ました",
+            "ms": "Dengarnya influenza semakin banyak."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿は {来週|らいしゅう} {入院|にゅういん}する‿らしいです。",
+          "meaning": {
+            "en": "I hear the head is going into hospital next week.",
+            "ja": "会社のうわさです",
+            "ms": "Dengarnya ketua jabatan akan masuk hospital minggu depan."
+          }
+        },
+        {
+          "text": "あ‿の {病院|びょういん}‿の {先生|せんせい}‿は {親切|しんせつ}‿らしいです。",
+          "meaning": {
+            "en": "They say the doctors at that hospital are kind.",
+            "ja": "病院を探しています",
+            "ms": "Katanya doktor di hospital itu baik hati."
+          }
+        },
+        {
+          "text": "{笑|わら}う‿と、{体|からだ}‿に いい‿らしいです。",
+          "meaning": {
+            "en": "They say laughing is good for you.",
+            "ja": "本で読みました",
+            "ms": "Katanya ketawa baik untuk badan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "After the check-up",
+      "ja": "健康診断の後で",
+      "ms": "Selepas pemeriksaan kesihatan"
+    },
+    "lines": [
+      {
+        "id": "ja-c22-s01",
+        "speaker": "{医師|いし}",
+        "text": "ラジさん、{健康診断|けんこうしんだん}‿の {結果|けっか}‿が {出|で}ました。{去年|きょねん}‿より {体重|たいじゅう}‿が {4キロ|よんキロ} {増|ふ}えました‿ね。",
+        "meaning": {
+          "en": "Raj, your check-up results are in. You've put on four kilos since last year.",
+          "ms": "Encik Raj, keputusan pemeriksaan sudah ada. Berat badan naik empat kilo berbanding tahun lepas."
+        }
+      },
+      {
+        "id": "ja-c22-s02",
+        "speaker": "ラジ",
+        "text": "はい。{受|う}ける たび‿に、{増|ふ}えて いる‿んです。{最近|さいきん}‿は {体|からだ}‿も だるくて。",
+        "meaning": {
+          "en": "Yes. It goes up every time I have one. And lately I feel sluggish too.",
+          "ms": "Ya. Setiap kali diperiksa, berat saya naik. Badan pun lesu kebelakangan ini."
+        },
+        "wrong": [
+          {
+            "text": "はい。{受|う}けた たび‿に、{増|ふ}えて いる‿んです。",
+            "why": {
+              "en": "たびに follows the dictionary form: {受|う}ける たびに.",
+              "ja": "「たびに」の前は辞書の形です。",
+              "ms": "たびに selepas bentuk kamus: {受|う}ける たびに."
+            }
+          },
+          {
+            "text": "はい。{受|う}ける たび‿に、{減|へ}って いる‿んです。",
+            "why": {
+              "en": "The doctor has just said it went up.",
+              "ja": "医者は「増えた」と言いました。",
+              "ms": "Doktor baru berkata beratnya naik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s03",
+        "speaker": "{医師|いし}",
+        "text": "{普段|ふだん}、どんな {生活|せいかつ}‿を して います‿か。",
+        "meaning": {
+          "en": "What is your everyday life like?",
+          "ms": "Bagaimanakah kehidupan harian anda?"
+        },
+        "wrong": [
+          {
+            "text": "{普段|ふだん}、どんな {患者|かんじゃ}‿を して います‿か。",
+            "why": {
+              "en": "{患者|かんじゃ} is a patient, a person.",
+              "ja": "「患者」は人です。",
+              "ms": "{患者|かんじゃ} ialah pesakit."
+            }
+          },
+          {
+            "text": "いつか、どんな {生活|せいかつ}‿を して います‿か。",
+            "why": {
+              "en": "いつか is some day, not usually.",
+              "ja": "「いつか」は、いつかわからない時です。",
+              "ms": "いつか ialah suatu hari nanti."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s04",
+        "speaker": "ラジ",
+        "text": "{残業|ざんぎょう}‿が {多|おお}くて、{食事|しょくじ}‿の {時間|じかん}‿が {不規則|ふきそく}‿です。{夜|よる} {遅|おそ}く {食|た}べて、そのまま {寝|ね}て しまいます。",
+        "meaning": {
+          "en": "I do a lot of overtime, and my meal times are irregular. I eat late and go straight to bed.",
+          "ms": "Saya banyak kerja lebih masa dan waktu makan tidak teratur. Saya makan lewat dan terus tidur."
+        },
+        "wrong": [
+          {
+            "text": "{残業|ざんぎょう}‿が {多|おお}くて、{食事|しょくじ}‿の {時間|じかん}‿が {適度|てきど}‿です。",
+            "why": {
+              "en": "{適度|てきど} is just right. That would be no problem.",
+              "ja": "「適度」は、ちょうどいいことです。",
+              "ms": "{適度|てきど} ialah secukupnya."
+            }
+          },
+          {
+            "text": "{夜|よる} {遅|おそ}く {食|た}べて、そのまま {起|お}きて しまいます。",
+            "why": {
+              "en": "After eating late he sleeps; that is the trouble.",
+              "ja": "食べて、すぐ寝ることが問題です。",
+              "ms": "Dia makan lewat lalu tidur; itulah masalahnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s05",
+        "speaker": "{医師|いし}",
+        "text": "{血圧|けつあつ}‿も {少|すこ}し {高|たか}い‿ですから、{塩分|えんぶん}‿を {控|ひか}える‿ように して ください。{運動|うんどう}‿は して います‿か。",
+        "meaning": {
+          "en": "Your blood pressure is a little high too, so please try to cut down on salt. Do you get any exercise?",
+          "ms": "Tekanan darah pun tinggi sedikit, jadi cuba kurangkan garam. Ada bersenam?"
+        },
+        "wrong": [
+          {
+            "text": "{血圧|けつあつ}‿も {少|すこ}し {高|たか}い‿ですから、{塩分|えんぶん}‿を {増|ふ}やす‿ように して ください。",
+            "why": {
+              "en": "More salt is the wrong way.",
+              "ja": "塩分を増やすと、よくないです。",
+              "ms": "Lebih banyak garam ialah cara yang salah."
+            }
+          },
+          {
+            "text": "{塩分|えんぶん}‿を {控|ひか}えて いる‿ように して ください。",
+            "why": {
+              "en": "Use the dictionary form: {控|ひか}えるように.",
+              "ja": "辞書の形を使います：控えるように。",
+              "ms": "Guna bentuk kamus: {控|ひか}えるように."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s06",
+        "speaker": "ラジ",
+        "text": "{全|まった}く して いません。ジム‿に {入|はい}りました‿が、{続|つづ}きませんでした。",
+        "meaning": {
+          "en": "None at all. I joined a gym, but I didn't keep it up.",
+          "ms": "Langsung tidak. Saya pernah masuk gim, tetapi tidak berterusan."
+        },
+        "wrong": [
+          {
+            "text": "{全|まった}く して います。",
+            "why": {
+              "en": "{全|まった}く in this sense needs ない.",
+              "ja": "この「全く」の後は「ない」です。",
+              "ms": "{全|まった}く di sini perlukan ない."
+            }
+          },
+          {
+            "text": "ジム‿に {入|はい}りました‿が、{治|なお}りませんでした。",
+            "why": {
+              "en": "{治|なお}る is for illness.",
+              "ja": "「治る」は病気に使います。",
+              "ms": "{治|なお}る untuk penyakit."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s07",
+        "speaker": "{医師|いし}",
+        "text": "{急|きゅう}に たくさん する {必要|ひつよう}‿は ありません‿よ。バス‿の {代|か}わりに {歩|ある}く‿とか、{少|すこ}しずつ {始|はじ}めましょう。",
+        "meaning": {
+          "en": "There's no need to do a lot all at once. Start little by little: walk in place of the bus, for example.",
+          "ms": "Tak perlu buat banyak sekali gus. Mulakan sedikit demi sedikit: berjalan sebagai ganti bas, misalnya."
+        },
+        "wrong": [
+          {
+            "text": "バス‿の たび‿に {歩|ある}く‿とか、{少|すこ}しずつ {始|はじ}めましょう。",
+            "why": {
+              "en": "“In place of” is {代|か}わりに.",
+              "ja": "「バスじゃなくて」は「代わりに」です。",
+              "ms": "“Sebagai ganti” ialah {代|か}わりに."
+            }
+          },
+          {
+            "text": "{急|きゅう}に たくさん する‿べきです。",
+            "why": {
+              "en": "That is the opposite of little by little.",
+              "ja": "「少しずつ」と反対です。",
+              "ms": "Itu bertentangan dengan sedikit demi sedikit."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s08",
+        "speaker": "ラジ",
+        "text": "わかりました。それから、せき‿が {出|で}る‿と、{胸|むね}‿で {変|へん}‿な {音|おと}‿が する‿んです。",
+        "meaning": {
+          "en": "I see. Also, when I cough, there's a strange sound in my chest.",
+          "ms": "Baik. Satu lagi, bila batuk, ada bunyi pelik di dada."
+        },
+        "wrong": [
+          {
+            "text": "{胸|むね}‿で {変|へん}‿な {音|おと}‿を する‿んです。",
+            "why": {
+              "en": "A sound, a smell or a taste takes が: {音|おと}が します.",
+              "ja": "音、におい、味は「がします」です。",
+              "ms": "Bunyi, bau atau rasa mengambil が: {音|おと}が します."
+            }
+          },
+          {
+            "text": "{胸|むね}‿で {変|へん}‿な {味|あじ}‿が する‿んです。",
+            "why": {
+              "en": "You hear a chest; you don't taste it.",
+              "ja": "胸は「音」です。",
+              "ms": "Dada didengar, bukan dirasa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s09",
+        "speaker": "{医師|いし}",
+        "text": "いつごろ‿から {出|で}{始|はじ}めました‿か。",
+        "meaning": {
+          "en": "When did it start?",
+          "ms": "Bila ia bermula?"
+        },
+        "wrong": [
+          {
+            "text": "いつごろ‿から {出|で}{終|お}わりました‿か。",
+            "why": {
+              "en": "He is still coughing. For a start: {出|で}{始|はじ}めました.",
+              "ja": "せきは、まだ続いています。",
+              "ms": "Dia masih batuk. Untuk permulaan: {出|で}{始|はじ}めました."
+            }
+          },
+          {
+            "text": "いつごろ‿まで {出|で}{始|はじ}めました‿か。",
+            "why": {
+              "en": "A start goes with から.",
+              "ja": "始まりは「から」です。",
+              "ms": "Permulaan guna から."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s10",
+        "speaker": "ラジ",
+        "text": "{二|に}{週間|しゅうかん} ぐらい {前|まえ}‿からです。すぐ {治|なお}る‿と {思|おも}って、だれ‿にも {言|い}いませんでした。",
+        "meaning": {
+          "en": "About two weeks ago. I thought it would soon go, so I told nobody.",
+          "ms": "Kira-kira dua minggu lalu. Saya ingat cepat baik, jadi saya tak beritahu sesiapa."
+        },
+        "wrong": [
+          {
+            "text": "{二|に}{週間|しゅうかん} ぐらい {前|まえ}‿までです。",
+            "why": {
+              "en": "まで says it is over. It is still going on: {前|まえ}から.",
+              "ja": "昔のことですから「前から」です。",
+              "ms": "Ia bermula dahulu: {前|まえ}から."
+            }
+          },
+          {
+            "text": "すぐ {治|なお}る‿と {思|おも}って、もう {治|なお}りました。",
+            "why": {
+              "en": "It has not gone; he is here about it.",
+              "ja": "まだ治っていません。",
+              "ms": "Belum baik; sebab itu dia datang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c22-s11",
+        "speaker": "{医師|いし}",
+        "text": "{長|なが}く {続|つづ}く‿なら、{早|はや}く {病院|びょういん}‿へ {来|く}る‿べきですよ。{今日|きょう}、{検査|けんさ}‿を して おきましょう。",
+        "meaning": {
+          "en": "If it goes on that long, you should come sooner. Let's run some tests today.",
+          "ms": "Kalau berterusan begitu, patut datang lebih awal. Mari buat ujian hari ini."
+        },
+        "wrong": [
+          {
+            "text": "{長|なが}く {続|つづ}く‿なら、{病院|びょういん}‿へ {来|く}る‿べきでは ありません‿よ。",
+            "why": {
+              "en": "That tells him not to come.",
+              "ja": "来ないで、という意味になります。",
+              "ms": "Itu menyuruhnya jangan datang."
+            }
+          },
+          {
+            "text": "{今日|きょう}、{検査|けんさ}‿を して しまいました‿か。",
+            "why": {
+              "en": "The tests have not been done yet.",
+              "ja": "検査は、まだこれからです。",
+              "ms": "Ujian belum dibuat."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c22-004",
+      "ja-c22-005",
+      "ja-c22-009",
+      "ja-c22-010",
+      "ja-c22-011",
+      "ja-c22-012",
+      "ja-c22-014",
+      "ja-c22-019",
+      "ja-c22-025",
+      "ja-c22-026",
+      "ja-c22-033",
+      "ja-c22-035",
+      "ja-c22-037",
+      "ja-c22-040",
+      "ja-c22-047",
+      "ja-c22-051",
+      "ja-c22-052",
+      "ja-c22-055",
+      "ja-c22-056",
+      "ja-c22-062",
+      "ja-c22-064",
+      "ja-c22-066",
+      "ja-c22-078",
+      "ja-c22-080",
+      "ja-c22-081",
+      "ja-c22-085",
+      "ja-c22-087",
+      "ja-c22-090",
+      "ja-c22-091",
+      "ja-c22-092",
+      "ja-c22-094",
+      "ja-c22-095",
+      "ja-c22-096",
+      "ja-c22-098",
+      "ja-c22-100",
+      "ja-c22-105",
+      "ja-c22-107",
+      "ja-c22-108",
+      "ja-c22-111",
+      "ja-c22-113",
+      "ja-c22-114",
+      "ja-c22-120",
+      "ja-c22-121",
+      "ja-c22-123",
+      "ja-c22-125",
+      "ja-c22-126",
+      "ja-c22-128",
+      "ja-c22-129"
+    ],
+    "patterns": [
+      "ja-c22-f01",
+      "ja-c22-f02",
+      "ja-c22-f03",
+      "ja-c22-f04",
+      "ja-c22-f05",
+      "ja-c22-f06",
+      "ja-c22-f08"
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g29",
+ "chapter": 29,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Read a short news report and answer who, where, when and what.",
+   "ja": "短いニュースを読んで、だれが、どこで、いつ、何を、に答える。",
+   "ms": "Membaca berita pendek dan menjawab siapa, di mana, bila dan apa."
+  },
+  {
+   "en": "Turn a である text into spoken です and ます.",
+   "ja": "「である」の文を、話す言葉にする。",
+   "ms": "Menukar teks である kepada bahasa lisan."
+  },
+  {
+   "en": "Check a rumour with three questions.",
+   "ja": "三つの質問で、うわさを確かめる。",
+   "ms": "Menyemak khabar angin dengan tiga soalan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{嘘|うそ}‿である。たばこ‿と みられます。",
+   "patterns": [
+    "f01",
+    "f02"
+   ],
+   "qa": [
+    {
+     "a": "{首都|しゅと}‿は どこ‿ですか。",
+     "b": "{日本|にほん}‿の {首都|しゅと}‿は {東京|とうきょう}‿である。"
+    },
+    {
+     "a": "{原因|げんいん}‿は {何|なん}‿ですか。",
+     "b": "たばこ‿と みられて います。"
+    },
+    {
+     "a": "お{寺|てら}‿は いつ できました‿か。",
+     "b": "{800年|はっぴゃくねん}{前|まえ}‿に できた‿と されて います。"
+    }
+   ],
+   "note": {
+    "en": "Give a three-line です text. Learners rewrite it with «である», then read it aloud like a newsreader.",
+    "ja": "三つの文を「である」に変えて、アナウンサーのように読みます。",
+    "ms": "Tukar tiga ayat kepada «である», kemudian baca seperti pembaca berita."
+   },
+   "watch": {
+    "en": "‹{嘘|うそ}だである› is a double ending.",
+    "ja": "「だ」と「である」は、いっしょに使いません。",
+    "ms": "‹{嘘|うそ}だである› ialah akhiran berganda."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{大雨|おおあめ}‿により、{都市|とし}‿における、{政府|せいふ}‿に{対|たい}して",
+   "patterns": [
+    "f03",
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "どうして {電車|でんしゃ}‿が {止|と}まりました‿か。",
+     "b": "{大雨|おおあめ}‿により {止|と}まりました。"
+    },
+    {
+     "a": "{会議|かいぎ}‿は どこ‿で あります‿か。",
+     "b": "{首都|しゅと}‿において {開|ひら}かれます。"
+    },
+    {
+     "a": "{市|し}‿は だれ‿に {支援|しえん}‿を {求|もと}めました‿か。",
+     "b": "{政府|せいふ}‿に{対|たい}して {求|もと}めました。"
+    }
+   ],
+   "note": {
+    "en": "Cut up a headline. Learners put «により», «において» or «に{対|たい}して» back in.",
+    "ja": "見出しから「により」「において」「に対して」を取って、戻させます。",
+    "ms": "Buang «により», «において» atau «に{対|たい}して» daripada tajuk; murid mengisinya semula."
+   },
+   "watch": {
+    "en": "Before a noun the ending changes: «による», «における», «に{対|たい}する».",
+    "ja": "名詞の前では形が変わります：「による」「における」「に対する」。",
+    "ms": "Sebelum kata nama: «による», «における», «に{対|たい}する»."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{中止|ちゅうし}との ことです。{待|ま}つ ほか ありません。",
+   "patterns": [
+    "f06",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{会議|かいぎ}‿は あります‿か。",
+     "b": "{中止|ちゅうし}との ことです。"
+    },
+    {
+     "a": "{列車|れっしゃ}‿は {動|うご}きます‿か。",
+     "b": "{夕方|ゆうがた}‿まで {動|うご}かないという ことです。"
+    },
+    {
+     "a": "どう します‿か。",
+     "b": "{待|ま}つ ほか ありません。"
+    }
+   ],
+   "note": {
+    "en": "Pass a message down the row; the last learner reports it with «との ことです».",
+    "ja": "伝言を順番に伝えます。最後の人が「とのことです」で報告します。",
+    "ms": "Sampaikan pesanan; murid terakhir melaporkannya dengan «との ことです»."
+   },
+   "watch": {
+    "en": "Not for your own plans: ‹わたしは {休|やす}むとの ことです› is odd.",
+    "ja": "自分のことには使いません。",
+    "ms": "Bukan untuk rancangan sendiri."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "{水|みず}‿が {増|ふ}え、{橋|はし}‿が {崩|くず}れた。{忘|わす}れて‿は なりません。",
+   "patterns": [
+    "f07",
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{何|なに}‿が ありました‿か。",
+     "b": "{水|みず}‿が {増|ふ}え、{橋|はし}‿が {崩|くず}れました。"
+    },
+    {
+     "a": "{警察|けいさつ}‿は {何|なに}‿を しました‿か。",
+     "b": "{男性|だんせい}‿を {逮捕|たいほ}し、{話|はなし}‿を {聞|き}いて います。"
+    },
+    {
+     "a": "うわさ‿を {送|おく}って‿も いい‿ですか。",
+     "b": "{確|たし}かめないで {広|ひろ}めて‿は なりません。"
+    }
+   ],
+   "note": {
+    "en": "Tell yesterday in one long sentence, joining with the ます form only.",
+    "ja": "昨日のことを、「ます」を取った形だけでつないで話します。",
+    "ms": "Ceritakan semalam dalam satu ayat panjang, sambung dengan bentuk ます sahaja."
+   },
+   "watch": {
+    "en": "‹{増|ふ}えて、…› is speech and ‹{増|ふ}え、…› is writing; both are right.",
+    "ja": "「増えて」は話す言葉、「増え」は書く言葉です。",
+    "ms": "‹{増|ふ}えて› lisan, ‹{増|ふ}え› tulisan; kedua-duanya betul."
+   },
+   "drill": "d"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "ひがい / ひなん",
+   "lines": [
+    "{被害|ひがい}‿が {広|ひろ}がり、{避難|ひなん}‿が {始|はじ}まりました。"
+   ],
+   "note": {
+    "en": "Damage and evacuation: listen for が and な.",
+    "ja": "「が」と「な」を聞き分けます。",
+    "ms": "Kerosakan dan pemindahan: dengar が dan な."
+   }
+  },
+  {
+   "focus": "じけん / じこ",
+   "lines": [
+    "{事件|じけん}‿ですか、{事故|じこ}‿ですか。"
+   ],
+   "note": {
+    "en": "The police ask exactly this when you ring 110.",
+    "ja": "110番に電話すると、こう聞かれます。",
+    "ms": "Polis bertanya begini apabila anda menelefon 110."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A reporter speaks to a woman at a school after the flood.",
+   "ja": "洪水の後、学校で、記者が女性に取材しています。",
+   "ms": "Seorang wartawan mewawancara seorang wanita di sekolah selepas banjir."
+  },
+  "lines": [
+   {
+    "who": "{記者|きしゃ}",
+    "text": "{大変|たいへん}‿な とき‿に すみません。{昨日|きのう}‿の {状況|じょうきょう}‿を {教|おし}えて いただけませんか。"
+   },
+   {
+    "who": "{女性|じょせい}",
+    "text": "はい。{夜中|よなか}‿に {警報|けいほう}‿が [[{鳴|な}り]]、すぐ‿に {起|お}きました。"
+   },
+   {
+    "who": "{記者|きしゃ}",
+    "text": "その とき‿は もう、{水|みず}‿が {来|き}て いました‿か。"
+   },
+   {
+    "who": "{女性|じょせい}",
+    "text": "ええ。{玄関|げんかん}‿まで {来|き}て いた‿ので、{二|に}{階|かい}‿へ {上|あ}がる [[ほか]] ありませんでした。"
+   },
+   {
+    "who": "{記者|きしゃ}",
+    "text": "{何時|なんじ}{間|あいだ} {待|ま}ちました‿か。"
+   },
+   {
+    "who": "{女性|じょせい}",
+    "text": "{三|さん}{時間|じかん}‿です。{消防隊|しょうぼうたい}‿の {人|ひと}‿が、{船|ふね}‿で {救|すく}って くれました。"
+   },
+   {
+    "who": "{記者|きしゃ}",
+    "text": "{市|し}‿の {対応|たいおう}‿[[に{対|たい}して]]、{何|なに}か {言|い}いたい こと‿は あります‿か。"
+   },
+   {
+    "who": "{女性|じょせい}",
+    "text": "{五|ご}{年|ねん}{前|まえ}‿も {大雨|おおあめ}‿[[により]] {橋|はし}‿が {崩|くず}れました。{同|おな}じ こと‿を {繰|く}り{返|かえ}して‿は [[なりません]]。"
+   },
+   {
+    "who": "{記者|きしゃ}",
+    "text": "{今|いま}、いちばん {必要|ひつよう}‿な ものは {何|なん}‿ですか。"
+   },
+   {
+    "who": "{女性|じょせい}",
+    "text": "{水|みず}‿です。{断水|だんすい}‿は、あ‿と {三日|みっか} {続|つづ}くとの [[ことです]]。"
+   }
+  ],
+  "change": {
+   "en": "Change it: the woman is angry with the reporter. How does he answer?",
+   "ja": "条件を変える：女性は、記者に怒っている。",
+   "ms": "Ubah: wanita itu marah kepada wartawan. Bagaimana dia menjawab?"
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a reporter. Ask five questions about an accident you did not see.",
+   "ja": "記者。事故について、五つ質問する。",
+   "ms": "Anda wartawan. Tanya lima soalan tentang kemalangan yang tidak anda lihat."
+  },
+  "b": {
+   "en": "You saw the accident. Say what you saw, and what you only heard.",
+   "ja": "事故を見た人。見たことと、聞いただけのことを分けて話す。",
+   "ms": "Anda melihat kemalangan itu. Bezakan yang dilihat dengan yang hanya didengar."
+  },
+  "after": {
+   "en": "The reporter reads the news to the class in three sentences.",
+   "ja": "記者は、三つの文でクラスにニュースを伝える。",
+   "ms": "Wartawan membacakan berita dalam tiga ayat."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write a news report about something at your school or office, in the である style. (eight sentences)",
+   "ja": "学校や会社の出来事を、「である」の形で記事にする（8文）。",
+   "ms": "Tulis laporan berita tentang sekolah atau pejabat anda dalam gaya である. (lapan ayat)"
+  },
+  "model": "{昨日|きのう}‿の {午後|ごご} {3時|さんじ}ごろ、{会社|かいしゃ}‿の {三|さん}{階|かい}‿において {小|ちい}さい {火災|かさい}‿が {起|お}こった。{原因|げんいん}‿は、{古|ふる}い {コピー機|コピーき}‿と みられる。{社員|しゃいん}‿が すぐ‿に {気|き}づき、{火|ひ}‿を {消|け}した‿ので、{被害|ひがい}‿は {少|すく}なかった。けが{人|にん}‿は いない。しかし、{警報|けいほう}‿は {鳴|な}らなかったとの こと‿である。{二|に}{年|ねん}{前|まえ}‿の {訓練|くんれん}でも、{同|おな}じ {問題|もんだい}‿が {見|み}つかって いた。{社長|しゃちょう}‿は {社員|しゃいん}‿に{対|たい}して、「みなさん‿に {謝|あやま}りたい」と {話|はな}した。{安全|あんぜん}‿の {問題|もんだい}‿を {忘|わす}れて‿は ならない‿のである。"
+ },
+ "test": [
+  {
+   "prompt": "{昨日|きのう}‿の {雨|あめ}‿は、{十|じゅう}{年|ねん}‿で {最|もっと}も ひどい もの___った。",
+   "answer": "であ"
+  },
+  {
+   "prompt": "{火災|かさい}‿の {原因|げんいん}‿は、たばこ‿と ___。",
+   "answer": "みられます"
+  },
+  {
+   "prompt": "{会議|かいぎ}‿は、{首都|しゅと}‿に___ {開|ひら}かれます。",
+   "answer": "おいて"
+  },
+  {
+   "prompt": "{台風|たいふう}‿___ {被害|ひがい}‿が {広|ひろ}がって います。",
+   "answer": "による"
+  },
+  {
+   "prompt": "{市|し}‿は、{政府|せいふ}‿に___ {支援|しえん}‿を {求|もと}めました。",
+   "answer": "{対|たい}して"
+  },
+  {
+   "prompt": "{会議|かいぎ}‿は {中止|ちゅうし}___ ことです。",
+   "answer": "との"
+  },
+  {
+   "prompt": "{川|かわ}‿の {水|みず}‿が {増|ふ}___、{橋|はし}‿が {崩|くず}れた。",
+   "answer": "え"
+  },
+  {
+   "prompt": "うわさ‿を、そのまま {広|ひろ}めて‿は ___。",
+   "answer": "なりません"
+  },
+  {
+   "prompt": "{電車|でんしゃ}‿が ない‿ので、{歩|ある}いて {帰|かえ}る ___ ありません。",
+   "answer": "ほか"
+  }
+ ],
+ "culture": {
+  "en": "Ring 110 for the police and 119 for a fire or an ambulance. The first question is «{事件|じけん}‿ですか、{事故|じこ}‿ですか», so know the two words before you need them.",
+  "ja": "警察は110番、火事と救急車は119番です。最初に「事件ですか、事故ですか」「火事ですか、救急ですか」と聞かれます。",
+  "ms": "Telefon 110 untuk polis dan 119 untuk bomba atau ambulans. Soalan pertama ialah «{事件|じけん}‿ですか、{事故|じこ}‿ですか»."
+ }
+}

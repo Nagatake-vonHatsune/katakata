@@ -1,0 +1,2209 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c25",
+  "chapter": 25,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{家族|かぞく}‿と {人間|にんげん}{関係|かんけい}",
+    "ja": "家族と人間関係",
+    "ms": "Keluarga dan perhubungan"
+  },
+  "can": {
+    "en": "Talk about how you were brought up, say what you want others to do, describe people's habits, and follow casual family talk.",
+    "ja": "子どものころのことや、相手にしてほしいこと、人の性格や癖について話し、家族の話し言葉を聞いてわかることができます。",
+    "ms": "Bercakap tentang cara anda dibesarkan, menyatakan apa yang anda mahu orang lain buat, menggambarkan sifat orang, dan memahami perbualan keluarga yang santai."
+  },
+  "cards": [
+    {
+      "id": "ja-c25-001",
+      "text": "お{父|とう}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "father, Dad",
+        "ja": "ほかの人の父、または、自分の父を呼ぶ言葉",
+        "ms": "ayah, bapa"
+      },
+      "near": [
+        "お{母|かあ}さん"
+      ]
+    },
+    {
+      "id": "ja-c25-002",
+      "text": "お{母|かあ}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "mother, Mum",
+        "ja": "ほかの人の母、または、自分の母を呼ぶ言葉",
+        "ms": "ibu, emak"
+      },
+      "near": [
+        "お{父|とう}さん"
+      ]
+    },
+    {
+      "id": "ja-c25-003",
+      "text": "お{兄|にい}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "older brother (someone's)",
+        "ja": "ほかの人の兄、または、兄を呼ぶ言葉",
+        "ms": "abang (orang lain)"
+      },
+      "near": [
+        "お{姉|ねえ}さん"
+      ]
+    },
+    {
+      "id": "ja-c25-004",
+      "text": "お{姉|ねえ}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "older sister (someone's)",
+        "ja": "ほかの人の姉、または、姉を呼ぶ言葉",
+        "ms": "kakak (orang lain)"
+      },
+      "near": [
+        "お{兄|にい}さん"
+      ]
+    },
+    {
+      "id": "ja-c25-005",
+      "text": "おじいさん",
+      "pos": "noun",
+      "meaning": {
+        "en": "grandfather; old man",
+        "ja": "父や母の父、または、年を取った男の人",
+        "ms": "datuk; lelaki tua"
+      },
+      "near": [
+        "おばあさん"
+      ]
+    },
+    {
+      "id": "ja-c25-006",
+      "text": "おばあさん",
+      "pos": "noun",
+      "meaning": {
+        "en": "grandmother; old woman",
+        "ja": "父や母の母、または、年を取った女の人",
+        "ms": "nenek; perempuan tua"
+      },
+      "near": [
+        "おじいさん"
+      ]
+    },
+    {
+      "id": "ja-c25-007",
+      "text": "ご{主人|しゅじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(someone's) husband",
+        "ja": "ほかの人の夫",
+        "ms": "suami (orang lain)"
+      },
+      "near": [
+        "{奥|おく}さん"
+      ]
+    },
+    {
+      "id": "ja-c25-008",
+      "text": "{奥|おく}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "(someone's) wife",
+        "ja": "ほかの人の妻",
+        "ms": "isteri (orang lain)"
+      },
+      "near": [
+        "ご{主人|しゅじん}"
+      ]
+    },
+    {
+      "id": "ja-c25-009",
+      "text": "{男性|だんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "man, male",
+        "ja": "「男の人」の、かたい言い方",
+        "ms": "lelaki"
+      },
+      "near": [
+        "{女性|じょせい}"
+      ]
+    },
+    {
+      "id": "ja-c25-010",
+      "text": "{女性|じょせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "woman, female",
+        "ja": "「女の人」の、かたい言い方",
+        "ms": "wanita"
+      },
+      "near": [
+        "{男性|だんせい}"
+      ]
+    },
+    {
+      "id": "ja-c25-011",
+      "text": "{男|おとこ}の{子|こ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "boy",
+        "ja": "男の、小さい人",
+        "ms": "budak lelaki"
+      },
+      "near": [
+        "{女|おんな}の{子|こ}"
+      ]
+    },
+    {
+      "id": "ja-c25-012",
+      "text": "{女|おんな}の{子|こ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "girl",
+        "ja": "女の、小さい人",
+        "ms": "budak perempuan"
+      },
+      "near": [
+        "{男|おとこ}の{子|こ}"
+      ]
+    },
+    {
+      "id": "ja-c25-013",
+      "text": "{彼|かれ}",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "he, him; boyfriend",
+        "ja": "あの男の人、または、付き合っている男の人",
+        "ms": "dia (lelaki); teman lelaki"
+      },
+      "near": [
+        "{彼女|かのじょ}"
+      ]
+    },
+    {
+      "id": "ja-c25-014",
+      "text": "{彼女|かのじょ}",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "she, her; girlfriend",
+        "ja": "あの女の人、または、付き合っている女の人",
+        "ms": "dia (perempuan); teman wanita"
+      },
+      "near": [
+        "{彼|かれ}"
+      ]
+    },
+    {
+      "id": "ja-c25-015",
+      "text": "あなた",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "you",
+        "ja": "相手のこと。名前を知っていれば、名前で呼ぶ",
+        "ms": "awak, anda"
+      },
+      "note": {
+        "en": "Use the name plus さん when you know it.",
+        "ja": "名前がわかるときは「〜さん」と言います。",
+        "ms": "Guna nama dan さん jika tahu."
+      }
+    },
+    {
+      "id": "ja-c25-016",
+      "text": "{僕|ぼく}",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "I, me (casual, mostly men)",
+        "ja": "男の人がよく使う「わたし」",
+        "ms": "saya, aku (santai, biasanya lelaki)"
+      }
+    },
+    {
+      "id": "ja-c25-017",
+      "text": "{人生|じんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life (one's whole life)",
+        "ja": "生まれてから死ぬまでのこと",
+        "ms": "kehidupan"
+      }
+    },
+    {
+      "id": "ja-c25-018",
+      "text": "{父親|ちちおや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "father",
+        "ja": "「父」と同じ。説明のときに使う",
+        "ms": "bapa"
+      },
+      "near": [
+        "{母親|ははおや}"
+      ]
+    },
+    {
+      "id": "ja-c25-019",
+      "text": "{母親|ははおや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mother",
+        "ja": "「母」と同じ。説明のときに使う",
+        "ms": "ibu"
+      },
+      "near": [
+        "{父親|ちちおや}"
+      ]
+    },
+    {
+      "id": "ja-c25-020",
+      "text": "{親|おや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "parent",
+        "ja": "父と母",
+        "ms": "ibu bapa"
+      }
+    },
+    {
+      "id": "ja-c25-021",
+      "text": "{親子|おやこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "parent and child",
+        "ja": "親と、その子ども",
+        "ms": "ibu bapa dan anak"
+      }
+    },
+    {
+      "id": "ja-c25-022",
+      "text": "{祖父|そふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) grandfather",
+        "ja": "自分の、父や母の父",
+        "ms": "datuk (saya)"
+      },
+      "near": [
+        "{祖母|そぼ}"
+      ]
+    },
+    {
+      "id": "ja-c25-023",
+      "text": "{祖母|そぼ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(my) grandmother",
+        "ja": "自分の、父や母の母",
+        "ms": "nenek (saya)"
+      },
+      "near": [
+        "{祖父|そふ}"
+      ]
+    },
+    {
+      "id": "ja-c25-024",
+      "text": "{孫|まご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grandchild",
+        "ja": "子どもの、子ども",
+        "ms": "cucu"
+      }
+    },
+    {
+      "id": "ja-c25-025",
+      "text": "おじ",
+      "pos": "noun",
+      "meaning": {
+        "en": "uncle",
+        "ja": "父や母の、兄や弟",
+        "ms": "bapa saudara"
+      },
+      "near": [
+        "おば"
+      ]
+    },
+    {
+      "id": "ja-c25-026",
+      "text": "おば",
+      "pos": "noun",
+      "meaning": {
+        "en": "aunt",
+        "ja": "父や母の、姉や妹",
+        "ms": "ibu saudara"
+      },
+      "near": [
+        "おじ"
+      ]
+    },
+    {
+      "id": "ja-c25-027",
+      "text": "いとこ",
+      "pos": "noun",
+      "meaning": {
+        "en": "cousin",
+        "ja": "おじやおばの子ども",
+        "ms": "sepupu"
+      }
+    },
+    {
+      "id": "ja-c25-028",
+      "text": "{親戚|しんせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "relative",
+        "ja": "おじ、おば、いとこなど",
+        "ms": "saudara-mara"
+      }
+    },
+    {
+      "id": "ja-c25-029",
+      "text": "{夫婦|ふうふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "married couple",
+        "ja": "結婚している二人",
+        "ms": "suami isteri"
+      }
+    },
+    {
+      "id": "ja-c25-030",
+      "text": "{長男|ちょうなん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eldest son",
+        "ja": "最初に生まれた男の子",
+        "ms": "anak lelaki sulung"
+      },
+      "near": [
+        "{長女|ちょうじょ}"
+      ]
+    },
+    {
+      "id": "ja-c25-031",
+      "text": "{長女|ちょうじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eldest daughter",
+        "ja": "最初に生まれた女の子",
+        "ms": "anak perempuan sulung"
+      },
+      "near": [
+        "{長男|ちょうなん}"
+      ]
+    },
+    {
+      "id": "ja-c25-032",
+      "text": "{末|すえ}っ{子|こ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "youngest child",
+        "ja": "兄弟の、いちばん下の子",
+        "ms": "anak bongsu"
+      }
+    },
+    {
+      "id": "ja-c25-033",
+      "text": "{年|とし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "age; year",
+        "ja": "生まれてから、何年か",
+        "ms": "umur; tahun"
+      },
+      "note": {
+        "en": "{年|とし}を {取|と}ります: grow older.",
+        "ja": "「年を取ります」とよく言います。",
+        "ms": "{年|とし}を {取|と}ります: menjadi tua."
+      }
+    },
+    {
+      "id": "ja-c25-034",
+      "text": "{双子|ふたご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "twins",
+        "ja": "同じ日に生まれた、二人の兄弟",
+        "ms": "kembar"
+      }
+    },
+    {
+      "id": "ja-c25-035",
+      "text": "{若者|わかもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "young people",
+        "ja": "若い人",
+        "ms": "anak muda"
+      }
+    },
+    {
+      "id": "ja-c25-036",
+      "text": "{年上|としうえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "older (than someone)",
+        "ja": "自分より年が多いこと",
+        "ms": "lebih tua"
+      },
+      "near": [
+        "{年下|としした}"
+      ]
+    },
+    {
+      "id": "ja-c25-037",
+      "text": "{年下|としした}",
+      "pos": "noun",
+      "meaning": {
+        "en": "younger (than someone)",
+        "ja": "自分より年が少ないこと",
+        "ms": "lebih muda"
+      },
+      "near": [
+        "{年上|としうえ}"
+      ]
+    },
+    {
+      "id": "ja-c25-038",
+      "text": "{先祖|せんぞ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ancestor",
+        "ja": "ずっと昔の、自分の家族",
+        "ms": "nenek moyang"
+      }
+    },
+    {
+      "id": "ja-c25-039",
+      "text": "{家庭|かてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "home, family",
+        "ja": "家族がいっしょに生活する所",
+        "ms": "rumah tangga"
+      }
+    },
+    {
+      "id": "ja-c25-040",
+      "text": "{家事|かじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "housework",
+        "ja": "掃除や洗濯や料理など、家の仕事",
+        "ms": "kerja rumah"
+      }
+    },
+    {
+      "id": "ja-c25-041",
+      "text": "{子育|こそだ}て",
+      "pos": "noun",
+      "meaning": {
+        "en": "bringing up children",
+        "ja": "子どもを大きくすること",
+        "ms": "membesarkan anak"
+      },
+      "note": {
+        "en": "Add します: {子育|こそだ}てします.",
+        "ja": "「{子育|こそだ}てします」と使います。",
+        "ms": "Tambah します: {子育|こそだ}てします."
+      }
+    },
+    {
+      "id": "ja-c25-042",
+      "text": "{離婚|りこん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "divorce",
+        "ja": "結婚をやめること",
+        "ms": "perceraian"
+      },
+      "note": {
+        "en": "Add します: {離婚|りこん}します.",
+        "ja": "「{離婚|りこん}します」と使います。",
+        "ms": "Tambah します: {離婚|りこん}します."
+      }
+    },
+    {
+      "id": "ja-c25-043",
+      "text": "{恋人|こいびと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sweetheart, partner",
+        "ja": "お互いに好きな人",
+        "ms": "kekasih"
+      }
+    },
+    {
+      "id": "ja-c25-044",
+      "text": "{愛|あい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "love",
+        "ja": "人を大切に思う気持ち",
+        "ms": "kasih sayang"
+      }
+    },
+    {
+      "id": "ja-c25-045",
+      "text": "{仲|なか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "relationship, how people get on",
+        "ja": "人と人の関係",
+        "ms": "hubungan (sesama orang)"
+      },
+      "note": {
+        "en": "{仲|なか}が いい: they get on well.",
+        "ja": "「仲がいい」「仲が悪い」とよく言います。",
+        "ms": "{仲|なか}が いい: mereka rapat."
+      }
+    },
+    {
+      "id": "ja-c25-046",
+      "text": "{仲直|なかなお}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "making up (after a quarrel)",
+        "ja": "けんかの後、また仲よくなること",
+        "ms": "berbaik semula"
+      },
+      "note": {
+        "en": "Add します: {仲直|なかなお}りします.",
+        "ja": "「{仲直|なかなお}りします」と使います。",
+        "ms": "Tambah します: {仲直|なかなお}りします."
+      }
+    },
+    {
+      "id": "ja-c25-047",
+      "text": "けんか",
+      "pos": "noun",
+      "meaning": {
+        "en": "quarrel, fight",
+        "ja": "怒って、悪いことを言い合うこと",
+        "ms": "pergaduhan"
+      },
+      "note": {
+        "en": "Add します: けんかします.",
+        "ja": "「けんかします」と使います。",
+        "ms": "Tambah します: けんかします."
+      }
+    },
+    {
+      "id": "ja-c25-048",
+      "text": "{言|い}い{訳|わけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "excuse",
+        "ja": "自分は悪くないと、理由を言うこと",
+        "ms": "alasan"
+      },
+      "note": {
+        "en": "Add します: {言|い}い{訳|わけ}します.",
+        "ja": "「{言|い}い{訳|わけ}します」と使います。",
+        "ms": "Tambah します: {言|い}い{訳|わけ}します."
+      }
+    },
+    {
+      "id": "ja-c25-049",
+      "text": "{秘密|ひみつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "secret",
+        "ja": "ほかの人に言わないこと",
+        "ms": "rahsia"
+      }
+    },
+    {
+      "id": "ja-c25-050",
+      "text": "{嘘|うそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lie",
+        "ja": "本当ではないこと",
+        "ms": "bohong"
+      }
+    },
+    {
+      "id": "ja-c25-051",
+      "text": "{本音|ほんね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "what one really thinks",
+        "ja": "心の中で、本当に思っていること",
+        "ms": "isi hati sebenar"
+      }
+    },
+    {
+      "id": "ja-c25-052",
+      "text": "{性格|せいかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "character, personality",
+        "ja": "その人の、考え方や行動のようす",
+        "ms": "sifat, perangai"
+      }
+    },
+    {
+      "id": "ja-c25-053",
+      "text": "{長所|ちょうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strong point",
+        "ja": "いいところ",
+        "ms": "kelebihan"
+      },
+      "near": [
+        "{短所|たんしょ}"
+      ]
+    },
+    {
+      "id": "ja-c25-054",
+      "text": "{短所|たんしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weak point",
+        "ja": "よくないところ",
+        "ms": "kelemahan"
+      },
+      "near": [
+        "{長所|ちょうしょ}"
+      ]
+    },
+    {
+      "id": "ja-c25-055",
+      "text": "{癖|くせ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "habit (that one can't help)",
+        "ja": "考えないで、いつもしてしまうこと",
+        "ms": "tabiat"
+      }
+    },
+    {
+      "id": "ja-c25-056",
+      "text": "{態度|たいど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "attitude, manner",
+        "ja": "人に見せる、話し方やようす",
+        "ms": "sikap"
+      }
+    },
+    {
+      "id": "ja-c25-057",
+      "text": "{礼儀|れいぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "good manners, courtesy",
+        "ja": "相手を大切にする、正しい話し方やし方",
+        "ms": "adab, sopan santun"
+      }
+    },
+    {
+      "id": "ja-c25-058",
+      "text": "{行儀|ぎょうぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "behaviour, manners (of a child)",
+        "ja": "座り方や食べ方などのようす",
+        "ms": "tingkah laku"
+      }
+    },
+    {
+      "id": "ja-c25-059",
+      "text": "{言葉遣|ことばづか}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "way of speaking",
+        "ja": "ていねいか、失礼か、話し方のこと",
+        "ms": "cara bercakap"
+      }
+    },
+    {
+      "id": "ja-c25-060",
+      "text": "{年齢|ねんれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "age",
+        "ja": "何歳か、ということ",
+        "ms": "umur"
+      }
+    },
+    {
+      "id": "ja-c25-061",
+      "text": "{世代|せだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "generation",
+        "ja": "同じころに生まれた人たち",
+        "ms": "generasi"
+      }
+    },
+    {
+      "id": "ja-c25-062",
+      "text": "{自由|じゆう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "free; freedom",
+        "ja": "自分で決めて、好きにできるようす",
+        "ms": "bebas; kebebasan"
+      }
+    },
+    {
+      "id": "ja-c25-063",
+      "text": "わがまま",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "selfish",
+        "ja": "自分のしたいことだけをするようす",
+        "ms": "mementingkan diri"
+      }
+    },
+    {
+      "id": "ja-c25-064",
+      "text": "{我慢|がまん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "putting up with, patience",
+        "ja": "つらくても、やめないこと",
+        "ms": "bersabar, menahan diri"
+      },
+      "note": {
+        "en": "Add します: {我慢|がまん}します.",
+        "ja": "「{我慢|がまん}します」と使います。",
+        "ms": "Tambah します: {我慢|がまん}します."
+      }
+    },
+    {
+      "id": "ja-c25-065",
+      "text": "{信頼|しんらい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trust",
+        "ja": "この人なら大丈夫だと思うこと",
+        "ms": "kepercayaan"
+      },
+      "note": {
+        "en": "Add します: {信頼|しんらい}します.",
+        "ja": "「{信頼|しんらい}します」と使います。",
+        "ms": "Tambah します: {信頼|しんらい}します."
+      }
+    },
+    {
+      "id": "ja-c25-066",
+      "text": "{尊敬|そんけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "respect",
+        "ja": "すばらしい人だと思うこと",
+        "ms": "rasa hormat"
+      },
+      "note": {
+        "en": "Add します: {尊敬|そんけい}します.",
+        "ja": "「{尊敬|そんけい}します」と使います。",
+        "ms": "Tambah します: {尊敬|そんけい}します."
+      }
+    },
+    {
+      "id": "ja-c25-067",
+      "text": "{感謝|かんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gratitude",
+        "ja": "「ありがとう」と思うこと",
+        "ms": "rasa syukur, terima kasih"
+      },
+      "note": {
+        "en": "Add します: {感謝|かんしゃ}します.",
+        "ja": "「{感謝|かんしゃ}します」と使います。",
+        "ms": "Tambah します: {感謝|かんしゃ}します."
+      }
+    },
+    {
+      "id": "ja-c25-068",
+      "text": "{喜|よろこ}び",
+      "pos": "noun",
+      "meaning": {
+        "en": "joy",
+        "ja": "うれしい気持ち",
+        "ms": "kegembiraan"
+      }
+    },
+    {
+      "id": "ja-c25-069",
+      "text": "{人間|にんげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "human being",
+        "ja": "人のこと",
+        "ms": "manusia"
+      }
+    },
+    {
+      "id": "ja-c25-070",
+      "text": "{他人|たにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "other people, a stranger",
+        "ja": "自分や家族ではない人",
+        "ms": "orang lain"
+      }
+    },
+    {
+      "id": "ja-c25-071",
+      "text": "{知|し}り{合|あ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "acquaintance",
+        "ja": "名前や顔を知っている人",
+        "ms": "kenalan"
+      }
+    },
+    {
+      "id": "ja-c25-072",
+      "text": "お{互|たが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "each other",
+        "ja": "わたしと相手、両方",
+        "ms": "satu sama lain"
+      }
+    },
+    {
+      "id": "ja-c25-073",
+      "text": "{命|いのち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life (being alive)",
+        "ja": "生きているということ",
+        "ms": "nyawa"
+      }
+    },
+    {
+      "id": "ja-c25-074",
+      "text": "{葬式|そうしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "funeral",
+        "ja": "死んだ人に、さようならをする式",
+        "ms": "pengebumian"
+      }
+    },
+    {
+      "id": "ja-c25-075",
+      "text": "お{墓|はか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grave",
+        "ja": "死んだ人が眠っている所",
+        "ms": "kubur"
+      }
+    },
+    {
+      "id": "ja-c25-076",
+      "text": "お{盆|ぼん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Obon (August days for one's ancestors)",
+        "ja": "八月に、先祖が家に帰ると言われる日",
+        "ms": "Obon (musim memperingati nenek moyang)"
+      }
+    },
+    {
+      "id": "ja-c25-077",
+      "text": "お{正月|しょうがつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "New Year",
+        "ja": "一年の最初の日",
+        "ms": "Tahun Baharu"
+      }
+    },
+    {
+      "id": "ja-c25-078",
+      "text": "{実家|じっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's parents' home",
+        "ja": "自分が育った、親の家",
+        "ms": "rumah ibu bapa"
+      }
+    },
+    {
+      "id": "ja-c25-079",
+      "text": "{故郷|ふるさと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "home town",
+        "ja": "自分が生まれて、育った所",
+        "ms": "kampung halaman"
+      }
+    },
+    {
+      "id": "ja-c25-080",
+      "text": "{人形|にんぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "doll",
+        "ja": "人の形をしたおもちゃ",
+        "ms": "anak patung"
+      }
+    },
+    {
+      "id": "ja-c25-081",
+      "text": "{絵本|えほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "picture book",
+        "ja": "子どものための、絵が多い本",
+        "ms": "buku bergambar"
+      }
+    },
+    {
+      "id": "ja-c25-082",
+      "text": "{隠|かく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "hide",
+        "ja": "ほかの人に見えないようにすること",
+        "ms": "menyembunyikan"
+      }
+    },
+    {
+      "id": "ja-c25-083",
+      "text": "{悩|なや}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "worry, be troubled",
+        "ja": "どうしたらいいかわからなくて、苦しいこと",
+        "ms": "risau, bimbang"
+      }
+    },
+    {
+      "id": "ja-c25-084",
+      "text": "{育|そだ}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bring up, raise",
+        "ja": "子どもなどを、大きくすること",
+        "ms": "membesarkan"
+      },
+      "near": [
+        "{育|そだ}ちます"
+      ]
+    },
+    {
+      "id": "ja-c25-085",
+      "text": "{育|そだ}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "grow up",
+        "ja": "子どもなどが、大きくなること",
+        "ms": "membesar"
+      },
+      "near": [
+        "{育|そだ}てます"
+      ]
+    },
+    {
+      "id": "ja-c25-086",
+      "text": "{甘|あま}やかします",
+      "pos": "verb",
+      "meaning": {
+        "en": "spoil (a child)",
+        "ja": "子どもに、何でも「いいよ」と言うこと",
+        "ms": "memanjakan"
+      }
+    },
+    {
+      "id": "ja-c25-087",
+      "text": "{甘|あま}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "act like a child, lean on someone's kindness",
+        "ja": "やさしくしてほしくて、頼ること",
+        "ms": "bermanja"
+      }
+    },
+    {
+      "id": "ja-c25-088",
+      "text": "{従|したが}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "follow, obey",
+        "ja": "言われたとおりにすること",
+        "ms": "menurut, patuh"
+      }
+    },
+    {
+      "id": "ja-c25-089",
+      "text": "{許|ゆる}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "forgive, allow",
+        "ja": "「もういいよ」「してもいいよ」と言うこと",
+        "ms": "memaafkan, membenarkan"
+      }
+    },
+    {
+      "id": "ja-c25-090",
+      "text": "{頼|たよ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "rely on",
+        "ja": "助けてもらおうと思うこと",
+        "ms": "bergantung pada"
+      }
+    },
+    {
+      "id": "ja-c25-091",
+      "text": "{付|つ}き{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "go out with; keep company",
+        "ja": "恋人や友だちとして、いっしょにいること",
+        "ms": "berkawan, bercinta; menemani"
+      }
+    },
+    {
+      "id": "ja-c25-092",
+      "text": "{別|わか}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "part, split up",
+        "ja": "いっしょにいた人と、離れること",
+        "ms": "berpisah"
+      }
+    },
+    {
+      "id": "ja-c25-093",
+      "text": "{愛|あい}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "love",
+        "ja": "心から大切に思うこと",
+        "ms": "mencintai, menyayangi"
+      }
+    },
+    {
+      "id": "ja-c25-094",
+      "text": "いじめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "bully",
+        "ja": "弱い人に、いやなことをすること",
+        "ms": "membuli"
+      }
+    },
+    {
+      "id": "ja-c25-095",
+      "text": "{嫌|きら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "dislike, hate",
+        "ja": "きらいだと思うこと",
+        "ms": "membenci"
+      }
+    },
+    {
+      "id": "ja-c25-096",
+      "text": "ほしがります",
+      "pos": "verb",
+      "meaning": {
+        "en": "want (of someone else)",
+        "ja": "ほかの人が「ほしい」と思うこと",
+        "ms": "mahukan (orang lain)"
+      }
+    },
+    {
+      "id": "ja-c25-097",
+      "text": "{亡|な}くなります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass away",
+        "ja": "「死にます」の、ていねいな言い方",
+        "ms": "meninggal dunia"
+      }
+    },
+    {
+      "id": "ja-c25-098",
+      "text": "{黙|だま}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall silent, say nothing",
+        "ja": "何も言わないこと",
+        "ms": "diam"
+      }
+    },
+    {
+      "id": "ja-c25-099",
+      "text": "{話|はな}しかけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "speak to, start talking to",
+        "ja": "自分から、だれかに話すこと",
+        "ms": "menegur, menyapa"
+      }
+    },
+    {
+      "id": "ja-c25-100",
+      "text": "{偉|えら}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "admirable, great",
+        "ja": "りっぱで、ほめたいようす",
+        "ms": "hebat, mulia"
+      }
+    },
+    {
+      "id": "ja-c25-101",
+      "text": "{親|した}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "close (friends)",
+        "ja": "とても仲がいいようす",
+        "ms": "rapat, mesra"
+      }
+    },
+    {
+      "id": "ja-c25-102",
+      "text": "{懐|なつ}かしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "bringing back memories",
+        "ja": "昔を思い出して、うれしいようす",
+        "ms": "mengimbau kenangan"
+      }
+    },
+    {
+      "id": "ja-c25-103",
+      "text": "{幼|おさな}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "very young, childish",
+        "ja": "年がとても小さいようす",
+        "ms": "masih kecil"
+      }
+    },
+    {
+      "id": "ja-c25-104",
+      "text": "おとなしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "quiet, well-behaved",
+        "ja": "静かで、騒がないようす",
+        "ms": "pendiam, baik tingkah laku"
+      }
+    },
+    {
+      "id": "ja-c25-105",
+      "text": "{厳|きび}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "strict, severe",
+        "ja": "悪いことを許さないようす",
+        "ms": "tegas, garang"
+      }
+    },
+    {
+      "id": "ja-c25-106",
+      "text": "{可愛|かわい}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cute, dear",
+        "ja": "小さくて、見ていてうれしいようす",
+        "ms": "comel"
+      }
+    },
+    {
+      "id": "ja-c25-107",
+      "text": "{大事|だいじ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "important, precious",
+        "ja": "「大切」と同じ",
+        "ms": "penting, berharga"
+      }
+    },
+    {
+      "id": "ja-c25-108",
+      "text": "{素直|すなお}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "straightforward, willing to listen",
+        "ja": "人の話をよく聞いて、心を隠さないようす",
+        "ms": "jujur, mendengar kata"
+      }
+    },
+    {
+      "id": "ja-c25-109",
+      "text": "{頑固|がんこ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "stubborn",
+        "ja": "自分の考えを、絶対に変えないようす",
+        "ms": "degil"
+      }
+    },
+    {
+      "id": "ja-c25-110",
+      "text": "{正直|しょうじき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "honest",
+        "ja": "嘘を言わないようす",
+        "ms": "jujur"
+      }
+    },
+    {
+      "id": "ja-c25-111",
+      "text": "{不思議|ふしぎ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "strange, wonderful",
+        "ja": "どうしてかわからないようす",
+        "ms": "ajaib, aneh"
+      }
+    },
+    {
+      "id": "ja-c25-112",
+      "text": "{幸|しあわ}せ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "happy; happiness",
+        "ja": "「よかった、うれしい」と思うようす",
+        "ms": "bahagia; kebahagiaan"
+      },
+      "near": [
+        "{不幸|ふこう}"
+      ]
+    },
+    {
+      "id": "ja-c25-113",
+      "text": "{不幸|ふこう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unhappy; misfortune",
+        "ja": "幸せではないようす",
+        "ms": "malang, tidak bahagia"
+      },
+      "near": [
+        "{幸|しあわ}せ"
+      ]
+    },
+    {
+      "id": "ja-c25-114",
+      "text": "{穏|おだ}やか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "calm, gentle",
+        "ja": "静かで、怒らないようす",
+        "ms": "tenang, lembut"
+      }
+    },
+    {
+      "id": "ja-c25-115",
+      "text": "{活発|かっぱつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "lively, active",
+        "ja": "元気に、よく動くようす",
+        "ms": "aktif, lincah"
+      }
+    },
+    {
+      "id": "ja-c25-116",
+      "text": "そっくり",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "just like, the image of",
+        "ja": "とてもよく似ているようす",
+        "ms": "seiras"
+      }
+    },
+    {
+      "id": "ja-c25-117",
+      "text": "ごめん",
+      "pos": "interjection",
+      "meaning": {
+        "en": "sorry (to friends and family)",
+        "ja": "「ごめんなさい」の、親しい言い方",
+        "ms": "maaf (kepada kawan dan keluarga)"
+      }
+    },
+    {
+      "id": "ja-c25-118",
+      "text": "{互|たが}いに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "mutually, each other",
+        "ja": "わたしは相手に、相手はわたしに",
+        "ms": "saling"
+      }
+    },
+    {
+      "id": "ja-c25-119",
+      "text": "いつまでも",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for ever, for a long time",
+        "ja": "終わりがなくて、ずっと",
+        "ms": "selama-lamanya"
+      }
+    },
+    {
+      "id": "ja-c25-120",
+      "text": "{相変|あいか}わらず",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as always, still the same",
+        "ja": "前と同じで、変わらないで",
+        "ms": "seperti biasa, masih sama"
+      }
+    },
+    {
+      "id": "ja-c25-121",
+      "text": "しょっちゅう",
+      "pos": "adverb",
+      "meaning": {
+        "en": "very often, always",
+        "ja": "何度も何度も。話し言葉",
+        "ms": "kerap sangat"
+      }
+    },
+    {
+      "id": "ja-c25-122",
+      "text": "たまに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "once in a while",
+        "ja": "ときどきより、もっと少なく",
+        "ms": "sekali-sekala"
+      }
+    },
+    {
+      "id": "ja-c25-123",
+      "text": "めったに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "hardly ever (with ない)",
+        "ja": "ほとんどない、と言うとき",
+        "ms": "jarang sekali (dengan ない)"
+      }
+    },
+    {
+      "id": "ja-c25-124",
+      "text": "{当時|とうじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "at that time, in those days",
+        "ja": "昔の、その時",
+        "ms": "pada masa itu"
+      }
+    },
+    {
+      "id": "ja-c25-125",
+      "text": "〜{同士|どうし}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "fellow …, between …",
+        "ja": "同じ種類の人と人",
+        "ms": "sesama …"
+      },
+      "forms": [
+        "{友|とも}だち{同士|どうし}",
+        "{親同士|おやどうし}"
+      ]
+    },
+    {
+      "id": "ja-c25-126",
+      "text": "〜がち",
+      "pos": "suffix",
+      "meaning": {
+        "en": "tend to …",
+        "ja": "よくそうなる、よくない傾向",
+        "ms": "cenderung, kerap …"
+      },
+      "note": {
+        "en": "Take ます off: {休|やす}みます → {休|やす}みがち. A noun goes straight in: {病気|びょうき}がち.",
+        "ja": "「ます」を取って付けます。",
+        "ms": "Buang ます: {休|やす}みます → {休|やす}みがち."
+      }
+    },
+    {
+      "id": "ja-c25-127",
+      "text": "〜っぽい",
+      "pos": "suffix",
+      "meaning": {
+        "en": "-ish, tend to",
+        "ja": "そのように見える、すぐそうなる",
+        "ms": "kelihatan seperti …, mudah …"
+      },
+      "note": {
+        "en": "{子|こ}どもっぽい (childish), {忘|わす}れっぽい (forgetful). It bends like {高|たか}い.",
+        "ja": "「高い」と同じように変わります。",
+        "ms": "{子|こ}どもっぽい (kebudak-budakan), {忘|わす}れっぽい (pelupa). Berubah seperti {高|たか}い."
+      },
+      "forms": [
+        "っぽく",
+        "っぽくて",
+        "っぽくない",
+        "っぽかった"
+      ]
+    },
+    {
+      "id": "ja-c25-128",
+      "text": "〜らしい",
+      "pos": "suffix",
+      "meaning": {
+        "en": "just like a (real) …, typical of",
+        "ja": "その人や物に、よく合っているようす",
+        "ms": "sesuai dengan sifat …"
+      },
+      "note": {
+        "en": "あなたらしい: just like you. It bends like {高|たか}い.",
+        "ja": "「高い」と同じように変わります。",
+        "ms": "あなたらしい: memang sifat awak. Berubah seperti {高|たか}い."
+      },
+      "forms": [
+        "らしく",
+        "らしくて",
+        "らしくない",
+        "らしかった"
+      ]
+    },
+    {
+      "id": "ja-c25-129",
+      "text": "って",
+      "pos": "particle",
+      "meaning": {
+        "en": "(casual) that, called; I hear",
+        "ja": "話し言葉の「と」「という」",
+        "ms": "(santai) kata, bahawa; dengarnya"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c25-f01",
+      "pattern": "___せられます。/ ___されます。",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿の ころ、{毎日|まいにち} ギター‿を {練習|れんしゅう}させられました。",
+          "meaning": {
+            "en": "When I was a child, I was made to practise the guitar every day.",
+            "ja": "子どものころの話です",
+            "ms": "Semasa kecil, saya dipaksa berlatih gitar setiap hari."
+          }
+        },
+        {
+          "text": "{母|はは}‿に きらい‿な {野菜|やさい}‿を {食|た}べさせられました。",
+          "meaning": {
+            "en": "My mother made me eat vegetables I hated.",
+            "ja": "今は、感謝しています",
+            "ms": "Ibu memaksa saya makan sayur yang saya benci."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿に {一|いち}{時間|じかん}‿も {待|ま}たされました。",
+          "meaning": {
+            "en": "A friend kept me waiting for a whole hour.",
+            "ja": "駅でのことを話します",
+            "ms": "Kawan membuat saya menunggu sejam."
+          }
+        },
+        {
+          "text": "{上司|じょうし}‿に {高|たか}い {物|もの}‿を {買|か}わされました。",
+          "meaning": {
+            "en": "My boss made me buy something dear.",
+            "ja": "納得できない話です",
+            "ms": "Bos memaksa saya membeli barang mahal."
+          }
+        },
+        {
+          "text": "{父|ちち}‿の {話|はなし}‿に いつも {考|かんが}えさせられます。",
+          "meaning": {
+            "en": "What my father says always makes me think.",
+            "ja": "いい意味でも使います",
+            "ms": "Kata-kata ayah sentiasa membuat saya berfikir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f02",
+      "pattern": "___て ほしいです。/ ___ないで ほしいです。",
+      "sentences": [
+        {
+          "text": "もっと {家事|かじ}‿を {手伝|てつだ}って ほしい‿です。",
+          "meaning": {
+            "en": "I want you to help more with the housework.",
+            "ja": "夫婦で話しています",
+            "ms": "Saya mahu awak lebih membantu kerja rumah."
+          }
+        },
+        {
+          "text": "この こと‿は、だれ‿にも {言|い}わないで ほしい‿です。",
+          "meaning": {
+            "en": "I don't want you to tell anyone about this.",
+            "ja": "秘密の話です",
+            "ms": "Saya tak mahu awak beritahu sesiapa."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿には、{自由|じゆう}‿に {生|い}きて ほしい‿です。",
+          "meaning": {
+            "en": "I want my children to live freely.",
+            "ja": "親の気持ちです",
+            "ms": "Saya mahu anak-anak hidup bebas."
+          }
+        },
+        {
+          "text": "わたし‿の {話|はなし}‿を {最後|さいご}‿まで {聞|き}いて ほしい‿んです。",
+          "meaning": {
+            "en": "I want you to hear me out.",
+            "ja": "けんかの途中です",
+            "ms": "Saya mahu awak dengar sampai habis."
+          }
+        },
+        {
+          "text": "お{母|かあ}さん‿には、{無理|むり}‿を しないで ほしい‿です。",
+          "meaning": {
+            "en": "I don't want Mum to overdo things.",
+            "ja": "高齢の親が心配です",
+            "ms": "Saya tak mahu emak memaksa diri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f03",
+      "pattern": "___たがります。/ ___たがって います。",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿は {何|なに}でも {触|さわ}りたがります。",
+          "meaning": {
+            "en": "Children want to touch everything.",
+            "ja": "店で、親が謝ります",
+            "ms": "Kanak-kanak mahu menyentuh semuanya."
+          }
+        },
+        {
+          "text": "{祖父|そふ}‿は {病院|びょういん}‿へ {行|い}きたがりません。",
+          "meaning": {
+            "en": "My grandfather doesn't want to go to hospital.",
+            "ja": "家族で相談しています",
+            "ms": "Datuk tidak mahu ke hospital."
+          }
+        },
+        {
+          "text": "{妹|いもうと}‿は {外国|がいこく}‿に {住|す}みたがって います。",
+          "meaning": {
+            "en": "My younger sister wants to live abroad.",
+            "ja": "家族の話をします",
+            "ms": "Adik saya mahu tinggal di luar negara."
+          }
+        },
+        {
+          "text": "{息子|むすこ}‿は {新|あたら}しい スマホ‿を ほしがって います。",
+          "meaning": {
+            "en": "My son wants a new phone.",
+            "ja": "誕生日のプレゼントを考えます",
+            "ms": "Anak saya mahukan telefon baharu."
+          }
+        },
+        {
+          "text": "{孫|まご}‿は わたし‿と {遊|あそ}びたがります。",
+          "meaning": {
+            "en": "My grandchild always wants to play with me.",
+            "ja": "おばあさんが、うれしそうに話します",
+            "ms": "Cucu saya sentiasa mahu bermain dengan saya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f04",
+      "pattern": "___がちです。",
+      "sentences": [
+        {
+          "text": "{一人暮|ひとりぐ}らし‿だと、{生活|せいかつ}‿が {不規則|ふきそく}‿に なりがち‿です。",
+          "meaning": {
+            "en": "When you live alone, your days tend to be irregular.",
+            "ja": "健康の話をします",
+            "ms": "Kalau tinggal seorang, hidup cenderung tidak teratur."
+          }
+        },
+        {
+          "text": "{弟|おとうと}‿は {子|こ}ども‿の ころ、{病気|びょうき}がち‿でした。",
+          "meaning": {
+            "en": "My younger brother was often ill as a child.",
+            "ja": "家族の昔の話です",
+            "ms": "Adik saya kerap sakit semasa kecil."
+          }
+        },
+        {
+          "text": "{忙|いそが}しい‿と、{親|おや}‿に {連絡|れんらく}する‿のを {忘|わす}れがち‿です。",
+          "meaning": {
+            "en": "When we're busy, we tend to forget to contact our parents.",
+            "ja": "自分のことを後悔しています",
+            "ms": "Bila sibuk, kita cenderung lupa menghubungi ibu bapa."
+          }
+        },
+        {
+          "text": "{若|わか}い {夫婦|ふうふ}‿は、お{金|かね}‿の こと‿で けんか‿に なりがち‿です。",
+          "meaning": {
+            "en": "Young couples tend to quarrel over money.",
+            "ja": "友だちにアドバイスします",
+            "ms": "Pasangan muda cenderung bergaduh tentang wang."
+          }
+        },
+        {
+          "text": "{最近|さいきん}、{彼|かれ}‿は {会社|かいしゃ}‿を {休|やす}みがち‿です。",
+          "meaning": {
+            "en": "Lately he is often off work.",
+            "ja": "同僚を心配しています",
+            "ms": "Kebelakangan ini dia kerap tidak datang kerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f05",
+      "pattern": "___っぽいです。",
+      "sentences": [
+        {
+          "text": "{兄|あに}‿は {怒|おこ}りっぽい‿ですが、{本当|ほんとう}‿は {優|やさ}しい‿です。",
+          "meaning": {
+            "en": "My older brother is quick to anger, but kind at heart.",
+            "ja": "家族の性格を話します",
+            "ms": "Abang saya cepat marah, tetapi sebenarnya baik hati."
+          }
+        },
+        {
+          "text": "{年|とし}‿を {取|と}って、{忘|わす}れっぽく なりました。",
+          "meaning": {
+            "en": "I've grown forgetful with age.",
+            "ja": "おじいさんが笑って言います",
+            "ms": "Makin tua, saya makin pelupa."
+          }
+        },
+        {
+          "text": "その {言|い}い{方|かた}‿は {子|こ}どもっぽい‿ですよ。",
+          "meaning": {
+            "en": "That's a childish way to talk.",
+            "ja": "友だちに注意します",
+            "ms": "Cara cakap itu kebudak-budakan."
+          }
+        },
+        {
+          "text": "この {服|ふく}‿は {大人|おとな}っぽくて、{気|き}に{入|い}りました。",
+          "meaning": {
+            "en": "These clothes look grown-up; I like them.",
+            "ja": "娘が店で言います",
+            "ms": "Baju ini nampak matang; saya berkenan."
+          }
+        },
+        {
+          "text": "この {牛乳|ぎゅうにゅう}‿は {水|みず}っぽい‿ですね。",
+          "meaning": {
+            "en": "This milk is watery, isn't it?",
+            "ja": "飲んで、変だと思いました",
+            "ms": "Susu ini cair, kan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f06",
+      "pattern": "___なさい。/ ___ろと {言|い}われます。",
+      "sentences": [
+        {
+          "text": "{早|はや}く {起|お}きなさい。{遅|おく}れます‿よ。",
+          "meaning": {
+            "en": "Get up. You'll be late.",
+            "ja": "朝、お母さんが言います",
+            "ms": "Bangun cepat. Nanti lewat."
+          }
+        },
+        {
+          "text": "{寝|ね}る {前|まえ}‿に、{歯|は}‿を {磨|みが}きなさい。",
+          "meaning": {
+            "en": "Brush your teeth before you go to bed.",
+            "ja": "子どもに言います",
+            "ms": "Gosok gigi sebelum tidur."
+          }
+        },
+        {
+          "text": "{父|ちち}‿に もっと {勉強|べんきょう}しろ‿と {言|い}われました。",
+          "meaning": {
+            "en": "My father told me to study harder.",
+            "ja": "学生のころの話です",
+            "ms": "Ayah suruh saya belajar lebih kuat."
+          }
+        },
+        {
+          "text": "{兄|あに}‿に {早|はや}く {来|こ}い‿と {言|い}われて、{走|はし}って {行|い}きました。",
+          "meaning": {
+            "en": "My older brother told me to come quickly, so I ran.",
+            "ja": "急いだ理由です",
+            "ms": "Abang suruh saya datang cepat, jadi saya berlari."
+          }
+        },
+        {
+          "text": "{黙|だま}って {話|はなし}‿を {聞|き}きなさい。",
+          "meaning": {
+            "en": "Be quiet and listen.",
+            "ja": "先生が子どもに言います",
+            "ms": "Diam dan dengar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f07",
+      "pattern": "___ちゃいます。/ ___てる。",
+      "sentences": [
+        {
+          "text": "ケーキ、{全部|ぜんぶ} {食|た}べちゃった。",
+          "meaning": {
+            "en": "I've gone and eaten all the cake.",
+            "ja": "家族に言います",
+            "ms": "Alamak, kek dah habis saya makan."
+          }
+        },
+        {
+          "text": "{今|いま} {何|なに}してる？ うん、テレビ {見|み}てる。",
+          "meaning": {
+            "en": "What are you doing? Oh, watching TV.",
+            "ja": "友だちと電話しています",
+            "ms": "Tengah buat apa? Tengok TV."
+          }
+        },
+        {
+          "text": "{早|はや}く しなきゃ。もう {始|はじ}まっちゃう‿よ。",
+          "meaning": {
+            "en": "Got to hurry. It's going to start.",
+            "ja": "二人で急いでいます",
+            "ms": "Kena cepat. Nanti dah mula."
+          }
+        },
+        {
+          "text": "ごめん、{約束|やくそく} {忘|わす}れちゃって。",
+          "meaning": {
+            "en": "Sorry, I went and forgot we were meeting.",
+            "ja": "友だちに謝ります",
+            "ms": "Maaf, terlupa janji."
+          }
+        },
+        {
+          "text": "お{父|とう}さん、まだ {怒|おこ}ってる？",
+          "meaning": {
+            "en": "Is Dad still angry?",
+            "ja": "兄弟で小さい声で話します",
+            "ms": "Ayah masih marah?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c25-f08",
+      "pattern": "___らしいです。/ ___らしく ないです。",
+      "sentences": [
+        {
+          "text": "{連絡|れんらく}しない‿のは、{彼|かれ}らしく ない‿です。",
+          "meaning": {
+            "en": "Not getting in touch isn't like him.",
+            "ja": "友だちを心配しています",
+            "ms": "Tidak menghubungi, itu bukan sifatnya."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿は {子|こ}どもらしく、{外|そと}‿で {遊|あそ}ぶ‿のが いちばん‿です。",
+          "meaning": {
+            "en": "It's best for children to play outside like children.",
+            "ja": "おばあさんの考えです",
+            "ms": "Paling baik kanak-kanak bermain di luar seperti kanak-kanak."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {春|はる}‿らしい {天気|てんき}‿ですね。",
+          "meaning": {
+            "en": "It's real spring weather today, isn't it?",
+            "ja": "近所の人と話します",
+            "ms": "Cuaca hari ini memang seperti musim bunga."
+          }
+        },
+        {
+          "text": "{自分|じぶん}らしく {生|い}きて ください。",
+          "meaning": {
+            "en": "Please live in a way that is true to yourself.",
+            "ja": "結婚式で言います",
+            "ms": "Hiduplah mengikut diri sendiri."
+          }
+        },
+        {
+          "text": "あなた‿らしい、{優|やさ}しい {言葉|ことば}‿ですね。",
+          "meaning": {
+            "en": "What kind words, just like you.",
+            "ja": "メールをもらいました",
+            "ms": "Kata-kata yang lembut, memang sifat awak."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "New Year at the parents' home",
+      "ja": "お正月の実家",
+      "ms": "Tahun Baharu di rumah ibu bapa"
+    },
+    "lines": [
+      {
+        "id": "ja-c25-s01",
+        "speaker": "{母|はは}",
+        "text": "よく {来|き}た‿ね。{寒|さむ}かった‿でしょう。{早|はや}く {入|はい}りなさい。",
+        "meaning": {
+          "en": "You made it. You must have been cold. Come in, quickly.",
+          "ms": "Sampai pun. Mesti sejuk. Cepat masuk."
+        }
+      },
+      {
+        "id": "ja-c25-s02",
+        "speaker": "{娘|むすめ}",
+        "text": "ごめんなさい、{遅|おそ}く なっちゃった。{電車|でんしゃ}‿に {一|いち}{時間|じかん}‿も {待|ま}たされて。",
+        "meaning": {
+          "en": "Sorry, I'm late. The train kept me waiting a whole hour.",
+          "ms": "Maaf, terlambat. Tren buat saya menunggu sejam."
+        },
+        "wrong": [
+          {
+            "text": "{電車|でんしゃ}‿に {一|いち}{時間|じかん}‿も {待|ま}たせて。",
+            "why": {
+              "en": "That says she kept the train waiting.",
+              "ja": "電車を待たせた、という意味になります。",
+              "ms": "Itu bermaksud dia membuat tren menunggu."
+            }
+          },
+          {
+            "text": "ごめんなさい、{早|はや}く なっちゃった。",
+            "why": {
+              "en": "She is late, so {遅|おそ}く.",
+              "ja": "時間に遅れました。",
+              "ms": "Dia lewat, jadi {遅|おそ}く."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s03",
+        "speaker": "{母|はは}",
+        "text": "お{父|とう}さん‿なら、さっき‿から ずっと {窓|まど}‿の {外|そと}‿を {見|み}てる‿よ。{早|はや}く {会|あ}いたがって いる‿の。",
+        "meaning": {
+          "en": "As for your father, he's been looking out of the window all this time. He's dying to see you.",
+          "ms": "Ayah dari tadi asyik memandang ke luar tingkap. Dia tak sabar mahu jumpa."
+        },
+        "wrong": [
+          {
+            "text": "お{父|とう}さん‿なら、{早|はや}く {会|あ}いたい‿です。",
+            "why": {
+              "en": "How someone else feels: {会|あ}いたがって います.",
+              "ja": "ほかの人の気持ちは「〜たがっています」です。",
+              "ms": "Perasaan orang lain: {会|あ}いたがって います."
+            }
+          },
+          {
+            "text": "お{父|とう}さん‿なら、だれ‿にも {会|あ}いたがらない‿よ。",
+            "why": {
+              "en": "He is at the window waiting for her.",
+              "ja": "お父さんは、待っています。",
+              "ms": "Ayah sedang menunggunya di tingkap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s04",
+        "speaker": "{娘|むすめ}",
+        "text": "{本当|ほんとう}？ {昔|むかし}‿は {怒|おこ}りっぽくて、{怖|こわ}かった‿のに。",
+        "meaning": {
+          "en": "Really? He used to be so quick to anger; I was scared of him.",
+          "ms": "Betul? Dulu cepat marah, saya takut."
+        },
+        "wrong": [
+          {
+            "text": "{昔|むかし}‿は {忘|わす}れっぽくて、{怖|こわ}かった‿のに。",
+            "why": {
+              "en": "{忘|わす}れっぽい is forgetful. Nobody fears that.",
+              "ja": "「忘れっぽい」は、すぐ忘れることです。怖くないです。",
+              "ms": "{忘|わす}れっぽい bermaksud pelupa. Tiada siapa takut."
+            }
+          },
+          {
+            "text": "{昔|むかし}‿は {穏|おだ}やか‿で、{怖|こわ}かった‿のに。",
+            "why": {
+              "en": "A calm father would not be frightening.",
+              "ja": "穏やかな人は怖くないです。",
+              "ms": "Ayah yang tenang tidak menakutkan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s05",
+        "speaker": "{父|ちち}",
+        "text": "{何|なに}‿を {二人|ふたり}‿で {話|はな}してる‿んだ。お{茶|ちゃ}‿が {冷|ひ}えちゃう‿よ。",
+        "meaning": {
+          "en": "What are you two talking about? The tea's getting cold.",
+          "ms": "Apa yang dibualkan tu? Teh dah nak sejuk."
+        },
+        "wrong": [
+          {
+            "text": "お{茶|ちゃ}‿が {沸|わ}いちゃう‿よ。",
+            "why": {
+              "en": "{沸|わ}く is to come to the boil. The tea is already made.",
+              "ja": "「沸く」は、お湯になることです。",
+              "ms": "{沸|わ}く bermaksud mendidih. Teh sudah siap."
+            }
+          },
+          {
+            "text": "{何|なに}‿を {二人|ふたり}‿で {黙|だま}ってる‿んだ。",
+            "why": {
+              "en": "They are talking, not silent.",
+              "ja": "二人は話しています。",
+              "ms": "Mereka bercakap, bukan diam."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s06",
+        "speaker": "{娘|むすめ}",
+        "text": "お{父|とう}さん、{元気|げんき}そう‿だね。おばあさん‿は？",
+        "meaning": {
+          "en": "You look well, Dad. Where's Grandma?",
+          "ms": "Ayah nampak sihat. Nenek mana?"
+        },
+        "wrong": [
+          {
+            "text": "お{父|とう}さん、{元気|げんき}そう‿だね。{祖母|そぼ}さん‿は？",
+            "why": {
+              "en": "You call your own grandmother おばあさん to her family.",
+              "ja": "家族に話すときは「おばあさん」です。",
+              "ms": "Kepada keluarga, panggil おばあさん."
+            }
+          },
+          {
+            "text": "お{父|とう}さん、{元気|げんき}‿らしいね。",
+            "why": {
+              "en": "You can see him yourself: {元気|げんき}そう.",
+              "ja": "自分で見ていますから「元気そう」です。",
+              "ms": "Anda melihatnya sendiri: {元気|げんき}そう."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s07",
+        "speaker": "{父|ちち}",
+        "text": "{最近|さいきん} {休|やす}みがち‿でね。{今|いま}‿も {奥|おく}‿の {部屋|へや}‿で {寝|ね}てる‿よ。でも、あなた‿が {来|く}る‿のを {楽|たの}しみ‿に してた。",
+        "meaning": {
+          "en": "She often has to rest these days. She's asleep in the back room now. But she was looking forward to you coming.",
+          "ms": "Kebelakangan ini kerap berehat. Sekarang tidur di bilik belakang. Tapi nenek ternanti-nanti awak datang."
+        },
+        "wrong": [
+          {
+            "text": "{最近|さいきん} {活発|かっぱつ}‿でね。{今|いま}‿も {奥|おく}‿の {部屋|へや}‿で {寝|ね}てる‿よ。",
+            "why": {
+              "en": "{活発|かっぱつ} is lively.",
+              "ja": "「活発」は、よく動くようすです。",
+              "ms": "{活発|かっぱつ} bermaksud aktif."
+            }
+          },
+          {
+            "text": "{休|やす}むがち‿でね。",
+            "why": {
+              "en": "Take ます off: {休|やす}みがち.",
+              "ja": "「ます」を取ります：休みがち。",
+              "ms": "Buang ます: {休|やす}みがち."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s08",
+        "speaker": "{娘|むすめ}",
+        "text": "{後|あと}で {顔|かお}‿を {見|み}て {来|く}る。もっと しょっちゅう {帰|かえ}って {来|こ}なきゃ‿ね。",
+        "meaning": {
+          "en": "I'll go and see her later. I really must come home more often.",
+          "ms": "Nanti saya jenguk. Saya kena balik lebih kerap."
+        },
+        "wrong": [
+          {
+            "text": "もっと めったに {帰|かえ}って {来|こ}なきゃ‿ね。",
+            "why": {
+              "en": "めったに goes with ない: hardly ever.",
+              "ja": "「めったに」の後は「ない」です。",
+              "ms": "めったに berpasangan dengan ない."
+            }
+          },
+          {
+            "text": "{後|あと}で {顔|かお}‿を {隠|かく}して {来|く}る。",
+            "why": {
+              "en": "{隠|かく}す is to hide.",
+              "ja": "「隠す」は、見えないようにすることです。",
+              "ms": "{隠|かく}す bermaksud menyembunyikan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s09",
+        "speaker": "{母|はは}",
+        "text": "そう‿よ。{仕事|しごと}‿も {大事|だいじ}‿だけど、{体|からだ}‿を {壊|こわ}さないで ほしい‿の。いい {人|ひと}‿は いない‿の？",
+        "meaning": {
+          "en": "Yes, do. Work matters, but I don't want you to ruin your health. Isn't there anyone nice?",
+          "ms": "Ya. Kerja penting, tapi emak tak mahu awak jatuh sakit. Tak ada sesiapa yang istimewa?"
+        },
+        "wrong": [
+          {
+            "text": "{体|からだ}‿を {壊|こわ}して ほしい‿の。",
+            "why": {
+              "en": "That wishes illness on her.",
+              "ja": "病気になってほしい、という意味になります。",
+              "ms": "Itu berharap dia sakit."
+            }
+          },
+          {
+            "text": "{体|からだ}‿を {壊|こわ}さないで ほしがる‿の。",
+            "why": {
+              "en": "Your own wish is ほしい.",
+              "ja": "自分の気持ちは「ほしい」です。",
+              "ms": "Kehendak sendiri ialah ほしい."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s10",
+        "speaker": "{娘|むすめ}",
+        "text": "お{母|かあ}さん、また それ？ {正直|しょうじき}‿に {言|い}う‿と、{来年|らいねん} {紹介|しょうかい}したい {人|ひと}‿が いる‿んだ。",
+        "meaning": {
+          "en": "That again, Mum? To be honest, there's someone I want to introduce next year.",
+          "ms": "Itu lagi, mak? Terus terang, tahun depan ada seseorang yang saya mahu perkenalkan."
+        },
+        "wrong": [
+          {
+            "text": "{秘密|ひみつ}‿に {言|い}う‿と、{来年|らいねん} {紹介|しょうかい}したい {人|ひと}‿が いる‿んだ。",
+            "why": {
+              "en": "{秘密|ひみつ} is a secret. She is being open: {正直|しょうじき}に.",
+              "ja": "隠さないで話すのは「正直に」です。",
+              "ms": "{秘密|ひみつ} ialah rahsia. Dia berterus terang: {正直|しょうじき}に."
+            }
+          },
+          {
+            "text": "{正直|しょうじき}‿に {言|い}う‿と、{去年|きょねん} {紹介|しょうかい}したい {人|ひと}‿が いる‿んだ。",
+            "why": {
+              "en": "{去年|きょねん} is over; she means the future.",
+              "ja": "「去年」は、もう終わりました。",
+              "ms": "{去年|きょねん} sudah berlalu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c25-s11",
+        "speaker": "{父|ちち}",
+        "text": "{何|なに}‿だって？ {今年|ことし}‿は {早|はや}く {来|き}そう‿だな、お{正月|しょうがつ}‿が。",
+        "meaning": {
+          "en": "What did you say? New Year is going to come early this year.",
+          "ms": "Apa? Tahun ini Tahun Baharu nampaknya cepat tiba."
+        },
+        "wrong": [
+          {
+            "text": "{何|なに}‿だって？ {今年|ことし}‿は {早|はや}く {来|き}なさい、お{正月|しょうがつ}‿が。",
+            "why": {
+              "en": "You can't give orders to New Year.",
+              "ja": "お正月に「来なさい」とは言えません。",
+              "ms": "Tahun Baharu tak boleh disuruh."
+            }
+          },
+          {
+            "text": "{何|なに}‿だって？ お{正月|しょうがつ}‿は めったに {来|き}そう‿だな。",
+            "why": {
+              "en": "めったに needs ない.",
+              "ja": "「めったに」の後は「ない」です。",
+              "ms": "めったに perlukan ない."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c25-005",
+      "ja-c25-006",
+      "ja-c25-013",
+      "ja-c25-014",
+      "ja-c25-017",
+      "ja-c25-020",
+      "ja-c25-022",
+      "ja-c25-023",
+      "ja-c25-028",
+      "ja-c25-029",
+      "ja-c25-033",
+      "ja-c25-035",
+      "ja-c25-039",
+      "ja-c25-040",
+      "ja-c25-041",
+      "ja-c25-045",
+      "ja-c25-047",
+      "ja-c25-049",
+      "ja-c25-050",
+      "ja-c25-052",
+      "ja-c25-055",
+      "ja-c25-062",
+      "ja-c25-064",
+      "ja-c25-067",
+      "ja-c25-069",
+      "ja-c25-073",
+      "ja-c25-078",
+      "ja-c25-083",
+      "ja-c25-084",
+      "ja-c25-089",
+      "ja-c25-090",
+      "ja-c25-097",
+      "ja-c25-102",
+      "ja-c25-105",
+      "ja-c25-106",
+      "ja-c25-107",
+      "ja-c25-110",
+      "ja-c25-112",
+      "ja-c25-119",
+      "ja-c25-121",
+      "ja-c25-123",
+      "ja-c25-126",
+      "ja-c25-127",
+      "ja-c25-128"
+    ],
+    "patterns": [
+      "ja-c25-f01",
+      "ja-c25-f02",
+      "ja-c25-f03",
+      "ja-c25-f04",
+      "ja-c25-f05",
+      "ja-c25-f06",
+      "ja-c25-f07"
+    ]
+  }
+}

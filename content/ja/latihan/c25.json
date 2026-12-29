@@ -1,0 +1,1369 @@
+{
+ "slip_words": [
+  "{春|はる}たがり",
+  "{子|こ}どもたがり",
+  "{大人|おとな}たがり",
+  "{食|た}べられせました",
+  "{食|た}べさせさせました",
+  "{待|ま}たされせました",
+  "{練習|れんしゅう}しられました",
+  "{買|か}われさせました",
+  "{飲|の}ませさせました",
+  "{行|い}かれさせました",
+  "{忘|わす}れるがち",
+  "{休|やす}むがち",
+  "{遅|おく}れるがち",
+  "なるがち",
+  "{怒|おこ}るっぽい",
+  "{忘|わす}れるっぽい",
+  "{起|お}きるなさい",
+  "{食|た}べるなさい",
+  "{聞|き}くなさい",
+  "{磨|みが}くなさい",
+  "{寝|ね}るなさい",
+  "{座|すわ}るなさい",
+  "{考|かんが}えられさせました",
+  "{行|い}くなさい",
+  "{言|い}うがち"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c25",
+ "chapter": 25,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "👪",
+ "title": {
+  "text": "{家族|かぞく}と {人間関係|にんげんかんけい}",
+  "meaning": {
+   "en": "Made to do, want someone to do, tend to, -ish, orders and casual speech",
+   "ja": "「〜せられる」「〜てほしい」「〜がち」「〜っぽい」「〜なさい」「〜ちゃう」",
+   "ms": "Dipaksa, mahu orang membuat, cenderung, kelihatan seperti, suruhan dan pertuturan santai"
+  }
+ },
+ "slips": {
+  "made": {
+   "en": "You were made to do it: させられます, or {待|ま}たされます for the short form.",
+   "ja": "自分がいやなのにしたことは「〜させられます」「待たされます」です。",
+   "ms": "Anda dipaksa: させられます, atau bentuk pendek {待|ま}たされます."
+  },
+  "make": {
+   "en": "That says you made someone else do it.",
+   "ja": "ほかの人にさせた、という意味になります。",
+   "ms": "Itu bermaksud anda menyuruh orang lain."
+  },
+  "want": {
+   "en": "You want someone else to do it: て ほしい.",
+   "ja": "相手にしてほしいことは「〜てほしい」です。",
+   "ms": "Anda mahu orang lain membuatnya: て ほしい."
+  },
+  "dont": {
+   "en": "You don't want it done: ないで ほしい.",
+   "ja": "してほしくないことは「〜ないでほしい」です。",
+   "ms": "Anda tidak mahu ia dibuat: ないで ほしい."
+  },
+  "garu": {
+   "en": "Someone else's wish: 〜たがります.",
+   "ja": "ほかの人の「したい」は「〜たがります」です。",
+   "ms": "Kehendak orang lain: 〜たがります."
+  },
+  "stem": {
+   "en": "Take ます off: {忘|わす}れがち, {怒|おこ}りっぽい, {食|た}べなさい.",
+   "ja": "「ます」を取ります：忘れがち、怒りっぽい、食べなさい。",
+   "ms": "Buang ます: {忘|わす}れがち, {怒|おこ}りっぽい, {食|た}べなさい."
+  },
+  "gachi": {
+   "en": "It happens too often, and it isn't good: がち.",
+   "ja": "よくないことが、よく起きる：「がち」。",
+   "ms": "Kerap berlaku dan tidak elok: がち."
+  },
+  "ppoi": {
+   "en": "It looks or feels like that: っぽい.",
+   "ja": "そう見える、すぐそうなる：「っぽい」。",
+   "ms": "Kelihatan atau terasa begitu: っぽい."
+  },
+  "rashii": {
+   "en": "True to type, as it should be: らしい.",
+   "ja": "その人や物によく合っている：「らしい」。",
+   "ms": "Sesuai dengan sifat sebenarnya: らしい."
+  },
+  "order": {
+   "en": "An order from a parent: the ます stem and なさい.",
+   "ja": "親が言う命令は「ますの前＋なさい」です。",
+   "ms": "Suruhan ibu bapa: kata dasar ます dan なさい."
+  },
+  "casual": {
+   "en": "Casual: て しまう → ちゃう, て いる → てる.",
+   "ja": "話し言葉：「てしまう」→「ちゃう」、「ている」→「てる」。",
+   "ms": "Santai: て しまう → ちゃう, て いる → てる."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does it fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{毎日|まいにち} {練習|れんしゅう}させられました。",
+   "about": {
+    "en": "I was made to",
+    "ja": "「〜せられる」",
+    "ms": "Saya dipaksa"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{食|た}べます → {食|た}べさせられます ・ します → させられます ・ {待|ま}ちます → {待|ま}たされます ・ {買|か}います → {買|か}わされます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The one who made you takes に: {母|はは}に {食|た}べさせられました.",
+     "ja": "させた人には「に」を付けます：母に食べさせられました。",
+     "ms": "Orang yang memaksa mengambil に: {母|はは}に {食|た}べさせられました."
+    },
+    {
+     "en": "Verbs of the {待|ま}ちます kind have a short form: {待|ま}たされます, {読|よ}まされます. {話|はな}します does not: {話|はな}させられます.",
+     "ja": "「待ちます」の仲間は短い形があります。「話します」は「話させられます」です。",
+     "ms": "Kata kerja jenis {待|ま}ちます ada bentuk pendek: {待|ま}たされます. {話|はな}します tidak: {話|はな}させられます."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{母|はは}‿に きらい‿な {野菜|やさい}‿を ",
+      "{食|た}べさせられました",
+      "。"
+     ],
+     "meaning": {
+      "en": "My mother made me eat vegetables I hated.",
+      "ja": "子どものころの話です",
+      "ms": "Ibu memaksa saya makan sayur yang saya benci."
+     },
+     "wrong": [
+      [
+       "{食|た}べさせました",
+       "make"
+      ],
+      [
+       "{食|た}べられせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿に {一|いち}{時間|じかん}‿も ",
+      "{待|ま}たされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "A friend kept me waiting an hour.",
+      "ja": "駅でのことです",
+      "ms": "Kawan membuat saya menunggu sejam."
+     },
+     "wrong": [
+      [
+       "{待|ま}たせました",
+       "make"
+      ],
+      [
+       "{待|ま}たされせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} ギター‿を ",
+      "{練習|れんしゅう}させられました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I was made to practise the guitar every day.",
+      "ja": "親が厳しい人でした",
+      "ms": "Saya dipaksa berlatih gitar setiap hari."
+     },
+     "wrong": [
+      [
+       "{練習|れんしゅう}させました",
+       "make"
+      ],
+      [
+       "{練習|れんしゅう}しられました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{店|みせ}‿の {人|ひと}‿に、いらない {物|もの}‿を ",
+      "{買|か}わされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The shop talked me into buying something I didn't need.",
+      "ja": "後悔しています",
+      "ms": "Orang kedai membuat saya membeli barang yang tak perlu."
+     },
+     "wrong": [
+      [
+       "{買|か}わせました",
+       "make"
+      ],
+      [
+       "{買|か}われさせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{父|ちち}‿の {言葉|ことば}‿に ",
+      "{考|かんが}えさせられました",
+      "。"
+     ],
+     "meaning": {
+      "en": "My father's words made me think.",
+      "ja": "いい話を聞きました",
+      "ms": "Kata-kata ayah membuat saya berfikir."
+     },
+     "wrong": [
+      [
+       "{考|かんが}えさせました",
+       "make"
+      ],
+      [
+       "{考|かんが}えられさせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿の ころ、{苦|にが}い {薬|くすり}‿を ",
+      "{飲|の}まされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "As a child I was made to take bitter medicine.",
+      "ja": "病気がちでした",
+      "ms": "Semasa kecil saya dipaksa makan ubat pahit."
+     },
+     "wrong": [
+      [
+       "{飲|の}ませました",
+       "make"
+      ],
+      [
+       "{飲|の}ませさせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{兄|あに}‿に {買|か}い{物|もの}‿に ",
+      "{行|い}かされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "My older brother made me go shopping.",
+      "ja": "雨の日でした",
+      "ms": "Abang menyuruh saya pergi membeli-belah."
+     },
+     "wrong": [
+      [
+       "{行|い}かせました",
+       "make"
+      ],
+      [
+       "{行|い}かれさせました",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{祖母|そぼ}‿",
+      "に",
+      " {毎朝|まいあさ} {五|ご}{時|じ}‿に {起|お}こされました。"
+     ],
+     "meaning": {
+      "en": "My grandmother woke me at five every morning.",
+      "ja": "田舎で過ごした夏です",
+      "ms": "Nenek mengejutkan saya pukul lima setiap pagi."
+     },
+     "wrong": [
+      [
+       "を",
+       "made"
+      ],
+      [
+       "が",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会社|かいしゃ}‿で、{一人|ひとり}で {全部|ぜんぶ} ",
+      "させられました",
+      "。"
+     ],
+     "meaning": {
+      "en": "At work I was made to do it all alone.",
+      "ja": "友だちに苦情を言います",
+      "ms": "Di pejabat saya disuruh membuat semuanya seorang diri."
+     },
+     "wrong": [
+      [
+       "させました",
+       "make"
+      ],
+      [
+       "しました",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "みんな‿の {前|まえ}‿で {歌|うた}‿を ",
+      "{歌|うた}わされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I was made to sing in front of everyone.",
+      "ja": "忘年会の話です",
+      "ms": "Saya dipaksa menyanyi di hadapan semua."
+     },
+     "wrong": [
+      [
+       "{歌|うた}わせました",
+       "make"
+      ],
+      [
+       "{歌|うた}いました",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先輩|せんぱい}‿に {長|なが}い {報告書|ほうこくしょ}‿を ",
+      "{書|か}かされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "A senior made me write a long report.",
+      "ja": "研修の思い出です",
+      "ms": "Senior menyuruh saya menulis laporan panjang."
+     },
+     "wrong": [
+      [
+       "{書|か}かせました",
+       "make"
+      ],
+      [
+       "{書|か}きました",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿の ころ、{長|なが}い {時間|じかん} ",
+      "{座|すわ}らされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "As a child I was made to sit for a long time.",
+      "ja": "葬式の日の話です",
+      "ms": "Semasa kecil saya disuruh duduk lama."
+     },
+     "wrong": [
+      [
+       "{座|すわ}らせました",
+       "make"
+      ],
+      [
+       "{座|すわ}りました",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "もっと {手伝|てつだ}って ほしいです。",
+   "about": {
+    "en": "I want you to; someone wants to",
+    "ja": "「〜てほしい」「〜たがる」",
+    "ms": "Saya mahu awak; orang lain mahu"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{手伝|てつだ}います → {手伝|てつだ}って ほしいです ・ {言|い}いません → {言|い}わないで ほしいです ・ {行|い}きたい → {行|い}きたがって います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜たい is what I want to do; 〜て ほしい is what I want you to do.",
+     "ja": "「〜たい」は自分がすること、「〜てほしい」は相手がすることです。",
+     "ms": "〜たい: saya mahu membuat; 〜て ほしい: saya mahu awak membuat."
+    },
+    {
+     "en": "To a boss, 〜て ほしいです is too direct. Use 〜て いただけませんか.",
+     "ja": "上司には「〜ていただけませんか」と言います。",
+     "ms": "Kepada bos, guna 〜て いただけませんか."
+    }
+   ],
+   "decoys": [
+    "が",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "もっと {家事|かじ}‿を ",
+      "{手伝|てつだ}って ほしい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "I want you to help more with the housework.",
+      "ja": "正直に言います",
+      "ms": "Saya mahu awak lebih membantu kerja rumah."
+     },
+     "wrong": [
+      [
+       "{手伝|てつだ}いたい",
+       "want"
+      ],
+      [
+       "{手伝|てつだ}わないで ほしい",
+       "dont"
+      ]
+     ],
+     "ctx": {
+      "en": "Your partner asks why you are cross.",
+      "ja": "相手が「どうして怒ってるの」と聞きました。",
+      "ms": "Pasangan bertanya kenapa anda marah."
+     }
+    },
+    {
+     "gap": [
+      "この こと‿は、だれ‿にも ",
+      "{言|い}わないで ほしい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Please don't tell anyone about this.",
+      "ja": "秘密の話をした後です",
+      "ms": "Saya tak mahu awak beritahu sesiapa."
+     },
+     "wrong": [
+      [
+       "{言|い}って ほしい",
+       "dont"
+      ],
+      [
+       "{言|い}いたくない",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "You have just told a friend a secret.",
+      "ja": "友だちに秘密を話しました。",
+      "ms": "Anda baru menceritakan rahsia kepada kawan."
+     }
+    },
+    {
+     "gap": [
+      "{妹|いもうと}‿は {外国|がいこく}‿に ",
+      "{住|す}みたがって",
+      " います。"
+     ],
+     "meaning": {
+      "en": "My younger sister wants to live abroad.",
+      "ja": "家族のことを聞かれました",
+      "ms": "Adik saya mahu tinggal di luar negara."
+     },
+     "wrong": [
+      [
+       "{住|す}みたくて",
+       "garu"
+      ],
+      [
+       "{住|す}んで ほしくて",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks about your sister's plans.",
+      "ja": "妹のことを聞かれました。",
+      "ms": "Seseorang bertanya rancangan adik anda."
+     }
+    },
+    {
+     "gap": [
+      "いいえ、{祖父|そふ}‿は {病院|びょういん}‿へ ",
+      "{行|い}きたがりません",
+      "。"
+     ],
+     "meaning": {
+      "en": "No, my grandfather doesn't want to go to hospital.",
+      "ja": "困っています",
+      "ms": "Tidak, datuk tak mahu ke hospital."
+     },
+     "wrong": [
+      [
+       "{行|い}きたい‿です",
+       "garu"
+      ],
+      [
+       "{行|い}って ほしい‿です",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "The doctor asks if your grandfather will come in.",
+      "ja": "医者が「おじいさんは来られますか」と聞きました。",
+      "ms": "Doktor bertanya sama ada datuk anda akan datang."
+     }
+    },
+    {
+     "gap": [
+      "はい、{最後|さいご}‿まで ",
+      "{聞|き}いて ほしい‿",
+      "んです。"
+     ],
+     "meaning": {
+      "en": "Yes, I want you to hear me out.",
+      "ja": "けんかの途中です",
+      "ms": "Ya, saya mahu awak dengar sampai habis."
+     },
+     "wrong": [
+      [
+       "{聞|き}きたい",
+       "want"
+      ],
+      [
+       "{聞|き}かないで ほしい",
+       "dont"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend breaks in while you are talking.",
+      "ja": "話の途中で、友だちが何か言いました。",
+      "ms": "Kawan memotong cakap anda."
+     }
+    },
+    {
+     "gap": [
+      "そう‿なんです。{何|なに}でも ",
+      "{触|さわ}りたがる‿",
+      "んです。"
+     ],
+     "meaning": {
+      "en": "That's right, she wants to touch everything.",
+      "ja": "小さい子どもの話です",
+      "ms": "Betul, semuanya dia nak sentuh."
+     },
+     "wrong": [
+      [
+       "{触|さわ}りたい",
+       "garu"
+      ],
+      [
+       "{触|さわ}って ほしい",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "A shop assistant smiles at your little girl.",
+      "ja": "店員が、小さい娘を見て笑っています。",
+      "ms": "Jurujual tersenyum melihat anak kecil anda."
+     }
+    },
+    {
+     "gap": [
+      "お{母|かあ}さん、{無理|むり}‿を ",
+      "しないで ほしい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Mum, I don't want you to overdo it.",
+      "ja": "高齢の親に言います",
+      "ms": "Mak, saya tak mahu mak paksa diri."
+     },
+     "wrong": [
+      [
+       "して ほしい",
+       "dont"
+      ],
+      [
+       "したくない",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "Your mother carries heavy bags alone.",
+      "ja": "母が、重い荷物を一人で持っています。",
+      "ms": "Emak mengangkat beg berat seorang diri."
+     }
+    },
+    {
+     "gap": [
+      "{息子|むすこ}‿は {新|あたら}しい スマホ‿を ",
+      "ほしがって",
+      " います。"
+     ],
+     "meaning": {
+      "en": "My son wants a new phone.",
+      "ja": "プレゼントを相談します",
+      "ms": "Anak saya mahukan telefon baharu."
+     },
+     "wrong": [
+      [
+       "ほしくて",
+       "garu"
+      ],
+      [
+       "{買|か}いたくて",
+       "garu"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks what your son would like.",
+      "ja": "友だちが、息子のプレゼントを聞きました。",
+      "ms": "Kawan bertanya apa yang anak anda mahu."
+     }
+    },
+    {
+     "gap": [
+      "{一|ひと}つ‿だけ、{嘘|うそ}‿は ",
+      "{言|い}わないで ほしい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Just one thing: I don't want you to lie.",
+      "ja": "大事な話をします",
+      "ms": "Satu sahaja: saya tak mahu awak berbohong."
+     },
+     "wrong": [
+      [
+       "{言|い}って ほしい",
+       "dont"
+      ],
+      [
+       "{言|い}いたくない",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "Your partner asks what matters most to you.",
+      "ja": "恋人が「何がいちばん大事？」と聞きました。",
+      "ms": "Kekasih bertanya apa yang paling penting bagi anda."
+     }
+    },
+    {
+     "gap": [
+      "はい、{子|こ}ども‿が {外|そと}‿で ",
+      "{遊|あそ}びたがる‿",
+      "ので。"
+     ],
+     "meaning": {
+      "en": "Yes, because the children want to play outside.",
+      "ja": "公園にいる理由です",
+      "ms": "Ya, sebab anak-anak nak main di luar."
+     },
+     "wrong": [
+      [
+       "{遊|あそ}びたい",
+       "garu"
+      ],
+      [
+       "{遊|あそ}んで ほしい",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "A neighbour sees you in the park in the cold.",
+      "ja": "寒い日に、公園で近所の人に会いました。",
+      "ms": "Jiran nampak anda di taman pada hari sejuk."
+     }
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿には、{自由|じゆう}‿に ",
+      "{生|い}きて ほしい‿",
+      "と {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "I'd like my children to live freely.",
+      "ja": "子育てのことを聞かれました",
+      "ms": "Saya mahu anak-anak hidup bebas."
+     },
+     "wrong": [
+      [
+       "{生|い}きたい",
+       "want"
+      ],
+      [
+       "{生|い}きないで ほしい",
+       "dont"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks what you wish for your children.",
+      "ja": "子どもへの気持ちを聞かれました。",
+      "ms": "Seseorang bertanya harapan anda untuk anak-anak."
+     }
+    },
+    {
+     "gap": [
+      "{父|ちち}‿は {引|ひ}っ{越|こ}したくない‿と {言|い}って、{家|いえ}‿を ",
+      "{離|はな}れたがりません",
+      "。"
+     ],
+     "meaning": {
+      "en": "My father says he won't move, and doesn't want to leave the house.",
+      "ja": "実家の話です",
+      "ms": "Ayah kata tak mahu pindah, dan enggan meninggalkan rumah."
+     },
+     "wrong": [
+      [
+       "{離|はな}れたい‿です",
+       "garu"
+      ],
+      [
+       "{離|はな}れて ほしい‿です",
+       "want"
+      ]
+     ],
+     "ctx": {
+      "en": "A relative asks if your father will come to live with you.",
+      "ja": "親戚が「お父さんといっしょに住みますか」と聞きました。",
+      "ms": "Saudara bertanya sama ada ayah akan tinggal bersama anda."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{忘|わす}れがちです。{怒|おこ}りっぽいです。{彼|かれ}らしいです。",
+   "about": {
+    "en": "Tend to, -ish, just like",
+    "ja": "「〜がち」「〜っぽい」「〜らしい」",
+    "ms": "Cenderung, mudah, memang sifatnya"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{忘|わす}れます → {忘|わす}れがち ・ {怒|おこ}ります → {怒|おこ}りっぽい ・ {子|こ}ども → {子|こ}どもっぽい、{子|こ}どもらしい",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{子|こ}どもらしい is praise for a child. {子|こ}どもっぽい is said of an adult, and it is not praise.",
+     "ja": "「子どもらしい」はほめる言葉、「子どもっぽい」はほめる言葉ではありません。",
+     "ms": "{子|こ}どもらしい ialah pujian untuk kanak-kanak. {子|こ}どもっぽい untuk orang dewasa, dan bukan pujian."
+    },
+    {
+     "en": "がち is for things you would like to happen less.",
+     "ja": "「がち」は、よくないことに使います。",
+     "ms": "がち untuk perkara yang kita mahu kurangkan."
+    }
+   ],
+   "decoys": [
+    "に",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{忙|いそが}しい‿と、{連絡|れんらく}‿を ",
+      "{忘|わす}れがち‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "When I'm busy, I tend to forget to get in touch.",
+      "ja": "親に謝ります",
+      "ms": "Bila sibuk, saya cenderung lupa menghubungi."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れるがち",
+       "stem"
+      ],
+      [
+       "{忘|わす}れ‿らしい",
+       "gachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{兄|あに}‿は ",
+      "{怒|おこ}りっぽい‿",
+      "ですが、{本当|ほんとう}‿は {優|やさ}しい‿です。"
+     ],
+     "meaning": {
+      "en": "My older brother is quick to anger, but kind at heart.",
+      "ja": "家族の性格です",
+      "ms": "Abang saya cepat marah, tetapi baik hati."
+     },
+     "wrong": [
+      [
+       "{怒|おこ}るっぽい",
+       "stem"
+      ],
+      [
+       "{怒|おこ}り‿らしい",
+       "ppoi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は {春|はる}‿",
+      "らしい",
+      " {天気|てんき}‿ですね。"
+     ],
+     "meaning": {
+      "en": "It's real spring weather today.",
+      "ja": "花が咲いています",
+      "ms": "Cuaca hari ini memang seperti musim bunga."
+     },
+     "wrong": [
+      [
+       "がち",
+       "rashii"
+      ],
+      [
+       "たがり",
+       "rashii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|とし}‿を {取|と}って、",
+      "{忘|わす}れっぽく",
+      " なりました。"
+     ],
+     "meaning": {
+      "en": "I've grown forgetful with age.",
+      "ja": "鍵を探しています",
+      "ms": "Makin tua, saya makin pelupa."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れるっぽい",
+       "stem"
+      ],
+      [
+       "{忘|わす}れらしく",
+       "ppoi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{連絡|れんらく}しない‿のは、{彼|かれ}",
+      "らしく",
+      " ない‿ですね。"
+     ],
+     "meaning": {
+      "en": "Not getting in touch isn't like him.",
+      "ja": "友だちを心配しています",
+      "ms": "Tidak menghubungi, itu bukan sifatnya."
+     },
+     "wrong": [
+      [
+       "がち",
+       "rashii"
+      ],
+      [
+       "ように",
+       "rashii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{最近|さいきん}、{会社|かいしゃ}‿を ",
+      "{休|やす}みがち‿",
+      "ですね。"
+     ],
+     "meaning": {
+      "en": "You've often been off work lately.",
+      "ja": "同僚が心配です",
+      "ms": "Kebelakangan ini awak kerap tak datang kerja."
+     },
+     "wrong": [
+      [
+       "{休|やす}むがち",
+       "stem"
+      ],
+      [
+       "{休|やす}みっぽい",
+       "gachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {言|い}い{方|かた}‿は、{子|こ}ども",
+      "っぽい‿",
+      "ですよ。"
+     ],
+     "meaning": {
+      "en": "That's a childish way to talk.",
+      "ja": "大人の友だちに言います",
+      "ms": "Cara cakap itu kebudak-budakan."
+     },
+     "wrong": [
+      [
+       "がち",
+       "ppoi"
+      ],
+      [
+       "たがり",
+       "ppoi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{金|かね}‿の こと‿で、けんか‿に ",
+      "なりがち‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "We tend to end up quarrelling over money.",
+      "ja": "夫婦の話です",
+      "ms": "Kami cenderung bergaduh tentang wang."
+     },
+     "wrong": [
+      [
+       "なるがち",
+       "stem"
+      ],
+      [
+       "なりっぽい",
+       "gachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}",
+      "らしく",
+      " {生|い}きて ください。"
+     ],
+     "meaning": {
+      "en": "Please live true to yourself.",
+      "ja": "卒業する人に言います",
+      "ms": "Hiduplah mengikut diri sendiri."
+     },
+     "wrong": [
+      [
+       "がち",
+       "rashii"
+      ],
+      [
+       "っぽく",
+       "rashii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この コーヒー‿は {水|みず}",
+      "っぽい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This coffee is watery.",
+      "ja": "味が薄いです",
+      "ms": "Kopi ini cair."
+     },
+     "wrong": [
+      [
+       "がち",
+       "ppoi"
+      ],
+      [
+       "らしい",
+       "ppoi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{朝|あさ}‿は {電車|でんしゃ}‿が ",
+      "{遅|おく}れがち‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Trains tend to be late in the morning.",
+      "ja": "早めに家を出ます",
+      "ms": "Tren cenderung lewat pada waktu pagi."
+     },
+     "wrong": [
+      [
+       "{遅|おく}れるがち",
+       "stem"
+      ],
+      [
+       "{遅|おく}れっぽい",
+       "gachi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{女|おんな}の{子|こ}‿が {着|き}る‿と、{大人|おとな}",
+      "っぽく",
+      " {見|み}えます。"
+     ],
+     "meaning": {
+      "en": "When a girl wears it, she looks grown-up.",
+      "ja": "店で服を見ています",
+      "ms": "Bila budak perempuan memakainya, dia nampak matang."
+     },
+     "wrong": [
+      [
+       "がち",
+       "ppoi"
+      ],
+      [
+       "たがり",
+       "ppoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{早|はや}く {起|お}きなさい。{食|た}べちゃった。",
+   "about": {
+    "en": "Orders and casual speech",
+    "ja": "「〜なさい」「〜ろ」「〜ちゃう」「〜てる」",
+    "ms": "Suruhan dan pertuturan santai"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{起|お}きます → {起|お}きなさい、{起|お}きろ ・ {食|た}べて しまった → {食|た}べちゃった ・ {見|み}て いる → {見|み}てる ・ しなければ → しなきゃ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜なさい is for parents and teachers. 〜ろ and {来|こ}い you will hear and read, but hardly ever need to say.",
+     "ja": "「〜なさい」は親や先生の言葉です。「〜ろ」「来い」は、聞いてわかれば十分です。",
+     "ms": "〜なさい untuk ibu bapa dan guru. 〜ろ dan {来|こ}い cukup sekadar difahami."
+    },
+    {
+     "en": "Write the long forms in letters and at work: {食|た}べて しまいました, {見|み}て います.",
+     "ja": "仕事のメールでは、短くしない形を書きます。",
+     "ms": "Dalam surat dan di tempat kerja, tulis bentuk penuh."
+    }
+   ],
+   "decoys": [
+    "は",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "もう {7時|しちじ}‿ですよ。{早|はや}く ",
+      "{起|お}きなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "It's seven. Get up.",
+      "ja": "お母さんの言葉です",
+      "ms": "Dah pukul tujuh. Bangun cepat."
+     },
+     "wrong": [
+      [
+       "{起|お}きるなさい",
+       "stem"
+      ],
+      [
+       "{起|お}きたい",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ごめん、ケーキ {全部|ぜんぶ} ",
+      "{食|た}べちゃった",
+      "。"
+     ],
+     "meaning": {
+      "en": "Sorry, I've eaten all the cake.",
+      "ja": "家族に謝ります",
+      "ms": "Maaf, kek dah habis saya makan."
+     },
+     "wrong": [
+      [
+       "{食|た}べてる",
+       "sense"
+      ],
+      [
+       "{食|た}べなさい",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま} {何|なに}してる？ テレビ ",
+      "{見|み}てる",
+      "。"
+     ],
+     "meaning": {
+      "en": "What are you doing? Watching TV.",
+      "ja": "友だちと電話しています",
+      "ms": "Tengah buat apa? Tengok TV."
+     },
+     "wrong": [
+      [
+       "{見|み}ちゃった",
+       "sense"
+      ],
+      [
+       "{見|み}なさい",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{寝|ね}る {前|まえ}‿に、{歯|は}‿を ",
+      "{磨|みが}きなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Brush your teeth before bed.",
+      "ja": "子どもに言います",
+      "ms": "Gosok gigi sebelum tidur."
+     },
+     "wrong": [
+      [
+       "{磨|みが}くなさい",
+       "stem"
+      ],
+      [
+       "{磨|みが}きたい",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{父|ちち}‿に もっと ",
+      "{勉強|べんきょう}しろ‿",
+      "と {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "My father told me to study harder.",
+      "ja": "学生のころの話です",
+      "ms": "Ayah suruh saya belajar lebih kuat."
+     },
+     "wrong": [
+      [
+       "{勉強|べんきょう}しよう",
+       "order"
+      ],
+      [
+       "{勉強|べんきょう}しちゃう",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{早|はや}く {出|で}かけ",
+      "なきゃ",
+      "。{遅|おく}れちゃう‿よ。"
+     ],
+     "meaning": {
+      "en": "We've got to leave. We'll be late.",
+      "ja": "朝の玄関です",
+      "ms": "Kena keluar sekarang. Nanti lewat."
+     },
+     "wrong": [
+      [
+       "なさい",
+       "casual"
+      ],
+      [
+       "てる",
+       "casual"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{静|しず}か‿に ",
+      "しなさい",
+      "。{赤|あか}ちゃん‿が {寝|ね}て います。"
+     ],
+     "meaning": {
+      "en": "Be quiet. The baby is asleep.",
+      "ja": "お母さんが子どもに言います",
+      "ms": "Senyap. Bayi sedang tidur."
+     },
+     "wrong": [
+      [
+       "しちゃった",
+       "order"
+      ],
+      [
+       "してる",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ、{鍵|かぎ} ",
+      "{忘|わす}れちゃった",
+      "。"
+     ],
+     "meaning": {
+      "en": "Oh no, I've forgotten my key.",
+      "ja": "家の前で気がつきました",
+      "ms": "Alamak, terlupa kunci."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れなさい",
+       "sense"
+      ],
+      [
+       "{忘|わす}れてる",
+       "casual"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ちゃんと {前|まえ}‿を {見|み}て ",
+      "{座|すわ}りなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Face the front and sit properly.",
+      "ja": "食事のときの行儀です",
+      "ms": "Pandang depan dan duduk elok-elok."
+     },
+     "wrong": [
+      [
+       "{座|すわ}るなさい",
+       "stem"
+      ],
+      [
+       "{座|すわ}っちゃった",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{父|とう}さん、まだ ",
+      "{怒|おこ}ってる",
+      "？"
+     ],
+     "meaning": {
+      "en": "Is Dad still angry?",
+      "ja": "弟が小さい声で聞きます",
+      "ms": "Ayah masih marah?"
+     },
+     "wrong": [
+      [
+       "{怒|おこ}りなさい",
+       "sense"
+      ],
+      [
+       "{怒|おこ}れ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{兄|あに}‿に すぐ ",
+      "{来|こ}い‿",
+      "と {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "My older brother told me to come at once.",
+      "ja": "急いでいる理由です",
+      "ms": "Abang suruh saya datang segera."
+     },
+     "wrong": [
+      [
+       "{来|こ}よう",
+       "order"
+      ],
+      [
+       "{来|き}てる",
+       "order"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{野菜|やさい}‿も {残|のこ}さないで ",
+      "{食|た}べなさい",
+      "。"
+     ],
+     "meaning": {
+      "en": "Eat your vegetables too; don't leave any.",
+      "ja": "晩ごはんの時間です",
+      "ms": "Makan sayur juga, jangan tinggalkan."
+     },
+     "wrong": [
+      [
+       "{食|た}べるなさい",
+       "stem"
+      ],
+      [
+       "{食|た}べちゃった",
+       "order"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

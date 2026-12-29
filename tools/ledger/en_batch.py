@@ -109,7 +109,7 @@ def apply(a):
                 r[12], r[13], r[18], r[19] = c['cards'], c['place'], c['date'], c['who']
                 if 'en' in c:
                     r[4], r[5] = c['en'], c['ja']
-        write_csv(tab, [head, *(rows[k] for k in sorted(rows))])
+        write_csv(tab, [head, *(rows[k] for k in sorted(rows, key=lambda k: (len(k), k)))])
         print(tab, len(rows))
 
 

@@ -1,0 +1,1373 @@
+{
+ "slip_words": [
+  "{食|た}べらせます",
+  "{言|い}うせます",
+  "やめらせました",
+  "{決|き}めらせました",
+  "{運|はこ}ぶせましょう",
+  "{喜|よろこ}ぶせました",
+  "やるせて",
+  "{撮|と}るせて",
+  "{使|つか}うせて",
+  "{言|い}うせて",
+  "{帰|かえ}るせて",
+  "{読|よ}むせて",
+  "{払|はら}うせて",
+  "{参加|さんか}しさせて",
+  "{作|つく}るせました",
+  "{行|い}くせます",
+  "{行|い}きせます",
+  "{書|か}くせて",
+  "{待|ま}つせて",
+  "{休|やす}むせて",
+  "{食|た}べらせて",
+  "{食|た}べさて",
+  "{考|かんが}えらせて",
+  "{決|き}めらせて",
+  "{説明|せつめい}しさせて",
+  "{発表|はっぴょう}しさせて",
+  "{確認|かくにん}しさせました",
+  "{運|はこ}ぶせました",
+  "{読|よ}むせます"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c21",
+ "chapter": 21,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "📊",
+ "title": {
+  "text": "プロジェクトと {会議|かいぎ}",
+  "meaning": {
+   "en": "Have someone do, let me do, tell someone to do, it has been decided",
+   "ja": "「〜せます」「〜せてください」「〜ように言います」「〜ことになりました」",
+   "ms": "Menyuruh, izinkan saya, memberitahu supaya, telah diputuskan"
+  }
+ },
+ "slips": {
+  "caus": {
+   "en": "Someone has another person do it: the ない form without ない, and せます.",
+   "ja": "ほかの人がします：「ない」を取って「せます」。",
+   "ms": "Orang lain yang melakukannya: buang ない, tambah せます."
+  },
+  "ichi": {
+   "en": "{食|た}べます, {決|き}めます and their kind take させます.",
+   "ja": "「食べます、決めます」は「させます」です。",
+   "ms": "{食|た}べます, {決|き}めます dan sejenisnya mengambil させます."
+  },
+  "suru": {
+   "en": "します becomes させます.",
+   "ja": "「します」は「させます」になります。",
+   "ms": "します menjadi させます."
+  },
+  "self": {
+   "en": "Who does it? “Let me do it” needs せて.",
+   "ja": "だれがしますか。自分がするなら「せて」です。",
+   "ms": "Siapa yang membuatnya? “Izinkan saya” perlukan せて."
+  },
+  "you": {
+   "en": "What you ask or tell: the dictionary form or ない form and ように.",
+   "ja": "頼むこと、言うことは「辞書の形・ない形＋ように」です。",
+   "ms": "Perkara yang diminta: bentuk kamus atau ない dan ように."
+  },
+  "nai": {
+   "en": "“Not to do” is ない ように.",
+   "ja": "「しないで」と言うときは「〜ないように」です。",
+   "ms": "“Supaya tidak” ialah ない ように."
+  },
+  "naru": {
+   "en": "Decided by the company, not just me: ことに なりました.",
+   "ja": "会社などで決まったことは「ことになりました」です。",
+   "ms": "Diputuskan oleh syarikat: ことに なりました."
+  },
+  "aida": {
+   "en": "“While” is {間|あいだ}に; “before it changes” is うちに.",
+   "ja": "「している時に」は「間に」、「変わる前に」は「うちに」です。",
+   "ms": "“Semasa” ialah {間|あいだ}に; “sebelum berubah” ialah うちに."
+  },
+  "yotte": {
+   "en": "“It differs with each” is によって.",
+   "ja": "「それぞれ違う」は「によって」です。",
+   "ms": "“Berbeza mengikut” ialah によって."
+  },
+  "hazu": {
+   "en": "You are sure it is not so: はずが ありません.",
+   "ja": "「絶対に違う」と思うときは「はずがありません」です。",
+   "ms": "Anda pasti bukan begitu: はずが ありません."
+  },
+  "made": {
+   "en": "A deadline is までに.",
+   "ja": "締め切りは「までに」です。",
+   "ms": "Tarikh akhir ialah までに."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does it fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{新人|しんじん}に {資料|しりょう}を {作|つく}らせます。",
+   "about": {
+    "en": "Have or let someone do it",
+    "ja": "「〜せます」",
+    "ms": "Menyuruh atau membiarkan orang membuat"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{作|つく}ります → {作|つく}らせます ・ {決|き}めます → {決|き}めさせます ・ します → させます ・ {来|き}ます → {来|こ}させます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The person who does it takes に when there is already an を: {新人|しんじん}に {資料|しりょう}を {作|つく}らせます. With no を, use を: {部下|ぶか}を {行|い}かせます.",
+     "ja": "「を」がもうあるときは「人に」、ないときは「人を」です。",
+     "ms": "Orang yang membuat mengambil に jika sudah ada を: {新人|しんじん}に {資料|しりょう}を {作|つく}らせます. Jika tiada を: {部下|ぶか}を {行|い}かせます."
+    },
+    {
+     "en": "It can mean “make” or “let”. The sentence tells you which. Do not use it for your own boss.",
+     "ja": "「させる」には二つの意味があります。上司には使いません。",
+     "ms": "Boleh bermaksud “menyuruh” atau “membiarkan”. Jangan guna untuk bos sendiri."
+    }
+   ],
+   "decoys": [
+    "は",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{部長|ぶちょう}‿は {新人|しんじん}‿に {資料|しりょう}‿を ",
+      "{作|つく}らせました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The head had the newcomer make the materials.",
+      "ja": "新しい社員の初めての仕事です",
+      "ms": "Ketua jabatan menyuruh pekerja baharu menyediakan bahan."
+     },
+     "wrong": [
+      [
+       "{作|つく}るせました",
+       "caus"
+      ],
+      [
+       "{作|つく}りました",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部下|ぶか}‿を {大阪|おおさか}‿へ ",
+      "{行|い}かせます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll send one of my people to Osaka.",
+      "ja": "出張の人を決めます",
+      "ms": "Saya akan menghantar orang bawahan ke Osaka."
+     },
+     "wrong": [
+      [
+       "{行|い}くせます",
+       "caus"
+      ],
+      [
+       "{行|い}きせます",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{客|きゃく}さん‿を {長|なが}く ",
+      "{待|ま}たせて",
+      " しまいました。"
+     ],
+     "meaning": {
+      "en": "I kept a customer waiting a long time.",
+      "ja": "受付で謝ります",
+      "ms": "Saya membuat pelanggan menunggu lama."
+     },
+     "wrong": [
+      [
+       "{待|ま}つせて",
+       "caus"
+      ],
+      [
+       "{待|ま}って",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿に {野菜|やさい}‿を ",
+      "{食|た}べさせます",
+      "。"
+     ],
+     "meaning": {
+      "en": "I get my child to eat vegetables.",
+      "ja": "家での話です",
+      "ms": "Saya menyuruh anak makan sayur."
+     },
+     "wrong": [
+      [
+       "{食|た}べらせます",
+       "ichi"
+      ],
+      [
+       "{食|た}べます",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新人|しんじん}‿に {注文|ちゅうもん}‿を ",
+      "{確認|かくにん}させました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I had the newcomer check the order.",
+      "ja": "まちがいがないように、しました",
+      "ms": "Saya menyuruh pekerja baharu menyemak pesanan."
+     },
+     "wrong": [
+      [
+       "{確認|かくにん}しさせました",
+       "suru"
+      ],
+      [
+       "{確認|かくにん}しました",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{社長|しゃちょう}‿は {社員|しゃいん}‿に {意見|いけん}‿を ",
+      "{言|い}わせます",
+      "。"
+     ],
+     "meaning": {
+      "en": "The president lets staff speak their minds.",
+      "ja": "いい会社の話です",
+      "ms": "Presiden membenarkan kakitangan memberi pendapat."
+     },
+     "wrong": [
+      [
+       "{言|い}うせます",
+       "caus"
+      ],
+      [
+       "{言|い}います",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{医者|いしゃ}‿は {父|ちち}‿に お{酒|さけ}‿を ",
+      "やめさせました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The doctor made my father give up drinking.",
+      "ja": "家族の話です",
+      "ms": "Doktor menyuruh ayah berhenti minum."
+     },
+     "wrong": [
+      [
+       "やめらせました",
+       "ichi"
+      ],
+      [
+       "やめました",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿は アミンさん‿に {日程|にってい}‿を ",
+      "{決|き}めさせました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The head let Amin decide the schedule.",
+      "ja": "日程の担当の人です",
+      "ms": "Ketua jabatan membiarkan Amin menentukan jadual."
+     },
+     "wrong": [
+      [
+       "{決|き}めらせました",
+       "ichi"
+      ],
+      [
+       "{決|き}めました",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{重|おも}い {荷物|にもつ}‿は {若|わか}い {人|ひと}‿に ",
+      "{運|はこ}ばせましょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "Let's have the young ones carry the heavy things.",
+      "ja": "引っ越しの手配をしています",
+      "ms": "Kita suruh orang muda angkat barang berat."
+     },
+     "wrong": [
+      [
+       "{運|はこ}ぶせましょう",
+       "caus"
+      ],
+      [
+       "{運|はこ}びましょう",
+       "self"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "メンバー‿",
+      "を",
+      " {会議|かいぎ}‿に {参加|さんか}させます。"
+     ],
+     "meaning": {
+      "en": "I'll have the members join the meeting.",
+      "ja": "リーダーが決めました",
+      "ms": "Saya akan menyuruh ahli menyertai mesyuarat."
+     },
+     "wrong": [
+      [
+       "が",
+       "caus"
+      ],
+      [
+       "で",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先生|せんせい}‿は {学生|がくせい}‿",
+      "に",
+      " {報告書|ほうこくしょ}‿を {書|か}かせました。"
+     ],
+     "meaning": {
+      "en": "The teacher had the students write a report.",
+      "ja": "授業の話です",
+      "ms": "Cikgu menyuruh pelajar menulis laporan."
+     },
+     "wrong": [
+      [
+       "を",
+       "caus"
+      ],
+      [
+       "が",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うれしい ニュース‿で、みんな‿を ",
+      "{喜|よろこ}ばせました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I made everyone happy with good news.",
+      "ja": "チームに結果を伝えました",
+      "ms": "Saya menggembirakan semua orang dengan berita baik."
+     },
+     "wrong": [
+      [
+       "{喜|よろこ}ぶせました",
+       "caus"
+      ],
+      [
+       "{喜|よろこ}びました",
+       "self"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "わたしに やらせて ください。",
+   "about": {
+    "en": "Please let me",
+    "ja": "「〜せてください」",
+    "ms": "Izinkan saya"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{休|やす}みます → {休|やす}ませて ください ・ {休|やす}ませて いただけませんか",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜せて いただけませんか is what you say to a boss.",
+     "ja": "上司には「〜せていただけませんか」と言います。",
+     "ms": "〜せて いただけませんか untuk bos."
+    },
+    {
+     "en": "Compare: {休|やす}んで ください (you rest) and {休|やす}ませて ください (let me rest).",
+     "ja": "「休んでください」は相手が、「休ませてください」は自分が休みます。",
+     "ms": "Bandingkan: {休|やす}んで ください (anda berehat) dan {休|やす}ませて ください (izinkan saya berehat)."
+    }
+   ],
+   "decoys": [
+    "を",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この {仕事|しごと}‿は わたし‿に ",
+      "やらせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please let me do this job.",
+      "ja": "自分から言います",
+      "ms": "Biar saya buat kerja ini."
+     },
+     "wrong": [
+      [
+       "やって",
+       "self"
+      ],
+      [
+       "やるせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "すみません、{少|すこ}し ",
+      "{考|かんが}えさせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Sorry, please let me think a little.",
+      "ja": "すぐに返事ができません",
+      "ms": "Maaf, beri saya masa berfikir."
+     },
+     "wrong": [
+      [
+       "{考|かんが}えて",
+       "self"
+      ],
+      [
+       "{考|かんが}えらせて",
+       "ichi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした}、",
+      "{休|やす}ませて",
+      " いただけませんか。"
+     ],
+     "meaning": {
+      "en": "Could I take tomorrow off?",
+      "ja": "上司に頼みます",
+      "ms": "Boleh saya bercuti esok?"
+     },
+     "wrong": [
+      [
+       "{休|やす}んで",
+       "self"
+      ],
+      [
+       "{休|やす}むせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿に ",
+      "{説明|せつめい}させて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please let me explain.",
+      "ja": "お客さんが怒っています",
+      "ms": "Izinkan saya menerangkan."
+     },
+     "wrong": [
+      [
+       "{説明|せつめい}して",
+       "self"
+      ],
+      [
+       "{説明|せつめい}しさせて",
+       "suru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {写真|しゃしん}‿を ",
+      "{撮|と}らせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please let me take a photo of it.",
+      "ja": "発表の資料に使います",
+      "ms": "Izinkan saya ambil gambarnya."
+     },
+     "wrong": [
+      [
+       "{撮|と}って",
+       "self"
+      ],
+      [
+       "{撮|と}るせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿で ",
+      "{発表|はっぴょう}させて",
+      " いただけませんか。"
+     ],
+     "meaning": {
+      "en": "Would you let me present at the meeting?",
+      "ja": "リーダーに頼みます",
+      "ms": "Boleh saya membentangkannya dalam mesyuarat?"
+     },
+     "wrong": [
+      [
+       "{発表|はっぴょう}して",
+       "self"
+      ],
+      [
+       "{発表|はっぴょう}しさせて",
+       "suru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "すみません、{電話|でんわ}‿を ",
+      "{使|つか}わせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Excuse me, please let me use your phone.",
+      "ja": "スマホを忘れました",
+      "ms": "Maaf, boleh saya guna telefon?"
+     },
+     "wrong": [
+      [
+       "{使|つか}って",
+       "self"
+      ],
+      [
+       "{使|つか}うせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わたし‿にも {少|すこ}し ",
+      "{言|い}わせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please let me say something.",
+      "ja": "会議で、手を上げます",
+      "ms": "Izinkan saya berkata sesuatu."
+     },
+     "wrong": [
+      [
+       "{言|い}って",
+       "self"
+      ],
+      [
+       "{言|い}うせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は {先|さき}に ",
+      "{帰|かえ}らせて",
+      " いただけませんか。"
+     ],
+     "meaning": {
+      "en": "Could I go home early today?",
+      "ja": "気分が悪いです",
+      "ms": "Boleh saya balik awal hari ini?"
+     },
+     "wrong": [
+      [
+       "{帰|かえ}って",
+       "self"
+      ],
+      [
+       "{帰|かえ}るせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{資料|しりょう}‿を ",
+      "{読|よ}ませて",
+      " ください。{明日|あした} {返|かえ}します。"
+     ],
+     "meaning": {
+      "en": "Please let me read the materials. I'll give them back tomorrow.",
+      "ja": "先輩に頼みます",
+      "ms": "Izinkan saya membaca bahan itu. Esok saya pulangkan."
+     },
+     "wrong": [
+      [
+       "{読|よ}んで",
+       "self"
+      ],
+      [
+       "{読|よ}むせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は わたし‿に ",
+      "{払|はら}わせて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Let me pay today.",
+      "ja": "食事の後で、友だちに言います",
+      "ms": "Hari ini biar saya bayar."
+     },
+     "wrong": [
+      [
+       "{払|はら}って",
+       "self"
+      ],
+      [
+       "{払|はら}うせて",
+       "caus"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その プロジェクト‿に ",
+      "{参加|さんか}させて",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please let me join that project.",
+      "ja": "部長に頼みます",
+      "ms": "Izinkan saya menyertai projek itu."
+     },
+     "wrong": [
+      [
+       "{参加|さんか}して",
+       "self"
+      ],
+      [
+       "{参加|さんか}しさせて",
+       "suru"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{出|だ}すように {言|い}われました。",
+   "about": {
+    "en": "Tell someone to; it is decided",
+    "ja": "「〜ように言います」「〜ことになりました」",
+    "ms": "Memberitahu supaya; telah diputuskan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{出|だ}して ください → {出|だ}すように {言|い}います ・ {飲|の}まないで ください → {飲|の}まないように {言|い}います ・ {延期|えんき}する ことに なりました",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{言|い}われました: I was told to. {頼|たの}まれました: I was asked to.",
+     "ja": "「言われました」「頼まれました」は、自分が聞いたときです。",
+     "ms": "{言|い}われました: saya disuruh. {頼|たの}まれました: saya diminta."
+    },
+    {
+     "en": "ことに しました is my own decision; ことに なりました is how it turned out. It is also the modest way to tell good news.",
+     "ja": "「ことにしました」は自分の考え、「ことになりました」は決まったことです。",
+     "ms": "ことに しました ialah keputusan saya; ことに なりました ialah keputusan yang dibuat."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{部長|ぶちょう}‿に {報告書|ほうこくしょ}‿を ",
+      "{出|だ}す‿ように",
+      " {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "The head told me to hand in the report.",
+      "ja": "今日は残業します",
+      "ms": "Ketua jabatan menyuruh saya menghantar laporan."
+     },
+     "wrong": [
+      [
+       "{出|だ}した ように",
+       "you"
+      ],
+      [
+       "{出|だ}して",
+       "you"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague asks why you are still here.",
+      "ja": "同僚が「まだ帰らないんですか」と聞きました。",
+      "ms": "Rakan sekerja bertanya kenapa anda belum balik."
+     }
+    },
+    {
+     "gap": [
+      "{医者|いしゃ}‿に お{酒|さけ}‿を ",
+      "{飲|の}まない‿ように",
+      " {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "The doctor told me not to drink.",
+      "ja": "お酒を断ります",
+      "ms": "Doktor melarang saya minum arak."
+     },
+     "wrong": [
+      [
+       "{飲|の}む‿ように",
+       "nai"
+      ],
+      [
+       "{飲|の}まないで いる",
+       "nai"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone offers you a beer.",
+      "ja": "お酒をすすめられました。",
+      "ms": "Seseorang menawarkan bir."
+     }
+    },
+    {
+     "gap": [
+      "{月曜日|げつようび}‿に ",
+      "{延期|えんき}する",
+      " こと‿に なりました。"
+     ],
+     "meaning": {
+      "en": "It has been put off to Monday.",
+      "ja": "日程の変更を伝えます",
+      "ms": "Ditangguhkan ke hari Isnin."
+     },
+     "wrong": [
+      [
+       "{延期|えんき}した",
+       "naru"
+      ],
+      [
+       "{延期|えんき}して",
+       "naru"
+      ]
+     ],
+     "ctx": {
+      "en": "A member asks about Friday's meeting.",
+      "ja": "メンバーが金曜日の会議のことを聞きました。",
+      "ms": "Seorang ahli bertanya tentang mesyuarat Jumaat."
+     }
+    },
+    {
+     "gap": [
+      "はい、{早|はや}く {送|おく}る‿",
+      "ように",
+      " {頼|たの}みました。"
+     ],
+     "meaning": {
+      "en": "Yes, I asked them to send it early.",
+      "ja": "取引先に電話した後です",
+      "ms": "Ya, saya sudah minta mereka hantar awal."
+     },
+     "wrong": [
+      [
+       "こと‿を",
+       "you"
+      ],
+      [
+       "のが",
+       "you"
+      ]
+     ],
+     "ctx": {
+      "en": "The boss asks if you have rung the supplier.",
+      "ja": "上司が「取引先に電話しましたか」と聞きました。",
+      "ms": "Bos bertanya sama ada anda sudah menelefon pembekal."
+     }
+    },
+    {
+     "gap": [
+      "{来月|らいげつ}、{大阪|おおさか}‿へ ",
+      "{転勤|てんきん}する",
+      " こと‿に なりました。"
+     ],
+     "meaning": {
+      "en": "I'm being moved to Osaka next month.",
+      "ja": "お別れのあいさつの前です",
+      "ms": "Saya akan ditukarkan ke Osaka bulan depan."
+     },
+     "wrong": [
+      [
+       "{転勤|てんきん}した",
+       "naru"
+      ],
+      [
+       "{転勤|てんきん}して",
+       "naru"
+      ]
+     ],
+     "ctx": {
+      "en": "You tell your team some news.",
+      "ja": "チームに、大切なことを伝えます。",
+      "ms": "Anda memberitahu pasukan satu berita."
+     }
+    },
+    {
+     "gap": [
+      "{新人|しんじん}‿に もっと {質問|しつもん}する‿",
+      "ように",
+      " {言|い}って ください。"
+     ],
+     "meaning": {
+      "en": "Please tell the newcomer to ask more questions.",
+      "ja": "新人のことを相談されました",
+      "ms": "Tolong beritahu pekerja baharu supaya lebih banyak bertanya."
+     },
+     "wrong": [
+      [
+       "こと‿で",
+       "you"
+      ],
+      [
+       "ので",
+       "you"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague asks how to help the newcomer.",
+      "ja": "同僚が、新人のことを相談しました。",
+      "ms": "Rakan sekerja bertanya cara membantu pekerja baharu."
+     }
+    },
+    {
+     "gap": [
+      "わたし‿が {担当|たんとう}する こと‿に ",
+      "なりました",
+      "。よろしくお{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "It's been decided that I'll be in charge. I look forward to working with you.",
+      "ja": "初めて会う取引先に言います",
+      "ms": "Saya telah ditugaskan. Mohon kerjasama."
+     },
+     "wrong": [
+      [
+       "あります",
+       "naru"
+      ],
+      [
+       "{思|おも}います",
+       "naru"
+      ]
+     ],
+     "ctx": {
+      "en": "You meet a client for the first time.",
+      "ja": "取引先の人に、初めて会いました。",
+      "ms": "Anda bertemu rakan niaga buat kali pertama."
+     }
+    },
+    {
+     "gap": [
+      "{母|はは}‿に {早|はや}く ",
+      "{帰|かえ}る‿ように",
+      " {頼|たの}まれた‿んです。"
+     ],
+     "meaning": {
+      "en": "My mother asked me to come home early.",
+      "ja": "飲み会に行けない理由です",
+      "ms": "Ibu meminta saya balik awal."
+     },
+     "wrong": [
+      [
+       "{帰|かえ}った ように",
+       "you"
+      ],
+      [
+       "{帰|かえ}って",
+       "you"
+      ]
+     ],
+     "ctx": {
+      "en": "They ask you to stay for dinner.",
+      "ja": "晩ごはんに誘われました。",
+      "ms": "Anda diajak makan malam."
+     }
+    },
+    {
+     "gap": [
+      "はい、この {案|あん}‿で ",
+      "{進|すす}める",
+      " こと‿に なりました。"
+     ],
+     "meaning": {
+      "en": "Yes, we are to go ahead with this plan.",
+      "ja": "会議の結果を伝えます",
+      "ms": "Ya, kita akan teruskan dengan cadangan ini."
+     },
+     "wrong": [
+      [
+       "{進|すす}めた",
+       "naru"
+      ],
+      [
+       "{進|すす}めて",
+       "naru"
+      ]
+     ],
+     "ctx": {
+      "en": "A member asks which plan was chosen.",
+      "ja": "メンバーが、決まった案を聞きました。",
+      "ms": "Seorang ahli bertanya cadangan mana yang dipilih."
+     }
+    },
+    {
+     "gap": [
+      "{書類|しょるい}‿を ",
+      "{忘|わす}れない‿ように",
+      " {言|い}って おきました。"
+     ],
+     "meaning": {
+      "en": "I told them not to forget the papers.",
+      "ja": "アルバイトの人の話です",
+      "ms": "Saya sudah ingatkan supaya tidak lupa dokumen."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れる‿ように",
+       "nai"
+      ],
+      [
+       "{忘|わす}れなくて",
+       "nai"
+      ]
+     ],
+     "ctx": {
+      "en": "The boss is worried about the new part-timer.",
+      "ja": "上司が、新しいアルバイトの人を心配しています。",
+      "ms": "Bos risau tentang pekerja sambilan baharu."
+     }
+    },
+    {
+     "gap": [
+      "{今年|ことし}‿は {旅行|りょこう}‿を しない こと‿に ",
+      "なりました",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's to be no trip this year.",
+      "ja": "社員旅行の話です",
+      "ms": "Tahun ini tiada percutian."
+     },
+     "wrong": [
+      [
+       "います",
+       "naru"
+      ],
+      [
+       "できました",
+       "naru"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks about the company trip.",
+      "ja": "社員旅行のことを聞かれました。",
+      "ms": "Seseorang bertanya tentang percutian syarikat."
+     }
+    },
+    {
+     "gap": [
+      "はい、わたし‿にも ",
+      "{相談|そうだん}する‿ように",
+      " {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "Yes, I was told to ask for advice too.",
+      "ja": "先輩の言葉です",
+      "ms": "Ya, saya juga disuruh berbincang."
+     },
+     "wrong": [
+      [
+       "{相談|そうだん}した ように",
+       "you"
+      ],
+      [
+       "{相談|そうだん}して",
+       "you"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague says: {困|こま}ったら {先輩|せんぱい}に {話|はな}して ください。",
+      "ja": "同僚が「困ったら先輩に話してください」と言いました。",
+      "ms": "Rakan sekerja berkata: {困|こま}ったら {先輩|せんぱい}に {話|はな}して ください。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{忘|わす}れない うちに ・ {会社|かいしゃ}によって ・ できる はずが ありません",
+   "about": {
+    "en": "While, by, depending on, it can't be",
+    "ja": "「間に・うちに」「までに〜てしまう」「によって」「はずがない」",
+    "ms": "Semasa, sebelum, mengikut, mustahil"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{出張|しゅっちょう}して いる {間|あいだ}に ・ {忘|わす}れない うちに ・ {3時|さんじ}までに {作|つく}って しまいます ・ {人|ひと}によって {違|ちが}います ・ できる はずが ありません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "うちに has a feeling of “or it will be too late”: {温|あたた}かい うちに どうぞ.",
+     "ja": "「うちに」は「後ではだめです」という感じがします。",
+     "ms": "うちに memberi rasa “nanti terlambat”: {温|あたた}かい うちに どうぞ."
+    },
+    {
+     "en": "はずです (ch 15): it should be so. はずが ありません: it can't be so.",
+     "ja": "「はずです」と「はずがありません」は反対です。",
+     "ms": "はずです: sepatutnya begitu. はずが ありません: mustahil begitu."
+    }
+   ],
+   "decoys": [
+    "を",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{忘|わす}れない ",
+      "うち‿に",
+      "、{書|か}いて おきます。"
+     ],
+     "meaning": {
+      "en": "I'll write it down before I forget.",
+      "ja": "打ち合わせが終わりました",
+      "ms": "Saya catat sebelum terlupa."
+     },
+     "wrong": [
+      [
+       "{間|あいだ}‿に",
+       "aida"
+      ],
+      [
+       "までに",
+       "aida"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿が {出張|しゅっちょう}して いる ",
+      "{間|あいだ}‿に",
+      "、{資料|しりょう}‿を まとめました。"
+     ],
+     "meaning": {
+      "en": "I put the materials together while the head was away.",
+      "ja": "今週した仕事です",
+      "ms": "Saya menyusun bahan semasa ketua jabatan bertugas luar."
+     },
+     "wrong": [
+      [
+       "までに",
+       "aida"
+      ],
+      [
+       "{間|あいだ}",
+       "aida"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{国|くに}‿",
+      "によって",
+      "、{仕事|しごと}‿の {仕方|しかた}‿が {違|ちが}います。"
+     ],
+     "meaning": {
+      "en": "How people work differs from country to country.",
+      "ja": "外国の仲間と話します",
+      "ms": "Cara bekerja berbeza mengikut negara."
+     },
+     "wrong": [
+      [
+       "から",
+       "yotte"
+      ],
+      [
+       "のために",
+       "yotte"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一日|いちにち}‿で できる ",
+      "はず‿が ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It can't be done in a day.",
+      "ja": "仕事が多すぎます",
+      "ms": "Mustahil siap dalam sehari."
+     },
+     "wrong": [
+      [
+       "はず‿です",
+       "hazu"
+      ],
+      [
+       "つもり‿です",
+       "hazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{3時|さんじ}‿",
+      "までに",
+      " {書類|しょるい}‿を {作|つく}って しまいます。"
+     ],
+     "meaning": {
+      "en": "I'll get the papers done by three.",
+      "ja": "4時から会議です",
+      "ms": "Saya akan siapkan dokumen sebelum pukul tiga."
+     },
+     "wrong": [
+      [
+       "まで",
+       "made"
+      ],
+      [
+       "から",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{温|あたた}かい ",
+      "うち‿に",
+      "、{飲|の}んで ください。"
+     ],
+     "meaning": {
+      "en": "Please drink it while it's hot.",
+      "ja": "お茶を出しました",
+      "ms": "Minumlah sementara masih panas."
+     },
+     "wrong": [
+      [
+       "までに",
+       "aida"
+      ],
+      [
+       "{後|あと}で",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人|ひと}‿",
+      "によって",
+      "、{意見|いけん}‿が {違|ちが}います。"
+     ],
+     "meaning": {
+      "en": "Opinions differ from person to person.",
+      "ja": "会議がまとまりません",
+      "ms": "Pendapat berbeza mengikut orang."
+     },
+     "wrong": [
+      [
+       "だけで",
+       "yotte"
+      ],
+      [
+       "までに",
+       "yotte"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {人|ひと}‿が {約束|やくそく}‿を {忘|わす}れる ",
+      "はず‿が ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's no way that person would forget.",
+      "ja": "いつも真面目な人です",
+      "ms": "Tak mungkin dia terlupa janji."
+     },
+     "wrong": [
+      [
+       "はず‿です",
+       "hazu"
+      ],
+      [
+       "{予定|よてい}‿です",
+       "hazu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明|あか}るい ",
+      "うち‿に",
+      "、{帰|かえ}りましょう。"
+     ],
+     "meaning": {
+      "en": "Let's go home while it's still light.",
+      "ja": "山を歩いています",
+      "ms": "Jom balik sementara hari masih cerah."
+     },
+     "wrong": [
+      [
+       "までに",
+       "aida"
+      ],
+      [
+       "{前|まえ}‿に",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{金曜日|きんようび}‿",
+      "までに",
+      " {日程|にってい}‿を {決|き}めて しまいましょう。"
+     ],
+     "meaning": {
+      "en": "Let's get the schedule settled by Friday.",
+      "ja": "来週は忙しいです",
+      "ms": "Jom tetapkan jadual sebelum Jumaat."
+     },
+     "wrong": [
+      [
+       "まで",
+       "made"
+      ],
+      [
+       "し‿か",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日|ひ}‿",
+      "によって",
+      "、{店|みせ}‿の {閉|し}まる {時間|じかん}‿が {違|ちが}います。"
+     ],
+     "meaning": {
+      "en": "Closing time differs from day to day.",
+      "ja": "店の人に聞きました",
+      "ms": "Waktu tutup berbeza mengikut hari."
+     },
+     "wrong": [
+      [
+       "から",
+       "yotte"
+      ],
+      [
+       "だけで",
+       "yotte"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {数字|すうじ}‿が {正|ただ}しい ",
+      "はず‿が ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "These figures can't be right.",
+      "ja": "表のまちがいに気づきました",
+      "ms": "Angka ini tak mungkin betul."
+     },
+     "wrong": [
+      [
+       "はず‿です",
+       "hazu"
+      ],
+      [
+       "ことです",
+       "hazu"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

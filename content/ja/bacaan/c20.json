@@ -1,0 +1,323 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 20,
+  "title": {
+    "text": "{電気|でんき}{代|だい}‿の お{知|し}らせ",
+    "meaning": {
+      "en": "A notice about your electricity bill",
+      "ms": "Notis tentang bil elektrik anda"
+    }
+  },
+  "setting": {
+    "en": "A notice from the power company, sent with the winter bill.",
+    "ja": "電気の会社から、冬の請求書といっしょに届いたお知らせです。",
+    "ms": "Notis daripada syarikat elektrik yang dihantar bersama bil musim sejuk."
+  },
+  "patterns": [
+    "ja-c20-f01",
+    "ja-c20-f02",
+    "ja-c20-f05",
+    "ja-c20-f06",
+    "ja-c20-f07"
+  ],
+  "pools": {
+    "rise": [
+      {
+        "text": "{5パーセント|ごパーセント}",
+        "meaning": {
+          "en": "five per cent",
+          "ja": "5パーセント",
+          "ms": "lima peratus"
+        }
+      },
+      {
+        "text": "{8パーセント|はちパーセント}",
+        "meaning": {
+          "en": "eight per cent",
+          "ja": "8パーセント",
+          "ms": "lapan peratus"
+        }
+      },
+      {
+        "text": "{10パーセント|じゅうパーセント}",
+        "meaning": {
+          "en": "ten per cent",
+          "ja": "10パーセント",
+          "ms": "sepuluh peratus"
+        }
+      }
+    ],
+    "due": [
+      {
+        "text": "{20日|はつか}",
+        "meaning": {
+          "en": "the 20th",
+          "ja": "20日",
+          "ms": "20 hari bulan"
+        }
+      },
+      {
+        "text": "{25日|にじゅうごにち}",
+        "meaning": {
+          "en": "the 25th",
+          "ja": "25日",
+          "ms": "25 hari bulan"
+        }
+      },
+      {
+        "text": "{28日|にじゅうはちにち}",
+        "meaning": {
+          "en": "the 28th",
+          "ja": "28日",
+          "ms": "28 hari bulan"
+        }
+      }
+    ],
+    "way": [
+      {
+        "text": "{銀行|ぎんこう}‿の {口座|こうざ}‿から",
+        "meaning": {
+          "en": "from a bank account",
+          "ja": "銀行の口座から",
+          "ms": "dari akaun bank"
+        }
+      },
+      {
+        "text": "クレジットカード‿で",
+        "meaning": {
+          "en": "by credit card",
+          "ja": "クレジットカードで",
+          "ms": "dengan kad kredit"
+        }
+      },
+      {
+        "text": "コンビニ‿で",
+        "meaning": {
+          "en": "at a convenience store",
+          "ja": "コンビニで",
+          "ms": "di kedai serbaneka"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "お{知|し}らせ",
+      "text": "いつも ありがとうございます。{石油|せきゆ}‿の {値段|ねだん}‿が {急激|きゅうげき}‿に {上|あ}がった せい‿で、{来月|らいげつ}‿から {電気|でんき}{代|だい}‿を {rise} {値上|ねあ}げします。",
+      "meaning": {
+        "en": "Thank you for being our customer. Because the price of oil has gone up sharply, we will raise our charges by {rise} from next month.",
+        "ms": "Terima kasih kerana menjadi pelanggan kami. Harga minyak naik mendadak, jadi caj elektrik akan naik {rise} mulai bulan depan."
+      }
+    },
+    {
+      "text": "{平均|へいきん}‿の うち‿では、{一|いち}か{月|げつ}‿の {支払|しはら}い‿が {400円|よんひゃくえん}ぐらい {増|ふ}えます。{申|もう}し{訳|わけ}ありません‿が、よろしくお{願|ねが}いします。",
+      "meaning": {
+        "en": "For an average household, the monthly payment will go up by about 400 yen. We are sorry, and ask for your understanding.",
+        "ms": "Bagi isi rumah biasa, bayaran bulanan akan naik kira-kira 400 yen. Kami memohon maaf dan pengertian anda."
+      }
+    },
+    {
+      "text": "{冬|ふゆ}‿に いちばん {電気|でんき}‿を {使|つか}う‿のは {暖房|だんぼう}‿です。{使|つか}う {電気|でんき}‿の {割合|わりあい}‿は、{暖房|だんぼう}‿が {40パーセント|よんじゅうパーセント}、{冷蔵庫|れいぞうこ}‿が {15パーセント|じゅうごパーセント}、{部屋|へや}‿の {電気|でんき}‿が {10パーセント|じゅうパーセント}、{残|のこ}り‿が ほか‿の {物|もの}‿です。",
+      "meaning": {
+        "en": "What uses most electricity in winter is heating. Heating takes 40 per cent, the fridge 15 per cent, lights 10 per cent, and other things the rest.",
+        "ms": "Yang paling banyak menggunakan elektrik pada musim sejuk ialah pemanas: 40 peratus. Peti sejuk 15 peratus, lampu 10 peratus, selebihnya barang lain."
+      }
+    },
+    {
+      "text": "{節約|せつやく}‿の {方法|ほうほう}‿を {三|みっ}つ ご{紹介|しょうかい}します。{一|ひと}つ{目|め}‿は、{暖房|だんぼう}‿の {温度|おんど}‿です。{1度|いちど} {下|さ}げる‿だけで、{電気|でんき}{代|だい}‿が かなり {変|か}わります。",
+      "meaning": {
+        "en": "Here are three ways to save. The first is the heating. Just one degree lower makes quite a difference to the bill.",
+        "ms": "Berikut tiga cara berjimat. Pertama, suhu pemanas. Turun satu darjah sahaja, bil berubah agak banyak."
+      }
+    },
+    {
+      "text": "{二|ふた}つ{目|め}‿は、カーテン‿です。{夜|よる}、カーテン‿を {開|あ}けた まま‿に せずに、{早|はや}く {閉|し}める‿ように して ください。{部屋|へや}‿が {冷|ひ}えません。",
+      "meaning": {
+        "en": "The second is curtains. At night, don't leave the curtains open; please close them early. The room will not get cold.",
+        "ms": "Kedua, langsir. Pada waktu malam, jangan biarkan langsir terbuka; tutuplah awal. Bilik tidak akan sejuk."
+      }
+    },
+    {
+      "text": "{三|みっ}つ{目|め}‿は、{使|つか}わない {物|もの}‿の スイッチ‿です。テレビ‿や パソコン‿は、{消|け}す‿だけで なく、{長|なが}く {使|つか}わない とき‿は、{抜|ぬ}く‿ように して ください。",
+      "meaning": {
+        "en": "The third is switches. With the TV and computer, don't just turn them off: unplug them when you will not use them for long.",
+        "ms": "Ketiga, suis. Televisyen dan komputer bukan sahaja perlu ditutup, malah dicabut palamnya apabila lama tidak digunakan."
+      }
+    },
+    {
+      "text": "{今月|こんげつ}‿の {支払|しはら}い‿の {期限|きげん}‿は {due}‿です。{支払|しはら}い‿は {way} できます。わからない こと‿は、{窓口|まどぐち}‿に お{問|と}い{合|あ}わせください。",
+      "meaning": {
+        "en": "This month's payment is due on {due}. You can pay {way}. If anything is unclear, please ask our desk.",
+        "ms": "Tarikh akhir bayaran bulan ini ialah {due}. Bayaran boleh dibuat {way}. Kalau ada yang tidak jelas, sila tanya kaunter kami."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "rise",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much will the charge go up?",
+          "ja": "電気代は、どのぐらい上がりますか。",
+          "ms": "Berapakah kenaikan caj elektrik?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "due",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is this month's payment due?",
+          "ja": "今月の支払いは、いつまでですか。",
+          "ms": "Bilakah tarikh akhir bayaran bulan ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "way",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How can you pay?",
+          "ja": "どうやって払えますか。",
+          "ms": "Bagaimanakah bayaran boleh dibuat?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "rise",
+      "q": {
+        "text": "{来月|らいげつ}‿から {電気|でんき}{代|だい}‿が {rise} {高|たか}く なります。",
+        "meaning": {
+          "en": "From next month electricity costs {rise} more.",
+          "ja": "来月から電気代が{rise}高くなります。",
+          "ms": "Mulai bulan depan elektrik naik {rise}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is the price going up?",
+          "ja": "どうして値上げをしますか。",
+          "ms": "Mengapakah harga dinaikkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{冬|ふゆ}‿は {寒|さむ}い‿からです。",
+          "meaning": {
+            "en": "Because winter is cold.",
+            "ja": "冬は寒いからです。",
+            "ms": "Kerana musim sejuk."
+          }
+        },
+        {
+          "text": "{石油|せきゆ}‿が {高|たか}く なった‿からです。",
+          "meaning": {
+            "en": "Because oil has got dearer.",
+            "ja": "石油が高くなったからです。",
+            "ms": "Kerana minyak semakin mahal."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿が {減|へ}った‿からです。",
+          "meaning": {
+            "en": "Because there are fewer customers.",
+            "ja": "お客さんが減ったからです。",
+            "ms": "Kerana pelanggan berkurang."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What uses most electricity in winter?",
+          "ja": "冬に、いちばん電気を使うのは何ですか。",
+          "ms": "Apakah yang paling banyak menggunakan elektrik pada musim sejuk?"
+        }
+      },
+      "options": [
+        {
+          "text": "{暖房|だんぼう}",
+          "meaning": {
+            "en": "heating",
+            "ja": "暖房",
+            "ms": "pemanas"
+          }
+        },
+        {
+          "text": "{冷蔵庫|れいぞうこ}",
+          "meaning": {
+            "en": "the fridge",
+            "ja": "冷蔵庫",
+            "ms": "peti sejuk"
+          }
+        },
+        {
+          "text": "{部屋|へや}‿の {電気|でんき}",
+          "meaning": {
+            "en": "lights",
+            "ja": "部屋の電気",
+            "ms": "lampu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do with the curtains?",
+          "ja": "カーテンは、どうしたらいいですか。",
+          "ms": "Apakah yang perlu dilakukan dengan langsir?"
+        }
+      },
+      "options": [
+        {
+          "text": "{夜|よる}‿も {開|あ}けて おきます。",
+          "meaning": {
+            "en": "Leave them open at night.",
+            "ja": "夜も開けておきます。",
+            "ms": "Biarkan terbuka pada waktu malam."
+          }
+        },
+        {
+          "text": "{毎月|まいつき} {洗濯|せんたく}します。",
+          "meaning": {
+            "en": "Wash them every month.",
+            "ja": "毎月洗濯します。",
+            "ms": "Basuh setiap bulan."
+          }
+        },
+        {
+          "text": "{夜|よる}、{早|はや}く {閉|し}めます。",
+          "meaning": {
+            "en": "Close them early at night.",
+            "ja": "夜、早く閉めます。",
+            "ms": "Tutup awal pada waktu malam."
+          }
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

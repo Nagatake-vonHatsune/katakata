@@ -136,7 +136,7 @@ def apply(a):
                     r[2], r[12] = c['reading'], r[12].replace('Reading to add', '').strip('; ')
                 r[18] = ', '.join(x for x in [r[18], c['cards']] if x)
                 r[19] = '; '.join(x for x in [r[19], c['place']] if x)
-        write_csv(tab, [head, *(rows[k] for k in sorted(rows))])
+        write_csv(tab, [head, *(rows[k] for k in sorted(rows, key=lambda k: (len(k), k)))])
         print(tab, len(rows))
 
 
