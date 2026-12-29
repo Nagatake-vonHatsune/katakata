@@ -1,0 +1,257 @@
+{
+  "chapter": 19,
+  "title": {
+    "ms": "Rumah untuk disewa",
+    "en": "House for rent",
+    "ja": "貸家"
+  },
+  "setting": {
+    "en": "A notice on a website. The owner is looking for a tenant.",
+    "ja": "ウェブサイトのお知らせです。大家さんが借りる人を探しています。"
+  },
+  "frames": [
+    "ms-c19-f02",
+    "ms-c19-f06",
+    "ms-c19-f07",
+    "ms-c19-f10"
+  ],
+  "pools": {
+    "n": [
+      {
+        "ms": "satu",
+        "en": "one year",
+        "ja": "1年"
+      },
+      {
+        "ms": "dua",
+        "en": "two years",
+        "ja": "2年"
+      },
+      {
+        "ms": "tiga",
+        "en": "three years",
+        "ja": "3年"
+      }
+    ],
+    "bilik": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "二つ"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "三つ"
+      },
+      {
+        "ms": "empat",
+        "en": "four",
+        "ja": "四つ"
+      }
+    ],
+    "dekat": [
+      {
+        "ms": "stesen",
+        "en": "the station",
+        "ja": "駅"
+      },
+      {
+        "ms": "sekolah",
+        "en": "a school",
+        "ja": "学校"
+      },
+      {
+        "ms": "hospital",
+        "en": "the hospital",
+        "ja": "病院"
+      }
+    ],
+    "sewa": [
+      {
+        "ms": "RM1,500",
+        "en": "RM1,500",
+        "ja": "1,500リンギット"
+      },
+      {
+        "ms": "RM1,900",
+        "en": "RM1,900",
+        "ja": "1,900リンギット"
+      },
+      {
+        "ms": "RM2,300",
+        "en": "RM2,300",
+        "ja": "2,300リンギット"
+      }
+    ],
+    "hari": [
+      {
+        "ms": "hari Sabtu",
+        "en": "Saturday",
+        "ja": "土曜日"
+      },
+      {
+        "ms": "hari Ahad",
+        "en": "Sunday",
+        "ja": "日曜日"
+      },
+      {
+        "ms": "hari Jumaat",
+        "en": "Friday",
+        "ja": "金曜日"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Rumah untuk disewa! Saya mahu menyewakan rumah saya, memandangkan saya akan bekerja di Johor selama {n} tahun.",
+      "en": "House for rent! I want to rent out my house, given that I'll be working in Johor for {n}.",
+      "ja": "貸家です！ジョホールで{n}働くことになったので、家をお貸しします。"
+    },
+    {
+      "ms": "Rumah ini terletak di tingkat lapan. Ada {bilik} bilik tidur, dua bilik air dan balkoni dengan pemandangan yang cantik.",
+      "en": "The house is on the eighth floor. There are {bilik} bedrooms, two bathrooms, and a balcony with a beautiful view.",
+      "ja": "家は8階にあります。寝室が{bilik}、浴室が二つ、そして眺めのきれいなベランダがあります。"
+    },
+    {
+      "ms": "Kawasan ini bukan sahaja sunyi, malah berdekatan dengan {dekat}. Pengangkutan awam juga mudah.",
+      "en": "This area is not only quiet, it is also near {dekat}. Public transport is easy too.",
+      "ja": "この辺りは静かなだけでなく、{dekat}にも近いです。公共交通機関も便利です。"
+    },
+    {
+      "ms": "Kemudahan di sini lengkap: ada kolam renang, taman permainan dan pengawal.",
+      "en": "The facilities here are complete: there is a swimming pool, a playground and a guard.",
+      "ja": "施設もそろっています。プール、遊び場があり、警備員もいます。"
+    },
+    {
+      "ms": "Sewanya {sewa} sebulan, termasuk internet. Penyewa menanggung bil elektrik dan bil air.",
+      "en": "The rent is {sewa} a month, including the internet. The tenant pays the electricity and water bills.",
+      "ja": "家賃は月{sewa}、インターネット込みです。電気代と水道代は借りる方の負担です。"
+    },
+    {
+      "ms": "Perabot sudah ada: katil, almari, meja dan peti sejuk. Penyewa hanya perlu membawa baju!",
+      "en": "The furniture is already there: beds, wardrobes, a table and a fridge. The tenant only needs to bring clothes!",
+      "ja": "家具はあります。ベッド、たんす、テーブル、冷蔵庫です。服だけ持って来てください！"
+    },
+    {
+      "ms": "Saya membenarkan haiwan peliharaan, asalkan rumah ini bersih apabila penyewa berpindah.",
+      "en": "I allow pets, as long as the house is clean when the tenant moves out.",
+      "ja": "退去の時にきれいであれば、ペットも大丈夫です。"
+    },
+    {
+      "ms": "Kalau anda berminat, sila telefon saya. Saya boleh tunjukkan rumah ini pada {hari}.",
+      "en": "If you are interested, please phone me. I can show you the house on {hari}.",
+      "ja": "興味のある方はお電話ください。{hari}にご案内できます。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa lamakah pemilik akan bekerja di Johor?",
+        "en": "How long will the owner work in Johor?",
+        "ja": "大家さんはジョホールでどのくらい働きますか。"
+      },
+      "slot": "n"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Ada berapa bilik tidur?",
+        "en": "How many bedrooms are there?",
+        "ja": "寝室はいくつありますか。"
+      },
+      "slot": "bilik"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Rumah ini berdekatan dengan apa?",
+        "en": "What is the house near?",
+        "ja": "家は何の近くにありますか。"
+      },
+      "slot": "dekat"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapakah sewa bulanan rumah ini?",
+        "en": "How much is the monthly rent?",
+        "ja": "毎月の家賃はいくらですか。"
+      },
+      "slot": "sewa"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Bilakah kita boleh melihat rumah ini?",
+        "en": "When can we see the house?",
+        "ja": "いつ家を見られますか。"
+      },
+      "slot": "hari"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Penyewa membayar {sewa} sebulan, dan membayar bil elektrik juga.",
+        "en": "The tenant pays {sewa} a month, and the electricity bill too.",
+        "ja": "借りる人は月{sewa}と、電気代も払います。"
+      },
+      "slot": "sewa"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Mengapakah pemilik mahu menyewakan rumah ini?",
+        "en": "Why does the owner want to rent out this house?",
+        "ja": "大家さんはなぜ家を貸したいのですか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana rumah ini terlalu kecil.",
+          "en": "Because the house is too small.",
+          "ja": "家が小さすぎるから。"
+        },
+        {
+          "ms": "Kerana dia akan bekerja di tempat lain.",
+          "en": "Because the owner will work somewhere else.",
+          "ja": "ほかの所で働くから。"
+        },
+        {
+          "ms": "Kerana jirannya bising.",
+          "en": "Because the neighbours are noisy.",
+          "ja": "近所がうるさいから。"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Penyewa boleh membawa kucing. Apakah syaratnya?",
+        "en": "The tenant may bring a cat. What is the condition?",
+        "ja": "猫を連れて来てもいいです。条件は何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Kucing itu mesti kecil.",
+          "en": "The cat must be small.",
+          "ja": "猫は小さくなければならない。"
+        },
+        {
+          "ms": "Penyewa mesti membayar lebih.",
+          "en": "The tenant must pay more.",
+          "ja": "借りる人は多く払わなければならない。"
+        },
+        {
+          "ms": "Rumah itu mesti bersih apabila penyewa keluar.",
+          "en": "The house must be clean when the tenant leaves.",
+          "ja": "出る時に家がきれいでなければならない。"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

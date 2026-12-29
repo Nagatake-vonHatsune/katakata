@@ -20,8 +20,8 @@ import { actionLine } from './action';
 
 /** The fresh-rounds key for the last test's items (memory only), so the next test asks others where it can. */
 const recentKey = () => (course === 'ms' ? 'ujian' : 'ujian:' + course);
-/** Where the questions come from: the Malay trainers at the learner's levels, or the course's drills up to the learner's chapter. */
-const sourcesHere = () => (course === 'ms' ? ujianSources(levelsHere()) : courseSources(course, silapChapter()));
+/** Where the questions come from: the Malay trainers at the learner's levels, and the course's drills up to the learner's chapter (in Malay, those of chapter 19 on). */
+const sourcesHere = () => [...(course === 'ms' ? ujianSources(levelsHere()) : []), ...courseSources(course, silapChapter())];
 const scopeLine = () => {
   const lv = levelsHere();
   if (course !== 'ms') return t('ujian.scope_drills', { n: Math.max(...drillPacks().map((p) => p.chapter).filter((n) => n <= silapChapter()), 1) });

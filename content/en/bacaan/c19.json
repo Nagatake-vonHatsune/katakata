@@ -1,0 +1,344 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 19,
+  "title": {
+    "text": "A flat to share",
+    "meaning": {
+      "ja": "一緒に住む人を探しています",
+      "ms": "Mencari rakan serumah"
+    }
+  },
+  "setting": {
+    "en": "Aini puts an advert online. She needs a new housemate.",
+    "ja": "アイニさんがネットに広告を出しました。新しいハウスメイトを探しています。",
+    "ms": "Aini menyiarkan iklan di internet. Dia memerlukan rakan serumah baharu."
+  },
+  "patterns": [
+    "en-c19-f01",
+    "en-c19-f03",
+    "en-c19-f05",
+    "en-c19-f06"
+  ],
+  "pools": {
+    "rent": [
+      {
+        "text": "650",
+        "meaning": {
+          "ja": "650",
+          "ms": "650"
+        }
+      },
+      {
+        "text": "700",
+        "meaning": {
+          "ja": "700",
+          "ms": "700"
+        }
+      },
+      {
+        "text": "850",
+        "meaning": {
+          "ja": "850",
+          "ms": "850"
+        }
+      }
+    ],
+    "when": [
+      {
+        "text": "1 July",
+        "meaning": {
+          "ja": "7月1日",
+          "ms": "1 Julai"
+        }
+      },
+      {
+        "text": "15 July",
+        "meaning": {
+          "ja": "7月15日",
+          "ms": "15 Julai"
+        }
+      },
+      {
+        "text": "1 August",
+        "meaning": {
+          "ja": "8月1日",
+          "ms": "1 Ogos"
+        }
+      }
+    ],
+    "near": [
+      {
+        "text": "a train station",
+        "meaning": {
+          "ja": "電車の駅",
+          "ms": "stesen tren"
+        }
+      },
+      {
+        "text": "a big supermarket",
+        "meaning": {
+          "ja": "大きなスーパー",
+          "ms": "pasar raya besar"
+        }
+      },
+      {
+        "text": "a quiet park",
+        "meaning": {
+          "ja": "静かな公園",
+          "ms": "taman yang tenang"
+        }
+      }
+    ],
+    "thing": [
+      {
+        "text": "a bed and a wardrobe",
+        "meaning": {
+          "ja": "ベッドと洋服だんす",
+          "ms": "katil dan almari pakaian"
+        }
+      },
+      {
+        "text": "a bed and a desk",
+        "meaning": {
+          "ja": "ベッドと机",
+          "ms": "katil dan meja"
+        }
+      },
+      {
+        "text": "a desk and two shelves",
+        "meaning": {
+          "ja": "机と棚二つ",
+          "ms": "meja dan dua rak"
+        }
+      }
+    ],
+    "pet": [
+      {
+        "text": "a cat",
+        "meaning": {
+          "ja": "猫",
+          "ms": "seekor kucing"
+        }
+      },
+      {
+        "text": "two cats",
+        "meaning": {
+          "ja": "猫2匹",
+          "ms": "dua ekor kucing"
+        }
+      },
+      {
+        "text": "a small dog",
+        "meaning": {
+          "ja": "小さな犬",
+          "ms": "seekor anjing kecil"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Hi! I'm Aini, and I've been living in this condo for four years. My housemate is moving out next month, so I'm looking for someone to share with.",
+      "meaning": {
+        "ja": "こんにちは、アイニです。このコンドミニアムに住んで4年になります。来月ハウスメイトが引っ越すので、一緒に住む人を探しています。",
+        "ms": "Hai! Saya Aini. Sudah empat tahun saya tinggal di kondo ini. Rakan serumah saya akan berpindah bulan depan, jadi saya mencari pengganti."
+      }
+    },
+    {
+      "text": "The room that is free isn't big, but it's bright and it has {thing}. You would share the bathroom with me.",
+      "meaning": {
+        "ja": "空いている部屋は広くありませんが、明るくて、{thing}があります。浴室は私と共用です。",
+        "ms": "Bilik yang kosong itu tidak besar, tetapi cerah dan ada {thing}. Bilik air dikongsi dengan saya."
+      }
+    },
+    {
+      "text": "The rent is {rent} ringgit a month, including water and the internet. We split the electricity bill, because I work from home and use the aircon a lot.",
+      "meaning": {
+        "ja": "家賃は水道とインターネット込みで月{rent}リンギットです。電気代は割り勘です。私が在宅勤務で、エアコンをよく使うからです。",
+        "ms": "Sewanya {rent} ringgit sebulan, termasuk air dan internet. Bil elektrik dibahagi dua, kerana saya bekerja dari rumah dan banyak menggunakan penyaman udara."
+      }
+    },
+    {
+      "text": "The condo is next to {near}. The facilities are old, but the pool is clean, and the security is good.",
+      "meaning": {
+        "ja": "コンドミニアムは{near}の隣です。施設は古いですが、プールは清潔で、警備もしっかりしています。",
+        "ms": "Kondo ini di sebelah {near}. Kemudahannya sudah lama, tetapi kolam renangnya bersih dan keselamatannya baik."
+      }
+    },
+    {
+      "text": "I have {pet}, so please don't reply unless you like pets! Guests are fine as long as you tell me first.",
+      "meaning": {
+        "ja": "{pet}を飼っているので、ペットが好きな方だけご連絡ください！お客さんは、先に教えてもらえれば大丈夫です。",
+        "ms": "Saya ada {pet}, jadi jangan balas kecuali anda suka haiwan! Tetamu boleh datang asalkan anda beritahu saya dahulu."
+      }
+    },
+    {
+      "text": "You can move in on {when}. I ask for one month's rent as a deposit, and you get it back when you leave, unless there is damage.",
+      "meaning": {
+        "ja": "{when}から入居できます。敷金は家賃1か月分で、破損がなければ、退去の時にお返しします。",
+        "ms": "Anda boleh berpindah masuk pada {when}. Depositnya sewa sebulan, dan akan dipulangkan apabila anda keluar, kecuali ada kerosakan."
+      }
+    },
+    {
+      "text": "If you're interested, send me a message and tell me a little about yourself. I can show you around any evening after seven.",
+      "meaning": {
+        "ja": "興味があれば、簡単な自己紹介を添えてメッセージをください。7時以降なら、いつでもご案内します。",
+        "ms": "Kalau berminat, hantar mesej dan ceritakan sedikit tentang diri anda. Saya boleh tunjukkan rumah ini pada mana-mana malam selepas pukul tujuh."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "rent",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is the rent, in ringgit?",
+          "ja": "家賃は何リンギットですか。",
+          "ms": "Berapakah sewanya, dalam ringgit?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "thing",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is in the room?",
+          "ja": "部屋には何がありますか。",
+          "ms": "Apakah yang ada di dalam bilik itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "near",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is next to the condo?",
+          "ja": "コンドミニアムの隣には何がありますか。",
+          "ms": "Apakah yang ada di sebelah kondo itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "when",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When can the new housemate move in?",
+          "ja": "いつから入居できますか。",
+          "ms": "Bilakah rakan serumah baharu boleh berpindah masuk?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "pet",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What animals live with Aini?",
+          "ja": "アイニさんは何を飼っていますか。",
+          "ms": "Apakah haiwan yang Aini bela?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "rent",
+      "q": {
+        "text": "You pay {rent} ringgit, and then half of the electricity bill.",
+        "meaning": {
+          "en": "The rent is {rent}, but it doesn't include every bill.",
+          "ja": "{rent}リンギットのほかに、電気代の半分を払います。",
+          "ms": "Anda membayar {rent} ringgit, dan separuh daripada bil elektrik."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is Aini looking for someone?",
+          "ja": "アイニさんはなぜ人を探していますか。",
+          "ms": "Mengapakah Aini mencari seseorang?"
+        }
+      },
+      "options": [
+        {
+          "text": "She can't afford the flat now.",
+          "meaning": {
+            "en": "It is too expensive for her.",
+            "ja": "家賃が払えなくなったから。",
+            "ms": "Dia tidak mampu lagi."
+          }
+        },
+        {
+          "text": "The person who lives with her is leaving.",
+          "meaning": {
+            "en": "There will be a free room.",
+            "ja": "同居人が出て行くから。",
+            "ms": "Rakan serumahnya akan keluar."
+          }
+        },
+        {
+          "text": "Her cat needs a friend.",
+          "meaning": {
+            "en": "It is alone all day.",
+            "ja": "猫に友達が必要だから。",
+            "ms": "Kucingnya perlukan kawan."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will you not get the deposit back?",
+          "ja": "敷金が戻らないのは、どんな時ですか。",
+          "ms": "Bilakah deposit tidak dipulangkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "When you leave after a year.",
+          "meaning": {
+            "en": "You stayed a long time.",
+            "ja": "1年後に出る時。",
+            "ms": "Apabila keluar selepas setahun."
+          }
+        },
+        {
+          "text": "When a guest comes.",
+          "meaning": {
+            "en": "You forgot to tell her.",
+            "ja": "客が来た時。",
+            "ms": "Apabila tetamu datang."
+          }
+        },
+        {
+          "text": "When something in the room is broken.",
+          "meaning": {
+            "en": "She has to pay for it.",
+            "ja": "部屋の物が壊れている時。",
+            "ms": "Apabila ada barang yang rosak."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

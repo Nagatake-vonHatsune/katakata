@@ -11,9 +11,9 @@ const packs = drillPacks('en');
 const steps = packs.flatMap(drillSteps);
 
 describe('the English drills', () => {
-  it('has a pack for every chapter, and none for Malay (its drills are the trainers)', () => {
+  it('has a pack for every chapter, and Malay only from chapter 19 (chapters 1 to 18 have the trainers)', () => {
     expect(packs.map((p) => p.chapter)).toEqual(contentFor('en').chapters.map((c) => c.chapter));
-    expect(drillPacks('ms')).toEqual([]);
+    expect(drillPacks('ms').map((p) => p.chapter)).toEqual(contentFor('ms').chapters.map((c) => c.chapter).filter((n) => n > 18));
     expect(drillPack(3, 'en')).toBe(drillPack('c03', 'en'));
     for (const s of steps) expect(drillSource(s).step.text).toBe(s.ms);
     // The two engines' pools are kept by pack name: no English pack is named like a Malay one.

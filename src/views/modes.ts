@@ -92,7 +92,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       passageFor(chapter) ? button('📖 ' + t('bacaan.button'), () => nav.go(`bacaan/${chapter}`), 'btn btn-wide bacaan-btn') : null,
       // The chapter's story (src/core/cerita.ts): the same words again, in something to finish.
       story ? button(`${story.emoji} ${t('cerita.button')} · ${story.title.text}`, () => nav.go(`cerita/${story.id}`), 'btn btn-wide cerita-btn') : null,
-      course === 'ms' ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
+      course === 'ms' && !drillPack(chapter) ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
         ? h(

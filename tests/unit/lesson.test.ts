@@ -7,6 +7,7 @@ import { buildSlides, CHECK_FRAMES, CHECK_REPLIES, CHECK_WORDS } from '../../src
 import { content } from '../../src/core/content';
 import { IMB_PARTS } from '../../src/core/imbuhan';
 import { DRILLS, goStage, lessonPlan, parsePlace, placeFor, STAGES, STAGE_MINUTES, stepCount } from '../../src/core/lesson';
+import { drillPack } from '../../src/core/latihan';
 import { silapStep } from '../../src/core/silap';
 
 const ROOT = join(__dirname, '../..');
@@ -17,7 +18,7 @@ describe('lesson plans', () => {
     expect(Object.values(STAGE_MINUTES).reduce((a, b) => a + b, 0)).toBe(120);
   });
   it('every chapter has a lesson with all nine parts, each with at least one step that has something to show', () => {
-    expect(content.chapters.length).toBe(18);
+    expect(content.chapters.length).toBe(19);
     for (const c of content.chapters) {
       const l = lessonPlan(c.chapter)!;
       expect(l, `chapter ${c.chapter}`).toBeTruthy();
@@ -29,7 +30,7 @@ describe('lesson plans', () => {
       }
     }
     expect(lessonPlan(0)).toBeNull();
-    expect(lessonPlan(19)).toBeNull();
+    expect(lessonPlan(20)).toBeNull();
   });
   it('class steps build their slides, and a limit caps them', () => {
     for (const c of content.chapters)
@@ -52,6 +53,12 @@ describe('lesson plans', () => {
       for (const step of drill) expect(step, `chapter ${n}`).toMatchObject({ kind: 'route', route: expect.stringMatching(new RegExp(`^silap/ms/${pack}/`)) });
     }
   });
+  it('chapter 19, the first in the format of the other courses, takes its page and its drill steps', () => {
+    const at = (id: string) => lessonPlan(19)!.stages.find((s) => s.id === id)!.steps.flatMap((s) => (s.kind === 'route' ? [s.route] : []));
+    expect(at('grammar')).toEqual(['guru/19/grammar', 'latihan/c19/a']);
+    expect(at('drill')).toEqual(['latihan/c19/a', 'latihan/c19/b', 'latihan/c19/c']);
+    expect(at('stretch')).toEqual(['latihan/c19/d']);
+  });
   it('every practice-screen step names a screen that exists: Bacaan, Guru, a Jangan Silap step, an Imbuhan part', () => {
     const main = read('src/main.ts');
     for (const c of content.chapters)
@@ -61,7 +68,8 @@ describe('lesson plans', () => {
           const [route, a, b, d] = step.route.split('/');
           expect(main, step.route).toContain(`case '${route}':`);
           if (route === 'bacaan') expect(read(`content/bacaan/c${String(a).padStart(2, '0')}.json`)).toBeTruthy();
-          if (route === 'guru') expect(read(`content/guru/ms/c${String(a).padStart(2, '0')}.json`)).toBeTruthy();
+          if (route === 'guru') expect(read(`content/${Number(a) > 18 ? 'ms/guru' : 'guru/ms'}/c${String(a).padStart(2, '0')}.json`)).toBeTruthy();
+          if (route === 'latihan') expect(drillPack(a, 'ms')!.steps.some((x) => x.id === b), step.route).toBe(true);
           if (route === 'silap') {
             const st = silapStep(b, d);
             expect(st, step.route).toBeTruthy();
