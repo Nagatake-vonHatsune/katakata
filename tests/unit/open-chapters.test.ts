@@ -36,14 +36,15 @@ describe('every chapter is open to a student', () => {
         expect(chapterOpen(ch.chapter, c.id, false), `${c.id} ${ch.chapter}`).toBe(true);
         expect(passageFor(ch.chapter, c.id), `${c.id} ${ch.chapter}`).toBeTruthy();
       }
-      expect(storiesFor(c.id).map((s) => s.chapter), c.id).toContain(all.chapters.length);
+      // The stories of the Japanese chapters from 19 on come after their chapters.
+      expect(storiesFor(c.id).map((s) => s.chapter), c.id).toContain(c.id === 'ja' ? 18 : all.chapters.length);
     }
     expect(content.chapters.length).toBeGreaterThanOrEqual(36);
     expect(drillPacks('ms').map((p) => p.chapter)).toContain(content.chapters.length);
     expect(conceptDrill('latihan:ms:c19a')).not.toBeNull();
     // The concept ladders link into each course, the late chapters included.
     const at = (c: string, n: number) => links().some((x) => (c ? x.startsWith(c + '/') : !/^(en|ja)\//.test(x)) && (routeChapter(x.replace(/^(en|ja)\//, '')) ?? 0) >= n);
-    expect([at('', 30), at('en', 30), at('ja', 10)]).toEqual([true, true, true]);
+    expect([at('', 30), at('en', 30), at('ja', 30)]).toEqual([true, true, true]);
   });
 
   it('teacher mode shows the same chapters', async () => {

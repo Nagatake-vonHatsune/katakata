@@ -14,23 +14,23 @@ Twenty-one concepts, each with a ladder from A1 to C1 in Malay, twenty in Englis
 | [frequency](#frequency) | 12 / 0 | 7 / 1 | 6 / 2 |
 | [time-dates](#time-dates) | 24 / 0 | 10 / 0 | 7 / 2 |
 | [numbers-quantity](#numbers-quantity) | 23 / 0 | 25 / 0 | 16 / 0 |
-| [comparison](#comparison) | 18 / 1 | 11 / 2 | 8 / 3 |
+| [comparison](#comparison) | 18 / 1 | 11 / 2 | 9 / 3 |
 | [place-direction](#place-direction) | 15 / 1 | 9 / 1 | 3 / 3 |
-| [describing](#describing) | 35 / 0 | 27 / 0 | 17 / 0 |
+| [describing](#describing) | 35 / 0 | 27 / 0 | 18 / 0 |
 | [questions](#questions) | 24 / 1 | 18 / 1 | 12 / 0 |
 | [requests-politeness](#requests-politeness) | 29 / 0 | 21 / 0 | 13 / 0 |
-| [linking](#linking) | 43 / 0 | 39 / 0 | 29 / 0 |
-| [modality](#modality) | 26 / 0 | 23 / 0 | 23 / 1 |
+| [linking](#linking) | 43 / 0 | 39 / 0 | 33 / 0 |
+| [modality](#modality) | 26 / 0 | 23 / 0 | 26 / 1 |
 | [passive](#passive) | 15 / 1 | 11 / 1 | 7 / 1 |
 | [mishaps-apology](#mishaps-apology) | 13 / 0 | 12 / 1 | 6 / 3 |
 | [invitations](#invitations) | 8 / 2 | 9 / 1 | 4 / 3 |
-| [register](#register) | 14 / 1 | 10 / 1 | 12 / 1 |
+| [register](#register) | 14 / 1 | 10 / 1 | 13 / 1 |
 | [greetings-self](#greetings-self) | 7 / 2 | 20 / 0 | 14 / 0 |
 | [ms-affixes](#ms-affixes) | 38 / 0 | n/a | n/a |
 | [word-building](#word-building) | 11 / 0 | 3 / 2 | 4 / 2 |
-| [giving-lending](#giving-lending) | 13 / 1 | 10 / 1 | 7 / 1 |
+| [giving-lending](#giving-lending) | 13 / 1 | 10 / 1 | 8 / 1 |
 | [say-tell](#say-tell) | 6 / 3 | 5 / 2 | 5 / 2 |
-| [reported-speech](#reported-speech) | 7 / 2 | 9 / 1 | 15 / 1 |
+| [reported-speech](#reported-speech) | 7 / 2 | 9 / 1 | 16 / 1 |
 
 ## tense-aspect
 
@@ -133,7 +133,7 @@ Comparison · 比較 (draft)
 |---|---|---|---|---|---|
 | ms | `g:c06-g02..g06` `f:c06-f01..f07` `x06` `x07` `#/sifat/ms/abc` | `g:c16-g06` `f:c16-f05` `x18` `#/banding/ms/lebih/2` `#/banding/ms/sama/2` `#/banding/ms/paling/2` `#/banding/ms/mana/2` `#/banding/ms/ter/2` | `#/lanjut/imbuhan/ter` `f:c19-f04..f05` `f:c24-f02..f03` `f:c25-f05` | `f:c31-f01..f02` | **GAP** |
 | en † | **GAP** | `#/en/sedia/6` `#/en/latihan/c06/a` `#/en/latihan/c06/b` `#/en/latihan/c06/c` | `lesson:biz-numbers` `#/en/latihan/c20/d` `#/en/latihan/c24/c` `#/en/latihan/c25/d` `#/en/latihan/c26/c` | `lesson:biz-numbers` `#/en/latihan/c31/d` | **GAP** |
-| ja † | **GAP** | `#/ja/sedia/6` `#/ja/latihan/c06/a` `#/ja/latihan/c06/b` `#/ja/latihan/c06/c` | `#/ja/latihan/c19/c` `#/ja/latihan/c19/d` `#/ja/latihan/c24/a` `#/ja/latihan/c27/d` | **GAP** | **GAP** |
+| ja † | **GAP** | `#/ja/sedia/6` `#/ja/latihan/c06/a` `#/ja/latihan/c06/b` `#/ja/latihan/c06/c` | `#/ja/latihan/c19/c` `#/ja/latihan/c19/d` `#/ja/latihan/c24/a` `#/ja/latihan/c27/d` `#/ja/sedia/24` | **GAP** | **GAP** |
 
 - ms A1: x06 («dua kali ganda», «sebaik»); x07 («secepat»)
 - ms A2: g:c16-g06 (two ter-); x18 «lebih … daripada» frame
@@ -172,7 +172,7 @@ Describing people and things · 人や物の描写 (draft)
 |---|---|---|---|---|---|
 | ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `#/lanjut/simpulan` `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` `focus:ms-describing@2` `f:c19-f03` `f:c22-f06` `f:c25-f05` `f:c25-f09..f10` `f:c26-f10` | `lf:*@3` `focus:ms-describing@3` `f:c35-f04` | `focus:ms-describing@4` |
 | en † | `#/en/sedia/5` `#/en/latihan/c05/a` `#/en/latihan/c05/d` | `ep:daily-life/lost_wallet` `#/en/sedia/15` `#/en/latihan/c15/a` `#/en/latihan/c15/b` `#/en/latihan/c15/d` `#/en/latihan/c15/e` `#/en/latihan/c08/e` | `talk:report-problem@2` `fw:problem_place_time` `focus:describing@2` `focus:joining/relative@2` `focus:idioms@2` `#/en/latihan/c19/c` `#/en/latihan/c20/c` | `talk:describe-process@3` `focus:describing@3` `focus:joining/relative@3` `focus:idioms@3` `#/en/latihan/c31/b` `#/en/latihan/c35/a` `#/en/latihan/c35/d` | `focus:describing@4` `focus:joining/relative@4` `focus:idioms@4` |
-| ja † | `#/ja/sedia/5` `#/ja/latihan/c05/a` `#/ja/latihan/c05/b` | `#/ja/latihan/c08/d` `#/ja/latihan/c12/d` `#/ja/latihan/c14/d` `#/ja/sedia/15` `#/ja/latihan/c15/a` `#/ja/latihan/c15/b` | `focus:ja-describing@2` `focus:ja-idioms@2` `#/ja/latihan/c19/a` `#/ja/latihan/c25/c` | `focus:ja-describing@3` `focus:ja-idioms@3` | `focus:ja-describing@4` `focus:ja-idioms@4` |
+| ja † | `#/ja/sedia/5` `#/ja/latihan/c05/a` `#/ja/latihan/c05/b` | `#/ja/latihan/c08/d` `#/ja/latihan/c12/d` `#/ja/latihan/c14/d` `#/ja/sedia/15` `#/ja/latihan/c15/a` `#/ja/latihan/c15/b` | `focus:ja-describing@2` `focus:ja-idioms@2` `#/ja/latihan/c19/a` `#/ja/latihan/c25/c` `#/ja/sedia/19` | `focus:ja-describing@3` `focus:ja-idioms@3` | `focus:ja-describing@4` `focus:ja-idioms@4` |
 
 - ms B1: Lanjutan Simpulan Bahasa (ch17): body-word idioms that describe people (baik hati, keras kepala); ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail). Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026)
 - ms B2: ms ladders band 3. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
@@ -245,7 +245,7 @@ Linking: reason, condition, contrast, purpose, sequence · つなぎ言葉（理
 |---|---|---|---|---|---|
 | ms | `g:c04-g08` `g:c05-g03` `g:c05-g05` `g:c07-g04` `g:c07-g05` | `g:c14-g02..g08` `f:c14-f01..f06` `x14` `f:c18-f04` | `lf:linked_clauses` `lf:reason_phrase` `lf:condition_clause` `lf:contrast` `#/tahap3/6` `focus:ms-negation/without@2` `f:c19-f06..f09` `f:c20-f03..f04` `f:c21-f03..f04` `f:c23-f05..f06` `f:c24-f01` `f:c24-f07` `f:c25-f04` `f:c25-f08` `f:c26-f01..f04` `f:c26-f09` `f:c29-f04..f06` `f:c29-f08` `f:c30-f03..f05` `f:c30-f08` | `lf:linked_clauses@3` `lf:reason_phrase@3` `lf:condition_clause@3` `lf:contrast@3` `focus:ms-negation/without@3` `f:c31-f05..f06` `f:c32-f01..f04` `f:c33-f07` `f:c34-f05..f06` `f:c34-f10` `f:c35-f02..f03` `f:c36-f01..f02` `f:c36-f08..f09` | `focus:ms-negation/without@4` |
 | en † | `#/en/latihan/c05/b` `#/en/latihan/c04/e` | `lf:gives_reason@1` `#/en/sedia/14` `#/en/latihan/c14/a` `#/en/latihan/c14/b` `#/en/latihan/c14/c` `#/en/latihan/c16/e` | `focus:softening/conditionals@2` `talk:opinion-proposal` `fw:point_reason_example_point` `focus:joining@2` `focus:negation/without@2` `#/en/latihan/c19/b` `#/en/latihan/c19/e` `#/en/latihan/c21/d` `#/en/latihan/c23/d` `#/en/latihan/c23/e` `#/en/latihan/c24/d` `#/en/latihan/c26/b` `#/en/latihan/c27/c` `#/en/latihan/c29/c` `#/en/latihan/c29/d` `#/en/latihan/c30/c` `#/en/latihan/c30/d` | `focus:softening/conditionals@3` `lesson:biz-negotiating` `focus:joining@3` `focus:negation/without@3` `#/en/latihan/c31/c` `#/en/latihan/c32/b` `#/en/latihan/c32/d` `#/en/latihan/c34/a` `#/en/latihan/c34/c` `#/en/latihan/c35/b` `#/en/latihan/c36/a` | `focus:softening/advanced@4` `focus:joining@4` `focus:negation/without@4` |
-| ja † | `#/ja/latihan/c05/c` | `#/ja/latihan/c07/d` `#/ja/latihan/c13/d` `#/ja/sedia/14` `#/ja/latihan/c14/b` `#/ja/latihan/c14/c` `#/ja/latihan/c16/c` `#/ja/latihan/c16/d` `#/ja/latihan/c18/c` `#/ja/latihan/c18/d` | `focus:ja-joining@2` `focus:ja-negation/naide@2` `#/ja/latihan/c19/b` `#/ja/latihan/c20/a` `#/ja/latihan/c20/b` `#/ja/latihan/c23/c` `#/ja/latihan/c23/d` `#/ja/latihan/c26/b` `#/ja/latihan/c27/a` `#/ja/latihan/c27/b` `#/ja/latihan/c28/b` `#/ja/latihan/c28/c` `#/ja/latihan/c29/b` `#/ja/latihan/c29/d` `#/ja/latihan/c30/b` | `focus:ja-joining@3` `focus:ja-negation/naide@3` | `focus:ja-joining@4` `focus:ja-negation/naide@4` |
+| ja † | `#/ja/latihan/c05/c` | `#/ja/latihan/c07/d` `#/ja/latihan/c13/d` `#/ja/sedia/14` `#/ja/latihan/c14/b` `#/ja/latihan/c14/c` `#/ja/latihan/c16/c` `#/ja/latihan/c16/d` `#/ja/latihan/c18/c` `#/ja/latihan/c18/d` | `focus:ja-joining@2` `focus:ja-negation/naide@2` `#/ja/latihan/c19/b` `#/ja/latihan/c20/a` `#/ja/latihan/c20/b` `#/ja/latihan/c23/c` `#/ja/latihan/c23/d` `#/ja/latihan/c26/b` `#/ja/latihan/c27/a` `#/ja/latihan/c27/b` `#/ja/latihan/c28/b` `#/ja/latihan/c28/c` `#/ja/latihan/c29/b` `#/ja/latihan/c29/d` `#/ja/latihan/c30/b` `#/ja/sedia/20` `#/ja/sedia/26` `#/ja/sedia/27` `#/ja/latihan/c30/d` | `focus:ja-joining@3` `focus:ja-negation/naide@3` | `focus:ja-joining@4` `focus:ja-negation/naide@4` |
 
 - ms A1: g:c04-g08 (sebelum, selepas); g:c05-g03 (tetapi), g:c05-g05 (sebab, kerana); g:c07-g04 (kemudian), g:c07-g05 (kalau)
 - ms A2: f:c18-f04 (jadi)
@@ -271,7 +271,7 @@ Permission, need and obligation · 許可・必要・義務 (draft)
 |---|---|---|---|---|---|
 | ms | `g:c02-g12` | `g:c13-g03..g07` `f:c13-f02..f06` `x13` | `ep:health/clinic_registration` `ep:health/clinic_visit` `ep:health/pharmacy_advice` `focus:ms-negation/rules@2` `focus:ms-negation/sure@2` `focus:ms-giving/letting@2` `f:c22-f01..f02` `f:c22-f08` `f:c24-f02` `f:c27-f05` `f:c28-f02` `f:c30-f06..f07` | `focus:ms-negation/rules@3` `focus:ms-negation/sure@3` `focus:ms-giving/letting@3` `f:c32-f05` `f:c33-f10` `f:c34-f02..f04` `f:c36-f06` | `focus:ms-negation/rules@4` `focus:ms-negation/sure@4` `focus:ms-giving/letting@4` |
 | en † | `#/en/sedia/3` | `#/en/sedia/13` `#/en/latihan/c13/b` `#/en/latihan/c13/c` `#/en/latihan/c14/d` | `focus:softening/modals@2` `lesson:daily-health` `focus:must-might@2` `focus:giving/letting@2` `#/en/latihan/c21/b` `#/en/latihan/c22/b` `#/en/latihan/c22/c` `#/en/latihan/c26/a` `#/en/latihan/c29/a` | `focus:softening/modals@3` `focus:must-might@3` `focus:giving/letting@3` `#/en/latihan/c32/c` `#/en/latihan/c34/b` `#/en/latihan/c34/d` `#/en/latihan/c36/b` | `focus:must-might@4` `focus:giving/letting@4` |
-| ja † | **GAP** | `#/ja/latihan/c08/c` `#/ja/latihan/c11/a` `#/ja/sedia/13` `#/ja/latihan/c13/b` `#/ja/latihan/c13/c` `#/ja/latihan/c14/a` `#/ja/latihan/c15/c` `#/ja/latihan/c17/a` | `focus:ja-must-might@2` `#/ja/latihan/c21/d` `#/ja/latihan/c22/a` `#/ja/latihan/c22/c` `#/ja/latihan/c24/b` `#/ja/latihan/c25/b` `#/ja/latihan/c26/c` `#/ja/latihan/c27/c` `#/ja/latihan/c28/a` `#/ja/latihan/c29/c` `#/ja/latihan/c29/d` `#/ja/latihan/c30/a` `#/ja/latihan/c30/c` | `focus:ja-must-might@3` | `focus:ja-must-might@4` |
+| ja † | **GAP** | `#/ja/latihan/c08/c` `#/ja/latihan/c11/a` `#/ja/sedia/13` `#/ja/latihan/c13/b` `#/ja/latihan/c13/c` `#/ja/latihan/c14/a` `#/ja/latihan/c15/c` `#/ja/latihan/c17/a` | `focus:ja-must-might@2` `#/ja/latihan/c21/d` `#/ja/latihan/c22/a` `#/ja/latihan/c22/c` `#/ja/latihan/c24/b` `#/ja/latihan/c25/b` `#/ja/latihan/c26/c` `#/ja/latihan/c27/c` `#/ja/latihan/c28/a` `#/ja/latihan/c29/c` `#/ja/latihan/c29/d` `#/ja/latihan/c30/a` `#/ja/latihan/c30/c` `#/ja/sedia/22` `#/ja/sedia/28` `#/ja/sedia/30` | `focus:ja-must-might@3` | `focus:ja-must-might@4` |
 
 - ms A1: g:c02-g12 («bolehkah»)
 - ms B1: ep:health/* (ch13 planned). Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
@@ -355,7 +355,7 @@ Register: spoken and standard, casual and formal · 文体（話し言葉と書�
 |---|---|---|---|---|---|
 | ms | `g:c01-g08` `#/silap/ms/ganti` | `g:c17-g05..g08` `x17` | `#/tahap3/1/laras` `#/tahap3/2/laras` `#/tahap3/3/laras` `#/tahap3/4/laras` `#/tahap3/5/laras` `#/tahap3/6/laras` | `f:c33-f04` `f:c33-f08..f09` `f:c34-f01` `f:c34-f08..f09` | **GAP** |
 | en † | **GAP** | `#/en/latihan/c17/d` | `focus:emails@2` `focus:people/formal@2` | `focus:emails@3` `focus:people/formal@3` `#/en/latihan/c33/c` `#/en/latihan/c33/e` `#/en/sedia/34` | `focus:emails@4` `focus:people/formal@4` |
-| ja † | **GAP** | `#/ja/latihan/c17/d` | `focus:ja-names/style@2` `focus:ja-names/inout@2` `#/ja/latihan/c23/a` `#/ja/latihan/c23/d` `#/ja/latihan/c25/d` `#/ja/latihan/c26/d` `#/ja/latihan/c29/a` | `focus:ja-names/style@3` `focus:ja-names/inout@3` | `focus:ja-names/style@4` `focus:ja-names/inout@4` |
+| ja † | **GAP** | `#/ja/latihan/c17/d` | `focus:ja-names/style@2` `focus:ja-names/inout@2` `#/ja/latihan/c23/a` `#/ja/latihan/c23/d` `#/ja/latihan/c25/d` `#/ja/latihan/c26/d` `#/ja/latihan/c29/a` `#/ja/sedia/25` | `focus:ja-names/style@3` `focus:ja-names/inout@3` | `focus:ja-names/style@4` `focus:ja-names/inout@4` |
 
 - ms A1: g:c01-g08 (tidak / tak)
 - ms A2: ⚡ 17 casual pairs
@@ -438,7 +438,7 @@ Giving, lending and doing favours · あげる・貸す・してあげる (draft
 |---|---|---|---|---|---|
 | ms | **GAP** | `g:c12-g02` `g:c12-g05` | `#/lanjut/imbuhan/kan` `focus:ms-giving/things@2` `focus:ms-giving/favours@2` `focus:ms-giving/letting@2` `f:c21-f01..f02` | `focus:ms-giving/things@3` `focus:ms-giving/favours@3` `focus:ms-giving/letting@3` | `focus:ms-giving/things@4` `focus:ms-giving/favours@4` `focus:ms-giving/letting@4` |
 | en † | **GAP** | `#/en/latihan/c11/b` `#/en/latihan/c11/c` | `focus:giving/things@2` `focus:giving/favours@2` `focus:giving/letting@2` `#/en/latihan/c21/b` | `focus:giving/things@3` `focus:giving/favours@3` `focus:giving/letting@3` | `focus:giving/letting@4` |
-| ja † | **GAP** | `#/ja/latihan/c17/b` | `focus:ja-giving@2` `#/ja/latihan/c21/a` `#/ja/latihan/c21/b` `#/ja/latihan/c25/a` | `focus:ja-giving@3` | `focus:ja-giving@4` |
+| ja † | **GAP** | `#/ja/latihan/c17/b` | `focus:ja-giving@2` `#/ja/latihan/c21/a` `#/ja/latihan/c21/b` `#/ja/latihan/c25/a` `#/ja/sedia/21` | `focus:ja-giving@3` | `focus:ja-giving@4` |
 
 - ms A2: New ladder (Sam, 24 Dec 2026). -kan: doing it for someone (chapter 12)
 - ms B1: -kan in Lanjutan; beri, pinjamkan, benarkan, suruh. Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026)
@@ -474,7 +474,7 @@ Passing on what people said · 人の言葉を伝える (draft)
 |---|---|---|---|---|---|
 | ms | **GAP** | **GAP** | `focus:ms-giving/passed_on@2` `f:c23-f01..f02` `f:c27-f07` `f:c29-f01..f03` | `focus:ms-giving/passed_on@3` `f:c35-f01` | `focus:ms-giving/passed_on@4` |
 | en † | **GAP** | `#/en/latihan/c12/e` `#/en/latihan/c18/c` | `#/en/latihan/c23/b` `#/en/latihan/c23/c` `#/en/latihan/c28/a` `#/en/latihan/c29/b` `#/en/latihan/c29/e` | `focus:giving/passed_on@3` | `focus:giving/passed_on@4` |
-| ja † | **GAP** | `#/ja/latihan/c18/a` | `focus:ja-telling/quote@2` `focus:ja-telling/ask@2` `focus:ja-telling/pass@2` `#/ja/latihan/c21/c` `#/ja/latihan/c22/d` `#/ja/latihan/c24/a` `#/ja/latihan/c28/d` `#/ja/latihan/c29/c` | `focus:ja-telling/quote@3` `focus:ja-telling/ask@3` `focus:ja-telling/pass@3` | `focus:ja-telling/quote@4` `focus:ja-telling/ask@4` `focus:ja-telling/pass@4` |
+| ja † | **GAP** | `#/ja/latihan/c18/a` | `focus:ja-telling/quote@2` `focus:ja-telling/ask@2` `focus:ja-telling/pass@2` `#/ja/latihan/c21/c` `#/ja/latihan/c22/d` `#/ja/latihan/c24/a` `#/ja/latihan/c28/d` `#/ja/latihan/c29/c` `#/ja/sedia/29` | `focus:ja-telling/quote@3` `focus:ja-telling/ask@3` `focus:ja-telling/pass@3` | `focus:ja-telling/quote@4` `focus:ja-telling/ask@4` `focus:ja-telling/pass@4` |
 
 - ms B1: New ladder (Sam, 24 Dec 2026). kata, bahawa, sama ada, suruh jangan. Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
 - ms B2: Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
