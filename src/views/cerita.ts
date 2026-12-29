@@ -14,6 +14,7 @@ import { speak, speakLines, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
 import { meaning, questionsSection } from './bacaan';
+import { lessonOpen } from './lesson';
 import { askTeacher, topBar } from './widgets';
 
 type Go = (r: string) => void;
@@ -131,7 +132,8 @@ function renderStory(root: HTMLElement, go: Go, s: Story): void {
     recorded = true;
     // The two questions of a second visit are practice: the story's best score stays out of its own questions.
     const right = own.filter((q, i) => quiz.picked[i] === q.answer).length;
-    update((st) => recordStory(st, s, right));
+    // Read together in class: the learner's own list of stories stays as it is.
+    if (!lessonOpen()) update((st) => recordStory(st, s, right));
     drawEnd();
   };
 
