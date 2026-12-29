@@ -10,6 +10,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
+import { STAGE3_FROM } from './affix-guard.mjs';
 import { gateFor, loadCourse, ROOT, ruleHits } from './course-check.mjs';
 import { bareKanji } from './ja-reader.mjs';
 import { Checker } from './stage-rules.mjs';
@@ -35,9 +36,10 @@ export function storyTexts(s) {
   ];
 }
 
-/** The problems of Malay texts, each at its own chapter: the stage checker, every finding blocking. */
+/** The problems of Malay texts, each at its own chapter: the stage checker, every finding blocking. From chapter 19 on the ⚡ words of the
+ *  chapters before count as taught, as in those chapters' own drills and teacher pages (tools/ms-course-check.mjs). */
 export function malayProblems(texts) {
-  const r = new Checker().inspect(texts.map((t) => ({ unit: 'cerita', chapter: t.chapter, source: t.at, text: t.text, kind: 'model' })));
+  const r = new Checker().inspect(texts.map((t) => ({ unit: 'cerita', chapter: t.chapter, source: t.at, text: t.text, kind: 'model', extension: t.chapter >= STAGE3_FROM })));
   return [
     ...Object.values(r.violations).map((v) => `${v.evidence[0]?.source ?? ''} ${v.check}: «${v.term}» in «${v.evidence[0]?.text}»: ${v.reasons.join(' ')}`),
     ...Object.values(r.ledger_gaps).map((v) => `${v.evidence[0]?.source ?? ''} «${v.term}» in «${v.evidence[0]?.text}» has no row on the word sheet`),
@@ -65,6 +67,8 @@ export function checkStories(root = ROOT, stories = loadStories(root)) {
       const shown = q.options.map((o) => o.text || o.meaning.en || o.meaning.ms);
       if (new Set(shown).size !== shown.length) errors.push(`${file}: question ${i + 1} has the same answer twice`);
     });
+    // «He wrote: "…"» is one sentence, not a speaker with a line
+    for (const [i, part] of s.parts.entries()) for (const [j, l] of part.lines.entries()) if (l.who && (/[“”"«».!?]/.test(l.who) || /^\p{Ll}/u.test(l.text))) errors.push(`${file}: scene ${i + 1} line ${j + 1}: «${l.who}» is part of the sentence, not a speaker`);
     const others = LANGS.filter((l) => l !== s.lang);
     for (const { at, x } of storyTexts(s)) {
       if (others.some((l) => !x.meaning[l])) errors.push(`${file}: ${at} needs a meaning in ${others.join(' and ')}`);
