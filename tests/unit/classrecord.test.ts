@@ -335,3 +335,26 @@ describe('student profiles', () => {
     }
   });
 });
+
+describe('a quick class (Kelas kilat)', () => {
+  beforeEach(async () => {
+    resetClass();
+    resetSlotsCache();
+    await loadSlots();
+  });
+  it('its mixed sets and speaking cards are in the record, by what they are and not by the words they hold', async () => {
+    const { classRunActivity, classSlide, classTalkCard, classTalkMark } = await import('../../src/views/classlog');
+    const [w1, w2] = [...content.cards.keys()];
+    const frame = [...content.frames.keys()][0];
+    classStart(T0);
+    classRunActivity({ kind: 'mix', words: [w1, w2] }, 'say');
+    classSlide({ kind: 'say', cardId: w1 });
+    classTalkCard('own', () => 'Say your own', { frame });
+    classTalkMark({ frame }, false);
+    classTalkMark({ words: [w1, w2] }, false); // says nothing of one word
+    const r = (await classEnd(T0 + 5 * MIN))!.record;
+    expect(r.activities.map((a) => [a.kind, a.ref])).toEqual([['words', 'ms:mix:say'], ['talk', 'ms:kilat:own']]);
+    expect(r.activities[0].covered).toMatchObject([{ id: w1, type: 'word' }]);
+    expect(r.activities[1]).toMatchObject({ asked: 1, right: 0, mistakes: [{ id: frame }] });
+  });
+});

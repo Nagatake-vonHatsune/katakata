@@ -48,6 +48,7 @@ export function runTitle(src: ClassSource, activity: ClassActivity): string {
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''} · ${act}`;
   if (src.kind === 'banding') return `${bandingTitle(src)} · ${act}`;
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${src.level === 2 ? SAMBUNG_PART_MS2[src.part] + ' · ' + t('sambung2.level2') : SAMBUNG_PART_MS[src.part]} · ${act}`;
+  if (src.kind === 'mix') return `🎲 ${t('kilat.mix')} · ${act}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''} · ${act}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return `${sc ? sc.title.ms : src.sceneId} · ${act}`;
@@ -96,6 +97,8 @@ function numbered(n: number, body: HTMLElement | string, cls: string, onclick: (
 /** The Malay text P plays on a slide, if any (frames and Nombor answers only after the reveal). */
 export function slideAudio(s: Slide, revealed: boolean): { text: string; cardId?: string } | null {
   switch (s.kind) {
+    case 'say':
+      return revealed ? { text: content.cards.get(s.cardId)!.term, cardId: s.cardId } : null;
     case 'word':
     case 'cari':
     case 'laju': {
@@ -200,7 +203,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         const r = run.next();
         draw();
         if (r === 'moved' && run.index !== was && teacher.autoplay && run.slide?.kind !== 'reply' && run.slide?.kind !== 'frame' && run.slide?.kind !== 'nm' && run.slide?.kind !== 'kq' && run.slide?.kind !== 'bq' && run.slide?.kind !== 'sq' && run.slide?.kind !== 'fq') play();
-        if (r === 'revealed' && (run.slide?.kind === 'reply' || run.slide?.kind === 'frame')) play();
+        if (r === 'revealed' && speaksOnReveal(run.slide)) play();
         return;
       }
       case 'back':
@@ -210,7 +213,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         if (!run.revealed) {
           run.reveal();
           draw();
-          if (run.slide?.kind === 'reply' || run.slide?.kind === 'frame') play();
+          if (speaksOnReveal(run.slide)) play();
         }
         return;
       case 'choose':
@@ -225,6 +228,11 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         return;
     }
   };
+
+  /** Slides whose answer is read aloud when it is shown. */
+  function speaksOnReveal(s: Slide | undefined): boolean {
+    return s?.kind === 'reply' || s?.kind === 'frame' || s?.kind === 'say';
+  }
 
   function onKey(e: KeyboardEvent): void {
     if (document.querySelector('.sheet-backdrop')) return;
@@ -393,9 +401,9 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       h(
         'div',
         { class: 'cl-main' },
-        h('button', { class: 'cl-term cl-term-btn', type: 'button', lang: course, onclick: () => void speak(c.term, { cardId: c.id }) }, c.term),
-        h('p', { class: 'cl-instr' }, classAction('pick'), t('sess.choose_meaning')),
-        h('p', { class: 'small muted' }, t('teach.tap_word')),
+        h('button', { class: 'cl-term cl-term-btn', type: 'button', ...(s.hear && !run.revealed ? { 'aria-label': t('teach.play') } : { lang: course }), onclick: () => void speak(c.term, { cardId: c.id }) }, s.hear && !run.revealed ? '🔊' : c.term),
+        h('p', { class: 'cl-instr' }, classAction('pick'), t(s.hear ? 'kaji.q.hear' : 'sess.choose_meaning')),
+        h('p', { class: 'small muted' }, t(s.hear ? 'kilat.tap_again' : 'teach.tap_word')),
         h('p', { class: 'cl-score' }, t('teach.laju_right', { n: run.right })),
       ),
       h(
@@ -403,6 +411,17 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
         { class: 'options cl-options' },
         s.options.map((id, i) => numbered(i + 1, gloss(content.cards.get(id)!, lang), optClass(i, right), () => act({ kind: 'choose', n: i + 1 }), { lang })),
       ),
+    );
+  };
+
+  /** The meaning is on screen; the class says the word, then R shows it. */
+  const saySlide = (s: Extract<Slide, { kind: 'say' }>) => {
+    const c = content.cards.get(s.cardId)!;
+    return h(
+      'div',
+      { class: 'cl-two cl-say' },
+      h('div', { class: 'cl-main' }, h('p', { class: 'cl-instr' }, h('b', { class: 'cl-action' }, h('span', { 'aria-hidden': 'true' }, '🗣️ '), t('kilat.say_it'))), h('div', { class: 'cl-term cl-say-gloss' }, gloss(c, getLang())), c.image ? h('div', { class: 'cl-say-pic', 'aria-hidden': 'true' }, c.image) : null),
+      h('div', { class: 'cl-side' }, run.revealed ? [h('div', { class: 'cl-term', lang: course }, c.term), audio(c.term, c.id), cardNote(c)] : h('div', { class: 'cl-hidden', 'aria-label': t('teach.hidden') }, t('teach.hidden'))),
     );
   };
 
@@ -693,6 +712,7 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
       case 'reply': return dialogueSlide(s);
       case 'cari': return cariSlide(s);
       case 'laju': return lajuSlide(s);
+      case 'say': return saySlide(s);
       case 'nm': return nmSlide(s);
       case 'explore': return exploreSlide(s);
       case 'kq': return kqSlide(s);

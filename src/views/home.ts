@@ -126,6 +126,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.sedia', 'sedia', '🎒'),
         tile('mode.ulang', 'ulang', '🔁'),
         tile('mode.kaji', 'kaji', '🏅'),
+        tile('kilat.title', 'kilat', '⚡'),
         hasStories() ? tile('mode.cerita', 'cerita', '📖') : null,
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),

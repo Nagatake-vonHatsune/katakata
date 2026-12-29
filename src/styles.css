@@ -4428,3 +4428,38 @@ body[data-class-run] > .class-bar {
   border: 0;
   border-top: 1px dashed var(--line);
 }
+
+/* Kelas kilat, the quick class (Sam, 29 Dec 2026; src/views/kilat.ts, #/kilat). The class itself wears the class lesson's styles. */
+.kilat-choice { display: grid; gap: 6px; }
+.kilat-choice-label { font-weight: 600; }
+.kilat-seg { flex-wrap: wrap; }
+.kilat-seg .seg-btn { flex: 1 1 auto; min-width: 4.2em; }
+.kilat-about { margin: 0; }
+.kilat-parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.kilat-part { display: grid; gap: 8px; }
+.kilat-part[data-kind='break'] { border-style: dashed; }
+.kilat-part-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.kilat-part-steps { margin: 0; padding-left: 1.2em; }
+.kilat-swap { flex-wrap: wrap; align-items: center; gap: 8px; }
+.kilat-kind { width: auto; max-width: 100%; }
+.kilat-more { justify-content: space-between; flex-wrap: wrap; }
+.kilat-card { text-align: center; }
+.kilat-card .kilat-help { justify-self: center; align-self: center; }
+.kilat-body p { margin: 0; }
+.kilat-frame { font-size: 1.6rem; font-weight: 700; overflow-wrap: anywhere; }
+.kilat-example { font-size: 1.25rem; }
+.kilat-mean { color: var(--muted); }
+.kilat-words { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.kilat-words li { display: grid; gap: 2px; padding: 10px 16px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 1.3rem; overflow-wrap: anywhere; }
+.kilat-words li .kilat-mean { font-size: 0.75em; }
+.kilat-one li { font-size: 2rem; }
+.kilat-scenes { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; font-size: 2.4rem; }
+.kilat-scenes li { display: grid; gap: 4px; justify-items: center; max-width: 11em; }
+.kilat-scenes li .small { font-size: 1rem; }
+.kilat-lines { text-align: left; margin: 0 auto; padding-left: 1.4em; display: grid; gap: 4px; }
+.kilat-plain { font-size: 4rem; line-height: 1.2; }
+.kilat-marks { justify-content: center; }
+.kilat-marks .kilat-mark { flex: 1 1 10em; }
+.kilat-mark.on { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.cl-say-gloss { font-size: 2.6rem; }
+.cl-say-pic { font-size: 4rem; line-height: 1.1; }

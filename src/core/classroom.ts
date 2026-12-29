@@ -30,11 +30,14 @@ export type ClassSource =
   /** Sebab & Kalau (Malay only, Level 1): a part's explorer and its round of 8. */
   | { kind: 'sambung'; lang: 'ms'; part: SambungPart; level?: 2 }
   /** Warna & Saiz (Malay only): a part's explorer and its round of 8; `level: 2` is Level 2 (chapters 8 and 15, all open). */
-  | { kind: 'sifat'; lang: 'ms'; part: SifatPart; level?: 2 };
+  | { kind: 'sifat'; lang: 'ms'; part: SifatPart; level?: 2 }
+  /** A mixed set from several chapters, chosen beforehand (a quick class, src/core/kilat.ts): cards, patterns and dialogue lines by ID. */
+  | { kind: 'mix'; words?: string[]; frames?: string[]; lines?: string[] };
 
 /** 'words' = the chapter's Sedia Kelas words; 'allwords' = every word of the chapter's own pack (Sam, 18 Nov 2026). */
+/** 'hear' = Laju! by ear (the word is read aloud and hidden), 'say' = the meaning is shown and the class says the word, 'replies' = single reply steps (mixed sets). */
 /** 'check' = the exit check of a class lesson: a few words, frames and reply steps of the chapter mixed (Sam, 22 Dec 2026). */
-export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore' | 'check';
+export type ClassActivity = 'words' | 'allwords' | 'frames' | 'dialogue' | 'xwords' | 'xframes' | 'xdialogue' | 'cari' | 'xcari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'explore' | 'check' | 'hear' | 'say' | 'replies';
 
 export type Slide =
   | { kind: 'word'; cardId: string }
@@ -45,7 +48,10 @@ export type Slide =
   /** A reply step: the class calls out one of the options, then the teacher reveals. */
   | { kind: 'reply'; lineId: string; index: number; lines: string[]; options: ReplyOption[] }
   | { kind: 'cari'; sceneId: string; cardId: string; board: string[] }
-  | { kind: 'laju'; cardId: string; options: string[] }
+  /** hear: the word is read aloud and shown only with the answer. */
+  | { kind: 'laju'; cardId: string; options: string[]; hear?: true }
+  /** The meaning is shown; the class says the word. */
+  | { kind: 'say'; cardId: string }
   | { kind: 'nm'; part: PartId; q: Question }
   /** Nombor & Masa: the part's hands-on explorer (roll the numbers, turn the calendar, spin the clock). */
   | { kind: 'explore'; part: PartId }
@@ -146,6 +152,16 @@ export function activities(src: ClassSource): Array<{ id: ClassActivity; count: 
     }
   } else if (src.kind === 'board') {
     push('cari', Math.min(CLASS_CARI_ROUNDS, cariCards(src.sceneId).length));
+  } else if (src.kind === 'mix') {
+    const words = (src.words ?? []).filter((id) => content.cards.has(id)).length;
+    const frames = (src.frames ?? []).filter((id) => content.frames.has(id)).length;
+    const lines = (src.lines ?? []).filter((id) => content.lines.has(id)).length;
+    push('laju', words);
+    push('hear', words);
+    push('say', words);
+    push('frames', frames);
+    push('replies', lines);
+    push('check', words + frames + lines);
   } else if (src.kind === 'kala') {
     push('explore', 1);
     push('kala', KALA_CLASS_QUESTIONS);
@@ -228,6 +244,30 @@ function checkSlides(n: number): Slide[] {
   return [...laju, ...frames, ...replies];
 }
 
+/** The slides of a mixed set, in the order the planner chose. */
+function mixSlides(src: Extract<ClassSource, { kind: 'mix' }>, activity: ClassActivity): Slide[] {
+  const words = (src.words ?? []).filter((id) => content.cards.has(id));
+  const race = (hear: boolean): Slide[] =>
+    words.map((cardId) => ({ kind: 'laju', cardId, options: shuffle([cardId, ...distractors(content.cards.get(cardId)!).map((c) => c.id)]), ...(hear ? { hear: true as const } : {}) }));
+  const frames = (): Slide[] => (src.frames ?? []).flatMap((id) => {
+    const f = content.frames.get(id);
+    return f ? [{ kind: 'frame' as const, frameId: f.id, bank: bankOrder(f.example, f.decoys ?? []) }] : [];
+  });
+  const replies = (): Slide[] => (src.lines ?? []).flatMap((id) => {
+    const ref = content.lines.get(id);
+    return ref ? dialogueSlides(ref.lines, false).filter((s) => s.kind === 'reply' && s.lineId === id) : [];
+  });
+  switch (activity) {
+    case 'laju': return race(false);
+    case 'hear': return race(true);
+    case 'say': return words.map((cardId) => ({ kind: 'say', cardId }));
+    case 'frames': return frames();
+    case 'replies': return replies();
+    case 'check': return [...race(false), ...frames(), ...replies()];
+    default: return [];
+  }
+}
+
 /** The slides of one class activity. Option and tile orders are fixed here, so Back shows the same slide again. */
 export function buildSlides(src: ClassSource, activity: ClassActivity, level: NumberLevel = 'n10'): Slide[] {
   if (src.kind === 'sifat') {
@@ -263,6 +303,7 @@ export function buildSlides(src: ClassSource, activity: ClassActivity, level: Nu
     if (activity === 'explore') return [{ kind: 'explore', part: src.part }];
     return activity === 'nombor' ? round(src.part, Math.random, level).map((q) => ({ kind: 'nm' as const, part: src.part, q })) : [];
   }
+  if (src.kind === 'mix') return mixSlides(src, activity);
   if (src.kind === 'board') return activity === 'cari' ? cariSlides(src.sceneId, cariCards(src.sceneId).map((c) => c.id)) : [];
   if (src.kind === 'scene') {
     const sc = content.scenes.find((s) => s.id === src.sceneId);

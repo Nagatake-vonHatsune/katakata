@@ -3,7 +3,7 @@
 import { tr } from '../classrecord/strings';
 import type { ActivityKind, ActivityStart, L3 } from '../classrecord/format';
 import { optionCount, type ClassActivity, type ClassRun, type ClassSource, type Slide } from '../core/classroom';
-import { classActivity, classCover, classEnd, classNow, classOn, classOnlyAnswer, classPause, coverItem, onClass } from '../core/classlog';
+import { classActivity, classAnswer, classCover, classEnd, classNow, classOn, classOnlyAnswer, classPause, coverItem, itemText, onClass } from '../core/classlog';
 import { itemsOf } from '../core/classitems';
 import { content } from '../core/content';
 import { course } from '../core/course';
@@ -124,21 +124,22 @@ export function classSession(s: Session): void {
   classActivity({ kind, ref: `${course}:${s.kind}${s.chapter ? `:${s.chapter}` : ''}`, title: s.chapter ? inChapter(s.chapter, key) : clean(inEveryLang(() => t(key))), ...(s.chapter ? { chapter: s.chapter, topic: topicOf(s.chapter) } : {}) });
 }
 
-const ACT: Partial<Record<ClassActivity, ActivityKind>> = { words: 'words', allwords: 'words', xwords: 'words', frames: 'patterns', xframes: 'patterns', dialogue: 'dialogue', xdialogue: 'dialogue', cari: 'game', xcari: 'game', laju: 'game', check: 'check', explore: 'grammar' };
+const ACT: Partial<Record<ClassActivity, ActivityKind>> = { words: 'words', allwords: 'words', xwords: 'words', frames: 'patterns', xframes: 'patterns', dialogue: 'dialogue', xdialogue: 'dialogue', cari: 'game', xcari: 'game', laju: 'game', check: 'check', explore: 'grammar', hear: 'game', say: 'words', replies: 'dialogue' };
 /** A class run on the big screen. */
 export function classRunActivity(src: ClassSource, activity: ClassActivity): void {
   if (!classOn()) return;
   const chapter = src.kind === 'chapter' ? src.chapter : undefined;
-  const ref = `${course}:${Object.values(src).join(':')}:${activity}`;
+  // A mixed set (a quick class) is named by its activity: the words it holds are noted as they come.
+  const ref = src.kind === 'mix' ? `${course}:mix:${activity}` : `${course}:${Object.values(src).join(':')}:${activity}`;
   const title = clean(inEveryLang(() => runTitle(src, activity)));
   classActivity({ kind: ACT[activity] ?? 'drill', ref, title, ...(chapter ? { chapter, topic: topicOf(chapter) } : {}) });
-  if (src.kind !== 'chapter' && src.kind !== 'scene' && src.kind !== 'board') classCover({ id: ref.replace(/:[^:]*$/, ''), type: 'point', text: (title as { en: string }).en, meaning: title });
+  if (src.kind !== 'chapter' && src.kind !== 'scene' && src.kind !== 'board' && src.kind !== 'mix') classCover({ id: ref.replace(/:[^:]*$/, ''), type: 'point', text: (title as { en: string }).en, meaning: title });
 }
 
 /** A slide of a class run is on screen. */
 export function classSlide(s: Slide | undefined): void {
   if (!s || !classOn()) return;
-  if (s.kind === 'word') coverItem(s.cardId);
+  if (s.kind === 'word' || s.kind === 'say') coverItem(s.cardId);
   else if (s.kind === 'frame') coverItem(s.frameId);
 }
 
@@ -152,6 +153,18 @@ export function classRevealed(run: ClassRun): void {
 }
 
 // ---------- the bar ----------
+
+/** A speaking card of a quick class (src/views/kilat.ts), and the teacher's mark on it. */
+export function classTalkCard(task: string, title: () => string, card: { frame?: string; words?: string[] }): void {
+  if (!classOn()) return;
+  classActivity({ kind: 'talk', ref: `${course}:kilat:${task}`, title: clean(inEveryLang(title)) });
+  if (card.frame) coverItem(card.frame);
+  card.words?.forEach(coverItem);
+}
+export function classTalkMark(card: { frame?: string; words?: string[] }, ok: boolean): void {
+  const id = card.frame ?? (card.words?.length === 1 ? card.words[0] : undefined); // a mark on several words says nothing of one of them
+  if (id) classAnswer({ id, ok, ...itemText(id, '') });
+}
 
 const minutesOn = (iso: string): number => Math.max(0, Math.floor((Date.now() - Date.parse(iso)) / 60_000));
 export const studentName = (slot: string): string => {
