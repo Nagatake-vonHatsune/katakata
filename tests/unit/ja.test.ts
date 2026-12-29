@@ -89,7 +89,7 @@ describe('the Japanese course', () => {
     for (const id of [...japanese.cards.keys(), ...japanese.frames.keys(), ...japanese.lines.keys()]) expect(id.startsWith('ja-'), id).toBe(true);
   });
 
-  it('reads 一日 as «one day» after chapter 9, and 降 as ふ for rain and snow', () => {
+  it('reads 一日 as «one day» after chapter 9, 降 as ふ for rain and snow, and 日 as ひ in «休みの日»', () => {
     // Two chapters teach two readings of the same kanji: 一日 (ついたち, the 1st; いちにち, a day) and 降 (おります, get off; ふります, fall).
     const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c1*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
     expect(Object.keys(raw)).toHaveLength(45);
@@ -97,6 +97,8 @@ describe('the Japanese course', () => {
       expect(text, f).not.toContain('{一日|ついたち}');
       expect(text, f).not.toMatch(/\{(雨|雪)\|[^}]+\}[^。"]{0,6}\{降\|お\}/);
       if (/latihan\/c1[48]/.test(f)) expect(text, f).not.toContain('{降|お}');
+      // 日 is にち only in a date or a count of days (___日); «休みの日», «その日» read ひ.
+      expect(text, f).not.toMatch(/(?<!___)\{日\|にち\}/);
     }
   });
 
