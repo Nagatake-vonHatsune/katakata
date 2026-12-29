@@ -4092,3 +4092,5 @@ html[data-course='ja'] .tile { line-height: 1.7; }
 .cg-listen { margin-inline-start: 6px; padding: 2px 8px; }
 .cg-test li { margin-block: 8px; }
 .cg-bank { border: 1px dashed currentColor; border-radius: 8px; padding: 6px 10px; }
+/* A story's answers are sentences: one under the other. */
+.cerita-quiz .bacaan-options { flex-direction: column; align-items: stretch; }

@@ -23,7 +23,7 @@ describe('cerita content', () => {
       expect(chapters, c).toEqual(chapters.map((_, i) => i + 1));
       for (const n of chapters) expect(contentFor(c).chapters.some((ch) => ch.chapter === n), `${c} ${n}`).toBe(true);
     }
-    expect(storiesFor('ms').length).toBeGreaterThanOrEqual(9);
+    expect(storiesFor('ms').length).toBeGreaterThanOrEqual(18);
   });
 
   it('is long enough to be a story', () => {
