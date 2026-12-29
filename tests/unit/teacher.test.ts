@@ -133,7 +133,7 @@ describe('a class run never changes the learner', () => {
 });
 
 describe('class slides', () => {
-  // Every chapter, the ones that show in teacher mode only included.
+  // Every chapter.
   beforeAll(() => setTeacher({ on: true }));
   afterAll(() => setTeacher({ on: false }));
   const all = (act: Parameters<typeof buildSlides>[1]) => content.chapters.flatMap((c) => buildSlides({ kind: 'chapter', chapter: c.chapter }, act));
@@ -574,7 +574,7 @@ describe('Warna & Saiz in class: ClassSource sifat, activities sifat and explore
 });
 
 describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () => {
-  // Every chapter, the ones that show in teacher mode only included.
+  // Every chapter.
   beforeAll(() => setTeacher({ on: true }));
   afterAll(() => setTeacher({ on: false }));
   const dialogue = (n: number) => buildSlides({ kind: 'chapter', chapter: n }, 'dialogue');
@@ -654,7 +654,7 @@ describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () =>
 });
 
 describe('"All chapter words" is a class activity next to the Sedia Kelas words (Sam, 18 Nov 2026)', () => {
-  // Every chapter, the ones that show in teacher mode only included.
+  // Every chapter.
   beforeAll(() => setTeacher({ on: true }));
   afterAll(() => setTeacher({ on: false }));
   it('is offered right after Words for every chapter that has words of its own, with one slide per word', () => {

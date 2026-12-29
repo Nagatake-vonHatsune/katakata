@@ -216,19 +216,21 @@ describe('addresses', () => {
     for (const r of ['', 'sedia/1', 'rekod', 'settings']) expect(readRoute(routeIn('en', r), 'en').course).toBe('en');
   });
 
-  it('the English course is open to every learner, and Malay stays the course a new learner starts on', () => {
-    expect(COURSES.find((c) => c.id === 'en')!.open).toBe(true); // Sam, 23 Dec 2026: «Open it to students»
+  it('every course is open to every learner, and Malay stays the course a new learner starts on', () => {
+    // Sam, 23 Dec 2026: «Open it to students» (English); 29 Dec: «no need teacher mode lock let it be open keep this as a standing rule».
+    for (const c of COURSES) expect(c.open, c.id).toBe(true);
     expect(savedCourse(defaultState(), false)).toBe('ms');
   });
 
-  it('a course that is not open yet shows in teacher mode only', () => {
+  it('a learner stays on the course they were on, with teacher mode on or off', () => {
     const s = defaultState();
-    s.profile.course = 'en';
-    const open = COURSES.find((c) => c.id === 'en')!.open;
-    expect(courseAvailable('en', false)).toBe(open);
-    expect(courseAvailable('en', true)).toBe(true);
-    expect(savedCourse(s, false)).toBe(open ? 'en' : 'ms');
-    expect(savedCourse(s, true)).toBe('en');
+    for (const c of ['en', 'ja'] as const) {
+      s.profile.course = c;
+      for (const on of [false, true]) {
+        expect(courseAvailable(c, on)).toBe(true);
+        expect(savedCourse(s, on)).toBe(c);
+      }
+    }
   });
 });
 

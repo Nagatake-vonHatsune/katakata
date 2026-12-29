@@ -14,10 +14,11 @@ export interface CourseInfo {
   /** The language's own name. */
   label: string;
   flag: string;
-  /** Open to every learner. A course that is not open yet shows in teacher mode only (Sam tries it first). */
+  /** Open to every learner. Every course is, a new one from its first chapter (Sam, 29 Dec 2026: «no need teacher mode lock let it be
+   *  open keep this as a standing rule»); a closed one would show in teacher mode only. */
   open: boolean;
-  /** The last chapter open to every learner; the chapters after it show in teacher mode only (Sam, 24 and 29 Dec 2026: new Malay stays
-   *  there until a native reader has checked it). None: every chapter is open. */
+  /** The last chapter open to every learner; the chapters after it would show in teacher mode only. No course sets it: every chapter is
+   *  open to students as soon as it is merged, checked by a native reader or not (Sam, 29 Dec 2026, the same standing rule). */
   openTo?: number;
   /** Katakana hints and Malay sound tips under a word. English has none: katakana teaches a wrong sound there. */
   kana: boolean;
@@ -26,9 +27,9 @@ export interface CourseInfo {
 }
 
 export const COURSES: CourseInfo[] = [
-  { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, openTo: 18, kana: true },
+  { id: 'ms', label: 'Bahasa Melayu', flag: '🇲🇾', open: true, kana: true },
   { id: 'en', label: 'English', flag: '🇬🇧', open: true, kana: false },
-  { id: 'ja', label: '日本語', flag: '🇯🇵', open: false, kana: false, romaji: true },
+  { id: 'ja', label: '日本語', flag: '🇯🇵', open: true, kana: false, romaji: true },
 ];
 
 export const DEFAULT_COURSE: Course = 'ms';

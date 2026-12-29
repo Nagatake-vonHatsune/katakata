@@ -11,7 +11,7 @@ import { DRILLS, goStage, lessonPlan, parsePlace, placeFor, STAGES, STAGE_MINUTE
 import { drillPack } from '../../src/core/latihan';
 import { silapStep } from '../../src/core/silap';
 import { setTeacher } from '../../src/core/teacher';
-// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+// These tests cover every chapter, whether or not one is ever closed to students again (course.ts, `openTo`).
 void setTeacher({ on: true });
 
 

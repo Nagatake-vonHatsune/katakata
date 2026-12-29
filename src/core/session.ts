@@ -120,8 +120,11 @@ export function buildToday(s: AppState = state, now = new Date()): Session {
   const reviews = due.map((id) => reviewStep(id, s));
   const warm = reviews.slice(0, 3);
   const steps: Step[] = [...warm, ...newWordBlock(fresh), ...reviews.slice(3)];
-  const chapter = fresh.length ? content.cards.get(fresh[0])!.chapter : nextChapter(s);
-  const learnedChapters = new Set([...Object.keys(s.srs), ...fresh].map((id) => content.cards.get(id)?.chapter));
+  // A scene word that a later chapter also teaches does not say which chapter the learner is in.
+  const own = (id: string) => !content.sceneHome.has(id);
+  const first = fresh.find(own);
+  const chapter = first ? content.cards.get(first)!.chapter : nextChapter(s);
+  const learnedChapters = new Set([...Object.keys(s.srs), ...fresh].filter(own).map((id) => content.cards.get(id)?.chapter));
   const fch = learnedChapters.has(chapter) && content.chapters.some((c) => c.chapter === chapter) ? chapter : nextChapter(s);
   if (Object.keys(s.srs).length + fresh.length >= 5) steps.push(...framePick(fch, 1, s).map((frameId) => ({ kind: 'susun' as const, frameId })));
   const scene = cariScene(s, fresh);
@@ -310,6 +313,7 @@ export function requeue(steps: Step[], index: number, step: Step): Step[] {
  */
 export function distractors(card: Card, n = 3, s: AppState = state): Card[] {
   const isStretch = content.stretchCards.has(card.id);
+  const sceneOf = (c: Card) => content.sceneHome.get(c.id) ?? c.scene;
   const all = [...content.cards.values()].filter(
     (c) =>
       c.id !== card.id &&
@@ -320,9 +324,9 @@ export function distractors(card: Card, n = 3, s: AppState = state): Card[] {
       !c.near?.includes(card.id) &&
       (!content.stretchCards.has(c.id) || !!s.srs[c.id] || (isStretch && c.scene === card.scene)),
   );
-  const samePos = shuffle(all.filter((c) => c.pos === card.pos && c.scene === card.scene));
+  const samePos = shuffle(all.filter((c) => c.pos === card.pos && sceneOf(c) === sceneOf(card)));
   const sameChapter = isStretch ? shuffle(all.filter((c) => c.pos === card.pos && c.chapter === card.chapter && c.scene !== card.scene)) : [];
-  const samePack = shuffle(all.filter((c) => c.scene === card.scene && c.pos !== card.pos));
+  const samePack = shuffle(all.filter((c) => sceneOf(c) === sceneOf(card) && c.pos !== card.pos));
   const any = shuffle(all.filter((c) => c.pos === card.pos));
   const out: Card[] = [];
   for (const c of [...samePos, ...sameChapter, ...samePack, ...any, ...shuffle(all)]) {

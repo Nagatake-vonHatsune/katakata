@@ -11,7 +11,7 @@ import { allMalay, askCount, build, PASSAGES, passageFor, refs, SECOND_PASSAGES,
 import { content } from '../../src/core/content';
 import { forgetRecent, freshPick } from '../../src/core/fresh';
 import { setTeacher } from '../../src/core/teacher';
-// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+// These tests cover every chapter, whether or not one is ever closed to students again (course.ts, `openTo`).
 void setTeacher({ on: true });
 
 
