@@ -20,6 +20,7 @@ import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { chartContent, dailyPicture, freqBoard, shownPicture, timeline, type KalaChart } from './kala-charts';
+import { againClass, homeButton, nextCard, ofIdea, passOn } from './next';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { kalaLangTabs, renderKalaEn } from './kala-en';
@@ -428,6 +429,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, l
       r.total = qs.length;
       r.last = new Date().toISOString();
     });
+    const onward = nextCard(go, ofIdea(`kala:${l2 ? 'ms2' : 'ms'}:${part}`), { quiet: !passOn(right, qs.length) });
     mount(
       root,
       h(
@@ -435,7 +437,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: KalaPart, l
         { class: 'screen summary nm kala' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, level), 'btn btn-primary btn-wide'), button('📊 ' + t('kala.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide'), button(t('kala.back'), () => go('kala/ms'), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, level), againClass(!onward || !passOn(right, qs.length))), button('📊 ' + t('kala.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide'), button(t('kala.back'), () => go('kala/ms'), 'btn btn-ghost btn-wide'), homeButton(go)),
         hanashishou(part, l2),
       ),
     );

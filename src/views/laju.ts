@@ -13,6 +13,7 @@ import { speak, stopSpeech } from '../core/tts';
 import type { Card } from '../core/types';
 import { button, h, mount, shuffle } from '../core/ui';
 import { pointsBadge, scorePill, scoreStats } from './points';
+import { againClass, nextCard } from './next';
 import { topBar } from './widgets';
 import { logAnswer } from '../core/mistakes';
 import { actionLine } from './action';
@@ -90,6 +91,7 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
     let beat = { score: false, combo: false, fastest: false };
     update((s) => (beat = foldRecords(s.scores, scorer, 'laju')));
     void saveNow();
+    const onward = nextCard(go, { kind: 'laju' });
     mount(
       root,
       h(
@@ -99,10 +101,11 @@ function play(root: HTMLElement, pool: Card[], go: (r: string) => void): void {
         scoreStats(scorer, beat),
         h('p', { class: 'center' }, `${t('laju.right')}: ${scorer.right}`),
         h('p', { class: 'muted small center' }, t('laju.best', { n: state.scores.lajuBest })),
+        onward,
         h(
           'div',
           { class: 'stack' },
-          button(t('laju.again') + ' ⏱️', () => play(root, lajuPool(), go), 'btn btn-primary btn-wide'),
+          button(t('laju.again') + ' ⏱️', () => play(root, lajuPool(), go), againClass(!onward)),
           button(t('sum.home'), () => go(''), 'btn btn-ghost btn-wide'),
         ),
       ),

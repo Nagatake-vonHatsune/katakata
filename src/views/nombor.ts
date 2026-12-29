@@ -14,6 +14,7 @@ import {
   calendarPage, chartContent, clockFace, dateLabel, dayName, fractionPie, miniClock, monthName, partIcon, priceTag,
   reels, skyStrip, weekStrip,
 } from './nombor-charts';
+import { againClass, homeButton, nextCard, ofIdea, passOn } from './next';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { nomborItem, shownLabel } from '../core/mistakes';
@@ -473,6 +474,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): vo
       r.total = qs.length;
       r.last = new Date().toISOString();
     });
+    const onward = nextCard(go, ofIdea(`nombor:${part}`), { quiet: !passOn(right, qs.length) });
     mount(
       root,
       h(
@@ -480,7 +482,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: PartId): vo
         { class: 'screen summary nm' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), 'btn btn-primary btn-wide'), button('📊 ' + t('nm.chart.' + PART_CHART[part]), () => openChart(part), 'btn btn-ghost btn-wide'), button(t('nm.back'), () => go('nombor'), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), againClass(!onward || !passOn(right, qs.length))), button('📊 ' + t('nm.chart.' + PART_CHART[part]), () => openChart(part), 'btn btn-ghost btn-wide'), button(t('nm.back'), () => go('nombor'), 'btn btn-ghost btn-wide'), homeButton(go)),
       ),
     );
   };
