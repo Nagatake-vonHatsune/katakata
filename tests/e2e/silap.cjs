@@ -67,6 +67,9 @@ const readState = (page) =>
       }),
   );
 
+// «Practise again» in the interface languages: the main button of the end screen is the next exercise.
+const AGAIN = new RegExp(['en', 'ja', 'ms'].map((l) => JSON.parse(fs.readFileSync(path.join(__dirname, `../../i18n/${l}.json`), 'utf8'))['nm.again'].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'));
+
 const STEPS = {
   salam: ['a', 'b', 'c'],
   ganti: ['a', 'b', 'c', 'd'],
@@ -228,7 +231,7 @@ async function answer(page, wrong = false) {
         // Later runs bring other kinds of question in: is it right?, build what you hear, which sentence says this?
         const kinds = new Set();
         for (let run = 0; run < 25 && !['judge', 'dictate', 'say'].every((d) => kinds.has(d)); run++) {
-          await page.locator('.summary .btn-primary').click();
+          await page.locator('.summary button', { hasText: AGAIN }).click();
           for (let q = 0; q < 5; q++) {
             await page.waitForSelector('.silap-round');
             const dir = await page.locator('.silap-round').getAttribute('data-dir');
