@@ -41,9 +41,10 @@ describe('Susun Ayat alternatives', () => {
 
   it('every sentence passes the stage checker at its frame\'s chapter', () => {
     const problems: string[] = [];
+    const checker = new Checker(); // one for all frames: it reads the whole word list
     for (const [id, alts] of Object.entries(ALTERNATIVES)) {
       const f = frames.get(id)!;
-      const r = new Checker().inspect(
+      const r = checker.inspect(
         [f.example, ...alts.map((a) => a.ms)].map((text, i) => ({ unit: `susun-${id}`, chapter: f.chapter, source: `susun|${id}|${i}`, text, kind: 'model', ...(f.chapter >= STAGE3_FROM ? { extension: true } : {}) })),
       );
       // The frame's own example is checked with its pack; a spoken form it teaches («kat», «ni») may recur in its alternatives.
