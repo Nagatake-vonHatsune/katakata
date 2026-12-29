@@ -41,13 +41,15 @@ export function kanjiNumber(s) {
 }
 /** Numbers in kanji put next to their counter with the wrong sound: {一|いち}{週間|しゅうかん} for いっしゅうかん, {三|さん}{人|ひと} for さんにん. */
 export function wrongCounts(text, counters) {
+  // 何 before a counter is なん: 何人 なんにん, 何度 なんど, 何時間 なんじかん.
+  const what = [...text.matchAll(/\{何\|なに\}\{([^{}|]+)\|[^{}]+\}|\{何\|なん\}\{人\|ひと\}|\{何時\|なんじ\}\{間\|あいだ\}/g)].filter((m) => !m[1] || counters[m[1]]).map((m) => m[0]);
   const found = text.matchAll(/((?:\{[一二三四五六七八九十百千]+\|[^{}]+\})+)(\{[^{}|]+\|[^{}]+\}|か\{(?:月|所)\|[^{}]+\})/g);
-  return [...found].filter((m) => {
+  return [...what, ...[...found].filter((m) => {
     const c = plainJa(m[2]), by = counters[c];
     if (!by || c === '度' || c === '日' || ['ひとり', 'ふたり'].includes(kanaJa(m[0]))) return false;
     if (c === '分' && /^‿?の/.test(text.slice(m.index + m[0].length))) return false; // 三分の一, a third
     return kanaJa(m[0]) !== counterKana(kanjiNumber(plainJa(m[1])), by);
-  }).map((m) => m[0]);
+  }).map((m) => m[0])];
 }
 /** A number with a counter in kana: 3分 さんぷん, 20歳 はたち, 14時 じゅうよじ. */
 export function counterKana(n, c) {

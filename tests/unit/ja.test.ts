@@ -107,8 +107,8 @@ describe('the Japanese course', () => {
 
   it('reads a number in kanji with its counter as one: 一週間 いっしゅうかん, 三人 さんにん', () => {
     const { counters } = rules;
-    expect(wrongCounts('{一|いち}{週間|しゅうかん}、{三|さん}{人|ひと}、{六|ろく}か{月|げつ}', counters)).toHaveLength(3);
-    expect(wrongCounts('{一|ひと}{人|り}、{三|さん}{分|ぶん}の{一|いち}、{三|さん}{年|ねん}', counters)).toEqual([]);
+    expect(wrongCounts('{一|いち}{週間|しゅうかん}、{三|さん}{人|ひと}、{六|ろく}か{月|げつ}、{何|なに}{人|ひと}、{何|なに}{度|ど}', counters)).toHaveLength(5);
+    expect(wrongCounts('{一|ひと}{人|り}、{三|さん}{分|ぶん}の{一|いち}、{三|さん}{年|ねん}、{何|なん}{人|にん}', counters)).toEqual([]);
     const raw = import.meta.glob(['../../content/ja/{kelas,bacaan,latihan,guru}/c*.json', '../../content/cerita/ja/c*.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
     for (const [f, text] of Object.entries(raw)) expect(wrongCounts(text, counters), f).toEqual([]);
   });
