@@ -43,6 +43,18 @@ and its steps. Press a step (or its number key) to put it on screen; when a clas
 back. Reading, Guru, Jangan Silap and Imbuhan open as their own screens with a green chip in the corner back to the lesson.
 → or the clicker moves to the next part. 🖨 prints the plan, a student booklet (the whole lesson as worksheets, no answers) or a teacher booklet (answers marked and a key), on A4 in versions A, B and C: print the same version for the class and for yourself so the key matches. As with every class run, nobody's data changes.
 
+## 1c. A class made on the spot: ⚡ Quick class
+
+Home → ⚡ **Quick class** (or `#/kilat`; in the English and Japanese courses too). Choose how long the class is, the pace, the
+chapter it has reached and what you want more of, then **Make the class**. You see the whole class: each part with its minutes and
+what is in it. 🔀 **Another one** draws a part again, and the list beside it changes a part to another kind (a drill to a game, a
+reading to speaking). **Start the class** turns teacher mode on and shows one part at a time, with a clock, a tip and its steps, as
+in Class lessons. You can still swap a part while you teach.
+
+The speaking cards are for you to judge: the app cannot hear the students. Mark each card 👍 or 🔁; the 🔁 ones are listed at the
+end under «Go over again next time». What the last two classes used does not come back while there is something else, and words a
+student keeps missing come up more often.
+
 ## 2. One-to-one lessons: the memory-card routine
 
 A **memory card** (💾) is one file with a student's whole progress, like a game console's memory card. It works on the

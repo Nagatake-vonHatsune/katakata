@@ -48,6 +48,7 @@ import { renderCakap } from './views/cakap';
 import { renderCerita } from './views/cerita';
 import { renderJaringGame } from './views/jaring-game';
 import { renderKedai } from './views/kedai';
+import { renderKilat } from './views/kilat';
 import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
@@ -92,8 +93,8 @@ function runClassRun(src: ClassSource, activity: ClassActivity): void {
   });
 }
 
-/** A class run that is a step of a class lesson: when it ends, the teacher is back on the lesson (#/pelajaran/N). */
-function runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, chapter: number): void {
+/** A class run that is a step of a class lesson or a quick class: when it ends, the teacher is back there (`pelajaran/N`, `kilat/now`). */
+function runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, back: string): void {
   inSession = true;
   void runClass(
     root,
@@ -102,7 +103,7 @@ function runLessonStep(src: ClassSource, activity: ClassActivity, limit: number 
     {
       exit: () => {
         inSession = false;
-        go(`pelajaran/${chapter}`);
+        go(back);
         render();
       },
       turnOff: () => {
@@ -224,6 +225,8 @@ function renderRoute(): void {
     case 'guru':
       // Malay chapters from 19 on have a page in the format of the other courses (src/core/course-guru.ts).
       return course === DEFAULT_COURSE && !hasCourseGuru(Number(arg)) ? renderGuru(root, nav, arg, sub, extra) : renderCourseGuru(root, nav, arg, sub, extra);
+    case 'kilat':
+      return renderKilat(root, nav, arg, sub);
     case 'pelajaran':
       return renderLesson(root, nav, arg, sub, extra);
     default:

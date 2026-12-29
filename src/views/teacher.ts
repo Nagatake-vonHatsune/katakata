@@ -98,6 +98,7 @@ function srcTitle(src: ClassSource): string {
   if (src.kind === 'kala') return `${KALA_PART_ICON[src.part]} ${KALA_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('kala.level2') : ''}`;
   if (src.kind === 'banding') return bandingTitle(src);
   if (src.kind === 'sambung') return `${SAMBUNG_PART_ICON[src.part]} ${src.level === 2 ? SAMBUNG_PART_MS2[src.part] + ' · ' + t('sambung2.level2') : SAMBUNG_PART_MS[src.part]}`;
+  if (src.kind === 'mix') return `🎲 ${t('kilat.mix')}`;
   if (src.kind === 'sifat') return `${SIFAT_PART_ICON[src.part]} ${SIFAT_PART_MS[src.part]}${src.level === 2 ? ' · ' + t('sifat.level2') : ''}`;
   const sc = content.scenes.find((s) => s.id === src.sceneId);
   return sc ? `${sc.title.ms}${lang !== 'ms' && sc.title.en ? ' · ' + (lang === 'ja' ? sc.title.ja ?? sc.title.en : sc.title.en) : ''}` : src.sceneId;
@@ -309,6 +310,7 @@ export function teacherMenu(nav: TeacherNav): HTMLElement {
       'div',
       { class: 'row' },
       // Class lessons and the Guru notes are the Malay course's.
+      button('⚡ ' + t('kilat.title'), () => nav.go('kilat'), 'btn btn-primary teacher-kilat'),
       button('📋 ' + t('lesson.title'), () => nav.go('pelajaran'), 'btn btn-primary teacher-lessons'),
       button('📘 ' + t('guru.open'), () => nav.go('guru'), 'btn btn-primary teacher-guru'),
       ...(teacherHooks.menu?.(nav) ?? []),
