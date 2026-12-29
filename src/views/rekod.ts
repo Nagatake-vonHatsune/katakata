@@ -1,5 +1,6 @@
 // Rekod (記録): stamp card, progress by chapter and scene, savefile tools. Settings live in views/settings.ts.
 import { content } from '../core/content';
+import { levelCheckUrl } from '../core/bridge';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { chapterProgress, hasStretchStamp, knownCount, minutesThisWeek, sceneProgress, streak, stretchProgress } from '../core/progress';
@@ -83,6 +84,13 @@ export function renderRekod(root: HTMLElement, go: (r: string) => void): void {
         h('p', { class: 'muted small center' }, t('home.streak_rest')),
         scoreRecords(),
         [...dueConcepts(), ...upcomingConcepts()].some(inCourse) ? h('section', { class: 'card-box semak-box' }, h('h2', null, '🔁 ' + t('rekod.semak')), semakList(go)) : null,
+        h(
+          'section',
+          { class: 'card-box stack' },
+          h('h2', null, '📏 ', t('rekod.level', { lang: t(`konsep.lang.${course}`) })),
+          h('p', { class: 'small' }, t('rekod.level_body')),
+          h('a', { class: 'btn btn-wide link-btn hs-level-link', href: levelCheckUrl(course), target: '_blank', rel: 'noopener' }, t('rekod.level_go') + ' ↗'),
+        ),
         h('section', { class: 'card-box' }, h('h2', null, t('rekod.stamps')), stamps.length ? h('div', { class: 'stamp-grid' }, stamps.map(stampEl)) : h('p', { class: 'muted' }, t('rekod.no_stamps'))),
         h(
           'section',

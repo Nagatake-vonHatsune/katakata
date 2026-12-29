@@ -74,6 +74,9 @@ export function sceneUrl(chapter: number, c: Course = 'en'): string | null {
   const at = c === 'en' || c === 'ja' ? SCENES[chapter] : undefined;
   return at ? `${HANASHISHOU_URL}#/play/${at}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
+/** Hanashishou's Level Check for the course being learnt, with the way back to «My record». Kata-Kata has no level test of its own: two
+ *  tests would give a learner two levels, and Hanashishou's covers A1 to C1 in four skills (its docs/LEVEL-CHECK.md). */
+export const levelCheckUrl = (c: Course) => `${HANASHISHOU_URL}#/check?target=${c}&from=katakata&back=${encodeURIComponent(c === 'ms' ? '#/rekod' : `#/${c}/rekod`)}`;
 export const WORD_LIBRARY_KIND = 'katakata-word-library';
 
 const inHanashishou = new Set(Object.keys((hanashishou as { words: Record<string, unknown> }).words).map((w) => w.toLowerCase()));
