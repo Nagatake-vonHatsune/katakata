@@ -302,7 +302,7 @@ describe('Hanashishou bridge', () => {
     // placement batch 2 (Build B3) adds its Social words (ledger rows from L-1817 whose Hanashishou pack is «social»).
     const promoted = Object.keys(MOVED_CARDS).filter((id) => id.startsWith('ms-j-social-')).length;
     const ledger = readFileSync(join(__dirname, '../../content/ledger/malay-ledger.csv'), 'utf8');
-    const added = ledger.split('\n').filter((l) => /^L-(18[2-9]\d|181[7-9]|19\d\d|20\d\d),/.test(l) && /,Jambatan · [^,]*,social · band/.test(l)).length;
+    const added = ledger.split('\n').filter((l) => /^L-(18[2-9]\d|181[7-9]|19\d\d|20\d\d),/.test(l) && /,(Ch\d+; )?Jambatan · [^,]*,social · band/.test(l)).length;
     expect(added).toBeGreaterThan(100);
     expect(social.reduce((n, s) => n + s.cards.length, 0)).toBe(118 - promoted + added);
     expect(social.every((s) => s.cards.every((c) => /^ms-j-social-\d+$/.test(c.id)))).toBe(true);
