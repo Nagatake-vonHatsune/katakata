@@ -71,7 +71,8 @@ function clauseOrders(clause: string): string[] {
     const tiles = p.split(CUT);
     const last = plain(tiles.at(-1)!);
     const when = held.length === 1 && WHEN.has(plain(p));
-    if (i === phrases.length - 1 || when || (tiles.length > 1 && FREE.has(last))) {
+    const zuniwa = last === 'は' && /ずに$/.test(plain(tiles[0])); // 笑わずに‿は いられません: one thing, not a topic
+    if (i === phrases.length - 1 || when || (tiles.length > 1 && FREE.has(last) && !zuniwa)) {
       const first = plain(tiles[0]);
       const joined = /[てで]$/.test(first) && (last === 'は' || last === 'も') && tiles.length === 2 && first.length > 1; // 入っては, 飲んでも
       const purpose = last === 'に' && /(?:[いきぎしちにびみりえけげせてねべめれ]|^見)$/.test(first) && /^[行来帰]/.test(plain(phrases[i + 1] ?? '')); // 迎えに 行きます

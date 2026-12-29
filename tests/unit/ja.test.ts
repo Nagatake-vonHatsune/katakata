@@ -56,6 +56,7 @@ describe('marked Japanese text', () => {
     expect(orders(`{友|とも}だち${CUT}が {作|つく}った ケーキ${CUT}を {食|た}べました。`)).toEqual(['友だちが作ったケーキを食べました']);
     expect(orders(`{車|くるま}${CUT}を {運転|うんてん}する こと${CUT}が できます。`)).toEqual(['車を運転することができます']);
     expect(orders(`これ${CUT}を {見|み}て${CUT}も いいです${CUT}か。`)).toEqual(['これを見てもいいですか']);
+    expect(orders(`{本当|ほんとう}${CUT}の こと${CUT}を {言|い}わずに${CUT}は いられません。`)).toEqual(['本当のことを言わずにはいられません']);
     expect(orders(`{駅|えき}${CUT}へ {友|とも}だち${CUT}を {迎|むか}え${CUT}に {行|い}きました。`)).toEqual(['駅へ友だちを迎えに行きました']);
     expect(orders(`{駅|えき}${CUT}で {拾|ひろ}った {財布|さいふ}${CUT}を {交番|こうばん}${CUT}に {届|とど}けました。`)).toEqual(expect.arrayContaining(['駅で拾った財布を交番に届けました', '交番に駅で拾った財布を届けました']));
   });
