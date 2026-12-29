@@ -25,6 +25,7 @@ export function cardChapters(lang, root = ROOT) {
 export function shopSentences(s) {
   const say = (tpl, x) => tpl.replace(/\{(\w+)\}/g, (_, k) => x[k] ?? `{${k}}`);
   const [n, money] = s.lang === 'en' ? ['three', 'four ringgit fifty sen'] : s.lang === 'ms' ? ['tiga', 'empat ringgit lima puluh sen'] : ['', ''];
+  if (s.counts) return s.items.flatMap((i) => s.counts[i.counter].map((counter) => say(s.say.many, { word: i.word, counter }))).concat(say(s.say.price, { money: '{450円|よんひゃくごじゅうえん}' }), s.say.thanks);
   return s.items.flatMap((i) => {
     const one = s.ones ? s.ones[i.counter] : i.counter;
     const x = { word: i.word, n, counter: i.counter, counters: s.plurals?.[i.counter] ?? i.counter };
@@ -60,6 +61,7 @@ export function checkGames(root = ROOT) {
       for (const i of s.items) {
         if (i.also?.includes(i.counter)) errors.push(`${file}: «${i.word}» lists its own counter as another`);
         if (!(i.price[0] >= 10 && i.price[0] < i.price[1] && i.price[1] * 2 <= 9900 && i.price.every((x) => x % 10 === 0))) errors.push(`${file}: «${i.word}» price`);
+        if (s.counts && s.counts[i.counter]?.length !== 5) errors.push(`${file}: «${i.counter}» needs its five forms`);
         if (s.plurals && !s.plurals[i.counter]) errors.push(`${file}: no plural for «${i.counter}»`);
       }
       const texts = shopSentences(s);

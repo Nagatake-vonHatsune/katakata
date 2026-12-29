@@ -122,7 +122,7 @@ const ALL = [...CORE.filter(([n]) => !TRAINERS.some(([x]) => x === n)), ...TRAIN
 /** A course that is content only (English, Japanese). */
 const course = (c) => [
   ['home', `#/${c}`], ['sedia', `#/${c}/sedia`], ['chapter', `#/${c}/sedia/1`], ['today', `#/${c}`, 'session'], ['dialogue', `#/${c}/sedia/1`, 'dialogue'], ['main', `#/${c}/main`], ['susun', `#/${c}/main/susun`, 'susun'],
-  ['jaring', `#/${c}/jaring`, 'chip'], ['bacaan', `#/${c}/bacaan/1`, 'bacaan'], ['cerita', `#/${c}/cerita`], ['cerita-story', `#/${c}/cerita/c05`, 'cerita'], ...(c === 'en' ? [['jaring-play', `#/${c}/jaring/main/5`, 'jaring'], ['kedai-play', `#/${c}/kedai`, 'kedai']] : []), ['cakap-say', `#/${c}/cakap/3/ayat`, 'cakap'], ['cakap-role', `#/${c}/cakap/3/bual`, 'cakapRole'], ['latihan', `#/${c}/latihan`], ['latihan-pack', `#/${c}/latihan/c03`], ['latihan-step', `#/${c}/latihan/c03/a`, 'round'],
+  ['jaring', `#/${c}/jaring`, 'chip'], ['bacaan', `#/${c}/bacaan/1`, 'bacaan'], ['cerita', `#/${c}/cerita`], ['cerita-story', `#/${c}/cerita/c05`, 'cerita'], ['jaring-play', `#/${c}/jaring/main/5`, 'jaring'], ['kedai-play', `#/${c}/kedai`, 'kedai'], ['cakap-say', `#/${c}/cakap/3/ayat`, 'cakap'], ['cakap-role', `#/${c}/cakap/3/bual`, 'cakapRole'], ['latihan', `#/${c}/latihan`], ['latihan-pack', `#/${c}/latihan/c03`], ['latihan-step', `#/${c}/latihan/c03/a`, 'round'],
   ['ujian-run', `#/${c}/ujian/20`, 'ujian'], ['rekod', `#/${c}/rekod`],
 ];
 
@@ -328,7 +328,7 @@ const ACTS = {
       await tap(page, '.opt[data-right=true]');
       await tap(page, '.kedai-next');
       if (!i) {
-        await tap(page, '.kedai-purse .m100');
+        await tap(page, '.kedai-purse .kedai-money');
         await tap(page, '.kedai-pay');
         await audit(page, where(`${name}-money`));
       }

@@ -4,15 +4,17 @@ import { checkGames } from '../../tools/games-check.mjs';
 import { seeded } from '../../src/core/bacaan';
 import { CAKAP_SIZE, conversationOf, hasConversation, rolesOf, sentencesOf } from '../../src/core/cakap';
 import { contentFor } from '../../src/core/content';
+import { kanaOf, plain } from '../../src/core/ja';
+import { numberKana } from '../../tools/ja-reader.mjs';
 import { JARING_RIGHT, JARING_SIZE, JARING_WRONG, jaringRound, strangers, webCard, WEBS } from '../../src/core/jaring';
-import { change, counterForm, englishNumber, KEDAI_OPTIONS, KEDAI_SIZE, moneyLabel, purchase, PURSE, sayMoney, SHOPS, shopFor, visit } from '../../src/core/kedai';
+import { change, counterForm, englishNumber, KEDAI_OPTIONS, KEDAI_SIZE, moneyLabel, purchase, PURSE, purseOf, sayMoney, SHOPS, shopFor, showMoney, visit, yenText } from '../../src/core/kedai';
 
 describe('games content', () => {
   it('passes the content check: words by chapter, webs of four, prices', () => {
     expect(checkGames().errors).toEqual([]);
   });
-  it('has webs for every chapter of the Malay and English courses, 1 to 18', () => {
-    for (const lang of ['ms', 'en'] as const) {
+  it('has webs for every chapter of the three courses, 1 to 18', () => {
+    for (const lang of ['ms', 'en', 'ja'] as const) {
       const chapters = new Set(WEBS.find((w) => w.lang === lang)!.webs.map((w) => w.chapter));
       for (let c = 1; c <= 18; c++) expect(chapters.has(c), `${lang} ${c}`).toBe(true);
     }
@@ -34,7 +36,7 @@ describe('Kedai Tanaka', () => {
           expect(p.options[p.answer], at).toBe(counterForm(shop, p.item.counter, p.n));
           for (const other of p.item.also ?? []) expect(p.options, at).not.toContain(counterForm(shop, other, p.n));
           expect(p.order, at).toBe(p.gap[0] + p.options[p.answer] + p.gap[1]);
-          expect(p.order, at).not.toMatch(/[{}\u0000]|undefined/);
+          expect(plain(p.order), at).not.toMatch(/[{}\u0000]|undefined/);
           expect(p.price, at).toContain(p.money);
           expect(p.cents % 10, at).toBe(0);
           expect(p.cents, at).toBeLessThan(10_000);
@@ -50,6 +52,25 @@ describe('Kedai Tanaka', () => {
     expect(purchase(ms, item(ms, 'ikan'), 1, 800, seeded(1)).order).toBe('Saya mahu seekor ikan.');
     expect(purchase(en, item(en, 'tea'), 1, 250, seeded(1))).toMatchObject({ order: 'Can I have a cup of tea, please?', price: "That's two ringgit fifty sen, please." });
     expect(purchase(en, item(en, 'eggs'), 2, 600, seeded(1)).order).toBe('Can I have two boxes of eggs, please?');
+  });
+  it('says a Japanese number and its counter as one word, with its own reading', () => {
+    const ja = shopFor('ja')!;
+    const item = (w: string) => ja.items.find((i) => plain(i.word) === w)!;
+    const p = purchase(ja, item('傘'), 3, 1200, seeded(1));
+    expect(plain(p.order)).toBe('傘を 3本 ください。');
+    expect(kanaOf(p.order)).toBe('かさを さんぼん ください。');
+    expect(kanaOf(p.price)).toBe('さんぜんろっぴゃくえんです。');
+    expect(p.counters[p.answer]).toBe('本');
+    expect(showMoney(p.cents, ja)).toBe('3600円');
+    const cards = contentFor('ja').cards;
+    for (const [c, id] of Object.entries(ja.cards!)) expect(plain(cards.get(id)!.term), id).toBe(c);
+    expect(cards.get(ja.cards!['本'])!.gloss_en).not.toMatch(/book/);
+    for (let n = 10; n < 10_000; n += 10) {
+      expect(yenText(n)).toBe(`{${n}円|${numberKana(n)}えん}`);
+      const coins = change(n, purseOf(ja));
+      expect(coins.reduce((a, b) => a + b, 0)).toBe(n);
+      expect(coins.length).toBeLessThanOrEqual(18);
+    }
   });
   it('every sum can be paid exactly from the purse', () => {
     for (let c = 10; c < 10_000; c += 10) expect(change(c).reduce((a, b) => a + b, 0)).toBe(c);

@@ -2,9 +2,9 @@
 import { content, gloss } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
+import { kanaOf } from '../core/ja';
 import { webCard } from '../core/jaring';
-import { change, moneyLabel, PURSE, shopFor, visit, type Purchase } from '../core/kedai';
-import { formatMoney } from '../core/nombor';
+import { change, isNote, moneyLabel, purseOf, shopFor, showMoney, visit, type KedaiShop, type Purchase } from '../core/kedai';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
@@ -34,8 +34,9 @@ export function renderKedai(root: HTMLElement, go: Go): void {
 }
 
 /** What a counter is for, from its own card. */
-function counterNote(word: string): string {
-  const c = webCard(word, content.cards.values());
+function counterNote(shop: KedaiShop, p: Purchase, k: number): string {
+  const own = shop.cards?.[p.counters[k]];
+  const c = own ? content.cards.get(own) : webCard(p.options[k], content.cards.values());
   return c ? gloss(c, getLang()) : '';
 }
 
@@ -83,7 +84,7 @@ function play(root: HTMLElement, go: Go): void {
               first = false;
               b.disabled = true;
               b.classList.add('opt-chosen');
-              const what = counterNote(o);
+              const what = counterNote(shop, p, k);
               note.replaceChildren(h('p', { class: 'feedback neutral' }, t('kedai.try_again')), ...(what ? [h('p', { class: 'small' }, h('b', { lang: course }, o), ' · ', what)] : []));
               return;
             }
@@ -113,12 +114,12 @@ function play(root: HTMLElement, go: Go): void {
     const note = h('div', { 'aria-live': 'polite', class: 'kedai-note' });
     const total = () => tray.reduce((a, b) => a + b, 0);
     const money = (v: number, onclick: () => void, label: string) =>
-      h('button', { class: `kedai-money ${v >= 100 ? 'is-note' : 'is-coin'} m${v}`, type: 'button', 'data-v': String(v), 'aria-label': label, onclick }, moneyLabel(v));
+      h('button', { class: `kedai-money ${isNote(v, shop) ? 'is-note' : 'is-coin'} ${shop.money === 'yen' ? 'y' : 'm'}${v}`, type: 'button', 'data-v': String(v), 'aria-label': label, onclick }, moneyLabel(v, shop));
     const draw = () => {
-      box.replaceChildren(...(tray.length ? tray.map((v, k) => money(v, () => (tray.splice(k, 1), draw()), t('kedai.take_back', { m: moneyLabel(v) }))) : [h('span', { class: 'muted small' }, t('kedai.tray_empty'))]));
-      sum.textContent = t('kedai.sum', { m: formatMoney(total()) });
+      box.replaceChildren(...(tray.length ? tray.map((v, k) => money(v, () => (tray.splice(k, 1), draw()), t('kedai.take_back', { m: moneyLabel(v, shop) }))) : [h('span', { class: 'muted small' }, t('kedai.tray_empty'))]));
+      sum.textContent = t('kedai.sum', { m: showMoney(total(), shop) });
     };
-    const purse = h('div', { class: 'kedai-purse', role: 'group', 'aria-label': t('kedai.purse') }, PURSE.map((v) => money(v, () => tray.length < 14 && (tray.push(v), tray.sort((a, b) => b - a), draw()), moneyLabel(v))));
+    const purse = h('div', { class: 'kedai-purse', role: 'group', 'aria-label': t('kedai.purse') }, purseOf(shop).map((v) => money(v, () => tray.length < 18 && (tray.push(v), tray.sort((a, b) => b - a), draw()), moneyLabel(v, shop))));
     const check = button(t('kedai.pay'), () => {
       if (total() !== p.cents) {
         first = false;
@@ -131,22 +132,22 @@ function play(root: HTMLElement, go: Go): void {
     }, 'btn btn-primary btn-wide kedai-pay');
     const help = button(t('kedai.show'), () => {
       first = false;
-      tray.splice(0, tray.length, ...change(p.cents));
+      tray.splice(0, tray.length, ...change(p.cents, purseOf(shop)));
       draw();
-      note.replaceChildren(h('p', null, h('b', null, formatMoney(p.cents)), ' = ', h('span', { lang: course }, p.money)));
+      note.replaceChildren(h('p', null, h('b', null, showMoney(p.cents, shop)), ' = ', h('span', { lang: course }, p.money)));
     }, 'btn btn-ghost kedai-help');
     const finish = () => {
       stage.querySelectorAll<HTMLButtonElement>('.kedai-money, .kedai-pay, .kedai-help').forEach((b) => (b.disabled = true));
       void speak(shop.say.thanks);
       const next = button(t('common.next') + ' ›', () => (i++, step()), 'btn btn-primary btn-wide kedai-next');
-      note.replaceChildren(h('p', { class: 'feedback ok' }, '🙏 ', h('span', { lang: course }, shop.say.thanks)), h('p', null, h('b', null, formatMoney(p.cents)), ' = ', h('span', { lang: course }, p.money)), next);
+      note.replaceChildren(h('p', { class: 'feedback ok' }, '🙏 ', h('span', { lang: course }, shop.say.thanks)), h('p', null, h('b', null, showMoney(p.cents, shop)), ' = ', h('span', { lang: course }, p.money)), next);
       next.focus({ preventScroll: true });
       next.scrollIntoView({ block: 'nearest' });
     };
     draw();
     stage.replaceChildren(
       actionLine('listen', t('kedai.q_pay'), { text: t('kedai.a_pay', { btn: t('kedai.pay') }) }),
-      h('div', { class: 'kedai-price' }, h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('bacaan.play_line'), onclick: () => void speak(p.price) }, '🔊'), h('p', { class: 'kedai-order', lang: course }, p.price)),
+      h('div', { class: 'kedai-price' }, h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('bacaan.play_line'), onclick: () => void speak(p.price) }, '🔊'), h('p', { class: 'kedai-order', lang: course }, shop.money === 'yen' ? kanaOf(p.price) : p.price)),
       box,
       sum,
       purse,
@@ -172,7 +173,7 @@ function play(root: HTMLElement, go: Go): void {
           'section',
           { class: 'card-box' },
           h('h2', { class: 'h3' }, t('kedai.receipt')),
-          h('ul', { class: 'word-list compact kedai-receipt' }, list.map((p) => h('li', null, h('span', { 'aria-hidden': 'true' }, p.item.pic + ' '), h('span', { lang: course }, p.order), ' ', h('b', null, formatMoney(p.cents))))),
+          h('ul', { class: 'word-list compact kedai-receipt' }, list.map((p) => h('li', null, h('span', { 'aria-hidden': 'true' }, p.item.pic + ' '), h('span', { lang: course }, p.order), ' ', h('b', null, showMoney(p.cents, shop))))),
         ),
         h('div', { class: 'stack' }, button(t('kedai.again'), () => play(root, go), 'btn btn-primary btn-wide kedai-again'), button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide')),
         h('p', { class: 'small muted' }, t('bacaan.practice_only')),

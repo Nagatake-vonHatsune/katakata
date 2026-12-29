@@ -25,6 +25,12 @@ export interface KedaiShop {
   say: { one: string; many: string; price: string; thanks: string };
   ones?: Record<string, string>;
   plurals?: Record<string, string>;
+  /** Japanese: the number and the counter are one word with its own reading («{3本|さんぼん}»), for 1 to 5. */
+  counts?: Record<string, string[]>;
+  /** The counters' own cards, where another card has the same word («本», a book). */
+  cards?: Record<string, string>;
+  /** What prices are in: yen, or sen (the usual). */
+  money?: 'yen';
   items: KedaiItem[];
 }
 
@@ -35,14 +41,20 @@ export const shopFor = (c: Course = course): KedaiShop | undefined => SHOPS.find
 /** Purchases in a visit, and the most answers offered for the counter (three where few counters are plainly wrong). */
 export const KEDAI_SIZE = 5;
 export const KEDAI_OPTIONS = 4;
-/** What is in the purse: notes and coins, in sen. */
+/** What is in the purse: notes and coins, in sen, or in yen. */
 export const PURSE = [5000, 2000, 1000, 500, 100, 50, 20, 10] as const;
+export const PURSE_YEN = [5000, 1000, 500, 100, 50, 10] as const;
+export const purseOf = (shop: KedaiShop): readonly number[] => (shop.money === 'yen' ? PURSE_YEN : PURSE);
+/** The smallest note: RM1, or 1,000 yen. */
+export const isNote = (v: number, shop: KedaiShop): boolean => v >= (shop.money === 'yen' ? 1000 : 100);
 
 export interface Purchase {
   item: KedaiItem;
   n: number;
   /** The words offered for the gap («biji», «ekor»; for one, «sebiji»), and which is right. */
   options: string[];
+  /** The counter of each option, without its number. */
+  counters: string[];
   answer: number;
   /** The order with a gap where the counter goes, and whole. */
   gap: [string, string];
@@ -65,7 +77,20 @@ export function englishNumber(n: number): string {
 export function sayNumber(n: number, c: Course): string {
   return c === 'en' ? englishNumber(n) : numberToWords(n);
 }
+const KANA = ['', 'いち', 'に', 'さん', 'よん', 'ご', 'ろく', 'なな', 'はち', 'きゅう'];
+/** 1 to 9,999 yen as it is said: «{1350円|せんさんびゃくごじゅうえん}». */
+export function yenText(n: number): string {
+  const part = (d: number, unit: string, odd: Record<number, string>) => (d ? odd[d] ?? (d === 1 ? '' : KANA[d]) + unit : '');
+  const kana =
+    part(Math.floor(n / 1000) % 10, 'せん', { 3: 'さんぜん', 8: 'はっせん' }) +
+    part(Math.floor(n / 100) % 10, 'ひゃく', { 3: 'さんびゃく', 6: 'ろっぴゃく', 8: 'はっぴゃく' }) +
+    part(Math.floor(n / 10) % 10, 'じゅう', {}) +
+    KANA[n % 10];
+  return `{${n}円|${kana}えん}`;
+}
+
 export function sayMoney(cents: number, c: Course): string {
+  if (c === 'ja') return yenText(cents);
   if (c !== 'en') return moneyReading(cents).text;
   const rm = Math.floor(cents / 100);
   const sen = cents % 100;
@@ -77,6 +102,7 @@ const fill = (s: string, x: Record<string, string>) => capital(s.replace(/\{(\w+
 
 /** The word for the gap: the counter as the number wants it. */
 export function counterForm(shop: KedaiShop, counter: string, n: number): string {
+  if (shop.counts) return shop.counts[counter][n - 1];
   if (n === 1) return shop.ones ? shop.ones[counter] ?? counter : counter;
   return shop.plurals?.[counter] ?? counter;
 }
@@ -97,6 +123,7 @@ export function purchase(shop: KedaiShop, item: KedaiItem, n: number, unit: numb
     item,
     n,
     options: options.map((c) => counterForm(shop, c, n)),
+    counters: options,
     answer: options.indexOf(item.counter),
     gap: [split[0], split[1]],
     order: split[0] + form + split[1],
@@ -108,7 +135,7 @@ export function purchase(shop: KedaiShop, item: KedaiItem, n: number, unit: numb
 
 const int = (rng: Rng, lo: number, hi: number) => lo + Math.floor(rng() * (hi - lo + 1));
 
-/** A visit: different things, different counters where there are enough, never above RM100. */
+/** A visit: different things, different counters where there are enough, never above RM100 (or 10,000 yen). */
 export function visit(shop: KedaiShop, rng: Rng = Math.random, size = KEDAI_SIZE): Purchase[] {
   const out: Purchase[] = [];
   const counters = new Set<string>();
@@ -129,11 +156,13 @@ export function visit(shop: KedaiShop, rng: Rng = Math.random, size = KEDAI_SIZE
 }
 
 /** The fewest notes and coins for a sum: shown when the learner asks for help. */
-export function change(cents: number): number[] {
+export function change(cents: number, purse: readonly number[] = PURSE): number[] {
   const out: number[] = [];
   let left = cents;
-  for (const v of PURSE) while (left >= v) { out.push(v); left -= v; }
+  for (const v of purse) while (left >= v) { out.push(v); left -= v; }
   return out;
 }
 
-export const moneyLabel = (cents: number): string => (cents < 100 ? `${cents} sen` : cents % 100 ? formatMoney(cents) : `RM${cents / 100}`);
+/** A sum in figures: «RM4.50», «450円». */
+export const showMoney = (v: number, shop?: KedaiShop): string => (shop?.money === 'yen' ? `${v}円` : formatMoney(v));
+export const moneyLabel = (cents: number, shop?: KedaiShop): string => (shop?.money === 'yen' ? showMoney(cents, shop) : cents < 100 ? `${cents} sen` : cents % 100 ? formatMoney(cents) : `RM${cents / 100}`);

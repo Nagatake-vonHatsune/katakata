@@ -1,4 +1,4 @@
-// End-to-end: Jaring! (#/jaring/main), Kedai Tanaka (#/kedai) and Cakap (#/cakap), from Mini-games, in the Malay and English courses.
+// End-to-end: Jaring! (#/jaring/main), Kedai Tanaka (#/kedai) and Cakap (#/cakap), from Mini-games, in the three courses.
 // Covers: each opens from Mini-games, a wrong answer and a right one, a whole round to its end, the money put down and taken back, recording with a
 // (pretend) microphone and playing it back, a refused microphone, playing a role to the end, and that nothing is written to learner data.
 // Phone-size screenshots go to docs/games/ (or GAMES_SHOT_DIR).
@@ -25,21 +25,22 @@ function freshState(lang) {
   };
 }
 
-async function seed(page, state) {
+async function seed(page, state, teacher) {
   await page.goto(BASE);
   await page.evaluate(
-    (s) =>
+    ([s, tp]) =>
       new Promise((resolve, reject) => {
         const req = indexedDB.open('katakata', 1);
         req.onupgradeneeded = () => req.result.createObjectStore('kv');
         req.onsuccess = () => {
           const tx = req.result.transaction('kv', 'readwrite');
           tx.objectStore('kv').put(s, 'state');
+          if (tp) tx.objectStore('kv').put(tp, 'teacher');
           tx.oncomplete = () => resolve();
           tx.onerror = () => reject(tx.error);
         };
       }),
-    state,
+    [state, teacher],
   );
   await page.reload();
 }
@@ -66,11 +67,11 @@ const readState = (page) =>
   const shot = (name, opts = {}) => page.screenshot({ path: path.join(OUT, name + '.png'), ...opts });
   const fits = async (what) => assert((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `${what}: nothing runs off the side`);
 
-  for (const [course, at, lang] of [['ms', '', 'en'], ['ms', '', 'ja'], ['en', 'en/', 'ms'], ['en', 'en/', 'en']]) {
+  for (const [course, at, lang] of [['ms', '', 'en'], ['ms', '', 'ja'], ['en', 'en/', 'ms'], ['en', 'en/', 'en'], ['ja', 'ja/', 'en'], ['ja', 'ja/', 'ms']]) {
     const tag = `${course}-${lang}`;
     const say = (m) => `(${tag}) ${m}`;
-    await seed(page, freshState(lang));
-    await page.waitForSelector('.today');
+    await seed(page, freshState(lang), course === 'ja' ? { on: true } : null); // the Japanese course is in teacher mode only
+    await page.waitForSelector('.home, .today');
     await page.goto(BASE + `#/${at}main`);
     await page.waitForSelector('.list-item');
     assert((await page.locator('.list-item').count()) >= 5, say('Mini-games lists them'));
@@ -113,11 +114,11 @@ const readState = (page) =>
       await page.locator('.kedai-next').click();
       await page.waitForSelector('.kedai-purse');
       if (!i) {
-        assert(!/RM\d+\.\d\d/.test(await page.locator('.kedai-price').innerText()), say('Kedai: the price is in words, not figures'));
-        await page.locator('.kedai-purse .m10').click();
+        assert(!/\d/.test(await page.locator('.kedai-price').innerText()), say('Kedai: the price is in words, not figures'));
+        await page.locator('.kedai-purse :is(.m10, .y10)').click();
         await page.locator('.kedai-pay').click();
-        assert((await page.locator('.kedai-next').count()) === 0, say('Kedai: ten sen is not enough'));
-        await page.locator('.kedai-tray .m10').click();
+        assert((await page.locator('.kedai-next').count()) === 0, say('Kedai: ten sen (or yen) is not enough'));
+        await page.locator('.kedai-tray :is(.m10, .y10)').click();
         assert((await page.locator('.kedai-tray .kedai-money').count()) === 0, say('Kedai: money can be taken back'));
         assert(!/[{}]/.test(await page.locator('.kedai-play').innerText()), say('Kedai: every slot of the wording is filled'));
       }
