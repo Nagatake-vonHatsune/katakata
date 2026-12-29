@@ -8,6 +8,7 @@ import { uid } from '../core/dates';
 import { getLang, t } from '../core/i18n';
 import { romaji } from '../core/ja';
 import { pronTips, toKana } from '../core/kana';
+import type { IdeaLevel } from '../core/review';
 import { state, update } from '../core/state';
 import { speak } from '../core/tts';
 import type { Card, ItemContext, LinkType, QuestionType } from '../core/types';
@@ -246,3 +247,7 @@ export function topBar(title: string, onBack: () => void, extra?: HTMLElement | 
     extra ?? langButton(),
   );
 }
+
+const IDEA_ICON: Record<IdeaLevel, string> = { weak: '🔁', learning: '🌱', new: '○', solid: '✅' };
+/** «✅ strong», «🌱 getting there», «🔁 practise again», «○ not tried yet». */
+export const ideaText = (level: IdeaLevel): string => `${IDEA_ICON[level]} ${t('kaji.idea.' + level)}`;

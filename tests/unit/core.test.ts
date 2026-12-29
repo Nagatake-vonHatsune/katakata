@@ -4,7 +4,8 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { looksAffixed, runAffixGuard } from '../../tools/affix-guard.mjs';
-import { content, courseContent, srsKey } from '../../src/core/content';
+import { content, courseContent, setCourse, srsKey } from '../../src/core/content';
+import { setTeacher } from '../../src/core/teacher';
 import { pronTips, toKana } from '../../src/core/kana';
 import { sayAs } from '../../src/core/tts';
 import { buildReport, isReport, reportFilename } from '../../src/core/report';
@@ -250,6 +251,24 @@ describe('Hanashishou bridge', () => {
     expect(lib).toMatchObject({ app: 'katakata', kind: 'katakata-word-library', version: 1, student: 'Aiko', suggestedBand: 1 });
     expect(lib.words).toHaveLength(1);
     expect(Object.keys(lib.words[0].srs).sort()).toEqual(['due', 'ease', 'interval', 'lapses', 'reps']);
+  });
+  it('sends the English and Japanese courses\' words too, each with its schedule, whichever course is on screen', async () => {
+    const st = defaultState();
+    const when = new Date('2026-11-06T00:00:00Z');
+    st.srs['ms-c01-002'] = review(undefined, Rating.Good, when);
+    st.srs['en-c13-006'] = review(undefined, Rating.Good, when);
+    setCourse('en');
+    const lib = buildWordLibrary(st, when);
+    setCourse('ms');
+    expect(lib.words).toHaveLength(1);
+    expect(lib.courses).toEqual({ en: [{ word: 'ear', chapter: 13, srs: expect.objectContaining({ reps: 1, lapses: 0 }) }] });
+    // no other course begun: the file is as it was before
+    expect(buildWordLibrary(defaultState())).not.toHaveProperty('courses');
+    // the kanji go without their small kana
+    st.srs['ja-c13-006'] = review(undefined, Rating.Good, when);
+    await setTeacher({ on: true });
+    expect(buildWordLibrary(st, when).courses!.ja!.map((w) => w.word)).toEqual(['背中']);
+    await setTeacher({ on: false });
   });
   it('knows which words Hanashishou teaches', () => {
     expect(isInHanashishou('pejabat pos')).toBe(true);

@@ -1,12 +1,14 @@
 // Concept ladders (#/konsep and #/konsep/<id>): a page for one concept's ladder, rendered from content/concepts/concepts.json.
 // One block per language (Malay, English, and Japanese while its course is open to the learner), rungs A1 to C1, each pointer a readable line; a link where it has a screen:
 // Kata-Kata routes and chapters open inside the app, Hanashishou pointers open Hanashishou in a new tab (with the «← Kata-Kata» chip back here).
+// Beside each Kata-Kata line that the learner has begun, how it is going (src/core/mastery.ts): strong, getting there, or practise again.
 // The screens only read: they write nothing to learner data (no `update`, no `saveNow`).
 import { HANASHISHOU_URL } from '../core/bridge';
 import { getLang, t } from '../core/i18n';
-import { conceptById, conceptIndex, conceptName, conceptView, hubConcepts, type BlockView, type Hub, type LineView, type RungView } from '../core/konsep';
-import { h, mount } from '../core/ui';
-import { topBar } from './widgets';
+import { conceptById, conceptIndex, conceptName, conceptPointers, conceptView, hubConcepts, type BlockView, type Hub, type LineView, type RungView } from '../core/konsep';
+import { countStrong, pointerLevel } from '../core/mastery';
+import { h, mount, progressBar } from '../core/ui';
+import { ideaText, topBar } from './widgets';
 
 /** A small «See the whole ladder» line for a drill hub: one link per concept whose ladder lists the drill. Null when none does. */
 export function ladderLinks(hub: Hub): HTMLElement | null {
@@ -54,6 +56,7 @@ export function renderKonsep(root: HTMLElement, go: (r: string) => void, id?: st
               ' · ',
               t('konsep.practised', { a: c.practised, b: c.total }),
             ),
+            strongNote(c.id),
           ),
         ),
       ),
@@ -61,11 +64,23 @@ export function renderKonsep(root: HTMLElement, go: (r: string) => void, id?: st
   );
 }
 
+/** «✅ 3 of 12 are strong», for a concept the learner has begun. */
+function strongNote(id: string): HTMLElement | null {
+  const n = countStrong(conceptPointers(conceptById(id)!));
+  return n.begun ? h('span', { class: 'small konsep-strong' }, '✅ ' + t('konsep.strong', { a: n.strong, b: n.total })) : null;
+}
+
 // ---------------------------------------------------------------- one concept
+
+/** How a line is going, once it was begun. */
+function levelChip(ptr: string): HTMLElement | null {
+  const level = pointerLevel(ptr);
+  return level && level !== 'new' ? h('span', { class: 'konsep-how small', 'data-how': level }, ideaText(level)) : null;
+}
 
 function lineEl(l: LineView): HTMLElement {
   const attrs = { 'data-ptr': l.ptr };
-  if (l.app) return h('li', { ...attrs, class: 'konsep-line' }, h('a', { href: `#/${l.app}`, class: 'konsep-app-link', 'data-kind': 'app' }, l.label));
+  if (l.app) return h('li', { ...attrs, class: 'konsep-line' }, h('a', { href: `#/${l.app}`, class: 'konsep-app-link', 'data-kind': 'app' }, l.label), ' ', levelChip(l.ptr));
   if (l.hs) {
     return h(
       'li',
@@ -91,10 +106,13 @@ function rungEl(r: RungView): HTMLElement {
 }
 
 function blockEl(b: BlockView): HTMLElement {
+  const n = countStrong(b.rungs.flatMap((r) => r.lines.map((l) => l.ptr)));
+  const line = t('konsep.strong', { a: n.strong, b: n.total });
   return h(
     'section',
     { class: 'card-box konsep-block', 'data-lang': b.lang },
     h('h2', { class: 'konsep-block-title' }, t(`konsep.lang.${b.lang}`)),
+    n.begun ? h('div', { class: 'stack konsep-progress' }, h('p', { class: 'small' }, line), progressBar(n.strong, n.total, line)) : null,
     h('ol', { class: 'konsep-ladder' }, b.rungs.map(rungEl)),
   );
 }
