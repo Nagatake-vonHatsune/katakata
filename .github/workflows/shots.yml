@@ -1,0 +1,30 @@
+name: shots
+on:
+  push:
+    branches: [tmp/shots]
+permissions:
+  contents: write
+jobs:
+  shots:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CERITA_SHOT_DIR: shots-out
+      GAMES_SHOT_DIR: shots-out
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci && npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
+      - run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter fonts-noto-cjk fonts-noto-color-emoji
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/ && fc-cache -f
+      - run: npx vite build && (npx vite preview --port 4173 --strictPort > /dev/null 2>&1 &) && sleep 4
+      - run: for s in $(cat .github/shot-script); do node tests/e2e/$s.cjs; done 2>&1 | tee run.log
+      - if: always()
+        run: |
+          git config user.name shots && git config user.email shots@users.noreply.github.com
+          git add -f shots-out run.log && git commit -qm "shots [skip ci]" && git push

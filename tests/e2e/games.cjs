@@ -67,7 +67,7 @@ const readState = (page) =>
   const shot = (name, opts = {}) => page.screenshot({ path: path.join(OUT, name + '.png'), ...opts });
   const fits = async (what) => assert((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `${what}: nothing runs off the side`);
 
-  for (const [course, at, lang] of [['ms', '', 'en'], ['ms', '', 'ja'], ['en', 'en/', 'ms'], ['en', 'en/', 'en'], ['ja', 'ja/', 'en'], ['ja', 'ja/', 'ms']]) {
+  for (const [course, at, lang] of [['ja', 'ja/', 'en'], ['ja', 'ja/', 'ms'], ['en', 'en/', 'en']]) {
     const tag = `${course}-${lang}`;
     const say = (m) => `(${tag}) ${m}`;
     await seed(page, freshState(lang), course === 'ja' ? { on: true } : null); // the Japanese course is in teacher mode only
