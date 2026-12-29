@@ -12,6 +12,7 @@ import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { renderPassage } from './bacaan';
 import { LANJUT_CHAPTER, lanjutOpen } from './lanjut';
+import { againClass, homeButton, leads, nextCard, partButton, passOn } from './next';
 import { topBar } from './widgets';
 import { actionLine } from './action';
 import { ladderLinks } from './konsep';
@@ -32,7 +33,7 @@ export function renderTahap3(root: HTMLElement, go: (r: string) => void, arg?: s
   const u = arg ? unitOf(Number(arg)) : undefined;
   if (!tahap3Open() || !u) return hub(root, go);
   if (sub === 'kata') return renderWords(root, go, u);
-  if (sub === 'bacaan') return renderPassage(root, go, u.passage, `tahap3/${u.unit}`, `tahap3:${u.unit}:bacaan`);
+  if (sub === 'bacaan') return renderPassage(root, go, u.passage, `tahap3/${u.unit}`, `tahap3:${u.unit}:bacaan`, undefined, undefined, () => onwardButton(go, u, 'bacaan', true));
   if (sub === 'laras') return renderLaras(root, go, u);
   return renderUnit(root, go, u);
 }
@@ -256,7 +257,18 @@ function options(q: WordQuestion | LarasQuestion, label: (o: string) => string, 
   return list;
 }
 
+/** The unit's next part (words, text, spoken and formal), then the next unit; null after the last. */
+function onwardButton(go: (r: string) => void, u: TUnit, part: 'kata' | 'bacaan' | 'laras', main: boolean): HTMLElement | null {
+  if (part === 'kata') return partButton(t('next.on_to', { s: 'Bacaan & dengar' }), () => go(`tahap3/${u.unit}/bacaan`), main, 'tahap3-on');
+  if (part === 'bacaan') return partButton(t('next.on_to', { s: 'Laras bahasa' }), () => go(`tahap3/${u.unit}/laras`), main, 'tahap3-on');
+  const next = unitOf(u.unit + 1);
+  return next ? partButton(t('tahap3.next', { s: `Bab ${next.unit} · ${next.title.ms}` }), () => go(`tahap3/${next.unit}`), main, 'tahap3-on') : null;
+}
+
 function summary(root: HTMLElement, go: (r: string) => void, u: TUnit, right: number, of: number, again: () => void, back: string): void {
+  const main = leads(right, of);
+  const part = onwardButton(go, u, back.endsWith('/kata') ? 'kata' : 'laras', main);
+  const onward = part ? null : nextCard(go, { kind: 'tahap3' }, { quiet: !passOn(right, of) });
   mount(
     root,
     h(
@@ -264,12 +276,15 @@ function summary(root: HTMLElement, go: (r: string) => void, u: TUnit, right: nu
       { class: 'screen summary nm kala lanjut tahap3 tahap3-summary' },
       h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
       h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: of })),
+      onward,
       h(
         'div',
         { class: 'stack' },
-        button(t('nm.again'), again, 'btn btn-primary btn-wide'),
+        part,
+        button(t('nm.again'), again, againClass(!main || !(part || onward))),
         button(t('tahap3.back_list'), () => go(back), 'btn btn-ghost btn-wide'),
         button(t('tahap3.back_unit', { s: `Bab ${u.unit}` }), () => go(`tahap3/${u.unit}`), 'btn btn-ghost btn-wide tahap3-back-unit'),
+        homeButton(go),
       ),
     ),
   );

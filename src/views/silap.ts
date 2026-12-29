@@ -3,7 +3,7 @@
 // five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
 // Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). A miss goes to concept review; nothing else is recorded.
 import { classOnlyAnswer } from '../core/classlog';
-import { followUp, recordAnswer, reviewRound } from '../core/review';
+import { conceptOf, followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import type { Course } from '../core/course';
@@ -17,6 +17,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { lanjutOpen } from './lanjut';
 import { lessonOpen } from './lesson';
+import { againClass, homeButton, ideaId, leads, nextCard, noteDone, ofIdea, partButton, passOn } from './next';
 import { topBar } from './widgets';
 import { actionFor, actionLine } from './action';
 
@@ -220,7 +221,13 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
   };
   const summary = () => {
     const steps = tr.steps(step.pack);
-    const nx = steps[steps.indexOf(step) + 1];
+    const at = steps[steps.indexOf(step) + 1];
+    const nx = at && at.chapter <= silapChapter() ? at : undefined;
+    // The pack's next step while there is one; after the last, another exercise of the chapter.
+    const concept = tr.itemOf ? conceptOf(tr.itemOf(step, qs[0].item)) : null;
+    if (concept) noteDone(ideaId(concept));
+    const onward = nx || !concept ? null : nextCard(go, ofIdea(concept), { quiet: !passOn(right, qs.length) });
+    const main = leads(right, qs.length);
     mount(
       root,
       h(
@@ -228,12 +235,14 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
         { class: 'screen summary nm kala sifat silap' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
+        onward,
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, step, tr), 'btn btn-primary btn-wide'),
-          nx && nx.chapter <= silapChapter() ? button(t('abc.next', { s: nx.id.toUpperCase() }), () => go(`${tr.base}/${step.pack}/${nx.id}`), 'btn btn-ghost btn-wide silap-next-step') : null,
+          nx ? partButton(t('abc.next', { s: nx.id.toUpperCase() }), () => go(`${tr.base}/${step.pack}/${nx.id}`), main, 'silap-next-step') : null,
+          button(t('nm.again'), () => playRound(root, go, step, tr), againClass(!main || !(nx || onward))),
           button(t('silap.back'), () => go(`${tr.base}/${step.pack}`), 'btn btn-ghost btn-wide'),
+          homeButton(go),
         ),
       ),
     );

@@ -26,6 +26,7 @@ import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { readFirstCard } from './readfirst';
 import { colourLabel, sifatPicture } from './sifat-pictures';
+import { againClass, homeButton, nextCard, ofIdea, passOn } from './next';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { renderAbc } from './sifat-abc';
@@ -713,6 +714,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, 
       r.total = qs.length;
       r.last = new Date().toISOString();
     });
+    const onward = nextCard(go, ofIdea(`sifat:${l2 ? 'ms2' : 'ms'}:${part}`), { quiet: !passOn(right, qs.length) });
     mount(
       root,
       h(
@@ -720,7 +722,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: SifatPart, 
         { class: 'screen summary nm kala sifat' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide'), button('📖 ' + t('rf.title'), () => openReadFirst(part, level), 'btn btn-ghost btn-wide'), button(t('sifat.back'), () => go('sifat/ms'), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, l2), againClass(!onward || !passOn(right, qs.length))), button('📖 ' + t('rf.title'), () => openReadFirst(part, level), 'btn btn-ghost btn-wide'), button(t('sifat.back'), () => go('sifat/ms'), 'btn btn-ghost btn-wide'), homeButton(go)),
         hanashishou(part),
       ),
     );

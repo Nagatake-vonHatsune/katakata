@@ -200,7 +200,7 @@ const said = (loc) =>
         await page.locator('.btn-next').click();
       }
       await page.waitForSelector('.summary .dialogue-result.passed');
-      await page.click('.summary .btn-primary');
+      await page.click('.summary .sum-home');
       await page.waitForSelector('.home');
       await page.goto(BASE + `#/ja/bacaan/${n}`);
       await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"] .bacaan-q`);
@@ -284,7 +284,7 @@ const said = (loc) =>
     assert(did.built >= 2 && did.replied === 3, `the ⚡ 3 run built sentences with an extra tile and asked three replies (${JSON.stringify(did)})`);
     await page.waitForTimeout(500);
     assert(Object.keys((await readState(page)).srs).filter((id) => id.startsWith('ja-x03-')).length >= 8, 'its new words are scheduled for the Japanese course');
-    await page.click('.summary .btn-primary');
+    await page.click('.summary .sum-home');
     await page.waitForSelector('.home');
     await page.goto(BASE + '#/ja/sedia/3/x');
     await page.click('.stretch-outline');
@@ -295,7 +295,7 @@ const said = (loc) =>
     await page.waitForSelector('.summary .dialogue-result.passed');
     await page.waitForTimeout(500);
     assert((await readState(page)).dialogues['ja:x03'].plays === 1, 'the ⚡ dialogue is kept for the Japanese chapter 3');
-    await page.click('.summary .btn-primary');
+    await page.click('.summary .sum-home');
     await page.waitForSelector('.home');
     await seed(page, 'en', TEACHER);
 
