@@ -67,6 +67,8 @@ export function checkStories(root = ROOT, stories = loadStories(root)) {
       const shown = q.options.map((o) => o.text || o.meaning.en || o.meaning.ms);
       if (new Set(shown).size !== shown.length) errors.push(`${file}: question ${i + 1} has the same answer twice`);
     });
+    // «He wrote: "…"» is one sentence, not a speaker with a line
+    for (const [i, part] of s.parts.entries()) for (const [j, l] of part.lines.entries()) if (l.who && (/[“”"«».!?]/.test(l.who) || /^\p{Ll}/u.test(l.text))) errors.push(`${file}: scene ${i + 1} line ${j + 1}: «${l.who}» is part of the sentence, not a speaker`);
     const others = LANGS.filter((l) => l !== s.lang);
     for (const { at, x } of storyTexts(s)) {
       if (others.some((l) => !x.meaning[l])) errors.push(`${file}: ${at} needs a meaning in ${others.join(' and ')}`);
