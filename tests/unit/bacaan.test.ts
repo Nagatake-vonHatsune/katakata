@@ -7,6 +7,7 @@ import { STAGE3_FROM } from '../../tools/affix-guard.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
 import schema from '../../content/schema/bacaan.schema.json';
 import { allMalay, askCount, build, PASSAGES, passageFor, refs, SECOND_PASSAGES, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
+import { content } from '../../src/core/content';
 import { forgetRecent, freshPick } from '../../src/core/fresh';
 
 /** Words Sam has dropped or ruled out (11 Dec 2026): «set», «lupakan», «fon»; no Arabic greeting in class material. */
@@ -26,12 +27,12 @@ function findings(p: BPassage): string[] {
 const ALL = [...PASSAGES, ...SECOND_PASSAGES];
 
 describe('bacaan passages', () => {
-  it('has one passage for every Kelas chapter, 1 to 19', () => {
-    expect(PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 19 }, (_, i) => i + 1));
+  it('has one passage for every Kelas chapter, in order', () => {
+    expect(PASSAGES.map((p) => p.chapter)).toEqual(content.chapters.map((c) => c.chapter));
   });
 
   it('has a second text for every chapter, of its own, with questions that go past the facts', () => {
-    expect(SECOND_PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 19 }, (_, i) => i + 1));
+    expect(SECOND_PASSAGES.map((p) => p.chapter)).toEqual(content.chapters.map((c) => c.chapter));
     for (const p of SECOND_PASSAGES) {
       expect(passageFor(p.chapter, 'ms', 2)).toBe(p);
       expect(passageFor(p.chapter, 'ms')?.title.ms).not.toBe(p.title.ms);

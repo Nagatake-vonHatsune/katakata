@@ -3669,6 +3669,142 @@
      "chapter": 16
     }
    ]
+  },
+  {
+   "id": "object-voice-ch19-di-form-passes",
+   "why": "«menyelesaikan» is placed at 19, so «diselesaikan» is read as it, with no row of its own (Sam, 29 Dec 2026)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-1",
+     "Malay": "menyelesaikan",
+     "Kata-Kata place": "Ch19",
+     "POS": "verb",
+     "Affix tag": "meN- -kan",
+     "Root (KD4)": "selesai"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Masalah itu diselesaikan.",
+     "chapter": 19,
+     "extension": true
+    }
+   ],
+   "expect_no_gaps": [
+    "diselesaikan"
+   ]
+  },
+  {
+   "id": "object-voice-ch19-bare-form-passes",
+   "why": "the bare verb after its doer, which chapter 19 teaches: «kami selesaikan» is read as «menyelesaikan»",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-1",
+     "Malay": "menyelesaikan",
+     "Kata-Kata place": "Ch19",
+     "POS": "verb",
+     "Affix tag": "meN- -kan",
+     "Root (KD4)": "selesai"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Masalah itu kami selesaikan.",
+     "chapter": 19,
+     "extension": true
+    }
+   ],
+   "expect_no_gaps": [
+    "selesaikan"
+   ]
+  },
+  {
+   "id": "object-voice-ch20-verb-of-an-earlier-chapter-passes",
+   "why": "a verb placed at 12 gives its forms from chapter 19 on",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-1",
+     "Malay": "menyelesaikan",
+     "Kata-Kata place": "Ch12",
+     "POS": "verb",
+     "Affix tag": "meN- -kan",
+     "Root (KD4)": "selesai"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Masalah itu diselesaikan.",
+     "chapter": 20,
+     "extension": true
+    }
+   ],
+   "expect_no_gaps": [
+    "diselesaikan"
+   ]
+  },
+  {
+   "id": "object-voice-ch18-stays-strict",
+   "why": "before chapter 19 the forms still need a row of their own, even when the verb is placed: both stay ledger gaps",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-1",
+     "Malay": "menyelesaikan",
+     "Kata-Kata place": "Ch12",
+     "POS": "verb",
+     "Affix tag": "meN- -kan",
+     "Root (KD4)": "selesai"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Masalah itu diselesaikan. Masalah itu kami selesaikan.",
+     "chapter": 18
+    }
+   ],
+   "expect_gaps": [
+    "diselesaikan",
+    "selesaikan"
+   ]
+  },
+  {
+   "id": "object-voice-ch19-later-verb-fails",
+   "why": "the verb is placed at 20, so its forms are not legal in chapter 19",
+   "expect": "fail",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-1",
+     "Malay": "menyelesaikan",
+     "Kata-Kata place": "Ch20",
+     "POS": "verb",
+     "Affix tag": "meN- -kan",
+     "Root (KD4)": "selesai"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Masalah itu kami selesaikan.",
+     "chapter": 19,
+     "extension": true
+    }
+   ],
+   "check": "affix"
+  },
+  {
+   "id": "object-voice-ch19-no-verb-row-fails",
+   "why": "with no row for «menyelesaikan» nothing makes «diselesaikan» legal",
+   "expect": "fail",
+   "segments": [
+    {
+     "text": "Masalah itu diselesaikan.",
+     "chapter": 19,
+     "extension": true
+    }
+   ],
+   "check": "affix"
   }
  ]
 }

@@ -59,8 +59,9 @@ describe('katakana hints', () => {
 });
 
 describe('content', () => {
-  it('ships the nine Stage 1 chapters, chapters 10 to 18, the Stage 3 trial chapter 19 and 22 Dunia scenes (20 Stage 1, the chapter 10 picture scene, the practice pool)', () => {
-    expect(content.chapters.map((c) => c.chapter)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
+  it('ships the nine Stage 1 chapters, chapters 10 to 18, the Stage 3 chapters from 19 on with none left out, and 22 Dunia scenes (20 Stage 1, the chapter 10 picture scene, the practice pool)', () => {
+    expect(content.chapters.length).toBeGreaterThanOrEqual(19);
+    expect(content.chapters.map((c) => c.chapter)).toEqual(content.chapters.map((_, i) => i + 1));
     expect(content.scenes.filter((s) => s.world.id !== 'jambatan')).toHaveLength(22);
   });
   it('chapter 10 has its Cari Benda picture scene as its Sedia Kelas scene, with kolam renang, taman and penuh', () => {

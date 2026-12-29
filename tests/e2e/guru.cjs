@@ -10,6 +10,8 @@ const fs = require('fs');
 const path = require('path');
 
 const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+/** The last chapter of the course (one file a chapter, none left out). */
+const LAST = fs.readdirSync(path.join(__dirname, '..', '..', 'content', 'ms', 'kelas')).filter((f) => /^c\d\d\.json$/.test(f)).length;
 const OUT = process.env.GURU_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'guru');
 fs.mkdirSync(OUT, { recursive: true });
 const ROOT = path.join(__dirname, '..', '..');
@@ -115,18 +117,18 @@ const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: fal
     assert(chunkRequests.length === 0, `the Guru list loads no chapter chunk (${chunkRequests.join(',') || 'none'})`);
     assert(page.url().endsWith('#/guru'), 'the teacher menu opens #/guru');
     const chapters = await page.$$eval('.guru-chapter', (els) => els.map((e) => [e.dataset.chapter, e.disabled]));
-    assert(chapters.length === 19, 'the list shows all 19 chapters');
+    assert(chapters.length === LAST, `the list shows all ${LAST} chapters`);
     assert(chapters.find((c) => c[0] === '1')[1] === false, 'chapter 1 is open for a learner with no progress');
     const ported = fs.readdirSync(path.join(ROOT, 'content', 'guru', 'ms')).filter((f) => /^c\d\d\.json$/.test(f)).map((f) => String(Number(f.slice(1, 3))));
     // From chapter 19 on a chapter has a page in the format of the other courses (content/ms/guru).
     ported.push(...fs.readdirSync(path.join(ROOT, 'content', 'ms', 'guru')).map((f) => String(Number(f.slice(1, 3)))));
     assert(chapters.filter((c) => !c[1]).map((c) => c[0]).join(',') === ported.join(','), `the ported chapters (${ported.join(', ')}) are open`);
-    assert(chapters.filter((c) => c[1]).length === 19 - ported.length, 'chapters with no material yet are listed as not ported');
+    assert(chapters.filter((c) => c[1]).length === LAST - ported.length, 'chapters with no material yet are listed as not ported');
     assert(await noSideways(page), 'phone: the chapter list has no sideways scrolling');
     // Stage 1 is listed right after chapter 9.
     const order = await page.$$eval('.guru-chapters > li', (els) => els.map((e) => (e.querySelector('.guru-stage') ? 'stage' + e.querySelector('.guru-stage').dataset.stage : e.querySelector('.guru-chapter').dataset.chapter)));
-    assert(order.indexOf('stage1') === order.indexOf('9') + 1 && order.length === 21, `Stage 1 is listed right after chapter 9 (${order.slice(7, 12).join(', ')} ...)`);
-    assert(order.indexOf('stage2') === order.indexOf('18') + 1 && order[order.length - 1] === '19', 'Stage 2 is listed right after chapter 18, then chapter 19');
+    assert(order.indexOf('stage1') === order.indexOf('9') + 1 && order.length === LAST + 2, `Stage 1 is listed right after chapter 9 (${order.slice(7, 12).join(', ')} ...)`);
+    assert(order.indexOf('stage2') === order.indexOf('18') + 1 && order[order.length - 1] === String(LAST), 'Stage 2 is listed right after chapter 18, then the chapters from 19 on');
     await shot(page, 'phone-01-list.png');
 
     await page.click('.guru-chapter[data-chapter="1"]');

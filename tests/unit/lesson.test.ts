@@ -18,7 +18,7 @@ describe('lesson plans', () => {
     expect(Object.values(STAGE_MINUTES).reduce((a, b) => a + b, 0)).toBe(120);
   });
   it('every chapter has a lesson with all nine parts, each with at least one step that has something to show', () => {
-    expect(content.chapters.length).toBe(19);
+    expect(content.chapters.length).toBeGreaterThanOrEqual(19);
     for (const c of content.chapters) {
       const l = lessonPlan(c.chapter)!;
       expect(l, `chapter ${c.chapter}`).toBeTruthy();
@@ -30,7 +30,7 @@ describe('lesson plans', () => {
       }
     }
     expect(lessonPlan(0)).toBeNull();
-    expect(lessonPlan(20)).toBeNull();
+    expect(lessonPlan(content.chapters.length + 1)).toBeNull();
   });
   it('class steps build their slides, and a limit caps them', () => {
     for (const c of content.chapters)

@@ -1,8 +1,8 @@
-// End-to-end: chapter 19 of the Malay course (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter), the first one past the elementary level and
-// the first Malay chapter with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru). A learner:
-// the chapter page has its 60 words, its drill button and both readings, and the dialogue plays. A teacher: every drill step plays to its
+// End-to-end: the Malay chapters from 19 on (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter; 29 Dec: the rest), past the elementary level,
+// each with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru). A learner:
+// the chapter page has its words, its drill button and both readings, and the dialogue plays. A teacher: every drill step plays to its
 // summary, the class lesson takes the page and the drill steps, the page hides its answers until the key, and the prints carry every label.
-// English chapter 19 is covered with the other English chapters in english.cjs. Screenshots at 390×844 (or C19_SHOT_DIR) in ja and en.
+// The English chapters are covered with the other English chapters in english.cjs. Screenshots at 390×844 (or C19_SHOT_DIR) in ja and en.
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/chapter19.cjs
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -16,8 +16,8 @@ const assert = (ok, msg) => {
   console.log('ok:', msg);
 };
 const read = (p) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', p), 'utf8'));
-const pack = read('ms/kelas/c19.json');
-const drill = read('ms/latihan/c19.json');
+const LAST = fs.readdirSync(path.join(__dirname, '..', '..', 'content', 'ms', 'kelas')).filter((f) => /^c\d\d\.json$/.test(f)).length;
+const first = read('ms/kelas/c19.json');
 const TEACHER = { on: true, translations: false, lajuTimer: false, autoplay: false };
 const STUDENT = { ...TEACHER, on: false };
 
@@ -48,7 +48,7 @@ async function seed(page, lang, teacher) {
       createdAt: new Date(Date.now() - 86400000).toISOString(),
       profile: { name: 'Test Learner', onboarded: true, voice: 'none' },
       settings: { lang, theme: 'light', kanaHints: true, backupReminder: false, speechRate: 0.9, palette: 'kancil', textSize: 'm', showPoints: true, nudge: false },
-      srs: { 'ms-c01-001': known(), [pack.cards[0].id]: known() },
+      srs: { 'ms-c01-001': known(), [first.cards[0].id]: known() },
       howToSeen: { kad: true, cari: true, susun: true, reply: true },
     },
     teacher,
@@ -67,78 +67,84 @@ async function fits(page, what) {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  const shot = (name, o = {}) => page.screenshot({ path: path.join(OUT, name + '.png'), ...o });
+  let N = 19;
+  const shot = (name, o = {}) => page.screenshot({ path: path.join(OUT, `c${N}-${name}.png`), ...o });
   try {
-    for (const lang of ['ja', 'en']) {
-      await seed(page, lang, STUDENT);
-      await page.goto(BASE + '#/sedia/19');
-      await page.waitForSelector('.latihan-btn');
-      const text = await page.locator('.screen').innerText();
-      assert(text.includes(pack.title.ms) && text.includes(lang === 'ja' ? pack.title.ja : pack.title.en), `the chapter opens under its title (${lang})`);
-      await fits(page, `the chapter page (${lang})`);
-      await shot(`chapter-${lang}`, { fullPage: true });
-      for (const part of [1, 2]) {
-        await page.goto(BASE + `#/bacaan/19${part === 2 ? '/2' : ''}`);
-        await page.waitForSelector(`.screen.bacaan[data-chapter="19"][data-part="${part}"] .bacaan-q`);
-        assert(!/[{}]|undefined/.test(await page.locator('.screen.bacaan').innerText()), `reading ${part} opens with every slot filled (${lang})`);
-        await fits(page, `reading ${part} (${lang})`);
-        await shot(`reading-${part}-${lang}`, { fullPage: true });
+    for (N = 19; N <= LAST; N++) {
+      const pack = read(`ms/kelas/c${N}.json`);
+      const drill = read(`ms/latihan/c${N}.json`);
+      for (const lang of ['ja', 'en']) {
+        await seed(page, lang, STUDENT);
+        await page.goto(BASE + `#/sedia/${N}`);
+        await page.waitForSelector('.latihan-btn');
+        const text = await page.locator('.screen').innerText();
+        assert(text.includes(pack.title.ms) && text.includes(lang === 'ja' ? pack.title.ja : pack.title.en), `the chapter opens under its title (${lang})`);
+        await fits(page, `the chapter page (${lang})`);
+        await shot(`chapter-${lang}`, { fullPage: true });
+        for (const part of [1, 2]) {
+          await page.goto(BASE + `#/bacaan/${N}${part === 2 ? '/2' : ''}`);
+          await page.waitForSelector(`.screen.bacaan[data-chapter="${N}"][data-part="${part}"] .bacaan-q`);
+          assert(!/[{}]|undefined/.test(await page.locator('.screen.bacaan').innerText()), `reading ${part} opens with every slot filled (${lang})`);
+          await fits(page, `reading ${part} (${lang})`);
+          await shot(`reading-${part}-${lang}`, { fullPage: true });
+        }
       }
-    }
-    // The dialogue, on right replies to the end.
-    await page.goto(BASE + '#/sedia/19');
-    await page.click('.dialogue-box .btn');
-    for (let i = 1; i < pack.scenario.lines.length; i++) {
-      await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
-      await fits(page, `the dialogue, reply ${i}`);
-      if (i === 3) await shot('dialogue-en');
-      await page.locator('.btn-next').click();
-    }
-    await page.waitForSelector('.summary .dialogue-result.passed');
-    assert(true, 'the dialogue plays to the end');
-    await page.click('.summary .btn-primary');
-    await page.waitForSelector('.home');
+      // The dialogue, on right replies to the end.
+      await page.goto(BASE + `#/sedia/${N}`);
+      await page.click('.dialogue-box .btn');
+      for (let i = 1; i < pack.scenario.lines.length; i++) {
+        await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
+        await fits(page, `the dialogue, reply ${i}`);
+        if (i === 3) await shot('dialogue-en');
+        await page.locator('.btn-next').click();
+      }
+      await page.waitForSelector('.summary .dialogue-result.passed');
+      assert(true, 'the dialogue plays to the end');
+      await page.click('.summary .btn-primary');
+      await page.waitForSelector('.home');
 
-    // A teacher: the drill steps, their cards and a round of each.
-    await seed(page, 'ja', TEACHER);
-    for (const st of drill.steps) {
-      await page.goto(BASE + `#/latihan/c19/${st.id}`);
-      await page.waitForSelector(`.silap[data-step="${st.id}"][data-pack="ms-c19"] .silap-card`);
-      assert((await page.locator('.abc-notes li').first().innerText()) === st.notes[0].ja, `drill ${st.id}: the card's notes are in Japanese`);
-      await fits(page, `drill ${st.id}, the card`);
-      await shot(`drill-${st.id}-card`, { fullPage: true });
-      await page.click('.silap-play');
-      await page.waitForSelector('.silap[data-step] .silap-opt, .silap .susun-tiles, .silap .tile, .silap-line');
-      await fits(page, `drill ${st.id}, a question`);
-      await shot(`drill-${st.id}-question`);
-    }
-    // The class lesson and its booklets.
-    await page.goto(BASE + '#/pelajaran/19');
-    await page.waitForSelector('.lesson-run');
-    assert((await page.locator('.lesson-stage-btn').count()) === 9, 'the class lesson has nine parts');
-    await shot('lesson');
-    for (const kind of ['student', 'teacher']) {
-      await page.goto(BASE + `#/pelajaran/19/print/${kind}`);
-      await page.waitForSelector(`.lesson-print-doc[data-chapter="19"][data-kind="${kind}"] .bk-guru .guru-qa`);
-      const words = await page.locator('.lesson-print-doc').innerText();
-      assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*/.test(words), `booklet, ${kind}: every label is there`);
-      await shot(`booklet-${kind}`, { fullPage: true });
-    }
-    // The teacher page, from the Guru list and back.
-    await page.goto(BASE + '#/guru');
-    await page.waitForSelector('.guru-chapter[data-chapter="19"]:not([disabled])');
-    await page.click('.guru-chapter[data-chapter="19"]');
-    await page.waitForSelector('.cguru[data-chapter="19"] #cg-test');
-    await fits(page, 'the teacher page');
-    assert((await page.locator('.cg-gap').count()) >= 13, 'the teacher page hides its answers at first');
-    await page.click('.cguru-answers');
-    await page.waitForSelector('.cg-filled');
-    assert((await page.locator('.cg-gap').count()) === 0, 'the key shows them');
-    await shot('teacher-page', { fullPage: true });
-    for (const kind of ['student', 'teacher']) {
-      await page.goto(BASE + `#/guru/19/print/${kind}`);
-      await page.waitForSelector(`.cguru-print-doc[data-chapter="19"][data-kind="${kind}"]`);
-      assert(!/undefined|\[object|c?guru\.[a-z_]+/.test(await page.locator('.cguru-print-doc').innerText()), `the ${kind} print: every label is there`);
+      // A teacher: the drill steps, their cards and a round of each.
+      await seed(page, 'ja', TEACHER);
+      for (const st of drill.steps) {
+        await page.goto(BASE + `#/latihan/c${N}/${st.id}`);
+        await page.waitForSelector(`.silap[data-step="${st.id}"][data-pack="ms-c${N}"] .silap-card`);
+        assert((await page.locator('.abc-notes li').first().innerText()) === st.notes[0].ja, `drill ${st.id}: the card's notes are in Japanese`);
+        await fits(page, `drill ${st.id}, the card`);
+        await shot(`drill-${st.id}-card`, { fullPage: true });
+        await page.click('.silap-play');
+        await page.waitForSelector('.silap[data-step] .silap-opt, .silap .susun-tiles, .silap .tile, .silap-line');
+        await fits(page, `drill ${st.id}, a question`);
+        await shot(`drill-${st.id}-question`);
+      }
+      // The class lesson and its booklets.
+      await page.goto(BASE + `#/pelajaran/${N}`);
+      await page.waitForSelector('.lesson-run');
+      assert((await page.locator('.lesson-stage-btn').count()) === 9, 'the class lesson has nine parts');
+      await shot('lesson');
+      for (const kind of ['student', 'teacher']) {
+        await page.goto(BASE + `#/pelajaran/${N}/print/${kind}`);
+        await page.waitForSelector(`.lesson-print-doc[data-chapter="${N}"][data-kind="${kind}"] .bk-guru .guru-qa`);
+        const words = await page.locator('.lesson-print-doc').innerText();
+        assert(!/undefined|\[object|(booklet|latihan|silap|lesson)\.[a-z_]+\.?[a-z]*/.test(words), `booklet, ${kind}: every label is there`);
+        await shot(`booklet-${kind}`, { fullPage: true });
+      }
+      // The teacher page, from the Guru list and back.
+      await page.goto(BASE + '#/guru');
+      await page.waitForSelector(`.guru-chapter[data-chapter="${N}"]:not([disabled])`);
+      await page.click(`.guru-chapter[data-chapter="${N}"]`);
+      await page.waitForSelector(`.cguru[data-chapter="${N}"] #cg-test`);
+      await fits(page, 'the teacher page');
+      assert((await page.locator('.cg-gap').count()) >= 13, 'the teacher page hides its answers at first');
+      await page.click('.cguru-answers');
+      await page.waitForSelector('.cg-filled');
+      assert((await page.locator('.cg-gap').count()) === 0, 'the key shows them');
+      await shot('teacher-page', { fullPage: true });
+      for (const kind of ['student', 'teacher']) {
+        await page.goto(BASE + `#/guru/${N}/print/${kind}`);
+        await page.waitForSelector(`.cguru-print-doc[data-chapter="${N}"][data-kind="${kind}"]`);
+        assert(!/undefined|\[object|c?guru\.[a-z_]+/.test(await page.locator('.cguru-print-doc').innerText()), `the ${kind} print: every label is there`);
+      }
+      console.log(`ok: Malay chapter ${N}`);
     }
     assert(errors.length === 0, `no script errors (${errors.join('; ')})`);
   } catch (e) {
@@ -147,7 +153,7 @@ async function fits(page, what) {
   } finally {
     await browser.close();
   }
-  console.log('chapter 19: all checks passed');
+  console.log(`Malay chapters 19 to ${LAST}: all checks passed`);
 })().catch((e) => {
   console.error(e);
   process.exit(1);

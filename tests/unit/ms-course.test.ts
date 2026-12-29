@@ -9,11 +9,12 @@ const packs = readdirSync('content/ms/kelas').map((f) => json(`content/ms/kelas/
 const drill = () => ({ ...json('content/ms/latihan/c19.json'), _file: 'content/ms/latihan/c19.json' });
 
 describe('Malay chapters in the course format', () => {
-  it('the drill and the teacher page pass, with every Malay string at chapter 19', () => {
+  it('every drill and teacher page passes, with every Malay string at its chapter', () => {
     const r = malayCourse(packs);
     expect(r.errors).toEqual([]);
-    expect(r.drills.length).toBe(1);
-    expect(r.pages.length).toBe(1);
+    const from19 = packs.filter((p) => p.chapter >= 19).length;
+    expect(r.drills.length).toBe(from19);
+    expect(r.pages.length).toBe(from19);
     expect(r.segments).toBeGreaterThan(300);
   });
   it('a word the chapter does not teach is caught', () => {

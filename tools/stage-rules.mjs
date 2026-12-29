@@ -192,6 +192,32 @@ export class Checker {
     // whole word, a root or a base. A live row with no chapter (a Jambatan row) is no root; in a unit with a chapter it counts as no row.
     this.placed = new Set([...this.entries].filter(([, rows]) => rows.some((r) => r._chapter !== null)).map(([t]) => t));
     this.known = new Set([...this.placed, ...this.cards.keys(), ...this.roots]);
+    // The bare and di- forms of a taught meN- verb (stage-rules.json, object_voice; Sam, 29 Dec 2026): bare form -> its meN- rows' [term, chapter].
+    this.voiceFrom = rules.object_voice?.from_chapter ?? Infinity;
+    this.voice = new Map();
+    for (const [t, rows] of this.entries)
+      for (const r of rows) {
+        const bare = r._chapter !== null && r['Review status'] !== 'Retired' ? this.bareForm(t, r) : null;
+        if (bare) this.voice.set(bare, [...(this.voice.get(bare) ?? []), [t, r._chapter]]);
+      }
+  }
+
+  /**
+   * The bare form of a meN- verb's ledger row: the verb without its prefix, with its -kan or -i («menyelesaikan» -> «selesaikan», «menulis» -> «tulis»,
+   * «memperbaharui» -> «perbaharui»). Read from the row's own root, so a spelling that could come from two roots is never guessed. Null for any other row.
+   */
+  bareForm(term, row) {
+    if (term.includes(' ') || !/^meN-(\s|$)/.test(row['Affix tag'])) return null;
+    const root = norm(row['Root (KD4)'] ?? '');
+    if (root.length < 3) return null;
+    const cut = [...this.bases(term)].filter((b) => b !== term);
+    if (root.startsWith('f') && term.startsWith('mem')) cut.push(`f${term.slice(3)}`); // memahami (faham) -> fahami
+    return cut.find((b) => b.startsWith(root)) ?? cut.find((b) => b.startsWith(`per${root}`)) ?? null;
+  }
+
+  /** The meN- verb whose bare form this is, when the verb is placed at or before the chapter and the chapter teaches the pattern; else null. */
+  voiceBase(w, ch) {
+    return ch >= this.voiceFrom ? (this.voice.get(w)?.find(([, at]) => at <= ch)?.[0] ?? null) : null;
   }
 
   /**
@@ -296,6 +322,12 @@ export class Checker {
       if (sn && sn.from !== null && ch >= sn.from && this.knownBy(sn.base, ch)) return [sn.base, 'ter- superlative'];
     }
     if (w.endsWith('an') && ch >= g['-an'] && this.knownBy(w.slice(0, -2), ch) && this.isVerb(w.slice(0, -2))) return [w.slice(0, -2), '-an nominalisation'];
+    // From chapter 19 the di- form and the bare form of a taught meN- verb need no row of their own (stage-rules.json, object_voice; Sam, 29 Dec 2026):
+    // «diselesaikan» and «yang kami selesaikan» are read as «menyelesaikan», placed where that verb is placed.
+    const bare = this.voiceBase(w, ch);
+    if (bare) return [bare, 'bare form of a meN- verb'];
+    const di = w.startsWith('di') ? this.voiceBase(w.slice(2), ch) : null;
+    if (di) return [di, 'di- form of a meN- verb'];
     return null;
   }
 
