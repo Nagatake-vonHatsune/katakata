@@ -319,6 +319,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should she do tonight?",
+          "ja": "今夜するべきことは何ですか。",
+          "ms": "Apa yang patut dibuat malam ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Cut up a card",
+          "meaning": {
+            "ja": "カードを一枚切る",
+            "ms": "Memotong sekeping kad"
+          }
+        },
+        {
+          "text": "Set aside some money",
+          "meaning": {
+            "ja": "お金を取っておく",
+            "ms": "Menyimpan wang"
+          }
+        },
+        {
+          "text": "Ask for a new loan",
+          "meaning": {
+            "ja": "新しいローンをたのむ",
+            "ms": "Meminta pinjaman baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does she really go shopping?",
+          "ja": "本当はなぜ買い物をするのですか。",
+          "ms": "Kenapa dia sebenarnya membeli-belah?"
+        }
+      },
+      "options": [
+        {
+          "text": "To feel better for a while",
+          "meaning": {
+            "ja": "少しの間、気分をよくするため",
+            "ms": "Untuk rasa lega sekejap"
+          }
+        },
+        {
+          "text": "To help her husband",
+          "meaning": {
+            "ja": "夫を助けるため",
+            "ms": "Untuk membantu suaminya"
+          }
+        },
+        {
+          "text": "To sell things later",
+          "meaning": {
+            "ja": "あとで売るため",
+            "ms": "Untuk menjualnya nanti"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“I wish I had never got that card.” So she …",
+          "ja": "\"I wish I had never got that card.\" 実際は?",
+          "ms": "\"I wish I had never got that card.\" Jadi dia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "got it, and is sorry",
+          "meaning": {
+            "ja": "カードを作って、後悔している",
+            "ms": "mendapatkannya, dan menyesal"
+          }
+        },
+        {
+          "text": "never got it",
+          "meaning": {
+            "ja": "作らなかった",
+            "ms": "tidak pernah mendapatkannya"
+          }
+        },
+        {
+          "text": "wants one soon",
+          "meaning": {
+            "ja": "すぐほしい",
+            "ms": "mahu satu tidak lama lagi"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -351,6 +351,120 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many days a week is the writer free from work?",
+          "ja": "仕事が休みの日は週に何日ですか。",
+          "ms": "Berapa hari seminggu penulis tidak bekerja?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Two days",
+            "ja": "二日",
+            "ms": "Dua hari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One day",
+            "ja": "一日",
+            "ms": "Sehari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Three days",
+            "ja": "三日",
+            "ms": "Tiga hari"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer do after getting up?",
+          "ja": "起きて、まず何をしますか。",
+          "ms": "Apa yang penulis buat selepas bangun?"
+        }
+      },
+      "options": [
+        {
+          "text": "コーヒー‿を {飲|の}みます。",
+          "meaning": {
+            "en": "Drinks coffee.",
+            "ms": "Minum kopi."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿を {勉強|べんきょう}します。",
+          "meaning": {
+            "en": "Studies Japanese.",
+            "ms": "Belajar bahasa Jepun."
+          }
+        },
+        {
+          "text": "{昼|ひる}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "Eats lunch.",
+            "ms": "Makan tengah hari."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is Yamada-san?",
+          "ja": "山田さんはだれですか。",
+          "ms": "Siapa Yamada-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The Japanese teacher",
+            "ja": "日本語の先生",
+            "ms": "Cikgu bahasa Jepun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone at work",
+            "ja": "会社の人",
+            "ms": "Orang di pejabat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone in the family",
+            "ja": "家族",
+            "ms": "Ahli keluarga"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

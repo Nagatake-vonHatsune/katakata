@@ -318,6 +318,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the doctor NOT ask you to do?",
+          "ja": "医者がすすめていないことは何ですか。",
+          "ms": "Apa yang doktor tidak suruh?"
+        }
+      },
+      "options": [
+        {
+          "text": "Give up all the food that you love",
+          "meaning": {
+            "ja": "好きな食べ物を全部やめる",
+            "ms": "Berhenti makan semua makanan kegemaran"
+          }
+        },
+        {
+          "text": "Use the stairs",
+          "meaning": {
+            "ja": "階段を使う",
+            "ms": "Guna tangga"
+          }
+        },
+        {
+          "text": "Have a check-up every year",
+          "meaning": {
+            "ja": "毎年検査を受ける",
+            "ms": "Buat pemeriksaan setiap tahun"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“I should have listened to my body” shows that the person …",
+          "ja": "\"I should have listened to my body\" からわかることは?",
+          "ms": "\"I should have listened to my body\" menunjukkan orang itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "didn't listen, and is sorry now",
+          "meaning": {
+            "ja": "聞かなかったので、後悔している",
+            "ms": "tidak mendengar, dan kini menyesal"
+          }
+        },
+        {
+          "text": "listened, and is well now",
+          "meaning": {
+            "ja": "聞いたので、今は元気だ",
+            "ms": "mendengar, dan kini sihat"
+          }
+        },
+        {
+          "text": "will listen tomorrow",
+          "meaning": {
+            "ja": "明日から聞くつもりだ",
+            "ms": "akan mendengar esok"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which plan would this doctor like best?",
+          "ja": "この医者がいちばん気に入る計画はどれですか。",
+          "ms": "Rancangan mana yang doktor ini paling suka?"
+        }
+      },
+      "options": [
+        {
+          "text": "One small change this month",
+          "meaning": {
+            "ja": "今月は小さいことを一つ変える",
+            "ms": "Satu perubahan kecil bulan ini"
+          }
+        },
+        {
+          "text": "Ten big changes on Monday",
+          "meaning": {
+            "ja": "月曜日に大きいことを十変える",
+            "ms": "Sepuluh perubahan besar pada hari Isnin"
+          }
+        },
+        {
+          "text": "No change until next year",
+          "meaning": {
+            "ja": "来年まで何も変えない",
+            "ms": "Tiada perubahan sehingga tahun depan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

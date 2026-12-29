@@ -324,6 +324,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What kind of person is probably the owner?",
+          "ja": "持ち主はたぶんどんな人ですか。",
+          "ms": "Siapakah pemiliknya, mungkin?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who uses the gym",
+            "ja": "ジムを使う人",
+            "ms": "Orang yang menggunakan gim"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who works at a school",
+            "ja": "学校で働く人",
+            "ms": "Orang yang bekerja di sekolah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who sells keys",
+            "ja": "かぎを売る人",
+            "ms": "Orang yang menjual kunci"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must you do to get the bag back?",
+          "ja": "かばんを返してもらうには、何をしますか。",
+          "ms": "Apa yang perlu dibuat untuk mendapat beg itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Say what else is inside",
+            "ja": "中にあるほかの物を言う",
+            "ms": "Beritahu apa lagi yang ada di dalamnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Pay the office",
+            "ja": "事務所にお金を払う",
+            "ms": "Bayar kepada pejabat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Wait for thirty days",
+            "ja": "三十日待つ",
+            "ms": "Tunggu tiga puluh hari"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many pockets does the bag have?",
+          "ja": "かばんのポケットはいくつですか。",
+          "ms": "Beg itu ada berapa poket?"
+        }
+      },
+      "options": [
+        {
+          "text": "Two",
+          "meaning": {
+            "ja": "二つ",
+            "ms": "Dua"
+          }
+        },
+        {
+          "text": "Three",
+          "meaning": {
+            "ja": "三つ",
+            "ms": "Tiga"
+          }
+        },
+        {
+          "text": "One",
+          "meaning": {
+            "ja": "一つ",
+            "ms": "Satu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

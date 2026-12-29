@@ -326,6 +326,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kenji remember best?",
+          "ja": "ケンジさんがいちばんよく覚えているのは何ですか。",
+          "ms": "Apa yang paling Kenji ingat?"
+        }
+      },
+      "options": [
+        {
+          "text": "The night in the small house",
+          "meaning": {
+            "ja": "小さい家での夜",
+            "ms": "Malam di rumah kecil itu"
+          }
+        },
+        {
+          "text": "The place on the ticket",
+          "meaning": {
+            "ja": "チケットに書いてあった場所",
+            "ms": "Tempat yang tertulis pada tiket"
+          }
+        },
+        {
+          "text": "The price of the bus",
+          "meaning": {
+            "ja": "バスの値段",
+            "ms": "Harga bas"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened before the light came?",
+          "ja": "光が見える前に何がありましたか。",
+          "ms": "Apa yang berlaku sebelum mereka nampak cahaya?"
+        }
+      },
+      "options": [
+        {
+          "text": "A woman asked about animals.",
+          "meaning": {
+            "ja": "女の人が動物について聞いた",
+            "ms": "Seorang wanita bertanya tentang haiwan."
+          }
+        },
+        {
+          "text": "They ate on the floor.",
+          "meaning": {
+            "ja": "床の上で食べた",
+            "ms": "Mereka makan di atas lantai."
+          }
+        },
+        {
+          "text": "Kenji looked outside at five.",
+          "meaning": {
+            "ja": "五時に外を見た",
+            "ms": "Kenji melihat ke luar pada pukul lima."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“If the bus hadn't stopped, …” So the bus …",
+          "ja": "\"If the bus hadn't stopped, …\" 実際は?",
+          "ms": "\"If the bus hadn't stopped, …\" Jadi bas itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "stopped",
+          "meaning": {
+            "ja": "止まった",
+            "ms": "berhenti"
+          }
+        },
+        {
+          "text": "didn't stop",
+          "meaning": {
+            "ja": "止まらなかった",
+            "ms": "tidak berhenti"
+          }
+        },
+        {
+          "text": "will stop",
+          "meaning": {
+            "ja": "これから止まる",
+            "ms": "akan berhenti"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

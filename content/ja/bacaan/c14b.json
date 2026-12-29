@@ -319,6 +319,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this page do?",
+          "ja": "このページは何をしていますか。",
+          "ms": "Apa yang halaman ini buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Gives travel advice",
+            "ja": "旅行のアドバイスをする",
+            "ms": "Memberi nasihat perjalanan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Sells plane tickets",
+            "ja": "飛行機の切符を売る",
+            "ms": "Menjual tiket kapal terbang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Tells the history of a festival",
+            "ja": "昔の祭りの話をする",
+            "ms": "Menceritakan sejarah perayaan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You go to the city on a Monday to avoid people. What happens?",
+          "ja": "人が少ないと思って月曜日に行きました。どうでしたか。",
+          "ms": "Anda pergi ke bandar itu pada hari Isnin untuk mengelak orang ramai. Apa jadi?"
+        }
+      },
+      "options": [
+        {
+          "text": "やっぱり {混|こ}んで います。",
+          "meaning": {
+            "en": "It is crowded all the same.",
+            "ms": "Tetap sesak juga."
+          }
+        },
+        {
+          "text": "とても {静|しず}か‿です。",
+          "meaning": {
+            "en": "It is very quiet.",
+            "ms": "Sangat sunyi."
+          }
+        },
+        {
+          "text": "{店|みせ}‿が {全部|ぜんぶ} {休|やす}み‿です。",
+          "meaning": {
+            "en": "All the shops are closed.",
+            "ms": "Semua kedai tutup."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you think about first?",
+          "ja": "旅行の前に、まず何を考えますか。",
+          "ms": "Apa yang perlu difikirkan dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{季節|きせつ}‿です。",
+          "meaning": {
+            "en": "The season.",
+            "ms": "Musim."
+          }
+        },
+        {
+          "text": "お{土産|みやげ}‿です。",
+          "meaning": {
+            "en": "Gifts.",
+            "ms": "Buah tangan."
+          }
+        },
+        {
+          "text": "{食|た}べ{物|もの}‿です。",
+          "meaning": {
+            "en": "Food.",
+            "ms": "Makanan."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -332,6 +332,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did they do first?",
+          "ja": "最初に何をしましたか。",
+          "ms": "Apa yang mereka buat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Measured each machine",
+          "meaning": {
+            "ja": "機械を一つずつ測った",
+            "ms": "Mengukur setiap mesin"
+          }
+        },
+        {
+          "text": "Changed their habits",
+          "meaning": {
+            "ja": "習慣を変えた",
+            "ms": "Mengubah tabiat"
+          }
+        },
+        {
+          "text": "Paid for something new",
+          "meaning": {
+            "ja": "新しい物を買った",
+            "ms": "Membeli barang baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Like a careless child!” What was this person really saying?",
+          "ja": "\"like a careless child\" と言った人の気持ちは?",
+          "ms": "\"Like a careless child!\" Apa maksudnya sebenarnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "I don't like these rules.",
+          "meaning": {
+            "ja": "こんなルールはいやだ",
+            "ms": "Saya tidak suka peraturan ini."
+          }
+        },
+        {
+          "text": "I love this game.",
+          "meaning": {
+            "ja": "このゲームが大好きだ",
+            "ms": "Saya suka permainan ini."
+          }
+        },
+        {
+          "text": "I broke the machine.",
+          "meaning": {
+            "ja": "機械をこわしてしまった",
+            "ms": "Saya merosakkan mesin itu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Hiro's advice?",
+          "ja": "ヒロさんのアドバイスは何ですか。",
+          "ms": "Apa nasihat Hiro?"
+        }
+      },
+      "options": [
+        {
+          "text": "First find out where the energy goes.",
+          "meaning": {
+            "ja": "まず電気が何に使われているか調べる",
+            "ms": "Cari dulu ke mana tenaga digunakan."
+          }
+        },
+        {
+          "text": "Buy everything new.",
+          "meaning": {
+            "ja": "全部新しく買う",
+            "ms": "Beli semuanya baharu."
+          }
+        },
+        {
+          "text": "Never use the aircon.",
+          "meaning": {
+            "ja": "エアコンを使わない",
+            "ms": "Jangan guna penghawa dingin."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -310,6 +310,122 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“すぐ やめては いけません” means Mei …",
+          "ja": "「やめてはいけません」の意味は?",
+          "ms": "\"すぐ やめては いけません\" bermaksud Mei ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "must take it to the end",
+            "ja": "最後まで飲む",
+            "ms": "mesti menghabiskannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "must not take it any more",
+            "ja": "もう飲まない",
+            "ms": "tidak boleh memakannya lagi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "takes it once",
+            "ja": "一回だけ飲む",
+            "ms": "memakannya sekali sahaja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How can Mei tell the two medicines apart?",
+          "ja": "二つの薬は何で見分けますか。",
+          "ms": "Bagaimana Mei membezakan dua ubat itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{色|いろ}‿です。",
+          "meaning": {
+            "en": "By the colour.",
+            "ms": "Melalui warnanya."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "By the size.",
+            "ja": "大きさ",
+            "ms": "Melalui saiznya."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "By the taste.",
+            "ja": "味",
+            "ms": "Melalui rasanya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this sheet for?",
+          "ja": "この紙は何のためのものですか。",
+          "ms": "Helaian ini untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To explain how to take medicine",
+            "ja": "薬の飲み方を知らせる",
+            "ms": "Menerangkan cara makan ubat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To give the price",
+            "ja": "薬の値段を知らせる",
+            "ms": "Memberitahu harga ubat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To book a doctor",
+            "ja": "医者の予約をする",
+            "ms": "Membuat temu janji doktor"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

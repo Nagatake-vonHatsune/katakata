@@ -254,6 +254,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "Why was this message written?",
+        "ja": "このメッセージは何のために書かれましたか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "To say Sports Day is on another day",
+          "ja": "運動会の日が変わったことを知らせるため"
+        },
+        {
+          "ms": "",
+          "en": "To say there is no Sports Day this year",
+          "ja": "今年は運動会がないことを知らせるため"
+        },
+        {
+          "ms": "",
+          "en": "To ask people to cook some food",
+          "ja": "料理を作るようにたのむため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang mereka buat mula-mula?",
+        "en": "What do they do first of all?",
+        "ja": "まず何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Mereka bersenam",
+          "en": "They exercise",
+          "ja": "体操をする"
+        },
+        {
+          "ms": "Mereka makan",
+          "en": "They eat",
+          "ja": "食べる"
+        },
+        {
+          "ms": "Mereka bermain",
+          "en": "They play",
+          "ja": "ゲームをする"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "You can't come. When must you say so?",
+        "ja": "行けないとき、いつ知らせなければなりませんか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Two days before",
+          "ja": "二日前まで"
+        },
+        {
+          "ms": "",
+          "en": "On that morning",
+          "ja": "当日の朝"
+        },
+        {
+          "ms": "",
+          "en": "The day after",
+          "ja": "次の日"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

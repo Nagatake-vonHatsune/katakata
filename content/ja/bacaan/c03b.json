@@ -311,6 +311,123 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much do the smallest children pay?",
+          "ja": "とても小さい子どもは、いくら払いますか。",
+          "ms": "Berapa bayaran untuk kanak-kanak paling kecil?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Nothing",
+            "ja": "何も払わない",
+            "ms": "Tidak perlu bayar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The same as adults",
+            "ja": "大人と同じ",
+            "ms": "Sama seperti orang dewasa"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The same as a book",
+            "ja": "本と同じ",
+            "ms": "Sama seperti harga buku"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can't you do here?",
+          "ja": "ここでできないことは何ですか。",
+          "ms": "Apa yang tidak boleh dibuat di sini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Buy a ticket with a card",
+            "ja": "カードで切符を買う",
+            "ms": "Beli tiket dengan kad"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Buy water",
+            "ja": "水を買う",
+            "ms": "Beli air"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Buy a book",
+            "ja": "本を買う",
+            "ms": "Beli buku"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is a book in the shop?",
+          "ja": "店の本はいくらですか。",
+          "ms": "Berapa harga sebuah buku di kedai?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "900 yen.",
+            "ja": "900円",
+            "ms": "900 yen."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "90 yen.",
+            "ja": "90円",
+            "ms": "90 yen."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "9,000 yen.",
+            "ja": "9000円",
+            "ms": "9,000 yen."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

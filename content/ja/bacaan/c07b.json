@@ -312,6 +312,121 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You want to see a film. Where do you get a ticket?",
+          "ja": "映画を見たいです。どこで切符を買いますか。",
+          "ms": "Anda mahu menonton filem. Di mana membeli tiket?"
+        }
+      },
+      "options": [
+        {
+          "text": "{入口|いりぐち}‿です。",
+          "meaning": {
+            "en": "At the entrance.",
+            "ms": "Di pintu masuk."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "On the first floor.",
+            "ja": "1階",
+            "ms": "Di tingkat 1."
+          }
+        },
+        {
+          "text": "{駐車場|ちゅうしゃじょう}‿です。",
+          "meaning": {
+            "en": "At the car park.",
+            "ms": "Di tempat letak kereta."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You are going to the meeting room. What first?",
+          "ja": "会議の部屋へ行きます。まずどうしますか。",
+          "ms": "Anda mahu ke bilik mesyuarat. Mula-mula buat apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Take the lift",
+            "ja": "エレベーターに乗る",
+            "ms": "Naik lif"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Go right",
+            "ja": "右へ行く",
+            "ms": "Pergi ke kanan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Go to the car park",
+            "ja": "駐車場へ行く",
+            "ms": "Pergi ke tempat letak kereta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is this sign?",
+          "ja": "この紙はどこにありますか。",
+          "ms": "Di mana papan tanda ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "On the first floor.",
+            "ja": "1階",
+            "ms": "Di tingkat 1."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "On the eighth floor.",
+            "ja": "8階",
+            "ms": "Di tingkat 8."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Outside",
+            "ja": "外",
+            "ms": "Di luar"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

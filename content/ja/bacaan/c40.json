@@ -372,6 +372,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the writer change after the big mistake?",
+          "ja": "大きい失敗のあと、書いた人は何を変えましたか。",
+          "ms": "Apa yang penulis ubah selepas kesilapan besar itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{相手|あいて}‿の {言葉|ことば}‿を {確|たし}かめる。",
+          "meaning": {
+            "en": "Checks what the other person said",
+            "ms": "Menyemak kata-kata orang"
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿を やめる。",
+          "meaning": {
+            "en": "Leaves the job",
+            "ms": "Berhenti kerja"
+          }
+        },
+        {
+          "text": "{話|はなし}‿を {短|みじか}く する。",
+          "meaning": {
+            "en": "Keeps talks short",
+            "ms": "Bercakap ringkas"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why might this person suit the company?",
+          "ja": "会社が求める人に、この人が合いそうなのはなぜですか。",
+          "ms": "Kenapa orang ini mungkin sesuai?"
+        }
+      },
+      "options": [
+        {
+          "text": "{人|ひと}‿の {話|はなし}‿を よく {聞|き}く‿から",
+          "meaning": {
+            "en": "This person listens well.",
+            "ms": "Orang ini pandai mendengar."
+          }
+        },
+        {
+          "text": "{大学|だいがく}‿が {有名|ゆうめい}だから",
+          "meaning": {
+            "en": "The university is famous.",
+            "ms": "Universitinya terkenal."
+          }
+        },
+        {
+          "text": "{夜|よる}‿の {仕事|しごと}‿が {嫌|きら}いだから",
+          "meaning": {
+            "en": "This person hates night work.",
+            "ms": "Orang ini benci kerja malam."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“説明する ことに かけては” means …",
+          "ja": "「説明することにかけては、だれにも負けない」の意味は?",
+          "ms": "\"説明する ことに かけては\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "when it comes to explaining",
+            "ja": "説明については",
+            "ms": "dalam hal menerangkan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "once the explaining stops",
+            "ja": "説明をやめたら",
+            "ms": "apabila berhenti menerangkan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "with no time to explain",
+            "ja": "説明する時間がないので",
+            "ms": "tanpa masa untuk menerangkan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

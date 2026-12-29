@@ -343,6 +343,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the storyteller sound?",
+          "ja": "語り手の調子はどうですか。",
+          "ms": "Bagaimana nada pencerita?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "amused",
+            "ja": "おもしろがっている",
+            "ms": "terhibur"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "angry",
+            "ja": "おこっている",
+            "ms": "marah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "afraid",
+            "ja": "こわがっている",
+            "ms": "takut"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the careful crocodile ask about?",
+          "ja": "用心深いワニは何について聞きましたか。",
+          "ms": "Apa yang ditanya oleh buaya yang berhati-hati?"
+        }
+      },
+      "options": [
+        {
+          "text": "Why a king would invite them",
+          "meaning": {
+            "ja": "王様がなぜさそうのか",
+            "ms": "Kenapa raja mahu menjemput mereka"
+          }
+        },
+        {
+          "text": "How deep the river was",
+          "meaning": {
+            "ja": "川がどのくらい深いか",
+            "ms": "Berapa dalam sungai itu"
+          }
+        },
+        {
+          "text": "Where the fruit came from",
+          "meaning": {
+            "ja": "くだものがどこから来たか",
+            "ms": "Dari mana buah itu datang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do some parents want children to learn from it?",
+          "ja": "親がこの話から子どもに学んでほしいことは?",
+          "ms": "Apa yang ibu bapa mahu anak belajar daripadanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Ask questions before you trust.",
+          "meaning": {
+            "ja": "信じる前に聞くこと",
+            "ms": "Tanya dulu sebelum percaya."
+          }
+        },
+        {
+          "text": "Never eat fruit alone.",
+          "meaning": {
+            "ja": "一人でくだものを食べないこと",
+            "ms": "Jangan makan buah seorang diri."
+          }
+        },
+        {
+          "text": "Learn to swim early.",
+          "meaning": {
+            "ja": "早く泳ぎを習うこと",
+            "ms": "Belajar berenang awal."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

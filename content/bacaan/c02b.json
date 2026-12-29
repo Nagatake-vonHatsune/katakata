@@ -252,6 +252,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What is this text about?",
+        "ja": "何についての文章ですか。"
+      },
+      "options": [
+        {
+          "ms": "Kawan Ken",
+          "en": "Ken's friend",
+          "ja": "ケンさんの友だち"
+        },
+        {
+          "ms": "Kerja Ken",
+          "en": "Ken's work",
+          "ja": "ケンさんの仕事"
+        },
+        {
+          "ms": "Rumah Ken",
+          "en": "Ken's home",
+          "ja": "ケンさんの家"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "«Jom belajar dengan kami!» «Kami» siapa?",
+        "en": "«Come and study with us!» Who is «us»?",
+        "ja": "「Jom belajar dengan kami!」の kami はだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Ken dan Siti",
+          "en": "Ken and Siti",
+          "ja": "ケンさんとシティさん"
+        },
+        {
+          "ms": "Siti dan keluarga dia",
+          "en": "Siti and her family",
+          "ja": "シティさんと家族"
+        },
+        {
+          "ms": "Guru dan pengurus",
+          "en": "The teacher and the manager",
+          "ja": "先生とマネージャー"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Which language does Siti speak least well?",
+        "ja": "シティさんがいちばん話せない言葉はどれですか。"
+      },
+      "options": [
+        {
+          "ms": "bahasa Jepun",
+          "en": "Japanese",
+          "ja": "日本語"
+        },
+        {
+          "ms": "bahasa Melayu",
+          "en": "Malay",
+          "ja": "マレー語"
+        },
+        {
+          "ms": "bahasa Inggeris",
+          "en": "English",
+          "ja": "英語"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

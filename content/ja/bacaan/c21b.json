@@ -316,6 +316,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Sato do in this email?",
+          "ja": "佐藤さんはこのメールで何をしていますか。",
+          "ms": "Apa yang Sato buat dalam emel ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{謝|あやま}って、{新|あたら}しい {日|ひ}‿を {伝|つた}えて います。",
+          "meaning": {
+            "en": "Says sorry and gives a new date",
+            "ms": "Minta maaf dan memberi tarikh baharu"
+          }
+        },
+        {
+          "text": "もっと お{金|かね}‿を {頼|たの}んで います。",
+          "meaning": {
+            "en": "Asks for more money",
+            "ms": "Meminta lebih wang"
+          }
+        },
+        {
+          "text": "{注文|ちゅうもん}‿を {断|ことわ}って います。",
+          "meaning": {
+            "en": "Turns the order down",
+            "ms": "Menolak pesanan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is the price lower?",
+          "ja": "値段を下げるのはなぜですか。",
+          "ms": "Kenapa harganya diturunkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{客|きゃく}さん‿を {待|ま}たせた‿からです。",
+          "meaning": {
+            "en": "The customer had to wait.",
+            "ms": "Pelanggan terpaksa menunggu."
+          }
+        },
+        {
+          "text": "いす‿が {古|ふる}い‿からです。",
+          "meaning": {
+            "en": "The chairs are old.",
+            "ms": "Kerusi itu lama."
+          }
+        },
+        {
+          "text": "{注文|ちゅうもん}‿が {少|すく}ない‿からです。",
+          "meaning": {
+            "en": "It is a small order.",
+            "ms": "Pesanan itu kecil."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“説明させて ください”: who explains?",
+          "ja": "「説明させてください」はだれが説明しますか。",
+          "ms": "\"説明させて ください\": siapa yang menerangkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the speaker",
+            "ja": "話している人",
+            "ms": "orang yang bercakap"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the listener",
+            "ja": "聞いている人",
+            "ms": "orang yang mendengar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "someone else",
+            "ja": "ほかの人",
+            "ms": "orang lain"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

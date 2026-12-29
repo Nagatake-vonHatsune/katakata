@@ -367,6 +367,119 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What day does Farah write this?",
+          "ja": "ファラさんがこれを書いたのは何曜日ですか。",
+          "ms": "Farah menulis pada hari apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Sunday",
+          "meaning": {
+            "ja": "日曜日",
+            "ms": "Ahad"
+          }
+        },
+        {
+          "text": "Monday",
+          "meaning": {
+            "ja": "月曜日",
+            "ms": "Isnin"
+          }
+        },
+        {
+          "text": "Saturday",
+          "meaning": {
+            "ja": "土曜日",
+            "ms": "Sabtu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She's sleeping!” Who is “she”?",
+          "ja": "\"She's sleeping!\" の she はだれですか。",
+          "ms": "\"She's sleeping!\" «She» siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Farah's sister",
+            "ja": "ファラさんの姉か妹",
+            "ms": "Kakak atau adik Farah"
+          }
+        },
+        {
+          "text": "Farah",
+          "meaning": {
+            "ja": "ファラさん",
+            "ms": "Farah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Farah's friend",
+            "ja": "ファラさんの友だち",
+            "ms": "Kawan Farah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long is her work day?",
+          "ja": "仕事は一日何時間ぐらいですか。",
+          "ms": "Berapa jam dia bekerja sehari?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "From nine to six",
+            "ja": "九時から六時まで",
+            "ms": "Dari pukul sembilan hingga enam"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "From six to nine",
+            "ja": "六時から九時まで",
+            "ms": "Dari pukul enam hingga sembilan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "From nine to three",
+            "ja": "九時から三時まで",
+            "ms": "Dari pukul sembilan hingga tiga"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

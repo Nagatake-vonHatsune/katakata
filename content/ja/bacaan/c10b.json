@@ -318,6 +318,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How have the student's feelings changed?",
+          "ja": "気持ちはどう変わりましたか。",
+          "ms": "Bagaimana perasaan pelajar itu berubah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{悲|かな}しかった‿ですが、{今|いま}‿は {楽|たの}しい‿です。",
+          "meaning": {
+            "en": "Sad at first, happy now.",
+            "ms": "Dulu sedih, sekarang gembira."
+          }
+        },
+        {
+          "text": "{楽|たの}しかった‿ですが、{今|いま}‿は {悲|かな}しい‿です。",
+          "meaning": {
+            "en": "Happy at first, sad now.",
+            "ms": "Dulu gembira, sekarang sedih."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They are the same",
+            "ja": "ずっと同じ",
+            "ms": "Tetap sama"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the student usually get around?",
+          "ja": "学生はいつも何で出かけますか。",
+          "ms": "Bagaimana pelajar itu biasanya bergerak?"
+        }
+      },
+      "options": [
+        {
+          "text": "{電車|でんしゃ}‿です。",
+          "meaning": {
+            "en": "By train.",
+            "ms": "Naik kereta api."
+          }
+        },
+        {
+          "text": "{車|くるま}‿です。",
+          "meaning": {
+            "en": "By car.",
+            "ms": "Naik kereta."
+          }
+        },
+        {
+          "text": "{飛行機|ひこうき}‿です。",
+          "meaning": {
+            "en": "By plane.",
+            "ms": "Naik kapal terbang."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“運転した ことが ありません” means the student …",
+          "ja": "「運転したことがありません」の意味は?",
+          "ms": "\"運転した ことが ありません\" bermaksud pelajar itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "has never driven one",
+            "ja": "一度も運転していない",
+            "ms": "tidak pernah memandunya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "didn't drive yesterday",
+            "ja": "昨日運転しなかった",
+            "ms": "tidak memandu semalam"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "doesn't want to drive",
+            "ja": "運転したくない",
+            "ms": "tidak mahu memandu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

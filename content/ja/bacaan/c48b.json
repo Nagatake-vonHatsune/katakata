@@ -410,6 +410,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What came first in the concert?",
+          "ja": "最初の曲は何でしたか。",
+          "ms": "Apa yang mula-mula dimainkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{静|しず}か‿な {新曲|しんきょく}",
+          "meaning": {
+            "en": "A quiet new song",
+            "ms": "Lagu baharu yang perlahan"
+          }
+        },
+        {
+          "text": "「{夜明|よあ}け‿の {歌|うた}」",
+          "meaning": {
+            "en": "The song of dawn",
+            "ms": "Lagu fajar"
+          }
+        },
+        {
+          "text": "みんな‿の {合唱|がっしょう}",
+          "meaning": {
+            "en": "Everyone singing",
+            "ms": "Nyanyian beramai-ramai"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do Aina's words about the broken instrument show?",
+          "ja": "楽器が壊れたときのアイナさんの言葉から何がわかりますか。",
+          "ms": "Apa yang ditunjukkan oleh kata-kata Aina tentang alat muzik yang rosak?"
+        }
+      },
+      "options": [
+        {
+          "text": "{失敗|しっぱい}‿も {笑|わら}い‿に {変|か}えられる。",
+          "meaning": {
+            "en": "She can turn trouble into laughter.",
+            "ms": "Dia boleh mengubah masalah menjadi gelak ketawa."
+          }
+        },
+        {
+          "text": "とても {怒|おこ}って いる。",
+          "meaning": {
+            "en": "She is very angry.",
+            "ms": "Dia sangat marah."
+          }
+        },
+        {
+          "text": "もう {歌|うた}いたくない。",
+          "meaning": {
+            "en": "She doesn't want to sing.",
+            "ms": "Dia tidak mahu menyanyi lagi."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What stayed with the writer most?",
+          "ja": "この評を書いた人がいちばん心に残ったものは何ですか。",
+          "ms": "Apa yang paling berkesan bagi penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{最後|さいご}‿の みんな‿の {歌|うた}",
+          "meaning": {
+            "en": "The last song, sung by all",
+            "ms": "Lagu terakhir yang dinyanyikan bersama"
+          }
+        },
+        {
+          "text": "{最初|さいしょ}‿の {曲|きょく}‿の {歌詞|かし}",
+          "meaning": {
+            "en": "The words of the first song",
+            "ms": "Lirik lagu pertama"
+          }
+        },
+        {
+          "text": "{会場|かいじょう}‿の {広|ひろ}さ",
+          "meaning": {
+            "en": "The size of the hall",
+            "ms": "Saiz dewan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

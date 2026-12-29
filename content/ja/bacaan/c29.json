@@ -303,6 +303,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did the city give the warning?",
+          "ja": "市が警報を出したのはいつですか。",
+          "ms": "Bila bandar itu mengeluarkan amaran?"
+        }
+      },
+      "options": [
+        {
+          "text": "{夜中|よなか}‿に",
+          "meaning": {
+            "en": "In the middle of the night",
+            "ms": "Pada tengah malam"
+          }
+        },
+        {
+          "text": "{昨日|きのう}‿の {昼|ひる}‿に",
+          "meaning": {
+            "en": "At noon yesterday",
+            "ms": "Semalam tengah hari"
+          }
+        },
+        {
+          "text": "{橋|はし}‿が できた {時|じ}‿に",
+          "meaning": {
+            "en": "When the bridge was built",
+            "ms": "Semasa jambatan dibina"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why can too many gifts be a problem?",
+          "ja": "市はなぜ物が多すぎると困るのですか。",
+          "ms": "Kenapa terlalu banyak bantuan menjadi masalah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{分|わ}ける {人|ひと}‿が {足|た}りない‿から",
+          "meaning": {
+            "en": "There aren't enough people to share them out.",
+            "ms": "Tidak cukup orang untuk mengagihkannya."
+          }
+        },
+        {
+          "text": "{毛布|もうふ}‿が {古|ふる}い‿から",
+          "meaning": {
+            "en": "The blankets are old.",
+            "ms": "Selimutnya lama."
+          }
+        },
+        {
+          "text": "{政府|せいふ}‿が {反対|はんたい}した‿から",
+          "meaning": {
+            "en": "The government was against it.",
+            "ms": "Kerajaan menentangnya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“… との ことである” tells you that the writer …",
+          "ja": "「死者はいないとのことである」の「とのこと」は?",
+          "ms": "\"… との ことである\" memberitahu bahawa penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "passes on what someone said",
+            "ja": "人から聞いたことを伝えている",
+            "ms": "menyampaikan kata orang lain"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "saw it in person",
+            "ja": "自分で見た",
+            "ms": "melihatnya sendiri"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "thinks it is a lie",
+            "ja": "うそだと思っている",
+            "ms": "fikir ia bohong"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

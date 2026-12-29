@@ -321,6 +321,118 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this text?",
+          "ja": "この文章は何ですか。",
+          "ms": "Teks ini ialah apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A summary of what a meeting decided",
+            "ja": "会議で決まったことのまとめ",
+            "ms": "Ringkasan keputusan mesyuarat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "An advert for a shop",
+            "ja": "店の広告",
+            "ms": "Iklan kedai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A letter of apology",
+            "ja": "おわびの手紙",
+            "ms": "Surat minta maaf"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens after the quotes are in a table?",
+          "ja": "見積もりのあとに何をしますか。",
+          "ms": "Apa yang berlaku selepas sebut harga dijadualkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{部長|ぶちょう}‿が {会社|かいしゃ}‿を {決|き}めます。",
+          "meaning": {
+            "en": "The manager chooses a company.",
+            "ms": "Pengurus memilih syarikat."
+          }
+        },
+        {
+          "text": "メイ‿が {出張|しゅっちょう}します。",
+          "meaning": {
+            "en": "Mei goes on a business trip.",
+            "ms": "Mei pergi bertugas di luar."
+          }
+        },
+        {
+          "text": "{紙|かみ}‿を {印刷|いんさつ}します。",
+          "meaning": {
+            "en": "They print the flyers.",
+            "ms": "Mereka mencetak risalah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why might they change to another supplier?",
+          "ja": "取引先を変えるかもしれないのはなぜですか。",
+          "ms": "Kenapa mereka mungkin menukar pembekal?"
+        }
+      },
+      "options": [
+        {
+          "text": "{店|みせ}‿が {開|あ}く {日|ひ}‿に {遅|おく}れたくない‿からです。",
+          "meaning": {
+            "en": "They don't want to be late for the opening.",
+            "ms": "Mereka tidak mahu lewat untuk hari pembukaan."
+          }
+        },
+        {
+          "text": "{品質|ひんしつ}‿が {悪|わる}かった‿からです。",
+          "meaning": {
+            "en": "The quality was bad.",
+            "ms": "Kualitinya buruk."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The manager dislikes them.",
+            "ja": "部長がきらいだから",
+            "ms": "Pengurus tidak suka mereka."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

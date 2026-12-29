@@ -335,6 +335,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should Kenji do first today?",
+          "ja": "ケンジさんは今日まず何をするべきですか。",
+          "ms": "Apa yang Kenji perlu buat dulu hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Send something to Nora",
+          "meaning": {
+            "ja": "ノラさんにある物を送る",
+            "ms": "Menghantar sesuatu kepada Nora"
+          }
+        },
+        {
+          "text": "Print the report",
+          "meaning": {
+            "ja": "レポートを印刷する",
+            "ms": "Mencetak laporan"
+          }
+        },
+        {
+          "text": "Call the printer shop",
+          "meaning": {
+            "ja": "プリンターの店に電話する",
+            "ms": "Menelefon kedai pencetak"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You phone Nora before her meeting ends. What happens?",
+          "ja": "会議が終わる前にノラさんに電話すると?",
+          "ms": "Anda menelefon Nora sebelum mesyuaratnya habis. Apa jadi?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "She can't answer",
+            "ja": "出られない",
+            "ms": "Dia tidak boleh menjawab"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She is happy",
+            "ja": "よろこぶ",
+            "ms": "Dia gembira"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She is at home",
+            "ja": "家にいる",
+            "ms": "Dia ada di rumah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“I haven't got them yet” means …",
+          "ja": "\"I haven't got the … yet\" の意味は?",
+          "ms": "\"I haven't got the … yet\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "I'm still waiting for them",
+            "ja": "まだ待っている",
+            "ms": "saya masih menunggu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "I don't want them",
+            "ja": "いらない",
+            "ms": "saya tidak mahu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "I've lost them",
+            "ja": "なくした",
+            "ms": "saya sudah menghilangkannya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

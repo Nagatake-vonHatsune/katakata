@@ -380,6 +380,114 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do before the day of the works?",
+          "ja": "工事の前の日までに、何をしておきますか。",
+          "ms": "Apa yang perlu dibuat sebelum hari kerja itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{飲|の}む {水|みず}‿を {用意|ようい}して おく。",
+          "meaning": {
+            "en": "Get drinking water ready.",
+            "ms": "Menyediakan air minuman."
+          }
+        },
+        {
+          "text": "{自転車|じてんしゃ}‿を {捨|す}てて おく。",
+          "meaning": {
+            "en": "Throw the bicycles away.",
+            "ms": "Membuang basikal."
+          }
+        },
+        {
+          "text": "{公園|こうえん}‿を {掃除|そうじ}して おく。",
+          "meaning": {
+            "en": "Clean the park.",
+            "ms": "Membersihkan taman."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is NOT true about the clean-up?",
+          "ja": "掃除の会について、正しくないものは?",
+          "ms": "Yang mana tidak benar tentang gotong-royong itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{金|かね}‿が かかる。",
+          "meaning": {
+            "en": "It costs money.",
+            "ms": "Ia memerlukan bayaran."
+          }
+        },
+        {
+          "text": "{食事|しょくじ}‿が ある。",
+          "meaning": {
+            "en": "There is food.",
+            "ms": "Ada makanan."
+          }
+        },
+        {
+          "text": "{人数|にんずう}‿に {限|かぎ}りが ある。",
+          "meaning": {
+            "en": "There is a limit on numbers.",
+            "ms": "Bilangan orang terhad."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "A small child comes to the clean-up alone. Is that all right?",
+          "ja": "小さい子どもだけで掃除の会に来ました。どうですか。",
+          "ms": "Seorang kanak-kanak kecil datang seorang diri. Bolehkah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{大人|おとな}‿が いない‿と、{参加|さんか}できない。",
+          "meaning": {
+            "en": "Not without an adult.",
+            "ms": "Tidak boleh tanpa orang dewasa."
+          }
+        },
+        {
+          "text": "{手袋|てぶくろ}‿が あれば、{参加|さんか}できる。",
+          "meaning": {
+            "en": "Yes, with gloves.",
+            "ms": "Boleh, dengan sarung tangan."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿の {日|ひ}‿だけ {参加|さんか}できる。",
+          "meaning": {
+            "en": "Only on a rainy day.",
+            "ms": "Hanya pada hari hujan."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

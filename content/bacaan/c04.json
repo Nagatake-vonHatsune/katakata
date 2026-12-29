@@ -264,6 +264,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What does Ken do after his shower?",
+        "ja": "ケンさんはシャワーの後、何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia makan sarapan.",
+          "en": "He has breakfast.",
+          "ja": "朝ご飯を食べます。"
+        },
+        {
+          "ms": "Dia tidur.",
+          "en": "He sleeps.",
+          "ja": "寝ます。"
+        },
+        {
+          "ms": "Dia main badminton.",
+          "en": "He plays badminton.",
+          "ja": "バドミントンをします。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Mesyuarat Ken sudah habis?",
+        "en": "Is Ken's meeting over?",
+        "ja": "ケンさんの会議は終わりましたか。"
+      },
+      "options": [
+        {
+          "ms": "Ya, sudah habis.",
+          "en": "Yes, it's over.",
+          "ja": "はい、もう終わりました。"
+        },
+        {
+          "ms": "Belum, mula esok.",
+          "en": "Not yet, it starts tomorrow.",
+          "ja": "いいえ、明日始まります。"
+        },
+        {
+          "ms": "Belum, masih mesyuarat.",
+          "en": "Not yet, he's still in the meeting.",
+          "ja": "いいえ、まだ会議中です。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Saya sedang makan.» What does «sedang» tell you?",
+        "ja": "「Saya sedang makan.」の sedang は何を表しますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "It's happening now",
+          "ja": "今している"
+        },
+        {
+          "ms": "",
+          "en": "It's finished",
+          "ja": "もう終わった"
+        },
+        {
+          "ms": "",
+          "en": "It's a plan",
+          "ja": "これからの予定"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

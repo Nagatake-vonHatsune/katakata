@@ -381,6 +381,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is the editorial for or against using the machine?",
+          "ja": "社説は機械を使うことに賛成ですか。",
+          "ms": "Adakah rencana itu menyokong atau menentang mesin itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{約束|やくそく}‿を {作|つく}れば、{賛成|さんせい}‿だ。",
+          "meaning": {
+            "en": "For it, with clear promises",
+            "ms": "Menyokong, dengan janji yang jelas"
+          }
+        },
+        {
+          "text": "どんな {場合|ばあい}‿も {反対|はんたい}‿だ。",
+          "meaning": {
+            "en": "Against it in every case",
+            "ms": "Menentang dalam semua keadaan"
+          }
+        },
+        {
+          "text": "{条件|じょうけん}‿なしで {賛成|さんせい}‿だ。",
+          "meaning": {
+            "en": "For it with no conditions",
+            "ms": "Menyokong tanpa syarat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer mention the handy map?",
+          "ja": "「便利な地図」の例は何のためですか。",
+          "ms": "Kenapa penulis menyebut peta yang mudah itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{考|かんが}える {力|ちから}‿が {弱|よわ}く なる‿と {示|しめ}す ため",
+          "meaning": {
+            "en": "To show how skill can fade",
+            "ms": "Untuk menunjukkan kemahiran boleh hilang"
+          }
+        },
+        {
+          "text": "{病院|びょういん}‿への {道|みち}‿を {教|おし}える ため",
+          "meaning": {
+            "en": "To show the way to the hospital",
+            "ms": "Untuk menunjukkan jalan ke hospital"
+          }
+        },
+        {
+          "text": "{地図|ちず}‿を {売|う}る ため",
+          "meaning": {
+            "en": "To sell maps",
+            "ms": "Untuk menjual peta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“言っても 過言では ない” means that saying so is …",
+          "ja": "「言っても過言ではない」の意味は?",
+          "ms": "\"言っても 過言では ない\" bermaksud berkata begitu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "not going too far",
+            "ja": "言いすぎではない",
+            "ms": "tidak keterlaluan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "not allowed",
+            "ja": "言ってはいけない",
+            "ms": "tidak dibenarkan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "wrong",
+            "ja": "まちがっている",
+            "ms": "salah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -488,6 +488,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the order of the discovery?",
+          "ja": "山田さんの発見の順番はどれですか。",
+          "ms": "Apa urutan penemuan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{失敗|しっぱい}する、{気|き}づく、{調|しら}べる",
+          "meaning": {
+            "en": "Fail, notice, study",
+            "ms": "Gagal, perasan, mengkaji"
+          }
+        },
+        {
+          "text": "{調|しら}べる、{失敗|しっぱい}する、{気|き}づく",
+          "meaning": {
+            "en": "Study, fail, notice",
+            "ms": "Mengkaji, gagal, perasan"
+          }
+        },
+        {
+          "text": "{気|き}づく、{調|しら}べる、{失敗|しっぱい}する",
+          "meaning": {
+            "en": "Notice, study, fail",
+            "ms": "Perasan, mengkaji, gagal"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Yamada say it wasn't only luck?",
+          "ja": "山田さんが「偶然だけではない」と言うのはなぜですか。",
+          "ms": "Kenapa Yamada berkata ia bukan nasib sahaja?"
+        }
+      },
+      "options": [
+        {
+          "text": "{理由|りゆう}‿を {調|しら}べた‿から",
+          "meaning": {
+            "en": "Yamada worked out the reason.",
+            "ms": "Yamada mencari sebabnya."
+          }
+        },
+        {
+          "text": "お{金|かね}‿が {多|おお}かった‿から",
+          "meaning": {
+            "en": "There was a lot of money.",
+            "ms": "Wangnya banyak."
+          }
+        },
+        {
+          "text": "{友人|ゆうじん}‿が {作|つく}った‿から",
+          "meaning": {
+            "en": "A friend made it.",
+            "ms": "Seorang kawan membuatnya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the talk with the friend teach?",
+          "ja": "研究者の友人の話は何を教えていますか。",
+          "ms": "Apa pengajaran daripada perbualan dengan kawan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "ほか‿の {分野|ぶんや}‿の {人|ひと}‿とも {話|はな}す べきだ。",
+          "meaning": {
+            "en": "Talk to people from other fields.",
+            "ms": "Bercakaplah dengan orang bidang lain."
+          }
+        },
+        {
+          "text": "{研究|けんきゅう}‿は {一人|ひとり}で する べきだ。",
+          "meaning": {
+            "en": "Do research alone.",
+            "ms": "Buat kajian seorang diri."
+          }
+        },
+        {
+          "text": "{植物|しょくぶつ}‿は {役|やく}に{立|た}たない。",
+          "meaning": {
+            "en": "Plants are of no use.",
+            "ms": "Tumbuhan tidak berguna."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

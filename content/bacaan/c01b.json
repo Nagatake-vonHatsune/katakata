@@ -254,6 +254,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "",
+        "en": "«Khabar baik, terima kasih.» What is Yuki answering?",
+        "ja": "「Khabar baik, terima kasih.」は何への答えですか。"
+      },
+      "options": [
+        {
+          "ms": "Apa khabar?",
+          "en": "How are you?",
+          "ja": "お元気ですか。"
+        },
+        {
+          "ms": "Selamat datang!",
+          "en": "Welcome!",
+          "ja": "ようこそ！"
+        },
+        {
+          "ms": "Jumpa lagi!",
+          "en": "See you again!",
+          "ja": "またね！"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What happens at the very end?",
+        "ja": "いちばん最後に起きることは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Yuki leaves",
+          "ja": "ユキさんが帰る"
+        },
+        {
+          "ms": "",
+          "en": "Yuki arrives",
+          "ja": "ユキさんが着く"
+        },
+        {
+          "ms": "",
+          "en": "They meet for the first time",
+          "ja": "二人が初めて会う"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "Which of these does nobody say?",
+        "ja": "だれも言っていないのはどれですか。"
+      },
+      "options": [
+        {
+          "ms": "Selamat tinggal",
+          "en": "Goodbye (to the one who stays)",
+          "ja": "さようなら（残る人に）"
+        },
+        {
+          "ms": "Selamat datang",
+          "en": "Welcome",
+          "ja": "ようこそ"
+        },
+        {
+          "ms": "Selamat jalan",
+          "en": "Goodbye (to the one who leaves)",
+          "ja": "さようなら（行く人に）"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

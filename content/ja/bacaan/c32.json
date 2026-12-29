@@ -406,6 +406,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What came first?",
+          "ja": "きれいな川のために、まず何が変わりましたか。",
+          "ms": "Yang mana berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{漁師|りょうし}‿が {工場|こうじょう}‿を {訪|たず}ねた。",
+          "meaning": {
+            "en": "The fishermen visited the factories.",
+            "ms": "Nelayan melawat kilang."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿が {戻|もど}って きた。",
+          "meaning": {
+            "en": "The fish came back.",
+            "ms": "Ikan kembali."
+          }
+        },
+        {
+          "text": "{工場|こうじょう}‿が {約束|やくそく}‿を した。",
+          "meaning": {
+            "en": "The factories made a promise.",
+            "ms": "Kilang membuat janji."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why are the names of factories printed in the paper?",
+          "ja": "工場の名前を新聞で発表するのはなぜですか。",
+          "ms": "Kenapa nama kilang disiarkan dalam akhbar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{約束|やくそく}‿を {守|まも}らせる ため",
+          "meaning": {
+            "en": "To make them keep the promise",
+            "ms": "Supaya mereka menepati janji"
+          }
+        },
+        {
+          "text": "{商品|しょうひん}‿を {売|う}る ため",
+          "meaning": {
+            "en": "To sell their goods",
+            "ms": "Untuk menjual barangnya"
+          }
+        },
+        {
+          "text": "お{礼|れい}‿を {言|い}う ため",
+          "meaning": {
+            "en": "To thank them",
+            "ms": "Untuk berterima kasih"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“魚ばかりか 虫さえ いなかった” means there were …",
+          "ja": "「魚ばかりか虫さえいなかった」の意味は?",
+          "ms": "\"魚ばかりか 虫さえ いなかった\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "no fish, and no insects either",
+            "ja": "魚も虫もいなかった",
+            "ms": "tiada ikan, malah tiada serangga"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "fish but no insects",
+            "ja": "魚はいたが虫はいなかった",
+            "ms": "ada ikan tetapi tiada serangga"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only insects",
+            "ja": "虫だけいた",
+            "ms": "serangga sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

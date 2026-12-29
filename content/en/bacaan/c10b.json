@@ -356,6 +356,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She still …” tells us that she …",
+          "ja": "\"She still …\" からわかることは?",
+          "ms": "\"She still …\" memberitahu kita bahawa dia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "did it before and does it now",
+            "ja": "前も今もしている",
+            "ms": "buat dulu dan sekarang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "stopped a long time ago",
+            "ja": "ずっと前にやめた",
+            "ms": "sudah lama berhenti"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "will start next year",
+            "ja": "来年始める",
+            "ms": "akan mula tahun depan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What kind of person is the grandmother?",
+          "ja": "おばあさんはどんな人ですか。",
+          "ms": "Nenek itu orang yang bagaimana?"
+        }
+      },
+      "options": [
+        {
+          "text": "Friendly, and always busy",
+          "meaning": {
+            "ja": "親しみやすくて、いつもいそがしい",
+            "ms": "Mesra dan selalu sibuk"
+          }
+        },
+        {
+          "text": "Quiet and sad",
+          "meaning": {
+            "ja": "静かで悲しそう",
+            "ms": "Pendiam dan sedih"
+          }
+        },
+        {
+          "text": "Tired and always late",
+          "meaning": {
+            "ja": "つかれていて、いつもおそい",
+            "ms": "Penat dan selalu lambat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has Devi done since that month?",
+          "ja": "その一か月のあと、デヴィさんは何をしましたか。",
+          "ms": "Apa yang Devi buat sejak bulan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Made the soup many times",
+            "ja": "何度もスープを作った",
+            "ms": "Membuat sup itu banyak kali"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Moved to her grandmother's house",
+            "ja": "おばあさんの家に引っこした",
+            "ms": "Berpindah ke rumah neneknya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Opened a restaurant",
+            "ja": "レストランを開いた",
+            "ms": "Membuka restoran"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

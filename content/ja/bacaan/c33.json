@@ -393,6 +393,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the survey for?",
+          "ja": "この調査は何のためですか。",
+          "ms": "Tinjauan itu untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{来年|らいねん}{度|ど}‿の {計画|けいかく}‿を {作|つく}る ため",
+          "meaning": {
+            "en": "To plan the next year",
+            "ms": "Untuk merancang tahun depan"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {支店|してん}‿を {作|つく}る ため",
+          "meaning": {
+            "en": "To open a new branch",
+            "ms": "Untuk membuka cawangan baharu"
+          }
+        },
+        {
+          "text": "{社員|しゃいん}‿を {減|へ}らす ため",
+          "meaning": {
+            "en": "To cut staff",
+            "ms": "Untuk mengurangkan pekerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do people in their thirties probably sleep least?",
+          "ja": "三十代の睡眠が短いのはなぜだと考えられますか。",
+          "ms": "Kenapa orang berumur tiga puluhan mungkin paling kurang tidur?"
+        }
+      },
+      "options": [
+        {
+          "text": "{仕事|しごと}‿も {子育|こそだ}て‿も ある‿から",
+          "meaning": {
+            "en": "They have both work and children.",
+            "ms": "Mereka ada kerja dan anak."
+          }
+        },
+        {
+          "text": "{運動|うんどう}‿を しすぎる‿から",
+          "meaning": {
+            "en": "They exercise too much.",
+            "ms": "Mereka terlalu banyak bersenam."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿に {近|ちか}い‿から",
+          "meaning": {
+            "en": "They live near the office.",
+            "ms": "Mereka tinggal dekat pejabat."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“決まり次第、告知する” means they will tell people …",
+          "ja": "「決まり次第、告知する」の意味は?",
+          "ms": "\"決まり次第、告知する\" bermaksud mereka akan memberitahu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "as soon as it is decided",
+            "ja": "決まったら、すぐに",
+            "ms": "sebaik sahaja diputuskan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "before it is decided",
+            "ja": "決まる前に",
+            "ms": "sebelum diputuskan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "if they feel like it",
+            "ja": "決まるかどうかによって",
+            "ms": "kalau mereka mahu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

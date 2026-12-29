@@ -315,6 +315,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the records show?",
+          "ja": "記録を始めて、まず何がわかりましたか。",
+          "ms": "Apa yang ditunjukkan oleh rekod itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{無駄|むだ}‿が {二|ふた}つ ありました。",
+          "meaning": {
+            "en": "There were two kinds of waste.",
+            "ms": "Ada dua pembaziran."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The pay had gone down.",
+            "ja": "給料が下がった",
+            "ms": "Gaji berkurang."
+          }
+        },
+        {
+          "text": "{貯金|ちょきん}‿が {多|おお}すぎました。",
+          "meaning": {
+            "en": "There were too many savings.",
+            "ms": "Simpanan terlalu banyak."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why will this family probably keep going?",
+          "ja": "この家族が続けられそうなのはなぜですか。",
+          "ms": "Kenapa keluarga ini mungkin akan terus berjimat?"
+        }
+      },
+      "options": [
+        {
+          "text": "おいしい {物|もの}‿も {食|た}べ‿に {行|い}く‿からです。",
+          "meaning": {
+            "en": "They still go out for good food.",
+            "ms": "Mereka masih keluar makan sedap."
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {全部|ぜんぶ} {使|つか}う‿からです。",
+          "meaning": {
+            "en": "They spend it all.",
+            "ms": "Mereka membelanjakan semuanya."
+          }
+        },
+        {
+          "text": "だれ‿も {手伝|てつだ}わない‿からです。",
+          "meaning": {
+            "en": "Nobody helps.",
+            "ms": "Tiada sesiapa membantu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“つい 買って しまう” means to buy something …",
+          "ja": "「つい買ってしまう」の意味は?",
+          "ms": "\"つい 買って しまう\" bermaksud membeli ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "without really thinking",
+            "ja": "考えないで",
+            "ms": "tanpa berfikir panjang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "after thinking hard",
+            "ja": "よく考えて",
+            "ms": "selepas berfikir"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "because someone asked",
+            "ja": "だれかに頼まれて",
+            "ms": "kerana diminta orang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

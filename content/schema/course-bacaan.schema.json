@@ -27,7 +27,7 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["kind", "q"],
-        "properties": { "kind": { "enum": ["pick", "truefalse", "choice"] }, "slot": { "$ref": "#/definitions/s" }, "q": { "$ref": "#/definitions/text" }, "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/definitions/text" } }, "answer": { "type": "integer", "minimum": 0 } }
+        "properties": { "kind": { "enum": ["pick", "truefalse", "choice"] }, "slot": { "$ref": "#/definitions/s" }, "q": { "$ref": "#/definitions/text" }, "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/definitions/text" } }, "answer": { "type": "integer", "minimum": 0 }, "skill": { "enum": ["main", "not", "word", "refer", "order", "infer", "reason", "detail"] } }
       }
     },
     "ask": { "type": "integer", "minimum": 3 },

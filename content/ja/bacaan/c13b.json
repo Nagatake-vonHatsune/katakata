@@ -319,6 +319,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Amin ask the manager for?",
+          "ja": "アミンさんは部長に何をお願いしていますか。",
+          "ms": "Apa yang Amin minta daripada pengurus?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A day off today",
+            "ja": "今日休むこと",
+            "ms": "Cuti hari ini"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Another time for the meeting",
+            "ja": "会議を変えること",
+            "ms": "Masa lain untuk mesyuarat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Some medicine",
+            "ja": "薬をもらうこと",
+            "ms": "Ubat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What had Amin done before writing this?",
+          "ja": "書く前に、アミンさんがしたことは?",
+          "ms": "Apa yang Amin sudah buat sebelum menulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{資料|しりょう}‿を {送|おく}りました。",
+          "meaning": {
+            "en": "He sent the handouts.",
+            "ms": "Dia menghantar bahan mesyuarat."
+          }
+        },
+        {
+          "text": "{検査|けんさ}‿を しました。",
+          "meaning": {
+            "en": "He had a check-up.",
+            "ms": "Dia membuat pemeriksaan."
+          }
+        },
+        {
+          "text": "{病院|びょういん}‿へ {行|い}きました。",
+          "meaning": {
+            "en": "He went to the hospital.",
+            "ms": "Dia pergi ke hospital."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is today's meeting a problem without Amin?",
+          "ja": "アミンさんがいなくて、今日の会議は困りますか。",
+          "ms": "Adakah mesyuarat hari ini bermasalah tanpa Amin?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{資料|しりょう}‿は もう あります。",
+          "meaning": {
+            "en": "No, the handouts are there.",
+            "ms": "Tidak, bahannya sudah ada."
+          }
+        },
+        {
+          "text": "はい、{資料|しりょう}‿が ありません。",
+          "meaning": {
+            "en": "Yes, there are no handouts.",
+            "ms": "Ya, bahannya tiada."
+          }
+        },
+        {
+          "text": "はい、{部長|ぶちょう}‿も {休|やす}みます。",
+          "meaning": {
+            "en": "Yes, the manager is off, too.",
+            "ms": "Ya, pengurus juga bercuti."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

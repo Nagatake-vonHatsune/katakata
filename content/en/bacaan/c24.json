@@ -325,6 +325,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Someone from “the police” calls and asks for a number from your phone. What is true?",
+          "ja": "「警察です」と言う人が、電話に来た番号を聞いてきました。正しいのは?",
+          "ms": "\"Polis\" menelefon dan meminta nombor daripada telefon anda. Apa yang benar?"
+        }
+      },
+      "options": [
+        {
+          "text": "It is a thief.",
+          "meaning": {
+            "ja": "どろぼうだ",
+            "ms": "Orang itu pencuri."
+          }
+        },
+        {
+          "text": "It is really the police.",
+          "meaning": {
+            "ja": "本当に警察だ",
+            "ms": "Itu memang polis."
+          }
+        },
+        {
+          "text": "It is your bank.",
+          "meaning": {
+            "ja": "銀行だ",
+            "ms": "Itu bank anda."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“High profit comes with high risk” means that …",
+          "ja": "\"High profit always comes with high risk\" の意味は?",
+          "ms": "\"High profit comes with high risk\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "you can lose a lot, too",
+            "ja": "大きく損をすることもある",
+            "ms": "anda juga boleh rugi banyak"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "you will always win",
+            "ja": "いつももうかる",
+            "ms": "anda sentiasa untung"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the bank pays you back",
+            "ja": "銀行が返してくれる",
+            "ms": "bank akan membayar balik"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You think that you were tricked. What do you do first?",
+          "ja": "だまされたと思ったら、まず何をしますか。",
+          "ms": "Anda rasa anda ditipu. Apa yang dibuat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Call the bank at once",
+          "meaning": {
+            "ja": "すぐ銀行に電話する",
+            "ms": "Telefon bank dengan segera"
+          }
+        },
+        {
+          "text": "Wait for a message",
+          "meaning": {
+            "ja": "メッセージを待つ",
+            "ms": "Tunggu mesej"
+          }
+        },
+        {
+          "text": "Pay the small fee",
+          "meaning": {
+            "ja": "手数料を払う",
+            "ms": "Bayar yuran itu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -315,6 +315,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who pays the least for a ticket?",
+          "ja": "チケットがいちばん安いのはだれですか。",
+          "ms": "Siapa bayar paling sedikit untuk tiket?"
+        }
+      },
+      "options": [
+        {
+          "text": "A student",
+          "meaning": {
+            "ja": "学生",
+            "ms": "Pelajar"
+          }
+        },
+        {
+          "text": "A teacher",
+          "meaning": {
+            "ja": "先生",
+            "ms": "Guru"
+          }
+        },
+        {
+          "text": "A manager",
+          "meaning": {
+            "ja": "マネージャー",
+            "ms": "Pengurus"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What can you NOT do here?",
+          "ja": "ここでできないことは何ですか。",
+          "ms": "Apa yang tidak boleh dibuat di sini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Pay by card",
+            "ja": "カードで払う",
+            "ms": "Bayar dengan kad"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Drink tea",
+            "ja": "お茶を飲む",
+            "ms": "Minum teh"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Eat Malaysian food",
+            "ja": "マレーシア料理を食べる",
+            "ms": "Makan makanan Malaysia"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this notice for?",
+          "ja": "これは何のためのお知らせですか。",
+          "ms": "Notis ini untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To invite people to films",
+            "ja": "映画にさそうため",
+            "ms": "Menjemput orang menonton filem"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To sell a school bag",
+            "ja": "学校のかばんを売るため",
+            "ms": "Menjual beg sekolah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To say the school is closed",
+            "ja": "学校が休みだと知らせるため",
+            "ms": "Memberitahu bahawa sekolah tutup"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

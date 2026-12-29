@@ -372,6 +372,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is the writer against every change?",
+          "ja": "筆者は、廃止にすべて反対ですか。",
+          "ms": "Adakah penulis menentang semua perubahan?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{急|いそ}ぐ こと‿に {反対|はんたい}‿だ。",
+          "meaning": {
+            "en": "No, against rushing it.",
+            "ms": "Tidak, cuma menentang tergesa-gesa."
+          }
+        },
+        {
+          "text": "はい、{何|なに}‿も {変|か}えて‿は いけない。",
+          "meaning": {
+            "en": "Yes, nothing should change.",
+            "ms": "Ya, tiada apa-apa patut berubah."
+          }
+        },
+        {
+          "text": "いいえ、すぐ‿に {変|か}えたい。",
+          "meaning": {
+            "en": "No, the writer wants it at once.",
+            "ms": "Tidak, penulis mahu segera."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“減る どころか” means that the problems …",
+          "ja": "「減るどころか」の意味は?",
+          "ms": "\"減る どころか\" bermaksud masalah itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "did not fall, quite the opposite",
+            "ja": "減らずに、反対のことが起きた",
+            "ms": "tidak berkurang, malah sebaliknya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "fell little by little",
+            "ja": "少しずつ減った",
+            "ms": "berkurang sedikit demi sedikit"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "may or may not have fallen",
+            "ja": "減ったかどうかわからない",
+            "ms": "mungkin berkurang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer see as the best lesson?",
+          "ja": "筆者がいちばん大切だと言う「学び」は何ですか。",
+          "ms": "Apa pelajaran terbaik bagi penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{自分|じぶん}たち‿の {規則|きそく}‿を {自分|じぶん}たち‿で {考|かんが}える こと",
+          "meaning": {
+            "en": "Children thinking out their own rules",
+            "ms": "Murid memikirkan peraturan sendiri"
+          }
+        },
+        {
+          "text": "{市|し}‿の {会議|かいぎ}‿を {見|み}る こと",
+          "meaning": {
+            "en": "Watching a town meeting",
+            "ms": "Melihat mesyuarat bandar"
+          }
+        },
+        {
+          "text": "{費|ひ}{用|よう}‿を {計算|けいさん}する こと",
+          "meaning": {
+            "en": "Working out the cost",
+            "ms": "Mengira kos"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

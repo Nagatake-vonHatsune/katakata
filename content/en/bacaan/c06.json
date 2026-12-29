@@ -339,6 +339,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Nora want to tell Hafiz?",
+          "ja": "ノラさんがハフィズさんに言いたいことは何ですか。",
+          "ms": "Apa yang Nora mahu beritahu Hafiz?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "You don't need a new phone",
+            "ja": "新しい電話はいらない",
+            "ms": "Awak tidak perlu telefon baharu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Buy both phones",
+            "ja": "両方買いなさい",
+            "ms": "Beli dua-dua"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "I want a new phone, too",
+            "ja": "私も新しい電話がほしい",
+            "ms": "Saya pun mahu telefon baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much is the blue phone?",
+          "ja": "青い電話はいくらですか。",
+          "ms": "Berapa harga telefon biru?"
+        }
+      },
+      "options": [
+        {
+          "text": "One thousand ringgit",
+          "meaning": {
+            "ja": "千リンギット",
+            "ms": "Seribu ringgit"
+          }
+        },
+        {
+          "text": "One hundred ringgit",
+          "meaning": {
+            "ja": "百リンギット",
+            "ms": "Seratus ringgit"
+          }
+        },
+        {
+          "text": "Two thousand ringgit",
+          "meaning": {
+            "ja": "二千リンギット",
+            "ms": "Dua ribu ringgit"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“It's free!” What is free?",
+          "ja": "\"It's free!\" 何が無料ですか。",
+          "ms": "\"It's free!\" Apa yang percuma?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Hafiz's old phone",
+            "ja": "ハフィズさんの古い電話",
+            "ms": "Telefon lama Hafiz"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The red phone",
+            "ja": "赤い電話",
+            "ms": "Telefon merah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Nora's phone",
+            "ja": "ノラさんの電話",
+            "ms": "Telefon Nora"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -241,6 +241,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "Kenapa Farah menulis kepada Hafiz?",
+        "en": "Why does Farah write to Hafiz?",
+        "ja": "ファラさんはなぜハフィズさんに書きましたか。"
+      },
+      "options": [
+        {
+          "ms": "Dia mahu Hafiz menukar rancangan itu",
+          "en": "She wants Hafiz to change the plan",
+          "ja": "計画書を直してほしいから"
+        },
+        {
+          "ms": "Dia mahu bercuti",
+          "en": "She wants to go on leave",
+          "ja": "休みを取りたいから"
+        },
+        {
+          "ms": "Dia mahu menjual hotel itu",
+          "en": "She wants to sell the hotel",
+          "ja": "ホテルを売りたいから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Hafiz buat apa dulu?",
+        "en": "What does Hafiz do first?",
+        "ja": "ハフィズさんは最初に何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Menukar rancangan itu",
+          "en": "Change the plan",
+          "ja": "計画書を直す"
+        },
+        {
+          "ms": "Menyemak semua sekali lagi",
+          "en": "Check everything once more",
+          "ja": "全部をもう一度確認する"
+        },
+        {
+          "ms": "Menghantar fail itu",
+          "en": "Send the file",
+          "ja": "ファイルを送る"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Kenapa Farah tidak boleh menjawab telefon?",
+        "en": "Why can't Farah answer the phone?",
+        "ja": "ファラさんはなぜ電話に出られませんか。"
+      },
+      "options": [
+        {
+          "ms": "Kerana dia ada mesyuarat",
+          "en": "Because she has a meeting",
+          "ja": "会議があるから"
+        },
+        {
+          "ms": "Kerana dia tidak ada telefon",
+          "en": "Because she has no phone",
+          "ja": "電話を持っていないから"
+        },
+        {
+          "ms": "Kerana dia bercuti",
+          "en": "Because she's on leave",
+          "ja": "休暇中だから"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

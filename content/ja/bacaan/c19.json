@@ -359,6 +359,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the main difference between the two homes?",
+          "ja": "この文章で、いちばん大きな違いは何ですか。",
+          "ms": "Apakah perbezaan utama dua rumah itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{便利|べんり}さ‿と {静|しず}かさ",
+          "meaning": {
+            "en": "Convenience or quiet",
+            "ms": "Kemudahan atau kesunyian"
+          }
+        },
+        {
+          "text": "{壁|かべ}‿の {色|いろ}",
+          "meaning": {
+            "en": "The colour of the walls",
+            "ms": "Warna dinding"
+          }
+        },
+        {
+          "text": "{台所|だいどころ}‿の {広|ひろ}さ",
+          "meaning": {
+            "en": "The size of the kitchen",
+            "ms": "Saiz dapur"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“近ければ 近いほど 便利です” means …",
+          "ja": "「近ければ近いほど便利です」の意味は?",
+          "ms": "\"近ければ 近いほど 便利です\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the nearer it is, the more convenient",
+            "ja": "近いと、もっと便利になる",
+            "ms": "semakin dekat, semakin mudah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it is near but not convenient",
+            "ja": "近いけれど、不便だ",
+            "ms": "dekat tetapi tidak mudah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "far is more convenient",
+            "ja": "遠いほうが便利だ",
+            "ms": "jauh lebih mudah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What would life be like at Yama no Ie with no car?",
+          "ja": "車がない人が「山の家」に住むと、どうなりますか。",
+          "ms": "Bagaimana hidup di Yama no Ie tanpa kereta?"
+        }
+      },
+      "options": [
+        {
+          "text": "{買|か}い{物|もの}‿が {不便|ふべん}‿です。",
+          "meaning": {
+            "en": "Shopping is hard.",
+            "ms": "Susah untuk membeli-belah."
+          }
+        },
+        {
+          "text": "{家賃|やちん}‿が {高|たか}い‿です。",
+          "meaning": {
+            "en": "The rent is high.",
+            "ms": "Sewanya tinggi."
+          }
+        },
+        {
+          "text": "{夜|よる}‿が うるさい‿です。",
+          "meaning": {
+            "en": "The nights are noisy.",
+            "ms": "Malamnya bising."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -333,6 +333,121 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened first?",
+          "ja": "最初に何がありましたか。",
+          "ms": "Apa yang berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Emi sent an email",
+            "ja": "エミさんがメールを送った",
+            "ms": "Emi menghantar emel"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Mr Lim opened a file",
+            "ja": "リムさんがファイルを開いた",
+            "ms": "Encik Lim membuka fail"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Emi went out",
+            "ja": "エミさんが出かけた",
+            "ms": "Emi keluar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why will Emi buy a drink?",
+          "ja": "エミさんはなぜ飲み物を買いますか。",
+          "ms": "Kenapa Emi mahu membeli minuman?"
+        }
+      },
+      "options": [
+        {
+          "text": "To say sorry",
+          "meaning": {
+            "ja": "おわびのため",
+            "ms": "Untuk minta maaf"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To stay awake",
+            "ja": "起きているため",
+            "ms": "Supaya tidak mengantuk"
+          }
+        },
+        {
+          "text": "To say goodbye",
+          "meaning": {
+            "ja": "お別れのため",
+            "ms": "Untuk ucap selamat tinggal"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the mistake here?",
+          "ja": "ここでのまちがいは何ですか。",
+          "ms": "Apakah kesilapan di sini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The wrong file was sent",
+            "ja": "ちがうファイルを送った",
+            "ms": "Fail yang salah dihantar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The report is too long",
+            "ja": "レポートが長すぎる",
+            "ms": "Laporan itu terlalu panjang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The email was sent too late",
+            "ja": "メールがおそすぎた",
+            "ms": "Emel itu dihantar terlalu lewat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

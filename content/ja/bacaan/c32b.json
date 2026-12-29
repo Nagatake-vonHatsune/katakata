@@ -415,6 +415,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is honest about this report?",
+          "ja": "この報告書の書き方はどうですか。",
+          "ms": "Apa yang jujur dalam laporan ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "できなかった こと‿も {書|か}いて いる。",
+          "meaning": {
+            "en": "It also says what didn't work.",
+            "ms": "Ia juga menyebut kegagalan."
+          }
+        },
+        {
+          "text": "いい こと‿だけ {書|か}いて いる。",
+          "meaning": {
+            "en": "It only says good things.",
+            "ms": "Ia menyebut yang baik sahaja."
+          }
+        },
+        {
+          "text": "ほか‿の {会社|かいしゃ}‿を {笑|わら}って いる。",
+          "meaning": {
+            "en": "It laughs at other companies.",
+            "ms": "Ia mentertawakan syarikat lain."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens to unsold tea leaves now?",
+          "ja": "売れ残ったお茶の葉は、今どうなりますか。",
+          "ms": "Apa jadi dengan daun teh yang tidak terjual sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{畑|はたけ}‿の {土|つち}‿に {入|い}れる。",
+          "meaning": {
+            "en": "They go into the soil.",
+            "ms": "Dimasukkan ke dalam tanah."
+          }
+        },
+        {
+          "text": "{工場|こうじょう}‿で {燃|も}やす。",
+          "meaning": {
+            "en": "They are burnt at the factory.",
+            "ms": "Dibakar di kilang."
+          }
+        },
+        {
+          "text": "もう{一度|いちど} {売|う}る。",
+          "meaning": {
+            "en": "They are sold again.",
+            "ms": "Dijual semula."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the carbon dioxide hardly fall?",
+          "ja": "二酸化炭素があまり減らなかったのはなぜですか。",
+          "ms": "Kenapa karbon dioksida hampir tidak berkurang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{車|くるま}‿の {燃料|ねんりょう}‿が {多|おお}い‿から",
+          "meaning": {
+            "en": "Because of the fuel for the trucks",
+            "ms": "Kerana bahan api kenderaan"
+          }
+        },
+        {
+          "text": "ストロー‿が {紙|かみ}だから",
+          "meaning": {
+            "en": "Because the straws are paper",
+            "ms": "Kerana penyedut minuman daripada kertas"
+          }
+        },
+        {
+          "text": "{農家|のうか}‿が {増|ふ}えた‿から",
+          "meaning": {
+            "en": "Because there are more farmers",
+            "ms": "Kerana petani bertambah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

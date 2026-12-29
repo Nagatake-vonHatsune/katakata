@@ -437,6 +437,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What hints that the old man isn't an ordinary person?",
+          "ja": "老人は普通の人ではないようです。何でわかりますか。",
+          "ms": "Apa yang membayangkan orang tua itu bukan orang biasa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{足音|あしおと}‿が しない。",
+          "meaning": {
+            "en": "His steps make no sound.",
+            "ms": "Langkahnya tidak berbunyi."
+          }
+        },
+        {
+          "text": "{手紙|てがみ}‿を {書|か}く。",
+          "meaning": {
+            "en": "He writes letters.",
+            "ms": "Dia menulis surat."
+          }
+        },
+        {
+          "text": "いす‿に {座|すわ}る。",
+          "meaning": {
+            "en": "He sits on a chair.",
+            "ms": "Dia duduk di kerusi."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“切符を なくした ばかりに” means …",
+          "ja": "「切符をなくしたばかりに」の「ばかりに」は?",
+          "ms": "\"切符を なくした ばかりに\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "just because the ticket was lost",
+            "ja": "それだけが原因で、困った",
+            "ms": "hanya kerana tiket hilang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a moment after losing it",
+            "ja": "なくしてすぐ",
+            "ms": "sebaik selepas kehilangannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "even though it was lost",
+            "ja": "なくしたけれど大丈夫",
+            "ms": "walaupun tiket hilang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did the old man appear?",
+          "ja": "老人が現れたのはいつですか。",
+          "ms": "Bila orang tua itu muncul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{最後|さいご}‿の {電車|でんしゃ}‿の {後|あと}",
+          "meaning": {
+            "en": "After the last train",
+            "ms": "Selepas kereta api terakhir"
+          }
+        },
+        {
+          "text": "{朝|あさ}‿に なって‿から",
+          "meaning": {
+            "en": "Once it was morning",
+            "ms": "Selepas pagi tiba"
+          }
+        },
+        {
+          "text": "{駅員|えきいん}‿が {来|く}る {前|まえ}",
+          "meaning": {
+            "en": "Before the station worker came",
+            "ms": "Sebelum pekerja stesen datang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -382,6 +382,121 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many languages does the writer speak?",
+          "ja": "この人は何か国語を話しますか。",
+          "ms": "Berapa bahasa penulis bercakap?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Three",
+            "ja": "三つ",
+            "ms": "Tiga"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Two",
+            "ja": "二つ",
+            "ms": "Dua"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One",
+            "ja": "一つ",
+            "ms": "Satu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer tell us first?",
+          "ja": "最初に何について書いていますか。",
+          "ms": "Apa yang penulis beritahu dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Name and home town",
+            "ja": "名前と出身",
+            "ms": "Nama dan kampung halaman"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Hobbies",
+            "ja": "趣味",
+            "ms": "Hobi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Languages",
+            "ja": "ことば",
+            "ms": "Bahasa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which country does the writer live in now?",
+          "ja": "今、どこの国に住んでいますか。",
+          "ms": "Penulis tinggal di negara mana sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "マレーシア‿です。",
+          "meaning": {
+            "en": "Malaysia.",
+            "ms": "Malaysia."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿です。",
+          "meaning": {
+            "en": "Japan.",
+            "ms": "Jepun."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The text doesn't say",
+            "ja": "書いていません",
+            "ms": "Tidak dinyatakan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

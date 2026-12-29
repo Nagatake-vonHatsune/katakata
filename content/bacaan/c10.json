@@ -265,6 +265,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "Apa yang Emi tulis?",
+        "en": "What is Emi writing about?",
+        "ja": "エミさんは何について書いていますか。"
+      },
+      "options": [
+        {
+          "ms": "Rutin dia dan jirannya",
+          "en": "Her routine and her neighbour",
+          "ja": "自分の習慣とお隣さん"
+        },
+        {
+          "ms": "Kerja di Jepun",
+          "en": "Work in Japan",
+          "ja": "日本での仕事"
+        },
+        {
+          "ms": "Cuti keluarganya",
+          "en": "Her family's holiday",
+          "ja": "家族の休暇"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Siapa yang sudah berkeluarga?",
+        "en": "Who already has a family of their own?",
+        "ja": "もう自分の家族がいるのはだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Jiran Emi",
+          "en": "Emi's neighbour",
+          "ja": "エミさんのお隣さん"
+        },
+        {
+          "ms": "Emi",
+          "en": "Emi",
+          "ja": "エミさん"
+        },
+        {
+          "ms": "Kawan di pejabat",
+          "en": "A friend at the office",
+          "ja": "会社の友だち"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang Emi buat dulu setiap pagi?",
+        "en": "What does Emi do first each morning?",
+        "ja": "エミさんは毎朝、先に何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia bersarapan",
+          "en": "She has breakfast",
+          "ja": "朝食を食べる"
+        },
+        {
+          "ms": "Dia bertolak",
+          "en": "She sets off",
+          "ja": "出発する"
+        },
+        {
+          "ms": "Dia bekerja",
+          "en": "She works",
+          "ja": "働く"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

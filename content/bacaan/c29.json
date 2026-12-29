@@ -255,6 +255,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apakah yang berlaku dahulu?",
+        "en": "What happened first?",
+        "ja": "最初に起こったことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Hujan lebat turun",
+          "en": "Heavy rain fell",
+          "ja": "大雨が降った"
+        },
+        {
+          "ms": "Air masuk ke dalam rumah",
+          "en": "Water came into the houses",
+          "ja": "家に水が入った"
+        },
+        {
+          "ms": "Jalan utama ditutup",
+          "en": "The main road was closed",
+          "ja": "大通りが通行止めになった"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "«Dia diselamatkan.» Siapakah «dia»?",
+        "en": "«... was rescued.» Who?",
+        "ja": "「Dia diselamatkan.」の dia はだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Nenek yang berumur 80 tahun",
+          "en": "The 80-year-old grandmother",
+          "ja": "八十歳のおばあさん"
+        },
+        {
+          "ms": "Jurucakap pihak berkuasa",
+          "en": "The spokesperson",
+          "ja": "当局の広報の人"
+        },
+        {
+          "ms": "Pemandu lori bantuan",
+          "en": "The driver of the aid lorry",
+          "ja": "支援トラックの運転手"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Apakah yang mungkin mengurangkan banjir pada masa depan?",
+        "en": "What might make floods smaller in future?",
+        "ja": "これから洪水を減らせそうなことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Membersihkan longkang",
+          "en": "Cleaning the drains",
+          "ja": "排水溝のそうじ"
+        },
+        {
+          "ms": "Menutup jalan utama",
+          "en": "Closing the main road",
+          "ja": "大通りを閉めること"
+        },
+        {
+          "ms": "Membeli lebih banyak selimut",
+          "en": "Buying more blankets",
+          "ja": "毛布をもっと買うこと"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -365,6 +365,114 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the speaker do before the ramp was built?",
+          "ja": "スロープができる前に、話している人は何をしましたか。",
+          "ms": "Apa yang penutur buat sebelum tanjakan dibina?"
+        }
+      },
+      "options": [
+        {
+          "text": "{手紙|てがみ}‿を {書|か}いた。",
+          "meaning": {
+            "en": "Wrote a letter",
+            "ms": "Menulis surat"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {仕事|しごと}‿を {始|はじ}めた。",
+          "meaning": {
+            "en": "Started new work",
+            "ms": "Memulakan kerja baharu"
+          }
+        },
+        {
+          "text": "{役所|やくしょ}‿を やめた。",
+          "meaning": {
+            "en": "Left the city office",
+            "ms": "Berhenti dari pejabat bandar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does “a road for one became a road for all” mean?",
+          "ja": "「一人のために作った道は、みんなの道になりました」の意味は?",
+          "ms": "Apa maksud \"jalan untuk seorang menjadi jalan semua orang\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "ほか‿の {人|ひと}‿にも {役|やく}に{立|た}って いる。",
+          "meaning": {
+            "en": "It helps other people too.",
+            "ms": "Ia membantu orang lain juga."
+          }
+        },
+        {
+          "text": "{道|みち}‿が {混|こ}んで {困|こま}って いる。",
+          "meaning": {
+            "en": "The road is too crowded.",
+            "ms": "Jalan itu terlalu sesak."
+          }
+        },
+        {
+          "text": "だれ‿も {使|つか}って いない。",
+          "meaning": {
+            "en": "Nobody uses it.",
+            "ms": "Tiada orang menggunakannya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why was the young woman's way of asking good?",
+          "ja": "若い女性の聞き方がよかったのはなぜですか。",
+          "ms": "Kenapa cara wanita muda itu bertanya baik?"
+        }
+      },
+      "options": [
+        {
+          "text": "{何|なに}‿が {必要|ひつよう}‿か、{本人|ほんにん}‿に {聞|き}いた‿から",
+          "meaning": {
+            "en": "She asked what was needed.",
+            "ms": "Dia bertanya apa yang diperlukan."
+          }
+        },
+        {
+          "text": "すぐ‿に {全部|ぜんぶ} して くれた‿から",
+          "meaning": {
+            "en": "She did everything at once.",
+            "ms": "Dia terus membuat semuanya."
+          }
+        },
+        {
+          "text": "{声|こえ}‿が {大|おお}きかった‿から",
+          "meaning": {
+            "en": "She spoke loudly.",
+            "ms": "Suaranya kuat."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

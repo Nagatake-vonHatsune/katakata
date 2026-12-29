@@ -91,7 +91,8 @@ describe('bacaan build', () => {
         v.questions.forEach((q) => {
           if (q.kind === 'truefalse') return expect([0, 1]).toContain(q.answer);
           expect(q.answer).toBeGreaterThanOrEqual(0);
-          expect(new Set(q.options.map((o) => o.ms)).size, `c${p.chapter}`).toBe(q.options.length);
+          // A deeper question's options may stand in the interface languages alone (an empty `ms`).
+          expect(new Set(q.options.map((o) => o.ms || o.en)).size, `c${p.chapter} ${q.q.en}`).toBe(q.options.length);
           // The text gives a value a capital where it opens a sentence.
           if (q.kind === 'pick') expect(text.toLowerCase(), `c${p.chapter}`).toContain(q.options[q.answer].ms.toLowerCase());
         });

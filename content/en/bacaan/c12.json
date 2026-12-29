@@ -335,6 +335,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Something breaks in your unit at seven in the evening. What do you do?",
+          "ja": "夜七時に部屋の物がこわれました。どうしますか。",
+          "ms": "Pukul tujuh malam, ada kerosakan di unit anda. Apa yang anda buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Send a message",
+          "meaning": {
+            "ja": "メッセージを送る",
+            "ms": "Hantar mesej"
+          }
+        },
+        {
+          "text": "Call the office",
+          "meaning": {
+            "ja": "事務所に電話する",
+            "ms": "Telefon pejabat"
+          }
+        },
+        {
+          "text": "Go to the gym",
+          "meaning": {
+            "ja": "ジムに行く",
+            "ms": "Pergi ke gim"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who wrote this notice?",
+          "ja": "このお知らせを書いたのはだれですか。",
+          "ms": "Siapa menulis notis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "The management office",
+          "meaning": {
+            "ja": "管理事務所",
+            "ms": "Pejabat pengurusan"
+          }
+        },
+        {
+          "text": "A student",
+          "meaning": {
+            "ja": "学生",
+            "ms": "Seorang pelajar"
+          }
+        },
+        {
+          "text": "The technician",
+          "meaning": {
+            "ja": "技術者",
+            "ms": "Juruteknik"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "The broken lift: what has already happened?",
+          "ja": "こわれたエレベーターについて、もう終わったことは?",
+          "ms": "Lif yang rosak: apa yang sudah dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Someone called the technician.",
+          "meaning": {
+            "ja": "技術者に電話した",
+            "ms": "Juruteknik sudah dipanggil."
+          }
+        },
+        {
+          "text": "The lift was fixed.",
+          "meaning": {
+            "ja": "エレベーターが直った",
+            "ms": "Lif sudah dibaiki."
+          }
+        },
+        {
+          "text": "The lift was painted.",
+          "meaning": {
+            "ja": "エレベーターにペンキをぬった",
+            "ms": "Lif sudah dicat."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

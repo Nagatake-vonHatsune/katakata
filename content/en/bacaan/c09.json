@@ -321,6 +321,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens after they arrive?",
+          "ja": "着いたあと、何がありましたか。",
+          "ms": "Apa yang berlaku selepas mereka sampai?"
+        }
+      },
+      "options": [
+        {
+          "text": "They stayed in.",
+          "meaning": {
+            "ja": "外に出なかった",
+            "ms": "Mereka tidak keluar."
+          }
+        },
+        {
+          "text": "They swam that night.",
+          "meaning": {
+            "ja": "その夜泳いだ",
+            "ms": "Mereka berenang malam itu."
+          }
+        },
+        {
+          "text": "They went to work.",
+          "meaning": {
+            "ja": "仕事に行った",
+            "ms": "Mereka pergi kerja."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is Yuki sure about tomorrow?",
+          "ja": "明日のことは確かですか。",
+          "ms": "Yuki pasti tentang esok?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, it depends on the weather",
+            "ja": "いいえ、天気しだい",
+            "ms": "Tidak, ikut cuaca"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, everything is paid",
+            "ja": "はい、もう払った",
+            "ms": "Ya, semua sudah dibayar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, she is sick",
+            "ja": "いいえ、病気だから",
+            "ms": "Tidak, dia sakit"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“We swam in the sea.” When was that?",
+          "ja": "\"We swam in the sea.\" はいつのことですか。",
+          "ms": "\"We swam in the sea.\" Bila itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "today",
+          "meaning": {
+            "ja": "今日",
+            "ms": "hari ini"
+          }
+        },
+        {
+          "text": "tomorrow",
+          "meaning": {
+            "ja": "明日",
+            "ms": "esok"
+          }
+        },
+        {
+          "text": "last week",
+          "meaning": {
+            "ja": "先週",
+            "ms": "minggu lepas"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

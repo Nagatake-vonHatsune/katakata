@@ -307,6 +307,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did the writer really understand the grandmother?",
+          "ja": "書いた人は祖母についての考えをいつ変えましたか。",
+          "ms": "Bila penulis benar-benar memahami neneknya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{日記|にっき}‿を {読|よ}んだ とき",
+          "meaning": {
+            "en": "On reading the diary",
+            "ms": "Semasa membaca diari itu"
+          }
+        },
+        {
+          "text": "{朝|あさ} {五時|ごじ}‿に {起|お}きた とき",
+          "meaning": {
+            "en": "On getting up at five",
+            "ms": "Semasa bangun pukul lima"
+          }
+        },
+        {
+          "text": "お{皿|さら}‿を {買|か}った とき",
+          "meaning": {
+            "en": "On buying a plate",
+            "ms": "Semasa membeli pinggan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer do because of the grandmother?",
+          "ja": "書いた人は祖母から何を学びましたか。",
+          "ms": "Apa yang penulis buat kerana neneknya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{子|こ}ども‿の いい ところを {言|い}います。",
+          "meaning": {
+            "en": "Tells the children something good each day.",
+            "ms": "Menyebut kebaikan anak setiap hari."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿を しかりません。",
+          "meaning": {
+            "en": "Never scolds the children.",
+            "ms": "Tidak pernah memarahi anak."
+          }
+        },
+        {
+          "text": "{日記|にっき}‿を {捨|す}てました。",
+          "meaning": {
+            "en": "Threw the diary away.",
+            "ms": "Membuang diari itu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“させられた”: who did the work?",
+          "ja": "「掃除をさせられた」はだれが掃除しましたか。",
+          "ms": "\"させられた\": siapa yang membuat kerja itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the writer, who didn't want to",
+            "ja": "書いた人。したくなかったのに",
+            "ms": "penulis, walaupun tidak mahu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the grandmother, by choice",
+            "ja": "祖母。自分から",
+            "ms": "nenek, dengan rela"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the friends, for fun",
+            "ja": "友だち。楽しんで",
+            "ms": "kawan-kawan, untuk suka-suka"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

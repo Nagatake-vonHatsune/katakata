@@ -349,6 +349,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which came first on Friday?",
+          "ja": "金曜日、最初に起こったことは何ですか。",
+          "ms": "Apa yang berlaku dulu pada hari Jumaat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Emi woke up late.",
+          "meaning": {
+            "ja": "エミさんが寝坊した",
+            "ms": "Emi bangun lambat."
+          }
+        },
+        {
+          "text": "The road was full of cars.",
+          "meaning": {
+            "ja": "道が混んでいた",
+            "ms": "Jalan penuh dengan kereta."
+          }
+        },
+        {
+          "text": "They postponed the flight.",
+          "meaning": {
+            "ja": "飛行機がおくれた",
+            "ms": "Penerbangan ditangguhkan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Did Emi fly that day?",
+          "ja": "エミさんはその日、飛行機に乗れたようですか。",
+          "ms": "Adakah Emi sempat naik kapal terbang?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, because it left late",
+            "ja": "はい、出発がおくれたから",
+            "ms": "Ya, kerana kapal terbang lewat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, she went home",
+            "ja": "いいえ、家に帰った",
+            "ms": "Tidak, dia balik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, the airport was closed",
+            "ja": "いいえ、空港がしまっていた",
+            "ms": "Tidak, lapangan terbang ditutup"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which title is also good for this story?",
+          "ja": "この話に合うほかの題はどれですか。",
+          "ms": "Tajuk lain yang sesuai untuk cerita ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "A storm that helped",
+          "meaning": {
+            "ja": "幸運のあらし",
+            "ms": "Ribut yang membawa tuah"
+          }
+        },
+        {
+          "text": "A cheap ticket",
+          "meaning": {
+            "ja": "安いチケット",
+            "ms": "Tiket yang murah"
+          }
+        },
+        {
+          "text": "A new friend",
+          "meaning": {
+            "ja": "新しい友だち",
+            "ms": "Kawan baharu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

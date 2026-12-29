@@ -318,6 +318,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You want your money back. What do you do first?",
+          "ja": "お金を返してもらいたいです。まず何をしますか。",
+          "ms": "Anda mahu wang dikembalikan. Apa yang dibuat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{紙|かみ}‿に {名前|なまえ}‿などを {書|か}きます。",
+          "meaning": {
+            "en": "Write your name and details on a form.",
+            "ms": "Tulis nama dan butiran pada borang."
+          }
+        },
+        {
+          "text": "ホテル‿に {泊|と}まります。",
+          "meaning": {
+            "en": "Stay at a hotel.",
+            "ms": "Menginap di hotel."
+          }
+        },
+        {
+          "text": "{二週間|にしゅうかん} {待|ま}ちます。",
+          "meaning": {
+            "en": "Wait two weeks.",
+            "ms": "Tunggu dua minggu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do you need so that the hotel is paid for?",
+          "ja": "ホテル代を払ってもらうために必要なものは?",
+          "ms": "Apa yang diperlukan supaya hotel dibayar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{領収書|りょうしゅうしょ}",
+          "meaning": {
+            "en": "A receipt",
+            "ms": "Resit"
+          }
+        },
+        {
+          "text": "{写真|しゃしん}",
+          "meaning": {
+            "en": "A photo",
+            "ms": "Gambar"
+          }
+        },
+        {
+          "text": "{名刺|めいし}",
+          "meaning": {
+            "en": "A business card",
+            "ms": "Kad nama"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“お書きください” is …",
+          "ja": "「お書きください」はどんな言い方ですか。",
+          "ms": "\"お書きください\" ialah ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "a polite way to ask",
+            "ja": "ていねいな頼み方",
+            "ms": "cara sopan untuk meminta"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "how friends talk",
+            "ja": "友だちとの話し方",
+            "ms": "cara kawan bercakap"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a hard order",
+            "ja": "きびしい命令",
+            "ms": "arahan yang keras"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

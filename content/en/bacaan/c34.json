@@ -339,6 +339,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You left your bag alone “for one minute” and it was stolen. What will they pay?",
+          "ja": "「一分だけ」かばんを置いて、ぬすまれました。いくら払ってもらえますか。",
+          "ms": "Beg anda ditinggalkan \"seminit sahaja\" dan dicuri. Berapa yang dibayar?"
+        }
+      },
+      "options": [
+        {
+          "text": "Nothing",
+          "meaning": {
+            "ja": "何も払われない",
+            "ms": "Tiada"
+          }
+        },
+        {
+          "text": "Half",
+          "meaning": {
+            "ja": "半分",
+            "ms": "Separuh"
+          }
+        },
+        {
+          "text": "Everything",
+          "meaning": {
+            "ja": "全部",
+            "ms": "Semuanya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Your bag is lost. What do you do first?",
+          "ja": "かばんがなくなりました。まず何をしますか。",
+          "ms": "Beg anda hilang. Apa yang dibuat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Tell the police",
+          "meaning": {
+            "ja": "警察に知らせる",
+            "ms": "Memberitahu polis"
+          }
+        },
+        {
+          "text": "Buy a new one",
+          "meaning": {
+            "ja": "新しいのを買う",
+            "ms": "Membeli yang baharu"
+          }
+        },
+        {
+          "text": "Appeal",
+          "meaning": {
+            "ja": "不服を申し立てる",
+            "ms": "Membuat rayuan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“You are obliged to …” is another way to say …",
+          "ja": "\"You are obliged to …\" の言いかえは?",
+          "ms": "\"You are obliged to …\" sama dengan ..."
+        }
+      },
+      "options": [
+        {
+          "text": "you must",
+          "meaning": {
+            "ja": "〜しなければならない",
+            "ms": "anda mesti"
+          }
+        },
+        {
+          "text": "you may",
+          "meaning": {
+            "ja": "〜してもよい",
+            "ms": "anda boleh"
+          }
+        },
+        {
+          "text": "you used to",
+          "meaning": {
+            "ja": "以前は〜した",
+            "ms": "anda pernah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

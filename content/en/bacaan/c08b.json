@@ -344,6 +344,121 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Emi write to the shop?",
+          "ja": "エミさんはなぜ店に書きましたか。",
+          "ms": "Kenapa Emi menulis kepada kedai itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "She wants a different size",
+            "ja": "ちがうサイズがほしいから",
+            "ms": "Dia mahu saiz lain"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She wants her money back",
+            "ja": "お金を返してほしいから",
+            "ms": "Dia mahu wangnya balik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She lost her receipt",
+            "ja": "レシートをなくしたから",
+            "ms": "Resitnya hilang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Emi NOT need to bring?",
+          "ja": "エミさんが持っていかなくてもいいものは?",
+          "ms": "Apa yang Emi tidak perlu bawa?"
+        }
+      },
+      "options": [
+        {
+          "text": "The box",
+          "meaning": {
+            "ja": "箱",
+            "ms": "Kotak itu"
+          }
+        },
+        {
+          "text": "The receipt",
+          "meaning": {
+            "ja": "レシート",
+            "ms": "Resit"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The clothes she has now",
+            "ja": "今持っている服",
+            "ms": "Pakaian yang dia ada"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does Emi get the right size?",
+          "ja": "エミさんはどうやって合うサイズをもらいますか。",
+          "ms": "Bagaimana Emi mendapat saiz yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "She goes to the shop",
+            "ja": "店に行く",
+            "ms": "Dia pergi ke kedai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The shop sends it",
+            "ja": "店が送ってくれる",
+            "ms": "Kedai menghantarnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A friend gives it to her",
+            "ja": "友だちがくれる",
+            "ms": "Kawan memberinya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

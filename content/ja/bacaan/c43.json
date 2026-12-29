@@ -471,6 +471,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“待てば いいという ものでも ない” means that waiting …",
+          "ja": "「待てばいいというものでもない」の意味は?",
+          "ms": "\"待てば いいという ものでも ない\" bermaksud menunggu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "isn't always the answer",
+            "ja": "いつも正しいとは限らない",
+            "ms": "tidak semestinya betul"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is always right",
+            "ja": "いつも正しい",
+            "ms": "sentiasa betul"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is never any use",
+            "ja": "意味がない",
+            "ms": "langsung tidak berguna"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why isn't silence hard with a close friend?",
+          "ja": "友人と海を見るとき、沈黙がつらくないのはなぜですか。",
+          "ms": "Kenapa kesunyian tidak menekan bersama kawan rapat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{相手|あいて}‿の {気持|きも}ち‿が わかる‿から",
+          "meaning": {
+            "en": "You know how they feel.",
+            "ms": "Kita tahu perasaannya."
+          }
+        },
+        {
+          "text": "{時間|じかん}‿が {短|みじか}い‿から",
+          "meaning": {
+            "en": "It is short.",
+            "ms": "Ia sekejap."
+          }
+        },
+        {
+          "text": "{海|うみ}‿の {音|おと}‿が する‿から",
+          "meaning": {
+            "en": "You can hear the sea.",
+            "ms": "Bunyi laut kedengaran."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the writer do that day when the other side fell silent?",
+          "ja": "相手が黙ったあと、筆者は最初に何をしましたか。",
+          "ms": "Apa yang penulis buat apabila pihak lain diam?"
+        }
+      },
+      "options": [
+        {
+          "text": "{値段|ねだん}‿の {話|はなし}‿を した。",
+          "meaning": {
+            "en": "Began to talk about the price",
+            "ms": "Mula bercakap tentang harga"
+          }
+        },
+        {
+          "text": "{部屋|へや}‿を {出|で}た。",
+          "meaning": {
+            "en": "Left the room",
+            "ms": "Keluar dari bilik"
+          }
+        },
+        {
+          "text": "{何|なに}‿も しないで {待|ま}った。",
+          "meaning": {
+            "en": "Waited and did nothing",
+            "ms": "Menunggu sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

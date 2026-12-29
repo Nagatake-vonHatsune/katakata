@@ -344,6 +344,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens after the six months?",
+          "ja": "六か月後に何がありますか。",
+          "ms": "Apa yang berlaku selepas enam bulan?"
+        }
+      },
+      "options": [
+        {
+          "text": "The staff are asked again.",
+          "meaning": {
+            "ja": "もう一度社員に聞く",
+            "ms": "Pekerja ditanya sekali lagi."
+          }
+        },
+        {
+          "text": "The factory closes.",
+          "meaning": {
+            "ja": "工場がしまる",
+            "ms": "Kilang ditutup."
+          }
+        },
+        {
+          "text": "The coffee machine arrives.",
+          "meaning": {
+            "ja": "コーヒーの機械がとどく",
+            "ms": "Mesin kopi sampai."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which old idea was wrong?",
+          "ja": "まちがっていた思いこみは何ですか。",
+          "ms": "Tanggapan lama yang mana salah?"
+        }
+      },
+      "options": [
+        {
+          "text": "That age matters most",
+          "meaning": {
+            "ja": "年齢がいちばん関係あること",
+            "ms": "Bahawa umur paling penting"
+          }
+        },
+        {
+          "text": "That coffee is popular",
+          "meaning": {
+            "ja": "コーヒーが人気なこと",
+            "ms": "Bahawa kopi digemari"
+          }
+        },
+        {
+          "text": "That travel takes time",
+          "meaning": {
+            "ja": "通勤に時間がかかること",
+            "ms": "Bahawa perjalanan memakan masa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why might one rule for everybody be unfair?",
+          "ja": "なぜ全員同じ規則は不公平かもしれませんか。",
+          "ms": "Kenapa satu peraturan untuk semua mungkin tidak adil?"
+        }
+      },
+      "options": [
+        {
+          "text": "Some jobs can't be done at home",
+          "meaning": {
+            "ja": "家でできない仕事もあるから",
+            "ms": "Ada kerja yang tidak boleh dibuat di rumah"
+          }
+        },
+        {
+          "text": "Some people don't drink coffee",
+          "meaning": {
+            "ja": "コーヒーを飲まない人もいるから",
+            "ms": "Ada orang yang tidak minum kopi"
+          }
+        },
+        {
+          "text": "Some people are over fifty",
+          "meaning": {
+            "ja": "五十歳以上の人もいるから",
+            "ms": "Ada orang berumur lebih lima puluh"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -325,6 +325,120 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How do you know that they are close friends?",
+          "ja": "二人の関係は?",
+          "ms": "Bagaimana kita tahu mereka kawan rapat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "They use casual forms",
+            "ja": "くだけた話し方だから",
+            "ms": "Mereka guna bahasa santai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They use very polite forms",
+            "ja": "敬語を使っているから",
+            "ms": "Mereka guna bahasa sangat sopan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They don't know each other's names",
+            "ja": "名前を知らないから",
+            "ms": "Mereka tidak tahu nama masing-masing"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Do they meet tonight?",
+          "ja": "今日の夜、二人は会いますか。",
+          "ms": "Adakah mereka berjumpa malam ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{別|べつ}‿の {日|ひ}‿に {会|あ}います。",
+          "meaning": {
+            "en": "No, on another day.",
+            "ms": "Tidak, pada hari lain."
+          }
+        },
+        {
+          "text": "はい、{晩|ばん}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "Yes, for dinner.",
+            "ms": "Ya, untuk makan malam."
+          }
+        },
+        {
+          "text": "いいえ、もう {会|あ}いません。",
+          "meaning": {
+            "en": "No, they won't meet again.",
+            "ms": "Tidak, mereka tidak akan berjumpa lagi."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Mei want to invite Lee, too?",
+          "ja": "メイさんはなぜリーさんも誘いますか。",
+          "ms": "Kenapa Mei mahu mengajak Lee juga?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Lee gave her a present",
+            "ja": "プレゼントをもらったから",
+            "ms": "Lee memberinya hadiah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Lee has a car",
+            "ja": "リーさんが車を持っているから",
+            "ms": "Lee ada kereta"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Amin asked her to",
+            "ja": "アミンさんが頼んだから",
+            "ms": "Amin memintanya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

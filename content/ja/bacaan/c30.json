@@ -295,6 +295,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do the two writers disagree about?",
+          "ja": "二人の意見が違うのは何についてですか。",
+          "ms": "Apa yang tidak dipersetujui oleh kedua-dua penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{夜|よる}‿も {店|みせ}‿を {開|あ}ける べきか",
+          "meaning": {
+            "en": "Whether shops should open all night",
+            "ms": "Sama ada kedai patut dibuka sepanjang malam"
+          }
+        },
+        {
+          "text": "{店|みせ}‿を {増|ふ}やす べきか",
+          "meaning": {
+            "en": "Whether there should be more shops",
+            "ms": "Sama ada kedai patut ditambah"
+          }
+        },
+        {
+          "text": "{警察|けいさつ}‿が {必要|ひつよう}‿か",
+          "meaning": {
+            "en": "Whether police are needed",
+            "ms": "Sama ada polis diperlukan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is running the shop like for the second writer?",
+          "ja": "二人目の書き手にとって、店の仕事はどうですか。",
+          "ms": "Bagaimana kerja di kedai bagi penulis kedua?"
+        }
+      },
+      "options": [
+        {
+          "text": "{休|やす}む こと‿が できない。",
+          "meaning": {
+            "en": "There is no day off.",
+            "ms": "Tiada hari cuti."
+          }
+        },
+        {
+          "text": "とても {楽|たの}しい。",
+          "meaning": {
+            "en": "It is great fun.",
+            "ms": "Sangat seronok."
+          }
+        },
+        {
+          "text": "すぐ‿に {終|お}わる。",
+          "meaning": {
+            "en": "It is over quickly.",
+            "ms": "Cepat selesai."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“安いからといって、良いとは 限らない” means …",
+          "ja": "「安いからといって、良いとは限らない」の意味は?",
+          "ms": "\"安いからといって、良いとは 限らない\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "cheap isn't always good",
+            "ja": "安くても、良くないことがある",
+            "ms": "yang murah tidak semestinya baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "cheap is always good",
+            "ja": "安いものはいつも良い",
+            "ms": "yang murah sentiasa baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "nothing is cheap",
+            "ja": "安いものは一つもない",
+            "ms": "tiada yang murah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

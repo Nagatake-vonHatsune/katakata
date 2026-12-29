@@ -386,6 +386,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer show through this soup?",
+          "ja": "筆者が雑煮を通して伝えたいことは何ですか。",
+          "ms": "Apa yang penulis tunjukkan melalui sup ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{食|た}べ{物|もの}‿に {土地|とち}‿の {暮|く}らし‿が {見|み}える。",
+          "meaning": {
+            "en": "Food shows how a place lives.",
+            "ms": "Makanan menunjukkan cara hidup sesuatu tempat."
+          }
+        },
+        {
+          "text": "{昔|むかし}‿の {味|あじ}‿が {一番|いちばん} {正|ただ}しい。",
+          "meaning": {
+            "en": "The old taste is the only right one.",
+            "ms": "Rasa lama sahaja yang betul."
+          }
+        },
+        {
+          "text": "{餅|もち}‿は {四角|しかく}い ほう‿が いい。",
+          "meaning": {
+            "en": "Rice cakes should be square.",
+            "ms": "Kuih beras patut segi empat."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“前者は さっぱりして いて”: 前者 is the soup of …",
+          "ja": "「前者」はどちらですか。",
+          "ms": "\"前者は さっぱりして いて\": 前者 ialah sup dari ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "eastern Japan",
+            "ja": "東日本",
+            "ms": "timur Jepun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Kyoto and Osaka",
+            "ja": "京都や大阪",
+            "ms": "Kyoto dan Osaka"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the village by the sea",
+            "ja": "海の近くの村",
+            "ms": "kampung tepi laut"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Does the researcher think the work is finished?",
+          "ja": "研究者の本はもう完成しましたか。",
+          "ms": "Adakah penyelidik itu fikir kerjanya sudah siap?"
+        }
+      },
+      "options": [
+        {
+          "text": "まだ {全部|ぜんぶ}‿は {調|しら}べて いない。",
+          "meaning": {
+            "en": "No, there is more to study.",
+            "ms": "Belum, masih banyak lagi."
+          }
+        },
+        {
+          "text": "もう {全部|ぜんぶ} {調|しら}べた。",
+          "meaning": {
+            "en": "Yes, everything is recorded.",
+            "ms": "Ya, semuanya sudah direkod."
+          }
+        },
+        {
+          "text": "{途中|とちゅう}‿で やめた。",
+          "meaning": {
+            "en": "The work was given up.",
+            "ms": "Kerja itu dihentikan."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

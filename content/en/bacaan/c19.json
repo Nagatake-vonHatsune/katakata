@@ -336,6 +336,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who should NOT answer this advert?",
+          "ja": "この広告に合わない人はだれですか。",
+          "ms": "Siapa yang tidak patut menjawab iklan ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Someone who doesn't like pets",
+          "meaning": {
+            "ja": "ペットが好きではない人",
+            "ms": "Orang yang tidak suka haiwan"
+          }
+        },
+        {
+          "text": "Someone who likes to swim",
+          "meaning": {
+            "ja": "泳ぐのが好きな人",
+            "ms": "Orang yang suka berenang"
+          }
+        },
+        {
+          "text": "Someone who works in an office",
+          "meaning": {
+            "ja": "会社で働く人",
+            "ms": "Orang yang bekerja di pejabat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Aini split only the electricity bill?",
+          "ja": "アイニさんはなぜ電気代だけを分けるのですか。",
+          "ms": "Kenapa bil elektrik sahaja dikongsi?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "She uses a lot herself, so it changes",
+            "ja": "自分がたくさん使い、金額が変わるから",
+            "ms": "Dia sendiri banyak guna, jadi jumlahnya berubah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The owner told her to",
+            "ja": "持ち主に言われたから",
+            "ms": "Pemilik menyuruhnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Electricity is free in the condo",
+            "ja": "電気は無料だから",
+            "ms": "Elektrik percuma di kondo itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“As long as you tell me first” means …",
+          "ja": "\"as long as you tell me first\" の意味は?",
+          "ms": "\"As long as you tell me first\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "only if you tell me first",
+          "meaning": {
+            "ja": "先に言ってくれれば",
+            "ms": "asalkan beritahu saya dulu"
+          }
+        },
+        {
+          "text": "after I tell you",
+          "meaning": {
+            "ja": "私が言ったあとで",
+            "ms": "selepas saya beritahu"
+          }
+        },
+        {
+          "text": "when I have time",
+          "meaning": {
+            "ja": "私に時間があるとき",
+            "ms": "apabila saya ada masa"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

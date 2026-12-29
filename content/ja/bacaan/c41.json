@@ -358,6 +358,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the order of the three emails?",
+          "ja": "3通のメールの順番はどれですか。",
+          "ms": "Apa urutan tiga emel itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{見積|みつ}もり‿を {頼|たの}む、{送|おく}る、{注文|ちゅうもん}する",
+          "meaning": {
+            "en": "Ask for a quote, send it, order",
+            "ms": "Minta sebut harga, hantar, pesan"
+          }
+        },
+        {
+          "text": "{注文|ちゅうもん}する、{見積|みつ}もり‿を {頼|たの}む、{送|おく}る",
+          "meaning": {
+            "en": "Order, ask for a quote, send it",
+            "ms": "Pesan, minta sebut harga, hantar"
+          }
+        },
+        {
+          "text": "{見積|みつ}もり‿を {送|おく}る、{注文|ちゅうもん}する、{頼|たの}む",
+          "meaning": {
+            "en": "Send a quote, order, ask for one",
+            "ms": "Hantar sebut harga, pesan, minta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“いたしかねます” is a polite way to say …",
+          "ja": "「いたしかねます」の意味は?",
+          "ms": "\"いたしかねます\" ialah cara sopan untuk berkata ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "we can't do it",
+            "ja": "できません",
+            "ms": "kami tidak dapat melakukannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "we will do it at once",
+            "ja": "すぐします",
+            "ms": "kami akan segera melakukannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "you may do it",
+            "ja": "してもいいです",
+            "ms": "anda boleh melakukannya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Will Sakura Travel get the discount?",
+          "ja": "さくら旅行は値引きをしてもらえますか。",
+          "ms": "Adakah Sakura Travel mendapat diskaun?"
+        }
+      },
+      "options": [
+        {
+          "text": "{数|かず}‿が {多|おお}い‿ので、もらえる。",
+          "meaning": {
+            "en": "Yes, the order is large enough.",
+            "ms": "Ya, pesanannya cukup besar."
+          }
+        },
+        {
+          "text": "{見本|みほん}‿を {返|かえ}せば、もらえる。",
+          "meaning": {
+            "en": "Only if it returns the sample.",
+            "ms": "Hanya jika sampel dipulangkan."
+          }
+        },
+        {
+          "text": "{名前|なまえ}‿を {入|い}れない‿ので、もらえない。",
+          "meaning": {
+            "en": "No, because there is no name on them.",
+            "ms": "Tidak, kerana tiada nama."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -217,6 +217,87 @@
         "ja": "全部で何リンギットですか。"
       },
       "slot": "total"
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What does Mei Ling do last?",
+        "ja": "メイリンさんが最後に聞くことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "She asks the price",
+          "ja": "値段を聞く"
+        },
+        {
+          "ms": "",
+          "en": "She asks for eggs or fish",
+          "ja": "品物をたのむ"
+        },
+        {
+          "ms": "",
+          "en": "She says good morning",
+          "ja": "朝のあいさつをする"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Tolong bungkus.» Where will she eat?",
+        "ja": "「Tolong bungkus.」メイリンさんはどこで食べますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Somewhere else, not at the stall",
+          "ja": "屋台ではない別の所"
+        },
+        {
+          "ms": "",
+          "en": "At the stall",
+          "ja": "その屋台で"
+        },
+        {
+          "ms": "",
+          "en": "She won't eat",
+          "ja": "食べない"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "«Ada lagi?» Pak cik tanya apa?",
+        "en": "«Ada lagi?» What is the man asking?",
+        "ja": "「Ada lagi?」おじさんは何を聞いていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "If she wants anything more",
+          "ja": "ほかにほしい物があるか"
+        },
+        {
+          "ms": "",
+          "en": "If she has more money",
+          "ja": "お金がもっとあるか"
+        },
+        {
+          "ms": "",
+          "en": "If she will come again",
+          "ja": "また来るか"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

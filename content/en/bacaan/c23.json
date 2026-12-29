@@ -318,6 +318,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Emi want from the airline?",
+          "ja": "エミさんは航空会社に何を求めていますか。",
+          "ms": "Apa yang Emi mahu daripada syarikat penerbangan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Compensation",
+          "meaning": {
+            "ja": "補償",
+            "ms": "Wang pampasan"
+          }
+        },
+        {
+          "text": "A free ticket to Tokyo",
+          "meaning": {
+            "ja": "東京への無料チケット",
+            "ms": "Tiket percuma ke Tokyo"
+          }
+        },
+        {
+          "text": "A job for Nora",
+          "meaning": {
+            "ja": "ノラさんの仕事",
+            "ms": "Kerja untuk Nora"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Put it in the right order.",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Pilih urutan yang betul."
+        }
+      },
+      "options": [
+        {
+          "text": "Late flight, night at the airport, no suitcase",
+          "meaning": {
+            "ja": "飛行機のおくれ、空港で一晩、スーツケースがない",
+            "ms": "Penerbangan lewat, bermalam di lapangan terbang, beg hilang"
+          }
+        },
+        {
+          "text": "No suitcase, late flight, night at the airport",
+          "meaning": {
+            "ja": "スーツケースがない、飛行機のおくれ、空港で一晩",
+            "ms": "Beg hilang, penerbangan lewat, bermalam di lapangan terbang"
+          }
+        },
+        {
+          "text": "Night at the airport, no suitcase, late flight",
+          "meaning": {
+            "ja": "空港で一晩、スーツケースがない、飛行機のおくれ",
+            "ms": "Bermalam di lapangan terbang, beg hilang, penerbangan lewat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Emi write about Nora in a complaint?",
+          "ja": "苦情の手紙なのに、なぜノラさんのことを書きましたか。",
+          "ms": "Kenapa Emi menulis tentang Nora dalam surat aduan?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To be fair to someone who helped",
+            "ja": "助けてくれた人をきちんとほめるため",
+            "ms": "Untuk berlaku adil kepada orang yang membantu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To say that Nora lost the bag",
+            "ja": "ノラさんがなくしたと言うため",
+            "ms": "Untuk mengatakan Nora menghilangkan beg"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To ask Nora for money",
+            "ja": "ノラさんにお金をたのむため",
+            "ms": "Untuk minta wang daripada Nora"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

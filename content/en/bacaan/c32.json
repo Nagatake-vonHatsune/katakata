@@ -332,6 +332,116 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What came first?",
+          "ja": "どれが最初でしたか。",
+          "ms": "Yang mana berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "The class wrote a list.",
+          "meaning": {
+            "ja": "クラスがリストを書いた",
+            "ms": "Kelas itu menulis senarai."
+          }
+        },
+        {
+          "text": "Dumping was banned.",
+          "meaning": {
+            "ja": "ごみを捨てることが禁止された",
+            "ms": "Membuang sampah dilarang."
+          }
+        },
+        {
+          "text": "Visitors came to see animals.",
+          "meaning": {
+            "ja": "動物を見に人が来た",
+            "ms": "Pelawat datang melihat haiwan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did success become a problem?",
+          "ja": "なぜ成功が問題になりましたか。",
+          "ms": "Kenapa kejayaan menjadi masalah?"
+        }
+      },
+      "options": [
+        {
+          "text": "Too many people came.",
+          "meaning": {
+            "ja": "人が来すぎた",
+            "ms": "Terlalu ramai orang datang."
+          }
+        },
+        {
+          "text": "The river went dry.",
+          "meaning": {
+            "ja": "川がかれた",
+            "ms": "Sungai menjadi kering."
+          }
+        },
+        {
+          "text": "The teacher left.",
+          "meaning": {
+            "ja": "先生がいなくなった",
+            "ms": "Guru itu pergi."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“If the city had taken action sooner, it would have saved money.” So the city …",
+          "ja": "\"If the city had taken action sooner, …\" 実際は?",
+          "ms": "\"If the city had taken action sooner, …\" Jadi bandar itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "acted too late",
+            "ja": "行動がおそすぎた",
+            "ms": "bertindak terlalu lewat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "acted very early",
+            "ja": "とても早く行動した",
+            "ms": "bertindak sangat awal"
+          }
+        },
+        {
+          "text": "saved a lot of money",
+          "meaning": {
+            "ja": "お金をたくさん節約した",
+            "ms": "menjimatkan banyak wang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

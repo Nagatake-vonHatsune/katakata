@@ -289,7 +289,7 @@
     },
     {
       "kind": "choice",
-      "answer": 2,
+      "answer": 0,
       "q": {
         "text": "",
         "meaning": {
@@ -324,6 +324,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this letter for?",
+          "ja": "この手紙は何のためですか。",
+          "ms": "Surat ini untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "To say sorry",
+          "meaning": {
+            "ja": "謝るため",
+            "ms": "Untuk minta maaf"
+          }
+        },
+        {
+          "text": "To ask for money",
+          "meaning": {
+            "ja": "お金をたのむため",
+            "ms": "Untuk minta wang"
+          }
+        },
+        {
+          "text": "To ask her to dinner",
+          "meaning": {
+            "ja": "夕食にさそうため",
+            "ms": "Untuk mengajaknya makan malam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did the family find out about it?",
+          "ja": "家族はどうやって知りましたか。",
+          "ms": "Bagaimana keluarga itu tahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "He told them, although he was afraid",
+            "ja": "こわかったが、自分で話した",
+            "ms": "Dia memberitahu walaupun takut"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The neighbour shouted at them",
+            "ja": "となりの人にどなられた",
+            "ms": "Jiran memarahi mereka"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They read it in a notice",
+            "ja": "お知らせで読んだ",
+            "ms": "Mereka membacanya dalam notis"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Nobody answered.” Where?",
+          "ja": "\"Nobody answered.\" どこの話ですか。",
+          "ms": "\"Nobody answered.\" Di mana?"
+        }
+      },
+      "options": [
+        {
+          "text": "At Ms Devi's door",
+          "meaning": {
+            "ja": "デヴィさんのドア",
+            "ms": "Di pintu Cik Devi"
+          }
+        },
+        {
+          "text": "At unit 7-2",
+          "meaning": {
+            "ja": "7-2号室",
+            "ms": "Di unit 7-2"
+          }
+        },
+        {
+          "text": "On the phone",
+          "meaning": {
+            "ja": "電話",
+            "ms": "Di telefon"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

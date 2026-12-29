@@ -337,6 +337,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kenji accept, although he says yes to the office?",
+          "ja": "ケンジさんは出社に賛成ですが、何を認めていますか。",
+          "ms": "Kenji setuju dengan pejabat, tetapi apa yang dia terima?"
+        }
+      },
+      "options": [
+        {
+          "text": "Some time at home",
+          "meaning": {
+            "ja": "少しの在宅勤務",
+            "ms": "Sedikit masa di rumah"
+          }
+        },
+        {
+          "text": "No meetings at all",
+          "meaning": {
+            "ja": "会議を全部なくすこと",
+            "ms": "Tiada mesyuarat langsung"
+          }
+        },
+        {
+          "text": "Shorter holidays",
+          "meaning": {
+            "ja": "短い休み",
+            "ms": "Cuti yang lebih pendek"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“In other words” tells the reader that the writer will …",
+          "ja": "\"in other words\" のあとに来るのは?",
+          "ms": "\"In other words\" memberitahu pembaca bahawa penulis akan ..."
+        }
+      },
+      "options": [
+        {
+          "text": "say the same idea again",
+          "meaning": {
+            "ja": "同じ考えの言いかえ",
+            "ms": "menyatakan idea yang sama"
+          }
+        },
+        {
+          "text": "change the topic",
+          "meaning": {
+            "ja": "話題の変更",
+            "ms": "menukar topik"
+          }
+        },
+        {
+          "text": "give the opposite idea",
+          "meaning": {
+            "ja": "反対の考え",
+            "ms": "memberi idea yang berlawanan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the main reason for Siti's opinion?",
+          "ja": "シティさんの意見のおもな理由は何ですか。",
+          "ms": "Apa alasan utama Siti?"
+        }
+      },
+      "options": [
+        {
+          "text": "Time for sleep and family",
+          "meaning": {
+            "ja": "睡眠と家族の時間",
+            "ms": "Masa untuk tidur dan keluarga"
+          }
+        },
+        {
+          "text": "A cheaper computer",
+          "meaning": {
+            "ja": "安いコンピューター",
+            "ms": "Komputer yang lebih murah"
+          }
+        },
+        {
+          "text": "A quiet manager",
+          "meaning": {
+            "ja": "静かなマネージャー",
+            "ms": "Pengurus yang pendiam"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

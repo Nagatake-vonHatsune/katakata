@@ -395,6 +395,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What are the cards used for now?",
+          "ja": "名刺の使い方はどう変わりましたか。",
+          "ms": "Untuk apa kad itu digunakan sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{買|か}う {物|もの}‿を {書|か}く。",
+          "meaning": {
+            "en": "Shopping lists",
+            "ms": "Senarai membeli-belah"
+          }
+        },
+        {
+          "text": "{客|きゃく}‿に {渡|わた}す。",
+          "meaning": {
+            "en": "Giving to customers",
+            "ms": "Diberi kepada pelanggan"
+          }
+        },
+        {
+          "text": "{箱|はこ}‿に {入|い}れて {飾|かざ}る。",
+          "meaning": {
+            "en": "Keeping on show in a box",
+            "ms": "Dipamerkan dalam kotak"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the talk with the old colleague show?",
+          "ja": "図書館で昔の部下に会ったとき、前と何が違いましたか。",
+          "ms": "Apa yang ditunjukkan oleh perbualan dengan bekas pekerja itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう {恥|は}ずかしくない。",
+          "meaning": {
+            "en": "The writer isn't ashamed any more.",
+            "ms": "Penulis tidak malu lagi."
+          }
+        },
+        {
+          "text": "まだ {部長|ぶちょう}‿で いたい。",
+          "meaning": {
+            "en": "The writer still wants to be the manager.",
+            "ms": "Penulis masih mahu menjadi pengurus."
+          }
+        },
+        {
+          "text": "{本|ほん}‿が {嫌|きら}い‿だ。",
+          "meaning": {
+            "en": "The writer hates books.",
+            "ms": "Penulis benci buku."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this essay about?",
+          "ja": "この文章のテーマは何ですか。",
+          "ms": "Esei ini tentang apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{肩書|かたが}き‿の ない {自分|じぶん}‿を {見|み}つける こと",
+          "meaning": {
+            "en": "Finding yourself without a job title",
+            "ms": "Mencari diri tanpa gelaran"
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿で {出世|しゅっせ}する こと",
+          "meaning": {
+            "en": "Getting promoted",
+            "ms": "Naik pangkat"
+          }
+        },
+        {
+          "text": "{名刺|めいし}‿の {正|ただ}しい {使|つか}い{方|かた}",
+          "meaning": {
+            "en": "How to use business cards",
+            "ms": "Cara menggunakan kad nama"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

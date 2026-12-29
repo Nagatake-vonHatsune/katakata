@@ -334,6 +334,119 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What colour did Mei want first?",
+          "ja": "メイさんが最初にほしかった色は?",
+          "ms": "Warna apa yang Mei mahu mula-mula?"
+        }
+      },
+      "options": [
+        {
+          "text": "{赤|あか}い‿のです。",
+          "meaning": {
+            "en": "A red one.",
+            "ms": "Yang merah."
+          }
+        },
+        {
+          "text": "{黒|くろ}い‿のです。",
+          "meaning": {
+            "en": "A black one.",
+            "ms": "Yang hitam."
+          }
+        },
+        {
+          "text": "{青|あお}い‿のです。",
+          "meaning": {
+            "en": "A blue one.",
+            "ms": "Yang biru."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How will Mei get her things?",
+          "ja": "メイさんはどうやって品物を受け取りますか。",
+          "ms": "Bagaimana Mei mendapat barangnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{店|みせ}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "She goes to the shop.",
+            "ms": "Dia pergi ke kedai."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They are sent to her home",
+            "ja": "うちにとどく",
+            "ms": "Barang dihantar ke rumah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A friend picks them up",
+            "ja": "友だちがもらってくる",
+            "ms": "Kawan mengambilnya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“売り切れです” means …",
+          "ja": "「売り切れです」の意味は?",
+          "ms": "\"売り切れです\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "there are none left",
+            "ja": "もう一つもない",
+            "ms": "sudah habis dijual"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "they are very cheap",
+            "ja": "とても安い",
+            "ms": "sangat murah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "they are new",
+            "ja": "新しい",
+            "ms": "baharu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

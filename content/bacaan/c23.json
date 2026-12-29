@@ -232,6 +232,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "Mengapakah Emi menulis surat ini?",
+        "en": "Why does Emi write this letter?",
+        "ja": "エミさんはなぜこの手紙を書きましたか。"
+      },
+      "options": [
+        {
+          "ms": "Untuk menuntut pampasan",
+          "en": "To claim compensation",
+          "ja": "補償を求めるため"
+        },
+        {
+          "ms": "Untuk menukar tiket",
+          "en": "To change a ticket",
+          "ja": "チケットを変えるため"
+        },
+        {
+          "ms": "Untuk mencari kerja",
+          "en": "To look for a job",
+          "ja": "仕事をさがすため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "Why did Emi miss her second flight?",
+        "ja": "エミさんはなぜ二つ目の飛行機に乗れませんでしたか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The first one was late",
+          "ja": "一つ目がおくれたから"
+        },
+        {
+          "ms": "",
+          "en": "She slept too long",
+          "ja": "寝すぎたから"
+        },
+        {
+          "ms": "",
+          "en": "Her ticket was lost",
+          "ja": "チケットをなくしたから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Why does Emi send receipts with the letter?",
+        "ja": "エミさんはなぜレシートをいっしょに送りますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "To prove what she paid",
+          "ja": "払ったお金を証明するため"
+        },
+        {
+          "ms": "",
+          "en": "To thank Cik Nora",
+          "ja": "ノラさんにお礼をするため"
+        },
+        {
+          "ms": "",
+          "en": "To get a cheaper ticket",
+          "ja": "安いチケットをもらうため"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

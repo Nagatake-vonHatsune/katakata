@@ -8,7 +8,7 @@ import { getLang, t } from '../core/i18n';
 import { course, coursePrefix } from '../core/course';
 import { support } from '../core/content';
 import { squash } from '../core/ja';
-import { askCount, build, passageFor, seeded, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
+import { build, passageFor, seeded, visitQuestions, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
 import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
@@ -38,7 +38,7 @@ interface View {
 
 const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
 /** The questions a new visit asks: a set from the passage's bank that leaves out the last visits' where it can, in a new order. */
-const newAsked = (p: BPassage, key: string): number[] => freshPick(key, p.questions.length, askCount(p));
+const newAsked = (p: BPassage, key: string): number[] => visitQuestions(p, (kind, n, count) => freshPick(kind === 'deep' ? `${key}:deep` : key, n, count));
 
 /** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row;
  *  an English passage has no English meaning, and a Malay one for the Malay interface). */

@@ -298,6 +298,120 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Amin doubt the rumour?",
+          "ja": "アミンさんはなぜうわさを信じませんか。",
+          "ms": "Kenapa Amin meragui khabar angin itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The person said something else.",
+            "ja": "本人がちがうことを言っていたから",
+            "ms": "Orang itu berkata lain."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He doesn't like Mei.",
+            "ja": "メイさんがきらいだから",
+            "ms": "Dia tidak suka Mei."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The manager was laughing.",
+            "ja": "部長が笑っていたから",
+            "ms": "Pengurus ketawa."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "In “やめるそうですよ”, そうです means …",
+          "ja": "「やめるそうです」の「そうです」は?",
+          "ms": "Dalam \"やめるそうですよ\", そうです bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "I heard so",
+            "ja": "人から聞いた",
+            "ms": "saya dengar begitu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it looks that way",
+            "ja": "目で見た",
+            "ms": "nampaknya begitu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "that's right",
+            "ja": "そのとおりだ",
+            "ms": "betul"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they agree is the best next step?",
+          "ja": "二人は次に何をするのがいいと言っていますか。",
+          "ms": "Apa langkah seterusnya yang mereka setuju?"
+        }
+      },
+      "options": [
+        {
+          "text": "すぐ {聞|き}きます。",
+          "meaning": {
+            "en": "Ask the person.",
+            "ms": "Bertanya kepada orang itu."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿に {言|い}います。",
+          "meaning": {
+            "en": "Tell the manager.",
+            "ms": "Memberitahu pengurus."
+          }
+        },
+        {
+          "text": "みんな‿に {話|はな}します。",
+          "meaning": {
+            "en": "Tell everyone.",
+            "ms": "Memberitahu semua orang."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

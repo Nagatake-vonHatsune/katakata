@@ -332,6 +332,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why might Kumar need another company?",
+          "ja": "クマールさんはなぜ別の会社が必要かもしれませんか。",
+          "ms": "Kenapa Kumar mungkin perlukan syarikat lain?"
+        }
+      },
+      "options": [
+        {
+          "text": "The supplier is late.",
+          "meaning": {
+            "ja": "仕入れ先がおくれているから",
+            "ms": "Pembekal lewat."
+          }
+        },
+        {
+          "text": "The slides are wrong.",
+          "meaning": {
+            "ja": "スライドがまちがっているから",
+            "ms": "Slaid itu salah."
+          }
+        },
+        {
+          "text": "The trainees are busy.",
+          "meaning": {
+            "ja": "研修生がいそがしいから",
+            "ms": "Pelatih sibuk."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What comes first?",
+          "ja": "どれが先ですか。",
+          "ms": "Yang mana berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Emi finishes the slides.",
+          "meaning": {
+            "ja": "エミさんがスライドを終える",
+            "ms": "Emi menyiapkan slaid."
+          }
+        },
+        {
+          "text": "Emi presents the slides.",
+          "meaning": {
+            "ja": "エミさんが発表する",
+            "ms": "Emi membentangkan slaid."
+          }
+        },
+        {
+          "text": "The team gives feedback.",
+          "meaning": {
+            "ja": "チームが意見を言う",
+            "ms": "Pasukan memberi maklum balas."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Nobody will be made to stay late” means …",
+          "ja": "\"Nobody will be made to stay late\" の意味は?",
+          "ms": "\"Nobody will be made to stay late\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "You can choose.",
+          "meaning": {
+            "ja": "自分で決められる",
+            "ms": "Anda boleh memilih."
+          }
+        },
+        {
+          "text": "You must stay.",
+          "meaning": {
+            "ja": "残らなければならない",
+            "ms": "Anda mesti tinggal."
+          }
+        },
+        {
+          "text": "You can't stay.",
+          "meaning": {
+            "ja": "残ってはいけない",
+            "ms": "Anda tidak boleh tinggal."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -321,6 +321,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this brochure for?",
+          "ja": "この案内はどんな人のためですか。",
+          "ms": "Risalah ini untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{日本|にほん}{語|ご}‿を {学|まな}びたい {人|ひと}",
+          "meaning": {
+            "en": "People who want to learn Japanese",
+            "ms": "Orang yang mahu belajar bahasa Jepun"
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿を {教|おし}えたい {人|ひと}",
+          "meaning": {
+            "en": "People who want to teach Japanese",
+            "ms": "Orang yang mahu mengajar bahasa Jepun"
+          }
+        },
+        {
+          "text": "{外国|がいこく}‿へ {行|い}きたい {日本|にほん}{人|ひと}",
+          "meaning": {
+            "en": "Japanese people who want to go abroad",
+            "ms": "Orang Jepun yang mahu ke luar negara"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the school say about the level test?",
+          "ja": "緊張する人に、学校はテストについて何と言っていますか。",
+          "ms": "Apa kata sekolah tentang ujian tahap itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{普段|ふだん}‿の {力|ちから}‿で いい‿です。",
+          "meaning": {
+            "en": "Your usual ability is fine.",
+            "ms": "Kebolehan biasa anda sudah cukup."
+          }
+        },
+        {
+          "text": "{一番|いちばん}‿に なって ください。",
+          "meaning": {
+            "en": "Come first.",
+            "ms": "Jadilah nombor satu."
+          }
+        },
+        {
+          "text": "{受|う}けなくて‿も いい‿です。",
+          "meaning": {
+            "en": "You don't have to take it.",
+            "ms": "Tidak perlu mengambilnya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“マレーシアを はじめ、20の 国から” means …",
+          "ja": "「マレーシアをはじめ、20の国から」の意味は?",
+          "ms": "\"マレーシアを はじめ、20の 国から\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "from Malaysia and other countries",
+            "ja": "マレーシアも、ほかの国も",
+            "ms": "dari Malaysia dan negara lain"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only from Malaysia",
+            "ja": "マレーシアだけから",
+            "ms": "dari Malaysia sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "from everywhere but Malaysia",
+            "ja": "マレーシア以外から",
+            "ms": "dari semua negara kecuali Malaysia"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

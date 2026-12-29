@@ -424,6 +424,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Kimura do first after the pot broke?",
+          "ja": "鍋が壊れたあと、最初に何をしましたか。",
+          "ms": "Apa yang Kimura buat dulu selepas periuk itu rosak?"
+        }
+      },
+      "options": [
+        {
+          "text": "{店|みせ}‿に メール‿を した。",
+          "meaning": {
+            "en": "Emailed the shop",
+            "ms": "Menghantar emel kepada kedai"
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿に {電話|でんわ}した。",
+          "meaning": {
+            "en": "Phoned the family",
+            "ms": "Menelefon keluarga"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {鍋|なべ}‿を {買|か}った。",
+          "meaning": {
+            "en": "Bought a new pot",
+            "ms": "Membeli periuk baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why has the shop probably changed its name?",
+          "ja": "店が名前を変えたのはなぜだと思われますか。",
+          "ms": "Kenapa kedai itu mungkin menukar nama?"
+        }
+      },
+      "options": [
+        {
+          "text": "{苦情|くじょう}‿から {逃|に}げる ため",
+          "meaning": {
+            "en": "To get away from complaints",
+            "ms": "Untuk mengelak aduan"
+          }
+        },
+        {
+          "text": "{鍋|なべ}‿を {良|よ}く する ため",
+          "meaning": {
+            "en": "To make better pots",
+            "ms": "Untuk membaiki periuk"
+          }
+        },
+        {
+          "text": "{客|きゃく}‿に お{礼|れい}‿を する ため",
+          "meaning": {
+            "en": "To thank its customers",
+            "ms": "Untuk berterima kasih"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“出たと 思えば、切られて しまう” shows that the call …",
+          "ja": "「だれかが出たと思えば、切られてしまう」はどんな様子ですか。",
+          "ms": "\"出たと 思えば、切られて しまう\" menunjukkan panggilan itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "is cut as soon as it is answered",
+            "ja": "出て、すぐに切られる",
+            "ms": "diputuskan sebaik sahaja dijawab"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "goes on for a long time",
+            "ja": "長く続く",
+            "ms": "berlangsung lama"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is never answered",
+            "ja": "だれも出ない",
+            "ms": "tidak pernah dijawab"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -251,7 +251,7 @@
     },
     {
       "kind": "choice",
-      "answer": 1,
+      "answer": 0,
       "q": {
         "text": "",
         "meaning": {
@@ -289,7 +289,7 @@
     },
     {
       "kind": "choice",
-      "answer": 2,
+      "answer": 1,
       "q": {
         "text": "",
         "meaning": {
@@ -324,6 +324,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do first?",
+          "ja": "まず何をするべきですか。",
+          "ms": "Apa yang perlu dibuat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Say what you can't eat, by Wednesday",
+            "ja": "水曜日までに食べられない物を伝える",
+            "ms": "Beritahu makanan yang tidak boleh dimakan sebelum Rabu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Give the gift at the party",
+            "ja": "パーティーでプレゼントをわたす",
+            "ms": "Beri hadiah di majlis"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Choose the place",
+            "ja": "場所を選ぶ",
+            "ms": "Pilih tempat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "A “farewell party” is for someone who …",
+          "ja": "\"farewell party\" はどんな人のためですか。",
+          "ms": "\"Farewell party\" untuk orang yang ..."
+        }
+      },
+      "options": [
+        {
+          "text": "is leaving",
+          "meaning": {
+            "ja": "去っていく",
+            "ms": "akan pergi"
+          }
+        },
+        {
+          "text": "is new",
+          "meaning": {
+            "ja": "新しく来た",
+            "ms": "baru datang"
+          }
+        },
+        {
+          "text": "is sick",
+          "meaning": {
+            "ja": "病気の",
+            "ms": "sakit"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Can your children come?",
+          "ja": "子どもを連れて行ってもいいですか。",
+          "ms": "Bolehkah anak-anak datang?"
+        }
+      },
+      "options": [
+        {
+          "text": "Yes, families can come.",
+          "meaning": {
+            "ja": "はい、家族も来られます",
+            "ms": "Ya, keluarga boleh datang."
+          }
+        },
+        {
+          "text": "No, only the staff.",
+          "meaning": {
+            "ja": "いいえ、社員だけです",
+            "ms": "Tidak, pekerja sahaja."
+          }
+        },
+        {
+          "text": "Yes, but only before six.",
+          "meaning": {
+            "ja": "はい、でも六時前だけです",
+            "ms": "Ya, tetapi sebelum pukul enam."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

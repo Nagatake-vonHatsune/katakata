@@ -319,6 +319,115 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When could Emi walk again for the first time?",
+          "ja": "エミさんが初めて歩いたのはいつですか。",
+          "ms": "Bila Emi mula berjalan semula?"
+        }
+      },
+      "options": [
+        {
+          "text": "On Friday",
+          "meaning": {
+            "ja": "金曜日",
+            "ms": "Pada hari Jumaat"
+          }
+        },
+        {
+          "text": "On Tuesday",
+          "meaning": {
+            "ja": "火曜日",
+            "ms": "Pada hari Selasa"
+          }
+        },
+        {
+          "text": "On Wednesday",
+          "meaning": {
+            "ja": "水曜日",
+            "ms": "Pada hari Rabu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did her feelings about the next bed change?",
+          "ja": "となりのベッドの人への気持ちはどう変わりましたか。",
+          "ms": "Bagaimana perasaannya terhadap orang di katil sebelah berubah?"
+        }
+      },
+      "options": [
+        {
+          "text": "From a little angry to happy",
+          "meaning": {
+            "ja": "少しおこっていたが、うれしくなった",
+            "ms": "Daripada sedikit marah kepada gembira"
+          }
+        },
+        {
+          "text": "From happy to angry",
+          "meaning": {
+            "ja": "うれしかったが、おこった",
+            "ms": "Daripada gembira kepada marah"
+          }
+        },
+        {
+          "text": "From afraid to bored",
+          "meaning": {
+            "ja": "こわかったが、たいくつになった",
+            "ms": "Daripada takut kepada bosan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“I had better stop running down stairs” is …",
+          "ja": "\"I had better stop …\" はどんな言い方ですか。",
+          "ms": "\"I had better stop …\" ialah ..."
+        }
+      },
+      "options": [
+        {
+          "text": "good advice to herself",
+          "meaning": {
+            "ja": "自分へのよいアドバイス",
+            "ms": "nasihat untuk dirinya sendiri"
+          }
+        },
+        {
+          "text": "a rule of the hospital",
+          "meaning": {
+            "ja": "病院の規則",
+            "ms": "peraturan hospital"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a joke about the nurse",
+            "ja": "看護師についての冗談",
+            "ms": "gurauan tentang jururawat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

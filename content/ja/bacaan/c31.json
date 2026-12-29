@@ -414,6 +414,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{人|ひと}‿が {増|ふ}えて、{減|へ}って、{戻|もど}り{始|はじ}めた。",
+          "meaning": {
+            "en": "People came, left, and began to return.",
+            "ms": "Orang datang, pergi, dan mula kembali."
+          }
+        },
+        {
+          "text": "{人|ひと}‿が {減|へ}って、{増|ふ}えて、また {減|へ}った。",
+          "meaning": {
+            "en": "People left, came, and left again.",
+            "ms": "Orang pergi, datang, dan pergi lagi."
+          }
+        },
+        {
+          "text": "{人|ひと}‿は ずっと {増|ふ}えて いる。",
+          "meaning": {
+            "en": "People have kept coming.",
+            "ms": "Orang sentiasa bertambah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“減る 一方である” means that the number …",
+          "ja": "「減る一方である」の意味は?",
+          "ms": "\"減る 一方である\" bermaksud jumlah itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "just keeps falling",
+            "ja": "ずっと減っている",
+            "ms": "terus menurun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "falls a little, then rises",
+            "ja": "少し減って、また増える",
+            "ms": "turun sedikit, kemudian naik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "has stopped falling",
+            "ja": "もう減らない",
+            "ms": "sudah berhenti menurun"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the empty-house plan try to bring back?",
+          "ja": "空き家の計画は、何を取り戻そうとしていますか。",
+          "ms": "Apa yang cuba dikembalikan oleh projek rumah kosong itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{人|ひと}との つながり",
+          "meaning": {
+            "en": "Ties between people",
+            "ms": "Hubungan antara manusia"
+          }
+        },
+        {
+          "text": "{昔|むかし}‿の {会社|かいしゃ}",
+          "meaning": {
+            "en": "The old companies",
+            "ms": "Syarikat lama"
+          }
+        },
+        {
+          "text": "{高|たか}い {家賃|やちん}",
+          "meaning": {
+            "en": "High rents",
+            "ms": "Sewa yang tinggi"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

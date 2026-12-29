@@ -237,6 +237,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Secara purata» tells you about ...",
+        "ja": "「secara purata」は何を表しますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "the usual amount across everyone",
+          "ja": "全員をならした数"
+        },
+        {
+          "ms": "",
+          "en": "the highest number",
+          "ja": "いちばん大きい数"
+        },
+        {
+          "ms": "",
+          "en": "the number for one worker",
+          "ja": "一人だけの数"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Why does the report compare the cost with an accident?",
+        "ja": "なぜ費用を事故と比べていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "To show that the plan is worth it",
+          "ja": "計画に価値があると示すため"
+        },
+        {
+          "ms": "",
+          "en": "To show that the plan is too expensive",
+          "ja": "計画が高すぎると示すため"
+        },
+        {
+          "ms": "",
+          "en": "To ask workers to pay",
+          "ja": "社員に払ってもらうため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What happens after six months?",
+        "ja": "六か月後に何がありますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The results are checked again",
+          "ja": "結果をもう一度確かめる"
+        },
+        {
+          "ms": "",
+          "en": "The rest room is closed",
+          "ja": "休憩室が閉まる"
+        },
+        {
+          "ms": "",
+          "en": "The night shift ends",
+          "ja": "夜勤がなくなる"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

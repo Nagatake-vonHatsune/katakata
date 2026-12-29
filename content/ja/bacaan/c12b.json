@@ -319,6 +319,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "The friend is hungry at night. What can the friend do?",
+          "ja": "友だちが夜、おなかがすきました。どうすればいいですか。",
+          "ms": "Kawan itu lapar pada waktu malam. Apa yang boleh dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{冷蔵庫|れいぞうこ}‿を {開|あ}けます。",
+          "meaning": {
+            "en": "Open the fridge.",
+            "ms": "Buka peti sejuk."
+          }
+        },
+        {
+          "text": "{洗濯機|せんたくき}‿を {使|つか}います。",
+          "meaning": {
+            "en": "Use the washing machine.",
+            "ms": "Guna mesin basuh."
+          }
+        },
+        {
+          "text": "{窓|まど}‿を {開|あ}けます。",
+          "meaning": {
+            "en": "Open the window.",
+            "ms": "Buka tingkap."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“買って おきました” means the host …",
+          "ja": "「買っておきました」の意味は?",
+          "ms": "\"買って おきました\" bermaksud tuan rumah ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "bought it ready for the friend",
+            "ja": "前もって買った",
+            "ms": "sudah membelinya lebih awal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "wanted to buy it",
+            "ja": "買いたかった",
+            "ms": "mahu membelinya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "forgot to buy it",
+            "ja": "買うのを忘れた",
+            "ms": "terlupa membelinya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the friend NOT have to do before leaving?",
+          "ja": "出る前にしなくてもいいことは?",
+          "ms": "Apa yang tidak perlu dibuat sebelum keluar?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{湯|ゆ}‿を {熱|あつ}く します。",
+          "meaning": {
+            "en": "Heat the bath water.",
+            "ms": "Memanaskan air mandi."
+          }
+        },
+        {
+          "text": "{窓|まど}‿を {閉|し}めます。",
+          "meaning": {
+            "en": "Shut the window.",
+            "ms": "Menutup tingkap."
+          }
+        },
+        {
+          "text": "エアコン‿を {消|け}します。",
+          "meaning": {
+            "en": "Turn off the aircon.",
+            "ms": "Menutup penghawa dingin."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

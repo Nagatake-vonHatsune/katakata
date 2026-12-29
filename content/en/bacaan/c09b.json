@@ -361,6 +361,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which came first?",
+          "ja": "どれが最初でしたか。",
+          "ms": "Yang mana berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "He went to the clinic.",
+          "meaning": {
+            "ja": "クリニックに行った",
+            "ms": "Dia pergi ke klinik."
+          }
+        },
+        {
+          "text": "His colleagues visited.",
+          "meaning": {
+            "ja": "同僚が来た",
+            "ms": "Rakan sekerjanya datang."
+          }
+        },
+        {
+          "text": "He was much better.",
+          "meaning": {
+            "ja": "ずっとよくなった",
+            "ms": "Dia rasa lebih sihat."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Kenji writes “We waited …!” How did he feel?",
+          "ja": "\"We waited …!\" と書いたとき、どう思っていましたか。",
+          "ms": "Kenji menulis \"We waited …!\" Apa perasaannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "It was too long",
+            "ja": "長すぎた",
+            "ms": "Terlalu lama"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It was fun",
+            "ja": "楽しかった",
+            "ms": "Seronok"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It was too short",
+            "ja": "短すぎた",
+            "ms": "Terlalu sekejap"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this page about?",
+          "ja": "このページは何の話ですか。",
+          "ms": "Halaman ini tentang apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Being sick and getting better",
+            "ja": "病気になって、よくなったこと",
+            "ms": "Jatuh sakit, kemudian sembuh"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A trip with colleagues",
+            "ja": "同僚との旅行",
+            "ms": "Percutian dengan rakan sekerja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A new job at a clinic",
+            "ja": "クリニックでの新しい仕事",
+            "ms": "Kerja baharu di klinik"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

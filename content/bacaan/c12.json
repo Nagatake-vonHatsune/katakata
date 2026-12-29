@@ -256,6 +256,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang juruteknik itu buat dulu?",
+        "en": "What does the technician do first?",
+        "ja": "技術者は先に何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia membaiki paip di blok lain",
+          "en": "He repairs a pipe in another block",
+          "ja": "別の棟のパイプを直す"
+        },
+        {
+          "ms": "Dia datang ke unit ini",
+          "en": "He comes to this unit",
+          "ja": "この部屋に来る"
+        },
+        {
+          "ms": "Dia menyimpan bungkusan",
+          "en": "He keeps the parcel",
+          "ja": "小包を預かる"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "«Dia akan datang.» «Dia» siapa?",
+        "en": "«He will come.» Who is «he»?",
+        "ja": "「Dia akan datang.」の dia はだれですか。"
+      },
+      "options": [
+        {
+          "ms": "Juruteknik",
+          "en": "The technician",
+          "ja": "技術者"
+        },
+        {
+          "ms": "Pengawal",
+          "en": "The guard",
+          "ja": "警備員"
+        },
+        {
+          "ms": "Pemilik unit",
+          "en": "The owner of the unit",
+          "ja": "部屋の持ち主"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Kenapa pengawal minta nombor penjejakan?",
+        "en": "Why does the guard ask for the tracking number?",
+        "ja": "警備員はなぜ追跡番号を聞きますか。"
+      },
+      "options": [
+        {
+          "ms": "Untuk mencari bungkusan yang betul",
+          "en": "To find the right parcel",
+          "ja": "正しい小包を見つけるため"
+        },
+        {
+          "ms": "Untuk membaiki siling",
+          "en": "To repair the ceiling",
+          "ja": "天井を直すため"
+        },
+        {
+          "ms": "Untuk menelefon juruteknik",
+          "en": "To phone the technician",
+          "ja": "技術者に電話するため"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

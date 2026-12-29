@@ -335,6 +335,119 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he do on Saturday night?",
+          "ja": "土曜日の夜、ラーマンさんは何をしますか。",
+          "ms": "Apa yang dia buat pada malam Sabtu?"
+        }
+      },
+      "options": [
+        {
+          "text": "He checks the weather.",
+          "meaning": {
+            "ja": "天気を調べる",
+            "ms": "Dia melihat ramalan cuaca."
+          }
+        },
+        {
+          "text": "He cooks for a party.",
+          "meaning": {
+            "ja": "パーティーの料理を作る",
+            "ms": "Dia memasak untuk pesta."
+          }
+        },
+        {
+          "text": "He takes the train.",
+          "meaning": {
+            "ja": "電車に乗る",
+            "ms": "Dia naik kereta api."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who brings the chicken?",
+          "ja": "とり肉を持ってくるのはだれですか。",
+          "ms": "Siapa membawa ayam?"
+        }
+      },
+      "options": [
+        {
+          "text": "Mr Rahman",
+          "meaning": {
+            "ja": "ラーマンさん",
+            "ms": "Encik Rahman"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The friend who is late",
+            "ja": "おくれてくる友だち",
+            "ms": "Kawan yang lambat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Nobody",
+            "ja": "だれも持ってこない",
+            "ms": "Tiada sesiapa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“They might be late” means that they …",
+          "ja": "\"might be late\" の意味は?",
+          "ms": "\"might be late\" bermaksud mereka ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "will maybe be late",
+            "ja": "おくれるかもしれない",
+            "ms": "mungkin lambat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "are always late",
+            "ja": "いつもおくれる",
+            "ms": "selalu lambat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "must not be late",
+            "ja": "おくれてはいけない",
+            "ms": "tidak boleh lambat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

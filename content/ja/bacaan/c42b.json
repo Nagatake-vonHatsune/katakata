@@ -372,6 +372,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did the narrator phone?",
+          "ja": "私はいつ兄に電話しましたか。",
+          "ms": "Bila pencerita menelefon?"
+        }
+      },
+      "options": [
+        {
+          "text": "{手紙|てがみ}‿を {読|よ}んだ すぐ {後|あと}",
+          "meaning": {
+            "en": "Right after reading the letter",
+            "ms": "Sebaik selepas membaca surat"
+          }
+        },
+        {
+          "text": "けんか‿の {三日|みっか} {後|あと}",
+          "meaning": {
+            "en": "Three days after the quarrel",
+            "ms": "Tiga hari selepas pergaduhan"
+          }
+        },
+        {
+          "text": "{荷物|にもつ}‿が {全部|ぜんぶ} できた {後|あと}",
+          "meaning": {
+            "en": "After all the packing",
+            "ms": "Selepas semua siap dikemas"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“指が、番号を 覚えて いた” tells us that the narrator …",
+          "ja": "「指が、番号を覚えていた」からわかることは?",
+          "ms": "\"指が、番号を 覚えて いた\" memberitahu kita bahawa pencerita ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "had never forgotten the brother",
+            "ja": "兄を忘れていなかった",
+            "ms": "tidak pernah melupakan abangnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "had written it down",
+            "ja": "番号を書いていた",
+            "ms": "sudah menulisnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "had phoned every day",
+            "ja": "毎日電話していた",
+            "ms": "menelefon setiap hari"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the brother's simple question really say?",
+          "ja": "兄の「晩ご飯、食べるか」は何を伝えていますか。",
+          "ms": "Apa maksud sebenar soalan ringkas abangnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう {怒|おこ}って いない。",
+          "meaning": {
+            "en": "He isn't angry any more.",
+            "ms": "Dia tidak marah lagi."
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {返|かえ}して ほしい。",
+          "meaning": {
+            "en": "He wants his money back.",
+            "ms": "Dia mahu wangnya."
+          }
+        },
+        {
+          "text": "{今|いま}‿は {忙|いそが}しい。",
+          "meaning": {
+            "en": "He is busy now.",
+            "ms": "Dia sibuk sekarang."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

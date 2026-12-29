@@ -353,6 +353,118 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is Ms Aini honest about the unit?",
+          "ja": "アイニさんは部屋について正直ですか。",
+          "ms": "Cik Aini jujur tentang unitnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, she tells him the problem",
+            "ja": "はい、問題も話している",
+            "ms": "Ya, dia beritahu masalahnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, she hides the price",
+            "ja": "いいえ、値段をかくしている",
+            "ms": "Tidak, dia sembunyikan harga"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, she says it is new",
+            "ja": "いいえ、新しいと言っている",
+            "ms": "Tidak, dia kata unit itu baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was done last month?",
+          "ja": "先月、何をしましたか。",
+          "ms": "Apa yang dibuat bulan lepas?"
+        }
+      },
+      "options": [
+        {
+          "text": "The walls were painted.",
+          "meaning": {
+            "ja": "かべをぬった",
+            "ms": "Dinding dicat."
+          }
+        },
+        {
+          "text": "The building was built.",
+          "meaning": {
+            "ja": "建物を建てた",
+            "ms": "Bangunan dibina."
+          }
+        },
+        {
+          "text": "The unit was sold.",
+          "meaning": {
+            "ja": "部屋を売った",
+            "ms": "Unit itu dijual."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many aircons are there in the bedrooms?",
+          "ja": "寝室にエアコンは全部で何台ありますか。",
+          "ms": "Berapa penghawa dingin di bilik tidur?"
+        }
+      },
+      "options": [
+        {
+          "text": "Two",
+          "meaning": {
+            "ja": "二台",
+            "ms": "Dua"
+          }
+        },
+        {
+          "text": "One",
+          "meaning": {
+            "ja": "一台",
+            "ms": "Satu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "None",
+            "ja": "ない",
+            "ms": "Tiada"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

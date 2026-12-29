@@ -256,6 +256,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What does this column do?",
+        "ja": "このコラムは何をするコラムですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Checks whether a message is true",
+          "ja": "メッセージが本当かどうか調べる"
+        },
+        {
+          "ms": "",
+          "en": "Sells water filters",
+          "ja": "浄水器を売る"
+        },
+        {
+          "ms": "",
+          "en": "Tells people to buy bottles",
+          "ja": "ペットボトルを買うようにすすめる"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Why did the first person send the message on?",
+        "ja": "最初の人はなぜメッセージを送りましたか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "From fear, not to do harm",
+          "ja": "悪気はなく、こわかったから"
+        },
+        {
+          "ms": "",
+          "en": "To sell bottled water",
+          "ja": "水を売るため"
+        },
+        {
+          "ms": "",
+          "en": "To become famous",
+          "ja": "有名になるため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "",
+        "en": "Which part of the message should make you doubt it?",
+        "ja": "メッセージのどこを見て、あやしいと思うべきですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "It gives no source",
+          "ja": "情報のもとが書いていない"
+        },
+        {
+          "ms": "",
+          "en": "It is written in Malay",
+          "ja": "マレー語で書いてある"
+        },
+        {
+          "ms": "",
+          "en": "It is about water",
+          "ja": "水についての話だ"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

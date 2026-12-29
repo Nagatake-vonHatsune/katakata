@@ -362,6 +362,121 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which gift does Ken have?",
+          "ja": "ケンさんのプレゼントはいつ買いましたか。",
+          "ms": "Bila Ken dapat hadiah itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "He already has it",
+            "ja": "もう持っている",
+            "ms": "Dia sudah ada"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He buys it after the eggs",
+            "ja": "卵のあとで買う",
+            "ms": "Dia beli selepas telur"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He makes it at home",
+            "ja": "家で作る",
+            "ms": "Dia buat di rumah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Yuki say “So we need … eggs”?",
+          "ja": "ユキさんが \"So we need … eggs\" と言ったのはなぜですか。",
+          "ms": "Kenapa Yuki berkata \"So we need … eggs\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "There are no eggs at home",
+            "ja": "家に卵がないから",
+            "ms": "Tiada telur di rumah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Emi loves eggs",
+            "ja": "エミさんが卵が大好きだから",
+            "ms": "Emi suka telur"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The eggs at home are old",
+            "ja": "家の卵が古いから",
+            "ms": "Telur di rumah sudah lama"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She doesn't have one.” Who is “she”?",
+          "ja": "\"She doesn't have one.\" の she はだれですか。",
+          "ms": "\"She doesn't have one.\" «She» siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Emi",
+          "meaning": {
+            "ja": "エミさん",
+            "ms": "Emi"
+          }
+        },
+        {
+          "text": "Yuki",
+          "meaning": {
+            "ja": "ユキさん",
+            "ms": "Yuki"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The person in the shop",
+            "ja": "店の人",
+            "ms": "Orang kedai"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

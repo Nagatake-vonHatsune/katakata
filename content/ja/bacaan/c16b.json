@@ -319,6 +319,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer send this message?",
+          "ja": "どうしてこれを書きましたか。",
+          "ms": "Kenapa penulis menghantar mesej ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{無事|ぶじ}‿ですと {言|い}いたい‿からです。",
+          "meaning": {
+            "en": "To say that they are safe.",
+            "ms": "Untuk memberitahu dirinya selamat."
+          }
+        },
+        {
+          "text": "お{金|かね}‿が ほしい‿からです。",
+          "meaning": {
+            "en": "To ask for money.",
+            "ms": "Untuk meminta wang."
+          }
+        },
+        {
+          "text": "{上着|うわぎ}‿を {返|かえ}したい‿からです。",
+          "meaning": {
+            "en": "To give back a jacket.",
+            "ms": "Untuk memulangkan jaket."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What tells you that it was cold outside?",
+          "ja": "外が寒かったことは、何でわかりますか。",
+          "ms": "Apa yang menunjukkan di luar sejuk?"
+        }
+      },
+      "options": [
+        {
+          "text": "{上着|うわぎ}‿を {借|か}りました。",
+          "meaning": {
+            "en": "The writer borrowed a jacket.",
+            "ms": "Penulis meminjam jaket."
+          }
+        },
+        {
+          "text": "{近所|きんじょ}‿の {人|ひと}‿が いました。",
+          "meaning": {
+            "en": "There were neighbours.",
+            "ms": "Ada jiran di luar."
+          }
+        },
+        {
+          "text": "{棚|たな}‿から {落|お}ちました。",
+          "meaning": {
+            "en": "Something fell from the shelf.",
+            "ms": "Ada barang jatuh dari rak."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where was the writer when it happened?",
+          "ja": "地震のとき、書いた人はどこにいましたか。",
+          "ms": "Di mana penulis semasa ia berlaku?"
+        }
+      },
+      "options": [
+        {
+          "text": "うち‿に いました。",
+          "meaning": {
+            "en": "At home.",
+            "ms": "Di rumah."
+          }
+        },
+        {
+          "text": "{外|そと}‿に いました。",
+          "meaning": {
+            "en": "Outside.",
+            "ms": "Di luar."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿に いました。",
+          "meaning": {
+            "en": "At the office.",
+            "ms": "Di pejabat."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

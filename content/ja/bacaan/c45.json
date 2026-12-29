@@ -458,6 +458,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did companies do before raising prices?",
+          "ja": "企業は値上げの前に何をしましたか。",
+          "ms": "Apa yang syarikat buat sebelum menaikkan harga?"
+        }
+      },
+      "options": [
+        {
+          "text": "{量|りょう}‿や {利益|りえき}‿を {減|へ}らした。",
+          "meaning": {
+            "en": "Cut the amount or the profit",
+            "ms": "Mengurangkan jumlah atau untung"
+          }
+        },
+        {
+          "text": "{給料|きゅうりょう}‿を {上|あ}げた。",
+          "meaning": {
+            "en": "Raised pay",
+            "ms": "Menaikkan gaji"
+          }
+        },
+        {
+          "text": "{店|みせ}‿を {閉|し}めた。",
+          "meaning": {
+            "en": "Closed shops",
+            "ms": "Menutup kedai"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“減る ばかりだ” means that the money …",
+          "ja": "「減るばかりだ」の意味は?",
+          "ms": "\"減る ばかりだ\" bermaksud wang itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "just keeps shrinking",
+            "ja": "減りつづけている",
+            "ms": "terus berkurang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "fell a moment ago",
+            "ja": "減ったばかりだ",
+            "ms": "baru sahaja berkurang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "doesn't shrink",
+            "ja": "減らない",
+            "ms": "tidak berkurang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does money keep moving, by this article?",
+          "ja": "お金がよく回るのは、どんなときですか。",
+          "ms": "Bila wang terus berputar, menurut rencana ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{給料|きゅうりょう}‿も {物価|ぶっか}‿も {上|あ}がる とき",
+          "meaning": {
+            "en": "When pay and prices both rise",
+            "ms": "Apabila gaji dan harga sama-sama naik"
+          }
+        },
+        {
+          "text": "{物価|ぶっか}‿だけ {上|あ}がる とき",
+          "meaning": {
+            "en": "When only prices rise",
+            "ms": "Apabila harga sahaja naik"
+          }
+        },
+        {
+          "text": "{客|きゃく}‿が お{金|かね}‿を {使|つか}わない とき",
+          "meaning": {
+            "en": "When customers stop spending",
+            "ms": "Apabila pelanggan berhenti berbelanja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

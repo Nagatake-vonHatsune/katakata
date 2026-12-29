@@ -261,6 +261,87 @@
         "ja": "彼は{live}に住んでいます。"
       },
       "slot": "live"
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "Why is this person speaking?",
+        "ja": "この人はなぜ話していますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "To introduce themselves",
+          "ja": "自己紹介をするため"
+        },
+        {
+          "ms": "",
+          "en": "To invite people to a party",
+          "ja": "パーティーに誘うため"
+        },
+        {
+          "ms": "",
+          "en": "To say goodbye",
+          "ja": "別れのあいさつをするため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "What do we NOT learn about this person?",
+        "ja": "この人について分からないことはどれですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Their phone number",
+          "ja": "電話番号"
+        },
+        {
+          "ms": "",
+          "en": "Their job",
+          "ja": "仕事"
+        },
+        {
+          "ms": "",
+          "en": "Where they live",
+          "ja": "住んでいる所"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Dia tinggal dengan siapa?",
+        "en": "Who does this person live with?",
+        "ja": "だれと住んでいますか。"
+      },
+      "options": [
+        {
+          "ms": "Dengan keluarga",
+          "en": "With family",
+          "ja": "家族と"
+        },
+        {
+          "ms": "Dengan pengurus",
+          "en": "With the manager",
+          "ja": "マネージャーと"
+        },
+        {
+          "ms": "Dengan guru",
+          "en": "With a teacher",
+          "ja": "先生と"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

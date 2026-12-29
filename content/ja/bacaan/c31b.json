@@ -395,6 +395,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was missing from the farmer's life in Tokyo?",
+          "ja": "この人は農業の前に、何が足りないと思っていましたか。",
+          "ms": "Apa yang kurang dalam hidup petani itu di Tokyo?"
+        }
+      },
+      "options": [
+        {
+          "text": "{家族|かぞく}との {時間|じかん}",
+          "meaning": {
+            "en": "Time with the family",
+            "ms": "Masa dengan keluarga"
+          }
+        },
+        {
+          "text": "{高|たか}い {給料|きゅうりょう}",
+          "meaning": {
+            "en": "A high salary",
+            "ms": "Gaji yang tinggi"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {技術|ぎじゅつ}",
+          "meaning": {
+            "en": "New technology",
+            "ms": "Teknologi baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Thanks to whom could the farmer go on?",
+          "ja": "農業を続けられたのは、だれのおかげですか。",
+          "ms": "Berkat siapa petani itu dapat meneruskan kerja?"
+        }
+      },
+      "options": [
+        {
+          "text": "{教|おし}えて くれた {人|ひと}",
+          "meaning": {
+            "en": "People who taught the job",
+            "ms": "Orang yang mengajarnya"
+          }
+        },
+        {
+          "text": "{記者|きしゃ}",
+          "meaning": {
+            "en": "The reporter",
+            "ms": "Wartawan"
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿の {会社|かいしゃ}",
+          "meaning": {
+            "en": "The company in Tokyo",
+            "ms": "Syarikat di Tokyo"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“暮らしは 豊かに なりました”: 豊か here is about …",
+          "ja": "「収入は少ないが、暮らしは豊かになった」の「豊か」は?",
+          "ms": "\"暮らしは 豊かに なりました\": 豊か di sini tentang ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the heart, not money",
+            "ja": "心",
+            "ms": "hati, bukan wang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "money",
+            "ja": "お金",
+            "ms": "wang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the size of the house",
+            "ja": "家の広さ",
+            "ms": "saiz rumah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

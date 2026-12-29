@@ -333,6 +333,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“The pigs have not complained so far.” What is this sentence?",
+          "ja": "\"The pigs have not complained so far.\" はどんな文ですか。",
+          "ms": "\"The pigs have not complained so far.\" Ayat ini ialah ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "a light joke",
+            "ja": "軽い冗談",
+            "ms": "gurauan ringan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a real complaint",
+            "ja": "本当の苦情",
+            "ms": "aduan sebenar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "advice for farmers",
+            "ja": "農家へのアドバイス",
+            "ms": "nasihat untuk petani"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens to the noodles that the shop can't sell?",
+          "ja": "店で売れなかっためんはどうなりますか。",
+          "ms": "Apa jadi dengan mi yang tidak terjual di kedai?"
+        }
+      },
+      "options": [
+        {
+          "text": "Animals eat them.",
+          "meaning": {
+            "ja": "動物が食べる",
+            "ms": "Haiwan memakannya."
+          }
+        },
+        {
+          "text": "They are thrown away.",
+          "meaning": {
+            "ja": "捨てられる",
+            "ms": "Ia dibuang."
+          }
+        },
+        {
+          "text": "They go back to the shop.",
+          "meaning": {
+            "ja": "店にもどる",
+            "ms": "Ia balik ke kedai."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Provided that every customer does it” means …",
+          "ja": "\"provided that every one of our customers does it\" の意味は?",
+          "ms": "\"Provided that every customer does it\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "only if everyone does it",
+          "meaning": {
+            "ja": "みんながすれば",
+            "ms": "hanya jika semua orang melakukannya"
+          }
+        },
+        {
+          "text": "before everyone does it",
+          "meaning": {
+            "ja": "みんながする前に",
+            "ms": "sebelum semua orang melakukannya"
+          }
+        },
+        {
+          "text": "because nobody does it",
+          "meaning": {
+            "ja": "だれもしないので",
+            "ms": "kerana tiada orang melakukannya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

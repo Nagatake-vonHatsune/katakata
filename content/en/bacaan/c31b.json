@@ -333,6 +333,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“They bring you lunch.” What does it mean here?",
+          "ja": "\"They bring you lunch.\" はここではどういう意味ですか。",
+          "ms": "\"They bring you lunch.\" Apa maksudnya di sini?"
+        }
+      },
+      "options": [
+        {
+          "text": "They accept you.",
+          "meaning": {
+            "ja": "受け入れてくれる",
+            "ms": "Mereka menerima anda."
+          }
+        },
+        {
+          "text": "They want your land.",
+          "meaning": {
+            "ja": "土地がほしい",
+            "ms": "Mereka mahu tanah anda."
+          }
+        },
+        {
+          "text": "They sell food.",
+          "meaning": {
+            "ja": "食べ物を売っている",
+            "ms": "Mereka menjual makanan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Devi say about farming today?",
+          "ja": "デヴィさんは今の農業について何と言っていますか。",
+          "ms": "Apa kata Devi tentang pertanian hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "It needs many skills.",
+          "meaning": {
+            "ja": "いろいろな力が必要だ",
+            "ms": "Ia memerlukan banyak kemahiran."
+          }
+        },
+        {
+          "text": "It brings quick money.",
+          "meaning": {
+            "ja": "すぐもうかる",
+            "ms": "Ia membawa wang cepat."
+          }
+        },
+        {
+          "text": "It is for old people only.",
+          "meaning": {
+            "ja": "年をとった人だけの仕事だ",
+            "ms": "Ia untuk orang tua sahaja."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did her grandfather do when she asked for land?",
+          "ja": "土地がほしいと言ったとき、おじいさんはどうしましたか。",
+          "ms": "Apa yang datuknya buat apabila dia meminta tanah?"
+        }
+      },
+      "options": [
+        {
+          "text": "He laughed, and then helped",
+          "meaning": {
+            "ja": "笑って、それから助けた",
+            "ms": "Dia ketawa, kemudian membantu"
+          }
+        },
+        {
+          "text": "He sold it to a bank",
+          "meaning": {
+            "ja": "銀行に売った",
+            "ms": "Dia menjualnya kepada bank"
+          }
+        },
+        {
+          "text": "He asked her for rent",
+          "meaning": {
+            "ja": "家賃をもとめた",
+            "ms": "Dia meminta sewa"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

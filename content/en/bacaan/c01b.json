@@ -309,6 +309,122 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who writes the first message?",
+          "ja": "最初にメッセージを書いたのはだれですか。",
+          "ms": "Siapa menghantar mesej pertama?"
+        }
+      },
+      "options": [
+        {
+          "text": "Emi",
+          "meaning": {
+            "ja": "エミさん",
+            "ms": "Emi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Emi's friend",
+            "ja": "エミさんの友だち",
+            "ms": "Kawan Emi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Emi's boss",
+            "ja": "エミさんの上司",
+            "ms": "Bos Emi"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the friend say “Oh, sorry!”?",
+          "ja": "友だちが \"Oh, sorry!\" と言ったのはなぜですか。",
+          "ms": "Kenapa kawan itu berkata \"Oh, sorry!\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Because Emi is tired",
+            "ja": "エミさんがつかれているから",
+            "ms": "Kerana Emi penat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Because the friend is late",
+            "ja": "友だちがおくれたから",
+            "ms": "Kerana kawan itu lewat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Because the friend made a mistake",
+            "ja": "友だちがまちがえたから",
+            "ms": "Kerana kawan itu buat silap"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Emi NOT say about herself?",
+          "ja": "エミさんが自分について言っていないことは?",
+          "ms": "Apa yang Emi tidak kata tentang dirinya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "That she is hungry",
+            "ja": "おなかがすいていること",
+            "ms": "Dia lapar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "That she is tired",
+            "ja": "つかれていること",
+            "ms": "Dia penat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "That she is busy tomorrow",
+            "ja": "明日いそがしいこと",
+            "ms": "Dia sibuk esok"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

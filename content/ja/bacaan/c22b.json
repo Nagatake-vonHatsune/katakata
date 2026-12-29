@@ -322,6 +322,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{手術|しゅじゅつ}、{歩|ある}く {練習|れんしゅう}、{退院|たいいん}",
+          "meaning": {
+            "en": "Operation, walking practice, going home",
+            "ms": "Pembedahan, latihan berjalan, pulang"
+          }
+        },
+        {
+          "text": "{歩|ある}く {練習|れんしゅう}、{手術|しゅじゅつ}、{退院|たいいん}",
+          "meaning": {
+            "en": "Walking practice, operation, going home",
+            "ms": "Latihan berjalan, pembedahan, pulang"
+          }
+        },
+        {
+          "text": "{手術|しゅじゅつ}、{退院|たいいん}、{歩|ある}く {練習|れんしゅう}",
+          "meaning": {
+            "en": "Operation, going home, walking practice",
+            "ms": "Pembedahan, pulang, latihan berjalan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When was Lee probably happiest?",
+          "ja": "リーさんがいちばんうれしかったのはいつでしょうか。",
+          "ms": "Bila Lee mungkin paling gembira?"
+        }
+      },
+      "options": [
+        {
+          "text": "{外|そと}‿に {出|で}た とき",
+          "meaning": {
+            "en": "When he went outside",
+            "ms": "Semasa dia keluar"
+          }
+        },
+        {
+          "text": "{救急車|きゅうきゅうしゃ}‿に {乗|の}った とき",
+          "meaning": {
+            "en": "When he was in the ambulance",
+            "ms": "Semasa dia dalam ambulans"
+          }
+        },
+        {
+          "text": "スープ‿を {飲|の}んだ とき",
+          "meaning": {
+            "en": "When he had soup",
+            "ms": "Semasa dia minum sup"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why doesn't the hospital food have much taste?",
+          "ja": "病院の食べ物の味があまりしないのはなぜですか。",
+          "ms": "Kenapa makanan hospital kurang rasa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{塩|しお}‿が {少|すく}ない‿からです。",
+          "meaning": {
+            "en": "There is little salt.",
+            "ms": "Kurang garam."
+          }
+        },
+        {
+          "text": "{冷|つめ}たい‿からです。",
+          "meaning": {
+            "en": "It is cold.",
+            "ms": "Ia sejuk."
+          }
+        },
+        {
+          "text": "{古|ふる}い‿からです。",
+          "meaning": {
+            "en": "It is old.",
+            "ms": "Ia sudah lama."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

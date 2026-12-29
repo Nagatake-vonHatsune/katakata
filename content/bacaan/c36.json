@@ -232,6 +232,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "Apakah yang diminta oleh penulis?",
+        "en": "What does the writer ask for?",
+        "ja": "書き手は何を求めていますか。"
+      },
+      "options": [
+        {
+          "ms": "Satu percubaan bas percuma",
+          "en": "A trial of free buses",
+          "ja": "無料バスの試行"
+        },
+        {
+          "ms": "Jalan yang lebih besar",
+          "en": "A bigger road",
+          "ja": "もっと大きい道路"
+        },
+        {
+          "ms": "Tambang bas yang lebih tinggi",
+          "en": "A higher bus fare",
+          "ja": "もっと高いバス代"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "",
+        "en": "«Andaian ini patut dipertikaikan.» Which idea?",
+        "ja": "「Andaian ini patut dipertikaikan.」どの考えのことですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "People do not value free things",
+          "ja": "人はただの物を大切にしない"
+        },
+        {
+          "ms": "",
+          "en": "Buses are always full",
+          "ja": "バスはいつも満員だ"
+        },
+        {
+          "ms": "",
+          "en": "New roads fill up again",
+          "ja": "新しい道はまた混む"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "",
+        "en": "Why would car drivers gain from free buses?",
+        "ja": "バスが無料になると、車の運転手はなぜ得をしますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "There would be fewer cars on the road",
+          "ja": "道の車がへるから"
+        },
+        {
+          "ms": "",
+          "en": "They would get money back",
+          "ja": "お金が返ってくるから"
+        },
+        {
+          "ms": "",
+          "en": "They would drive the buses",
+          "ja": "自分がバスを運転するから"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

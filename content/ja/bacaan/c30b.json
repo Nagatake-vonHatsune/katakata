@@ -301,6 +301,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens after half a year?",
+          "ja": "半年後に何がありますか。",
+          "ms": "Apa yang berlaku selepas setengah tahun?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう{一度|いちど} {調査|ちょうさ}‿を する。",
+          "meaning": {
+            "en": "They ask the staff again.",
+            "ms": "Tinjauan dibuat sekali lagi."
+          }
+        },
+        {
+          "text": "{全員|ぜんいん}‿が {毎日|まいにち} {出社|しゅっしゃ}する。",
+          "meaning": {
+            "en": "Everyone comes in every day.",
+            "ms": "Semua datang setiap hari."
+          }
+        },
+        {
+          "text": "{新人|しんじん}‿が いなく なる。",
+          "meaning": {
+            "en": "There are no newcomers left.",
+            "ms": "Tiada lagi pekerja baharu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why are some staff in their twenties worried?",
+          "ja": "二十代の社員の中に、在宅勤務が不安な人がいるのはなぜですか。",
+          "ms": "Kenapa ada pekerja berumur dua puluhan yang risau?"
+        }
+      },
+      "options": [
+        {
+          "text": "{一人|ひとり}で {働|はたら}く‿から",
+          "meaning": {
+            "en": "They would work alone.",
+            "ms": "Mereka akan bekerja sendirian."
+          }
+        },
+        {
+          "text": "{給料|きゅうりょう}‿が {下|さ}がる‿から",
+          "meaning": {
+            "en": "Their pay would go down.",
+            "ms": "Gaji mereka akan turun."
+          }
+        },
+        {
+          "text": "{家|いえ}‿が {遠|とお}い‿から",
+          "meaning": {
+            "en": "They live far away.",
+            "ms": "Rumah mereka jauh."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the company decide?",
+          "ja": "会社の決めたことは何ですか。",
+          "ms": "Apa keputusan syarikat?"
+        }
+      },
+      "options": [
+        {
+          "text": "チーム‿ごとに {選|えら}べる。",
+          "meaning": {
+            "en": "Each team can choose.",
+            "ms": "Setiap pasukan boleh memilih."
+          }
+        },
+        {
+          "text": "{全員|ぜんいん} {同|おな}じ ルール‿に する。",
+          "meaning": {
+            "en": "One rule for everyone",
+            "ms": "Satu peraturan untuk semua"
+          }
+        },
+        {
+          "text": "{在宅|ざいたく}{勤務|きんむ}‿は しない。",
+          "meaning": {
+            "en": "No work from home",
+            "ms": "Tiada kerja dari rumah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

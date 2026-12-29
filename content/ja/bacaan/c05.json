@@ -346,6 +346,120 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“冷たいですから。” What is cold?",
+          "ja": "「冷たいですから。」何のことですか。",
+          "ms": "\"冷たいですから。\" Apa yang sejuk?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{茶|ちゃ}‿です。",
+          "meaning": {
+            "en": "The tea.",
+            "ms": "Teh itu."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The food",
+            "ja": "料理",
+            "ms": "Makanan itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The restaurant",
+            "ja": "店",
+            "ms": "Restoran itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does the writer go with?",
+          "ja": "だれとこの店に行きますか。",
+          "ms": "Penulis pergi dengan siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{家族|かぞく}‿です。",
+          "meaning": {
+            "en": "The family.",
+            "ms": "Keluarga."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿です。",
+          "meaning": {
+            "en": "A friend.",
+            "ms": "Kawan."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Colleagues",
+            "ja": "会社の人",
+            "ms": "Rakan sekerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“あまり高くないです” means …",
+          "ja": "「あまり高くないです」の意味は?",
+          "ms": "\"あまり高くないです\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "not very expensive",
+            "ja": "とても高いわけではない",
+            "ms": "tidak begitu mahal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "very expensive",
+            "ja": "とても高い",
+            "ms": "sangat mahal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "free",
+            "ja": "ただ",
+            "ms": "percuma"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

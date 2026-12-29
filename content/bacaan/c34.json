@@ -237,6 +237,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "You bring the car back late. What decides how much you pay?",
+        "ja": "車を返すのがおくれました。払う金額は何で決まりますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "How many hours late you are",
+          "ja": "何時間おくれたか"
+        },
+        {
+          "ms": "",
+          "en": "How far you drove",
+          "ja": "どのくらい走ったか"
+        },
+        {
+          "ms": "",
+          "en": "How old you are",
+          "ja": "何歳か"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "After an accident, what must you NOT do?",
+        "ja": "事故のあと、してはいけないことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Pay someone at the roadside",
+          "ja": "道でだれかにお金を払う"
+        },
+        {
+          "ms": "",
+          "en": "Make a police report",
+          "ja": "警察に届ける"
+        },
+        {
+          "ms": "",
+          "en": "Take photos of the damage",
+          "ja": "きずの写真をとる"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "«We still remember a customer in July.» What probably happened?",
+        "ja": "「七月のお客様のことはまだ覚えています」何があったのでしょうか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Someone broke that rule",
+          "ja": "だれかがその規則をやぶった"
+        },
+        {
+          "ms": "",
+          "en": "Someone paid twice",
+          "ja": "だれかが二回払った"
+        },
+        {
+          "ms": "",
+          "en": "Someone bought the car",
+          "ja": "だれかが車を買った"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

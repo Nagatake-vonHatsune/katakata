@@ -338,6 +338,121 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Nora want?",
+          "ja": "ノラさんは何がしたいですか。",
+          "ms": "Apa yang Nora mahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A new friend",
+            "ja": "新しい友だちがほしい",
+            "ms": "Kawan baharu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A new job",
+            "ja": "新しい仕事がほしい",
+            "ms": "Kerja baharu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A new house",
+            "ja": "新しい家がほしい",
+            "ms": "Rumah baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She's …” Who is “she”?",
+          "ja": "\"She's …\" の she はだれですか。",
+          "ms": "\"She's …\" «She» siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Farah",
+          "meaning": {
+            "ja": "ファラさん",
+            "ms": "Farah"
+          }
+        },
+        {
+          "text": "Nora",
+          "meaning": {
+            "ja": "ノラさん",
+            "ms": "Nora"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The reader",
+            "ja": "読んでいる人",
+            "ms": "Pembaca"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many languages do they speak?",
+          "ja": "二人は何か国語を話しますか。",
+          "ms": "Mereka bercakap berapa bahasa di sini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Two",
+            "ja": "二つ",
+            "ms": "Dua"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One",
+            "ja": "一つ",
+            "ms": "Satu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Three",
+            "ja": "三つ",
+            "ms": "Tiga"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

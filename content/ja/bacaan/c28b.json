@@ -308,6 +308,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the garden for Sato?",
+          "ja": "佐藤さんにとって、畑は何ですか。",
+          "ms": "Apa makna kebun itu bagi Sato?"
+        }
+      },
+      "options": [
+        {
+          "text": "{人|ひと}‿と {話|はな}す {理由|りゆう}",
+          "meaning": {
+            "en": "A reason for people to talk",
+            "ms": "Sebab untuk orang berbual"
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {作|つく}る {方法|ほうほう}",
+          "meaning": {
+            "en": "A way to make money",
+            "ms": "Cara mendapat wang"
+          }
+        },
+        {
+          "text": "{一人|ひとり}‿に なる {場所|ばしょ}",
+          "meaning": {
+            "en": "A place to be alone",
+            "ms": "Tempat untuk bersendirian"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Sato do before the garden?",
+          "ja": "佐藤さんは畑の前に、何をしていましたか。",
+          "ms": "Apa yang Sato buat sebelum kebun itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{役所|やくしょ}‿に {苦情|くじょう}‿を {言|い}って いた。",
+          "meaning": {
+            "en": "Complained to the city office",
+            "ms": "Mengadu kepada pejabat bandar"
+          }
+        },
+        {
+          "text": "{近所|きんじょ}‿の {人|ひと}‿と {食事会|しょくじかい}‿を して いた。",
+          "meaning": {
+            "en": "Held dinners with neighbours",
+            "ms": "Mengadakan jamuan dengan jiran"
+          }
+        },
+        {
+          "text": "{駐車場|ちゅうしゃじょう}‿を {売|う}って いた。",
+          "meaning": {
+            "en": "Sold the car park",
+            "ms": "Menjual tempat letak kereta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“文句を 言う くせに” shows that the speaker finds it …",
+          "ja": "「文句を言うくせに、何もしない」はどんな気持ちですか。",
+          "ms": "\"文句を 言う くせに\" menunjukkan penutur rasa itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "wrong",
+            "ja": "よくないと思っている",
+            "ms": "tidak betul"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "wonderful",
+            "ja": "すばらしいと思っている",
+            "ms": "hebat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "rare",
+            "ja": "めずらしいと思っている",
+            "ms": "jarang berlaku"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

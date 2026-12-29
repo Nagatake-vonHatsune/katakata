@@ -325,6 +325,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this for?",
+          "ja": "これはだれのために書かれましたか。",
+          "ms": "Tulisan ini untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "People who want to eat there",
+            "ja": "そこで食べたい人",
+            "ms": "Orang yang mahu makan di situ"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The cook at the restaurant",
+            "ja": "レストランの料理人",
+            "ms": "Tukang masak restoran itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "People who want to work there",
+            "ja": "そこで働きたい人",
+            "ms": "Orang yang mahu bekerja di situ"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "The writer goes there with a friend. What does the writer NOT order?",
+          "ja": "書いた人が友だちと行きます。注文しないものは何ですか。",
+          "ms": "Penulis pergi dengan kawan. Apa yang dia tidak pesan?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Soup",
+            "ja": "スープ",
+            "ms": "Sup"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A cold drink",
+            "ja": "冷たい飲み物",
+            "ms": "Minuman sejuk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The favourite food",
+            "ja": "いちばん好きな料理",
+            "ms": "Makanan kegemarannya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where is the restaurant?",
+          "ja": "レストランはどこですか。",
+          "ms": "Restoran itu di mana?"
+        }
+      },
+      "options": [
+        {
+          "text": "Near an office",
+          "meaning": {
+            "ja": "会社の近く",
+            "ms": "Dekat pejabat"
+          }
+        },
+        {
+          "text": "Near a school",
+          "meaning": {
+            "ja": "学校の近く",
+            "ms": "Dekat sekolah"
+          }
+        },
+        {
+          "text": "Near a bank",
+          "meaning": {
+            "ja": "銀行の近く",
+            "ms": "Dekat bank"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

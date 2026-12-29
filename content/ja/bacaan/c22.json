@@ -314,6 +314,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the column NOT advise?",
+          "ja": "この文章がすすめていないことは何ですか。",
+          "ms": "Apa yang tidak dinasihatkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{寝|ね}る {前|まえ}‿に スマホ‿を {見|み}る こと",
+          "meaning": {
+            "en": "Looking at a phone before bed",
+            "ms": "Melihat telefon sebelum tidur"
+          }
+        },
+        {
+          "text": "{軽|かる}い ストレッチ‿を する こと",
+          "meaning": {
+            "en": "Doing a light stretch",
+            "ms": "Membuat regangan ringan"
+          }
+        },
+        {
+          "text": "{温|あたた}かい お{茶|ちゃ}‿を {飲|の}む こと",
+          "meaning": {
+            "en": "Drinking warm tea",
+            "ms": "Minum teh suam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What would the writer say to someone who changes everything in one day?",
+          "ja": "全部を一日で変えたい人に、何と言いますか。",
+          "ms": "Apa kata penulis kepada orang yang mengubah semuanya dalam sehari?"
+        }
+      },
+      "options": [
+        {
+          "text": "{少|すこ}しずつ {始|はじ}めましょう。",
+          "meaning": {
+            "en": "Start little by little.",
+            "ms": "Mulakan sedikit demi sedikit."
+          }
+        },
+        {
+          "text": "もっと {頑張|がんば}りましょう。",
+          "meaning": {
+            "en": "Try harder.",
+            "ms": "Cuba lebih kuat."
+          }
+        },
+        {
+          "text": "すぐ {病院|びょういん}‿へ {行|い}きましょう。",
+          "meaning": {
+            "en": "Go to a hospital at once.",
+            "ms": "Pergi ke hospital segera."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“起きる たびに” means …",
+          "ja": "「起きるたびに」の意味は?",
+          "ms": "\"起きる たびに\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "every time you wake up",
+            "ja": "起きるとき、いつも",
+            "ms": "setiap kali bangun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "before you wake up",
+            "ja": "起きる前に",
+            "ms": "sebelum bangun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the one time you woke up",
+            "ja": "一度だけ起きたとき",
+            "ms": "sekali sahaja semasa bangun"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

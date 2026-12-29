@@ -357,6 +357,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the main job on that day?",
+          "ja": "その日のおもな仕事は何ですか。",
+          "ms": "Apa kerja utama pada hari itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Get rid of water and rubbish",
+          "meaning": {
+            "ja": "水とごみをなくす",
+            "ms": "Membuang air dan sampah"
+          }
+        },
+        {
+          "text": "Paint the playground",
+          "meaning": {
+            "ja": "遊び場にペンキをぬる",
+            "ms": "Mengecat taman permainan"
+          }
+        },
+        {
+          "text": "Plant new bushes",
+          "meaning": {
+            "ja": "新しい木を植える",
+            "ms": "Menanam pokok renek"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is a danger in your own flat?",
+          "ja": "あなたの部屋で危ないのはどれですか。",
+          "ms": "Apa yang berbahaya di rumah anda sendiri?"
+        }
+      },
+      "options": [
+        {
+          "text": "Water under a plant",
+          "meaning": {
+            "ja": "植木ばちの下の水",
+            "ms": "Air di bawah pasu"
+          }
+        },
+        {
+          "text": "A shut window",
+          "meaning": {
+            "ja": "しまっている窓",
+            "ms": "Tingkap yang tertutup"
+          }
+        },
+        {
+          "text": "Food with a cover",
+          "meaning": {
+            "ja": "ふたをした食べ物",
+            "ms": "Makanan yang bertutup"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why isn't the spray enough?",
+          "ja": "なぜスプレーだけでは足りませんか。",
+          "ms": "Kenapa semburan itu tidak cukup?"
+        }
+      },
+      "options": [
+        {
+          "text": "It only works on mosquitoes that fly now",
+          "meaning": {
+            "ja": "今飛んでいる蚊にしかきかない",
+            "ms": "Ia hanya membunuh nyamuk yang terbang sekarang"
+          }
+        },
+        {
+          "text": "It smells too bad",
+          "meaning": {
+            "ja": "においがひどい",
+            "ms": "Baunya terlalu busuk"
+          }
+        },
+        {
+          "text": "It costs too much",
+          "meaning": {
+            "ja": "お金がかかりすぎる",
+            "ms": "Terlalu mahal"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

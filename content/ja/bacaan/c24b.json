@@ -310,6 +310,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "After the card debt, what does the answer ask the writer to do?",
+          "ja": "返事によると、最初に返すべきものは? そのあとは?",
+          "ms": "Selepas hutang kad, apa yang disuruh dalam jawapan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{残|のこ}り‿の {金額|きんがく}‿を {書|か}く こと",
+          "meaning": {
+            "en": "Write down what is left",
+            "ms": "Menulis baki hutang"
+          }
+        },
+        {
+          "text": "{新|あたら}しい カード‿を {作|つく}る こと",
+          "meaning": {
+            "en": "Get a new card",
+            "ms": "Membuat kad baharu"
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿を やめる こと",
+          "meaning": {
+            "en": "Leave the job",
+            "ms": "Berhenti kerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is behind the shopping?",
+          "ja": "なぜ買ってしまうのですか。",
+          "ms": "Apa punca membeli-belah itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{仕事|しごと}‿の ストレス‿です。",
+          "meaning": {
+            "en": "Stress from work",
+            "ms": "Tekanan kerja"
+          }
+        },
+        {
+          "text": "{友|とも}だち‿の {広告|こうこく}‿です。",
+          "meaning": {
+            "en": "A friend's advert",
+            "ms": "Iklan kawan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A rule at work",
+            "ja": "会社のルール",
+            "ms": "Peraturan syarikat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“買わなければ よかった” So the writer …",
+          "ja": "「買わなければよかった」本当は買いましたか。",
+          "ms": "\"買わなければ よかった\" Jadi penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "bought it, and is sorry",
+            "ja": "買って、後悔している",
+            "ms": "sudah membeli dan menyesal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "didn't buy it",
+            "ja": "買わなかった",
+            "ms": "tidak membeli"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is going to buy it",
+            "ja": "これから買う",
+            "ms": "akan membeli"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

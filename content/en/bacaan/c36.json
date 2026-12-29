@@ -332,6 +332,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the newspaper ask for?",
+          "ja": "新聞は何を求めていますか。",
+          "ms": "Apa yang akhbar itu minta?"
+        }
+      },
+      "options": [
+        {
+          "text": "A short test, with no cars on some days",
+          "meaning": {
+            "ja": "決まった日に車を止める、ためしの期間",
+            "ms": "Satu percubaan tanpa kereta pada hari tertentu"
+          }
+        },
+        {
+          "text": "A new road through the old town",
+          "meaning": {
+            "ja": "旧市街を通る新しい道",
+            "ms": "Jalan baharu melalui pekan lama"
+          }
+        },
+        {
+          "text": "More parking in the old town",
+          "meaning": {
+            "ja": "旧市街の駐車場をふやすこと",
+            "ms": "Lebih banyak tempat letak kereta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“That said, the plan allows lorries before ten.” “That said” means …",
+          "ja": "\"That said\" の意味は?",
+          "ms": "\"That said\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "but",
+          "meaning": {
+            "ja": "しかし",
+            "ms": "tetapi"
+          }
+        },
+        {
+          "text": "so",
+          "meaning": {
+            "ja": "だから",
+            "ms": "jadi"
+          }
+        },
+        {
+          "text": "for example",
+          "meaning": {
+            "ja": "たとえば",
+            "ms": "contohnya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer call the plan “moderate”?",
+          "ja": "なぜ計画を \"moderate\" とよんでいますか。",
+          "ms": "Kenapa rancangan itu dipanggil \"moderate\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "Some drivers may still come in.",
+          "meaning": {
+            "ja": "入れる車もあるから",
+            "ms": "Sesetengah pemandu masih boleh masuk."
+          }
+        },
+        {
+          "text": "It costs a lot of money.",
+          "meaning": {
+            "ja": "お金がたくさんかかるから",
+            "ms": "Kosnya sangat tinggi."
+          }
+        },
+        {
+          "text": "Nobody has read it.",
+          "meaning": {
+            "ja": "だれも読んでいないから",
+            "ms": "Tiada orang membacanya."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -335,6 +335,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Yuki change this week?",
+          "ja": "ユキさんは今週何を変えましたか。",
+          "ms": "Apa yang Yuki ubah minggu ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Her hair",
+          "meaning": {
+            "ja": "髪",
+            "ms": "Rambutnya"
+          }
+        },
+        {
+          "text": "Her job",
+          "meaning": {
+            "ja": "仕事",
+            "ms": "Kerjanya"
+          }
+        },
+        {
+          "text": "Her glasses",
+          "meaning": {
+            "ja": "めがね",
+            "ms": "Cermin matanya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who asked for this photo?",
+          "ja": "この写真をほしがったのはだれですか。",
+          "ms": "Siapa yang mahu gambar ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Yuki's mother",
+          "meaning": {
+            "ja": "ユキさんのお母さん",
+            "ms": "Ibu Yuki"
+          }
+        },
+        {
+          "text": "Mr Lim",
+          "meaning": {
+            "ja": "リムさん",
+            "ms": "Encik Lim"
+          }
+        },
+        {
+          "text": "Farah",
+          "meaning": {
+            "ja": "ファラさん",
+            "ms": "Farah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“We took it at …” What is “it”?",
+          "ja": "\"We took it at …\" の it は何ですか。",
+          "ms": "\"We took it at …\" «It» ialah ..."
+        }
+      },
+      "options": [
+        {
+          "text": "The photo",
+          "meaning": {
+            "ja": "写真",
+            "ms": "Gambar itu"
+          }
+        },
+        {
+          "text": "The baby",
+          "meaning": {
+            "ja": "赤ちゃん",
+            "ms": "Bayi itu"
+          }
+        },
+        {
+          "text": "The dress",
+          "meaning": {
+            "ja": "ドレス",
+            "ms": "Gaun itu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

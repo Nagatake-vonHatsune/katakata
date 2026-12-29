@@ -326,6 +326,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which idea is NOT on this page?",
+          "ja": "このページにない考えはどれですか。",
+          "ms": "Idea mana yang tiada di halaman ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Take the phone away for a month",
+          "meaning": {
+            "ja": "一か月電話を取り上げる",
+            "ms": "Ambil telefonnya selama sebulan"
+          }
+        },
+        {
+          "text": "Ask before you go in",
+          "meaning": {
+            "ja": "入る前に聞く",
+            "ms": "Minta izin sebelum masuk"
+          }
+        },
+        {
+          "text": "Praise good behaviour",
+          "meaning": {
+            "ja": "よい行動をほめる",
+            "ms": "Puji perangai yang baik"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is talking side by side easier?",
+          "ja": "なぜ横にならんで話すほうが楽ですか。",
+          "ms": "Kenapa bercakap sebelah-menyebelah lebih mudah?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Nobody has to look at the other",
+            "ja": "相手の顔を見なくていいから",
+            "ms": "Tidak perlu memandang muka"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The parent can't hear well",
+            "ja": "親がよく聞こえないから",
+            "ms": "Ibu bapa kurang mendengar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The talk is shorter",
+            "ja": "話が短くなるから",
+            "ms": "Perbualan lebih pendek"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“This room is dirty”, not “You are dirty”: the first one is about …",
+          "ja": "\"This room is dirty\" は何について言っていますか。",
+          "ms": "\"This room is dirty\" ialah tentang ..."
+        }
+      },
+      "options": [
+        {
+          "text": "the problem",
+          "meaning": {
+            "ja": "問題",
+            "ms": "masalah itu"
+          }
+        },
+        {
+          "text": "the person",
+          "meaning": {
+            "ja": "人",
+            "ms": "orangnya"
+          }
+        },
+        {
+          "text": "the parents",
+          "meaning": {
+            "ja": "親",
+            "ms": "ibu bapa"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

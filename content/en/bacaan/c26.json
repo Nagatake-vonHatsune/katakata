@@ -318,6 +318,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this brochure written for?",
+          "ja": "このパンフレットはだれのためですか。",
+          "ms": "Risalah ini untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "Adults who have a job",
+          "meaning": {
+            "ja": "仕事をしている大人",
+            "ms": "Orang dewasa yang bekerja"
+          }
+        },
+        {
+          "text": "Children who fail tests",
+          "meaning": {
+            "ja": "テストに落ちる子ども",
+            "ms": "Kanak-kanak yang gagal ujian"
+          }
+        },
+        {
+          "text": "Teachers who want a rest",
+          "meaning": {
+            "ja": "休みたい先生",
+            "ms": "Guru yang mahu berehat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You came to half of the classes. What about your certificate?",
+          "ja": "授業の半分に出ました。修了証は?",
+          "ms": "Anda hadir separuh daripada kelas. Bagaimana dengan sijil?"
+        }
+      },
+      "options": [
+        {
+          "text": "You can't get one.",
+          "meaning": {
+            "ja": "もらえない",
+            "ms": "Anda tidak boleh mendapatnya."
+          }
+        },
+        {
+          "text": "You get one by post.",
+          "meaning": {
+            "ja": "郵便でとどく",
+            "ms": "Ia dihantar melalui pos."
+          }
+        },
+        {
+          "text": "You can buy one.",
+          "meaning": {
+            "ja": "買うことができる",
+            "ms": "Anda boleh membelinya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“In order not to fall behind” means …",
+          "ja": "\"in order not to fall behind\" の意味は?",
+          "ms": "\"In order not to fall behind\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "so that you keep up",
+          "meaning": {
+            "ja": "ついていけるように",
+            "ms": "supaya tidak ketinggalan"
+          }
+        },
+        {
+          "text": "so that you don't fall down",
+          "meaning": {
+            "ja": "ころばないように",
+            "ms": "supaya tidak jatuh"
+          }
+        },
+        {
+          "text": "so that you sit at the back",
+          "meaning": {
+            "ja": "後ろにすわるために",
+            "ms": "supaya duduk di belakang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -172,6 +172,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "Kenapa Rina tidak pilih kondo yang paling murah?",
+        "en": "Why doesn't Rina choose the cheapest condo?",
+        "ja": "リナさんはなぜいちばん安いコンドミニアムを選びませんか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab terlalu kecil",
+          "en": "Because it's too small",
+          "ja": "小さすぎるから"
+        },
+        {
+          "ms": "Sebab terlalu bising",
+          "en": "Because it's too noisy",
+          "ja": "うるさすぎるから"
+        },
+        {
+          "ms": "Sebab kotor",
+          "en": "Because it's dirty",
+          "ja": "汚いから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What is Rina doing in this text?",
+        "ja": "リナさんは何をしていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Comparing places to rent",
+          "ja": "借りる家を比べている"
+        },
+        {
+          "ms": "",
+          "en": "Selling her condo",
+          "ja": "家を売っている"
+        },
+        {
+          "ms": "",
+          "en": "Cleaning her room",
+          "ja": "部屋を掃除している"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "What matters most to Rina?",
+        "ja": "リナさんにとっていちばん大切なことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "bersih dan sunyi",
+          "en": "clean and quiet",
+          "ja": "きれいで静かなこと"
+        },
+        {
+          "ms": "besar dan mahal",
+          "en": "big and expensive",
+          "ja": "大きくて高いこと"
+        },
+        {
+          "ms": "kecil dan murah",
+          "en": "small and cheap",
+          "ja": "小さくて安いこと"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -258,6 +258,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "What does the sign NOT tell you?",
+        "ja": "看板に書いていないことはどれですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The price of a cake",
+          "ja": "ケーキの値段"
+        },
+        {
+          "ms": "",
+          "en": "The closing day",
+          "ja": "定休日"
+        },
+        {
+          "ms": "",
+          "en": "The opening time",
+          "ja": "開店時間"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Can you buy a cake that was made yesterday?",
+        "ja": "昨日作ったケーキは買えますか。"
+      },
+      "options": [
+        {
+          "ms": "Tidak, tidak dijual",
+          "en": "No, it isn't sold",
+          "ja": "いいえ、売っていません"
+        },
+        {
+          "ms": "Ya, murah",
+          "en": "Yes, cheaply",
+          "ja": "はい、安く買えます"
+        },
+        {
+          "ms": "Ya, pada waktu malam",
+          "en": "Yes, in the evening",
+          "ja": "はい、夜に買えます"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "You want a party cake. What comes before the cake is made?",
+        "ja": "パーティー用のケーキ。作り始める前にすることは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "You pay",
+          "ja": "お金を払う"
+        },
+        {
+          "ms": "",
+          "en": "You eat it",
+          "ja": "食べる"
+        },
+        {
+          "ms": "",
+          "en": "You clean the shop",
+          "ja": "店を掃除する"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

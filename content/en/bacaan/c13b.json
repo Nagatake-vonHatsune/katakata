@@ -345,6 +345,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the pharmacist ask first?",
+          "ja": "薬剤師は最初に何を聞きますか。",
+          "ms": "Apa yang ahli farmasi tanya dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "If he is allergic to anything",
+            "ja": "アレルギーがあるか",
+            "ms": "Sama ada dia ada alahan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "If he has seen a doctor",
+            "ja": "医者に行ったか",
+            "ms": "Sama ada dia sudah jumpa doktor"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "If he has enough money",
+            "ja": "お金が足りるか",
+            "ms": "Sama ada wangnya cukup"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "It is five days later and he is well. Does he need the doctor?",
+          "ja": "五日後、よくなりました。医者に行く必要がありますか。",
+          "ms": "Lima hari kemudian, dia sudah sihat. Perlukah dia ke doktor?"
+        }
+      },
+      "options": [
+        {
+          "text": "No, he doesn't.",
+          "meaning": {
+            "ja": "いいえ、ありません",
+            "ms": "Tidak perlu."
+          }
+        },
+        {
+          "text": "Yes, he must go.",
+          "meaning": {
+            "ja": "はい、行かなければなりません",
+            "ms": "Ya, mesti pergi."
+          }
+        },
+        {
+          "text": "Yes, for more medicine.",
+          "meaning": {
+            "ja": "はい、薬をもらいに",
+            "ms": "Ya, untuk ubat lagi."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Use it once a day” is …",
+          "ja": "\"Use it once a day\" の意味は?",
+          "ms": "\"Use it once a day\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "one time every day",
+          "meaning": {
+            "ja": "毎日一回",
+            "ms": "sekali setiap hari"
+          }
+        },
+        {
+          "text": "for one day only",
+          "meaning": {
+            "ja": "一日だけ",
+            "ms": "untuk sehari sahaja"
+          }
+        },
+        {
+          "text": "every hour",
+          "meaning": {
+            "ja": "一時間ごとに",
+            "ms": "setiap jam"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

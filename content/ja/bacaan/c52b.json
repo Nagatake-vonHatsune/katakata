@@ -389,6 +389,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the note on Yamada's desk show?",
+          "ja": "山田さんの机の上の紙は、何を示していますか。",
+          "ms": "Apa yang ditunjukkan oleh nota di meja Yamada?"
+        }
+      },
+      "options": [
+        {
+          "text": "{同僚|どうりょう}‿が {待|ま}って いて くれた。",
+          "meaning": {
+            "en": "The colleagues welcomed him back.",
+            "ms": "Rakan sekerja menyambutnya."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿が なくなった。",
+          "meaning": {
+            "en": "The job had gone.",
+            "ms": "Kerjanya sudah tiada."
+          }
+        },
+        {
+          "text": "{上司|じょうし}‿が {怒|おこ}って いた。",
+          "meaning": {
+            "en": "The boss was angry.",
+            "ms": "Bosnya marah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "On what do the two letters really differ?",
+          "ja": "二人の意見が違う点は何ですか。",
+          "ms": "Apa perbezaan sebenar dua surat itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{負担|ふたん}‿を だれ‿が {引|ひ}き{受|う}ける‿か",
+          "meaning": {
+            "en": "Who carries the load",
+            "ms": "Siapa yang menanggung beban"
+          }
+        },
+        {
+          "text": "{子|こ}ども‿が {大切|たいせつ}‿か どうか",
+          "meaning": {
+            "en": "Whether children matter",
+            "ms": "Sama ada anak penting"
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿を やめる‿か どうか",
+          "meaning": {
+            "en": "Whether to leave the company",
+            "ms": "Sama ada hendak berhenti kerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“代わりの 人を 探した ところで” tells you that looking for someone …",
+          "ja": "「代わりを探したところで」の意味は?",
+          "ms": "\"代わりの 人を 探した ところで\" memberitahu bahawa mencari pengganti ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "won't solve it",
+            "ja": "探しても、うまくいかない",
+            "ms": "tidak akan menyelesaikannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "solves it at once",
+            "ja": "探せば、すぐ見つかる",
+            "ms": "terus menyelesaikannya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is finished",
+            "ja": "もう探し終わった",
+            "ms": "sudah selesai"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

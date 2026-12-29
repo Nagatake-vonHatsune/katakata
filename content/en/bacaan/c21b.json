@@ -326,6 +326,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer do in this email?",
+          "ja": "書いた人はこのメールで何をしていますか。",
+          "ms": "Apa yang penulis buat dalam emel ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Says sorry, explains, and offers something",
+            "ja": "謝り、説明し、おわびを申し出る",
+            "ms": "Minta maaf, menerangkan dan menawarkan sesuatu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Asks for more time to pay",
+            "ja": "支払いを待ってほしいとたのむ",
+            "ms": "Minta masa lagi untuk membayar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Cancels the order",
+            "ja": "注文を取り消す",
+            "ms": "Membatalkan pesanan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer say “I am supervising them myself”?",
+          "ja": "\"I am supervising them myself\" と書いたのはなぜですか。",
+          "ms": "Kenapa penulis berkata \"I am supervising them myself\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "To show that it is serious now",
+          "meaning": {
+            "ja": "今は真剣だと示すため",
+            "ms": "Untuk menunjukkan perkara ini serius"
+          }
+        },
+        {
+          "text": "To say that nobody is working",
+          "meaning": {
+            "ja": "だれも働いていないと言うため",
+            "ms": "Untuk mengatakan tiada orang bekerja"
+          }
+        },
+        {
+          "text": "To ask Emi for help",
+          "meaning": {
+            "ja": "エミさんに手伝いをたのむため",
+            "ms": "Untuk minta bantuan Emi"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens the day after the order is finished?",
+          "ja": "注文ができた次の日に何がありますか。",
+          "ms": "Apa yang berlaku sehari selepas pesanan siap?"
+        }
+      },
+      "options": [
+        {
+          "text": "The assistant drives to Emi's office.",
+          "meaning": {
+            "ja": "アシスタントがエミさんの会社に行く",
+            "ms": "Penolong memandu ke pejabat Emi."
+          }
+        },
+        {
+          "text": "Emi visits the factory.",
+          "meaning": {
+            "ja": "エミさんが工場に行く",
+            "ms": "Emi melawat kilang."
+          }
+        },
+        {
+          "text": "The manager repairs the machine.",
+          "meaning": {
+            "ja": "マネージャーが機械を直す",
+            "ms": "Pengurus membaiki mesin."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

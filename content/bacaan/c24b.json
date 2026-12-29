@@ -233,6 +233,87 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What does Nora say to do first?",
+        "ja": "ノラさんはまず何をするように言いますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Tell the husband",
+          "ja": "夫に話す"
+        },
+        {
+          "ms": "",
+          "en": "Save on payday",
+          "ja": "給料日に貯金する"
+        },
+        {
+          "ms": "",
+          "en": "Pay the bank everything",
+          "ja": "銀行に全部返す"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Why save on payday and not later?",
+        "ja": "なぜ月末ではなく給料日に貯金するのですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Before the money gets spent",
+          "ja": "使ってしまう前にためるため"
+        },
+        {
+          "ms": "",
+          "en": "Because the bank closes early",
+          "ja": "銀行が早く閉まるから"
+        },
+        {
+          "ms": "",
+          "en": "To hide it from the bank",
+          "ja": "銀行にかくすため"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "",
+        "en": "Why is saving at two per cent no use here?",
+        "ja": "なぜ二パーセントで貯金しても意味がないのですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The debt costs far more",
+          "ja": "借金の利子のほうがずっと高いから"
+        },
+        {
+          "ms": "",
+          "en": "Two per cent is a secret",
+          "ja": "二パーセントは秘密だから"
+        },
+        {
+          "ms": "",
+          "en": "The salary is too small",
+          "ja": "給料が少なすぎるから"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

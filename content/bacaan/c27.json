@@ -232,6 +232,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What do you do right after you press «Lupa kata laluan»?",
+        "ja": "「Lupa kata laluan」を押したら、次は何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Use the code on your phone",
+          "ja": "電話に来たコードを使う"
+        },
+        {
+          "ms": "",
+          "en": "Call the company",
+          "ja": "会社に電話する"
+        },
+        {
+          "ms": "",
+          "en": "Buy a new phone",
+          "ja": "新しい電話を買う"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "A caller from «the company» asks for your password. What does this page tell you?",
+        "ja": "「会社の者です」と言う人がパスワードを聞いてきました。このページによると?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The caller is not from the company",
+          "ja": "会社の人ではない"
+        },
+        {
+          "ms": "",
+          "en": "Give it if the caller knows your name",
+          "ja": "名前を知っていれば教えてもいい"
+        },
+        {
+          "ms": "",
+          "en": "Ask the caller for a code",
+          "ja": "相手にコードを聞く"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Kononnya untuk kecemasan» shows that the writer ...",
+        "ja": "「Kononnya untuk kecemasan」からわかる書き手の気持ちは?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "does not believe the reason",
+          "ja": "その理由を信じていない"
+        },
+        {
+          "ms": "",
+          "en": "is sure the reason is true",
+          "ja": "その理由は本当だと思っている"
+        },
+        {
+          "ms": "",
+          "en": "has the same problem",
+          "ja": "同じ問題をかかえている"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",
