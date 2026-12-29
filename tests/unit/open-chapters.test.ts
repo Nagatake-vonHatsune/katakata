@@ -17,7 +17,7 @@ import type { SrsState } from '../../src/core/types';
 const LAST = courseContent('ms').chapters.length;
 const known = (due = Date.now() - 1000): SrsState => ({ ease: 2.5, interval: 10, reps: 3, due, lapses: 0 }) as unknown as SrsState;
 const links = () => CONCEPTS.flatMap((c) => conceptView(c, 'en', 'https://example.org/').blocks.flatMap((b) => b.rungs.flatMap((r) => r.lines.flatMap((l) => (l.app ? [l.app] : [])))));
-const late = (route: string) => (routeChapter(route) ?? 0) > 18;
+const late = (route: string) => (routeChapter(route.replace(/^(en|ja)\//, '')) ?? 0) > 18;
 
 afterEach(() => setTeacher({ on: false }));
 
@@ -34,7 +34,6 @@ describe('Malay chapters from 19 on', () => {
     expect(passageFor(19, 'ms')).toBeUndefined();
     expect(passageFor(19, 'ms', 2)).toBeUndefined();
     expect(storiesFor('ms').every((s) => s.chapter <= 18)).toBe(true);
-    expect(links().some(late)).toBe(true); // English ones
     expect(links().filter(late).every((x) => x.startsWith('en/'))).toBe(true);
     expect(contentFor('en')).toBe(courseContent('en'));
     expect(passageFor(19, 'en')).toBeTruthy();

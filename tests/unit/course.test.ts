@@ -187,7 +187,7 @@ describe('the English course', () => {
   it('withCourse gives the course back after it', () => {
     expect(withCourse('en', () => chapterProgress(1).total)).toBe(english.chapters[0].cards.length);
     expect(course).toBe('ms');
-    expect(content).toBe(malay);
+    expect(content).toBe(contentFor('ms'));
   });
 });
 
