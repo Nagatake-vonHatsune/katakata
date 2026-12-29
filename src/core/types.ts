@@ -282,6 +282,31 @@ export interface AppState {
    * and seeded states are unchanged.
    */
   cerita?: Record<string, { best: number; total: number; plays: number; last?: string }>;
+  /**
+   * How the ideas are going (src/core/review.ts): the learner's last answers on each concept, newest last, «1» right and «0» not. Optional:
+   * absent until the first answer. The revision page and the concept ladders read it.
+   */
+  ideas?: Record<string, string>;
+  /** Revision (src/core/kaji.ts): the tests taken, by stretch of chapters: «1-3», «en:1-9». Optional: absent until the first test. */
+  kaji?: Record<string, KajiRecord>;
+  /** What waits in Hanashishou's «Redo my mistakes», from its link (src/core/hslist.ts). Added 29 Dec 2026; absent until then. */
+  hs?: HsList;
+}
+
+/** Hanashishou's weak ideas, as its link named them (src/core/hslist.ts). */
+export interface HsList {
+  at: string;
+  /** «en.tenses.pp_ps»: learnt language, question set, topic. */
+  ideas: string[];
+  /** How many others wait there (scenes, lessons, emails, exam questions). */
+  more: number;
+}
+
+/** The tests of one stretch of chapters: the best result in per cent at each level (1 to 3). */
+export interface KajiRecord {
+  best: Partial<Record<1 | 2 | 3, number>>;
+  plays: number;
+  last?: string;
 }
 
 /** One concept waiting for review. */
@@ -306,12 +331,12 @@ export interface ConceptReview {
   at?: string;
 }
 
-export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'latihan';
+export type MistakeGame = 'kad-mc' | 'kad-recall' | 'susun' | 'reply' | 'cari' | 'laju' | 'nombor' | 'kala' | 'banding' | 'sambung' | 'sifat' | 'latihan' | 'silap';
 
 export interface MistakeEntry {
   /** The item: a card ID, a frame ID, a dialogue line ID, or "nombor:<part>:<right answer>",
    *  or "kala:ms:<part>:<right answer>" (a reply: "kala:ms:<part>:<question> → <answer>"), or the same with "banding:ms:", "sambung:ms:" or "sifat:ms:" (Level 2: "sifat:ms2:", "kala:ms2:", "sambung:ms2:", "banding:ms2:").
-   *  A course drill: "latihan:en:c03a:<sentence>" (chapter 3, step a). */
+   *  A course drill: "latihan:en:c03a:<sentence>" (chapter 3, step a). Jangan Silap!: "silap:ms:ganti-a:<sentence>". */
   id: string;
   game: MistakeGame;
   /** What the learner answered; null = «わからない» or not recalled. */

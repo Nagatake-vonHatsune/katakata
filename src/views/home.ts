@@ -18,6 +18,7 @@ import { teacher } from '../core/teacher';
 import { launcher, teacherMenu, type TeacherNav } from './teacher';
 import { activeSlot, ME } from '../core/slots';
 import { dueConcepts, inCourse } from '../core/review';
+import { kajiRecord, stageStretches, unfinished } from '../core/kaji';
 
 export interface Nav extends TeacherNav {
   go(route: string): void;
@@ -40,6 +41,13 @@ function banners(nav: Nav): HTMLElement[] {
   if (state.settings.backupReminder && hasProgress && daysBetween(last, dayKey()) >= 7)
     out.push(h('div', { class: 'banner' }, h('p', null, t('home.backup_banner')), button(t('home.backup_now'), () => nav.go('rekod'), 'btn btn-small')));
   return out;
+}
+
+/** Three chapters finished and not tested yet: a way into their revision, the latest three first. */
+function kajiPrompt(nav: Nav): HTMLElement | null {
+  if (teacher.on) return null;
+  const x = stageStretches().flatMap((g) => g.list).filter((y) => y.kind === 'block' && !unfinished(y).length && !kajiRecord(y)).pop();
+  return x ? h('button', { class: 'semak-cta kaji-cta', type: 'button', onclick: () => nav.go(`kaji/${x.id}`) }, '🏅 ' + t('kaji.cta', { a: x.chapters[0], b: x.chapters[x.chapters.length - 1] })) : null;
 }
 
 export function renderHome(root: HTMLElement, nav: Nav): void {
@@ -102,6 +110,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
             h('span', { class: 'small cp-status' }, flamesLine(ch)),
           )
         : null,
+      kajiPrompt(nav),
       // Concept review: only when an idea waits, so a learner with none sees Home as before.
       dueConcepts().some(inCourse)
         ? h('button', { class: 'semak-cta', type: 'button', onclick: () => nav.go('semak') }, '🔁 ' + t('home.semak', { n: dueConcepts().filter(inCourse).length }))
@@ -111,6 +120,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         { class: 'modes', 'aria-label': t('home.modes') },
         tile('mode.sedia', 'sedia', '🎒'),
         tile('mode.ulang', 'ulang', '🔁'),
+        tile('mode.kaji', 'kaji', '🏅'),
         hasStories() ? tile('mode.cerita', 'cerita', '📖') : null,
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),

@@ -5,7 +5,8 @@
 // thirty-four steps once (teaching card with its notes and slips, five questions in the step's directions: read, gap, build,
 // fix, answered right; the summary), one wrong answer per pack shows its slip note, a repeat run of a step shares no sentence
 // with the run before, the Sedia Kelas buttons at chapters 1, 2, 3, 5, 8, 9, 13 and 17 (none at chapter 4), the links between Di & di- D
-// and Imbuhan › di-, the Japanese and Malay interfaces, a first-run deep link, and that nothing is written to the learner's record. Phone-size
+// and Imbuhan › di-, the Japanese and Malay interfaces, a first-run deep link, and that the words' review schedule is untouched while a wrong
+// answer reaches the mistake log and concept review. Phone-size
 // screenshots in light and dark go to docs/silap/ (or SILAP_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/silap.cjs
 const { chromium, devices } = require('playwright');
@@ -229,7 +230,11 @@ async function answer(page, wrong = false) {
   }
   assert(['read', 'gap', 'build', 'fix'].every((d) => shotDirs.has(d)), 'all four question kinds met');
   const after = await readState(page);
-  assert(JSON.stringify(after.srs) === JSON.stringify(before.srs) && JSON.stringify(after.mistakes ?? []) === JSON.stringify(before.mistakes ?? []), 'practice only: the review schedule and the mistake log are unchanged');
+  assert(JSON.stringify(after.srs) === JSON.stringify(before.srs), 'practice only: the review schedule of the words is unchanged');
+  // One wrong answer per pack: each is in the mistake log, and its step waits in «Practise again» (the concept review).
+  const packs = Object.keys(STEPS).length;
+  const waiting = Object.keys(after.review ?? {}).filter((c) => c.startsWith('silap:ms:'));
+  assert(after.mistakes.log.length === packs && after.mistakes.log.every((m) => m.game === 'silap') && waiting.length === packs, `the ${packs} wrong answers reach the mistake log and concept review (${waiting.length})`);
 
   // Sedia Kelas buttons: chapter 1 → Salam & Sapaan, chapter 2 → the hub, chapter 3 → Tidak & Bukan, chapter 5 → Ada, Adalah &
   // Ialah, chapter 8 → Penjodoh Bilangan, chapter 9 → Di & di-, chapter 13 → Boleh Perlu Patut, chapter 17 → Cakap & Tulis; none on

@@ -3779,6 +3779,10 @@ body[data-class-run] .teacher-strip {
 .konsep-line { overflow-wrap: anywhere; }
 .konsep-line a { font-weight: 700; }
 .konsep-gap { margin: 0; font-style: italic; }
+.konsep-how { white-space: nowrap; color: var(--muted); }
+.konsep-strong { color: var(--text); }
+.konsep-progress { gap: 6px; margin-bottom: 8px; }
+.konsep-progress p { margin: 0; }
 .konsep-hub-link { margin: 4px 0; }
 .konsep-hub-link a { font-weight: 700; }
 
@@ -3901,6 +3905,61 @@ body:has(> nav > .lesson-chip) { padding-bottom: 4em; }
   display: flex;
   flex-direction: column;
   gap: 2px;
+}
+
+/* Revision tests: the text of a reading question, and the way to practise a part that went wrong. */
+.ujian-text {
+  text-align: left;
+  font-weight: 400;
+}
+.ujian-text p {
+  margin: 0 0 6px;
+}
+.ujian-by-row:has(.ujian-practise) {
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ujian-by-row .ujian-practise {
+  flex: none;
+}
+.ujian-by-row > span {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Revision (src/views/kaji.ts): the stretches of chapters, their levels, and how the words and ideas are going. */
+.kaji-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.kaji-medals {
+  flex: none;
+  letter-spacing: 2px;
+}
+.kaji-closed {
+  border-style: dashed;
+  background: transparent;
+}
+.kaji-levels {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.kaji-about {
+  margin: 0;
+}
+.kaji-rest summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 28px;
+}
+.kaji-verdict-line {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.prompt-hear {
+  display: grid;
+  justify-items: center;
 }
 
 /* The action line (src/views/action.ts): what to do, in bold, with the question under it. */

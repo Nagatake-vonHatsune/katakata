@@ -113,7 +113,8 @@ const CORE = [
   ['home', '#/'], ['sedia', '#/sedia'], ['chapter', '#/sedia/1'], ['chapter-stretch', '#/sedia/1/x'], ['chapter-2', '#/sedia/2'],
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
   ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['jaring-game', '#/jaring/main'], ['jaring-play', '#/jaring/main/5', 'jaring'], ['kedai', '#/kedai'], ['kedai-play', '#/kedai', 'kedai'], ['cakap', '#/cakap'], ['cakap-chapter', '#/cakap/3'], ['cakap-say', '#/cakap/3/ayat', 'cakap'], ['cakap-role', '#/cakap/3/bual', 'cakapRole'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
-  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
+  ['kaji', '#/kaji'], ['kaji-all', '#/kaji/all', 'kaji'], ['kaji-test', '#/kaji/all', 'kajiTest'],
+  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
 ];
@@ -123,7 +124,7 @@ const ALL = [...CORE.filter(([n]) => !TRAINERS.some(([x]) => x === n)), ...TRAIN
 const course = (c) => [
   ['home', `#/${c}`], ['sedia', `#/${c}/sedia`], ['chapter', `#/${c}/sedia/1`], ['today', `#/${c}`, 'session'], ['dialogue', `#/${c}/sedia/1`, 'dialogue'], ['main', `#/${c}/main`], ['susun', `#/${c}/main/susun`, 'susun'],
   ['jaring', `#/${c}/jaring`, 'chip'], ['bacaan', `#/${c}/bacaan/1`, 'bacaan'], ['cerita', `#/${c}/cerita`], ['cerita-story', `#/${c}/cerita/c05`, 'cerita'], ['jaring-play', `#/${c}/jaring/main/5`, 'jaring'], ['kedai-play', `#/${c}/kedai`, 'kedai'], ['cakap-say', `#/${c}/cakap/3/ayat`, 'cakap'], ['cakap-role', `#/${c}/cakap/3/bual`, 'cakapRole'], ['latihan', `#/${c}/latihan`], ['latihan-pack', `#/${c}/latihan/c03`], ['latihan-step', `#/${c}/latihan/c03/a`, 'round'],
-  ['ujian-run', `#/${c}/ujian/20`, 'ujian'], ['rekod', `#/${c}/rekod`],
+  ['ujian-run', `#/${c}/ujian/20`, 'ujian'], ['kaji', `#/${c}/kaji`], ['rekod', `#/${c}/rekod`],
 ];
 
 const TEACHER = [
@@ -131,6 +132,7 @@ const TEACHER = [
   ['lesson-print', '#/pelajaran/4/print'], ['booklet-student', '#/pelajaran/4/print/student'], ['booklet-teacher', '#/pelajaran/4/print/teacher'],
   ['guru', '#/guru'], ['guru-plan', '#/guru/4/plan', 'answers'], ['guru-grammar', '#/guru/4/grammar', 'answers'], ['guru-drills', '#/guru/4/drills', 'answers'], ['guru-listening', '#/guru/1/listening', 'answers'], ['guru-test', '#/guru/4/test', 'answers'],
   ['guru-stage', '#/guru/stage1'], ['guru-stage-test', '#/guru/stage1/test', 'answers'], ['guru-print', '#/guru/4/print/handout'], ['guru-print-test', '#/guru/4/print/test'], ['guru-print-plan', '#/guru/4/print/plan'],
+  ['kaji', '#/kaji'], ['kaji-block', '#/kaji/4-6', 'kaji'], ['kaji-hear', '#/kaji/10-12', 'kajiHear'], ['kaji-test', '#/kaji/4-6', 'kajiTest'],
   ['latihan-step', '#/latihan/c19/a', 'round'], ['guru-course-page', '#/guru/19', 'answers'], ['guru-course-print', '#/guru/19/print/teacher'],
   ['launch-chapter', '#/', 'launch:chapters'], ['launch-nombor', '#/', 'launch:nombor'], ['launch-kala', '#/', 'launch:kala'], ['launch-banding', '#/', 'launch:banding'], ['launch-sambung', '#/', 'launch:sambung'], ['launch-sifat', '#/', 'launch:sifat'],
 ];
@@ -380,6 +382,22 @@ const ACTS = {
     }
     await page.locator('.ujian-results').waitFor({ timeout: 5000 });
     await audit(page, where(`${name}-results`));
+  },
+  /** Revision: a stretch with its lists open, then its mixed practice. */
+  async kaji(page, name, where) {
+    if (await shown(page, '.kaji-rest summary')) await tap(page, '.kaji-rest summary');
+    await audit(page, where(name));
+    await tap(page, '.kaji-start');
+    await play(page, name, where, 60);
+  },
+  /** The same at level 3, where a word is heard and not seen. */
+  async kajiHear(page, name, where) {
+    await tap(page, '.kaji-level[data-level="3"]');
+    await ACTS.kaji(page, name, where);
+  },
+  async kajiTest(page, name, where) {
+    await tap(page, '.kaji-test');
+    await ACTS.ujian(page, name, where);
   },
   async ask(page, name, where) {
     await page.locator('.screen > .row .btn').first().click();

@@ -22,6 +22,7 @@ import { renderSambung } from './views/sambung';
 import { renderSifat } from './views/sifat';
 import { renderSemak } from './views/semak';
 import { renderUjian } from './views/ujian';
+import { renderKaji } from './views/kaji';
 import { hasCourseGuru } from './core/course-guru';
 import { drillPacks } from './core/latihan';
 import { renderSilap } from './views/silap';
@@ -30,6 +31,7 @@ import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { renderTahap3 } from './views/tahap3';
 import { deepLink } from './core/route';
+import { readHsLink } from './core/hslist';
 import { renderChapterClosed, renderCourseClosed } from './views/course';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
@@ -66,7 +68,7 @@ function run(session: Session): void {
   inSession = true;
   void runSession(root, session, () => {
     inSession = false;
-    go('');
+    go(session.back ?? '');
     render();
   });
 }
@@ -134,6 +136,13 @@ function renderRoute(): void {
     const asked = deepLink(location.hash);
     return renderOnboarding(root, () => go(asked));
   }
+  // Hanashishou's link with its weak ideas: kept with the learner, then the plain address, so a reload doesn't take it again.
+  const hs = readHsLink(location.hash);
+  if (hs) {
+    update((s) => void (s.hs = hs));
+    void saveNow();
+    history.replaceState(null, '', '#/semak');
+  }
   // The address says which course: its content goes on screen before anything is drawn. Opening another course's screen moves the
   // learner to it; a Malay trainer opened from the English course only borrows the Malay content.
   const at = readRoute(location.hash.replace(/^#\/?/, '').replace(/\/+$/, ''), savedCourse(state));
@@ -177,6 +186,8 @@ function renderRoute(): void {
       return renderSemak(root, go);
     case 'ujian':
       return renderUjian(root, go, arg);
+    case 'kaji':
+      return renderKaji(root, nav, arg);
     case 'jambatan':
       return renderJambatan(root, go);
     case 'settings':

@@ -1542,6 +1542,14 @@ export function silapPool(step: SilapStep): SilapItem[] {
 }
 /** An item's ID: its question (if any) and its sentence. */
 export const itemId = (it: SilapItem): string => (it.ask ? `${it.ask} ${it.ms}` : it.ms);
+/** The mistake log's name for an item, «silap:ms:ganti-a:<sentence>»; its first three parts are the concept (review.ts). */
+export const silapConcept = (step: SilapStep): string => `silap:ms:${step.pack}-${step.id}`;
+export const silapItem = (step: SilapStep, it: SilapItem): string => `${silapConcept(step)}:${itemId(it)}`;
+/** The step behind a concept («silap:ms:ganti-a»), or undefined for any other. */
+export function conceptSilap(concept: string): SilapStep | undefined {
+  const m = /^silap:ms:(\w+)-(\w+)/.exec(concept);
+  return m ? silapStep(m[1], m[2]) : undefined;
+}
 /** The card's example item. */
 export const exampleItem = (step: SilapStep): SilapItem => silapPool(step).find((it) => it.ms === step.example)!;
 
