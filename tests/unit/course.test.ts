@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { packs } from 'virtual:katakata-content';
 import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../../src/core/bacaan';
 import { activities, buildSlides } from '../../src/core/classroom';
-import { firstStepsUrl, SCENES, sceneUrl } from '../../src/core/bridge';
+import { firstStepsUrl, levelCheckUrl, SCENES, sceneUrl } from '../../src/core/bridge';
 import hsIndex from '../../content/concepts/hanashishou-index.json';
 import { content, contentFor, courseContent, setCourse, withCourse } from '../../src/core/content';
 import { course, COURSES, courseAvailable, readRoute, routeIn, savedCourse, stampCourse } from '../../src/core/course';
@@ -262,6 +262,10 @@ describe('strings that name the language being learnt', () => {
 });
 
 describe('links from the English course to Hanashishou', () => {
+  it('«My record» opens Hanashishou\'s Level Check in the course\'s language, with the way back', () => {
+    expect(levelCheckUrl('ms')).toBe('https://hanashishou.vonhatsune.workers.dev/#/check?target=ms&from=katakata&back=%23%2Frekod');
+    expect(levelCheckUrl('ja')).toBe('https://hanashishou.vonhatsune.workers.dev/#/check?target=ja&from=katakata&back=%23%2Fja%2Frekod');
+  });
   it('every chapter but comparing has a First steps chapter, and the way back is that chapter', () => {
     for (let n = 1; n <= 9; n++) {
       const url = firstStepsUrl(n);
