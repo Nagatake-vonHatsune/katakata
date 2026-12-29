@@ -145,7 +145,7 @@ function play(root: HTMLElement, go: Go): void {
     };
     draw();
     stage.replaceChildren(
-      actionLine('listen', t('kedai.q_pay'), { text: t('kedai.a_pay') }),
+      actionLine('listen', t('kedai.q_pay'), { text: t('kedai.a_pay', { btn: t('kedai.pay') }) }),
       h('div', { class: 'kedai-price' }, h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('bacaan.play_line'), onclick: () => void speak(p.price) }, '🔊'), h('p', { class: 'kedai-order', lang: course }, p.price)),
       box,
       sum,

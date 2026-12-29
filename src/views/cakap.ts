@@ -93,6 +93,7 @@ function sayBox(r: Recorder, l: SayLine, done: () => void): HTMLElement {
     void speak(l.ms);
   };
   const draw = (saying: boolean): void => {
+    note.textContent = '';
     const own = r.has(l.id);
     const main = saying
       ? button('⏹ ' + t('cakap.stop'), () => r.stop(), 'btn btn-wide btn-big cakap-stop')

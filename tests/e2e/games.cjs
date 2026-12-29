@@ -119,6 +119,7 @@ const readState = (page) =>
         assert((await page.locator('.kedai-next').count()) === 0, say('Kedai: ten sen is not enough'));
         await page.locator('.kedai-tray .m10').click();
         assert((await page.locator('.kedai-tray .kedai-money').count()) === 0, say('Kedai: money can be taken back'));
+        assert(!/[{}]/.test(await page.locator('.kedai-play').innerText()), say('Kedai: every slot of the wording is filled'));
       }
       await page.locator('.kedai-help').click();
       await fits(say(`Kedai ${i + 1}, the money`));
