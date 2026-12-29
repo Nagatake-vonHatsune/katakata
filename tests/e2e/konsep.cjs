@@ -165,7 +165,7 @@ const NAMES = {
     assert((await fw.locator('a').count()) === 0 && (await fw.innerText()).startsWith('Hanashishou'), `${ui}: the framework is plain text («${(await fw.innerText()).trim()}»)`);
     // Every back parameter on the page passes Hanashishou's allowlist
     const hrefs = await page.locator('a[data-kind="hs"]').evaluateAll((as) => as.map((a) => a.href));
-    assert(hrefs.length === 12, `${ui}: twelve Hanashishou links on the page (${hrefs.length})`);
+    assert(hrefs.length === 13, `${ui}: thirteen Hanashishou links on the page, one of them Japanese (${hrefs.length})`);
     for (const href of hrefs) {
       const q = new URLSearchParams(href.split('?')[1]);
       assert(/^#\/konsep(\/[A-Za-z0-9_-]{1,40}){1,2}$/.test(q.get('back')) && q.get('from') === 'katakata' && q.get('concept') === 'tense-aspect', `${ui}: ${href.slice(HS.length)}`);
