@@ -6,7 +6,7 @@ import { distractors, type Step } from '../../core/session';
 import { Rating, type Grade } from '../../core/srs';
 import { speak } from '../../core/tts';
 import { add, button, h, shuffle } from '../../core/ui';
-import { chips, contextFor, glossLine, pronunciationTips, sharedLine, wordHeader } from '../../views/widgets';
+import { audioButtons, chips, contextFor, glossLine, pronunciationTips, sharedLine, wordHeader } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
 import { logMistake } from '../../core/mistakes';
 import { actionLine } from '../../views/action';
@@ -33,6 +33,7 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
   const card = content.cards.get(step.cardId)!;
   const lang = getLang();
   const toMalay = step.dir === 'x2ms';
+  const hear = step.dir === 'hear';
   const options = shuffle([card, ...distractors(card)]);
   return new Promise((resolve) => {
     const answer = h('div', { class: 'answer', 'aria-live': 'polite' });
@@ -52,7 +53,7 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
       if (toMalay) void speak(card.term, { cardId: card.id });
       add(answer, 
         h('p', { class: correct ? 'feedback ok' : 'feedback neutral' }, correct ? t('sess.correct') : t('sess.again_later'), badge),
-        toMalay ? wordHeader(card, { kana: false }) : null,
+        toMalay || hear ? wordHeader(card, { kana: false }) : null,
         !toMalay || !correct ? glossLine(card) : null,
         sharedLine(card),
         chips(card),
@@ -70,12 +71,13 @@ function mc(step: Extract<Step, { kind: 'mc' }>, ctx: GameContext): Promise<Step
     }
     const dk = ctx.dontKnow(() => finish(false));
     add(ctx.body, 
-      actionLine('pick', toMalay ? t('sess.choose_malay') : t('sess.choose_meaning')),
-      toMalay ? h('div', { class: 'prompt-gloss' }, gloss(card, lang)) : wordHeader(card, { autoplay: true }),
+      actionLine('pick', hear ? t('kaji.q.hear') : toMalay ? t('sess.choose_malay') : t('sess.choose_meaning')),
+      hear ? h('div', { class: 'prompt-hear' }, audioButtons(card.term, card.id)) : toMalay ? h('div', { class: 'prompt-gloss' }, gloss(card, lang)) : wordHeader(card, { autoplay: true }),
       list,
       dk,
       answer,
     );
+    if (hear) void speak(card.term, { cardId: card.id });
   });
 }
 

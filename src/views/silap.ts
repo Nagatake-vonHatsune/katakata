@@ -1,20 +1,21 @@
 // Jangan Silap! (src/core/silap.ts): the Malay trouble-spot trainers. A hub with the five packs, a screen per pack (its steps),
 // a screen per step (its card: the pattern, an example, notes and the common slips, then Play and a link to more practice), a
 // five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
-// Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). Practice only: nothing is written.
-import { followUp, reviewRound } from '../core/review';
+// Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). A miss goes to concept review; nothing else is recorded.
+import { followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import type { Course } from '../core/course';
 import { currentChapter } from '../core/progress';
 import {
-  SILAP_PACK_ICON, SILAP_PACK_MS, SILAP_PACKS, buildMatches, exampleItem, fillGap, itemId, packChapter, packSteps, silapRound, silapStep,
+  SILAP_PACK_ICON, SILAP_PACK_MS, SILAP_PACKS, buildMatches, exampleItem, fillGap, itemId, packChapter, packSteps, silapItem, silapRound, silapStep,
   type Meaning, type SilapItem, type SilapOption, type SilapPackId, type SilapQuestion, type SilapStep,
 } from '../core/silap';
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { lanjutOpen } from './lanjut';
+import { lessonOpen } from './lesson';
 import { topBar } from './widgets';
 import { actionFor, actionLine } from './action';
 
@@ -47,6 +48,11 @@ const SILAP: SilapTrainer = {
   about: (s) => t(`silap.${s.pack}.${s.id}`),
   note: (s, n) => t(`silap.${s.pack}.${s.id}.note.${n}`),
   slip: (_s, note, w) => t('silap.slip.' + note, { w }),
+  // A miss comes back on «Practise again» with other sentences, as in the other trainers; a class lesson writes nothing (AGENTS rule 9).
+  itemOf: silapItem,
+  answered: (s, it, ok, said) => {
+    if (!lessonOpen()) recordAnswer(ok, { id: silapItem(s, it), game: 'silap', answer: said, right: it.ms });
+  },
 };
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';

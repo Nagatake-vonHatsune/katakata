@@ -123,7 +123,7 @@ const NAMES = {
     await page.goto(BASE + '#/konsep/tense-aspect');
     await page.waitForSelector('.konsep-block');
     assert((await page.locator('.topbar-title').innerText()).includes(NAMES['tense-aspect'][ui]), `${ui}: tense-aspect page is titled «${NAMES['tense-aspect'][ui]}»`);
-    assert((await page.locator('.konsep-block').count()) === 2, `${ui}: one block per language (ms, en)`);
+    assert((await page.locator('.konsep-block').evaluateAll((els) => els.map((e) => e.dataset.lang))).join() === 'ms,en,ja', `${ui}: one block per language (ms, en, ja)`);
     assert((await block('ms').locator('.konsep-block-title').innerText()) === say.ms && (await block('en').locator('.konsep-block-title').innerText()) === say.enName, `${ui}: the blocks are named «${say.ms}» and «${say.enName}»`);
     for (const l of ['ms', 'en']) assert((await block(l).locator('.konsep-rung').count()) === 5, `${ui}: ${l} has rungs A1 to C1`);
     assert((await block('ms').locator('.konsep-level').allInnerTexts()).join() === 'A1,A2,B1,B2,C1', `${ui}: rungs run A1 to C1`);
