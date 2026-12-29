@@ -570,6 +570,18 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 
 - **Spaced review (22 Dec 2026, a pull request; Sam: «what students missed comes back days later»):** a concept fixed by `REVIEW_NEEDED` right answers no longer leaves `state.review`: `noteRight(s, id, now)` schedules spaced checks `SPACING_DAYS` [2, 6, 14] days apart (`step` 1 to 3, `due`, `need` 1, `at` for merges); a right answer on a fresh question once a check is due moves it on, the last one removes it; right answers before `due` do not count; a miss starts it over (`noteMiss` drops `step` and `due`). `dueConcepts(s, now)` lists only what is due (Home's button counts those), `upcomingConcepts` the rest; `#/semak` shows «Coming back later» with the days to each check (`daysUntil`), and Records shows its section while anything waits or is scheduled. `mergeReview` takes the later of `last` and `at`. Tests: `tests/unit/review.test.ts` (schedule, early answers, reset, merge), `tests/e2e/semak.cjs` (screenshots `docs/semak/`).
 
+## More kinds of question (29 Dec 2026, pull requests)
+
+- Drills (`src/core/silap.ts`; the Malay "Jangan Silap!" steps and every English and Japanese drill) ask in three more ways: `judge` (is this sentence right?),
+  `dictate` (hear it, build it from tiles) and `say` (which of three right sentences says this?). The first run of a step keeps the step's own order (`round`);
+  every later run draws one of `TURNS`, so two runs of a step do not feel the same. A dictation never offers a tile that sounds like a right one (`SOUND_SAME`),
+  and shows the meaning on a device with no voice.
+- Malay ⚡ patterns have four sentences each (`content/susun/stretch.json`); none of them has the pattern's decoy as a tile.
+- Reading texts: three deeper questions each (`skill`: main, not, word, refer, order, infer, reason, detail), after the older ones that mostly ask for a detail.
+  A visit asks two of them (`DEEP_ASK`, `visitQuestions`). They hold whatever the slots draw, and the wrong options come from the text or from a likely misreading.
+- `docs/variety.md` opens with a table by kind, and now counts the ⚡ patterns and the English and Japanese patterns, drills and stories too.
+- Five English answer keys were wrong and are corrected (chapters 16b, 17, 17b twice, 18b).
+
 ## Bigger pools (12 Dec 2026, a pull request)
 
 - Measured after fresh rounds (400 seeded runs, back-to-back repeat share): the parts still above 10 % had small pools. Each grew from words placed by its chapter, no ledger rows added.
