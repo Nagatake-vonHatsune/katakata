@@ -486,8 +486,13 @@ const ACTS = {
         if (await shown(page, '.kilat-show')) await tap(page, '.kilat-show');
         if (await shown(page, '.kilat-help')) await tap(page, '.kilat-help');
         await audit(page, where(`${name}-card-${task}-help`));
+        // A mark goes on to the next card, or back to the class after the last one: only a set of cards still needs «back».
+        const more = await shown(page, '.kilat-talk .topbar .pill');
         await tap(page, '.kilat-mark[data-ok=false]');
-        if (await shown(page, '.kilat-talk')) await page.locator('.topbar .icon-btn').first().click();
+        if (more) {
+          await page.locator('.kilat-talk[data-card="1"]').waitFor();
+          await page.locator('.kilat-talk .topbar .icon-btn').first().click();
+        }
         await page.locator('.kilat-run').waitFor();
       }
       if (kind === 'recall' && !seen.has('words')) {
