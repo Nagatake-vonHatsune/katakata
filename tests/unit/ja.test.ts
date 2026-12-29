@@ -91,8 +91,8 @@ describe('the Japanese course', () => {
 
   it('reads 一日 as «one day» after chapter 9, 降 as ふ for rain and snow, and 日 as ひ in «休みの日»', () => {
     // Two chapters teach two readings of the same kanji: 一日 (ついたち, the 1st; いちにち, a day) and 降 (おります, get off; ふります, fall).
-    const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c1*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
-    expect(Object.keys(raw)).toHaveLength(45);
+    const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c[1-9]*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+    expect(Object.keys(raw)).toHaveLength((japanese.chapters.length - 9) * 5);
     for (const [f, text] of Object.entries(raw)) {
       expect(text, f).not.toContain('{一日|ついたち}');
       expect(text, f).not.toMatch(/お\{(兄\|あに|姉\|あね)\}/); // お兄さん is おにいさん, お姉さん is おねえさん

@@ -1,0 +1,2124 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c26",
+  "chapter": 26,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{学校|がっこう}‿と {進路|しんろ}",
+    "ja": "学校と進路",
+    "ms": "Sekolah dan hala tuju"
+  },
+  "can": {
+    "en": "Talk about subjects and exams, say why you chose a course, do an interview, and read signs and school texts.",
+    "ja": "科目や試験について話し、コースを選んだ理由を言い、面接を受けて、学校のお知らせを読むことができます。",
+    "ms": "Bercakap tentang mata pelajaran dan peperiksaan, menyatakan sebab memilih kursus, menghadiri temu duga, dan membaca notis sekolah."
+  },
+  "cards": [
+    {
+      "id": "ja-c26-001",
+      "text": "{教育|きょういく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "education",
+        "ja": "学校などで、人を育てること",
+        "ms": "pendidikan"
+      }
+    },
+    {
+      "id": "ja-c26-002",
+      "text": "クラス",
+      "pos": "noun",
+      "meaning": {
+        "en": "class",
+        "ja": "いっしょに勉強する、学校の一つの組",
+        "ms": "kelas"
+      }
+    },
+    {
+      "id": "ja-c26-003",
+      "text": "テスト",
+      "pos": "noun",
+      "meaning": {
+        "en": "test",
+        "ja": "どのぐらいわかったか調べること",
+        "ms": "ujian"
+      }
+    },
+    {
+      "id": "ja-c26-004",
+      "text": "ページ",
+      "pos": "noun",
+      "meaning": {
+        "en": "page",
+        "ja": "本の、一枚の紙の片方",
+        "ms": "muka surat, halaman"
+      }
+    },
+    {
+      "id": "ja-c26-005",
+      "text": "{大学生|だいがくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "university student",
+        "ja": "大学で勉強している人",
+        "ms": "pelajar universiti"
+      }
+    },
+    {
+      "id": "ja-c26-006",
+      "text": "{留学生|りゅうがくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "overseas student",
+        "ja": "ほかの国へ行って勉強している人",
+        "ms": "pelajar luar negara"
+      }
+    },
+    {
+      "id": "ja-c26-007",
+      "text": "{研究|けんきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "research",
+        "ja": "深く調べて、考えること",
+        "ms": "penyelidikan"
+      },
+      "note": {
+        "en": "Add します: {研究|けんきゅう}します.",
+        "ja": "「{研究|けんきゅう}します」と使います。",
+        "ms": "Tambah します: {研究|けんきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c26-008",
+      "text": "{漫画|まんが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "comic, manga",
+        "ja": "絵と言葉で話を見せる本",
+        "ms": "komik"
+      }
+    },
+    {
+      "id": "ja-c26-009",
+      "text": "{絵|え}",
+      "pos": "noun",
+      "meaning": {
+        "en": "picture, drawing",
+        "ja": "紙などに、色や線でかいたもの",
+        "ms": "lukisan, gambar"
+      }
+    },
+    {
+      "id": "ja-c26-010",
+      "text": "{力|ちから}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strength, power, ability",
+        "ja": "何かをすることができる、もとになるもの",
+        "ms": "tenaga, kekuatan, kebolehan"
+      }
+    },
+    {
+      "id": "ja-c26-011",
+      "text": "{線|せん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "line",
+        "ja": "紙などに引く、長いもの",
+        "ms": "garisan"
+      }
+    },
+    {
+      "id": "ja-c26-012",
+      "text": "{以前|いぜん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "before, formerly",
+        "ja": "「前に」の、かたい言い方",
+        "ms": "dahulu, sebelum ini"
+      }
+    },
+    {
+      "id": "ja-c26-013",
+      "text": "{方向|ほうこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "direction",
+        "ja": "どちらのほうか",
+        "ms": "arah"
+      }
+    },
+    {
+      "id": "ja-c26-014",
+      "text": "グループ",
+      "pos": "noun",
+      "meaning": {
+        "en": "group",
+        "ja": "何人かで集まったもの",
+        "ms": "kumpulan"
+      }
+    },
+    {
+      "id": "ja-c26-015",
+      "text": "コース",
+      "pos": "noun",
+      "meaning": {
+        "en": "course",
+        "ja": "決まった順番で勉強するもの",
+        "ms": "kursus"
+      }
+    },
+    {
+      "id": "ja-c26-016",
+      "text": "センター",
+      "pos": "noun",
+      "meaning": {
+        "en": "centre",
+        "ja": "仕事やサービスの、中心になる建物",
+        "ms": "pusat"
+      }
+    },
+    {
+      "id": "ja-c26-017",
+      "text": "{小学校|しょうがっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "primary school",
+        "ja": "6歳から12歳までの学校",
+        "ms": "sekolah rendah"
+      },
+      "near": [
+        "{高校|こうこう}"
+      ]
+    },
+    {
+      "id": "ja-c26-018",
+      "text": "{高校|こうこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "senior high school",
+        "ja": "15歳から18歳までの学校",
+        "ms": "sekolah menengah atas"
+      },
+      "near": [
+        "{小学校|しょうがっこう}"
+      ]
+    },
+    {
+      "id": "ja-c26-019",
+      "text": "{小学生|しょうがくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "primary school pupil",
+        "ja": "小学校で勉強している子ども",
+        "ms": "murid sekolah rendah"
+      }
+    },
+    {
+      "id": "ja-c26-020",
+      "text": "{大学院|だいがくいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "graduate school",
+        "ja": "大学の後で、もっと研究する所",
+        "ms": "pengajian siswazah"
+      }
+    },
+    {
+      "id": "ja-c26-021",
+      "text": "{幼稚園|ようちえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kindergarten",
+        "ja": "小学校の前に行く所",
+        "ms": "tadika"
+      }
+    },
+    {
+      "id": "ja-c26-022",
+      "text": "{校長|こうちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "head teacher, principal",
+        "ja": "学校の、いちばん上の先生",
+        "ms": "pengetua, guru besar"
+      }
+    },
+    {
+      "id": "ja-c26-023",
+      "text": "{教師|きょうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "teacher (the job)",
+        "ja": "学校で教える仕事の人",
+        "ms": "guru (pekerjaan)"
+      }
+    },
+    {
+      "id": "ja-c26-024",
+      "text": "{教授|きょうじゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "professor",
+        "ja": "大学で教えて、研究する人",
+        "ms": "profesor"
+      }
+    },
+    {
+      "id": "ja-c26-025",
+      "text": "{生徒|せいと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pupil, student (of a school)",
+        "ja": "中学校や高校で勉強している人",
+        "ms": "murid"
+      }
+    },
+    {
+      "id": "ja-c26-026",
+      "text": "{学年|がくねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school year, grade",
+        "ja": "学校の、何年生かということ",
+        "ms": "tahun, tingkatan"
+      }
+    },
+    {
+      "id": "ja-c26-027",
+      "text": "{科目|かもく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "subject (at school)",
+        "ja": "数学や英語など、勉強する内容の一つ",
+        "ms": "mata pelajaran"
+      }
+    },
+    {
+      "id": "ja-c26-028",
+      "text": "{国語|こくご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese (as a school subject), national language",
+        "ja": "日本の学校で勉強する、日本語の科目",
+        "ms": "bahasa kebangsaan (mata pelajaran)"
+      }
+    },
+    {
+      "id": "ja-c26-029",
+      "text": "{数学|すうがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mathematics",
+        "ja": "数や形について考える科目",
+        "ms": "matematik"
+      }
+    },
+    {
+      "id": "ja-c26-030",
+      "text": "{理科|りか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "science (school subject)",
+        "ja": "植物や星や電気などについて習う科目",
+        "ms": "sains (mata pelajaran)"
+      }
+    },
+    {
+      "id": "ja-c26-031",
+      "text": "{歴史|れきし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "history",
+        "ja": "昔から今までにあったこと",
+        "ms": "sejarah"
+      }
+    },
+    {
+      "id": "ja-c26-032",
+      "text": "{地理|ちり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "geography",
+        "ja": "国や山や川、町などについて習う科目",
+        "ms": "geografi"
+      }
+    },
+    {
+      "id": "ja-c26-033",
+      "text": "{科学|かがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "science",
+        "ja": "どうしてそうなるかを、調べて考えること",
+        "ms": "sains"
+      }
+    },
+    {
+      "id": "ja-c26-034",
+      "text": "{化学|かがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chemistry",
+        "ja": "物が何からできているか、調べること",
+        "ms": "kimia"
+      }
+    },
+    {
+      "id": "ja-c26-035",
+      "text": "{物理|ぶつり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "physics",
+        "ja": "物の動きや光や音について調べること",
+        "ms": "fizik"
+      }
+    },
+    {
+      "id": "ja-c26-036",
+      "text": "{体育|たいいく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "PE, physical education",
+        "ja": "学校で運動する科目",
+        "ms": "pendidikan jasmani"
+      }
+    },
+    {
+      "id": "ja-c26-037",
+      "text": "{美術|びじゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "art",
+        "ja": "絵をかいたり、物を作ったりすること",
+        "ms": "seni"
+      }
+    },
+    {
+      "id": "ja-c26-038",
+      "text": "{教科書|きょうかしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "textbook",
+        "ja": "授業で使う本",
+        "ms": "buku teks"
+      }
+    },
+    {
+      "id": "ja-c26-039",
+      "text": "{辞書|じしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dictionary",
+        "ja": "言葉の意味を調べる本",
+        "ms": "kamus"
+      }
+    },
+    {
+      "id": "ja-c26-040",
+      "text": "ノート",
+      "pos": "noun",
+      "meaning": {
+        "en": "notebook",
+        "ja": "授業のことなどを書く物",
+        "ms": "buku nota"
+      }
+    },
+    {
+      "id": "ja-c26-041",
+      "text": "{鉛筆|えんぴつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pencil",
+        "ja": "消せる字を書く、木でできた物",
+        "ms": "pensel"
+      }
+    },
+    {
+      "id": "ja-c26-042",
+      "text": "{黒板|こくばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blackboard",
+        "ja": "教室の前にある、先生が字を書く所",
+        "ms": "papan hitam"
+      }
+    },
+    {
+      "id": "ja-c26-043",
+      "text": "{教室|きょうしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "classroom",
+        "ja": "授業をする部屋",
+        "ms": "bilik darjah"
+      }
+    },
+    {
+      "id": "ja-c26-044",
+      "text": "{図書館|としょかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "library",
+        "ja": "本を読んだり、借りたりする所",
+        "ms": "perpustakaan"
+      }
+    },
+    {
+      "id": "ja-c26-045",
+      "text": "{実験|じっけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "experiment",
+        "ja": "本当にそうなるか、やってみること",
+        "ms": "eksperimen"
+      },
+      "note": {
+        "en": "Add します: {実験|じっけん}します.",
+        "ja": "「{実験|じっけん}します」と使います。",
+        "ms": "Tambah します: {実験|じっけん}します."
+      }
+    },
+    {
+      "id": "ja-c26-046",
+      "text": "{宿題|しゅくだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "homework",
+        "ja": "家でする、学校の勉強",
+        "ms": "kerja rumah (sekolah)"
+      }
+    },
+    {
+      "id": "ja-c26-047",
+      "text": "{課題|かだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "assignment, task",
+        "ja": "しなければならない、大切な問題",
+        "ms": "tugasan"
+      }
+    },
+    {
+      "id": "ja-c26-048",
+      "text": "{論文|ろんぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thesis, academic paper",
+        "ja": "研究したことをまとめた、長い文",
+        "ms": "tesis, kertas penyelidikan"
+      }
+    },
+    {
+      "id": "ja-c26-049",
+      "text": "{作文|さくぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "essay, composition",
+        "ja": "自分の考えなどを書いた文",
+        "ms": "karangan"
+      }
+    },
+    {
+      "id": "ja-c26-050",
+      "text": "{文章|ぶんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "piece of writing",
+        "ja": "いくつかの文で、考えを書いたもの",
+        "ms": "tulisan, petikan"
+      }
+    },
+    {
+      "id": "ja-c26-051",
+      "text": "{発音|はつおん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pronunciation",
+        "ja": "言葉の、音の出し方",
+        "ms": "sebutan"
+      },
+      "note": {
+        "en": "Add します: {発音|はつおん}します.",
+        "ja": "「{発音|はつおん}します」と使います。",
+        "ms": "Tambah します: {発音|はつおん}します."
+      }
+    },
+    {
+      "id": "ja-c26-052",
+      "text": "{復習|ふくしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "review, going over again",
+        "ja": "習ったことを、もう一度勉強すること",
+        "ms": "ulang kaji"
+      },
+      "note": {
+        "en": "Add します: {復習|ふくしゅう}します.",
+        "ja": "「{復習|ふくしゅう}します」と使います。",
+        "ms": "Tambah します: {復習|ふくしゅう}します."
+      },
+      "near": [
+        "{予習|よしゅう}"
+      ]
+    },
+    {
+      "id": "ja-c26-053",
+      "text": "{予習|よしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "preparing (for a lesson)",
+        "ja": "習う前に、自分で見ておくこと",
+        "ms": "persediaan (sebelum kelas)"
+      },
+      "note": {
+        "en": "Add します: {予習|よしゅう}します.",
+        "ja": "「{予習|よしゅう}します」と使います。",
+        "ms": "Tambah します: {予習|よしゅう}します."
+      },
+      "near": [
+        "{復習|ふくしゅう}"
+      ]
+    },
+    {
+      "id": "ja-c26-054",
+      "text": "{成績|せいせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "marks, results",
+        "ja": "テストなどで、どのぐらいよくできたか",
+        "ms": "keputusan, markah"
+      }
+    },
+    {
+      "id": "ja-c26-055",
+      "text": "{点|てん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "point, mark",
+        "ja": "テストの、よくできた数",
+        "ms": "markah; titik"
+      }
+    },
+    {
+      "id": "ja-c26-056",
+      "text": "{入学|にゅうがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "entering a school",
+        "ja": "学校に入ること",
+        "ms": "kemasukan ke sekolah"
+      },
+      "note": {
+        "en": "Add します: {入学|にゅうがく}します.",
+        "ja": "「{入学|にゅうがく}します」と使います。",
+        "ms": "Tambah します: {入学|にゅうがく}します."
+      }
+    },
+    {
+      "id": "ja-c26-057",
+      "text": "{入試|にゅうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "entrance exam",
+        "ja": "学校に入るための試験",
+        "ms": "peperiksaan masuk"
+      }
+    },
+    {
+      "id": "ja-c26-058",
+      "text": "{受験|じゅけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "taking an exam",
+        "ja": "試験を受けること",
+        "ms": "mengambil peperiksaan"
+      },
+      "note": {
+        "en": "Add します: {受験|じゅけん}します.",
+        "ja": "「{受験|じゅけん}します」と使います。",
+        "ms": "Tambah します: {受験|じゅけん}します."
+      }
+    },
+    {
+      "id": "ja-c26-059",
+      "text": "{進学|しんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "going on to further study",
+        "ja": "上の学校へ行くこと",
+        "ms": "melanjutkan pelajaran"
+      },
+      "note": {
+        "en": "Add します: {進学|しんがく}します.",
+        "ja": "「{進学|しんがく}します」と使います。",
+        "ms": "Tambah します: {進学|しんがく}します."
+      }
+    },
+    {
+      "id": "ja-c26-060",
+      "text": "{進路|しんろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's path (after school)",
+        "ja": "学校の後で、どちらへ進むか",
+        "ms": "hala tuju"
+      }
+    },
+    {
+      "id": "ja-c26-061",
+      "text": "{就職|しゅうしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "getting a job",
+        "ja": "会社などに入って、働き始めること",
+        "ms": "mendapat kerja"
+      },
+      "note": {
+        "en": "Add します: {就職|しゅうしょく}します.",
+        "ja": "「{就職|しゅうしょく}します」と使います。",
+        "ms": "Tambah します: {就職|しゅうしょく}します."
+      }
+    },
+    {
+      "id": "ja-c26-062",
+      "text": "{奨学金|しょうがくきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scholarship",
+        "ja": "勉強のために、もらったり借りたりするお金",
+        "ms": "biasiswa"
+      }
+    },
+    {
+      "id": "ja-c26-063",
+      "text": "{学費|がくひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school fees",
+        "ja": "学校に払うお金",
+        "ms": "yuran pengajian"
+      }
+    },
+    {
+      "id": "ja-c26-064",
+      "text": "{資格|しかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "qualification",
+        "ja": "その仕事ができる、というしるし",
+        "ms": "kelayakan"
+      }
+    },
+    {
+      "id": "ja-c26-065",
+      "text": "{知識|ちしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "knowledge",
+        "ja": "知っていること",
+        "ms": "pengetahuan"
+      }
+    },
+    {
+      "id": "ja-c26-066",
+      "text": "{専門|せんもん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "special field",
+        "ja": "その人がいちばんよく知っていること",
+        "ms": "bidang khusus"
+      }
+    },
+    {
+      "id": "ja-c26-067",
+      "text": "{専攻|せんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "major (at university)",
+        "ja": "大学で、深く勉強すること",
+        "ms": "pengkhususan"
+      },
+      "note": {
+        "en": "Add します: {専攻|せんこう}します.",
+        "ja": "「{専攻|せんこう}します」と使います。",
+        "ms": "Tambah します: {専攻|せんこう}します."
+      }
+    },
+    {
+      "id": "ja-c26-068",
+      "text": "{才能|さいのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "talent",
+        "ja": "生まれたときから持っている、いい力",
+        "ms": "bakat"
+      }
+    },
+    {
+      "id": "ja-c26-069",
+      "text": "{努力|どりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "effort",
+        "ja": "目標のために、頑張ること",
+        "ms": "usaha"
+      },
+      "note": {
+        "en": "Add します: {努力|どりょく}します.",
+        "ja": "「{努力|どりょく}します」と使います。",
+        "ms": "Tambah します: {努力|どりょく}します."
+      }
+    },
+    {
+      "id": "ja-c26-070",
+      "text": "{集中|しゅうちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "concentration",
+        "ja": "一つのことだけを考えること",
+        "ms": "tumpuan"
+      },
+      "note": {
+        "en": "Add します: {集中|しゅうちゅう}します.",
+        "ja": "「{集中|しゅうちゅう}します」と使います。",
+        "ms": "Tambah します: {集中|しゅうちゅう}します."
+      }
+    },
+    {
+      "id": "ja-c26-071",
+      "text": "{記憶|きおく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "memory",
+        "ja": "覚えていること",
+        "ms": "ingatan"
+      },
+      "note": {
+        "en": "Add します: {記憶|きおく}します.",
+        "ja": "「{記憶|きおく}します」と使います。",
+        "ms": "Tambah します: {記憶|きおく}します."
+      }
+    },
+    {
+      "id": "ja-c26-072",
+      "text": "{欠席|けっせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "absence",
+        "ja": "授業や会議に出ないこと",
+        "ms": "tidak hadir"
+      },
+      "note": {
+        "en": "Add します: {欠席|けっせき}します.",
+        "ja": "「{欠席|けっせき}します」と使います。",
+        "ms": "Tambah します: {欠席|けっせき}します."
+      },
+      "near": [
+        "{出席|しゅっせき}"
+      ]
+    },
+    {
+      "id": "ja-c26-073",
+      "text": "{出席|しゅっせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "attendance",
+        "ja": "授業や会議に出ること",
+        "ms": "kehadiran"
+      },
+      "note": {
+        "en": "Add します: {出席|しゅっせき}します.",
+        "ja": "「{出席|しゅっせき}します」と使います。",
+        "ms": "Tambah します: {出席|しゅっせき}します."
+      },
+      "near": [
+        "{欠席|けっせき}"
+      ]
+    },
+    {
+      "id": "ja-c26-074",
+      "text": "{遅刻|ちこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being late",
+        "ja": "決まった時間に遅れること",
+        "ms": "lewat"
+      },
+      "note": {
+        "en": "Add します: {遅刻|ちこく}します.",
+        "ja": "「{遅刻|ちこく}します」と使います。",
+        "ms": "Tambah します: {遅刻|ちこく}します."
+      }
+    },
+    {
+      "id": "ja-c26-075",
+      "text": "{優勝|ゆうしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "winning (a competition)",
+        "ja": "大会で、一番になること",
+        "ms": "menjuarai"
+      },
+      "note": {
+        "en": "Add します: {優勝|ゆうしょう}します.",
+        "ja": "「{優勝|ゆうしょう}します」と使います。",
+        "ms": "Tambah します: {優勝|ゆうしょう}します."
+      }
+    },
+    {
+      "id": "ja-c26-076",
+      "text": "{大会|たいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "competition, big event",
+        "ja": "たくさんの人が集まって、一番を決める会",
+        "ms": "pertandingan, perhimpunan besar"
+      }
+    },
+    {
+      "id": "ja-c26-077",
+      "text": "{賞|しょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prize",
+        "ja": "よくできた人がもらうもの",
+        "ms": "hadiah, anugerah"
+      }
+    },
+    {
+      "id": "ja-c26-078",
+      "text": "レベル",
+      "pos": "noun",
+      "meaning": {
+        "en": "level",
+        "ja": "どのぐらい高いか、上手か",
+        "ms": "tahap"
+      }
+    },
+    {
+      "id": "ja-c26-079",
+      "text": "{初級|しょきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "beginner's level",
+        "ja": "始めたばかりの人のレベル",
+        "ms": "tahap asas"
+      },
+      "near": [
+        "{上級|じょうきゅう}"
+      ]
+    },
+    {
+      "id": "ja-c26-080",
+      "text": "{上級|じょうきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "advanced level",
+        "ja": "とてもよくできる人のレベル",
+        "ms": "tahap lanjutan"
+      },
+      "near": [
+        "{初級|しょきゅう}"
+      ]
+    },
+    {
+      "id": "ja-c26-081",
+      "text": "{基礎|きそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "foundation",
+        "ja": "後の勉強の、いちばん下にある大切なこと",
+        "ms": "asas"
+      }
+    },
+    {
+      "id": "ja-c26-082",
+      "text": "{基本|きほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "basics",
+        "ja": "最初に覚える、いちばん大切なこと",
+        "ms": "asas, prinsip utama"
+      }
+    },
+    {
+      "id": "ja-c26-083",
+      "text": "{応用|おうよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "application (of what one knows)",
+        "ja": "習ったことを、別のことに使うこと",
+        "ms": "aplikasi"
+      },
+      "note": {
+        "en": "Add します: {応用|おうよう}します.",
+        "ja": "「{応用|おうよう}します」と使います。",
+        "ms": "Tambah します: {応用|おうよう}します."
+      }
+    },
+    {
+      "id": "ja-c26-084",
+      "text": "{例|れい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "example",
+        "ja": "わかりやすくするために見せるもの",
+        "ms": "contoh"
+      }
+    },
+    {
+      "id": "ja-c26-085",
+      "text": "{正解|せいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "correct answer",
+        "ja": "正しい答え",
+        "ms": "jawapan betul"
+      }
+    },
+    {
+      "id": "ja-c26-086",
+      "text": "{答|こた}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "answer",
+        "ja": "質問や問題に、返すこと",
+        "ms": "jawapan"
+      }
+    },
+    {
+      "id": "ja-c26-087",
+      "text": "{間違|まちが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "mistake",
+        "ja": "正しくないこと",
+        "ms": "kesilapan"
+      }
+    },
+    {
+      "id": "ja-c26-088",
+      "text": "{面接|めんせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "interview",
+        "ja": "会って話して、その人を選ぶこと",
+        "ms": "temu duga"
+      },
+      "note": {
+        "en": "Add します: {面接|めんせつ}します.",
+        "ja": "「{面接|めんせつ}します」と使います。",
+        "ms": "Tambah します: {面接|めんせつ}します."
+      }
+    },
+    {
+      "id": "ja-c26-089",
+      "text": "{緊張|きんちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being nervous, tension",
+        "ja": "大切なことの前に、落ち着かないこと",
+        "ms": "rasa gementar"
+      },
+      "note": {
+        "en": "Add します: {緊張|きんちょう}します.",
+        "ja": "「{緊張|きんちょう}します」と使います。",
+        "ms": "Tambah します: {緊張|きんちょう}します."
+      }
+    },
+    {
+      "id": "ja-c26-090",
+      "text": "{普通|ふつう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ordinary, usual",
+        "ja": "特別ではないこと",
+        "ms": "biasa"
+      }
+    },
+    {
+      "id": "ja-c26-091",
+      "text": "とたん",
+      "pos": "noun",
+      "meaning": {
+        "en": "the very moment (that)",
+        "ja": "「〜した、ちょうどその時に」",
+        "ms": "sebaik sahaja"
+      }
+    },
+    {
+      "id": "ja-c26-092",
+      "text": "{最中|さいちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the middle of (doing)",
+        "ja": "ちょうどしている時",
+        "ms": "sedang, tengah-tengah"
+      }
+    },
+    {
+      "id": "ja-c26-093",
+      "text": "{開|ひら}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "open (a book, a page); hold (a meeting)",
+        "ja": "本やページを見られるようにすること。会を始めること",
+        "ms": "membuka (buku, halaman); mengadakan (mesyuarat)"
+      }
+    },
+    {
+      "id": "ja-c26-094",
+      "text": "{折|お}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "fold; break (a stick)",
+        "ja": "紙などを曲げて、重ねること",
+        "ms": "melipat; mematahkan"
+      }
+    },
+    {
+      "id": "ja-c26-095",
+      "text": "{答|こた}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "answer",
+        "ja": "質問に、返事をすること",
+        "ms": "menjawab"
+      }
+    },
+    {
+      "id": "ja-c26-096",
+      "text": "{間違|まちが}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "make a mistake, be wrong",
+        "ja": "正しくなくなること",
+        "ms": "tersilap, salah"
+      }
+    },
+    {
+      "id": "ja-c26-097",
+      "text": "{目|め}{指|ざ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "aim for",
+        "ja": "「そうなりたい」と思って、頑張ること",
+        "ms": "menyasarkan"
+      }
+    },
+    {
+      "id": "ja-c26-098",
+      "text": "{受|う}かります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass (an exam)",
+        "ja": "試験に合格すること",
+        "ms": "lulus"
+      }
+    },
+    {
+      "id": "ja-c26-099",
+      "text": "{学|まな}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "learn, study",
+        "ja": "知識や大切なことを、自分のものにすること",
+        "ms": "belajar, menimba ilmu"
+      }
+    },
+    {
+      "id": "ja-c26-100",
+      "text": "{教|おそ}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be taught",
+        "ja": "だれかに教えてもらうこと",
+        "ms": "diajar"
+      }
+    },
+    {
+      "id": "ja-c26-101",
+      "text": "{通|かよ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "go regularly (to school, work)",
+        "ja": "学校などに、何度も行くこと",
+        "ms": "berulang-alik ke"
+      }
+    },
+    {
+      "id": "ja-c26-102",
+      "text": "{指|さ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "point at",
+        "ja": "指などで、場所を見せること",
+        "ms": "menunjuk"
+      }
+    },
+    {
+      "id": "ja-c26-103",
+      "text": "{解|と}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "solve",
+        "ja": "考えて、答えを出すこと",
+        "ms": "menyelesaikan (soalan)"
+      }
+    },
+    {
+      "id": "ja-c26-104",
+      "text": "{繰|く}り{返|かえ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "repeat",
+        "ja": "同じことを、何度もすること",
+        "ms": "mengulang"
+      }
+    },
+    {
+      "id": "ja-c26-105",
+      "text": "{写|うつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "copy down; take (a photo)",
+        "ja": "同じように、別の所に書くこと",
+        "ms": "menyalin; mengambil gambar"
+      }
+    },
+    {
+      "id": "ja-c26-106",
+      "text": "{訳|やく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "translate",
+        "ja": "別の国の言葉に変えること",
+        "ms": "menterjemah"
+      }
+    },
+    {
+      "id": "ja-c26-107",
+      "text": "{詳|くわ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "detailed; knowing a lot about",
+        "ja": "細かいところまで、よくわかるようす",
+        "ms": "terperinci; arif"
+      }
+    },
+    {
+      "id": "ja-c26-108",
+      "text": "{易|やさ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "easy",
+        "ja": "難しくないようす",
+        "ms": "mudah"
+      }
+    },
+    {
+      "id": "ja-c26-109",
+      "text": "{得意|とくい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "good at, one's strong point",
+        "ja": "上手で、自信があるようす",
+        "ms": "mahir, handal"
+      },
+      "near": [
+        "{苦手|にがて}"
+      ]
+    },
+    {
+      "id": "ja-c26-110",
+      "text": "{苦手|にがて}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "bad at, not one's thing",
+        "ja": "上手ではなくて、好きじゃないようす",
+        "ms": "lemah (dalam), tidak pandai"
+      },
+      "near": [
+        "{得意|とくい}"
+      ]
+    },
+    {
+      "id": "ja-c26-111",
+      "text": "{熱心|ねっしん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "keen, enthusiastic",
+        "ja": "一つのことを、とても頑張るようす",
+        "ms": "bersemangat, tekun"
+      }
+    },
+    {
+      "id": "ja-c26-112",
+      "text": "{優秀|ゆうしゅう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "excellent",
+        "ja": "とてもよくできるようす",
+        "ms": "cemerlang"
+      }
+    },
+    {
+      "id": "ja-c26-113",
+      "text": "{真剣|しんけん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "serious, in earnest",
+        "ja": "遊びではなくて、本気なようす",
+        "ms": "bersungguh-sungguh"
+      }
+    },
+    {
+      "id": "ja-c26-114",
+      "text": "{平凡|へいぼん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "ordinary, commonplace",
+        "ja": "特別なところがないようす",
+        "ms": "biasa sahaja"
+      }
+    },
+    {
+      "id": "ja-c26-115",
+      "text": "{完全|かんぜん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "complete, perfect",
+        "ja": "足りないところがないようす",
+        "ms": "sempurna, sepenuhnya"
+      }
+    },
+    {
+      "id": "ja-c26-116",
+      "text": "もともと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "originally, from the start",
+        "ja": "最初から、前から",
+        "ms": "pada asalnya"
+      }
+    },
+    {
+      "id": "ja-c26-117",
+      "text": "{一生懸命|いっしょうけんめい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "with all one's might",
+        "ja": "力を全部出して、頑張るようす",
+        "ms": "bersungguh-sungguh"
+      }
+    },
+    {
+      "id": "ja-c26-118",
+      "text": "いよいよ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at last, finally (it is time)",
+        "ja": "待っていた大切な時が来たとき",
+        "ms": "akhirnya (tiba masanya)"
+      }
+    },
+    {
+      "id": "ja-c26-119",
+      "text": "せっかく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "having gone to the trouble",
+        "ja": "時間や力を使ったのだから、と言うとき",
+        "ms": "alang-alang, sudah bersusah payah"
+      }
+    },
+    {
+      "id": "ja-c26-120",
+      "text": "{一層|いっそう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all the more",
+        "ja": "前よりも、もっと",
+        "ms": "lebih lagi"
+      }
+    },
+    {
+      "id": "ja-c26-121",
+      "text": "〜{学|がく}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "-ology, study of …",
+        "ja": "勉強する内容の名前を作る言葉",
+        "ms": "ilmu …"
+      },
+      "forms": [
+        "{経済学|けいざいがく}",
+        "{文学|ぶんがく}"
+      ]
+    },
+    {
+      "id": "ja-c26-122",
+      "text": "〜{力|りょく}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… power, … ability",
+        "ja": "何かができる力",
+        "ms": "daya …, kebolehan …"
+      },
+      "forms": [
+        "{記憶力|きおくりょく}",
+        "{集中力|しゅうちゅうりょく}"
+      ]
+    },
+    {
+      "id": "ja-c26-123",
+      "text": "〜{中|ちゅう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "during …, in the middle of …",
+        "ja": "ちょうどしている間",
+        "ms": "semasa …, sedang …"
+      },
+      "forms": [
+        "{授業中|じゅぎょうちゅう}",
+        "{仕事中|しごとちゅう}",
+        "{会議中|かいぎちゅう}"
+      ]
+    },
+    {
+      "id": "ja-c26-124",
+      "text": "について",
+      "pos": "particle",
+      "meaning": {
+        "en": "about",
+        "ja": "話したり考えたりする内容を言うとき",
+        "ms": "tentang"
+      }
+    },
+    {
+      "id": "ja-c26-125",
+      "text": "に{関|かん}する",
+      "pos": "particle",
+      "meaning": {
+        "en": "concerning, on (the subject of)",
+        "ja": "「について」の、かたい言い方。名詞の前に使う",
+        "ms": "berkenaan"
+      }
+    },
+    {
+      "id": "ja-c26-126",
+      "text": "うえに",
+      "pos": "particle",
+      "meaning": {
+        "en": "besides being …, on top of",
+        "ja": "同じ方向のことを、もう一つ足すとき",
+        "ms": "selain …, malah"
+      }
+    },
+    {
+      "id": "ja-c26-127",
+      "text": "をはじめ",
+      "pos": "particle",
+      "meaning": {
+        "en": "starting with, including",
+        "ja": "いちばんの例を言うとき",
+        "ms": "termasuk, bermula dengan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c26-f01",
+      "pattern": "___な。/ ___ろ。",
+      "sentences": [
+        {
+          "text": "{危|あぶ}ない！ ここ‿に {入|はい}るな。",
+          "meaning": {
+            "en": "Danger! Keep out.",
+            "ja": "実験の部屋のお知らせです",
+            "ms": "Bahaya! Jangan masuk."
+          }
+        },
+        {
+          "text": "{頑張|がんば}れ！ {諦|あきら}めるな！",
+          "meaning": {
+            "en": "Come on! Don't give up!",
+            "ja": "大会で、友だちを応援します",
+            "ms": "Ayuh! Jangan putus asa!"
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿に {廊下|ろうか}‿を {走|はし}るな‿と {言|い}われました。",
+          "meaning": {
+            "en": "The teacher told us not to run in the corridor.",
+            "ja": "小学校の話です",
+            "ms": "Cikgu melarang kami berlari di koridor."
+          }
+        },
+        {
+          "text": "{止|と}まれ‿と {書|か}いて あります。",
+          "meaning": {
+            "en": "It says “Stop”.",
+            "ja": "道にある字を見ました",
+            "ms": "Tertulis “Berhenti”."
+          }
+        },
+        {
+          "text": "テスト‿の {最中|さいちゅう}‿に {話|はな}すな。",
+          "meaning": {
+            "en": "No talking during the test.",
+            "ja": "黒板に書いてあります",
+            "ms": "Jangan bercakap semasa ujian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f02",
+      "pattern": "___について / ___に{関|かん}する ___",
+      "sentences": [
+        {
+          "text": "{進路|しんろ}‿について、{先生|せんせい}‿に {相談|そうだん}しました。",
+          "meaning": {
+            "en": "I talked to my teacher about my path.",
+            "ja": "高校三年生の話です",
+            "ms": "Saya berbincang dengan cikgu tentang hala tuju saya."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {歴史|れきし}‿について {調|しら}べて います。",
+          "meaning": {
+            "en": "I'm reading up on Japanese history.",
+            "ja": "図書館で聞かれました",
+            "ms": "Saya sedang mengkaji sejarah Jepun."
+          }
+        },
+        {
+          "text": "{奨学金|しょうがくきん}‿に{関|かん}する お{知|し}らせ‿が {届|とど}きました。",
+          "meaning": {
+            "en": "A notice about scholarships has come.",
+            "ja": "メールを見ています",
+            "ms": "Notis berkenaan biasiswa sudah sampai."
+          }
+        },
+        {
+          "text": "この コース‿について、{詳|くわ}しく {教|おし}えて ください。",
+          "meaning": {
+            "en": "Please tell me more about this course.",
+            "ja": "受付で聞きます",
+            "ms": "Sila terangkan dengan lebih lanjut tentang kursus ini."
+          }
+        },
+        {
+          "text": "{教育|きょういく}‿に{関|かん}する {本|ほん}‿を {読|よ}みました。",
+          "meaning": {
+            "en": "I read a book on education.",
+            "ja": "研究の準備です",
+            "ms": "Saya membaca buku berkenaan pendidikan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f03",
+      "pattern": "___た とたん、___。",
+      "sentences": [
+        {
+          "text": "{座|すわ}った とたん、{眠|ねむ}く なりました。",
+          "meaning": {
+            "en": "The moment I sat down I got sleepy.",
+            "ja": "授業中のことです",
+            "ms": "Sebaik duduk, saya terus mengantuk."
+          }
+        },
+        {
+          "text": "{問題|もんだい}‿を {見|み}た とたん、{答|こた}え‿を {忘|わす}れました。",
+          "meaning": {
+            "en": "The moment I saw the question, I forgot the answer.",
+            "ja": "入試の日のことです",
+            "ms": "Sebaik melihat soalan, saya terus lupa jawapannya."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿が {出|で}た とたん、みんな {話|はな}し{始|はじ}めました。",
+          "meaning": {
+            "en": "The moment the teacher left, everyone started talking.",
+            "ja": "教室のようすです",
+            "ms": "Sebaik cikgu keluar, semua mula bercakap."
+          }
+        },
+        {
+          "text": "{外|そと}‿に {出|で}た とたん、{雨|あめ}‿が {降|ふ}って {来|き}ました。",
+          "meaning": {
+            "en": "The moment I went outside, it began to rain.",
+            "ja": "傘を忘れました",
+            "ms": "Sebaik saya keluar, hujan turun."
+          }
+        },
+        {
+          "text": "{合格|ごうかく}‿と {聞|き}いた とたん、{母|はは}‿は {泣|な}いて しまいました。",
+          "meaning": {
+            "en": "The moment she heard I had passed, my mother burst into tears.",
+            "ja": "うれしい日の話です",
+            "ms": "Sebaik mendengar saya lulus, ibu terus menangis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f04",
+      "pattern": "___うえに、___。",
+      "sentences": [
+        {
+          "text": "この {学校|がっこう}‿は {学費|がくひ}‿が {安|やす}い うえに、{駅|えき}‿にも {近|ちか}い‿です。",
+          "meaning": {
+            "en": "This school's fees are low, and it's near the station as well.",
+            "ja": "学校をすすめます",
+            "ms": "Yuran sekolah ini murah, malah dekat dengan stesen."
+          }
+        },
+        {
+          "text": "{彼女|かのじょ}‿は {優秀|ゆうしゅう}‿な うえに、とても {熱心|ねっしん}‿です。",
+          "meaning": {
+            "en": "She is excellent, and very keen besides.",
+            "ja": "新しい社員をほめます",
+            "ms": "Dia cemerlang, malah sangat tekun."
+          }
+        },
+        {
+          "text": "{宿題|しゅくだい}‿が {多|おお}い うえに、テスト‿も あります。",
+          "meaning": {
+            "en": "There's a lot of homework, and a test on top of that.",
+            "ja": "今週は大変です",
+            "ms": "Kerja rumah banyak, ujian pun ada."
+          }
+        },
+        {
+          "text": "{漢字|かんじ}‿が {苦手|にがて}‿な うえに、{時間|じかん}‿も {足|た}りませんでした。",
+          "meaning": {
+            "en": "I'm bad at kanji, and I ran short of time as well.",
+            "ja": "試験の後で話します",
+            "ms": "Saya lemah kanji, masa pun tak cukup."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿には、{詳|くわ}しく {教|おし}えて もらった うえに、{辞書|じしょ}‿まで もらいました。",
+          "meaning": {
+            "en": "My teacher taught me in detail and even gave me a dictionary.",
+            "ja": "感謝の気持ちを話します",
+            "ms": "Cikgu mengajar saya dengan terperinci, malah memberi saya kamus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f05",
+      "pattern": "___をはじめ、___。",
+      "sentences": [
+        {
+          "text": "{英語|えいご}‿をはじめ、{五|いつ}つ‿の {科目|かもく}‿を {勉強|べんきょう}して います。",
+          "meaning": {
+            "en": "I study five subjects, English among them.",
+            "ja": "高校の話です",
+            "ms": "Saya belajar lima mata pelajaran, termasuk bahasa Inggeris."
+          }
+        },
+        {
+          "text": "{校長|こうちょう}{先生|せんせい}‿をはじめ、みなさん‿に {感謝|かんしゃ}して います。",
+          "meaning": {
+            "en": "I am grateful to everyone, the principal first of all.",
+            "ja": "卒業の日に言います",
+            "ms": "Saya terhutang budi kepada semua, terutama pengetua."
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿をはじめ、いろいろ‿な {町|まち}‿に センター‿が あります。",
+          "meaning": {
+            "en": "There are centres in Tokyo and many other towns.",
+            "ja": "学校の説明です",
+            "ms": "Ada pusat di Tokyo dan pelbagai bandar lain."
+          }
+        },
+        {
+          "text": "{教科書|きょうかしょ}‿をはじめ、{必要|ひつよう}‿な {物|もの}‿は {学校|がっこう}‿が {準備|じゅんび}します。",
+          "meaning": {
+            "en": "The school provides textbooks and everything else you need.",
+            "ja": "入学の前の説明です",
+            "ms": "Sekolah menyediakan buku teks dan semua keperluan lain."
+          }
+        },
+        {
+          "text": "マレーシア‿をはじめ、アジア‿の {国|くに}‿から {留学生|りゅうがくせい}‿が {来|き}て います。",
+          "meaning": {
+            "en": "Overseas students come from Malaysia and other Asian countries.",
+            "ja": "大学を紹介します",
+            "ms": "Pelajar datang dari Malaysia dan negara Asia lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f06",
+      "pattern": "___ば いいのに。/ ___たら いいのに。",
+      "sentences": [
+        {
+          "text": "もっと {復習|ふくしゅう}すれば いい‿のに。",
+          "meaning": {
+            "en": "You really should review more.",
+            "ja": "弟の成績が悪いです",
+            "ms": "Kenapalah tak ulang kaji lebih."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿に {聞|き}いたら いい‿のに。",
+          "meaning": {
+            "en": "Why don't you ask the teacher?",
+            "ja": "友だちが困っています",
+            "ms": "Apa salahnya tanya cikgu."
+          }
+        },
+        {
+          "text": "{学費|がくひ}‿が もっと {安|やす}ければ いい‿のに。",
+          "meaning": {
+            "en": "I wish the fees were lower.",
+            "ja": "お金のことを心配しています",
+            "ms": "Alangkah baiknya kalau yuran lebih murah."
+          }
+        },
+        {
+          "text": "{夏|なつ}{休|やす}み‿が もっと {長|なが}かったら いい‿のに。",
+          "meaning": {
+            "en": "I wish the summer holiday were longer.",
+            "ja": "八月の終わりです",
+            "ms": "Alangkah baiknya kalau cuti lebih panjang."
+          }
+        },
+        {
+          "text": "わたし‿にも {絵|え}‿の {才能|さいのう}‿が あれば いい‿のに。",
+          "meaning": {
+            "en": "I wish I had a talent for drawing too.",
+            "ja": "友だちの絵を見ています",
+            "ms": "Alangkah baiknya kalau saya pun berbakat melukis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f07",
+      "pattern": "___ちゃ だめ。/ ___なきゃ。",
+      "sentences": [
+        {
+          "text": "{図書館|としょかん}‿で {騒|さわ}いじゃ だめ‿だよ。",
+          "meaning": {
+            "en": "You mustn't make noise in the library.",
+            "ja": "子どもに言います",
+            "ms": "Tak boleh bising di perpustakaan."
+          }
+        },
+        {
+          "text": "{明日|あした} テストだから、もう {寝|ね}なきゃ。",
+          "meaning": {
+            "en": "There's a test tomorrow, so I've got to sleep.",
+            "ja": "夜、友だちと電話しています",
+            "ms": "Esok ujian, saya kena tidur."
+          }
+        },
+        {
+          "text": "{答|こた}え‿を {写|うつ}しちゃ だめ。{自分|じぶん}‿で {考|かんが}えて。",
+          "meaning": {
+            "en": "You can't copy the answer. Think for yourself.",
+            "ja": "宿題の時間です",
+            "ms": "Tak boleh salin jawapan. Fikir sendiri."
+          }
+        },
+        {
+          "text": "{作文|さくぶん}、{今日|きょう} {出|だ}さなきゃ。",
+          "meaning": {
+            "en": "I've got to hand in the essay today.",
+            "ja": "締め切りの日です",
+            "ms": "Karangan kena hantar hari ini."
+          }
+        },
+        {
+          "text": "{遅刻|ちこく}しちゃ だめ‿だよ。{面接|めんせつ}‿なんだから。",
+          "meaning": {
+            "en": "You mustn't be late. It's an interview.",
+            "ja": "弟に注意します",
+            "ms": "Jangan lewat. Ini temu duga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c26-f08",
+      "pattern": "___{最中|さいちゅう}に、___。",
+      "sentences": [
+        {
+          "text": "{試験|しけん}‿の {最中|さいちゅう}‿に、おなか‿が {痛|いた}く なりました。",
+          "meaning": {
+            "en": "In the middle of the exam I got a stomach ache.",
+            "ja": "大変だった日の話です",
+            "ms": "Di tengah-tengah peperiksaan, perut saya sakit."
+          }
+        },
+        {
+          "text": "{発表|はっぴょう}して いる {最中|さいちゅう}‿に、パソコン‿が {止|と}まりました。",
+          "meaning": {
+            "en": "My computer froze in the middle of my presentation.",
+            "ja": "教室でのことです",
+            "ms": "Komputer saya tersangkut semasa saya membentang."
+          }
+        },
+        {
+          "text": "{今|いま}、{考|かんが}えて いる {最中|さいちゅう}‿です。",
+          "meaning": {
+            "en": "I'm just thinking about it now.",
+            "ja": "答えを聞かれました",
+            "ms": "Saya sedang memikirkannya sekarang."
+          }
+        },
+        {
+          "text": "{面接|めんせつ}‿の {最中|さいちゅう}‿に、{名前|なまえ}‿を {忘|わす}れて しまいました。",
+          "meaning": {
+            "en": "In the middle of the interview I forgot the name.",
+            "ja": "緊張した話です",
+            "ms": "Di tengah-tengah temu duga, saya terlupa namanya."
+          }
+        },
+        {
+          "text": "{授業|じゅぎょう}‿の {最中|さいちゅう}‿に、{地震|じしん}‿が ありました。",
+          "meaning": {
+            "en": "There was an earthquake in the middle of the lesson.",
+            "ja": "昨日の話です",
+            "ms": "Gempa bumi berlaku semasa kelas."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Practising for the interview",
+      "ja": "面接の練習",
+      "ms": "Berlatih untuk temu duga"
+    },
+    "lines": [
+      {
+        "id": "ja-c26-s01",
+        "speaker": "{先生|せんせい}",
+        "text": "では、{奨学金|しょうがくきん}‿の {面接|めんせつ}‿の {練習|れんしゅう}‿を {始|はじ}めましょう。まず、{専攻|せんこう}‿について {教|おし}えて ください。",
+        "meaning": {
+          "en": "Let's begin practising for the scholarship interview. First, tell me about your major.",
+          "ms": "Mari kita mulakan latihan temu duga biasiswa. Pertama, ceritakan tentang pengkhususan anda."
+        }
+      },
+      {
+        "id": "ja-c26-s02",
+        "speaker": "アイナ",
+        "text": "はい。{大学|だいがく}‿で {教育|きょういく}‿を {専攻|せんこう}して います。{特|とく}に、{小学校|しょうがっこう}‿の {理科|りか}‿の {教|おし}え{方|かた}‿について {研究|けんきゅう}して います。",
+        "meaning": {
+          "en": "Yes. I'm majoring in education at university. In particular, I'm studying how science is taught in primary schools.",
+          "ms": "Ya. Saya mengkhusus dalam pendidikan. Khususnya, saya mengkaji cara mengajar sains di sekolah rendah."
+        },
+        "wrong": [
+          {
+            "text": "{大学|だいがく}‿で {教育|きょういく}‿を {欠席|けっせき}して います。",
+            "why": {
+              "en": "{欠席|けっせき} is being absent.",
+              "ja": "「欠席」は、授業に出ないことです。",
+              "ms": "{欠席|けっせき} ialah tidak hadir."
+            }
+          },
+          {
+            "text": "{小学校|しょうがっこう}‿の {理科|りか}‿の {教|おし}え{方|かた}‿に {比|くら}べて {研究|けんきゅう}して います。",
+            "why": {
+              "en": "“About” is について.",
+              "ja": "「その内容を」は「について」です。",
+              "ms": "“Tentang” ialah について."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s03",
+        "speaker": "{先生|せんせい}",
+        "text": "どうして {教育|きょういく}‿を {選|えら}んだ‿んですか。",
+        "meaning": {
+          "en": "Why did you choose education?",
+          "ms": "Mengapa anda memilih pendidikan?"
+        },
+        "wrong": [
+          {
+            "text": "どうして {教育|きょういく}‿が {受|う}かった‿んですか。",
+            "why": {
+              "en": "{受|う}かる is to pass an exam.",
+              "ja": "「受かる」は、試験に合格することです。",
+              "ms": "{受|う}かる bermaksud lulus."
+            }
+          },
+          {
+            "text": "どうして {教育|きょういく}‿を {答|こた}えた‿んですか。",
+            "why": {
+              "en": "{答|こた}える is to answer.",
+              "ja": "「答える」は、質問に返事をすることです。",
+              "ms": "{答|こた}える bermaksud menjawab."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s04",
+        "speaker": "アイナ",
+        "text": "{高校|こうこう}‿の とき、とても {熱心|ねっしん}‿な {先生|せんせい}‿に {教|おそ}わった‿からです。{理科|りか}‿が {苦手|にがて}‿だったのに、{先生|せんせい}‿の {実験|じっけん}‿を {見|み}た とたん、{好|す}き‿に なりました。",
+        "meaning": {
+          "en": "Because at high school I was taught by a very keen teacher. I was bad at science, but the moment I saw the teacher's experiment, I came to love it.",
+          "ms": "Kerana di sekolah menengah saya diajar oleh guru yang sangat tekun. Saya lemah sains, tetapi sebaik melihat eksperimennya, saya terus menyukainya."
+        },
+        "wrong": [
+          {
+            "text": "{先生|せんせい}‿の {実験|じっけん}‿を {見|み}る とたん、{好|す}き‿に なりました。",
+            "why": {
+              "en": "とたん follows the た form: {見|み}た とたん.",
+              "ja": "「とたん」の前は「た」の形です。",
+              "ms": "とたん selepas bentuk た: {見|み}た とたん."
+            }
+          },
+          {
+            "text": "{理科|りか}‿が {得意|とくい}‿だったのに、{先生|せんせい}‿の {実験|じっけん}‿を {見|み}た とたん、{好|す}き‿に なりました。",
+            "why": {
+              "en": "のに needs a contrast: {苦手|にがて}だったのに.",
+              "ja": "「のに」は、反対のことをつなぎます。",
+              "ms": "のに perlukan pertentangan: {苦手|にがて}だったのに."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s05",
+        "speaker": "{先生|せんせい}",
+        "text": "いい {話|はなし}‿ですね。{例|れい}‿が {具体的|ぐたいてき}‿な うえに、{気持|きも}ち‿も よく わかります。じゃあ、{将来|しょうらい}‿の {目標|もくひょう}‿は？",
+        "meaning": {
+          "en": "That's a good story. The example is concrete, and your feeling comes across as well. And your goal for the future?",
+          "ms": "Cerita yang bagus. Contohnya konkrit, malah perasaannya terasa. Matlamat masa depan?"
+        },
+        "wrong": [
+          {
+            "text": "{例|れい}‿が {具体的|ぐたいてき} うえに、{気持|きも}ち‿も よく わかります。",
+            "why": {
+              "en": "A な word keeps な: {具体的|ぐたいてき}な うえに.",
+              "ja": "「な」のことばは「〜なうえに」です。",
+              "ms": "Kata な mengekalkan な: {具体的|ぐたいてき}な うえに."
+            }
+          },
+          {
+            "text": "じゃあ、{以前|いぜん}‿の {目標|もくひょう}‿は？",
+            "why": {
+              "en": "{以前|いぜん} is before now.",
+              "ja": "「以前」は、前のことです。",
+              "ms": "{以前|いぜん} ialah dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s06",
+        "speaker": "アイナ",
+        "text": "マレーシア‿の {小学校|しょうがっこう}‿で {教|おし}えながら、えっと… すみません、{忘|わす}れて しまいました。",
+        "meaning": {
+          "en": "To teach at a primary school in Malaysia and, um … I'm sorry, I've forgotten.",
+          "ms": "Mengajar di sekolah rendah di Malaysia sambil, em … maaf, saya terlupa."
+        },
+        "wrong": [
+          {
+            "text": "すみません、{覚|おぼ}えて しまいました。",
+            "why": {
+              "en": "She has lost her words, not learned them.",
+              "ja": "言葉が出て来ません。",
+              "ms": "Dia terlupa, bukan ingat."
+            }
+          },
+          {
+            "text": "マレーシア‿の {小学校|しょうがっこう}‿で {教|おそ}わりながら、えっと…",
+            "why": {
+              "en": "{教|おそ}わる is to be taught. She wants to teach.",
+              "ja": "「教わる」は、教えてもらうことです。",
+              "ms": "{教|おそ}わる bermaksud diajar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s07",
+        "speaker": "{先生|せんせい}",
+        "text": "{大丈夫|だいじょうぶ}。{話|はな}して いる {最中|さいちゅう}‿に {忘|わす}れる こと‿は、だれ‿にでも あります。{慌|あわ}てずに、「{少|すこ}し {考|かんが}えさせて ください」と {言|い}えば いい‿んです。",
+        "meaning": {
+          "en": "It's fine. Anyone can forget in the middle of talking. Don't panic; just say, “Please let me think for a moment.”",
+          "ms": "Tak mengapa. Sesiapa pun boleh terlupa di tengah percakapan. Jangan panik; katakan sahaja “beri saya masa berfikir”."
+        },
+        "wrong": [
+          {
+            "text": "{話|はな}して いる とたん‿に {忘|わす}れる こと‿は、だれ‿にでも あります。",
+            "why": {
+              "en": "“In the middle of” is {最中|さいちゅう}に.",
+              "ja": "「ちょうどしている時」は「最中に」です。",
+              "ms": "“Di tengah-tengah” ialah {最中|さいちゅう}に."
+            }
+          },
+          {
+            "text": "{慌|あわ}てて、{黙|だま}って いれば いい‿んです。",
+            "why": {
+              "en": "Silence and panic do not help in an interview.",
+              "ja": "面接では、黙らないほうがいいです。",
+              "ms": "Diam dan panik tidak membantu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s08",
+        "speaker": "アイナ",
+        "text": "はい。もう{一度|いちど} お{願|ねが}いします。{目標|もくひょう}‿は、{子|こ}ども‿が {自分|じぶん}‿で {考|かんが}える {授業|じゅぎょう}‿を {作|つく}る ことです。その ために、{日本|にほん}‿で {学|まな}びたい‿です。",
+        "meaning": {
+          "en": "Yes. Once more, please. My goal is to create lessons in which children think for themselves. That is why I want to study in Japan.",
+          "ms": "Baik. Sekali lagi. Matlamat saya ialah mencipta pelajaran yang membuat kanak-kanak berfikir sendiri. Sebab itu saya mahu belajar di Jepun."
+        },
+        "wrong": [
+          {
+            "text": "{目標|もくひょう}‿は、{子|こ}ども‿が {答|こた}え‿を {写|うつ}す {授業|じゅぎょう}‿を {作|つく}る ことです。",
+            "why": {
+              "en": "{写|うつ}す is to copy. That is no goal.",
+              "ja": "「写す」は、同じように書くことです。",
+              "ms": "{写|うつ}す bermaksud menyalin."
+            }
+          },
+          {
+            "text": "その とたん、{日本|にほん}‿で {学|まな}びたい‿です。",
+            "why": {
+              "en": "For a purpose: その ために.",
+              "ja": "目的は「そのために」です。",
+              "ms": "Untuk tujuan: その ために."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s09",
+        "speaker": "{先生|せんせい}",
+        "text": "{素晴|すば}らしい。もっと {自信|じしん}‿を {持|も}てば いい‿のに。{成績|せいせき}‿も {優秀|ゆうしゅう}‿なんですから。",
+        "meaning": {
+          "en": "Wonderful. If only you had more confidence! Your marks are excellent, after all.",
+          "ms": "Hebat. Alangkah baiknya kalau lebih yakin! Keputusan anda pun cemerlang."
+        },
+        "wrong": [
+          {
+            "text": "もっと {自信|じしん}‿を {持|も}って いい‿のに。",
+            "why": {
+              "en": "A wish for someone: {持|も}てば いいのに.",
+              "ja": "相手への希望は「〜ばいいのに」です。",
+              "ms": "Harapan untuk orang: {持|も}てば いいのに."
+            }
+          },
+          {
+            "text": "もっと {緊張|きんちょう}すれば いい‿のに。",
+            "why": {
+              "en": "She is nervous enough.",
+              "ja": "もう十分緊張しています。",
+              "ms": "Dia sudah cukup gementar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c26-s10",
+        "speaker": "アイナ",
+        "text": "ありがとうございます。{早|はや}く {帰|かえ}って、もう{一度|いちど} {練習|れんしゅう}しなきゃ。",
+        "meaning": {
+          "en": "Thank you. I must hurry home and practise again.",
+          "ms": "Terima kasih. Saya kena balik cepat dan berlatih lagi."
+        },
+        "wrong": [
+          {
+            "text": "{早|はや}く {帰|かえ}って、もう{一度|いちど} {練習|れんしゅう}しちゃ。",
+            "why": {
+              "en": "“I've got to” is 〜なきゃ.",
+              "ja": "「しなければ」は「〜なきゃ」です。",
+              "ms": "“Kena” ialah 〜なきゃ."
+            }
+          },
+          {
+            "text": "{早|はや}く {帰|かえ}って、もう{一度|いちど} {練習|れんしゅう}するな。",
+            "why": {
+              "en": "That is an order not to practise.",
+              "ja": "練習してはいけない、という意味になります。",
+              "ms": "Itu melarang berlatih."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c26-001",
+      "ja-c26-007",
+      "ja-c26-010",
+      "ja-c26-012",
+      "ja-c26-015",
+      "ja-c26-018",
+      "ja-c26-027",
+      "ja-c26-029",
+      "ja-c26-031",
+      "ja-c26-033",
+      "ja-c26-039",
+      "ja-c26-040",
+      "ja-c26-043",
+      "ja-c26-044",
+      "ja-c26-046",
+      "ja-c26-054",
+      "ja-c26-056",
+      "ja-c26-060",
+      "ja-c26-061",
+      "ja-c26-062",
+      "ja-c26-064",
+      "ja-c26-065",
+      "ja-c26-066",
+      "ja-c26-069",
+      "ja-c26-070",
+      "ja-c26-082",
+      "ja-c26-084",
+      "ja-c26-086",
+      "ja-c26-088",
+      "ja-c26-095",
+      "ja-c26-097",
+      "ja-c26-099",
+      "ja-c26-101",
+      "ja-c26-103",
+      "ja-c26-104",
+      "ja-c26-107",
+      "ja-c26-109",
+      "ja-c26-110",
+      "ja-c26-111",
+      "ja-c26-117",
+      "ja-c26-119",
+      "ja-c26-123",
+      "ja-c26-124",
+      "ja-c26-126"
+    ],
+    "patterns": [
+      "ja-c26-f01",
+      "ja-c26-f02",
+      "ja-c26-f03",
+      "ja-c26-f04",
+      "ja-c26-f06",
+      "ja-c26-f07",
+      "ja-c26-f08"
+    ]
+  }
+}

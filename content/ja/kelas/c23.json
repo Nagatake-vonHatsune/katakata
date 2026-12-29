@@ -1,0 +1,2126 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c23",
+  "chapter": 23,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{旅行|りょこう}‿の トラブル",
+    "ja": "旅行のトラブル",
+    "ms": "Masalah semasa melancong"
+  },
+  "can": {
+    "en": "Report a lost bag or a cancelled flight, follow the polite speech of staff, and tell the story of a trip that went wrong.",
+    "ja": "なくした荷物や欠航のことを伝え、店や空港の人のていねいな言葉を聞いてわかり、大変だった旅行の話をすることができます。",
+    "ms": "Melaporkan beg hilang atau penerbangan yang dibatalkan, memahami bahasa sopan kakitangan, dan menceritakan perjalanan yang tidak lancar."
+  },
+  "cards": [
+    {
+      "id": "ja-c23-001",
+      "text": "{世界|せかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "world",
+        "ja": "地球の、全部の国",
+        "ms": "dunia"
+      }
+    },
+    {
+      "id": "ja-c23-002",
+      "text": "トラブル",
+      "pos": "noun",
+      "meaning": {
+        "en": "trouble, problem",
+        "ja": "困ったこと、うまくいかないこと",
+        "ms": "masalah"
+      }
+    },
+    {
+      "id": "ja-c23-003",
+      "text": "{所|ところ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "place",
+        "ja": "「場所」と同じ意味の、やさしい言葉",
+        "ms": "tempat"
+      }
+    },
+    {
+      "id": "ja-c23-004",
+      "text": "{外国人|がいこくじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "foreigner",
+        "ja": "ほかの国の人",
+        "ms": "orang asing"
+      }
+    },
+    {
+      "id": "ja-c23-005",
+      "text": "アジア",
+      "pos": "noun",
+      "meaning": {
+        "en": "Asia",
+        "ja": "日本やマレーシアがある、広い所",
+        "ms": "Asia"
+      }
+    },
+    {
+      "id": "ja-c23-006",
+      "text": "ヨーロッパ",
+      "pos": "noun",
+      "meaning": {
+        "en": "Europe",
+        "ja": "イギリスやフランスなどがある所",
+        "ms": "Eropah"
+      }
+    },
+    {
+      "id": "ja-c23-007",
+      "text": "アメリカ",
+      "pos": "noun",
+      "meaning": {
+        "en": "the United States, America",
+        "ja": "ニューヨークがある国",
+        "ms": "Amerika"
+      }
+    },
+    {
+      "id": "ja-c23-008",
+      "text": "{星|ほし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "star",
+        "ja": "夜、空で光るもの",
+        "ms": "bintang"
+      }
+    },
+    {
+      "id": "ja-c23-009",
+      "text": "{島|しま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "island",
+        "ja": "まわりが海の、小さい所",
+        "ms": "pulau"
+      }
+    },
+    {
+      "id": "ja-c23-010",
+      "text": "{海岸|かいがん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seashore, coast",
+        "ja": "海と、海ではない所の間",
+        "ms": "pantai"
+      }
+    },
+    {
+      "id": "ja-c23-011",
+      "text": "{出来事|できごと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "event, happening",
+        "ja": "起きたこと",
+        "ms": "peristiwa"
+      }
+    },
+    {
+      "id": "ja-c23-012",
+      "text": "{航空券|こうくうけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plane ticket",
+        "ja": "飛行機に乗るための切符",
+        "ms": "tiket kapal terbang"
+      }
+    },
+    {
+      "id": "ja-c23-013",
+      "text": "{搭乗|とうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "boarding (a plane)",
+        "ja": "飛行機に乗ること",
+        "ms": "menaiki pesawat"
+      },
+      "note": {
+        "en": "Add します: {搭乗|とうじょう}します.",
+        "ja": "「{搭乗|とうじょう}します」と使います。",
+        "ms": "Tambah します: {搭乗|とうじょう}します."
+      }
+    },
+    {
+      "id": "ja-c23-014",
+      "text": "{出発|しゅっぱつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "departure",
+        "ja": "そこを出て、行くこと",
+        "ms": "bertolak"
+      },
+      "note": {
+        "en": "Add します: {出発|しゅっぱつ}します.",
+        "ja": "「{出発|しゅっぱつ}します」と使います。",
+        "ms": "Tambah します: {出発|しゅっぱつ}します."
+      },
+      "near": [
+        "{到着|とうちゃく}"
+      ]
+    },
+    {
+      "id": "ja-c23-015",
+      "text": "{到着|とうちゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "arrival",
+        "ja": "そこに着くこと",
+        "ms": "tiba"
+      },
+      "note": {
+        "en": "Add します: {到着|とうちゃく}します.",
+        "ja": "「{到着|とうちゃく}します」と使います。",
+        "ms": "Tambah します: {到着|とうちゃく}します."
+      },
+      "near": [
+        "{出発|しゅっぱつ}"
+      ]
+    },
+    {
+      "id": "ja-c23-016",
+      "text": "{便|びん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flight, service",
+        "ja": "飛行機や船の、一回一回",
+        "ms": "penerbangan"
+      }
+    },
+    {
+      "id": "ja-c23-017",
+      "text": "{欠航|けっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cancellation (of a flight or ferry)",
+        "ja": "飛行機や船が出ないこと",
+        "ms": "pembatalan (penerbangan, feri)"
+      },
+      "note": {
+        "en": "Add します: {欠航|けっこう}します.",
+        "ja": "「{欠航|けっこう}します」と使います。",
+        "ms": "Tambah します: {欠航|けっこう}します."
+      }
+    },
+    {
+      "id": "ja-c23-018",
+      "text": "{直行便|ちょっこうびん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "direct flight",
+        "ja": "途中で止まらないで行く飛行機",
+        "ms": "penerbangan terus"
+      }
+    },
+    {
+      "id": "ja-c23-019",
+      "text": "{乗|の}り{継|つ}ぎ",
+      "pos": "noun",
+      "meaning": {
+        "en": "connection, transit",
+        "ja": "途中で、別の飛行機に乗ること",
+        "ms": "transit, tukar pesawat"
+      }
+    },
+    {
+      "id": "ja-c23-020",
+      "text": "{乗客|じょうきゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "passenger",
+        "ja": "電車や飛行機に乗っている人",
+        "ms": "penumpang"
+      }
+    },
+    {
+      "id": "ja-c23-021",
+      "text": "{座席|ざせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seat",
+        "ja": "飛行機などの、座る所",
+        "ms": "tempat duduk"
+      }
+    },
+    {
+      "id": "ja-c23-022",
+      "text": "{通路側|つうろがわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "aisle side",
+        "ja": "歩く所に近い席",
+        "ms": "sebelah lorong"
+      },
+      "near": [
+        "{窓側|まどがわ}"
+      ]
+    },
+    {
+      "id": "ja-c23-023",
+      "text": "{窓側|まどがわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "window side",
+        "ja": "窓に近い席",
+        "ms": "sebelah tingkap"
+      },
+      "near": [
+        "{通路側|つうろがわ}"
+      ]
+    },
+    {
+      "id": "ja-c23-024",
+      "text": "{税関|ぜいかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "customs",
+        "ja": "外国から持って来た荷物を調べる所",
+        "ms": "kastam"
+      }
+    },
+    {
+      "id": "ja-c23-025",
+      "text": "{入国|にゅうこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "entering a country",
+        "ja": "ほかの国に入ること",
+        "ms": "masuk ke sesebuah negara"
+      },
+      "note": {
+        "en": "Add します: {入国|にゅうこく}します.",
+        "ja": "「{入国|にゅうこく}します」と使います。",
+        "ms": "Tambah します: {入国|にゅうこく}します."
+      },
+      "near": [
+        "{出国|しゅっこく}"
+      ]
+    },
+    {
+      "id": "ja-c23-026",
+      "text": "{出国|しゅっこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving a country",
+        "ja": "国を出ること",
+        "ms": "keluar dari sesebuah negara"
+      },
+      "note": {
+        "en": "Add します: {出国|しゅっこく}します.",
+        "ja": "「{出国|しゅっこく}します」と使います。",
+        "ms": "Tambah します: {出国|しゅっこく}します."
+      },
+      "near": [
+        "{入国|にゅうこく}"
+      ]
+    },
+    {
+      "id": "ja-c23-027",
+      "text": "パスポート",
+      "pos": "noun",
+      "meaning": {
+        "en": "passport",
+        "ja": "外国へ行くときに必要な、小さい本",
+        "ms": "pasport"
+      }
+    },
+    {
+      "id": "ja-c23-028",
+      "text": "ビザ",
+      "pos": "noun",
+      "meaning": {
+        "en": "visa",
+        "ja": "その国に入ってもいい、というしるし",
+        "ms": "visa"
+      }
+    },
+    {
+      "id": "ja-c23-029",
+      "text": "{滞在|たいざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stay",
+        "ja": "ほかの所に、しばらくいること",
+        "ms": "penginapan, menetap sementara"
+      },
+      "note": {
+        "en": "Add します: {滞在|たいざい}します.",
+        "ja": "「{滞在|たいざい}します」と使います。",
+        "ms": "Tambah します: {滞在|たいざい}します."
+      }
+    },
+    {
+      "id": "ja-c23-030",
+      "text": "{行|い}き{先|さき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "destination",
+        "ja": "これから行く所",
+        "ms": "destinasi"
+      }
+    },
+    {
+      "id": "ja-c23-031",
+      "text": "スーツケース",
+      "pos": "noun",
+      "meaning": {
+        "en": "suitcase",
+        "ja": "旅行の荷物を入れる、大きいかばん",
+        "ms": "bagasi beroda, beg pakaian"
+      }
+    },
+    {
+      "id": "ja-c23-032",
+      "text": "{貴重品|きちょうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "valuables",
+        "ja": "お金やパスポートなど、大切な物",
+        "ms": "barang berharga"
+      }
+    },
+    {
+      "id": "ja-c23-033",
+      "text": "{紛失|ふんしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "loss (formal)",
+        "ja": "物をなくすこと。書類の言葉",
+        "ms": "kehilangan (rasmi)"
+      },
+      "note": {
+        "en": "Add します: {紛失|ふんしつ}します.",
+        "ja": "「{紛失|ふんしつ}します」と使います。",
+        "ms": "Tambah します: {紛失|ふんしつ}します."
+      }
+    },
+    {
+      "id": "ja-c23-034",
+      "text": "{届|とどけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "notification, report (form)",
+        "ja": "役所などに出す紙",
+        "ms": "borang laporan"
+      }
+    },
+    {
+      "id": "ja-c23-035",
+      "text": "{盗難|とうなん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "theft (formal)",
+        "ja": "物を盗まれること。書類の言葉",
+        "ms": "kecurian"
+      }
+    },
+    {
+      "id": "ja-c23-036",
+      "text": "すり",
+      "pos": "noun",
+      "meaning": {
+        "en": "pickpocket",
+        "ja": "人のかばんから、財布などを盗む人",
+        "ms": "penyeluk saku"
+      }
+    },
+    {
+      "id": "ja-c23-037",
+      "text": "{大使館|たいしかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "embassy",
+        "ja": "外国にある、自分の国の仕事をする所",
+        "ms": "kedutaan"
+      }
+    },
+    {
+      "id": "ja-c23-038",
+      "text": "{時差|じさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time difference",
+        "ja": "国と国の、時間の違い",
+        "ms": "perbezaan waktu"
+      }
+    },
+    {
+      "id": "ja-c23-039",
+      "text": "{海外|かいがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "overseas, abroad",
+        "ja": "日本の外の国",
+        "ms": "luar negara"
+      }
+    },
+    {
+      "id": "ja-c23-040",
+      "text": "ツアー",
+      "pos": "noun",
+      "meaning": {
+        "en": "tour",
+        "ja": "会社が計画した、みんなで行く旅行",
+        "ms": "lawatan berpakej"
+      }
+    },
+    {
+      "id": "ja-c23-041",
+      "text": "{団体|だんたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "group",
+        "ja": "いっしょに何かをする、たくさんの人",
+        "ms": "kumpulan"
+      },
+      "near": [
+        "{個人|こじん}"
+      ]
+    },
+    {
+      "id": "ja-c23-042",
+      "text": "{個人|こじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "individual",
+        "ja": "一人一人の人",
+        "ms": "individu"
+      },
+      "near": [
+        "{団体|だんたい}"
+      ]
+    },
+    {
+      "id": "ja-c23-043",
+      "text": "{観光|かんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sightseeing",
+        "ja": "きれいな所や有名な所を見ること",
+        "ms": "melancong, bersiar-siar"
+      },
+      "note": {
+        "en": "Add します: {観光|かんこう}します.",
+        "ja": "「{観光|かんこう}します」と使います。",
+        "ms": "Tambah します: {観光|かんこう}します."
+      }
+    },
+    {
+      "id": "ja-c23-044",
+      "text": "{名所|めいしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "famous sight",
+        "ja": "たくさんの人が見に来る、有名な所",
+        "ms": "tempat terkenal"
+      }
+    },
+    {
+      "id": "ja-c23-045",
+      "text": "ガイド",
+      "pos": "noun",
+      "meaning": {
+        "en": "guide",
+        "ja": "旅行の人に、町を説明する人",
+        "ms": "pemandu pelancong"
+      }
+    },
+    {
+      "id": "ja-c23-046",
+      "text": "ガイドブック",
+      "pos": "noun",
+      "meaning": {
+        "en": "guidebook",
+        "ja": "旅行のことが書いてある本",
+        "ms": "buku panduan"
+      }
+    },
+    {
+      "id": "ja-c23-047",
+      "text": "{案内|あんない}",
+      "pos": "noun",
+      "meaning": {
+        "en": "showing the way, information",
+        "ja": "場所や、することを教えること",
+        "ms": "tunjuk arah, panduan"
+      },
+      "note": {
+        "en": "Add します: {案内|あんない}します.",
+        "ja": "「{案内|あんない}します」と使います。",
+        "ms": "Tambah します: {案内|あんない}します."
+      }
+    },
+    {
+      "id": "ja-c23-048",
+      "text": "{旅館|りょかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese inn",
+        "ja": "和室に泊まって、ご飯も出る所",
+        "ms": "rumah tumpangan gaya Jepun"
+      }
+    },
+    {
+      "id": "ja-c23-049",
+      "text": "{民宿|みんしゅく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "family-run guest house",
+        "ja": "普通の家のような、小さい泊まる所",
+        "ms": "inap desa"
+      }
+    },
+    {
+      "id": "ja-c23-050",
+      "text": "{宿泊|しゅくはく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "staying overnight (formal)",
+        "ja": "泊まること。書類の言葉",
+        "ms": "menginap (rasmi)"
+      },
+      "note": {
+        "en": "Add します: {宿泊|しゅくはく}します.",
+        "ja": "「{宿泊|しゅくはく}します」と使います。",
+        "ms": "Tambah します: {宿泊|しゅくはく}します."
+      }
+    },
+    {
+      "id": "ja-c23-051",
+      "text": "{満席|まんせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fully booked, no seats left",
+        "ja": "空いている席がないこと",
+        "ms": "penuh (tempat duduk)"
+      },
+      "near": [
+        "{空席|くうせき}"
+      ]
+    },
+    {
+      "id": "ja-c23-052",
+      "text": "{空席|くうせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vacant seat",
+        "ja": "だれも座っていない席",
+        "ms": "tempat duduk kosong"
+      },
+      "near": [
+        "{満席|まんせき}"
+      ]
+    },
+    {
+      "id": "ja-c23-053",
+      "text": "キャンセル",
+      "pos": "noun",
+      "meaning": {
+        "en": "cancellation",
+        "ja": "予約をやめること",
+        "ms": "pembatalan"
+      },
+      "note": {
+        "en": "Add します: キャンセルします.",
+        "ja": "「キャンセルします」と使います。",
+        "ms": "Tambah します: キャンセルします."
+      }
+    },
+    {
+      "id": "ja-c23-054",
+      "text": "{払|はら}い{戻|もど}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "refund",
+        "ja": "払ったお金が、返ってくること",
+        "ms": "bayaran balik"
+      }
+    },
+    {
+      "id": "ja-c23-055",
+      "text": "{手続|てつづ}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "procedure, formalities",
+        "ja": "書類を出すなど、しなければならないこと",
+        "ms": "prosedur, urusan"
+      }
+    },
+    {
+      "id": "ja-c23-056",
+      "text": "{証明書|しょうめいしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "certificate",
+        "ja": "「本当です」と書いてある紙",
+        "ms": "sijil, surat pengesahan"
+      }
+    },
+    {
+      "id": "ja-c23-057",
+      "text": "{身分|みぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "identity, status",
+        "ja": "その人がだれか、何をしているか",
+        "ms": "identiti, status"
+      }
+    },
+    {
+      "id": "ja-c23-058",
+      "text": "{保険|ほけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "insurance",
+        "ja": "病気や事故のとき、お金が出るもの",
+        "ms": "insurans"
+      }
+    },
+    {
+      "id": "ja-c23-059",
+      "text": "{弁償|べんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paying for damage",
+        "ja": "壊した物やなくした物のお金を払うこと",
+        "ms": "membayar ganti rugi"
+      },
+      "note": {
+        "en": "Add します: {弁償|べんしょう}します.",
+        "ja": "「{弁償|べんしょう}します」と使います。",
+        "ms": "Tambah します: {弁償|べんしょう}します."
+      }
+    },
+    {
+      "id": "ja-c23-060",
+      "text": "{運賃|うんちん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fare",
+        "ja": "電車やバスに乗るためのお金",
+        "ms": "tambang"
+      }
+    },
+    {
+      "id": "ja-c23-061",
+      "text": "{往復|おうふく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "return trip, round trip",
+        "ja": "行って、帰ること",
+        "ms": "pergi balik"
+      },
+      "note": {
+        "en": "Add します: {往復|おうふく}します.",
+        "ja": "「{往復|おうふく}します」と使います。",
+        "ms": "Tambah します: {往復|おうふく}します."
+      },
+      "near": [
+        "{片道|かたみち}"
+      ]
+    },
+    {
+      "id": "ja-c23-062",
+      "text": "{片道|かたみち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one way",
+        "ja": "行くだけ、帰るだけ",
+        "ms": "sehala"
+      },
+      "near": [
+        "{往復|おうふく}"
+      ]
+    },
+    {
+      "id": "ja-c23-063",
+      "text": "{終点|しゅうてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last stop, terminus",
+        "ja": "バスや電車の、最後の駅",
+        "ms": "perhentian terakhir"
+      }
+    },
+    {
+      "id": "ja-c23-064",
+      "text": "{船|ふね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ship, boat",
+        "ja": "海や川を行く乗り物",
+        "ms": "kapal"
+      }
+    },
+    {
+      "id": "ja-c23-065",
+      "text": "{港|みなと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "port, harbour",
+        "ja": "船が着く所",
+        "ms": "pelabuhan"
+      }
+    },
+    {
+      "id": "ja-c23-066",
+      "text": "{渋滞|じゅうたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "traffic jam",
+        "ja": "車が多くて、なかなか進まないこと",
+        "ms": "kesesakan jalan raya"
+      },
+      "note": {
+        "en": "Add します: {渋滞|じゅうたい}します.",
+        "ja": "「{渋滞|じゅうたい}します」と使います。",
+        "ms": "Tambah します: {渋滞|じゅうたい}します."
+      }
+    },
+    {
+      "id": "ja-c23-067",
+      "text": "パンク",
+      "pos": "noun",
+      "meaning": {
+        "en": "flat tyre",
+        "ja": "車や自転車のタイヤから、空気が出てしまうこと",
+        "ms": "tayar pancit"
+      },
+      "note": {
+        "en": "Add します: パンクします.",
+        "ja": "「パンクします」と使います。",
+        "ms": "Tambah します: パンクします."
+      }
+    },
+    {
+      "id": "ja-c23-068",
+      "text": "ガソリン",
+      "pos": "noun",
+      "meaning": {
+        "en": "petrol",
+        "ja": "車を動かすための油",
+        "ms": "petrol"
+      }
+    },
+    {
+      "id": "ja-c23-069",
+      "text": "{動物園|どうぶつえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "zoo",
+        "ja": "いろいろな動物が見られる所",
+        "ms": "zoo"
+      }
+    },
+    {
+      "id": "ja-c23-070",
+      "text": "{美術館|びじゅつかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "art museum",
+        "ja": "絵などを見せる所",
+        "ms": "muzium seni"
+      }
+    },
+    {
+      "id": "ja-c23-071",
+      "text": "お{城|しろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "castle",
+        "ja": "昔、強い人が住んだ、大きい建物",
+        "ms": "istana, kubu"
+      }
+    },
+    {
+      "id": "ja-c23-072",
+      "text": "お{寺|てら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Buddhist temple",
+        "ja": "お坊さんがいる、古い建物",
+        "ms": "tokong Buddha"
+      }
+    },
+    {
+      "id": "ja-c23-073",
+      "text": "{神社|じんじゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Shinto shrine",
+        "ja": "赤い門がある、お祈りをする所",
+        "ms": "tokong Shinto"
+      }
+    },
+    {
+      "id": "ja-c23-074",
+      "text": "{思|おも}い{出|で}",
+      "pos": "noun",
+      "meaning": {
+        "en": "memory",
+        "ja": "忘れられない、昔のこと",
+        "ms": "kenangan"
+      }
+    },
+    {
+      "id": "ja-c23-075",
+      "text": "{嵐|あらし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "storm",
+        "ja": "雨と風が、とても強い天気",
+        "ms": "ribut"
+      }
+    },
+    {
+      "id": "ja-c23-076",
+      "text": "〜{券|けん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… ticket",
+        "ja": "何かをするための、小さい紙",
+        "ms": "tiket …"
+      },
+      "forms": [
+        "{搭乗券|とうじょうけん}",
+        "{乗車券|じょうしゃけん}"
+      ]
+    },
+    {
+      "id": "ja-c23-077",
+      "text": "〜{客|きゃく}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… guest, … customer",
+        "ja": "お客さんを表す言葉",
+        "ms": "tetamu …, pelanggan …"
+      },
+      "forms": [
+        "{観光客|かんこうきゃく}",
+        "{宿泊客|しゅくはくきゃく}"
+      ]
+    },
+    {
+      "id": "ja-c23-078",
+      "text": "〜{地|ち}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… place, … spot",
+        "ja": "場所を表す言葉",
+        "ms": "tempat …"
+      },
+      "forms": [
+        "{観光地|かんこうち}",
+        "{目的地|もくてきち}"
+      ]
+    },
+    {
+      "id": "ja-c23-079",
+      "text": "〜{線|せん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… line, … route",
+        "ja": "電車や飛行機の道の名前",
+        "ms": "laluan …"
+      },
+      "forms": [
+        "{国際線|こくさいせん}",
+        "{国内線|こくないせん}"
+      ]
+    },
+    {
+      "id": "ja-c23-080",
+      "text": "でございます",
+      "pos": "copula",
+      "meaning": {
+        "en": "is, am, are (very polite, staff to guests)",
+        "ja": "「です」の、とてもていねいな言い方",
+        "ms": "ialah (sangat sopan, kakitangan kepada tetamu)"
+      },
+      "note": {
+        "en": "Shops and announcements use it. Guests just say です.",
+        "ja": "店や放送で使います。お客さんは「です」でいいです。",
+        "ms": "Digunakan oleh kedai dan pengumuman. Tetamu cukup berkata です."
+      }
+    },
+    {
+      "id": "ja-c23-081",
+      "text": "ございます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be, have (very polite, staff to guests)",
+        "ja": "「あります」の、とてもていねいな言い方",
+        "ms": "ada (sangat sopan, kakitangan kepada tetamu)"
+      },
+      "forms": [
+        "ございません",
+        "ございました"
+      ]
+    },
+    {
+      "id": "ja-c23-082",
+      "text": "{申|もう}し{訳|わけ}ございません",
+      "pos": "phrase",
+      "meaning": {
+        "en": "we are very sorry (staff to guests)",
+        "ja": "「申し訳ありません」の、とてもていねいな言い方",
+        "ms": "kami memohon maaf (kakitangan kepada tetamu)"
+      }
+    },
+    {
+      "id": "ja-c23-083",
+      "text": "{飛|と}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fly",
+        "ja": "空を行くこと",
+        "ms": "terbang"
+      }
+    },
+    {
+      "id": "ja-c23-084",
+      "text": "{釣|つ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "fish, catch (a fish)",
+        "ja": "魚を取ること",
+        "ms": "memancing"
+      }
+    },
+    {
+      "id": "ja-c23-085",
+      "text": "{戻|もど}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "put back, return",
+        "ja": "元の所に置くこと",
+        "ms": "memulangkan ke tempat asal"
+      }
+    },
+    {
+      "id": "ja-c23-086",
+      "text": "{離|はな}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave, move away from",
+        "ja": "そこから遠くへ行くこと",
+        "ms": "menjauhi, meninggalkan"
+      }
+    },
+    {
+      "id": "ja-c23-087",
+      "text": "{向|む}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "point, turn (towards)",
+        "ja": "そちらのほうに向くようにすること",
+        "ms": "menghalakan"
+      }
+    },
+    {
+      "id": "ja-c23-088",
+      "text": "{乗|の}り{遅|おく}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "miss (a train, a flight)",
+        "ja": "遅れて、乗れないこと",
+        "ms": "tertinggal (tren, pesawat)"
+      }
+    },
+    {
+      "id": "ja-c23-089",
+      "text": "{降|お}ろします",
+      "pos": "verb",
+      "meaning": {
+        "en": "take down, let off",
+        "ja": "上にある物を下に置くこと",
+        "ms": "menurunkan"
+      }
+    },
+    {
+      "id": "ja-c23-090",
+      "text": "{預|あず}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave (with someone), check in (a bag)",
+        "ja": "しばらく持っていてもらうこと",
+        "ms": "menitipkan, mendaftar masuk (bagasi)"
+      },
+      "near": [
+        "{預|あず}かります"
+      ]
+    },
+    {
+      "id": "ja-c23-091",
+      "text": "{預|あず}かります",
+      "pos": "verb",
+      "meaning": {
+        "en": "look after, keep (for someone)",
+        "ja": "人の物を、しばらく持っていてあげること",
+        "ms": "menyimpan (bagi pihak orang)"
+      },
+      "near": [
+        "{預|あず}けます"
+      ]
+    },
+    {
+      "id": "ja-c23-092",
+      "text": "{積|つ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "load, pile up",
+        "ja": "車や飛行機に、荷物を入れること",
+        "ms": "memuatkan, menyusun"
+      }
+    },
+    {
+      "id": "ja-c23-093",
+      "text": "{眺|なが}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "gaze at, look out at",
+        "ja": "景色などを、ゆっくり見ること",
+        "ms": "memandang"
+      }
+    },
+    {
+      "id": "ja-c23-094",
+      "text": "{訪|おとず}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "visit (a place)",
+        "ja": "旅行などで、そこへ行くこと",
+        "ms": "melawat"
+      }
+    },
+    {
+      "id": "ja-c23-095",
+      "text": "{引|ひ}き{返|かえ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn back",
+        "ja": "途中で、来た道を戻ること",
+        "ms": "berpatah balik"
+      }
+    },
+    {
+      "id": "ja-c23-096",
+      "text": "{騒|さわ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "make a noise, make a fuss",
+        "ja": "大きい声や音を出すこと",
+        "ms": "bising, membuat kecoh"
+      }
+    },
+    {
+      "id": "ja-c23-097",
+      "text": "{慌|あわ}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be flustered, rush in a panic",
+        "ja": "びっくりして、急いでしまうこと",
+        "ms": "kelam-kabut, panik"
+      }
+    },
+    {
+      "id": "ja-c23-098",
+      "text": "{落|お}ち{着|つ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "calm down, settle",
+        "ja": "静かな気持ちになること",
+        "ms": "bertenang"
+      }
+    },
+    {
+      "id": "ja-c23-099",
+      "text": "{尋|たず}ねます",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask (a question)",
+        "ja": "「聞きます」の、少しかたい言い方",
+        "ms": "bertanya"
+      }
+    },
+    {
+      "id": "ja-c23-100",
+      "text": "{伺|うかが}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask; visit; hear (humble)",
+        "ja": "「聞きます」「行きます」を、低く言う言い方",
+        "ms": "bertanya; berkunjung (merendah diri)"
+      }
+    },
+    {
+      "id": "ja-c23-101",
+      "text": "{参|まい}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go, come (humble)",
+        "ja": "「行きます」「来ます」を、低く言う言い方",
+        "ms": "pergi, datang (merendah diri)"
+      },
+      "forms": [
+        "{参|まい}りました"
+      ]
+    },
+    {
+      "id": "ja-c23-102",
+      "text": "いらっしゃいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be, go, come (of a guest)",
+        "ja": "「います」「行きます」「来ます」を、高く言う言い方",
+        "ms": "ada, pergi, datang (untuk tetamu)"
+      },
+      "note": {
+        "en": "For the other person, never for yourself.",
+        "ja": "相手のことに使います。自分には使いません。",
+        "ms": "Untuk orang lain, bukan diri sendiri."
+      },
+      "forms": [
+        "いらっしゃる",
+        "いらっしゃって",
+        "いらっしゃった"
+      ]
+    },
+    {
+      "id": "ja-c23-103",
+      "text": "おっしゃいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "say (of a guest or boss)",
+        "ja": "「言います」を、高く言う言い方",
+        "ms": "berkata (untuk tetamu atau bos)"
+      },
+      "forms": [
+        "おっしゃる",
+        "おっしゃって",
+        "おっしゃった"
+      ]
+    },
+    {
+      "id": "ja-c23-104",
+      "text": "いただきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "receive, eat, drink (humble)",
+        "ja": "「もらいます」「食べます」を、低く言う言い方",
+        "ms": "menerima, makan, minum (merendah diri)"
+      }
+    },
+    {
+      "id": "ja-c23-105",
+      "text": "{申|もう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be called, say (humble)",
+        "ja": "「言います」を、低く言う言い方",
+        "ms": "bernama, berkata (merendah diri)"
+      },
+      "note": {
+        "en": "{田中|たなか}と {申|もう}します: my name is Tanaka.",
+        "ja": "初めて会う人に、名前を言うときに使います。",
+        "ms": "{田中|たなか}と {申|もう}します: nama saya Tanaka."
+      }
+    },
+    {
+      "id": "ja-c23-106",
+      "text": "なさいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "do (of a guest)",
+        "ja": "「します」を、高く言う言い方",
+        "ms": "melakukan (untuk tetamu)"
+      },
+      "forms": [
+        "なさる",
+        "なさって",
+        "なさった"
+      ]
+    },
+    {
+      "id": "ja-c23-107",
+      "text": "{召|め}し{上|あ}がります",
+      "pos": "verb",
+      "meaning": {
+        "en": "eat, drink (of a guest)",
+        "ja": "「食べます」「飲みます」を、高く言う言い方",
+        "ms": "makan, minum (untuk tetamu)"
+      }
+    },
+    {
+      "id": "ja-c23-108",
+      "text": "{美|うつく}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "beautiful",
+        "ja": "とてもきれいなようす",
+        "ms": "indah, cantik"
+      }
+    },
+    {
+      "id": "ja-c23-109",
+      "text": "{素晴|すば}らしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "wonderful",
+        "ja": "とてもいいようす",
+        "ms": "sungguh hebat"
+      }
+    },
+    {
+      "id": "ja-c23-110",
+      "text": "{気軽|きがる}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "casual, without fuss",
+        "ja": "難しく考えないで、できるようす",
+        "ms": "santai, tanpa segan"
+      }
+    },
+    {
+      "id": "ja-c23-111",
+      "text": "{素敵|すてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "lovely",
+        "ja": "「いいなあ」と思うようす",
+        "ms": "cantik, menarik"
+      }
+    },
+    {
+      "id": "ja-c23-112",
+      "text": "{迷惑|めいわく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "a nuisance, trouble (to others)",
+        "ja": "ほかの人を困らせるようす",
+        "ms": "menyusahkan (orang lain)"
+      }
+    },
+    {
+      "id": "ja-c23-113",
+      "text": "{豪華|ごうか}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "luxurious, splendid",
+        "ja": "お金がかかっていて、立派なようす",
+        "ms": "mewah"
+      }
+    },
+    {
+      "id": "ja-c23-114",
+      "text": "すると",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "and then, thereupon",
+        "ja": "そのすぐ後に、起きたことを言うとき",
+        "ms": "lalu, kemudian"
+      }
+    },
+    {
+      "id": "ja-c23-115",
+      "text": "とうとう",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in the end, at last",
+        "ja": "長い時間の後で、最後に",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "ja-c23-116",
+      "text": "どこか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "somewhere",
+        "ja": "場所がはっきりわからないとき",
+        "ms": "di suatu tempat"
+      }
+    },
+    {
+      "id": "ja-c23-117",
+      "text": "{今夜|こんや}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "tonight",
+        "ja": "今日の夜",
+        "ms": "malam ini"
+      }
+    },
+    {
+      "id": "ja-c23-118",
+      "text": "だれか",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "someone",
+        "ja": "だれかわからない、一人の人",
+        "ms": "seseorang"
+      }
+    },
+    {
+      "id": "ja-c23-119",
+      "text": "まるで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just like, as if",
+        "ja": "「〜と同じようだ」と言うとき",
+        "ms": "seolah-olah"
+      }
+    },
+    {
+      "id": "ja-c23-120",
+      "text": "なんとか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "somehow, one way or another",
+        "ja": "大変だけれど、やってみて",
+        "ms": "entah bagaimana, dengan susah payah"
+      }
+    },
+    {
+      "id": "ja-c23-121",
+      "text": "{突然|とつぜん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "suddenly",
+        "ja": "考えていなかった時に、急に",
+        "ms": "tiba-tiba"
+      }
+    },
+    {
+      "id": "ja-c23-122",
+      "text": "{早|はや}めに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "early, in good time",
+        "ja": "決まった時間より、少し早く",
+        "ms": "awal sedikit"
+      }
+    },
+    {
+      "id": "ja-c23-123",
+      "text": "{念|ねん}のため",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just to be sure",
+        "ja": "たぶん大丈夫だけれど、もう一度",
+        "ms": "untuk memastikan"
+      }
+    },
+    {
+      "id": "ja-c23-124",
+      "text": "わざわざ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "taking the trouble to",
+        "ja": "しなくてもいいのに、時間をかけて",
+        "ms": "bersusah payah"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c23-f01",
+      "pattern": "お___に なります。/ いらっしゃいます。",
+      "sentences": [
+        {
+          "text": "お{客|きゃく}さん‿は {何時|なんじ}‿に お{着|つ}き‿に なります‿か。",
+          "meaning": {
+            "en": "What time will the guest arrive?",
+            "ja": "旅館の人が電話で聞きます",
+            "ms": "Pukul berapa tetamu akan tiba?"
+          }
+        },
+        {
+          "text": "この カード‿を お{使|つか}い‿に なります‿か。",
+          "meaning": {
+            "en": "Will you be using this card?",
+            "ja": "店の人がお客さんに聞きます",
+            "ms": "Adakah anda akan menggunakan kad ini?"
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿は {今|いま} どちら‿に いらっしゃいます‿か。",
+          "meaning": {
+            "en": "Where is Mr/Ms Kimura now?",
+            "ja": "取引先に電話しています",
+            "ms": "Di manakah Kimura sekarang?"
+          }
+        },
+        {
+          "text": "{晩|ばん}ごはん‿は {何時|なんじ}‿に {召|め}し{上|あ}がります‿か。",
+          "meaning": {
+            "en": "What time would you like dinner?",
+            "ja": "旅館の部屋で聞かれます",
+            "ms": "Pukul berapa mahu makan malam?"
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿は もう お{帰|かえ}り‿に なりました。",
+          "meaning": {
+            "en": "The head has already gone home.",
+            "ja": "上司のことを、ほかの人に話します",
+            "ms": "Ketua jabatan sudah pulang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f02",
+      "pattern": "お___します。/ ___て いただきます。",
+      "sentences": [
+        {
+          "text": "お{荷物|にもつ}‿を お{持|も}ちします。",
+          "meaning": {
+            "en": "I'll carry your luggage.",
+            "ja": "ホテルの入口で言われます",
+            "ms": "Saya bawakan bagasi anda."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿まで ご{案内|あんない}します。",
+          "meaning": {
+            "en": "I'll show you to your room.",
+            "ja": "旅館に着きました",
+            "ms": "Saya tunjukkan bilik anda."
+          }
+        },
+        {
+          "text": "では、{五|ご}{時|じ}‿に {伺|うかが}います。",
+          "meaning": {
+            "en": "Then I'll come at five.",
+            "ja": "取引先と約束します",
+            "ms": "Baik, saya akan datang pukul lima."
+          }
+        },
+        {
+          "text": "すみません、ちょっと お{聞|き}きしたい‿んですが。",
+          "meaning": {
+            "en": "Excuse me, I'd like to ask you something.",
+            "ja": "案内の窓口で言います",
+            "ms": "Maaf, saya ingin bertanya sesuatu."
+          }
+        },
+        {
+          "text": "お{茶|ちゃ}‿を いただきます。",
+          "meaning": {
+            "en": "Thank you, I'll have some tea.",
+            "ja": "お茶をすすめられました",
+            "ms": "Saya minum teh ini ya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f03",
+      "pattern": "___でございます。",
+      "sentences": [
+        {
+          "text": "こちら‿が お{部屋|へや}‿の {鍵|かぎ}‿でございます。",
+          "meaning": {
+            "en": "This is the key to your room.",
+            "ja": "ホテルの受付です",
+            "ms": "Ini kunci bilik anda."
+          }
+        },
+        {
+          "text": "トイレ‿は {2階|にかい}‿でございます。",
+          "meaning": {
+            "en": "The toilets are on the second floor.",
+            "ja": "デパートの人に聞きました",
+            "ms": "Tandas di tingkat dua."
+          }
+        },
+        {
+          "text": "はい、さくら {旅館|りょかん}‿でございます。",
+          "meaning": {
+            "en": "Hello, this is the Sakura Inn.",
+            "ja": "旅館に電話をかけました",
+            "ms": "Helo, ini Rumah Tumpangan Sakura."
+          }
+        },
+        {
+          "text": "{次|つぎ}‿は {終点|しゅうてん}、{東京|とうきょう}‿でございます。",
+          "meaning": {
+            "en": "The next stop is Tokyo, the last stop.",
+            "ja": "電車の中のお知らせです",
+            "ms": "Perhentian seterusnya Tokyo, perhentian terakhir."
+          }
+        },
+        {
+          "text": "{手続|てつづ}き‿は あちら‿の {窓口|まどぐち}‿でございます。",
+          "meaning": {
+            "en": "The formalities are done at the counter over there.",
+            "ja": "空港の人が案内します",
+            "ms": "Urusan dibuat di kaunter sebelah sana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f04",
+      "pattern": "もう{少|すこ}しで ___ところでした。",
+      "sentences": [
+        {
+          "text": "もう{少|すこ}し‿で {飛行機|ひこうき}‿に {乗|の}り{遅|おく}れる ところでした。",
+          "meaning": {
+            "en": "I very nearly missed my flight.",
+            "ja": "空港まで走りました",
+            "ms": "Hampir-hampir saya tertinggal pesawat."
+          }
+        },
+        {
+          "text": "もう{少|すこ}し‿で パスポート‿を {捨|す}てる ところでした。",
+          "meaning": {
+            "en": "I nearly threw my passport away.",
+            "ja": "古い紙といっしょに置いてありました",
+            "ms": "Hampir-hampir saya terbuang pasport."
+          }
+        },
+        {
+          "text": "{危|あぶ}なかった‿です。{事故|じこ}‿に なる ところでした。",
+          "meaning": {
+            "en": "That was close. There was nearly an accident.",
+            "ja": "車を急に止めました",
+            "ms": "Nyaris. Hampir berlaku kemalangan."
+          }
+        },
+        {
+          "text": "もう{少|すこ}し‿で {財布|さいふ}‿を {盗|ぬす}まれる ところでした。",
+          "meaning": {
+            "en": "My wallet was nearly stolen.",
+            "ja": "すりに気がつきました",
+            "ms": "Hampir-hampir dompet saya dicuri."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿が なければ、{寝坊|ねぼう}する ところでした。",
+          "meaning": {
+            "en": "If you hadn't rung, I would have overslept.",
+            "ja": "起こしてくれた友だちにお礼を言います",
+            "ms": "Kalau tak ditelefon, saya pasti terlajak tidur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f05",
+      "pattern": "___はずでした。",
+      "sentences": [
+        {
+          "text": "{三|さん}{時|じ}‿に {着|つ}く はず‿でしたが、まだ {空港|くうこう}‿に います。",
+          "meaning": {
+            "en": "I was supposed to arrive at three, but I'm still at the airport.",
+            "ja": "家族に電話します",
+            "ms": "Sepatutnya saya tiba pukul tiga, tetapi masih di lapangan terbang."
+          }
+        },
+        {
+          "text": "この {便|びん}‿は {今朝|けさ} {出|で}る はず‿でした。",
+          "meaning": {
+            "en": "This flight was supposed to leave this morning.",
+            "ja": "嵐で、飛行機が出ません",
+            "ms": "Penerbangan ini sepatutnya bertolak pagi tadi."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿が {迎|むか}え‿に {来|く}る はず‿でした。",
+          "meaning": {
+            "en": "A friend was supposed to come and meet me.",
+            "ja": "だれもいません",
+            "ms": "Kawan sepatutnya datang menjemput saya."
+          }
+        },
+        {
+          "text": "{今|いま}ごろ {海|うみ}‿で {泳|およ}いで いる はず‿でした。",
+          "meaning": {
+            "en": "By now I was supposed to be swimming in the sea.",
+            "ja": "雨のホテルで話します",
+            "ms": "Sekarang saya sepatutnya berenang di laut."
+          }
+        },
+        {
+          "text": "{予約|よやく}‿は {二人|ふたり}‿の はず‿でした。",
+          "meaning": {
+            "en": "The booking was supposed to be for two.",
+            "ja": "旅館の受付で困っています",
+            "ms": "Tempahan sepatutnya untuk dua orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f06",
+      "pattern": "___た ところ、___。",
+      "sentences": [
+        {
+          "text": "{窓口|まどぐち}‿で {尋|たず}ねた ところ、{払|はら}い{戻|もど}し‿が できる‿と {言|い}われました。",
+          "meaning": {
+            "en": "When I asked at the counter, I was told I could get a refund.",
+            "ja": "欠航の後の話です",
+            "ms": "Apabila saya bertanya di kaunter, katanya boleh dapat bayaran balik."
+          }
+        },
+        {
+          "text": "ホテル‿に {電話|でんわ}した ところ、{忘|わす}れ{物|もの}‿が {見|み}つかりました。",
+          "meaning": {
+            "en": "I rang the hotel, and what I'd left was found.",
+            "ja": "スマホを忘れました",
+            "ms": "Saya telefon hotel, dan barang tertinggal saya dijumpai."
+          }
+        },
+        {
+          "text": "{交番|こうばん}‿に {行|い}った ところ、{財布|さいふ}‿が {届|とど}いて いました。",
+          "meaning": {
+            "en": "When I went to the police box, my wallet had been handed in.",
+            "ja": "うれしい出来事です",
+            "ms": "Apabila saya ke pondok polis, dompet saya sudah diserahkan."
+          }
+        },
+        {
+          "text": "{荷物|にもつ}‿を {調|しら}べた ところ、パスポート‿が ありませんでした。",
+          "meaning": {
+            "en": "I checked my bags and found my passport was not there.",
+            "ja": "税関の前で慌てました",
+            "ms": "Bila saya periksa beg, pasport tiada."
+          }
+        },
+        {
+          "text": "{案内|あんない}‿の {人|ひと}‿に {頼|たの}んだ ところ、{地図|ちず}‿を くれました。",
+          "meaning": {
+            "en": "I asked the person at the information desk, who gave me a map.",
+            "ja": "道がわかりませんでした",
+            "ms": "Saya minta daripada petugas maklumat, dan dia memberi peta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f07",
+      "pattern": "___ことに します。/ ___ことに して います。",
+      "sentences": [
+        {
+          "text": "{明日|あした}‿の {便|びん}‿に {変|か}える こと‿に します。",
+          "meaning": {
+            "en": "I'll change to tomorrow's flight.",
+            "ja": "欠航の後で決めました",
+            "ms": "Saya pilih penerbangan esok."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿は {空港|くうこう}‿の {近|ちか}く‿に {泊|と}まる こと‿に しました。",
+          "meaning": {
+            "en": "I've decided to stay near the airport tonight.",
+            "ja": "家族に連絡します",
+            "ms": "Saya memutuskan untuk bermalam dekat lapangan terbang."
+          }
+        },
+        {
+          "text": "{貴重品|きちょうひん}‿は いつも {二|に}か{所|しょ}‿に {入|い}れる こと‿に して います。",
+          "meaning": {
+            "en": "I always keep my valuables in two places.",
+            "ja": "旅行に慣れた人の話です",
+            "ms": "Saya sentiasa menyimpan barang berharga di dua tempat."
+          }
+        },
+        {
+          "text": "{空港|くうこう}‿には {早|はや}めに {行|い}く こと‿に して います。",
+          "meaning": {
+            "en": "I make a rule of getting to the airport early.",
+            "ja": "前に乗り遅れたからです",
+            "ms": "Saya sentiasa pergi awal ke lapangan terbang."
+          }
+        },
+        {
+          "text": "{高|たか}い ツアー‿は やめる こと‿に しました。",
+          "meaning": {
+            "en": "I've decided against the dear tour.",
+            "ja": "予算を見直しました",
+            "ms": "Saya tidak jadi ikut lawatan mahal itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c23-f08",
+      "pattern": "___なくて、{困|こま}りました。",
+      "sentences": [
+        {
+          "text": "スーツケース‿が {出|で}て {来|こ}なくて、{困|こま}りました。",
+          "meaning": {
+            "en": "My suitcase didn't come out, and I was in trouble.",
+            "ja": "空港に到着した後です",
+            "ms": "Bagasi saya tak keluar, dan saya buntu."
+          }
+        },
+        {
+          "text": "{言葉|ことば}‿が わからなくて、{大変|たいへん}‿でした。",
+          "meaning": {
+            "en": "I didn't understand the language, and it was hard.",
+            "ja": "初めての海外旅行です",
+            "ms": "Saya tidak faham bahasanya, jadi susah."
+          }
+        },
+        {
+          "text": "ホテル‿が {見|み}つからなくて、{一|いち}{時間|じかん}‿も {歩|ある}きました。",
+          "meaning": {
+            "en": "I couldn't find the hotel and walked for an hour.",
+            "ja": "夜、知らない町です",
+            "ms": "Hotel tak jumpa, saya berjalan sejam."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿が できなくて、{心配|しんぱい}しました。",
+          "meaning": {
+            "en": "I couldn't ring, and I was worried.",
+            "ja": "山の中の話です",
+            "ms": "Tak dapat menelefon, saya risau."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が やまなくて、{残念|ざんねん}‿でした。",
+          "meaning": {
+            "en": "It was a pity the rain didn't stop.",
+            "ja": "島への旅行の話です",
+            "ms": "Sayang hujan tak berhenti."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The bag that did not come",
+      "ja": "出て来ないスーツケース",
+      "ms": "Beg yang tidak keluar"
+    },
+    "lines": [
+      {
+        "id": "ja-c23-s01",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "いらっしゃいませ。どう なさいました‿か。",
+        "meaning": {
+          "en": "Hello. What seems to be the matter?",
+          "ms": "Selamat datang. Ada apa-apa masalah?"
+        }
+      },
+      {
+        "id": "ja-c23-s02",
+        "speaker": "ファラ",
+        "text": "{今|いま} ペナン‿から {着|つ}いた‿んですが、スーツケース‿が {出|で}て {来|こ}なくて、{困|こま}って います。",
+        "meaning": {
+          "en": "I've just arrived from Penang, but my suitcase hasn't come out, and I don't know what to do.",
+          "ms": "Saya baru tiba dari Pulau Pinang, tetapi bagasi saya tidak keluar, dan saya buntu."
+        },
+        "wrong": [
+          {
+            "text": "スーツケース‿が {出|で}て {来|き}て、{困|こま}って います。",
+            "why": {
+              "en": "If it had come out, there would be no trouble.",
+              "ja": "出て来たら、困りません。",
+              "ms": "Kalau sudah keluar, tiada masalah."
+            }
+          },
+          {
+            "text": "スーツケース‿が {出|で}て {来|こ}なければ、{困|こま}って います。",
+            "why": {
+              "en": "The reason joins with なくて: {出|で}て {来|こ}なくて.",
+              "ja": "理由は「〜なくて」でつなぎます。",
+              "ms": "Sebab disambung dengan なくて: {出|で}て {来|こ}なくて."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s03",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "それ‿は ご{心配|しんぱい}‿ですね。お{調|しら}べします‿ので、{搭乗券|とうじょうけん}‿を お{持|も}ち‿ですか。",
+        "meaning": {
+          "en": "That must be a worry. I'll look into it. Do you have your boarding pass?",
+          "ms": "Tentu anda risau. Saya akan periksa. Ada pas masuk pesawat?"
+        },
+        "wrong": [
+          {
+            "text": "わたし‿が お{調|しら}べ‿に なります‿ので、{搭乗券|とうじょうけん}‿を お{持|も}ち‿ですか。",
+            "why": {
+              "en": "お〜に なります raises the other person. For yourself: お{調|しら}べします.",
+              "ja": "自分のことは「お調べします」です。",
+              "ms": "お〜に なります untuk orang lain. Untuk diri sendiri: お{調|しら}べします."
+            }
+          },
+          {
+            "text": "それ‿は おめでとうございます‿ね。",
+            "why": {
+              "en": "That is for good news.",
+              "ja": "「おめでとうございます」は、いい話のときです。",
+              "ms": "Itu untuk berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s04",
+        "speaker": "ファラ",
+        "text": "はい、これ‿です。{11時|じゅういちじ}‿に {着|つ}く はず‿でしたが、{嵐|あらし}‿で {二|に}{時間|じかん} {遅|おく}れた‿んです。",
+        "meaning": {
+          "en": "Yes, here it is. We were supposed to arrive at eleven, but we were two hours late because of a storm.",
+          "ms": "Ya, ini dia. Sepatutnya tiba pukul 11, tetapi lewat dua jam kerana ribut."
+        },
+        "wrong": [
+          {
+            "text": "{11時|じゅういちじ}‿に {着|つ}く はず‿ですが、{二|に}{時間|じかん} {遅|おく}れた‿んです。",
+            "why": {
+              "en": "It did not go as planned: はずでした.",
+              "ja": "予定と違ったので「はずでした」です。",
+              "ms": "Tidak seperti dirancang: はずでした."
+            }
+          },
+          {
+            "text": "{11時|じゅういちじ}‿に {着|つ}く ところでした‿が、{二|に}{時間|じかん} {遅|おく}れた‿んです。",
+            "why": {
+              "en": "〜る ところでした is “nearly”. For a plan: はずでした.",
+              "ja": "「ところでした」は「もう少しで」という意味です。",
+              "ms": "〜る ところでした bermaksud “hampir”. Untuk rancangan: はずでした."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s05",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "お{待|ま}たせしました。{調|しら}べた ところ、スーツケース‿は まだ ペナン‿に ございます。",
+        "meaning": {
+          "en": "Thank you for waiting. I've checked, and your suitcase is still in Penang.",
+          "ms": "Terima kasih kerana menunggu. Saya periksa, dan bagasi anda masih di Pulau Pinang."
+        },
+        "wrong": [
+          {
+            "text": "{調|しら}べる ところ、スーツケース‿は まだ ペナン‿に ございます。",
+            "why": {
+              "en": "What you found out: {調|しら}べた ところ.",
+              "ja": "わかったことは「〜たところ」です。",
+              "ms": "Apa yang didapati: {調|しら}べた ところ."
+            }
+          },
+          {
+            "text": "スーツケース‿は まだ ペナン‿に いらっしゃいます。",
+            "why": {
+              "en": "いらっしゃいます is for people.",
+              "ja": "「いらっしゃいます」は人に使います。",
+              "ms": "いらっしゃいます untuk orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s06",
+        "speaker": "ファラ",
+        "text": "えっと、まだ ペナン‿ですか。{明日|あした}‿の {朝|あさ}、{大切|たいせつ}‿な {会議|かいぎ}‿が ある‿んです。スーツ‿も {資料|しりょう}‿も その {中|なか}‿です。",
+        "meaning": {
+          "en": "Still in Penang? I have an important meeting tomorrow morning. My suit and my papers are in it.",
+          "ms": "Masih di Pulau Pinang? Esok pagi saya ada mesyuarat penting. Sut dan bahan saya di dalamnya."
+        },
+        "wrong": [
+          {
+            "text": "{昨日|きのう}‿の {朝|あさ}、{大切|たいせつ}‿な {会議|かいぎ}‿が ある‿んです。",
+            "why": {
+              "en": "{昨日|きのう} is over.",
+              "ja": "「昨日」は、もう終わりました。",
+              "ms": "{昨日|きのう} sudah berlalu."
+            }
+          },
+          {
+            "text": "スーツ‿も {資料|しりょう}‿も この {財布|さいふ}‿の {中|なか}‿です。",
+            "why": {
+              "en": "A suit does not fit in a wallet.",
+              "ja": "スーツは財布に入りません。",
+              "ms": "Sut tak muat dalam dompet."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s07",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "ご{迷惑|めいわく}‿を おかけして、{申|もう}し{訳|わけ}ございません。{今夜|こんや}‿の {便|びん}‿で {運|はこ}んで、ホテル‿まで お{届|とど}けします。",
+        "meaning": {
+          "en": "We are very sorry for the trouble. We'll bring it on tonight's flight and deliver it to your hotel.",
+          "ms": "Kami memohon maaf atas kesulitan ini. Kami akan bawa dengan penerbangan malam ini dan hantar ke hotel anda."
+        },
+        "wrong": [
+          {
+            "text": "{今夜|こんや}‿の {便|びん}‿で {運|はこ}んで、ホテル‿まで お{届|とど}け‿に なります。",
+            "why": {
+              "en": "The staff do the delivering: お{届|とど}けします.",
+              "ja": "届けるのは空港の人です。",
+              "ms": "Kakitangan yang menghantar: お{届|とど}けします."
+            }
+          },
+          {
+            "text": "{昨夜|ゆうべ}‿の {便|びん}‿で {運|はこ}んで、ホテル‿まで お{届|とど}けします。",
+            "why": {
+              "en": "{昨夜|ゆうべ} has gone.",
+              "ja": "「昨夜」は、もう終わりました。",
+              "ms": "{昨夜|ゆうべ} sudah berlalu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s08",
+        "speaker": "ファラ",
+        "text": "{助|たす}かります。{何時|なんじ}ごろ‿に なります‿か。",
+        "meaning": {
+          "en": "That's a help. About what time will it be?",
+          "ms": "Terima kasih. Kira-kira pukul berapa?"
+        },
+        "wrong": [
+          {
+            "text": "{助|たす}かります。{何階|なんがい}ごろ‿に なります‿か。",
+            "why": {
+              "en": "{何階|なんがい} asks for a floor.",
+              "ja": "「何階」は、建物の階を聞きます。",
+              "ms": "{何階|なんがい} bertanya tingkat."
+            }
+          },
+          {
+            "text": "{迷惑|めいわく}‿ですね。{何時|なんじ}ごろ‿に なります‿か。",
+            "why": {
+              "en": "{迷惑|めいわく}ですね says they are a nuisance.",
+              "ja": "助けてくれる人に「迷惑」は失礼です。",
+              "ms": "{迷惑|めいわく}ですね bermaksud mereka menyusahkan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s09",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "{明日|あした}‿の {朝|あさ} {7時|しちじ}‿までには お{届|とど}けします。こちら‿に お{名前|なまえ}‿と、お{泊|と}まり‿に なる ホテル‿を お{書|か}きください。",
+        "meaning": {
+          "en": "By seven tomorrow morning. Please write your name here, and the hotel you are staying at.",
+          "ms": "Sebelum pukul 7 pagi esok. Sila tulis nama anda dan hotel penginapan di sini."
+        },
+        "wrong": [
+          {
+            "text": "{明日|あした}‿の {朝|あさ} {7時|しちじ}‿まで お{届|とど}けします。",
+            "why": {
+              "en": "The latest time is までに.",
+              "ja": "いちばん遅い時間は「までに」です。",
+              "ms": "Waktu paling lewat ialah までに."
+            }
+          },
+          {
+            "text": "お{泊|と}まりする ホテル‿を お{書|か}きください。",
+            "why": {
+              "en": "The guest stays: お{泊|と}まりに なる.",
+              "ja": "泊まるのはお客さんです。",
+              "ms": "Tetamu yang menginap: お{泊|と}まりに なる."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c23-s10",
+        "speaker": "ファラ",
+        "text": "はい。もう{少|すこ}し‿で {会議|かいぎ}‿に {出|で}られない ところでした。これ‿からは、{大切|たいせつ}‿な {資料|しりょう}‿は {手|て}‿で {持|も}って {行|い}く こと‿に します。",
+        "meaning": {
+          "en": "All right. I nearly couldn't have gone to the meeting. From now on I'll carry important papers in my hand.",
+          "ms": "Baik. Hampir-hampir saya tak dapat hadir mesyuarat. Selepas ini saya akan bawa sendiri bahan penting."
+        },
+        "wrong": [
+          {
+            "text": "もう{少|すこ}し‿で {会議|かいぎ}‿に {出|で}られない はず‿でした。",
+            "why": {
+              "en": "“Nearly” is ところでした.",
+              "ja": "「もう少しで」の後は「ところでした」です。",
+              "ms": "“Hampir” ialah ところでした."
+            }
+          },
+          {
+            "text": "これ‿からは、{大切|たいせつ}‿な {資料|しりょう}‿は {全部|ぜんぶ} {預|あず}ける こと‿に します。",
+            "why": {
+              "en": "That would put them at risk again.",
+              "ja": "また同じことになります。",
+              "ms": "Itu akan berisiko lagi."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c23-001",
+      "ja-c23-002",
+      "ja-c23-003",
+      "ja-c23-012",
+      "ja-c23-014",
+      "ja-c23-015",
+      "ja-c23-016",
+      "ja-c23-017",
+      "ja-c23-021",
+      "ja-c23-027",
+      "ja-c23-031",
+      "ja-c23-033",
+      "ja-c23-039",
+      "ja-c23-043",
+      "ja-c23-047",
+      "ja-c23-048",
+      "ja-c23-053",
+      "ja-c23-054",
+      "ja-c23-055",
+      "ja-c23-058",
+      "ja-c23-061",
+      "ja-c23-066",
+      "ja-c23-074",
+      "ja-c23-083",
+      "ja-c23-086",
+      "ja-c23-088",
+      "ja-c23-090",
+      "ja-c23-091",
+      "ja-c23-097",
+      "ja-c23-098",
+      "ja-c23-100",
+      "ja-c23-101",
+      "ja-c23-102",
+      "ja-c23-104",
+      "ja-c23-107",
+      "ja-c23-108",
+      "ja-c23-109",
+      "ja-c23-112",
+      "ja-c23-116",
+      "ja-c23-117",
+      "ja-c23-118",
+      "ja-c23-120",
+      "ja-c23-121",
+      "ja-c23-123"
+    ],
+    "patterns": [
+      "ja-c23-f01",
+      "ja-c23-f02",
+      "ja-c23-f04",
+      "ja-c23-f05",
+      "ja-c23-f06",
+      "ja-c23-f07",
+      "ja-c23-f08"
+    ]
+  }
+}

@@ -1,0 +1,1357 @@
+{
+ "slip_words": [
+  "がございます",
+  "をございます",
+  "にございます",
+  "{申|もう}し{訳|わけ}いらっしゃいません",
+  "{申|もう}し{訳|わけ}なさいません",
+  "ようでした",
+  "お{持|も}って",
+  "お{着|つ}く",
+  "お{使|つか}う",
+  "お{帰|かえ}った",
+  "お{待|ま}つ",
+  "お{調|しら}べる",
+  "お{届|とど}けた",
+  "お{書|か}いて",
+  "お{聞|き}く",
+  "お{送|おく}って",
+  "{乗|の}り{遅|おく}れるの",
+  "{来|こ}ないて",
+  "わからないて",
+  "{見|み}つからないて",
+  "できないて",
+  "{届|とど}かないて",
+  "{開|あ}かないて"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c23",
+ "chapter": 23,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🧳",
+ "title": {
+  "text": "{旅行|りょこう}の トラブル",
+  "meaning": {
+   "en": "Polite words for guests and for yourself, nearly, supposed to, found out, made a rule",
+   "ja": "「お〜になります」「お〜します」「ところでした」「はずでした」「たところ」「ことにしています」",
+   "ms": "Kata sopan untuk tetamu dan diri sendiri, hampir, sepatutnya, mendapati, menjadikan amalan"
+  }
+ },
+ "slips": {
+  "up": {
+   "en": "The other person does it: お〜に なります.",
+   "ja": "相手がすることは「お〜になります」です。",
+   "ms": "Orang lain yang melakukannya: お〜に なります."
+  },
+  "down": {
+   "en": "You do it for the other person: お〜します.",
+   "ja": "自分がすることは「お〜します」です。",
+   "ms": "Anda melakukannya untuk orang lain: お〜します."
+  },
+  "stem": {
+   "en": "Take ます off: {待|ま}ちます → お{待|ま}ちします.",
+   "ja": "「ます」を取ります：待ちます→お待ちします。",
+   "ms": "Buang ます: {待|ま}ちます → お{待|ま}ちします."
+  },
+  "near": {
+   "en": "“Nearly” is 〜る ところでした.",
+   "ja": "「もう少しで」は「〜るところでした」です。",
+   "ms": "“Hampir” ialah 〜る ところでした."
+  },
+  "plan": {
+   "en": "It was the plan, but it went differently: はずでした.",
+   "ja": "予定と違ったときは「はずでした」です。",
+   "ms": "Rancangan yang tidak menjadi: はずでした."
+  },
+  "ta": {
+   "en": "You did it, and found this out: 〜た ところ.",
+   "ja": "して、わかったことは「〜たところ」です。",
+   "ms": "Anda buat, dan mendapati: 〜た ところ."
+  },
+  "self": {
+   "en": "I decided it: ことに しました. A rule I keep: ことに して います.",
+   "ja": "自分で決めたことは「ことにしました」、続けていることは「ことにしています」です。",
+   "ms": "Keputusan saya: ことに しました. Amalan saya: ことに して います."
+  },
+  "naku": {
+   "en": "ない becomes なくて before the result.",
+   "ja": "「ない」は「なくて」になります。",
+   "ms": "ない menjadi なくて sebelum hasilnya."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does it fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  },
+  "word": {
+   "en": "Look at who is speaking: guest or staff?",
+   "ja": "話しているのは、お客さんですか、店の人ですか。",
+   "ms": "Lihat siapa yang bercakap: tetamu atau kakitangan?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "お{着|つ}きに なります ・ お{持|も}ちします",
+   "about": {
+    "en": "Who does it?",
+    "ja": "「お〜になります」「お〜します」",
+    "ms": "Siapa yang melakukannya?"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{着|つ}きます → お{着|つ}きに なります ・ {持|も}ちます → お{持|も}ちします ・ います → いらっしゃいます ・ {行|い}きます → {伺|うかが}います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "One raises the other person, one lowers yourself. Never use お〜に なります about yourself.",
+     "ja": "相手を高く言うか、自分を低く言うかです。自分に「お〜になります」は使いません。",
+     "ms": "Satu meninggikan orang lain, satu merendahkan diri. Jangan guna お〜に なります untuk diri sendiri."
+    },
+    {
+     "en": "As a guest you can answer in plain です and ます. You mainly need to understand these.",
+     "ja": "お客さんは「です・ます」で大丈夫です。聞いてわかることが大切です。",
+     "ms": "Sebagai tetamu, です dan ます sudah cukup. Yang penting ialah memahaminya."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "お{客|きゃく}さん‿は {何時|なんじ}‿に お{着|つ}き‿に ",
+      "なります‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "What time will the guest arrive?",
+      "ja": "旅館の人が聞きます",
+      "ms": "Pukul berapa tetamu akan tiba?"
+     },
+     "wrong": [
+      [
+       "します‿か",
+       "up"
+      ],
+      [
+       "います‿か",
+       "up"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{荷物|にもつ}‿を お",
+      "{持|も}ちします",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll carry your luggage.",
+      "ja": "ホテルの人が言います",
+      "ms": "Saya bawakan bagasi anda."
+     },
+     "wrong": [
+      [
+       "{持|も}ち‿に なります",
+       "down"
+      ],
+      [
+       "{持|も}って",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん‿は {今|いま} どちら‿に ",
+      "いらっしゃいます‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Where is Kimura now?",
+      "ja": "取引先に電話しています",
+      "ms": "Di manakah Kimura sekarang?"
+     },
+     "wrong": [
+      [
+       "{参|まい}ります‿か",
+       "up"
+      ],
+      [
+       "{伺|うかが}います‿か",
+       "up"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "では、{明日|あした} わたし‿が そちら‿に ",
+      "{伺|うかが}います",
+      "。"
+     ],
+     "meaning": {
+      "en": "Then I'll come to you tomorrow.",
+      "ja": "取引先と約束します",
+      "ms": "Baik, esok saya ke tempat anda."
+     },
+     "wrong": [
+      [
+       "いらっしゃいます",
+       "down"
+      ],
+      [
+       "お{着|つ}き‿に なります",
+       "down"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この カード‿を お{使|つか}い‿に ",
+      "なります‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "Will you be using this card?",
+      "ja": "店の人が聞きます",
+      "ms": "Adakah anda akan menggunakan kad ini?"
+     },
+     "wrong": [
+      [
+       "します‿か",
+       "up"
+      ],
+      [
+       "できます‿か",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "すぐ‿に お",
+      "{調|しら}べします‿",
+      "ので、お{待|ま}ちください。"
+     ],
+     "meaning": {
+      "en": "I'll check at once, so please wait.",
+      "ja": "窓口の人が言います",
+      "ms": "Saya periksa segera, sila tunggu."
+     },
+     "wrong": [
+      [
+       "{調|しら}べ‿に なります",
+       "down"
+      ],
+      [
+       "{調|しら}べる",
+       "stem"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "どうぞ、たくさん ",
+      "{召|め}し{上|あ}がって",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "Please have plenty.",
+      "ja": "旅館の晩ごはんです",
+      "ms": "Silakan makan banyak-banyak."
+     },
+     "wrong": [
+      [
+       "いただいて",
+       "up"
+      ],
+      [
+       "{参|まい}って",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "はじめまして。リー‿と ",
+      "{申|もう}します",
+      "。"
+     ],
+     "meaning": {
+      "en": "How do you do? My name is Lee.",
+      "ja": "取引先に初めて会いました",
+      "ms": "Apa khabar. Nama saya Lee."
+     },
+     "wrong": [
+      [
+       "おっしゃいます",
+       "down"
+      ],
+      [
+       "なさいます",
+       "down"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿は もう お{帰|かえ}り‿に ",
+      "なりました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The head has already gone home.",
+      "ja": "上司のことを話します",
+      "ms": "Ketua jabatan sudah pulang."
+     },
+     "wrong": [
+      [
+       "しました",
+       "up"
+      ],
+      [
+       "いました",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{部屋|へや}‿まで ご",
+      "{案内|あんない}します",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'll show you to your room.",
+      "ja": "旅館の玄関です",
+      "ms": "Saya tunjukkan bilik anda."
+     },
+     "wrong": [
+      [
+       "{案内|あんない}‿に なります",
+       "down"
+      ],
+      [
+       "{案内|あんない}なさいます",
+       "down"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先生|せんせい}‿は {何|なん}‿と ",
+      "おっしゃいました‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "What did the teacher say?",
+      "ja": "授業を休んだ人が聞きます",
+      "ms": "Apakah kata cikgu?"
+     },
+     "wrong": [
+      [
+       "{申|もう}しました‿か",
+       "up"
+      ],
+      [
+       "{参|まい}りました‿か",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした}‿の {朝|あさ}‿までに お",
+      "{届|とど}けします",
+      "。"
+     ],
+     "meaning": {
+      "en": "We'll deliver it by tomorrow morning.",
+      "ja": "荷物が見つかりました",
+      "ms": "Kami akan hantar sebelum pagi esok."
+     },
+     "wrong": [
+      [
+       "{届|とど}け‿に なります",
+       "down"
+      ],
+      [
+       "{届|とど}けて",
+       "stem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "もう{少|すこ}しで {乗|の}り{遅|おく}れる ところでした。",
+   "about": {
+    "en": "Nearly; supposed to",
+    "ja": "「〜ところでした」「〜はずでした」",
+    "ms": "Hampir; sepatutnya"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{乗|の}り{遅|おく}れます → {乗|の}り{遅|おく}れる ところでした ・ {着|つ}きます → {着|つ}く はずでした",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ところでした: it did not happen, thank goodness. はずでした: it did not happen, sadly.",
+     "ja": "「ところでした」は、ならなくてよかったこと、「はずでした」は、できなくて残念なことです。",
+     "ms": "ところでした: syukur tidak berlaku. はずでした: sayangnya tidak berlaku."
+    },
+    {
+     "en": "もう{少|すこ}しで goes well with ところでした.",
+     "ja": "「もう少しで」とよくいっしょに使います。",
+     "ms": "もう{少|すこ}しで sesuai dengan ところでした."
+    }
+   ],
+   "decoys": [
+    "が",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "もう{少|すこ}し‿で {飛行機|ひこうき}‿に {乗|の}り{遅|おく}れる ",
+      "ところでした",
+      "。"
+     ],
+     "meaning": {
+      "en": "I very nearly missed my flight.",
+      "ja": "空港まで走りました",
+      "ms": "Hampir-hampir tertinggal pesawat."
+     },
+     "wrong": [
+      [
+       "はず‿でした",
+       "near"
+      ],
+      [
+       "つもり‿でした",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{三|さん}{時|じ}‿に {着|つ}く ",
+      "はず‿でした",
+      "が、まだ {空港|くうこう}‿に います。"
+     ],
+     "meaning": {
+      "en": "I was supposed to arrive at three, but I'm still at the airport.",
+      "ja": "家族に電話します",
+      "ms": "Sepatutnya tiba pukul tiga, tetapi masih di lapangan terbang."
+     },
+     "wrong": [
+      [
+       "ところでした",
+       "plan"
+      ],
+      [
+       "はず‿です",
+       "plan"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し‿で {財布|さいふ}‿を ",
+      "{盗|ぬす}まれる",
+      " ところでした。"
+     ],
+     "meaning": {
+      "en": "My wallet was nearly stolen.",
+      "ja": "すりに気がつきました",
+      "ms": "Hampir-hampir dompet saya dicuri."
+     },
+     "wrong": [
+      [
+       "{盗|ぬす}まれた",
+       "near"
+      ],
+      [
+       "{盗|ぬす}まれて",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿が {迎|むか}え‿に ",
+      "{来|く}る",
+      " はず‿でした。"
+     ],
+     "meaning": {
+      "en": "A friend was supposed to come and meet me.",
+      "ja": "空港で、だれもいません",
+      "ms": "Kawan sepatutnya datang menjemput."
+     },
+     "wrong": [
+      [
+       "{来|き}て",
+       "plan"
+      ],
+      [
+       "{来|こ}ない",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電話|でんわ}‿が なければ、{寝坊|ねぼう}する ",
+      "ところでした",
+      "。"
+     ],
+     "meaning": {
+      "en": "If you hadn't rung, I would have overslept.",
+      "ja": "友だちにお礼を言います",
+      "ms": "Kalau tak ditelefon, saya terlajak tidur."
+     },
+     "wrong": [
+      [
+       "はず‿でした",
+       "near"
+      ],
+      [
+       "こと‿でした",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {便|びん}‿は {今朝|けさ} {出|で}る ",
+      "はず‿でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "This flight was supposed to leave this morning.",
+      "ja": "嵐の空港です",
+      "ms": "Penerbangan ini sepatutnya bertolak pagi tadi."
+     },
+     "wrong": [
+      [
+       "ところでした",
+       "plan"
+      ],
+      [
+       "からでした",
+       "plan"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し‿で パスポート‿を ",
+      "{捨|す}てる",
+      " ところでした。"
+     ],
+     "meaning": {
+      "en": "I nearly threw away my passport.",
+      "ja": "机の上を片付けていました",
+      "ms": "Hampir-hampir saya terbuang pasport."
+     },
+     "wrong": [
+      [
+       "{捨|す}てた",
+       "near"
+      ],
+      [
+       "{捨|す}てて",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今|いま}ごろ {海|うみ}‿で ",
+      "{泳|およ}いで いる",
+      " はず‿でした。"
+     ],
+     "meaning": {
+      "en": "By now I was supposed to be swimming in the sea.",
+      "ja": "雨のホテルで話します",
+      "ms": "Sekarang saya sepatutnya berenang di laut."
+     },
+     "wrong": [
+      [
+       "{泳|およ}いで",
+       "plan"
+      ],
+      [
+       "{泳|およ}がない",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{危|あぶ}ない！ {車|くるま}‿に ",
+      "{当|あ}たる",
+      " ところでした‿よ。"
+     ],
+     "meaning": {
+      "en": "Look out! You were nearly hit by a car.",
+      "ja": "道で友だちを止めました",
+      "ms": "Awas! Hampir dilanggar kereta."
+     },
+     "wrong": [
+      [
+       "{当|あ}たった",
+       "near"
+      ],
+      [
+       "{当|あ}たって",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{予約|よやく}‿は {二人|ふたり}‿",
+      "の はず‿でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "The booking was supposed to be for two.",
+      "ja": "旅館で困っています",
+      "ms": "Tempahan sepatutnya untuk dua orang."
+     },
+     "wrong": [
+      [
+       "の ところでした",
+       "plan"
+      ],
+      [
+       "はず‿でした",
+       "plan"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう{少|すこ}し‿で {終点|しゅうてん}‿まで ",
+      "{行|い}って しまう",
+      " ところでした。"
+     ],
+     "meaning": {
+      "en": "I nearly went all the way to the last stop.",
+      "ja": "電車で寝てしまいました",
+      "ms": "Hampir-hampir saya terlajak ke perhentian terakhir."
+     },
+     "wrong": [
+      [
+       "{行|い}って しまった",
+       "near"
+      ],
+      [
+       "{行|い}って しまって",
+       "near"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{荷物|にもつ}‿は {昨日|きのう} {届|とど}く ",
+      "はず‿でした",
+      "。"
+     ],
+     "meaning": {
+      "en": "The bag was supposed to arrive yesterday.",
+      "ja": "ホテルで待っています",
+      "ms": "Bagasi sepatutnya sampai semalam."
+     },
+     "wrong": [
+      [
+       "ところでした",
+       "plan"
+      ],
+      [
+       "ようでした",
+       "plan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{調|しら}べた ところ、ありました。",
+   "about": {
+    "en": "Asked and found out; decided",
+    "ja": "「〜たところ」「〜ことにする」",
+    "ms": "Bertanya dan mendapati; memutuskan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{尋|たず}ねました → {尋|たず}ねた ところ、… ・ {変|か}えます → {変|か}える ことに します ・ {早|はや}く {行|い}く ことに して います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜た ところ is for reports. With a friend, 〜たら does the same work.",
+     "ja": "「〜たところ」は、報告に使います。友だちには「〜たら」です。",
+     "ms": "〜た ところ untuk laporan. Dengan kawan, 〜たら."
+    },
+    {
+     "en": "ことに して います is a rule you keep for yourself.",
+     "ja": "「ことにしています」は、自分で決めて、続けていることです。",
+     "ms": "ことに して います ialah amalan yang anda tetapkan sendiri."
+    }
+   ],
+   "decoys": [
+    "に",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "はい、{電話|でんわ}した ",
+      "ところ",
+      "、{見|み}つかりました。"
+     ],
+     "meaning": {
+      "en": "Yes, I rang, and it was found.",
+      "ja": "忘れ物のことを聞かれました",
+      "ms": "Ya, saya telefon, dan ia dijumpai."
+     },
+     "wrong": [
+      [
+       "はず",
+       "ta"
+      ],
+      [
+       "まま",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks about the phone you left at the hotel.",
+      "ja": "友だちが、ホテルに忘れたスマホのことを聞きました。",
+      "ms": "Kawan bertanya tentang telefon yang tertinggal di hotel."
+     }
+    },
+    {
+     "gap": [
+      "じゃあ、{明日|あした}‿の {便|びん}‿に ",
+      "{変|か}える こと‿に",
+      " します。"
+     ],
+     "meaning": {
+      "en": "Then I'll change to tomorrow's flight.",
+      "ja": "その場で決めます",
+      "ms": "Kalau begitu, saya tukar ke penerbangan esok."
+     },
+     "wrong": [
+      [
+       "{変|か}えた こと‿に",
+       "self"
+      ],
+      [
+       "{変|か}えて こと‿に",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "The staff say today's flight is cancelled.",
+      "ja": "今日の便は欠航だと言われました。",
+      "ms": "Petugas kata penerbangan hari ini dibatalkan."
+     }
+    },
+    {
+     "gap": [
+      "{窓口|まどぐち}‿で ",
+      "{尋|たず}ねた",
+      " ところ、{払|はら}い{戻|もど}し‿が できるそうです。"
+     ],
+     "meaning": {
+      "en": "I asked at the counter, and it seems we can get a refund.",
+      "ja": "窓口から帰ってきました",
+      "ms": "Saya tanya di kaunter, katanya boleh dapat bayaran balik."
+     },
+     "wrong": [
+      [
+       "{尋|たず}ねる",
+       "ta"
+      ],
+      [
+       "{尋|たず}ねて",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend waits while you ask about the money.",
+      "ja": "友だちが、お金のことを心配して待っていました。",
+      "ms": "Kawan menunggu semasa anda bertanya tentang duit."
+     }
+    },
+    {
+     "gap": [
+      "いつも {早|はや}めに {行|い}く こと‿に ",
+      "して います",
+      "。"
+     ],
+     "meaning": {
+      "en": "I make a rule of going early.",
+      "ja": "旅行の習慣を話します",
+      "ms": "Saya sentiasa pergi awal."
+     },
+     "wrong": [
+      [
+       "なりました",
+       "self"
+      ],
+      [
+       "あります",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague is surprised you are already at the airport.",
+      "ja": "同僚が、もう空港にいるあなたを見て驚きました。",
+      "ms": "Rakan sekerja terkejut anda sudah di lapangan terbang."
+     }
+    },
+    {
+     "gap": [
+      "{調|しら}べた ",
+      "ところ",
+      "、{午後|ごご}‿の {便|びん}‿は まだ {空席|くうせき}‿が あります。"
+     ],
+     "meaning": {
+      "en": "I've checked, and the afternoon flight still has seats.",
+      "ja": "パソコンで調べた後です",
+      "ms": "Saya periksa, penerbangan petang masih ada tempat."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "ta"
+      ],
+      [
+       "{間|あいだ}",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "The customer asks for a seat tomorrow.",
+      "ja": "お客さんが、明日の席を聞きました。",
+      "ms": "Pelanggan bertanya tempat duduk untuk esok."
+     }
+    },
+    {
+     "gap": [
+      "{高|たか}い‿ので、{今度|こんど}‿は ",
+      "やめる",
+      " こと‿に しました。"
+     ],
+     "meaning": {
+      "en": "It's dear, so I've decided against it this time.",
+      "ja": "ツアーに誘われました",
+      "ms": "Mahal, jadi kali ini saya tak jadi."
+     },
+     "wrong": [
+      [
+       "やめた",
+       "self"
+      ],
+      [
+       "やめて",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks if you are joining the tour.",
+      "ja": "友だちが「ツアーに行きますか」と聞きました。",
+      "ms": "Kawan bertanya sama ada anda ikut lawatan itu."
+     }
+    },
+    {
+     "gap": [
+      "{交番|こうばん}‿に {行|い}った ",
+      "ところ",
+      "、{財布|さいふ}‿が {届|とど}いて いました。"
+     ],
+     "meaning": {
+      "en": "I went to the police box, and my wallet had been handed in.",
+      "ja": "うれしい話をします",
+      "ms": "Saya ke pondok polis, dan dompet sudah diserahkan."
+     },
+     "wrong": [
+      [
+       "まま",
+       "ta"
+      ],
+      [
+       "はず",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend asks what happened to your wallet.",
+      "ja": "友だちが、なくした財布のことを聞きました。",
+      "ms": "Kawan bertanya tentang dompet anda."
+     }
+    },
+    {
+     "gap": [
+      "{貴重品|きちょうひん}‿は {二|に}か{所|しょ}‿に ",
+      "{入|い}れる",
+      " こと‿に して います。"
+     ],
+     "meaning": {
+      "en": "I always keep valuables in two places.",
+      "ja": "旅行のアドバイスをします",
+      "ms": "Saya sentiasa simpan barang berharga di dua tempat."
+     },
+     "wrong": [
+      [
+       "{入|い}れた",
+       "self"
+      ],
+      [
+       "{入|い}れて",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks how you keep safe from pickpockets.",
+      "ja": "すりのことを心配している人がいます。",
+      "ms": "Seseorang bertanya cara mengelak penyeluk saku."
+     }
+    },
+    {
+     "gap": [
+      "{部長|ぶちょう}‿に ",
+      "{相談|そうだん}した",
+      " ところ、すぐ‿に いい‿と {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "I asked the head, who said yes at once.",
+      "ja": "休みの話をします",
+      "ms": "Saya berbincang dengan ketua, dan dia terus setuju."
+     },
+     "wrong": [
+      [
+       "{相談|そうだん}する",
+       "ta"
+      ],
+      [
+       "{相談|そうだん}して",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague asks if you got the leave for your trip.",
+      "ja": "同僚が、旅行の休みがもらえたか聞きました。",
+      "ms": "Rakan sekerja bertanya sama ada cuti anda diluluskan."
+     }
+    },
+    {
+     "gap": [
+      "{今夜|こんや}‿は {空港|くうこう}‿の {近|ちか}く‿に ",
+      "{泊|と}まる",
+      " こと‿に しました。"
+     ],
+     "meaning": {
+      "en": "I've decided to stay near the airport tonight.",
+      "ja": "家族を安心させます",
+      "ms": "Malam ini saya bermalam dekat lapangan terbang."
+     },
+     "wrong": [
+      [
+       "{泊|と}まった",
+       "self"
+      ],
+      [
+       "{泊|と}まって",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "Your family asks where you will sleep. The flight is cancelled.",
+      "ja": "欠航になりました。家族が、今夜のことを聞きます。",
+      "ms": "Penerbangan dibatalkan. Keluarga bertanya anda tidur di mana."
+     }
+    },
+    {
+     "gap": [
+      "{地図|ちず}‿を {見|み}た ",
+      "ところ",
+      "、{道|みち}‿を {間違|まちが}えて いました。"
+     ],
+     "meaning": {
+      "en": "I looked at the map and found we had gone the wrong way.",
+      "ja": "車を止めました",
+      "ms": "Saya tengok peta, rupa-rupanya kita silap jalan."
+     },
+     "wrong": [
+      [
+       "はず",
+       "ta"
+      ],
+      [
+       "うち‿に",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend in the car says: {遠|とお}いですね。",
+      "ja": "車の中で、友だちが「遠いですね」と言いました。",
+      "ms": "Kawan di dalam kereta berkata: {遠|とお}いですね。"
+     }
+    },
+    {
+     "gap": [
+      "{甘|あま}い {物|もの}‿は、{夜|よる}‿は {食|た}べない こと‿に ",
+      "して います",
+      "。"
+     ],
+     "meaning": {
+      "en": "I make it a rule not to eat sweets at night.",
+      "ja": "ていねいに断ります",
+      "ms": "Saya mengamalkan tidak makan manis waktu malam."
+     },
+     "wrong": [
+      [
+       "なりました",
+       "self"
+      ],
+      [
+       "ありました",
+       "self"
+      ]
+     ],
+     "ctx": {
+      "en": "The inn offers you cake late at night.",
+      "ja": "夜遅く、旅館でケーキが出ました。",
+      "ms": "Rumah tumpangan menghidangkan kek lewat malam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{見|み}つからなくて、{困|こま}りました。",
+   "about": {
+    "en": "Because it didn't; polite staff talk",
+    "ja": "「〜なくて」「〜でございます」",
+    "ms": "Kerana tidak; bahasa kakitangan"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{見|み}つからない → {見|み}つからなくて、{困|こま}りました ・ です → でございます ・ あります → ございます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "After 〜なくて comes a feeling or a state, not a request.",
+     "ja": "「〜なくて」の後は、気持ちやようすです。頼む言葉は来ません。",
+     "ms": "Selepas 〜なくて ialah perasaan atau keadaan, bukan permintaan."
+    },
+    {
+     "en": "{申|もう}し{訳|わけ}ございません is the staff form of {申|もう}し{訳|わけ}ありません.",
+     "ja": "「申し訳ございません」は、店の人の言い方です。",
+     "ms": "{申|もう}し{訳|わけ}ございません ialah bentuk kakitangan bagi {申|もう}し{訳|わけ}ありません."
+    }
+   ],
+   "decoys": [
+    "を",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "ホテル‿が ",
+      "{見|み}つからなくて",
+      "、{一|いち}{時間|じかん}‿も {歩|ある}きました。"
+     ],
+     "meaning": {
+      "en": "I couldn't find the hotel and walked for an hour.",
+      "ja": "夜、知らない町です",
+      "ms": "Hotel tak jumpa, saya berjalan sejam."
+     },
+     "wrong": [
+      [
+       "{見|み}つからないて",
+       "naku"
+      ],
+      [
+       "{見|み}つからなければ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{言葉|ことば}‿が ",
+      "わからなくて",
+      "、{大変|たいへん}‿でした。"
+     ],
+     "meaning": {
+      "en": "I didn't understand the language, and it was hard.",
+      "ja": "初めての海外旅行です",
+      "ms": "Saya tidak faham bahasanya, jadi susah."
+     },
+     "wrong": [
+      [
+       "わからないて",
+       "naku"
+      ],
+      [
+       "わかって",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "スーツケース‿が {出|で}て ",
+      "{来|こ}なくて",
+      "、{困|こま}って います。"
+     ],
+     "meaning": {
+      "en": "My suitcase hasn't come out, and I'm in trouble.",
+      "ja": "空港の窓口で言います",
+      "ms": "Bagasi tak keluar, saya buntu."
+     },
+     "wrong": [
+      [
+       "{来|こ}ないて",
+       "naku"
+      ],
+      [
+       "{来|き}て",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こちら‿が お{部屋|へや}‿の {鍵|かぎ}‿",
+      "でございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "This is the key to your room.",
+      "ja": "ホテルの受付です",
+      "ms": "Ini kunci bilik anda."
+     },
+     "wrong": [
+      [
+       "がございます",
+       "word"
+      ],
+      [
+       "をございます",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ご{迷惑|めいわく}‿を おかけして、",
+      "{申|もう}し{訳|わけ}ございません",
+      "。"
+     ],
+     "meaning": {
+      "en": "We are very sorry for the trouble.",
+      "ja": "窓口の人が謝ります",
+      "ms": "Kami memohon maaf atas kesulitan ini."
+     },
+     "wrong": [
+      [
+       "{申|もう}し{訳|わけ}いらっしゃいません",
+       "word"
+      ],
+      [
+       "{申|もう}し{訳|わけ}なさいません",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿が ",
+      "やまなくて",
+      "、{残念|ざんねん}‿でした。"
+     ],
+     "meaning": {
+      "en": "It was a pity the rain didn't stop.",
+      "ja": "島の旅行の話です",
+      "ms": "Sayang hujan tak berhenti."
+     },
+     "wrong": [
+      [
+       "やんで",
+       "sense"
+      ],
+      [
+       "やまなければ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{荷物|にもつ}‿が ",
+      "{届|とど}かなくて",
+      "、{着|き}る {服|ふく}‿が ありません。"
+     ],
+     "meaning": {
+      "en": "My bag hasn't come, and I have no clothes to wear.",
+      "ja": "ホテルから電話します",
+      "ms": "Bagasi tak sampai, saya tiada baju."
+     },
+     "wrong": [
+      [
+       "{届|とど}かないて",
+       "naku"
+      ],
+      [
+       "{届|とど}いて",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "はい、さくら {旅館|りょかん}‿",
+      "でございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Hello, this is the Sakura Inn.",
+      "ja": "旅館に電話をかけました",
+      "ms": "Helo, ini Rumah Tumpangan Sakura."
+     },
+     "wrong": [
+      [
+       "がございます",
+       "word"
+      ],
+      [
+       "にございます",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿に {電話|でんわ}‿が ",
+      "できなくて",
+      "、{心配|しんぱい}しました。"
+     ],
+     "meaning": {
+      "en": "I couldn't ring my family, and I was worried.",
+      "ja": "山の中の話です",
+      "ms": "Tak dapat menelefon keluarga, saya risau."
+     },
+     "wrong": [
+      [
+       "できないて",
+       "naku"
+      ],
+      [
+       "できて",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{午後|ごご}‿の {便|びん}‿は、まだ {空席|くうせき}‿が ",
+      "ございます",
+      "。"
+     ],
+     "meaning": {
+      "en": "The afternoon flight still has seats.",
+      "ja": "窓口の人の説明です",
+      "ms": "Penerbangan petang masih ada tempat."
+     },
+     "wrong": [
+      [
+       "でございます",
+       "word"
+      ],
+      [
+       "いらっしゃいます",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{切符|きっぷ}‿が ",
+      "{買|か}えなくて",
+      "、お{祭|まつ}り‿に {行|い}けませんでした。"
+     ],
+     "meaning": {
+      "en": "We couldn't buy tickets, so we couldn't go to the festival.",
+      "ja": "残念だった旅行です",
+      "ms": "Tiket tak dapat dibeli, jadi kami tak dapat pergi."
+     },
+     "wrong": [
+      [
+       "{買|か}えて",
+       "sense"
+      ],
+      [
+       "{買|か}えなければ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ドア‿が ",
+      "{開|あ}かなくて",
+      "、びっくりしました。"
+     ],
+     "meaning": {
+      "en": "The door wouldn't open, and I got a fright.",
+      "ja": "ホテルの部屋に入れません",
+      "ms": "Pintu tak boleh dibuka, saya terkejut."
+     },
+     "wrong": [
+      [
+       "{開|あ}かないて",
+       "naku"
+      ],
+      [
+       "{開|あ}いて",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

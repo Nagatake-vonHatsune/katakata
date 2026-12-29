@@ -35,6 +35,8 @@ export function counterKana(n, c) {
   const last = n % 10;
   if (last && c.odd[last] && n > 10 && !(c.kana === 'にん' && last < 3)) return numberKana(n - last) + c.odd[last];
   if (!last && c.odd[10] && n % 100) return numberKana(n).replace(/じゅう$/, c.odd[10]);
+  const tail = c.odd[10]?.match(/^じゅっ([かきくけこぱぴぷぺぽカキクケコ].*)/)?.[1]; // 200軒 にひゃっけん, 100本 ひゃっぽん
+  if (tail && n % 1000 && !(n % 100)) return numberKana(n).replace(/く$/, 'っ') + tail;
   return numberKana(n) + c.kana;
 }
 /** [[ and ]] (a gap on paper), an old cut and the seam between two parts of a drill sentence: read over, kept in place. */
@@ -116,8 +118,8 @@ export function verbForms(masu, rules) {
     causative: none ? [] : [...polite(makes), ...further(makes)],
     made: none ? [] : made.flatMap((x) => [...polite(x), ...further(x)]),
     command: none ? [] : [{ godan: e, ichidan: stem + 'ろ', suru: pre + 'しろ', kuru: a + 'い' }[kind], stem + 'なさい'],
-    tagaru: none ? [] : ['たがります', 'たがる', 'たがって', 'たがった', 'たがらない'].map((x) => stem + x),
-    casual: [te + 'る', te + 'た', te + 'ない', ...['う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
+    tagaru: none ? [] : ['たがります', 'たがりません', 'たがりました', 'たがる', 'たがって', 'たがった', 'たがらない', 'たがらなく'].map((x) => stem + x),
+    casual: [te + 'る', te + 'た', te + 'ない', ...['', 'う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
     prohibit: none ? [] : [dict + 'な'],
     join: [stem], // 調査し、 あり、
     zaru: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ざる'],

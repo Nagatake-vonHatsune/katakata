@@ -1,0 +1,2215 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c21",
+  "chapter": 21,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "プロジェクト‿と {会議|かいぎ}",
+    "ja": "プロジェクトと会議",
+    "ms": "Projek dan mesyuarat"
+  },
+  "can": {
+    "en": "Hand out work, ask to be allowed to do something, pass on what someone was told to do, and deal with a delay.",
+    "ja": "仕事を分けたり、「〜させてください」と頼んだり、だれかの指示を伝えたり、遅れたときに対応したりすることができます。",
+    "ms": "Mengagihkan kerja, meminta izin membuat sesuatu, menyampaikan arahan orang lain, dan menangani kelewatan."
+  },
+  "cards": [
+    {
+      "id": "ja-c21-001",
+      "text": "{失敗|しっぱい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "failure, mistake",
+        "ja": "うまくいかなかったこと",
+        "ms": "kegagalan"
+      },
+      "note": {
+        "en": "Add します: {失敗|しっぱい}します.",
+        "ja": "「{失敗|しっぱい}します」と使います。",
+        "ms": "Tambah します: {失敗|しっぱい}します."
+      },
+      "near": [
+        "{成功|せいこう}"
+      ]
+    },
+    {
+      "id": "ja-c21-002",
+      "text": "{成功|せいこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "success",
+        "ja": "うまくいったこと",
+        "ms": "kejayaan"
+      },
+      "note": {
+        "en": "Add します: {成功|せいこう}します.",
+        "ja": "「{成功|せいこう}します」と使います。",
+        "ms": "Tambah します: {成功|せいこう}します."
+      },
+      "near": [
+        "{失敗|しっぱい}"
+      ]
+    },
+    {
+      "id": "ja-c21-003",
+      "text": "{機会|きかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chance, opportunity",
+        "ja": "何かをするのに、ちょうどいい時",
+        "ms": "peluang"
+      }
+    },
+    {
+      "id": "ja-c21-004",
+      "text": "{時期|じき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time, period (of the year or a job)",
+        "ja": "「いつごろ」というとき",
+        "ms": "masa, waktu"
+      }
+    },
+    {
+      "id": "ja-c21-005",
+      "text": "{仲間|なかま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "companion, team-mate",
+        "ja": "いっしょに何かをする人",
+        "ms": "rakan sepasukan"
+      }
+    },
+    {
+      "id": "ja-c21-006",
+      "text": "{言葉|ことば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "word, language",
+        "ja": "話したり書いたりするもの",
+        "ms": "perkataan, bahasa"
+      }
+    },
+    {
+      "id": "ja-c21-007",
+      "text": "{仕方|しかた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "way of doing",
+        "ja": "どうやってするか",
+        "ms": "cara membuat"
+      }
+    },
+    {
+      "id": "ja-c21-008",
+      "text": "{関係|かんけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "connection, relationship",
+        "ja": "人と人、物と物のつながり",
+        "ms": "kaitan, hubungan"
+      }
+    },
+    {
+      "id": "ja-c21-009",
+      "text": "プロジェクト",
+      "pos": "noun",
+      "meaning": {
+        "en": "project",
+        "ja": "チームで、期限までにする大きい仕事",
+        "ms": "projek"
+      }
+    },
+    {
+      "id": "ja-c21-010",
+      "text": "チーム",
+      "pos": "noun",
+      "meaning": {
+        "en": "team",
+        "ja": "いっしょに働く人たち",
+        "ms": "pasukan"
+      }
+    },
+    {
+      "id": "ja-c21-011",
+      "text": "メンバー",
+      "pos": "noun",
+      "meaning": {
+        "en": "member",
+        "ja": "チームに入っている人",
+        "ms": "ahli"
+      }
+    },
+    {
+      "id": "ja-c21-012",
+      "text": "リーダー",
+      "pos": "noun",
+      "meaning": {
+        "en": "leader",
+        "ja": "チームの、いちばん前に立つ人",
+        "ms": "ketua"
+      }
+    },
+    {
+      "id": "ja-c21-013",
+      "text": "{役割|やくわり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "role, part",
+        "ja": "チームの中で、その人がすること",
+        "ms": "peranan"
+      }
+    },
+    {
+      "id": "ja-c21-014",
+      "text": "{責任|せきにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "responsibility",
+        "ja": "自分の仕事を、最後までしなければならないこと",
+        "ms": "tanggungjawab"
+      }
+    },
+    {
+      "id": "ja-c21-015",
+      "text": "{目的|もくてき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "purpose, aim",
+        "ja": "何のためにするか",
+        "ms": "tujuan"
+      }
+    },
+    {
+      "id": "ja-c21-016",
+      "text": "{作業|さぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "work, task",
+        "ja": "手や体、パソコンを使ってする仕事",
+        "ms": "kerja (yang dilakukan)"
+      },
+      "note": {
+        "en": "Add します: {作業|さぎょう}します.",
+        "ja": "「{作業|さぎょう}します」と使います。",
+        "ms": "Tambah します: {作業|さぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c21-017",
+      "text": "{進行|しんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "progress, running (a meeting)",
+        "ja": "前に進むこと、会議を進めること",
+        "ms": "perjalanan, pengendalian"
+      }
+    },
+    {
+      "id": "ja-c21-018",
+      "text": "{段階|だんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stage, step",
+        "ja": "進む途中の、一つ一つ",
+        "ms": "peringkat"
+      }
+    },
+    {
+      "id": "ja-c21-019",
+      "text": "{日程|にってい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "schedule",
+        "ja": "いつ何をするかの予定",
+        "ms": "jadual"
+      }
+    },
+    {
+      "id": "ja-c21-020",
+      "text": "{企画|きかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plan, project idea",
+        "ja": "新しくすることを考えて、まとめたもの",
+        "ms": "rancangan, idea projek"
+      },
+      "note": {
+        "en": "Add します: {企画|きかく}します.",
+        "ja": "「{企画|きかく}します」と使います。",
+        "ms": "Tambah します: {企画|きかく}します."
+      }
+    },
+    {
+      "id": "ja-c21-021",
+      "text": "{提案|ていあん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "proposal, suggestion",
+        "ja": "「こうしませんか」と言うこと",
+        "ms": "cadangan"
+      },
+      "note": {
+        "en": "Add します: {提案|ていあん}します.",
+        "ja": "「{提案|ていあん}します」と使います。",
+        "ms": "Tambah します: {提案|ていあん}します."
+      }
+    },
+    {
+      "id": "ja-c21-022",
+      "text": "{案|あん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "idea, draft plan",
+        "ja": "まだ決まっていない考え",
+        "ms": "cadangan, draf"
+      }
+    },
+    {
+      "id": "ja-c21-023",
+      "text": "アイデア",
+      "pos": "noun",
+      "meaning": {
+        "en": "idea",
+        "ja": "ふと考えた、いいこと",
+        "ms": "idea"
+      }
+    },
+    {
+      "id": "ja-c21-024",
+      "text": "{意見|いけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opinion",
+        "ja": "「わたしはこう思う」ということ",
+        "ms": "pendapat"
+      }
+    },
+    {
+      "id": "ja-c21-025",
+      "text": "{議題|ぎだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "item on the agenda",
+        "ja": "会議で話すこと",
+        "ms": "agenda, perkara dibincangkan"
+      }
+    },
+    {
+      "id": "ja-c21-026",
+      "text": "グラフ",
+      "pos": "noun",
+      "meaning": {
+        "en": "graph, chart",
+        "ja": "数字を線や形で見せるもの",
+        "ms": "graf"
+      }
+    },
+    {
+      "id": "ja-c21-027",
+      "text": "{表|ひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "table, list",
+        "ja": "数字や言葉を、四角に並べたもの",
+        "ms": "jadual, senarai"
+      }
+    },
+    {
+      "id": "ja-c21-028",
+      "text": "{図|ず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "diagram, figure",
+        "ja": "わかりやすくするための絵",
+        "ms": "rajah"
+      }
+    },
+    {
+      "id": "ja-c21-029",
+      "text": "データ",
+      "pos": "noun",
+      "meaning": {
+        "en": "data",
+        "ja": "調べて集めた数字など",
+        "ms": "data"
+      }
+    },
+    {
+      "id": "ja-c21-030",
+      "text": "{報告|ほうこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "report",
+        "ja": "どうなったか、伝えること",
+        "ms": "laporan"
+      },
+      "note": {
+        "en": "Add します: {報告|ほうこく}します.",
+        "ja": "「{報告|ほうこく}します」と使います。",
+        "ms": "Tambah します: {報告|ほうこく}します."
+      }
+    },
+    {
+      "id": "ja-c21-031",
+      "text": "{連絡先|れんらくさき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "contact details",
+        "ja": "電話番号やメールなど",
+        "ms": "butiran hubungan"
+      }
+    },
+    {
+      "id": "ja-c21-032",
+      "text": "{打|う}ち{合|あ}わせ",
+      "pos": "noun",
+      "meaning": {
+        "en": "meeting (to plan work)",
+        "ja": "仕事の前に、少ない人数で相談すること",
+        "ms": "perbincangan kerja"
+      }
+    },
+    {
+      "id": "ja-c21-033",
+      "text": "{問題|もんだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "problem; question",
+        "ja": "困ったこと、答えなければならないこと",
+        "ms": "masalah; soalan"
+      }
+    },
+    {
+      "id": "ja-c21-034",
+      "text": "{上司|じょうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's boss",
+        "ja": "会社で、自分の上の人",
+        "ms": "ketua, bos"
+      },
+      "near": [
+        "{部下|ぶか}"
+      ]
+    },
+    {
+      "id": "ja-c21-035",
+      "text": "{部下|ぶか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person who reports to you",
+        "ja": "会社で、自分の下で働く人",
+        "ms": "orang bawahan"
+      },
+      "near": [
+        "{上司|じょうし}"
+      ]
+    },
+    {
+      "id": "ja-c21-036",
+      "text": "{先輩|せんぱい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "senior (at work or school)",
+        "ja": "自分より先に入った人",
+        "ms": "senior"
+      },
+      "near": [
+        "{後輩|こうはい}"
+      ]
+    },
+    {
+      "id": "ja-c21-037",
+      "text": "{後輩|こうはい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "junior (at work or school)",
+        "ja": "自分より後に入った人",
+        "ms": "junior"
+      },
+      "near": [
+        "{先輩|せんぱい}"
+      ]
+    },
+    {
+      "id": "ja-c21-038",
+      "text": "{新人|しんじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "newcomer, new employee",
+        "ja": "入ったばかりの人",
+        "ms": "pekerja baharu"
+      }
+    },
+    {
+      "id": "ja-c21-039",
+      "text": "{社員|しゃいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "employee, staff",
+        "ja": "その会社で働いている人",
+        "ms": "kakitangan syarikat"
+      }
+    },
+    {
+      "id": "ja-c21-040",
+      "text": "アルバイト",
+      "pos": "noun",
+      "meaning": {
+        "en": "part-time job",
+        "ja": "学生などが、短い時間する仕事",
+        "ms": "kerja sambilan"
+      },
+      "note": {
+        "en": "Add します: アルバイトします.",
+        "ja": "「アルバイトします」と使います。",
+        "ms": "Tambah します: アルバイトします."
+      }
+    },
+    {
+      "id": "ja-c21-041",
+      "text": "{課|か}",
+      "pos": "noun",
+      "meaning": {
+        "en": "section (of a company)",
+        "ja": "部の中の、小さいグループ",
+        "ms": "seksyen"
+      }
+    },
+    {
+      "id": "ja-c21-042",
+      "text": "{課長|かちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "section chief",
+        "ja": "課の、いちばん上の人",
+        "ms": "ketua seksyen"
+      }
+    },
+    {
+      "id": "ja-c21-043",
+      "text": "{社長|しゃちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "company president",
+        "ja": "会社の、いちばん上の人",
+        "ms": "presiden syarikat"
+      }
+    },
+    {
+      "id": "ja-c21-044",
+      "text": "{部|ぶ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "department",
+        "ja": "会社の中の、大きいグループ",
+        "ms": "jabatan"
+      }
+    },
+    {
+      "id": "ja-c21-045",
+      "text": "{営業|えいぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sales; being open for business",
+        "ja": "お客さんに会って、物を売る仕事",
+        "ms": "jualan; beroperasi"
+      },
+      "note": {
+        "en": "Add します: {営業|えいぎょう}します.",
+        "ja": "「{営業|えいぎょう}します」と使います。",
+        "ms": "Tambah します: {営業|えいぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c21-046",
+      "text": "{人事|じんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "personnel, HR",
+        "ja": "社員を入れたり、場所を決めたりする仕事",
+        "ms": "sumber manusia"
+      }
+    },
+    {
+      "id": "ja-c21-047",
+      "text": "{研修|けんしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "training",
+        "ja": "仕事のために勉強すること",
+        "ms": "latihan (kerja)"
+      }
+    },
+    {
+      "id": "ja-c21-048",
+      "text": "{給料|きゅうりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "salary, pay",
+        "ja": "働いて、毎月もらうお金",
+        "ms": "gaji"
+      }
+    },
+    {
+      "id": "ja-c21-049",
+      "text": "ボーナス",
+      "pos": "noun",
+      "meaning": {
+        "en": "bonus",
+        "ja": "給料のほかに、夏や冬にもらうお金",
+        "ms": "bonus"
+      }
+    },
+    {
+      "id": "ja-c21-050",
+      "text": "{昇進|しょうしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "promotion",
+        "ja": "課長や部長になること",
+        "ms": "kenaikan pangkat"
+      },
+      "note": {
+        "en": "Add します: {昇進|しょうしん}します.",
+        "ja": "「{昇進|しょうしん}します」と使います。",
+        "ms": "Tambah します: {昇進|しょうしん}します."
+      }
+    },
+    {
+      "id": "ja-c21-051",
+      "text": "{転勤|てんきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "transfer (to another office)",
+        "ja": "同じ会社の、ほかの町の場所で働くこと",
+        "ms": "pertukaran tempat kerja"
+      },
+      "note": {
+        "en": "Add します: {転勤|てんきん}します.",
+        "ja": "「{転勤|てんきん}します」と使います。",
+        "ms": "Tambah します: {転勤|てんきん}します."
+      }
+    },
+    {
+      "id": "ja-c21-052",
+      "text": "{休暇|きゅうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leave, holiday from work",
+        "ja": "会社を休む日",
+        "ms": "cuti"
+      }
+    },
+    {
+      "id": "ja-c21-053",
+      "text": "{有給休暇|ゆうきゅうきゅうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paid leave",
+        "ja": "給料をもらって休む日",
+        "ms": "cuti bergaji"
+      }
+    },
+    {
+      "id": "ja-c21-054",
+      "text": "{出勤|しゅっきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "going to work, being at work",
+        "ja": "仕事に行くこと",
+        "ms": "datang bekerja"
+      },
+      "note": {
+        "en": "Add します: {出勤|しゅっきん}します.",
+        "ja": "「{出勤|しゅっきん}します」と使います。",
+        "ms": "Tambah します: {出勤|しゅっきん}します."
+      }
+    },
+    {
+      "id": "ja-c21-055",
+      "text": "{出社|しゅっしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "coming in to the office",
+        "ja": "会社に来ること",
+        "ms": "datang ke pejabat"
+      },
+      "note": {
+        "en": "Add します: {出社|しゅっしゃ}します.",
+        "ja": "「{出社|しゅっしゃ}します」と使います。",
+        "ms": "Tambah します: {出社|しゅっしゃ}します."
+      },
+      "near": [
+        "{退社|たいしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c21-056",
+      "text": "{退社|たいしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving the office; leaving a company",
+        "ja": "仕事が終わって、会社を出ること",
+        "ms": "balik dari pejabat; berhenti kerja"
+      },
+      "note": {
+        "en": "Add します: {退社|たいしゃ}します.",
+        "ja": "「{退社|たいしゃ}します」と使います。",
+        "ms": "Tambah します: {退社|たいしゃ}します."
+      },
+      "near": [
+        "{出社|しゅっしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c21-057",
+      "text": "{勤務|きんむ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "duty, working (hours)",
+        "ja": "会社などで働くこと。書類の言葉",
+        "ms": "bertugas"
+      },
+      "note": {
+        "en": "Add します: {勤務|きんむ}します.",
+        "ja": "「{勤務|きんむ}します」と使います。",
+        "ms": "Tambah します: {勤務|きんむ}します."
+      }
+    },
+    {
+      "id": "ja-c21-058",
+      "text": "{変更|へんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "change (to a plan)",
+        "ja": "予定などを変えること",
+        "ms": "perubahan"
+      },
+      "note": {
+        "en": "Add します: {変更|へんこう}します.",
+        "ja": "「{変更|へんこう}します」と使います。",
+        "ms": "Tambah します: {変更|へんこう}します."
+      }
+    },
+    {
+      "id": "ja-c21-059",
+      "text": "{延期|えんき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "putting off, postponement",
+        "ja": "予定の日を、後にすること",
+        "ms": "penangguhan"
+      },
+      "note": {
+        "en": "Add します: {延期|えんき}します.",
+        "ja": "「{延期|えんき}します」と使います。",
+        "ms": "Tambah します: {延期|えんき}します."
+      }
+    },
+    {
+      "id": "ja-c21-060",
+      "text": "{協力|きょうりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cooperation",
+        "ja": "力を合わせて、いっしょにすること",
+        "ms": "kerjasama"
+      },
+      "note": {
+        "en": "Add します: {協力|きょうりょく}します.",
+        "ja": "「{協力|きょうりょく}します」と使います。",
+        "ms": "Tambah します: {協力|きょうりょく}します."
+      }
+    },
+    {
+      "id": "ja-c21-061",
+      "text": "{調整|ちょうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "adjustment, coordination",
+        "ja": "みんなに合うように、少し変えること",
+        "ms": "penyelarasan"
+      },
+      "note": {
+        "en": "Add します: {調整|ちょうせい}します.",
+        "ja": "「{調整|ちょうせい}します」と使います。",
+        "ms": "Tambah します: {調整|ちょうせい}します."
+      }
+    },
+    {
+      "id": "ja-c21-062",
+      "text": "{承認|しょうにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "approval",
+        "ja": "上の人が「いいです」と決めること",
+        "ms": "kelulusan"
+      },
+      "note": {
+        "en": "Add します: {承認|しょうにん}します.",
+        "ja": "「{承認|しょうにん}します」と使います。",
+        "ms": "Tambah します: {承認|しょうにん}します."
+      }
+    },
+    {
+      "id": "ja-c21-063",
+      "text": "{修正|しゅうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "correction, revision",
+        "ja": "まちがいや、よくない所を直すこと",
+        "ms": "pembetulan"
+      },
+      "note": {
+        "en": "Add します: {修正|しゅうせい}します.",
+        "ja": "「{修正|しゅうせい}します」と使います。",
+        "ms": "Tambah します: {修正|しゅうせい}します."
+      }
+    },
+    {
+      "id": "ja-c21-064",
+      "text": "{確認|かくにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "checking, confirmation",
+        "ja": "まちがいがないか、見たり聞いたりすること",
+        "ms": "pengesahan, semakan"
+      },
+      "note": {
+        "en": "Add します: {確認|かくにん}します.",
+        "ja": "「{確認|かくにん}します」と使います。",
+        "ms": "Tambah します: {確認|かくにん}します."
+      }
+    },
+    {
+      "id": "ja-c21-065",
+      "text": "{添付|てんぷ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "attaching (a file)",
+        "ja": "メールに書類などを付けること",
+        "ms": "lampiran"
+      },
+      "note": {
+        "en": "Add します: {添付|てんぷ}します.",
+        "ja": "「{添付|てんぷ}します」と使います。",
+        "ms": "Tambah します: {添付|てんぷ}します."
+      }
+    },
+    {
+      "id": "ja-c21-066",
+      "text": "ファイル",
+      "pos": "noun",
+      "meaning": {
+        "en": "file",
+        "ja": "書類を入れる物、パソコンの中の書類",
+        "ms": "fail"
+      }
+    },
+    {
+      "id": "ja-c21-067",
+      "text": "{印刷|いんさつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "printing",
+        "ja": "パソコンの書類を、紙に出すこと",
+        "ms": "pencetakan"
+      },
+      "note": {
+        "en": "Add します: {印刷|いんさつ}します.",
+        "ja": "「{印刷|いんさつ}します」と使います。",
+        "ms": "Tambah します: {印刷|いんさつ}します."
+      }
+    },
+    {
+      "id": "ja-c21-068",
+      "text": "{コピー機|コピーき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "photocopier",
+        "ja": "同じ書類を何枚も作る機械",
+        "ms": "mesin fotostat"
+      }
+    },
+    {
+      "id": "ja-c21-069",
+      "text": "{取引先|とりひきさき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "business partner, client",
+        "ja": "いっしょに仕事をしている、ほかの会社",
+        "ms": "rakan niaga"
+      }
+    },
+    {
+      "id": "ja-c21-070",
+      "text": "{注文|ちゅうもん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "order",
+        "ja": "「これをください」と頼むこと",
+        "ms": "pesanan"
+      },
+      "note": {
+        "en": "Add します: {注文|ちゅうもん}します.",
+        "ja": "「{注文|ちゅうもん}します」と使います。",
+        "ms": "Tambah します: {注文|ちゅうもん}します."
+      }
+    },
+    {
+      "id": "ja-c21-071",
+      "text": "{納品|のうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "delivery (of goods ordered)",
+        "ja": "注文された物を届けること",
+        "ms": "penghantaran barang"
+      },
+      "note": {
+        "en": "Add します: {納品|のうひん}します.",
+        "ja": "「{納品|のうひん}します」と使います。",
+        "ms": "Tambah します: {納品|のうひん}します."
+      }
+    },
+    {
+      "id": "ja-c21-072",
+      "text": "{在庫|ざいこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stock",
+        "ja": "店や会社に、今ある物",
+        "ms": "stok"
+      }
+    },
+    {
+      "id": "ja-c21-073",
+      "text": "{見積|みつ}もり",
+      "pos": "noun",
+      "meaning": {
+        "en": "estimate, quotation",
+        "ja": "いくらかかるか、先に計算した紙",
+        "ms": "sebut harga"
+      }
+    },
+    {
+      "id": "ja-c21-074",
+      "text": "{品質|ひんしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "quality (of goods)",
+        "ja": "物がいいか悪いか",
+        "ms": "kualiti"
+      }
+    },
+    {
+      "id": "ja-c21-075",
+      "text": "{能力|のうりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ability",
+        "ja": "何かができる力",
+        "ms": "kebolehan"
+      }
+    },
+    {
+      "id": "ja-c21-076",
+      "text": "{成果|せいか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "results, fruits (of work)",
+        "ja": "頑張って、できたいいもの",
+        "ms": "hasil"
+      }
+    },
+    {
+      "id": "ja-c21-077",
+      "text": "{評価|ひょうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evaluation, rating",
+        "ja": "いいか悪いか、考えて決めること",
+        "ms": "penilaian"
+      },
+      "note": {
+        "en": "Add します: {評価|ひょうか}します.",
+        "ja": "「{評価|ひょうか}します」と使います。",
+        "ms": "Tambah します: {評価|ひょうか}します."
+      }
+    },
+    {
+      "id": "ja-c21-078",
+      "text": "によって",
+      "pos": "particle",
+      "meaning": {
+        "en": "depending on",
+        "ja": "それが変わると、これも変わるとき",
+        "ms": "bergantung pada, mengikut"
+      }
+    },
+    {
+      "id": "ja-c21-079",
+      "text": "〜{書|しょ}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… paper, … document",
+        "ja": "書類の名前を作る言葉",
+        "ms": "surat …, dokumen …"
+      },
+      "forms": [
+        "{報告書|ほうこくしょ}",
+        "{企画書|きかくしょ}"
+      ]
+    },
+    {
+      "id": "ja-c21-080",
+      "text": "〜{員|いん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… member, … staff",
+        "ja": "そこで働く人、中に入っている人",
+        "ms": "ahli …, petugas …"
+      }
+    },
+    {
+      "id": "ja-c21-081",
+      "text": "〜{長|ちょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "head of …",
+        "ja": "いちばん上の人",
+        "ms": "ketua …"
+      }
+    },
+    {
+      "id": "ja-c21-082",
+      "text": "〜{先|さき}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "the place (you go to for …)",
+        "ja": "何かをするために行く所",
+        "ms": "tempat (untuk …)"
+      },
+      "forms": [
+        "{出張先|しゅっちょうさき}"
+      ]
+    },
+    {
+      "id": "ja-c21-083",
+      "text": "{配|くば}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "hand out",
+        "ja": "一人一人に渡すこと",
+        "ms": "mengedarkan"
+      }
+    },
+    {
+      "id": "ja-c21-084",
+      "text": "やります",
+      "pos": "verb",
+      "meaning": {
+        "en": "do (casual)",
+        "ja": "「します」の、友だちに使う言い方",
+        "ms": "buat (santai)"
+      }
+    },
+    {
+      "id": "ja-c21-085",
+      "text": "{立|た}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "make (a plan); stand (something) up",
+        "ja": "計画などを作ること",
+        "ms": "membuat (rancangan); menegakkan"
+      },
+      "note": {
+        "en": "{計画|けいかく}を {立|た}てます: make a plan.",
+        "ja": "「計画を立てます」とよく言います。",
+        "ms": "{計画|けいかく}を {立|た}てます: membuat rancangan."
+      }
+    },
+    {
+      "id": "ja-c21-086",
+      "text": "{向|む}かいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "head for, face",
+        "ja": "そちらのほうへ行くこと",
+        "ms": "menuju ke"
+      }
+    },
+    {
+      "id": "ja-c21-087",
+      "text": "{動|うご}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "move (something)",
+        "ja": "物の場所を変えること",
+        "ms": "menggerakkan, mengalihkan"
+      }
+    },
+    {
+      "id": "ja-c21-088",
+      "text": "{任|まか}せます",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave to, entrust to",
+        "ja": "「あなたがしてください」と、全部頼むこと",
+        "ms": "menyerahkan kepada"
+      }
+    },
+    {
+      "id": "ja-c21-089",
+      "text": "{進|すす}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "move forward with",
+        "ja": "仕事などを、前に行かせること",
+        "ms": "meneruskan, menjalankan"
+      }
+    },
+    {
+      "id": "ja-c21-090",
+      "text": "{進|すす}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go forward, make progress",
+        "ja": "前に行くこと",
+        "ms": "maju, berjalan"
+      }
+    },
+    {
+      "id": "ja-c21-091",
+      "text": "{引|ひ}き{受|う}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take on, accept (a job)",
+        "ja": "「わたしがします」と言うこと",
+        "ms": "menerima (tugas)"
+      }
+    },
+    {
+      "id": "ja-c21-092",
+      "text": "{引|ひ}き{継|つ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take over (from someone)",
+        "ja": "前の人の仕事を続けること",
+        "ms": "mengambil alih"
+      }
+    },
+    {
+      "id": "ja-c21-093",
+      "text": "まとめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put together, sum up",
+        "ja": "いろいろなことを、一つにすること",
+        "ms": "merumuskan, mengumpulkan"
+      }
+    },
+    {
+      "id": "ja-c21-094",
+      "text": "まとまります",
+      "pos": "verb",
+      "meaning": {
+        "en": "come together, be settled",
+        "ja": "いろいろな意見が、一つになること",
+        "ms": "menjadi satu, dipersetujui"
+      }
+    },
+    {
+      "id": "ja-c21-095",
+      "text": "{仕上|しあ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "finish off, complete",
+        "ja": "最後まで、きれいに作ること",
+        "ms": "menyiapkan"
+      }
+    },
+    {
+      "id": "ja-c21-096",
+      "text": "{延|の}ばします",
+      "pos": "verb",
+      "meaning": {
+        "en": "put off, extend",
+        "ja": "予定の日を、後にすること",
+        "ms": "menangguhkan, melanjutkan"
+      }
+    },
+    {
+      "id": "ja-c21-097",
+      "text": "{延|の}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be put off, be extended",
+        "ja": "予定より後になること",
+        "ms": "ditangguhkan, berlanjutan"
+      }
+    },
+    {
+      "id": "ja-c21-098",
+      "text": "{指示|しじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "instructions",
+        "ja": "「こうしてください」と、上の人が言うこと",
+        "ms": "arahan"
+      },
+      "note": {
+        "en": "Add します: {指示|しじ}します.",
+        "ja": "「{指示|しじ}します」と使います。",
+        "ms": "Tambah します: {指示|しじ}します."
+      }
+    },
+    {
+      "id": "ja-c21-099",
+      "text": "{参加|さんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "taking part",
+        "ja": "いっしょにすること、中に入ること",
+        "ms": "penyertaan"
+      },
+      "note": {
+        "en": "Add します: {参加|さんか}します.",
+        "ja": "「{参加|さんか}します」と使います。",
+        "ms": "Tambah します: {参加|さんか}します."
+      }
+    },
+    {
+      "id": "ja-c21-100",
+      "text": "{発表|はっぴょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "presentation, announcement",
+        "ja": "みんなの前で話すこと",
+        "ms": "pembentangan, pengumuman"
+      },
+      "note": {
+        "en": "Add します: {発表|はっぴょう}します.",
+        "ja": "「{発表|はっぴょう}します」と使います。",
+        "ms": "Tambah します: {発表|はっぴょう}します."
+      }
+    },
+    {
+      "id": "ja-c21-101",
+      "text": "{話|はな}し{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "discuss",
+        "ja": "みんなで意見を言って、相談すること",
+        "ms": "berbincang"
+      }
+    },
+    {
+      "id": "ja-c21-102",
+      "text": "{手配|てはい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "arranging, booking",
+        "ja": "必要な人や物を準備すること",
+        "ms": "pengaturan, urusan"
+      },
+      "note": {
+        "en": "Add します: {手配|てはい}します.",
+        "ja": "「{手配|てはい}します」と使います。",
+        "ms": "Tambah します: {手配|てはい}します."
+      }
+    },
+    {
+      "id": "ja-c21-103",
+      "text": "{認|みと}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "approve, admit",
+        "ja": "「そうです」「いいです」と言うこと",
+        "ms": "meluluskan, mengakui"
+      }
+    },
+    {
+      "id": "ja-c21-104",
+      "text": "{求|もと}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask for, seek",
+        "ja": "「ほしい」「してほしい」と言うこと",
+        "ms": "meminta, mencari"
+      }
+    },
+    {
+      "id": "ja-c21-105",
+      "text": "{頼|たの}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask (someone to do)",
+        "ja": "「お願いします」と言うこと",
+        "ms": "meminta tolong"
+      }
+    },
+    {
+      "id": "ja-c21-106",
+      "text": "{抱|かか}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "have on one's hands; hold in one's arms",
+        "ja": "仕事や問題を、たくさん持っていること",
+        "ms": "menanggung; memeluk, menjinjing"
+      }
+    },
+    {
+      "id": "ja-c21-107",
+      "text": "{集|あつ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "collect, gather",
+        "ja": "いろいろな所から、一つの所に持ってくること",
+        "ms": "mengumpulkan"
+      }
+    },
+    {
+      "id": "ja-c21-108",
+      "text": "{締|し}め{切|き}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "close (applications)",
+        "ja": "「もう受け取りません」とすること",
+        "ms": "menutup (permohonan)"
+      }
+    },
+    {
+      "id": "ja-c21-109",
+      "text": "{担当|たんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being in charge of",
+        "ja": "その仕事を、自分がすること",
+        "ms": "bertanggungjawab atas"
+      },
+      "note": {
+        "en": "Add します: {担当|たんとう}します.",
+        "ja": "「{担当|たんとう}します」と使います。",
+        "ms": "Tambah します: {担当|たんとう}します."
+      }
+    },
+    {
+      "id": "ja-c21-110",
+      "text": "いろいろ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "various, all sorts",
+        "ja": "一つじゃなくて、たくさんあるようす",
+        "ms": "pelbagai"
+      }
+    },
+    {
+      "id": "ja-c21-111",
+      "text": "わたしたち",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "we, us",
+        "ja": "わたしと、ほかの人",
+        "ms": "kami, kita"
+      }
+    },
+    {
+      "id": "ja-c21-112",
+      "text": "お{世話|せわ}になって います",
+      "pos": "expression",
+      "meaning": {
+        "en": "thank you for your continued help (business greeting)",
+        "ja": "仕事のメールや電話の、最初のあいさつ",
+        "ms": "terima kasih atas bantuan selama ini (salam urusan)"
+      }
+    },
+    {
+      "id": "ja-c21-113",
+      "text": "{順調|じゅんちょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "going well, smooth",
+        "ja": "問題がなくて、いい進み方のようす",
+        "ms": "lancar"
+      }
+    },
+    {
+      "id": "ja-c21-114",
+      "text": "{重要|じゅうよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "important",
+        "ja": "とても大切なようす",
+        "ms": "penting"
+      }
+    },
+    {
+      "id": "ja-c21-115",
+      "text": "{柔軟|じゅうなん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "flexible",
+        "ja": "必要なとき、考えを変えられるようす",
+        "ms": "fleksibel"
+      }
+    },
+    {
+      "id": "ja-c21-116",
+      "text": "{具体的|ぐたいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "concrete, specific",
+        "ja": "例や数字があって、よくわかるようす",
+        "ms": "konkrit, khusus"
+      }
+    },
+    {
+      "id": "ja-c21-117",
+      "text": "{効率的|こうりつてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "efficient",
+        "ja": "時間やお金を無駄にしないようす",
+        "ms": "cekap"
+      }
+    },
+    {
+      "id": "ja-c21-118",
+      "text": "または",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "or",
+        "ja": "どちらか一つ",
+        "ms": "atau"
+      }
+    },
+    {
+      "id": "ja-c21-119",
+      "text": "そこで",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "so, therefore (one took a step)",
+        "ja": "そういう理由で、次のことをしたとき",
+        "ms": "maka, oleh itu"
+      }
+    },
+    {
+      "id": "ja-c21-120",
+      "text": "{最|もっと}も",
+      "pos": "adverb",
+      "meaning": {
+        "en": "the most",
+        "ja": "「いちばん」の、かたい言い方",
+        "ms": "paling"
+      }
+    },
+    {
+      "id": "ja-c21-121",
+      "text": "{次|つぎ}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "next, secondly",
+        "ja": "一つ目の後",
+        "ms": "seterusnya"
+      }
+    },
+    {
+      "id": "ja-c21-122",
+      "text": "しっかり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "firmly, properly",
+        "ja": "強く、まちがいなく",
+        "ms": "dengan kukuh, betul-betul"
+      }
+    },
+    {
+      "id": "ja-c21-123",
+      "text": "{至急|しきゅう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "urgently, at once",
+        "ja": "とても急いで",
+        "ms": "dengan segera"
+      }
+    },
+    {
+      "id": "ja-c21-124",
+      "text": "{予定通|よていどお}り",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as planned",
+        "ja": "予定と同じように",
+        "ms": "seperti dirancang"
+      }
+    },
+    {
+      "id": "ja-c21-125",
+      "text": "{改|あらた}めて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "again, another time (properly)",
+        "ja": "もう一度、ちゃんと",
+        "ms": "sekali lagi, semula"
+      }
+    },
+    {
+      "id": "ja-c21-126",
+      "text": "ようやく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at last, finally",
+        "ja": "長い時間の後で、やっと",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "ja-c21-127",
+      "text": "{直接|ちょくせつ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "directly",
+        "ja": "間にだれも入れないで",
+        "ms": "secara langsung"
+      }
+    },
+    {
+      "id": "ja-c21-128",
+      "text": "{今|いま}のところ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for now, so far",
+        "ja": "この後は変わるかもしれないけれど、今は",
+        "ms": "setakat ini"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c21-f01",
+      "pattern": "___に ___を ___せます。",
+      "sentences": [
+        {
+          "text": "{部長|ぶちょう}‿は {新人|しんじん}‿に {資料|しりょう}‿を {作|つく}らせました。",
+          "meaning": {
+            "en": "The head had the newcomer make the materials.",
+            "ja": "初めての仕事の話です",
+            "ms": "Ketua jabatan menyuruh pekerja baharu menyediakan bahan."
+          }
+        },
+        {
+          "text": "{部下|ぶか}‿を {出張|しゅっちょう}‿に {行|い}かせます。",
+          "meaning": {
+            "en": "I'll send one of my people on the business trip.",
+            "ja": "課長が、出張の人を決めます",
+            "ms": "Saya akan menghantar orang bawahan saya bertugas luar."
+          }
+        },
+        {
+          "text": "{新人|しんじん}‿に いろいろ‿な {仕事|しごと}‿を {経験|けいけん}させます。",
+          "meaning": {
+            "en": "We let newcomers try all kinds of work.",
+            "ja": "研修の説明です",
+            "ms": "Kami memberi pekerja baharu merasai pelbagai kerja."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿に {自分|じぶん}‿で {決|き}めさせて います。",
+          "meaning": {
+            "en": "I let my children decide for themselves.",
+            "ja": "家での話です",
+            "ms": "Saya membiarkan anak-anak membuat keputusan sendiri."
+          }
+        },
+        {
+          "text": "{取引先|とりひきさき}‿を {待|ま}たせて‿は いけません。",
+          "meaning": {
+            "en": "You mustn't keep a client waiting.",
+            "ja": "先輩が後輩に教えます",
+            "ms": "Tidak boleh membuat rakan niaga menunggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f02",
+      "pattern": "___せて ください。/ ___せて いただけませんか。",
+      "sentences": [
+        {
+          "text": "この {仕事|しごと}‿は わたし‿に やらせて ください。",
+          "meaning": {
+            "en": "Please let me do this job.",
+            "ja": "会議で、自分から言います",
+            "ms": "Biar saya buat kerja ini."
+          }
+        },
+        {
+          "text": "{少|すこ}し {考|かんが}えさせて ください。",
+          "meaning": {
+            "en": "Please let me think about it for a little.",
+            "ja": "すぐに返事ができません",
+            "ms": "Beri saya masa untuk berfikir."
+          }
+        },
+        {
+          "text": "{明日|あした}、{休|やす}ませて いただけませんか。",
+          "meaning": {
+            "en": "Could I possibly take tomorrow off?",
+            "ja": "上司に頼みます",
+            "ms": "Boleh saya bercuti esok?"
+          }
+        },
+        {
+          "text": "その {資料|しりょう}‿を {見|み}させて ください。",
+          "meaning": {
+            "en": "Please let me see those materials.",
+            "ja": "同僚に頼みます",
+            "ms": "Izinkan saya melihat bahan itu."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿で {発表|はっぴょう}させて いただけませんか。",
+          "meaning": {
+            "en": "Would you let me present at the meeting?",
+            "ja": "リーダーに頼みます",
+            "ms": "Boleh saya membentangkannya dalam mesyuarat?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f03",
+      "pattern": "___ように {言|い}います。/ ___ように {頼|たの}みます。",
+      "sentences": [
+        {
+          "text": "{部長|ぶちょう}‿は わたし‿に {報告書|ほうこくしょ}‿を {出|だ}す‿ように {言|い}いました。",
+          "meaning": {
+            "en": "The head told me to hand in the report.",
+            "ja": "今日の仕事を同僚に話します",
+            "ms": "Ketua jabatan menyuruh saya menghantar laporan."
+          }
+        },
+        {
+          "text": "{取引先|とりひきさき}‿に {早|はや}く {納品|のうひん}する‿ように {頼|たの}みました。",
+          "meaning": {
+            "en": "I asked the supplier to deliver early.",
+            "ja": "電話の後で、報告します",
+            "ms": "Saya meminta pembekal menghantar awal."
+          }
+        },
+        {
+          "text": "{医者|いしゃ}‿に お{酒|さけ}‿を {飲|の}まない‿ように {言|い}われました。",
+          "meaning": {
+            "en": "The doctor told me not to drink.",
+            "ja": "飲み会を断る理由です",
+            "ms": "Doktor melarang saya minum arak."
+          }
+        },
+        {
+          "text": "{新人|しんじん}‿に {先輩|せんぱい}‿の {話|はなし}‿を よく {聞|き}く‿ように {言|い}って ください。",
+          "meaning": {
+            "en": "Please tell the newcomer to listen well to the seniors.",
+            "ja": "先輩に頼みます",
+            "ms": "Tolong beritahu pekerja baharu supaya mendengar cakap senior."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿に {早|はや}く {帰|かえ}る‿ように {頼|たの}まれました。",
+          "meaning": {
+            "en": "My family asked me to come home early.",
+            "ja": "今日は残業できません",
+            "ms": "Keluarga meminta saya balik awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f04",
+      "pattern": "___{間|あいだ}に、___。/ ___うちに、___。",
+      "sentences": [
+        {
+          "text": "{部長|ぶちょう}‿が {出張|しゅっちょう}して いる {間|あいだ}‿に、{資料|しりょう}‿を まとめました。",
+          "meaning": {
+            "en": "I put the materials together while the head was away.",
+            "ja": "今週した仕事を話します",
+            "ms": "Saya menyusun bahan semasa ketua jabatan bertugas luar."
+          }
+        },
+        {
+          "text": "{忘|わす}れない うち‿に、{書|か}いて おきます。",
+          "meaning": {
+            "en": "I'll write it down before I forget.",
+            "ja": "打ち合わせの後です",
+            "ms": "Saya catat dulu sebelum terlupa."
+          }
+        },
+        {
+          "text": "みんな‿が いる {間|あいだ}‿に、{決|き}めましょう。",
+          "meaning": {
+            "en": "Let's decide while everyone is here.",
+            "ja": "会議の終わりに言います",
+            "ms": "Mari buat keputusan sementara semua orang ada."
+          }
+        },
+        {
+          "text": "{温|あたた}かい うち‿に、どうぞ。",
+          "meaning": {
+            "en": "Please have it while it's hot.",
+            "ja": "お茶を出します",
+            "ms": "Silakan sementara masih panas."
+          }
+        },
+        {
+          "text": "{昼休|ひるやす}み‿の {間|あいだ}‿に、{銀行|ぎんこう}‿へ {行|い}って {来|き}ました。",
+          "meaning": {
+            "en": "I went to the bank during the lunch break.",
+            "ja": "用事をした時間を話します",
+            "ms": "Saya pergi ke bank semasa rehat tengah hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f05",
+      "pattern": "___ことに なりました。",
+      "sentences": [
+        {
+          "text": "{来月|らいげつ}‿から {大阪|おおさか}‿で {働|はたら}く こと‿に なりました。",
+          "meaning": {
+            "en": "It has been decided that I'll work in Osaka from next month.",
+            "ja": "転勤のことを伝えます",
+            "ms": "Saya akan bekerja di Osaka mulai bulan depan."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿は {月曜日|げつようび}‿に {延期|えんき}する こと‿に なりました。",
+          "meaning": {
+            "en": "The meeting has been put off to Monday.",
+            "ja": "日程の変更を知らせます",
+            "ms": "Mesyuarat ditangguhkan ke hari Isnin."
+          }
+        },
+        {
+          "text": "この {案|あん}‿で {進|すす}める こと‿に なりました。",
+          "meaning": {
+            "en": "It's been decided that we go ahead with this plan.",
+            "ja": "会議の結果です",
+            "ms": "Diputuskan bahawa kita teruskan dengan cadangan ini."
+          }
+        },
+        {
+          "text": "{今年|ことし}‿は ボーナス‿が {出|で}ない こと‿に なりました。",
+          "meaning": {
+            "en": "There is to be no bonus this year.",
+            "ja": "残念なお知らせです",
+            "ms": "Tahun ini tiada bonus."
+          }
+        },
+        {
+          "text": "わたし‿が リーダー‿を {引|ひ}き{受|う}ける こと‿に なりました。",
+          "meaning": {
+            "en": "It's been settled that I'll be the leader.",
+            "ja": "新しいチームの話です",
+            "ms": "Saya akan menjadi ketua."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f06",
+      "pattern": "___までに ___て しまいます。",
+      "sentences": [
+        {
+          "text": "{3時|さんじ}‿までに {書類|しょるい}‿を {作|つく}って しまいます。",
+          "meaning": {
+            "en": "I'll get the papers done by three.",
+            "ja": "今日の予定です",
+            "ms": "Saya akan siapkan dokumen sebelum pukul tiga."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿までに {資料|しりょう}‿を {読|よ}んで しまいましょう。",
+          "meaning": {
+            "en": "Let's finish reading the materials before the meeting.",
+            "ja": "同僚に言います",
+            "ms": "Jom habiskan membaca bahan sebelum mesyuarat."
+          }
+        },
+        {
+          "text": "{休暇|きゅうか}‿までに この {作業|さぎょう}‿を {終|お}わらせて しまいたい‿です。",
+          "meaning": {
+            "en": "I want to get this task done before my leave.",
+            "ja": "来週から休みます",
+            "ms": "Saya mahu siapkan kerja ini sebelum bercuti."
+          }
+        },
+        {
+          "text": "{昼|ひる}‿までに {印刷|いんさつ}して しまいました。",
+          "meaning": {
+            "en": "I had it all printed by noon.",
+            "ja": "もう準備ができました",
+            "ms": "Saya sudah habis mencetaknya sebelum tengah hari."
+          }
+        },
+        {
+          "text": "{明日|あした}‿までに {全部|ぜんぶ} {仕上|しあ}げて しまいます。",
+          "meaning": {
+            "en": "I will have it all finished by tomorrow.",
+            "ja": "上司に締め切りを聞かれました",
+            "ms": "Saya akan siapkan semuanya sebelum esok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f07",
+      "pattern": "___によって、___が {違|ちが}います。",
+      "sentences": [
+        {
+          "text": "{会社|かいしゃ}‿によって、{休|やす}み‿の {日|ひ}‿が {違|ちが}います。",
+          "meaning": {
+            "en": "Days off differ from company to company.",
+            "ja": "友だちと仕事の話をします",
+            "ms": "Hari cuti berbeza mengikut syarikat."
+          }
+        },
+        {
+          "text": "{国|くに}‿によって、{仕事|しごと}‿の {仕方|しかた}‿が {違|ちが}います。",
+          "meaning": {
+            "en": "How people work differs from country to country.",
+            "ja": "外国の仲間と話します",
+            "ms": "Cara bekerja berbeza mengikut negara."
+          }
+        },
+        {
+          "text": "{人|ひと}‿によって、{意見|いけん}‿が {違|ちが}います。",
+          "meaning": {
+            "en": "Opinions differ from person to person.",
+            "ja": "会議がまとまりません",
+            "ms": "Pendapat berbeza mengikut orang."
+          }
+        },
+        {
+          "text": "{日|ひ}‿によって、{忙|いそが}しい {時間|じかん}‿が {違|ちが}います。",
+          "meaning": {
+            "en": "The busy hours differ from day to day.",
+            "ja": "店の仕事の話です",
+            "ms": "Waktu sibuk berbeza mengikut hari."
+          }
+        },
+        {
+          "text": "{時期|じき}‿によって、{値段|ねだん}‿が {変|か}わります。",
+          "meaning": {
+            "en": "The price changes with the time of year.",
+            "ja": "見積もりを説明します",
+            "ms": "Harga berubah mengikut musim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c21-f08",
+      "pattern": "___はずが ありません。",
+      "sentences": [
+        {
+          "text": "あ‿の {人|ひと}‿が {会議|かいぎ}‿を {忘|わす}れる はず‿が ありません。",
+          "meaning": {
+            "en": "There's no way that person would forget a meeting.",
+            "ja": "まだ来ない同僚の話です",
+            "ms": "Tak mungkin dia terlupa mesyuarat."
+          }
+        },
+        {
+          "text": "{一日|いちにち}‿で できる はず‿が ありません。",
+          "meaning": {
+            "en": "It can't possibly be done in a day.",
+            "ja": "難しい仕事を頼まれました",
+            "ms": "Mustahil siap dalam sehari."
+          }
+        },
+        {
+          "text": "この {数字|すうじ}‿が {正|ただ}しい はず‿が ありません。",
+          "meaning": {
+            "en": "These figures can't be right.",
+            "ja": "表を確認しています",
+            "ms": "Angka ini tak mungkin betul."
+          }
+        },
+        {
+          "text": "こんな‿に {準備|じゅんび}した‿から、{失敗|しっぱい}する はず‿が ありません。",
+          "meaning": {
+            "en": "We prepared so well that it can't fail.",
+            "ja": "発表の前の日です",
+            "ms": "Kami sudah bersiap rapi, tak mungkin gagal."
+          }
+        },
+        {
+          "text": "{在庫|ざいこ}‿が ない はず‿が ありません。{先週|せんしゅう} {確認|かくにん}しました。",
+          "meaning": {
+            "en": "It can't be out of stock. I checked last week.",
+            "ja": "取引先に言います",
+            "ms": "Tak mungkin stok habis. Saya periksa minggu lepas."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A late delivery",
+      "ja": "納品が遅れる",
+      "ms": "Penghantaran yang lewat"
+    },
+    "lines": [
+      {
+        "id": "ja-c21-s01",
+        "speaker": "{田中|たなか}",
+        "text": "では、{打|う}ち{合|あ}わせ‿を {始|はじ}めましょう。{新|あたら}しい {店|みせ}‿の プロジェクト‿は、{今|いま}のところ {順調|じゅんちょう}‿ですか。",
+        "meaning": {
+          "en": "Let's start the meeting, then. Is the new shop project going well so far?",
+          "ms": "Baik, mari mulakan perbincangan. Projek kedai baharu berjalan lancar setakat ini?"
+        }
+      },
+      {
+        "id": "ja-c21-s02",
+        "speaker": "アミン",
+        "text": "{実|じつ}は、{一|ひと}つ {問題|もんだい}‿が あります。{取引先|とりひきさき}‿が、いす‿の {納品|のうひん}‿が {二|に}{週間|しゅうかん} {遅|おく}れる‿と {言|い}って います。",
+        "meaning": {
+          "en": "Actually, there is one problem. The supplier says the chairs will come two weeks late.",
+          "ms": "Sebenarnya ada satu masalah. Pembekal kata kerusi akan lewat dua minggu."
+        },
+        "wrong": [
+          {
+            "text": "{実|じつ}は、{一|ひと}つ {成功|せいこう}‿が あります。",
+            "why": {
+              "en": "A late delivery is a problem, not {成功|せいこう}.",
+              "ja": "遅れるのは「問題」です。",
+              "ms": "Kelewatan ialah masalah, bukan {成功|せいこう}."
+            }
+          },
+          {
+            "text": "{取引先|とりひきさき}‿に、いす‿の {納品|のうひん}‿が {二|に}{週間|しゅうかん} {遅|おく}れる‿と {言|い}って います。",
+            "why": {
+              "en": "The supplier says it, so が: {取引先|とりひきさき}が.",
+              "ja": "言うのは取引先ですから「が」です。",
+              "ms": "Pembekal yang berkata, jadi が."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s03",
+        "speaker": "{田中|たなか}",
+        "text": "{二|に}{週間|しゅうかん}‿も？ {店|みせ}‿は {来月|らいげつ}‿の {10日|とおか}‿に {開|あ}く‿んですよ。どうして {遅|おく}れる‿んですか。",
+        "meaning": {
+          "en": "Two weeks? The shop opens on the tenth of next month. Why are they late?",
+          "ms": "Dua minggu? Kedai dibuka 10 hari bulan depan. Kenapa lewat?"
+        },
+        "wrong": [
+          {
+            "text": "{店|みせ}‿は {先月|せんげつ}‿の {10日|とおか}‿に {開|あ}く‿んですよ。",
+            "why": {
+              "en": "{先月|せんげつ} is over. The shop has not opened yet.",
+              "ja": "「先月」は、もう終わりました。",
+              "ms": "{先月|せんげつ} sudah berlalu."
+            }
+          },
+          {
+            "text": "どうして {進|すす}む‿んですか。",
+            "why": {
+              "en": "{進|すす}む is to go forward. This is a delay.",
+              "ja": "「進む」は、前に行くことです。",
+              "ms": "{進|すす}む bermaksud maju. Ini kelewatan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s04",
+        "speaker": "アミン",
+        "text": "{在庫|ざいこ}‿が {足|た}りないそうです。{昨日|きのう} {電話|でんわ}して、{早|はや}く {納品|のうひん}する‿ように {頼|たの}みました‿が、{難|むずか}しい‿と {言|い}われました。",
+        "meaning": {
+          "en": "They say they're short of stock. I rang yesterday and asked them to deliver early, but was told it would be difficult.",
+          "ms": "Kata mereka stok tak cukup. Semalam saya telefon meminta mereka hantar awal, tetapi katanya sukar."
+        },
+        "wrong": [
+          {
+            "text": "{昨日|きのう} {電話|でんわ}して、{早|はや}く {納品|のうひん}した ように {頼|たの}みました‿が、{難|むずか}しい‿と {言|い}われました。",
+            "why": {
+              "en": "Asking someone to do: the dictionary form and ように.",
+              "ja": "頼むときは「辞書の形＋ように」です。",
+              "ms": "Meminta orang membuat: bentuk kamus dan ように."
+            }
+          },
+          {
+            "text": "{昨日|きのう} {電話|でんわ}して、{早|はや}く {納品|のうひん}する‿ように {頼|たの}みました‿が、{難|むずか}しい‿と {言|い}いました。",
+            "why": {
+              "en": "They told him, so {言|い}われました.",
+              "ja": "相手が言ったので「言われました」です。",
+              "ms": "Mereka yang memberitahunya, jadi {言|い}われました."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s05",
+        "speaker": "{田中|たなか}",
+        "text": "そうです‿か。では、ほか‿の {会社|かいしゃ}‿に {至急|しきゅう} {見積|みつ}もり‿を {出|だ}させましょう。だれか、やって くれます‿か。",
+        "meaning": {
+          "en": "I see. Then let's have another company give us a quote at once. Will someone do it?",
+          "ms": "Begitu. Kalau begitu, kita minta syarikat lain beri sebut harga segera. Ada sesiapa boleh buat?"
+        },
+        "wrong": [
+          {
+            "text": "では、ほか‿の {会社|かいしゃ}‿に {至急|しきゅう} {見積|みつ}もり‿を {出|だ}しましょう。",
+            "why": {
+              "en": "That means we give them a quote. For having them do it: {出|だ}させます.",
+              "ja": "わたしたちが出す意味になります。「出させる」です。",
+              "ms": "Itu bermaksud kita yang memberi. Untuk menyuruh: {出|だ}させます."
+            }
+          },
+          {
+            "text": "では、ほか‿の {会社|かいしゃ}‿に ゆっくり {見積|みつ}もり‿を {出|だ}させましょう。",
+            "why": {
+              "en": "There is no time for ゆっくり.",
+              "ja": "時間がありません。",
+              "ms": "Tiada masa untuk ゆっくり."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s06",
+        "speaker": "メイ",
+        "text": "わたし‿に やらせて ください。{前|まえ}‿の {仕事|しごと}‿で、いい {会社|かいしゃ}‿を {二|ふた}つ {知|し}って います。",
+        "meaning": {
+          "en": "Please let me do it. I know two good companies from my last job.",
+          "ms": "Biar saya buat. Saya kenal dua syarikat yang bagus dari kerja dahulu."
+        },
+        "wrong": [
+          {
+            "text": "わたし‿に やって ください。",
+            "why": {
+              "en": "That asks the boss to do it. For “let me”: やらせて ください.",
+              "ja": "上司に頼む言い方になります。",
+              "ms": "Itu meminta bos membuatnya. “Biar saya”: やらせて ください."
+            }
+          },
+          {
+            "text": "わたし‿を やめさせて ください。",
+            "why": {
+              "en": "That asks to quit.",
+              "ja": "会社をやめたい、という意味になります。",
+              "ms": "Itu meminta berhenti kerja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s07",
+        "speaker": "{田中|たなか}",
+        "text": "ありがとう。{会社|かいしゃ}‿によって、{値段|ねだん}‿も {品質|ひんしつ}‿も {違|ちが}います‿から、{表|ひょう}‿に まとめて ください。",
+        "meaning": {
+          "en": "Thank you. Price and quality differ from company to company, so please put it in a table.",
+          "ms": "Terima kasih. Harga dan kualiti berbeza mengikut syarikat, jadi rumuskan dalam jadual."
+        },
+        "wrong": [
+          {
+            "text": "{会社|かいしゃ}‿から、{値段|ねだん}‿も {品質|ひんしつ}‿も {違|ちが}います‿から、{表|ひょう}‿に まとめて ください。",
+            "why": {
+              "en": "“Depending on” is によって.",
+              "ja": "「それぞれ違う」は「によって」です。",
+              "ms": "“Bergantung pada” ialah によって."
+            }
+          },
+          {
+            "text": "{会社|かいしゃ}‿によって、{値段|ねだん}‿も {品質|ひんしつ}‿も {同|おな}じ‿ですから、{表|ひょう}‿に まとめて ください。",
+            "why": {
+              "en": "If they were the same, a table would be no use.",
+              "ja": "同じなら、表はいりません。",
+              "ms": "Kalau sama, jadual tidak perlu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s08",
+        "speaker": "メイ",
+        "text": "はい。{今日|きょう} {問|と}い{合|あ}わせて、{木曜日|もくようび}‿までに まとめて しまいます。",
+        "meaning": {
+          "en": "Yes. I'll ask them today, and have it all put together by Thursday.",
+          "ms": "Baik. Saya tanya hari ini, dan siapkan rumusan sebelum Khamis."
+        },
+        "wrong": [
+          {
+            "text": "{木曜日|もくようび}‿まで まとめて しまいます。",
+            "why": {
+              "en": "A deadline is までに.",
+              "ja": "締め切りは「までに」です。",
+              "ms": "Tarikh akhir ialah までに."
+            }
+          },
+          {
+            "text": "{木曜日|もくようび}‿までに まとめる‿ように {言|い}われます。",
+            "why": {
+              "en": "She is promising to do it herself.",
+              "ja": "自分ですると約束しています。",
+              "ms": "Dia berjanji membuatnya sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s09",
+        "speaker": "{田中|たなか}",
+        "text": "{助|たす}かります。{店|みせ}‿が {開|あ}く {日|ひ}‿は {変|か}えない こと‿に なりました。みんな‿で {協力|きょうりょく}しましょう。",
+        "meaning": {
+          "en": "That's a help. It has been decided that the opening day will not change. Let's all work together.",
+          "ms": "Itu sangat membantu. Diputuskan bahawa hari pembukaan tidak berubah. Mari bekerjasama."
+        },
+        "wrong": [
+          {
+            "text": "{店|みせ}‿が {開|あ}く {日|ひ}‿は {変|か}えない こと‿が できました。",
+            "why": {
+              "en": "A decision made for us: ことに なりました.",
+              "ja": "決まったことは「ことになりました」です。",
+              "ms": "Keputusan yang dibuat: ことに なりました."
+            }
+          },
+          {
+            "text": "みんな‿で {失敗|しっぱい}しましょう。",
+            "why": {
+              "en": "{失敗|しっぱい} is failure.",
+              "ja": "「失敗」は、うまくいかないことです。",
+              "ms": "{失敗|しっぱい} ialah kegagalan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s10",
+        "speaker": "アミン",
+        "text": "すみません、それから、{金曜日|きんようび}‿に {休|やす}ませて いただけませんか。{子|こ}ども‿の {病院|びょういん}‿が ある‿んです。",
+        "meaning": {
+          "en": "Excuse me, one more thing: could I take Friday off? My child has a hospital appointment.",
+          "ms": "Maaf, satu lagi: boleh saya bercuti hari Jumaat? Anak saya ada temu janji hospital."
+        },
+        "wrong": [
+          {
+            "text": "{金曜日|きんようび}‿に {休|やす}んで いただけませんか。",
+            "why": {
+              "en": "That asks the boss to take Friday off.",
+              "ja": "上司に「休んでください」と頼むことになります。",
+              "ms": "Itu meminta bos bercuti."
+            }
+          },
+          {
+            "text": "{金曜日|きんようび}‿に {休|やす}ませて いただけませんか。{子|こ}ども‿の {会議|かいぎ}‿が ある‿んです。",
+            "why": {
+              "en": "A small child has no {会議|かいぎ}.",
+              "ja": "子どもに「会議」はありません。",
+              "ms": "Kanak-kanak tiada {会議|かいぎ}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c21-s11",
+        "speaker": "{田中|たなか}",
+        "text": "もちろん‿です。{休|やす}み‿の {間|あいだ}‿に、メイさん‿が わかる‿ように、ファイル‿を {渡|わた}して おいて ください。",
+        "meaning": {
+          "en": "Of course. So that Mei can follow things while you're off, please hand over the files.",
+          "ms": "Sudah tentu. Supaya Mei faham semasa anda bercuti, serahkan fail dahulu."
+        },
+        "wrong": [
+          {
+            "text": "{休|やす}み‿の うち‿まで、ファイル‿を {渡|わた}して おいて ください。",
+            "why": {
+              "en": "“While you are off” is {休|やす}みの {間|あいだ}に.",
+              "ja": "「休んでいる時に」は「休みの間に」です。",
+              "ms": "“Semasa bercuti” ialah {休|やす}みの {間|あいだ}に."
+            }
+          },
+          {
+            "text": "メイさん‿が わかる‿ように、ファイル‿を {捨|す}てて おいて ください。",
+            "why": {
+              "en": "If he throws them away, she can't follow anything.",
+              "ja": "捨てたら、メイさんは何もわかりません。",
+              "ms": "Kalau dibuang, Mei tak akan tahu apa-apa."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c21-001",
+      "ja-c21-006",
+      "ja-c21-008",
+      "ja-c21-009",
+      "ja-c21-010",
+      "ja-c21-012",
+      "ja-c21-014",
+      "ja-c21-016",
+      "ja-c21-019",
+      "ja-c21-022",
+      "ja-c21-024",
+      "ja-c21-027",
+      "ja-c21-030",
+      "ja-c21-032",
+      "ja-c21-033",
+      "ja-c21-034",
+      "ja-c21-038",
+      "ja-c21-043",
+      "ja-c21-045",
+      "ja-c21-052",
+      "ja-c21-058",
+      "ja-c21-060",
+      "ja-c21-064",
+      "ja-c21-066",
+      "ja-c21-069",
+      "ja-c21-070",
+      "ja-c21-071",
+      "ja-c21-078",
+      "ja-c21-079",
+      "ja-c21-088",
+      "ja-c21-089",
+      "ja-c21-090",
+      "ja-c21-091",
+      "ja-c21-093",
+      "ja-c21-097",
+      "ja-c21-099",
+      "ja-c21-100",
+      "ja-c21-101",
+      "ja-c21-105",
+      "ja-c21-107",
+      "ja-c21-109",
+      "ja-c21-110",
+      "ja-c21-112",
+      "ja-c21-113",
+      "ja-c21-114",
+      "ja-c21-116",
+      "ja-c21-118",
+      "ja-c21-119",
+      "ja-c21-121",
+      "ja-c21-122"
+    ],
+    "patterns": [
+      "ja-c21-f01",
+      "ja-c21-f02",
+      "ja-c21-f03",
+      "ja-c21-f04",
+      "ja-c21-f05",
+      "ja-c21-f07",
+      "ja-c21-f08"
+    ]
+  }
+}

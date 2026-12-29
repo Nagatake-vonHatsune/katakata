@@ -1,0 +1,1347 @@
+{
+ "slip_words": [
+  "{出|だ}しことに",
+  "{出|だ}してことに",
+  "{使|つか}わなくことに",
+  "{休|やす}みわけには",
+  "{捨|す}てわけには",
+  "{帰|かえ}ってわけには",
+  "うるさいのくせに",
+  "{知|し}りくせに",
+  "{約束|やくそく}しくせに",
+  "{好|す}きくせに",
+  "{子|こ}どもくせに",
+  "{言|い}われた{初|はじ}めて",
+  "{話|はな}すたまらないです",
+  "{分|わ}けように",
+  "{走|はし}らなくように",
+  "{眠|ねむ}いたまらないです",
+  "{眠|ねむ}くたまらないです",
+  "するようで"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c28",
+ "chapter": 28,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🏘️",
+ "title": {
+  "text": "{近所|きんじょ}づきあい",
+  "meaning": {
+   "en": "A rule; I can't very well; and yet; together with; only when; told to",
+   "ja": "「ことになっています」「わけにはいきません」「くせに」「とともに」「て初めて」「ように言われました」",
+   "ms": "Peraturan; tak patut; padahal; bersama; hanya selepas; disuruh"
+  }
+ },
+ "slips": {
+  "rule": {
+   "en": "A rule or arrangement: the plain form and ことに なって います.",
+   "ja": "決まり：普通の形＋「ことになっています」。",
+   "ms": "Peraturan: bentuk biasa dan ことに なって います."
+  },
+  "wake": {
+   "en": "Something holds you back: the dictionary form and わけには {行|い}きません.",
+   "ja": "理由があってできない：辞書の形＋「わけにはいきません」。",
+   "ms": "Ada sebab yang menghalang: bentuk kamus dan わけには {行|い}きません."
+  },
+  "nai": {
+   "en": "ない わけには {行|い}きません means you must.",
+   "ja": "「ないわけにはいきません」は「しなければなりません」です。",
+   "ms": "ない わけには {行|い}きません bermaksud mesti."
+  },
+  "kuse": {
+   "en": "Blame: くせに. A noun takes の, a な adjective takes な.",
+   "ja": "相手が悪いと思うとき：「くせに」。名詞＋の、な形容詞＋な。",
+   "ms": "Menyindir: くせに. Kata nama + の, kata sifat な + な."
+  },
+  "tomo": {
+   "en": "“Together with” or “as”: とともに.",
+   "ja": "「といっしょに」「と同時に」は「とともに」です。",
+   "ms": "“Bersama” atau “seiring”: とともに."
+  },
+  "te": {
+   "en": "Before {初|はじ}めて and たまらないです, the て form.",
+   "ja": "「初めて」「たまらないです」の前は「て」の形です。",
+   "ms": "Sebelum {初|はじ}めて dan たまらないです, bentuk て."
+  },
+  "told": {
+   "en": "What you were told to do: the plain form and ように.",
+   "ja": "言われたこと：普通の形＋「ように」。",
+   "ms": "Yang disuruh: bentuk biasa dan ように."
+  },
+  "kke": {
+   "en": "Trying to remember: っけ. Passing on what you heard: って.",
+   "ja": "思い出すときは「っけ」、聞いたことは「って」です。",
+   "ms": "Cuba mengingat: っけ. Menyampaikan yang didengar: って."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does it fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{出|だ}す ことに なって います ・ {休|やす}む わけには {行|い}きません",
+   "about": {
+    "en": "The rule is; I can't very well",
+    "ja": "決まりと、できない理由",
+    "ms": "Peraturan; tidak patut"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{出|だ}します → {出|だ}す ことに なって います ・ {使|つか}いません → {使|つか}わない ことに なって います ・ {休|やす}みます → {休|やす}む わけには {行|い}きません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ことに します is my own decision; ことに なって います is a rule others made.",
+     "ja": "「ことにします」は自分で決めます。「ことになっています」は決まりです。",
+     "ms": "ことに します keputusan sendiri; ことに なって います peraturan."
+    },
+    {
+     "en": "わけには {行|い}きません is not about skill. For “I can't swim” use the potential form.",
+     "ja": "「泳げません」のような力の話には使いません。",
+     "ms": "わけには {行|い}きません bukan tentang kebolehan."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "ごみ‿は、{朝|あさ} {8時|はちじ}‿までに ",
+      "{出|だ}す",
+      " こと‿に なって います。"
+     ],
+     "meaning": {
+      "en": "Rubbish is to be put out by eight in the morning.",
+      "ja": "マンションの決まりです",
+      "ms": "Sampah mesti dikeluarkan sebelum lapan pagi."
+     },
+     "wrong": [
+      [
+       "{出|だ}して",
+       "rule"
+      ],
+      [
+       "{出|だ}し",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{約束|やくそく}した‿ので、",
+      "{休|やす}む",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "I promised, so I can't very well stay away.",
+      "ja": "掃除の日です",
+      "ms": "Saya sudah berjanji, jadi tak boleh tak hadir."
+     },
+     "wrong": [
+      [
+       "{休|やす}んで",
+       "wake"
+      ],
+      [
+       "{休|やす}み",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この マンション‿では、ペット‿を ",
+      "{飼|か}えない",
+      " こと‿に なって います。"
+     ],
+     "meaning": {
+      "en": "You aren't allowed to keep pets in this building.",
+      "ja": "部屋を借ります",
+      "ms": "Penghuni tidak dibenarkan membela haiwan."
+     },
+     "wrong": [
+      [
+       "{飼|か}えなくて",
+       "rule"
+      ],
+      [
+       "{飼|か}い",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}‿だけ {先|さき}に ",
+      "{帰|かえ}る",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "I can't just go home ahead of everyone.",
+      "ja": "みんなで片付けています",
+      "ms": "Tak patut saya balik dulu."
+     },
+     "wrong": [
+      [
+       "{帰|かえ}って",
+       "wake"
+      ],
+      [
+       "{帰|かえ}り",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{夜|よる} {10時|じゅうじ}‿からは、{洗濯機|せんたくき}‿を ",
+      "{使|つか}わない",
+      " こと‿に なって います。"
+     ],
+     "meaning": {
+      "en": "The rule is no washing machines from ten at night.",
+      "ja": "大家さんの説明です",
+      "ms": "Mesin basuh tidak digunakan mulai sepuluh malam."
+     },
+     "wrong": [
+      [
+       "{使|つか}わなくて",
+       "rule"
+      ],
+      [
+       "{使|つか}い",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もらった {物|もの}‿なので、",
+      "{捨|す}てる",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "It was given to me, so I can't throw it away.",
+      "ja": "大きい人形です",
+      "ms": "Ini pemberian orang, tak boleh dibuang."
+     },
+     "wrong": [
+      [
+       "{捨|す}てて",
+       "wake"
+      ],
+      [
+       "{捨|す}てない",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|ねん}‿に {2回|にかい}、{公園|こうえん}‿を ",
+      "{掃除|そうじ}する",
+      " こと‿に なって います。"
+     ],
+     "meaning": {
+      "en": "Twice a year, we clean the park.",
+      "ja": "自治会の話です",
+      "ms": "Dua kali setahun kami membersihkan taman."
+     },
+     "wrong": [
+      [
+       "{掃除|そうじ}して",
+       "rule"
+      ],
+      [
+       "{掃除|そうじ}",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こんな‿に もらったら、お{返|かえ}し‿を ",
+      "しない",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "Having been given so much, I really must give something back.",
+      "ja": "野菜をもらいました",
+      "ms": "Sudah diberi sebanyak ini, saya mesti membalas."
+     },
+     "wrong": [
+      [
+       "する",
+       "nai"
+      ],
+      [
+       "して",
+       "wake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{古|ふる}い {家具|かぐ}‿は、{電話|でんわ}して‿から {出|だ}す ",
+      "こと‿に なって",
+      " います。"
+     ],
+     "meaning": {
+      "en": "Old furniture is to be put out after ringing.",
+      "ja": "市のルールです",
+      "ms": "Perabot lama dikeluarkan selepas menelefon."
+     },
+     "wrong": [
+      [
+       "ように {言|い}って",
+       "rule"
+      ],
+      [
+       "わけ‿に なって",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大切|たいせつ}‿な {会議|かいぎ}だから、",
+      "{遅|おく}れる",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "It's an important meeting, so I can't be late.",
+      "ja": "電車が止まっています",
+      "ms": "Mesyuarat penting, jadi tak boleh lewat."
+     },
+     "wrong": [
+      [
+       "{遅|おく}れて",
+       "wake"
+      ],
+      [
+       "{遅|おく}れない",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{公園|こうえん}‿では、{大|おお}きい {音|おと}‿を ",
+      "{出|だ}さない",
+      " こと‿に なって います。"
+     ],
+     "meaning": {
+      "en": "The rule in the park is no loud noise.",
+      "ja": "看板の説明です",
+      "ms": "Di taman, bunyi kuat tidak dibenarkan."
+     },
+     "wrong": [
+      [
+       "{出|だ}さなくて",
+       "rule"
+      ],
+      [
+       "{出|だ}し",
+       "rule"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{相手|あいて}‿は {子|こ}ども‿なので、",
+      "{怒|おこ}る",
+      " わけ‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "It's a child, so I can't very well get angry.",
+      "ja": "窓を割られました",
+      "ms": "Dia budak, jadi tak boleh marah."
+     },
+     "wrong": [
+      [
+       "{怒|おこ}って",
+       "wake"
+      ],
+      [
+       "{怒|おこ}らない",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "うるさい くせに ・ {仲間|なかま}とともに",
+   "about": {
+    "en": "And yet; together with",
+    "ja": "「くせに」と「とともに」",
+    "ms": "Padahal; bersama"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{自分|じぶん}も うるさい くせに ・ {子|こ}どもの くせに ・ {好|す}きな くせに ・ {仲間|なかま}とともに ・ {大|おお}きく なるとともに",
+   "example": 0,
+   "notes": [
+    {
+     "en": "くせに blames or teases. Never use it to a superior; のに is safer.",
+     "ja": "「くせに」は強い言葉です。上司には使いません。「のに」のほうが安全です。",
+     "ms": "くせに menyindir; jangan guna kepada atasan. のに lebih selamat."
+    },
+    {
+     "en": "とともに is for writing and speeches. In talk, say といっしょに.",
+     "ja": "「とともに」は書く言葉です。話すときは「といっしょに」です。",
+     "ms": "とともに untuk tulisan dan ucapan; dalam perbualan, といっしょに."
+    }
+   ],
+   "decoys": [
+    "を",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{自分|じぶん}‿も ",
+      "うるさい くせに",
+      "、{人|ひと}‿に {文句|もんく}‿を {言|い}います。"
+     ],
+     "meaning": {
+      "en": "He complains about others, though he's noisy himself.",
+      "ja": "となりの人の話です",
+      "ms": "Dia merungut, padahal dia sendiri bising."
+     },
+     "wrong": [
+      [
+       "うるさい‿ので",
+       "sense"
+      ],
+      [
+       "うるさい‿とともに",
+       "kuse"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仲間|なかま}‿",
+      "とともに",
+      "、{公園|こうえん}‿に {木|き}‿を {植|う}えました。"
+     ],
+     "meaning": {
+      "en": "I planted trees in the park together with my friends.",
+      "ja": "イベントの報告です",
+      "ms": "Saya menanam pokok bersama rakan."
+     },
+     "wrong": [
+      [
+       "くせに",
+       "tomo"
+      ],
+      [
+       "によると",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{知|し}って いる ",
+      "くせに",
+      "、{教|おし}えて くれません。"
+     ],
+     "meaning": {
+      "en": "He knows, and yet he won't tell me.",
+      "ja": "友だちに怒っています",
+      "ms": "Dia tahu, tapi tak mahu beritahu."
+     },
+     "wrong": [
+      [
+       "ために",
+       "kuse"
+      ],
+      [
+       "ように",
+       "kuse"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿",
+      "とともに",
+      "、{地域|ちいき}‿の {行事|ぎょうじ}‿に {参加|さんか}しました。"
+     ],
+     "meaning": {
+      "en": "I took part in the community event with my family.",
+      "ja": "新聞に書きます",
+      "ms": "Saya menyertai acara komuniti bersama keluarga."
+     },
+     "wrong": [
+      [
+       "について",
+       "tomo"
+      ],
+      [
+       "くせに",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{犬|いぬ}‿が ",
+      "{好|す}き‿な くせに",
+      "、{散歩|さんぽ}‿には {行|い}きません。"
+     ],
+     "meaning": {
+      "en": "He says he likes dogs, but he never walks it.",
+      "ja": "弟のことです",
+      "ms": "Kata suka anjing, tapi tak bawa berjalan."
+     },
+     "wrong": [
+      [
+       "{好|す}き‿くせに",
+       "kuse"
+      ],
+      [
+       "{好|す}き‿なので",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{町|まち}‿が {大|おお}きく なる‿",
+      "とともに",
+      "、{車|くるま}‿も {増|ふ}えました。"
+     ],
+     "meaning": {
+      "en": "As the town grew, so did the cars.",
+      "ja": "町の歴史です",
+      "ms": "Apabila bandar membesar, kereta bertambah."
+     },
+     "wrong": [
+      [
+       "くせに",
+       "tomo"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{約束|やくそく}した ",
+      "くせに",
+      "、だれ‿も {来|き}ませんでした。"
+     ],
+     "meaning": {
+      "en": "They promised, and nobody came.",
+      "ja": "掃除の日に一人でした",
+      "ms": "Sudah berjanji, tetapi tiada siapa datang."
+     },
+     "wrong": [
+      [
+       "ために",
+       "kuse"
+      ],
+      [
+       "とおりに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年|とし}‿",
+      "とともに",
+      "、{考|かんが}え{方|かた}‿が {変|か}わりました。"
+     ],
+     "meaning": {
+      "en": "My way of thinking has changed with the years.",
+      "ja": "おじいさんの話です",
+      "ms": "Cara fikir saya berubah seiring usia."
+     },
+     "wrong": [
+      [
+       "くせに",
+       "tomo"
+      ],
+      [
+       "について",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{子|こ}ども‿の くせに",
+      "、よく {知|し}って いる‿ね。"
+     ],
+     "meaning": {
+      "en": "For a child, you know an awful lot.",
+      "ja": "笑って言います",
+      "ms": "Budak-budak, tapi banyak yang awak tahu."
+     },
+     "wrong": [
+      [
+       "{子|こ}ども‿くせに",
+       "kuse"
+      ],
+      [
+       "{子|こ}ども‿なので",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ルール‿を {守|まも}る‿",
+      "とともに",
+      "、{声|こえ}‿を かけて ください。"
+     ],
+     "meaning": {
+      "en": "Please keep the rules, and also speak to one another.",
+      "ja": "自治会のお願いです",
+      "ms": "Patuhi peraturan dan saling menyapa."
+     },
+     "wrong": [
+      [
+       "くせに",
+       "tomo"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{金|かね}‿が ある ",
+      "くせに",
+      "、いつも {借|か}り‿に {来|き}ます。"
+     ],
+     "meaning": {
+      "en": "He has money, and yet he always comes to borrow.",
+      "ja": "友人の話です",
+      "ms": "Ada duit, tapi asyik datang meminjam."
+     },
+     "wrong": [
+      [
+       "ために",
+       "kuse"
+      ],
+      [
+       "ように",
+       "kuse"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{春|はる}‿に なる‿",
+      "とともに",
+      "、{花|はな}‿が {咲|さ}きました。"
+     ],
+     "meaning": {
+      "en": "With the coming of spring, the flowers bloomed.",
+      "ja": "手紙の最初に書きます",
+      "ms": "Bunga mekar apabila tiba musim bunga."
+     },
+     "wrong": [
+      [
+       "くせに",
+       "tomo"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{言|い}われて {初|はじ}めて ・ {眠|ねむ}くて たまらないです",
+   "about": {
+    "en": "Only when; unbearably",
+    "ja": "「て初めて」「てたまらないです」",
+    "ms": "Hanya selepas; tak tertahan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{言|い}われます → {言|い}われて {初|はじ}めて ・ {眠|ねむ}い → {眠|ねむ}くて たまらないです ・ {会|あ}いたい → {会|あ}いたくて たまらないです",
+   "example": 0,
+   "notes": [
+    {
+     "en": "たまらないです is for what you feel yourself. For others add ようです.",
+     "ja": "自分の気持ちに使います。ほかの人には「ようです」を付けます。",
+     "ms": "たまらないです untuk perasaan sendiri. Untuk orang lain tambah ようです."
+    },
+    {
+     "en": "{気|き}になって {仕方|しかた}が ありません is the set phrase for a nagging noise or worry.",
+     "ja": "音や心配には「気になってしかたがありません」をよく使います。",
+     "ms": "{気|き}になって {仕方|しかた}が ありません untuk bunyi atau kerisauan yang mengganggu."
+    }
+   ],
+   "decoys": [
+    "と",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "すみません。",
+      "{言|い}われて",
+      " {初|はじ}めて {気|き}づきました。"
+     ],
+     "meaning": {
+      "en": "I'm sorry. I only realised when you told me.",
+      "ja": "となりの人に謝ります",
+      "ms": "Maaf. Saya sedar hanya selepas ditegur."
+     },
+     "wrong": [
+      [
+       "{言|い}われた",
+       "te"
+      ],
+      [
+       "{言|い}われる‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "The neighbour says your music is loud.",
+      "ja": "となりの人が「音楽がうるさいです」と言いました。",
+      "ms": "Jiran berkata muzik anda kuat."
+     }
+    },
+    {
+     "gap": [
+      "{夜|よる} {寝|ね}て いない‿ので、",
+      "{眠|ねむ}くて",
+      " たまらない‿です。"
+     ],
+     "meaning": {
+      "en": "I didn't sleep last night, and I'm terribly sleepy.",
+      "ja": "同僚に言います",
+      "ms": "Saya tak tidur malam tadi, mengantuk sungguh."
+     },
+     "wrong": [
+      [
+       "{眠|ねむ}い",
+       "te"
+      ],
+      [
+       "{眠|ねむ}く",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague asks why you look tired.",
+      "ja": "同僚が「疲れていますね」と言いました。",
+      "ms": "Rakan sekerja berkata anda nampak letih."
+     }
+    },
+    {
+     "gap": [
+      "はい。",
+      "{話|はな}して",
+      " {初|はじ}めて、いい {人|ひと}‿だと わかりました。"
+     ],
+     "meaning": {
+      "en": "Yes. Only by talking did I find out how nice they are.",
+      "ja": "上の階の人の話です",
+      "ms": "Ya. Selepas berbual, barulah tahu dia baik."
+     },
+     "wrong": [
+      [
+       "{話|はな}した",
+       "te"
+      ],
+      [
+       "{話|はな}す‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks if you still dislike your neighbour.",
+      "ja": "友だちが「まだ上の人が嫌い？」と聞きました。",
+      "ms": "Kawan bertanya adakah anda masih benci jiran."
+     }
+    },
+    {
+     "gap": [
+      "{蚊|か}‿が {多|おお}くて、",
+      "かゆくて",
+      " たまらない‿です。"
+     ],
+     "meaning": {
+      "en": "There are so many mosquitoes, the itching drives me mad.",
+      "ja": "庭で働いています",
+      "ms": "Banyak nyamuk, gatalnya tak tertahan."
+     },
+     "wrong": [
+      [
+       "かゆい",
+       "te"
+      ],
+      [
+       "かゆく",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks if you're all right in the garden.",
+      "ja": "庭で「大丈夫ですか」と聞かれました。",
+      "ms": "Seseorang bertanya keadaan anda di taman."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "なって",
+      " {初|はじ}めて わかります‿よ、{親|おや}‿の {気持|きも}ち‿は。"
+     ],
+     "meaning": {
+      "en": "You only understand it when you become one, how a parent feels.",
+      "ja": "友だちの話を聞いています",
+      "ms": "Hanya selepas menjadi ibu bapa, baru faham perasaannya."
+     },
+     "wrong": [
+      [
+       "なった",
+       "te"
+      ],
+      [
+       "なる‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A new father says he understands his parents now.",
+      "ja": "赤ちゃんが生まれた友だちが、親の話をしています。",
+      "ms": "Seorang bapa baharu bercakap tentang ibu bapanya."
+     }
+    },
+    {
+     "gap": [
+      "はい、{国|くに}‿の {家族|かぞく}‿に ",
+      "{会|あ}いたくて",
+      " たまらない‿です。"
+     ],
+     "meaning": {
+      "en": "Yes, I miss my family back home terribly.",
+      "ja": "お正月に一人です",
+      "ms": "Ya, rindu sangat pada keluarga."
+     },
+     "wrong": [
+      [
+       "{会|あ}いたい",
+       "te"
+      ],
+      [
+       "{会|あ}いたく",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "The landlady asks if you are lonely.",
+      "ja": "大家さんが「寂しくないですか」と聞きました。",
+      "ms": "Tuan rumah bertanya adakah anda sunyi."
+     }
+    },
+    {
+     "gap": [
+      "{足音|あしおと}‿が ",
+      "{気|き}になって",
+      " {仕方|しかた}‿が ありません。"
+     ],
+     "meaning": {
+      "en": "I can't stop noticing the footsteps.",
+      "ja": "大家さんに相談します",
+      "ms": "Bunyi tapak kaki asyik mengganggu saya."
+     },
+     "wrong": [
+      [
+       "{気|き}になる",
+       "te"
+      ],
+      [
+       "{気|き}になった",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "The landlord asks how the flat is.",
+      "ja": "大家さんが「部屋はどうですか」と聞きました。",
+      "ms": "Tuan rumah bertanya tentang rumah."
+     }
+    },
+    {
+     "gap": [
+      "いいえ、",
+      "{住|す}んで",
+      " {初|はじ}めて {知|し}りました。"
+     ],
+     "meaning": {
+      "en": "No, I only learned it by living here.",
+      "ja": "祭りの話です",
+      "ms": "Tak, saya tahu hanya selepas tinggal di sini."
+     },
+     "wrong": [
+      [
+       "{住|す}んだ",
+       "te"
+      ],
+      [
+       "{住|す}む‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks if you knew of the summer festival before you moved.",
+      "ja": "「引っ越す前から、夏の祭りを知っていましたか」と聞かれました。",
+      "ms": "Seseorang bertanya sama ada anda tahu tentang pesta itu."
+     }
+    },
+    {
+     "gap": [
+      "{窓|まど}‿を {開|あ}けて ください。",
+      "{暑|あつ}くて",
+      " たまらない‿です。"
+     ],
+     "meaning": {
+      "en": "Please open the window. It's unbearably hot.",
+      "ja": "会議室です",
+      "ms": "Tolong buka tingkap. Panas sangat."
+     },
+     "wrong": [
+      [
+       "{暑|あつ}い",
+       "te"
+      ],
+      [
+       "{暑|あつ}く",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "The air conditioner has broken.",
+      "ja": "エアコンが壊れました。",
+      "ms": "Penyaman udara rosak."
+     }
+    },
+    {
+     "gap": [
+      "{火事|かじ}‿が ",
+      "あって",
+      " {初|はじ}めて、{大切|たいせつ}さ‿が わかりました。"
+     ],
+     "meaning": {
+      "en": "We only saw how important it was after a fire.",
+      "ja": "訓練の話です",
+      "ms": "Hanya selepas kebakaran, kami sedar pentingnya."
+     },
+     "wrong": [
+      [
+       "あった",
+       "te"
+      ],
+      [
+       "ある‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A new neighbour asks why there is a drill.",
+      "ja": "新しい住民が「どうして訓練をするんですか」と聞きました。",
+      "ms": "Jiran baharu bertanya mengapa ada latihan."
+     }
+    },
+    {
+     "gap": [
+      "ええ、{一人|ひとり}で ",
+      "{寂|さび}しくて",
+      " たまらない‿です。"
+     ],
+     "meaning": {
+      "en": "Yes, I'm terribly lonely by myself.",
+      "ja": "猫が死にました",
+      "ms": "Ya, sunyi sangat seorang diri."
+     },
+     "wrong": [
+      [
+       "{寂|さび}しい",
+       "te"
+      ],
+      [
+       "{寂|さび}しく",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A neighbour asks about your cat.",
+      "ja": "近所の人が、亡くなった猫のことを聞きました。",
+      "ms": "Jiran bertanya tentang kucing anda."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{使|つか}って",
+      " {初|はじ}めて、{便利|べんり}‿だと わかりました。"
+     ],
+     "meaning": {
+      "en": "Only when I used it did I see how handy it is.",
+      "ja": "道具の話です",
+      "ms": "Selepas guna, barulah tahu ia berguna."
+     },
+     "wrong": [
+      [
+       "{使|つか}った",
+       "te"
+      ],
+      [
+       "{使|つか}う‿と",
+       "te"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks about the garden tool you borrowed.",
+      "ja": "友だちが、借りた道具について聞きました。",
+      "ms": "Kawan bertanya tentang alat yang anda pinjam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{静|しず}かに するように {言|い}われました ・ いつだっけ？",
+   "about": {
+    "en": "Told to; what was it again?",
+    "ja": "「ように言われました」「っけ」",
+    "ms": "Disuruh; apa tadi, ya?"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{静|しず}かに して ください → {静|しず}かに するように {言|い}われました ・ {走|はし}らないで ください → {走|はし}らないように {頼|たの}みました ・ いつですか → いつだっけ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The order in 「 」 becomes the plain form and ように. と may follow: ようにと {言|い}われました.",
+     "ja": "「 」の中の頼みは「ように」に変わります。",
+     "ms": "Suruhan dalam 「 」 menjadi bentuk biasa dan ように."
+    },
+    {
+     "en": "っけ is casual; politely it is でしたっけ.",
+     "ja": "丁寧な形は「でしたっけ」です。",
+     "ms": "Bentuk sopan ialah でしたっけ."
+    }
+   ],
+   "decoys": [
+    "が",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{大家|おおや}さん‿に、{静|しず}か‿に ",
+      "する‿ように",
+      " {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "The landlord told me to be quiet.",
+      "ja": "パーティーの次の日です",
+      "ms": "Tuan rumah menyuruh saya senyap."
+     },
+     "wrong": [
+      [
+       "して",
+       "told"
+      ],
+      [
+       "した",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ごみ‿の {日|ひ}‿は、いつ‿だ",
+      "っけ",
+      "？"
+     ],
+     "meaning": {
+      "en": "When was rubbish day again?",
+      "ja": "家族に聞きます",
+      "ms": "Hari sampah bila, ya?"
+     },
+     "wrong": [
+      [
+       "って",
+       "kke"
+      ],
+      [
+       "のに",
+       "kke"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{役所|やくしょ}‿から、ごみ‿を ",
+      "{分|わ}ける‿ように",
+      " {注意|ちゅうい}されました。"
+     ],
+     "meaning": {
+      "en": "The council warned me to sort my rubbish.",
+      "ja": "手紙が来ました",
+      "ms": "Pejabat menegur supaya mengasingkan sampah."
+     },
+     "wrong": [
+      [
+       "{分|わ}けて",
+       "told"
+      ],
+      [
+       "{分|わ}けた",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん、{引|ひ}っ{越|こ}す‿んだ",
+      "って",
+      "。"
+     ],
+     "meaning": {
+      "en": "I hear Kimura-san is moving.",
+      "ja": "近所のうわさです",
+      "ms": "Dengarnya Kimura-san akan berpindah."
+     },
+     "wrong": [
+      [
+       "っけ",
+       "kke"
+      ],
+      [
+       "ほど",
+       "kke"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{看板|かんばん}‿に、{自転車|じてんしゃ}‿を ",
+      "{止|と}めない‿ように",
+      " {書|か}いて あります。"
+     ],
+     "meaning": {
+      "en": "The sign says not to park bicycles.",
+      "ja": "店の前です",
+      "ms": "Papan tanda melarang meletakkan basikal."
+     },
+     "wrong": [
+      [
+       "{止|と}めなくて",
+       "told"
+      ],
+      [
+       "{止|と}めない",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{下|した}‿の {階|かい}‿の {人|ひと}‿の {名前|なまえ}、{何|なに}‿だ",
+      "っけ",
+      "。"
+     ],
+     "meaning": {
+      "en": "What was the name of the person downstairs?",
+      "ja": "エレベーターの後です",
+      "ms": "Siapa nama orang tingkat bawah, ya?"
+     },
+     "wrong": [
+      [
+       "って",
+       "kke"
+      ],
+      [
+       "まで",
+       "kke"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{上|うえ}‿の {階|かい}‿の {人|ひと}‿に、{夜|よる}‿は ",
+      "{走|はし}らない‿ように",
+      " {頼|たの}みました。"
+     ],
+     "meaning": {
+      "en": "I asked the people upstairs not to run at night.",
+      "ja": "丁寧に話しました",
+      "ms": "Saya minta mereka tidak berlari pada waktu malam."
+     },
+     "wrong": [
+      [
+       "{走|はし}らなくて",
+       "told"
+      ],
+      [
+       "{走|はし}らない",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{来月|らいげつ}、お{祭|まつ}り‿が ある‿んだ",
+      "って",
+      "。"
+     ],
+     "meaning": {
+      "en": "They say there's a festival next month.",
+      "ja": "ポスターを見ました",
+      "ms": "Dengarnya ada pesta bulan depan."
+     },
+     "wrong": [
+      [
+       "っけ",
+       "kke"
+      ],
+      [
+       "より",
+       "kke"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿は、{近所|きんじょ}‿の {人|ひと}‿に ",
+      "{挨拶|あいさつ}する‿ように",
+      " {言|い}います。"
+     ],
+     "meaning": {
+      "en": "My mother says I must greet the neighbours.",
+      "ja": "引っ越しの日です",
+      "ms": "Ibu berpesan supaya menyapa jiran."
+     },
+     "wrong": [
+      [
+       "{挨拶|あいさつ}して",
+       "told"
+      ],
+      [
+       "{挨拶|あいさつ}した",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{掃除|そうじ}‿は、{何時|なんじ}‿からでした",
+      "っけ",
+      "。"
+     ],
+     "meaning": {
+      "en": "What time was the clean-up from?",
+      "ja": "大家さんに聞きます",
+      "ms": "Gotong-royong mula pukul berapa, ya?"
+     },
+     "wrong": [
+      [
+       "って",
+       "kke"
+      ],
+      [
+       "のに",
+       "kke"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自治会|じちかい}‿から、{訓練|くんれん}‿に ",
+      "{参加|さんか}する‿ように",
+      " {言|い}われました。"
+     ],
+     "meaning": {
+      "en": "The association told us to join the drill.",
+      "ja": "お知らせを読みました",
+      "ms": "Persatuan menyuruh kami menyertai latihan."
+     },
+     "wrong": [
+      [
+       "{参加|さんか}して",
+       "told"
+      ],
+      [
+       "{参加|さんか}した",
+       "told"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ここ‿に、{食堂|しょくどう}‿が あった‿",
+      "っけ",
+      "。"
+     ],
+     "meaning": {
+      "en": "Was there a canteen here?",
+      "ja": "久しぶりに来ました",
+      "ms": "Ada kantinkah di sini?"
+     },
+     "wrong": [
+      [
+       "くせに",
+       "kke"
+      ],
+      [
+       "まで",
+       "kke"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

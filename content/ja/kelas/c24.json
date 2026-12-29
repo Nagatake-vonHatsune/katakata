@@ -1,0 +1,2180 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c24",
+  "chapter": 24,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "お{金|かね}‿と {買|か}い{物|もの}",
+    "ja": "お金と買い物の判断",
+    "ms": "Wang dan membeli-belah"
+  },
+  "can": {
+    "en": "Compare goods and prices, say why you bought or did not buy, spot a scam, and give advice about money.",
+    "ja": "商品や値段を比べ、買った理由や買わなかった理由を言い、詐欺に気づいて、お金についてアドバイスすることができます。",
+    "ms": "Membandingkan barang dan harga, menyatakan sebab membeli atau tidak, mengenal penipuan, dan memberi nasihat tentang wang."
+  },
+  "cards": [
+    {
+      "id": "ja-c24-001",
+      "text": "{売|う}り{場|ば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "counter, department (in a shop)",
+        "ja": "店の中の、その物を売っている所",
+        "ms": "bahagian jualan"
+      }
+    },
+    {
+      "id": "ja-c24-002",
+      "text": "{人気|にんき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "popularity",
+        "ja": "たくさんの人が好きなこと",
+        "ms": "popular, digemari ramai"
+      }
+    },
+    {
+      "id": "ja-c24-003",
+      "text": "デザイン",
+      "pos": "noun",
+      "meaning": {
+        "en": "design",
+        "ja": "物の形や色のようす",
+        "ms": "reka bentuk"
+      }
+    },
+    {
+      "id": "ja-c24-004",
+      "text": "{指輪|ゆびわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ring",
+        "ja": "指につける、丸いもの",
+        "ms": "cincin"
+      }
+    },
+    {
+      "id": "ja-c24-005",
+      "text": "アクセサリー",
+      "pos": "noun",
+      "meaning": {
+        "en": "accessory, jewellery",
+        "ja": "指輪など、きれいに見せるためにつける物",
+        "ms": "aksesori"
+      }
+    },
+    {
+      "id": "ja-c24-006",
+      "text": "ネクタイ",
+      "pos": "noun",
+      "meaning": {
+        "en": "tie",
+        "ja": "スーツを着るとき、首につける物",
+        "ms": "tali leher"
+      }
+    },
+    {
+      "id": "ja-c24-007",
+      "text": "スカート",
+      "pos": "noun",
+      "meaning": {
+        "en": "skirt",
+        "ja": "足が出る、筒の形の服",
+        "ms": "skirt"
+      }
+    },
+    {
+      "id": "ja-c24-008",
+      "text": "セーター",
+      "pos": "noun",
+      "meaning": {
+        "en": "sweater",
+        "ja": "冬に着る、暖かい服",
+        "ms": "baju panas"
+      }
+    },
+    {
+      "id": "ja-c24-009",
+      "text": "{金|きん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gold",
+        "ja": "黄色く光る、とても高い物",
+        "ms": "emas"
+      }
+    },
+    {
+      "id": "ja-c24-010",
+      "text": "{金額|きんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sum, amount of money",
+        "ja": "お金がいくらか、という数字",
+        "ms": "jumlah wang"
+      }
+    },
+    {
+      "id": "ja-c24-011",
+      "text": "モデル",
+      "pos": "noun",
+      "meaning": {
+        "en": "model",
+        "ja": "製品の種類、または、服を着て見せる人",
+        "ms": "model"
+      }
+    },
+    {
+      "id": "ja-c24-012",
+      "text": "タイプ",
+      "pos": "noun",
+      "meaning": {
+        "en": "type",
+        "ja": "形やようすが似ている、一つの組",
+        "ms": "jenis"
+      }
+    },
+    {
+      "id": "ja-c24-013",
+      "text": "{税金|ぜいきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tax",
+        "ja": "国や市に払うお金",
+        "ms": "cukai"
+      }
+    },
+    {
+      "id": "ja-c24-014",
+      "text": "{年金|ねんきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pension",
+        "ja": "年を取ってから、毎月もらうお金",
+        "ms": "pencen"
+      }
+    },
+    {
+      "id": "ja-c24-015",
+      "text": "ローン",
+      "pos": "noun",
+      "meaning": {
+        "en": "loan (for a house, a car)",
+        "ja": "銀行から借りて、少しずつ返すお金",
+        "ms": "pinjaman (rumah, kereta)"
+      }
+    },
+    {
+      "id": "ja-c24-016",
+      "text": "{借金|しゃっきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "debt",
+        "ja": "人や銀行から借りているお金",
+        "ms": "hutang"
+      },
+      "note": {
+        "en": "Add します: {借金|しゃっきん}します.",
+        "ja": "「{借金|しゃっきん}します」と使います。",
+        "ms": "Tambah します: {借金|しゃっきん}します."
+      }
+    },
+    {
+      "id": "ja-c24-017",
+      "text": "{利息|りそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "interest (on money)",
+        "ja": "お金を預けたり借りたりして、増える分",
+        "ms": "faedah, bunga (wang)"
+      }
+    },
+    {
+      "id": "ja-c24-018",
+      "text": "{利益|りえき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "profit",
+        "ja": "売って、残ったお金",
+        "ms": "keuntungan"
+      },
+      "near": [
+        "{損|そん}"
+      ]
+    },
+    {
+      "id": "ja-c24-019",
+      "text": "{損|そん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "loss, losing out",
+        "ja": "お金などが減ること",
+        "ms": "rugi"
+      },
+      "note": {
+        "en": "Add します: {損|そん}します.",
+        "ja": "「{損|そん}します」と使います。",
+        "ms": "Tambah します: {損|そん}します."
+      },
+      "near": [
+        "{利益|りえき}"
+      ]
+    },
+    {
+      "id": "ja-c24-020",
+      "text": "{財産|ざいさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "property, fortune",
+        "ja": "持っているお金や家など",
+        "ms": "harta"
+      }
+    },
+    {
+      "id": "ja-c24-021",
+      "text": "{投資|とうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "investment",
+        "ja": "増やすために、お金を出すこと",
+        "ms": "pelaburan"
+      },
+      "note": {
+        "en": "Add します: {投資|とうし}します.",
+        "ja": "「{投資|とうし}します」と使います。",
+        "ms": "Tambah します: {投資|とうし}します."
+      }
+    },
+    {
+      "id": "ja-c24-022",
+      "text": "{株|かぶ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shares, stock",
+        "ja": "会社にお金を出すときに買うもの",
+        "ms": "saham"
+      }
+    },
+    {
+      "id": "ja-c24-023",
+      "text": "{円高|えんだか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strong yen",
+        "ja": "円の価値が上がること",
+        "ms": "yen kukuh"
+      },
+      "near": [
+        "{円安|えんやす}"
+      ]
+    },
+    {
+      "id": "ja-c24-024",
+      "text": "{円安|えんやす}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weak yen",
+        "ja": "円の価値が下がること",
+        "ms": "yen lemah"
+      },
+      "near": [
+        "{円高|えんだか}"
+      ]
+    },
+    {
+      "id": "ja-c24-025",
+      "text": "{価値|かち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "value, worth",
+        "ja": "どのぐらい大切か、いいか",
+        "ms": "nilai"
+      }
+    },
+    {
+      "id": "ja-c24-026",
+      "text": "{価格|かかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "price (formal)",
+        "ja": "「値段」の、かたい言い方",
+        "ms": "harga (rasmi)"
+      }
+    },
+    {
+      "id": "ja-c24-027",
+      "text": "{定価|ていか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "list price",
+        "ja": "店が最初に決めた値段",
+        "ms": "harga asal"
+      }
+    },
+    {
+      "id": "ja-c24-028",
+      "text": "{割引|わりびき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "discount",
+        "ja": "値段を安くすること",
+        "ms": "diskaun"
+      },
+      "note": {
+        "en": "Add します: {割引|わりびき}します.",
+        "ja": "「{割引|わりびき}します」と使います。",
+        "ms": "Tambah します: {割引|わりびき}します."
+      }
+    },
+    {
+      "id": "ja-c24-029",
+      "text": "{特売|とくばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "special offer",
+        "ja": "その日だけ、特別に安く売ること",
+        "ms": "jualan istimewa"
+      }
+    },
+    {
+      "id": "ja-c24-030",
+      "text": "セール",
+      "pos": "noun",
+      "meaning": {
+        "en": "sale",
+        "ja": "店が、いろいろな物を安く売ること",
+        "ms": "jualan murah"
+      }
+    },
+    {
+      "id": "ja-c24-031",
+      "text": "{品物|しなもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "goods, article",
+        "ja": "売ったり買ったりする物",
+        "ms": "barang"
+      }
+    },
+    {
+      "id": "ja-c24-032",
+      "text": "{商品|しょうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "product, goods for sale",
+        "ja": "店で売っている物",
+        "ms": "barang jualan"
+      }
+    },
+    {
+      "id": "ja-c24-033",
+      "text": "{製品|せいひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "product (that is made)",
+        "ja": "工場などで作った物",
+        "ms": "produk"
+      }
+    },
+    {
+      "id": "ja-c24-034",
+      "text": "{新品|しんぴん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brand-new article",
+        "ja": "まだだれも使っていない物",
+        "ms": "barang baharu"
+      }
+    },
+    {
+      "id": "ja-c24-035",
+      "text": "{偽物|にせもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fake",
+        "ja": "本物のように作った物",
+        "ms": "barang palsu"
+      },
+      "near": [
+        "{本物|ほんもの}"
+      ]
+    },
+    {
+      "id": "ja-c24-036",
+      "text": "{本物|ほんもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the real thing",
+        "ja": "偽物ではない物",
+        "ms": "barang asli"
+      },
+      "near": [
+        "{偽物|にせもの}"
+      ]
+    },
+    {
+      "id": "ja-c24-037",
+      "text": "{高級|こうきゅう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "high-class",
+        "ja": "値段が高くて、とてもいいようす",
+        "ms": "mewah, bermutu tinggi"
+      }
+    },
+    {
+      "id": "ja-c24-038",
+      "text": "ブランド",
+      "pos": "noun",
+      "meaning": {
+        "en": "brand",
+        "ja": "有名な会社の名前、その製品",
+        "ms": "jenama"
+      }
+    },
+    {
+      "id": "ja-c24-039",
+      "text": "{国産|こくさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "made in this country",
+        "ja": "自分の国で作った物",
+        "ms": "buatan tempatan"
+      }
+    },
+    {
+      "id": "ja-c24-040",
+      "text": "{輸入|ゆにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "import",
+        "ja": "外国から物を買って、国に入れること",
+        "ms": "import"
+      },
+      "note": {
+        "en": "Add します: {輸入|ゆにゅう}します.",
+        "ja": "「{輸入|ゆにゅう}します」と使います。",
+        "ms": "Tambah します: {輸入|ゆにゅう}します."
+      },
+      "near": [
+        "{輸出|ゆしゅつ}"
+      ]
+    },
+    {
+      "id": "ja-c24-041",
+      "text": "{輸出|ゆしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "export",
+        "ja": "物を外国へ売ること",
+        "ms": "eksport"
+      },
+      "note": {
+        "en": "Add します: {輸出|ゆしゅつ}します.",
+        "ja": "「{輸出|ゆしゅつ}します」と使います。",
+        "ms": "Tambah します: {輸出|ゆしゅつ}します."
+      },
+      "near": [
+        "{輸入|ゆにゅう}"
+      ]
+    },
+    {
+      "id": "ja-c24-042",
+      "text": "{質|しつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "quality",
+        "ja": "いいか悪いか、という中身",
+        "ms": "mutu"
+      }
+    },
+    {
+      "id": "ja-c24-043",
+      "text": "{種類|しゅるい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kind, variety",
+        "ja": "同じところで分けた、一つの組",
+        "ms": "jenis, macam"
+      }
+    },
+    {
+      "id": "ja-c24-044",
+      "text": "{型|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "model, type (of machine)",
+        "ja": "車などの、決まった形",
+        "ms": "model (mesin)"
+      }
+    },
+    {
+      "id": "ja-c24-045",
+      "text": "{新型|しんがた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new model",
+        "ja": "新しく出た型",
+        "ms": "model baharu"
+      }
+    },
+    {
+      "id": "ja-c24-046",
+      "text": "{特徴|とくちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "feature",
+        "ja": "ほかの物と違う、目立つところ",
+        "ms": "ciri"
+      }
+    },
+    {
+      "id": "ja-c24-047",
+      "text": "{性能|せいのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "performance (of a machine)",
+        "ja": "機械などが、どのぐらいよく動くか",
+        "ms": "prestasi (mesin)"
+      }
+    },
+    {
+      "id": "ja-c24-048",
+      "text": "{説明書|せつめいしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "instructions, manual",
+        "ja": "使い方が書いてある紙や本",
+        "ms": "buku panduan pengguna"
+      }
+    },
+    {
+      "id": "ja-c24-049",
+      "text": "{保証|ほしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "guarantee",
+        "ja": "壊れたら直します、という約束",
+        "ms": "jaminan"
+      },
+      "note": {
+        "en": "Add します: {保証|ほしょう}します.",
+        "ja": "「{保証|ほしょう}します」と使います。",
+        "ms": "Tambah します: {保証|ほしょう}します."
+      }
+    },
+    {
+      "id": "ja-c24-050",
+      "text": "{故障|こしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "breakdown",
+        "ja": "機械などが壊れて、動かないこと",
+        "ms": "kerosakan"
+      },
+      "note": {
+        "en": "Add します: {故障|こしょう}します.",
+        "ja": "「{故障|こしょう}します」と使います。",
+        "ms": "Tambah します: {故障|こしょう}します."
+      }
+    },
+    {
+      "id": "ja-c24-051",
+      "text": "{不良品|ふりょうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "faulty article",
+        "ja": "最初から悪い所がある商品",
+        "ms": "barang rosak"
+      }
+    },
+    {
+      "id": "ja-c24-052",
+      "text": "{返品|へんぴん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "return (of goods)",
+        "ja": "買った物を、店に返すこと",
+        "ms": "pemulangan barang"
+      },
+      "note": {
+        "en": "Add します: {返品|へんぴん}します.",
+        "ja": "「{返品|へんぴん}します」と使います。",
+        "ms": "Tambah します: {返品|へんぴん}します."
+      }
+    },
+    {
+      "id": "ja-c24-053",
+      "text": "{交換|こうかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "exchange",
+        "ja": "ほかの物と替えること",
+        "ms": "pertukaran"
+      },
+      "note": {
+        "en": "Add します: {交換|こうかん}します.",
+        "ja": "「{交換|こうかん}します」と使います。",
+        "ms": "Tambah します: {交換|こうかん}します."
+      }
+    },
+    {
+      "id": "ja-c24-054",
+      "text": "{送料|そうりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "postage, delivery charge",
+        "ja": "物を送るときのお金",
+        "ms": "kos penghantaran"
+      }
+    },
+    {
+      "id": "ja-c24-055",
+      "text": "{代金|だいきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the money due, price paid",
+        "ja": "買った物に払うお金",
+        "ms": "bayaran (barang)"
+      }
+    },
+    {
+      "id": "ja-c24-056",
+      "text": "ポイント",
+      "pos": "noun",
+      "meaning": {
+        "en": "(loyalty) point",
+        "ja": "買い物をするともらえて、後で使える数字",
+        "ms": "mata ganjaran"
+      }
+    },
+    {
+      "id": "ja-c24-057",
+      "text": "{会員|かいいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "member",
+        "ja": "会や店に名前を入れている人",
+        "ms": "ahli"
+      }
+    },
+    {
+      "id": "ja-c24-058",
+      "text": "{通販|つうはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mail order, online shopping",
+        "ja": "店に行かないで、送ってもらう買い物",
+        "ms": "beli dalam talian, pesanan pos"
+      }
+    },
+    {
+      "id": "ja-c24-059",
+      "text": "{宣伝|せんでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "publicity",
+        "ja": "「いいですよ」と、たくさんの人に知らせること",
+        "ms": "promosi"
+      },
+      "note": {
+        "en": "Add します: {宣伝|せんでん}します.",
+        "ja": "「{宣伝|せんでん}します」と使います。",
+        "ms": "Tambah します: {宣伝|せんでん}します."
+      }
+    },
+    {
+      "id": "ja-c24-060",
+      "text": "{広告|こうこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "advertisement",
+        "ja": "商品を知らせる、紙や写真など",
+        "ms": "iklan"
+      }
+    },
+    {
+      "id": "ja-c24-061",
+      "text": "チラシ",
+      "pos": "noun",
+      "meaning": {
+        "en": "flyer",
+        "ja": "店の広告の、一枚の紙",
+        "ms": "risalah"
+      }
+    },
+    {
+      "id": "ja-c24-062",
+      "text": "{評判|ひょうばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reputation",
+        "ja": "みんなが「いい」「悪い」と言っていること",
+        "ms": "reputasi, sebutan orang"
+      }
+    },
+    {
+      "id": "ja-c24-063",
+      "text": "{詐欺|さぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fraud, scam",
+        "ja": "うそを言って、お金を取ること",
+        "ms": "penipuan"
+      }
+    },
+    {
+      "id": "ja-c24-064",
+      "text": "{手口|てぐち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trick, way of working (of a crook)",
+        "ja": "悪いことをするときの方法",
+        "ms": "helah, cara menipu"
+      }
+    },
+    {
+      "id": "ja-c24-065",
+      "text": "{警戒|けいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "caution, being on guard",
+        "ja": "悪いことがないように、気をつけること",
+        "ms": "berjaga-jaga"
+      },
+      "note": {
+        "en": "Add します: {警戒|けいかい}します.",
+        "ja": "「{警戒|けいかい}します」と使います。",
+        "ms": "Tambah します: {警戒|けいかい}します."
+      }
+    },
+    {
+      "id": "ja-c24-066",
+      "text": "{勧誘|かんゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "canvassing, pressing to join",
+        "ja": "「入りませんか」「買いませんか」と誘うこと",
+        "ms": "pujukan (menyertai, membeli)"
+      },
+      "note": {
+        "en": "Add します: {勧誘|かんゆう}します.",
+        "ja": "「{勧誘|かんゆう}します」と使います。",
+        "ms": "Tambah します: {勧誘|かんゆう}します."
+      }
+    },
+    {
+      "id": "ja-c24-067",
+      "text": "{宝|たから}くじ",
+      "pos": "noun",
+      "meaning": {
+        "en": "lottery",
+        "ja": "買って、番号が合うとお金がもらえるもの",
+        "ms": "loteri"
+      }
+    },
+    {
+      "id": "ja-c24-068",
+      "text": "{募金|ぼきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "collecting money (for charity)",
+        "ja": "困っている人のために、お金を集めること",
+        "ms": "kutipan derma"
+      },
+      "note": {
+        "en": "Add します: {募金|ぼきん}します.",
+        "ja": "「{募金|ぼきん}します」と使います。",
+        "ms": "Tambah します: {募金|ぼきん}します."
+      }
+    },
+    {
+      "id": "ja-c24-069",
+      "text": "{寄付|きふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "donation",
+        "ja": "困っている人などに、お金や物をあげること",
+        "ms": "derma"
+      },
+      "note": {
+        "en": "Add します: {寄付|きふ}します.",
+        "ja": "「{寄付|きふ}します」と使います。",
+        "ms": "Tambah します: {寄付|きふ}します."
+      }
+    },
+    {
+      "id": "ja-c24-070",
+      "text": "お{礼|れい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thanks, a thank-you (gift)",
+        "ja": "「ありがとう」の気持ち、そのためにあげる物",
+        "ms": "tanda terima kasih"
+      }
+    },
+    {
+      "id": "ja-c24-071",
+      "text": "{老後|ろうご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's old age",
+        "ja": "年を取ってからの生活",
+        "ms": "hari tua"
+      }
+    },
+    {
+      "id": "ja-c24-072",
+      "text": "{消費|しょうひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "consumption",
+        "ja": "お金や物を使うこと",
+        "ms": "penggunaan"
+      },
+      "note": {
+        "en": "Add します: {消費|しょうひ}します.",
+        "ja": "「{消費|しょうひ}します」と使います。",
+        "ms": "Tambah します: {消費|しょうひ}します."
+      }
+    },
+    {
+      "id": "ja-c24-073",
+      "text": "レジ",
+      "pos": "noun",
+      "meaning": {
+        "en": "till, checkout",
+        "ja": "店で、お金を払う所",
+        "ms": "kaunter bayaran"
+      }
+    },
+    {
+      "id": "ja-c24-074",
+      "text": "お{札|さつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "banknote",
+        "ja": "紙のお金",
+        "ms": "wang kertas"
+      }
+    },
+    {
+      "id": "ja-c24-075",
+      "text": "{硬貨|こうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "coin",
+        "ja": "丸い、小さいお金",
+        "ms": "syiling"
+      }
+    },
+    {
+      "id": "ja-c24-076",
+      "text": "{小銭|こぜに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "small change",
+        "ja": "硬貨など、小さいお金",
+        "ms": "duit kecil"
+      }
+    },
+    {
+      "id": "ja-c24-077",
+      "text": "{中身|なかみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "contents",
+        "ja": "中に入っている物",
+        "ms": "isi"
+      }
+    },
+    {
+      "id": "ja-c24-078",
+      "text": "{半分|はんぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "half",
+        "ja": "二つに分けた、一つ",
+        "ms": "separuh"
+      }
+    },
+    {
+      "id": "ja-c24-079",
+      "text": "わけ",
+      "pos": "noun",
+      "meaning": {
+        "en": "the case is that; (it is no) wonder",
+        "ja": "理由がわかって、「だからそうなのだ」と言うとき",
+        "ms": "maknanya; (patutlah) begitu"
+      }
+    },
+    {
+      "id": "ja-c24-080",
+      "text": "{気|き}に{入|い}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "come to like, be pleased with",
+        "ja": "「いいな」と思うこと",
+        "ms": "berkenan, suka"
+      },
+      "note": {
+        "en": "With が: この {店|みせ}が {気|き}に{入|い}りました.",
+        "ja": "「〜が気に入りました」と使います。",
+        "ms": "Dengan が: この {店|みせ}が {気|き}に{入|い}りました."
+      }
+    },
+    {
+      "id": "ja-c24-081",
+      "text": "{残|のこ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "leave (behind, uneaten)",
+        "ja": "全部使わないで、少し置いておくこと",
+        "ms": "meninggalkan"
+      }
+    },
+    {
+      "id": "ja-c24-082",
+      "text": "{目立|めだ}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stand out",
+        "ja": "ほかの物より、よく見えること",
+        "ms": "menonjol"
+      }
+    },
+    {
+      "id": "ja-c24-083",
+      "text": "{儲|もう}かります",
+      "pos": "verb",
+      "meaning": {
+        "en": "make money, be profitable",
+        "ja": "仕事などで、お金が増えること",
+        "ms": "untung"
+      }
+    },
+    {
+      "id": "ja-c24-084",
+      "text": "{儲|もう}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "make a profit",
+        "ja": "商売などで、お金を増やすこと",
+        "ms": "mengaut untung"
+      }
+    },
+    {
+      "id": "ja-c24-085",
+      "text": "{稼|かせ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "earn",
+        "ja": "働いて、お金をもらうこと",
+        "ms": "mencari duit"
+      }
+    },
+    {
+      "id": "ja-c24-086",
+      "text": "{支|ささ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "support",
+        "ja": "倒れないように、助けること",
+        "ms": "menyokong, menampung"
+      }
+    },
+    {
+      "id": "ja-c24-087",
+      "text": "だまします",
+      "pos": "verb",
+      "meaning": {
+        "en": "deceive, cheat",
+        "ja": "うそを、本当だと思わせること",
+        "ms": "menipu"
+      }
+    },
+    {
+      "id": "ja-c24-088",
+      "text": "{疑|うたが}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "doubt, suspect",
+        "ja": "「本当かな」と思うこと",
+        "ms": "mengesyaki, ragu"
+      }
+    },
+    {
+      "id": "ja-c24-089",
+      "text": "{勧|すす}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "recommend, urge",
+        "ja": "「これがいいですよ」と言うこと",
+        "ms": "mengesyorkan"
+      }
+    },
+    {
+      "id": "ja-c24-090",
+      "text": "{購入|こうにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "purchase",
+        "ja": "買うこと。店や書類の言葉",
+        "ms": "pembelian"
+      },
+      "note": {
+        "en": "Add します: {購入|こうにゅう}します.",
+        "ja": "「{購入|こうにゅう}します」と使います。",
+        "ms": "Tambah します: {購入|こうにゅう}します."
+      }
+    },
+    {
+      "id": "ja-c24-091",
+      "text": "{販売|はんばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sale, selling",
+        "ja": "売ること。会社の言葉",
+        "ms": "penjualan"
+      },
+      "note": {
+        "en": "Add します: {販売|はんばい}します.",
+        "ja": "「{販売|はんばい}します」と使います。",
+        "ms": "Tambah します: {販売|はんばい}します."
+      }
+    },
+    {
+      "id": "ja-c24-092",
+      "text": "{売|う}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "sell, be sold",
+        "ja": "買う人がいること",
+        "ms": "laku"
+      }
+    },
+    {
+      "id": "ja-c24-093",
+      "text": "{後悔|こうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "regret",
+        "ja": "後で「しなければよかった」と思うこと",
+        "ms": "penyesalan"
+      },
+      "note": {
+        "en": "Add します: {後悔|こうかい}します.",
+        "ja": "「{後悔|こうかい}します」と使います。",
+        "ms": "Tambah します: {後悔|こうかい}します."
+      }
+    },
+    {
+      "id": "ja-c24-094",
+      "text": "{納得|なっとく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being satisfied (with a reason)",
+        "ja": "理由がわかって、「それでいい」と思うこと",
+        "ms": "berpuas hati (dengan alasan)"
+      },
+      "note": {
+        "en": "Add します: {納得|なっとく}します.",
+        "ja": "「{納得|なっとく}します」と使います。",
+        "ms": "Tambah します: {納得|なっとく}します."
+      }
+    },
+    {
+      "id": "ja-c24-095",
+      "text": "{預金|よきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bank deposit",
+        "ja": "銀行に入れておくお金",
+        "ms": "simpanan bank"
+      },
+      "note": {
+        "en": "Add します: {預金|よきん}します.",
+        "ja": "「{預金|よきん}します」と使います。",
+        "ms": "Tambah します: {預金|よきん}します."
+      }
+    },
+    {
+      "id": "ja-c24-096",
+      "text": "{蓄|たくわ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "store up, put by",
+        "ja": "後のために、少しずつためること",
+        "ms": "menyimpan, mengumpul"
+      }
+    },
+    {
+      "id": "ja-c24-097",
+      "text": "{失|うしな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose (money, a chance)",
+        "ja": "持っていた大切なものが、なくなること",
+        "ms": "kehilangan"
+      }
+    },
+    {
+      "id": "ja-c24-098",
+      "text": "{得|え}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "gain, obtain",
+        "ja": "自分のものにすること",
+        "ms": "memperoleh"
+      }
+    },
+    {
+      "id": "ja-c24-099",
+      "text": "{厚|あつ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "thick",
+        "ja": "本などの、上から下までが長いようす",
+        "ms": "tebal"
+      },
+      "near": [
+        "{薄|うす}い"
+      ]
+    },
+    {
+      "id": "ja-c24-100",
+      "text": "{薄|うす}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "thin; weak (taste, colour)",
+        "ja": "厚くないようす",
+        "ms": "nipis; cair, pudar"
+      },
+      "near": [
+        "{厚|あつ}い"
+      ]
+    },
+    {
+      "id": "ja-c24-101",
+      "text": "{硬|かた}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hard, tough",
+        "ja": "強くて、形が変わりにくいようす",
+        "ms": "keras"
+      },
+      "near": [
+        "{柔|やわ}らかい"
+      ]
+    },
+    {
+      "id": "ja-c24-102",
+      "text": "{柔|やわ}らかい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "soft",
+        "ja": "触ると、形がすぐ変わるようす",
+        "ms": "lembut"
+      },
+      "near": [
+        "{硬|かた}い"
+      ]
+    },
+    {
+      "id": "ja-c24-103",
+      "text": "{太|ふと}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "thick, fat (round things)",
+        "ja": "木や腕などの、まわりが大きいようす",
+        "ms": "besar, tebal (lilitan)"
+      },
+      "near": [
+        "{細|ほそ}い"
+      ]
+    },
+    {
+      "id": "ja-c24-104",
+      "text": "{細|ほそ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "thin, slender",
+        "ja": "木や腕などの、まわりが小さいようす",
+        "ms": "halus, kurus"
+      },
+      "near": [
+        "{太|ふと}い"
+      ]
+    },
+    {
+      "id": "ja-c24-105",
+      "text": "きつい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "tight; tough",
+        "ja": "服などが小さくて、苦しいようす",
+        "ms": "ketat; berat"
+      }
+    },
+    {
+      "id": "ja-c24-106",
+      "text": "{怪|あや}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "suspicious",
+        "ja": "「本当かな」「悪い人かな」と思うようす",
+        "ms": "mencurigakan"
+      }
+    },
+    {
+      "id": "ja-c24-107",
+      "text": "{賢|かしこ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "clever, wise",
+        "ja": "頭がよくて、正しく考えるようす",
+        "ms": "bijak"
+      }
+    },
+    {
+      "id": "ja-c24-108",
+      "text": "ずるい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sly, unfair",
+        "ja": "自分だけ得をしようとするようす",
+        "ms": "licik"
+      }
+    },
+    {
+      "id": "ja-c24-109",
+      "text": "{激|はげ}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "violent, intense",
+        "ja": "とても強いようす",
+        "ms": "hebat, kuat"
+      }
+    },
+    {
+      "id": "ja-c24-110",
+      "text": "{丈夫|じょうぶ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sturdy, strong",
+        "ja": "強くて、壊れにくいようす",
+        "ms": "kukuh, tahan lama"
+      }
+    },
+    {
+      "id": "ja-c24-111",
+      "text": "{高価|こうか}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "expensive (formal)",
+        "ja": "値段が高いようす",
+        "ms": "mahal (rasmi)"
+      }
+    },
+    {
+      "id": "ja-c24-112",
+      "text": "{確実|かくじつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "certain, sure",
+        "ja": "まちがいがないようす",
+        "ms": "pasti"
+      }
+    },
+    {
+      "id": "ja-c24-113",
+      "text": "{慎重|しんちょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "careful, prudent",
+        "ja": "よく考えて、急がないようす",
+        "ms": "berhati-hati"
+      }
+    },
+    {
+      "id": "ja-c24-114",
+      "text": "{豊|ゆた}か",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "rich, plentiful",
+        "ja": "お金や物が、十分あるようす",
+        "ms": "kaya, mewah"
+      }
+    },
+    {
+      "id": "ja-c24-115",
+      "text": "{貧乏|びんぼう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "poor",
+        "ja": "お金が少なくて、生活が大変なようす",
+        "ms": "miskin"
+      }
+    },
+    {
+      "id": "ja-c24-116",
+      "text": "それでも",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "even so, still",
+        "ja": "「そうだけれど、でも」と言うとき",
+        "ms": "walaupun begitu"
+      }
+    },
+    {
+      "id": "ja-c24-117",
+      "text": "つまり",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "in other words",
+        "ja": "同じことを、短く言うとき",
+        "ms": "maksudnya, ringkasnya"
+      }
+    },
+    {
+      "id": "ja-c24-118",
+      "text": "せいぜい",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at most",
+        "ja": "多くても、それぐらいだ、と言うとき",
+        "ms": "paling banyak pun"
+      }
+    },
+    {
+      "id": "ja-c24-119",
+      "text": "{一生|いっしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one's whole life",
+        "ja": "生まれてから、死ぬまで",
+        "ms": "seumur hidup"
+      }
+    },
+    {
+      "id": "ja-c24-120",
+      "text": "{絶対|ぜったい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "absolutely; never (in a negative)",
+        "ja": "「100パーセント」と強く言うとき",
+        "ms": "pasti; sekali-kali tidak"
+      }
+    },
+    {
+      "id": "ja-c24-121",
+      "text": "まさか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "surely not, no way",
+        "ja": "そんなことはないと思っていたとき",
+        "ms": "takkanlah"
+      }
+    },
+    {
+      "id": "ja-c24-122",
+      "text": "{当然|とうぜん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "naturally, of course",
+        "ja": "だれが考えても、そうだと思うこと",
+        "ms": "sudah tentu"
+      }
+    },
+    {
+      "id": "ja-c24-123",
+      "text": "{一気|いっき}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all at once, in one go",
+        "ja": "止まらないで、一度に全部",
+        "ms": "sekali gus"
+      }
+    },
+    {
+      "id": "ja-c24-124",
+      "text": "〜{品|ひん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… goods, … article",
+        "ja": "物を表す言葉",
+        "ms": "barang …"
+      },
+      "forms": [
+        "{高級品|こうきゅうひん}",
+        "{中古品|ちゅうこひん}",
+        "{輸入品|ゆにゅうひん}",
+        "{人気商品|にんきしょうひん}"
+      ]
+    },
+    {
+      "id": "ja-c24-125",
+      "text": "〜{店|てん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… shop",
+        "ja": "店を表す言葉",
+        "ms": "kedai …"
+      },
+      "forms": [
+        "{専門店|せんもんてん}",
+        "{中古品店|ちゅうこひんてん}"
+      ]
+    },
+    {
+      "id": "ja-c24-126",
+      "text": "として",
+      "pos": "particle",
+      "meaning": {
+        "en": "as, in the role of",
+        "ja": "「その立場で」「そういうもので」と言うとき",
+        "ms": "sebagai"
+      }
+    },
+    {
+      "id": "ja-c24-127",
+      "text": "によると",
+      "pos": "particle",
+      "meaning": {
+        "en": "according to",
+        "ja": "だれから、何から聞いたか言うとき",
+        "ms": "menurut"
+      },
+      "note": {
+        "en": "It ends in そうです or らしいです.",
+        "ja": "終わりは「〜そうです」「〜らしいです」です。",
+        "ms": "Diakhiri dengan そうです atau らしいです."
+      }
+    },
+    {
+      "id": "ja-c24-128",
+      "text": "ごとに",
+      "pos": "particle",
+      "meaning": {
+        "en": "every, each (time)",
+        "ja": "「その一つ一つに」と言うとき",
+        "ms": "setiap"
+      }
+    },
+    {
+      "id": "ja-c24-129",
+      "text": "おきに",
+      "pos": "particle",
+      "meaning": {
+        "en": "at intervals of, every other",
+        "ja": "間を同じだけあけて",
+        "ms": "selang"
+      }
+    },
+    {
+      "id": "ja-c24-130",
+      "text": "ずつ",
+      "pos": "particle",
+      "meaning": {
+        "en": "each, at a time",
+        "ja": "「一人に一つ」「一回にこれだけ」と言うとき",
+        "ms": "setiap satu, sedikit-sedikit"
+      },
+      "note": {
+        "en": "{二|ふた}つずつ: two each.",
+        "ja": "「一つずつ」「千円ずつ」のように使います。",
+        "ms": "{二|ふた}つずつ: dua setiap seorang."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c24-f01",
+      "pattern": "___として、___。",
+      "sentences": [
+        {
+          "text": "プレゼント‿として、{時計|とけい}‿を もらいました。",
+          "meaning": {
+            "en": "I was given a watch as a present.",
+            "ja": "誕生日の話です",
+            "ms": "Saya mendapat jam tangan sebagai hadiah."
+          }
+        },
+        {
+          "text": "{会員|かいいん}‿として、{割引|わりびき}‿が {受|う}けられます。",
+          "meaning": {
+            "en": "As a member you can get a discount.",
+            "ja": "店のレジで言われます",
+            "ms": "Sebagai ahli, anda layak mendapat diskaun."
+          }
+        },
+        {
+          "text": "この {部屋|へや}‿は {会議室|かいぎしつ}‿として {使|つか}って います。",
+          "meaning": {
+            "en": "We use this room as a meeting room.",
+            "ja": "新しい社員に案内します",
+            "ms": "Bilik ini digunakan sebagai bilik mesyuarat."
+          }
+        },
+        {
+          "text": "お{礼|れい}‿として、{花束|はなたば}‿を {送|おく}りました。",
+          "meaning": {
+            "en": "I sent a bouquet as thanks.",
+            "ja": "世話になった人の話です",
+            "ms": "Saya menghantar jambangan bunga sebagai tanda terima kasih."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿として、{一|ひと}つ‿だけ {言|い}わせて ください。",
+          "meaning": {
+            "en": "As a friend, let me say just one thing.",
+            "ja": "お金の使い方が心配です",
+            "ms": "Sebagai kawan, biar saya cakap satu perkara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f02",
+      "pattern": "___に {比|くら}べて、___。",
+      "sentences": [
+        {
+          "text": "{去年|きょねん}‿に {比|くら}べて、{物価|ぶっか}‿が {上|あ}がりました。",
+          "meaning": {
+            "en": "Prices have gone up compared with last year.",
+            "ja": "家計の話をします",
+            "ms": "Berbanding tahun lepas, harga barang naik."
+          }
+        },
+        {
+          "text": "{新品|しんぴん}‿に {比|くら}べて、{中古|ちゅうこ}‿は ずっと {安|やす}い‿です。",
+          "meaning": {
+            "en": "Second-hand is far cheaper than new.",
+            "ja": "買い物の相談です",
+            "ms": "Berbanding barang baharu, yang terpakai jauh lebih murah."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は、ほか‿の {店|みせ}‿に {比|くら}べて {種類|しゅるい}‿が {多|おお}い‿です。",
+          "meaning": {
+            "en": "This shop has more variety than others.",
+            "ja": "店をすすめます",
+            "ms": "Kedai ini lebih banyak pilihan berbanding kedai lain."
+          }
+        },
+        {
+          "text": "{広告|こうこく}‿の {写真|しゃしん}‿に {比|くら}べて、{本物|ほんもの}‿は {小|ちい}さかった‿です。",
+          "meaning": {
+            "en": "The real thing was smaller than in the advert photo.",
+            "ja": "通販で買った後です",
+            "ms": "Berbanding gambar iklan, barang sebenar kecil."
+          }
+        },
+        {
+          "text": "{給料|きゅうりょう}‿に {比|くら}べて、{家賃|やちん}‿が {高|たか}すぎます。",
+          "meaning": {
+            "en": "The rent is too high for my salary.",
+            "ja": "引っ越しを考えています",
+            "ms": "Sewa terlalu tinggi berbanding gaji."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f03",
+      "pattern": "___によると、___そうです。",
+      "sentences": [
+        {
+          "text": "ニュース‿によると、{来月|らいげつ}‿から {税金|ぜいきん}‿が {上|あ}がるそうです。",
+          "meaning": {
+            "en": "According to the news, tax goes up next month.",
+            "ja": "朝、聞いたニュースです",
+            "ms": "Menurut berita, cukai naik bulan depan."
+          }
+        },
+        {
+          "text": "{警察|けいさつ}‿によると、{電話|でんわ}‿の {詐欺|さぎ}‿が {増|ふ}えて いるそうです。",
+          "meaning": {
+            "en": "According to the police, phone scams are on the rise.",
+            "ja": "会社で注意を伝えます",
+            "ms": "Menurut polis, penipuan telefon semakin meningkat."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿の {話|はなし}‿によると、あ‿の {店|みせ}‿は {高|たか}い‿らしいです。",
+          "meaning": {
+            "en": "From what my friend says, that shop is expensive.",
+            "ja": "店のうわさです",
+            "ms": "Menurut kawan saya, kedai itu mahal."
+          }
+        },
+        {
+          "text": "{説明書|せつめいしょ}‿によると、{保証|ほしょう}‿は {一|いち}{年|ねん}‿だそうです。",
+          "meaning": {
+            "en": "According to the manual, the guarantee is for one year.",
+            "ja": "故障した後で調べました",
+            "ms": "Menurut buku panduan, jaminannya setahun."
+          }
+        },
+        {
+          "text": "チラシ‿によると、セール‿は {明日|あした}‿までです。",
+          "meaning": {
+            "en": "According to the flyer, the sale is until tomorrow.",
+            "ja": "買い物に誘います",
+            "ms": "Menurut risalah, jualan murah sampai esok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f04",
+      "pattern": "___わけです。",
+      "sentences": [
+        {
+          "text": "{毎日|まいにち} {使|つか}って いる‿んですか。{壊|こわ}れやすい わけ‿ですね。",
+          "meaning": {
+            "en": "You use it every day? No wonder it breaks easily.",
+            "ja": "店の人が、理由がわかりました",
+            "ms": "Guna setiap hari? Patutlah cepat rosak."
+          }
+        },
+        {
+          "text": "{定価|ていか}‿の {半分|はんぶん}‿ですから、すぐ {売|う}れる わけ‿です。",
+          "meaning": {
+            "en": "It's half the list price, so of course it sells at once.",
+            "ja": "人気の理由を話します",
+            "ms": "Separuh harga asal, patutlah cepat laku."
+          }
+        },
+        {
+          "text": "つまり、{一|いち}か{月|げつ}‿に {2|に}{万|まん}{円|えん} {残|のこ}る わけ‿です。",
+          "meaning": {
+            "en": "In other words, 20,000 yen is left each month.",
+            "ja": "家計の計算をまとめます",
+            "ms": "Maksudnya, setiap bulan ada baki 20,000 yen."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿に {十|じゅう}{年|ねん} {住|す}んで いる‿んですか。{日本|にほん}{語|ご}‿が {上手|じょうず}‿な わけ‿ですね。",
+          "meaning": {
+            "en": "You've lived in Japan ten years? No wonder your Japanese is good.",
+            "ja": "話を聞いて、納得しました",
+            "ms": "Sudah sepuluh tahun di Jepun? Patutlah mahir."
+          }
+        },
+        {
+          "text": "{輸入品|ゆにゅうひん}だから、{高|たか}い わけ‿です。",
+          "meaning": {
+            "en": "It's imported, so naturally it's dear.",
+            "ja": "値段の理由です",
+            "ms": "Barang import, patutlah mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f05",
+      "pattern": "___わけでは ありません。",
+      "sentences": [
+        {
+          "text": "{安|やす}ければ いい わけ‿では ありません。",
+          "meaning": {
+            "en": "It isn't that cheap is always good.",
+            "ja": "買い物のアドバイスです",
+            "ms": "Bukan bermakna asal murah, semuanya elok."
+          }
+        },
+        {
+          "text": "お{金|かね}‿が ない わけ‿では ありません‿が、{今|いま}‿は {買|か}いません。",
+          "meaning": {
+            "en": "It's not that I have no money, but I won't buy it now.",
+            "ja": "店員に断ります",
+            "ms": "Bukan tiada duit, tetapi sekarang saya tak beli."
+          }
+        },
+        {
+          "text": "きらい‿な わけ‿では ありません。{似合|にあ}わない‿だけです。",
+          "meaning": {
+            "en": "It's not that I dislike it. It just doesn't suit me.",
+            "ja": "服を選んでいます",
+            "ms": "Bukan tak suka. Cuma tak sesuai dengan saya."
+          }
+        },
+        {
+          "text": "{有名|ゆうめい}‿な ブランド‿が、{全部|ぜんぶ} いい わけ‿では ありません。",
+          "meaning": {
+            "en": "Not every famous brand is good.",
+            "ja": "友だちに話します",
+            "ms": "Bukan semua jenama terkenal bagus."
+          }
+        },
+        {
+          "text": "いつも {節約|せつやく}して いる わけ‿じゃありませんよ。",
+          "meaning": {
+            "en": "It's not as if I save all the time.",
+            "ja": "「けちですね」と言われました",
+            "ms": "Bukanlah saya berjimat sepanjang masa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f06",
+      "pattern": "___ば よかった。/ ___なければ よかった。",
+      "sentences": [
+        {
+          "text": "もっと {早|はや}く {買|か}えば よかった‿です。もう {売|う}り{切|き}れ‿です。",
+          "meaning": {
+            "en": "I should have bought it sooner. It's sold out now.",
+            "ja": "店で残念に思います",
+            "ms": "Kalaulah saya beli lebih awal. Sekarang habis dijual."
+          }
+        },
+        {
+          "text": "こんな {高|たか}い {物|もの}‿を {買|か}わなければ よかった‿です。",
+          "meaning": {
+            "en": "I wish I hadn't bought something so dear.",
+            "ja": "後悔しています",
+            "ms": "Kalaulah saya tak beli barang semahal ini."
+          }
+        },
+        {
+          "text": "{値段|ねだん}‿を {比|くら}べて みれば よかった‿ですね。",
+          "meaning": {
+            "en": "We should have compared prices, shouldn't we?",
+            "ja": "ほかの店のほうが安いです",
+            "ms": "Patutnya kita bandingkan harga dulu."
+          }
+        },
+        {
+          "text": "{先|さき}に {相談|そうだん}すれば よかった‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think I should have asked for advice first.",
+            "ja": "契約した後の話です",
+            "ms": "Saya rasa patut berbincang dahulu."
+          }
+        },
+        {
+          "text": "カード‿で {払|はら}わなければ よかった‿です。",
+          "meaning": {
+            "en": "I wish I hadn't paid by card.",
+            "ja": "請求書を見ました",
+            "ms": "Kalaulah saya tak bayar dengan kad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f07",
+      "pattern": "___ごとに ___。/ ___おきに ___。",
+      "sentences": [
+        {
+          "text": "{三|さん}か{月|げつ}‿ごとに {新|あたら}しい モデル‿が {出|で}ます。",
+          "meaning": {
+            "en": "A new model comes out every three months.",
+            "ja": "新しいスマホの話です",
+            "ms": "Model baharu keluar setiap tiga bulan."
+          }
+        },
+        {
+          "text": "{店|みせ}‿ごとに、{値段|ねだん}‿が {違|ちが}います。",
+          "meaning": {
+            "en": "Prices differ from shop to shop.",
+            "ja": "買う前に比べます",
+            "ms": "Harga berbeza di setiap kedai."
+          }
+        },
+        {
+          "text": "{一日|いちにち}‿おきに スーパー‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I go to the supermarket every other day.",
+            "ja": "買い物の習慣です",
+            "ms": "Saya ke pasar raya selang sehari."
+          }
+        },
+        {
+          "text": "{千|せん}{円|えん}‿ごとに、ポイント‿が もらえます。",
+          "meaning": {
+            "en": "You get a point for every thousand yen.",
+            "ja": "レジで説明を聞きます",
+            "ms": "Setiap seribu yen, dapat satu mata."
+          }
+        },
+        {
+          "text": "この バス‿は {10分|じゅっぷん}‿おきに {出|で}ます。",
+          "meaning": {
+            "en": "This bus leaves every ten minutes.",
+            "ja": "急がなくても大丈夫です",
+            "ms": "Bas ini bertolak setiap sepuluh minit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c24-f08",
+      "pattern": "___ことは ありません。",
+      "sentences": [
+        {
+          "text": "{急|いそ}いで {決|き}める こと‿は ありません。",
+          "meaning": {
+            "en": "There's no need to decide in a hurry.",
+            "ja": "迷っている友だちに言います",
+            "ms": "Tak perlu buat keputusan tergesa-gesa."
+          }
+        },
+        {
+          "text": "だまされた {人|ひと}‿が {謝|あやま}る こと‿は ありません。",
+          "meaning": {
+            "en": "A person who was cheated has no need to apologise.",
+            "ja": "相談の窓口で言います",
+            "ms": "Orang yang ditipu tak perlu meminta maaf."
+          }
+        },
+        {
+          "text": "{新品|しんぴん}‿を {買|か}う こと‿は ありません‿よ。{中古|ちゅうこ}‿で {十分|じゅうぶん}‿です。",
+          "meaning": {
+            "en": "You needn't buy new. Second-hand will do.",
+            "ja": "自転車を探す人に言います",
+            "ms": "Tak perlu beli baharu. Yang terpakai sudah cukup."
+          }
+        },
+        {
+          "text": "そんな‿に {心配|しんぱい}する こと‿は ありません。",
+          "meaning": {
+            "en": "You needn't worry so much.",
+            "ja": "友だちを安心させます",
+            "ms": "Tak perlu risau sangat."
+          }
+        },
+        {
+          "text": "わざわざ {店|みせ}‿へ {行|い}く こと‿は ありません。{通販|つうはん}‿で {買|か}えます。",
+          "meaning": {
+            "en": "There's no need to go to the shop. You can buy it online.",
+            "ja": "便利な方法を教えます",
+            "ms": "Tak perlu bersusah ke kedai. Boleh beli dalam talian."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A second-hand bargain",
+      "ja": "中古の自転車",
+      "ms": "Tawaran barang terpakai"
+    },
+    "lines": [
+      {
+        "id": "ja-c24-s01",
+        "speaker": "メイ",
+        "text": "この {自転車|じてんしゃ}、デザイン‿が いい‿ですね。{中古|ちゅうこ}‿なのに、とても きれい‿です。",
+        "meaning": {
+          "en": "This bicycle has a nice design. It's second-hand, but it's in very good shape.",
+          "ms": "Basikal ini cantik reka bentuknya. Terpakai, tetapi masih elok."
+        }
+      },
+      {
+        "id": "ja-c24-s02",
+        "speaker": "ラジ",
+        "text": "{本当|ほんとう}‿だ。{定価|ていか}‿は {6|ろく}{万|まん}{円|えん}‿だけど、ここ‿では {2|に}{万|まん}{円|えん}‿だよ。{新品|しんぴん}‿に {比|くら}べて、ずっと {安|やす}い‿ね。",
+        "meaning": {
+          "en": "So it is. The list price is 60,000 yen, but here it's 20,000. Much cheaper than new.",
+          "ms": "Betul. Harga asalnya 60,000 yen, tapi di sini 20,000. Jauh lebih murah daripada yang baharu."
+        },
+        "wrong": [
+          {
+            "text": "{新品|しんぴん}‿によると、ずっと {安|やす}い‿ね。",
+            "why": {
+              "en": "によると tells where you heard it. To compare: に {比|くら}べて.",
+              "ja": "「によると」は、聞いた所を言います。",
+              "ms": "によると menyatakan sumber. Untuk membandingkan: に {比|くら}べて."
+            }
+          },
+          {
+            "text": "{新品|しんぴん}‿に {比|くら}べて、ずっと {高|たか}い‿ね。",
+            "why": {
+              "en": "20,000 is less than 60,000.",
+              "ja": "2万円は6万円より安いです。",
+              "ms": "20,000 kurang daripada 60,000."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s03",
+        "speaker": "メイ",
+        "text": "でも、ちょっと {安|やす}すぎません‿か。どこか {故障|こしょう}して いる‿かもしれませんよ。",
+        "meaning": {
+          "en": "But isn't it a little too cheap? Maybe something is broken.",
+          "ms": "Tapi bukankah terlalu murah? Mungkin ada yang rosak."
+        },
+        "wrong": [
+          {
+            "text": "でも、ちょっと {安|やす}すぎません‿か。どこか {人気|にんき}‿が ある‿かもしれませんよ。",
+            "why": {
+              "en": "{人気|にんき} is being popular. She is worried it is broken.",
+              "ja": "「人気」は、みんなが好きなことです。",
+              "ms": "{人気|にんき} ialah popular. Dia risau ia rosak."
+            }
+          },
+          {
+            "text": "でも、ちょっと {高|たか}すぎません‿か。",
+            "why": {
+              "en": "She has just said it looks cheap for its shape.",
+              "ja": "安いので心配しています。",
+              "ms": "Dia risau kerana ia murah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s04",
+        "speaker": "{店員|てんいん}",
+        "text": "{故障|こしょう}して いる わけ‿では ありません‿よ。{型|かた}‿が {古|ふる}い‿から、{安|やす}い わけ‿です。",
+        "meaning": {
+          "en": "It isn't broken. It's an old model, and that's why it's cheap.",
+          "ms": "Bukannya rosak. Modelnya lama, sebab itulah murah."
+        },
+        "wrong": [
+          {
+            "text": "{故障|こしょう}して いる わけ‿ですよ。{型|かた}‿が {新|あたら}しい‿から、{安|やす}い‿です。",
+            "why": {
+              "en": "わけです says it is broken.",
+              "ja": "「わけです」だと、壊れているという意味になります。",
+              "ms": "わけです bermaksud ia memang rosak."
+            }
+          },
+          {
+            "text": "{故障|こしょう}して いる こと‿は ありません‿よ、{急|いそ}いで。",
+            "why": {
+              "en": "“It isn't that …” is わけでは ありません.",
+              "ja": "「そうではない」は「わけではありません」です。",
+              "ms": "“Bukan bermakna …” ialah わけでは ありません."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s05",
+        "speaker": "ラジ",
+        "text": "なるほど。{保証|ほしょう}‿は あります‿か。",
+        "meaning": {
+          "en": "I see. Is there a guarantee?",
+          "ms": "Oh begitu. Ada jaminan?"
+        },
+        "wrong": [
+          {
+            "text": "なるほど。{借金|しゃっきん}‿は あります‿か。",
+            "why": {
+              "en": "{借金|しゃっきん} is debt.",
+              "ja": "「借金」は、借りたお金です。",
+              "ms": "{借金|しゃっきん} ialah hutang."
+            }
+          },
+          {
+            "text": "なるほど。{中身|なかみ}‿は あります‿か。",
+            "why": {
+              "en": "A bicycle has no contents.",
+              "ja": "自転車に「中身」はありません。",
+              "ms": "Basikal tiada isi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s06",
+        "speaker": "{店員|てんいん}",
+        "text": "はい、{三|さん}か{月|げつ}‿です。{店|みせ}‿の {会員|かいいん}‿の {方|かた}‿なら、{10パーセント|じゅうパーセント} {割引|わりびき}します。",
+        "meaning": {
+          "en": "Yes, three months. And for members of the shop there's ten per cent off.",
+          "ms": "Ada, tiga bulan. Untuk ahli kedai, diskaun sepuluh peratus."
+        },
+        "wrong": [
+          {
+            "text": "はい、{三|さん}か{月|げつ}‿おきに です。",
+            "why": {
+              "en": "おきに is “at intervals of”.",
+              "ja": "「おきに」は、間をあけるときに使います。",
+              "ms": "おきに bermaksud selang."
+            }
+          },
+          {
+            "text": "{店|みせ}‿の {会員|かいいん}‿の {方|かた}‿なら、{10パーセント|じゅうパーセント} {値上|ねあ}げします。",
+            "why": {
+              "en": "A member would hope to pay less.",
+              "ja": "会員は安くなるはずです。",
+              "ms": "Ahli tentu mahu lebih murah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s07",
+        "speaker": "メイ",
+        "text": "{気|き}に{入|い}りました‿が、{今日|きょう} {決|き}めなくて‿も いい‿ですか。{先月|せんげつ} {靴|くつ}‿を {急|いそ}いで {買|か}って、{後悔|こうかい}した‿んです。",
+        "meaning": {
+          "en": "I like it, but may I decide another day? Last month I bought shoes in a hurry and regretted it.",
+          "ms": "Saya berkenan, tapi boleh saya putuskan hari lain? Bulan lepas saya beli kasut tergesa-gesa dan menyesal."
+        },
+        "wrong": [
+          {
+            "text": "{先月|せんげつ} {靴|くつ}‿を {急|いそ}いで {買|か}って、{納得|なっとく}した‿んです。",
+            "why": {
+              "en": "{納得|なっとく} is being satisfied with it.",
+              "ja": "「納得」は、それでいいと思うことです。",
+              "ms": "{納得|なっとく} ialah berpuas hati."
+            }
+          },
+          {
+            "text": "{気|き}に{入|い}りませんでした‿が、これ‿を {買|か}います。",
+            "why": {
+              "en": "You don't buy what you don't like.",
+              "ja": "気に入らない物は買いません。",
+              "ms": "Orang tak beli yang tak berkenan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s08",
+        "speaker": "{店員|てんいん}",
+        "text": "もちろん‿です。{急|いそ}ぐ こと‿は ありません。{店|みせ}‿ごとに {値段|ねだん}‿が {違|ちが}います‿から、{比|くら}べて みて ください。",
+        "meaning": {
+          "en": "Of course. There's no need to hurry. Prices differ from shop to shop, so do compare.",
+          "ms": "Sudah tentu. Tak perlu tergesa-gesa. Harga berbeza di setiap kedai, jadi bandingkanlah."
+        },
+        "wrong": [
+          {
+            "text": "{急|いそ}ぐ わけ‿です。{店|みせ}‿ごとに {値段|ねだん}‿が {違|ちが}います。",
+            "why": {
+              "en": "“No need to” is ことは ありません.",
+              "ja": "「しなくてもいい」は「ことはありません」です。",
+              "ms": "“Tak perlu” ialah ことは ありません."
+            }
+          },
+          {
+            "text": "{店|みせ}‿として {値段|ねだん}‿が {違|ちが}います‿から、{比|くら}べて みて ください。",
+            "why": {
+              "en": "“From shop to shop” is {店|みせ}ごとに.",
+              "ja": "「それぞれの店で」は「店ごとに」です。",
+              "ms": "“Di setiap kedai” ialah {店|みせ}ごとに."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s09",
+        "speaker": "ラジ",
+        "text": "{親切|しんせつ}‿な {店|みせ}‿だね。{友|とも}だち‿の {話|はなし}‿によると、ここ‿は {評判|ひょうばん}‿が いいそう‿だよ。",
+        "meaning": {
+          "en": "What a kind shop. From what a friend says, it has a good reputation.",
+          "ms": "Baiknya kedai ini. Menurut kawan, reputasinya bagus."
+        },
+        "wrong": [
+          {
+            "text": "{友|とも}だち‿の {話|はなし}‿に {比|くら}べて、ここ‿は {評判|ひょうばん}‿が いいそう‿だよ。",
+            "why": {
+              "en": "Where you heard it: によると.",
+              "ja": "聞いた所は「によると」です。",
+              "ms": "Sumber cerita: によると."
+            }
+          },
+          {
+            "text": "{友|とも}だち‿の {話|はなし}‿によると、ここ‿は {詐欺|さぎ}‿が いいそう‿だよ。",
+            "why": {
+              "en": "{詐欺|さぎ} is a scam.",
+              "ja": "「詐欺」は、だましてお金を取ることです。",
+              "ms": "{詐欺|さぎ} ialah penipuan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c24-s10",
+        "speaker": "メイ",
+        "text": "{実|じつ}は、もう {決|き}めました。{前|まえ}‿の {自転車|じてんしゃ}‿を {買|か}わなければ よかった。{最初|さいしょ}‿から ここ‿に {来|く}れば よかった‿です。",
+        "meaning": {
+          "en": "In fact, my mind is made up. I wish I hadn't bought my last bike. I should have come here first.",
+          "ms": "Sebenarnya saya sudah buat keputusan. Kalaulah saya tak beli basikal dulu. Patutnya saya datang ke sini dari awal."
+        },
+        "wrong": [
+          {
+            "text": "{最初|さいしょ}‿から ここ‿に {来|こ}なければ よかった‿です。",
+            "why": {
+              "en": "That says she is sorry she came.",
+              "ja": "来たことを後悔する意味になります。",
+              "ms": "Itu bermaksud dia menyesal datang."
+            }
+          },
+          {
+            "text": "{前|まえ}‿の {自転車|じてんしゃ}‿を {買|か}って‿も よかった。",
+            "why": {
+              "en": "Regret for what you did: {買|か}わなければ よかった.",
+              "ja": "したことの後悔は「〜なければよかった」です。",
+              "ms": "Menyesal kerana membuatnya: {買|か}わなければ よかった."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c24-002",
+      "ja-c24-010",
+      "ja-c24-012",
+      "ja-c24-016",
+      "ja-c24-019",
+      "ja-c24-025",
+      "ja-c24-028",
+      "ja-c24-032",
+      "ja-c24-035",
+      "ja-c24-036",
+      "ja-c24-042",
+      "ja-c24-043",
+      "ja-c24-049",
+      "ja-c24-050",
+      "ja-c24-052",
+      "ja-c24-053",
+      "ja-c24-060",
+      "ja-c24-062",
+      "ja-c24-063",
+      "ja-c24-077",
+      "ja-c24-078",
+      "ja-c24-080",
+      "ja-c24-085",
+      "ja-c24-087",
+      "ja-c24-088",
+      "ja-c24-089",
+      "ja-c24-090",
+      "ja-c24-092",
+      "ja-c24-093",
+      "ja-c24-097",
+      "ja-c24-106",
+      "ja-c24-107",
+      "ja-c24-110",
+      "ja-c24-112",
+      "ja-c24-113",
+      "ja-c24-116",
+      "ja-c24-117",
+      "ja-c24-120",
+      "ja-c24-122",
+      "ja-c24-126",
+      "ja-c24-127"
+    ],
+    "patterns": [
+      "ja-c24-f01",
+      "ja-c24-f02",
+      "ja-c24-f03",
+      "ja-c24-f04",
+      "ja-c24-f05",
+      "ja-c24-f06",
+      "ja-c24-f08"
+    ]
+  }
+}

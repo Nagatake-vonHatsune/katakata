@@ -1,0 +1,367 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 19,
+  "title": {
+    "text": "{二|ふた}つ‿の {部屋|へや}",
+    "meaning": {
+      "en": "Two flats",
+      "ms": "Dua buah flat"
+    }
+  },
+  "setting": {
+    "en": "Two adverts on an estate agent's window, and a note from the agent.",
+    "ja": "不動産屋の窓に貼ってある、二つの広告です。",
+    "ms": "Dua iklan di tingkap pejabat ejen hartanah."
+  },
+  "patterns": [
+    "ja-c19-f01",
+    "ja-c19-f02",
+    "ja-c19-f03",
+    "ja-c19-f04",
+    "ja-c19-f08"
+  ],
+  "pools": {
+    "line": [
+      {
+        "text": "{東|ひがし}{駅|えき}",
+        "meaning": {
+          "en": "East Station",
+          "ja": "東駅",
+          "ms": "Stesen Timur"
+        }
+      },
+      {
+        "text": "{西|にし}{駅|えき}",
+        "meaning": {
+          "en": "West Station",
+          "ja": "西駅",
+          "ms": "Stesen Barat"
+        }
+      },
+      {
+        "text": "{南|みなみ}{駅|えき}",
+        "meaning": {
+          "en": "South Station",
+          "ja": "南駅",
+          "ms": "Stesen Selatan"
+        }
+      }
+    ],
+    "walk": [
+      {
+        "text": "{3分|さんぷん}",
+        "meaning": {
+          "en": "three minutes",
+          "ja": "3分",
+          "ms": "tiga minit"
+        }
+      },
+      {
+        "text": "{5分|ごふん}",
+        "meaning": {
+          "en": "five minutes",
+          "ja": "5分",
+          "ms": "lima minit"
+        }
+      },
+      {
+        "text": "{8分|はっぷん}",
+        "meaning": {
+          "en": "eight minutes",
+          "ja": "8分",
+          "ms": "lapan minit"
+        }
+      }
+    ],
+    "rent": [
+      {
+        "text": "{6|ろく}{万|まん}{円|えん}",
+        "meaning": {
+          "en": "60,000 yen",
+          "ja": "6万円",
+          "ms": "60,000 yen"
+        }
+      },
+      {
+        "text": "{7|なな}{万|まん}{円|えん}",
+        "meaning": {
+          "en": "70,000 yen",
+          "ja": "7万円",
+          "ms": "70,000 yen"
+        }
+      },
+      {
+        "text": "{8|はち}{万|まん}{円|えん}",
+        "meaning": {
+          "en": "80,000 yen",
+          "ja": "8万円",
+          "ms": "80,000 yen"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "text": "{大|おお}きい {本棚|ほんだな}",
+        "meaning": {
+          "en": "a big bookshelf",
+          "ja": "大きい本棚",
+          "ms": "rak buku yang besar"
+        }
+      },
+      {
+        "text": "{新|あたら}しい {洗濯機|せんたくき}",
+        "meaning": {
+          "en": "a new washing machine",
+          "ja": "新しい洗濯機",
+          "ms": "mesin basuh baharu"
+        }
+      },
+      {
+        "text": "エアコン",
+        "meaning": {
+          "en": "an air conditioner",
+          "ja": "エアコン",
+          "ms": "penghawa dingin"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "who": "アパート",
+      "text": "「さくら」の {2階|にかい}‿です。{line}‿から {徒歩|とほ} {walk}。{家賃|やちん}‿は {rent}‿です。",
+      "meaning": {
+        "en": "Sakura flats, second floor. {walk} on foot from {line}. The rent is {rent}.",
+        "ms": "Flat Sakura, tingkat dua. {walk} berjalan kaki dari {line}. Sewanya {rent}."
+      }
+    },
+    {
+      "who": "アパート",
+      "text": "{新築|しんちく}‿で、{南|みなみ}{向|む}き‿ですから、{日当|ひあ}たり‿が とても いい‿です。{extra}‿も {付|つ}いて います。",
+      "meaning": {
+        "en": "It is newly built and faces south, so it gets very good sun. It comes with {extra} too.",
+        "ms": "Baru dibina dan menghadap selatan, jadi cahayanya sangat baik. Ada juga {extra}."
+      }
+    },
+    {
+      "who": "アパート",
+      "text": "しかし、{前|まえ}‿の {道|みち}‿は {車|くるま}‿が {多|おお}くて、{窓|まど}‿を {開|あ}ける‿と {少|すこ}し うるさい‿です。{広|ひろ}さ‿は {8畳|はちじょう}‿で、{一人暮|ひとりぐ}らし‿の {方|かた}‿に ちょうど いい お{部屋|へや}‿です。",
+      "meaning": {
+        "en": "However, the road in front is busy, and it is a little noisy when you open the window. At eight tatami mats (about 13 square metres), it is just right for someone living alone.",
+        "ms": "Namun, jalan di hadapan banyak kereta, dan agak bising apabila tingkap dibuka. Keluasannya lapan tikar tatami (kira-kira 13 meter persegi), sesuai untuk yang tinggal seorang diri."
+      }
+    },
+    {
+      "who": "{一戸建|いっこだ}て",
+      "text": "「{山|やま}‿の {家|いえ}」です。{最寄|もよ}り{駅|えき}‿から バス‿で {25分|にじゅうごふん}、バス{停|てい}‿から {徒歩|とほ} {10分|じゅっぷん}‿です。{家賃|やちん}‿は {5|ご}{万|まん}{円|えん}‿です。",
+      "meaning": {
+        "en": "A detached house, Yama no Ie. Twenty-five minutes by bus from the nearest station, then ten on foot from the stop. The rent is 50,000 yen.",
+        "ms": "Rumah sesebuah, Yama no Ie. 25 minit dengan bas dari stesen terdekat, kemudian 10 minit berjalan kaki. Sewanya 50,000 yen."
+      }
+    },
+    {
+      "who": "{一戸建|いっこだ}て",
+      "text": "{50年|ごじゅうねん} {前|まえ}‿の {家|いえ}‿ですが、{去年|きょねん} {壁|かべ}‿を {塗|ぬ}って、{台所|だいどころ}‿も {新|あたら}しく しました。{部屋|へや}‿は {四|よっ}つ あって、{広|ひろ}い {庭|にわ}‿も {付|つ}いて います。ペット‿が いて‿も {大丈夫|だいじょうぶ}‿です。",
+      "meaning": {
+        "en": "The house is fifty years old, but last year the walls were painted and the kitchen was made new. It has four rooms and a big garden. Pets are fine.",
+        "ms": "Rumah ini sudah 50 tahun, tetapi tahun lepas dindingnya dicat dan dapurnya dibaharui. Ada empat bilik dan halaman luas. Haiwan peliharaan dibenarkan."
+      }
+    },
+    {
+      "who": "{一戸建|いっこだ}て",
+      "text": "{夜|よる}‿は とても {静|しず}か‿で、{窓|まど}‿から {山|やま}‿の {景色|けしき}‿が {見|み}えます。しかし、{近|ちか}く‿に {店|みせ}‿が ありません‿から、{車|くるま}‿が なければ {不便|ふべん}‿です。",
+      "meaning": {
+        "en": "The nights are very quiet, and you can see the mountains from the window. But there are no shops nearby, so it is inconvenient without a car.",
+        "ms": "Malamnya sangat tenang, dan pemandangan gunung kelihatan dari tingkap. Tetapi tiada kedai berdekatan, jadi susah tanpa kereta."
+      }
+    },
+    {
+      "who": "{鈴木|すずき}",
+      "text": "{駅|えき}‿に {近|ちか}ければ {近|ちか}い‿ほど {便利|べんり}‿ですが、{家賃|やちん}‿も {高|たか}く なります。{何|なに}‿が いちばん {大切|たいせつ}‿か、ご{家族|かぞく}‿と よく {考|かんが}えて みて ください。{見学|けんがく}‿は いつでも できます。",
+      "meaning": {
+        "en": "The nearer the station, the handier, but the higher the rent too. Think over with your family what matters most. You can look round at any time.",
+        "ms": "Makin dekat dengan stesen, makin mudah, tetapi sewanya juga makin tinggi. Fikirkan dengan keluarga apa yang paling penting. Lawatan boleh dibuat bila-bila masa."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "line",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which station is Sakura near?",
+          "ja": "「さくら」は、どの駅に近いですか。",
+          "ms": "Sakura dekat dengan stesen mana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "walk",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long is the walk to Sakura?",
+          "ja": "「さくら」まで、歩いてどのぐらいですか。",
+          "ms": "Berapa lama berjalan kaki ke Sakura?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "rent",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the rent of Sakura?",
+          "ja": "「さくら」の家賃はいくらですか。",
+          "ms": "Berapakah sewa Sakura?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "extra",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Sakura come with?",
+          "ja": "「さくら」には、何が付いていますか。",
+          "ms": "Apakah yang disediakan di Sakura?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "walk",
+      "q": {
+        "text": "{駅|えき}‿から 「さくら」まで {徒歩|とほ} {walk}‿です。",
+        "meaning": {
+          "en": "Sakura is {walk} on foot from the station.",
+          "ja": "駅から「さくら」まで徒歩{walk}です。",
+          "ms": "Sakura {walk} berjalan kaki dari stesen."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the weak point of Sakura?",
+          "ja": "「さくら」の、よくないところは何ですか。",
+          "ms": "Apakah kelemahan Sakura?"
+        }
+      },
+      "options": [
+        {
+          "text": "{部屋|へや}‿が {暗|くら}い‿です。",
+          "meaning": {
+            "en": "The room is dark.",
+            "ja": "部屋が暗いです。",
+            "ms": "Biliknya gelap."
+          }
+        },
+        {
+          "text": "{道|みち}‿の {音|おと}‿が {聞|き}こえます。",
+          "meaning": {
+            "en": "You hear the road.",
+            "ja": "道の音が聞こえます。",
+            "ms": "Bunyi jalan kedengaran."
+          }
+        },
+        {
+          "text": "{駅|えき}‿から {遠|とお}い‿です。",
+          "meaning": {
+            "en": "It is far from the station.",
+            "ja": "駅から遠いです。",
+            "ms": "Jauh dari stesen."
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who would Yama no Ie suit best?",
+          "ja": "「山の家」は、どんな人にいちばんいいですか。",
+          "ms": "Yama no Ie paling sesuai untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{車|くるま}‿が なくて、{毎日|まいにち} {通勤|つうきん}する {人|ひと}",
+          "meaning": {
+            "en": "someone with no car who commutes daily",
+            "ja": "車がなくて、毎日通勤する人",
+            "ms": "orang tanpa kereta yang berulang-alik setiap hari"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {家|いえ}‿だけに {住|す}みたい {人|ひと}",
+          "meaning": {
+            "en": "someone who only wants a new house",
+            "ja": "新しい家だけに住みたい人",
+            "ms": "orang yang hanya mahu rumah baharu"
+          }
+        },
+        {
+          "text": "{車|くるま}‿が あって、{犬|いぬ}‿と {住|す}みたい {人|ひと}",
+          "meaning": {
+            "en": "someone with a car who wants to live with a dog",
+            "ja": "車があって、犬と住みたい人",
+            "ms": "orang yang ada kereta dan mahu tinggal dengan anjing"
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the agent advise?",
+          "ja": "鈴木さんは、何をすすめていますか。",
+          "ms": "Apakah nasihat ejen itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{大切|たいせつ}‿な {条件|じょうけん}‿を {考|かんが}える こと",
+          "meaning": {
+            "en": "to think about which condition matters",
+            "ja": "大切な条件を考えること",
+            "ms": "memikirkan syarat yang penting"
+          }
+        },
+        {
+          "text": "{駅|えき}‿に {近|ちか}い {部屋|へや}‿に {決|き}める こと",
+          "meaning": {
+            "en": "to choose the one near the station",
+            "ja": "駅に近い部屋に決めること",
+            "ms": "memilih yang dekat dengan stesen"
+          }
+        },
+        {
+          "text": "すぐ‿に {契約|けいやく}する こと",
+          "meaning": {
+            "en": "to sign at once",
+            "ja": "すぐに契約すること",
+            "ms": "menandatangani kontrak segera"
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

@@ -1,0 +1,2206 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c20",
+  "chapter": 20,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{光熱費|こうねつひ}‿と {家計|かけい}",
+    "ja": "光熱費と家計",
+    "ms": "Bil dan perbelanjaan rumah"
+  },
+  "can": {
+    "en": "Read a bill, say why it went up or down, ask the company about it, and tell someone how you cut your spending.",
+    "ja": "請求書を読んで、高くなった理由や安くなった理由を言い、会社に問い合わせて、節約の方法を話すことができます。",
+    "ms": "Membaca bil, menyatakan sebab bil naik atau turun, bertanya syarikat, dan menceritakan cara berjimat."
+  },
+  "cards": [
+    {
+      "id": "ja-c20-001",
+      "text": "{火|ひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fire, flame",
+        "ja": "料理のときに使う、熱くて赤い物",
+        "ms": "api"
+      }
+    },
+    {
+      "id": "ja-c20-002",
+      "text": "{買|か}い{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shopping",
+        "ja": "店で物を買うこと",
+        "ms": "membeli-belah"
+      },
+      "note": {
+        "en": "Add します: {買|か}い{物|もの}します.",
+        "ja": "「{買|か}い{物|もの}します」と使います。",
+        "ms": "Tambah します: {買|か}い{物|もの}します."
+      }
+    },
+    {
+      "id": "ja-c20-003",
+      "text": "{食料品|しょくりょうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "groceries, food",
+        "ja": "肉や野菜など、食べる物",
+        "ms": "bahan makanan"
+      }
+    },
+    {
+      "id": "ja-c20-004",
+      "text": "{違|ちが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "difference",
+        "ja": "同じじゃないところ",
+        "ms": "perbezaan"
+      },
+      "note": {
+        "en": "ちがいます, which you know, is also written {違|ちが}います.",
+        "ja": "「ちがいます」は「違います」とも書きます。",
+        "ms": "ちがいます yang anda tahu juga ditulis {違|ちが}います."
+      },
+      "forms": [
+        "{違|ちが}います",
+        "{違|ちが}いません",
+        "{違|ちが}いました",
+        "{違|ちが}う",
+        "{違|ちが}わない",
+        "{違|ちが}って",
+        "{違|ちが}った"
+      ]
+    },
+    {
+      "id": "ja-c20-005",
+      "text": "{数|かず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "number (how many)",
+        "ja": "いくつあるか",
+        "ms": "bilangan"
+      }
+    },
+    {
+      "id": "ja-c20-006",
+      "text": "{以上|いじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "… or more, over",
+        "ja": "その数と、それより多い数",
+        "ms": "… atau lebih"
+      },
+      "near": [
+        "{以下|いか}"
+      ]
+    },
+    {
+      "id": "ja-c20-007",
+      "text": "{以下|いか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "… or less, under",
+        "ja": "その数と、それより少ない数",
+        "ms": "… atau kurang"
+      },
+      "near": [
+        "{以上|いじょう}"
+      ]
+    },
+    {
+      "id": "ja-c20-008",
+      "text": "{明細|めいさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "details (of a bill)",
+        "ja": "何にいくらかかったか、全部書いた紙",
+        "ms": "butiran (bil)"
+      }
+    },
+    {
+      "id": "ja-c20-009",
+      "text": "{請求書|せいきゅうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bill, invoice",
+        "ja": "「これだけ払ってください」という紙",
+        "ms": "bil, invois"
+      }
+    },
+    {
+      "id": "ja-c20-010",
+      "text": "{水道|すいどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water supply, running water",
+        "ja": "台所やお風呂に水を送る物",
+        "ms": "bekalan air paip"
+      }
+    },
+    {
+      "id": "ja-c20-011",
+      "text": "ガス",
+      "pos": "noun",
+      "meaning": {
+        "en": "gas",
+        "ja": "台所で火をつけるときに使う物",
+        "ms": "gas"
+      }
+    },
+    {
+      "id": "ja-c20-012",
+      "text": "{電球|でんきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "light bulb",
+        "ja": "部屋を明るくする、丸い物",
+        "ms": "mentol"
+      }
+    },
+    {
+      "id": "ja-c20-013",
+      "text": "スイッチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "switch",
+        "ja": "電気をつけたり消したりする所",
+        "ms": "suis"
+      }
+    },
+    {
+      "id": "ja-c20-014",
+      "text": "{充電|じゅうでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "charging (a battery)",
+        "ja": "スマホなどに電気を入れること",
+        "ms": "pengecasan"
+      },
+      "note": {
+        "en": "Add します: {充電|じゅうでん}します.",
+        "ja": "「{充電|じゅうでん}します」と使います。",
+        "ms": "Tambah します: {充電|じゅうでん}します."
+      }
+    },
+    {
+      "id": "ja-c20-015",
+      "text": "{暖房|だんぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heating",
+        "ja": "冬に、部屋を暖かくする物",
+        "ms": "pemanas"
+      },
+      "near": [
+        "{冷房|れいぼう}"
+      ]
+    },
+    {
+      "id": "ja-c20-016",
+      "text": "{冷房|れいぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "air conditioning (cooling)",
+        "ja": "夏に、部屋を涼しくする物",
+        "ms": "penyejuk udara"
+      },
+      "near": [
+        "{暖房|だんぼう}"
+      ]
+    },
+    {
+      "id": "ja-c20-017",
+      "text": "{扇風機|せんぷうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "electric fan",
+        "ja": "風を作る機械",
+        "ms": "kipas angin"
+      }
+    },
+    {
+      "id": "ja-c20-018",
+      "text": "{掃除機|そうじき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vacuum cleaner",
+        "ja": "床のごみを取る機械",
+        "ms": "pembersih hampagas"
+      }
+    },
+    {
+      "id": "ja-c20-019",
+      "text": "{節約|せつやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "saving, economising",
+        "ja": "お金や電気を、使いすぎないこと",
+        "ms": "penjimatan"
+      },
+      "note": {
+        "en": "Add します: {節約|せつやく}します.",
+        "ja": "「{節約|せつやく}します」と使います。",
+        "ms": "Tambah します: {節約|せつやく}します."
+      }
+    },
+    {
+      "id": "ja-c20-020",
+      "text": "{無駄|むだ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "waste",
+        "ja": "使わなくてもいいのに、使うこと",
+        "ms": "pembaziran"
+      }
+    },
+    {
+      "id": "ja-c20-021",
+      "text": "{無駄遣|むだづか}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "wasting money",
+        "ja": "いらない物にお金を使うこと",
+        "ms": "membazir duit"
+      },
+      "note": {
+        "en": "Add します: {無駄遣|むだづか}いします.",
+        "ja": "「{無駄遣|むだづか}いします」と使います。",
+        "ms": "Tambah します: {無駄遣|むだづか}いします."
+      }
+    },
+    {
+      "id": "ja-c20-022",
+      "text": "{家計|かけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "household budget",
+        "ja": "家に入るお金と出るお金",
+        "ms": "kewangan isi rumah"
+      }
+    },
+    {
+      "id": "ja-c20-023",
+      "text": "{収入|しゅうにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "income",
+        "ja": "仕事などで入るお金",
+        "ms": "pendapatan"
+      },
+      "near": [
+        "{支出|ししゅつ}"
+      ]
+    },
+    {
+      "id": "ja-c20-024",
+      "text": "{支出|ししゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spending",
+        "ja": "使って出ていくお金",
+        "ms": "perbelanjaan"
+      },
+      "near": [
+        "{収入|しゅうにゅう}"
+      ]
+    },
+    {
+      "id": "ja-c20-025",
+      "text": "{平均|へいきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "average",
+        "ja": "全部足して、数で割ったもの",
+        "ms": "purata"
+      }
+    },
+    {
+      "id": "ja-c20-026",
+      "text": "{割合|わりあい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "proportion, share",
+        "ja": "全部の中で、どのぐらいか",
+        "ms": "kadar, bahagian"
+      }
+    },
+    {
+      "id": "ja-c20-027",
+      "text": "{合計|ごうけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "total",
+        "ja": "全部足した数",
+        "ms": "jumlah"
+      }
+    },
+    {
+      "id": "ja-c20-028",
+      "text": "{残|のこ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "the rest, what is left",
+        "ja": "使った後に、まだある分",
+        "ms": "baki, lebihan"
+      }
+    },
+    {
+      "id": "ja-c20-029",
+      "text": "{残高|ざんだか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "balance (in an account)",
+        "ja": "口座に、今あるお金",
+        "ms": "baki (akaun)"
+      }
+    },
+    {
+      "id": "ja-c20-030",
+      "text": "{口座|こうざ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bank account",
+        "ja": "銀行にお金を入れておく所",
+        "ms": "akaun bank"
+      }
+    },
+    {
+      "id": "ja-c20-031",
+      "text": "{貯金|ちょきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "savings",
+        "ja": "使わないで、ためておくお金",
+        "ms": "simpanan"
+      },
+      "note": {
+        "en": "Add します: {貯金|ちょきん}します.",
+        "ja": "「{貯金|ちょきん}します」と使います。",
+        "ms": "Tambah します: {貯金|ちょきん}します."
+      }
+    },
+    {
+      "id": "ja-c20-032",
+      "text": "{振|ふ}り{込|こ}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "bank transfer",
+        "ja": "銀行から、ほかの口座にお金を送ること",
+        "ms": "pindahan wang (bank)"
+      }
+    },
+    {
+      "id": "ja-c20-033",
+      "text": "{手数料|てすうりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fee, handling charge",
+        "ja": "手続きをしてもらうために払うお金",
+        "ms": "caj, yuran perkhidmatan"
+      }
+    },
+    {
+      "id": "ja-c20-034",
+      "text": "{支払|しはら}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "payment",
+        "ja": "お金を払うこと",
+        "ms": "pembayaran"
+      }
+    },
+    {
+      "id": "ja-c20-035",
+      "text": "{期限|きげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time limit, due date",
+        "ja": "「この日まで」という日",
+        "ms": "tarikh akhir"
+      }
+    },
+    {
+      "id": "ja-c20-036",
+      "text": "{領収書|りょうしゅうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "receipt (formal)",
+        "ja": "お金をもらったことを書いた紙",
+        "ms": "resit rasmi"
+      }
+    },
+    {
+      "id": "ja-c20-037",
+      "text": "クレジットカード",
+      "pos": "noun",
+      "meaning": {
+        "en": "credit card",
+        "ja": "後でお金を払うカード",
+        "ms": "kad kredit"
+      }
+    },
+    {
+      "id": "ja-c20-038",
+      "text": "{習慣|しゅうかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "habit",
+        "ja": "毎日のように、いつもすること",
+        "ms": "tabiat, kebiasaan"
+      }
+    },
+    {
+      "id": "ja-c20-039",
+      "text": "{工夫|くふう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a clever way, ingenuity",
+        "ja": "よくするために、考えてやってみること",
+        "ms": "akal, cara yang bijak"
+      },
+      "note": {
+        "en": "Add します: {工夫|くふう}します.",
+        "ja": "「{工夫|くふう}します」と使います。",
+        "ms": "Tambah します: {工夫|くふう}します."
+      }
+    },
+    {
+      "id": "ja-c20-040",
+      "text": "{効果|こうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "effect",
+        "ja": "やってみて、よくなったこと",
+        "ms": "kesan"
+      }
+    },
+    {
+      "id": "ja-c20-041",
+      "text": "{方法|ほうほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "way, method",
+        "ja": "どうやってするか",
+        "ms": "cara"
+      }
+    },
+    {
+      "id": "ja-c20-042",
+      "text": "{結果|けっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "result",
+        "ja": "最後に、どうなったか",
+        "ms": "keputusan, hasil"
+      }
+    },
+    {
+      "id": "ja-c20-043",
+      "text": "{数字|すうじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "figure, digit",
+        "ja": "1、2、3など",
+        "ms": "angka"
+      }
+    },
+    {
+      "id": "ja-c20-044",
+      "text": "{計算|けいさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "calculation",
+        "ja": "足したり引いたりすること",
+        "ms": "pengiraan"
+      },
+      "note": {
+        "en": "Add します: {計算|けいさん}します.",
+        "ja": "「{計算|けいさん}します」と使います。",
+        "ms": "Tambah します: {計算|けいさん}します."
+      }
+    },
+    {
+      "id": "ja-c20-045",
+      "text": "{値上|ねあ}げ",
+      "pos": "noun",
+      "meaning": {
+        "en": "price rise",
+        "ja": "値段を高くすること",
+        "ms": "kenaikan harga"
+      },
+      "note": {
+        "en": "Add します: {値上|ねあ}げします.",
+        "ja": "「{値上|ねあ}げします」と使います。",
+        "ms": "Tambah します: {値上|ねあ}げします."
+      },
+      "near": [
+        "{値下|ねさ}げ"
+      ]
+    },
+    {
+      "id": "ja-c20-046",
+      "text": "{値下|ねさ}げ",
+      "pos": "noun",
+      "meaning": {
+        "en": "price cut",
+        "ja": "値段を安くすること",
+        "ms": "penurunan harga"
+      },
+      "note": {
+        "en": "Add します: {値下|ねさ}げします.",
+        "ja": "「{値下|ねさ}げします」と使います。",
+        "ms": "Tambah します: {値下|ねさ}げします."
+      },
+      "near": [
+        "{値上|ねあ}げ"
+      ]
+    },
+    {
+      "id": "ja-c20-047",
+      "text": "{物価|ぶっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prices, cost of living",
+        "ja": "いろいろな物の値段",
+        "ms": "kos sara hidup, harga barang"
+      }
+    },
+    {
+      "id": "ja-c20-048",
+      "text": "{量|りょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "amount, quantity",
+        "ja": "どのぐらいたくさんあるか",
+        "ms": "kuantiti"
+      }
+    },
+    {
+      "id": "ja-c20-049",
+      "text": "{温度|おんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "temperature",
+        "ja": "熱いか冷たいかを、数字で言うもの",
+        "ms": "suhu"
+      }
+    },
+    {
+      "id": "ja-c20-050",
+      "text": "{問|と}い{合|あ}わせ",
+      "pos": "noun",
+      "meaning": {
+        "en": "inquiry",
+        "ja": "わからないことを、会社などに聞くこと",
+        "ms": "pertanyaan"
+      }
+    },
+    {
+      "id": "ja-c20-051",
+      "text": "{担当者|たんとうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person in charge",
+        "ja": "その仕事をしている人",
+        "ms": "pegawai bertugas"
+      }
+    },
+    {
+      "id": "ja-c20-052",
+      "text": "{窓口|まどぐち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "counter, service window",
+        "ja": "銀行などで、お客さんと話す所",
+        "ms": "kaunter"
+      }
+    },
+    {
+      "id": "ja-c20-053",
+      "text": "{洗剤|せんざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "detergent",
+        "ja": "服やお皿を洗うときに使う物",
+        "ms": "sabun cuci"
+      }
+    },
+    {
+      "id": "ja-c20-054",
+      "text": "タオル",
+      "pos": "noun",
+      "meaning": {
+        "en": "towel",
+        "ja": "体や手を拭く布",
+        "ms": "tuala"
+      }
+    },
+    {
+      "id": "ja-c20-055",
+      "text": "せっけん",
+      "pos": "noun",
+      "meaning": {
+        "en": "soap",
+        "ja": "手や体を洗う物",
+        "ms": "sabun"
+      }
+    },
+    {
+      "id": "ja-c20-056",
+      "text": "{石油|せきゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "oil, petroleum",
+        "ja": "車や暖房に使う、黒い油",
+        "ms": "minyak, petroleum"
+      }
+    },
+    {
+      "id": "ja-c20-057",
+      "text": "{半額|はんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "half price",
+        "ja": "値段の半分",
+        "ms": "separuh harga"
+      }
+    },
+    {
+      "id": "ja-c20-058",
+      "text": "{倍|ばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "double, twice",
+        "ja": "同じ数を二つ足した数",
+        "ms": "dua kali ganda"
+      }
+    },
+    {
+      "id": "ja-c20-059",
+      "text": "{差|さ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gap, difference (between two amounts)",
+        "ja": "二つの数が、どのぐらい違うか",
+        "ms": "beza, jurang"
+      }
+    },
+    {
+      "id": "ja-c20-060",
+      "text": "おかげ",
+      "pos": "noun",
+      "meaning": {
+        "en": "thanks to (a good result)",
+        "ja": "いい結果になった理由を言うことば",
+        "ms": "berkat"
+      },
+      "near": [
+        "せい"
+      ]
+    },
+    {
+      "id": "ja-c20-061",
+      "text": "せい",
+      "pos": "noun",
+      "meaning": {
+        "en": "because of, fault (a bad result)",
+        "ja": "悪い結果になった理由を言うことば",
+        "ms": "gara-gara, salah"
+      },
+      "near": [
+        "おかげ"
+      ]
+    },
+    {
+      "id": "ja-c20-062",
+      "text": "ところ",
+      "pos": "noun",
+      "meaning": {
+        "en": "(the very) point or moment",
+        "ja": "「ちょうどその時」と言うとき",
+        "ms": "(tepat pada) saat"
+      }
+    },
+    {
+      "id": "ja-c20-063",
+      "text": "まま",
+      "pos": "noun",
+      "meaning": {
+        "en": "as it is, unchanged",
+        "ja": "変えないで、同じようす",
+        "ms": "begitu sahaja, tanpa berubah"
+      }
+    },
+    {
+      "id": "ja-c20-064",
+      "text": "〜{費|ひ}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… costs",
+        "ja": "何かに使うお金",
+        "ms": "kos …"
+      },
+      "note": {
+        "en": "{食費|しょくひ} (food), {交通費|こうつうひ} (travel), {通信費|つうしんひ} (phone and internet).",
+        "ja": "「食費」「交通費」のように使います。",
+        "ms": "{食費|しょくひ} (makanan), {交通費|こうつうひ} (pengangkutan), {通信費|つうしんひ} (telefon dan internet)."
+      },
+      "forms": [
+        "{食費|しょくひ}",
+        "{交通費|こうつうひ}",
+        "{通信費|つうしんひ}",
+        "{娯楽費|ごらくひ}"
+      ]
+    },
+    {
+      "id": "ja-c20-065",
+      "text": "〜{代|だい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… bill, … charge",
+        "ja": "使った物に払うお金",
+        "ms": "duit …, bil …"
+      },
+      "note": {
+        "en": "{電気|でんき}{代|だい}: the electricity bill.",
+        "ja": "「電気代」「水道代」のように使います。",
+        "ms": "{電気|でんき}{代|だい}: bil elektrik."
+      }
+    },
+    {
+      "id": "ja-c20-066",
+      "text": "〜{用|よう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "for … (use)",
+        "ja": "何のために使うか",
+        "ms": "untuk (kegunaan) …"
+      }
+    },
+    {
+      "id": "ja-c20-067",
+      "text": "〜{分|ぶん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "…'s worth, share",
+        "ja": "そのための量",
+        "ms": "bahagian untuk …"
+      }
+    },
+    {
+      "id": "ja-c20-068",
+      "text": "〜{後|ご}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "after …, … later",
+        "ja": "その時間の後",
+        "ms": "selepas …, … kemudian"
+      }
+    },
+    {
+      "id": "ja-c20-069",
+      "text": "{小遣|こづか}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "pocket money",
+        "ja": "自分が自由に使えるお金",
+        "ms": "duit poket"
+      }
+    },
+    {
+      "id": "ja-c20-070",
+      "text": "{数|かぞ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "count",
+        "ja": "いくつあるか調べること",
+        "ms": "mengira (bilangan)"
+      }
+    },
+    {
+      "id": "ja-c20-071",
+      "text": "{壊|こわ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "break (something)",
+        "ja": "使えなくすること",
+        "ms": "merosakkan"
+      }
+    },
+    {
+      "id": "ja-c20-072",
+      "text": "{合|あ}わせます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put together, combine",
+        "ja": "二つを一つにすること",
+        "ms": "menggabungkan"
+      }
+    },
+    {
+      "id": "ja-c20-073",
+      "text": "{足|た}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "add",
+        "ja": "もう少し入れること、数を大きくすること",
+        "ms": "menambah"
+      }
+    },
+    {
+      "id": "ja-c20-074",
+      "text": "{支払|しはら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "pay (formal)",
+        "ja": "「払います」の、かたい言い方",
+        "ms": "membayar (rasmi)"
+      }
+    },
+    {
+      "id": "ja-c20-075",
+      "text": "{減|へ}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "reduce, cut down",
+        "ja": "少なくすること",
+        "ms": "mengurangkan"
+      },
+      "near": [
+        "{増|ふ}やします"
+      ]
+    },
+    {
+      "id": "ja-c20-076",
+      "text": "{増|ふ}やします",
+      "pos": "verb",
+      "meaning": {
+        "en": "increase",
+        "ja": "多くすること",
+        "ms": "menambahkan"
+      },
+      "near": [
+        "{減|へ}らします"
+      ]
+    },
+    {
+      "id": "ja-c20-077",
+      "text": "{下|さ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lower, turn down",
+        "ja": "今より下にすること",
+        "ms": "menurunkan"
+      },
+      "near": [
+        "{上|あ}げます"
+      ]
+    },
+    {
+      "id": "ja-c20-078",
+      "text": "{下|さ}がります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go down, fall",
+        "ja": "今より下になること",
+        "ms": "turun"
+      },
+      "near": [
+        "{上|あ}がります"
+      ]
+    },
+    {
+      "id": "ja-c20-079",
+      "text": "{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "raise, turn up",
+        "ja": "今より上にすること",
+        "ms": "menaikkan"
+      },
+      "near": [
+        "{下|さ}げます"
+      ]
+    },
+    {
+      "id": "ja-c20-080",
+      "text": "{上|あ}がります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go up, rise",
+        "ja": "今より上になること",
+        "ms": "naik"
+      },
+      "near": [
+        "{下|さ}がります"
+      ]
+    },
+    {
+      "id": "ja-c20-081",
+      "text": "{記録|きろく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "record",
+        "ja": "後で見るために書いておくこと",
+        "ms": "rekod, catatan"
+      },
+      "note": {
+        "en": "Add します: {記録|きろく}します.",
+        "ja": "「{記録|きろく}します」と使います。",
+        "ms": "Tambah します: {記録|きろく}します."
+      }
+    },
+    {
+      "id": "ja-c20-082",
+      "text": "{記入|きにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "filling in (a form)",
+        "ja": "紙に名前などを書くこと",
+        "ms": "mengisi (borang)"
+      },
+      "note": {
+        "en": "Add します: {記入|きにゅう}します.",
+        "ja": "「{記入|きにゅう}します」と使います。",
+        "ms": "Tambah します: {記入|きにゅう}します."
+      }
+    },
+    {
+      "id": "ja-c20-083",
+      "text": "{振|ふ}り{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pay by bank transfer",
+        "ja": "銀行から、ほかの口座にお金を送ること",
+        "ms": "memindahkan wang (bank)"
+      }
+    },
+    {
+      "id": "ja-c20-084",
+      "text": "{引|ひ}き{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "withdraw (money)",
+        "ja": "口座からお金を出すこと",
+        "ms": "mengeluarkan (wang)"
+      }
+    },
+    {
+      "id": "ja-c20-085",
+      "text": "{貯|た}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "save up",
+        "ja": "お金などを、少しずつ多くすること",
+        "ms": "menyimpan, mengumpul"
+      }
+    },
+    {
+      "id": "ja-c20-086",
+      "text": "{貯|た}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "build up, be saved",
+        "ja": "少しずつ多くなること",
+        "ms": "terkumpul"
+      }
+    },
+    {
+      "id": "ja-c20-087",
+      "text": "{抜|ぬ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pull out, unplug",
+        "ja": "入っている物を、引いて出すこと",
+        "ms": "mencabut"
+      }
+    },
+    {
+      "id": "ja-c20-088",
+      "text": "{乾|かわ}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "dry (something)",
+        "ja": "ぬれた物から水を取ること",
+        "ms": "mengeringkan"
+      }
+    },
+    {
+      "id": "ja-c20-089",
+      "text": "{乾|かわ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get dry",
+        "ja": "ぬれた物に、もう水がないこと",
+        "ms": "menjadi kering"
+      }
+    },
+    {
+      "id": "ja-c20-090",
+      "text": "{干|ほ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "hang out to dry",
+        "ja": "洗濯物を外に出して、乾かすこと",
+        "ms": "menjemur"
+      }
+    },
+    {
+      "id": "ja-c20-091",
+      "text": "{畳|たた}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fold",
+        "ja": "服や紙を、小さい形にすること",
+        "ms": "melipat"
+      }
+    },
+    {
+      "id": "ja-c20-092",
+      "text": "{温|あたた}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "warm up, heat",
+        "ja": "冷たい物を温かくすること",
+        "ms": "memanaskan"
+      }
+    },
+    {
+      "id": "ja-c20-093",
+      "text": "{冷|ひ}やします",
+      "pos": "verb",
+      "meaning": {
+        "en": "chill, cool",
+        "ja": "冷たくすること",
+        "ms": "menyejukkan"
+      }
+    },
+    {
+      "id": "ja-c20-094",
+      "text": "{冷|ひ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get cold, chill",
+        "ja": "冷たくなること",
+        "ms": "menjadi sejuk"
+      }
+    },
+    {
+      "id": "ja-c20-095",
+      "text": "{沸|わ}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "boil (water)",
+        "ja": "水を熱くして、お湯にすること",
+        "ms": "mendidihkan, memanaskan (air)"
+      }
+    },
+    {
+      "id": "ja-c20-096",
+      "text": "{沸|わ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "come to the boil",
+        "ja": "水が熱いお湯になること",
+        "ms": "mendidih"
+      }
+    },
+    {
+      "id": "ja-c20-097",
+      "text": "{拭|ふ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "wipe",
+        "ja": "布や紙で、きれいにすること",
+        "ms": "mengelap"
+      }
+    },
+    {
+      "id": "ja-c20-098",
+      "text": "{問|と}い{合|あ}わせます",
+      "pos": "verb",
+      "meaning": {
+        "en": "inquire",
+        "ja": "会社などに、わからないことを聞くこと",
+        "ms": "bertanya, membuat pertanyaan"
+      },
+      "note": {
+        "en": "With に: {会社|かいしゃ}に {問|と}い{合|あ}わせます.",
+        "ja": "「〜に問い合わせます」と使います。",
+        "ms": "Dengan に: {会社|かいしゃ}に {問|と}い{合|あ}わせます."
+      }
+    },
+    {
+      "id": "ja-c20-099",
+      "text": "{見|み}{直|なお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "look over again, review",
+        "ja": "もう一度見て、変えたほうがいい所を探すこと",
+        "ms": "menyemak semula"
+      }
+    },
+    {
+      "id": "ja-c20-100",
+      "text": "{気|き}づきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "notice",
+        "ja": "「あ、そうだ」とわかること",
+        "ms": "menyedari"
+      },
+      "note": {
+        "en": "With に.",
+        "ja": "「〜に気づきます」と使います。",
+        "ms": "Dengan に."
+      }
+    },
+    {
+      "id": "ja-c20-101",
+      "text": "{済|す}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be over, be done",
+        "ja": "終わること",
+        "ms": "selesai"
+      }
+    },
+    {
+      "id": "ja-c20-102",
+      "text": "{余|あま}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be left over",
+        "ja": "使った後に、まだ残っていること",
+        "ms": "berlebihan, berbaki"
+      }
+    },
+    {
+      "id": "ja-c20-103",
+      "text": "{残|のこ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be left, remain",
+        "ja": "使ったり、ほかの物がなくなったりした後に、まだあること",
+        "ms": "tinggal, berbaki"
+      }
+    },
+    {
+      "id": "ja-c20-104",
+      "text": "{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "match, agree; suit",
+        "ja": "二つがちょうど同じになること",
+        "ms": "sepadan, sesuai"
+      }
+    },
+    {
+      "id": "ja-c20-105",
+      "text": "{低|ひく}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "low",
+        "ja": "高くないようす",
+        "ms": "rendah"
+      }
+    },
+    {
+      "id": "ja-c20-106",
+      "text": "もったいない",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "wasteful, a waste",
+        "ja": "まだ使えるのに、捨てたり使わなかったりするとき",
+        "ms": "membazir, sayang (dibuang)"
+      }
+    },
+    {
+      "id": "ja-c20-107",
+      "text": "{細|こま}かい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "fine, detailed",
+        "ja": "とても小さい所まであるようす",
+        "ms": "terperinci; halus"
+      }
+    },
+    {
+      "id": "ja-c20-108",
+      "text": "{贅沢|ぜいたく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "luxurious, extravagant",
+        "ja": "お金をたくさん使うようす",
+        "ms": "mewah"
+      }
+    },
+    {
+      "id": "ja-c20-109",
+      "text": "{余計|よけい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unnecessary, extra",
+        "ja": "なくてもいいようす",
+        "ms": "tidak perlu, berlebihan"
+      }
+    },
+    {
+      "id": "ja-c20-110",
+      "text": "{面倒|めんどう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "a bother, troublesome",
+        "ja": "時間がかかって、したくないようす",
+        "ms": "leceh"
+      }
+    },
+    {
+      "id": "ja-c20-111",
+      "text": "{急激|きゅうげき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sudden, sharp (change)",
+        "ja": "急に、大きく変わるようす",
+        "ms": "mendadak"
+      }
+    },
+    {
+      "id": "ja-c20-112",
+      "text": "{正確|せいかく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "accurate",
+        "ja": "まちがいがないようす",
+        "ms": "tepat"
+      }
+    },
+    {
+      "id": "ja-c20-113",
+      "text": "{真面目|まじめ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "serious, hard-working",
+        "ja": "いつもきちんとするようす",
+        "ms": "rajin, serius"
+      }
+    },
+    {
+      "id": "ja-c20-114",
+      "text": "かなり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "considerably, quite a lot",
+        "ja": "思ったより、もっと",
+        "ms": "agak banyak, sangat"
+      }
+    },
+    {
+      "id": "ja-c20-115",
+      "text": "ずいぶん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a good deal, very",
+        "ja": "びっくりするぐらい",
+        "ms": "begitu, sungguh"
+      }
+    },
+    {
+      "id": "ja-c20-116",
+      "text": "やはり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "after all, as expected",
+        "ja": "「やっぱり」の、ていねいな言い方",
+        "ms": "memang, seperti dijangka"
+      }
+    },
+    {
+      "id": "ja-c20-117",
+      "text": "{非常|ひじょう}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "extremely",
+        "ja": "「とても」の、かたい言い方",
+        "ms": "amat, sangat"
+      }
+    },
+    {
+      "id": "ja-c20-118",
+      "text": "そのため",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "for that reason",
+        "ja": "「だから」の、かたい言い方",
+        "ms": "oleh sebab itu"
+      }
+    },
+    {
+      "id": "ja-c20-119",
+      "text": "ちゃんと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "properly",
+        "ja": "まちがいがなくて、いいようす",
+        "ms": "dengan betul"
+      }
+    },
+    {
+      "id": "ja-c20-120",
+      "text": "つい",
+      "pos": "adverb",
+      "meaning": {
+        "en": "without meaning to",
+        "ja": "しないつもりだったのに、してしまうとき",
+        "ms": "tanpa sedar"
+      }
+    },
+    {
+      "id": "ja-c20-121",
+      "text": "こまめに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "often, bit by bit",
+        "ja": "めんどうだと思わないで、何度も",
+        "ms": "kerap, sedikit demi sedikit"
+      }
+    },
+    {
+      "id": "ja-c20-122",
+      "text": "いつの{間|ま}にか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "before one knows it",
+        "ja": "気がつかないうちに",
+        "ms": "tanpa disedari"
+      }
+    },
+    {
+      "id": "ja-c20-123",
+      "text": "{主|おも}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "mainly",
+        "ja": "いちばん多いのは",
+        "ms": "terutamanya"
+      }
+    },
+    {
+      "id": "ja-c20-124",
+      "text": "{実際|じっさい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "actually, in practice",
+        "ja": "本当にやってみると",
+        "ms": "sebenarnya, secara nyata"
+      }
+    },
+    {
+      "id": "ja-c20-125",
+      "text": "{少|すく}なくとも",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at least",
+        "ja": "いちばん少なくても",
+        "ms": "sekurang-kurangnya"
+      }
+    },
+    {
+      "id": "ja-c20-126",
+      "text": "せめて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at the very least",
+        "ja": "十分じゃないけれど、これだけは",
+        "ms": "setidak-tidaknya"
+      }
+    },
+    {
+      "id": "ja-c20-127",
+      "text": "{毎月|まいつき}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every month",
+        "ja": "どの月も",
+        "ms": "setiap bulan"
+      }
+    },
+    {
+      "id": "ja-c20-128",
+      "text": "すっかり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "completely",
+        "ja": "残りがなくて、全部",
+        "ms": "sepenuhnya"
+      }
+    },
+    {
+      "id": "ja-c20-129",
+      "text": "ばかり",
+      "pos": "particle",
+      "meaning": {
+        "en": "just (done); only, nothing but",
+        "ja": "少し前にしたとき、または、そればかりのとき",
+        "ms": "baru sahaja; asyik"
+      },
+      "note": {
+        "en": "After the た form: {引|ひ}っ{越|こ}した ばかりです.",
+        "ja": "「〜たばかり」は、少し前のことです。",
+        "ms": "Selepas bentuk た: {引|ひ}っ{越|こ}した ばかりです."
+      }
+    },
+    {
+      "id": "ja-c20-130",
+      "text": "など",
+      "pos": "particle",
+      "meaning": {
+        "en": "and so on, such as",
+        "ja": "「ほかにもある」と言いたいとき",
+        "ms": "dan sebagainya"
+      },
+      "note": {
+        "en": "{肉|にく}や {魚|さかな}など.",
+        "ja": "「肉や魚など」のように使います。",
+        "ms": "{肉|にく}や {魚|さかな}など."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c20-f01",
+      "pattern": "___おかげで、___。/ ___せいで、___。",
+      "sentences": [
+        {
+          "text": "{節約|せつやく}した おかげ‿で、{電気|でんき}{代|だい}‿が {安|やす}く なりました。",
+          "meaning": {
+            "en": "Thanks to saving, the electricity bill went down.",
+            "ja": "今月の請求書を見て、喜んでいます",
+            "ms": "Berkat berjimat, bil elektrik turun."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿の おかげ‿で、いい {部屋|へや}‿が {見|み}つかりました。",
+          "meaning": {
+            "en": "Thanks to a friend, I found a good place.",
+            "ja": "引っ越しの話をします",
+            "ms": "Berkat kawan, saya jumpa rumah yang baik."
+          }
+        },
+        {
+          "text": "{値上|ねあ}げ‿の せい‿で、{家計|かけい}‿が {大変|たいへん}‿です。",
+          "meaning": {
+            "en": "Because of the price rise, the household budget is tight.",
+            "ja": "物価の話をします",
+            "ms": "Gara-gara kenaikan harga, kewangan rumah tertekan."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が {遅|おく}れた せい‿で、{間|ま}に{合|あ}いませんでした。",
+          "meaning": {
+            "en": "I didn't make it because the train was late.",
+            "ja": "会議の後で、部長に話します",
+            "ms": "Saya tidak sempat gara-gara tren lewat."
+          }
+        },
+        {
+          "text": "みんな‿が {手伝|てつだ}って くれた おかげ‿で、{早|はや}く {終|お}わりました。",
+          "meaning": {
+            "en": "It finished early because everyone helped.",
+            "ja": "引っ越しの日に、お礼を言います",
+            "ms": "Selesai awal kerana semua orang membantu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f02",
+      "pattern": "___ずに、___。",
+      "sentences": [
+        {
+          "text": "{電気|でんき}‿を {消|け}さずに {寝|ね}て しまいました。",
+          "meaning": {
+            "en": "I fell asleep without turning the light off.",
+            "ja": "朝、電気がついていました",
+            "ms": "Saya tertidur tanpa menutup lampu."
+          }
+        },
+        {
+          "text": "{朝|あさ}ごはん‿を {食|た}べずに {会社|かいしゃ}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "I go to work without eating breakfast.",
+            "ja": "朝は時間がありません",
+            "ms": "Saya pergi kerja tanpa bersarapan."
+          }
+        },
+        {
+          "text": "{請求書|せいきゅうしょ}‿を {見|み}ずに、お{金|かね}‿だけ {払|はら}って いました。",
+          "meaning": {
+            "en": "I was just paying, without looking at the bill.",
+            "ja": "初めて明細を見ました",
+            "ms": "Saya cuma membayar tanpa melihat bil."
+          }
+        },
+        {
+          "text": "{残業|ざんぎょう}せずに {帰|かえ}る {日|ひ}‿を {作|つく}りましょう。",
+          "meaning": {
+            "en": "Let's have a day when we go home without overtime.",
+            "ja": "会議で、部長が言います",
+            "ms": "Mari adakan hari balik tanpa kerja lebih masa."
+          }
+        },
+        {
+          "text": "カード‿を {使|つか}わずに、{現金|げんきん}‿で {払|はら}って います。",
+          "meaning": {
+            "en": "I pay in cash, not using a card.",
+            "ja": "使いすぎない工夫です",
+            "ms": "Saya bayar tunai tanpa menggunakan kad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f03",
+      "pattern": "___た ばかりです。",
+      "sentences": [
+        {
+          "text": "この エアコン‿は {先月|せんげつ} {買|か}った ばかりです。",
+          "meaning": {
+            "en": "I only bought this air conditioner last month.",
+            "ja": "もう壊れたので、困っています",
+            "ms": "Penghawa dingin ini baru dibeli bulan lepas."
+          }
+        },
+        {
+          "text": "{引|ひ}っ{越|こ}した ばかりで、まだ {何|なに}‿も わかりません。",
+          "meaning": {
+            "en": "I've only just moved, and I don't know anything yet.",
+            "ja": "隣の人に、ごみの日を聞きます",
+            "ms": "Saya baru berpindah, jadi belum tahu apa-apa."
+          }
+        },
+        {
+          "text": "さっき {食|た}べた ばかりですから、いりません。",
+          "meaning": {
+            "en": "I've only just eaten, so no thank you.",
+            "ja": "食べ物をすすめられました",
+            "ms": "Saya baru sahaja makan, jadi tak apa."
+          }
+        },
+        {
+          "text": "{値上|ねあ}げ‿が {決|き}まった ばかりです。",
+          "meaning": {
+            "en": "The price rise has only just been decided.",
+            "ja": "ニュースの話です",
+            "ms": "Kenaikan harga baru sahaja diputuskan."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿に {来|き}た ばかりの ころ‿は、{計算|けいさん}‿も {大変|たいへん}‿でした。",
+          "meaning": {
+            "en": "When I had only just come to Japan, even the sums were hard.",
+            "ja": "昔のことを思い出します",
+            "ms": "Ketika baru tiba di Jepun, mengira pun susah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f04",
+      "pattern": "___る ところです。/ ___て いる ところです。/ ___た ところです。",
+      "sentences": [
+        {
+          "text": "{今|いま}‿から {支払|しはら}い‿に {行|い}く ところ‿です。",
+          "meaning": {
+            "en": "I'm just about to go and pay.",
+            "ja": "家を出る前に、電話がかかってきました",
+            "ms": "Saya baru hendak pergi membayar."
+          }
+        },
+        {
+          "text": "{今|いま}、{明細|めいさい}‿を {調|しら}べて いる ところ‿です。",
+          "meaning": {
+            "en": "I'm just checking the details now.",
+            "ja": "電話の向こうの人を待たせています",
+            "ms": "Saya sedang menyemak butirannya sekarang."
+          }
+        },
+        {
+          "text": "ちょうど {晩|ばん}ごはん‿を {作|つく}った ところ‿です。",
+          "meaning": {
+            "en": "I've just this minute made dinner.",
+            "ja": "家族が帰ってきました",
+            "ms": "Saya baru sahaja siap memasak makan malam."
+          }
+        },
+        {
+          "text": "お{湯|ゆ}‿を {沸|わ}かして いる ところ‿ですから、{少|すこ}し {待|ま}って ください。",
+          "meaning": {
+            "en": "I'm just boiling the water, so wait a moment, please.",
+            "ja": "お茶を出す前です",
+            "ms": "Saya sedang menjerang air, tunggu sebentar ya."
+          }
+        },
+        {
+          "text": "{今|いま} うち‿に {着|つ}いた ところ‿です。",
+          "meaning": {
+            "en": "I've just got home.",
+            "ja": "玄関で電話に出ました",
+            "ms": "Saya baru sampai rumah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f05",
+      "pattern": "___た まま、___。/ ___の まま、___。",
+      "sentences": [
+        {
+          "text": "{冷房|れいぼう}‿を つけた まま、{出|で}かけて しまいました。",
+          "meaning": {
+            "en": "I went out with the air conditioning on.",
+            "ja": "高い請求書の理由です",
+            "ms": "Saya keluar dengan penyejuk udara masih terpasang."
+          }
+        },
+        {
+          "text": "{窓|まど}‿を {開|あ}けた まま {寝|ね}る‿と、{風邪|かぜ}を ひきます‿よ。",
+          "meaning": {
+            "en": "You'll catch a cold if you sleep with the window open.",
+            "ja": "子どもに注意します",
+            "ms": "Nanti selesema kalau tidur dengan tingkap terbuka."
+          }
+        },
+        {
+          "text": "{靴|くつ}‿の まま、{入|はい}らないで ください。",
+          "meaning": {
+            "en": "Please don't come in with your shoes on.",
+            "ja": "日本の家で言います",
+            "ms": "Jangan masuk dengan berkasut."
+          }
+        },
+        {
+          "text": "{紙|かみ}‿の まま‿で いい‿です。",
+          "meaning": {
+            "en": "Paper as it is will do.",
+            "ja": "書類の出し方を聞かれました",
+            "ms": "Kertas begitu sahaja pun boleh."
+          }
+        },
+        {
+          "text": "{水|みず}‿を {出|だ}した まま、{歯|は}‿を {磨|みが}かないで ください。",
+          "meaning": {
+            "en": "Please don't brush your teeth with the tap running.",
+            "ja": "水道代の話をします",
+            "ms": "Jangan gosok gigi dengan air terbuka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f06",
+      "pattern": "___だけで、___。/ ___だけでなく、___も ___。",
+      "sentences": [
+        {
+          "text": "{温度|おんど}‿を {1度|いちど} {下|さ}げる だけで、{電気|でんき}{代|だい}‿が {変|か}わります。",
+          "meaning": {
+            "en": "Just lowering it by one degree changes the bill.",
+            "ja": "節約の方法を教えます",
+            "ms": "Turunkan satu darjah sahaja, bil elektrik berubah."
+          }
+        },
+        {
+          "text": "{電気|でんき}{代|だい}‿だけで なく、ガス{代|だい}‿も {上|あ}がりました。",
+          "meaning": {
+            "en": "Not only the electricity but the gas bill went up too.",
+            "ja": "今月の請求書の話です",
+            "ms": "Bukan sahaja bil elektrik, bil gas pun naik."
+          }
+        },
+        {
+          "text": "この {店|みせ}‿は {安|やす}い‿だけで なく、{店員|てんいん}‿も {親切|しんせつ}‿です。",
+          "meaning": {
+            "en": "This shop is not just cheap; the staff are kind too.",
+            "ja": "近所の店をすすめます",
+            "ms": "Kedai ini bukan sahaja murah, pekerjanya pun baik."
+          }
+        },
+        {
+          "text": "{見|み}る‿だけで、{買|か}わなくて‿も いい‿ですよ。",
+          "meaning": {
+            "en": "You can just look; you don't have to buy.",
+            "ja": "店員が言います",
+            "ms": "Tengok sahaja pun boleh, tak perlu beli."
+          }
+        },
+        {
+          "text": "お{金|かね}‿だけで なく、{時間|じかん}‿も {節約|せつやく}できます。",
+          "meaning": {
+            "en": "You can save not only money but time too.",
+            "ja": "便利な方法をすすめます",
+            "ms": "Bukan sahaja duit, masa pun boleh dijimatkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f07",
+      "pattern": "___ように して ください。",
+      "sentences": [
+        {
+          "text": "{使|つか}わない {電気|でんき}‿は {消|け}す‿ように して ください。",
+          "meaning": {
+            "en": "Please make a point of turning off lights you're not using.",
+            "ja": "会社のお知らせです",
+            "ms": "Sila pastikan lampu yang tidak digunakan ditutup."
+          }
+        },
+        {
+          "text": "{期限|きげん}‿に {遅|おく}れない‿ように して ください。",
+          "meaning": {
+            "en": "Please make sure you're not late with the payment.",
+            "ja": "支払いの話です",
+            "ms": "Pastikan tidak lewat dari tarikh akhir."
+          }
+        },
+        {
+          "text": "{領収書|りょうしゅうしょ}‿は {捨|す}てない‿ように して ください。",
+          "meaning": {
+            "en": "Please be sure not to throw away the receipt.",
+            "ja": "後で必要になります",
+            "ms": "Pastikan resit tidak dibuang."
+          }
+        },
+        {
+          "text": "{毎日|まいにち} {数字|すうじ}‿を {記録|きろく}する‿ように して ください。",
+          "meaning": {
+            "en": "Please try to write down the figure every day.",
+            "ja": "電気を使う量を調べます",
+            "ms": "Cuba catat angkanya setiap hari."
+          }
+        },
+        {
+          "text": "{出|で}かける {前|まえ}‿に、スイッチ‿を {確|たし}かめる‿ように して ください。",
+          "meaning": {
+            "en": "Please make sure to check the switches before you go out.",
+            "ja": "大家さんが言います",
+            "ms": "Pastikan suis diperiksa sebelum keluar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c20-f08",
+      "pattern": "いくら ___ても、___。",
+      "sentences": [
+        {
+          "text": "いくら {計算|けいさん}して‿も、{数字|すうじ}‿が {合|あ}いません。",
+          "meaning": {
+            "en": "However many times I work it out, the figures don't match.",
+            "ja": "明細を見て、困っています",
+            "ms": "Berapa kali kira pun, angkanya tidak sama."
+          }
+        },
+        {
+          "text": "いくら {働|はたら}いて‿も、お{金|かね}‿が {貯|た}まりません。",
+          "meaning": {
+            "en": "However much I work, I can't save.",
+            "ja": "友だちに相談します",
+            "ms": "Kuat mana bekerja pun, duit tak terkumpul."
+          }
+        },
+        {
+          "text": "いくら {安|やす}くて‿も、いらない {物|もの}‿は {買|か}いません。",
+          "meaning": {
+            "en": "However cheap it is, I don't buy what I don't need.",
+            "ja": "無駄遣いをしない人のことばです",
+            "ms": "Murah macam mana pun, saya tak beli barang yang tak perlu."
+          }
+        },
+        {
+          "text": "いくら {電話|でんわ}して‿も、だれ‿も {出|で}ません。",
+          "meaning": {
+            "en": "However often I call, nobody answers.",
+            "ja": "会社に問い合わせています",
+            "ms": "Berapa kali telefon pun, tiada yang jawab."
+          }
+        },
+        {
+          "text": "いくら {探|さが}して‿も、{領収書|りょうしゅうしょ}‿が {見|み}つかりません。",
+          "meaning": {
+            "en": "However hard I look, I can't find the receipt.",
+            "ja": "引き出しの中を全部見ました",
+            "ms": "Puas cari pun, resit itu tak jumpa."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A bill that doubled",
+      "ja": "倍になった電気代",
+      "ms": "Bil yang berganda"
+    },
+    "lines": [
+      {
+        "id": "ja-c20-s01",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "お{待|ま}たせしました。{電気|でんき}‿の {窓口|まどぐち}‿です。どう しました‿か。",
+        "meaning": {
+          "en": "Thank you for waiting. This is the electricity desk. What is the matter?",
+          "ms": "Terima kasih kerana menunggu. Ini kaunter elektrik. Ada masalah apa?"
+        }
+      },
+      {
+        "id": "ja-c20-s02",
+        "speaker": "アイナ",
+        "text": "{今月|こんげつ}‿の {請求書|せいきゅうしょ}‿を {見|み}た ところ‿なんですが、{先月|せんげつ}‿の {倍|ばい}‿に なって いる‿んです。",
+        "meaning": {
+          "en": "I've just looked at this month's bill, and it's twice last month's.",
+          "ms": "Saya baru melihat bil bulan ini, dan jumlahnya dua kali ganda bulan lepas."
+        },
+        "wrong": [
+          {
+            "text": "{今月|こんげつ}‿の {請求書|せいきゅうしょ}‿を {見|み}る ところ‿なんですが、{先月|せんげつ}‿の {倍|ばい}‿に なって いる‿んです。",
+            "why": {
+              "en": "{見|み}る ところ means you haven't looked yet.",
+              "ja": "「見るところ」は、まだ見ていないときに言います。",
+              "ms": "{見|み}る ところ bermaksud belum melihatnya."
+            }
+          },
+          {
+            "text": "{今月|こんげつ}‿の {請求書|せいきゅうしょ}‿を {見|み}た ところ‿なんですが、{先月|せんげつ}‿の {半額|はんがく}‿に なって いる‿んです。",
+            "why": {
+              "en": "{半額|はんがく} is half. That would be good news.",
+              "ja": "「半額」は半分です。困る話になりません。",
+              "ms": "{半額|はんがく} ialah separuh. Itu berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s03",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "わかりました。お{調|しら}べします‿から、{請求書|せいきゅうしょ}‿の {番号|ばんごう}‿を お{願|ねが}いします。",
+        "meaning": {
+          "en": "I see. I'll check, so may I have the number on the bill, please?",
+          "ms": "Baik. Saya akan periksa. Boleh beri nombor pada bil?"
+        },
+        "wrong": [
+          {
+            "text": "わかりました。お{調|しら}べします‿から、{請求書|せいきゅうしょ}‿を お{捨|す}てください。",
+            "why": {
+              "en": "She still needs the bill.",
+              "ja": "請求書は、まだいります。",
+              "ms": "Bil itu masih diperlukan."
+            }
+          },
+          {
+            "text": "わかりました。{口座|こうざ}‿の {残高|ざんだか}‿を お{願|ねが}いします。",
+            "why": {
+              "en": "{残高|ざんだか} is what is in the bank. They don't need to know.",
+              "ja": "「残高」は、銀行にあるお金です。",
+              "ms": "{残高|ざんだか} ialah baki di bank. Mereka tidak perlu tahu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s04",
+        "speaker": "アイナ",
+        "text": "はい、{0|ゼロ} {2|に} {6|ろく} {4|よん}‿です。いくら {計算|けいさん}して‿も、わたし‿の {数字|すうじ}‿と {合|あ}いません。",
+        "meaning": {
+          "en": "Yes, it's 0264. However I work it out, it doesn't match my figures.",
+          "ms": "Ya, 0264. Berapa kali kira pun, tidak sama dengan angka saya."
+        },
+        "wrong": [
+          {
+            "text": "いくら {計算|けいさん}したら、わたし‿の {数字|すうじ}‿と {合|あ}いません。",
+            "why": {
+              "en": "いくら goes with ても: {計算|けいさん}しても.",
+              "ja": "「いくら」の後は「〜ても」です。",
+              "ms": "いくら berpasangan dengan ても: {計算|けいさん}しても."
+            }
+          },
+          {
+            "text": "いくら {計算|けいさん}して‿も、{数字|すうじ}‿が {合|あ}いました。",
+            "why": {
+              "en": "いくら 〜ても leads to something that does not work.",
+              "ja": "「いくら〜ても」の後は、うまくいかないことです。",
+              "ms": "いくら 〜ても membawa kepada sesuatu yang tidak berjaya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s05",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "ありがとうございます。{先月|せんげつ}‿は {旅行|りょこう}‿などで、うち‿に いない {日|ひ}‿が ありました‿か。",
+        "meaning": {
+          "en": "Thank you. Were there days last month when you were away, on a trip for example?",
+          "ms": "Terima kasih. Bulan lepas, adakah hari anda tiada di rumah, misalnya melancong?"
+        },
+        "wrong": [
+          {
+            "text": "{先月|せんげつ}‿は {旅行|りょこう}‿などで、うち‿に いない {電球|でんきゅう}‿が ありました‿か。",
+            "why": {
+              "en": "{電球|でんきゅう} is a light bulb.",
+              "ja": "「電球」は、部屋を明るくする物です。",
+              "ms": "{電球|でんきゅう} ialah mentol."
+            }
+          },
+          {
+            "text": "{来年|らいねん}‿は {旅行|りょこう}‿などで、うち‿に いない {日|ひ}‿が ありました‿か。",
+            "why": {
+              "en": "{来年|らいねん} has not come yet, so ありましたか does not fit.",
+              "ja": "「来年」は、まだ来ていません。",
+              "ms": "{来年|らいねん} belum tiba."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s06",
+        "speaker": "アイナ",
+        "text": "はい、{一|いち}{週間|しゅうかん} {国|くに}‿へ {帰|かえ}りました。あ、{冷房|れいぼう}‿を つけた まま、{出|で}かけて しまった‿かもしれません。",
+        "meaning": {
+          "en": "Yes, I went home for a week. Oh, I may have gone out with the air conditioning on.",
+          "ms": "Ya, saya balik kampung seminggu. Oh, mungkin saya keluar dengan penyejuk udara masih terpasang."
+        },
+        "wrong": [
+          {
+            "text": "{冷房|れいぼう}‿を {消|け}さない‿と、{出|で}かけて しまった‿かもしれません。",
+            "why": {
+              "en": "For something left as it was: つけた まま.",
+              "ja": "変えないで同じようすは「〜たまま」です。",
+              "ms": "Untuk keadaan yang dibiarkan: つけた まま."
+            }
+          },
+          {
+            "text": "{冷房|れいぼう}‿を つける まま、{出|で}かけて しまった‿かもしれません。",
+            "why": {
+              "en": "まま follows the た form: つけた まま.",
+              "ja": "「まま」の前は「た」の形です。",
+              "ms": "まま selepas bentuk た: つけた まま."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s07",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "{実|じつ}は、{記録|きろく}‿を {見|み}る‿と、その {週|しゅう}‿の {量|りょう}‿が かなり {多|おお}い‿です。やはり、その せい‿だと {思|おも}います。",
+        "meaning": {
+          "en": "In fact, the record shows a lot was used that week. I think that is the cause.",
+          "ms": "Sebenarnya, rekod menunjukkan penggunaan minggu itu agak banyak. Saya rasa itulah puncanya."
+        },
+        "wrong": [
+          {
+            "text": "やはり、その おかげ‿だと {思|おも}います。",
+            "why": {
+              "en": "おかげ is for good results. A high bill is せい.",
+              "ja": "「おかげ」はいい結果のときです。",
+              "ms": "おかげ untuk hasil yang baik. Bil tinggi ialah せい."
+            }
+          },
+          {
+            "text": "{記録|きろく}‿を {見|み}る‿と、その {週|しゅう}‿の {量|りょう}‿が かなり {少|すく}ない‿です。",
+            "why": {
+              "en": "If less was used, the bill would not be double.",
+              "ja": "量が少なければ、高くなりません。",
+              "ms": "Kalau penggunaan kurang, bil tidak berganda."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s08",
+        "speaker": "アイナ",
+        "text": "ああ、もったいない‿ですね。{値上|ねあ}げ‿の せい‿だと {思|おも}って いました。",
+        "meaning": {
+          "en": "Oh, what a waste. I thought it was because of the price rise.",
+          "ms": "Alamak, membazirnya. Saya ingat sebab kenaikan harga."
+        },
+        "wrong": [
+          {
+            "text": "ああ、もったいない‿ですね。もう{一度|いちど} つけた まま‿に します。",
+            "why": {
+              "en": "That would waste it again.",
+              "ja": "また無駄になります。",
+              "ms": "Itu akan membazir lagi."
+            }
+          },
+          {
+            "text": "ああ、{贅沢|ぜいたく}‿な お{部屋|へや}‿ですね。",
+            "why": {
+              "en": "Nobody is talking about a room.",
+              "ja": "部屋の話はしていません。",
+              "ms": "Tiada siapa bercakap tentang bilik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s09",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "{値上|ねあ}げ‿も ありました‿が、{差|さ}‿は {少|すこ}し‿です。{冷房|れいぼう}‿は、{温度|おんど}‿を {1度|いちど} {上|あ}げる‿だけで {効果|こうか}‿が あります‿よ。",
+        "meaning": {
+          "en": "There was a price rise as well, but it makes only a small difference. With cooling, just one degree higher has an effect.",
+          "ms": "Memang ada kenaikan harga, tetapi bezanya sedikit. Naikkan suhu penyejuk satu darjah sahaja pun ada kesannya."
+        },
+        "wrong": [
+          {
+            "text": "{冷房|れいぼう}‿は、{温度|おんど}‿を もっと {下|さ}げる‿だけで {効果|こうか}‿が あります‿よ。",
+            "why": {
+              "en": "Colder uses more electricity.",
+              "ja": "もっと冷たくすると、電気をもっと使います。",
+              "ms": "Lebih sejuk, lebih banyak elektrik."
+            }
+          },
+          {
+            "text": "{冷房|れいぼう}‿は、{温度|おんど}‿を {1度|いちど} {上|あ}げる‿だけが {効果|こうか}‿が あります‿よ。",
+            "why": {
+              "en": "“Just by doing” is だけで.",
+              "ja": "「それをすれば十分」は「だけで」です。",
+              "ms": "“Dengan … sahaja” ialah だけで."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s10",
+        "speaker": "アイナ",
+        "text": "わかりました。これ‿からは、{出|で}かける {前|まえ}‿に ちゃんと {確|たし}かめます。{支払|しはら}い‿の {期限|きげん}‿は いつ‿ですか。",
+        "meaning": {
+          "en": "I see. From now on I'll check properly before I go out. When is the payment due?",
+          "ms": "Baik. Selepas ini saya akan periksa betul-betul sebelum keluar. Bila tarikh akhir bayaran?"
+        },
+        "wrong": [
+          {
+            "text": "これ‿からは、{出|で}かける {前|まえ}‿に つい {確|たし}かめます。",
+            "why": {
+              "en": "つい is for what you do without meaning to.",
+              "ja": "「つい」は、しないつもりだったことに使います。",
+              "ms": "つい untuk perkara yang dibuat tanpa sengaja."
+            }
+          },
+          {
+            "text": "{支払|しはら}い‿の {習慣|しゅうかん}‿は いつ‿ですか。",
+            "why": {
+              "en": "{習慣|しゅうかん} is a habit. The due date is {期限|きげん}.",
+              "ja": "「習慣」は、いつもすることです。",
+              "ms": "{習慣|しゅうかん} ialah tabiat. Tarikh akhir ialah {期限|きげん}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c20-s11",
+        "speaker": "{担当者|たんとうしゃ}",
+        "text": "{今月|こんげつ}‿の {25日|にじゅうごにち}‿です。{遅|おく}れない‿ように して ください‿ね。お{問|と}い{合|あ}わせ、ありがとうございます。",
+        "meaning": {
+          "en": "The 25th of this month. Please be sure not to be late. Thank you for your inquiry.",
+          "ms": "25 hari bulan ini. Pastikan tidak lewat ya. Terima kasih atas pertanyaan anda."
+        },
+        "wrong": [
+          {
+            "text": "{今月|こんげつ}‿の {25日|にじゅうごにち}‿です。{遅|おく}れる‿ように して ください‿ね。",
+            "why": {
+              "en": "That asks her to pay late.",
+              "ja": "遅く払ってください、という意味になります。",
+              "ms": "Itu meminta dia membayar lewat."
+            }
+          },
+          {
+            "text": "{25分|にじゅうごふん}‿です。{遅|おく}れない‿ように して ください‿ね。",
+            "why": {
+              "en": "{分|ふん} is minutes. A date needs {日|ひ}.",
+              "ja": "「分」は時間です。日にちは「日」です。",
+              "ms": "{分|ふん} ialah minit. Tarikh perlukan {日|ひ}."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c20-002",
+      "ja-c20-004",
+      "ja-c20-006",
+      "ja-c20-009",
+      "ja-c20-010",
+      "ja-c20-011",
+      "ja-c20-015",
+      "ja-c20-016",
+      "ja-c20-019",
+      "ja-c20-020",
+      "ja-c20-022",
+      "ja-c20-027",
+      "ja-c20-028",
+      "ja-c20-030",
+      "ja-c20-031",
+      "ja-c20-034",
+      "ja-c20-035",
+      "ja-c20-039",
+      "ja-c20-040",
+      "ja-c20-041",
+      "ja-c20-042",
+      "ja-c20-044",
+      "ja-c20-045",
+      "ja-c20-049",
+      "ja-c20-050",
+      "ja-c20-051",
+      "ja-c20-060",
+      "ja-c20-061",
+      "ja-c20-063",
+      "ja-c20-064",
+      "ja-c20-065",
+      "ja-c20-070",
+      "ja-c20-074",
+      "ja-c20-075",
+      "ja-c20-077",
+      "ja-c20-078",
+      "ja-c20-079",
+      "ja-c20-080",
+      "ja-c20-081",
+      "ja-c20-083",
+      "ja-c20-085",
+      "ja-c20-087",
+      "ja-c20-092",
+      "ja-c20-098",
+      "ja-c20-099",
+      "ja-c20-100",
+      "ja-c20-104",
+      "ja-c20-105",
+      "ja-c20-106",
+      "ja-c20-107",
+      "ja-c20-110",
+      "ja-c20-114",
+      "ja-c20-115",
+      "ja-c20-118",
+      "ja-c20-119",
+      "ja-c20-120",
+      "ja-c20-124",
+      "ja-c20-127",
+      "ja-c20-129",
+      "ja-c20-130"
+    ],
+    "patterns": [
+      "ja-c20-f01",
+      "ja-c20-f02",
+      "ja-c20-f03",
+      "ja-c20-f05",
+      "ja-c20-f06",
+      "ja-c20-f07"
+    ]
+  }
+}

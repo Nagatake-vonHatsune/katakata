@@ -1,0 +1,2165 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c29",
+  "chapter": 29,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "ニュース‿と {社会|しゃかい}‿の {出来事|できごと}",
+    "ja": "ニュースと社会の出来事",
+    "ms": "Berita dan masyarakat"
+  },
+  "can": {
+    "en": "Follow a news report about a disaster or a crime, tell fact from rumour, and pass the news on.",
+    "ja": "災害や事件のニュースを読み、事実とうわさを分けて、人に伝えることができます。",
+    "ms": "Memahami berita tentang bencana atau jenayah, membezakan fakta dengan khabar angin, dan menyampaikannya."
+  },
+  "cards": [
+    {
+      "id": "ja-c29-001",
+      "text": "{経済|けいざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "economy",
+        "ja": "お金や仕事や物の、社会での動き",
+        "ms": "ekonomi"
+      }
+    },
+    {
+      "id": "ja-c29-002",
+      "text": "{社会|しゃかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "society",
+        "ja": "人が集まって、いっしょに生きる所",
+        "ms": "masyarakat"
+      }
+    },
+    {
+      "id": "ja-c29-003",
+      "text": "{雲|くも}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cloud",
+        "ja": "空にある、白いものや黒いもの",
+        "ms": "awan"
+      }
+    },
+    {
+      "id": "ja-c29-004",
+      "text": "{状況|じょうきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "situation, circumstances",
+        "ja": "今、どうなっているか",
+        "ms": "keadaan, situasi"
+      }
+    },
+    {
+      "id": "ja-c29-005",
+      "text": "{行動|こうどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "action, behaviour",
+        "ja": "何かをすること",
+        "ms": "tindakan"
+      },
+      "note": {
+        "en": "Add します: {行動|こうどう}します.",
+        "ja": "「{行動|こうどう}します」と使います。",
+        "ms": "Tambah します: {行動|こうどう}します."
+      }
+    },
+    {
+      "id": "ja-c29-006",
+      "text": "その{後|ご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "after that, since then",
+        "ja": "その時の後",
+        "ms": "selepas itu"
+      }
+    },
+    {
+      "id": "ja-c29-007",
+      "text": "その{他|た}",
+      "pos": "noun",
+      "meaning": {
+        "en": "other, the rest",
+        "ja": "それ以外のもの",
+        "ms": "lain-lain"
+      }
+    },
+    {
+      "id": "ja-c29-008",
+      "text": "{委員|いいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "committee member",
+        "ja": "みんなのために、選ばれて仕事をする人",
+        "ms": "ahli jawatankuasa"
+      }
+    },
+    {
+      "id": "ja-c29-009",
+      "text": "{関連|かんれん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "connection, relation",
+        "ja": "つながりがあること",
+        "ms": "kaitan"
+      },
+      "note": {
+        "en": "Add します: {関連|かんれん}します.",
+        "ja": "「{関連|かんれん}します」と使います。",
+        "ms": "Tambah します: {関連|かんれん}します."
+      }
+    },
+    {
+      "id": "ja-c29-010",
+      "text": "{決定|けってい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "decision",
+        "ja": "決めること。決まったこと",
+        "ms": "keputusan"
+      },
+      "note": {
+        "en": "Add します: {決定|けってい}します.",
+        "ja": "「{決定|けってい}します」と使います。",
+        "ms": "Tambah します: {決定|けってい}します."
+      }
+    },
+    {
+      "id": "ja-c29-011",
+      "text": "{自動車|じどうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "car, motor vehicle",
+        "ja": "「車」の、かたい言い方",
+        "ms": "kereta, kenderaan"
+      }
+    },
+    {
+      "id": "ja-c29-012",
+      "text": "{列車|れっしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "train",
+        "ja": "長い距離を走る電車",
+        "ms": "kereta api"
+      }
+    },
+    {
+      "id": "ja-c29-013",
+      "text": "{昨年|さくねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last year (formal)",
+        "ja": "「去年」の、かたい言い方",
+        "ms": "tahun lepas (formal)"
+      }
+    },
+    {
+      "id": "ja-c29-014",
+      "text": "{日々|ひび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "days, day by day",
+        "ja": "毎日。一日一日",
+        "ms": "hari demi hari"
+      }
+    },
+    {
+      "id": "ja-c29-015",
+      "text": "{解説|かいせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "explanation, commentary",
+        "ja": "わかりやすく説明すること",
+        "ms": "ulasan, penjelasan"
+      },
+      "note": {
+        "en": "Add します: {解説|かいせつ}します.",
+        "ja": "「{解説|かいせつ}します」と使います。",
+        "ms": "Tambah します: {解説|かいせつ}します."
+      }
+    },
+    {
+      "id": "ja-c29-016",
+      "text": "{半年|はんとし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "half a year",
+        "ja": "6か月",
+        "ms": "setengah tahun"
+      }
+    },
+    {
+      "id": "ja-c29-017",
+      "text": "{中央|ちゅうおう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "centre, middle",
+        "ja": "真ん中の所",
+        "ms": "pusat, tengah"
+      }
+    },
+    {
+      "id": "ja-c29-018",
+      "text": "{中心|ちゅうしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "centre, heart",
+        "ja": "真ん中。いちばん大切な所",
+        "ms": "pusat, teras"
+      }
+    },
+    {
+      "id": "ja-c29-019",
+      "text": "{周囲|しゅうい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "surroundings, those around",
+        "ja": "「まわり」の、かたい言い方",
+        "ms": "sekeliling"
+      }
+    },
+    {
+      "id": "ja-c29-020",
+      "text": "{本日|ほんじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "today (formal)",
+        "ja": "「今日」の、かたい言い方",
+        "ms": "hari ini (formal)"
+      }
+    },
+    {
+      "id": "ja-c29-021",
+      "text": "{夜中|よなか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the middle of the night",
+        "ja": "夜の、みんなが寝ている時間",
+        "ms": "tengah malam"
+      }
+    },
+    {
+      "id": "ja-c29-022",
+      "text": "{真|ま}ん{中|なか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the very middle",
+        "ja": "ちょうど中心の所",
+        "ms": "betul-betul di tengah"
+      }
+    },
+    {
+      "id": "ja-c29-023",
+      "text": "{新聞|しんぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "newspaper",
+        "ja": "毎日のニュースが載っている紙",
+        "ms": "surat khabar"
+      }
+    },
+    {
+      "id": "ja-c29-024",
+      "text": "{記事|きじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "article",
+        "ja": "新聞などに載っている文",
+        "ms": "rencana, berita"
+      }
+    },
+    {
+      "id": "ja-c29-025",
+      "text": "{見出|みだ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "headline",
+        "ja": "記事の上にある、短くて大きい字",
+        "ms": "tajuk berita"
+      }
+    },
+    {
+      "id": "ja-c29-026",
+      "text": "{雑誌|ざっし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "magazine",
+        "ja": "毎週や毎月出る、写真の多い本",
+        "ms": "majalah"
+      }
+    },
+    {
+      "id": "ja-c29-027",
+      "text": "{番組|ばんぐみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "programme (TV, radio)",
+        "ja": "テレビやラジオの、一つ一つの放送",
+        "ms": "rancangan"
+      }
+    },
+    {
+      "id": "ja-c29-028",
+      "text": "{放送|ほうそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "broadcast",
+        "ja": "テレビやラジオで流すこと",
+        "ms": "siaran"
+      },
+      "note": {
+        "en": "Add します: {放送|ほうそう}します.",
+        "ja": "「{放送|ほうそう}します」と使います。",
+        "ms": "Tambah します: {放送|ほうそう}します."
+      }
+    },
+    {
+      "id": "ja-c29-029",
+      "text": "{記者|きしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reporter",
+        "ja": "調べて、記事を書く人",
+        "ms": "wartawan"
+      }
+    },
+    {
+      "id": "ja-c29-030",
+      "text": "{取材|しゅざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "news gathering, interview",
+        "ja": "記事のために、話を聞くこと",
+        "ms": "tinjauan, wawancara berita"
+      },
+      "note": {
+        "en": "Add します: {取材|しゅざい}します.",
+        "ja": "「{取材|しゅざい}します」と使います。",
+        "ms": "Tambah します: {取材|しゅざい}します."
+      }
+    },
+    {
+      "id": "ja-c29-031",
+      "text": "アナウンサー",
+      "pos": "noun",
+      "meaning": {
+        "en": "newsreader, announcer",
+        "ja": "テレビやラジオで、ニュースを読む人",
+        "ms": "pembaca berita"
+      }
+    },
+    {
+      "id": "ja-c29-032",
+      "text": "{現場|げんば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the scene, the site",
+        "ja": "事件や仕事が、実際にある所",
+        "ms": "tempat kejadian, tapak"
+      }
+    },
+    {
+      "id": "ja-c29-033",
+      "text": "{事件|じけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "incident, case",
+        "ja": "新聞に載るような、悪い出来事",
+        "ms": "kejadian, kes"
+      }
+    },
+    {
+      "id": "ja-c29-034",
+      "text": "{犯罪|はんざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crime",
+        "ja": "法律でだめだと決まっていること",
+        "ms": "jenayah"
+      }
+    },
+    {
+      "id": "ja-c29-035",
+      "text": "{容疑者|ようぎしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "suspect",
+        "ja": "犯人かもしれないと、思われている人",
+        "ms": "suspek"
+      }
+    },
+    {
+      "id": "ja-c29-036",
+      "text": "{逮捕|たいほ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "arrest",
+        "ja": "警察が、容疑者を捕まえること",
+        "ms": "tangkapan"
+      },
+      "note": {
+        "en": "Add します: {逮捕|たいほ}します.",
+        "ja": "「{逮捕|たいほ}します」と使います。",
+        "ms": "Tambah します: {逮捕|たいほ}します."
+      }
+    },
+    {
+      "id": "ja-c29-037",
+      "text": "{証拠|しょうこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "proof, evidence",
+        "ja": "本当だとわかる物や話",
+        "ms": "bukti"
+      }
+    },
+    {
+      "id": "ja-c29-038",
+      "text": "{裁判|さいばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trial",
+        "ja": "法律で、いいか悪いかを決めること",
+        "ms": "perbicaraan"
+      }
+    },
+    {
+      "id": "ja-c29-039",
+      "text": "{暴力|ぼうりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "violence",
+        "ja": "人をたたいたり、けったりすること",
+        "ms": "keganasan"
+      }
+    },
+    {
+      "id": "ja-c29-040",
+      "text": "{爆発|ばくはつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "explosion",
+        "ja": "大きい音がして、急に火などが出ること",
+        "ms": "letupan"
+      },
+      "note": {
+        "en": "Add します: {爆発|ばくはつ}します.",
+        "ja": "「{爆発|ばくはつ}します」と使います。",
+        "ms": "Tambah します: {爆発|ばくはつ}します."
+      }
+    },
+    {
+      "id": "ja-c29-041",
+      "text": "{火災|かさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fire (formal)",
+        "ja": "「火事」の、かたい言い方",
+        "ms": "kebakaran (formal)"
+      }
+    },
+    {
+      "id": "ja-c29-042",
+      "text": "{洪水|こうずい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flood",
+        "ja": "川の水が、町に入ること",
+        "ms": "banjir"
+      }
+    },
+    {
+      "id": "ja-c29-043",
+      "text": "{津波|つなみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tsunami",
+        "ja": "地震の後に来る、大きい波",
+        "ms": "tsunami"
+      }
+    },
+    {
+      "id": "ja-c29-044",
+      "text": "{大雨|おおあめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heavy rain",
+        "ja": "たくさん降る雨",
+        "ms": "hujan lebat"
+      }
+    },
+    {
+      "id": "ja-c29-045",
+      "text": "{警報|けいほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "warning, alarm",
+        "ja": "「危ない」と知らせるもの",
+        "ms": "amaran"
+      }
+    },
+    {
+      "id": "ja-c29-046",
+      "text": "{停電|ていでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "power cut",
+        "ja": "電気が止まること",
+        "ms": "gangguan bekalan elektrik"
+      },
+      "note": {
+        "en": "Add します: {停電|ていでん}します.",
+        "ja": "「{停電|ていでん}します」と使います。",
+        "ms": "Tambah します: {停電|ていでん}します."
+      }
+    },
+    {
+      "id": "ja-c29-047",
+      "text": "{断水|だんすい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water cut",
+        "ja": "水道の水が止まること",
+        "ms": "gangguan bekalan air"
+      },
+      "note": {
+        "en": "Add します: {断水|だんすい}します.",
+        "ja": "「{断水|だんすい}します」と使います。",
+        "ms": "Tambah します: {断水|だんすい}します."
+      }
+    },
+    {
+      "id": "ja-c29-048",
+      "text": "{災害|さいがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disaster",
+        "ja": "地震や洪水などの、大きい被害",
+        "ms": "bencana"
+      }
+    },
+    {
+      "id": "ja-c29-049",
+      "text": "{被害|ひがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "damage, harm",
+        "ja": "災害や事件で、悪くなったこと",
+        "ms": "kerosakan, kerugian"
+      }
+    },
+    {
+      "id": "ja-c29-050",
+      "text": "{救助|きゅうじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rescue",
+        "ja": "危ない人を、助けること",
+        "ms": "penyelamatan"
+      },
+      "note": {
+        "en": "Add します: {救助|きゅうじょ}します.",
+        "ja": "「{救助|きゅうじょ}します」と使います。",
+        "ms": "Tambah します: {救助|きゅうじょ}します."
+      }
+    },
+    {
+      "id": "ja-c29-051",
+      "text": "{死者|ししゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the dead, fatality",
+        "ja": "死んだ人",
+        "ms": "mangsa maut"
+      }
+    },
+    {
+      "id": "ja-c29-052",
+      "text": "けが{人|にん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "injured person",
+        "ja": "けがをした人",
+        "ms": "orang yang cedera"
+      }
+    },
+    {
+      "id": "ja-c29-053",
+      "text": "{行方不明|ゆくえふめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "missing (person)",
+        "ja": "どこにいるか、わからないこと",
+        "ms": "hilang (orang)"
+      }
+    },
+    {
+      "id": "ja-c29-054",
+      "text": "{衝突|しょうとつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "collision, clash",
+        "ja": "強く当たること",
+        "ms": "perlanggaran"
+      },
+      "note": {
+        "en": "Add します: {衝突|しょうとつ}します.",
+        "ja": "「{衝突|しょうとつ}します」と使います。",
+        "ms": "Tambah します: {衝突|しょうとつ}します."
+      }
+    },
+    {
+      "id": "ja-c29-055",
+      "text": "{違反|いはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "violation, breach",
+        "ja": "規則を守らないこと",
+        "ms": "pelanggaran (undang-undang)"
+      },
+      "note": {
+        "en": "Add します: {違反|いはん}します.",
+        "ja": "「{違反|いはん}します」と使います。",
+        "ms": "Tambah します: {違反|いはん}します."
+      }
+    },
+    {
+      "id": "ja-c29-056",
+      "text": "{政府|せいふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "government",
+        "ja": "国の仕事をする所",
+        "ms": "kerajaan"
+      }
+    },
+    {
+      "id": "ja-c29-057",
+      "text": "{首相|しゅしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prime minister",
+        "ja": "政府の、いちばん上の人",
+        "ms": "perdana menteri"
+      }
+    },
+    {
+      "id": "ja-c29-058",
+      "text": "{大臣|だいじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "minister",
+        "ja": "政府の、大切な仕事をする人",
+        "ms": "menteri"
+      }
+    },
+    {
+      "id": "ja-c29-059",
+      "text": "{国会|こっかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "parliament, the Diet",
+        "ja": "国の法律を決める所",
+        "ms": "parlimen"
+      }
+    },
+    {
+      "id": "ja-c29-060",
+      "text": "{議員|ぎいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "member of parliament or council",
+        "ja": "国会などで話し合う、選ばれた人",
+        "ms": "ahli parlimen, ahli dewan"
+      }
+    },
+    {
+      "id": "ja-c29-061",
+      "text": "{政治|せいじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "politics",
+        "ja": "国や町のことを、決めたり進めたりすること",
+        "ms": "politik"
+      }
+    },
+    {
+      "id": "ja-c29-062",
+      "text": "{選挙|せんきょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "election",
+        "ja": "国や市の仕事をする人を選ぶこと",
+        "ms": "pilihan raya"
+      }
+    },
+    {
+      "id": "ja-c29-063",
+      "text": "{投票|とうひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "voting",
+        "ja": "選びたい人の名前を書いて、出すこと",
+        "ms": "pengundian"
+      },
+      "note": {
+        "en": "Add します: {投票|とうひょう}します.",
+        "ja": "「{投票|とうひょう}します」と使います。",
+        "ms": "Tambah します: {投票|とうひょう}します."
+      }
+    },
+    {
+      "id": "ja-c29-064",
+      "text": "{制度|せいど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "system (of rules)",
+        "ja": "国や会社が決めた、やり方",
+        "ms": "sistem (peraturan)"
+      }
+    },
+    {
+      "id": "ja-c29-065",
+      "text": "{国民|こくみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the people (of a country)",
+        "ja": "その国の人みんな",
+        "ms": "rakyat"
+      }
+    },
+    {
+      "id": "ja-c29-066",
+      "text": "{市民|しみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "citizen (of a city)",
+        "ja": "その市に住んでいる人",
+        "ms": "warga bandar"
+      }
+    },
+    {
+      "id": "ja-c29-067",
+      "text": "{国籍|こくせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nationality",
+        "ja": "どこの国の人か、ということ",
+        "ms": "kewarganegaraan"
+      }
+    },
+    {
+      "id": "ja-c29-068",
+      "text": "{首都|しゅと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "capital city",
+        "ja": "国の中心の町",
+        "ms": "ibu negara"
+      }
+    },
+    {
+      "id": "ja-c29-069",
+      "text": "{都市|とし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "city",
+        "ja": "人が多い、大きい町",
+        "ms": "bandar"
+      }
+    },
+    {
+      "id": "ja-c29-070",
+      "text": "{国際|こくさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "international",
+        "ja": "いろいろな国の間のこと",
+        "ms": "antarabangsa"
+      }
+    },
+    {
+      "id": "ja-c29-071",
+      "text": "{戦争|せんそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "war",
+        "ja": "国と国が戦うこと",
+        "ms": "perang"
+      }
+    },
+    {
+      "id": "ja-c29-072",
+      "text": "{攻撃|こうげき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "attack",
+        "ja": "相手を、倒そうとすること",
+        "ms": "serangan"
+      },
+      "note": {
+        "en": "Add します: {攻撃|こうげき}します.",
+        "ja": "「{攻撃|こうげき}します」と使います。",
+        "ms": "Tambah します: {攻撃|こうげき}します."
+      }
+    },
+    {
+      "id": "ja-c29-073",
+      "text": "{支援|しえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "support, aid",
+        "ja": "困っている人を、助けること",
+        "ms": "bantuan, sokongan"
+      },
+      "note": {
+        "en": "Add します: {支援|しえん}します.",
+        "ja": "「{支援|しえん}します」と使います。",
+        "ms": "Tambah します: {支援|しえん}します."
+      }
+    },
+    {
+      "id": "ja-c29-074",
+      "text": "{全国|ぜんこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the whole country",
+        "ja": "国の全部",
+        "ms": "seluruh negara"
+      }
+    },
+    {
+      "id": "ja-c29-075",
+      "text": "{各地|かくち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "various places",
+        "ja": "いろいろな所",
+        "ms": "pelbagai tempat"
+      }
+    },
+    {
+      "id": "ja-c29-076",
+      "text": "{地方|ちほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "region; the provinces",
+        "ja": "国の中の、ある広い所。都会以外の所",
+        "ms": "wilayah, luar bandar"
+      }
+    },
+    {
+      "id": "ja-c29-077",
+      "text": "{事実|じじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fact",
+        "ja": "本当にあったこと",
+        "ms": "fakta"
+      }
+    },
+    {
+      "id": "ja-c29-078",
+      "text": "{人々|ひとびと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "people",
+        "ja": "たくさんの人",
+        "ms": "orang ramai"
+      }
+    },
+    {
+      "id": "ja-c29-079",
+      "text": "{多|おお}く",
+      "pos": "noun",
+      "meaning": {
+        "en": "many, much",
+        "ja": "たくさんのもの",
+        "ms": "banyak, kebanyakan"
+      }
+    },
+    {
+      "id": "ja-c29-080",
+      "text": "すべて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all, everything",
+        "ja": "「全部」と同じ",
+        "ms": "semua"
+      }
+    },
+    {
+      "id": "ja-c29-081",
+      "text": "{広|ひろ}がります",
+      "pos": "verb",
+      "meaning": {
+        "en": "spread, widen",
+        "ja": "だんだん大きく、広くなること",
+        "ms": "merebak, meluas"
+      }
+    },
+    {
+      "id": "ja-c29-082",
+      "text": "{飛|と}び{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "rush out, jump out",
+        "ja": "急に外へ出ること",
+        "ms": "meluru keluar"
+      }
+    },
+    {
+      "id": "ja-c29-083",
+      "text": "{判明|はんめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "becoming clear",
+        "ja": "調べて、わかること",
+        "ms": "menjadi jelas, terbukti"
+      },
+      "note": {
+        "en": "Add します: {判明|はんめい}します.",
+        "ja": "「{判明|はんめい}します」と使います。",
+        "ms": "Tambah します: {判明|はんめい}します."
+      }
+    },
+    {
+      "id": "ja-c29-084",
+      "text": "{起|お}こります",
+      "pos": "verb",
+      "meaning": {
+        "en": "happen, occur",
+        "ja": "事件や災害などが、あること",
+        "ms": "berlaku, terjadi"
+      }
+    },
+    {
+      "id": "ja-c29-085",
+      "text": "{殺|ころ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "kill",
+        "ja": "人や動物を、死なせること",
+        "ms": "membunuh"
+      }
+    },
+    {
+      "id": "ja-c29-086",
+      "text": "{襲|おそ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "attack, strike",
+        "ja": "急に来て、ひどいことをすること",
+        "ms": "menyerang, melanda"
+      }
+    },
+    {
+      "id": "ja-c29-087",
+      "text": "{救|すく}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "save, rescue",
+        "ja": "危ない人を、助けること",
+        "ms": "menyelamatkan"
+      }
+    },
+    {
+      "id": "ja-c29-088",
+      "text": "{崩|くず}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "collapse, crumble",
+        "ja": "形が、壊れて落ちること",
+        "ms": "runtuh"
+      }
+    },
+    {
+      "id": "ja-c29-089",
+      "text": "{沈|しず}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "sink",
+        "ja": "水の中へ、下がっていくこと",
+        "ms": "tenggelam"
+      }
+    },
+    {
+      "id": "ja-c29-090",
+      "text": "{破壊|はかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "destruction",
+        "ja": "建物などを、壊すこと",
+        "ms": "kemusnahan"
+      },
+      "note": {
+        "en": "Add します: {破壊|はかい}します.",
+        "ja": "「{破壊|はかい}します」と使います。",
+        "ms": "Tambah します: {破壊|はかい}します."
+      }
+    },
+    {
+      "id": "ja-c29-091",
+      "text": "{捕|つか}まえます",
+      "pos": "verb",
+      "meaning": {
+        "en": "catch",
+        "ja": "逃げないように、手に入れること",
+        "ms": "menangkap"
+      }
+    },
+    {
+      "id": "ja-c29-092",
+      "text": "{捕|つか}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be caught",
+        "ja": "逃げられなくなること",
+        "ms": "tertangkap"
+      }
+    },
+    {
+      "id": "ja-c29-093",
+      "text": "{訴|うった}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "appeal; sue",
+        "ja": "強く、わかってほしいと言うこと",
+        "ms": "merayu; menyaman"
+      }
+    },
+    {
+      "id": "ja-c29-094",
+      "text": "{対応|たいおう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "response, dealing with",
+        "ja": "起きたことに合わせて、すること",
+        "ms": "tindak balas, menangani"
+      },
+      "note": {
+        "en": "Add します: {対応|たいおう}します.",
+        "ja": "「{対応|たいおう}します」と使います。",
+        "ms": "Tambah します: {対応|たいおう}します."
+      }
+    },
+    {
+      "id": "ja-c29-095",
+      "text": "{反対|はんたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opposition; the opposite",
+        "ja": "「そう思わない」と言うこと",
+        "ms": "bantahan; sebaliknya"
+      },
+      "note": {
+        "en": "Add します: {反対|はんたい}します.",
+        "ja": "「{反対|はんたい}します」と使います。",
+        "ms": "Tambah します: {反対|はんたい}します."
+      }
+    },
+    {
+      "id": "ja-c29-096",
+      "text": "{戦|たたか}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "fight",
+        "ja": "相手に勝とうとすること",
+        "ms": "berlawan, berjuang"
+      }
+    },
+    {
+      "id": "ja-c29-097",
+      "text": "{争|あらそ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "compete, quarrel",
+        "ja": "同じものを、取ろうとすること",
+        "ms": "bersaing, bertikai"
+      }
+    },
+    {
+      "id": "ja-c29-098",
+      "text": "{超|こ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "go over, exceed",
+        "ja": "その数や線より、上になること",
+        "ms": "melebihi"
+      }
+    },
+    {
+      "id": "ja-c29-099",
+      "text": "{異常|いじょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "abnormal",
+        "ja": "いつもとちがって、変なようす",
+        "ms": "luar biasa, tidak normal"
+      }
+    },
+    {
+      "id": "ja-c29-100",
+      "text": "{特定|とくてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "specific; pinning down",
+        "ja": "「これだ」と決めること",
+        "ms": "tertentu; mengenal pasti"
+      },
+      "note": {
+        "en": "Add します: {特定|とくてい}します.",
+        "ja": "「{特定|とくてい}します」と使います。",
+        "ms": "Tambah します: {特定|とくてい}します."
+      }
+    },
+    {
+      "id": "ja-c29-101",
+      "text": "{困難|こんなん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "difficult, hard",
+        "ja": "とても難しいようす",
+        "ms": "sukar"
+      }
+    },
+    {
+      "id": "ja-c29-102",
+      "text": "{深刻|しんこく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "serious, grave",
+        "ja": "とても悪くて、心配なようす",
+        "ms": "serius, teruk"
+      }
+    },
+    {
+      "id": "ja-c29-103",
+      "text": "{国際的|こくさいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "international",
+        "ja": "いろいろな国に、つながるようす",
+        "ms": "bertaraf antarabangsa"
+      }
+    },
+    {
+      "id": "ja-c29-104",
+      "text": "{重大|じゅうだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "grave, very important",
+        "ja": "とても大切で、大きいようす",
+        "ms": "sangat penting, berat"
+      }
+    },
+    {
+      "id": "ja-c29-105",
+      "text": "{緊急|きんきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emergency, urgent",
+        "ja": "すぐにしなければならないこと",
+        "ms": "kecemasan"
+      }
+    },
+    {
+      "id": "ja-c29-106",
+      "text": "{公式|こうしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "official",
+        "ja": "会社や国などが、正しいと決めたもの",
+        "ms": "rasmi"
+      }
+    },
+    {
+      "id": "ja-c29-107",
+      "text": "{無関係|むかんけい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unrelated",
+        "ja": "つながりがないようす",
+        "ms": "tidak berkaitan"
+      }
+    },
+    {
+      "id": "ja-c29-108",
+      "text": "なお",
+      "pos": "adverb",
+      "meaning": {
+        "en": "furthermore, note that; still",
+        "ja": "付け加えて言うとき。または、「まだ」",
+        "ms": "selain itu, perlu diingat; masih"
+      }
+    },
+    {
+      "id": "ja-c29-109",
+      "text": "だが",
+      "pos": "adverb",
+      "meaning": {
+        "en": "but, however (writing)",
+        "ja": "「でも」の、書く言葉",
+        "ms": "tetapi (bahasa tulisan)"
+      }
+    },
+    {
+      "id": "ja-c29-110",
+      "text": "しかも",
+      "pos": "adverb",
+      "meaning": {
+        "en": "and what is more",
+        "ja": "前のことに、もっと加えるとき",
+        "ms": "malah, lagi pula"
+      }
+    },
+    {
+      "id": "ja-c29-111",
+      "text": "いまだに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "still, even now",
+        "ja": "「まだ」の、かたい言い方",
+        "ms": "sehingga kini masih"
+      }
+    },
+    {
+      "id": "ja-c29-112",
+      "text": "どうやら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "it seems, apparently",
+        "ja": "はっきりしないが、たぶん",
+        "ms": "nampaknya"
+      }
+    },
+    {
+      "id": "ja-c29-113",
+      "text": "およそ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "about, roughly",
+        "ja": "「だいたい」の、かたい言い方",
+        "ms": "lebih kurang"
+      }
+    },
+    {
+      "id": "ja-c29-114",
+      "text": "{相次|あいつ}いで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "one after another",
+        "ja": "続けて起きるようす",
+        "ms": "berturut-turut"
+      }
+    },
+    {
+      "id": "ja-c29-115",
+      "text": "{一時|いちじ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for a time, temporarily",
+        "ja": "短い時間",
+        "ms": "buat seketika"
+      }
+    },
+    {
+      "id": "ja-c29-116",
+      "text": "{直後|ちょくご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "right after",
+        "ja": "すぐ後",
+        "ms": "sejurus selepas"
+      }
+    },
+    {
+      "id": "ja-c29-117",
+      "text": "{直前|ちょくぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "just before",
+        "ja": "すぐ前",
+        "ms": "sejurus sebelum"
+      }
+    },
+    {
+      "id": "ja-c29-118",
+      "text": "{幸|さいわ}い",
+      "pos": "adverb",
+      "meaning": {
+        "en": "fortunately",
+        "ja": "運がよくて",
+        "ms": "mujurlah"
+      }
+    },
+    {
+      "id": "ja-c29-119",
+      "text": "〜{庁|ちょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "agency (government)",
+        "ja": "国の仕事をする所の名前に付く言葉",
+        "ms": "agensi, jabatan"
+      },
+      "forms": [
+        "{気象庁|きしょうちょう}",
+        "{警察庁|けいさつちょう}"
+      ]
+    },
+    {
+      "id": "ja-c29-120",
+      "text": "〜{省|しょう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "ministry",
+        "ja": "大臣がいる、国の仕事をする所",
+        "ms": "kementerian"
+      },
+      "forms": [
+        "{外務省|がいむしょう}",
+        "{農林水産省|のうりんすいさんしょう}"
+      ]
+    },
+    {
+      "id": "ja-c29-121",
+      "text": "〜{隊|たい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "team, corps",
+        "ja": "いっしょに動く人の集まり",
+        "ms": "pasukan"
+      },
+      "forms": [
+        "{消防隊|しょうぼうたい}",
+        "{救助隊|きゅうじょたい}"
+      ]
+    },
+    {
+      "id": "ja-c29-122",
+      "text": "である",
+      "pos": "copula",
+      "meaning": {
+        "en": "is, are (writing)",
+        "ja": "「です」「だ」の、書く言葉",
+        "ms": "ialah, adalah (tulisan)"
+      },
+      "forms": [
+        "であった",
+        "であり",
+        "であれば",
+        "であろう"
+      ]
+    },
+    {
+      "id": "ja-c29-123",
+      "text": "みられます",
+      "pos": "verb",
+      "meaning": {
+        "en": "is thought to (news)",
+        "ja": "「たぶんそうだ」と、思われています",
+        "ms": "dipercayai (berita)"
+      }
+    },
+    {
+      "id": "ja-c29-124",
+      "text": "において",
+      "pos": "particle",
+      "meaning": {
+        "en": "in, at (formal)",
+        "ja": "「で」の、かたい言い方。名詞の前は「における」",
+        "ms": "di, dalam (formal)"
+      },
+      "forms": [
+        "における"
+      ]
+    },
+    {
+      "id": "ja-c29-125",
+      "text": "により",
+      "pos": "particle",
+      "meaning": {
+        "en": "because of, by means of (formal)",
+        "ja": "「によって」の、かたい言い方。名詞の前は「による」",
+        "ms": "akibat, melalui (formal)"
+      },
+      "forms": [
+        "による"
+      ]
+    },
+    {
+      "id": "ja-c29-126",
+      "text": "に{対|たい}して",
+      "pos": "particle",
+      "meaning": {
+        "en": "towards, against, in answer to",
+        "ja": "相手や、向かうほうを表す言葉。名詞の前は「に対する」",
+        "ms": "terhadap, kepada"
+      },
+      "forms": [
+        "に{対|たい}する"
+      ]
+    },
+    {
+      "id": "ja-c29-127",
+      "text": "との ことです",
+      "pos": "phrase",
+      "meaning": {
+        "en": "I am told that …",
+        "ja": "聞いたことを、そのまま伝えるとき",
+        "ms": "dimaklumkan bahawa …"
+      }
+    },
+    {
+      "id": "ja-c29-128",
+      "text": "なりません",
+      "pos": "phrase",
+      "meaning": {
+        "en": "must not (in rules)",
+        "ja": "「〜てはいけません」の、かたい言い方",
+        "ms": "tidak boleh (dalam peraturan)"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c29-f01",
+      "pattern": "___である。",
+      "sentences": [
+        {
+          "text": "{記者|きしゃ}‿の {仕事|しごと}‿は、{事実|じじつ}‿を {伝|つた}える こと‿である。",
+          "meaning": {
+            "en": "A reporter's job is to convey the facts.",
+            "ja": "新聞の本の最初の文です",
+            "ms": "Tugas wartawan ialah menyampaikan fakta."
+          }
+        },
+        {
+          "text": "{昨日|きのう}‿の {大雨|おおあめ}‿は、{十|じゅう}{年|ねん}‿で {最|もっと}も ひどい ものであった。",
+          "meaning": {
+            "en": "Yesterday's rain was the worst in ten years.",
+            "ja": "新聞の記事です",
+            "ms": "Hujan semalam ialah yang paling lebat dalam sepuluh tahun."
+          }
+        },
+        {
+          "text": "この {川|かわ}‿は、{町|まち}‿の {人々|ひとびと}‿の {生活|せいかつ}‿の {中心|ちゅうしん}‿である。",
+          "meaning": {
+            "en": "This river is the heart of the townspeople's life.",
+            "ja": "雑誌の記事です",
+            "ms": "Sungai ini ialah nadi kehidupan penduduk bandar."
+          }
+        },
+        {
+          "text": "{鈴木|すずき}さん‿は {記者|きしゃ}‿であり、{三|さん}{人|ひと}‿の {子|こ}ども‿の {母親|ははおや}でも ある。",
+          "meaning": {
+            "en": "Suzuki is a reporter, and also a mother of three.",
+            "ja": "人を紹介する記事です",
+            "ms": "Suzuki seorang wartawan, dan juga ibu kepada tiga orang anak."
+          }
+        },
+        {
+          "text": "うわさ‿は、すべて {嘘|うそ}‿であった。",
+          "meaning": {
+            "en": "The rumours were all lies.",
+            "ja": "記事の最後の文です",
+            "ms": "Semua khabar angin itu palsu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f02",
+      "pattern": "___と みられます。/ ___と されて います。",
+      "sentences": [
+        {
+          "text": "{火災|かさい}‿の {原因|げんいん}‿は、たばこ‿と みられます。",
+          "meaning": {
+            "en": "The cause of the fire is thought to be a cigarette.",
+            "ja": "夜のニュースです",
+            "ms": "Punca kebakaran dipercayai rokok."
+          }
+        },
+        {
+          "text": "{犯人|はんにん}‿は、{海外|かいがい}‿へ {逃|に}げた‿と みられて います。",
+          "meaning": {
+            "en": "The culprit is believed to have fled abroad.",
+            "ja": "警察の話を伝えます",
+            "ms": "Penjenayah dipercayai lari ke luar negara."
+          }
+        },
+        {
+          "text": "{橋|はし}‿の {修理|しゅうり}‿には、{半年|はんとし} かかる‿と みられます。",
+          "meaning": {
+            "en": "Repairs to the bridge are expected to take half a year.",
+            "ja": "市の発表です",
+            "ms": "Pembaikan jambatan dijangka mengambil masa setengah tahun."
+          }
+        },
+        {
+          "text": "この お{寺|てら}‿は、{800年|はっぴゃくねん}{前|まえ}‿に できた‿と されて います。",
+          "meaning": {
+            "en": "This temple is held to have been built eight hundred years ago.",
+            "ja": "観光の看板です",
+            "ms": "Kuil ini dikatakan dibina 800 tahun lalu."
+          }
+        },
+        {
+          "text": "この {動物|どうぶつ}‿は、とても {賢|かしこ}い‿と されて います。",
+          "meaning": {
+            "en": "This animal is said to be very clever.",
+            "ja": "番組の解説です",
+            "ms": "Haiwan ini dikatakan sangat bijak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f03",
+      "pattern": "___において、___。/ ___における ___",
+      "sentences": [
+        {
+          "text": "{会議|かいぎ}‿は、{首都|しゅと}‿において {開|ひら}かれます。",
+          "meaning": {
+            "en": "The conference will be held in the capital.",
+            "ja": "国際的な会議のニュースです",
+            "ms": "Persidangan akan diadakan di ibu negara."
+          }
+        },
+        {
+          "text": "{現代|げんだい}‿において、インターネット‿は {大切|たいせつ}‿な ものです。",
+          "meaning": {
+            "en": "In the present day, the internet matters a great deal.",
+            "ja": "作文の最初の文です",
+            "ms": "Pada zaman moden, internet amat penting."
+          }
+        },
+        {
+          "text": "{災害|さいがい}‿において、{最|もっと}も {大切|たいせつ}‿なのは {命|いのち}‿です。",
+          "meaning": {
+            "en": "In a disaster, what matters most is life.",
+            "ja": "訓練のあいさつです",
+            "ms": "Dalam bencana, yang paling penting ialah nyawa."
+          }
+        },
+        {
+          "text": "{都市|とし}‿における {生活|せいかつ}‿は、{便利|べんり}‿ですが、{忙|いそが}しい‿です。",
+          "meaning": {
+            "en": "Life in the city is convenient but busy.",
+            "ja": "都市と地方を比べます",
+            "ms": "Kehidupan di bandar mudah tetapi sibuk."
+          }
+        },
+        {
+          "text": "{学校|がっこう}‿における {訓練|くんれん}‿は、{年|ねん}‿に {2回|にかい}‿です。",
+          "meaning": {
+            "en": "Drills at school are held twice a year.",
+            "ja": "市の説明です",
+            "ms": "Latihan di sekolah diadakan dua kali setahun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f04",
+      "pattern": "___により、___。/ ___による ___",
+      "sentences": [
+        {
+          "text": "{大雨|おおあめ}‿により、{電車|でんしゃ}‿が {止|と}まりました。",
+          "meaning": {
+            "en": "Trains stopped because of heavy rain.",
+            "ja": "朝のニュースです",
+            "ms": "Tren terhenti akibat hujan lebat."
+          }
+        },
+        {
+          "text": "{停電|ていでん}‿により、{信号|しんごう}‿が {消|き}えました。",
+          "meaning": {
+            "en": "The traffic lights went out because of a power cut.",
+            "ja": "事故の原因です",
+            "ms": "Lampu isyarat terpadam akibat gangguan elektrik."
+          }
+        },
+        {
+          "text": "{台風|たいふう}‿による {被害|ひがい}‿が {広|ひろ}がって います。",
+          "meaning": {
+            "en": "Damage from the typhoon is spreading.",
+            "ja": "全国のニュースです",
+            "ms": "Kerosakan akibat taufan semakin meluas."
+          }
+        },
+        {
+          "text": "{事故|じこ}‿による けが{人|にん}‿は、いませんでした。",
+          "meaning": {
+            "en": "Nobody was hurt in the accident.",
+            "ja": "警察の発表です",
+            "ms": "Tiada yang cedera dalam kemalangan itu."
+          }
+        },
+        {
+          "text": "{選挙|せんきょ}‿により、{新|あたら}しい {市|し}{長|ちょう}‿が {決|き}まりました。",
+          "meaning": {
+            "en": "The election has given us a new mayor.",
+            "ja": "地方の新聞です",
+            "ms": "Datuk bandar baharu dipilih melalui pilihan raya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f05",
+      "pattern": "___に{対|たい}して、___。/ ___に{対|たい}する ___",
+      "sentences": [
+        {
+          "text": "{市|し}‿は、{政府|せいふ}‿に{対|たい}して {支援|しえん}‿を {求|もと}めました。",
+          "meaning": {
+            "en": "The city asked the government for support.",
+            "ja": "洪水の後です",
+            "ms": "Pihak bandar raya meminta bantuan daripada kerajaan."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿に{対|たい}して、{失礼|しつれい}‿な こと‿を {言|い}って‿は いけません。",
+          "meaning": {
+            "en": "You mustn't be rude to customers.",
+            "ja": "新人に教えます",
+            "ms": "Jangan bersikap kasar terhadap pelanggan."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {制度|せいど}‿に{対|たい}して、{反対|はんたい}‿の {声|こえ}‿が {上|あ}がりました。",
+          "meaning": {
+            "en": "Voices were raised against the new system.",
+            "ja": "国会のニュースです",
+            "ms": "Ada suara yang membantah sistem baharu itu."
+          }
+        },
+        {
+          "text": "{質問|しつもん}‿に{対|たい}する {答|こた}え‿は、ありませんでした。",
+          "meaning": {
+            "en": "There was no answer to the question.",
+            "ja": "記者が書いています",
+            "ms": "Tiada jawapan kepada soalan itu."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿に{対|たい}する {暴力|ぼうりょく}‿を なくしましょう。",
+          "meaning": {
+            "en": "Let us put an end to violence against children.",
+            "ja": "ポスターの言葉です",
+            "ms": "Marilah kita hapuskan keganasan terhadap kanak-kanak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f06",
+      "pattern": "___という ことです。/ ___との ことです。",
+      "sentences": [
+        {
+          "text": "{列車|れっしゃ}‿は、{夕方|ゆうがた}‿まで {動|うご}かないという ことです。",
+          "meaning": {
+            "en": "It is said that the trains won't run until evening.",
+            "ja": "駅で聞いたことを伝えます",
+            "ms": "Dikatakan kereta api tidak bergerak sehingga petang."
+          }
+        },
+        {
+          "text": "けが{人|にん}‿は いないという ことです。",
+          "meaning": {
+            "en": "The word is that nobody was hurt.",
+            "ja": "事故のニュースを伝えます",
+            "ms": "Dikatakan tiada yang cedera."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿は {無事|ぶじ}‿だとの ことです。",
+          "meaning": {
+            "en": "I am told that Kimura-san is safe.",
+            "ja": "会社に報告します",
+            "ms": "Dimaklumkan bahawa Kimura-san selamat."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿は {本日|ほんじつ} {休|やす}むとの ことです。",
+          "meaning": {
+            "en": "I am told the manager is off today.",
+            "ja": "電話の内容を伝えます",
+            "ms": "Dimaklumkan bahawa pengurus bercuti hari ini."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿は {中止|ちゅうし}との ことです。",
+          "meaning": {
+            "en": "Word is that the meeting is off.",
+            "ja": "メールを読んで伝えます",
+            "ms": "Dimaklumkan bahawa mesyuarat dibatalkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f07",
+      "pattern": "___し、___。/ ___り、___。",
+      "sentences": [
+        {
+          "text": "{川|かわ}‿の {水|みず}‿が {増|ふ}え、{道路|どうろ}‿が {通|とお}れなく なりました。",
+          "meaning": {
+            "en": "The river rose, and the road could not be used.",
+            "ja": "洪水の記事です",
+            "ms": "Air sungai naik dan jalan tidak dapat dilalui."
+          }
+        },
+        {
+          "text": "{犯人|はんにん}‿は {窓|まど}‿から {入|はい}り、お{金|かね}‿を {盗|ぬす}みました。",
+          "meaning": {
+            "en": "The culprit got in through a window and stole money.",
+            "ja": "事件の記事です",
+            "ms": "Penjenayah masuk melalui tingkap dan mencuri wang."
+          }
+        },
+        {
+          "text": "{町|まち}‿は {電気|でんき}‿が {止|と}まり、{水|みず}‿も {出|で}ません。",
+          "meaning": {
+            "en": "The power is off in the town, and there's no water either.",
+            "ja": "停電と断水の記事です",
+            "ms": "Elektrik terputus di bandar dan air pun tiada."
+          }
+        },
+        {
+          "text": "{警察|けいさつ}‿は {男性|だんせい}‿を {逮捕|たいほ}し、{話|はなし}‿を {聞|き}いて います。",
+          "meaning": {
+            "en": "The police have arrested a man and are questioning him.",
+            "ja": "昨日の事件の記事です",
+            "ms": "Polis menahan seorang lelaki dan sedang menyoalnya."
+          }
+        },
+        {
+          "text": "{記者|きしゃ}‿は {現場|げんば}‿へ {行|い}き、{写真|しゃしん}‿を {撮|と}りました。",
+          "meaning": {
+            "en": "The reporter went to the scene and took photographs.",
+            "ja": "取材の話です",
+            "ms": "Wartawan pergi ke tempat kejadian dan mengambil gambar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c29-f08",
+      "pattern": "___ては なりません。/ ___ほか ありません。",
+      "sentences": [
+        {
+          "text": "この {災害|さいがい}‿を、{忘|わす}れて‿は なりません。",
+          "meaning": {
+            "en": "We must not forget this disaster.",
+            "ja": "十年後のあいさつです",
+            "ms": "Kita tidak boleh melupakan bencana ini."
+          }
+        },
+        {
+          "text": "うわさ‿を、そのまま {広|ひろ}めて‿は なりません。",
+          "meaning": {
+            "en": "One must not pass a rumour on as it is.",
+            "ja": "新聞が教えています",
+            "ms": "Khabar angin tidak boleh disebarkan begitu sahaja."
+          }
+        },
+        {
+          "text": "{人|ひと}‿に{対|たい}して、{暴力|ぼうりょく}‿を {使|つか}って‿は なりません。",
+          "meaning": {
+            "en": "One must not use violence against others.",
+            "ja": "学校で先生が話します",
+            "ms": "Kita tidak boleh menggunakan keganasan terhadap orang lain."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が {動|うご}かない‿ので、{歩|ある}いて {帰|かえ}る ほか ありません。",
+          "meaning": {
+            "en": "The trains aren't running, so there's nothing for it but to walk home.",
+            "ja": "停電の夜です",
+            "ms": "Tren tidak bergerak, jadi terpaksa berjalan kaki pulang."
+          }
+        },
+        {
+          "text": "{屋根|やね}‿の {上|うえ}‿で、{救助|きゅうじょ}‿を {待|ま}つ ほか ありませんでした。",
+          "meaning": {
+            "en": "All we could do was wait on the roof to be rescued.",
+            "ja": "洪水の後で話します",
+            "ms": "Kami hanya mampu menunggu diselamatkan di atas bumbung."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Is it true?",
+      "ja": "本当ですか",
+      "ms": "Betulkah?"
+    },
+    "lines": [
+      {
+        "id": "ja-c29-s01",
+        "speaker": "ファラ",
+        "text": "{佐藤|さとう}さん、{聞|き}きました‿か。{中央|ちゅうおう}{駅|えき}‿で {爆発|ばくはつ}‿が あったそうです‿よ。",
+        "meaning": {
+          "en": "Sato-san, have you heard? They say there was an explosion at Central Station.",
+          "ms": "Sato-san, dah dengar? Katanya ada letupan di Stesen Pusat."
+        }
+      },
+      {
+        "id": "ja-c29-s02",
+        "speaker": "{佐藤|さとう}",
+        "text": "{本当|ほんとう}‿ですか。だれ‿から {聞|き}いた‿んですか。",
+        "meaning": {
+          "en": "Really? Who did you hear it from?",
+          "ms": "Betulkah? Dengar daripada siapa?"
+        },
+        "wrong": [
+          {
+            "text": "{本当|ほんとう}‿ですか。だれ‿に {襲|おそ}った‿んですか。",
+            "why": {
+              "en": "{襲|おそ}う is to attack.",
+              "ja": "「襲う」は、急に来て、ひどいことをすることです。",
+              "ms": "{襲|おそ}う bermaksud menyerang."
+            }
+          },
+          {
+            "text": "それ‿は よかった‿ですね。",
+            "why": {
+              "en": "An explosion is not good news.",
+              "ja": "爆発は、いいニュースではありません。",
+              "ms": "Letupan bukan berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s03",
+        "speaker": "ファラ",
+        "text": "{友|とも}だち‿の {投稿|とうこう}‿です。けが{人|にん}‿も {大勢|おおぜい} いるという ことです。{写真|しゃしん}‿も {載|の}って います。",
+        "meaning": {
+          "en": "From a friend's post. It says many people are hurt. There's a photo too.",
+          "ms": "Daripada hantaran kawan. Katanya ramai yang cedera. Gambar pun ada."
+        },
+        "wrong": [
+          {
+            "text": "けが{人|にん}‿も {大勢|おおぜい} いる ほか ありません。",
+            "why": {
+              "en": "ほか ありません is “no choice but to”.",
+              "ja": "「ほかありません」は、それしかできないときです。",
+              "ms": "ほか ありません bermaksud tiada pilihan lain."
+            }
+          },
+          {
+            "text": "{友|とも}だち‿の {投稿|とうこう}‿です。わたし‿が {現場|げんば}‿で {見|み}ました。",
+            "why": {
+              "en": "A friend posted it. Farah was not there.",
+              "ja": "ファラさんは、現場にいませんでした。",
+              "ms": "Farah tiada di tempat kejadian."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s04",
+        "speaker": "{佐藤|さとう}",
+        "text": "ちょっと {待|ま}って ください。ニュース‿では、{何|なに}‿も {言|い}って いません‿よ。{駅|えき}‿の {公式|こうしき}‿の アプリ‿にも、{載|の}って いません。",
+        "meaning": {
+          "en": "Just a moment. There's nothing on the news. It isn't on the station's official app either.",
+          "ms": "Sekejap. Berita tak sebut apa-apa pun. Dalam aplikasi rasmi stesen pun tiada."
+        },
+        "wrong": [
+          {
+            "text": "{駅|えき}‿の {緊急|きんきゅう}‿の うわさ‿にも、{載|の}って いません。",
+            "why": {
+              "en": "A rumour is just what we are checking. Look at an official source.",
+              "ja": "確かめるのは、公式の情報です。",
+              "ms": "Yang perlu disemak ialah sumber rasmi."
+            }
+          },
+          {
+            "text": "ちょっと {待|ま}って ください。すぐ‿に {広|ひろ}めましょう。",
+            "why": {
+              "en": "He wants to check first.",
+              "ja": "佐藤さんは、まず確かめたいです。",
+              "ms": "Dia mahu menyemak dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s05",
+        "speaker": "ファラ",
+        "text": "でも、この {写真|しゃしん}、{火|ひ}‿が {見|み}えます‿よ。{消防車|しょうぼうしゃ}‿も {来|き}て います。",
+        "meaning": {
+          "en": "But look at this photo, you can see flames. There are fire engines too.",
+          "ms": "Tapi tengok gambar ini, nampak api. Bomba pun ada."
+        },
+        "wrong": [
+          {
+            "text": "でも、この {写真|しゃしん}、{選挙|せんきょ}‿が {見|み}えます‿よ。",
+            "why": {
+              "en": "{選挙|せんきょ} is an election.",
+              "ja": "「選挙」は、人を選ぶことです。",
+              "ms": "{選挙|せんきょ} ialah pilihan raya."
+            }
+          },
+          {
+            "text": "でも、{消防車|しょうぼうしゃ}‿に{対|たい}して {来|き}て います。",
+            "why": {
+              "en": "The fire engines come: {消防車|しょうぼうしゃ}も {来|き}て います.",
+              "ja": "来たのは消防車です。「も」を使います。",
+              "ms": "Yang datang ialah kereta bomba."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s06",
+        "speaker": "{佐藤|さとう}",
+        "text": "{検索|けんさく}して みましょう。ああ、これ‿は {昨年|さくねん}‿の {写真|しゃしん}‿ですね。{外国|がいこく}‿の {工場|こうじょう}‿の {火災|かさい}‿です。{駅|えき}‿とは {無関係|むかんけい}‿です。",
+        "meaning": {
+          "en": "Let's do a search. Ah, this photo is from last year. It's a factory fire abroad. It has nothing to do with the station.",
+          "ms": "Mari kita cari. Oh, ini gambar tahun lepas. Kebakaran kilang di luar negara. Tiada kaitan dengan stesen."
+        },
+        "wrong": [
+          {
+            "text": "これ‿は {直前|ちょくぜん}‿の {写真|しゃしん}‿ですね。",
+            "why": {
+              "en": "{直前|ちょくぜん} is just before. The photo is a year old.",
+              "ja": "「直前」は、すぐ前です。写真は一年前です。",
+              "ms": "{直前|ちょくぜん} bermaksud sejurus sebelum."
+            }
+          },
+          {
+            "text": "{駅|えき}‿の {中心|ちゅうしん}‿です。",
+            "why": {
+              "en": "The photo is of another country.",
+              "ja": "写真は、外国の工場です。",
+              "ms": "Gambar itu di negara lain."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s07",
+        "speaker": "ファラ",
+        "text": "そんな。もう {十|じゅう}{人|ひと}‿に {送|おく}って しまいました。どう すれば いい‿ですか。",
+        "meaning": {
+          "en": "Oh no. I've already sent it to ten people. What should I do?",
+          "ms": "Alamak. Saya sudah hantar kepada sepuluh orang. Apa patut saya buat?"
+        },
+        "wrong": [
+          {
+            "text": "そんな。もう {十|じゅう}{人|ひと}‿に {逮捕|たいほ}されて しまいました。",
+            "why": {
+              "en": "{逮捕|たいほ} is an arrest.",
+              "ja": "「逮捕」は、警察が捕まえることです。",
+              "ms": "{逮捕|たいほ} ialah tangkapan polis."
+            }
+          },
+          {
+            "text": "そんな。もう {十|じゅう}{人|ひと}‿に {送|おく}って‿は なりません。",
+            "why": {
+              "en": "It is already done: {送|おく}って しまいました.",
+              "ja": "もう終わったことです。",
+              "ms": "Sudah terlanjur: {送|おく}って しまいました."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s08",
+        "speaker": "{佐藤|さとう}",
+        "text": "「{事実|じじつ}‿では ありませんでした」と、すぐ‿に {知|し}らせる ほか ありません‿ね。",
+        "meaning": {
+          "en": "There's nothing for it but to tell them at once, “It wasn't true.”",
+          "ms": "Tiada cara lain, beritahu mereka segera, “Itu tidak benar.”"
+        },
+        "wrong": [
+          {
+            "text": "「{事実|じじつ}‿でした」と、もっと {広|ひろ}める ほか ありません‿ね。",
+            "why": {
+              "en": "It was not true.",
+              "ja": "事実ではありませんでした。",
+              "ms": "Ia tidak benar."
+            }
+          },
+          {
+            "text": "すぐ‿に {知|し}らせて‿は なりません‿ね。",
+            "why": {
+              "en": "That forbids telling them.",
+              "ja": "「てはなりません」は、だめだという意味です。",
+              "ms": "Itu melarang memberitahu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s09",
+        "speaker": "ファラ",
+        "text": "はい。{確|たし}かめないで {広|ひろ}めて‿は ならない‿と、{先生|せんせい}‿にも {言|い}われて いた‿のに。{恥|は}ずかしい‿です。",
+        "meaning": {
+          "en": "Yes. And my teacher did tell us never to spread things without checking. I'm ashamed.",
+          "ms": "Ya. Padahal cikgu pun pernah pesan jangan sebarkan tanpa menyemak. Malunya."
+        },
+        "wrong": [
+          {
+            "text": "{確|たし}かめて {広|ひろ}めて‿は ならない‿と、{言|い}われて いた‿のに。",
+            "why": {
+              "en": "Checked news may be shared. It is without checking: {確|たし}かめないで.",
+              "ja": "「確かめないで」がだめなのです。",
+              "ms": "Yang dilarang ialah tanpa menyemak."
+            }
+          },
+          {
+            "text": "うれしい‿です。",
+            "why": {
+              "en": "She is ashamed, not glad.",
+              "ja": "ファラさんは恥ずかしいのです。",
+              "ms": "Dia malu, bukan gembira."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s10",
+        "speaker": "{佐藤|さとう}",
+        "text": "{大丈夫|だいじょうぶ}。だれ‿が、いつ {書|か}いた {情報|じょうほう}‿か。それ‿を {見|み}る‿ように すれば いい‿んですよ。",
+        "meaning": {
+          "en": "Never mind. Who wrote it, and when? Just make a point of looking at that.",
+          "ms": "Tak apa. Siapa yang tulis dan bila? Biasakan diri melihat perkara itu."
+        },
+        "wrong": [
+          {
+            "text": "{大丈夫|だいじょうぶ}。{写真|しゃしん}‿が あれば、すべて {事実|じじつ}‿です。",
+            "why": {
+              "en": "This photo was real, and the story was not.",
+              "ja": "写真があっても、事実とは言えません。",
+              "ms": "Gambar itu betul, tetapi ceritanya tidak."
+            }
+          },
+          {
+            "text": "それ‿を {見|み}ない‿ように すれば いい‿んですよ。",
+            "why": {
+              "en": "He means do look.",
+              "ja": "見ることが大切です。",
+              "ms": "Maksudnya, perlu melihat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s11",
+        "speaker": "ファラ",
+        "text": "そう します。あ、{駅|えき}‿から {通知|つうち}‿です。「{信号|しんごう}‿の {故障|こしょう}‿により、{列車|れっしゃ}‿が {遅|おく}れて います」との ことです。",
+        "meaning": {
+          "en": "I will. Oh, a notice from the station. It says, “Trains are delayed because of a signal failure.”",
+          "ms": "Baik. Eh, ada pemberitahuan daripada stesen. Katanya, “Kereta api lewat akibat kerosakan isyarat.”"
+        },
+        "wrong": [
+          {
+            "text": "{信号|しんごう}‿の {故障|こしょう}‿において、{列車|れっしゃ}‿が {遅|おく}れて います。",
+            "why": {
+              "en": "A cause is により.",
+              "ja": "原因は「により」です。",
+              "ms": "Punca ialah により."
+            }
+          },
+          {
+            "text": "{信号|しんごう}‿の {故障|こしょう}‿に{対|たい}して、{列車|れっしゃ}‿が {遅|おく}れて います。",
+            "why": {
+              "en": "に{対|たい}して is towards or against.",
+              "ja": "「に対して」は、相手を表します。",
+              "ms": "に{対|たい}して bermaksud terhadap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c29-s12",
+        "speaker": "{佐藤|さとう}",
+        "text": "それ‿は {公式|こうしき}‿ですから、{事実|じじつ}‿ですね。{今日|きょう}‿は バス‿で {帰|かえ}る ほか ありません。",
+        "meaning": {
+          "en": "That one is official, so it's a fact. We'll have to go home by bus today.",
+          "ms": "Yang itu rasmi, jadi fakta. Hari ini terpaksalah balik naik bas."
+        },
+        "wrong": [
+          {
+            "text": "それ‿は {投稿|とうこう}‿ですから、{事実|じじつ}‿ですね。",
+            "why": {
+              "en": "A post is not proof.",
+              "ja": "投稿だけでは、証拠になりません。",
+              "ms": "Hantaran bukan bukti."
+            }
+          },
+          {
+            "text": "{今日|きょう}‿は {列車|れっしゃ}‿で {帰|かえ}る ほか ありません。",
+            "why": {
+              "en": "The trains are what is late.",
+              "ja": "遅れているのは列車です。",
+              "ms": "Yang lewat ialah kereta api."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c29-002",
+      "ja-c29-004",
+      "ja-c29-018",
+      "ja-c29-023",
+      "ja-c29-024",
+      "ja-c29-028",
+      "ja-c29-029",
+      "ja-c29-032",
+      "ja-c29-033",
+      "ja-c29-042",
+      "ja-c29-045",
+      "ja-c29-048",
+      "ja-c29-049",
+      "ja-c29-056",
+      "ja-c29-061",
+      "ja-c29-062",
+      "ja-c29-065",
+      "ja-c29-069",
+      "ja-c29-073",
+      "ja-c29-074",
+      "ja-c29-077",
+      "ja-c29-084",
+      "ja-c29-088",
+      "ja-c29-094",
+      "ja-c29-095",
+      "ja-c29-098",
+      "ja-c29-102",
+      "ja-c29-113",
+      "ja-c29-122",
+      "ja-c29-124",
+      "ja-c29-125",
+      "ja-c29-126",
+      "ja-c29-127"
+    ],
+    "patterns": [
+      "ja-c29-f01",
+      "ja-c29-f02",
+      "ja-c29-f03",
+      "ja-c29-f04",
+      "ja-c29-f05",
+      "ja-c29-f07"
+    ]
+  }
+}

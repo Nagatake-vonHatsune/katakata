@@ -85,7 +85,7 @@ describe('pointer parser (src/core/pointers.mjs, shared with the content check)'
     expect(bad('#/ja/latihan/c03/a', 'ja')).toBe(false);
     expect(bad('#/ja/sedia/9', 'en')).toBe(true);
     expect(bad('#/ja/sedia/18', 'ja')).toBe(false);
-    expect(bad('#/ja/sedia/19', 'ja')).toBe(true);
+    expect(bad('#/ja/sedia/55', 'ja')).toBe(true);
     expect(bad('#/ja/latihan/c03/d', 'ja')).toBe(true);
     expect(bad('#/en/sedia/9', 'ja')).toBe(true);
     // Lanjutan (Sam, 12 Dec 2026, «Add the links»): the two trainers, a set or a part, Malay rungs only
@@ -273,7 +273,8 @@ describe('every concept renders, in every interface language', () => {
     expect(ja('greetings-self', true)!.rungs[0].lines[0]).toMatchObject({ app: 'ja/sedia/1', label: '🇯🇵 日本語 · Chapter 1 · はじめまして' });
     expect(ja('place-direction', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/latihan/c07/b']);
     // The passive and register are on the Japanese ladders since the question sets (Sam, 24 Dec 2026: «Link them»); mishaps came with chapters 12 and 16, the passive's A2 with 16 («Add both»).
-    expect(ja('passive', true)!.rungs.map((r) => r.lines.map((l) => l.ptr).join())).toEqual(['', '#/ja/latihan/c16/b', 'focus:ja-passive@2', 'focus:ja-passive@3', 'focus:ja-passive@4']);
+    // Chapters from 19 on add theirs at B1 and above («yes both too», 29 Dec 2026).
+    expect(ja('passive', true)!.rungs.map((r) => r.lines.map((l) => l.ptr).filter((p) => !/\/c(19|[2-5]\d)\//.test(p)).join())).toEqual(['', '#/ja/latihan/c16/b', 'focus:ja-passive@2', 'focus:ja-passive@3', 'focus:ja-passive@4']);
     expect(ja('mishaps-apology', false)).toBeUndefined();
     expect(ja('mishaps-apology', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/sedia/12', 'ja/latihan/c12/c', 'ja/sedia/16']);
     const item = (open: boolean) => conceptIndex('en', (c) => c === 'ms' || c === 'en' || open).find((c) => c.id === 'greetings-self')!;
