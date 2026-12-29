@@ -14,6 +14,7 @@ import type { KelasPack } from '../core/types';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
 import { meaning } from './bacaan';
+import { againClass, homeButton, nextCard } from './next';
 import { topBar } from './widgets';
 
 type Go = (r: string) => void;
@@ -178,6 +179,7 @@ function sentences(root: HTMLElement, go: Go, ch: KelasPack): void {
 }
 
 function finish(root: HTMLElement, go: Go, ch: KelasPack, again: () => void, extra: Array<HTMLElement | null> = []): void {
+  const onward = nextCard(go, { kind: 'speak', id: `speak:${ch.chapter}`, chapter: ch.chapter });
   mount(
     root,
     h(
@@ -185,7 +187,8 @@ function finish(root: HTMLElement, go: Go, ch: KelasPack, again: () => void, ext
       { class: 'screen summary cakap cakap-end' },
       topBar('🎙️ ' + t('cakap.title'), () => go(`cakap/${ch.chapter}`)),
       h('p', { class: 'center cakap-bravo' }, '👏 ' + t('cakap.done')),
-      h('div', { class: 'stack' }, extra, button(t('cakap.again'), again, 'btn btn-primary btn-wide cakap-again'), button('🎙️ ' + t('cakap.other'), () => go('cakap'), 'btn btn-wide'), button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide')),
+      onward,
+      h('div', { class: 'stack' }, extra, button(t('cakap.again'), again, againClass(!onward, 'cakap-again')), button('🎙️ ' + t('cakap.other'), () => go('cakap'), 'btn btn-wide'), homeButton(go)),
       h('p', { class: 'small muted' }, '🔒 ' + t('cakap.private')),
     ),
   );

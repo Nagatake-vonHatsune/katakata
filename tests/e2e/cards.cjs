@@ -195,7 +195,7 @@ async function playRound(page) {
   // those are wrong depends on the word pool.
   await page.click('.btn-dontknow');
   await playRound(page);
-  await page.click('.summary .btn-primary');
+  await page.click('.summary .sum-home');
   await page.waitForSelector('.home');
   const aikoLive = await readKey(page, 'state');
   // The card starts with one logged mistake, so more than one means the round added to Aiko's log.

@@ -14,6 +14,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
+import { againClass, homeButton, leads, partButton } from './next';
 import { topBar } from './widgets';
 
 const canSpeak = () => typeof speechSynthesis !== 'undefined';
@@ -144,6 +145,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: MajmukSet): 
   };
   const summary = () => {
     const nx = MAJMUK_SETS[MAJMUK_SETS.indexOf(set) + 1];
+    const main = leads(right, qs.length);
     mount(
       root,
       h(
@@ -154,9 +156,10 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: MajmukSet): 
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, set), 'btn btn-primary btn-wide'),
-          nx ? button(t('simp.next', { s: SET_MS[nx] }), () => go(`lanjut/majmuk/${nx}`), 'btn btn-ghost btn-wide majmuk-next-set') : null,
+          partButton(nx ? t('simp.next', { s: SET_MS[nx] }) : t('next.on_to', { s: t('tahap3.title') }), () => go(nx ? `lanjut/majmuk/${nx}` : 'tahap3'), main, nx ? 'majmuk-next-set' : 'next-on'),
+          button(t('nm.again'), () => playRound(root, go, set), againClass(!main)),
           button(t('simp.back'), () => go('lanjut/majmuk'), 'btn btn-ghost btn-wide'),
+          homeButton(go),
         ),
       ),
     );

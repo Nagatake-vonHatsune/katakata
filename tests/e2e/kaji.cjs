@@ -155,7 +155,7 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     await page.click('.kaji-start');
     const turns = await play(page);
     assert(turns >= 10, `mixed practice has ${turns} steps`);
-    await page.locator('.summary .btn-primary').last().click();
+    await page.locator('.summary .sum-home').last().click();
     await page.waitForSelector('.screen.kaji[data-stretch="1-3"]');
     assert(page.url().endsWith('#/kaji/1-3'), 'the practice ends back on the block');
     const mid = await readState(page);

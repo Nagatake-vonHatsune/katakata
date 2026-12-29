@@ -114,7 +114,7 @@ async function coverGrammar(ref: string, n: number): Promise<void> {
 }
 
 const SESSION: Record<string, [ActivityKind, string]> = {
-  today: ['practice', 'home.today'], sedia: ['words', 'mode.sedia'], ulang: ['review', 'mode.ulang'], kad: ['game', 'game.kad.name'], cari: ['game', 'game.cari.name'], susun: ['patterns', 'game.susun.name'],
+  today: ['practice', 'home.today'], sedia: ['words', 'mode.sedia'], kata: ['words', 'mode.sedia'], ulang: ['review', 'mode.ulang'], kad: ['game', 'game.kad.name'], cari: ['game', 'game.cari.name'], susun: ['patterns', 'game.susun.name'],
   dialogue: ['dialogue', 'teach.act.dialogue'], stretch: ['words', 'stretch.title'], kaji: ['review', 'mode.kaji'],
 };
 /** A practice session on the ordinary screens. */

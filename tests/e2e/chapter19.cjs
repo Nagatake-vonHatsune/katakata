@@ -137,7 +137,7 @@ async function fits(page, what) {
       }
       await page.waitForSelector('.summary .dialogue-result.passed');
       assert(true, 'the dialogue plays to the end');
-      await page.click('.summary .btn-primary');
+      await page.click('.summary .sum-home');
       await page.waitForSelector('.home');
 
       // The drill steps, their cards and a round of each.

@@ -9,6 +9,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { classAnswer } from '../core/classlog';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
+import { againClass, homeButton, nextCard, passOn } from './next';
 import { topBar } from './widgets';
 
 type Go = (r: string) => void;
@@ -165,6 +166,8 @@ function play(root: HTMLElement, go: Go): void {
 
   const done = (): void => {
     const n = list.length;
+    const good = passOn(paid + counters, n * 2);
+    const onward = nextCard(go, { kind: 'kedai' }, { quiet: !good });
     mount(
       root,
       h(
@@ -180,7 +183,8 @@ function play(root: HTMLElement, go: Go): void {
           h('h2', { class: 'h3' }, t('kedai.receipt')),
           h('ul', { class: 'word-list compact kedai-receipt' }, list.map((p) => h('li', null, h('span', { 'aria-hidden': 'true' }, p.item.pic + ' '), h('span', { lang: course }, p.order), ' ', h('b', null, showMoney(p.cents, shop))))),
         ),
-        h('div', { class: 'stack' }, button(t('kedai.again'), () => play(root, go), 'btn btn-primary btn-wide kedai-again'), button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('kedai.again'), () => play(root, go), againClass(!onward || !good, 'kedai-again')), homeButton(go)),
         h('p', { class: 'small muted' }, t('bacaan.practice_only')),
       ),
     );
