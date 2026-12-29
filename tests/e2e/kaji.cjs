@@ -220,7 +220,8 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     assert(page.url().endsWith('#/semak'), 'the address is plain again');
     assert((await page.$$('.semak-hs [data-hs]')).length === 2 && /3 more/.test(await page.textContent('.semak-hs')), 'two ideas have their names, the rest are counted');
     assert((await page.getAttribute('.semak-hs [data-hs="ms.ms-change.pairs"] a', 'href')).startsWith('https://hanashishou.vonhatsune.workers.dev/#/focus/ms-change?mode=mix&topic=pairs&target=ms&from=katakata&back='), 'each opens a round on its topic');
-    assert(!(await page.$('.semak-hs-how')) && (await page.$$('.semak-list [data-concept]')).length > 0, 'the ideas missed here are on the same page');
+    // Missed here: due now, or coming up when the same idea was answered right again in the tests above.
+    assert(!(await page.$('.semak-hs-how')) && (await page.$$('.semak-item[data-concept]')).length > 0, 'the ideas missed here are on the same page');
     assert(await fits(page), 'the list is no wider than the phone');
     await shot('one-list');
     assert((await readState(page)).hs.ideas.length === 2, 'the list is kept with the learner');
