@@ -2,6 +2,7 @@
 // teacher mode on. Teacher mode on: the switch opens English; its Home has English chapters and none of the Malay trainers; chapter 1's
 // screens show in Japanese, Malay and English; the prep session, the dialogue (a wrong reply says why) and the reading work, and
 // progress lands on English cards only; a class run saves nothing; back on Malay the learner's Malay words are as they were.
+// The ⚡ stages open on the course's flames and play through.
 // Screenshots at 390×844 go to docs/english/ (or ENGLISH_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/english.cjs
 const { chromium } = require('playwright');
@@ -250,6 +251,84 @@ async function fits(page, what) {
       assert(page.url().endsWith(`#/en/bacaan/${n}/2`) && !/[{}]/.test(await page.locator('.screen.bacaan').innerText()), `chapter ${n}: Text 2 opens with every slot filled`);
       await fits(page, `chapter ${n}, the second reading`);
     }
+    await seed(page, 'ms', TEACHER);
+
+    // The ⚡ stage (Sam, 29 Dec 2026), as a student: closed until every flame is lit, then a run with new words, a sentence with an extra tile and
+    // three replies, saved under the English chapter; the whole dialogue passes on right replies; every stage opens and fits.
+    const X = fs.readdirSync(path.join(__dirname, '..', '..', 'content', 'en', 'stretch')).filter((f) => /^x\d\d\.json$/.test(f)).sort();
+    const stages = X.map((f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'stretch', f), 'utf8')));
+    const x03 = stages.find((x) => x.chapter === 3);
+    await seed(page, 'ja', STUDENT);
+    await page.goto(BASE + '#/en/sedia/3/x');
+    await page.waitForSelector('.stretch-screen');
+    assert((await page.locator('.btn-stretch').count()) === 0, '⚡ 3 is closed until every 🔥 is lit');
+    const lit = await readState(page);
+    lit.profile.course = 'en';
+    lit.stamps = stages.flatMap((x) => ['ready', 'dialogue', 'chapter'].map((kind) => ({ id: `st-${kind}-${x.chapter}`, kind, date: '2026-12-20', chapter: x.chapter, course: 'en' })));
+    await write(page, lit, STUDENT);
+    await page.goto(BASE + '#/en');
+    await page.reload();
+    for (const x of stages) {
+      await page.goto(BASE + `#/en/sedia/${x.chapter}/x`);
+      await page.waitForFunction((n) => document.querySelector('.stretch-screen .btn-stretch') && document.querySelector('.topbar-title').textContent.trim() === `${n} ⚡`, x.chapter);
+      assert((await page.locator('.word-list.compact li').count()) === x.cards.length, `⚡ ${x.chapter} is open with ${x.cards.length} extra words`);
+      await fits(page, `⚡ ${x.chapter}`);
+    }
+    await page.goto(BASE + '#/en/sedia/3/x');
+    await page.waitForFunction(() => document.querySelector('.topbar-title').textContent.trim() === '3 ⚡');
+    await shot(page, 'stretch-3-ja');
+    await page.click('.btn-stretch');
+    const did = { built: 0, replied: 0 };
+    for (let i = 0; i < 120 && !(await page.locator('.summary').count()); i++) {
+      const body = page.locator('.step-body');
+      await body.waitFor();
+      if (await body.locator('.opt-reply').count()) {
+        if (!did.replied++) await shot(page, 'stretch-3-reply-ja');
+        await body.locator('.opt-reply[data-right="1"]').click();
+      } else if (await body.locator('.opt').count()) {
+        await body.locator('.opt').first().click();
+      } else if (await body.locator('.tiles-bank').count()) {
+        const bank = (await body.locator('.tiles-bank .tile').allInnerTexts()).sort().join('|');
+        const all = x03.patterns.flatMap((p) => p.sentences.map((v) => ({ text: v.text, decoys: p.decoys })));
+        const v = all.find((v) => [...v.text.split(/\s+/), ...v.decoys].sort().join('|') === bank);
+        if (v) {
+          if (!did.built++) await shot(page, 'stretch-3-build-ja');
+          for (const w of v.text.split(/\s+/)) {
+            const tiles = await body.locator('.tiles-bank .tile').allInnerTexts();
+            await body.locator('.tiles-bank .tile').nth(tiles.indexOf(w)).click();
+          }
+          await body.locator('.susun-check').click();
+          await body.locator('.feedback.ok').waitFor();
+        } else {
+          while (await body.locator('.tiles-bank .tile').count()) await body.locator('.tiles-bank .tile').first().click();
+          await body.locator('.susun-check').click();
+        }
+      } else if (await body.locator('.kad-show').count()) {
+        await body.locator('.kad-show').click();
+        await body.locator('.rate-row button').last().click();
+        continue;
+      }
+      await fits(page, '⚡ 3, a step');
+      await page.locator('.btn-next').click();
+    }
+    await page.waitForSelector('.summary');
+    assert(did.built >= 2 && did.replied === 3, `the ⚡ 3 run built sentences with an extra tile and asked three replies (${JSON.stringify(did)})`);
+    await page.waitForTimeout(500);
+    const ran = await readState(page);
+    assert(Object.keys(ran.srs).filter((id) => id.startsWith('en-x03-')).length >= 8, 'its new words are scheduled for the English course');
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
+    await page.goto(BASE + '#/en/sedia/3/x');
+    await page.click('.stretch-outline');
+    for (let i = 0; i < x03.dialogue.lines.filter((l) => l.wrong).length; i++) {
+      await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
+      await page.locator('.btn-next').click();
+    }
+    await page.waitForSelector('.summary .dialogue-result.passed');
+    await page.waitForTimeout(500);
+    assert((await readState(page)).dialogues['en:x03'].plays === 1, 'the ⚡ dialogue is kept for the English chapter 3');
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
     await seed(page, 'ms', TEACHER);
 
     // The drills: a pack for every chapter, every step played once on right answers (one wrong answer shows why), and only that miss is saved, for

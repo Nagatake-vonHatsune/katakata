@@ -55,7 +55,7 @@ describe('the English course on disk', () => {
   it('stands on the English tab of the shared word sheet, word and meaning', () => {
     const tabs: Any = loadTabs();
     expect(courseRowProblems(en, tabs.english.rows, 'English')).toEqual([]);
-    const cards = en.packs.flatMap((p: Any) => p.cards.map((c: Any) => ({ id: c.id, gloss_en: c.meaning.en, gloss_ja: c.meaning.ja })));
+    const cards = [...en.packs, ...en.stretch].flatMap((p: Any) => p.cards.map((c: Any) => ({ id: c.id, gloss_en: c.meaning.en, gloss_ja: c.meaning.ja })));
     expect(cardGlossProblems(tabs, cards, 'english')).toEqual([]);
   });
 });
@@ -82,6 +82,10 @@ describe('a pack with a mistake fails', () => {
     ['a drill slip that is right', (c) => (c.drills[0].steps[0].items[0].wrong[0][0] = 'Good morning'), /is offered as wrong and is right/],
     ['a drill slip with no reason', (c) => delete c.drills[1].slips.am_i, /slip «am_i» for «am» has no words/],
     ['two drill items with one meaning', (c) => (c.drills[4].steps[0].items[1].meaning.ms = c.drills[4].steps[0].items[0].meaning.ms), /have the same ms meaning/],
+    ['a ⚡ word that a chapter teaches', (c) => Object.assign(c.stretch[0].cards[0], { text: c.packs[0].cards[0].text, pos: c.packs[0].cards[0].pos }), /en-x01-001 «.+» is already en-c01-001/],
+    ['a ⚡ word of another ⚡ stage', (c) => (c.stretch[1].patterns[0].sentences[0].text = 'Hello, my moustache.'), /en-x02-f01 sentence 1 .* uses «moustache», not taught by chapter 2/],
+    ['a ⚡ decoy that is a tile', (c) => (c.stretch[0].patterns[0].decoys = ['are']), /decoy «are» is a tile of/],
+    ['a ⚡ stage with two reply steps', (c) => c.stretch[0].dialogue.lines.filter((l: Any) => l.wrong).slice(2).forEach((l: Any) => delete l.wrong), /2 reply steps, 3 to 5 wanted/],
     ['an English drill cue that is the sentence', (c) => (c.drills[1].steps[0].items[0].meaning.en = 'I am from Osaka.'), /its en meaning is the sentence itself/],
   ];
   for (const [name, spoil, want] of cases)
