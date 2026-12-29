@@ -308,7 +308,8 @@ async function fits(page, what) {
     const missed = afterDrills.review && afterDrills.review['latihan:en:c01a'];
     assert(missed && missed.misses === 1 && Object.keys(afterDrills.review).length === 1, 'the one miss is waiting on «Practise again»');
     assert(afterDrills.mistakes.log.filter((m) => m.game === 'latihan').length === 1, 'and it is in the mistake log once');
-    const rest = (s) => JSON.stringify({ ...s, review: undefined, mistakes: undefined });
+    assert(Object.keys(afterDrills.ideas ?? {}).every((c) => c.startsWith('latihan:en:')) && afterDrills.ideas['latihan:en:c01a'].includes('0'), 'how each idea is going is noted, for Revision');
+    const rest = (s) => JSON.stringify({ ...s, review: undefined, mistakes: undefined, ideas: undefined });
     assert(rest(afterDrills) === rest(JSON.parse(beforeDrills)), 'the drills save nothing else');
 
     // Class lessons: nine parts for a chapter; a drill opened from one writes nothing, and the chip comes back.
