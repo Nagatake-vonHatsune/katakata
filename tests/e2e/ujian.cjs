@@ -69,8 +69,9 @@ async function seed(page, state, teacherPrefs) {
   );
   await page.reload();
 }
-const readState = (page) =>
-  page.evaluate(
+const readState = async (page) => {
+  await page.waitForTimeout(600); // the app saves a moment after a change
+  return page.evaluate(
     () =>
       new Promise((resolve) => {
         const req = indexedDB.open('katakata', 1);
@@ -80,6 +81,7 @@ const readState = (page) =>
         };
       }),
   );
+};
 
 (async () => {
   const browser = await chromium.launch();
