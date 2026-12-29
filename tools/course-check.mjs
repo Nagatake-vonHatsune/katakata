@@ -363,6 +363,7 @@ export function courseProblems({ lang, rules, packs, stretch = [], readings, dri
     const pack = good.find((p) => p.chapter === r.chapter);
     if (!pack || r.lang !== lang || !f.endsWith(`/c${pad(r.chapter)}${r.part === 2 ? 'b' : ''}.json`)) out.push(`${f}: no chapter ${r.chapter} pack, or its lang, part or file name does not agree`);
     for (const x of r.patterns) if (!pack?.patterns.some((y) => y.id === x)) out.push(`${f}: pattern ${x} missing`);
+    if (JSON.stringify(r.title).match(REF)) out.push(`${f}: the title is shown as it stands, so it takes no slot from a pool`);
     for (const t of readingTexts(r)) check(f, r.chapter, 'reading', t);
   }
   out.push(...drillProblems(lang, drills, gate, check, root));
