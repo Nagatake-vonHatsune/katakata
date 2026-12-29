@@ -79,11 +79,18 @@ export function verbForms(masu, rules) {
     [a, dict, e, o, te, ta] = [stem, pre + 'する', pre + 'すれ', stem + 'よ', stem + 'て', stem + 'た'];
   } else [a, dict, e, o, te, ta] = [stem, stem + 'る', stem + 'れ', stem + 'よ', stem + 'て', stem + 'た'];
   const polite = (b) => ['ます', 'ません', 'ました', 'ませんでした', 'る', 'ない', 'なかった', 'て', 'た', 'たら', 'たり'].map((x) => b + x);
+  /** The rest of what a verb in る can do, for a passive, a can form and a causative from chapter 19 on. */
+  const further = (b) => ['', 'れば', 'なければ', 'なくて', 'ないで', 'なかったら', 'ず', 'ずに', 'ながら', 'そう', 'たい', 'たく', 'ましょう', 'よう', 'やすい', 'にくい'].map((x) => b + x);
+  const like = (b) => ['い', 'く', 'くて', 'かった', 'ければ', 'そう', 'くない', 'さ'].map((x) => b + x); // 食べやすい bends like 高い
   const pre = stem.slice(0, -1);
   const potential = { godan: e, ichidan: stem + 'られ', suru: pre + 'でき', kuru: a + 'られ' }[kind];
   const passive = { godan: a + 'れ', ichidan: stem + 'られ', suru: pre + 'され', kuru: a + 'られ' }[kind];
   const none = stem === 'あり'; // «not there» is ない
   const nai = none ? '' : a;
+  const makes = { godan: a + 'せ', ichidan: stem + 'させ', suru: pre + 'させ', kuru: a + 'させ' }[kind];
+  const made = [makes + 'られ', ...(kind === 'godan' && !a.endsWith('さ') ? [a + 'され'] : [])]; // 待たせられ, 待たされ
+  const chau = te.replace(/て$/, 'ちゃ').replace(/で$/, 'じゃ');
+  const toku = te.replace(/て$/, 'と').replace(/で$/, 'ど');
   return {
     te: [te],
     ta: [ta],
@@ -101,6 +108,19 @@ export function verbForms(masu, rules) {
     potential: none ? [] : polite(potential),
     volitional: none ? [] : [o + 'う'],
     ba: [e + 'ば'],
+    // From chapter 19 on (29 Dec 2026): the forms the reading of N3 and N2 texts needs.
+    easy: ['やす', 'にく'].flatMap((x) => like(stem + x)),
+    zu: [(kind === 'suru' ? pre + 'せ' : nai) + 'ず', (kind === 'suru' ? pre + 'せ' : nai) + 'ずに', nai + 'なく', nai + 'なさそう'],
+    further: none ? [] : [passive, potential].flatMap(further),
+    causative: none ? [] : [...polite(makes), ...further(makes)],
+    made: none ? [] : made.flatMap((x) => [...polite(x), ...further(x)]),
+    command: none ? [] : [{ godan: e, ichidan: stem + 'ろ', suru: pre + 'しろ', kuru: a + 'い' }[kind], stem + 'なさい'],
+    tagaru: none ? [] : ['たがります', 'たがる', 'たがって', 'たがった', 'たがらない'].map((x) => stem + x),
+    casual: [te + 'る', te + 'た', te + 'ない', ...['う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
+    prohibit: none ? [] : [dict + 'な'],
+    join: [stem], // 調査し、 あり、
+    zaru: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ざる'],
+    formal: [stem + 'まして', stem + 'ましたら', stem + 'ますれば'],
   };
 }
 
