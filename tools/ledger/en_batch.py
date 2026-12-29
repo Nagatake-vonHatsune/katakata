@@ -9,6 +9,8 @@
   python3 -I tools/ledger/en_batch.py verify plan.json English=read.json Senses=read.json Links=read.json
       Checks a read of the sheet (get_values, the planned ranges) against the plan.
       --first 52 plans only the cards from number 52 on (words added to a chapter later).
+      --stretch plans the chapter's ⚡ stage (content/en/stretch/xNN.json, content/source/en/xNN-senses.json) and places its words
+      at «En ChN (extension)», like the Malay ⚡ words (Sam, 29 Dec 2026: «Yes, both»).
   python3 -I tools/ledger/en_batch.py apply plan.json
       Adds the planned rows to the snapshots in content/ledger/ (sorted by ID, so batches from two branches merge).
 """
@@ -34,15 +36,16 @@ def write_csv(name, rows):
 
 
 def plan(a):
-    n = f'c{a.chapter:02d}'
-    pack = json.loads((ROOT / 'content' / 'en' / 'kelas' / f'{n}.json').read_text('utf-8'))
+    n = f'{"x" if a.stretch else "c"}{a.chapter:02d}'
+    pack = json.loads((ROOT / 'content' / 'en' / ('stretch' if a.stretch else 'kelas') / f'{n}.json').read_text('utf-8'))
     src = json.loads((ROOT / 'content' / 'source' / 'en' / f'{n}-senses.json').read_text('utf-8'))
     senses = {r[0]: r for r in read_csv('Senses')[1:]}
     english = {r[0]: r for r in read_csv('English')[1:]}
     out = {'English': [], 'Senses': [], 'Links': [], 'EnglishCells': []}
     e, s, r = a.e, a.s, a.r
-    origin = 'Sam asked 22 Dec' if a.chapter < 10 and a.first == 1 else 'Sam asked 24 Dec' if a.chapter < 20 else 'Sam asked 29 Dec'
-    place = f'En Ch{a.chapter}'
+    origin = 'Sam asked 29 Dec' if a.stretch else 'Sam asked 22 Dec' if a.chapter < 10 and a.first == 1 else 'Sam asked 24 Dec' if a.chapter < 20 else 'Sam asked 29 Dec'
+    place = f'En Ch{a.chapter}' + (' (extension)' if a.stretch else '')
+    course = f'Kata-Kata English course ch {a.chapter}' + (' (extension)' if a.stretch else '')
     for c in pack['cards'][a.first - 1:]:
         info = src[c['id']]
         assert info['word'] == c['text'], c['id']
@@ -59,7 +62,7 @@ def plan(a):
         eid = f'E-{e:04d}'
         e += 1
         out['English'].append([eid, c['text'], c['pos'], c.get('guideword', ''), c['meaning']['en'], c['meaning']['ja'], c.get('variety', 'standard'), '', '', '', '', '', c['id'], place,
-                               f'Kata-Kata English course ch {a.chapter}', 'Draft', 'EVP check; JA native check', NOTE, a.date, WHO])
+                               course, 'Draft', 'EVP check; JA native check', NOTE, a.date, WHO])
         for x in info['senses']:
             if isinstance(x, dict):
                 sid, fit = f'S-{s:04d}', 'exact'
@@ -121,6 +124,7 @@ for k in 'esr':
     x.add_argument(f'--{k}', type=int, required=True)
 x.add_argument('--date', required=True)
 x.add_argument('--first', type=int, default=1)
+x.add_argument('--stretch', action='store_true')
 x.add_argument('--out', required=True)
 x = sub.add_parser('verify')
 x.add_argument('plan')
