@@ -29,12 +29,36 @@ export function numberKana(n) {
     (n % 10 ? DIGIT[n % 10] : '')
   );
 }
+/** A number written in kanji, to 9,999: 二十四 is 24. */
+export function kanjiNumber(s) {
+  let sum = 0, d = 0;
+  for (const ch of s) {
+    const i = '一二三四五六七八九'.indexOf(ch);
+    if (i >= 0) d = i + 1;
+    else [sum, d] = [sum + (d || 1) * { 十: 10, 百: 100, 千: 1000 }[ch], 0];
+  }
+  return sum + d;
+}
+/** Numbers in kanji put next to their counter with the wrong sound: {一|いち}{週間|しゅうかん} for いっしゅうかん, {三|さん}{人|ひと} for さんにん. */
+export function wrongCounts(text, counters) {
+  // 何 before a counter is なん: 何人 なんにん, 何度 なんど, 何時間 なんじかん.
+  const what = [...text.matchAll(/\{何\|なに\}\{([^{}|]+)\|[^{}]+\}|\{何\|なん\}\{人\|ひと\}|\{何時\|なんじ\}\{間\|あいだ\}/g)].filter((m) => !m[1] || counters[m[1]]).map((m) => m[0]);
+  const found = text.matchAll(/((?:\{[一二三四五六七八九十百千]+\|[^{}]+\})+)(\{[^{}|]+\|[^{}]+\}|か\{(?:月|所)\|[^{}]+\})/g);
+  return [...what, ...[...found].filter((m) => {
+    const c = plainJa(m[2]), by = counters[c];
+    if (!by || c === '度' || c === '日' || ['ひとり', 'ふたり'].includes(kanaJa(m[0]))) return false;
+    if (c === '分' && /^‿?の/.test(text.slice(m.index + m[0].length))) return false; // 三分の一, a third
+    return kanaJa(m[0]) !== counterKana(kanjiNumber(plainJa(m[1])), by);
+  }).map((m) => m[0])];
+}
 /** A number with a counter in kana: 3分 さんぷん, 20歳 はたち, 14時 じゅうよじ. */
 export function counterKana(n, c) {
   if (c.odd[n]) return c.odd[n];
   const last = n % 10;
   if (last && c.odd[last] && n > 10 && !(c.kana === 'にん' && last < 3)) return numberKana(n - last) + c.odd[last];
   if (!last && c.odd[10] && n % 100) return numberKana(n).replace(/じゅう$/, c.odd[10]);
+  const tail = c.odd[10]?.match(/^じゅっ([かきくけこぱぴぷぺぽカキクケコ].*)/)?.[1]; // 200軒 にひゃっけん, 100本 ひゃっぽん
+  if (tail && n % 1000 && !(n % 100)) return numberKana(n).replace(/く$/, 'っ') + tail;
   return numberKana(n) + c.kana;
 }
 /** [[ and ]] (a gap on paper), an old cut and the seam between two parts of a drill sentence: read over, kept in place. */
@@ -116,8 +140,8 @@ export function verbForms(masu, rules) {
     causative: none ? [] : [...polite(makes), ...further(makes)],
     made: none ? [] : made.flatMap((x) => [...polite(x), ...further(x)]),
     command: none ? [] : [{ godan: e, ichidan: stem + 'ろ', suru: pre + 'しろ', kuru: a + 'い' }[kind], stem + 'なさい'],
-    tagaru: none ? [] : ['たがります', 'たがる', 'たがって', 'たがった', 'たがらない'].map((x) => stem + x),
-    casual: [te + 'る', te + 'た', te + 'ない', ...['う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
+    tagaru: none ? [] : ['たがります', 'たがりません', 'たがりました', 'たがる', 'たがって', 'たがった', 'たがらない', 'たがらなく'].map((x) => stem + x),
+    casual: [te + 'る', te + 'た', te + 'ない', ...['', 'う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
     prohibit: none ? [] : [dict + 'な'],
     join: [stem], // 調査し、 あり、
     zaru: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ざる'],
@@ -163,8 +187,11 @@ export class JaGate {
   key(w) {
     return w;
   }
-  /** A figure with its reading: {20|にじゅう}, {7時|しちじ}, or a telephone number read figure by figure. Its first chapter, or null. */
+  /** A figure with its reading: {20|にじゅう}, {7時|しちじ}, a number in kanji with its counter ({一週間|いっしゅうかん}), or a telephone number read figure by figure. Its first chapter, or null. */
   figure(u) {
+    const k = /^\{([一二三四五六七八九十百千]+)([^|]+)\|([^{}]+)\}$/.exec(u);
+    const by = k && this.rules.counters[k[2]];
+    if (by) return k[3] === counterKana(kanjiNumber(k[1]), by) ? by.from : null;
     const m = /^\{([0-9][0-9,-]*)([^|0-9]*)\|([^{}]+)\}$/.exec(u);
     if (!m) return null;
     const n = Number(m[1].replace(/[,-]/g, ''));

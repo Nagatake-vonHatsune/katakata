@@ -1,0 +1,1356 @@
+{
+ "slip_words": [
+  "{食|た}べるずに",
+  "{消|け}すずに",
+  "しずに",
+  "{残業|ざんぎょう}しずに",
+  "{見|み}るずに",
+  "{使|つか}うずに",
+  "{払|はら}うずに",
+  "{記録|きろく}しずに",
+  "{確|たし}かめるずに",
+  "{抜|ぬ}くずに",
+  "{沸|わ}かすずに",
+  "{数|かぞ}えるずに"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c20",
+ "chapter": 20,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "💡",
+ "title": {
+  "text": "{光熱費|こうねつひ}と‿{家計|かけい}",
+  "meaning": {
+   "en": "Thanks to or because of, just done, left as it was, without doing",
+   "ja": "「おかげで・せいで」「〜たばかり」「〜まま」「〜ずに」",
+   "ms": "Berkat atau gara-gara, baru sahaja, dibiarkan begitu, tanpa membuat"
+  }
+ },
+ "slips": {
+  "good": {
+   "en": "The result is good: おかげで.",
+   "ja": "いい結果ですから「おかげで」です。",
+   "ms": "Hasilnya baik: おかげで."
+  },
+  "bad": {
+   "en": "The result is bad: せいで.",
+   "ja": "悪い結果ですから「せいで」です。",
+   "ms": "Hasilnya buruk: せいで."
+  },
+  "no": {
+   "en": "A noun needs の before おかげ and せい.",
+   "ja": "名詞の後は「の」がいります。",
+   "ms": "Kata nama perlukan の sebelum おかげ dan せい."
+  },
+  "ta": {
+   "en": "Use the た form: it is already done.",
+   "ja": "もう終わったことですから「た」の形です。",
+   "ms": "Guna bentuk た: sudah selesai."
+  },
+  "zu": {
+   "en": "Change ない to ずに: {消|け}さない → {消|け}さずに.",
+   "ja": "「ない」を「ずに」に変えます：消さない→消さずに。",
+   "ms": "Tukar ない kepada ずに: {消|け}さない → {消|け}さずに."
+  },
+  "se": {
+   "en": "します becomes せずに.",
+   "ja": "「します」は「せずに」になります。",
+   "ms": "します menjadi せずに."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does the reason fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  },
+  "now": {
+   "en": "Is it before, during or just after? 〜る, 〜て いる or 〜た ところ.",
+   "ja": "前ですか、している時ですか、後ですか。",
+   "ms": "Sebelum, sedang atau baru selepas? 〜る, 〜て いる atau 〜た ところ."
+  },
+  "mama": {
+   "en": "Something is left as it was: the た form and まま.",
+   "ja": "変えないで、同じようす：「〜たまま」。",
+   "ms": "Dibiarkan begitu: bentuk た dan まま."
+  },
+  "dake": {
+   "en": "“Just by” is だけで; “not only” is だけで なく.",
+   "ja": "「それだけで十分」は「だけで」、「ほかにも」は「だけでなく」です。",
+   "ms": "“Dengan … sahaja” ialah だけで; “bukan sahaja” ialah だけで なく."
+  },
+  "temo": {
+   "en": "いくら goes with 〜ても.",
+   "ja": "「いくら」の後は「〜ても」です。",
+   "ms": "いくら berpasangan dengan 〜ても."
+  },
+  "you": {
+   "en": "A habit to keep: 〜ように して ください.",
+   "ja": "続けてほしいことは「〜ようにしてください」です。",
+   "ms": "Tabiat yang perlu dijaga: 〜ように して ください."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{節約|せつやく}した おかげで ・ {値上|ねあ}げの せいで",
+   "about": {
+    "en": "Good result, bad result",
+    "ja": "「おかげで」「せいで」",
+    "ms": "Hasil baik, hasil buruk"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{節約|せつやく}した → {節約|せつやく}した おかげで ・ {値上|ねあ}げ → {値上|ねあ}げの せいで",
+   "example": 0,
+   "notes": [
+    {
+     "en": "おかげさまで, which you know, is the same word: thanks to you.",
+     "ja": "「おかげさまで」と同じことばです。",
+     "ms": "おかげさまで yang sudah anda tahu ialah kata yang sama."
+    },
+    {
+     "en": "With a person, せいで sounds like blame. Use it with care.",
+     "ja": "人に「せいで」を使うと、その人が悪いという意味になります。",
+     "ms": "Untuk orang, せいで berbunyi seperti menyalahkan. Berhati-hati."
+    }
+   ],
+   "decoys": [
+    "を",
+    "が"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{節約|せつやく}した ",
+      "おかげ‿で",
+      "、{電気|でんき}{代|だい}‿が {安|やす}く なりました。"
+     ],
+     "meaning": {
+      "en": "Thanks to saving, the bill went down.",
+      "ja": "今月の請求書を見ました",
+      "ms": "Berkat berjimat, bil elektrik turun."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "good"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{値上|ねあ}げ‿の ",
+      "せい‿で",
+      "、{毎月|まいつき}‿の {支払|しはら}い‿が {増|ふ}えました。"
+     ],
+     "meaning": {
+      "en": "Because of the price rise, I pay more every month.",
+      "ja": "物価の話をしています",
+      "ms": "Gara-gara kenaikan harga, bayaran bulanan bertambah."
+     },
+     "wrong": [
+      [
+       "おかげ‿で",
+       "bad"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冷房|れいぼう}‿を つけた まま {寝|ね}た ",
+      "せい‿で",
+      "、{風邪|かぜ}を ひきました。"
+     ],
+     "meaning": {
+      "en": "I caught a cold from sleeping with the air conditioning on.",
+      "ja": "会社を休む理由です",
+      "ms": "Saya selesema gara-gara tidur dengan penyejuk udara terpasang."
+     },
+     "wrong": [
+      [
+       "おかげ‿で",
+       "bad"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{友|とも}だち‿",
+      "の おかげ‿で",
+      "、{日本|にほん}{語|ご}‿が {上手|じょうず}‿に なりました。"
+     ],
+     "meaning": {
+      "en": "Thanks to my friends, my Japanese got better.",
+      "ja": "会話の練習のお礼を言います",
+      "ms": "Berkat kawan-kawan, bahasa Jepun saya bertambah baik."
+     },
+     "wrong": [
+      [
+       "おかげ‿で",
+       "no"
+      ],
+      [
+       "の せい‿で",
+       "good"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{薬|くすり}‿を {飲|の}んだ ",
+      "おかげ‿で",
+      "、{熱|ねつ}‿が {下|さ}がりました。"
+     ],
+     "meaning": {
+      "en": "Thanks to the medicine, my fever went down.",
+      "ja": "病気が治りました",
+      "ms": "Berkat makan ubat, demam saya turun."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "good"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{計算|けいさん}‿を {間違|まちが}えた ",
+      "せい‿で",
+      "、お{金|かね}‿が {足|た}りませんでした。"
+     ],
+     "meaning": {
+      "en": "I got the sum wrong, so there wasn't enough money.",
+      "ja": "レジの前で困りました",
+      "ms": "Saya salah kira, jadi duit tak cukup."
+     },
+     "wrong": [
+      [
+       "おかげ‿で",
+       "bad"
+      ],
+      [
+       "{前|まえ}‿に",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿",
+      "の せい‿で",
+      "、{服|ふく}‿が {乾|かわ}きません。"
+     ],
+     "meaning": {
+      "en": "Because of the rain, the clothes won't dry.",
+      "ja": "外を見て、困っています",
+      "ms": "Gara-gara hujan, kain tak kering."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "no"
+      ],
+      [
+       "の おかげ‿で",
+       "bad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿が {手伝|てつだ}って くれた ",
+      "おかげ‿で",
+      "、{貯金|ちょきん}‿が できました。"
+     ],
+     "meaning": {
+      "en": "Thanks to my family's help, I managed to save.",
+      "ja": "お礼を言います",
+      "ms": "Berkat bantuan keluarga, saya dapat menyimpan."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "good"
+      ],
+      [
+       "{前|まえ}‿に",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿が {遅|おく}れた ",
+      "せい‿で",
+      "、{会議|かいぎ}‿に {間|ま}に{合|あ}いませんでした。"
+     ],
+     "meaning": {
+      "en": "The train was late, so I missed the meeting.",
+      "ja": "部長に話します",
+      "ms": "Gara-gara tren lewat, saya terlepas mesyuarat."
+     },
+     "wrong": [
+      [
+       "おかげ‿で",
+       "bad"
+      ],
+      [
+       "ように",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{早|はや}く {予約|よやく}した ",
+      "おかげ‿で",
+      "、{半額|はんがく}‿で {泊|と}まれました。"
+     ],
+     "meaning": {
+      "en": "Because I booked early, I could stay at half price.",
+      "ja": "旅行の話をします",
+      "ms": "Kerana tempah awal, saya dapat menginap separuh harga."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "good"
+      ],
+      [
+       "のに",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{無駄遣|むだづか}い‿",
+      "の せい‿で",
+      "、お{金|かね}‿が {残|のこ}りません。"
+     ],
+     "meaning": {
+      "en": "Because of wasting money, nothing is left.",
+      "ja": "家計を見直しています",
+      "ms": "Gara-gara membazir, duit tak tinggal."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "no"
+      ],
+      [
+       "の おかげ‿で",
+       "bad"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {記録|きろく}‿の ",
+      "おかげ‿で",
+      "、{支出|ししゅつ}‿が {減|へ}りました。"
+     ],
+     "meaning": {
+      "en": "It's thanks to this record that I spend less.",
+      "ja": "記録の効果を話します",
+      "ms": "Berkat catatan ini, perbelanjaan saya berkurang."
+     },
+     "wrong": [
+      [
+       "せい‿で",
+       "good"
+      ],
+      [
+       "{後|あと}で",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{電気|でんき}を {消|け}さずに {寝|ね}ました。",
+   "about": {
+    "en": "Without doing; left as it was",
+    "ja": "「〜ずに」「〜たまま」",
+    "ms": "Tanpa membuat; dibiarkan begitu"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{消|け}さない → {消|け}さずに ・ {食|た}べない → {食|た}べずに ・ しない → せずに ・ つけた → つけた まま",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜ずに means the same as 〜ないで and sounds a little more formal.",
+     "ja": "「〜ずに」は「〜ないで」と同じ意味で、少しかたいです。",
+     "ms": "〜ずに sama maksudnya dengan 〜ないで, sedikit lebih formal."
+    },
+    {
+     "en": "{靴|くつ}の まま: with a noun, use の.",
+     "ja": "名詞は「の」がいります：靴のまま。",
+     "ms": "Dengan kata nama, guna の: {靴|くつ}の まま."
+    }
+   ],
+   "decoys": [
+    "は",
+    "に"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{電気|でんき}‿を ",
+      "{消|け}さずに",
+      " {寝|ね}て しまいました。"
+     ],
+     "meaning": {
+      "en": "I fell asleep without turning off the light.",
+      "ja": "朝、部屋が明るいです",
+      "ms": "Saya tertidur tanpa menutup lampu."
+     },
+     "wrong": [
+      [
+       "{消|け}すずに",
+       "zu"
+      ],
+      [
+       "{消|け}したずに",
+       "zu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{朝|あさ}ごはん‿を ",
+      "{食|た}べずに",
+      " {出|で}かけました。"
+     ],
+     "meaning": {
+      "en": "I went out without eating breakfast.",
+      "ja": "寝坊した朝です",
+      "ms": "Saya keluar tanpa bersarapan."
+     },
+     "wrong": [
+      [
+       "{食|た}べるずに",
+       "zu"
+      ],
+      [
+       "{食|た}べたずに",
+       "zu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{今日|きょう}‿は {残業|ざんぎょう}",
+      "せずに",
+      " {帰|かえ}ります。"
+     ],
+     "meaning": {
+      "en": "I'm going home without overtime today.",
+      "ja": "同僚に言います",
+      "ms": "Hari ini saya balik tanpa kerja lebih masa."
+     },
+     "wrong": [
+      [
+       "しずに",
+       "se"
+      ],
+      [
+       "するずに",
+       "se"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{窓|まど}‿を ",
+      "{開|あ}けた まま",
+      " {出|で}かけました。"
+     ],
+     "meaning": {
+      "en": "I went out with the window open.",
+      "ja": "雨が降ってきました",
+      "ms": "Saya keluar dengan tingkap terbuka."
+     },
+     "wrong": [
+      [
+       "{開|あ}ける まま",
+       "mama"
+      ],
+      [
+       "{開|あ}けて まま",
+       "mama"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明細|めいさい}‿を ",
+      "{見|み}ずに",
+      " {払|はら}って いました。"
+     ],
+     "meaning": {
+      "en": "I was paying without looking at the details.",
+      "ja": "無駄に気づきました",
+      "ms": "Saya membayar tanpa melihat butirannya."
+     },
+     "wrong": [
+      [
+       "{見|み}るずに",
+       "zu"
+      ],
+      [
+       "{見|み}たずに",
+       "zu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冷房|れいぼう}‿を ",
+      "つけた まま",
+      " {寝|ね}ないで ください。"
+     ],
+     "meaning": {
+      "en": "Please don't sleep with the air conditioning on.",
+      "ja": "子どもに言います",
+      "ms": "Jangan tidur dengan penyejuk udara terpasang."
+     },
+     "wrong": [
+      [
+       "つける まま",
+       "mama"
+      ],
+      [
+       "ついて まま",
+       "mama"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{靴|くつ}‿",
+      "の まま",
+      " {入|はい}って‿は いけません。"
+     ],
+     "meaning": {
+      "en": "You mustn't go in with your shoes on.",
+      "ja": "和室の前で言います",
+      "ms": "Tidak boleh masuk dengan berkasut."
+     },
+     "wrong": [
+      [
+       "を まま",
+       "mama"
+      ],
+      [
+       "まま",
+       "mama"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "カード‿を ",
+      "{使|つか}わずに",
+      "、{現金|げんきん}‿で {払|はら}います。"
+     ],
+     "meaning": {
+      "en": "I pay in cash, without using a card.",
+      "ja": "使いすぎない工夫です",
+      "ms": "Saya bayar tunai tanpa guna kad."
+     },
+     "wrong": [
+      [
+       "{使|つか}うずに",
+       "zu"
+      ],
+      [
+       "{使|つか}ったずに",
+       "zu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "テレビ‿を ",
+      "つけた まま",
+      "、{仕事|しごと}‿を して います。"
+     ],
+     "meaning": {
+      "en": "I'm working with the TV on.",
+      "ja": "うちで仕事をしています",
+      "ms": "Saya bekerja dengan televisyen terpasang."
+     },
+     "wrong": [
+      [
+       "つける まま",
+       "mama"
+      ],
+      [
+       "つけて まま",
+       "mama"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "だれ‿にも ",
+      "{相談|そうだん}せずに",
+      " {決|き}めました。"
+     ],
+     "meaning": {
+      "en": "I decided without asking anyone.",
+      "ja": "高い買い物をした後です",
+      "ms": "Saya buat keputusan tanpa berbincang."
+     },
+     "wrong": [
+      [
+       "{相談|そうだん}しずに",
+       "se"
+      ],
+      [
+       "{相談|そうだん}するずに",
+       "se"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{牛乳|ぎゅうにゅう}‿を {外|そと}‿に ",
+      "{出|だ}した まま‿",
+      "に しました。"
+     ],
+     "meaning": {
+      "en": "I left the milk out.",
+      "ja": "牛乳がだめになりました",
+      "ms": "Saya biarkan susu di luar."
+     },
+     "wrong": [
+      [
+       "{出|だ}す まま",
+       "mama"
+      ],
+      [
+       "{出|だ}して まま",
+       "mama"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{湯|ゆ}‿を ",
+      "{沸|わ}かさずに",
+      "、{冷|つめ}たい {水|みず}‿で {洗|あら}いました。"
+     ],
+     "meaning": {
+      "en": "I washed it in cold water without heating any.",
+      "ja": "ガス代を節約します",
+      "ms": "Saya basuh dengan air sejuk tanpa memanaskannya."
+     },
+     "wrong": [
+      [
+       "{沸|わ}かすずに",
+       "zu"
+      ],
+      [
+       "{沸|わ}かしたずに",
+       "zu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{先月|せんげつ} {買|か}った ばかりです。",
+   "about": {
+    "en": "Just done, just now",
+    "ja": "「〜たばかり」「〜ところ」",
+    "ms": "Baru sahaja, sekarang ini"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{買|か}いました → {買|か}った ばかりです ・ {行|い}きます → {行|い}く ところです ・ {調|しら}べて います → {調|しら}べて いる ところです",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜た ばかり can be last month: it feels recent. 〜た ところ is this very minute.",
+     "ja": "「〜たばかり」は先月のことでも使えます。「〜たところ」は、たった今です。",
+     "ms": "〜た ばかり boleh jadi bulan lepas: terasa baru. 〜た ところ ialah saat ini juga."
+    },
+    {
+     "en": "Before a noun: {買|か}った ばかりの エアコン.",
+     "ja": "名詞の前は「の」です：買ったばかりのエアコン。",
+     "ms": "Sebelum kata nama: {買|か}った ばかりの エアコン."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "はい、{先月|せんげつ} ",
+      "{買|か}った",
+      " ばかりです。"
+     ],
+     "meaning": {
+      "en": "Yes, I only bought it last month.",
+      "ja": "エアコンのことを聞かれました",
+      "ms": "Ya, baru beli bulan lepas."
+     },
+     "wrong": [
+      [
+       "{買|か}う",
+       "ta"
+      ],
+      [
+       "{買|か}って",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "The repair man asks if the air conditioner is new.",
+      "ja": "修理の人が「新しいエアコンですか」と聞きました。",
+      "ms": "Juruteknik bertanya sama ada penghawa dingin itu baharu."
+     }
+    },
+    {
+     "gap": [
+      "{今|いま}‿から ",
+      "{出|で}かける",
+      " ところ‿です。"
+     ],
+     "meaning": {
+      "en": "I'm just about to go out.",
+      "ja": "電話で、今のことを聞かれました",
+      "ms": "Saya baru hendak keluar."
+     },
+     "wrong": [
+      [
+       "{出|で}かけた",
+       "now"
+      ],
+      [
+       "{出|で}かけて",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "You have your coat on, and the phone rings.",
+      "ja": "上着を着た時、電話が鳴りました。",
+      "ms": "Anda sudah memakai kot, dan telefon berbunyi."
+     }
+    },
+    {
+     "gap": [
+      "{今|いま}、",
+      "{調|しら}べて いる",
+      " ところ‿です。もう{少|すこ}し お{待|ま}ちください。"
+     ],
+     "meaning": {
+      "en": "I'm checking it now. Please wait a little longer.",
+      "ja": "お客さんを待たせています",
+      "ms": "Saya sedang memeriksanya. Sila tunggu sebentar lagi."
+     },
+     "wrong": [
+      [
+       "{調|しら}べる",
+       "now"
+      ],
+      [
+       "{調|しら}べた",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "The customer asks if you have found the bill.",
+      "ja": "お客さんが「請求書は見つかりましたか」と聞きました。",
+      "ms": "Pelanggan bertanya sama ada bil sudah dijumpai."
+     }
+    },
+    {
+     "gap": [
+      "いいえ、{今|いま} ",
+      "{着|つ}いた",
+      " ところ‿です。"
+     ],
+     "meaning": {
+      "en": "No, I've just this minute arrived.",
+      "ja": "待ち合わせの場所で言います",
+      "ms": "Tidak, saya baru sahaja sampai."
+     },
+     "wrong": [
+      [
+       "{着|つ}く",
+       "now"
+      ],
+      [
+       "{着|つ}いて いる",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend says: お{待|ま}たせしました。",
+      "ja": "友だちが「お待たせしました」と言いました。",
+      "ms": "Kawan anda berkata: お{待|ま}たせしました。"
+     }
+    },
+    {
+     "gap": [
+      "いいえ、けっこう‿です。さっき ",
+      "{食|た}べた",
+      " ばかりです。"
+     ],
+     "meaning": {
+      "en": "No, thank you. I've only just eaten.",
+      "ja": "食べ物をすすめられました",
+      "ms": "Tak apa, terima kasih. Saya baru sahaja makan."
+     },
+     "wrong": [
+      [
+       "{食|た}べる",
+       "ta"
+      ],
+      [
+       "{食|た}べて いる",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague offers you cake.",
+      "ja": "同僚がケーキをすすめました。",
+      "ms": "Rakan sekerja menawarkan kek."
+     }
+    },
+    {
+     "gap": [
+      "すみません、",
+      "{引|ひ}っ{越|こ}した",
+      " ばかりで、よく わかりません。"
+     ],
+     "meaning": {
+      "en": "Sorry, I've only just moved here, so I don't really know.",
+      "ja": "道を聞かれました",
+      "ms": "Maaf, saya baru berpindah, jadi kurang pasti."
+     },
+     "wrong": [
+      [
+       "{引|ひ}っ{越|こ}す",
+       "ta"
+      ],
+      [
+       "{引|ひ}っ{越|こ}して",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks you where the post office is.",
+      "ja": "知らない人が、郵便局の場所を聞きました。",
+      "ms": "Seseorang bertanya di mana pejabat pos."
+     }
+    },
+    {
+     "gap": [
+      "{今|いま}、お{湯|ゆ}‿を ",
+      "{沸|わ}かして いる",
+      " ところ‿です。"
+     ],
+     "meaning": {
+      "en": "I'm just boiling the water.",
+      "ja": "台所から答えます",
+      "ms": "Saya sedang menjerang air."
+     },
+     "wrong": [
+      [
+       "{沸|わ}かした",
+       "now"
+      ],
+      [
+       "{沸|わ}かす",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "A guest asks if the tea is ready. You are at the kettle.",
+      "ja": "お客さんがお茶のことを聞きました。まだ熱くありません。",
+      "ms": "Tetamu bertanya sama ada teh sudah siap. Air belum panas."
+     }
+    },
+    {
+     "gap": [
+      "ちょうど {計算|けいさん}‿が ",
+      "{終|お}わった",
+      " ところ‿です。"
+     ],
+     "meaning": {
+      "en": "I've just finished the sums.",
+      "ja": "ペンを置いて、答えます",
+      "ms": "Saya baru sahaja selesai mengira."
+     },
+     "wrong": [
+      [
+       "{終|お}わる",
+       "now"
+      ],
+      [
+       "{終|お}わって いる",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "Your wife asks: もう {計算|けいさん}しましたか。",
+      "ja": "妻が「もう計算しましたか」と聞きました。",
+      "ms": "Isteri anda bertanya: もう {計算|けいさん}しましたか。"
+     }
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿へ ",
+      "{来|き}た",
+      " ばかりの ころ‿は、{大変|たいへん}‿でした。"
+     ],
+     "meaning": {
+      "en": "When I had only just come to Japan, it was hard.",
+      "ja": "昔のことを話します",
+      "ms": "Semasa baru tiba di Jepun, memang susah."
+     },
+     "wrong": [
+      [
+       "{来|く}る",
+       "ta"
+      ],
+      [
+       "{来|き}て",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks about your first days here.",
+      "ja": "最初のころのことを聞かれました。",
+      "ms": "Seseorang bertanya tentang hari-hari pertama anda di sini."
+     }
+    },
+    {
+     "gap": [
+      "はい、{先週|せんしゅう} {値段|ねだん}‿が ",
+      "{上|あ}がった",
+      " ばかりなんです。"
+     ],
+     "meaning": {
+      "en": "Yes, the price only went up last week.",
+      "ja": "店の人が答えます",
+      "ms": "Ya, harganya baru naik minggu lepas."
+     },
+     "wrong": [
+      [
+       "{上|あ}がる",
+       "ta"
+      ],
+      [
+       "{上|あ}がって",
+       "ta"
+      ]
+     ],
+     "ctx": {
+      "en": "A customer says: {高|たか}く なりましたね。",
+      "ja": "お客さんが「高くなりましたね」と言いました。",
+      "ms": "Pelanggan berkata: {高|たか}く なりましたね。"
+     }
+    },
+    {
+     "gap": [
+      "{今|いま}‿から {銀行|ぎんこう}‿へ ",
+      "{行|い}く",
+      " ところ‿ですから、いっしょに {払|はら}います‿よ。"
+     ],
+     "meaning": {
+      "en": "I'm just off to the bank, so I'll pay yours too.",
+      "ja": "手伝うと言います",
+      "ms": "Saya baru hendak ke bank, jadi saya bayarkan sekali."
+     },
+     "wrong": [
+      [
+       "{行|い}った",
+       "now"
+      ],
+      [
+       "{行|い}って いる",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "Your neighbour is worried about the due date. You are leaving the house.",
+      "ja": "近所の人が期限を心配しています。あなたは家を出ます。",
+      "ms": "Jiran risau tentang tarikh akhir. Anda baru hendak keluar rumah."
+     }
+    },
+    {
+     "gap": [
+      "{今|いま} ",
+      "{起|お}きた",
+      " ところで、まだ {眠|ねむ}い‿です。"
+     ],
+     "meaning": {
+      "en": "I've just got up, and I'm still sleepy.",
+      "ja": "朝早く、電話に出ました",
+      "ms": "Saya baru bangun dan masih mengantuk."
+     },
+     "wrong": [
+      [
+       "{起|お}きる",
+       "now"
+      ],
+      [
+       "{起|お}きて いる",
+       "now"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend calls early on Sunday.",
+      "ja": "日曜日の朝早く、友だちが電話をしました。",
+      "ms": "Kawan menelefon awal pagi Ahad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{下|さ}げるだけで ・ {消|け}すように して ください ・ いくら {計算|けいさん}しても",
+   "about": {
+    "en": "Just by, make sure, however much",
+    "ja": "「だけで」「〜ようにしてください」「いくら〜ても」",
+    "ms": "Dengan … sahaja, pastikan, sebanyak mana pun"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{下|さ}げるだけで {変|か}わる ・ {電気|でんき}{代|だい}だけで なく、ガス{代|だい}も ・ {消|け}すように して ください ・ いくら {安|やす}くても",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜ように して ください asks for a habit; 〜て ください asks for one thing now.",
+     "ja": "「〜てください」は今の一回、「〜ようにしてください」はこれからずっとです。",
+     "ms": "〜ように して ください untuk tabiat; 〜て ください untuk sekali sekarang."
+    },
+    {
+     "en": "いくら works with any word that takes ても: {高|たか}くても, {上手|じょうず}でも.",
+     "ja": "「いくら高くても」「いくら上手でも」のように使います。",
+     "ms": "いくら boleh dengan mana-mana kata yang menerima ても: {高|たか}くても, {上手|じょうず}でも."
+    }
+   ],
+   "decoys": [
+    "を",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{温度|おんど}‿を {1度|いちど} {下|さ}げる‿",
+      "だけで",
+      "、{効果|こうか}‿が あります。"
+     ],
+     "meaning": {
+      "en": "Just lowering it one degree has an effect.",
+      "ja": "節約の方法を教えます",
+      "ms": "Turunkan satu darjah sahaja sudah ada kesan."
+     },
+     "wrong": [
+      [
+       "だけで なく",
+       "dake"
+      ],
+      [
+       "だけが",
+       "dake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電気|でんき}{代|だい}‿",
+      "だけで なく",
+      "、{水道|すいどう}{代|だい}‿も {上|あ}がりました。"
+     ],
+     "meaning": {
+      "en": "Not only the electricity but the water bill went up.",
+      "ja": "請求書を二枚見ています",
+      "ms": "Bukan sahaja bil elektrik, bil air pun naik."
+     },
+     "wrong": [
+      [
+       "だけで",
+       "dake"
+      ],
+      [
+       "だけの",
+       "dake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{使|つか}わない {電気|でんき}‿は ",
+      "{消|け}す‿ように",
+      " して ください。"
+     ],
+     "meaning": {
+      "en": "Please make sure to turn off lights you're not using.",
+      "ja": "会社のお知らせです",
+      "ms": "Pastikan lampu yang tidak digunakan ditutup."
+     },
+     "wrong": [
+      [
+       "{消|け}して",
+       "you"
+      ],
+      [
+       "{消|け}した ように",
+       "you"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いくら ",
+      "{探|さが}して‿も",
+      "、{領収書|りょうしゅうしょ}‿が ありません。"
+     ],
+     "meaning": {
+      "en": "However much I look, the receipt isn't there.",
+      "ja": "引き出しを全部見ました",
+      "ms": "Puas cari pun, resit tak ada."
+     },
+     "wrong": [
+      [
+       "{探|さが}したら",
+       "temo"
+      ],
+      [
+       "{探|さが}す‿と",
+       "temo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{期限|きげん}‿に ",
+      "{遅|おく}れない‿ように",
+      " して ください。"
+     ],
+     "meaning": {
+      "en": "Please make sure not to be late.",
+      "ja": "支払いの話です",
+      "ms": "Pastikan tidak lewat."
+     },
+     "wrong": [
+      [
+       "{遅|おく}れなくて",
+       "you"
+      ],
+      [
+       "{遅|おく}れないで いる",
+       "you"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いくら ",
+      "{安|やす}くて‿も",
+      "、いらない {物|もの}‿は {買|か}いません。"
+     ],
+     "meaning": {
+      "en": "However cheap, I don't buy what I don't need.",
+      "ja": "店で、友だちに言います",
+      "ms": "Murah macam mana pun, saya tak beli yang tak perlu."
+     },
+     "wrong": [
+      [
+       "{安|やす}かったら",
+       "temo"
+      ],
+      [
+       "{安|やす}い‿と",
+       "temo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {洗剤|せんざい}‿は {安|やす}い‿",
+      "だけで なく",
+      "、よく {落|お}ちます。"
+     ],
+     "meaning": {
+      "en": "This detergent is not only cheap; it cleans well too.",
+      "ja": "買い物の話です",
+      "ms": "Sabun ini bukan sahaja murah, malah berkesan."
+     },
+     "wrong": [
+      [
+       "だけで",
+       "dake"
+      ],
+      [
+       "だけに",
+       "dake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{毎日|まいにち} ",
+      "{記録|きろく}する‿ように",
+      " して ください。"
+     ],
+     "meaning": {
+      "en": "Please make a habit of writing it down every day.",
+      "ja": "家計の相談に答えます",
+      "ms": "Jadikan tabiat mencatat setiap hari."
+     },
+     "wrong": [
+      [
+       "{記録|きろく}した ように",
+       "you"
+      ],
+      [
+       "{記録|きろく}して‿も",
+       "you"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いくら ",
+      "{働|はたら}いて‿も",
+      "、お{金|かね}‿が {残|のこ}りません。"
+     ],
+     "meaning": {
+      "en": "However much I work, no money is left.",
+      "ja": "友だちに相談しています",
+      "ms": "Kuat mana bekerja pun, duit tak tinggal."
+     },
+     "wrong": [
+      [
+       "{働|はたら}いて",
+       "temo"
+      ],
+      [
+       "{働|はたら}いたら",
+       "temo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ボタン‿を {押|お}す‿",
+      "だけで",
+      "、{部屋|へや}‿が {暖|あたた}かく なります。"
+     ],
+     "meaning": {
+      "en": "Just press the button and the room gets warm.",
+      "ja": "新しい暖房の使い方です",
+      "ms": "Tekan butang sahaja, bilik menjadi hangat."
+     },
+     "wrong": [
+      [
+       "だけで なく",
+       "dake"
+      ],
+      [
+       "だけは",
+       "dake"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{出|で}かける {前|まえ}‿に、{鍵|かぎ}‿を ",
+      "{確|たし}かめる‿ように",
+      " して ください。"
+     ],
+     "meaning": {
+      "en": "Please make sure to check the lock before you go out.",
+      "ja": "大家さんが言います",
+      "ms": "Pastikan kunci diperiksa sebelum keluar."
+     },
+     "wrong": [
+      [
+       "{確|たし}かめた ように",
+       "you"
+      ],
+      [
+       "{確|たし}かめて いて‿も",
+       "you"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いくら ",
+      "{読|よ}んで‿も",
+      "、この {明細|めいさい}‿は わかりにくい‿です。"
+     ],
+     "meaning": {
+      "en": "However often I read it, this statement is hard to follow.",
+      "ja": "細かい数字を見ています",
+      "ms": "Berapa kali baca pun, penyata ini sukar difahami."
+     },
+     "wrong": [
+      [
+       "{読|よ}めば",
+       "temo"
+      ],
+      [
+       "{読|よ}む‿と",
+       "temo"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -94,7 +94,7 @@ def apply(a):
                 r[9], r[10], r[18], r[19] = c['cards'], c['place'], c['date'], c['who']
                 r[5], r[6] = c.get('tag', r[5]), c.get('root', r[6])
         out = io.StringIO(newline='')
-        csv.writer(out, lineterminator='\r\n').writerows([head, *(rows[k] for k in sorted(rows))])
+        csv.writer(out, lineterminator='\r\n').writerows([head, *(rows[k] for k in sorted(rows, key=lambda k: (len(k), k)))])
         (ROOT / 'content' / 'ledger' / name).write_bytes(out.getvalue().encode('utf-8'))
         print(tab, len(rows))
 

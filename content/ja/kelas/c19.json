@@ -1,0 +1,2125 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c19",
+  "chapter": 19,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{部屋|へや}‿を {探|さが}す",
+    "ja": "部屋を探す",
+    "ms": "Mencari rumah sewa"
+  },
+  "can": {
+    "en": "Say what kind of home you want, compare two places, ask an agent about rent and conditions, and tell a friend why you chose one.",
+    "ja": "どんな部屋がいいか言い、二つの部屋を比べ、家賃や条件を不動産屋に聞き、選んだ理由を話すことができます。",
+    "ms": "Menyatakan rumah yang dikehendaki, membandingkan dua tempat, bertanya ejen tentang sewa dan syarat, dan memberitahu sebab pilihan anda."
+  },
+  "cards": [
+    {
+      "id": "ja-c19-001",
+      "text": "{家|いえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "house, home (the building)",
+        "ja": "人が住む建物",
+        "ms": "rumah (bangunannya)"
+      },
+      "note": {
+        "en": "うち is your own home and family; {家|いえ} is the building.",
+        "ja": "「うち」は自分の家族や住む所、「家」は建物です。",
+        "ms": "うち ialah rumah dan keluarga sendiri; {家|いえ} ialah bangunannya."
+      }
+    },
+    {
+      "id": "ja-c19-002",
+      "text": "アパート",
+      "pos": "noun",
+      "meaning": {
+        "en": "flat, apartment",
+        "ja": "一つの建物に、部屋がたくさんある家",
+        "ms": "flat, pangsapuri"
+      }
+    },
+    {
+      "id": "ja-c19-003",
+      "text": "{一戸建|いっこだ}て",
+      "pos": "noun",
+      "meaning": {
+        "en": "detached house",
+        "ja": "一つの家族が住む、一つの建物",
+        "ms": "rumah sesebuah"
+      }
+    },
+    {
+      "id": "ja-c19-004",
+      "text": "ビル",
+      "pos": "noun",
+      "meaning": {
+        "en": "(tall) building",
+        "ja": "会社や店が入っている、高い建物",
+        "ms": "bangunan (tinggi)"
+      }
+    },
+    {
+      "id": "ja-c19-005",
+      "text": "{家賃|やちん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rent",
+        "ja": "部屋を借りるために、毎月払うお金",
+        "ms": "sewa rumah"
+      }
+    },
+    {
+      "id": "ja-c19-006",
+      "text": "{敷金|しききん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "deposit (for a flat)",
+        "ja": "部屋を借りるとき、先に渡すお金",
+        "ms": "wang cagaran"
+      },
+      "note": {
+        "en": "You get it back when you leave, minus repairs.",
+        "ja": "出るときに返ってきます。修理のお金は引かれます。",
+        "ms": "Dipulangkan apabila keluar, ditolak kos baik pulih."
+      }
+    },
+    {
+      "id": "ja-c19-007",
+      "text": "{礼金|れいきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "key money (a thank-you payment to the owner)",
+        "ja": "大家さんにお礼として払うお金",
+        "ms": "wang terima kasih kepada tuan rumah"
+      },
+      "note": {
+        "en": "It does not come back.",
+        "ja": "返ってきません。",
+        "ms": "Wang ini tidak dipulangkan."
+      }
+    },
+    {
+      "id": "ja-c19-008",
+      "text": "{契約|けいやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "contract",
+        "ja": "「借ります」「貸します」という約束",
+        "ms": "kontrak"
+      },
+      "note": {
+        "en": "Add します: {契約|けいやく}します.",
+        "ja": "「{契約|けいやく}します」と使います。",
+        "ms": "Tambah します: {契約|けいやく}します."
+      }
+    },
+    {
+      "id": "ja-c19-009",
+      "text": "{大家|おおや}さん",
+      "pos": "noun",
+      "meaning": {
+        "en": "landlord, landlady",
+        "ja": "部屋を貸している人",
+        "ms": "tuan rumah"
+      }
+    },
+    {
+      "id": "ja-c19-010",
+      "text": "{間取|まど}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "layout (of a home)",
+        "ja": "部屋がいくつあって、どこにあるか",
+        "ms": "susun atur rumah"
+      }
+    },
+    {
+      "id": "ja-c19-011",
+      "text": "{和室|わしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese-style room",
+        "ja": "畳の部屋",
+        "ms": "bilik gaya Jepun"
+      },
+      "near": [
+        "{洋室|ようしつ}"
+      ]
+    },
+    {
+      "id": "ja-c19-012",
+      "text": "{洋室|ようしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Western-style room",
+        "ja": "畳がない部屋",
+        "ms": "bilik gaya Barat"
+      },
+      "near": [
+        "{和室|わしつ}"
+      ]
+    },
+    {
+      "id": "ja-c19-013",
+      "text": "{畳|たたみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tatami mat",
+        "ja": "和室の床に使う物",
+        "ms": "tikar tatami"
+      }
+    },
+    {
+      "id": "ja-c19-014",
+      "text": "{押|お}し{入|い}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese closet (for bedding)",
+        "ja": "和室の、布団などを入れる所",
+        "ms": "almari dinding gaya Jepun"
+      }
+    },
+    {
+      "id": "ja-c19-015",
+      "text": "ベランダ",
+      "pos": "noun",
+      "meaning": {
+        "en": "balcony",
+        "ja": "部屋の外にあって、洗濯物を置く所",
+        "ms": "balkoni"
+      }
+    },
+    {
+      "id": "ja-c19-016",
+      "text": "{玄関|げんかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "entrance hall, front door",
+        "ja": "靴を脱いで、家に入る所",
+        "ms": "pintu depan, ruang masuk"
+      }
+    },
+    {
+      "id": "ja-c19-017",
+      "text": "{廊下|ろうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "corridor, hallway",
+        "ja": "部屋と部屋をつなぐ、細い道",
+        "ms": "koridor"
+      }
+    },
+    {
+      "id": "ja-c19-018",
+      "text": "{庭|にわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "garden, yard",
+        "ja": "家のとなりの、花や木がある所",
+        "ms": "halaman, taman rumah"
+      }
+    },
+    {
+      "id": "ja-c19-019",
+      "text": "{屋根|やね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "roof",
+        "ja": "家のいちばん上にあって、雨を止める物",
+        "ms": "bumbung"
+      }
+    },
+    {
+      "id": "ja-c19-020",
+      "text": "{壁|かべ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wall",
+        "ja": "部屋の横にある、写真をかける所",
+        "ms": "dinding"
+      }
+    },
+    {
+      "id": "ja-c19-021",
+      "text": "{柱|はしら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pillar",
+        "ja": "屋根の下で、家を立てている物",
+        "ms": "tiang"
+      }
+    },
+    {
+      "id": "ja-c19-022",
+      "text": "{日当|ひあ}たり",
+      "pos": "noun",
+      "meaning": {
+        "en": "sunlight (that a room gets)",
+        "ja": "部屋に入る、太陽の光",
+        "ms": "cahaya matahari (yang masuk)"
+      }
+    },
+    {
+      "id": "ja-c19-023",
+      "text": "{眺|なが}め",
+      "pos": "noun",
+      "meaning": {
+        "en": "view (from a place)",
+        "ja": "窓などから見えるもの",
+        "ms": "pemandangan (dari satu tempat)"
+      },
+      "near": [
+        "{景色|けしき}"
+      ]
+    },
+    {
+      "id": "ja-c19-024",
+      "text": "{景色|けしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scenery, view",
+        "ja": "山や海など、見てきれいなもの",
+        "ms": "pemandangan"
+      },
+      "near": [
+        "{眺|なが}め"
+      ]
+    },
+    {
+      "id": "ja-c19-025",
+      "text": "{商店街|しょうてんがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shopping street",
+        "ja": "小さい店が並ぶ道",
+        "ms": "deretan kedai"
+      }
+    },
+    {
+      "id": "ja-c19-026",
+      "text": "{住宅|じゅうたく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "housing, residence",
+        "ja": "人が住むための建物。ニュースやお知らせのことば",
+        "ms": "kediaman, perumahan"
+      }
+    },
+    {
+      "id": "ja-c19-027",
+      "text": "{郊外|こうがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "suburbs",
+        "ja": "町の中心から少し離れた所",
+        "ms": "pinggir bandar"
+      }
+    },
+    {
+      "id": "ja-c19-028",
+      "text": "{都会|とかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "big city",
+        "ja": "人や店が多い、大きい町",
+        "ms": "bandar besar"
+      },
+      "near": [
+        "{田舎|いなか}"
+      ]
+    },
+    {
+      "id": "ja-c19-029",
+      "text": "{田舎|いなか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "countryside; one's home village",
+        "ja": "人が少なくて、山や川が近い所",
+        "ms": "kampung, desa"
+      },
+      "near": [
+        "{都会|とかい}"
+      ]
+    },
+    {
+      "id": "ja-c19-030",
+      "text": "{東|ひがし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "east",
+        "ja": "朝、太陽が出るほう",
+        "ms": "timur"
+      }
+    },
+    {
+      "id": "ja-c19-031",
+      "text": "{西|にし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "west",
+        "ja": "夕方、太陽が見えるほう",
+        "ms": "barat"
+      }
+    },
+    {
+      "id": "ja-c19-032",
+      "text": "{南|みなみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "south",
+        "ja": "日本で、いちばん日当たりがいいほう",
+        "ms": "selatan"
+      }
+    },
+    {
+      "id": "ja-c19-033",
+      "text": "{北|きた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "north",
+        "ja": "日本で、寒いほう",
+        "ms": "utara"
+      }
+    },
+    {
+      "id": "ja-c19-034",
+      "text": "〜{向|む}き",
+      "pos": "suffix",
+      "meaning": {
+        "en": "facing …",
+        "ja": "窓や玄関が、どちらを見ているか",
+        "ms": "menghadap …"
+      },
+      "note": {
+        "en": "{南|みなみ}{向|む}き: facing south.",
+        "ja": "「南向き」は、窓が南にあることです。",
+        "ms": "{南|みなみ}{向|む}き: menghadap selatan."
+      }
+    },
+    {
+      "id": "ja-c19-035",
+      "text": "{徒歩|とほ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "on foot",
+        "ja": "歩いて行くこと。広告やお知らせのことば",
+        "ms": "berjalan kaki"
+      }
+    },
+    {
+      "id": "ja-c19-036",
+      "text": "{距離|きょり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "distance",
+        "ja": "ここからそこまで、どのぐらい遠いか",
+        "ms": "jarak"
+      }
+    },
+    {
+      "id": "ja-c19-037",
+      "text": "{見学|けんがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a visit to look round",
+        "ja": "行って、どんな所か見ること",
+        "ms": "lawatan melihat-lihat"
+      },
+      "note": {
+        "en": "Add します: {見学|けんがく}します.",
+        "ja": "「{見学|けんがく}します」と使います。",
+        "ms": "Tambah します: {見学|けんがく}します."
+      }
+    },
+    {
+      "id": "ja-c19-038",
+      "text": "{条件|じょうけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "condition, requirement",
+        "ja": "「これがなければだめ」ということ",
+        "ms": "syarat"
+      }
+    },
+    {
+      "id": "ja-c19-039",
+      "text": "{希望|きぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "what you want, wish; hope",
+        "ja": "「こうしたい」と思うこと",
+        "ms": "kehendak, harapan"
+      },
+      "note": {
+        "en": "Add します: {希望|きぼう}します.",
+        "ja": "「{希望|きぼう}します」と使います。",
+        "ms": "Tambah します: {希望|きぼう}します."
+      }
+    },
+    {
+      "id": "ja-c19-040",
+      "text": "{予算|よさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "budget",
+        "ja": "使えるお金の計画",
+        "ms": "bajet"
+      }
+    },
+    {
+      "id": "ja-c19-041",
+      "text": "{環境|かんきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "surroundings, environment",
+        "ja": "住んでいる所のまわりのようす",
+        "ms": "persekitaran"
+      }
+    },
+    {
+      "id": "ja-c19-042",
+      "text": "{騒音|そうおん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "noise (that disturbs)",
+        "ja": "うるさくて困る音",
+        "ms": "bunyi bising"
+      }
+    },
+    {
+      "id": "ja-c19-043",
+      "text": "{安心|あんしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "peace of mind, feeling at ease",
+        "ja": "心配がない気持ち",
+        "ms": "rasa lega, tidak bimbang"
+      },
+      "note": {
+        "en": "Add します: {安心|あんしん}します.",
+        "ja": "「{安心|あんしん}します」と使います。",
+        "ms": "Tambah します: {安心|あんしん}します."
+      }
+    },
+    {
+      "id": "ja-c19-044",
+      "text": "おすすめ",
+      "pos": "noun",
+      "meaning": {
+        "en": "something you recommend",
+        "ja": "「これがいいですよ」と言いたい物",
+        "ms": "sesuatu yang disyorkan"
+      }
+    },
+    {
+      "id": "ja-c19-045",
+      "text": "{住民|じゅうみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "resident",
+        "ja": "そこに住んでいる人。お知らせのことば",
+        "ms": "penduduk"
+      }
+    },
+    {
+      "id": "ja-c19-046",
+      "text": "{引|ひ}っ{越|こ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "moving house",
+        "ja": "住む家が変わること",
+        "ms": "pindah rumah"
+      }
+    },
+    {
+      "id": "ja-c19-047",
+      "text": "{家具|かぐ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "furniture",
+        "ja": "ベッドやテーブルなど、部屋に置く大きい物",
+        "ms": "perabot"
+      }
+    },
+    {
+      "id": "ja-c19-048",
+      "text": "カーテン",
+      "pos": "noun",
+      "meaning": {
+        "en": "curtain",
+        "ja": "窓にかける、大きい布",
+        "ms": "langsir"
+      }
+    },
+    {
+      "id": "ja-c19-049",
+      "text": "ベッド",
+      "pos": "noun",
+      "meaning": {
+        "en": "bed",
+        "ja": "寝るための家具",
+        "ms": "katil"
+      }
+    },
+    {
+      "id": "ja-c19-050",
+      "text": "ソファー",
+      "pos": "noun",
+      "meaning": {
+        "en": "sofa",
+        "ja": "二人か三人で座る、柔らかいいす",
+        "ms": "sofa"
+      }
+    },
+    {
+      "id": "ja-c19-051",
+      "text": "{本棚|ほんだな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bookshelf",
+        "ja": "本を並べる家具",
+        "ms": "rak buku"
+      }
+    },
+    {
+      "id": "ja-c19-052",
+      "text": "{布団|ふとん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "futon, bedding",
+        "ja": "畳の上に置いて、寝る物",
+        "ms": "tilam dan selimut Jepun"
+      }
+    },
+    {
+      "id": "ja-c19-053",
+      "text": "{毛布|もうふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blanket",
+        "ja": "寒い夜、寝るときにかける物",
+        "ms": "selimut"
+      }
+    },
+    {
+      "id": "ja-c19-054",
+      "text": "{枕|まくら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pillow",
+        "ja": "寝るとき、頭を置く物",
+        "ms": "bantal"
+      }
+    },
+    {
+      "id": "ja-c19-055",
+      "text": "{平日|へいじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weekday",
+        "ja": "月曜日から金曜日まで",
+        "ms": "hari bekerja"
+      }
+    },
+    {
+      "id": "ja-c19-056",
+      "text": "{祝日|しゅくじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "public holiday",
+        "ja": "国が決めた、休みの日",
+        "ms": "cuti umum"
+      }
+    },
+    {
+      "id": "ja-c19-057",
+      "text": "{期間|きかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "period, term",
+        "ja": "いつからいつまでか",
+        "ms": "tempoh"
+      }
+    },
+    {
+      "id": "ja-c19-058",
+      "text": "ペット",
+      "pos": "noun",
+      "meaning": {
+        "en": "pet",
+        "ja": "家でいっしょに住む、犬や猫など",
+        "ms": "haiwan peliharaan"
+      }
+    },
+    {
+      "id": "ja-c19-059",
+      "text": "{最寄|もよ}り{駅|えき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nearest station",
+        "ja": "家から、いちばん近い駅",
+        "ms": "stesen terdekat"
+      }
+    },
+    {
+      "id": "ja-c19-060",
+      "text": "{各駅停車|かくえきていしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "local train (stops everywhere)",
+        "ja": "全部の駅に止まる電車",
+        "ms": "tren yang berhenti di semua stesen"
+      },
+      "near": [
+        "{急行|きゅうこう}",
+        "{特急|とっきゅう}"
+      ]
+    },
+    {
+      "id": "ja-c19-061",
+      "text": "{急行|きゅうこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "express train",
+        "ja": "大きい駅だけに止まる電車",
+        "ms": "tren ekspres"
+      },
+      "near": [
+        "{特急|とっきゅう}",
+        "{各駅停車|かくえきていしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c19-062",
+      "text": "{特急|とっきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "limited express",
+        "ja": "いちばん速い電車",
+        "ms": "tren ekspres terhad"
+      },
+      "near": [
+        "{急行|きゅうこう}",
+        "{各駅停車|かくえきていしゃ}"
+      ]
+    },
+    {
+      "id": "ja-c19-063",
+      "text": "{通勤|つうきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "commuting to work",
+        "ja": "会社へ行って、帰ること",
+        "ms": "ulang-alik ke tempat kerja"
+      },
+      "note": {
+        "en": "Add します: {通勤|つうきん}します.",
+        "ja": "「{通勤|つうきん}します」と使います。",
+        "ms": "Tambah します: {通勤|つうきん}します."
+      }
+    },
+    {
+      "id": "ja-c19-064",
+      "text": "{通学|つうがく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "going to school",
+        "ja": "学校へ行って、帰ること",
+        "ms": "ulang-alik ke sekolah"
+      },
+      "note": {
+        "en": "Add します: {通学|つうがく}します.",
+        "ja": "「{通学|つうがく}します」と使います。",
+        "ms": "Tambah します: {通学|つうがく}します."
+      }
+    },
+    {
+      "id": "ja-c19-065",
+      "text": "{光熱費|こうねつひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "utility bills",
+        "ja": "電気やガスや水に払うお金",
+        "ms": "bil utiliti"
+      }
+    },
+    {
+      "id": "ja-c19-066",
+      "text": "{新築|しんちく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "newly built",
+        "ja": "できたばかりの建物",
+        "ms": "baru dibina"
+      },
+      "near": [
+        "{中古|ちゅうこ}"
+      ]
+    },
+    {
+      "id": "ja-c19-067",
+      "text": "{中古|ちゅうこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "second-hand, used",
+        "ja": "前にだれかが使っていた物",
+        "ms": "terpakai"
+      },
+      "near": [
+        "{新築|しんちく}"
+      ]
+    },
+    {
+      "id": "ja-c19-068",
+      "text": "{設備|せつび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "facilities, fittings",
+        "ja": "エアコンやお風呂など、部屋にある便利な物",
+        "ms": "kemudahan"
+      }
+    },
+    {
+      "id": "ja-c19-069",
+      "text": "{収納|しゅうのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "storage space",
+        "ja": "物を入れておく所",
+        "ms": "ruang simpanan"
+      }
+    },
+    {
+      "id": "ja-c19-070",
+      "text": "{一人暮|ひとりぐ}らし",
+      "pos": "noun",
+      "meaning": {
+        "en": "living alone",
+        "ja": "一人で住むこと",
+        "ms": "tinggal seorang diri"
+      }
+    },
+    {
+      "id": "ja-c19-071",
+      "text": "{両方|りょうほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "both",
+        "ja": "二つとも",
+        "ms": "kedua-duanya"
+      }
+    },
+    {
+      "id": "ja-c19-072",
+      "text": "{片方|かたほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one of the two",
+        "ja": "二つの中の一つ",
+        "ms": "sebelah, satu daripada dua"
+      }
+    },
+    {
+      "id": "ja-c19-073",
+      "text": "まわり",
+      "pos": "noun",
+      "meaning": {
+        "en": "around, the area around",
+        "ja": "そこの近く、全部のほう",
+        "ms": "sekeliling"
+      }
+    },
+    {
+      "id": "ja-c19-074",
+      "text": "{向|む}かい",
+      "pos": "noun",
+      "meaning": {
+        "en": "opposite, across from",
+        "ja": "道の反対のほう",
+        "ms": "seberang"
+      }
+    },
+    {
+      "id": "ja-c19-075",
+      "text": "{奥|おく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the back, far inside",
+        "ja": "入口から遠い所",
+        "ms": "bahagian dalam, belakang"
+      },
+      "near": [
+        "{手前|てまえ}"
+      ]
+    },
+    {
+      "id": "ja-c19-076",
+      "text": "{手前|てまえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "this side, just before",
+        "ja": "自分に近いほう",
+        "ms": "sebelah sini, sebelum"
+      },
+      "near": [
+        "{奥|おく}"
+      ]
+    },
+    {
+      "id": "ja-c19-077",
+      "text": "あたり",
+      "pos": "noun",
+      "meaning": {
+        "en": "area, neighbourhood",
+        "ja": "その場所の近く",
+        "ms": "kawasan sekitar"
+      }
+    },
+    {
+      "id": "ja-c19-078",
+      "text": "{地下|ちか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "basement, underground",
+        "ja": "一階の下",
+        "ms": "bawah tanah"
+      }
+    },
+    {
+      "id": "ja-c19-079",
+      "text": "そちら",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "there, your side (polite)",
+        "ja": "「そこ」「そっち」のていねいな言い方",
+        "ms": "di sana, pihak awak (sopan)"
+      }
+    },
+    {
+      "id": "ja-c19-080",
+      "text": "あちら",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "over there (polite)",
+        "ja": "「あそこ」のていねいな言い方",
+        "ms": "di sebelah sana (sopan)"
+      }
+    },
+    {
+      "id": "ja-c19-081",
+      "text": "{方|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person (polite)",
+        "ja": "「人」のていねいな言い方",
+        "ms": "orang (sopan)"
+      }
+    },
+    {
+      "id": "ja-c19-082",
+      "text": "お",
+      "pos": "prefix",
+      "meaning": {
+        "en": "(makes a request or a noun polite)",
+        "ja": "ていねいに言うとき、前に付けることば",
+        "ms": "(menjadikan kata lebih sopan)"
+      },
+      "note": {
+        "en": "お{入|はい}りください: please come in. Take ます off: {入|はい}ります → お{入|はい}りください.",
+        "ja": "「お＋（ますの前）＋ください」は、ていねいな頼み方です。",
+        "ms": "お{入|はい}りください: sila masuk. Buang ます: {入|はい}ります → お{入|はい}りください."
+      }
+    },
+    {
+      "id": "ja-c19-083",
+      "text": "ご",
+      "pos": "prefix",
+      "meaning": {
+        "en": "(polite, before many two-kanji words)",
+        "ja": "ご家族、ご予算など、ていねいに言うとき",
+        "ms": "(sopan, sebelum banyak kata dua kanji)"
+      }
+    },
+    {
+      "id": "ja-c19-084",
+      "text": "いかが",
+      "pos": "question word",
+      "meaning": {
+        "en": "how, how about (polite)",
+        "ja": "「どう」のていねいな言い方",
+        "ms": "bagaimana (sopan)"
+      }
+    },
+    {
+      "id": "ja-c19-085",
+      "text": "{屋|や}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "… shop; person who sells …",
+        "ja": "何かを売る店を表すことば",
+        "ms": "kedai …, penjual …"
+      }
+    },
+    {
+      "id": "ja-c19-086",
+      "text": "{変|か}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "change (by itself)",
+        "ja": "前とちがうようになること",
+        "ms": "berubah"
+      }
+    },
+    {
+      "id": "ja-c19-087",
+      "text": "{戻|もど}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go back, return",
+        "ja": "前にいた所へ、また行くこと",
+        "ms": "kembali, balik semula"
+      }
+    },
+    {
+      "id": "ja-c19-088",
+      "text": "{通|とお}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass through, go along",
+        "ja": "道などを歩いたり、車で行ったりすること",
+        "ms": "lalu, melalui"
+      }
+    },
+    {
+      "id": "ja-c19-089",
+      "text": "{触|さわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "touch",
+        "ja": "手を物に付けること",
+        "ms": "menyentuh"
+      },
+      "note": {
+        "en": "With に: {壁|かべ}に {触|さわ}らないで ください.",
+        "ja": "「〜に触ります」と使います。",
+        "ms": "Dengan に: {壁|かべ}に {触|さわ}らないで ください."
+      }
+    },
+    {
+      "id": "ja-c19-090",
+      "text": "{当|あ}たります",
+      "pos": "verb",
+      "meaning": {
+        "en": "hit; (sun) shine on",
+        "ja": "ボールや太陽の光が、そこに来ること",
+        "ms": "terkena; disinari"
+      }
+    },
+    {
+      "id": "ja-c19-091",
+      "text": "{過|す}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass, go past",
+        "ja": "そこより先へ行くこと",
+        "ms": "melepasi, berlalu"
+      }
+    },
+    {
+      "id": "ja-c19-092",
+      "text": "{含|ふく}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "include",
+        "ja": "その中に入っていること",
+        "ms": "termasuk"
+      }
+    },
+    {
+      "id": "ja-c19-093",
+      "text": "{迷|まよ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "be unsure, hesitate; get lost",
+        "ja": "どちらがいいか、決められないこと",
+        "ms": "teragak-agak; sesat"
+      }
+    },
+    {
+      "id": "ja-c19-094",
+      "text": "{諦|あきら}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "give up",
+        "ja": "「もうできない」と思って、やめること",
+        "ms": "berputus asa, melupakan"
+      }
+    },
+    {
+      "id": "ja-c19-095",
+      "text": "{片付|かたづ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "tidy up, put away",
+        "ja": "物を、きれいに元の所へ入れること",
+        "ms": "mengemas"
+      }
+    },
+    {
+      "id": "ja-c19-096",
+      "text": "{移|うつ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "move (to another place)",
+        "ja": "今の所から、別の所へ行くこと",
+        "ms": "berpindah"
+      }
+    },
+    {
+      "id": "ja-c19-097",
+      "text": "{確|たし}かめます",
+      "pos": "verb",
+      "meaning": {
+        "en": "check, make sure",
+        "ja": "まちがいがないか、もう一度見ること",
+        "ms": "memastikan"
+      }
+    },
+    {
+      "id": "ja-c19-098",
+      "text": "{並|なら}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "line up, stand in a row",
+        "ja": "人や店が、一つの線になること",
+        "ms": "berbaris, beratur"
+      }
+    },
+    {
+      "id": "ja-c19-099",
+      "text": "{渡|わた}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "cross (a street, a bridge)",
+        "ja": "道や川の、向こうへ行くこと",
+        "ms": "menyeberang"
+      }
+    },
+    {
+      "id": "ja-c19-100",
+      "text": "{貼|は}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "stick, put up",
+        "ja": "紙などを壁に付けること",
+        "ms": "menampal"
+      }
+    },
+    {
+      "id": "ja-c19-101",
+      "text": "{塗|ぬ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "paint; spread on",
+        "ja": "壁に色を付けること",
+        "ms": "mengecat; menyapu"
+      }
+    },
+    {
+      "id": "ja-c19-102",
+      "text": "ありがたい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "welcome, something to be thankful for",
+        "ja": "「ありがとう」と言いたい気持ち",
+        "ms": "amat dihargai"
+      }
+    },
+    {
+      "id": "ja-c19-103",
+      "text": "{快適|かいてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "comfortable",
+        "ja": "そこにいて、気持ちがいいようす",
+        "ms": "selesa"
+      }
+    },
+    {
+      "id": "ja-c19-104",
+      "text": "{不便|ふべん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "inconvenient",
+        "ja": "便利じゃないようす",
+        "ms": "menyusahkan, tidak mudah"
+      }
+    },
+    {
+      "id": "ja-c19-105",
+      "text": "{理想的|りそうてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "ideal",
+        "ja": "「これがいちばんいい」と思うようす",
+        "ms": "ideal"
+      }
+    },
+    {
+      "id": "ja-c19-106",
+      "text": "{十分|じゅうぶん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "enough",
+        "ja": "足りていて、もういらないようす",
+        "ms": "mencukupi"
+      }
+    },
+    {
+      "id": "ja-c19-107",
+      "text": "{不安|ふあん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "uneasy, anxious",
+        "ja": "心配で、落ち着かないようす",
+        "ms": "bimbang"
+      }
+    },
+    {
+      "id": "ja-c19-108",
+      "text": "{立派|りっぱ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "fine, splendid",
+        "ja": "大きくて、とてもいいようす",
+        "ms": "hebat, megah"
+      }
+    },
+    {
+      "id": "ja-c19-109",
+      "text": "こんな",
+      "pos": "determiner",
+      "meaning": {
+        "en": "this kind of",
+        "ja": "これと同じような",
+        "ms": "begini, seperti ini"
+      }
+    },
+    {
+      "id": "ja-c19-110",
+      "text": "そんな",
+      "pos": "determiner",
+      "meaning": {
+        "en": "that kind of",
+        "ja": "それと同じような",
+        "ms": "begitu, seperti itu"
+      }
+    },
+    {
+      "id": "ja-c19-111",
+      "text": "そして",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "and then, and",
+        "ja": "前のことに、もう一つ足すとき",
+        "ms": "dan, kemudian"
+      }
+    },
+    {
+      "id": "ja-c19-112",
+      "text": "しかし",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "however, but",
+        "ja": "「でも」より、かたい言い方",
+        "ms": "namun, tetapi"
+      },
+      "note": {
+        "en": "For writing and speeches; friends say でも.",
+        "ja": "書くときや発表に使います。友だちには「でも」です。",
+        "ms": "Untuk tulisan dan ucapan; dengan kawan, でも."
+      }
+    },
+    {
+      "id": "ja-c19-113",
+      "text": "さらに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "furthermore, even more",
+        "ja": "もっと、その上に",
+        "ms": "tambahan lagi, lebih lagi"
+      }
+    },
+    {
+      "id": "ja-c19-114",
+      "text": "なるべく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as far as possible",
+        "ja": "できるだけ",
+        "ms": "seboleh-bolehnya"
+      }
+    },
+    {
+      "id": "ja-c19-115",
+      "text": "けっこう",
+      "pos": "adverb",
+      "meaning": {
+        "en": "fairly, quite",
+        "ja": "思ったより、ずっと",
+        "ms": "agak"
+      }
+    },
+    {
+      "id": "ja-c19-116",
+      "text": "ほとんど",
+      "pos": "adverb",
+      "meaning": {
+        "en": "almost (all)",
+        "ja": "100パーセントに近いとき",
+        "ms": "hampir (semua)"
+      }
+    },
+    {
+      "id": "ja-c19-117",
+      "text": "{意外|いがい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "surprisingly",
+        "ja": "思っていたことと、ちがうとき",
+        "ms": "di luar jangkaan"
+      }
+    },
+    {
+      "id": "ja-c19-118",
+      "text": "{一応|いちおう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "just in case, for what it's worth",
+        "ja": "十分じゃないかもしれないけれど、するとき",
+        "ms": "sebagai langkah berjaga-jaga"
+      }
+    },
+    {
+      "id": "ja-c19-119",
+      "text": "とにかく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "anyway, in any case",
+        "ja": "ほかのことは考えないで、まず",
+        "ms": "apa-apa pun"
+      }
+    },
+    {
+      "id": "ja-c19-120",
+      "text": "〜やすい",
+      "pos": "suffix",
+      "meaning": {
+        "en": "easy to …",
+        "ja": "することが簡単なとき",
+        "ms": "mudah untuk …"
+      },
+      "note": {
+        "en": "Take ます off: {使|つか}います → {使|つか}いやすい. It bends like {高|たか}い.",
+        "ja": "「ます」を取って付けます。「高い」と同じように変わります。",
+        "ms": "Buang ます: {使|つか}います → {使|つか}いやすい. Berubah seperti {高|たか}い."
+      },
+      "near": [
+        "〜にくい"
+      ]
+    },
+    {
+      "id": "ja-c19-121",
+      "text": "〜にくい",
+      "pos": "suffix",
+      "meaning": {
+        "en": "hard to …",
+        "ja": "することが難しいとき",
+        "ms": "sukar untuk …"
+      },
+      "near": [
+        "〜やすい"
+      ]
+    },
+    {
+      "id": "ja-c19-122",
+      "text": "し",
+      "pos": "particle",
+      "meaning": {
+        "en": "and what's more (giving reasons)",
+        "ja": "理由をいくつか並べるとき",
+        "ms": "lagipun (memberi sebab)"
+      },
+      "note": {
+        "en": "After the plain form: {広|ひろ}いし、{駅|えき}に {近|ちか}いし. A noun takes だ: {新築|しんちく}だし.",
+        "ja": "普通の形の後に付けます。名詞には「だ」を付けます。",
+        "ms": "Selepas bentuk biasa: {広|ひろ}いし. Kata nama perlukan だ: {新築|しんちく}だし."
+      }
+    },
+    {
+      "id": "ja-c19-123",
+      "text": "ほど",
+      "pos": "particle",
+      "meaning": {
+        "en": "(not) as … as",
+        "ja": "くらべて、「それより下だ」と言うとき",
+        "ms": "(tidak) se…"
+      },
+      "note": {
+        "en": "{前|まえ}の {部屋|へや}ほど {広|ひろ}くないです.",
+        "ja": "後ろは「ない」の形です。",
+        "ms": "Diikuti bentuk ない: {前|まえ}の {部屋|へや}ほど {広|ひろ}くないです."
+      }
+    },
+    {
+      "id": "ja-c19-124",
+      "text": "とか",
+      "pos": "particle",
+      "meaning": {
+        "en": "things like, such as",
+        "ja": "例を並べるとき。話すときのことば",
+        "ms": "seperti, macam"
+      }
+    },
+    {
+      "id": "ja-c19-125",
+      "text": "か{所|しょ}",
+      "pos": "counter",
+      "meaning": {
+        "en": "places, spots",
+        "ja": "場所を数えることば",
+        "ms": "tempat (penjodoh bilangan)"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c19-f01",
+      "pattern": "___やすいです。/ ___にくいです。",
+      "sentences": [
+        {
+          "text": "この アパート‿は {駅|えき}‿に {近|ちか}くて、{住|す}みやすい‿です。",
+          "meaning": {
+            "en": "This flat is near the station and nice to live in.",
+            "ja": "引っ越した人に、感想を聞きました",
+            "ms": "Flat ini dekat dengan stesen dan selesa didiami."
+          }
+        },
+        {
+          "text": "この {地図|ちず}‿は {字|じ}‿が {大|おお}きくて、{見|み}やすい‿です。",
+          "meaning": {
+            "en": "This map has big letters and is easy to read.",
+            "ja": "二つの地図を比べます",
+            "ms": "Peta ini hurufnya besar dan mudah dibaca."
+          }
+        },
+        {
+          "text": "ドア‿が {重|おも}くて、{開|あ}けにくい‿です。",
+          "meaning": {
+            "en": "The door is heavy and hard to open.",
+            "ja": "古い家を見学しています",
+            "ms": "Pintu itu berat dan sukar dibuka."
+          }
+        },
+        {
+          "text": "{漢字|かんじ}‿の {名前|なまえ}‿は {覚|おぼ}えにくい‿ですね。",
+          "meaning": {
+            "en": "Kanji names are hard to remember, aren't they?",
+            "ja": "隣の人の名前を聞きました",
+            "ms": "Nama dalam kanji sukar diingat, kan?"
+          }
+        },
+        {
+          "text": "もっと {使|つか}いやすい {台所|だいどころ}‿が いい‿です。",
+          "meaning": {
+            "en": "I'd like a kitchen that is easier to use.",
+            "ja": "不動産屋で、希望を言います",
+            "ms": "Saya mahu dapur yang lebih mudah digunakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f02",
+      "pattern": "___し、___し、___。",
+      "sentences": [
+        {
+          "text": "{駅|えき}‿に {近|ちか}いし、{家賃|やちん}‿も {安|やす}いし、ここ‿に {決|き}めます。",
+          "meaning": {
+            "en": "It's near the station and the rent is low too, so I'll take this one.",
+            "ja": "部屋を選んだ理由を話します",
+            "ms": "Dekat dengan stesen, sewanya pun murah, jadi saya pilih yang ini."
+          }
+        },
+        {
+          "text": "{日当|ひあ}たり‿も いいし、{静|しず}か‿だし、{理想的|りそうてき}‿です。",
+          "meaning": {
+            "en": "It gets good sun and it's quiet: it's ideal.",
+            "ja": "見学の後で、友だちに話します",
+            "ms": "Cahaya mataharinya baik, tempatnya pun tenang; memang ideal."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿だし、{寒|さむ}いし、{今日|きょう}‿は {出|で}かけません。",
+          "meaning": {
+            "en": "It's raining and it's cold, so I'm not going out today.",
+            "ja": "休みの日に、うちにいる理由です",
+            "ms": "Hujan, sejuk pula, jadi hari ini saya tidak keluar."
+          }
+        },
+        {
+          "text": "あ‿の {店|みせ}‿は おいしいし、{店員|てんいん}‿も {親切|しんせつ}‿ですよ。",
+          "meaning": {
+            "en": "That place has good food, and the staff are kind too.",
+            "ja": "近所の店を教えます",
+            "ms": "Kedai itu sedap, pekerjanya pun baik hati."
+          }
+        },
+        {
+          "text": "お{金|かね}‿も ないし、{時間|じかん}‿も ないし、{旅行|りょこう}‿は {無理|むり}‿です。",
+          "meaning": {
+            "en": "I've no money and no time, so a trip is out of the question.",
+            "ja": "友だちの誘いを断ります",
+            "ms": "Duit tak ada, masa pun tak ada, jadi tak mungkin melancong."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f03",
+      "pattern": "___は ___ほど ___ないです。",
+      "sentences": [
+        {
+          "text": "{今|いま}‿の {部屋|へや}‿は {前|まえ}‿の {部屋|へや}‿ほど {広|ひろ}くない‿です。",
+          "meaning": {
+            "en": "My room now is not as big as the last one.",
+            "ja": "引っ越しの後で、二つを比べます",
+            "ms": "Bilik saya sekarang tidak seluas bilik dahulu."
+          }
+        },
+        {
+          "text": "{郊外|こうがい}‿は {都会|とかい}‿ほど {便利|べんり}‿じゃありません。",
+          "meaning": {
+            "en": "The suburbs are not as handy as the city.",
+            "ja": "どこに住むか考えています",
+            "ms": "Pinggir bandar tidak semudah bandar besar."
+          }
+        },
+        {
+          "text": "バス‿は {電車|でんしゃ}‿ほど {速|はや}くない‿です。",
+          "meaning": {
+            "en": "The bus is not as fast as the train.",
+            "ja": "通勤の方法を選びます",
+            "ms": "Bas tidak selaju tren."
+          }
+        },
+        {
+          "text": "{引|ひ}っ{越|こ}し‿は {思|おも}った‿ほど {大変|たいへん}‿じゃありませんでした。",
+          "meaning": {
+            "en": "Moving wasn't as hard as I had thought.",
+            "ja": "荷物が少なくて、よかったです",
+            "ms": "Pindah rumah tidak sesusah yang saya sangka."
+          }
+        },
+        {
+          "text": "{東京|とうきょう}‿ほど {家賃|やちん}‿が {高|たか}い {町|まち}‿は ありません。",
+          "meaning": {
+            "en": "No town has rents as high as Tokyo's.",
+            "ja": "日本の町の話です",
+            "ms": "Tiada bandar yang sewanya semahal Tokyo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f04",
+      "pattern": "___ば ___ほど、___。",
+      "sentences": [
+        {
+          "text": "{駅|えき}‿に {近|ちか}ければ {近|ちか}い‿ほど、{家賃|やちん}‿は {高|たか}い‿です。",
+          "meaning": {
+            "en": "The nearer the station, the higher the rent.",
+            "ja": "不動産屋の人が説明します",
+            "ms": "Makin dekat dengan stesen, makin mahal sewanya."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿は {広|ひろ}ければ {広|ひろ}い‿ほど いい‿です。",
+          "meaning": {
+            "en": "The bigger the room, the better.",
+            "ja": "家族が多い人の希望です",
+            "ms": "Bilik makin luas makin baik."
+          }
+        },
+        {
+          "text": "{考|かんが}えれば {考|かんが}える‿ほど、{迷|まよ}います。",
+          "meaning": {
+            "en": "The more I think about it, the less I can decide.",
+            "ja": "二つの部屋が、どちらもいいです",
+            "ms": "Makin difikirkan, makin saya teragak-agak."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿は {話|はな}せば {話|はな}す‿ほど、{上手|じょうず}‿に なります‿よ。",
+          "meaning": {
+            "en": "The more you speak Japanese, the better you get.",
+            "ja": "会話が苦手な人に言います",
+            "ms": "Makin banyak bercakap bahasa Jepun, makin mahir."
+          }
+        },
+        {
+          "text": "この {町|まち}‿は、{住|す}めば {住|す}む‿ほど {好|す}き‿に なります。",
+          "meaning": {
+            "en": "The longer I live in this town, the more I like it.",
+            "ja": "十年住んでいる人の話です",
+            "ms": "Makin lama tinggal di bandar ini, makin saya suka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f05",
+      "pattern": "___でも いいです。",
+      "sentences": [
+        {
+          "text": "{場所|ばしょ}‿は どこでも いい‿です。",
+          "meaning": {
+            "en": "Anywhere will do.",
+            "ja": "会う所を友だちに決めてもらいます",
+            "ms": "Di mana-mana pun boleh."
+          }
+        },
+        {
+          "text": "{見学|けんがく}‿は いつでも できます‿よ。",
+          "meaning": {
+            "en": "You can look round at any time.",
+            "ja": "不動産屋の人が答えます",
+            "ms": "Awak boleh melawat bila-bila masa."
+          }
+        },
+        {
+          "text": "ペット‿が いて‿も {大丈夫|だいじょうぶ}‿なら、{何階|なんがい}でも いい‿です。",
+          "meaning": {
+            "en": "If pets are allowed, any floor is fine.",
+            "ja": "猫がいる人の条件です",
+            "ms": "Kalau haiwan peliharaan dibenarkan, tingkat berapa pun boleh."
+          }
+        },
+        {
+          "text": "この {駐車場|ちゅうしゃじょう}‿は だれでも {使|つか}えます。",
+          "meaning": {
+            "en": "Anyone can use this car park.",
+            "ja": "住民じゃない人も大丈夫です",
+            "ms": "Sesiapa pun boleh menggunakan tempat letak kereta ini."
+          }
+        },
+        {
+          "text": "わからない こと‿は {何|なに}でも {聞|き}いて ください。",
+          "meaning": {
+            "en": "Please ask me anything you don't understand.",
+            "ja": "新しい住民に言います",
+            "ms": "Tanyalah apa-apa sahaja yang tidak difahami."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f06",
+      "pattern": "___か、___か、___。",
+      "sentences": [
+        {
+          "text": "{駅|えき}‿に {近|ちか}い‿か、{部屋|へや}‿が {広|ひろ}い‿か、どちら‿が {大切|たいせつ}‿ですか。",
+          "meaning": {
+            "en": "Which matters more, being near the station or a big room?",
+            "ja": "条件を決めています",
+            "ms": "Yang mana lebih penting, dekat dengan stesen atau bilik yang luas?"
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿か バス‿で {通勤|つうきん}したい‿です。",
+          "meaning": {
+            "en": "I want to commute by train or bus.",
+            "ja": "不動産屋で、希望を言います",
+            "ms": "Saya mahu berulang-alik dengan tren atau bas."
+          }
+        },
+        {
+          "text": "{借|か}りる‿か {買|か}う‿か、まだ {迷|まよ}って います。",
+          "meaning": {
+            "en": "I'm still unsure whether to rent or buy.",
+            "ja": "家族で相談しています",
+            "ms": "Saya masih teragak-agak sama ada mahu menyewa atau membeli."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿か {日曜日|にちようび}‿に {見学|けんがく}できます‿か。",
+          "meaning": {
+            "en": "Can I look round on Saturday or Sunday?",
+            "ja": "平日は仕事があります",
+            "ms": "Boleh saya melawat pada Sabtu atau Ahad?"
+          }
+        },
+        {
+          "text": "この {部屋|へや}‿に {決|き}める‿か、もう{一度|いちど} {探|さが}す‿か、{相談|そうだん}しましょう。",
+          "meaning": {
+            "en": "Let's talk about whether to take this one or look again.",
+            "ja": "見学した後で、夫に言います",
+            "ms": "Jom berbincang sama ada pilih bilik ini atau cari lagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f07",
+      "pattern": "お___ください。",
+      "sentences": [
+        {
+          "text": "どうぞ お{入|はい}りください。",
+          "meaning": {
+            "en": "Please come in.",
+            "ja": "部屋を見に来た人に言います",
+            "ms": "Sila masuk."
+          }
+        },
+        {
+          "text": "こちら‿で お{待|ま}ちください。",
+          "meaning": {
+            "en": "Please wait here.",
+            "ja": "受付の人が言います",
+            "ms": "Sila tunggu di sini."
+          }
+        },
+        {
+          "text": "{玄関|げんかん}‿で {靴|くつ}‿を お{脱|ぬ}ぎください。",
+          "meaning": {
+            "en": "Please take off your shoes at the entrance.",
+            "ja": "和室がある家で言います",
+            "ms": "Sila tanggalkan kasut di ruang masuk."
+          }
+        },
+        {
+          "text": "この {紙|かみ}‿に お{名前|なまえ}‿を お{書|か}きください。",
+          "meaning": {
+            "en": "Please write your name on this paper.",
+            "ja": "不動産屋の受付です",
+            "ms": "Sila tulis nama anda pada kertas ini."
+          }
+        },
+        {
+          "text": "あちら‿の エレベーター‿を お{使|つか}いください。",
+          "meaning": {
+            "en": "Please use the lift over there.",
+            "ja": "ビルの一階で言います",
+            "ms": "Sila gunakan lif di sebelah sana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c19-f08",
+      "pattern": "___さは どのぐらいですか。",
+      "sentences": [
+        {
+          "text": "{部屋|へや}‿の {広|ひろ}さ‿は どのぐらい‿ですか。",
+          "meaning": {
+            "en": "How big is the room?",
+            "ja": "電話で不動産屋に聞きます",
+            "ms": "Berapakah keluasan bilik itu?"
+          }
+        },
+        {
+          "text": "{窓|まど}‿の {高|たか}さ‿を {測|はか}って ください。",
+          "meaning": {
+            "en": "Please measure the height of the window.",
+            "ja": "カーテンを買う前にします",
+            "ms": "Tolong ukur ketinggian tingkap."
+          }
+        },
+        {
+          "text": "{駅|えき}‿からの {近|ちか}さ‿で {選|えら}びました。",
+          "meaning": {
+            "en": "I chose it for how near it is to the station.",
+            "ja": "選んだ理由です",
+            "ms": "Saya memilihnya kerana dekat dengan stesen."
+          }
+        },
+        {
+          "text": "この {町|まち}‿の よさ‿は、{静|しず}か‿な ことです。",
+          "meaning": {
+            "en": "What's good about this town is that it's quiet.",
+            "ja": "住んでいる町を紹介します",
+            "ms": "Kebaikan bandar ini ialah suasananya yang tenang."
+          }
+        },
+        {
+          "text": "{冬|ふゆ}‿の {寒|さむ}さ‿は {意外|いがい}に {大丈夫|だいじょうぶ}‿でした。",
+          "meaning": {
+            "en": "The winter cold was surprisingly all right.",
+            "ja": "北の町に引っ越した人の話です",
+            "ms": "Kesejukan musim sejuk rupa-rupanya tidak teruk."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the estate agent's",
+      "ja": "不動産屋で",
+      "ms": "Di pejabat ejen hartanah"
+    },
+    "lines": [
+      {
+        "id": "ja-c19-s01",
+        "speaker": "{鈴木|すずき}",
+        "text": "いらっしゃいませ。どうぞ、こちら‿に お{座|すわ}りください。どんな お{部屋|へや}‿を お{探|さが}し‿ですか。",
+        "meaning": {
+          "en": "Welcome. Please have a seat here. What kind of place are you looking for?",
+          "ms": "Selamat datang. Sila duduk di sini. Rumah yang bagaimana dicari?"
+        }
+      },
+      {
+        "id": "ja-c19-s02",
+        "speaker": "アミン",
+        "text": "{駅|えき}‿に {近|ちか}くて、なるべく {静|しず}か‿な {部屋|へや}‿が いい‿です。{一人暮|ひとりぐ}らし‿です。",
+        "meaning": {
+          "en": "Near the station and as quiet as possible, please. I live alone.",
+          "ms": "Saya mahu yang dekat dengan stesen dan seboleh-bolehnya tenang. Saya tinggal seorang diri."
+        },
+        "wrong": [
+          {
+            "text": "{駅|えき}‿に {近|ちか}くて、なるべく {騒音|そうおん}‿が {多|おお}い {部屋|へや}‿が いい‿です。",
+            "why": {
+              "en": "{騒音|そうおん} is noise that disturbs. Nobody asks for it.",
+              "ja": "「騒音」は、うるさくて困る音です。",
+              "ms": "{騒音|そうおん} ialah bunyi yang mengganggu. Tiada siapa memintanya."
+            }
+          },
+          {
+            "text": "はい、わたし‿は お{座|すわ}りください。",
+            "why": {
+              "en": "お…ください asks the other person to do it.",
+              "ja": "「お〜ください」は、相手に頼むことばです。",
+              "ms": "お…ください meminta orang lain melakukannya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s03",
+        "speaker": "{鈴木|すずき}",
+        "text": "ご{予算|よさん}‿は どのぐらい‿ですか。",
+        "meaning": {
+          "en": "What is your budget?",
+          "ms": "Berapakah bajet anda?"
+        },
+        "wrong": [
+          {
+            "text": "{予算|よさん}‿は だれ‿ですか。",
+            "why": {
+              "en": "だれ asks who. A budget is an amount.",
+              "ja": "「だれ」は人を聞くことばです。",
+              "ms": "だれ bertanya siapa. Bajet ialah jumlah."
+            }
+          },
+          {
+            "text": "ご{予算|よさん}‿は {何階|なんがい}‿ですか。",
+            "why": {
+              "en": "{何階|なんがい} asks for a floor.",
+              "ja": "「何階」は、建物の階を聞きます。",
+              "ms": "{何階|なんがい} bertanya tingkat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s04",
+        "speaker": "アミン",
+        "text": "{家賃|やちん}‿は {光熱費|こうねつひ}‿を {含|ふく}まないで、{7|なな}{万|まん}{円|えん}‿までが いい‿です。",
+        "meaning": {
+          "en": "Up to 70,000 yen in rent, not counting utilities.",
+          "ms": "Sewa sehingga 70,000 yen, tidak termasuk bil utiliti."
+        },
+        "wrong": [
+          {
+            "text": "{家賃|やちん}‿は {7|なな}{万|まん}{円|えん}‿までに いい‿です。",
+            "why": {
+              "en": "まで is the limit. までに is a deadline.",
+              "ja": "「まで」は上の線、「までに」は締め切りです。",
+              "ms": "まで ialah had. までに ialah tarikh akhir."
+            }
+          },
+          {
+            "text": "{家賃|やちん}‿は {高|たか}ければ {高|たか}い‿ほど いい‿です。",
+            "why": {
+              "en": "That asks for the highest rent there is.",
+              "ja": "いちばん高い家賃がいい、という意味になります。",
+              "ms": "Itu meminta sewa yang paling mahal."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s05",
+        "speaker": "{鈴木|すずき}",
+        "text": "では、この アパート‿は いかが‿ですか。{南|みなみ}{向|む}き‿ですし、{駅|えき}‿まで {徒歩|とほ} {5分|ごふん}‿です。",
+        "meaning": {
+          "en": "Then how about this flat? It faces south, and it's a five-minute walk to the station.",
+          "ms": "Kalau begitu, bagaimana dengan flat ini? Menghadap selatan dan lima minit berjalan kaki ke stesen."
+        },
+        "wrong": [
+          {
+            "text": "では、この アパート‿は いかが‿ですか。{北|きた}{向|む}き‿だし、{暗|くら}いし、おすすめ‿です。",
+            "why": {
+              "en": "A dark room facing north is no reason to recommend it.",
+              "ja": "暗いことは、すすめる理由になりません。",
+              "ms": "Bilik gelap menghadap utara bukan sebab untuk mengesyorkannya."
+            }
+          },
+          {
+            "text": "では、この アパート‿は いくつ‿ですか。",
+            "why": {
+              "en": "いくつ counts things. To offer one, say いかがですか.",
+              "ja": "「いくつ」は数を聞きます。すすめるときは「いかがですか」です。",
+              "ms": "いくつ bertanya bilangan. Untuk menawarkan, いかがですか."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s06",
+        "speaker": "アミン",
+        "text": "{日当|ひあ}たり‿が よくて、{部屋|へや}‿も {使|つか}いやすそう‿ですね。でも、{写真|しゃしん}‿ほど {広|ひろ}くない‿かもしれません。",
+        "meaning": {
+          "en": "It gets good sun, and it looks easy to use. But it may not be as big as in the photos.",
+          "ms": "Cahayanya baik, dan nampak mudah digunakan. Tetapi mungkin tidak seluas dalam gambar."
+        },
+        "wrong": [
+          {
+            "text": "{写真|しゃしん}‿ほど {広|ひろ}い‿かもしれません。",
+            "why": {
+              "en": "After ほど in a comparison comes ない: {写真|しゃしん}ほど {広|ひろ}くない.",
+              "ja": "「ほど」の後は「ない」です。",
+              "ms": "Selepas ほど dalam perbandingan ialah ない: {写真|しゃしん}ほど {広|ひろ}くない."
+            }
+          },
+          {
+            "text": "{部屋|へや}‿も {使|つか}うやすい‿ですね。",
+            "why": {
+              "en": "Take ます off: {使|つか}いやすい.",
+              "ja": "「ます」を取って付けます：使いやすい。",
+              "ms": "Buang ます: {使|つか}いやすい."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s07",
+        "speaker": "{鈴木|すずき}",
+        "text": "では、{見学|けんがく}しません‿か。{今日|きょう}でも {明日|あした}でも、いつでも {大丈夫|だいじょうぶ}‿です。",
+        "meaning": {
+          "en": "Would you like to look round, then? Today, tomorrow, any time is fine.",
+          "ms": "Mahu melawat? Hari ini atau esok, bila-bila masa pun boleh."
+        },
+        "wrong": [
+          {
+            "text": "では、{諦|あきら}めません‿か。いつでも {大丈夫|だいじょうぶ}‿です。",
+            "why": {
+              "en": "{諦|あきら}める is to give up, before you have even seen it.",
+              "ja": "「諦める」は、やめることです。",
+              "ms": "{諦|あきら}める bermaksud berputus asa."
+            }
+          },
+          {
+            "text": "では、{見学|けんがく}しません‿か。だれでも {大丈夫|だいじょうぶ}‿です。",
+            "why": {
+              "en": "だれでも is anyone. Any time is いつでも.",
+              "ja": "「だれでも」は人、時間は「いつでも」です。",
+              "ms": "だれでも ialah sesiapa. Bila-bila masa ialah いつでも."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s08",
+        "speaker": "アミン",
+        "text": "じゃあ、{今日|きょう} お{願|ねが}いします。となり‿の {人|ひと}‿は どんな {方|かた}‿ですか。",
+        "meaning": {
+          "en": "Today, then, please. What are the neighbours like?",
+          "ms": "Kalau begitu, hari ini. Bagaimana jiran sebelahnya?"
+        },
+        "wrong": [
+          {
+            "text": "となり‿の {人|ひと}‿は どんな {家具|かぐ}‿ですか。",
+            "why": {
+              "en": "{家具|かぐ} is furniture. For people, {方|かた}.",
+              "ja": "「家具」は物です。人は「方」と言います。",
+              "ms": "{家具|かぐ} ialah perabot. Untuk orang, {方|かた}."
+            }
+          },
+          {
+            "text": "じゃあ、{今日|きょう} お{願|ねが}いします。となり‿の {人|ひと}‿は おいくら‿ですか。",
+            "why": {
+              "en": "That asks the price of the neighbour.",
+              "ja": "人の値段を聞くことになります。",
+              "ms": "Itu bertanya harga jiran."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s09",
+        "speaker": "{鈴木|すずき}",
+        "text": "{静|しず}か‿な ご{家族|かぞく}‿ですよ。{大家|おおや}さん‿も {親切|しんせつ}‿な {方|かた}‿です。",
+        "meaning": {
+          "en": "A quiet family. The landlord is kind too.",
+          "ms": "Keluarga yang pendiam. Tuan rumahnya pun baik."
+        },
+        "wrong": [
+          {
+            "text": "{静|しず}か‿な ご{家族|かぞく}‿ですから、{不安|ふあん}‿ですよ。",
+            "why": {
+              "en": "A quiet family is good news, not {不安|ふあん}.",
+              "ja": "静かなのは、いいことです。",
+              "ms": "Keluarga yang pendiam ialah berita baik, bukan {不安|ふあん}."
+            }
+          },
+          {
+            "text": "{大家|おおや}さん‿も {使|つか}いにくい {方|かた}‿です。",
+            "why": {
+              "en": "{使|つか}いにくい is for things, not people.",
+              "ja": "「使いにくい」は物に使います。",
+              "ms": "{使|つか}いにくい untuk benda, bukan orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s10",
+        "speaker": "アミン",
+        "text": "それ‿は ありがたい‿ですね。{駅|えき}‿にも {近|ちか}いし、{静|しず}か‿だし、{決|き}めたく なりました。",
+        "meaning": {
+          "en": "That's good to hear. It's near the station and quiet; I feel like taking it.",
+          "ms": "Baguslah. Dekat dengan stesen, tenang pula; saya rasa mahu memilihnya."
+        },
+        "wrong": [
+          {
+            "text": "{駅|えき}‿に {近|ちか}いし、だから {静|しず}か‿で、{決|き}めました。",
+            "why": {
+              "en": "Line up reasons with し … し.",
+              "ja": "理由は「〜し、〜し」と並べます。",
+              "ms": "Susun sebab dengan し … し."
+            }
+          },
+          {
+            "text": "それ‿は {残念|ざんねん}‿ですね。{駅|えき}‿にも {近|ちか}いし、{静|しず}か‿だし。",
+            "why": {
+              "en": "{残念|ざんねん} is for bad news.",
+              "ja": "「残念」は、よくない話に使います。",
+              "ms": "{残念|ざんねん} untuk berita buruk."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c19-s11",
+        "speaker": "{鈴木|すずき}",
+        "text": "{決|き}める {前|まえ}‿に、{契約|けいやく}‿の {条件|じょうけん}‿も {必|かなら}ず お{確|たし}かめください。",
+        "meaning": {
+          "en": "Before you decide, please be sure to check the terms of the contract too.",
+          "ms": "Sebelum membuat keputusan, pastikan syarat kontrak juga."
+        },
+        "wrong": [
+          {
+            "text": "{決|き}めた {前|まえ}‿に、{条件|じょうけん}‿を お{確|たし}かめください。",
+            "why": {
+              "en": "Before {前|まえ}に, the dictionary form: {決|き}める {前|まえ}に.",
+              "ja": "「前に」の前は「決める」です。",
+              "ms": "Sebelum {前|まえ}に, bentuk kamus: {決|き}める {前|まえ}に."
+            }
+          },
+          {
+            "text": "{契約|けいやく}‿の {条件|じょうけん}‿は、{見|み}なくて‿も いい‿ですよ。",
+            "why": {
+              "en": "A good agent never says that.",
+              "ja": "条件は必ず確かめます。",
+              "ms": "Ejen yang baik tidak akan berkata begitu."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c19-001",
+      "ja-c19-002",
+      "ja-c19-003",
+      "ja-c19-005",
+      "ja-c19-006",
+      "ja-c19-008",
+      "ja-c19-009",
+      "ja-c19-015",
+      "ja-c19-016",
+      "ja-c19-018",
+      "ja-c19-020",
+      "ja-c19-022",
+      "ja-c19-024",
+      "ja-c19-025",
+      "ja-c19-029",
+      "ja-c19-032",
+      "ja-c19-037",
+      "ja-c19-038",
+      "ja-c19-039",
+      "ja-c19-040",
+      "ja-c19-041",
+      "ja-c19-043",
+      "ja-c19-046",
+      "ja-c19-047",
+      "ja-c19-049",
+      "ja-c19-052",
+      "ja-c19-059",
+      "ja-c19-063",
+      "ja-c19-070",
+      "ja-c19-073",
+      "ja-c19-083",
+      "ja-c19-084",
+      "ja-c19-086",
+      "ja-c19-088",
+      "ja-c19-093",
+      "ja-c19-095",
+      "ja-c19-097",
+      "ja-c19-098",
+      "ja-c19-102",
+      "ja-c19-103",
+      "ja-c19-104",
+      "ja-c19-106",
+      "ja-c19-107",
+      "ja-c19-111",
+      "ja-c19-112",
+      "ja-c19-114",
+      "ja-c19-115",
+      "ja-c19-116",
+      "ja-c19-119",
+      "ja-c19-120",
+      "ja-c19-121",
+      "ja-c19-122",
+      "ja-c19-123"
+    ],
+    "patterns": [
+      "ja-c19-f01",
+      "ja-c19-f02",
+      "ja-c19-f03",
+      "ja-c19-f04",
+      "ja-c19-f05",
+      "ja-c19-f06",
+      "ja-c19-f07"
+    ]
+  }
+}

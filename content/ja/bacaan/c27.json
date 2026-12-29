@@ -1,0 +1,315 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "ja",
+  "chapter": 27,
+  "title": {
+    "text": "あなた‿の アカウント‿は {安全|あんぜん}‿ですか",
+    "meaning": {
+      "en": "Is your account safe?",
+      "ms": "Adakah akaun anda selamat?"
+    }
+  },
+  "setting": {
+    "en": "A help page of an online service.",
+    "ja": "あるサービスの、困ったときのページです。",
+    "ms": "Halaman bantuan sebuah perkhidmatan dalam talian."
+  },
+  "patterns": [
+    "ja-c27-f01",
+    "ja-c27-f03",
+    "ja-c27-f04",
+    "ja-c27-f05",
+    "ja-c27-f06"
+  ],
+  "pools": {
+    "length": [
+      {
+        "text": "{10|じゅう}{文字|もじ}",
+        "meaning": {
+          "en": "ten characters",
+          "ja": "10文字",
+          "ms": "10 aksara"
+        }
+      },
+      {
+        "text": "{12|じゅうに}{文字|もじ}",
+        "meaning": {
+          "en": "twelve characters",
+          "ja": "12文字",
+          "ms": "12 aksara"
+        }
+      },
+      {
+        "text": "{15|じゅうご}{文字|もじ}",
+        "meaning": {
+          "en": "fifteen characters",
+          "ja": "15文字",
+          "ms": "15 aksara"
+        }
+      }
+    ],
+    "tries": [
+      {
+        "text": "{3回|さんかい}",
+        "meaning": {
+          "en": "three times",
+          "ja": "3回",
+          "ms": "tiga kali"
+        }
+      },
+      {
+        "text": "{5回|ごかい}",
+        "meaning": {
+          "en": "five times",
+          "ja": "5回",
+          "ms": "lima kali"
+        }
+      },
+      {
+        "text": "{10回|じゅっかい}",
+        "meaning": {
+          "en": "ten times",
+          "ja": "10回",
+          "ms": "sepuluh kali"
+        }
+      }
+    ],
+    "sign": [
+      {
+        "text": "{知|し}らない {投稿|とうこう}‿が ある",
+        "meaning": {
+          "en": "there are posts you don't know",
+          "ja": "知らない投稿がある",
+          "ms": "ada hantaran yang tidak dikenali"
+        }
+      },
+      {
+        "text": "{設定|せってい}‿が {勝手|かって}‿に {変|か}わって いる",
+        "meaning": {
+          "en": "the settings have changed by themselves",
+          "ja": "設定が勝手に変わっている",
+          "ms": "tetapan berubah sendiri"
+        }
+      },
+      {
+        "text": "{友|とも}だち‿に {変|へん}‿な メッセージ‿が {届|とど}いた",
+        "meaning": {
+          "en": "friends got strange messages",
+          "ja": "友だちに変なメッセージが届いた",
+          "ms": "kawan menerima mesej pelik"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "{最近|さいきん}、アカウント‿を {不正|ふせい}‿に {使|つか}われる {問題|もんだい}‿が {増|ふ}えて います。{盗|ぬす}まれた アカウント‿は、{詐欺|さぎ}‿に {使|つか}われる {恐|おそ}れ‿が あります。ここ‿では、{自分|じぶん}‿の {情報|じょうほう}‿を {守|まも}る {方法|ほうほう}‿を {紹介|しょうかい}します。",
+      "meaning": {
+        "en": "Lately there are more and more cases of accounts being misused. A stolen account may be used for scams. Here is how to protect your information.",
+        "ms": "Kebelakangan ini kes akaun disalahgunakan semakin meningkat. Akaun yang dicuri mungkin digunakan untuk penipuan. Berikut cara melindungi maklumat anda."
+      }
+    },
+    {
+      "text": "まず、パスワード‿です。{誕生日|たんじょうび}‿や {電話番号|でんわばんごう}‿は {使|つか}わないで ください。{length} {以上|いじょう}‿で、{文字|もじ}‿と {数字|すうじ}‿を {合|あ}わせる‿と、{比較的|ひかくてき} {安全|あんぜん}‿です。サイト‿ごとに {違|ちが}う パスワード‿に する こと‿も、とても {大切|たいせつ}‿です。",
+      "meaning": {
+        "en": "First, the password. Please do not use a birthday or a phone number. {length} or more, with letters and figures together, is relatively safe. It is also very important to use a different password for each site.",
+        "ms": "Pertama, kata laluan. Jangan guna hari lahir atau nombor telefon. {length} atau lebih, dengan gabungan huruf dan angka, agak selamat. Penting juga menggunakan kata laluan berbeza bagi setiap laman."
+      }
+    },
+    {
+      "text": "{次|つぎ}に、{本人|ほんにん}‿の {認証|にんしょう}‿を {設定|せってい}して ください。これ‿を {使|つか}えば、パスワード‿を {知|し}られて‿も、スマホ‿に {届|とど}く {番号|ばんごう}‿が なければ {入|い}れません。{設定|せってい}‿は、{画面|がめん}‿に {表示|ひょうじ}された とおりに {進|すす}めれば、すぐ‿に {終|お}わります。{無料|むりょう}‿です。",
+      "meaning": {
+        "en": "Next, please set up identity checks. With this, even if your password becomes known, nobody can get in without the code sent to your phone. Just follow what the screen shows, and it is soon done. It is free.",
+        "ms": "Seterusnya, tetapkan pengesahan identiti. Dengan ini, walaupun kata laluan diketahui, tiada siapa dapat masuk tanpa kod yang dihantar ke telefon anda. Ikut sahaja paparan skrin, dan ia cepat siap. Percuma."
+      }
+    },
+    {
+      "text": "パスワード‿を {tries} {間違|まちが}える‿と、アカウント‿は {自動的|じどうてき}に {止|と}まる‿ように なって います。{本人|ほんにん}‿が {間違|まちが}えた ときでも {同|おな}じ‿です。その とき‿は、「パスワード‿を {忘|わす}れた とき」の ページ‿から、{新|あたら}しい パスワード‿を {作|つく}って ください。{電話番号|でんわばんごう}‿さえ {登録|とうろく}して あれば、すぐ‿に {再|ふたた}び {使|つか}える‿ように なります。",
+      "meaning": {
+        "en": "If the password is entered wrongly {tries}, the account is made to stop automatically. It is the same even when you yourself make the mistake. In that case, please make a new password on the page “If you forgot your password”. As long as your phone number is registered, you can use the account again at once.",
+        "ms": "Kalau kata laluan salah {tries}, akaun akan berhenti secara automatik. Sama juga walaupun anda sendiri yang tersilap. Kalau begitu, buat kata laluan baharu di halaman “Jika terlupa kata laluan”. Asalkan nombor telefon didaftarkan, anda boleh terus menggunakannya semula."
+      }
+    },
+    {
+      "text": "こんな とき‿は、すでに だれか‿が {入|はい}って いる‿かもしれません。{sign}。{知|し}らない {場所|ばしょ}‿から {使|つか}われて いる。{登録|とうろく}した メール‿が {変|か}わって いる。{一|ひと}つでも あれば、{直|ただ}ちに パスワード‿を {変|か}えて、この ページ‿の {窓口|まどぐち}‿に {連絡|れんらく}して ください。",
+      "meaning": {
+        "en": "In cases like these, someone may already have got in: {sign}; it is being used from a place you do not know; the registered email has changed. If even one is true, change your password immediately and contact us through this page.",
+        "ms": "Dalam keadaan berikut, seseorang mungkin sudah masuk: {sign}; digunakan dari tempat yang tidak dikenali; e-mel berdaftar berubah. Kalau ada satu pun, tukar kata laluan serta-merta dan hubungi kami melalui halaman ini."
+      }
+    },
+    {
+      "text": "{最後|さいご}‿に、メール‿について。わたしたち‿の {会社|かいしゃ}‿が、メール‿を{通|とお}して パスワード‿を {聞|き}く こと‿は ありません。「{今|いま}すぐ {入力|にゅうりょく}しなければ、アカウント‿を {削除|さくじょ}します」などと {書|か}いて あって‿も、{慌|あわ}てないで ください。メール‿の {中|なか}‿の ページ‿は {開|ひら}かずに、いつも‿の アプリ‿から {確認|かくにん}しましょう。",
+      "meaning": {
+        "en": "Finally, about email. Our company never asks for your password by email. Even if it says “We will delete your account unless you enter it right now”, please don't panic. Do not open pages in the email; check from your usual app.",
+        "ms": "Akhir sekali, tentang e-mel. Syarikat kami tidak pernah meminta kata laluan melalui e-mel. Walaupun tertulis “Akaun akan dipadam kalau tidak dimasukkan sekarang”, jangan panik. Jangan buka halaman dalam e-mel; semak melalui aplikasi biasa anda."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "length",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long should a password be at least?",
+          "ja": "パスワードは、何文字以上がいいですか。",
+          "ms": "Berapa panjangkah kata laluan sekurang-kurangnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "tries",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "After how many wrong tries does the account stop?",
+          "ja": "何回間違えると、アカウントが止まりますか。",
+          "ms": "Selepas berapa kali silap akaun berhenti?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "sign",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is a sign that someone has got in?",
+          "ja": "だれかが入っているかもしれないのは、どんなときですか。",
+          "ms": "Apakah tanda seseorang sudah masuk?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "tries",
+      "q": {
+        "text": "パスワード‿を {tries} {間違|まちが}える‿と、アカウント‿が {止|と}まります。",
+        "meaning": {
+          "en": "The account stops after a wrong password {tries}.",
+          "ja": "パスワードを{tries}間違えると、アカウントが止まります。",
+          "ms": "Akaun berhenti selepas kata laluan salah {tries}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do you need to use the account again quickly?",
+          "ja": "すぐに再び使うために、何が必要ですか。",
+          "ms": "Apakah yang perlu untuk menggunakannya semula dengan cepat?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{金|かね}",
+          "meaning": {
+            "en": "money",
+            "ja": "お金",
+            "ms": "wang"
+          }
+        },
+        {
+          "text": "{登録|とうろく}した {電話番号|でんわばんごう}",
+          "meaning": {
+            "en": "a registered phone number",
+            "ja": "登録した電話番号",
+            "ms": "nombor telefon berdaftar"
+          }
+        },
+        {
+          "text": "{古|ふる}い パスワード",
+          "meaning": {
+            "en": "the old password",
+            "ja": "古いパスワード",
+            "ms": "kata laluan lama"
+          }
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do with an email that hurries you?",
+          "ja": "急がせるメールが来たら、どうしますか。",
+          "ms": "Apakah yang patut dibuat dengan e-mel yang menggesa?"
+        }
+      },
+      "options": [
+        {
+          "text": "すぐ‿に {入力|にゅうりょく}します。",
+          "meaning": {
+            "en": "Type it in at once.",
+            "ja": "すぐに入力します。",
+            "ms": "Terus masukkan."
+          }
+        },
+        {
+          "text": "{返信|へんしん}して、{理由|りゆう}‿を {聞|き}きます。",
+          "meaning": {
+            "en": "Reply and ask why.",
+            "ja": "返信して、理由を聞きます。",
+            "ms": "Balas dan tanya sebabnya."
+          }
+        },
+        {
+          "text": "いつも‿の アプリ‿で {確認|かくにん}します。",
+          "meaning": {
+            "en": "Check in your usual app.",
+            "ja": "いつものアプリで確認します。",
+            "ms": "Semak dalam aplikasi biasa."
+          }
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why use a different password for each site?",
+          "ja": "どうして、サイトごとに違うパスワードにしますか。",
+          "ms": "Mengapa guna kata laluan berbeza bagi setiap laman?"
+        }
+      },
+      "options": [
+        {
+          "text": "{一|ひと}つ {知|し}られて‿も、ほか‿は {安全|あんぜん}だから",
+          "meaning": {
+            "en": "because the others stay safe if one is known",
+            "ja": "一つ知られても、ほかは安全だから",
+            "ms": "kerana yang lain selamat jika satu diketahui"
+          }
+        },
+        {
+          "text": "{覚|おぼ}えやすい‿から",
+          "meaning": {
+            "en": "because it is easy to remember",
+            "ja": "覚えやすいから",
+            "ms": "kerana mudah diingat"
+          }
+        },
+        {
+          "text": "{無料|むりょう}だから",
+          "meaning": {
+            "en": "because it is free",
+            "ja": "無料だから",
+            "ms": "kerana percuma"
+          }
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "ask": 6,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

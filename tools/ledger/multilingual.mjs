@@ -70,7 +70,7 @@ export function linkProblems(tabs) {
   }
   const prefix = { senses: 'S-', english: 'E-', japanese: 'J-', links: 'R-' };
   for (const [k, p] of Object.entries(prefix))
-    for (const id of byId[k].keys()) if (!new RegExp(`^${p}\\d{4}$`).test(id)) out.push(`${FILES[k]}: «${id}» is not a ${p}#### ID`);
+    for (const id of byId[k].keys()) if (!new RegExp(`^${p}\\d{4,}$`).test(id)) out.push(`${FILES[k]}: «${id}» is not a ${p}#### ID`);
   for (const s of tabs.senses.rows) {
     if (!SENSE_STATUS.has(s.Status)) out.push(`senses.csv: ${s.ID} has Status «${s.Status}»`);
     if (s.Status === 'Merged') {
@@ -84,7 +84,7 @@ export function linkProblems(tabs) {
   for (const k of ['english', 'japanese']) for (const r of tabs[k].rows) if (!ROW_STATUS.has(r[k === 'english' ? 'Review status' : 'Status'])) out.push(`${FILES[k]}: ${r.ID} has an unknown status`);
   const word = (id) => {
     const t = wordTab[id?.[0]];
-    return t && /^[LEJ]-\d{4}$/.test(id) ? byId[t].get(id) : undefined;
+    return t && /^[LEJ]-\d{4,}$/.test(id) ? byId[t].get(id) : undefined;
   };
   const sensesOf = new Map();
   for (const l of tabs.links.rows) {

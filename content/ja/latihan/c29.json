@@ -1,0 +1,1358 @@
+{
+ "slip_words": [
+  "{増|ふ}えり",
+  "{増|ふ}えし",
+  "{入|はい}りし",
+  "{逮捕|たいほ}り",
+  "{行|い}きし",
+  "{止|と}まりし",
+  "{忘|わす}れは",
+  "{広|ひろ}めは",
+  "{使|つか}いては",
+  "{使|つか}っはなりません",
+  "{待|ま}ちほか",
+  "{待|ま}ってほか",
+  "{帰|かえ}りほか",
+  "{帰|かえ}ってほか",
+  "{記者|きしゃ}なである",
+  "{嘘|うそ}だである",
+  "ものだである",
+  "{逃|に}げてと",
+  "{逃|に}げと",
+  "かかってと",
+  "できてと",
+  "{休|やす}みとの",
+  "{無事|ぶじ}なとの",
+  "{動|うご}かなくという"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c29",
+ "chapter": 29,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "📰",
+ "title": {
+  "text": "ニュースと {社会|しゃかい}の {出来事|できごと}",
+  "meaning": {
+   "en": "It is; it is thought; in, by, against; I'm told; must not",
+   "ja": "「である」「とみられる」「において」「により」「に対して」「とのことです」「てはなりません」",
+   "ms": "Ialah; dipercayai; di, akibat, terhadap; dimaklumkan; tidak boleh"
+  }
+ },
+ "slips": {
+  "dearu": {
+   "en": "In writing, です becomes である. No だ before it.",
+   "ja": "書く言葉では「です」が「である」になります。前に「だ」は付けません。",
+   "ms": "Dalam tulisan, です menjadi である. Tanpa だ sebelumnya."
+  },
+  "mirare": {
+   "en": "News is careful: the plain form and と みられます.",
+   "ja": "ニュースでは、普通の形＋「とみられます」と言います。",
+   "ms": "Berita berhati-hati: bentuk biasa dan と みられます."
+  },
+  "oite": {
+   "en": "Place, time or field in formal style: において; before a noun, における.",
+   "ja": "かたい「で」は「において」、名詞の前は「における」です。",
+   "ms": "Tempat, masa atau bidang: において; sebelum kata nama, における."
+  },
+  "yori": {
+   "en": "Cause or means in formal style: により; before a noun, による.",
+   "ja": "原因や方法は「により」、名詞の前は「による」です。",
+   "ms": "Punca atau cara: により; sebelum kata nama, による."
+  },
+  "tai": {
+   "en": "Towards or against someone: に{対|たい}して; before a noun, に{対|たい}する.",
+   "ja": "相手は「に対して」、名詞の前は「に対する」です。",
+   "ms": "Terhadap seseorang: に{対|たい}して; sebelum kata nama, に{対|たい}する."
+  },
+  "koto": {
+   "en": "Passing on what you were told: the plain form and という ことです or との ことです.",
+   "ja": "聞いたこと：普通の形＋「ということです」「とのことです」。",
+   "ms": "Menyampaikan yang didengar: bentuk biasa dan との ことです."
+  },
+  "join": {
+   "en": "In writing, join with the ます form without ます: {増|ふ}え、{入|はい}り、{逮捕|たいほ}し.",
+   "ja": "書く言葉では、「ます」を取ってつなぎます。",
+   "ms": "Dalam tulisan, sambung dengan bentuk ます tanpa ます."
+  },
+  "nara": {
+   "en": "Forbidding in formal style: ては なりません.",
+   "ja": "かたい「だめ」は「てはなりません」です。",
+   "ms": "Larangan formal: ては なりません."
+  },
+  "hoka": {
+   "en": "No other way: the dictionary form and ほか ありません.",
+   "ja": "それしかできない：辞書の形＋「ほかありません」。",
+   "ms": "Tiada cara lain: bentuk kamus dan ほか ありません."
+  },
+  "sense": {
+   "en": "Read the whole sentence: does it fit?",
+   "ja": "文を全部読んで、合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{事実|じじつ}である ・ たばこと みられます",
+   "about": {
+    "en": "It is; it is thought",
+    "ja": "「である」「とみられます」",
+    "ms": "Ialah; dipercayai"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{嘘|うそ}です → {嘘|うそ}である ・ {嘘|うそ}でした → {嘘|うそ}であった ・ {逃|に}げました → {逃|に}げたと みられます ・ できました → できたと されて います",
+   "example": 0,
+   "notes": [
+    {
+     "en": "である never goes with です and ます in one text. Pick one style.",
+     "ja": "「である」と「です・ます」は、一つの文章の中でまぜません。",
+     "ms": "Jangan campurkan である dengan です dan ます dalam satu teks."
+    },
+    {
+     "en": "と みられます is a guess by police or reporters; と されて います is what is generally held.",
+     "ja": "「とみられます」は予想、「とされています」は一般にそう言われていることです。",
+     "ms": "と みられます ialah jangkaan; と されて います ialah anggapan umum."
+    }
+   ],
+   "decoys": [
+    "を",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{記者|きしゃ}‿の {仕事|しごと}‿は、{事実|じじつ}‿を {伝|つた}える こと‿",
+      "である",
+      "。"
+     ],
+     "meaning": {
+      "en": "A reporter's job is to convey the facts.",
+      "ja": "新聞の本の文です",
+      "ms": "Tugas wartawan ialah menyampaikan fakta."
+     },
+     "wrong": [
+      [
+       "について",
+       "dearu"
+      ],
+      [
+       "だである",
+       "dearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{火災|かさい}‿の {原因|げんいん}‿は、たばこ‿",
+      "と みられます",
+      "。"
+     ],
+     "meaning": {
+      "en": "The cause of the fire is thought to be a cigarette.",
+      "ja": "夜のニュースです",
+      "ms": "Punca kebakaran dipercayai rokok."
+     },
+     "wrong": [
+      [
+       "に みられます",
+       "mirare"
+      ],
+      [
+       "を みられます",
+       "mirare"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿の {大雨|おおあめ}‿は、{十年|じゅうねん}‿で {最|もっと}も ひどい もの",
+      "であった",
+      "。"
+     ],
+     "meaning": {
+      "en": "Yesterday's rain was the worst in ten years.",
+      "ja": "記事の文です",
+      "ms": "Hujan semalam yang paling lebat dalam sepuluh tahun."
+     },
+     "wrong": [
+      [
+       "だである",
+       "dearu"
+      ],
+      [
+       "であろう",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{犯人|はんにん}‿は、{海外|かいがい}‿へ ",
+      "{逃|に}げた‿",
+      "と みられて います。"
+     ],
+     "meaning": {
+      "en": "The culprit is believed to have fled abroad.",
+      "ja": "警察の話です",
+      "ms": "Penjenayah dipercayai lari ke luar negara."
+     },
+     "wrong": [
+      [
+       "{逃|に}げて",
+       "mirare"
+      ],
+      [
+       "{逃|に}げ",
+       "mirare"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {川|かわ}‿は、{町|まち}‿の {人々|ひとびと}‿の {生活|せいかつ}‿の {中心|ちゅうしん}‿",
+      "である",
+      "。"
+     ],
+     "meaning": {
+      "en": "This river is the heart of the townspeople's life.",
+      "ja": "雑誌の記事です",
+      "ms": "Sungai ini nadi kehidupan penduduk."
+     },
+     "wrong": [
+      [
+       "において",
+       "dearu"
+      ],
+      [
+       "だである",
+       "dearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この お{寺|てら}‿は、{800年|はっぴゃくねん}{前|まえ}‿に できた‿と ",
+      "されて います",
+      "。"
+     ],
+     "meaning": {
+      "en": "This temple is held to have been built eight hundred years ago.",
+      "ja": "観光の看板です",
+      "ms": "Kuil ini dikatakan dibina 800 tahun lalu."
+     },
+     "wrong": [
+      [
+       "して います",
+       "mirare"
+      ],
+      [
+       "させて います",
+       "mirare"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うわさ‿は、すべて ",
+      "{嘘|うそ}‿であった",
+      "。"
+     ],
+     "meaning": {
+      "en": "The rumours were all lies.",
+      "ja": "記事の最後です",
+      "ms": "Semua khabar angin itu palsu."
+     },
+     "wrong": [
+      [
+       "{嘘|うそ}‿だである",
+       "dearu"
+      ],
+      [
+       "{嘘|うそ}‿について",
+       "dearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{橋|はし}‿の {修理|しゅうり}‿には、{半年|はんとし} ",
+      "かかる‿",
+      "と みられます。"
+     ],
+     "meaning": {
+      "en": "Repairs to the bridge are expected to take half a year.",
+      "ja": "市の発表です",
+      "ms": "Pembaikan jambatan dijangka setengah tahun."
+     },
+     "wrong": [
+      [
+       "かかって",
+       "mirare"
+      ],
+      [
+       "かかり",
+       "mirare"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{鈴木|すずき}さん‿は ",
+      "{記者|きしゃ}‿であり",
+      "、{母親|ははおや}でも ある。"
+     ],
+     "meaning": {
+      "en": "Suzuki is a reporter, and also a mother.",
+      "ja": "人を紹介します",
+      "ms": "Suzuki wartawan dan juga ibu."
+     },
+     "wrong": [
+      [
+       "{記者|きしゃ}‿において",
+       "dearu"
+      ],
+      [
+       "{記者|きしゃ}‿により",
+       "dearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {動物|どうぶつ}‿は、とても {賢|かしこ}い‿と ",
+      "されて います",
+      "。"
+     ],
+     "meaning": {
+      "en": "This animal is said to be very clever.",
+      "ja": "番組の解説です",
+      "ms": "Haiwan ini dikatakan bijak."
+     },
+     "wrong": [
+      [
+       "して います",
+       "mirare"
+      ],
+      [
+       "させて います",
+       "mirare"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{東京|とうきょう}‿は、{日本|にほん}‿の {首都|しゅと}‿",
+      "である",
+      "。"
+     ],
+     "meaning": {
+      "en": "Tokyo is the capital of Japan.",
+      "ja": "教科書の文です",
+      "ms": "Tokyo ialah ibu negara Jepun."
+     },
+     "wrong": [
+      [
+       "だである",
+       "dearu"
+      ],
+      [
+       "により",
+       "dearu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{車|くるま}‿は、{100キロ|ひゃっキロ}‿を {超|こ}える {速度|そくど}‿で ",
+      "{走|はし}って いた‿と",
+      " みられます。"
+     ],
+     "meaning": {
+      "en": "The car is thought to have been doing over a hundred kilometres an hour.",
+      "ja": "事故のニュースです",
+      "ms": "Kereta dipercayai dipandu melebihi 100 kilometer sejam."
+     },
+     "wrong": [
+      [
+       "{走|はし}って いて‿と",
+       "mirare"
+      ],
+      [
+       "{走|はし}って‿と",
+       "mirare"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{大雨|おおあめ}により ・ {都市|とし}における ・ {政府|せいふ}に{対|たい}して",
+   "about": {
+    "en": "Because of; in; towards",
+    "ja": "「により」「における」「に対して」",
+    "ms": "Akibat; di; terhadap"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{大雨|おおあめ}により {止|と}まりました ・ {台風|たいふう}による {被害|ひがい} ・ {首都|しゅと}において ・ {都市|とし}における {生活|せいかつ} ・ {政府|せいふ}に{対|たい}して ・ {質問|しつもん}に{対|たい}する {答|こた}え",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Before a noun these three change their ending: による, における, に{対|たい}する.",
+     "ja": "名詞の前では形が変わります。",
+     "ms": "Sebelum kata nama: による, における, に{対|たい}する."
+    },
+    {
+     "en": "に{対|たい}して points at a person or a stand; について is only the topic.",
+     "ja": "「に対して」は相手、「について」はテーマです。",
+     "ms": "に{対|たい}して menunjuk kepada pihak; について hanya topik."
+    }
+   ],
+   "decoys": [
+    "が",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "",
+      "{大雨|おおあめ}‿により",
+      "、{電車|でんしゃ}‿が {止|と}まりました。"
+     ],
+     "meaning": {
+      "en": "Trains stopped because of heavy rain.",
+      "ja": "朝のニュースです",
+      "ms": "Tren terhenti akibat hujan lebat."
+     },
+     "wrong": [
+      [
+       "{大雨|おおあめ}‿における",
+       "yori"
+      ],
+      [
+       "{大雨|おおあめ}‿に{対|たい}して",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{市|し}‿は、{政府|せいふ}‿",
+      "に{対|たい}して",
+      " {支援|しえん}‿を {求|もと}めました。"
+     ],
+     "meaning": {
+      "en": "The city asked the government for support.",
+      "ja": "洪水の後です",
+      "ms": "Pihak bandar raya meminta bantuan kerajaan."
+     },
+     "wrong": [
+      [
+       "において",
+       "tai"
+      ],
+      [
+       "によって",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は、{首都|しゅと}‿",
+      "において",
+      " {開|ひら}かれます。"
+     ],
+     "meaning": {
+      "en": "The conference will be held in the capital.",
+      "ja": "国際的な会議です",
+      "ms": "Persidangan diadakan di ibu negara."
+     },
+     "wrong": [
+      [
+       "により",
+       "oite"
+      ],
+      [
+       "に{対|たい}して",
+       "oite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{台風|たいふう}‿",
+      "による",
+      " {被害|ひがい}‿が {広|ひろ}がって います。"
+     ],
+     "meaning": {
+      "en": "Damage from the typhoon is spreading.",
+      "ja": "全国のニュースです",
+      "ms": "Kerosakan akibat taufan meluas."
+     },
+     "wrong": [
+      [
+       "により",
+       "yori"
+      ],
+      [
+       "に{対|たい}して",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{都市|とし}‿",
+      "における",
+      " {生活|せいかつ}‿は、{便利|べんり}‿ですが、{忙|いそが}しい‿です。"
+     ],
+     "meaning": {
+      "en": "Life in the city is convenient but busy.",
+      "ja": "地方と比べます",
+      "ms": "Kehidupan di bandar mudah tetapi sibuk."
+     },
+     "wrong": [
+      [
+       "において",
+       "oite"
+      ],
+      [
+       "に{対|たい}する",
+       "oite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{質問|しつもん}‿",
+      "に{対|たい}する",
+      " {答|こた}え‿は、ありませんでした。"
+     ],
+     "meaning": {
+      "en": "There was no answer to the question.",
+      "ja": "記者が書いています",
+      "ms": "Tiada jawapan kepada soalan itu."
+     },
+     "wrong": [
+      [
+       "に{対|たい}して",
+       "tai"
+      ],
+      [
+       "による",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{停電|ていでん}‿により",
+      "、{信号|しんごう}‿が {消|き}えました。"
+     ],
+     "meaning": {
+      "en": "The traffic lights went out because of a power cut.",
+      "ja": "事故の原因です",
+      "ms": "Lampu isyarat terpadam akibat gangguan elektrik."
+     },
+     "wrong": [
+      [
+       "{停電|ていでん}‿において",
+       "yori"
+      ],
+      [
+       "{停電|ていでん}‿に{対|たい}して",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{客|きゃく}さん‿",
+      "に{対|たい}して",
+      "、{失礼|しつれい}‿な こと‿を {言|い}って‿は いけません。"
+     ],
+     "meaning": {
+      "en": "You mustn't be rude to customers.",
+      "ja": "新人に教えます",
+      "ms": "Jangan kasar terhadap pelanggan."
+     },
+     "wrong": [
+      [
+       "によって",
+       "tai"
+      ],
+      [
+       "において",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{災害|さいがい}‿",
+      "において",
+      "、{最|もっと}も {大切|たいせつ}‿なのは {命|いのち}‿です。"
+     ],
+     "meaning": {
+      "en": "In a disaster, what matters most is life.",
+      "ja": "訓練のあいさつです",
+      "ms": "Dalam bencana, yang paling penting ialah nyawa."
+     },
+     "wrong": [
+      [
+       "における",
+       "oite"
+      ],
+      [
+       "による",
+       "oite"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{事故|じこ}‿",
+      "による",
+      " けが{人|にん}‿は、いませんでした。"
+     ],
+     "meaning": {
+      "en": "Nobody was hurt in the accident.",
+      "ja": "警察の発表です",
+      "ms": "Tiada yang cedera."
+     },
+     "wrong": [
+      [
+       "により",
+       "yori"
+      ],
+      [
+       "に{対|たい}する",
+       "yori"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿",
+      "に{対|たい}する",
+      " {暴力|ぼうりょく}‿を なくしましょう。"
+     ],
+     "meaning": {
+      "en": "Let us put an end to violence against children.",
+      "ja": "ポスターの言葉です",
+      "ms": "Hapuskan keganasan terhadap kanak-kanak."
+     },
+     "wrong": [
+      [
+       "に{対|たい}して",
+       "tai"
+      ],
+      [
+       "における",
+       "tai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{学校|がっこう}‿",
+      "における",
+      " {訓練|くんれん}‿は、{年|ねん}‿に {2回|にかい}‿です。"
+     ],
+     "meaning": {
+      "en": "Drills at school are held twice a year.",
+      "ja": "市の説明です",
+      "ms": "Latihan di sekolah diadakan dua kali setahun."
+     },
+     "wrong": [
+      [
+       "において",
+       "oite"
+      ],
+      [
+       "に{対|たい}する",
+       "oite"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{中止|ちゅうし}との ことです ・ {待|ま}つ ほか ありません",
+   "about": {
+    "en": "I'm told; no choice but to",
+    "ja": "「とのことです」「ほかありません」",
+    "ms": "Dimaklumkan; tiada cara lain"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{休|やす}みます → {休|やす}むとの ことです ・ {動|うご}きません → {動|うご}かないという ことです ・ {歩|ある}いて {帰|かえ}ります → {歩|ある}いて {帰|かえ}る ほか ありません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "との ことです suits a message you were asked to pass on at work.",
+     "ja": "「とのことです」は、仕事で伝言を伝えるときに便利です。",
+     "ms": "との ことです sesuai untuk menyampaikan pesanan di tempat kerja."
+    },
+    {
+     "en": "To a friend, say 〜んだって (ch 28) and 〜しか ない.",
+     "ja": "友だちには「〜んだって」を使います。",
+     "ms": "Kepada kawan, 〜んだって (bab 28)."
+    }
+   ],
+   "decoys": [
+    "で",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{部長|ぶちょう}‿は {本日|ほんじつ} ",
+      "{休|やす}むとの",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "I am told the manager is off today.",
+      "ja": "会社の電話です",
+      "ms": "Dimaklumkan bahawa pengurus bercuti hari ini."
+     },
+     "wrong": [
+      [
+       "{休|やす}みとの",
+       "koto"
+      ],
+      [
+       "{休|やす}んでとの",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "A colleague asks where the manager is. She has rung you.",
+      "ja": "同僚が「部長は？」と聞きました。部長から電話がありました。",
+      "ms": "Rakan bertanya tentang pengurus. Beliau sudah menelefon anda."
+     }
+    },
+    {
+     "gap": [
+      "いいえ、",
+      "{歩|ある}いて {帰|かえ}る",
+      " ほか ありません。"
+     ],
+     "meaning": {
+      "en": "No, there's nothing for it but to walk home.",
+      "ja": "停電の夜です",
+      "ms": "Tak, terpaksa berjalan kaki pulang."
+     },
+     "wrong": [
+      [
+       "{歩|ある}いて {帰|かえ}り",
+       "hoka"
+      ],
+      [
+       "{歩|ある}いて {帰|かえ}って",
+       "hoka"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend asks if there's a bus. There isn't.",
+      "ja": "友だちが「バスはある？」と聞きました。ありません。",
+      "ms": "Kawan bertanya ada bas atau tidak. Tiada."
+     }
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん‿は ",
+      "{無事|ぶじ}‿だとの",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "I am told Kimura-san is safe.",
+      "ja": "地震の後です",
+      "ms": "Dimaklumkan bahawa Kimura-san selamat."
+     },
+     "wrong": [
+      [
+       "{無事|ぶじ}‿なとの",
+       "koto"
+      ],
+      [
+       "{無事|ぶじ}‿でとの",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "Everyone is worried about Kimura-san. A mail came.",
+      "ja": "みんなが木村さんを心配しています。メールが来ました。",
+      "ms": "Semua risau tentang Kimura-san. E-mel sudah tiba."
+     }
+    },
+    {
+     "gap": [
+      "はい、{今|いま}‿は ",
+      "{待|ま}つ",
+      " ほか ありません‿ね。"
+     ],
+     "meaning": {
+      "en": "Yes, all we can do now is wait.",
+      "ja": "救助を待っています",
+      "ms": "Ya, sekarang kita hanya boleh menunggu."
+     },
+     "wrong": [
+      [
+       "{待|ま}ち",
+       "hoka"
+      ],
+      [
+       "{待|ま}って",
+       "hoka"
+      ]
+     ],
+     "ctx": {
+      "en": "The rescue team says it will take two hours.",
+      "ja": "救助隊が「二時間かかります」と言いました。",
+      "ms": "Pasukan penyelamat berkata dua jam lagi."
+     }
+    },
+    {
+     "gap": [
+      "{列車|れっしゃ}‿は、{夕方|ゆうがた}‿まで ",
+      "{動|うご}かないという",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "It is said that the trains won't run until evening.",
+      "ja": "駅にいます",
+      "ms": "Dikatakan kereta api tidak bergerak sehingga petang."
+     },
+     "wrong": [
+      [
+       "{動|うご}かなくという",
+       "koto"
+      ],
+      [
+       "{動|うご}きという",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "A traveller asks what the announcement said.",
+      "ja": "旅行者が、駅の放送のことを聞きました。",
+      "ms": "Pelancong bertanya tentang pengumuman."
+     }
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿は ",
+      "{中止|ちゅうし}との",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "Word is that the meeting is off.",
+      "ja": "メールを読みました",
+      "ms": "Dimaklumkan bahawa mesyuarat dibatalkan."
+     },
+     "wrong": [
+      [
+       "{中止|ちゅうし}‿なとの",
+       "koto"
+      ],
+      [
+       "{中止|ちゅうし}‿にとの",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "Everyone is waiting in the meeting room.",
+      "ja": "みんなが会議室で待っています。",
+      "ms": "Semua menunggu di bilik mesyuarat."
+     }
+    },
+    {
+     "gap": [
+      "{証拠|しょうこ}‿が ない‿ので、",
+      "{諦|あきら}める",
+      " ほか ありません。"
+     ],
+     "meaning": {
+      "en": "There's no proof, so I have no choice but to give up.",
+      "ja": "詐欺の話です",
+      "ms": "Tiada bukti, jadi terpaksa mengalah."
+     },
+     "wrong": [
+      [
+       "{諦|あきら}め",
+       "hoka"
+      ],
+      [
+       "{諦|あきら}めて",
+       "hoka"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend asks if you'll go to court over the money.",
+      "ja": "友だちが「裁判をする？」と聞きました。",
+      "ms": "Kawan bertanya sama ada anda akan ke mahkamah."
+     }
+    },
+    {
+     "gap": [
+      "けが{人|にん}‿は ",
+      "いないという",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "The word is that nobody was hurt.",
+      "ja": "事故のニュースです",
+      "ms": "Dikatakan tiada yang cedera."
+     },
+     "wrong": [
+      [
+       "いなくという",
+       "koto"
+      ],
+      [
+       "いという",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "Your mother asks about the accident on the news.",
+      "ja": "母が、ニュースの事故のことを聞きました。",
+      "ms": "Ibu bertanya tentang kemalangan dalam berita."
+     }
+    },
+    {
+     "gap": [
+      "はい、",
+      "{信|しん}じる",
+      " ほか ありません。"
+     ],
+     "meaning": {
+      "en": "Yes, we have no choice but to believe it.",
+      "ja": "警察の話です",
+      "ms": "Ya, kita terpaksa percaya."
+     },
+     "wrong": [
+      [
+       "{信|しん}じ",
+       "hoka"
+      ],
+      [
+       "{信|しん}じて",
+       "hoka"
+      ]
+     ],
+     "ctx": {
+      "en": "The police say they will catch the culprit. Your friend asks if you trust them.",
+      "ja": "警察が「必ず捕まえます」と言いました。",
+      "ms": "Polis berkata akan menangkap penjenayah itu."
+     }
+    },
+    {
+     "gap": [
+      "{鈴木|すずき}さん‿は {15分|じゅうごふん} ",
+      "{遅|おく}れるとの",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "I am told Suzuki-san will be fifteen minutes late.",
+      "ja": "約束の時間です",
+      "ms": "Dimaklumkan bahawa Suzuki-san lewat lima belas minit."
+     },
+     "wrong": [
+      [
+       "{遅|おく}れてとの",
+       "koto"
+      ],
+      [
+       "{遅|おく}れとの",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "The client asks where Suzuki-san is. A message came.",
+      "ja": "取引先が、鈴木さんのことを聞きました。",
+      "ms": "Pelanggan bertanya tentang Suzuki-san."
+     }
+    },
+    {
+     "gap": [
+      "{道|みち}‿が ない‿ので、",
+      "{戻|もど}る",
+      " ほか ありません。"
+     ],
+     "meaning": {
+      "en": "There's no road, so we have no choice but to go back.",
+      "ja": "橋が崩れました",
+      "ms": "Tiada jalan, jadi terpaksa berpatah balik."
+     },
+     "wrong": [
+      [
+       "{戻|もど}り",
+       "hoka"
+      ],
+      [
+       "{戻|もど}って",
+       "hoka"
+      ]
+     ],
+     "ctx": {
+      "en": "The bridge ahead has collapsed.",
+      "ja": "前の橋が崩れています。",
+      "ms": "Jambatan di hadapan runtuh."
+     }
+    },
+    {
+     "gap": [
+      "{先生|せんせい}‿は {少|すこ}し {元気|げんき}‿に ",
+      "なったとの",
+      " ことです。"
+     ],
+     "meaning": {
+      "en": "I am told the teacher is a little better.",
+      "ja": "病院に電話しました",
+      "ms": "Dimaklumkan bahawa cikgu sudah agak sihat."
+     },
+     "wrong": [
+      [
+       "なってとの",
+       "koto"
+      ],
+      [
+       "なりとの",
+       "koto"
+      ]
+     ],
+     "ctx": {
+      "en": "The class asks about the teacher in hospital.",
+      "ja": "クラスの人が、入院した先生のことを聞きました。",
+      "ms": "Kelas bertanya tentang cikgu di hospital."
+     }
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{水|みず}が {増|ふ}え、{橋|はし}が {崩|くず}れた ・ {忘|わす}れては なりません",
+   "about": {
+    "en": "Joining in writing; must not",
+    "ja": "文をつなぐ、「てはなりません」",
+    "ms": "Menyambung ayat tulisan; tidak boleh"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{増|ふ}えます → {増|ふ}え、 ・ {入|はい}ります → {入|はい}り、 ・ {逮捕|たいほ}します → {逮捕|たいほ}し、 ・ {忘|わす}れます → {忘|わす}れては なりません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "います joins as おり in writing: {続|つづ}いて おり、.",
+     "ja": "「います」は、書く言葉では「おり」になります。",
+     "ms": "います menjadi おり dalam tulisan: {続|つづ}いて おり、."
+    },
+    {
+     "en": "To join with “not”, use 〜ず or 〜なく: {眠|ねむ}れず、…",
+     "ja": "「ない」は「〜ず」「〜なく」でつなぎます。",
+     "ms": "Untuk “tidak”, guna 〜ず atau 〜なく."
+    }
+   ],
+   "decoys": [
+    "に",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{川|かわ}‿の {水|みず}‿が ",
+      "{増|ふ}え",
+      "、{道路|どうろ}‿が {通|とお}れなく なりました。"
+     ],
+     "meaning": {
+      "en": "The river rose, and the road could not be used.",
+      "ja": "洪水の記事です",
+      "ms": "Air sungai naik dan jalan tidak dapat dilalui."
+     },
+     "wrong": [
+      [
+       "{増|ふ}えり",
+       "join"
+      ],
+      [
+       "{増|ふ}えし",
+       "join"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {災害|さいがい}‿を、",
+      "{忘|わす}れて‿は",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "We must not forget this disaster.",
+      "ja": "十年後のあいさつです",
+      "ms": "Kita tidak boleh melupakan bencana ini."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れ‿は",
+       "nara"
+      ],
+      [
+       "{忘|わす}れる‿は",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{犯人|はんにん}‿は {窓|まど}‿から ",
+      "{入|はい}り",
+      "、お{金|かね}‿を {盗|ぬす}みました。"
+     ],
+     "meaning": {
+      "en": "The culprit got in through a window and stole money.",
+      "ja": "事件の記事です",
+      "ms": "Penjenayah masuk melalui tingkap."
+     },
+     "wrong": [
+      [
+       "{入|はい}りし",
+       "join"
+      ],
+      [
+       "{入|い}れ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うわさ‿を、そのまま ",
+      "{広|ひろ}めて‿は",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "One must not pass a rumour on as it is.",
+      "ja": "新聞が教えています",
+      "ms": "Khabar angin tidak boleh disebarkan begitu sahaja."
+     },
+     "wrong": [
+      [
+       "{広|ひろ}め‿は",
+       "nara"
+      ],
+      [
+       "{広|ひろ}める‿は",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{警察|けいさつ}‿は {男性|だんせい}‿を ",
+      "{逮捕|たいほ}し",
+      "、{話|はなし}‿を {聞|き}いて います。"
+     ],
+     "meaning": {
+      "en": "The police have arrested a man and are questioning him.",
+      "ja": "昨日の事件です",
+      "ms": "Polis menahan seorang lelaki dan menyoalnya."
+     },
+     "wrong": [
+      [
+       "{逮捕|たいほ}り",
+       "join"
+      ],
+      [
+       "{逮捕|たいほ}され",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人|ひと}‿に{対|たい}して、{暴力|ぼうりょく}‿を ",
+      "{使|つか}って‿は",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "One must not use violence against others.",
+      "ja": "先生が話します",
+      "ms": "Kita tidak boleh menggunakan keganasan."
+     },
+     "wrong": [
+      [
+       "{使|つか}いては",
+       "nara"
+      ],
+      [
+       "{使|つか}う‿は",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{記者|きしゃ}‿は {現場|げんば}‿へ ",
+      "{行|い}き",
+      "、{写真|しゃしん}‿を {撮|と}りました。"
+     ],
+     "meaning": {
+      "en": "The reporter went to the scene and took photographs.",
+      "ja": "取材の話です",
+      "ms": "Wartawan pergi ke tempat kejadian dan mengambil gambar."
+     },
+     "wrong": [
+      [
+       "{行|い}きし",
+       "join"
+      ],
+      [
+       "{行|い}け",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電気|でんき}‿が ",
+      "{止|と}まり",
+      "、{水|みず}‿も {出|で}ません。"
+     ],
+     "meaning": {
+      "en": "The power is off, and there's no water either.",
+      "ja": "町の状況です",
+      "ms": "Elektrik terputus dan air pun tiada."
+     },
+     "wrong": [
+      [
+       "{止|と}まりし",
+       "join"
+      ],
+      [
+       "{止|と}まれ",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{証拠|しょうこ}‿を ",
+      "{捨|す}てて‿は",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "Evidence must not be thrown away.",
+      "ja": "警察の人が言います",
+      "ms": "Bukti tidak boleh dibuang."
+     },
+     "wrong": [
+      [
+       "{捨|す}て‿は",
+       "nara"
+      ],
+      [
+       "{捨|す}てる‿は",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{地震|じしん}‿が ",
+      "{起|お}こり",
+      "、{各地|かくち}‿で {建物|たてもの}‿が {崩|くず}れました。"
+     ],
+     "meaning": {
+      "en": "An earthquake struck, and buildings collapsed in many places.",
+      "ja": "国際ニュースです",
+      "ms": "Gempa bumi berlaku dan bangunan runtuh di pelbagai tempat."
+     },
+     "wrong": [
+      [
+       "{起|お}こりし",
+       "join"
+      ],
+      [
+       "{起|お}こって いて",
+       "sense"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿だけで {川|かわ}‿に ",
+      "{入|はい}って‿は",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "Children must not go into the river alone.",
+      "ja": "看板の言葉です",
+      "ms": "Kanak-kanak tidak boleh masuk ke sungai sendirian."
+     },
+     "wrong": [
+      [
+       "{入|はい}り‿は",
+       "nara"
+      ],
+      [
+       "{入|はい}る‿は",
+       "nara"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{選挙|せんきょ}‿が ",
+      "{終|お}わり",
+      "、{新|あたら}しい {市|し}{長|ちょう}‿が {決|き}まりました。"
+     ],
+     "meaning": {
+      "en": "The election is over, and there is a new mayor.",
+      "ja": "地方の新聞です",
+      "ms": "Pilihan raya selesai dan datuk bandar baharu dipilih."
+     },
+     "wrong": [
+      [
+       "{終|お}わりし",
+       "join"
+      ],
+      [
+       "{終|お}われ",
+       "sense"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

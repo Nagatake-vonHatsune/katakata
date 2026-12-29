@@ -12,6 +12,8 @@ import { drillPacks, drillSteps } from '../../src/core/latihan';
 import { buildDialogue, buildSedia, buildToday, replyOptions } from '../../src/core/session';
 import { buildMatches, itemId, silapPool, silapQuestion, silapRound, tilesOf } from '../../src/core/silap';
 import { defaultState, replaceState } from '../../src/core/state';
+import rules from '../../content/rules/ja.json';
+import { wrongCounts } from '../../tools/ja-reader.mjs';
 
 const S = '{私|わたし}‿は {学生|がくせい}‿です。';
 const japanese = contentFor('ja');
@@ -91,8 +93,8 @@ describe('the Japanese course', () => {
 
   it('reads 一日 as «one day» after chapter 9, 降 as ふ for rain and snow, and 日 as ひ in «休みの日»', () => {
     // Two chapters teach two readings of the same kanji: 一日 (ついたち, the 1st; いちにち, a day) and 降 (おります, get off; ふります, fall).
-    const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c1*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
-    expect(Object.keys(raw)).toHaveLength(45);
+    const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c[1-9]*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+    expect(Object.keys(raw)).toHaveLength((japanese.chapters.length - 9) * 5);
     for (const [f, text] of Object.entries(raw)) {
       expect(text, f).not.toContain('{一日|ついたち}');
       expect(text, f).not.toMatch(/お\{(兄\|あに|姉\|あね)\}/); // お兄さん is おにいさん, お姉さん is おねえさん
@@ -101,6 +103,14 @@ describe('the Japanese course', () => {
       // 日 is にち only in a date or a count of days (___日); «休みの日», «その日» read ひ.
       expect(text, f).not.toMatch(/(?<!___)\{日\|にち\}/);
     }
+  });
+
+  it('reads a number in kanji with its counter as one: 一週間 いっしゅうかん, 三人 さんにん', () => {
+    const { counters } = rules;
+    expect(wrongCounts('{一|いち}{週間|しゅうかん}、{三|さん}{人|ひと}、{六|ろく}か{月|げつ}、{何|なに}{人|ひと}、{何|なに}{度|ど}', counters)).toHaveLength(5);
+    expect(wrongCounts('{一|ひと}{人|り}、{三|さん}{分|ぶん}の{一|いち}、{三|さん}{年|ねん}、{何|なん}{人|にん}', counters)).toEqual([]);
+    const raw = import.meta.glob(['../../content/ja/{kelas,bacaan,latihan,guru}/c*.json', '../../content/cerita/ja/c*.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+    for (const [f, text] of Object.entries(raw)) expect(wrongCounts(text, counters), f).toEqual([]);
   });
 
   it('explains every word, sentence and line in English and Malay', () => {
