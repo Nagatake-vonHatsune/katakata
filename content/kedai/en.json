@@ -1,0 +1,26 @@
+{
+  "schema": "katakata.kedai/1",
+  "lang": "en",
+  "chapter": 8,
+  "say": { "one": "Can I have a {counter} of {word}, please?", "many": "Can I have {n} {counters} of {word}, please?", "price": "That's {money}, please.", "thanks": "Thank you!" },
+  "plurals": { "cup": "cups", "glass": "glasses", "bottle": "bottles", "packet": "packets", "box": "boxes", "piece": "pieces", "kilo": "kilos", "pair": "pairs" },
+  "items": [
+    { "pic": "☕", "word": "coffee", "counter": "cup", "also": ["glass", "packet", "box", "bottle", "kilo"], "price": [250, 500] },
+    { "pic": "🍵", "word": "tea", "counter": "cup", "also": ["glass", "packet", "box", "bottle"], "price": [150, 300] },
+    { "pic": "🥛", "word": "milk", "counter": "glass", "also": ["bottle", "cup", "packet", "box"], "price": [300, 450] },
+    { "pic": "🧃", "word": "juice", "counter": "box", "also": ["packet", "glass", "bottle", "cup"], "price": [150, 350] },
+    { "pic": "🍾", "word": "water", "counter": "bottle", "also": ["glass", "cup", "box"], "price": [100, 200] },
+    { "pic": "🍰", "word": "cake", "counter": "piece", "also": ["box", "kilo"], "price": [450, 900] },
+    { "pic": "🧀", "word": "cheese", "counter": "piece", "also": ["packet", "box", "kilo"], "price": [400, 800] },
+    { "pic": "🍞", "word": "bread", "counter": "piece", "also": ["packet"], "price": [80, 200] },
+    { "pic": "🍌", "badge": "kg", "word": "bananas", "counter": "kilo", "also": ["box", "packet"], "price": [350, 600] },
+    { "pic": "🍎", "badge": "kg", "word": "apples", "counter": "kilo", "also": ["box", "packet"], "price": [600, 900] },
+    { "pic": "🧅", "badge": "kg", "word": "onions", "counter": "kilo", "also": ["box", "packet"], "price": [300, 500] },
+    { "pic": "🍚", "badge": "kg", "word": "rice", "counter": "kilo", "also": ["packet", "cup", "box", "piece"], "price": [300, 450] },
+    { "pic": "🍜", "badge": "📦", "word": "noodles", "counter": "packet", "also": ["box", "cup", "kilo"], "price": [120, 250] },
+    { "pic": "🥚", "badge": "📦", "word": "eggs", "counter": "box", "also": ["packet", "kilo"], "price": [500, 800] },
+    { "pic": "👟", "word": "shoes", "counter": "pair", "also": ["box"], "price": [2500, 2900] },
+    { "pic": "🧦", "word": "socks", "counter": "pair", "also": ["packet"], "price": [400, 800] },
+    { "pic": "👖", "word": "trousers", "counter": "pair", "price": [2000, 2900] }
+  ]
+}

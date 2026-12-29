@@ -1,0 +1,33 @@
+{
+  "schema": "katakata.kedai/1",
+  "lang": "ms",
+  "chapter": 8,
+  "say": { "one": "Saya mahu {one} {word}.", "many": "Saya mahu {n} {counter} {word}.", "price": "Harganya {money}.", "thanks": "Terima kasih!" },
+  "ones": { "ekor": "seekor", "biji": "sebiji", "buah": "sebuah" },
+  "items": [
+    { "pic": "🥚", "word": "telur", "counter": "biji", "price": [40, 60] },
+    { "pic": "🥭", "word": "mangga", "counter": "biji", "also": ["buah"], "price": [250, 450] },
+    { "pic": "🍎", "word": "epal", "counter": "biji", "also": ["buah"], "price": [120, 200] },
+    { "pic": "🍌", "word": "pisang", "counter": "biji", "also": ["batang", "buah"], "price": [50, 90] },
+    { "pic": "🐟", "word": "ikan", "counter": "ekor", "price": [450, 900] },
+    { "pic": "🐔", "word": "ayam", "counter": "ekor", "price": [1200, 1800] },
+    { "pic": "👜", "word": "beg", "counter": "buah", "price": [1500, 2500] },
+    { "pic": "🪑", "word": "kerusi", "counter": "buah", "price": [1200, 2000] },
+    { "pic": "🖊️", "word": "pen", "counter": "batang", "price": [120, 250] },
+    { "pic": "☂️", "word": "payung", "counter": "batang", "also": ["buah", "helai"], "price": [900, 1500] },
+    { "pic": "👕", "word": "baju", "counter": "helai", "also": ["pasang"], "price": [1500, 2500] },
+    { "pic": "👖", "word": "seluar", "counter": "helai", "also": ["pasang"], "price": [2000, 2900] },
+    { "pic": "🎫", "word": "tiket", "counter": "keping", "also": ["helai"], "price": [500, 1200] },
+    { "pic": "🍞", "word": "roti", "counter": "keping", "also": ["biji", "bungkus", "buah"], "price": [50, 100] },
+    { "pic": "🖼️", "word": "gambar", "counter": "keping", "also": ["helai", "buah"], "price": [300, 800] },
+    { "pic": "🌹", "word": "bunga", "counter": "kuntum", "also": ["batang"], "price": [250, 500] },
+    { "pic": "👟", "word": "kasut", "counter": "pasang", "price": [2500, 2900] },
+    { "pic": "🧦", "word": "stokin", "counter": "pasang", "price": [400, 800] },
+    { "pic": "📰", "word": "surat khabar", "counter": "naskhah", "also": ["helai", "keping", "buah"], "price": [150, 250] },
+    { "pic": "📕", "word": "buku", "counter": "buah", "also": ["naskhah"], "price": [900, 1900] },
+    { "pic": "🍛", "word": "nasi goreng", "counter": "pinggan", "also": ["bungkus", "mangkuk", "kotak"], "price": [600, 900] },
+    { "pic": "🍲", "word": "sup", "counter": "mangkuk", "also": ["pinggan", "cawan", "bungkus", "tin"], "price": [500, 800] },
+    { "pic": "☕", "word": "kopi", "counter": "cawan", "also": ["bungkus", "tin", "botol", "kotak"], "price": [180, 300] },
+    { "pic": "🍵", "word": "teh", "counter": "cawan", "also": ["bungkus", "tin", "botol", "kotak"], "price": [150, 250] }
+  ]
+}

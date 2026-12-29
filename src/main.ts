@@ -41,7 +41,10 @@ import { renderStudents } from './views/students';
 import { renderCourseGuru } from './views/course-guru';
 import { renderGuru } from './views/guru';
 import { renderBacaan } from './views/bacaan';
+import { renderCakap } from './views/cakap';
 import { renderCerita } from './views/cerita';
+import { renderJaringGame } from './views/jaring-game';
+import { renderKedai } from './views/kedai';
 import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
@@ -157,7 +160,11 @@ function renderRoute(): void {
     case 'main':
       return renderMain(root, nav, arg);
     case 'jaring':
-      return renderJaring(root, nav);
+      return arg === 'main' ? renderJaringGame(root, go, sub) : renderJaring(root, nav);
+    case 'kedai':
+      return renderKedai(root, go);
+    case 'cakap':
+      return renderCakap(root, go, arg, sub);
     case 'tanya':
       return renderTanya(root, go);
     case 'rekod':
