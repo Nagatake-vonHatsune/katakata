@@ -1,0 +1,123 @@
+{
+  "schema": "katakata.latihan/1",
+  "lang": "ms",
+  "id": "c35",
+  "chapter": 35,
+  "status": "live",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "icon": "🪁",
+  "title": {"text": "Warisan dan sejarah", "meaning": {"en": "Telling old stories: only then, how sure you are, -nya that makes a noun, and proverbs", "ja": "昔の話を語る：「初めて」、どのくらい確かか、名詞を作る -nya、ことわざ", "ms": "Bercerita tentang dahulu: barulah, sejauh mana pasti, -nya, dan peribahasa"}},
+  "slips": {
+    "only_then": {"en": "Hanya selepas …, barulah …: only then.", "ja": "Hanya selepas …, barulah …：〜して初めて。", "ms": "Hanya selepas …, barulah …"},
+    "from_then": {"en": "From that time until now: semenjak.", "ja": "その時から今まで：semenjak。", "ms": "Dari masa itu hingga kini: semenjak."},
+    "up_to_then": {"en": "Up to that moment: sehinggalah.", "ja": "その時まで：sehinggalah。", "ms": "Sampai ke saat itu: sehinggalah."},
+    "just_a_story": {"en": "It is only a story: konon.", "ja": "話として伝わるだけ：konon。", "ms": "Cerita sahaja: konon."},
+    "experts_think": {"en": "Experts believe it, but it isn't proven: dipercayai.", "ja": "専門家の見方：dipercayai。", "ms": "Pakar percaya, tetapi belum terbukti: dipercayai."},
+    "it_is_fact": {"en": "There is proof: memang, terbukti.", "ja": "証拠がある：memang、terbukti。", "ms": "Ada bukti: memang, terbukti."},
+    "nya_noun": {"en": "It must be a noun here: siapnya, hilangnya, tingginya.", "ja": "ここは名詞：siapnya、hilangnya、tingginya。", "ms": "Di sini perlu kata nama: siapnya, hilangnya, tingginya."},
+    "plain_word": {"en": "A plain word is needed here, with no -nya.", "ja": "ここは -nya の付かない形です。", "ms": "Di sini perlu kata biasa, tanpa -nya."},
+    "slow_is_fine": {"en": "Slow but safe: Biar lambat, asalkan selamat.", "ja": "ゆっくりでも無事に：Biar lambat, asalkan selamat。", "ms": "Lambat tetapi selamat: Biar lambat, asalkan selamat."},
+    "bit_by_bit": {"en": "Little by little: Sikit-sikit, lama-lama jadi bukit.", "ja": "少しずつ：Sikit-sikit, lama-lama jadi bukit。", "ms": "Sedikit demi sedikit: Sikit-sikit, lama-lama jadi bukit."},
+    "small_world": {"en": "Someone who knows only a small world: katak di bawah tempurung.", "ja": "狭い世界しか知らない人：katak di bawah tempurung。", "ms": "Orang yang dunianya kecil: katak di bawah tempurung."},
+    "meet_first": {"en": "You must know it before you can love it: Tak kenal maka tak cinta.", "ja": "まず知ること：Tak kenal maka tak cinta。", "ms": "Kenal dahulu: Tak kenal maka tak cinta."}
+  },
+  "steps": [
+    {
+      "id": "a",
+      "text": "barulah, semenjak, sehinggalah",
+      "about": {"en": "Only then, ever since, until at last", "ja": "初めて・以来・ついに〜まで", "ms": "Barulah, semenjak, sehinggalah"},
+      "round": ["gap", "build", "fix", "gap", "fix"],
+      "pattern": "Hanya selepas A, barulah B · Semenjak A, B · A sehinggalah B",
+      "example": 0,
+      "notes": [{"en": "Draw a line. sehinggalah goes up to the point, semenjak starts from it, and barulah is the moment itself.", "ja": "線で描いてみましょう。sehinggalah は「そこまで」、semenjak は「そこから」、barulah は「その瞬間」です。", "ms": "Lukis satu garis: sehinggalah sampai ke situ, semenjak dari situ, barulah saat itu sendiri."}, {"en": "Japanese 〜て初めて is exactly «Hanya selepas …, barulah …».", "ja": "日本語の「〜て初めて」が、ちょうど «Hanya selepas …, barulah …» です。", "ms": "Dalam bahasa Jepun: 〜て初めて."}],
+      "decoys": ["baharulah", "sejaklah"],
+      "items": [
+        {"gap": ["Hanya selepas anaknya lahir, ", "barulah", " dia berhenti merokok."], "meaning": {"en": "Only after his child was born did he stop smoking.", "ja": "子どもが生まれて初めて、彼はたばこをやめました。", "ms": "Dua puluh tahun isterinya memberi nasihat yang sama"}, "wrong": [["semenjak", "only_then"], ["sehinggalah", "only_then"]]},
+        {"gap": ["", "Semenjak", " berpindah ke sini, saya tidur dengan tenang."], "meaning": {"en": "Ever since moving here, I have slept well.", "ja": "ここに引っ越して以来、よく眠れます。", "ms": "Rumah lama awak di tepi lebuh raya"}, "wrong": [["Barulah", "from_then"], ["Sehinggalah", "from_then"]]},
+        {"gap": ["Mereka menari ", "sehinggalah", " lampu ditutup."], "meaning": {"en": "They danced until the lights were turned off.", "ja": "明かりが消されるまで、彼らは踊りました。", "ms": "Penjaga bangunan mahu pulang"}, "wrong": [["barulah", "up_to_then"], ["semenjak", "up_to_then"]]},
+        {"gap": ["Hanya selepas membaca surat itu, ", "barulah", " kami tahu perkara sebenar."], "meaning": {"en": "Only after reading the letter did we know the truth.", "ja": "その手紙を読んで初めて、私たちは真実を知りました。", "ms": "Surat itu ada di belakang almari selama lima puluh tahun"}, "wrong": [["sehinggalah", "only_then"], ["semenjak", "only_then"]]},
+        {"gap": ["", "Semenjak", " menang pertandingan itu, dia sangat terkenal."], "meaning": {"en": "Ever since winning that competition, she has been very famous.", "ja": "あの大会で優勝して以来、彼女はとても有名です。", "ms": "Orang meminta gambar dengannya di pasar"}, "wrong": [["Sehinggalah", "from_then"], ["Barulah", "from_then"]]},
+        {"gap": ["Dia menunggu di stesen ", "sehinggalah", " kereta api terakhir pergi."], "meaning": {"en": "He waited at the station until the last train left.", "ja": "最終電車が出るまで、彼は駅で待ちました。", "ms": "Kawannya tidak datang malam itu"}, "wrong": [["semenjak", "up_to_then"], ["barulah", "up_to_then"]]},
+        {"gap": ["Hanya apabila hilang, ", "barulah", " kita tahu nilainya."], "meaning": {"en": "Only when it's gone do we know its value.", "ja": "なくして初めて、その価値が分かります。", "ms": "Bangunan lama itu sudah tiada"}, "wrong": [["semenjak", "only_then"], ["sehinggalah", "only_then"]]},
+        {"gap": ["", "Semenjak", " abad ke-19, keluarga ini membuat kraf tangan."], "meaning": {"en": "Since the 19th century, this family has made handicrafts.", "ja": "19世紀以来、この一家は手工芸品を作ってきました。", "ms": "Gambar lima generasi ada di dinding"}, "wrong": [["Barulah", "from_then"], ["Sehinggalah", "from_then"]]},
+        {"gap": ["Saya mencuba resipi itu berkali-kali ", "sehinggalah", " rasanya sama seperti masakan nenek."], "meaning": {"en": "I tried the recipe again and again until it tasted like Grandma's cooking.", "ja": "祖母の料理と同じ味になるまで、何度もそのレシピを試しました。", "ms": "Seluruh keluarga makan sup yang sama selama sebulan"}, "wrong": [["semenjak", "up_to_then"], ["barulah", "up_to_then"]]},
+        {"gap": ["Hanya selepas tiga kali gagal, ", "barulah", " saya bertanya kepada guru."], "meaning": {"en": "Only after failing three times did I ask the teacher.", "ja": "三度失敗して初めて、先生に聞きました.", "ms": "Awak memang tidak suka meminta tolong"}, "wrong": [["sehinggalah", "only_then"], ["semenjak", "only_then"]]},
+        {"gap": ["", "Semenjak", " kucing itu datang, tiada lagi tikus di sini."], "meaning": {"en": "Ever since the cat came, there have been no more mice here.", "ja": "あの猫が来て以来、ここにはねずみがいません。", "ms": "Pemilik kedai memberi kucing itu ikan setiap pagi"}, "wrong": [["Sehinggalah", "from_then"], ["Barulah", "from_then"]]},
+        {"gap": ["Istana itu kosong ", "sehinggalah", " kerajaan membuka muzium di situ."], "meaning": {"en": "The palace was empty until the government opened a museum there.", "ja": "政府がそこに博物館を開くまで、その宮殿は空いていました。", "ms": "Pemandu pelancong menceritakan sejarah bangunan itu"}, "wrong": [["barulah", "up_to_then"], ["semenjak", "up_to_then"]]}
+      ]
+    },
+    {
+      "id": "b",
+      "text": "konon, dipercayai, terbukti",
+      "about": {"en": "How sure is the storyteller?", "ja": "話し手はどのくらい確か？", "ms": "Sejauh mana penceritanya pasti?"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "Konon, + story · thing + dipercayai + … · thing + terbukti + …",
+      "example": 0,
+      "notes": [{"en": "Look for the clue: a magic horse is konon, a book by experts is dipercayai, a photo or a paper is terbukti.", "ja": "手がかりを探しましょう。空飛ぶ馬なら konon、専門家の話なら dipercayai、写真や書類があれば terbukti です。", "ms": "Cari petunjuk: kuda terbang = konon; pakar = dipercayai; gambar atau dokumen = terbukti."}, {"en": "In speech: «Orang kata …» does the work of konon.", "ja": "会話では «Orang kata …» が konon の代わりです。", "ms": "Dalam perbualan: «Orang kata …»."}],
+      "decoys": ["kononnya itu", "percayai"],
+      "items": [
+        {"gap": ["", "Konon", ", batu itu dahulu seekor gajah."], "meaning": {"en": "The story goes that the rock was once an elephant.", "ja": "話によれば、あの岩は昔、象だったそうです。", "ms": "Nenek bercerita sebelum tidur"}, "wrong": [["Terbukti", "just_a_story"], ["Memang", "just_a_story"]]},
+        {"gap": ["Bangunan ini ", "dipercayai", " dibina pada abad ke-17."], "meaning": {"en": "This building is believed to have been built in the 17th century.", "ja": "この建物は17世紀に建てられたと考えられています。", "ms": "Pakar masih mencari buktinya"}, "wrong": [["konon", "experts_think"], ["terbukti", "experts_think"]]},
+        {"gap": ["Umur kayu itu ", "terbukti", " 900 tahun."], "meaning": {"en": "The wood is proven to be 900 years old.", "ja": "その木は900年前のものだと証明されました。", "ms": "Ujian di makmal sudah siap"}, "wrong": [["konon", "it_is_fact"], ["dipercayai", "it_is_fact"]]},
+        {"gap": ["", "Konon", ", puteri itu menjadi bulan."], "meaning": {"en": "The story goes that the princess became the moon.", "ja": "話によれば、その王女は月になったそうです。", "ms": "Budak-budak melihat ke langit"}, "wrong": [["Dipercayai", "just_a_story"], ["Terbukti", "just_a_story"]]},
+        {"gap": ["Penyakit itu ", "dipercayai", " datang dari sungai."], "meaning": {"en": "The disease is believed to come from the river.", "ja": "その病気は川から来ると考えられています。", "ms": "Doktor belum selesai memeriksa airnya"}, "wrong": [["terbukti", "experts_think"], ["konon", "experts_think"]]},
+        {"gap": ["Tandatangan pada surat itu ", "terbukti", " palsu."], "meaning": {"en": "The signature on the letter is proven to be fake.", "ja": "その手紙の署名は偽物だと証明されました。", "ms": "Polis menunjukkan laporan makmal di mahkamah"}, "wrong": [["konon", "it_is_fact"], ["dipercayai", "it_is_fact"]]},
+        {"gap": ["", "Konon", ", sesiapa yang minum air ini akan kembali ke sini."], "meaning": {"en": "The story goes that whoever drinks this water will come back here.", "ja": "話によれば、この水を飲んだ人は必ずここに戻って来るそうです。", "ms": "Pemandu pelancong tersenyum dan memberi awak secawan air"}, "wrong": [["Terbukti", "just_a_story"], ["Memang", "just_a_story"]]},
+        {"gap": ["Lukisan itu ", "dipercayai", " karya seorang pelajar."], "meaning": {"en": "The painting is believed to be the work of a student.", "ja": "その絵は学生の作品だと考えられています。", "ms": "Tiada nama pada lukisan itu, tetapi pakar kenal akan gayanya"}, "wrong": [["terbukti", "experts_think"], ["konon", "experts_think"]]},
+        {"gap": ["Ubat baharu itu ", "terbukti", " berkesan."], "meaning": {"en": "The new medicine is proven to be effective.", "ja": "その新しい薬は効果が証明されています。", "ms": "Tiga kajian besar memberi keputusan yang sama"}, "wrong": [["konon", "it_is_fact"], ["dipercayai", "it_is_fact"]]},
+        {"gap": ["", "Konon", ", pahlawan itu boleh berjalan di atas air."], "meaning": {"en": "The story goes that the warrior could walk on water.", "ja": "話によれば、その勇士は水の上を歩けたそうです。", "ms": "Lampu ditutup, dan wayang kulit bermula"}, "wrong": [["Dipercayai", "just_a_story"], ["Terbukti", "just_a_story"]]},
+        {"gap": ["Kapal itu ", "dipercayai", " tenggelam kerana ribut."], "meaning": {"en": "The ship is believed to have sunk because of a storm.", "ja": "その船は嵐で沈んだと考えられています。", "ms": "Belum ada orang yang menemui kapal itu"}, "wrong": [["terbukti", "experts_think"], ["konon", "experts_think"]]},
+        {"gap": ["Dia ", "terbukti", " tidak bersalah."], "meaning": {"en": "He is proven not guilty.", "ja": "彼は無実だと証明されました。", "ms": "Kamera menunjukkan bahawa dia berada di tempat lain"}, "wrong": [["konon", "it_is_fact"], ["dipercayai", "it_is_fact"]]}
+      ]
+    },
+    {
+      "id": "c",
+      "text": "siapnya, hilangnya, tingginya",
+      "about": {"en": "-nya makes a noun", "ja": "-nya で名詞にする", "ms": "-nya menjadikan kata nama"},
+      "round": ["read", "gap", "build", "gap", "fix"],
+      "pattern": "Siapnya + thing + verb … · Tingginya + number · … disebabkan oleh hilangnya …",
+      "example": 0,
+      "notes": [{"en": "«Tingginya 40 meter» = its height is 40 metres. «Bangunan itu tinggi» = the building is tall.", "ja": "«Tingginya 40 meter» は「高さは40メートル」。«Bangunan itu tinggi» は「建物は高い」です。", "ms": "«Tingginya 40 meter» (kata nama). «Bangunan itu tinggi» (kata adjektif)."}, {"en": "At the start of an exclamation it means «How …!»: «Tingginya bangunan itu!»", "ja": "感嘆文の初めなら「なんて〜！」：«Tingginya bangunan itu!»", "ms": "Pada awal seruan: «Tingginya bangunan itu!»"}],
+      "decoys": ["siap dia", "tinggi dia"],
+      "items": [
+        {"gap": ["", "Siapnya", " jambatan itu disambut dengan upacara besar."], "meaning": {"en": "The completion of the bridge was celebrated with a big ceremony.", "ja": "その橋の完成は、大きな儀式で祝われました。", "ms": "Raja sendiri berjalan di atasnya dahulu"}, "wrong": [["Siap", "nya_noun"], ["Menyiapkan", "nya_noun"]]},
+        {"gap": ["Jambatan itu ", "siap", " pada tahun 1911."], "meaning": {"en": "The bridge was finished in 1911.", "ja": "その橋は1911年に完成しました。", "ms": "Tarikhnya ada pada batu di tepi sungai"}, "wrong": [["siapnya", "plain_word"], ["menyiapkan", "plain_word"]]},
+        {"gap": ["", "Tingginya", " 452 meter."], "meaning": {"en": "Its height is 452 metres.", "ja": "高さは452メートルです。", "ms": "Awak bertanya tentang menara paling terkenal di Kuala Lumpur"}, "wrong": [["Tinggi", "nya_noun"], ["Tertinggi", "nya_noun"]]},
+        {"gap": ["Menara itu sangat ", "tinggi", "."], "meaning": {"en": "The tower is very tall.", "ja": "その塔はとても高いです。", "ms": "Awak melihat ke atas sehingga leher awak sakit"}, "wrong": [["tingginya", "plain_word"], ["ketinggiannya", "plain_word"]]},
+        {"gap": ["", "Hilangnya", " kraf tangan ini membuat ramai orang sedih."], "meaning": {"en": "The disappearance of this craft makes many people sad.", "ja": "この工芸が消えることを、多くの人が悲しんでいます。", "ms": "Tinggal dua orang sahaja yang pandai membuatnya"}, "wrong": [["Hilang", "nya_noun"], ["Kehilangan", "nya_noun"]]},
+        {"gap": ["Kunci saya ", "hilang", " lagi."], "meaning": {"en": "My key is lost again.", "ja": "また鍵をなくしました。", "ms": "Awak mencari di dalam beg di depan pintu"}, "wrong": [["hilangnya", "plain_word"], ["kehilangan", "plain_word"]]},
+        {"gap": ["", "Beratnya", " hampir dua kilo."], "meaning": {"en": "Its weight is almost two kilos.", "ja": "重さは2キロ近くあります。", "ms": "Awak mengangkat keris itu dengan dua tangan"}, "wrong": [["Berat", "nya_noun"], ["Terberat", "nya_noun"]]},
+        {"gap": ["Beg ini terlalu ", "berat", " untuk nenek."], "meaning": {"en": "This bag is too heavy for Grandma.", "ja": "このかばんは、おばあちゃんには重すぎます。", "ms": "Awak mengangkatnya ke dalam teksi"}, "wrong": [["beratnya", "plain_word"], ["terberat", "plain_word"]]},
+        {"gap": ["", "Naiknya", " harga rempah menyebabkan ramai pedagang datang."], "meaning": {"en": "The rise in the price of spices made many merchants come.", "ja": "香辛料の値段の上昇で、多くの商人がやって来ました。", "ms": "Guru sejarah menerangkan peta lama"}, "wrong": [["Naik", "nya_noun"], ["Menaikkan", "nya_noun"]]},
+        {"gap": ["Harga rempah ", "naik", " lagi minggu ini."], "meaning": {"en": "The price of spices went up again this week.", "ja": "香辛料の値段が今週また上がりました。", "ms": "Pemilik kedai makan melihat resitnya"}, "wrong": [["naiknya", "plain_word"], ["kenaikan", "plain_word"]]},
+        {"gap": ["", "Lahirnya", " seorang putera disambut di seluruh negara."], "meaning": {"en": "The birth of a prince was celebrated all over the country.", "ja": "王子の誕生は国中で祝われました。", "ms": "Ada muzik dan tarian sepanjang malam"}, "wrong": [["Lahir", "nya_noun"], ["Melahirkan", "nya_noun"]]},
+        {"gap": ["Dia ", "lahir", " di dalam sebuah istana."], "meaning": {"en": "She was born in a palace.", "ja": "彼女は宮殿で生まれました。", "ms": "Pemandu muzium menunjukkan sebuah katil kecil"}, "wrong": [["lahirnya", "plain_word"], ["kelahiran", "plain_word"]]}
+      ]
+    },
+    {
+      "id": "d",
+      "text": "Biar lambat, asalkan selamat · Sikit-sikit, lama-lama jadi bukit",
+      "about": {"en": "Four proverbs for everyday life", "ja": "毎日使える四つのことわざ", "ms": "Empat peribahasa harian"},
+      "round": ["hear", "gap", "hear", "fix", "hear"],
+      "pattern": "situation → proverb · Kata peribahasa, “…” · Kata orang tua-tua, “…”",
+      "example": 0,
+      "notes": [{"en": "A proverb at the right moment makes everybody smile. At the wrong moment it makes a sermon.", "ja": "ことわざは、ぴったりの時に言えばみんなが笑顔に、外すとお説教になります。", "ms": "Peribahasa pada masa yang tepat membuat orang tersenyum."}, {"en": "«katak di bawah tempurung» is not kind. Say it about yourself, not about your boss!", "ja": "«katak di bawah tempurung» は少し失礼です。自分のことに使いましょう。上司には使わないように！", "ms": "«katak di bawah tempurung» agak kasar. Guna untuk diri sendiri, bukan untuk bos!"}],
+      "decoys": ["biar cepat", "jadi gunung"],
+      "items": [
+        {"gap": ["Jangan memandu cepat. ", "Biar lambat, asalkan selamat", "."], "meaning": {"en": "Don't drive fast. Better slow, as long as you are safe.", "ja": "スピードを出さないで。遅くても無事が一番です。", "ms": "Hujan lebat, dan jalan licin"}, "wrong": [["Tak kenal maka tak cinta", "slow_is_fine"], ["Bagai katak di bawah tempurung", "slow_is_fine"]]},
+        {"gap": ["Dia menyimpan RM5 sehari. ", "Sikit-sikit, lama-lama jadi bukit", "."], "meaning": {"en": "She saves RM5 a day. Little by little, it becomes a hill.", "ja": "彼女は1日5リンギットずつ貯金しています。少しずつでも、いつか丘になります。", "ms": "Selepas dua tahun, dia membeli motosikal"}, "wrong": [["Biar lambat, asalkan selamat", "bit_by_bit"], ["Tak kenal maka tak cinta", "bit_by_bit"]]},
+        {"gap": ["Dia tidak pernah keluar dari kampungnya dan berkata bahawa dia tahu semuanya, ", "bagai katak di bawah tempurung", "."], "meaning": {"en": "He has never left his village and says that he knows everything, like a frog under a coconut shell.", "ja": "村を出たことがないのに何でも知っていると言う。まるで殻の下のかえるです。", "ms": "Dia memberi nasihat tentang negara yang tidak pernah dia lihat"}, "wrong": [["sikit-sikit, lama-lama jadi bukit", "small_world"], ["biar lambat, asalkan selamat", "small_world"]]},
+        {"gap": ["Cuba dahulu durian itu! ", "Tak kenal maka tak cinta", "."], "meaning": {"en": "Try the durian first! If you don't know it, you can't love it.", "ja": "まずドリアンを食べてみて！知らなければ、好きにもなれませんよ。", "ms": "Kawan Jepun awak menutup hidungnya"}, "wrong": [["Bagai katak di bawah tempurung", "meet_first"], ["Biar lambat, asalkan selamat", "meet_first"]]},
+        {"gap": ["Hafal lima pantun sebulan. ", "Sikit-sikit, lama-lama jadi bukit", "."], "meaning": {"en": "Memorise five pantun a month. Little by little, it becomes a hill.", "ja": "月に五つ、パントゥンを覚えましょう。少しずつでも、いつか丘になります。", "ms": "Guru bahasa memberi semangat kepada kelasnya"}, "wrong": [["Tak kenal maka tak cinta", "bit_by_bit"], ["Bagai katak di bawah tempurung", "bit_by_bit"]]},
+        {"gap": ["Semak setiap angka dua kali. ", "Biar lambat, asalkan selamat", "."], "meaning": {"en": "Check every figure twice. Better slow, as long as it's safe.", "ja": "数字は全部二度確認しましょう。遅くても確実が一番です。", "ms": "Pekerja baharu mahu menghantar bayaran dengan segera"}, "wrong": [["Bagai katak di bawah tempurung", "slow_is_fine"], ["Tak kenal maka tak cinta", "slow_is_fine"]]},
+        {"gap": ["Jemput jiran baharu itu makan. ", "Tak kenal maka tak cinta", "."], "meaning": {"en": "Invite the new neighbours to eat. If you don't know them, you can't love them.", "ja": "新しいお隣さんを食事に招きましょう。知らなければ、仲良くもなれません。", "ms": "Emak tidak suka orang bercakap buruk tentang mereka"}, "wrong": [["Biar lambat, asalkan selamat", "meet_first"], ["Sikit-sikit, lama-lama jadi bukit", "meet_first"]]},
+        {"gap": ["Saya mahu melihat dunia. Saya takut menjadi ", "katak di bawah tempurung", "."], "meaning": {"en": "I want to see the world. I'm afraid of becoming a frog under a coconut shell.", "ja": "世界を見たいです。殻の下のかえるになるのが怖いのです。", "ms": "Seorang pelajar memberitahu ibunya tentang biasiswa ke Jepun"}, "wrong": [["bukit", "small_world"], ["tak kenal maka tak cinta", "small_world"]]},
+        {"gap": ["Datuk membina rumah itu sendiri, satu bilik setahun. ", "Sikit-sikit, lama-lama jadi bukit", "."], "meaning": {"en": "Grandpa built the house himself, one room a year. Little by little, it becomes a hill.", "ja": "祖父は1年に一部屋ずつ、自分で家を建てました。少しずつでも、いつか丘になるのです。", "ms": "Kini rumah itu ada sembilan bilik"}, "wrong": [["Tak kenal maka tak cinta", "bit_by_bit"], ["Biar lambat, asalkan selamat", "bit_by_bit"]]},
+        {"gap": ["Turun perlahan-lahan. ", "Biar lambat, asalkan selamat", "."], "meaning": {"en": "Go down slowly. Better slow, as long as you are safe.", "ja": "ゆっくり下りて。遅くても無事が一番です。", "ms": "Tangga di menara lama itu sangat curam"}, "wrong": [["Sikit-sikit, lama-lama jadi bukit", "slow_is_fine"], ["Tak kenal maka tak cinta", "slow_is_fine"]]},
+        {"gap": ["Pada mulanya saya tidak suka muzik itu. Memang ", "tak kenal maka tak cinta", "."], "meaning": {"en": "At first I didn't like that music. It's true: if you don't know it, you can't love it.", "ja": "初めはその音楽が苦手でした。本当に、知らなければ好きにはなれませんね。", "ms": "Kini awak mendengarnya setiap malam"}, "wrong": [["biar lambat, asalkan selamat", "meet_first"], ["bagai katak di bawah tempurung", "meet_first"]]},
+        {"gap": ["Dia hanya membaca satu akhbar. Jangan jadi ", "katak di bawah tempurung", "!"], "meaning": {"en": "He only reads one newspaper. Don't be a frog under a coconut shell!", "ja": "彼は新聞を一紙しか読みません。殻の下のかえるにならないで！", "ms": "Dua orang kawan bercakap tentang berita"}, "wrong": [["bukit yang tinggi", "small_world"], ["pahlawan yang berani", "small_world"]]}
+      ]
+    }
+  ]
+}

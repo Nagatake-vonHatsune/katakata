@@ -1,0 +1,2227 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c33",
+  "chapter": 33,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "The figures speak for themselves",
+    "ja": "数字が物語る",
+    "ms": "Angka menceritakan segalanya"
+  },
+  "can": {
+    "en": "Describe a chart, read a short report with figures, and understand formal notices.",
+    "ja": "グラフを説明し、数字のある短い報告書を読み、改まったお知らせを理解できます。",
+    "ms": "Menerangkan carta, membaca laporan ringkas yang ada angka, dan memahami notis rasmi."
+  },
+  "cards": [
+    {
+      "id": "en-c33-001",
+      "text": "graph",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture with lines that shows how numbers change.",
+        "ja": "グラフ（折れ線など）",
+        "ms": "graf"
+      },
+      "near": [
+        "bar chart",
+        "pie chart"
+      ]
+    },
+    {
+      "id": "en-c33-002",
+      "text": "bar chart",
+      "pos": "noun",
+      "meaning": {
+        "en": "A chart with thick lines of different heights.",
+        "ja": "棒グラフ",
+        "ms": "carta bar"
+      },
+      "near": [
+        "graph",
+        "pie chart"
+      ]
+    },
+    {
+      "id": "en-c33-003",
+      "text": "pie chart",
+      "pos": "noun",
+      "meaning": {
+        "en": "A round chart that looks like a cake cut into pieces.",
+        "ja": "円グラフ",
+        "ms": "carta pai"
+      },
+      "near": [
+        "graph",
+        "bar chart"
+      ]
+    },
+    {
+      "id": "en-c33-004",
+      "text": "column",
+      "pos": "noun",
+      "meaning": {
+        "en": "A line of numbers or words that goes down a page.",
+        "ja": "縦の列・欄",
+        "ms": "lajur"
+      },
+      "near": [
+        "row"
+      ]
+    },
+    {
+      "id": "en-c33-005",
+      "text": "row",
+      "pos": "noun",
+      "meaning": {
+        "en": "A line of things that goes from left to right.",
+        "ja": "横の列・行",
+        "ms": "baris"
+      },
+      "near": [
+        "column"
+      ]
+    },
+    {
+      "id": "en-c33-006",
+      "text": "title",
+      "pos": "noun",
+      "meaning": {
+        "en": "The name of a book, a report or a chart; also, Mr, Mrs, Dr.",
+        "ja": "題名・敬称",
+        "ms": "tajuk, gelaran"
+      }
+    },
+    {
+      "id": "en-c33-007",
+      "text": "percentage point",
+      "pos": "noun",
+      "meaning": {
+        "en": "From 20 per cent to 25 per cent is five percentage points.",
+        "ja": "パーセントポイント",
+        "ms": "mata peratusan"
+      },
+      "near": [
+        "proportion",
+        "ratio"
+      ]
+    },
+    {
+      "id": "en-c33-008",
+      "text": "proportion",
+      "pos": "noun",
+      "meaning": {
+        "en": "How big one part is, compared with the whole.",
+        "ja": "割合・比率",
+        "ms": "kadar, bahagian"
+      },
+      "near": [
+        "ratio",
+        "percentage point"
+      ]
+    },
+    {
+      "id": "en-c33-009",
+      "text": "quarter",
+      "pos": "noun",
+      "meaning": {
+        "en": "Three months of a business year; also, one of four equal parts.",
+        "ja": "四半期・4分の1",
+        "ms": "suku tahun, suku"
+      }
+    },
+    {
+      "id": "en-c33-010",
+      "text": "peak",
+      "pos": "noun",
+      "meaning": {
+        "en": "The highest point. Also a verb.",
+        "ja": "頂点・ピーク",
+        "ms": "kemuncak"
+      }
+    },
+    {
+      "id": "en-c33-011",
+      "text": "projection",
+      "pos": "noun",
+      "meaning": {
+        "en": "A guess about future numbers, made from today's numbers.",
+        "ja": "予測・見通し",
+        "ms": "unjuran"
+      }
+    },
+    {
+      "id": "en-c33-012",
+      "text": "finding",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you learn from a study.",
+        "ja": "調査結果・発見",
+        "ms": "dapatan"
+      },
+      "near": [
+        "outcome"
+      ]
+    },
+    {
+      "id": "en-c33-013",
+      "text": "questionnaire",
+      "pos": "noun",
+      "meaning": {
+        "en": "A list of questions for a survey.",
+        "ja": "質問票・アンケート用紙",
+        "ms": "soal selidik"
+      },
+      "near": [
+        "sample"
+      ]
+    },
+    {
+      "id": "en-c33-014",
+      "text": "respondent",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who answers a survey.",
+        "ja": "回答者",
+        "ms": "responden"
+      }
+    },
+    {
+      "id": "en-c33-015",
+      "text": "sample",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small part that shows what the whole is like.",
+        "ja": "見本・標本",
+        "ms": "sampel"
+      },
+      "near": [
+        "questionnaire"
+      ]
+    },
+    {
+      "id": "en-c33-016",
+      "text": "category",
+      "pos": "noun",
+      "meaning": {
+        "en": "A group of things of the same kind.",
+        "ja": "部類・カテゴリー",
+        "ms": "kategori"
+      },
+      "near": [
+        "item",
+        "section"
+      ]
+    },
+    {
+      "id": "en-c33-017",
+      "text": "item",
+      "pos": "noun",
+      "meaning": {
+        "en": "One thing on a list.",
+        "ja": "項目・品目",
+        "ms": "item, perkara"
+      },
+      "near": [
+        "category",
+        "section"
+      ]
+    },
+    {
+      "id": "en-c33-018",
+      "text": "section",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a report, a shop or a newspaper.",
+        "ja": "部分・区画・節",
+        "ms": "bahagian"
+      },
+      "near": [
+        "category",
+        "item"
+      ]
+    },
+    {
+      "id": "en-c33-019",
+      "text": "chapter",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a book, like this one.",
+        "ja": "章",
+        "ms": "bab"
+      }
+    },
+    {
+      "id": "en-c33-020",
+      "text": "reference",
+      "pos": "noun",
+      "meaning": {
+        "en": "A number or a name that helps you find something; also, a letter about you for a job.",
+        "ja": "参照・整理番号・推薦状",
+        "ms": "rujukan"
+      }
+    },
+    {
+      "id": "en-c33-021",
+      "text": "introduction",
+      "pos": "noun",
+      "meaning": {
+        "en": "The first part of a report or a book.",
+        "ja": "序論・紹介",
+        "ms": "pengenalan"
+      },
+      "near": [
+        "overview",
+        "outline"
+      ]
+    },
+    {
+      "id": "en-c33-022",
+      "text": "overview",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short description of the whole.",
+        "ja": "概要",
+        "ms": "gambaran keseluruhan"
+      },
+      "near": [
+        "introduction",
+        "outline"
+      ]
+    },
+    {
+      "id": "en-c33-023",
+      "text": "outline",
+      "pos": "noun",
+      "meaning": {
+        "en": "The main points only, before you write everything.",
+        "ja": "概略・骨子",
+        "ms": "rangka"
+      },
+      "near": [
+        "introduction",
+        "overview"
+      ]
+    },
+    {
+      "id": "en-c33-024",
+      "text": "procedure",
+      "pos": "noun",
+      "meaning": {
+        "en": "The correct way to do something, step by step.",
+        "ja": "手順・手続き",
+        "ms": "prosedur"
+      }
+    },
+    {
+      "id": "en-c33-025",
+      "text": "analysis",
+      "pos": "noun",
+      "meaning": {
+        "en": "A careful study of the parts of something.",
+        "ja": "分析",
+        "ms": "analisis"
+      },
+      "forms": [
+        "analyses"
+      ],
+      "near": [
+        "assessment",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "en-c33-026",
+      "text": "analyst",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person whose job is to study figures.",
+        "ja": "アナリスト・分析者",
+        "ms": "penganalisis"
+      }
+    },
+    {
+      "id": "en-c33-027",
+      "text": "outcome",
+      "pos": "noun",
+      "meaning": {
+        "en": "How something ends.",
+        "ja": "結果・成り行き",
+        "ms": "hasil, kesudahan"
+      },
+      "near": [
+        "finding"
+      ]
+    },
+    {
+      "id": "en-c33-028",
+      "text": "limitation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that a study or a machine can't do.",
+        "ja": "限界・制約",
+        "ms": "batasan, kekangan"
+      },
+      "near": [
+        "error"
+      ]
+    },
+    {
+      "id": "en-c33-029",
+      "text": "accuracy",
+      "pos": "noun",
+      "meaning": {
+        "en": "How exactly right something is.",
+        "ja": "正確さ",
+        "ms": "ketepatan"
+      }
+    },
+    {
+      "id": "en-c33-030",
+      "text": "error",
+      "pos": "noun",
+      "meaning": {
+        "en": "A mistake. More formal.",
+        "ja": "誤り・エラー",
+        "ms": "ralat, kesilapan"
+      },
+      "near": [
+        "limitation"
+      ]
+    },
+    {
+      "id": "en-c33-031",
+      "text": "ratio",
+      "pos": "noun",
+      "meaning": {
+        "en": "How two numbers compare: 3 to 1.",
+        "ja": "比率",
+        "ms": "nisbah"
+      },
+      "near": [
+        "proportion",
+        "percentage point"
+      ]
+    },
+    {
+      "id": "en-c33-032",
+      "text": "revenue",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the money that comes in to a company.",
+        "ja": "収入・売上高",
+        "ms": "hasil pendapatan"
+      },
+      "near": [
+        "turnover",
+        "expenditure"
+      ]
+    },
+    {
+      "id": "en-c33-033",
+      "text": "turnover",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much a business sells in a year; also, how many workers leave.",
+        "ja": "売上高・離職率",
+        "ms": "perolehan, pusing ganti"
+      },
+      "near": [
+        "revenue",
+        "expenditure"
+      ]
+    },
+    {
+      "id": "en-c33-034",
+      "text": "expenditure",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the money that goes out. Formal.",
+        "ja": "支出",
+        "ms": "perbelanjaan"
+      },
+      "near": [
+        "revenue",
+        "turnover"
+      ]
+    },
+    {
+      "id": "en-c33-035",
+      "text": "audit",
+      "pos": "noun",
+      "meaning": {
+        "en": "When an expert checks a company's accounts.",
+        "ja": "監査",
+        "ms": "audit"
+      },
+      "near": [
+        "inspection"
+      ]
+    },
+    {
+      "id": "en-c33-036",
+      "text": "inspection",
+      "pos": "noun",
+      "meaning": {
+        "en": "An official visit to check something.",
+        "ja": "検査・点検",
+        "ms": "pemeriksaan"
+      },
+      "near": [
+        "audit"
+      ]
+    },
+    {
+      "id": "en-c33-037",
+      "text": "evaluation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A careful opinion about how good something is.",
+        "ja": "評価",
+        "ms": "penilaian"
+      },
+      "near": [
+        "analysis",
+        "assessment"
+      ]
+    },
+    {
+      "id": "en-c33-038",
+      "text": "assessment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A judgement about how good or how big something is.",
+        "ja": "査定・評価",
+        "ms": "taksiran"
+      },
+      "near": [
+        "analysis",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "en-c33-039",
+      "text": "performance",
+      "pos": "noun",
+      "meaning": {
+        "en": "How well a person, a machine or a company does.",
+        "ja": "成績・仕事ぶり",
+        "ms": "prestasi"
+      }
+    },
+    {
+      "id": "en-c33-040",
+      "text": "announcement",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that is told to everybody.",
+        "ja": "発表・お知らせ",
+        "ms": "pengumuman"
+      },
+      "near": [
+        "memo"
+      ]
+    },
+    {
+      "id": "en-c33-041",
+      "text": "memo",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short note to people in the same company.",
+        "ja": "社内連絡・メモ",
+        "ms": "memo"
+      },
+      "near": [
+        "announcement"
+      ]
+    },
+    {
+      "id": "en-c33-042",
+      "text": "recipient",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who receives something.",
+        "ja": "受取人",
+        "ms": "penerima"
+      }
+    },
+    {
+      "id": "en-c33-043",
+      "text": "venue",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where an event happens.",
+        "ja": "会場",
+        "ms": "tempat acara"
+      }
+    },
+    {
+      "id": "en-c33-044",
+      "text": "closure",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a road, a school or a shop is closed.",
+        "ja": "閉鎖・休業",
+        "ms": "penutupan"
+      },
+      "near": [
+        "disruption"
+      ]
+    },
+    {
+      "id": "en-c33-045",
+      "text": "maintenance",
+      "pos": "noun",
+      "meaning": {
+        "en": "Work that keeps a machine or a building in good condition.",
+        "ja": "保守・整備",
+        "ms": "penyelenggaraan"
+      }
+    },
+    {
+      "id": "en-c33-046",
+      "text": "disruption",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something can't go on as normal.",
+        "ja": "混乱・中断",
+        "ms": "gangguan"
+      },
+      "near": [
+        "closure"
+      ]
+    },
+    {
+      "id": "en-c33-047",
+      "text": "inconvenience",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small trouble: “We apologise for any inconvenience.”",
+        "ja": "ご不便・ご迷惑",
+        "ms": "kesulitan"
+      }
+    },
+    {
+      "id": "en-c33-048",
+      "text": "premises",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company's building and the land around it.",
+        "ja": "敷地・構内",
+        "ms": "premis"
+      }
+    },
+    {
+      "id": "en-c33-049",
+      "text": "precaution",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you do so that nothing bad happens.",
+        "ja": "用心・予防策",
+        "ms": "langkah berjaga-jaga"
+      }
+    },
+    {
+      "id": "en-c33-050",
+      "text": "frequency",
+      "pos": "noun",
+      "meaning": {
+        "en": "How often something happens.",
+        "ja": "頻度",
+        "ms": "kekerapan"
+      }
+    },
+    {
+      "id": "en-c33-051",
+      "text": "preparation",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you do to get ready.",
+        "ja": "準備",
+        "ms": "persediaan"
+      }
+    },
+    {
+      "id": "en-c33-052",
+      "text": "height",
+      "pos": "noun",
+      "meaning": {
+        "en": "How tall or how high something is.",
+        "ja": "高さ・身長",
+        "ms": "ketinggian"
+      },
+      "near": [
+        "depth"
+      ]
+    },
+    {
+      "id": "en-c33-053",
+      "text": "depth",
+      "pos": "noun",
+      "meaning": {
+        "en": "How deep something is.",
+        "ja": "深さ",
+        "ms": "kedalaman"
+      },
+      "near": [
+        "height"
+      ]
+    },
+    {
+      "id": "en-c33-054",
+      "text": "indicate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show, or to be a sign of.",
+        "ja": "示す",
+        "ms": "menunjukkan"
+      },
+      "near": [
+        "demonstrate",
+        "illustrate"
+      ]
+    },
+    {
+      "id": "en-c33-055",
+      "text": "illustrate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make an idea clear with an example or a picture.",
+        "ja": "（例や図で）示す",
+        "ms": "menggambarkan"
+      },
+      "near": [
+        "indicate",
+        "demonstrate"
+      ]
+    },
+    {
+      "id": "en-c33-056",
+      "text": "demonstrate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show clearly that something is true or how it works.",
+        "ja": "証明する・実演する",
+        "ms": "menunjukkan cara, membuktikan"
+      },
+      "near": [
+        "indicate",
+        "illustrate"
+      ]
+    },
+    {
+      "id": "en-c33-057",
+      "text": "represent",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stand for something: each dot represents ten people.",
+        "ja": "表す・代表する",
+        "ms": "mewakili"
+      }
+    },
+    {
+      "id": "en-c33-058",
+      "text": "analyse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To study something carefully, part by part.",
+        "ja": "分析する",
+        "ms": "menganalisis"
+      },
+      "near": [
+        "evaluate",
+        "assess"
+      ]
+    },
+    {
+      "id": "en-c33-059",
+      "text": "evaluate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To decide how good something is.",
+        "ja": "評価する",
+        "ms": "menilai"
+      },
+      "near": [
+        "analyse",
+        "assess"
+      ]
+    },
+    {
+      "id": "en-c33-060",
+      "text": "assess",
+      "pos": "verb",
+      "meaning": {
+        "en": "To judge how big, good or serious something is.",
+        "ja": "査定する・見極める",
+        "ms": "mentaksir"
+      },
+      "near": [
+        "analyse",
+        "evaluate"
+      ]
+    },
+    {
+      "id": "en-c33-061",
+      "text": "conduct",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do a survey, a test or an interview. Formal.",
+        "ja": "（調査などを）行う",
+        "ms": "menjalankan"
+      }
+    },
+    {
+      "id": "en-c33-062",
+      "text": "consist of",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be made of these parts.",
+        "ja": "〜から成る",
+        "ms": "terdiri daripada"
+      }
+    },
+    {
+      "id": "en-c33-063",
+      "text": "exceed",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be more than a number or a limit.",
+        "ja": "超える",
+        "ms": "melebihi"
+      }
+    },
+    {
+      "id": "en-c33-064",
+      "text": "fluctuate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go up and down again and again.",
+        "ja": "変動する・上下する",
+        "ms": "turun naik"
+      },
+      "near": [
+        "level off"
+      ]
+    },
+    {
+      "id": "en-c33-065",
+      "text": "level off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop rising or falling, and stay the same.",
+        "ja": "横ばいになる",
+        "ms": "menjadi mendatar"
+      },
+      "forms": [
+        "levelled off",
+        "levelling off"
+      ],
+      "near": [
+        "fluctuate"
+      ]
+    },
+    {
+      "id": "en-c33-066",
+      "text": "plunge",
+      "pos": "verb",
+      "meaning": {
+        "en": "To fall very fast and very far.",
+        "ja": "急落する",
+        "ms": "menjunam"
+      },
+      "near": [
+        "soar"
+      ]
+    },
+    {
+      "id": "en-c33-067",
+      "text": "soar",
+      "pos": "verb",
+      "meaning": {
+        "en": "To rise very fast and very high.",
+        "ja": "急上昇する",
+        "ms": "melonjak"
+      },
+      "near": [
+        "plunge"
+      ]
+    },
+    {
+      "id": "en-c33-068",
+      "text": "dip",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go down a little for a short time.",
+        "ja": "少し下がる",
+        "ms": "turun sedikit"
+      },
+      "forms": [
+        "dipped",
+        "dipping"
+      ],
+      "near": [
+        "decrease"
+      ]
+    },
+    {
+      "id": "en-c33-069",
+      "text": "decrease",
+      "pos": "verb",
+      "meaning": {
+        "en": "To become less, or to make something less. Also a noun.",
+        "ja": "減る・減少",
+        "ms": "menurun, penurunan"
+      },
+      "near": [
+        "dip"
+      ]
+    },
+    {
+      "id": "en-c33-070",
+      "text": "predict",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say what will happen.",
+        "ja": "予測する",
+        "ms": "meramalkan"
+      }
+    },
+    {
+      "id": "en-c33-071",
+      "text": "imply",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say something without using the exact words.",
+        "ja": "暗に示す",
+        "ms": "membayangkan maksud"
+      }
+    },
+    {
+      "id": "en-c33-072",
+      "text": "highlight",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make people notice the important part.",
+        "ja": "強調する・目立たせる",
+        "ms": "menonjolkan"
+      }
+    },
+    {
+      "id": "en-c33-073",
+      "text": "refer to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To speak about something, or to look at it for information.",
+        "ja": "言及する・参照する",
+        "ms": "merujuk kepada"
+      },
+      "forms": [
+        "referred to",
+        "referring to"
+      ]
+    },
+    {
+      "id": "en-c33-074",
+      "text": "specify",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say exactly what, when or how much.",
+        "ja": "明示する・指定する",
+        "ms": "menyatakan dengan jelas"
+      },
+      "near": [
+        "notify"
+      ]
+    },
+    {
+      "id": "en-c33-075",
+      "text": "notify",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell someone officially.",
+        "ja": "通知する",
+        "ms": "memaklumkan"
+      },
+      "near": [
+        "specify"
+      ]
+    },
+    {
+      "id": "en-c33-076",
+      "text": "comply with",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do what a rule says.",
+        "ja": "（規則に）従う",
+        "ms": "mematuhi"
+      }
+    },
+    {
+      "id": "en-c33-077",
+      "text": "relocate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move a company or a person to another place.",
+        "ja": "移転する",
+        "ms": "berpindah, memindahkan"
+      },
+      "near": [
+        "suspend"
+      ]
+    },
+    {
+      "id": "en-c33-078",
+      "text": "suspend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop something for a time.",
+        "ja": "一時停止する",
+        "ms": "menggantung, menghentikan sementara"
+      },
+      "near": [
+        "relocate"
+      ]
+    },
+    {
+      "id": "en-c33-079",
+      "text": "enclose",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something in the same envelope as a letter.",
+        "ja": "同封する",
+        "ms": "menyertakan"
+      }
+    },
+    {
+      "id": "en-c33-080",
+      "text": "circulate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send something round to many people.",
+        "ja": "回覧する・広まる",
+        "ms": "mengedarkan"
+      }
+    },
+    {
+      "id": "en-c33-081",
+      "text": "determine",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find out, or to decide.",
+        "ja": "見つけ出す・決定する",
+        "ms": "menentukan"
+      }
+    },
+    {
+      "id": "en-c33-082",
+      "text": "sharp",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Sudden and big: a sharp rise. A sharp knife cuts well.",
+        "ja": "急激な・鋭い",
+        "ms": "mendadak, tajam"
+      },
+      "near": [
+        "steep"
+      ]
+    },
+    {
+      "id": "en-c33-083",
+      "text": "slight",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very small.",
+        "ja": "わずかな",
+        "ms": "sedikit"
+      },
+      "near": [
+        "gradual"
+      ]
+    },
+    {
+      "id": "en-c33-084",
+      "text": "steep",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Going up or down quickly, like a mountain road.",
+        "ja": "急な・険しい",
+        "ms": "curam"
+      },
+      "near": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "en-c33-085",
+      "text": "gradual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Slow and little by little.",
+        "ja": "徐々の",
+        "ms": "beransur-ansur"
+      },
+      "near": [
+        "slight"
+      ]
+    },
+    {
+      "id": "en-c33-086",
+      "text": "constant",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Always the same, or happening all the time.",
+        "ja": "一定の・絶え間ない",
+        "ms": "tetap, berterusan"
+      },
+      "near": [
+        "stable",
+        "consistent"
+      ]
+    },
+    {
+      "id": "en-c33-087",
+      "text": "stable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not changing; not likely to fall.",
+        "ja": "安定した",
+        "ms": "stabil"
+      },
+      "near": [
+        "constant",
+        "consistent"
+      ]
+    },
+    {
+      "id": "en-c33-088",
+      "text": "consistent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The same every time.",
+        "ja": "一貫した",
+        "ms": "konsisten"
+      },
+      "near": [
+        "constant",
+        "stable"
+      ]
+    },
+    {
+      "id": "en-c33-089",
+      "text": "overall",
+      "pos": "adjective",
+      "meaning": {
+        "en": "When you look at everything together.",
+        "ja": "全体的な",
+        "ms": "keseluruhan"
+      }
+    },
+    {
+      "id": "en-c33-090",
+      "text": "maximum",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The most that is possible or allowed.",
+        "ja": "最大の",
+        "ms": "maksimum"
+      },
+      "near": [
+        "minimum"
+      ]
+    },
+    {
+      "id": "en-c33-091",
+      "text": "minimum",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The least that is possible or allowed.",
+        "ja": "最低限の・最低",
+        "ms": "minimum"
+      },
+      "near": [
+        "maximum"
+      ]
+    },
+    {
+      "id": "en-c33-092",
+      "text": "initial",
+      "pos": "adjective",
+      "meaning": {
+        "en": "At the very beginning.",
+        "ja": "最初の",
+        "ms": "awal"
+      },
+      "near": [
+        "primary"
+      ]
+    },
+    {
+      "id": "en-c33-093",
+      "text": "quarterly",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Every three months.",
+        "ja": "四半期ごとの",
+        "ms": "suku tahunan"
+      }
+    },
+    {
+      "id": "en-c33-094",
+      "text": "respective",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Each one's own: They went back to their respective offices.",
+        "ja": "それぞれの",
+        "ms": "masing-masing"
+      },
+      "near": [
+        "respectively"
+      ]
+    },
+    {
+      "id": "en-c33-095",
+      "text": "misleading",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Making you believe something that isn't true.",
+        "ja": "誤解を招く",
+        "ms": "mengelirukan"
+      }
+    },
+    {
+      "id": "en-c33-096",
+      "text": "detailed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of small facts.",
+        "ja": "詳細な",
+        "ms": "terperinci"
+      },
+      "near": [
+        "comprehensive",
+        "brief"
+      ]
+    },
+    {
+      "id": "en-c33-097",
+      "text": "brief",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Short.",
+        "ja": "短い・簡潔な",
+        "ms": "ringkas"
+      },
+      "near": [
+        "detailed",
+        "comprehensive"
+      ]
+    },
+    {
+      "id": "en-c33-098",
+      "text": "comprehensive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With everything in it; complete.",
+        "ja": "包括的な",
+        "ms": "menyeluruh"
+      },
+      "near": [
+        "detailed",
+        "brief"
+      ]
+    },
+    {
+      "id": "en-c33-099",
+      "text": "primary",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Most important, or first.",
+        "ja": "主な・第一の",
+        "ms": "utama"
+      },
+      "near": [
+        "initial"
+      ]
+    },
+    {
+      "id": "en-c33-100",
+      "text": "affected",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Changed or hurt by something: the affected area.",
+        "ja": "影響を受けた",
+        "ms": "terlibat, terjejas"
+      }
+    },
+    {
+      "id": "en-c33-101",
+      "text": "subsequent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Coming after. Formal.",
+        "ja": "その後の",
+        "ms": "berikutnya"
+      }
+    },
+    {
+      "id": "en-c33-102",
+      "text": "upcoming",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Coming soon.",
+        "ja": "近く行われる",
+        "ms": "akan datang"
+      }
+    },
+    {
+      "id": "en-c33-103",
+      "text": "external",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From outside, or on the outside.",
+        "ja": "外部の",
+        "ms": "luaran"
+      },
+      "near": [
+        "internal"
+      ]
+    },
+    {
+      "id": "en-c33-104",
+      "text": "internal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Inside a company, a building or a body.",
+        "ja": "内部の",
+        "ms": "dalaman"
+      },
+      "near": [
+        "external"
+      ]
+    },
+    {
+      "id": "en-c33-105",
+      "text": "exact",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Correct in every detail.",
+        "ja": "正確な",
+        "ms": "tepat"
+      },
+      "near": [
+        "precisely"
+      ]
+    },
+    {
+      "id": "en-c33-106",
+      "text": "sharply",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Suddenly and by a lot.",
+        "ja": "急激に",
+        "ms": "dengan mendadak"
+      },
+      "near": [
+        "temporarily"
+      ]
+    },
+    {
+      "id": "en-c33-107",
+      "text": "respectively",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the same order as the names before.",
+        "ja": "それぞれ（順に）",
+        "ms": "masing-masing"
+      },
+      "near": [
+        "respective"
+      ]
+    },
+    {
+      "id": "en-c33-108",
+      "text": "temporarily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "For a short time only.",
+        "ja": "一時的に",
+        "ms": "buat sementara"
+      },
+      "near": [
+        "sharply"
+      ]
+    },
+    {
+      "id": "en-c33-109",
+      "text": "consequently",
+      "pos": "adverb",
+      "meaning": {
+        "en": "As a result.",
+        "ja": "その結果",
+        "ms": "akibatnya"
+      }
+    },
+    {
+      "id": "en-c33-110",
+      "text": "precisely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Exactly.",
+        "ja": "正確に・まさに",
+        "ms": "dengan tepat"
+      },
+      "near": [
+        "exact"
+      ]
+    },
+    {
+      "id": "en-c33-111",
+      "text": "primarily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Mainly.",
+        "ja": "主に",
+        "ms": "terutamanya"
+      }
+    },
+    {
+      "id": "en-c33-112",
+      "text": "as shown in",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Look there, and you will see it.",
+        "ja": "〜に示すように",
+        "ms": "seperti yang ditunjukkan dalam"
+      }
+    },
+    {
+      "id": "en-c33-113",
+      "text": "based on",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Using this as the facts.",
+        "ja": "〜に基づいて",
+        "ms": "berdasarkan"
+      }
+    },
+    {
+      "id": "en-c33-114",
+      "text": "in comparison with",
+      "pos": "preposition",
+      "meaning": {
+        "en": "If you compare it with this.",
+        "ja": "〜と比較して",
+        "ms": "berbanding dengan"
+      }
+    },
+    {
+      "id": "en-c33-115",
+      "text": "prior to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Before. Formal.",
+        "ja": "〜に先立って",
+        "ms": "sebelum"
+      }
+    },
+    {
+      "id": "en-c33-116",
+      "text": "in accordance with",
+      "pos": "preposition",
+      "meaning": {
+        "en": "In the way that a rule says. Formal.",
+        "ja": "〜に従って",
+        "ms": "selaras dengan"
+      }
+    },
+    {
+      "id": "en-c33-117",
+      "text": "in response to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "As an answer to.",
+        "ja": "〜に応えて",
+        "ms": "sebagai respons kepada"
+      }
+    },
+    {
+      "id": "en-c33-118",
+      "text": "the former",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The first of two things.",
+        "ja": "前者",
+        "ms": "yang pertama tadi"
+      },
+      "near": [
+        "the latter"
+      ]
+    },
+    {
+      "id": "en-c33-119",
+      "text": "the latter",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "The second of two things.",
+        "ja": "後者",
+        "ms": "yang kedua tadi"
+      },
+      "near": [
+        "the former"
+      ]
+    },
+    {
+      "id": "en-c33-120",
+      "text": "as follows",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Like this; here comes the list.",
+        "ja": "次の通り",
+        "ms": "seperti berikut"
+      }
+    },
+    {
+      "id": "en-c33-121",
+      "text": "until further notice",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Until we tell you something new.",
+        "ja": "追って通知があるまで",
+        "ms": "sehingga diberitahu kelak"
+      }
+    },
+    {
+      "id": "en-c33-122",
+      "text": "parking",
+      "pos": "noun",
+      "meaning": {
+        "en": "Leaving a car somewhere; a place for it.",
+        "ja": "駐車・駐車場",
+        "ms": "tempat letak kereta, meletak kereta"
+      }
+    },
+    {
+      "id": "en-c33-123",
+      "text": "weekday",
+      "pos": "noun",
+      "meaning": {
+        "en": "Any day from Monday to Friday.",
+        "ja": "平日",
+        "ms": "hari bekerja"
+      }
+    },
+    {
+      "id": "en-c33-124",
+      "text": "metre",
+      "pos": "noun",
+      "meaning": {
+        "en": "100 centimetres; about one big step.",
+        "ja": "メートル",
+        "ms": "meter"
+      }
+    },
+    {
+      "id": "en-c33-125",
+      "text": "reopen",
+      "pos": "verb",
+      "meaning": {
+        "en": "To open again.",
+        "ja": "再開する",
+        "ms": "dibuka semula"
+      }
+    },
+    {
+      "id": "en-c33-126",
+      "text": "store",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep something for later.",
+        "ja": "保管する・ためておく",
+        "ms": "menyimpan"
+      }
+    },
+    {
+      "id": "en-c33-127",
+      "text": "bar",
+      "pos": "noun",
+      "meaning": {
+        "en": "A long, thin block, on a chart or of chocolate.",
+        "ja": "棒・（グラフの）棒",
+        "ms": "bar, batang"
+      }
+    },
+    {
+      "id": "en-c33-128",
+      "text": "dot",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very small round mark.",
+        "ja": "点",
+        "ms": "titik"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c33-f01",
+      "pattern": "rise by ___ / fall to ___ / reach a peak of ___",
+      "sentences": [
+        {
+          "text": "Sales rose by 12 per cent in the first quarter.",
+          "meaning": {
+            "en": "Your boss points at the first bar and waits for you to speak.",
+            "ja": "第1四半期、売り上げは12%増えました。",
+            "ms": "Jualan meningkat sebanyak 12 peratus pada suku tahun pertama."
+          }
+        },
+        {
+          "text": "The temperature fell to four degrees last night.",
+          "meaning": {
+            "en": "A farmer explains why his bananas are black.",
+            "ja": "昨夜、気温は4度まで下がりました。",
+            "ms": "Suhu turun kepada empat darjah malam tadi."
+          }
+        },
+        {
+          "text": "Visitors reached a peak of 9,000 in July.",
+          "meaning": {
+            "en": "A museum manager compares the summer with the rest of the year.",
+            "ja": "来館者数は7月に9,000人のピークに達しました。",
+            "ms": "Bilangan pelawat mencapai kemuncak 9,000 orang pada bulan Julai."
+          }
+        },
+        {
+          "text": "Prices levelled off after a difficult year.",
+          "meaning": {
+            "en": "A customer asks if rice will cost even more next month.",
+            "ja": "厳しい1年の後、物価は横ばいになりました。",
+            "ms": "Harga menjadi mendatar selepas tahun yang sukar."
+          }
+        },
+        {
+          "text": "The number of complaints has decreased from 80 to 15.",
+          "meaning": {
+            "en": "You tell your team that the new system was worth it.",
+            "ja": "苦情の数は80件から15件に減りました。",
+            "ms": "Bilangan aduan telah menurun daripada 80 kepada 15."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f02",
+      "pattern": "There was a ___ rise / fall / increase in ___.",
+      "sentences": [
+        {
+          "text": "There was a sharp rise in fuel prices.",
+          "meaning": {
+            "en": "Your aunt cooks with wood this week and tells you why.",
+            "ja": "燃料の値段が急激に上がりました。",
+            "ms": "Terdapat kenaikan mendadak dalam harga bahan api."
+          }
+        },
+        {
+          "text": "We have seen a slight decrease in energy use.",
+          "meaning": {
+            "en": "The building is only a little better than last year.",
+            "ja": "エネルギーの使用量がわずかに減りました。",
+            "ms": "Kami melihat sedikit penurunan dalam penggunaan tenaga."
+          }
+        },
+        {
+          "text": "There has been a gradual improvement in his health.",
+          "meaning": {
+            "en": "A nurse talks to a family that visits every day.",
+            "ja": "彼の健康は少しずつ良くなっています。",
+            "ms": "Terdapat peningkatan beransur-ansur dalam kesihatannya."
+          }
+        },
+        {
+          "text": "A steep fall in tourism has hurt small hotels.",
+          "meaning": {
+            "en": "A journalist walks along a beach with no towels on it.",
+            "ja": "観光客の急減が、小さなホテルに打撃を与えました。",
+            "ms": "Kejatuhan mendadak dalam pelancongan menjejaskan hotel-hotel kecil."
+          }
+        },
+        {
+          "text": "The increase in revenue was primarily due to exports.",
+          "meaning": {
+            "en": "An analyst answers the question “Why was it such a good year?”",
+            "ja": "増収は主に輸出によるものでした。",
+            "ms": "Peningkatan hasil terutamanya disebabkan oleh eksport."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f03",
+      "pattern": "___ are requested to ___. / ___ is to be ___. / until further notice",
+      "sentences": [
+        {
+          "text": "Residents are requested to move their cars before Friday.",
+          "meaning": {
+            "en": "You read a paper on the wall next to the lift.",
+            "ja": "住民の方は、金曜日までに車を移動してください。",
+            "ms": "Penduduk diminta mengalihkan kereta sebelum hari Jumaat."
+          }
+        },
+        {
+          "text": "The pool will be closed until further notice.",
+          "meaning": {
+            "en": "Your children stand in the lobby in their swimming clothes.",
+            "ja": "プールは追って通知があるまで閉鎖します。",
+            "ms": "Kolam renang akan ditutup sehingga diberitahu kelak."
+          }
+        },
+        {
+          "text": "All bags are to be left at the counter.",
+          "meaning": {
+            "en": "A guard in a library stops you and points at a sign.",
+            "ja": "かばんはすべてカウンターに預けてください。",
+            "ms": "Semua beg hendaklah ditinggalkan di kaunter."
+          }
+        },
+        {
+          "text": "Please be informed that the office will relocate in May.",
+          "meaning": {
+            "en": "A client writes to your old address again and again.",
+            "ja": "当事務所は5月に移転しますのでお知らせします。",
+            "ms": "Dimaklumkan bahawa pejabat ini akan berpindah pada bulan Mei."
+          }
+        },
+        {
+          "text": "We apologise for any inconvenience caused.",
+          "meaning": {
+            "en": "You write the last line of a notice about the broken lift.",
+            "ja": "ご不便をおかけして申し訳ございません。",
+            "ms": "Kami memohon maaf atas segala kesulitan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f04",
+      "pattern": "the former …, the latter … / ___ and ___, respectively",
+      "sentences": [
+        {
+          "text": "We tried paper and plastic. The former is cheaper, the latter is stronger.",
+          "meaning": {
+            "en": "A shop owner asks which bag you recommend.",
+            "ja": "紙とプラスチックを試しました。前者は安く、後者は丈夫です。",
+            "ms": "Kami mencuba kertas dan plastik. Yang pertama lebih murah, yang kedua lebih kuat."
+          }
+        },
+        {
+          "text": "Branches in Ipoh and Penang grew by 5 and 9 per cent, respectively.",
+          "meaning": {
+            "en": "A line in a report has two towns and two numbers.",
+            "ja": "イポーとペナンの支店は、それぞれ5%と9%成長しました。",
+            "ms": "Cawangan di Ipoh dan Penang masing-masing meningkat 5 dan 9 peratus."
+          }
+        },
+        {
+          "text": "Aini and Ken teach history and science, respectively.",
+          "meaning": {
+            "en": "A parent wants to know who teaches what.",
+            "ja": "アイニさんとケンさんは、それぞれ歴史と理科を教えています。",
+            "ms": "Aini dan Ken masing-masing mengajar sejarah dan sains."
+          }
+        },
+        {
+          "text": "You can write or call. Most people prefer the latter.",
+          "meaning": {
+            "en": "A new customer asks how to contact the office.",
+            "ja": "手紙でも電話でもかまいません。ほとんどの方は後者です。",
+            "ms": "Anda boleh menulis atau menelefon. Kebanyakan orang memilih yang kedua."
+          }
+        },
+        {
+          "text": "The guests went back to their respective rooms.",
+          "meaning": {
+            "en": "The party is over, and the hall is quiet.",
+            "ja": "客たちはそれぞれの部屋に戻りました。",
+            "ms": "Para tetamu kembali ke bilik masing-masing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f05",
+      "pattern": "As shown in ___, ___. / based on ___ / prior to ___",
+      "sentences": [
+        {
+          "text": "As shown in the graph, sales were highest in June.",
+          "meaning": {
+            "en": "You use a pen to point at the highest place on the page.",
+            "ja": "グラフに示すように、売り上げは6月が最高でした。",
+            "ms": "Seperti yang ditunjukkan dalam graf, jualan paling tinggi pada bulan Jun."
+          }
+        },
+        {
+          "text": "The report is based on a sample of 500 people.",
+          "meaning": {
+            "en": "A reader asks how you know what the whole city thinks.",
+            "ja": "この報告書は500人の標本に基づいています。",
+            "ms": "Laporan ini berdasarkan sampel 500 orang."
+          }
+        },
+        {
+          "text": "Please read the instructions prior to the inspection.",
+          "meaning": {
+            "en": "You send a list to all the managers three days before a visit.",
+            "ja": "検査の前に、説明をお読みください。",
+            "ms": "Sila baca arahan sebelum pemeriksaan dijalankan."
+          }
+        },
+        {
+          "text": "The rooms were cleaned in accordance with the new procedure.",
+          "meaning": {
+            "en": "An inspector asks about the kitchen, too.",
+            "ja": "部屋は新しい手順に従って清掃されました。",
+            "ms": "Bilik-bilik itu dibersihkan selaras dengan prosedur baharu."
+          }
+        },
+        {
+          "text": "We changed the menu in response to your comments.",
+          "meaning": {
+            "en": "A café writes a short answer to its customers.",
+            "ja": "皆様のご意見に応えて、メニューを変えました。",
+            "ms": "Kami menukar menu sebagai respons kepada komen anda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f06",
+      "pattern": "The figures indicate / suggest that ___.",
+      "sentences": [
+        {
+          "text": "The figures indicate that people are reading less.",
+          "meaning": {
+            "en": "A school principal looks sad and holds up a chart.",
+            "ja": "この数字は、人々があまり本を読まなくなっていることを示しています。",
+            "ms": "Angka ini menunjukkan bahawa orang semakin kurang membaca."
+          }
+        },
+        {
+          "text": "Our findings suggest that music helps students concentrate.",
+          "meaning": {
+            "en": "Your teacher asks for the outcome of your project in one sentence.",
+            "ja": "私たちの調査結果は、音楽が学生の集中を助けることを示唆しています。",
+            "ms": "Dapatan kami mencadangkan bahawa muzik membantu pelajar menumpukan perhatian."
+          }
+        },
+        {
+          "text": "This does not mean that the method is wrong.",
+          "meaning": {
+            "en": "One test failed, and a colleague wants to throw everything away.",
+            "ja": "だからといって、方法が間違っているとは限りません。",
+            "ms": "Ini tidak bermakna kaedah itu salah."
+          }
+        },
+        {
+          "text": "Each dot represents a hundred houses.",
+          "meaning": {
+            "en": "A child asks why the map is covered in little black marks.",
+            "ja": "点一つが家100軒を表しています。",
+            "ms": "Setiap titik mewakili seratus buah rumah."
+          }
+        },
+        {
+          "text": "The chart is misleading, because it starts at ninety.",
+          "meaning": {
+            "en": "A small rise looks like a mountain.",
+            "ja": "このグラフは90から始まっているので、誤解を招きます。",
+            "ms": "Carta ini mengelirukan kerana ia bermula pada sembilan puluh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c33-f07",
+      "pattern": "___ consists of ___. / ___ as follows: ___",
+      "sentences": [
+        {
+          "text": "The report consists of four sections and a summary.",
+          "meaning": {
+            "en": "Someone asks if they must read a hundred pages.",
+            "ja": "報告書は四つの節と要約から成ります。",
+            "ms": "Laporan itu terdiri daripada empat bahagian dan satu ringkasan."
+          }
+        },
+        {
+          "text": "The opening hours are as follows.",
+          "meaning": {
+            "en": "You begin a notice with a list under it.",
+            "ja": "営業時間は次の通りです。",
+            "ms": "Waktu operasi adalah seperti berikut."
+          }
+        },
+        {
+          "text": "The team consists primarily of volunteers.",
+          "meaning": {
+            "en": "A visitor asks how much the workers earn.",
+            "ja": "チームは主にボランティアから成っています。",
+            "ms": "Pasukan itu terdiri terutamanya daripada sukarelawan."
+          }
+        },
+        {
+          "text": "This rule applies to visitors as well.",
+          "meaning": {
+            "en": "A guest walks past the sign with a cigarette.",
+            "ja": "この規則は来客にも適用されます。",
+            "ms": "Peraturan ini terpakai kepada pelawat juga."
+          }
+        },
+        {
+          "text": "The total must not exceed twenty people.",
+          "meaning": {
+            "en": "You explain why the lift won't move.",
+            "ja": "合計は20人を超えてはいけません。",
+            "ms": "Jumlahnya tidak boleh melebihi dua puluh orang."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The chart that looked like a mountain",
+      "ja": "山のように見えたグラフ",
+      "ms": "Carta yang kelihatan seperti gunung"
+    },
+    "lines": [
+      {
+        "id": "en-c33-s01",
+        "speaker": "Mei",
+        "text": "Hiro, can you check my slides prior to the meeting? This one shows our sales for the year.",
+        "meaning": {
+          "ja": "ヒロさん、会議の前にスライドを見てもらえますか。これは今年の売り上げです。",
+          "ms": "Hiro, boleh semak slaid saya sebelum mesyuarat? Yang ini menunjukkan jualan kita tahun ini."
+        }
+      },
+      {
+        "id": "en-c33-s02",
+        "speaker": "Hiro",
+        "text": "Look at that! Sales have soared. How big was the rise?",
+        "meaning": {
+          "ja": "見て、すごい！売り上げが急上昇していますね。どのくらい増えたんですか。",
+          "ms": "Wah! Jualan melonjak. Berapa besar kenaikannya?"
+        },
+        "wrong": [
+          {
+            "text": "Look at that! Sales have plunged. How big was the rise?",
+            "why": {
+              "en": "Plunge means to fall very fast. Then there is no rise.",
+              "ja": "plunge は「急落する」。それなら rise はありません。",
+              "ms": "Plunge = jatuh mendadak."
+            }
+          },
+          {
+            "text": "Look at that! Sales have soared. How big was the raise?",
+            "why": {
+              "en": "A raise is more money for a worker. Here it's a rise.",
+              "ja": "raise は昇給のこと。ここは rise です。",
+              "ms": "Raise = naik gaji. Di sini: rise."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s03",
+        "speaker": "Mei",
+        "text": "They rose by two per cent.",
+        "meaning": {
+          "ja": "2%増えました。",
+          "ms": "Jualan meningkat sebanyak dua peratus."
+        },
+        "wrong": [
+          {
+            "text": "They rose to two per cent.",
+            "why": {
+              "en": "To gives the end point: the number is now 2 per cent. The difference is by.",
+              "ja": "to は到達点。差は by です。",
+              "ms": "To = tahap akhir. Perbezaan: by."
+            }
+          },
+          {
+            "text": "They raised by two per cent.",
+            "why": {
+              "en": "Raise needs someone who does it. Sales rise.",
+              "ja": "raise は「〜を上げる」。売り上げは rise します。",
+              "ms": "Raise perlukan pelaku. Jualan rise."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s04",
+        "speaker": "Hiro",
+        "text": "Only two? Then why does the last bar look ten times as tall as the first?",
+        "meaning": {
+          "ja": "たった2%？じゃあ、どうして最後の棒は最初の10倍の高さに見えるんですか。",
+          "ms": "Dua sahaja? Jadi, mengapa bar terakhir kelihatan sepuluh kali lebih tinggi daripada yang pertama?"
+        },
+        "wrong": [
+          {
+            "text": "Only two? Then why does the last bar looks ten times as tall as the first?",
+            "why": {
+              "en": "After does, use the plain verb: “look”.",
+              "ja": "does の後は動詞の元の形です。",
+              "ms": "Selepas does: look."
+            }
+          },
+          {
+            "text": "Only two? Then why does the last bar look ten times as deep as the first?",
+            "why": {
+              "en": "A bar on a chart is tall or high. Water is deep.",
+              "ja": "棒グラフは tall・high。deep は水です。",
+              "ms": "Bar: tall. Air: deep."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s05",
+        "speaker": "Mei",
+        "text": "Oh. The chart starts at ninety, not at zero. Is that a problem?",
+        "meaning": {
+          "ja": "ああ。グラフがゼロではなく90から始まっているんです。問題ですか。",
+          "ms": "Oh. Carta itu bermula pada sembilan puluh, bukan sifar. Adakah itu masalah?"
+        },
+        "wrong": [
+          {
+            "text": "Oh. The chart starts by ninety, not by zero. Is that a problem?",
+            "why": {
+              "en": "Start at a number, not by.",
+              "ja": "数字から始まるのは start at です。",
+              "ms": "Start at + nombor."
+            }
+          },
+          {
+            "text": "Oh. The chart starts at ninety, respectively. Is that a problem?",
+            "why": {
+              "en": "Respectively needs two lists in the same order.",
+              "ja": "respectively は二つの並びを対応させる時だけです。",
+              "ms": "Respectively memerlukan dua senarai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s06",
+        "speaker": "Hiro",
+        "text": "It's misleading. Someone is bound to notice, and then nobody will trust your other figures, either.",
+        "meaning": {
+          "ja": "誤解を招きますよ。必ずだれかが気づいて、ほかの数字まで信用されなくなります。",
+          "ms": "Ia mengelirukan. Pasti ada orang yang perasan, dan selepas itu tiada siapa akan percaya angka awak yang lain."
+        },
+        "wrong": [
+          {
+            "text": "It's misleading. Someone is bound notice, and then nobody will trust your other figures, either.",
+            "why": {
+              "en": "Bound to + verb.",
+              "ja": "bound の後は to + 動詞です。",
+              "ms": "Bound to + kata kerja."
+            }
+          },
+          {
+            "text": "It's detailed. Someone is bound to notice, and then nobody will trust your other figures, either.",
+            "why": {
+              "en": "Detailed is good. He is warning her: misleading.",
+              "ja": "detailed はほめ言葉。注意しているので misleading です。",
+              "ms": "Detailed = terperinci (baik). Dia memberi amaran."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s07",
+        "speaker": "Mei",
+        "text": "You're right. But if I start at zero, the bars look exactly the same!",
+        "meaning": {
+          "ja": "その通りですね。でも、ゼロから始めると、棒がみんな同じに見えてしまいます！",
+          "ms": "Betul. Tetapi kalau saya mula dari sifar, semua bar kelihatan sama!"
+        },
+        "wrong": [
+          {
+            "text": "You're right. But unless I start at zero, the bars look exactly the same!",
+            "why": {
+              "en": "Unless means if not. The bars look the same when she does start at zero.",
+              "ja": "unless は「〜しなければ」。意味が逆です。",
+              "ms": "Unless = kecuali jika; maknanya terbalik."
+            }
+          },
+          {
+            "text": "You're right. But if I start at zero, the bars look exact the same!",
+            "why": {
+              "en": "Before “the same”, use the adverb exactly.",
+              "ja": "the same の前は副詞 exactly です。",
+              "ms": "Sebelum the same: exactly."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s08",
+        "speaker": "Hiro",
+        "text": "Good. That's what stable sales look like. Based on that, what would you tell the boss?",
+        "meaning": {
+          "ja": "いいんです。安定した売り上げとはそういうものです。それをもとに、上司に何と言いますか。",
+          "ms": "Bagus. Begitulah rupa jualan yang stabil. Berdasarkan itu, apa yang awak akan beritahu bos?"
+        },
+        "wrong": [
+          {
+            "text": "Good. That's what stable sales look like. Based of that, what would you tell the boss?",
+            "why": {
+              "en": "Based on, not of.",
+              "ja": "based on です。",
+              "ms": "Based on."
+            }
+          },
+          {
+            "text": "Good. That's how stable sales look like. Based on that, what would you tell the boss?",
+            "why": {
+              "en": "What … look like, or how … look. Don't mix them.",
+              "ja": "what … look like か how … look です。",
+              "ms": "What … look like, atau how … look."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c33-s09",
+        "speaker": "Mei",
+        "text": "That sales levelled off after a sharp fall last year. That's actually good news.",
+        "meaning": {
+          "ja": "去年の急な落ち込みの後、横ばいになった、と。それって、実は良い知らせですね。",
+          "ms": "Bahawa jualan menjadi mendatar selepas jatuh mendadak tahun lepas. Sebenarnya itu berita baik."
+        },
+        "wrong": [
+          {
+            "text": "That sales levelled off after a sharply fall last year. That's actually good news.",
+            "why": {
+              "en": "Fall is a noun here, so sharp.",
+              "ja": "fall は名詞なので sharp です。",
+              "ms": "Fall ialah kata nama di sini: sharp."
+            }
+          },
+          {
+            "text": "That sales fluctuated after a sharp fall last year. That's actually good news.",
+            "why": {
+              "en": "Fluctuate = up and down, up and down. The bars are all the same.",
+              "ja": "fluctuate は上下すること。棒は同じ高さです。",
+              "ms": "Fluctuate = turun naik. Bar itu semua sama."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c33-001",
+      "en-c33-002",
+      "en-c33-003",
+      "en-c33-006",
+      "en-c33-008",
+      "en-c33-009",
+      "en-c33-010",
+      "en-c33-012",
+      "en-c33-013",
+      "en-c33-015",
+      "en-c33-016",
+      "en-c33-017",
+      "en-c33-018",
+      "en-c33-019",
+      "en-c33-021",
+      "en-c33-024",
+      "en-c33-025",
+      "en-c33-027",
+      "en-c33-028",
+      "en-c33-030",
+      "en-c33-032",
+      "en-c33-035",
+      "en-c33-036",
+      "en-c33-039",
+      "en-c33-040",
+      "en-c33-043",
+      "en-c33-044",
+      "en-c33-045",
+      "en-c33-047",
+      "en-c33-049",
+      "en-c33-051",
+      "en-c33-052",
+      "en-c33-053",
+      "en-c33-054",
+      "en-c33-055",
+      "en-c33-057",
+      "en-c33-058",
+      "en-c33-061",
+      "en-c33-062",
+      "en-c33-063",
+      "en-c33-065",
+      "en-c33-069",
+      "en-c33-070",
+      "en-c33-072",
+      "en-c33-073",
+      "en-c33-075",
+      "en-c33-076",
+      "en-c33-078",
+      "en-c33-081",
+      "en-c33-082",
+      "en-c33-083",
+      "en-c33-084",
+      "en-c33-085",
+      "en-c33-086",
+      "en-c33-087",
+      "en-c33-089",
+      "en-c33-090",
+      "en-c33-091",
+      "en-c33-092",
+      "en-c33-095",
+      "en-c33-096",
+      "en-c33-097",
+      "en-c33-099",
+      "en-c33-100",
+      "en-c33-102",
+      "en-c33-103",
+      "en-c33-104",
+      "en-c33-105",
+      "en-c33-106",
+      "en-c33-107",
+      "en-c33-108",
+      "en-c33-109",
+      "en-c33-111",
+      "en-c33-112",
+      "en-c33-113",
+      "en-c33-115",
+      "en-c33-116",
+      "en-c33-117",
+      "en-c33-118",
+      "en-c33-119",
+      "en-c33-120",
+      "en-c33-121",
+      "en-c33-122",
+      "en-c33-123",
+      "en-c33-124",
+      "en-c33-125",
+      "en-c33-127",
+      "en-c33-128"
+    ],
+    "patterns": [
+      "en-c33-f01",
+      "en-c33-f02",
+      "en-c33-f03",
+      "en-c33-f04",
+      "en-c33-f05"
+    ]
+  }
+}

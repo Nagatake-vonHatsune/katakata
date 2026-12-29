@@ -1,0 +1,2319 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c36",
+  "chapter": 36,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "On balance, I'd say no",
+    "ja": "総合的に見て、私は反対です",
+    "ms": "Secara keseluruhan, saya tidak setuju"
+  },
+  "can": {
+    "en": "Follow a debate, weigh both sides, and argue your own view politely and clearly.",
+    "ja": "討論を理解し、両側を比べ、自分の意見を丁寧にはっきりと述べられます。",
+    "ms": "Mengikuti perbahasan, menimbang kedua-dua pihak, dan mempertahankan pendapat dengan sopan dan jelas."
+  },
+  "cards": [
+    {
+      "id": "en-c36-001",
+      "text": "assumption",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you think is true, but haven't checked.",
+        "ja": "思い込み・前提",
+        "ms": "andaian"
+      },
+      "near": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "en-c36-002",
+      "text": "reasoning",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way you get from the facts to your opinion.",
+        "ja": "論理・推論",
+        "ms": "hujah, cara berfikir"
+      },
+      "near": [
+        "assumption"
+      ]
+    },
+    {
+      "id": "en-c36-003",
+      "text": "flaw",
+      "pos": "noun",
+      "meaning": {
+        "en": "A weak place in a plan or an argument.",
+        "ja": "欠点・欠陥",
+        "ms": "kelemahan, kecacatan"
+      },
+      "near": [
+        "drawback",
+        "downside"
+      ]
+    },
+    {
+      "id": "en-c36-004",
+      "text": "editorial",
+      "pos": "noun",
+      "meaning": {
+        "en": "An article that gives the opinion of the newspaper.",
+        "ja": "社説",
+        "ms": "lidah pengarang"
+      },
+      "near": [
+        "controversy"
+      ]
+    },
+    {
+      "id": "en-c36-005",
+      "text": "controversy",
+      "pos": "noun",
+      "meaning": {
+        "en": "When many people disagree loudly about something.",
+        "ja": "論争",
+        "ms": "kontroversi"
+      },
+      "near": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "en-c36-006",
+      "text": "contrast",
+      "pos": "noun",
+      "meaning": {
+        "en": "A clear difference between two things.",
+        "ja": "対照・違い",
+        "ms": "perbezaan yang jelas"
+      }
+    },
+    {
+      "id": "en-c36-007",
+      "text": "definition",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words that say exactly what a word means.",
+        "ja": "定義",
+        "ms": "takrif, definisi"
+      },
+      "near": [
+        "concept",
+        "explanation"
+      ]
+    },
+    {
+      "id": "en-c36-008",
+      "text": "concept",
+      "pos": "noun",
+      "meaning": {
+        "en": "A general idea.",
+        "ja": "概念",
+        "ms": "konsep"
+      },
+      "near": [
+        "definition",
+        "explanation"
+      ]
+    },
+    {
+      "id": "en-c36-009",
+      "text": "perspective",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way a person looks at something.",
+        "ja": "視点・見方",
+        "ms": "perspektif, sudut pandangan"
+      },
+      "near": [
+        "vision"
+      ]
+    },
+    {
+      "id": "en-c36-010",
+      "text": "explanation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words that make something clear.",
+        "ja": "説明",
+        "ms": "penjelasan"
+      },
+      "near": [
+        "definition",
+        "concept"
+      ]
+    },
+    {
+      "id": "en-c36-011",
+      "text": "statistics",
+      "pos": "noun",
+      "meaning": {
+        "en": "Facts in numbers.",
+        "ja": "統計",
+        "ms": "statistik"
+      }
+    },
+    {
+      "id": "en-c36-012",
+      "text": "expert",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who knows a lot about one subject.",
+        "ja": "専門家",
+        "ms": "pakar"
+      },
+      "near": [
+        "expertise"
+      ]
+    },
+    {
+      "id": "en-c36-013",
+      "text": "expertise",
+      "pos": "noun",
+      "meaning": {
+        "en": "What an expert has.",
+        "ja": "専門知識",
+        "ms": "kepakaran"
+      },
+      "near": [
+        "expert"
+      ]
+    },
+    {
+      "id": "en-c36-014",
+      "text": "bias",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you like one side before you have heard the other.",
+        "ja": "偏り・先入観",
+        "ms": "berat sebelah"
+      },
+      "near": [
+        "misinformation"
+      ]
+    },
+    {
+      "id": "en-c36-015",
+      "text": "misinformation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Wrong information that goes round.",
+        "ja": "誤情報",
+        "ms": "maklumat palsu"
+      },
+      "near": [
+        "bias"
+      ]
+    },
+    {
+      "id": "en-c36-016",
+      "text": "ethics",
+      "pos": "noun",
+      "meaning": {
+        "en": "Ideas about what is right and wrong, often in a job.",
+        "ja": "倫理",
+        "ms": "etika"
+      },
+      "near": [
+        "moral"
+      ]
+    },
+    {
+      "id": "en-c36-017",
+      "text": "moral",
+      "pos": "noun",
+      "meaning": {
+        "en": "What a story teaches. Also an adjective: about right and wrong.",
+        "ja": "教訓・道徳的な",
+        "ms": "pengajaran, moral"
+      },
+      "near": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "en-c36-018",
+      "text": "justice",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people are treated in a fair way, by law.",
+        "ja": "公平さ・正義",
+        "ms": "keadilan"
+      },
+      "near": [
+        "injustice",
+        "human rights"
+      ]
+    },
+    {
+      "id": "en-c36-019",
+      "text": "injustice",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people are not treated in a fair way.",
+        "ja": "不正・不公平",
+        "ms": "ketidakadilan"
+      },
+      "near": [
+        "justice",
+        "human rights"
+      ]
+    },
+    {
+      "id": "en-c36-020",
+      "text": "democracy",
+      "pos": "noun",
+      "meaning": {
+        "en": "A system in which the people vote.",
+        "ja": "民主主義",
+        "ms": "demokrasi"
+      }
+    },
+    {
+      "id": "en-c36-021",
+      "text": "human rights",
+      "pos": "noun",
+      "meaning": {
+        "en": "What every person must have: safety, a name, a voice.",
+        "ja": "人権",
+        "ms": "hak asasi manusia"
+      },
+      "near": [
+        "justice",
+        "injustice"
+      ]
+    },
+    {
+      "id": "en-c36-022",
+      "text": "tolerance",
+      "pos": "noun",
+      "meaning": {
+        "en": "Letting other people live and think in their own way.",
+        "ja": "寛容",
+        "ms": "toleransi"
+      },
+      "near": [
+        "diversity",
+        "unity"
+      ]
+    },
+    {
+      "id": "en-c36-023",
+      "text": "diversity",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many different kinds of people or things together.",
+        "ja": "多様性",
+        "ms": "kepelbagaian"
+      },
+      "near": [
+        "tolerance",
+        "unity"
+      ]
+    },
+    {
+      "id": "en-c36-024",
+      "text": "unity",
+      "pos": "noun",
+      "meaning": {
+        "en": "Being together as one.",
+        "ja": "団結・統一",
+        "ms": "perpaduan"
+      },
+      "near": [
+        "tolerance",
+        "diversity"
+      ]
+    },
+    {
+      "id": "en-c36-025",
+      "text": "initiative",
+      "pos": "noun",
+      "meaning": {
+        "en": "A new plan; also, starting something without being told.",
+        "ja": "新しい取り組み・自主性",
+        "ms": "inisiatif"
+      }
+    },
+    {
+      "id": "en-c36-026",
+      "text": "drawback",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bad point in something good.",
+        "ja": "難点・短所",
+        "ms": "kelemahan, keburukan"
+      },
+      "near": [
+        "flaw",
+        "downside"
+      ]
+    },
+    {
+      "id": "en-c36-027",
+      "text": "downside",
+      "pos": "noun",
+      "meaning": {
+        "en": "The less nice side of a plan.",
+        "ja": "マイナス面",
+        "ms": "sisi buruk"
+      },
+      "near": [
+        "flaw",
+        "drawback"
+      ]
+    },
+    {
+      "id": "en-c36-028",
+      "text": "extent",
+      "pos": "noun",
+      "meaning": {
+        "en": "How far, how much. To some extent: partly.",
+        "ja": "程度・範囲",
+        "ms": "tahap, takat"
+      }
+    },
+    {
+      "id": "en-c36-029",
+      "text": "likelihood",
+      "pos": "noun",
+      "meaning": {
+        "en": "How likely something is.",
+        "ja": "見込み・可能性",
+        "ms": "kemungkinan"
+      },
+      "near": [
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "en-c36-030",
+      "text": "uncertainty",
+      "pos": "noun",
+      "meaning": {
+        "en": "When nobody is sure.",
+        "ja": "不確実さ",
+        "ms": "ketidakpastian"
+      },
+      "near": [
+        "likelihood"
+      ]
+    },
+    {
+      "id": "en-c36-031",
+      "text": "significance",
+      "pos": "noun",
+      "meaning": {
+        "en": "How important something is, and what it means.",
+        "ja": "重要性・意義",
+        "ms": "kepentingan, makna"
+      }
+    },
+    {
+      "id": "en-c36-032",
+      "text": "resistance",
+      "pos": "noun",
+      "meaning": {
+        "en": "When people don't want a change and fight it.",
+        "ja": "抵抗",
+        "ms": "tentangan"
+      },
+      "near": [
+        "willingness"
+      ]
+    },
+    {
+      "id": "en-c36-033",
+      "text": "willingness",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you are ready to do something.",
+        "ja": "意欲・やる気",
+        "ms": "kesediaan"
+      },
+      "near": [
+        "resistance"
+      ]
+    },
+    {
+      "id": "en-c36-034",
+      "text": "commitment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A promise to give your time and energy.",
+        "ja": "献身・約束",
+        "ms": "komitmen"
+      },
+      "near": [
+        "determination",
+        "motivation"
+      ]
+    },
+    {
+      "id": "en-c36-035",
+      "text": "determination",
+      "pos": "noun",
+      "meaning": {
+        "en": "Not stopping, even when it is hard.",
+        "ja": "決意・決断力",
+        "ms": "keazaman"
+      },
+      "near": [
+        "commitment",
+        "motivation"
+      ]
+    },
+    {
+      "id": "en-c36-036",
+      "text": "motivation",
+      "pos": "noun",
+      "meaning": {
+        "en": "The reason why you want to do something.",
+        "ja": "やる気・動機",
+        "ms": "motivasi"
+      },
+      "near": [
+        "commitment",
+        "determination"
+      ]
+    },
+    {
+      "id": "en-c36-037",
+      "text": "ambition",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something big that you want to do in life.",
+        "ja": "大志・抱負",
+        "ms": "cita-cita"
+      },
+      "near": [
+        "intention",
+        "desire"
+      ]
+    },
+    {
+      "id": "en-c36-038",
+      "text": "breakthrough",
+      "pos": "noun",
+      "meaning": {
+        "en": "A sudden, important step forward.",
+        "ja": "画期的な進歩・突破口",
+        "ms": "kejayaan besar, penemuan penting"
+      },
+      "near": [
+        "turning point"
+      ]
+    },
+    {
+      "id": "en-c36-039",
+      "text": "turning point",
+      "pos": "noun",
+      "meaning": {
+        "en": "The moment when everything changes.",
+        "ja": "転機",
+        "ms": "titik perubahan"
+      },
+      "near": [
+        "breakthrough"
+      ]
+    },
+    {
+      "id": "en-c36-040",
+      "text": "slogan",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short, strong sentence that is easy to remember.",
+        "ja": "標語・スローガン",
+        "ms": "slogan, cogan kata"
+      }
+    },
+    {
+      "id": "en-c36-041",
+      "text": "emotion",
+      "pos": "noun",
+      "meaning": {
+        "en": "A strong feeling.",
+        "ja": "感情",
+        "ms": "emosi, perasaan"
+      }
+    },
+    {
+      "id": "en-c36-042",
+      "text": "common ground",
+      "pos": "noun",
+      "meaning": {
+        "en": "What both sides agree on.",
+        "ja": "共通点・一致点",
+        "ms": "titik persamaan"
+      }
+    },
+    {
+      "id": "en-c36-043",
+      "text": "strategy",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plan for winning, or for a big goal.",
+        "ja": "戦略",
+        "ms": "strategi"
+      }
+    },
+    {
+      "id": "en-c36-044",
+      "text": "intention",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you plan to do.",
+        "ja": "意図・つもり",
+        "ms": "niat"
+      },
+      "near": [
+        "desire",
+        "ambition"
+      ]
+    },
+    {
+      "id": "en-c36-045",
+      "text": "vision",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture of the future that you want.",
+        "ja": "展望・構想",
+        "ms": "wawasan"
+      },
+      "near": [
+        "perspective"
+      ]
+    },
+    {
+      "id": "en-c36-046",
+      "text": "courage",
+      "pos": "noun",
+      "meaning": {
+        "en": "What brave people have.",
+        "ja": "勇気",
+        "ms": "keberanian"
+      },
+      "near": [
+        "wisdom"
+      ]
+    },
+    {
+      "id": "en-c36-047",
+      "text": "desire",
+      "pos": "noun",
+      "meaning": {
+        "en": "A strong wish.",
+        "ja": "願望・欲求",
+        "ms": "keinginan"
+      },
+      "near": [
+        "intention",
+        "ambition"
+      ]
+    },
+    {
+      "id": "en-c36-048",
+      "text": "wisdom",
+      "pos": "noun",
+      "meaning": {
+        "en": "What old people have, with luck: knowing what matters.",
+        "ja": "知恵",
+        "ms": "kebijaksanaan"
+      },
+      "near": [
+        "courage"
+      ]
+    },
+    {
+      "id": "en-c36-049",
+      "text": "fate",
+      "pos": "noun",
+      "meaning": {
+        "en": "What will happen to you, whatever you do.",
+        "ja": "運命",
+        "ms": "takdir, nasib"
+      }
+    },
+    {
+      "id": "en-c36-050",
+      "text": "maintain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say again and again that something is true; to keep something in good condition.",
+        "ja": "主張する・維持する",
+        "ms": "menegaskan, mengekalkan"
+      },
+      "near": [
+        "concede",
+        "acknowledge"
+      ]
+    },
+    {
+      "id": "en-c36-051",
+      "text": "concede",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say, not happily, that the other side is right on one point.",
+        "ja": "（しぶしぶ）認める",
+        "ms": "mengakui (kebenaran pihak lain)"
+      },
+      "near": [
+        "acknowledge",
+        "maintain"
+      ]
+    },
+    {
+      "id": "en-c36-052",
+      "text": "acknowledge",
+      "pos": "verb",
+      "meaning": {
+        "en": "To accept that something is true, or that a letter has come.",
+        "ja": "認める・受領を知らせる",
+        "ms": "mengakui"
+      },
+      "near": [
+        "concede",
+        "maintain"
+      ]
+    },
+    {
+      "id": "en-c36-053",
+      "text": "underestimate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think that something is smaller or easier than it is.",
+        "ja": "過小評価する",
+        "ms": "memandang rendah"
+      },
+      "near": [
+        "exaggerate",
+        "overlook"
+      ]
+    },
+    {
+      "id": "en-c36-054",
+      "text": "exaggerate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something sound bigger than it is.",
+        "ja": "大げさに言う",
+        "ms": "membesar-besarkan"
+      },
+      "near": [
+        "underestimate",
+        "overlook"
+      ]
+    },
+    {
+      "id": "en-c36-055",
+      "text": "overlook",
+      "pos": "verb",
+      "meaning": {
+        "en": "To miss something that you should have seen.",
+        "ja": "見落とす",
+        "ms": "terlepas pandang"
+      },
+      "near": [
+        "underestimate",
+        "exaggerate"
+      ]
+    },
+    {
+      "id": "en-c36-056",
+      "text": "undermine",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something weaker, little by little.",
+        "ja": "弱める・損なう",
+        "ms": "melemahkan"
+      },
+      "near": [
+        "reinforce"
+      ]
+    },
+    {
+      "id": "en-c36-057",
+      "text": "reinforce",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something stronger.",
+        "ja": "強化する",
+        "ms": "memperkuat"
+      },
+      "near": [
+        "undermine"
+      ]
+    },
+    {
+      "id": "en-c36-058",
+      "text": "presume",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think that something is probably true.",
+        "ja": "推定する",
+        "ms": "menganggap"
+      }
+    },
+    {
+      "id": "en-c36-059",
+      "text": "distinguish",
+      "pos": "verb",
+      "meaning": {
+        "en": "To see the difference.",
+        "ja": "区別する",
+        "ms": "membezakan"
+      }
+    },
+    {
+      "id": "en-c36-060",
+      "text": "outweigh",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be more important than something else.",
+        "ja": "〜を上回る",
+        "ms": "mengatasi, melebihi"
+      }
+    },
+    {
+      "id": "en-c36-061",
+      "text": "advocate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say in public that something should be done.",
+        "ja": "提唱する",
+        "ms": "menganjurkan"
+      },
+      "near": [
+        "call for",
+        "demand",
+        "condemn"
+      ]
+    },
+    {
+      "id": "en-c36-062",
+      "text": "condemn",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say strongly that something is wrong.",
+        "ja": "強く非難する",
+        "ms": "mengecam"
+      },
+      "near": [
+        "advocate"
+      ]
+    },
+    {
+      "id": "en-c36-063",
+      "text": "call for",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask for something in public; to need it.",
+        "ja": "〜を求める・必要とする",
+        "ms": "menyeru, memerlukan"
+      },
+      "forms": [
+        "calls for",
+        "called for",
+        "calling for"
+      ],
+      "near": [
+        "advocate",
+        "demand"
+      ]
+    },
+    {
+      "id": "en-c36-064",
+      "text": "demand",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask in a strong way; not a request! Also a noun.",
+        "ja": "要求する・需要",
+        "ms": "menuntut, permintaan"
+      },
+      "near": [
+        "advocate",
+        "call for"
+      ]
+    },
+    {
+      "id": "en-c36-065",
+      "text": "resolve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To end a problem or a dispute.",
+        "ja": "解決する",
+        "ms": "menyelesaikan"
+      }
+    },
+    {
+      "id": "en-c36-066",
+      "text": "give in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say yes at last, because you are tired of saying no.",
+        "ja": "折れる・屈する",
+        "ms": "mengalah"
+      },
+      "forms": [
+        "gives in",
+        "gave in",
+        "given in",
+        "giving in"
+      ],
+      "near": [
+        "back down"
+      ]
+    },
+    {
+      "id": "en-c36-067",
+      "text": "back down",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say that you were wrong, or to stop asking.",
+        "ja": "引き下がる",
+        "ms": "berundur"
+      },
+      "forms": [
+        "backs down",
+        "backed down",
+        "backing down"
+      ],
+      "near": [
+        "give in"
+      ]
+    },
+    {
+      "id": "en-c36-068",
+      "text": "give rise to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To cause.",
+        "ja": "〜を引き起こす",
+        "ms": "menimbulkan"
+      },
+      "forms": [
+        "gives rise to",
+        "gave rise to",
+        "given rise to"
+      ],
+      "near": [
+        "arise"
+      ]
+    },
+    {
+      "id": "en-c36-069",
+      "text": "arise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To begin to exist, for a problem or a question.",
+        "ja": "（問題が）生じる",
+        "ms": "timbul"
+      },
+      "forms": [
+        "arises",
+        "arose",
+        "arisen",
+        "arising"
+      ],
+      "near": [
+        "give rise to"
+      ]
+    },
+    {
+      "id": "en-c36-070",
+      "text": "ensure",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make sure.",
+        "ja": "確実にする",
+        "ms": "memastikan"
+      }
+    },
+    {
+      "id": "en-c36-071",
+      "text": "reconsider",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think again before you decide.",
+        "ja": "考え直す",
+        "ms": "mempertimbangkan semula"
+      }
+    },
+    {
+      "id": "en-c36-072",
+      "text": "plausible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It could be true.",
+        "ja": "もっともらしい・あり得る",
+        "ms": "munasabah, boleh dipercayai"
+      },
+      "near": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "en-c36-073",
+      "text": "ambiguous",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It can mean two things.",
+        "ja": "あいまいな",
+        "ms": "kabur, ada dua maksud"
+      },
+      "near": [
+        "precise",
+        "explicit"
+      ]
+    },
+    {
+      "id": "en-c36-074",
+      "text": "precise",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Exact and clear.",
+        "ja": "正確な、的確な。",
+        "ms": "tepat, jitu"
+      },
+      "near": [
+        "ambiguous",
+        "explicit"
+      ]
+    },
+    {
+      "id": "en-c36-075",
+      "text": "explicit",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Said clearly, so that nobody can misunderstand.",
+        "ja": "明確な・はっきりした",
+        "ms": "jelas, tersurat"
+      },
+      "near": [
+        "ambiguous",
+        "precise"
+      ]
+    },
+    {
+      "id": "en-c36-076",
+      "text": "inevitable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nobody can stop it.",
+        "ja": "避けられない",
+        "ms": "tidak dapat dielakkan"
+      }
+    },
+    {
+      "id": "en-c36-077",
+      "text": "feasible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It can really be done.",
+        "ja": "実行可能な",
+        "ms": "boleh dilaksanakan"
+      },
+      "near": [
+        "plausible"
+      ]
+    },
+    {
+      "id": "en-c36-078",
+      "text": "realistic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It looks at the world as it is.",
+        "ja": "現実的な",
+        "ms": "realistik"
+      },
+      "near": [
+        "unrealistic",
+        "practical"
+      ]
+    },
+    {
+      "id": "en-c36-079",
+      "text": "unrealistic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A nice idea, but it won't happen.",
+        "ja": "非現実的な",
+        "ms": "tidak realistik"
+      },
+      "near": [
+        "realistic",
+        "practical"
+      ]
+    },
+    {
+      "id": "en-c36-080",
+      "text": "practical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Useful in real life.",
+        "ja": "実用的な・現実的な",
+        "ms": "praktikal"
+      },
+      "near": [
+        "realistic",
+        "unrealistic"
+      ]
+    },
+    {
+      "id": "en-c36-081",
+      "text": "radical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very big and very new.",
+        "ja": "急進的な・抜本的な",
+        "ms": "radikal"
+      },
+      "near": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "en-c36-082",
+      "text": "moderate",
+      "pos": "adjective",
+      "meaning": {
+        "en": "In the middle, not too much.",
+        "ja": "適度な・穏健な",
+        "ms": "sederhana"
+      },
+      "near": [
+        "radical"
+      ]
+    },
+    {
+      "id": "en-c36-083",
+      "text": "one-sided",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It tells only half of the story.",
+        "ja": "一方的な",
+        "ms": "berat sebelah"
+      },
+      "near": [
+        "short-sighted",
+        "contradictory"
+      ]
+    },
+    {
+      "id": "en-c36-084",
+      "text": "profound",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very deep.",
+        "ja": "深い・深遠な",
+        "ms": "mendalam"
+      },
+      "near": [
+        "fundamental"
+      ]
+    },
+    {
+      "id": "en-c36-085",
+      "text": "fundamental",
+      "pos": "adjective",
+      "meaning": {
+        "en": "At the base of everything.",
+        "ja": "根本的な・基本的な",
+        "ms": "asas"
+      },
+      "near": [
+        "profound"
+      ]
+    },
+    {
+      "id": "en-c36-086",
+      "text": "overwhelming",
+      "pos": "adjective",
+      "meaning": {
+        "en": "So big that you can't fight it.",
+        "ja": "圧倒的な",
+        "ms": "sangat besar, tidak tertanding"
+      },
+      "near": [
+        "considerable"
+      ]
+    },
+    {
+      "id": "en-c36-087",
+      "text": "considerable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Quite large.",
+        "ja": "かなりの",
+        "ms": "besar, banyak"
+      },
+      "near": [
+        "overwhelming"
+      ]
+    },
+    {
+      "id": "en-c36-088",
+      "text": "contradictory",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The two halves can't both be true.",
+        "ja": "矛盾した",
+        "ms": "bercanggah"
+      },
+      "near": [
+        "one-sided",
+        "short-sighted"
+      ]
+    },
+    {
+      "id": "en-c36-089",
+      "text": "short-sighted",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It doesn't think about the future.",
+        "ja": "近視眼的な・近視の",
+        "ms": "berpandangan sempit, rabun jauh"
+      },
+      "near": [
+        "one-sided",
+        "contradictory"
+      ]
+    },
+    {
+      "id": "en-c36-090",
+      "text": "critical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very important; also, seeing the bad points.",
+        "ja": "極めて重要な・批判的な",
+        "ms": "kritikal, kritis"
+      }
+    },
+    {
+      "id": "en-c36-091",
+      "text": "emotional",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About feelings; with strong feelings.",
+        "ja": "感情的な・感動的な",
+        "ms": "emosional"
+      }
+    },
+    {
+      "id": "en-c36-092",
+      "text": "incredible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Hard to believe, usually in a good way.",
+        "ja": "信じられないほどの",
+        "ms": "luar biasa"
+      }
+    },
+    {
+      "id": "en-c36-093",
+      "text": "excellent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very good.",
+        "ja": "優れた・素晴らしい",
+        "ms": "cemerlang"
+      }
+    },
+    {
+      "id": "en-c36-094",
+      "text": "absolute",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Complete, with no “but”.",
+        "ja": "絶対的な・完全な",
+        "ms": "mutlak"
+      }
+    },
+    {
+      "id": "en-c36-095",
+      "text": "undoubtedly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "There is no question about it.",
+        "ja": "疑いなく",
+        "ms": "tidak syak lagi"
+      },
+      "near": [
+        "arguably",
+        "presumably"
+      ]
+    },
+    {
+      "id": "en-c36-096",
+      "text": "arguably",
+      "pos": "adverb",
+      "meaning": {
+        "en": "You could say so, and defend it.",
+        "ja": "おそらく・〜と言ってもよい",
+        "ms": "boleh dikatakan"
+      },
+      "near": [
+        "undoubtedly",
+        "presumably"
+      ]
+    },
+    {
+      "id": "en-c36-097",
+      "text": "presumably",
+      "pos": "adverb",
+      "meaning": {
+        "en": "I think so, but nobody has told me.",
+        "ja": "おそらく・たぶん",
+        "ms": "agaknya"
+      },
+      "near": [
+        "undoubtedly",
+        "arguably"
+      ]
+    },
+    {
+      "id": "en-c36-098",
+      "text": "admittedly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Yes, this point is true … but wait.",
+        "ja": "確かに（〜だが）",
+        "ms": "memang diakui"
+      },
+      "near": [
+        "understandably"
+      ]
+    },
+    {
+      "id": "en-c36-099",
+      "text": "nevertheless",
+      "pos": "adverb",
+      "meaning": {
+        "en": "But still.",
+        "ja": "それでも・それにもかかわらず",
+        "ms": "namun begitu"
+      },
+      "near": [
+        "furthermore"
+      ]
+    },
+    {
+      "id": "en-c36-100",
+      "text": "furthermore",
+      "pos": "adverb",
+      "meaning": {
+        "en": "And there is one more argument.",
+        "ja": "さらに",
+        "ms": "tambahan pula"
+      },
+      "near": [
+        "nevertheless"
+      ]
+    },
+    {
+      "id": "en-c36-101",
+      "text": "ultimately",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the end, when everything has been said.",
+        "ja": "最終的に・結局",
+        "ms": "akhirnya"
+      },
+      "near": [
+        "essentially",
+        "ideally"
+      ]
+    },
+    {
+      "id": "en-c36-102",
+      "text": "inevitably",
+      "pos": "adverb",
+      "meaning": {
+        "en": "As always happens.",
+        "ja": "必然的に",
+        "ms": "pasti, tidak dapat tidak"
+      }
+    },
+    {
+      "id": "en-c36-103",
+      "text": "essentially",
+      "pos": "adverb",
+      "meaning": {
+        "en": "If you look at the most important part.",
+        "ja": "本質的に",
+        "ms": "pada asasnya"
+      },
+      "near": [
+        "ultimately",
+        "ideally"
+      ]
+    },
+    {
+      "id": "en-c36-104",
+      "text": "ideally",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a perfect world.",
+        "ja": "理想的には・できれば",
+        "ms": "idealnya, sebaik-baiknya"
+      },
+      "near": [
+        "ultimately",
+        "essentially"
+      ]
+    },
+    {
+      "id": "en-c36-105",
+      "text": "understandably",
+      "pos": "adverb",
+      "meaning": {
+        "en": "And nobody can be angry about it.",
+        "ja": "無理もないことだが",
+        "ms": "memang boleh difahami"
+      },
+      "near": [
+        "admittedly"
+      ]
+    },
+    {
+      "id": "en-c36-106",
+      "text": "surprisingly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "I didn't expect it.",
+        "ja": "驚くほど・意外にも",
+        "ms": "yang mengejutkan"
+      }
+    },
+    {
+      "id": "en-c36-107",
+      "text": "on balance",
+      "pos": "phrase",
+      "meaning": {
+        "en": "After looking at both sides.",
+        "ja": "総合的に見て",
+        "ms": "setelah ditimbang, secara keseluruhan"
+      },
+      "near": [
+        "in conclusion"
+      ]
+    },
+    {
+      "id": "en-c36-108",
+      "text": "in conclusion",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The words that wake up the audience: this is the end.",
+        "ja": "結論として",
+        "ms": "kesimpulannya"
+      },
+      "near": [
+        "on balance"
+      ]
+    },
+    {
+      "id": "en-c36-109",
+      "text": "to some extent",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Partly.",
+        "ja": "ある程度",
+        "ms": "sampai tahap tertentu"
+      }
+    },
+    {
+      "id": "en-c36-110",
+      "text": "at the expense of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "One thing wins, and this one pays for it.",
+        "ja": "〜を犠牲にして",
+        "ms": "dengan mengorbankan"
+      },
+      "near": [
+        "in favour of"
+      ]
+    },
+    {
+      "id": "en-c36-111",
+      "text": "that said",
+      "pos": "phrase",
+      "meaning": {
+        "en": "But here is the other side.",
+        "ja": "とはいえ",
+        "ms": "walaupun begitu"
+      },
+      "near": [
+        "on the contrary"
+      ]
+    },
+    {
+      "id": "en-c36-112",
+      "text": "by no means",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not at all.",
+        "ja": "決して〜ない",
+        "ms": "sama sekali tidak"
+      },
+      "near": [
+        "far from"
+      ]
+    },
+    {
+      "id": "en-c36-113",
+      "text": "far from",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Not at all; the opposite is true.",
+        "ja": "〜どころか",
+        "ms": "jauh sekali daripada"
+      },
+      "near": [
+        "by no means"
+      ]
+    },
+    {
+      "id": "en-c36-114",
+      "text": "in favour of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "For, not against.",
+        "ja": "〜に賛成して",
+        "ms": "menyokong"
+      },
+      "near": [
+        "at the expense of"
+      ]
+    },
+    {
+      "id": "en-c36-115",
+      "text": "in light of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Now that we know this.",
+        "ja": "〜を踏まえて",
+        "ms": "memandangkan"
+      }
+    },
+    {
+      "id": "en-c36-116",
+      "text": "on the contrary",
+      "pos": "phrase",
+      "meaning": {
+        "en": "No, just the opposite!",
+        "ja": "それどころか・逆に",
+        "ms": "sebaliknya"
+      },
+      "near": [
+        "that said"
+      ]
+    },
+    {
+      "id": "en-c36-117",
+      "text": "happiness",
+      "pos": "noun",
+      "meaning": {
+        "en": "What everyone is looking for.",
+        "ja": "幸福・幸せ",
+        "ms": "kebahagiaan"
+      }
+    },
+    {
+      "id": "en-c36-118",
+      "text": "horse",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big animal that people ride.",
+        "ja": "馬",
+        "ms": "kuda"
+      }
+    },
+    {
+      "id": "en-c36-119",
+      "text": "lorry",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big car for heavy things. In American English: truck.",
+        "ja": "トラック",
+        "ms": "lori"
+      },
+      "forms": [
+        "lorries"
+      ]
+    },
+    {
+      "id": "en-c36-120",
+      "text": "van",
+      "pos": "noun",
+      "meaning": {
+        "en": "Bigger than a car, smaller than a lorry.",
+        "ja": "バン・小型トラック",
+        "ms": "van"
+      }
+    },
+    {
+      "id": "en-c36-121",
+      "text": "delivery",
+      "pos": "noun",
+      "meaning": {
+        "en": "Bringing things to your door.",
+        "ja": "配達",
+        "ms": "penghantaran"
+      },
+      "forms": [
+        "deliveries"
+      ]
+    },
+    {
+      "id": "en-c36-122",
+      "text": "goods",
+      "pos": "noun",
+      "meaning": {
+        "en": "Things that are made to be sold. Always plural.",
+        "ja": "商品・品物",
+        "ms": "barang"
+      }
+    },
+    {
+      "id": "en-c36-123",
+      "text": "ugly",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not nice to look at.",
+        "ja": "醜い",
+        "ms": "hodoh"
+      }
+    },
+    {
+      "id": "en-c36-124",
+      "text": "lovely",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Beautiful or very pleasant.",
+        "ja": "すてきな",
+        "ms": "cantik, indah"
+      }
+    },
+    {
+      "id": "en-c36-125",
+      "text": "pleasure",
+      "pos": "noun",
+      "meaning": {
+        "en": "A happy feeling. My pleasure! = You are welcome.",
+        "ja": "喜び・楽しみ",
+        "ms": "keseronokan"
+      }
+    },
+    {
+      "id": "en-c36-126",
+      "text": "ought to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Should, because it's right.",
+        "ja": "〜すべきである",
+        "ms": "sepatutnya"
+      }
+    },
+    {
+      "id": "en-c36-127",
+      "text": "versus",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Against, in a game or a debate: vs.",
+        "ja": "対",
+        "ms": "lawan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c36-f01",
+      "pattern": "Admittedly, ___, but ___. / ___. That said, ___.",
+      "sentences": [
+        {
+          "text": "Admittedly, it's expensive, but it will last for thirty years.",
+          "meaning": {
+            "en": "A customer says that your kitchen table costs too much.",
+            "ja": "確かに高いですが、30年もちます。",
+            "ms": "Memang diakui ia mahal, tetapi ia akan tahan tiga puluh tahun."
+          }
+        },
+        {
+          "text": "I love this town. That said, the traffic is terrible.",
+          "meaning": {
+            "en": "A new colleague asks if you are happy here.",
+            "ja": "この町が大好きです。とはいえ、渋滞はひどいです。",
+            "ms": "Saya sayang bandar ini. Walaupun begitu, kesesakannya teruk."
+          }
+        },
+        {
+          "text": "The plan has flaws. Nevertheless, it's the best that we have.",
+          "meaning": {
+            "en": "Your team has been talking for three hours.",
+            "ja": "その計画には欠点があります。それでも、今あるものの中では最善です。",
+            "ms": "Rancangan itu ada kelemahan. Namun begitu, itulah yang terbaik."
+          }
+        },
+        {
+          "text": "Admittedly, I was wrong about the date, but not about the place.",
+          "meaning": {
+            "en": "Two friends finally find the right restaurant, a day late.",
+            "ja": "確かに日にちは間違えましたが、場所は合っていました。",
+            "ms": "Memang saya silap tentang tarikhnya, tetapi bukan tentang tempatnya."
+          }
+        },
+        {
+          "text": "Furthermore, it would cost us nothing.",
+          "meaning": {
+            "en": "You have already given two good reasons, and you save the best for last.",
+            "ja": "さらに、費用は一切かかりません。",
+            "ms": "Tambahan pula, ia tidak memerlukan sebarang kos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f02",
+      "pattern": "It could be argued that ___. / to some extent",
+      "sentences": [
+        {
+          "text": "It could be argued that children learn more outside the school.",
+          "meaning": {
+            "en": "A parent asks why the class is in the park again.",
+            "ja": "子どもは学校の外での方が多くを学ぶ、とも言えるでしょう。",
+            "ms": "Boleh dikatakan bahawa kanak-kanak belajar lebih banyak di luar sekolah."
+          }
+        },
+        {
+          "text": "To some extent, I agree with you.",
+          "meaning": {
+            "en": "Your friend is half right, and you want to be kind.",
+            "ja": "ある程度は、あなたに賛成です。",
+            "ms": "Sampai tahap tertentu, saya setuju dengan awak."
+          }
+        },
+        {
+          "text": "It is often assumed that older workers can't learn new things.",
+          "meaning": {
+            "en": "You begin an article that will say the opposite.",
+            "ja": "年配の社員は新しいことを覚えられない、と思われがちです。",
+            "ms": "Sering dianggap bahawa pekerja yang lebih tua tidak boleh belajar perkara baharu."
+          }
+        },
+        {
+          "text": "This is arguably the best soup in the country.",
+          "meaning": {
+            "en": "You take a visitor to a stall with no name.",
+            "ja": "これは、国で一番のスープと言ってもいいでしょう。",
+            "ms": "Ini boleh dikatakan sup terbaik di negara ini."
+          }
+        },
+        {
+          "text": "Opponents maintain that the statistics are misleading.",
+          "meaning": {
+            "en": "A journalist gives the other side of the story.",
+            "ja": "反対派は、統計が誤解を招くと主張しています。",
+            "ms": "Pihak penentang menegaskan bahawa statistik itu mengelirukan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f03",
+      "pattern": "by no means ___ / far from ___ / On the contrary, ___",
+      "sentences": [
+        {
+          "text": "This is by no means the end of the story.",
+          "meaning": {
+            "en": "A police officer closes one file and opens a bigger one.",
+            "ja": "話はこれで終わりでは決してありません。",
+            "ms": "Ini sama sekali bukan penamat cerita."
+          }
+        },
+        {
+          "text": "The work is far from finished.",
+          "meaning": {
+            "en": "Your boss sees a clean desk and thinks that you are free.",
+            "ja": "仕事は終わるどころではありません。",
+            "ms": "Kerja itu jauh daripada siap."
+          }
+        },
+        {
+          "text": "I'm not angry. On the contrary, I'm very happy!",
+          "meaning": {
+            "en": "You look so surprised that your friend gets worried.",
+            "ja": "怒ってなんかいません。それどころか、とてもうれしいんです！",
+            "ms": "Saya tidak marah. Sebaliknya, saya sangat gembira!"
+          }
+        },
+        {
+          "text": "Far from helping, the new rule has made things worse.",
+          "meaning": {
+            "en": "A shopkeeper shows a minister her empty shop.",
+            "ja": "新しい規則は役立つどころか、事態を悪化させました。",
+            "ms": "Peraturan baharu itu bukan sahaja tidak membantu, malah memburukkan keadaan."
+          }
+        },
+        {
+          "text": "It is by no means certain that they will win.",
+          "meaning": {
+            "en": "Your cousin has already bought the cake for the party.",
+            "ja": "彼らが勝つとは決して限りません。",
+            "ms": "Sama sekali belum pasti bahawa mereka akan menang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f04",
+      "pattern": "It's high time we ___. / What if we ___?",
+      "sentences": [
+        {
+          "text": "It's high time we had a serious talk about money.",
+          "meaning": {
+            "en": "You find the third new camera in the cupboard.",
+            "ja": "そろそろ、お金について真剣に話し合うべき時です。",
+            "ms": "Sudah tiba masanya kita berbincang dengan serius tentang wang."
+          }
+        },
+        {
+          "text": "What if we started the meeting without him?",
+          "meaning": {
+            "en": "It is twenty past, and everyone looks at the door.",
+            "ja": "彼抜きで会議を始めてはどうでしょう。",
+            "ms": "Bagaimana kalau kita mulakan mesyuarat tanpa dia?"
+          }
+        },
+        {
+          "text": "It's high time someone repaired that clock.",
+          "meaning": {
+            "en": "It has been ten to four for six years.",
+            "ja": "だれかがあの時計を直してもいい頃です。",
+            "ms": "Sudah tiba masanya seseorang membaiki jam itu."
+          }
+        },
+        {
+          "text": "We ought to listen to the people who live there.",
+          "meaning": {
+            "en": "The planners have drawn a road through a village.",
+            "ja": "そこに住む人たちの声を聞くべきです。",
+            "ms": "Kita sepatutnya mendengar suara orang yang tinggal di situ."
+          }
+        },
+        {
+          "text": "Ideally, we would have six months. We have six days.",
+          "meaning": {
+            "en": "A client asks how the project is going.",
+            "ja": "理想を言えば6か月欲しいところです。あるのは6日です。",
+            "ms": "Idealnya, kita ada enam bulan. Kita hanya ada enam hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f05",
+      "pattern": "the benefits outweigh the ___ / on balance",
+      "sentences": [
+        {
+          "text": "On balance, the benefits outweigh the risks.",
+          "meaning": {
+            "en": "A doctor puts two lists next to each other.",
+            "ja": "総合的に見て、利点が危険を上回ります。",
+            "ms": "Secara keseluruhan, manfaatnya melebihi risikonya."
+          }
+        },
+        {
+          "text": "On balance, I'd say no.",
+          "meaning": {
+            "en": "A friend asks if you would buy the same car again.",
+            "ja": "総合的に考えると、答えは「いいえ」です。",
+            "ms": "Setelah ditimbang, jawapan saya tidak."
+          }
+        },
+        {
+          "text": "Do the advantages outweigh the drawbacks?",
+          "meaning": {
+            "en": "You write the question at the top of an empty page.",
+            "ja": "長所は短所を上回りますか。",
+            "ms": "Adakah kebaikannya melebihi keburukannya?"
+          }
+        },
+        {
+          "text": "Ultimately, it's your decision.",
+          "meaning": {
+            "en": "Your daughter has asked everybody, and now she looks at you.",
+            "ja": "最終的には、あなたが決めることです。",
+            "ms": "Akhirnya, itu keputusan kamu."
+          }
+        },
+        {
+          "text": "In conclusion, I would like to thank my opponents.",
+          "meaning": {
+            "en": "You close your notes, and the audience wakes up.",
+            "ja": "最後に、相手チームの皆さんにお礼を申し上げます。",
+            "ms": "Kesimpulannya, saya ingin mengucapkan terima kasih kepada pihak lawan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f06",
+      "pattern": "in favour of ___ / at the expense of ___ / in light of ___",
+      "sentences": [
+        {
+          "text": "Are you in favour of the new road or against it?",
+          "meaning": {
+            "en": "A young woman with a questionnaire stops you in the street.",
+            "ja": "新しい道路に賛成ですか、反対ですか。",
+            "ms": "Adakah anda menyokong jalan baharu itu atau menentangnya?"
+          }
+        },
+        {
+          "text": "He built his career at the expense of his health.",
+          "meaning": {
+            "en": "An old friend looks tired in every photo.",
+            "ja": "彼は健康を犠牲にして出世しました。",
+            "ms": "Dia membina kerjayanya dengan mengorbankan kesihatannya."
+          }
+        },
+        {
+          "text": "In light of the new evidence, we must reconsider.",
+          "meaning": {
+            "en": "A lawyer runs into the room with a letter.",
+            "ja": "新しい証拠を踏まえ、考え直さなければなりません。",
+            "ms": "Memandangkan bukti baharu ini, kita mesti mempertimbangkan semula."
+          }
+        },
+        {
+          "text": "We found common ground in the end.",
+          "meaning": {
+            "en": "Two neighbours shake hands over a very small wall.",
+            "ja": "最後には一致点が見つかりました。",
+            "ms": "Akhirnya kami menemui titik persamaan."
+          }
+        },
+        {
+          "text": "It's a contrast of town versus country.",
+          "meaning": {
+            "en": "You explain a novel in one sentence.",
+            "ja": "都会対田舎という対照です。",
+            "ms": "Ia perbezaan antara bandar dengan desa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c36-f07",
+      "pattern": "give rise to ___ / call for ___ / the very ___",
+      "sentences": [
+        {
+          "text": "The editorial gave rise to a long controversy.",
+          "meaning": {
+            "en": "The newspaper received 900 letters in a week.",
+            "ja": "その社説は、長い論争を引き起こしました。",
+            "ms": "Lidah pengarang itu menimbulkan kontroversi yang panjang."
+          }
+        },
+        {
+          "text": "This situation calls for wisdom, not courage.",
+          "meaning": {
+            "en": "Your brother wants to go next door at midnight and shout.",
+            "ja": "この状況に必要なのは、勇気ではなく知恵です。",
+            "ms": "Keadaan ini memerlukan kebijaksanaan, bukan keberanian."
+          }
+        },
+        {
+          "text": "You are the very person that I was looking for.",
+          "meaning": {
+            "en": "You meet the head of the council in the lift.",
+            "ja": "あなたこそ、探していた人です。",
+            "ms": "Awaklah orang yang saya cari."
+          }
+        },
+        {
+          "text": "The very idea makes me tired.",
+          "meaning": {
+            "en": "Your friend suggests that you climb a mountain before breakfast.",
+            "ja": "考えただけで疲れます。",
+            "ms": "Memikirkannya sahaja sudah membuat saya letih."
+          }
+        },
+        {
+          "text": "Let's not overlook the fundamental question: who will pay?",
+          "meaning": {
+            "en": "Everybody loves the plan, and nobody has said the word “money”.",
+            "ja": "根本的な問題を見落とさないようにしましょう。だれが払うのですか。",
+            "ms": "Jangan kita terlepas pandang soalan asas: siapa yang akan membayar?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The wrong side",
+      "ja": "逆の立場",
+      "ms": "Pihak yang salah"
+    },
+    "lines": [
+      {
+        "id": "en-c36-s01",
+        "speaker": "Nora",
+        "text": "The debate is tomorrow, Ken. “Money can buy happiness.” You're speaking in favour of it.",
+        "meaning": {
+          "ja": "討論会は明日ですよ、ケンさん。「お金で幸せは買える」。あなたは賛成側です。",
+          "ms": "Perbahasan esok, Ken. “Wang boleh membeli kebahagiaan.” Awak di pihak yang menyokong."
+        }
+      },
+      {
+        "id": "en-c36-s02",
+        "speaker": "Ken",
+        "text": "But I don't believe it! On the contrary, I've always maintained the exact opposite.",
+        "meaning": {
+          "ja": "でも、そうは思っていません！それどころか、ずっと正反対を主張してきたんです。",
+          "ms": "Tetapi saya tidak percaya! Sebaliknya, saya sentiasa menegaskan yang sebaliknya."
+        },
+        "wrong": [
+          {
+            "text": "But I don't believe it! In conclusion, I've always maintained the exact opposite.",
+            "why": {
+              "en": "In conclusion ends a speech. To turn it round: on the contrary.",
+              "ja": "in conclusion はスピーチの最後の言葉。「逆に」は on the contrary です。",
+              "ms": "In conclusion menutup ucapan. Untuk “sebaliknya”: on the contrary."
+            }
+          },
+          {
+            "text": "But I don't believe it! On the contrary, I've always maintaining the exact opposite.",
+            "why": {
+              "en": "I've + “done” form: maintained.",
+              "ja": "I've の後は maintained です。",
+              "ms": "I've + bentuk “done”: maintained."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s03",
+        "speaker": "Nora",
+        "text": "Good. It's the best way to find the flaws in your own reasoning. So, what's your first argument?",
+        "meaning": {
+          "ja": "いいんです。自分の論理の欠点を見つける一番の方法ですから。では、最初の論点は？",
+          "ms": "Bagus. Itulah cara terbaik untuk mencari kelemahan dalam hujah sendiri. Jadi, apa hujah pertama awak?"
+        },
+        "wrong": [
+          {
+            "text": "Good. It's the best way to find the flaws in your own reason. So, what's your first argument?",
+            "why": {
+              "en": "A reason is one “because”. The whole way of thinking is reasoning.",
+              "ja": "reason は一つの「理由」。考え方の筋道は reasoning です。",
+              "ms": "Reason = satu sebab. Seluruh cara berfikir = reasoning."
+            }
+          },
+          {
+            "text": "Good. It's the best way for find the flaws in your own reasoning. So, what's your first argument?",
+            "why": {
+              "en": "The way to find.",
+              "ja": "the way to + 動詞です。",
+              "ms": "The way to + kata kerja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s04",
+        "speaker": "Ken",
+        "text": "Admittedly, money can't buy love. But it can buy a washing machine, and that gives you time.",
+        "meaning": {
+          "ja": "確かに、お金で愛は買えません。でも、洗濯機は買えます。そうすれば時間が生まれます。",
+          "ms": "Memang diakui wang tidak boleh membeli cinta. Tetapi ia boleh membeli mesin basuh, dan itu memberi awak masa."
+        },
+        "wrong": [
+          {
+            "text": "Admittedly, money can't buy love. Furthermore, it can buy a washing machine, and that gives you time.",
+            "why": {
+              "en": "Furthermore adds one more point on the same side. Here you turn: but.",
+              "ja": "furthermore は同じ側の論点を足す言葉。ここは but で反転します。",
+              "ms": "Furthermore menambah hujah di pihak yang sama. Di sini: but."
+            }
+          },
+          {
+            "text": "Admitted, money can't buy love. But it can buy a washing machine, and that gives you time.",
+            "why": {
+              "en": "The adverb: admittedly.",
+              "ja": "文頭には副詞 admittedly です。",
+              "ms": "Kata keterangan: admittedly."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s05",
+        "speaker": "Nora",
+        "text": "Excellent! And time gives rise to happiness. What will they say against you?",
+        "meaning": {
+          "ja": "素晴らしい！そして時間が幸せを生む、と。相手は何と反論するでしょう。",
+          "ms": "Cemerlang! Dan masa menimbulkan kebahagiaan. Apa yang mereka akan bangkitkan?"
+        },
+        "wrong": [
+          {
+            "text": "Excellent! And time gives rice to happiness. What will they say against you?",
+            "why": {
+              "en": "Rice is for dinner! Give rise to = cause.",
+              "ja": "rice は「ご飯」！「引き起こす」は give rise to です。",
+              "ms": "Rice = nasi! Give rise to = menimbulkan."
+            }
+          },
+          {
+            "text": "Excellent! And time arises happiness. What will they say against you?",
+            "why": {
+              "en": "Happiness arises. Time gives rise to it.",
+              "ja": "arise は自動詞。「〜を生む」は give rise to です。",
+              "ms": "Arise tiada objek. Guna give rise to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s06",
+        "speaker": "Ken",
+        "text": "That rich people are by no means happier. But the statistics are far from clear, and I have an expert on my side.",
+        "meaning": {
+          "ja": "お金持ちは決してより幸せではない、と。でも統計はまったくはっきりしないし、こちらには専門家がいます。",
+          "ms": "Bahawa orang kaya sama sekali tidak lebih bahagia. Tetapi statistiknya jauh daripada jelas, dan saya ada pakar di pihak saya."
+        },
+        "wrong": [
+          {
+            "text": "That rich people are by any means happier. But the statistics are far from clear, and I have an expert on my side.",
+            "why": {
+              "en": "By no means = not at all.",
+              "ja": "「決して〜ない」は by no means です。",
+              "ms": "Sama sekali tidak = by no means."
+            }
+          },
+          {
+            "text": "That rich people are by no means happier. But the statistics are far to clear, and I have an expert on my side.",
+            "why": {
+              "en": "Far from clear.",
+              "ja": "far from です。",
+              "ms": "Far from."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s07",
+        "speaker": "Nora",
+        "text": "Who?",
+        "meaning": {
+          "ja": "だれですか。",
+          "ms": "Siapa?"
+        },
+        "wrong": [
+          {
+            "text": "Which?",
+            "why": {
+              "en": "For a person: who?",
+              "ja": "人を聞くので who です。",
+              "ms": "Untuk orang: who?"
+            }
+          },
+          {
+            "text": "Whose?",
+            "why": {
+              "en": "Whose asks about the owner.",
+              "ja": "whose は持ち主を聞く言葉です。",
+              "ms": "Whose bertanya tentang pemilik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s08",
+        "speaker": "Ken",
+        "text": "My mother. She says it's high time I earned some.",
+        "meaning": {
+          "ja": "母です。そろそろ少しは稼ぎなさいって言うんです。",
+          "ms": "Ibu saya. Katanya, sudah tiba masanya saya mencari wang."
+        },
+        "wrong": [
+          {
+            "text": "My mother. She says it's high time I will earn some.",
+            "why": {
+              "en": "It's high time + past form: earned.",
+              "ja": "it's high time の後は過去形です。",
+              "ms": "It's high time + bentuk lampau."
+            }
+          },
+          {
+            "text": "My mother. She says it's high time I earned few.",
+            "why": {
+              "en": "Money is not counted: some.",
+              "ja": "money は数えられないので some です。",
+              "ms": "Money tidak boleh dikira: some."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s09",
+        "speaker": "Nora",
+        "text": "Mothers are always on the winning side. And do you still think that money can't buy happiness?",
+        "meaning": {
+          "ja": "お母さんはいつも勝つ側ですね。それで、まだ「お金で幸せは買えない」と思っていますか。",
+          "ms": "Ibu sentiasa di pihak yang menang. Jadi, awak masih fikir wang tidak boleh membeli kebahagiaan?"
+        },
+        "wrong": [
+          {
+            "text": "Mothers are always on the winning side. And do you still thinking that money can't buy happiness?",
+            "why": {
+              "en": "Do you still think …?",
+              "ja": "do you still think です。",
+              "ms": "Do you still think …?"
+            }
+          },
+          {
+            "text": "Mothers are always in favour the winning side. And do you still think that money can't buy happiness?",
+            "why": {
+              "en": "In favour of. And here: on the winning side.",
+              "ja": "「勝つ側に」は on the winning side です。",
+              "ms": "Di pihak yang menang: on the winning side."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c36-s10",
+        "speaker": "Ken",
+        "text": "That's the problem. I've listened to myself all evening, and to some extent I've convinced the wrong person.",
+        "meaning": {
+          "ja": "それが問題なんです。一晩中自分の話を聞いていたら、ある程度、間違った相手を説得してしまいました。",
+          "ms": "Itulah masalahnya. Saya sudah mendengar hujah saya sendiri sepanjang malam, dan sampai tahap tertentu saya telah meyakinkan orang yang salah."
+        },
+        "wrong": [
+          {
+            "text": "That's the problem. I've listened to me all evening, and to some extent I've convinced the wrong person.",
+            "why": {
+              "en": "I … myself.",
+              "ja": "I には myself です。",
+              "ms": "I … myself."
+            }
+          },
+          {
+            "text": "That's the problem. I've listened to myself all evening, and at some extent I've convinced the wrong person.",
+            "why": {
+              "en": "To some extent.",
+              "ja": "to some extent です。",
+              "ms": "To some extent."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c36-001",
+      "en-c36-003",
+      "en-c36-004",
+      "en-c36-006",
+      "en-c36-007",
+      "en-c36-008",
+      "en-c36-009",
+      "en-c36-010",
+      "en-c36-011",
+      "en-c36-012",
+      "en-c36-014",
+      "en-c36-015",
+      "en-c36-017",
+      "en-c36-018",
+      "en-c36-020",
+      "en-c36-021",
+      "en-c36-022",
+      "en-c36-025",
+      "en-c36-026",
+      "en-c36-028",
+      "en-c36-034",
+      "en-c36-035",
+      "en-c36-036",
+      "en-c36-037",
+      "en-c36-041",
+      "en-c36-042",
+      "en-c36-043",
+      "en-c36-044",
+      "en-c36-046",
+      "en-c36-047",
+      "en-c36-048",
+      "en-c36-050",
+      "en-c36-051",
+      "en-c36-052",
+      "en-c36-053",
+      "en-c36-054",
+      "en-c36-055",
+      "en-c36-060",
+      "en-c36-062",
+      "en-c36-063",
+      "en-c36-064",
+      "en-c36-065",
+      "en-c36-066",
+      "en-c36-070",
+      "en-c36-071",
+      "en-c36-073",
+      "en-c36-074",
+      "en-c36-076",
+      "en-c36-078",
+      "en-c36-080",
+      "en-c36-083",
+      "en-c36-085",
+      "en-c36-089",
+      "en-c36-090",
+      "en-c36-091",
+      "en-c36-092",
+      "en-c36-093",
+      "en-c36-094",
+      "en-c36-095",
+      "en-c36-096",
+      "en-c36-098",
+      "en-c36-099",
+      "en-c36-100",
+      "en-c36-101",
+      "en-c36-104",
+      "en-c36-105",
+      "en-c36-106",
+      "en-c36-107",
+      "en-c36-108",
+      "en-c36-109",
+      "en-c36-110",
+      "en-c36-111",
+      "en-c36-112",
+      "en-c36-113",
+      "en-c36-114",
+      "en-c36-116",
+      "en-c36-117",
+      "en-c36-118",
+      "en-c36-119",
+      "en-c36-120",
+      "en-c36-121",
+      "en-c36-122",
+      "en-c36-123",
+      "en-c36-124",
+      "en-c36-125",
+      "en-c36-126",
+      "en-c36-127"
+    ],
+    "patterns": [
+      "en-c36-f01",
+      "en-c36-f02",
+      "en-c36-f03",
+      "en-c36-f04",
+      "en-c36-f05"
+    ]
+  }
+}

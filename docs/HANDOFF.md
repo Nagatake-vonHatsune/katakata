@@ -420,6 +420,14 @@ Sam, 29 Dec 2026: «you may now resume everything full speed with my authorisati
   has been done, how to / what to / whether to, people using …, while / before + -ing, as well as, stop … from (27); told not to, suggest and recommend, question tags,
   put up with and keep an eye on (28). Malay: saling, seakan-akan, mirip, meN- -i for feelings (25); bukannya … tetapi, tidak … melainkan, demi, ialah and adalah (26);
   telah di-, digunakan untuk, membolehkan, kononnya, two-word verbs (27); diminta, hendaklah, beramai-ramai, sesama (28).
+- **Chapters 29 to 36** (`c29` to `c36`, the end of the path; 31 to 36 are the B2 stage): 29 in the news, 30 opinions, 31 a changing society, 32 the environment, 33 reports, figures and
+  notices, 34 law and contracts, 35 heritage and history, 36 a debate. New English grammar: must / might / can't have done, it is said that, result in, …, leaving two hurt (29); tend to and
+  seem to, it depends on whether, whereas, up to a point (30); has been rising, in which / most of whom, no matter how, as … rise (31); mixed ifs, provided that, bound to, by means of (32);
+  rose by / fell to, are requested to, the former / the latter, prior to (33); should you need, we ask that he be, subject to, under no circumstances (34); built in 1890 …, not only did,
+  not until, some of whom, was to become (35); admittedly, that said, it could be argued, by no means, it's high time (36). Malay: dilaporkan, dijangka, akibat, seramai (29); berpendapat bahawa,
+  oleh sebab … maka, namun begitu (30); kian, seiring dengan, tanpa mengira (31); andai kata, berkat, bukan sahaja … bahkan (32); meningkat sebanyak, dengan ini dimaklumkan, merujuk kepada
+  (33); tertakluk kepada, selagi, bagi pihak (34); konon, barulah, -nya that makes a noun, proverbs (35); tidak dinafikan, sungguhpun, justeru, bukankah (36). Data, reports and people in
+  the readings are invented; real places and dates are named only where they are true.
 - **One sheet row, two meanings:** an English row's meaning may hold two parts with «; » between them, and a card may show the one part that its chapter uses («look up», «cover»).
 - **An older sheet row without an affix tag or root** gets both when a chapter takes the word (`ms_batch.py`): the checks need them.
 

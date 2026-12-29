@@ -191,12 +191,14 @@ async function playRound(page) {
   await page.$eval('.ordinary-head', (el) => el.scrollIntoView());
   await page.screenshot({ path: path.join(OUT, '1280x720-slot-banner.png') });
   await page.goto(BASE + '#/ulang');
+  // The first question gets "I don't know", which always logs a mistake. The rest click the first option, and how many of
+  // those are wrong depends on the word pool.
+  await page.click('.btn-dontknow');
   await playRound(page);
   await page.click('.summary .btn-primary');
   await page.waitForSelector('.home');
   const aikoLive = await readKey(page, 'state');
   // The card starts with one logged mistake, so more than one means the round added to Aiko's log.
-  // (Which first options are wrong depends on the live card pool, so the exact count moves with content.)
   assert(aikoLive.profile.name === 'Aiko Test' && aikoLive.mistakes.log.length > 1, `the round counted for Aiko (${aikoLive.mistakes.log.length} mistakes logged)`);
   const aikoReviewed = Object.values(aikoLive.srs).filter((x) => x.last > NOW - 60000).length;
   assert(aikoReviewed > 0, `Aiko's reviews were saved (${aikoReviewed})`);
