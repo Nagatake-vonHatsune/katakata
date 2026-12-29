@@ -36,8 +36,8 @@ describe('every chapter is open to a student', () => {
         expect(chapterOpen(ch.chapter, c.id, false), `${c.id} ${ch.chapter}`).toBe(true);
         expect(passageFor(ch.chapter, c.id), `${c.id} ${ch.chapter}`).toBeTruthy();
       }
-      // The stories of the Japanese chapters from 31 on come after their chapters.
-      expect(storiesFor(c.id).map((s) => s.chapter), c.id).toContain(c.id === 'ja' ? 30 : all.chapters.length);
+      // Every chapter comes with its story.
+      expect(storiesFor(c.id).map((s) => s.chapter), c.id).toContain(all.chapters.length);
     }
     expect(content.chapters.length).toBeGreaterThanOrEqual(36);
     expect(drillPacks('ms').map((p) => p.chapter)).toContain(content.chapters.length);

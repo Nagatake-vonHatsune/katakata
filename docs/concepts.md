@@ -10,26 +10,26 @@ Twenty-one concepts, each with a ladder from A1 to C1 in Malay, twenty in Englis
 
 | Concept | ms pointers / GAP | en pointers / GAP | ja pointers / GAP |
 |---|---|---|---|
-| [tense-aspect](#tense-aspect) | 34 / 0 | 35 / 0 | 19 / 2 |
+| [tense-aspect](#tense-aspect) | 34 / 0 | 35 / 0 | 24 / 1 |
 | [frequency](#frequency) | 12 / 0 | 7 / 1 | 6 / 2 |
 | [time-dates](#time-dates) | 24 / 0 | 10 / 0 | 7 / 2 |
-| [numbers-quantity](#numbers-quantity) | 23 / 0 | 25 / 0 | 16 / 0 |
+| [numbers-quantity](#numbers-quantity) | 23 / 0 | 25 / 0 | 17 / 0 |
 | [comparison](#comparison) | 18 / 1 | 11 / 2 | 9 / 3 |
 | [place-direction](#place-direction) | 15 / 1 | 9 / 1 | 3 / 3 |
-| [describing](#describing) | 35 / 0 | 27 / 0 | 18 / 0 |
+| [describing](#describing) | 35 / 0 | 27 / 0 | 24 / 0 |
 | [questions](#questions) | 24 / 1 | 18 / 1 | 12 / 0 |
-| [requests-politeness](#requests-politeness) | 29 / 0 | 21 / 0 | 13 / 0 |
-| [linking](#linking) | 43 / 0 | 39 / 0 | 33 / 0 |
-| [modality](#modality) | 26 / 0 | 23 / 0 | 26 / 1 |
+| [requests-politeness](#requests-politeness) | 29 / 0 | 21 / 0 | 16 / 0 |
+| [linking](#linking) | 43 / 0 | 39 / 0 | 58 / 0 |
+| [modality](#modality) | 26 / 0 | 23 / 0 | 35 / 1 |
 | [passive](#passive) | 15 / 1 | 11 / 1 | 7 / 1 |
-| [mishaps-apology](#mishaps-apology) | 13 / 0 | 12 / 1 | 6 / 3 |
+| [mishaps-apology](#mishaps-apology) | 13 / 0 | 12 / 1 | 8 / 2 |
 | [invitations](#invitations) | 8 / 2 | 9 / 1 | 4 / 3 |
-| [register](#register) | 14 / 1 | 10 / 1 | 13 / 1 |
-| [greetings-self](#greetings-self) | 7 / 2 | 20 / 0 | 14 / 0 |
+| [register](#register) | 14 / 1 | 10 / 1 | 18 / 1 |
+| [greetings-self](#greetings-self) | 7 / 2 | 20 / 0 | 16 / 0 |
 | [ms-affixes](#ms-affixes) | 38 / 0 | n/a | n/a |
-| [word-building](#word-building) | 11 / 0 | 3 / 2 | 4 / 2 |
-| [giving-lending](#giving-lending) | 13 / 1 | 10 / 1 | 8 / 1 |
-| [say-tell](#say-tell) | 6 / 3 | 5 / 2 | 5 / 2 |
+| [word-building](#word-building) | 11 / 0 | 3 / 2 | 5 / 2 |
+| [giving-lending](#giving-lending) | 13 / 1 | 10 / 1 | 10 / 1 |
+| [say-tell](#say-tell) | 6 / 3 | 5 / 2 | 6 / 2 |
 | [reported-speech](#reported-speech) | 7 / 2 | 9 / 1 | 16 / 1 |
 
 ## tense-aspect
@@ -40,7 +40,7 @@ Tense and aspect · 時制とアスペクト (draft)
 |---|---|---|---|---|---|
 | ms | `#/kala/ms/sudah` `#/kala/ms/sedang` `#/kala/ms/akan` `#/kala/ms/pernah` `g:c04-g06` `g:c04-g07` `f:c04-f03..f06` `x04` | `#/kala/ms/sudah/2` `#/kala/ms/sedang/2` `#/kala/ms/akan/2` `#/kala/ms/pernah/2` `g:c09-g04` `g:c10-g07` `g:c11-g05` `g:c13-g02` `g:c14-g06` `f:c10-f06` `f:c11-f05` `f:c12-f04` `f:c18-f03` `x18` | `ep:office/standup_update` `fw:present_past_future` `focus:ms-change/state@2` `f:c23-f03` `f:c23-f04` `f:c23-f08` `f:c25-f02..f03` | `focus:ms-change/state@3` `f:c31-f08` `f:c35-f08` `f:c35-f10` | `focus:ms-change/state@4` |
 | en † | `#/kala/en/past` `#/kala/en/now` `#/en/latihan/c04/c` `#/en/sedia/9` `#/en/latihan/c09/a` `#/en/latihan/c09/b` `#/en/latihan/c09/c` | `#/kala/en/future` `#/kala/en/perfect` `#/en/latihan/c09/d` `#/en/sedia/10` `#/en/latihan/c10/a` `#/en/latihan/c10/c` `#/en/latihan/c10/d` `#/en/latihan/c11/a` `#/en/latihan/c13/d` `#/en/sedia/16` `#/en/latihan/c16/a` `#/en/latihan/c16/b` `#/en/latihan/c18/a` | `focus:tenses/pp_ps@2` `focus:tenses/plans@2` `focus:tenses/report@2` `lesson:tenses-lesson` `talk:intro-company` `#/en/latihan/c19/a` `#/en/latihan/c21/a` `#/en/latihan/c23/a` `#/en/latihan/c25/a` | `focus:tenses@3` `talk:project-update` `#/en/latihan/c31/a` `#/en/latihan/c32/a` `#/en/latihan/c35/e` | `focus:tenses/future@4` |
-| ja † | `#/ja/sedia/9` `#/ja/latihan/c09/a` `#/ja/latihan/c09/b` | `#/ja/latihan/c09/c` `#/ja/sedia/10` `#/ja/latihan/c10/a` `#/ja/latihan/c10/b` `#/ja/latihan/c10/c` `#/ja/latihan/c11/d` `#/ja/latihan/c12/a` `#/ja/latihan/c15/d` `#/ja/sedia/16` `#/ja/latihan/c16/a` | `focus:ja-describing/done@2` `#/ja/latihan/c20/c` `#/ja/latihan/c22/b` `#/ja/latihan/c23/b` `#/ja/latihan/c26/a` `#/ja/latihan/c27/c` | **GAP** | **GAP** |
+| ja † | `#/ja/sedia/9` `#/ja/latihan/c09/a` `#/ja/latihan/c09/b` | `#/ja/latihan/c09/c` `#/ja/sedia/10` `#/ja/latihan/c10/a` `#/ja/latihan/c10/b` `#/ja/latihan/c10/c` `#/ja/latihan/c11/d` `#/ja/latihan/c12/a` `#/ja/latihan/c15/d` `#/ja/sedia/16` `#/ja/latihan/c16/a` | `focus:ja-describing/done@2` `#/ja/latihan/c20/c` `#/ja/latihan/c22/b` `#/ja/latihan/c23/b` `#/ja/latihan/c26/a` `#/ja/latihan/c27/c` `#/ja/latihan/c31/b` `#/ja/latihan/c31/c` `#/ja/sedia/31` | `#/ja/latihan/c37/b` `#/ja/latihan/c38/b` | **GAP** |
 
 - ms A2: g:c14-g06 (semasa, sejak)
 - ms B1: ep:office/standup_update (ch15, fw:present_past_future). GAP: «telah» (formal perfective) has no ledger row. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026)
@@ -53,7 +53,8 @@ Tense and aspect · 時制とアスペクト (draft)
 - en C1: labelled "C1 stretch"; see flag 6
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): chapter 9: ました, かった, でした
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Link them»): たい, もう, まだ. Japanese course (Sam, 24 Dec 2026: «Add both»): chapters 10 (〜て, 〜ています, 〜たことがあります), 11 (まだ〜ていません), 12 and 15 (開いています, 開けてあります), 16 (〜とき, 〜ていました)
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 20c 〜たばかり, 〜ところ, 22b 〜始めます, 〜続けます, 〜終わります, 23b もう少しで〜ところでした, 〜はずでした, 26a 〜たとたん, 〜最中に, 27c 〜たつもりでした
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 20c 〜たばかり, 〜ところ, 22b 〜始めます, 〜続けます, 〜終わります, 23b もう少しで〜ところでした, 〜はずでした, 26a 〜たとたん, 〜最中に, 27c 〜たつもりでした. Japanese course (Sam, 29 Dec 2026: «yes both too»): 31b 〜一方です, 〜つつあります, 31c 〜てきました, 〜ていきます, 〜たものです
+- ja B2: Japanese course (Sam, 29 Dec 2026: «yes both too»): 37b 〜きります, 〜かけの, 38b 〜ないうちに, 〜か〜ないかのうちに
 
 ## frequency
 
@@ -107,7 +108,7 @@ Numbers, money and quantity · 数・お金・量 (draft)
 |---|---|---|---|---|---|
 | ms | `#/nombor/nombor` `#/nombor/pecahan` `#/nombor/wang` `#/silap/ms/bilangan` `#/silap/ms/ganda` `g:c03-g02..g08` `f:c03-f01..f07` `g:c08-g02..g06` `f:c08-f01..f05` `x03` `x08` | `ep:daily-life/price_haggle` | `focus:ms-amounts@2` `focus:ms-negation/partial@2` `f:c20-f09..f10` `f:c22-f05` `f:c29-f07` | `focus:ms-amounts@3` `focus:ms-negation/partial@3` `f:c31-f04` `f:c33-f01..f03` | `focus:ms-amounts@4` `focus:ms-negation/partial@4` |
 | en † | `#/en/sedia/3` `#/en/latihan/c03/a` `#/en/latihan/c03/b` `#/en/latihan/c03/c` | `#/en/sedia/8` `#/en/latihan/c08/a` `#/en/latihan/c08/b` `#/en/latihan/c08/c` `#/en/latihan/c08/d` | `lesson:biz-numbers@2` `focus:amounts@2` `focus:negation/partial@2` `focus:negation/no_not@2` `#/en/latihan/c20/e` `#/en/sedia/24` | `lesson:biz-numbers@3` `focus:amounts@3` `focus:negation/partial@3` `focus:negation/no_not@3` `#/en/latihan/c33/a` `#/en/latihan/c33/b` | `lesson:biz-numbers@4` `focus:amounts@4` `focus:negation/partial@4` `focus:negation/no_not@4` |
-| ja † | `#/ja/sedia/3` `#/ja/latihan/c03/a` `#/ja/latihan/c03/b` `#/ja/latihan/c03/c` | `#/ja/sedia/8` `#/ja/latihan/c08/a` | `focus:ja-amounts@2` `focus:ja-negation/partial@2` `focus:ja-negation/shika@2` `#/ja/latihan/c24/d` | `focus:ja-amounts@3` `focus:ja-negation/partial@3` `focus:ja-negation/shika@3` | `focus:ja-amounts@4` `focus:ja-negation/partial@4` `focus:ja-negation/shika@4` |
+| ja † | `#/ja/sedia/3` `#/ja/latihan/c03/a` `#/ja/latihan/c03/b` `#/ja/latihan/c03/c` | `#/ja/sedia/8` `#/ja/latihan/c08/a` | `focus:ja-amounts@2` `focus:ja-negation/partial@2` `focus:ja-negation/shika@2` `#/ja/latihan/c24/d` `#/ja/latihan/c33/c` | `focus:ja-amounts@3` `focus:ja-negation/partial@3` `focus:ja-negation/shika@3` | `focus:ja-amounts@4` `focus:ja-negation/partial@4` `focus:ja-negation/shika@4` |
 
 - ms A1: ch8 counters
 - ms A2: GAP (no new quantity work in ch10 to 18)
@@ -121,7 +122,7 @@ Numbers, money and quantity · 数・お金・量 (draft)
 - en C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): chapter 3
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Link them»): chapter 8, counters (つ, 枚, 本, 杯, 人)
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 24d 〜ごとに, 〜おきに
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 24d 〜ごとに, 〜おきに. Japanese course (Sam, 29 Dec 2026: «yes both too»): 33c 三分の一, 〜のうち, 〜に基づいて
 - ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
@@ -172,7 +173,7 @@ Describing people and things · 人や物の描写 (draft)
 |---|---|---|---|---|---|
 | ms | `#/sifat/ms/warna` `#/sifat/ms/saiz` `#/sifat/ms/susunan` `#/sifat/ms/tidak` `#/sifat/ms/yang` `#/sifat/ms/rasa` `#/sifat/ms/perasaan` `#/silap/ms/susunan` `#/silap/ms/tidak` `#/silap/ms/yang` `#/silap/ms/ada` `g:c02-g06` `g:c05-g02..g05` `f:c05-f01..f04` | `#/sifat/ms/warna/2` `#/sifat/ms/saiz/2` `#/sifat/ms/susunan/2` `#/sifat/ms/yang/2` `g:c15-g02..g08` `f:c15-f01..f06` `x15` | `#/lanjut/simpulan` `ep:daily-life/lost_wallet` `ep:health/clinic_visit` `fw:symptom_since_detail` `focus:ms-describing@2` `f:c19-f03` `f:c22-f06` `f:c25-f05` `f:c25-f09..f10` `f:c26-f10` | `lf:*@3` `focus:ms-describing@3` `f:c35-f04` | `focus:ms-describing@4` |
 | en † | `#/en/sedia/5` `#/en/latihan/c05/a` `#/en/latihan/c05/d` | `ep:daily-life/lost_wallet` `#/en/sedia/15` `#/en/latihan/c15/a` `#/en/latihan/c15/b` `#/en/latihan/c15/d` `#/en/latihan/c15/e` `#/en/latihan/c08/e` | `talk:report-problem@2` `fw:problem_place_time` `focus:describing@2` `focus:joining/relative@2` `focus:idioms@2` `#/en/latihan/c19/c` `#/en/latihan/c20/c` | `talk:describe-process@3` `focus:describing@3` `focus:joining/relative@3` `focus:idioms@3` `#/en/latihan/c31/b` `#/en/latihan/c35/a` `#/en/latihan/c35/d` | `focus:describing@4` `focus:joining/relative@4` `focus:idioms@4` |
-| ja † | `#/ja/sedia/5` `#/ja/latihan/c05/a` `#/ja/latihan/c05/b` | `#/ja/latihan/c08/d` `#/ja/latihan/c12/d` `#/ja/latihan/c14/d` `#/ja/sedia/15` `#/ja/latihan/c15/a` `#/ja/latihan/c15/b` | `focus:ja-describing@2` `focus:ja-idioms@2` `#/ja/latihan/c19/a` `#/ja/latihan/c25/c` `#/ja/sedia/19` | `focus:ja-describing@3` `focus:ja-idioms@3` | `focus:ja-describing@4` `focus:ja-idioms@4` |
+| ja † | `#/ja/sedia/5` `#/ja/latihan/c05/a` `#/ja/latihan/c05/b` | `#/ja/latihan/c08/d` `#/ja/latihan/c12/d` `#/ja/latihan/c14/d` `#/ja/sedia/15` `#/ja/latihan/c15/a` `#/ja/latihan/c15/b` | `focus:ja-describing@2` `focus:ja-idioms@2` `#/ja/latihan/c19/a` `#/ja/latihan/c25/c` `#/ja/sedia/19` `#/ja/latihan/c35/d` `#/ja/sedia/35` | `focus:ja-describing@3` `focus:ja-idioms@3` `#/ja/latihan/c37/d` `#/ja/sedia/37` `#/ja/latihan/c42/a` `#/ja/latihan/c42/d` | `focus:ja-describing@4` `focus:ja-idioms@4` |
 
 - ms B1: Lanjutan Simpulan Bahasa (ch17): body-word idioms that describe people (baik hati, keras kepala); ep:daily-life/lost_wallet (ch16); ep:health/clinic_visit (fw:symptom_since_detail). Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026)
 - ms B2: ms ladders band 3. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
@@ -184,8 +185,8 @@ Describing people and things · 人や物の描写 (draft)
 - en C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): chapter 5: い and な words
 - ja A2: Kata-Kata drill step on 赤いの (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 24 Dec 2026: «Add both»): chapter 15 (〜ている人, 〜た物), 12d getting colder, 14d how it looks
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 19a 〜やすい, 〜にくい, 25c 〜がち, 〜っぽい, 〜らしい
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 19a 〜やすい, 〜にくい, 25c 〜がち, 〜っぽい, 〜らしい. Japanese course (Sam, 29 Dec 2026: «yes both too»): 35d the words of history and culture
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 37d the words of taste, 42a 〜げ, 〜がたい, 〜かのように, 42d words for feelings
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## questions
@@ -219,7 +220,7 @@ Requests and politeness · 依頼と丁寧さ (draft)
 |---|---|---|---|---|---|
 | ms | `g:c01-g03` `g:c01-g05` `f:c01-f04` `g:c08-g06` `f:c08-f05` `g:c09-g06` | `g:c11-g06` `g:c12-g02..g05` `f:c12-f01` `f:c12-f02` `f:c12-f05` `g:c13-g03` `f:c16-f06` | `ep:office/report_deadline` `fw:request_reason_deadline` `lf:polite_request` `lf:indirect_request` `#/tahap3/2` `focus:ms-giving/favours@2` `f:c21-f02` `f:c27-f06` `f:c27-f10` `f:c28-f04..f05` | `lf:*@3` `focus:ms-giving/favours@3` `f:c34-f07` `f:c36-f04..f05` | `lf:*@4` `focus:ms-giving/favours@4` |
 | en † | `#/en/latihan/c05/c` `#/en/sedia/8` | `lf:basic_request@1` `#/en/sedia/11` `#/en/latihan/c11/c` `#/en/latihan/c17/e` | `focus:softening/requests@2` `focus:softening/modals@2` `lesson:softening-lesson` `email:ask-info` `email:reschedule` `focus:giving/favours@2` `#/en/latihan/c21/c` `#/en/latihan/c28/b` | `focus:softening@3` `email:chase` `email:decline` `focus:giving/favours@3` | `focus:softening/advanced@4` `email:complaint` `email:apologise` |
-| ja † | `#/ja/latihan/c03/b` | `#/ja/latihan/c07/b` `#/ja/latihan/c08/b` `#/ja/sedia/11` `#/ja/latihan/c11/c` `#/ja/latihan/c12/b` | `focus:ja-telling/pass@2` `#/ja/latihan/c19/d` `#/ja/latihan/c20/d` `#/ja/latihan/c21/b` `#/ja/latihan/c23/a` | `focus:ja-telling/pass@3` | `focus:ja-telling/pass@4` |
+| ja † | `#/ja/latihan/c03/b` | `#/ja/latihan/c07/b` `#/ja/latihan/c08/b` `#/ja/sedia/11` `#/ja/latihan/c11/c` `#/ja/latihan/c12/b` | `focus:ja-telling/pass@2` `#/ja/latihan/c19/d` `#/ja/latihan/c20/d` `#/ja/latihan/c21/b` `#/ja/latihan/c23/a` | `focus:ja-telling/pass@3` `#/ja/latihan/c41/a` `#/ja/latihan/c41/c` `#/ja/latihan/c41/d` | `focus:ja-telling/pass@4` |
 
 - ms A1: g:c09-g06 («Sila»)
 - ms A2: Stage 2 compulsory request card (ch12)
@@ -234,7 +235,7 @@ Requests and politeness · 依頼と丁寧さ (draft)
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): を ください, お願いします
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Link them»): て ください; saying what you want in a shop. Japanese course (Sam, 24 Dec 2026: «Add both»): chapter 11 (〜てくれませんか, 〜ていただけませんか), 12b (〜ないでください)
 - ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 19d お〜ください, 20d 〜ようにしてください, 21b 〜せてください, 23a お〜になります, お〜します
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 41a 〜させていただきます, 41c 〜いただければ幸いです, 〜かねます, 41d the words of the office phone
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## linking
@@ -245,7 +246,7 @@ Linking: reason, condition, contrast, purpose, sequence · つなぎ言葉（理
 |---|---|---|---|---|---|
 | ms | `g:c04-g08` `g:c05-g03` `g:c05-g05` `g:c07-g04` `g:c07-g05` | `g:c14-g02..g08` `f:c14-f01..f06` `x14` `f:c18-f04` | `lf:linked_clauses` `lf:reason_phrase` `lf:condition_clause` `lf:contrast` `#/tahap3/6` `focus:ms-negation/without@2` `f:c19-f06..f09` `f:c20-f03..f04` `f:c21-f03..f04` `f:c23-f05..f06` `f:c24-f01` `f:c24-f07` `f:c25-f04` `f:c25-f08` `f:c26-f01..f04` `f:c26-f09` `f:c29-f04..f06` `f:c29-f08` `f:c30-f03..f05` `f:c30-f08` | `lf:linked_clauses@3` `lf:reason_phrase@3` `lf:condition_clause@3` `lf:contrast@3` `focus:ms-negation/without@3` `f:c31-f05..f06` `f:c32-f01..f04` `f:c33-f07` `f:c34-f05..f06` `f:c34-f10` `f:c35-f02..f03` `f:c36-f01..f02` `f:c36-f08..f09` | `focus:ms-negation/without@4` |
 | en † | `#/en/latihan/c05/b` `#/en/latihan/c04/e` | `lf:gives_reason@1` `#/en/sedia/14` `#/en/latihan/c14/a` `#/en/latihan/c14/b` `#/en/latihan/c14/c` `#/en/latihan/c16/e` | `focus:softening/conditionals@2` `talk:opinion-proposal` `fw:point_reason_example_point` `focus:joining@2` `focus:negation/without@2` `#/en/latihan/c19/b` `#/en/latihan/c19/e` `#/en/latihan/c21/d` `#/en/latihan/c23/d` `#/en/latihan/c23/e` `#/en/latihan/c24/d` `#/en/latihan/c26/b` `#/en/latihan/c27/c` `#/en/latihan/c29/c` `#/en/latihan/c29/d` `#/en/latihan/c30/c` `#/en/latihan/c30/d` | `focus:softening/conditionals@3` `lesson:biz-negotiating` `focus:joining@3` `focus:negation/without@3` `#/en/latihan/c31/c` `#/en/latihan/c32/b` `#/en/latihan/c32/d` `#/en/latihan/c34/a` `#/en/latihan/c34/c` `#/en/latihan/c35/b` `#/en/latihan/c36/a` | `focus:softening/advanced@4` `focus:joining@4` `focus:negation/without@4` |
-| ja † | `#/ja/latihan/c05/c` | `#/ja/latihan/c07/d` `#/ja/latihan/c13/d` `#/ja/sedia/14` `#/ja/latihan/c14/b` `#/ja/latihan/c14/c` `#/ja/latihan/c16/c` `#/ja/latihan/c16/d` `#/ja/latihan/c18/c` `#/ja/latihan/c18/d` | `focus:ja-joining@2` `focus:ja-negation/naide@2` `#/ja/latihan/c19/b` `#/ja/latihan/c20/a` `#/ja/latihan/c20/b` `#/ja/latihan/c23/c` `#/ja/latihan/c23/d` `#/ja/latihan/c26/b` `#/ja/latihan/c27/a` `#/ja/latihan/c27/b` `#/ja/latihan/c28/b` `#/ja/latihan/c28/c` `#/ja/latihan/c29/b` `#/ja/latihan/c29/d` `#/ja/latihan/c30/b` `#/ja/sedia/20` `#/ja/sedia/26` `#/ja/sedia/27` `#/ja/latihan/c30/d` | `focus:ja-joining@3` `focus:ja-negation/naide@3` | `focus:ja-joining@4` `focus:ja-negation/naide@4` |
+| ja † | `#/ja/latihan/c05/c` | `#/ja/latihan/c07/d` `#/ja/latihan/c13/d` `#/ja/sedia/14` `#/ja/latihan/c14/b` `#/ja/latihan/c14/c` `#/ja/latihan/c16/c` `#/ja/latihan/c16/d` `#/ja/latihan/c18/c` `#/ja/latihan/c18/d` | `focus:ja-joining@2` `focus:ja-negation/naide@2` `#/ja/latihan/c19/b` `#/ja/latihan/c20/a` `#/ja/latihan/c20/b` `#/ja/latihan/c23/c` `#/ja/latihan/c23/d` `#/ja/latihan/c26/b` `#/ja/latihan/c27/a` `#/ja/latihan/c27/b` `#/ja/latihan/c28/b` `#/ja/latihan/c28/c` `#/ja/latihan/c29/b` `#/ja/latihan/c29/d` `#/ja/latihan/c30/b` `#/ja/sedia/20` `#/ja/sedia/26` `#/ja/sedia/27` `#/ja/latihan/c30/d` `#/ja/latihan/c31/a` `#/ja/latihan/c31/d` `#/ja/latihan/c32/a` `#/ja/latihan/c32/b` `#/ja/latihan/c32/c` `#/ja/sedia/32` `#/ja/latihan/c33/a` `#/ja/latihan/c33/b` `#/ja/latihan/c34/a` `#/ja/latihan/c34/b` `#/ja/latihan/c35/a` `#/ja/latihan/c35/b` `#/ja/latihan/c35/c` `#/ja/latihan/c36/a` `#/ja/latihan/c36/b` | `focus:ja-joining@3` `focus:ja-negation/naide@3` `#/ja/latihan/c37/a` `#/ja/latihan/c37/c` `#/ja/latihan/c38/a` `#/ja/latihan/c38/c` `#/ja/sedia/38` `#/ja/latihan/c39/a` `#/ja/latihan/c39/b` `#/ja/latihan/c39/c` `#/ja/latihan/c40/a` `#/ja/latihan/c40/b` | `focus:ja-joining@4` `focus:ja-negation/naide@4` |
 
 - ms A1: g:c04-g08 (sebelum, selepas); g:c05-g03 (tetapi), g:c05-g05 (sebab, kerana); g:c07-g04 (kemudian), g:c07-g05 (kalau)
 - ms A2: f:c18-f04 (jadi)
@@ -259,8 +260,8 @@ Linking: reason, condition, contrast, purpose, sequence · つなぎ言葉（理
 - en C1: although, however, so that: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): から, が, でも, だから
 - ja A2: Kata-Kata drill step on の前に, の後で (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 24 Dec 2026: «Add both»): chapter 14 (〜たら, 〜ても, 〜ので), 13d too much and the reason, 16c 〜のに, 16d 〜ながら, 18c 〜ために, 18d 〜ば
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 19b 〜し, 20a 〜おかげで, 〜せいで, 20b 〜ずに, 〜まま, 23c 〜たところ, 23d 〜なくて, 26b 〜うえに, 27a 〜によって, 〜を通して, 27b 〜さえ〜ば, 〜とおりに, 28b 〜くせに, 〜とともに, 28c 〜て初めて, 29b 〜により, 29d joining in writing, 30b 〜からといって, 〜としても
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 19b 〜し, 20a 〜おかげで, 〜せいで, 20b 〜ずに, 〜まま, 23c 〜たところ, 23d 〜なくて, 26b 〜うえに, 27a 〜によって, 〜を通して, 27b 〜さえ〜ば, 〜とおりに, 28b 〜くせに, 〜とともに, 28c 〜て初めて, 29b 〜により, 29d joining in writing, 30b 〜からといって, 〜としても. Japanese course (Sam, 29 Dec 2026: «yes both too»): 31a 〜につれて, 〜にしたがって, 〜に伴って, 31d 〜にもかかわらず, 32a 〜ない限り, 32b 〜ばかりか, 32c 〜としても, 〜をきっかけに, 〜に関係なく, 33a 〜につき, 〜際に, 33b 〜次第, 〜を除いて, 34a 〜に応じて, 〜を問わず, 34b 〜を除き, 〜以上は, 35a 〜をもとに, 〜といった, 35b 〜て以来, 〜にわたって, 35c 〜ことから, 〜と同時に, 36a 〜とはいえ, 〜としたら, 36b 〜どころか, 〜にせよ
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 37a 〜てからでないと, 〜次第です, 37c 〜だけあって, 〜ならではの, 38a 〜に備えて, 〜に先立って, 〜に沿って, 38c 〜ものの, 〜末に, 39a 〜に加えて, 〜はもちろん, 39b 〜抜きで, 〜をめぐって, 39c 〜てこそ, 〜ながらも, 40a 〜に限らず, 〜に際して, 〜をもって, 40b 〜からには, 〜だけに
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## modality
@@ -271,7 +272,7 @@ Permission, need and obligation · 許可・必要・義務 (draft)
 |---|---|---|---|---|---|
 | ms | `g:c02-g12` | `g:c13-g03..g07` `f:c13-f02..f06` `x13` | `ep:health/clinic_registration` `ep:health/clinic_visit` `ep:health/pharmacy_advice` `focus:ms-negation/rules@2` `focus:ms-negation/sure@2` `focus:ms-giving/letting@2` `f:c22-f01..f02` `f:c22-f08` `f:c24-f02` `f:c27-f05` `f:c28-f02` `f:c30-f06..f07` | `focus:ms-negation/rules@3` `focus:ms-negation/sure@3` `focus:ms-giving/letting@3` `f:c32-f05` `f:c33-f10` `f:c34-f02..f04` `f:c36-f06` | `focus:ms-negation/rules@4` `focus:ms-negation/sure@4` `focus:ms-giving/letting@4` |
 | en † | `#/en/sedia/3` | `#/en/sedia/13` `#/en/latihan/c13/b` `#/en/latihan/c13/c` `#/en/latihan/c14/d` | `focus:softening/modals@2` `lesson:daily-health` `focus:must-might@2` `focus:giving/letting@2` `#/en/latihan/c21/b` `#/en/latihan/c22/b` `#/en/latihan/c22/c` `#/en/latihan/c26/a` `#/en/latihan/c29/a` | `focus:softening/modals@3` `focus:must-might@3` `focus:giving/letting@3` `#/en/latihan/c32/c` `#/en/latihan/c34/b` `#/en/latihan/c34/d` `#/en/latihan/c36/b` | `focus:must-might@4` `focus:giving/letting@4` |
-| ja † | **GAP** | `#/ja/latihan/c08/c` `#/ja/latihan/c11/a` `#/ja/sedia/13` `#/ja/latihan/c13/b` `#/ja/latihan/c13/c` `#/ja/latihan/c14/a` `#/ja/latihan/c15/c` `#/ja/latihan/c17/a` | `focus:ja-must-might@2` `#/ja/latihan/c21/d` `#/ja/latihan/c22/a` `#/ja/latihan/c22/c` `#/ja/latihan/c24/b` `#/ja/latihan/c25/b` `#/ja/latihan/c26/c` `#/ja/latihan/c27/c` `#/ja/latihan/c28/a` `#/ja/latihan/c29/c` `#/ja/latihan/c29/d` `#/ja/latihan/c30/a` `#/ja/latihan/c30/c` `#/ja/sedia/22` `#/ja/sedia/28` `#/ja/sedia/30` | `focus:ja-must-might@3` | `focus:ja-must-might@4` |
+| ja † | **GAP** | `#/ja/latihan/c08/c` `#/ja/latihan/c11/a` `#/ja/sedia/13` `#/ja/latihan/c13/b` `#/ja/latihan/c13/c` `#/ja/latihan/c14/a` `#/ja/latihan/c15/c` `#/ja/latihan/c17/a` | `focus:ja-must-might@2` `#/ja/latihan/c21/d` `#/ja/latihan/c22/a` `#/ja/latihan/c22/c` `#/ja/latihan/c24/b` `#/ja/latihan/c25/b` `#/ja/latihan/c26/c` `#/ja/latihan/c27/c` `#/ja/latihan/c28/a` `#/ja/latihan/c29/c` `#/ja/latihan/c29/d` `#/ja/latihan/c30/a` `#/ja/latihan/c30/c` `#/ja/sedia/22` `#/ja/sedia/28` `#/ja/sedia/30` `#/ja/latihan/c34/c` `#/ja/sedia/34` `#/ja/latihan/c36/c` `#/ja/sedia/36` | `focus:ja-must-might@3` `#/ja/latihan/c38/c` `#/ja/latihan/c40/c` `#/ja/latihan/c42/b` `#/ja/latihan/c42/c` `#/ja/sedia/42` | `focus:ja-must-might@4` |
 
 - ms A1: g:c02-g12 («bolehkah»)
 - ms B1: ep:health/* (ch13 planned). Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
@@ -283,8 +284,8 @@ Permission, need and obligation · 許可・必要・義務 (draft)
 - en B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
 - en C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Link them»): て も いいですか. Japanese course (Sam, 24 Dec 2026: «Add both»): can (11a, 17a), chapter 13 (〜なければなりません, 〜たほうがいい), maybe (14a), ought to (15c)
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 21d 〜はずがありません, 22a 〜ようにします, 22c 〜べきです, 24b 〜わけです, 25b 〜てほしい, 26c 〜ばいいのに, 27c 〜恐れがあります, 28a 〜わけには行きません, 29c 〜ほかありません, 29d 〜てはなりません, 30a 〜とは限りません, 〜に違いありません, 30c 〜べきだと思います
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 21d 〜はずがありません, 22a 〜ようにします, 22c 〜べきです, 24b 〜わけです, 25b 〜てほしい, 26c 〜ばいいのに, 27c 〜恐れがあります, 28a 〜わけには行きません, 29c 〜ほかありません, 29d 〜てはなりません, 30a 〜とは限りません, 〜に違いありません, 30c 〜べきだと思います. Japanese course (Sam, 29 Dec 2026: «yes both too»): 34c 〜た上で, 〜てはならない, 〜ねばならない, 36c 〜ないことはない, 〜ではないだろうか
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 38c 〜ざるを得ません, 40c 〜得る, 42b 〜てなりません, 〜ずにはいられません, 42c 〜ものですか
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## passive
@@ -317,7 +318,7 @@ Mishaps and apologising · うっかりとおわび (draft)
 |---|---|---|---|---|---|
 | ms | `g:c01-g05` | `g:c16-g02..g09` `f:c16-f01..f06` `x16` | `#/lanjut/imbuhan/ter` `ep:daily-life/wrong_order` `ep:home-condo/blocked_car` `focus:ms-change/blame@2` `f:c23-f07` `f:c28-f08` | `lf:*@3` `focus:ms-change/blame@3` | `focus:ms-change/blame@4` |
 | en † | **GAP** | `lf:apology_opener@1` `#/en/sedia/16` `#/en/latihan/c16/d` | `talk:explain-delay@2` `fw:acknowledge_apologise_thank` `focus:passive/itself@2` `#/en/latihan/c22/c` `#/en/sedia/23` | `lesson:daily-services` `focus:passive/itself@3` | `email:apologise@4` `focus:passive/itself@4` |
-| ja † | **GAP** | `#/ja/sedia/12` `#/ja/latihan/c12/c` `#/ja/sedia/16` | `#/ja/latihan/c23/b` `#/ja/latihan/c24/c` `#/ja/sedia/23` | **GAP** | **GAP** |
+| ja † | **GAP** | `#/ja/sedia/12` `#/ja/latihan/c12/c` `#/ja/sedia/16` | `#/ja/latihan/c23/b` `#/ja/latihan/c24/c` `#/ja/sedia/23` | `#/ja/latihan/c38/d` `#/ja/latihan/c41/c` | **GAP** |
 
 - ms A2: Stage 2 compulsory mishap card (ch16)
 - ms B1: Lanjutan Imbuhan ter- «by accident» (tertinggal, ch17); ep:daily-life/wrong_order (ch16), ep:home-condo/blocked_car. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 25 to 28 (Sam, 29 Dec 2026)
@@ -329,6 +330,7 @@ Mishaps and apologising · うっかりとおわび (draft)
 - en C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Add both»): chapters 12 (〜てしまいました) and 16
 - ja B1: Japanese course (Sam, 29 Dec 2026: «yes both too»): chapter 23 (trouble on a trip), 24c 〜ばよかった
+- ja B2: Japanese course (Sam, 29 Dec 2026: «yes both too»): 38d the words of an emergency, 41c 〜かねます
 
 ## invitations
 
@@ -355,7 +357,7 @@ Register: spoken and standard, casual and formal · 文体（話し言葉と書�
 |---|---|---|---|---|---|
 | ms | `g:c01-g08` `#/silap/ms/ganti` | `g:c17-g05..g08` `x17` | `#/tahap3/1/laras` `#/tahap3/2/laras` `#/tahap3/3/laras` `#/tahap3/4/laras` `#/tahap3/5/laras` `#/tahap3/6/laras` | `f:c33-f04` `f:c33-f08..f09` `f:c34-f01` `f:c34-f08..f09` | **GAP** |
 | en † | **GAP** | `#/en/latihan/c17/d` | `focus:emails@2` `focus:people/formal@2` | `focus:emails@3` `focus:people/formal@3` `#/en/latihan/c33/c` `#/en/latihan/c33/e` `#/en/sedia/34` | `focus:emails@4` `focus:people/formal@4` |
-| ja † | **GAP** | `#/ja/latihan/c17/d` | `focus:ja-names/style@2` `focus:ja-names/inout@2` `#/ja/latihan/c23/a` `#/ja/latihan/c23/d` `#/ja/latihan/c25/d` `#/ja/latihan/c26/d` `#/ja/latihan/c29/a` `#/ja/sedia/25` | `focus:ja-names/style@3` `focus:ja-names/inout@3` | `focus:ja-names/style@4` `focus:ja-names/inout@4` |
+| ja † | **GAP** | `#/ja/latihan/c17/d` | `focus:ja-names/style@2` `focus:ja-names/inout@2` `#/ja/latihan/c23/a` `#/ja/latihan/c23/d` `#/ja/latihan/c25/d` `#/ja/latihan/c26/d` `#/ja/latihan/c29/a` `#/ja/sedia/25` `#/ja/latihan/c33/d` `#/ja/sedia/33` `#/ja/latihan/c34/d` | `focus:ja-names/style@3` `focus:ja-names/inout@3` `#/ja/latihan/c41/b` `#/ja/sedia/41` | `focus:ja-names/style@4` `focus:ja-names/inout@4` |
 
 - ms A1: g:c01-g08 (tidak / tak)
 - ms A2: ⚡ 17 casual pairs
@@ -366,8 +368,8 @@ Register: spoken and standard, casual and formal · 文体（話し言葉と書�
 - en B2: emails@3. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
 - en C1: emails@4. Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Add both»): 17d to a friend, or to the manager
-- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 23a and 23d polite staff talk, 25d 〜なさい, 〜ちゃう, 26d 〜な, 〜なきゃ, 29a である
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 23a and 23d polite staff talk, 25d 〜なさい, 〜ちゃう, 26d 〜な, 〜なきゃ, 29a である. Japanese course (Sam, 29 Dec 2026: «yes both too»): 33d words of forms and notices, 34d words of a contract
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 41b 〜につきましては, 〜ましたところ
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## greetings-self
@@ -378,7 +380,7 @@ Greetings and introducing yourself · あいさつと自己紹介 (draft)
 |---|---|---|---|---|---|
 | ms | `g:c01-g02..g06` `g:c02-g02..g14` `x01` `x02` | `g:c10-g06` | `ep:office/new_joiner` `#/lanjut/majmuk/orang` | **GAP** | **GAP** |
 | en † | `#/en/sedia/1` `#/en/latihan/c01/a` `#/en/latihan/c01/b` `#/en/latihan/c01/c` `#/en/sedia/2` `#/en/latihan/c02/a` `#/en/latihan/c02/b` `#/en/latihan/c02/d` `#/en/latihan/c04/d` | `ep:tutorial/how_to_play` `ep:office/new_joiner` `#/en/sedia/10` `#/en/sedia/18` | `talk:intro-company@2` `focus:people/titles@2` `focus:people/pronouns@2` | `focus:people/titles@3` `focus:people/pronouns@3` | `focus:people/titles@4` `focus:people/pronouns@4` |
-| ja † | `#/ja/sedia/1` `#/ja/latihan/c01/a` `#/ja/latihan/c01/b` `#/ja/latihan/c01/c` `#/ja/sedia/2` `#/ja/latihan/c02/a` `#/ja/latihan/c02/b` | `#/ja/sedia/10` `#/ja/sedia/18` | `focus:ja-names/titles@2` `focus:ja-names/person@2` | `focus:ja-names/titles@3` `focus:ja-names/person@3` | `focus:ja-names/person@4` |
+| ja † | `#/ja/sedia/1` `#/ja/latihan/c01/a` `#/ja/latihan/c01/b` `#/ja/latihan/c01/c` `#/ja/sedia/2` `#/ja/latihan/c02/a` `#/ja/latihan/c02/b` | `#/ja/sedia/10` `#/ja/sedia/18` | `focus:ja-names/titles@2` `focus:ja-names/person@2` | `focus:ja-names/titles@3` `focus:ja-names/person@3` `#/ja/latihan/c40/d` `#/ja/sedia/40` | `focus:ja-names/person@4` |
 
 - ms A1: ch1, ch2
 - ms A2: g:c10-g06 (berasal, bekerja, bernama)
@@ -391,7 +393,7 @@ Greetings and introducing yourself · あいさつと自己紹介 (draft)
 - ja A1: Japanese course (Sam, 24 Dec 2026: «Link them»): chapters 1 and 2
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Add both»): chapters 10 and 18
 - ja B1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
-- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
+- ja B2: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»). Japanese course (Sam, 29 Dec 2026: «yes both too»): 40d the words of job hunting
 - ja C1: Hanashishou question sets (Sam, 24 Dec 2026: «Link them»)
 
 ## ms-affixes
@@ -416,7 +418,7 @@ Building words: word parts and compounds · 言葉の作り方（接辞・複合
 |---|---|---|---|---|---|
 | ms | `g:c02-g10` `g:c02-g11` | `g:c12-g08` | `#/lanjut/imbuhan/peN` `#/lanjut/imbuhan/an` `#/lanjut/imbuhan/keAn` `#/lanjut/imbuhan/peNan` `#/lanjut/imbuhan/perAn` `#/lanjut/majmuk` | `focus:ms-affixes/nouns@3` | `focus:ms-affixes/nouns@4` |
 | en † | **GAP** | **GAP** | `focus:word-building@2` | `focus:word-building@3` | `focus:word-building@4` |
-| ja † | **GAP** | **GAP** | `focus:ja-word-building@2` `#/ja/latihan/c25/c` | `focus:ja-word-building@3` | `focus:ja-word-building@4` |
+| ja † | **GAP** | **GAP** | `focus:ja-word-building@2` `#/ja/latihan/c25/c` `#/ja/latihan/c32/d` | `focus:ja-word-building@3` | `focus:ja-word-building@4` |
 
 - ms A1: New ladder (Sam, 24 Dec 2026). pe- and -an nouns (chapter 2). The affixes on verbs are on ms-affixes
 - ms A2: pe-, ke-an and -an words as whole words (chapter 12)
@@ -428,7 +430,7 @@ Building words: word parts and compounds · 言葉の作り方（接辞・複合
 - en B1: New ladder (Sam, 24 Dec 2026). -er, -tion, un-, -ful, two-word nouns
 - ja A1: GAP: no Kata-Kata drill on word parts
 - ja A2: GAP: no Kata-Kata drill on word parts
-- ja B1: New ladder (Sam, 24 Dec 2026). 〜者, 〜さ, 不〜, 〜やすい. Japanese course (Sam, 29 Dec 2026: «yes both too»): 25c 〜がち, 〜っぽい, 〜らしい
+- ja B1: New ladder (Sam, 24 Dec 2026). 〜者, 〜さ, 不〜, 〜やすい. Japanese course (Sam, 29 Dec 2026: «yes both too»): 25c 〜がち, 〜っぽい, 〜らしい. Japanese course (Sam, 29 Dec 2026: «yes both too»): 32d the words of the environment
 
 ## giving-lending
 
@@ -438,7 +440,7 @@ Giving, lending and doing favours · あげる・貸す・してあげる (draft
 |---|---|---|---|---|---|
 | ms | **GAP** | `g:c12-g02` `g:c12-g05` | `#/lanjut/imbuhan/kan` `focus:ms-giving/things@2` `focus:ms-giving/favours@2` `focus:ms-giving/letting@2` `f:c21-f01..f02` | `focus:ms-giving/things@3` `focus:ms-giving/favours@3` `focus:ms-giving/letting@3` | `focus:ms-giving/things@4` `focus:ms-giving/favours@4` `focus:ms-giving/letting@4` |
 | en † | **GAP** | `#/en/latihan/c11/b` `#/en/latihan/c11/c` | `focus:giving/things@2` `focus:giving/favours@2` `focus:giving/letting@2` `#/en/latihan/c21/b` | `focus:giving/things@3` `focus:giving/favours@3` `focus:giving/letting@3` | `focus:giving/letting@4` |
-| ja † | **GAP** | `#/ja/latihan/c17/b` | `focus:ja-giving@2` `#/ja/latihan/c21/a` `#/ja/latihan/c21/b` `#/ja/latihan/c25/a` `#/ja/sedia/21` | `focus:ja-giving@3` | `focus:ja-giving@4` |
+| ja † | **GAP** | `#/ja/latihan/c17/b` | `focus:ja-giving@2` `#/ja/latihan/c21/a` `#/ja/latihan/c21/b` `#/ja/latihan/c25/a` `#/ja/sedia/21` | `focus:ja-giving@3` `#/ja/latihan/c39/d` `#/ja/sedia/39` | `focus:ja-giving@4` |
 
 - ms A2: New ladder (Sam, 24 Dec 2026). -kan: doing it for someone (chapter 12)
 - ms B1: -kan in Lanjutan; beri, pinjamkan, benarkan, suruh. Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026)
@@ -448,6 +450,7 @@ Giving, lending and doing favours · あげる・貸す・してあげる (draft
 - ja A1: GAP: あげます and もらいます are cards of chapter 9, with no drill
 - ja A2: Japanese course (Sam, 24 Dec 2026: «Add both»): 17b 〜てくれます, 〜てもらいます, 〜てあげます
 - ja B1: New ladder (Sam, 24 Dec 2026). あげる, くれる, もらう, 貸す, させる. Japanese course (Sam, 29 Dec 2026: «yes both too»): let, make, have: 21a 〜せます, 21b 〜せてください, 25a 〜せられます
+- ja B2: Japanese course (Sam, 29 Dec 2026: «yes both too»): 39d words that hold people up
 
 ## say-tell
 
@@ -457,14 +460,14 @@ Say, tell, speak or talk · 「言う・話す・伝える・教える」の使�
 |---|---|---|---|---|---|
 | ms | **GAP** | `g:c10-g05` `f:c10-f04` | `focus:ms-giving/passed_on@2` `f:c21-f01..f02` `f:c23-f01..f02` `f:c30-f01..f02` | **GAP** | **GAP** |
 | en † | **GAP** | `#/en/sedia/10` `#/en/latihan/c18/c` | `focus:giving/saying@2` `#/en/latihan/c23/b` | **GAP** | `focus:giving/saying@4` |
-| ja † | **GAP** | **GAP** | `focus:ja-telling/say@2` `#/ja/latihan/c21/c` `#/ja/latihan/c28/d` | `focus:ja-telling/say@3` | `focus:ja-telling/say@4` |
+| ja † | **GAP** | **GAP** | `focus:ja-telling/say@2` `#/ja/latihan/c21/c` `#/ja/latihan/c28/d` `#/ja/latihan/c36/d` | `focus:ja-telling/say@3` | `focus:ja-telling/say@4` |
 
 - ms A2: New ladder (Sam, 24 Dec 2026). bercakap, berbual dengan (chapter 10)
 - ms B1: kata, beritahu, tanya: most of this round is choosing the word. Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026). Kata-Kata chapters 29 to 36 (Sam, 29 Dec 2026)
 - en A2: New ladder (Sam, 24 Dec 2026). tell me about, say hello to, talk to (chapter 10); said that, told me that (18c)
 - en B1: Kata-Kata chapters 19 to 24 (Sam, 29 Dec 2026)
 - en B2: GAP: Hanashishou has two questions at this band, too few for a round
-- ja B1: New ladder (Sam, 24 Dec 2026). 話す, 言う, 教える, 伝える, 相談する. Japanese course (Sam, 29 Dec 2026: «yes both too»): 21c 〜ように言います, 〜ように頼みます, 28d 〜ように言われました
+- ja B1: New ladder (Sam, 24 Dec 2026). 話す, 言う, 教える, 伝える, 相談する. Japanese course (Sam, 29 Dec 2026: «yes both too»): 21c 〜ように言います, 〜ように頼みます, 28d 〜ように言われました. Japanese course (Sam, 29 Dec 2026: «yes both too»): 36d the words of a debate
 
 ## reported-speech
 

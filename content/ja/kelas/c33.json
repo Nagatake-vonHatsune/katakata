@@ -1,0 +1,2217 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c33",
+  "chapter": 33,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "お{知|し}らせ‿と {報告書|ほうこくしょ}",
+    "ja": "数字を伝える・お知らせを読む",
+    "ms": "Notis dan laporan"
+  },
+  "can": {
+    "en": "Read notices, forms and survey reports, pick out dates, conditions and figures, and report figures in your own words.",
+    "ja": "お知らせや申込書、調査の報告を読んで、日時や条件、数字を見つけ、自分のことばで伝えることができます。",
+    "ms": "Membaca notis, borang dan laporan tinjauan, mencari tarikh, syarat dan angka, dan melaporkan angka dengan kata-kata sendiri."
+  },
+  "cards": [
+    {
+      "id": "ja-c33-001",
+      "text": "{文書|ぶんしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "document",
+        "ja": "仕事や役所などで書いた、大切な紙やデータ",
+        "ms": "dokumen"
+      }
+    },
+    {
+      "id": "ja-c33-002",
+      "text": "{作成|さくせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drawing up, making (a document)",
+        "ja": "文書や計画などを作ること",
+        "ms": "penyediaan (dokumen)"
+      },
+      "note": {
+        "en": "Add します: {作成|さくせい}します.",
+        "ja": "「{作成|さくせい}します」と使います。",
+        "ms": "Tambah します: {作成|さくせい}します."
+      }
+    },
+    {
+      "id": "ja-c33-003",
+      "text": "{整理|せいり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "putting in order",
+        "ja": "ばらばらの物を、わかりやすく並べること",
+        "ms": "penyusunan, pengemasan"
+      },
+      "note": {
+        "en": "Add します: {整理|せいり}します.",
+        "ja": "「{整理|せいり}します」と使います。",
+        "ms": "Tambah します: {整理|せいり}します."
+      }
+    },
+    {
+      "id": "ja-c33-004",
+      "text": "{形式|けいしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "format, form",
+        "ja": "決まった書き方ややり方",
+        "ms": "format, bentuk"
+      }
+    },
+    {
+      "id": "ja-c33-005",
+      "text": "{指定|してい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "designation, being specified",
+        "ja": "「これ」とはっきり決めること",
+        "ms": "penetapan"
+      },
+      "note": {
+        "en": "Add します: {指定|してい}します.",
+        "ja": "「{指定|してい}します」と使います。",
+        "ms": "Tambah します: {指定|してい}します."
+      }
+    },
+    {
+      "id": "ja-c33-006",
+      "text": "{配布|はいふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "handing out, distribution",
+        "ja": "紙などを、大勢の人に配ること",
+        "ms": "pengedaran"
+      },
+      "note": {
+        "en": "Add します: {配布|はいふ}します.",
+        "ja": "「{配布|はいふ}します」と使います。",
+        "ms": "Tambah します: {配布|はいふ}します."
+      }
+    },
+    {
+      "id": "ja-c33-007",
+      "text": "{単位|たんい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "unit; credit (at university)",
+        "ja": "数えたり量ったりするときの、もとになるもの",
+        "ms": "unit; jam kredit"
+      }
+    },
+    {
+      "id": "ja-c33-008",
+      "text": "{回数|かいすう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "number of times",
+        "ja": "何回あったかという数",
+        "ms": "bilangan kali"
+      }
+    },
+    {
+      "id": "ja-c33-009",
+      "text": "{金曜|きんよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Friday (short form)",
+        "ja": "「金曜日」の短い言い方",
+        "ms": "Jumaat (bentuk ringkas)"
+      }
+    },
+    {
+      "id": "ja-c33-010",
+      "text": "{土日|どにち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Saturday and Sunday",
+        "ja": "土曜日と日曜日",
+        "ms": "Sabtu dan Ahad"
+      }
+    },
+    {
+      "id": "ja-c33-011",
+      "text": "{日付|ひづけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "date (written on something)",
+        "ja": "書類などに書く、年と月と日",
+        "ms": "tarikh"
+      }
+    },
+    {
+      "id": "ja-c33-012",
+      "text": "{手元|てもと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "at hand, with one",
+        "ja": "自分のすぐ近く",
+        "ms": "di tangan, dalam simpanan"
+      }
+    },
+    {
+      "id": "ja-c33-013",
+      "text": "{上位|じょうい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the top places",
+        "ja": "順番が上のほうであること",
+        "ms": "kedudukan teratas"
+      }
+    },
+    {
+      "id": "ja-c33-014",
+      "text": "{講座|こうざ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "course, class",
+        "ja": "市や大学などが開く、勉強の会",
+        "ms": "kursus, kelas"
+      }
+    },
+    {
+      "id": "ja-c33-015",
+      "text": "{定員|ていいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "number of places, capacity",
+        "ja": "入ってもいい人の数",
+        "ms": "had bilangan orang"
+      }
+    },
+    {
+      "id": "ja-c33-016",
+      "text": "{告知|こくち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "announcement, notification",
+        "ja": "大切なことを、広く知らせること",
+        "ms": "makluman"
+      },
+      "note": {
+        "en": "Add します: {告知|こくち}します.",
+        "ja": "「{告知|こくち}します」と使います。",
+        "ms": "Tambah します: {告知|こくち}します."
+      }
+    },
+    {
+      "id": "ja-c33-017",
+      "text": "{申|もう}し{込|こ}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "application",
+        "ja": "「参加したい」「買いたい」と、正式に伝えること",
+        "ms": "permohonan"
+      }
+    },
+    {
+      "id": "ja-c33-018",
+      "text": "{申|もう}し{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "apply for, sign up for",
+        "ja": "正式に「お願いします」と伝えること",
+        "ms": "memohon, mendaftar"
+      },
+      "note": {
+        "en": "With に: {講座|こうざ}に {申|もう}し{込|こ}みます.",
+        "ja": "「講座に申し込みます」と使います。",
+        "ms": "Dengan に: {講座|こうざ}に {申|もう}し{込|こ}みます."
+      }
+    },
+    {
+      "id": "ja-c33-019",
+      "text": "{応募|おうぼ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "applying, entering",
+        "ja": "募集を見て、申し込むこと",
+        "ms": "permohonan, penyertaan"
+      },
+      "note": {
+        "en": "Add します: {応募|おうぼ}します.",
+        "ja": "「{応募|おうぼ}します」と使います。",
+        "ms": "Tambah します: {応募|おうぼ}します."
+      }
+    },
+    {
+      "id": "ja-c33-020",
+      "text": "{募集|ぼしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "recruiting, inviting applications",
+        "ja": "「来てください」と、人を集めること",
+        "ms": "pengambilan, pelawaan menyertai"
+      },
+      "note": {
+        "en": "Add します: {募集|ぼしゅう}します.",
+        "ja": "「{募集|ぼしゅう}します」と使います。",
+        "ms": "Tambah します: {募集|ぼしゅう}します."
+      }
+    },
+    {
+      "id": "ja-c33-021",
+      "text": "{当日|とうじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "on the day",
+        "ja": "そのことがある日",
+        "ms": "pada hari berkenaan"
+      }
+    },
+    {
+      "id": "ja-c33-022",
+      "text": "{前日|ぜんじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the day before",
+        "ja": "その日の一日前",
+        "ms": "sehari sebelumnya"
+      }
+    },
+    {
+      "id": "ja-c33-023",
+      "text": "{翌日|よくじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the next day",
+        "ja": "その日の一日後",
+        "ms": "hari berikutnya"
+      }
+    },
+    {
+      "id": "ja-c33-024",
+      "text": "{先日|せんじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the other day",
+        "ja": "少し前の日",
+        "ms": "tempoh hari"
+      }
+    },
+    {
+      "id": "ja-c33-025",
+      "text": "{後日|ごじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "at a later date",
+        "ja": "何日か後の日",
+        "ms": "pada hari lain kelak"
+      }
+    },
+    {
+      "id": "ja-c33-026",
+      "text": "{日時|にちじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "date and time",
+        "ja": "日にちと時間",
+        "ms": "tarikh dan masa"
+      }
+    },
+    {
+      "id": "ja-c33-027",
+      "text": "{時刻|じこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time (a point on the clock)",
+        "ja": "時計が示す、その時",
+        "ms": "waktu"
+      }
+    },
+    {
+      "id": "ja-c33-028",
+      "text": "{中旬|ちゅうじゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the middle ten days of a month",
+        "ja": "月の十一日から二十日まで",
+        "ms": "pertengahan bulan"
+      }
+    },
+    {
+      "id": "ja-c33-029",
+      "text": "{下旬|げじゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the last ten days of a month",
+        "ja": "月の二十一日から終わりまで",
+        "ms": "akhir bulan"
+      }
+    },
+    {
+      "id": "ja-c33-030",
+      "text": "{年末|ねんまつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the end of the year",
+        "ja": "一年の終わりのころ",
+        "ms": "hujung tahun"
+      }
+    },
+    {
+      "id": "ja-c33-031",
+      "text": "{年度|ねんど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fiscal or school year",
+        "ja": "仕事や学校の一年。日本では四月から三月まで",
+        "ms": "tahun kewangan, tahun akademik"
+      }
+    },
+    {
+      "id": "ja-c33-032",
+      "text": "{前半|ぜんはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the first half",
+        "ja": "二つに分けた、前のほう",
+        "ms": "separuh pertama"
+      }
+    },
+    {
+      "id": "ja-c33-033",
+      "text": "{後半|こうはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the second half",
+        "ja": "二つに分けた、後のほう",
+        "ms": "separuh kedua"
+      }
+    },
+    {
+      "id": "ja-c33-034",
+      "text": "{開始|かいし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "start",
+        "ja": "始めること。始まること",
+        "ms": "permulaan"
+      },
+      "note": {
+        "en": "Add します: {開始|かいし}します.",
+        "ja": "「{開始|かいし}します」と使います。",
+        "ms": "Tambah します: {開始|かいし}します."
+      },
+      "near": [
+        "{開催|かいさい}"
+      ]
+    },
+    {
+      "id": "ja-c33-035",
+      "text": "{終了|しゅうりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "end, completion",
+        "ja": "終わること",
+        "ms": "tamat, penamatan"
+      },
+      "note": {
+        "en": "Add します: {終了|しゅうりょう}します.",
+        "ja": "「{終了|しゅうりょう}します」と使います。",
+        "ms": "Tambah します: {終了|しゅうりょう}します."
+      }
+    },
+    {
+      "id": "ja-c33-036",
+      "text": "{開催|かいさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "holding (an event)",
+        "ja": "会や行事をすること",
+        "ms": "penganjuran"
+      },
+      "note": {
+        "en": "Add します: {開催|かいさい}します.",
+        "ja": "「{開催|かいさい}します」と使います。",
+        "ms": "Tambah します: {開催|かいさい}します."
+      },
+      "near": [
+        "{開始|かいし}"
+      ]
+    },
+    {
+      "id": "ja-c33-037",
+      "text": "{閉店|へいてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "closing (of a shop)",
+        "ja": "店を閉めること",
+        "ms": "penutupan kedai"
+      },
+      "note": {
+        "en": "Add します: {閉店|へいてん}します.",
+        "ja": "「{閉店|へいてん}します」と使います。",
+        "ms": "Tambah します: {閉店|へいてん}します."
+      }
+    },
+    {
+      "id": "ja-c33-038",
+      "text": "{休業|きゅうぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being closed (shop, company)",
+        "ja": "店や会社が、仕事を休むこと",
+        "ms": "tidak beroperasi, tutup"
+      },
+      "note": {
+        "en": "Add します: {休業|きゅうぎょう}します.",
+        "ja": "「{休業|きゅうぎょう}します」と使います。",
+        "ms": "Tambah します: {休業|きゅうぎょう}します."
+      }
+    },
+    {
+      "id": "ja-c33-039",
+      "text": "{臨時|りんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "temporary, special",
+        "ja": "いつもとはちがって、そのときだけ",
+        "ms": "sementara, khas"
+      }
+    },
+    {
+      "id": "ja-c33-040",
+      "text": "{予備|よび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spare, in reserve",
+        "ja": "足りなくなったときのために準備したもの",
+        "ms": "simpanan, ganti"
+      }
+    },
+    {
+      "id": "ja-c33-041",
+      "text": "{集合|しゅうごう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gathering, meeting up",
+        "ja": "決まった時間に、一つの所に集まること",
+        "ms": "perhimpunan"
+      },
+      "note": {
+        "en": "Add します: {集合|しゅうごう}します.",
+        "ja": "「{集合|しゅうごう}します」と使います。",
+        "ms": "Tambah します: {集合|しゅうごう}します."
+      }
+    },
+    {
+      "id": "ja-c33-042",
+      "text": "{解散|かいさん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "breaking up, dismissal",
+        "ja": "集まった人が、別れて帰ること",
+        "ms": "bersurai"
+      },
+      "note": {
+        "en": "Add します: {解散|かいさん}します.",
+        "ja": "「{解散|かいさん}します」と使います。",
+        "ms": "Tambah します: {解散|かいさん}します."
+      }
+    },
+    {
+      "id": "ja-c33-043",
+      "text": "{服装|ふくそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "clothes, dress",
+        "ja": "着ている物。着方",
+        "ms": "pakaian"
+      }
+    },
+    {
+      "id": "ja-c33-044",
+      "text": "{入場|にゅうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "admission, entry",
+        "ja": "会場の中へ入ること",
+        "ms": "kemasukan"
+      },
+      "note": {
+        "en": "Add します: {入場|にゅうじょう}します.",
+        "ja": "「{入場|にゅうじょう}します」と使います。",
+        "ms": "Tambah します: {入場|にゅうじょう}します."
+      }
+    },
+    {
+      "id": "ja-c33-045",
+      "text": "{禁止|きんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prohibition, ban",
+        "ja": "「してはいけない」と決めること",
+        "ms": "larangan"
+      },
+      "note": {
+        "en": "Add します: {禁止|きんし}します.",
+        "ja": "「{禁止|きんし}します」と使います。",
+        "ms": "Tambah します: {禁止|きんし}します."
+      }
+    },
+    {
+      "id": "ja-c33-046",
+      "text": "{使用|しよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "use",
+        "ja": "使うこと",
+        "ms": "penggunaan"
+      },
+      "note": {
+        "en": "Add します: {使用|しよう}します.",
+        "ja": "「{使用|しよう}します」と使います。",
+        "ms": "Tambah します: {使用|しよう}します."
+      }
+    },
+    {
+      "id": "ja-c33-047",
+      "text": "{事項|じこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "item, matter",
+        "ja": "大切な点の、一つ一つ",
+        "ms": "perkara"
+      }
+    },
+    {
+      "id": "ja-c33-048",
+      "text": "{項目|こうもく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "item, heading",
+        "ja": "内容を分けた、一つ一つの部分",
+        "ms": "butiran, tajuk kecil"
+      },
+      "near": [
+        "{事項|じこう}"
+      ]
+    },
+    {
+      "id": "ja-c33-049",
+      "text": "{欄|らん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "space, column (on a form)",
+        "ja": "書類で、字を書くために決めた場所",
+        "ms": "ruangan"
+      }
+    },
+    {
+      "id": "ja-c33-050",
+      "text": "{性別|せいべつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sex, gender",
+        "ja": "男か女かということ",
+        "ms": "jantina"
+      }
+    },
+    {
+      "id": "ja-c33-051",
+      "text": "{提出|ていしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "handing in, submission",
+        "ja": "書類や宿題などを出すこと",
+        "ms": "penyerahan"
+      },
+      "note": {
+        "en": "Add します: {提出|ていしゅつ}します.",
+        "ja": "「{提出|ていしゅつ}します」と使います。",
+        "ms": "Tambah します: {提出|ていしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c33-052",
+      "text": "{部署|ぶしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "department, section",
+        "ja": "会社の中の、仕事で分けたグループ",
+        "ms": "bahagian, jabatan"
+      }
+    },
+    {
+      "id": "ja-c33-053",
+      "text": "{本社|ほんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "head office",
+        "ja": "会社の中心になる所",
+        "ms": "ibu pejabat"
+      }
+    },
+    {
+      "id": "ja-c33-054",
+      "text": "{支店|してん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "branch (office, shop)",
+        "ja": "本店から分かれた店",
+        "ms": "cawangan"
+      }
+    },
+    {
+      "id": "ja-c33-055",
+      "text": "{本店|ほんてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "main store",
+        "ja": "いくつかある店の、中心の店",
+        "ms": "kedai utama"
+      }
+    },
+    {
+      "id": "ja-c33-056",
+      "text": "{工事|こうじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "construction work, works",
+        "ja": "道や建物を作ったり直したりすること",
+        "ms": "kerja pembinaan"
+      },
+      "note": {
+        "en": "Add します: {工事|こうじ}します.",
+        "ja": "「{工事|こうじ}します」と使います。",
+        "ms": "Tambah します: {工事|こうじ}します."
+      }
+    },
+    {
+      "id": "ja-c33-057",
+      "text": "{点検|てんけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "inspection, check",
+        "ja": "悪いところがないか、一つ一つ調べること",
+        "ms": "pemeriksaan"
+      },
+      "note": {
+        "en": "Add します: {点検|てんけん}します.",
+        "ja": "「{点検|てんけん}します」と使います。",
+        "ms": "Tambah します: {点検|てんけん}します."
+      }
+    },
+    {
+      "id": "ja-c33-058",
+      "text": "{売|う}り{上|あ}げ",
+      "pos": "noun",
+      "meaning": {
+        "en": "sales, takings",
+        "ja": "商品を売って入ったお金の全部",
+        "ms": "jualan, hasil jualan"
+      }
+    },
+    {
+      "id": "ja-c33-059",
+      "text": "{前年|ぜんねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the previous year",
+        "ja": "その年の一年前",
+        "ms": "tahun sebelumnya"
+      }
+    },
+    {
+      "id": "ja-c33-060",
+      "text": "{前回|ぜんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last time",
+        "ja": "この前の回",
+        "ms": "kali lepas"
+      }
+    },
+    {
+      "id": "ja-c33-061",
+      "text": "{今回|こんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "this time",
+        "ja": "この回",
+        "ms": "kali ini"
+      }
+    },
+    {
+      "id": "ja-c33-062",
+      "text": "{次回|じかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next time",
+        "ja": "この次の回",
+        "ms": "kali depan"
+      }
+    },
+    {
+      "id": "ja-c33-063",
+      "text": "{毎回|まいかい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every time",
+        "ja": "いつも、その回ごとに",
+        "ms": "setiap kali"
+      }
+    },
+    {
+      "id": "ja-c33-064",
+      "text": "{統計|とうけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "statistics",
+        "ja": "大勢の人や物について調べた数字",
+        "ms": "statistik"
+      }
+    },
+    {
+      "id": "ja-c33-065",
+      "text": "{数値|すうち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(numerical) value, figure",
+        "ja": "調べて出た数",
+        "ms": "nilai angka"
+      }
+    },
+    {
+      "id": "ja-c33-066",
+      "text": "{人数|にんずう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "number of people",
+        "ja": "人の数",
+        "ms": "bilangan orang"
+      }
+    },
+    {
+      "id": "ja-c33-067",
+      "text": "お{願|ねが}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "request, favour to ask",
+        "ja": "「〜してください」と頼みたいこと",
+        "ms": "permintaan"
+      },
+      "note": {
+        "en": "お{願|ねが}いが あります: I have a favour to ask.",
+        "ja": "頼む前に「お願いがあります」と言います。",
+        "ms": "お{願|ねが}いが あります: saya ada permintaan."
+      }
+    },
+    {
+      "id": "ja-c33-068",
+      "text": "{最高|さいこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the highest, the best",
+        "ja": "いちばん高いこと。いちばんいいこと",
+        "ms": "paling tinggi, terbaik"
+      }
+    },
+    {
+      "id": "ja-c33-069",
+      "text": "{最低|さいてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the lowest, the minimum",
+        "ja": "いちばん低いこと",
+        "ms": "paling rendah, minimum"
+      }
+    },
+    {
+      "id": "ja-c33-070",
+      "text": "{最大|さいだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the largest, the maximum",
+        "ja": "いちばん大きいこと",
+        "ms": "paling besar, maksimum"
+      }
+    },
+    {
+      "id": "ja-c33-071",
+      "text": "{以内|いない}",
+      "pos": "noun",
+      "meaning": {
+        "en": "within, no more than",
+        "ja": "それも入れて、それより少ない範囲",
+        "ms": "dalam lingkungan, tidak lebih"
+      }
+    },
+    {
+      "id": "ja-c33-072",
+      "text": "{未満|みまん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "under, less than",
+        "ja": "その数は入れないで、それより少ないこと",
+        "ms": "kurang daripada"
+      },
+      "note": {
+        "en": "{18歳|じゅうはっさい}{未満|みまん} does not include eighteen; {18歳|じゅうはっさい}{以下|いか} does.",
+        "ja": "「18歳未満」に18歳は入りません。「以下」には入ります。",
+        "ms": "{18歳|じゅうはっさい}{未満|みまん} tidak termasuk lapan belas; {18歳|じゅうはっさい}{以下|いか} termasuk."
+      }
+    },
+    {
+      "id": "ja-c33-073",
+      "text": "{約|やく}",
+      "pos": "prefix",
+      "meaning": {
+        "en": "about, approximately",
+        "ja": "だいたいの数を言うとき",
+        "ms": "kira-kira"
+      }
+    },
+    {
+      "id": "ja-c33-074",
+      "text": "{概要|がいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "outline, summary",
+        "ja": "全体のだいたいの内容",
+        "ms": "gambaran ringkas"
+      }
+    },
+    {
+      "id": "ja-c33-075",
+      "text": "{詳細|しょうさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "details",
+        "ja": "くわしい内容",
+        "ms": "butiran lanjut"
+      }
+    },
+    {
+      "id": "ja-c33-076",
+      "text": "{表紙|ひょうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cover (of a book, a report)",
+        "ja": "本などの、いちばん外の紙",
+        "ms": "kulit (buku, laporan)"
+      }
+    },
+    {
+      "id": "ja-c33-077",
+      "text": "{参考|さんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reference",
+        "ja": "考えるときの助けになるもの",
+        "ms": "rujukan"
+      }
+    },
+    {
+      "id": "ja-c33-078",
+      "text": "{出典|しゅってん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "source (of a quotation, a figure)",
+        "ja": "その数字やことばが、もとはどこにあったか",
+        "ms": "sumber"
+      }
+    },
+    {
+      "id": "ja-c33-079",
+      "text": "{現状|げんじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "present state of things",
+        "ja": "今のようす",
+        "ms": "keadaan semasa"
+      }
+    },
+    {
+      "id": "ja-c33-080",
+      "text": "{見通|みとお}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "outlook, prospect",
+        "ja": "これからどうなるかという考え",
+        "ms": "jangkaan, prospek"
+      }
+    },
+    {
+      "id": "ja-c33-081",
+      "text": "{予測|よそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "forecast, prediction",
+        "ja": "データを見て、これからのことを考えること",
+        "ms": "ramalan"
+      },
+      "note": {
+        "en": "Add します: {予測|よそく}します.",
+        "ja": "「{予測|よそく}します」と使います。",
+        "ms": "Tambah します: {予測|よそく}します."
+      }
+    },
+    {
+      "id": "ja-c33-082",
+      "text": "{推移|すいい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "change over time",
+        "ja": "時間がたって、変わっていくこと",
+        "ms": "perubahan mengikut masa"
+      },
+      "note": {
+        "en": "Add します: {推移|すいい}します.",
+        "ja": "「{推移|すいい}します」と使います。",
+        "ms": "Tambah します: {推移|すいい}します."
+      }
+    },
+    {
+      "id": "ja-c33-083",
+      "text": "{組|く}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put together, form, team up",
+        "ja": "いくつかの物や人を合わせて、一つにすること",
+        "ms": "menyusun, bergabung"
+      }
+    },
+    {
+      "id": "ja-c33-084",
+      "text": "{揃|そろ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "be all there, be complete",
+        "ja": "必要な物や人が、全部集まること",
+        "ms": "lengkap, cukup semua"
+      }
+    },
+    {
+      "id": "ja-c33-085",
+      "text": "{揃|そろ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get together, have ready",
+        "ja": "必要な物を、全部集めること",
+        "ms": "menyediakan semua, melengkapkan"
+      }
+    },
+    {
+      "id": "ja-c33-086",
+      "text": "{上回|うわまわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "exceed, be higher than",
+        "ja": "ある数より多くなること",
+        "ms": "melebihi"
+      }
+    },
+    {
+      "id": "ja-c33-087",
+      "text": "{下回|したまわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall below",
+        "ja": "ある数より少なくなること",
+        "ms": "kurang daripada, di bawah"
+      }
+    },
+    {
+      "id": "ja-c33-088",
+      "text": "{行|おこな}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "carry out, hold",
+        "ja": "会や仕事などをすること",
+        "ms": "menjalankan, mengadakan"
+      },
+      "note": {
+        "en": "Formal する. The て form looks like {行|い}きます, so notices write {行|おこな}い or {行|おこな}われます.",
+        "ja": "「する」のかたい言い方です。",
+        "ms": "する yang formal."
+      }
+    },
+    {
+      "id": "ja-c33-089",
+      "text": "{実施|じっし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "carrying out, implementation",
+        "ja": "計画したことを、本当に行うこと",
+        "ms": "pelaksanaan"
+      },
+      "note": {
+        "en": "Add します: {実施|じっし}します.",
+        "ja": "「{実施|じっし}します」と使います。",
+        "ms": "Tambah します: {実施|じっし}します."
+      }
+    },
+    {
+      "id": "ja-c33-090",
+      "text": "{禁|きん}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "forbid",
+        "ja": "「してはいけない」と言うこと",
+        "ms": "melarang"
+      }
+    },
+    {
+      "id": "ja-c33-091",
+      "text": "{達|たっ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "reach (a number, a level)",
+        "ja": "ある数や所まで行くこと",
+        "ms": "mencapai"
+      },
+      "note": {
+        "en": "With に: {百|ひゃく}{万|まん}{人|にん}に {達|たっ}しました.",
+        "ja": "「〜に達します」と使います。",
+        "ms": "Dengan に: {百|ひゃく}{万|まん}{人|にん}に {達|たっ}しました."
+      }
+    },
+    {
+      "id": "ja-c33-092",
+      "text": "{参照|さんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reference, looking up",
+        "ja": "くわしいことを、ほかの所で見ること",
+        "ms": "rujukan silang"
+      },
+      "note": {
+        "en": "Add します: {参照|さんしょう}します.",
+        "ja": "「{参照|さんしょう}します」と使います。",
+        "ms": "Tambah します: {参照|さんしょう}します."
+      }
+    },
+    {
+      "id": "ja-c33-093",
+      "text": "{添|そ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "attach, add",
+        "ja": "大きい物に、小さい物をいっしょに付けること",
+        "ms": "melampirkan, menyertakan"
+      }
+    },
+    {
+      "id": "ja-c33-094",
+      "text": "{延長|えんちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "extension",
+        "ja": "時間や期間を長くすること",
+        "ms": "lanjutan"
+      },
+      "note": {
+        "en": "Add します: {延長|えんちょう}します.",
+        "ja": "「{延長|えんちょう}します」と使います。",
+        "ms": "Tambah します: {延長|えんちょう}します."
+      }
+    },
+    {
+      "id": "ja-c33-095",
+      "text": "{除|のぞ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "exclude, except",
+        "ja": "その中に入れないこと",
+        "ms": "mengecualikan"
+      }
+    },
+    {
+      "id": "ja-c33-096",
+      "text": "{加|くわ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "add",
+        "ja": "もう一つ入れること",
+        "ms": "menambah"
+      }
+    },
+    {
+      "id": "ja-c33-097",
+      "text": "サービス",
+      "pos": "noun",
+      "meaning": {
+        "en": "service",
+        "ja": "客のためにする仕事",
+        "ms": "perkhidmatan"
+      }
+    },
+    {
+      "id": "ja-c33-098",
+      "text": "サイン",
+      "pos": "noun",
+      "meaning": {
+        "en": "signature; sign",
+        "ja": "書類に、自分の名前を書くこと",
+        "ms": "tandatangan; isyarat"
+      },
+      "note": {
+        "en": "Add します: サインします.",
+        "ja": "「サインします」と使います。",
+        "ms": "Tambah します: サインします."
+      }
+    },
+    {
+      "id": "ja-c33-099",
+      "text": "{緩|ゆる}やか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "gentle, gradual",
+        "ja": "変わり方が、急ではない",
+        "ms": "beransur-ansur, landai"
+      }
+    },
+    {
+      "id": "ja-c33-100",
+      "text": "{大幅|おおはば}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "large, substantial",
+        "ja": "数字などの変わり方が大きい",
+        "ms": "besar, ketara"
+      }
+    },
+    {
+      "id": "ja-c33-101",
+      "text": "{正式|せいしき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "formal, official",
+        "ja": "決まった方法で、きちんとした",
+        "ms": "rasmi"
+      }
+    },
+    {
+      "id": "ja-c33-102",
+      "text": "{任意|にんい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "optional, voluntary",
+        "ja": "してもしなくてもいいこと",
+        "ms": "pilihan, sukarela"
+      }
+    },
+    {
+      "id": "ja-c33-103",
+      "text": "{必須|ひっす}",
+      "pos": "noun",
+      "meaning": {
+        "en": "required, essential",
+        "ja": "必ず要ること",
+        "ms": "wajib"
+      }
+    },
+    {
+      "id": "ja-c33-104",
+      "text": "{不要|ふよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unnecessary",
+        "ja": "要らない",
+        "ms": "tidak diperlukan"
+      }
+    },
+    {
+      "id": "ja-c33-105",
+      "text": "{主要|しゅよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "main, principal",
+        "ja": "中でも特に大切な",
+        "ms": "utama"
+      }
+    },
+    {
+      "id": "ja-c33-106",
+      "text": "{随時|ずいじ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at any time, as needed",
+        "ja": "決まった時間はなく、必要なときに",
+        "ms": "bila-bila masa, mengikut keperluan"
+      }
+    },
+    {
+      "id": "ja-c33-107",
+      "text": "{誠|まこと}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "truly (very formal)",
+        "ja": "「本当に」の、とてもていねいな言い方",
+        "ms": "sesungguhnya (sangat formal)"
+      }
+    },
+    {
+      "id": "ja-c33-108",
+      "text": "あらかじめ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "beforehand",
+        "ja": "前に、先に",
+        "ms": "terlebih dahulu"
+      },
+      "near": [
+        "{前|まえ}もって"
+      ]
+    },
+    {
+      "id": "ja-c33-109",
+      "text": "{前|まえ}もって",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in advance",
+        "ja": "その時が来る前に",
+        "ms": "lebih awal"
+      },
+      "near": [
+        "あらかじめ"
+      ]
+    },
+    {
+      "id": "ja-c33-110",
+      "text": "{速|すみ}やかに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "promptly",
+        "ja": "できるだけ早く",
+        "ms": "dengan segera"
+      }
+    },
+    {
+      "id": "ja-c33-111",
+      "text": "やや",
+      "pos": "adverb",
+      "meaning": {
+        "en": "slightly, somewhat",
+        "ja": "少し",
+        "ms": "sedikit, agak"
+      }
+    },
+    {
+      "id": "ja-c33-112",
+      "text": "わずか",
+      "pos": "adverb",
+      "meaning": {
+        "en": "only, a mere",
+        "ja": "とても少ないようす",
+        "ms": "hanya, sedikit sahaja"
+      },
+      "forms": [
+        "わずかに"
+      ]
+    },
+    {
+      "id": "ja-c33-113",
+      "text": "{引|ひ}き{続|つづ}き",
+      "pos": "adverb",
+      "meaning": {
+        "en": "continuing, still",
+        "ja": "前からそのまま続けて",
+        "ms": "terus, seterusnya"
+      }
+    },
+    {
+      "id": "ja-c33-114",
+      "text": "に つき",
+      "pos": "particle",
+      "meaning": {
+        "en": "owing to (in notices)",
+        "ja": "お知らせで、理由を短く書くとき",
+        "ms": "disebabkan (dalam notis)"
+      },
+      "note": {
+        "en": "Signs and notices only. In talk, なので.",
+        "ja": "看板やお知らせのことばです。会話では「なので」です。",
+        "ms": "Papan tanda dan notis sahaja. Dalam perbualan, なので."
+      }
+    },
+    {
+      "id": "ja-c33-115",
+      "text": "{際|さい}に",
+      "pos": "particle",
+      "meaning": {
+        "en": "when, on the occasion of",
+        "ja": "「とき」の、かたい言い方",
+        "ms": "semasa, ketika"
+      },
+      "note": {
+        "en": "{申|もう}し{込|こ}みの {際|さい}に, お{降|お}りの {際|さい}は.",
+        "ja": "「申し込みの際に」「お降りの際は」と使います。",
+        "ms": "{申|もう}し{込|こ}みの {際|さい}に, お{降|お}りの {際|さい}は."
+      },
+      "forms": [
+        "{際|さい}は",
+        "{際|さい}"
+      ]
+    },
+    {
+      "id": "ja-c33-116",
+      "text": "に あたって",
+      "pos": "particle",
+      "meaning": {
+        "en": "on the occasion of, before beginning",
+        "ja": "大切なことを始める前や、特別なとき",
+        "ms": "sempena, sebelum memulakan"
+      },
+      "forms": [
+        "あたり",
+        "あたって"
+      ]
+    },
+    {
+      "id": "ja-c33-117",
+      "text": "{次第|しだい}",
+      "pos": "particle",
+      "meaning": {
+        "en": "as soon as",
+        "ja": "それが終わったら、すぐするとき",
+        "ms": "sebaik sahaja"
+      },
+      "note": {
+        "en": "On the ます stem: {決|き}まり{次第|しだい}. What follows is something you will do.",
+        "ja": "「決まります」の「決まり」に付けます。後ろは、これからすることです。",
+        "ms": "Pada pangkal ます: {決|き}まり{次第|しだい}. Diikuti sesuatu yang akan dibuat."
+      }
+    },
+    {
+      "id": "ja-c33-118",
+      "text": "を {除|のぞ}いて",
+      "pos": "particle",
+      "meaning": {
+        "en": "except for",
+        "ja": "それだけは入れないと言うとき",
+        "ms": "kecuali"
+      },
+      "forms": [
+        "{除|のぞ}き",
+        "{除|のぞ}く"
+      ]
+    },
+    {
+      "id": "ja-c33-119",
+      "text": "に {基|もと}づいて",
+      "pos": "particle",
+      "meaning": {
+        "en": "based on",
+        "ja": "規則やデータを、もとにするとき",
+        "ms": "berdasarkan"
+      },
+      "forms": [
+        "{基|もと}づき",
+        "{基|もと}づいた",
+        "{基|もと}づく"
+      ]
+    },
+    {
+      "id": "ja-c33-120",
+      "text": "の うち",
+      "pos": "particle",
+      "meaning": {
+        "en": "of, out of",
+        "ja": "全体の中の、ある部分を言うとき",
+        "ms": "daripada"
+      }
+    },
+    {
+      "id": "ja-c33-121",
+      "text": "{分|ぶん}の",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(used in fractions)",
+        "ja": "「二分の一」のように、割合を言うことば",
+        "ms": "(untuk pecahan)"
+      },
+      "note": {
+        "en": "{三|さん}{分|ぶん}の {一|いち}: one third. The whole comes first.",
+        "ja": "全体を先に言います：三分の一。",
+        "ms": "{三|さん}{分|ぶん}の {一|いち}: satu pertiga. Keseluruhan disebut dahulu."
+      }
+    },
+    {
+      "id": "ja-c33-122",
+      "text": "ものと します",
+      "pos": "particle",
+      "meaning": {
+        "en": "shall (in rules)",
+        "ja": "規則で、「こう決める」と書くとき",
+        "ms": "hendaklah (dalam peraturan)"
+      }
+    },
+    {
+      "id": "ja-c33-123",
+      "text": "{最|さい}",
+      "pos": "prefix",
+      "meaning": {
+        "en": "most, -est",
+        "ja": "「いちばん」の意味を加えることば",
+        "ms": "paling"
+      },
+      "note": {
+        "en": "{最新|さいしん}, {最初|さいしょ}.",
+        "ja": "最新、最初などと使います。",
+        "ms": "{最新|さいしん}, {最初|さいしょ}."
+      }
+    },
+    {
+      "id": "ja-c33-124",
+      "text": "{翌|よく}",
+      "pos": "prefix",
+      "meaning": {
+        "en": "the next, the following",
+        "ja": "「次の」の意味を加えることば",
+        "ms": "berikutnya"
+      }
+    },
+    {
+      "id": "ja-c33-125",
+      "text": "{全|ぜん}",
+      "pos": "prefix",
+      "meaning": {
+        "en": "all, the whole",
+        "ja": "「全部の」の意味を加えることば",
+        "ms": "semua, seluruh"
+      }
+    },
+    {
+      "id": "ja-c33-126",
+      "text": "{別|べつ}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "by, classified by",
+        "ja": "種類で分けるときのことば",
+        "ms": "mengikut"
+      },
+      "note": {
+        "en": "{年齢|ねんれい}{別|べつ}: by age.",
+        "ja": "年齢別、地域別などと使います。",
+        "ms": "{年齢|ねんれい}{別|べつ}: mengikut umur."
+      }
+    },
+    {
+      "id": "ja-c33-127",
+      "text": "{順|じゅん}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "in order of",
+        "ja": "並べ方を表すことば",
+        "ms": "mengikut urutan"
+      }
+    },
+    {
+      "id": "ja-c33-128",
+      "text": "{用意|ようい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "getting ready, providing",
+        "ja": "使う物を、前もってそろえること",
+        "ms": "persediaan, penyediaan"
+      },
+      "note": {
+        "en": "Add します: {用意|ようい}します.",
+        "ja": "「{用意|ようい}します」と使います。",
+        "ms": "Tambah します: {用意|ようい}します."
+      }
+    },
+    {
+      "id": "ja-c33-129",
+      "text": "{後|あと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "after, afterwards; the rest",
+        "ja": "ある事が終わった、次の時間",
+        "ms": "selepas, kemudian; selebihnya"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c33-f01",
+      "pattern": "___に つき、",
+      "sentences": [
+        {
+          "text": "{工事|こうじ}{中|ちゅう}‿に つき、この {道|みち}‿は {通|とお}れません。",
+          "meaning": {
+            "en": "Owing to roadworks, this street is closed.",
+            "ja": "道に置いてある看板です",
+            "ms": "Disebabkan kerja pembinaan, jalan ini tidak boleh dilalui."
+          }
+        },
+        {
+          "text": "{本日|ほんじつ}‿は {点検|てんけん}‿に つき、エレベーター‿を {使用|しよう}できません。",
+          "meaning": {
+            "en": "The lift is out of use today for inspection.",
+            "ja": "マンションの入り口のお知らせです",
+            "ms": "Lif tidak boleh digunakan hari ini kerana pemeriksaan."
+          }
+        },
+        {
+          "text": "{臨時|りんじ}{休業|きゅうぎょう}‿に つき、{次|つぎ}‿の {営業|えいぎょう}‿は {金曜|きんよう}‿に なります。",
+          "meaning": {
+            "en": "We are specially closed and will next open on Friday.",
+            "ja": "店のドアに貼ってあります",
+            "ms": "Kedai ditutup sementara; kami akan dibuka semula pada hari Jumaat."
+          }
+        },
+        {
+          "text": "{人気|にんき}‿に つき、{開催|かいさい}‿の {期間|きかん}‿を {延長|えんちょう}します。",
+          "meaning": {
+            "en": "By popular demand, the event has been extended.",
+            "ja": "展覧会のポスターです",
+            "ms": "Atas sambutan ramai, tempoh acara dilanjutkan."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿に つき、{集合|しゅうごう}‿の {場所|ばしょ}‿を {変更|へんこう}しました。",
+          "meaning": {
+            "en": "Because of rain, the meeting place has been changed.",
+            "ja": "学校の行事の、当日のお知らせです",
+            "ms": "Disebabkan hujan, tempat berkumpul telah ditukar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f02",
+      "pattern": "___{際|さい}に、",
+      "sentences": [
+        {
+          "text": "お{申|もう}し{込|こ}み‿の {際|さい}に、{身分|みぶん}{証明書|しょうめいしょ}‿を お{見|み}せ ください。",
+          "meaning": {
+            "en": "Please show your identity document when you apply.",
+            "ja": "窓口での案内です",
+            "ms": "Sila tunjukkan dokumen pengenalan semasa memohon."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿を お{降|お}り‿の {際|さい}は、{忘|わす}れ{物|もの}‿に ご{注意|ちゅうい} ください。",
+          "meaning": {
+            "en": "When you leave the train, please make sure you have all your belongings.",
+            "ja": "駅に着く前の放送です",
+            "ms": "Semasa turun dari tren, sila pastikan tiada barang tertinggal."
+          }
+        },
+        {
+          "text": "{地震|じしん}‿の {際|さい}は、エレベーター‿を {使|つか}わないで ください。",
+          "meaning": {
+            "en": "In an earthquake, do not use the lift.",
+            "ja": "ビルの壁に書いてあります",
+            "ms": "Semasa gempa bumi, jangan gunakan lif."
+          }
+        },
+        {
+          "text": "{書類|しょるい}‿を {提出|ていしゅつ}する {際|さい}に、{日付|ひづけ}‿を {確|たし}かめて ください。",
+          "meaning": {
+            "en": "When you hand in the documents, please check the date.",
+            "ja": "新人に教えています",
+            "ms": "Semasa menyerahkan dokumen, sila pastikan tarikhnya."
+          }
+        },
+        {
+          "text": "{先日|せんじつ} お{会|あ}いした {際|さい}に、{資料|しりょう}‿を いただきました。",
+          "meaning": {
+            "en": "When I met you the other day, you gave me the documents.",
+            "ja": "仕事の相手に話します",
+            "ms": "Semasa berjumpa tuan tempoh hari, saya menerima bahan itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f03",
+      "pattern": "___に あたって、",
+      "sentences": [
+        {
+          "text": "{調査|ちょうさ}‿の {開始|かいし}‿に あたって、{目的|もくてき}‿を {説明|せつめい}します。",
+          "meaning": {
+            "en": "Before we begin the survey, I will explain its purpose.",
+            "ja": "会議の最初の話です",
+            "ms": "Sebelum memulakan tinjauan, saya akan menerangkan tujuannya."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {年度|ねんど}‿を {迎|むか}える‿に あたり、{目標|もくひょう}‿を {決|き}めました。",
+          "meaning": {
+            "en": "As we enter the new fiscal year, we have set our goals.",
+            "ja": "四月の会社のあいさつです",
+            "ms": "Menjelang tahun kewangan baharu, kami telah menetapkan matlamat."
+          }
+        },
+        {
+          "text": "{契約|けいやく}‿に あたっては、{内容|ないよう}‿を よく {確認|かくにん}して ください。",
+          "meaning": {
+            "en": "Before signing a contract, please check its contents carefully.",
+            "ja": "アパートを借りる人に注意します",
+            "ms": "Sebelum membuat kontrak, sila semak kandungannya dengan teliti."
+          }
+        },
+        {
+          "text": "{報告書|ほうこくしょ}‿を {作成|さくせい}する‿に あたって、データ‿を {整理|せいり}した。",
+          "meaning": {
+            "en": "In preparing the report, we put the data in order.",
+            "ja": "報告書の最初のページに書きます",
+            "ms": "Untuk menyediakan laporan, kami menyusun data."
+          }
+        },
+        {
+          "text": "{支店|してん}‿を {開|ひら}く‿に あたり、{社員|しゃいん}‿を {募集|ぼしゅう}して います。",
+          "meaning": {
+            "en": "As we are opening a branch, we are recruiting staff.",
+            "ja": "会社のホームページのお知らせです",
+            "ms": "Sempena pembukaan cawangan, kami mengambil pekerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f04",
+      "pattern": "___{次第|しだい}、",
+      "sentences": [
+        {
+          "text": "{詳細|しょうさい}‿が {決|き}まり‿{次第|しだい}、ご{連絡|れんらく}します。",
+          "meaning": {
+            "en": "I will contact you as soon as the details are decided.",
+            "ja": "お客さんに、メールで伝えます",
+            "ms": "Saya akan menghubungi anda sebaik sahaja butiran diputuskan."
+          }
+        },
+        {
+          "text": "{書類|しょるい}‿が {揃|そろ}い‿{次第|しだい}、{手続|てつづ}き‿を {始|はじ}めます。",
+          "meaning": {
+            "en": "As soon as the documents are complete, we will start the procedure.",
+            "ja": "役所の人が説明します",
+            "ms": "Sebaik sahaja dokumen lengkap, kami akan memulakan prosedur."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が やみ‿{次第|しだい}、{試合|しあい}‿を {続|つづ}けます。",
+          "meaning": {
+            "en": "We will go on with the match as soon as the rain stops.",
+            "ja": "会場の放送です",
+            "ms": "Kami akan meneruskan perlawanan sebaik sahaja hujan berhenti."
+          }
+        },
+        {
+          "text": "{空港|くうこう}‿に {着|つ}き‿{次第|しだい}、{電話|でんわ}して ください。",
+          "meaning": {
+            "en": "Please call me as soon as you reach the airport.",
+            "ja": "出張に行く部下に言います",
+            "ms": "Tolong telefon saya sebaik sahaja tiba di lapangan terbang."
+          }
+        },
+        {
+          "text": "{定員|ていいん}‿に {達|たっ}し‿{次第|しだい}、{募集|ぼしゅう}‿を {終了|しゅうりょう}します。",
+          "meaning": {
+            "en": "Applications will close as soon as the places are filled.",
+            "ja": "講座の案内の、下のほうにあります",
+            "ms": "Pendaftaran akan ditutup sebaik sahaja tempat penuh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f05",
+      "pattern": "___を {除|のぞ}いて、",
+      "sentences": [
+        {
+          "text": "{土日|どにち}‿を {除|のぞ}いて、{毎日|まいにち} {営業|えいぎょう}して います。",
+          "meaning": {
+            "en": "We are open every day except Saturdays and Sundays.",
+            "ja": "店の営業時間の案内です",
+            "ms": "Kami dibuka setiap hari kecuali Sabtu dan Ahad."
+          }
+        },
+        {
+          "text": "{一部|いちぶ}‿の {支店|してん}‿を {除|のぞ}いて、{売|う}り{上|あ}げ‿が {前年|ぜんねん}‿を {上回|うわまわ}った。",
+          "meaning": {
+            "en": "Except at some branches, sales were higher than the previous year.",
+            "ja": "会議で報告します",
+            "ms": "Kecuali di beberapa cawangan, jualan melebihi tahun sebelumnya."
+          }
+        },
+        {
+          "text": "{田中|たなか}さん‿を {除|のぞ}いて、{全員|ぜんいん}‿が {賛成|さんせい}しました。",
+          "meaning": {
+            "en": "Everyone agreed except Tanaka-san.",
+            "ja": "会議の結果です",
+            "ms": "Semua orang bersetuju kecuali Tanaka-san."
+          }
+        },
+        {
+          "text": "{必須|ひっす}‿の {項目|こうもく}‿を {除|のぞ}き、{記入|きにゅう}‿は {任意|にんい}‿です。",
+          "meaning": {
+            "en": "Except for the required items, filling in is optional.",
+            "ja": "アンケートの説明です",
+            "ms": "Kecuali butiran yang wajib, pengisian adalah pilihan."
+          }
+        },
+        {
+          "text": "{年末|ねんまつ}‿を {除|のぞ}く {毎週|まいしゅう} {金曜|きんよう}‿に、{会|かい}‿を {開催|かいさい}します。",
+          "meaning": {
+            "en": "The meeting is held every Friday except at the end of the year.",
+            "ja": "参加者を募集しています",
+            "ms": "Perjumpaan diadakan setiap Jumaat kecuali hujung tahun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f06",
+      "pattern": "___に {基|もと}づいて、",
+      "sentences": [
+        {
+          "text": "この {報告|ほうこく}‿は、{統計|とうけい}‿に {基|もと}づいて {書|か}かれて います。",
+          "meaning": {
+            "en": "This report is written on the basis of statistics.",
+            "ja": "数字の信頼について聞かれました",
+            "ms": "Laporan ini ditulis berdasarkan statistik."
+          }
+        },
+        {
+          "text": "{規則|きそく}‿に {基|もと}づき、{使用|しよう}‿を {禁止|きんし}します。",
+          "meaning": {
+            "en": "Under the rules, use is prohibited.",
+            "ja": "マンションの管理人のお知らせです",
+            "ms": "Berdasarkan peraturan, penggunaan dilarang."
+          }
+        },
+        {
+          "text": "アンケート‿の {結果|けっか}‿に {基|もと}づいて、メニュー‿を {変|か}えました。",
+          "meaning": {
+            "en": "We changed the menu on the basis of the survey results.",
+            "ja": "社員食堂の変化です",
+            "ms": "Kami menukar menu berdasarkan keputusan tinjauan."
+          }
+        },
+        {
+          "text": "{事実|じじつ}‿に {基|もと}づいた {映画|えいが}‿なので、とても {怖|こわ}い‿です。",
+          "meaning": {
+            "en": "The film is based on facts, so it's very scary.",
+            "ja": "友だちに映画の話をします",
+            "ms": "Filem ini berdasarkan kisah benar, jadi sangat menakutkan."
+          }
+        },
+        {
+          "text": "{経験|けいけん}‿だけに {基|もと}づいて {判断|はんだん}する‿のは {危険|きけん}‿だ。",
+          "meaning": {
+            "en": "It is dangerous to judge on experience alone.",
+            "ja": "上司が若い社員に言います",
+            "ms": "Bahaya membuat keputusan berdasarkan pengalaman sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f07",
+      "pattern": "___の うち、___{分|ぶん}の ___",
+      "sentences": [
+        {
+          "text": "{回答|かいとう}した {人|ひと}‿の うち、{三|さん}{分|ぶん}の {一|いち}‿が {男性|だんせい}‿でした。",
+          "meaning": {
+            "en": "Of those who replied, one third were men.",
+            "ja": "アンケートの結果を説明します",
+            "ms": "Daripada yang menjawab, satu pertiga ialah lelaki."
+          }
+        },
+        {
+          "text": "{社員|しゃいん} {100人|ひゃくにん}‿の うち、{60人|ろくじゅうにん}‿が {電車|でんしゃ}‿で {通勤|つうきん}して います。",
+          "meaning": {
+            "en": "Of the hundred employees, sixty commute by train.",
+            "ja": "会社の調査の数字です",
+            "ms": "Daripada seratus pekerja, enam puluh berulang-alik dengan tren."
+          }
+        },
+        {
+          "text": "{一日|いちにち}‿の うち、{何|なん}{時間|じかん} スマホ‿を {使|つか}います‿か。",
+          "meaning": {
+            "en": "How many hours of the day do you use your phone?",
+            "ja": "健康についての質問です",
+            "ms": "Berapa jam sehari awak menggunakan telefon?"
+          }
+        },
+        {
+          "text": "{参加者|さんかしゃ}‿の {四|よん}{分|ぶん}の {三|さん}‿が、「{役立|やくだ}った」と {答|こた}えた。",
+          "meaning": {
+            "en": "Three quarters of the participants answered that it was useful.",
+            "ja": "研修の後の報告です",
+            "ms": "Tiga suku peserta menjawab ia berguna."
+          }
+        },
+        {
+          "text": "{応募者|おうぼしゃ}‿の うち、{合格|ごうかく}する‿のは わずか {五|ご}{分|ぶん}の {一|いち}‿です。",
+          "meaning": {
+            "en": "Of those who apply, only one fifth pass.",
+            "ja": "難しい試験の話です",
+            "ms": "Daripada pemohon, hanya satu perlima yang lulus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c33-f08",
+      "pattern": "___ものと します。___ ことと します。",
+      "sentences": [
+        {
+          "text": "{参加|さんか}{費|ひ}‿は、{当日|とうじつ} {支払|しはら}う‿ものと します。",
+          "meaning": {
+            "en": "The fee shall be paid on the day.",
+            "ja": "会の規則の文です",
+            "ms": "Yuran penyertaan hendaklah dibayar pada hari berkenaan."
+          }
+        },
+        {
+          "text": "{提出|ていしゅつ}された {書類|しょるい}‿は、{返|かえ}さない‿ものと します。",
+          "meaning": {
+            "en": "Documents submitted shall not be returned.",
+            "ja": "応募の決まりです",
+            "ms": "Dokumen yang diserahkan tidak akan dipulangkan."
+          }
+        },
+        {
+          "text": "{次回|じかい}‿の {会議|かいぎ}‿は、{本社|ほんしゃ}‿で {行|おこな}う こと‿と します。",
+          "meaning": {
+            "en": "The next meeting is to be held at head office.",
+            "ja": "会議の最後に決めました",
+            "ms": "Mesyuarat seterusnya akan diadakan di ibu pejabat."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の {応募|おうぼ}‿には、{親|おや}‿の {許可|きょか}‿が {必要|ひつよう}‿であるものと します。",
+          "meaning": {
+            "en": "Applications from children shall require a parent's permission.",
+            "ja": "大会の規則の文です",
+            "ms": "Permohonan kanak-kanak hendaklah mendapat izin ibu bapa."
+          }
+        },
+        {
+          "text": "{来年|らいねん}{度|ど}‿から、{会議|かいぎ}‿の {回数|かいすう}‿を {減|へ}らす こと‿と します。",
+          "meaning": {
+            "en": "From next fiscal year, the number of meetings is to be reduced.",
+            "ja": "会社の新しい決まりです",
+            "ms": "Mulai tahun kewangan depan, bilangan mesyuarat akan dikurangkan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Before the report goes out",
+      "ja": "報告書を出す前に",
+      "ms": "Sebelum laporan dihantar"
+    },
+    "lines": [
+      {
+        "id": "ja-c33-s01",
+        "speaker": "{部長|ぶちょう}",
+        "text": "アミンさん、{調査|ちょうさ}‿の {報告書|ほうこくしょ}‿は、いつ できます‿か。",
+        "meaning": {
+          "en": "Amin-san, when will the survey report be ready?",
+          "ms": "Amin-san, bila laporan tinjauan akan siap?"
+        }
+      },
+      {
+        "id": "ja-c33-s02",
+        "speaker": "アミン",
+        "text": "{最後|さいご}‿の データ‿が {届|とど}き‿{次第|しだい}、すぐ‿に {完成|かんせい}します。",
+        "meaning": {
+          "en": "It will be finished as soon as the last data arrive.",
+          "ms": "Sebaik sahaja data terakhir tiba, ia akan siap dengan segera."
+        },
+        "wrong": [
+          {
+            "text": "{最後|さいご}‿の データ‿が {届|とど}く‿{次第|しだい}、すぐ‿に {完成|かんせい}します。",
+            "why": {
+              "en": "{次第|しだい} goes on the ます stem: {届|とど}き{次第|しだい}.",
+              "ja": "「届きます」の「届き」に付けます。",
+              "ms": "{次第|しだい} pada pangkal ます: {届|とど}き{次第|しだい}."
+            }
+          },
+          {
+            "text": "{最後|さいご}‿の データ‿が {届|とど}き‿{次第|しだい}、{昨日|きのう} {完成|かんせい}しました。",
+            "why": {
+              "en": "After {次第|しだい} comes something still to be done.",
+              "ja": "「次第」の後ろは、これからすることです。",
+              "ms": "Selepas {次第|しだい} ialah sesuatu yang belum dibuat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s03",
+        "speaker": "{部長|ぶちょう}",
+        "text": "{今|いま}、どのぐらい {集|あつ}まって います‿か。",
+        "meaning": {
+          "en": "How much has come in so far?",
+          "ms": "Setakat ini, berapa banyak yang sudah terkumpul?"
+        },
+        "wrong": [
+          {
+            "text": "{今|いま}、どのぐらい {解散|かいさん}して います‿か。",
+            "why": {
+              "en": "{解散|かいさん} is when a group breaks up.",
+              "ja": "「解散」は、集まった人が帰ることです。",
+              "ms": "{解散|かいさん} bermaksud bersurai."
+            }
+          },
+          {
+            "text": "{今|いま}、いくら {払|はら}って います‿か。",
+            "why": {
+              "en": "He asks about data, not money.",
+              "ja": "お金の話ではありません。",
+              "ms": "Dia bertanya tentang data, bukan wang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s04",
+        "speaker": "アミン",
+        "text": "{大阪|おおさか}{支店|してん}‿を {除|のぞ}いて、{全部|ぜんぶ} {揃|そろ}いました。{回答|かいとう}{者|しゃ}‿は、{約|やく} {800人|はっぴゃくにん}‿です。",
+        "meaning": {
+          "en": "Everything is in except from the Osaka branch. There are about eight hundred replies.",
+          "ms": "Semuanya sudah lengkap kecuali dari cawangan Osaka. Ada kira-kira lapan ratus jawapan."
+        },
+        "wrong": [
+          {
+            "text": "{大阪|おおさか}{支店|してん}‿に つき、{全部|ぜんぶ} {揃|そろ}いました。",
+            "why": {
+              "en": "につき gives a reason; here one branch is missing.",
+              "ja": "「につき」は理由です。ここは「を除いて」です。",
+              "ms": "につき memberi sebab; di sini satu cawangan belum ada: を {除|のぞ}いて."
+            }
+          },
+          {
+            "text": "{大阪|おおさか}{支店|してん}‿を {除|のぞ}いて、{大阪|おおさか}{支店|してん}‿が {揃|そろ}いました。",
+            "why": {
+              "en": "The one left out can't be the one that came.",
+              "ja": "除いた支店が揃うのは、おかしいです。",
+              "ms": "Yang dikecualikan tidak mungkin yang lengkap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s05",
+        "speaker": "{部長|ぶちょう}",
+        "text": "{800人|はっぴゃくにん}‿の うち、{新|あたら}しい サービス‿を いい‿と {思|おも}って いる {人|ひと}‿は？",
+        "meaning": {
+          "en": "And of those eight hundred, how many think well of the new service?",
+          "ms": "Dan daripada lapan ratus itu, berapa yang menganggap perkhidmatan baharu itu bagus?"
+        },
+        "wrong": [
+          {
+            "text": "{800人|はっぴゃくにん}‿の {際|さい}、いい‿と {思|おも}って いる {人|ひと}‿は？",
+            "why": {
+              "en": "{際|さい} is “when”; a share takes の うち.",
+              "ja": "「際」は「とき」です。割合は「のうち」です。",
+              "ms": "{際|さい} bermaksud “semasa”; bahagian: の うち."
+            }
+          },
+          {
+            "text": "{800人|はっぴゃくにん}‿に {達|たっ}し‿{次第|しだい}、いい‿と {思|おも}って いる {人|ひと}‿は？",
+            "why": {
+              "en": "“As soon as” does not ask for a share.",
+              "ja": "「次第」では、割合を聞けません。",
+              "ms": "“Sebaik sahaja” tidak bertanya tentang bahagian."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s06",
+        "speaker": "アミン",
+        "text": "{三|さん}{分|ぶん}の {二|に}‿です。{前年|ぜんねん}‿を {大幅|おおはば}‿に {上回|うわまわ}りました。",
+        "meaning": {
+          "en": "Two thirds. That's well above the previous year.",
+          "ms": "Dua pertiga. Itu jauh melebihi tahun sebelumnya."
+        },
+        "wrong": [
+          {
+            "text": "{三|さん}{分|ぶん}の {二|に}‿です。{前年|ぜんねん}‿を {大幅|おおはば}‿に {下回|したまわ}りました。うれしい‿です。",
+            "why": {
+              "en": "{下回|したまわ}ります is a fall: not good news here.",
+              "ja": "「下回ります」は、少なくなることです。",
+              "ms": "{下回|したまわ}ります bermaksud berkurang: bukan berita baik."
+            }
+          },
+          {
+            "text": "{二|に}{分|ぶん}の {三|さん}‿です。",
+            "why": {
+              "en": "The whole comes first: {三|さん}{分|ぶん}の {二|に}.",
+              "ja": "全体を先に言います：三分の二。",
+              "ms": "Keseluruhan disebut dahulu: {三|さん}{分|ぶん}の {二|に}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s07",
+        "speaker": "{部長|ぶちょう}",
+        "text": "いい‿ですね。でも、{数字|すうじ}‿に {基|もと}づいて、{悪|わる}い {点|てん}‿も {書|か}いて ください。",
+        "meaning": {
+          "en": "Good. But write the weak points too, based on the figures.",
+          "ms": "Bagus. Tetapi tulis juga kelemahannya, berdasarkan angka."
+        },
+        "wrong": [
+          {
+            "text": "いい‿ですね。{悪|わる}い {点|てん}‿は、だれ‿にも {見|み}せないで ください。",
+            "why": {
+              "en": "An honest report shows them.",
+              "ja": "正しい報告には、悪い点も書きます。",
+              "ms": "Laporan yang jujur menunjukkannya."
+            }
+          },
+          {
+            "text": "いい‿ですね。{数字|すうじ}‿に あたって、{悪|わる}い {点|てん}‿も {書|か}いて ください。",
+            "why": {
+              "en": "にあたって is for a start or an occasion.",
+              "ja": "「にあたって」は、始めるときのことばです。",
+              "ms": "にあたって untuk permulaan sesuatu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s08",
+        "speaker": "アミン",
+        "text": "わかりました。{提出|ていしゅつ}‿の {際|さい}に、グラフ‿も {添|そ}えます。",
+        "meaning": {
+          "en": "Understood. I'll add charts when I hand it in.",
+          "ms": "Baik. Semasa menyerahkannya, saya akan lampirkan graf juga."
+        },
+        "wrong": [
+          {
+            "text": "わかりました。{提出|ていしゅつ}‿の {際|さい}に、グラフ‿は {禁|きん}じます。",
+            "why": {
+              "en": "{禁|きん}じます forbids; he offers to add them.",
+              "ja": "「禁じます」は「してはいけない」という意味です。",
+              "ms": "{禁|きん}じます bermaksud melarang."
+            }
+          },
+          {
+            "text": "わかりました。{提出|ていしゅつ}‿に {除|のぞ}いて、グラフ‿も {添|そ}えます。",
+            "why": {
+              "en": "“When handing in” is {提出|ていしゅつ}の {際|さい}に.",
+              "ja": "「出すとき」は「提出の際に」です。",
+              "ms": "“Semasa menyerahkan”: {提出|ていしゅつ}の {際|さい}に."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c33-s09",
+        "speaker": "{部長|ぶちょう}",
+        "text": "では、{来週|らいしゅう} {金曜|きんよう}‿の {会議|かいぎ}‿で {報告|ほうこく}する こと‿と します。",
+        "meaning": {
+          "en": "Then we'll have it reported at next Friday's meeting.",
+          "ms": "Kalau begitu, laporan akan dibentangkan pada mesyuarat Jumaat depan."
+        },
+        "wrong": [
+          {
+            "text": "では、{先週|せんしゅう} {金曜|きんよう}‿の {会議|かいぎ}‿で {報告|ほうこく}する こと‿と します。",
+            "why": {
+              "en": "{先週|せんしゅう} is over.",
+              "ja": "「先週」は、もう終わりました。",
+              "ms": "{先週|せんしゅう} sudah berlalu."
+            }
+          },
+          {
+            "text": "では、{来週|らいしゅう} {金曜|きんよう}‿の {会議|かいぎ}‿で {報告|ほうこく}しない はず‿でした。",
+            "why": {
+              "en": "That sounds as if the plan went wrong.",
+              "ja": "予定がだめになったという意味です。",
+              "ms": "Itu bermaksud rancangan gagal."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c33-001",
+      "ja-c33-002",
+      "ja-c33-003",
+      "ja-c33-004",
+      "ja-c33-005",
+      "ja-c33-006",
+      "ja-c33-008",
+      "ja-c33-010",
+      "ja-c33-011",
+      "ja-c33-014",
+      "ja-c33-017",
+      "ja-c33-018",
+      "ja-c33-020",
+      "ja-c33-021",
+      "ja-c33-022",
+      "ja-c33-026",
+      "ja-c33-031",
+      "ja-c33-034",
+      "ja-c33-035",
+      "ja-c33-036",
+      "ja-c33-039",
+      "ja-c33-041",
+      "ja-c33-045",
+      "ja-c33-046",
+      "ja-c33-047",
+      "ja-c33-049",
+      "ja-c33-051",
+      "ja-c33-056",
+      "ja-c33-057",
+      "ja-c33-058",
+      "ja-c33-059",
+      "ja-c33-061",
+      "ja-c33-066",
+      "ja-c33-067",
+      "ja-c33-068",
+      "ja-c33-071",
+      "ja-c33-072",
+      "ja-c33-073",
+      "ja-c33-075",
+      "ja-c33-085",
+      "ja-c33-086",
+      "ja-c33-087",
+      "ja-c33-088",
+      "ja-c33-089",
+      "ja-c33-097",
+      "ja-c33-098",
+      "ja-c33-100",
+      "ja-c33-101",
+      "ja-c33-103",
+      "ja-c33-105",
+      "ja-c33-107",
+      "ja-c33-108",
+      "ja-c33-111",
+      "ja-c33-113",
+      "ja-c33-114",
+      "ja-c33-115",
+      "ja-c33-116",
+      "ja-c33-117",
+      "ja-c33-118",
+      "ja-c33-119",
+      "ja-c33-120",
+      "ja-c33-121",
+      "ja-c33-122"
+    ],
+    "patterns": [
+      "ja-c33-f01",
+      "ja-c33-f02",
+      "ja-c33-f04",
+      "ja-c33-f05",
+      "ja-c33-f06",
+      "ja-c33-f07"
+    ]
+  }
+}

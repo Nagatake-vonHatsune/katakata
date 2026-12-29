@@ -1,0 +1,1340 @@
+{
+ "slip_words": [
+  "{確認|かくにん}する",
+  "{確認|かくにん}して",
+  "{相談|そうだん}する",
+  "{相談|そうだん}して",
+  "{読|よ}む",
+  "{聞|き}く",
+  "{契約|けいやく}して",
+  "{約束|やくそく}して",
+  "{守|まも}る",
+  "{話|はな}す",
+  "{出|だ}し"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c34",
+ "chapter": 34,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "⚖️",
+ "title": {
+  "text": "{契約|けいやく}と ルール",
+  "meaning": {
+   "en": "Depending on, only for and regardless, since you signed, and signing only after you've read",
+   "ja": "「に応じて」「に限り」「を問わず」「以上は」「た上で」",
+   "ms": "Mengikut, hanya untuk dan tanpa mengira, memandangkan sudah bersetuju, dan menandatangani setelah membaca"
+  }
+ },
+ "slips": {
+  "vary": {
+   "en": "It changes with something: に {応|おう}じて.",
+   "ja": "それによって変わるときは「に応じて」です。",
+   "ms": "Berubah mengikut sesuatu: に {応|おう}じて."
+  },
+  "only": {
+   "en": "For this one alone: に {限|かぎ}り.",
+   "ja": "それだけのときは「に限り」です。",
+   "ms": "Hanya untuk ini: に {限|かぎ}り."
+  },
+  "any": {
+   "en": "It makes no difference: を {問|と}わず.",
+   "ja": "どれでも同じときは「を問わず」です。",
+   "ms": "Tidak ada beza: を {問|と}わず."
+  },
+  "against": {
+   "en": "Breaking a rule or a hope: に {反|はん}して.",
+   "ja": "決まりや希望と反対のときは「に反して」です。",
+   "ms": "Melanggar peraturan atau harapan: に {反|はん}して."
+  },
+  "except": {
+   "en": "Only that case is different: {場合|ばあい}を {除|のぞ}き.",
+   "ja": "その場合だけ別のときは「場合を除き」です。",
+   "ms": "Hanya kes itu berbeza: {場合|ばあい}を {除|のぞ}き."
+  },
+  "since": {
+   "en": "Since it is so, you must: the plain form and {以上|いじょう}は.",
+   "ja": "そうなのだから当然、というときは「以上は」です。",
+   "ms": "Memandangkan begitu, mesti: bentuk biasa dan {以上|いじょう}は."
+  },
+  "after": {
+   "en": "First this, and only then that: the た form and {上|うえ}で.",
+   "ja": "まずこれをして、それから、というときは「た上で」です。",
+   "ms": "Ini dahulu, barulah itu: bentuk た dan {上|うえ}で."
+  },
+  "form": {
+   "en": "Look at the form before the gap.",
+   "ja": "前の形を見ます。",
+   "ms": "Lihat bentuk sebelum tempat kosong."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{経験|けいけん}に {応|おう}じて、{本人|ほんにん}に {限|かぎ}り、{男女|だんじょ}を {問|と}わず",
+   "about": {
+    "en": "It depends, only for, regardless",
+    "ja": "「に応じて」「に限り」「を問わず」",
+    "ms": "Bergantung, hanya untuk, tanpa mengira"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{時間|じかん} → {時間|じかん}に {応|おう}じて ・ {本人|ほんにん} → {本人|ほんにん}に {限|かぎ}り ・ {経験|けいけん} → {経験|けいけん}を {問|と}わず ・ {契約|けいやく} → {契約|けいやく}に {反|はん}して",
+   "example": 0,
+   "notes": [
+    {
+     "en": "These small phrases decide who gets what. In a contract, look for them first.",
+     "ja": "だれが何をもらえるかを決めることばです。契約書では、まずここを見ます。",
+     "ms": "Frasa kecil ini menentukan siapa mendapat apa. Dalam kontrak, cari dahulu."
+    },
+    {
+     "en": "を {問|と}わず often follows a pair: {男女|だんじょ}, {昼夜|ちゅうや}, {経験|けいけん}の ある なし.",
+     "ja": "「を問わず」は「男女」「昼夜」などの後によく使います。",
+     "ms": "を {問|と}わず sering mengikut pasangan: {男女|だんじょ}, {昼夜|ちゅうや}."
+    }
+   ],
+   "decoys": [
+    "から",
+    "ので"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{働|はたら}いた {時間|じかん}‿",
+      "に {応|おう}じて",
+      "、お{金|かね}‿を {払|はら}います。"
+     ],
+     "meaning": {
+      "en": "We pay according to the hours worked.",
+      "ja": "給料の説明です",
+      "ms": "Kami membayar mengikut jam bekerja."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "vary"
+      ],
+      [
+       "に {反|はん}して",
+       "vary"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会員|かいいん}‿",
+      "に {限|かぎ}り",
+      "、{入|い}れます。"
+     ],
+     "meaning": {
+      "en": "Members only may enter.",
+      "ja": "ドアに書いてあります",
+      "ms": "Hanya ahli boleh masuk."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "only"
+      ],
+      [
+       "に {反|はん}して",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年齢|ねんれい}‿",
+      "を {問|と}わず",
+      "、{応募|おうぼ}できます。"
+     ],
+     "meaning": {
+      "en": "You can apply whatever your age.",
+      "ja": "仕事の広告です",
+      "ms": "Anda boleh memohon tanpa mengira umur."
+     },
+     "wrong": [
+      [
+       "に {限|かぎ}り",
+       "any"
+      ],
+      [
+       "に {反|はん}して",
+       "any"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{規則|きそく}‿",
+      "に {反|はん}した",
+      " {人|ひと}‿には、{罰|ばつ}‿が あります。"
+     ],
+     "meaning": {
+      "en": "Anyone who breaks the rules is punished.",
+      "ja": "学校の決まりです",
+      "ms": "Sesiapa yang melanggar peraturan akan dihukum."
+     },
+     "wrong": [
+      [
+       "に {応|おう}じた",
+       "against"
+      ],
+      [
+       "に {限|かぎ}った",
+       "against"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本日|ほんじつ}‿",
+      "に {限|かぎ}り",
+      "、{半額|はんがく}‿です。"
+     ],
+     "meaning": {
+      "en": "Half price today only.",
+      "ja": "明日は、ふつうの値段です",
+      "ms": "Separuh harga hari ini sahaja."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "only"
+      ],
+      [
+       "に {反|はん}して",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{収入|しゅうにゅう}‿",
+      "に {応|おう}じて",
+      "、{税金|ぜいきん}‿が {変|か}わる。"
+     ],
+     "meaning": {
+      "en": "Tax varies with income.",
+      "ja": "税金のしくみの説明です",
+      "ms": "Cukai berubah mengikut pendapatan."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "vary"
+      ],
+      [
+       "に {限|かぎ}り",
+       "vary"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昼夜|ちゅうや}‿",
+      "を {問|と}わず",
+      "、{店|みせ}‿は {開|あ}いて います。"
+     ],
+     "meaning": {
+      "en": "The shop is open day and night.",
+      "ja": "24時間の店の話です",
+      "ms": "Kedai buka siang dan malam."
+     },
+     "wrong": [
+      [
+       "に {応|おう}じて",
+       "any"
+      ],
+      [
+       "に {反|はん}して",
+       "any"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{約束|やくそく}‿",
+      "に {反|はん}して",
+      "、{相手|あいて}‿は {来|こ}なかった。"
+     ],
+     "meaning": {
+      "en": "Contrary to the promise, they didn't come.",
+      "ja": "一時間、駅で待ちました",
+      "ms": "Bertentangan dengan janji, dia tidak datang."
+     },
+     "wrong": [
+      [
+       "に {応|おう}じて",
+       "against"
+      ],
+      [
+       "に {限|かぎ}り",
+       "against"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人数|にんずう}‿",
+      "に {応|おう}じて",
+      "、{部屋|へや}‿を {用意|ようい}します。"
+     ],
+     "meaning": {
+      "en": "We'll prepare a room to suit the number of people.",
+      "ja": "会場の人が言います",
+      "ms": "Kami akan menyediakan bilik mengikut bilangan orang."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "vary"
+      ],
+      [
+       "に {反|はん}して",
+       "vary"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{初|はじ}めて‿の {方|かた}‿",
+      "に {限|かぎ}り",
+      "、{無料|むりょう}‿です。"
+     ],
+     "meaning": {
+      "en": "Free for first-timers only.",
+      "ja": "二回目からは、お金がかかります",
+      "ms": "Percuma untuk kali pertama sahaja."
+     },
+     "wrong": [
+      [
+       "を {問|と}わず",
+       "only"
+      ],
+      [
+       "に {応|おう}じて",
+       "only"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{国籍|こくせき}‿",
+      "を {問|と}わず",
+      "、だれでも {使|つか}えます。"
+     ],
+     "meaning": {
+      "en": "Anyone can use it, whatever their nationality.",
+      "ja": "図書館の案内です",
+      "ms": "Sesiapa sahaja boleh menggunakannya, tanpa mengira kewarganegaraan."
+     },
+     "wrong": [
+      [
+       "に {限|かぎ}り",
+       "any"
+      ],
+      [
+       "に {反|はん}して",
+       "any"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{予想|よそう}‿",
+      "に {反|はん}して",
+      "、{試験|しけん}‿は {簡単|かんたん}‿だった。"
+     ],
+     "meaning": {
+      "en": "Contrary to what I expected, the exam was easy.",
+      "ja": "難しいと思っていました",
+      "ms": "Di luar jangkaan, peperiksaan itu senang."
+     },
+     "wrong": [
+      [
+       "に {応|おう}じて",
+       "against"
+      ],
+      [
+       "に {限|かぎ}り",
+       "against"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{特別|とくべつ}な {場合|ばあい}を {除|のぞ}き、{契約|けいやく}した {以上|いじょう}は",
+   "about": {
+    "en": "Except when, now that",
+    "ja": "「場合を除き」「以上は」",
+    "ms": "Kecuali jika, memandangkan"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{緊急|きんきゅう}の {場合|ばあい}を {除|のぞ}き ・ {連絡|れんらく}が ない {場合|ばあい}は ・ {契約|けいやく}した → {契約|けいやく}した {以上|いじょう}は",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{以上|いじょう}は leads to must, should or will: a duty that follows.",
+     "ja": "「以上は」の後ろは、「なければなりません」「べきです」などです。",
+     "ms": "{以上|いじょう}は membawa kepada mesti, patut atau akan: satu kewajipan."
+    },
+    {
+     "en": "{以上|いじょう} with a number is a different word: {3人|さんにん}{以上|いじょう}, three or more.",
+     "ja": "数字の「3人以上」は、ちがう意味です。",
+     "ms": "{以上|いじょう} dengan nombor ialah perkataan lain: {3人|さんにん}{以上|いじょう}, tiga orang atau lebih."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{約束|やくそく}した ",
+      "{以上|いじょう}‿は",
+      "、{守|まも}って ください。"
+     ],
+     "meaning": {
+      "en": "Since you promised, please keep your word.",
+      "ja": "約束を忘れそうな人に言います",
+      "ms": "Memandangkan awak sudah berjanji, tolong tepati."
+     },
+     "wrong": [
+      [
+       "うえに",
+       "since"
+      ],
+      [
+       "ほどは",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{緊急|きんきゅう}‿の ",
+      "{場合|ばあい}を {除|のぞ}き",
+      "、{使|つか}わないで ください。"
+     ],
+     "meaning": {
+      "en": "Do not use except in an emergency.",
+      "ja": "赤いボタンの下に書いてあります",
+      "ms": "Jangan gunakan kecuali semasa kecemasan."
+     },
+     "wrong": [
+      [
+       "{場合|ばあい}‿に {限|かぎ}らず",
+       "except"
+      ],
+      [
+       "{場合|ばあい}‿に {応|おう}じ",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{契約|けいやく}した",
+      " {以上|いじょう}‿は、お{金|かね}‿を {払|はら}う {義務|ぎむ}‿が ある。"
+     ],
+     "meaning": {
+      "en": "Having signed, you have a duty to pay.",
+      "ja": "払いたくないと言う人に答えます",
+      "ms": "Setelah membuat kontrak, anda wajib membayar."
+     },
+     "wrong": [
+      [
+       "{契約|けいやく}して",
+       "form"
+      ],
+      [
+       "{契約|けいやく}‿の",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{返事|へんじ}‿が ",
+      "ない",
+      " {場合|ばあい}‿は、もう {一度|いちど} {連絡|れんらく}します。"
+     ],
+     "meaning": {
+      "en": "If there's no reply, I'll contact them again.",
+      "ja": "三日前に、メールを送りました",
+      "ms": "Jika tiada balasan, saya akan menghubungi sekali lagi."
+     },
+     "wrong": [
+      [
+       "なくて",
+       "form"
+      ],
+      [
+       "なければ",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{働|はたら}く ",
+      "{以上|いじょう}‿は",
+      "、{責任|せきにん}‿が あります。"
+     ],
+     "meaning": {
+      "en": "If you work, you have responsibilities.",
+      "ja": "新人の研修での話です",
+      "ms": "Jika anda bekerja, anda ada tanggungjawab."
+     },
+     "wrong": [
+      [
+       "ほどは",
+       "since"
+      ],
+      [
+       "うえに",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿の ",
+      "{場合|ばあい}を {除|のぞ}き",
+      "、{外|そと}‿で {行|おこな}います。"
+     ],
+     "meaning": {
+      "en": "It will be held outdoors unless it rains.",
+      "ja": "会の場所の説明です",
+      "ms": "Ia diadakan di luar kecuali jika hujan."
+     },
+     "wrong": [
+      [
+       "{場合|ばあい}‿に {応|おう}じ",
+       "except"
+      ],
+      [
+       "{場合|ばあい}‿に {反|はん}し",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{引|ひ}き{受|う}けた ",
+      "{以上|いじょう}‿は",
+      "、{最後|さいご}‿まで やります。"
+     ],
+     "meaning": {
+      "en": "Since I've taken it on, I'll do it to the end.",
+      "ja": "大変な仕事を頼まれました",
+      "ms": "Memandangkan saya sudah menerimanya, saya akan buat hingga selesai."
+     },
+     "wrong": [
+      [
+       "うえに",
+       "since"
+      ],
+      [
+       "ほどは",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{間|ま}に{合|あ}わない ",
+      "{場合|ばあい}‿は",
+      "、{電話|でんわ}して ください。"
+     ],
+     "meaning": {
+      "en": "If you can't make it in time, please call.",
+      "ja": "会う時間を決めています",
+      "ms": "Jika tidak sempat, sila telefon."
+     },
+     "wrong": [
+      [
+       "{以上|いじょう}‿は",
+       "since"
+      ],
+      [
+       "{上|うえ}‿では",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{証拠|しょうこ}‿が ない ",
+      "{以上|いじょう}",
+      "、{何|なに}‿も {言|い}えません。"
+     ],
+     "meaning": {
+      "en": "Without proof, I can't say anything.",
+      "ja": "弁護士が慎重に答えます",
+      "ms": "Selagi tiada bukti, saya tidak boleh berkata apa-apa."
+     },
+     "wrong": [
+      [
+       "まま",
+       "since"
+      ],
+      [
+       "うち",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{病気|びょうき}‿の ",
+      "{場合|ばあい}を {除|のぞ}き",
+      "、{欠席|けっせき}‿は {認|みと}めません。"
+     ],
+     "meaning": {
+      "en": "Absence is not allowed except for illness.",
+      "ja": "大学の授業の決まりです",
+      "ms": "Ketidakhadiran tidak dibenarkan kecuali kerana sakit."
+     },
+     "wrong": [
+      [
+       "{場合|ばあい}‿に {限|かぎ}らず",
+       "except"
+      ],
+      [
+       "{場合|ばあい}‿に {応|おう}じ",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{親|おや}‿で ある ",
+      "{以上|いじょう}",
+      "、{子|こ}ども‿を {守|まも}りたい。"
+     ],
+     "meaning": {
+      "en": "As a parent, I want to protect my child.",
+      "ja": "学校の会議での意見です",
+      "ms": "Sebagai ibu bapa, saya mahu melindungi anak saya."
+     },
+     "wrong": [
+      [
+       "まま",
+       "since"
+      ],
+      [
+       "うち",
+       "since"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{払|はら}えない ",
+      "{場合|ばあい}‿は",
+      "、{早|はや}めに {相談|そうだん}して ください。"
+     ],
+     "meaning": {
+      "en": "If you can't pay, please come and talk early.",
+      "ja": "大家さんの手紙です",
+      "ms": "Jika tidak mampu membayar, sila berbincang awal."
+     },
+     "wrong": [
+      [
+       "{以上|いじょう}‿は",
+       "since"
+      ],
+      [
+       "{上|うえ}‿では",
+       "after"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{確認|かくにん}した {上|うえ}で、{署名|しょめい}します。",
+   "about": {
+    "en": "First check, then sign; must and must not",
+    "ja": "「た上で」と、規則のことば",
+    "ms": "Semak dahulu, kemudian tandatangan; mesti dan tidak boleh"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{確認|かくにん}します → {確認|かくにん}した {上|うえ}で ・ {出|だ}す → {出|だ}しては ならない ・ {守|まも}ります → {守|まも}らねば ならない",
+   "example": 0,
+   "notes": [
+    {
+     "en": "た {上|うえ}で makes the first step a condition for the second. て, and から only put them in order.",
+     "ja": "「た上で」は、前のことが必要だという意味です。「てから」は、順番だけです。",
+     "ms": "た {上|うえ}で menjadikan langkah pertama syarat untuk yang kedua. てから hanya menyatakan urutan."
+    },
+    {
+     "en": "ては ならない and ねば ならない are for rules and speeches. In talk: ては いけません, なければ なりません.",
+     "ja": "「てはならない」「ねばならない」は規則やスピーチのことばです。",
+     "ms": "ては ならない dan ねば ならない untuk peraturan dan ucapan. Dalam perbualan: ては いけません, なければ なりません."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{内容|ないよう}‿を ",
+      "{確認|かくにん}した",
+      " {上|うえ}‿で、{署名|しょめい}します。"
+     ],
+     "meaning": {
+      "en": "I'll sign after checking the contents.",
+      "ja": "契約書をもらいました",
+      "ms": "Saya akan tandatangan setelah menyemak kandungannya."
+     },
+     "wrong": [
+      [
+       "{確認|かくにん}する",
+       "after"
+      ],
+      [
+       "{確認|かくにん}して",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿と ",
+      "{相談|そうだん}した",
+      " {上|うえ}‿で、{決|き}めます。"
+     ],
+     "meaning": {
+      "en": "I'll decide after talking with my family.",
+      "ja": "大きい買い物の話です",
+      "ms": "Saya akan membuat keputusan setelah berbincang dengan keluarga."
+     },
+     "wrong": [
+      [
+       "{相談|そうだん}する",
+       "after"
+      ],
+      [
+       "{相談|そうだん}して",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{秘密|ひみつ}‿を {外|そと}‿で ",
+      "{話|はな}して‿は",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "You must not talk about secrets outside.",
+      "ja": "会社の規則です",
+      "ms": "Rahsia tidak boleh dibincangkan di luar."
+     },
+     "wrong": [
+      [
+       "{話|はな}して‿も",
+       "form"
+      ],
+      [
+       "{話|はな}す",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{法律|ほうりつ}‿は ",
+      "{守|まも}らねば",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "The law must be obeyed.",
+      "ja": "スピーチの一文です",
+      "ms": "Undang-undang mesti dipatuhi."
+     },
+     "wrong": [
+      [
+       "{守|まも}り‿ねば",
+       "form"
+      ],
+      [
+       "{守|まも}る‿ねば",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{説明|せつめい}‿を ",
+      "{聞|き}いた",
+      " {上|うえ}‿で、{質問|しつもん}して ください。"
+     ],
+     "meaning": {
+      "en": "Please ask questions after hearing the explanation.",
+      "ja": "会の始めに言われました",
+      "ms": "Sila bertanya setelah mendengar penerangan."
+     },
+     "wrong": [
+      [
+       "{聞|き}く",
+       "after"
+      ],
+      [
+       "{聞|き}いて",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "だれ‿も {差別|さべつ}",
+      "して‿は",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "No one must discriminate.",
+      "ja": "人の権利についての文です",
+      "ms": "Tiada siapa boleh mendiskriminasi."
+     },
+     "wrong": [
+      [
+       "して‿も",
+       "form"
+      ],
+      [
+       "する",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{条件|じょうけん}‿を よく ",
+      "{読|よ}んだ",
+      " {上|うえ}‿で、{申|もう}し{込|こ}んで ください。"
+     ],
+     "meaning": {
+      "en": "Please apply after reading the terms carefully.",
+      "ja": "ホームページの注意です",
+      "ms": "Sila memohon setelah membaca syarat dengan teliti."
+     },
+     "wrong": [
+      [
+       "{読|よ}む",
+       "after"
+      ],
+      [
+       "{読|よ}んで",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{事故|じこ}‿を {忘|わす}れて‿は ",
+      "ならない",
+      "。"
+     ],
+     "meaning": {
+      "en": "We must not forget the accident.",
+      "ja": "十年後のニュースです",
+      "ms": "Kita tidak boleh melupakan kemalangan itu."
+     },
+     "wrong": [
+      [
+       "いい",
+       "form"
+      ],
+      [
+       "ほしい",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{責任|せきにん}‿を ",
+      "{果|は}たさねば",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "We must fulfil our responsibility.",
+      "ja": "社長の強いことばです",
+      "ms": "Kita mesti menunaikan tanggungjawab."
+     },
+     "wrong": [
+      [
+       "{果|は}たし‿ねば",
+       "form"
+      ],
+      [
+       "{果|は}たす‿ねば",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{両方|りょうほう}‿の {意見|いけん}‿を {聞|き}いた ",
+      "{上|うえ}‿で",
+      "、{判断|はんだん}します。"
+     ],
+     "meaning": {
+      "en": "I'll judge after hearing both opinions.",
+      "ja": "もめごとの間に入ります",
+      "ms": "Saya akan membuat keputusan setelah mendengar kedua-dua pendapat."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "after"
+      ],
+      [
+       "まま‿で",
+       "after"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{個人|こじん}‿の {情報|じょうほう}‿を {外|そと}‿に ",
+      "{出|だ}して‿は",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "Personal information must not be let out.",
+      "ja": "新人の研修で習います",
+      "ms": "Maklumat peribadi tidak boleh didedahkan."
+     },
+     "wrong": [
+      [
+       "{出|だ}して‿も",
+       "form"
+      ],
+      [
+       "{出|だ}し",
+       "form"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{値段|ねだん}‿を {比|くら}べた ",
+      "{上|うえ}‿で",
+      "、{買|か}いました。"
+     ],
+     "meaning": {
+      "en": "I bought it after comparing prices.",
+      "ja": "いい買い物をしました",
+      "ms": "Saya membelinya setelah membandingkan harga."
+     },
+     "wrong": [
+      [
+       "{前|まえ}‿に",
+       "after"
+      ],
+      [
+       "まま‿で",
+       "after"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{契約|けいやく}{書|しょ}の {言葉|ことば}",
+   "about": {
+    "en": "The words of a contract",
+    "ja": "契約と法律のことば",
+    "ms": "Kata-kata kontrak dan undang-undang"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{署名|しょめい} ・ {同意|どうい} ・ {請求|せいきゅう} ・ {補償|ほしょう} ・ {解除|かいじょ} ・ {退去|たいきょ} ・ {有利|ゆうり} ⇔ {不利|ふり} ・ {違法|いほう}",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ほしょう is three words: {保証|ほしょう} for goods, {保障|ほしょう} for safety and rights, {補償|ほしょう} for money after a loss.",
+     "ja": "「ほしょう」は三つあります。商品の「保証」、安全や権利の「保障」、損を補う「補償」です。",
+     "ms": "ほしょう ada tiga perkataan: {保証|ほしょう} untuk barangan, {保障|ほしょう} untuk keselamatan dan hak, {補償|ほしょう} untuk wang selepas kerugian."
+    },
+    {
+     "en": "Say {応|おう}じられません, not できません, when you turn down a demand in writing.",
+     "ja": "要求を書いて断るときは「応じられません」と言います。",
+     "ms": "Guna {応|おう}じられません, bukan できません, apabila menolak tuntutan secara bertulis."
+    }
+   ],
+   "decoys": [
+    "に",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "ここ‿に ",
+      "{署名|しょめい}‿",
+      "を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "Please sign here.",
+      "ja": "名前を書いてもらいます",
+      "ms": "Sila tandatangan di sini."
+     },
+     "wrong": [
+      [
+       "{休憩|きゅうけい}",
+       "word"
+      ],
+      [
+       "{退職|たいしょく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You hand over a form.",
+      "ja": "書類を渡します。",
+      "ms": "Anda menyerahkan borang."
+     }
+    },
+    {
+     "gap": [
+      "{条件|じょうけん}‿に ",
+      "{同意|どうい}",
+      "できません。"
+     ],
+     "meaning": {
+      "en": "I can't agree to the terms.",
+      "ja": "契約書を読んで、困りました",
+      "ms": "Saya tidak dapat bersetuju dengan syarat itu."
+     },
+     "wrong": [
+      [
+       "{退去|たいきょ}",
+       "word"
+      ],
+      [
+       "{雇用|こよう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone hands you a one-sided contract.",
+      "ja": "一方的な契約書を渡されました。",
+      "ms": "Seseorang memberi anda kontrak berat sebelah."
+     }
+    },
+    {
+     "gap": [
+      "{壊|こわ}れた {荷物|にもつ}‿の ",
+      "{補償|ほしょう}‿",
+      "を お{願|ねが}いします。"
+     ],
+     "meaning": {
+      "en": "I'd like compensation for my broken luggage.",
+      "ja": "空港の窓口で言います",
+      "ms": "Saya mahu pampasan untuk bagasi saya yang rosak."
+     },
+     "wrong": [
+      [
+       "{休憩|きゅうけい}",
+       "word"
+      ],
+      [
+       "{処分|しょぶん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your suitcase was broken on the flight.",
+      "ja": "飛行機で、スーツケースが壊れました。",
+      "ms": "Beg anda rosak dalam penerbangan."
+     }
+    },
+    {
+     "gap": [
+      "この {契約|けいやく}‿は、{私|わたし}‿に ",
+      "{不利|ふり}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "This contract puts me at a disadvantage.",
+      "ja": "大家さんだけに、いい条件です",
+      "ms": "Kontrak ini merugikan saya."
+     },
+     "wrong": [
+      [
+       "{有利|ゆうり}",
+       "word"
+      ],
+      [
+       "{合法|ごうほう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Every clause helps the landlord.",
+      "ja": "どの条項も、大家さんにいいです。",
+      "ms": "Setiap fasal memihak kepada tuan rumah."
+     }
+    },
+    {
+     "gap": [
+      "{三か月|さんかげつ}‿で {契約|けいやく}‿を ",
+      "{解除|かいじょ}",
+      "しました。"
+     ],
+     "meaning": {
+      "en": "I ended the contract after three months.",
+      "ja": "もう使っていません",
+      "ms": "Saya menamatkan kontrak selepas tiga bulan."
+     },
+     "wrong": [
+      [
+       "{署名|しょめい}",
+       "word"
+      ],
+      [
+       "{雇用|こよう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend asks if you still go to the gym.",
+      "ja": "まだジムに行っているか聞かれました。",
+      "ms": "Kawan bertanya sama ada anda masih pergi ke gim."
+     }
+    },
+    {
+     "gap": [
+      "その {要求|ようきゅう}‿には ",
+      "{応|おう}じられません",
+      "。"
+     ],
+     "meaning": {
+      "en": "We can't meet that demand.",
+      "ja": "はっきり断ります",
+      "ms": "Kami tidak dapat memenuhi tuntutan itu."
+     },
+     "wrong": [
+      [
+       "{雇|やと}えません",
+       "word"
+      ],
+      [
+       "{結|むす}べません",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A customer demands far too much money.",
+      "ja": "客が、とても高いお金を求めています。",
+      "ms": "Pelanggan menuntut wang terlalu banyak."
+     }
+    },
+    {
+     "gap": [
+      "{給料|きゅうりょう}‿を {払|はら}わない‿のは ",
+      "{違法|いほう}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Not paying wages is illegal.",
+      "ja": "困っている友だちに教えます",
+      "ms": "Tidak membayar gaji menyalahi undang-undang."
+     },
+     "wrong": [
+      [
+       "{合法|ごうほう}",
+       "word"
+      ],
+      [
+       "{有利|ゆうり}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend hasn't been paid for two months.",
+      "ja": "友だちが、二か月給料をもらっていません。",
+      "ms": "Kawan tidak dibayar gaji dua bulan."
+     }
+    },
+    {
+     "gap": [
+      "{今月|こんげつ}‿で {部屋|へや}‿を ",
+      "{退去|たいきょ}",
+      "します。"
+     ],
+     "meaning": {
+      "en": "I'm moving out of the flat this month.",
+      "ja": "大家さんに伝えます",
+      "ms": "Saya akan berpindah keluar bulan ini."
+     },
+     "wrong": [
+      [
+       "{雇用|こよう}",
+       "word"
+      ],
+      [
+       "{請求|せいきゅう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You tell your landlord your plans.",
+      "ja": "大家さんに予定を伝えます。",
+      "ms": "Anda memberitahu tuan rumah rancangan anda."
+     }
+    },
+    {
+     "gap": [
+      "お{昼|ひる}‿に {一時間|いちじかん} ",
+      "{休憩|きゅうけい}‿",
+      "が あります。"
+     ],
+     "meaning": {
+      "en": "There's a one-hour break at noon.",
+      "ja": "仕事の時間の説明です",
+      "ms": "Ada rehat sejam pada tengah hari."
+     },
+     "wrong": [
+      [
+       "{請求|せいきゅう}",
+       "word"
+      ],
+      [
+       "{訴訟|そしょう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A new worker asks about the hours.",
+      "ja": "新人が、仕事の時間を聞きます。",
+      "ms": "Pekerja baharu bertanya tentang waktu kerja."
+     }
+    },
+    {
+     "gap": [
+      "{前|まえ}‿の {言葉|ことば}‿を ",
+      "{取|と}り{消|け}します",
+      "。"
+     ],
+     "meaning": {
+      "en": "I take back what I said.",
+      "ja": "まちがったことを言いました",
+      "ms": "Saya menarik balik kata-kata saya."
+     },
+     "wrong": [
+      [
+       "{雇|やと}います",
+       "word"
+      ],
+      [
+       "{結|むす}びます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You said something wrong in a meeting.",
+      "ja": "会議で、まちがったことを言いました。",
+      "ms": "Anda tersilap cakap dalam mesyuarat."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{万一|まんいち}",
+      "、{事故|じこ}‿が {起|お}きた {場合|ばあい}‿は、{電話|でんわ}して ください。"
+     ],
+     "meaning": {
+      "en": "In the unlikely event of an accident, please call.",
+      "ja": "車を貸すときの説明です",
+      "ms": "Sekiranya berlaku kemalangan, sila telefon."
+     },
+     "wrong": [
+      [
+       "{一切|いっさい}",
+       "word"
+      ],
+      [
+       "{原則|げんそく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You lend someone the company car.",
+      "ja": "会社の車を貸します。",
+      "ms": "Anda meminjamkan kereta syarikat."
+     }
+    },
+    {
+     "gap": [
+      "{私|わたし}‿に {責任|せきにん}‿は ",
+      "{一切|いっさい}",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "I bear no responsibility whatsoever.",
+      "ja": "強く言います",
+      "ms": "Saya langsung tidak bertanggungjawab."
+     },
+     "wrong": [
+      [
+       "{万一|まんいち}",
+       "word"
+      ],
+      [
+       "{単|たん}なる",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You are blamed for something you didn't do.",
+      "ja": "していないことで、責められました。",
+      "ms": "Anda dipersalahkan atas sesuatu yang tidak dilakukan."
+     }
+    }
+   ]
+  }
+ ]
+}

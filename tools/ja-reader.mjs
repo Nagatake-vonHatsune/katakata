@@ -41,8 +41,8 @@ export function kanjiNumber(s) {
 }
 /** Numbers in kanji put next to their counter with the wrong sound: {一|いち}{週間|しゅうかん} for いっしゅうかん, {三|さん}{人|ひと} for さんにん. */
 export function wrongCounts(text, counters) {
-  // 何 before a counter is なん: 何人 なんにん, 何度 なんど, 何時間 なんじかん.
-  const what = [...text.matchAll(/\{何\|なに\}\{([^{}|]+)\|[^{}]+\}|\{何\|なん\}\{人\|ひと\}|\{何時\|なんじ\}\{間\|あいだ\}/g)].filter((m) => !m[1] || counters[m[1]]).map((m) => m[0]);
+  // 何 before a counter is なん: 何人 なんにん, 何度 なんど, 何時間 なんじかん; so it is in 何でも and 何だ.
+  const what = [...text.matchAll(/\{何\|なに\}\{([^{}|]+)\|[^{}]+\}|\{何\|なん\}\{人\|ひと\}|\{何時\|なんじ\}\{間\|あいだ\}|\{何\|なに\}(?:でも|だ)/g)].filter((m) => !m[1] || counters[m[1]]).map((m) => m[0]);
   const found = text.matchAll(/((?:\{[一二三四五六七八九十百千]+\|[^{}]+\})+)(\{[^{}|]+\|[^{}]+\}|か\{(?:月|所)\|[^{}]+\})/g);
   return [...what, ...[...found].filter((m) => {
     const c = plainJa(m[2]), by = counters[c];
@@ -144,6 +144,7 @@ export function verbForms(masu, rules) {
     casual: [te + 'る', te + 'た', te + 'ない', ...['', 'う', 'った', 'って', 'います', 'いました'].map((x) => chau + x), toku + 'く', toku + 'いて', nai + 'なきゃ'],
     prohibit: none ? [] : [dict + 'な'],
     join: [stem], // 調査し、 あり、
+    neba: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ねば'],
     zaru: none ? [] : [(kind === 'suru' ? pre + 'せ' : a) + 'ざる'],
     formal: [stem + 'まして', stem + 'ましたら', stem + 'ますれば'],
   };

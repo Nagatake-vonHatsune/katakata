@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{減|へ}る",
+  "{減|へ}った",
+  "{増|ふ}える",
+  "{増|ふ}えた",
+  "できる",
+  "できない",
+  "わかる",
+  "わからない",
+  "{賛成|さんせい}",
+  "{反対|はんたい}"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c36",
+ "chapter": 36,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "⚖️",
+ "title": {
+  "text": "{意見|いけん}を {言|い}う",
+  "meaning": {
+   "en": "Agree first and then turn, supposing, far from it, whichever way, and a gentle way to say what you think",
+   "ja": "「確かに〜が」「としたら」「どころか」「にせよ」「ではないだろうか」",
+   "ms": "Setuju dahulu kemudian beralih, sekiranya, malah sebaliknya, yang mana pun, dan cara lembut memberi pendapat"
+  }
+ },
+ "slips": {
+  "turn": {
+   "en": "Agree first with {確|たし}かに, then turn with が.",
+   "ja": "まず「確かに」で認めて、「が」で自分の意見に変わります。",
+   "ms": "Setuju dahulu dengan {確|たし}かに, kemudian beralih dengan が."
+  },
+  "though": {
+   "en": "True, but there is another side: とはいえ.",
+   "ja": "認めるけれど、違う面もあるときは「とはいえ」です。",
+   "ms": "Benar, tetapi ada sisi lain: とはいえ."
+  },
+  "suppose": {
+   "en": "If we think it that way: としたら, とすれば.",
+   "ja": "そうだと考えてみるときは「としたら」「とすれば」です。",
+   "ms": "Jika kita andaikan begitu: としたら, とすれば."
+  },
+  "far": {
+   "en": "The opposite of what was expected: どころか.",
+   "ja": "思ったことと反対なら「どころか」です。",
+   "ms": "Bertentangan dengan jangkaan: どころか."
+  },
+  "either": {
+   "en": "It is the same either way: にせよ, にしろ.",
+   "ja": "どちらでも同じなら「にせよ」「にしろ」です。",
+   "ms": "Sama sahaja yang mana pun: にせよ, にしろ."
+  },
+  "point": {
+   "en": "In what way: {点|てん}で, {点|てん}から.",
+   "ja": "どんな面についてかを言うときは「点で」「点から」です。",
+   "ms": "Dari segi apa: {点|てん}で, {点|てん}から."
+  },
+  "soft": {
+   "en": "Say your view as a question: では ないだろうか.",
+   "ja": "意見をやわらかく言うときは「ではないだろうか」です。",
+   "ms": "Nyatakan pendapat secara lembut: では ないだろうか."
+  },
+  "notnot": {
+   "en": "Not impossible, up to a point: ない ことは ありません.",
+   "ja": "少しはそうだと言うときは「ないことはありません」です。",
+   "ms": "Sedikit sebanyak begitu: ない ことは ありません."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{確|たし}かに {便利|べんり}だが、{廃止|はいし}するとしたら",
+   "about": {
+    "en": "Agree and turn, although, supposing",
+    "ja": "「確かに〜が」「とはいえ」「としたら」",
+    "ms": "Setuju dan beralih, walaupun, sekiranya"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{便利|べんり}だ → {確|たし}かに {便利|べんり}だが ・ {規則|きそく} → {規則|きそく}とはいえ ・ {廃止|はいし}する → {廃止|はいし}するとしたら",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{確|たし}かに is a promise: the listener waits for your が. Without the turn, you have simply agreed.",
+     "ja": "「確かに」と聞くと、相手は「が」を待ちます。",
+     "ms": "Apabila mendengar {確|たし}かに, pendengar menunggu が anda."
+    },
+    {
+     "en": "とはいえ also opens a sentence on its own: とはいえ、{問題|もんだい}も ある。",
+     "ja": "「とはいえ」は、文の初めにも使えます。",
+     "ms": "とはいえ juga boleh memulakan ayat: とはいえ、{問題|もんだい}も ある。"
+    }
+   ],
+   "decoys": [
+    "まで",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{確|たし}かに {安|やす}い‿です",
+      "が",
+      "、{少|すこ}し {小|ちい}さい‿です。"
+     ],
+     "meaning": {
+      "en": "It's certainly cheap, but it's a little small.",
+      "ja": "部屋を見に来ました",
+      "ms": "Memang murah, tetapi agak kecil."
+     },
+     "wrong": [
+      [
+       "から",
+       "turn"
+      ],
+      [
+       "ので",
+       "turn"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{春|はる}‿",
+      "とはいえ",
+      "、{夜|よる}‿は まだ {寒|さむ}い。"
+     ],
+     "meaning": {
+      "en": "It may be spring, but nights are still cold.",
+      "ja": "4月の話です",
+      "ms": "Walaupun musim bunga, malam masih sejuk."
+     },
+     "wrong": [
+      [
+       "としたら",
+       "though"
+      ],
+      [
+       "どころか",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一|ひと}つ {変|か}える‿",
+      "としたら",
+      "、{何|なに}‿を {変|か}えます‿か。"
+     ],
+     "meaning": {
+      "en": "If you could change one thing, what would it be?",
+      "ja": "アンケートの質問です",
+      "ms": "Sekiranya boleh mengubah satu perkara, apa yang anda ubah?"
+     },
+     "wrong": [
+      [
+       "とはいえ",
+       "suppose"
+      ],
+      [
+       "どころか",
+       "suppose"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{確|たし}かに",
+      " {難|むずか}しい‿ですが、{不可能|ふかのう}‿では ありません。"
+     ],
+     "meaning": {
+      "en": "It is hard, true, but not impossible.",
+      "ja": "計画に反対されました",
+      "ms": "Memang sukar, tetapi tidak mustahil."
+     },
+     "wrong": [
+      [
+       "むやみに",
+       "turn"
+      ],
+      [
+       "あくまで",
+       "turn"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{規則|きそく}‿",
+      "とはいえ",
+      "、{厳|きび}しすぎます。"
+     ],
+     "meaning": {
+      "en": "It's a rule, but it's too strict.",
+      "ja": "校則の話です",
+      "ms": "Walaupun peraturan, ia terlalu ketat."
+     },
+     "wrong": [
+      [
+       "としたら",
+       "though"
+      ],
+      [
+       "にせよ",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本当|ほんとう}‿だ",
+      "とすれば",
+      "、{大|おお}きな {問題|もんだい}‿です。"
+     ],
+     "meaning": {
+      "en": "If it's true, it's a big problem.",
+      "ja": "うわさを聞きました",
+      "ms": "Jika benar, ia masalah besar."
+     },
+     "wrong": [
+      [
+       "とはいえ",
+       "suppose"
+      ],
+      [
+       "どころか",
+       "suppose"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{確|たし}かに {彼|かれ}‿は {若|わか}い‿",
+      "が",
+      "、{経験|けいけん}‿は {十分|じゅうぶん}‿だ。"
+     ],
+     "meaning": {
+      "en": "He is young, certainly, but he has plenty of experience.",
+      "ja": "新しい司会を選びます",
+      "ms": "Memang dia muda, tetapi pengalamannya cukup."
+     },
+     "wrong": [
+      [
+       "から",
+       "turn"
+      ],
+      [
+       "ので",
+       "turn"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仕事|しごと}‿",
+      "とはいえ",
+      "、{毎日|まいにち} {残業|ざんぎょう}‿は {無理|むり}‿です。"
+     ],
+     "meaning": {
+      "en": "It may be work, but overtime every day is too much.",
+      "ja": "上司に相談します",
+      "ms": "Walaupun kerja, lebih masa setiap hari memang tidak mampu."
+     },
+     "wrong": [
+      [
+       "としたら",
+       "though"
+      ],
+      [
+       "どころか",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あなた‿が {社長|しゃちょう}‿だ",
+      "としたら",
+      "、どう します‿か。"
+     ],
+     "meaning": {
+      "en": "If you were the president, what would you do?",
+      "ja": "面接の質問です",
+      "ms": "Sekiranya anda presiden syarikat, apa yang anda buat?"
+     },
+     "wrong": [
+      [
+       "どころか",
+       "suppose"
+      ],
+      [
+       "とはいえ",
+       "suppose"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{確|たし}かに",
+      " {高|たか}い‿が、{長|なが}く {使|つか}える。"
+     ],
+     "meaning": {
+      "en": "It's expensive, true, but it lasts.",
+      "ja": "いいかばんを勧めます",
+      "ms": "Memang mahal, tetapi tahan lama."
+     },
+     "wrong": [
+      [
+       "むやみに",
+       "turn"
+      ],
+      [
+       "あくまで",
+       "turn"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{学生|がくせい}‿",
+      "とはいえ",
+      "、{約束|やくそく}‿は {守|まも}る べきだ。"
+     ],
+     "meaning": {
+      "en": "You may be a student, but you should keep your promises.",
+      "ja": "アルバイトの店長が言います",
+      "ms": "Walaupun pelajar, janji patut ditepati."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "though"
+      ],
+      [
+       "としたら",
+       "though"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{廃止|はいし}する",
+      "としたら",
+      "、{代案|だいあん}‿が {必要|ひつよう}‿だ。"
+     ],
+     "meaning": {
+      "en": "If we abolish it, we need an alternative.",
+      "ja": "会議で、部長が言います",
+      "ms": "Sekiranya dimansuhkan, cadangan alternatif diperlukan."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "suppose"
+      ],
+      [
+       "とはいえ",
+       "suppose"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{減|へ}るどころか、{賛成|さんせい}にせよ {反対|はんたい}にせよ",
+   "about": {
+    "en": "Far from it, and either way",
+    "ja": "「どころか」「にせよ」",
+    "ms": "Malah sebaliknya, dan yang mana pun"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{減|へ}る → {減|へ}るどころか、{増|ふ}えた ・ {旅行|りょこう} → {旅行|りょこう}どころでは ない ・ {行|い}く → {行|い}くにせよ {行|い}かないにせよ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "After どころか comes the surprise: the opposite, or something much more.",
+     "ja": "「どころか」の後ろには、反対のことや、もっと大きいことが来ます。",
+     "ms": "Selepas どころか datang kejutan: yang bertentangan atau yang lebih besar."
+    },
+    {
+     "en": "どころではありません: too busy or too worried even to think of it.",
+     "ja": "「どころではありません」は、忙しくて、それを考えることもできないという意味です。",
+     "ms": "どころではありません: terlalu sibuk atau risau untuk memikirkannya."
+    }
+   ],
+   "decoys": [
+    "に",
+    "を"
+   ],
+   "items": [
+    {
+     "gap": [
+      "ごみ‿は {減|へ}る‿",
+      "どころか",
+      "、{増|ふ}えた。"
+     ],
+     "meaning": {
+      "en": "Far from falling, the rubbish increased.",
+      "ja": "新しい規則の結果です",
+      "ms": "Sampah bukannya berkurang, malah bertambah."
+     },
+     "wrong": [
+      [
+       "にせよ",
+       "far"
+      ],
+      [
+       "とすれば",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{行|い}く‿",
+      "にせよ",
+      " {行|い}かない‿にせよ、{連絡|れんらく}して ください。"
+     ],
+     "meaning": {
+      "en": "Whether you go or not, please let me know.",
+      "ja": "パーティーの返事を待っています",
+      "ms": "Sama ada pergi atau tidak, sila maklumkan."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "either"
+      ],
+      [
+       "とはいえ",
+       "either"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は {謝|あやま}る‿",
+      "どころか",
+      "、{笑|わら}って いた。"
+     ],
+     "meaning": {
+      "en": "Far from apologising, he was laughing.",
+      "ja": "失礼な人の話です",
+      "ms": "Jangankan minta maaf, dia ketawa pula."
+     },
+     "wrong": [
+      [
+       "にせよ",
+       "far"
+      ],
+      [
+       "とすれば",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{忙|いそが}しくて、{映画|えいが}‿",
+      "どころでは",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "I'm too busy to think of films.",
+      "ja": "友だちに誘われました",
+      "ms": "Saya terlalu sibuk untuk fikir pasal filem."
+     },
+     "wrong": [
+      [
+       "とはいえ",
+       "far"
+      ],
+      [
+       "としたら",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{賛成|さんせい}‿にせよ {反対|はんたい}‿",
+      "にせよ",
+      "、{理由|りゆう}‿が {必要|ひつよう}‿だ。"
+     ],
+     "meaning": {
+      "en": "For or against, you need a reason.",
+      "ja": "司会が説明します",
+      "ms": "Setuju atau membantah, sebab diperlukan."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "either"
+      ],
+      [
+       "とすれば",
+       "either"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冗談|じょうだん}‿",
+      "にしろ",
+      "、{言|い}って‿は いけない こと‿が ある。"
+     ],
+     "meaning": {
+      "en": "Even as a joke, some things must not be said.",
+      "ja": "ひどい発言を聞きました",
+      "ms": "Walaupun bergurau, ada perkara yang tidak boleh dikatakan."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "either"
+      ],
+      [
+       "とすれば",
+       "either"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{校則|こうそく}‿は {楽|らく}‿に なる‿",
+      "どころか",
+      "、{厳|きび}しく なった。"
+     ],
+     "meaning": {
+      "en": "Far from getting easier, the rules got stricter.",
+      "ja": "生徒の不満です",
+      "ms": "Peraturan bukannya menjadi mudah, malah semakin ketat."
+     },
+     "wrong": [
+      [
+       "にせよ",
+       "far"
+      ],
+      [
+       "としたら",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "どちら‿を {選|えら}ぶ‿",
+      "にせよ",
+      "、{後悔|こうかい}しないで ください。"
+     ],
+     "meaning": {
+      "en": "Whichever you choose, don't regret it.",
+      "ja": "迷っている友だちに言います",
+      "ms": "Walau mana pun dipilih, janganlah menyesal."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "either"
+      ],
+      [
+       "とはいえ",
+       "either"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{漢字|かんじ}‿",
+      "どころか",
+      "、ひらがな‿も {忘|わす}れて しまった。"
+     ],
+     "meaning": {
+      "en": "I've forgotten even hiragana, let alone kanji.",
+      "ja": "十年前に日本語を習いました",
+      "ms": "Hiragana pun saya sudah lupa, apatah lagi kanji."
+     },
+     "wrong": [
+      [
+       "にせよ",
+       "far"
+      ],
+      [
+       "とすれば",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{熱|ねつ}‿が あって、{仕事|しごと}‿",
+      "どころでは",
+      " なかった。"
+     ],
+     "meaning": {
+      "en": "I had a fever and work was out of the question.",
+      "ja": "昨日休んだ理由です",
+      "ms": "Saya demam, langsung tidak mampu bekerja."
+     },
+     "wrong": [
+      [
+       "としたら",
+       "far"
+      ],
+      [
+       "とはいえ",
+       "far"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大|おお}きい‿にしろ {小|ちい}さい‿",
+      "にしろ",
+      "、{会社|かいしゃ}‿には {規則|きそく}‿が ある。"
+     ],
+     "meaning": {
+      "en": "Big or small, a company has rules.",
+      "ja": "新しい社員に話します",
+      "ms": "Besar atau kecil, setiap syarikat ada peraturan."
+     },
+     "wrong": [
+      [
+       "どころか",
+       "either"
+      ],
+      [
+       "とすれば",
+       "either"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雨|あめ}‿は やむ‿",
+      "どころか",
+      "、もっと {強|つよ}く なった。"
+     ],
+     "meaning": {
+      "en": "Far from stopping, the rain got heavier.",
+      "ja": "駅で待っています",
+      "ms": "Hujan bukannya berhenti, malah semakin lebat."
+     },
+     "wrong": [
+      [
+       "としたら",
+       "far"
+      ],
+      [
+       "にせよ",
+       "far"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{安全|あんぜん}という {点|てん}から、{必要|ひつよう}では ないでしょうか。",
+   "about": {
+    "en": "From which side, not impossible, and a soft opinion",
+    "ja": "「点で」「ないことはありません」「ではないでしょうか」",
+    "ms": "Dari segi mana, bukannya tidak, dan pendapat yang lembut"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{安|やす}い → {安|やす}い {点|てん}で ・ できる → できない ことは ありません ・ {必要|ひつよう}です → {必要|ひつよう}では ないでしょうか",
+   "example": 0,
+   "notes": [
+    {
+     "en": "では ないでしょうか is not a real question. It says “I think so” and leaves room for the other person.",
+     "ja": "「ではないでしょうか」は質問ではなく、「そう思います」というやわらかい意見です。",
+     "ms": "では ないでしょうか bukan soalan sebenar. Ia pendapat yang memberi ruang kepada orang lain."
+    },
+    {
+     "en": "Two “nots” make a careful “yes”: {飲|の}まない ことは ない = I do drink, a little.",
+     "ja": "「ない」が二つで、「少しはする」という意味になります。",
+     "ms": "Dua “tidak” menjadi “ya” yang berhati-hati: {飲|の}まない ことは ない = saya minum juga, sedikit."
+    }
+   ],
+   "decoys": [
+    "と",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{値段|ねだん}‿が {安|やす}い ",
+      "{点|てん}‿で",
+      "、{前者|ぜんしゃ}‿が {優|すぐ}れて います。"
+     ],
+     "meaning": {
+      "en": "The former is better in that it's cheaper.",
+      "ja": "二つの案を比べます",
+      "ms": "Yang pertama lebih baik dari segi harga."
+     },
+     "wrong": [
+      [
+       "{溝|みぞ}‿で",
+       "point"
+      ],
+      [
+       "{案|あん}‿で",
+       "point"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "もう {少|すこ}し {話|はな}し{合|あ}い‿が {必要|ひつよう}‿では ",
+      "ないでしょうか",
+      "。"
+     ],
+     "meaning": {
+      "en": "Don't we need to talk a little more?",
+      "ja": "会議で、ていねいに言います",
+      "ms": "Bukankah kita perlu berbincang lagi?"
+     },
+     "wrong": [
+      [
+       "なかった‿からです",
+       "soft"
+      ],
+      [
+       "なります‿か",
+       "soft"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "できない ",
+      "こと‿は",
+      " ありません‿が、{難|むずか}しい‿です。"
+     ],
+     "meaning": {
+      "en": "It's not that it can't be done, but it's difficult.",
+      "ja": "急な仕事を頼まれました",
+      "ms": "Bukannya tidak boleh, tetapi sukar."
+     },
+     "wrong": [
+      [
+       "ものは",
+       "notnot"
+      ],
+      [
+       "ほう‿は",
+       "notnot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安全|あんぜん}という ",
+      "{点|てん}‿から",
+      "、{反対|はんたい}します。"
+     ],
+     "meaning": {
+      "en": "I object from the point of view of safety.",
+      "ja": "道の計画の話です",
+      "ms": "Saya membantah dari segi keselamatan."
+     },
+     "wrong": [
+      [
+       "{案|あん}‿から",
+       "point"
+      ],
+      [
+       "{溝|みぞ}‿から",
+       "point"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{気持|きも}ち‿は ",
+      "わからない",
+      " こと‿は ありません。"
+     ],
+     "meaning": {
+      "en": "I do understand how you feel, in a way.",
+      "ja": "反対の人に答えます",
+      "ms": "Bukannya saya tidak faham perasaan anda."
+     },
+     "wrong": [
+      [
+       "わかって",
+       "notnot"
+      ],
+      [
+       "わかる",
+       "notnot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は {不公平|ふこうへい}‿では ",
+      "ないだろうか",
+      "。"
+     ],
+     "meaning": {
+      "en": "Is this not unfair?",
+      "ja": "新聞の投書です",
+      "ms": "Bukankah ini tidak adil?"
+     },
+     "wrong": [
+      [
+       "なかった‿からだ",
+       "soft"
+      ],
+      [
+       "なる‿だろうか",
+       "soft"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{両者|りょうしゃ}‿は、{町|まち}‿を {守|まも}りたい ",
+      "{点|てん}‿で",
+      " {同|おな}じ‿です。"
+     ],
+     "meaning": {
+      "en": "Both sides are alike in wanting to protect the town.",
+      "ja": "共通点を見つけました",
+      "ms": "Kedua-dua pihak sama dari segi mahu melindungi bandar."
+     },
+     "wrong": [
+      [
+       "{溝|みぞ}‿で",
+       "point"
+      ],
+      [
+       "{案|あん}‿で",
+       "point"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{辛|から}い {物|もの}‿は、{食|た}べない ",
+      "こと‿は",
+      " ない‿です。"
+     ],
+     "meaning": {
+      "en": "I do eat spicy food, now and then.",
+      "ja": "店を選んでいます",
+      "ms": "Bukannya saya tidak makan makanan pedas."
+     },
+     "wrong": [
+      [
+       "ほう‿は",
+       "notnot"
+      ],
+      [
+       "ものは",
+       "notnot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{費|ひ}{用|よう}という ",
+      "{点|てん}‿から",
+      " {見|み}る‿と、{後者|こうしゃ}‿が いい。"
+     ],
+     "meaning": {
+      "en": "In terms of cost, the latter is better.",
+      "ja": "部長に説明します",
+      "ms": "Dari segi kos, yang kedua lebih baik."
+     },
+     "wrong": [
+      [
+       "{溝|みぞ}‿から",
+       "point"
+      ],
+      [
+       "{案|あん}‿から",
+       "point"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{若|わか}い {人|ひと}‿の {意見|いけん}‿も {聞|き}く べきでは ",
+      "ないでしょうか",
+      "。"
+     ],
+     "meaning": {
+      "en": "Shouldn't we hear young people too?",
+      "ja": "町の会議です",
+      "ms": "Bukankah kita patut mendengar pendapat orang muda juga?"
+     },
+     "wrong": [
+      [
+       "なります‿か",
+       "soft"
+      ],
+      [
+       "なかった‿からです",
+       "soft"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{歩|ある}いて ",
+      "{行|い}けない",
+      " こと‿は ありません‿が、{遠|とお}い‿です。"
+     ],
+     "meaning": {
+      "en": "You could walk there, but it's far.",
+      "ja": "道を聞かれました",
+      "ms": "Bukannya tidak boleh berjalan kaki, tetapi jauh."
+     },
+     "wrong": [
+      [
+       "{行|い}けて",
+       "notnot"
+      ],
+      [
+       "{行|い}ける",
+       "notnot"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{使|つか}いやすいという ",
+      "{点|てん}‿で",
+      "、この {案|あん}‿に {賛成|さんせい}‿です。"
+     ],
+     "meaning": {
+      "en": "I'm for this plan in that it's easy to use.",
+      "ja": "理由を言います",
+      "ms": "Saya setuju dengan cadangan ini dari segi mudah digunakan."
+     },
+     "wrong": [
+      [
+       "{案|あん}‿で",
+       "point"
+      ],
+      [
+       "{溝|みぞ}‿で",
+       "point"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{討論|とうろん}の {言葉|ことば}",
+   "about": {
+    "en": "The words of a debate",
+    "ja": "討論のことば",
+    "ms": "Kata-kata perbahasan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{発言|はつげん} ・ {反論|はんろん} ・ {指摘|してき} ・ {矛盾|むじゅん} ・ {代案|だいあん} ・ {導入|どうにゅう} ⇔ {廃止|はいし} ・ {維持|いじ} ・ {改善|かいぜん} ・ したがって ・ {何|なに}より",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{異議|いぎ} and {意義|いぎ} sound the same: {異議|いぎ} is an objection, {意義|いぎ} is worth. The sentence tells you which.",
+     "ja": "「異議」と「意義」は、同じ「いぎ」です。文でわかります。",
+     "ms": "{異議|いぎ} dan {意義|いぎ} berbunyi sama: {異議|いぎ} bantahan, {意義|いぎ} kepentingan."
+    },
+    {
+     "en": "したがって joins a reason to a conclusion in writing. In talk, だから or ですから.",
+     "ja": "「したがって」は書き言葉です。話すときは「だから」「ですから」です。",
+     "ms": "したがって untuk tulisan. Dalam pertuturan: だから atau ですから."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "や"
+   ],
+   "items": [
+    {
+     "gap": [
+      "すみません、{一|ひと}つ ",
+      "{発言|はつげん}",
+      "して‿も いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "Excuse me, may I say something?",
+      "ja": "会議で、手を挙げます",
+      "ms": "Maaf, boleh saya bercakap?"
+     },
+     "wrong": [
+      [
+       "{妥協|だきょう}",
+       "word"
+      ],
+      [
+       "{廃止|はいし}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You want to speak in a meeting.",
+      "ja": "会議で、意見を言いたいです。",
+      "ms": "Anda mahu bercakap dalam mesyuarat."
+     }
+    },
+    {
+     "gap": [
+      "それ‿は、さっき‿の {話|はなし}‿と ",
+      "{矛盾|むじゅん}",
+      "して います。"
+     ],
+     "meaning": {
+      "en": "That contradicts what you said just now.",
+      "ja": "前と後が合いません",
+      "ms": "Itu bercanggah dengan kata-kata tadi."
+     },
+     "wrong": [
+      [
+       "{実現|じつげん}",
+       "word"
+      ],
+      [
+       "{維持|いじ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone says the opposite of what they said before.",
+      "ja": "前と反対のことを言われました。",
+      "ms": "Seseorang berkata bertentangan dengan tadi."
+     }
+    },
+    {
+     "gap": [
+      "{反対|はんたい}‿なら、",
+      "{代案|だいあん}‿",
+      "を {出|だ}して ください。"
+     ],
+     "meaning": {
+      "en": "If you object, please offer an alternative.",
+      "ja": "代わりの案がほしいです",
+      "ms": "Jika membantah, sila beri cadangan alternatif."
+     },
+     "wrong": [
+      [
+       "{世論|よろん}",
+       "word"
+      ],
+      [
+       "{冒頭|ぼうとう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone only says no.",
+      "ja": "反対だけする人がいます。",
+      "ms": "Seseorang hanya membantah."
+     }
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {機械|きかい}‿を ",
+      "{導入|どうにゅう}",
+      "したい‿です。"
+     ],
+     "meaning": {
+      "en": "I'd like to bring in a new machine.",
+      "ja": "使い始めたいです",
+      "ms": "Saya mahu memperkenalkan mesin baharu."
+     },
+     "wrong": [
+      [
+       "{否定|ひてい}",
+       "word"
+      ],
+      [
+       "{廃止|はいし}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You suggest a change at work.",
+      "ja": "会社で提案します。",
+      "ms": "Anda mencadangkan perubahan di tempat kerja."
+     }
+    },
+    {
+     "gap": [
+      "{古|ふる}い {校則|こうそく}‿を ",
+      "{廃止|はいし}",
+      "する べきです。"
+     ],
+     "meaning": {
+      "en": "The old school rule should be scrapped.",
+      "ja": "もう必要がない規則です",
+      "ms": "Peraturan sekolah yang lama patut dimansuhkan."
+     },
+     "wrong": [
+      [
+       "{維持|いじ}",
+       "word"
+      ],
+      [
+       "{強化|きょうか}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You think a rule is no longer needed.",
+      "ja": "その規則は、もういらないと思います。",
+      "ms": "Anda rasa peraturan itu tidak diperlukan lagi."
+     }
+    },
+    {
+     "gap": [
+      "ご",
+      "{指摘|してき}",
+      "、ありがとうございます。{直|なお}します。"
+     ],
+     "meaning": {
+      "en": "Thank you for pointing that out. I'll fix it.",
+      "ja": "間違いを教えてもらいました",
+      "ms": "Terima kasih atas teguran itu. Saya akan betulkan."
+     },
+     "wrong": [
+      [
+       "{反発|はんぱつ}",
+       "word"
+      ],
+      [
+       "{妥協|だきょう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone found a mistake in your report.",
+      "ja": "報告書の間違いを教えてもらいました。",
+      "ms": "Seseorang menemui kesilapan dalam laporan anda."
+     }
+    },
+    {
+     "gap": [
+      "まだ {話|はなし}‿の {途中|とちゅう}‿です。",
+      "{割|わ}り{込|こ}まないで",
+      " ください。"
+     ],
+     "meaning": {
+      "en": "I haven't finished. Please don't cut in.",
+      "ja": "話を止められました",
+      "ms": "Saya belum habis bercakap. Tolong jangan mencelah."
+     },
+     "wrong": [
+      [
+       "{認|みと}め{合|あ}わないで",
+       "word"
+      ],
+      [
+       "{締|し}めくくらないで",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone starts talking over you.",
+      "ja": "話している途中で、だれかが話し始めました。",
+      "ms": "Seseorang mencelah semasa anda bercakap."
+     }
+    },
+    {
+     "gap": [
+      "よく {調|しら}べないで、",
+      "{決|き}めつけて‿は",
+      " いけません。"
+     ],
+     "meaning": {
+      "en": "You mustn't jump to conclusions without checking.",
+      "ja": "まだ、だれが悪いかわかりません",
+      "ms": "Jangan menghukum tanpa menyiasat."
+     },
+     "wrong": [
+      [
+       "{譲|ゆず}り{合|あ}って‿は",
+       "word"
+      ],
+      [
+       "{問|と}いかけて‿は",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend says it must be the new pupil's fault.",
+      "ja": "友だちが「新しい人が悪い」と言います。",
+      "ms": "Kawan berkata pasti pelajar baharu yang bersalah."
+     }
+    },
+    {
+     "gap": [
+      "{予算|よさん}‿が {足|た}りません。",
+      "したがって",
+      "、{来年|らいねん}‿に します。"
+     ],
+     "meaning": {
+      "en": "The budget is short. Therefore we'll do it next year.",
+      "ja": "理由を言って、結論を言います",
+      "ms": "Bajet tidak cukup. Oleh itu, kita buat tahun depan."
+     },
+     "wrong": [
+      [
+       "もっとも",
+       "word"
+      ],
+      [
+       "{他方|たほう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You write a conclusion in a report.",
+      "ja": "報告書に、結論を書きます。",
+      "ms": "Anda menulis kesimpulan dalam laporan."
+     }
+    },
+    {
+     "gap": [
+      "お{金|かね}‿も {大切|たいせつ}‿ですが、",
+      "{何|なに}より",
+      " {安全|あんぜん}‿が {大切|たいせつ}‿です。"
+     ],
+     "meaning": {
+      "en": "Money matters, but safety matters above all.",
+      "ja": "いちばん大切なことを言います",
+      "ms": "Wang penting, tetapi keselamatan yang paling penting."
+     },
+     "wrong": [
+      [
+       "むやみに",
+       "word"
+      ],
+      [
+       "{他方|たほう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You say what matters most.",
+      "ja": "いちばん大切なことを言います。",
+      "ms": "Anda menyatakan perkara paling penting."
+     }
+    },
+    {
+     "gap": [
+      "では、{最後|さいご}‿に {私|わたし}‿が ",
+      "{締|し}めくくります",
+      "。"
+     ],
+     "meaning": {
+      "en": "Then let me wrap up.",
+      "ja": "司会が、会を終わります",
+      "ms": "Baiklah, izinkan saya mengakhirinya."
+     },
+     "wrong": [
+      [
+       "{押|お}し{付|つ}けます",
+       "word"
+      ],
+      [
+       "{黙|だま}り{込|こ}みます",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You are the chair, and time is up.",
+      "ja": "あなたは司会です。時間になりました。",
+      "ms": "Anda pengerusi dan masa sudah tamat."
+     }
+    },
+    {
+     "gap": [
+      "お{互|たが}い‿の {違|ちが}い‿を ",
+      "{認|みと}め{合|あ}いましょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "Let's accept each other's differences.",
+      "ja": "けんかをやめて、仲よくしたいです",
+      "ms": "Marilah kita saling menerima perbezaan."
+     },
+     "wrong": [
+      [
+       "{言|い}い{張|は}りましょう",
+       "word"
+      ],
+      [
+       "{押|お}し{付|つ}けましょう",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Two friends keep arguing.",
+      "ja": "友だち二人が、ずっと言い合っています。",
+      "ms": "Dua kawan terus bertengkar."
+     }
+    }
+   ]
+  }
+ ]
+}

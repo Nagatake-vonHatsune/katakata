@@ -1,0 +1,2102 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c38",
+  "chapter": 38,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "その とき‿の ために",
+    "ja": "災害に備える",
+    "ms": "Untuk saat itu"
+  },
+  "can": {
+    "en": "Read a safety guide and act on it, talk through what your household needs, and follow a survivor's story from fear to recovery.",
+    "ja": "防災の案内を読んで行動し、家で何が必要か話し合い、災害を経験した人の話を読んで理解することができます。",
+    "ms": "Membaca panduan keselamatan dan bertindak mengikutnya, membincangkan keperluan rumah, dan mengikuti kisah mangsa bencana dari ketakutan hingga pemulihan."
+  },
+  "cards": [
+    {
+      "id": "ja-c38-001",
+      "text": "{災害|さいがい}{時|じ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "time of disaster",
+        "ja": "地震や台風などが起こったとき",
+        "ms": "semasa bencana"
+      }
+    },
+    {
+      "id": "ja-c38-002",
+      "text": "{防災|ぼうさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disaster prevention",
+        "ja": "災害の被害を少なくするための準備",
+        "ms": "pencegahan bencana"
+      }
+    },
+    {
+      "id": "ja-c38-003",
+      "text": "{備|そな}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "preparations",
+        "ja": "何かのために、前もって用意しておくこと",
+        "ms": "persediaan"
+      }
+    },
+    {
+      "id": "ja-c38-004",
+      "text": "{備蓄|びちく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emergency stock",
+        "ja": "災害などのために、ためておくこと",
+        "ms": "simpanan kecemasan"
+      },
+      "note": {
+        "en": "Add します: {備蓄|びちく}します.",
+        "ja": "「{備蓄|びちく}します」と使います。",
+        "ms": "Tambah します: {備蓄|びちく}します."
+      }
+    },
+    {
+      "id": "ja-c38-005",
+      "text": "{地帯|ちたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "zone, belt",
+        "ja": "ある特徴のある、広い地域",
+        "ms": "kawasan, zon"
+      }
+    },
+    {
+      "id": "ja-c38-006",
+      "text": "{隊員|たいいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "member of a team or squad",
+        "ja": "救助などをする、グループの人",
+        "ms": "anggota pasukan"
+      }
+    },
+    {
+      "id": "ja-c38-007",
+      "text": "{出動|しゅつどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "turning out (of a squad)",
+        "ja": "消防車や隊員が、仕事をしに出ること",
+        "ms": "pergerakan pasukan"
+      },
+      "note": {
+        "en": "Add します: {出動|しゅつどう}します.",
+        "ja": "「{出動|しゅつどう}します」と使います。",
+        "ms": "Tambah します: {出動|しゅつどう}します."
+      }
+    },
+    {
+      "id": "ja-c38-008",
+      "text": "{衝撃|しょうげき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shock, impact",
+        "ja": "強くぶつかる力。大きな驚き",
+        "ms": "hentaman, kejutan"
+      }
+    },
+    {
+      "id": "ja-c38-009",
+      "text": "{被災|ひさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "suffering a disaster",
+        "ja": "災害の被害にあうこと",
+        "ms": "ditimpa bencana"
+      },
+      "note": {
+        "en": "Add します: {被災|ひさい}します.",
+        "ja": "「{被災|ひさい}します」と使います。",
+        "ms": "Tambah します: {被災|ひさい}します."
+      }
+    },
+    {
+      "id": "ja-c38-010",
+      "text": "{救出|きゅうしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rescue",
+        "ja": "危ない所から、人を助け出すこと",
+        "ms": "penyelamatan"
+      },
+      "note": {
+        "en": "Add します: {救出|きゅうしゅつ}します.",
+        "ja": "「{救出|きゅうしゅつ}します」と使います。",
+        "ms": "Tambah します: {救出|きゅうしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c38-011",
+      "text": "{負傷|ふしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "injury",
+        "ja": "けがをすること",
+        "ms": "kecederaan"
+      },
+      "note": {
+        "en": "Add します: {負傷|ふしょう}します.",
+        "ja": "「{負傷|ふしょう}します」と使います。",
+        "ms": "Tambah します: {負傷|ふしょう}します."
+      }
+    },
+    {
+      "id": "ja-c38-012",
+      "text": "{懐中電灯|かいちゅうでんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "torch, flashlight",
+        "ja": "手で持つ、小さい明かり",
+        "ms": "lampu suluh"
+      }
+    },
+    {
+      "id": "ja-c38-013",
+      "text": "{水筒|すいとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water bottle",
+        "ja": "水やお茶を入れて、持って歩く物",
+        "ms": "botol air"
+      }
+    },
+    {
+      "id": "ja-c38-014",
+      "text": "{寝袋|ねぶくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sleeping bag",
+        "ja": "外などで寝るときに、中に入る袋",
+        "ms": "beg tidur"
+      }
+    },
+    {
+      "id": "ja-c38-015",
+      "text": "マッチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "match",
+        "ja": "こすって、火をつける細い棒",
+        "ms": "mancis"
+      }
+    },
+    {
+      "id": "ja-c38-016",
+      "text": "{非常口|ひじょうぐち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emergency exit",
+        "ja": "危ないときに、外へ出る所",
+        "ms": "pintu kecemasan"
+      }
+    },
+    {
+      "id": "ja-c38-017",
+      "text": "{消火|しょうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "putting out a fire",
+        "ja": "火を消すこと",
+        "ms": "pemadaman api"
+      },
+      "note": {
+        "en": "Add します: {消火|しょうか}します.",
+        "ja": "「{消火|しょうか}します」と使います。",
+        "ms": "Tambah します: {消火|しょうか}します."
+      }
+    },
+    {
+      "id": "ja-c38-018",
+      "text": "{経路|けいろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "route",
+        "ja": "どこを通って行くかという道",
+        "ms": "laluan"
+      }
+    },
+    {
+      "id": "ja-c38-019",
+      "text": "{高台|たかだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "high ground",
+        "ja": "周りより高い土地",
+        "ms": "tanah tinggi"
+      }
+    },
+    {
+      "id": "ja-c38-020",
+      "text": "{堤防|ていぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "embankment, levee",
+        "ja": "川や海の水が入らないように、高く作った所",
+        "ms": "tebing penahan banjir"
+      }
+    },
+    {
+      "id": "ja-c38-021",
+      "text": "{崖|がけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cliff",
+        "ja": "山などの、急に切れた所",
+        "ms": "cenuram"
+      }
+    },
+    {
+      "id": "ja-c38-022",
+      "text": "{斜面|しゃめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "slope",
+        "ja": "平らではなく、傾いている土地",
+        "ms": "permukaan cerun"
+      }
+    },
+    {
+      "id": "ja-c38-023",
+      "text": "{噴火|ふんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eruption",
+        "ja": "火山が、火や灰を出すこと",
+        "ms": "letusan gunung berapi"
+      },
+      "note": {
+        "en": "Add します: {噴火|ふんか}します.",
+        "ja": "「{噴火|ふんか}します」と使います。",
+        "ms": "Tambah します: {噴火|ふんか}します."
+      }
+    },
+    {
+      "id": "ja-c38-024",
+      "text": "{火山|かざん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "volcano",
+        "ja": "火や灰を出すことがある山",
+        "ms": "gunung berapi"
+      }
+    },
+    {
+      "id": "ja-c38-025",
+      "text": "{灰|はい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ash",
+        "ja": "物が燃えた後に残る粉",
+        "ms": "abu"
+      }
+    },
+    {
+      "id": "ja-c38-026",
+      "text": "{余震|よしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "aftershock",
+        "ja": "大きい地震の後に、続いて起こる地震",
+        "ms": "gegaran susulan"
+      }
+    },
+    {
+      "id": "ja-c38-027",
+      "text": "{震源|しんげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seismic centre",
+        "ja": "地震が起こった所",
+        "ms": "pusat gempa"
+      }
+    },
+    {
+      "id": "ja-c38-028",
+      "text": "{揺|ゆ}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "shaking",
+        "ja": "地震などで、動くこと",
+        "ms": "gegaran"
+      }
+    },
+    {
+      "id": "ja-c38-029",
+      "text": "{強風|きょうふう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strong wind",
+        "ja": "強い風",
+        "ms": "angin kuat"
+      }
+    },
+    {
+      "id": "ja-c38-030",
+      "text": "{竜巻|たつまき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tornado",
+        "ja": "物を空へ巻き上げる、強い風",
+        "ms": "puting beliung"
+      }
+    },
+    {
+      "id": "ja-c38-031",
+      "text": "{豪雨|ごうう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "torrential rain",
+        "ja": "短い時間に、とても多く降る雨",
+        "ms": "hujan sangat lebat"
+      }
+    },
+    {
+      "id": "ja-c38-032",
+      "text": "{梅雨|つゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rainy season",
+        "ja": "六月ごろの、雨が続く時期",
+        "ms": "musim hujan"
+      }
+    },
+    {
+      "id": "ja-c38-033",
+      "text": "{湿気|しっけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "damp, moisture",
+        "ja": "空気の中の、水の多さ",
+        "ms": "kelembapan"
+      }
+    },
+    {
+      "id": "ja-c38-034",
+      "text": "{湿度|しつど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "humidity",
+        "ja": "空気の中の水の割合",
+        "ms": "kadar kelembapan"
+      }
+    },
+    {
+      "id": "ja-c38-035",
+      "text": "{気圧|きあつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "air pressure",
+        "ja": "空気が押す力",
+        "ms": "tekanan udara"
+      }
+    },
+    {
+      "id": "ja-c38-036",
+      "text": "{前線|ぜんせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(weather) front",
+        "ja": "暖かい空気と冷たい空気がぶつかる所",
+        "ms": "perenggan cuaca"
+      }
+    },
+    {
+      "id": "ja-c38-037",
+      "text": "{猛暑|もうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fierce heat",
+        "ja": "とても厳しい暑さ",
+        "ms": "cuaca panas terik"
+      }
+    },
+    {
+      "id": "ja-c38-038",
+      "text": "{真夏|まなつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "midsummer",
+        "ja": "夏の、いちばん暑いとき",
+        "ms": "pertengahan musim panas"
+      }
+    },
+    {
+      "id": "ja-c38-039",
+      "text": "{真冬|まふゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "midwinter",
+        "ja": "冬の、いちばん寒いとき",
+        "ms": "pertengahan musim sejuk"
+      }
+    },
+    {
+      "id": "ja-c38-040",
+      "text": "{日差|ひざ}し",
+      "pos": "noun",
+      "meaning": {
+        "en": "sunshine",
+        "ja": "太陽から来る、強い光",
+        "ms": "cahaya matahari"
+      }
+    },
+    {
+      "id": "ja-c38-041",
+      "text": "{日陰|ひかげ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shade",
+        "ja": "太陽の光が当たらない所",
+        "ms": "tempat teduh"
+      }
+    },
+    {
+      "id": "ja-c38-042",
+      "text": "{水害|すいがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flood damage",
+        "ja": "大雨や洪水による被害",
+        "ms": "kerosakan akibat banjir"
+      }
+    },
+    {
+      "id": "ja-c38-043",
+      "text": "{浸水|しんすい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flooding (of a building)",
+        "ja": "家などに、水が入ること",
+        "ms": "dimasuki air"
+      },
+      "note": {
+        "en": "Add します: {浸水|しんすい}します.",
+        "ja": "「{浸水|しんすい}します」と使います。",
+        "ms": "Tambah します: {浸水|しんすい}します."
+      }
+    },
+    {
+      "id": "ja-c38-044",
+      "text": "{復旧|ふっきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "restoration (of a service)",
+        "ja": "止まった電気や道路などが、元に戻ること",
+        "ms": "pemulihan perkhidmatan"
+      },
+      "note": {
+        "en": "Add します: {復旧|ふっきゅう}します.",
+        "ja": "「{復旧|ふっきゅう}します」と使います。",
+        "ms": "Tambah します: {復旧|ふっきゅう}します."
+      }
+    },
+    {
+      "id": "ja-c38-045",
+      "text": "{復興|ふっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rebuilding (of a town)",
+        "ja": "被害を受けた町が、また元気になること",
+        "ms": "pembangunan semula"
+      },
+      "note": {
+        "en": "Add します: {復興|ふっこう}します.",
+        "ja": "「{復興|ふっこう}します」と使います。",
+        "ms": "Tambah します: {復興|ふっこう}します."
+      }
+    },
+    {
+      "id": "ja-c38-046",
+      "text": "{物資|ぶっし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "supplies",
+        "ja": "食料や服など、生活に必要な物",
+        "ms": "bekalan"
+      }
+    },
+    {
+      "id": "ja-c38-047",
+      "text": "{救援|きゅうえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "relief, aid",
+        "ja": "災害などで困っている人を助けること",
+        "ms": "bantuan"
+      },
+      "note": {
+        "en": "Add します: {救援|きゅうえん}します.",
+        "ja": "「{救援|きゅうえん}します」と使います。",
+        "ms": "Tambah します: {救援|きゅうえん}します."
+      }
+    },
+    {
+      "id": "ja-c38-048",
+      "text": "{自衛隊|じえいたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(Japan's) Self-Defense Forces",
+        "ja": "日本を守り、災害のときに助ける人たち",
+        "ms": "Pasukan Bela Diri Jepun"
+      }
+    },
+    {
+      "id": "ja-c38-049",
+      "text": "{安否|あんぴ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "whether someone is safe",
+        "ja": "無事かどうかということ",
+        "ms": "keselamatan (seseorang)"
+      }
+    },
+    {
+      "id": "ja-c38-050",
+      "text": "{伝言|でんごん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "message",
+        "ja": "人に頼んで伝えることば",
+        "ms": "pesanan"
+      },
+      "note": {
+        "en": "Add します: {伝言|でんごん}します.",
+        "ja": "「{伝言|でんごん}します」と使います。",
+        "ms": "Tambah します: {伝言|でんごん}します."
+      }
+    },
+    {
+      "id": "ja-c38-051",
+      "text": "{停止|ていし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stop, suspension",
+        "ja": "動いていた物が、止まること",
+        "ms": "pemberhentian"
+      },
+      "note": {
+        "en": "Add します: {停止|ていし}します.",
+        "ja": "「{停止|ていし}します」と使います。",
+        "ms": "Tambah します: {停止|ていし}します."
+      }
+    },
+    {
+      "id": "ja-c38-052",
+      "text": "{再開|さいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "resumption",
+        "ja": "止まっていたことが、また始まること",
+        "ms": "penyambungan semula"
+      },
+      "note": {
+        "en": "Add します: {再開|さいかい}します.",
+        "ja": "「{再開|さいかい}します」と使います。",
+        "ms": "Tambah します: {再開|さいかい}します."
+      }
+    },
+    {
+      "id": "ja-c38-053",
+      "text": "{見合|みあ}わせ",
+      "pos": "noun",
+      "meaning": {
+        "en": "suspension (of trains etc.)",
+        "ja": "しばらく、しないで待つこと",
+        "ms": "penangguhan"
+      }
+    },
+    {
+      "id": "ja-c38-054",
+      "text": "{通行止|つうこうど}め",
+      "pos": "noun",
+      "meaning": {
+        "en": "road closed",
+        "ja": "人や車が、通れないようにすること",
+        "ms": "jalan ditutup"
+      }
+    },
+    {
+      "id": "ja-c38-055",
+      "text": "{耐震|たいしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "quake resistance",
+        "ja": "地震に強いこと",
+        "ms": "tahan gempa"
+      }
+    },
+    {
+      "id": "ja-c38-056",
+      "text": "{倒壊|とうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "collapse (of a building)",
+        "ja": "建物が、倒れて壊れること",
+        "ms": "runtuhan"
+      },
+      "note": {
+        "en": "Add します: {倒壊|とうかい}します.",
+        "ja": "「{倒壊|とうかい}します」と使います。",
+        "ms": "Tambah します: {倒壊|とうかい}します."
+      }
+    },
+    {
+      "id": "ja-c38-057",
+      "text": "{破片|はへん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "broken piece",
+        "ja": "割れた物の、小さい一つ一つ",
+        "ms": "serpihan"
+      }
+    },
+    {
+      "id": "ja-c38-058",
+      "text": "{固定|こてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fixing in place",
+        "ja": "動かないようにすること",
+        "ms": "pengukuhan (supaya tidak bergerak)"
+      },
+      "note": {
+        "en": "Add します: {固定|こてい}します.",
+        "ja": "「{固定|こてい}します」と使います。",
+        "ms": "Tambah します: {固定|こてい}します."
+      }
+    },
+    {
+      "id": "ja-c38-059",
+      "text": "{落下|らっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "falling (of objects)",
+        "ja": "上から落ちること",
+        "ms": "kejatuhan"
+      },
+      "note": {
+        "en": "Add します: {落下|らっか}します.",
+        "ja": "「{落下|らっか}します」と使います。",
+        "ms": "Tambah します: {落下|らっか}します."
+      }
+    },
+    {
+      "id": "ja-c38-060",
+      "text": "{電柱|でんちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "utility pole",
+        "ja": "電気の線を支える、高い棒",
+        "ms": "tiang elektrik"
+      }
+    },
+    {
+      "id": "ja-c38-061",
+      "text": "{区域|くいき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "area, zone",
+        "ja": "決められた、中の場所",
+        "ms": "kawasan"
+      }
+    },
+    {
+      "id": "ja-c38-062",
+      "text": "{危機|きき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crisis",
+        "ja": "とても危ない状態",
+        "ms": "krisis"
+      }
+    },
+    {
+      "id": "ja-c38-063",
+      "text": "{恐怖|きょうふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "terror, fear",
+        "ja": "とても怖いと思う気持ち",
+        "ms": "ketakutan"
+      }
+    },
+    {
+      "id": "ja-c38-064",
+      "text": "{教訓|きょうくん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lesson (learned)",
+        "ja": "前の失敗などから、学んだこと",
+        "ms": "pengajaran"
+      }
+    },
+    {
+      "id": "ja-c38-065",
+      "text": "{想定|そうてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "assumption, expected case",
+        "ja": "「こうなるだろう」と、前もって考えること",
+        "ms": "andaian"
+      },
+      "note": {
+        "en": "Add します: {想定|そうてい}します.",
+        "ja": "「{想定|そうてい}します」と使います。",
+        "ms": "Tambah します: {想定|そうてい}します."
+      }
+    },
+    {
+      "id": "ja-c38-066",
+      "text": "{規模|きぼ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scale",
+        "ja": "物事の大きさ",
+        "ms": "skala"
+      }
+    },
+    {
+      "id": "ja-c38-067",
+      "text": "{震災|しんさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "earthquake disaster",
+        "ja": "地震による、大きな災害",
+        "ms": "bencana gempa bumi"
+      },
+      "forms": [
+        "{大震災|だいしんさい}"
+      ]
+    },
+    {
+      "id": "ja-c38-068",
+      "text": "{機関|きかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "organization, body",
+        "ja": "ある目的のために作られた組織",
+        "ms": "badan, institusi"
+      }
+    },
+    {
+      "id": "ja-c38-069",
+      "text": "{観測|かんそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "observation (of nature)",
+        "ja": "天気や星などを、続けて調べること",
+        "ms": "pemerhatian"
+      },
+      "note": {
+        "en": "Add します: {観測|かんそく}します.",
+        "ja": "「{観測|かんそく}します」と使います。",
+        "ms": "Tambah します: {観測|かんそく}します."
+      }
+    },
+    {
+      "id": "ja-c38-070",
+      "text": "{気象|きしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "weather conditions",
+        "ja": "雨や風など、天気の動き",
+        "ms": "keadaan cuaca"
+      }
+    },
+    {
+      "id": "ja-c38-071",
+      "text": "デマ",
+      "pos": "noun",
+      "meaning": {
+        "en": "false rumour",
+        "ja": "本当ではない、広がったうわさ",
+        "ms": "khabar angin palsu"
+      }
+    },
+    {
+      "id": "ja-c38-072",
+      "text": "{避難所|ひなんじょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evacuation shelter",
+        "ja": "災害のとき、人が逃げてきて、しばらくいる所",
+        "ms": "pusat pemindahan"
+      }
+    },
+    {
+      "id": "ja-c38-073",
+      "text": "{押|お}し{寄|よ}せます",
+      "pos": "verb",
+      "meaning": {
+        "en": "surge towards, crowd in",
+        "ja": "たくさんの物や人が、一度に来ること",
+        "ms": "menyerbu, melanda"
+      }
+    },
+    {
+      "id": "ja-c38-074",
+      "text": "{巻|ま}き{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "drag in, engulf",
+        "ja": "周りの人や物を、中に入れてしまうこと",
+        "ms": "mengheret sekali"
+      }
+    },
+    {
+      "id": "ja-c38-075",
+      "text": "{埋|う}もれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be buried",
+        "ja": "土や雪などの下になって、見えなくなること",
+        "ms": "tertimbus"
+      }
+    },
+    {
+      "id": "ja-c38-076",
+      "text": "{振|ふ}り{返|かえ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "look back",
+        "ja": "後ろを見ること。前のことを考えること",
+        "ms": "menoleh, mengimbas kembali"
+      }
+    },
+    {
+      "id": "ja-c38-077",
+      "text": "{立|た}ち{向|む}かいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stand up to, confront",
+        "ja": "難しいことから、逃げないで戦うこと",
+        "ms": "menghadapi dengan berani"
+      }
+    },
+    {
+      "id": "ja-c38-078",
+      "text": "{備|そな}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "prepare for",
+        "ja": "何かが起こったときのために、準備すること",
+        "ms": "bersedia menghadapi"
+      },
+      "note": {
+        "en": "With に: {地震|じしん}に {備|そな}えます.",
+        "ja": "「地震に備えます」と使います。",
+        "ms": "Dengan に: {地震|じしん}に {備|そな}えます."
+      }
+    },
+    {
+      "id": "ja-c38-079",
+      "text": "{揺|ゆ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "shake, sway",
+        "ja": "物が、右や左に動くこと",
+        "ms": "bergegar, bergoyang"
+      }
+    },
+    {
+      "id": "ja-c38-080",
+      "text": "{揺|ゆ}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "shake (something), rock",
+        "ja": "物を、右や左に動かすこと",
+        "ms": "menggoyangkan"
+      }
+    },
+    {
+      "id": "ja-c38-081",
+      "text": "{崩|くず}れ{落|お}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "crumble down",
+        "ja": "建物や崖が、壊れて落ちること",
+        "ms": "runtuh"
+      }
+    },
+    {
+      "id": "ja-c38-082",
+      "text": "あふれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "overflow",
+        "ja": "入れ物や川から、水などが外に出ること",
+        "ms": "melimpah"
+      }
+    },
+    {
+      "id": "ja-c38-083",
+      "text": "{溺|おぼ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "drown",
+        "ja": "水の中で、息ができなくなること",
+        "ms": "lemas"
+      }
+    },
+    {
+      "id": "ja-c38-084",
+      "text": "{逃|に}げ{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "run away, break out",
+        "ja": "急いで、その場所から逃げること",
+        "ms": "melarikan diri"
+      }
+    },
+    {
+      "id": "ja-c38-085",
+      "text": "{駆|か}けつけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "rush to (the scene)",
+        "ja": "急いで、そこへ行くこと",
+        "ms": "bergegas ke"
+      }
+    },
+    {
+      "id": "ja-c38-086",
+      "text": "{駆|か}け{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "rush into",
+        "ja": "急いで、中に入ること",
+        "ms": "meluru masuk"
+      }
+    },
+    {
+      "id": "ja-c38-087",
+      "text": "{孤立|こりつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "isolation, being cut off",
+        "ja": "周りから離れて、一人だけになること",
+        "ms": "terpencil, terputus hubungan"
+      },
+      "note": {
+        "en": "Add します: {孤立|こりつ}します.",
+        "ja": "「{孤立|こりつ}します」と使います。",
+        "ms": "Tambah します: {孤立|こりつ}します."
+      }
+    },
+    {
+      "id": "ja-c38-088",
+      "text": "{見合|みあ}わせます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hold off, put off",
+        "ja": "するのを、しばらくやめておくこと",
+        "ms": "menangguhkan"
+      }
+    },
+    {
+      "id": "ja-c38-089",
+      "text": "{励|はげ}まします",
+      "pos": "verb",
+      "meaning": {
+        "en": "encourage, cheer on",
+        "ja": "元気が出るように、声をかけること",
+        "ms": "memberi semangat"
+      }
+    },
+    {
+      "id": "ja-c38-090",
+      "text": "{立|た}ち{直|なお}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "recover, get back on one's feet",
+        "ja": "悪い状態から、元に戻ること",
+        "ms": "pulih kembali"
+      }
+    },
+    {
+      "id": "ja-c38-091",
+      "text": "{乗|の}り{越|こ}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get over, overcome",
+        "ja": "難しいことに負けないで、前へ進むこと",
+        "ms": "mengatasi"
+      }
+    },
+    {
+      "id": "ja-c38-092",
+      "text": "{耐|た}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "endure, withstand",
+        "ja": "苦しいことに、負けないで続けること",
+        "ms": "bertahan"
+      }
+    },
+    {
+      "id": "ja-c38-093",
+      "text": "ひっくり{返|かえ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "tip over, be overturned",
+        "ja": "上と下が、反対になること",
+        "ms": "terbalik"
+      }
+    },
+    {
+      "id": "ja-c38-094",
+      "text": "{収|おさ}まります",
+      "pos": "verb",
+      "meaning": {
+        "en": "die down, settle",
+        "ja": "揺れや風などが、静かになること",
+        "ms": "reda"
+      }
+    },
+    {
+      "id": "ja-c38-095",
+      "text": "{物凄|ものすご}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "tremendous, terrible",
+        "ja": "普通ではないほど、強い",
+        "ms": "dahsyat"
+      }
+    },
+    {
+      "id": "ja-c38-096",
+      "text": "{不安定|ふあんてい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unstable",
+        "ja": "すぐに変わったり、倒れたりしそうな",
+        "ms": "tidak stabil"
+      }
+    },
+    {
+      "id": "ja-c38-097",
+      "text": "{冷静|れいせい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "calm, cool-headed",
+        "ja": "あわてないで、落ち着いて考えられる",
+        "ms": "tenang"
+      }
+    },
+    {
+      "id": "ja-c38-098",
+      "text": "{無力|むりょく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "powerless",
+        "ja": "何もする力がない",
+        "ms": "tidak berdaya"
+      }
+    },
+    {
+      "id": "ja-c38-099",
+      "text": "{迅速|じんそく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "swift",
+        "ja": "とても速い。かたいことば",
+        "ms": "pantas"
+      }
+    },
+    {
+      "id": "ja-c38-100",
+      "text": "{的確|てきかく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "precise, right on target",
+        "ja": "大切なところに、よく合っている",
+        "ms": "tepat"
+      }
+    },
+    {
+      "id": "ja-c38-101",
+      "text": "{懸命|けんめい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "with all one's might",
+        "ja": "できるだけの力を出している",
+        "ms": "bersungguh-sungguh"
+      }
+    },
+    {
+      "id": "ja-c38-102",
+      "text": "{相当|そうとう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "considerably",
+        "ja": "かなり",
+        "ms": "agak, amat"
+      }
+    },
+    {
+      "id": "ja-c38-103",
+      "text": "{一斉|いっせい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "all at once",
+        "ja": "みんなが、同じ時に",
+        "ms": "serentak"
+      }
+    },
+    {
+      "id": "ja-c38-104",
+      "text": "たちまち",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in no time",
+        "ja": "とても短い間に",
+        "ms": "dalam sekelip mata"
+      }
+    },
+    {
+      "id": "ja-c38-105",
+      "text": "とっさに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "on the spur of the moment",
+        "ja": "考える時間がなくて、すぐに",
+        "ms": "secara spontan"
+      }
+    },
+    {
+      "id": "ja-c38-106",
+      "text": "いざ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "when it comes to it",
+        "ja": "本当にその時になると",
+        "ms": "apabila tiba saatnya"
+      },
+      "note": {
+        "en": "いざという とき: in an emergency.",
+        "ja": "「いざという時」：大変なことが起こった時。",
+        "ms": "いざという とき: pada saat kecemasan."
+      }
+    },
+    {
+      "id": "ja-c38-107",
+      "text": "{突如|とつじょ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "suddenly (in writing)",
+        "ja": "急に。書くときのことば",
+        "ms": "tiba-tiba"
+      }
+    },
+    {
+      "id": "ja-c38-108",
+      "text": "{辛|かろ}うじて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "barely, only just",
+        "ja": "もう少しでだめだったが、何とか",
+        "ms": "nyaris-nyaris"
+      }
+    },
+    {
+      "id": "ja-c38-109",
+      "text": "ものの",
+      "pos": "particle",
+      "meaning": {
+        "en": "although",
+        "ja": "前のことは本当だが、思ったようにならないと言うとき",
+        "ms": "walaupun"
+      }
+    },
+    {
+      "id": "ja-c38-110",
+      "text": "{末|すえ}に",
+      "pos": "particle",
+      "meaning": {
+        "en": "after (much of)",
+        "ja": "長い間いろいろした後、最後にどうなったか言うとき",
+        "ms": "setelah (lama)"
+      },
+      "forms": [
+        "{末|すえ}"
+      ]
+    },
+    {
+      "id": "ja-c38-111",
+      "text": "あげく",
+      "pos": "noun",
+      "meaning": {
+        "en": "in the end (after all that)",
+        "ja": "いろいろした後、悪い結果になったと言うとき",
+        "ms": "akhirnya (setelah itu semua)"
+      }
+    },
+    {
+      "id": "ja-c38-112",
+      "text": "{先立|さきだ}って",
+      "pos": "particle",
+      "meaning": {
+        "en": "prior to",
+        "ja": "大きなことをする前に、先に何かをすると言うとき",
+        "ms": "sebelum, mendahului"
+      },
+      "note": {
+        "en": "に {先立|さきだ}って: {工事|こうじ}に {先立|さきだ}って.",
+        "ja": "「工事に先立って」と使います。",
+        "ms": "に {先立|さきだ}って: {工事|こうじ}に {先立|さきだ}って."
+      }
+    },
+    {
+      "id": "ja-c38-113",
+      "text": "{沿|そ}って",
+      "pos": "particle",
+      "meaning": {
+        "en": "along, in line with",
+        "ja": "線や道、決まりから離れないで",
+        "ms": "menyusuri, mengikut"
+      },
+      "note": {
+        "en": "に {沿|そ}って: {川|かわ}に {沿|そ}って, {計画|けいかく}に {沿|そ}って.",
+        "ja": "「川に沿って」「計画に沿って」と使います。",
+        "ms": "に {沿|そ}って: {川|かわ}に {沿|そ}って, {計画|けいかく}に {沿|そ}って."
+      }
+    },
+    {
+      "id": "ja-c38-114",
+      "text": "〜ざるを{得|え}ません",
+      "pos": "suffix",
+      "meaning": {
+        "en": "have no choice but to",
+        "ja": "したくないが、ほかに方法がないと言うとき",
+        "ms": "terpaksa"
+      },
+      "note": {
+        "en": "しません → せざるを {得|え}ません.",
+        "ja": "「しません」は「せざるを得ません」になります。",
+        "ms": "しません → せざるを {得|え}ません."
+      },
+      "forms": [
+        "{得|え}ません",
+        "{得|え}ない",
+        "{得|え}なかった",
+        "{得|え}ませんでした"
+      ]
+    },
+    {
+      "id": "ja-c38-115",
+      "text": "{食料|しょくりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food (supplies)",
+        "ja": "食べるための物。特に、ためておく物",
+        "ms": "bekalan makanan"
+      }
+    },
+    {
+      "id": "ja-c38-116",
+      "text": "{電池|でんち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "battery",
+        "ja": "時計やラジオなどに入れて、電気を出す物",
+        "ms": "bateri"
+      }
+    },
+    {
+      "id": "ja-c38-117",
+      "text": "{明|あ}かり",
+      "pos": "noun",
+      "meaning": {
+        "en": "light, lamp",
+        "ja": "暗い所を明るくする物",
+        "ms": "cahaya, lampu"
+      }
+    },
+    {
+      "id": "ja-c38-118",
+      "text": "{風呂|ふろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bath",
+        "ja": "湯に入って、体を洗う所",
+        "ms": "mandi (tab)"
+      },
+      "forms": [
+        "お{風呂|ふろ}"
+      ]
+    },
+    {
+      "id": "ja-c38-119",
+      "text": "{当番|とうばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "person on duty, one's turn",
+        "ja": "順番に回ってくる仕事。その人",
+        "ms": "giliran bertugas"
+      }
+    },
+    {
+      "id": "ja-c38-120",
+      "text": "ガラス",
+      "pos": "noun",
+      "meaning": {
+        "en": "glass (material)",
+        "ja": "窓やコップに使う、割れやすい材料",
+        "ms": "kaca"
+      }
+    },
+    {
+      "id": "ja-c38-121",
+      "text": "リットル",
+      "pos": "counter",
+      "meaning": {
+        "en": "litre",
+        "ja": "水などの量を表す単位",
+        "ms": "liter"
+      }
+    },
+    {
+      "id": "ja-c38-122",
+      "text": "ブレーカー",
+      "pos": "noun",
+      "meaning": {
+        "en": "circuit breaker",
+        "ja": "電気を使いすぎたときなどに、電気を止める機械",
+        "ms": "suis utama elektrik"
+      }
+    },
+    {
+      "id": "ja-c38-123",
+      "text": "{履|は}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put on (shoes, trousers)",
+        "ja": "靴などを、足につけること",
+        "ms": "memakai (kasut, seluar)"
+      }
+    },
+    {
+      "id": "ja-c38-124",
+      "text": "{引|ひ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pull; go out (tide)",
+        "ja": "自分のほうへ動かすこと。水が、沖へ戻ること",
+        "ms": "menarik; surut"
+      }
+    },
+    {
+      "id": "ja-c38-125",
+      "text": "つながります",
+      "pos": "verb",
+      "meaning": {
+        "en": "get through, be connected",
+        "ja": "電話などで、話せるようになること",
+        "ms": "bersambung"
+      }
+    },
+    {
+      "id": "ja-c38-126",
+      "text": "{囲|かこ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "surround, sit round",
+        "ja": "周りに、ぐるりと並ぶこと",
+        "ms": "mengelilingi"
+      }
+    },
+    {
+      "id": "ja-c38-127",
+      "text": "{明|あ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "break (day), end (rainy season)",
+        "ja": "夜が終わって、明るくなること",
+        "ms": "terbit fajar; berakhir"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c38-f01",
+      "pattern": "___に {備|そな}えて、",
+      "sentences": [
+        {
+          "text": "{地震|じしん}‿に {備|そな}えて、{家具|かぐ}‿を {固定|こてい}しました。",
+          "meaning": {
+            "en": "I fixed the furniture in place in case of an earthquake.",
+            "ja": "新しい家に引っ越しました",
+            "ms": "Saya mengukuhkan perabot sebagai persediaan gempa bumi."
+          }
+        },
+        {
+          "text": "{停電|ていでん}‿に {備|そな}えて、{懐中電灯|かいちゅうでんとう}‿を {買|か}って おきます。",
+          "meaning": {
+            "en": "I'll buy a torch in case of a power cut.",
+            "ja": "台風が近づいています",
+            "ms": "Saya akan membeli lampu suluh sebagai persediaan putus elektrik."
+          }
+        },
+        {
+          "text": "{市|し}‿は、{水害|すいがい}‿に {備|そな}えて {堤防|ていぼう}‿を {高|たか}く した。",
+          "meaning": {
+            "en": "The city raised the embankment to be ready for floods.",
+            "ja": "川の近くの町の記事です",
+            "ms": "Pihak bandar meninggikan tebing sebagai persediaan banjir."
+          }
+        },
+        {
+          "text": "いざという とき‿に {備|そな}えて、{3日|みっか}{分|ぶん}の {水|みず}‿を {備蓄|びちく}して います。",
+          "meaning": {
+            "en": "We keep three days' water for an emergency.",
+            "ja": "近所の人と話しています",
+            "ms": "Kami menyimpan air untuk tiga hari bagi menghadapi kecemasan."
+          }
+        },
+        {
+          "text": "{来週|らいしゅう}‿の {訓練|くんれん}‿に {備|そな}えて、{経路|けいろ}‿を {確|たし}かめて ください。",
+          "meaning": {
+            "en": "Please check your route before next week's drill.",
+            "ja": "学校からのお知らせです",
+            "ms": "Sila semak laluan sebagai persediaan latihan minggu depan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f02",
+      "pattern": "___ものの、",
+      "sentences": [
+        {
+          "text": "{水|みず}‿は {買|か}った‿ものの、{置|お}く {場所|ばしょ}‿が ありません。",
+          "meaning": {
+            "en": "I've bought the water, but I have nowhere to put it.",
+            "ja": "小さいアパートに住んでいます",
+            "ms": "Air sudah dibeli, tetapi tiada tempat untuk meletaknya."
+          }
+        },
+        {
+          "text": "{揺|ゆ}れ‿は {収|おさ}まった‿ものの、まだ {安心|あんしん}‿は できない。",
+          "meaning": {
+            "en": "The shaking has died down, but we can't relax yet.",
+            "ja": "地震の後のニュースです",
+            "ms": "Gegaran sudah reda, tetapi kita belum boleh berasa lega."
+          }
+        },
+        {
+          "text": "{電気|でんき}‿は {復旧|ふっきゅう}した‿ものの、{水道|すいどう}‿は {止|と}まった まま‿だ。",
+          "meaning": {
+            "en": "The power is back, but the water is still off.",
+            "ja": "台風の三日後です",
+            "ms": "Elektrik sudah pulih, tetapi air masih terputus."
+          }
+        },
+        {
+          "text": "{訓練|くんれん}‿に {参加|さんか}した‿ものの、{手順|てじゅん}‿を もう {忘|わす}れて しまいました。",
+          "meaning": {
+            "en": "I took part in the drill, but I've already forgotten the steps.",
+            "ja": "先月の訓練の話です",
+            "ms": "Saya menyertai latihan, tetapi sudah lupa langkahnya."
+          }
+        },
+        {
+          "text": "{怖|こわ}い‿ものの、{逃|に}げ{出|だ}す わけ‿には いかなかった。",
+          "meaning": {
+            "en": "I was afraid, but I couldn't run away.",
+            "ja": "救助の隊員が話します",
+            "ms": "Saya takut, tetapi tidak boleh melarikan diri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f03",
+      "pattern": "___ざるを {得|え}ません。",
+      "sentences": [
+        {
+          "text": "この {雨|あめ}‿では、{祭|まつ}り‿を {中止|ちゅうし}せざる‿を {得|え}ません。",
+          "meaning": {
+            "en": "In this rain we have no choice but to cancel the festival.",
+            "ja": "祭りの朝、市の人が決めました",
+            "ms": "Dalam hujan begini, kami terpaksa membatalkan pesta."
+          }
+        },
+        {
+          "text": "{道|みち}‿が {通行止|つうこうど}め‿なので、{引|ひ}き{返|かえ}さざる‿を {得|え}ない。",
+          "meaning": {
+            "en": "The road is closed, so we have to turn back.",
+            "ja": "山の道を車で走っています",
+            "ms": "Jalan ditutup, jadi kami terpaksa berpatah balik."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿が {止|と}まって、{歩|ある}いて {帰|かえ}らざる‿を {得|え}ませんでした。",
+          "meaning": {
+            "en": "The trains stopped, and I had to walk home.",
+            "ja": "地震の夜の話です",
+            "ms": "Kereta api berhenti, jadi saya terpaksa berjalan kaki pulang."
+          }
+        },
+        {
+          "text": "{危険|きけん}‿な {区域|くいき}‿なので、{入|はい}る こと‿を {禁止|きんし}せざる‿を {得|え}ない。",
+          "meaning": {
+            "en": "As it is a dangerous area, we are forced to ban entry.",
+            "ja": "市のお知らせです",
+            "ms": "Kawasan itu berbahaya, jadi kami terpaksa melarang orang masuk."
+          }
+        },
+        {
+          "text": "{今回|こんかい}‿の {計画|けいかく}‿は、{見合|みあ}わせざる‿を {得|え}ない‿でしょう。",
+          "meaning": {
+            "en": "We shall probably have to put this plan off.",
+            "ja": "台風の前に、会議をしています",
+            "ms": "Rancangan kali ini nampaknya terpaksa ditangguhkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f04",
+      "pattern": "___{末|すえ}に、/ ___あげく、",
+      "sentences": [
+        {
+          "text": "{三時間|さんじかん} {話|はな}し{合|あ}った {末|すえ}に、{避難|ひなん}‿を {決|き}めました。",
+          "meaning": {
+            "en": "After three hours of talking, we decided to evacuate.",
+            "ja": "大雨の夜、家族で話しました",
+            "ms": "Setelah berbincang tiga jam, kami memutuskan untuk berpindah."
+          }
+        },
+        {
+          "text": "{二時間|にじかん} {待|ま}たされた あげく、{電車|でんしゃ}‿は {来|こ}なかった。",
+          "meaning": {
+            "en": "They kept us waiting two hours, and in the end no train came.",
+            "ja": "大雪の日の駅です",
+            "ms": "Setelah disuruh menunggu dua jam, kereta api tidak juga datang."
+          }
+        },
+        {
+          "text": "{悩|なや}んだ {末|すえ}に、{町|まち}‿に {残|のこ}る こと‿に した。",
+          "meaning": {
+            "en": "After agonising over it, I decided to stay in the town.",
+            "ja": "震災の一年後です",
+            "ms": "Setelah puas berfikir, saya memutuskan untuk tinggal di bandar ini."
+          }
+        },
+        {
+          "text": "{道|みち}‿に {迷|まよ}った あげく、けが‿まで して しまいました。",
+          "meaning": {
+            "en": "I got lost, and on top of that I got hurt.",
+            "ja": "山での失敗を話します",
+            "ms": "Saya sesat, dan akhirnya cedera pula."
+          }
+        },
+        {
+          "text": "{懸命|けんめい}‿な {救助|きゅうじょ}‿の {末|すえ}に、{全員|ぜんいん}‿が {助|たす}かった。",
+          "meaning": {
+            "en": "After an all-out rescue, everyone was saved.",
+            "ja": "朝のニュースです",
+            "ms": "Setelah usaha menyelamat yang gigih, semua orang terselamat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f05",
+      "pattern": "___に {先立|さきだ}って、",
+      "sentences": [
+        {
+          "text": "{訓練|くんれん}‿に {先立|さきだ}って、{市|し}{長|ちょう}‿が {挨拶|あいさつ}しました。",
+          "meaning": {
+            "en": "Before the drill, the mayor said a few words.",
+            "ja": "防災の日の朝です",
+            "ms": "Sebelum latihan, datuk bandar memberi ucapan."
+          }
+        },
+        {
+          "text": "{工事|こうじ}‿に {先立|さきだ}って、{住民|じゅうみん}‿への {説明|せつめい}{会|かい}‿が {開|ひら}かれた。",
+          "meaning": {
+            "en": "Before the work began, a meeting was held to explain it to residents.",
+            "ja": "堤防の工事の記事です",
+            "ms": "Sebelum kerja pembinaan, taklimat untuk penduduk diadakan."
+          }
+        },
+        {
+          "text": "{避難|ひなん}‿に {先立|さきだ}って、{火|ひ}‿を {消|け}し、{電気|でんき}‿を {切|き}って ください。",
+          "meaning": {
+            "en": "Before you evacuate, put out any fire and switch off the power.",
+            "ja": "防災の本に書いてあります",
+            "ms": "Sebelum berpindah, padamkan api dan matikan elektrik."
+          }
+        },
+        {
+          "text": "{再開|さいかい}‿に {先立|さきだ}って、{安全|あんぜん}‿の {点検|てんけん}‿を {行|おこな}います。",
+          "meaning": {
+            "en": "Before service resumes we will carry out a safety check.",
+            "ja": "駅の放送です",
+            "ms": "Sebelum perkhidmatan disambung semula, kami akan menjalankan pemeriksaan keselamatan."
+          }
+        },
+        {
+          "text": "{旅行|りょこう}‿に {先立|さきだ}って、{避難|ひなん}‿の {方法|ほうほう}‿を {調|しら}べる べきだ。",
+          "meaning": {
+            "en": "Before a trip you should find out how to evacuate.",
+            "ja": "旅行の本に書いてあります",
+            "ms": "Sebelum melancong, anda patut mengetahui cara berpindah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f06",
+      "pattern": "___ない うちに、",
+      "sentences": [
+        {
+          "text": "{暗|くら}く ならない うち‿に、{高台|たかだい}‿へ {行|い}きましょう。",
+          "meaning": {
+            "en": "Let's get to high ground before it gets dark.",
+            "ja": "夕方、警報が出ました",
+            "ms": "Mari ke tanah tinggi sebelum gelap."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {強|つよ}く ならない うち‿に、{避難|ひなん}して ください。",
+          "meaning": {
+            "en": "Please evacuate before the rain gets heavy.",
+            "ja": "市の放送です",
+            "ms": "Sila berpindah sebelum hujan semakin lebat."
+          }
+        },
+        {
+          "text": "{忘|わす}れない うち‿に、{家族|かぞく}‿の {電話番号|でんわばんごう}‿を {書|か}いて おく。",
+          "meaning": {
+            "en": "I write down my family's phone numbers before I forget.",
+            "ja": "電話が使えないときのためです",
+            "ms": "Saya menulis nombor telefon keluarga sebelum terlupa."
+          }
+        },
+        {
+          "text": "{川|かわ}‿の {水|みず}‿が あふれない うち‿に、{車|くるま}‿を {移動|いどう}した。",
+          "meaning": {
+            "en": "We moved the car before the river overflowed.",
+            "ja": "川の近くに住んでいます",
+            "ms": "Kami mengalihkan kereta sebelum sungai melimpah."
+          }
+        },
+        {
+          "text": "{冷|さ}めない うち‿に、{温|あたた}かい スープ‿を どうぞ。",
+          "meaning": {
+            "en": "Have some hot soup before it goes cold.",
+            "ja": "避難所で、食べ物を配っています",
+            "ms": "Silakan minum sup panas sebelum sejuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f07",
+      "pattern": "___に {沿|そ}って、",
+      "sentences": [
+        {
+          "text": "{川|かわ}‿に {沿|そ}って {歩|ある}く‿と、{避難所|ひなんじょ}‿が {見|み}えます。",
+          "meaning": {
+            "en": "If you walk along the river you'll see the shelter.",
+            "ja": "道を教えています",
+            "ms": "Jika berjalan menyusuri sungai, anda akan nampak pusat pemindahan."
+          }
+        },
+        {
+          "text": "{計画|けいかく}‿に {沿|そ}って、{復興|ふっこう}‿が {進|すす}んで いる。",
+          "meaning": {
+            "en": "The rebuilding is going ahead according to plan.",
+            "ja": "三年後の町の記事です",
+            "ms": "Pembangunan semula berjalan mengikut rancangan."
+          }
+        },
+        {
+          "text": "{手順|てじゅん}‿に {沿|そ}って、{落|お}ち{着|つ}いて {行動|こうどう}して ください。",
+          "meaning": {
+            "en": "Follow the steps and act calmly.",
+            "ja": "訓練で、先生が言います",
+            "ms": "Ikut langkah-langkah dan bertindak dengan tenang."
+          }
+        },
+        {
+          "text": "{海岸|かいがん}‿に {沿|そ}って、{新|あたら}しい {堤防|ていぼう}‿が {作|つく}られた。",
+          "meaning": {
+            "en": "A new sea wall was built along the coast.",
+            "ja": "港の町の話です",
+            "ms": "Benteng baharu dibina di sepanjang pantai."
+          }
+        },
+        {
+          "text": "みなさん‿の {希望|きぼう}‿に {沿|そ}って、{物資|ぶっし}‿を {配|くば}ります。",
+          "meaning": {
+            "en": "We'll hand out supplies according to what you've asked for.",
+            "ja": "避難所の係の人が言います",
+            "ms": "Kami akan mengagihkan bekalan mengikut permintaan anda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c38-f08",
+      "pattern": "___か ___ないかの うちに、",
+      "sentences": [
+        {
+          "text": "{警報|けいほう}‿が {鳴|な}る‿か {鳴|な}らない‿かの うち‿に、{揺|ゆ}れ{始|はじ}めました。",
+          "meaning": {
+            "en": "The alarm had hardly sounded when the shaking began.",
+            "ja": "地震の時のことを話します",
+            "ms": "Sebaik sahaja amaran berbunyi, gegaran pun bermula."
+          }
+        },
+        {
+          "text": "{布団|ふとん}‿に {入|はい}る‿か {入|はい}らない‿かの うち‿に、{電話|でんわ}‿が {鳴|な}った。",
+          "meaning": {
+            "en": "I was barely in bed when the phone rang.",
+            "ja": "昨日の夜のことです",
+            "ms": "Baru sahaja masuk ke tempat tidur, telefon berbunyi."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が やむ‿か やまない‿かの うち‿に、みんな {外|そと}‿へ {出|で}た。",
+          "meaning": {
+            "en": "The rain had scarcely stopped when everyone went out.",
+            "ja": "一日中、家の中にいました",
+            "ms": "Hujan baru hendak berhenti, semua orang sudah keluar."
+          }
+        },
+        {
+          "text": "{外|そと}‿に {出|で}る‿か {出|で}ない‿かの うち‿に、{壁|かべ}‿が {崩|くず}れ{落|お}ちた。",
+          "meaning": {
+            "en": "I had barely got outside when the wall came down.",
+            "ja": "古い建物にいました",
+            "ms": "Baru sahaja saya keluar, dinding pun runtuh."
+          }
+        },
+        {
+          "text": "{言|い}い{終|お}わる‿か {終|お}わらない‿かの うち‿に、{彼|かれ}‿は {走|はし}り{出|だ}した。",
+          "meaning": {
+            "en": "The words were hardly out of my mouth when he ran off.",
+            "ja": "「津波が来る」と言いました",
+            "ms": "Belum habis saya bercakap, dia sudah berlari."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "After the shaking",
+      "ja": "揺れが収まって",
+      "ms": "Selepas gegaran reda"
+    },
+    "lines": [
+      {
+        "id": "ja-c38-s01",
+        "speaker": "{山田|やまだ}",
+        "text": "アイナさん、{大丈夫|だいじょうぶ}‿ですか。{隣|となり}‿の {山田|やまだ}‿です。",
+        "meaning": {
+          "en": "Aina, are you all right? It's Yamada from next door.",
+          "ms": "Aina, awak tak apa-apa? Saya Yamada dari sebelah."
+        }
+      },
+      {
+        "id": "ja-c38-s02",
+        "speaker": "アイナ",
+        "text": "はい、{何|なん}‿とか。{寝|ね}た‿か {寝|ね}ない‿かの うち‿に {揺|ゆ}れ{始|はじ}めて、{本当|ほんとう}‿に {怖|こわ}かった‿です。",
+        "meaning": {
+          "en": "Yes, just about. I'd barely gone to bed when it started shaking. I was really scared.",
+          "ms": "Ya, bolehlah. Baru sahaja saya baring, gegaran bermula. Takut sungguh."
+        },
+        "wrong": [
+          {
+            "text": "はい、{何|なん}‿とか。{寝|ね}た‿ものの、よく {眠|ねむ}れました‿か。",
+            "why": {
+              "en": "She asks herself a question that's meant for someone else.",
+              "ja": "自分のことを、相手に聞いています。",
+              "ms": "Soalan itu tentang diri sendiri tetapi ditanya kepada orang lain."
+            }
+          },
+          {
+            "text": "はい、{大丈夫|だいじょうぶ}‿です。{地震|じしん}‿は {楽|たの}しい‿ですね。",
+            "why": {
+              "en": "A frightening night isn't “fun”.",
+              "ja": "怖い夜に「楽しい」は変です。",
+              "ms": "Malam yang menakutkan bukan “seronok”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s03",
+        "speaker": "{山田|やまだ}",
+        "text": "{家具|かぐ}‿は {倒|たお}れて いません‿か。けが‿は？",
+        "meaning": {
+          "en": "Did any furniture fall? Are you hurt?",
+          "ms": "Ada perabot yang jatuh? Awak cedera?"
+        },
+        "wrong": [
+          {
+            "text": "{家具|かぐ}‿は {買|か}いました‿か。いくら‿でしたか。",
+            "why": {
+              "en": "This isn't the time to talk about shopping.",
+              "ja": "今は、買い物の話をするときではありません。",
+              "ms": "Bukan masanya bercakap tentang membeli-belah."
+            }
+          },
+          {
+            "text": "{家具|かぐ}‿は {倒|たお}れざる‿を {得|え}ません‿か。",
+            "why": {
+              "en": "ざるを {得|え}ません is for people's choices.",
+              "ja": "「ざるを得ません」は、人が決めることに使います。",
+              "ms": "ざるを {得|え}ません untuk pilihan orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s04",
+        "speaker": "アイナ",
+        "text": "{地震|じしん}‿に {備|そな}えて {固定|こてい}して いた‿ので、{無事|ぶじ}‿でした。でも、{皿|さら}‿が {割|わ}れて、{破片|はへん}‿が {床|ゆか}‿に…。",
+        "meaning": {
+          "en": "I'd fixed it in case of a quake, so it's fine. But plates broke, and there are bits all over the floor...",
+          "ms": "Saya sudah mengukuhkannya sebagai persediaan, jadi selamat. Tetapi pinggan pecah, serpihannya di lantai..."
+        },
+        "wrong": [
+          {
+            "text": "{地震|じしん}‿に {先立|さきだ}って {固定|こてい}して いた‿ので、{皿|さら}‿が {割|わ}れました。",
+            "why": {
+              "en": "に {先立|さきだ}って is for planned events.",
+              "ja": "「に先立って」は、予定のあることに使います。",
+              "ms": "に {先立|さきだ}って untuk acara yang dirancang."
+            }
+          },
+          {
+            "text": "{固定|こてい}しなかった‿ので、{無事|ぶじ}‿でした。",
+            "why": {
+              "en": "Not fixing it wouldn't keep it safe.",
+              "ja": "固定しないと、危ないです。",
+              "ms": "Tanpa mengukuhkannya, ia tidak selamat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s05",
+        "speaker": "{山田|やまだ}",
+        "text": "{靴|くつ}‿を {履|は}かない うち‿に {歩|ある}いて‿は だめ‿ですよ。{余震|よしん}‿も {来|く}る‿かもしれません。",
+        "meaning": {
+          "en": "Don't walk about before you've put shoes on. There may be aftershocks too.",
+          "ms": "Jangan berjalan sebelum memakai kasut. Mungkin ada gegaran susulan."
+        },
+        "wrong": [
+          {
+            "text": "{靴|くつ}‿を {履|は}いて、すぐ {寝|ね}て ください。",
+            "why": {
+              "en": "Sleeping in shoes doesn't help now.",
+              "ja": "今は、寝る時ではありません。",
+              "ms": "Sekarang bukan masa untuk tidur."
+            }
+          },
+          {
+            "text": "{靴|くつ}‿を {履|は}く うち‿に {歩|ある}いて‿は だめ‿ですよ。",
+            "why": {
+              "en": "Before it happens: 〜ない うちに.",
+              "ja": "「履かないうちに」です。",
+              "ms": "Sebelum berlaku: 〜ない うちに."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s06",
+        "speaker": "アイナ",
+        "text": "はい。{電話|でんわ}‿を かけた‿ものの、つながりません。{家族|かぞく}‿が {心配|しんぱい}して いる‿と {思|おも}う‿んですが…。",
+        "meaning": {
+          "en": "All right. I tried phoning, but I can't get through. My family must be worried...",
+          "ms": "Baik. Saya cuba menelefon, tetapi tidak dapat. Keluarga saya tentu risau..."
+        },
+        "wrong": [
+          {
+            "text": "はい。{電話|でんわ}‿を かけた‿ので、つながりません。",
+            "why": {
+              "en": "You didn't fail because you phoned.",
+              "ja": "電話をかけたことは、理由ではありません。",
+              "ms": "Menelefon bukan sebab tidak dapat."
+            }
+          },
+          {
+            "text": "はい。{電話|でんわ}‿を かけた あげく、{話|はな}せて うれしい‿です。",
+            "why": {
+              "en": "あげく ends badly.",
+              "ja": "「あげく」の後ろは、悪い結果です。",
+              "ms": "あげく berakhir dengan buruk."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s07",
+        "speaker": "{山田|やまだ}",
+        "text": "{災害|さいがい}‿の とき‿は、{伝言|でんごん}‿を {残|のこ}せる {番号|ばんごう}‿が あります‿よ。いっしょに やって みましょう。",
+        "meaning": {
+          "en": "In a disaster there's a number where you can leave a message. Let's do it together.",
+          "ms": "Semasa bencana ada nombor untuk meninggalkan pesanan. Mari kita buat bersama."
+        },
+        "wrong": [
+          {
+            "text": "{災害|さいがい}‿の とき‿は、{家族|かぞく}‿の こと‿を {忘|わす}れましょう。",
+            "why": {
+              "en": "She needs to tell them she's safe.",
+              "ja": "家族に無事だと伝えることが大切です。",
+              "ms": "Dia perlu memberitahu keluarga dia selamat."
+            }
+          },
+          {
+            "text": "{災害|さいがい}‿の とき‿は、{番号|ばんごう}‿が ありません。だから、{番号|ばんごう}‿を {押|お}しましょう。",
+            "why": {
+              "en": "That contradicts itself.",
+              "ja": "番号がないなら、押せません。",
+              "ms": "Itu bercanggah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s08",
+        "speaker": "アイナ",
+        "text": "{助|たす}かります。この {後|あと}‿は、どう すれば いい‿ですか。",
+        "meaning": {
+          "en": "That helps. What should I do after this?",
+          "ms": "Terima kasih banyak. Selepas ini, apa patut saya buat?"
+        },
+        "wrong": [
+          {
+            "text": "{助|たす}かります。さようなら。",
+            "why": {
+              "en": "He is still helping you; don't end it there.",
+              "ja": "まだ話が続いています。",
+              "ms": "Dia masih membantu; jangan tamatkan di situ."
+            }
+          },
+          {
+            "text": "{助|たす}けました。この {後|あと}‿は、どう すれば いい‿ですか。",
+            "why": {
+              "en": "{助|たす}けました = I saved someone.",
+              "ja": "「助けました」は、自分が人を助けたという意味です。",
+              "ms": "{助|たす}けました = saya menyelamatkan orang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c38-s09",
+        "speaker": "{山田|やまだ}",
+        "text": "{市|し}‿の {案内|あんない}‿に {沿|そ}って、{明|あか}るく なったら {避難所|ひなんじょ}‿へ {行|い}きましょう。{一人|ひとり}で‿は ない‿ですよ。",
+        "meaning": {
+          "en": "We'll follow the city's instructions and go to the shelter when it gets light. You're not alone.",
+          "ms": "Kita ikut arahan bandar dan pergi ke pusat pemindahan apabila cerah. Awak tidak keseorangan."
+        },
+        "wrong": [
+          {
+            "text": "{市|し}‿の {案内|あんない}‿を{通|とお}して、{寝|ね}ましょう。",
+            "why": {
+              "en": "That doesn't tell her what to do next.",
+              "ja": "次に何をするか、わかりません。",
+              "ms": "Itu tidak memberitahu apa yang perlu dibuat."
+            }
+          },
+          {
+            "text": "{市|し}‿の {案内|あんない}‿に {沿|そ}って、{案内|あんない}‿を {捨|す}てましょう。",
+            "why": {
+              "en": "If you follow it, you don't throw it away.",
+              "ja": "「沿って」は、そのとおりにすることです。",
+              "ms": "Jika mengikutnya, jangan membuangnya."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c38-001",
+      "ja-c38-002",
+      "ja-c38-003",
+      "ja-c38-009",
+      "ja-c38-012",
+      "ja-c38-016",
+      "ja-c38-018",
+      "ja-c38-019",
+      "ja-c38-028",
+      "ja-c38-044",
+      "ja-c38-046",
+      "ja-c38-049",
+      "ja-c38-050",
+      "ja-c38-051",
+      "ja-c38-052",
+      "ja-c38-053",
+      "ja-c38-058",
+      "ja-c38-061",
+      "ja-c38-062",
+      "ja-c38-063",
+      "ja-c38-064",
+      "ja-c38-065",
+      "ja-c38-072",
+      "ja-c38-076",
+      "ja-c38-078",
+      "ja-c38-079",
+      "ja-c38-082",
+      "ja-c38-084",
+      "ja-c38-085",
+      "ja-c38-088",
+      "ja-c38-089",
+      "ja-c38-090",
+      "ja-c38-091",
+      "ja-c38-093",
+      "ja-c38-094",
+      "ja-c38-097",
+      "ja-c38-101",
+      "ja-c38-103",
+      "ja-c38-104",
+      "ja-c38-105",
+      "ja-c38-106",
+      "ja-c38-109",
+      "ja-c38-110",
+      "ja-c38-111",
+      "ja-c38-112",
+      "ja-c38-113",
+      "ja-c38-114",
+      "ja-c38-115",
+      "ja-c38-117",
+      "ja-c38-123",
+      "ja-c38-124",
+      "ja-c38-125"
+    ],
+    "patterns": [
+      "ja-c38-f01",
+      "ja-c38-f02",
+      "ja-c38-f03",
+      "ja-c38-f04",
+      "ja-c38-f05",
+      "ja-c38-f06",
+      "ja-c38-f07"
+    ]
+  }
+}

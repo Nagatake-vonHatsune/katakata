@@ -58,6 +58,7 @@ describe('marked Japanese text', () => {
     expect(orders(`{友|とも}だち${CUT}が {作|つく}った ケーキ${CUT}を {食|た}べました。`)).toEqual(['友だちが作ったケーキを食べました']);
     expect(orders(`{車|くるま}${CUT}を {運転|うんてん}する こと${CUT}が できます。`)).toEqual(['車を運転することができます']);
     expect(orders(`これ${CUT}を {見|み}て${CUT}も いいです${CUT}か。`)).toEqual(['これを見てもいいですか']);
+    expect(orders(`{本当|ほんとう}${CUT}の こと${CUT}を {言|い}わずに${CUT}は いられません。`)).toEqual(['本当のことを言わずにはいられません']);
     expect(orders(`{駅|えき}${CUT}へ {友|とも}だち${CUT}を {迎|むか}え${CUT}に {行|い}きました。`)).toEqual(['駅へ友だちを迎えに行きました']);
     expect(orders(`{駅|えき}${CUT}で {拾|ひろ}った {財布|さいふ}${CUT}を {交番|こうばん}${CUT}に {届|とど}けました。`)).toEqual(expect.arrayContaining(['駅で拾った財布を交番に届けました', '交番に駅で拾った財布を届けました']));
   });
@@ -109,6 +110,7 @@ describe('the Japanese course', () => {
     const { counters } = rules;
     expect(wrongCounts('{一|いち}{週間|しゅうかん}、{三|さん}{人|ひと}、{六|ろく}か{月|げつ}、{何|なに}{人|ひと}、{何|なに}{度|ど}', counters)).toHaveLength(5);
     expect(wrongCounts('{一|ひと}{人|り}、{三|さん}{分|ぶん}の{一|いち}、{三|さん}{年|ねん}、{何|なん}{人|にん}', counters)).toEqual([]);
+    expect(wrongCounts('{何|なに}でも、{何|なに}だ、{何|なん}でも、{何|なに}も', counters)).toHaveLength(2);
     const raw = import.meta.glob(['../../content/ja/{kelas,bacaan,latihan,guru}/c*.json', '../../content/cerita/ja/c*.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
     for (const [f, text] of Object.entries(raw)) expect(wrongCounts(text, counters), f).toEqual([]);
   });

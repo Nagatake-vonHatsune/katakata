@@ -1,0 +1,2068 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c32",
+  "chapter": 32,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{川|かわ}‿を {守|まも}る ために",
+    "ja": "環境を守る",
+    "ms": "Demi sungai ini"
+  },
+  "can": {
+    "en": "Talk about rivers, rubbish and energy, say what must be done and what happens if nobody does it, and follow a report on the environment.",
+    "ja": "川やごみ、エネルギーについて話し、何をしなければならないか、しなければどうなるかを言い、環境についての報告を読むことができます。",
+    "ms": "Bercakap tentang sungai, sampah dan tenaga, menyatakan apa yang mesti dibuat dan apa akan jadi jika tiada tindakan, dan memahami laporan tentang alam sekitar."
+  },
+  "cards": [
+    {
+      "id": "ja-c32-001",
+      "text": "{地球|ちきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the earth",
+        "ja": "人や動物が住んでいる、この星",
+        "ms": "bumi"
+      }
+    },
+    {
+      "id": "ja-c32-002",
+      "text": "{自然|しぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nature",
+        "ja": "人が作っていない、山や川、生き物など",
+        "ms": "alam semula jadi"
+      }
+    },
+    {
+      "id": "ja-c32-003",
+      "text": "{保護|ほご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "protection",
+        "ja": "弱いものや大切なものを守ること",
+        "ms": "perlindungan"
+      },
+      "note": {
+        "en": "Add します: {保護|ほご}します.",
+        "ja": "「{保護|ほご}します」と使います。",
+        "ms": "Tambah します: {保護|ほご}します."
+      }
+    },
+    {
+      "id": "ja-c32-004",
+      "text": "{人類|じんるい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the human race",
+        "ja": "世界中のすべての人間",
+        "ms": "umat manusia"
+      }
+    },
+    {
+      "id": "ja-c32-005",
+      "text": "{気温|きおん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(air) temperature",
+        "ja": "空気の温度",
+        "ms": "suhu udara"
+      }
+    },
+    {
+      "id": "ja-c32-006",
+      "text": "{気候|きこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "climate",
+        "ja": "その土地の、長い間の天気のようす",
+        "ms": "iklim"
+      }
+    },
+    {
+      "id": "ja-c32-007",
+      "text": "{空気|くうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "air",
+        "ja": "私たちが吸っているもの",
+        "ms": "udara"
+      }
+    },
+    {
+      "id": "ja-c32-008",
+      "text": "{大気|たいき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the atmosphere",
+        "ja": "地球のまわりにある空気",
+        "ms": "atmosfera"
+      },
+      "near": [
+        "{空気|くうき}"
+      ]
+    },
+    {
+      "id": "ja-c32-009",
+      "text": "{酸素|さんそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "oxygen",
+        "ja": "息をするとき、体に必要なもの",
+        "ms": "oksigen"
+      }
+    },
+    {
+      "id": "ja-c32-010",
+      "text": "{二酸化炭素|にさんかたんそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "carbon dioxide",
+        "ja": "物を燃やすと出る、目に見えないもの",
+        "ms": "karbon dioksida"
+      }
+    },
+    {
+      "id": "ja-c32-011",
+      "text": "{水素|すいそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hydrogen",
+        "ja": "いちばん軽い気体。新しい燃料としても使われる",
+        "ms": "hidrogen"
+      }
+    },
+    {
+      "id": "ja-c32-012",
+      "text": "{汚染|おせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pollution",
+        "ja": "空気や水が汚くなること",
+        "ms": "pencemaran"
+      },
+      "note": {
+        "en": "Add します: {汚染|おせん}します.",
+        "ja": "「{汚染|おせん}します」と使います。",
+        "ms": "Tambah します: {汚染|おせん}します."
+      }
+    },
+    {
+      "id": "ja-c32-013",
+      "text": "{煙突|えんとつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chimney",
+        "ja": "工場などの、煙が出る高い所",
+        "ms": "cerobong asap"
+      }
+    },
+    {
+      "id": "ja-c32-014",
+      "text": "プラスチック",
+      "pos": "noun",
+      "meaning": {
+        "en": "plastic",
+        "ja": "袋や容器などに使う、軽くて丈夫な材料",
+        "ms": "plastik"
+      }
+    },
+    {
+      "id": "ja-c32-015",
+      "text": "ストロー",
+      "pos": "noun",
+      "meaning": {
+        "en": "straw",
+        "ja": "飲み物を飲むときに使う、細い物",
+        "ms": "penyedut minuman"
+      }
+    },
+    {
+      "id": "ja-c32-016",
+      "text": "{使|つか}い{捨|す}て",
+      "pos": "noun",
+      "meaning": {
+        "en": "throwaway, single-use",
+        "ja": "一回だけ使って、すぐ捨てること",
+        "ms": "pakai buang"
+      }
+    },
+    {
+      "id": "ja-c32-017",
+      "text": "{割|わ}り{箸|ばし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disposable chopsticks",
+        "ja": "使う前に二つに割る、木の箸",
+        "ms": "penyepit pakai buang"
+      }
+    },
+    {
+      "id": "ja-c32-018",
+      "text": "{再生|さいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "recycling, renewal",
+        "ja": "使った物を、また使えるようにすること",
+        "ms": "kitar semula, pembaharuan"
+      },
+      "note": {
+        "en": "Add します: {再生|さいせい}します.",
+        "ja": "「{再生|さいせい}します」と使います。",
+        "ms": "Tambah します: {再生|さいせい}します."
+      }
+    },
+    {
+      "id": "ja-c32-019",
+      "text": "{材料|ざいりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "material, ingredient",
+        "ja": "物を作るときに使うもの",
+        "ms": "bahan"
+      }
+    },
+    {
+      "id": "ja-c32-020",
+      "text": "{資源|しげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "resources",
+        "ja": "石油や水、木など、人が使う大切なもの",
+        "ms": "sumber"
+      }
+    },
+    {
+      "id": "ja-c32-021",
+      "text": "エネルギー",
+      "pos": "noun",
+      "meaning": {
+        "en": "energy",
+        "ja": "物を動かしたり、熱を作ったりする力",
+        "ms": "tenaga"
+      }
+    },
+    {
+      "id": "ja-c32-022",
+      "text": "{電力|でんりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "electric power",
+        "ja": "電気の力",
+        "ms": "kuasa elektrik"
+      }
+    },
+    {
+      "id": "ja-c32-023",
+      "text": "{発電|はつでん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "generating electricity",
+        "ja": "電気を作ること",
+        "ms": "penjanaan elektrik"
+      },
+      "note": {
+        "en": "Add します: {発電|はつでん}します.",
+        "ja": "「{発電|はつでん}します」と使います。",
+        "ms": "Tambah します: {発電|はつでん}します."
+      }
+    },
+    {
+      "id": "ja-c32-024",
+      "text": "{太陽|たいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the sun",
+        "ja": "昼、空で光っている星",
+        "ms": "matahari"
+      }
+    },
+    {
+      "id": "ja-c32-025",
+      "text": "{日光|にっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sunlight",
+        "ja": "太陽の光",
+        "ms": "cahaya matahari"
+      }
+    },
+    {
+      "id": "ja-c32-026",
+      "text": "{光|ひかり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "light",
+        "ja": "太陽や電気の明るさ",
+        "ms": "cahaya"
+      }
+    },
+    {
+      "id": "ja-c32-027",
+      "text": "{影|かげ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shadow",
+        "ja": "光が当たらないで、暗い所",
+        "ms": "bayang"
+      }
+    },
+    {
+      "id": "ja-c32-028",
+      "text": "{紫外線|しがいせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ultraviolet rays",
+        "ja": "肌によくない、目に見えない太陽の光",
+        "ms": "sinar ultraungu"
+      }
+    },
+    {
+      "id": "ja-c32-029",
+      "text": "{原子力|げんしりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nuclear power",
+        "ja": "とても小さいものから作る、大きいエネルギー",
+        "ms": "tenaga nuklear"
+      }
+    },
+    {
+      "id": "ja-c32-030",
+      "text": "{風力|ふうりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wind power",
+        "ja": "風の力",
+        "ms": "tenaga angin"
+      }
+    },
+    {
+      "id": "ja-c32-031",
+      "text": "{火力|かりょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thermal power; heat",
+        "ja": "燃料を燃やして作る力",
+        "ms": "tenaga haba; kekuatan api"
+      }
+    },
+    {
+      "id": "ja-c32-032",
+      "text": "{燃料|ねんりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fuel",
+        "ja": "燃やして、熱や力を作るもの",
+        "ms": "bahan api"
+      }
+    },
+    {
+      "id": "ja-c32-033",
+      "text": "{石炭|せきたん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "coal",
+        "ja": "燃料になる、黒い石",
+        "ms": "arang batu"
+      }
+    },
+    {
+      "id": "ja-c32-034",
+      "text": "{森|もり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "forest, woods",
+        "ja": "木がたくさんある所",
+        "ms": "hutan"
+      },
+      "near": [
+        "{森林|しんりん}",
+        "{林|はやし}"
+      ]
+    },
+    {
+      "id": "ja-c32-035",
+      "text": "{森林|しんりん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "forest (as a resource)",
+        "ja": "木が広く生えている土地",
+        "ms": "hutan (sebagai sumber)"
+      },
+      "near": [
+        "{森|もり}",
+        "{林|はやし}"
+      ]
+    },
+    {
+      "id": "ja-c32-036",
+      "text": "{林|はやし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grove, small wood",
+        "ja": "森より小さく、木が生えている所",
+        "ms": "hutan kecil, dusun"
+      },
+      "near": [
+        "{森|もり}",
+        "{森林|しんりん}"
+      ]
+    },
+    {
+      "id": "ja-c32-037",
+      "text": "{砂漠|さばく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "desert",
+        "ja": "雨が少なく、砂ばかりの土地",
+        "ms": "gurun"
+      }
+    },
+    {
+      "id": "ja-c32-038",
+      "text": "{草原|そうげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grassland",
+        "ja": "草が広く生えている所",
+        "ms": "padang rumput"
+      }
+    },
+    {
+      "id": "ja-c32-039",
+      "text": "{湿地|しっち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wetland",
+        "ja": "水が多く、いつもぬれている土地",
+        "ms": "tanah lembap"
+      }
+    },
+    {
+      "id": "ja-c32-040",
+      "text": "{波|なみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wave",
+        "ja": "海の水が、上がったり下がったりする動き",
+        "ms": "ombak"
+      }
+    },
+    {
+      "id": "ja-c32-041",
+      "text": "{砂浜|すなはま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sandy beach",
+        "ja": "海の近くの、砂の広い所",
+        "ms": "pantai berpasir"
+      }
+    },
+    {
+      "id": "ja-c32-042",
+      "text": "{海洋|かいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the ocean",
+        "ja": "広い海",
+        "ms": "lautan"
+      }
+    },
+    {
+      "id": "ja-c32-043",
+      "text": "{海面|かいめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the surface of the sea, sea level",
+        "ja": "海のいちばん上のところ",
+        "ms": "permukaan laut"
+      }
+    },
+    {
+      "id": "ja-c32-044",
+      "text": "{岸|きし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shore, bank",
+        "ja": "海や川と、陸の間の所",
+        "ms": "tebing, pantai"
+      }
+    },
+    {
+      "id": "ja-c32-045",
+      "text": "{上流|じょうりゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "upstream",
+        "ja": "川の、始まりに近いほう",
+        "ms": "hulu sungai"
+      }
+    },
+    {
+      "id": "ja-c32-046",
+      "text": "{下流|かりゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "downstream",
+        "ja": "川の、海に近いほう",
+        "ms": "hilir sungai"
+      }
+    },
+    {
+      "id": "ja-c32-047",
+      "text": "{水質|すいしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "water quality",
+        "ja": "水がきれいかどうか",
+        "ms": "kualiti air"
+      }
+    },
+    {
+      "id": "ja-c32-048",
+      "text": "{水源|すいげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "source of water",
+        "ja": "水が出てくる、もとの所",
+        "ms": "sumber air"
+      }
+    },
+    {
+      "id": "ja-c32-049",
+      "text": "{泥|どろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mud",
+        "ja": "水を含んだ、やわらかい土",
+        "ms": "lumpur"
+      }
+    },
+    {
+      "id": "ja-c32-050",
+      "text": "{土|つち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soil, earth",
+        "ja": "草や木が育つ、地面のもの",
+        "ms": "tanah"
+      }
+    },
+    {
+      "id": "ja-c32-051",
+      "text": "{地面|じめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the ground",
+        "ja": "人が立って歩く所",
+        "ms": "permukaan tanah"
+      }
+    },
+    {
+      "id": "ja-c32-052",
+      "text": "{氷河|ひょうが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "glacier",
+        "ja": "とても大きい氷の川",
+        "ms": "glasier"
+      }
+    },
+    {
+      "id": "ja-c32-053",
+      "text": "{北極|ほっきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the North Pole, the Arctic",
+        "ja": "地球のいちばん北の所",
+        "ms": "Kutub Utara"
+      }
+    },
+    {
+      "id": "ja-c32-054",
+      "text": "{南極|なんきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the South Pole, the Antarctic",
+        "ja": "地球のいちばん南の所",
+        "ms": "Kutub Selatan"
+      }
+    },
+    {
+      "id": "ja-c32-055",
+      "text": "{生|い}き{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "living thing",
+        "ja": "動物や虫、魚、草など、生きているもの",
+        "ms": "hidupan"
+      }
+    },
+    {
+      "id": "ja-c32-056",
+      "text": "{野生|やせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wild (animals, plants)",
+        "ja": "人が育てないで、自然の中で生きていること",
+        "ms": "liar"
+      }
+    },
+    {
+      "id": "ja-c32-057",
+      "text": "{植物|しょくぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plant",
+        "ja": "草や木や花",
+        "ms": "tumbuhan"
+      }
+    },
+    {
+      "id": "ja-c32-058",
+      "text": "{昆虫|こんちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "insect",
+        "ja": "足が六本ある虫",
+        "ms": "serangga"
+      }
+    },
+    {
+      "id": "ja-c32-059",
+      "text": "{象|ぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "elephant",
+        "ja": "鼻が長い、とても大きい動物",
+        "ms": "gajah"
+      }
+    },
+    {
+      "id": "ja-c32-060",
+      "text": "{虎|とら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tiger",
+        "ja": "黄色と黒の、強い動物",
+        "ms": "harimau"
+      }
+    },
+    {
+      "id": "ja-c32-061",
+      "text": "{猿|さる}",
+      "pos": "noun",
+      "meaning": {
+        "en": "monkey",
+        "ja": "木に登るのが上手な、人に似た動物",
+        "ms": "monyet"
+      }
+    },
+    {
+      "id": "ja-c32-062",
+      "text": "{熊|くま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bear",
+        "ja": "山に住む、大きくて力が強い動物",
+        "ms": "beruang"
+      }
+    },
+    {
+      "id": "ja-c32-063",
+      "text": "{鹿|しか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "deer",
+        "ja": "頭に角がある、足が速い動物",
+        "ms": "rusa"
+      }
+    },
+    {
+      "id": "ja-c32-064",
+      "text": "{絶滅|ぜつめつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "extinction",
+        "ja": "その種類の生き物が、一つもいなくなること",
+        "ms": "kepupusan"
+      },
+      "note": {
+        "en": "Add します: {絶滅|ぜつめつ}します.",
+        "ja": "「{絶滅|ぜつめつ}します」と使います。",
+        "ms": "Tambah します: {絶滅|ぜつめつ}します."
+      }
+    },
+    {
+      "id": "ja-c32-065",
+      "text": "{種|しゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "species",
+        "ja": "生き物の種類",
+        "ms": "spesies"
+      }
+    },
+    {
+      "id": "ja-c32-066",
+      "text": "{巣|す}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nest",
+        "ja": "鳥や虫が、子を育てる所",
+        "ms": "sarang"
+      }
+    },
+    {
+      "id": "ja-c32-067",
+      "text": "{群|む}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "herd, flock, school",
+        "ja": "動物がたくさん集まったもの",
+        "ms": "kumpulan, kawanan"
+      }
+    },
+    {
+      "id": "ja-c32-068",
+      "text": "{漁師|りょうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fisherman",
+        "ja": "魚をとる仕事の人",
+        "ms": "nelayan"
+      }
+    },
+    {
+      "id": "ja-c32-069",
+      "text": "{活動|かつどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "activity, campaign",
+        "ja": "目的のために、人が集まってすること",
+        "ms": "kegiatan, aktiviti"
+      },
+      "note": {
+        "en": "Add します: {活動|かつどう}します.",
+        "ja": "「{活動|かつどう}します」と使います。",
+        "ms": "Tambah します: {活動|かつどう}します."
+      }
+    },
+    {
+      "id": "ja-c32-070",
+      "text": "{取|と}り{組|く}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "effort, initiative",
+        "ja": "問題をなくすために、していること",
+        "ms": "usaha, inisiatif"
+      }
+    },
+    {
+      "id": "ja-c32-071",
+      "text": "{負担|ふたん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "burden, load",
+        "ja": "しなければならない、重い仕事やお金",
+        "ms": "beban"
+      },
+      "note": {
+        "en": "Add します: {負担|ふたん}します.",
+        "ja": "「{負担|ふたん}します」と使います。",
+        "ms": "Tambah します: {負担|ふたん}します."
+      }
+    },
+    {
+      "id": "ja-c32-072",
+      "text": "{企業|きぎょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "company, business",
+        "ja": "物を作ったり売ったりする会社",
+        "ms": "syarikat, perusahaan"
+      }
+    },
+    {
+      "id": "ja-c32-073",
+      "text": "{排出|はいしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emission, discharge",
+        "ja": "いらないものを外へ出すこと",
+        "ms": "pelepasan, pembuangan"
+      },
+      "note": {
+        "en": "Add します: {排出|はいしゅつ}します.",
+        "ja": "「{排出|はいしゅつ}します」と使います。",
+        "ms": "Tambah します: {排出|はいしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c32-074",
+      "text": "{売|う}れ{残|のこ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "unsold goods",
+        "ja": "売れないで残った商品",
+        "ms": "barang yang tidak terjual"
+      }
+    },
+    {
+      "id": "ja-c32-075",
+      "text": "{期限切|きげんぎ}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "past its date, expired",
+        "ja": "決まった日を過ぎてしまったこと",
+        "ms": "tamat tempoh"
+      }
+    },
+    {
+      "id": "ja-c32-076",
+      "text": "{大量|たいりょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "a large quantity of",
+        "ja": "量がとても多い",
+        "ms": "banyak sekali"
+      }
+    },
+    {
+      "id": "ja-c32-077",
+      "text": "{割|わ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "break, split, divide",
+        "ja": "一つの物を、二つか、もっと多くにすること",
+        "ms": "memecahkan, membahagi"
+      }
+    },
+    {
+      "id": "ja-c32-078",
+      "text": "{流|なが}れ{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "flow into",
+        "ja": "水などが、別の所へ入っていくこと",
+        "ms": "mengalir masuk"
+      }
+    },
+    {
+      "id": "ja-c32-079",
+      "text": "{生|う}み{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "produce, create",
+        "ja": "新しいものを作り出すこと",
+        "ms": "menghasilkan"
+      }
+    },
+    {
+      "id": "ja-c32-080",
+      "text": "{役立|やくだ}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be useful, help",
+        "ja": "使って、いいことがあること",
+        "ms": "berguna"
+      }
+    },
+    {
+      "id": "ja-c32-081",
+      "text": "{欠|か}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be lacking; chip",
+        "ja": "必要なものが足りないこと。一部が壊れること",
+        "ms": "kekurangan; sumbing"
+      }
+    },
+    {
+      "id": "ja-c32-082",
+      "text": "{溶|と}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "melt, dissolve",
+        "ja": "氷などが、水のようになること",
+        "ms": "cair, larut"
+      }
+    },
+    {
+      "id": "ja-c32-083",
+      "text": "{溶|と}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "melt, dissolve (something)",
+        "ja": "固い物を、水のようにすること",
+        "ms": "mencairkan, melarutkan"
+      }
+    },
+    {
+      "id": "ja-c32-084",
+      "text": "{滅|ほろ}びます",
+      "pos": "verb",
+      "meaning": {
+        "en": "perish, be destroyed",
+        "ja": "国や生き物が、なくなってしまうこと",
+        "ms": "musnah, pupus"
+      }
+    },
+    {
+      "id": "ja-c32-085",
+      "text": "{生|い}き{残|のこ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "survive",
+        "ja": "ほかが死んでも、生きて残ること",
+        "ms": "terselamat, bertahan hidup"
+      }
+    },
+    {
+      "id": "ja-c32-086",
+      "text": "{切|き}り{倒|たお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "cut down, fell",
+        "ja": "木を切って、倒すこと",
+        "ms": "menebang"
+      }
+    },
+    {
+      "id": "ja-c32-087",
+      "text": "{荒|あ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "become rough, fall into ruin",
+        "ja": "世話をしないで、悪い状態になること。海や天気が激しくなること",
+        "ms": "menjadi buruk, terbiar, bergelora"
+      }
+    },
+    {
+      "id": "ja-c32-088",
+      "text": "{荒|あ}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "damage, ravage",
+        "ja": "畑などを、めちゃくちゃにすること",
+        "ms": "merosakkan"
+      }
+    },
+    {
+      "id": "ja-c32-089",
+      "text": "{取|と}り{戻|もど}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "get back, regain",
+        "ja": "なくしたものを、また自分のものにすること",
+        "ms": "mendapatkan semula"
+      }
+    },
+    {
+      "id": "ja-c32-090",
+      "text": "{取|と}り{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "take up (a topic); take away",
+        "ja": "問題などを、話や記事の中に出すこと",
+        "ms": "membangkitkan (topik); merampas"
+      }
+    },
+    {
+      "id": "ja-c32-091",
+      "text": "{呼|よ}びかけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "call on, appeal to",
+        "ja": "大勢の人に、「しましょう」と言うこと",
+        "ms": "menyeru"
+      }
+    },
+    {
+      "id": "ja-c32-092",
+      "text": "{及|およ}ぼします",
+      "pos": "verb",
+      "meaning": {
+        "en": "exert, have (an effect)",
+        "ja": "影響などが、ほかのものまで届くこと",
+        "ms": "memberi (kesan)"
+      }
+    },
+    {
+      "id": "ja-c32-093",
+      "text": "{蒸発|じょうはつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "evaporate",
+        "ja": "水が、目に見えなくなって空気に入ること",
+        "ms": "menyejat"
+      }
+    },
+    {
+      "id": "ja-c32-094",
+      "text": "{積|つ}もります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pile up, settle (snow, dust)",
+        "ja": "雪などが、少しずつ高くなること",
+        "ms": "bertimbun"
+      }
+    },
+    {
+      "id": "ja-c32-095",
+      "text": "{凍|こお}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "freeze",
+        "ja": "水が氷になること",
+        "ms": "membeku"
+      }
+    },
+    {
+      "id": "ja-c32-096",
+      "text": "{濁|にご}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "become cloudy, muddy",
+        "ja": "水が、泥などで汚くなること",
+        "ms": "menjadi keruh"
+      }
+    },
+    {
+      "id": "ja-c32-097",
+      "text": "{澄|す}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "become clear",
+        "ja": "水や空気が、とてもきれいになること",
+        "ms": "menjadi jernih"
+      }
+    },
+    {
+      "id": "ja-c32-098",
+      "text": "{覆|おお}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "cover",
+        "ja": "上に広がって、見えなくすること",
+        "ms": "menutupi, meliputi"
+      }
+    },
+    {
+      "id": "ja-c32-099",
+      "text": "{削減|さくげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cut, reduction",
+        "ja": "量やお金を、前より少なくすること",
+        "ms": "pengurangan"
+      },
+      "note": {
+        "en": "Add します: {削減|さくげん}します.",
+        "ja": "「{削減|さくげん}します」と使います。",
+        "ms": "Tambah します: {削減|さくげん}します."
+      }
+    },
+    {
+      "id": "ja-c32-100",
+      "text": "{可能|かのう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "possible",
+        "ja": "することができる",
+        "ms": "mungkin"
+      }
+    },
+    {
+      "id": "ja-c32-101",
+      "text": "{貴重|きちょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "precious, valuable",
+        "ja": "少なくて、とても大切な",
+        "ms": "berharga"
+      }
+    },
+    {
+      "id": "ja-c32-102",
+      "text": "{有害|ゆうがい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "harmful",
+        "ja": "体や環境に悪い",
+        "ms": "berbahaya, memudaratkan"
+      }
+    },
+    {
+      "id": "ja-c32-103",
+      "text": "{無害|むがい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "harmless",
+        "ja": "体や環境に悪くない",
+        "ms": "tidak berbahaya"
+      }
+    },
+    {
+      "id": "ja-c32-104",
+      "text": "{莫大|ばくだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "enormous, vast",
+        "ja": "量やお金が、とても大きい",
+        "ms": "amat besar"
+      }
+    },
+    {
+      "id": "ja-c32-105",
+      "text": "とりわけ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "above all, especially",
+        "ja": "いろいろある中で、特に",
+        "ms": "terutamanya"
+      }
+    },
+    {
+      "id": "ja-c32-106",
+      "text": "{同様|どうよう}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "likewise, in the same way",
+        "ja": "同じように",
+        "ms": "begitu juga"
+      }
+    },
+    {
+      "id": "ja-c32-107",
+      "text": "{共|とも}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "together",
+        "ja": "いっしょに",
+        "ms": "bersama-sama"
+      }
+    },
+    {
+      "id": "ja-c32-108",
+      "text": "{実|じつ}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "truly, really",
+        "ja": "本当に",
+        "ms": "sungguh, benar-benar"
+      }
+    },
+    {
+      "id": "ja-c32-109",
+      "text": "{日頃|ひごろ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "usually, day to day",
+        "ja": "いつもの生活の中で",
+        "ms": "sehari-hari, biasanya"
+      }
+    },
+    {
+      "id": "ja-c32-110",
+      "text": "{身|み}の{回|まわ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "around one, one's daily things",
+        "ja": "自分のすぐ近くにあるものや生活",
+        "ms": "sekeliling diri, keperluan harian"
+      }
+    },
+    {
+      "id": "ja-c32-111",
+      "text": "{着実|ちゃくじつ}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "steadily",
+        "ja": "少しずつ、確かに",
+        "ms": "dengan mantap"
+      }
+    },
+    {
+      "id": "ja-c32-112",
+      "text": "{限|かぎ}り",
+      "pos": "particle",
+      "meaning": {
+        "en": "as long as; as far as",
+        "ja": "「その間はずっと」「その範囲では」と言うとき",
+        "ms": "selagi; setakat"
+      },
+      "note": {
+        "en": "{続|つづ}ける {限|かぎ}り: as long as we go on. {私|わたし}が {知|し}る {限|かぎ}り: as far as I know.",
+        "ja": "「続ける限り」「知る限り」と使います。",
+        "ms": "{続|つづ}ける {限|かぎ}り: selagi diteruskan. {私|わたし}が {知|し}る {限|かぎ}り: setakat yang saya tahu."
+      }
+    },
+    {
+      "id": "ja-c32-113",
+      "text": "ない {限|かぎ}り",
+      "pos": "particle",
+      "meaning": {
+        "en": "unless",
+        "ja": "「そうしなければ、ずっと」と言うとき",
+        "ms": "melainkan, selagi tidak"
+      },
+      "note": {
+        "en": "What follows is a no, or something that won't change: {変|か}えない {限|かぎ}り、なくならない.",
+        "ja": "後ろは「できない」「変わらない」のような文です。",
+        "ms": "Diikuti ayat “tidak boleh” atau “tidak berubah”."
+      }
+    },
+    {
+      "id": "ja-c32-114",
+      "text": "ばかりか",
+      "pos": "particle",
+      "meaning": {
+        "en": "not only … but even",
+        "ja": "一つだけではなく、もっと大きいことを足すとき",
+        "ms": "bukan sahaja … malah"
+      }
+    },
+    {
+      "id": "ja-c32-115",
+      "text": "ばかりで なく",
+      "pos": "particle",
+      "meaning": {
+        "en": "not only … but also",
+        "ja": "一つだけではなく、ほかにもあるとき",
+        "ms": "bukan sahaja … tetapi juga"
+      },
+      "near": [
+        "ばかりか"
+      ]
+    },
+    {
+      "id": "ja-c32-116",
+      "text": "{様|さま}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(very polite “san”, for customers)",
+        "ja": "「さん」の、とてもていねいな言い方",
+        "ms": "(“san” yang sangat sopan, untuk pelanggan)"
+      },
+      "forms": [
+        "お{客様|きゃくさま}"
+      ]
+    },
+    {
+      "id": "ja-c32-117",
+      "text": "すら",
+      "pos": "particle",
+      "meaning": {
+        "en": "even (written)",
+        "ja": "「さえ」の、かたい言い方",
+        "ms": "malah … pun (gaya tulisan)"
+      }
+    },
+    {
+      "id": "ja-c32-118",
+      "text": "を きっかけに",
+      "pos": "particle",
+      "meaning": {
+        "en": "prompted by, starting with",
+        "ja": "何かが起きて、それから新しいことが始まるとき",
+        "ms": "bermula daripada, ekoran"
+      }
+    },
+    {
+      "id": "ja-c32-119",
+      "text": "こと なしに",
+      "pos": "particle",
+      "meaning": {
+        "en": "without …ing",
+        "ja": "それをしないでは、後のことができないとき",
+        "ms": "tanpa …"
+      },
+      "note": {
+        "en": "Written: {努力|どりょく}する こと なしに. In talk, しないで.",
+        "ja": "書き言葉です。会話では「しないで」です。",
+        "ms": "Gaya tulisan. Dalam perbualan, しないで."
+      }
+    },
+    {
+      "id": "ja-c32-120",
+      "text": "もかまわず",
+      "pos": "particle",
+      "meaning": {
+        "en": "without caring about",
+        "ja": "ふつうは気にすることを、気にしないで",
+        "ms": "tanpa mempedulikan"
+      }
+    },
+    {
+      "id": "ja-c32-121",
+      "text": "に {関係|かんけい}なく",
+      "pos": "particle",
+      "meaning": {
+        "en": "regardless of",
+        "ja": "それがどうでも、同じだと言うとき",
+        "ms": "tanpa mengira"
+      }
+    },
+    {
+      "id": "ja-c32-122",
+      "text": "{類|るい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "kinds of, the … family",
+        "ja": "同じ種類のものをまとめて言うことば",
+        "ms": "jenis, golongan"
+      },
+      "note": {
+        "en": "{魚類|ぎょるい} fish, {鳥類|ちょうるい} birds.",
+        "ja": "魚類、鳥類などと使います。",
+        "ms": "{魚類|ぎょるい} ikan, {鳥類|ちょうるい} burung."
+      }
+    },
+    {
+      "id": "ja-c32-123",
+      "text": "きっかけ",
+      "pos": "noun",
+      "meaning": {
+        "en": "what sets something off, the start",
+        "ja": "何かが始まる、最初の理由",
+        "ms": "pencetus, titik mula"
+      }
+    },
+    {
+      "id": "ja-c32-124",
+      "text": "ため",
+      "pos": "noun",
+      "meaning": {
+        "en": "purpose; because of",
+        "ja": "目的や理由を表すことば",
+        "ms": "tujuan; kerana"
+      },
+      "forms": [
+        "ための",
+        "ためです"
+      ]
+    },
+    {
+      "id": "ja-c32-125",
+      "text": "{専門家|せんもんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "expert, specialist",
+        "ja": "ある分野について、深く知っている人",
+        "ms": "pakar"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c32-f01",
+      "pattern": "___ {限|かぎ}り、",
+      "sentences": [
+        {
+          "text": "この {生活|せいかつ}‿を {続|つづ}ける {限|かぎ}り、ごみ‿は {減|へ}らない。",
+          "meaning": {
+            "en": "As long as we go on living like this, rubbish won't decrease.",
+            "ja": "使い捨ての物が多い生活についてです",
+            "ms": "Selagi kita terus hidup begini, sampah tidak akan berkurang."
+          }
+        },
+        {
+          "text": "{私|わたし}‿が {知|し}る {限|かぎ}り、この {川|かわ}‿で {泳|およ}ぐ {人|ひと}‿は いません。",
+          "meaning": {
+            "en": "As far as I know, nobody swims in this river.",
+            "ja": "旅行者に聞かれて、答えます",
+            "ms": "Setakat yang saya tahu, tiada orang berenang di sungai ini."
+          }
+        },
+        {
+          "text": "{企業|きぎょう}‿が {考|かんが}え{方|かた}‿を {変|か}えない {限|かぎ}り、{汚染|おせん}‿は なくなりません。",
+          "meaning": {
+            "en": "Unless businesses change their thinking, pollution won't go away.",
+            "ja": "会議で、強い意見を言います",
+            "ms": "Selagi syarikat tidak mengubah cara berfikir, pencemaran tidak akan hilang."
+          }
+        },
+        {
+          "text": "{体|からだ}‿が {動|うご}く {限|かぎ}り、{海|うみ}‿の {掃除|そうじ}‿を {続|つづ}けたい‿です。",
+          "meaning": {
+            "en": "As long as my body lets me, I want to go on cleaning the sea.",
+            "ja": "七十歳の漁師が話します",
+            "ms": "Selagi badan saya mampu, saya mahu terus membersihkan laut."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {降|ふ}らない {限|かぎ}り、{山|やま}‿の {火事|かじ}‿は {消|き}えない‿だろう。",
+          "meaning": {
+            "en": "Unless it rains, the mountain fire probably won't go out.",
+            "ja": "乾いた夏のニュースです",
+            "ms": "Selagi hujan tidak turun, kebakaran di gunung itu mungkin tidak akan padam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f02",
+      "pattern": "___ばかりか、",
+      "sentences": [
+        {
+          "text": "この {工場|こうじょう}‿は、{水|みず}‿を {汚|よご}す‿ばかりか、{空気|くうき}‿も {汚染|おせん}して いる。",
+          "meaning": {
+            "en": "This factory not only dirties the water but pollutes the air as well.",
+            "ja": "市民が、市役所に訴えます",
+            "ms": "Kilang ini bukan sahaja mengotorkan air, malah mencemarkan udara."
+          }
+        },
+        {
+          "text": "{森|もり}‿は、{動物|どうぶつ}‿ばかりでなく、{人間|にんげん}‿の {生活|せいかつ}‿も {守|まも}って います。",
+          "meaning": {
+            "en": "Forests protect not only animals but also human life.",
+            "ja": "学校で、先生が説明します",
+            "ms": "Hutan melindungi bukan sahaja haiwan tetapi juga kehidupan manusia."
+          }
+        },
+        {
+          "text": "{使|つか}い{捨|す}て‿の {袋|ふくろ}‿は、{資源|しげん}‿の {無駄|むだ}‿であるばかりか、{海|うみ}‿の {生|い}き{物|もの}‿にも {有害|ゆうがい}‿だ。",
+          "meaning": {
+            "en": "Throwaway bags are not only a waste of resources but harmful to sea life too.",
+            "ja": "新聞の意見の文です",
+            "ms": "Beg pakai buang bukan sahaja membazirkan sumber, malah berbahaya kepada hidupan laut."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿ばかりでなく、{大人|おとな}‿も {環境|かんきょう}‿について {学|まな}ぶ {必要|ひつよう}‿が あります。",
+          "meaning": {
+            "en": "Not only children but adults too need to learn about the environment.",
+            "ja": "講座の案内です",
+            "ms": "Bukan sahaja kanak-kanak, orang dewasa juga perlu belajar tentang alam sekitar."
+          }
+        },
+        {
+          "text": "この {車|くるま}‿は、{静|しず}か‿なばかりか、ガソリン‿も {使|つか}わない。",
+          "meaning": {
+            "en": "This car is not only quiet; it doesn't even use petrol.",
+            "ja": "新しい車のいいところです",
+            "ms": "Kereta ini bukan sahaja senyap, malah tidak menggunakan petrol."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f03",
+      "pattern": "___ ためには、___なければ なりません。",
+      "sentences": [
+        {
+          "text": "{地球|ちきゅう}‿を {守|まも}る ためには、エネルギー‿の {使|つか}い{方|かた}‿を {見|み}{直|なお}さなければ なりません。",
+          "meaning": {
+            "en": "To protect the earth, we must rethink how we use energy.",
+            "ja": "スピーチの最後の部分です",
+            "ms": "Untuk melindungi bumi, kita mesti mengkaji semula cara kita menggunakan tenaga."
+          }
+        },
+        {
+          "text": "{水質|すいしつ}‿を よく する ためには、まず {原因|げんいん}‿を {調|しら}べなければ ならない。",
+          "meaning": {
+            "en": "To improve the water quality, we must first look into the cause.",
+            "ja": "川の汚染についての会議です",
+            "ms": "Untuk memperbaiki kualiti air, kita mesti menyiasat puncanya dahulu."
+          }
+        },
+        {
+          "text": "{野生|やせい}‿の {動物|どうぶつ}‿を {守|まも}る ためには、{森|もり}‿を {残|のこ}さなければ なりません。",
+          "meaning": {
+            "en": "To protect wild animals, we must leave the forests standing.",
+            "ja": "森を切る計画に反対しています",
+            "ms": "Untuk melindungi haiwan liar, hutan mesti dikekalkan."
+          }
+        },
+        {
+          "text": "{二酸化炭素|にさんかたんそ}‿を {減|へ}らす ためには、{企業|きぎょう}‿と {市民|しみん}‿が {協力|きょうりょく}しなければ ならない。",
+          "meaning": {
+            "en": "To cut carbon dioxide, businesses and citizens must work together.",
+            "ja": "市の新しい計画の文です",
+            "ms": "Untuk mengurangkan karbon dioksida, syarikat dan rakyat mesti bekerjasama."
+          }
+        },
+        {
+          "text": "{資源|しげん}‿を {大切|たいせつ}‿に する ためには、{一人|ひとり}{一人|ひとり}‿が {考|かんが}えなければ なりません。",
+          "meaning": {
+            "en": "To take care of resources, each one of us has to think.",
+            "ja": "ごみの分別を呼びかけています",
+            "ms": "Untuk menjaga sumber, setiap orang mesti berfikir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f04",
+      "pattern": "___さえ、___",
+      "sentences": [
+        {
+          "text": "{昔|むかし}‿は、この {川|かわ}‿の {水|みず}‿さえ {飲|の}めた そうです。",
+          "meaning": {
+            "en": "They say that in the old days you could even drink the water of this river.",
+            "ja": "祖父から聞いた話です",
+            "ms": "Katanya dahulu, air sungai ini pun boleh diminum."
+          }
+        },
+        {
+          "text": "その {島|しま}‿には、{電気|でんき}‿さえ ありません。",
+          "meaning": {
+            "en": "On that island there isn't even electricity.",
+            "ja": "とても不便な所の話です",
+            "ms": "Di pulau itu, elektrik pun tiada."
+          }
+        },
+        {
+          "text": "{専門家|せんもんか}‿で さえ、{原因|げんいん}‿が わからないという。",
+          "meaning": {
+            "en": "They say that even the experts don't know the cause.",
+            "ja": "魚が大量に死んだニュースです",
+            "ms": "Katanya pakar pun tidak tahu puncanya."
+          }
+        },
+        {
+          "text": "{忙|いそが}しくて、ごみ‿を {分|わ}ける {時間|じかん}‿すら ない。",
+          "meaning": {
+            "en": "I'm so busy that I don't even have time to sort my rubbish.",
+            "ja": "一人暮らしの人の言い訳です",
+            "ms": "Saya terlalu sibuk sampai masa untuk mengasingkan sampah pun tiada."
+          }
+        },
+        {
+          "text": "{小|ちい}さい {子|こ}ども‿で さえ、{使|つか}い{捨|す}て‿は よくない‿と {知|し}って います。",
+          "meaning": {
+            "en": "Even small children know that throwaway things are bad.",
+            "ja": "大人に、行動を呼びかけます",
+            "ms": "Kanak-kanak kecil pun tahu barang pakai buang tidak baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f05",
+      "pattern": "___としても、",
+      "sentences": [
+        {
+          "text": "{今|いま}すぐ {排出|はいしゅつ}‿を {止|と}めた‿としても、{気温|きおん}‿は しばらく {上|あ}がり{続|つづ}ける。",
+          "meaning": {
+            "en": "Even if we stopped emissions right now, temperatures would go on rising for a while.",
+            "ja": "気候の研究者の説明です",
+            "ms": "Walaupun pelepasan dihentikan sekarang juga, suhu akan terus naik buat seketika."
+          }
+        },
+        {
+          "text": "たとえ {値段|ねだん}‿が {高|たか}い‿としても、{環境|かんきょう}‿に いい {物|もの}‿を {選|えら}びます。",
+          "meaning": {
+            "en": "Even if it costs more, I choose what's good for the environment.",
+            "ja": "買い物のとき、考えていることです",
+            "ms": "Walaupun harganya mahal, saya memilih barang yang baik untuk alam sekitar."
+          }
+        },
+        {
+          "text": "{一人|ひとり}‿の {力|ちから}‿は {小|ちい}さい‿としても、{集|あつ}まれば {大|おお}きく なります。",
+          "meaning": {
+            "en": "Even if one person's strength is small, together it becomes great.",
+            "ja": "ボランティアを始めた人が言います",
+            "ms": "Walaupun kekuatan seorang itu kecil, apabila bergabung ia menjadi besar."
+          }
+        },
+        {
+          "text": "{木|き}‿を {植|う}えた‿としても、{森|もり}‿に なる‿までには {三十年|さんじゅうねん}{以上|いじょう} かかる。",
+          "meaning": {
+            "en": "Even if you plant trees, it takes more than thirty years before they become a forest.",
+            "ja": "山の木を切る前に、考えてほしいことです",
+            "ms": "Walaupun pokok ditanam, ia mengambil masa lebih tiga puluh tahun untuk menjadi hutan."
+          }
+        },
+        {
+          "text": "{失敗|しっぱい}した‿としても、やって みる {価値|かち}‿は あります。",
+          "meaning": {
+            "en": "Even if it fails, it's worth trying.",
+            "ja": "新しい取り組みについて、上司に話します",
+            "ms": "Walaupun gagal, ia berbaloi untuk dicuba."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f06",
+      "pattern": "___を きっかけに、",
+      "sentences": [
+        {
+          "text": "{大|おお}きい {台風|たいふう}‿を きっかけに、{町|まち}‿は {森|もり}‿の {保護|ほご}‿を {始|はじ}めた。",
+          "meaning": {
+            "en": "Prompted by a big typhoon, the town began to protect its forest.",
+            "ja": "町の取り組みの始まりです",
+            "ms": "Ekoran taufan besar, bandar itu mula melindungi hutannya."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の {質問|しつもん}‿を きっかけに、{家|いえ}‿の ごみ‿を {減|へ}らす こと‿に しました。",
+          "meaning": {
+            "en": "Prompted by my child's question, we decided to cut down our rubbish at home.",
+            "ja": "「このごみは、どこへ行くの」と聞かれました",
+            "ms": "Ekoran soalan anak saya, kami memutuskan untuk mengurangkan sampah di rumah."
+          }
+        },
+        {
+          "text": "{一枚|いちまい}‿の {写真|しゃしん}‿を きっかけに、{大勢|おおぜい}‿の {人|ひと}‿が {海|うみ}‿の {問題|もんだい}‿を {知|し}った。",
+          "meaning": {
+            "en": "A single photograph made a great many people aware of the ocean's problem.",
+            "ja": "プラスチックを食べた鳥の写真でした",
+            "ms": "Ekoran sekeping gambar, ramai orang mula tahu masalah laut."
+          }
+        },
+        {
+          "text": "{値上|ねあ}げ‿を きっかけに、{電気|でんき}‿の {使|つか}い{方|かた}‿を {見|み}{直|なお}しました。",
+          "meaning": {
+            "en": "The price rise prompted us to rethink how we use electricity.",
+            "ja": "先月の請求書を見て、驚きました",
+            "ms": "Ekoran kenaikan harga, kami mengkaji semula cara menggunakan elektrik."
+          }
+        },
+        {
+          "text": "この {事故|じこ}‿を きっかけに、{原子力|げんしりょく}‿に {反対|はんたい}する {人|ひと}‿が {増|ふ}えた。",
+          "meaning": {
+            "en": "After this accident, more people came to oppose nuclear power.",
+            "ja": "発電についての新聞の記事です",
+            "ms": "Ekoran kemalangan ini, semakin ramai orang menentang tenaga nuklear."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f07",
+      "pattern": "___ こと なしに、",
+      "sentences": [
+        {
+          "text": "{環境|かんきょう}‿を {考|かんが}える こと なしに、{経済|けいざい}‿の {話|はなし}‿は できない。",
+          "meaning": {
+            "en": "We can't talk about the economy without thinking about the environment.",
+            "ja": "国際的な会議での発言です",
+            "ms": "Kita tidak boleh bercakap tentang ekonomi tanpa memikirkan alam sekitar."
+          }
+        },
+        {
+          "text": "{努力|どりょく}する こと なしに、{川|かわ}‿は きれい‿に ならない。",
+          "meaning": {
+            "en": "Without effort, the river won't become clean.",
+            "ja": "市民グループのポスターの文です",
+            "ms": "Tanpa usaha, sungai tidak akan menjadi bersih."
+          }
+        },
+        {
+          "text": "{森|もり}‿を {荒|あ}らす こと なしに、{道|みち}‿を {作|つく}る {方法|ほうほう}‿を {探|さが}して います。",
+          "meaning": {
+            "en": "We're looking for a way to build the road without damaging the forest.",
+            "ja": "県の担当者の説明です",
+            "ms": "Kami sedang mencari cara membina jalan tanpa merosakkan hutan."
+          }
+        },
+        {
+          "text": "{漁師|りょうし}たち‿の {協力|きょうりょく}‿を {得|え}る こと なしに、{計画|けいかく}‿は {進|すす}められません。",
+          "meaning": {
+            "en": "The plan can't go forward without the fishermen's cooperation.",
+            "ja": "海を保護する計画の話です",
+            "ms": "Rancangan ini tidak dapat diteruskan tanpa kerjasama nelayan."
+          }
+        },
+        {
+          "text": "だれ‿も {困|こま}らせる こと なしに、{問題|もんだい}‿を {解決|かいけつ}したい。",
+          "meaning": {
+            "en": "I want to solve the problem without making trouble for anyone.",
+            "ja": "工場の人と住民の間に立っています",
+            "ms": "Saya mahu menyelesaikan masalah ini tanpa menyusahkan sesiapa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c32-f08",
+      "pattern": "___に {関係|かんけい}なく、___もかまわず、",
+      "sentences": [
+        {
+          "text": "{年齢|ねんれい}‿に {関係|かんけい}なく、だれでも {参加|さんか}できます。",
+          "meaning": {
+            "en": "Anyone can take part, regardless of age.",
+            "ja": "川の掃除の案内です",
+            "ms": "Sesiapa sahaja boleh menyertai, tanpa mengira umur."
+          }
+        },
+        {
+          "text": "{天気|てんき}‿に {関係|かんけい}なく、{毎朝|まいあさ} {岸|きし}‿の ごみ‿を {拾|ひろ}って いる {人|ひと}‿が います。",
+          "meaning": {
+            "en": "There's someone who picks up the rubbish on the bank every morning, whatever the weather.",
+            "ja": "近所のえらい人の話です",
+            "ms": "Ada orang yang memungut sampah di tebing setiap pagi, tanpa mengira cuaca."
+          }
+        },
+        {
+          "text": "{服|ふく}‿が {汚|よご}れる‿のもかまわず、{子|こ}どもたち‿は {泥|どろ}‿の {中|なか}‿で {遊|あそ}んで いる。",
+          "meaning": {
+            "en": "The children are playing in the mud without caring that their clothes get dirty.",
+            "ja": "湿地の公園で見ました",
+            "ms": "Kanak-kanak bermain dalam lumpur tanpa mempedulikan baju yang kotor."
+          }
+        },
+        {
+          "text": "{人|ひと}‿の {目|め}‿もかまわず、ごみ‿を {川|かわ}‿に {捨|す}てる {人|ひと}‿が いる。",
+          "meaning": {
+            "en": "Some people throw rubbish into the river without caring who sees.",
+            "ja": "腹が立ったことを話します",
+            "ms": "Ada orang membuang sampah ke sungai tanpa mempedulikan pandangan orang."
+          }
+        },
+        {
+          "text": "{国籍|こくせき}‿に {関係|かんけい}なく、{地球|ちきゅう}‿の {問題|もんだい}‿は みんな‿の {問題|もんだい}‿です。",
+          "meaning": {
+            "en": "Regardless of nationality, the earth's problems are everybody's problems.",
+            "ja": "留学生がスピーチをしています",
+            "ms": "Tanpa mengira kewarganegaraan, masalah bumi ialah masalah semua."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "On the river bank",
+      "ja": "川の岸で",
+      "ms": "Di tebing sungai"
+    },
+    "lines": [
+      {
+        "id": "ja-c32-s01",
+        "speaker": "さくら",
+        "text": "ラジさん、すごい {量|りょう}‿の ごみ‿ですね。",
+        "meaning": {
+          "en": "Raj-san, what a huge amount of rubbish!",
+          "ms": "Raj-san, banyaknya sampah!"
+        }
+      },
+      {
+        "id": "ja-c32-s02",
+        "speaker": "ラジ",
+        "text": "ええ。{袋|ふくろ}‿や ストロー‿ばかりか、{古|ふる}い {自転車|じてんしゃ}‿まで ある‿んですよ。",
+        "meaning": {
+          "en": "Yes. Not only bags and straws; there's even an old bicycle.",
+          "ms": "Ya. Bukan sahaja beg dan penyedut minuman, malah basikal lama pun ada."
+        },
+        "wrong": [
+          {
+            "text": "ええ。{古|ふる}い {自転車|じてんしゃ}‿ばかりか、ストロー‿も ない‿んですよ。",
+            "why": {
+              "en": "ばかりか adds something bigger; this takes things away.",
+              "ja": "「ばかりか」は、もっと大きいことを足します。",
+              "ms": "ばかりか menambah sesuatu yang lebih besar."
+            }
+          },
+          {
+            "text": "ええ。{袋|ふくろ}‿や ストロー‿さえ、{古|ふる}い {自転車|じてんしゃ}‿です。",
+            "why": {
+              "en": "さえ means “even”, and a straw is no bicycle.",
+              "ja": "「さえ」では、意味が通じません。",
+              "ms": "さえ bermaksud “malah … pun”; ayat ini tiada makna."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s03",
+        "speaker": "さくら",
+        "text": "{上流|じょうりゅう}‿から {流|なが}れて くる‿んですか。",
+        "meaning": {
+          "en": "Does it come down from upstream?",
+          "ms": "Adakah ia hanyut dari hulu?"
+        },
+        "wrong": [
+          {
+            "text": "{下流|かりゅう}‿から {流|なが}れて くる‿んですか。",
+            "why": {
+              "en": "Water comes down from upstream: {上流|じょうりゅう}.",
+              "ja": "川は上流から下流へ流れます。",
+              "ms": "Air mengalir dari hulu: {上流|じょうりゅう}."
+            }
+          },
+          {
+            "text": "{上流|じょうりゅう}‿から {凍|こお}って くる‿んですか。",
+            "why": {
+              "en": "{凍|こお}ります is what cold water does.",
+              "ja": "「凍ります」は、水が氷になることです。",
+              "ms": "{凍|こお}ります ialah apa yang berlaku pada air sejuk."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s04",
+        "speaker": "ラジ",
+        "text": "そう‿なんです。だから、{上流|じょうりゅう}‿の {町|まち}‿と {協力|きょうりょく}しない {限|かぎ}り、いくら {拾|ひろ}って‿も {減|へ}りません。",
+        "meaning": {
+          "en": "That's right. So unless we work with the towns upstream, it won't go down however much we pick up.",
+          "ms": "Betul. Jadi selagi kita tidak bekerjasama dengan bandar di hulu, sampah tidak akan berkurang walau berapa banyak pun kita pungut."
+        },
+        "wrong": [
+          {
+            "text": "そう‿なんです。だから、{協力|きょうりょく}する {限|かぎ}り、いくら {拾|ひろ}って‿も {減|へ}りません。",
+            "why": {
+              "en": "It has to be “unless”: {協力|きょうりょく}しない {限|かぎ}り.",
+              "ja": "「協力しなければ」の意味なので、「協力しない限り」です。",
+              "ms": "Mesti “selagi tidak”: {協力|きょうりょく}しない {限|かぎ}り."
+            }
+          },
+          {
+            "text": "そう‿なんです。だから、もう {拾|ひろ}わないで ください。",
+            "why": {
+              "en": "He came to pick it up.",
+              "ja": "ラジさんは、ごみを拾いに来た人です。",
+              "ms": "Raj datang untuk memungutnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s05",
+        "speaker": "さくら",
+        "text": "ラジさん‿は、どうして この {活動|かつどう}‿を {始|はじ}めた‿んですか。",
+        "meaning": {
+          "en": "Raj-san, what made you start this activity?",
+          "ms": "Raj-san, mengapa awak mula menyertai kegiatan ini?"
+        },
+        "wrong": [
+          {
+            "text": "ラジさん‿は、いつ この {活動|かつどう}‿を やめました‿か。",
+            "why": {
+              "en": "He is still doing it.",
+              "ja": "今も続けています。",
+              "ms": "Dia masih melakukannya."
+            }
+          },
+          {
+            "text": "ラジさん‿は、どうして ごみ‿を {捨|す}てた‿んですか。",
+            "why": {
+              "en": "That accuses him.",
+              "ja": "ラジさんが悪いという意味になります。",
+              "ms": "Itu menuduh dia."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s06",
+        "speaker": "ラジ",
+        "text": "{息子|むすこ}‿の {言葉|ことば}‿が きっかけ‿です。「この {川|かわ}‿には、{魚|さかな}‿さえ いない‿ね」と {言|い}われた‿んです。",
+        "meaning": {
+          "en": "It was something my son said. He told me, “There aren't even any fish in this river.”",
+          "ms": "Kerana kata-kata anak saya. Dia berkata, “Sungai ini, ikan pun tak ada.”"
+        },
+        "wrong": [
+          {
+            "text": "{息子|むすこ}‿の {言葉|ことば}‿が きっかけ‿です。「この {川|かわ}‿には、{魚|さかな}‿だけ いない‿ね」と {言|い}われた‿んです。",
+            "why": {
+              "en": "{魚|さかな}だけ いない: everything but fish is there.",
+              "ja": "「魚だけいない」は、ほかの物はいるという意味です。",
+              "ms": "{魚|さかな}だけ いない: semua ada kecuali ikan."
+            }
+          },
+          {
+            "text": "{息子|むすこ}‿の {言葉|ことば}‿が {結果|けっか}‿です。",
+            "why": {
+              "en": "It is the start, not the result.",
+              "ja": "始まった理由なので、「きっかけ」です。",
+              "ms": "Ia permulaan, bukan hasil: きっかけ."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s07",
+        "speaker": "さくら",
+        "text": "そう‿だったんですか。それで、{川|かわ}‿は {変|か}わりました‿か。",
+        "meaning": {
+          "en": "I see. And has the river changed?",
+          "ms": "Oh, begitu. Jadi, sungai ini sudah berubah?"
+        },
+        "wrong": [
+          {
+            "text": "そう‿だったんですか。それで、{息子|むすこ}‿は {溶|と}けました‿か。",
+            "why": {
+              "en": "{溶|と}けます is for ice.",
+              "ja": "「溶けます」は、氷などに使います。",
+              "ms": "{溶|と}けます untuk ais."
+            }
+          },
+          {
+            "text": "そう‿だったんですか。{川|かわ}‿もかまわず、{変|か}わりました。",
+            "why": {
+              "en": "もかまわず is for people who don't care.",
+              "ja": "「もかまわず」は、人が気にしないときに使います。",
+              "ms": "もかまわず untuk orang yang tidak peduli."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s08",
+        "speaker": "ラジ",
+        "text": "{少|すこ}しずつ‿ですが、{水|みず}‿が {澄|す}んで きました。{去年|きょねん}、{小|ちい}さい {魚|さかな}‿の {群|む}れ‿を {見|み}つけたとき‿は、{本当|ほんとう}‿に うれしかった‿です。",
+        "meaning": {
+          "en": "Little by little the water has cleared. When we found a school of small fish last year, I was really happy.",
+          "ms": "Sedikit demi sedikit airnya semakin jernih. Apabila kami menjumpai sekumpulan ikan kecil tahun lepas, saya sungguh gembira."
+        },
+        "wrong": [
+          {
+            "text": "{少|すこ}しずつ‿ですが、{水|みず}‿が {濁|にご}って きました。{本当|ほんとう}‿に うれしかった‿です。",
+            "why": {
+              "en": "{濁|にご}ります is getting muddy: bad news.",
+              "ja": "「濁ります」は、汚くなることです。",
+              "ms": "{濁|にご}ります bermaksud menjadi keruh: berita buruk."
+            }
+          },
+          {
+            "text": "{少|すこ}しずつ‿ですが、{水|みず}‿が {澄|す}んで いきました。{明日|あした} {見|み}ました。",
+            "why": {
+              "en": "{明日|あした} can't go with {見|み}ました.",
+              "ja": "「明日」と「見ました」は合いません。",
+              "ms": "{明日|あした} tidak boleh dengan {見|み}ました."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s09",
+        "speaker": "さくら",
+        "text": "{私|わたし}‿も {次|つぎ}‿から {参加|さんか}して いい‿ですか。{体力|たいりょく}‿に {自信|じしん}‿が ない‿んですが。",
+        "meaning": {
+          "en": "May I join from next time? I'm not very sure of my strength, though.",
+          "ms": "Boleh saya sertai mulai kali depan? Tetapi saya kurang yakin dengan tenaga saya."
+        },
+        "wrong": [
+          {
+            "text": "{私|わたし}‿も {昨日|きのう}‿から {参加|さんか}して いい‿ですか。",
+            "why": {
+              "en": "{昨日|きのう} is already over.",
+              "ja": "「昨日」は、もう終わりました。",
+              "ms": "{昨日|きのう} sudah berlalu."
+            }
+          },
+          {
+            "text": "{私|わたし}‿は {参加|さんか}しなければ なりません。い‿やです。",
+            "why": {
+              "en": "That says you hate it.",
+              "ja": "いやだという返事になっています。",
+              "ms": "Itu mengatakan anda tidak suka."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c32-s10",
+        "speaker": "ラジ",
+        "text": "もちろん。{年齢|ねんれい}‿や {体力|たいりょく}‿に {関係|かんけい}なく、だれでも {参加|さんか}できます。",
+        "meaning": {
+          "en": "Of course. Anyone can take part, whatever their age or strength.",
+          "ms": "Sudah tentu. Sesiapa sahaja boleh menyertai, tanpa mengira umur atau tenaga."
+        },
+        "wrong": [
+          {
+            "text": "もちろん。{体力|たいりょく}‿が ない {限|かぎ}り、{参加|さんか}できます。",
+            "why": {
+              "en": "That says only the weak may join.",
+              "ja": "体力がない人だけ、という意味になります。",
+              "ms": "Itu bermaksud hanya yang lemah boleh menyertai."
+            }
+          },
+          {
+            "text": "もちろん。{年齢|ねんれい}‿や {体力|たいりょく}‿に つれて、{参加|さんか}できます。",
+            "why": {
+              "en": "につれて is for change bit by bit.",
+              "ja": "「につれて」は、少しずつの変化に使います。",
+              "ms": "につれて untuk perubahan beransur-ansur."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c32-001",
+      "ja-c32-002",
+      "ja-c32-003",
+      "ja-c32-004",
+      "ja-c32-005",
+      "ja-c32-006",
+      "ja-c32-007",
+      "ja-c32-012",
+      "ja-c32-014",
+      "ja-c32-016",
+      "ja-c32-017",
+      "ja-c32-018",
+      "ja-c32-019",
+      "ja-c32-020",
+      "ja-c32-021",
+      "ja-c32-022",
+      "ja-c32-023",
+      "ja-c32-024",
+      "ja-c32-026",
+      "ja-c32-032",
+      "ja-c32-034",
+      "ja-c32-040",
+      "ja-c32-042",
+      "ja-c32-044",
+      "ja-c32-045",
+      "ja-c32-046",
+      "ja-c32-047",
+      "ja-c32-050",
+      "ja-c32-051",
+      "ja-c32-055",
+      "ja-c32-056",
+      "ja-c32-057",
+      "ja-c32-064",
+      "ja-c32-069",
+      "ja-c32-070",
+      "ja-c32-072",
+      "ja-c32-073",
+      "ja-c32-076",
+      "ja-c32-077",
+      "ja-c32-079",
+      "ja-c32-080",
+      "ja-c32-082",
+      "ja-c32-085",
+      "ja-c32-089",
+      "ja-c32-091",
+      "ja-c32-094",
+      "ja-c32-099",
+      "ja-c32-100",
+      "ja-c32-101",
+      "ja-c32-102",
+      "ja-c32-105",
+      "ja-c32-106",
+      "ja-c32-107",
+      "ja-c32-109",
+      "ja-c32-110",
+      "ja-c32-112",
+      "ja-c32-113",
+      "ja-c32-114",
+      "ja-c32-115",
+      "ja-c32-118",
+      "ja-c32-121",
+      "ja-c32-124"
+    ],
+    "patterns": [
+      "ja-c32-f01",
+      "ja-c32-f02",
+      "ja-c32-f04",
+      "ja-c32-f05",
+      "ja-c32-f06",
+      "ja-c32-f08"
+    ]
+  }
+}
