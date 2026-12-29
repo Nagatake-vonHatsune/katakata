@@ -5,6 +5,8 @@ import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { kanaOf, plain } from '../core/ja';
 import { passageFor } from '../core/bacaan';
+import { hasWebs } from './jaring-game';
+import { hasShop } from './kedai';
 import { storyOfChapter } from '../core/cerita';
 import { drillPack } from '../core/latihan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
@@ -257,6 +259,9 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
         game(t('game.kad.name'), hasWords ? t('game.kad.howto') : t('main.need_words'), () => nav.run(buildKad()), !hasWords),
         content.scenes.length ? game(t('game.cari.name'), t('game.cari.howto'), () => nav.go('main/cari')) : null,
         game(t('game.susun.name'), t('game.susun.howto'), () => nav.go('main/susun')),
+        hasWebs() ? game('🕸️ ' + t('jaring.game'), t('jaring.game_lead'), () => nav.go('jaring/main')) : null,
+        hasShop() ? game('🏪 ' + t('kedai.title'), t('kedai.about'), () => nav.go('kedai')) : null,
+        game('🎙️ ' + t('cakap.title'), t('cakap.lead'), () => nav.go('cakap')),
       ),
     ),
   );
@@ -313,6 +318,7 @@ export function renderJaring(root: HTMLElement, nav: ModeNav): void {
           return h('div', { class: 'sp' }, h('span', { class: 'small' }, s.title.ms), progressBar(sp.known, sp.total, s.title.ms));
         }),
       ),
+      hasWebs() ? button('🕸️ ' + t('jaring.game'), () => nav.go('jaring/main'), 'btn btn-primary btn-wide jaring-play-btn') : null,
       search,
       list,
     ),

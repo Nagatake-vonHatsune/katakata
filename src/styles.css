@@ -4097,3 +4097,63 @@ html[data-course='ja'] .tile { line-height: 1.7; }
 .cg-bank { border: 1px dashed currentColor; border-radius: 8px; padding: 6px 10px; }
 /* A story's answers are sentences: one under the other. */
 .cerita-quiz .bacaan-options { flex-direction: column; align-items: stretch; }
+
+/* Kedai Tanaka (views/kedai.ts): the goods, the order, the money. */
+.kedai-awning { font-size: 1.7rem; line-height: 1.5; text-align: center; margin: 0; }
+.kedai-goods { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; font-size: 2.6rem; line-height: 1.15; min-height: 3.2rem; }
+.kedai-thing { position: relative; }
+.kedai-badge { position: absolute; right: -6px; bottom: -4px; padding: 0 5px; border-radius: 8px; background: var(--surface); color: var(--text); border: 1px solid var(--line); font-size: 0.85rem; font-weight: 700; line-height: 1.5; }
+.kedai-order { font-size: 1.25rem; font-weight: 600; text-align: center; margin: 0; }
+.kedai-gap { border-bottom: 2px solid var(--brand); padding: 0 4px; }
+.kedai-price { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.kedai-tray { min-height: 76px; padding: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; border: 2px dashed var(--line); border-radius: 14px; background: var(--surface); }
+.kedai-sum { text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; margin: 0; }
+.kedai-purse { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+/* Plain shapes, not pictures of real notes. Fixed light colours with dark ink, so they read the same in every palette. */
+.kedai-money { min-width: 62px; min-height: 44px; padding: 6px 10px; border: 2px solid rgb(0 0 0 / 0.35); border-radius: 6px; font: inherit; font-weight: 700; color: #1d1d1b; cursor: pointer; }
+.kedai-money.is-coin { min-width: 56px; min-height: 56px; border-radius: 50%; padding: 4px; font-size: 0.82rem; background: #e8e2cc; }
+.kedai-money.m5000 { background: #bfe3d3; }
+.kedai-money.m2000 { background: #f7d29a; }
+.kedai-money.m1000 { background: #f3b9b4; }
+.kedai-money.m500 { background: #c9dfa6; }
+.kedai-money.m100 { background: #b9d3f0; }
+.kedai-money.y5000 { background: #d9c9ea; }
+.kedai-money.y1000 { background: #b9d3f0; }
+.kedai-money.y500 { background: #ecd9a0; }
+.kedai-money:disabled { cursor: default; }
+.kedai-money:focus-visible { outline: 3px solid var(--neutral); outline-offset: 2px; }
+.kedai-receipt b { font-variant-numeric: tabular-nums; }
+
+/* Jaring! (views/jaring-game.ts): a hub with its words around it; a thread is drawn to each word that is connected. */
+.jaring-web { display: grid; gap: 22px; justify-items: center; }
+.jaring-hub { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; max-width: 100%; padding: 12px 18px; border: 2px solid var(--brand); border-radius: 22px; background: var(--brand-soft); color: var(--text); font-size: 1.25rem; }
+.jaring-hub .jaring-mean { flex-basis: 100%; text-align: center; font-size: 0.9rem; }
+.jaring-nodes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; width: 100%; }
+.jaring-node { position: relative; display: grid; gap: 2px; align-content: center; justify-items: center; min-height: 62px; padding: 8px 10px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--text); font: inherit; font-weight: 600; text-align: center; cursor: pointer; overflow-wrap: anywhere; }
+.jaring-node:focus-visible { outline: 3px solid var(--neutral); outline-offset: 2px; }
+.jaring-node:disabled { cursor: default; }
+.jaring-node .jaring-mean { font-size: 0.82rem; font-weight: 400; }
+.jaring-node.is-linked { border-color: var(--ok); background: var(--ok-soft); }
+/* The trunk runs down from the hub between the two columns; a connected word reaches over to it. */
+.jaring-nodes { position: relative; }
+.jaring-nodes::before { content: ''; position: absolute; top: -22px; bottom: 30px; left: calc(50% - 1.5px); border-left: 3px solid var(--line); }
+.jaring-nodes:has(.is-linked)::before { border-color: var(--ok); }
+.jaring-node.is-linked::before { content: ''; position: absolute; top: calc(50% - 1.5px); left: calc(100% + 2px); width: 14px; border-top: 3px solid var(--ok); }
+.jaring-node.is-linked:nth-child(even)::before { left: auto; right: calc(100% + 2px); }
+.jaring-node.is-far { border-style: dashed; }
+.jaring-node.is-far .jaring-term { text-decoration: line-through; }
+
+/* The games' own action lines stand like the shared ones. */
+:is(.kedai, .jaring-game, .cakap) .action-own { text-align: center; font-weight: 700; font-size: 1.05rem; }
+
+/* Cakap (views/cakap.ts). */
+.cakap-card { text-align: center; }
+.cakap-card .row { justify-content: center; flex-wrap: wrap; }
+.cakap-line { font-size: 1.35rem; font-weight: 600; margin: 0; }
+.cakap-line.is-hidden { filter: blur(9px); user-select: none; }
+.cakap-mean { font-size: 1.1rem; margin: 0; }
+.cakap-stop { border-color: var(--brand); border-width: 3px; }
+.cakap-log { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cakap-turn { display: grid; gap: 2px; max-width: 85%; padding: 8px 14px; border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; background: var(--surface); justify-self: start; }
+.cakap-turn.is-me { justify-self: end; border-radius: 16px 16px 4px 16px; background: var(--brand-soft); }
+.cakap-bravo { font-size: 1.4rem; font-weight: 700; }

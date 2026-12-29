@@ -24,6 +24,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 | 今日の練習: due reviews, then 5–8 new words, one frame drill, one Cari Benda round | `src/core/session.ts` |
 | Kad Kata, Cari Benda, Susun Ayat | `src/games/<id>/` (common `Game` interface) |
 | Cerita: a graded story per chapter, read or listened to, with questions (`#/cerita`) | `content/cerita/`, `src/views/cerita.ts` |
+| Jaring! (`#/jaring/main`), Kedai Tanaka (`#/kedai`), Cakap (`#/cakap`) | `src/views/jaring-game.ts`, `kedai.ts`, `cakap.ts` |
 | 授業の準備 (Sedia Kelas) with "Ready" stamp | `src/views/modes.ts` |
 | 先生に質問 + 先生に送る (preview, untick sections, share sheet or download) | `src/views/tanya.ts` |
 | Savefile export / import (checksum, preview, merge or replace) | `src/core/savefile.ts`, `src/views/rekod.ts` |
