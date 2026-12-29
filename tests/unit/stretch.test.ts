@@ -333,8 +333,8 @@ describe("Build B2: Sam's fixes to the B1 packs (17 Nov 2026)", () => {
     expect(c.register).toBe('formal');
     expect(c.note).toMatch(/Rare in speech; people say Cik or Puan/);
     expect(c.note_ja).toMatch(/Cik や Puan/);
-    // and no core pack uses «saudara» / «saudari» at all
-    for (const p of [...content.chapters, ...content.scenes])
+    // and no core pack of chapters 1 to 18 uses «saudara» / «saudari» at all (chapter 25 teaches the family words: bapa saudara, saudara-mara)
+    for (const p of [...content.chapters.filter((c) => c.chapter <= 18), ...content.scenes])
       expect(JSON.stringify([p.cards.map((x) => x.term), (p as any).frames ?? [], (p as any).scenario?.lines ?? []]), p.id).not.toMatch(/saudar[ai]/i);
   });
   it('⚡ 3 says «satu per satu»; ⚡ 7 has «pasar raya» in its dialogue and on its Cari Benda board; ⚡ 8 notes «balut» on the «bungkus» line', () => {
