@@ -41,6 +41,7 @@ import { renderStudents } from './views/students';
 import { renderCourseGuru } from './views/course-guru';
 import { renderGuru } from './views/guru';
 import { renderBacaan } from './views/bacaan';
+import { renderCerita } from './views/cerita';
 import { lessonChip, renderLesson } from './views/lesson';
 import { loadCard, saveCard, slotBanner } from './views/memorycard';
 import { installSlotHooks } from './views/teacher';
@@ -194,6 +195,8 @@ function renderRoute(): void {
       return renderKonsep(root, go, arg);
     case 'bacaan':
       return renderBacaan(root, go, arg, sub);
+    case 'cerita':
+      return renderCerita(root, go, arg);
     case 'students':
       return void renderStudents(root, go);
     case 'guru':

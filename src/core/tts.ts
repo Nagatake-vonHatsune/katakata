@@ -106,6 +106,26 @@ export async function speak(text: string, opts: { slow?: boolean; cardId?: strin
   speechSynthesis.speak(u);
 }
 
+/** Read lines out one after another, telling `onLine` which one is being said (-1 when it is over or stopped). */
+export async function speakLines(lines: string[], onLine: (i: number) => void, opts: { slow?: boolean; lang?: Course } = {}): Promise<void> {
+  const lang = opts.lang ?? course;
+  if (typeof speechSynthesis === 'undefined') return;
+  if (!voicesLoaded) await loadVoices();
+  current?.pause();
+  speechSynthesis.cancel();
+  lines.forEach((text, i) => {
+    const { voice, tag, say } = voiceFor(lang, text);
+    const u = new SpeechSynthesisUtterance(say.replace(/\s*\/\s*/g, ', ').replace(/[()]/g, ''));
+    u.lang = voice?.lang ?? tag;
+    if (voice) u.voice = voice;
+    u.rate = opts.slow ? Math.max(0.4, rate * 0.6) : rate;
+    u.onstart = () => onLine(i);
+    if (i === lines.length - 1) u.onend = () => onLine(-1);
+    u.onerror = () => onLine(-1);
+    speechSynthesis.speak(u);
+  });
+}
+
 /** Load the voices early (teacher mode turns on), so the first Play in class speaks at once. */
 export function warmVoices(): void {
   void loadVoices();

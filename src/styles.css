@@ -713,16 +713,6 @@ textarea.input {
   font-size: 1.6rem;
 }
 
-.mode-soon {
-  opacity: 0.5;
-  cursor: default;
-}
-
-.mode-soon-tag {
-  font-size: 0.68rem;
-  color: var(--muted);
-}
-
 .banner {
   display: flex;
   gap: 10px;
@@ -3807,6 +3797,30 @@ body[data-class-run] .teacher-strip {
 .bacaan-option.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
 .bacaan-option.wrong { text-decoration: line-through; opacity: 0.75; }
 .bacaan-score { font-weight: 700; }
+.bacaan-feedback:focus { outline: none; }
+
+/* Cerita: the list of stories and a story (src/views/cerita.ts) */
+.cerita-item { flex-direction: row; align-items: center; gap: 14px; }
+.cerita-pic { font-size: 2rem; flex: none; width: 2.6rem; text-align: center; }
+.cerita-item-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cerita-next { border-color: var(--brand); border-width: 2px; }
+.cerita-done { color: var(--ok); font-weight: 600; }
+.cerita-cover { font-size: 3.4rem; line-height: 1.2; margin: 4px 0 0; text-align: center; }
+.cerita-title { text-align: center; margin: 4px 0; }
+.cerita-words summary { cursor: pointer; font-weight: 600; min-height: 28px; }
+.cerita-words ul { margin-top: 8px; }
+.cerita-text .row { flex-wrap: wrap; gap: 8px; }
+.cerita-parts { display: grid; gap: 12px; margin-top: 12px; }
+.cerita-scene { font-size: 1.9rem; line-height: 1.2; margin-bottom: 6px; }
+.cerita-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cerita-line { display: flex; gap: 8px; align-items: flex-start; border-radius: 12px; padding: 2px 6px 2px 0; }
+.cerita-line .icon-btn { flex: none; }
+.cerita-line.is-speaking { background: var(--brand-soft); }
+.cerita-line-body { flex: 1; min-width: 0; }
+.cerita-say { display: block; width: 100%; margin: 0; padding: 8px 0; border: 0; background: none; color: inherit; font: inherit; font-size: 1.08rem; line-height: 1.6; text-align: left; }
+button.cerita-say { cursor: pointer; border-radius: 8px; }
+.cerita-meaning { margin: 0 0 6px; }
+.cerita-finished { font-weight: 700; text-align: center; margin: 4px 0; }
 
 /* Lanjutan › Imbuhan: wrong spellings are crossed out once a spelling question is answered (they are not words). */
 .imb-opt.imb-struck { text-decoration: line-through; opacity: 0.75; }
@@ -4054,6 +4068,8 @@ html[data-course='ja'] [lang='ja']:not(html) { word-break: keep-all; overflow-wr
 html[data-course='ja'] .tile { line-height: 1.7; }
 /* Goes to the next line whole; wraps inside only where the box itself is narrower than the phrase (a drill card on a phone). */
 .ja-phrase { display: inline-block; max-width: 100%; }
+/* A line drawn through a wrong sentence doesn't reach inside an inline-block: there the phrases run on as plain text. */
+:is(s, del, .bacaan-option.wrong, .imb-struck) .ja-phrase { display: inline; }
 .romaji { letter-spacing: 0.02em; }
 .chapter-can { margin: 0; }
 .reply-why { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); text-align: left; }
@@ -4077,3 +4093,5 @@ html[data-course='ja'] .tile { line-height: 1.7; }
 .cg-listen { margin-inline-start: 6px; padding: 2px 8px; }
 .cg-test li { margin-block: 8px; }
 .cg-bank { border: 1px dashed currentColor; border-radius: 8px; padding: 6px 10px; }
+/* A story's answers are sentences: one under the other. */
+.cerita-quiz .bacaan-options { flex-direction: column; align-items: stretch; }
