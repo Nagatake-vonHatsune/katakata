@@ -256,19 +256,19 @@ describe('every concept renders, in every interface language', () => {
     }
   });
   it('shows the English course on the ladders only while it is open to the learner (Sam, 23 Dec 2026: «Yes, link them»)', () => {
-    const a1 = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'en' && open).blocks.find((b) => b.lang === 'en')!.rungs[0];
+    const a1 = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'ms' || (c === 'en' && open)).blocks.find((b) => b.lang === 'en')!.rungs[0];
     expect(a1('greetings-self', true).lines.map((l) => l.label)).toContain('🇬🇧 English · Chapter 1 · Hello and goodbye');
     expect(a1('greetings-self', true, 'ja').lines.find((l) => l.ptr === '#/en/latihan/c01/b')).toMatchObject({ app: 'en/latihan/c01/b', label: '🇬🇧 English · 第1課 · 🎯 ドリル · Mr Tanaka, Ms Kimura' });
     expect(a1('greetings-self', false)).toMatchObject({ gap: true, lines: [] });
     expect(a1('tense-aspect', false).lines.map((l) => l.ptr)).toEqual(['#/kala/en/past', '#/kala/en/now']);
-    const n = (open: boolean) => conceptIndex('en', (c) => c === 'en' && open).find((c) => c.id === 'greetings-self')!.practised;
+    const n = (open: boolean) => conceptIndex('en', (c) => c === 'ms' || (c === 'en' && open)).find((c) => c.id === 'greetings-self')!.practised;
     expect(n(true)).toBe(n(false) + 1);
     // Every chapter is on a ladder, by its own page or a drill.
     const all = CONCEPTS.flatMap((c) => Object.values(c.rungs.en ?? {}).flat()).filter((x) => x.startsWith('#/en/'));
     for (let ch = 1; ch <= 9; ch++) expect(all.some((x) => x === `#/en/sedia/${ch}`), `chapter ${ch}`).toBe(true);
   });
   it('shows the Japanese course on the ladders only while it is open to the learner, with no empty Japanese block before that (Sam, 24 Dec 2026: «Link them»)', () => {
-    const ja = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'en' || open).blocks.find((b) => b.lang === 'ja');
+    const ja = (id: string, open: boolean, ui: Lang = 'en') => conceptView(conceptById(id)!, ui, BASE, (c) => c === 'ms' || c === 'en' || open).blocks.find((b) => b.lang === 'ja');
     expect(ja('greetings-self', false)).toBeUndefined();
     expect(ja('greetings-self', true)!.rungs[0].lines[0]).toMatchObject({ app: 'ja/sedia/1', label: '🇯🇵 日本語 · Chapter 1 · はじめまして' });
     expect(ja('place-direction', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/latihan/c07/b']);
@@ -276,7 +276,7 @@ describe('every concept renders, in every interface language', () => {
     expect(ja('passive', true)!.rungs.map((r) => r.lines.map((l) => l.ptr).join())).toEqual(['', '#/ja/latihan/c16/b', 'focus:ja-passive@2', 'focus:ja-passive@3', 'focus:ja-passive@4']);
     expect(ja('mishaps-apology', false)).toBeUndefined();
     expect(ja('mishaps-apology', true)!.rungs[1].lines.map((l) => l.app)).toEqual(['ja/sedia/12', 'ja/latihan/c12/c', 'ja/sedia/16']);
-    const item = (open: boolean) => conceptIndex('en', (c) => c === 'en' || open).find((c) => c.id === 'greetings-self')!;
+    const item = (open: boolean) => conceptIndex('en', (c) => c === 'ms' || c === 'en' || open).find((c) => c.id === 'greetings-self')!;
     expect(item(false).langs).toEqual(['ms', 'en']);
     expect(item(true).langs).toEqual(['ms', 'en', 'ja']);
     expect([item(true).practised - item(false).practised, item(true).total - item(false).total]).toEqual([5, 5]);
