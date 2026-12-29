@@ -50,7 +50,7 @@ export function actionLine(kind: ActionKind, question?: Child, opts: { button?: 
 
 /** The line for a trainer question: its direction, and whether its options are pictures. */
 export function actionFor(dir: string, pics = false, pictureShown = true): ActionKind {
-  if (dir === 'build') return 'build';
+  if (dir === 'build' || dir === 'dictate') return 'build';
   if (pics) return 'pic';
   if (dir === 'reply') return 'reply';
   if (dir === 'gap' || dir === 'form') return 'gap';

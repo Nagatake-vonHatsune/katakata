@@ -19,7 +19,7 @@
 // Route #/silap/ms[/<pack>[/<step>]]. Japanese is a draft (`ja_review: pending`).
 // The question engine below also runs another course's drills (src/core/latihan.ts), whose steps come from content files.
 
-import { isJapanese, jaOrders, jaTiles, squash } from './ja';
+import { isJapanese, jaOrders, jaTiles, kanaOf, squash } from './ja';
 
 export type Rng = () => number;
 export const SILAP_JA_REVIEW = 'pending';
@@ -30,8 +30,10 @@ export const SILAP_PACKS: SilapPackId[] = ['salam', 'ganti', 'susunan', 'tidak',
 export const SILAP_PACK_MS: Record<SilapPackId, string> = { salam: 'Salam & Sapaan', modal: 'Boleh, Perlu, Patut', cakap: 'Cakap & Tulis', ganti: 'Ganti Nama', susunan: 'Susunan Kata', tidak: 'Tidak & Bukan', yang: 'Yang & -nya', ada: 'Ada, Adalah & Ialah', bilangan: 'Penjodoh Bilangan', di: 'Di & di-', ganda: 'Kata Ganda' };
 export const SILAP_PACK_ICON: Record<SilapPackId, string> = { salam: '👋', modal: '💊', cakap: '💬', ganti: '🙋', susunan: '🧩', tidak: '🚫', yang: '👉', ada: '🟰', bilangan: '🧮', di: '📍', ganda: '🔁' };
 
-/** hear: read with the text hidden and spoken (a course drill's: thirteen or thirty). */
-export type SilapDir = 'read' | 'gap' | 'build' | 'fix' | 'hear';
+/** hear: read with the text hidden and spoken (a course drill's: thirteen or thirty). Three more kinds take turns with these on later
+ *  runs (Sam, 29 Dec 2026: «one more pass at increasing the lesson questions content and variations»): say = a meaning, which of three right
+ *  sentences says it; judge = one sentence, right or with a slip; dictate = hear a sentence and build it from the tiles. */
+export type SilapDir = 'read' | 'gap' | 'build' | 'fix' | 'hear' | 'say' | 'judge' | 'dictate';
 /** A wrong choice and the slip note that explains it (an i18n key under silap.slip., given {w}: the wrong word or sentence). */
 export interface SilapWrong { w: string; note: string }
 /** `my`: the meaning in Malay, where Malay is a support language (another course's drills). */
@@ -1555,17 +1557,19 @@ export const exampleItem = (step: SilapStep): SilapItem => silapPool(step).find(
 
 // ---------------------------------------------------------------- questions
 
-export interface SilapOption { ms?: string; meaning?: Meaning; note?: string; w?: string }
+export interface SilapOption { ms?: string; meaning?: Meaning; note?: string; w?: string; /** judge: the answer «right» or «has a slip». */ ok?: boolean }
 export interface SilapQuestion {
   step: SilapStep;
   dir: SilapDir;
   item: SilapItem;
-  /** read: meanings; gap: words (w; '' = no word); fix: sentences. Wrong options carry their slip note. */
+  /** read, hear: meanings; gap: words (w; '' = no word); fix, say: sentences; judge: right or not. Wrong options carry their slip note. */
   options: SilapOption[];
   answer: number;
-  /** build: the tiles (the sentence's words in a random order and one decoy) and every right wording, normalised. */
+  /** build, dictate: the tiles (the sentence's words in a random order and one decoy) and every right wording, normalised. */
   tiles?: string[];
   accept?: string[];
+  /** judge: the sentence on show, with its slip note when it has one. */
+  shown?: SilapOption;
 }
 
 export function shuffled<T>(rng: Rng, arr: readonly T[]): T[] {
@@ -1585,6 +1589,19 @@ export const tilesOf = (ms: string): string[] => {
   return ws.map((w, i) => (i === 0 ? low(w) : w));
 };
 
+/** English words that sound the same: neither is ever a tile too many for the other when a sentence is heard, not read. */
+const SOUND_SAME = [['their', 'there', "they're"], ["it's", 'its'], ['to', 'too', 'two'], ['for', 'four'], ['hear', 'here'], ['by', 'buy', 'bye'], ['right', 'write'], ['know', 'no'], ['new', 'knew'], ['son', 'sun'], ['one', 'won'],
+  ['see', 'sea'], ['week', 'weak'], ['meet', 'meat'], ['wear', 'where'], ['whose', "who's"], ['your', "you're"], ['ate', 'eight'], ['red', 'read'], ['whether', 'weather'], ['would', 'wood'], ['i', 'eye'], ['our', 'hour'], ['past', 'passed']];
+/** How a tile sounds: Japanese by its kana (the particles は, へ and を as わ, え and お), English by its group above. */
+const soundOf = (w: string): string => {
+  if (isJapanese(w)) return kanaOf(w).replace(/[。、？！]/g, '').replace(/^は$/, 'わ').replace(/^へ$/, 'え').replace(/^を$/, 'お');
+  const x = w.toLowerCase();
+  return SOUND_SAME.find((g) => g.includes(x))?.[0] ?? x;
+};
+/** The longest sentence, in tiles, that is asked by ear alone. */
+export const DICTATE_MAX = 9;
+export const canDictate = (it: SilapItem): boolean => tilesOf(it.ms).length >= 3 && tilesOf(it.ms).length <= DICTATE_MAX;
+
 /** One question of a step about an item (or a random item). */
 export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.random, item?: SilapItem): SilapQuestion {
   const pool = silapPool(step);
@@ -1601,6 +1618,32 @@ export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.ra
     }
     const options = shuffled(rng, [{ meaning: mean(it) }, ...wrong.map((m) => ({ meaning: m }))]);
     return { step, dir, item: it, options, answer: options.findIndex((o) => o.meaning!.en === it.en) };
+  }
+  if (dir === 'say') {
+    // Other right sentences of the step with another meaning: the learner reads for the meaning, not for a slip.
+    const seen = new Set([it.en]);
+    const texts = new Set([it.ms, ...(it.alts ?? [])]);
+    const wrong: SilapOption[] = [];
+    for (const o of shuffled(rng, pool)) {
+      if (wrong.length >= 2) break;
+      if (seen.has(o.en) || texts.has(o.ms)) continue;
+      seen.add(o.en);
+      texts.add(o.ms);
+      wrong.push({ ms: o.ms });
+    }
+    const options = shuffled<SilapOption>(rng, [{ ms: it.ms }, ...wrong]);
+    return { step, dir, item: it, options, answer: options.findIndex((o) => o.ms === it.ms) };
+  }
+  if (dir === 'judge') {
+    const slip = rng() < 0.5 ? undefined : pick(rng, it.slips);
+    return { step, dir, item: it, shown: slip ? { ms: slip.w, w: slip.w, note: slip.note } : { ms: it.ms }, options: [{ ok: true }, { ok: false }], answer: slip ? 1 : 0 };
+  }
+  if (dir === 'dictate') {
+    // The tiles of the sentence and one from another sentence of the step that sounds like none of them. What was said is the one right order.
+    const words = tilesOf(it.ms);
+    const have = new Set(words.map(soundOf));
+    const others = shuffled(rng, pool).flatMap((o) => tilesOf(o.ms)).filter((w) => !have.has(soundOf(w)));
+    return { step, dir, item: it, options: [], answer: -1, tiles: shuffled(rng, others.length ? [...words, others[0]] : words), accept: [normal(it.ms)] };
   }
   if (dir === 'gap') {
     const options: SilapOption[] = shuffled<SilapOption>(rng, [{ w: it.gap.answer }, ...shuffled(rng, it.gap.wrong).slice(0, 2)]);
@@ -1620,13 +1663,34 @@ export function silapQuestion(step: SilapStep, dir: SilapDir, rng: Rng = Math.ra
   return { step, dir, item: it, options: [], answer: -1, tiles: shuffled(rng, decoy ? [...words, decoy] : words), accept };
 }
 
-/** A step's round: five items (the step's directions), no sentence twice. */
-export function silapRound(step: SilapStep, rng: Rng = Math.random): SilapQuestion[] {
+/** Rounds of five that take turns with a step's own one, so a second or third run asks in other ways. */
+const TURNS: SilapDir[][] = [
+  ['say', 'gap', 'dictate', 'judge', 'fix'],
+  ['judge', 'gap', 'build', 'hear', 'fix'],
+  ['gap', 'judge', 'dictate', 'gap', 'fix'],
+  ['judge', 'gap', 'build', 'fix', 'judge'],
+  ['say', 'judge', 'hear', 'gap', 'fix'],
+  ['judge', 'gap', 'hear', 'fix', 'say'],
+  ['gap', 'judge', 'fix', 'gap', 'judge'],
+];
+/** The rounds a step can have: its own, then the others whose kinds suit its sentences. Kinds that go by the meaning (read, hear, say) only where the
+ *  step asks for meanings itself (its meanings are then all different), tiles only where it builds sentences (they are short enough). */
+export function roundsOf(step: SilapStep): SilapDir[][] {
+  if (step.round.length !== 5) return [step.round];
+  const meaning = step.round.some((d) => d === 'read' || d === 'hear');
+  const tiles = step.round.includes('build');
+  return [step.round, ...TURNS.filter((r) => r.every((d) => (d === 'say' || d === 'hear' ? meaning : d === 'build' || d === 'dictate' ? tiles : true)))];
+}
+
+/** A step's round: five items, no sentence twice. `vary` false: the step's own kinds of question in their order (the printed booklet). */
+export function silapRound(step: SilapStep, rng: Rng = Math.random, vary = true): SilapQuestion[] {
   const items = shuffled(rng, silapPool(step));
   const out: SilapQuestion[] = [];
   const used = new Set<string>();
-  for (const dir of step.round) {
-    const it = items.find((x) => !used.has(x.ms)) ?? pick(rng, items);
+  for (const want of vary ? pick(rng, roundsOf(step)) : step.round) {
+    const short = want === 'dictate' ? items.find((x) => !used.has(x.ms) && canDictate(x)) : undefined;
+    const dir = want === 'dictate' && !short ? 'build' : want;
+    const it = short ?? items.find((x) => !used.has(x.ms)) ?? pick(rng, items);
     used.add(it.ms);
     out.push(silapQuestion(step, dir, rng, it));
   }

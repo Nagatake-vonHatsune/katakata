@@ -96,13 +96,13 @@ function blocksFor(step: LessonStep, chapter: number, version: BookletVersion, r
   if (route === 'guru') return [{ kind: 'guru', chapter }];
   if (route === 'silap') {
     const st = silapStep(b, c);
-    return st ? [{ kind: 'silap', step: st, questions: silapRound(st, rng) }] : [];
+    return st ? [{ kind: 'silap', step: st, questions: silapRound(st, rng, false) }] : [];
   }
   if (route === 'latihan') {
     const pack = drillPack(a);
     const st = pack && drillStep(pack, b);
     if (!st) return [];
-    return step.label === 'card' ? [{ kind: 'card', step: st }] : [{ kind: 'silap', step: st, questions: silapRound(st, rng) }];
+    return step.label === 'card' ? [{ kind: 'card', step: st }] : [{ kind: 'silap', step: st, questions: silapRound(st, rng, false) }];
   }
   if (route === 'lanjut' && a === 'imbuhan') return [{ kind: 'imbuhan', part: b as ImbPart, questions: imbRound(b as ImbPart, rng) }];
   return [];
