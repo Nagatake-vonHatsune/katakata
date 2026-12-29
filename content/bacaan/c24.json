@@ -1,0 +1,239 @@
+{
+  "chapter": 24,
+  "title": {
+    "ms": "Lima tanda penipuan",
+    "en": "Five signs of a scam",
+    "ja": "詐欺の五つのサイン"
+  },
+  "setting": {
+    "en": "A leaflet from a bank for its customers.",
+    "ja": "銀行がお客様に配ったちらしです。"
+  },
+  "frames": [
+    "ms-c24-f01",
+    "ms-c24-f02",
+    "ms-c24-f05",
+    "ms-c24-f06",
+    "ms-c24-f07"
+  ],
+  "pools": {
+    "jumlah": [
+      {
+        "ms": "dua ribu",
+        "en": "two thousand",
+        "ja": "2,000人"
+      },
+      {
+        "ms": "lima ribu",
+        "en": "five thousand",
+        "ja": "5,000人"
+      },
+      {
+        "ms": "sepuluh ribu",
+        "en": "ten thousand",
+        "ja": "1万人"
+      }
+    ],
+    "siapa": [
+      {
+        "ms": "pegawai polis",
+        "en": "a police officer",
+        "ja": "警察官"
+      },
+      {
+        "ms": "pegawai cukai",
+        "en": "a tax officer",
+        "ja": "税務署の職員"
+      },
+      {
+        "ms": "pegawai pejabat pos",
+        "en": "a post office worker",
+        "ja": "郵便局の職員"
+      }
+    ],
+    "hadiah": [
+      {
+        "ms": "sebuah kereta",
+        "en": "a car",
+        "ja": "車"
+      },
+      {
+        "ms": "emas",
+        "en": "gold",
+        "ja": "金"
+      },
+      {
+        "ms": "tiket ke Jepun",
+        "en": "a ticket to Japan",
+        "ja": "日本行きの切符"
+      }
+    ],
+    "masa": [
+      {
+        "ms": "satu jam",
+        "en": "one hour",
+        "ja": "1時間"
+      },
+      {
+        "ms": "dua belas jam",
+        "en": "twelve hours",
+        "ja": "12時間"
+      },
+      {
+        "ms": "24 jam",
+        "en": "24 hours",
+        "ja": "24時間"
+      }
+    ],
+    "ganda": [
+      {
+        "ms": "dua",
+        "en": "two",
+        "ja": "2"
+      },
+      {
+        "ms": "tiga",
+        "en": "three",
+        "ja": "3"
+      },
+      {
+        "ms": "sepuluh",
+        "en": "ten",
+        "ja": "10"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Tahun lepas, {jumlah} orang pelanggan kami menjadi mangsa penipuan. Mereka bukan tamak. Baik doktor mahupun guru, sesiapa pun boleh tertipu.",
+      "en": "Last year, {jumlah} of our customers became victims of scams. They weren't greedy. Whether a doctor or a teacher, anyone can be cheated.",
+      "ja": "昨年、{jumlah}のお客様が詐欺の被害に遭いました。欲張りだったからではありません。医師でも教師でも、だれでもだまされることがあります。"
+    },
+    {
+      "ms": "Satu: Dia berpura-pura menjadi {siapa}. Dia tahu nama awak. Letak telefon, dan hubungi pejabat itu sendiri.",
+      "en": "One: The caller pretends to be {siapa} and knows your name. Put down the phone, and contact that office yourself.",
+      "ja": "1：{siapa}のふりをします。あなたの名前も知っています。電話を切り、自分でその役所に連絡しましょう。"
+    },
+    {
+      "ms": "Dua: Awak mendapat {hadiah}, tetapi awak perlu membayar yuran dahulu. Tiada hadiah yang memerlukan yuran!",
+      "en": "Two: You get {hadiah}, but you need to pay a fee first. No prize needs a fee!",
+      "ja": "2：{hadiah}がもらえますが、先に手数料が必要だと言われます。手数料の要る賞品などありません！"
+    },
+    {
+      "ms": "Tiga: Pelaburan yang berjanji wang awak menjadi {ganda} kali ganda dalam sebulan. Perniagaan yang jujur tidak boleh berjanji begitu.",
+      "en": "Three: An investment that promises to make your money {ganda} times as much in a month. An honest business can't promise that.",
+      "ja": "3：1か月でお金が{ganda}倍になるという投資。正直な会社はそんな約束はできません。"
+    },
+    {
+      "ms": "Empat: Awak mesti membayar dalam masa {masa}. Mereka mahu awak takut. Bank yang sebenar memberi awak masa.",
+      "en": "Four: You must pay within {masa}. They want you to be afraid. A real bank gives you time.",
+      "ja": "4：{masa}以内に払えと言われます。怖がらせたいのです。本物の銀行は時間をくれます。"
+    },
+    {
+      "ms": "Lima: Mereka meminta kata laluan atau kod. Kami tidak akan meminta sebarang maklumat begitu, baik melalui telefon mahupun emel. Kalau awak mengesyaki penipuan, hubungi kami secepat mungkin.",
+      "en": "Five: They ask for your password or a code. We will never ask for any information like that, either by phone or by email. If you suspect a scam, contact us as soon as possible.",
+      "ja": "5：パスワードや番号を聞かれます。当行が電話でもメールでも、そのような情報をお聞きすることはありません。詐欺かもしれないと思ったら、できるだけ早くご連絡ください。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa ramaikah pelanggan yang menjadi mangsa?",
+        "en": "How many customers became victims?",
+        "ja": "被害に遭ったお客様は何人ですか。"
+      },
+      "slot": "jumlah"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Penipu itu berpura-pura menjadi siapa?",
+        "en": "Who does the scammer pretend to be?",
+        "ja": "詐欺師はだれのふりをしますか。"
+      },
+      "slot": "siapa"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apakah hadiah yang orang boleh dapat?",
+        "en": "What prize can people get?",
+        "ja": "どんな賞品がもらえると言われますか。"
+      },
+      "slot": "hadiah"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapa lamakah masa untuk membayar?",
+        "en": "How much time is there to pay?",
+        "ja": "何時間以内に払えと言われますか。"
+      },
+      "slot": "masa"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Penipu berjanji wang awak akan menjadi {ganda} kali ganda.",
+        "en": "Scammers promise that your money will become {ganda} times as much.",
+        "ja": "詐欺師は、お金が{ganda}倍になると約束します。"
+      },
+      "slot": "ganda"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apakah yang patut dibuat kalau mengesyaki penipuan?",
+        "en": "What should you do if you suspect a scam?",
+        "ja": "詐欺かもしれないと思ったら、どうするべきですか。"
+      },
+      "options": [
+        {
+          "ms": "Bayar yuran dahulu.",
+          "en": "Pay the fee first.",
+          "ja": "先に手数料を払う。"
+        },
+        {
+          "ms": "Hubungi bank dengan cepat.",
+          "en": "Contact the bank quickly.",
+          "ja": "早く銀行に連絡する。"
+        },
+        {
+          "ms": "Tukar nombor telefon.",
+          "en": "Change your phone number.",
+          "ja": "電話番号を変える。"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Bagaimanakah bank yang sebenar?",
+        "en": "What is a real bank like?",
+        "ja": "本物の銀行はどうですか。"
+      },
+      "options": [
+        {
+          "ms": "Ia meminta kata laluan.",
+          "en": "It asks for the password.",
+          "ja": "パスワードを聞く。"
+        },
+        {
+          "ms": "Ia memberi hadiah.",
+          "en": "It gives prizes.",
+          "ja": "賞品をくれる。"
+        },
+        {
+          "ms": "Ia memberi kita masa.",
+          "en": "It gives us time.",
+          "ja": "時間をくれる。"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

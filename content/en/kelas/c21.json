@@ -1,0 +1,2316 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c21",
+  "chapter": 21,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "I'll have finished by Friday",
+    "ja": "金曜日までには終わっています",
+    "ms": "Sebelum Jumaat, semuanya siap"
+  },
+  "can": {
+    "en": "Share out the work on a project, say what will be ready and when, and explain a delay.",
+    "ja": "プロジェクトの仕事を分担し、いつまでに何ができるかを言い、遅れを説明することができます。",
+    "ms": "Membahagikan tugas dalam projek, menyebut apa yang akan siap dan bila, dan menerangkan kelewatan."
+  },
+  "cards": [
+    {
+      "id": "en-c21-001",
+      "text": "task",
+      "pos": "noun",
+      "meaning": {
+        "en": "A piece of work that you have to do.",
+        "ja": "（やるべき）仕事・作業",
+        "ms": "tugas"
+      },
+      "near": [
+        "duty",
+        "role",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "en-c21-002",
+      "text": "target",
+      "pos": "noun",
+      "meaning": {
+        "en": "The number or result that you want to reach.",
+        "ja": "目標",
+        "ms": "sasaran"
+      }
+    },
+    {
+      "id": "en-c21-003",
+      "text": "progress",
+      "pos": "noun",
+      "meaning": {
+        "en": "How far the work has gone.",
+        "ja": "進み具合・進歩",
+        "ms": "kemajuan"
+      },
+      "note": {
+        "en": "No “a” and no -s: “make good progress”.",
+        "ja": "数えられません：make good progress。",
+        "ms": "Tidak boleh dibilang: “make good progress”."
+      }
+    },
+    {
+      "id": "en-c21-004",
+      "text": "schedule",
+      "pos": "noun",
+      "meaning": {
+        "en": "The plan with the times and dates.",
+        "ja": "予定（表）・スケジュール",
+        "ms": "jadual"
+      },
+      "note": {
+        "en": "In Britain and Malaysia: ‹shedyul›. In America: ‹skejul›.",
+        "ja": "イギリスやマレーシアでは‹シェジュール›、アメリカでは‹スケジュール›。",
+        "ms": "Di Britain dan Malaysia: ‹syedyul›. Di Amerika: ‹skejul›."
+      }
+    },
+    {
+      "id": "en-c21-005",
+      "text": "duty",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you must do, because it is your job.",
+        "ja": "義務・職務",
+        "ms": "tugas, kewajipan"
+      },
+      "near": [
+        "task",
+        "role",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "en-c21-006",
+      "text": "role",
+      "pos": "noun",
+      "meaning": {
+        "en": "What a person does in a team.",
+        "ja": "役割",
+        "ms": "peranan"
+      },
+      "near": [
+        "task",
+        "duty",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "en-c21-007",
+      "text": "position",
+      "pos": "noun",
+      "meaning": {
+        "en": "A job in a company. Also the place where something is.",
+        "ja": "職・地位；位置",
+        "ms": "jawatan, kedudukan"
+      }
+    },
+    {
+      "id": "en-c21-008",
+      "text": "department",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a company, such as sales.",
+        "ja": "部署",
+        "ms": "jabatan"
+      }
+    },
+    {
+      "id": "en-c21-009",
+      "text": "employee",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who works for a company.",
+        "ja": "従業員・社員",
+        "ms": "pekerja"
+      },
+      "near": [
+        "member",
+        "assistant",
+        "trainee"
+      ]
+    },
+    {
+      "id": "en-c21-010",
+      "text": "employer",
+      "pos": "noun",
+      "meaning": {
+        "en": "The company or person that you work for.",
+        "ja": "雇い主",
+        "ms": "majikan"
+      },
+      "note": {
+        "en": "-er pays, -ee is paid: employer, employee.",
+        "ja": "-er は払う側、-ee は払われる側です。",
+        "ms": "-er membayar, -ee dibayar: employer, employee."
+      },
+      "near": [
+        "leader"
+      ]
+    },
+    {
+      "id": "en-c21-011",
+      "text": "supplier",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company that sells parts or goods to another business.",
+        "ja": "仕入れ先、取引先",
+        "ms": "pembekal"
+      }
+    },
+    {
+      "id": "en-c21-012",
+      "text": "proposal",
+      "pos": "noun",
+      "meaning": {
+        "en": "A plan that you offer to others, often on paper.",
+        "ja": "提案（書）",
+        "ms": "cadangan"
+      },
+      "near": [
+        "presentation",
+        "summary"
+      ]
+    },
+    {
+      "id": "en-c21-013",
+      "text": "presentation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A talk to a group, often with pictures on a screen.",
+        "ja": "発表・プレゼン",
+        "ms": "pembentangan"
+      },
+      "near": [
+        "proposal",
+        "summary"
+      ]
+    },
+    {
+      "id": "en-c21-014",
+      "text": "slide",
+      "pos": "noun",
+      "meaning": {
+        "en": "One page of a presentation.",
+        "ja": "スライド",
+        "ms": "slaid"
+      }
+    },
+    {
+      "id": "en-c21-015",
+      "text": "chart",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture that shows numbers.",
+        "ja": "図表・グラフ",
+        "ms": "carta"
+      }
+    },
+    {
+      "id": "en-c21-016",
+      "text": "summary",
+      "pos": "noun",
+      "meaning": {
+        "en": "The main points in a few lines.",
+        "ja": "要約",
+        "ms": "ringkasan"
+      },
+      "near": [
+        "proposal",
+        "presentation"
+      ]
+    },
+    {
+      "id": "en-c21-017",
+      "text": "agenda",
+      "pos": "noun",
+      "meaning": {
+        "en": "The list of topics for a meeting.",
+        "ja": "議題・議事日程",
+        "ms": "agenda"
+      }
+    },
+    {
+      "id": "en-c21-018",
+      "text": "version",
+      "pos": "noun",
+      "meaning": {
+        "en": "One form of something that has been changed from other forms.",
+        "ja": "バージョン",
+        "ms": "versi"
+      },
+      "near": [
+        "draft"
+      ]
+    },
+    {
+      "id": "en-c21-019",
+      "text": "draft",
+      "pos": "noun",
+      "meaning": {
+        "en": "An early version of a document that may still change.",
+        "ja": "下書き",
+        "ms": "draf"
+      },
+      "near": [
+        "version"
+      ]
+    },
+    {
+      "id": "en-c21-020",
+      "text": "feedback",
+      "pos": "noun",
+      "meaning": {
+        "en": "What people say about your work, so that you can make it better.",
+        "ja": "フィードバック・感想",
+        "ms": "maklum balas"
+      }
+    },
+    {
+      "id": "en-c21-021",
+      "text": "approval",
+      "pos": "noun",
+      "meaning": {
+        "en": "A yes from the boss.",
+        "ja": "承認",
+        "ms": "kelulusan"
+      }
+    },
+    {
+      "id": "en-c21-022",
+      "text": "delay",
+      "pos": "noun",
+      "meaning": {
+        "en": "A time when something happens later than planned.",
+        "ja": "遅れ",
+        "ms": "kelewatan"
+      },
+      "forms": [
+        "delays",
+        "delayed",
+        "delaying"
+      ],
+      "near": [
+        "put off"
+      ]
+    },
+    {
+      "id": "en-c21-023",
+      "text": "priority",
+      "pos": "noun",
+      "meaning": {
+        "en": "The most important thing, to do first.",
+        "ja": "優先、優先事項",
+        "ms": "keutamaan"
+      }
+    },
+    {
+      "id": "en-c21-024",
+      "text": "pressure",
+      "pos": "noun",
+      "meaning": {
+        "en": "The feeling when people want too much from you, too fast.",
+        "ja": "プレッシャー・圧力",
+        "ms": "tekanan"
+      }
+    },
+    {
+      "id": "en-c21-025",
+      "text": "effort",
+      "pos": "noun",
+      "meaning": {
+        "en": "The work you put into something.",
+        "ja": "努力",
+        "ms": "usaha"
+      }
+    },
+    {
+      "id": "en-c21-026",
+      "text": "skill",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you learned to do well.",
+        "ja": "技能・スキル",
+        "ms": "kemahiran"
+      }
+    },
+    {
+      "id": "en-c21-027",
+      "text": "training",
+      "pos": "noun",
+      "meaning": {
+        "en": "Lessons for your job.",
+        "ja": "研修・訓練",
+        "ms": "latihan"
+      },
+      "near": [
+        "workshop",
+        "conference"
+      ]
+    },
+    {
+      "id": "en-c21-028",
+      "text": "trainee",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who is learning a job.",
+        "ja": "研修生・見習い",
+        "ms": "pelatih"
+      },
+      "near": [
+        "employee",
+        "member",
+        "assistant"
+      ]
+    },
+    {
+      "id": "en-c21-029",
+      "text": "workshop",
+      "pos": "noun",
+      "meaning": {
+        "en": "A class where you learn by doing.",
+        "ja": "講習会・ワークショップ",
+        "ms": "bengkel"
+      },
+      "near": [
+        "training",
+        "conference"
+      ]
+    },
+    {
+      "id": "en-c21-030",
+      "text": "conference",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big meeting. It often lasts for days.",
+        "ja": "会議・大会",
+        "ms": "persidangan"
+      },
+      "near": [
+        "training",
+        "workshop"
+      ]
+    },
+    {
+      "id": "en-c21-031",
+      "text": "promotion",
+      "pos": "noun",
+      "meaning": {
+        "en": "A higher job in the same company.",
+        "ja": "昇進",
+        "ms": "kenaikan pangkat"
+      },
+      "near": [
+        "salary"
+      ]
+    },
+    {
+      "id": "en-c21-032",
+      "text": "salary",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you get for your work every month.",
+        "ja": "給料",
+        "ms": "gaji"
+      },
+      "near": [
+        "promotion"
+      ]
+    },
+    {
+      "id": "en-c21-033",
+      "text": "overtime",
+      "pos": "noun",
+      "meaning": {
+        "en": "Extra hours at work.",
+        "ja": "残業",
+        "ms": "kerja lebih masa"
+      },
+      "near": [
+        "shift"
+      ]
+    },
+    {
+      "id": "en-c21-034",
+      "text": "shift",
+      "pos": "noun",
+      "meaning": {
+        "en": "The hours when one group works, for example at night.",
+        "ja": "（勤務の）シフト",
+        "ms": "syif"
+      },
+      "near": [
+        "overtime"
+      ]
+    },
+    {
+      "id": "en-c21-035",
+      "text": "resignation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you tell your boss that you are leaving the job.",
+        "ja": "辞職・退職（届）",
+        "ms": "peletakan jawatan"
+      }
+    },
+    {
+      "id": "en-c21-036",
+      "text": "teamwork",
+      "pos": "noun",
+      "meaning": {
+        "en": "Working well together.",
+        "ja": "チームワーク",
+        "ms": "kerja berpasukan"
+      }
+    },
+    {
+      "id": "en-c21-037",
+      "text": "responsibility",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you must look after.",
+        "ja": "責任",
+        "ms": "tanggungjawab"
+      },
+      "near": [
+        "task",
+        "duty",
+        "role"
+      ]
+    },
+    {
+      "id": "en-c21-038",
+      "text": "difficulty",
+      "pos": "noun",
+      "meaning": {
+        "en": "A problem that makes something hard.",
+        "ja": "困難・難しさ",
+        "ms": "kesukaran"
+      }
+    },
+    {
+      "id": "en-c21-039",
+      "text": "solution",
+      "pos": "noun",
+      "meaning": {
+        "en": "The answer to a problem.",
+        "ja": "解決策",
+        "ms": "penyelesaian"
+      }
+    },
+    {
+      "id": "en-c21-040",
+      "text": "success",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something goes well.",
+        "ja": "成功",
+        "ms": "kejayaan"
+      }
+    },
+    {
+      "id": "en-c21-041",
+      "text": "failure",
+      "pos": "noun",
+      "meaning": {
+        "en": "When something doesn't work.",
+        "ja": "失敗",
+        "ms": "kegagalan"
+      }
+    },
+    {
+      "id": "en-c21-042",
+      "text": "improvement",
+      "pos": "noun",
+      "meaning": {
+        "en": "A change that makes something better.",
+        "ja": "改善・進歩",
+        "ms": "peningkatan"
+      }
+    },
+    {
+      "id": "en-c21-043",
+      "text": "headquarters",
+      "pos": "noun",
+      "meaning": {
+        "en": "The main office of a company.",
+        "ja": "本社",
+        "ms": "ibu pejabat"
+      }
+    },
+    {
+      "id": "en-c21-044",
+      "text": "career",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your working life.",
+        "ja": "職業・キャリア",
+        "ms": "kerjaya"
+      }
+    },
+    {
+      "id": "en-c21-045",
+      "text": "group",
+      "pos": "noun",
+      "meaning": {
+        "en": "Some people together.",
+        "ja": "グループ",
+        "ms": "kumpulan"
+      }
+    },
+    {
+      "id": "en-c21-046",
+      "text": "member",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person in a team or a club.",
+        "ja": "メンバー・一員",
+        "ms": "ahli"
+      },
+      "near": [
+        "employee",
+        "assistant",
+        "trainee"
+      ]
+    },
+    {
+      "id": "en-c21-047",
+      "text": "leader",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person in front, who shows the way.",
+        "ja": "リーダー",
+        "ms": "ketua"
+      },
+      "near": [
+        "employer"
+      ]
+    },
+    {
+      "id": "en-c21-048",
+      "text": "assistant",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who helps the manager.",
+        "ja": "助手・アシスタント",
+        "ms": "penolong"
+      },
+      "near": [
+        "employee",
+        "member",
+        "trainee"
+      ]
+    },
+    {
+      "id": "en-c21-049",
+      "text": "candidate",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who wants the job and comes to the interview.",
+        "ja": "候補者・応募者",
+        "ms": "calon"
+      }
+    },
+    {
+      "id": "en-c21-050",
+      "text": "talent",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you do well without much training.",
+        "ja": "才能",
+        "ms": "bakat"
+      }
+    },
+    {
+      "id": "en-c21-051",
+      "text": "assign",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give someone a task.",
+        "ja": "割り当てる",
+        "ms": "menugaskan"
+      }
+    },
+    {
+      "id": "en-c21-052",
+      "text": "complete",
+      "pos": "verb",
+      "meaning": {
+        "en": "To finish everything. Also: with no part missing.",
+        "ja": "完了する・完全な",
+        "ms": "menyelesaikan, lengkap"
+      }
+    },
+    {
+      "id": "en-c21-053",
+      "text": "achieve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To reach a target after hard work.",
+        "ja": "達成する",
+        "ms": "mencapai"
+      }
+    },
+    {
+      "id": "en-c21-054",
+      "text": "manage",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look after a team or a job. Also: to be able to do something difficult.",
+        "ja": "管理する；なんとか〜する",
+        "ms": "mengurus"
+      },
+      "note": {
+        "en": "“We managed to finish” = it was hard, but we did it.",
+        "ja": "We managed to finish は「大変だったが、なんとか終えた」。",
+        "ms": "“We managed to finish” = susah, tetapi berjaya."
+      },
+      "near": [
+        "deal with",
+        "carry out"
+      ]
+    },
+    {
+      "id": "en-c21-055",
+      "text": "organise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To plan an event and make it happen.",
+        "ja": "（行事などを）準備する・まとめる",
+        "ms": "menganjurkan, mengatur"
+      }
+    },
+    {
+      "id": "en-c21-056",
+      "text": "attend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go to a meeting or a class.",
+        "ja": "出席する",
+        "ms": "menghadiri"
+      }
+    },
+    {
+      "id": "en-c21-057",
+      "text": "present",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show and explain something to a group.",
+        "ja": "発表する",
+        "ms": "membentangkan"
+      },
+      "near": [
+        "propose",
+        "discuss"
+      ]
+    },
+    {
+      "id": "en-c21-058",
+      "text": "discuss",
+      "pos": "verb",
+      "meaning": {
+        "en": "To talk about something with others.",
+        "ja": "話し合う",
+        "ms": "membincangkan"
+      },
+      "note": {
+        "en": "No “about”: “discuss the plan”.",
+        "ja": "about は要りません：discuss the plan。",
+        "ms": "Tanpa “about”: “discuss the plan”."
+      },
+      "near": [
+        "propose",
+        "present"
+      ]
+    },
+    {
+      "id": "en-c21-059",
+      "text": "propose",
+      "pos": "verb",
+      "meaning": {
+        "en": "To offer a plan or an idea.",
+        "ja": "提案する",
+        "ms": "mencadangkan"
+      },
+      "near": [
+        "present",
+        "discuss"
+      ]
+    },
+    {
+      "id": "en-c21-060",
+      "text": "approve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say yes to a plan, as the boss.",
+        "ja": "承認する",
+        "ms": "meluluskan"
+      },
+      "near": [
+        "let"
+      ]
+    },
+    {
+      "id": "en-c21-061",
+      "text": "reject",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say no to a plan or an offer.",
+        "ja": "却下する・断る",
+        "ms": "menolak"
+      },
+      "near": [
+        "turn down"
+      ]
+    },
+    {
+      "id": "en-c21-062",
+      "text": "submit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give in a form or a report.",
+        "ja": "提出する",
+        "ms": "menyerahkan"
+      },
+      "forms": [
+        "submits",
+        "submitted",
+        "submitting"
+      ],
+      "near": [
+        "hand in"
+      ]
+    },
+    {
+      "id": "en-c21-063",
+      "text": "review",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at something carefully, to check it or decide about it.",
+        "ja": "チェック、確認",
+        "ms": "menyemak semula"
+      }
+    },
+    {
+      "id": "en-c21-064",
+      "text": "update",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put in the newest facts. Also a noun.",
+        "ja": "更新する・最新情報",
+        "ms": "mengemas kini"
+      },
+      "forms": [
+        "updates",
+        "updated",
+        "updating"
+      ]
+    },
+    {
+      "id": "en-c21-065",
+      "text": "attach",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send a file together with an email.",
+        "ja": "添付する",
+        "ms": "melampirkan"
+      }
+    },
+    {
+      "id": "en-c21-066",
+      "text": "forward",
+      "pos": "verb",
+      "meaning": {
+        "en": "To send an email that you received to someone else.",
+        "ja": "転送する",
+        "ms": "memajukan (emel)"
+      }
+    },
+    {
+      "id": "en-c21-067",
+      "text": "hall",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very big room for many people.",
+        "ja": "ホール・大広間",
+        "ms": "dewan"
+      }
+    },
+    {
+      "id": "en-c21-068",
+      "text": "prepare",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something ready.",
+        "ja": "準備する",
+        "ms": "menyediakan"
+      }
+    },
+    {
+      "id": "en-c21-069",
+      "text": "support",
+      "pos": "verb",
+      "meaning": {
+        "en": "To help someone. Also a noun.",
+        "ja": "支える・支持する",
+        "ms": "menyokong"
+      },
+      "forms": [
+        "supports",
+        "supported",
+        "supporting"
+      ],
+      "near": [
+        "encourage"
+      ]
+    },
+    {
+      "id": "en-c21-070",
+      "text": "encourage",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say kind things so that someone tries.",
+        "ja": "励ます・勧める",
+        "ms": "menggalakkan"
+      },
+      "near": [
+        "support"
+      ]
+    },
+    {
+      "id": "en-c21-071",
+      "text": "persuade",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make someone agree by giving good reasons.",
+        "ja": "説得する",
+        "ms": "meyakinkan, memujuk"
+      }
+    },
+    {
+      "id": "en-c21-072",
+      "text": "warn",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell someone about a danger or a problem before it comes.",
+        "ja": "警告する・注意する",
+        "ms": "memberi amaran"
+      }
+    },
+    {
+      "id": "en-c21-073",
+      "text": "lead",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be in front of a team and show the way.",
+        "ja": "率いる・導く",
+        "ms": "memimpin"
+      },
+      "forms": [
+        "leads",
+        "led",
+        "leading"
+      ]
+    },
+    {
+      "id": "en-c21-074",
+      "text": "supervise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To watch the work of others and see that it is done well.",
+        "ja": "監督する",
+        "ms": "menyelia"
+      }
+    },
+    {
+      "id": "en-c21-075",
+      "text": "cooperate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To work together and help each other.",
+        "ja": "協力する",
+        "ms": "bekerjasama"
+      }
+    },
+    {
+      "id": "en-c21-076",
+      "text": "contribute",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give your part: ideas, time or money.",
+        "ja": "貢献する",
+        "ms": "menyumbang"
+      }
+    },
+    {
+      "id": "en-c21-077",
+      "text": "resign",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave your job because you want to.",
+        "ja": "辞職する",
+        "ms": "meletak jawatan"
+      },
+      "near": [
+        "retire"
+      ]
+    },
+    {
+      "id": "en-c21-078",
+      "text": "retire",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop working because you are old enough.",
+        "ja": "（定年で）退職する",
+        "ms": "bersara"
+      },
+      "near": [
+        "resign"
+      ]
+    },
+    {
+      "id": "en-c21-079",
+      "text": "hire",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give someone a job.",
+        "ja": "雇う",
+        "ms": "mengambil bekerja"
+      },
+      "near": [
+        "promote"
+      ]
+    },
+    {
+      "id": "en-c21-080",
+      "text": "promote",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give someone a higher job.",
+        "ja": "昇進させる",
+        "ms": "menaikkan pangkat"
+      },
+      "near": [
+        "hire"
+      ]
+    },
+    {
+      "id": "en-c21-081",
+      "text": "deal with",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something about a problem.",
+        "ja": "対処する・取り組む",
+        "ms": "mengendalikan"
+      },
+      "forms": [
+        "deals with",
+        "dealing with",
+        "dealt with"
+      ],
+      "near": [
+        "carry out",
+        "manage"
+      ]
+    },
+    {
+      "id": "en-c21-082",
+      "text": "carry out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do what the plan says.",
+        "ja": "実行する",
+        "ms": "melaksanakan"
+      },
+      "forms": [
+        "carries out",
+        "carrying out",
+        "carried out"
+      ],
+      "near": [
+        "deal with",
+        "manage"
+      ]
+    },
+    {
+      "id": "en-c21-083",
+      "text": "hand in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give something you found to an office or official.",
+        "ja": "（拾った物を）届ける、提出する。",
+        "ms": "menyerahkan"
+      },
+      "forms": [
+        "hands in",
+        "handing in",
+        "handed in"
+      ],
+      "near": [
+        "submit"
+      ]
+    },
+    {
+      "id": "en-c21-084",
+      "text": "put off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do something later, not now.",
+        "ja": "延期する・後回しにする",
+        "ms": "menangguhkan"
+      },
+      "forms": [
+        "puts off",
+        "putting off"
+      ],
+      "near": [
+        "delay"
+      ]
+    },
+    {
+      "id": "en-c21-085",
+      "text": "take over",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start doing the job that another person did.",
+        "ja": "引き継ぐ",
+        "ms": "mengambil alih"
+      },
+      "forms": [
+        "takes over",
+        "taking over",
+        "took over",
+        "taken over"
+      ]
+    },
+    {
+      "id": "en-c21-086",
+      "text": "set up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get things ready (a room, a laptop, a call).",
+        "ja": "準備する、セットする。",
+        "ms": "menyediakan, menubuhkan"
+      },
+      "forms": [
+        "sets up",
+        "setting up"
+      ],
+      "near": [
+        "begin"
+      ]
+    },
+    {
+      "id": "en-c21-087",
+      "text": "catch up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To reach people who started before you.",
+        "ja": "（先に行った人に）追いつく。",
+        "ms": "mengejar (kelewatan)"
+      },
+      "forms": [
+        "catches up",
+        "catching up",
+        "caught up"
+      ]
+    },
+    {
+      "id": "en-c21-088",
+      "text": "turn down",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say no to an offer. Also: to make the sound lower.",
+        "ja": "断る；（音を）下げる",
+        "ms": "menolak; memperlahankan"
+      },
+      "forms": [
+        "turns down",
+        "turning down",
+        "turned down"
+      ],
+      "near": [
+        "reject"
+      ]
+    },
+    {
+      "id": "en-c21-089",
+      "text": "let",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say yes, you may do it.",
+        "ja": "〜させる（許す）",
+        "ms": "membiarkan, membenarkan"
+      },
+      "forms": [
+        "lets",
+        "letting"
+      ],
+      "near": [
+        "approve"
+      ]
+    },
+    {
+      "id": "en-c21-090",
+      "text": "follow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go behind someone, or to do what a rule says.",
+        "ja": "ついて行く・従う",
+        "ms": "mengikut"
+      }
+    },
+    {
+      "id": "en-c21-091",
+      "text": "begin",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start.",
+        "ja": "始まる・始める",
+        "ms": "bermula"
+      },
+      "forms": [
+        "begins",
+        "beginning",
+        "began",
+        "begun"
+      ],
+      "near": [
+        "set up"
+      ]
+    },
+    {
+      "id": "en-c21-092",
+      "text": "urgent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Needing action immediately.",
+        "ja": "緊急の、急ぎの。",
+        "ms": "segera, mustahak"
+      }
+    },
+    {
+      "id": "en-c21-093",
+      "text": "flexible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It can change easily.",
+        "ja": "柔軟な・融通が利く",
+        "ms": "fleksibel"
+      }
+    },
+    {
+      "id": "en-c21-094",
+      "text": "reliable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can be sure of this person or thing.",
+        "ja": "信頼できる",
+        "ms": "boleh dipercayai"
+      },
+      "near": [
+        "punctual"
+      ]
+    },
+    {
+      "id": "en-c21-095",
+      "text": "punctual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Always on time.",
+        "ja": "時間を守る",
+        "ms": "menepati masa"
+      },
+      "near": [
+        "reliable"
+      ]
+    },
+    {
+      "id": "en-c21-096",
+      "text": "senior",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Higher in the company, with more years.",
+        "ja": "上級の・先輩の",
+        "ms": "kanan (pegawai)"
+      },
+      "near": [
+        "junior"
+      ]
+    },
+    {
+      "id": "en-c21-097",
+      "text": "junior",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Lower in the company, with fewer years.",
+        "ja": "下級の・後輩の",
+        "ms": "junior, bawahan"
+      },
+      "near": [
+        "senior"
+      ]
+    },
+    {
+      "id": "en-c21-098",
+      "text": "temporary",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Only for a short time.",
+        "ja": "一時的な・臨時の",
+        "ms": "sementara"
+      }
+    },
+    {
+      "id": "en-c21-099",
+      "text": "permanent",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For always, with no last day.",
+        "ja": "永久の・正社員の",
+        "ms": "tetap"
+      }
+    },
+    {
+      "id": "en-c21-100",
+      "text": "full-time",
+      "pos": "adjective",
+      "meaning": {
+        "en": "All day, five or six days a week.",
+        "ja": "フルタイムの",
+        "ms": "sepenuh masa"
+      }
+    },
+    {
+      "id": "en-c21-101",
+      "text": "part-time",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Only a few hours or days a week.",
+        "ja": "パートタイムの",
+        "ms": "sambilan"
+      }
+    },
+    {
+      "id": "en-c21-102",
+      "text": "professional",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Done the way that a good worker does it.",
+        "ja": "プロの・専門的な",
+        "ms": "profesional"
+      }
+    },
+    {
+      "id": "en-c21-103",
+      "text": "productive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You get a lot done.",
+        "ja": "生産的な",
+        "ms": "produktif"
+      }
+    },
+    {
+      "id": "en-c21-104",
+      "text": "stressful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It makes you worried and tired.",
+        "ja": "ストレスの多い",
+        "ms": "menekan"
+      },
+      "near": [
+        "demanding"
+      ]
+    },
+    {
+      "id": "en-c21-105",
+      "text": "demanding",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It needs a lot of time and effort.",
+        "ja": "（仕事などが）きつい・要求の多い",
+        "ms": "mencabar"
+      },
+      "near": [
+        "stressful"
+      ]
+    },
+    {
+      "id": "en-c21-106",
+      "text": "impossible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nobody can do it.",
+        "ja": "不可能な",
+        "ms": "mustahil"
+      }
+    },
+    {
+      "id": "en-c21-107",
+      "text": "able",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can do it: be able to.",
+        "ja": "〜できる",
+        "ms": "mampu, boleh"
+      }
+    },
+    {
+      "id": "en-c21-108",
+      "text": "final",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Last; not going to change any more.",
+        "ja": "最後の、最終の",
+        "ms": "akhir, muktamad"
+      },
+      "near": [
+        "previous",
+        "current"
+      ]
+    },
+    {
+      "id": "en-c21-109",
+      "text": "previous",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The one before.",
+        "ja": "前の",
+        "ms": "sebelumnya, terdahulu"
+      },
+      "near": [
+        "final",
+        "current"
+      ]
+    },
+    {
+      "id": "en-c21-110",
+      "text": "current",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The one now.",
+        "ja": "現在の",
+        "ms": "semasa"
+      },
+      "near": [
+        "previous",
+        "final"
+      ]
+    },
+    {
+      "id": "en-c21-111",
+      "text": "currently",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Now, these days.",
+        "ja": "現在",
+        "ms": "pada masa ini"
+      },
+      "near": [
+        "shortly",
+        "previously"
+      ]
+    },
+    {
+      "id": "en-c21-112",
+      "text": "previously",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before this.",
+        "ja": "以前は",
+        "ms": "sebelum ini"
+      },
+      "near": [
+        "currently"
+      ]
+    },
+    {
+      "id": "en-c21-113",
+      "text": "directly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Straight to the person, with nobody between.",
+        "ja": "直接",
+        "ms": "secara langsung"
+      }
+    },
+    {
+      "id": "en-c21-114",
+      "text": "shortly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Very soon.",
+        "ja": "間もなく",
+        "ms": "tidak lama lagi"
+      },
+      "near": [
+        "currently"
+      ]
+    },
+    {
+      "id": "en-c21-115",
+      "text": "smoothly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "With no problems.",
+        "ja": "順調に・スムーズに",
+        "ms": "dengan lancar"
+      }
+    },
+    {
+      "id": "en-c21-116",
+      "text": "separately",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Not together.",
+        "ja": "別々に",
+        "ms": "secara berasingan"
+      }
+    },
+    {
+      "id": "en-c21-117",
+      "text": "ahead",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In front, or before the planned time.",
+        "ja": "先に・前もって",
+        "ms": "di hadapan, lebih awal"
+      }
+    },
+    {
+      "id": "en-c21-118",
+      "text": "fully",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A hundred per cent.",
+        "ja": "完全に・十分に",
+        "ms": "sepenuhnya"
+      }
+    },
+    {
+      "id": "en-c21-119",
+      "text": "in charge of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Responsible for.",
+        "ja": "〜の担当で、〜を任されて。",
+        "ms": "bertanggungjawab atas"
+      }
+    },
+    {
+      "id": "en-c21-120",
+      "text": "ahead of schedule",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Earlier than the plan.",
+        "ja": "予定より早く",
+        "ms": "lebih awal daripada jadual"
+      }
+    },
+    {
+      "id": "en-c21-121",
+      "text": "behind schedule",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Later than the plan.",
+        "ja": "予定より遅れて",
+        "ms": "lewat daripada jadual"
+      }
+    },
+    {
+      "id": "en-c21-122",
+      "text": "on behalf of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "For someone else, as their representative.",
+        "ja": "〜の代わりに、〜を代表して",
+        "ms": "bagi pihak"
+      }
+    },
+    {
+      "id": "en-c21-123",
+      "text": "in person",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You go there yourself. Not by phone or email.",
+        "ja": "直接会って・本人が",
+        "ms": "secara bersemuka"
+      }
+    },
+    {
+      "id": "en-c21-124",
+      "text": "due to",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Because of.",
+        "ja": "〜のために（原因）",
+        "ms": "disebabkan oleh"
+      }
+    },
+    {
+      "id": "en-c21-125",
+      "text": "throughout",
+      "pos": "preposition",
+      "meaning": {
+        "en": "From the start to the finish.",
+        "ja": "〜の間ずっと",
+        "ms": "sepanjang"
+      },
+      "near": [
+        "within"
+      ]
+    },
+    {
+      "id": "en-c21-126",
+      "text": "within",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Not later than this much time.",
+        "ja": "〜以内に",
+        "ms": "dalam masa"
+      },
+      "near": [
+        "throughout"
+      ]
+    },
+    {
+      "id": "en-c21-127",
+      "text": "end",
+      "pos": "noun",
+      "meaning": {
+        "en": "The last part. Also a verb.",
+        "ja": "終わり・端",
+        "ms": "akhir, hujung"
+      },
+      "forms": [
+        "ends",
+        "ended",
+        "ending"
+      ]
+    },
+    {
+      "id": "en-c21-128",
+      "text": "even",
+      "pos": "adverb",
+      "meaning": {
+        "en": "More than you expect: even the boss came.",
+        "ja": "〜さえ・〜でも",
+        "ms": "malah, … pun"
+      }
+    },
+    {
+      "id": "en-c21-129",
+      "text": "event",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that people plan, such as a party or a conference.",
+        "ja": "行事・イベント",
+        "ms": "acara"
+      }
+    },
+    {
+      "id": "en-c21-130",
+      "text": "half",
+      "pos": "determiner",
+      "meaning": {
+        "en": "One of two parts that are the same.",
+        "ja": "半分の",
+        "ms": "separuh"
+      },
+      "forms": [
+        "halves"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c21-f01",
+      "pattern": "I'll be ___ing at ___. / This time tomorrow, I'll be ___ing.",
+      "sentences": [
+        {
+          "text": "I'll be presenting the proposal at ten tomorrow.",
+          "meaning": {
+            "en": "A client wants to phone you in the morning.",
+            "ja": "明日10時には提案を発表しているところです。",
+            "ms": "Esok pukul sepuluh saya sedang membentangkan cadangan itu."
+          }
+        },
+        {
+          "text": "This time next week, we'll be travelling to headquarters.",
+          "meaning": {
+            "en": "Your colleague looks at the calendar with you.",
+            "ja": "来週の今ごろは、本社に向かっています。",
+            "ms": "Masa ini minggu depan, kami dalam perjalanan ke ibu pejabat."
+          }
+        },
+        {
+          "text": "She won't be working on Friday.",
+          "meaning": {
+            "en": "Someone wants to put a meeting in her calendar.",
+            "ja": "彼女は金曜日は勤務していません。",
+            "ms": "Dia tidak akan bekerja pada hari Jumaat."
+          }
+        },
+        {
+          "text": "Will you be using the meeting room this afternoon?",
+          "meaning": {
+            "en": "You need a quiet place for an interview.",
+            "ja": "今日の午後、会議室をお使いになりますか。",
+            "ms": "Adakah awak akan menggunakan bilik mesyuarat petang ini?"
+          }
+        },
+        {
+          "text": "We'll be preparing the slides all weekend.",
+          "meaning": {
+            "en": "The conference begins on Monday.",
+            "ja": "週末はずっとスライドの準備をしています。",
+            "ms": "Kami akan menyediakan slaid sepanjang hujung minggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f02",
+      "pattern": "We'll have ___ by ___.",
+      "sentences": [
+        {
+          "text": "We'll have finished the draft by Friday.",
+          "meaning": {
+            "en": "Today is Tuesday, and three pages are ready.",
+            "ja": "金曜日までには草案が終わっています。",
+            "ms": "Menjelang hari Jumaat, draf itu akan siap."
+          }
+        },
+        {
+          "text": "By the end of June, I'll have worked here for ten years.",
+          "meaning": {
+            "en": "Your colleagues are planning a cake.",
+            "ja": "6月末で、ここに勤めて10年になります。",
+            "ms": "Pada akhir bulan Jun, genap sepuluh tahun saya bekerja di sini."
+          }
+        },
+        {
+          "text": "Will they have approved the budget by then?",
+          "meaning": {
+            "en": "You want to order new laptops next month.",
+            "ja": "それまでに予算は承認されていますか。",
+            "ms": "Adakah mereka sudah meluluskan bajet itu pada masa itu?"
+          }
+        },
+        {
+          "text": "The supplier won't have sent everything by Monday.",
+          "meaning": {
+            "en": "You counted only half of the boxes.",
+            "ja": "月曜日までに、仕入れ先は全部を送り終えていないでしょう。",
+            "ms": "Menjelang hari Isnin, pembekal belum menghantar semuanya."
+          }
+        },
+        {
+          "text": "By the time you arrive, we'll have set up the screen.",
+          "meaning": {
+            "en": "Your boss is coming to the hall at noon.",
+            "ja": "お着きになるころには、スクリーンの準備ができています。",
+            "ms": "Apabila anda tiba nanti, kami sudah memasang skrin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f03",
+      "pattern": "make / let someone ___ / get someone to ___",
+      "sentences": [
+        {
+          "text": "My boss made me write the report again.",
+          "meaning": {
+            "en": "There were five mistakes in the previous version.",
+            "ja": "上司に報告書を書き直させられました。",
+            "ms": "Bos menyuruh saya menulis semula laporan itu."
+          }
+        },
+        {
+          "text": "They let us work from home on Fridays.",
+          "meaning": {
+            "en": "You tell a friend why you like the company.",
+            "ja": "会社は金曜日の在宅勤務を認めてくれます。",
+            "ms": "Mereka membenarkan kami bekerja dari rumah pada hari Jumaat."
+          }
+        },
+        {
+          "text": "I'll get Hiro to check the figures.",
+          "meaning": {
+            "en": "You are bad at maths, and he is good.",
+            "ja": "ヒロさんに数字を確認してもらいます。",
+            "ms": "Saya akan minta Hiro menyemak angka itu."
+          }
+        },
+        {
+          "text": "Don't let the client wait too long.",
+          "meaning": {
+            "en": "A man has been sitting downstairs since two.",
+            "ja": "お客様をあまり長くお待たせしないでください。",
+            "ms": "Jangan biarkan pelanggan menunggu terlalu lama."
+          }
+        },
+        {
+          "text": "How did you get them to agree?",
+          "meaning": {
+            "en": "Last week they rejected every idea.",
+            "ja": "どうやって彼らに賛成してもらったんですか。",
+            "ms": "Bagaimana awak membuat mereka bersetuju?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f04",
+      "pattern": "ask / tell / want / expect someone to ___",
+      "sentences": [
+        {
+          "text": "The manager asked me to lead the project.",
+          "meaning": {
+            "en": "You phone your parents with good news.",
+            "ja": "マネージャーにプロジェクトを率いるよう頼まれました。",
+            "ms": "Pengurus meminta saya memimpin projek itu."
+          }
+        },
+        {
+          "text": "They expect us to submit it within two weeks.",
+          "meaning": {
+            "en": "A colleague asks why you look so tired.",
+            "ja": "2週間以内の提出を求められています。",
+            "ms": "Mereka mahu kami menyerahkannya dalam masa dua minggu."
+          }
+        },
+        {
+          "text": "I told him not to put off the meeting.",
+          "meaning": {
+            "en": "He wanted to wait until next month.",
+            "ja": "会議を先延ばしにしないよう彼に言いました。",
+            "ms": "Saya beritahu dia supaya tidak menangguhkan mesyuarat itu."
+          }
+        },
+        {
+          "text": "We'd like you to review the final version.",
+          "meaning": {
+            "en": "You send a file to a senior colleague.",
+            "ja": "最終版の確認をお願いしたいのですが。",
+            "ms": "Kami ingin anda menyemak versi akhir."
+          }
+        },
+        {
+          "text": "Her boss encouraged her to attend the workshop.",
+          "meaning": {
+            "en": "She wants to learn a new skill.",
+            "ja": "彼女は上司に、その講習会への参加を勧められました。",
+            "ms": "Bosnya menggalakkan dia menghadiri bengkel itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f05",
+      "pattern": "by ___ing / without ___ing / instead of ___ing",
+      "sentences": [
+        {
+          "text": "We caught up by working on Saturday.",
+          "meaning": {
+            "en": "On Friday you were still two days behind.",
+            "ja": "土曜日に働いて、遅れを取り戻しました。",
+            "ms": "Kami mengejar kelewatan dengan bekerja pada hari Sabtu."
+          }
+        },
+        {
+          "text": "He resigned without telling anyone.",
+          "meaning": {
+            "en": "His desk is empty this morning.",
+            "ja": "彼はだれにも言わずに辞めました。",
+            "ms": "Dia meletak jawatan tanpa memberitahu sesiapa."
+          }
+        },
+        {
+          "text": "Instead of sending an email, just call her.",
+          "meaning": {
+            "en": "The answer is urgent.",
+            "ja": "メールを送る代わりに、電話すればいいですよ。",
+            "ms": "Daripada menghantar emel, telefon sahaja dia."
+          }
+        },
+        {
+          "text": "You can save time by using the old slides.",
+          "meaning": {
+            "en": "A trainee starts from zero, late at night.",
+            "ja": "前のスライドを使えば、時間が節約できますよ。",
+            "ms": "Awak boleh jimat masa dengan menggunakan slaid lama."
+          }
+        },
+        {
+          "text": "Nobody should leave without updating the list.",
+          "meaning": {
+            "en": "The next shift needs to know what is done.",
+            "ja": "リストを更新せずに帰らないでください。",
+            "ms": "Jangan balik tanpa mengemas kini senarai itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f06",
+      "pattern": "due to ___ / in charge of ___ / on behalf of ___",
+      "sentences": [
+        {
+          "text": "The delay is due to a problem with the supplier.",
+          "meaning": {
+            "en": "The client asks why the boxes are not here.",
+            "ja": "遅れの原因は、仕入れ先の問題です。",
+            "ms": "Kelewatan ini disebabkan oleh masalah pembekal."
+          }
+        },
+        {
+          "text": "Who is in charge of training?",
+          "meaning": {
+            "en": "You are new, and you have a question about a workshop.",
+            "ja": "研修の担当はどなたですか。",
+            "ms": "Siapakah yang bertanggungjawab atas latihan?"
+          }
+        },
+        {
+          "text": "On behalf of the team, I'd like to thank you.",
+          "meaning": {
+            "en": "You hold flowers for a colleague who is retiring.",
+            "ja": "チームを代表して、お礼を申し上げます。",
+            "ms": "Bagi pihak pasukan, saya ingin mengucapkan terima kasih."
+          }
+        },
+        {
+          "text": "She's in charge of a group of twelve employees.",
+          "meaning": {
+            "en": "You show a visitor around the department.",
+            "ja": "彼女は12人の社員をまとめています。",
+            "ms": "Dia mengetuai sekumpulan dua belas pekerja."
+          }
+        },
+        {
+          "text": "Due to the storm, the conference has been put off.",
+          "meaning": {
+            "en": "You read a message on your phone at the airport.",
+            "ja": "嵐のため、会議は延期されました。",
+            "ms": "Persidangan itu ditangguhkan disebabkan oleh ribut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c21-f07",
+      "pattern": "ahead of schedule / behind schedule / within ___ / throughout ___",
+      "sentences": [
+        {
+          "text": "We're two weeks ahead of schedule.",
+          "meaning": {
+            "en": "You planned May, and it is ready in April.",
+            "ja": "予定より2週間早く進んでいます。",
+            "ms": "Kami dua minggu lebih awal daripada jadual."
+          }
+        },
+        {
+          "text": "The new office is still behind schedule.",
+          "meaning": {
+            "en": "There is no roof yet, and the opening is next month.",
+            "ja": "新しいオフィスはまだ予定より遅れています。",
+            "ms": "Pejabat baharu itu masih lewat daripada jadual."
+          }
+        },
+        {
+          "text": "Please reply within 24 hours.",
+          "meaning": {
+            "en": "The last line of an urgent email.",
+            "ja": "24時間以内にお返事ください。",
+            "ms": "Sila balas dalam masa 24 jam."
+          }
+        },
+        {
+          "text": "He was quiet throughout the meeting.",
+          "meaning": {
+            "en": "The others were shouting about money.",
+            "ja": "彼は会議の間ずっと黙っていました。",
+            "ms": "Dia diam sahaja sepanjang mesyuarat itu."
+          }
+        },
+        {
+          "text": "They managed to finish ahead of schedule.",
+          "meaning": {
+            "en": "Nobody believed that it was possible.",
+            "ja": "彼らはなんとか予定より早く終えました。",
+            "ms": "Mereka berjaya menyiapkannya lebih awal."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Where are we with the project?",
+      "ja": "プロジェクトはどこまで進んでいますか",
+      "ms": "Bagaimana kemajuan projek kita?"
+    },
+    "lines": [
+      {
+        "id": "en-c21-s01",
+        "speaker": "Kumar",
+        "text": "Thanks for coming, everyone. The conference is in three weeks. Emi, how is your progress?",
+        "meaning": {
+          "ja": "皆さん、お集まりいただきありがとう。会議まであと3週間です。エミさん、進み具合はどうですか。",
+          "ms": "Terima kasih kerana hadir. Persidangan itu tiga minggu lagi. Emi, bagaimana kemajuannya?"
+        }
+      },
+      {
+        "id": "en-c21-s02",
+        "speaker": "Emi",
+        "text": "The slides are going smoothly. I'll have finished the first draft by Thursday.",
+        "meaning": {
+          "ja": "スライドは順調です。木曜日までには最初の草案が終わっています。",
+          "ms": "Slaid berjalan lancar. Menjelang Khamis, draf pertama akan siap."
+        },
+        "wrong": [
+          {
+            "text": "The slides are going smoothly. I'll have finish the first draft by Thursday.",
+            "why": {
+              "en": "Will have + the “done” form: “I'll have finished”.",
+              "ja": "will have の後は過去分詞：I'll have finished",
+              "ms": "Will have + bentuk ketiga: “I'll have finished”."
+            }
+          },
+          {
+            "text": "The slides are going smoothly. I'll have finished the first draft since Thursday.",
+            "why": {
+              "en": "Since looks back. For a deadline, use “by”.",
+              "ja": "since は過去の始まり。期限には by です。",
+              "ms": "Since melihat ke belakang. Untuk tarikh akhir, guna “by”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s03",
+        "speaker": "Kumar",
+        "text": "Great. And the bags for the guests?",
+        "meaning": {
+          "ja": "いいですね。お客様用のバッグは？",
+          "ms": "Bagus. Dan beg untuk tetamu?"
+        },
+        "wrong": [
+          {
+            "text": "Great. And the resignations for the guests?",
+            "why": {
+              "en": "A resignation is a letter that says “I'm leaving”.",
+              "ja": "resignation は「退職届」です。",
+              "ms": "Resignation ialah surat berhenti kerja."
+            }
+          },
+          {
+            "text": "Great. And the overtime for the guests?",
+            "why": {
+              "en": "Overtime is extra work. Guests don't do that!",
+              "ja": "overtime は「残業」。お客様はしません！",
+              "ms": "Overtime = kerja lebih masa. Tetamu tidak buat begitu!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s04",
+        "speaker": "Emi",
+        "text": "That's the difficulty. We're behind schedule due to a problem with the supplier.",
+        "meaning": {
+          "ja": "それが問題なんです。仕入れ先のトラブルで、予定より遅れています。",
+          "ms": "Itulah masalahnya. Kami lewat daripada jadual disebabkan oleh masalah pembekal."
+        },
+        "wrong": [
+          {
+            "text": "That's the difficulty. We're ahead of schedule due to a problem with the supplier.",
+            "why": {
+              "en": "A problem makes you late, so “behind”.",
+              "ja": "問題があれば遅れるので behind です。",
+              "ms": "Masalah membuat kita lewat, jadi “behind”."
+            }
+          },
+          {
+            "text": "That's the difficulty. We're behind schedule because a problem with the supplier.",
+            "why": {
+              "en": "Because + a sentence. Before a thing: “due to” or “because of”.",
+              "ja": "because の後は文。名詞の前は due to か because of です。",
+              "ms": "Because + ayat. Sebelum kata nama: “due to” atau “because of”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s05",
+        "speaker": "Kumar",
+        "text": "I see. Can we get them to send half of the order first?",
+        "meaning": {
+          "ja": "なるほど。先に注文の半分を送ってもらえませんか。",
+          "ms": "Begitu. Boleh kita minta mereka hantar separuh dahulu?"
+        },
+        "wrong": [
+          {
+            "text": "I see. Can we get them send half of the order first?",
+            "why": {
+              "en": "Get someone to do it: don't forget “to”.",
+              "ja": "get + 人 + to です。to を忘れずに。",
+              "ms": "Get + orang + to. Jangan lupa “to”."
+            }
+          },
+          {
+            "text": "I see. Can we let them to send half of the order first?",
+            "why": {
+              "en": "Let someone do it: no “to”. And here he wants to ask them.",
+              "ja": "let + 人 + 動詞で、to は要りません。ここは「頼む」です。",
+              "ms": "Let + orang + kata kerja, tanpa “to”. Di sini dia mahu meminta."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s06",
+        "speaker": "Emi",
+        "text": "I've asked them to do that, but they haven't replied. I'll warn them today.",
+        "meaning": {
+          "ja": "そう頼んだんですが、返事がないんです。今日、強く言っておきます。",
+          "ms": "Saya sudah minta, tetapi mereka belum balas. Saya akan beri amaran hari ini."
+        },
+        "wrong": [
+          {
+            "text": "I've asked them do that, but they haven't replied. I'll warn them today.",
+            "why": {
+              "en": "Ask someone to do it.",
+              "ja": "ask + 人 + to + 動詞です。",
+              "ms": "Ask + orang + to + kata kerja."
+            }
+          },
+          {
+            "text": "I've asked to them to do that, but they haven't replied. I'll warn them today.",
+            "why": {
+              "en": "Ask them, not “ask to them”.",
+              "ja": "ask them です。to は要りません。",
+              "ms": "Ask them, bukan “ask to them”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s07",
+        "speaker": "Kumar",
+        "text": "Good. Who is in charge of the rooms?",
+        "meaning": {
+          "ja": "よし。会場の担当はだれですか。",
+          "ms": "Baik. Siapa yang menguruskan bilik?"
+        },
+        "wrong": [
+          {
+            "text": "Good. Who is in charge for the rooms?",
+            "why": {
+              "en": "In charge of.",
+              "ja": "in charge of です。",
+              "ms": "In charge of."
+            }
+          },
+          {
+            "text": "Good. Who is on behalf of the rooms?",
+            "why": {
+              "en": "On behalf of = in the name of a person.",
+              "ja": "on behalf of は「〜を代表して」です。",
+              "ms": "On behalf of = bagi pihak seseorang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s08",
+        "speaker": "Hiro",
+        "text": "I am. This time tomorrow, I'll be checking them in person with the hotel.",
+        "meaning": {
+          "ja": "私です。明日の今ごろは、ホテルの人と一緒に直接確認しています。",
+          "ms": "Saya. Masa ini esok, saya sedang menyemaknya sendiri bersama pihak hotel."
+        },
+        "wrong": [
+          {
+            "text": "I am. This time tomorrow, I'll be check them in person with the hotel.",
+            "why": {
+              "en": "Will be + -ing: “I'll be checking”.",
+              "ja": "will be の後は -ing です。",
+              "ms": "Will be + -ing: “I'll be checking”."
+            }
+          },
+          {
+            "text": "I am. This time tomorrow, I checked them in person with the hotel.",
+            "why": {
+              "en": "Tomorrow hasn't come yet, so not “checked”.",
+              "ja": "明日のことなので checked は使えません。",
+              "ms": "Esok belum tiba, jadi bukan “checked”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c21-s09",
+        "speaker": "Kumar",
+        "text": "Great teamwork. Let's catch up by meeting every Monday until the end.",
+        "meaning": {
+          "ja": "素晴らしいチームワークです。最後まで毎週月曜に集まって、遅れを取り戻しましょう。",
+          "ms": "Kerja berpasukan yang bagus. Mari kejar kelewatan dengan bermesyuarat setiap Isnin."
+        },
+        "wrong": [
+          {
+            "text": "Great teamwork. Let's catch up by meet every Monday until the end.",
+            "why": {
+              "en": "By + -ing: “by meeting”.",
+              "ja": "by の後は -ing です。",
+              "ms": "By + -ing: “by meeting”."
+            }
+          },
+          {
+            "text": "Great teamwork. Let's catch up without meeting every Monday until the end.",
+            "why": {
+              "en": "Then how can they catch up? He wants more meetings.",
+              "ja": "集まらなければ、遅れは取り戻せません。",
+              "ms": "Tanpa mesyuarat, bagaimana mahu mengejar kelewatan?"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c21-001",
+      "en-c21-002",
+      "en-c21-003",
+      "en-c21-004",
+      "en-c21-005",
+      "en-c21-006",
+      "en-c21-008",
+      "en-c21-009",
+      "en-c21-010",
+      "en-c21-011",
+      "en-c21-012",
+      "en-c21-013",
+      "en-c21-016",
+      "en-c21-017",
+      "en-c21-018",
+      "en-c21-019",
+      "en-c21-020",
+      "en-c21-021",
+      "en-c21-022",
+      "en-c21-023",
+      "en-c21-024",
+      "en-c21-025",
+      "en-c21-026",
+      "en-c21-027",
+      "en-c21-031",
+      "en-c21-032",
+      "en-c21-033",
+      "en-c21-034",
+      "en-c21-036",
+      "en-c21-037",
+      "en-c21-038",
+      "en-c21-039",
+      "en-c21-040",
+      "en-c21-041",
+      "en-c21-042",
+      "en-c21-044",
+      "en-c21-045",
+      "en-c21-046",
+      "en-c21-047",
+      "en-c21-048",
+      "en-c21-051",
+      "en-c21-052",
+      "en-c21-053",
+      "en-c21-054",
+      "en-c21-055",
+      "en-c21-056",
+      "en-c21-057",
+      "en-c21-058",
+      "en-c21-059",
+      "en-c21-060",
+      "en-c21-061",
+      "en-c21-062",
+      "en-c21-063",
+      "en-c21-064",
+      "en-c21-065",
+      "en-c21-066",
+      "en-c21-067",
+      "en-c21-068",
+      "en-c21-069",
+      "en-c21-070",
+      "en-c21-071",
+      "en-c21-072",
+      "en-c21-073",
+      "en-c21-075",
+      "en-c21-076",
+      "en-c21-077",
+      "en-c21-081",
+      "en-c21-082",
+      "en-c21-083",
+      "en-c21-084",
+      "en-c21-085",
+      "en-c21-086",
+      "en-c21-087",
+      "en-c21-088",
+      "en-c21-089",
+      "en-c21-090",
+      "en-c21-091",
+      "en-c21-092",
+      "en-c21-093",
+      "en-c21-094",
+      "en-c21-095",
+      "en-c21-096",
+      "en-c21-097",
+      "en-c21-098",
+      "en-c21-099",
+      "en-c21-101",
+      "en-c21-102",
+      "en-c21-104",
+      "en-c21-105",
+      "en-c21-106",
+      "en-c21-107",
+      "en-c21-108",
+      "en-c21-109",
+      "en-c21-110",
+      "en-c21-111",
+      "en-c21-113",
+      "en-c21-114",
+      "en-c21-115",
+      "en-c21-117",
+      "en-c21-118",
+      "en-c21-119",
+      "en-c21-120",
+      "en-c21-121",
+      "en-c21-122",
+      "en-c21-124",
+      "en-c21-125",
+      "en-c21-126",
+      "en-c21-127",
+      "en-c21-128",
+      "en-c21-129",
+      "en-c21-130"
+    ],
+    "patterns": [
+      "en-c21-f01",
+      "en-c21-f02",
+      "en-c21-f03",
+      "en-c21-f04",
+      "en-c21-f05"
+    ]
+  }
+}

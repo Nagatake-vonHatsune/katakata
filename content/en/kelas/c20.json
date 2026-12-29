@@ -1,0 +1,2301 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c20",
+  "chapter": 20,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "The bill can't be right",
+    "ja": "この請求書はおかしいです",
+    "ms": "Bil ini mesti salah"
+  },
+  "can": {
+    "en": "Ask about a bill that looks wrong, say what needs doing at home, and talk about using less.",
+    "ja": "おかしい請求書について問い合わせ、家でやるべきことを言い、節約について話すことができます。",
+    "ms": "Bertanya tentang bil yang nampak salah, menyebut apa yang perlu dibuat di rumah, dan bercakap tentang cara berjimat."
+  },
+  "cards": [
+    {
+      "id": "en-c20-001",
+      "text": "meter",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small box at home that counts the electricity, gas or water you use.",
+        "ja": "メーター",
+        "ms": "meter (elektrik, air)"
+      }
+    },
+    {
+      "id": "en-c20-002",
+      "text": "statement",
+      "pos": "noun",
+      "meaning": {
+        "en": "A list of the money that went in and out this month.",
+        "ja": "明細書・計算書",
+        "ms": "penyata"
+      }
+    },
+    {
+      "id": "en-c20-003",
+      "text": "usage",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much of something you use.",
+        "ja": "使用量",
+        "ms": "penggunaan"
+      },
+      "near": [
+        "supply",
+        "energy"
+      ]
+    },
+    {
+      "id": "en-c20-004",
+      "text": "supply",
+      "pos": "noun",
+      "meaning": {
+        "en": "What comes to your home so that you can use it: water, gas, electricity. Also a verb.",
+        "ja": "供給",
+        "ms": "bekalan"
+      },
+      "forms": [
+        "supplies",
+        "supplied",
+        "supplying"
+      ],
+      "near": [
+        "usage",
+        "energy"
+      ]
+    },
+    {
+      "id": "en-c20-005",
+      "text": "energy",
+      "pos": "noun",
+      "meaning": {
+        "en": "What makes lights and machines work.",
+        "ja": "エネルギー",
+        "ms": "tenaga"
+      },
+      "near": [
+        "usage",
+        "supply"
+      ]
+    },
+    {
+      "id": "en-c20-006",
+      "text": "gas",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many people cook with it. It burns blue.",
+        "ja": "ガス",
+        "ms": "gas"
+      }
+    },
+    {
+      "id": "en-c20-007",
+      "text": "heat",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you feel near a fire or in the sun.",
+        "ja": "熱・暑さ",
+        "ms": "haba, kepanasan"
+      }
+    },
+    {
+      "id": "en-c20-008",
+      "text": "heater",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine that makes water or a room warm.",
+        "ja": "ヒーター・温水器",
+        "ms": "pemanas"
+      }
+    },
+    {
+      "id": "en-c20-009",
+      "text": "plug",
+      "pos": "noun",
+      "meaning": {
+        "en": "The end of the wire. You put it in the wall.",
+        "ja": "プラグ",
+        "ms": "plag"
+      },
+      "note": {
+        "en": "The plug goes into the socket. People in Malaysia often call both of them “plug”.",
+        "ja": "プラグ（plug）を差し込む穴が socket です。マレーシアでは両方とも plug と言う人が多いです。",
+        "ms": "Plug masuk ke dalam socket. Di Malaysia, ramai orang sebut kedua-duanya “plug”."
+      },
+      "near": [
+        "socket",
+        "switch"
+      ]
+    },
+    {
+      "id": "en-c20-010",
+      "text": "socket",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place in the wall where a plug goes.",
+        "ja": "コンセント",
+        "ms": "soket"
+      },
+      "near": [
+        "plug",
+        "switch"
+      ]
+    },
+    {
+      "id": "en-c20-011",
+      "text": "bulb",
+      "pos": "noun",
+      "meaning": {
+        "en": "The glass part of a lamp that gives light.",
+        "ja": "電球",
+        "ms": "mentol"
+      },
+      "near": [
+        "candle"
+      ]
+    },
+    {
+      "id": "en-c20-012",
+      "text": "switch",
+      "pos": "noun",
+      "meaning": {
+        "en": "You press it to turn a light on or off.",
+        "ja": "スイッチ",
+        "ms": "suis"
+      },
+      "near": [
+        "plug",
+        "socket"
+      ]
+    },
+    {
+      "id": "en-c20-013",
+      "text": "battery",
+      "pos": "noun",
+      "meaning": {
+        "en": "It gives power to a phone or a clock without a wire.",
+        "ja": "電池・バッテリー",
+        "ms": "bateri"
+      }
+    },
+    {
+      "id": "en-c20-014",
+      "text": "charger",
+      "pos": "noun",
+      "meaning": {
+        "en": "It fills the battery of your phone.",
+        "ja": "充電器",
+        "ms": "pengecas"
+      }
+    },
+    {
+      "id": "en-c20-015",
+      "text": "habit",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing you do again and again, often without thinking.",
+        "ja": "習慣・癖",
+        "ms": "tabiat"
+      }
+    },
+    {
+      "id": "en-c20-016",
+      "text": "average",
+      "pos": "noun",
+      "meaning": {
+        "en": "The number in the middle: add them all, then divide.",
+        "ja": "平均",
+        "ms": "purata"
+      },
+      "near": [
+        "figure"
+      ]
+    },
+    {
+      "id": "en-c20-017",
+      "text": "figure",
+      "pos": "noun",
+      "meaning": {
+        "en": "A number in a bill or a report.",
+        "ja": "数字",
+        "ms": "angka"
+      },
+      "near": [
+        "average"
+      ]
+    },
+    {
+      "id": "en-c20-018",
+      "text": "balance",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that is still in the bank, or still to pay.",
+        "ja": "残高",
+        "ms": "baki"
+      }
+    },
+    {
+      "id": "en-c20-019",
+      "text": "account",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your place at a bank or with a company, with your own number.",
+        "ja": "口座・アカウント",
+        "ms": "akaun"
+      }
+    },
+    {
+      "id": "en-c20-020",
+      "text": "credit",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that the company keeps for you, or lends you.",
+        "ja": "クレジット・残高（前払い分）",
+        "ms": "kredit"
+      }
+    },
+    {
+      "id": "en-c20-021",
+      "text": "debt",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you must pay back.",
+        "ja": "借金",
+        "ms": "hutang"
+      },
+      "note": {
+        "en": "The b is silent: ‹det›.",
+        "ja": "b は読みません：‹デット›。",
+        "ms": "Huruf b tidak berbunyi: ‹det›."
+      },
+      "near": [
+        "penalty",
+        "instalment"
+      ]
+    },
+    {
+      "id": "en-c20-022",
+      "text": "penalty",
+      "pos": "noun",
+      "meaning": {
+        "en": "Extra money that you pay because you broke a rule.",
+        "ja": "違約金・罰金",
+        "ms": "denda, penalti"
+      },
+      "near": [
+        "debt",
+        "instalment"
+      ]
+    },
+    {
+      "id": "en-c20-023",
+      "text": "instalment",
+      "pos": "noun",
+      "meaning": {
+        "en": "One part of a big payment. You pay a little every month.",
+        "ja": "分割払い（の1回分）",
+        "ms": "ansuran"
+      },
+      "near": [
+        "debt",
+        "penalty"
+      ]
+    },
+    {
+      "id": "en-c20-024",
+      "text": "subscription",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you pay every month to watch, read or use something.",
+        "ja": "定期購読・サブスク",
+        "ms": "langganan"
+      }
+    },
+    {
+      "id": "en-c20-025",
+      "text": "provider",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company that gives you water, electricity or the internet.",
+        "ja": "（電気・通信などの）供給会社・業者",
+        "ms": "pembekal"
+      }
+    },
+    {
+      "id": "en-c20-026",
+      "text": "branch",
+      "pos": "noun",
+      "meaning": {
+        "en": "One office or shop of a big company.",
+        "ja": "支店",
+        "ms": "cawangan"
+      }
+    },
+    {
+      "id": "en-c20-027",
+      "text": "queue",
+      "pos": "noun",
+      "meaning": {
+        "en": "People who stand one behind the other and wait. Also a verb.",
+        "ja": "列",
+        "ms": "barisan"
+      },
+      "forms": [
+        "queues",
+        "queued",
+        "queuing"
+      ],
+      "note": {
+        "en": "Say ‹kyu›. In Malaysia and Britain people say queue, not line.",
+        "ja": "発音は‹キュー›。マレーシアとイギリスでは line より queue を使います。",
+        "ms": "Sebutan: ‹kiu›. Di Malaysia dan Britain orang sebut queue, bukan line."
+      }
+    },
+    {
+      "id": "en-c20-028",
+      "text": "envelope",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put a letter in it.",
+        "ja": "封筒",
+        "ms": "sampul surat"
+      },
+      "near": [
+        "stamp"
+      ]
+    },
+    {
+      "id": "en-c20-029",
+      "text": "stamp",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small paper on a letter. It shows that you paid.",
+        "ja": "切手",
+        "ms": "setem"
+      },
+      "near": [
+        "envelope"
+      ]
+    },
+    {
+      "id": "en-c20-030",
+      "text": "signature",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your name, written by hand at the end of a paper.",
+        "ja": "署名・サイン",
+        "ms": "tandatangan"
+      }
+    },
+    {
+      "id": "en-c20-031",
+      "text": "household",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the people who live in one home.",
+        "ja": "世帯・家庭",
+        "ms": "isi rumah"
+      },
+      "near": [
+        "system"
+      ]
+    },
+    {
+      "id": "en-c20-032",
+      "text": "income",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you get, from work for example.",
+        "ja": "収入",
+        "ms": "pendapatan"
+      },
+      "near": [
+        "savings",
+        "expense"
+      ]
+    },
+    {
+      "id": "en-c20-033",
+      "text": "expense",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you spend on something.",
+        "ja": "費用・出費",
+        "ms": "perbelanjaan"
+      },
+      "near": [
+        "income",
+        "savings"
+      ]
+    },
+    {
+      "id": "en-c20-034",
+      "text": "savings",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you keep for later.",
+        "ja": "貯金",
+        "ms": "simpanan"
+      },
+      "near": [
+        "income",
+        "expense"
+      ]
+    },
+    {
+      "id": "en-c20-035",
+      "text": "waste",
+      "pos": "noun",
+      "meaning": {
+        "en": "Using more than you need. Also a verb: to waste water.",
+        "ja": "無駄・ごみ",
+        "ms": "pembaziran"
+      },
+      "forms": [
+        "wastes",
+        "wasted",
+        "wasting"
+      ]
+    },
+    {
+      "id": "en-c20-036",
+      "text": "bin",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put rubbish in it.",
+        "ja": "ごみ箱",
+        "ms": "tong sampah"
+      }
+    },
+    {
+      "id": "en-c20-037",
+      "text": "detergent",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wash clothes or plates with it.",
+        "ja": "洗剤",
+        "ms": "serbuk pencuci"
+      }
+    },
+    {
+      "id": "en-c20-038",
+      "text": "laundry",
+      "pos": "noun",
+      "meaning": {
+        "en": "The clothes that need washing.",
+        "ja": "洗濯物・洗濯",
+        "ms": "cucian (baju)"
+      }
+    },
+    {
+      "id": "en-c20-039",
+      "text": "iron",
+      "pos": "noun",
+      "meaning": {
+        "en": "A hot thing that makes your shirt flat. Also a verb.",
+        "ja": "アイロン",
+        "ms": "seterika"
+      },
+      "forms": [
+        "irons",
+        "ironed",
+        "ironing"
+      ],
+      "note": {
+        "en": "Say ‹ayon›: the r is silent.",
+        "ja": "発音は‹アイアン›に近いです。r は読みません。",
+        "ms": "Sebutan: ‹ayen›. Huruf r tidak berbunyi."
+      }
+    },
+    {
+      "id": "en-c20-040",
+      "text": "broom",
+      "pos": "noun",
+      "meaning": {
+        "en": "You clean the floor with it.",
+        "ja": "ほうき",
+        "ms": "penyapu"
+      },
+      "near": [
+        "bucket"
+      ]
+    },
+    {
+      "id": "en-c20-041",
+      "text": "bucket",
+      "pos": "noun",
+      "meaning": {
+        "en": "You carry water in it.",
+        "ja": "バケツ",
+        "ms": "baldi"
+      },
+      "near": [
+        "broom"
+      ]
+    },
+    {
+      "id": "en-c20-042",
+      "text": "sheet",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big, thin cloth on a bed. Also one piece of paper.",
+        "ja": "シーツ・（紙の）1枚",
+        "ms": "cadar"
+      },
+      "near": [
+        "blanket",
+        "pillow"
+      ]
+    },
+    {
+      "id": "en-c20-043",
+      "text": "blanket",
+      "pos": "noun",
+      "meaning": {
+        "en": "It keeps you warm in bed.",
+        "ja": "毛布",
+        "ms": "selimut"
+      },
+      "near": [
+        "sheet",
+        "pillow"
+      ]
+    },
+    {
+      "id": "en-c20-044",
+      "text": "pillow",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put your head on it when you sleep.",
+        "ja": "枕",
+        "ms": "bantal"
+      },
+      "near": [
+        "sheet",
+        "blanket"
+      ]
+    },
+    {
+      "id": "en-c20-045",
+      "text": "candle",
+      "pos": "noun",
+      "meaning": {
+        "en": "You burn it to get a little light.",
+        "ja": "ろうそく",
+        "ms": "lilin"
+      },
+      "near": [
+        "bulb"
+      ]
+    },
+    {
+      "id": "en-c20-046",
+      "text": "ladder",
+      "pos": "noun",
+      "meaning": {
+        "en": "You climb it to reach a high place.",
+        "ja": "はしご",
+        "ms": "tangga (alat)"
+      }
+    },
+    {
+      "id": "en-c20-047",
+      "text": "tool",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing in your hand that helps you do a job.",
+        "ja": "道具・工具",
+        "ms": "alat, perkakas"
+      },
+      "near": [
+        "hammer",
+        "nail",
+        "screw"
+      ]
+    },
+    {
+      "id": "en-c20-048",
+      "text": "hammer",
+      "pos": "noun",
+      "meaning": {
+        "en": "You hit a nail with it.",
+        "ja": "金づち・ハンマー",
+        "ms": "tukul"
+      },
+      "near": [
+        "nail",
+        "screw",
+        "tool"
+      ]
+    },
+    {
+      "id": "en-c20-049",
+      "text": "nail",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thin piece of metal. You hit it into the wall. Also the hard end of a finger.",
+        "ja": "くぎ・爪",
+        "ms": "paku"
+      },
+      "near": [
+        "hammer",
+        "screw",
+        "tool"
+      ]
+    },
+    {
+      "id": "en-c20-050",
+      "text": "screw",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thin piece of metal that you turn into the wall.",
+        "ja": "ねじ",
+        "ms": "skru"
+      },
+      "near": [
+        "hammer",
+        "nail",
+        "tool"
+      ]
+    },
+    {
+      "id": "en-c20-051",
+      "text": "result",
+      "pos": "noun",
+      "meaning": {
+        "en": "What happens because of something.",
+        "ja": "結果",
+        "ms": "hasil, akibat"
+      }
+    },
+    {
+      "id": "en-c20-052",
+      "text": "fact",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that is true.",
+        "ja": "事実",
+        "ms": "fakta"
+      }
+    },
+    {
+      "id": "en-c20-053",
+      "text": "system",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many parts that work together.",
+        "ja": "システム・仕組み",
+        "ms": "sistem"
+      },
+      "near": [
+        "household"
+      ]
+    },
+    {
+      "id": "en-c20-054",
+      "text": "roof",
+      "pos": "noun",
+      "meaning": {
+        "en": "The top of a house. It keeps the rain out.",
+        "ja": "屋根",
+        "ms": "bumbung"
+      }
+    },
+    {
+      "id": "en-c20-055",
+      "text": "garden",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place next to a house, with grass and flowers.",
+        "ja": "庭",
+        "ms": "halaman, kebun"
+      }
+    },
+    {
+      "id": "en-c20-056",
+      "text": "top",
+      "pos": "noun",
+      "meaning": {
+        "en": "The highest part.",
+        "ja": "一番上・上部",
+        "ms": "bahagian atas"
+      }
+    },
+    {
+      "id": "en-c20-057",
+      "text": "list",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many names or things, one under the other.",
+        "ja": "リスト・一覧",
+        "ms": "senarai"
+      }
+    },
+    {
+      "id": "en-c20-058",
+      "text": "measure",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find out how long, big or heavy something is.",
+        "ja": "測る",
+        "ms": "mengukur, menyukat"
+      }
+    },
+    {
+      "id": "en-c20-059",
+      "text": "calculate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find a number with maths.",
+        "ja": "計算する",
+        "ms": "mengira"
+      },
+      "near": [
+        "work out",
+        "estimate"
+      ]
+    },
+    {
+      "id": "en-c20-060",
+      "text": "estimate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say a number that is close, but not sure. Also a noun.",
+        "ja": "見積もる・推定する",
+        "ms": "menganggarkan"
+      },
+      "forms": [
+        "estimates",
+        "estimated",
+        "estimating"
+      ],
+      "near": [
+        "calculate",
+        "work out"
+      ]
+    },
+    {
+      "id": "en-c20-061",
+      "text": "rise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go up.",
+        "ja": "上がる",
+        "ms": "naik, meningkat"
+      },
+      "forms": [
+        "rises",
+        "rising",
+        "rose",
+        "risen"
+      ],
+      "note": {
+        "en": "Prices rise. A company raises them. (rise, rose, risen)",
+        "ja": "値段は rise（上がる）、会社が値段を raise（上げる）。rise – rose – risen。",
+        "ms": "Harga rise (naik). Syarikat raise (menaikkan) harga. rise, rose, risen."
+      }
+    },
+    {
+      "id": "en-c20-062",
+      "text": "add",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put one more thing with the others.",
+        "ja": "加える・足す",
+        "ms": "menambah"
+      }
+    },
+    {
+      "id": "en-c20-063",
+      "text": "owe",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have to pay money back to someone.",
+        "ja": "（お金を）借りている",
+        "ms": "berhutang"
+      }
+    },
+    {
+      "id": "en-c20-064",
+      "text": "divide",
+      "pos": "verb",
+      "meaning": {
+        "en": "To cut or share into parts.",
+        "ja": "分ける・割る",
+        "ms": "membahagikan"
+      }
+    },
+    {
+      "id": "en-c20-065",
+      "text": "unplug",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take the plug out of the wall.",
+        "ja": "プラグを抜く",
+        "ms": "mencabut plag"
+      },
+      "forms": [
+        "unplugs",
+        "unplugged",
+        "unplugging"
+      ]
+    },
+    {
+      "id": "en-c20-066",
+      "text": "boil",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make water so hot that it turns to steam.",
+        "ja": "沸かす・ゆでる",
+        "ms": "merebus, mendidihkan"
+      }
+    },
+    {
+      "id": "en-c20-067",
+      "text": "freeze",
+      "pos": "verb",
+      "meaning": {
+        "en": "To pause a membership or account for a time.",
+        "ja": "凍結する（口座を）",
+        "ms": "membeku"
+      },
+      "forms": [
+        "freezes",
+        "freezing",
+        "froze",
+        "frozen"
+      ]
+    },
+    {
+      "id": "en-c20-068",
+      "text": "sweep",
+      "pos": "verb",
+      "meaning": {
+        "en": "To clean the floor with a broom.",
+        "ja": "（ほうきで）掃く",
+        "ms": "menyapu"
+      },
+      "forms": [
+        "sweeps",
+        "sweeping",
+        "swept"
+      ]
+    },
+    {
+      "id": "en-c20-069",
+      "text": "wipe",
+      "pos": "verb",
+      "meaning": {
+        "en": "To clean a table with a cloth.",
+        "ja": "拭く",
+        "ms": "mengelap"
+      }
+    },
+    {
+      "id": "en-c20-070",
+      "text": "sort",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put things into groups.",
+        "ja": "分ける・分類する",
+        "ms": "mengasingkan"
+      }
+    },
+    {
+      "id": "en-c20-071",
+      "text": "recycle",
+      "pos": "verb",
+      "meaning": {
+        "en": "To use old paper, glass or plastic again.",
+        "ja": "リサイクルする",
+        "ms": "mengitar semula"
+      }
+    },
+    {
+      "id": "en-c20-072",
+      "text": "query",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask about something because it looks wrong. Also a noun.",
+        "ja": "問い合わせる・疑問を示す",
+        "ms": "bertanya, mempersoalkan"
+      },
+      "forms": [
+        "queries",
+        "queried",
+        "querying"
+      ],
+      "near": [
+        "look into",
+        "find out"
+      ]
+    },
+    {
+      "id": "en-c20-073",
+      "text": "overcharge",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make someone pay too much.",
+        "ja": "高く請求しすぎる",
+        "ms": "mengenakan bayaran berlebihan"
+      }
+    },
+    {
+      "id": "en-c20-074",
+      "text": "realise",
+      "pos": "verb",
+      "meaning": {
+        "en": "To suddenly understand or see something.",
+        "ja": "気づく",
+        "ms": "menyedari"
+      }
+    },
+    {
+      "id": "en-c20-075",
+      "text": "ignore",
+      "pos": "verb",
+      "meaning": {
+        "en": "To see or hear something, but do nothing about it.",
+        "ja": "無視する",
+        "ms": "mengabaikan"
+      }
+    },
+    {
+      "id": "en-c20-076",
+      "text": "treat",
+      "pos": "verb",
+      "meaning": {
+        "en": "To do or say things to someone in a kind or bad way.",
+        "ja": "扱う",
+        "ms": "melayan"
+      }
+    },
+    {
+      "id": "en-c20-077",
+      "text": "pay off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To finish paying all the money that you owe.",
+        "ja": "完済する",
+        "ms": "melangsaikan"
+      },
+      "forms": [
+        "pays off",
+        "paying off",
+        "paid off"
+      ]
+    },
+    {
+      "id": "en-c20-078",
+      "text": "cut down on",
+      "pos": "verb",
+      "meaning": {
+        "en": "To use, eat or spend less of something.",
+        "ja": "（量・消費を）減らす",
+        "ms": "mengurangkan"
+      },
+      "forms": [
+        "cuts down on",
+        "cutting down on"
+      ]
+    },
+    {
+      "id": "en-c20-079",
+      "text": "find out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get to know something that you didn't know before.",
+        "ja": "（調べて）知る・分かる",
+        "ms": "mendapat tahu"
+      },
+      "forms": [
+        "finds out",
+        "finding out",
+        "found out"
+      ],
+      "near": [
+        "query",
+        "look into"
+      ]
+    },
+    {
+      "id": "en-c20-080",
+      "text": "work out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find the answer by thinking or with maths.",
+        "ja": "（考えて）答えを出す・計算する",
+        "ms": "mengira, mencari jalan"
+      },
+      "forms": [
+        "works out",
+        "working out",
+        "worked out"
+      ],
+      "near": [
+        "calculate",
+        "estimate"
+      ]
+    },
+    {
+      "id": "en-c20-081",
+      "text": "look into",
+      "pos": "verb",
+      "meaning": {
+        "en": "To try to find out why something happened.",
+        "ja": "調べる・調査する",
+        "ms": "menyiasat"
+      },
+      "forms": [
+        "looks into",
+        "looking into",
+        "looked into"
+      ],
+      "near": [
+        "query",
+        "find out"
+      ]
+    },
+    {
+      "id": "en-c20-082",
+      "text": "seem",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look or feel like something, though you are not sure.",
+        "ja": "〜のようだ・〜らしい",
+        "ms": "nampaknya, seolah-olah"
+      },
+      "near": [
+        "appear"
+      ]
+    },
+    {
+      "id": "en-c20-083",
+      "text": "appear",
+      "pos": "verb",
+      "meaning": {
+        "en": "To seem. Also: to come where people can see you.",
+        "ja": "〜のように見える・現れる",
+        "ms": "kelihatan, muncul"
+      },
+      "near": [
+        "seem"
+      ]
+    },
+    {
+      "id": "en-c20-084",
+      "text": "receive",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get something that someone sends or gives you.",
+        "ja": "受け取る",
+        "ms": "menerima"
+      }
+    },
+    {
+      "id": "en-c20-085",
+      "text": "overdue",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It should be paid or done already.",
+        "ja": "期限を過ぎた",
+        "ms": "tertunggak"
+      }
+    },
+    {
+      "id": "en-c20-086",
+      "text": "electric",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It works with electricity.",
+        "ja": "電気の",
+        "ms": "elektrik"
+      }
+    },
+    {
+      "id": "en-c20-087",
+      "text": "fixed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It stays the same every month.",
+        "ja": "固定の・一定の",
+        "ms": "tetap"
+      }
+    },
+    {
+      "id": "en-c20-088",
+      "text": "sudden",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It happens quickly, and nobody expects it.",
+        "ja": "突然の",
+        "ms": "mendadak"
+      }
+    },
+    {
+      "id": "en-c20-089",
+      "text": "huge",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very big.",
+        "ja": "とても大きい・巨大な",
+        "ms": "sangat besar"
+      },
+      "near": [
+        "high"
+      ]
+    },
+    {
+      "id": "en-c20-090",
+      "text": "tiny",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very small.",
+        "ja": "とても小さい・ごく小さな",
+        "ms": "sangat kecil"
+      }
+    },
+    {
+      "id": "en-c20-091",
+      "text": "normal",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nothing strange about it.",
+        "ja": "普通の・正常な",
+        "ms": "normal, biasa"
+      },
+      "near": [
+        "usual"
+      ]
+    },
+    {
+      "id": "en-c20-092",
+      "text": "usual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The same as most days.",
+        "ja": "いつもの",
+        "ms": "biasa"
+      },
+      "near": [
+        "normal"
+      ]
+    },
+    {
+      "id": "en-c20-093",
+      "text": "unusual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You don't see it often.",
+        "ja": "珍しい・普通でない",
+        "ms": "luar biasa"
+      }
+    },
+    {
+      "id": "en-c20-094",
+      "text": "faulty",
+      "pos": "adjective",
+      "meaning": {
+        "en": "A machine or a part that doesn't work well.",
+        "ja": "故障した・欠陥のある",
+        "ms": "rosak"
+      }
+    },
+    {
+      "id": "en-c20-095",
+      "text": "efficient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It does a lot and wastes little.",
+        "ja": "効率のよい",
+        "ms": "cekap"
+      }
+    },
+    {
+      "id": "en-c20-096",
+      "text": "careless",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You don't think or look before you do something.",
+        "ja": "不注意な",
+        "ms": "cuai"
+      }
+    },
+    {
+      "id": "en-c20-097",
+      "text": "sensible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It shows good thinking.",
+        "ja": "賢明な・分別のある",
+        "ms": "bijak"
+      }
+    },
+    {
+      "id": "en-c20-098",
+      "text": "automatic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It works by itself.",
+        "ja": "自動の",
+        "ms": "automatik"
+      }
+    },
+    {
+      "id": "en-c20-099",
+      "text": "high",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Far above the ground, or a big number.",
+        "ja": "高い",
+        "ms": "tinggi"
+      },
+      "near": [
+        "huge"
+      ]
+    },
+    {
+      "id": "en-c20-100",
+      "text": "real",
+      "pos": "adjective",
+      "meaning": {
+        "en": "True, not only in your head.",
+        "ja": "本当の・実際の",
+        "ms": "sebenar"
+      },
+      "near": [
+        "in fact"
+      ]
+    },
+    {
+      "id": "en-c20-101",
+      "text": "main",
+      "pos": "adjective",
+      "meaning": {
+        "en": "The biggest or most important one.",
+        "ja": "主な・一番大きな",
+        "ms": "utama"
+      }
+    },
+    {
+      "id": "en-c20-102",
+      "text": "simple",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easy to understand or do.",
+        "ja": "簡単な・単純な",
+        "ms": "ringkas, mudah"
+      },
+      "near": [
+        "simply"
+      ]
+    },
+    {
+      "id": "en-c20-103",
+      "text": "necessary",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You must have it or do it.",
+        "ja": "必要な",
+        "ms": "perlu"
+      }
+    },
+    {
+      "id": "en-c20-104",
+      "text": "separate",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not together, not the same one. Also a verb.",
+        "ja": "別々の",
+        "ms": "berasingan"
+      },
+      "forms": [
+        "separates",
+        "separated",
+        "separating"
+      ]
+    },
+    {
+      "id": "en-c20-105",
+      "text": "almost",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A little less than that.",
+        "ja": "ほとんど・もう少しで",
+        "ms": "hampir"
+      },
+      "near": [
+        "nearly"
+      ]
+    },
+    {
+      "id": "en-c20-106",
+      "text": "nearly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Almost.",
+        "ja": "ほとんど、もうすぐ。",
+        "ms": "hampir-hampir"
+      },
+      "near": [
+        "almost"
+      ]
+    },
+    {
+      "id": "en-c20-107",
+      "text": "hardly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Almost not.",
+        "ja": "ほとんど〜ない",
+        "ms": "hampir tidak"
+      },
+      "note": {
+        "en": "“I work hard” and “I hardly work” are opposites!",
+        "ja": "I work hard（よく働く）と I hardly work（ほとんど働かない）は逆の意味です。",
+        "ms": "“I work hard” dan “I hardly work” berlawanan maksudnya!"
+      }
+    },
+    {
+      "id": "en-c20-108",
+      "text": "rather",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Quite, more than you want.",
+        "ja": "かなり・ちょっと",
+        "ms": "agak"
+      }
+    },
+    {
+      "id": "en-c20-109",
+      "text": "sooner",
+      "pos": "adverb",
+      "meaning": {
+        "en": "After less time: the sooner, the better.",
+        "ja": "より早く",
+        "ms": "lebih cepat"
+      }
+    },
+    {
+      "id": "en-c20-110",
+      "text": "immediately",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Now, without waiting.",
+        "ja": "すぐに・直ちに",
+        "ms": "dengan segera"
+      },
+      "near": [
+        "at once"
+      ]
+    },
+    {
+      "id": "en-c20-111",
+      "text": "properly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In the right way.",
+        "ja": "きちんと",
+        "ms": "dengan betul"
+      }
+    },
+    {
+      "id": "en-c20-112",
+      "text": "completely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In every part, a hundred per cent.",
+        "ja": "完全に",
+        "ms": "sepenuhnya"
+      }
+    },
+    {
+      "id": "en-c20-113",
+      "text": "simply",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Only; in an easy way.",
+        "ja": "ただ・単に",
+        "ms": "hanya, semata-mata"
+      },
+      "near": [
+        "simple"
+      ]
+    },
+    {
+      "id": "en-c20-114",
+      "text": "else",
+      "pos": "adverb",
+      "meaning": {
+        "en": "More, or other: anything else?",
+        "ja": "ほかに",
+        "ms": "lain"
+      }
+    },
+    {
+      "id": "en-c20-115",
+      "text": "twice as much",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Two times that much.",
+        "ja": "2倍（の量）",
+        "ms": "dua kali ganda"
+      }
+    },
+    {
+      "id": "en-c20-116",
+      "text": "such",
+      "pos": "determiner",
+      "meaning": {
+        "en": "So, before a thing: such a big bill.",
+        "ja": "そんなに・とても",
+        "ms": "sebegitu"
+      }
+    },
+    {
+      "id": "en-c20-117",
+      "text": "each",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Every one, one by one.",
+        "ja": "それぞれの・各",
+        "ms": "setiap satu"
+      }
+    },
+    {
+      "id": "en-c20-118",
+      "text": "per",
+      "pos": "preposition",
+      "meaning": {
+        "en": "For each: per month, per person.",
+        "ja": "〜につき・〜当たり",
+        "ms": "setiap, per"
+      }
+    },
+    {
+      "id": "en-c20-119",
+      "text": "plenty of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "More than enough.",
+        "ja": "たくさんの・十分な",
+        "ms": "banyak"
+      }
+    },
+    {
+      "id": "en-c20-120",
+      "text": "on average",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Most of the time it is about this much.",
+        "ja": "平均して",
+        "ms": "secara purata"
+      }
+    },
+    {
+      "id": "en-c20-121",
+      "text": "as usual",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The same as always.",
+        "ja": "いつものように",
+        "ms": "seperti biasa"
+      }
+    },
+    {
+      "id": "en-c20-122",
+      "text": "in total",
+      "pos": "phrase",
+      "meaning": {
+        "en": "When you add everything.",
+        "ja": "合計で",
+        "ms": "jumlah semuanya"
+      }
+    },
+    {
+      "id": "en-c20-123",
+      "text": "in fact",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Really, though people may think something else.",
+        "ja": "実は・実際は",
+        "ms": "sebenarnya"
+      },
+      "near": [
+        "real"
+      ]
+    },
+    {
+      "id": "en-c20-124",
+      "text": "at once",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Now, without waiting.",
+        "ja": "すぐに",
+        "ms": "serta-merta"
+      },
+      "near": [
+        "immediately"
+      ]
+    },
+    {
+      "id": "en-c20-125",
+      "text": "everything",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "All the things.",
+        "ja": "全部・何もかも",
+        "ms": "semuanya"
+      }
+    },
+    {
+      "id": "en-c20-126",
+      "text": "away",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Not here, or not at home.",
+        "ja": "離れて・留守で",
+        "ms": "jauh, tiada di rumah"
+      }
+    },
+    {
+      "id": "en-c20-127",
+      "text": "less",
+      "pos": "determiner",
+      "meaning": {
+        "en": "Not so much.",
+        "ja": "より少ない",
+        "ms": "kurang"
+      }
+    },
+    {
+      "id": "en-c20-128",
+      "text": "through",
+      "pos": "preposition",
+      "meaning": {
+        "en": "In at one side and out at the other.",
+        "ja": "〜を通って",
+        "ms": "melalui"
+      }
+    },
+    {
+      "id": "en-c20-129",
+      "text": "above",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Higher than.",
+        "ja": "〜の上に・〜を超えて",
+        "ms": "di atas"
+      },
+      "near": [
+        "below"
+      ]
+    },
+    {
+      "id": "en-c20-130",
+      "text": "below",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Lower than.",
+        "ja": "〜の下に・〜を下回って",
+        "ms": "di bawah"
+      },
+      "near": [
+        "above"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c20-f01",
+      "pattern": "___ needs ___ing. / ___ needs to be ___.",
+      "sentences": [
+        {
+          "text": "The aircon needs cleaning.",
+          "meaning": {
+            "en": "It is on all night, but the room is still warm.",
+            "ja": "エアコンは掃除が必要です。",
+            "ms": "Penyaman udara itu perlu dibersihkan."
+          }
+        },
+        {
+          "text": "This plug needs to be replaced.",
+          "meaning": {
+            "en": "You see a black mark on it, and it feels hot.",
+            "ja": "このプラグは交換しないといけません。",
+            "ms": "Plag ini perlu diganti."
+          }
+        },
+        {
+          "text": "Does your shirt need ironing?",
+          "meaning": {
+            "en": "Your husband has an interview in an hour.",
+            "ja": "シャツ、アイロンをかけたほうがいい？",
+            "ms": "Baju awak perlu diseterika?"
+          }
+        },
+        {
+          "text": "The meter needs checking.",
+          "meaning": {
+            "en": "The number goes up even when everything is off.",
+            "ja": "メーターを調べてもらう必要があります。",
+            "ms": "Meter itu perlu diperiksa."
+          }
+        },
+        {
+          "text": "The bill needs to be paid by Friday.",
+          "meaning": {
+            "en": "You open the envelope and look at the date.",
+            "ja": "請求書は金曜日までに払わなければなりません。",
+            "ms": "Bil itu perlu dibayar sebelum hari Jumaat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f02",
+      "pattern": "It must be ___. / It can't be ___. / It has been ___.",
+      "sentences": [
+        {
+          "text": "The debt must be paid off this year.",
+          "meaning": {
+            "en": "You and your wife look at your savings together.",
+            "ja": "借金は今年中に返し終えなければなりません。",
+            "ms": "Hutang itu mesti dilangsaikan tahun ini."
+          }
+        },
+        {
+          "text": "We have been charged twice.",
+          "meaning": {
+            "en": "You check the statement, and the same figure is there again.",
+            "ja": "二重に請求されています。",
+            "ms": "Kami telah dikenakan caj dua kali."
+          }
+        },
+        {
+          "text": "Old batteries can't be put in this bin.",
+          "meaning": {
+            "en": "A neighbour is sorting his rubbish.",
+            "ja": "古い電池はこのごみ箱に入れられません。",
+            "ms": "Bateri lama tidak boleh dimasukkan ke dalam tong ini."
+          }
+        },
+        {
+          "text": "Your account can be checked online.",
+          "meaning": {
+            "en": "The queue at the branch is very long.",
+            "ja": "アカウントはオンラインで確認できます。",
+            "ms": "Akaun anda boleh disemak dalam talian."
+          }
+        },
+        {
+          "text": "The bulb hasn't been changed yet.",
+          "meaning": {
+            "en": "The stairs are still dark tonight.",
+            "ja": "電球はまだ替えられていません。",
+            "ms": "Mentol itu belum ditukar lagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f03",
+      "pattern": "so ___ that ___ / such a ___ that ___",
+      "sentences": [
+        {
+          "text": "The bill was so high that I called at once.",
+          "meaning": {
+            "en": "It is usually 150 ringgit. This one says 400.",
+            "ja": "請求額があまりに高くて、すぐに電話しました。",
+            "ms": "Bil itu begitu tinggi sehingga saya terus menelefon."
+          }
+        },
+        {
+          "text": "It was such a hot month that we used the aircon every night.",
+          "meaning": {
+            "en": "You tell the staff why your usage is high.",
+            "ja": "とても暑い月だったので、毎晩エアコンを使いました。",
+            "ms": "Bulan itu begitu panas sehingga kami memasang penyaman udara setiap malam."
+          }
+        },
+        {
+          "text": "The queue was so long that I went home.",
+          "meaning": {
+            "en": "You wanted to pay at the branch at lunch.",
+            "ja": "列がとても長かったので、家に帰りました。",
+            "ms": "Barisan itu begitu panjang sehingga saya balik sahaja."
+          }
+        },
+        {
+          "text": "It's such a simple habit that a child can do it.",
+          "meaning": {
+            "en": "You turn off the switch before you leave.",
+            "ja": "とても簡単な習慣なので、子どもでもできます。",
+            "ms": "Tabiat ini begitu mudah sehingga kanak-kanak pun boleh melakukannya."
+          }
+        },
+        {
+          "text": "I was so tired that I left all the lights on.",
+          "meaning": {
+            "en": "In the morning, your wife asks about the kitchen.",
+            "ja": "とても疲れていて、電気を全部つけたままにしてしまいました。",
+            "ms": "Saya begitu penat sehingga semua lampu terbiar terpasang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f04",
+      "pattern": "The more ___, the more ___. / The older ___, the ___er ___.",
+      "sentences": [
+        {
+          "text": "The more you use, the more you pay.",
+          "meaning": {
+            "en": "Your son leaves the heater on all day.",
+            "ja": "使えば使うほど、払う額が増えます。",
+            "ms": "Semakin banyak anda guna, semakin banyak anda bayar."
+          }
+        },
+        {
+          "text": "The older the fridge is, the more energy it wastes.",
+          "meaning": {
+            "en": "Yours is twenty years old, and it is very loud.",
+            "ja": "冷蔵庫は古いほど、電気を無駄にします。",
+            "ms": "Semakin lama peti sejuk itu, semakin banyak tenaga dibazirkan."
+          }
+        },
+        {
+          "text": "The sooner you call, the better.",
+          "meaning": {
+            "en": "Your friend found a mistake in her bill, but she is shy.",
+            "ja": "電話するのは早ければ早いほどいいです。",
+            "ms": "Lebih cepat awak telefon, lebih baik."
+          }
+        },
+        {
+          "text": "The longer you wait, the bigger the penalty is.",
+          "meaning": {
+            "en": "The bill was due last week.",
+            "ja": "待てば待つほど、違約金が大きくなります。",
+            "ms": "Semakin lama anda tunggu, semakin besar dendanya."
+          }
+        },
+        {
+          "text": "The more I calculated, the more confused I was.",
+          "meaning": {
+            "en": "You worked on the expenses until midnight.",
+            "ja": "計算すればするほど、分からなくなりました。",
+            "ms": "Semakin saya mengira, semakin saya keliru."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f05",
+      "pattern": "plenty of ___ / hardly any ___ / too much ___ / too many ___",
+      "sentences": [
+        {
+          "text": "We have hardly any savings this month.",
+          "meaning": {
+            "en": "The car needed a new battery and the roof was leaking.",
+            "ja": "今月は貯金がほとんどありません。",
+            "ms": "Bulan ini kami hampir tiada simpanan."
+          }
+        },
+        {
+          "text": "There are too many subscriptions on this list.",
+          "meaning": {
+            "en": "You watch only one of the five.",
+            "ja": "このリストにはサブスクが多すぎます。",
+            "ms": "Terlalu banyak langganan dalam senarai ini."
+          }
+        },
+        {
+          "text": "You put too much detergent in the machine.",
+          "meaning": {
+            "en": "The kitchen floor is white and wet.",
+            "ja": "洗剤を入れすぎですよ。",
+            "ms": "Awak masukkan terlalu banyak serbuk pencuci."
+          }
+        },
+        {
+          "text": "There's plenty of hot water for everyone.",
+          "meaning": {
+            "en": "Four people want a shower before dinner.",
+            "ja": "お湯はみんなの分、十分にあります。",
+            "ms": "Air panas cukup banyak untuk semua orang."
+          }
+        },
+        {
+          "text": "There was hardly anyone in the queue this morning.",
+          "meaning": {
+            "en": "You paid the bill at nine and were back in ten minutes.",
+            "ja": "今朝は列にほとんど人がいませんでした。",
+            "ms": "Pagi tadi hampir tiada orang dalam barisan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f06",
+      "pattern": "___ is twice as ___ as ___. / ___ per ___ on average",
+      "sentences": [
+        {
+          "text": "This bill is twice as high as usual.",
+          "meaning": {
+            "en": "You hold two pieces of paper, one from last month.",
+            "ja": "この請求額はいつもの2倍です。",
+            "ms": "Bil ini dua kali ganda lebih tinggi daripada biasa."
+          }
+        },
+        {
+          "text": "We use ten units per day on average.",
+          "meaning": {
+            "en": "The staff asks about your household.",
+            "ja": "うちは1日平均10ユニット使います。",
+            "ms": "Secara purata kami menggunakan sepuluh unit sehari."
+          }
+        },
+        {
+          "text": "The new heater is twice as efficient as the old one.",
+          "meaning": {
+            "en": "You explain why you bought it.",
+            "ja": "新しいヒーターは古いものの2倍効率がいいです。",
+            "ms": "Pemanas baharu ini dua kali lebih cekap daripada yang lama."
+          }
+        },
+        {
+          "text": "Our expenses are above average this month.",
+          "meaning": {
+            "en": "There were three birthdays and a wedding.",
+            "ja": "今月は出費が平均を上回っています。",
+            "ms": "Bulan ini perbelanjaan kami melebihi purata."
+          }
+        },
+        {
+          "text": "How much do you spend on energy per month?",
+          "meaning": {
+            "en": "A colleague wants to save money too.",
+            "ja": "光熱費は月にいくら使いますか。",
+            "ms": "Berapakah belanja tenaga awak setiap bulan?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c20-f07",
+      "pattern": "It seems that ___. / There appears to be ___.",
+      "sentences": [
+        {
+          "text": "It seems that someone read the meter wrong.",
+          "meaning": {
+            "en": "The number on the bill is not the number on the wall.",
+            "ja": "だれかがメーターを読み間違えたようです。",
+            "ms": "Nampaknya ada orang tersalah baca meter."
+          }
+        },
+        {
+          "text": "There appears to be a fault in the system.",
+          "meaning": {
+            "en": "The staff looks at the screen and says sorry.",
+            "ja": "システムに不具合があるようです。",
+            "ms": "Nampaknya ada kerosakan dalam sistem."
+          }
+        },
+        {
+          "text": "The usage seems rather high for one person.",
+          "meaning": {
+            "en": "You live alone, and you are out all day.",
+            "ja": "一人にしては、使用量がかなり多いようです。",
+            "ms": "Penggunaannya nampak tinggi untuk seorang."
+          }
+        },
+        {
+          "text": "He seems to ignore every letter from the bank.",
+          "meaning": {
+            "en": "There are nine envelopes on your housemate's desk.",
+            "ja": "彼は銀行からの手紙を全部無視しているようです。",
+            "ms": "Nampaknya dia mengabaikan semua surat daripada bank."
+          }
+        },
+        {
+          "text": "It seems we owe them hardly anything.",
+          "meaning": {
+            "en": "You find an old payment on the statement.",
+            "ja": "うちの未払いはほとんどないようです。",
+            "ms": "Nampaknya hampir tiada hutang kita kepada mereka."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "This can't be right",
+      "ja": "これはおかしいです",
+      "ms": "Ini mesti salah"
+    },
+    "lines": [
+      {
+        "id": "en-c20-s01",
+        "speaker": "Farah",
+        "text": "Good morning, this is Farah. How can I help you?",
+        "meaning": {
+          "ja": "おはようございます。担当のファラです。ご用件をどうぞ。",
+          "ms": "Selamat pagi, saya Farah. Boleh saya bantu?"
+        }
+      },
+      {
+        "id": "en-c20-s02",
+        "speaker": "Emi",
+        "text": "Hello. I've just received my electricity bill, and it's twice as high as usual.",
+        "meaning": {
+          "ja": "もしもし。電気の請求書が届いたんですが、いつもの2倍なんです。",
+          "ms": "Helo. Saya baru menerima bil elektrik, dan jumlahnya dua kali ganda daripada biasa."
+        },
+        "wrong": [
+          {
+            "text": "Hello. I've just received my electricity bill, and it's twice high as usual.",
+            "why": {
+              "en": "Twice as + word + as: “twice as high as”.",
+              "ja": "「2倍〜」は twice as high as の形です。",
+              "ms": "Gunakan twice as + kata + as: “twice as high as”."
+            }
+          },
+          {
+            "text": "Hello. I've just received my electricity bill, and it's the same as usual.",
+            "why": {
+              "en": "Then why is she calling? The bill must be strange.",
+              "ja": "いつもと同じなら、電話する理由がありません。",
+              "ms": "Kalau sama seperti biasa, mengapa dia menelefon?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s03",
+        "speaker": "Farah",
+        "text": "I see. Could you give me your account number, please?",
+        "meaning": {
+          "ja": "承知しました。お客様番号をお願いできますか。",
+          "ms": "Baiklah. Boleh beri nombor akaun puan?"
+        },
+        "wrong": [
+          {
+            "text": "I see. Could you give me your average number, please?",
+            "why": {
+              "en": "An average is in the middle of many numbers. She needs the number of the customer.",
+              "ja": "average は「平均」です。必要なのはお客様番号です。",
+              "ms": "Average = purata. Dia perlukan nombor pelanggan."
+            }
+          },
+          {
+            "text": "I see. Could you give to me your account number, please?",
+            "why": {
+              "en": "Give me something: no “to”.",
+              "ja": "give me + 物。to は要りません。",
+              "ms": "Give me + benda, tanpa “to”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s04",
+        "speaker": "Emi",
+        "text": "It's 4471. I don't understand it. We've been away, so we've used hardly any electricity.",
+        "meaning": {
+          "ja": "4471です。わけが分かりません。留守にしていたので、電気はほとんど使っていないんです。",
+          "ms": "4471. Saya tidak faham. Kami tiada di rumah, jadi kami hampir tidak menggunakan elektrik."
+        },
+        "wrong": [
+          {
+            "text": "It's 4471. I don't understand it. We've been away, so we've used plenty of electricity.",
+            "why": {
+              "en": "Nobody was at home, so they used very little.",
+              "ja": "留守だったので、たくさんは使っていません。",
+              "ms": "Tiada orang di rumah, jadi penggunaannya sedikit."
+            }
+          },
+          {
+            "text": "It's 4471. I don't understand it. We've been away, so we've used hard any electricity.",
+            "why": {
+              "en": "Hard = with a lot of work. Hardly any = almost no.",
+              "ja": "hard は「懸命に」。「ほとんど〜ない」は hardly any です。",
+              "ms": "Hard = dengan kuat. Hardly any = hampir tiada."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s05",
+        "speaker": "Farah",
+        "text": "I'll look into it. It seems that the figure was estimated. Nobody read your meter.",
+        "meaning": {
+          "ja": "お調べしますね。こちらの数字は推定のようです。検針が行われていません。",
+          "ms": "Saya siasat dahulu. Nampaknya angka ini hanya anggaran. Tiada orang membaca meter puan."
+        },
+        "wrong": [
+          {
+            "text": "I'll look into it. It seems that the figure was estimate. Nobody read your meter.",
+            "why": {
+              "en": "The figure didn't do it: was + the “done” form.",
+              "ja": "数字は「推定された」ので was estimated です。",
+              "ms": "Angka itu “dianggarkan”: was estimated."
+            }
+          },
+          {
+            "text": "I'll pay it off. It seems that the figure was estimated. Nobody read your meter.",
+            "why": {
+              "en": "Pay off = finish paying a debt. Farah wants to find the reason.",
+              "ja": "pay off は「完済する」。ここでは原因を調べます。",
+              "ms": "Pay off = melangsaikan hutang. Farah mahu mencari puncanya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s06",
+        "speaker": "Emi",
+        "text": "So it isn't a real number! What needs to be done now?",
+        "meaning": {
+          "ja": "じゃあ、本当の数字じゃないんですね！これからどうすればいいですか。",
+          "ms": "Jadi itu bukan angka sebenar! Apa yang perlu dibuat sekarang?"
+        },
+        "wrong": [
+          {
+            "text": "So it isn't a real number! What needs to do now?",
+            "why": {
+              "en": "The thing doesn't do it. Someone does it: “needs to be done”.",
+              "ja": "「される」ことなので needs to be done です。",
+              "ms": "Perkara itu “dibuat” orang: needs to be done."
+            }
+          },
+          {
+            "text": "So it isn't a real number! What needs be done now?",
+            "why": {
+              "en": "After need, don't forget “to”: “needs to be done”.",
+              "ja": "need の後に to を忘れずに：needs to be done",
+              "ms": "Selepas need, jangan lupa “to”: “needs to be done”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s07",
+        "speaker": "Farah",
+        "text": "Could you send us a photo of the meter? The number can be found on the top.",
+        "meaning": {
+          "ja": "メーターの写真を送っていただけますか。番号は上のほうにあります。",
+          "ms": "Boleh hantar gambar meter? Nombornya ada di bahagian atas."
+        },
+        "wrong": [
+          {
+            "text": "Could you send us a photo of the meter? The number can found on the top.",
+            "why": {
+              "en": "Can + be + the “done” form: “can be found”.",
+              "ja": "can の後は be found です。",
+              "ms": "Can + be + bentuk ketiga: “can be found”."
+            }
+          },
+          {
+            "text": "Could you send us a photo of the meter? The number can be found through the top.",
+            "why": {
+              "en": "On the top = there, above the rest. Through = in and out.",
+              "ja": "through は「通り抜けて」。「上に」は on the top です。",
+              "ms": "Through = melalui. Di bahagian atas = on the top."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s08",
+        "speaker": "Emi",
+        "text": "I'll do it immediately. Do I have to pay this bill first?",
+        "meaning": {
+          "ja": "すぐに送ります。この請求書を先に払わないといけませんか。",
+          "ms": "Saya buat dengan segera. Perlukah saya bayar bil ini dahulu?"
+        },
+        "wrong": [
+          {
+            "text": "I'll do it immediately. Do I have to owe this bill first?",
+            "why": {
+              "en": "You owe money when you have not paid yet.",
+              "ja": "owe は「まだ払っていない」状態です。",
+              "ms": "Owe = masih berhutang, belum bayar."
+            }
+          },
+          {
+            "text": "I'll do it suddenly. Do I have to pay this bill first?",
+            "why": {
+              "en": "Suddenly = nobody expected it. She means “now”.",
+              "ja": "suddenly は「突然」。「すぐに」は immediately です。",
+              "ms": "Suddenly = tiba-tiba. Dia maksudkan “segera”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s09",
+        "speaker": "Farah",
+        "text": "No, simply wait. The payment has been postponed, so there is no penalty.",
+        "meaning": {
+          "ja": "いいえ、そのままお待ちください。お支払いは延期しましたので、違約金はかかりません。",
+          "ms": "Tidak, tunggu sahaja. Bayaran itu telah ditangguhkan, jadi tiada denda."
+        },
+        "wrong": [
+          {
+            "text": "No, simply wait. The payment has postponed, so there is no penalty.",
+            "why": {
+              "en": "Someone postponed it: “has been postponed”.",
+              "ja": "「延期された」ので has been postponed です。",
+              "ms": "Bayaran itu “ditangguhkan”: has been postponed."
+            }
+          },
+          {
+            "text": "No, simply wait. The payment has been postponed, so there is a huge penalty.",
+            "why": {
+              "en": "If the payment waits, Emi doesn't pay more.",
+              "ja": "支払いが延期されたので、違約金はありません。",
+              "ms": "Bayaran itu ditangguhkan, jadi tiada denda."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c20-s10",
+        "speaker": "Emi",
+        "text": "Thank you. The numbers were so strange that I was worried all morning!",
+        "meaning": {
+          "ja": "ありがとうございます。あまりに変な数字で、朝からずっと心配でした！",
+          "ms": "Terima kasih. Angka itu begitu pelik sehingga saya risau sepanjang pagi!"
+        },
+        "wrong": [
+          {
+            "text": "Thank you. The numbers were such strange that I was worried all morning!",
+            "why": {
+              "en": "Such needs a thing after it. With only strange, use “so”.",
+              "ja": "such の後には名詞が要ります。strange だけなら so です。",
+              "ms": "Selepas such mesti ada kata nama. Dengan strange sahaja, guna “so”."
+            }
+          },
+          {
+            "text": "Thank you. The numbers were so strange than I was worried all morning!",
+            "why": {
+              "en": "So … that, not “than”.",
+              "ja": "so … that です。than ではありません。",
+              "ms": "So … that, bukan “than”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c20-001",
+      "en-c20-002",
+      "en-c20-003",
+      "en-c20-004",
+      "en-c20-005",
+      "en-c20-006",
+      "en-c20-008",
+      "en-c20-009",
+      "en-c20-010",
+      "en-c20-011",
+      "en-c20-012",
+      "en-c20-015",
+      "en-c20-016",
+      "en-c20-017",
+      "en-c20-018",
+      "en-c20-019",
+      "en-c20-020",
+      "en-c20-021",
+      "en-c20-022",
+      "en-c20-023",
+      "en-c20-025",
+      "en-c20-027",
+      "en-c20-031",
+      "en-c20-032",
+      "en-c20-033",
+      "en-c20-034",
+      "en-c20-035",
+      "en-c20-038",
+      "en-c20-039",
+      "en-c20-047",
+      "en-c20-051",
+      "en-c20-052",
+      "en-c20-053",
+      "en-c20-057",
+      "en-c20-059",
+      "en-c20-060",
+      "en-c20-061",
+      "en-c20-062",
+      "en-c20-063",
+      "en-c20-065",
+      "en-c20-072",
+      "en-c20-073",
+      "en-c20-074",
+      "en-c20-075",
+      "en-c20-077",
+      "en-c20-078",
+      "en-c20-079",
+      "en-c20-080",
+      "en-c20-081",
+      "en-c20-082",
+      "en-c20-084",
+      "en-c20-085",
+      "en-c20-086",
+      "en-c20-087",
+      "en-c20-088",
+      "en-c20-089",
+      "en-c20-091",
+      "en-c20-092",
+      "en-c20-093",
+      "en-c20-094",
+      "en-c20-095",
+      "en-c20-097",
+      "en-c20-098",
+      "en-c20-099",
+      "en-c20-101",
+      "en-c20-102",
+      "en-c20-105",
+      "en-c20-106",
+      "en-c20-107",
+      "en-c20-109",
+      "en-c20-110",
+      "en-c20-111",
+      "en-c20-112",
+      "en-c20-113",
+      "en-c20-114",
+      "en-c20-115",
+      "en-c20-116",
+      "en-c20-117",
+      "en-c20-118",
+      "en-c20-119",
+      "en-c20-120",
+      "en-c20-121",
+      "en-c20-122",
+      "en-c20-123",
+      "en-c20-124",
+      "en-c20-125",
+      "en-c20-126",
+      "en-c20-127",
+      "en-c20-129",
+      "en-c20-130"
+    ],
+    "patterns": [
+      "en-c20-f01",
+      "en-c20-f02",
+      "en-c20-f03",
+      "en-c20-f04"
+    ]
+  }
+}
