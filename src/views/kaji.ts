@@ -34,10 +34,10 @@ export function stretchName(x: Stretch): string {
   return b - a + 1 === x.chapters.length ? t('kaji.range', { a, b }) : t('kaji.n_chapters', { n: x.chapters.length });
 }
 
-/** The levels passed, as medals: 🏅🏅·. */
+/** The levels passed, as a medal and a count: 🏅 2/3. */
 function medals(x: Stretch): HTMLElement {
   const n = levelsPassed(x);
-  return h('span', { class: 'kaji-medals', role: 'img', 'aria-label': t('kaji.passed_n', { n }) }, '🏅'.repeat(n) + '·'.repeat(3 - n));
+  return h('span', { class: 'kaji-medals', role: 'img', 'aria-label': t('kaji.passed_n', { n }) }, `🏅 ${n}/3`);
 }
 
 export function renderKaji(root: HTMLElement, nav: KajiNav, id?: string): void {
