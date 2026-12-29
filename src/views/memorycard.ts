@@ -25,8 +25,9 @@ export function fmtDate(iso?: string): string {
  */
 export async function saveCard(s?: AppState): Promise<void> {
   const current = !s;
-  const learner = s ?? (teacher.on ? (await slotState(slots().active)) ?? state : state);
-  const backup = current && !teacher.on;
+  const student = teacher.on || slots().active !== ME;
+  const learner = s ?? (student ? (await slotState(slots().active)) ?? state : state);
+  const backup = current && !student;
   if (backup) update((x) => (x.lastBackupAt = new Date().toISOString()));
   const file = await buildSavefile(backup ? state : learner);
   const res = await shareOrDownload(cardFilename(safeName(learner.profile.name)), JSON.stringify(file), 'application/json');
@@ -36,7 +37,7 @@ export async function saveCard(s?: AppState): Promise<void> {
 
 /** The current learner for a report: in teacher mode the active slot with its own settings. */
 export async function currentLearner(): Promise<AppState> {
-  return teacher.on ? (await slotState(slots().active)) ?? state : state;
+  return teacher.on || slots().active !== ME ? (await slotState(slots().active)) ?? state : state;
 }
 
 /** Make a learner's progress report (HTML) and share or download it. */

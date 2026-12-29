@@ -15,7 +15,7 @@
 // Practice-only trainers (Lanjutan, A·B·C, Bacaan) use followUp alone and save nothing. Jangan Silap! takes part since 29 Dec 2026, so
 // its ideas come back too and the revision page (kaji.ts) can say how they are going.
 import { FRESH_KEEP, FRESH_TRIES, freshRound, recentRuns, replaceLatestRun } from './fresh';
-import { logMistake } from './mistakes';
+import { logAnswer } from './mistakes';
 import { course, DEFAULT_COURSE, isCourse, type Course } from './course';
 import { state, update } from './state';
 import type { AppState, ConceptReview, MistakeEntry, MistakeGame } from './types';
@@ -116,7 +116,7 @@ export function noteRight(s: AppState, itemId: string, now = Date.now()): boolea
  * counts towards clearing its concept.
  */
 export function recordAnswer(ok: boolean, e: Omit<MistakeEntry, 'date'>): void {
-  if (!ok) logMistake(e);
+  logAnswer(ok, e);
   if (!isConceptItem(e.id)) return;
   update((s) => {
     noteIdea(s, e.id, ok);

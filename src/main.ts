@@ -36,12 +36,15 @@ import { readHsLink } from './core/hslist';
 import { renderChapterClosed, renderCourseClosed } from './views/course';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
-import { loadTeacher } from './core/teacher';
+import { loadTeacher, teacher } from './core/teacher';
 import { applyTeacher, ordinaryKeys, renderStrip, setTeacherMode } from './views/teacher';
 import { runClass } from './views/classroom';
 import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
-import { renderStudents } from './views/students';
+import { receive, renderHomework, renderStudents } from './views/students';
+import { classAutoStart, loadClass } from './core/classlog';
+import { unpackRecords } from './classrecord/link';
+import { classScreen, installClassBar } from './views/classlog';
 import { renderCourseGuru } from './views/course-guru';
 import { renderGuru } from './views/guru';
 import { renderBacaan } from './views/bacaan';
@@ -152,6 +155,9 @@ function nameTab(): void {
 }
 
 function renderRoute(): void {
+  // Homework sent by a teacher opens at once, also on a phone that has never opened the app.
+  const hw = /^#\/?homework\?d=([\w-]+)$/.exec(location.hash);
+  if (hw) return void renderHomework(root, go, hw[1]);
   // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
   if (!state.profile.onboarded) {
     const asked = deepLink(location.hash);
@@ -163,6 +169,12 @@ function renderRoute(): void {
     update((s) => void (s.hs = hs));
     void saveNow();
     history.replaceState(null, '', '#/semak');
+  }
+  // A class sent from Hanashishou («#/class-in?d=…»): taken out of the address at once, so a reload or a shared address holds no record.
+  const sent = /^#\/?class-in\?d=([\w-]+)$/.exec(location.hash);
+  if (sent) {
+    history.replaceState(null, '', '#/students');
+    return void unpackRecords(sent[1]).then((r) => receive(root, go, r));
   }
   // The address says which course: its content goes on screen before anything is drawn. Opening another course's screen moves the
   // learner to it; a Malay trainer opened from the English course only borrows the Malay content.
@@ -184,6 +196,9 @@ function renderRoute(): void {
   if (inChapter !== null && !chapterOpen(inChapter) && courseContent(at.course).chapters.some((c) => c.chapter === inChapter))
     return renderChapterClosed(root, go, inChapter, at.route);
   const [route, arg, sub, extra] = at.route.split('/');
+  // A class lesson is taught to somebody: with a student in use, their class starts being recorded (src/core/classlog.ts).
+  if (route === 'pelajaran' && arg && sub !== 'print' && teacher.on) classAutoStart();
+  classScreen(at.route);
   switch (route) {
     case 'sedia': {
       const start = arg ? chapterSession(Number(arg), sub, extra) : null;
@@ -244,7 +259,7 @@ function renderRoute(): void {
     case 'cerita':
       return renderCerita(root, go, arg);
     case 'students':
-      return void renderStudents(root, go);
+      return void renderStudents(root, go, arg, sub);
     case 'guru':
       // Malay chapters from 19 on have a page in the format of the other courses (src/core/course-guru.ts).
       return course === DEFAULT_COURSE && !hasCourseGuru(Number(arg)) ? renderGuru(root, nav, arg, sub, extra) : renderCourseGuru(root, nav, arg, sub, extra);
@@ -281,6 +296,7 @@ async function start(): Promise<void> {
   await loadState();
   await loadTeacher();
   await loadSlots();
+  await loadClass();
   installSlotHooks(go, () => {
     renderStrip();
     render();
@@ -295,6 +311,7 @@ async function start(): Promise<void> {
   setRate(state.settings.speechRate);
   applyTheme();
   applyTeacher();
+  installClassBar(go);
   watchForPauses();
   installFlag();
   if (!content.chapters.length) console.warn('No live content packs found.');

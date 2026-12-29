@@ -8,6 +8,7 @@ import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { UNITS, blankOf, larasRound, meaningIn, unitOf, wordRound, type LarasQuestion, type TLaras, type TUnit, type TWord, type WordQuestion } from '../core/tahap3';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { renderPassage } from './bacaan';
 import { LANJUT_CHAPTER, lanjutOpen } from './lanjut';
@@ -247,6 +248,8 @@ function options(q: WordQuestion | LarasQuestion, label: (o: string) => string, 
       const ok = k === q.answer;
       b.classList.add(ok ? 'opt-correct' : 'opt-chosen');
       if (!ok) list.children[q.answer].classList.add('opt-answer');
+      if ('word' in q) classAnswer({ id: `tahap3:${q.unit}:${q.word.ms}`, ok, text: q.word.ms, meaning: q.word.meaning, answer: label(o) });
+      else classAnswer({ id: `tahap3:${q.unit}:${q.dir}:${q.item.formal}`, ok, text: q.dir === 'spot' ? q.item.casual : q.item.formal, meaning: { en: q.item.en, ja: q.item.ja }, answer: label(o), ...(q.dir === 'spot' ? { right: q.options[q.answer] } : {}) });
       finish(ok);
     });
     list.append(b);

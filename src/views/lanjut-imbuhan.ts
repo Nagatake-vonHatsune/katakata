@@ -7,6 +7,7 @@ import { getLang, t } from '../core/i18n';
 import { freshRound } from '../core/fresh';
 import { IMB, IMB_PARTS, IMB_PART_MS, imbMeaning, imbRound, meaningOf, type ImbItem, type ImbPart, type ImbQuestion } from '../core/imbuhan';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
 import { againClass, homeButton, leads, partButton } from './next';
@@ -204,6 +205,7 @@ function options(q: ImbQuestion, finish: (ok: boolean) => void): HTMLElement {
       b.classList.add(ok ? 'opt-correct' : 'opt-chosen');
       if (!ok) list.children[q.answer].classList.add('opt-answer');
       list.querySelectorAll('[data-wrong-spelling="true"]').forEach((x) => x.classList.add('imb-struck'));
+      classAnswer({ id: `imbuhan:${q.part}:${q.sentence?.ms ?? q.item.form}`, ok, text: q.sentence?.ms ?? q.item.form, meaning: q.sentence ? { en: q.sentence.en, ja: q.sentence.ja } : { en: imbMeaning(q.item.form, 'en'), ja: imbMeaning(q.item.form, 'ja') }, answer: optionText(q, o), ...(q.dir === 'cloze' || q.dir === 'sort' || q.dir === 'root' ? { right: optionText(q, q.options[q.answer]) } : {}) });
       finish(ok);
     });
     list.append(b);

@@ -1,6 +1,6 @@
 /** Open the share sheet with a file where supported (WhatsApp, LINE, email), else download it. */
-export async function shareOrDownload(filename: string, text: string, mime = 'application/json'): Promise<'shared' | 'downloaded' | 'cancelled'> {
-  const file = new File([text], filename, { type: mime });
+export async function shareOrDownload(filename: string, text: string | Uint8Array, mime = 'application/json'): Promise<'shared' | 'downloaded' | 'cancelled'> {
+  const file = new File([text as BlobPart], filename, { type: mime });
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   if (nav.canShare?.({ files: [file] })) {
     try {

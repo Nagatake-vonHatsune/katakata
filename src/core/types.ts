@@ -202,7 +202,7 @@ export interface Settings {
 export interface AppState {
   schemaVersion: 1;
   createdAt: string;
-  profile: { name: string; onboarded: boolean; persisted?: boolean; voice?: 'ms' | 'id' | 'none'; /** The course (src/core/course.ts); absent means Malay. */ course?: Course };
+  profile: { name: string; onboarded: boolean; persisted?: boolean; voice?: 'ms' | 'id' | 'none'; /** The course (src/core/course.ts); absent means Malay. */ course?: Course; /** Where the learner starts in each course, for one who is not a beginner (set with a new student); absent: chapter 1. */ start?: Partial<Record<Course, number>> };
   settings: Settings;
   srs: Record<string, SrsState>;
   /** Times a card's term has been shown, for fading katakana hints. */

@@ -11,6 +11,7 @@ import {
   type EjaCard, type Majmuk, type MajmukQuestion, type MajmukSet,
 } from '../core/majmuk';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
 import { againClass, homeButton, leads, partButton } from './next';
@@ -180,6 +181,7 @@ function options(q: MajmukQuestion, finish: (ok: boolean) => void): HTMLElement 
         // A wrong spelling is crossed out once answered (never read aloud).
         if (SPELL.has(q.dir)) b.querySelector('span')?.replaceWith(h('s', { lang: 'ms' }, o));
       }
+      classAnswer({ id: `majmuk:${q.eja ? q.eja.ms : q.word.id}`, ok, text: q.eja ? q.eja.right : q.word.ms, ...(q.eja ? {} : { meaning: q.word.meaning }), answer: optionText(q, o) });
       finish(ok);
     });
     list.append(b);

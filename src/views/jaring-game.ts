@@ -7,6 +7,7 @@ import { nextChapter } from '../core/progress';
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import type { Card } from '../core/types';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
 import { againClass, homeButton, nextCard, passOn } from './next';
@@ -94,6 +95,7 @@ function play(root: HTMLElement, go: Go, chapter: number): void {
     });
     const solved = (): void => {
       if (!slips) clean++;
+      classAnswer({ id: hub.id, ok: !slips, text: hub.term, meaning: { en: hub.gloss_en, ja: hub.gloss_ja } });
       words.forEach((b) => (b.disabled = true));
       web.classList.add('is-done');
       const next = button(t('common.next') + ' ›', () => (stopSpeech(), i++, step()), 'btn btn-primary btn-wide jaring-next');
