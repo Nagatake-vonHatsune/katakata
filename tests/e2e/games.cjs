@@ -164,7 +164,11 @@ const readState = (page) =>
     for (let i = 0; i < 40 && !(await page.locator('.cakap-end').count()); i++) {
       if (await page.locator('.cakap-said').count()) {
         turns++;
-        if (turns === 1) assert((await page.locator('.cakap-words').innerText()) === '', say('Cakap: the learner sees the meaning before the words'));
+        if (turns === 1) {
+          const words = await page.locator('.cakap-words').innerText();
+          if (course === lang) assert(words.length > 1, say('Cakap: with no meaning to show in this language, the words are there from the start'));
+          else assert(words === '', say('Cakap: the learner sees the meaning before the words'));
+        }
         if (turns === 2) await shot(`cakap-role-${tag}`, { fullPage: true });
         await page.locator('.cakap-said').click();
         assert((await page.locator('.cakap-words').innerText()).length > 1, say(`Cakap, turn ${turns}: then the words`));
