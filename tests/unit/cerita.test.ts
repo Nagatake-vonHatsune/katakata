@@ -24,6 +24,7 @@ describe('cerita content', () => {
       for (const n of chapters) expect(contentFor(c).chapters.some((ch) => ch.chapter === n), `${c} ${n}`).toBe(true);
     }
     expect(storiesFor('ms').length).toBeGreaterThanOrEqual(18);
+    expect(storiesFor('en').length).toBeGreaterThanOrEqual(18);
   });
 
   it('is long enough to be a story', () => {
@@ -63,7 +64,8 @@ describe('cerita on screen', () => {
   it('lists the chapter words a story uses, whole words only', () => {
     for (const s of STORIES) {
       const words = storyWords(s, contentFor(s.lang).cards.values());
-      expect(words.length, id(s)).toBeGreaterThan(2);
+      // Malay chapter 18 looks back: it teaches no words of its own.
+      if (id(s) !== 'ms c18') expect(words.length, id(s)).toBeGreaterThan(2);
       expect(words.every((c) => c.chapter === s.chapter), id(s)).toBe(true);
     }
     const s4 = storyOfChapter(4, 'ms')!;
