@@ -14,6 +14,7 @@ import { checkVisuals } from './visuals-check.mjs';
 import { jaSupport } from './ja-support.mjs';
 import { malayCourse } from './ms-course-check.mjs';
 import { courseProblems, courses, loadCourse } from './course-check.mjs';
+import { checkStories } from './cerita-check.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const contentDir = join(root, 'content', 'ms');
@@ -151,11 +152,16 @@ errors.push(...ja.behind.map((f) => `${f}: Japanese support text is not the one 
 const others = courses().map((l) => loadCourse(l));
 for (const c of others) errors.push(...courseProblems(c));
 
+// The stories (content/cerita, tools/cerita-check.mjs).
+const stories = checkStories();
+errors.push(...stories.errors);
+
 const live = packs.filter((p) => p.status === 'live');
 const liveCards = live.reduce((n, p) => n + p.cards.length, 0);
 console.log(`content: ${packs.length} packs (${live.length} live, ${liveCards} live cards), ${cardById.size} cards total`);
 console.log(`Malay course format: ${msCourse.drills.length} drill pack(s), ${msCourse.pages.length} teacher page(s), ${msCourse.segments} Malay segments checked`);
 for (const c of others) console.log(`course ${c.lang}: ${c.packs.length} chapter(s), ${c.packs.reduce((n, p) => n + p.cards.length, 0)} cards, ${c.readings.length} reading(s)`);
+console.log(`stories: ${Object.entries(stories.counts).map(([l, n]) => `${l} ${n}`).join(', ')}`);
 const notBlocking = Object.entries(findings).map(([k, n]) => `${n} ${k}`).join(', ') || 'none';
 console.log(
   `guru: ${guru.files.filter((f) => !f.stage).length} chapter file(s) and ${guru.files.filter((f) => f.stage).length} stage file(s), ${guru.files.reduce((n, f) => n + f.segments, 0)} Malay segments checked`,

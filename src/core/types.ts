@@ -277,6 +277,11 @@ export interface AppState {
    * old saves and seeded states are unchanged. Class runs never write to it.
    */
   review?: Record<string, ConceptReview>;
+  /**
+   * Stories read (src/core/cerita.ts), by story: «c04», «en:c04». Optional like `review`: absent until the first story is finished, so old saves
+   * and seeded states are unchanged.
+   */
+  cerita?: Record<string, { best: number; total: number; plays: number; last?: string }>;
 }
 
 /** One concept waiting for review. */

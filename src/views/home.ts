@@ -10,6 +10,7 @@ import { buildToday } from '../core/session';
 import { state } from '../core/state';
 import { button, h, mount, sheet } from '../core/ui';
 import { langButton } from './langswitch';
+import { hasStories } from './cerita';
 import { iosSteps } from './onboarding';
 import { sessionMeta } from './session';
 import { checkpointBar, flamesLine } from './stretch';
@@ -47,13 +48,12 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
   const ch = nextChapter();
   const chPack = content.chapters.find((c) => c.chapter === ch);
   const st = streak();
-  const tile = (key: string, route: string | null, icon: string) =>
+  const tile = (key: string, route: string, icon: string) =>
     h(
       'button',
-      { class: 'mode' + (route ? '' : ' mode-soon'), type: 'button', disabled: !route, onclick: route ? () => nav.go(route) : undefined },
+      { class: 'mode', type: 'button', onclick: () => nav.go(route) },
       h('span', { class: 'mode-icon', 'aria-hidden': 'true' }, icon),
       h('span', { class: 'mode-label' }, t(key)),
-      route ? null : h('span', { class: 'mode-soon-tag' }, t('common.soon')),
     );
   mount(
     root,
@@ -111,6 +111,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         { class: 'modes', 'aria-label': t('home.modes') },
         tile('mode.sedia', 'sedia', '🎒'),
         tile('mode.ulang', 'ulang', '🔁'),
+        hasStories() ? tile('mode.cerita', 'cerita', '📖') : null,
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),
         // The trainers below are Malay drills: another course gets its own (src/core/latihan.ts).
@@ -130,7 +131,6 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.rekod', 'rekod', '📒'),
         course === 'ms' ? tile('mode.jambatan', 'jambatan', '🌉') : null,
         tile('mode.settings', 'settings', '⚙️'),
-        tile('mode.cerita', null, '📖'),
       ),
       h('p', { class: 'muted small center' }, t('rekod.known_total', { n: knownCount() })),
     ),
