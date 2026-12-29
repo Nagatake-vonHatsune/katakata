@@ -10,6 +10,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
+import { STAGE3_FROM } from './affix-guard.mjs';
 import { gateFor, loadCourse, ROOT, ruleHits } from './course-check.mjs';
 import { bareKanji } from './ja-reader.mjs';
 import { Checker } from './stage-rules.mjs';
@@ -35,9 +36,10 @@ export function storyTexts(s) {
   ];
 }
 
-/** The problems of Malay texts, each at its own chapter: the stage checker, every finding blocking. */
+/** The problems of Malay texts, each at its own chapter: the stage checker, every finding blocking. From chapter 19 on the ⚡ words of the
+ *  chapters before count as taught, as in those chapters' own drills and teacher pages (tools/ms-course-check.mjs). */
 export function malayProblems(texts) {
-  const r = new Checker().inspect(texts.map((t) => ({ unit: 'cerita', chapter: t.chapter, source: t.at, text: t.text, kind: 'model' })));
+  const r = new Checker().inspect(texts.map((t) => ({ unit: 'cerita', chapter: t.chapter, source: t.at, text: t.text, kind: 'model', extension: t.chapter >= STAGE3_FROM })));
   return [
     ...Object.values(r.violations).map((v) => `${v.evidence[0]?.source ?? ''} ${v.check}: «${v.term}» in «${v.evidence[0]?.text}»: ${v.reasons.join(' ')}`),
     ...Object.values(r.ledger_gaps).map((v) => `${v.evidence[0]?.source ?? ''} «${v.term}» in «${v.evidence[0]?.text}» has no row on the word sheet`),
