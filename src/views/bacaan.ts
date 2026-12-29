@@ -196,7 +196,7 @@ export function questionsSection(shown: Pick<ShownPassage, 'questions'>, v: Pick
         return h(
           'li',
           { class: 'bacaan-q', 'data-kind': q.kind, 'data-answer': String(q.answer) },
-          h('p', null, q.kind === 'truefalse' ? h('span', { class: 'muted small' }, t('bacaan.tf_lead') + ' ') : null, label(q.q)),
+          h('p', null, q.kind === 'truefalse' ? h('span', { class: 'muted small' }, t('bacaan.tf_lead') + ' ') : q.lead ? h('span', { class: 'cerita-lead' }, t(q.lead) + ' ') : null, label(q.q)),
           h(
             'div',
             { class: 'row bacaan-options' },

@@ -135,6 +135,8 @@ export interface ShownLine {
 
 export interface ShownQuestion {
   kind: BQuestion['kind'];
+  /** What is asked about `q`, when `q` is a line of the text and not a question of its own (a story read again; a key of i18n/). */
+  lead?: 'cerita.who_says' | 'cerita.what_next';
   /** The question or statement, filled. */
   q: ShownLine;
   /** The options (pick, choice) in the order shown; truefalse has none (true / false buttons). */

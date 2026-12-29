@@ -150,6 +150,15 @@ const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話',
     await page.waitForSelector('.cerita-done');
     assert((await page.locator('.cerita-item[data-story="c04"] .cerita-done').innerText()).includes(`${n - 1}`), `(${lang}) the list shows it as read, with the score`);
     if (lang === 'ja') await shot('list-read-ja', { fullPage: true });
+    // read again: more questions, about the story's own lines; the saved score still counts the story's own questions
+    await page.goto(BASE + '#/cerita/c04');
+    await page.waitForSelector('.screen.cerita[data-story="c04"]');
+    assert((await qs.count()) > n && (await page.locator('.cerita-lead').count()) === (await qs.count()) - n, `story 4 (${lang}): read again, it asks more (${await qs.count()} questions)`);
+    for (let i = 0; i < (await qs.count()); i++) await qs.nth(i).locator(`.bacaan-option[data-i="${await qs.nth(i).getAttribute('data-answer')}"]`).click();
+    await page.waitForTimeout(700);
+    const again = (await readState(page)).cerita.c04;
+    assert(again.best === n && again.total === n && again.plays === 2, `story 4 (${lang}): saved as ${n} of ${n}`);
+    if (lang === 'en') await shot('again-en', { fullPage: true });
   }
 
   // every story of the open courses opens whole

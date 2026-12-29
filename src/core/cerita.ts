@@ -73,6 +73,43 @@ export function storyQuestions(s: Story, rng: () => number): ShownQuestion[] {
   });
 }
 
+const shuffled = <T>(list: readonly T[], rng: () => number): T[] => {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+};
+
+/** Speakers that are several people at once: «Semua orang» would hold the right answer too. */
+const GROUP = /^(semua|everyone|people|both|みんな)/i;
+
+/** Two more questions for a story read again, about its own lines, so that a second visit doesn't ask only what the first did: who says a line
+ *  (a story with three speakers or more), and which line comes next. Another line is picked each time. Lines that stand in the story twice are
+ *  left out, as they would have two answers. */
+export function againQuestions(s: Story, rng: () => number): ShownQuestion[] {
+  const all = s.parts.flatMap((p) => p.lines);
+  const once = (l: CText): boolean => all.filter((x) => x.text === l.text || JSON.stringify(x.meaning) === JSON.stringify(l.meaning)).length === 1;
+  const out: ShownQuestion[] = [];
+  const ask = (lead: 'cerita.who_says' | 'cerita.what_next', q: CText, right: ShownLine, wrong: ShownLine[]): void => {
+    const options = shuffled([right, ...wrong], rng);
+    out.push({ kind: 'choice', lead, q: shownText(q), options, answer: options.indexOf(right) });
+  };
+  const name = (who: string): ShownLine => ({ ms: who, en: '', ja: '' });
+  const names = [...new Set(all.flatMap((l) => l.who ?? []))];
+  const people = names.filter((n) => !GROUP.test(n) && !names.some((o) => o !== n && n.toLowerCase().includes(o.toLowerCase())));
+  const said = shuffled(all.filter((l) => l.who && people.includes(l.who) && once(l) && !people.some((p) => squash(l.text).includes(squash(p)))), rng)[0];
+  if (said && people.length >= 3) ask('cerita.who_says', said, name(said.who!), shuffled(people.filter((p) => p !== said.who), rng).slice(0, 2).map(name));
+  const pairs = s.parts.flatMap((p) => p.lines.slice(1).map((l, i) => [p.lines[i], l] as const)).filter(([a, b]) => a !== said && once(a) && once(b));
+  const next = shuffled(pairs, rng)[0];
+  if (next) {
+    const line = (l: CText): ShownLine => shownText({ text: l.text, meaning: l.meaning });
+    ask('cerita.what_next', next[0], line(next[1]), shuffled(all.filter((l) => l !== next[0] && l !== next[1] && once(l)), rng).slice(0, 2).map(line));
+  }
+  return out;
+}
+
 const escape = (s: string): string => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** The cards of the story's own chapter whose word stands in the story, in the order of the chapter: the words it helps to know first.
