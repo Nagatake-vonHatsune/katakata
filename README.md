@@ -85,6 +85,7 @@ affix_tag, note, links[], scene, chapter, image`.
     Stage 2 packs (chapter 10 on) and ⚡ packs must also use only ledger words placed by their chapter. The 232 fixtures run
     in the unit tests; se- and ter- forms with no ledger row pass only from the chapter Guru teaches them (`affix_senses`), and a form with its own row is a whole word from that row's chapter. Check a line before writing it: `node tools/stage-check.mjs 10 "Pukul berapa kita bertolak?"`
   - link check (targets exist; pair links only to same or earlier chapter)
+- ⚡ stages of the English course: `content/en/stretch/xNN.json`, chapters 1 to 18, checked by `tools/course-check.mjs`.
 - ⚡ stages: `content/ms/stretch/xNN.json` (kind `stretch`), built by `python3 -I tools/build_stretch.py N` from the ledger
   rows placed «ChN (extension)» and the hand-written `content/source/stretch/xNN.json`; shipped through `live_stretch` in
   `tools/import-overrides.json`. ⚡ 1 to 18 exist (⚡ 4 pilot, 15 Nov 2026; 1 to 3 and 5 to 9 Build B1, 10 to 18 Build B2, 17 Nov 2026; Sam's fixes and a new ⚡ 17 dialogue in Build B3; ⚡ 18 is a harder review with no cards, done when every frame is built and its dialogue passed). A ⚡ dialogue line may carry a usage note (`note`, `note_ja`), shown directly under its own line. The guard checks a ⚡ pack at its chapter with only its own

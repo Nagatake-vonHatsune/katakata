@@ -13,10 +13,11 @@ export interface SusunVariant {
 
 export const ALTERNATIVES: Record<string, SusunVariant[]> = (alternatives as { frames: Record<string, SusunVariant[]> }).frames;
 
-/** The frame's own example first, then its alternatives. A ⚡ frame (decoys) keeps its one sentence. */
+/** The frame's own example first, then its alternatives. A Malay ⚡ frame (decoys) keeps its one sentence; another course's ⚡ pattern has more
+ *  of its own, none with a decoy as a tile. */
 export function variants(frame: Frame): SusunVariant[] {
   const own = { ms: frame.example, en: frame.meaning_en, ja: frame.meaning_ja, my: frame.meaning_my };
-  return frame.decoys?.length ? [own] : [own, ...(frame.more ?? ALTERNATIVES[frame.id] ?? [])];
+  return [own, ...(frame.more ?? (frame.decoys?.length ? [] : ALTERNATIVES[frame.id]) ?? [])];
 }
 
 /** One sentence for this run, avoiding the ones the last runs used (memory only, never saved). */

@@ -1,0 +1,677 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "stretch",
+  "id": "x01",
+  "chapter": 1,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Hello and goodbye",
+    "ja": "あいさつと別れのことば",
+    "ms": "Salam dan selamat tinggal"
+  },
+  "cards": [
+    {
+      "id": "en-x01-001",
+      "text": "hey",
+      "pos": "expression",
+      "meaning": {
+        "en": "“Hi” to a friend. It is casual.",
+        "ja": "やあ・ねえ（親しい人に）",
+        "ms": "hei (kepada kawan)"
+      },
+      "note": {
+        "en": "With a boss or a customer, say “Hello” or “Good morning”.",
+        "ja": "上司やお客様には Hello / Good morning を使います。",
+        "ms": "Dengan bos atau pelanggan, gunakan “Hello” atau “Good morning”."
+      },
+      "near": [
+        "en-c01-002",
+        "en-c01-001"
+      ]
+    },
+    {
+      "id": "en-x01-002",
+      "text": "pretty good",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Quite good; better than OK.",
+        "ja": "けっこう元気・なかなかいい",
+        "ms": "agak baik"
+      },
+      "near": [
+        "en-x01-004",
+        "en-c01-017",
+        "en-c01-059",
+        "en-c01-018"
+      ]
+    },
+    {
+      "id": "en-x01-003",
+      "text": "so-so",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not good and not bad.",
+        "ja": "まあまあ",
+        "ms": "biasa-biasa sahaja"
+      }
+    },
+    {
+      "id": "en-x01-004",
+      "text": "all right",
+      "pos": "adjective",
+      "meaning": {
+        "en": "OK; fine.",
+        "ja": "大丈夫・まあ元気",
+        "ms": "okey, baik-baik sahaja"
+      },
+      "near": [
+        "en-x01-002",
+        "en-c01-017",
+        "en-c01-059",
+        "en-c01-018"
+      ]
+    },
+    {
+      "id": "en-x01-005",
+      "text": "fantastic",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very good.",
+        "ja": "とてもすばらしい",
+        "ms": "hebat, sangat bagus"
+      }
+    },
+    {
+      "id": "en-x01-006",
+      "text": "Long time no see",
+      "pos": "expression",
+      "meaning": {
+        "en": "You say it to a friend you have not met for a long time.",
+        "ja": "久しぶり",
+        "ms": "Lama tak jumpa"
+      }
+    },
+    {
+      "id": "en-x01-007",
+      "text": "How are things?",
+      "pos": "expression",
+      "meaning": {
+        "en": "A friendly “How are you?” It asks about your life now.",
+        "ja": "調子はどう？",
+        "ms": "Macam mana keadaan sekarang?"
+      },
+      "near": [
+        "en-x01-008",
+        "en-c01-015"
+      ]
+    },
+    {
+      "id": "en-x01-008",
+      "text": "What's up?",
+      "pos": "expression",
+      "meaning": {
+        "en": "A friend's hello. It asks if there is any news.",
+        "ja": "最近どう？・何かあった？",
+        "ms": "Apa cerita?"
+      },
+      "note": {
+        "en": "It is casual. A short answer is “Not much.”",
+        "ja": "くだけた言い方です。答えは Not much.（別に）で十分です。",
+        "ms": "Bahasa santai. Jawapan ringkas: “Not much.”"
+      },
+      "near": [
+        "en-x01-007",
+        "en-c01-015"
+      ]
+    },
+    {
+      "id": "en-x01-009",
+      "text": "Good to see you",
+      "pos": "expression",
+      "meaning": {
+        "en": "You are happy to meet a person you know.",
+        "ja": "会えてうれしいです",
+        "ms": "Gembira berjumpa anda lagi"
+      },
+      "note": {
+        "en": "The first time, say “Nice to meet you”. After that, “Good to see you”.",
+        "ja": "初対面では Nice to meet you、2回目からは Good to see you です。",
+        "ms": "Kali pertama: “Nice to meet you”. Selepas itu: “Good to see you”."
+      },
+      "near": [
+        "en-c01-040"
+      ]
+    },
+    {
+      "id": "en-x01-010",
+      "text": "You too",
+      "pos": "expression",
+      "meaning": {
+        "en": "“I wish you the same.” It answers “Have a good day.”",
+        "ja": "あなたもね",
+        "ms": "Awak juga"
+      },
+      "near": [
+        "en-x01-011"
+      ]
+    },
+    {
+      "id": "en-x01-011",
+      "text": "Same to you",
+      "pos": "expression",
+      "meaning": {
+        "en": "A little more polite than “You too”.",
+        "ja": "あなたにも同じことを（祈ります）",
+        "ms": "Begitu juga dengan anda"
+      },
+      "near": [
+        "en-x01-010"
+      ]
+    },
+    {
+      "id": "en-x01-012",
+      "text": "Cheers",
+      "pos": "expression",
+      "meaning": {
+        "en": "A casual “Thanks” in British English.",
+        "ja": "どうも（くだけたお礼）",
+        "ms": "Terima kasih (santai)"
+      },
+      "note": {
+        "en": "People also say “Cheers!” when they drink together.",
+        "ja": "乾杯のときにも Cheers! と言います。",
+        "ms": "“Cheers!” juga disebut semasa minum bersama-sama."
+      },
+      "near": [
+        "en-c01-029",
+        "en-c01-028"
+      ]
+    },
+    {
+      "id": "en-x01-013",
+      "text": "Pardon?",
+      "pos": "expression",
+      "meaning": {
+        "en": "“Sorry, please say that again.”",
+        "ja": "何とおっしゃいましたか",
+        "ms": "Maaf, apa dia?"
+      },
+      "near": [
+        "en-c01-031"
+      ]
+    },
+    {
+      "id": "en-x01-014",
+      "text": "Speak soon",
+      "pos": "expression",
+      "meaning": {
+        "en": "You say it at the end of a call or a message.",
+        "ja": "また近いうちに話しましょう",
+        "ms": "Nanti kita berbual lagi"
+      },
+      "near": [
+        "en-x01-016",
+        "en-c01-043",
+        "en-c01-052",
+        "en-c01-053"
+      ]
+    },
+    {
+      "id": "en-x01-015",
+      "text": "My pleasure",
+      "pos": "expression",
+      "meaning": {
+        "en": "A warm answer to “Thank you”.",
+        "ja": "どういたしまして（喜んで）",
+        "ms": "Dengan senang hati"
+      },
+      "near": [
+        "en-c01-030"
+      ]
+    },
+    {
+      "id": "en-x01-016",
+      "text": "See you around",
+      "pos": "expression",
+      "meaning": {
+        "en": "A friendly goodbye to someone you will see again by chance.",
+        "ja": "またね、またお会いしましょう",
+        "ms": "Jumpa lagi nanti"
+      },
+      "near": [
+        "en-c01-043",
+        "en-x01-014",
+        "en-c01-052",
+        "en-c01-053"
+      ]
+    },
+    {
+      "id": "en-x01-017",
+      "text": "Keep in touch",
+      "pos": "expression",
+      "meaning": {
+        "en": "“Let's write or call again.”",
+        "ja": "連絡を取り合いましょう",
+        "ms": "Jangan lupa berhubung"
+      }
+    },
+    {
+      "id": "en-x01-018",
+      "text": "Have a safe trip",
+      "pos": "expression",
+      "meaning": {
+        "en": "You say it to a person who is going far.",
+        "ja": "気をつけて行ってきてください",
+        "ms": "Selamat jalan"
+      }
+    },
+    {
+      "id": "en-x01-019",
+      "text": "Sleep well",
+      "pos": "expression",
+      "meaning": {
+        "en": "“Have a good night.”",
+        "ja": "よく眠ってね",
+        "ms": "Tidur lena"
+      },
+      "near": [
+        "en-c01-011"
+      ]
+    },
+    {
+      "id": "en-x01-020",
+      "text": "Sir",
+      "pos": "title",
+      "meaning": {
+        "en": "A polite word to a man, for example a customer.",
+        "ja": "お客様・先生（男性への丁寧な呼びかけ）",
+        "ms": "Tuan"
+      }
+    },
+    {
+      "id": "en-x01-021",
+      "text": "Madam",
+      "pos": "title",
+      "meaning": {
+        "en": "A polite word to a woman, for example a customer.",
+        "ja": "お客様（女性への丁寧な呼びかけ）",
+        "ms": "Puan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-x01-f01",
+      "pattern": "Hey, ___! How are things?",
+      "decoys": [
+        "you"
+      ],
+      "sentences": [
+        {
+          "text": "Hey, Ken! How are things today?",
+          "meaning": {
+            "en": "You see your friend Ken. You ask about him.",
+            "ja": "やあ、ケン！今日は調子はどう？",
+            "ms": "Hei, Ken! Macam mana hari ini?"
+          }
+        },
+        {
+          "text": "Hey, Aini! Long time no see. How are things?",
+          "meaning": {
+            "en": "You last met Aini a year ago.",
+            "ja": "やあ、アイニ！久しぶり。調子はどう？",
+            "ms": "Hei, Aini! Lama tak jumpa. Macam mana sekarang?"
+          }
+        },
+        {
+          "text": "Hey, Mei Ling! What's up? Busy today?",
+          "meaning": {
+            "en": "Mei Ling is a friend. She looks busy.",
+            "ja": "やあ、メイリン！どう？今日は忙しい？",
+            "ms": "Hei, Mei Ling! Apa cerita? Sibuk hari ini?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x01-f02",
+      "pattern": "I'm ___. And you?",
+      "decoys": [
+        "you're"
+      ],
+      "sentences": [
+        {
+          "text": "I'm pretty good, thanks. And you, Kumar?",
+          "meaning": {
+            "en": "A friend asks about you. You feel good, and you ask back.",
+            "ja": "けっこう元気だよ、ありがとう。クマールは？",
+            "ms": "Agak baik, terima kasih. Awak pula, Kumar?"
+          }
+        },
+        {
+          "text": "So-so. I'm a bit tired today. And you?",
+          "meaning": {
+            "en": "You are not very well and not very bad.",
+            "ja": "まあまあかな。今日は少し疲れていて。そっちは？",
+            "ms": "Biasa-biasa sahaja. Saya penat sedikit hari ini. Awak pula?"
+          }
+        },
+        {
+          "text": "I'm all right now, thank you. And you, Madam?",
+          "meaning": {
+            "en": "You were not well before. A customer asks about you.",
+            "ja": "もう大丈夫です、ありがとうございます。お客様は？",
+            "ms": "Saya sudah okey, terima kasih. Puan pula?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x01-f03",
+      "pattern": "Have a ___! Same to you.",
+      "decoys": [
+        "I'm"
+      ],
+      "sentences": [
+        {
+          "text": "Have a safe trip, Mr Kumar! See you next week.",
+          "meaning": {
+            "en": "Mr Kumar is going far today.",
+            "ja": "気をつけて行ってきてください、クマールさん！また来週。",
+            "ms": "Selamat jalan, Encik Kumar! Jumpa minggu depan."
+          }
+        },
+        {
+          "text": "Thank you, Siti. Same to you! Have a good weekend.",
+          "meaning": {
+            "en": "Siti says something kind on Friday.",
+            "ja": "ありがとう、シティさん。あなたもね！よい週末を。",
+            "ms": "Terima kasih, Siti. Awak juga! Selamat berhujung minggu."
+          }
+        },
+        {
+          "text": "Thanks! You too. Have a fantastic day!",
+          "meaning": {
+            "en": "A friend wishes you a good day. You wish the same.",
+            "ja": "ありがとう！あなたもね。すてきな一日を！",
+            "ms": "Terima kasih! Awak juga. Semoga hari awak hebat!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x01-f04",
+      "pattern": "Good to see you, ___.",
+      "decoys": [
+        "too"
+      ],
+      "sentences": [
+        {
+          "text": "Good to see you again, Sir. Welcome!",
+          "meaning": {
+            "en": "A man you know comes to your hotel.",
+            "ja": "またお会いできてうれしいです、お客様。ようこそ！",
+            "ms": "Gembira berjumpa Tuan lagi. Selamat datang!"
+          }
+        },
+        {
+          "text": "Good to see you, Madam. How are you today?",
+          "meaning": {
+            "en": "A woman you know comes to your shop.",
+            "ja": "お会いできてうれしいです、お客様。今日はお元気ですか。",
+            "ms": "Gembira berjumpa Puan. Puan apa khabar hari ini?"
+          }
+        },
+        {
+          "text": "Long time no see! Good to see you, Hafiz.",
+          "meaning": {
+            "en": "You meet Hafiz again after two years.",
+            "ja": "久しぶり！会えてうれしいよ、ハフィズ。",
+            "ms": "Lama tak jumpa! Gembira berjumpa awak, Hafiz."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x01-f05",
+      "pattern": "Sorry, I have to go. ___!",
+      "decoys": [
+        "you"
+      ],
+      "sentences": [
+        {
+          "text": "Sorry, Devi, I have to go now. Speak soon!",
+          "meaning": {
+            "en": "You are on the phone with Devi. You are busy.",
+            "ja": "ごめん、デヴィ、もう行かなきゃ。また話そうね！",
+            "ms": "Maaf, Devi, saya kena pergi sekarang. Nanti kita berbual lagi!"
+          }
+        },
+        {
+          "text": "Oh no, I have to go. Keep in touch!",
+          "meaning": {
+            "en": "You must leave, but you want to write to your friend.",
+            "ja": "あっ、もう行かなきゃ。連絡を取り合おうね！",
+            "ms": "Alamak, saya kena pergi. Jangan lupa berhubung!"
+          }
+        },
+        {
+          "text": "Pardon? Sorry, I have to go now, Sir.",
+          "meaning": {
+            "en": "You did not hear the man well, and you are late.",
+            "ja": "何とおっしゃいましたか。すみません、もう行かなければなりません。",
+            "ms": "Maaf, apa dia? Maaf Tuan, saya kena pergi sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-x01-f06",
+      "pattern": "___! See you ___.",
+      "decoys": [
+        "good"
+      ],
+      "sentences": [
+        {
+          "text": "Cheers, Ken! Sleep well. See you tomorrow.",
+          "meaning": {
+            "en": "It is night. Ken did something kind for you.",
+            "ja": "どうも、ケン！よく眠ってね。また明日。",
+            "ms": "Terima kasih, Ken! Tidur lena. Jumpa esok."
+          }
+        },
+        {
+          "text": "My pleasure, Madam. See you again soon!",
+          "meaning": {
+            "en": "A customer thanks you.",
+            "ja": "どういたしまして、お客様。またのお越しをお待ちしています！",
+            "ms": "Dengan senang hati, Puan. Jumpa lagi nanti!"
+          }
+        },
+        {
+          "text": "I have to go now, Emi. See you around!",
+          "meaning": {
+            "en": "You leave a friend. You will meet by chance.",
+            "ja": "もう行くね、エミ。またね！",
+            "ms": "Saya kena pergi sekarang, Emi. Jumpa lagi nanti!"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "An old friend",
+      "ja": "昔からの友だち",
+      "ms": "Kawan lama"
+    },
+    "lines": [
+      {
+        "id": "en-x01-s01",
+        "speaker": "Siti",
+        "text": "Hey, Ken! Long time no see!",
+        "meaning": {
+          "ja": "やあ、ケン！久しぶり！",
+          "ms": "Hei, Ken! Lama tak jumpa!"
+        }
+      },
+      {
+        "id": "en-x01-s02",
+        "speaker": "Ken",
+        "text": "Siti! Good to see you again. How are things?",
+        "meaning": {
+          "ja": "シティ！また会えてうれしいよ。調子はどう？",
+          "ms": "Siti! Gembira jumpa awak lagi. Macam mana sekarang?"
+        },
+        "wrong": [
+          {
+            "text": "Siti! Nice to meet you. How are things?",
+            "why": {
+              "en": "Ken knows Siti. “Nice to meet you” is for the first time.",
+              "ja": "ケンはシティを知っています。Nice to meet you は初対面の言葉です。",
+              "ms": "Ken sudah kenal Siti. “Nice to meet you” untuk kali pertama."
+            }
+          },
+          {
+            "text": "Siti! Good night. How are things?",
+            "why": {
+              "en": "“Good night” is a goodbye, not a hello.",
+              "ja": "Good night は別れるときの言葉です。",
+              "ms": "“Good night” ucapan berpisah, bukan sapaan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x01-s03",
+        "speaker": "Siti",
+        "text": "Pretty good, thanks. And you?",
+        "meaning": {
+          "ja": "けっこう元気だよ、ありがとう。ケンは？",
+          "ms": "Agak baik, terima kasih. Awak pula?"
+        }
+      },
+      {
+        "id": "en-x01-s04",
+        "speaker": "Ken",
+        "text": "So-so. I'm a bit tired today.",
+        "meaning": {
+          "ja": "まあまあ。今日はちょっと疲れてる。",
+          "ms": "Biasa-biasa sahaja. Saya penat sedikit hari ini."
+        },
+        "wrong": [
+          {
+            "text": "So-so. I'm fantastic today.",
+            "why": {
+              "en": "“So-so” and “fantastic” do not go together.",
+              "ja": "so-so（まあまあ）と fantastic は合いません。",
+              "ms": "“So-so” dan “fantastic” tidak sepadan."
+            }
+          },
+          {
+            "text": "You're welcome. I'm a bit tired today.",
+            "why": {
+              "en": "She asks how he is. “You're welcome” answers “Thank you”.",
+              "ja": "調子を聞かれています。You're welcome は Thank you への返事です。",
+              "ms": "Dia bertanya khabar. “You're welcome” menjawab “Thank you”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x01-s05",
+        "speaker": "Siti",
+        "text": "Oh, take care! Busy too?",
+        "meaning": {
+          "ja": "あら、体に気をつけて！忙しいの？",
+          "ms": "Oh, jaga diri! Sibuk juga?"
+        }
+      },
+      {
+        "id": "en-x01-s06",
+        "speaker": "Ken",
+        "text": "Yes, very busy. Sorry, I have to go now.",
+        "meaning": {
+          "ja": "うん、すごく忙しくて。ごめん、もう行かなきゃ。",
+          "ms": "Ya, sibuk sangat. Maaf, saya kena pergi sekarang."
+        }
+      },
+      {
+        "id": "en-x01-s07",
+        "speaker": "Siti",
+        "text": "OK. Have a good evening!",
+        "meaning": {
+          "ja": "わかった。よい夜を！",
+          "ms": "OK. Selamat petang!"
+        }
+      },
+      {
+        "id": "en-x01-s08",
+        "speaker": "Ken",
+        "text": "Same to you. Keep in touch!",
+        "meaning": {
+          "ja": "そっちもね。連絡を取り合おう！",
+          "ms": "Awak juga. Jangan lupa berhubung!"
+        },
+        "wrong": [
+          {
+            "text": "Good evening. Keep in touch!",
+            "why": {
+              "en": "“Good evening” is a hello. Siti's words are a kind wish, so give it back.",
+              "ja": "Good evening は会ったときの挨拶です。相手の言葉にはお返しの言葉を言います。",
+              "ms": "“Good evening” ialah sapaan. Siti memberi ucapan baik, jadi balaslah."
+            }
+          },
+          {
+            "text": "Same to you. Long time no see!",
+            "why": {
+              "en": "“Long time no see” is for when you meet, not when you leave.",
+              "ja": "Long time no see は会ったときに言います。別れるときではありません。",
+              "ms": "“Long time no see” disebut semasa berjumpa, bukan semasa berpisah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-x01-s09",
+        "speaker": "Siti",
+        "text": "Yes! Speak soon, Ken.",
+        "meaning": {
+          "ja": "うん！また話そうね、ケン。",
+          "ms": "Ya! Nanti kita berbual lagi, Ken."
+        }
+      },
+      {
+        "id": "en-x01-s10",
+        "speaker": "Ken",
+        "text": "See you around, Siti. Take care!",
+        "meaning": {
+          "ja": "またね、シティ。元気で！",
+          "ms": "Jumpa lagi, Siti. Jaga diri!"
+        },
+        "wrong": [
+          {
+            "text": "How are things, Siti? Take care!",
+            "why": {
+              "en": "He asked that before. Now he is leaving.",
+              "ja": "それはもう聞きました。今は別れるところです。",
+              "ms": "Dia sudah bertanya tadi. Sekarang dia hendak pergi."
+            }
+          },
+          {
+            "text": "Welcome, Siti. Take care!",
+            "why": {
+              "en": "“Welcome” is for a person who arrives.",
+              "ja": "Welcome は来た人に言う言葉です。",
+              "ms": "“Welcome” untuk orang yang baru tiba."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
